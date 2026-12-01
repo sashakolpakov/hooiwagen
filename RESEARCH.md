@@ -1,3 +1,15 @@
+The uniform moment route now has a [robust finite-temperature recovery
+interface](ROBUST_MOMENT_RECOVERY.md). The existing integer orbit frame
+turns uniform occupied-shell moments into bounded-denominator rational
+data, recoverable from inverse-polynomial errors independently of input
+coordinate height. A fixed temperature \(\beta=O(D+\log D)\), bounded
+clipped degree-two/four observables, and inverse-polynomial normalized
+expectation accuracy suffice. No exact shell projection or noisy eigengap
+is needed for this interface. The implementation recovers actual vectors
+from supplied noisy data and replays their energy/coset identities; Lean
+verifies the rational-reconstruction threshold. The occupied-coset,
+normalized-expectation factory is still unconstructed.
+
 There is now an exact primitive-coset solver for a certified class that
 includes strong couplings and nonfree modules:
 [ramified image-shell search](RAMIFIED_SHELL.md). In the supplied arbitrary
@@ -22,8 +34,9 @@ vectors in any occupied coset modulo \((1+J^{n/2})L\) form an orthogonal
 frame. Exact second and fourth moments recover every vector in that frame
 in polynomial bit time; a common unknown normalization cancels. The missing
 uniform operation is locating an occupied global-minimum coset and obtaining
-its moments. The number of possible cosets is exponential, and approximate
-moment or state-preparation cost is not proved.
+its moments. The number of possible cosets is exponential. Approximate
+recovery requirements are now quantified above; producing those normalized
+moments or a suitable state within the target bound remains unproved.
 
 There is now an exact scalar descent on a certified growing-degree class:
 [weak scalar collapse](WEAK_SCALAR_COLLAPSE.md). At an actual integral

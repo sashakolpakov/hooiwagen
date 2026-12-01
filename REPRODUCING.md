@@ -159,3 +159,26 @@ The focused Lean file proves actual affine scalar transport and global
 decision equivalence, including the sharp integer floor radius used by
 the implementation. Binary witness construction, geometric-sum identities,
 runtime and a universal optimizer are outside that formalization.
+
+## Robust integer-frame moment recovery
+
+This replay additionally uses SymPy 1.14.0 for exact rational polynomial
+arithmetic, Sturm root isolation and matrix nullspaces. With that dependency installed, run:
+
+```sh
+python3 experiments/integer_moment_recovery.py
+python3 lean/check_integer_moment_recovery.py
+```
+
+The Python replay supplies its moment data explicitly, adds rational
+noise, reconstructs exact moments, and recovers verified lattice vectors.
+Cases include a 1302-bit Gram matrix, rectangular frames, large noncanonical
+basis data, invalid/above-threshold/wrong-coset outputs, and a supplied small
+finite-window Gibbs law. The diagnostic does not construct the missing
+normalized moment source. Its default algorithm uses fresh randomness;
+the recorded tests select a reproducible seed explicitly.
+
+The focused Lean audit proves the bounded-denominator precision gate for
+actual uniform integer features and degree-two/four tensor entries. The
+thermal packing estimate, frame construction and moment factory are not
+formalized in that file. Earlier global audit counts remain unchanged.

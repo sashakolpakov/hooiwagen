@@ -5,6 +5,25 @@ power-of-two cyclotomic rings, including nonfree modules and arbitrary
 input bases and invariant metrics. It is **unproved** in this workspace.
 No approximation theorem or finite support audit completes that target.
 
+Latest uniform recovery audit: [bounded finite-temperature moment
+recovery](ROBUST_MOMENT_RECOVERY.md) passes independent mathematical and
+code review. Integer frame features have bounded height and denominator
+at most \(2D\), so inverse-polynomial errors are removed exactly before
+the rational left inverse is applied. The code uses exact Sturm root
+isolation, capped fresh-random contractions and full original-vector
+and tensor replay. Malformed anchors and certificates are rejected.
+Lean proves uniqueness for actual uniform integer-feature averages.
+
+The parity gap, packing bound and clipped expectations permit a known
+\(\beta=O(D+\log D)\); approximate-law tail moments are not assumed.
+The primitive instantiation must use \(M=K+\mathbb Z\delta\), whose YES
+global minima lie in the requested primitive class. A globally accurate
+sampler cannot be conditioned on a rare occupied class at no cost.
+Neither the normalized expectation factory nor occupied-class selection
+has been constructed. Positive Gaussian contraction identities still
+preserve the original unconditional position law when their outcomes
+are averaged, so they do not yet provide this factory.
+
 Latest strong-edge audit: [ramified image-shell search](RAMIFIED_SHELL.md)
 is an actual exact global/primitive solver for certified transformed
 condition \(\kappa\), with runtime \(D^{O(r\kappa)}\operatorname{poly}(S)\).

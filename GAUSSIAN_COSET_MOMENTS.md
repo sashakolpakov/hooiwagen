@@ -6,6 +6,11 @@ arbitrary integral bases and nonfree modules in the power-of-two cyclotomic
 input model. It does not assume a global moment factory, an occupied-coset
 sampler, or an efficient procedure for determining the lowest theta shell.
 
+The later [robust recovery theorem](ROBUST_MOMENT_RECOVERY.md) removes the
+need for exact supplied entries: integer orbit-frame features and bounded
+finite-temperature expectations suffice at inverse-polynomial precision.
+Its occupied-coset and normalization access requirements remain explicit.
+
 ## Input and the selected global shell
 
 Let L be a nonzero integral positive-definite lattice, of ordinary dimension

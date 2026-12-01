@@ -8,7 +8,7 @@ Research toward a uniform quasipolynomial quantum algorithm for **worst-case exa
 
 The tensor construction preserves powers of the original trace energy. An explicit QFT-based unitary splits its Galois components while retaining integral compatibility congruences. This operation does not prepare an unknown shortest-vector state.
 
-An audited normal form preserves field rank and exact integer compatibility while bounding the ambient metric condition by 101. [Ramified shell search](RAMIFIED_SHELL.md) solves a certified class of strongly coupled primitive problems, including nonfree modules. Lean proves exact transport and the bounded-search equivalence. [Gaussian scalar-coset moments](GAUSSIAN_COSET_MOMENTS.md) give a uniform degree-four reconstruction theorem; obtaining those global-shell moments remains open. General [energy-preserving minimization](RESPONSE_QUANTUM_CHANNEL.md) is unresolved. Decision-to-search supplies recovery once decision is solved.
+An audited normal form preserves field rank and exact integer compatibility while bounding the ambient metric condition by 101. [Ramified shell search](RAMIFIED_SHELL.md) solves a certified class of strongly coupled primitive problems, including nonfree modules. Lean proves exact transport and the search equivalence. [Robust moment recovery](ROBUST_MOMENT_RECOVERY.md) needs only noisy bounded finite-temperature expectations; Lean verifies its precision threshold. Producing those normalized expectations in an occupied minimum coset remains open. Decision-to-search supplies recovery once decision is solved.
 
 Start with:
 
