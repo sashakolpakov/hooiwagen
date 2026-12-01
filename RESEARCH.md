@@ -1,4 +1,28 @@
-The current concrete quantum candidate is the
+The current adaptive quantum proposal is the
+[finite two-reflection walk](ANCHOR_GREEN_PROPOSAL.md). It starts from a
+stored lattice point, applies a sampled number of explicit reflections,
+then measures the actual lattice label. Every work-register outcome is
+retained for exact energy verification. The length law
+\(4/[k(k+1)(k+2)]\) has mean two and a finite worst-case cap.
+Its verified hit probability dominates every parameter of the previous
+weak-inverse proposal, and loses only a polynomial factor against any
+bounded polynomial filter of the same finite chart operator.
+
+The [new exact/Arb replay](experiments/profile19_green_coupling.py)
+certifies a finite nonfree \(23\to19\) transition on the example where
+all 64 recorded kernel-LLL nearest-plane supports miss the minimum.
+The dual basis is cached and exactly rechecked; no LLL rerun or grid
+enumeration is needed. This is one positive transition, not a uniform
+complexity theorem.
+
+The critical missing theorem is a uniform probability of verified
+original-energy contraction for this actual walk and chart rule.
+Anchors may range over \(M\setminus\{0\}\), including the original
+kernel above the target; every nonzero final result below \(B\) lies in
+the required primitive coset. Retries preserve the best verified anchor
+and add their costs. No uniform exact-SVP runtime follows yet.
+
+A separate concrete quantum candidate is the
 [two-Babai character oscillator](CHARACTER_OSCILLATOR.md). It works on the
 original point labels, including nonfree modules. A primitive scalar
 character excludes zero without affine-support postselection. Taking the
@@ -28,7 +52,7 @@ fails a uniform bound, including on a growing promised nonfree family.
 
 The weaker active target is a verified contraction
 \[
-q(v)-B\le(1-1/\operatorname{poly}(D))(q(a)-B),\qquad v\in C.
+q(v)-B\le(1-1/\operatorname{poly}(D))(q(a)-B),\qquad v\in M\setminus\{0\}.
 \]
 Independent retries at each stored point make costs add; a quasipolynomial
 constructor would give a full primitive solver. The note proves the capped

@@ -343,12 +343,16 @@ recovery and precision reductions add no remaining obstacle.
 
 There is a weaker algorithmic target that does not require a successful
 Gaussian path, a spectral gap between different minima, or occupation
-selection. Let \(\kappa\ge2\) be an integer bounded by a polynomial in
+selection. Work on the fixed module \(M=K+\mathbb Z\delta\) from (5).
+Every nonzero point of \(M\) of energy at most \(B\) lies in \(C\),
+because the other additive coset is \(K\), whose nonzero minimum exceeds
+\(B\). Intermediate anchors need not remain in \(C\).
+Let \(\kappa\ge2\) be an integer bounded by a polynomial in
 \(D\). The missing constructor would take an actual known point
-\(a\in C\), \(q(a)>B\), and, on promised YES inputs, produce with
+\(a\in M\setminus\{0\}\), \(q(a)>B\), and, on promised YES inputs, produce with
 probability at least \(p>0\) a point \(v\) satisfying
 \[
- v\in C,\qquad
+ v\in M\setminus\{0\},\qquad
  0<q(v)\le B\quad\text{or}\quad
  q(v)-B\le(1-1/\kappa)(q(a)-B).
  \tag{18}
@@ -385,7 +389,8 @@ accepted contractions the positive excess would be smaller than one:
 \[
  q(a_T)-B\le(1-1/\kappa)^T(E_0-B)<1.
 \]
-Integrality therefore forces \(q(a_T)\le B\). In particular the required
+Integrality therefore forces \(q(a_T)\le B\), and the fixed kernel
+promise then gives \(a_T\in C\). In particular the required
 number is \(O(\kappa(\log B+\log D))\), polynomial in full input length.
 It is not generally \(O(\log D)\); the height-independent count in
 Section 3 belongs to the relative-temperature schedule.
@@ -420,7 +425,7 @@ a quasipolynomial bound.
 
 One sufficient two-output inequality is
 \[
- v_+,v_-\in C,\qquad
+ v_+,v_-\in M\setminus\{0\},\qquad
  q(v_+)+q(v_-)\le q(a)+\sqrt{Bq(a)}.
  \tag{23}
 \]
@@ -433,12 +438,22 @@ metrics. Coefficient rounding and scalar-orbit amplitude preparation
 alone do not establish (18) or (23).
 
 The [relative random-displacement lemma](RELATIVE_TILT_DESCENT.md) now
-gives an isolated improving closest point with probability greater than
+gives an isolated improving point of \(C\) with probability greater than
 \(3/4\), with \(q(v)<(q(a)+B)/2\). Its explicit quadratic margin also
 gives a sufficient normalized-Gaussian temperature. This proves a
 geometric descent target; the uniform cost of obtaining that closest
 point or normalized state is still missing. At late stages the required
 relative inverse temperature can grow like \(B/(q(a)-B)\).
+Its proof uses the anchor only through its known energy \(E>B\), so it
+continues to apply when the current anchor lies in \(M\setminus C\).
+
+The [finite two-reflection proposal](ANCHOR_GREEN_PROPOSAL.md) now
+supplies an explicit finite quantum trial, followed by ordinary point
+measurement and exact verification. A fixed walk-length law dominates
+the earlier weak-inverse proposal; no inverse postselection, character
+projection or normalized cold Gaussian is needed. Zero outcomes are
+rejected. Its general probability of a verified contraction in (18)
+is still unproved.
 
 **Current proof target.** Construct (18) at the stated total cost, or
 construct a direct short-mass transport meeting (15). These are alternative

@@ -12,7 +12,11 @@ Let \(C=\delta+K\subset V\), \(\dim V=D\), and assume
 \]
 The metric can be arbitrary. No free module basis is needed. In particular
 the lemma applies to every promised primitive YES input in this repository.
-For a known \(a\in C\), put \(E=q(a)>B\) and \(\Delta=E-B\).
+For a known point \(a\) of energy \(E=q(a)>B\), put \(\Delta=E-B\).
+Membership of \(a\) in \(C\) is unnecessary: the proof uses only the
+number \(E\). In the adaptive primitive solver, \(a\) may be any nonzero
+point of the fixed module \(M=K+\mathbb Z\delta\); the returned improving
+point in this lemma still belongs to \(C\).
 
 ## 1. Closest-point cells can be contracted without changing their label
 

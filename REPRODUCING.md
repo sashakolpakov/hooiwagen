@@ -182,3 +182,23 @@ The focused Lean audit proves the bounded-denominator precision gate for
 actual uniform integer features and degree-two/four tensor entries. The
 thermal packing estimate, frame construction and moment factory are not
 formalized in that file. Earlier global audit counts remain unchanged.
+
+
+## Certified nonfree Fourier/Riesz transition
+
+Install `python-flint==0.9.0`, then run:
+
+```sh
+python3 experiments/profile19_green_coupling.py
+```
+
+The replay verifies the cached dual basis by exact unimodularity,
+Gram--Schmidt and LLL inequalities; it does not rerun LLL. Rational
+zero classification and 512-bit Arb intervals certify Fourier couplings
+from an energy-23 anchor to an energy-19 minimum in the existing nonfree
+fixture. It computes a sufficient finite-grid exponent and joint block
+probability bounds without enumerating the grid. The fixture's minimum
+and primitive-kernel promises use the earlier certificates linked in
+its JSON report. A supplied shortest witness validates this transition;
+it is not a source for the proposed general quantum trial. No uniform
+descent or runtime bound follows from this single case.

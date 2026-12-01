@@ -12,7 +12,7 @@ An audited normal form preserves field rank and exact integer compatibility whil
 
 The [total-cost proof plan](TOTAL_COOLING_BOUND.md) now gives a coherent warm start and an \(O(\log D)\) relative-cooling schedule. The missing step is sufficient total short-vector mass. A verified adaptive descent would also suffice, with independent retries whose costs add.
 
-The current [character-oscillator candidate](CHARACTER_OSCILLATOR.md) has proved warm initialization, finite encoding and conditional simulation bounds. Quantitative transport to short vectors remains open.
+The [two-reflection proposal](ANCHOR_GREEN_PROPOSAL.md) starts from a known lattice point, measures every walk outcome, and retains verified improvements. Its fixed length distribution dominates the earlier inverse proposal. A finite nonfree \(23\to19\) transition is certified; the uniform hitting bound remains unproved. The separate [character oscillator](CHARACTER_OSCILLATOR.md) has proved warm initialization, finite encoding and conditional simulation bounds.
 
 Start with:
 
