@@ -23,6 +23,18 @@ $B\ge2\operatorname{covol}(L)^{2/\dim L}$. The remaining problem there
 is to use actual residual lengths or coset structure beyond determinant bounds.
 [Graph descent theorem](CONDUCTOR_GRAPH.md)
 
+A second fallback branches on saturated lower-field lines containing a short
+residual. It bounds the rank on every path by the initial rank plus
+$\log_2 n$. A classical direction search charges bounded residual lines across
+the entire tree at the unknown coefficient minimum. A dyadic parity
+test makes this count independent of point multiplicities. A second
+selector uses determinant bounds. A pair-coordinate version keeps every
+recursive call at rank one or two and charges the number of short pair
+directions, including auxiliary calls. Prescribing a boundary label at an arbitrary energy
+can encode NP-complete principal-ideal CVP even when the parent generator
+is already shortest. Searching near the original minimum remains the
+open operation. [Direction recursion](CONDUCTOR_DIRECTIONS.md) · [Prescribed response](PRESCRIBED_RESPONSE.md)
+
 At rank one an integral isometry inducing \(\zeta\mapsto-\zeta\) is
 detectable in polynomial time. The fixed child always contains a shortest
 vector at degrees \(n\ge4\), including the nonsplit dyadic case. Each
