@@ -109,3 +109,18 @@ focused check does not require the earlier workspace `.olean` files.
 It proves the reduced quartic 625-window theorem globally, rather than
 assuming an exact-CVP interface. Unit preprocessing and the general
 quantum runtime are separate claims.
+
+
+## Exact response-phase channel check
+
+```sh
+python3 experiments/response_phase_channel.py
+```
+
+This standard-library replay uses exact arithmetic in
+\(\mathbb Q[X]/(X^4-X^2+1)\) for the 18-element Pell period quotient.
+It checks character orthogonality, every tested phase's translation and
+correlation identities, all eight shortest projections, and 648 joint
+Bell/QFT probabilities with nonuniform amplitudes. The report preserves
+both joint and marginal statistics. It audits the specified finite
+channel; it is not a general quantum solver or a Lean circuit model.

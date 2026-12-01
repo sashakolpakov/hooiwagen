@@ -5,6 +5,23 @@ power-of-two cyclotomic rings, including nonfree modules and arbitrary
 input bases and invariant metrics. It is **unproved** in this workspace.
 No approximation theorem or finite support audit completes that target.
 
+Latest quantum-channel audit: [RESPONSE_QUANTUM_CHANNEL.md](RESPONSE_QUANTUM_CHANNEL.md)
+has an explicit preparation and Fourier calculation, with error
+\(\sqrt{\Delta/2}\), rather than an assumed hidden-shift oracle.
+Its phase-only Pell shift can be exact and still have the wrong energy.
+Independent phase-state Bell/QFT fusion has the classical shift marginal;
+keeping joint character information is outside that marginal claim.
+The [local Gauss note](QUANTUM_LOCAL_GAUSS_BOUNDARY.md) correctly proves
+only an intrinsic complete-invariant limitation, preserving the
+coordinate/window/gluing distinction. Both proofs pass audit.
+
+The remaining positive target is a GLOBAL energy-preserving operation:
+a common short-shift factory, exact implicit optimizer, or equivalent
+window/glue transformation with a quasipolynomial success/cost bound.
+Known periods and efficient value circuits are not that bound. Exact
+binary energy labeling avoids a numerical inverse-gap runtime, so
+precision by itself is not an additional blocker for those circuits.
+
 Latest response audit: the [diagonal and quartic arithmetic oracles](SYMBOLIC_RESPONSES.md)
 are explicit and checked, with no supplied CVP oracle. The quartic window
 has a focused Lean global-correctness proof under just its actual reduced

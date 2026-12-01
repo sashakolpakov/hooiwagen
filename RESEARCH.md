@@ -1,3 +1,26 @@
+The first explicit phase-only quantum candidate has now been tested and
+its missing information identified. [RESPONSE_QUANTUM_CHANNEL.md](RESPONSE_QUANTUM_CHANNEL.md)
+derives the phase/Fourier channel and its actual nonuniform label law.
+In the exact Pell example it has a known shift of minimum lift energy
+\(A_t>1\), while the true minimum is one; short-shift alignment and
+near-uniform labels cannot both hold there. The
+[exact replay](experiments/response_phase_channel.json) uses
+\(\mathbb Q(\zeta_{12})\) arithmetic and checks 648 Bell/QFT joint
+probabilities. Its shift marginal is exactly the classical convolution,
+while joint character statistics retain phase information. This is a
+specific channel audit, not a quantum-algorithm lower bound.
+
+The [complete local Gauss boundary](QUANTUM_LOCAL_GAUSS_BOUNDARY.md)
+gives two promised rank-one inputs, \(R_{32}\) and the certified
+nonfree ideal, with identical intrinsic complete finite quadratic-module
+invariants but minima one and three. Coordinate-labeled circuits and
+global windows are explicitly outside that conclusion. Exact binary
+phase/energy computation is polynomial in bit length even at large
+numerical energies; it supplies no favorable window overlap. The
+critical missing operation must preserve global energy/window or
+equivalent gluing, select a short representative, and prove its
+normalization or exact-search cost.
+
 The next tower operation is now executable on explicit child classes:
 [symbolic periodic responses](SYMBOLIC_RESPONSES.md). Diagonal children
 with any binary syndrome use \(O(d2^r)\) exact floor/min-plus operations.

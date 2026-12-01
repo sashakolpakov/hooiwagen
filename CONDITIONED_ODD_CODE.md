@@ -162,6 +162,14 @@ length of \(B\). Exact rational comparison still has polynomial bit
 cost. A quantum spectral or filtering argument must account for this
 spacing; no efficient energy amplification follows from (8).
 
+In an explicit arithmetic model, exact value and threshold circuits
+can instead avoid a numerical inverse-gap cost: the original integral
+quadratic form and rational scaling can be evaluated with polynomial
+bit arithmetic. The [phase-circuit ledger](QUANTUM_LOCAL_GAUSS_BOUNDARY.md)
+makes this distinction explicit. That removes binary precision as an
+independent obstacle for those arithmetic circuits; it supplies no
+low-energy overlap or general minimum-finding bound.
+
 ## Scalar equivariance and the remaining algorithmic problem
 
 For an orbit block with coordinates
