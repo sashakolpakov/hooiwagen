@@ -1,5 +1,9 @@
 ## Exact block search and the remaining congruence
 
+For any modulus \(M\), set \(H=|L\bmod M|\) and take a certified upper bound \(U\ge\mu(L:M)\) in the coefficient metric. If \(H^{4U}\le2^n\), then \(\mu(L)=M^2\mu(L:M)\) and scaling a minimizer recovers the vector. Smith arithmetic checks the criterion even for composite moduli. The split-prime ideal with a single forbidden evaluation survives every such test. [Scalar division](ORBIT_PROJECTION_BOUND.md)
+
+On that ideal, tensor phase states prepare the uniform ordered-word state with any prescribed residue in quasipolynomial time at length \(O(n^2)\). Its centered energy is \(\Theta(n^2)\). A linear-length signed walk, conditioned on zero residue, contains every minimum in its support and has constant probability of a nonzero vector of squared length at most \(n/4+1\). Efficient preparation at this length and a useful probability at the actual minimum are open. The current exact search bound here is \(2^{0.215n+o(n)}\operatorname{poly}(S)\) with polynomial space. [Construction, energy estimates and total cost](AFFINE_PHASE_BRIDGE.md)
+
 For a full coefficient submodule of ring rank \(r\), choose \(m\mid n\) and compute the residual index \(\Delta_m\) after imposing the common block projection and the dyadic divisibility of each row. The algorithm tabulates each block's minimum energy for a specified vector of parity bits, additive syndrome and nonzero flag. Below the midpoint of the divisibility hierarchy, a pair of blocks contributes its binary sum. Above the midpoint, the blocks must agree. The syndromes add in both cases. This leaves one problem of half the length per step. Backtracking recovers a shortest vector.
 
 Exact coefficient SVP and rational-target CVP take

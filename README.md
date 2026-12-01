@@ -1,35 +1,30 @@
 # hooiwagen
 
-Research toward a uniform quasipolynomial quantum algorithm for **worst-case exact Euclidean SVP** over power-of-two cyclotomic rings, at fixed ring rank, including nonfree modules and arbitrary invariant integral metrics.
+Research toward a uniform quasipolynomial quantum algorithm for **worst-case exact Euclidean SVP** at fixed rank over power-of-two cyclotomic rings, including nonfree modules and arbitrary invariant integral metrics.
 
-**The full uniform algorithm remains unproved.**
+**The full uniform algorithm remains unproved.** [Coefficient reduction](COEFFICIENT_REDUCTION.md) preserves exact minimizers.
 
-[Ramified block transfer](RAMIFIED_BLOCK_TRANSFER.md) gives an exact deterministic classical solver for coefficient SVP and rational-target CVP. For block degree \(m\mid n\), its bound is
-
+[Ramified block transfer](RAMIFIED_BLOCK_TRANSFER.md) proves deterministic coefficient SVP/CVP with total cost
 \[
-(n/m)4^{O(r)}\Delta_m^4\,2^{O(rm)}\operatorname{poly}(S),
+ (n/m)4^{O(r)}\Delta_m^4\,2^{O(rm)}\operatorname{poly}(S).
 \]
+Here \(\Delta_m\) is a computable residual index. When \(\Delta_m=1\) and \(m\ge2\), ordinary SVP reduces to one block. This yields polynomial and \(n^{O(\log^*n)}\) algorithms on constructible indecomposable families with unbounded minimum-to-determinant ratios. [Split-prime descent](SPLIT_PRIME_DESCENT.md) strengthens the index bound.
 
-where \(\Delta_m\) is the computable residual index after block and ramification constraints. Polylogarithmic \(m\) and \(\log\Delta_m\) give quasipolynomial time at fixed rank. When \(\Delta_m=1\) and \(m\ge2\), a single block contains a shortest vector. This gives \(n^{O(\log^*n)}\) total time on explicitly constructible indecomposable rank-one families with \(\mu/g=\Omega(\log n\,\log^* n)\), where \(\mu\) is minimum squared length and \(g=(\det G)^{1/n}\). A remaining rank-one case asks for a minimum-length relation modulo one exponentially large split prime.
+[Orbit projection](ORBIT_PROJECTION_BOUND.md) proves a factorization-free scalar-division certificate for every modulus and rank. Its criterion can be checked from an integer basis and an upper bound for the child minimum.
 
-A large odd prime can also be removed when the allowed Fourier coordinates modulo that prime are sufficiently few. A block-energy inequality then certifies that a shortest vector is divisible by the prime. [Split-prime descent](SPLIT_PRIME_DESCENT.md)
+[Affine phase bridge](AFFINE_PHASE_BRIDGE.md) gives quasipolynomial preparation of prescribed-syndrome long-word states, with ideal centered energy \(\Theta(n^2)\). It also proves a **total** \(2^{0.215n+o(n)}\operatorname{poly}(S)\) quantum exact-search bound on the native one-prime family. Quasipolynomial short-state preparation and a minimum-mass guarantee remain open.
 
-[Binary](BINARY_FORM_DESCENT.md) and [mixed-form descent](MIXED_FORM_DESCENT.md) separately give a quasipolynomial quantum rank-one solver for fixed \(\mu/g<\sqrt e\,\exp(2^{-40})\). [Wide-conductor search](WIDE_CONDUCTOR_SEARCH.md) has a conditional bound requiring control of its auxiliary lists.
-
-[Lean](lean/RamifiedBlockTransfer.lean) checks the repeated-root identities and the energy argument for single-block descent. The [exact replay](experiments/ramified_block_transfer.py) implements syndrome DP with backtracking and compares it with brute force. The note proves the algorithm and its total running time.
+[Binary](BINARY_FORM_DESCENT.md) and [mixed-form descent](MIXED_FORM_DESCENT.md) give separate constant-ratio rank-one solvers. [Wide-conductor search](WIDE_CONDUCTOR_SEARCH.md) remains conditional.
 
 ## Research and replay
 
-- [Research map and current gaps](RESEARCH.md)
-- [Published theorem scope](PUBLISHED_BOUNDARY.md)
-- [Coefficient reduction](COEFFICIENT_REDUCTION.md)
-- [Reproduction instructions](REPRODUCING.md)
+[Research map](RESEARCH.md) · [Theorem scope](PUBLISHED_BOUNDARY.md) · [Reproduction instructions](REPRODUCING.md)
 
-To replay the checks with the pinned Lean dependencies, run
+Replay the checks with the pinned dependencies.
 
 ```sh
-python3 lean/check.py RamifiedBlockTransfer.lean
+python3 lean/check.py RamifiedBlockTransfer.lean OrbitProjectionBound.lean AffinePhaseBridge.lean
 python3 experiments/ramified_block_transfer.py
 ```
 
-Each note distinguishes mathematical proofs, finite experiments, Lean-checked statements, and remaining assumptions.
+Notes distinguish mathematical proofs, Lean checks, and finite replays.
