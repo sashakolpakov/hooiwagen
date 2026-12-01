@@ -1,4 +1,26 @@
-The active user-directed path is now
+There is now a constructive polynomial odd-covector pool. The
+[Gaussian strip theorem](DUAL_GAUSSIAN_POOL.md), independently audited,
+uses a positive Fourier minorant and a near-period fiber argument to
+give inverse-polynomial violation mass on every point of a forbidden
+ellipsoid. VC epsilon nets yield polynomially many constraints and
+polynomial coefficient bit lengths. The
+[sampler bridge](GAUSSIAN_POOL_SAMPLER.md) invokes the released shifted
+Gaussian algorithm on a rational dual module at fixed ring rank, with
+the required width and statistical error explicitly bounded. This
+closes the pool-construction obligation; it does not solve the resulting
+nonconvex feasibility problem or prove a low-degree SOS bound.
+
+The [independent Socratic SOS audit](GAUSSIAN_POOL_SOS_BOUNDARY.md)
+also gives an important compatibility boundary: the raw wide exact
+Gaussian pool, with overwhelming probability, needs linear-degree
+refutations even in its full preordering. A real spherical moment
+functional proves this for arbitrary Gram representations and products
+of the sampled constraints. The geometric pool remains a correct
+finite feasibility reduction. A low-degree solver cannot be inferred
+from coverage; structured constraint enrichment or another decision
+representation is a new required operation, not an assumed repair.
+
+The active user-directed path is
 [tensor/Galois splitting](TENSOR_QUANTUM_SPLIT.md), with the full
 [trace-preserving tensor algebra](TENSOR_ETALE_TRACE.md).
 The coefficient splitting is an explicit QFT-based unitary; its integral
@@ -12,9 +34,11 @@ promise. The exact decision algorithm remains unconstructed.
 The [tensor certificate route](TENSOR_CERTIFICATE_ROUTE.md) specifies
 an exact integral symmetric lift preserving \(q(v)^k\), and an
 unquantified finite sum-of-squares hierarchy for the primitive value.
-The remaining theorem must bound its degree, constructible constraint
-pool, coefficient sizes and numerical conditioning using fixed ring
-rank. Existence of some finite certificate does not supply those bounds.
+For a suitably specified enriched or different construction, the
+remaining theorem must bound SOS degree, certificate coefficient
+sizes and numerical conditioning using fixed ring rank. Existence of
+some finite certificate does not supply those bounds. The constraint
+pool itself is now constructed by the Gaussian theorem above.
 
 The independent [architect review](ARCHITECT_REVIEW.md) confirms that
 the critical step remains a new theorem using fixed ring rank. It

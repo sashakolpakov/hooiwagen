@@ -8,7 +8,7 @@ Research toward a uniform quasipolynomial quantum algorithm for **worst-case exa
 
 The tensor construction preserves powers of the original trace energy. An explicit QFT-based unitary splits its Galois components while retaining integral compatibility congruences. This operation does not prepare an unknown shortest-vector state.
 
-A mathematical decision-to-search reduction recovers a shortest primitive-coset vector from a future exact decision algorithm, preserving the field, rank bound, and kernel promise. The current decision approach uses tensor and sum-of-squares certificates. Its missing ingredient is a quantitative theorem controlling degree, constraint generation, coefficient sizes, and conditioning using fixed ring rank. The restricted fixed-Gram odd-product cone already has a trace obstruction; broader SOS formulations remain open.
+A mathematical decision-to-search reduction recovers a shortest primitive-coset vector from a future exact decision algorithm, preserving the field, rank bound, and kernel promise. A Gaussian/VC construction supplies a polynomial-size constraint pool. Its raw form has a linear SOS-degree obstruction, even with constraint products. The next step needs structured constraint selection or another effective decision method using fixed ring rank; no such method is proved here.
 
 Start with:
 
@@ -17,7 +17,7 @@ Start with:
 - [Decision-to-search reduction](PRIMITIVE_VALUE_RECOVERY.md)
 - [Tensor/QFT splitting](TENSOR_QUANTUM_SPLIT.md)
 - [Tensor and SOS certificate route](TENSOR_CERTIFICATE_ROUTE.md)
-- [Product-cone trace obstruction](TENSOR_PRODUCT_TRACE_BOUND.md)
+- [Gaussian pool and its SOS boundary](GAUSSIAN_POOL_SOS_BOUNDARY.md)
 - [Published theorem scope and pinned setup](PUBLISHED_BOUNDARY.md)
 
 ## Replay

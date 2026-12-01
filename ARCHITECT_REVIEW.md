@@ -5,6 +5,17 @@ power-of-two cyclotomic rings, including nonfree modules and arbitrary
 input bases and invariant metrics. It is **unproved** in this workspace.
 No approximation theorem or finite support audit completes that target.
 
+Latest audited progress: [Gaussian pool generation](GAUSSIAN_POOL_SAMPLER.md)
+now supplies polynomially many valid covectors with polynomial bit size
+in quasipolynomial quantum time. This is a finite real-feasibility
+reduction. A separate [real moment obstruction](GAUSSIAN_POOL_SOS_BOUNDARY.md),
+from the independent Socratic discussion and its architect-reviewed
+extensions, proves that the unaugmented wide exact pool need not admit
+polylogarithmic-degree refutations even in the full preordering.
+Consequently a successful tensor decision algorithm needs an explicit
+new selection/representation theorem; Gaussian coverage alone is not
+that theorem. Neither result refutes the full exact-SVP objective.
+
 The critical dependency is still
 
 \[

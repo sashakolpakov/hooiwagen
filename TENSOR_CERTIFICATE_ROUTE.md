@@ -7,6 +7,16 @@ reduction are mathematical arguments; the required quasipolynomial
 completeness bound is **not proved**. No Lean or full-algorithm claim is
 made here.
 
+Current boundary: the independently reviewed
+[raw Gaussian-pool obstruction](GAUSSIAN_POOL_SOS_BOUNDARY.md) shows
+that the unaugmented wide iid pool can require linear refutation degree
+even for the full preordering, including arbitrary Gram freedom and
+products of constraints. This does not invalidate its geometric cover
+or the sampler reduction. It does invalidate a polylogarithmic-degree
+claim for that raw pool. A positive continuation must specify a new
+structured constraint-selection operation or a different effective
+decision representation; adding products alone is insufficient.
+
 Let \(L=\mathbb Z^D\), \(D=rn\), with positive integral invariant
 metric \(q(x)=x^{\mathsf T}Gx\). Put
 \(K=(1-J)L\), \(C=\delta+K\ne K\), and assume
@@ -147,14 +157,23 @@ not give the quantitative theorem needed for the algorithm.
 
 The remaining obligations for the full target are all quantitative:
 
-1. Construct the finite covector pool uniformly on every input, in
-   quasipolynomial time, or supply a separation procedure of that cost.
-   An implicit search over all odd covectors can hide another SVP.
+1. **Closed by the Gaussian-pool construction:**
+   [DUAL_GAUSSIAN_POOL.md](DUAL_GAUSSIAN_POOL.md) gives uniform strip
+   mass and VC sampling; [GAUSSIAN_POOL_SAMPLER.md](GAUSSIAN_POOL_SAMPLER.md)
+   matches the released shifted sampler and constructs a polynomial-size,
+   polynomial-bit pool in quasipolynomial quantum time at fixed rank.
+   YES instances retain every actual coset point; NO instances have
+   no real feasible point with high probability. These are mathematical
+   proofs, independently reviewed, not new Lean code.
 2. Prove a degree bound \(k\le(\log(s+2))^{O_r(1)}\), where \(s\)
    is the full input bit length, for (8) or another specified sound
    hierarchy. This bound must exploit fixed ring rank and the primitive
-   promise; no such bound follows from generic compactness.
-3. Bound pool size and all coefficient bit lengths by
+   promise; no such bound follows from generic compactness. For the
+   unaugmented ideal wide Gaussian pool this bound is false, even after
+   replacing the quadratic module by its full preordering. An enriched
+   or different construction must therefore be specified first.
+3. Pool size and covector bit lengths are now polynomially bounded.
+   Bound the **SOS certificate** coefficient bit lengths by
    \(\exp((\log(s+2))^{O_r(1)})\). Rational certificate existence
    alone gives no such bounds.
 4. Give a certificate-finding algorithm with that runtime, including
