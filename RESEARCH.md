@@ -1,4 +1,23 @@
-The current critical path is the [total cooling and descent bound](TOTAL_COOLING_BOUND.md).
+The current concrete quantum candidate is the
+[two-Babai character oscillator](CHARACTER_OSCILLATOR.md). It works on the
+original point labels, including nonfree modules. A primitive scalar
+character excludes zero without affine-support postselection. Taking the
+minimum of at most \(4n\) Babai charts gives a bounded, exactly invariant
+kinetic operator with explicit radial contraction and convex sublevel
+geometry. The [odd-sector coercivity theorem](OSCILLATOR_CELL_COERCIVITY.md)
+uses that geometry without paying for tiny chart intersections.
+
+The [warm-band](OSCILLATOR_WARM_BAND.md),
+[finite-grid](OSCILLATOR_FINITE_GRID.md), and
+[conditional transport](OSCILLATOR_TRANSPORT.md) proofs now account for
+initialization, aliases, numerical height, and Hamiltonian simulation.
+The remaining theorem must bound actual short-vector mass after transport
+for this particular chart potential. Positivity and local quadratic
+behavior alone do not prove it, and a fixed band cut can encounter harmless
+warm or final degeneracies. No uniform exact-SVP runtime follows yet.
+
+The [total cooling and descent bound](TOTAL_COOLING_BOUND.md) is an
+alternative critical-path formulation.
 An exact determinant cutoff preserves every possible short vector and the
 primitive promise. A computed short integer basis supplies a coherent warm
 Gaussian with constant preparation success. Only \(O(\log D)\) width stages
