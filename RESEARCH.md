@@ -14,6 +14,8 @@ At odd primes one can impose a zero syndrome or enumerate allowed block tuples. 
 
 One remaining rank-one instance already has ordinary coefficient energy and a single equation \(f(\omega)=0\bmod p\). For almost all split primes \(2^{n/4}\le p<2^{n/4+1}\), its minimum is between \(n/64\) and \(n/4+1\), and every proper block size gives \(\Delta_m=p\). A uniform solver must recover a minimum-length relation on these inputs. [One-prime proof](RAMIFIED_BLOCK_TRANSFER.md#a-single-congruence-with-linear-minimum)
 
+On that one-equation instance, take the largest dyadic \(m\) with \((9B)^m\le p^2\), for \(B=n/4+1\). The child prime ideal admits unique decoding up to \(B\) using the released determinant-scale decoder. A residue query thus returns its short block and energy in quasipolynomial time. The remaining search has \(O(\log n)\) residue variables, one linear equation over \(\mathbb F_p\), and exact local costs. Simple postselection on the uniform coefficient ball has exponentially small mass for almost all such primes. [Reduction and quantum state preparation](SPLIT_PRIME_DESCENT.md#the-single-forbidden-root-as-a-sum-of-logarithmically-many-residues)
+
 Lean checks the dyadic polynomial splitting, both divisibility cases, and coefficient and Hamming-weight identities. The Python implementation checks the finite-table recurrence with witness recovery against 120 exhaustive instances. It independently verifies a rank-two minimum of \(6\) over all 6,865 points in the winning integer ball. [Lean lemmas](lean/RamifiedBlockTransfer.lean) · [Exact replay](experiments/ramified_block_transfer.py)
 
 ## Form descent
