@@ -1,4 +1,36 @@
-The newest arithmetic algorithm is
+Every integral fixed-rank instance now reduces in deterministic polynomial
+time to a single full submodule of the same \(R^r\), with ordinary coefficient
+length. Integer energy spacing makes every returned minimizer exact in the
+original metric. A classical dynamic program then solves the resulting
+instance in \(f(r)\operatorname{poly}(S)(1+W(\mu))^2\) time. Here
+\(W(\mu)\) counts attainable boundary cosets in the largest table at the
+unknown minimum. The proof pays for neither the full quotient nor the product
+of table sizes along the tower. A polynomial-height rank-one family has
+\(W(\mu)\ge2^{n/2}\), so the unrestricted goal requires a way to handle
+large tables, a better choice of coefficient model, or an independent solver.
+[Coefficient reduction](COEFFICIENT_REDUCTION.md) · [Exact table algorithm](COEFFICIENT_TREE.md)
+
+One way through a large table uses the scalar action on its boundary
+quotient. At any fixed rank, lift the action to a child endomorphism $U$.
+Two residuals in the child kernel either identify an actual graph containing
+the candidate, or give a certified lower bound on its energy. At rank one
+the determinant of two vectors gives a version for arbitrary rational
+directions. The test proves exact descent on the family where both table
+width and content slack grow superpolylogarithmically. A single-child
+fallback keeps all short residuals in a canonical submodule. Its rank
+necessarily doubles at each level on unchanged semistable inputs with
+$B\ge2\operatorname{covol}(L)^{2/\dim L}$. The remaining problem there
+is to use actual residual lengths or coset structure beyond determinant bounds.
+[Graph descent theorem](CONDUCTOR_GRAPH.md)
+
+At rank one an integral isometry inducing \(\zeta\mapsto-\zeta\) is
+detectable in polynomial time. The fixed child always contains a shortest
+vector at degrees \(n\ge4\), including the nonsplit dyadic case. Each
+successful edge halves the field degree and at least halves the raw
+polarization slack. The Lean proofs cover integer-gap lifting and both
+split and glued extraction. [Conductor descent](CONDUCTOR_FOLD.md)
+
+A complementary arithmetic algorithm uses
 [polarization decoding with bounded Hermitian content slack](POLARIZATION_DECODING.md).
 For every fixed ring rank, including nonfree modules, it solves exact
 bounded SVP in quasipolynomial time when
@@ -28,8 +60,8 @@ The dual basis is cached and exactly rechecked; no LLL rerun or grid
 enumeration is needed. This is one positive transition, not a uniform
 complexity theorem.
 
-The critical missing theorem is a uniform probability of verified
-original-energy contraction for this actual walk and chart rule.
+For the walk, the missing theorem is a uniform probability of verified
+original-energy contraction for its actual chart rule.
 Anchors may range over \(M\setminus\{0\}\), including the original
 kernel above the target; every nonzero final result below \(B\) lies in
 the required primitive coset. Retries preserve the best verified anchor

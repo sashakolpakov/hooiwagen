@@ -6,7 +6,7 @@ Research toward a uniform quasipolynomial quantum algorithm for **worst-case exa
 
 ## Current approach
 
-The tensor construction preserves powers of the original trace energy. An explicit QFT-based unitary splits its Galois components while retaining integral compatibility congruences. This operation does not prepare an unknown shortest-vector state.
+Every input reduces to one coefficient-norm submodule of the same ring rank. A classical algorithm solves it in time polynomial in the input length and the number of attainable cosets in its largest table at the minimum. This number can grow exponentially. At rank one, a detectable conductor isometry gives an exact degree-halving step. [Reduction](COEFFICIENT_REDUCTION.md) · [Coset algorithm](COEFFICIENT_TREE.md) · [Conductor fold](CONDUCTOR_FOLD.md)
 
 An audited normal form preserves field rank and exact integer compatibility while bounding the ambient metric condition by 101. [Ramified shell search](RAMIFIED_SHELL.md) solves a certified class of strongly coupled primitive problems, including nonfree modules. Lean proves exact transport and the search equivalence. [Robust moment recovery](ROBUST_MOMENT_RECOVERY.md) needs only noisy bounded finite-temperature expectations; Lean verifies its precision threshold. Producing those normalized expectations in an occupied minimum coset remains open. Decision-to-search supplies recovery once decision is solved.
 

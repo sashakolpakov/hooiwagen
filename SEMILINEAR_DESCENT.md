@@ -1,3 +1,8 @@
+An integral isometry inducing the conductor involution can now be detected
+at rank one. At degree at least four its fixed child necessarily attains
+the original minimum. Nonintegral rational involutions still require a
+selection argument. [Exact conductor fold and total bound](CONDUCTOR_FOLD.md)
+
 There is an exact scalar-descent operation using a rational semilinear
 involution. Constructing its eigensublattice does not double module rank.
 The open problem is selecting a quasipolynomial-size computable family
