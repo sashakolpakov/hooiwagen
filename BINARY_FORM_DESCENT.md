@@ -72,3 +72,16 @@ The same \(P\) vanishes identically on every saturated \(O\)-line \(C\) with \(g
 Take \(L=(b+\zeta+\zeta^2)R_n\) with coefficient length, \(b=\lfloor n^{1/4}\rfloor\ge12\). Multiplication by the displayed generator has least singular value at least \(b-2\). Its squared norm is \(b^2+2<2(b-2)^2\), so only signed monomial multipliers give a minimum. Moreover \(g(L)\ge(b-2)^2\) and \((b^2+2)/(b-2)^2\le3/2\). The theorem works from the integral Gram and action, including in the rank-two presentation obtained by restricting scalars once. This is the family on which the earlier projection had \(\binom{n/4}{\Theta(\sqrt n)}\) feasible directions at the true minimum. [Projected-direction example](CONDUCTOR_DIRECTIONS.md)
 
 There are polynomial-height rank-one families with \(\mu/g(L)=\Omega(n)\). Their shortest directions remain outside the guarantee (3). The Lean file verifies the norm gate and transfer of witnesses to line intersections. The auxiliary-module construction, determinant identity and running-time proof above are mathematical arguments. [Dense family](ODD_DUAL_TRANSFERENCE_BOUNDARY.md) · [Lean lemmas](lean/BinaryFormDescent.lean)
+
+## Why increasing the conductor jump alone does not cover the dense family
+
+Restrict rank one across an edge of degree \(b\) and use the full space of ordinary homogeneous forms of degree \(d\) in \(b\) variables. Its field rank is \(N=\binom{b+d-1}{d}\). In the Bombieri metric the degree-normalized determinant gain is
+
+\[
+ T_{b,d}=\left(\prod_{|\alpha|=d}\binom d{\alpha_1,\ldots,\alpha_b}\right)^{1/(dN)}
+        \le \min(b,(d!)^{1/d})\le\min(b,d).
+\]
+
+The determinant computation is the monomial computation (2) with \(b\) indices. Each multinomial is at most \(d!\), and their sum is \(b^d\). Even granting a returned form of length \(\operatorname{nd}(M_d)\), the sufficient strict norm test based on this total determinant requires \(B/g<T_{b,d}\). Let \(k=\min(b-1,d)\). Then \(N\ge\binom{2k}{k}\ge2^k\). Thus requiring \(B/g=\Omega(n)\) from this test forces **exponential auxiliary rank**. Keeping \(N\) polylogarithmic in \(n\) limits this determinant gain to \(O(\log\log(n+2))\).
+
+There is also a direct check on scalar extension as a way to improve the input ratio. If a new rank-one cyclotomic lattice \(L'\) contains an isometric copy of \(L\) and preserves \(\mu\), semistability gives \(g(L')\le g(L)\), hence \(\mu/g(L')\ge\mu/g(L)\). The computational gain above comes from applying the quantum short-vector subroutine to *functions on* \(L\). A structured space of functions can have a smaller first normalized determinant, and a constraint on their evaluations can improve the metric. [An example using conjugate evaluations](MIXED_FORM_DESCENT.md)

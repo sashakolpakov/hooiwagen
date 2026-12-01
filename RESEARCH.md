@@ -8,6 +8,15 @@ every child. This also solves the rank-two projection example below.
 The general rank-one case includes \(\mu/g=\Omega(n)\).
 [Binary-form descent](BINARY_FORM_DESCENT.md)
 
+At rank one, coupling the form to its complex conjugate extends the
+guarantee to every fixed rational \(c<\sqrt e\,\exp(2^{-40})\).
+Hasse coefficients cut the low-multiplicity zero curves to finitely
+many points. The other curves miss a computable spherical cap at
+every embedding, allowing an ordinary binary form to finish the cut.
+The larger mixed determinant base \((4e)^{1/3}\) governs the first
+form construction. The stated smaller threshold includes recovery
+and all recursive costs. [Mixed-form descent](MIXED_FORM_DESCENT.md)
+
 A larger conductor drop gives depth \(O(\log^* n)\). It searches with
 exact line exclusions and uses interpolation to avoid a Cartesian
 product of projected lists. Its \(n^{O_r(\log^* n)}\operatorname{poly}(S)\)
