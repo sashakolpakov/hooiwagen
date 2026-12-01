@@ -201,3 +201,37 @@ and a polynomial radius do not alone supply that method.
 This normal form avoids the central-strip SOS obstruction by retaining
 exact integer levels. It does not refute that obstruction or establish
 the desired exact-SVP theorem. No new Lean formalization is claimed.
+
+## Optional smaller ambient ring rank
+
+The audited frame and generation bounds also permit trading constant
+conditioning for polynomial conditioning. The
+[small-seed frame](GAUSSIAN_ORBIT_FRAME.md) uses \(m=2r+2\) seeds and
+supplies rational bounds \(\alpha G\preceq U^{\mathsf T}U\preceq\beta G\)
+with \(\beta/\alpha<2^{26}D^4\), where
+\(\alpha=ns^2t^2/64\) and \(t=1/(100D)\).
+The [odd-prime generation refinement](EXACT_PARITY_MODULE_GENERATION.md)
+needs only \(p=O(r+\log(S+2)/\log n)\) seeds at fixed confidence.
+
+Put \(\eta=pn s^2DT^2\). Choose the least positive odd \(h\) with
+\(h^2\alpha\ge\eta\), and use the same stacked map
+\(A=\begin{pmatrix}hU\\E\end{pmatrix}\).
+Its frame ratio is at most \(1+\beta/\alpha\).
+Set \(\gamma=h^2\alpha\), and construct \(Q\) by (6).
+Then its condition is polynomial in \(D\), and
+
+\[
+H=\gamma B\le (2\eta+8\alpha)B
+=2pn a^2DT^2+\frac{na^2t^2}{8}.
+\]
+
+The ambient ring rank is now
+\(O(r+\log(S+2)/\log n)\), bounded for fixed \(r\) when
+\(S\) is polynomial in \(n\). Exact HNF and frame certificates
+still give failure detection, so independent constant-confidence
+attempts amplify reliability without enlarging the accepted output.
+
+The [canonical scalar restoration](CANONICAL_CONDITIONED_MODULE.md)
+identifies this code with a saturated primitive module too; its scalar
+metric distortion adds at most a factor \(n^2\). These quantitative
+rank and conditioning bounds do not yet solve its low-energy search.

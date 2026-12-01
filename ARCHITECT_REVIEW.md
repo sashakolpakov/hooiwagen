@@ -5,6 +5,20 @@ power-of-two cyclotomic rings, including nonfree modules and arbitrary
 input bases and invariant metrics. It is **unproved** in this workspace.
 No approximation theorem or finite support audit completes that target.
 
+Latest constructive algorithm audit: [block-energy pruning](BLOCK_ENERGY_PRUNING.md)
+provides exact promised search when a suitable comparison to actual
+integral coordinate blocks is certified. The support theorem and
+LLL/guarded-enumeration complexity are checked. This is not a universal
+constructor; the rank-one primal/dual family excludes a uniformly
+polylogarithmic block-size/comparison pair.
+
+The [canonical scalar interface](CANONICAL_CONDITIONED_MODULE.md),
+strengthened odd-prime seed bound, and O(r)-seed polynomial-condition
+frame also pass audit. The scalar transport now has a focused Lean
+check under its explicit subgroup and odd-anchor hypotheses. The
+remaining full-scope target is constructive low-energy response
+compression or another quantum optimizer, retaining the exact promise.
+
 Latest audited positive progress: the [conditioned exact odd-code form](CONDITIONED_ODD_CODE.md)
 retains field rank and exact integer levels while bounding the ambient
 energy condition number by 101 and its numerical search radius by a
@@ -22,6 +36,33 @@ cannot follow just by selecting shorter covectors. Exact odd-integer
 equalities are a different representation. The next constructive task
 is quantum low-energy search in the invariant rational code subspace;
 its integer compatibility remains explicit.
+The concrete next proof target is low-energy arithmetic response
+compression. In one real block decomposition
+
+\[
+q(a,b)=a^{\mathsf T}Aa+2a^{\mathsf T}Cb+b^{\mathsf T}Db,
+\]
+
+eliminating an integral child coset \(\mathcal C_a\) gives
+
+\[
+b^{\mathsf T}(D-C^{\mathsf T}A^{-1}C)b
++\operatorname{dist}_{A}(-A^{-1}Cb,\mathcal C_a)^2.
+\]
+
+A proof must construct a quasipolynomial description of the low-energy
+response, including its affine gluing information, and keep that bound
+under merges. Assuming that the distance term can already be evaluated
+efficiently would introduce an unconstructed exact-CVP oracle. A min-plus
+response algorithm would avoid a Gibbs normalization and the tiny energy
+spacing, but its arithmetic compression has not been established.
+
+Full-rank coefficient interfaces alone do not refute energy pruning.
+For example \(3I+J+J^{\mathsf T}\) has a full-rank even/odd cross
+block, but at its primitive threshold three the only active vectors are
+\(\pm e_i\). The unresolved question is energy-sensitive compression,
+not just the rank of that cross block.
+
 The critical dependency is still
 
 \[

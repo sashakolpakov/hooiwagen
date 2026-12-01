@@ -64,3 +64,29 @@ independent Comparator/nanoda replay was not performed.
 Most research statements are mathematical arguments accompanied by
 exact-arithmetic certificates. Consult each note and JSON report for
 its dependencies, supplied verification witnesses and unproved steps.
+
+## Focused canonical-code audit
+
+After the established Lean 4.35.0 dependencies have been built with
+`python3 lean/check.py`, run:
+
+```sh
+python3 lean/check_canonical_code.py
+```
+
+This compiles `CanonicalCode.lean`, checks all 16 named statements and
+prints their axiom dependencies. Its JSON report explicitly excludes
+the analytic frame, rational-subspace instantiation and optimizer. It
+is separate from the earlier global audit; the earlier counts have
+not been silently increased.
+
+The exact subclass solver is independently replayable with Python's
+standard library:
+
+```sh
+python3 experiments/block_energy_pruning.py
+```
+
+It checks eight YES/NO inputs, exact sphere endpoints, singular PSD
+comparisons, an enormous within-block shear, and the unpromised-input
+runtime guard. The replay's scope is the certified block class.

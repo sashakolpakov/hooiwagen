@@ -1,3 +1,32 @@
+A constructive exact subclass solver is now proved and implemented:
+[block energy pruning](BLOCK_ENERGY_PRUNING.md). For a certified block
+comparison in an actual integral basis, the primitive quotient and
+strict gap bound the number of active blocks by
+\(t=r+(r+1)(\lceil\kappa\rceil-1)\). Exact LLL and guarded sphere
+enumeration give runtime
+\((M+1)^t2^{O((ht)^2)}\operatorname{poly}(S,D)\), independent of
+numerical coefficient height outside polynomial bit costs. The
+[replay](experiments/block_energy_pruning.json) includes eight YES/NO
+cases and a 100-bit within-block shear. This is an actual promised
+solver on a certified class, not the general algorithm. The same note
+proves that a universal polylogarithmic block comparison is unavailable;
+the general route still needs a different energy-response compression.
+
+The [canonical scalar restoration](CANONICAL_CONDITIONED_MODULE.md)
+now gives an exact primitive interface for the conditioned code:
+\(u=(\pi/2)y\), \(I=W_F\cap R^b=(\pi/2)A(L)\), and
+\(u\in u_0+\pi I\). Its algebraic core has a separate
+[Lean formalization](lean/CanonicalCode.lean) and
+[focused audit](lean/canonical_code_audit.json). The rational-subspace
+instantiation, spectral bounds and optimizer are not formalized there.
+
+The frame can now use only \(2r+2\) seeds at polynomial condition;
+odd-prime orbit symmetry reduces generation to
+\(O(r+\log(S+2)/\log n)\) seeds at fixed confidence. Thus the
+[smaller-rank variant](CONDITIONED_ODD_CODE.md) keeps bounded ambient
+ring rank on polynomial-height inputs. The original constant-condition
+variant remains available below.
+
 Latest positive result: the audited [conditioned odd-code normal form](CONDITIONED_ODD_CODE.md)
 reduces primitive decision to
 

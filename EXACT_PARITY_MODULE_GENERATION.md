@@ -175,3 +175,102 @@ certifiable, bounded, rank-dependent parity representation on both
 YES and NO promised inputs. It does not bound the cost of choosing
 consistent odd levels of low energy, prove a low-degree SOS theorem,
 or construct the missing exact-SVP optimizer.
+
+**Odd-prime symmetry sharpens the seed count.** For the particular
+Gaussian sampler above, the separate architect audit gives the stronger
+bound
+
+\[
+\boxed{O\!\left(r+\frac{\log(s+2)}{\log n}
+                       +\log(1/\delta)\right)}
+\tag{10}
+\]
+
+on generation seeds and capped draws, for \(n\ge2\). Here the
+implemented law, conditional on the valid physical-cutoff anchor, is
+within \(3\varepsilon\) of the ideal law \(\mu\), with
+\(\varepsilon=2^{-60}(D+1)^{-10}/100\) as in
+[GAUSSIAN_ORBIT_FRAME.md](GAUSSIAN_ORBIT_FRAME.md).
+
+To prove this, let \(\mathfrak p\) be an odd prime ideal and
+\(U\subsetneq\Lambda/\mathfrak p\Lambda\) a residual subspace.
+Inclusion \(2M^*\hookrightarrow M^*\) induces an isomorphism
+modulo \(\mathfrak p\), since two is invertible in the residue
+field. Map \(\mathcal D_C\subset M^*\) to
+\(M^*/\mathfrak pM^*\), then quotient by the image of \(U\).
+The resulting space \(V\) is a nonzero vector space over
+\(R/\mathfrak p\); the odd coset maps onto it. This construction
+also identifies every affine fiber for \(\ell-u\bmod\mathfrak p\)
+with a fiber of this map, so it does not assume that the anchor is
+zero modulo \(\mathfrak p\).
+
+The ideal Gaussian law is invariant under \(T=J^{\mathsf T}\):
+the action preserves both the odd coset and the physical norm.
+The residue of \(\zeta_{2n}\) has order exactly \(2n\) in
+odd characteristic, since its \(n\)-th power is minus one and
+\(n\) is a power of two. Thus every nonzero vector of \(V\)
+has an orbit of length \(2n\), and every nonzero fiber has
+\(\mu\)-mass at most \(1/(2n)\).
+
+For the zero fiber, choose a vector \(v\in\Lambda\) outside
+its translation subgroup with \(\|v\|\le2\rho(\Lambda)\).
+Such a vector exists by the short Voronoi generators used in the
+exact parity proof. Translation moves the zero fiber to a nonzero
+one. The same entropy/Pinsker estimate gives
+
+\[
+\operatorname{TV}(\mu,\mu_v)
+ \le\sqrt{\pi/2}\,\|v\|/s
+ <4D/a.
+\]
+
+Here \(\rho(\Lambda)<\sqrt2D/\sqrt B\), which holds on
+every promised input. Consequently every affine residual fiber has
+implemented-law mass at most
+
+\[
+\frac1{2n}+\frac{4D}{a}+3\varepsilon<\frac1n.
+\tag{11}
+\]
+
+The explicit choices of \(a\) and \(\varepsilon\), and
+\(n\le D\), give the last inequality. This bound is uniform
+over the anchor, prime ideal and adaptively chosen residual span.
+
+Condition on phase one and put
+\(N_0=1+\lceil\log_2 I\rceil\). Before an odd-prime fiber is
+full, its probability of failing to increase dimension is at most
+\(1/n\). After \(k\) new draws the probability of deficiency
+is therefore at most
+
+\[
+\sum_{j<r}\binom{k}{j}n^{-(k-j)}
+ \le2^k n^{-k+r-1}
+ \le n^{-k/2+r-1}\qquad(n\ge4).
+\tag{12}
+\]
+
+The estimate counts histories with fewer than \(r\) increases;
+it uses conditional failure probabilities, not independence of the
+rank-increment indicators. Taking
+
+\[
+k\ge2r+2\log_n(3N_0/\delta)
+\tag{13}
+\]
+
+controls all odd support primes with failure at most \(\delta/3\).
+There is only one dyadic prime, \((1-\zeta_{2n})\). The earlier
+constant-escape argument controls its fiber with
+\(k\ge5r+20\log(3/\delta)\). Use the larger of these two
+caps, rounding upwards, and give phase one a failure budget
+\(\delta/3\). The same HNF equality test certifies generation;
+no prime factorization is needed. Since \(\log I\) is
+polynomial in \(s\), this proves (10). For \(n=2\), the
+previous bound already has the order in (10).
+
+For fixed \(r\), constant confidence, and \(s\le n^{O(1)}\),
+only constantly many generating seeds are needed. Their explicit
+scalar orbits still have \(n\) times as many covectors. This
+improves generation, not the separate frame theorem's
+\(O(r+\log D)\) seed count, and does not optimize the odd levels.

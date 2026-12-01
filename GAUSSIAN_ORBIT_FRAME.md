@@ -6,7 +6,7 @@ The proof below is mathematical, not a Lean theorem. Its block
 normalization, concentration, coupling and perturbation calculations
 have passed the separate architect audit.
 
-Use \(n\ge2\), \(D=rn\), \(J^n=-I\), the primitive promise and
+Use a power of two \(n\ge2\), \(D=rn\), \(J^n=-I\), the primitive promise and
 \(M,\Lambda=2M^*,\mathcal D_C,a,s\) from
 [DUAL_GAUSSIAN_POOL.md](DUAL_GAUSSIAN_POOL.md). In particular
 
@@ -229,3 +229,84 @@ The [conditioned odd-code representation](CONDITIONED_ODD_CODE.md)
 combines a separate frame batch with an exact parity-generating pool
 without losing constant conditioning. That representation retains the
 same unresolved low-energy point-selection problem.
+
+**Only \(O(r)\) seeds, with polynomial conditioning.** A second,
+independently audited variant keeps the ambient ring rank bounded by
+\(O(r)\), at the price of polynomial rather than constant frame
+condition. Keep the same valid seed law and set
+
+\[
+m=2r+2,\qquad t=(100nr)^{-1}=(100D)^{-1}.
+\tag{10}
+\]
+
+In one complex embedding block write the standard Gaussian seed
+matrix as \(Z\in\mathbb C^{r\times m}\), so (4)'s continuous
+block is \(n\sigma^2\mathcal R(ZZ^*)\). If
+\(s_{\min}(Z)\le t\), choose a complex unit row relation whose
+image under \(Z\) has norm at most \(t\). Some coefficient has
+absolute value at least \(1/\sqrt r\). Projecting away the other
+rows shows that this row has distance at most \(t\sqrt r\)
+from their span. Conditional on the other rows, its squared distance
+is Gamma-distributed with shape at least \(m-r+1=r+3\).
+The elementary Gamma small-ball bound therefore gives
+
+\[
+\Pr[s_{\min}(Z)\le t]
+\le r\,(rt^2)^{r+3}.
+\]
+
+Union over the \(n/2\) blocks bounds the failure of
+\(S_Y\succeq n\sigma^2t^2I\) by
+\((nr/2)(rt^2)^{r+3}<1/100\). For an upper bound,
+\(\mathbb E\sum_i\|Y_i\|^2=mD\sigma^2\). Markov's inequality
+gives, except with probability \(1/100\),
+
+\[
+S_Y\preceq n\sum_i\|Y_i\|^2I
+\preceq100mnD\sigma^2I.
+\]
+
+There are now only \(m\le2D\) seeds, so the pointwise coupling
+already succeeds for every seed except with probability
+\(m\vartheta<1/100\) (in fact much smaller). On this event the
+square-root perturbation in (8) is at most
+\(\sqrt{mn}\rho\|x\|\). The chosen \(a\) ensures
+\(\sqrt m\rho\le\sigma t/2\). Hence
+
+\[
+S_X\succeq\frac{n\sigma^2t^2}{4}I,
+\qquad
+S_X\preceq121mnD\sigma^2I.
+\tag{11}
+\]
+
+For the upper bound use
+\(\sqrt{x^{\mathsf T}S_Xx}\le
+\sqrt{mn}\sigma(10\sqrt D+\rho/\sigma)\|x\|\)
+and \(\rho/\sigma<1\). Combining the displayed estimates gives
+success probability greater than \(0.9\), uniformly over the
+fallback anchor. As before, exact rational LDL and independent
+capped attempts provide sound certification and amplification.
+The rational certificate can be chosen as
+
+\[
+\boxed{\frac{ns^2t^2}{64}G\prec S_X\prec32mnDs^2G.}
+\tag{12}
+\]
+
+It has a certified upper-to-lower ratio
+
+\[
+\frac{2048mD}{t^2}
+\le40\,960\,000D^4<2^{26}D^4.
+\tag{13}
+\]
+
+Thus the frame itself needs only \(2r+2\) scalar-orbit generators,
+independent of \(\log D\) and of coefficient height. This removes
+the logarithmic growth of ambient ring rank from the frame step when
+a polynomial condition bound is sufficient. The number of extra
+generators needed for an exact parity code is a separate arithmetic
+quantity; neither (10)--(13) nor the spectral certificate assert
+exact parity generation or solve the low-energy optimization.
