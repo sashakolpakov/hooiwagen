@@ -22,6 +22,15 @@ kernel above the target; every nonzero final result below \(B\) lies in
 the required primitive coset. Retries preserve the best verified anchor
 and add their costs. No uniform exact-SVP runtime follows yet.
 
+The architect's current restriction is to residual inputs after checking
+all known basis points and performing ordinary size reduction. The
+sampled skew-Hadamard basis repair is valid but deterministic size
+reduction already solves that family, so it does not establish progress
+on this residual case. At ring rank one the scalar-stable slope
+filtration is only \(0<I\): every nonzero root orbit spans the whole
+field line. Thus a rank induction must solve exact ideal-SVP at its
+base; fixed rank is not a bound on Fourier/Krylov dimension.
+
 A separate concrete quantum candidate is the
 [two-Babai character oscillator](CHARACTER_OSCILLATOR.md). It works on the
 original point labels, including nonfree modules. A primitive scalar

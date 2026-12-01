@@ -246,7 +246,14 @@ an input oracle for the proposed trial.
 ## 6. The remaining theorem and the total budget
 
 Preprocessing supplies \(a_0\ne0\) with
-\(E_0\le256D^6B\). Keep only verified improvements. For an integer
+\(E_0\le256D^6B\). First test all already known module points, including
+the input and computed basis vectors. Initialize with the best available
+nonzero point and keep only verified improvements. Thus an example whose
+known basis already contains an answer is solved before the walk; such
+an example cannot test the residual hitting theorem. Points from the
+original larger module must pass exact \(M\)-membership before becoming
+anchors; a returned primitive answer also passes the original \(C\)-test.
+For an integer
 \(\kappa\ge2\), take the exact diagonal target
 \[
  P_a=1_{\{z\ne0:\ Q(z)\le B\ \text{or}\
@@ -285,6 +292,25 @@ Fixed ring rank does not automatically bound the dimension of the
 Fourier-label Krylov space. The quantum operation, all its outcomes and
 the total retry ledger are concrete; the uniform improvement theorem
 remains the critical gap.
+
+The arithmetic base case is already nontrivial at ring rank one. Write
+\(M=I\) for a fractional ideal of \(K=\mathbb Q(\zeta_{2n})\), with
+\[
+ q(x)=\operatorname{Tr}_{K/\mathbb Q}(\alpha x\bar x),
+ \qquad \alpha\in K^+\text{ totally positive},
+\]
+absorbing the chosen trace normalization into \(\alpha\). Require the
+given integral Gram matrix, not a free ideal or a special metric.
+Every nonzero \(v\) spans \(Kv=K\); every saturated nonzero
+\(R\)-submodule of \(I\) is therefore \(I\). Since the exact canonical
+filtration is scalar-stable, its rank-one list is just \(0<I\), and
+\(\eta_{\rm det}(I)=\operatorname{nd}(I)\). The determinant cutoff
+can retain or discard this entire module but cannot simplify its interior.
+Likewise the independent root rotations of \(v\) prove only
+\(\operatorname{nd}(I)^2\le q(v)\), not that \(v\) is minimum.
+Consequently a slope/rank induction must include a new exact ideal-lattice
+argument at this base case. None of the Fourier access or probability
+comparison lemmas above supplies it.
 
 ## Appendix: the inverse comparison has a proved heralding bound
 
