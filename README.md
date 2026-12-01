@@ -1,14 +1,20 @@
 # hooiwagen
 
-Research toward a uniform quasipolynomial quantum algorithm for **worst-case exact Euclidean SVP** on integral lattices of fixed small rank over power-of-two cyclotomic rings, including nonfree modules and arbitrary invariant integral metrics.
+Research toward a uniform quasipolynomial quantum algorithm for **worst-case exact Euclidean SVP** over power-of-two cyclotomic rings, at fixed ring rank, including nonfree modules and arbitrary invariant integral metrics.
 
-**The full algorithm and its uniform total runtime remain unproved.** This repository contains mathematical proofs, partial Lean formalizations, exact-arithmetic replays, and counterexamples to proposed methods.
+**The full uniform algorithm remains unproved.**
 
-At ring rank one, write \(\mu\) for the minimum squared length and \(g=(\det G)^{1/n}\). Exact SVP has a quasipolynomial quantum algorithm whenever \(\mu/g\le c\) for fixed \(c<\sqrt e\,\exp(2^{-40})\). Restricting scalars and constructing a short integral form gives a finite list of child lattices. Rank two admits the pure-form bound \(\mu/\operatorname{nd}_{\min}(L)^2\le c<\sqrt e\). [Binary forms](BINARY_FORM_DESCENT.md) · [Mixed forms and curve recovery](MIXED_FORM_DESCENT.md)
+[Ramified block transfer](RAMIFIED_BLOCK_TRANSFER.md) gives an exact deterministic classical solver for coefficient SVP and rational-target CVP. For block degree \(m\mid n\), its bound is
 
-[Wide-conductor search](WIDE_CONDUCTOR_SEARCH.md) studies larger conductor jumps, projected directions, and interpolation. Its uniform total bound still requires control of the auxiliary lists. Unrestricted determinant ratios and higher fixed ring ranks remain open.
+\[
+(n/m)4^{O(r)}\Delta_m^4\,2^{O(rm)}\operatorname{poly}(S),
+\]
 
-Lean checks dyadic AM–GM, vanishing from an integral norm bound, witness descent, and the coefficient identity used to remove a repeated factor. The notes give the construction, determinant estimates, and running-time proofs. [Binary-form lemmas](lean/BinaryFormDescent.lean) · [Mixed-form lemmas](lean/MixedFormDescent.lean)
+where \(\Delta_m\) is the computable residual index after block and ramification constraints. Polylogarithmic \(m\) and \(\log\Delta_m\) give quasipolynomial time at fixed rank. When \(\Delta_m=1\) and \(m\ge2\), a single block contains a shortest vector. This gives \(n^{O(\log^*n)}\) total time on explicitly constructible indecomposable rank-one families with \(\mu/g=\Omega(\log n\,\log^* n)\), where \(\mu\) is minimum squared length and \(g=(\det G)^{1/n}\). A remaining rank-one case asks for a minimum-length relation modulo one exponentially large split prime.
+
+[Binary](BINARY_FORM_DESCENT.md) and [mixed-form descent](MIXED_FORM_DESCENT.md) separately give a quasipolynomial quantum rank-one solver for fixed \(\mu/g<\sqrt e\,\exp(2^{-40})\). [Wide-conductor search](WIDE_CONDUCTOR_SEARCH.md) has a conditional bound requiring control of its auxiliary lists.
+
+[Lean](lean/RamifiedBlockTransfer.lean) checks the repeated-root identities and the energy argument for single-block descent. The [exact replay](experiments/ramified_block_transfer.py) implements syndrome DP with backtracking and compares it with brute force. The note proves the algorithm and its total running time.
 
 ## Research and replay
 
@@ -17,10 +23,11 @@ Lean checks dyadic AM–GM, vanishing from an integral norm bound, witness desce
 - [Coefficient reduction](COEFFICIENT_REDUCTION.md)
 - [Reproduction instructions](REPRODUCING.md)
 
-With the pinned Lean dependencies installed, run
+To replay the checks with the pinned Lean dependencies, run
 
 ```sh
-python3 lean/check.py BinaryFormDescent.lean MixedFormDescent.lean
+python3 lean/check.py RamifiedBlockTransfer.lean
+python3 experiments/ramified_block_transfer.py
 ```
 
 Each note distinguishes mathematical proofs, finite experiments, Lean-checked statements, and remaining assumptions.

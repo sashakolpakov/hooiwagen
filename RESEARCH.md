@@ -1,3 +1,21 @@
+## Exact block search and the remaining congruence
+
+For a full coefficient submodule of ring rank \(r\), choose \(m\mid n\) and compute the residual index \(\Delta_m\) after imposing the common block projection and the dyadic divisibility of each row. The algorithm tabulates each block's minimum energy for a specified vector of parity bits, additive syndrome and nonzero flag. Below the midpoint of the divisibility hierarchy, a pair of blocks contributes its binary sum. Above the midpoint, the blocks must agree. The syndromes add in both cases. This leaves one problem of half the length per step. Backtracking recovers a shortest vector.
+
+Exact coefficient SVP and rational-target CVP take
+\[
+ (n/m)4^{O(r)}\Delta_m^4 2^{O(rm)}\operatorname{poly}(S).
+\]
+At rank one \(\Delta_m\) is odd and its power in the bound drops to two. With \(t\) consecutive spectral zeros modulo a polynomial-size split prime, the family in (5) satisfies \(\mu/g=\Omega(t)\) and \(\Delta_2\le p^t\). Consequently \(t=\lceil\log^*n\rceil\) gives unbounded ratio and total time \(n^{O(\log^*n)}\operatorname{poly}(S)\). [Ramified block transfer](RAMIFIED_BLOCK_TRANSFER.md)
+
+If \(\Delta_m=1\) and \(m\ge2\), a shortest vector already lies in one block. An odd ideal from degree \(m\), extended to degree \(n\) with any additional dyadic ideal power, gives such inputs. Taking \(m\asymp\log n\,\log^*n\) yields rank-one families of ratio \(\Omega(\log n\,\log^*n)\) in total \(n^{O(\log^*n)}\) time. [Exact restriction to one block](RAMIFIED_BLOCK_TRANSFER.md)
+
+One remaining rank-one instance already has ordinary coefficient energy and a single equation \(f(\omega)=0\bmod p\). For almost all split primes \(2^{n/4}\le p<2^{n/4+1}\), its minimum is between \(n/64\) and \(n/4+1\), and every proper block size gives \(\Delta_m=p\). A uniform solver must recover a minimum-length relation on these inputs. [One-prime proof](RAMIFIED_BLOCK_TRANSFER.md#a-single-congruence-with-linear-minimum)
+
+Lean checks the dyadic polynomial splitting, both divisibility cases, and coefficient and Hamming-weight identities. The Python implementation checks the finite-table recurrence with witness recovery against 120 exhaustive instances. It independently verifies a rank-two minimum of \(6\) over all 6,865 points in the winning integer ball. [Lean lemmas](lean/RamifiedBlockTransfer.lean) · [Exact replay](experiments/ramified_block_transfer.py)
+
+## Form descent
+
 At ring rank one, put \(g=(\det G)^{1/n}\). For each fixed rational
 \(c<\sqrt e\), exact SVP has a quasipolynomial quantum algorithm
 when the squared minimum \(\mu\le c g\). At a conductor edge an integral
