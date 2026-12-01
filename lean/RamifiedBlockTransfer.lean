@@ -228,6 +228,64 @@ theorem scalar_collapse_attaining_witness
 
 end ScalarCollapse
 
+section PrimeElimination
+
+variable {ι : Type*} [Fintype ι]
+
+/-- A set of at least `k` distinct blocks, each costing at least `g`,
+gives the total lower bound `k*g`. The arithmetic construction of the
+set of nonzero blocks is a separate input to this finite-sum lemma. -/
+theorem energy_lower_bound_of_many_blocks
+    (energy : ι → ℝ) (g : ℝ) (k : ℕ) (s : Finset ι)
+    (hg : 0 ≤ g) (hcard : k ≤ s.card)
+    (hblock : ∀ i ∈ s, g ≤ energy i)
+    (hnonneg : ∀ i, 0 ≤ energy i) :
+    (k : ℝ) * g ≤ ∑ i, energy i := by
+  calc
+    (k : ℝ) * g ≤ (s.card : ℝ) * g :=
+      mul_le_mul_of_nonneg_right (Nat.cast_le.mpr hcard) hg
+    _ = ∑ i ∈ s, g := by simp
+    _ ≤ ∑ i ∈ s, energy i := Finset.sum_le_sum hblock
+    _ ≤ ∑ i, energy i :=
+      Finset.sum_le_sum_of_subset_of_nonneg (Finset.subset_univ _)
+        (fun i _ _ => hnonneg i)
+
+variable {A B : Type*} [Zero A] [Zero B]
+
+/-- Exact minimum transfer to a scaled integral image, such as `pJ`.
+The smaller problem has an actual minimizer of energy `mu`. Its
+embedding preserves membership and nonzeroness and scales energy by
+`p²`. An independently established bound on every point outside that
+image then makes the embedded minimizer globally shortest.
+
+No number-field norm estimate, Fourier support count, or Vandermonde
+claim is hidden in these hypotheses. -/
+theorem minimum_attained_in_scaled_image
+    (qA : A → ℝ) (qB : B → ℝ)
+    (L : A → Prop) (J : B → Prop) (lift : B → A) (p mu : ℝ)
+    (hmember : ∀ z, J z → L (lift z))
+    (hnonzero : ∀ z, J z → z ≠ 0 → lift z ≠ 0)
+    (hscale : ∀ z, J z → qA (lift z) = p ^ 2 * qB z)
+    (hJlower : ∀ z, J z → z ≠ 0 → mu ≤ qB z)
+    (houtside : ∀ x, L x → x ≠ 0 →
+      (¬ ∃ z, J z ∧ z ≠ 0 ∧ lift z = x) → p ^ 2 * mu ≤ qA x)
+    (w : B) (hw : J w) (hwne : w ≠ 0) (hwenergy : qB w = mu) :
+    L (lift w) ∧ lift w ≠ 0 ∧ qA (lift w) = p ^ 2 * mu ∧
+      ∀ x, L x → x ≠ 0 → qA (lift w) ≤ qA x := by
+  classical
+  have henergy : qA (lift w) = p ^ 2 * mu := by
+    rw [hscale w hw, hwenergy]
+  refine ⟨hmember w hw, hnonzero w hw hwne, henergy, ?_⟩
+  intro x hx hxne
+  rw [henergy]
+  by_cases hin : ∃ z, J z ∧ z ≠ 0 ∧ lift z = x
+  · obtain ⟨z, hz, hzne, hzx⟩ := hin
+    rw [← hzx, hscale z hz]
+    exact mul_le_mul_of_nonneg_left (hJlower z hz hzne) (sq_nonneg p)
+  · exact houtside x hx hxne hin
+
+end PrimeElimination
+
 #print axioms dyadic_ramified_power
 #print axioms lower_divisibility_iff
 #print axioms upper_divisibility_iff
@@ -236,5 +294,7 @@ end ScalarCollapse
 #print axioms hammingWeight_repeated
 #print axioms scalar_collapse_energy_lower_bound
 #print axioms scalar_collapse_attaining_witness
+#print axioms energy_lower_bound_of_many_blocks
+#print axioms minimum_attained_in_scaled_image
 
 end Rumor.RamifiedBlockTransfer

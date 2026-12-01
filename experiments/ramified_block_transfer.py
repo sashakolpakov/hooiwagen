@@ -280,6 +280,30 @@ def _prime(p):
     return p >= 2 and all(p % d for d in range(2, isqrt(p) + 1))
 
 
+def _split_prime_elimination_replay():
+    """Check an index-p^(n-1) condition by exhausting its nonzero codewords."""
+    n, m, p = 128, 8, 257
+    root = next(x for x in range(2, p) if pow(x, n, p) == p - 1)
+    # The surviving Fourier coordinate has coefficient ratios root^(-1).
+    basis = [pow(root, -j, p) for j in range(n)]
+    assert sum(v * pow(root, j, p) for j, v in enumerate(basis)) % p == n
+    assert all(sum(v * pow(root, k*j, p) for j, v in enumerate(basis)) % p == 0
+               for k in range(3, 2*n, 2))
+    def centered(value):
+        return (value + p//2) % p - p//2
+
+    nonzero_residue_lower = min(sum(centered(t*v)**2 for v in basis)
+                                for t in range(1, p))
+    # J = (1-X) has even coefficient sum and minimum 2, attained by 1-X.
+    shortest_energy = 2 * p*p
+    assert 2**m * p*p <= (n//m)**m
+    assert nonzero_residue_lower > shortest_energy
+    return {"n": n, "m": m, "p": p, "root": root,
+            "nonzero_codewords_checked": p-1,
+            "minimum_over_nonzero_residues_before_parity": nonzero_residue_lower,
+            "minimum_in_original_ideal": shortest_energy}
+
+
 def _single_block_replay():
     """Compare the full degree-eight ideal with its degree-four shortening."""
     # J is the kernel of Y -> 2 mod 17. The two blocks lie in J, and
@@ -346,6 +370,7 @@ def self_test():
     return {"scope": "exact finite-local-cost syndrome DP; no arbitrary-metric normalization",
             "random_vs_brute": _random_replays(),
             "actual_lattice": _lattice_replay(),
+            "split_prime_elimination": _split_prime_elimination_replay(),
             "single_block_reduction": _single_block_replay(),
             "spectral_zero_growing_ratio_certificates": _bch_family_certificates(),
             "complexity": "O(n*4^r*|G|^2) state-pair checks, O(n*2^r*|G|) backpointers"}
