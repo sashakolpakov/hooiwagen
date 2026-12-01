@@ -1,26 +1,26 @@
 # hooiwagen
 
-Research toward a uniform quasipolynomial quantum algorithm for **worst-case exact Euclidean SVP** on integral lattices of fixed small rank over power-of-two cyclotomic rings. Inputs include nonfree modules, arbitrary integral bases, and arbitrary invariant integral metrics.
+Research toward a uniform quasipolynomial quantum algorithm for **worst-case exact Euclidean SVP** on integral lattices of fixed small rank over power-of-two cyclotomic rings, including nonfree modules and arbitrary invariant integral metrics.
 
 **The full algorithm and its uniform total runtime remain unproved.** This repository contains mathematical proofs, partial Lean formalizations, exact-arithmetic replays, and counterexamples to proposed methods.
 
-Every input reduces to one coefficient-norm submodule of the same ring rank. Exact dynamic programming on its boundary cosets has a proved runtime depending on the largest active table. That table can be exponential. [Coefficient reduction](COEFFICIENT_REDUCTION.md) · [Coset algorithm](COEFFICIENT_TREE.md)
+[Binary-form descent](BINARY_FORM_DESCENT.md) gives quasipolynomial quantum bounded search at ring rank one when the squared threshold satisfies \(B/\operatorname{nd}(L)^2\le c<\sqrt e\), for fixed \(c\). Rank two is covered with \(\operatorname{nd}_{\min}(L)\) in that condition. A short integral auxiliary form vanishes on every feasible vector; its linear factors give actual child lattices with the original energy.
 
-A classical recursion halves the conductor degree and uses only rank-one and rank-two modules after the first edge. Its total cost depends on how many directions contain short vectors in two-coordinate projections. Evaluating even one arbitrarily prescribed boundary response can encode exact closest vector on a parent with a known shortest generator. [Direction search](CONDUCTOR_DIRECTIONS.md) · [Prescribed responses](PRESCRIBED_RESPONSE.md)
+[Wide-conductor search](WIDE_CONDUCTOR_SEARCH.md) studies larger conductor jumps, projected directions, and interpolation. Its uniform total bound still requires control of the auxiliary lists. Unrestricted determinant ratios and higher fixed ring ranks remain open.
 
-Other proved cases include bounded Hermitian content slack and rank-one conductor isometries. A separate quantum walk starts at a known lattice point and tests for improvements. Its worst-case success probability remains open. [Polarization decoding](POLARIZATION_DECODING.md) · [Conductor folds](CONDUCTOR_FOLD.md) · [Quantum walk](ANCHOR_GREEN_PROPOSAL.md)
+[BinaryFormDescent.lean](lean/BinaryFormDescent.lean) verifies dyadic AM–GM, the integral-norm vanishing gate, and witness descent to supplied field lines. It does **not** formalize construction of the auxiliary form, factorization, determinant estimates, or runtime.
 
 ## Research and replay
 
 - [Research map and current gaps](RESEARCH.md)
-- [Primitive-coset formulation](PRIMITIVE_COSET.md)
-- [Total-cost ledger](TOTAL_COOLING_BOUND.md)
 - [Published theorem scope](PUBLISHED_BOUNDARY.md)
+- [Coefficient reduction](COEFFICIENT_REDUCTION.md)
+- [Reproduction instructions](REPRODUCING.md)
 
-With the pinned Lean dependencies installed, the following command checks the direction and response lemmas.
+With the pinned Lean dependencies installed:
 
 ```sh
-python3 lean/check.py ConductorDirections.lean ConductorResponse.lean
+python3 lean/check.py BinaryFormDescent.lean
 ```
 
-[Reproduction instructions](REPRODUCING.md) specify toolchains, dependencies, and path overrides. Each note distinguishes mathematical arguments, finite experiments, Lean-checked statements, and remaining assumptions.
+Each note distinguishes mathematical proofs, finite experiments, Lean-checked statements, and remaining assumptions.

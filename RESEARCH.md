@@ -1,4 +1,22 @@
-Every integral fixed-rank instance now reduces in deterministic polynomial
+At ring rank one, put \(g=(\det G)^{1/n}\). For each fixed rational
+\(c<\sqrt e\), exact SVP has a quasipolynomial quantum algorithm
+when the squared minimum \(\mu\le c g\). At a conductor edge an integral
+binary form of logarithmic degree vanishes on every point up to this
+threshold. Its field-rational zeros give at most that many saturated
+child lines. Semistability propagates the determinant inequality to
+every child. This also solves the rank-two projection example below.
+The general rank-one case includes \(\mu/g=\Omega(n)\).
+[Binary-form descent](BINARY_FORM_DESCENT.md)
+
+A larger conductor drop gives depth \(O(\log^* n)\). It searches with
+exact line exclusions and uses interpolation to avoid a Cartesian
+product of projected lists. Its \(n^{O_r(\log^* n)}\operatorname{poly}(S)\)
+bound requires a nonzero interpolant at every queried node, including
+unsuccessful subqueries. Bounding the cost of overflowing lists
+on the unrestricted input remains open.
+[Wide conductor search](WIDE_CONDUCTOR_SEARCH.md)
+
+Every integral fixed-rank instance reduces in deterministic polynomial
 time to a single full submodule of the same \(R^r\), with ordinary coefficient
 length. Integer energy spacing makes every returned minimizer exact in the
 original metric. A classical dynamic program then solves the resulting
