@@ -7,6 +7,8 @@ Let \(n=2m\) be a power of two, \(m\ge2\), \(2^{n/4}\le p<2^{n/4+1}\) prime, and
 
 Here \(S\) is the input bit length. The state preparation uses the released determinant-scale quantum list decoder. The exact search bound below uses only reversible integer arithmetic and quantum search.
 
+Allowing exponential memory, a classical randomized algorithm subsequently lowers the total time exponent to \(0.1814\) by joining multiple representations of the same minimum. [Four-list search](REPRESENTATION_JOIN.md)
+
 ## Recovering a phase label
 
 Put \(e_p(x)=\exp(2\pi i x/p)\) and \(\psi_t=n^{-1/2}\sum_{j<n}e_p(th_j)|j\rangle\). Given independent copies with the same unknown \(t\), measure \(k=\lfloor j/2\rfloor\). This gives uniform \(k<m\) and a qubit with relative phase \(e_p(u\alpha^k)\), where \(u=t(\omega-1)\) and \(\alpha=\omega^2\). The two Pauli measurements \(X,Y\) estimate cosine and sine. Take separate batches, keeping \(N\) observations per coordinate and observable. Conditional on the labels, the errors of the \(2m\) means are independent and satisfy \(\mathbb E e^{s e_i}\le e^{s^2/(2N)}\). Gaussian integration and independence give

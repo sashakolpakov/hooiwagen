@@ -1,30 +1,23 @@
 # hooiwagen
 
-Research toward a uniform quasipolynomial quantum algorithm for **worst-case exact Euclidean SVP** at fixed rank over power-of-two cyclotomic rings, including nonfree modules and arbitrary invariant integral metrics.
+Research toward quasipolynomial quantum **worst-case exact Euclidean SVP** at fixed rank over power-of-two cyclotomic rings.
 
-**The full uniform algorithm remains unproved.** [Coefficient reduction](COEFFICIENT_REDUCTION.md) preserves exact minimizers.
+[Dyadic graph reduction](DYADIC_GRAPH_LIFT.md) sends every integral invariant instance, including nonfree modules, deterministically to a free unit graph \(\Gamma_H(Q)\) at the same conductor and twice the ring rank. Its input-bit cost is polynomial at fixed rank, including the bits of the dyadic modulus \(Q\). An exact integral Hadamard step halves the modulus and all energies. Repeating such steps with quasipolynomial **total** cost remains open. [Coefficient reduction](COEFFICIENT_REDUCTION.md) supplies the preceding metric reduction.
 
-[Ramified block transfer](RAMIFIED_BLOCK_TRANSFER.md) proves deterministic coefficient SVP/CVP with total cost
-\[
- (n/m)4^{O(r)}\Delta_m^4\,2^{O(rm)}\operatorname{poly}(S).
-\]
-Here \(\Delta_m\) is a computable residual index. When \(\Delta_m=1\) and \(m\ge2\), ordinary SVP reduces to one block. This yields polynomial and \(n^{O(\log^*n)}\) algorithms on constructible indecomposable families with unbounded minimum-to-determinant ratios. [Split-prime descent](SPLIT_PRIME_DESCENT.md) strengthens the index bound.
+For the rank-one ideal given by one congruence at a split prime of size \(2^{n/4+O(1)}\), there are two exact search bounds.
 
-[Orbit projection](ORBIT_PROJECTION_BOUND.md) proves a factorization-free scalar-division certificate for every modulus and rank. Its criterion can be checked from an integer basis and an upper bound for the child minimum.
+- [Explicit four-list search](REPRESENTATION_JOIN.md) gives randomized classical exact SVP in \(2^{0.1814n+o(n)}\operatorname{poly}(S)\) work and memory.
+- [Decoder-free quantum search](AFFINE_PHASE_BRIDGE.md) gives \(2^{0.215n+o(n)}\operatorname{poly}(S)\) gates and polynomial space. Quasipolynomial prescribed-syndrome long-word preparation is also proved. Efficient short-state preparation and sufficient probability at the exact minimum remain open.
 
-[Affine phase bridge](AFFINE_PHASE_BRIDGE.md) gives quasipolynomial preparation of prescribed-syndrome long-word states, with ideal centered energy \(\Theta(n^2)\). It also proves a **total** \(2^{0.215n+o(n)}\operatorname{poly}(S)\) quantum exact-search bound on the native one-prime family. Quasipolynomial short-state preparation and a minimum-mass guarantee remain open.
-
-[Binary](BINARY_FORM_DESCENT.md) and [mixed-form descent](MIXED_FORM_DESCENT.md) give separate constant-ratio rank-one solvers. [Wide-conductor search](WIDE_CONDUCTOR_SEARCH.md) remains conditional.
-
-## Research and replay
+An [explicit cyclotomic transformation](CYCLOTOMIC_SIMILITUDE.md) can remove many modulus bits in one exact step. It gives a quasipolynomial total bound when the remaining numerical modulus is polylogarithmic. **The full uniform algorithm remains unproved.** [Ramified block transfer](RAMIFIED_BLOCK_TRANSFER.md) and [orbit projection](ORBIT_PROJECTION_BOUND.md) give additional sufficient conditions.
 
 [Research map](RESEARCH.md) · [Theorem scope](PUBLISHED_BOUNDARY.md) · [Reproduction instructions](REPRODUCING.md)
 
 Replay the checks with the pinned dependencies.
 
 ```sh
-python3 lean/check.py RamifiedBlockTransfer.lean OrbitProjectionBound.lean AffinePhaseBridge.lean
-python3 experiments/ramified_block_transfer.py
+python3 lean/check.py DyadicGraphLift.lean CyclotomicFold.lean
+python3 experiments/dyadic_graph_lift.py
 ```
 
 Notes distinguish mathematical proofs, Lean checks, and finite replays.
