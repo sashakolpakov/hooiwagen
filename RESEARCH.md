@@ -1,4 +1,17 @@
-The current adaptive quantum proposal is the
+The newest arithmetic algorithm is
+[polarization decoding with bounded Hermitian content slack](POLARIZATION_DECODING.md).
+For every fixed ring rank, including nonfree modules, it solves exact
+bounded SVP in quasipolynomial time when
+\(h=\lceil\log_2(B^n/N(\langle H(L,L)\rangle))\rceil\)
+is polylogarithmic in input length. The parameterized total bound is
+\(\operatorname{QP}(S)\exp(O_r(h))\), with an ordinary exact-SVP
+version whose expected cost uses the intrinsic minimum slack. A decoded correlation is recovered by
+explicit finite-quotient enumeration and integral norm-one detection.
+This has a proved total bound and no unknown state source. The slack
+condition is not established on arbitrary inputs; even a constant
+ratio \(B/N(P)^{1/n}>1\) can be outside the guarantee.
+
+The current adaptive quantum proposal for the unrestricted problem is the
 [finite two-reflection walk](ANCHOR_GREEN_PROPOSAL.md). It starts from a
 stored lattice point, applies a sampled number of explicit reflections,
 then measures the actual lattice label. Every work-register outcome is

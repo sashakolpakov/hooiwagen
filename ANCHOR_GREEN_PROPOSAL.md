@@ -311,6 +311,10 @@ Likewise the independent root rotations of \(v\) prove only
 Consequently a slope/rank induction must include a new exact ideal-lattice
 argument at this base case. None of the Fourier access or probability
 comparison lemmas above supplies it.
+The [polarization decoder](POLARIZATION_DECODING.md) now supplies an exact
+quasipolynomial procedure at every fixed rank under a computable content-slack
+bound. Removing that bound, or proving the walk's alternative hitting
+theorem, remains necessary for the full objective.
 
 ## Appendix: the inverse comparison has a proved heralding bound
 

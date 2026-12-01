@@ -5,6 +5,11 @@ current cost bound is not quasipolynomial for the full input class.
 The target remains arbitrary fixed ring rank and growing field degree and
 energy bound. No new Lean formalization is asserted here.
 
+The newer [polarization decoder](POLARIZATION_DECODING.md) replaces the
+energy-dependent candidate enumeration below in a computable bounded-slack
+regime, and reconstructs candidates at every fixed rank by integral
+norm-one search. Its explicit parameter restriction remains essential.
+
 Put \(n=2^k\ge2\), \(R=\mathbb Z[\zeta_{2n}]\), \(K=\mathbb Q(\zeta_{2n})\),
 and \(\pi=1-\zeta_{2n}\). Let \(L\) have an integral positive invariant metric
 and let \(J\) denote its scalar action. For any nonzero \(v\in L\), define
