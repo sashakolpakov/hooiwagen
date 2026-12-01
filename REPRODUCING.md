@@ -140,3 +140,22 @@ SVP equivalence and minimizer lifting for the displayed real block
 form. Its report does not formalize the recursive matrix verifier,
 LLL runtime or a universal normalization algorithm; it is separate
 from the earlier audits.
+
+## Exact ramified image-shell solver
+
+```sh
+python3 experiments/ramified_shell.py
+python3 lean/check_ramified_shell.py
+```
+
+The Python replay uses exact integer/rational arithmetic and no external
+solver. It checks global and prescribed primitive optimization on strong
+families, dense module couplings, a noncanonical action, and explicit
+resource/certificate refusals. The nonfree test checks its binary image
+and sparse witness and records a resource limit, rather than claiming a
+completed high-radius search. See the JSON report for precise coverage.
+
+The focused Lean file proves actual affine scalar transport and global
+decision equivalence, including the sharp integer floor radius used by
+the implementation. Binary witness construction, geometric-sum identities,
+runtime and a universal optimizer are outside that formalization.

@@ -1,0 +1,138 @@
+{
+  "all_proofs_passed_with_warnings_as_errors": true,
+  "source_sha256": "5430bc50c8879ddc985b079a5cbf74ca5d545929bbe52c0861936e45cea41fd7",
+  "lean_version": "Lean (version 4.35.0, arm64-apple-darwin24.6.0, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+  "axioms": {
+    "Rumor.RamifiedShell.scalar_transport": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rumor.RamifiedShell.image_iff_scalar_image": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rumor.RamifiedShell.original_decision_iff_image": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rumor.RamifiedShell.normSq_nonneg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rumor.RamifiedShell.spectral_on_integer_points": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rumor.RamifiedShell.witness_energy_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rumor.RamifiedShell.witness_inside_radius": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rumor.RamifiedShell.outside_strict_domination": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rumor.RamifiedShell.image_decision_iff_ball": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rumor.RamifiedShell.original_decision_iff_image_ball": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rumor.RamifiedShell.normSq_integral": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rumor.RamifiedShell.integer_norm_gap": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rumor.RamifiedShell.sharp_outside_strict_domination": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rumor.RamifiedShell.sharp_witness_inside_radius": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rumor.RamifiedShell.sharp_image_decision_iff_ball": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rumor.RamifiedShell.sharp_original_decision_iff_image_ball": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rumor.RamifiedShell.sharp_every_image_minimizer_inside": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rumor.RamifiedShell.integer_square_bounds": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rumor.RamifiedShell.ball_subset_integerGrid": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rumor.RamifiedShell.mem_imageBall": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rumor.RamifiedShell.image_global_minimizer": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "formalized_scope": [
+    "Actual integer-linear P=1+J, pi=1-J, S=1-J^2 affine transport",
+    "Explicit finite real-matrix q_H and original energy defined as q_H(Px)",
+    "Original integral coset decision iff actual integral affine-image decision",
+    "Verified feasible binary witness and exact real spectral/radius certificates",
+    "Strict witness domination of every out-of-radius point",
+    "Integral squared-norm levels: K<norm(y)^2 implies K+1<=norm(y)^2",
+    "Sharp floor-compatible cutoff from actual witness energy E(w)<a*(K+1)",
+    "Global bounded decision iff bounded integral image ball at every threshold",
+    "Sharp original-coset bounded decision iff the implemented integer-radius image ball",
+    "Every global image minimizer lies inside the sharp witness-energy radius",
+    "An actual finite integer grid containing that image ball",
+    "Finite argmin yields a global image minimizer without assuming one"
+  ],
+  "explicit_verification_hypotheses": [
+    "Integer-linear scalar action J and the supplied integral anchor delta",
+    "a*norm(y)^2 <= q_H(y) <= b*norm(y)^2 for all real y",
+    "a>0, b>=0, and b*k<=a*K for integer radii k,K",
+    "Alternatively, a>0 and the sharp actual-energy bound E(w)<a*(K+1)",
+    "A supplied binary y0 in P*delta+S*Z^d with norm(y0)^2<=k"
+  ],
+  "binary_syndrome_witness_construction_formalized": false,
+  "universal_conditioning_formalized": false,
+  "closest_vector_or_minimum_existence_oracle_assumed": false,
+  "quasipolynomial_radius_search_or_quantum_factory_formalized": false,
+  "global_audit_modified": false
+}

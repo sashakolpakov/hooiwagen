@@ -1,3 +1,30 @@
+There is now an exact primitive-coset solver for a certified class that
+includes strong couplings and nonfree modules:
+[ramified image-shell search](RAMIFIED_SHELL.md). In the supplied arbitrary
+integral basis, put \(P=I+J\) and \(Q=P^{-T}GP^{-1}\). Its affine image
+has a binary parity check with only \(2r\) rows. If
+\(aI\preceq Q\preceq bI\), a constructive sparse witness reduces exact
+optimization to squared radius \(2r\,b/a\), in
+\(D^{O(r b/a)}\operatorname{poly}(S)\) time. No kernel promise or
+Gaussian overlap is used. The implementation and focused Lean proof
+cover exact transport and the closed-ball search interface.
+
+The [strong family](STRONG_RAMIFIED_FAMILY.md) gives explicit growing-degree
+examples missed by weak descent, including their exact minimum and kernel
+gap. Induced extensions of the order-seventeen ideal give genuinely nonfree
+families with degree-independent conditioning. This condition cannot be
+universal, even after basis changes: intrinsic primal/dual minima imply
+\(\kappa\geq\Omega(D^2)\) on the existing dense family.
+
+A new full-scope structural target avoids that flatness requirement:
+[Gaussian scalar-coset moments](GAUSSIAN_COSET_MOMENTS.md). Global shortest
+vectors in any occupied coset modulo \((1+J^{n/2})L\) form an orthogonal
+frame. Exact second and fourth moments recover every vector in that frame
+in polynomial bit time; a common unknown normalization cancels. The missing
+uniform operation is locating an occupied global-minimum coset and obtaining
+its moments. The number of possible cosets is exponential, and approximate
+moment or state-preparation cost is not proved.
+
 There is now an exact scalar descent on a certified growing-degree class:
 [weak scalar collapse](WEAK_SCALAR_COLLAPSE.md). At an actual integral
 split with equal child form, the rational PSD certificate

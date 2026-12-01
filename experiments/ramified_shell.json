@@ -1,0 +1,697 @@
+{
+  "all_checks_passed": true,
+  "scalar_strong_edges": [
+    {
+      "degree": 4,
+      "answer": {
+        "dimension": 4,
+        "ring_rank": 1,
+        "mode": "primitive_coset",
+        "binary_codimension": 2,
+        "condition_bound": [
+          4,
+          3
+        ],
+        "witness": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "witness_norm_squared": 2,
+        "witness_energy": [
+          93,
+          1
+        ],
+        "radius_squared": 2,
+        "status": "SOLVED",
+        "minimum": [
+          87,
+          1
+        ],
+        "vector": [
+          -1,
+          1,
+          -1,
+          0
+        ],
+        "transformed_vector": [
+          -1,
+          0,
+          0,
+          -1
+        ],
+        "candidates_examined": 33,
+        "feasible_candidates": 16,
+        "original_energy_and_coset_replayed": true,
+        "complete_radius_enumeration": true
+      }
+    },
+    {
+      "degree": 8,
+      "answer": {
+        "dimension": 8,
+        "ring_rank": 1,
+        "mode": "primitive_coset",
+        "binary_codimension": 2,
+        "condition_bound": [
+          4,
+          3
+        ],
+        "witness": [
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "witness_norm_squared": 2,
+        "witness_energy": [
+          381,
+          1
+        ],
+        "radius_squared": 2,
+        "status": "SOLVED",
+        "minimum": [
+          363,
+          1
+        ],
+        "vector": [
+          -1,
+          1,
+          -1,
+          1,
+          -1,
+          1,
+          -1,
+          0
+        ],
+        "transformed_vector": [
+          -1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          -1
+        ],
+        "candidates_examined": 129,
+        "feasible_candidates": 64,
+        "original_energy_and_coset_replayed": true,
+        "complete_radius_enumeration": true
+      }
+    },
+    {
+      "degree": 16,
+      "answer": {
+        "dimension": 16,
+        "ring_rank": 1,
+        "mode": "primitive_coset",
+        "binary_codimension": 2,
+        "condition_bound": [
+          4,
+          3
+        ],
+        "witness": [
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "witness_norm_squared": 2,
+        "witness_energy": [
+          1533,
+          1
+        ],
+        "radius_squared": 2,
+        "status": "SOLVED",
+        "minimum": [
+          1491,
+          1
+        ],
+        "vector": [
+          -1,
+          1,
+          -1,
+          1,
+          -1,
+          1,
+          -1,
+          1,
+          -1,
+          1,
+          -1,
+          1,
+          -1,
+          1,
+          -1,
+          0
+        ],
+        "transformed_vector": [
+          -1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          -1
+        ],
+        "candidates_examined": 513,
+        "feasible_candidates": 256,
+        "original_energy_and_coset_replayed": true,
+        "complete_radius_enumeration": true
+      }
+    }
+  ],
+  "global_scalar_cases": [
+    {
+      "degree": 4,
+      "answer": {
+        "dimension": 4,
+        "ring_rank": 1,
+        "mode": "global",
+        "binary_codimension": 1,
+        "condition_bound": [
+          4,
+          3
+        ],
+        "witness": [
+          -1,
+          1,
+          0,
+          0
+        ],
+        "witness_norm_squared": 2,
+        "witness_energy": [
+          87,
+          1
+        ],
+        "radius_squared": 2,
+        "status": "SOLVED",
+        "minimum": [
+          87,
+          1
+        ],
+        "vector": [
+          -1,
+          1,
+          -1,
+          0
+        ],
+        "transformed_vector": [
+          -1,
+          0,
+          0,
+          -1
+        ],
+        "candidates_examined": 33,
+        "feasible_candidates": 24,
+        "original_energy_and_coset_replayed": true,
+        "complete_radius_enumeration": true
+      }
+    },
+    {
+      "degree": 8,
+      "answer": {
+        "dimension": 8,
+        "ring_rank": 1,
+        "mode": "global",
+        "binary_codimension": 1,
+        "condition_bound": [
+          4,
+          3
+        ],
+        "witness": [
+          -1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "witness_norm_squared": 2,
+        "witness_energy": [
+          363,
+          1
+        ],
+        "radius_squared": 2,
+        "status": "SOLVED",
+        "minimum": [
+          363,
+          1
+        ],
+        "vector": [
+          -1,
+          1,
+          -1,
+          1,
+          -1,
+          1,
+          -1,
+          0
+        ],
+        "transformed_vector": [
+          -1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          -1
+        ],
+        "candidates_examined": 129,
+        "feasible_candidates": 112,
+        "original_energy_and_coset_replayed": true,
+        "complete_radius_enumeration": true
+      }
+    },
+    {
+      "degree": 16,
+      "answer": {
+        "dimension": 16,
+        "ring_rank": 1,
+        "mode": "global",
+        "binary_codimension": 1,
+        "condition_bound": [
+          4,
+          3
+        ],
+        "witness": [
+          -1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "witness_norm_squared": 2,
+        "witness_energy": [
+          1491,
+          1
+        ],
+        "radius_squared": 2,
+        "status": "SOLVED",
+        "minimum": [
+          1491,
+          1
+        ],
+        "vector": [
+          -1,
+          1,
+          -1,
+          1,
+          -1,
+          1,
+          -1,
+          1,
+          -1,
+          1,
+          -1,
+          1,
+          -1,
+          1,
+          -1,
+          0
+        ],
+        "transformed_vector": [
+          -1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          -1
+        ],
+        "candidates_examined": 513,
+        "feasible_candidates": 480,
+        "original_energy_and_coset_replayed": true,
+        "complete_radius_enumeration": true
+      }
+    }
+  ],
+  "dense_rank_two_global_case": {
+    "dimension": 8,
+    "ring_rank": 2,
+    "mode": "global",
+    "binary_codimension": 2,
+    "condition_bound": [
+      4,
+      3
+    ],
+    "witness": [
+      -1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "witness_norm_squared": 2,
+    "witness_energy": [
+      1518,
+      1
+    ],
+    "radius_squared": 2,
+    "status": "SOLVED",
+    "minimum": [
+      1518,
+      1
+    ],
+    "vector": [
+      -1,
+      1,
+      -1,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "transformed_vector": [
+      -1,
+      0,
+      0,
+      -1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "candidates_examined": 129,
+    "feasible_candidates": 48,
+    "original_energy_and_coset_replayed": true,
+    "complete_radius_enumeration": true
+  },
+  "dense_rank_two_primitive_case": {
+    "dimension": 8,
+    "ring_rank": 2,
+    "mode": "primitive_coset",
+    "binary_codimension": 4,
+    "condition_bound": [
+      4,
+      3
+    ],
+    "witness": [
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0
+    ],
+    "witness_norm_squared": 4,
+    "witness_energy": [
+      3058,
+      1
+    ],
+    "radius_squared": 5,
+    "status": "SOLVED",
+    "minimum": [
+      3010,
+      1
+    ],
+    "vector": [
+      -1,
+      1,
+      -1,
+      0,
+      1,
+      -1,
+      0,
+      1
+    ],
+    "transformed_vector": [
+      -1,
+      0,
+      0,
+      -1,
+      0,
+      0,
+      -1,
+      1
+    ],
+    "candidates_examined": 3729,
+    "feasible_candidates": 256,
+    "original_energy_and_coset_replayed": true,
+    "complete_radius_enumeration": true
+  },
+  "independent_root_product_minimum": [
+    3010,
+    1
+  ],
+  "noncanonical_integral_basis": {
+    "dimension": 4,
+    "ring_rank": 1,
+    "mode": "primitive_coset",
+    "binary_codimension": 2,
+    "condition_bound": [
+      9,
+      1
+    ],
+    "witness": [
+      0,
+      1,
+      0,
+      0
+    ],
+    "witness_norm_squared": 1,
+    "witness_energy": [
+      2,
+      1
+    ],
+    "radius_squared": 6,
+    "status": "SOLVED",
+    "minimum": [
+      2,
+      1
+    ],
+    "vector": [
+      -1,
+      1,
+      -1,
+      1
+    ],
+    "transformed_vector": [
+      -2,
+      1,
+      0,
+      0
+    ],
+    "candidates_examined": 233,
+    "feasible_candidates": 62,
+    "original_energy_and_coset_replayed": true,
+    "complete_radius_enumeration": true
+  },
+  "nonfree_binary_certificate": {
+    "binary_codimension": 2,
+    "witness": [
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "witness_norm_squared": 2,
+    "radius_squared": 1812,
+    "condition_bound": [
+      32918,
+      1
+    ]
+  },
+  "nonfree_resource_limit": {
+    "dimension": 32,
+    "ring_rank": 1,
+    "mode": "primitive_coset",
+    "binary_codimension": 2,
+    "condition_bound": [
+      32918,
+      1
+    ],
+    "witness": [
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "witness_norm_squared": 2,
+    "witness_energy": [
+      6,
+      1
+    ],
+    "radius_squared": 1812,
+    "status": "RESOURCE_LIMIT",
+    "reason": "certified radius exceeds configured limit"
+  },
+  "rejected_spectral_certificate": {
+    "status": "REJECTED_SPECTRAL_CERTIFICATE",
+    "lower_certificate": {
+      "ok": false,
+      "failed_pivot": 0,
+      "negative_vector": [
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "negative_energy": [
+        -9,
+        1
+      ]
+    },
+    "upper_certificate": {
+      "ok": true,
+      "diagonal": [
+        [
+          10,
+          1
+        ],
+        [
+          10,
+          1
+        ]
+      ],
+      "zero_pivots": 0,
+      "gram_identity_verified": true
+    }
+  },
+  "candidate_cap_is_not_NO": {
+    "dimension": 2,
+    "ring_rank": 1,
+    "mode": "primitive_coset",
+    "binary_codimension": 2,
+    "condition_bound": [
+      1,
+      1
+    ],
+    "witness": [
+      1,
+      1
+    ],
+    "witness_norm_squared": 2,
+    "witness_energy": [
+      2,
+      1
+    ],
+    "radius_squared": 2,
+    "status": "RESOURCE_LIMIT",
+    "reason": "candidate cap reached",
+    "candidates_examined": 1
+  },
+  "hashes": {
+    "ramified_shell.py": "640f8426910f4756d101828ff931cebf615bf488eabd6107d32e96ab1261c0a2",
+    "weak_scalar_collapse.py": "5c0bc4fbeac75758fc8a5b65fe0c7b3b8bfd62026b8a5a8c900be8adf36317a8",
+    "nonfree_class.json": "8ce2722857f9eed8b32c355c62cc89b7f727e76df3c33b53364ec6ec762394eb"
+  },
+  "elapsed_seconds": 2.264,
+  "scope": "Exact global/primitive search only when spectral certificate and configured resource limits permit. No universal conditioning theorem or nonfree full-enumeration claim."
+}

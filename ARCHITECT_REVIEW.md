@@ -5,6 +5,28 @@ power-of-two cyclotomic rings, including nonfree modules and arbitrary
 input bases and invariant metrics. It is **unproved** in this workspace.
 No approximation theorem or finite support audit completes that target.
 
+Latest strong-edge audit: [ramified image-shell search](RAMIFIED_SHELL.md)
+is an actual exact global/primitive solver for certified transformed
+condition \(\kappa\), with runtime \(D^{O(r\kappa)}\operatorname{poly}(S)\).
+Its binary image argument uses arbitrary integral action matrices and
+does not assume a free presentation. Exact code, closed-ball boundaries,
+membership, original-basis recovery and resource statuses pass independent
+review. The focused Lean proof includes every-threshold equivalence and
+the sharp implemented floor radius under explicit witness/PSD certificates.
+
+The scalar strong family and growing nonfree induced family are proved
+examples. Universal polylogarithmic conditioning is excluded by
+\(\lambda_1(L)\lambda_1(L^*)\leq2\sqrt\kappa\) and the prior dense family;
+finding a basis cannot erase this obstruction. This is a limit of the
+certified shell method, not of the requested quantum algorithm.
+
+The [Gaussian-coset frame theorem](GAUSSIAN_COSET_MOMENTS.md) applies
+uniformly, including those residual inputs. Degree-four exact moments
+suffice for polynomial-bit reconstruction within one occupied global-shell
+coset, with common normalization removed algebraically. An occupied-coset
+and moment factory remains unconstructed. This conditional recovery theorem
+does not bound sampling overlap or supply a low-degree SOS refutation.
+
 Latest positive scalar audit: [weak scalar collapse](WEAK_SCALAR_COLLAPSE.md)
 is exact homogeneous SVP descent under a checked half-block comparison
 at actual integral splits. Nonzero-child extraction, every-threshold
