@@ -1,0 +1,1361 @@
+{
+  "scope": "exact affine CVP response; quartic blocks or supplied orthogonal sums; one optional global parity",
+  "candidate_count_per_query": 625,
+  "quartic_sum_candidate_count_per_query": "1250 times number of blocks",
+  "degree_eight_parent_schur_and_parity_checks": 6,
+  "quartic_sum_checks": [
+    {
+      "blocks": 2,
+      "dimension": 8,
+      "metric_family": "identity",
+      "target_kind": "half_integer",
+      "parity": null,
+      "minimum": [
+        2,
+        1
+      ],
+      "minimizer_count": 256,
+      "winning_parity_allocations": 4,
+      "candidate_loop_count": 2500,
+      "independent_local_sphere_and_exhaustive_allocation_match": true
+    },
+    {
+      "blocks": 2,
+      "dimension": 8,
+      "metric_family": "identity",
+      "target_kind": "half_integer",
+      "parity": 0,
+      "minimum": [
+        2,
+        1
+      ],
+      "minimizer_count": 128,
+      "winning_parity_allocations": 2,
+      "candidate_loop_count": 2500,
+      "independent_local_sphere_and_exhaustive_allocation_match": true
+    },
+    {
+      "blocks": 2,
+      "dimension": 8,
+      "metric_family": "identity",
+      "target_kind": "half_integer",
+      "parity": 1,
+      "minimum": [
+        2,
+        1
+      ],
+      "minimizer_count": 128,
+      "winning_parity_allocations": 2,
+      "candidate_loop_count": 2500,
+      "independent_local_sphere_and_exhaustive_allocation_match": true
+    },
+    {
+      "blocks": 2,
+      "dimension": 8,
+      "metric_family": "identity",
+      "target_kind": "origin",
+      "parity": null,
+      "minimum": [
+        0,
+        1
+      ],
+      "minimizer_count": 1,
+      "winning_parity_allocations": 1,
+      "candidate_loop_count": 2500,
+      "independent_local_sphere_and_exhaustive_allocation_match": true
+    },
+    {
+      "blocks": 2,
+      "dimension": 8,
+      "metric_family": "identity",
+      "target_kind": "origin",
+      "parity": 0,
+      "minimum": [
+        0,
+        1
+      ],
+      "minimizer_count": 1,
+      "winning_parity_allocations": 1,
+      "candidate_loop_count": 2500,
+      "independent_local_sphere_and_exhaustive_allocation_match": true
+    },
+    {
+      "blocks": 2,
+      "dimension": 8,
+      "metric_family": "identity",
+      "target_kind": "origin",
+      "parity": 1,
+      "minimum": [
+        1,
+        1
+      ],
+      "minimizer_count": 16,
+      "winning_parity_allocations": 2,
+      "candidate_loop_count": 2500,
+      "independent_local_sphere_and_exhaustive_allocation_match": true
+    },
+    {
+      "blocks": 2,
+      "dimension": 8,
+      "metric_family": "identity",
+      "target_kind": "rational",
+      "parity": null,
+      "minimum": [
+        1123,
+        2025
+      ],
+      "minimizer_count": 1,
+      "winning_parity_allocations": 1,
+      "candidate_loop_count": 2500,
+      "independent_local_sphere_and_exhaustive_allocation_match": true
+    },
+    {
+      "blocks": 2,
+      "dimension": 8,
+      "metric_family": "identity",
+      "target_kind": "rational",
+      "parity": 0,
+      "minimum": [
+        1123,
+        2025
+      ],
+      "minimizer_count": 1,
+      "winning_parity_allocations": 1,
+      "candidate_loop_count": 2500,
+      "independent_local_sphere_and_exhaustive_allocation_match": true
+    },
+    {
+      "blocks": 2,
+      "dimension": 8,
+      "metric_family": "identity",
+      "target_kind": "rational",
+      "parity": 1,
+      "minimum": [
+        1528,
+        2025
+      ],
+      "minimizer_count": 2,
+      "winning_parity_allocations": 2,
+      "candidate_loop_count": 2500,
+      "independent_local_sphere_and_exhaustive_allocation_match": true
+    },
+    {
+      "blocks": 2,
+      "dimension": 8,
+      "metric_family": "mixed_pell",
+      "target_kind": "rational",
+      "parity": null,
+      "minimum": [
+        1207047889,
+        2029052025
+      ],
+      "minimizer_count": 1,
+      "winning_parity_allocations": 1,
+      "candidate_loop_count": 2500,
+      "independent_local_sphere_and_exhaustive_allocation_match": true
+    },
+    {
+      "blocks": 2,
+      "dimension": 8,
+      "metric_family": "mixed_pell",
+      "target_kind": "rational",
+      "parity": 0,
+      "minimum": [
+        1207047889,
+        2029052025
+      ],
+      "minimizer_count": 1,
+      "winning_parity_allocations": 1,
+      "candidate_loop_count": 2500,
+      "independent_local_sphere_and_exhaustive_allocation_match": true
+    },
+    {
+      "blocks": 2,
+      "dimension": 8,
+      "metric_family": "mixed_pell",
+      "target_kind": "rational",
+      "parity": 1,
+      "minimum": [
+        1221237064,
+        2029052025
+      ],
+      "minimizer_count": 1,
+      "winning_parity_allocations": 1,
+      "candidate_loop_count": 2500,
+      "independent_local_sphere_and_exhaustive_allocation_match": true
+    },
+    {
+      "blocks": 2,
+      "dimension": 8,
+      "metric_family": "mixed_pell",
+      "target_kind": "transported_rational",
+      "parity": null,
+      "minimum": [
+        10469,
+        14700
+      ],
+      "minimizer_count": 2,
+      "winning_parity_allocations": 2,
+      "candidate_loop_count": 2500,
+      "independent_local_sphere_and_exhaustive_allocation_match": true
+    },
+    {
+      "blocks": 2,
+      "dimension": 8,
+      "metric_family": "mixed_pell",
+      "target_kind": "transported_rational",
+      "parity": 0,
+      "minimum": [
+        10469,
+        14700
+      ],
+      "minimizer_count": 1,
+      "winning_parity_allocations": 1,
+      "candidate_loop_count": 2500,
+      "independent_local_sphere_and_exhaustive_allocation_match": true
+    },
+    {
+      "blocks": 2,
+      "dimension": 8,
+      "metric_family": "mixed_pell",
+      "target_kind": "transported_rational",
+      "parity": 1,
+      "minimum": [
+        10469,
+        14700
+      ],
+      "minimizer_count": 1,
+      "winning_parity_allocations": 1,
+      "candidate_loop_count": 2500,
+      "independent_local_sphere_and_exhaustive_allocation_match": true
+    },
+    {
+      "blocks": 4,
+      "dimension": 16,
+      "metric_family": "identity",
+      "target_kind": "half_integer",
+      "parity": null,
+      "minimum": [
+        4,
+        1
+      ],
+      "minimizer_count": 65536,
+      "winning_parity_allocations": 16,
+      "candidate_loop_count": 5000,
+      "independent_local_sphere_and_exhaustive_allocation_match": true
+    },
+    {
+      "blocks": 4,
+      "dimension": 16,
+      "metric_family": "identity",
+      "target_kind": "half_integer",
+      "parity": 0,
+      "minimum": [
+        4,
+        1
+      ],
+      "minimizer_count": 32768,
+      "winning_parity_allocations": 8,
+      "candidate_loop_count": 5000,
+      "independent_local_sphere_and_exhaustive_allocation_match": true
+    },
+    {
+      "blocks": 4,
+      "dimension": 16,
+      "metric_family": "identity",
+      "target_kind": "half_integer",
+      "parity": 1,
+      "minimum": [
+        4,
+        1
+      ],
+      "minimizer_count": 32768,
+      "winning_parity_allocations": 8,
+      "candidate_loop_count": 5000,
+      "independent_local_sphere_and_exhaustive_allocation_match": true
+    },
+    {
+      "blocks": 4,
+      "dimension": 16,
+      "metric_family": "identity",
+      "target_kind": "origin",
+      "parity": null,
+      "minimum": [
+        0,
+        1
+      ],
+      "minimizer_count": 1,
+      "winning_parity_allocations": 1,
+      "candidate_loop_count": 5000,
+      "independent_local_sphere_and_exhaustive_allocation_match": true
+    },
+    {
+      "blocks": 4,
+      "dimension": 16,
+      "metric_family": "identity",
+      "target_kind": "origin",
+      "parity": 0,
+      "minimum": [
+        0,
+        1
+      ],
+      "minimizer_count": 1,
+      "winning_parity_allocations": 1,
+      "candidate_loop_count": 5000,
+      "independent_local_sphere_and_exhaustive_allocation_match": true
+    },
+    {
+      "blocks": 4,
+      "dimension": 16,
+      "metric_family": "identity",
+      "target_kind": "origin",
+      "parity": 1,
+      "minimum": [
+        1,
+        1
+      ],
+      "minimizer_count": 32,
+      "winning_parity_allocations": 4,
+      "candidate_loop_count": 5000,
+      "independent_local_sphere_and_exhaustive_allocation_match": true
+    },
+    {
+      "blocks": 4,
+      "dimension": 16,
+      "metric_family": "identity",
+      "target_kind": "rational",
+      "parity": null,
+      "minimum": [
+        771873569,
+        556212800
+      ],
+      "minimizer_count": 1,
+      "winning_parity_allocations": 1,
+      "candidate_loop_count": 5000,
+      "independent_local_sphere_and_exhaustive_allocation_match": true
+    },
+    {
+      "blocks": 4,
+      "dimension": 16,
+      "metric_family": "identity",
+      "target_kind": "rational",
+      "parity": 0,
+      "minimum": [
+        771873569,
+        556212800
+      ],
+      "minimizer_count": 1,
+      "winning_parity_allocations": 1,
+      "candidate_loop_count": 5000,
+      "independent_local_sphere_and_exhaustive_allocation_match": true
+    },
+    {
+      "blocks": 4,
+      "dimension": 16,
+      "metric_family": "identity",
+      "target_kind": "rational",
+      "parity": 1,
+      "minimum": [
+        870028769,
+        556212800
+      ],
+      "minimizer_count": 2,
+      "winning_parity_allocations": 2,
+      "candidate_loop_count": 5000,
+      "independent_local_sphere_and_exhaustive_allocation_match": true
+    },
+    {
+      "blocks": 4,
+      "dimension": 16,
+      "metric_family": "mixed_pell",
+      "target_kind": "rational",
+      "parity": null,
+      "minimum": [
+        13317883,
+        3049200
+      ],
+      "minimizer_count": 1,
+      "winning_parity_allocations": 1,
+      "candidate_loop_count": 5000,
+      "independent_local_sphere_and_exhaustive_allocation_match": true
+    },
+    {
+      "blocks": 4,
+      "dimension": 16,
+      "metric_family": "mixed_pell",
+      "target_kind": "rational",
+      "parity": 0,
+      "minimum": [
+        13456483,
+        3049200
+      ],
+      "minimizer_count": 1,
+      "winning_parity_allocations": 1,
+      "candidate_loop_count": 5000,
+      "independent_local_sphere_and_exhaustive_allocation_match": true
+    },
+    {
+      "blocks": 4,
+      "dimension": 16,
+      "metric_family": "mixed_pell",
+      "target_kind": "rational",
+      "parity": 1,
+      "minimum": [
+        13317883,
+        3049200
+      ],
+      "minimizer_count": 1,
+      "winning_parity_allocations": 1,
+      "candidate_loop_count": 5000,
+      "independent_local_sphere_and_exhaustive_allocation_match": true
+    },
+    {
+      "blocks": 4,
+      "dimension": 16,
+      "metric_family": "mixed_pell",
+      "target_kind": "transported_rational",
+      "parity": null,
+      "minimum": [
+        10189,
+        2940
+      ],
+      "minimizer_count": 2,
+      "winning_parity_allocations": 2,
+      "candidate_loop_count": 5000,
+      "independent_local_sphere_and_exhaustive_allocation_match": true
+    },
+    {
+      "blocks": 4,
+      "dimension": 16,
+      "metric_family": "mixed_pell",
+      "target_kind": "transported_rational",
+      "parity": 0,
+      "minimum": [
+        10189,
+        2940
+      ],
+      "minimizer_count": 1,
+      "winning_parity_allocations": 1,
+      "candidate_loop_count": 5000,
+      "independent_local_sphere_and_exhaustive_allocation_match": true
+    },
+    {
+      "blocks": 4,
+      "dimension": 16,
+      "metric_family": "mixed_pell",
+      "target_kind": "transported_rational",
+      "parity": 1,
+      "minimum": [
+        10189,
+        2940
+      ],
+      "minimizer_count": 1,
+      "winning_parity_allocations": 1,
+      "candidate_loop_count": 5000,
+      "independent_local_sphere_and_exhaustive_allocation_match": true
+    },
+    {
+      "blocks": 8,
+      "dimension": 32,
+      "metric_family": "identity",
+      "target_kind": "half_integer",
+      "parity": null,
+      "minimum": [
+        8,
+        1
+      ],
+      "minimizer_count": 4294967296,
+      "winning_parity_allocations": 256,
+      "candidate_loop_count": 10000,
+      "independent_local_sphere_and_exhaustive_allocation_match": true
+    },
+    {
+      "blocks": 8,
+      "dimension": 32,
+      "metric_family": "identity",
+      "target_kind": "half_integer",
+      "parity": 0,
+      "minimum": [
+        8,
+        1
+      ],
+      "minimizer_count": 2147483648,
+      "winning_parity_allocations": 128,
+      "candidate_loop_count": 10000,
+      "independent_local_sphere_and_exhaustive_allocation_match": true
+    },
+    {
+      "blocks": 8,
+      "dimension": 32,
+      "metric_family": "identity",
+      "target_kind": "half_integer",
+      "parity": 1,
+      "minimum": [
+        8,
+        1
+      ],
+      "minimizer_count": 2147483648,
+      "winning_parity_allocations": 128,
+      "candidate_loop_count": 10000,
+      "independent_local_sphere_and_exhaustive_allocation_match": true
+    },
+    {
+      "blocks": 8,
+      "dimension": 32,
+      "metric_family": "identity",
+      "target_kind": "origin",
+      "parity": null,
+      "minimum": [
+        0,
+        1
+      ],
+      "minimizer_count": 1,
+      "winning_parity_allocations": 1,
+      "candidate_loop_count": 10000,
+      "independent_local_sphere_and_exhaustive_allocation_match": true
+    },
+    {
+      "blocks": 8,
+      "dimension": 32,
+      "metric_family": "identity",
+      "target_kind": "origin",
+      "parity": 0,
+      "minimum": [
+        0,
+        1
+      ],
+      "minimizer_count": 1,
+      "winning_parity_allocations": 1,
+      "candidate_loop_count": 10000,
+      "independent_local_sphere_and_exhaustive_allocation_match": true
+    },
+    {
+      "blocks": 8,
+      "dimension": 32,
+      "metric_family": "identity",
+      "target_kind": "origin",
+      "parity": 1,
+      "minimum": [
+        1,
+        1
+      ],
+      "minimizer_count": 64,
+      "winning_parity_allocations": 8,
+      "candidate_loop_count": 10000,
+      "independent_local_sphere_and_exhaustive_allocation_match": true
+    },
+    {
+      "blocks": 8,
+      "dimension": 32,
+      "metric_family": "identity",
+      "target_kind": "rational",
+      "parity": null,
+      "minimum": [
+        579510089969,
+        248127909120
+      ],
+      "minimizer_count": 4,
+      "winning_parity_allocations": 2,
+      "candidate_loop_count": 10000,
+      "independent_local_sphere_and_exhaustive_allocation_match": true
+    },
+    {
+      "blocks": 8,
+      "dimension": 32,
+      "metric_family": "identity",
+      "target_kind": "rational",
+      "parity": 0,
+      "minimum": [
+        579510089969,
+        248127909120
+      ],
+      "minimizer_count": 2,
+      "winning_parity_allocations": 1,
+      "candidate_loop_count": 10000,
+      "independent_local_sphere_and_exhaustive_allocation_match": true
+    },
+    {
+      "blocks": 8,
+      "dimension": 32,
+      "metric_family": "identity",
+      "target_kind": "rational",
+      "parity": 1,
+      "minimum": [
+        579510089969,
+        248127909120
+      ],
+      "minimizer_count": 2,
+      "winning_parity_allocations": 1,
+      "candidate_loop_count": 10000,
+      "independent_local_sphere_and_exhaustive_allocation_match": true
+    },
+    {
+      "blocks": 8,
+      "dimension": 32,
+      "metric_family": "mixed_pell",
+      "target_kind": "rational",
+      "parity": null,
+      "minimum": [
+        24211610085451,
+        4169927361600
+      ],
+      "minimizer_count": 2,
+      "winning_parity_allocations": 2,
+      "candidate_loop_count": 10000,
+      "independent_local_sphere_and_exhaustive_allocation_match": true
+    },
+    {
+      "blocks": 8,
+      "dimension": 32,
+      "metric_family": "mixed_pell",
+      "target_kind": "rational",
+      "parity": 0,
+      "minimum": [
+        24211610085451,
+        4169927361600
+      ],
+      "minimizer_count": 1,
+      "winning_parity_allocations": 1,
+      "candidate_loop_count": 10000,
+      "independent_local_sphere_and_exhaustive_allocation_match": true
+    },
+    {
+      "blocks": 8,
+      "dimension": 32,
+      "metric_family": "mixed_pell",
+      "target_kind": "rational",
+      "parity": 1,
+      "minimum": [
+        24211610085451,
+        4169927361600
+      ],
+      "minimizer_count": 1,
+      "winning_parity_allocations": 1,
+      "candidate_loop_count": 10000,
+      "independent_local_sphere_and_exhaustive_allocation_match": true
+    },
+    {
+      "blocks": 8,
+      "dimension": 32,
+      "metric_family": "mixed_pell",
+      "target_kind": "transported_rational",
+      "parity": null,
+      "minimum": [
+        10189,
+        1470
+      ],
+      "minimizer_count": 4,
+      "winning_parity_allocations": 4,
+      "candidate_loop_count": 10000,
+      "independent_local_sphere_and_exhaustive_allocation_match": true
+    },
+    {
+      "blocks": 8,
+      "dimension": 32,
+      "metric_family": "mixed_pell",
+      "target_kind": "transported_rational",
+      "parity": 0,
+      "minimum": [
+        10189,
+        1470
+      ],
+      "minimizer_count": 2,
+      "winning_parity_allocations": 2,
+      "candidate_loop_count": 10000,
+      "independent_local_sphere_and_exhaustive_allocation_match": true
+    },
+    {
+      "blocks": 8,
+      "dimension": 32,
+      "metric_family": "mixed_pell",
+      "target_kind": "transported_rational",
+      "parity": 1,
+      "minimum": [
+        10189,
+        1470
+      ],
+      "minimizer_count": 2,
+      "winning_parity_allocations": 2,
+      "candidate_loop_count": 10000,
+      "independent_local_sphere_and_exhaustive_allocation_match": true
+    }
+  ],
+  "quartic_sum_query_count": 45,
+  "degree_sixteen_parent_checks": [
+    {
+      "degree": 16,
+      "child_degree": 8,
+      "quartic_child_blocks": 2,
+      "dense_cross_entries": 64,
+      "parent_parity": 0,
+      "boundary_max_bits": 0,
+      "minimum_conditional_energy": [
+        0,
+        1
+      ],
+      "minimizer_count": 1,
+      "winning_parity_allocations": 1,
+      "schur_direct_energy_and_independent_allocation_match": true
+    },
+    {
+      "degree": 16,
+      "child_degree": 8,
+      "quartic_child_blocks": 2,
+      "dense_cross_entries": 64,
+      "parent_parity": 1,
+      "boundary_max_bits": 0,
+      "minimum_conditional_energy": [
+        23,
+        1
+      ],
+      "minimizer_count": 16,
+      "winning_parity_allocations": 2,
+      "schur_direct_energy_and_independent_allocation_match": true
+    },
+    {
+      "degree": 16,
+      "child_degree": 8,
+      "quartic_child_blocks": 2,
+      "dense_cross_entries": 64,
+      "parent_parity": 0,
+      "boundary_max_bits": 2,
+      "minimum_conditional_energy": [
+        738,
+        1
+      ],
+      "minimizer_count": 1,
+      "winning_parity_allocations": 1,
+      "schur_direct_energy_and_independent_allocation_match": true
+    },
+    {
+      "degree": 16,
+      "child_degree": 8,
+      "quartic_child_blocks": 2,
+      "dense_cross_entries": 64,
+      "parent_parity": 1,
+      "boundary_max_bits": 2,
+      "minimum_conditional_energy": [
+        727,
+        1
+      ],
+      "minimizer_count": 1,
+      "winning_parity_allocations": 1,
+      "schur_direct_energy_and_independent_allocation_match": true
+    },
+    {
+      "degree": 16,
+      "child_degree": 8,
+      "quartic_child_blocks": 2,
+      "dense_cross_entries": 64,
+      "parent_parity": 0,
+      "boundary_max_bits": 100,
+      "minimum_conditional_energy": [
+        39483365949119373776908023483412422700587084148727984344423148,
+        1
+      ],
+      "minimizer_count": 1,
+      "winning_parity_allocations": 1,
+      "schur_direct_energy_and_independent_allocation_match": true
+    },
+    {
+      "degree": 16,
+      "child_degree": 8,
+      "quartic_child_blocks": 2,
+      "dense_cross_entries": 64,
+      "parent_parity": 1,
+      "boundary_max_bits": 100,
+      "minimum_conditional_energy": [
+        39483365949119373776908023483412422700587084148727984344423145,
+        1
+      ],
+      "minimizer_count": 1,
+      "winning_parity_allocations": 1,
+      "schur_direct_energy_and_independent_allocation_match": true
+    }
+  ],
+  "independent_check": "exact rational LDL sphere enumeration",
+  "seed": 20261201,
+  "metric_count": 30,
+  "queries": 390,
+  "tie_queries": 129,
+  "independent_leaves": 1707,
+  "largest_input_c_bits": 5211,
+  "cases": [
+    {
+      "label": "identity",
+      "input_c_bits": 1,
+      "input_a_bits": 0,
+      "reduced_c": [
+        1,
+        1
+      ],
+      "reduced_a": [
+        0,
+        1
+      ],
+      "unit_max_bits": 1,
+      "reduction_steps": 0,
+      "queries": 13,
+      "tie_queries": 5,
+      "largest_independent_enumeration_leaf_count": 16,
+      "gram_unimodularity_and_parity_verified": true
+    },
+    {
+      "label": "reduced_boundary",
+      "input_c_bits": 2,
+      "input_a_bits": 1,
+      "reduced_c": [
+        2,
+        1
+      ],
+      "reduced_a": [
+        1,
+        1
+      ],
+      "unit_max_bits": 1,
+      "reduction_steps": 0,
+      "queries": 13,
+      "tie_queries": 4,
+      "largest_independent_enumeration_leaf_count": 25,
+      "gram_unimodularity_and_parity_verified": true
+    },
+    {
+      "label": "rational_metric",
+      "input_c_bits": 3,
+      "input_a_bits": 3,
+      "reduced_c": [
+        1,
+        1
+      ],
+      "reduced_a": [
+        2,
+        5
+      ],
+      "unit_max_bits": 1,
+      "reduction_steps": 1,
+      "queries": 13,
+      "tie_queries": 4,
+      "largest_independent_enumeration_leaf_count": 11,
+      "gram_unimodularity_and_parity_verified": true
+    },
+    {
+      "label": "random",
+      "input_c_bits": 7,
+      "input_a_bits": 5,
+      "reduced_c": [
+        69,
+        1
+      ],
+      "reduced_a": [
+        22,
+        1
+      ],
+      "unit_max_bits": 1,
+      "reduction_steps": 0,
+      "queries": 13,
+      "tie_queries": 4,
+      "largest_independent_enumeration_leaf_count": 11,
+      "gram_unimodularity_and_parity_verified": true
+    },
+    {
+      "label": "random",
+      "input_c_bits": 7,
+      "input_a_bits": 5,
+      "reduced_c": [
+        72,
+        1
+      ],
+      "reduced_a": [
+        27,
+        1
+      ],
+      "unit_max_bits": 1,
+      "reduction_steps": 0,
+      "queries": 13,
+      "tie_queries": 4,
+      "largest_independent_enumeration_leaf_count": 11,
+      "gram_unimodularity_and_parity_verified": true
+    },
+    {
+      "label": "random",
+      "input_c_bits": 6,
+      "input_a_bits": 5,
+      "reduced_c": [
+        43,
+        1
+      ],
+      "reduced_a": [
+        21,
+        1
+      ],
+      "unit_max_bits": 1,
+      "reduction_steps": 0,
+      "queries": 13,
+      "tie_queries": 4,
+      "largest_independent_enumeration_leaf_count": 11,
+      "gram_unimodularity_and_parity_verified": true
+    },
+    {
+      "label": "random",
+      "input_c_bits": 6,
+      "input_a_bits": 3,
+      "reduced_c": [
+        33,
+        1
+      ],
+      "reduced_a": [
+        -5,
+        1
+      ],
+      "unit_max_bits": 1,
+      "reduction_steps": 0,
+      "queries": 13,
+      "tie_queries": 4,
+      "largest_independent_enumeration_leaf_count": 9,
+      "gram_unimodularity_and_parity_verified": true
+    },
+    {
+      "label": "random",
+      "input_c_bits": 6,
+      "input_a_bits": 5,
+      "reduced_c": [
+        60,
+        1
+      ],
+      "reduced_a": [
+        23,
+        1
+      ],
+      "unit_max_bits": 1,
+      "reduction_steps": 0,
+      "queries": 13,
+      "tie_queries": 4,
+      "largest_independent_enumeration_leaf_count": 11,
+      "gram_unimodularity_and_parity_verified": true
+    },
+    {
+      "label": "random",
+      "input_c_bits": 7,
+      "input_a_bits": 5,
+      "reduced_c": [
+        75,
+        1
+      ],
+      "reduced_a": [
+        20,
+        1
+      ],
+      "unit_max_bits": 1,
+      "reduction_steps": 0,
+      "queries": 13,
+      "tie_queries": 4,
+      "largest_independent_enumeration_leaf_count": 11,
+      "gram_unimodularity_and_parity_verified": true
+    },
+    {
+      "label": "random",
+      "input_c_bits": 6,
+      "input_a_bits": 4,
+      "reduced_c": [
+        47,
+        1
+      ],
+      "reduced_a": [
+        15,
+        1
+      ],
+      "unit_max_bits": 1,
+      "reduction_steps": 0,
+      "queries": 13,
+      "tie_queries": 4,
+      "largest_independent_enumeration_leaf_count": 11,
+      "gram_unimodularity_and_parity_verified": true
+    },
+    {
+      "label": "random",
+      "input_c_bits": 6,
+      "input_a_bits": 5,
+      "reduced_c": [
+        35,
+        1
+      ],
+      "reduced_a": [
+        -16,
+        1
+      ],
+      "unit_max_bits": 1,
+      "reduction_steps": 0,
+      "queries": 13,
+      "tie_queries": 4,
+      "largest_independent_enumeration_leaf_count": 9,
+      "gram_unimodularity_and_parity_verified": true
+    },
+    {
+      "label": "random",
+      "input_c_bits": 5,
+      "input_a_bits": 1,
+      "reduced_c": [
+        24,
+        1
+      ],
+      "reduced_a": [
+        -1,
+        1
+      ],
+      "unit_max_bits": 1,
+      "reduction_steps": 0,
+      "queries": 13,
+      "tie_queries": 4,
+      "largest_independent_enumeration_leaf_count": 9,
+      "gram_unimodularity_and_parity_verified": true
+    },
+    {
+      "label": "random",
+      "input_c_bits": 7,
+      "input_a_bits": 4,
+      "reduced_c": [
+        80,
+        1
+      ],
+      "reduced_a": [
+        -12,
+        1
+      ],
+      "unit_max_bits": 1,
+      "reduction_steps": 0,
+      "queries": 13,
+      "tie_queries": 5,
+      "largest_independent_enumeration_leaf_count": 9,
+      "gram_unimodularity_and_parity_verified": true
+    },
+    {
+      "label": "random",
+      "input_c_bits": 5,
+      "input_a_bits": 5,
+      "reduced_c": [
+        5,
+        1
+      ],
+      "reduced_a": [
+        -2,
+        1
+      ],
+      "unit_max_bits": 1,
+      "reduction_steps": 1,
+      "queries": 13,
+      "tie_queries": 4,
+      "largest_independent_enumeration_leaf_count": 9,
+      "gram_unimodularity_and_parity_verified": true
+    },
+    {
+      "label": "random",
+      "input_c_bits": 6,
+      "input_a_bits": 6,
+      "reduced_c": [
+        29,
+        1
+      ],
+      "reduced_a": [
+        6,
+        1
+      ],
+      "unit_max_bits": 1,
+      "reduction_steps": 1,
+      "queries": 13,
+      "tie_queries": 4,
+      "largest_independent_enumeration_leaf_count": 11,
+      "gram_unimodularity_and_parity_verified": true
+    },
+    {
+      "label": "pell_1",
+      "input_c_bits": 2,
+      "input_a_bits": 2,
+      "reduced_c": [
+        1,
+        1
+      ],
+      "reduced_a": [
+        0,
+        1
+      ],
+      "unit_max_bits": 1,
+      "reduction_steps": 1,
+      "queries": 13,
+      "tie_queries": 5,
+      "largest_independent_enumeration_leaf_count": 16,
+      "gram_unimodularity_and_parity_verified": true
+    },
+    {
+      "label": "pell_1",
+      "input_c_bits": 5,
+      "input_a_bits": 5,
+      "reduced_c": [
+        5,
+        1
+      ],
+      "reduced_a": [
+        2,
+        1
+      ],
+      "unit_max_bits": 1,
+      "reduction_steps": 1,
+      "queries": 13,
+      "tie_queries": 4,
+      "largest_independent_enumeration_leaf_count": 11,
+      "gram_unimodularity_and_parity_verified": true
+    },
+    {
+      "label": "pell_1",
+      "input_c_bits": 4,
+      "input_a_bits": 3,
+      "reduced_c": [
+        7,
+        1
+      ],
+      "reduced_a": [
+        -3,
+        1
+      ],
+      "unit_max_bits": 1,
+      "reduction_steps": 1,
+      "queries": 13,
+      "tie_queries": 4,
+      "largest_independent_enumeration_leaf_count": 9,
+      "gram_unimodularity_and_parity_verified": true
+    },
+    {
+      "label": "pell_8",
+      "input_c_bits": 20,
+      "input_a_bits": 19,
+      "reduced_c": [
+        1,
+        1
+      ],
+      "reduced_a": [
+        0,
+        1
+      ],
+      "unit_max_bits": 10,
+      "reduction_steps": 8,
+      "queries": 13,
+      "tie_queries": 5,
+      "largest_independent_enumeration_leaf_count": 16,
+      "gram_unimodularity_and_parity_verified": true
+    },
+    {
+      "label": "pell_8",
+      "input_c_bits": 23,
+      "input_a_bits": 22,
+      "reduced_c": [
+        5,
+        1
+      ],
+      "reduced_a": [
+        2,
+        1
+      ],
+      "unit_max_bits": 10,
+      "reduction_steps": 8,
+      "queries": 13,
+      "tie_queries": 4,
+      "largest_independent_enumeration_leaf_count": 11,
+      "gram_unimodularity_and_parity_verified": true
+    },
+    {
+      "label": "pell_8",
+      "input_c_bits": 21,
+      "input_a_bits": 21,
+      "reduced_c": [
+        7,
+        1
+      ],
+      "reduced_a": [
+        -3,
+        1
+      ],
+      "unit_max_bits": 10,
+      "reduction_steps": 8,
+      "queries": 13,
+      "tie_queries": 4,
+      "largest_independent_enumeration_leaf_count": 9,
+      "gram_unimodularity_and_parity_verified": true
+    },
+    {
+      "label": "pell_64",
+      "input_c_bits": 162,
+      "input_a_bits": 162,
+      "reduced_c": [
+        1,
+        1
+      ],
+      "reduced_a": [
+        0,
+        1
+      ],
+      "unit_max_bits": 81,
+      "reduction_steps": 64,
+      "queries": 13,
+      "tie_queries": 5,
+      "largest_independent_enumeration_leaf_count": 16,
+      "gram_unimodularity_and_parity_verified": true
+    },
+    {
+      "label": "pell_64",
+      "input_c_bits": 165,
+      "input_a_bits": 165,
+      "reduced_c": [
+        5,
+        1
+      ],
+      "reduced_a": [
+        2,
+        1
+      ],
+      "unit_max_bits": 81,
+      "reduction_steps": 64,
+      "queries": 13,
+      "tie_queries": 4,
+      "largest_independent_enumeration_leaf_count": 11,
+      "gram_unimodularity_and_parity_verified": true
+    },
+    {
+      "label": "pell_64",
+      "input_c_bits": 164,
+      "input_a_bits": 163,
+      "reduced_c": [
+        7,
+        1
+      ],
+      "reduced_a": [
+        -3,
+        1
+      ],
+      "unit_max_bits": 81,
+      "reduction_steps": 64,
+      "queries": 13,
+      "tie_queries": 4,
+      "largest_independent_enumeration_leaf_count": 9,
+      "gram_unimodularity_and_parity_verified": true
+    },
+    {
+      "label": "pell_512",
+      "input_c_bits": 1302,
+      "input_a_bits": 1301,
+      "reduced_c": [
+        1,
+        1
+      ],
+      "reduced_a": [
+        0,
+        1
+      ],
+      "unit_max_bits": 651,
+      "reduction_steps": 512,
+      "queries": 13,
+      "tie_queries": 5,
+      "largest_independent_enumeration_leaf_count": 16,
+      "gram_unimodularity_and_parity_verified": true
+    },
+    {
+      "label": "pell_512",
+      "input_c_bits": 1305,
+      "input_a_bits": 1304,
+      "reduced_c": [
+        5,
+        1
+      ],
+      "reduced_a": [
+        2,
+        1
+      ],
+      "unit_max_bits": 651,
+      "reduction_steps": 512,
+      "queries": 13,
+      "tie_queries": 4,
+      "largest_independent_enumeration_leaf_count": 11,
+      "gram_unimodularity_and_parity_verified": true
+    },
+    {
+      "label": "pell_512",
+      "input_c_bits": 1303,
+      "input_a_bits": 1303,
+      "reduced_c": [
+        7,
+        1
+      ],
+      "reduced_a": [
+        -3,
+        1
+      ],
+      "unit_max_bits": 651,
+      "reduction_steps": 512,
+      "queries": 13,
+      "tie_queries": 5,
+      "largest_independent_enumeration_leaf_count": 9,
+      "gram_unimodularity_and_parity_verified": true
+    },
+    {
+      "label": "pell_2048",
+      "input_c_bits": 5208,
+      "input_a_bits": 5207,
+      "reduced_c": [
+        1,
+        1
+      ],
+      "reduced_a": [
+        0,
+        1
+      ],
+      "unit_max_bits": 2604,
+      "reduction_steps": 2048,
+      "queries": 13,
+      "tie_queries": 6,
+      "largest_independent_enumeration_leaf_count": 16,
+      "gram_unimodularity_and_parity_verified": true
+    },
+    {
+      "label": "pell_2048",
+      "input_c_bits": 5211,
+      "input_a_bits": 5210,
+      "reduced_c": [
+        5,
+        1
+      ],
+      "reduced_a": [
+        2,
+        1
+      ],
+      "unit_max_bits": 2604,
+      "reduction_steps": 2048,
+      "queries": 13,
+      "tie_queries": 4,
+      "largest_independent_enumeration_leaf_count": 11,
+      "gram_unimodularity_and_parity_verified": true
+    },
+    {
+      "label": "pell_2048",
+      "input_c_bits": 5209,
+      "input_a_bits": 5209,
+      "reduced_c": [
+        7,
+        1
+      ],
+      "reduced_a": [
+        -3,
+        1
+      ],
+      "unit_max_bits": 2604,
+      "reduction_steps": 2048,
+      "queries": 13,
+      "tie_queries": 4,
+      "largest_independent_enumeration_leaf_count": 9,
+      "gram_unimodularity_and_parity_verified": true
+    }
+  ],
+  "all_checks_passed": true,
+  "growing_degree_orthogonal_quartic_sum_response_implemented": true,
+  "general_child_or_global_parent_optimizer_proved": false,
+  "source_sha256": "72f1beb8801064f41c86f252613f00b2ebce6deec10dfef3281eadfe0cd0c959",
+  "quartic_reduction_source_sha256": "b03bd3c1189ef1ecd2a6c8687974f0f0e48d7ed92cdb3a1c0a84860d8261dfe9",
+  "elapsed_seconds": 2.336
+}

@@ -90,3 +90,22 @@ python3 experiments/block_energy_pruning.py
 It checks eight YES/NO inputs, exact sphere endpoints, singular PSD
 comparisons, an enormous within-block shear, and the unpromised-input
 runtime guard. The replay's scope is the certified block class.
+
+
+## Exact periodic response oracles
+
+```sh
+python3 experiments/periodic_response.py
+python3 experiments/quartic_response.py
+python3 lean/check_quartic_response.py
+```
+
+The Python commands use the standard library and write exact replay
+reports. They evaluate supplied-boundary child responses, including
+parity and Schur terms; they do not run the missing general exterior
+optimizer. The focused Lean command uses the configured Lean 4.35.0 and
+Mathlib setup. `QuarticResponse.lean` imports Mathlib directly, so this
+focused check does not require the earlier workspace `.olean` files.
+It proves the reduced quartic 625-window theorem globally, rather than
+assuming an exact-CVP interface. Unit preprocessing and the general
+quantum runtime are separate claims.

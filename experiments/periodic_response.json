@@ -1,0 +1,88 @@
+{
+  "status": "exact conditional-response implementation; no exterior optimizer",
+  "arithmetic": "integer and Fraction only",
+  "nearest_coset_bruteforce_cases": 68,
+  "feasible_witness_cases": 57,
+  "unimodular_wrapper_parent_bruteforce_cases": 4,
+  "invalid_inputs_rejected": 4,
+  "ties_and_nonsurjective_syndromes_checked": true,
+  "full_block_psd_schur_certificate_checked": true,
+  "zero_schur_pivot_checked": true,
+  "pell_large_height_cases": [
+    {
+      "unit_exponent": 1,
+      "A_bits": 2,
+      "fractional_target_image_order_bits": 4,
+      "syndrome_states_at_most": 2,
+      "coordinate_parity_costs": 4,
+      "shortest_projection_response": "1",
+      "parent_kernel_minimum_from_unit_isometry": 2,
+      "second_response_numerator_bits": 1,
+      "second_response_denominator_bits": 1,
+      "both_parent_energy_identities_exact": true
+    },
+    {
+      "unit_exponent": 2,
+      "A_bits": 5,
+      "fractional_target_image_order_bits": 9,
+      "syndrome_states_at_most": 2,
+      "coordinate_parity_costs": 4,
+      "shortest_projection_response": "1",
+      "parent_kernel_minimum_from_unit_isometry": 2,
+      "second_response_numerator_bits": 4,
+      "second_response_denominator_bits": 1,
+      "both_parent_energy_identities_exact": true
+    },
+    {
+      "unit_exponent": 8,
+      "A_bits": 20,
+      "fractional_target_image_order_bits": 39,
+      "syndrome_states_at_most": 2,
+      "coordinate_parity_costs": 4,
+      "shortest_projection_response": "1",
+      "parent_kernel_minimum_from_unit_isometry": 2,
+      "second_response_numerator_bits": 19,
+      "second_response_denominator_bits": 1,
+      "both_parent_energy_identities_exact": true
+    },
+    {
+      "unit_exponent": 64,
+      "A_bits": 162,
+      "fractional_target_image_order_bits": 324,
+      "syndrome_states_at_most": 2,
+      "coordinate_parity_costs": 4,
+      "shortest_projection_response": "1",
+      "parent_kernel_minimum_from_unit_isometry": 2,
+      "second_response_numerator_bits": 161,
+      "second_response_denominator_bits": 1,
+      "both_parent_energy_identities_exact": true
+    },
+    {
+      "unit_exponent": 512,
+      "A_bits": 1302,
+      "fractional_target_image_order_bits": 2603,
+      "syndrome_states_at_most": 2,
+      "coordinate_parity_costs": 4,
+      "shortest_projection_response": "1",
+      "parent_kernel_minimum_from_unit_isometry": 2,
+      "second_response_numerator_bits": 1301,
+      "second_response_denominator_bits": 1,
+      "both_parent_energy_identities_exact": true
+    },
+    {
+      "unit_exponent": 2048,
+      "A_bits": 5208,
+      "fractional_target_image_order_bits": 10415,
+      "syndrome_states_at_most": 2,
+      "coordinate_parity_costs": 4,
+      "shortest_projection_response": "1",
+      "parent_kernel_minimum_from_unit_isometry": 2,
+      "second_response_numerator_bits": 5207,
+      "second_response_denominator_bits": 1,
+      "both_parent_energy_identities_exact": true
+    }
+  ],
+  "scope": "No closure under another minimization or quantum sampling success bound is claimed.",
+  "all_checks_passed": true,
+  "source_sha256": "8d36da7e234ce6eb16392ae17f4fc164f1c6b1ef353b067619dfdb805a6e4fe6"
+}

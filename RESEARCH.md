@@ -1,3 +1,32 @@
+The next tower operation is now executable on explicit child classes:
+[symbolic periodic responses](SYMBOLIC_RESPONSES.md). Diagonal children
+with any binary syndrome use \(O(d2^r)\) exact floor/min-plus operations.
+Free quartic children use a constant 625-point window after unit
+preprocessing, and orthogonal sums use a two-state parity DP. These
+oracles evaluate the exact conditional minimum and recover a child
+vector at a supplied boundary; they do not yet minimize over that boundary.
+The [replay](experiments/quartic_response.json) covers 390 quartic
+queries, 45 sum queries, and actual dense degree-eight/degree-sixteen
+parent checks with large coefficient heights.
+
+[QuarticResponse.lean](lean/QuarticResponse.lean) proves GLOBAL
+parity-CVP equivalence to the finite window for every target and
+threshold, including spectral/covering bounds, closest-point existence,
+and containment of every minimizer. Its
+[focused audit](lean/quartic_response_audit.json) is separate from the
+earlier global audit; quantum circuit synthesis and general tower
+closure are not claimed formalized.
+
+The arithmetic state size cannot be handled by a generic short list.
+The independently audited [Schur-period bound](SCHUR_PERIODS.md) proves
+that every genuinely coupled free rank-one edge has at least
+\(2^{n'/2}\) fractional classes, where \(n'\) is the child field degree.
+This rules out enumerating all those classes within the general target
+bound. The implemented floor circuits bypass large periods on their
+stated child classes. The critical task is now an exact implicit
+minimization/closure operation for general coupled responses, preserving
+the primitive promise and all arithmetic compatibility.
+
 A constructive exact subclass solver is now proved and implemented:
 [block energy pruning](BLOCK_ENERGY_PRUNING.md). For a certified block
 comparison in an actual integral basis, the primitive quotient and

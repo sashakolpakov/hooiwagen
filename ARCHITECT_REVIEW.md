@@ -5,6 +5,21 @@ power-of-two cyclotomic rings, including nonfree modules and arbitrary
 input bases and invariant metrics. It is **unproved** in this workspace.
 No approximation theorem or finite support audit completes that target.
 
+Latest response audit: the [diagonal and quartic arithmetic oracles](SYMBOLIC_RESPONSES.md)
+are explicit and checked, with no supplied CVP oracle. The quartic window
+has a focused Lean global-correctness proof under just its actual reduced
+metric assumptions. Orthogonal quartic sums and dense-parent interfaces
+are implemented too. These close response EVALUATION on those classes;
+exterior minimization and general merge closure remain missing.
+
+A new [denominator/index bound](SCHUR_PERIODS.md) also passes audit.
+Any nonzero free rank-one Schur coupling has a fractional image of
+size at least \(2^{n'/2}\). Thus the next theorem cannot simply
+assert a small finite-state enumeration at every coupled high-degree
+edge. Exact periodic arithmetic or a different implicit operation is
+needed. The Pell example shows that a large image can still have a
+small evaluable floor circuit, so this is not an optimizer lower bound.
+
 Latest constructive algorithm audit: [block-energy pruning](BLOCK_ENERGY_PRUNING.md)
 provides exact promised search when a suitable comparison to actual
 integral coordinate blocks is certified. The support theorem and
@@ -52,10 +67,11 @@ b^{\mathsf T}(D-C^{\mathsf T}A^{-1}C)b
 
 A proof must construct a quasipolynomial description of the low-energy
 response, including its affine gluing information, and keep that bound
-under merges. Assuming that the distance term can already be evaluated
-efficiently would introduce an unconstructed exact-CVP oracle. A min-plus
-response algorithm would avoid a Gibbs normalization and the tiny energy
-spacing, but its arithmetic compression has not been established.
+under merges. For diagonal, supplied orthogonalizable, and free quartic child classes,
+that distance term now has an explicit exact implementation. Assuming
+the same oracle for arbitrary child metrics would still be unjustified.
+A closed min-plus response algorithm would avoid Gibbs normalization
+and tiny energy spacing, but general exact elimination is not established.
 
 Full-rank coefficient interfaces alone do not refute energy pruning.
 For example \(3I+J+J^{\mathsf T}\) has a full-rank even/odd cross
