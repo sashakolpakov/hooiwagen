@@ -1,3 +1,27 @@
+The current critical path is the [total cooling and descent bound](TOTAL_COOLING_BOUND.md).
+An exact determinant cutoff preserves every possible short vector and the
+primitive promise. A computed short integer basis supplies a coherent warm
+Gaussian with constant preparation success. Only \(O(\log D)\) width stages
+are needed to reach a temperature where an occupied quarter-turn coset gives
+an exact minimum with probability at least \(1/(2D+1)\). Occupation and total
+stage success remain unproved. The specified gcd/Hamming restoration filter
+fails a uniform bound, including on a growing promised nonfree family.
+
+The weaker active target is a verified contraction
+\[
+q(v)-B\le(1-1/\operatorname{poly}(D))(q(a)-B),\qquad v\in C.
+\]
+Independent retries at each stored point make costs add; a quasipolynomial
+constructor would give a full primitive solver. The note proves the capped
+total-runtime reduction. It does not supply the constructor. The full
+worst-case exact-SVP algorithm remains unproved.
+
+[Random displacement now preserves actual energy descent](RELATIVE_TILT_DESCENT.md):
+with probability greater than \(3/4\), its unique tilted closest point
+has \(q(v)<(q(a)+B)/2\) and a quantified quadratic isolation margin.
+An explicit normalized-Gaussian law concentrates on that point. Producing
+the point or that law within the target total cost remains unproved.
+
 The uniform moment route now has a [robust finite-temperature recovery
 interface](ROBUST_MOMENT_RECOVERY.md). The existing integer orbit frame
 turns uniform occupied-shell moments into bounded-denominator rational

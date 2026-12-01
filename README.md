@@ -10,6 +10,8 @@ The tensor construction preserves powers of the original trace energy. An explic
 
 An audited normal form preserves field rank and exact integer compatibility while bounding the ambient metric condition by 101. [Ramified shell search](RAMIFIED_SHELL.md) solves a certified class of strongly coupled primitive problems, including nonfree modules. Lean proves exact transport and the search equivalence. [Robust moment recovery](ROBUST_MOMENT_RECOVERY.md) needs only noisy bounded finite-temperature expectations; Lean verifies its precision threshold. Producing those normalized expectations in an occupied minimum coset remains open. Decision-to-search supplies recovery once decision is solved.
 
+The [total-cost proof plan](TOTAL_COOLING_BOUND.md) now gives a coherent warm start and an \(O(\log D)\) relative-cooling schedule. The missing step is sufficient total short-vector mass. A verified adaptive descent would also suffice, with independent retries whose costs add.
+
 Start with:
 
 - [Research map and status](RESEARCH.md)
