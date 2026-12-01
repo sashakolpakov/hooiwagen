@@ -1,0 +1,59 @@
+{
+  "all_proofs_passed_with_warnings_as_errors": true,
+  "source_sha256": "eb9c7a600c23db5e1176e418e0dc2954dd5d3c01c4633ad84b5f15a24e613d9b",
+  "lean_version": "Lean (version 4.35.0, arm64-apple-darwin24.6.0, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+  "axioms": {
+    "Rumor.WeakScalarCollapse.energy_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rumor.WeakScalarCollapse.parent_zero_left": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rumor.WeakScalarCollapse.parent_zero_right": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rumor.WeakScalarCollapse.half_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rumor.WeakScalarCollapse.extract_component": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rumor.WeakScalarCollapse.bounded_decision_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rumor.WeakScalarCollapse.minimizer_lifts": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rumor.WeakScalarCollapse.lower_bound_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "formalized_scope": [
+    "Actual finite-matrix block quadratic energy on integer vectors",
+    "Real PSD hypothesis implies the half-block lower bound",
+    "Every nonzero parent has a nonzero component of no greater energy",
+    "Exact homogeneous bounded-SVP equivalence at every real threshold",
+    "Global child minimizer lifts and all nonzero lower bounds transport"
+  ],
+  "minimum_existence_assumed_for_decision_equivalence": false,
+  "recursive_matrix_certificate_implementation_formalized": false,
+  "leaf_lll_enumeration_runtime_formalized": false,
+  "universal_normalization_or_quantum_svp_proved": false,
+  "global_audit_modified": false
+}

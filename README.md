@@ -8,7 +8,7 @@ Research toward a uniform quasipolynomial quantum algorithm for **worst-case exa
 
 The tensor construction preserves powers of the original trace energy. An explicit QFT-based unitary splits its Galois components while retaining integral compatibility congruences. This operation does not prepare an unknown shortest-vector state.
 
-An audited normal form preserves field rank and exact integer compatibility while bounding the metric condition by 101. Exact block search handles a certified subclass. New symbolic response circuits evaluate diagonal and quartic children; Lean proves the quartic 625-point window globally. The unresolved step is [global energy-preserving minimization](RESPONSE_QUANTUM_CHANNEL.md) through the full tower. Decision-to-search supplies recovery once decision is solved.
+An audited normal form preserves field rank and exact integer compatibility while bounding the metric condition by 101. [Weak scalar collapse](WEAK_SCALAR_COLLAPSE.md) gives exact descent for a certified dense subclass; Lean proves its global SVP equivalence. Symbolic circuits evaluate diagonal and quartic responses, with a Lean proof of the quartic window. The unresolved step is [global energy-preserving minimization](RESPONSE_QUANTUM_CHANNEL.md) through arbitrary strongly coupled edges. Decision-to-search supplies recovery once decision is solved.
 
 Start with:
 
@@ -29,6 +29,7 @@ python3 experiments/tensor_etale.py
 python3 experiments/tensor_quantum_split.py
 python3 experiments/tensor_product_trace_bound.py
 python3 experiments/block_energy_pruning.py
+python3 experiments/weak_scalar_collapse.py
 python3 experiments/periodic_response.py
 python3 experiments/quartic_response.py
 python3 experiments/response_phase_channel.py

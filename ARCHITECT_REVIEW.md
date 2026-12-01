@@ -5,6 +5,22 @@ power-of-two cyclotomic rings, including nonfree modules and arbitrary
 input bases and invariant metrics. It is **unproved** in this workspace.
 No approximation theorem or finite support audit completes that target.
 
+Latest positive scalar audit: [weak scalar collapse](WEAK_SCALAR_COLLAPSE.md)
+is exact homogeneous SVP descent under a checked half-block comparison
+at actual integral splits. Nonzero-child extraction, every-threshold
+decision equivalence and minimizer lifting are proved in
+[Lean](lean/WeakScalarCollapse.lean); its focused audit uses standard
+axioms. The growing dense product family bypasses exponential Schur
+periods. Neither the certificate nor its successful family is a
+universal scalar normalization theorem.
+
+The [Gaussian contraction identity](ALL_OUTCOME_GAUSSIAN_CONTRACTION.md)
+also passes independent review: squared-amplitude convention, branch
+probabilities, support and truncation error are correct. It accepts
+every difference outcome, with a known shifted center. Supplied
+coherent inputs, center correction and copy cost remain explicit;
+the identity does not construct a centered SVP sampler.
+
 Latest quantum-channel audit: [RESPONSE_QUANTUM_CHANNEL.md](RESPONSE_QUANTUM_CHANNEL.md)
 has an explicit preparation and Fourier calculation, with error
 \(\sqrt{\Delta/2}\), rather than an assumed hidden-shift oracle.

@@ -1,3 +1,22 @@
+There is now an exact scalar descent on a certified growing-degree class:
+[weak scalar collapse](WEAK_SCALAR_COLLAPSE.md). At an actual integral
+split with equal child form, the rational PSD certificate
+\(G\succeq\frac12\operatorname{diag}(A,A)\) makes a nonzero child no
+longer than its parent. Consequently exact SVP collapses to the child,
+without a primitive promise, response enumeration or Gaussian overlap.
+The [Lean proof](lean/WeakScalarCollapse.lean) gives global bounded-SVP
+equivalence at every threshold. A dense recursive family has this
+property despite exponentially many Schur classes. This is a restricted
+solver; arbitrary strongly coupled inputs remain outside its certificate.
+
+The [all-outcome Gaussian contraction](ALL_OUTCOME_GAUSSIAN_CONTRACTION.md)
+also gives a verified quantum state-conversion primitive: subtraction
+of two supplied coherent Gaussian registers and measurement of their
+difference produces a narrower Gaussian on the same affine support.
+Every outcome is accepted and its normalization is automatic. The
+center changes with the outcome, and repeated contraction consumes
+copies; centered short-vector preparation remains unproved.
+
 The first explicit phase-only quantum candidate has now been tested and
 its missing information identified. [RESPONSE_QUANTUM_CHANNEL.md](RESPONSE_QUANTUM_CHANNEL.md)
 derives the phase/Fourier channel and its actual nonuniform label law.

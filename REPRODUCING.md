@@ -124,3 +124,19 @@ correlation identities, all eight shortest projections, and 648 joint
 Bell/QFT probabilities with nonuniform amplitudes. The report preserves
 both joint and marginal statistics. It audits the specified finite
 channel; it is not a general quantum solver or a Lean circuit model.
+
+## Certified weak scalar descent
+
+```sh
+python3 experiments/weak_scalar_collapse.py
+python3 lean/check_weak_scalar_collapse.py
+```
+
+The Python replay certifies actual even/odd integral splits and their
+PSD comparisons before descending to an exact fixed-rank integer leaf.
+A failed comparison is an unsupported input, never an SVP NO answer.
+The focused Lean check proves nonzero-child extraction, exact bounded
+SVP equivalence and minimizer lifting for the displayed real block
+form. Its report does not formalize the recursive matrix verifier,
+LLL runtime or a universal normalization algorithm; it is separate
+from the earlier audits.
