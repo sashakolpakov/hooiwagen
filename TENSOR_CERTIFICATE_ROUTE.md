@@ -7,15 +7,22 @@ reduction are mathematical arguments; the required quasipolynomial
 completeness bound is **not proved**. No Lean or full-algorithm claim is
 made here.
 
-Current boundary: the independently reviewed
-[raw Gaussian-pool obstruction](GAUSSIAN_POOL_SOS_BOUNDARY.md) shows
-that the unaugmented wide iid pool can require linear refutation degree
-even for the full preordering, including arbitrary Gram freedom and
-products of constraints. This does not invalidate its geometric cover
-or the sampler reduction. It does invalidate a polylogarithmic-degree
-claim for that raw pool. A positive continuation must specify a new
-structured constraint-selection operation or a different effective
-decision representation; adding products alone is insufficient.
+Current boundary: the [all-odd-covector obstruction](ODD_DUAL_TRANSFERENCE_BOUNDARY.md)
+now gives polynomial-height rank-one inputs requiring
+\(\Omega(D)\) quadratic-module degree and
+\(\Omega(\sqrt D)\) full-preordering degree, even if every valid
+odd covector is available. This strengthens the earlier
+[raw Gaussian-pool result](GAUSSIAN_POOL_SOS_BOUNDARY.md). Selecting
+shorter odd covectors or adding products cannot establish the proposed
+uniform polylogarithmic-degree theorem for this inequality hierarchy.
+The geometric cover and sampler reduction remain correct.
+
+The current positive continuation instead retains exact odd-integer
+levels in a [conditioned invariant-code normal form](CONDITIONED_ODD_CODE.md).
+It has a bounded-condition rational energy and polynomial numerical
+radius while preserving field rank on the code subspace. The missing
+step is an efficient quantum solver for that exact arithmetic problem;
+no such solver is proved here.
 
 Let \(L=\mathbb Z^D\), \(D=rn\), with positive integral invariant
 metric \(q(x)=x^{\mathsf T}Gx\). Put
@@ -155,7 +162,10 @@ polynomials satisfying
 Equations (5)--(8) establish eventual certificate existence. They do
 not give the quantitative theorem needed for the algorithm.
 
-The remaining obligations for the full target are all quantitative:
+The original certificate proposal had the following obligations. Its
+uniform degree claim for (8) is now disproved; the other items apply
+only after specifying a different hierarchy with additional arithmetic
+information:
 
 1. **Closed by the Gaussian-pool construction:**
    [DUAL_GAUSSIAN_POOL.md](DUAL_GAUSSIAN_POOL.md) gives uniform strip
@@ -165,13 +175,13 @@ The remaining obligations for the full target are all quantitative:
    YES instances retain every actual coset point; NO instances have
    no real feasible point with high probability. These are mathematical
    proofs, independently reviewed, not new Lean code.
-2. Prove a degree bound \(k\le(\log(s+2))^{O_r(1)}\), where \(s\)
-   is the full input bit length, for (8) or another specified sound
-   hierarchy. This bound must exploit fixed ring rank and the primitive
-   promise; no such bound follows from generic compactness. For the
-   unaugmented ideal wide Gaussian pool this bound is false, even after
-   replacing the quadratic module by its full preordering. An enriched
-   or different construction must therefore be specified first.
+2. The proposed bound \(k\le(\log(s+2))^{O_r(1)}\) for (8), where
+   \(s\) is full input bit length, is false uniformly. The
+   [polynomial-height rank-one family](ODD_DUAL_TRANSFERENCE_BOUNDARY.md)
+   excludes it even with every valid odd covector and the full
+   preordering. A new hierarchy must explicitly retain extra arithmetic,
+   for example exact odd-level equations, before a new degree bound is
+   a viable target.
 3. Pool size and covector bit lengths are now polynomially bounded.
    Bound the **SOS certificate** coefficient bit lengths by
    \(\exp((\log(s+2))^{O_r(1)})\). Rational certificate existence
@@ -203,5 +213,7 @@ then supplies search using invariant lexicographic quadratic forms,
 orbit covariance, odd-index ideal queries, quantum factorization and
 norm-prescribed generator recovery. This avoids extracting an unknown
 pure tensor from a lattice optimizer or assuming an unknown shortest
-vector state. Constructing the quantitative fixed-rank certificate
-theorem is the current critical step.
+vector state. The current constructive target is the exact short-odd-vector problem
+in [CONDITIONED_ODD_CODE.md](CONDITIONED_ODD_CODE.md), which keeps
+integer compatibility and has a bounded-condition energy. Its solver
+is still missing.

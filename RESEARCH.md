@@ -1,24 +1,44 @@
-There is now a constructive polynomial odd-covector pool. The
-[Gaussian strip theorem](DUAL_GAUSSIAN_POOL.md), independently audited,
-uses a positive Fourier minorant and a near-period fiber argument to
-give inverse-polynomial violation mass on every point of a forbidden
-ellipsoid. VC epsilon nets yield polynomially many constraints and
-polynomial coefficient bit lengths. The
-[sampler bridge](GAUSSIAN_POOL_SAMPLER.md) invokes the released shifted
-Gaussian algorithm on a rational dual module at fixed ring rank, with
-the required width and statistical error explicitly bounded. This
-closes the pool-construction obligation; it does not solve the resulting
-nonconvex feasibility problem or prove a low-degree SOS bound.
+Latest positive result: the audited [conditioned odd-code normal form](CONDITIONED_ODD_CODE.md)
+reduces primitive decision to
 
-The [independent Socratic SOS audit](GAUSSIAN_POOL_SOS_BOUNDARY.md)
-also gives an important compatibility boundary: the raw wide exact
-Gaussian pool, with overwhelming probability, needs linear-degree
-refutations even in its full preordering. A real spherical moment
-functional proves this for arbitrary Gram representations and products
-of the sampled constraints. The geometric pool remains a correct
-finite feasibility reduction. A low-degree solver cannot be inferred
-from coverage; structured constraint enrichment or another decision
-representation is a new required operation, not an assumed repair.
+\[
+\exists y\in W\cap(2\mathbb Z+1)^N:\quad y^{\mathsf T}Qy\le H,
+\qquad \tfrac1{101}I\preceq Q\preceq I.
+\]
+
+The invariant rational subspace retains field rank \(r\), while
+\(N=O_r(D\log(S+2))\) and the numerical radius \(H\) is bounded
+by a fixed polynomial in \(D\) times \(\log(S+2)\), for full input
+length \(S\). The construction combines a
+[Gaussian orbit frame](GAUSSIAN_ORBIT_FRAME.md) and
+[exact module generation](EXACT_PARITY_MODULE_GENERATION.md), both
+certifiable by rational arithmetic. The latter needs only
+\(O(r+\log S)\) seeds; their full scalar orbits, including the
+anchor, enforce exact odd-integer levels. This is not a shortest-vector
+sampler. The remaining target is an efficient quantum decision/search
+method for this exact odd-code problem, with the subspace and integer
+compatibility retained.
+
+The [finite exact encoding](EXACT_PARITY_GENERATION.md) also supplies
+polynomial-size arithmetic-circuit equations using bounded odd levels.
+It applies to YES and NO instances. The [Gaussian strip theorem](DUAL_GAUSSIAN_POOL.md)
+and [released-sampler bridge](GAUSSIAN_POOL_SAMPLER.md) independently
+supply a polynomial real-inequality pool. These are distinct encodings:
+exact parity generation does not imply that the smaller seed pool hits
+every violating central strip.
+
+There is now a stronger boundary for the inequality-only route. The
+[odd-dual transference family](ODD_DUAL_TRANSFERENCE_BOUNDARY.md),
+using Gargava--Viazovska's mean-value theorem and an audited polynomial
+input-height argument, gives rank-one inputs where EVERY odd covector
+has squared dual norm at least \(D^2/(200000B)\).
+The resulting real spherical witness excludes polylogarithmic-in-input
+SOS degree even with every such inequality available: degree is
+\(\Omega(D)\) for the quadratic module and \(\Omega(\sqrt D)\)
+for the full preordering. Thus simply selecting shorter valid
+covectors cannot repair that hierarchy uniformly. The new exact
+odd-level normal form retains arithmetic equalities absent from this
+obstruction. Neither boundary refutes the desired quantum algorithm.
 
 The active user-directed path is
 [tensor/Galois splitting](TENSOR_QUANTUM_SPLIT.md), with the full
@@ -34,9 +54,11 @@ promise. The exact decision algorithm remains unconstructed.
 The [tensor certificate route](TENSOR_CERTIFICATE_ROUTE.md) specifies
 an exact integral symmetric lift preserving \(q(v)^k\), and an
 unquantified finite sum-of-squares hierarchy for the primitive value.
-For a suitably specified enriched or different construction, the
-remaining theorem must bound SOS degree, certificate coefficient
-sizes and numerical conditioning using fixed ring rank. Existence of
+Any continuing certificate approach must explicitly retain additional
+arithmetic constraints or use a different representation, then bound
+its degree, coefficient sizes and numerical conditioning. The original
+odd-square hierarchy cannot have the proposed uniform polylogarithmic
+degree bound even with all valid odd covectors. Existence of
 some finite certificate does not supply those bounds. The constraint
 pool itself is now constructed by the Gaussian theorem above.
 

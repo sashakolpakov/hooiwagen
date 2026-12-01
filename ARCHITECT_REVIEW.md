@@ -5,17 +5,23 @@ power-of-two cyclotomic rings, including nonfree modules and arbitrary
 input bases and invariant metrics. It is **unproved** in this workspace.
 No approximation theorem or finite support audit completes that target.
 
-Latest audited progress: [Gaussian pool generation](GAUSSIAN_POOL_SAMPLER.md)
-now supplies polynomially many valid covectors with polynomial bit size
-in quasipolynomial quantum time. This is a finite real-feasibility
-reduction. A separate [real moment obstruction](GAUSSIAN_POOL_SOS_BOUNDARY.md),
-from the independent Socratic discussion and its architect-reviewed
-extensions, proves that the unaugmented wide exact pool need not admit
-polylogarithmic-degree refutations even in the full preordering.
-Consequently a successful tensor decision algorithm needs an explicit
-new selection/representation theorem; Gaussian coverage alone is not
-that theorem. Neither result refutes the full exact-SVP objective.
+Latest audited positive progress: the [conditioned exact odd-code form](CONDITIONED_ODD_CODE.md)
+retains field rank and exact integer levels while bounding the ambient
+energy condition number by 101 and its numerical search radius by a
+polynomial in dimension and logarithm of input length. Its ingredients,
+[Gaussian orbit frames](GAUSSIAN_ORBIT_FRAME.md) and
+[logarithmic seed module generation](EXACT_PARITY_MODULE_GENERATION.md),
+have separate mathematical proofs and exact rational certificates.
+These are not Lean formalizations or a low-energy state preparer.
 
+The [all-odd-covector boundary](ODD_DUAL_TRANSFERENCE_BOUNDARY.md)
+strengthens the earlier raw-pool obstruction to polynomial-height
+rank-one instances and every valid odd covector. A uniform
+polylogarithmic-degree quadratic-module or preordering refutation
+cannot follow just by selecting shorter covectors. Exact odd-integer
+equalities are a different representation. The next constructive task
+is quantum low-energy search in the invariant rational code subspace;
+its integer compatibility remains explicit.
 The critical dependency is still
 
 \[

@@ -6,6 +6,13 @@ pool, including its completion under scalar isometries. It does not claim
 a lower bound for exact SVP, arbitrary enriched constraint pools, or every
 distribution within the approximate sampler's allowed statistical error.
 
+A later [polynomial-height rank-one construction](ODD_DUAL_TRANSFERENCE_BOUNDARY.md)
+extends the degree obstruction to every valid odd covector on some
+instances. The present note retains its specific raw-sampler scope;
+the stronger construction rules out repairing this inequality hierarchy
+uniformly just by selecting shorter valid odd covectors. Exact
+odd-integer equalities remain a different representation.
+
 ## 1. A real spherical moment obstruction
 
 Let D >= 2, G positive definite, B > 0, and q(x)=x^T G x. Consider

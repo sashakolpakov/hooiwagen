@@ -116,5 +116,9 @@ q(x)\le B,\qquad \ell_i(x)^2\ge1.
 The reduction has one-sided error: a YES instance is always feasible;
 a NO instance is infeasible with high probability. All descriptions
 have polynomial bit length. Solving this nonconvex real feasibility
-problem, or obtaining a bounded-degree well-conditioned SOS
-certificate, remains the critical unproved step for exact SVP.
+problem remains unproved. A uniform polylogarithmic-degree SOS or
+preordering shortcut for odd-square inequalities is now excluded by
+the [all-odd-covector boundary](ODD_DUAL_TRANSFERENCE_BOUNDARY.md).
+The positive [conditioned odd-code form](CONDITIONED_ODD_CODE.md)
+retains exact integer levels and has a separate, still-unproved
+quantum optimization step.

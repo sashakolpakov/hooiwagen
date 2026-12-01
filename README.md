@@ -8,7 +8,7 @@ Research toward a uniform quasipolynomial quantum algorithm for **worst-case exa
 
 The tensor construction preserves powers of the original trace energy. An explicit QFT-based unitary splits its Galois components while retaining integral compatibility congruences. This operation does not prepare an unknown shortest-vector state.
 
-A mathematical decision-to-search reduction recovers a shortest primitive-coset vector from a future exact decision algorithm, preserving the field, rank bound, and kernel promise. A Gaussian/VC construction supplies a polynomial-size constraint pool. Its raw form has a linear SOS-degree obstruction, even with constraint products. The next step needs structured constraint selection or another effective decision method using fixed ring rank; no such method is proved here.
+An audited mathematical normal form reduces promised primitive decision to a short odd integer vector in a rational invariant subspace. It preserves field rank, bounds the energy's condition number by 101, and gives a polynomial radius. Gaussian seed orbits provide the frame and exact parity encoding. The missing step is a quasipolynomial quantum search respecting both energy and integer compatibility. A separate decision-to-search reduction supplies recovery once exact decision is available.
 
 Start with:
 
@@ -16,8 +16,8 @@ Start with:
 - [Primitive-coset problem](PRIMITIVE_COSET.md)
 - [Decision-to-search reduction](PRIMITIVE_VALUE_RECOVERY.md)
 - [Tensor/QFT splitting](TENSOR_QUANTUM_SPLIT.md)
-- [Tensor and SOS certificate route](TENSOR_CERTIFICATE_ROUTE.md)
-- [Gaussian pool and its SOS boundary](GAUSSIAN_POOL_SOS_BOUNDARY.md)
+- [Conditioned exact odd-code normal form](CONDITIONED_ODD_CODE.md)
+- [Exact parity from logarithmically many seeds](EXACT_PARITY_MODULE_GENERATION.md)
 - [Published theorem scope and pinned setup](PUBLISHED_BOUNDARY.md)
 
 ## Replay
@@ -30,6 +30,6 @@ python3 experiments/tensor_quantum_split.py
 python3 experiments/tensor_product_trace_bound.py
 ```
 
-These check finite algebraic identities and certificates; they do not execute the sought SVP algorithm. Individual notes distinguish exact rational checks, numerical discovery, mathematical proofs, and Lean-checked statements. Decision-to-search is proved in mathematical prose, not Lean; the uniform SOS runtime bound remains unproved.
+These check finite algebraic identities and certificates; they do not execute the sought SVP algorithm. Individual notes distinguish exact rational checks, numerical discovery, mathematical proofs, and Lean-checked statements. The new normal form and decision-to-search reduction are mathematical proofs, not Lean formalizations. The [odd-dual boundary](ODD_DUAL_TRANSFERENCE_BOUNDARY.md) excludes a proposed low-degree SOS shortcut; it does not refute the target algorithm.
 
 Large upstream checkouts, toolchains, and build caches are excluded. The Lean 4.34.1 and 4.35.0 checks use separate pinned setups; see [reproduction instructions](REPRODUCING.md) for dependencies and path overrides. This is not a one-command Lean build.
