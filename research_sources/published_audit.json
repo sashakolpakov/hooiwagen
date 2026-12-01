@@ -1,0 +1,1255 @@
+{
+  "source_commit": "487d55985d80f85f6b749248c513ec43eae38336",
+  "lean_toolchain": "leanprover/lean4:v4.34.1",
+  "configurations_sha256": {
+    "comparator-paper1.json": "72b845a02476e67f2e80c8adc7a3f55c6d952b5393da983097406d3cc795bdc3",
+    "comparator-machine.json": "d13ce5a45db46fa4da993a58c5298cd945e3bb14a9a2235bfaf41baa44a3ec52"
+  },
+  "named_theorems": 248,
+  "axioms": {
+    "QL.P01.theorem_1_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.P01.theorem_1_4a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.P01.theorem_1_4b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.P01.theorem_1_4c": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.P01.theorem_1_4d": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.P01.corollary_1_5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.P01.remark_1_6b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.P01.theorem_A": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.P01.gaussianOraclesExist": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.P01.corollary_9_9": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.P01.corollary_24_8": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.P01.corollary_24_9": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.P01.theorem_Ba": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.P01.theorem_Bb": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.P01.theorem_Bc": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.P01.theorem_Bd": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.P01.theorem_9_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.P01.theorem_C": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.P01.theorem_C_invertible": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.P01.theorem_Da": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.P01.theorem_Db": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.P01.theorem_D_NTRU": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.P01.abstract_smallRanks": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.P01.abstract_allNoiseRates": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.P01.abstract_densestSubmodule": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.P01.abstract_moduleLWE": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.P01.abstract_moduleSIS": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.P01.theorem_10_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.P01.corollary_11_4c": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.P01.exists_filtrationOracle": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.P01.statement_listDecoding": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.P01.corollary_12_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.P01.proposition_13_5a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.P01.proposition_13_5b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.P01.theorem_14_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.P01.theorem_25_1a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.P01.theorem_25_1b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.P01.corollary_15_14": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.P01.remark_24_10a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.P01.corollary_25_17": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.P01.theorem_26_1a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.P01.theorem_26_1b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.P01.elementaryGatesExist": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.P01.theorem_26_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.P01.abstract_ideals": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.P01.proposition_30_5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.P01.proposition_30_6": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.P01.theorem_31_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.P01.theorem_31_2a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.P01.theorem_31_2b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.P01.theorem_31_4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.P01.theorem_31_5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.P01.abstract_moduleIsometries": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.P01.corollary_39_8": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.P01.theorem_31_7a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.P01.theorem_31_7b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.P01.theorem_31_7c": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.P01.barnesWallLatticesExist": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.P01.abstract_barnesWall": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.P01.theorem_38_3a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.P01.theorem_38_3b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.P01.theorem_38_3c": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.P01.theorem_38_3d": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.P01.corollary_38_4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.P01.theorem_38_5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.P01.abstract_lowerBoundsFail": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.P01.statement_smallerBounds": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.P01.theorem_40_3a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.P01.theorem_40_3b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.P01.theorem_40_3c": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.P01.proposition_42_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.P01.corollary_42_4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.P01.corollary_42_6a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.Minimal.rotation": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.Minimal.unitVectorsFromGram": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.Minimal.moduleSIS_exists": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.Minimal.ModuleLWEGeneral.allRanks": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.Minimal.moduleLWE_exists": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.Minimal.MLDSALike.keyRecoveryInFamilies": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.Minimal.MLKEMLike.keyRecoveryInFamilies": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.Minimal.MLKEMLike.messageRecoveryInFamilies": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.P01.proposition_2_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.P01.proposition_2_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.P01.theorem_3_5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.P01.proposition_3_8": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.P01.theorem_4_11": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.P01.theorem_5_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.P01.proposition_6_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.P01.proposition_7_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.P01.proposition_7_4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.P01.proposition_7_5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.P01.section_1_4_iterativeStep": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.P01.statement_countedQubits": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.P01.theorem_10_1_detailed": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.P01.theorem_10_7": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.P01.corollary_10_8": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.P01.equation_11_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.P01.proposition_11_11": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.P01.proposition_12_7": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.P01.corollary_9_9_detailed": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.P01.corollary_24_8_detailed": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.P01.corollary_9_11": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.P01.theorem_11_14": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.P01.corollary_11_15": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.P01.corollary_11_17": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.P01.theorem_Ba_detailed": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.P01.corollary_12_2_detailed": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.P01.theorem_C_detailed": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.P01.remark_9_2_inequalities": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.P01.remark_9_2_probability": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.P01.corollary_12_10": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.P01.lemma_12_13": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.P01.statement_parameterFamilies": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.P01.statement_parameterSets": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.P01.statement_familiesBeyondNormalForm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.P01.corollary_13_2a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.P01.corollary_13_2b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.P01.proposition_13_5a_detailed": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.P01.corollary_13_6": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.P01.corollary_13_6c": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.P01.corollary_13_8": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.P01.theorem_Db_detailed": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.P01.theorem_D_NTRU_detailed": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.P01.abstract_moduleSIS_detailed": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.P01.statement_afterEveryHistory": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.P01.corollary_10_8_terms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.P01.statement_flagSpace": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.P01.theorem_15_12": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.P01.proposition_16_6": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.P01.theorem_17_16": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.P01.theorem_20_16": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.P01.theorem_21_2a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.P01.theorem_21_2b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.P01.theorem_21_2c": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.P01.proposition_21_14": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.P01.theorem_22_4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.P01.proposition_23_5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.P01.theorem_24_5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.P01.remark_24_10b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.P01.theorem_25_1a_detailed": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.P01.statement_after_26_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.P01.theorem_26_1b_detailed": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.P01.theorem_38_3c_detailed": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.P01.remark_26_4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.P01.abstract_ideals_detailed": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.P01.remark_26_4_fields": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.P01.remark_26_4b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.P01.remark_26_4d": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.P01.remark_26_4_samples": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.P01.remark_26_4_widths": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.P01.abstract_moduleIsometries_detailed": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.P01.abstract_barnesWall_detailed": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.P01.abstract_conjecturesImplyBounds": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.P01.statement_searchBoundFails": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.P01.statement_distinguishingBoundFails": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.P01.statement_randomCodes": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.P01.statement_invariantsAreGenus": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.P01.statement_leastScale": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.P01.theorem_32_16": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.P01.theorem_32_16_applications": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.P01.theorem_33_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.P01.theorem_33_7": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.P01.lemma_A_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.P01.theorem_34_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.P01.proposition_35_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.P01.proposition_35_3_automorphisms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.P01.theorem_36_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.P01.corollary_36_5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.P01.theorem_37_13": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.P01.theorem_37_13_applications": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.P01.theorem_37_14": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.P01.proposition_38_1a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.P01.proposition_38_1b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.P01.proposition_38_2a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.P01.proposition_38_2b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.P01.proposition_38_2c": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.P01.proposition_39_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.P01.theorem_39_6": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.P01.theorem_41_3a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.P01.theorem_41_3b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.P01.corollary_41_6": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.P01.remark_42_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.P01.corollary_42_6b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.Minimal.IntegralLattice.unitVectors": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "QL.Minimal.IntegralLattice.summands": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Crypto.Complexity.turing_simulates_machine": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Crypto.Complexity.turing_simulates_machine_time": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Crypto.Complexity.polyTimeStr_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Crypto.Complexity.polySpaceStr_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Crypto.Complexity.polyComputable_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Crypto.Complexity.polyComputable_iff_withoutCoin": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Crypto.Complexity.mem_P_iff_polyTimeStr": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Crypto.Complexity.P_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Crypto.Complexity.BPP_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Crypto.Complexity.mem_PSPACE_iff_polySpaceStr": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Crypto.Complexity.PSPACE_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Crypto.Complexity.mem_BQP_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Crypto.Complexity.BQP_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Crypto.Complexity.machine_eq_standard": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Crypto.Complexity.startsWithOne_mem_P": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Crypto.Complexity.polyTime_eq_two_thirds": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Crypto.Complexity.solvedBy_amplified": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Crypto.Complexity.P_subset_BPP": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Crypto.Complexity.BPP_subset_BQP": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Crypto.Complexity.polyTime_subset_polySpace": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Crypto.Complexity.P_subset_PSPACE": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Crypto.Complexity.polyTime_subset_onAllAnswers": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Crypto.Complexity.PolyTime.onAllAnswers_subset_onTrueAnswers": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Crypto.Complexity.polySpace_subset_onAllAnswers": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Crypto.Complexity.PolySpace.onAllAnswers_subset_onTrueAnswers": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Crypto.Complexity.relative_P": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Crypto.Complexity.relative_BPP": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Crypto.Complexity.relative_BQP": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Crypto.Complexity.relative_PSPACE": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Crypto.Complexity.mem_PSPACE_of_runs": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Crypto.Complexity.iUnion_P_P": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Crypto.Complexity.iUnion_BPP_BPP": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Crypto.Complexity.iUnion_BQP_BQP": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Crypto.Complexity.iUnion_PSPACE_PSPACE": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Crypto.Complexity.iUnion_BQP_P": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Crypto.Complexity.PolyTime.compl_mem_onTrueAnswers": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Crypto.Complexity.PolyTime.compl_mem_onAllAnswers": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Crypto.Complexity.compl_mem_P": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Crypto.Complexity.compl_mem_BPP": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Crypto.Complexity.compl_mem_BQP": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Crypto.Complexity.exists_spelled": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Crypto.Complexity.one_call_decides": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Crypto.Complexity.mem_polyTime_onAllAnswers": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Crypto.Complexity.mem_polySpace_onAllAnswers": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Crypto.Complexity.coherent_call_decides": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Crypto.Complexity.QCirc.sum_outProb": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Crypto.Complexity.TM2.Uniform.size_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Crypto.Complexity.circuits_simulate_machine": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Crypto.Complexity.circuits_sample_machine": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Crypto.Complexity.promiseBQP_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Crypto.Prog.space_le_cost": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Crypto.Complexity.depth_le_cost_mul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Crypto.Complexity.depth_eq_zero_of_classical": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Crypto.Complexity.qubitsWithin_zero_of_classical": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Crypto.Complexity.gate_mem_unitaryGroup": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Crypto.Complexity.weight_nonneg_sum_le_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Crypto.Complexity.callCost_le_cost": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Crypto.Complexity.sum_weight_eq_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Crypto.Complexity.qubitsWithin_space": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Crypto.Complexity.uses_time_for_all": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Crypto.Complexity.haltsOrAsks_of_call": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Crypto.Complexity.never_calls_loop": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Crypto.Complexity.exists_hostProgram_without_coin": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "all_named_proofs_passed_local_lean_kernel_and_axiom_audit": true,
+  "independent_comparator_nanoda_replay_performed": false,
+  "universal_worst_case_exact_svp_verified": false,
+  "scope": "Released paper 1 and its machine consistency proofs"
+}

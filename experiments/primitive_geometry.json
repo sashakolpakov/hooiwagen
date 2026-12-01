@@ -1,0 +1,73 @@
+{
+  "facet_checks": [
+    {
+      "degree": 4,
+      "parity_classes_checked": 3,
+      "kernel_facet_pairs_certified": 1
+    },
+    {
+      "degree": 8,
+      "parity_classes_checked": 15,
+      "kernel_facet_pairs_certified": 7
+    },
+    {
+      "degree": 16,
+      "parity_classes_checked": 255,
+      "kernel_facet_pairs_certified": 127
+    }
+  ],
+  "closest_point_checks": [
+    {
+      "degree": 4,
+      "large_integer_target_bits": 0,
+      "closest_squared_distance": "153/32",
+      "independent_LDL_nodes": 8,
+      "transitions": 336,
+      "largest_state_table": 56
+    },
+    {
+      "degree": 4,
+      "large_integer_target_bits": 160,
+      "closest_squared_distance": "133/32",
+      "independent_LDL_nodes": 9,
+      "transitions": 340,
+      "largest_state_table": 56
+    },
+    {
+      "degree": 8,
+      "large_integer_target_bits": 0,
+      "closest_squared_distance": "1091/64",
+      "independent_LDL_nodes": 34,
+      "transitions": 2656,
+      "largest_state_table": 169
+    },
+    {
+      "degree": 8,
+      "large_integer_target_bits": 160,
+      "closest_squared_distance": "465/32",
+      "independent_LDL_nodes": 24,
+      "transitions": 3056,
+      "largest_state_table": 182
+    },
+    {
+      "degree": 16,
+      "large_integer_target_bits": 0,
+      "closest_squared_distance": "941/16",
+      "independent_LDL_nodes": 395,
+      "transitions": 148914,
+      "largest_state_table": 1763
+    },
+    {
+      "degree": 16,
+      "large_integer_target_bits": 160,
+      "closest_squared_distance": "1827/32",
+      "independent_LDL_nodes": 318,
+      "transitions": 142362,
+      "largest_state_table": 1722
+    }
+  ],
+  "all_comparisons_use_exact_arithmetic": true,
+  "uses_Voronoi_or_shortest_vector_oracle": false,
+  "general_invariant_metric_solver_implemented": false,
+  "universal_quasipolynomial_quantum_SVP_proved": false
+}

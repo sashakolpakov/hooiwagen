@@ -1,0 +1,1524 @@
+{
+  "all_exact_checks_passed": true,
+  "records": [
+    {
+      "input": "standard_2",
+      "raw_identity_basis": {
+        "verified_good_mass": "1",
+        "visited_mass": "1",
+        "tree_complete": true,
+        "nodes": 7,
+        "leaves": 4,
+        "minimum_found": 1,
+        "witness": [
+          1,
+          0
+        ]
+      },
+      "dimension": 2,
+      "degree": 2,
+      "ring_rank": 1,
+      "threshold_B": 1,
+      "LLL_preprocessing": true,
+      "full_mixture_bases": 4,
+      "audited_basis_prefix": 1,
+      "verified_mixture_success_lower_bound": "1/4",
+      "basis_audits": [
+        {
+          "basis_index": 0,
+          "verified_good_mass": "1",
+          "visited_mass": "1",
+          "tree_complete": true,
+          "nodes": 7,
+          "leaves": 4,
+          "minimum_found": 1,
+          "witness": [
+            1,
+            0
+          ]
+        }
+      ],
+      "uses_shortest_vector_or_Gaussian_oracle": false
+    },
+    {
+      "input": "standard_4",
+      "raw_identity_basis": {
+        "verified_good_mass": "1",
+        "visited_mass": "1",
+        "tree_complete": true,
+        "nodes": 11,
+        "leaves": 4,
+        "minimum_found": 1,
+        "witness": [
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      "dimension": 4,
+      "degree": 4,
+      "ring_rank": 1,
+      "threshold_B": 1,
+      "LLL_preprocessing": true,
+      "full_mixture_bases": 8,
+      "audited_basis_prefix": 1,
+      "verified_mixture_success_lower_bound": "1/8",
+      "basis_audits": [
+        {
+          "basis_index": 0,
+          "verified_good_mass": "1",
+          "visited_mass": "1",
+          "tree_complete": true,
+          "nodes": 11,
+          "leaves": 4,
+          "minimum_found": 1,
+          "witness": [
+            1,
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "uses_shortest_vector_or_Gaussian_oracle": false
+    },
+    {
+      "input": "standard_8",
+      "raw_identity_basis": {
+        "verified_good_mass": "1",
+        "visited_mass": "1",
+        "tree_complete": true,
+        "nodes": 19,
+        "leaves": 4,
+        "minimum_found": 1,
+        "witness": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "dimension": 8,
+      "degree": 8,
+      "ring_rank": 1,
+      "threshold_B": 1,
+      "LLL_preprocessing": true,
+      "full_mixture_bases": 16,
+      "audited_basis_prefix": 1,
+      "verified_mixture_success_lower_bound": "1/16",
+      "basis_audits": [
+        {
+          "basis_index": 0,
+          "verified_good_mass": "1",
+          "visited_mass": "1",
+          "tree_complete": true,
+          "nodes": 19,
+          "leaves": 4,
+          "minimum_found": 1,
+          "witness": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "uses_shortest_vector_or_Gaussian_oracle": false
+    },
+    {
+      "input": "standard_16",
+      "raw_identity_basis": {
+        "verified_good_mass": "1",
+        "visited_mass": "1",
+        "tree_complete": true,
+        "nodes": 35,
+        "leaves": 4,
+        "minimum_found": 1,
+        "witness": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "dimension": 16,
+      "degree": 16,
+      "ring_rank": 1,
+      "threshold_B": 1,
+      "LLL_preprocessing": true,
+      "full_mixture_bases": 32,
+      "audited_basis_prefix": 1,
+      "verified_mixture_success_lower_bound": "1/32",
+      "basis_audits": [
+        {
+          "basis_index": 0,
+          "verified_good_mass": "1",
+          "visited_mass": "1",
+          "tree_complete": true,
+          "nodes": 35,
+          "leaves": 4,
+          "minimum_found": 1,
+          "witness": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "uses_shortest_vector_or_Gaussian_oracle": false
+    },
+    {
+      "input": "norm_97",
+      "raw_identity_basis": {
+        "verified_good_mass": "1",
+        "visited_mass": "1",
+        "tree_complete": true,
+        "nodes": 33,
+        "leaves": 2,
+        "minimum_found": 10,
+        "witness": [
+          1,
+          -1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "dimension": 16,
+      "degree": 16,
+      "ring_rank": 1,
+      "threshold_B": 10,
+      "LLL_preprocessing": true,
+      "full_mixture_bases": 32,
+      "audited_basis_prefix": 1,
+      "verified_mixture_success_lower_bound": "1/32",
+      "basis_audits": [
+        {
+          "basis_index": 0,
+          "verified_good_mass": "1",
+          "visited_mass": "1",
+          "tree_complete": true,
+          "nodes": 41,
+          "leaves": 6,
+          "minimum_found": 10,
+          "witness": [
+            1,
+            0,
+            -1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "uses_shortest_vector_or_Gaussian_oracle": false
+    },
+    {
+      "input": "nonfree_order_17",
+      "raw_identity_basis": {
+        "verified_good_mass": "1",
+        "visited_mass": "1",
+        "tree_complete": true,
+        "nodes": 67,
+        "leaves": 4,
+        "minimum_found": 3,
+        "witness": [
+          0,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "dimension": 32,
+      "degree": 32,
+      "ring_rank": 1,
+      "threshold_B": 3,
+      "LLL_preprocessing": true,
+      "full_mixture_bases": 64,
+      "audited_basis_prefix": 1,
+      "verified_mixture_success_lower_bound": "1/64",
+      "basis_audits": [
+        {
+          "basis_index": 0,
+          "verified_good_mass": "1",
+          "visited_mass": "1",
+          "tree_complete": true,
+          "nodes": 67,
+          "leaves": 4,
+          "minimum_found": 3,
+          "witness": [
+            0,
+            -1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "uses_shortest_vector_or_Gaussian_oracle": false
+    },
+    {
+      "input": "nonfree_deformation",
+      "raw_identity_basis": {
+        "verified_good_mass": "1",
+        "visited_mass": "1",
+        "tree_complete": true,
+        "nodes": 67,
+        "leaves": 4,
+        "minimum_found": 54,
+        "witness": [
+          0,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "dimension": 32,
+      "degree": 32,
+      "ring_rank": 1,
+      "threshold_B": 54,
+      "LLL_preprocessing": true,
+      "full_mixture_bases": 64,
+      "audited_basis_prefix": 1,
+      "verified_mixture_success_lower_bound": "1/64",
+      "basis_audits": [
+        {
+          "basis_index": 0,
+          "verified_good_mass": "1",
+          "visited_mass": "1",
+          "tree_complete": true,
+          "nodes": 67,
+          "leaves": 4,
+          "minimum_found": 54,
+          "witness": [
+            0,
+            -1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "uses_shortest_vector_or_Gaussian_oracle": false
+    },
+    {
+      "input": "quartic_unit_power_2",
+      "raw_identity_basis": {
+        "verified_good_mass": "0",
+        "visited_mass": "1",
+        "tree_complete": true,
+        "nodes": 11,
+        "leaves": 4,
+        "minimum_found": 3,
+        "witness": null
+      },
+      "dimension": 4,
+      "degree": 4,
+      "ring_rank": 1,
+      "threshold_B": 1,
+      "LLL_preprocessing": true,
+      "full_mixture_bases": 8,
+      "audited_basis_prefix": 1,
+      "verified_mixture_success_lower_bound": "1/8",
+      "basis_audits": [
+        {
+          "basis_index": 0,
+          "verified_good_mass": "1",
+          "visited_mass": "1",
+          "tree_complete": true,
+          "nodes": 11,
+          "leaves": 4,
+          "minimum_found": 1,
+          "witness": [
+            -2,
+            3,
+            -2,
+            0
+          ]
+        }
+      ],
+      "uses_shortest_vector_or_Gaussian_oracle": false,
+      "without_LLL": {
+        "dimension": 4,
+        "degree": 4,
+        "ring_rank": 1,
+        "threshold_B": 1,
+        "LLL_preprocessing": false,
+        "full_mixture_bases": 8,
+        "audited_basis_prefix": 7,
+        "verified_mixture_success_lower_bound": "1/8",
+        "basis_audits": [
+          {
+            "basis_index": 0,
+            "verified_good_mass": "0",
+            "visited_mass": "1",
+            "tree_complete": true,
+            "nodes": 11,
+            "leaves": 4,
+            "minimum_found": 3,
+            "witness": null
+          },
+          {
+            "basis_index": 1,
+            "verified_good_mass": "0",
+            "visited_mass": "1",
+            "tree_complete": true,
+            "nodes": 11,
+            "leaves": 4,
+            "minimum_found": 3,
+            "witness": null
+          },
+          {
+            "basis_index": 2,
+            "verified_good_mass": "0",
+            "visited_mass": "1",
+            "tree_complete": true,
+            "nodes": 11,
+            "leaves": 4,
+            "minimum_found": 17,
+            "witness": null
+          },
+          {
+            "basis_index": 3,
+            "verified_good_mass": "0",
+            "visited_mass": "1",
+            "tree_complete": true,
+            "nodes": 11,
+            "leaves": 4,
+            "minimum_found": 17,
+            "witness": null
+          },
+          {
+            "basis_index": 4,
+            "verified_good_mass": "0",
+            "visited_mass": "1",
+            "tree_complete": true,
+            "nodes": 11,
+            "leaves": 4,
+            "minimum_found": 3,
+            "witness": null
+          },
+          {
+            "basis_index": 5,
+            "verified_good_mass": "0",
+            "visited_mass": "1",
+            "tree_complete": true,
+            "nodes": 11,
+            "leaves": 4,
+            "minimum_found": 3,
+            "witness": null
+          },
+          {
+            "basis_index": 6,
+            "verified_good_mass": "1",
+            "visited_mass": "1",
+            "tree_complete": true,
+            "nodes": 11,
+            "leaves": 4,
+            "minimum_found": 1,
+            "witness": [
+              2,
+              -3,
+              2,
+              0
+            ]
+          }
+        ],
+        "uses_shortest_vector_or_Gaussian_oracle": false
+      }
+    },
+    {
+      "input": "quartic_unit_power_8",
+      "raw_identity_basis": {
+        "verified_good_mass": "0",
+        "visited_mass": "1",
+        "tree_complete": true,
+        "nodes": 11,
+        "leaves": 4,
+        "minimum_found": 114243,
+        "witness": null
+      },
+      "dimension": 4,
+      "degree": 4,
+      "ring_rank": 1,
+      "threshold_B": 1,
+      "LLL_preprocessing": true,
+      "full_mixture_bases": 8,
+      "audited_basis_prefix": 1,
+      "verified_mixture_success_lower_bound": "1/8",
+      "basis_audits": [
+        {
+          "basis_index": 0,
+          "verified_good_mass": "1",
+          "visited_mass": "1",
+          "tree_complete": true,
+          "nodes": 11,
+          "leaves": 4,
+          "minimum_found": 1,
+          "witness": [
+            -408,
+            577,
+            -408,
+            0
+          ]
+        }
+      ],
+      "uses_shortest_vector_or_Gaussian_oracle": false,
+      "without_LLL": {
+        "dimension": 4,
+        "degree": 4,
+        "ring_rank": 1,
+        "threshold_B": 1,
+        "LLL_preprocessing": false,
+        "full_mixture_bases": 8,
+        "audited_basis_prefix": 8,
+        "verified_mixture_success_lower_bound": "0",
+        "basis_audits": [
+          {
+            "basis_index": 0,
+            "verified_good_mass": "0",
+            "visited_mass": "1",
+            "tree_complete": true,
+            "nodes": 11,
+            "leaves": 4,
+            "minimum_found": 114243,
+            "witness": null
+          },
+          {
+            "basis_index": 1,
+            "verified_good_mass": "0",
+            "visited_mass": "1",
+            "tree_complete": true,
+            "nodes": 11,
+            "leaves": 4,
+            "minimum_found": 114243,
+            "witness": null
+          },
+          {
+            "basis_index": 2,
+            "verified_good_mass": "0",
+            "visited_mass": "1",
+            "tree_complete": true,
+            "nodes": 11,
+            "leaves": 4,
+            "minimum_found": 665857,
+            "witness": null
+          },
+          {
+            "basis_index": 3,
+            "verified_good_mass": "0",
+            "visited_mass": "1",
+            "tree_complete": true,
+            "nodes": 11,
+            "leaves": 4,
+            "minimum_found": 665857,
+            "witness": null
+          },
+          {
+            "basis_index": 4,
+            "verified_good_mass": "0",
+            "visited_mass": "1",
+            "tree_complete": true,
+            "nodes": 11,
+            "leaves": 4,
+            "minimum_found": 114243,
+            "witness": null
+          },
+          {
+            "basis_index": 5,
+            "verified_good_mass": "0",
+            "visited_mass": "1",
+            "tree_complete": true,
+            "nodes": 11,
+            "leaves": 4,
+            "minimum_found": 114243,
+            "witness": null
+          },
+          {
+            "basis_index": 6,
+            "verified_good_mass": "0",
+            "visited_mass": "1",
+            "tree_complete": true,
+            "nodes": 11,
+            "leaves": 4,
+            "minimum_found": 19601,
+            "witness": null
+          },
+          {
+            "basis_index": 7,
+            "verified_good_mass": "0",
+            "visited_mass": "1",
+            "tree_complete": true,
+            "nodes": 11,
+            "leaves": 4,
+            "minimum_found": 19601,
+            "witness": null
+          }
+        ],
+        "uses_shortest_vector_or_Gaussian_oracle": false
+      }
+    },
+    {
+      "input": "quartic_unit_power_32",
+      "raw_identity_basis": {
+        "verified_good_mass": "0",
+        "visited_mass": "1",
+        "tree_complete": true,
+        "nodes": 11,
+        "leaves": 4,
+        "minimum_found": 269812766699283348307203,
+        "witness": null
+      },
+      "dimension": 4,
+      "degree": 4,
+      "ring_rank": 1,
+      "threshold_B": 1,
+      "LLL_preprocessing": true,
+      "full_mixture_bases": 8,
+      "audited_basis_prefix": 1,
+      "verified_mixture_success_lower_bound": "1/8",
+      "basis_audits": [
+        {
+          "basis_index": 0,
+          "verified_good_mass": "1",
+          "visited_mass": "1",
+          "tree_complete": true,
+          "nodes": 11,
+          "leaves": 4,
+          "minimum_found": 1,
+          "witness": [
+            -627013566048,
+            886731088897,
+            -627013566048,
+            0
+          ]
+        }
+      ],
+      "uses_shortest_vector_or_Gaussian_oracle": false,
+      "without_LLL": {
+        "dimension": 4,
+        "degree": 4,
+        "ring_rank": 1,
+        "threshold_B": 1,
+        "LLL_preprocessing": false,
+        "full_mixture_bases": 8,
+        "audited_basis_prefix": 8,
+        "verified_mixture_success_lower_bound": "0",
+        "basis_audits": [
+          {
+            "basis_index": 0,
+            "verified_good_mass": "0",
+            "visited_mass": "1",
+            "tree_complete": true,
+            "nodes": 11,
+            "leaves": 4,
+            "minimum_found": 269812766699283348307203,
+            "witness": null
+          },
+          {
+            "basis_index": 1,
+            "verified_good_mass": "0",
+            "visited_mass": "1",
+            "tree_complete": true,
+            "nodes": 11,
+            "leaves": 4,
+            "minimum_found": 269812766699283348307203,
+            "witness": null
+          },
+          {
+            "basis_index": 2,
+            "verified_good_mass": "0",
+            "visited_mass": "1",
+            "tree_complete": true,
+            "nodes": 11,
+            "leaves": 4,
+            "minimum_found": 1572584048032918633353217,
+            "witness": null
+          },
+          {
+            "basis_index": 3,
+            "verified_good_mass": "0",
+            "visited_mass": "1",
+            "tree_complete": true,
+            "nodes": 11,
+            "leaves": 4,
+            "minimum_found": 1572584048032918633353217,
+            "witness": null
+          },
+          {
+            "basis_index": 4,
+            "verified_good_mass": "0",
+            "visited_mass": "1",
+            "tree_complete": true,
+            "nodes": 11,
+            "leaves": 4,
+            "minimum_found": 269812766699283348307203,
+            "witness": null
+          },
+          {
+            "basis_index": 5,
+            "verified_good_mass": "0",
+            "visited_mass": "1",
+            "tree_complete": true,
+            "nodes": 11,
+            "leaves": 4,
+            "minimum_found": 269812766699283348307203,
+            "witness": null
+          },
+          {
+            "basis_index": 6,
+            "verified_good_mass": "0",
+            "visited_mass": "1",
+            "tree_complete": true,
+            "nodes": 11,
+            "leaves": 4,
+            "minimum_found": 46292552162781456490001,
+            "witness": null
+          },
+          {
+            "basis_index": 7,
+            "verified_good_mass": "0",
+            "visited_mass": "1",
+            "tree_complete": true,
+            "nodes": 11,
+            "leaves": 4,
+            "minimum_found": 46292552162781456490001,
+            "witness": null
+          }
+        ],
+        "uses_shortest_vector_or_Gaussian_oracle": false
+      }
+    },
+    {
+      "input": "nonfree_unit_distortion",
+      "raw_identity_basis": {
+        "verified_good_mass": "0",
+        "visited_mass": "1",
+        "tree_complete": true,
+        "nodes": 67,
+        "leaves": 4,
+        "minimum_found": 29,
+        "witness": null
+      },
+      "dimension": 32,
+      "degree": 32,
+      "ring_rank": 1,
+      "threshold_B": 3,
+      "LLL_preprocessing": true,
+      "full_mixture_bases": 64,
+      "audited_basis_prefix": 64,
+      "verified_mixture_success_lower_bound": "0",
+      "basis_audits": [
+        {
+          "basis_index": 0,
+          "verified_good_mass": "0",
+          "visited_mass": "1",
+          "tree_complete": true,
+          "nodes": 67,
+          "leaves": 4,
+          "minimum_found": 5,
+          "witness": null
+        },
+        {
+          "basis_index": 1,
+          "verified_good_mass": "0",
+          "visited_mass": "1",
+          "tree_complete": true,
+          "nodes": 67,
+          "leaves": 4,
+          "minimum_found": 5,
+          "witness": null
+        },
+        {
+          "basis_index": 2,
+          "verified_good_mass": "0",
+          "visited_mass": "1",
+          "tree_complete": true,
+          "nodes": 65,
+          "leaves": 2,
+          "minimum_found": 5,
+          "witness": null
+        },
+        {
+          "basis_index": 3,
+          "verified_good_mass": "0",
+          "visited_mass": "1",
+          "tree_complete": true,
+          "nodes": 65,
+          "leaves": 2,
+          "minimum_found": 5,
+          "witness": null
+        },
+        {
+          "basis_index": 4,
+          "verified_good_mass": "0",
+          "visited_mass": "1",
+          "tree_complete": true,
+          "nodes": 65,
+          "leaves": 2,
+          "minimum_found": 6503,
+          "witness": null
+        },
+        {
+          "basis_index": 5,
+          "verified_good_mass": "0",
+          "visited_mass": "1",
+          "tree_complete": true,
+          "nodes": 65,
+          "leaves": 2,
+          "minimum_found": 6503,
+          "witness": null
+        },
+        {
+          "basis_index": 6,
+          "verified_good_mass": "0",
+          "visited_mass": "1",
+          "tree_complete": true,
+          "nodes": 65,
+          "leaves": 2,
+          "minimum_found": 966769,
+          "witness": null
+        },
+        {
+          "basis_index": 7,
+          "verified_good_mass": "0",
+          "visited_mass": "1",
+          "tree_complete": true,
+          "nodes": 65,
+          "leaves": 2,
+          "minimum_found": 966769,
+          "witness": null
+        },
+        {
+          "basis_index": 8,
+          "verified_good_mass": "0",
+          "visited_mass": "1",
+          "tree_complete": true,
+          "nodes": 65,
+          "leaves": 2,
+          "minimum_found": 2113220620131,
+          "witness": null
+        },
+        {
+          "basis_index": 9,
+          "verified_good_mass": "0",
+          "visited_mass": "1",
+          "tree_complete": true,
+          "nodes": 65,
+          "leaves": 2,
+          "minimum_found": 2113220620131,
+          "witness": null
+        },
+        {
+          "basis_index": 10,
+          "verified_good_mass": "0",
+          "visited_mass": "1",
+          "tree_complete": true,
+          "nodes": 65,
+          "leaves": 2,
+          "minimum_found": 310244726144369,
+          "witness": null
+        },
+        {
+          "basis_index": 11,
+          "verified_good_mass": "0",
+          "visited_mass": "1",
+          "tree_complete": true,
+          "nodes": 65,
+          "leaves": 2,
+          "minimum_found": 310244726144369,
+          "witness": null
+        },
+        {
+          "basis_index": 12,
+          "verified_good_mass": "0",
+          "visited_mass": "1",
+          "tree_complete": true,
+          "nodes": 65,
+          "leaves": 2,
+          "minimum_found": 37308142932854901721,
+          "witness": null
+        },
+        {
+          "basis_index": 13,
+          "verified_good_mass": "0",
+          "visited_mass": "1",
+          "tree_complete": true,
+          "nodes": 65,
+          "leaves": 2,
+          "minimum_found": 37308142932854901721,
+          "witness": null
+        },
+        {
+          "basis_index": 14,
+          "verified_good_mass": "0",
+          "visited_mass": "1",
+          "tree_complete": true,
+          "nodes": 65,
+          "leaves": 2,
+          "minimum_found": 33045295518988982045483,
+          "witness": null
+        },
+        {
+          "basis_index": 15,
+          "verified_good_mass": "0",
+          "visited_mass": "1",
+          "tree_complete": true,
+          "nodes": 65,
+          "leaves": 2,
+          "minimum_found": 33045295518988982045483,
+          "witness": null
+        },
+        {
+          "basis_index": 16,
+          "verified_good_mass": "0",
+          "visited_mass": "1",
+          "tree_complete": true,
+          "nodes": 65,
+          "leaves": 2,
+          "minimum_found": 112971831672577446437688590469,
+          "witness": null
+        },
+        {
+          "basis_index": 17,
+          "verified_good_mass": "0",
+          "visited_mass": "1",
+          "tree_complete": true,
+          "nodes": 65,
+          "leaves": 2,
+          "minimum_found": 112971831672577446437688590469,
+          "witness": null
+        },
+        {
+          "basis_index": 18,
+          "verified_good_mass": "0",
+          "visited_mass": "1",
+          "tree_complete": true,
+          "nodes": 65,
+          "leaves": 2,
+          "minimum_found": 31180396352445625243096845783955,
+          "witness": null
+        },
+        {
+          "basis_index": 19,
+          "verified_good_mass": "0",
+          "visited_mass": "1",
+          "tree_complete": true,
+          "nodes": 65,
+          "leaves": 2,
+          "minimum_found": 31180396352445625243096845783955,
+          "witness": null
+        },
+        {
+          "basis_index": 20,
+          "verified_good_mass": "0",
+          "visited_mass": "1",
+          "tree_complete": true,
+          "nodes": 65,
+          "leaves": 2,
+          "minimum_found": 1331824954589405037541844441923180203,
+          "witness": null
+        },
+        {
+          "basis_index": 21,
+          "verified_good_mass": "0",
+          "visited_mass": "1",
+          "tree_complete": true,
+          "nodes": 65,
+          "leaves": 2,
+          "minimum_found": 1331824954589405037541844441923180203,
+          "witness": null
+        },
+        {
+          "basis_index": 22,
+          "verified_good_mass": "0",
+          "visited_mass": "1",
+          "tree_complete": true,
+          "nodes": 65,
+          "leaves": 2,
+          "minimum_found": 144942644356304197939180669686240107647,
+          "witness": null
+        },
+        {
+          "basis_index": 23,
+          "verified_good_mass": "0",
+          "visited_mass": "1",
+          "tree_complete": true,
+          "nodes": 65,
+          "leaves": 2,
+          "minimum_found": 144942644356304197939180669686240107647,
+          "witness": null
+        },
+        {
+          "basis_index": 24,
+          "verified_good_mass": "0",
+          "visited_mass": "1",
+          "tree_complete": true,
+          "nodes": 65,
+          "leaves": 2,
+          "minimum_found": 644451187896070937801635790671156376814618917,
+          "witness": null
+        },
+        {
+          "basis_index": 25,
+          "verified_good_mass": "0",
+          "visited_mass": "1",
+          "tree_complete": true,
+          "nodes": 65,
+          "leaves": 2,
+          "minimum_found": 644451187896070937801635790671156376814618917,
+          "witness": null
+        },
+        {
+          "basis_index": 26,
+          "verified_good_mass": "0",
+          "visited_mass": "1",
+          "tree_complete": true,
+          "nodes": 65,
+          "leaves": 2,
+          "minimum_found": 246838800674754226207066508321593699200447639741,
+          "witness": null
+        },
+        {
+          "basis_index": 27,
+          "verified_good_mass": "0",
+          "visited_mass": "1",
+          "tree_complete": true,
+          "nodes": 65,
+          "leaves": 2,
+          "minimum_found": 246838800674754226207066508321593699200447639741,
+          "witness": null
+        },
+        {
+          "basis_index": 28,
+          "verified_good_mass": "0",
+          "visited_mass": "1",
+          "tree_complete": true,
+          "nodes": 65,
+          "leaves": 2,
+          "minimum_found": 10543357781074926984487407173772013758001960191804325,
+          "witness": null
+        },
+        {
+          "basis_index": 29,
+          "verified_good_mass": "0",
+          "visited_mass": "1",
+          "tree_complete": true,
+          "nodes": 65,
+          "leaves": 2,
+          "minimum_found": 10543357781074926984487407173772013758001960191804325,
+          "witness": null
+        },
+        {
+          "basis_index": 30,
+          "verified_good_mass": "0",
+          "visited_mass": "1",
+          "tree_complete": true,
+          "nodes": 65,
+          "leaves": 2,
+          "minimum_found": 270185811192189713725325456561755274476963177155739247,
+          "witness": null
+        },
+        {
+          "basis_index": 31,
+          "verified_good_mass": "0",
+          "visited_mass": "1",
+          "tree_complete": true,
+          "nodes": 65,
+          "leaves": 2,
+          "minimum_found": 270185811192189713725325456561755274476963177155739247,
+          "witness": null
+        },
+        {
+          "basis_index": 32,
+          "verified_good_mass": "0",
+          "visited_mass": "1",
+          "tree_complete": true,
+          "nodes": 67,
+          "leaves": 4,
+          "minimum_found": 5,
+          "witness": null
+        },
+        {
+          "basis_index": 33,
+          "verified_good_mass": "0",
+          "visited_mass": "1",
+          "tree_complete": true,
+          "nodes": 67,
+          "leaves": 4,
+          "minimum_found": 5,
+          "witness": null
+        },
+        {
+          "basis_index": 34,
+          "verified_good_mass": "0",
+          "visited_mass": "1",
+          "tree_complete": true,
+          "nodes": 65,
+          "leaves": 2,
+          "minimum_found": 57,
+          "witness": null
+        },
+        {
+          "basis_index": 35,
+          "verified_good_mass": "0",
+          "visited_mass": "1",
+          "tree_complete": true,
+          "nodes": 65,
+          "leaves": 2,
+          "minimum_found": 57,
+          "witness": null
+        },
+        {
+          "basis_index": 36,
+          "verified_good_mass": "0",
+          "visited_mass": "1",
+          "tree_complete": true,
+          "nodes": 65,
+          "leaves": 2,
+          "minimum_found": 529,
+          "witness": null
+        },
+        {
+          "basis_index": 37,
+          "verified_good_mass": "0",
+          "visited_mass": "1",
+          "tree_complete": true,
+          "nodes": 65,
+          "leaves": 2,
+          "minimum_found": 529,
+          "witness": null
+        },
+        {
+          "basis_index": 38,
+          "verified_good_mass": "0",
+          "visited_mass": "1",
+          "tree_complete": true,
+          "nodes": 65,
+          "leaves": 2,
+          "minimum_found": 24809,
+          "witness": null
+        },
+        {
+          "basis_index": 39,
+          "verified_good_mass": "0",
+          "visited_mass": "1",
+          "tree_complete": true,
+          "nodes": 65,
+          "leaves": 2,
+          "minimum_found": 24809,
+          "witness": null
+        },
+        {
+          "basis_index": 40,
+          "verified_good_mass": "0",
+          "visited_mass": "1",
+          "tree_complete": true,
+          "nodes": 65,
+          "leaves": 2,
+          "minimum_found": 74877,
+          "witness": null
+        },
+        {
+          "basis_index": 41,
+          "verified_good_mass": "0",
+          "visited_mass": "1",
+          "tree_complete": true,
+          "nodes": 65,
+          "leaves": 2,
+          "minimum_found": 74877,
+          "witness": null
+        },
+        {
+          "basis_index": 42,
+          "verified_good_mass": "0",
+          "visited_mass": "1",
+          "tree_complete": true,
+          "nodes": 65,
+          "leaves": 2,
+          "minimum_found": 2417749,
+          "witness": null
+        },
+        {
+          "basis_index": 43,
+          "verified_good_mass": "0",
+          "visited_mass": "1",
+          "tree_complete": true,
+          "nodes": 65,
+          "leaves": 2,
+          "minimum_found": 2417749,
+          "witness": null
+        },
+        {
+          "basis_index": 44,
+          "verified_good_mass": "0",
+          "visited_mass": "1",
+          "tree_complete": true,
+          "nodes": 65,
+          "leaves": 2,
+          "minimum_found": 11031335,
+          "witness": null
+        },
+        {
+          "basis_index": 45,
+          "verified_good_mass": "0",
+          "visited_mass": "1",
+          "tree_complete": true,
+          "nodes": 65,
+          "leaves": 2,
+          "minimum_found": 11031335,
+          "witness": null
+        },
+        {
+          "basis_index": 46,
+          "verified_good_mass": "0",
+          "visited_mass": "1",
+          "tree_complete": true,
+          "nodes": 65,
+          "leaves": 2,
+          "minimum_found": 2533647223,
+          "witness": null
+        },
+        {
+          "basis_index": 47,
+          "verified_good_mass": "0",
+          "visited_mass": "1",
+          "tree_complete": true,
+          "nodes": 65,
+          "leaves": 2,
+          "minimum_found": 2533647223,
+          "witness": null
+        },
+        {
+          "basis_index": 48,
+          "verified_good_mass": "0",
+          "visited_mass": "1",
+          "tree_complete": true,
+          "nodes": 65,
+          "leaves": 2,
+          "minimum_found": 1259005985,
+          "witness": null
+        },
+        {
+          "basis_index": 49,
+          "verified_good_mass": "0",
+          "visited_mass": "1",
+          "tree_complete": true,
+          "nodes": 65,
+          "leaves": 2,
+          "minimum_found": 1259005985,
+          "witness": null
+        },
+        {
+          "basis_index": 50,
+          "verified_good_mass": "0",
+          "visited_mass": "1",
+          "tree_complete": true,
+          "nodes": 65,
+          "leaves": 2,
+          "minimum_found": 57812985421,
+          "witness": null
+        },
+        {
+          "basis_index": 51,
+          "verified_good_mass": "0",
+          "visited_mass": "1",
+          "tree_complete": true,
+          "nodes": 65,
+          "leaves": 2,
+          "minimum_found": 57812985421,
+          "witness": null
+        },
+        {
+          "basis_index": 52,
+          "verified_good_mass": "0",
+          "visited_mass": "1",
+          "tree_complete": true,
+          "nodes": 65,
+          "leaves": 2,
+          "minimum_found": 279952969171,
+          "witness": null
+        },
+        {
+          "basis_index": 53,
+          "verified_good_mass": "0",
+          "visited_mass": "1",
+          "tree_complete": true,
+          "nodes": 65,
+          "leaves": 2,
+          "minimum_found": 279952969171,
+          "witness": null
+        },
+        {
+          "basis_index": 54,
+          "verified_good_mass": "0",
+          "visited_mass": "1",
+          "tree_complete": true,
+          "nodes": 65,
+          "leaves": 2,
+          "minimum_found": 69381831353263,
+          "witness": null
+        },
+        {
+          "basis_index": 55,
+          "verified_good_mass": "0",
+          "visited_mass": "1",
+          "tree_complete": true,
+          "nodes": 65,
+          "leaves": 2,
+          "minimum_found": 69381831353263,
+          "witness": null
+        },
+        {
+          "basis_index": 56,
+          "verified_good_mass": "0",
+          "visited_mass": "1",
+          "tree_complete": true,
+          "nodes": 65,
+          "leaves": 2,
+          "minimum_found": 25810214995969,
+          "witness": null
+        },
+        {
+          "basis_index": 57,
+          "verified_good_mass": "0",
+          "visited_mass": "1",
+          "tree_complete": true,
+          "nodes": 65,
+          "leaves": 2,
+          "minimum_found": 25810214995969,
+          "witness": null
+        },
+        {
+          "basis_index": 58,
+          "verified_good_mass": "0",
+          "visited_mass": "1",
+          "tree_complete": true,
+          "nodes": 65,
+          "leaves": 2,
+          "minimum_found": 739925768489977,
+          "witness": null
+        },
+        {
+          "basis_index": 59,
+          "verified_good_mass": "0",
+          "visited_mass": "1",
+          "tree_complete": true,
+          "nodes": 65,
+          "leaves": 2,
+          "minimum_found": 739925768489977,
+          "witness": null
+        },
+        {
+          "basis_index": 60,
+          "verified_good_mass": "0",
+          "visited_mass": "1",
+          "tree_complete": true,
+          "nodes": 65,
+          "leaves": 2,
+          "minimum_found": 10062281191067459,
+          "witness": null
+        },
+        {
+          "basis_index": 61,
+          "verified_good_mass": "0",
+          "visited_mass": "1",
+          "tree_complete": true,
+          "nodes": 65,
+          "leaves": 2,
+          "minimum_found": 10062281191067459,
+          "witness": null
+        },
+        {
+          "basis_index": 62,
+          "verified_good_mass": "0",
+          "visited_mass": "1",
+          "tree_complete": true,
+          "nodes": 65,
+          "leaves": 2,
+          "minimum_found": 1006573449175462127,
+          "witness": null
+        },
+        {
+          "basis_index": 63,
+          "verified_good_mass": "0",
+          "visited_mass": "1",
+          "tree_complete": true,
+          "nodes": 65,
+          "leaves": 2,
+          "minimum_found": 1006573449175462127,
+          "witness": null
+        }
+      ],
+      "uses_shortest_vector_or_Gaussian_oracle": false
+    }
+  ],
+  "uniform_inverse_quasipolynomial_success_proved": false,
+  "coherent_circuit_semantics_formalized": false,
+  "quasipolynomial_exact_svp_proved": false
+}

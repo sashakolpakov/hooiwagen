@@ -1,0 +1,603 @@
+{
+  "all_exact_checks_passed": true,
+  "counterexample_scope": "Fixed 2n binary-unit deterministic exact-LLL nearest-plane proposal only",
+  "primitive_minimum": 19,
+  "kernel_lower_bound": 20,
+  "exact_witness": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "witness_base_energy": 3,
+  "witness_coset_coordinates": [
+    -1,
+    -1,
+    -1,
+    2,
+    2,
+    0,
+    0,
+    -1,
+    0,
+    0,
+    0,
+    -2,
+    2,
+    -2,
+    -1,
+    0,
+    0,
+    1,
+    -1,
+    -1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    1,
+    0,
+    -1,
+    0,
+    0,
+    0,
+    0
+  ],
+  "witness_filter_energies": [
+    4,
+    4,
+    4,
+    4
+  ],
+  "full_support_independent_of_complete_minimum_set": true,
+  "basis_count": 64,
+  "distinct_kernel_bases": 31,
+  "basis_checks": [
+    {
+      "basis_index": 0,
+      "complete": true,
+      "basis_is_exactly_K": true,
+      "leaves": 2,
+      "minimum_output_energy": 25,
+      "good_mass": "0"
+    },
+    {
+      "basis_index": 1,
+      "complete": true,
+      "basis_is_exactly_K": true,
+      "leaves": 2,
+      "minimum_output_energy": 25,
+      "good_mass": "0"
+    },
+    {
+      "basis_index": 2,
+      "complete": true,
+      "basis_is_exactly_K": true,
+      "leaves": 4,
+      "minimum_output_energy": 25,
+      "good_mass": "0"
+    },
+    {
+      "basis_index": 3,
+      "complete": true,
+      "basis_is_exactly_K": true,
+      "leaves": 4,
+      "minimum_output_energy": 25,
+      "good_mass": "0"
+    },
+    {
+      "basis_index": 4,
+      "complete": true,
+      "basis_is_exactly_K": true,
+      "leaves": 2,
+      "minimum_output_energy": 51,
+      "good_mass": "0"
+    },
+    {
+      "basis_index": 5,
+      "complete": true,
+      "basis_is_exactly_K": true,
+      "leaves": 2,
+      "minimum_output_energy": 51,
+      "good_mass": "0"
+    },
+    {
+      "basis_index": 6,
+      "complete": true,
+      "basis_is_exactly_K": true,
+      "leaves": 2,
+      "minimum_output_energy": 23,
+      "good_mass": "0"
+    },
+    {
+      "basis_index": 7,
+      "complete": true,
+      "basis_is_exactly_K": true,
+      "leaves": 2,
+      "minimum_output_energy": 23,
+      "good_mass": "0"
+    },
+    {
+      "basis_index": 8,
+      "complete": true,
+      "basis_is_exactly_K": true,
+      "leaves": 2,
+      "minimum_output_energy": 23,
+      "good_mass": "0"
+    },
+    {
+      "basis_index": 9,
+      "complete": true,
+      "basis_is_exactly_K": true,
+      "leaves": 2,
+      "minimum_output_energy": 23,
+      "good_mass": "0"
+    },
+    {
+      "basis_index": 10,
+      "complete": true,
+      "basis_is_exactly_K": true,
+      "leaves": 2,
+      "minimum_output_energy": 45,
+      "good_mass": "0"
+    },
+    {
+      "basis_index": 11,
+      "complete": true,
+      "basis_is_exactly_K": true,
+      "leaves": 2,
+      "minimum_output_energy": 45,
+      "good_mass": "0"
+    },
+    {
+      "basis_index": 12,
+      "complete": true,
+      "basis_is_exactly_K": true,
+      "leaves": 2,
+      "minimum_output_energy": 49,
+      "good_mass": "0"
+    },
+    {
+      "basis_index": 13,
+      "complete": true,
+      "basis_is_exactly_K": true,
+      "leaves": 2,
+      "minimum_output_energy": 49,
+      "good_mass": "0"
+    },
+    {
+      "basis_index": 14,
+      "complete": true,
+      "basis_is_exactly_K": true,
+      "leaves": 2,
+      "minimum_output_energy": 39,
+      "good_mass": "0"
+    },
+    {
+      "basis_index": 15,
+      "complete": true,
+      "basis_is_exactly_K": true,
+      "leaves": 2,
+      "minimum_output_energy": 39,
+      "good_mass": "0"
+    },
+    {
+      "basis_index": 16,
+      "complete": true,
+      "basis_is_exactly_K": true,
+      "leaves": 2,
+      "minimum_output_energy": 41,
+      "good_mass": "0"
+    },
+    {
+      "basis_index": 17,
+      "complete": true,
+      "basis_is_exactly_K": true,
+      "leaves": 2,
+      "minimum_output_energy": 41,
+      "good_mass": "0"
+    },
+    {
+      "basis_index": 18,
+      "complete": true,
+      "basis_is_exactly_K": true,
+      "leaves": 2,
+      "minimum_output_energy": 51,
+      "good_mass": "0"
+    },
+    {
+      "basis_index": 19,
+      "complete": true,
+      "basis_is_exactly_K": true,
+      "leaves": 2,
+      "minimum_output_energy": 51,
+      "good_mass": "0"
+    },
+    {
+      "basis_index": 20,
+      "complete": true,
+      "basis_is_exactly_K": true,
+      "leaves": 2,
+      "minimum_output_energy": 37,
+      "good_mass": "0"
+    },
+    {
+      "basis_index": 21,
+      "complete": true,
+      "basis_is_exactly_K": true,
+      "leaves": 2,
+      "minimum_output_energy": 37,
+      "good_mass": "0"
+    },
+    {
+      "basis_index": 22,
+      "complete": true,
+      "basis_is_exactly_K": true,
+      "leaves": 2,
+      "minimum_output_energy": 41,
+      "good_mass": "0"
+    },
+    {
+      "basis_index": 23,
+      "complete": true,
+      "basis_is_exactly_K": true,
+      "leaves": 2,
+      "minimum_output_energy": 41,
+      "good_mass": "0"
+    },
+    {
+      "basis_index": 24,
+      "complete": true,
+      "basis_is_exactly_K": true,
+      "leaves": 2,
+      "minimum_output_energy": 25,
+      "good_mass": "0"
+    },
+    {
+      "basis_index": 25,
+      "complete": true,
+      "basis_is_exactly_K": true,
+      "leaves": 2,
+      "minimum_output_energy": 25,
+      "good_mass": "0"
+    },
+    {
+      "basis_index": 26,
+      "complete": true,
+      "basis_is_exactly_K": true,
+      "leaves": 2,
+      "minimum_output_energy": 65,
+      "good_mass": "0"
+    },
+    {
+      "basis_index": 27,
+      "complete": true,
+      "basis_is_exactly_K": true,
+      "leaves": 2,
+      "minimum_output_energy": 65,
+      "good_mass": "0"
+    },
+    {
+      "basis_index": 28,
+      "complete": true,
+      "basis_is_exactly_K": true,
+      "leaves": 2,
+      "minimum_output_energy": 51,
+      "good_mass": "0"
+    },
+    {
+      "basis_index": 29,
+      "complete": true,
+      "basis_is_exactly_K": true,
+      "leaves": 2,
+      "minimum_output_energy": 51,
+      "good_mass": "0"
+    },
+    {
+      "basis_index": 30,
+      "complete": true,
+      "basis_is_exactly_K": true,
+      "leaves": 2,
+      "minimum_output_energy": 85,
+      "good_mass": "0"
+    },
+    {
+      "basis_index": 31,
+      "complete": true,
+      "basis_is_exactly_K": true,
+      "leaves": 2,
+      "minimum_output_energy": 85,
+      "good_mass": "0"
+    },
+    {
+      "basis_index": 32,
+      "complete": true,
+      "basis_is_exactly_K": true,
+      "leaves": 2,
+      "minimum_output_energy": 25,
+      "good_mass": "0"
+    },
+    {
+      "basis_index": 33,
+      "complete": true,
+      "basis_is_exactly_K": true,
+      "leaves": 2,
+      "minimum_output_energy": 25,
+      "good_mass": "0"
+    },
+    {
+      "basis_index": 34,
+      "complete": true,
+      "basis_is_exactly_K": true,
+      "leaves": 2,
+      "minimum_output_energy": 25,
+      "good_mass": "0"
+    },
+    {
+      "basis_index": 35,
+      "complete": true,
+      "basis_is_exactly_K": true,
+      "leaves": 2,
+      "minimum_output_energy": 25,
+      "good_mass": "0"
+    },
+    {
+      "basis_index": 36,
+      "complete": true,
+      "basis_is_exactly_K": true,
+      "leaves": 2,
+      "minimum_output_energy": 63,
+      "good_mass": "0"
+    },
+    {
+      "basis_index": 37,
+      "complete": true,
+      "basis_is_exactly_K": true,
+      "leaves": 2,
+      "minimum_output_energy": 63,
+      "good_mass": "0"
+    },
+    {
+      "basis_index": 38,
+      "complete": true,
+      "basis_is_exactly_K": true,
+      "leaves": 2,
+      "minimum_output_energy": 49,
+      "good_mass": "0"
+    },
+    {
+      "basis_index": 39,
+      "complete": true,
+      "basis_is_exactly_K": true,
+      "leaves": 2,
+      "minimum_output_energy": 49,
+      "good_mass": "0"
+    },
+    {
+      "basis_index": 40,
+      "complete": true,
+      "basis_is_exactly_K": true,
+      "leaves": 2,
+      "minimum_output_energy": 25,
+      "good_mass": "0"
+    },
+    {
+      "basis_index": 41,
+      "complete": true,
+      "basis_is_exactly_K": true,
+      "leaves": 2,
+      "minimum_output_energy": 25,
+      "good_mass": "0"
+    },
+    {
+      "basis_index": 42,
+      "complete": true,
+      "basis_is_exactly_K": true,
+      "leaves": 2,
+      "minimum_output_energy": 41,
+      "good_mass": "0"
+    },
+    {
+      "basis_index": 43,
+      "complete": true,
+      "basis_is_exactly_K": true,
+      "leaves": 2,
+      "minimum_output_energy": 41,
+      "good_mass": "0"
+    },
+    {
+      "basis_index": 44,
+      "complete": true,
+      "basis_is_exactly_K": true,
+      "leaves": 2,
+      "minimum_output_energy": 33,
+      "good_mass": "0"
+    },
+    {
+      "basis_index": 45,
+      "complete": true,
+      "basis_is_exactly_K": true,
+      "leaves": 2,
+      "minimum_output_energy": 33,
+      "good_mass": "0"
+    },
+    {
+      "basis_index": 46,
+      "complete": true,
+      "basis_is_exactly_K": true,
+      "leaves": 2,
+      "minimum_output_energy": 67,
+      "good_mass": "0"
+    },
+    {
+      "basis_index": 47,
+      "complete": true,
+      "basis_is_exactly_K": true,
+      "leaves": 2,
+      "minimum_output_energy": 67,
+      "good_mass": "0"
+    },
+    {
+      "basis_index": 48,
+      "complete": true,
+      "basis_is_exactly_K": true,
+      "leaves": 2,
+      "minimum_output_energy": 47,
+      "good_mass": "0"
+    },
+    {
+      "basis_index": 49,
+      "complete": true,
+      "basis_is_exactly_K": true,
+      "leaves": 2,
+      "minimum_output_energy": 47,
+      "good_mass": "0"
+    },
+    {
+      "basis_index": 50,
+      "complete": true,
+      "basis_is_exactly_K": true,
+      "leaves": 2,
+      "minimum_output_energy": 41,
+      "good_mass": "0"
+    },
+    {
+      "basis_index": 51,
+      "complete": true,
+      "basis_is_exactly_K": true,
+      "leaves": 2,
+      "minimum_output_energy": 41,
+      "good_mass": "0"
+    },
+    {
+      "basis_index": 52,
+      "complete": true,
+      "basis_is_exactly_K": true,
+      "leaves": 2,
+      "minimum_output_energy": 23,
+      "good_mass": "0"
+    },
+    {
+      "basis_index": 53,
+      "complete": true,
+      "basis_is_exactly_K": true,
+      "leaves": 2,
+      "minimum_output_energy": 23,
+      "good_mass": "0"
+    },
+    {
+      "basis_index": 54,
+      "complete": true,
+      "basis_is_exactly_K": true,
+      "leaves": 2,
+      "minimum_output_energy": 39,
+      "good_mass": "0"
+    },
+    {
+      "basis_index": 55,
+      "complete": true,
+      "basis_is_exactly_K": true,
+      "leaves": 2,
+      "minimum_output_energy": 39,
+      "good_mass": "0"
+    },
+    {
+      "basis_index": 56,
+      "complete": true,
+      "basis_is_exactly_K": true,
+      "leaves": 2,
+      "minimum_output_energy": 57,
+      "good_mass": "0"
+    },
+    {
+      "basis_index": 57,
+      "complete": true,
+      "basis_is_exactly_K": true,
+      "leaves": 2,
+      "minimum_output_energy": 57,
+      "good_mass": "0"
+    },
+    {
+      "basis_index": 58,
+      "complete": true,
+      "basis_is_exactly_K": true,
+      "leaves": 2,
+      "minimum_output_energy": 63,
+      "good_mass": "0"
+    },
+    {
+      "basis_index": 59,
+      "complete": true,
+      "basis_is_exactly_K": true,
+      "leaves": 2,
+      "minimum_output_energy": 63,
+      "good_mass": "0"
+    },
+    {
+      "basis_index": 60,
+      "complete": true,
+      "basis_is_exactly_K": true,
+      "leaves": 2,
+      "minimum_output_energy": 39,
+      "good_mass": "0"
+    },
+    {
+      "basis_index": 61,
+      "complete": true,
+      "basis_is_exactly_K": true,
+      "leaves": 2,
+      "minimum_output_energy": 39,
+      "good_mass": "0"
+    },
+    {
+      "basis_index": 62,
+      "complete": true,
+      "basis_is_exactly_K": true,
+      "leaves": 2,
+      "minimum_output_energy": 43,
+      "good_mass": "0"
+    },
+    {
+      "basis_index": 63,
+      "complete": true,
+      "basis_is_exactly_K": true,
+      "leaves": 2,
+      "minimum_output_energy": 43,
+      "good_mass": "0"
+    }
+  ],
+  "full_mixture_good_mass": "0",
+  "base_certificate_scope": "Uses separately verified original minimum3 and kernel minimum4",
+  "profile_probe_sha256": "ad31b57a065e2303dd9c2de225c8198273ad7ea321fdd57fff9ed403c5ea6156",
+  "deterministic_lll_source_sha256": "ddf551f285115e34928e7018e28c46d4b61bdc46565b707d2bf5d4d901ccd89f",
+  "full_exact_svp_refuted": false
+}

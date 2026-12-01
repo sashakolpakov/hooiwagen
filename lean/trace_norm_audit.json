@@ -1,0 +1,60 @@
+{
+  "local_lean_check_passed": true,
+  "warning_as_error": true,
+  "checked_sources_sha256": {
+    "lean/TraceNormLift.lean": "5508140d50a56c3feb2347810b95d4df03a04252904e73fbeced3bdc4a9c2c1c",
+    "lean/GraphModule.lean": "bcfb3dd92a1fcb37d6c2fe3678d6a48e927f11573dd4aa2d1bda30140f8e2c5a",
+    "lean/RamifiedSurjectivity.lean": "465f01fc08c6e2c0e6ad3967445786e5ac812ffd0811aadf0e10f175283db7b0",
+    "lean/Audit.lean": "2f1ab8ae9591f5cf6b5440b0ce74223a381d299860f7aece83a666f7671c5c3a"
+  },
+  "new_named_theorems": {
+    "Rumor.TraceNormLift.reciprocal_product_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rumor.TraceNormLift.trace_threshold": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rumor.TraceNormLift.shifted_trace_threshold": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rumor.TraceNormLift.threshold_window": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rumor.TraceNormLift.determinant_gap": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rumor.GraphModule.graph_le_affine_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rumor.GraphModule.graph_projection_bijective": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rumor.GraphModule.graph_of_projection": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rumor.Ramified.one_sub_not_surjective": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "total_audited_theorems": 127,
+  "full_number_field_and_lattice_instantiation_formalized": false,
+  "quasipolynomial_exact_svp_proved": false
+}

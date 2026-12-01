@@ -1,0 +1,145 @@
+Independent architect review, 2026-12-01. The full objective remains
+uniform quasipolynomial quantum worst-case **exact Euclidean SVP** for
+arbitrary integral lattices of fixed small rank over growing
+power-of-two cyclotomic rings, including nonfree modules and arbitrary
+input bases and invariant metrics. It is **unproved** in this workspace.
+No approximation theorem or finite support audit completes that target.
+
+The critical dependency is still
+
+\[
+\text{exact SVP}
+\longleftarrow
+\text{promised primitive-coset search}
+\longleftarrow
+\boxed{\text{a new structural theorem using fixed ring rank}.}
+\]
+
+The ramified-layer reduction and released unique decoder provide real
+infrastructure. Geometric isolation and its Lean volume proof provide
+separation. They do not supply the structural theorem. The released
+module-SVP guarantee is approximate; the audit found no existing exact
+theorem closing this dependency.
+
+The finite proposal in [BINARY_KERNEL_PROPOSAL.md](BINARY_KERNEL_PROPOSAL.md)
+is computationally explicit. Its fair-bit normalization, rational
+nearest-plane map and good predicate are specified. With
+\(D=rn\), its success probability is
+
+\[
+p=\frac1{2n}\sum_{s<2n}
+ \sum_{\substack{v\in C\cap\mathcal P_s\\q(v)\le B}}
+ 2^{-t_s(v)}.
+\]
+
+An inverse-quasipolynomial lower bound would suffice for amplification,
+but the fixed family's bound is now **false**: the
+[minimum-19 certificate](experiments/profile_cover_counterexample.md)
+has zero success across all 64 bases, independently replayed over their
+complete supports. This family is rejected; no ad hoc enlargement is
+being treated as a proved repair. Two earlier corrections remain relevant:
+
+1. The units \(W_s\) preserve the kernel lattice. Their observed
+   benefit changes the basis supplied to LLL. The distortion theorem
+   for \(a_j=\pi^ju_j\) proves no cell-coverage or probability bound.
+2. The proposal now fixes an exact deterministic LLL algorithm:
+   parameter \(3/4\), descending size reductions, rounding halves
+   upwards, and a specified adjacent-swap/advance rule. Favorable
+   existential choices of reduced bases cannot be used in the missing
+   theorem. Earlier PARI outputs remain separately labeled diagnostics.
+
+The exact deterministic implementation passes the eleven support
+checks and the certified minimum-31 stress input. These are finite
+checks. In particular the deterministic algorithm succeeds already at
+basis index zero on the stress input; the earlier statement that indices
+zero through five miss and index six succeeds refers to **PARI's**
+basis selection. This difference confirms why the selection rule matters.
+
+There is a stronger basis-independent obstruction to obtaining a
+recursive cover merely from the released canonical filtration:
+**every original rank-one cyclotomic module has filtration \([0,L]\)**.
+Each canonical term is invariant under the isometry \(J\); irreducibility
+of \(X^n+1\) forces any nonzero term to have full rational span, and
+saturation makes it all of \(L\). Restriction to the lower field keeps
+the same Euclidean lattice and cannot change its canonical filtration.
+The released source states rank-one semistability explicitly in
+[Remark 26.4(d)](https://github.com/anthropics/formal-math/blob/487d55985d80f85f6b749248c513ec43eae38336/lattices/PaperDetails/P01/PartFour.lean#L115).
+Thus this obstruction is not confined to unimodular examples.
+
+The independent [line-exposure analysis](HN_LINE_EXPOSURE.md) also gives
+an indecomposable promised family with minimum three and kernel minimum
+four for which a minimum-containing lower-field line has exponentially
+large determinant ratio. A single residue modification needs exponential
+index to expose that line by strict destabilization. This excludes the
+small-index exposure shortcut, not another lower-field cover.
+
+The earlier unimodular argument remains a direct special case. Let \(L\) be any
+integral unimodular lattice, and \(M\ne0\) an integral sublattice.
+For an integer basis matrix \(B\) of \(M\),
+
+\[
+\det(B^{\mathsf T}GB)\in\mathbb Z_{>0},\qquad
+\operatorname{nd}(M)
+ =\det(B^{\mathsf T}GB)^{1/(2\operatorname{rank}M)}\ge1
+ =\operatorname{nd}(L).
+\]
+
+Thus \(\operatorname{nd}_{\min}(L)=1\), and \(L\) itself is the
+greatest minimizing sublattice. The released
+[destabilizer definition](https://github.com/anthropics/formal-math/blob/487d55985d80f85f6b749248c513ec43eae38336/lattices/PaperDefs/Common/Lattices.lean#L278)
+selects that greatest minimizer; its stable chains have strictly
+increasing slopes. Consequently the filtration is \([0,L]\).
+The [rank-two theorem](https://github.com/anthropics/formal-math/blob/487d55985d80f85f6b749248c513ec43eae38336/lattices/PaperDefs/P01/PartTwo.lean#L538)
+expressly returns that chain when no line has strictly smaller
+normalized determinant. Restriction to the lower field preserves the
+Euclidean point set and metric, so the same argument still applies.
+
+In particular the already-verified **nonfree indecomposable** degree-32
+unimodular example becomes rank two over the degree-16 field and has
+trivial canonical filtration. It supplies no rank-one submodule.
+This excludes the naive filtration constructor. It does not exclude
+another cover or the full exact-SVP target. This argument is mathematical
+prose checked against the pinned definitions; it is not a new Lean
+theorem in our audit.
+
+A genuinely rank-dependent alternative target is a constructive
+lower-field submodule cover. For \(R_n/R_{n/2}\), construct
+\(n^{O_r(1)}\) saturated \(R_{n/2}\)-submodules
+\(M_\alpha\subseteq L\) of rank at most \(r\), such that
+
+\[
+\boxed{\lambda_1(L)=\min_\alpha\lambda_1(M_\alpha).}
+\]
+
+The procedure must construct the modules from the input, in
+\(n^{O_r(1)}\operatorname{poly}(\ell)\) time, and keep every
+descendant description polynomial in the **original** input length
+throughout the recursion. Merely asserting the existence of a line
+containing a minimum is insufficient. If such a procedure existed,
+degree-halving recursion would have at most
+\(2^{O_r((\log n)^2)}\) nodes, with fixed-dimensional exact base cases.
+This would give the requested runtime with no Gaussian-state oracle.
+The cover procedure is wholly unproved; writing its specification is
+not counted as a solution or a proved reduction algorithm.
+
+The architect's directives for continuing are:
+
+1. Attack cell coverage using the cyclotomic action and strict kernel
+   gap, or construct the lower-field cover. Both need an actual
+   rank-dependent argument.
+2. For finite falsification of the present unit family, use exposed
+   faces of the already-certified base-minimum correlation profiles
+   \((\langle v,J^av\rangle)_a\). This tests systematically which
+   invariant perturbations select minima missed by all proposed bases.
+   A full zero-success input rejects this family; do not repeatedly
+   enlarge it through ad hoc repairs.
+3. Freeze additional generic isolation formalization, exact
+   Klein-envelope repairs and routine passing benchmarks. None closes
+   the fixed-rank gap.
+4. Keep the small-tie bound secondary to coverage. Duality alone does
+   not prove it: the \(D_8\) spinor-coset example has determinant four
+   and four ties. That example fails the strict primitive gap and the
+   required cyclotomic action, so those hypotheses remain available.
+
+The audit changes the next action, not the goal: exact SVP remains the
+required result, and the active proof search has not established it.

@@ -221,3 +221,17 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Local lattice research dependencies and Lean products
+__pycache__/
+lean/build/
+*.olean
+*.ilean
+*.olean.private
+*.olean.server
+.lake/
+research_sources/formal-math/
+research_sources/anthropic_lattices/
+.DS_Store
+
+!research_sources/published_axioms.log

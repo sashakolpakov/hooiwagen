@@ -1,0 +1,61 @@
+{
+  "pinned_setup_commit": "487d55985d80f85f6b749248c513ec43eae38336",
+  "toolchain": "leanprover/lean4:v4.34.1",
+  "source_sha256": {
+    "lean/Ramified.lean": "b77fa0d74244aa23af44592765c30a7d189b0ab22c0e57bd64ef44d7ad90cc6b",
+    "research_sources/UnimodularProjection.lean": "0c2e4c5a41485fd4cf621e118290e5f756238f0a539beabd954e87916377a9cf",
+    "research_sources/RamifiedGramGap.lean": "6772acb9351adf1f418b40b4c5d522bb1bad3ad5cc7e72f1aba8d2429a073329"
+  },
+  "axioms": {
+    "Rumor.UnimodularProjection.gram_split": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rumor.UnimodularProjection.projection_commutes": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rumor.UnimodularProjection.restricted_surjective_of_retraction": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rumor.UnimodularProjection.gram_nonunit_of_proper": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rumor.UnimodularProjection.gram_det_at_least_two": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rumor.RamifiedGramGap.one_sub_no_right_inverse": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rumor.RamifiedGramGap.kernel_gram_nonunit": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rumor.RamifiedGramGap.kernel_gram_det_at_least_two": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rumor.RamifiedGramGap.kernel_gram_gap": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "all_proofs_passed_with_warnings_as_errors": true,
+  "universal_coordinate_kernel_gap_checked": true,
+  "full_number_field_module_instantiation_checked": false,
+  "relative_determinant_optimizer_implemented": false,
+  "universal_exact_svp_verified": false
+}

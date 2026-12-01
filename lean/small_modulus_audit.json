@@ -1,0 +1,87 @@
+{
+  "local_lean_check_passed": true,
+  "warning_as_error": true,
+  "checked_sources_sha256": {
+    "lean/SmallModulusRecovery.lean": "f3b0fef04f4d41f33f865cd74a9e94446e96fd0615192462d7052ec34ad83f71",
+    "lean/Audit.lean": "e642fb72e572dedeeed5bd36fe5b07ad302aed6e713b3553d1544fa19f22ca34"
+  },
+  "new_named_theorems": {
+    "Rumor.SmallModulusRecovery.one_sub_geometric": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Rumor.SmallModulusRecovery.one_sub_geometric_cyclotomic": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Rumor.SmallModulusRecovery.kernel_modulus_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Rumor.SmallModulusRecovery.same_fiber_iff": [],
+    "Rumor.SmallModulusRecovery.quadraticForm_neg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rumor.SmallModulusRecovery.quadraticForm_parallelogram": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rumor.SmallModulusRecovery.quarter_turn_energy": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Rumor.SmallModulusRecovery.action_power_isometry": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rumor.SmallModulusRecovery.ramified_double_energy": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rumor.SmallModulusRecovery.primitive_gap_lower_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rumor.SmallModulusRecovery.determinant_radius_gap": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rumor.SmallModulusRecovery.unique_short_lift": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rumor.SmallModulusRecovery.dualPair_sub": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rumor.SmallModulusRecovery.dualPair_neg_left": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rumor.SmallModulusRecovery.orbital_adjacent_phase": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rumor.SmallModulusRecovery.geometric_adjacent_phase": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "total_audited_theorems": 184,
+  "full_number_field_and_lattice_instantiation_formalized": false,
+  "published_decoder_executed": false,
+  "metric_dependent_phase_factory_implemented": false,
+  "quasipolynomial_exact_svp_proved": false
+}

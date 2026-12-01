@@ -1,0 +1,66 @@
+The repository is a research snapshot. Exact Python replays, Lean source
+proofs and saved audits have different scopes; none establishes the full
+quasipolynomial exact-SVP objective.
+
+The following replays use Python 3.10+ and the standard library:
+
+```sh
+python3 experiments/tensor_quantum_split.py
+python3 experiments/tensor_etale.py
+python3 experiments/profile_cover_probe.py --replay-counterexample
+python3 experiments/unit_line_obstruction.py
+python3 experiments/tensor_product_trace_bound.py
+```
+
+Each writes its adjacent JSON report. The counterexample replay reads
+the stored bases and checks their complete supports; it does not repeat
+the numerical discovery or reconstruct every LLL basis. The original
+probe does reconstruct the deterministic bases. Some other exploratory
+scripts need NumPy/SciPy or PARI/GP; some historical PARI invocations
+still use the original Homebrew executable path. Those are not required
+for the commands above.
+
+There are two separate Lean setups. The files in `lean/` were checked
+with Lean 4.35.0 and mathlib commit
+`56a005855ea17e0b0958f73ec801ae140b0a1679` (`v4.35.0`). The original
+read-only setup lived next to the workspace in `../rumor`. To use a
+different compatible installation, set:
+
+```sh
+export RUMOR_LEAN_BIN=/path/to/lean-4.35.0/bin/lean
+export RUMOR_MATHLIB_PACKAGES=/path/to/project/.lake/packages
+python3 lean/check.py
+python3 lean/audit.py
+```
+
+The packages directory must contain mathlib and its dependencies with
+their built `.lake/build/lib/lean` directories. No compiled Lean files
+or external package cache is published here. A full first check includes
+the generated characteristic-vector exclusion proof and can take
+several minutes. The saved local audits cover 184 named statements,
+with their documented mathematical scope; later tensor notes are not
+new Lean proofs.
+
+The standalone proofs and released-paper audit in `research_sources/`
+use the separate Lean 4.34.1 setup of the pinned upstream project:
+
+```sh
+gh repo clone anthropics/formal-math research_sources/formal-math
+git -C research_sources/formal-math checkout 487d55985d80f85f6b749248c513ec43eae38336
+cd research_sources/formal-math/lattices
+lake build Solution.Paper1 Solution.Machine
+cd ../../..
+python3 research_sources/check_published.py
+python3 research_sources/check_ball_isolation.py
+```
+
+This upstream build is substantial. Its source, license and toolchain
+remain in that checkout, which is excluded from this repository.
+`published_audit.json` records 248 named upstream statements;
+`ball_isolation_audit.json` records 13 separate isolation statements.
+These counts must not be combined into a claim about exact SVP. The
+independent Comparator/nanoda replay was not performed.
+
+Most research statements are mathematical arguments accompanied by
+exact-arithmetic certificates. Consult each note and JSON report for
+its dependencies, supplied verification witnesses and unproved steps.

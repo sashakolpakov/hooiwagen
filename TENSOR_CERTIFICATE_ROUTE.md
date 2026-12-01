@@ -1,0 +1,188 @@
+Tensor powers give an exact higher-degree certificate construction for
+primitive-coset values. Together with the
+[ring-preserving decision-to-search reduction](PRIMITIVE_VALUE_RECOVERY.md),
+a quantitative completeness theorem for these certificates would give
+the requested exact-SVP algorithm. The construction and the recovery
+reduction are mathematical arguments; the required quasipolynomial
+completeness bound is **not proved**. No Lean or full-algorithm claim is
+made here.
+
+Let \(L=\mathbb Z^D\), \(D=rn\), with positive integral invariant
+metric \(q(x)=x^{\mathsf T}Gx\). Put
+\(K=(1-J)L\), \(C=\delta+K\ne K\), and assume
+\(\lambda_1(K)^2>B\ge1\). Since \(2L\subseteq K\), define
+
+\[
+\mathcal D_C=\{\ell\in\operatorname{Hom}_{\mathbb Z}(L,\mathbb Z):
+       \ell(K)\subseteq2\mathbb Z,\quad\ell(\delta)\text{ odd}\}.
+\tag{1}
+\]
+
+Every \(\ell\in\mathcal D_C\) is odd on \(C\). This set is
+nonempty and computable modulo \(2L^*\), but is an infinite set of
+integer covectors.
+
+For \(k\ge1\), use the invariant symmetric tensor lattice
+
+\[
+\mathcal S_k=(L^{\otimes_{\mathbb Z}k})^{\mathfrak S_k},\qquad
+N_k=\operatorname{rank}_{\mathbb Z}\mathcal S_k
+   =\binom{D+k-1}{k}.
+\tag{2}
+\]
+
+An explicit integral basis is indexed by \(\alpha\in\mathbb N^D\),
+\(|\alpha|=k\): let \(E_\alpha\) be the sum of the distinct
+basis tensors having those multiplicities. Thus
+\(v^{\otimes k}=\sum_\alpha v^\alpha E_\alpha\), with no
+division by \(k!\). The inherited Gram matrix \(H_k\) is integral
+and positive definite. If \(m_k(v)=(v^\alpha)_\alpha\), then
+
+\[
+\boxed{m_k(v)^{\mathsf T}H_km_k(v)=q(v)^k.}
+\tag{3}
+\]
+
+For \(\ell_1,\ldots,\ell_k\in\mathcal D_C\), their product
+\(P(x)=\prod_{j=1}^k\ell_j(x)\) has an integer coefficient
+vector \(c_P\) in the degree-\(k\) monomials. On \(C\),
+\(P(v)\) is odd, so \(P(v)^2\ge1\). Consequently
+
+\[
+H_k-\sum_i a_i c_{P_i}c_{P_i}^{\mathsf T}\succeq0,
+\quad a_i\ge0
+\quad\Longrightarrow\quad
+q(v)^k\ge\sum_i a_i\quad(v\in C).
+\tag{4}
+\]
+
+An exact rational certificate with \(\sum_i a_i>B^k\) proves
+that the threshold has no solution. This uses all cross-embedding
+terms of the original trace metric. Replacing (2) by the smaller
+\(\operatorname{Sym}_{R_n}^k L\) would instead keep same-field
+moments and need not preserve the objective. The exact Galois split
+and its quantum circuit are recorded in
+[TENSOR_ETALE_TRACE.md](TENSOR_ETALE_TRACE.md) and
+[TENSOR_QUANTUM_SPLIT.md](TENSOR_QUANTUM_SPLIT.md).
+
+The matrix in (4) is a sufficient certificate cone. It is not yet a
+complete hierarchy. Gram representations on the Veronese image are
+nonunique: one may add a symmetric matrix \(Z\) with
+\(m_k(x)^{\mathsf T}Zm_k(x)\equiv0\). A broader SOS formulation
+may need this freedom and polynomial multipliers. General SOS
+completeness does not imply completeness of the fixed matrix cone (4).
+Also, adding higher-degree odd-product squares with nonnegative
+constant weights to a *quadratic* polynomial identity cannot help:
+their highest-degree nonnegative homogeneous parts cannot cancel.
+Equation (4) legitimately uses the degree-\(2k\) objective \(q^k\).
+
+There is an exact geometric foundation for the broader hierarchy:
+
+\[
+\boxed{\{x\in L\otimes\mathbb R:|\ell(x)|\ge1
+                  \ \forall\ell\in\mathcal D_C\}
+ =\{tv:v\in C\text{ primitive in }L,\ |t|\ge1\}.}
+\tag{5}
+\]
+
+Here primitive means that the integer coordinates of \(v\) have
+gcd one. To prove (5), fix \(\ell_0\in\mathcal D_C\); then
+\(\ell_0+2L^*\subseteq\mathcal D_C\). If the coordinates of
+\(x\) span a rational vector space of dimension at least two,
+\(\ell_0(x)+2L^*(x)\) is dense in \(\mathbb R\), violating
+one inequality. Otherwise \(x=tv\) for a primitive integer
+\(v\). If \(v\bmod K\ne\delta\), a linear functional on
+\(L/K\cong\mathbb F_2^r\) can be one at \(\delta\) and zero
+at \(v\). Lift it to \(\ell_0\); adding \(2a\), with
+\(a(v)=-\ell_0(v)/2\), produces \(\ell(v)=0\).
+The functional \(a\) exists because \(v\) is primitive. If
+\(v\bmod K=\delta\), every \(\ell(v)\) is odd, and adding
+\(2a\) can make it exactly one. The inequalities are then exactly
+\(|t|\ge1\). Zero is excluded. This proves (5).
+
+A minimum in \(C\) is primitive in \(L\): a nontrivial integer
+factor must be odd, and dividing by it stays in \(C\) and decreases
+the energy. Thus minimizing \(q\) over the real set in (5) gives
+the exact coset minimum, not a continuous relaxation of that value.
+
+If \(C\) has no point with \(q\le B\), every point of the compact
+ellipsoid \(\{q\le B\}\) violates an odd-covector inequality
+strictly. A finite subcover yields a finite set
+\(\mathcal E\subset\mathcal D_C\) for which
+
+\[
+q(x)\le B,\qquad\ell(x)^2-1\ge0\quad(\ell\in\mathcal E)
+\tag{6}
+\]
+
+is already infeasible over the reals. This is qualitative finite
+existence, with no bound on \(|\mathcal E|\) or its coefficient
+height and no efficient separation oracle asserted.
+
+The quadratic module generated by \(B-q\) and these odd constraints
+is Archimedean. Choose a positive rational \(c\) with
+\(cG-I\succeq0\); then
+
+\[
+c(B-q(x))+x^{\mathsf T}(cG-I)x=cB-\|x\|_2^2.
+\tag{7}
+\]
+
+One may explicitly add \(N-\|x\|_2^2\), for an integer
+\(N\ge cB\), without changing (6). Putinar's theorem gives an
+SOS infeasibility certificate; with this explicit ball generator,
+Powers' rational version gives one over \(\mathbb Q\). See
+[Powers, Theorems 6--7](https://msp.org/pjm/2011/251-2/pjm-v251-n2-p08-s.pdf).
+In particular, for some finite degrees there are rational SOS
+polynomials satisfying
+
+\[
+-1=s_0+s_B(B-q)+s_N(N-\|x\|_2^2)
+       +\sum_{\ell\in\mathcal E}s_\ell(\ell(x)^2-1).
+\tag{8}
+\]
+
+Equations (5)--(8) establish eventual certificate existence. They do
+not give the quantitative theorem needed for the algorithm.
+
+The remaining obligations for the full target are all quantitative:
+
+1. Construct the finite covector pool uniformly on every input, in
+   quasipolynomial time, or supply a separation procedure of that cost.
+   An implicit search over all odd covectors can hide another SVP.
+2. Prove a degree bound \(k\le(\log(s+2))^{O_r(1)}\), where \(s\)
+   is the full input bit length, for (8) or another specified sound
+   hierarchy. This bound must exploit fixed ring rank and the primitive
+   promise; no such bound follows from generic compactness.
+3. Bound pool size and all coefficient bit lengths by
+   \(\exp((\log(s+2))^{O_r(1)})\). Rational certificate existence
+   alone gives no such bounds.
+4. Give a certificate-finding algorithm with that runtime, including
+   numerical separation, conditioning and exact rational verification.
+   Merely counting SDP variables does not settle weak feasibility or
+   precision. For the restricted cone (4), also prove the needed
+   completeness of that particular cone.
+5. Preserve these guarantees for all integral invariant metrics,
+   nonfree modules, arbitrary bases and every oracle query in the
+   recovery reduction. For the stronger runtime form
+   \(\operatorname{poly}_r(s)n^{O_r(\log n)}\), the bounds must
+   additionally retain polynomial dependence on coefficient bit length;
+   quasipolynomial dependence on \(s\) alone does not imply it.
+
+At a stated degree \(k\), the matrix dimension in (2), or the
+inhomogeneous SOS monomial dimension \(\binom{D+k}{k}\), is
+\(D^{O(k)}\). It is quasipolynomial for the degree in item 2.
+This avoids invoking the released lattice algorithms at a huge lifted
+module rank. Unlike fixed-factor tensor-norm amplification, exact
+comparison against \(B^k\) does not by itself force \(k\) to grow
+like the numerical energy \(B\); it requires the coefficient and
+precision bounds above.
+
+If these obligations are met, the hierarchy implements promised exact
+primitive decision. [PRIMITIVE_VALUE_RECOVERY.md](PRIMITIVE_VALUE_RECOVERY.md)
+then supplies search using invariant lexicographic quadratic forms,
+orbit covariance, odd-index ideal queries, quantum factorization and
+norm-prescribed generator recovery. This avoids extracting an unknown
+pure tensor from a lattice optimizer or assuming an unknown shortest
+vector state. Constructing the quantitative fixed-rank certificate
+theorem is the current critical step.

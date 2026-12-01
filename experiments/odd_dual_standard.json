@@ -1,0 +1,49 @@
+{
+  "all_checks_passed": true,
+  "records": [
+    {
+      "degree": 1,
+      "dual_orbits": 2,
+      "certificate_identity_checked_over_Z": true,
+      "primitive_minimum_certified": 1
+    },
+    {
+      "degree": 2,
+      "dual_orbits": 2,
+      "certificate_identity_checked_over_Z": true,
+      "primitive_minimum_certified": 1
+    },
+    {
+      "degree": 4,
+      "dual_orbits": 2,
+      "certificate_identity_checked_over_Z": true,
+      "primitive_minimum_certified": 1
+    },
+    {
+      "degree": 8,
+      "dual_orbits": 2,
+      "certificate_identity_checked_over_Z": true,
+      "primitive_minimum_certified": 1
+    },
+    {
+      "degree": 16,
+      "dual_orbits": 2,
+      "certificate_identity_checked_over_Z": true,
+      "primitive_minimum_certified": 1
+    },
+    {
+      "degree": 32,
+      "dual_orbits": 2,
+      "certificate_identity_checked_over_Z": true,
+      "primitive_minimum_certified": 1
+    },
+    {
+      "degree": 64,
+      "dual_orbits": 2,
+      "certificate_identity_checked_over_Z": true,
+      "primitive_minimum_certified": 1
+    }
+  ],
+  "construction_uses_covector_enumeration": false,
+  "arbitrary_invariant_metric_solver": false
+}

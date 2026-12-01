@@ -1,0 +1,1181 @@
+{
+  "seed": 20261205,
+  "trials": [
+    {
+      "trial": 0,
+      "degree": 16,
+      "ring_rank": 1,
+      "sigma": 2,
+      "gram_parameters": [
+        361161,
+        -13585,
+        21812,
+        -18009,
+        -83087,
+        12422,
+        213212,
+        -1633
+      ],
+      "lambda1_squared": 230826,
+      "minimum_vector_count": 32,
+      "minimal_scalar_orbit_norms": [
+        2
+      ],
+      "exact_enumeration_nodes": 637,
+      "status": "complete",
+      "has_dyadic_unit_minimizer": true
+    },
+    {
+      "trial": 1,
+      "degree": 16,
+      "ring_rank": 1,
+      "sigma": 4,
+      "gram_parameters": [
+        9294395,
+        1415351,
+        -1080617,
+        -4873772,
+        -5035062,
+        4295950,
+        2750927,
+        5698483
+      ],
+      "lambda1_squared": 1321073,
+      "minimum_vector_count": 32,
+      "minimal_scalar_orbit_norms": [
+        1
+      ],
+      "exact_enumeration_nodes": 1271,
+      "status": "complete",
+      "has_dyadic_unit_minimizer": true
+    },
+    {
+      "trial": 2,
+      "degree": 16,
+      "ring_rank": 1,
+      "sigma": 6,
+      "gram_parameters": [
+        22204722684,
+        -4301490858,
+        -20469113494,
+        12337410854,
+        15700112461,
+        -18420790980,
+        -8478247797,
+        21750112184
+      ],
+      "lambda1_squared": 8833486,
+      "minimum_vector_count": 32,
+      "minimal_scalar_orbit_norms": [
+        1
+      ],
+      "exact_enumeration_nodes": 835,
+      "status": "complete",
+      "has_dyadic_unit_minimizer": true
+    },
+    {
+      "trial": 3,
+      "degree": 16,
+      "ring_rank": 1,
+      "sigma": 2,
+      "gram_parameters": [
+        62922,
+        -25358,
+        1521,
+        14319,
+        10268,
+        -837,
+        -21461,
+        31741
+      ],
+      "lambda1_squared": 39640,
+      "minimum_vector_count": 32,
+      "minimal_scalar_orbit_norms": [
+        2
+      ],
+      "exact_enumeration_nodes": 983,
+      "status": "complete",
+      "has_dyadic_unit_minimizer": true
+    },
+    {
+      "trial": 4,
+      "degree": 16,
+      "ring_rank": 1,
+      "sigma": 4,
+      "gram_parameters": [
+        191086,
+        -2584,
+        60174,
+        -126464,
+        -34946,
+        -57966,
+        37437,
+        22096
+      ],
+      "lambda1_squared": 47780,
+      "minimum_vector_count": 32,
+      "minimal_scalar_orbit_norms": [
+        2
+      ],
+      "exact_enumeration_nodes": 485,
+      "status": "complete",
+      "has_dyadic_unit_minimizer": true
+    },
+    {
+      "trial": 5,
+      "degree": 16,
+      "ring_rank": 1,
+      "sigma": 6,
+      "gram_parameters": [
+        26601171129,
+        -2253350837,
+        8164195243,
+        -239722325,
+        -16796173373,
+        4073840858,
+        -23419528449,
+        767507541
+      ],
+      "lambda1_squared": 414197163,
+      "minimum_vector_count": 32,
+      "minimal_scalar_orbit_norms": [
+        1
+      ],
+      "exact_enumeration_nodes": 1639,
+      "status": "complete",
+      "has_dyadic_unit_minimizer": true
+    },
+    {
+      "trial": 6,
+      "degree": 16,
+      "ring_rank": 1,
+      "sigma": 2,
+      "gram_parameters": [
+        602829,
+        -187826,
+        -154874,
+        481119,
+        -371037,
+        -175962,
+        367729,
+        -421189
+      ],
+      "lambda1_squared": 92740,
+      "minimum_vector_count": 32,
+      "minimal_scalar_orbit_norms": [
+        4
+      ],
+      "exact_enumeration_nodes": 1069,
+      "status": "complete",
+      "has_dyadic_unit_minimizer": true
+    },
+    {
+      "trial": 7,
+      "degree": 16,
+      "ring_rank": 1,
+      "sigma": 4,
+      "gram_parameters": [
+        693905,
+        278870,
+        -145447,
+        -398153,
+        -243016,
+        283298,
+        332347,
+        336548
+      ],
+      "lambda1_squared": 69767,
+      "minimum_vector_count": 32,
+      "minimal_scalar_orbit_norms": [
+        1
+      ],
+      "exact_enumeration_nodes": 395,
+      "status": "complete",
+      "has_dyadic_unit_minimizer": true
+    },
+    {
+      "trial": 8,
+      "degree": 16,
+      "ring_rank": 1,
+      "sigma": 6,
+      "gram_parameters": [
+        6683221,
+        -3556640,
+        -2670373,
+        6303003,
+        -4393075,
+        -1395874,
+        5840769,
+        -5020496
+      ],
+      "lambda1_squared": 144941,
+      "minimum_vector_count": 32,
+      "minimal_scalar_orbit_norms": [
+        1
+      ],
+      "exact_enumeration_nodes": 323,
+      "status": "complete",
+      "has_dyadic_unit_minimizer": true
+    },
+    {
+      "trial": 9,
+      "degree": 16,
+      "ring_rank": 1,
+      "sigma": 2,
+      "gram_parameters": [
+        106099,
+        53165,
+        68844,
+        41344,
+        38395,
+        1635,
+        16584,
+        -2860
+      ],
+      "lambda1_squared": 40903,
+      "minimum_vector_count": 32,
+      "minimal_scalar_orbit_norms": [
+        1
+      ],
+      "exact_enumeration_nodes": 427,
+      "status": "complete",
+      "has_dyadic_unit_minimizer": true
+    },
+    {
+      "trial": 10,
+      "degree": 16,
+      "ring_rank": 1,
+      "sigma": 4,
+      "gram_parameters": [
+        5663423,
+        -1339702,
+        -4657675,
+        2992040,
+        3418553,
+        -3974252,
+        -2293098,
+        5302622
+      ],
+      "lambda1_squared": 258597,
+      "minimum_vector_count": 32,
+      "minimal_scalar_orbit_norms": [
+        1
+      ],
+      "exact_enumeration_nodes": 507,
+      "status": "complete",
+      "has_dyadic_unit_minimizer": true
+    },
+    {
+      "trial": 11,
+      "degree": 16,
+      "ring_rank": 1,
+      "sigma": 6,
+      "gram_parameters": [
+        1934158483927,
+        394804458488,
+        -1751346873406,
+        -1089615096357,
+        1279912787135,
+        1564303658663,
+        -663944849999,
+        -1795666396158
+      ],
+      "lambda1_squared": 989986151,
+      "minimum_vector_count": 32,
+      "minimal_scalar_orbit_norms": [
+        1
+      ],
+      "exact_enumeration_nodes": 423,
+      "status": "complete",
+      "has_dyadic_unit_minimizer": true
+    },
+    {
+      "trial": 12,
+      "degree": 16,
+      "ring_rank": 1,
+      "sigma": 2,
+      "gram_parameters": [
+        109310,
+        37062,
+        -19482,
+        -47550,
+        -52931,
+        23878,
+        75112,
+        55989
+      ],
+      "lambda1_squared": 57436,
+      "minimum_vector_count": 32,
+      "minimal_scalar_orbit_norms": [
+        2
+      ],
+      "exact_enumeration_nodes": 1261,
+      "status": "complete",
+      "has_dyadic_unit_minimizer": true
+    },
+    {
+      "trial": 13,
+      "degree": 16,
+      "ring_rank": 1,
+      "sigma": 4,
+      "gram_parameters": [
+        33522855,
+        -17406128,
+        12474375,
+        11638482,
+        -16906565,
+        25577481,
+        -18594057,
+        11224106
+      ],
+      "lambda1_squared": 1787931,
+      "minimum_vector_count": 32,
+      "minimal_scalar_orbit_norms": [
+        1
+      ],
+      "exact_enumeration_nodes": 657,
+      "status": "complete",
+      "has_dyadic_unit_minimizer": true
+    },
+    {
+      "trial": 14,
+      "degree": 16,
+      "ring_rank": 1,
+      "sigma": 6,
+      "gram_parameters": [
+        136321389,
+        127558339,
+        119778489,
+        103509169,
+        83405539,
+        61377926,
+        43044576,
+        18770151
+      ],
+      "lambda1_squared": 1066767,
+      "minimum_vector_count": 32,
+      "minimal_scalar_orbit_norms": [
+        1
+      ],
+      "exact_enumeration_nodes": 289,
+      "status": "complete",
+      "has_dyadic_unit_minimizer": true
+    },
+    {
+      "trial": 15,
+      "degree": 16,
+      "ring_rank": 1,
+      "sigma": 2,
+      "gram_parameters": [
+        1272356,
+        -513624,
+        -452923,
+        356602,
+        563050,
+        -616605,
+        -299860,
+        770509
+      ],
+      "lambda1_squared": 354348,
+      "minimum_vector_count": 32,
+      "minimal_scalar_orbit_norms": [
+        1
+      ],
+      "exact_enumeration_nodes": 695,
+      "status": "complete",
+      "has_dyadic_unit_minimizer": true
+    },
+    {
+      "trial": 16,
+      "degree": 16,
+      "ring_rank": 1,
+      "sigma": 4,
+      "gram_parameters": [
+        562387903,
+        545220361,
+        516608027,
+        462194111,
+        396180615,
+        306525217,
+        212914964,
+        108895474
+      ],
+      "lambda1_squared": 2193346,
+      "minimum_vector_count": 32,
+      "minimal_scalar_orbit_norms": [
+        2
+      ],
+      "exact_enumeration_nodes": 407,
+      "status": "complete",
+      "has_dyadic_unit_minimizer": true
+    },
+    {
+      "trial": 17,
+      "degree": 16,
+      "ring_rank": 1,
+      "sigma": 6,
+      "gram_parameters": [
+        40380054485,
+        33513291300,
+        15418852715,
+        -7825834790,
+        -28552679814,
+        -39569383434,
+        -37224678229,
+        -22445783548
+      ],
+      "lambda1_squared": 2504776,
+      "minimum_vector_count": 32,
+      "minimal_scalar_orbit_norms": [
+        4
+      ],
+      "exact_enumeration_nodes": 543,
+      "status": "complete",
+      "has_dyadic_unit_minimizer": true
+    },
+    {
+      "trial": 18,
+      "degree": 16,
+      "ring_rank": 1,
+      "sigma": 2,
+      "gram_parameters": [
+        21114,
+        304,
+        -2828,
+        -4970,
+        391,
+        2900,
+        -5800,
+        -9823
+      ],
+      "lambda1_squared": 21114,
+      "minimum_vector_count": 32,
+      "minimal_scalar_orbit_norms": [
+        1
+      ],
+      "exact_enumeration_nodes": 793,
+      "status": "complete",
+      "has_dyadic_unit_minimizer": true
+    },
+    {
+      "trial": 19,
+      "degree": 16,
+      "ring_rank": 1,
+      "sigma": 4,
+      "gram_parameters": [
+        5386022,
+        -4710270,
+        4252563,
+        -3639556,
+        2331669,
+        -1657015,
+        1062629,
+        -285587
+      ],
+      "lambda1_squared": 390160,
+      "minimum_vector_count": 32,
+      "minimal_scalar_orbit_norms": [
+        4
+      ],
+      "exact_enumeration_nodes": 763,
+      "status": "complete",
+      "has_dyadic_unit_minimizer": true
+    },
+    {
+      "trial": 20,
+      "degree": 16,
+      "ring_rank": 1,
+      "sigma": 6,
+      "gram_parameters": [
+        183251507,
+        -66504030,
+        9271543,
+        121165702,
+        -43345627,
+        -22968252,
+        135736675,
+        -100863734
+      ],
+      "lambda1_squared": 3368102,
+      "minimum_vector_count": 32,
+      "minimal_scalar_orbit_norms": [
+        2
+      ],
+      "exact_enumeration_nodes": 1007,
+      "status": "complete",
+      "has_dyadic_unit_minimizer": true
+    },
+    {
+      "trial": 21,
+      "degree": 16,
+      "ring_rank": 1,
+      "sigma": 2,
+      "gram_parameters": [
+        59381,
+        7886,
+        9845,
+        9211,
+        30742,
+        12812,
+        11728,
+        -13898
+      ],
+      "lambda1_squared": 31036,
+      "minimum_vector_count": 32,
+      "minimal_scalar_orbit_norms": [
+        2
+      ],
+      "exact_enumeration_nodes": 555,
+      "status": "complete",
+      "has_dyadic_unit_minimizer": true
+    },
+    {
+      "trial": 22,
+      "degree": 16,
+      "ring_rank": 1,
+      "sigma": 4,
+      "gram_parameters": [
+        2105217,
+        815405,
+        -870593,
+        -1421107,
+        -811375,
+        151831,
+        1327452,
+        1570072
+      ],
+      "lambda1_squared": 376060,
+      "minimum_vector_count": 32,
+      "minimal_scalar_orbit_norms": [
+        2
+      ],
+      "exact_enumeration_nodes": 639,
+      "status": "complete",
+      "has_dyadic_unit_minimizer": true
+    },
+    {
+      "trial": 23,
+      "degree": 16,
+      "ring_rank": 1,
+      "sigma": 6,
+      "gram_parameters": [
+        803603050936,
+        13450294268,
+        -525349122606,
+        317873321973,
+        334695685595,
+        -687187007444,
+        -396335721312,
+        527192503405
+      ],
+      "lambda1_squared": 318333160,
+      "minimum_vector_count": 32,
+      "minimal_scalar_orbit_norms": [
+        1
+      ],
+      "exact_enumeration_nodes": 1037,
+      "status": "complete",
+      "has_dyadic_unit_minimizer": true
+    },
+    {
+      "trial": 24,
+      "degree": 16,
+      "ring_rank": 1,
+      "sigma": 2,
+      "gram_parameters": [
+        423049,
+        61417,
+        -241376,
+        -70998,
+        -1207,
+        -153754,
+        87085,
+        328164
+      ],
+      "lambda1_squared": 113496,
+      "minimum_vector_count": 32,
+      "minimal_scalar_orbit_norms": [
+        8
+      ],
+      "exact_enumeration_nodes": 1405,
+      "status": "complete",
+      "has_dyadic_unit_minimizer": true
+    },
+    {
+      "trial": 25,
+      "degree": 16,
+      "ring_rank": 1,
+      "sigma": 4,
+      "gram_parameters": [
+        17562611,
+        14330986,
+        6573848,
+        -3109235,
+        -12211815,
+        -16899201,
+        -15752917,
+        -9693878
+      ],
+      "lambda1_squared": 241719,
+      "minimum_vector_count": 32,
+      "minimal_scalar_orbit_norms": [
+        1
+      ],
+      "exact_enumeration_nodes": 867,
+      "status": "complete",
+      "has_dyadic_unit_minimizer": true
+    },
+    {
+      "trial": 26,
+      "degree": 16,
+      "ring_rank": 1,
+      "sigma": 6,
+      "gram_parameters": [
+        48526594576,
+        -27632854244,
+        -16080413430,
+        44249372091,
+        -31613722821,
+        -10075462131,
+        43796814148,
+        -39108480384
+      ],
+      "lambda1_squared": 22136204,
+      "minimum_vector_count": 32,
+      "minimal_scalar_orbit_norms": [
+        1
+      ],
+      "exact_enumeration_nodes": 1059,
+      "status": "complete",
+      "has_dyadic_unit_minimizer": true
+    },
+    {
+      "trial": 27,
+      "degree": 16,
+      "ring_rank": 1,
+      "sigma": 2,
+      "gram_parameters": [
+        67049,
+        -20404,
+        -19095,
+        46954,
+        -34186,
+        -8143,
+        40652,
+        -48404
+      ],
+      "lambda1_squared": 26783,
+      "minimum_vector_count": 32,
+      "minimal_scalar_orbit_norms": [
+        1
+      ],
+      "exact_enumeration_nodes": 559,
+      "status": "complete",
+      "has_dyadic_unit_minimizer": true
+    },
+    {
+      "trial": 28,
+      "degree": 16,
+      "ring_rank": 1,
+      "sigma": 4,
+      "gram_parameters": [
+        5874617312,
+        -4732439251,
+        1936463863,
+        1231789462,
+        -3816737387,
+        5329624130,
+        -5297836409,
+        3364754568
+      ],
+      "lambda1_squared": 4847308,
+      "minimum_vector_count": 32,
+      "minimal_scalar_orbit_norms": [
+        4
+      ],
+      "exact_enumeration_nodes": 805,
+      "status": "complete",
+      "has_dyadic_unit_minimizer": true
+    },
+    {
+      "trial": 29,
+      "degree": 16,
+      "ring_rank": 1,
+      "sigma": 6,
+      "gram_parameters": [
+        335644951721,
+        -67572749874,
+        -305107220322,
+        182738401547,
+        237316861533,
+        -278329037004,
+        -126392324559,
+        326007746614
+      ],
+      "lambda1_squared": 76731495,
+      "minimum_vector_count": 32,
+      "minimal_scalar_orbit_norms": [
+        1
+      ],
+      "exact_enumeration_nodes": 641,
+      "status": "complete",
+      "has_dyadic_unit_minimizer": true
+    },
+    {
+      "trial": 30,
+      "degree": 16,
+      "ring_rank": 1,
+      "sigma": 2,
+      "gram_parameters": [
+        63940,
+        -14659,
+        -2059,
+        -6622,
+        -29005,
+        27559,
+        -11308,
+        41419
+      ],
+      "lambda1_squared": 26646,
+      "minimum_vector_count": 32,
+      "minimal_scalar_orbit_norms": [
+        1
+      ],
+      "exact_enumeration_nodes": 579,
+      "status": "complete",
+      "has_dyadic_unit_minimizer": true
+    },
+    {
+      "trial": 31,
+      "degree": 16,
+      "ring_rank": 1,
+      "sigma": 4,
+      "gram_parameters": [
+        57767404,
+        46655368,
+        22307467,
+        -11880138,
+        -39843430,
+        -56062960,
+        -52010856,
+        -31519116
+      ],
+      "lambda1_squared": 381356,
+      "minimum_vector_count": 32,
+      "minimal_scalar_orbit_norms": [
+        1
+      ],
+      "exact_enumeration_nodes": 1235,
+      "status": "complete",
+      "has_dyadic_unit_minimizer": true
+    },
+    {
+      "trial": 32,
+      "degree": 16,
+      "ring_rank": 1,
+      "sigma": 6,
+      "gram_parameters": [
+        45494968456,
+        -25245025822,
+        -17386753794,
+        44587559182,
+        -32162575069,
+        -8893479617,
+        41988373051,
+        -37817777150
+      ],
+      "lambda1_squared": 8584736,
+      "minimum_vector_count": 32,
+      "minimal_scalar_orbit_norms": [
+        1
+      ],
+      "exact_enumeration_nodes": 829,
+      "status": "complete",
+      "has_dyadic_unit_minimizer": true
+    },
+    {
+      "trial": 33,
+      "degree": 16,
+      "ring_rank": 1,
+      "sigma": 2,
+      "gram_parameters": [
+        9078,
+        -1969,
+        1230,
+        -1746,
+        -3596,
+        3141,
+        -751,
+        2906
+      ],
+      "lambda1_squared": 9078,
+      "minimum_vector_count": 32,
+      "minimal_scalar_orbit_norms": [
+        1
+      ],
+      "exact_enumeration_nodes": 483,
+      "status": "complete",
+      "has_dyadic_unit_minimizer": true
+    },
+    {
+      "trial": 34,
+      "degree": 16,
+      "ring_rank": 1,
+      "sigma": 4,
+      "gram_parameters": [
+        953186713,
+        915185497,
+        861554354,
+        792997903,
+        659092396,
+        517554001,
+        368051306,
+        177541323
+      ],
+      "lambda1_squared": 3810949,
+      "minimum_vector_count": 32,
+      "minimal_scalar_orbit_norms": [
+        1
+      ],
+      "exact_enumeration_nodes": 623,
+      "status": "complete",
+      "has_dyadic_unit_minimizer": true
+    },
+    {
+      "trial": 35,
+      "degree": 16,
+      "ring_rank": 1,
+      "sigma": 6,
+      "gram_parameters": [
+        16939509099,
+        -998634129,
+        -14757315193,
+        3762539639,
+        10071709426,
+        -7144452904,
+        -5098970133,
+        9298250661
+      ],
+      "lambda1_squared": 456346992,
+      "minimum_vector_count": 32,
+      "minimal_scalar_orbit_norms": [
+        2
+      ],
+      "exact_enumeration_nodes": 409,
+      "status": "complete",
+      "has_dyadic_unit_minimizer": true
+    },
+    {
+      "trial": 36,
+      "degree": 32,
+      "ring_rank": 1,
+      "sigma": 2,
+      "gram_parameters": [
+        49312,
+        2430,
+        5065,
+        17066,
+        -11347,
+        7020,
+        6403,
+        -4675,
+        13121,
+        1821,
+        -7382,
+        12684,
+        -5921,
+        -11289,
+        -1766,
+        -5309
+      ],
+      "lambda1_squared": 49312,
+      "minimum_vector_count": 64,
+      "minimal_scalar_orbit_norms": [
+        1
+      ],
+      "exact_enumeration_nodes": 4499,
+      "status": "complete",
+      "has_dyadic_unit_minimizer": true
+    },
+    {
+      "trial": 37,
+      "degree": 32,
+      "ring_rank": 1,
+      "sigma": 4,
+      "gram_parameters": [
+        103366288,
+        32733051,
+        9906560,
+        -39112409,
+        -58090332,
+        -39348614,
+        -42308732,
+        -8669868,
+        52959056,
+        54866864,
+        76992828,
+        6268262,
+        -32517771,
+        -50981327,
+        -66980784,
+        -29297192
+      ],
+      "lambda1_squared": 6243366,
+      "minimum_vector_count": 64,
+      "minimal_scalar_orbit_norms": [
+        2
+      ],
+      "exact_enumeration_nodes": 98501,
+      "status": "complete",
+      "has_dyadic_unit_minimizer": true
+    },
+    {
+      "trial": 38,
+      "degree": 32,
+      "ring_rank": 1,
+      "sigma": 6,
+      "gram_parameters": [
+        236554024137,
+        -122288948766,
+        -52897648312,
+        42076174655,
+        131233256460,
+        -222577649110,
+        97897361280,
+        76379062754,
+        -55353022859,
+        -125120217031,
+        195548950961,
+        -50646728071,
+        -111034112812,
+        75714987948,
+        99619157401,
+        -158233204079
+      ],
+      "lambda1_squared": 298987011,
+      "minimum_vector_count": 64,
+      "minimal_scalar_orbit_norms": [
+        1
+      ],
+      "exact_enumeration_nodes": 4323,
+      "status": "complete",
+      "has_dyadic_unit_minimizer": true
+    },
+    {
+      "trial": 39,
+      "degree": 32,
+      "ring_rank": 1,
+      "sigma": 2,
+      "gram_parameters": [
+        71034,
+        -26441,
+        -2961,
+        1532,
+        10762,
+        -27592,
+        12067,
+        18077,
+        -12431,
+        -11575,
+        25210,
+        -20308,
+        -220,
+        -7812,
+        20288,
+        -16210
+      ],
+      "lambda1_squared": 71034,
+      "minimum_vector_count": 64,
+      "minimal_scalar_orbit_norms": [
+        1
+      ],
+      "exact_enumeration_nodes": 41821,
+      "status": "complete",
+      "has_dyadic_unit_minimizer": true
+    },
+    {
+      "trial": 40,
+      "degree": 32,
+      "ring_rank": 1,
+      "sigma": 4,
+      "gram_parameters": [
+        5434424,
+        -1964060,
+        -1662859,
+        1203217,
+        954981,
+        -141526,
+        -2664494,
+        618257,
+        3244563,
+        -4094412,
+        137160,
+        1877971,
+        838048,
+        -909271,
+        -1791514,
+        3494468
+      ],
+      "lambda1_squared": 572682,
+      "minimum_vector_count": 64,
+      "minimal_scalar_orbit_norms": [
+        2
+      ],
+      "exact_enumeration_nodes": 44267,
+      "status": "complete",
+      "has_dyadic_unit_minimizer": true
+    },
+    {
+      "trial": 41,
+      "degree": 32,
+      "ring_rank": 1,
+      "sigma": 6,
+      "gram_parameters": [
+        13786872915,
+        2369403766,
+        5931634278,
+        6363171686,
+        -5350863580,
+        3199254442,
+        -4816572689,
+        -4817826526,
+        2413545290,
+        -4484262764,
+        5045803754,
+        4311635679,
+        3286435086,
+        9156048454,
+        1523679244,
+        4464132585
+      ],
+      "lambda1_squared": 35051019,
+      "minimum_vector_count": 64,
+      "minimal_scalar_orbit_norms": [
+        1
+      ],
+      "exact_enumeration_nodes": 170391,
+      "status": "complete",
+      "has_dyadic_unit_minimizer": true
+    },
+    {
+      "trial": 42,
+      "degree": 32,
+      "sigma": 2,
+      "status": "inconclusive",
+      "reason": "One exact enumeration interval exceeds the node budget"
+    },
+    {
+      "trial": 43,
+      "degree": 32,
+      "sigma": 4,
+      "status": "inconclusive",
+      "reason": "One exact enumeration interval exceeds the node budget"
+    },
+    {
+      "trial": 44,
+      "degree": 32,
+      "ring_rank": 1,
+      "sigma": 6,
+      "gram_parameters": [
+        107339360338,
+        100897616316,
+        97953202032,
+        100011453549,
+        91670192849,
+        84315082983,
+        82176798015,
+        73170687307,
+        63332760139,
+        57881303867,
+        48907132900,
+        39355484390,
+        32793139111,
+        24272778722,
+        15075748709,
+        8671797830
+      ],
+      "lambda1_squared": 400748836,
+      "minimum_vector_count": 64,
+      "minimal_scalar_orbit_norms": [
+        2
+      ],
+      "exact_enumeration_nodes": 167985,
+      "status": "complete",
+      "has_dyadic_unit_minimizer": true
+    },
+    {
+      "trial": 45,
+      "degree": 32,
+      "ring_rank": 1,
+      "sigma": 2,
+      "gram_parameters": [
+        1055196,
+        182990,
+        133194,
+        -9786,
+        -14652,
+        -168832,
+        104579,
+        -86047,
+        -255010,
+        -77657,
+        -70245,
+        138300,
+        259271,
+        -58828,
+        -354495,
+        79605
+      ],
+      "lambda1_squared": 767638,
+      "minimum_vector_count": 64,
+      "minimal_scalar_orbit_norms": [
+        4
+      ],
+      "exact_enumeration_nodes": 20397,
+      "status": "complete",
+      "has_dyadic_unit_minimizer": true
+    },
+    {
+      "trial": 46,
+      "degree": 32,
+      "sigma": 4,
+      "status": "inconclusive",
+      "reason": "One exact enumeration interval exceeds the node budget"
+    },
+    {
+      "trial": 47,
+      "degree": 32,
+      "ring_rank": 1,
+      "sigma": 6,
+      "gram_parameters": [
+        9759648233935,
+        2093199968325,
+        -866674782255,
+        3424099357903,
+        -4384884576916,
+        -6105749343243,
+        1524092300996,
+        -3218189858156,
+        -4586226674155,
+        3041659693378,
+        -1362352555339,
+        -2609293583513,
+        6769291671796,
+        4030039012015,
+        888871688780,
+        6572642399358
+      ],
+      "lambda1_squared": 26267589781,
+      "minimum_vector_count": 64,
+      "minimal_scalar_orbit_norms": [
+        1
+      ],
+      "exact_enumeration_nodes": 24543,
+      "status": "complete",
+      "has_dyadic_unit_minimizer": true
+    }
+  ],
+  "counterexample": null,
+  "enumeration_uses_exact_rational_pruning": true,
+  "universal_svp_solver_implemented": false
+}

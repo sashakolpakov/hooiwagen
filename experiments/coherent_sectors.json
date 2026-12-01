@@ -1,0 +1,39 @@
+{
+  "coefficient_modulus": 3,
+  "ring_degree": 2,
+  "ring_rank": 2,
+  "position_dimension": 81,
+  "scalar_ancilla_dimension": 4,
+  "circuit_dimension": 324,
+  "exact_amplitude_field": "Q(i)",
+  "unitary_circuit": true,
+  "all_sector_isometry": true,
+  "orthogonal_sector_resolution": true,
+  "checked_coherent_translation_blocks": 16,
+  "metric_has_cross_terms": true,
+  "metric_commutes_with_sectors": true,
+  "finite_nonzero_ground_energy": 2,
+  "finite_ground_state_count": 24,
+  "finite_ground_multiplicities_per_sector": [
+    "6",
+    "6",
+    "6",
+    "6"
+  ],
+  "shortest_position_projection_norms_squared": [
+    "1/4",
+    "1/4",
+    "1/4",
+    "1/4"
+  ],
+  "energy_histogram": {
+    "0": 1,
+    "2": 24,
+    "4": 16,
+    "6": 24,
+    "10": 8,
+    "12": 8
+  },
+  "shortest_vector_state_factory_implemented": false,
+  "universal_svp_solver_implemented": false
+}

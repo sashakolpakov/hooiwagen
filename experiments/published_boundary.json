@@ -1,0 +1,89 @@
+{
+  "records": [
+    {
+      "name": "nonfree_order_17",
+      "field_degree": 32,
+      "ring_rank": 1,
+      "squared_primitive_distance": 3,
+      "gram_determinant": "1",
+      "kernel_gram_determinant": "4",
+      "power_of_squared_primitive_distance": "1853020188851841",
+      "norm_of_allocation": 923521,
+      "orbit_gram_determinant": "852891037441",
+      "am_gm_bound_verified_exactly": true,
+      "primitive_distance_exceeds_kernel_normalized_determinant": true,
+      "published_guaranteed_radius_does_not_reach_the_point": true,
+      "claim_of_failure_beyond_the_published_guarantee": false
+    },
+    {
+      "name": "free_nonunit_norm_97",
+      "field_degree": 16,
+      "ring_rank": 1,
+      "squared_primitive_distance": 10,
+      "gram_determinant": "238597079296",
+      "kernel_gram_determinant": "954388317184",
+      "power_of_squared_primitive_distance": "10000000000000000",
+      "norm_of_allocation": 97,
+      "orbit_gram_determinant": "2244959919096064",
+      "am_gm_bound_verified_exactly": true,
+      "primitive_distance_exceeds_kernel_normalized_determinant": true,
+      "published_guaranteed_radius_does_not_reach_the_point": true,
+      "claim_of_failure_beyond_the_published_guarantee": false
+    }
+  ],
+  "list_parameters": [
+    {
+      "field_degree": 2,
+      "best_possible_gamma_upper_bound": "2^(1/n)",
+      "least_list_index_below_that_bound": 4,
+      "auxiliary_rank_at_least": 7,
+      "proved_lower_bound_twice_J": 0,
+      "comparisons_use_only_integer_powers": true
+    },
+    {
+      "field_degree": 4,
+      "best_possible_gamma_upper_bound": "2^(1/n)",
+      "least_list_index_below_that_bound": 10,
+      "auxiliary_rank_at_least": 19,
+      "proved_lower_bound_twice_J": 4,
+      "comparisons_use_only_integer_powers": true
+    },
+    {
+      "field_degree": 8,
+      "best_possible_gamma_upper_bound": "2^(1/n)",
+      "least_list_index_below_that_bound": 25,
+      "auxiliary_rank_at_least": 49,
+      "proved_lower_bound_twice_J": 16,
+      "comparisons_use_only_integer_powers": true
+    },
+    {
+      "field_degree": 16,
+      "best_possible_gamma_upper_bound": "2^(1/n)",
+      "least_list_index_below_that_bound": 59,
+      "auxiliary_rank_at_least": 117,
+      "proved_lower_bound_twice_J": 48,
+      "comparisons_use_only_integer_powers": true
+    },
+    {
+      "field_degree": 32,
+      "best_possible_gamma_upper_bound": "2^(1/n)",
+      "least_list_index_below_that_bound": 137,
+      "auxiliary_rank_at_least": 273,
+      "proved_lower_bound_twice_J": 128,
+      "comparisons_use_only_integer_powers": true
+    },
+    {
+      "field_degree": 64,
+      "best_possible_gamma_upper_bound": "2^(1/n)",
+      "least_list_index_below_that_bound": 312,
+      "auxiliary_rank_at_least": 623,
+      "proved_lower_bound_twice_J": 320,
+      "comparisons_use_only_integer_powers": true
+    }
+  ],
+  "all_checks_passed": true,
+  "arithmetic": "unbounded integers; no floating-point root comparisons",
+  "source_commit": "487d55985d80f85f6b749248c513ec43eae38336",
+  "source_theorem": "PaperDefs/P01/PartTwo.lean: Theorem_Ba",
+  "universal_exact_svp_theorem_verified": false
+}

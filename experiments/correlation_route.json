@@ -1,0 +1,174 @@
+{
+  "cyclic_quotient": {
+    "nontrivial_subgroup_cosets_annihilated": 119,
+    "singleton_antisymmetrizer_norms_checked": 124
+  },
+  "orbit_gram_checks": [
+    {
+      "degree": 4,
+      "ring_rank": 1,
+      "energy": 2,
+      "correlation_coefficient_l1": 2,
+      "positive_orbit_gram_identity_verified": true
+    },
+    {
+      "degree": 4,
+      "ring_rank": 1,
+      "energy": 6,
+      "correlation_coefficient_l1": 6,
+      "positive_orbit_gram_identity_verified": true
+    },
+    {
+      "degree": 4,
+      "ring_rank": 2,
+      "energy": 5,
+      "correlation_coefficient_l1": 9,
+      "positive_orbit_gram_identity_verified": true
+    },
+    {
+      "degree": 4,
+      "ring_rank": 2,
+      "energy": 32,
+      "correlation_coefficient_l1": 68,
+      "positive_orbit_gram_identity_verified": true
+    },
+    {
+      "degree": 8,
+      "ring_rank": 1,
+      "energy": 3,
+      "correlation_coefficient_l1": 5,
+      "positive_orbit_gram_identity_verified": true
+    },
+    {
+      "degree": 8,
+      "ring_rank": 1,
+      "energy": 13,
+      "correlation_coefficient_l1": 29,
+      "positive_orbit_gram_identity_verified": true
+    },
+    {
+      "degree": 8,
+      "ring_rank": 2,
+      "energy": 7,
+      "correlation_coefficient_l1": 9,
+      "positive_orbit_gram_identity_verified": true
+    },
+    {
+      "degree": 8,
+      "ring_rank": 2,
+      "energy": 38,
+      "correlation_coefficient_l1": 74,
+      "positive_orbit_gram_identity_verified": true
+    },
+    {
+      "degree": 16,
+      "ring_rank": 1,
+      "energy": 12,
+      "correlation_coefficient_l1": 38,
+      "positive_orbit_gram_identity_verified": true
+    },
+    {
+      "degree": 16,
+      "ring_rank": 1,
+      "energy": 90,
+      "correlation_coefficient_l1": 374,
+      "positive_orbit_gram_identity_verified": true
+    },
+    {
+      "degree": 16,
+      "ring_rank": 2,
+      "energy": 14,
+      "correlation_coefficient_l1": 66,
+      "positive_orbit_gram_identity_verified": true
+    },
+    {
+      "degree": 16,
+      "ring_rank": 2,
+      "energy": 452,
+      "correlation_coefficient_l1": 2288,
+      "positive_orbit_gram_identity_verified": true
+    }
+  ],
+  "norm97_reconstruction": {
+    "degree": 16,
+    "candidate_sigma": [
+      10,
+      -1,
+      0,
+      -1,
+      -1,
+      -1,
+      2,
+      -1,
+      0,
+      1,
+      -2,
+      1,
+      1,
+      1,
+      0,
+      1
+    ],
+    "candidate_sigma_coefficient_l1": 24,
+    "gram_determinant": "238597079296",
+    "candidate_norm": "2244959919096064",
+    "residual_ideal_norm": 9409,
+    "relative_norm_polynomial": [
+      3,
+      -1,
+      -1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      -1,
+      1,
+      1
+    ],
+    "conjugate_prime_ideal_checks": [
+      {
+        "evaluation_root": 46,
+        "ideal_index": 97,
+        "generator_image_equality_verified": true
+      },
+      {
+        "evaluation_root": 19,
+        "ideal_index": 97,
+        "generator_image_equality_verified": true
+      }
+    ],
+    "ideal_allocations_for_this_candidate": 2,
+    "reconstructed_primitive_vectors_in_two_scalar_orbits": 64,
+    "global_minimum_proof_source": "Existing dyadic counterexample certificate"
+  },
+  "energy_three_example": {
+    "degree": 16,
+    "ring_rank": 1,
+    "gram_parameters": [
+      3,
+      -1,
+      -1,
+      1,
+      0,
+      -1,
+      1,
+      0
+    ],
+    "exact_minimum": 3,
+    "minimum_vectors": 128,
+    "exact_enumeration_nodes": 2215,
+    "kernel_minimum_from_even_energy_and_witness": 4,
+    "primitive_bound_three_promise_holds": true,
+    "nonzero_off_diagonal_correlation_pairs": 5,
+    "correlation_polynomial_l1": 13,
+    "sum_of_integral_hermitian_squares_l1_upper_bound_if_it_existed": 9
+  },
+  "all_checks_passed": true,
+  "universal_svp_solver_implemented": false
+}

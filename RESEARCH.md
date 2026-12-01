@@ -1,0 +1,474 @@
+The active user-directed path is now
+[tensor/Galois splitting](TENSOR_QUANTUM_SPLIT.md), with the full
+[trace-preserving tensor algebra](TENSOR_ETALE_TRACE.md).
+The coefficient splitting is an explicit QFT-based unitary; its integral
+image is characterized by a linear congruence modulo the power of two
+\(n\). This is a genuine quantum operation, but it does not prepare an
+unknown shortest-vector state or evaluate a low-energy tensor distribution.
+The mathematical [decision-to-search reduction](PRIMITIVE_VALUE_RECOVERY.md)
+now supplies polynomial-query recovery from any future exact primitive
+decision method without increasing ring rank or violating the kernel
+promise. The exact decision algorithm remains unconstructed.
+The [tensor certificate route](TENSOR_CERTIFICATE_ROUTE.md) specifies
+an exact integral symmetric lift preserving \(q(v)^k\), and an
+unquantified finite sum-of-squares hierarchy for the primitive value.
+The remaining theorem must bound its degree, constructible constraint
+pool, coefficient sizes and numerical conditioning using fixed ring
+rank. Existence of some finite certificate does not supply those bounds.
+
+The independent [architect review](ARCHITECT_REVIEW.md) confirms that
+the critical step remains a new theorem using fixed ring rank. It
+separates finite proposal checks from uniform coverage, fixes the
+deterministic basis-selection rule, and excludes the naive use of
+canonical filtration for lower-field recursion on every original
+rank-one module. The [line-exposure boundary](HN_LINE_EXPOSURE.md)
+also excludes single polynomial-index residue modifications as a
+general constructor, using an explicit indecomposable promised family.
+Generic isolation formalization and routine passing
+benchmarks are no longer the next proof tasks.
+
+The [finite kernel proposal](BINARY_KERNEL_PROPOSAL.md) is now rejected
+as a uniform solver. An exact minimum-19 rank-one instance with kernel
+minimum at least 20 has success probability zero across all 64 prescribed
+bases. The [full-support replay](experiments/profile_cover_counterexample.md)
+checks every output and does not rely on completeness of the old minimum
+list. The separate [all-unit line boundary](ALL_UNIT_LINE_BOUNDARY.md)
+excludes every ring-unit coordinate line on that same instance.
+Rational [semilinear descent](SEMILINEAR_DESCENT.md) can preserve rank
+and capture its minimum, but selecting such commensurators uniformly
+remains open.
+The earlier kernel-reduction variant passed eleven exact support audits,
+including unit distortions and the nonfree metric deformation. Reducing
+the ambient lattice first fails on an explicit nonfree unit distortion,
+with zero good mass across all 64 tested bases. This separates the two
+preprocessing choices; it does not prove the required worst-case bound.
+
+The [geometric isolation reduction](GEOMETRIC_ISOLATION.md) gives a
+uniform alternative to constructing a common-residue phase batch.
+The [uniform-ball version](UNIFORM_BALL_ISOLATION.md) now has a complete
+Lean proof of its Haar-volume isolation bound, checked with the pinned
+4.34.1 setup in thirteen named statements. Its normalized-moment evaluator
+remains unconstructed.
+A computable small random displacement isolates an original primitive
+minimum with constant probability and energy gap at least
+\(1/(4096D)\). At inverse temperature \(2^{16}D^2\), the normalized
+Gaussian first moment is within \(\sqrt B/(256\sqrt D)\) of that point.
+The released unique decoder then recovers it without algebraic-norm
+reconstruction. The proof applies to arbitrary bases and nonfree modules.
+The remaining step is efficient evaluation of that normalized moment;
+an additive estimate of an unnormalized theta sum is insufficient.
+The [direct normalization bound](MOMENT_NORMALIZATION.md) now shows
+that the centered-envelope rejection implementation is exponential even
+on a standard rank-one promised input. A different normalized evaluator
+is required; the isolation reduction alone does not supply it.
+The same note now proves a stronger fixed-proposal obstruction:
+every exact rejection envelope for the cyclic-basis Klein proposal has
+acceptance at most \(3D e^{-5\beta/12}\), for every displacement
+\(\|t\|\le1/16\), already on the standard rank-one lattice.
+An explicit shortest-vector witness forces the loss, including when the
+minimum is known. The rational LDL identities pass at degrees 2 through 64.
+This does not exclude an approximate sampler, a different proposal, or the
+full existence target. The new normalization proof is mathematical prose,
+with exact arithmetic diagnostics, and is not part of the Lean audit.
+Fourteen deterministic translation, gap and error lemmas pass Lean.
+The Gaussian measure and infinite-tail arguments remain mathematical
+prose. Exact diagnostic margins and recovery pass on ten inputs,
+including rank two, the nonfree module, its metric deformation, and
+160-bit metric scaling and basis shear. No moment oracle is implemented.
+
+The critical primitive-coset search also has two constructive
+steps. The [binary ramified normalization](BINARY_RAMIFIED_NORMALIZATION.md)
+replaces every \(\pi^j\) shell by a product of at most \(\log_2n\)
+scalar factors, preserving the entire affine point set while introducing
+only quasipolynomial metric distortion. It applies to nonfree modules and
+arbitrary input bases. Its four algebraic/product lemmas pass Lean, and
+61 exact metric-layer checks include nonfree and large-basis-shear inputs.
+The [odd-dual certificate construction](ODD_DUAL_CERTIFICATES.md)
+turns covectors odd on a primitive coset into exact quadratic lower bounds.
+A complementary sign-polynomial tower gives two-orbit certificates for
+every standard rank-one coefficient lattice. A bounded LP/pricing search
+now certifies the norm-97 example's global minimum ten using at most 451
+covectors per layer, without enumerating the sign cube or primal points
+for its lower bound. Its rational certificates replay independently of
+the numerical discovery procedure. The
+[nonfree trace calculation](ODD_DUAL_BOUNDARY.md) caps the raw bound at
+two on the minimum-three example. Its primitive energies are odd, so
+a bound above one already certifies three. A bounded input-only search
+now supplies the exact bound \(47/40\) with fourteen dual orbits, and
+the affine progression is computed as \(1+2\mathbb Z\). Affine congruence
+rounding is essential here. The same module with metric
+\(16q+q\circ(1-J)\) has primitive minimum in \([52,54]\), while
+all these certificates remain at most 36 even after affine rounding.
+This rules out completeness of the single quadratic certificate cone.
+The existence construction still needs a stronger optimizer or sampler.
+The new unit-transport, certificate/parity algebra and complete affine
+square-exclusion checker contribute twenty named Lean statements. The
+geometric isolation construction adds fourteen more. The local audit now checks
+184 statements with only `propext`,
+`Classical.choice` and `Quot.sound`. Matrix/number-field identifications
+outside those statements retain their explicitly documented mathematical
+and exact-arithmetic scope.
+
+The primary paper and its Lean sources are now public. The
+[published-theorem audit](PUBLISHED_BOUNDARY.md) pins the source, identifies
+the positive scalar-tower and sampling algorithms, and compares their
+guarantees with our stronger exact-SVP target. The module-SVP theorem is
+an \(O(rn)\)-approximation. The determinant-scale decoding guarantee does
+not reach primitive nongenerators, including every point of a nonfree
+rank-one primitive coset. The exact objective below remains unproved.
+The pinned released project now passes its full local paper-1/machine
+build and the 248 named theorem axiom audit. Their only axioms are
+`propext`, `Classical.choice` and `Quot.sound`; the separate Comparator
+and independent nanoda replay have not been run here.
+The [indecomposable-input reduction](INDECOMPOSABLE_REDUCTION.md) extracts
+a positive exact preprocessing step from the released decomposition
+theorem: at most \(r\) indecomposable residual modules, with ring ranks
+summing to \(r\). The primitive task also reduces without rank growth.
+The nonfree minimum-three test lattice is itself indecomposable, as a
+new connected-minimum-vector certificate verifies.
+The [trace-to-norm graph lift](TRACE_NORM_LIFT.md) gives a new exact
+formulation for every primitive affine instance: at ring rank \(r+1\),
+an explicitly shifted graph determinant encodes the original integral
+energy threshold with polynomial bit length. For every input,
+any sufficiently small-determinant submodule outside the known last-
+projection kernel is automatically a saturated rank-one graph. Thus the
+remaining task can be stated as relative minimum-determinant optimization
+with one forbidden kernel. The unconstrained canonical-filtration solver
+does not yet supply this relative optimizer.
+The trace threshold, graph classification and integral orthogonal
+projection underlying its determinant gap now have checked Lean proofs.
+The gap follows from an equivariant unimodular projection and the index
+\([K:\pi K]=2^{\operatorname{rank}_R K}\), so the relative reduction
+itself needs no indecomposable preprocessing.
+The number-field instantiation and quotient determinant bound are proved
+in mathematical prose; no quasipolynomial relative search is asserted.
+The [relative-search boundary](RELATIVE_DETERMINANT_BOUNDARY.md) now
+reduces arbitrary principal-ideal CVP to the broader determinant search
+at free ring rank two. With the cited CVP hardness theorem, this generic
+extension is NP-hard. The reduction does not preserve our ramified
+fixed target or kernel-gap promise. Those hypotheses remain available
+to the intended algorithm; neither Euclidean CVP hardness nor the
+separate infinity-norm SVP hardness theorem refutes the exact-SVP goal.
+The [small-modulus recovery theorem](SMALL_MODULUS_RECOVERY.md) now removes
+one obstacle on the quantum sampling route: under the primitive promise,
+\((1-J)v\bmod QL\), with \(Q=O(\sqrt{rn})\), determines a bounded vector
+and permits its quasipolynomial recovery with the released decoder.
+The bound is independent of the input basis condition and coefficient
+height. Adjacent orbital phase pairs give vector-dihedral phase samples
+for that finite residue without postselection. Their algebra and the
+recovery gap are checked in Lean. A source of samples concentrated on
+short residues in the required primitive coset remains unconstructed.
+
+The active existence construction is now the
+[ramified-prime reduction](RAMIFIED_ROUTE.md), with the related
+[Butson scalar-tower comparison](SCALAR_TOWERS.md) and
+[quantum scalar-sector calculation](QUANTUM_ROUTE.md).
+The current
+[primitive-coset proof attempt](PRIMITIVE_COSET.md) isolates a sufficient
+promised bounded decoder and proves its reduction to full exact SVP in
+mathematical prose. Constructing that quantum decoder is the critical open step.
+The [scalar Schur calculation](SCALAR_SCHUR.md) records the exact lower-field
+conditional value function, disproves unpreconditioned greedy projection, and
+gives polynomial scalar-unit normalization for the explicit obstruction family.
+It also derives a complete polynomial-time rank-one branch for squared
+length one from the Lenstra--Silverberg standard-lattice isometry algorithm;
+the general primitive bound is still open.
+The [small-energy rank-one argument](SMALL_ENERGY.md) classifies all inputs
+with minimum at most two by ramified ideal powers and gives polynomial
+recognition using an explicitly checked norm-prescribed isometry reduction.
+This remains a restricted branch, not the universal algorithm.
+The [correlation and relative-norm route](CORRELATION_ROUTE.md) proves a
+conductor-independent sparsity bound at each fixed energy and gives explicit
+rank-one reconstruction from a correlation candidate. Its candidate and
+ideal-allocation costs remain too large for the full quasipolynomial target.
+It yields a mathematical subexponential quantum algorithm for each fixed
+energy bound at ring rank one. An input-only correlation search also recovers
+a nonunit shortest vector on the norm-97 benchmark without a supplied
+shortest vector or correlation candidate.
+The [bounded class-product construction](WITTPIC_ALLOCATION.md) retains the
+ideal-allocation intervals, gives exact merging via norm-prescribed equality,
+and supplies an unconditional nonfree rank-one test input of minimum three.
+Its order-17 ideal class survives every quadratic scalar-extension tower.
+The [nonfree arithmetic recovery](NONFREE_RECOVERY.md) now discovers a
+shortest point of that example from the input ideal, without a supplied
+short vector or correlation, and independently verifies the four remaining
+ideal allocations. It gives a proved rank-one decoder with explicit
+correlation-mass and allocation-width parameters; a uniform
+quasipolynomial bound on those parameters is not established.
+The same mathematical decoder runs in polynomial time on every quadratic
+scalar extension of this nonfree example, including arbitrary integral
+changes of input basis: its successful correlation has mass seven and
+only four prime allocations at every tower level.
+The [bounded scalar-lift theorem](BOUNDED_SCALAR_LIFT.md) proves that every
+point below the promised kernel threshold has exactly one nonzero original
+component. It preserves the primitive task and its kernel gap exactly,
+and shows why an ordinary product Gibbs proposal gains no conditional
+short-point probability from lifting.
+The [integral mixing bound](INTEGRAL_MIXING.md) shows that every genuinely
+mixing two-copy scalar conformal block has image index at least \(2^{rn}\),
+including for nonfree inputs. Its finite-product inequality is checked
+in Lean; full determinant/energy identities are replayed over integers.
+This rules out a small-index independent-output Gaussian combiner of
+that form, rather than a general quantum sampler.
+The [public-result scope note](PUBLIC_RESULT_SCOPE.md) records the new
+primary CIRG runtime statement and a matching sufficient rank-preserving
+recurrence. The public statement does not establish our exact-SVP target.
+The [state-preparation and spectral-path candidate](STATE_PREPARATION.md) supplies
+explicit reference states; its quasipolynomial gap bound remains unproved.
+The [arithmetic route](ARITHMETIC_ROUTE.md) adds a checked quartic algorithm and
+exact rank-preserving descent for identifiable orthogonal coefficient blocks.
+The [prime-17 reduction](PRIME17_DESCENT.md) adds a checked scalar-divisor
+shortening rule for arbitrary Hermitian module rank and growing field degree.
+An exact [degree-sixteen counterexample](DYADIC_COUNTEREXAMPLE.md) rules out
+restricting shortest-vector search to dyadic units. It leaves the full
+quasipolynomial quantum existence target open.
+The [coherent phase-state tower](PHASE_TOWER.md) gives a concrete deterministic
+quantum scalar-extension operation with a checked polynomial copy recurrence.
+It requires input samples with a common hidden secret and does not yet produce
+those samples for an unknown shortest vector from the lattice basis.
+The [metric-dependent Gibbs construction](GIBBS_FACTORY.md) gives a checked
+energy-shifted rejection kernel and an explicit norm-97 benchmark sampler.
+Its finite version has checked proposal normalization, valid rejection,
+shortest-vector coverage and probability bounds without a Gaussian-state oracle.
+Its full-class quasipolynomial acceptance bound is unproved. Ordinary product
+Gibbs lifting and independently resampled secrets do not supply that bound.
+The [cooling normalization theorem](COOLING_ROUTE.md) now also checks
+gradual diagonal filtering. Constant individual stage probabilities
+do not ensure an efficient complete sampler: a rank-one example has
+exponentially small joint accepted shortest mass despite polynomially
+many stages, all of acceptance above one half. A fresh product sampler
+solves the same example efficiently. The seven algebraic lemmas pass
+Lean; this is a limitation of the specified filters, not of quantum
+sampling or the exact-SVP target.
+The quadratic projection
+construction below records the earlier route and its exact mathematical scope.
+
+Target (exact SVP; fixed ring rank; growing field degree):
+
+\[
+n=2^k,\quad R_k=\mathbb Z[X]/(X^n+1),\quad D=rn,\quad
+\ell=\operatorname{bits}(\text{input}).
+\]
+
+\[
+\boxed{\quad
+\forall r_0\ \exists A,c,C\ \forall k,\ 1\le r\le r_0,\ L:
+\Pr[A(L)\in L\setminus\{0\},\ \|A(L)\|=\lambda_1(L)]\ge\tfrac23,
+\quad T_A(L)\le 2^{C(\log_2(\ell+2))^c}.
+\quad}
+\]
+
+Here \(A\) must be a uniform quantum algorithm, and all arithmetic, state preparation,
+preprocessing, and recursive oracle implementations count towards \(T_A\).
+
+An integral lattice with isometric \(R_k\)-action has a basis presentation
+
+\[
+G=G^{\mathsf T}\in M_D(\mathbb Z),\quad G\succ0,\qquad
+J\in M_D(\mathbb Z),\quad J^{n}=-I_D,\quad J^{\mathsf T}GJ=G.
+\]
+
+\[
+\operatorname{SVP}(G,J):\quad
+\text{return }z\in\mathbb Z^D\setminus\{0\}\text{ with }
+z^{\mathsf T}Gz=\min_{0\ne w\in\mathbb Z^D}w^{\mathsf T}Gw.
+\]
+
+This formulation permits nonfree modules and arbitrary invariant integral metrics.
+The mathematical specification is [Problem.lean](lean/Problem.lean).
+No universal solver or quantum complexity theorem is asserted by that file.
+
+The construction under investigation is quadratic tower descent.
+For the canonical coefficient metric, start with a full module \(L\subseteq R_k^r\),
+put \(S=R_{k-1}\), \(\eta=X^2\), and write
+
+\[
+R_k=S\oplus XS,\quad v=a+Xb,\quad
+\|v\|_{\rm coeff}^2=\|a\|_{\rm coeff}^2+\|b\|_{\rm coeff}^2,
+\quad X(a,b)=(\eta b,a).
+\]
+
+Define
+
+\[
+P=\{a:\exists b\ (a,b)\in L\},\qquad
+K=\{a:(a,0)\in L\}.
+\]
+
+The rotation symmetry gives
+
+\[
+P=\{b:\exists a\ (a,b)\in L\},\qquad
+K=\{b:(0,b)\in L\}.
+\]
+
+Both \(P\) and \(K\) have \(S\)-rank \(r\), rather than \(2r\).
+With \(Q=P/K\), the gluing relation is the graph of an \(S\)-linear automorphism
+
+\[
+\theta:Q\overset\sim\longrightarrow Q,\qquad
+(a,b)\in L\iff[a]=\theta[b],\qquad \theta^2=\eta.
+\]
+
+The equal-projection, equal-kernel, and square-relation statements are checked in
+[Quadratic.lean](lean/Quadratic.lean). The construction of the quotient automorphism
+and its connection to the full matrix input have not yet been formalized.
+
+For \(q\in Q\), put
+
+\[
+\mu(q)=\min_{a\in P,\ [a]=q}\|a\|^2.
+\]
+
+Then the exact recursion is
+
+\[
+\boxed{\quad
+\lambda_1(L)^2=
+\min\left\{\lambda_1(K)^2,
+\min_{q\in Q\setminus\{0\}}\bigl(\mu(q)+\mu(\theta q)\bigr)\right\}.
+\quad}
+\tag{1}
+\]
+
+The zero syndrome must use a shortest **nonzero** vector of \(K\), not two zero
+representatives. Coset minimization is an exact CVP subproblem; it is not free.
+The local combination and finite candidate selection proofs, with explicit nonzero
+constraints, are checked in [Gluing.lean](lean/Gluing.lean).
+Equation (1) is a mathematical consequence of the displayed gluing description;
+its full instantiation as an end-to-end Lean reduction remains to be done.
+
+An executable quantum search strategy, without a quasipolynomial bound, would be
+
+```text
+QDescend(L):
+    if degree = 1: solve the fixed-dimensional integer problem
+    construct P, K, Q, theta
+    v0 := QDescend(K)
+    if Q = 0: return (v0, 0)
+    q := quantum_minimum(q != 0, ExactCosetMin(K,q) + ExactCosetMin(K,theta(q)))
+    reconstruct the two minimizing coset representatives
+    return the shorter of their pair and (v0,0)
+```
+
+`ExactCosetMin` must itself be implemented, reversibly and with controlled error.
+Recursive closure must include affine cosets and the nonzero-constrained branch.
+The strategy above has not been implemented as quantum circuits.
+The known minimum-finding primitive uses \(O(\sqrt{|Q|})\) evaluations:
+[Dürr–Høyer](https://arxiv.org/abs/quant-ph/9607014).
+
+Small ring rank does **not** bound \(|Q|\) polynomially in \(\ell\).
+Already for
+
+\[
+L=(a+X)R_k,\qquad a\ge1,
+\]
+
+\[
+P=S,\qquad K=(a^2-\eta)S,\qquad
+Q\simeq S/(a^2-\eta)\simeq\mathbb Z/(a^n+1),\qquad \theta(q)=aq.
+\tag{2}
+\]
+
+Thus \(a=2\) gives \(|Q|=2^n+1\) at rank one. Generic quantum search would still
+use exponentially many quotient evaluations. This invalidates a bound obtained
+by counting all quotient states; it is not a lower bound for structured algorithms.
+The Gaussian specialization of (2), including both kernels, the exact congruence,
+quotient cardinality, and exponential dependence on coefficient bit-length, is
+checked in [Gaussian.lean](lean/Gaussian.lean).
+The general-degree quotient identification in (2) is not yet formalized.
+
+Importantly, this large-quotient family is actually easy:
+
+\[
+\lambda_1((a+X)R_k)^2=a^2+1\qquad(k\ge1,\ a\in\mathbb Z_{\ge0}).
+\tag{3}
+\]
+
+For the negacyclic shift \(T\),
+
+\[
+\|(a+T)u\|^2=(a-1)^2\|u\|^2+a\|(1+T)u\|^2.
+\]
+
+\[
+u\ne0\implies\|u\|^2\ge1,\qquad
+(1+T)u\ne0,\qquad
+\|(1+T)u\|^2=2(\|u\|^2+\langle u,Tu\rangle)\in2\mathbb Z_{>0}.
+\]
+
+Therefore \(\|(a+T)u\|^2\ge(a-1)^2+2a=a^2+1\), with equality at \(u=1\).
+This uniform coefficient-model proof is checked in [Tower.lean](lean/Tower.lean).
+The identification with the quotient-polynomial ring is stated mathematically,
+not yet constructed as a Lean ring equivalence. No novelty is claimed for (3).
+
+For the desired quasipolynomial descent, a sufficient missing result is a uniform
+algorithm that selects only \(\ell^{O_r(1)}\) recursive coset problems at each level,
+retains an exact optimum, and has polynomial cost per node in the **original**
+input length. All descendant descriptions must have a common polynomial size bound.
+Then, with \(k=O(\log\ell)\),
+
+\[
+T_{j+1}\le\ell^a+\ell^b T_j
+\quad\Longrightarrow\quad
+T_k\le\ell^a(\ell^b+1)^k
+=\exp(O_r((\log\ell)^2)).
+\]
+
+The arithmetic tree bound is checked in [Budget.lean](lean/Budget.lean).
+Such a selection algorithm is **not proved here**. Its construction, including the
+cost of exact coset minimization, is the central unresolved algorithmic problem,
+not an innocuous oracle assumption. The square-root relation \(\theta^2=\eta\)
+and \(\mu(\eta q)=\mu(q)\) are concrete structure available to exploit.
+
+In the coefficient model, index arithmetic does give a useful global size control.
+Writing \(p=[S^r:P]\), \(q=[P:K]\), and \(\Delta=[R_k^r:L]\),
+
+\[
+\Delta=p^2q,\qquad [S^r:K]=pq\le\Delta,\qquad [S^r:P]=p\le\Delta.
+\]
+
+Hence descendant kernel and projection indices never exceed the original index.
+Hermite normal forms and reduced affine representatives then admit a common
+polynomial description bound in the original dimension and \(\log\Delta\).
+This index argument is mathematical; it has not yet been formalized in Lean.
+
+For the full \((G,J)\) target, the coefficient norm splitting also needs justification:
+an arbitrary invariant integral Gram form can have cross terms between the two
+tower coordinates. For instance, at degree four, \(G=3I+T+T^{\mathsf T}\) is integral,
+positive definite, and \(T\)-invariant, but
+\(q_G(1+X)=8\ne q_G(1)+q_G(X)=6\).
+A metric reduction or a recursion carrying these cross terms is an additional
+unproved obligation. No reduction to the orthogonal case is assumed.
+
+For comparison, earlier ideal-lattice quantum algorithms obtain approximation
+\(\exp(\widetilde O(\sqrt n))\) under stated number-theoretic assumptions
+([Cramer–Ducas–Wesolowski](https://ir.cwi.nl/pub/30736/30736.pdf)).
+Module reduction conditional on an auxiliary fixed-lattice CVP oracle is described by
+[Lee–Pellet-Mary–Stehlé–Wallet](https://eprint.iacr.org/2019/1035).
+Neither citation supplies the missing exact, quasipolynomial subroutine above.
+
+Current status:
+
+\[
+\text{universal exact-SVP specification}\quad\checkmark
+\]
+\[
+\text{quadratic symmetry and local optimization lemmas}\quad\checkmark
+\]
+\[
+\text{exact rank-one test family, all power-of-two degrees}\quad\checkmark
+\]
+\[
+\text{quasipolynomial quantum algorithm for the full class}\quad\textbf{unproved}
+\]
+\[
+\text{refutation of existence of such an algorithm}\quad\textbf{unproved}.
+\]
+
+Check: `python3 lean/check.py`. This uses the existing read-only Lean 4.35/mathlib
+installation under `../rumor`; all new sources and build outputs stay here.
+The new universal coordinate determinant gap has the separate reproducible
+check `python3 research_sources/check_ramified_gap.py`, using the pinned
+Lean 4.34.1 setup and its own objects. The released paper-1/machine axiom
+audit is `python3 research_sources/check_published.py`, after their Lake build.

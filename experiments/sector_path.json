@@ -1,0 +1,187 @@
+{
+  "cases": [
+    {
+      "degree": 4,
+      "ring_rank": 1,
+      "box_bound": 1,
+      "integral_gram": [
+        [
+          7,
+          4,
+          0,
+          -4
+        ],
+        [
+          4,
+          7,
+          4,
+          0
+        ],
+        [
+          0,
+          4,
+          7,
+          4
+        ],
+        [
+          -4,
+          0,
+          4,
+          7
+        ]
+      ],
+      "coordinate_upper_bound": 7,
+      "operator_polynomial": "1+2*X^(n/4)+X^(n/2)",
+      "certified_global_lambda1_squared": 5,
+      "global_minima_count": 8,
+      "all_global_minima_in_chosen_box": true,
+      "integer_ball_vectors_checked": 296,
+      "character": 1,
+      "sector_dimension": 10,
+      "isolated_endpoint_ground_count": 1,
+      "initial_state_known": true,
+      "threshold_from_exhaustive_benchmark_ground_truth": true,
+      "mixer_extremal_eigenvalues_approximate": [
+        0.0625,
+        0.6249999999999998
+      ],
+      "paths": [
+        {
+          "mixer_strength": 0,
+          "smallest_observed_gap": 0.4155299108509981,
+          "parameter_at_smallest_observation": 0.32310258698431055,
+          "spectral_evaluations": 25,
+          "rigorous_gap_lower_bound": false
+        },
+        {
+          "mixer_strength": 8,
+          "smallest_observed_gap": 0.35292084410795943,
+          "parameter_at_smallest_observation": 0.46344259774297963,
+          "spectral_evaluations": 26,
+          "rigorous_gap_lower_bound": false
+        }
+      ]
+    },
+    {
+      "degree": 8,
+      "ring_rank": 1,
+      "box_bound": 1,
+      "integral_gram": [
+        [
+          7,
+          0,
+          4,
+          0,
+          0,
+          0,
+          -4,
+          0
+        ],
+        [
+          0,
+          7,
+          0,
+          4,
+          0,
+          0,
+          0,
+          -4
+        ],
+        [
+          4,
+          0,
+          7,
+          0,
+          4,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          4,
+          0,
+          7,
+          0,
+          4,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          4,
+          0,
+          7,
+          0,
+          4,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          4,
+          0,
+          7,
+          0,
+          4
+        ],
+        [
+          -4,
+          0,
+          0,
+          0,
+          4,
+          0,
+          7,
+          0
+        ],
+        [
+          0,
+          -4,
+          0,
+          0,
+          0,
+          4,
+          0,
+          7
+        ]
+      ],
+      "coordinate_upper_bound": 7,
+      "operator_polynomial": "1+2*X^(n/4)+X^(n/2)",
+      "certified_global_lambda1_squared": 5,
+      "global_minima_count": 16,
+      "all_global_minima_in_chosen_box": true,
+      "integer_ball_vectors_checked": 12368,
+      "character": 1,
+      "sector_dimension": 410,
+      "isolated_endpoint_ground_count": 1,
+      "initial_state_known": true,
+      "threshold_from_exhaustive_benchmark_ground_truth": true,
+      "mixer_extremal_eigenvalues_approximate": [
+        0.031249999999999906,
+        0.6875000000000012
+      ],
+      "paths": [
+        {
+          "mixer_strength": 0,
+          "smallest_observed_gap": 0.06544115840364906,
+          "parameter_at_smallest_observation": 0.33685097136987235,
+          "spectral_evaluations": 26,
+          "rigorous_gap_lower_bound": false
+        },
+        {
+          "mixer_strength": 8,
+          "smallest_observed_gap": 0.049911247123468616,
+          "parameter_at_smallest_observation": 0.5472707821247739,
+          "spectral_evaluations": 26,
+          "rigorous_gap_lower_bound": false
+        }
+      ]
+    }
+  ],
+  "floating_point_diagnostics_only": true,
+  "worst_case_gap_theorem_proved": false,
+  "quasipolynomial_svp_algorithm_proved": false
+}

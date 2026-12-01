@@ -1,0 +1,1317 @@
+{
+  "globally_enumerated_quartic_cases": [
+    {
+      "c": 3,
+      "a": 2,
+      "vector": [
+        -1,
+        1,
+        0,
+        -1
+      ],
+      "steps": 1,
+      "nonterminal_contractions": 0,
+      "input_c_bits": 2,
+      "lambda1_squared": 1,
+      "terminal_off_diagonal": 0,
+      "output_coordinate_bits": 1
+    },
+    {
+      "c": 7,
+      "a": 4,
+      "vector": [
+        -1,
+        1,
+        0,
+        -1
+      ],
+      "steps": 1,
+      "nonterminal_contractions": 0,
+      "input_c_bits": 3,
+      "lambda1_squared": 5,
+      "terminal_off_diagonal": -2,
+      "output_coordinate_bits": 1
+    },
+    {
+      "c": 7,
+      "a": -4,
+      "vector": [
+        1,
+        1,
+        0,
+        -1
+      ],
+      "steps": 1,
+      "nonterminal_contractions": 0,
+      "input_c_bits": 3,
+      "lambda1_squared": 5,
+      "terminal_off_diagonal": 2,
+      "output_coordinate_bits": 1
+    },
+    {
+      "c": 11,
+      "a": 7,
+      "vector": [
+        -1,
+        1,
+        0,
+        -1
+      ],
+      "steps": 1,
+      "nonterminal_contractions": 0,
+      "input_c_bits": 4,
+      "lambda1_squared": 5,
+      "terminal_off_diagonal": -1,
+      "output_coordinate_bits": 1
+    },
+    {
+      "c": 11,
+      "a": -7,
+      "vector": [
+        1,
+        1,
+        0,
+        -1
+      ],
+      "steps": 1,
+      "nonterminal_contractions": 0,
+      "input_c_bits": 4,
+      "lambda1_squared": 5,
+      "terminal_off_diagonal": 1,
+      "output_coordinate_bits": 1
+    },
+    {
+      "c": 24,
+      "a": -5,
+      "vector": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "steps": 0,
+      "nonterminal_contractions": 0,
+      "input_c_bits": 5,
+      "lambda1_squared": 24,
+      "terminal_off_diagonal": -5,
+      "output_coordinate_bits": 1
+    },
+    {
+      "c": 36,
+      "a": 3,
+      "vector": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "steps": 0,
+      "nonterminal_contractions": 0,
+      "input_c_bits": 6,
+      "lambda1_squared": 36,
+      "terminal_off_diagonal": 3,
+      "output_coordinate_bits": 1
+    },
+    {
+      "c": 12,
+      "a": 5,
+      "vector": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "steps": 0,
+      "nonterminal_contractions": 0,
+      "input_c_bits": 4,
+      "lambda1_squared": 12,
+      "terminal_off_diagonal": 5,
+      "output_coordinate_bits": 1
+    },
+    {
+      "c": 48,
+      "a": -32,
+      "vector": [
+        1,
+        1,
+        0,
+        -1
+      ],
+      "steps": 1,
+      "nonterminal_contractions": 0,
+      "input_c_bits": 6,
+      "lambda1_squared": 16,
+      "terminal_off_diagonal": 0,
+      "output_coordinate_bits": 1
+    },
+    {
+      "c": 13,
+      "a": 7,
+      "vector": [
+        -1,
+        1,
+        0,
+        -1
+      ],
+      "steps": 1,
+      "nonterminal_contractions": 0,
+      "input_c_bits": 4,
+      "lambda1_squared": 11,
+      "terminal_off_diagonal": -5,
+      "output_coordinate_bits": 1
+    },
+    {
+      "c": 70,
+      "a": 38,
+      "vector": [
+        -1,
+        1,
+        0,
+        -1
+      ],
+      "steps": 1,
+      "nonterminal_contractions": 0,
+      "input_c_bits": 7,
+      "lambda1_squared": 58,
+      "terminal_off_diagonal": -26,
+      "output_coordinate_bits": 1
+    },
+    {
+      "c": 58,
+      "a": 30,
+      "vector": [
+        -1,
+        1,
+        0,
+        -1
+      ],
+      "steps": 1,
+      "nonterminal_contractions": 0,
+      "input_c_bits": 6,
+      "lambda1_squared": 54,
+      "terminal_off_diagonal": -26,
+      "output_coordinate_bits": 1
+    },
+    {
+      "c": 21,
+      "a": 6,
+      "vector": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "steps": 0,
+      "nonterminal_contractions": 0,
+      "input_c_bits": 5,
+      "lambda1_squared": 21,
+      "terminal_off_diagonal": 6,
+      "output_coordinate_bits": 1
+    },
+    {
+      "c": 41,
+      "a": -19,
+      "vector": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "steps": 0,
+      "nonterminal_contractions": 0,
+      "input_c_bits": 6,
+      "lambda1_squared": 41,
+      "terminal_off_diagonal": -19,
+      "output_coordinate_bits": 1
+    },
+    {
+      "c": 73,
+      "a": -5,
+      "vector": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "steps": 0,
+      "nonterminal_contractions": 0,
+      "input_c_bits": 7,
+      "lambda1_squared": 73,
+      "terminal_off_diagonal": -5,
+      "output_coordinate_bits": 1
+    },
+    {
+      "c": 73,
+      "a": 39,
+      "vector": [
+        -1,
+        1,
+        0,
+        -1
+      ],
+      "steps": 1,
+      "nonterminal_contractions": 0,
+      "input_c_bits": 7,
+      "lambda1_squared": 63,
+      "terminal_off_diagonal": -29,
+      "output_coordinate_bits": 1
+    },
+    {
+      "c": 69,
+      "a": -36,
+      "vector": [
+        1,
+        1,
+        0,
+        -1
+      ],
+      "steps": 1,
+      "nonterminal_contractions": 0,
+      "input_c_bits": 7,
+      "lambda1_squared": 63,
+      "terminal_off_diagonal": 30,
+      "output_coordinate_bits": 1
+    },
+    {
+      "c": 6,
+      "a": 1,
+      "vector": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "steps": 0,
+      "nonterminal_contractions": 0,
+      "input_c_bits": 3,
+      "lambda1_squared": 6,
+      "terminal_off_diagonal": 1,
+      "output_coordinate_bits": 1
+    },
+    {
+      "c": 58,
+      "a": -37,
+      "vector": [
+        1,
+        1,
+        0,
+        -1
+      ],
+      "steps": 1,
+      "nonterminal_contractions": 0,
+      "input_c_bits": 6,
+      "lambda1_squared": 26,
+      "terminal_off_diagonal": 5,
+      "output_coordinate_bits": 1
+    },
+    {
+      "c": 40,
+      "a": -3,
+      "vector": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "steps": 0,
+      "nonterminal_contractions": 0,
+      "input_c_bits": 6,
+      "lambda1_squared": 40,
+      "terminal_off_diagonal": -3,
+      "output_coordinate_bits": 1
+    },
+    {
+      "c": 75,
+      "a": -11,
+      "vector": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "steps": 0,
+      "nonterminal_contractions": 0,
+      "input_c_bits": 7,
+      "lambda1_squared": 75,
+      "terminal_off_diagonal": -11,
+      "output_coordinate_bits": 1
+    },
+    {
+      "c": 37,
+      "a": 5,
+      "vector": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "steps": 0,
+      "nonterminal_contractions": 0,
+      "input_c_bits": 6,
+      "lambda1_squared": 37,
+      "terminal_off_diagonal": 5,
+      "output_coordinate_bits": 1
+    },
+    {
+      "c": 35,
+      "a": 18,
+      "vector": [
+        -1,
+        1,
+        0,
+        -1
+      ],
+      "steps": 1,
+      "nonterminal_contractions": 0,
+      "input_c_bits": 6,
+      "lambda1_squared": 33,
+      "terminal_off_diagonal": -16,
+      "output_coordinate_bits": 1
+    },
+    {
+      "c": 57,
+      "a": -34,
+      "vector": [
+        1,
+        1,
+        0,
+        -1
+      ],
+      "steps": 1,
+      "nonterminal_contractions": 0,
+      "input_c_bits": 6,
+      "lambda1_squared": 35,
+      "terminal_off_diagonal": 12,
+      "output_coordinate_bits": 1
+    },
+    {
+      "c": 16,
+      "a": 3,
+      "vector": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "steps": 0,
+      "nonterminal_contractions": 0,
+      "input_c_bits": 5,
+      "lambda1_squared": 16,
+      "terminal_off_diagonal": 3,
+      "output_coordinate_bits": 1
+    },
+    {
+      "c": 13,
+      "a": 6,
+      "vector": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "steps": 0,
+      "nonterminal_contractions": 0,
+      "input_c_bits": 4,
+      "lambda1_squared": 13,
+      "terminal_off_diagonal": 6,
+      "output_coordinate_bits": 1
+    },
+    {
+      "c": 43,
+      "a": -23,
+      "vector": [
+        1,
+        1,
+        0,
+        -1
+      ],
+      "steps": 1,
+      "nonterminal_contractions": 0,
+      "input_c_bits": 6,
+      "lambda1_squared": 37,
+      "terminal_off_diagonal": 17,
+      "output_coordinate_bits": 1
+    },
+    {
+      "c": 39,
+      "a": -3,
+      "vector": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "steps": 0,
+      "nonterminal_contractions": 0,
+      "input_c_bits": 6,
+      "lambda1_squared": 39,
+      "terminal_off_diagonal": -3,
+      "output_coordinate_bits": 1
+    },
+    {
+      "c": 78,
+      "a": 40,
+      "vector": [
+        -1,
+        1,
+        0,
+        -1
+      ],
+      "steps": 1,
+      "nonterminal_contractions": 0,
+      "input_c_bits": 7,
+      "lambda1_squared": 74,
+      "terminal_off_diagonal": -36,
+      "output_coordinate_bits": 1
+    },
+    {
+      "c": 11,
+      "a": 7,
+      "vector": [
+        -1,
+        1,
+        0,
+        -1
+      ],
+      "steps": 1,
+      "nonterminal_contractions": 0,
+      "input_c_bits": 4,
+      "lambda1_squared": 5,
+      "terminal_off_diagonal": -1,
+      "output_coordinate_bits": 1
+    },
+    {
+      "c": 12,
+      "a": 8,
+      "vector": [
+        -1,
+        1,
+        0,
+        -1
+      ],
+      "steps": 1,
+      "nonterminal_contractions": 0,
+      "input_c_bits": 4,
+      "lambda1_squared": 4,
+      "terminal_off_diagonal": 0,
+      "output_coordinate_bits": 1
+    },
+    {
+      "c": 2,
+      "a": -1,
+      "vector": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "steps": 0,
+      "nonterminal_contractions": 0,
+      "input_c_bits": 2,
+      "lambda1_squared": 2,
+      "terminal_off_diagonal": -1,
+      "output_coordinate_bits": 1
+    },
+    {
+      "c": 77,
+      "a": 23,
+      "vector": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "steps": 0,
+      "nonterminal_contractions": 0,
+      "input_c_bits": 7,
+      "lambda1_squared": 77,
+      "terminal_off_diagonal": 23,
+      "output_coordinate_bits": 1
+    },
+    {
+      "c": 65,
+      "a": -30,
+      "vector": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "steps": 0,
+      "nonterminal_contractions": 0,
+      "input_c_bits": 7,
+      "lambda1_squared": 65,
+      "terminal_off_diagonal": -30,
+      "output_coordinate_bits": 1
+    },
+    {
+      "c": 30,
+      "a": -4,
+      "vector": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "steps": 0,
+      "nonterminal_contractions": 0,
+      "input_c_bits": 5,
+      "lambda1_squared": 30,
+      "terminal_off_diagonal": -4,
+      "output_coordinate_bits": 1
+    },
+    {
+      "c": 51,
+      "a": 28,
+      "vector": [
+        -1,
+        1,
+        0,
+        -1
+      ],
+      "steps": 1,
+      "nonterminal_contractions": 0,
+      "input_c_bits": 6,
+      "lambda1_squared": 41,
+      "terminal_off_diagonal": -18,
+      "output_coordinate_bits": 1
+    },
+    {
+      "c": 78,
+      "a": -38,
+      "vector": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "steps": 0,
+      "nonterminal_contractions": 0,
+      "input_c_bits": 7,
+      "lambda1_squared": 78,
+      "terminal_off_diagonal": -38,
+      "output_coordinate_bits": 1
+    },
+    {
+      "c": 65,
+      "a": 11,
+      "vector": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "steps": 0,
+      "nonterminal_contractions": 0,
+      "input_c_bits": 7,
+      "lambda1_squared": 65,
+      "terminal_off_diagonal": 11,
+      "output_coordinate_bits": 1
+    },
+    {
+      "c": 69,
+      "a": -16,
+      "vector": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "steps": 0,
+      "nonterminal_contractions": 0,
+      "input_c_bits": 7,
+      "lambda1_squared": 69,
+      "terminal_off_diagonal": -16,
+      "output_coordinate_bits": 1
+    },
+    {
+      "c": 11,
+      "a": -6,
+      "vector": [
+        1,
+        1,
+        0,
+        -1
+      ],
+      "steps": 1,
+      "nonterminal_contractions": 0,
+      "input_c_bits": 4,
+      "lambda1_squared": 9,
+      "terminal_off_diagonal": 4,
+      "output_coordinate_bits": 1
+    },
+    {
+      "c": 6,
+      "a": 2,
+      "vector": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "steps": 0,
+      "nonterminal_contractions": 0,
+      "input_c_bits": 3,
+      "lambda1_squared": 6,
+      "terminal_off_diagonal": 2,
+      "output_coordinate_bits": 1
+    },
+    {
+      "c": 18,
+      "a": -8,
+      "vector": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "steps": 0,
+      "nonterminal_contractions": 0,
+      "input_c_bits": 5,
+      "lambda1_squared": 18,
+      "terminal_off_diagonal": -8,
+      "output_coordinate_bits": 1
+    },
+    {
+      "c": 44,
+      "a": -18,
+      "vector": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "steps": 0,
+      "nonterminal_contractions": 0,
+      "input_c_bits": 6,
+      "lambda1_squared": 44,
+      "terminal_off_diagonal": -18,
+      "output_coordinate_bits": 1
+    },
+    {
+      "c": 40,
+      "a": -16,
+      "vector": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "steps": 0,
+      "nonterminal_contractions": 0,
+      "input_c_bits": 6,
+      "lambda1_squared": 40,
+      "terminal_off_diagonal": -16,
+      "output_coordinate_bits": 1
+    },
+    {
+      "c": 76,
+      "a": -50,
+      "vector": [
+        1,
+        1,
+        0,
+        -1
+      ],
+      "steps": 1,
+      "nonterminal_contractions": 0,
+      "input_c_bits": 7,
+      "lambda1_squared": 28,
+      "terminal_off_diagonal": 2,
+      "output_coordinate_bits": 1
+    }
+  ],
+  "integer_vectors_enumerated": 11024,
+  "large_input_certificates": [
+    {
+      "unit_exponent": 1,
+      "initial_reduced_c": 1,
+      "steps": 1,
+      "nonterminal_contractions": 0,
+      "input_c_bits": 2,
+      "lambda1_squared": 1,
+      "terminal_off_diagonal": 0,
+      "output_coordinate_bits": 1
+    },
+    {
+      "unit_exponent": 1,
+      "initial_reduced_c": 5,
+      "steps": 1,
+      "nonterminal_contractions": 0,
+      "input_c_bits": 5,
+      "lambda1_squared": 5,
+      "terminal_off_diagonal": 2,
+      "output_coordinate_bits": 1
+    },
+    {
+      "unit_exponent": 1,
+      "initial_reduced_c": 7,
+      "steps": 1,
+      "nonterminal_contractions": 0,
+      "input_c_bits": 4,
+      "lambda1_squared": 7,
+      "terminal_off_diagonal": -3,
+      "output_coordinate_bits": 1
+    },
+    {
+      "unit_exponent": 2,
+      "initial_reduced_c": 1,
+      "steps": 2,
+      "nonterminal_contractions": 1,
+      "input_c_bits": 5,
+      "lambda1_squared": 1,
+      "terminal_off_diagonal": 0,
+      "output_coordinate_bits": 2
+    },
+    {
+      "unit_exponent": 2,
+      "initial_reduced_c": 5,
+      "steps": 2,
+      "nonterminal_contractions": 1,
+      "input_c_bits": 8,
+      "lambda1_squared": 5,
+      "terminal_off_diagonal": 2,
+      "output_coordinate_bits": 2
+    },
+    {
+      "unit_exponent": 2,
+      "initial_reduced_c": 7,
+      "steps": 2,
+      "nonterminal_contractions": 1,
+      "input_c_bits": 6,
+      "lambda1_squared": 7,
+      "terminal_off_diagonal": -3,
+      "output_coordinate_bits": 2
+    },
+    {
+      "unit_exponent": 8,
+      "initial_reduced_c": 1,
+      "steps": 8,
+      "nonterminal_contractions": 7,
+      "input_c_bits": 20,
+      "lambda1_squared": 1,
+      "terminal_off_diagonal": 0,
+      "output_coordinate_bits": 10
+    },
+    {
+      "unit_exponent": 8,
+      "initial_reduced_c": 5,
+      "steps": 8,
+      "nonterminal_contractions": 7,
+      "input_c_bits": 23,
+      "lambda1_squared": 5,
+      "terminal_off_diagonal": 2,
+      "output_coordinate_bits": 10
+    },
+    {
+      "unit_exponent": 8,
+      "initial_reduced_c": 7,
+      "steps": 8,
+      "nonterminal_contractions": 7,
+      "input_c_bits": 21,
+      "lambda1_squared": 7,
+      "terminal_off_diagonal": -3,
+      "output_coordinate_bits": 10
+    },
+    {
+      "unit_exponent": 64,
+      "initial_reduced_c": 1,
+      "steps": 64,
+      "nonterminal_contractions": 63,
+      "input_c_bits": 162,
+      "lambda1_squared": 1,
+      "terminal_off_diagonal": 0,
+      "output_coordinate_bits": 81
+    },
+    {
+      "unit_exponent": 64,
+      "initial_reduced_c": 5,
+      "steps": 64,
+      "nonterminal_contractions": 63,
+      "input_c_bits": 165,
+      "lambda1_squared": 5,
+      "terminal_off_diagonal": 2,
+      "output_coordinate_bits": 81
+    },
+    {
+      "unit_exponent": 64,
+      "initial_reduced_c": 7,
+      "steps": 64,
+      "nonterminal_contractions": 63,
+      "input_c_bits": 164,
+      "lambda1_squared": 7,
+      "terminal_off_diagonal": -3,
+      "output_coordinate_bits": 81
+    },
+    {
+      "unit_exponent": 512,
+      "initial_reduced_c": 1,
+      "steps": 512,
+      "nonterminal_contractions": 511,
+      "input_c_bits": 1302,
+      "lambda1_squared": 1,
+      "terminal_off_diagonal": 0,
+      "output_coordinate_bits": 651
+    },
+    {
+      "unit_exponent": 512,
+      "initial_reduced_c": 5,
+      "steps": 512,
+      "nonterminal_contractions": 511,
+      "input_c_bits": 1305,
+      "lambda1_squared": 5,
+      "terminal_off_diagonal": 2,
+      "output_coordinate_bits": 651
+    },
+    {
+      "unit_exponent": 512,
+      "initial_reduced_c": 7,
+      "steps": 512,
+      "nonterminal_contractions": 511,
+      "input_c_bits": 1303,
+      "lambda1_squared": 7,
+      "terminal_off_diagonal": -3,
+      "output_coordinate_bits": 651
+    },
+    {
+      "unit_exponent": 2048,
+      "initial_reduced_c": 1,
+      "steps": 2048,
+      "nonterminal_contractions": 2047,
+      "input_c_bits": 5208,
+      "lambda1_squared": 1,
+      "terminal_off_diagonal": 0,
+      "output_coordinate_bits": 2604
+    },
+    {
+      "unit_exponent": 2048,
+      "initial_reduced_c": 5,
+      "steps": 2048,
+      "nonterminal_contractions": 2047,
+      "input_c_bits": 5211,
+      "lambda1_squared": 5,
+      "terminal_off_diagonal": 2,
+      "output_coordinate_bits": 2604
+    },
+    {
+      "unit_exponent": 2048,
+      "initial_reduced_c": 7,
+      "steps": 2048,
+      "nonterminal_contractions": 2047,
+      "input_c_bits": 5209,
+      "lambda1_squared": 7,
+      "terminal_off_diagonal": -3,
+      "output_coordinate_bits": 2604
+    }
+  ],
+  "unbounded_degree_descent_examples": [
+    {
+      "degree_before": 4,
+      "degree_after": 4,
+      "ring_rank_before": 1,
+      "ring_rank_after": 1,
+      "orthogonal_copies": 1,
+      "lambda1_squared": 5,
+      "full_gram_identity_verified": true
+    },
+    {
+      "degree_before": 4,
+      "degree_after": 4,
+      "ring_rank_before": 1,
+      "ring_rank_after": 1,
+      "orthogonal_copies": 1,
+      "lambda1_squared": 1,
+      "full_gram_identity_verified": true
+    },
+    {
+      "degree_before": 8,
+      "degree_after": 4,
+      "ring_rank_before": 1,
+      "ring_rank_after": 1,
+      "orthogonal_copies": 2,
+      "lambda1_squared": 5,
+      "full_gram_identity_verified": true
+    },
+    {
+      "degree_before": 8,
+      "degree_after": 4,
+      "ring_rank_before": 1,
+      "ring_rank_after": 1,
+      "orthogonal_copies": 2,
+      "lambda1_squared": 1,
+      "full_gram_identity_verified": true
+    },
+    {
+      "degree_before": 16,
+      "degree_after": 4,
+      "ring_rank_before": 1,
+      "ring_rank_after": 1,
+      "orthogonal_copies": 4,
+      "lambda1_squared": 5,
+      "full_gram_identity_verified": true
+    },
+    {
+      "degree_before": 16,
+      "degree_after": 4,
+      "ring_rank_before": 1,
+      "ring_rank_after": 1,
+      "orthogonal_copies": 4,
+      "lambda1_squared": 1,
+      "full_gram_identity_verified": true
+    },
+    {
+      "degree_before": 32,
+      "degree_after": 4,
+      "ring_rank_before": 1,
+      "ring_rank_after": 1,
+      "orthogonal_copies": 8,
+      "lambda1_squared": 5,
+      "full_gram_identity_verified": true
+    },
+    {
+      "degree_before": 32,
+      "degree_after": 4,
+      "ring_rank_before": 1,
+      "ring_rank_after": 1,
+      "orthogonal_copies": 8,
+      "lambda1_squared": 1,
+      "full_gram_identity_verified": true
+    },
+    {
+      "degree_before": 64,
+      "degree_after": 4,
+      "ring_rank_before": 1,
+      "ring_rank_after": 1,
+      "orthogonal_copies": 16,
+      "lambda1_squared": 5,
+      "full_gram_identity_verified": true
+    },
+    {
+      "degree_before": 64,
+      "degree_after": 4,
+      "ring_rank_before": 1,
+      "ring_rank_after": 1,
+      "orthogonal_copies": 16,
+      "lambda1_squared": 1,
+      "full_gram_identity_verified": true
+    }
+  ],
+  "ramified_nonunit_examples": [
+    {
+      "degree": 4,
+      "ring_rank": 1,
+      "integer_inverse_identity_verified": true,
+      "all_inverse_numerators_odd": true,
+      "gram_first_row": [
+        4,
+        -2,
+        0,
+        2
+      ],
+      "lambda1_squared_from_parity_argument": 4,
+      "best_unit_squared_energy_from_parity_argument": 4,
+      "shortest_nonunit": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "unit_only_optimization_fails": false
+    },
+    {
+      "degree": 8,
+      "ring_rank": 1,
+      "integer_inverse_identity_verified": true,
+      "all_inverse_numerators_odd": true,
+      "gram_first_row": [
+        8,
+        -6,
+        4,
+        -2,
+        0,
+        2,
+        -4,
+        6
+      ],
+      "lambda1_squared_from_parity_argument": 4,
+      "best_unit_squared_energy_from_parity_argument": 8,
+      "shortest_nonunit": [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "unit_only_optimization_fails": true
+    },
+    {
+      "degree": 16,
+      "ring_rank": 1,
+      "integer_inverse_identity_verified": true,
+      "all_inverse_numerators_odd": true,
+      "gram_first_row": [
+        16,
+        -14,
+        12,
+        -10,
+        8,
+        -6,
+        4,
+        -2,
+        0,
+        2,
+        -4,
+        6,
+        -8,
+        10,
+        -12,
+        14
+      ],
+      "lambda1_squared_from_parity_argument": 4,
+      "best_unit_squared_energy_from_parity_argument": 16,
+      "shortest_nonunit": [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "unit_only_optimization_fails": true
+    },
+    {
+      "degree": 32,
+      "ring_rank": 1,
+      "integer_inverse_identity_verified": true,
+      "all_inverse_numerators_odd": true,
+      "gram_first_row": [
+        32,
+        -30,
+        28,
+        -26,
+        24,
+        -22,
+        20,
+        -18,
+        16,
+        -14,
+        12,
+        -10,
+        8,
+        -6,
+        4,
+        -2,
+        0,
+        2,
+        -4,
+        6,
+        -8,
+        10,
+        -12,
+        14,
+        -16,
+        18,
+        -20,
+        22,
+        -24,
+        26,
+        -28,
+        30
+      ],
+      "lambda1_squared_from_parity_argument": 4,
+      "best_unit_squared_energy_from_parity_argument": 32,
+      "shortest_nonunit": [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "unit_only_optimization_fails": true
+    },
+    {
+      "degree": 64,
+      "ring_rank": 1,
+      "integer_inverse_identity_verified": true,
+      "all_inverse_numerators_odd": true,
+      "gram_first_row": [
+        64,
+        -62,
+        60,
+        -58,
+        56,
+        -54,
+        52,
+        -50,
+        48,
+        -46,
+        44,
+        -42,
+        40,
+        -38,
+        36,
+        -34,
+        32,
+        -30,
+        28,
+        -26,
+        24,
+        -22,
+        20,
+        -18,
+        16,
+        -14,
+        12,
+        -10,
+        8,
+        -6,
+        4,
+        -2,
+        0,
+        2,
+        -4,
+        6,
+        -8,
+        10,
+        -12,
+        14,
+        -16,
+        18,
+        -20,
+        22,
+        -24,
+        26,
+        -28,
+        30,
+        -32,
+        34,
+        -36,
+        38,
+        -40,
+        42,
+        -44,
+        46,
+        -48,
+        50,
+        -52,
+        54,
+        -56,
+        58,
+        -60,
+        62
+      ],
+      "lambda1_squared_from_parity_argument": 4,
+      "best_unit_squared_energy_from_parity_argument": 64,
+      "shortest_nonunit": [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "unit_only_optimization_fails": true
+    }
+  ],
+  "full_support_form_left_for_general_solver": true,
+  "all_checks_passed": true,
+  "universal_svp_solver_implemented": false
+}

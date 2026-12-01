@@ -1,0 +1,203 @@
+{
+  "input": "degree-16 invariant Gram matrix and primitive bound 10",
+  "short_vector_discovered": [
+    1,
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0
+  ],
+  "bound": 10,
+  "correlation_mass_found": 24,
+  "sigma": [
+    10,
+    -1,
+    0,
+    -1,
+    -1,
+    -1,
+    2,
+    -1,
+    0,
+    1,
+    -2,
+    1,
+    1,
+    1,
+    0,
+    1
+  ],
+  "relative_norm": [
+    3,
+    -1,
+    -1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    -1,
+    1,
+    1
+  ],
+  "division_denominator": 61058,
+  "correlation_candidates": 65162,
+  "first_congruence_passes": 1,
+  "integral_relative_norms": 1,
+  "positive_correlations": 1,
+  "relative_norm_candidates": 16,
+  "independent_quartic_checks": [
+    {
+      "gram_parameters": [
+        1,
+        0
+      ],
+      "bound": 1,
+      "independent_minimum": 1,
+      "independent_kernel_minimum": 2,
+      "answer": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "correlation_candidates": 1,
+      "matches_independent_quartic_solver": true
+    },
+    {
+      "gram_parameters": [
+        2,
+        0
+      ],
+      "bound": 1,
+      "independent_minimum": 2,
+      "independent_kernel_minimum": 4,
+      "answer": null,
+      "correlation_candidates": 0,
+      "matches_independent_quartic_solver": true
+    },
+    {
+      "gram_parameters": [
+        2,
+        0
+      ],
+      "bound": 2,
+      "independent_minimum": 2,
+      "independent_kernel_minimum": 4,
+      "answer": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "correlation_candidates": 1,
+      "matches_independent_quartic_solver": true
+    },
+    {
+      "gram_parameters": [
+        3,
+        1
+      ],
+      "bound": 2,
+      "independent_minimum": 3,
+      "independent_kernel_minimum": 4,
+      "answer": null,
+      "correlation_candidates": 0,
+      "matches_independent_quartic_solver": true
+    },
+    {
+      "gram_parameters": [
+        3,
+        1
+      ],
+      "bound": 3,
+      "independent_minimum": 3,
+      "independent_kernel_minimum": 4,
+      "answer": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "correlation_candidates": 3,
+      "matches_independent_quartic_solver": true
+    },
+    {
+      "gram_parameters": [
+        7,
+        4
+      ],
+      "bound": 4,
+      "independent_minimum": 5,
+      "independent_kernel_minimum": 6,
+      "answer": null,
+      "correlation_candidates": 1,
+      "matches_independent_quartic_solver": true
+    },
+    {
+      "gram_parameters": [
+        7,
+        4
+      ],
+      "bound": 5,
+      "independent_minimum": 5,
+      "independent_kernel_minimum": 6,
+      "answer": [
+        1,
+        -1,
+        0,
+        1
+      ],
+      "correlation_candidates": 5,
+      "matches_independent_quartic_solver": true
+    },
+    {
+      "gram_parameters": [
+        11,
+        7
+      ],
+      "bound": 4,
+      "independent_minimum": 5,
+      "independent_kernel_minimum": 8,
+      "answer": null,
+      "correlation_candidates": 1,
+      "matches_independent_quartic_solver": true
+    },
+    {
+      "gram_parameters": [
+        11,
+        7
+      ],
+      "bound": 5,
+      "independent_minimum": 5,
+      "independent_kernel_minimum": 8,
+      "answer": [
+        1,
+        -1,
+        0,
+        1
+      ],
+      "correlation_candidates": 3,
+      "matches_independent_quartic_solver": true
+    }
+  ],
+  "all_checks_passed": true,
+  "promise_proof_source": "Existing dyadic counterexample certificate",
+  "universal_quasipolynomial_bound_proved": false
+}
