@@ -38,6 +38,7 @@ class Ring:
 def candidate_basis(ring, images, alphabets):
     if len(images) != len(alphabets):
         raise ValueError("incompatible chart dimensions")
+    images = [(ring.clean(a), ring.clean(b)) for a, b in images]
     if any(not denominator for _, denominator in images):
         return []
     records = [(ring.one, ())]
@@ -68,6 +69,13 @@ def candidate_basis(ring, images, alphabets):
         records = selected
     assert len({word for _, word in records}) == len(records)
     return records
+
+
+def decide(records, predicate):
+    for _, word in records:
+        if predicate(word):
+            return "WITNESS", word
+    return "NO_CHART_WITNESS", None
 
 
 def f4mul(a, b):
@@ -117,14 +125,17 @@ def replay():
     guard = r.add(r.one, r.mul(x, x))
     images = [(x, r.one), (y, r.one), (r.mul(r.add(x, y), guard), guard)]
     alphabets = [(0, 1)] * 3
-    candidates = {word for _, word in candidate_basis(r, images, alphabets)}
+    records = candidate_basis(r, images, alphabets)
+    candidates = {word for _, word in records}
     actual = brute_images(r, images, alphabets)
     assert actual <= candidates
     spurious = candidates - actual
     assert spurious  # X,Y forced into F3, so this is spurious over Fbar too.
-    assert all(word not in actual for word in spurious)
-    assert not [word for word in candidates if word == (2, 2, 2)]
-    assert next(word for word in candidates if word in spurious) in spurious
+    ghost = next(iter(spurious))
+    assert decide(records, lambda word: word == ghost) == ("WITNESS", ghost)
+    missing = next(word for word in product((0, 1), repeat=3) if word not in candidates)
+    assert missing not in actual
+    assert decide(records, lambda word: word == missing) == ("NO_CHART_WITNESS", None)
     binary = Ring(2, 2)
     images4 = [(binary.add(x, binary.mul(x, x)), binary.one),
                (y, binary.one), (binary.mul(x, y), binary.one)]
@@ -143,9 +154,12 @@ def replay():
     valid = lambda word: any(word) and sum(a * b for a, b in zip((1, 3, 9, 27), word)) % 41 == 0
     witness = next(word for word in words if valid(word))
     assert sum(value * value for value in witness) == 7
+    assert decide(candidate_basis(native, chart, labels),
+                  lambda word: valid(word) and sum(x * x for x in word) <= 6)[0] == "NO_CHART_WITNESS"
     assert not any(any(word) and sum(v * v for v in word) < 7 and valid(word)
                    for word in product(range(-2, 3), repeat=4))
     assert not candidate_basis(r, [(x, {})], [(0, 1)])
+    assert not candidate_basis(r, [(x, {(0, 0): 3})], [(0, 1)])
     assert [word for _, word in candidate_basis(r, [({}, r.one)], [(0, 1)])] == [(0,)]
     print(json.dumps({"status": "PASS", "bivariate_actual_words": len(actual),
                       "bivariate_candidates": len(candidates), "spurious": len(spurious),
