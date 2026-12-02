@@ -59,6 +59,8 @@ In the second case all coefficient words in $\pi_K^e R$ have even coefficient su
 
 ## Imposing a symmetry while retaining the original congruences
 
+There is also a construction with two known full towers at once. After a fixed-rank coefficient reduction, their intersection retains the exact original congruences and recovers every minimizing vector. On a single split prime the two lattices can even be chosen as scalar coefficient cubes without adding dimensions. Each prices a dyadic branch in polynomial time. Their costs can be attained by different vectors, which is why the intersection search must charge the surviving branches. [Two symmetric lattices for general inputs](SYMMETRIC_GRAPH_INTERSECTION.md) · [One-prime construction and prefix tests](SYMMETRIC_INTERSECTION_SEARCH.md)
+
 Suppose a metric overideal $E\supset I$ of index $M$ passes the cut to $F$. Apply (1) to $E$, so $E/b=\pi_K^e AR$. Work on the original $I$ throughout. The $d$ blocks $z_h\in A$ of $x/b$ have energies $Q(z_h)$ summing to $q(x)$. A cutoff on the number of occupied blocks permits a search even if the original minimum misses the fixed child entirely.
 
 Put $\ell=\lfloor\log_2 M\rfloor+1$. Given any $x\in I$ occupying $t\ge2\ell$ blocks, choose its $\ell$ least energetic occupied blocks. For every subset of these, keep its blocks, multiply by $1+i$, restore the factor $b$, and take the class modulo $I$. **Every candidate belongs to $E$** because $(1+i)AR\subseteq\pi_F AR\subseteq\pi_K^e AR$. There are $2^\ell>M$ subsets. Two have the same class, and their difference is a nonzero point of $I$ supported on at most $\ell$ blocks. Distinct block positions cannot cancel. Its squared energy is at most
