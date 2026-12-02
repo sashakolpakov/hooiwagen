@@ -4,7 +4,7 @@ Research toward quasipolynomial quantum **worst-case exact Euclidean SVP** for i
 
 Every input reduces to a free dyadic graph at the same conductor and twice the rank. Exact scalar folds remove modulus factors; controlling total recursive cost remains open. [Graph reduction](DYADIC_GRAPH_LIFT.md) · [Scalar folds](CYCLOTOMIC_SIMILITUDE.md)
 
-An exact support solver handles $H\equiv H_0\pmod{Q/t}$ with $H_0$ in a degree-$m$ subfield. At fixed rank, polylogarithmic $m,t$ give total quasipolynomial cost, without enumerating $Q$ residues or the residual image. [Block support search](BLOCK_SUPPORT_SEARCH.md)
+An exact support solver handles $H\equiv H_0\pmod{Q/t}$ with $H_0$ in a degree-$m$ subfield. At fixed rank, polylogarithmic $m,t$ give total quasipolynomial cost, without enumerating the residues. For $H=I+MP$ and $Q=M^2$, searching the difference $(e-x)/M$ gives polynomial total time for scalar $P$, including dense witnesses. [Block support](BLOCK_SUPPORT_SEARCH.md) · [Difference search](WEIGHTED_GRAPH_STRIP.md)
 
 Typical rank-one prime ideals require $\Omega(n/\log n)$ real coefficient support under **every scalar-equivariant coefficient isometry** into signed $n$-cycles, including extensions and multiple copies. [Orbit-profile rigidity](ORBIT_PROFILE_RIGIDITY.md)
 
