@@ -20,6 +20,17 @@ scripts need NumPy/SciPy or PARI/GP; some historical PARI invocations
 still use the original Homebrew executable path. Those are not required
 for the commands above.
 
+For the block-support solver and the quantum join, run the two
+standard-library replays below. The first checks exact minima and an
+individual primitive coset. The second compares the finite join predicate
+with exhaustive pairing and checks the two integer exponent certificates.
+The quantum gate count is derived in the accompanying proof.
+
+~~~sh
+python3 experiments/block_support_search.py
+python3 experiments/quantile_join.py
+~~~
+
 There are two separate Lean setups. The files in `lean/` were checked
 with Lean 4.35.0 and mathlib commit
 `56a005855ea17e0b0958f73ec801ae140b0a1679` (`v4.35.0`). The original
@@ -40,6 +51,13 @@ the generated characteristic-vector exclusion proof and can take
 several minutes. The saved local audits cover 184 named statements,
 with their documented mathematical scope; later tensor notes are not
 new Lean proofs.
+
+With the same pinned mathlib build, the focused support and orbit
+correlation checks are
+
+~~~sh
+python3 lean/check.py BlockSupportSearch.lean OrbitProfileRigidity.lean
+~~~
 
 The standalone proofs and released-paper audit in `research_sources/`
 use the separate Lean 4.34.1 setup of the pinned upstream project:

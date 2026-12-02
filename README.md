@@ -1,23 +1,13 @@
 # hooiwagen
 
-Research toward quasipolynomial quantum **worst-case exact Euclidean SVP** at fixed rank over power-of-two cyclotomic rings.
+Research toward quasipolynomial quantum **worst-case exact Euclidean SVP** for integral, fixed-rank modules over power-of-two cyclotomic rings, including nonfree modules and arbitrary invariant metrics. **The full uniform algorithm remains unproved.**
 
-[Dyadic graph reduction](DYADIC_GRAPH_LIFT.md) sends every integral invariant instance, including nonfree modules, deterministically to a free unit graph \(\Gamma_H(Q)\) at the same conductor and twice the ring rank. Its input-bit cost is polynomial at fixed rank, including the bits of the dyadic modulus \(Q\). An exact integral Hadamard step halves the modulus and all energies. Repeating such steps with quasipolynomial **total** cost remains open. [Coefficient reduction](COEFFICIENT_REDUCTION.md) supplies the preceding metric reduction.
+Every input reduces to a free dyadic graph at the same conductor and twice the rank. Exact scalar folds remove modulus factors; controlling total recursive cost remains open. [Graph reduction](DYADIC_GRAPH_LIFT.md) · [Scalar folds](CYCLOTOMIC_SIMILITUDE.md)
 
-For the rank-one ideal given by one congruence at a split prime of size \(2^{n/4+O(1)}\), there are two exact search bounds.
+An exact support solver handles $H\equiv H_0\pmod{Q/t}$ with $H_0$ in a degree-$m$ subfield. At fixed rank, polylogarithmic $m,t$ give total quasipolynomial cost, without enumerating $Q$ residues or the residual image. [Block support search](BLOCK_SUPPORT_SEARCH.md)
 
-- [Explicit four-list search](REPRESENTATION_JOIN.md) gives randomized classical exact SVP in \(2^{0.1814n+o(n)}\operatorname{poly}(S)\) work and memory.
-- [Decoder-free quantum search](AFFINE_PHASE_BRIDGE.md) gives \(2^{0.215n+o(n)}\operatorname{poly}(S)\) gates and polynomial space. Quasipolynomial prescribed-syndrome long-word preparation is also proved. Efficient short-state preparation and sufficient probability at the exact minimum remain open.
+Typical rank-one prime ideals require $\Omega(n/\log n)$ real coefficient support under **every scalar-equivariant coefficient isometry** into signed $n$-cycles, including extensions and multiple copies. [Orbit-profile rigidity](ORBIT_PROFILE_RIGIDITY.md)
 
-An [explicit cyclotomic transformation](CYCLOTOMIC_SIMILITUDE.md) can remove many modulus bits in one exact step. It gives a quasipolynomial total bound when the remaining numerical modulus is polylogarithmic. **The full uniform algorithm remains unproved.** [Ramified block transfer](RAMIFIED_BLOCK_TRANSFER.md) and [orbit projection](ORBIT_PROJECTION_BOUND.md) give additional sufficient conditions.
+For the native single-prime family $p=2^{n/4+O(1)}$, bounded-error exact quantum search uses $2^{(.15320+o(1))n}$ gates without QRAM. [Quantile join](QUANTILE_JOIN.md)
 
-[Research map](RESEARCH.md) · [Theorem scope](PUBLISHED_BOUNDARY.md) · [Reproduction instructions](REPRODUCING.md)
-
-Replay the checks with the pinned dependencies.
-
-```sh
-python3 lean/check.py DyadicGraphLift.lean CyclotomicFold.lean
-python3 experiments/dyadic_graph_lift.py
-```
-
-Notes distinguish mathematical proofs, Lean checks, and finite replays.
+Lean checks selected algebraic, energy and transport lemmas; mathematical notes and finite replays state their separate scopes. [Reproduction](REPRODUCING.md) · [Research map](RESEARCH.md) · [Released theorem scope](PUBLISHED_BOUNDARY.md)
