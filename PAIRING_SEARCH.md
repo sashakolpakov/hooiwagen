@@ -223,3 +223,7 @@ the even-sum lattice and the ideal \((2+X)R_4\) of index 17. It finds
 all 24 roots in the first case and certifies squared minimum five in
 the second.
 [Lean statements](lean/PairingSearch.lean) · [Exact replay](experiments/pairing_search.py)
+
+A separate rank-one construction searches for both vectors through
+their integral field product. Its complexity includes word discovery
+and the remaining ideal allocations. [Joint recovery](CROSS_PAIR_RECOVERY.md)

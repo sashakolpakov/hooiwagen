@@ -44,6 +44,17 @@ python3 experiments/pairing_search.py --index17-chain
 python3 lean/check.py PairingSearch.lean
 ~~~
 
+The native cofactor replay exhausts the degree-64 shortest shell and the
+nonintegral dual cosets for the prime \(67073\). It certifies the
+conjugate prime support and a rational lower bound on the mean absolute
+embedding value. The Lean check covers the prime-exponent inequality
+and the scalar bound for the rank-two metric.
+
+~~~sh
+python3 experiments/native_cofactor.py
+python3 lean/check.py CrossPairRecovery.lean
+~~~
+
 There are two separate Lean setups. The files in `lean/` were checked
 with Lean 4.35.0 and mathlib commit
 `56a005855ea17e0b0958f73ec801ae140b0a1679` (`v4.35.0`). The original
