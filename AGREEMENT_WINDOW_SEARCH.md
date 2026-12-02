@@ -2,6 +2,8 @@
 
 For the [single split-prime problem](MODULAR_SYMMETRY_SEARCH.md), let each [comparison tree](REPEATED_MODULAR_CUTS.md) have a root and at most one additional vertex with children. Each leaf can choose either parent. At \(k=O(\log^\ast n)\) updates, we can cover **all** these assignments, changes of root and field parameters in \(n^{O(k+1)}\operatorname{poly}(S)\) total time. The hypotheses are polynomial output energy and a polynomial menu of companions expressible in sufficiently few small integral features. Below we construct such a menu from the input. Choosing one that covers a minimum on every input remains open.
 
+Using the children's shortest vectors as new inputs permits \(O(\log n\,\log^\ast n)\) adaptive rounds in the target time, including initialization. A degree-16 replay reaches the original minimum in the second round. [Adaptive search and its remaining coverage condition](ADAPTIVE_AGREEMENT_SEARCH.md)
+
 ## Computing children from local agreement
 
 Let \(n\ge4\) be a power of two, \(K=\mathbb Q(\zeta_{2n})\), \(R=\mathbb Z[\zeta_{2n}]\), and \(p=1\bmod 2n\) a prime. The original ideal is \(P=(p,X-\omega)\) with \(\omega\) of order \(2n\). The automorphism \(\sigma(\zeta)=\zeta^5\) has order \(m=n/2\), fixed field \(\mathbb Q(i)\), and two cycles on the primitive roots modulo \(p\). A window of length \(W\le m\) at \(\rho\) consists of \(\rho,\rho^5,\ldots,\rho^{5^{W-1}}\). Reduction of \(\sigma^j u\) at \(\rho\) gives the value of \(u\) at position \(j\).
