@@ -31,6 +31,19 @@ python3 experiments/quantile_join.py
 python3 experiments/weighted_graph_strip.py
 ~~~
 
+The pairing-search replay compares complete bounded sets and minima with
+independent rational enumeration. It constructs the dual probes of the
+degree-four even-sum lattice from the input and recovers all 24 shortest
+vectors. The optional index-17 check certifies squared minimum five by
+exhausting the ball through four and exhibiting a vector at five.
+Lean checks the signed squared-distance decrease and the depth bound.
+
+~~~sh
+python3 experiments/pairing_search.py
+python3 experiments/pairing_search.py --index17-chain
+python3 lean/check.py PairingSearch.lean
+~~~
+
 There are two separate Lean setups. The files in `lean/` were checked
 with Lean 4.35.0 and mathlib commit
 `56a005855ea17e0b0958f73ec801ae140b0a1679` (`v4.35.0`). The original
