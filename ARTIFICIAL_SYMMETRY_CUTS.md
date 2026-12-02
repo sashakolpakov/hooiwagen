@@ -88,3 +88,55 @@ To prove this, decompose $A=M_a+M_b\sigma$ over $F=\mathbb Q(\eta)$, where $M_c$
 Every nonzero integral $r\in I(\sigma I)^{-1}$ belongs to $I$, because the primes $I,\sigma I$ are distinct. It has $q(r)\ge4$. A nonintegral $r$ belongs to $(\sigma I)^{-1}$, carried isometrically to the coefficient dual $I^*=(\bar I)^{-1}$ by $\sigma$ and conjugation. The exact native dual replay gives least nonintegral squared length $249571/67073>3$. If both $a,b$ are nonzero, this proves $4(q(a)+q(b))>1+3$. For a pure multiplication $a\in R$; for a pure semilinear map $b\in I(\sigma I)^{-1}$. In either case the required inequality follows, and these pure maps are invertible over the field when nonzero. [Exact dual computation](experiments/native_cofactor.py)
 
 Thus the comparison cuts can expose a minimum even on an instance where their convex relaxation retains a fractional point at every positive energy scale. An ellipsoid-style total bound needs a way to exploit integrality or a different source of cuts and a quantitative bound on the remaining search. The Lean check verifies the scalar energy inequalities and extraction from one split or a positively weighted family of paired projections. The arithmetic construction, general certificate (1), and trace obstruction are proved above. [Lean proof](lean/ArtificialSymmetryCut.lean)
+
+## An integer cut that removes the surviving point
+
+Fix a native prime and an integer energy $1\le E<p$. Write $m=n/2$, $d=m-1$. A vector $f=\sum_i x_i\zeta^i\in I$ of squared length $E$ has an integral autocorrelation profile
+
+$$
+f\bar f=E+\sum_{j=1}^{d} c_j(\zeta^j+\zeta^{-j}).
+$$
+
+This profile is unchanged by every scalar root rotation of $f$. The coordinate $c_j$ equals $\langle x,J^j x\rangle$ and is linear in $X=xx^{\mathsf T}$. The half-turn pair at $j=m$ contributes zero. Expanding the other pairs, folding their indices and evaluating at $\omega$ gives
+
+$$
+\sum_j|c_j|\le \sum_{i<k}|x_ix_k|
+\le (E^2-E)/2,\qquad E+\sum_j s_jc_j=0\bmod p,\qquad
+s_j=\omega^j+\omega^{-j}\bmod p .
+\tag{2}
+$$
+
+Here $\sum_i|x_i|\le E$ uses integer coefficients. The fractional matrix $X=E I_n/n$ has profile $c=0$ and fails (2) at every such energy.
+
+**Separation procedure.** Write $[a]_p$ for the representative of $a$ in $[-(p-1)/2,(p-1)/2]$. At a rational trial profile $z\in\mathbb R^d$, round to the nearest integer vector $r$. In polynomial bit time one of the following happens.
+
+1. If $\|z-r\|_1\ge1/4$, take the signs of the coordinate errors, accumulating terms until the sum of their absolute values first reaches $1/4$. This produces a signed coordinate sum $L$ whose value on every genuine profile is integral and whose value at $z$ lies at distance at least $1/4$ from the integers. The last term adds at most $1/2$. Its normal has Euclidean norm at most $\sqrt d$.
+2. If $\|z-r\|_1<1/4$ and $e=E+\sum_js_jr_j\ne0\bmod p$, compute $t$ with $te=(p-1)/2\bmod p$. Use the affine functional
+
+   $$
+   L(c)=\frac{[t]_p E+\sum_j[t s_j]_p c_j}{p}.
+   $$
+
+   Its value is integral at every genuine profile. At $r$ the fractional part is $(p-1)/(2p)$. Moving to $z$ changes the value by less than $1/8$. Thus its distance to the integers at $z$ exceeds $5/24$, and the normal has norm at most $\sqrt d/2$.
+3. Otherwise $r$ satisfies the congruence and lies within $\ell_1$ distance $1/4$ of $z$. It is an explicit candidate profile. Positivity, the energy bounds and realization as $f\bar f$ for $f\in I$ still matter.
+
+In the first two cases, put $k=\lfloor L(z)\rfloor$. Keep the two branches $L(c)\le k$ and $L(c)\ge k+1$. Together they retain all genuine profiles. The distance from the trial to **either** branch is at least $1/(4\sqrt d)$, uniformly in $p$. For a Euclidean search ball centered at the trial, moving each child center perpendicularly to its bounding hyperplane reduces its squared enclosing radius by at least $1/(16d)$, by Pythagoras. This is a per-child progress bound. Both children can survive.
+
+The same split gives a single halfspace after introducing $Y=cc^{\mathsf T}$. Expand $(L(c)-k)(L(c)-k-1)\ge0$ and replace the quadratic entries by $Y_{ij}$. This inequality holds at every integral profile and is strictly violated at $(z,zz^{\mathsf T})$. If $L(c)=\lambda+v^{\mathsf T}c$ and $\theta=L(z)-k$, a general lifted trial $(z,Y)$ passes precisely when $v^{\mathsf T}(Y-zz^{\mathsf T})v\ge\theta(1-\theta)$. This identifies the extra variance a fractional trial can use to survive. [Formal consecutive-integer and variance inequalities](lean/ArtificialSymmetryCut.lean)
+
+**Certificate for the degree-64 example.** Form $A=\{0\}\cup\{\pm s_j:1\le j\le31\}$ in $\mathbb F_{67073}$. At $E=1,2,3$, the bound in (2) is at most three, so any valid profile would imply $-E\in A+A+A$. The exact replay finds $|A|=63$, $|A+A|=1957$, and $(A+A)\cap(-E-A)=\varnothing$ for each of the three targets. Together with the artificial split's length-four witness this certifies optimality directly from the prime congruence. This lower bound uses a pair-sum table and three lookup passes. It requires no list of original lattice vectors.
+
+At a growing energy $E$, the direct sumset certificate has word length up to $E(E-1)/2$. The two-sided separation procedure also leaves the total number of surviving branches and the cost of realizing a candidate profile open. Thus the integer cut fixes the specific fractional-point obstruction while the unrestricted runtime remains unresolved. [Exact replay](experiments/artificial_symmetry_cuts.py)
+
+### Constructing the cut for general input lattices
+
+The separation step works for any nonempty affine lattice $w+\Lambda\subseteq\mathbb Z^d$ supplied by integer generators, including lower-dimensional ones. In case 2 above, Smith reduction finds a row $u$ for which $g=u(r-w)$ violates the corresponding cyclic condition. If the invariant factor is $s>0$, the order of $g\bmod s$ is $h=s/\gcd(g,s)\ge2$. Solve for $k$ with $kg/s=\lfloor h/2\rfloor/h\bmod1$. Center each coefficient of $ku/s$ modulo one to obtain a row $a$ with $|a_j|\le1/2$. Then $a(c-w)$ is integral for every $c\in w+\Lambda$ and has distance at least $1/3$ from the integers at $r$. If the failing Smith row calls for equality and $g\ne0$, centering $u/(2|g|)$ gives distance $1/2$ instead. The same perturbation proof and per-child radius bound apply. No prime factorization is required.
+
+For example, start with the actual lattice basis and the input Gram and scalar-action matrices $G,J$ in integer dimension $D$. An orbit of a vector has the invariant matrix profile
+
+$$
+C(x)=\sum_{k=0}^{n-1}J^kxx^{\mathsf T}(J^k)^{\mathsf T},
+\qquad \operatorname{tr}(GC(x))=nq(x).
+$$
+
+Use the upper triangular entries as integer coordinates. The exact integer span of the profiles is generated by $C(e_i)$ and $C(e_i+e_j)-C(e_i)-C(e_j)$ for $i<j$, by quadratic expansion in this basis. Intersect the span with the shell equation $\operatorname{tr}(GC)=nE$ using integer linear algebra, clearing denominators when needed. The intersection is empty or gives the required $w+\Lambda$. There are polynomially many generators, and computing $J^k$ for $k<n$ uses polynomial bit lengths in the original input. A description as a free ring module is unnecessary. This implements the separation step for arbitrary invariant metrics. Membership in the generated affine lattice is a necessary condition for realization by a vector on the shell.

@@ -93,10 +93,23 @@ theorem shortest_projection_pool {V ι : Type*} [AddCommGroup V] [Fintype ι]
     (show 0 < ∑ j, w j by rw [hsum]; exact zero_lt_one)
   exact ⟨htie, i, hi, p i x, (hmixed i).1, hproj i x, (htie i hi).1⟩
 
+/-- An integer lies on or outside the interval between consecutive integers. -/
+theorem consecutive_integer_product (z k : ℤ) : 0 ≤ (z - k) * (z - k - 1) := by
+  by_cases h : z ≤ k
+  · exact mul_nonneg_of_nonpos_of_nonpos (by omega) (by omega)
+  · exact mul_nonneg (by omega) (by omega)
+
+/-- The lifted consecutive-integer inequality gives a lower bound on variance. -/
+theorem variance_lower_bound {v frac : ℝ} (h : 0 ≤ v + frac * (frac - 1)) :
+    frac * (1 - frac) ≤ v := by
+  linarith
+
 #print axioms shortest_phase_cut
 #print axioms split_energy_bound
 #print axioms min_summand_le
 #print axioms split_pure_iff
 #print axioms shortest_projection_pool
+#print axioms consecutive_integer_product
+#print axioms variance_lower_bound
 
 end Rumor.ArtificialSymmetryCut

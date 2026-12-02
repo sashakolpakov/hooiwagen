@@ -8,6 +8,7 @@ This is a finite replay, not a uniform descent or runtime theorem.
 
 from fractions import Fraction
 import json
+from math import comb
 from time import perf_counter
 
 from flint import fmpz_mat
@@ -93,6 +94,72 @@ def sparse(vector):
     return [[index, value] for index, value in enumerate(vector) if value]
 
 
+def correlation_certificate(anchor, prime, root):
+    """Exact necessary profile condition; MITM covers a superset of profiles."""
+    degree = len(anchor)
+    dimension = degree // 2 - 1
+    generators = tuple((pow(root, index, prime) +
+                        pow(root, -index, prime)) % prime
+                       for index in range(1, degree // 2))
+    signed = {0} | {sign * value % prime for value in generators
+                    for sign in (-1, 1)}
+    pair_sums = {(first + second) % prime
+                 for first in signed for second in signed}
+    assert len(signed) == 63 and len(pair_sums) == 1957
+    covered = []
+    for value in (1, 2, 3):
+        radius = value * (value - 1) // 2
+        assert radius <= 3
+        # Zero padding makes every integer profile of l1 norm <=3 a
+        # three-step sum. This also tests infeasible extra profiles.
+        assert not pair_sums.intersection(
+            {(-value - step) % prime for step in signed})
+        count = sum(2 ** support * comb(dimension, support) *
+                    comb(radius, support)
+                    for support in range(min(dimension, radius) + 1))
+        covered.append({"energy": value, "l1_radius": radius,
+                        "integer_profiles_covered": count})
+    assert [entry["integer_profiles_covered"] for entry in covered] == [1, 63, 41727]
+
+    value = energy(anchor)
+    polarization = native.multiply(anchor, native.conjugate(anchor))
+    profile = polarization[1:degree // 2]
+    assert polarization[0] == value and polarization[degree // 2] == 0
+    assert all(polarization[degree - index] == -polarization[index]
+               for index in range(1, degree // 2))
+    profile_l1 = sum(abs(coefficient) for coefficient in profile)
+    assert profile_l1 <= value * (value - 1) // 2
+    syndrome = value + sum(step * coefficient for step, coefficient
+                           in zip(generators, profile))
+    assert syndrome % prime == native.evaluate(polarization, root, prime) == 0
+
+    # An integer row on feasible profiles, chosen to put c=0 at the
+    # midpoint modulo one. The isotropic center is therefore cut off.
+    assert value % prime != 0
+    multiplier = ((prime - 1) // 2 * pow(value, -1, prime)) % prime
+    def centered(residue):
+        return (residue + prime // 2) % prime - prime // 2
+
+    center_row = Fraction(centered(multiplier) * value, prime)
+    center_fraction = center_row - center_row.numerator // center_row.denominator
+    actual_row = center_row + Fraction(sum(
+        centered(multiplier * step) * coefficient
+        for step, coefficient in zip(generators, profile)), prime)
+    assert center_fraction == Fraction(prime - 1, 2 * prime)
+    assert actual_row.denominator == 1
+    return {"profile_dimension": dimension, "signed_generators_including_zero": len(signed),
+            "two_sum_size": len(pair_sums), "lower_energy_profiles_covered": covered,
+            "lower_energy_congruence_hits": 0,
+            "anchor_energy": value,
+            "anchor_profile": [[index + 1, coefficient]
+                               for index, coefficient in enumerate(profile) if coefficient],
+            "anchor_profile_l1": profile_l1, "anchor_congruence_residue": 0,
+            "midpoint_multiplier": multiplier,
+            "isotropic_center_fractional_part": str(center_fraction),
+            "actual_profile_row_integer": actual_row.numerator,
+            "isotropic_center_excluded": True}
+
+
 def main():
     started = perf_counter()
     degree, prime, root = native.DEGREE, native.PRIME, native.ROOT
@@ -148,6 +215,7 @@ def main():
     # Below energy four, every nonzero integer vector has signed-unit
     # coefficients. These complete rotation-normalized shells suffice.
     assert energy(anchor) == 4
+    correlation = correlation_certificate(anchor, prime, root)
     print(json.dumps({
         "status": "PASS", "degree": degree, "prime": prime, "root": root,
         "child_root": child_root,
@@ -162,6 +230,7 @@ def main():
         "descent": trace, "first_projector_phase_scan": phase_result,
         "minimum_squared_norm": 4,
         "lower_shells_checked_completely": [1, 2, 3],
+        "correlation_certificate": correlation,
         "elapsed_seconds": round(perf_counter() - started, 4),
         "scope": "one input-only two-projector replay; no uniform hitting bound",
     }, indent=2))

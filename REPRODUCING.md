@@ -55,7 +55,7 @@ python3 experiments/native_cofactor.py
 python3 lean/check.py CrossPairRecovery.lean
 ~~~
 
-With python-flint 0.9.0 installed, the artificial-split replay constructs two child lifts from the same prime and root, verifies both strict decreases, and exhausts the lower shells. The Lean check covers the energy comparison and extraction from a certified family of splits.
+With python-flint 0.9.0 installed, the artificial-split replay constructs two child lifts from the same prime and root and verifies both strict decreases. It also certifies the three empty lower shells using the modular autocorrelation test and checks the cut at the fractional center. The Lean check covers energy comparison, extraction from a certified family of splits, and the scalar consecutive-integer inequality.
 
 ~~~sh
 python3 experiments/artificial_symmetry_cuts.py
