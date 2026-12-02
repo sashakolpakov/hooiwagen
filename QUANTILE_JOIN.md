@@ -18,6 +18,7 @@ vector with probability at least $1-2^{-\lambda}$, using
 Here $S$ is the input bit length. Lists, circuit construction and data
 movement are included; no QRAM or unit-cost indexed memory is assumed.
 Every returned vector is checked for integrality, congruence and energy.
+The two-level construction uses this rank circuit for shorter intermediate lists and improves the gate exponent to .14086. [Two-level search](NESTED_INTERVAL_JOIN.md)
 The possible error is missing the first feasible energy, not a false
 congruence test. This remains an exponential algorithm for this native
 prime family, not a quasipolynomial algorithm for general modules.

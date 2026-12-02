@@ -12,6 +12,6 @@ An exact support solver handles $H\equiv H_0\pmod{Q/t}$ with $H_0$ in a degree-$
 
 Typical rank-one prime ideals require $\Omega(n/\log n)$ real coefficient support under **every scalar-equivariant coefficient isometry** into signed $n$-cycles, including extensions and multiple copies. [Orbit-profile rigidity](ORBIT_PROFILE_RIGIDITY.md)
 
-For the native single-prime family $p=2^{n/4+O(1)}$, bounded-error exact quantum search uses $2^{(.15320+o(1))n}$ gates without QRAM. [Quantile join](QUANTILE_JOIN.md)
+For a single split prime $2^{n/4}\le p<2^{n/4+1}$ in the coefficient metric, a two-level search returns an exact shortest vector with bounded error in $2^{(.14086+o(1))n}$ quantum gates and $2^{(.10314+o(1))n}$ space, up to polynomial input and confidence factors. The search enforces the full prime congruence. On a dense family in this range, every cut label passes the exact projected energy test in any $o(n)$ joint coordinates at the even/odd split. [Two-level search](NESTED_INTERVAL_JOIN.md) · [Projection bound](JOINT_PROJECTION_BOUND.md)
 
 Lean checks selected algebraic, energy and transport lemmas; mathematical notes and finite replays state their separate scopes. [Reproduction](REPRODUCING.md) · [Research map](RESEARCH.md) · [Released theorem scope](PUBLISHED_BOUNDARY.md)

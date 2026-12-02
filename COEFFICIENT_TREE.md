@@ -247,3 +247,5 @@ chart. Both estimates apply to the same polynomial-height data. The
 [two-residual graph test](CONDUCTOR_GRAPH.md) nevertheless solves this
 family in polynomial time. A uniform quasipolynomial proof needs an
 effective treatment of the inputs on which that test also fails.
+
+Suffix energy tests can retain the exact additive congruence and enumerate only the surviving labels. Their width has a direct bound for radix inputs. On dense split-prime inputs, every label at the even/odd cut survives low-dimensional projected energy tests. [Filtered search](JOINT_SYNDROME_SEARCH.md) · [Dimension bound](JOINT_PROJECTION_BOUND.md)
