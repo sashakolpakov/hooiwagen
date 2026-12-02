@@ -2,6 +2,8 @@
 
 Research toward quasipolynomial quantum **worst-case exact Euclidean SVP** for integral, fixed-rank modules over power-of-two cyclotomic rings, including nonfree modules and arbitrary invariant metrics. **The full uniform algorithm remains unproved.**
 
+On the large split-prime scale, logarithmically many correct modular ratios on a long Galois orbit suffice to recover an exact minimum in quasipolynomial time from supplied polynomial-size lists. A separate interpolation algorithm processes denser lists without guessing which entries are correct. The open step is to produce lists with enough agreement from the original lattice. [Projective residue descent](PROJECTIVE_RESIDUE_DESCENT.md) · [Simultaneous interpolation](DENSE_PROJECTIVE_PRICING.md)
+
 Every input reduces to a free dyadic graph at the same conductor and twice the rank. Exact scalar folds remove modulus factors; controlling total recursive cost remains open. [Graph reduction](DYADIC_GRAPH_LIFT.md) · [Scalar folds](CYCLOTOMIC_SIMILITUDE.md)
 
 At rank one, a chain of detected conductor isometries gives polynomial-time exact search. Artificial splits also give safe cuts when the isometry test fails. Counting nonzero integral child vectors certifies a single half-degree child on a growing family whose metric fails the isometry test at every level. The resulting exact search takes polynomial time. [Exact fold](CONDUCTOR_FOLD.md) · [Artificial splits](ARTIFICIAL_SYMMETRY_CUTS.md) · [Integral child certificate](INTEGRAL_ROW_FOLD.md)
