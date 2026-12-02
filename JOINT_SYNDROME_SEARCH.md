@@ -131,7 +131,11 @@ It is monotone. An upper bound $U=\min_i\operatorname{ord}(g_i)^2$ has polynomia
 
 All arithmetic, subgroup tests, stored witnesses and integer-program bounds have polynomial bit length in the input and $\log U$. The exact replay checks the sparse cyclic envelope and its finite output cap; it does not implement the general bounded-dimensional integer algorithm. [Sparse-transform replay](experiments/joint_syndrome_sparse.py)
 
-For a native split prime, $G=\mathbb F_p$. Exact suffix membership alone remains uninformative until the last coordinate, because every remaining nonzero generator spans $G$. Character energy tests add input-dependent pruning. In even-coordinates-first order their width is exponential on a dense prime family when the number of characters at each stage is sublinear. [Joint projection bound](JOINT_PROJECTION_BOUND.md) For a dense metric, first use a proved coefficient reduction; dropping cross terms is not justified. [Exact coefficient reduction](COEFFICIENT_REDUCTION.md)
+For a native split prime, $G=\mathbb F_p$. Until the last coordinate, every remaining nonzero generator spans the entire residue group. On a dense family, exponentially many prefixes survive even if each prefix chooses its next coordinate and tests a subexponential number of centered projections of sublinear trace. The bound allows a common integer suffix witnessing all these tests. [Adaptive width bound](JOINT_PROJECTION_BOUND.md#adaptive-coordinate-orders-and-prefix-dependent-tests)
+
+Using the full remaining energy changes the result on the degree-64 fixture with $p=67073$ and $\omega=1266$. At its squared minimum of four, the largest number of surviving states is 112 in natural order and 128 in even–odd order. Each run computed 4,359,745 suffix-table entries. The exact squared-distance transform recovers a shortest vector and the count of 128 minimizers. Its $O(np)$ computation still pays for the numerical modulus. [Exact suffix replay](experiments/joint_suffix_width.py)
+
+For a dense metric first apply the [exact coefficient reduction](COEFFICIENT_REDUCTION.md).
 
 ## A proved radix family
 
@@ -199,4 +203,4 @@ Indeed $(I-J)y\ne0$ and its coefficient sum is even, so its integer squared norm
 
 The degree-64 replay at $a=8$ gives minimum 65 with a maximum of six retained states. There are at least $2^{32}$ distinct raw midpoint labels from binary prefixes. The replay also compares every affine target of the degree-four, modulus-17 example with exhaustive search. [Radix replay](experiments/joint_syndrome_radix.py)
 
-For the benchmark $D=n$, $2^{n/4}\le p<2^{n/4+1}$, every integer representative $a$ of a root of order $2n$ has $|a|\ge2$. Hence $(a^n+1)/p>2^{3n/4-1}$. Even the best choice among the conjugate roots leaves the numerical bound (12) exponential there. In even-coordinates-first order, an exponential number of labels actually survive the low-dimensional energy tests on a dense family. [Joint projection bound](JOINT_PROJECTION_BOUND.md)
+For the benchmark $D=n$, $2^{n/4}\le p<2^{n/4+1}$, every integer representative $a$ of a root of order $2n$ has $|a|\ge2$. Hence $(a^n+1)/p>2^{3n/4-1}$. Even the best choice among the conjugate roots leaves the numerical bound (12) exponential there. Even adaptive coordinate orders retain exponentially many labels under the centered low-trace tests on a dense family. [Joint projection bound](JOINT_PROJECTION_BOUND.md)

@@ -4,6 +4,8 @@ Let $n\ge4$ be a power of two, $K=\mathbb Q(\zeta_{2n})$, $F=\mathbb Q(\eta)$ wi
 
 **Theorem.** There is a deterministic polynomial-time test for an integral isometry of $I$ inducing $\sigma$. On success it constructs a rank-one $S$-lattice $C\subset I$ with $\mu(C)=\mu(I)$. On a chain of successful tests down to degree two, this gives a deterministic polynomial-time exact SVP algorithm for every metric height and polarization slack.
 
+A single generator test also recognizes a whole chain to the Gaussian field. If only a larger ideal has the symmetry, the number of its cosets modulo the input ideal bounds how many blocks a shortest original vector needs. The support cut and the exact search both retain original ideal membership. [Recognizing the tower and using artificial symmetry](ISOMETRY_TOWER_RECOGNITION.md)
+
 ## Recognizing the edge
 
 Put $P=\alpha I\bar I$. Check $\sigma P=P$. In that case $D=I/(\sigma I)$ satisfies $D\bar D=wR$ for the totally positive $w=\sigma\alpha/\alpha$. The prescribed-generator test decides whether $(c)=D$, $c\bar c=w$, and constructs $c$ on success. These conditions are necessary and sufficient for $T=c\sigma$ to preserve $I$ and its metric. Every $\sigma$-semilinear map at rank one has this form. [Lenstra and Silverberg, Theorem 1.3](https://arxiv.org/pdf/1706.07373)
