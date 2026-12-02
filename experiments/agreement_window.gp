@@ -28,8 +28,9 @@ window_basis(n, p, omega, features, offsets) = {
 
 \\ Enumerate an exact rational Gram-Schmidt ellipsoid. At a leaf all entries
 \\ of the physical vector are integers. The initial cap can be any integer.
-window_visit(basis, upper, diag, i, coeffs, spent, best) = {
+window_visit(basis, upper, diag, i, coeffs, spent, best, {outside=0}) = {
   if(i == 0,
+    if(type(outside)=="t_MAT" && norml2(outside*coeffs~)==0,return(best));
     if(spent > 0 && spent < best[1], return([spent, [basis*coeffs~]]));
     if(spent > 0 && spent == best[1], return([spent, concat(best[2],[basis*coeffs~])]));
     return(best)
@@ -41,16 +42,22 @@ window_visit(basis, upper, diag, i, coeffs, spent, best) = {
   my(radius = sqrtint(floor(remaining*den^2)));
   for(t = ceil((-radius-num)/den), floor((radius-num)/den),
     coeffs[i] = t;
-    best = window_visit(basis,upper,diag,i-1,coeffs,spent+diag[i]*(t+offset)^2,best);
+    best = window_visit(basis,upper,diag,i-1,coeffs,spent+diag[i]*(t+offset)^2,best,outside);
   );
   return(best);
 };
 
-window_shortest(basis, cap) = {
+window_shortest(basis, cap, {annihilator=0}) = {
   my(d = matsize(basis)[2]);
   if(d == 0, return([cap+1, []]));
   my(gram = basis~*basis, v = qfgaussred(gram,1));
-  my(result = window_visit(basis,v[1],v[2],d,vector(d),0,[min(cap,gram[1,1]),[]]));
+  my(bound=min(cap,gram[1,1]),outside=0);
+  if(type(annihilator)=="t_MAT",
+    outside=annihilator*basis;
+    if(matrank(outside)==0,return([cap+1,[]]));
+    bound=cap;
+  );
+  my(result = window_visit(basis,v[1],v[2],d,vector(d),0,[bound,[]],outside));
   if(!#result[2], return([cap+1, []]));
   foreach(result[2],word,if(result[1]!=word~*word,error("energy verification failed")));
   return(result);

@@ -57,6 +57,13 @@ def main():
     assert bucket_rate > Q(".004299") and dimension_rate_upper(cap_rho) < Q(".004293")
     assert dimension_rate_upper(fiber_rho) < Q(".000576")
 
+    # RELEVANT_AGREEMENT_CLOSURE.md counts relevant words below 1.99 times the minimum.
+    theta_arg = Q(1, 57)
+    theta_cap = 1 + 2 * theta_arg + 2 * theta_arg**4 / (1 - theta_arg**5)
+    assert theta_cap**1000 * 57**34 < 2**249
+    assert bucket_rate - dimension_rate_upper(cap_rho) > Q(".000006")
+    assert b < Q("1.99") * Q(".034")
+
     # A finite check, with the worst allowed prime upper bound 2^(n/4+1).
     n = 2**42
     r = ceil(a*n)
