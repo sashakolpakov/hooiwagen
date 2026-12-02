@@ -4,6 +4,8 @@ Research toward quasipolynomial quantum **worst-case exact Euclidean SVP** for i
 
 Every input reduces to a free dyadic graph at the same conductor and twice the rank. Exact scalar folds remove modulus factors; controlling total recursive cost remains open. [Graph reduction](DYADIC_GRAPH_LIFT.md) · [Scalar folds](CYCLOTOMIC_SIMILITUDE.md)
 
+At rank one, a chain of detected conductor isometries gives polynomial-time exact search. Artificial splits also give safe cuts when the isometry test fails. A matrix certificate identifies families of half-degree children that suffice for exact search. [Exact fold](CONDUCTOR_FOLD.md) · [Artificial splits](ARTIFICIAL_SYMMETRY_CUTS.md)
+
 A deterministic exact search constructs dual probes down the coefficient tower. It takes $n^{O_r(1+\Gamma)}\operatorname{poly}(S)$ time, where $\Gamma$ is the largest product of adjacent squared frame radii. The algorithm tests any proposed bound on $\Gamma$ from the input. [Pairing search](PAIRING_SEARCH.md)
 
 An exact support solver handles $H\equiv H_0\pmod{Q/t}$ with $H_0$ in a degree-$m$ subfield. At fixed rank, polylogarithmic $m,t$ give total quasipolynomial cost, without enumerating the residues. For $H=I+MP$ and $Q=M^2$, searching the difference $(e-x)/M$ gives polynomial total time for scalar $P$, including dense witnesses. [Block support](BLOCK_SUPPORT_SEARCH.md) · [Difference search](WEIGHTED_GRAPH_STRIP.md)
