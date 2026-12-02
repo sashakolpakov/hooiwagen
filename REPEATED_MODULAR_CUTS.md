@@ -50,6 +50,8 @@ This covers all regular trajectories through the chosen trees and companions. At
 
 An input-computable menu of \(n^{O(1)}\) choices per level adds \(n^{O(k)}\) paths. All depth-two trees together can exceed this menu size. With \(k=O(\log^\ast n)\) the total work for the specified menus is \(n^{O(\log^\ast n)}\operatorname{poly}(S)\), including all their intermediate scalar choices. A uniform solver would need a way to choose menus of this size that reach a minimum on every input.
 
+A [search using local agreement](AGREEMENT_WINDOW_SEARCH.md) covers every leaf assignment when there are at most two parents per update and the chosen starting words have small integral features. It also proves that the HNF rows alone cannot supply short-path coverage on most native primes.
+
 ## An instance requiring a change of tree
 
 There are explicit polynomial menus on every input prime. The rows \(X^j-\operatorname{center}(\omega^j)\), for odd \(1\le j<n\), vanish at \(\omega\) and nowhere else modulo \(p\): raising to \(j\) permutes the \(2n\)-th roots. They supply regular anchors at polynomial bit cost, irrespective of their integer energy. For one possible menu choose a root \(b\), a second root \(v\) joined to \(b\), and a threshold among the integer residues of the roots. Attach each remaining vertex other than \(\omega\) to \(b\) or \(v\) according to which side of the threshold it occupies. These \(O(n^3)\) trees all have depth at most two and can use the numerical prime data. The iteration theorem gives a total runtime for this particular menu. It does not establish how often it reaches a minimum.
