@@ -2,7 +2,7 @@
 
 Research toward quasipolynomial quantum **worst-case exact Euclidean SVP** for integral, fixed-rank modules over power-of-two cyclotomic rings, including nonfree modules and arbitrary invariant metrics. **The full uniform algorithm remains unproved.**
 
-On the large split-prime scale, logarithmically many correct modular ratios on a long Galois orbit suffice to recover an exact minimum in quasipolynomial time from supplied polynomial-size lists. A separate interpolation algorithm processes denser lists without guessing which entries are correct. The open step is to produce lists with enough agreement from the original lattice. [Projective residue descent](PROJECTIVE_RESIDUE_DESCENT.md) · [Simultaneous interpolation](DENSE_PROJECTIVE_PRICING.md)
+On the large split-prime scale, logarithmically many correct modular ratios on a long Galois orbit suffice to recover an exact minimum in quasipolynomial time from supplied polynomial-size lists. A separate interpolation algorithm processes denser lists without guessing which entries are correct. One can also search unknown linear combinations of predictor pairs, even with different coefficients on different short Galois windows. Producing predictions with enough agreement from the original lattice remains open. [Projective residue descent](PROJECTIVE_RESIDUE_DESCENT.md) · [Simultaneous interpolation](DENSE_PROJECTIVE_PRICING.md) · [Common predictor search](COMMON_PROJECTIVE_PREDICTOR.md)
 
 Every input reduces to a free dyadic graph at the same conductor and twice the rank. Exact scalar folds remove modulus factors; controlling total recursive cost remains open. [Graph reduction](DYADIC_GRAPH_LIFT.md) · [Scalar folds](CYCLOTOMIC_SIMILITUDE.md)
 
