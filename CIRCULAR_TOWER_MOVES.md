@@ -38,3 +38,5 @@ At the degree-32 fixture, all powers of one binomial per half still gave price 1
  x=(1-Y^3)+Y^9(1-Y^3),\qquad y=(i-1)-(1+i)Y^6,\qquad i=Y^8 .
 \]
 Thus the update contains a global minimum even on the smaller parent collection that failed the one-generator search. The decomposition proves inclusion. The replay found the word by the separate binomial-product search and verified the global lower bound. [Degree-32 replay](experiments/multiplicative_gaussian_replay.py)
+
+Odd prime valuations also identify moves with unknown integer coefficients. For one coefficient pair this covers arbitrary signed powers. A degree-eight replay finds a global minimum outside every direction accessible by the dyadic moves from the same anchors. [Unknown binomial amplitudes](ODD_PRIME_TOWER_MOVES.md)
