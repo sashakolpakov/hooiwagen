@@ -100,6 +100,34 @@ To cover all \(p\) residues, take \(H'=2^{\lceil\log_2(p+1)\rceil}\) and \(K'=K(
 \]
 with this tag taken from the recovered physical word. Decode the enlarged square grid and then require its returned index to be \((g,0)\). Uniqueness for the whole grid makes a tag mismatch a certificate of emptiness for the tagged query. Thus the operation tests all possible odd-child residues simultaneously. It still needs a translation \(t\) for which the stated inequality holds.
 
+## Excluding regions of translations
+
+There is a cut around each proposed odd component \(b_0\in S\), even when its complex coordinate is large. Write \(A=\sqrt{mB}\), \(C_0=(\sqrt B+\sqrt{q(b_0)})^2\), and \(V=A+\sqrt6H+1/K\), using the parameters of the grid being tested. Every hit satisfies \(|\tau(wb)-t|\le V\). For \(b\ne b_0\), the nonzero integral element \(b-b_0\) has absolute field norm at least one and energy at most \(C_0\). Arithmetic–geometric mean at the other \(m-2\) embeddings gives
+\[
+       |\tau(b-b_0)|\ \ge\ \left(\frac{m-2}{m C_0}\right)^{(m-2)/4}.
+\]
+Set \(S_0=|\tau w|[(m-2)/(m C_0)]^{(m-2)/4}\). Within \(|t-\tau(wb_0)|< S_0-V\), only \(b=b_0\) can occur. The open annulus
+\[
+                     V<|t-\tau(wb_0)|< S_0-V
+\]
+is empty whenever \(S_0>2V\). In the inner disk of this nonempty-annulus regime, a word through the cap must solve the lower-field affine condition \(a(\omega^2)=-\omega b_0(\omega^2)\bmod p\) with \(q(a)\le B-q(b_0)\). The cut can be repeated at another proposed child. Each such cut can isolate one child while leaving many other child components possible. Its cost does not control how many children must be proposed.
+
+A second certificate checks a whole diamond of translations against all Gaussian rational approximants at once. Put \(L=K^{1/m}/\sqrt{m+3H^2}\) and assume \((1+\epsilon)^2 B<(1-2/m)p\). Supply a rational complex center \(t\) and an \(\ell_1\)-radius \(r\ge0\). For \(D\ge1\) and \(T=P+iQ_0\) with integer \(P,Q_0\), define
+\[
+   C(D,T)=\left(\tfrac54\lceil\sqrt B\rceil+2+Kr\right)D
+            +|P|+|Q_0|+K\|Dt-T\|_1 .
+\]
+If \(C(D,T)<L\), **no translation in the diamond can return an affordable nonzero word**. Represent \(T\) in \(\mathbb Z[i]\subset S\) at the chosen place. At any hit, \((Dz-T,DJ)\) has graph length at most \(C(D,T)\) on the ambient \(S\oplus\mathbb Z[i]\). The good-place length of \(z\) is at most \((1+\epsilon)\sqrt B\), the two normalized indices have joint length at most \(\sqrt2\), and the weighted disk error is at most one. Translation contributes at most \(|T|+K\|Dt-T\|_1+KDr\) by the triangle inequality. The separation bound \(L\) also holds on this ambient module. Hence \(J=0\) and \(z=T/D\). Since \(z\in Q\cap\mathbb Q(i)\), it is a Gaussian integer and \(p\) divides its Gaussian norm. The good-place energy of a nonzero such \(z\) is at least \((1-2/m)p\). The zero fiber contains only zero at this cap.
+
+The best certificate of this form is computable in polynomial bit time. Allow signed \(D\) and find a shortest nonzero vector in the one-norm of the rational rank-three lattice with coordinates
+\[
+ ((\tfrac54\lceil\sqrt B\rceil+2+Kr)D,\ P,\ Q_0,\
+             K(D\operatorname{Re}t-P),\ K(D\operatorname{Im}t-Q_0)).
+\]
+A vector below the strict cutoff has \(D\ne0\), since \(K>L\). Clear denominators, reduce the three rows by LLL, and enumerate through the first reduced vector's one-norm. There are a constant number of branches in rank three. The Euclidean search radius is at most \(\sqrt5\) times the first row length, and each Gram–Schmidt length is at least one third of that length. Orienting the sign of \(D\) recovers the certificate. Enlarging \(r\) gives a monotone test for how far a cut extends.
+
+For \(r=0\) the excluded translations lie within distance \(L/(KD)\) of \(T/D\), with \(D\le L\) and \(|T|<L\). For \(L\ge1\) there are at most \((2L+1)^2\) possible numerators, so the union has area \(O(L^4/K^2)\) by summing \(D^{-2}\). Thus the diamond certificates can eliminate many low-height candidate translations while occupying little area. A uniform covering argument would need information about which translations contain actual shortest words.
+
 ## Replay
 
 The exact fiber decoder recovered all 16 nonzero words through energy four at \((n,p,\omega)=(8,97,8)\) and all 352 through energy four at \((16,97,19)\). The second experiment used the conjugate pair represented by place three. Each case also checked an empty fiber and the zero fiber. [Point decoder](experiments/archimedean_conductor_shear.py)
@@ -110,3 +138,7 @@ An exactly orthogonal half-degree change of coordinates on the native split-prim
 
 
 The square-grid replay recovered all 80 positive test words at hidden nonzero grid indices and rejected the 80 shifted grids. At degree eight the residue-indexed version covered 97 possible residues per query. It recovered all 16 test words and rejected all 16 queries with the wrong multiplier. These positive translations were constructed using the independently listed words. A separate input-derived translation at degree eight and prime 17 produced a nonzero word of energy 17. That word is an upper bound for the minimum. [Grid and residue replay](experiments/archimedean_target_grid.py)
+
+At degree 64, the optional reference replay tries all 67,073 tagged centers in a single query. It recovers the known energy-four word at tag 23,082 and rejects the opposite multiplier. Its translation was built from that word. Run the grid replay with the option `--reference64`.
+
+At degree 64 and cap four, one certificate excluded the whole diamond of radius \(2^{25}/K\) around \(1/2\) in the ordinary grid. A diamond of radius one was undecided. The exact rational test also left a genuine winning degree-eight translation undecided, as required by soundness. Independent exhaustive checks matched all 24 small one-norm minimizations. [Region-cut replay](experiments/archimedean_rational_cut.py)

@@ -233,6 +233,26 @@ def residue_replay():
                 incorrect_tag_queries_rejected=count)
 
 
+def reference64():
+    """Price a translation seeded by the previously verified degree-64 word."""
+    n, p, omega = 64, 67073, 1266
+    word = [0] * n
+    for i, value in ((0, -1), (18, -1), (41, -1), (44, 1)):
+        word[i] = value
+    assert evaluate(word, omega, p) == 0
+    point, _ = construct(n, p, omega, 4)
+    grid = GridDecoder(point, 1, all_residues=True)
+    residue = evaluate(word[1::2], omega**2, p)
+    tag = (residue + p // 2) % p - p // 2
+    z = [a + c for a, c in zip(word[::2], multiply(point.w, word[1::2]))]
+    translation = center_for_hit(z, 1, (tag, 0), grid.scale)
+    result = grid.decode_residue_centers(*translation)
+    assert result["word"] == word and result["energy"] == 4
+    assert grid.decode_residue_centers(*translation, multiplier=-1)["status"] == "empty"
+    return dict(degree=n, residue_centers_per_query=p, recovered_tag=tag,
+                energy=result["energy"], translation_source="known reference word")
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--native", nargs=3, type=int, metavar=("N", "P", "ROOT"))
@@ -241,8 +261,14 @@ def main():
     parser.add_argument("--center", nargs=2, type=Fraction, metavar=("REAL", "IMAG"))
     parser.add_argument("--residue-multiplier", type=int,
                         help="price centers indexed by this multiple of the odd-child residue")
+    parser.add_argument("--reference64", action="store_true", help="run the larger known-word replay")
     args = parser.parse_args()
-    if args.native:
+    if args.reference64:
+        if (args.native or args.center is not None or args.residue_multiplier is not None
+                or args.bound != 4 or args.place != 1):
+            parser.error("use --reference64 on its own")
+        result = reference64()
+    elif args.native:
         if args.center is None:
             parser.error("--native requires a rational --center")
         try:
