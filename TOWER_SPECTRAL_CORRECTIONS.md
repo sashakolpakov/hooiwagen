@@ -47,3 +47,5 @@ In coordinates of a chosen $k_j$-space, the embeddings of a candidate are real l
 Multiply the selected factors, inverting the representatives for reciprocal spaces. The corrected spectrum has spread at most $(1+\varepsilon)^{2s}$, which bounds each archimedean factor. To allow a fixed margin, take $\varepsilon$ proportional to the log margin divided by $s$. Charge the product of the space counts and arrangement sizes. For example, searching supports of sizes $k_j$ in known field bases costs at most $n^{\sum_j k_j}$ space choices. Polylogarithmic $\sum_j k_j$ gives quasipolynomial work at fixed margin, including for a dense final metric.
 
 These searches preserve the original objective at the terminal lines. Neither a uniform bound on the spectral description of a minimum nor a uniform method for obtaining its finite ideal guide follows from the rank-one assumption.
+
+For metrics built from sums of short scalar filters, a separate support argument gives an exact optimizer on scalar extensions and bounded-glue modules. It also covers a growing proper-ideal family where the first isometry test fails. [Exact sparse conductor cuts](SPARSE_CONDUCTOR_CHANNELS.md)
