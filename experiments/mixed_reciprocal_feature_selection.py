@@ -1,13 +1,17 @@
-"""Select words on two prescribed native score slices using mixed linear masks.
+"""Select native words using mixed linear masks.
 
 Run this file alongside reciprocal_feature_selection.py, with python-flint installed.
-The selector uses only energy, score, digit DP, and a fixed input gauge prefix.
+Pass --input-only to search successive energies and scores from the native triple.
 """
+import argparse
+from collections import Counter
 from math import isqrt
 from random import Random
 
 from flint import fmpz_mod_poly_ctx, fq_default_ctx
-from reciprocal_feature_selection import DigitTransfers, centered_roots, decode, parity, words
+from reciprocal_feature_selection import (
+    DigitTransfers, audit_minimum, centered_roots, decode, parity, words,
+)
 
 
 def field_and_point():
@@ -74,11 +78,12 @@ class MixedMasks:
             equation ^= self.equations[k]
 
 
-def bit_candidates(equations, dimension):
-    """Solve an echelon system with at most one free digit bit."""
-    assert 0 not in equations
+def bit_candidates(equations, dimension, max_free=1):
+    """Enumerate a budgeted binary echelon system with constant bit one."""
+    if 0 in equations:
+        return
     free = [i for i in range(1, dimension + 1) if i not in equations]
-    assert len(free) <= 1
+    assert len(free) <= max_free
     for setting in range(1 << len(free)):
         value = 1 + sum(((setting >> j) & 1) << i for j, i in enumerate(free))
         for k, row in sorted(equations.items()):
@@ -164,7 +169,106 @@ def select(n, p, omega, energy, scores, last_gauge):
     return answers
 
 
-if __name__ == "__main__":
+def ordinary_populations(n, bound):
+    table = {(0, 0): 1}
+    transitions = 0
+    for weight in range(1, n + 1):
+        following = Counter()
+        for (energy, score), count in table.items():
+            radius = isqrt(bound - energy)
+            for digit in range(-radius, radius + 1):
+                following[energy + digit**2, score + weight * digit] += count
+                transitions += 1
+        table = following
+    return table, transitions
+
+
+def input_only(n, p, omega):
+    """Find a witness with fixed work caps. Unresolved scores can contain shorter words."""
+    side = 1
+    while (side + 1)**n <= p:
+        side += 1
+    bound = n * side**2
+    populations, population_work = ordinary_populations(n, bound)
+    field, point = field_and_point()
+    roots = centered_roots(n, p, omega)
+    weights = tuple(range(1, n + 1))
+    gauge_cap = min(2 * n, p - 1)
+    max_free = n.bit_length() + 1
+    shifts = {0: (field(1), field(1))}
+    templates = {}
+    stats = Counter(population_updates=population_work)
+    cache = {}
+    last_radius = 0
+    prior_transitions = 0
+    for energy in range(1, bound + 1):
+        radius = isqrt(energy)
+        if radius != last_radius:
+            prior_transitions += sum(t.transitions for t, _ in cache.values())
+            cache.clear()
+            last_radius = radius
+        score_cap = isqrt(energy * dot(weights, weights))
+        for score in range(-score_cap, 1):  # Negation covers positive scores.
+            stats["scores"] += 1
+            if not populations[energy, score]:
+                stats["empty_populations"] += 1
+                continue
+            system = None
+            used_templates = 0
+            for gauge in range(1, gauge_cap + 1):
+                if gauge not in cache:
+                    lifted = [(gauge*a + p//2) % p - p//2 for a in roots]
+                    transfer = LinearGaugeTransfers(lifted, energy, field, point)
+                    cache[gauge] = transfer, dot(lifted, lifted)
+                transfer, squared_row = cache[gauge]
+                dimension = n * transfer.bits
+                carry_cap = isqrt(energy * squared_row) // p
+                data = [table(0, energy, score) for table in transfer.tables]
+                augmentation = sum((count % 2) << i for i, (_, _, count) in enumerate(data))
+                if system is None:
+                    system = MixedMasks(augmentation)
+                assert system.augmentation == augmentation
+                for k in range(used_templates + 1, 2 * carry_cap + 1):
+                    if k not in templates:
+                        templates[k] = field_bits(point**(p*k) + point**(-p*k))
+                    system.add(templates[k], 0)
+                    stats["template_columns"] += 1
+                used_templates = max(used_templates, 2 * carry_cap)
+                stats["gauges"] += 1
+                for carry in range(-carry_cap, carry_cap + 1):
+                    if carry not in shifts:
+                        shifts[carry] = point**(-p*carry), point**(p*carry)
+                    left, right = shifts[carry]
+                    for i, (positive, negative, count) in enumerate(data):
+                        value = field_bits(positive*left + negative*right) if count else 0
+                        system.add(value, 1 << i)
+                    stats["carries"] += 1
+                    stats["feature_columns"] += len(data)
+                if 0 not in system.equations and dimension - len(system.equations) > max_free:
+                    continue
+                stats["slices_within_candidate_cap"] += 1
+                found = []
+                for z in bit_candidates(system.equations, dimension, max_free):
+                    stats["verified_assignments"] += 1
+                    x = decode(z, n, transfer.bits, radius)
+                    evaluation = dot(roots, x)
+                    if dot(x, x) == energy and dot(weights, x) == score and evaluation % p == 0:
+                        found.append((score, evaluation // p, x))
+                if found:
+                    stats["weighted_digit_updates"] = prior_transitions + sum(
+                        t.transitions for t, _ in cache.values()
+                    )
+                    print(f"Input {(n, p, omega)}, box bound {bound}, first hit at energy {energy}, "
+                          f"score {score}, gauge {gauge}: {found}")
+                    print(f"Work through the first hit: {dict(stats)}")
+                    return energy, found
+                break
+            else:
+                stats["over_budget_scores"] += 1
+    raise ValueError("No verified witness within the search budget")
+
+
+def designated_replay():
     n, p, omega, energy = 8, 337, 191, 6
     scores = (-7, -21)
     answers = select(n, p, omega, energy, scores, last_gauge=14)
@@ -180,3 +284,14 @@ if __name__ == "__main__":
                     reference[t].append(x)
     assert all(len(reference[s]) == 1 and reference[s] == answers[s] for s in scores)
     print("PASS independent minimum and both isolated witnesses")
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--input-only", action="store_true")
+    if parser.parse_args().input_only:
+        native = (8, 337, 191)
+        minimum_candidate, hits = input_only(*native)
+        audit_minimum(*native, minimum_candidate, hits)
+    else:
+        designated_replay()

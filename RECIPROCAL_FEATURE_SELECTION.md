@@ -138,6 +138,16 @@ This charges acquisition of the charts. A uniform bound on the degree and
 remaining free bits at a winning slice is open even on native split primes.
 A failed decode supplies no emptiness certificate.
 
+There is a bounded-error emptiness test when every score fits the budgets.
+At a fixed energy use independently randomized isolating scores. In each
+trial scan every score value, and distinguish an over-budget slice from
+one whose affine candidates were all checked. Report empty only if all
+\(k\) preassigned trials fit and none yields a word. On a nonempty shell
+a trial with isolation and faithful field evaluations must either find a
+word or leave a slice over budget. Thus a false emptiness report has
+probability at most \(2^{-k}\) plus the total identity-testing error.
+Discarding over-budget trials before counting \(k\) would lose this bound.
+
 ## Replay
 
 Run the [selector and independent checks](experiments/reciprocal_feature_selection.py)
@@ -165,6 +175,14 @@ checks the learned spaces on the designated slices.
   one word from the two assignments in each case. The two runs use a total
   of 484,667 digit transitions in addition to field arithmetic and binary
   elimination. No shortest word or winning carry is supplied to this search.
+* The same script with \(\texttt{--input-only}\) starts with \((8,337,191)\).
+  It derives \(B=32\), scans increasing energies and nonpositive scores,
+  and sets caps of \(2n\) gauges and 32 bit assignments per slice.
+  It discovers energy six, score \(-21\), and the word above on gauge 13.
+  Through that first hit it tries 136 scores, 718 gauges, 2,274 carries
+  and 934 bit assignments, with 1,101,593 weighted digit updates.
+  One energy-five score exceeded the cap. An independent exhaustive
+  check through energy six certifies minimality on this input.
 
 The [conductor fold](CONDUCTOR_FOLD.md) uses an isometry of the input
 lattice to select a lower-field child. Reflection here acts on integer
