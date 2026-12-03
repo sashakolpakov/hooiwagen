@@ -73,3 +73,5 @@ $$
         (a^2-\eta b^2)\,\mathfrak c^{-2}
 $$
 has norm at most $H^{2m}$ by the triangle inequality at each embedding. If $A\subset P$, local normalization at the place of $F$ over $p$ makes at least one coordinate a unit and forces $a+\omega b=0$ there in normalized coordinates. This place divides the displayed ideal; at most one of the two upper roots can satisfy the normalized equation. Hence an $H=O(1)$ line can serve only $O(1)$ prime/root pairs in the hard interval, where $\log p=\Theta(m)$. A library of quasipolynomially many lines fixed before reading the prime cannot supply cheap explicit covers for almost all such primes. Discovering a direction that depends arithmetically on the input, or processing a large projection set implicitly, is essential for this method.
+
+A norm-one test on a complementary-field ideal selects a sharp orthogonal axis on some native inputs. The resulting mixed-energy floor certifies a pure target in degree 64. In degree 128 every shortest word has a nonzero target in every orthogonal root-compatible chart. [An input-selected sharp orthogonal axis](UNIMODULAR_NEIGHBOR_FOLD.md)
