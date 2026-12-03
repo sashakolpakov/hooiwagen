@@ -393,3 +393,5 @@ as a lower bound on the number of projected root orbits below that threshold. Th
 their half-dimensional targets are exact and input-derived, but listing
 all cheap projections by this stopping rule is not uniformly
 quasipolynomial. The remaining requirement is an input-dependent choice of charts or a way to price enough fibers jointly within the total bound. [Dense split-prime family](RAMIFIED_BLOCK_TRANSFER.md)
+
+The native split-prime selector returns a Gaussian target from the prime and root and checks its exact fiber price. Its two search bounds depend on the numerical modulus or the integer half-energy ball. [Selection theorem and replay](NATIVE_TARGET_SELECTION.md)
