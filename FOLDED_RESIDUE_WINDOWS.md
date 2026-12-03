@@ -76,3 +76,43 @@ In the native coefficient metric, take \(b-1\) integral \(F\)-independent anchor
 Indeed the mean squared column length over all embeddings is \(bq(u)\). When \(p^{2T}\) exceeds the right side, \(D=0\). The diagonal rank inequality then puts \(f\) in the Gaussian span of the anchors. This proof allows direct pricing of that saturated span intersected with \(P\).
 
 For \(n=64,p=92801,\omega=77597\), the replay takes the ten shortest rows of an exact \(\delta=.75\) LLL basis and prices single-anchor and two-anchor spans. The first improvement uses rows 24 and 47, both of energy five. Fourteen charts and 56 sphere nodes give energy four. Testing all 341,504 nonzero signed words of squared norm at most three certifies global optimality. All 61 ordinary windows agree, and 23 ordinary bases already pass the determinant test. The replay verifies 23 independent modular checks on the rank-192 product. It executes direct Gaussian-span pricing. The winning word is the negative sum of the two anchors, and direct \(\delta=.99\) LLL on the original HNF also finds energy four. The selected prime was the 38th tried; no canonical filtration was run in this experiment. [Reproduce the anchored search and independent lower bound](experiments/folded_anchor_windows.py)
+
+## Classical interpolation with erroneous windows
+
+Consider the rank-one native coefficient lattice. At \(m\) distinct ordinary bases supply affine predictions in \(\mathbb F_p^b\). For a list at one base, take the linear span of the marker lifts \((v,1)\) of all offered points or affine spaces there. Write \(S_i\subseteq\mathbb F_p^a\) for this span, \(a=b+1\), and \(d_i=\dim S_i\). Count agreement against the original predictions. The linear span may accept additional points. All component symbols used here are ordinary evaluations, so one may discard any base whose window encounters the native exceptional root before counting \(m,t,d_i\).
+
+To price every nonzero word of energy through \(B\) matching at least \(t\) predictions, form the coefficient lattice
+\[
+  \mathcal D=\{c\in R^a:c(\rho_i)\in S_i^\perp\text{ for every supplied base }i\}.
+\]
+It has integer dimension \(an\) and covolume \(p^{\sum_i d_i}\) by CRT. HNF constructs it directly. For any nonzero \(c\in\mathcal D\), define
+\[
+  \delta_c(x)=c_*+\sum_{j=0}^{b-1}c_j\sigma^j x.
+\]
+Each agreeing base forces divisibility of \(\delta_c(x)\) by its prime ideal. At every embedding apply Cauchy–Schwarz to the coefficient and marker-signal columns, then take the geometric mean over embeddings of each column norm separately. Parseval in the coefficient metric gives
+\[
+   |N\delta_c(x)|^2\le[(bB+1)\|c\|_2^2]^n .
+\]
+Hence the exact integer test \(p^{2t}>[(bB+1)\|c\|_2^2]^n\) puts every qualifying word in the affine equation \(\delta_c(x)=0\). If only the constant coefficient is nonzero, the qualifying set is empty. Otherwise the vector Moore bound makes the solution space empty or an affine \(F\)-space of dimension at most \(b-1\). A failed strict test leaves the interpolation certificate unresolved.
+
+**Cost of finding the equation.** For a block size \(k\ge2\) dividing \(an\), slide reduction with tolerance one gives a nonzero \(c\) of length at most
+\[
+   (2k)^{(an-1)/(2(k-1))}\,p^{\sum_i d_i/(an)}.
+\]
+This uses the Hermite constant bound \(\gamma_k\le k\) in Theorem 2.1, equation (2.1). The algorithm makes polynomially many exact SVP calls of dimension at most \(k\), giving bit cost \(2^{O(k\log(2k))}\operatorname{poly}(S)\) for expanded input size \(S\). [Li and Nguyen, Theorem 2.1 and Algorithm 1](https://doi.org/10.1112/S1461157014000333)
+
+For \(p\ge2^{n/4}\), suppose \(t-\sum_i d_i/a\ge\epsilon n\) with \(0<\epsilon\le1\). Take the first dyadic \(k\ge128(a/\epsilon)^2\). When \(k\le n\), it divides \(an\), and the logarithm base two of the slide factor is at most \(\epsilon n/16\). If \(\tfrac12\log_2(bB+1)\le\epsilon\log_2(p)/2\), the strict norm test follows. This cap condition holds eventually for polynomial native \(B\), polylogarithmic \(b,1/\epsilon\) in \(n\), and also throughout first-minimum doubling for these parameters. Indeed pigeonholing coefficient tuples in \(\{0,\ldots,\lfloor p^{1/n}\rfloor\}^n\) gives \(\mu(P)\le n p^{2/n}\), and doubling reaches \(B\le2\mu(P)\). For arbitrary larger caps use the stated finite test. When \(n<k\), use the agreement procedure below directly in the original integer dimension \(n\).
+
+**Pricing agreement inside the leaf.** Parameterize its intersection with \(P\) by \(x=x_0+Dz\), \(z\in\mathbb Z^s\), \(s\le2(b-1)\). HNF detects an empty intersection. Each original offered space now gives a system of affine equations on \(z\bmod p\). From the list of all scalar equations, enumerate subsets of at most \(s\) independent normals, including the empty subset. For each resulting affine intersection over \(\mathbb F_p\), count the bases where it lies in at least one offered space. Retain intersections passing the required count. For each, lift its congruences by HNF and minimize the original energy by exact affine CVP, using SVP when the coset contains zero and a nonzero output is required.
+
+For any qualifying \(z\), choose one satisfied offer at each agreeing base. A basis of the normals of their combined equations defines exactly their intersection because their affine offsets agree at \(z\). That basis appears in the enumeration. Conversely every retained intersection guarantees at least \(t\) agreements on all its points. With \(M\) written scalar equations the cost is \((M+1)^{O(s)}2^{O(s)}\operatorname{poly}(S)\). The resulting deterministic total is polynomial at fixed \(b,\epsilon\), and quasipolynomial when \(b,1/\epsilon\) are polylogarithmic under the cap condition. It includes exact agreement testing and leaves the construction of qualifying predictions to be charged separately.
+
+The [finite interpolation replay](experiments/folded_window_interpolation.py) checks the strict norm inequality on actual LLL output. It returns an unresolved result when none of the reduced rows passes. Its default degree-eight case uses the foreign affine origin X and the direction Q(i), with p=65537 and ω=4. After one of six offsets is corrupted, the decoder recovers just X−4 at cap 17. A separate enumeration of 384,672 nonzero words confirms both the agreement result and the original minimum. This example has an elementary short relation from the small integer representative of ω. The cap-16 check with two corrupted offsets certifies an empty result. At cap 17 with three corruptions the implemented certificate is inconclusive.
+
+To repeat the error test on the degree-64 input, use the two rows selected by the anchored search above. This second run reuses those anchors. Of 62 ordinary width-two windows one offset is deliberately changed. The decoder sees the predictions and the threshold of 61 matches. A length-squared 458 interpolation row passes the strict test. The resulting two-dimensional affine search takes 19 nodes and recovers one qualifying word of squared norm four. Python with python-flint can run both replays from the repository root.
+
+```sh
+python3 experiments/folded_anchor_windows.py
+python3 experiments/folded_window_interpolation.py
+python3 experiments/folded_window_interpolation.py --n 64 --p 92801 --omega 77597 --anchor-rows 24 47 --skip-exhaustive
+```
