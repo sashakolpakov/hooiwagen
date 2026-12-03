@@ -69,3 +69,38 @@ Put \(K'=\mathbb Q(\zeta_{2nt})\) for dyadic \(t\) and \(Y=X^t\). With coefficie
 In the replay with \(P=(1889,Y-31)\) of degree 16, the degree-eight catalogue contained 320 ideals through (1)'s cap 672. The sharper cutoff 16 retained five, giving a single phase class modulo torsion. Its best word cost six. Independent enumeration of 25,961 pinned words certified a minimum of five in two signed-rotation orbits. Neither orbit met the listed reflection. Both had one foreign prime above 97, which splits completely in degree 16.
 
 After adjoining \(X\) with \(X^2=Y\), the same \(P\) extends to a single residue-degree-two prime in degree 32. A degree-16 catalogue with a chosen search budget 128 found 24 ideals, including all 16 primes above the previously unprovided 97. Its 17 phase classes and 34 symmetry-reduced prices returned five and covered both minimum orbits. The budget 128 is smaller than the universal degree-16 cap. The extension was chosen from the known base example and its orthogonal block split already solves its SVP. The replay measures which cofactor the selector acquires in the two fields. [Replay both catalogues](experiments/cm_decomposition_core.py)
+
+## Keeping a minimum when other primes are unknown
+
+For each prime ideal \(Q\) in the lower catalogue, return \(IQR\) with the original metric. Its relative index is \((NQ)^{n/m}\). If a minimum's cofactor contains any such extension, one listed proper sublattice retains a minimum, regardless of the other factors. One can also try all \(C\) through (1), including products. The list of proper cuts can miss a minimum with no applicable divisor.
+
+Let \(g(I)\) denote the squared normalized determinant. Then \(g(ICR)=g(I)(NC)^{2/m}\). For fixed \(1<c<\sqrt e\), run the binary-form solver on every listed child with \(B\le c\,g(ICR)\), using the original cutoff \(B\). If one such child contains an original minimum, the best returned word solves exact SVP. This adds a quasipolynomial factor for polylogarithmic \(m\) and permits arbitrary remaining prime support. [Binary-form solver and total cost](BINARY_FORM_DESCENT.md)
+
+Consider adaptive cuts that successively absorb integral ideals extended from subfields of absolute degree at most \(d\le n/2\) inside \(K\). All these fields lie in the same dyadic field of degree \(m=2^{1+\lfloor\log_2 d\rfloor}\), because every subgroup of index at most \(d\) contains \(s^{2^{\lfloor\log_2 d\rfloor}}\). The product on a path is therefore \(CR\) for one integral ideal in the common field. If a minimum survives, (3) bounds the total gain \(g(ICR)/g(I)\) by \(\gamma_m\le m\). These cuts alone cannot bring a ratio \(\mu(I)/g(I)=\Omega(n)\) into the constant-ratio solver when \(m=o(n)\).
+
+There is also a limit on a volume argument for the complementary branch. For a finite catalogue and expanding original lattice-coordinate boxes, \(IQR\) has density \((NQ)^{-b}\), with \(b=n/m>1\). By the union bound and the Euler product, the union of all nontrivial cuts in that catalogue has upper density at most
+\[
+       \sum_{Q\ {\rm prime}}(NQ)^{-b}
+          \le \log\zeta_E(b)\le m\log\zeta(b)=O(m2^{-b})\qquad(b\ge2).
+\]
+Cuts from smaller subfields are included in this union over the common field, as any nonunit extended ideal is contained in a prime ideal there. If none hits a minimum, excluding all of them can discard only this small fraction of ambient points. This is a density statement in growing boxes. It leaves the distribution of shortest vectors open.
+
+## Changing the minimizing representative
+
+Unbalanced valuations of a particular \(f\) need not all be predicted. Suppose an integral ideal \(T\) divides \(A=(f)I^{-1}\) and its class is represented by a conjugation-invariant fractional ideal. Write \((\beta)=TD\) with \(D=\bar D\). The word \(g=f\bar\beta/\beta\) belongs to \(I\), has \(g\bar g=f\bar f\), and has cofactor \(A\bar T/T\).
+
+For example, outside the input prime and the small-field catalogue, suppose every positive excess over a conjugate prime is even. Form \(T\) from half of each such excess. If this one product has the indicated ideal class, all these excesses vanish for \(g\). The first-cut theorem then applies to \(g\), even when none of the primes are known, their individual classes are nontrivial, or they split completely. The algorithm uses the same list (2) and never constructs \(T\) or \(\beta\). In a principal ideal ring this class condition is automatic. For a given conjugate pair the total multiplicity is unchanged whenever \(f\bar f\) is unchanged. In particular an isolated prime of odd total multiplicity cannot be balanced by this substitution.
+
+## A mixed example with a fully split native prime
+
+At degree 32, take \(p=19{,}536{,}883{,}841\) and evaluation root \(3{,}683{,}506{,}092\). The unit and dyadic cores alone gave best squared length 12. Searching the 24 degree-16 ideals of norm at most 128 produced 17 phase classes and 34 symmetry-reduced fixed-space searches. They returned squared length **10**. Independent full-lattice enumeration found 128 shortest words in two signed-rotation orbits. Every one had energy five in each half. Each orbit had normalized absolute cofactor norm \(2\cdot97^2\), with foreign factor \(X^2+51\) or \(X^2+78\) modulo 97. The catalogue received neither the prime 97 nor its orientation.
+
+The input was chosen by constructing candidate mixed words offline and then verifying the native problem independently. The replay's selection takes only the native data and the specified catalogue budget. Its prime is above the degree-32 hard-test interval, and standard LLL also attains ten here. The strict improvement from 12 to 10 measures the contribution of the additional reflections. [Run the mixed native replay](experiments/native_cm_core_search.py)
+
+## Selecting a proper cut in the native prime interval
+
+At \(n=128,\ p=7{,}901{,}737{,}729,\ \omega=7{,}763{,}696{,}855\), put \(Y=X^4\). List all odd degree-one primes \(Q\) of \(\mathbb Q(\zeta_{64})\) of norm at most \(2n+1\). This gives 32 roots at each of 193 and 257. Search all 64 original sublattices \(PQR\) through energy six. Each nonzero lower-field block in \(Q\) costs at least three since its root of \(Y^{32}+1\) has order 64. A word through six occupies either one block or two blocks that are both trinomials. The mixed search checks 620 signed-rotation classes of lower trinomials and makes 30,720 lookups under the native check.
+
+Exactly one cut returned a word, for \(Q=(257,Y-67)\). Its index in the native lattice is \(257^4=4{,}362{,}470{,}401\). Independent enumeration in the original lattice proved that six is the global minimum and the word generates the only signed-rotation orbit. Its norm has three additional isolated completely split foreign factors, 11,777, 83,969 and 67,303,937. The retained divisor sufficed to find the minimum without identifying any of them.
+
+The prime and cutoff were selected after a search over trinomial resultants. All 64 constrained searches run before the independent minimum check. Their cost here uses the numerical cutoff six; a growing cutoff need not restrict supports to two trinomials. [Run the complete degree-128 replay](experiments/native_extended_divisor_cut.py)
