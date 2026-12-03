@@ -66,7 +66,8 @@ def check_cover(rows, bound, charts):
             "largest_minor_bits": max(sizes)}
 
 
-def list_coefficients(gram, bound):
+def list_coefficients(gram, bound, affine=False):
+    """List all nonzero words in the ball, optionally fixing the last coefficient at one."""
     data, minors = gram_minors(gram)
     rank = len(gram)
     coefficients = [0] * rank
@@ -91,7 +92,12 @@ def list_coefficients(gram, bound):
             assert rem == 0
             visit(j - 1, sub)
 
-    visit(rank - 1, 0)
+    if affine:
+        coefficients[-1] = 1
+        if minors[rank] <= bound * minors[rank - 1]:
+            visit(rank - 2, minors[rank])
+    else:
+        visit(rank - 1, 0)
     return answers, nodes
 
 
