@@ -44,6 +44,8 @@ One can also batch **all slope pairs at once**. Write one record $(u_i,e_i)$ per
 
 This bound concerns finding one valid pair or deciding emptiness with bounded error. Listing all matches can cost much more. The circuit is a theoretical algorithm; the numerical replay uses the classical join. The probability formula for a chosen number of Grover iterations and its use with an unknown marked fraction are established amplitude-amplification results. [Boyer, Brassard, Høyer and Tapp](https://arxiv.org/abs/quant-ph/9605034) · [Brassard, Høyer, Mosca and Tapp](https://arxiv.org/abs/quant-ph/0005055)
 
+A first list of slopes can be computed from the conjugation phases of a native ideal. A second construction lists every projective line fixed by a written Galois action at dyadic precision. At auxiliary odd primes, denominators may come from different subsets of the real lattice basis. [One translated phase and a compact group](PACKED_PHASE_SUBGROUPS.md) · [Ideal phases](REAL_SOURCE_PHASES.md) · [Repeating the Galois test](REAL_PHASE_DERIVATIVES.md) · [Galois predictors](REAL_GALOIS_SLOPES.md) · [Local denominators](TAGGED_REAL_DENOMINATORS.md)
+
 ## Input replay
 
 On $n=16$, $p=99713$, $\omega=43978$, the input basis incumbent gives the improvement cap $B=9$. At $M=8$ there are 109 sources $u+X$ at the real target through energy 74. Every complete unshifted search misses through nine. The common menu of 354 translations contains zero, $pX$ and distinct signed rotations of native reduced rows of energy at most eleven. Of 5,886 unordered source pairs, 2,970 have unit difference. Their translation Cartesian products contain 372,188,520 ordered pairs in total.
