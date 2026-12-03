@@ -70,6 +70,9 @@ def minimum_one_norm(weight, scale, real, imag):
 
 def distance_squared_to_diamond(real, imag, radius):
     """Exact minimum of the squared Euclidean norm over the translated one-norm ball."""
+    real, imag, radius = map(Fraction, (real, imag, radius))
+    if radius < 0:
+        raise ValueError("the diamond radius must be nonnegative")
     large, small = sorted((abs(real), abs(imag)), reverse=True)
     if radius >= large + small:
         return Fraction(0)
@@ -87,6 +90,7 @@ def uniform_radius(root, squared_denominator, weight):
 
 
 def rational_cut(m, p, bound, real, imag, radius=0, all_residues=False):
+    """Price the whole union; an undecided result makes no assertion about existence."""
     real, imag, radius = map(Fraction, (real, imag, radius))
     if radius < 0:
         raise ValueError("the diamond radius must be nonnegative")
@@ -94,6 +98,7 @@ def rational_cut(m, p, bound, real, imag, radius=0, all_residues=False):
     scale = root ** m
     squared_denominator = m + 3 * h * h
     base_weight = Fraction(5 * (isqrt(bound - 1) + 1), 4) + 2
+    # The worst one-norm residual anywhere in the diamond adds exactly K|D|r.
     weight = base_weight + scale * radius
     length, (d, a, b), counts = minimum_one_norm(weight, scale, real, imag)
     gaussian_exclusion = 25 * m * bound < 16 * (m - 2) * p
@@ -111,6 +116,8 @@ def rational_cut(m, p, bound, real, imag, radius=0, all_residues=False):
         return result
     # When D=0 every nonzero tuple costs at least 1+K, above separation.
     assert d > 0
+    # Grid separation forces J=0 and D*tau(z)=a+ib for any affordable hit.
+    # A Gaussian algebraic integer has integral real and imaginary coordinates.
     result["nonzero_excluded"] = True
     result["status"] = "empty"
     if a % d or b % d:
@@ -162,9 +169,10 @@ def winning_translation_test():
     n, p, omega, bound, place = 8, 97, 8, 4, 1
     m = n // 2
     point, _ = construct(n, p, omega, bound, place)
-    _, root = grid_parameters(m, p, bound, False)
+    h, root = grid_parameters(m, p, bound, False)
     scale = root ** m
-    word = next(native_ball(n, p, omega, bound))
+    words = list(native_ball(n, p, omega, bound))
+    word = words[0]
     assert evaluate(word, omega, p) == 0
     z = [a + v for a, v in zip(word[::2], multiply(point.w, word[1::2]))]
     index = (1, -1)
@@ -173,9 +181,25 @@ def winning_translation_test():
     answer = rational_cut(m, p, bound, *center)
     assert answer["gaussian_exclusion"] and not answer["strict_separation"]
     assert answer["status"] == "undecided"
+    images = [(any(w), [a + v for a, v in zip(w[::2], multiply(point.w, w[1::2]))])
+              for w in [(0,) * n, *words]]
+    point_centers = [(0, 0), (Fraction(1, scale), 0), (Fraction(1, 2), 0),
+                     (Fraction(1, 3), Fraction(-1, 5)), (4, 1)]
+    disk_tests = 0
+    for target in point_centers:
+        certified = rational_cut(m, p, bound, *target)
+        observed = set()
+        for nonzero, payload in images:
+            for j in product(range(-h, h + 1), repeat=2):
+                disk_tests += 1
+                if disk_comparison(payload, place, target, j, scale) <= 0:
+                    observed.add(nonzero)
+        assert certified["nonzero_excluded"] and True not in observed
+        assert certified["status"] == ("zero only" if observed else "empty")
     return {"degree": n, "energy": sum(x*x for x in word), "word": word, "index": index,
             "status": answer["status"], "minimum_one_norm": answer["minimum_one_norm"],
-            "counts": answer["counts"]}
+            "counts": answer["counts"], "independent_point_cuts": len(point_centers),
+            "physical_word_disk_tests": disk_tests}
 
 
 def replay():
