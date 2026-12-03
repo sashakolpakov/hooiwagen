@@ -73,6 +73,8 @@ Take \(L=(b+\zeta+\zeta^2)R_n\) with coefficient length, \(b=\lfloor n^{1/4}\rfl
 
 There are polynomial-height rank-one families with \(\mu/g(L)=\Omega(n)\). Their shortest directions remain outside the guarantee (3). The Lean file verifies the norm gate and transfer of witnesses to line intersections. The auxiliary-module construction, determinant identity and running-time proof above are mathematical arguments. [Dense family](ODD_DUAL_TRANSFERENCE_BOUNDARY.md) · [Lean lemmas](lean/BinaryFormDescent.lean)
 
+The intrinsic line list can also be run on an auxiliary ideal and transferred back to the original lattice at each edge. This gives a quasipolynomial recovery theorem controlled by the largest individual edge loss. [Tower panel transfer](TOWER_PANEL_TRANSFER.md)
+
 ## Why increasing the conductor jump alone does not cover the dense family
 
 Restrict rank one across an edge of degree \(b\) and use the full space of ordinary homogeneous forms of degree \(d\) in \(b\) variables. Its field rank is \(N=\binom{b+d-1}{d}\). In the Bombieri metric the degree-normalized determinant gain is
