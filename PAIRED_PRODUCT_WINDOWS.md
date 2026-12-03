@@ -78,6 +78,28 @@ with the same bounds on the degrees of \(U,V\). Enforce integrality and native m
 
 If the homogeneous system has no nonzero solution, each choice of exceptions has at most one possible word. Otherwise its integral solutions form one translate of the coefficient lattice in the preceding sections, of rank \(d+1\). For a generating pair, all these words are in one computed coset of \((f_0)\). Exact search through energy \(B\) in this affine lattice is also available in time polynomial in the input and \((1+2\sqrt B)^{O(d+1)}2^{O((d+1)^2)}\). Indeed the integral homogeneous lattice in physical coordinates has minimum length at least one. After exact LLL, each squared Gram–Schmidt length is at least \(2^{-d}\), which bounds the number of digits at every level of shifted sphere enumeration. Include the component of the affine center orthogonal to the homogeneous span when testing its radius. The small-dimensional search therefore tolerates polylogarithmically many exceptional positions at quasipolynomial total cost for polynomial \(B,H\) and polylogarithmic residual dimension.
 
+## Selecting two multipliers from a whole span
+
+Fix two input dictionaries of elements of \(K\). Allow the multipliers to range over their rational spans. For a proposed pair of windows, drop up to \(s\) rows outside the windows and form the remaining equations in the **physical digits** of the word,
+\[
+                            M(t)f=0 .
+\]
+The entries are affine-linear functions of the \(k\) parameters in the two multiplier pencils. Independent scaling preserves every product zero, so projective normalization within each span is allowed. Denominators of the resulting rational field multipliers can be cleared separately after selection. This preserves all window positions. The following search finds original words without requiring the two selected multipliers to generate \(P^{-1}\).
+
+Suppose that at some choice of nonzero multipliers and dropped rows this matrix has nullity at most \(l\). All nonzero native words through energy \(B\) in such kernels can be found in
+\[
+                    (n(1+\sqrt B))^{O(k+l+s+1)}\operatorname{poly}(S)
+\]
+bit operations for the two specified affine pencils. \(S\) includes the written dictionaries. An input menu of windows contributes its number of choices. To choose at most \(u\) terms from a larger dictionary of size \(m\), enumerate at most \((m+1)^u\) ordered supports first. There is no numerical search radius for a rational parameter.
+
+1. Try each omitted row set, then each set \(I\) of at most \(l\) physical coordinates and each assignment \(z\) of their integer digits in \([-\lfloor\sqrt B\rfloor,\lfloor\sqrt B\rfloor]\). At a qualifying parameter one coordinate restriction \(E_I\) is injective on the kernel. Then \(H=M^\mathsf{T}M+E_I^\mathsf{T}E_I\) is positive definite, and the true word satisfies \(Hf=E_I^\mathsf{T}z\).
+2. Cramer's rule gives each digit as \(N_j(t)/D(t)\) with numerator and denominator of degree at most \(2n\). Skip an identically zero denominator. Exact grid interpolation requires at most \((2n+1)^k\) rational matrix evaluations. Apply the original-prefix indicator algorithm over \(\mathbb Q\). A digit label \(v\) contributes \(\prod_{w\ne v}(N_j-wD)\) over the bounded integer alphabet. Retain a basis of the resulting polynomials made of actual prefixes at each step. At a true specialization exactly its realized prefix has nonzero value, so that prefix survives. The final degree is \(O(n^2(1+\sqrt B))\), giving the stated monomial-space and elimination cost. Determinant interpolation and prefix products have polynomial bit cost in the written heights and the displayed search bound. [Indicator algorithm and proof](ALGEBRAIC_CHART_SEARCH.md)
+3. Check the original energy, native congruence and pinned digits of each surviving full word. With this word fixed, the equations \(M(t)f=0\) are linear in the parameters. Solve them over \(\mathbb Q\). On that affine solution space require \(\det H\) and both squared multiplier lengths to be nonzero. Their product is a polynomial of degree at most \(2n+4\). A grid with \(2n+5\) coordinate values in a rational parametrization detects and supplies a nonzero value whenever one exists. The recovered multipliers and word can now be checked in the number field. Generation of \(P^{-1}\), if used for the ideal identity, is a separate HNF check.
+
+Dropping at most \(s\) rows raises nullity by at most \(s\) and handles exceptions of unknown magnitude. A successful low-nullity pair within a pencil is recoverable even when its dictionary entries all miss the minimum.
+
+At \(n=8,\ p=2417,\ \omega=1443\), take just the three centered multipliers \(a_1,a_2,a_3\). None of the three unmixed pairs exposes any native word through energy 11, across all 48 tested half-window choices in total. A determinant pencil selected \(a_1-2a_3\) with fixed \(a_2\). In the \(Y=X^3\) ordering the two windows isolate a vector of energy 11. Here the determinant is a nonzero univariate polynomial, so ordinary rational root extraction suffices. All 48 parameter pencils in this replay are regular. A separate coefficient search excludes all smaller energies and finds 32 minimizers in two signed orbits. Ordinary LLL also attains 11. [Pencil replay](experiments/paired_window_pencil.py)
+
 ## What one multiplier is guaranteed to do
 
 Fix any nonzero \(f\in P\) with \(q(f)\le B\), take \(1\le r<n\), and put \(m=n-r\). Let \(L=P^{-1}\), of coefficient covolume \(1/p\), and take \(M\) to be the last \(r\) coefficient rows of multiplication by \(f\). Then \(ML\subseteq\mathbb Z^r\) has full rank because multiplication by \(f\) is invertible over \(\mathbb Q\). The kernel lattice \(L_0=L\cap\ker M\) has rank \(m\). Orthogonal projection and the volume multiplier of \(M\) on \((\ker M)^\perp\) give
@@ -105,3 +127,19 @@ The two ordinary products both have degree 15 and content one and their gcd is o
 Independent coefficient enumeration excludes all 41,728 nonzero words of squared length at most three. At energy four the 64 native words are exactly the signed rotations of \(f\). Consequently the additional congruence preserves **every** native minimizer on this instance. The fixture was selected after comparing LLL settings. The ordinary \(\delta=0.75\) basis bound was five and the ordinary \(\delta=0.99\) basis also attains four. The full-shell check certifies this finite case separately from the cost of discovering the chart. [Executable replay](experiments/paired_product_windows.py)
 
 For a list of charts, total search cost includes all the failed charts. One covered minimizing chart suffices for global optimization if each listed search has a paid bound. A proper ideal cut from a single chart only applies to its covered words. Uniform iteration would require a proof that a minimizing chart survives and that the total cost of unsuccessful branches remains quasipolynomial.
+
+## An independent cofactor acquisition at degree 128
+
+On the native input \(n=128,\ p=5233184513,\ \omega=3567123032\), a change of basis alone produces a minimizing target. Reduce the native integer basis at \(\omega\) and at \(\omega^3\) by exact LLL with \(\delta=0.99\). A row \(g\) from the second basis maps back to \(g(X^3)\bmod (X^{128}+1)\). Signed permutation preserves its energy and evaluation gives \(g(\omega^3)=0\). The first basis attains eight and the second attains seven. The resulting word is
+\[
+ f=-X^3+X^9+X^{59}-X^{60}-X^{63}+X^{66}+X^{96}.
+\]
+The replay independently excludes the ball through six. After rotating a unit digit to \(+1\) at position zero, at most five other signed unit digits remain, or one double digit and at most one other unit. A residue join of two and three signed unit digits handles the first case. A word in this ball with no unit digit is a single double digit and cannot be native.
+
+This fixture came from a separate search for an unrealizable lower-field norm profile. The resultant gives \(N(f)=p\ell\) with prime \(\ell=84459988530247620224483054081\). The unique common root of \(f\) and \(X^{128}+1\) modulo \(\ell\) is \(r=48247130955176148795076649187\). Thus the auxiliary congruence \(x(r)=0\bmod\ell\) cuts the native lattice by index \(\ell\) and retains a verified minimum. In the degree-32 child with \(\eta=\zeta^4\), the relative ideal norm is
+\[
+ N_{K/\mathbb Q(\eta)}((f))=
+ (p,\eta-\omega^4)\,(\ell,\eta-r^4),\qquad
+ r^4\bmod\ell=81681898658283377050297198347 .
+\]
+Both prime factors have residue degree one over their contractions, and the ideal on the left is principal. Consequently the second child prime represents the inverse ideal class of the first. The reduction uses only the original input and the two specified basis orders. The norm and root computations are performed after choosing the word. The independent lower bound certifies optimality on this instance. [Reordering and independent lower bound](experiments/reordered_prime_witness.py)
