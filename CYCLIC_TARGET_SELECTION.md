@@ -27,7 +27,7 @@ Take as states the distinct proper prefixes of the two patterns, including the e
 
 Scan positive energies until a positive zero count occurs. Starting with the empty prefix, append an affordable digit with a positive marked count. Every surviving prefix has such an extension until it is complete. If its energy is exhausted the remaining digits are zero. Verify the word against the original energy and congruence.
 
-For a paid menu of multipliers the total is quasipolynomial if every required pricing call, including the empty answers, admits a passing multiplier with quasipolynomially many jumps and sufficient order. The number of thresholds through the native minimum and the number of digit tests per prefix are polynomial in \(n\). Unmarked sparsity alone does not bound the marked calls.
+For a paid menu of multipliers the total is quasipolynomial if every required pricing call, including the empty answers, admits a passing multiplier with quasipolynomially many jumps and sufficient order. The number of thresholds through the native minimum and the number of digit tests per prefix are polynomial in \(n\). Unmarked sparsity alone does not bound the marked calls. A capped search that verifies physical words can instead charge only the reachable mass on the true minimum shell. [Positive-path selection](POSITIVE_PATH_SELECTION.md)
 
 ## Reproduction
 

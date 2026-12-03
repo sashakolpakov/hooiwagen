@@ -7,9 +7,8 @@ from sympy.ntheory import discrete_log, nthroot_mod
 from gaussian_terminal import gaussian_target, price
 
 @lru_cache(None)
-def automaton(prefix, digits):
-    """Accept paths avoiding the prefix and its negative."""
-    patterns = {prefix, tuple((-a for a in prefix))}
+def automaton(patterns, digits):
+    """Accept paths avoiding a sign-closed collection of patterns."""
     states = sorted({()} | {p[:j] for p in patterns for j in range(1, len(p))}, key=lambda w: (len(w), w))
     moves = {}
     for i, state in enumerate(states):
@@ -20,12 +19,12 @@ def automaton(prefix, digits):
             moves[i, a] = max((j for j, w in enumerate(states) if not w or word[-len(w):] == w), key=lambda j: len(states[j]))
     return (moves, [states.index(tuple((-a for a in w))) for w in states])
 
-def transfer(n, e, prefix, domain):
+def transfer(n, e, patterns, domain):
     """Sum paths with the sign-twisted boundary over the chosen coefficient domain."""
     zero, one, mul, weight = domain
     digits = tuple(range(-isqrt(e), isqrt(e) + 1))
-    if prefix:
-        moves, negative = automaton(prefix, digits)
+    if patterns:
+        moves, negative = automaton(patterns, digits)
     else:
         moves, negative = ({(0, a): 0 for a in digits}, [0])
     total = zero
@@ -47,9 +46,12 @@ def transfer(n, e, prefix, domain):
 
 def marked(n, e, prefix, domain):
     total = transfer(n, e, (), domain)
-    return total - transfer(n, e, prefix, domain) if prefix else total
+    if not prefix:
+        return total
+    patterns = frozenset((prefix, tuple(-digit for digit in prefix)))
+    return total - transfer(n, e, patterns, domain)
 
-def moments(n, p, omega, g, e, prefix, cap):
+def moments(n, p, omega, g, e, prefix, cap, marker=marked):
     """Compute signed jump moments from the physical digits via a truncated exponential series."""
     h = 2 * n
     degrees = [1 + (h * j - 1) % (p - 1) for j in range(1, 2 * cap + 1)]
@@ -62,7 +64,7 @@ def moments(n, p, omega, g, e, prefix, cap):
         z = a * pow(omega, i, p) % p
         return nmod_poly([pow(z, j, p) * v % p for j, v in enumerate(inv)], p)
     domain = (nmod_poly([], p), nmod_poly([1], p), lambda a, b: (a * b).truncate(degree + 1), weight)
-    series = marked(n, e, prefix, domain)
+    series = marker(n, e, prefix, domain)
     return [(1 - pow(g, -h * j, p)) * fac[k] * int(series[k]) * pow(h, -1, p) % p for j, k in enumerate(degrees, 1)]
 
 def proposals(p, seq, cap):
@@ -86,7 +88,7 @@ def proposals(p, seq, cap):
         if not sum(D.values()) and all((sum((a * pow(y, j, p) for y, a in D.items())) % p == q for j, q in enumerate(seq, 1))):
             yield D
 
-def certify(n, p, omega, g, e, prefix, D, total):
+def certify(n, p, omega, g, e, prefix, D, total, marker=marked):
     """Use a deterministic field-norm bound for this small prime."""
     points = {}
     for y, v in D.items():
@@ -104,19 +106,20 @@ def certify(n, p, omega, g, e, prefix, D, total):
 
     def spectral(k):
         domain = (acb(0), acb(1), lambda a, b: a * b, lambda i, a: phase(k * pow(omega, i, p) * a % p))
-        return marked(n, e, prefix, domain)
+        return marker(n, e, prefix, domain)
     residual = spectral(1) - spectral(pow(g, -1, p)) - sum((v * phase(s) for s, v in points.items()), acb(0))
     return bool((abs(residual) * bound ** (p - 2)).upper() < 1)
 
-def count(n, p, omega, g, e, prefix, zero_cap, records):
+def capped_count(n, p, omega, g, e, prefix, zero_cap, records, caps, marker=marked):
+    """Return a certified count or None when the specified work budget is exhausted."""
     domain = (0, 1, lambda a, b: a * b, lambda i, a: 1)
-    total = marked(n, e, prefix, domain)
+    total = marker(n, e, prefix, domain)
     if not total:
         return 0
-    for cap in (1, 2, 4, 8):
-        seq = moments(n, p, omega, g, e, prefix, cap)
+    for cap in caps:
+        seq = moments(n, p, omega, g, e, prefix, cap, marker)
         for D in proposals(p, seq, cap):
-            if not certify(n, p, omega, g, e, prefix, D, total):
+            if not certify(n, p, omega, g, e, prefix, D, total, marker):
                 continue
             W = 1
             for y, v in D.items():
@@ -126,7 +129,14 @@ def count(n, p, omega, g, e, prefix, zero_cap, records):
             assert c <= zero_cap < p - 1
             records.append((e, prefix, len(D), c))
             return c
-    raise ArithmeticError('no certificate within work cap')
+    return None
+
+
+def count(n, p, omega, g, e, prefix, zero_cap, records):
+    value = capped_count(n, p, omega, g, e, prefix, zero_cap, records, (1, 2, 4, 8))
+    if value is None:
+        raise ArithmeticError('no certificate within work cap')
+    return value
 
 def run():
     """Run the blind selector before enumerating the reference shell."""
