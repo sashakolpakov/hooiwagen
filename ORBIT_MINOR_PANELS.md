@@ -33,3 +33,5 @@ $$
                     -X-X^{19}-X^{20}-X^{23}.
 $$
 Its squared length is 4 and its norm is $2\cdot78977\cdot257^2$. Direct enumeration after pinning a signed rotation excludes all smaller nonzero energies. The original LLL basis also contains a shortest vector. This example verifies acquisition of a prime missed by both source norms and the subsequent change of pencil. The winning plane spanned by $a$ and $X^{14}b$ contains a binomial multiple of a shortest vector. The replay also verifies that its slope is nonreal, which makes this plane eligible for the height-independent subspace search. [Exact replay](experiments/orbit_minor_panel.py) · [Pricing an entire anchor subspace](ANCHOR_SUBSPACE_RECOVERY.md) · [Using the prime list in a tower cut](TOWER_PANEL_TRANSFER.md#selecting-the-exceptional-prime-ideals-from-rational-data)
+
+A height bound now prices all qualifying combinations from a nonreal two-row span. A separate degree-128 replay acquires an isolated 90-bit prime from two longer original-basis rows. [Pencil acquisition and replay](PENCIL_GUIDE_ACQUISITION.md) · [Selecting the auxiliary metric across the tower](TOWER_SPECTRAL_CORRECTIONS.md)
