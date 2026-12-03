@@ -16,7 +16,7 @@ To compute these masses, for each difference \(d=t_j-t_k\) tabulate the sum of \
 
 Given a computable menu and cap \(R\ge1\), try \(\lceil R\log(2/\delta)\rceil\) samples per filter at every positive energy through \(B\). Keep the least verified word. If one filter satisfies \(Z_\mu/M_\mu\le R\), failure probability is at most \(\delta\), including numerical error. For \(p<2^n\), the bound \(B=n\) follows by subtracting two distinct binary words with equal residue. Thus quasipolynomial menu construction, size, filter cost and \(R\) suffice on the native family. Only the true minimum needs a success estimate.
 
-For finite precision put \(D=2\lfloor\sqrt B\rfloor+1\). An absolute error \(\eta\) in each child mass changes its conditional sampling distribution by total variation at most \(\min(1,2D\eta/U(v))\) after clipping to zero and normalizing. A zero approximate denominator can terminate the trial. The exact probability of visiting \(v\) is \(U(v)/Z_e\). On an occupied shell \(Z_e\ge1\), so total error per trial is at most \(2D(D+1)^{n+1}\eta\) by summing over the tree. Choose \(\eta\) to spend at most \(\delta/2\) across trials. The table entries have magnitudes at most \(D^n\); guard bits for their additive recurrence, the filter one-norm and the elementary root evaluations are polynomial in \(n,\log p,\log(D+1),\log(l+1),\log(1+\|w\|_1)\) and \(\log(1/\eta)\).
+For finite precision put \(D=2\lfloor\sqrt B\rfloor+1\). An absolute error \(\eta\) in each child mass changes its conditional sampling distribution by total variation at most \(\min(1,2D\eta/U(v))\) after clipping to zero and normalizing. A zero approximate denominator can terminate the trial. The exact probability of visiting \(v\) is \(U(v)/Z_e\). On an occupied shell \(Z_e\ge1\), so total error per trial is at most \(2D(D+1)^{n+1}\eta\) by summing over the tree. Choose \(\eta\) to spend at most \(\delta/2\) across trials. The table entries have magnitudes at most \(D^n\). Guard bits for their additive recurrence, the filter one-norm and the elementary root evaluations are polynomial in \(n,\log p,\log(D+1),\log(l+1),\log(1+\|w\|_1)\) and \(\log(1/\eta)\).
 
 For a sampler using fair bits, inverse cumulative sampling from a grid of \(2^b\) points adds at most \(D\,2^{-b}\) total variation per digit. Choosing \(b\) logarithmic in \(nD\) times the trial budget divided by the allowed error covers this implementation cost.
 
@@ -55,4 +55,23 @@ Run the [certified selector](experiments/fourier_shell_selection.py) with Python
 | 8 | 337 | 191 | 248 | 6 | 16 | 104.46974 | 976 |
 | 16 | 257 | 136 | 3 | 3 | 32 | 145.51649 | 1,185 |
 
-The open step is an input-dependent choice with an affordable first-shell success ratio, or another way to select a minimum without scanning these frequencies.
+## Selecting from the native input alone
+
+The implementation also builds a menu from \(1\), the nonzero values \(1\pm\omega^{2^j}\) for \(0\le j\le\log_2n\), and their inverses. It keeps the least positive representative of each signed-rotation class. Rotation preserves the unmarked shell and permutes the words, so every representative in such a class gives the same root Gram matrix. The progression length is \(\min(p,4\lfloor\log_2p\rfloor)\). At each energy the search scores each filter, compares its certified upper mass, and tries the least upper bound, breaking ties by step. Energy caps double from one. These choices define a finite computable menu with no supplied target, energy bound, or frequency step.
+
+| Degree | Prime | Root | Selected step at minimum | Minimum | Gram fits over all energies | Root and child mass evaluations |
+|---:|---:|---:|---:|---:|---:|---:|
+| 8 | 337 | 191 | 15 | 6 | 54 | 773 |
+| 16 | 257 | 136 | 3 | 3 | 21 | 1,203 |
+| 64 | 65,537 | 13,987 | 1,627 | 3 | 57 | 2,145 |
+| 64 | 67,073 | 1,266 | 1,145 | 4 | 92 | 132,361 |
+
+The first two rows list every minimum. The degree-64 rows stop at the first verified witness after exhausting the lower shells. Their respective words are \(-1+X^{32}-X^{38}\) and \(-1-X^{18}-X^{41}+X^{44}\). Independent Gaussian pricing returned three and four. The two degree-64 searches also used 778,240 and 942,080 suffix-frequency updates, including zero-digit copies. Run the small replays using the input-only mode, or pass a native triple directly.
+
+~~~sh
+python3 experiments/fourier_shell_selection.py --mode input-only
+python3 experiments/fourier_shell_selection.py --instance 64 65537 13987 --first-witness
+python3 experiments/fourier_shell_selection.py --instance 64 67073 1266 --first-witness
+~~~
+
+A larger input-dependent search can find every substantially better progression in subexponential time in the native interval. Uniform quasipolynomial selection still requires an existence and acquisition bound or another route to a minimum. [Searching for exceptional steps](NATIVE_FREQUENCY_SEARCH.md)
