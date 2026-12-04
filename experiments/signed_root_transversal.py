@@ -5,7 +5,7 @@ Run from the repository root with python-flint:
 """
 
 import json
-from itertools import product
+from itertools import combinations, product
 
 from flint import fmpz_mat
 
@@ -191,6 +191,53 @@ def native_check():
             "representative": representative, "lower_shell_nodes": nodes}
 
 
+def check_gaussian_zero_blocks(size, occupied):
+    """Check the existential common rotation against the actual cyclic support."""
+    starts = {r for r in range(size)
+              if all((r + h) % size not in occupied for h in range(6))}
+    numerator = size - 6 * len(occupied)
+    assert numerator > 0 and len(starts) >= numerator
+    parity = max(range(2), key=lambda a: sum(r % 2 == a for r in starts))
+    cycle = [(parity + 6 * j) % size for j in range(size // 2)]
+    total = sum(r in starts for r in cycle)
+    partial = [0]
+    for r in cycle:
+        partial.append(partial[-1] + len(cycle) * int(r in starts) - total)
+    assert partial[-1] == 0
+    origin = cycle[min(range(len(cycle)), key=partial.__getitem__)]
+    blocks = size // 6
+    zero_indices = [j for j in range(blocks) if (origin + 6 * j) % size in starts]
+    for length in range(1, blocks + 1):
+        assert sum(j < length for j in zero_indices) * size >= numerator * length
+    for order, j in enumerate(zero_indices):
+        assert j <= order * size // numerator
+        assert all((origin + 6 * j + h) % size not in occupied for h in range(6))
+    # The overlap/rotation test above is independent of the native modulus.
+    return zero_indices
+
+
+def gaussian_zero_replay():
+    count = 0
+    for size, max_weight in ((16, 2), (32, 4), (64, 3)):
+        # Rotating one occupied coordinate to zero covers every nonempty support.
+        for weight in range(1, max_weight + 1):
+            for rest in combinations(range(1, size), weight - 1):
+                check_gaussian_zero_blocks(size, {0, *rest})
+                count += 1
+    size = 256
+    extremes = [
+        set(range(35)),
+        {7 * j for j in range(35)},
+        {j * size // 35 for j in range(35)},
+        {(4 * j * j + 3 * j) % size for j in range(35)},
+        set(),
+    ]
+    schedules = [check_gaussian_zero_blocks(size, occupied) for occupied in extremes]
+    assert all(row[0] == 0 and row[1] <= 5 for row in schedules)
+    return {"small_supports": count, "size_256_first_two": [row[:2] for row in schedules],
+            "size_256_empty_block_counts": [len(row) for row in schedules]}
+
+
 def replay():
     # At missing depth 4, adapt the parity row to ban an entire affine panel.
     degree = 8
@@ -212,6 +259,7 @@ def replay():
         assert hits == 1
     return {"mod4_exhaustions": [exhaust(4, 1), exhaust(2, 2), exhaust(4, 2)],
             "positive_valuation_minimum": native_check(),
+            "gaussian_zero_hierarchy": gaussian_zero_replay(),
             "adaptive_binary_cut": {"mask": mask, "value": desired, "banned_panel_size": len(panel)}}
 
 
