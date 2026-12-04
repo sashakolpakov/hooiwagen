@@ -111,3 +111,5 @@ A long native reference can have a saturation that already meets foreign words. 
 
 
 The ambiguity can occur at the global minimum. At \(n=8,p=257,\omega=2\), the reference \(257\) and the same trials again agree in both tables. Their native plane minima are five and seventeen, respectively. The word \(2-X\) attains five. At squared energy through four, a digit of magnitude two must be the only nonzero digit. For ternary digits the largest occupied power of two exceeds the sum of all lower powers, while the entire absolute sum is at most 255. Both cases exclude native membership for a nonzero word. Thus one of the two trials gives the global minimum, and the shared tables alone cannot say which.
+
+Two input-generated trial words can supply a native direction even when every tested single view misses. A known residue ratio determines a candidate coefficient line, and two pivot lanes price simultaneous physical paths at arbitrary reference height. A separate construction combines partially correct affine predictions on different lanes. [Paired physical views](PAIRED_FOREIGN_VIEWS.md) · [Affine lane agreements](AFFINE_LANE_MAJORITY_CUTS.md)

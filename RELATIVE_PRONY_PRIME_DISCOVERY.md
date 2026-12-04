@@ -103,3 +103,5 @@ This input lies in \([2^{n/4},2^{n/4+1})\). It was selected offline by construct
 
 
 Keeping exactly the same prefix, prime ordering, orientation and cap seven, the same search returns no word on the two independently chosen degree-128 inputs \((5233184513,3567123032)\) and \((6394600193,2277866849)\). These use the displayed prime and root as arguments to the original native check. This measures coverage of the specified first-prime search. Other prefixes, orientations and primes remain available. The replay's optional `--controls` run includes both comparisons.
+
+The paired-record search recovers the certified minimum on both degree-128 controls from the original prime and LLL rows. On the first input its cheapest source row has energy ten and the recovered minimum is seven. On the second both are five. [Record construction, costs and independent lower-shell checks](FOREIGN_RECORD_RATIOS.md)
