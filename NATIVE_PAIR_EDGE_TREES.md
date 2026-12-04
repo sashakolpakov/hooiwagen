@@ -38,8 +38,26 @@ The pair calculation also works on artificially regrouped blocks. For \(m\ge2\),
 
 Two rotated copies can also finish a nonhomogeneous canonical line \(W=x_0+V\). If \(f\) and \(X^s f\) are distinct points of \(W\), then \(f\in W\cap X^{-s}W\). If the directions agree, write \(V=wF\); then \(X^s\in F\) and \((X^s-1)f\in V\) gives \(f\in V\), contradicting nonhomogeneity. Otherwise the intersection of two affine field lines is empty or a single point. All \(2n-1\) rotations and all singleton candidates are directly priceable. The hypothesis asks for two rotations on the same line.
 
+### Searching every integral isometric square root of the retained action
+
+Let \(J\) be multiplication by \(X\) on the ordinary integral coefficient cube, let \(D=J^{2b}\), and put \(d=m/2\). An integral isometry \(S\) with \(S^2=D\) commutes with \(D\). There are exactly
+\[
+                   (2b-1)!!\,(2d)^b
+\]
+such actions. Thus when \(b\) is polylogarithmic, testing the entire class multiplies the work at this level by only \(\exp(O(b\log n))\).
+
+Indeed an integral Euclidean isometry fixing zero permutes the signed coordinate unit vectors. On these vectors \(D\) has \(2b\) orbits of length \(2d\), represented by \(e_i=X^i\) for \(0\le i<2b\). Commutation makes \(S\) permute these orbits, with one shift per orbit. Its permutation squares to the identity. It cannot fix an orbit, since on that orbit its shift would obey \(2t=1\bmod 2d\). Pair the orbits. On each pair \(i<j\) choose \(t\bmod 2d\) freely and set
+\[
+        S e_i=D^t e_j,\qquad S e_j=D^{1-t}e_i .
+\]
+Extending by commutation respects the signs since \(D^d=-I\). These actions are distinct and exhaust the possibilities. If the two physical coefficients on the pair are \(u,v\in O_{F_0}\), its synthetic field coordinate is \(u+Y D^{-t}v\), with \(D\) acting as \(X^{2b}\) on the coefficients. Its squared norm is \(q(u)+q(v)\). Consequently the pair decoder and the final original-prime test above apply unchanged. These matched pairs also carry a conductor involution, obtained by negating the second member of each pair and fixing the first. It conjugates \(S\) to \(-S\) and preserves the ambient metric.
+
+There is an exact boundary to this search. Write \(h(x)=x(\omega)\bmod p\). If a signed permutation \(S\) preserves the given native lattice, \(hS=c h\) for some nonzero residue \(c\), since the two nonzero linear forms have the same kernel modulo \(p\). Evaluating at \(e_0\) gives \(c=\omega^k\). The \(2n\) signed unit vectors have distinct evaluations, so evaluating at every \(e_i\) now forces \(S=J^k\). Imposing \(S^2=D\) leaves exactly \(S=J^b\) and \(S=-J^b\). The other actions can reduce a search by their affine pair laws, while the native congruence still has to be imposed. This classification concerns the coefficient cube and the specified retained action \(D\); fractional overlattices and other metrics can have different isometries.
+
 ## Native edge-path replay
 
 At \(n=8,p=449,\omega=349\) choose scalar lanes (\(m=1\)). The [replay](experiments/native_pair_edge_tree.py) uses the first four LLL rows strictly above the input incumbent seven. All four have energy eight. For each ordered pair of lanes and pair of source rows, take the modular line through the two source projections when both coordinate differences are nonzero. The finite backend enumerates affordable pairs only. It retains edges with at least two affordable pairs and requires two feasible values of the root parameter even at a terminal path. It tries every simple path through all eight vertices beginning at vertex zero. The tests include a fixed-source-pair control and a full original-ball audit after the search. The primes were chosen after exploratory first-shell diagnostics; the executed path search uses no minimizing word or selected lane order.
 
 There are 336 source-pair inspections, 198 distinct edge prices, 676,065 joins and 16,444 terminal prices on the main arm. The path \((0,1,4,5,7,2,6,3)\) uses three different source-row pairs. Its edges separately have \(4,3,3,3,2,2,4\) affordable local pairs. Two complete words survive on the line, of squared lengths six and seven. The native equation \(318t+318=0\bmod449\) picks the energy-seven word at \(t=-1\); the cheaper word at zero is foreign. This recovers one of 32 global minima. No two of the four complete reference rows span any of them, and the fixed-source-pair control also misses every minimum. The same procedure at \(p=337,\omega=191\) makes 57,016 joins and 259 terminal prices and misses the energy-six minimum. These two scalar-lane tests exercise local propagation and the final native selection. They do not implement a large-degree quantum filtration.
+
+A degree-eight experiment holds the local prediction rule fixed across seven signed coordinate pairings. One synthetic pairing retains a global minimum on a line with a cheaper foreign candidate. The canonical pairing misses. [Search costs and comparison](SYNTHETIC_GAUSSIAN_PAIRING.md)

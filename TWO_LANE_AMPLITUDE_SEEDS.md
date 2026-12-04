@@ -74,3 +74,5 @@ For \(G\) independently uniform tables, fix two distinct lanes, a supplier and a
 This bound allows the target and the supplier to be chosen after seeing all the data. If \(B=O(n)\), \(p\ge2^{n/4}\), \(b\to\infty\) and \(\log G=o(n)\), the probability is at most \(2^{-n/4+o(n)}\) because \(m=n/b\) and the ball factor has logarithm \(O((n/b)\log(2+b))\). Thus the random controls test a source that provably fails throughout this range. The masked reference experiment retains arithmetic correlations between entries.
 
 Unrelated suppliers can give different affine two-lane equations along one physical tree. Even without a seed, each priced pair yields a physical affine line or a singleton, and the original native check can select the last value. [Exact edge pricing and native check](NATIVE_PAIR_EDGE_TREES.md)
+
+An alternative for the canonical two-block split searches independent lower-field unit corrections on the two physical halves. On the degree-64 input at 92801 both corrections are needed to improve the incumbent. [Unit correction and complete controls](LOWER_FIELD_UNIT_ARM_JOIN.md)

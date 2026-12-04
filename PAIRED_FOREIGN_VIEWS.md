@@ -88,3 +88,5 @@ At \(n=8,p=257,\omega=2\) the regression uses a width-two binary source with 25 
                   u=y,\qquad v=sy+L_0(2-X)y.
 \]
 All 64 trials are foreign by their binary evaluation. The relation holds modulo \(P^3\). Through \(B=5\), two-edge interpolation tries 37 distinct settings before the local tests. Giving the algorithm two digits of public ratio precision returns an empty certified family. Three digits return the actual minimum five, using the 177-bit scale at its written height. At the exhibited setting the prefix \(y_0=y_1=1\) has spent the entire budget five. Reverse pricing gives a remaining cost of one and discards it. The replay independently checks the native output and rules out smaller words in the original ball. This is a constructed large-height regression; it certifies the cost and local arithmetic without an assumption on the survival fraction of general native prefixes.
+
+A pathwise row calculation can recover the slope and unknown state potentials directly from the input edge labels when the defects along one suitable path admit a bounded representation. [Acquiring the relation before the word](SECTION_SYNDROME_SLOPES.md)
