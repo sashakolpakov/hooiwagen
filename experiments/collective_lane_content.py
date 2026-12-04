@@ -421,6 +421,18 @@ def physical_plane_minimum(anchor, word):
     return best
 
 
+def check_foreign_planes(p, omega, bounds):
+    answers = []
+    for j, upper in enumerate(bounds, start=1):
+        values = [p * p]
+        for v in range(1, isqrt(upper) + 1):
+            u = (-v * pow(omega, j, p) + p // 2) % p - p // 2
+            values.append(u * u + v * v)
+        answers.append(min(values))
+    assert answers == bounds
+    print(f"p={p}: equal mixed module and Gram, native plane squared minima {answers}")
+
+
 if __name__ == "__main__":
     from gaussian_band_norm import lift, profile_from_lags
 
@@ -447,3 +459,5 @@ if __name__ == "__main__":
         )
 
     relative_replay()
+    check_foreign_planes(193, 64, [10, 82])
+    check_foreign_planes(257, 2, [5, 17])

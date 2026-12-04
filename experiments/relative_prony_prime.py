@@ -5,6 +5,7 @@ probes through the fixed bound six. The prefix catalogue and auxiliary-prime
 ordering are chosen for the fixture. See RELATIVE_PRONY_PRIME_DISCOVERY.md.
 """
 
+import argparse
 from collections import defaultdict
 from itertools import combinations, product
 
@@ -163,4 +164,12 @@ def main():
 
 
 if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--controls", action="store_true")
+    args = parser.parse_args()
     main()
+    if args.controls:
+        for p, omega in ((5233184513, 3567123032), (6394600193, 2277866849)):
+            hits = recover(128, p, omega)
+            assert not hits
+            print(f"Independent input p={p}: fixed prefix and first prime give no hit through seven.")
