@@ -49,3 +49,14 @@ Use the integral basis \(1,X^i+X^{-i}\), \(1\le i<d\), of \(O_F\); it follows fr
                      \frac{d(D_0-1)}2\log H .
 \]
 Factor \(A\) over \(F\) and verify candidate roots in every list. This gives at most \(D_0-1\) full norm candidates. For instance \(D_0\ge4\max s_{\mathfrak q}\), \(m_{\mathfrak q}=\lfloor D_0/s_{\mathfrak q}\rfloor\) gives coefficient at least \(D_0/(4s_{\mathfrak q})\) on the left. List sizes, the exact inequality, LLL, factoring and all final checks are charged. For polynomially bounded numerical auxiliary primes the interpolation degree can itself be polynomial. There is no established assurance of sufficient accumulated precision on all dense native inputs.
+
+
+## Further exact selectors
+
+Joint measurements on sibling lags narrow the set of physical norm profiles. A separated pair of lag lists can also recover the physical digits directly. [Conductor lag tree and paired-digit recovery](CONDUCTOR_LAG_TREE.md)
+
+One lower-field module records the ideal divisibility of all lanes. Carrying its relative Gram matrix with a known native reference detects a shorter vector in the saturated span and eliminates the corresponding trial at the first shell. [Collective lane content](COLLECTIVE_LANE_CONTENT.md)
+
+Relative Fourier recurrences can discover a previously unknown auxiliary prime from a short physical prefix. The degree-128 replay uses this prime to complete a shortest word and checks every smaller grade independently. [Relative Prony prime discovery](RELATIVE_PRONY_PRIME_DISCOVERY.md)
+
+For any specified low-degree polynomial remainder, integral and real suffix tests give an exact physical optimizer whose state count is independent of the target height. [Algebraic remainder fibers](ALGEBRAIC_REMAINDER_FIBERS.md)
