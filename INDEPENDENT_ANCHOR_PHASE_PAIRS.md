@@ -46,3 +46,7 @@ At $n=64$, $p=70657$, the 129 native grade-six sources give 256 distinct oriente
 Its 16,384 distinct rows would give 134,209,536 row-pair trials. This is a retrospective exclusion of this particular supplier. The earlier four-anchor construction with different incidence conditions still reaches three minimum orbits on the same input. [Exact phase audit](experiments/degree64_phase_pair_coverage.py) · [Four-anchor construction](FOUR_ANCHOR_SUBLINE_SEARCH.md)
 
 A separate arithmetic selector works when a table predicts enough products of neighboring field evaluations up to an unknown scale. [Scaled product readings](SCALED_CONDUCTOR_PRODUCT_READINGS.md)
+
+Cross-ratios also recover a conductor line from sufficiently many scattered phase observations subject to a common unknown projective map, including when every opposite pair has been removed. [Projectively scrambled readings](UNMARKED_PROJECTIVE_CONDUCTOR.md)
+
+The same 129 degree-64 rows supply three shortest-vector orbits when their two components are allowed different local signed rotations. The replay searches the covered physical pairs before counting the unrestricted shell. [Separate component readings](NATIVE_SEPARATE_HALF_READINGS.md)
