@@ -52,3 +52,5 @@ Seven distinct original source halves have absolute norm one. Exactly four have 
 | 62, even | 68 | 190 | 41 | 41 |
 
 No original source has the required triple ideal. The replay also divides \(h\) by every one of these sources in \(\mathbb Q[Y]/(Y^{32}+1)\). All four monic-power-basis coefficient denominators (least common denominators across each quotient) are exactly \(49601\). This proves that independent arbitrary lower-field units, even with unknown exponents and all root rotations, miss every minimum on the original pool. Applying a lower-field Galois automorphism changes the labeled prime ideals. All 32 angles were checked separately for each source by exact division. Three rows can align both primes, and the fourth has no common angle. The blind gcd search above does not use this retrospective ideal test. [Exact native selection and subsequent ideal audit](experiments/galois_unit_arm_join.py)
+
+The two labeled prime factors can also move independently. A determinant criterion then searches both complete half-field ideals and measures the final answer in the original metric. [Two-ideal selector and finite verification](DIAGONAL_HALF_IDEALS.md)
