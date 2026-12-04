@@ -34,17 +34,17 @@ def orbit(word):
         word = (-word[-1],) + word[:-1]
 
 
-def anchor_lanes():
+def anchor_lanes(prime=P, root=ROOT):
     """Native energy-six pairs (a,1-Y^d), checked before reading lower shells."""
-    values = [pow(THETA[0], i, P) for i in range(M)]
-    slots = {-ROOT * (1 - values[d]) % P: d for d in range(1, M // 2 + 1)}
+    values = [pow(root, 2 * i, prime) for i in range(M)]
+    slots = {-root * (1 - values[d]) % prime: d for d in range(1, M // 2 + 1)}
     assert len(slots) == M // 2
     source, tried = [], 0
 
     def check(row):
         nonlocal tried
         tried += 1
-        key = sum(s * values[i] for i, s in row) % P
+        key = sum(s * values[i] for i, s in row) % prime
         if key in slots:
             source.append((dense(row, M), dense(((0, 1), (slots[key], -1)), M)))
 
@@ -53,21 +53,23 @@ def anchor_lanes():
             check(((j, s),))
     for row in terms(range(M), 4):
         check(row)
-    assert len(source) == 129 and tried == 575424
+    assert tried == 575424
     return [a for a, b in source], [b for a, b in source], tried
 
 
-def classes(values):
+def classes(values, prime=P):
     values = np.asarray(values, dtype=np.int64)
     for _ in range(6):
-        values = values * values % P
+        values = values * values % prime
     return values
 
 
 class Bank:
-    def __init__(self, rows):
-        values = (np.asarray(rows, dtype=np.int64) @ POWERS) % P
-        chars = classes(values)
+    def __init__(self, rows, prime=P, powers=POWERS):
+        self.prime = prime
+        self.powers = powers
+        values = (np.asarray(rows, dtype=np.int64) @ powers) % prime
+        chars = classes(values, prime)
         self.labels = [np.unique(chars[:, i]) for i in range(M)]
         self.global_halves = {min(orbit(v)) for v in rows}
 
