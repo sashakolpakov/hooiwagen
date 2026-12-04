@@ -106,3 +106,14 @@ Integer height alone cannot give such a bound, even with extra polynomial depend
 For a padded source, suppose a record is genuine exactly when none of \(N\) individually priceable placeholder events occurs. If each event has normalized leverage below \(1/(2N)\), the genuine records carry at least half the mass. Otherwise a measurable foreign event can be deleted. For a collection already deleted, let \(J\) count its occurring events. The unweighted root moment \(\sum_v\binom{J(v)}{k+1}=0\) certifies \(J\le k\) on the entire source. Truncated inclusion–exclusion then gives the exact live indicator \(\sum_{i=0}^k(-1)^i\binom Ji\) on every prefix. Charge all joint event moments, including the order-\(k+1\) test. This permits arbitrarily many overlapping deletions when their simultaneous multiplicity stays small.
 
 Exact grades can still leave many physically distinct words in a trial. [Exact-grade control](EXACT_GRADE_RELATIVE_SECTIONS.md) gives a family where separate child sampling and a first-order field section both fail to resolve that multiplicity. [Transverse conductor recursion](TRANSVERSE_CONDUCTOR_RECURSION.md) gives an independent exact search when the coefficient pairs have few departures from a common rational slope along the tower.
+
+### A first-shell panel check
+
+Two finite branches exercise the degree-one separator. In each there are four physical records and one genuine word. Every pair of primes in the chosen panel admits a foreign record, and the learned indicator is the sum of the three divisibility bits minus two.
+
+| Degree, native prime and root | Child grades | Left class | Raw target | Prime panel | Largest period used for fitting | Full joint period |
+| --- | --- | --- | --- | --- | --- | --- |
+| \(8,1873,1093\) | \(2,7\) | \(3\bmod 57\) | \(0\) | \(2,5,7\) | 1,995 | 3,990 |
+| \(16,16481,11479\) | \(2,3\) | \(41\bmod116\) | \(16481\) | \(3,5,7\) | 4,060 | 12,180 |
+
+The replay learns the indicator on each branch, uses it for every prefix, then checks all prefix counts against physical enumeration. Independent unrestricted counts confirm minimum 9 with 16 shortest words in the first lattice and minimum 5 with 32 in the second. The branches and panels were selected by searching for examples where each pair fails. The direct sparse join used less total work on both fixtures. It scanned 596 and 3,614 join entries, compared with 2,106 and 12,145 for the panel algorithm including fitting. These examples establish exact compression of the simultaneous tests and a reduction in the largest required period. [Prime-panel replay](experiments/prime_panel_readout.py)
