@@ -50,6 +50,8 @@ The menu includes interleaved and reverse order and each cyclic shift of the odd
 
 The initial source has polynomial cost per order. The missing uniform estimate concerns the probability of selecting a minimum or the total number of affine lines required to find or certify one. The number of distinct Gauss reductions alone does not bound this work.
 
+An adaptive search can acquire both the row order and the affine lines when just one minimum has a path with sufficiently few genuinely branching steps. [One-path guarantee and joint stride test](NATIVE_AFFINE_PATH_SEARCH.md)
+
 ## Ranking several directions and pricing the first omission
 
 There is also a source with an adjustable width \(K\). At each projected lattice keep up to \(K\) distinct primitive lines. In the binary inverse image of each old line, stream primitive lines in order of squared length. Merge the streams, identifying a primitive vector and its negative. Retain the first \(K\) distinct lines and record the squared length \(b_i\) of the first further distinct line. Zero projects into every retained line and may acquire a nonzero vertical component at the next step. Starting with the entire one-dimensional first image therefore covers this case.
@@ -66,7 +68,7 @@ $$
 
 The smallest upper and the largest lower bounds from any menu of orders can be combined. Doubling \(K\) until the bounds meet gives an exact algorithm with an input-dependent complexity bound. For a fixed order let \(W\) be the largest number of distinct lines in any \(L_i\) with primitive square at most \(\mu(L)\). At width \(K\ge W\), induction retains every projection of every minimum. All omitted primitive squares exceed \(\mu(L)\), which certifies the returned value. The total cost of doubling is \(D(1+W)^3\operatorname{poly}(S,\log(2+W))\). The algorithm needs neither \(W\) nor \(\mu\) as input. This sufficient bound concerns actual prefix projections and can be much larger than the width needed to find a witness.
 
-On the degree-sixteen fixture, width eight finds square four in one of ten orders; width 32 finds it in all ten. On the degree-eight fixture, width eight finds square eleven in all six orders. At width 32 the combined lower bound from the first omissions is still one on both inputs. The full-shell checks above supply the exact lower bounds for these replays. A uniform small-width guarantee at a global minimum is open.
+On the degree-sixteen fixture, width eight finds square four in one of ten orders. Width 32 finds it in all ten. On the degree-eight fixture, width eight finds square eleven in all six orders. At width 32 the combined lower bound from the first omissions is still one on both inputs. The full-shell checks above supply the exact lower bounds for these replays. A uniform small-width guarantee at a global minimum is open.
 
 The five replays can be run from a repository checkout with Python 3.
 
