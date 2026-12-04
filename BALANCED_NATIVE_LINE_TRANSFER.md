@@ -78,3 +78,13 @@ $$
  (t,j,k,l)=(5,29,15,17),\qquad f=X-X^{12}+X^{35}-X^{52}.
 $$
 Its auxiliary energy is exactly $910359/655370$. Its parent determinant lower bound is $0.8583877753\ldots$, its actual mixed-line determinant is $1.0788978940\ldots$, and its common ideal has norm two. The code verifies both inequalities by integer powers and compares the recovered words to the independently enumerated shell. This second result is a recovery developed after seeing the held-out failure. It does not establish that trying every level reaches a minimum on every input. [Six full chart searches and shell controls](experiments/balanced_native_line.py)
+
+## What averaging determinant certificates can pay
+
+Let the original lattice have integer dimension \(D\) and Gram \(G\). For each positive proxy form \(Q_i\) on its rational space let \(\overline Q_i\) denote the average of its rotated forms under a finite group of original isometries. Suppose \(w_i\ge0\) and \(\sum_i w_i\overline Q_i\preceq G\). For full-rank search sublattices \(M_i\subseteq L\) of index \(d_i\), their squared normalized determinants satisfy
+\[
+    \sum_i w_i d_i^{-2/D} g_{Q_i}(M_i)\le g_G(L).
+\]
+Indeed, in an original integral basis the summand before weighting, divided by \(g_G(L)\), is \(\det(G^{-1} Q_i)^{1/D}\). This is at most \(\operatorname{tr}(G^{-1}Q_i)/D\) by arithmetic–geometric mean. The trace is unchanged on rotation. The weighted PSD inequality finishes the proof.
+
+Consequently a coverage certificate of the form \(\mu(L)\le c\sum_i w_i g_{Q_i}(M_i)\) needs some \(d_i\ge[\mu(L)/(c g_G(L))]^{D/2}\). This necessity holds even if target membership in the sublattices is supplied for free. At ratio proportional to \(D\) it requires \(\exp((D/2)\log D-O(D))\) index. An actual child's larger determinant can pay for recursion after that line is reached. This full-dimensional averaging rule therefore supplies no uniform root guarantee on the dense native family. A rule using exact proxy minima or a target-specific bound on an orbit has a different hypothesis. [Algebraically selected lines and completion of a named partial word](PROJECTIVE_CM_PHASE_CUTS.md)

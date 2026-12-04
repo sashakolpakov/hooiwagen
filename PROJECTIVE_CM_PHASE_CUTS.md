@@ -68,6 +68,57 @@ Its direction has degree \(m/2\) over \(\mathbb Q\): the ratios of any two nonze
 \]
 Check the result in the genuine affine lattice and objective. This price depends on the two phase lists and field arithmetic. It applies to a named partial with one complementary field coordinate at any degree, even if enumerating that coordinate's affordable words is expensive. For several remaining field coordinates, the same calculation fixes only the measured projection. All unmeasured coordinates still need to be priced. No bound on the two phase lists follows from the energy of an arbitrary omitted partial.
 
+### Choosing two completed anchors before learning the target
+
+Let the remaining coordinate range over a named affine coset \(b_0+I\) of a fractional \(S\)-ideal. Take \(N\ge2\) distinct input anchors \(c_j\) in this coset, so \(b-c_j\in I\). Try a pair uniformly without replacement and include both anchors among the trial words. If \(b\) is covered by the phase menus of \(H\) anchors, counting equality with an anchor as coverage, the pair has two covered entries with probability \(H(H-1)/(N(N-1))\). This applies before either partner is chosen. On that event distinct phases recover \(b\) by the division above. For equal phases of nonzero differences, \((b-c_i)/(c_j-c_i)\in F^+\). Thus the pair always supplies a target or a genuine half-dimensional cut. Its affine line \(c_i+(c_j-c_i)F^+\) can be tried even when both phase lists are empty. Exhausting a written pool costs at most \(\binom N2\) pair prices.
+
+A second computable statistic distinguishes direct recovery from the half-dimensional case. Let \(K\) be the largest number of input anchors on one affine \(F^+\)-line. Count the anchors on the line of every pair, testing whether a quotient is real. This takes \(O(N^3)\) field operations. For a fixed target, at most \(K-1\) other anchors can give the same nonzero-difference phase as a fixed one. A pair that includes the target itself gives it directly. Therefore the probability of direct recovery is at least \(H(H-K)/(N(N-1))\) whenever \(H>K\).
+
+There is an input-computable sufficient lower bound for \(H\). For each anchor choose a positive embedding weight \(w_j\), conjugation-invariant, with geometric mean \(G_j\). Use the complete unmatched-ideal search through \(W_j\) relative to \(T=I\). Define
+\[
+   E_j(b)=m^{-1}\sum_\sigma w_{j,\sigma}|\sigma(b-c_j)|^2,\qquad
+   t_j=G_j(W_j N I)^{2/m}.
+\]
+For \(e=b-c_j\ne0\), the ideal \(D=(e)I^{-1}\) is integral, so
+\[
+   N\operatorname{num}(D/\bar D)\le ND
+       = |N e|/N I\le (E_j(b)/G_j)^{m/2}/N I.
+\]
+Consequently \(E_j(b)\le t_j\) suffices for coverage. If \(\sum_j E_j(b)/t_j\le N-H_0\) on the possible completions, at least \(H_0\) anchors cover each of them. For an ellipsoid \(q_0(b)\le B\), a checkable certificate is a scalar \(\lambda\ge0\) for which the quadratic polynomial
+\[
+       N-H_0-\sum_j E_j(b)/t_j-\lambda(B-q_0(b))
+\]
+has a positive semidefinite homogenized matrix. Rational weights from \(F^+\), a rational \(\lambda\) and certified rational lower bounds for the \(t_j\) give an exact conservative test. For fixed rational thresholds and quadratics, this one-variable matrix inequality can also be decided by testing where all coefficients in the variable \(z\) of \(\det(zI+M(\lambda))\) are nonnegative, using univariate real-root isolation. Here \(M(\lambda)\) denotes the displayed homogenized matrix. This gives a premeasurement bound on selecting a target or a preserving cut. Pricing the remaining real affine line and obtaining \(H_0\ge2\) on a general input are separate costs. With unweighted norm budgets, every nonzero difference already costs at least \(\mu(I)\). If \(\mu(I)>(W_j NI)^{2/m}\), this energy certificate cannot cover a distinct anchor, although its actual asymmetric divisor can still be small.
+
+At \(n=8,p=241,\omega=111\), two completed anchors of total energies 24 and 67 recover the unique affordable right half at residue 202 with its left half fixed. The unshifted menu has no hit on that same fiber. The full search tries 240 input pairs of completed anchors and 13,440 exact phase solves. It finds all 16 minima of energy five. They form one signed rotation orbit, already reached by LLL. This is a strict improvement on the named fiber. The fixture was selected after screening. The experiment uses the exact two-phase division, without claiming the sufficient ellipsoid certificate holds. [Translated phase replay](experiments/translated_native_phase_fiber.py)
+
+### A cut after an unsuccessful search
+
+The same test can return linear inequalities on the **original** remaining coordinate. Fix its cap \(q(b)\le e\) in the unweighted coefficient metric and use the preceding unweighted thresholds \(t_j\). First test all anchors and all distinct-phase divisions, including original affine membership and cost. If no affordable word was returned, then for any remaining affordable \(b\) all covered anchors lie on a single affine \(F^+\)-line through \(b\). Indeed, two different such lines would give distinct phases and the division would have returned \(b\).
+
+Compute all affine \(F^+\)-lines determined by pairs of anchors. A set of zero or one covered anchors is contained in some such line as well. For at least one of these input lines \(\ell\), every \(c_j\notin\ell\) is uncovered, and hence \(q(b-c_j)>t_j\). It follows that every surviving \(b\) belongs to the union of the following at most \(\binom N2\) polyhedra, one per \(\ell\):
+\[
+              2\langle c_j,b\rangle < e+q(c_j)-t_j
+                       \qquad(c_j\notin\ell).
+\]
+Expanding the square gives the inequality even when \(q(b)<e\). Rational lower bounds on \(t_j\) give rational cuts. For every \(j\) the weaker inequality \(2\langle c_j,b\rangle\le e+q(c_j)\) holds throughout the ball.
+
+An alternative to branching over these polyhedra uses one LP. At a trial center \(b'\), ask for \(\lambda_\ell\ge0\) of sum one with
+\[
+     2\langle c_j,b'\rangle\le e+q(c_j)
+           -t_j\Big(1-\sum_{\ell\ni c_j}\lambda_\ell\Big)
+                      \qquad(1\le j\le N).
+\]
+Each remaining affordable word passes, by taking a point mass on a line containing its covered anchors. Infeasibility yields a separating linear inequality by LP duality. This tests for a preserving cut even when none of the equal-phase real affine lines has been priced. If all those lines were also priced and failed, at most one anchor is covered and the LP can use singleton column sets instead. The tests cost polynomially many operations in the written pool and its phase lists, apart from optional real-line pricing. They can be applied again in a restricted domain as long as each probe checks its current constraints. The argument gives no guarantee on the volume removed or the number of rounds needed on a general input.
+
+A strict LP cut inside the original ball also exposes a short **homogeneous** word. Put \(t_*=\max_j t_j\). If the LP fails at \(q(b')\le e\), some two distinct anchors satisfy
+\[
+                         0<q(c_i-c_j)<2t_* .
+\]
+To prove this, write \(E'_j=e+q(c_j)-2\langle c_j,b'\rangle\). The possible vectors dominated coordinatewise by a convex combination of input-line indicators form a downward-closed polyhedron. Separation of the vector with entries \(1-E'_j/t_j\) gives nonnegative weights \(w_j\) of sum one with \(\sum w_j E'_j/t_j<1-M\), where \(M\) is the maximum weight of one input line. Each \(E'_j\ge q(c_j-b')\ge0\). Thus the variance of an anchor drawn with weights \(w_j\) is below \(t_*(1-M)\). Two independent draws have mean squared difference twice this variance and are distinct with probability \(1-\sum_j w_j^2\ge1-M\), since every anchor belongs to an input line. At least one distinct pair has the stated energy. Its difference is in \(I\), so checking all pairs actually finds such a word. If \(I\) is the native kernel of the remaining physical block, this is an original native word on that block. In fact a failure yields two \(F^+\)-independent differences below the same bound. For any fixed \(F^+\)-direction, partition the anchors by its parallel affine lines. Every occupied part is contained in one input line or is a singleton, hence has weight at most \(M\). Two draws are in different parts with probability at least \(1-M\). The same expectation bound supplies a short difference outside the fixed direction. Apply this with the direction of the first short difference. In particular, for \(\mu(I)\ge2t_*\) the LP passes every real center in the ball. This limits the cutting scheme in the dense regime even before considering the cost of repeated cuts.
+
+The cut can strictly separate an interior center while retaining actual completions. A small Gaussian example uses \(b\in1+4\mathbb Z[i]\), \(e=9\), anchors \(5,9,9+4i\), and budgets \(W=(16,16,4)\). The thresholds are \(256,256,64\). The only affordable words are \(1,-3\); their first two differences are real. Dividing the third differences by \(4\) gives \(-2-i\) and \(-3-i=(-1-i)(2-i)\), respectively. The unmatched numerator has norm five in both cases, so neither affordable word has two distinct covered phases. No anchor is affordable. At the real center \(b'=299/100\) inside the ball, the first two LP rows force at least \(1-1007/6400\) of the line mass onto the real line. The third anchor lies off that line and requires \(1182/6400\) of mass. Summing the three normalized LP constraints gives the explicit cut \(50\operatorname{Re} b+16\operatorname{Im} b\le146\). The LP rejects this center with a gap of \(7/256\), while both genuine completions satisfy the unpriced real line. This is an affine Gaussian control, outside the dense native regime.
+
 ## Repetition and bit cost
 
 Price the kernel and eigenlines in the original lattice. Given an integral objective and an upper bound \(B_0\) from any input nonzero vector, prune a rank-one child if its squared normalized determinant exceeds \(B_0\). Rank-one semistability in the restricted invariant metric makes this safe. Refresh the basis in the original metric after each cut. Retained Gram determinants are at most \(B_0^{\dim L}\); LLL and the inverse of the original Gram give polynomial bit bounds in the original coordinates. A nonzero refreshed basis vector identifies the child's rational span with its scalar field. Powers of the given scalar action supply the coordinate change by one polynomial-size linear solve. The next conductor restriction again has rank two. At degree two, minimize the original form over the actual binary lattice. [Semistability and basis-height proof](BINARY_FORM_DESCENT.md)
