@@ -14,6 +14,8 @@ If a subgroup of the signed rotations preserves \(C\) and is transitive on a cho
 
 ## Four physical parity sectors
 
+Allowing a translation also gives nonzero targets when only the increments have native images. On this same input an exact two-dimensional closest-vector calculation selects a Gaussian reading and certifies it on an entire energy cap. [Translated target and blind scan](TRANSLATED_CONDUCTOR_TARGETS.md)
+
 Take \(n=8\), \(p=3217\), \(\omega=279\) and \(d=4\), so \(F=\mathbb Q(i)\). Split physical words \(f\) according to the sum of their even-indexed coefficients and the sum of their odd-indexed coefficients, each modulo two. This preselected pair of coordinate parities partitions the full native lattice into four affine sectors of index four. Ordinary native LLL gives an energy cap of eleven. The donor is the third row of the integer kernel LLL construction in the linked note. Its coefficients in increasing order are
 \[
  G=(-12,14,9,13,-6,1,-7,0).
