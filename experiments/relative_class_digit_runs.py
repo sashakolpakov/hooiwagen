@@ -173,6 +173,7 @@ def acquire_foreign_prime(profile, single_child):
     assert ell == 223 and local == nmod_poly([-1, 29, 1], ell)
     discriminant = (int(local[1]) ** 2 - 4 * int(local[0])) % ell
     assert pow(discriminant, (ell - 1) // 2, ell) == ell - 1
+    check_foreign_branch(ell, local)
     print(f"{len(sums)} signed rotations, best shift {shift} sign {sign:+d}, energy 20.")
     print(f"{N // 2} dyadic divisors, best exponent {divisor}, energy 13; norm p*{ell}^2, gcd {local}.")
 
@@ -205,22 +206,44 @@ def discover_profiles():
     return profiles
 
 
-def exclude_energy_five():
-    # A degree-32 factor of this profile has energy exactly 5. Its coefficient
-    # pattern must be five units, or one double and one unit, up to signs.
-    powers = [pow(ROOT0, i, P) for i in range(N)]
-    signed_pairs = {}
-    for i, j in combinations(range(N), 2):
-        for a, b in product((-1, 1), repeat=2):
-            assert (2 * a * powers[i] + b * powers[j]) % P
-            assert (a * powers[i] + 2 * b * powers[j]) % P
-            key = (a * powers[i] + b * powers[j]) % P
-            signed_pairs.setdefault(key, []).append((1 << i) | (1 << j))
-    for sites in combinations(range(N), 3):
-        mask = sum(1 << i for i in sites)
-        for signs in product((-1, 1), repeat=3):
-            partner = -sum(a * powers[i] for a, i in zip(signs, sites)) % P
-            assert all(mask & pair for pair in signed_pairs.get(partner, ()))
+def exclude_pure_through_seven():
+    # Rotate a unit digit to +1, or the unique double digit to +2.
+    # The other digits are units. A disjoint split needs at most two triples.
+    powers = [pow(ROOT0, j, P) for j in range(N)]
+    tables = []
+    for size in range(4):
+        table = {}
+        for sites in combinations(range(1, N), size):
+            mask = sum(1 << i for i in sites)
+            for signs in product((-1, 1), repeat=size):
+                key = sum(a * powers[i] for i, a in zip(sites, signs)) % P
+                table.setdefault(key, []).append(mask)
+        tables.append(table)
+    for grade in range(1, 8):
+        left = (grade - 1) // 2
+        right = grade - 1 - left
+        for key, masks in tables[left].items():
+            other = tables[right].get((-1 - key) % P, ())
+            assert all(a & b for a in masks for b in other)
+        if grade >= 4:
+            assert (-2) % P not in tables[grade - 4]
+
+
+def check_foreign_branch(ell, local):
+    # Irreducibility after substitution makes the four coefficient lanes
+    # independent over the residue field of the lower prime.
+    x = nmod_poly([0, 1], ell)
+    upstairs = sum((int(c) * x ** (4 * i) for i, c in enumerate(local)), nmod_poly([], ell))
+    assert upstairs.factor() == (1, [(upstairs, 1)])
+    powers = [x**j % local for j in range(N)]
+    one = powers[0]
+    for size in range(3):
+        for sites in combinations(range(1, N), size):
+            for signs in product((-1, 1), repeat=size):
+                assert one + sum((a * powers[j] for j, a in zip(sites, signs)), 0)
+    assert (one - powers[1] + powers[7] + powers[8]) == 0
+    print(f"All primes above {ell} have lower minimum 4 and relative residue degree 4.")
+    print("A mixed word in such a prime costs at least 8; all pure native lanes are empty through 7.")
 
 
 def realize(allocation, exponents, edge, profile, power_generator):
@@ -275,7 +298,7 @@ def main():
     assert real_profile == 5 - (Y - Y**31) + (Y**3 - Y**29) + (Y**10 - Y**22)
     assert real_profile == conjugate(real_profile)
     assert PHI.resultant(real_profile) == P**2 and real_profile(ROOT0) % P == 0
-    exclude_energy_five()
+    exclude_pure_through_seven()
 
     exponents = [2] + [1] * 15
     even_total = sum(exponents[2 * i] * 2**i for i in range(8))
