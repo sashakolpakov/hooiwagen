@@ -83,3 +83,27 @@ Suppose a failed division supplies an integral intersection \(y\) in the compati
 It holds without knowing the value of the original minimum and preserves every globally minimizing completion with this left component. For pruning at a general decision threshold, the separate image-ideal bound holds on every affordable completion. In the degree-eight example it gives the stronger inequality. The actual global minimum is three, while every nonzero pure right word has integral energy at least \(\lceil\sqrt{17}\rceil=5\). The new minimum comparison makes no additional gain there.
 
 The native chord and dense dyadic calculations have different consequences for iteration. On the degree-eight example the discrete cut removes two distinct fractional points that survive the fitted norm test. Within the larger box of individually affordable integer digits, the discrete cut also excludes a native candidate of energy three, and the intersection cut excludes another of energy four. The right budget is two. In the dense dyadic family parity is already known, and any global halfspace preserving all minima deletes at most one wrong sign corner. Neither calculation bounds the number of cuts needed on an arbitrary original prime input. [Native weighted chord](WEIGHTED_NATIVE_PHASE_CHORD.md) · [Discrete phase gaps and native centers](NATIVE_PHASE_DEFECT_GAPS.md) · [Dense dyadic cut and midpoint bound](WEIGHTED_DYADIC_PHASE_CUT.md)
+
+## One cut for a whole polyhedral cell
+
+Suppose a previous transfer has returned a nonempty bounded rational polytope \(P_0\) of trial points in the right ball. Coordinates fixed by earlier moves can be equalities. The anchors, norm thresholds and incidence lines are the same throughout the cell. If **every** point in \(P_0\) violates some fitted cut, then **one** weight choice and **one** affine cut reject the entire cell. No enumeration of its vertices or candidate integral suffixes is needed.
+
+For a feasible pair of matrix and mass tuples \(w=(A_j,\lambda_j)_j\) set
+\[
+ G(w,z)=H(w)-e+q(z)-\sum_j q_{A_j}(c_j-z).
+\]
+Its dependence on \(z\) is convex with Hessian \(2({\bf1}-\sum_j A_j)\). It is continuous and concave in \(w\), including the minimum over the incidence lines. Compact convex minimax gives
+\[
+ \min_{z\in P_0}\max_w G(w,z)=\max_w\min_{z\in P_0}G(w,z).
+\]
+The common value is positive by compactness if every point violates a fitted cut. At a maximizing \(w\), take a minimizer \(z_*\) of its quadratic on \(P_0\). The first-order condition gives \(\nabla_z G(w,z_*)\cdot(z-z_*)\ge0\) throughout the cell. This gradient equals minus the gradient of the affine majorant \(U_{z_*}\) in its argument. Hence \(H(w)-U_{z_*}(z)\ge G(w,z_*)>0\) throughout the cell. Every affordable original completion obeys the opposite inequality after its positively weighted phase trials have failed.
+
+For a requested margin \(\epsilon\), search over the same rational matrix/mass body as before. To separate the new constraints \(G(w,z)\ge\epsilon/2\) for all \(z\in P_0\), minimize one rational convex quadratic over the supplied rational polytope, choose a minimum-mass complement of an incidence line and use its violated affine inequality in the variables \(w\). Rational convex quadratic programming has polynomial bit complexity and permits an exact rational minimizer. The structural-ball argument in the pointwise proof carries through with a uniform bound on the affine objectives over \(P_0\). Thus the bit cost is polynomial also in the cell description and \(\log(1/\epsilon)\) when the optimum is at least \(\epsilon\). At the final rational witness recheck the minimizing quadratic and the affine separation. This cost concerns a written cell; obtaining all relevant cells remains an obligation. [Kozlov, Tarasov and Khachiyan on convex quadratic programming](https://www.sciencedirect.com/science/article/pii/0041555380900981)
+
+There is a compact description of the exact real survivor as well. Replace \(v_\sigma\) in the no-cut test above by \(V_\sigma-|\sigma z|^2\). The conditions become
+\[
+ V_\sigma\ge|\sigma z|^2,\qquad \operatorname{mean}V_\sigma\le e,\qquad
+ \operatorname{GM}_\sigma\!\left(V_\sigma-2\Re(\overline{\sigma c_j}\,\sigma z)+|\sigma c_j|^2\right)
+ \ge t_j(1-\pi_j).
+\]
+All quantities inside the geometric means are nonnegative. These constraints are jointly convex in the cell coordinates \(z\), the lifted variables \(V\), and the line mixture. In rational multiplication matrices the first condition is the Schur complement \(V-M_z^{\mathsf T}M_z\succeq0\); the geometric mean is the determinant root of the corresponding nonnegative real multiplication matrix. In particular, an exposed cell intersecting the protected inner ball cannot be excluded in its entirety by this fitted family alone.
