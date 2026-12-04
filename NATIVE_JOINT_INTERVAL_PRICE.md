@@ -12,6 +12,14 @@ The disjoint progressions also give exact counts. Compute their cumulative count
 
 At $n=64,p=65537,\omega=13987$, pin $+1$ at zero, use a right two-site block of energy at most 16 and a disjoint nuisance monomial with $|t|\le256$. Vary the nuisance site and right block from the input. The winning chart had nuisance site 6 and right sites $(31,32)$. Its three feasible offsets were $-254,1,256$ with full energies $64526,3,65538$. The uniform state over these offsets therefore assigns probability $1/3$ to $1-X^6+X^{32}$. The order of $\omega$ excludes energies one and two. The search used 38 right systems, 176 chart queries and 36,530 wrap cells. A separate 29-offset run corrects to just one physical word, including at offset zero. The replay checks 3,880 small charts exhaustively. [Exact sweep, optimization and finite checks](experiments/native_interval_progressions.py)
 
+### Preparing the source before choosing a winning block
+
+For an input-specified finite menu, concatenate all the disjoint offset tables, retaining the chart label. Prefix counts over charts and then over runs give a reversible bijection from consecutive indices to all priced chart–offset pairs. The normalization uses the integer counts and the physical caps alone. Overlaps between charts are counted as distinct labeled states. The preparation cost includes constructing every table and its cumulative counts.
+
+The complete degree-64 menu above has 2,015 choices with nonempty right support. Exhausting it used 421,589 wrap cells and returned complete tables on every chart. Of these tables 850 were occupied, containing 1,555 labeled states in all. The uniform source over those indices is specified before inspecting the full energies. Six labels give a global minimum, hence the exact ideal ground-state measurement probability is **$6/1555$**. The replay checked every inverse global rank and every original prime congruence. It checks the arithmetic of the state preparation classically.
+
+A second preparation chooses a chart uniformly from the entire input menu and computes only that chart's table. On an empty or uncertified chart it outputs a flagged fallback such as the native constant word $p$. Otherwise it prepares a uniform offset within that table. Keeping the chart label makes the minimum probability the average of the per-chart fractions, with zero for the flagged branches on this input. The complete replay gives **$8/6045$**. The largest chart used 385 wrap cells; a circuit can use the direct input bound $2T+1=513$ cell steps on each branch here. This second distribution requires no choice of an occupied or winning chart. The fractions are specific to the displayed prime, caps and menu.
+
 ## Finding common frequencies from the input
 
 Let $H\ge1$ and choose integer tolerances $E_\nu\ge0$ with $E_\nu T_\nu\le p$. Suppose there are $r_0$ unknown rows $h_j\in\mathbb F_p^k$ with

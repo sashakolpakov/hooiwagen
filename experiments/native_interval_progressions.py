@@ -369,12 +369,7 @@ def native_join():
     raise AssertionError("no native minimum found in the input-only pair search")
 
 
-def disjoint_join():
-    n, p, omega = 64, 65537, 13987
-    assert pow(omega, n, p) == p - 1
-    weights = [pow(omega, i, p) for i in range(n)]
-    radius, width = 16, 256
-    counts = Counter()
+def disjoint_charts(n, p, weights, radius, width):
     systems = {}
     for j in range(1, n):
         scale = weights[j]
@@ -387,71 +382,141 @@ def disjoint_join():
                 systems[sites] = ResidueRuns(
                     p, physical, calibrated_rows(p, physical), radius
                 )
-                counts["right_systems"] += 1
             inverse = systems[sites]
             runs, cells = inverse.query(-1, scale, width)
-            counts["charts"] += 1
-            if runs is None:
-                counts["uncertified"] += 1
-                continue
-            counts["cells"] += cells
-            counts["priced_runs"] += len(runs)
-            counts["empty"] += not runs
-            best = None
-            zero_energy = None
-            for run in runs:
-                base = run.first_word + (-run.first_t,)
-                change = run.step_word + (-run.step_t,)
-                pos = least_index(base, change, run.count)
-                values = tuple(a + pos * b for a, b in zip(base, change))
-                energy = 1 + dot(values, values)
-                offset = -values[-1]
-                word = {i: a for i, a in zip(sites + (j,), values) if a} | {0: 1}
-                assert sum(a * weights[i] for i, a in word.items()) % p == 0
-                if best is None or energy < best[0]:
-                    best = (energy, offset, word)
-                if -run.first_t % run.step_t == 0:
-                    k = -run.first_t // run.step_t
-                    if 0 <= k < run.count:
-                        at_zero = tuple(
-                            a + k * b for a, b in zip(run.first_word, run.step_word)
-                        )
-                        zero_energy = 1 + dot(at_zero, at_zero)
-            if best is None or best[0] != 3 or not best[1] or zero_energy == 3:
-                continue
-            old = NativeInterval(p, inverse.weights, scale, radius, width).query(-1)
-            counts["old_gate_tests"] += 1
-            if old.status == "UNKNOWN":
-                lookup = OffsetIndex(runs)
-                assert lookup.size == 3
-                energies = {}
-                for index in range(lookup.size):
-                    t, v = lookup.unrank(index)
-                    energies[t] = 1 + t * t + dot(v, v)
-                mass = Fraction(sum(e == best[0] for e in energies.values()), lookup.size)
-                assert mass == Fraction(1, 3)
-                return {
-                    "n": n,
-                    "p": p,
-                    "root": omega,
-                    "right_sites": sites,
-                    "nuisance_site": j,
-                    "scale": scale,
-                    "center": p - 1,
-                    "physical_cap": radius,
-                    "width": width,
-                    "old_gate": old.status,
-                    "winning_chart_cells": cells,
-                    "winning_chart_runs": [asdict(run) for run in runs],
-                    "zero_offset_energy": zero_energy,
-                    "winning_offset": best[1],
-                    "minimum_native_energy": best[0],
-                    "minimum_word": best[2],
-                    "prepared_offset_energies": energies,
-                    "minimum_mass_on_uniform_offsets": [mass.numerator, mass.denominator],
-                    "work": dict(counts),
-                }
+            yield j, sites, inverse, runs, cells
+
+
+def disjoint_join():
+    n, p, omega = 64, 65537, 13987
+    assert pow(omega, n, p) == p - 1
+    weights = [pow(omega, i, p) for i in range(n)]
+    radius, width = 16, 256
+    counts = Counter()
+    seen_systems = set()
+    for j, sites, inverse, runs, cells in disjoint_charts(n, p, weights, radius, width):
+        scale = weights[j]
+        seen_systems.add(sites)
+        counts["right_systems"] = len(seen_systems)
+        counts["charts"] += 1
+        if runs is None:
+            counts["uncertified"] += 1
+            continue
+        counts["cells"] += cells
+        counts["priced_runs"] += len(runs)
+        counts["empty"] += not runs
+        best = None
+        zero_energy = None
+        for run in runs:
+            base = run.first_word + (-run.first_t,)
+            change = run.step_word + (-run.step_t,)
+            pos = least_index(base, change, run.count)
+            values = tuple(a + pos * b for a, b in zip(base, change))
+            energy = 1 + dot(values, values)
+            offset = -values[-1]
+            word = {i: a for i, a in zip(sites + (j,), values) if a} | {0: 1}
+            assert sum(a * weights[i] for i, a in word.items()) % p == 0
+            if best is None or energy < best[0]:
+                best = (energy, offset, word)
+            if -run.first_t % run.step_t == 0:
+                k = -run.first_t // run.step_t
+                if 0 <= k < run.count:
+                    at_zero = tuple(
+                        a + k * b for a, b in zip(run.first_word, run.step_word)
+                    )
+                    zero_energy = 1 + dot(at_zero, at_zero)
+        if best is None or best[0] != 3 or not best[1] or zero_energy == 3:
+            continue
+        old = NativeInterval(p, inverse.weights, scale, radius, width).query(-1)
+        counts["old_gate_tests"] += 1
+        if old.status == "UNKNOWN":
+            lookup = OffsetIndex(runs)
+            assert lookup.size == 3
+            energies = {}
+            for index in range(lookup.size):
+                t, v = lookup.unrank(index)
+                energies[t] = 1 + t * t + dot(v, v)
+            mass = Fraction(sum(e == best[0] for e in energies.values()), lookup.size)
+            assert mass == Fraction(1, 3)
+            return {
+                "n": n,
+                "p": p,
+                "root": omega,
+                "right_sites": sites,
+                "nuisance_site": j,
+                "scale": scale,
+                "center": p - 1,
+                "physical_cap": radius,
+                "width": width,
+                "old_gate": old.status,
+                "winning_chart_cells": cells,
+                "winning_chart_runs": [asdict(run) for run in runs],
+                "zero_offset_energy": zero_energy,
+                "winning_offset": best[1],
+                "minimum_native_energy": best[0],
+                "minimum_word": best[2],
+                "prepared_offset_energies": energies,
+                "minimum_mass_on_uniform_offsets": [mass.numerator, mass.denominator],
+                "work": dict(counts),
+            }
     raise AssertionError("no nonzero-offset global minimum in the disjoint search")
+
+
+def full_menu_source():
+    """Compile a normalized source before inspecting any assembled word's energy."""
+    n, p, omega = 64, 65537, 13987
+    weights = [pow(omega, i, p) for i in range(n)]
+    charts = []
+    ends = [0]
+    counts = Counter()
+    for j, sites, _, runs, cells in disjoint_charts(n, p, weights, 16, 256):
+        counts["charts"] += 1
+        counts["wrap_cells"] += cells
+        counts["max_cells_per_chart"] = max(counts["max_cells_per_chart"], cells)
+        if runs is None:
+            counts["uncertified_charts"] += 1
+        elif not runs:
+            counts["empty_charts"] += 1
+        else:
+            index = OffsetIndex(runs)
+            charts.append((j, sites, index))
+            ends.append(ends[-1] + index.size)
+    if not charts:
+        raise AssertionError("the input menu has no priced states")
+
+    # Source construction ends here. The audit reads out its entire finite
+    # support and checks the native equation and the inverse global rank.
+    energies = Counter()
+    weighted_energies = Counter()
+    for label in range(ends[-1]):
+        chart = bisect_right(ends, label) - 1
+        j, sites, index = charts[chart]
+        t, v = index.unrank(label - ends[chart])
+        assert ends[chart] + index.rank(t) == label
+        evaluation = 1 - weights[j] * t + sum(weights[i] * x for i, x in zip(sites, v))
+        assert evaluation % p == 0
+        energy = 1 + t * t + dot(v, v)
+        energies[energy] += 1
+        weighted_energies[energy] += Fraction(1, index.size)
+    minimum = min(energies)
+    assert pow(omega, n, p) == p - 1 and minimum == 3
+    probability = Fraction(energies[minimum], ends[-1])
+    uniform_charts = weighted_energies[minimum] / counts["charts"]
+    return {
+        "p": p,
+        "n": n,
+        "root": omega,
+        "work": dict(counts),
+        "occupied_charts": len(charts),
+        "state_labels": ends[-1],
+        "minimum_energy": minimum,
+        "minimum_labels": energies[minimum],
+        "minimum_probability": [probability.numerator, probability.denominator],
+        "uniform_chart_minimum_probability": [
+            uniform_charts.numerator,
+            uniform_charts.denominator,
+        ],
+    }
 
 
 def custom_query(args):
@@ -499,6 +564,7 @@ if __name__ == "__main__":
             "exhaustive": exhaustive_control(),
             "compression_control": native_join(),
             "disjoint_join": disjoint_join(),
+            "full_menu_state": full_menu_source(),
         }
     )
     print(json.dumps(result, indent=2))
