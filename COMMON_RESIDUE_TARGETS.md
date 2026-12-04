@@ -4,6 +4,8 @@ Split an integer word into children with prescribed energies. For the native pri
 
 We compute a polynomial of degree at most \(mD\) whose roots include every shared key distinguished by any unknown linear combination of the readings with a degree-\(D\) common rational relation. A bounded-rank divided-difference matrix implies such a relation. The last sections give the cost of lifting a named key and a minimum-specific limit on complete sign cubes.
 
+The [exact interval refinement](NATIVE_INTERVAL_REFINEMENT.md) prices a named residue directly on physical words. It gives a deterministic two-sided width bound and an orbit cut on the original energy shell.
+
 ## The target polynomial
 
 Compute the space of identities
