@@ -110,3 +110,5 @@ python3 experiments/native_blind_windows.py
 python3 experiments/native_rank_cuts.py
 python3 experiments/native_endpoint_opposite.py
 ~~~
+
+The conductor tree also admits a joint search over both children using exterior progressions and disjoint root rotations. [Exact target convolution](EXTERIOR_TARGET_CONVOLUTION.md)
