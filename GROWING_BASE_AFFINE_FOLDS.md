@@ -4,6 +4,8 @@ For every dyadic degree \(n=2m\ge4\) and integer \(a\ge2\), an input-computed af
 
 ## The input shift and its two child targets
 
+For a general split prime the input can also be searched for a rational slope \(a/b\) for which the index \((a^n+b^n)/p\) is small. A separate construction obtains the best binomial of this type and computes a winning pair of child residues by eliminating the alternate coordinates of an integer cycle. [Rational-binomial selector](RATIONAL_BINOMIAL_TARGETS.md)
+
 Put \(N=a^n+1\), \(Y=X^2\), \(S=\mathbb Z[Y]/(Y^m+1)\), and \(P=(a-X)R\). Evaluation at \(a\) identifies \(R/P\) with \(\mathbb Z/N\). Write \(q\) for squared coefficient length. For \(u\ne0\),
 \[
  q((a-X)u)=(a-1)^2q(u)+a\,q((1-X)u)\ge (a-1)^2+2a=a^2+1.
