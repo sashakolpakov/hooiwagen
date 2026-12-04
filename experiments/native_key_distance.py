@@ -24,11 +24,14 @@ class Node:
 
 
 class GradedTree:
-    def __init__(self, weights, grade, center):
+    def __init__(self, weights, grade, center, modulus=None):
         if not weights or len(center) != len(weights) or any(b not in (0, 1) for b in center):
             raise ValueError("Supply one binary center coordinate per weight")
         self.weights = tuple(weights)
         self.grade = grade
+        if modulus is not None and modulus < 2:
+            raise ValueError("A count modulus must be at least two")
+        self.modulus = modulus
         self.center = list(center)
         self.root = Node(0, len(weights))
         self.work = Counter()
@@ -50,6 +53,10 @@ class GradedTree:
             for (b, f, s), count_b in right.items():
                 if e + f <= self.grade:
                     result[a + b, e + f, r + s] += count_a * count_b
+        if self.modulus is not None:
+            result = Counter(
+                {key: value % self.modulus for key, value in result.items() if value % self.modulus}
+            )
         self.work["largest table"] = max(self.work["largest table"], len(result))
         return result
 
@@ -108,6 +115,33 @@ def descend(tree, target):
         tree.move(next(i for i, count in enumerate(mismatches) if count > 0))
 
 
+def descend_with_parity(tree, target):
+    """Select an attained key using only a positive marked-ball certificate."""
+    if tree.modulus != 2:
+        raise ValueError("This replay uses binary counts throughout")
+    radius = len(tree.center)
+    moves = []
+    while True:
+        if (
+            sum(tree.center) == tree.grade
+            and sum(bit * weight for bit, weight in zip(tree.center, tree.weights)) == target
+        ):
+            return tuple(tree.center), moves
+        if radius == 0:
+            return None, moves
+        for i, bit in enumerate(tree.center):
+            table = tree.pinned(tree.root, i, 1 - bit)
+            residue = sum(table[target, tree.grade, d] for d in range(radius + 1)) % 2
+            if residue:
+                moves.append((tuple(tree.center), radius, i))
+                tree.move(i)
+                radius -= 1
+                break
+        else:
+            # Every tested residue vanished. The existence query is unresolved.
+            return None, moves
+
+
 def replay():
     n, p, omega, grade, target = 8, 17, 3, 3, 0
     weights = [(pow(omega, i, p) + p // 2) % p - p // 2 for i in range(n)]
@@ -144,6 +178,24 @@ def replay():
     print("Recovered support and original squared norm:", support, sum(x * x for x in word))
     print("Integer-score work:", dict(tree.work))
     print("Independent binary words audited:", 1 << n)
+
+    modular = GradedTree(weights, grade, [1] * n, modulus=2)
+    hit, moves = descend_with_parity(modular, target)
+    assert hit in words
+    distances = []
+    for center, radius, i in moves:
+        dist = [sum(a != b for a, b in zip(x, center)) for x in words]
+        assert sum(d <= radius and x[i] != center[i] for x, d in zip(words, dist)) % 2
+        distances.append(min(dist))
+    distances.append(0)
+    assert [radius for _, radius, _ in moves] == list(range(8, 1, -1))
+    assert distances == [5, 4, 5, 4, 3, 2, 1, 0]
+    print("One-sided marked-ball updates:", [(r, i) for _, r, i in moves])
+    print(
+        "Audited true distances and final support:",
+        distances,
+        tuple(i for i, b in enumerate(hit) if b),
+    )
 
 
 if __name__ == "__main__":
