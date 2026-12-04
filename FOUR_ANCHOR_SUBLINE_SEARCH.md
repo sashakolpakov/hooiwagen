@@ -25,3 +25,5 @@ Fifteen pairings succeeded. Examples from the three distinct signed rotation orb
 Their first contributing anchor pairs in the fixed zero-based stream are respectively \((17,117)/(22,88)\), \((37,40)/(55,72)\), and \((6,111)/(46,55)\). The full run prices every trial, including all unsuccessful ones. Fixed-energy exhaustive enumeration is also available at this small grade. The improvement measured here is the acquisition of a new minimizing field line from the existing nonminimum sources.
 
 Run \(\texttt{python3 experiments/paired_subline_grade_five.py}\) from the repository root with NumPy and python-flint. It runs the sieve and finalist together and checks all three orbit counts against an independent original shell calculation. [Integrated replay](experiments/paired_subline_grade_five.py)
+
+Two predeclared follow-up tests reached the earlier stages on fresh degree-64 primes. Neither produced a new input for the four-anchor stage. [Prospective validation and complete gate log](CONDUCTOR_PROSPECTIVE_VALIDATION.md)
