@@ -67,6 +67,38 @@ def five_tilted_energy(left, j):
     return sum((3 * a - b) ** 2 for a, b in zip(left, shifted)) + 25
 
 
+def first_split_prime(degree, p, omega, prime, roots):
+    """Try all roots at just one auxiliary prime and every signed cross lag."""
+    primes = (p, prime)
+    modulus, crt = crt_columns(primes)
+    target = -omega * crt[0] % modulus
+    root_power = modulus * (3 ** degree + 1)
+    # For u=3-Y^j and t=1/5, G_A>12/5. The mixed-child bound exceeds 37/8.
+    assert prime * 3 ** (degree // 2) > 4 ** (degree // 2)
+    work = Counter()
+    accepted = set()
+    for root in roots:
+        work['charts'] += 1
+        for left in price_left(degree, (omega * omega % p, root), primes, target, modulus, crt, work):
+            work['matching records'] += 1
+            for j in range(1, degree, 2):
+                filtered = [3 * a for a in left]
+                for i, a in enumerate(left):
+                    sign = 1 if i + j < degree else -1
+                    filtered[(i + j) % degree] -= sign * a
+                diagonal = 4 * (energy(filtered) + 25)
+                for k in range(2 * degree):
+                    correlation = filtered[k] if k < degree else -filtered[k - degree]
+                    score = diagonal - 15 * correlation  # 20 times Q
+                    work['metrics'] += 1
+                    if ((score * 125 * 8) ** degree < (20 * 206) ** degree
+                            * 55 ** (degree // 2) * root_power and
+                            score * 125 * 8 < 20 * 206 * 37):
+                        accepted.add((root, left))
+    print('one-prime work', dict(work), 'surviving words', len(accepted))
+    return accepted
+
+
 def run():
     n, p, omega = 64, 67073, 1266
     degree = n // 2
@@ -117,6 +149,7 @@ def run():
                   'passing (signed cross lag, thirty times energy)', cross_passed)
             cross_lags[r, s, physical] = cross_passed
     print('work', dict(work), 'distinct native words', len(outputs), 'distinct passing', len(passing))
+    one_prime = first_split_prime(degree, p, omega, q1, roots1)
     checked, minima = first_shell_audit(n, p, omega)
     assert checked == 341504 and len(minima) == 128
     direct = {(r, s, word) for word in minima if word[1::2] == right
@@ -127,6 +160,7 @@ def run():
     ((r, s, word), lags), = inserted.items()
     assert (r, s) == (160, 246) and lags == [(9, 49), (19, 49)]
     assert cross_lags[r, s, word] == [(34, 89), (44, 89), (53, 89)]
+    assert one_prime == {(160, word[::2])}
     assert [(i, a) for i, a in enumerate(word) if a] == [(1, 1), (4, -1), (24, -1), (42, -1)]
     print('audit', checked, 'nonzero words below four excluded,', len(minima), 'global minima')
 

@@ -68,3 +68,48 @@ The normalized finite calculation sets the right word to one. The only compatibl
 * **Coupled certificate with scalar weights.** Set $u=v=1,t=3/5$. The diagonal energy is $52/15$ and its root ratio is $1.7472232170\ldots>\sqrt e$. The signed-lag menu has $Z=1$. At $\rho=1/4$ the coupled energy is $89/30$ and $g_\rho(M)=(49601p)^{1/32}\sqrt{15}/4$. The new ratio is $1.5442564398\ldots<206/125$, equivalently $(89\cdot4\cdot125)^{32}<(30\cdot206)^{32}15^{16}\,49601p$. Every mixed child has $g_\rho\ge(3/2)49601^{1/32}>g_\rho(M)$ since $p^{1/32}<6/\sqrt{15}$. This certificate uses all signed lags on the unfiltered left and right words.
 
 The finite replay generates both split primes and all labeled roots from the specified small panel, joins physical signed digits under the original and both lower-prime equations, and checks the weighted certificate and normalization. A separate full native shell enumeration excludes all 341,504 nonzero words below four and checks the 128 minimizers at four. The classical replay tests the determinant comparisons, including all 64 signed cross terms on its surviving record. The general algorithm builds binary forms using the released approximate short-vector subroutine and allows both components to vary throughout their ideals. The small-prime menu and tested weights were chosen after studying this input. [Finite selector and shell verification](experiments/diagonal_half_ideals.py)
+
+## A single lower prime suffices
+
+Keep only the first split prime, $193$, with its $32$ possible roots. On the chart containing the normalized target, take $u=3-Y^j,v=1,t=1/5,\rho=3/8$ and scan the odd $j$ and all signed rotations in the cross term. For $j=9$ the coefficients of $ua$ include $-3$ at sites $2$ and $12$. With the convention $\langle ua,Y^k b\rangle$ above, the signed choices $k=34,44$ give correlation $3$ at $b=1$. The coupled energy is $49/5-(3/4)\cdot3=151/20$. The parent has
+$$
+       g_\rho(M)=\frac{\sqrt{55}}8
+                [193(3^{32}+1)p]^{1/32}.
+$$
+The root ratio $1.6273503311\ldots$ is below $206/125$ by
+$$
+ (151\cdot125\cdot8)^{32}
+     <(20\cdot206)^{32}55^{16}\,193(3^{32}+1)p .
+$$
+Moreover $G_A=193^{1/16}(3^{32}+1)^{1/16}/5>5/2$, using $193\cdot18^{16}>25^{16}$, and $G_C=5$. Consequently every mixed child has $g_\rho>(5/8)(5/2+5)=75/16$. The child ratio is below $604/375<206/125$. This selects across a whole ideal at one site while allowing both physical halves to vary.
+
+## A native chart with no auxiliary primes
+
+Set $A=C=O$ and $t=1/2,\ \rho=2/3$. Use the following rational unitary multipliers and signed shifts, supplied without a target word:
+$$
+ T_j=\left(\frac{2+3Y^j}{2+3Y^{-j}}\right)^2,\qquad
+ D_{j,k}=Y^kT_j,\qquad 0\le j<m,\quad 0\le k<2m .
+$$
+The denominator never vanishes and $D_{j,k}\overline{D_{j,k}}=1$. Thus replacing the rotated right view by $D_{j,k}b$ preserves the embedded determinants. In these conventions the exact expression being tested is
+$$
+ \begin{aligned}
+ Q(a,b)&=\tfrac12 q(a)+2q(b)-\tfrac43\langle a,D_{j,k}b\rangle\\
+       &=\tfrac12 q\left(a-\tfrac43 D_{j,k}b\right)+\tfrac{10}{9}q(b),
+             \qquad q(z)=m^{-1}\operatorname{Tr}(z\bar z).
+ \end{aligned}
+$$
+The correlation is the constant coefficient of $\bar aD_{j,k}b$ modulo $Y^{32}+1$; conjugate symmetry makes it equal to $\langle a,D_{j,k}b\rangle$. Inverting $2-3Y^{23}$ modulo $Y^{32}+1$ and using $j=9,k=26$ gives for the same normalized pair $(a,1)$
+$$
+ \langle a,D_{9,26}\rangle=
+ \frac{4781258484795828315058201777584}
+      {3433699737633179121533327424769}>\frac{11}{8}.
+$$
+Hence $Q(a,1)<7/2-(4/3)(11/8)=5/3$. The parent has $g_\rho(M)=p^{1/32}\sqrt5/3$; the comparison $(5/3)/g_\rho(M)<206/125$ is equivalent to $125^{32}5^{16}<p\,206^{32}$. For every mixed line the second projection is a nonzero full integral ideal and the completed square gives $g_\rho(M\cap V)\ge10/9$. Thus $(5/3)/(10/9)=3/2<206/125$ controls every such line and its descendants.
+
+There is also a direct finite price for this particular threshold. Any mixed candidate below $5/3$ has $q(b)=1$ by the second projection bound. Simultaneous multiplication of the two words by the inverse signed monomial normalizes $b=1$ and preserves the check, both metrics and the chosen multiplier. The entire remaining set lies in the coefficient ball
+$$
+                   q\left(a-\tfrac43D_{j,k}\right)\le \tfrac{10}{9}.
+$$
+All coordinates of the center are rational and known. Enumerate integral points there and verify $a(\theta)+\omega=0$. This uses no assumption on the left support. For instance, relative to coordinatewise nearest-integer rounding there are at most four changed coordinates, each changed by just one, giving $O(m^4)$ candidates per center. In fact the count is at most $2^{22}(2m+1)$. In a nonempty ball the squared distances from its center to the nearest integers sum to at most $10/9$. At most 22 coordinates have distance greater than $2/9$, and each such coordinate has at most two possible integers. Changing the rounded value at two other sites adds at least $2(1-4/9)=10/9$ to the squared distance. Equality leaves no room for the base distance, while an integral center costs at least two for those changes. Thus at most one of the other coordinates changes. The [exact ball replay](experiments/native_phase_ball.py) folds every signed shift into a final residue lookup. Its 32 balls required 5,056 search nodes and 275 native lookups on integral leaves. Only $(j,k)=(9,26)$ returns a mixed word, giving the normalized minimum above. The pure-left check examined 41,729 leaves separately. This fixed threshold implies $q(a)\le(4/3+\sqrt{10/9})^2<6$ and hence $q(a)+q(b)\le6$ for any mixed output. It cannot reach an unbounded sequence of squared minima. The finite phase family was chosen on this fixture.
+
+**Scope of the mixed-child certificate.** On bare ideals and unfiltered components ($u=v=1$), let $D$ be any input unitary scalar and allow arbitrary $t,\rho$. Besides the mixed-line bound $(1-\rho)(t+t^{-1})$, the two Schur complements give mixed-line lower bounds $(1-\rho^2)t$ and $(1-\rho^2)t^{-1}$. A target satisfying the child test with $c<2$ and the maximum of these three lower bounds necessarily has a monomial component. If the first bound wins, then $Q\ge(1-\rho)(tq(a)+t^{-1}q(b))$ gives $\min(q(a),q(b))\le c$. If the second or third wins, the corresponding Schur complement gives $q(a)\le c$ or $q(b)\le c$. For mixed integral words these are positive integers. An individually computed child determinant, more general ideals or filtered components can give different coverage. The phase example proves native target selection on its instance; this coarse bare-ideal certificate cannot cover two nonmonomial halves.
