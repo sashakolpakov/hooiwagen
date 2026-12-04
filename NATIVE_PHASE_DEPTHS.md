@@ -4,6 +4,8 @@ For the native split-prime ideal there is an explicit family of phases obtained 
 
 The theorem determines success or failure for the specified family, including after arbitrarily many repetitions. A full set of \(n/4\) independent sources covers every word. The missing uniform bound is a proof that sufficiently few sources cover a shortest word, or an algorithm that avoids enumerating the combinations. The odd-coefficient calculation and the matched choice of depth and precision came from the parallel repository discussion.
 
+A different native translation permits any number of angular Galois differences to be tested jointly. For a supplied family the resulting target search can count symmetry classes first, or instead enumerate linear congruences in the original lattice. [Angular construction](NATIVE_ANGULAR_FILTERS.md) · [Counting and searching target classes](ANGULAR_SUPPLIER_ORBITS.md)
+
 ## Encoding the word in the odd coefficients
 
 Let \(n\ge4\) be dyadic, \(R=\mathbb Z[X]/(X^n+1)\), \(\bar X=X^{-1}\), \(\sigma X=X^5\), \(\tau X=-X\) and \(P=(p,X-\omega)\) for \(\omega\) of order \(2n\) modulo \(p\). All lengths below are ordinary coefficient lengths. For \(B\ge1\), choose the least power of two \(t>4\sqrt B\). Put \(k=1+4\log_2 t\), \(d=n/4\), and for a trial depth \(j=cd+u\) with \(0\le u<d\) use
