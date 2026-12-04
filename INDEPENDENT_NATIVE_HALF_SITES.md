@@ -50,3 +50,5 @@ Before running the transfer test, fix the first three primes greater than 71,000
 | 75,521 | 1,158 | 111 | 350 | 6,400 | 4 | 128 / 128 | 1 / 1 |
 
 The stricter disjoint-site check gave the same recovered counts on all three. The middle input verifies that this fixed selector can miss shortest-vector orbits. It still found a shortest word on each tested prime. The experiments give no asymptotic lower bound on the number of correct component readings. [Three-prime replay](experiments/independent_half_prime_transfer.py)
+
+Several extensions use relations between components. One recovers a short field-valued row from local projective data. Another obtains affine right-hand sides from determinants of longer native vectors. A third uses integral multipliers and the energy of a shortest vector to force a zero reading on a fixed original section. [Projective row recovery](COUPLED_NATIVE_ROW_LIFTS.md) · [Determinant targets](NATIVE_EXTERIOR_DONORS.md) · [Multiplier cut](NATIVE_ANNIHILATOR_FOLD.md) · [Limits of fixed reading catalogues](NATIVE_CROSS_ROW_TARGETS.md)
