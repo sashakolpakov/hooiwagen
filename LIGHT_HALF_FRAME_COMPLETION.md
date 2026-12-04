@@ -58,3 +58,5 @@ The replay orders odd components by squared energy, then lexicographically by si
 The expensive operations per frame are one eight-dimensional integral image/Hermite calculation, one four-dimensional reduction, and four exact rounding steps per light representative. The raw population uses a separate univariate energy-count recurrence. All four survivors in the signed frame receive an exact physical price. None costs 10 or less. The combination of an occupied cap 11 and the exhausted lower cap certifies $\mu=11$. The identity frame uses no frame search. For growing inputs, neither the Gram–Schmidt inequality nor a quasipolynomial count of light components has been established uniformly.
 
 The standalone replay requires `python-flint` and uses exact integer or rational arithmetic throughout. Run `python3 experiments/light_half_frame_completion.py`. [Replay](experiments/light_half_frame_completion.py)
+
+A Boolean lower-grade query can veto an entire set of supports in the other child. On a degree-128 prime these exclusions certify all ten shortest rotation orbits. [Support deletion and original verification](DELETED_HALF_SUPPORTS.md)

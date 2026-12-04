@@ -89,3 +89,5 @@ The replay takes the primes and roots as inputs, discovers the quadratic, and ch
 For example, at the 244-bit prime the prescribed \(j=1\) returns coefficients \((126322582,757935494,252645165,-631612911,505290329,884258076,1010580659,-378967746)\). Its squared length is the second row's minimum. These large-height examples do not give a covering family for the dense native benchmark.
 
 A bound using the complete field norm also handles nonreal roots arbitrarily close to the unit circle when the filter has sufficiently small Mahler measure. It includes an input-only search for the filter. [Mahler bound across the conductor tower](MAHLER_CONDUCTOR_TARGETS.md)
+
+A written affine lower-field correction offers a different target source even when the filter ideal has a large index. [Lower-field correction to a longer row](LOWER_FIELD_QUOTIENT_MOVES.md)

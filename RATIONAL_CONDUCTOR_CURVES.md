@@ -164,3 +164,5 @@ Even-genus components cannot be individually invariant, though two
 of them can be exchanged. Geometric components that are permuted by
 field conjugation have their $E$-rational points on intersections
 with conjugate components, a finite set for a reduced curve.
+
+When the graph contains sufficiently many actual multiples of one minimum, its subline can be recovered as a factor even if the entire learned equation is invariant under rotation. [Expanded conductor sublines](EXPANDED_CONDUCTOR_SUBLINES.md)
