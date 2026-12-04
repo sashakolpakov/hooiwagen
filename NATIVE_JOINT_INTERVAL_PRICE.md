@@ -45,4 +45,6 @@ For $N$ rows the acquisition costs $N^{O(r_0+1)}(2+r_0H)^{O((r_0+1)^2)}$ up to p
 
 ## The unrestricted native window
 
+For a search that uses both full lanes and chooses a common residue from their projected lattice, see the [projected direction selector and full-shell replays](NATIVE_PROJECTED_DIRECTIONS.md).
+
 Within one free lane let $s$ be the number of independent short rows. A nonzero signed combination of at most $2\lfloor\sqrt R\rfloor$ of them has length strictly below $p$. Its multiplier cannot vanish, since that would put a nonzero vector in $p\mathbb Z^m$ below length $p$. Thus the sums of $h$ distinct multipliers, $h\le\min(s,\lfloor\sqrt R\rfloor)$, are all distinct. On the coordinate given by that lane's free residue, the frequency hypothesis allows at most $(2hH+1)^{r_0}(2hE_\nu+1)$ values for the $\binom{s}{h}$ sums. At full width $T_\nu=(p-1)/2$, the permitted integer tolerance is bounded by a constant. Taking $s=\Theta(n/\log n)$ and $R=\Theta(n)$ in the permitted radius regime therefore excludes simultaneously polylogarithmic $r_0$ and quasipolynomial $H$ on that full window. Narrowing a domain changes its price. A uniform family of inexpensive domains that covers an original minimum remains to be proved.
