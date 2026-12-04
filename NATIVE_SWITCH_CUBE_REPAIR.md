@@ -90,3 +90,9 @@ assert len(basis) == n and abs(fmpz_mat(basis).det()) == p
 ~~~
 
 The rows are all \(Y\)-rotations of \(p\) and the four \(X^i-\omega^i\bmod p\) generator rows, using the integer representative of \(\omega^i\bmod p\) for the constant coefficient. Thus the determinant checks \(S(P\cap V)=P\) before the factor of two in the sign increments.
+
+## Further results on the individual switches
+
+A Boolean path graph lets one list unknown linear readings with few residual values at a specified conductor site. Two independent cancellations on a minimum's sign choices then give a sparse native word or restrict its possible support to classes in a smaller field. Both searches preserve the original prime congruence. [Learning the readings](BOOLEAN_CONDUCTOR_PROJECTIONS.md) · [The support restriction and its cost](BOOLEAN_SWITCH_FIELD_CUT.md)
+
+Donor pairs supply additional candidates by exact binomial division and exclude parity classes by midpoint inequalities. For a tree of Boolean choices, integral moment lattices can also exclude assignments before listing complete words. [Degree-32 midpoint recovery](NATIVE_CUBE_MIDPOINT_PIVOT.md) · [Moment tests on Boolean choices](BOOLEAN_CRT_BAG_READOUT.md)
