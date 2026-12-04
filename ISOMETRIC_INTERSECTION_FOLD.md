@@ -64,3 +64,22 @@ The replay uses the systematic native basis with the last coordinate as modular 
 | $8,17,3$ | 4 | $31/17$ | 1 | 4, 4 | 3, 5 | 32 |
 
 In degree four the recovered word is $-2X^2-3X^3$. In degree eight it is $-X+X^2+X^7$. Both fixed children miss the original minimum. In both examples $T$ already stabilizes $P$ as a lattice, and averaging the metric makes the signed-lift argument available. The ordinary LLL basis on each fixture already contains an original minimum. The fixtures were selected by scanning small split primes for a strictly longer LLL source admitting a gap-two pair. They verify the correction and its input choice on these two instances. [Exact replay](experiments/isometric_intersection_fold.py)
+
+## Accounting for repeated restrictions before a degree drop
+
+For a written \(T=(v/\sigma v)\sigma\), the intersection \(M=L\cap TL\) is the largest \(T\)-stable sublattice contained in \(L\). Indeed any such sublattice lies in both terms of the intersection. Put \(\mathfrak a=(v)L^{-1}\). Then
+\[
+ TL=L\,\mathfrak a/(\sigma\mathfrak a),\qquad
+ M=L\,\mathfrak d,\qquad \mathfrak d=\mathfrak a/(\mathfrak a+\sigma\mathfrak a).
+\]
+These identities hold for fractional input ideals by taking the valuations at each prime. The relative index is \(N\mathfrak d\), computable by HNF without an integer factorization. A native word \(f\in L\) survives the restriction exactly when \(\mathfrak d\) divides the integral cofactor \((f)L^{-1}\). This explains the isolated extra prime found in the [degree-64 replay](NATIVE_INTERSECTION_FOLD.md).
+
+There is an input-checkable total cost condition for a tree that tries several intersections at the **same** field degree before folding. Keep the original metric and squared cap \(B\) fixed at this stage. Define \(V(L)=B^{n/2}/\operatorname{covol}_q(L)\). If \(L\) contains a nonzero vector through the cap, its first \(n\) signed rotations are rationally independent, each of squared norm at most \(B\). Hadamard on their lattice gives \(V(L)\ge1\). Prune any node with \(V(L)<1\) immediately. Comparisons are exact after squaring.
+
+Suppose each continued same-degree edge has index \(I_j=[L:M_j]\ge2\). When an intersection has index one, its fold can be tested immediately; it gives no new node with changed lattice at this degree. Let \(s\ge1\) be a chosen integer. At each expanded parent check the dyadic inequality on its continuing children
+\[
+       \sum_j 2^{-\lfloor(\log_2 I_j)/s\rfloor}\le1 .
+\]
+It uses only integer bit lengths and rational arithmetic. A sole index-two child always passes. More competing children require larger measured index gains. Since \(V(M_j)=V(L)/I_j\), the sum of \(V(M_j)^{1/s}\) over those children is at most \(V(L)^{1/s}\). At every depth the number of unpruned nodes is at most \(V(L_{\rm root})^{1/s}\). The depth is at most \(1+\lfloor\log_2 V(L_{\rm root})\rfloor\) when the root is unpruned. Charging every proposed child, including immediately pruned ones, by its parent's full menu cost proves the total bound. No probabilities or knowledge of a winning path enter this account.
+
+For example, with \(\log_2 V(L_{\rm root})=O(n\log S)\) in written input length \(S\), an \(s\) of order \(n/\operatorname{polylog}S\), rounded up to at least one, gives quasipolynomially many nodes whenever these tests pass. A quasipolynomial bound per degree, including the number of attempted half-degree folds, composes over the logarithmic tower when the bit costs and bounds hold uniformly on its visited nodes. The counting test alone neither ensures that a minimum survives any proposed restriction nor ensures that every input satisfies the branching inequality.

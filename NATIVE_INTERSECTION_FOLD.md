@@ -44,3 +44,20 @@ For the exact index, the anchor has \(|Nv|=8pQ\). Its \(Q\)-gcd is \(X+21144603\
 Both \(pQ\) and \(T(pQ)\) belong to \(M\), and \(q(T(pQ))/q(pQ)=q(c)\). This verifies the metric change on the actual restricted lattice. The averaged metric \(q'(z)=(q(z)+q(Tz))/2\) is \(T\)-invariant on \(M\). Both entries in this average cost at least four for nonzero \(z\in M\). At \(f\) the average equals four. Thus the fixed child \(P\cap vF\) attains the true original minimum.
 
 This is a previously studied native input. The anchor family, energy bound and repeated-prime comparison were chosen during exploration. The replay runs the whole specified family without a supplied witness. On this input the explicit divisions already read the child word, so the example establishes simultaneous lattice restriction and metric symmetrization without establishing an asymptotic speedup or uniform coverage.
+
+## Eight held-out primes
+
+Before viewing the outcomes, we fixed the next eight primes \(p\equiv1\bmod128\) above 67073 and took the smallest positive root \(\omega\) of order 128 at each one. For every input the search used the same 575,424 even words, \(1\le d\le16\), the same repeated \((Q,\beta)\) rule and the same energy-four cap. Every retained anchor was also divided to check whether the repeated-key rule lost a solution. A separate signed-support count over the original 64 coordinates certifies energies one through five. [Held-out replay](experiments/native_intersection_holdout.py)
+
+| \(p\) | \(\omega\) | Anchors | Repeated keys | Anchors on repeated keys | Successful divisions, repeated / all | Words at energy 4 | Exact minimum |
+|---:|---:|---:|---:|---:|---:|---:|---:|
+| 68737 | 1846 | 123 | 2 | 6 | 2 / 2 | 128 | 4 |
+| 68993 | 1133 | 146 | 2 | 4 | 0 / 0 | 0 | 5 |
+| 69761 | 2815 | 120 | 0 | 0 | 0 / 0 | 0 | 5 |
+| 70529 | 1003 | 120 | 2 | 4 | 0 / 0 | 128 | 4 |
+| 70657 | 315 | 129 | 0 | 0 | 0 / 0 | 0 | 5 |
+| 70913 | 376 | 127 | 1 | 2 | 0 / 0 | 128 | 4 |
+| 71809 | 357 | 125 | 2 | 6 | 0 / 0 | 128 | 4 |
+| 72577 | 53 | 139 | 3 | 6 | 0 / 0 | 0 | 5 |
+
+The selector found a minimum on **one of the four** inputs with a word through the cap. The two successful divisions at 68737 give the same normalized word. All three eligible misses persisted when every anchor was tried. The energy-four words at 70529 and 71809 split as \(2+2\) between even and odd coordinates, whereas division by \(1-Y^d\) fixes the odd part to \(X\). At 70913 the minima do have the \(1+3\) split seen at 68737, yet the fixed template still misses the entire shell. The other four inputs have minimum five, outside the stated budget.
