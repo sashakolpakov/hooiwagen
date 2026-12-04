@@ -50,13 +50,32 @@ The menu includes interleaved and reverse order and each cyclic shift of the odd
 
 The initial source has polynomial cost per order. The missing uniform estimate concerns the probability of selecting a minimum or the total number of affine lines required to find or certify one. The number of distinct Gauss reductions alone does not bound this work.
 
-The four replays can be run from a repository checkout with Python 3.
+## Ranking several directions and pricing the first omission
+
+There is also a source with an adjustable width \(K\). At each projected lattice keep up to \(K\) distinct primitive lines. In the binary inverse image of each old line, stream primitive lines in order of squared length. Merge the streams, identifying a primitive vector and its negative. Retain the first \(K\) distinct lines and record the squared length \(b_i\) of the first further distinct line. Zero projects into every retained line and may acquire a nonzero vertical component at the next step. Starting with the entire one-dimensional first image therefore covers this case.
+
+Here is an output bound for one stream. In a Gauss-reduced basis \(u,v\) write \(A=\|u\|^2\), \(\alpha=\langle u,v\rangle/A\) and \(H=\|v-\alpha u\|^2\). Then \(|\alpha|\le1/2\) and \(H\ge3A/4\). The horizontal primitive line contributes \(u\). All other lines have unique representatives \(au+bv\) with \(b>0\), \(\gcd(a,b)=1\), and square \(A(a+b\alpha)^2+Hb^2\). For the first \(K+1\) lines it suffices to scan through \(H+(K+2)^2 A\), since \(b=1\) alone supplies enough candidates. In this range \(b=O(K+1)\) and \(|a+b\alpha|\le K+2\). This bounds the work by \(O((K+1)^2)\) pairs per parent plus sorting, independent of the aspect ratio. The replay uses a heap to merge increasing sequences and opens a new \(b\)-level only after the previous one is reached. Its minimum increases with \(b\) because the rounding correction is at most \(A/4\).
+
+Each prefix inverse image is saturated, so a line has the same primitive generator in every parent containing it. A stream supplies at most \(K+1\) distinct entries before the merge sees a first omission. There are at most \(K\) streams. At each depth the shortest retained vector has length at most \(M\), by the common vertical candidate. The inverse image of a shortest parent offers the primitive lifts \(u+jv\), where \(v\) is the vertical generator and the vertical component of \(u\) is at most \(\|v\|/2\) by reduction. Taking consecutive small \(j\) bounds the sizes of the first \(K+1\) vectors by \((K+3)M\). Thus normal forms, coordinate sizes and rational comparisons are polynomial in the input and \(\log(2+K)\). For a fixed order the whole pass takes \(D(K+1)^3\operatorname{poly}(S,\log(2+K))\) bit operations, where \(S\) is the written size.
+
+Let \(U\) be the final returned squared length and assume integral original energies. A missing original line has a first nonzero projection that was discarded while its preceding projection lay on some retained line. The primitive generator of that discarded projection had square at least \(b_i\). Consequently
+
+$$
+\min\{U,\min_i\lceil b_i\rceil\}\ \le\ \mu(L)\ \le\ U .
+$$
+
+The smallest upper and the largest lower bounds from any menu of orders can be combined. Doubling \(K\) until the bounds meet gives an exact algorithm with an input-dependent complexity bound. For a fixed order let \(W\) be the largest number of distinct lines in any \(L_i\) with primitive square at most \(\mu(L)\). At width \(K\ge W\), induction retains every projection of every minimum. All omitted primitive squares exceed \(\mu(L)\), which certifies the returned value. The total cost of doubling is \(D(1+W)^3\operatorname{poly}(S,\log(2+W))\). The algorithm needs neither \(W\) nor \(\mu\) as input. This sufficient bound concerns actual prefix projections and can be much larger than the width needed to find a witness.
+
+On the degree-sixteen fixture, width eight finds square four in one of ten orders; width 32 finds it in all ten. On the degree-eight fixture, width eight finds square eleven in all six orders. At width 32 the combined lower bound from the first omissions is still one on both inputs. The full-shell checks above supply the exact lower bounds for these replays. A uniform small-width guarantee at a global minimum is open.
+
+The five replays can be run from a repository checkout with Python 3.
 
 ~~~sh
 python3 experiments/native_centered_gauss.py
 python3 experiments/native_centered_blocks.py
 python3 experiments/native_binary_row_slicing.py
 python3 experiments/native_full_lane_join.py
+python3 experiments/native_ranked_flags.py --widths 1 8 32
 ~~~
 
 The earlier interval construction handles limited supports and residue profiles with a bounded number of common frequencies. [Joint interval price](NATIVE_JOINT_INTERVAL_PRICE.md)
