@@ -61,3 +61,5 @@ Before viewing the outcomes, we fixed the next eight primes \(p\equiv1\bmod128\)
 | 72577 | 53 | 139 | 3 | 6 | 0 / 0 | 0 | 5 |
 
 The selector found a minimum on **one of the four** inputs with a word through the cap. The two successful divisions at 68737 give the same normalized word. All three eligible misses persisted when every anchor was tried. The energy-four words at 70529 and 71809 split as \(2+2\) between even and odd coordinates, whereas division by \(1-Y^d\) fixes the odd part to \(X\). At 70913 the minima do have the \(1+3\) split seen at 68737, yet the fixed template still misses the entire shell. The other four inputs have minimum five, outside the stated budget.
+
+These misses concern the explicit divisions. Pricing the entire saturated \(F\)-line of every anchor succeeds at 70529 and 71809. At 70913 all those lines miss, and intersecting the two sublines defined by a pair of anchors supplies a new minimizing line. A further eight-prime panel tests this refined rule. [Two-anchor construction and full results](TWO_ANCHOR_SUBLINE_RENEWAL.md)

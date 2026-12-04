@@ -4,6 +4,8 @@ Let $n=2m\ge4$ be dyadic, $K=\mathbb Q(X)$, $X=\zeta_{2n}$, $F=\mathbb Q(Y)$ wit
 
 ## A single conductor mate
 
+Translating the involution gives an affine class whose two half-degree closest-vector targets can both be nonzero. On a growing-base family the original minimum survives successive affine cuts even when every distinct reflected partner is long. For the coefficient metric there is also a two-ideal cover of every homogeneous isometric intersection, giving an arithmetic test that excludes the whole family on some native inputs. [Translated conductors](AFFINE_CONDUCTOR_MATES.md) · [Growing-base theorem](GROWING_BASE_AFFINE_FOLDS.md) · [Homogeneous two-ideal cover](NATIVE_ISOMETRIC_INTERSECTION_COVER.md)
+
 Let $T=c\sigma$ be a written or parameterized map with $c\sigma c=1$. For any nonzero $f\in L$ with $g=Tf\in L$, put
 $$M=L\cap TL,\qquad q'(x)=\tfrac12(q(x)+q(Tx)).$$
 The map $T$ is an involution, takes $R$-ideals to $R$-ideals, preserves $M$ and is isometric for $q'$. The metric $q'$ has a totally positive scalar weight because $q(Tx)=\operatorname{Tr}(\sigma(\alpha c\bar c)x\bar x)/n$. A positive rational rescaling clears its bilinear denominators. Both words lie in $M$. On the positive and negative eigenspaces of $T$, $q'=q$. The exact conductor fold supplies a nonzero vector in
