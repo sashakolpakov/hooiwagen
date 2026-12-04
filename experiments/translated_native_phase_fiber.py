@@ -148,6 +148,29 @@ def check_gaussian_cut():
     print('Gaussian affine control', 'survivors', sorted(survivors), 'separating gap', gap)
 
 
+def check_native_cut():
+    cap = 10
+    anchors = [(5, 1), (9, 2), (8, 6)]
+    thresholds = [272, 272, 68]
+    x, y = Fraction(3), Fraction(1, 2)
+    assert x*x + y*y < cap and x-4*y == 1
+    # The fixed left half 1-2i has residue 9 at i=-4; 9+8 b=0 gives b=1 mod P.
+    left_residue = (1 - 2*(-4)) % 17
+    assert (left_residue + 8) % 17 == 0
+    assert all((a-4*b-1) % 17 == 0 for a, b in anchors)
+    survivors = {(a, b) for a in range(-3, 4) for b in range(-3, 4)
+                 if a*a + b*b <= cap and (a-4*b-1) % 17 == 0}
+    assert survivors == {(1, 0), (-3, -1)}
+    assert all(a-4*b == 1 and 92*a + 54*b <= 299 for a, b in survivors)
+    costs = [cap + a*a + b*b - 2*(a*x+b*y) for a, b in anchors]
+    assert costs == [5, 39, 56]
+    demand = sum(1-cost/threshold for cost, threshold in zip(costs, thresholds, strict=True))
+    assert demand-2 == Fraction(1, 68) and 92*x + 54*y == 303
+    assert 3*3+1 == cap and 92*3+54 > 299 and (3-4-1) % 17 != 0
+    print('Native affine cut', 'survivors', sorted(survivors), 'separating gap', demand-2)
+
+
 if __name__ == '__main__':
     run()
     check_gaussian_cut()
+    check_native_cut()
