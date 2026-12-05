@@ -54,6 +54,8 @@ Now weight the initial **lane cells**, independently of grade. Require each fals
 
 Wide shadows can still defeat this price. Fix genuinely lifted addresses on all but two lanes, and fix both remaining grades. The original check bijectively relates the two remaining labels. If their shadows join in \(M\) tentative tuples of which \(G\) are genuine, a cell of width at most \(W\) can cover at most \(W\) of those false pairs. Summing the fractional-cover inequalities gives a necessary mass of at least \((M-G)/W\) for that choice of shadows. A general proof must construct informative shadows or supply another preserving cut.
 
+For even grades, one extrema-and-gcd progression per gauge can force exponential cover mass even with many active lanes. A coupled dual row can cut some such grade profiles before naming any residue. [Lower bound for coarse shadows](CONDUCTOR_HULL_BOHR_OBSTRUCTION.md) · [Coupled grade cuts](CONDUCTOR_PROFILE_DUAL_CUTS.md)
+
 ## Prepare the genuine sublevel from the same cuts
 
 The same cover bound holds after adding any constraint depending on the address tuple. Such constraints can only remove initial false tuples. In particular, pack \(u=\sum_j p^j r_j\). The named-radius uniqueness makes this an injective key on genuine words through the cap. A binary prefix of this key is an integer interval. A further affine hash test \(a u+b\bmod Q\in[0,w)\), for an auxiliary prime \(Q>p^d\), adds just one integer wrap variable to the joint program. The coefficients have polynomial bit length. Each such query can therefore decide exact physical occupancy within the same false-round budget; a query beyond the budget reports overflow instead of treating it as empty.
