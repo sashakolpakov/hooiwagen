@@ -167,7 +167,9 @@ def prepare_contact(tape, support_cap):
     return (reverse, prefix_rev, prefix_counts(tape.graph)), work
 
 
-def contact_join(tape, target, cap, support_cap, renew=True, catalog=None):
+def contact_join(
+    tape, target, cap, support_cap, renew=True, catalog=None, finish_gap=None
+):
     graph, sink = tape.graph, tape.sink
     work = 0
     if catalog is None:
@@ -224,6 +226,13 @@ def contact_join(tape, target, cap, support_cap, renew=True, catalog=None):
         next_left = left + len(forward) - 1
         next_right = right + 1 - len(backward)
         if not renew or ((next_left, next_right) == (left, right) and not deleted_last):
+            if finish_gap is not None:
+                count, word, final_stats = finish_gap(
+                    working[next_left:next_right], forward[-1], backward[-1], target
+                )
+                stats.update(final_stats)
+                stats["gap_boundaries"] = next_left, next_right
+                return count, word, stats
             return None, None, stats
         left, right = next_left, next_right
         middle = working[left:right]
