@@ -1,5 +1,7 @@
 # Keep holes in the exact target's local score domains
 
+An independent product of local choices also admits [target-conditioned join trees](TARGET_ARITHMETIC_JOIN_TREES.md), which choose a tree and an exact join rule from measured score domains.
+
 Fix a written layered graph and a named integer target \(T\) for its additive arc score. At vertex \(v\), start with the arithmetic hull of every prefix score and intersect it with the reflection of the suffix hull about \(T\). These hulls track a minimum, maximum and gcd of score differences without listing actual scores. Every path to \(T\) has its prefix score in this initial domain \(D_v\). [Single-progression preflight](RAW_TARGET_DEFICIT_ESCAPE.md)
 
 A single progression can contain a large gap between two small clusters of feasible scores. Fix an input budget \(K\) and retain up to \(K\) intervals in each vertex's existing progression coordinates. The code permits lower-dimensional domains such as a singleton. Each interval stores integer endpoints and stride. It represents a set of potential scores, with no assumption that its interior scores are attained.
