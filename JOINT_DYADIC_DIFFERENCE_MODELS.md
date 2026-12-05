@@ -85,3 +85,5 @@ Every signing has \(A+B=T2^{128}\). Across its \(2^{128}\) physical words the hi
 There is no proved uniform bound on the sparse joint difference support, on the number of unknown directions needed, or on the prefixes of a general first shell. The construction supplies an input-testable window price under a concrete joint arithmetic condition.
 
 The replay also checks the elementary weighted floor recursion against 80 direct signed floor tables and small ray windows. The synthetic ray \(A=2^{19}+\ell,\ B=\ell,\ 0\le\ell<2^{128}\) has \(2^{108}\) attained shared prefixes at bit 19. The exact merged count and recentered first moments match the closed form.
+
+If full joint models overflow, separate child moments or cumulative counts can still certify a small weighted product. [Quadratic weights](QUADRATIC_KEY_TILTS.md) · [Monotone weights](MONOTONE_SHARED_KEY_TILTS.md)
