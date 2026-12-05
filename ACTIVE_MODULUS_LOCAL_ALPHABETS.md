@@ -1,5 +1,7 @@
 # Delaying a large modulus until its local alphabets fit
 
+For an exact named score, [local interval refinements](RAW_INTERVAL_WINDOW_TRANSFER.md) can expose a small raw transfer width without an auxiliary modulus.
+
 Start from a written layered graph with integral additive arc readings \(a_e\). A path from a fixed start to a fixed terminal has score \(A=\sum_e a_e\). The current genuine target is \(A=t\). A known finite bank of distinct auxiliary primes gives the necessary guard \(A\equiv t\bmod M\), where \(M\) is the product of the selected primes. Neither a large \(M\) nor refusal to build one product implies refusal at a later product. A local size bound can be tested before any full product is built. [Adaptive divisor cuts](ADAPTIVE_RESIDUE_FACTOR_CREDIT.md)
 
 ## Factor domains and inexpensive propagation
