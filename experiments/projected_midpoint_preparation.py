@@ -8,24 +8,29 @@ from congruence_dither_anchors import ball, dot, energy, native_rows
 from midpoint_rounding_concentration import signed_rotations
 
 
-def candidate_count(guide, cap, grade):
+def candidate_count(guide, cap, grade, *, exact=True, box=None):
     base, limit = allocation_parameters(guide, cap)
     alphabet = range(-isqrt(grade), isqrt(grade) + 1)
+    radii = (0,) * len(guide) if box is None else box
+    assert len(radii) == len(guide) and all(r >= 0 for r in radii)
+    assert not exact or not any(radii)
+    assert all(r == 0 or abs(g) <= 1 for g, r in zip(guide, radii))
     local = [
         [
             (
                 digit * digit,
                 (a - digit) ** 2,
                 2 * sign(g) * digit - abs(g) if g % 2 else 0,
+                2 * radius + 1 if digit == 0 else 1,
             )
             for digit in alphabet
         ]
-        for a, g in zip(base, guide)
+        for a, g, radius in zip(base, guide, radii)
     ]
     thresholds = {0}
     if limit:
         thresholds.update(
-            saving for site in local for _, _, saving in site if saving > 0
+            saving for site in local for _, _, saving, _ in site if saving > 0
         )
 
     count, visits, transitions, maximum = 0, 0, 0, 0
@@ -40,12 +45,13 @@ def candidate_count(guide, cap, grade):
                     cost - max(0, saving - threshold) if limit else cost,
                     int(bool(limit) and saving > threshold),
                     int(threshold > 0 and saving >= threshold),
+                    ways,
                 )
-                for dg, cost, saving in site
+                for dg, cost, saving, ways in site
             ]
             visits += len(states)
             for (g, cost, above, atleast), multiplicity in states.items():
-                for dg, dc, da, dt in prepared:
+                for dg, dc, da, dt, ways in prepared:
                     transitions += 1
                     if (
                         g + dg <= grade
@@ -54,13 +60,13 @@ def candidate_count(guide, cap, grade):
                     ):
                         following[
                             g + dg, cost + dc, above + da, min(limit, atleast + dt)
-                        ] += multiplicity
+                        ] += multiplicity * ways
             states = following
             maximum = max(maximum, len(states))
         count += sum(
             multiplicity
             for (g, _, _, atleast), multiplicity in states.items()
-            if g == grade and (not threshold or atleast == limit)
+            if (not exact or g == grade) and (not threshold or atleast == limit)
         )
     return count, visits, transitions, maximum
 
