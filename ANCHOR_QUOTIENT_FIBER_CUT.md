@@ -43,3 +43,5 @@ For example, one input-known native vector of energy \(B+\Delta\) strictly above
 ## Exact finite replay
 
 At \(n=8,p=3217,\omega=279\), a known nonminimum \(g=(-2,-1,1,0,0,2,-1,1)\) has squared length twelve. Use the certified minimum lower bound eleven, cap six, and named anchor \(u=(-1,-1,0,0,0,1,-1,1)\). The line lattice \(\mathbb Zg\) gives \(\lambda_*=8\). Its perpendicular anchor projection has squared length \(11/12\). Taking \(\gamma=1/2\) gives \(L=7/2\) and \(D=5/2\). The additional lifts therefore have \(|\langle g,y\rangle|\le5\), and each reading fixes an affine dimension-seven problem with the unchanged prime equation. The replay solves these cells by finite physical enumeration with their reading pivot determined, then compares with the complete original fiber. It recovers a shortest difference outside the known line. The replay verifies the finite lower bound independently. [Replay](experiments/anchor_quotient_fiber_cut.py)
+
+Separate joint transfers can intersect the affine information from many short native move banks without naming the anchor keys. [Whole-family quotient transfers](WHOLE_ANCHOR_QUOTIENT_TRANSFER.md)

@@ -59,3 +59,5 @@ The same norm count excludes these candidate words on almost every split prime i
 The replay checks the integer midpoint construction on 2,400 small nonzero words and certifies the parity, half-ball and sparse-anchor exponents. [Replay](experiments/anchor_entropy_bounds.py)
 
 Shared rounding thresholds extend named targets to higher and nonscalar moduli when an affordable guide image supplies the residue patterns. [Modular guide images](CONGRUENCE_DITHER_ANCHORS.md)
+
+Near-short midpoint guides distinguish independent and correlated rounding, and a joint paired transfer can read signed rounding counts before naming an anchor. [Rounding concentration and signed readout](MIDPOINT_ROUNDING_CONCENTRATION.md)
