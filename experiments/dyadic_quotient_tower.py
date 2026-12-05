@@ -192,7 +192,7 @@ def single_control():
         for exponent in (1 << j for j in range((n // 2).bit_length() - 1)):
             relative = n // (2 * exponent)
             for t, k in product(
-                (0, 1, relative - 1, relative, n // 2 - 1, n - 1), (2, 3)
+                (0, 1, relative - 1, relative, n // 2 - 1, n - 1), (1, 2, 3)
             ):
                 unit = (1, 2) + (0,) * (n - 2)
                 word = ring.multiply(unit, ring.pi_powers[t])

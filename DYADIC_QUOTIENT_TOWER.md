@@ -6,7 +6,7 @@ The exact size of the remaining congruence kernel can be computed before trying 
 
 ## A quotient with any dyadic fixed field
 
-Take \(d=2^c\mid m\), put \(\gamma=\sigma^d\), and let \(L=m/d\) be its order and \(e=2d\) the degree of its fixed field \(E\) over \(\mathbb Q_2\). At \(q=2^k\) with \(k\ge2\), write \(t=v_\pi(f)\). Then
+Take \(d=2^c\mid m\), put \(\gamma=\sigma^d\), and let \(L=m/d\) be its order and \(e=2d\) the degree of its fixed field \(E\) over \(\mathbb Q_2\). At \(q=2^k\) with \(k\ge1\), write \(t=v_\pi(f)\). Then
 \[
  \left|\{x\bmod qR_2:\gamma x=ux\}\right|
              =\frac{(q L)^e}{2^{\mathbf1_{L\nmid t}}}.                 \tag{1}
@@ -33,7 +33,7 @@ The remaining factor has constant relative coefficient 1, so its ideal has full 
  [(\gamma-1)\Gamma:(\gamma-1)R_2]=2^{t-\lfloor t/L\rfloor},\qquad
  [\Gamma\cap H:C]=2^{t-\lceil t/L\rceil}.
 \]
-Since \(q\ge4\), \(q(\Gamma\cap H)\subseteq2C\). Divide \(q^n\) by the image size \([(\gamma-1)\Gamma:q(\Gamma\cap H)]\) to obtain (1).
+The fractional torsion inclusion gives \(2(\Gamma\cap H)\subseteq(\gamma-1)\Gamma\), so \(q(\Gamma\cap H)\) is contained in the image for every \(q\ge2\). Divide \(q^n\) by the image size \([(\gamma-1)\Gamma:q(\Gamma\cap H)]\) to obtain (1). [Fractional torsion inclusion](DYADIC_LOW_BIT_SCOPE_CUTS.md#fractional-relative-torsion)
 
 ## Mixed depths on a unit chart
 
@@ -70,4 +70,4 @@ Run with python-flint.
 
     python3 experiments/dyadic_quotient_tower.py
 
-The replay verifies 108 single-angle cases with ramified orders up to \(n-1\), and 96 mixed cases against literal integer HNF in degrees 8 to 32. On \(n=8,p=881,\omega=767\), an independently audited minimum supplies the two reports \((d,k)=(1,2),(2,3)\). At their common final modulus, either one permits 65,536 residues, while their joint kernel has exactly 16,384. Original centering and membership checks return four words at the verified minimum of seven. From the first report alone the finite group procedure lists exactly four compatible next-report values, including the independently audited second report. Multiplying the second report by \(i\) gives a false tuple with only 16 residues and no dyadic unit in its preimage. The reports for this control are supplied, so the replay measures the joint cut and rejection price.
+The replay verifies 162 single-angle cases at one to three bits with ramified orders up to \(n-1\), and 96 mixed cases against literal integer HNF in degrees 8 to 32. On \(n=8,p=881,\omega=767\), an independently audited minimum supplies the two reports \((d,k)=(1,2),(2,3)\). At their common final modulus, either one permits 65,536 residues, while their joint kernel has exactly 16,384. Original centering and membership checks return four words at the verified minimum of seven. From the first report alone the finite group procedure lists exactly four compatible next-report values, including the independently audited second report. Multiplying the second report by \(i\) gives a false tuple with only 16 residues and no dyadic unit in its preimage. The reports for this control are supplied, so the replay measures the joint cut and rejection price.
