@@ -22,6 +22,7 @@ from bisect import bisect_left, bisect_right
 from collections import Counter, defaultdict
 from fractions import Fraction
 from math import isqrt
+from typing import NamedTuple
 
 from congruence_dither_anchors import ball, dot, energy, native_rows
 from flint import fmpz_mat
@@ -185,10 +186,21 @@ def next_digit_witness(coefficients, target, budget):
     return None, trial
 
 
+def power_prefix(keys, degree):
+    """Prefix sums of integer powers, including the zeroth power."""
+    sums = [[0] for _ in range(degree + 1)]
+    for key in keys:
+        power = 1
+        for column in sums:
+            column.append(column[-1] + power)
+            power *= key
+    return sums
+
+
 class AngularIndex:
     """Report points in a raw-key interval and a cyclic angular interval."""
 
-    def __init__(self, keys, multiplier, denominator):
+    def __init__(self, keys, multiplier, denominator, moment_degree=None):
         self.keys = keys
         self.denominator = denominator
         self.size = 1 << (len(keys) - 1).bit_length()
@@ -200,8 +212,16 @@ class AngularIndex:
                 node //= 2
         for points in self.tree:
             points.sort()
+        self.moment_table = (
+            None
+            if moment_degree is None
+            else [
+                power_prefix((key for _, key in points), moment_degree)
+                for points in self.tree
+            ]
+        )
 
-    def query(self, low, high, center, radius):
+    def slices(self, low, high, center, radius):
         denominator = self.denominator
         center %= denominator
         if 2 * radius + 1 >= denominator:
@@ -233,13 +253,38 @@ class AngularIndex:
                 for a, b in angular:
                     start = bisect_left(points, a, key=lambda point: point[0])
                     stop = bisect_right(points, b, key=lambda point: point[0])
-                    for _, key in points[start:stop]:
-                        yield key
+                    if start < stop:
+                        yield node, start, stop
             left //= 2
             right //= 2
 
+    def query(self, low, high, center, radius):
+        for node, start, stop in self.slices(low, high, center, radius):
+            for _, key in self.tree[node][start:stop]:
+                yield key
 
-def boundary_ranges(middle, forward, backward, target, modulus, stats, angular=None):
+    def moments(self, low, high, center, radius):
+        moments = [0] * len(self.moment_table[0])
+        for node, start, stop in self.slices(low, high, center, radius):
+            for j, counts in enumerate(self.moment_table[node]):
+                moments[j] += counts[stop] - counts[start]
+        return moments
+
+
+class BoundaryBox(NamedTuple):
+    front: tuple
+    end: tuple
+    keys: list
+    low: int
+    high: int
+    angular_index: AngularIndex | None
+    center: int
+    radius: int
+
+
+def boundary_boxes(
+    middle, forward, backward, target, modulus, stats, angular=None, moment_degree=None
+):
     """Screen both exact frontiers using attainable middle residues and extrema."""
     from snapped_halfspace_histograms import Hull, include
 
@@ -253,7 +298,9 @@ def boundary_ranges(middle, forward, backward, target, modulus, stats, angular=N
     if angular:
         multiplier, denominator, square, _ = angular
         angular_indexes = {
-            (vertex, residue): AngularIndex(keys, multiplier, denominator)
+            (vertex, residue): AngularIndex(
+                keys, multiplier, denominator, moment_degree
+            )
             for vertex, table in right.items()
             for residue, keys in table.items()
         }
@@ -284,15 +331,28 @@ def boundary_ranges(middle, forward, backward, target, modulus, stats, angular=N
                         cap = end[0] - vertex[0]
                         radius = isqrt(int(cap * denominator * denominator / square))
                         center = multiplier * (target - score)
-                        result = angular_indexes[end, key_residues].query(
-                            low, high, center, radius
-                        )
                         stats["angular_queries"] += 1
+                        index = angular_indexes[end, key_residues]
                     else:
-                        result = keys[bisect_left(keys, low) : bisect_right(keys, high)]
-                    for key in result:
-                        stats["pairs"] += 1
-                        yield (vertex, score), (end, key)
+                        index, center, radius = None, 0, 0
+                    yield BoundaryBox(
+                        (vertex, score), end, keys, low, high, index, center, radius
+                    )
+
+
+def boundary_ranges(middle, forward, backward, target, modulus, stats, angular=None):
+    for box in boundary_boxes(
+        middle, forward, backward, target, modulus, stats, angular
+    ):
+        if box.angular_index is not None:
+            result = box.angular_index.query(box.low, box.high, box.center, box.radius)
+        else:
+            result = box.keys[
+                bisect_left(box.keys, box.low) : bisect_right(box.keys, box.high)
+            ]
+        for key in result:
+            stats["pairs"] += 1
+            yield box.front, (box.end, key)
 
 
 def bridge_count(
