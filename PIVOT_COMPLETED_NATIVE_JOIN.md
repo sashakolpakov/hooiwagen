@@ -1,5 +1,7 @@
 # From a near collision to a native word using one exact pivot
 
+Signed rotation permits [one fixed Gaussian pivot](FIXED_GAUSSIAN_PIVOT.md) on a native input. A [quotient-digit transfer](QUOTIENT_STENCIL_PIVOT_JOIN.md) bypasses both lists when its measured width fits.
+
 Write \(\sigma(x)=\sum_i \omega^i x_i\bmod p\) for the native prime check and \(q(x)=\sum_i x_i^2\). A same-parent allocation difference is one way to produce a short native word. With disjoint whole-site choices every difference has coordinate energy bounded by its parent's energy at the same site. Two local dictionaries can already detect exact label coincidences. [Same-parent cuts](SAME_PARENT_HALF_SYNDROME_CUTS.md)
 
 ## A one-interval pigeonhole certificate is rigid at the first shell
