@@ -41,6 +41,13 @@ def gram_relations(source, cap, cyclotomic):
             bar = conjugate(u, -1, degree)
             for j, v in enumerate(row):
                 gram[i][j] += bar * v % cyclotomic
+    return relations_from_gram(gram, cyclotomic)
+
+
+def relations_from_gram(gram, cyclotomic):
+    """Return the least monic relation, or None if the moment rank is full."""
+    cap = len(gram) - 1
+    degree = cyclotomic.degree()
     if gram[0][0].is_zero():
         return [fmpq_poly([1])]
     for order in range(1, cap + 1):
