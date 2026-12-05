@@ -1,5 +1,7 @@
 # Selecting moduli from conditional divisor credits
 
+[Local residue alphabets](ACTIVE_MODULUS_LOCAL_ALPHABETS.md) price a joint product before building its residue table. A later product can fit the width budget after earlier products fail.
+
 Take a paid physical prefix source with nonnegative weight \(W\). Each record's additive integer mismatch is \(\Delta\), bounded by \(|\Delta|\le H\), and \(\Delta=0\) is the original native test on that record. A candidate raw carry can be part of the record. Start with distinct written primes \(\ell_j\) whose total product exceeds \(H\), and let \(b_j=\mathbf 1_{\ell_j\mid\Delta}\). The method uses individual conditional reports, so a failed exchangeable pass-count fit can still leave information about which primes to use next. [Pass-count fit](BALANCED_RESIDUE_POWER_ENVELOPE.md)
 
 ## Conditional factor credit and weighted defects

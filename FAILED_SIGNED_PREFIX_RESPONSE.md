@@ -5,6 +5,8 @@ Work on one paid rounded chart. The physical path and its raw target are fixed a
                  C_\pi=\sum_{x\succeq\pi}(1-\delta(x)^2)
                              v(x)v(x)^{\mathsf T}/e .
 \]
+For follow-up tests, [stacked discrepancy marks](STACKED_GUARD_READOUT.md) select a higher-degree scalar filter or recover simultaneous support equations. [All-depth limits](SIGNED_PREFIX_CUBE_LIMITS.md) give an occupied chart on which the squared response fails at every depth.
+
 Every positive signed contribution certifies \(\delta=0\), hence an original path. The guard vanishes at \(\delta=\pm1\). A positive direction in \(C_\pi\) gives the ordinary additive signed descent. Suppose instead that the full root matrix \(C=C_{\varnothing}\) is negative semidefinite. A failure at the root does not require discarding the fitted vector or increasing its fitting degree.
 
 ## Scalar prefix concentration
