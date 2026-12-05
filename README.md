@@ -24,4 +24,6 @@ Typical rank-one prime ideals require $\Omega(n/\log n)$ real coefficient suppor
 
 For a single split prime $2^{n/4}\le p<2^{n/4+1}$ in the coefficient metric, a two-level search returns an exact shortest vector with bounded error in $2^{(.140412+o(1))n}$ quantum gates and $2^{(.102803+o(1))n}$ space, up to polynomial input and confidence factors. The search enforces the full prime congruence. On a dense family in this range, every cut label passes the exact projected energy test in any $o(n)$ joint coordinates at the even/odd split. [Signed Johnson cap and exact search bound](SIGNED_JOHNSON_JOIN.md) · [Projection bound](JOINT_PROJECTION_BOUND.md)
 
+Separate quadratic window spans can be intersected before recovering bounded words. Two frequency bands suffice at small common multiplicity. An exact modular fourth moment gives a separate native parity cut. The cost of acquiring either certificate on unrestricted inputs remains open. [Quadratic readout](ANTI_QUADRATIC_ORBIT_READOUT.md) · [Modular lift](MODULAR_FOURTH_TENSOR_LIFT.md) · [Arithmetic join replay](PIVOT_PACKED_TARGET_BINS.md)
+
 Lean checks selected algebraic, energy and transport lemmas; mathematical notes and finite replays state their separate scopes. [Reproduction](REPRODUCING.md) · [Research map](RESEARCH.md) · [Released theorem scope](PUBLISHED_BOUNDARY.md)
