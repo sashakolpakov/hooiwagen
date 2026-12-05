@@ -36,4 +36,6 @@ Independent scalar windows admit a reversible wide-carry test. With written inte
 
 At a fixed coarse residue, a finer dyadic ratio can remain affine in the physical lift beyond the first-order cutoff. On separately priced half-tapes, low-order moments can acquire and certify donor runs. [Fine ratio cuts](LINEAR_DYADIC_RATIO_UPDATES.md) · [Moment and rank readout](REPLICA_MOMENT_READOUT.md) · [Planar CRT alignment](PLANAR_CRT_RAW_ALIGNMENT.md) · [One-bit interval counts](NATIVE_PACKET_ONE_BIT.md)
 
+Mixed-depth quotient reports admit exact kernel counts and a predicted menu size for the next reading. A separate capacity bound can find a passing scalar trajectory from aggregate counts without acquiring a complete donor cover. [Quotient tower](DYADIC_QUOTIENT_TOWER.md) · [Fine-angle dependence](DYADIC_ANGLE_SMITH.md) · [Capacity descent](REPLICA_CAPACITY_DESCENT.md) · [Higher-rank CRT alignment](HIGHER_RANK_RAW_ALIGNMENT.md)
+
 Lean checks selected algebraic, energy and transport lemmas; mathematical notes and finite replays state their separate scopes. [Reproduction](REPRODUCING.md) · [Research map](RESEARCH.md) · [Released theorem scope](PUBLISHED_BOUNDARY.md)
