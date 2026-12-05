@@ -25,6 +25,14 @@ def submatrix(matrix, rows, columns):
     return fmpq_mat([[matrix[i, j] for j in columns] for i in rows])
 
 
+def nuisance_pivots(gram, size):
+    high = list(range(size, gram.nrows()))
+    reduced, rank = submatrix(gram, high, high).rref()
+    return [
+        high[next(j for j in range(len(high)) if reduced[i, j])] for i in range(rank)
+    ]
+
+
 def schur_bound(joint, degree):
     """Upper Gram of the zero-discrepancy fiber after all polynomial fits."""
     size = len(joint[0])
@@ -32,11 +40,7 @@ def schur_bound(joint, degree):
     if not degree:
         return upper
     gram = block_gram(joint, degree)
-    high = list(range(size, gram.nrows()))
-    reduced, rank = submatrix(gram, high, high).rref()
-    selected = [
-        high[next(j for j in range(len(high)) if reduced[i, j])] for i in range(rank)
-    ]
+    selected = nuisance_pivots(gram, size)
     if selected:
         cross = submatrix(gram, range(size), selected)
         upper -= cross * submatrix(gram, selected, selected).inv() * cross.transpose()
