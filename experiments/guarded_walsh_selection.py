@@ -12,19 +12,21 @@ ONE = (1, 0, 0)
 ZERO = (0, 0, 0)
 
 
-def digit_graph(raw, cap, modulus, target, height, coarse_target):
+def digit_graph(raw, cap, modulus, target, height, coarse_target, alphabets=None):
     scale = max(map(abs, raw))
     coarse = [round(Fraction(height * a, scale)) for a in raw]
     states = {START}
     layers = []
     bound = isqrt(cap)
-    for score, small in zip(raw, coarse, strict=True):
+    if alphabets is None:
+        alphabets = [range(-bound, bound + 1)] * len(raw)
+    for score, small, digits in zip(raw, coarse, alphabets, strict=True):
         edges = {}
         following = set()
         for state in states:
             e, r, c = state
             moves = []
-            for digit in range(-bound, bound + 1):
+            for digit in digits:
                 if e + digit * digit > cap:
                     continue
                 quotient, residue = divmod(r + score * digit, modulus)
@@ -51,43 +53,54 @@ def add(left, right, sign=1):
     return tuple(a + sign * b for a, b in zip(left, right, strict=True))
 
 
-def shift_pair(moments, first, second):
-    left, right = translation(first, 2), translation(second, 2)
+def shift_pair(moments, first, second, degree):
+    size = degree + 1
+    left, right = translation(first, degree), translation(second, degree)
     intermediate = [
-        [sum(v * moments[3 * a + j] for a, v in enumerate(row)) for j in range(3)]
+        [sum(v * moments[size * a + j] for a, v in enumerate(row)) for j in range(size)]
         for row in left
     ]
     return tuple(
         sum(v * intermediate[i][b] for b, v in enumerate(row))
-        for i in range(3)
+        for i in range(size)
         for row in right
     )
 
 
-def prefix_energy(graph, sink, polynomial, mask_prefix):
-    states = {(START, START): (1,) + (0,) * 8}
+def pair_moments(graph, sink, marked_sites, mask_prefix, suffix_xor, degree):
+    marked_index = {site: index for index, site in enumerate(marked_sites)}
+    size = (1 + degree) ** 2
+    zero = (0,) * size
+    states = {(START, START): (1,) + (0,) * (size - 1)}
     updates = 0
     for site, layer in enumerate(graph):
+        index = marked_index.get(site)
         following = {}
         for (a, b), moments in states.items():
             for u, x, first in layer[a]:
                 for v, y, second in layer[b]:
                     disagreement = (x < 0) != (y < 0)
-                    if site < len(mask_prefix):
-                        sign = -1 if disagreement and mask_prefix[site] else 1
-                    elif disagreement:
+                    if index is None:
+                        sign = 1
+                    elif index < len(mask_prefix):
+                        sign = -1 if disagreement and mask_prefix[index] else 1
+                    elif disagreement != bool(suffix_xor >> index & 1):
                         continue
                     else:
                         sign = 1
                     pair = (u, v)
                     following[pair] = add(
-                        following.get(pair, (0,) * 9),
-                        shift_pair(moments, first, second),
+                        following.get(pair, zero),
+                        shift_pair(moments, first, second, degree),
                         sign,
                     )
                     updates += 1
         states = following
-    final = states.get((sink, sink), (0,) * 9)
+    return states.get((sink, sink), zero), updates
+
+
+def prefix_energy(graph, sink, polynomial, mask_prefix):
+    final, updates = pair_moments(graph, sink, range(len(graph)), mask_prefix, 0, 2)
     mass = sum(
         a * b * final[3 * i + j]
         for i, a in enumerate(polynomial)
