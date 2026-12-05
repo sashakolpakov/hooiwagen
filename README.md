@@ -26,4 +26,6 @@ For a single split prime $2^{n/4}\le p<2^{n/4+1}$ in the coefficient metric, a t
 
 Separate quadratic window spans can be intersected before recovering bounded words. Two frequency bands suffice at small common multiplicity. An exact modular fourth moment gives a separate native parity cut. The cost of acquiring either certificate on unrestricted inputs remains open. [Quadratic readout](ANTI_QUADRATIC_ORBIT_READOUT.md) · [Modular lift](MODULAR_FOURTH_TENSOR_LIFT.md) · [Arithmetic join replay](PIVOT_PACKED_TARGET_BINS.md)
 
+A single quadratic ratio at the dyadic place can lift a native Gaussian line or exclude a flat-profile window. Separately priced dual pairs and parity windows can also certify new equations. [Dyadic ratio](DYADIC_BINOMIAL_READOUT.md) · [Dual-pair cuts](ANTI_SQUARE_MASK_FORCING.md) · [Cubic-image cuts](CUBIC_IMAGE_WINDOW_CUTS.md) · [Target gaps](PIVOT_TARGET_GAP_COVERS.md)
+
 Lean checks selected algebraic, energy and transport lemmas; mathematical notes and finite replays state their separate scopes. [Reproduction](REPRODUCING.md) · [Research map](RESEARCH.md) · [Released theorem scope](PUBLISHED_BOUNDARY.md)
