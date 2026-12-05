@@ -197,7 +197,15 @@ def projected_membership(target, pivots, left, right, memo, stats):
 
 
 def affine_walk(
-    flag, origin, metrics, cap, stats, edit_limit=None, guards=None, prechild=None
+    flag,
+    origin,
+    metrics,
+    cap,
+    stats,
+    edit_limit=None,
+    guards=None,
+    prechild=None,
+    forward=None,
 ):
     lifts, readings, lengths, link = flag
     rank = len(lifts)
@@ -205,6 +213,7 @@ def affine_walk(
     initial = real_minimum(flag, origin, metrics)
     assert initial >= 0
     coordinates = []
+    shifted = []
 
     def point(sites):
         return tuple(
@@ -240,7 +249,9 @@ def affine_walk(
         if low > high:
             stats["empty_intervals"] += 1
             return
-        if prechild is not None and prechild[depth]:
+        gates = prechild[depth] if prechild is not None else ()
+        gate = forward[depth] if forward is not None else None
+        if gates or gate is not None:
             closest = min(high, max(low, int((-offset + fmpq(1, 2)).floor())))
             if edit_limit is not None:
                 left, right = (
@@ -250,12 +261,22 @@ def affine_walk(
                 if low < left or high > right:
                     stats["truncated"] += 1
                 low, high = max(low, left), min(high, right)
-            choices = (
-                (k, abs(k - closest))
-                for k in prechild_values(
-                    prechild[depth], point, low, high, closest, stats
+            values = (
+                gate.values(
+                    point,
+                    shifted,
+                    offset,
+                    cap - lower,
+                    low,
+                    high,
+                    closest,
+                    gates,
+                    stats,
                 )
+                if gate is not None
+                else prechild_values(gates, point, low, high, closest, stats)
             )
+            choices = ((k, abs(k - closest)) for k in values)
         else:
             choices = nearest_order(-offset, low, high)
         for reading, edit in choices:
@@ -264,7 +285,11 @@ def affine_walk(
                 break
             increment = (reading + offset) ** 2 / length
             coordinates.append(reading)
+            if forward is not None:
+                shifted.append(reading + offset)
             yield from visit(depth + 1, lower + increment, edits + edit)
+            if forward is not None:
+                shifted.pop()
             coordinates.pop()
 
     if initial <= cap:
@@ -302,12 +327,23 @@ def grade_parity(basis, grades, degree):
 
 
 def physical_at_profile(
-    flag, origin, local_grades, degree, powers, prime, stats, guards=None, prechild=None
+    flag,
+    origin,
+    local_grades,
+    degree,
+    powers,
+    prime,
+    stats,
+    guards=None,
+    prechild=None,
+    forward=None,
 ):
     metrics = [fmpq(1, e) for e in local_grades for _ in range(degree)]
     cap = len(local_grades)
     max_edits = allowed_edits(flag[2], cap)
     branch_options = {"prechild": prechild} if prechild is not None else {}
+    if forward is not None:
+        branch_options["forward"] = forward
     for word, edits in affine_walk(
         flag, origin, metrics, cap, stats, guards=guards, **branch_options
     ):
@@ -348,6 +384,7 @@ def run(
     signed=True,
     projection=0,
     prechild=False,
+    forward_factory=None,
 ):
     weights = tuple(pow(root, i, prime) for i in range(n))
     degree = n // lanes
@@ -412,6 +449,15 @@ def run(
         )
         walk_stats["compiled_flags"] += 1
         before = walk_stats["nodes"]
+        forward_options = (
+            {
+                "forward": forward_factory(
+                    flag, origin, metrics, local, degree, walk_stats
+                )
+            }
+            if forward_factory is not None
+            else {}
+        )
         words = list(
             physical_at_profile(
                 flag,
@@ -423,6 +469,7 @@ def run(
                 walk_stats,
                 guards,
                 next_values,
+                **forward_options,
             )
         )
         if theta_audit:

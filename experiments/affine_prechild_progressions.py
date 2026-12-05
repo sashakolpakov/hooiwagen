@@ -129,7 +129,7 @@ def cheap_pair(driver, second, stats):
     return order, joined
 
 
-def prechild_values(gates, point, lo, hi, nearest, stats):
+def prechild_options(gates, point, lo, hi, stats):
     allowed = []
     for gate in gates:
         point_j = point(gate.sites)
@@ -138,14 +138,19 @@ def prechild_values(gates, point, lo, hi, nearest, stats):
         count = progression_count(lo, hi, gate.order, classes)
         if not count:
             stats["cyclic_rejections"] += 1
-            return
+            return None
         if count != hi - lo + 1:
             allowed.append((count, gate.order, classes))
+    return sorted(allowed, key=lambda item: item[0])
+
+
+def iter_prechild_options(allowed, lo, hi, nearest, stats):
+    if allowed is None:
+        return
     if not allowed:
         for k in ordered_progressions(lo, hi, nearest, 1, (0,)):
             yield k
         return
-    allowed.sort(key=lambda item: item[0])
     _, order, classes = allowed[0]
     others = allowed[1:]
     if others:
@@ -157,6 +162,11 @@ def prechild_values(gates, point, lo, hi, nearest, stats):
         stats["cyclic_driver_candidates"] += 1
         if all(order_residue(k, d) in residues for _, d, residues in others):
             yield k
+
+
+def prechild_values(gates, point, lo, hi, nearest, stats):
+    allowed = prechild_options(gates, point, lo, hi, stats)
+    yield from iter_prechild_options(allowed, lo, hi, nearest, stats)
 
 
 def controls():

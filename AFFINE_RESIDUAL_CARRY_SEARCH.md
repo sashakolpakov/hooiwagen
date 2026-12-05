@@ -34,7 +34,7 @@ If the local exact-grade source is small, list only its eligible words and take 
 
 For a two-lane test, store the two sets of classes obtained by embedding each lane with zeros in the other. The joint set is their sum in the quotient group. At a requested class, scan the smaller set and test the complementary class in the other. Memoize by the requested class, including negative answers. This pays only for the attained marginal classes and the distinct tested targets. Neither the pair product nor a table of the whole quotient has to be constructed.
 
-A projected grade can also give the supported reading progressions before branching. Pair coupling certificates identify redundant tests and the case where tree messages solve the entire remaining join. A separate joint modular-grade test uses quadratic forms on the attained parity space. [Pre-child progressions](AFFINE_PRECHILD_PROGRESSIONS.md) · [Pair coupling](PROJECTION_GLUE_CERTIFICATES.md) · [Mod-four grades](MOD_FOUR_GRADE_MOMENTS.md)
+A projected grade can also give the supported reading progressions before branching. Enforcing the same attained local word in a Schur energy bound can shorten those progressions further, even when the quotient order is one. Pair coupling certificates identify redundant tests and the case where tree messages solve the entire remaining join. A separate joint modular-grade test uses quadratic forms on the attained parity space. [Pre-child progressions](AFFINE_PRECHILD_PROGRESSIONS.md) · [Schur lane windows](AFFINE_SCHUR_WINDOWS.md) · [Pair coupling](PROJECTION_GLUE_CERTIFICATES.md) · [Mod-four grades](MOD_FOUR_GRADE_MOMENTS.md)
 
 ## Input-checkable total search bounds
 
