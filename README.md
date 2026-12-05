@@ -34,4 +34,6 @@ The original split prime can promote a coarse ratio or exclude a whole congruenc
 
 Independent scalar windows admit a reversible wide-carry test. With written interval profiles, exact weighted rank and unrank depend on the residual periods rather than numerical width. Separate range queries price terminal histories directly from actual half-tapes. [Weighted carries](WEIGHTED_RADIX_CARRIES.md) · [Terminal sampling](REPLICA_TERMINAL_SAMPLING.md) · [Multiplicative ratio cuts](NATIVE_MULTIPLICATIVE_RATIO_CUTS.md) · [Shared-characteristic probes](SHARED_CHARACTERISTIC_SLOPE_PROBES.md)
 
+At a fixed coarse residue, a finer dyadic ratio can remain affine in the physical lift beyond the first-order cutoff. On separately priced half-tapes, low-order moments can acquire and certify donor runs. [Fine ratio cuts](LINEAR_DYADIC_RATIO_UPDATES.md) · [Moment and rank readout](REPLICA_MOMENT_READOUT.md) · [Planar CRT alignment](PLANAR_CRT_RAW_ALIGNMENT.md) · [One-bit interval counts](NATIVE_PACKET_ONE_BIT.md)
+
 Lean checks selected algebraic, energy and transport lemmas; mathematical notes and finite replays state their separate scopes. [Reproduction](REPRODUCING.md) · [Research map](RESEARCH.md) · [Released theorem scope](PUBLISHED_BOUNDARY.md)
