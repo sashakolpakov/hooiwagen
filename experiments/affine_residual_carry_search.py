@@ -6,6 +6,7 @@ from functools import cache
 from itertools import combinations
 from math import isqrt
 
+from affine_prechild_progressions import compile_prechild, prechild_values
 from conditional_modular_score_cut import gated_shrink
 from conditional_section_carry_cut import section_basis, shrink
 from conductor_profile_dual_cut import cut_profile, grade_profiles
@@ -125,12 +126,14 @@ def quotient_remainder(word, pivots):
     return tuple(remainder)
 
 
-def projection_guards(lifts, grades, degree, stats, use_pairs=False, limit=4096):
+def projection_guards(
+    lifts, grades, degree, stats, use_pairs=False, limit=4096, singles=True
+):
     rank = len(lifts)
     guards = [[] for _ in range(rank + 1)]
     sections = [small_grade_words(degree, e, limit) for e in grades]
     active = [i for i, words in enumerate(sections) if words is not None]
-    groups = [(i,) for i in active]
+    groups = [(i,) for i in active] if singles else []
     if use_pairs:
         groups.extend(
             (i, j)
@@ -193,7 +196,9 @@ def projected_membership(target, pivots, left, right, memo, stats):
     return memo[target]
 
 
-def affine_walk(flag, origin, metrics, cap, stats, edit_limit=None, guards=None):
+def affine_walk(
+    flag, origin, metrics, cap, stats, edit_limit=None, guards=None, prechild=None
+):
     lifts, readings, lengths, link = flag
     rank = len(lifts)
     offsets = [dot(row, origin) for row in readings]
@@ -201,14 +206,17 @@ def affine_walk(flag, origin, metrics, cap, stats, edit_limit=None, guards=None)
     assert initial >= 0
     coordinates = []
 
+    def point(sites):
+        return tuple(
+            origin[j] + sum(k * row[j] for k, row in zip(coordinates, lifts))
+            for j in sites
+        )
+
     def visit(depth, lower, edits):
         stats["nodes"] += 1
         if guards:
             for sites, pivots, left, right, memo in guards[depth]:
-                physical = tuple(
-                    origin[j] + sum(k * row[j] for k, row in zip(coordinates, lifts))
-                    for j in sites
-                )
+                physical = point(sites)
                 stats["projection_queries"] += 1
                 target = quotient_remainder(physical, pivots)
                 if not projected_membership(target, pivots, left, right, memo, stats):
@@ -232,7 +240,25 @@ def affine_walk(flag, origin, metrics, cap, stats, edit_limit=None, guards=None)
         if low > high:
             stats["empty_intervals"] += 1
             return
-        for reading, edit in nearest_order(-offset, low, high):
+        if prechild is not None and prechild[depth]:
+            closest = min(high, max(low, int((-offset + fmpq(1, 2)).floor())))
+            if edit_limit is not None:
+                left, right = (
+                    closest - (edit_limit - edits),
+                    closest + (edit_limit - edits),
+                )
+                if low < left or high > right:
+                    stats["truncated"] += 1
+                low, high = max(low, left), min(high, right)
+            choices = (
+                (k, abs(k - closest))
+                for k in prechild_values(
+                    prechild[depth], point, low, high, closest, stats
+                )
+            )
+        else:
+            choices = nearest_order(-offset, low, high)
+        for reading, edit in choices:
             if edit_limit is not None and edits + edit > edit_limit:
                 stats["truncated"] += 1
                 break
@@ -276,12 +302,15 @@ def grade_parity(basis, grades, degree):
 
 
 def physical_at_profile(
-    flag, origin, local_grades, degree, powers, prime, stats, guards=None
+    flag, origin, local_grades, degree, powers, prime, stats, guards=None, prechild=None
 ):
     metrics = [fmpq(1, e) for e in local_grades for _ in range(degree)]
     cap = len(local_grades)
     max_edits = allowed_edits(flag[2], cap)
-    for word, edits in affine_walk(flag, origin, metrics, cap, stats, guards=guards):
+    branch_options = {"prechild": prechild} if prechild is not None else {}
+    for word, edits in affine_walk(
+        flag, origin, metrics, cap, stats, guards=guards, **branch_options
+    ):
         assert edits <= max_edits and dot(word, powers) % prime == 0
         stats["leaves"] += 1
         if any(
@@ -318,6 +347,7 @@ def run(
     theta_audit=False,
     signed=True,
     projection=0,
+    prechild=False,
 ):
     weights = tuple(pow(root, i, prime) for i in range(n))
     degree = n // lanes
@@ -361,18 +391,38 @@ def run(
                 walk_stats["translated_flags"] += 1
         metrics = [fmpq(1, e) for e in local for _ in range(degree)]
         flag = compile_flag(basis, metrics)
-        guards = (
-            projection_guards(
+        guards = None
+        if projection and not prechild:
+            guards = projection_guards(
                 flag[0], local, degree, walk_stats, use_pairs=projection == 2
             )
-            if projection
+        elif projection == 2:
+            guards = projection_guards(
+                flag[0], local, degree, walk_stats, use_pairs=True, singles=False
+            )
+        next_values = (
+            compile_prechild(
+                flag[0],
+                [small_grade_words(degree, e, 4096) for e in local],
+                degree,
+                walk_stats,
+            )
+            if prechild
             else None
         )
         walk_stats["compiled_flags"] += 1
         before = walk_stats["nodes"]
         words = list(
             physical_at_profile(
-                flag, origin, local, degree, powers, prime, walk_stats, guards
+                flag,
+                origin,
+                local,
+                degree,
+                powers,
+                prime,
+                walk_stats,
+                guards,
+                next_values,
             )
         )
         if theta_audit:
@@ -436,6 +486,7 @@ if __name__ == "__main__":
     parser.add_argument("--theta-audit", action="store_true")
     parser.add_argument("--degree-64", action="store_true")
     parser.add_argument("--projection", type=int, choices=(0, 1, 2), default=0)
+    parser.add_argument("--prechild", action="store_true")
     args = parser.parse_args()
     if args.degree_64:
         run(
@@ -448,6 +499,7 @@ if __name__ == "__main__":
             theta_audit=args.theta_audit,
             signed=False,
             projection=args.projection,
+            prechild=args.prechild,
         )
     else:
         run(
@@ -455,4 +507,5 @@ if __name__ == "__main__":
             gated=args.gated,
             theta_audit=args.theta_audit,
             projection=args.projection,
+            prechild=args.prechild,
         )
