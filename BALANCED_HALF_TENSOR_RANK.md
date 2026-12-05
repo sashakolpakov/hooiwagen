@@ -33,3 +33,5 @@ This argument also covers filtering the error to a specified set of reports of s
 ## Exact finite check
 
 On the previously studied \(n=8,p=881,\omega=767\) input, the original ball verifies minimum seven. The replay finds 1,120 matching pairs on 336 original labels, with exact matrix rank 736. Exchanging one digit of each half across the cut gives 822 nonempty blocks among its five occupied rectangles, with ranks summing to 900. A further parity mask keeps 560 matching pairs on 224 original labels in eight occupied rectangles, with ranks summing to 492. The projected rank computations use only blocks in a single residue class at a time. This verifies the matrix interpretation and counts on the finite input. It does not address the performance of a different digit ordering. [Exact replay](experiments/balanced_half_tensor_rank.py)
+
+Complete-site orders and canonical allocation reduce the representation burden to actual shortest words. [Interleaved rank bounds](INTERLEAVED_NATIVE_SHELL_RANK.md)
