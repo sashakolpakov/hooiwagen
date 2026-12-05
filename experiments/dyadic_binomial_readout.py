@@ -112,8 +112,7 @@ def coefficient_precision(n, cap):
     return (witness_squared.bit_length() + 1) // 2
 
 
-def recover_lines(reading, n, cap):
-    final = coefficient_precision(n, cap)
+def quotient_residues(reading, n, final):
     denominator, exponents, v = bezout(n)
     ring = DyadicRing(n, final + v)
     assert ring.pi_bit(reading, 0)
@@ -129,9 +128,16 @@ def recover_lines(reading, n, cap):
         roots = {
             new for root in roots for new in ring.square_roots(root, n * (ring.precision - i))
         }
+    return sorted(roots), (final, ring.precision, denominator, len(roots))
+
+
+def recover_lines(reading, n, cap):
+    final = coefficient_precision(n, cap)
+    roots, stats = quotient_residues(reading, n, final)
     modulus = 1 << final
+    ring = DyadicRing(n, final)
     lines = []
-    for ratio in sorted(roots):
+    for ratio in roots:
         rows = []
         for j in range(n):
             unit = tuple(int(i == j) for i in range(n))
@@ -144,7 +150,7 @@ def recover_lines(reading, n, cap):
         shortest = tuple(map(int, kernel.lll(delta=0.99, eta=0.51, gram="exact").tolist()[0]))
         if 0 < energy(shortest) <= (1 << (n - 1)) * cap:
             lines.append(shortest)
-    return lines, (final, ring.precision, denominator, len(roots))
+    return lines, stats
 
 
 def quadratic_pair(word):

@@ -28,4 +28,6 @@ Separate quadratic window spans can be intersected before recovering bounded wor
 
 A single quadratic ratio at the dyadic place can lift a native Gaussian line or exclude a flat-profile window. Separately priced dual pairs and parity windows can also certify new equations. [Dyadic ratio](DYADIC_BINOMIAL_READOUT.md) · [Dual-pair cuts](ANTI_SQUARE_MASK_FORCING.md) · [Cubic-image cuts](CUBIC_IMAGE_WINDOW_CUTS.md) · [Target gaps](PIVOT_TARGET_GAP_COVERS.md)
 
+A coarse Galois quotient has a small exact residue kernel. Separately priced modular probes can sometimes supply a short list of such quotients, and the residue kernel gives smaller affine sections even below full digit precision. [Coarse quotient](COARSE_QUOTIENT_KERNEL.md) · [One-bit local decoder](DYADIC_RATIO_LOG_JOIN.md) · [Ratio-list acquisition](LOCAL_BINOMIAL_RATIO_LISTS.md) · [Common-parent repair gates](DISJOINT_REPAIR_GATE.md)
+
 Lean checks selected algebraic, energy and transport lemmas; mathematical notes and finite replays state their separate scopes. [Reproduction](REPRODUCING.md) · [Research map](RESEARCH.md) · [Released theorem scope](PUBLISHED_BOUNDARY.md)
