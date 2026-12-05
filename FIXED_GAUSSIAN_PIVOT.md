@@ -1,5 +1,7 @@
 # One light catalogue for a fixed pair of native pivot sites
 
+[Quarter-list projection](PIVOT_QUARTER_TARGET_TREE.md) prices selected exact intervals. [Quarter-turn loss](QUARTER_TURN_LOSS_READOUT.md) gives a separate marked readout, and a [Gaussian quotient tape](GAUSSIAN_RADIX_PIVOT_JOIN.md) prices compatible radix layouts.
+
 Let \(n=2m\), \(X^n=-1\), and let \(\omega\in\mathbb F_p\) have order \(2n\). Use ordinary squared coefficient length \(q\). Write \(i=\omega^m\), so \(i^2=-1\). The native kernel and its metric are invariant under signed rotation by \(X\). This permits one fixed chart with reserved sites \(0,m\), where the two remaining lists are copies of the same physical catalogue.
 
 ## A nonzero antipodal pivot on every orbit
