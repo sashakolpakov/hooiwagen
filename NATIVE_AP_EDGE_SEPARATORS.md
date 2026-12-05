@@ -49,3 +49,5 @@ The same one-sweep rule can certify the complete native minimum on two degree-ei
 | 337 | 6 | 3 | 16 | 5,875 | 9,593 | 11 | 4,549 |
 
 The replay independently checks every grade against the original prime. The tests establish preservation and full readout at these parameters. They leave the availability of sufficiently many cuts and a total-cost advantage on larger inputs unresolved. [Replay](experiments/native_ap_edge_separator.py)
+
+When short weighted progressions describe the exact residual, count and unrank directly rather than listing the attained keys. [Weighted progression closure](NATIVE_WEIGHTED_PROGRESSION_CLOSURE.md)

@@ -8,8 +8,14 @@ from congruence_dither_anchors import ball, dot, energy, native_rows
 from midpoint_rounding_concentration import signed_rotations
 
 
-def candidate_count(guide, cap, grade, *, exact=True, box=None):
-    base, limit = allocation_parameters(guide, cap)
+def candidate_count(guide, cap, grade, *, exact=True, box=None, right=None):
+    base = tuple(sign(g) * (abs(g) // 2) for g in guide)
+    right = cap if right is None else right
+    if right < 0 or grade < 0 or energy(base) > cap:
+        return 0, 0, 0, 0
+    odd_magnitudes = {abs(g) for g in guide if g % 2}
+    assert len(odd_magnitudes) <= 1
+    limit = (cap - energy(base)) // next(iter(odd_magnitudes)) if odd_magnitudes else 0
     alphabet = range(-isqrt(grade), isqrt(grade) + 1)
     radii = (0,) * len(guide) if box is None else box
     assert len(radii) == len(guide) and all(r >= 0 for r in radii)
@@ -35,7 +41,7 @@ def candidate_count(guide, cap, grade, *, exact=True, box=None):
 
     count, visits, transitions, maximum = 0, 0, 0, 0
     for threshold in sorted(thresholds):
-        right_cap = cap + limit * threshold
+        right_cap = right + limit * threshold
         states = {(0, 0, 0, 0): 1}
         for site in local:
             following = defaultdict(int)

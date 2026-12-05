@@ -53,3 +53,5 @@ One p-free Laurent transfer uses 17,320 arc tests, peak width 1,253, and an exte
                          n_4-n_5=1 .
 \]
 This restricts the next window to symbol 4 without an occupancy upper bound or a singleton premise. The window has two physical records. A p-free suffix completion search pays 5,740 cached states and returns just those two records for original checks, yielding the minimum \((-1,0,-1,0,0,-1,-1,0)\). A separate exhaustive audit verifies both the finite reduction and the original minimum grade. This illustrates acquisition and use of a next window from a signed contrast. The finite case does not establish a timing advantage or uniform read rank. [Replay](experiments/aggregate_midpoint_window.py)
+
+Composite modular fingerprints can refine a rational window with integral congruences across a batch of score or mask banks. [Factor-free integral cuts](COMPOSITE_LAURENT_FINGERPRINTS.md)
