@@ -17,7 +17,9 @@ from overflow_regression_cuts import first_overflow, terminal_targets
 from overflow_tiled_moments import RangeTape, normalized_edges
 
 
-def candidate_charts(raw_edges, live, prime, scale, bridge_layer, stats):
+def candidate_charts(
+    raw_edges, live, prime, scale, bridge_layer, stats, *, include_height=False
+):
     edges = normalized_edges(raw_edges, prime, scale)
     reversed_prefix = [
         [(dest, src, digit, raw) for src, dest, digit, raw in row]
@@ -43,7 +45,9 @@ def candidate_charts(raw_edges, live, prime, scale, bridge_layer, stats):
             if not lh[0] + rh[0] <= translated <= lh[1] + rh[1]:
                 stats["range_exclusions"] += 1
                 continue
-            chosen.append((lh[2][0] * rh[2][0], terminal, bridge, translated))
+            height = max(translated - lh[0] - rh[0], lh[1] + rh[1] - translated)
+            chart = (lh[2][0] * rh[2][0], terminal, bridge, translated)
+            chosen.append(chart + (height,) if include_height else chart)
     stats["range_states"] = len(left.suffix) + sum(
         len(tape.suffix) for tape in suffixes.values()
     )
