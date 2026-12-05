@@ -53,3 +53,5 @@ This is the weighted sum of the anchor inequalities, since the energy increase u
 ## Exact replay
 
 The standard-library replay compares direct half-pair enumeration in squared-radius-one neighborhoods against transport from the enlarged named fiber. At degree eight, \(p=65537,\omega=4\), it verifies minimum \(17\). The anchor \((-2,-1,-2,0,0,0,0,0)\) has no distinct partner through half-cap nine. Its complete fiber through \(16\) contains six words. Their differences give exactly the two native differences realized in the neighborhood, including a minimum. At degree four, \(p=673,\omega=64\), the verified minimum is \(31\). The singleton fiber of \((-1,0,0,0)\) through \(25\) rules out all nine covered left words through half-cap \(16\). The finite enumerations verify the implications. [Replay](experiments/balanced_overshoot_probe.py)
+
+Fixed-pivot orthogonality and convex anchor combinations reduce the cap needed to cover a region. [Orthogonal transport](ORTHOGONAL_OVERSHOOT_ANCHORS.md) · [Convex transport](ORBIT_HULL_ANCHOR_TRANSPORT.md)
