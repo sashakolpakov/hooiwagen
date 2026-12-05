@@ -64,6 +64,31 @@ def named_lane(weights, prime, grade, label):
     return words[0] if words else None
 
 
+def named_cell(weights, prime, cap, center):
+    assert weights[0] == 1
+    matches = [
+        word
+        for _, word in ball(len(weights), cap)
+        if dot(weights, word) % prime == center
+    ]
+    assert len(matches) <= 1
+    return matches[0] if matches else None
+
+
+def cell_grade(seed, grade, low, high, center):
+    if seed is None:
+        return {}
+    square = grade - energy(seed[1:])
+    if square < 0 or isqrt(square) ** 2 != square:
+        return {}
+    magnitude = isqrt(square)
+    return {
+        center + digit - seed[0]: (digit, *seed[1:])
+        for digit in {magnitude, -magnitude}
+        if low <= center + digit - seed[0] <= high
+    }
+
+
 def decode_addresses(addresses, cache, weights, prime):
     for j, e, r in addresses:
         if (j, e, r) not in cache:
@@ -78,7 +103,9 @@ def decode_addresses(addresses, cache, weights, prime):
     return tuple(word), []
 
 
-def accepted_tuples(lanes, weights, prime, budget, timeout_ms=30_000, exact=True):
+def accepted_tuples(
+    lanes, weights, prime, budget, timeout_ms=30_000, exact=True, radius=0
+):
     solver = SolverFor("QF_BV")
     solver.set(timeout=timeout_ms)
     all_terms = [[term for terms in lane.values() for term in terms] for lane in lanes]
@@ -123,6 +150,9 @@ def accepted_tuples(lanes, weights, prime, budget, timeout_ms=30_000, exact=True
     )
     residues = [URem(v + start % prime, prime) for v, start in zip(raw, lows)]
     words, cache, failed = set(), {}, set()
+    graded_cells = {}
+    cell_width = 2 * radius + 1
+    center_cap = (isqrt(budget - 1) + 1 + radius) ** 2
     positives = negatives = 0
     while (answer := solver.check()) == sat:
         model = solver.model()
@@ -130,13 +160,36 @@ def accepted_tuples(lanes, weights, prime, budget, timeout_ms=30_000, exact=True
         scores = tuple(model[v].as_long() for v in raw)
         labels = tuple((s + start) % prime for s, start in zip(scores, lows))
         addresses = tuple((j, e, r) for j, (e, r) in enumerate(zip(values, labels)))
+        if radius:
+            _, e, r = addresses[0]
+            low = (r // cell_width) * cell_width
+            high = min(low + cell_width - 1, prime - 1)
+            center = (low + high) // 2
+            if low not in graded_cells:
+                seed = named_cell(weights[0], prime, center_cap, center)
+                graded_cells[low] = {
+                    grade: cell_grade(seed, grade, low, high, center)
+                    for grade in lanes[0]
+                }
+                solver.add(
+                    Or(
+                        Not(And(UGE(residues[0], low), ULE(residues[0], high))),
+                        *(
+                            And(grades[0] == grade, residues[0] == key)
+                            for grade, good in graded_cells[low].items()
+                            for key in good
+                        ),
+                    )
+                )
+            cache[addresses[0]] = graded_cells[low][e].get(r)
         word, bad = decode_addresses(addresses, cache, weights, prime)
         if bad:
             negatives += 1
             assert failed.isdisjoint(bad)
             failed.update(bad)
             for j, e, r in bad:
-                solver.add(Not(And(grades[j] == e, residues[j] == r)))
+                if not radius or j != 0:
+                    solver.add(Not(And(grades[j] == e, residues[j] == r)))
             continue
         positives += 1
         words.add(word)
@@ -148,6 +201,23 @@ def accepted_tuples(lanes, weights, prime, budget, timeout_ms=30_000, exact=True
             )
         )
     assert answer == unsat, solver.reason_unknown()
+    if radius:
+        assert all(
+            good
+            == {
+                r: lane_word
+                for r in range(low, min(low + cell_width, prime))
+                if (lane_word := named_lane(weights[0], prime, e, r)) is not None
+            }
+            for low, by_grade in graded_cells.items()
+            for e, good in by_grade.items()
+        )
+        print(
+            f"Cell radius {radius}, {len(graded_cells)} widened named probes, "
+            f"{sum(map(len, graded_cells.values()))} certified grade cells"
+        )
+        print(f"{negatives} false rounds and {positives} true tuples from batched cuts")
+        return words, sizes, positives, negatives, len(graded_cells), failed
     return words, sizes, positives, negatives, len(cache), failed
 
 
@@ -267,6 +337,13 @@ def fixture(n, prime, root, blocks, budget, expected, shadow=False):
         f"{positives} true tuples, {negatives} false rounds, {len(failed)} exclusions, "
         f"{lift_calls} distinct named lane probes, native result={expected}"
     )
+    if shadow:
+        k = isqrt(prime) // 3 - (isqrt(budget - 1) + 1)
+        assert size == 2 and k > 0
+        batched = accepted_tuples(
+            lanes, lane_weights, prime, budget, exact=False, radius=k
+        )
+        assert batched[0] == physical and batched[3] < negatives
 
 
 def main():
