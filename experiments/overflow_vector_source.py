@@ -53,7 +53,7 @@ def trace(matrix):
     return sum(matrix[i, i] for i in range(matrix.nrows()))
 
 
-def prefix_weight(backend, degree, fit, suffix, prefix, discrepancy_shift, grade):
+def prefix_feature_gram(backend, degree, suffix, prefix, discrepancy_shift):
     moments = backend.shift(suffix, discrepancy_shift)
     for site, digit in enumerate(prefix):
         if digit:
@@ -64,7 +64,11 @@ def prefix_weight(backend, degree, fit, suffix, prefix, discrepancy_shift, grade
         [row[offset + j * size : offset + (j + 1) * size] for j in range(size)]
         for row in moments
     ]
-    gram = block_gram(joint, degree)
+    return block_gram(joint, degree)
+
+
+def prefix_weight(backend, degree, fit, suffix, prefix, discrepancy_shift, grade):
+    gram = prefix_feature_gram(backend, degree, suffix, prefix, discrepancy_shift)
     return trace(fit * gram * fit.transpose()) / grade
 
 
