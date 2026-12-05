@@ -26,35 +26,38 @@ def filter_weights():
     return weights
 
 
-def interpolate(lists):
-    field = fmpz_mod_poly_ctx(MARK_PRIME)
+def interpolate(lists, coefficient_count=N, mark_prime=MARK_PRIME):
+    field = fmpz_mod_poly_ctx(mark_prime)
     list_size = max(map(len, lists.values()))
-    weighted_degree = MARK_PRIME - 1
+    weighted_degree = len(lists) - 1
     y_degree = 2 * list_size
     terms = [
         (i, j)
         for j in range(y_degree + 1)
-        for i in range(weighted_degree - (N - 1) * j + 1)
+        for i in range(weighted_degree - (coefficient_count - 1) * j + 1)
     ]
     rows = []
     for t, keys in lists.items():
         for key in keys:
             rows.append(
                 [
-                    pow(t, i, MARK_PRIME) * pow(key, j, MARK_PRIME) % MARK_PRIME
+                    pow(t, i, mark_prime) * pow(key, j, mark_prime) % mark_prime
                     for i, j in terms
                 ]
             )
     assert len(terms) > len(rows)
-    vectors, dimension = nmod_mat(rows, MARK_PRIME).nullspace()
+    vectors, dimension = nmod_mat(rows, mark_prime).nullspace()
     assert dimension > 0
-    columns = [[0] * (MARK_PRIME - (N - 1) * j) for j in range(y_degree + 1)]
+    columns = [
+        [0] * (weighted_degree + 1 - (coefficient_count - 1) * j)
+        for j in range(y_degree + 1)
+    ]
     for row, (i, j) in enumerate(terms):
         columns[j][i] = int(vectors[row, 0])
     return field, [field(col) for col in columns], len(rows), len(terms)
 
 
-def series_roots(field, polynomial):
+def series_roots(field, polynomial, coefficient_count=N, mark_prime=MARK_PRIME):
     zero = field([])
     one = field([1])
 
@@ -70,7 +73,7 @@ def series_roots(field, polynomial):
 
     level = [((), remove_x_content(polynomial))]
     widths = []
-    for _ in range(N):
+    for _ in range(coefficient_count):
         next_level = []
         for prefix, columns in level:
             initial = field([col.constant_coefficient() for col in columns])
@@ -96,7 +99,7 @@ def series_roots(field, polynomial):
         if not value:
             roots.append(
                 tuple(
-                    (c + MARK_PRIME // 2) % MARK_PRIME - MARK_PRIME // 2
+                    (c + mark_prime // 2) % mark_prime - mark_prime // 2
                     for c in coefficients
                 )
             )
