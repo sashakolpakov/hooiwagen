@@ -30,4 +30,6 @@ A single quadratic ratio at the dyadic place can lift a native Gaussian line or 
 
 A coarse Galois quotient has a small exact residue kernel. Separately priced modular probes can sometimes supply a short list of such quotients, and the residue kernel gives smaller affine sections even below full digit precision. [Coarse quotient](COARSE_QUOTIENT_KERNEL.md) · [One-bit local decoder](DYADIC_RATIO_LOG_JOIN.md) · [Ratio-list acquisition](LOCAL_BINOMIAL_RATIO_LISTS.md) · [Common-parent repair gates](DISJOINT_REPAIR_GATE.md)
 
+The original split prime can promote a coarse ratio or exclude a whole congruence family using its valuation panel. Dense sign cubes explain when independent small-probe menus cannot provide a useful cut. Scalar replica joins give another route to a shorter word under priced interval coverage. [Native ratio panel](NATIVE_PRIME_COARSE_RATIO.md) · [Conjugate cuts](NATIVE_RATIO_CONJUGATE_CUTS.md) · [Saturation test](SATURATED_BINOMIAL_SLOPE_MENUS.md) · [Scalar replicas](SCALAR_REPLICA_WINDOWS.md)
+
 Lean checks selected algebraic, energy and transport lemmas; mathematical notes and finite replays state their separate scopes. [Reproduction](REPRODUCING.md) · [Research map](RESEARCH.md) · [Released theorem scope](PUBLISHED_BOUNDARY.md)
