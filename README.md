@@ -32,4 +32,6 @@ A coarse Galois quotient has a small exact residue kernel. Separately priced mod
 
 The original split prime can promote a coarse ratio or exclude a whole congruence family using its valuation panel. Dense sign cubes explain when independent small-probe menus cannot provide a useful cut. Scalar replica joins give another route to a shorter word under priced interval coverage. [Native ratio panel](NATIVE_PRIME_COARSE_RATIO.md) · [Conjugate cuts](NATIVE_RATIO_CONJUGATE_CUTS.md) · [Saturation test](SATURATED_BINOMIAL_SLOPE_MENUS.md) · [Scalar replicas](SCALAR_REPLICA_WINDOWS.md)
 
+Independent scalar windows admit a reversible wide-carry test. With written interval profiles, exact weighted rank and unrank depend on the residual periods rather than numerical width. Separate range queries price terminal histories directly from actual half-tapes. [Weighted carries](WEIGHTED_RADIX_CARRIES.md) · [Terminal sampling](REPLICA_TERMINAL_SAMPLING.md) · [Multiplicative ratio cuts](NATIVE_MULTIPLICATIVE_RATIO_CUTS.md) · [Shared-characteristic probes](SHARED_CHARACTERISTIC_SLOPE_PROBES.md)
+
 Lean checks selected algebraic, energy and transport lemmas; mathematical notes and finite replays state their separate scopes. [Reproduction](REPRODUCING.md) · [Research map](RESEARCH.md) · [Released theorem scope](PUBLISHED_BOUNDARY.md)
