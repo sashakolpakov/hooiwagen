@@ -1,0 +1,99 @@
+{
+  "all_proofs_passed_with_warnings_as_errors": true,
+  "source_sha256": "d49a239951ffa89c5b127bc9b991b07ff267458fb2b7fc75eefc121f310668d8",
+  "lean_version": "Lean (version 4.35.0, arm64-apple-darwin24.6.0, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+  "axioms": {
+    "Rumor.IntegerMomentRecovery.bounded_denominator_separation": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rumor.IntegerMomentRecovery.bounded_denominator_unique": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rumor.IntegerMomentRecovery.uniform_average_unique": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rumor.IntegerMomentRecovery.frame_average_unique": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rumor.IntegerMomentRecovery.second_moment_unique": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rumor.IntegerMomentRecovery.fourth_moment_unique": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "formalized_scope": [
+    "Distinct integer fractions with denominators 1..N differ by at least 1/N^2",
+    "Two bounded fractions within 1/(4N^2) of one rational approximation are equal",
+    "Actual uniform integer-feature averages on finite nonempty shells",
+    "The cardinality bound 2D gives uniqueness radius 1/(16D^2)",
+    "Actual degree-two and degree-four integer coordinate-product moments"
+  ],
+  "assumptions": [
+    "Finite nonempty shells",
+    "Stated shell cardinality bounds",
+    "Integer-valued features",
+    "Stated strict absolute approximation errors"
+  ],
+  "shell_or_minimum_factory_constructed": false,
+  "approximate_moments_supplied_by_quantum_algorithm": false,
+  "physical_to_coordinate_error_conversion_formalized": false,
+  "global_audit_modified": false,
+  "exact_arithmetic_checks": {
+    "distinct_fraction_pairs_checked": 22383,
+    "bounded_denominator_approximation_cases": 579,
+    "actual_integer_feature_tensor_entries_checked": 4454,
+    "feature_shell_cases": [
+      {
+        "dimension": 1,
+        "shell_size": 2,
+        "integer_tensor_entries_checked": {
+          "2": 1,
+          "4": 1
+        }
+      },
+      {
+        "dimension": 2,
+        "shell_size": 4,
+        "integer_tensor_entries_checked": {
+          "2": 4,
+          "4": 16
+        }
+      },
+      {
+        "dimension": 4,
+        "shell_size": 8,
+        "integer_tensor_entries_checked": {
+          "2": 16,
+          "4": 256
+        }
+      },
+      {
+        "dimension": 8,
+        "shell_size": 16,
+        "integer_tensor_entries_checked": {
+          "2": 64,
+          "4": 4096
+        }
+      }
+    ],
+    "large_coordinate_bit_length": 2049,
+    "large_feature_numerator_bit_lengths": [
+      4097,
+      8193
+    ],
+    "arithmetic": "integer and Fraction only"
+  }
+}

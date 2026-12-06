@@ -1,0 +1,399 @@
+{
+  "field_degree": 32,
+  "ring_rank": 1,
+  "minimum": 3,
+  "first_orbit_coordinate_determinant": -37249,
+  "orbit_starts_in_input_basis": [
+    [
+      -1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      -1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      -1,
+      1,
+      1,
+      -1,
+      0,
+      0,
+      1,
+      1,
+      -1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  ],
+  "vertices": 64,
+  "nonorthogonality_spanning_tree": [
+    {
+      "from": 0,
+      "to": 2,
+      "pairing": -1
+    },
+    {
+      "from": 0,
+      "to": 6,
+      "pairing": -1
+    },
+    {
+      "from": 0,
+      "to": 8,
+      "pairing": 1
+    },
+    {
+      "from": 0,
+      "to": 24,
+      "pairing": -1
+    },
+    {
+      "from": 0,
+      "to": 26,
+      "pairing": 1
+    },
+    {
+      "from": 0,
+      "to": 30,
+      "pairing": 1
+    },
+    {
+      "from": 0,
+      "to": 34,
+      "pairing": 1
+    },
+    {
+      "from": 0,
+      "to": 35,
+      "pairing": -1
+    },
+    {
+      "from": 0,
+      "to": 37,
+      "pairing": 1
+    },
+    {
+      "from": 0,
+      "to": 39,
+      "pairing": -1
+    },
+    {
+      "from": 0,
+      "to": 40,
+      "pairing": -1
+    },
+    {
+      "from": 0,
+      "to": 46,
+      "pairing": 1
+    },
+    {
+      "from": 0,
+      "to": 60,
+      "pairing": 1
+    },
+    {
+      "from": 2,
+      "to": 4,
+      "pairing": -1
+    },
+    {
+      "from": 2,
+      "to": 10,
+      "pairing": 1
+    },
+    {
+      "from": 2,
+      "to": 28,
+      "pairing": 1
+    },
+    {
+      "from": 2,
+      "to": 36,
+      "pairing": 1
+    },
+    {
+      "from": 2,
+      "to": 41,
+      "pairing": -1
+    },
+    {
+      "from": 2,
+      "to": 42,
+      "pairing": -1
+    },
+    {
+      "from": 2,
+      "to": 48,
+      "pairing": 1
+    },
+    {
+      "from": 2,
+      "to": 62,
+      "pairing": 1
+    },
+    {
+      "from": 6,
+      "to": 12,
+      "pairing": -1
+    },
+    {
+      "from": 6,
+      "to": 14,
+      "pairing": 1
+    },
+    {
+      "from": 6,
+      "to": 43,
+      "pairing": 1
+    },
+    {
+      "from": 6,
+      "to": 45,
+      "pairing": -1
+    },
+    {
+      "from": 6,
+      "to": 52,
+      "pairing": 1
+    },
+    {
+      "from": 8,
+      "to": 16,
+      "pairing": 1
+    },
+    {
+      "from": 8,
+      "to": 47,
+      "pairing": -1
+    },
+    {
+      "from": 8,
+      "to": 54,
+      "pairing": 1
+    },
+    {
+      "from": 24,
+      "to": 18,
+      "pairing": -1
+    },
+    {
+      "from": 24,
+      "to": 22,
+      "pairing": -1
+    },
+    {
+      "from": 24,
+      "to": 32,
+      "pairing": 1
+    },
+    {
+      "from": 24,
+      "to": 38,
+      "pairing": -1
+    },
+    {
+      "from": 24,
+      "to": 58,
+      "pairing": 1
+    },
+    {
+      "from": 24,
+      "to": 59,
+      "pairing": -1
+    },
+    {
+      "from": 24,
+      "to": 61,
+      "pairing": 1
+    },
+    {
+      "from": 24,
+      "to": 63,
+      "pairing": -1
+    },
+    {
+      "from": 26,
+      "to": 20,
+      "pairing": -1
+    },
+    {
+      "from": 26,
+      "to": 33,
+      "pairing": 1
+    },
+    {
+      "from": 30,
+      "to": 44,
+      "pairing": -1
+    },
+    {
+      "from": 34,
+      "to": 27,
+      "pairing": 1
+    },
+    {
+      "from": 34,
+      "to": 29,
+      "pairing": -1
+    },
+    {
+      "from": 34,
+      "to": 31,
+      "pairing": 1
+    },
+    {
+      "from": 35,
+      "to": 1,
+      "pairing": 1
+    },
+    {
+      "from": 35,
+      "to": 7,
+      "pairing": -1
+    },
+    {
+      "from": 35,
+      "to": 21,
+      "pairing": -1
+    },
+    {
+      "from": 35,
+      "to": 55,
+      "pairing": -1
+    },
+    {
+      "from": 37,
+      "to": 3,
+      "pairing": 1
+    },
+    {
+      "from": 37,
+      "to": 9,
+      "pairing": -1
+    },
+    {
+      "from": 37,
+      "to": 23,
+      "pairing": -1
+    },
+    {
+      "from": 37,
+      "to": 49,
+      "pairing": 1
+    },
+    {
+      "from": 37,
+      "to": 57,
+      "pairing": -1
+    },
+    {
+      "from": 39,
+      "to": 5,
+      "pairing": 1
+    },
+    {
+      "from": 39,
+      "to": 11,
+      "pairing": -1
+    },
+    {
+      "from": 39,
+      "to": 25,
+      "pairing": -1
+    },
+    {
+      "from": 39,
+      "to": 51,
+      "pairing": 1
+    },
+    {
+      "from": 4,
+      "to": 50,
+      "pairing": 1
+    },
+    {
+      "from": 10,
+      "to": 56,
+      "pairing": 1
+    },
+    {
+      "from": 41,
+      "to": 13,
+      "pairing": -1
+    },
+    {
+      "from": 41,
+      "to": 53,
+      "pairing": 1
+    },
+    {
+      "from": 43,
+      "to": 15,
+      "pairing": -1
+    },
+    {
+      "from": 45,
+      "to": 17,
+      "pairing": -1
+    },
+    {
+      "from": 47,
+      "to": 19,
+      "pairing": -1
+    }
+  ],
+  "exact_minimum_certificate_replayed": true,
+  "indecomposable_over_Z": true,
+  "nonfree_over_cyclotomic_ring": true,
+  "universal_exact_svp_gap_closed": false,
+  "all_checks_passed": true
+}

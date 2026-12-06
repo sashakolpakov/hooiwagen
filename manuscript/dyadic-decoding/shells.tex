@@ -1,0 +1,463 @@
+\section{How large a denominator can hide a short vector?}
+\label{sec:shells}
+
+The lattice \(R=\Z[\zeta_{2n}]\) has \(2n\) vectors of squared length one,
+the signed coefficient vectors \(1,\zeta_{2n},\ldots,\zeta_{2n}^{n-1}\)
+and their negatives. Enlarging \(R\) by fractional elements might create a
+shorter vector or add vectors of the same length. We determine the entire
+first shell when the index of the enlargement is below an exponential
+threshold.
+
+For \(0\ne x\in K=\Q(\zeta_{2n})\), its \emph{denominator ideal} is
+\[
+ A(x)=\{a\in R: ax\in R\},\qquad H(x)=[R:A(x)].
+\]
+For a rational number \(u/v\) in lowest terms, \(A(u/v)=vR\) and
+\(H(u/v)=v^n\). An ideal denominator records divisibility separately at
+each prime ideal. For an integral ideal \(D\), the fractional ideal
+\(D^{-1}=\{x:xD\subseteq R\}\) contains \(R\) with index \([R:D]\).
+An element \(x\) belongs to \(D^{-1}\) exactly when \(A(x)\) divides \(D\).
+Write \(q_K(x)=\Tr_{K/\Q}(x\bar x)/n\) for squared coefficient length.
+
+\begin{theorem}\label{thm:denominator-energy}
+Suppose \(n\ge2\) is a power of two and \(x\in K\) is nonzero and is not
+a root of unity. Put \(H=H(x)\) and \(z=H^{-4/n}\). Then
+\[
+ q_K(x)\ge 2z,\qquad
+ q_K(x)\ge \sqrt{z^2+8z}-1\quad\text{if \(H\) is odd}.
+\]
+In particular \(q_K(x)\le1\) requires \(H\ge2^{n/4}\). For odd \(H\) it
+requires \(H\ge c_0^n\), where
+\[
+                  c_0=\bigl((2+\sqrt5)/2\bigr)^{1/4}
+                     =1.20637\ldots .
+\]
+\end{theorem}
+
+\begin{proof}
+Separate the even and odd coefficients. At a current degree \(d\), put
+\(\xi=\zeta_{2d}\), \(L=\Q(\xi)\), \(F=\Q(\xi^2)\). There is a unique
+expression \(x=u+\xi v\) with \(u,v\in F\), and
+\[
+ O_L=O_F\oplus\xi O_F,\qquad q_L(x)=q_F(u)+q_F(v).
+\]
+If only one component is present, absorb its root-of-unity factor and
+continue in \(F\). This preserves the squared length and the
+\emph{normalized} denominator \(H^{1/n}\). Indeed, for \(y\in F\) the
+denominator in \(L\) is the extension of its denominator in \(F\).
+This follows because the valuation of \(y\) and its negative part at a
+prime above \(\mathfrak q\) both scale by the ramification index. The ideal norm of
+the extended denominator is the square of the norm downstairs. Removing
+a root of unity leaves the denominator ideal unchanged.
+
+If this process reaches a rational \(a/b\) in lowest terms, the asserted
+bounds follow directly. When \(b\ge2\), \(a^2/b^2\ge2/b^4\) and
+\(\sqrt{b^{-8}+8b^{-4}}-1<0\). When \(b=1\), the hypothesis implies
+\(|a|\ge2\).
+
+Otherwise both components are nonzero at some degree \(d\). Let \(H_d\)
+be the denominator norm there and \(C=A(x)\cap O_F\), with \(A(x)\)
+now taken in \(O_L\). The map \(O_F/C\to O_L/A(x)\) is injective, so
+\([O_F:C]\le H_d\). For \(w=u,v\), the ideal \(C(w)\) is integral
+because the two components of \(a x\) lie in \(O_F\) for every \(a\in C\).
+Thus \(|N_{F/\Q}(w)|\ge H_d^{-1}\). Taking the geometric mean over the
+\(d/2\) embeddings of \(F\), and using arithmetic mean at the last step,
+gives
+\[
+       q_F(w)\ \ge\ |N_{F/\Q}(w)|^{4/d}\ \ge\ H_d^{-4/d}=z .
+\]
+Adding the two components proves the first bound.
+
+For the second bound write \(b_0=w\bar w\). Whenever \(2b_0\ne1\), the
+ideal \((2b_0-1)C\bar C\) is nonzero and integral, hence
+\[
+ \operatorname{GM}(|2b_0-1|)\ge z,\qquad
+ \operatorname{GM}(b_0)\ge z ,
+\]
+where \(\operatorname{GM}\) is taken over the embeddings of \(F\).
+The geometric mean is superadditive on nonnegative vectors. Indeed, for
+two vectors with positive geometric means \(A,B\), apply weighted
+arithmetic--geometric mean at each coordinate to the vectors divided by
+\(A,B\), with weights \(A/(A+B),B/(A+B)\), and multiply. Continuity
+allows zero coordinates. Apply this fact to
+\((1+2b_0)^2=(1-2b_0)^2+8b_0\). It yields
+\begin{equation}
+       (1+2q_F(w))^2\ \ge\ z^2+8z
+       \qquad\text{whenever }2w\bar w\ne1 .
+       \label{eq:component-denominator}
+\end{equation}
+If \(H\) is odd, each \(w\) is integral at the prime over two, so
+\(2w\bar w=1\) is impossible. Add the two component bounds. Finally,
+\(\sqrt{z^2+8z}-1\le1\) gives \(z\le2\sqrt5-4\), whose reciprocal is
+\((2+\sqrt5)/2\).
+\end{proof}
+
+The even threshold is attained. In the quartic ring,
+\[
+  (1-\zeta_8)^{-1}=(1+\zeta_8+\zeta_8^2+\zeta_8^3)/2
+\]
+has denominator norm two and squared length one. Extension to degree
+\(n\) divisible by four gives denominator norm \(2^{n/4}\). For the
+specific question of length at most one we can strengthen the bound.
+Define, for \(t\ge0\),
+\begin{equation}
+ \begin{aligned}
+    F(t)&=t^{13/16}|2t-1|^{3/16}
+                   \exp\bigl({\tfrac74}({\tfrac12}-t)\bigr),\\
+    t_\pm&=(15\pm\sqrt{43})/28,\qquad
+    c_1=\max\{F(t_-),F(t_+)\}^{-1/4}=1.22140782\ldots .
+ \end{aligned}
+ \label{eq:odd-shell-constant}
+\end{equation}
+
+\begin{theorem}\label{thm:denominator-shell}
+Let \(D\subset R\) be a nonzero integral ideal with \([R:D]<c_1^n\).
+The minimum squared length of \(D^{-1}\) is one. In degree \(n\ge4\)
+there are \(6n\) shortest vectors if \((1-\zeta_8)R\) divides \(D\),
+and \(2n\) otherwise. In degree two there are \(2n\).
+In particular, an odd-index enlargement in this range has exactly the
+signed coefficient units as its shortest vectors.
+\end{theorem}
+
+\begin{proof}
+Take \(0\ne x\in D^{-1}\) of squared length at most one. Its denominator
+satisfies \(H\le [R:D]<c_1^n\). Descend as in the previous proof.
+In the rational case the denominator \(b=H^{1/n}<c_1<2\) gives \(b=1\)
+and the original vector is a signed coefficient unit.
+
+In the mixed case consider a nonzero component \(w\) with
+\(2w\bar w\ne1\). Let \(t\) run over the conjugate values of \(w\bar w\).
+The two denominator estimates above say
+\(\operatorname{GM}(t)\ge z\) and \(\operatorname{GM}(|2t-1|)\ge z\),
+where \(z=H_d^{-4/d}\). If \(q_F(w)\le1/2\), the average of \(t\)
+is at most \(1/2\). Taking geometric means in
+\eqref{eq:odd-shell-constant} would give
+\[
+ \operatorname{GM}(F(t))
+ =\operatorname{GM}(t)^{13/16}\operatorname{GM}(|2t-1|)^{3/16}
+       \exp\bigl({\tfrac74}({\tfrac12}-q_F(w))\bigr)\ \ge\ z.
+\]
+But \(F\) vanishes at zero and \(1/2\) and tends to zero at infinity.
+Away from those zeros its logarithmic derivative is
+\[
+ \frac{13}{16t}+\frac{3}{8(2t-1)}-\frac74
+       =\frac{-56t^2+60t-13}{16t(2t-1)}.
+\]
+The only possible maxima are \(t_\pm\). Thus \(F(t)\le c_1^{-4}<z\),
+a contradiction. Every such component costs strictly more than \(1/2\).
+A component with
+\(2w\bar w=1\) costs exactly \(1/2\). Thus both components satisfy
+\(w\bar w=1/2\), and the squared length of \(x\) is one. There is no
+rational \(w\) with \(w^2=1/2\), so \(d\ge4\) and \(i=\sqrt{-1}\in F\).
+
+Set \(w'=(1+i)w\). At the unique prime of \(F\) over two, conjugation
+fixes the prime and \(2v(w)=-v(2)\). Multiplication by \(1+i\) cancels
+this denominator exactly and changes no odd valuation.
+The discarded denominator factor has norm \(2^{d/4}\), the absolute norm
+of \(1+i\) in \(F\). The denominator norm of \(w\) was at most \(H_d\)
+because its denominator divides \(C\). For the denominator of \(w'\)
+this gives
+\[
+ H_F(w')^{1/(d/2)}
+   \le (H_d/2^{d/4})^{2/d}
+   <c_1^2/\sqrt2<2^{1/4}.
+\]
+Here \(c_1<2^{3/8}\) follows by evaluating
+\(F(1/4)=2^{-29/16}e^{7/16}>2^{-3/2}\).
+Since \(w'\bar w'=1\), Theorem~\ref{thm:denominator-energy} forces
+\(w'\) to be a root of unity. Such an element in a dyadic ring is a
+signed power of its distinguished root because its integral coefficients
+have sum of squares one.
+
+The mixed word is consequently, up to a root of unity,
+\((1+\xi^k)/(1+i)\) with \(k\) odd. In \(L\) the numerator generates the
+prime of norm two because \(-\xi^k\) is a primitive \(2d\)-th root and
+its cyclotomic polynomial has value two at one. The prime over two is
+unique by total ramification (equivalently, \(X^d+1\equiv(X+1)^d\bmod2\)
+in the integral power basis). The denominator \(1+i\) has norm \(2^{d/2}\)
+in \(L\). After cancellation the normalized denominator is
+\(2^{1/2-1/d}\). For \(d\ge8\) it is at least \(2^{3/8}>c_1\).
+Hence \(d=4\), and every exceptional word has denominator
+\(D_*=(1-\zeta_8)R\) in the original field.
+
+In degree four, \(D_*^{-1}/R\) has two cosets. The nonintegral one has
+four half-integral coefficients, each congruent to \(1/2\bmod\Z\).
+Its vectors through squared length one are exactly the \(2^4=16\)
+choices of signs on those four halves. In degree \(n\), write coefficients
+in the \(n/4\) blocks
+\(\zeta_{2n}^{j}\Z[\zeta_8]\), \(0\le j<n/4\).
+These blocks are orthogonal and extending \(D_*^{-1}\) extends each
+block separately. Each exceptional vector occupies just one block.
+If \(D_*\mid D\) this adds \(16(n/4)=4n\) vectors to the \(2n\) signed
+units. Otherwise none is present.
+\end{proof}
+
+In supplied coefficient coordinates this gives a polynomial-time algorithm
+for the complete shell. In degree \(n\ge4\), test \(D\subseteq D_*\) by
+integer linear algebra and write down the indicated vectors. The norm-two
+example proves sharpness at \(2^{n/4}\) for general denominators.
+Appendix~\ref{app:certificate} gives a rational certificate extending the
+entire \(2n/6n\) classification to \([R:D]<1.23^n\).
+
+For odd denominators there is also an upper bound on any universal
+threshold. In degree \(32\) take the prime \(p=7937\), \(r=1707\), and
+write \(u_i\) for the centered residue of \(9r^i\bmod p\) for \(0\le i<32\).
+Put \(x=\sum_i(u_i/p)\zeta_{64}^i\). Integer arithmetic gives
+\[
+            r^{32}=-1\bmod p,\qquad
+            \sum_{i=0}^{31}u_i^2=62\,995\,969=p^2.
+\]
+Thus \(x\) has squared length one, and its first coefficient \(9/p\)
+makes it nonintegral. Its pairing with every integral word \(f\) is
+congruent to \(9f(r)/p\bmod\Z\), so \(x\) belongs to the one-check
+dual. More explicitly, the coefficient vector of \(\zeta p x\bmod p\)
+is \(r^{-1}\) times that of \(px\bmod p\), including the wrapped entry
+since \(r^{32}=-1\). Consequently \(a x\) is integral precisely when
+\(a(r^{-1})=0\bmod p\). Its denominator ideal has norm \(p\).
+Extension to each dyadic \(n\) divisible by 32 gives denominator
+\(7937^{n/32}\) and preserves squared length. Hence the optimal universal
+base for excluding odd-denominator nonroots of squared length at most
+one lies between \(1.23\) and \(7937^{1/32}\approx1.32392768\).
+
+For comparison, lower bounds for the logarithmic Weil height in cyclotomic
+fields apply directly to denominators when \(x\bar x=1\). In that case
+every complex absolute value is one and the height is \(\log H(x)/n\)
+\cite{height}. The ball \(q_K(x)\le1\) also permits embeddings with
+\(|\sigma(x)|>1\), for which the height contains an additional positive
+term. The component estimate treats this larger ball.
+
+\section{Half the consecutive checks at a split prime}
+\label{sec:jacobi}
+
+Let \(p\equiv1\bmod 2n\) be prime, choose \(\omega\in\F_p^\times\) of
+order \(2n\), and write \(\zeta=\zeta_{2n}\), \(m=n/2\). For odd
+\(1\le j<2n\), put \(P_j=(p,\zeta-\omega^j)\), using any integer lift
+of \(\omega^j\). Evaluating a polynomial at \(\omega^j\) modulo \(p\)
+has kernel \(P_j\). These distinct primes all have norm \(p\) and
+\(\prod_{j\text{ odd}}P_j=pR\), by factoring \(X^n+1\) modulo \(p\).
+The lattice defined by the first \(k\) checks is
+\[
+ I_k=P_1P_3\cdots P_{2k-1},\qquad I_0=R.
+\]
+Its coefficient vectors are the integral lifts of the code satisfying
+these checks, and its index in \(R\) is \(p^k\). This integral lift
+is called Construction~A. In the \(j\)-th row, starting at \(j=0\),
+the \(i\)-th coefficient has weight \(\omega^i(\omega^{2i})^j\).
+Thus these consecutive checks are a generalized Reed--Solomon
+parity-check matrix. Distances in the lifted lattice are Euclidean.
+Fixing the first
+exponent at one matters.
+
+\begin{theorem}\label{thm:jacobi-half}
+There is \(a\in R\) with \(I_m=aR\) and \(a\bar a=p\).
+Multiplication by \(a\) therefore multiplies every squared distance by
+\(p\). The shortest squared length is \(p\), with exactly \(2n\) shortest
+vectors. A shortest vector or a closest vector to any rational target
+can be computed deterministically in polynomial time in \(n,\log p\)
+and the target bit length, from \(p,\omega\).
+\end{theorem}
+
+\begin{proof}
+Define a character \(\chi:\F_p^\times\to\langle\zeta\rangle\) by lifting
+\(t^{(p-1)/(2n)}\) under \(\omega\mapsto\zeta\), and put \(\chi(0)=0\).
+Take its Jacobi sum
+\[
+                  a=\sum_{t\in\F_p}\chi(t)\chi(1-t).
+\]
+Its absolute square is \(p\) \cite{conrad}.
+For a nontrivial character \(\theta\), let
+\(g(\theta)=\sum_{t\in\F_p}\theta(t)e^{2\pi i t/p}\).
+Expanding \(|g(\theta)|^2\) and substituting \(t=uy\) for \(y\ne0\)
+leaves the inner sum \(\sum_{y\ne0}e^{2\pi i(u-1)y/p}\).
+It is \(p-1\) at \(u=1\) and \(-1\) elsewhere, giving
+\(|g(\theta)|^2=p\).
+In \(g(\chi)^2\), group pairs by their sum \(s\). The contribution at
+\(s=0\) vanishes because \(\chi^2\) is nontrivial. For \(s\ne0\),
+dividing both entries by \(s\) gives \(g(\chi)^2=a\,g(\chi^2)\)
+after summation.
+It follows that \(a\bar a=p\). Every embedding replaces \(\chi\) by an
+odd power and yields the same identity.
+
+Reduce \(a\) at \(P_j\). Its value in \(\F_p\) becomes
+\(\sum_t t^e(1-t)^e\), where \(e=j(p-1)/(2n)\). For \(j<n\), the
+exponents after expansion run from \(e\) to \(2e<p-1\).
+Each power has sum zero over \(\F_p\), so \(a\in P_j\).
+Thus \(aR\subseteq I_m\). The absolute norm of \(a\) is \(p^{n/2}\),
+which equals \([R:I_m]\), and inclusion is equality.
+
+To compute \(a\) one can avoid the \(p\)-term sum. Construct \(I_m\) by
+integer linear algebra on its check matrix. Its product with its
+conjugate is \(pR\), since their two sets of exponents partition all
+odd residues. Apply the deterministic polynomial-time prescribed-generator
+algorithm of Lenstra and Silverberg to \(I_m,p\)
+\cite[Theorem~1.3]{lenstra}. The existence proof guarantees an output
+\(a'\) generating \(I_m\) with \(a'\bar a'=p\). Its ratio with \(a\)
+is an integral unit of squared length one, hence a signed monomial.
+The shortest vectors are therefore exactly the rotations of \(a'\).
+For a target \(t\), divide by \(a'\), round each power-basis coefficient
+to a nearest integer, and multiply back. Independent rounding choices
+describe every tie.
+\end{proof}
+
+There is also an exact test for any chosen set of \(m\) checks. Let
+\(J\) be its ideal. Every nonzero \(x\in J\) satisfies
+\[
+ q_K(x)\ge |N_{K/\Q}(x)|^{2/n}\ge [R:J]^{2/n}=p.
+\]
+The first inequality is arithmetic--geometric mean over the embeddings.
+Equality in both holds precisely when \(x\bar x=p\) and \(xR=J\).
+Thus \(\mu(J)=p\), where \(\mu\) denotes squared minimum, is equivalent
+to existence of the same kind of similarity as above. Test \(J\bar J=pR\)
+and, if it holds, apply the prescribed-generator algorithm with input
+\((J,p)\). This decides the equality case and supplies a rounding decoder
+on success, for any half-set given by its checks.
+
+For example, take \(n=8\), \(p=17\), \(\omega=3\). The character sum
+gives \(a=-2\zeta+2\zeta^2-\zeta^4+2\zeta^6+2\zeta^7\).
+For \(t=a(3+3\zeta+2\zeta^2)/6\) the nearest points are
+\(0,a,a\zeta,a(1+\zeta)\). Each has squared distance
+\(17(1/4+1/4+1/9)=187/18\).
+The same degree and prime illustrate the role of the starting exponent.
+The four checks \(3,5,7,9\) define an ideal \(J\) containing both
+conjugate factors \(P_7,P_9\) in its factorization, and neither
+\(P_1\) nor \(P_{15}\). Thus \(J\bar J\ne pR\).
+The equality test above therefore gives \(\mu(J)>17\). Exact enumeration gives
+\(27\) with sixteen minimizers.
+
+\begin{proposition}\label{prop:half-windows}
+Let \(\sigma(\zeta)=-\zeta\) and write \(I^\#=\bar I^{-1}\) for the
+dual ideal in the coefficient pairing. For \(0\le s\le m\),
+\[
+             I_{m+s}=a\,\sigma(I_s),\qquad
+             I_{m-s}=a\,\sigma(I_s^\#).
+\]
+More generally, delete \(v\) checks from the designated half-set and add
+\(u\) checks from its complement. Given the checks, exact SVP and
+arbitrary-target CVP on the resulting ideal take
+\(p^{O(u+v)}\poly(n,\log p,\beta)\) deterministic bit operations,
+where \(\beta\) includes the target bit length. At \(u=v=0\) the bound
+is polynomial. For \(u=0\) and \(p^v<1.23^n\), the entire shortest shell
+is the \(2n\) rotations of \(a\), of squared length \(p\).
+\end{proposition}
+
+\begin{proof}
+The coefficient pairing is \(\Tr_{K/\Q}(x\bar y)/n\). Since the power
+basis is orthonormal, \(R^\#=R\). Testing against an ideal and all its
+\(R\)-multiples gives \(I^\#=\bar I^{-1}\).
+The map \(\sigma\) shifts an odd exponent by \(n\) and acts on coefficients
+by changing signs in the odd positions. Consequently \(\sigma(I_s)\)
+adds precisely the \(s\) primes following \(I_m\).
+The exponents of \(I_{n-k}\) are the complement of the negatives of
+\(1,3,\ldots,2k-1\), so \(I_{n-k}=pI_k^\#\). Dualize the formula for \(I_{m+s}\)
+and use \(p/\bar a=a\) to get the formula for \(I_{m-s}\).
+
+For arbitrary edits let \(U\) be the product of the \(u\) added primes
+and \(V\) the product of the \(v\) deleted primes. Dividing the new ideal
+by \(a\) gives \(UV^{-1}\). The index \([UV^{-1}:U]\) equals \(p^v\).
+Enumerate these cosets by Smith normal form. In a representative
+\(z+U\), subtract \(z\) from the target after scaling it by \(1/a\).
+The remaining variable is an integral word in \(U\). Read its coefficients
+one at a time and accumulate its \(u\) evaluations in \(\F_p^u\), keeping
+the least squared distance at each state. For each residue of a coefficient,
+use the nearest lift to its target coordinate because later state transitions
+depend only on that residue. End at the all-zero state. For SVP in the
+zero coset, keep a bit indicating whether an entry is nonzero and allow
+the least-cost nonzero lift of residue zero. This excludes the zero
+vector and retains a least-cost nonzero path. In other cosets zero
+is already excluded. There are \(p^u\) states per layer and at most \(p\)
+residues to try per coordinate. If \(u=0\), use ordinary rounding within
+each coset. Compare the final costs over all cosets and transport the
+selected vector by \(a\). This gives the stated bound, including
+quasipolynomial time for \((u+v)\log p=O(\log^2 n)\).
+
+With deletions only, \(V^{-1}\) is an overideal of odd index \(p^v\).
+Theorem~\ref{thm:denominator-shell} identifies its shortest shell when
+\(p^v<c_1^n\), and Appendix~\ref{app:certificate} extends this
+conclusion to \(p^v<1.23^n\). Multiplication by \(a\) gives the claim.
+\end{proof}
+
+\paragraph{Comparison with a quantum shell bound.}
+A separate working result, stated in the companion note
+\emph{A rational shift in the Hermitian value ideal}, lists all
+vectors up to a cap \(B\) in bounded-error quantum
+\(n^{O(\log n)}\poly(\beta)\) time when \(B\) lies in the real ideal
+generated by the Hermitian values and
+\(B/(\det G)^{1/n}\le1.7342\). Its proof and hypotheses are separate
+from the classical decoder above. For an overideal \(D^{-1}\supset R\)
+take \(B=1\). The word \(1\) has Hermitian value one and the determinant
+scale is \(\N(D)^{-2/n}\). A common integer scaling of the Gram matrix
+and cap restores integrality and preserves the ratio. Thus the
+shifted-cap result computes the actual shortest shell after \(v\)
+deletions throughout \(p^v\le1.7342^{n/2}\), including equality.
+The classical \(1.23^n\) criterion determines the shell in advance.
+The numerical computations in this paper use classical arithmetic.
+
+One extra check has a different consequence. The preceding identity gives
+\[
+                    \mu(I_{m+1})=p\,\mu(I_1).
+\]
+All root checks can be written in time polynomial in \(n,\log p\).
+Dividing a numerical answer by \(p\) recovers the original one-check
+minimum, and the computed similarity transports vectors in both
+directions. The same numerical relation holds for any single added
+exponent because each of the primes \(P_j\) is a Galois conjugate of \(P_1\),
+and Galois conjugation permutes signed coefficient vectors. Thus allowing
+one extra check at unrestricted prime size includes the numerical
+one-check problem.
+
+\paragraph{A quasipolynomial family with a growing normalized minimum.}
+For the first \(s\le n/2\) checks a nonzero \(f=\sum_i f_i\zeta^i\)
+satisfies \(q_K(f)\ge\sum_i|f_i|\ge 2s+1\). To see the second
+inequality, replace each entry by \(|f_i|\) copies of the field element
+\(\operatorname{sgn}(f_i)\omega^i\). If their total number \(h\) is
+at most \(2s\), their odd power sums up to \(2s-1\) vanish by the checks.
+Newton's identities then show inductively that every odd elementary
+symmetric function through index \(h\) vanishes. Indeed a term with even
+power-sum index has an earlier odd elementary factor, and division by an
+index at most \(h<p\) is valid. For odd \(h\) this contradicts the
+nonzero product of the entries. For even \(h\) the monic polynomial with
+these entries as roots is even, so its roots occur in opposite pairs.
+The construction uses at most one sign from each distinct pair
+\(\{\omega^i,-\omega^i\}\), again a contradiction.
+
+Take \(s=\lfloor\log_2 n\rfloor\) and a split prime \(p\le n^A\) for
+fixed \(A\). For sufficiently large \(n\), binary words of weight
+\(w=\lceil(2A+1)s\rceil\) number at least
+\((n/w)^w>p^s\). Two have the same \(s\) evaluations, and their nonzero
+difference has squared length at most \(2w\). Thus \(\mu(I_s)=\Theta(s)\)
+and \(\mu(I_{m+s})=\Theta(p\log n)\). The Gram determinant of \(I_{m+s}\)
+is \(p^{2(m+s)}\), the square of its index. Its normalized minimum
+\(\mu(I_{m+s})/p^{2(m+s)/n}\) is consequently \(\Theta(\log n)\),
+while the edit decoder takes \(n^{O_A(\log n)}\) time.
+For a finite instance, \(n=64,p=257,\omega=9\) and \(s=3\) give the word
+\(-1-\zeta-\zeta^3-\zeta^{12}+\zeta^{39}+\zeta^{50}-\zeta^{59}\).
+It vanishes at the first three roots and attains the lower bound seven.
+The squared minimum at 35 checks is therefore \(7\cdot257=1799\).
+
+\paragraph{A worked instance on both sides of half.}
+Take \(n=64\), \(p=65537\), \(\omega=13987\).
+Here \(2^{n/4}=65536<p<c_0^{64}<c_1^{64}\), as one sees for the first
+strict upper bound from
+\((2+\sqrt5)/2>21/10\) and \((21/10)^{16}>65537\).
+After one deletion, the odd denominator bound gives the same 128 shortest
+vectors as at half. For one addition, the signed residues
+\(\{\pm\omega^j:0\le j<64\}\) are all distinct, since
+\(\omega^{64}=-1\bmod p\). Consequently no nonzero word of squared
+length one or two vanishes at \(\omega\). But
+\[
+ f=-1+\zeta^6-\zeta^{32},\qquad
+ \omega^6=65282,\quad\omega^{32}=65281\pmod p
+\]
+does vanish and has squared length three. We therefore obtain the exact
+values
+\[
+ \begin{array}{c|ccc}
+     \text{number of checks}&31&32&33\\ \hline
+     \text{squared minimum}&65537&65537&196611 .
+ \end{array}
+\]
+An independent check enumerates the \(65536\) nonintegral cosets of
+\(I_1^\#/R\). They are represented by
+\(k(1,\omega,\ldots,\omega^{63})/p\), \(1\le k<p\). Centering the
+coefficients modulo one gives the nearest point to zero in each coset
+and a least nonintegral squared length of \(220020/65537>3\).

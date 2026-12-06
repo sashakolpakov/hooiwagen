@@ -1,0 +1,225 @@
+{
+  "all_checks_passed": true,
+  "cases": [
+    {
+      "degree": 2,
+      "ring_rank": 1,
+      "true_squared_minimum": 1,
+      "primitive_kernel_squared_minimum": 2,
+      "cooling_stages": 10,
+      "single_stage_parameter": "3/4",
+      "final_parameter_formula": "(1/2)*(3/4)^10",
+      "all_stage_probability_certified_lower_bound": "3/4",
+      "individual_stage_probabilities_computed": 10,
+      "all_stage_product_computed_directly": true,
+      "smallest_computed_stage_probability": {
+        "lower": "458333333333333333333333333333/500000000000000000000000000000",
+        "upper": "916666666666666666666666666667/1000000000000000000000000000000",
+        "certified_rational_interval": true
+      },
+      "initial_shortest_probability": "2/3",
+      "total_filter_acceptance": {
+        "lower": "342718919118245442708333333333/500000000000000000000000000000",
+        "upper": "685437838236490885416666666667/1000000000000000000000000000000",
+        "certified_rational_interval": true
+      },
+      "conditional_shortest_probability": {
+        "lower": "972614334192405995544942238687/1000000000000000000000000000000",
+        "upper": "30394197943512687360779444959/31250000000000000000000000000",
+        "certified_rational_interval": true
+      },
+      "joint_accepted_shortest_probability": "2/3",
+      "joint_mass_identity_exact": true,
+      "fresh_product_sampler_shortest_probability": {
+        "lower": "2523463141550639507937363273/25000000000000000000000000000",
+        "upper": "100938525662025580317494530921/1000000000000000000000000000000",
+        "certified_rational_interval": true
+      },
+      "points_enumerated_for_independent_histogram_check": 8
+    },
+    {
+      "degree": 4,
+      "ring_rank": 1,
+      "true_squared_minimum": 1,
+      "primitive_kernel_squared_minimum": 2,
+      "cooling_stages": 26,
+      "single_stage_parameter": "7/8",
+      "final_parameter_formula": "(1/2)*(7/8)^26",
+      "all_stage_probability_certified_lower_bound": "5/8",
+      "individual_stage_probabilities_computed": 26,
+      "all_stage_product_computed_directly": true,
+      "smallest_computed_stage_probability": {
+        "lower": "432747395833333333333333333333/500000000000000000000000000000",
+        "upper": "865494791666666666666666666667/1000000000000000000000000000000",
+        "certified_rational_interval": true
+      },
+      "initial_shortest_probability": "4/15",
+      "total_filter_acceptance": {
+        "lower": "139675080096534466404880829479/500000000000000000000000000000",
+        "upper": "279350160193068932809761658959/1000000000000000000000000000000",
+        "certified_rational_interval": true
+      },
+      "conditional_shortest_probability": {
+        "lower": "59662277104647924658686485561/62500000000000000000000000000",
+        "upper": "954596433674366794538983768977/1000000000000000000000000000000",
+        "certified_rational_interval": true
+      },
+      "joint_accepted_shortest_probability": "4/15",
+      "joint_mass_identity_exact": true,
+      "fresh_product_sampler_shortest_probability": {
+        "lower": "109934159361800741312747709409/1000000000000000000000000000000",
+        "upper": "10993415936180074131274770941/100000000000000000000000000000",
+        "certified_rational_interval": true
+      },
+      "points_enumerated_for_independent_histogram_check": 80
+    },
+    {
+      "degree": 8,
+      "ring_rank": 1,
+      "true_squared_minimum": 1,
+      "primitive_kernel_squared_minimum": 2,
+      "cooling_stages": 65,
+      "single_stage_parameter": "15/16",
+      "final_parameter_formula": "(1/2)*(15/16)^65",
+      "all_stage_probability_certified_lower_bound": "9/16",
+      "individual_stage_probabilities_computed": 65,
+      "all_stage_product_computed_directly": true,
+      "smallest_computed_stage_probability": {
+        "lower": "413237478094650249855191099877/500000000000000000000000000000",
+        "upper": "165294991237860099942076439951/200000000000000000000000000000",
+        "certified_rational_interval": true
+      },
+      "initial_shortest_probability": "8/255",
+      "total_filter_acceptance": {
+        "lower": "8269549705410238166841206653/250000000000000000000000000000",
+        "upper": "33078198821640952667364826613/1000000000000000000000000000000",
+        "certified_rational_interval": true
+      },
+      "conditional_shortest_probability": {
+        "lower": "37937433278964135362135317749/40000000000000000000000000000",
+        "upper": "474217915987051692026691471863/500000000000000000000000000000",
+        "certified_rational_interval": true
+      },
+      "joint_accepted_shortest_probability": "8/255",
+      "joint_mass_identity_exact": true,
+      "fresh_product_sampler_shortest_probability": {
+        "lower": "10696770326705814249326652897/100000000000000000000000000000",
+        "upper": "106967703267058142493266528971/1000000000000000000000000000000",
+        "certified_rational_interval": true
+      },
+      "points_enumerated_for_independent_histogram_check": 6560
+    },
+    {
+      "degree": 16,
+      "ring_rank": 1,
+      "true_squared_minimum": 1,
+      "primitive_kernel_squared_minimum": 2,
+      "cooling_stages": 153,
+      "single_stage_parameter": "31/32",
+      "final_parameter_formula": "(1/2)*(31/32)^153",
+      "all_stage_probability_certified_lower_bound": "17/32",
+      "individual_stage_probabilities_computed": 3,
+      "all_stage_product_computed_directly": false,
+      "smallest_computed_stage_probability": {
+        "lower": "802334732622223613229299242509/1000000000000000000000000000000",
+        "upper": "80233473262222361322929924251/100000000000000000000000000000",
+        "certified_rational_interval": true
+      },
+      "initial_shortest_probability": "16/65535",
+      "total_filter_acceptance": {
+        "lower": "258900020333481880546610583/1000000000000000000000000000000",
+        "upper": "32362502541685235068326323/125000000000000000000000000000",
+        "certified_rational_interval": true
+      },
+      "conditional_shortest_probability": {
+        "lower": "943006300396064989591201553599/1000000000000000000000000000000",
+        "upper": "589378937747540618494500971/625000000000000000000000000",
+        "certified_rational_interval": true
+      },
+      "joint_accepted_shortest_probability": "16/65535",
+      "joint_mass_identity_exact": true,
+      "fresh_product_sampler_shortest_probability": {
+        "lower": "54916540228548378314451113861/500000000000000000000000000000",
+        "upper": "109833080457096756628902227723/1000000000000000000000000000000",
+        "certified_rational_interval": true
+      },
+      "points_enumerated_for_independent_histogram_check": 0
+    },
+    {
+      "degree": 32,
+      "ring_rank": 1,
+      "true_squared_minimum": 1,
+      "primitive_kernel_squared_minimum": 2,
+      "cooling_stages": 353,
+      "single_stage_parameter": "63/64",
+      "final_parameter_formula": "(1/2)*(63/64)^353",
+      "all_stage_probability_certified_lower_bound": "33/64",
+      "individual_stage_probabilities_computed": 3,
+      "all_stage_product_computed_directly": false,
+      "smallest_computed_stage_probability": {
+        "lower": "790386413691968113192026010521/1000000000000000000000000000000",
+        "upper": "395193206845984056596013005261/500000000000000000000000000000",
+        "certified_rational_interval": true
+      },
+      "initial_shortest_probability": "32/4294967295",
+      "total_filter_acceptance": {
+        "lower": "7913045941371044809447/1000000000000000000000000000000",
+        "upper": "989130742671380601181/125000000000000000000000000000",
+        "certified_rational_interval": true
+      },
+      "conditional_shortest_probability": {
+        "lower": "188311319152221055295969103381/200000000000000000000000000000",
+        "upper": "470778297880552638239922758453/500000000000000000000000000000",
+        "certified_rational_interval": true
+      },
+      "joint_accepted_shortest_probability": "32/4294967295",
+      "joint_mass_identity_exact": true,
+      "fresh_product_sampler_shortest_probability": {
+        "lower": "13624277560144227835056721203/125000000000000000000000000000",
+        "upper": "871953763849230581443630157/8000000000000000000000000000",
+        "certified_rational_interval": true
+      },
+      "points_enumerated_for_independent_histogram_check": 0
+    },
+    {
+      "degree": 64,
+      "ring_rank": 1,
+      "true_squared_minimum": 1,
+      "primitive_kernel_squared_minimum": 2,
+      "cooling_stages": 796,
+      "single_stage_parameter": "127/128",
+      "final_parameter_formula": "(1/2)*(127/128)^796",
+      "all_stage_probability_certified_lower_bound": "65/128",
+      "individual_stage_probabilities_computed": 3,
+      "all_stage_product_computed_directly": false,
+      "smallest_computed_stage_probability": {
+        "lower": "156909779523616835168154715829/200000000000000000000000000000",
+        "upper": "392274448809042087920386789573/500000000000000000000000000000",
+        "certified_rational_interval": true
+      },
+      "initial_shortest_probability": "64/18446744073709551615",
+      "total_filter_acceptance": {
+        "lower": "3690659429123/1000000000000000000000000000000",
+        "upper": "922664857281/250000000000000000000000000000",
+        "certified_rational_interval": true
+      },
+      "conditional_shortest_probability": {
+        "lower": "235015382655983633434838786377/250000000000000000000000000000",
+        "upper": "940061530623934533739355145509/1000000000000000000000000000000",
+        "certified_rational_interval": true
+      },
+      "joint_accepted_shortest_probability": "64/18446744073709551615",
+      "joint_mass_identity_exact": true,
+      "fresh_product_sampler_shortest_probability": {
+        "lower": "27464646444832310834459426873/250000000000000000000000000000",
+        "upper": "109858585779329243337837707493/1000000000000000000000000000000",
+        "certified_rational_interval": true
+      },
+      "points_enumerated_for_independent_histogram_check": 0
+    }
+  ],
+  "arithmetic": "Exact rational arithmetic; displayed bounds are outward intervals",
+  "general_quantum_cooling_lower_bound_proved": false,
+  "metric_dependent_phase_factory_implemented": false,
+  "universal_exact_svp_proved": false
+}

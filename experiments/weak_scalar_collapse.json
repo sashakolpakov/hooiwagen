@@ -1,0 +1,2771 @@
+{
+  "all_checks_passed": true,
+  "algorithm": "certified weak scalar collapse, exact LLL plus guarded complete leaf enumeration",
+  "dense_growing_degree_family": [
+    {
+      "degree": 4,
+      "ring_rank": 1,
+      "minimum": 16,
+      "dense_off_diagonal_entries": 8,
+      "ordinary_indecomposability_from_connected_minimum_basis_graph": true,
+      "period": {
+        "child_degree": 2,
+        "period_index": 8,
+        "period_index_bits": 4,
+        "fixed_parity_response_exact_period_index": 16,
+        "fixed_parity_period_is_4Z_power_m_from_zero_sets": true,
+        "P_equals_I_plus_T_over_4_verified": true,
+        "integer_period_basis_determinant_verified": true,
+        "full_period_lattice_from_coordinate_recurrence": true
+      },
+      "solution": {
+        "status": "SOLVED",
+        "minimum": 16,
+        "vector": [
+          -1,
+          0,
+          0,
+          0
+        ],
+        "degree": 4,
+        "ring_rank": 1,
+        "edge": {
+          "degree": 4,
+          "child_degree": 2,
+          "ring_rank": 1,
+          "actual_integer_even_odd_split_verified": true,
+          "equal_child_grams_verified": true,
+          "scalar_action_identity_verified": true,
+          "weak_certificate": {
+            "ok": true,
+            "diagonal": [
+              [
+                16,
+                1
+              ],
+              [
+                16,
+                1
+              ],
+              [
+                8,
+                1
+              ],
+              [
+                8,
+                1
+              ]
+            ],
+            "zero_pivots": 0,
+            "gram_identity_verified": true
+          },
+          "nonzero_cross_entries": 4
+        },
+        "child": {
+          "status": "SOLVED",
+          "minimum": 16,
+          "vector": [
+            -1,
+            0
+          ],
+          "degree": 2,
+          "ring_rank": 1,
+          "edge": {
+            "degree": 2,
+            "child_degree": 1,
+            "ring_rank": 1,
+            "actual_integer_even_odd_split_verified": true,
+            "equal_child_grams_verified": true,
+            "scalar_action_identity_verified": true,
+            "weak_certificate": {
+              "ok": true,
+              "diagonal": [
+                [
+                  16,
+                  1
+                ],
+                [
+                  16,
+                  1
+                ]
+              ],
+              "zero_pivots": 0,
+              "gram_identity_verified": true
+            },
+            "nonzero_cross_entries": 0
+          },
+          "child": {
+            "status": "SOLVED",
+            "minimum": 16,
+            "vector": [
+              -1
+            ],
+            "leaf_rank": 1,
+            "enumeration_nodes": 4,
+            "theoretical_node_bound": 6,
+            "unimodular_lll_basis": [
+              [
+                1
+              ]
+            ],
+            "reduced_gram": [
+              [
+                16
+              ]
+            ],
+            "exact_enumeration_completed": true,
+            "leaf_degree": 1,
+            "ring_rank": 1,
+            "leaf_ordinary_rank": 1
+          },
+          "energy_recovery_verified": true
+        },
+        "energy_recovery_verified": true
+      }
+    },
+    {
+      "degree": 8,
+      "ring_rank": 1,
+      "minimum": 64,
+      "dense_off_diagonal_entries": 48,
+      "ordinary_indecomposability_from_connected_minimum_basis_graph": true,
+      "period": {
+        "child_degree": 4,
+        "period_index": 128,
+        "period_index_bits": 8,
+        "fixed_parity_response_exact_period_index": 256,
+        "fixed_parity_period_is_4Z_power_m_from_zero_sets": true,
+        "P_equals_I_plus_T_over_4_verified": true,
+        "integer_period_basis_determinant_verified": true,
+        "full_period_lattice_from_coordinate_recurrence": true
+      },
+      "solution": {
+        "status": "SOLVED",
+        "minimum": 64,
+        "vector": [
+          -1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "degree": 8,
+        "ring_rank": 1,
+        "edge": {
+          "degree": 8,
+          "child_degree": 4,
+          "ring_rank": 1,
+          "actual_integer_even_odd_split_verified": true,
+          "equal_child_grams_verified": true,
+          "scalar_action_identity_verified": true,
+          "weak_certificate": {
+            "ok": true,
+            "diagonal": [
+              [
+                64,
+                1
+              ],
+              [
+                60,
+                1
+              ],
+              [
+                896,
+                15
+              ],
+              [
+                56,
+                1
+              ],
+              [
+                24,
+                1
+              ],
+              [
+                64,
+                3
+              ],
+              [
+                21,
+                1
+              ],
+              [
+                56,
+                3
+              ]
+            ],
+            "zero_pivots": 0,
+            "gram_identity_verified": true
+          },
+          "nonzero_cross_entries": 16
+        },
+        "child": {
+          "status": "SOLVED",
+          "minimum": 64,
+          "vector": [
+            -1,
+            0,
+            0,
+            0
+          ],
+          "degree": 4,
+          "ring_rank": 1,
+          "edge": {
+            "degree": 4,
+            "child_degree": 2,
+            "ring_rank": 1,
+            "actual_integer_even_odd_split_verified": true,
+            "equal_child_grams_verified": true,
+            "scalar_action_identity_verified": true,
+            "weak_certificate": {
+              "ok": true,
+              "diagonal": [
+                [
+                  64,
+                  1
+                ],
+                [
+                  64,
+                  1
+                ],
+                [
+                  32,
+                  1
+                ],
+                [
+                  32,
+                  1
+                ]
+              ],
+              "zero_pivots": 0,
+              "gram_identity_verified": true
+            },
+            "nonzero_cross_entries": 4
+          },
+          "child": {
+            "status": "SOLVED",
+            "minimum": 64,
+            "vector": [
+              -1,
+              0
+            ],
+            "degree": 2,
+            "ring_rank": 1,
+            "edge": {
+              "degree": 2,
+              "child_degree": 1,
+              "ring_rank": 1,
+              "actual_integer_even_odd_split_verified": true,
+              "equal_child_grams_verified": true,
+              "scalar_action_identity_verified": true,
+              "weak_certificate": {
+                "ok": true,
+                "diagonal": [
+                  [
+                    64,
+                    1
+                  ],
+                  [
+                    64,
+                    1
+                  ]
+                ],
+                "zero_pivots": 0,
+                "gram_identity_verified": true
+              },
+              "nonzero_cross_entries": 0
+            },
+            "child": {
+              "status": "SOLVED",
+              "minimum": 64,
+              "vector": [
+                -1
+              ],
+              "leaf_rank": 1,
+              "enumeration_nodes": 4,
+              "theoretical_node_bound": 6,
+              "unimodular_lll_basis": [
+                [
+                  1
+                ]
+              ],
+              "reduced_gram": [
+                [
+                  64
+                ]
+              ],
+              "exact_enumeration_completed": true,
+              "leaf_degree": 1,
+              "ring_rank": 1,
+              "leaf_ordinary_rank": 1
+            },
+            "energy_recovery_verified": true
+          },
+          "energy_recovery_verified": true
+        },
+        "energy_recovery_verified": true
+      }
+    },
+    {
+      "degree": 16,
+      "ring_rank": 1,
+      "minimum": 256,
+      "dense_off_diagonal_entries": 224,
+      "ordinary_indecomposability_from_connected_minimum_basis_graph": true,
+      "period": {
+        "child_degree": 8,
+        "period_index": 32768,
+        "period_index_bits": 16,
+        "fixed_parity_response_exact_period_index": 65536,
+        "fixed_parity_period_is_4Z_power_m_from_zero_sets": true,
+        "P_equals_I_plus_T_over_4_verified": true,
+        "integer_period_basis_determinant_verified": true,
+        "full_period_lattice_from_coordinate_recurrence": true
+      },
+      "solution": {
+        "status": "SOLVED",
+        "minimum": 256,
+        "vector": [
+          -1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "degree": 16,
+        "ring_rank": 1,
+        "edge": {
+          "degree": 16,
+          "child_degree": 8,
+          "ring_rank": 1,
+          "actual_integer_even_odd_split_verified": true,
+          "equal_child_grams_verified": true,
+          "scalar_action_identity_verified": true,
+          "weak_certificate": {
+            "ok": true,
+            "diagonal": [
+              [
+                256,
+                1
+              ],
+              [
+                231,
+                1
+              ],
+              [
+                17280,
+                77
+              ],
+              [
+                30176,
+                135
+              ],
+              [
+                630784,
+                2829
+              ],
+              [
+                19565,
+                88
+              ],
+              [
+                586656,
+                2795
+              ],
+              [
+                5432,
+                27
+              ],
+              [
+                88,
+                1
+              ],
+              [
+                768,
+                11
+              ],
+              [
+                205,
+                3
+              ],
+              [
+                13728,
+                205
+              ],
+              [
+                28294,
+                429
+              ],
+              [
+                133056,
+                2021
+              ],
+              [
+                78085,
+                1188
+              ],
+              [
+                5432,
+                115
+              ]
+            ],
+            "zero_pivots": 0,
+            "gram_identity_verified": true
+          },
+          "nonzero_cross_entries": 64
+        },
+        "child": {
+          "status": "SOLVED",
+          "minimum": 256,
+          "vector": [
+            -1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "degree": 8,
+          "ring_rank": 1,
+          "edge": {
+            "degree": 8,
+            "child_degree": 4,
+            "ring_rank": 1,
+            "actual_integer_even_odd_split_verified": true,
+            "equal_child_grams_verified": true,
+            "scalar_action_identity_verified": true,
+            "weak_certificate": {
+              "ok": true,
+              "diagonal": [
+                [
+                  256,
+                  1
+                ],
+                [
+                  240,
+                  1
+                ],
+                [
+                  3584,
+                  15
+                ],
+                [
+                  224,
+                  1
+                ],
+                [
+                  96,
+                  1
+                ],
+                [
+                  256,
+                  3
+                ],
+                [
+                  84,
+                  1
+                ],
+                [
+                  224,
+                  3
+                ]
+              ],
+              "zero_pivots": 0,
+              "gram_identity_verified": true
+            },
+            "nonzero_cross_entries": 16
+          },
+          "child": {
+            "status": "SOLVED",
+            "minimum": 256,
+            "vector": [
+              -1,
+              0,
+              0,
+              0
+            ],
+            "degree": 4,
+            "ring_rank": 1,
+            "edge": {
+              "degree": 4,
+              "child_degree": 2,
+              "ring_rank": 1,
+              "actual_integer_even_odd_split_verified": true,
+              "equal_child_grams_verified": true,
+              "scalar_action_identity_verified": true,
+              "weak_certificate": {
+                "ok": true,
+                "diagonal": [
+                  [
+                    256,
+                    1
+                  ],
+                  [
+                    256,
+                    1
+                  ],
+                  [
+                    128,
+                    1
+                  ],
+                  [
+                    128,
+                    1
+                  ]
+                ],
+                "zero_pivots": 0,
+                "gram_identity_verified": true
+              },
+              "nonzero_cross_entries": 4
+            },
+            "child": {
+              "status": "SOLVED",
+              "minimum": 256,
+              "vector": [
+                -1,
+                0
+              ],
+              "degree": 2,
+              "ring_rank": 1,
+              "edge": {
+                "degree": 2,
+                "child_degree": 1,
+                "ring_rank": 1,
+                "actual_integer_even_odd_split_verified": true,
+                "equal_child_grams_verified": true,
+                "scalar_action_identity_verified": true,
+                "weak_certificate": {
+                  "ok": true,
+                  "diagonal": [
+                    [
+                      256,
+                      1
+                    ],
+                    [
+                      256,
+                      1
+                    ]
+                  ],
+                  "zero_pivots": 0,
+                  "gram_identity_verified": true
+                },
+                "nonzero_cross_entries": 0
+              },
+              "child": {
+                "status": "SOLVED",
+                "minimum": 256,
+                "vector": [
+                  -1
+                ],
+                "leaf_rank": 1,
+                "enumeration_nodes": 4,
+                "theoretical_node_bound": 6,
+                "unimodular_lll_basis": [
+                  [
+                    1
+                  ]
+                ],
+                "reduced_gram": [
+                  [
+                    256
+                  ]
+                ],
+                "exact_enumeration_completed": true,
+                "leaf_degree": 1,
+                "ring_rank": 1,
+                "leaf_ordinary_rank": 1
+              },
+              "energy_recovery_verified": true
+            },
+            "energy_recovery_verified": true
+          },
+          "energy_recovery_verified": true
+        },
+        "energy_recovery_verified": true
+      }
+    },
+    {
+      "degree": 32,
+      "ring_rank": 1,
+      "minimum": 1024,
+      "dense_off_diagonal_entries": 960,
+      "ordinary_indecomposability_from_connected_minimum_basis_graph": true,
+      "period": {
+        "child_degree": 16,
+        "period_index": 2147483648,
+        "period_index_bits": 32,
+        "fixed_parity_response_exact_period_index": 4294967296,
+        "fixed_parity_period_is_4Z_power_m_from_zero_sets": true,
+        "P_equals_I_plus_T_over_4_verified": true,
+        "integer_period_basis_determinant_verified": true,
+        "full_period_lattice_from_coordinate_recurrence": true
+      },
+      "solution": {
+        "status": "SOLVED",
+        "minimum": 1024,
+        "vector": [
+          -1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "degree": 32,
+        "ring_rank": 1,
+        "edge": {
+          "degree": 32,
+          "child_degree": 16,
+          "ring_rank": 1,
+          "actual_integer_even_odd_split_verified": true,
+          "equal_child_grams_verified": true,
+          "scalar_action_identity_verified": true,
+          "weak_certificate": {
+            "ok": true,
+            "diagonal": [
+              [
+                1024,
+                1
+              ],
+              [
+                3655,
+                4
+              ],
+              [
+                3163776,
+                3655
+              ],
+              [
+                7129824,
+                8239
+              ],
+              [
+                62346240,
+                74269
+              ],
+              [
+                1241644,
+                1485
+              ],
+              [
+                18950528,
+                22713
+              ],
+              [
+                370577440,
+                444153
+              ],
+              [
+                395176083456,
+                474802345
+              ],
+              [
+                1881281562097,
+                2260354272
+              ],
+              [
+                223046803135520,
+                268754508871
+              ],
+              [
+                824406423665496,
+                995744656855
+              ],
+              [
+                3858846227857152,
+                4907181093247
+              ],
+              [
+                17456625934055,
+                22199732073
+              ],
+              [
+                58097996913824,
+                77127949635
+              ],
+              [
+                102213944,
+                142099
+              ],
+              [
+                344,
+                1
+              ],
+              [
+                11264,
+                43
+              ],
+              [
+                11229,
+                44
+              ],
+              [
+                869856,
+                3743
+              ],
+              [
+                153832,
+                663
+              ],
+              [
+                325376,
+                1407
+              ],
+              [
+                291153,
+                1271
+              ],
+              [
+                909717600,
+                3979091
+              ],
+              [
+                264373078858,
+                1165575675
+              ],
+              [
+                12834924124736,
+                56651374041
+              ],
+              [
+                25923153605713,
+                114597536828
+              ],
+              [
+                117951654897000,
+                529043951137
+              ],
+              [
+                3237449954734534,
+                14743956862125
+              ],
+              [
+                520211261307136,
+                2383983766373
+              ],
+              [
+                10426473901893,
+                47883952624
+              ],
+              [
+                102213944,
+                816051
+              ]
+            ],
+            "zero_pivots": 0,
+            "gram_identity_verified": true
+          },
+          "nonzero_cross_entries": 256
+        },
+        "child": {
+          "status": "SOLVED",
+          "minimum": 1024,
+          "vector": [
+            -1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "degree": 16,
+          "ring_rank": 1,
+          "edge": {
+            "degree": 16,
+            "child_degree": 8,
+            "ring_rank": 1,
+            "actual_integer_even_odd_split_verified": true,
+            "equal_child_grams_verified": true,
+            "scalar_action_identity_verified": true,
+            "weak_certificate": {
+              "ok": true,
+              "diagonal": [
+                [
+                  1024,
+                  1
+                ],
+                [
+                  924,
+                  1
+                ],
+                [
+                  69120,
+                  77
+                ],
+                [
+                  120704,
+                  135
+                ],
+                [
+                  2523136,
+                  2829
+                ],
+                [
+                  19565,
+                  22
+                ],
+                [
+                  2346624,
+                  2795
+                ],
+                [
+                  21728,
+                  27
+                ],
+                [
+                  352,
+                  1
+                ],
+                [
+                  3072,
+                  11
+                ],
+                [
+                  820,
+                  3
+                ],
+                [
+                  54912,
+                  205
+                ],
+                [
+                  113176,
+                  429
+                ],
+                [
+                  532224,
+                  2021
+                ],
+                [
+                  78085,
+                  297
+                ],
+                [
+                  21728,
+                  115
+                ]
+              ],
+              "zero_pivots": 0,
+              "gram_identity_verified": true
+            },
+            "nonzero_cross_entries": 64
+          },
+          "child": {
+            "status": "SOLVED",
+            "minimum": 1024,
+            "vector": [
+              -1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "degree": 8,
+            "ring_rank": 1,
+            "edge": {
+              "degree": 8,
+              "child_degree": 4,
+              "ring_rank": 1,
+              "actual_integer_even_odd_split_verified": true,
+              "equal_child_grams_verified": true,
+              "scalar_action_identity_verified": true,
+              "weak_certificate": {
+                "ok": true,
+                "diagonal": [
+                  [
+                    1024,
+                    1
+                  ],
+                  [
+                    960,
+                    1
+                  ],
+                  [
+                    14336,
+                    15
+                  ],
+                  [
+                    896,
+                    1
+                  ],
+                  [
+                    384,
+                    1
+                  ],
+                  [
+                    1024,
+                    3
+                  ],
+                  [
+                    336,
+                    1
+                  ],
+                  [
+                    896,
+                    3
+                  ]
+                ],
+                "zero_pivots": 0,
+                "gram_identity_verified": true
+              },
+              "nonzero_cross_entries": 16
+            },
+            "child": {
+              "status": "SOLVED",
+              "minimum": 1024,
+              "vector": [
+                -1,
+                0,
+                0,
+                0
+              ],
+              "degree": 4,
+              "ring_rank": 1,
+              "edge": {
+                "degree": 4,
+                "child_degree": 2,
+                "ring_rank": 1,
+                "actual_integer_even_odd_split_verified": true,
+                "equal_child_grams_verified": true,
+                "scalar_action_identity_verified": true,
+                "weak_certificate": {
+                  "ok": true,
+                  "diagonal": [
+                    [
+                      1024,
+                      1
+                    ],
+                    [
+                      1024,
+                      1
+                    ],
+                    [
+                      512,
+                      1
+                    ],
+                    [
+                      512,
+                      1
+                    ]
+                  ],
+                  "zero_pivots": 0,
+                  "gram_identity_verified": true
+                },
+                "nonzero_cross_entries": 4
+              },
+              "child": {
+                "status": "SOLVED",
+                "minimum": 1024,
+                "vector": [
+                  -1,
+                  0
+                ],
+                "degree": 2,
+                "ring_rank": 1,
+                "edge": {
+                  "degree": 2,
+                  "child_degree": 1,
+                  "ring_rank": 1,
+                  "actual_integer_even_odd_split_verified": true,
+                  "equal_child_grams_verified": true,
+                  "scalar_action_identity_verified": true,
+                  "weak_certificate": {
+                    "ok": true,
+                    "diagonal": [
+                      [
+                        1024,
+                        1
+                      ],
+                      [
+                        1024,
+                        1
+                      ]
+                    ],
+                    "zero_pivots": 0,
+                    "gram_identity_verified": true
+                  },
+                  "nonzero_cross_entries": 0
+                },
+                "child": {
+                  "status": "SOLVED",
+                  "minimum": 1024,
+                  "vector": [
+                    -1
+                  ],
+                  "leaf_rank": 1,
+                  "enumeration_nodes": 4,
+                  "theoretical_node_bound": 6,
+                  "unimodular_lll_basis": [
+                    [
+                      1
+                    ]
+                  ],
+                  "reduced_gram": [
+                    [
+                      1024
+                    ]
+                  ],
+                  "exact_enumeration_completed": true,
+                  "leaf_degree": 1,
+                  "ring_rank": 1,
+                  "leaf_ordinary_rank": 1
+                },
+                "energy_recovery_verified": true
+              },
+              "energy_recovery_verified": true
+            },
+            "energy_recovery_verified": true
+          },
+          "energy_recovery_verified": true
+        },
+        "energy_recovery_verified": true
+      }
+    },
+    {
+      "degree": 64,
+      "ring_rank": 1,
+      "minimum": 4096,
+      "dense_off_diagonal_entries": 3968,
+      "ordinary_indecomposability_from_connected_minimum_basis_graph": true,
+      "period": {
+        "child_degree": 32,
+        "period_index": 9223372036854775808,
+        "period_index_bits": 64,
+        "fixed_parity_response_exact_period_index": 18446744073709551616,
+        "fixed_parity_period_is_4Z_power_m_from_zero_sets": true,
+        "P_equals_I_plus_T_over_4_verified": true,
+        "integer_period_basis_determinant_verified": true,
+        "full_period_lattice_from_coordinate_recurrence": true
+      },
+      "solution": {
+        "status": "SOLVED",
+        "minimum": 4096,
+        "vector": [
+          -1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "degree": 64,
+        "ring_rank": 1,
+        "edge": {
+          "degree": 64,
+          "child_degree": 32,
+          "ring_rank": 1,
+          "actual_integer_even_odd_split_verified": true,
+          "equal_child_grams_verified": true,
+          "scalar_action_identity_verified": true,
+          "weak_certificate": {
+            "ok": true,
+            "diagonal": [
+              [
+                4096,
+                1
+              ],
+              [
+                58311,
+                16
+              ],
+              [
+                199767680,
+                58311
+              ],
+              [
+                763808864,
+                222955
+              ],
+              [
+                1580080128,
+                487123
+              ],
+              [
+                1661157180,
+                514349
+              ],
+              [
+                7302242157184,
+                2261019495
+              ],
+              [
+                1286995960903776,
+                399341367971
+              ],
+              [
+                42084756673597440,
+                13406207926081
+              ],
+              [
+                783856837161319,
+                250599970665
+              ],
+              [
+                179005648026500992,
+                57355378328877
+              ],
+              [
+                106454852811466720,
+                34109307931879
+              ],
+              [
+                2274259819820567552,
+                730254325688415
+              ],
+              [
+                20747402514235866284,
+                6662870565880569
+              ],
+              [
+                662189252671616306670720,
+                212660875770917629411
+              ],
+              [
+                73374299140578711145923872,
+                23567499444041899803385
+              ],
+              [
+                292062140616825458232565825536,
+                94010820773866473655714961
+              ],
+              [
+                5189132258677493136669260273945,
+                1670556328862980439109263232
+              ],
+              [
+                2302619426684107649773977537221664,
+                741304608382499019524180039135
+              ],
+              [
+                287320919882011200044409228891078104,
+                92515959107843610928418740334799
+              ],
+              [
+                15894628375034888385556968293205950720,
+                5130730712178771429364450515912109
+              ],
+              [
+                27477898331499654535228757104197299293,
+                8869770298568576108011701056476535
+              ],
+              [
+                1733043223675593056799185276022761062752,
+                560773435336727643576097083759128557
+              ],
+              [
+                55667952141661014714056908179423262140840,
+                18052533579954094341658179958570427737
+              ],
+              [
+                46467856976896412517017341526126277252096,
+                15778897999337022311240620232262829405
+              ],
+              [
+                5492234690697915709964793145229909144243,
+                1871289343463934138088649384911657428
+              ],
+              [
+                213641387621521714679605137130424017025120,
+                72798397962122594093789599863135761853
+              ],
+              [
+                86330380826475304276523336129031060367192,
+                29497614270276378131388779979347940495
+              ],
+              [
+                44805275584115834850964191564785734994176,
+                15892927250823877812320201791058737181
+              ],
+              [
+                38617224236966369933865626287380485,
+                13698374284467683187067226232847
+              ],
+              [
+                8141673096895387935320780159136,
+                3022462315862999665397169395
+              ],
+              [
+                72383722018175288,
+                28119834369843
+              ],
+              [
+                1368,
+                1
+              ],
+              [
+                176128,
+                171
+              ],
+              [
+                689325,
+                688
+              ],
+              [
+                87104864,
+                98475
+              ],
+              [
+                2406479112,
+                2722027
+              ],
+              [
+                205238117632,
+                233963247
+              ],
+              [
+                692828483985,
+                801711397
+              ],
+              [
+                3727593493024,
+                4528290745
+              ],
+              [
+                80638579256,
+                97970813
+              ],
+              [
+                30959557436672,
+                37614947031
+              ],
+              [
+                70212608594117,
+                85539935753
+              ],
+              [
+                12650468770349984,
+                15412523837733
+              ],
+              [
+                323197420365383672,
+                395327149073437
+              ],
+              [
+                1351577282630592642048,
+                1656386779372591319
+              ],
+              [
+                19602309282219696123833,
+                24051505463478428092
+              ],
+              [
+                655021897486720266735734304,
+                803694680571007541077153
+              ],
+              [
+                681648978874376449703476131086,
+                839246806154860341755159577
+              ],
+              [
+                39483601336729303020823343182080,
+                48689212776741174978819723649
+              ],
+              [
+                2570623945362324018150650893061633,
+                3172789393130033278459018648560
+              ],
+              [
+                42503431665057334498983423978829032,
+                52461713170659673839809201899217
+              ],
+              [
+                4295998264594925751523990881998672534,
+                5312928958132166812372927997353629
+              ],
+              [
+                248116633672332322914901742779931602880,
+                306857018899637553680285062999905181
+              ],
+              [
+                1791255907628160801331686096589190995773,
+                2215327086360110026025908417677960740
+              ],
+              [
+                9614100645063524990885950856406634567128,
+                12185414337606536063480857799926469359
+              ],
+              [
+                934275469313912260673473360992616207752922,
+                1201762580632940623860743857050829320891
+              ],
+              [
+                1601061709424606774777881865520889504626368,
+                2063936971974769353476008897627281754977
+              ],
+              [
+                114319393707543142984147178426324898373641,
+                147373132310806956441263058313778489012
+              ],
+              [
+                128594690494718937691992603354100183453144,
+                168364350084746896883869187667636080079
+              ],
+              [
+                17987474624343506317831904714203436175974,
+                23673543905507904582472865124097971917
+              ],
+              [
+                526727329514115611894157839432395776,
+                703914707541018329860430968761109
+              ],
+              [
+                1912539321500217752647168819781,
+                2576592336140143520409298752
+              ],
+              [
+                72383722018175288,
+                211377836693171
+              ]
+            ],
+            "zero_pivots": 0,
+            "gram_identity_verified": true
+          },
+          "nonzero_cross_entries": 1024
+        },
+        "child": {
+          "status": "SOLVED",
+          "minimum": 4096,
+          "vector": [
+            -1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "degree": 32,
+          "ring_rank": 1,
+          "edge": {
+            "degree": 32,
+            "child_degree": 16,
+            "ring_rank": 1,
+            "actual_integer_even_odd_split_verified": true,
+            "equal_child_grams_verified": true,
+            "scalar_action_identity_verified": true,
+            "weak_certificate": {
+              "ok": true,
+              "diagonal": [
+                [
+                  4096,
+                  1
+                ],
+                [
+                  3655,
+                  1
+                ],
+                [
+                  12655104,
+                  3655
+                ],
+                [
+                  28519296,
+                  8239
+                ],
+                [
+                  249384960,
+                  74269
+                ],
+                [
+                  4966576,
+                  1485
+                ],
+                [
+                  75802112,
+                  22713
+                ],
+                [
+                  1482309760,
+                  444153
+                ],
+                [
+                  1580704333824,
+                  474802345
+                ],
+                [
+                  1881281562097,
+                  565088568
+                ],
+                [
+                  892187212542080,
+                  268754508871
+                ],
+                [
+                  3297625694661984,
+                  995744656855
+                ],
+                [
+                  15435384911428608,
+                  4907181093247
+                ],
+                [
+                  69826503736220,
+                  22199732073
+                ],
+                [
+                  232391987655296,
+                  77127949635
+                ],
+                [
+                  408855776,
+                  142099
+                ],
+                [
+                  1376,
+                  1
+                ],
+                [
+                  45056,
+                  43
+                ],
+                [
+                  11229,
+                  11
+                ],
+                [
+                  3479424,
+                  3743
+                ],
+                [
+                  615328,
+                  663
+                ],
+                [
+                  1301504,
+                  1407
+                ],
+                [
+                  1164612,
+                  1271
+                ],
+                [
+                  3638870400,
+                  3979091
+                ],
+                [
+                  1057492315432,
+                  1165575675
+                ],
+                [
+                  51339696498944,
+                  56651374041
+                ],
+                [
+                  25923153605713,
+                  28649384207
+                ],
+                [
+                  471806619588000,
+                  529043951137
+                ],
+                [
+                  12949799818938136,
+                  14743956862125
+                ],
+                [
+                  2080845045228544,
+                  2383983766373
+                ],
+                [
+                  10426473901893,
+                  11970988156
+                ],
+                [
+                  408855776,
+                  816051
+                ]
+              ],
+              "zero_pivots": 0,
+              "gram_identity_verified": true
+            },
+            "nonzero_cross_entries": 256
+          },
+          "child": {
+            "status": "SOLVED",
+            "minimum": 4096,
+            "vector": [
+              -1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "degree": 16,
+            "ring_rank": 1,
+            "edge": {
+              "degree": 16,
+              "child_degree": 8,
+              "ring_rank": 1,
+              "actual_integer_even_odd_split_verified": true,
+              "equal_child_grams_verified": true,
+              "scalar_action_identity_verified": true,
+              "weak_certificate": {
+                "ok": true,
+                "diagonal": [
+                  [
+                    4096,
+                    1
+                  ],
+                  [
+                    3696,
+                    1
+                  ],
+                  [
+                    276480,
+                    77
+                  ],
+                  [
+                    482816,
+                    135
+                  ],
+                  [
+                    10092544,
+                    2829
+                  ],
+                  [
+                    39130,
+                    11
+                  ],
+                  [
+                    9386496,
+                    2795
+                  ],
+                  [
+                    86912,
+                    27
+                  ],
+                  [
+                    1408,
+                    1
+                  ],
+                  [
+                    12288,
+                    11
+                  ],
+                  [
+                    3280,
+                    3
+                  ],
+                  [
+                    219648,
+                    205
+                  ],
+                  [
+                    452704,
+                    429
+                  ],
+                  [
+                    2128896,
+                    2021
+                  ],
+                  [
+                    312340,
+                    297
+                  ],
+                  [
+                    86912,
+                    115
+                  ]
+                ],
+                "zero_pivots": 0,
+                "gram_identity_verified": true
+              },
+              "nonzero_cross_entries": 64
+            },
+            "child": {
+              "status": "SOLVED",
+              "minimum": 4096,
+              "vector": [
+                -1,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "degree": 8,
+              "ring_rank": 1,
+              "edge": {
+                "degree": 8,
+                "child_degree": 4,
+                "ring_rank": 1,
+                "actual_integer_even_odd_split_verified": true,
+                "equal_child_grams_verified": true,
+                "scalar_action_identity_verified": true,
+                "weak_certificate": {
+                  "ok": true,
+                  "diagonal": [
+                    [
+                      4096,
+                      1
+                    ],
+                    [
+                      3840,
+                      1
+                    ],
+                    [
+                      57344,
+                      15
+                    ],
+                    [
+                      3584,
+                      1
+                    ],
+                    [
+                      1536,
+                      1
+                    ],
+                    [
+                      4096,
+                      3
+                    ],
+                    [
+                      1344,
+                      1
+                    ],
+                    [
+                      3584,
+                      3
+                    ]
+                  ],
+                  "zero_pivots": 0,
+                  "gram_identity_verified": true
+                },
+                "nonzero_cross_entries": 16
+              },
+              "child": {
+                "status": "SOLVED",
+                "minimum": 4096,
+                "vector": [
+                  -1,
+                  0,
+                  0,
+                  0
+                ],
+                "degree": 4,
+                "ring_rank": 1,
+                "edge": {
+                  "degree": 4,
+                  "child_degree": 2,
+                  "ring_rank": 1,
+                  "actual_integer_even_odd_split_verified": true,
+                  "equal_child_grams_verified": true,
+                  "scalar_action_identity_verified": true,
+                  "weak_certificate": {
+                    "ok": true,
+                    "diagonal": [
+                      [
+                        4096,
+                        1
+                      ],
+                      [
+                        4096,
+                        1
+                      ],
+                      [
+                        2048,
+                        1
+                      ],
+                      [
+                        2048,
+                        1
+                      ]
+                    ],
+                    "zero_pivots": 0,
+                    "gram_identity_verified": true
+                  },
+                  "nonzero_cross_entries": 4
+                },
+                "child": {
+                  "status": "SOLVED",
+                  "minimum": 4096,
+                  "vector": [
+                    -1,
+                    0
+                  ],
+                  "degree": 2,
+                  "ring_rank": 1,
+                  "edge": {
+                    "degree": 2,
+                    "child_degree": 1,
+                    "ring_rank": 1,
+                    "actual_integer_even_odd_split_verified": true,
+                    "equal_child_grams_verified": true,
+                    "scalar_action_identity_verified": true,
+                    "weak_certificate": {
+                      "ok": true,
+                      "diagonal": [
+                        [
+                          4096,
+                          1
+                        ],
+                        [
+                          4096,
+                          1
+                        ]
+                      ],
+                      "zero_pivots": 0,
+                      "gram_identity_verified": true
+                    },
+                    "nonzero_cross_entries": 0
+                  },
+                  "child": {
+                    "status": "SOLVED",
+                    "minimum": 4096,
+                    "vector": [
+                      -1
+                    ],
+                    "leaf_rank": 1,
+                    "enumeration_nodes": 4,
+                    "theoretical_node_bound": 6,
+                    "unimodular_lll_basis": [
+                      [
+                        1
+                      ]
+                    ],
+                    "reduced_gram": [
+                      [
+                        4096
+                      ]
+                    ],
+                    "exact_enumeration_completed": true,
+                    "leaf_degree": 1,
+                    "ring_rank": 1,
+                    "leaf_ordinary_rank": 1
+                  },
+                  "energy_recovery_verified": true
+                },
+                "energy_recovery_verified": true
+              },
+              "energy_recovery_verified": true
+            },
+            "energy_recovery_verified": true
+          },
+          "energy_recovery_verified": true
+        },
+        "energy_recovery_verified": true
+      }
+    }
+  ],
+  "endpoint_weak_bound": {
+    "status": "SOLVED",
+    "minimum": 2,
+    "vector": [
+      -1,
+      0,
+      0,
+      0
+    ],
+    "degree": 2,
+    "ring_rank": 2,
+    "edge": {
+      "degree": 2,
+      "child_degree": 1,
+      "ring_rank": 2,
+      "actual_integer_even_odd_split_verified": true,
+      "equal_child_grams_verified": true,
+      "scalar_action_identity_verified": true,
+      "weak_certificate": {
+        "ok": true,
+        "diagonal": [
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "zero_pivots": 2,
+        "gram_identity_verified": true
+      },
+      "nonzero_cross_entries": 2
+    },
+    "child": {
+      "status": "SOLVED",
+      "minimum": 2,
+      "vector": [
+        -1,
+        0
+      ],
+      "leaf_rank": 2,
+      "enumeration_nodes": 9,
+      "theoretical_node_bound": 45,
+      "unimodular_lll_basis": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "reduced_gram": [
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "exact_enumeration_completed": true,
+      "leaf_degree": 1,
+      "ring_rank": 2,
+      "leaf_ordinary_rank": 2
+    },
+    "energy_recovery_verified": true
+  },
+  "large_basis_shear": {
+    "shear_bits": 333,
+    "dense_product_factor_degree": 8,
+    "general_H_tensor_family_expected_minimum": 192,
+    "solution": {
+      "status": "SOLVED",
+      "minimum": 192,
+      "vector": [
+        -1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "degree": 8,
+      "ring_rank": 3,
+      "edge": {
+        "degree": 8,
+        "child_degree": 4,
+        "ring_rank": 3,
+        "actual_integer_even_odd_split_verified": true,
+        "equal_child_grams_verified": true,
+        "scalar_action_identity_verified": true,
+        "weak_certificate": {
+          "ok": true,
+          "diagonal": [
+            [
+              192,
+              1
+            ],
+            [
+              180,
+              1
+            ],
+            [
+              896,
+              5
+            ],
+            [
+              168,
+              1
+            ],
+            [
+              320,
+              1
+            ],
+            [
+              300,
+              1
+            ],
+            [
+              896,
+              3
+            ],
+            [
+              280,
+              1
+            ],
+            [
+              448,
+              1
+            ],
+            [
+              420,
+              1
+            ],
+            [
+              6272,
+              15
+            ],
+            [
+              392,
+              1
+            ],
+            [
+              72,
+              1
+            ],
+            [
+              64,
+              1
+            ],
+            [
+              63,
+              1
+            ],
+            [
+              56,
+              1
+            ],
+            [
+              120,
+              1
+            ],
+            [
+              320,
+              3
+            ],
+            [
+              105,
+              1
+            ],
+            [
+              280,
+              3
+            ],
+            [
+              168,
+              1
+            ],
+            [
+              448,
+              3
+            ],
+            [
+              147,
+              1
+            ],
+            [
+              392,
+              3
+            ]
+          ],
+          "zero_pivots": 0,
+          "gram_identity_verified": true
+        },
+        "nonzero_cross_entries": 144
+      },
+      "child": {
+        "status": "SOLVED",
+        "minimum": 192,
+        "vector": [
+          -1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "degree": 4,
+        "ring_rank": 3,
+        "edge": {
+          "degree": 4,
+          "child_degree": 2,
+          "ring_rank": 3,
+          "actual_integer_even_odd_split_verified": true,
+          "equal_child_grams_verified": true,
+          "scalar_action_identity_verified": true,
+          "weak_certificate": {
+            "ok": true,
+            "diagonal": [
+              [
+                192,
+                1
+              ],
+              [
+                192,
+                1
+              ],
+              [
+                320,
+                1
+              ],
+              [
+                320,
+                1
+              ],
+              [
+                448,
+                1
+              ],
+              [
+                448,
+                1
+              ],
+              [
+                96,
+                1
+              ],
+              [
+                96,
+                1
+              ],
+              [
+                160,
+                1
+              ],
+              [
+                160,
+                1
+              ],
+              [
+                224,
+                1
+              ],
+              [
+                224,
+                1
+              ]
+            ],
+            "zero_pivots": 0,
+            "gram_identity_verified": true
+          },
+          "nonzero_cross_entries": 36
+        },
+        "child": {
+          "status": "SOLVED",
+          "minimum": 192,
+          "vector": [
+            -1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "degree": 2,
+          "ring_rank": 3,
+          "edge": {
+            "degree": 2,
+            "child_degree": 1,
+            "ring_rank": 3,
+            "actual_integer_even_odd_split_verified": true,
+            "equal_child_grams_verified": true,
+            "scalar_action_identity_verified": true,
+            "weak_certificate": {
+              "ok": true,
+              "diagonal": [
+                [
+                  192,
+                  1
+                ],
+                [
+                  320,
+                  1
+                ],
+                [
+                  448,
+                  1
+                ],
+                [
+                  192,
+                  1
+                ],
+                [
+                  320,
+                  1
+                ],
+                [
+                  448,
+                  1
+                ]
+              ],
+              "zero_pivots": 0,
+              "gram_identity_verified": true
+            },
+            "nonzero_cross_entries": 0
+          },
+          "child": {
+            "status": "SOLVED",
+            "minimum": 192,
+            "vector": [
+              -1,
+              0,
+              0
+            ],
+            "leaf_rank": 3,
+            "enumeration_nodes": 6,
+            "theoretical_node_bound": 300,
+            "unimodular_lll_basis": [
+              [
+                1,
+                -10000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000007,
+                200000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000280000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000098
+              ],
+              [
+                0,
+                1,
+                -10000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000007
+              ],
+              [
+                0,
+                0,
+                1
+              ]
+            ],
+            "reduced_gram": [
+              [
+                192,
+                0,
+                0
+              ],
+              [
+                0,
+                320,
+                0
+              ],
+              [
+                0,
+                0,
+                448
+              ]
+            ],
+            "exact_enumeration_completed": true,
+            "leaf_degree": 1,
+            "ring_rank": 3,
+            "leaf_ordinary_rank": 3
+          },
+          "energy_recovery_verified": true
+        },
+        "energy_recovery_verified": true
+      },
+      "energy_recovery_verified": true
+    }
+  },
+  "strong_edge_rejection": {
+    "status": "STRONG_EDGE",
+    "degree": 4,
+    "ring_rank": 1,
+    "edge": {
+      "degree": 4,
+      "child_degree": 2,
+      "ring_rank": 1,
+      "actual_integer_even_odd_split_verified": true,
+      "equal_child_grams_verified": true,
+      "scalar_action_identity_verified": true,
+      "weak_certificate": {
+        "ok": false,
+        "failed_pivot": 2,
+        "negative_vector": [
+          [
+            -4,
+            3
+          ],
+          [
+            -4,
+            3
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "negative_energy": [
+          -23,
+          3
+        ]
+      },
+      "nonzero_cross_entries": 4
+    },
+    "meaning": "weak-collapse certificate rejected; no negative SVP conclusion"
+  },
+  "strong_quartic_leaf_with_weak_upper_edges": [
+    {
+      "degree": 8,
+      "leaf_degree": 4,
+      "weak_upper_levels": 1,
+      "minimum": 4,
+      "default_status": "STRONG_EDGE",
+      "solution": {
+        "status": "SOLVED",
+        "minimum": 4,
+        "vector": [
+          -1,
+          0,
+          1,
+          0,
+          -1,
+          0,
+          0,
+          0
+        ],
+        "degree": 8,
+        "ring_rank": 1,
+        "edge": {
+          "degree": 8,
+          "child_degree": 4,
+          "ring_rank": 1,
+          "actual_integer_even_odd_split_verified": true,
+          "equal_child_grams_verified": true,
+          "scalar_action_identity_verified": true,
+          "weak_certificate": {
+            "ok": true,
+            "diagonal": [
+              [
+                12,
+                1
+              ],
+              [
+                20,
+                3
+              ],
+              [
+                12,
+                5
+              ],
+              [
+                4,
+                3
+              ],
+              [
+                2,
+                1
+              ],
+              [
+                3,
+                2
+              ],
+              [
+                4,
+                3
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "zero_pivots": 0,
+            "gram_identity_verified": true
+          },
+          "nonzero_cross_entries": 16
+        },
+        "child": {
+          "status": "SOLVED",
+          "minimum": 4,
+          "vector": [
+            -1,
+            1,
+            -1,
+            0
+          ],
+          "leaf_rank": 4,
+          "enumeration_nodes": 25,
+          "theoretical_node_bound": 3375,
+          "unimodular_lll_basis": [
+            [
+              1,
+              1,
+              0,
+              -1
+            ],
+            [
+              -1,
+              0,
+              1,
+              1
+            ],
+            [
+              1,
+              -1,
+              -1,
+              0
+            ],
+            [
+              0,
+              1,
+              1,
+              -1
+            ]
+          ],
+          "reduced_gram": [
+            [
+              4,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              4,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              4,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              4
+            ]
+          ],
+          "exact_enumeration_completed": true,
+          "leaf_degree": 4,
+          "ring_rank": 1,
+          "leaf_ordinary_rank": 4
+        },
+        "energy_recovery_verified": true
+      }
+    },
+    {
+      "degree": 16,
+      "leaf_degree": 4,
+      "weak_upper_levels": 2,
+      "minimum": 16,
+      "default_status": "STRONG_EDGE",
+      "solution": {
+        "status": "SOLVED",
+        "minimum": 16,
+        "vector": [
+          -1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "degree": 16,
+        "ring_rank": 1,
+        "edge": {
+          "degree": 16,
+          "child_degree": 8,
+          "ring_rank": 1,
+          "actual_integer_even_odd_split_verified": true,
+          "equal_child_grams_verified": true,
+          "scalar_action_identity_verified": true,
+          "weak_certificate": {
+            "ok": true,
+            "diagonal": [
+              [
+                48,
+                1
+              ],
+              [
+                119,
+                3
+              ],
+              [
+                3040,
+                119
+              ],
+              [
+                4209,
+                190
+              ],
+              [
+                13104,
+                1403
+              ],
+              [
+                7645,
+                819
+              ],
+              [
+                117952,
+                22935
+              ],
+              [
+                97,
+                19
+              ],
+              [
+                14,
+                1
+              ],
+              [
+                48,
+                7
+              ],
+              [
+                305,
+                48
+              ],
+              [
+                2769,
+                610
+              ],
+              [
+                9452,
+                2769
+              ],
+              [
+                7904,
+                2363
+              ],
+              [
+                4365,
+                1976
+              ],
+              [
+                97,
+                45
+              ]
+            ],
+            "zero_pivots": 0,
+            "gram_identity_verified": true
+          },
+          "nonzero_cross_entries": 64
+        },
+        "child": {
+          "status": "SOLVED",
+          "minimum": 16,
+          "vector": [
+            -1,
+            0,
+            1,
+            0,
+            -1,
+            0,
+            0,
+            0
+          ],
+          "degree": 8,
+          "ring_rank": 1,
+          "edge": {
+            "degree": 8,
+            "child_degree": 4,
+            "ring_rank": 1,
+            "actual_integer_even_odd_split_verified": true,
+            "equal_child_grams_verified": true,
+            "scalar_action_identity_verified": true,
+            "weak_certificate": {
+              "ok": true,
+              "diagonal": [
+                [
+                  48,
+                  1
+                ],
+                [
+                  80,
+                  3
+                ],
+                [
+                  48,
+                  5
+                ],
+                [
+                  16,
+                  3
+                ],
+                [
+                  8,
+                  1
+                ],
+                [
+                  6,
+                  1
+                ],
+                [
+                  16,
+                  3
+                ],
+                [
+                  4,
+                  1
+                ]
+              ],
+              "zero_pivots": 0,
+              "gram_identity_verified": true
+            },
+            "nonzero_cross_entries": 16
+          },
+          "child": {
+            "status": "SOLVED",
+            "minimum": 16,
+            "vector": [
+              -1,
+              1,
+              -1,
+              0
+            ],
+            "leaf_rank": 4,
+            "enumeration_nodes": 25,
+            "theoretical_node_bound": 3375,
+            "unimodular_lll_basis": [
+              [
+                1,
+                1,
+                0,
+                -1
+              ],
+              [
+                -1,
+                0,
+                1,
+                1
+              ],
+              [
+                1,
+                -1,
+                -1,
+                0
+              ],
+              [
+                0,
+                1,
+                1,
+                -1
+              ]
+            ],
+            "reduced_gram": [
+              [
+                16,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                16,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                16,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                16
+              ]
+            ],
+            "exact_enumeration_completed": true,
+            "leaf_degree": 4,
+            "ring_rank": 1,
+            "leaf_ordinary_rank": 4
+          },
+          "energy_recovery_verified": true
+        },
+        "energy_recovery_verified": true
+      }
+    }
+  ],
+  "rejected_strong_instance_has_minimum_one_by_integral_isometry": true,
+  "resource_limit_is_not_NO": {
+    "status": "RESOURCE_LIMIT",
+    "reason": "One exact enumeration interval exceeds the node budget",
+    "theoretical_node_bound": 45,
+    "used_budget": 1,
+    "leaf_degree": 1,
+    "ring_rank": 2,
+    "leaf_ordinary_rank": 2
+  },
+  "unsupported_input_is_not_NO": {
+    "status": "UNSUPPORTED_INPUT",
+    "reason": "not invariant under the supplied standard scalar action"
+  },
+  "external_svp_oracle_or_subprocess_used": false,
+  "scope": "Free standard coefficient modules with all weak certificates accepted; no universal normalization, arbitrary nonfree input solver, or exterior sampling claim.",
+  "source_sha256": "5c0bc4fbeac75758fc8a5b65fe0c7b3b8bfd62026b8a5a8c900be8adf36317a8",
+  "leaf_lll_source_sha256": "ddf551f285115e34928e7018e28c46d4b61bdc46565b707d2bf5d4d901ccd89f",
+  "enumeration_source_sha256": "c5cee8d70aea7c9213aa4e5019510690b0d685c3c0ab2c9af0c2e1967b20890f",
+  "elapsed_seconds": 2.215
+}

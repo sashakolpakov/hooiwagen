@@ -1,0 +1,27 @@
+{
+  "source_commit": "487d55985d80f85f6b749248c513ec43eae38336",
+  "project": "/Users/sasha/morerumor/research_sources/formal-math/lattices",
+  "command": "env LEAN_NUM_THREADS=6 lake build Solution.Paper1 Solution.Machine",
+  "session_id": 2300,
+  "last_observed_utc": "2026-12-01 00:23:34 UTC",
+  "last_observed_exit_code": 0,
+  "last_observed_output": [
+    "\u2714 [8174/8175] Built QL.Papers.P01.PartFive (2.7s)",
+    "\u2714 [8175/8175] Built Solution.Paper1 (12s)",
+    "Build completed successfully (8175 jobs)."
+  ],
+  "cache_completed": true,
+  "toolchain": "leanprover/lean4:v4.34.1",
+  "subsequent_audit_command": "python3 research_sources/check_published.py",
+  "expected_named_theorems": 248,
+  "local_proof_audit_completed": true,
+  "exact_svp_objective_completed": false,
+  "instruction": "Build and 248-theorem local axiom audit completed successfully. There is no live session to resume. Exact SVP remains unproved; continue the relative determinant search problem in TRACE_NORM_LIFT.md.",
+  "build_completed_successfully": true,
+  "build_jobs": 8175,
+  "audit_session_id": 39191,
+  "audit_session_exit_code": 0,
+  "named_theorems_audited": 248,
+  "audit_report": "research_sources/published_audit.json",
+  "independent_comparator_nanoda_performed": false
+}

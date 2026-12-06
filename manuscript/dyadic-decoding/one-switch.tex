@@ -1,0 +1,84 @@
+\subsection{One conjugate-pair switch represents every unimodular class}
+\label{sec:one-switch}
+
+For \(K=\Q(\zeta_{2n})\) and \(R=\Z[\zeta_{2n}]\), consider a fractional
+ideal \(I\) with metric \(q_\alpha(x)=\Tr_{K/\Q}(\alpha x\bar x)/n\),
+where \(\alpha\in K^+\) is totally positive. Bayer-Fluckiger's
+classification identifies the ideal classes admitting a definite
+unimodular form by their relative ideal norm and establishes uniqueness
+of the form on a given ideal in the dyadic case
+\cite[Proposition~3.1]{bayer}. The following representation realizes
+every such class by changing a specified check of the Jacobi half-set.
+
+\begin{theorem}\label{thm:one-switch}
+Let \((I,q_\alpha)\) be integral and unimodular. There exist a prime
+\(p\equiv1\bmod 2n\) and \(\omega\in\F_p^\times\) of order \(2n\) such that,
+with \(m=n/2\), \(P=P_1=(p,\zeta_{2n}-\omega)\), and
+\(I_m=P_1P_3\cdots P_{n-1}\), there is an \(R\)-linear isometry
+\[
+ (I,q_\alpha)\ \simeq\ (J,q_0/p),\qquad
+ J= I_m\,\bar P/P .
+\]
+One may take \(\log_2 p\le694\,n\log_2 n+O(1)\). Given \(p,\omega\)
+realizing the representation, the isometry is computable in deterministic
+polynomial time in the input length and \(\log p\).
+\end{theorem}
+
+\begin{proof}
+Unimodularity gives \(\alpha I\bar I=R\). Thus \(c=[I]\) in
+\(\mathrm{Cl}(K)\) satisfies \(\bar c=c^{-1}\). By Weber's theorem the
+class number of the full dyadic cyclotomic field \(K\) is odd \cite{weber}.
+Let \(b\) be the unique square root of \(c^{-1}\) in its class group.
+Then \(\bar b=b^{-1}\) by uniqueness, and \(\bar b/b=c\).
+
+Let \(H\) be the Hilbert class field of \(K\). Since \(K/\Q\) is
+Galois, \(H/\Q\) is Galois as well. Under the Artin isomorphism
+\(\mathrm{Cl}(K)\simeq\operatorname{Gal}(H/K)\), take the conjugacy
+class of \(b\) in \(\operatorname{Gal}(H/\Q)\). Apply the unconditional
+least-prime theorem of Thorner and Zaman \cite[Theorem~1.1]{thorner}
+to that class, with abelian subgroup \(\operatorname{Gal}(H/K)\).
+Its fixed field is \(K\), and its characters have conductor one because
+\(H/K\) is unramified. Writing \(D_K=n^n\) for the absolute discriminant
+gives an unramified rational prime
+\[
+ p\ll D_K^{694}+D_K^{232}n^{290n}\ll n^{694n}
+\]
+with an absolute implied constant. The Frobenius class restricts to
+the identity on \(K\), so \(p\) splits completely in \(K\). Choose a
+prime of \(H\) with Frobenius \(b\). Its restriction \(P\) to \(K\) has
+ideal class \(b\), and choosing \(\omega=\zeta_{2n}\bmod P\) identifies
+it with \(P_1\).
+
+By Theorem~\ref{thm:jacobi-half}, \(I_m\) is principal and
+\(I_m\bar I_m=pR\). Replacing \(P_1\) by its conjugate \(P_{2n-1}\)
+therefore gives \([J]=\bar b/b=c\) and \(J\bar J=pR\).
+Lemma~\ref{lem:selfdual-class} now gives the desired isometry. To
+compute it, form \(V=JI^{-1}\). Then \(V\bar V=p\alpha R\), and
+Lenstra and Silverberg's prescribed-generator algorithm produces
+\(t\) with \(V=tR\) and \(t\bar t=p\alpha\)
+\cite[Theorem~1.3]{lenstra}. Multiplication by \(t\) is the isometry.
+\end{proof}
+
+The bound controls the length of a description by \(p,\omega\).
+Searching all primes up to that bound can take \(n^{O(n)}\) trials.
+The proof supplies polynomial-time verification of a proposed pair
+and leaves efficient construction of such a pair from \(I\) open.
+
+At a supplied prime there is a simple certificate for some noncubic
+instances of the theorem. Suppose \(p<1.23^n\), and find a polynomial
+\(f\in P\) with three nonzero coefficients, each \(\pm1\), by testing
+signed triples at the given evaluation root. Then \(a\bar f\in J\)
+has squared length \(3p\), where \(a\) generates \(I_m\) and
+\(a\bar a=p\). Proposition~\ref{prop:all-selfdual-types} and its
+denominator argument exclude a cubic lattice after this one switch.
+Lemma~\ref{lem:selfdual-class} proves that the displayed vector is shortest.
+
+For example, at \(p=12289\) take \((n,\omega)=(512,10302)\) or
+\((1024,1945)\). The respective polynomials
+\(1-X^{197}+X^{174}\) and \(1-X^{879}-X^{19}\) vanish at \(\omega\).
+Both lifted codes therefore have squared minimum \(36867\). The replay
+computes the Jacobi sum as an integer vector, multiplies by \(\bar f\),
+and verifies all 256 or 512 prescribed checks, respectively. These are
+the ring degrees and modulus used in Falcon \cite{pqgraph}. The examples
+here are rank-one self-dual codes. Falcon public keys define rank-two
+NTRU lattices.

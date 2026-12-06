@@ -1,0 +1,685 @@
+{
+  "all_checks_passed": true,
+  "records": [
+    {
+      "degree": 2,
+      "generator": [
+        3,
+        0
+      ],
+      "kernel_index_in_R": 9,
+      "target_is_J_fixed_mod_kernel": false,
+      "exact_CVP_minimum_squared": 2,
+      "CVP_comparator_nodes": 3,
+      "threshold_energy": 1,
+      "candidate_energy": 2,
+      "graph_qualifies": false,
+      "graph_equivalence_checked": true,
+      "proper_projection_rejected": true,
+      "whole_module_with_kernel_intersection_rejected": true
+    },
+    {
+      "degree": 2,
+      "generator": [
+        3,
+        0
+      ],
+      "kernel_index_in_R": 9,
+      "target_is_J_fixed_mod_kernel": false,
+      "exact_CVP_minimum_squared": 2,
+      "CVP_comparator_nodes": 3,
+      "threshold_energy": 1,
+      "candidate_energy": 257,
+      "graph_qualifies": false,
+      "graph_equivalence_checked": true,
+      "proper_projection_rejected": true,
+      "whole_module_with_kernel_intersection_rejected": true
+    },
+    {
+      "degree": 2,
+      "generator": [
+        3,
+        0
+      ],
+      "kernel_index_in_R": 9,
+      "target_is_J_fixed_mod_kernel": false,
+      "exact_CVP_minimum_squared": 2,
+      "CVP_comparator_nodes": 3,
+      "threshold_energy": 2,
+      "candidate_energy": 2,
+      "graph_qualifies": true,
+      "graph_equivalence_checked": true,
+      "proper_projection_rejected": true,
+      "whole_module_with_kernel_intersection_rejected": true
+    },
+    {
+      "degree": 2,
+      "generator": [
+        3,
+        0
+      ],
+      "kernel_index_in_R": 9,
+      "target_is_J_fixed_mod_kernel": false,
+      "exact_CVP_minimum_squared": 2,
+      "CVP_comparator_nodes": 3,
+      "threshold_energy": 2,
+      "candidate_energy": 257,
+      "graph_qualifies": false,
+      "graph_equivalence_checked": true,
+      "proper_projection_rejected": true,
+      "whole_module_with_kernel_intersection_rejected": true
+    },
+    {
+      "degree": 2,
+      "generator": [
+        3,
+        0
+      ],
+      "kernel_index_in_R": 9,
+      "target_is_J_fixed_mod_kernel": false,
+      "exact_CVP_minimum_squared": 2,
+      "CVP_comparator_nodes": 3,
+      "threshold_energy": 3,
+      "candidate_energy": 2,
+      "graph_qualifies": true,
+      "graph_equivalence_checked": true,
+      "proper_projection_rejected": true,
+      "whole_module_with_kernel_intersection_rejected": true
+    },
+    {
+      "degree": 2,
+      "generator": [
+        3,
+        0
+      ],
+      "kernel_index_in_R": 9,
+      "target_is_J_fixed_mod_kernel": false,
+      "exact_CVP_minimum_squared": 2,
+      "CVP_comparator_nodes": 3,
+      "threshold_energy": 3,
+      "candidate_energy": 257,
+      "graph_qualifies": false,
+      "graph_equivalence_checked": true,
+      "proper_projection_rejected": true,
+      "whole_module_with_kernel_intersection_rejected": true
+    },
+    {
+      "degree": 2,
+      "generator": [
+        2,
+        1
+      ],
+      "kernel_index_in_R": 5,
+      "target_is_J_fixed_mod_kernel": false,
+      "exact_CVP_minimum_squared": 1,
+      "CVP_comparator_nodes": 3,
+      "threshold_energy": 1,
+      "candidate_energy": 1,
+      "graph_qualifies": true,
+      "graph_equivalence_checked": true,
+      "proper_projection_rejected": true,
+      "whole_module_with_kernel_intersection_rejected": true
+    },
+    {
+      "degree": 2,
+      "generator": [
+        2,
+        1
+      ],
+      "kernel_index_in_R": 5,
+      "target_is_J_fixed_mod_kernel": false,
+      "exact_CVP_minimum_squared": 1,
+      "CVP_comparator_nodes": 3,
+      "threshold_energy": 1,
+      "candidate_energy": 106,
+      "graph_qualifies": false,
+      "graph_equivalence_checked": true,
+      "proper_projection_rejected": true,
+      "whole_module_with_kernel_intersection_rejected": true
+    },
+    {
+      "degree": 2,
+      "generator": [
+        2,
+        1
+      ],
+      "kernel_index_in_R": 5,
+      "target_is_J_fixed_mod_kernel": false,
+      "exact_CVP_minimum_squared": 1,
+      "CVP_comparator_nodes": 3,
+      "threshold_energy": 2,
+      "candidate_energy": 1,
+      "graph_qualifies": true,
+      "graph_equivalence_checked": true,
+      "proper_projection_rejected": true,
+      "whole_module_with_kernel_intersection_rejected": true
+    },
+    {
+      "degree": 2,
+      "generator": [
+        2,
+        1
+      ],
+      "kernel_index_in_R": 5,
+      "target_is_J_fixed_mod_kernel": false,
+      "exact_CVP_minimum_squared": 1,
+      "CVP_comparator_nodes": 3,
+      "threshold_energy": 2,
+      "candidate_energy": 106,
+      "graph_qualifies": false,
+      "graph_equivalence_checked": true,
+      "proper_projection_rejected": true,
+      "whole_module_with_kernel_intersection_rejected": true
+    },
+    {
+      "degree": 4,
+      "generator": [
+        3,
+        0,
+        0,
+        0
+      ],
+      "kernel_index_in_R": 81,
+      "target_is_J_fixed_mod_kernel": false,
+      "exact_CVP_minimum_squared": 4,
+      "CVP_comparator_nodes": 6,
+      "threshold_energy": 3,
+      "candidate_energy": 4,
+      "graph_qualifies": false,
+      "graph_equivalence_checked": true,
+      "proper_projection_rejected": true,
+      "whole_module_with_kernel_intersection_rejected": true
+    },
+    {
+      "degree": 4,
+      "generator": [
+        3,
+        0,
+        0,
+        0
+      ],
+      "kernel_index_in_R": 81,
+      "target_is_J_fixed_mod_kernel": false,
+      "exact_CVP_minimum_squared": 4,
+      "CVP_comparator_nodes": 6,
+      "threshold_energy": 3,
+      "candidate_energy": 259,
+      "graph_qualifies": false,
+      "graph_equivalence_checked": true,
+      "proper_projection_rejected": true,
+      "whole_module_with_kernel_intersection_rejected": true
+    },
+    {
+      "degree": 4,
+      "generator": [
+        3,
+        0,
+        0,
+        0
+      ],
+      "kernel_index_in_R": 81,
+      "target_is_J_fixed_mod_kernel": false,
+      "exact_CVP_minimum_squared": 4,
+      "CVP_comparator_nodes": 6,
+      "threshold_energy": 4,
+      "candidate_energy": 4,
+      "graph_qualifies": true,
+      "graph_equivalence_checked": true,
+      "proper_projection_rejected": true,
+      "whole_module_with_kernel_intersection_rejected": true
+    },
+    {
+      "degree": 4,
+      "generator": [
+        3,
+        0,
+        0,
+        0
+      ],
+      "kernel_index_in_R": 81,
+      "target_is_J_fixed_mod_kernel": false,
+      "exact_CVP_minimum_squared": 4,
+      "CVP_comparator_nodes": 6,
+      "threshold_energy": 4,
+      "candidate_energy": 259,
+      "graph_qualifies": false,
+      "graph_equivalence_checked": true,
+      "proper_projection_rejected": true,
+      "whole_module_with_kernel_intersection_rejected": true
+    },
+    {
+      "degree": 4,
+      "generator": [
+        3,
+        0,
+        0,
+        0
+      ],
+      "kernel_index_in_R": 81,
+      "target_is_J_fixed_mod_kernel": false,
+      "exact_CVP_minimum_squared": 4,
+      "CVP_comparator_nodes": 6,
+      "threshold_energy": 5,
+      "candidate_energy": 4,
+      "graph_qualifies": true,
+      "graph_equivalence_checked": true,
+      "proper_projection_rejected": true,
+      "whole_module_with_kernel_intersection_rejected": true
+    },
+    {
+      "degree": 4,
+      "generator": [
+        3,
+        0,
+        0,
+        0
+      ],
+      "kernel_index_in_R": 81,
+      "target_is_J_fixed_mod_kernel": false,
+      "exact_CVP_minimum_squared": 4,
+      "CVP_comparator_nodes": 6,
+      "threshold_energy": 5,
+      "candidate_energy": 259,
+      "graph_qualifies": false,
+      "graph_equivalence_checked": true,
+      "proper_projection_rejected": true,
+      "whole_module_with_kernel_intersection_rejected": true
+    },
+    {
+      "degree": 4,
+      "generator": [
+        2,
+        1,
+        0,
+        0
+      ],
+      "kernel_index_in_R": 17,
+      "target_is_J_fixed_mod_kernel": false,
+      "exact_CVP_minimum_squared": 2,
+      "CVP_comparator_nodes": 15,
+      "threshold_energy": 1,
+      "candidate_energy": 2,
+      "graph_qualifies": false,
+      "graph_equivalence_checked": true,
+      "proper_projection_rejected": true,
+      "whole_module_with_kernel_intersection_rejected": true
+    },
+    {
+      "degree": 4,
+      "generator": [
+        2,
+        1,
+        0,
+        0
+      ],
+      "kernel_index_in_R": 17,
+      "target_is_J_fixed_mod_kernel": false,
+      "exact_CVP_minimum_squared": 2,
+      "CVP_comparator_nodes": 15,
+      "threshold_energy": 1,
+      "candidate_energy": 107,
+      "graph_qualifies": false,
+      "graph_equivalence_checked": true,
+      "proper_projection_rejected": true,
+      "whole_module_with_kernel_intersection_rejected": true
+    },
+    {
+      "degree": 4,
+      "generator": [
+        2,
+        1,
+        0,
+        0
+      ],
+      "kernel_index_in_R": 17,
+      "target_is_J_fixed_mod_kernel": false,
+      "exact_CVP_minimum_squared": 2,
+      "CVP_comparator_nodes": 15,
+      "threshold_energy": 2,
+      "candidate_energy": 2,
+      "graph_qualifies": true,
+      "graph_equivalence_checked": true,
+      "proper_projection_rejected": true,
+      "whole_module_with_kernel_intersection_rejected": true
+    },
+    {
+      "degree": 4,
+      "generator": [
+        2,
+        1,
+        0,
+        0
+      ],
+      "kernel_index_in_R": 17,
+      "target_is_J_fixed_mod_kernel": false,
+      "exact_CVP_minimum_squared": 2,
+      "CVP_comparator_nodes": 15,
+      "threshold_energy": 2,
+      "candidate_energy": 107,
+      "graph_qualifies": false,
+      "graph_equivalence_checked": true,
+      "proper_projection_rejected": true,
+      "whole_module_with_kernel_intersection_rejected": true
+    },
+    {
+      "degree": 4,
+      "generator": [
+        2,
+        1,
+        0,
+        0
+      ],
+      "kernel_index_in_R": 17,
+      "target_is_J_fixed_mod_kernel": false,
+      "exact_CVP_minimum_squared": 2,
+      "CVP_comparator_nodes": 15,
+      "threshold_energy": 3,
+      "candidate_energy": 2,
+      "graph_qualifies": true,
+      "graph_equivalence_checked": true,
+      "proper_projection_rejected": true,
+      "whole_module_with_kernel_intersection_rejected": true
+    },
+    {
+      "degree": 4,
+      "generator": [
+        2,
+        1,
+        0,
+        0
+      ],
+      "kernel_index_in_R": 17,
+      "target_is_J_fixed_mod_kernel": false,
+      "exact_CVP_minimum_squared": 2,
+      "CVP_comparator_nodes": 15,
+      "threshold_energy": 3,
+      "candidate_energy": 107,
+      "graph_qualifies": false,
+      "graph_equivalence_checked": true,
+      "proper_projection_rejected": true,
+      "whole_module_with_kernel_intersection_rejected": true
+    },
+    {
+      "degree": 8,
+      "generator": [
+        3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "kernel_index_in_R": 6561,
+      "target_is_J_fixed_mod_kernel": false,
+      "exact_CVP_minimum_squared": 8,
+      "CVP_comparator_nodes": 25,
+      "threshold_energy": 7,
+      "candidate_energy": 8,
+      "graph_qualifies": false,
+      "graph_equivalence_checked": true,
+      "proper_projection_rejected": true,
+      "whole_module_with_kernel_intersection_rejected": true
+    },
+    {
+      "degree": 8,
+      "generator": [
+        3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "kernel_index_in_R": 6561,
+      "target_is_J_fixed_mod_kernel": false,
+      "exact_CVP_minimum_squared": 8,
+      "CVP_comparator_nodes": 25,
+      "threshold_energy": 7,
+      "candidate_energy": 263,
+      "graph_qualifies": false,
+      "graph_equivalence_checked": true,
+      "proper_projection_rejected": true,
+      "whole_module_with_kernel_intersection_rejected": true
+    },
+    {
+      "degree": 8,
+      "generator": [
+        3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "kernel_index_in_R": 6561,
+      "target_is_J_fixed_mod_kernel": false,
+      "exact_CVP_minimum_squared": 8,
+      "CVP_comparator_nodes": 25,
+      "threshold_energy": 8,
+      "candidate_energy": 8,
+      "graph_qualifies": true,
+      "graph_equivalence_checked": true,
+      "proper_projection_rejected": true,
+      "whole_module_with_kernel_intersection_rejected": true
+    },
+    {
+      "degree": 8,
+      "generator": [
+        3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "kernel_index_in_R": 6561,
+      "target_is_J_fixed_mod_kernel": false,
+      "exact_CVP_minimum_squared": 8,
+      "CVP_comparator_nodes": 25,
+      "threshold_energy": 8,
+      "candidate_energy": 263,
+      "graph_qualifies": false,
+      "graph_equivalence_checked": true,
+      "proper_projection_rejected": true,
+      "whole_module_with_kernel_intersection_rejected": true
+    },
+    {
+      "degree": 8,
+      "generator": [
+        3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "kernel_index_in_R": 6561,
+      "target_is_J_fixed_mod_kernel": false,
+      "exact_CVP_minimum_squared": 8,
+      "CVP_comparator_nodes": 25,
+      "threshold_energy": 9,
+      "candidate_energy": 8,
+      "graph_qualifies": true,
+      "graph_equivalence_checked": true,
+      "proper_projection_rejected": true,
+      "whole_module_with_kernel_intersection_rejected": true
+    },
+    {
+      "degree": 8,
+      "generator": [
+        3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "kernel_index_in_R": 6561,
+      "target_is_J_fixed_mod_kernel": false,
+      "exact_CVP_minimum_squared": 8,
+      "CVP_comparator_nodes": 25,
+      "threshold_energy": 9,
+      "candidate_energy": 263,
+      "graph_qualifies": false,
+      "graph_equivalence_checked": true,
+      "proper_projection_rejected": true,
+      "whole_module_with_kernel_intersection_rejected": true
+    },
+    {
+      "degree": 8,
+      "generator": [
+        2,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "kernel_index_in_R": 257,
+      "target_is_J_fixed_mod_kernel": false,
+      "exact_CVP_minimum_squared": 4,
+      "CVP_comparator_nodes": 196,
+      "threshold_energy": 3,
+      "candidate_energy": 4,
+      "graph_qualifies": false,
+      "graph_equivalence_checked": true,
+      "proper_projection_rejected": true,
+      "whole_module_with_kernel_intersection_rejected": true
+    },
+    {
+      "degree": 8,
+      "generator": [
+        2,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "kernel_index_in_R": 257,
+      "target_is_J_fixed_mod_kernel": false,
+      "exact_CVP_minimum_squared": 4,
+      "CVP_comparator_nodes": 196,
+      "threshold_energy": 3,
+      "candidate_energy": 109,
+      "graph_qualifies": false,
+      "graph_equivalence_checked": true,
+      "proper_projection_rejected": true,
+      "whole_module_with_kernel_intersection_rejected": true
+    },
+    {
+      "degree": 8,
+      "generator": [
+        2,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "kernel_index_in_R": 257,
+      "target_is_J_fixed_mod_kernel": false,
+      "exact_CVP_minimum_squared": 4,
+      "CVP_comparator_nodes": 196,
+      "threshold_energy": 4,
+      "candidate_energy": 4,
+      "graph_qualifies": true,
+      "graph_equivalence_checked": true,
+      "proper_projection_rejected": true,
+      "whole_module_with_kernel_intersection_rejected": true
+    },
+    {
+      "degree": 8,
+      "generator": [
+        2,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "kernel_index_in_R": 257,
+      "target_is_J_fixed_mod_kernel": false,
+      "exact_CVP_minimum_squared": 4,
+      "CVP_comparator_nodes": 196,
+      "threshold_energy": 4,
+      "candidate_energy": 109,
+      "graph_qualifies": false,
+      "graph_equivalence_checked": true,
+      "proper_projection_rejected": true,
+      "whole_module_with_kernel_intersection_rejected": true
+    },
+    {
+      "degree": 8,
+      "generator": [
+        2,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "kernel_index_in_R": 257,
+      "target_is_J_fixed_mod_kernel": false,
+      "exact_CVP_minimum_squared": 4,
+      "CVP_comparator_nodes": 196,
+      "threshold_energy": 5,
+      "candidate_energy": 4,
+      "graph_qualifies": true,
+      "graph_equivalence_checked": true,
+      "proper_projection_rejected": true,
+      "whole_module_with_kernel_intersection_rejected": true
+    },
+    {
+      "degree": 8,
+      "generator": [
+        2,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "kernel_index_in_R": 257,
+      "target_is_J_fixed_mod_kernel": false,
+      "exact_CVP_minimum_squared": 4,
+      "CVP_comparator_nodes": 196,
+      "threshold_energy": 5,
+      "candidate_energy": 109,
+      "graph_qualifies": false,
+      "graph_equivalence_checked": true,
+      "proper_projection_rejected": true,
+      "whole_module_with_kernel_intersection_rejected": true
+    }
+  ],
+  "checked_candidate_graphs": 34,
+  "qualifying_graphs": 12,
+  "arbitrary_kernel_reduction_checked_on_examples": true,
+  "NP_hardness_theorem_independently_verified": false,
+  "relative_optimizer_implemented": false,
+  "universal_exact_svp_proved": false
+}

@@ -1,0 +1,38 @@
+# Recovering a minimizing orbit from one ternary place
+
+Let \(F\) have dyadic degree \(m\ge4\) and root \(\zeta\) of order \(2m\). Let \(L\) be an integral \(O_F\)-module of rank \(r\) under the original invariant metric. Fix the prime \(\pi\) above three from the [isolation proof](TERNARY_MINIMUM_ISOLATION.md). At precision \(t\) put \(A_t=O_F/\pi^t\), with residue field \(k=\mathbb F_{3^{m/2}}\). Three is a local uniformizer. Compute compatible intrinsic coordinates \(u(x)\in A_t^r\) by integer normal form.
+
+Every minimum is primitive at \(\pi\). Try its \(r\) possible unit pivots \(a=u_p\). The tags \(Z_i=u_i a^{2m-1}\) are invariant under common signed rotations. The pivot tag \(a^{2m}\) has precisely \(2m\) roots when attained. Its kernel on \(k^\times\) consists of the reductions of \(\zeta^j\), and each root lifts uniquely since \(3\nmid2m\). Any root gives every coordinate \(u_i=Z_i/a^{2m-1}\). The choices are common rotations. At \(3^{t/2}\operatorname{nd}_{\min}(L)>3\sqrt B\) the original tower decoder recovers the only possible affordable word in each full residue. No cofactor allocation enters this readout. A unit linear pivot \(a=\ell(u)\) works with the same cross tags when its power is also measured.
+
+A first-digit window on \(\operatorname{Tr}_{k/\mathbb F_3}(\beta Z_i)\) tests a degree-\(2m\) polynomial on \(r\) field variables. On an intrinsic full-frame lattice coordinate box made of complete ternary periods, the unrestricted image is uniform on \(k^r\). Pinning \(l\) lattice basis coordinates to residues changes that image by index at most \(3^l\). Expand the affine restriction in that many additive characters. For each character weight, compute its three trace counts. Each polynomial trace equation requires one Artin–Schreier auxiliary variable over \(k\) and division of the count by three. This prices box moments by expanding physical polynomials into lattice-coordinate monomials and summing the pinned-coordinate weights. A first-shell statement from box moments still requires an energy certificate. [Trace pricing](LIFTED_PRODUCT_TRACES.md) · [Lauder and Wan’s point-counting algorithm](https://arxiv.org/abs/math/0612147)
+
+Once \(e\ge1\) digits of a full tag tuple are known there are at most \(2m\) possible tuple orientations. On each, for \(\delta\le e\),
+\[
+         Z(u_0+3^e v)=Z(u_0)+3^e DZ(u_0)v\pmod {3^{e+\delta}} .
+\]
+Each affine test on the next additive block pulls back to genuine linear congruences on this lifted coset. The orientation is shared across the whole block.
+
+## Unmasked power sums
+
+Suppose the minimum shell has \(h\le K\) signed rotation orbits. Choose one random \(k\)-linear pivot \(\ell\) on the local frame and lift compatibly. Except with probability \(O(2m(K+1)^2/|k|)\), it is a unit on every minimum and separates each inequivalent pair of full tuple residues up to rotation through its first differing digit, up to precision two. For every relative rotation divide the tuple difference by its common power of three. Its first nonzero reduction gives a nonzero linear form in the random coefficients. Include individual pivot nonvanishing tests in the union bound. If the field is too small for this bound, \(m=O(\log(K+2))\), so ordinary exact lattice search at fixed \(r\) is quasipolynomial for quasipolynomial \(K\).
+
+Write \(y_j=\ell(x_j)^{2m}\) for one representative per orbit. For a good pivot, all tags differ mod nine and at most three coincide mod three. Indeed the physical first-digit classes each hold at most three words and no nonidentity rotation fixes a nonzero first digit. Compute on the true shell
+\[
+ p_l=(2m)^{-1}\sum_x\ell(x)^{2ml},\qquad
+ s_{il}=(2m)^{-1}\sum_x u_i(x)\ell(x)^{2m(l+1)-1}.
+\]
+At most \(2K\) unmarked moments and \(K\) moments per mark suffice. Each orbit contributes with multiplicity one.
+
+Let \(V\) be the square \(h\)-by-\(h\) Vandermonde matrix with powers indexing the rows. Every interpolation denominator \(\prod_{j'\ne j}(y_j-y_{j'})\) has valuation at most two. Hence \(3^2V^{-1}\) and \(3^4(VV^\top)^{-1}\) are integral. The \(K\)-by-\(K\) Hankel matrix of unmarked moments is integrally congruent to \(\operatorname{diag}(VV^\top,0)\). The extra Vandermonde rows are integral combinations of the first \(h\) by the monic tag polynomial. Counting nonzero Smith factors modulo \(3^5\) recovers \(h\), including \(h=0\) under the budget promise.
+
+Given moments modulo \(3^T\), solve for the monic degree-\(h\) recurrence using the leading square Hankel block. All solutions agree with the true coefficients modulo \(3^{T-4}\). Factor the reduction over \(k\). For a residue root of multiplicity \(c\le3\), choose a lift \(a\) and expand \(P(a+3X)/3^c\). The true polynomial gives integral coefficients with \(c\) simple residue roots because the tags separate modulo nine. The known coefficients suffice through \(T-4-c\) digits. Lift the simple roots and multiply back by three. Each original tag is known through at least \(T-6\) digits. The marked Vandermonde systems lose at most two more digits. Thus **\(T=t+8\)** suffices independently of the number of orbits within budget. Extract unit roots and decode in the original metric. Without the budget promise, a small computed rank alone cannot certify completeness.
+
+These moment queries reduce to low-order literal counts. On an injective binary physical transcript for which the local coordinates are affine in the bits, expand each power \(M\) of the affine form. If a multinomial coefficient survives modulo \(3^T\), its nonzero exponent slots number at most \(s_3(M)+2(T-1)\), where \(s_3\) is the ternary digit sum. This follows from the factorial valuation formula. For a separately marked coordinate, apply the bound to exponent \(M-1\) and charge one additional slot. The literal powers on binary slots collapse to pins. Enumerating supports and exponents costs \((N(M+1))^{O(\log(M+1)+T)}\) for \(N\) transcript bits. With the physical cutoff and quasipolynomial \(K\) this is quasipolynomial at the first shell. Each count must still enforce the original grade and membership. The expansion bounds the number of measurements and their precision. [Carry contraction](NATIVE_TENSOR_CONTRACTION.md)
+
+## Two finite readouts
+
+At \(m=8,p=337,\omega=191\), 36 of the 40 scalar masks admitted multiple values on the winning grade. Together the masks fixed the tag \((24,1,26,14)\) modulo 27. Its 16 roots gave all 16 minima of energy six. The scalar price enumerated a certified 6,561-record basis box on this input. The original LLL basis already attains six. [Scalar-mask replay](experiments/powered_orbit_readings.py)
+
+At \(m=16,p=577,\omega=400\) the first shell has 96 words in three rotation orbits. Their tags all agree modulo three. Six unconditioned moments from two physical half-tables gave Hankel Smith exponents \(1,1,4\), attaining the four-digit loss. The single triple root split modulo nine, and recovery at target precision three returned all 96 words. The half-tables used 3,426 half-words and 31,104 binomial contractions. Independent enumeration over 34,144 nonzero physical words verified every measured power sum and the decoded shell. The fixture was chosen to exercise triple collisions, and LLL already provides the correct cap. [Power-sum replay](experiments/orbit_power_moments.py)
+
+The general first-shell preparation can avoid the orbit-count promise by affine isolation. That replaces unmasked moments by counts under one random congruence system. The two approaches require different measurements on the original physical sublevel. [Affine preparation and its unresolved joint count](TERNARY_MINIMUM_ISOLATION.md)

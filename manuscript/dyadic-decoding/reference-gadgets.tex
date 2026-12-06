@@ -1,0 +1,48 @@
+% Import the original gadget proofs and checks from either manuscript build directory.
+% The driver should include power-gadget/gadget-references.tex in its bibliography.
+\begingroup
+\providecommand{\g}{\mathbf g}
+\providecommand{\V}{\mathcal V}
+\providecommand{\ip}[2]{\langle #1,#2\rangle}
+\providecommand{\UnifiedDecoding}{}
+\IfFileExists{power-gadget/scalar.tex}
+  {\def\ReferenceGadgetDir{power-gadget}}
+  {\def\ReferenceGadgetDir{../power-gadget}}
+\input{\ReferenceGadgetDir/scalar}
+\input{\ReferenceGadgetDir/tensor}
+\input{\ReferenceGadgetDir/two-strings}
+\input{\ReferenceGadgetDir/checks}
+\endgroup
+
+The scalar implementation is \path{manuscript/power-gadget/decode.py}.
+The residue-table and physical-ball comparisons are in
+\path{manuscript/power-gadget/verify.py}. The nonorthogonal tensor
+examples are in \path{manuscript/power-gadget/tensor_check.py}.
+
+\subsection{Where the gadget is a cyclotomic ideal}
+\label{sec:reference-overlap}
+Let \(n\ge2\) be dyadic, \(b\ge2\), and \(q\ge2\) divide \(b^n+1\).
+In \(R=\Z[X]/(X^n+1)\), evaluation at \(b\) modulo \(q\) has kernel
+\(I=(q,\zeta-b)R\). Its coefficient lattice is precisely the
+zero-residue power gadget. Setting \(X=b\) in the presentation gives
+\(R/(b-\zeta)R\simeq\Z/(b^n+1)\Z\), so
+\[
+               [I:(b-\zeta)R]=(b^n+1)/q.
+\]
+An arbitrary syndrome gives a translate of \(I\). At every interior
+cut of the original digits the full set of \(q\) completion states
+occurs because each nonempty side contains a power of \(b\), which is a unit
+modulo \(q\).
+
+When \(q=b^n+1\), the index in the display is one. In the binomial
+basis \(bI-U\), where \(U\) is the signed coefficient shift, each
+coordinate of a nearest integer carry vector lies within
+\((b^2+1)/(2(b-1)^2)\le5/2\) of its continuous center.
+Theorem~\ref{thm:binomial-charts} proves this bound by testing the two
+unit moves at each site. There are at most six choices per carry, and
+each squared coordinate error depends on its two adjacent carries.
+Fixing the closing carry therefore gives an exact \(O(n)\)-operation
+cycle calculation. At binary base this compares six carry values with
+\(2^n+1\) residue states on the same lattice and target.
+The binomial-ideal computations, including finite-index cases, are
+reproduced by \path{experiments/radix_prime_cvp.py}.

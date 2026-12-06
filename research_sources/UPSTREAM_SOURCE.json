@@ -1,0 +1,61 @@
+{
+  "repository": "https://github.com/anthropics/formal-math",
+  "commit": "487d55985d80f85f6b749248c513ec43eae38336",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 7102,
+      "sha256": "646a341e253ee4ec388eaa2ea25fc81d8c5284d1838b74d12b96c40da096f4bf"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 11357,
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    },
+    {
+      "path": "NOTICE",
+      "bytes": 959,
+      "sha256": "2bd18a2c1d8b792d1e8ef234b4ae9f2c17f0aabae35a3679c6183504b707541d"
+    },
+    {
+      "path": "lean-toolchain",
+      "bytes": 25,
+      "sha256": "d5edba4e4b8faad9c1baeadb265716d20d03be4d1a2647dc5e35b0c0325bea7b"
+    },
+    {
+      "path": "lakefile.toml",
+      "bytes": 2706,
+      "sha256": "63a962d7e933bc0427eb72f7db5b5b5851f1f147539a8152fac11977cca7fc0c"
+    },
+    {
+      "path": "lake-manifest.json",
+      "bytes": 3225,
+      "sha256": "a9c12287a08807b42df70546b5c11ac151baa2f8c9cc2d0f419789e92e978d6c"
+    },
+    {
+      "path": "PaperDefs/P01/Cases.lean",
+      "bytes": 25680,
+      "sha256": "d0cf96b68484ba68d7cf947e7cb15d2b48d863ba7855ed7133b0d56327c7f71b"
+    },
+    {
+      "path": "PaperDefs/P01.lean",
+      "bytes": 5002,
+      "sha256": "b79041eb9d28f9a539396bd1e8a5bee8427855f84838dcbe6df96d3a67f2c679"
+    },
+    {
+      "path": "docs/departures.md",
+      "bytes": 3742,
+      "sha256": "d147659eed4902321af6777c853db2f36fb3c69b23b082bf86fe71c9c77b1fcc"
+    },
+    {
+      "path": "docs/INDEX.md",
+      "bytes": 196998,
+      "sha256": "196da1bfe8764c7859785cf36c5e37c314605d58ce7749d6b02857f77ce234cf"
+    },
+    {
+      "path": "papers/01-quasi-polynomial-quantum-algorithms.pdf",
+      "bytes": 2777948,
+      "sha256": "7b71950d47bea41760b3e32908c7f90f470074d2d8e289c5daec01c139559b22"
+    }
+  ]
+}

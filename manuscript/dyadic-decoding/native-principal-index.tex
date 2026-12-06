@@ -1,0 +1,76 @@
+\subsection{The index of every principal subideal at one split prime}
+\label{sec:native-principal-index}
+
+Let \(K=\Q(\zeta_{2n})\), where \(n\ge2\) is a power of two, and let
+\(R=\Z[\zeta_{2n}]\). For a prime \(p\equiv1\pmod{2n}\) and a primitive
+\(2n\)-th root \(\omega\in\F_p\), put \(P=(p,\zeta_{2n}-\omega)\).
+The cost of enumerating \(P/fR\) in a principal-subideal decoder depends
+on the index. The following estimate allows the choice of \(f\) to depend
+on both \(p\) and \(\omega\).
+
+\begin{proposition}\label{prop:native-principal-index}
+Put \(\gamma=0.210291\). Every nonzero \(f\in P\) satisfies
+\[
+           [P:fR]=\frac{|N_{K/\Q}(f)|}{p}
+                  \ \ge\ \min\{p,e^{\gamma n}/p\}.
+\]
+More generally, let \(B\) be any nonzero fractional ideal whose ordinary
+ideal class is fixed by complex conjugation. Set \(T=P\cap B\),
+\(d_P=[P:T]\) and \(d_B=[B:T]\). Then
+\[
+                      d_Pd_B\ \ge\ \min\{p,e^{\gamma n}/p\}.
+\]
+\end{proposition}
+
+\begin{proof}
+For \(u\in K^\times\) with \(u\bar u=1\), all its complex conjugates
+have absolute value one. Its absolute logarithmic Weil height satisfies
+\(n h(u)=\log N\mathfrak d(u)\), where \(\mathfrak d(u)=\{a\in R:au\in R\}\).
+If \(u\) is not a root of unity, then \(h(u)\ge\gamma\). Indeed, multiply
+by roots of unity to reach the least dyadic conductor \(m\) possible.
+For \(8\mid m\) the bound is exactly \cite[Theorem~1(ii), (1.13)]{height}.
+At conductor four a nonroot of modulus one in \(\Q(i)\) has a nontrivial
+denominator supported on split primes, of norm at least five. Its height
+is therefore at least \((\log5)/2\). The only rational possibilities are
+\(\pm1\). Height is unchanged under the rotations and field extensions.
+This use of the quotient by the complex conjugate goes back to
+\href{https://doi.org/10.1006/jnth.1999.2451}{Amoroso and Dvornicich,
+Corollary~2}.
+
+Write \(PB^{-1}=UV^{-1}\) with \(U,V\) coprime integral ideals.
+Taking the larger valuation at each prime gives \(T=PV=BU\), whence
+\(NV=d_P\) and \(NU=d_B\). If \(B=\bar B\), its valuations at the two
+distinct primes \(P,\bar P\) agree. Those of \(PB^{-1}\) differ by one,
+so at least one of \(U,V\) is divisible by a prime of norm \(p\).
+In this case \(d_Pd_B\ge p\).
+
+Otherwise \(B/\bar B\) has a generator \(w\) by the class assumption.
+The element \(w\bar w\) is a totally positive unit of \(K^+\).
+It is a real unit square by Weber's signature theorem, as in
+Lemma~\ref{lem:selfdual-class} \cite{units}. Dividing \(w\) by that
+square root gives a generator \(u\) with \(u\bar u=1\). Since
+\(B\ne\bar B\), its ideal is nontrivial. The identity
+\[
+                   (u)=\frac{P V\bar U}{\bar P\,\bar V U}
+\]
+gives \(e^{\gamma n}\le N\mathfrak d(u)\le p\,d_Pd_B\). For
+\(B=fR\subseteq P\) one can take \(u=f/\bar f\) directly, and
+\(d_B=1\) gives the first assertion.
+\end{proof}
+
+In the range \(2^{n/4}\le p<2^{1+n/4}\), every principal subideal has
+index at least \(\tfrac12\exp((\gamma-\tfrac14\log2)n)\), with exponent
+\(\gamma-\tfrac14\log2>0.03700\). The same bound holds for the product
+of the two indices for every conjugation-fixed class, including every
+scalar multiple of an ideal extended from a real subfield. Thus a
+decoder explicitly listing both quotients encounters at least the square
+root of this bound on one side. The argument concerns the number of
+cosets inspected by such an enumeration and leaves open the complexity
+of recovering a shortest vector directly.
+
+There is also an elementary version with \(e^\gamma\) replaced by
+\(1.23\). The unique dyadic prime is fixed by conjugation, so
+\(u\bar u=1\) makes \(N\mathfrak d(u)\) odd. The vector \(u\) has
+coefficient squared length one in \(\mathfrak d(u)^{-1}\), and
+Proposition~\ref{prop:certified-shell} then gives
+\(N\mathfrak d(u)\ge1.23^n\) for each nonroot.

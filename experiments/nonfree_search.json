@@ -1,0 +1,197 @@
+{
+  "bound": 3,
+  "sigma": [
+    3,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    -1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    -1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "correlation_mass_found": 7,
+  "candidate_prime_pairs": 2,
+  "candidate_allocations_total": 4,
+  "candidate_forced_self_conjugate_factors": 0,
+  "candidate_allocation_width": 2,
+  "allocation_width_budget": 8,
+  "correlation_candidates": 196,
+  "positive_correlations": 63,
+  "allocations_tried": 90,
+  "principal_proposals": 1,
+  "unit_norm_proposals": 1,
+  "allocation_width_skips": 0,
+  "sigma_absolute_norm": "852891037441",
+  "residual_rational_prime": 31,
+  "residual_prime_quadratics_low_to_high": [
+    [
+      30,
+      5,
+      1
+    ],
+    [
+      30,
+      8,
+      1
+    ],
+    [
+      30,
+      23,
+      1
+    ],
+    [
+      30,
+      26,
+      1
+    ]
+  ],
+  "conjugate_prime_pairs": [
+    [
+      [
+        30,
+        5,
+        1
+      ],
+      [
+        30,
+        26,
+        1
+      ]
+    ],
+    [
+      [
+        30,
+        8,
+        1
+      ],
+      [
+        30,
+        23,
+        1
+      ]
+    ]
+  ],
+  "winning_allocation_quadratics_low_to_high": [
+    [
+      30,
+      8,
+      1
+    ],
+    [
+      30,
+      26,
+      1
+    ]
+  ],
+  "allocation_ideal_norm": 923521,
+  "four_allocations_verified_without_pari": true,
+  "field_degree": 32,
+  "ring_rank": 1,
+  "input_ideal": {
+    "prime": 193,
+    "root": 94,
+    "conjugate_root": 154
+  },
+  "vector_denominator": 193,
+  "vector_numerator": [
+    109,
+    17,
+    54,
+    58,
+    48,
+    73,
+    -86,
+    22,
+    -55,
+    41,
+    -6,
+    15,
+    59,
+    -51,
+    31,
+    19,
+    49,
+    -26,
+    65,
+    -66,
+    -28,
+    70,
+    18,
+    -45,
+    16,
+    -40,
+    100,
+    136,
+    46,
+    -115,
+    -2,
+    5
+  ],
+  "vector_in_input_basis": [
+    -1,
+    1,
+    0,
+    1,
+    1,
+    0,
+    0,
+    -1,
+    1,
+    1,
+    -1,
+    0,
+    0,
+    1,
+    1,
+    -1,
+    0,
+    1,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "relative_norm_and_energy_checked_over_rationals": true,
+  "input_ideal_membership_and_primitivity_checked_over_rationals": true,
+  "short_vector_or_correlation_supplied_to_search": false,
+  "pari_used_as_untrusted_proposal_engine": true,
+  "pari_class_group_completeness_assumed_for_positive_certificate": false,
+  "complete_negative_answer_algorithm": false,
+  "universal_quasipolynomial_bound_proved": false,
+  "all_checks_passed": true
+}

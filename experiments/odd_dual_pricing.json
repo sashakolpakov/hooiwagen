@@ -1,0 +1,1074 @@
+{
+  "all_exact_checks_passed": true,
+  "degree": 16,
+  "ring_rank": 1,
+  "certified_global_minimum": 10,
+  "upper_witness": [
+    1,
+    -1,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "sparse_upper_search_points": 421,
+  "certificates": [
+    {
+      "denominator": 1000,
+      "pool_size": 286,
+      "numerical_discovery_bound": 8.193045563549168,
+      "terms": [
+        {
+          "numerator": 409,
+          "form": [
+            1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ]
+        },
+        {
+          "numerator": 1179,
+          "form": [
+            1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            1,
+            1,
+            1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ]
+        },
+        {
+          "numerator": 1603,
+          "form": [
+            1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            1,
+            -1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            -1,
+            -1,
+            -1
+          ]
+        },
+        {
+          "numerator": 364,
+          "form": [
+            1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ]
+        },
+        {
+          "numerator": 181,
+          "form": [
+            1,
+            -1,
+            -1,
+            -1,
+            -1,
+            1,
+            -1,
+            1,
+            -1,
+            1,
+            1,
+            1,
+            1,
+            -1,
+            -1,
+            -1
+          ]
+        },
+        {
+          "numerator": 2579,
+          "form": [
+            1,
+            -1,
+            -1,
+            -1,
+            1,
+            1,
+            1,
+            -1,
+            -1,
+            -1,
+            1,
+            1,
+            1,
+            -1,
+            -1,
+            -1
+          ]
+        },
+        {
+          "numerator": 1039,
+          "form": [
+            1,
+            -1,
+            1,
+            -1,
+            1,
+            -1,
+            1,
+            -1,
+            1,
+            -1,
+            1,
+            -1,
+            1,
+            -1,
+            -1,
+            -1
+          ]
+        },
+        {
+          "numerator": 753,
+          "form": [
+            1,
+            3,
+            3,
+            3,
+            1,
+            -1,
+            -3,
+            -3,
+            -3,
+            -1,
+            1,
+            3,
+            3,
+            3,
+            3,
+            1
+          ]
+        }
+      ],
+      "layer": 0
+    },
+    {
+      "denominator": 1000,
+      "pool_size": 415,
+      "numerical_discovery_bound": 10.282151498134406,
+      "terms": [
+        {
+          "numerator": 2985,
+          "form": [
+            1,
+            -1,
+            -1,
+            -1,
+            1,
+            -1,
+            1,
+            -1,
+            1,
+            1,
+            1,
+            -1,
+            -1,
+            -1,
+            -1,
+            1
+          ]
+        },
+        {
+          "numerator": 2693,
+          "form": [
+            1,
+            -1,
+            -1,
+            -1,
+            1,
+            1,
+            1,
+            1,
+            -1,
+            -1,
+            -1,
+            -1,
+            1,
+            1,
+            -1,
+            1
+          ]
+        },
+        {
+          "numerator": 305,
+          "form": [
+            1,
+            -1,
+            1,
+            -1,
+            -1,
+            1,
+            -1,
+            1,
+            1,
+            -1,
+            1,
+            -1,
+            1,
+            -1,
+            1,
+            -1
+          ]
+        },
+        {
+          "numerator": 26,
+          "form": [
+            1,
+            -1,
+            1,
+            -1,
+            -1,
+            1,
+            1,
+            -1,
+            1,
+            -1,
+            -1,
+            1,
+            -1,
+            1,
+            1,
+            -1
+          ]
+        },
+        {
+          "numerator": 2833,
+          "form": [
+            1,
+            -1,
+            1,
+            -1,
+            1,
+            -1,
+            -1,
+            -1,
+            1,
+            1,
+            1,
+            1,
+            -1,
+            -1,
+            -1,
+            1
+          ]
+        },
+        {
+          "numerator": 1334,
+          "form": [
+            1,
+            -1,
+            1,
+            -1,
+            1,
+            -1,
+            1,
+            -1,
+            1,
+            -1,
+            1,
+            -1,
+            1,
+            -1,
+            1,
+            -1
+          ]
+        }
+      ],
+      "layer": 1
+    },
+    {
+      "denominator": 1000,
+      "pool_size": 317,
+      "numerical_discovery_bound": 11.999999999999993,
+      "terms": [
+        {
+          "numerator": 1979,
+          "form": [
+            1,
+            -1,
+            -3,
+            -3,
+            -1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ]
+        },
+        {
+          "numerator": 1980,
+          "form": [
+            1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            1,
+            3,
+            3,
+            1,
+            -1,
+            -3,
+            -3
+          ]
+        },
+        {
+          "numerator": 5940,
+          "form": [
+            1,
+            -1,
+            -1,
+            -1,
+            -1,
+            1,
+            1,
+            1,
+            1,
+            -1,
+            -1,
+            1,
+            1,
+            -1,
+            -1,
+            -1
+          ]
+        },
+        {
+          "numerator": 1980,
+          "form": [
+            1,
+            -1,
+            -1,
+            -1,
+            1,
+            1,
+            1,
+            -1,
+            -1,
+            -1,
+            1,
+            1,
+            1,
+            -1,
+            -1,
+            -1
+          ]
+        }
+      ],
+      "layer": 2
+    },
+    {
+      "denominator": 1000,
+      "pool_size": 415,
+      "numerical_discovery_bound": 11.496365183629583,
+      "terms": [
+        {
+          "numerator": 6880,
+          "form": [
+            1,
+            -1,
+            -1,
+            -1,
+            -1,
+            1,
+            1,
+            1,
+            1,
+            -1,
+            -1,
+            -1,
+            1,
+            1,
+            -1,
+            -1
+          ]
+        },
+        {
+          "numerator": 316,
+          "form": [
+            1,
+            -1,
+            -1,
+            1,
+            -1,
+            -1,
+            1,
+            1,
+            1,
+            1,
+            -1,
+            -1,
+            -1,
+            -1,
+            1,
+            1
+          ]
+        },
+        {
+          "numerator": 1180,
+          "form": [
+            1,
+            -1,
+            1,
+            -1,
+            1,
+            -1,
+            -1,
+            -1,
+            1,
+            1,
+            1,
+            1,
+            -1,
+            -1,
+            -1,
+            1
+          ]
+        },
+        {
+          "numerator": 3004,
+          "form": [
+            1,
+            1,
+            -1,
+            -1,
+            -1,
+            1,
+            -1,
+            -1,
+            1,
+            1,
+            1,
+            1,
+            -1,
+            -1,
+            1,
+            -1
+          ]
+        }
+      ],
+      "layer": 3
+    },
+    {
+      "denominator": 1000,
+      "pool_size": 451,
+      "numerical_discovery_bound": 9.857864376269053,
+      "terms": [
+        {
+          "numerator": 1849,
+          "form": [
+            1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            1,
+            -1,
+            1,
+            1,
+            -1,
+            1,
+            -1,
+            -1,
+            -1,
+            -1
+          ]
+        },
+        {
+          "numerator": 240,
+          "form": [
+            1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            1,
+            -1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            -1,
+            -1,
+            -1
+          ]
+        },
+        {
+          "numerator": 1985,
+          "form": [
+            1,
+            -1,
+            -1,
+            -1,
+            -1,
+            1,
+            1,
+            1,
+            -1,
+            1,
+            -1,
+            1,
+            1,
+            -1,
+            -1,
+            -1
+          ]
+        },
+        {
+          "numerator": 1897,
+          "form": [
+            1,
+            -1,
+            -1,
+            -1,
+            -1,
+            1,
+            1,
+            1,
+            1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ]
+        },
+        {
+          "numerator": 3661,
+          "form": [
+            1,
+            -1,
+            -1,
+            -1,
+            1,
+            1,
+            1,
+            -1,
+            -1,
+            -1,
+            1,
+            1,
+            1,
+            -1,
+            -1,
+            -1
+          ]
+        },
+        {
+          "numerator": 125,
+          "form": [
+            1,
+            -1,
+            1,
+            -1,
+            -1,
+            1,
+            -1,
+            -1,
+            1,
+            -1,
+            -1,
+            1,
+            -1,
+            -1,
+            1,
+            -1
+          ]
+        }
+      ],
+      "layer": 4
+    },
+    {
+      "denominator": 1000,
+      "pool_size": 415,
+      "numerical_discovery_bound": 11.876238695832146,
+      "terms": [
+        {
+          "numerator": 3993,
+          "form": [
+            1,
+            -1,
+            -3,
+            -3,
+            -1,
+            1,
+            3,
+            1,
+            1,
+            -1,
+            1,
+            -1,
+            1,
+            -1,
+            -1,
+            -3
+          ]
+        },
+        {
+          "numerator": 513,
+          "form": [
+            1,
+            -1,
+            -1,
+            -1,
+            1,
+            -1,
+            1,
+            -1,
+            1,
+            1,
+            -1,
+            1,
+            -1,
+            1,
+            -1,
+            -1
+          ]
+        },
+        {
+          "numerator": 4400,
+          "form": [
+            1,
+            -1,
+            -1,
+            -1,
+            1,
+            1,
+            1,
+            1,
+            -1,
+            -1,
+            -1,
+            -1,
+            1,
+            1,
+            -1,
+            1
+          ]
+        },
+        {
+          "numerator": 2849,
+          "form": [
+            1,
+            -1,
+            1,
+            -1,
+            -1,
+            1,
+            -1,
+            1,
+            1,
+            -1,
+            1,
+            -1,
+            1,
+            -1,
+            1,
+            -1
+          ]
+        }
+      ],
+      "layer": 5
+    },
+    {
+      "denominator": 1000,
+      "pool_size": 313,
+      "numerical_discovery_bound": 9.629100542597302,
+      "terms": [
+        {
+          "numerator": 4573,
+          "form": [
+            1,
+            -1,
+            -3,
+            -3,
+            -1,
+            1,
+            3,
+            3,
+            1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ]
+        },
+        {
+          "numerator": 3026,
+          "form": [
+            1,
+            -1,
+            -1,
+            -1,
+            -1,
+            1,
+            1,
+            -1,
+            1,
+            1,
+            -1,
+            1,
+            -1,
+            -1,
+            1,
+            -1
+          ]
+        },
+        {
+          "numerator": 1046,
+          "form": [
+            1,
+            -1,
+            -1,
+            -1,
+            -1,
+            1,
+            1,
+            1,
+            -1,
+            -1,
+            1,
+            1,
+            1,
+            -1,
+            -1,
+            -1
+          ]
+        },
+        {
+          "numerator": 886,
+          "form": [
+            1,
+            -1,
+            -1,
+            -1,
+            1,
+            1,
+            1,
+            -1,
+            -1,
+            -1,
+            1,
+            1,
+            1,
+            -1,
+            -1,
+            -1
+          ]
+        }
+      ],
+      "layer": 6
+    },
+    {
+      "denominator": 1000,
+      "pool_size": 415,
+      "numerical_discovery_bound": 11.469433611447164,
+      "terms": [
+        {
+          "numerator": 4076,
+          "form": [
+            1,
+            -1,
+            -1,
+            -1,
+            -1,
+            1,
+            1,
+            1,
+            1,
+            -1,
+            -1,
+            -1,
+            1,
+            1,
+            -1,
+            -1
+          ]
+        },
+        {
+          "numerator": 1276,
+          "form": [
+            1,
+            -1,
+            -1,
+            -1,
+            1,
+            -1,
+            1,
+            -1,
+            1,
+            1,
+            -1,
+            1,
+            -1,
+            1,
+            -1,
+            -1
+          ]
+        },
+        {
+          "numerator": 6001,
+          "form": [
+            1,
+            -1,
+            -1,
+            1,
+            -1,
+            1,
+            1,
+            -1,
+            -1,
+            1,
+            1,
+            -1,
+            1,
+            -1,
+            -1,
+            1
+          ]
+        }
+      ],
+      "layer": 7
+    }
+  ],
+  "layer_checks": [
+    {
+      "layer": 0,
+      "dual_orbits": 8,
+      "rational_lower_bound": "8107/1000",
+      "energy_content": 2,
+      "affine_energy_residue": 0,
+      "affine_energy_modulus": 2,
+      "integral_lower_bound": 10,
+      "smallest_exact_LDL_pivot": "9936513974417803681/21603608532586257",
+      "remainder_positive_definite_over_Q": true
+    },
+    {
+      "layer": 1,
+      "dual_orbits": 6,
+      "rational_lower_bound": "1272/125",
+      "energy_content": 2,
+      "affine_energy_residue": 0,
+      "affine_energy_modulus": 2,
+      "integral_lower_bound": 12,
+      "smallest_exact_LDL_pivot": "1471926330199498202756/6178942268677043153",
+      "remainder_positive_definite_over_Q": true
+    },
+    {
+      "layer": 2,
+      "dual_orbits": 4,
+      "rational_lower_bound": "11879/1000",
+      "energy_content": 2,
+      "affine_energy_residue": 0,
+      "affine_energy_modulus": 2,
+      "integral_lower_bound": 12,
+      "smallest_exact_LDL_pivot": "55260465395088407042/123957024710907965",
+      "remainder_positive_definite_over_Q": true
+    },
+    {
+      "layer": 3,
+      "dual_orbits": 4,
+      "rational_lower_bound": "569/50",
+      "energy_content": 2,
+      "affine_energy_residue": 0,
+      "affine_energy_modulus": 4,
+      "integral_lower_bound": 12,
+      "smallest_exact_LDL_pivot": "11234868319005136657672/255951636750110112021",
+      "remainder_positive_definite_over_Q": true
+    },
+    {
+      "layer": 4,
+      "dual_orbits": 6,
+      "rational_lower_bound": "9757/1000",
+      "energy_content": 2,
+      "affine_energy_residue": 2,
+      "affine_energy_modulus": 4,
+      "integral_lower_bound": 10,
+      "smallest_exact_LDL_pivot": "1128166833741420300706882/2786422216066218821327",
+      "remainder_positive_definite_over_Q": true
+    },
+    {
+      "layer": 5,
+      "dual_orbits": 4,
+      "rational_lower_bound": "2351/200",
+      "energy_content": 4,
+      "affine_energy_residue": 0,
+      "affine_energy_modulus": 4,
+      "integral_lower_bound": 12,
+      "smallest_exact_LDL_pivot": "30062192358642112905223618/204187619911969985155153",
+      "remainder_positive_definite_over_Q": true
+    },
+    {
+      "layer": 6,
+      "dual_orbits": 4,
+      "rational_lower_bound": "9531/1000",
+      "energy_content": 4,
+      "affine_energy_residue": 0,
+      "affine_energy_modulus": 4,
+      "integral_lower_bound": 12,
+      "smallest_exact_LDL_pivot": "10328716153988633698111444226/28784332043285447607519379",
+      "remainder_positive_definite_over_Q": true
+    },
+    {
+      "layer": 7,
+      "dual_orbits": 3,
+      "rational_lower_bound": "11353/1000",
+      "energy_content": 4,
+      "affine_energy_residue": 0,
+      "affine_energy_modulus": 4,
+      "integral_lower_bound": 12,
+      "smallest_exact_LDL_pivot": "102365261237645329767639475202/3979465897799710216726701755",
+      "remainder_positive_definite_over_Q": true
+    }
+  ],
+  "discovery_statistics": [
+    {
+      "layer": 0,
+      "LP_rounds": 2,
+      "coordinate_flips": 2181,
+      "local_pricing_runs": 608,
+      "random_sign_starts": 256,
+      "random_seed": 731
+    },
+    {
+      "layer": 1,
+      "LP_rounds": 2,
+      "coordinate_flips": 1034,
+      "local_pricing_runs": 608,
+      "random_sign_starts": 256,
+      "random_seed": 731
+    },
+    {
+      "layer": 2,
+      "LP_rounds": 2,
+      "coordinate_flips": 1542,
+      "local_pricing_runs": 608,
+      "random_sign_starts": 256,
+      "random_seed": 731
+    },
+    {
+      "layer": 3,
+      "LP_rounds": 2,
+      "coordinate_flips": 1034,
+      "local_pricing_runs": 608,
+      "random_sign_starts": 256,
+      "random_seed": 731
+    },
+    {
+      "layer": 4,
+      "LP_rounds": 2,
+      "coordinate_flips": 1427,
+      "local_pricing_runs": 608,
+      "random_sign_starts": 256,
+      "random_seed": 731
+    },
+    {
+      "layer": 5,
+      "LP_rounds": 2,
+      "coordinate_flips": 1034,
+      "local_pricing_runs": 608,
+      "random_sign_starts": 256,
+      "random_seed": 731
+    },
+    {
+      "layer": 6,
+      "LP_rounds": 2,
+      "coordinate_flips": 1252,
+      "local_pricing_runs": 608,
+      "random_sign_starts": 256,
+      "random_seed": 731
+    },
+    {
+      "layer": 7,
+      "LP_rounds": 2,
+      "coordinate_flips": 1034,
+      "local_pricing_runs": 608,
+      "random_sign_starts": 256,
+      "random_seed": 731
+    }
+  ],
+  "largest_covector_pool": 451,
+  "lower_bound_uses_primal_enumeration": false,
+  "discovery_enumerates_sign_cube": false,
+  "discovery_uses_floating_point": true,
+  "certificate_verification_uses_floating_point": false,
+  "nonfree_input_implementation": false,
+  "uniform_success_bound_proved": false,
+  "universal_exact_svp_proved": false
+}

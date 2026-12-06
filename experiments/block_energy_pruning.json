@@ -1,0 +1,136 @@
+{
+  "scope": "certified integral-block promised primitive solver only",
+  "cases": [
+    {
+      "degree": 2,
+      "rank": 1,
+      "bound": 14,
+      "status": "empty_under_promise",
+      "minimum": null,
+      "witness": null,
+      "support_bound": 2,
+      "supports_checked": 3,
+      "enumeration_nodes": 7,
+      "comparison_checked": true
+    },
+    {
+      "degree": 2,
+      "rank": 1,
+      "bound": 15,
+      "status": "found",
+      "minimum": 15,
+      "witness": [
+        -1,
+        0
+      ],
+      "support_bound": 2,
+      "supports_checked": 3,
+      "enumeration_nodes": 17,
+      "comparison_checked": true
+    },
+    {
+      "degree": 4,
+      "rank": 1,
+      "bound": 49,
+      "status": "empty_under_promise",
+      "minimum": null,
+      "witness": null,
+      "support_bound": 3,
+      "supports_checked": 14,
+      "enumeration_nodes": 42,
+      "comparison_checked": true
+    },
+    {
+      "degree": 4,
+      "rank": 1,
+      "bound": 50,
+      "status": "found",
+      "minimum": 50,
+      "witness": [
+        -1,
+        0,
+        0,
+        0
+      ],
+      "support_bound": 3,
+      "supports_checked": 14,
+      "enumeration_nodes": 134,
+      "comparison_checked": true
+    },
+    {
+      "degree": 8,
+      "rank": 1,
+      "bound": 152,
+      "status": "empty_under_promise",
+      "minimum": null,
+      "witness": null,
+      "support_bound": 3,
+      "supports_checked": 92,
+      "enumeration_nodes": 326,
+      "comparison_checked": true
+    },
+    {
+      "degree": 8,
+      "rank": 1,
+      "bound": 153,
+      "status": "found",
+      "minimum": 153,
+      "witness": [
+        -1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "support_bound": 3,
+      "supports_checked": 92,
+      "enumeration_nodes": 1180,
+      "comparison_checked": true
+    },
+    {
+      "degree": 4,
+      "rank": 2,
+      "shear_bits": 100,
+      "bound": 69,
+      "status": "empty_under_promise",
+      "minimum": null,
+      "witness": null,
+      "support_bound": 4,
+      "supports_checked": 15,
+      "enumeration_nodes": 143,
+      "comparison_checked": true
+    },
+    {
+      "degree": 4,
+      "rank": 2,
+      "shear_bits": 100,
+      "bound": 70,
+      "status": "found",
+      "minimum": 70,
+      "witness": [
+        1000000000000000000000000000002,
+        -1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "support_bound": 4,
+      "supports_checked": 15,
+      "enumeration_nodes": 623,
+      "comparison_checked": true
+    }
+  ],
+  "exact_endpoint_crosschecks": 3,
+  "unpromised_runtime_guard_checked": true,
+  "source_sha256": {
+    "block_energy_pruning.py": "f857bf57d766dae3fc8cbe84732ee52eb98d17cf46cb35cca0ece8938c6714dd",
+    "deterministic_gram_lll.py": "ddf551f285115e34928e7018e28c46d4b61bdc46565b707d2bf5d4d901ccd89f"
+  },
+  "all_checks_passed": true
+}

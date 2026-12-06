@@ -1,0 +1,76 @@
+{
+  "local_lean_check_passed": true,
+  "warning_as_error": true,
+  "checked_sources_sha256": {
+    "lean/OddDualCertificate.lean": "4e367f68940c194c0b641aae54168bc29c5c46540368ccaa75fb914bc5feffdb",
+    "lean/Audit.lean": "e642fb72e572dedeeed5bd36fe5b07ad302aed6e713b3553d1544fa19f22ca34"
+  },
+  "new_named_theorems": {
+    "Rumor.OddDualCertificate.odd_square_lower": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rumor.OddDualCertificate.complementary_step": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Rumor.OddDualCertificate.odd_dot_mod_two": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rumor.OddDualCertificate.odd_dot_square_lower": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rumor.OddDualCertificate.weighted_odd_squares_lower": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rumor.OddDualCertificate.certificate_lower": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rumor.OddDualCertificate.orbit_certificate_lower": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rumor.OddDualCertificate.divisible_rounding": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rumor.OddDualCertificate.dual_trace_cap": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rumor.OddDualCertificate.characteristic_shift_mod_eight": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Rumor.OddDualCertificate.dimension_thirtytwo_cap": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Rumor.OddDualCertificate.affine_rounding": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rumor.OddDualCertificate.ramified_affine_parity": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "total_audited_theorems": 184,
+  "full_number_field_and_lattice_instantiation_formalized": false,
+  "published_decoder_executed": false,
+  "metric_dependent_phase_factory_implemented": false,
+  "quasipolynomial_exact_svp_proved": false
+}

@@ -1,0 +1,82 @@
+\section{Removing the power of the ramified prime}\label{sec:ramified}
+
+Put \(\pi=1-\zeta_{2n}\) and let \(M_{\rm odd}(I)\) denote the product
+in \(M(I)\) over primes above odd rational primes. The valuation at
+\((\pi)\) can be handled by a binary code, at a cost independent of its
+value apart from input arithmetic.
+
+\begin{theorem}\label{thm:ramified}
+Let \(a=v_{(\pi)}(I)\), \(J=\pi^{-a}I\), and let \(W\) be the maximum
+cut width of \(J\) in bit-reversed coefficient order. Exact SVP and
+arbitrary rational-target CVP on \(I\), with one witness, take
+\(O(nW^3)\poly(n,\beta)\) bit operations from a fractional ideal basis.
+In particular \(W\le M_{\rm odd}(I)^2\).
+\end{theorem}
+
+\begin{proof}
+The absolute determinant of the rational column basis equals the
+fractional ideal norm. Its \(2\)-adic valuation gives \(a\), since the
+unique prime above two has residue degree one. Write \(a=kn+r\) with
+\(0\le r<n\). As \(\pi^nR=2R\), compute \(J=2^{-k}\pi^{-r}I\), an
+equality of fractional ideals valid also for \(a<0\). The least positive
+integer \(d\) clearing the denominators of \(J\) is odd, since \(J\)
+is locally the unit ideal at two. Then \(B=dJ\subseteq R\) has odd
+index, and coprimality gives
+\[
+ d\,2^{-k}I=\pi^r B=B\cap\pi^r R .
+\]
+Scale the target by \(d\,2^{-k}\) as well. These operations have
+polynomial bit cost by the determinant bound and \(r<n\).
+The widths of \(B\) equal those of \(J\) by invariance under common
+scaling, so Corollary~\ref{cor:basis-trellis-ideal} gives the stated bound.
+
+Modulo \(2R=\pi^nR\), the second membership condition requires the
+coefficient parity word to lie in the repeated-root cyclic code
+\cite{massey}
+\[
+ C_{N,s}=(1+X)^s\F_2[X]/(X^N+1),\qquad N=n,\quad s=r .
+\]
+Build the basis trellis of \(B\) from Section~\ref{sec:basis-trellis}.
+For each pair of states at a one-coordinate interval its allowed
+integer coefficients form either the empty set or \(v_0+m\Z\).
+Here \(m\) divides the odd index \([R:B]\). Splitting the progression
+by parity gives two progressions of step \(2m\).
+Store for each parity the least squared distance to the scaled target
+coordinate and an attaining coefficient, found by rounding. For SVP
+use target zero and distinguish zero and nonzero coefficients. If a
+progression contains zero, its cheapest nonzero lift has magnitude
+\(2m\).
+
+For length \(N=2h\), write the parity polynomial as
+\(u+X^h v=(u+v)+(1+X)^h v\), with \(\deg u,\deg v<h\).
+If \(s\le h\), membership is equivalent to \(u+v\in C_{h,s}\).
+If \(s>h\), divisibility by \((1+X)^h\) first forces \(u+v=0\).
+Membership is then equivalent to \(u=v\) and \(v\in C_{h,s-h}\).
+These relations
+pair indices \(j,j+h\), which are adjacent in bit-reversed order.
+After pairing, the surviving labels \(j\) are in bit-reversed order
+for length \(h\), so the rule applies recursively to adjacent intervals.
+
+For each merged interval keep a table indexed by its two outer trellis
+states and its surviving bit \(b\). Minimize the sum of the two child
+costs over their common intermediate state and their bits \(b_1,b_2\).
+For \(s\le h\) require \(b_1+b_2=b\) in \(\F_2\), and for \(s>h\)
+require \(b_1=b_2=b\). For SVP carry the logical OR of the child
+nonzero flags. Compatible child paths concatenate, and every admissible
+parent path splits into such children. The table therefore records the
+exact least cost for its labels. At length one allow either bit for
+\(C_{1,0}\) and only zero for \(C_{1,1}\). Require both outer trellis
+states to be zero and, for SVP, the flag to be true. Trace back the
+attaining choices and multiply the resulting word by \(2^k/d\).
+
+The binary recursion with per-position costs is classical
+\cite{salagean,lauder}. Here an interval also carries the two boundary
+states for the odd ideal, which is what allows the two constraints
+to be enforced on the same word.
+
+There are \(n-1\) joins, each examining at most \(W^3\) triples of
+states and constantly many bit and flag choices. The leaf tables take
+\(O(nW^2)\) pair tests. The periods divide \([R:B]\) before splitting
+by parity, so periods, rounded lifts and accumulated rational costs
+have polynomial bit length as in Theorem~\ref{thm:basis-trellis}.
+\end{proof}

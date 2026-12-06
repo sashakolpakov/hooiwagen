@@ -1,0 +1,105 @@
+\section{Shortest vectors when the modulus shares factors with the base}
+\label{sec:digit-filtration}
+
+Let \(b,q\ge2\), \(n,r\ge1\), and let \(A\) be any \(r\)-by-\(r\)
+integer matrix. For a symbol \(z=(x,e)\in\Z^{2r}\) set
+\(\phi(z)=e-Ax\) and \(D_s=\{z:\phi(z)\equiv0\pmod s\}\).
+The word lattice \(\Lambda\) consists of the strings \((z_0,\ldots,z_{n-1})\)
+satisfying \(\sum_{i<n}b^i\phi(z_i)\equiv0\pmod q\), with squared
+norm \(\sum_i\|z_i\|^2\). Write \(\lambda_1\) for Euclidean length.
+Define
+\[
+ q_i=\frac{q}{\gcd(q,b^i)},\qquad d_i=\gcd(q_i,b),\qquad
+ g=d_{n-1},\qquad c=q_n=\frac{q_{n-1}}{g}.
+\]
+The recursion \(q_{i+1}=q_i/d_i\) computes these quantities by gcds.
+
+\begin{theorem}\label{thm:digit-filtration}
+Put \(\lambda=\lambda_1(D_g)\) and \(R=\lambda_1(D_{gc})\). Then
+\[
+           \lambda\le\lambda_1(\Lambda)\le R\le c\lambda.
+\]
+If \(q\mid b^n\), equality holds throughout, and every shortest word
+has exactly one nonzero symbol. For general \(q\) a shortest word can
+be found deterministically in
+\[
+         (2n(2+c))^{O(r(1+c^2))}\poly(\beta)
+\]
+bit operations for explicit input length \(\beta\), including the word
+length. This is polynomial for bounded \(r,c\), and quasipolynomial
+if both \(r\) and \(c\) are polylogarithmic in \(\beta\).
+\end{theorem}
+
+\begin{proof}
+If \(i\) is the first nonzero site of a feasible word, cancellation of
+\(b^i\) gives \(\phi(z_i)+b\sum_{j>i}b^{j-i-1}\phi(z_j)\equiv0\pmod{q_i}\).
+Thus \(z_i\in D_{d_i}\subseteq D_g\), since \(q_{n-1}\mid q_i\) implies
+\(g\mid d_i\). This proves the lower bound. A word supported at the
+last site is feasible precisely when that symbol lies in \(D_{q_{n-1}}=D_{gc}\).
+Also \(cD_g\subseteq D_{gc}\), proving both upper bounds. If \(c=1\),
+the first nonzero symbol alone already costs at least the attained
+squared minimum \(\lambda^2\), so all its companions must vanish.
+For \(n=1\) the word lattice itself is \(D_q\).
+
+For the algorithm, compute \(\lambda\) and a last-site incumbent of
+length \(R\) by exact SVP in dimension \(2r\). A basis for \(D_s\) is
+given by the columns of \(\left(\begin{smallmatrix}I&0\\A&sI\end{smallmatrix}\right)\).
+At a prefix ending just before site \(i\), store a residual
+\(t_i\bmod q_i\) so the remaining condition reads
+\(\sum_{j\ge i}b^{j-i}\phi(z_j)\equiv t_i\pmod{q_i}\), starting with
+\(t_0=0\). At \(i<n-1\), a symbol admits a completion exactly when
+\(\phi(z_i)\equiv t_i\pmod{d_i}\). Indeed the next residual is
+\[
+ t_{i+1}\equiv (b/d_i)^{-1}(t_i-\phi(z_i))/d_i\pmod{q_{i+1}}.
+\]
+The inverse exists as \(\gcd(b/d_i,q_{i+1})=1\); modulus one gives
+the zero residual. Surjectivity of \(\phi\) supplies a completion at
+the next site. At the last site require \(\phi(z_i)\equiv t_i\pmod{q_i}\).
+Thus at every step the possible symbols form an explicitly known
+translate of a lattice \(D_s\subseteq D_g\).
+
+Choose a closest symbol to zero in each such translate as its default,
+breaking ties deterministically. Any different symbol \(z\) satisfies
+\(2\|z\|\ge\|z-z_{\rm default}\|\ge\lambda\). A word of norm at most
+\(R\) can therefore deviate from its successive defaults at most
+\(K=\lfloor4R^2/\lambda^2\rfloor\le4c^2\) times. All possible symbols
+of norm at most \(R\) can be listed without scanning the modulus.
+For \(k=2c+1\), split the translate of \(D_s\) into its \(k^{2r}\)
+classes modulo \(kD_s\), using coefficient residues in the displayed
+basis. Distinct points of a class are at distance at least
+\(k\lambda>2R\). If a class meets the ball, its point there is the
+unique closest to zero in that class. One exact CVP per class lists
+every point in the ball by retaining the answers through radius \(R\).
+
+Branch on this list, dropping prefixes of squared norm above \(R^2\)
+or with more than \(K\) deviations. An empty list ends the branch;
+otherwise its closest symbol serves as default. Retain the least
+nonzero complete word. Every shortest word survives. A prefix is
+determined by its length, its deviation positions, and the candidate
+index at each deviation. There are at most
+\((n+1)\sum_{j\le\min(n,K)}\binom nj(k^{2r})^j\) such prefixes.
+Each local SVP or CVP costs \(2^{O(r)}\poly(\beta)\) bit operations
+\cite{mv}; the bases, bounded residues and partial squared norms have
+polynomial bit length. The prefix count and listing cost give the
+claimed bound. For a sharper input-dependent bound the same proof
+uses \(k=1+\lfloor2R/\lambda\rfloor\) and the displayed \(K\).
+\end{proof}
+
+For \(q=b^n\) the exact answer is \(\lambda_1(D_b)\), even for a
+base supplied in binary. For \(q=3b^n\) with \(3\nmid b\), one has
+\(g=b\) and \(c=3\), so fixed-rank SVP still takes polynomial time.
+Several sites can now be necessary. Take \(b=4,n=2,q=48,r=1,A=5\).
+Here \(\lambda_1(D_4)^2=2\) and \(\lambda_1(D_{12})^2=8\):
+in the second lattice the least absolute second coordinates for first
+coordinate \(0,\pm1,\pm2\) are respectively \(12\) (excluding zero),
+\(5\), and \(2\).
+The word \(((1,1),(0,1))\) has squared norm three and syndrome
+\(-4+4=0\). A word of squared norm two would use only its first
+nonzero site by the lower bound, but every one-site word belongs
+there to \(D_{48}\) or \(D_{12}\). Thus the exact squared minimum is three.
+When \(\gcd(q,b)=1\), all the intermediate local lattices are
+\(D_1=\Z^{2r}\), and \(c=q\). In particular for moduli dividing
+\(b^n+1\), divisibility of prefix evaluations alone gives no local
+restriction. The input-dependent length ratio can still be small,
+for example when \(A=I\) and a last-site symbol \((x,x)\) has
+length \(\sqrt2\) for a unit coordinate vector \(x\).

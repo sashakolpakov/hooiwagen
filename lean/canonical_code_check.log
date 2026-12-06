@@ -1,0 +1,19 @@
+Checking CanonicalCode.lean
+
+Checking CanonicalCodeAudit.lean
+'Rumor.CanonicalCode.scalar_commutes' depends on axioms: [propext, Quot.sound]
+'Rumor.CanonicalCode.pi_scalar' depends on axioms: [propext, Quot.sound]
+'Rumor.CanonicalCode.scalar_pi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rumor.CanonicalCode.inverse_half_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rumor.CanonicalCode.scalar_injective' depends on axioms: [propext, Quot.sound]
+'Rumor.CanonicalCode.pi_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rumor.CanonicalCode.power_mem' depends on axioms: [propext, Quot.sound]
+'Rumor.CanonicalCode.scalar_mem' depends on axioms: [propext, Quot.sound]
+'Rumor.CanonicalCode.pi_mem' depends on axioms: [propext, Quot.sound]
+'Rumor.CanonicalCode.scalar_coset_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rumor.CanonicalCode.kernel_gap_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rumor.CanonicalCode.allOdd_iff_double_coset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rumor.CanonicalCode.double_injective' depends on axioms: [propext, Quot.sound]
+'Rumor.CanonicalCode.odd_code_restoration' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rumor.CanonicalCode.odd_code_decision' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rumor.CanonicalCode.coefficient_inverse_half' depends on axioms: [propext, Classical.choice, Quot.sound]

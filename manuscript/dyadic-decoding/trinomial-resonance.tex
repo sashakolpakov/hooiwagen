@@ -1,0 +1,66 @@
+\subsection{A trinomial with large shortest multipliers}
+\label{sec:trinomial-resonance}
+
+In \(R=\Z[\zeta_{2n}]\), retain the Euclidean coefficient norm. The
+following family quantifies how small a trinomial can be at one conjugate
+pair and what this forces on every minimizing multiplier.
+
+\begin{proposition}\label{prop:trinomial-resonance}
+For every dyadic \(n\ge8\), put \(H=n^{10n}\) and let \(b\) be the odd
+integer nearest to \(2H\cos(\pi/n)\). The three coefficients of
+\[
+                  g=H-b\zeta_{2n}+H\zeta_{2n}^{\,2}
+\]
+are primitive, have \(O(n\log n)\) bits, and satisfy the strict triangle
+inequalities. If \(gx\) is a shortest nonzero vector of \(gR\), then
+at least \(n-1\) coefficients of \(x\) are nonzero and
+\(\|x\|_\infty\ge n^{8(n-2)-1}\).
+Furthermore, if \(F\in R\setminus\{0\}\) and
+\(|\sigma(F)|\le L|\sigma(g)|/H\) at every embedding, then
+\(L\ge n^{20}/5\).
+\end{proposition}
+
+\begin{proof}
+Write \(z=\exp(i\pi/n)\), \(f=g/H\), and
+\(p_0(X)=(X-z)(X-\bar z)\). On the unit circle the values of
+\(1-(b/H)X+X^2\) differ from \(p_0(X)\) by at most \(H^{-1}\).
+In particular \(H<b<2H\), since \(2-2\cos(\pi/n)\ge4/n^2\)
+and \(n\ge8\). As \(H\) is a power of two and \(b\) is odd, the
+coefficients are coprime. The nearest odd integer can also be found by
+real algebraic comparisons using the largest conjugate of \(z+\bar z\).
+
+On the pair \(z,\bar z\) the values of \(f\) have magnitude at most
+\(H^{-1}\). Every other root of \(X^n+1\) is at distance at least
+\(2\sin(\pi/n)\ge4/n\) from each member of this pair. Thus all the
+other conjugates of \(f\) have magnitude at least \(n^{-2}\); all its
+conjugates have magnitude at most five. It follows that
+\(|N(f)|\le 5^n H^{-2}\). Taking norms in the asserted filter inequality
+gives \(1\le |N(F)|\le L^n |N(f)|\), proving the bound on \(L\).
+
+The coefficient lattice \(fR\) has covolume \(|N(f)|\).
+Minkowski's theorem for a centered cube gives
+\(\|fx\|\le\sqrt n\,|N(f)|^{1/n}\le5\sqrt n\,H^{-2/n}\) for every
+shortest multiplier \(x\). For an embedding outside the distinguished
+pair, Cauchy--Schwarz gives
+\[
+   |\sigma(x)|\le n^2|\sigma(fx)|
+           \le n^{5/2}\|fx\|
+           \le 5n^3 H^{-2/n}\le n^{-16}.
+\]
+Because \(x\) is a nonzero algebraic integer and the two remaining
+conjugates have equal magnitude, \(|x(z)|\ge n^{8(n-2)}\).
+The coefficient bound follows from \(|x(z)|\le n\|x\|_\infty\).
+
+Let \(w\) be the orthogonal projection of the coefficient vector \(x\)
+onto the two real Fourier modes of the distinguished conjugate pair.
+Parseval's identity and the lower bound on the other conjugates of \(f\)
+give \(\|x-w\|\le n^2\|fx\|\le \varepsilon\), where
+\(\varepsilon=5n^{5/2}H^{-2/n}\).
+Write \(w_j=a\cos(j\pi/n)+c\sin(j\pi/n)\).
+If \(x_i=x_j=0\) at two distinct positions, then
+\(|w_i|,|w_j|\le\varepsilon\). The determinant of these two equations
+in \(a,c\) has magnitude \(|\sin((j-i)\pi/n)|\ge2/n\).
+Consequently \(|a|,|c|\le n\varepsilon\) and
+\(\|x\|_\infty\le(2n+1)\varepsilon<1\), contrary to integrality and
+\(x\ne0\). Thus at most one coefficient can vanish.
+\end{proof}

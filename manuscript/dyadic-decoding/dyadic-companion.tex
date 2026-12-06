@@ -1,0 +1,303 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amsthm,mathtools}
+\usepackage{newpxtext,newpxmath}
+\usepackage{microtype,booktabs,array}
+\usepackage[dvipsnames]{xcolor}
+\usepackage[colorlinks=true,linkcolor=MidnightBlue,citecolor=MidnightBlue,urlcolor=MidnightBlue]{hyperref}
+\usepackage{enumitem}
+\setlist{topsep=5pt,itemsep=3pt}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\F}{\mathbb F}
+\newcommand{\R}{\mathbb R}
+\newcommand{\N}{\mathrm N}
+\DeclareMathOperator{\Tr}{Tr}
+\DeclareMathOperator{\ord}{ord}
+\DeclareMathOperator{\gm}{GM}
+\DeclareMathOperator{\poly}{poly}
+\hypersetup{pdftitle={Reference theory for exact lattice decoding},pdfsubject={Subfield descent, module lattices and self-dual codes in power-of-two cyclotomic rings}}
+\title{\bfseries Reference theory for exact lattice decoding}
+\author{}
+\date{\small Manuscript \(\cdot\) 5 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+We collect the decoding theory for power gadgets and dyadic cyclotomic
+ideals. A single power gadget has a polynomial-time exact decoder at
+every fixed base and standard digit length. Two strings coupled by a
+unit already give NP-complete closest-vector decision at base two.
+For shortest vectors we give algorithms controlled by the relation
+between base and modulus or by the height of the multiplier. At
+variable base, coupled digit systems can represent every invariant
+shortest-vector instance of fixed ring rank. For a uniform multiplier
+in a negacyclic graph modulo an integer \(Q\), we identify the entire
+shortest shell with exponentially high probability for
+\(Q\le(1-\epsilon)n/(\pi\mathrm e)\). The ideal chapters derive
+a running-time estimate directly from the input basis. For supplied
+principal generators, two nonzero coefficients admit a polynomial
+closest-vector algorithm. Three coefficients of fixed size suffice for
+NP-completeness. For every trinomial of quasipolynomial primitive
+height we give a deterministic quasipolynomial shortest-vector algorithm.
+A dominant coefficient gives polynomial time in arbitrary support size.
+We also recognize hidden rank-one coefficient bases in quantum
+quasipolynomial time whenever the squared-metric condition number in
+one such basis is at most a fixed constant below \(17+12\sqrt2\).
+How do small subfields, Galois symmetries and code structure affect
+exact Euclidean decoding in power-of-two cyclotomic rings? We give
+the ideal-basis decoder and extend it to hidden subfield metrics,
+odd-prime congruences in modules, and graphs defined by two complementary
+slopes. At fixed module rank the running time depends on the index of
+the submodule recovered from a semilinear isometry. Finding that isometry
+uses a bounded-error quantum algorithm. For self-dual negacyclic codes
+we characterize the ideal classes that admit coordinate rounding and
+determine the Euclidean minima of all 65,536 length-32 codes modulo 193.
+A denominator estimate identifies shortest vectors that persist after
+deleting checks. For the exact shortest-vector problem at fixed ring
+rank and bounded numerical minimum, an explicit construction reduces
+the input to an even unimodular lattice at a larger dyadic conductor.
+\end{abstract}
+\tableofcontents
+
+\section{Which part of the index matters?}\label{sec:intro}
+The full paper \emph{Small Carries, Large Moduli} gives exact decoding
+algorithms for two families and shows how coupling two easy digit strings
+can make the closest-vector problem hard. This reference also develops
+the changes of coordinates, extensions to modules, self-dual code
+classification and restrictions on uniform decoding. Definitions and
+proofs for the two main families are included here.
+The two focused papers are research announcements; this reference and
+the full paper are the proof-bearing versions. Here we also develop
+results beyond the announcements and identify the remaining open problems.
+
+Consider an integer vector \(x=(x_0,\ldots,x_{n-1})\) subject to a few
+congruences. Given a target \(t\), we seek an admissible vector minimizing
+\(\sum_i(x_i-t_i)^2\). For a single congruence modulo \(p\), one can read
+the coordinates in order and remember the least cost for each partial sum
+modulo \(p\). In a number field even one prime ideal can impose many such
+equations. Remembering their joint sum can require exponentially many
+states. We ask when most of those equations can be finished and forgotten early.
+
+For a power of two \(n\ge2\), put
+\[
+   K=\Q(\zeta),\qquad R=\Z[\zeta]=\Z[X]/(X^n+1),\qquad
+   \zeta=e^{\pi i/n}.
+\]
+Multiplication by \(\zeta\) shifts the coefficients and changes the sign
+of the coefficient that wraps around. A nonzero integral ideal is a full
+sublattice of \(\Z^n\) closed under this shift. A fractional ideal is
+a rational multiple of an integral one. Write
+\[
+   q_0(x)=\sum_{i=0}^{n-1}x_i^2
+          =\frac1n\Tr_{K/\Q}(x\bar x),
+   \qquad x=\sum_{i=0}^{n-1}x_i\zeta^i .
+\]
+Indeed, the trace of \(\zeta^{i-j}\) is zero for \(0<|i-j|<n\),
+by summing over the odd powers of \(\zeta\). Thus the Euclidean metric
+of the coefficients is the normalized metric coming from all complex
+embeddings. We use squared distances throughout. The \emph{closest
+vector problem} (CVP) asks for one lattice point minimizing
+\(q_0(x-t)\). The \emph{shortest vector problem} (SVP) asks for one
+nonzero point minimizing \(q_0(x)\).
+
+Every nonzero fractional ideal has a unique factorization
+\(I=\prod_P P^{e_P}\) with integer exponents of finite support. Write
+\(p(P)\) for the rational prime in \(P\) and set
+\[
+              M(I)=\prod_P p(P)^{|e_P|}.
+\]
+If \(P\) has residue field of size \(p^f\), its ordinary ideal norm
+\(\N(P)=[R:P]\) is \(p^f\). Its contribution to \(M(P)\) is \(p\).
+Two different prime ideals over the same \(p\) each make their own
+contribution.
+
+\begin{theorem}\label{thm:main}
+Given a fractional \(R\)-ideal \(I\) in power-basis coordinates, exact
+SVP and CVP for any rational target can be solved deterministically in
+\(M(I)^{O(1)}\poly(n,\beta)\) bit operations, where \(\beta\) is the
+binary input length, including the target. An ideal basis suffices.
+The direct recurrence uses \(O(nM(I)^3)\) transitions after local
+setup. For one vector an implementation from the basis alone takes
+\(nM(I)^2\poly(n,\beta)\) bit operations and requires no ideal factorization.
+The power of the unique prime above two can also be treated separately.
+Writing \(M_{\rm odd}(I)=\prod_{P\nmid2}p(P)^{|e_P|}\), there is a
+factorization-free bound of \(O(nM_{\rm odd}(I)^6)\poly(n,\beta)\).
+\end{theorem}
+
+In particular every prime ideal over a polynomial-size rational prime,
+and its inverse, admits polynomial-time decoding. The same conclusion
+holds for any fixed number of such factors with either sign.
+An arbitrary signed power of the prime above two can accompany these
+odd factors. For \(O(\log n)\) odd factors above polynomial-size rational primes, counted with multiplicity, the time is
+\(2^{O((\log n)^2)}\poly(\beta)\). These bounds concern the numerical
+value of the rational prime. A prime given in \(n\) bits can still make
+the algorithm exponential. Section~\ref{sec:hidden} gives a recognition
+theorem when the input supplies the action of \(\zeta\) and a Gram matrix.
+
+\paragraph{A product for which a common descent stops.}
+In degree \(n\ge4\), take the unique prime \(P_2=(1-\zeta)\) above two
+and either prime \(P_3\) above three. The ideal \(P_2P_3\) has
+\[
+                     M=6,\qquad [R:P_2P_3]=2\cdot3^{n/2}.
+\]
+It cannot be extended from any proper subfield \(E\) of \(K\).
+Indeed, two is totally ramified, so the exponent of \(P_2\) in any
+ideal extended from \(E\) is divisible by \([K:E]\). Its exponent
+here is one. Yet testing \(P_2\) membership uses just one parity bit.
+At \(3\) the coefficients fall into groups of four, each governed by a
+single equation in the nine-element field. Read a whole group before
+starting another. The decoder now remembers one parity and one of nine
+sums, even though the index grows exponentially. Section~\ref{sec:experiments}
+implements this observation through degree 1024. This particular product
+also admits a direct rounding decoder because it is similar to the even-sum
+lattice, as we show there. An all-odd family in the same section rules out
+similarity to any ideal extended from a proper subfield.
+The general theorem
+explains how to order the coefficients when several primes each demand
+a different grouping, and how to account for negative exponents.
+
+The shortest route to the theorem is to read Sections~\ref{sec:descent}
+and~\ref{sec:basis-trellis}, then Section~\ref{sec:ramified} for arbitrary
+powers of the ramified prime. The first identifies the small equations
+imposed by each prime. The second counts the partial sums that can be
+completed and constructs them directly from a basis.
+Appendix~\ref{sec:decoder} gives the explicit recurrence on prime
+factors, including how to enumerate every tied optimum.
+
+\paragraph{A second way to recognize a small problem.}
+Suppose that removing a signed product of odd prime ideals of cost at
+most \(X\) leaves a lattice with a symmetry over a standard subfield of
+degree \(d\). The symmetry may move the written ideal if multiplication
+by a field element brings it back isometrically.
+Theorem~\ref{thm:block-descent} detects this condition from the Gram
+matrix and the cyclotomic action. It solves exact SVP and CVP on the
+original lattice in \(2^{O(d)} X^{O(1)}\poly(n,\beta)\) time. The
+residue degrees of the removed primes and the exponent above two can
+all grow with \(n\). Thus \(d,\log X=O(\log^2 n)\) suffice for
+quasipolynomial time even with a nonconstant invariant metric.
+
+\paragraph{Relation to earlier work.}
+Pan, Xu, Wadleigh and Cheng give orthogonal subfield descent for a
+single prime and for general ideals. Their Theorems~5 and~6 concern
+SVP, and Remarks~4 and~6 expressly include CVP \cite{pan}. Their second
+algorithm seeks a single field from which the input ideal extends.
+Porter, Mendelsohn and Ling also develop common-subfield algorithms for
+products and modules \cite{porter}. Boudgoust, Gachon and Pellet-Mary
+use the automorphisms stabilizing an ideal and apply their criterion
+to partial Fourier recovery \cite{bgp}. In our all-odd example a single
+prime factor over a completely split rational prime forces the
+stabilizer of the product to be trivial. We give an elementary derivation
+of the dyadic prime decomposition in Section~\ref{sec:descent}. It
+uses the order of \(p\) modulo powers of two and groups the power-basis
+coefficients by residue class. In the fixed small degrees of earlier
+work, exact lattice algorithms already give polynomial dependence on
+\(\log p\). Explicit shortest-length formulas for further congruence
+classes appear in Cui, Li and Zhuang \cite{cui}.
+
+The minimum-cost update and the description of a lattice by its possible
+states at a cut are classical \cite{wolf,forney}.
+Section~\ref{sec:basis-trellis} runs the
+algorithm directly from a lattice basis. Integer linear algebra
+builds only the states that can be completed. One-dimensional squared
+distance transforms \cite{distance} then evaluate the coefficient
+choices on each cyclic subgroup. Our contribution is the bound for the number of
+states when the ideals use different subfields. It covers quotients as
+well as products, even when no common proper subfield works.
+
+The binary codes used at the ramified prime are repeated-root cyclic
+codes \cite{massey}. Soft-decision decoding for these codes and linear-time
+minimum-distance decoding appear in \cite{lauder,salagean}.
+Section~\ref{sec:ramified} couples their binary recursion to the two
+boundary states of an odd-ideal trellis. Section~\ref{sec:module-orbits}
+uses Frobenius orbits to bound the number of states in higher rank.
+Section~\ref{sec:fixed-rank} uses a semilinear isometry and the index
+of the submodule it supplies. In rank one, the recognition step uses
+the prescribed-generator algorithm over CM-orders \cite{lenstra}.
+Examples of modular ideal lattices with similarities induced by Galois
+automorphisms appear in
+\href{https://doi.org/10.1016/j.jnt.2004.10.005}{Bayer-Fluckiger and Suarez, Section~5}.
+Appendix~\ref{sec:graph} treats graph lattices with public multipliers,
+including complementary slopes in Section~\ref{sec:slope-graphs}.
+
+Section~\ref{sec:jacobi} gives a second use of elementary arithmetic.
+There, reduction of a character sum modulo the stated primes and a norm
+count give just the piece of the classical Jacobi ideal factorization we
+need. Earlier connections between Jacobi sums, ideal generators and
+short vectors include \cite{buhler,bernard}. The magnitude identity is
+classical \cite{conrad}. Mih\u ailescu already identifies Jacobi sums as shortest
+vectors of their ideals \cite[Section~5.1]{mihailescu}. Bernard and
+Ku\v cera give many binary half-sets with explicit Jacobi generators
+\cite{stickelberger}. Tal already uses the prescribed-generator algorithm
+to reconstruct Jacobi sums up to a root of unity \cite{tal}. For our
+rounding problem that ambiguity has no effect. After any \(s\) deletions from the designated half-set, the same \(2n\)
+shortest vectors persist whenever \(p^s<1.23^n\). This last conclusion
+requires a further inequality for denominators.
+
+Prime ideals and their inverses occur in worst-case-to-average-case
+research on ideal lattices. The bounds on the absolute ideal norm in
+that literature can reach \(n^{O(n)}\) \cite{felderhoff}. Such a range
+can contain fully split primes of exponential size, whereas our
+polynomial-time result covers every prime over polynomial-size \(p\).
+This identifies instances inside the studied family. A probability
+statement about a particular key sampler would require an analysis of
+that sampler. For comparison, Liu, Feng and Pan prove NP-completeness
+of unrestricted exact decision-CVP even for principal ideals of these
+same rings in the coefficient metric \cite{liu}.
+
+\input{descent}
+\input{basis-trellis}
+\input{ramified}
+\paragraph{Allowing a common ideal from a smaller field.}
+For the next theorem write \(E=\Q(\zeta^{n/d})\) and \(\pi=1-\zeta\).
+\input{ideal-product}
+\input{block-profile}
+\input{ideal-evidence}
+\input{coordinates}
+\input{block-descent}
+\input{module-orbits}
+\input{fixed-rank}
+\input{shells}
+\input{selfdual}
+\input{examples}
+\input{reciprocal-lee}
+\input{limits}
+\input{native-principal-index}
+\input{primal-dual-products}
+\input{projection-enumeration}
+\input{binomial-charts}
+\input{voronoi-width}
+\input{width-one-reduction}
+\input{reference-gadgets}
+\input{three-shifts}
+\input{trinomial-svp}
+\input{dominant-svp}
+\input{trinomial-placements}
+\input{hidden-filters}
+\input{trinomial-resonance}
+\input{hidden-window}
+\input{unimodular-lift}
+\input{unimodular-general}
+\input{unimodular-cap}
+\input{../power-gadget/sparse-multiplier}
+\input{digit-pair-decoder}
+\input{digit-filtration}
+\input{digit-graph}
+\input{native-digit-slopes}
+\input{uniform-graph}
+\input{uniform-module-checks}
+\input{uniform-binary}
+\appendix
+\input{decoder}
+\input{graphs}
+\input{slope-graphs}
+\input{certificate}
+\input{references}
+\end{document}

@@ -1,0 +1,56 @@
+\section{The congruence as a family of hyperplanes}
+For an integer \(b\ge2\) set \(\g=(1,b,\ldots,b^{n-1})\). A power gadget represents residues modulo \(q\) by integer vectors. A residue usually has many representations. At \(t=0\) one may want the shortest representation. More generally, \(t\) specifies the point to which the representation should be as close as possible. Write
+\[
+   L_s=\{x\in\Z^n:\ip{\g}{x}\equiv s\pmod q\}.
+\]
+The zero residue gives the parity-check power-gadget lattice. The other residues give its translates. We use ordinary squared Euclidean distance. The arithmetic counts include exact comparisons and integer rounding. Targets are rational for bit-complexity statements.
+
+Power gadgets and their direct sums are standard in lattice cryptography \cite{mp,gmp}. Micciancio gives an \(O(n)\) exact nearest-point algorithm for the parity-check gadget when \(q=b^n\), and asks whether polynomial or linear time extends to arbitrary moduli \cite[Theorem 4.3 and Section 8]{mic}. Earlier arbitrary-modulus gadget methods include bounded-distance decoding and sampling \cite{gmp}. The result below answers the polynomial-time question for the parity-check lattice at every fixed base and its standard digit length. We also give the dependence on a variable base and on a freely chosen dimension. Computing a closest point in its dual, also called the generator gadget up to scaling, is a separate problem.
+
+\begin{theorem}\label{thm:scalar}
+Let \(q,b\ge2\) and \(n\ge1\). Put \(S=\|\g\|^2=(b^{2n}-1)/(b^2-1)\). An exact closest vector to \(t\) in \(L_s\), its squared distance and the number of ties can be found deterministically in
+\[
+ O\!\left(n\left[1+\frac{(b+1)\sqrt{nS}}{q}\right]\right)
+\]
+arithmetic operations. For \(q\ge b^{n-1}\) this is \(O(bn^{3/2})\). All intermediate numbers have polynomial bit length for rational input. An exact shortest nonzero vector of \(L_0\) and the number of shortest vectors take \(O(n[1+\sqrt{(b^2+1)S}/q])\) operations, hence \(O(bn)\) when \(q\ge b^{n-1}\).
+\end{theorem}
+
+The dependence on the numerical base matters if it is an input. At standard length the bound is polynomial for polynomial-size \(b\) and quasipolynomial for quasipolynomial-size \(b\). At \(q=b^n\) the earlier linear-time algorithm gives the better bound. For a much longer gadget at a fixed modulus, the layer count can grow. The algorithm permits even and composite moduli.
+
+\paragraph{Solving one equality.}
+Fix \(M\equiv s\bmod q\) and suppose \(n\ge2\). Let \(E\) have columns \(b e_j-e_{j+1}\) for \(0\le j<n-1\), where \(e_j\) denotes a coordinate vector. Then
+\[
+       \{x\in\Z^n:\ip{\g}{x}=M\}=M e_0+E\Z^{n-1}.
+\]
+The columns have zero evaluation and are independent. Starting at the last coordinate of a zero-evaluation word, subtract integer multiples of the columns to eliminate all but the first coordinate, which must then be zero. The continuous projection of \(t\) onto this hyperplane is
+\[
+              y=t+\frac{M-\ip{\g}{t}}{S}\,\g .
+\]
+Solve \(Ec=y-Me_0\) from the last coordinate backwards. This gives a center for the search in each integer coordinate.
+
+\begin{lemma}\label{lem:box}
+For every closest point \(M e_0+Ez\) in the layer,
+\[
+           |z_j-c_j|\le \frac{b^2+1}{2(b-1)^2}\le\frac52
+                     \qquad(0\le j<n-1).
+\]
+\end{lemma}
+\begin{proof}
+The term of the squared distance that varies with \(z\) is \((z-c)^{\mathsf T}G(z-c)\), where \(G=E^{\mathsf T}E\) has diagonal \(b^2+1\) and two neighboring diagonals \(-b\). Comparing \(z\) with \(z+e_j\) and \(z-e_j\) gives \(|(G(z-c))_j|\le(b^2+1)/2\). At a coordinate maximizing \(|z_j-c_j|\), the diagonal exceeds the sum of the absolute off-diagonal entries by at least \((b-1)^2\). This gives the bound.
+\end{proof}
+
+List the at most six integers in each interval. The first coordinate of a candidate word is \(M+bz_0\), its interior coordinates are \(bz_i-z_{i-1}\), and its last is \(-z_{n-2}\). For each value of \(z_i\), keep the least cost of a path ending there by trying the preceding values and adding the squared error in the new coordinate. Finally add the last coordinate's cost. A predecessor at every step returns a witness. Adding multiplicities when costs tie counts every nearest point, since each complete path is a distinct word and the lemma retained every optimum. An interior step has at most 36 transitions.
+
+\paragraph{How many equalities?}
+Choose \(M_0\equiv s\bmod q\) nearest to \(\ip{\g}{t}\), solve this first equality, and let \(B\) be its optimal squared cost. Discard any layer with \((M-\ip{\g}{t})^2>SB\) by orthogonal projection. Rounding the \(n-1\) entries of \(c\) in the first layer gives a bound on \(B\). The matrix \(E\) is the difference of two coordinate embeddings with coefficients \(b\) and \(1\), hence \(\|E\|_2\le b+1\). The normal and in-plane errors are orthogonal, so
+\begin{equation}\label{eq:cover}
+        B\le\frac{q^2}{4S}+\frac{(b+1)^2(n-1)}4 .
+\end{equation}
+Consequently there are at most \(1+\sqrt{1+(b+1)^2(n-1)S/q^2}\) candidate layers, including boundary ties. Price them and choose the best. For \(q\ge b^{n-1}\), \(\sqrt S/q\le b/\sqrt{b^2-1}\). For \(n=1\) ordinary rounding to \(s+q\Z\) suffices.
+
+For shortest vectors the zero layer needs its best nonzero word. With zeros appended to the two ends of \(z\),
+\[
+      \|Ez\|^2=(b-1)^2\|z\|^2+b\sum_{i=0}^{n-1}(z_i-z_{i-1})^2,
+             \qquad z_{-1}=z_{n-1}=0 .
+\]
+The differences of a nonzero word sum to zero and include at least two nonzero integers. Thus the zero-layer minimum is \(b^2+1\), with exactly the \(2(n-1)\) signed columns as minimizers. Use this value for \(B\) and price the other layers at \(t=0\). When \(n=1\) the shortest points are \(\pm q\). This proves the two operation bounds. With rational targets one common denominator suffices. Projection and backward substitution involve powers of \(b\) with \(O(n\log b)\) bits. Starting at \(M_0\), the search can stop in either direction using a comparison of integer squares. Costs and path counts have polynomial bit length.

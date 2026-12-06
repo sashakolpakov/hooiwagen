@@ -1,0 +1,49 @@
+{
+  "local_lean_check_passed": true,
+  "warning_as_error": true,
+  "checked_sources_sha256": {
+    "lean/GibbsCooling.lean": "2fb84dcbd9b482e889b06217915c7141b31e0d8a1b57c233db39579b9193f010",
+    "lean/Audit.lean": "e642fb72e572dedeeed5bd36fe5b07ad302aed6e713b3553d1544fa19f22ca34"
+  },
+  "new_named_theorems": {
+    "Rumor.GibbsCooling.filter_composition": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Rumor.GibbsCooling.filter_minimum_mass": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rumor.GibbsCooling.filter_lower_mass": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rumor.GibbsCooling.filter_lower_mass_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rumor.GibbsCooling.normalized_joint_mass": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rumor.GibbsCooling.stage_probabilities_telescope": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rumor.GibbsCooling.stage_point_lower": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "total_audited_theorems": 184,
+  "full_number_field_and_lattice_instantiation_formalized": false,
+  "published_decoder_executed": false,
+  "metric_dependent_phase_factory_implemented": false,
+  "quasipolynomial_exact_svp_proved": false
+}

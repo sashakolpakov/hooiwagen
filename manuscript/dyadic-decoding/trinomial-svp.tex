@@ -1,0 +1,186 @@
+\section{Exact shortest vectors for trinomials of bounded coefficient height}
+\label{sec:trinomial-svp}
+
+Let \(R=\Z[\zeta]\), where \(\zeta=\zeta_{2n}\) and \(n\) is a power
+of two. Write \(\|x\|\) for the Euclidean norm in the power basis.
+For three rational coefficients their \emph{primitive height} \(H\)
+is the largest absolute coefficient after clearing denominators and
+dividing by the common integer content. These operations scale all
+lengths equally. When the height is fixed independently of the degree,
+one can already enumerate integral ideal words through the squared
+length of the generator. The question here is how to handle growing
+height while allowing the three positions to be arbitrarily far apart.
+
+\begin{theorem}\label{thm:trinomial-svp}
+Given a generator \(g\) of three nonzero terms in distinct coefficient
+positions, an exact shortest vector of \(gR\) can be found
+deterministically in
+\[
+       \exp\!\bigl(O(\log^2(2H)\log^2(2n))\bigr)\operatorname{poly}(\beta)
+\]
+bit operations, where \(\beta\) is the input bit length. In particular
+the time is quasipolynomial for \(\log(2H)=(\log n)^{O(1)}\), without
+restrictions on the three positions. More precisely, if \(A\) is the
+largest coefficient magnitude after primitive normalization, put
+\[
+ k=\min\{j\ge0: \min_\sigma|\sigma(g)|\ge A\,2^{-j}\},
+\]
+using the normalized \(g\). The time is
+\(\exp(O((1+k)\log(2n)+(1+k)^2))\operatorname{poly}(\beta)\). If the largest magnitude
+is at least the sum of the other two, the time is polynomial regardless
+of \(H\).
+\end{theorem}
+
+\begin{proof}
+Multiplying by a signed monomial and absorbing coefficient signs into
+the remaining monomials gives \(g=A+B U+C V\), with \(A\ge B\ge C>0\).
+The signed monomials \(U,V\) act by isometries. The word \(g\) gives the
+squared incumbent \(D=A^2+B^2+C^2\). We search for a nonzero multiplier
+\(x\) with \(\|gx\|^2\le D\). For any \(F\in R\), the pointwise
+bound \(|\sigma(F)|\le b|\sigma(g)|/A\) at all embeddings implies
+\(\|Fx\|\le b\|gx\|/A\) by the Fourier expression for the coefficient
+norm. If \(F\ne0\), a bound \(\|Fx\|^2\le J\) thus gives a finite
+search. List nonzero integral \(y\) of squared norm at most \(J\),
+form \(x=y/F\) in the field, retain the integral \(x\), and compare
+\(\|gx\|^2\). There are at most \((2n+1)^{\lfloor J\rfloor}\)
+candidates, since \(\|y\|_1\le\|y\|^2\).
+
+When \(A\ge B+C\), take \(F=(1+U)^2\), which is nonzero since \(U\)
+is nonconstant. Write \(u=\sigma(U), v=\sigma(V)\). As \(|1+u|\le2\),
+\[
+ \operatorname{Re}\sigma(g)
+ =A-B-C+\tfrac B2|1+u|^2+\tfrac C2|1+v|^2
+ \ \ge\ \tfrac{A+B-C}{4}|1+u|^2
+ \ \ge\ \tfrac A4 |\sigma(F)|.
+\]
+Here \(D\le2A^2\), so \(J=32\) suffices, including the collinear
+boundary \(A=B+C\).
+
+Suppose henceforth \(A<B+C\). The rational number
+\(s=(C^2-A^2-B^2)/(AB)\) lies in \((-2,-1]\).
+The triangle and reverse triangle inequalities give
+\[
+ \left|u+u^{-1}-s\right|
+ =\frac{\big|\,|A+Bu|^2-C^2\big|}{AB}
+ \le \frac{A+B+C}{AB}\,|\sigma(g)|
+ \le 6\,|\sigma(g)|/A ,
+ \tag{*}
+\]
+since \(B>A/2\). To compute \(k\) exactly, use the integral multiplication
+matrix \(G\) of \(g\). Test whether \(4^jG^{\mathsf T}G-A^2I\) is
+positive semidefinite, for increasing \(j\) from zero. This rational
+test is polynomial, for example by the coefficients of the characteristic
+polynomial of the negative of this symmetric matrix. Its eigenvalues
+are real, so its characteristic polynomial has all coefficients
+nonnegative exactly when it has no positive root. Since
+\(|\det G|\ge1\) and every singular value is at most \(3H\),
+\(k=O(n\log(2H))\); computing it takes polynomial bit time.
+
+We construct a finite list of integer polynomials. For each minimizing
+\(x\), at least one polynomial in the list will send \(x\) to a word
+of squared length \(O(1+k)\). The choice may depend on \(x\).
+Put \(t=30(k+1)\) and \(\gamma=2^{-k}\). Starting at
+\(q_{-2}=q_{-1}=0\), build a binary tree of depth \(t\). At step \(j\)
+take the representative \(r\in[-1/2,1/2)\) of
+\(s q_{j-1}-q_{j-2}\) modulo one. Set \(q_j=r+1\) or \(r-1\), with
+respective probabilities \((1-r)/2\) and \((1+r)/2\). The algorithm
+visits both branches. These probabilities give conditional mean zero,
+a bound \(|q_j|\le3/2\), and probability at most \((3/4)^t\) for any
+one path. Form its two polynomials
+\[
+ Q(Z)=\sum_{j=0}^{t-1}q_j Z^j,\qquad
+ P(Z)=\sum_{j=0}^{t-1}(q_j-sq_{j-1}+q_{j-2})Z^j .
+\]
+The coefficients of \(P\) are integers. The product
+\((1-sZ+Z^2)Q\) differs from \(P\) only in the last two terms, with
+coefficients \(q_{t-2}-s q_{t-1}\) and \(q_{t-1}\).
+
+Fix a minimizing \(x\). Conditional mean zero gives
+\(\mathbb E(q_iq_j)=0\) for \(i<j\). Consequently
+\(\mathbb E|Q(u)|^2\le9t/4\) at every point of the unit circle.
+Averaging over embeddings and applying Markov's inequality shows that
+paths of total probability at least one half satisfy
+\(\|Q(U)gx\|^2\le (9t/2)\|gx\|^2\).
+Partition the square of terminal states \((q_{t-2},q_{t-1})\) into at
+most \(16\gamma^{-2}\) boxes of side at most \(\gamma\).
+There are at least \((4/3)^t/2>16\gamma^{-2}\) good paths, so two
+distinct good paths land in one box. Write \(\Delta\) for their
+difference. Their first different step has coefficient difference two
+in absolute value in \(\Delta P\). Thus if
+\([\Q(U):\Q]\ge t\), the integral element \(F=\Delta P(U)\) is nonzero.
+On the unit circle the last two terms of the difference have magnitude
+at most \(4\gamma\) in total. Also
+\(|1-su+u^2|=|u+u^{-1}-s|\). By \((*)\) and
+\(\gamma\|x\|\le\|gx\|/A\),
+\[
+ \|Fx\|\le \frac6A\|\Delta Q(U)gx\|+4\gamma\|x\|
+        \le \bigl(12\sqrt{9t/2}+4\bigr)\|gx\|/A .
+\]
+Since \(D\le3A^2\), the promised squared length follows. Try every
+pair of distinct paths ending in one box, then enumerate integral
+outputs through that bound and divide by \(F\). There are at most
+\(4^t\) pairs. All the rational states have bit length
+\(O(t\log(2H)+\log(2t))\), since their denominators divide successive
+powers of the denominator of \(s\). This branch costs
+\(n^{O(1+k)}\operatorname{poly}(\beta)\).
+
+It remains to handle \([\Q(U):\Q]<t\), where polynomial
+evaluation could give zero. Write \(U=\pm\zeta^a\), \(0<a<n\), and
+put \(m=n/\gcd(n,a)\). Then \(U\) has order \(2m\), its field
+has degree \(m\), and its underlying permutation partitions the
+coefficient positions into cycles of size \(m<t\). In this branch
+the polynomial construction can be skipped. Each coordinate of a multiplier
+through the incumbent has magnitude at most
+\(\sqrt D\,2^k/A\le\sqrt3\,2^k\). Enumerate the resulting integral
+labels on each \(m\)-site block, at most \(2^{O((k+1)m)}\) per block.
+Multiplication by \(V\) permutes the blocks. Within each cycle of
+blocks, a residual block of \(gx\) depends only on its own label and
+the preceding one, with the signs given by the original shifts.
+Fix the first label, minimize the squared residual along the cycle by
+dynamic programming, and include its closing contribution. A flag
+records whether a nonzero label has occurred. A one-block cycle can
+be priced directly. The cycles have additive costs, so the least of
+their nonzero optima is the full minimum. Storing predecessors gives
+a witness. This branch costs \(2^{O((1+k)^2)}\operatorname{poly}(n,\beta)\)
+and applies also when \(t\) exceeds the ambient degree.
+
+Finally we bound \(k\) by the primitive height in the strict triangle
+case. Let \(\eta,\eta^{-1}\) be the roots of \(Z^2-sZ+1\), both on the
+unit circle. They generate a quadratic field. Their absolute
+logarithmic Weil height is at most \(\log H\), since their primitive
+quadratic has leading coefficient at most \(AB\le H^2\).
+Take \(N=2n\). If \(\eta\) is a root of unity, its trace \(s\) is a
+rational integer, hence \(s=-1\). Its order is then three and
+\(|\eta^N-1|=\sqrt3\). Otherwise choose the principal logarithm of
+\(\eta\) and \(l\in\Z\) such that
+\(\Lambda=N\log\eta-2l\log(-1)\) has magnitude at most \(\pi\), with
+\(\log(-1)=i\pi\). This form is nonzero, and \(|2l|\le N+1\).
+The two-logarithm theorem of Baker and W\"ustholz \cite{bakerwustholz}
+gives the explicit weaker bound
+\[
+ \log|\Lambda|>
+  -C_{\rm BW}\,(\log H+\pi)\,\pi\,\log(2N+2),
+ \qquad C_{\rm BW}=18\cdot3!\cdot2^3\cdot64^4\log 8 .
+\]
+Indeed the degree is two, the two logarithmic height parameters may be
+bounded by \(\log H+\pi\) and \(\pi\), and the integer coefficients by
+\(2N+2\). Since \(|\eta^N-1|\ge2|\Lambda|/\pi\), both cases give
+\(|\eta^N-1|\ge\exp[-O(\log(2H)\log(2n))]\).
+For every \(N\)-th root \(u\), the difference of \(N\)-th powers yields
+\(|u-\eta^{\pm1}|\ge|\eta^N-1|/N\). Thus
+\[
+       |u+u^{-1}-s|
+       =|u-\eta|\,|u-\eta^{-1}|
+       \ge (|\eta^N-1|/N)^2 .
+\]
+Combining this with \((*)\) bounds \(k\) by
+\(O(\log(2H)\log(2n))\), as required.
+\end{proof}
+
+In degree eight, \(g=3+2X+2X^2\) has squared length 17. Independent
+exact sphere enumeration gives squared minimum nine, attained by a
+multiplier with five nonzero coefficients. For that word the recurrence
+at depth six gives 64 paths. Direct rational summation gives
+\(\mathbb E\|Q(X)gx\|^2=50571/1024\), and all 64 paths satisfy the
+two-term endpoint identity above. This finite check uses a shorter tree
+than the worst-case bound.

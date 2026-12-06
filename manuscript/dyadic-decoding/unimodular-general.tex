@@ -1,0 +1,134 @@
+\subsection{An even unimodular lift for an arbitrary integral input}
+\label{sec:general-unimodular-lift}
+
+Let \(L\) be a positive definite integral lattice with a specified isometric
+action of \(R=\Z[\zeta_{2n}]\), of field rank \(r\), with \(n\) a power of
+two. Its Euclidean dual \(L^\#\) carries the same scalar action.
+Write \(\mu\) for squared minimum.
+
+\begin{theorem}\label{thm:general-unimodular-lift}
+Given the Gram matrix, scalar action, and an integer
+\(K\ge\mu(L)/\mu(L^\#)\), one can construct an even unimodular lattice
+\(\Lambda\) of ring rank \(16r\) over \(\Z[\zeta_{2nt}]\), where \(t\) is a
+power of two of size \(O(K^2)\). Its squared minimum is \(2\mu(L)\).
+In specified coordinates every shortest vector has one nonzero block
+\(x\otimes e\), where \(x\) is shortest in \(L\) and \(e\) is one of the
+240 roots of \(E_8\). Every such choice in every block occurs.
+In particular the usual theta series
+\(\sum_{z\in\Lambda}\exp(\pi i\tau\langle z,z\rangle)\) has level one,
+weight \(8rnt\), and first positive exponent \(\mu(L)\).
+
+The construction takes expected classical bit time polynomial in \(K\)
+and the input length. It takes deterministic polynomial time with a
+verified factorization of the odd part of the exponent of \(L^\#/L\),
+or with a four-square representation specified below. A quantum factoring algorithm
+can also supply a factorization, verifiable by multiplication and primality
+testing.
+\end{theorem}
+
+\begin{proof}
+Put \(D=L^\#/L\) and let \(d\) be its exponent, computed by Smith normal
+form (take \(d=1\) for the trivial group). Put \(E=E_8\), with
+\(q_E(e)=\langle e,e\rangle/2\), and \(B=L\otimes_{\Z}E\) with the tensor
+product pairing. The lattice \(B\) is even, \(B^\#=L^\#\otimes E\), and
+\(B^\#/B=D\otimes E\), with the root acting on the first factor.
+By Kitaoka's theorem on tensor factors of rank at most 43, the first
+shell of each tensor product consists precisely of products of shortest
+factors \cite{kit}. Scaling the rational form on \(L^\#\) to an integral
+one allows the same theorem there. Thus
+\(\mu(B)=2\mu(L)\) and \(\mu(B^\#)=2\mu(L^\#)\).
+
+We construct a basis of \(E/dE\) in four hyperbolic pairs for the
+\emph{half-norm} \(q_E\). Over an odd modulus \(m\mid d\) with \(d/m\)
+a power of two, use ordinary Euclidean coordinates on \(E\). Its
+half-integral model becomes the standard dot product modulo \(m\), since
+two is invertible. For \(m>1\), choose an integral quaternion of norm
+\(m-1\). Its matrix \(C\) of left multiplication satisfies
+\(C^{\mathsf T}C=-I_4\bmod m\). The columns of
+\[
+   \binom{I_4}{C},\qquad \tfrac12\binom{I_4}{-C}
+\]
+form two totally isotropic bases with identity cross pairing. A
+four-square representation of \(m-1\) is obtainable in unconditional
+expected polynomial bit time \cite{pollackfour}. Alternatively, for
+each supplied prime power \(p^a\Vert m\), compute
+\(u^2+v^2=-1\bmod p\) by the deterministic finite-field algorithm
+\cite[Theorem 6.1]{woestijne}. Some coordinate is nonzero modulo \(p\),
+so its derivative is a unit and successive correction lifts the
+solution modulo \(p^a\). Combine the pairs by the Chinese remainder
+theorem and use the quaternion \((u,v,0,0)\) modulo \(m\). All operations
+in this alternative have deterministic polynomial bit cost.
+
+For \(2^a\Vert d\), \(a\ge1\), use the simple-root matrix with diagonal
+two and entries \(-1\) along the chain \(0,1,\ldots,6\) and the edge
+\(\{2,7\}\). In this basis the four mod-two pairs are given by their
+bit masks, with bit \(i\) giving the coefficient of root \(i\),
+\[
+        (5,9),\quad(18,19),\quad(33,52),\quad(85,253).
+\]
+Substitution in \(q_E(x)=\sum x_i^2-\sum_{\{i,j\}\ {\rm edge}}x_ix_j\)
+verifies zero half-norms and the hyperbolic pairings. Suppose the basis
+matrix \(X\) is correct modulo \(2^j\), with desired bilinear Gram
+\(H\). Replace it by \(X(I+2^jM)\). Writing \(N=HM\bmod2\), the bit
+at place \(j\) in column \(i\)'s half-norm changes by \(N_{ii}\), and
+in the pairing of distinct columns \(i,k\) by \(N_{ik}+N_{ki}\).
+These identities follow by expansion, since \(2j\ge j+1\).
+The diagonal and upper triangle of \(N\) cancel all errors with its
+strict lower triangle zero. As \(H\) is invertible modulo two, this
+lifts to precision \(j+1\). Combine the two bases by the Chinese
+remainder theorem, ordering their columns in corresponding pairs.
+
+The resulting halves \(D_+,D_-\) of \(D\otimes E\) are copies of \(D^4\)
+preserved by the scalar, and each has zero discriminant quadratic form.
+Indeed for a combination \(\sum_i z_i\otimes e_i\), with \(z_i\in L^\#\),
+the half-norm has diagonal terms
+\(\langle z_i,z_i\rangle q_E(e_i)\) and off-diagonal terms
+\(\langle z_i,z_j\rangle\langle e_i,e_j\rangle\) for \(i<j\).
+All input pairings have denominators dividing \(d\). Within one half all
+the displayed \(E\)-coefficients vanish modulo \(d\). The two halves
+pair perfectly with each other by unimodularity of \(E\) and perfectness
+of the discriminant pairing of \(L\).
+
+Use \(t\), the Sidon shifts \(S\), and \(a=\sum_{j\in S}Y^j\) from
+Theorem~\ref{thm:prime-unimodular-lift} for this integer \(K\).
+On \(B^t\) the isometry \(Y\) cycles the blocks and applies
+\(\zeta_{2n}\) on wrapping. Since \(Y^t=\zeta_{2n}\), it defines
+the claimed extended scalar action.
+In two copies of \((B^\#)^t\) take the inverse image of
+\[
+  \{(u-a^*v,\;au+v): u\in D_+^t,\ v\in D_-^t\}.
+\]
+The parameters are recovered from the first plus and second minus
+projection. Hence the subgroup has order \(|B^\#/B|^t\), the square
+root of the order of the ambient discriminant group. Its half-norm is
+zero modulo one because the cross terms sum to
+\(-\langle u,a^*v\rangle+\langle au,v\rangle=0\).
+The index formula therefore gives an even unimodular overlattice
+of \((B^t)^2\), stable under \(Y\). The latter lattice has field rank
+\(16r\), which finite index preserves. Given integer lifts of the
+modular \(E\)-bases, one obtains graph generators from a basis of
+\(L^\#\); Hermite normal form then gives the output basis and scalar
+matrix. The block count is polynomial in \(K\), and all intermediate
+integer linear algebra has polynomial bit cost in the asserted
+parameters.
+
+Every vector through \(2\mu(L)\) occupies at most \(K\) nonzero physical
+blocks because each costs at least \(2\mu(L^\#)\). A nonzero glue
+parameter with support at most \(K\) forces more than \(K\) nonzero
+blocks on the other side by the Sidon support bound of
+Theorem~\ref{thm:prime-unimodular-lift}, applied to the corresponding
+projection. Thus this entire shell lies in \((B^t)^2\), and its shortest
+vectors have exactly one occupied block and the tensor description
+above. To recover \(x\), test the fixed list of roots in a basis of \(E\)
+and divide the tensor along a matching primitive root, using B\'ezout
+on its coordinates. The level and weight now follow from the theta
+transformation law for positive even unimodular lattices
+\cite{weiltheta}.
+\end{proof}
+
+The finite replay \texttt{experiments/unimodular\_hyperbolic.py} tests 15
+moduli including \(64\), \(45\), and \(2^{16}\cdot1009\). It checks the
+entire integral Gram matrix, determinant coprimality, and all 256 Boolean
+half-norm identities per modulus. For \(K=2\) it also checks the two signed
+shifts on all 12,560 words of support one or two over \(\Z/6\Z\) in length
+32. The least output supports are respectively three and four.

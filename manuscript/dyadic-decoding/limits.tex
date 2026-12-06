@@ -1,0 +1,182 @@
+\section{Can a change of coordinates remove a large prime?}\label{sec:limits}
+
+For one split check, a direct decoder has \(p\) possible partial sums.
+Conceivably another basis of Euclidean coordinates could avoid this
+cost. There is an exact answer for the coordinate model of
+Theorem~\ref{thm:basis-trellis}. Allow any lattice \(\Lambda\subset\Q^n\)
+Euclidean-similar to the given lattice, with the ordinary sum of squares
+in its new coordinates, and any order of those coordinates. Write
+\(W_{\min}\) for the smallest attainable peak cut order. The change of
+coordinates can forget the ring action entirely.
+
+\begin{proposition}\label{prop:single-cut}
+Let \(n\ge4\) be a power of two, \(p\equiv1\bmod 2n\) a prime and
+\(P=(p,\zeta-\omega)\) a single evaluation ideal, with \(\omega\)
+of order \(2n\). Then \(W_{\min}(P)=W_{\min}(P^{-1})=p\).
+More generally, a fractional ideal \(J=\prod_j P_j^{e_j}\) supported
+above \(p\) has \(W_{\min}(J)\ge p\) whenever the integers
+\(e_j+e_{-j}\) do not all have the same parity. Here indices are read
+modulo \(2n\).
+\end{proposition}
+
+\begin{proof}
+The elementary divisors of a Gram matrix at \(p\) are the valuations of
+its Smith diagonal entries, after subtracting the valuation of any
+denominator used to make the matrix integral. A lattice basis change
+preserves this multiset. A similarity between two rational lattices
+multiplies all squared lengths by a rational number, as seen by
+evaluating on one nonzero vector. It therefore adds the same integer
+to every Gram valuation.
+
+Suppose all cut orders of \(\Lambda\) are prime to \(p\). In the ring
+\(\Z_p\) of \(p\)-adic integers these orders are units. Hence at every
+cut the sum of the two supported sublattices equals
+\(\Lambda\otimes\Z_p\), by the quotient description in
+Section~\ref{sec:basis-trellis}. Each prefix projection consequently
+preserves this local lattice. Subtract successive prefix projections.
+Each coordinate projection preserves it as well, so it is a direct sum
+of one-dimensional lattices \(p^{a_i}\Z_p\) on the coordinate axes.
+The ordinary squared metric gives diagonal entries \(p^{2a_i}\) in
+this local basis. All the Gram valuations have the same parity in
+every similar presentation.
+
+For a single check there is an elementary way to compute the
+valuations. Put \(v=(1,\omega,\ldots,\omega^{n-1})\) using integer
+lifts. The dual of \(P\) in the coefficient pairing is
+\(\Z^n+\Z v/p\), by pairing and the index \(p\).
+We have \(v\cdot v=0\bmod p\) by the geometric sum, so
+\(pP^\#\subset P\). Thus \(P^\#/P\) has order \(p^2\) and is killed
+by \(p\). Its two nontrivial Smith factors are \(p,p\). The remaining
+\(n-2\) factors are one. The parities differ, so some cut in every chart
+has order divisible by \(p\). In the original order each nonempty side of
+a cut spans \(\F_p\), attaining peak \(p\).
+
+For the general assertion, the \(n\) simple roots modulo \(p\) lift to
+\(\Z_p\), and evaluation identifies \(R\otimes\Z_p\) with
+\(\Z_p^n\). Conjugation interchanges \(j\) and \(-j\), and the trace
+is the sum of the coordinates. The Gram block on the corresponding
+pair of ideal coordinates is
+\[
+      \frac{p^{e_j+e_{-j}}}{n}\begin{pmatrix}0&1\\1&0\end{pmatrix}.
+\]
+Its two Gram valuations are both \(e_j+e_{-j}\). This proves the
+parity criterion, including the lower bound for \(P^{-1}\).
+Since \(R\subset P^{-1}\) with index \(p\) and \(R\) splits at every
+coefficient cut, all native cut orders for \(P^{-1}\) divide \(p\).
+\end{proof}
+
+In particular, adding or deleting one check at the designated half-set
+gives \(W_{\min}=p\), by the similarity in Section~\ref{sec:jacobi}.
+Below half the shortest shell can nevertheless be given in polynomial
+bit time for \(p<1.23^n\). Thus even an optimal rational Cartesian
+presentation can require exponentially many states for a lattice whose
+shortest vectors are explicitly known.
+
+The metric hypothesis matters. In degree four take
+\(P=(2-\zeta_8)R\) above \(17\) and let \(v_i=(2-\zeta_8)\zeta_8^i\).
+Put \(a_1=v_0+v_2,\ a_2=v_0-v_2,\ b_1=v_1+2a_1/5,\ b_2=v_3-2a_2/5\).
+The four rational axes \(b_1,a_1,a_2,b_2\) are orthogonal, with
+squared lengths \(17/5,10,10,17/5\). In these coordinates the lattice
+word with coefficients \((u,v,w,z)\) in the \(v_i\) basis is
+\[
+ \bigl(v,\ (u+w)/2-2v/5,\ (u-w)/2+2z/5,\ z\bigr).
+\]
+The two exterior cuts have order five. In the middle the two halves
+share only the integer or half-integer class of \((u+w)/2\).
+The cut orders are \(1,5,2,5,1\). Thus rational axes with individual
+weights really can have smaller width.
+
+\paragraph{How often can unequal weights help?}
+Put \(X=2^{n/4}\), and choose a rational prime uniformly from the split
+primes in \([X,2X)\). With probability tending to one exponentially
+fast, \emph{every} orthogonal coordinate system with finite cut orders
+has peak at least \(2^{n/1022}\). The bound holds simultaneously for
+every prime ideal above the chosen prime. We give the details to
+distinguish this average statement from the exact all-prime result above.
+
+Let \(\mu\) denote the squared minimum of \(P\).
+The count of integer vectors with squared length at most \(n/128\)
+is at most
+\[
+  2^{6n/128}\left(1+2\sum_{k\ge1}2^{-6k^2}\right)^n
+       \le 2^{6n/128}(65/63)^n < 2^{n/8}.
+\]
+Every such nonzero word is a nonzero algebraic integer. Its absolute
+field norm is at most \((n/128)^{n/2}\) by arithmetic--geometric mean.
+A prime at which the word vanishes divides this integer, so a word can
+account for only \(O(\log n)\) primes of the interval, across all choices
+of root. The Siegel--Walfisz theorem gives \(\gg X/n^2\) split primes
+there since \(2n=O(\log X)\) \cite{sw}. The exceptional proportion is
+therefore \(O(n^2\log n\,2^{-n/8})\). For the other primes,
+\(\rho=\mu/p^{2/n}\ge n/256\), using \(p^{2/n}\le2\).
+
+We apply the classical relation between trellis complexity and the
+Hermite parameter \(\rho\) \cite{blake}. Here is a direct volume argument.
+For \(n\ge512\), divide the ordered orthogonal axes into 512 consecutive
+groups of dimension \(d=n/512\). Intersect the lattice with each group
+span to obtain a lattice \(K_j\). The quotient by \(\bigoplus_j K_j\)
+injects into the product of the 511 cut groups at group boundaries.
+Indeed, if every prefix projects to a lattice vector, the successive
+differences give all 512 pieces in the lattice. Thus all \(K_j\) have
+full rank in their spans and the index is at most \(W^{511}\).
+Minkowski's convex body theorem applied to a cube gives
+\(\mu\le d\,\operatorname{covol}(K_j)^{2/d}\) in each group.
+Multiplying covolumes and dividing by \(\operatorname{covol}(P)=p\)
+yields \(W^{511}\ge(\rho/d)^{n/2}\ge2^{n/2}\), as claimed.
+The conclusion bounds the state count for conventional exact membership
+trellises in scalar coordinates.
+
+\paragraph{A fast test at the large-prime boundary.}
+Let \(H=\langle\omega\rangle\subset\F_p^\times\).
+A word of squared length three consists of three signed coordinate
+units. Its evaluations are three elements of \(H\) with distinct
+supports modulo sign. Lengths one and two cannot vanish. Normalize
+the first entry of an ordered triple to one. A shortest word of length
+squared three exists exactly when some \(u\in H\) has
+\(w=-1-u\in H\) and \(1,u,w\) are pairwise distinct modulo sign.
+If \(k\) values of \(u\) pass this test, the entire shell has \(2nk/6\)
+vectors. There are \(2n\) choices for the first entry and six orderings
+per word. A table of the \(2n\) signed residues implements the test and
+recovers the words in polynomial time in \(n,\log p\).
+
+For instance if \(p\mid2^n-1\), take \(i=\omega^{n/2}\).
+Then \((1+i)^{2n}=(2i)^n=1\). The elements \(1,i,-(1+i)\) have
+distinct supports since \(p>5\). Hence the squared minimum is three.
+There are unconditionally infinitely many split examples of this kind.
+For each dyadic \(m\ge4\), take any prime divisor \(p\) of \(2^m+1\)
+and set \(n=2m\). The order of 2 modulo \(p\) is \(2m\).
+Writing \(i=2^{m/2}\) gives \(i^2=-1\) and
+\((1+i)^2=2^{1+m/2}\), still of order \(2m\) because \(1+m/2\)
+is odd. Thus \(1+i\) has order \(4m=2n\), proving splitting, while
+\(2^n=1\bmod p\). Distinct Fermat numbers are coprime.
+The sizes of these prime factors relative to \(n\) can vary.
+
+The conclusion also covers every Fermat prime \(p=2^m+1\) with dyadic
+\(m\ge8\) on taking \(n=4m\). Each lies at \(2^{n/4}+1\). An eventual
+lower bound of four uniform over the split primes in
+\([2^{n/4},2^{n/4+1})\) would therefore imply finiteness of the
+Fermat primes, a longstanding open question \cite{fermat}.
+In degree 64 we computed the minimum for \emph{every} split prime in
+the stated interval. Two independent counts gave the following results.
+\begin{center}
+\begin{tabular}{rrr}
+\toprule
+Squared minimum & Number of primes & Range of shortest-shell sizes\\
+\midrule
+3 & 2  & 128\\
+4 & 46 & 128--384\\
+5 & 41 & 1152--3584\\
+\bottomrule
+\end{tabular}
+\end{center}
+The two primes in the first row are 65537 and 65921. The first count
+normalized one signed coordinate to one. With four occupied positions,
+one further unit and a pair complete the word. With five, the other
+four form two pairs. In each test all supports must be distinct, and
+pairs can be grouped by their sum modulo \(p\). At squared length five
+one must also count words with coefficients of magnitudes two and one.
+The second computation used the original coordinate indices. It split
+a four- or five-unit word at its third occupied position, then matched
+the sums of the units before and after it. Both counts agreed for
+every prime, including on the full shell multiplicities. The unrestricted minimum and exact decoding at arbitrary targets
+remain open at this prime scale.

@@ -1,0 +1,76 @@
+{
+  "all_proofs_passed_with_warnings_as_errors": true,
+  "pinned_setup_commit": "487d55985d80f85f6b749248c513ec43eae38336",
+  "source_sha256": "35f00c680b2f2026694a1f886671e1f5af1549fcc50f770870df6c00ad8cd4b0",
+  "toolchain": "leanprover/lean4:v4.34.1",
+  "axioms": {
+    "Rumor.BallIsolation.cell_isClosed": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rumor.BallIsolation.shiftedCell_isClosed": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rumor.BallIsolation.goodSet_isClosed": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rumor.BallIsolation.cells_cover": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rumor.BallIsolation.sphere_inner_difference": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rumor.BallIsolation.shifted_margin": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rumor.BallIsolation.shiftedCell_subset_ball": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rumor.BallIsolation.shifted_cells_disjoint": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rumor.BallIsolation.shifted_cells_good": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rumor.BallIsolation.shiftedCell_measure": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rumor.BallIsolation.good_volume_lower": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rumor.BallIsolation.radius_power_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rumor.BallIsolation.good_volume_fraction": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "Haar_volume_isolation_bound_formalized": true,
+  "normalized_moment_oracle_implemented": false,
+  "quasipolynomial_exact_svp_proved": false
+}

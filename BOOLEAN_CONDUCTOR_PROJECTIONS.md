@@ -1,0 +1,29 @@
+# Learning conductor readings from independent binary switches
+
+A short list for an **unknown** linear combination of local readings can be acquired from the switch inputs. One frequent residual value suffices on an independent sign cube. At a native minimum this concentration has a further consequence: sparse cancellations give an original native word, or the support of the minimum obeys a conductor restriction. The restriction can be searched without the magnitudes that witness the concentration. [Skew determinant and conductor cut](BOOLEAN_SWITCH_FIELD_CUT.md)
+
+## Discovering the reading
+
+Let a prime field contain the mismatch \(C\) and a local vector of readings \(A\in\mathbb F_p^d\). On a binary cube both are additive in the bits, with a written constant at the source. Write the residual at a parameter \(\lambda\in\mathbb F_p^d\) as \(C-\lambda\cdot A\). On a true word \(C=0\). The same procedure works on a trimmed finite additive path graph if the small-list promise applies to the whole graph being processed.
+
+For an input budget \(K\), the following algorithm covers **all** parameters at which the terminal residual has at most \(K\) distinct values.
+
+1. On the current affine parameter space, propagate residuals as affine functions, using coordinates from Gaussian elimination. Start with the entire parameter space. Keep distinct functions at each vertex and a representative path for each.
+2. If all lists finish through size \(K\), return this parameter space and its terminal functions. Otherwise stop at the first vertex with \(K+1\) distinct functions. For any qualifying parameter two must agree: a fixed continuation from that vertex preserves distinct residual values.
+3. Branch on each pair equality within the current space. Discard an inconsistent equation. Every surviving branch has strictly smaller dimension. Recompute the propagation on each such space, including all failed branches.
+
+With \(E\) edges the cost is \((1+K)^{O(d+1)}\operatorname{poly}(E,d,\log p)\), since pair branching has depth at most \(d\). No field-sized scan enters the bound. Intersecting overlapping parameter spaces is unnecessary for coverage.
+
+Every terminal function \(L\) in a returned space \(V\) gives the simultaneous affine equations \(\lambda\cdot A=-L(\lambda)\) for all \(\lambda\in V\) on the native words represented by that function. Testing an affine basis of \(V\) suffices. In particular the results within a single space are coupled by the same function. Across distinct spaces one can select at most \(d\) independent coefficient rows, try their at most \(K^d\) readings, and keep the consistent tuples. Full row rank names the joint vector \(A\). If the selected parameters span affinely all of \(\mathbb F_p^d\), their residuals determine both \(C\) and \(A\); an ordinary path DP on their common tuple costs at most \(K^{d+1}\) states per vertex since a fixed suffix injects prefix values into terminal values. A backpointer then supplies an actual path at a matched tuple. Physical membership, any other constraints and the price of recovering the admitted word must be checked. An energy that varies between paths must be included in the state or priced on the resulting fibers.
+
+## A single frequent value pays for the entire residual list on a cube
+
+Assume independent uniform switch bits. Suppose for an unknown \(\lambda\) some one residual value occurs with probability at least \(\eta\). Put \(h=\lfloor\log_2(1/\eta)\rfloor\). A set of increments is dissociated if its subset sums are distinct. No \(h+1\) residual increments are dissociated: their subset sums would each have probability \(2^{-(h+1)}<\eta\), and adding independent switches cannot increase maximum atom mass. Every increment outside a maximal dissociated subset is a signed sum of its members with coefficients in \(\{-1,0,1\}\). Indeed a collision after appending it must use it on just one side. If the cube has \(s\) switches, its entire residual image consequently has at most \((2s+1)^h\) values. Running the preceding algorithm at this cap discovers a qualifying reading even if its frequent value is foreign and the native corner is individually very rare. A constant shift, including the conversion between signed digits and bits at odd \(p\), preserves the argument. Concentration after conditioning on an event of probability \(\alpha\) suffices with unconditional mass \(\alpha\eta\).
+
+This implication uses the independent choices on the stated cube. A large cube inside an unrelated path graph does not bound that graph's entire residual image. On a concrete product of switches one can also test any discovered relation by direct propagation.
+
+## Native finite check
+
+At degree eight, \(p=17,\omega=3\), the replay tries all 56 unit-magnitude, three-site supports, including empty native charts. At a lower site different from the native site, with \(K=2\), it checks the unknown two-coordinate row and compares the returned parameter spaces with all 16,184 parameter/support pairs. Among the occupied charts where the raw affine hull transfers no equation, the acquired rows reduce eight attainable local labels to four on each of 16 charts. Across the whole scan the original membership check recovers all 32 shortest words. One further check compares a pair of positive-dimensional parameter spaces with an exhaustive four-parameter field search. On this small input direct inspection of eight corners per support costs less. The replay tests the acquisition and its exact readout, including the failure branches. A uniform frequency guarantee for a useful site remains open. [Executable replay](experiments/native_switch_projection.py)
+
+The same search over prime powers accounts for singular high-digit cuts. A separate determinant argument can recover a physical field line directly from pairs of foreign probes. [Prime-power search and field directions](PRIME_POWER_FIELD_DIRECTIONS.md)

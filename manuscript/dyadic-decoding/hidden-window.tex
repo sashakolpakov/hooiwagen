@@ -1,0 +1,322 @@
+\section{Recovering a well-conditioned coefficient basis}
+\label{sec:hidden-window}
+
+Let \(n\) be a power of two, \(K=\Q(\zeta_{2n})\), \(R=\Z[\zeta_{2n}]\),
+and \(q_0(x)=\Tr_{K/\Q}(x\bar x)/n\).
+The input is a positive definite rational Gram matrix and its integral
+isometric action by \(\zeta_{2n}\), of ring rank one. The orbit of any
+nonzero basis vector identifies the rational space with \(K\).
+Trace duality then gives a fractional ideal \(I\) and a totally positive
+\(\alpha\in K^+\) with \(q(x)=\Tr_{K/\Q}(\alpha x\bar x)/n\).
+The condition number below is the ratio of the largest to the smallest
+eigenvalue of a \emph{squared} metric.
+
+\begin{theorem}\label{thm:hidden-window}
+Fix a rational \(1\leq\kappa<17+12\sqrt2\). There is a quantum algorithm
+which decides whether \(I=aR\) for some \(a\) whose coefficient basis
+\(a,\zeta_{2n}a,\ldots,\zeta_{2n}^{n-1}a\) has condition number at most
+\(\kappa\). On success it recovers such a basis and all shortest vectors
+in the input coordinates. The expected time is
+\(\exp(O_\kappa(\log^2(2n)))\poly(\ell)\), for input bit length \(\ell\),
+with zero error. The input can use any integral basis.
+\end{theorem}
+
+The unknown weight \(h=\alpha a\bar a\) generates the computable ideal
+\(V=\alpha I\bar I\). Its conjugates are the eigenvalues of the coefficient
+Gram, by the unitary Fourier transform. Both \(h\in V\) and \(h^{-1}\in
+V^{-1}\) are available as constraints. We use them together.
+
+\begin{lemma}\label{lem:hidden-generator-window}
+Fix a rational \(1<u<3+2\sqrt2\). Given a fractional \(R\)-ideal \(V\)
+and a rational \(s>0\), one can list every real generator \(h\) of \(V\)
+whose conjugates lie in \([s/u,su]\), within the complexity of
+Theorem~\ref{thm:hidden-window}. The list size is bounded in terms of
+\(u\) alone.
+\end{lemma}
+
+\begin{proof}
+For \(d\geq1\) take the Laurent polynomial module
+\[
+   M=\bigoplus_{j=-d}^d V^{-j} T^j,\qquad k=2d+1 .
+\]
+Evaluation at any generator of \(V\) maps \(M\) into \(R\).
+Write \(z=T/s\), \(Y=z+z^{-1}\), \(W=u+u^{-1}-2\), and
+\(C_j(Y)=T_j(2(Y-2)/W-1)\), where \(T_j\) is the Chebyshev polynomial
+of the first kind. At each embedding declare the following Laurent
+polynomials orthonormal:
+\[
+ C_0(Y),\ldots,C_d(Y),\qquad
+ (z-z^{-1})C_0(Y),\ldots,(z-z^{-1})C_{d-1}(Y).
+\]
+Take the normalized trace of these local Hermitian metrics. On
+\(1/u\leq z\leq u\) we have \(2\leq Y\leq2+W\) and \(|C_j(Y)|\leq1\).
+The evaluation functional therefore has operator norm at most
+\(U=(d+1+d(u-u^{-1})^2)^{1/2}\) at every embedding.
+
+Let \(\operatorname{nd}\) denote covolume to the reciprocal of the
+integer rank. In the ordinary Laurent monomial metric the coefficient
+ideals of \(M\) contribute \(\prod_{j=-d}^d N(V)^{-j}=1\) to covolume,
+because \(R\) has unit coefficient covolume. Changing \(T\) to \(T/s\)
+also has determinant one. The leading coefficient of \(C_j\) is
+\(c_j=(4/W)^j/2\) for \(j\geq1\), and \(c_0=1\).
+Order the Laurent monomials by \(1,z,z^{-1},z^2,z^{-2},\ldots\).
+The two basis elements at level \(j\geq1\) have leading columns
+\((c_j,c_j)^{\mathsf T}\) and \((c_{j-1},-c_{j-1})^{\mathsf T}\).
+The absolute determinant of the entire basis change is thus
+\(2^{1-d}(4/W)^{d^2}\). Using its inverse to express lengths gives
+\[
+        \operatorname{nd}(M)=
+           2^{(d-1)/k}(W/4)^{d^2/k}.
+\]
+Since \(W<4\), choose \(d=d(u)\) with \(U\operatorname{nd}(M)<1\).
+The comparison is rational after taking the power \(2k\).
+
+For completeness, let \(S\) be the first nonzero canonical filtration
+term of \(M\). It is semistable, satisfies
+\(\operatorname{nd}(S)\leq\operatorname{nd}(M)\), and is preserved by
+the scalar isometry, hence is an \(R\)-module. If evaluation at a
+qualifying \(h\) is nonzero on \(S\), its saturated kernel has a
+rank-one quotient over \(R\). Semistability and multiplicativity of
+covolume give this quotient normalized determinant at most
+\(\operatorname{nd}(S)\) in the quotient metric. Its image is an
+integral ideal in \((R,q_0)\). Its normalized determinant is at least
+one, but at most \(U\operatorname{nd}(S)<1\), since the quotient map
+to the image has local norm at most \(U\). This proves simultaneous
+vanishing on \(S\) for every qualifying generator.
+
+The quantum algorithm of \cite[Corollary~9.9]{galactic} computes the canonical filtration of
+the rank-\(k\) dyadic module from its rational Gram and integral scalar
+action. It returns a certified filtration or reports failure with
+probability at most one half. Repeat on failure. For our fixed \(k\)
+the expected quantum cost is \(\exp(O_u(\log^2(2n)))\poly(\ell)\),
+where here \(\ell\) includes \(s,V\). The powers of \(V\), rational
+Chebyshev basis change, normalized-trace Gram and scalar action are
+computed by exact ideal arithmetic and linear algebra. All have
+polynomial bit length for fixed \(d\). Pick a nonzero \(P\in S\) and
+factor \(T^dP(T)\) over \(K\) in polynomial time. Test all its nonzero
+linear roots for reality, the conjugate bounds and \(hR=V\).
+There are at most \(2d\). The tests use exact algebraic comparisons.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:hidden-window}]
+Let \(g=N(V)^{1/n}\). Any totally positive generator has geometric
+mean \(g\). If its smallest and largest conjugates are \(m,M\) with
+\(M/m\leq\kappa\), then \(s_* =\sqrt{mM}\) lies between
+\(g/\sqrt\kappa\) and \(g\sqrt\kappa\).
+Choose fixed rationals \(\sqrt\kappa<u<3+2\sqrt2\) and
+\(1<t<u/\sqrt\kappa\). Compute a power of two \(g/2<s_0\leq g\) by
+comparison of rational \(n\)-th powers. A constant number of rational
+centers \(s=s_0t^j\) covers the indicated range within a factor \(t\),
+including its two endpoints. For one center all the conjugates of \(h\)
+therefore lie in \([s/u,su]\).
+
+Apply the lemma at each center. For each retained \(h\), check the
+condition number against \(\kappa\) and use the prescribed-generator
+algorithm of Lenstra and Silverberg \cite[Theorem~1.3]{lenstra} on
+\(I\) with prescribed value \(h/\alpha\). Its ideal compatibility
+\((h/\alpha)R=I\bar I\) already holds. On success it returns a generator
+\(a\) with \(a\bar a=h/\alpha\). If every trial fails, the required
+basis does not exist. Otherwise \(q(ax)\geq m q_0(x)\) and
+\(q(a)\leq M\). Thus every minimizing \(x\in R\) has
+\(q_0(x)\leq\kappa\). Its coefficient \(\ell^1\) norm is at most
+\(q_0(x)\), so enumerating sums of at most \(\lfloor\kappa\rfloor\)
+signed monomials covers the whole shell. Minimize exactly, discard
+duplicates and map back to the original basis.
+\end{proof}
+
+\begin{corollary}\label{cor:hidden-window-index}
+For fixed \(C>0\), the same expected quasipolynomial bound recognizes
+and solves exact SVP on inputs admitting \(I=aJ\), where the unknown
+fractional ideal \(J\) satisfies
+\[
+       [R:J\cap R],\ [J:J\cap R]\ \leq D=\exp(C\log^2(2n))
+\]
+and the weight \(\alpha a\bar a\) has condition number at most
+\(\kappa\). The algorithm returns the complete minimum shell.
+\end{corollary}
+
+\begin{proof}
+Write \(J=UV^{-1}\) with \(U,V\) coprime integral ideals. Taking the
+maximum of zero and each valuation of \(J\) gives \(T=J\cap R=U\).
+Thus \([R:T]=N(U)\) and \([J:T]=N(V)\).
+Enumerate integral ideals of norm at most \(D\). One can generate
+the prime ideals in this range by scanning rational primes up to \(D\)
+and factoring \(X^n+1\) over their residue fields, in time polynomial in
+\(D,n\) even by deterministic finite-field factoring polynomial in the
+characteristic. Form products in nondecreasing prime order with norm at
+most \(D\). There are at most \(D^2\zeta_K(2)=O(D^2)\) ideals in the
+list. Indeed, the unique prime above two has norm two. Every odd prime
+ideal norm belongs to \(1+2n\Z\), and a given prime-power norm occurs
+at most \(n\) times. Their contribution to \(\log\zeta_K(2)\) is
+\(O(n\sum_{j\ge1}(1+2nj)^{-2})=O(1/n)\).
+Try the \(O(D^4)\) ordered pairs from the list, retaining those with
+\(U+V=R\). For each \(J=UV^{-1}\) apply basis recognition to
+\(IJ^{-1}\) with the original weight \(\alpha\). On success it
+supplies \(a\).
+
+In the recovered coordinates let \(H=[R:T]\), and choose \(l\) with
+\(\binom nl>H\). Two binary words of weight \(l\) coincide modulo \(T\),
+giving a nonzero word in \(T\subseteq J\) of squared coefficient length
+at most \(2l\). Consequently all minimizers have \(q_0(x)\leq E=2\kappa l\).
+For all sufficiently large \(n\) we may take \(l=O_C(\log n)\).
+In the finitely many smaller dimensions, \(H\in T\) gives the alternative
+cap \(E=\kappa H^2\).
+
+Enumerate \(J/T\) by Smith normal form. For each of its at most \(D\)
+representatives \(c\), center the power-basis coefficients modulo
+\(\Z\) to obtain \(b\in c+R\) of least coefficient length in that
+translate, breaking half-integer ties consistently. If \(y\in c+T\)
+has \(q_0(y)\leq E\), then \(q_0(b)\leq q_0(y)\), and \(w=y-b\)
+belongs to \(R\) with \(q_0(w)\leq4E\).
+Enumerate signed monomial sums of length at most \(\lfloor4E\rfloor\),
+keep \(b+w\in c+T\), and minimize the original energy of the nonzero
+vectors \(a(b+w)\). The membership test accounts for rounding in the
+larger translate \(c+R\). This pays at most
+\(D(2n+1)^{O(1+E)}\) trials and retains all ties.
+\end{proof}
+
+\begin{corollary}\label{cor:hidden-window-outliers}
+Fix rationals \(1\leq\kappa_0<17+12\sqrt2\) and \(A\geq1\).
+There is an effectively computable rational \(\rho>0\) with the
+following property. The same algorithms recognize and solve exact SVP
+if in some coefficient chart the smallest conjugate of the weight
+\(h\) is \(m>0\), its mean is at most \(Am\), and at most \(\rho n\)
+of its conjugates exceed \(\kappa_0m\). This includes the unknown
+fractional ideals of Corollary~\ref{cor:hidden-window-index}.
+\end{corollary}
+
+\begin{proof}
+Choose fixed rationals \(\sqrt{\kappa_0}<u<3+2\sqrt2\) and
+\(1<t<u/\sqrt{\kappa_0}\), and keep the degree \(d\), the bound \(U\)
+and the module of Lemma~\ref{lem:hidden-generator-window}. The scale
+\(s_*=\sqrt{\kappa_0}m\) divided by the geometric mean \(g\) is between
+\(\sqrt{\kappa_0}/A\) and \(\sqrt{\kappa_0}\), since \(m\leq g\leq Am\).
+Use the rational grid in the theorem to reach a center \(s\) within a
+factor \(t\) of \(s_*\). Write \(z_\sigma=\sigma(h)/s\).
+At every embedding \(z_\sigma\geq1/u\), and the mean of the
+\(z_\sigma\) is at most \(At\). At every nonexceptional embedding,
+\(z_\sigma\leq u\) as well.
+
+For \(z\geq1/u\), evaluation in the displayed Laurent basis has norm
+at most \(C(1+z)^d\) for an effective fixed rational \(C\geq U\):
+bound the negative powers by \(u^d\) and the nonnegative powers by
+\((1+z)^d\), and sum the absolute coefficients of the basis elements.
+If a fraction \(r>0\) of embeddings is exceptional, concavity of the
+logarithm gives
+\[
+ \left(\prod_\sigma\|\mathrm{ev}_{h,\sigma}\|\right)^{1/n}
+       \leq U(C/U)^r(1+At/r)^{dr}.
+\]
+The extra factor increases with \(r\) and tends to one as
+\(r\downarrow0\). Choose \(\rho=1/j\) small enough that the right side
+at \(\rho\), times \(\operatorname{nd}(M)\), is less than one.
+This is an effective test by powering rational numbers.
+For \(r=0\) use \(U\) directly.
+
+The same vanishing argument applies with this geometric mean. On the
+rank-one Hermitian quotient at each of the \(n/2\) complex places, the
+map to the image scales lengths by at most the local evaluation norm.
+It scales real area by at most its square. Multiplying these area
+bounds and taking the \(n\)-th root gives precisely the geometric
+mean over all \(n\) embeddings above. Thus each returned polynomial
+still contains all the required roots. Filter the roots by the stated
+mean and count conditions, using the actual \(m\), then perform the
+same prescribed-generator test. In a free chart all shortest
+coefficient words have \(q_0(x)\leq A\).
+
+For \(T=J\cap R\) of index \(H\) in \(R\), choose \(l\) as before. On each support of
+size \(l\), independent signs give expected energy \(l\) times the
+diagonal Gram entry, which equals the mean of \(h\). Choose a word
+on each support of at most that energy. Two coincide modulo
+\(T\), and their nonzero difference has energy at most \(4lAm\) by
+the triangle inequality. Thus every minimum has \(q_0(x)\leq4lA\).
+The small-dimension fallback uses the word \(H\in T\) with energy
+at most \(H^2Am\). Search every coset of \(J/T\) by the same centered
+coefficient enumeration.
+\end{proof}
+
+\paragraph{Twelve previously frozen nonprincipal inputs.}
+In degree 32 use the frozen nonprincipal module from the prime over
+193, with saved power-basis model \(B\).
+For eleven of the twelve metrics, this model has both commensurability
+indices equal to 193 and squared-metric condition number below 32.
+For seed six the model \((1+\zeta_{64}^5+\zeta_{64}^{14})B\) has
+indices \(1{,}531{,}841\) and 193. In its coordinates all eigenvalues
+are strictly between \(5/2\) and 80. Thus
+Corollary~\ref{cor:hidden-window-index} covers all twelve inputs.
+The classical check compares the input Gram with two rational
+multiples of the coefficient Gram and computes the indices by Smith
+normal form. It uses the saved coordinate models as certificates of
+the hypotheses. This is a retrospective verification of coverage.
+Timing the quantum basis recovery would require a separate experiment.
+
+\paragraph{A quartic check.}
+In \(\Z[\zeta_8]\) take \(I=R\), \(\alpha=2+\sqrt2\), \(s=3/2\),
+and \(u=3\). Here \(d=5\) suffices. The real generators of
+\(V=(2+\sqrt2)R\) in \([1/2,9/2]\) are exactly \(2\pm\sqrt2\).
+Indeed \(a+b\sqrt2\) must have norm two in the real field, and
+the window gives \(1\leq a\leq4\), \(|b|<2\). Both candidates
+give physical bases, since their quotient is \((\sqrt2-1)^2\) in
+one orientation. Direct enumeration gives squared minimum two with
+24 ties. The accompanying \texttt{hidden\_window.py} also verifies
+the basis-change determinant by rational elimination for 63 parameter
+choices.
+
+\paragraph{A family with minimum above twice the determinant scale.}
+Here the input can have a dense coefficient Gram.
+For \(m=n/2\), take Rudin--Shapiro signs \(\epsilon_0,\ldots,
+\epsilon_{m-1}\). Their polynomial has supremum at most \(\sqrt{2m}\)
+on the unit circle: start with \(P=Q=1\) and at length \(l\) replace
+the pair by \((P+Z^lQ,P-Z^lQ)\); the sum of squared absolute values
+doubles. Assign the target weights \((17+15\epsilon_j)/2\) to the
+embeddings \(\zeta_{2n}\mapsto e^{(2j+1)\pi i/n}\) and their complex
+conjugates. Their mean is \(17/2+O(n^{-1/2})\), and the proportions at
+1 and 16 both tend to \(1/2\). Every nonconstant inverse Fourier
+coefficient is \(O(n^{-1/2})\), by the same polynomial bound on the
+two conjugate halves.
+
+Round the real power-basis coefficients of these weights to multiples of
+\(n^{-3}\), preserving the exact relations \(b_{n-i}=-b_i\) for
+\(1\leq i<n\). Each embedding changes by \(O(n^{-2})\). This gives
+a totally positive \(h\in K^+\) on \(R\), with condition number
+tending to 16. Before scaling, all diagonal Gram entries equal
+\(b_0=17/2+o(1)\) and every off-diagonal entry is \(O(n^{-1/2})\).
+For large \(n\) any minimizer has \(q_0(x)\leq9\) by comparison with
+one monomial. On that finite-energy range
+\(q(x)=b_0q_0(x)+O(n^{-1/2}\|x\|_1^2)\), so only signed monomials
+can minimize. The geometric mean of the eigenvalues tends to 4.
+After clearing denominators the integral Grams therefore satisfy
+\(\mu/(\det G)^{1/n}\to17/8\). The recognition theorem applies after
+every integral change of basis.
+
+For an example with growing condition number, add \(n/8\) to the two
+weights at one conjugate pair before rounding. This adds \(1/4\) to
+the mean and multiplies the geometric mean by \(1+o(1)\). Before the
+rounding error the addition is positive semidefinite. Every minimum
+still has \(q_0(x)\leq9\) for sufficiently large \(n\). In this range
+any nonmonomial cost in the first family is at least \(17-o(1)\),
+and rounding changes costs by \(O(n^{-2})\). Thus the monomial shell
+persists and \(\mu/(\det G)^{1/n}\to35/16\). The displayed chart now
+has condition number \(\Theta(n)\). It satisfies
+Corollary~\ref{cor:hidden-window-outliers} with \(\kappa_0=17\),
+\(A=10\), and two exceptional embeddings. In these parameters one
+may take \(\rho=1/512\). Indeed, with \(u=5\), \(t=11/10\), and
+\(d=64\), we have \(U<40\) and
+\(U\operatorname{nd}(M)<60(4/5)^{31}\). For \(z\geq1/5\) the
+Chebyshev argument has absolute value at most \(6(1+z)\). The
+recurrence gives \(|T_j(x)|\leq(1+2|x|)^j\), and
+\(|z-z^{-1}|\leq5(1+z)\). We may therefore take
+\(C=2^{260}>\sqrt{129}\,13^{64}\). The two exceptional-place factors
+are at most \(2^{260/512}<2\) and \(5633^{1/8}<4\), and
+\(480(4/5)^{31}<1\).
+
+For the canonical native ideal \(P=(p,\zeta_{2n}-\omega)\) and any
+\(a\in K^\times\), put \(T'=P\cap aR\).
+Proposition~\ref{prop:native-principal-index} applied to \(aR\) gives
+\[
+ [P:T'][aR:T']\ \geq\ \min(p,e^{0.210291n}/p)=\exp(\Omega(n))
+ \qquad (p\asymp2^{n/4}).
+\]
+For \(J=a^{-1}P\), the two indices on the left are precisely those in
+Corollary~\ref{cor:hidden-window-index}. Their product exceeds \(D^2\)
+for all sufficiently large \(n\).

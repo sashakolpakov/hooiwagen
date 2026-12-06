@@ -1,0 +1,95 @@
+\section{Prime descent in the power basis}\label{sec:descent}
+
+Write \(R=\Z[\zeta]\), where \(\zeta\) has order \(2^a\) and \(n=2^{a-1}\).
+In the normalized canonical metric the power basis is orthonormal. Indeed,
+\(\Tr(\zeta^k)=0\) for \(0<|k|<n\), by summing over the odd powers of
+\(\zeta\), and \(\Tr(1)=n\). Thus the squared norm of
+\(\sum_{i=0}^{n-1}x_i\zeta^i\) is \(\sum_i x_i^2\).
+The same identity holds in each power-of-two cyclotomic subfield with its
+own normalized trace.
+
+The subfield reduction for prime ideals and its extension to a common
+subfield for products are due to Pan, Xu, Wadleigh and Cheng
+\cite[Theorems 5 and 6, Remarks 4 and 6]{pan}. Porter, Mendelsohn and
+Ling develop the decomposition-group method for other cyclotomic
+conductors \cite{porter}. We give the order calculation for each prime
+because the decoder uses its individual residue degree and coefficient
+partition.
+
+\begin{lemma}\label{lem:decoder-descent}
+For an odd rational prime \(p\) define
+\[
+ t_p=\begin{cases}
+ \min\{a,v_2(p-1)\},&p\equiv1\pmod4,\\
+ \min\{a,1+v_2(p+1)\},&p\equiv3\pmod4 .
+ \end{cases}
+\]
+Set \(h_p=2^{a-t_p}\), \(\xi_p=\zeta^{h_p}\), \(S_p=\Z[\xi_p]\), and
+\(d_p=2^{t_p-1}=n/h_p\). For every prime \(P\) of \(R\) over \(p\),
+its contraction \(Q=P\cap S_p\) satisfies
+\[
+ QR=P,\qquad |S_p/Q|=p^{\ord_{2^{t_p}}(p)}\le p^2 .
+\]
+Contraction is a bijection on the primes over \(p\). For \(p=2\) the same
+extension identity and bound hold with \(h_2=1\), \(\xi_2=\zeta\),
+\(S_2=R\), \(d_2=n\) and \(Q=P=(1-\zeta)R\).
+\end{lemma}
+
+\begin{proof}
+At conductor \(2^k\), an odd prime is unramified and its residue
+degree is the order of \(p\) modulo \(2^k\). One can see this by reducing
+the cyclotomic polynomial modulo \(p\). Its roots are the primitive
+\(2^k\)-th roots of unity, and the Frobenius orbit of each root has that
+order. If \(p\equiv1\pmod4\), the order at \(t_p\) is one. For \(j\ge0\),
+\[
+ v_2(p^{2^j}-1)=v_2(p-1)+j,
+\]
+since each successive squaring multiplies the difference from one by
+a factor congruent to \(2\bmod4\). If \(p\equiv3\pmod4\), the order at
+\(t_p\) is two. Here \(v_2(p^2-1)=1+v_2(p+1)\), and for \(j\ge1\),
+\[
+ v_2(p^{2^j}-1)=1+v_2(p+1)+(j-1).
+\]
+Since the order modulo a power of two is a power of two, these
+identities show that the order doubles at each conductor doubling
+above \(2^{t_p}\).
+The ratio of the residue degrees at \(2^a\) and \(2^{t_p}\) is \(h_p\),
+which is also the relative field degree. The relative degree formula for
+prime ideals gives a single prime above \(Q\), with ramification index
+one. At \(2\) total ramification gives the stated prime with residue
+field \(\F_2\).
+\end{proof}
+
+For any fractional \(S_p\)-ideal \(J\), the free power basis of \(R\)
+over \(S_p\) gives
+\begin{equation}\label{eq:decoder-blocks}
+ JR=\bigoplus_{j=0}^{h_p-1}\zeta^j J,\qquad
+ \left\|\sum_{j=0}^{h_p-1}\zeta^j x_j\right\|^2
+       =\sum_{j=0}^{h_p-1}\|x_j\|_{S_p}^2 .
+\end{equation}
+Indeed, \(\zeta^j\xi_p^k=\zeta^{j+h_pk}\) runs through the entire
+power basis as \(0\le j<h_p\) and \(0\le k<d_p\). In particular, \(P^e\)
+is the direct sum of \(h_p\) copies of \(Q^e\) for every \(e\in\Z\).
+For a single prime power, this identity reduces CVP to independent
+targets in the copies, and a shortest vector lies in one copy. A
+general exact CVP algorithm \cite{mv} on a common subfield would still
+have a dimension-dependent cost. We instead use the residue field
+bound of Lemma~\ref{lem:decoder-descent} separately at each prime.
+
+\paragraph{Two familiar congruence classes by rounding.}
+For \(n\ge4\) and \(p\equiv3,5\bmod8\), the single-prime
+case has a shorter solution, consistent with the results of
+\cite{pan,cui}. For \(p\equiv3\bmod8\), take
+\(S'=\Z[\sqrt{-2}]\subset R\), using
+\(\sqrt{-2}=\zeta_8+\zeta_8^3\). For \(p\equiv5\bmod8\), take
+\(S'=\Z[i]\). In the respective cases \(p\) splits in \(S'\), by
+the quadratic character of \(-2\) or \(-1\). Both rings are
+norm-Euclidean because rounding both rational coefficients leaves squared
+complex modulus at most \(3/4\) or \(1/2\), respectively.
+The contraction \(P\cap S'\) consequently has a generator \(g\) with
+\(g\bar g=p\), computable by a Euclidean gcd from its lattice basis.
+The order calculation above gives \(\N(P)=p^{n/2}\). Since \(g\in P\)
+and \(|N_{K/\Q}(g)|=p^{n/2}\), we get \(P=gR\).
+Divide the target by \(g\), round its coefficients and multiply back.
+For \(P^{-1}\) use \(1/g\) in the same way. This argument also explains
+the parity decoder in Section~\ref{sec:experiments}.

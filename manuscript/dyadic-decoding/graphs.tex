@@ -1,0 +1,83 @@
+\section{NTRU-form graphs near a subfield}\label{sec:graph}
+
+For an integer \(Q\ge2\) and \(h\in R/QR\), consider the graph
+\[
+ \Gamma_h(Q)=\{(x,y)\in R^2:y\equiv hx\pmod{QR}\}
+\]
+with squared norm \(q_0(x)+q_0(y)\). This is the dyadic NTRU lattice
+form up to a signed interchange of the two coordinates \cite{pqgraph}.
+
+\begin{proposition}\label{prop:graph-subfield}
+Let \(d\mid n\), \(k=n/d\), \(S=\Z[\zeta^k]\), and let
+\(b\in S/QS\). Put \(U=(h-b)(R/QR)\) and \(H=|U|\). In the displayed
+coordinates, given \(h,b\), deterministic exact SVP and arbitrary
+rational-target CVP take \(2^{O(d)}H^{O(1)}\poly(\beta)\) bit
+operations. Given only \(h,Q,d\), the same bound holds with
+\(H=\min_{b\in S/QS}|(h-b)(R/QR)|\), including for composite \(Q\).
+\end{proposition}
+
+\begin{proof}
+Put \(L=\Gamma_h(Q)\), \(E=\Gamma_b(Q)\) and \(N=L\cap E\).
+On each of \(L,E\) the label \((x,y)\mapsto(h-b)x\bmod Q\) is onto
+\(U\), since every \(x\in R\) occurs. Its kernel in each lattice is
+\(N\), so both indices equal \(H\). The power-basis decomposition
+\(R=\bigoplus_{i=0}^{k-1}\zeta^i S\) is orthogonal. Since \(b\) acts
+within each block, \(E\) is an orthogonal sum of \(k\) lattices \(E_i\)
+of integer dimension \(2d\).
+
+Use Smith normal forms to obtain the label maps and representatives
+\(c\) of \(L/N\), including \(0\). For each \(c\) solve the closest
+point problem to \(t-c\) in \(N\). In each block \(E_i\) and for
+each attainable label, its inverse image is a computable translate of
+\(N\cap E_i\). Exact CVP in dimension \(2d\) gives the least squared
+distance to the projected target and a realizing point in
+\(2^{O(d)}\poly(\beta)\) time \cite{mv}. A dynamic program over \(U\)
+adds the block labels and their least costs. At total label zero the
+block witnesses sum to a point of \(N\), and adding \(c\) gives the
+candidate in \(L\). Minimize over all \(c\). For SVP take \(t=0\).
+In the zero coset keep a flag recording use of a nonzero block. At
+zero label the cheapest nonzero block choice is obtained by exact SVP
+on \(N\cap E_i\). A nonzero label already excludes the zero vector.
+All other cosets exclude zero automatically. There are at most
+\(kH^2\) local searches and \(O(kH^3)\) label transitions overall.
+
+It remains to find a comparison when only \(h\) is given. The inverse
+image \(D\subset R\) of any ideal of \(R/QR\) satisfies \(QR\subseteq
+D\subseteq R\). The ideal \(A=QD^{-1}\) is integral, contains \(QR\)
+and has \(\N(A)=[D:QR]\). Conversely any such \(A\) gives
+\(D=QA^{-1}\). For a budget \(B\), Lemma~\ref{lem:bounded-ideal-list}
+lists every integral \(A\) of norm at most \(B\), since
+\(M(A)\le\N(A)\). Retain the candidates with \(\N(A)\le B\) and
+\(QR\subseteq A\subseteq R\). For each candidate, solve
+\(h\in S+QA^{-1}\) by integer linear algebra using any lift of \(h\).
+A solution supplies \(b\in S\) with \((h-b)(R/QR)\subseteq D/QR\).
+Conversely the image ideal of every suitable \(b\) occurs in the list.
+The least successful \(\N(A)\) is therefore the optimal \(H\).
+Doubling \(B\) from one until success takes
+\(H^{O(1)}\poly(\beta)\) time without factoring \(Q\).
+\end{proof}
+
+For a split prime \(Q=p\equiv1\bmod 2n\), the CRT identifies \(R/pR\)
+with \(\F_p^n\), and \(H=p^s\) where \(s\) counts the transform slots on
+which \(b\) and \(h\) differ. Given a primitive \(2n\)-th root modulo
+\(p\), the best \(b\) for this \(d\) is computable in polynomial bit
+time. Partition the \(n\) roots into fibres of \(\omega\mapsto\omega^k\).
+Elements of \(S/pS\) are constant on each fibre, and interpolation
+realizes every assignment of \(d\) fibre values. Choose a most frequent
+value independently in each fibre. Thus \(d+s\log p=O(\log^2(2n))\)
+gives quasipolynomial exact decoding. This recognition uses the
+public multiplier in the displayed coordinates. For \(Q=2^a\), the
+optimal \(H\) is also computable in polynomial bit time. The ideals
+between \(QR\) and \(R\) form the chain
+\((1-\zeta)^jR\), \(0\le j\le an\). Binary search for the largest \(j\)
+such that \(h\in S+(1-\zeta)^jR\), giving \(H=2^{an-j}\).
+
+For uniform \(h\in R/pR\), the fraction within \(s\) slots of such a
+multiplier is at most
+\[
+ p^{d-n}\sum_{j=0}^s \binom{n}{j}(p-1)^j.
+\]
+Equality holds if \(2s<k\), since two distinct fibre assignments differ
+on at least \(k\) slots and their Hamming balls are disjoint. For a
+public key generated as a quotient of short polynomials, the relevant
+frequency depends on its key-generation distribution.

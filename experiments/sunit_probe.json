@@ -1,0 +1,13 @@
+{
+  "degree": 8,
+  "ring_rank": 1,
+  "operator_coefficient_norm_squared_bound": 8,
+  "global_enumeration_coefficient_norm_squared_bound": 9,
+  "nonzero_candidate_vectors": 33808,
+  "distinct_forms_tested": 665,
+  "all_energy_comparisons_are_exact_int64": true,
+  "int64_range_safe_from_explicit_small_bounds": true,
+  "multiplication_determinants_are_exact_unbounded_integers": true,
+  "counterexample": null,
+  "universal_svp_solver_implemented": false
+}

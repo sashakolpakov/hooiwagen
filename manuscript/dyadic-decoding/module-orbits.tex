@@ -1,0 +1,143 @@
+\section{Odd-prime congruences in higher rank}\label{sec:module-orbits}
+
+Let \(L\subset R^r\) be a full submodule of odd index, with the sum
+of the coefficient metrics in its \(r\) rows. Read the exponents in
+bit-reversed order, taking the \(r\) scalar coordinates at each
+exponent consecutively. We bound the width \(W\) of this order from
+Section~\ref{sec:basis-trellis}. The local elementary divisors measure
+the size of a congruence. The field of definition of its kernel
+determines how many coefficient blocks can be decoded independently.
+
+For each prime ideal \(P\) in the support of \(R^r/L\), let \(L_P\)
+be the kernel of the map from \(R^r\) to the \(P\)-primary summand of
+\(R^r/L\). Write its local elementary divisor exponents as
+\(e_{P,1},\dots,e_{P,r}\ge0\), put \(b=\max_i e_{P,i}\), and set
+\(U_P=L_P/P^bR^r\subset (R/P^b)^r\).
+Use \(S_p,h_p\) of Lemma~\ref{lem:decoder-descent} for the rational
+prime \(p\) below \(P\), and put \(f_p=[S_p/(P\cap S_p):\F_p]\le2\).
+The group \(\operatorname{Gal}(K/\operatorname{Frac} S_p)\) is cyclic
+of order \(h_p\). The Frobenius at \(P\cap S_p\) generates it because
+the extension is unramified there and the residue degree equals the relative degree.
+Its action on \(R/P^b\) is induced by field automorphisms. Let \(s_P\)
+be the orbit size of the submodule \(U_P\) under this group.
+
+\begin{theorem}\label{thm:module-orbits}
+In the stated order,
+\[
+           W\ \le\ \prod_{P}p^{\,f_p s_P\sum_i e_{P,i}} .
+\]
+From an integer basis of \(L\), one exact shortest vector or a closest
+vector to an arbitrary rational target can be computed deterministically
+in \(O(rnW)\poly(\beta)\) bit operations. In particular the algorithm
+is quasipolynomial when \(\sum_P f_ps_P(\sum_i e_{P,i})\log p\) is
+polylogarithmic in the binary input length \(\beta\).
+\end{theorem}
+
+\begin{proof}
+Fix \(P\). The stabilizer of \(U_P\) fixes the field \(E\) of degree
+\(s_P\) over \(\operatorname{Frac} S_p\).
+Writing \(k=h_p/s_P\), this is the standard tower field with
+\(S=\mathcal O_E=\Z[\zeta^k]\), since the relative Galois group is
+cyclic and this intermediate field has the required degree. The prime
+\(Q=P\cap S\) stays inert in \(K/E\). Thus \(T=R/P^b\) is finite
+free and unramified over \(B=S/Q^b\), with Galois group
+\(G=\operatorname{Gal}(K/E)\). Its trace pairing is perfect, as one
+sees by reducing a basis modulo \(Q\) and using separability of the
+residue field extension. For a \(B\)-basis \((t_i)\) with trace-dual
+basis \((t_i^*)\), each \(u\in U_P\) satisfies
+\[
+ u=\sum_i t_i\Tr_{T/B}(t_i^*u),\qquad
+ \Tr_{T/B}(t_i^*u)=\sum_{\sigma\in G}\sigma(t_i^*u)\in U_P\cap B^r .
+\]
+The sum belongs to \(U_P\) by stability and to \(B^r\) by the trace
+identity. Hence \(U_P=T(U_P\cap B^r)\). Taking inverse images and
+using \(Q^bR=P^b\) gives
+\[
+ D=L_P\cap S^r,\qquad L_P=RD=\bigoplus_{j=0}^{k-1}\zeta^jD .
+\]
+Over the local discrete valuation rings at \(Q\) and \(P\), the same
+uniformizer \(p\) works. A diagonalization of \(D\) at \(Q\) thus
+retains its exponents after extension at \(P\). The quotient \(S^r/D\)
+is supported only at \(Q\) and has order \(p^{f_ps_P\sum_i e_{P,i}}\).
+
+Each congruence class of exponents modulo \(k\) is contiguous in the
+chosen order. At any cut, all its completed and unstarted blocks
+contribute zero to the intersection of prefix and suffix syndromes.
+Only one copy of \(S^r/D\) can contribute for this \(P\). The full
+syndrome group injects into the product of the local syndrome groups
+because \(L=\bigcap_P L_P\). At every cut this injection sends the
+state group into the product of the local state groups. Multiplying
+their bounds proves the claim. Theorem~\ref{thm:basis-trellis}
+computes the actual widths and decodes directly from the basis.
+\end{proof}
+
+When \(L_P\) is supplied, its field of definition can also be checked
+without enumerating residue classes. Test
+\(L_P=R(L_P\cap\Z[\zeta^k]^r)\) by integer linear algebra at each
+standard level above \(S_p\). The least relative degree giving equality
+is \(s_P\). This test uses the full modulus \(P^b\). For \(r=1\)
+the kernel is fixed and \(s_P=1\).
+
+\begin{proposition}\label{prop:module-orbit-sharp}
+Let \(n=4h\) be a power of two, \(P\mid3\), and
+\(\eta=\zeta\bmod P\). For \(a\in R/P=\F_{9^h}\), put
+\[
+ L_a=\{(x,y)\in R^2:y\equiv ax\pmod P\},\qquad
+ s=[\F_9(a):\F_9].
+\]
+All these graphs have local exponents \((0,1)\). Their exact widths
+in the stated order are \(9^s\). For \(h\ge4\), with probability at
+least \(1-(8/9)^h\) over uniform \(a\), every ordering of the \(2n\)
+scalar coordinates has width at least \(3^{n/30}\).
+Their squared minima are \(1\) if \(a=0\), \(2\) if
+\(a\in\langle\eta\rangle\), and \(3\) otherwise.
+\end{proposition}
+
+\begin{proof}
+The graph kernel determines \(a\) and Frobenius raises it to the
+ninth power. Thus Theorem~\ref{thm:module-orbits} gives \(W\le9^s\).
+For equality put \(\theta=\eta^{h/s}\). Its order is \(8s\), so
+\(\F_3(\theta)=\F_{9^s}\) by the order calculation in
+Lemma~\ref{lem:decoder-descent}. In the first block of exponents
+\(i=(h/s)j\), \(0\le j<4s\), the middle cut separates even \(j\)
+from odd \(j\). If \(s\ge2\), the even powers span
+\(D_0=\F_3(\theta^2)=\F_{9^{s/2}}\). The two rows together span
+\(D_0+aD_0=\F_{9^s}\) since \(a\notin D_0\). The odd powers give
+\(\theta\) times the same space. For \(s=1\), already \(1,\theta^2\)
+span \(\F_9\), as \(\theta^2\) has order four. In each case the
+intersection has the required order.
+
+For the lower bound under reordering, retain positions \(j,j+h\)
+for \(0\le j<h\) in each row and set the other coordinates to zero
+modulo three. Each retained pair is one \(\F_9\)-symbol in the basis
+\(1,\eta^h\), and the elements \(1,\eta,\ldots,\eta^{h-1}\) form an
+\(\F_9\)-basis of \(\F_{9^h}\). The resulting ternary code is the
+graph \((u,au)\) in \(\F_9^{2h}\), of size \(3^{2h}\).
+For each fixed \(u\ne0,v\), precisely one multiplier satisfies
+\(au=v\). A union bound gives probability at most
+\[
+     9^{-h}\sum_{0\le j\le h/3}\binom{2h}{j}8^j
+       \le 9^{-h}\,8^{h/3}(1+8/8)^{2h}=(8/9)^h
+\]
+of any nonzero word of symbol weight at most \(h/3\). Outside this
+event the ternary distance also exceeds \(h/3\). Split any ordering
+of the \(4h\) retained scalar positions into sixteen consecutive
+intervals of length \(h/4\). If two words give the same fifteen
+intervening prefix syndromes, their difference on each interval has
+zero syndrome and weight at most \(h/4\), hence vanishes. The fifteen
+syndromes therefore determine the word. The shortened state groups embed in the full
+state groups at the corresponding cuts because their prefix and suffix
+spans only gain columns there. Consequently \(3^{2h}\le W^{15}\)
+simultaneously for every order.
+
+Finally \(X^{4h}+1=(X^{2h}+X^h-1)(X^{2h}-X^h-1)\) over \(\F_3\).
+One of the two factors vanishes at \(\eta\), giving a word in the
+second row with squared norm three. A unit coordinate lies in \(L_a\)
+exactly when \(a=0\). For \(a\ne0\), two signed monomials in one
+row cannot cancel since \(\eta\) has order \(2n\). A signed monomial
+in each row can cancel exactly when \(a\in\langle\eta\rangle\).
+\end{proof}
+
+The script \texttt{orbit\_width.py} checks the cut ranks directly.
+The squared minimum in this family can therefore be read from a single
+field element even for graphs with exponentially wide coordinate trellises.

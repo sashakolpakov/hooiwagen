@@ -1,0 +1,44 @@
+{
+  "name": "ramified-flag-acquisition-holdout-v1",
+  "status_at_freeze": "outcomes unread",
+  "seeds": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "case_ids": [
+    "fresh-nonfree-4",
+    "fresh-nonfree-5",
+    "fresh-nonfree-6",
+    "fresh-nonfree-7",
+    "fresh-nonfree-8",
+    "fresh-nonfree-9",
+    "fresh-nonfree-10",
+    "fresh-nonfree-11"
+  ],
+  "rule": "All 32 ramified flag levels; deterministic LLL; minimum original-energy column; quartic line. No early stopping.",
+  "baseline": "minimum original-energy column at flag level zero",
+  "reference_node_limit": 5000000,
+  "reference_timeout_seconds": 150,
+  "selector_timeout_seconds_per_case": 150,
+  "retain_all_cases_and_failures": true,
+  "source_sha256": {
+    "experiments/lower_field_acquisition.py": "bd034d94d7d74b08026ca70eec271012ecb424b872017671e7f67c8652a88e0d",
+    "experiments/lower_field_acquisition_protocol.json": "187731db503ca915399769fee77ce9497e36a1e44264b1fd62165562ef8e55b4",
+    "experiments/acquisition_corpus.py": "68c47da0bf15cd70f21bf679727b4c9bc27c62b35ae5af5c86aa4e7af4d8979d",
+    "experiments/deterministic_gram_lll.py": "ddf551f285115e34928e7018e28c46d4b61bdc46565b707d2bf5d4d901ccd89f",
+    "experiments/exact_svp.py": "c5cee8d70aea7c9213aa4e5019510690b0d685c3c0ab2c9af0c2e1967b20890f",
+    "experiments/scalar_schur.py": "934c0f514803288574788061420cefe3ace44acb432cb20e2348973283513ac0",
+    "experiments/sunit_probe.py": "412f12444a3bc9c34c04fea50a6d5ea674d25b46a7dbecd733ade591a3f6b0f2",
+    "ACQUISITION_EXPERIMENT_PROTOCOL.md": "2aa055ec5371dca6cd8cd1958dd033d5d11da1dbf31c7598bf5f543b1070aaf1",
+    "experiments/acquisition_inputs.json": "0112aec8e3a63e62d021fd597bc08c1c96e3b32559386ab76eb4c3d870776a04",
+    "experiments/ramified_flag_acquisition.py": "4c1d905d6452bcd9d4947e36bd8fca3a3281cb9fcf6ca2d12316bdba7e38c646",
+    "experiments/ramified_flag_holdout_inputs.json": "2741ea8edbadf73707c315ff88896d3638be441c2c44902066be9221405b1a5e",
+    "experiments/ramified_flag_holdout_corpus.json": "19a37560180f6ac256201064b3aa6ea4374077e73200f9522641a978db10d3ed"
+  }
+}

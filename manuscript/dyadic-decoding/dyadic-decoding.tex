@@ -1,0 +1,197 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amsthm,mathtools}
+\usepackage{newpxtext,newpxmath}
+\usepackage{microtype,booktabs}
+\usepackage[dvipsnames]{xcolor}
+\usepackage[colorlinks=true,linkcolor=MidnightBlue,urlcolor=MidnightBlue]{hyperref}
+\newtheorem{theorem}{Theorem}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\F}{\mathbb F}
+\DeclareMathOperator{\poly}{poly}
+\hypersetup{pdftitle={Exact decoding of dyadic cyclotomic ideals beyond common subfield descent},
+  pdfsubject={Research announcement}}
+\begin{document}
+\begin{center}
+{\LARGE\bfseries Exact decoding of dyadic cyclotomic ideals\\[3pt]
+beyond common subfield descent\par}
+\vspace{6pt}
+{\small Research announcement \(\cdot\) 5 December 2026}
+\end{center}
+
+\section*{Exact decoding with signed prime factors}
+
+An ideal above a rational prime \(p\) can have index \(p^f\), where the
+residue degree \(f\) grows with the lattice dimension. We can solve
+the exact shortest and closest vector problems for products of these
+ideals at a cost determined by the underlying rational primes. The
+result applies even to products with trivial Galois stabilizer.
+
+Let \(n\ge2\) be a power of two, \(\zeta\) a primitive \(2n\)-th root of unity,
+\(K=\Q(\zeta)\), \(R=\Z[\zeta]\), and \(\pi=1-\zeta\). The input
+is a rational column basis of a full fractional \(R\)-ideal \(I\)
+in the power basis \(1,\zeta,\ldots,\zeta^{n-1}\). Squared length
+is \(\|x\|^2=\sum_j x_j^2=\operatorname{Tr}_{K/\Q}(x\bar x)/n\).
+For CVP the input also includes a rational target in the same
+coordinates. Write \(\beta\) for the total bit length.
+
+\begin{theorem}
+Let \(d\mid n\), \(E=\Q(\zeta^{n/d})\), and suppose that
+\[
+             I=\pi^a(JR)\prod_P P^{b_P},\qquad
+             X=\prod_P p(P)^{|b_P|}.
+\]
+Here \(J\) is any fractional ideal of \(E\), \(a,b_P\) are integers,
+and \(P\) ranges over finitely many primes of \(R\) above odd rational
+primes \(p(P)\). From the given basis, a deterministic classical
+algorithm returns one shortest nonzero vector or one closest vector in
+\(2^{O(d)}X^{O(1)}\poly(\beta)\) bit operations.
+\end{theorem}
+
+The algorithm finds its running-time parameters directly from the basis.
+In particular, \(O(\log n)\) signed factors counted with
+multiplicity above primes of size \(n^{O(1)}\) take
+\(\exp(O(\log^2 n))\poly(\beta)\) time. The ideal \(J\) may have
+arbitrary norm in degree \(d=O(\log^2 n)\), the exponent \(a\) may
+have either sign and any size, and \(JR\) may share primes with the product.
+
+\paragraph{An infinite polynomial-time family.}
+Take \(n=2^{2b-1}\), \(b\ge2\), and choose polynomial-size primes
+\(p\equiv1+2^b\bmod 2^{b+1}\) and \(q\equiv1\bmod 2n\), which exist
+by Linnik's theorem. For any primes \(P\mid p\) and \(Q\mid q\),
+the ideal \(PQ\) has index \(p^{2^b}q\). Its split factor \(Q\)
+forces the stabilizer of the product to be trivial. A determinant
+obstruction also rules out any Euclidean similarity with an ideal
+extended from a proper subfield. The \(q\)-valuation of the Gram
+determinant is two, whereas an extension and any rational squared
+scale contribute a multiple of four. Theorem~1 with \(d=1\) and
+\(X=pq\) gives polynomial time for every target.
+
+\newpage
+\section*{A running-time estimate from the basis}
+
+For each \(d\mid n\), put \(e=n/d\) and group the coefficients
+according to their exponents modulo \(e\). Each group is a copy of
+the \(d\)-dimensional power basis of \(E\). Order the groups by
+reversing the binary digits of their residue classes. If \(B\) is
+the input basis, form
+\[
+       r=v_2(|\det B|)\bmod e,\quad 0\le r<e,\qquad V=\pi^{-r}I.
+\]
+For a cut between consecutive groups let \(U_-,U_+\) be the rational
+coordinate spaces on either side. Measure
+\[
+     W_d(I)=\max_{\text{cuts}}\left|
+       V\big/\big((V\cap U_-)\oplus(V\cap U_+)\big)\right|.
+\]
+The endpoint cuts have size one. Hermite and Smith normal forms compute
+all these integers in polynomial bit time, before any decoding table
+is allocated.
+
+\begin{theorem}
+At block dimension \(d\) the exact SVP or CVP algorithm takes
+\(2^{O(d)}eW_d(I)^3\poly(\beta)\) deterministic bit operations.
+Interleaving the \(1+\log_2 n\) choices of \(d\) attains the best bound
+up to polynomial input cost.
+\end{theorem}
+
+\paragraph{What a cut records.}
+Project \(V\) onto one block to obtain a fractional ideal \(A\) of
+\(\Z[\zeta^e]\). Rotation gives the same projection at every block.
+The index \([AR:V]\) is odd, and \(I=V\cap\pi^r AR\). The cut
+quotient counts the different partial residues modulo \(V\) that
+can still be canceled by the unprocessed blocks. For each transition
+the algorithm solves exact SVP or CVP in dimension \(d\). One extra
+bit per block records its coefficient in \(A/(1-\zeta^e)A\cong\F_2\).
+Membership in \(\pi^r AR\) requires these bits to form a word of the
+binary repeated-root code generated by \((1+X)^r\). The bit-reversed
+order pairs the two halves of this code recursively. A join keeps the
+residues at its two ends and minimizes over the residue at the shared
+cut, giving the cubic dependence on \(W_d(I)\).
+
+\paragraph{Which exponents cost time?}
+For each odd prime ideal \(\mathfrak q\) of \(E\), let \(m_{\mathfrak q}\)
+be a median of the valuations \(v_P(I)\) for \(P\mid\mathfrak q\),
+including zeros. Write \(p(\mathfrak q)\) for its rational prime. Then
+\[
+     \log W_d(I)\le2\Delta_d(I),\qquad
+     \Delta_d(I)=\sum_{\mathfrak q\text{ odd}}\log p(\mathfrak q)
+                       \sum_{P\mid\mathfrak q}|v_P(I)-m_{\mathfrak q}|.
+\]
+The quantity \(\Delta_d(I)\) is the least possible \(\log X\) in
+Theorem~1 at this degree. For each odd rational prime a dyadic
+subfield gives local checks of residue degree at most two. In the common
+block order, at most one of its coefficient groups straddles a cut.
+The estimate charges that group for its surplus or missing prime
+powers. A common exponent, however large, is absorbed by \(J\).
+
+For instance, at \(d=16\) and \(n\ge32\), every prime above an odd
+\(p\not\equiv1,31,63\pmod {64}\) extends from \(E\). These 29 residue
+classes allow arbitrarily many factors of arbitrary size and exponent
+at polynomial input cost. Further odd factors of cost \(X\) multiply
+the bound by \(X^{O(1)}\).
+
+\newpage
+\section*{Connections, evidence and full proofs}
+
+Pan, Xu, Wadleigh and Cheng give basis-input descent and explicitly
+cover exact CVP in the dyadic setting. Porter, Mendelsohn and Ling
+develop common-subfield algorithms for products and modules.
+Boudgoust, Gachon and Pellet-Mary recognize the stabilizer of an ideal
+and use it for approximate Hermite-SVP. In the family \(PQ\) on
+page~1 the full ideal has trivial stabilizer. The gain comes from
+bounding the states for several local conditions in one coefficient
+order. The description of a state at a cut is classical.
+\href{https://www2.ensc.sfu.ca/people/faculty/cavers/ENSC805/readings/34it05-forney-a.pdf}{Forney, \emph{Coset codes. I}},
+\href{https://arxiv.org/pdf/2004.10278}{Pan et al., Theorems 5--6 and Remarks 4 and 6},
+\href{https://eprint.iacr.org/2021/600}{Porter et al.}, and
+\href{https://eprint.iacr.org/2022/709}{Boudgoust et al., Theorem~3.1}.
+
+\paragraph{Two ways to sample primes.}
+Draw \(\lceil(\log n)^3\rceil\) independent rational primes uniformly from
+\([n^c,2n^c]\), for fixed \(c>0\). Choose a prime ideal above each and
+either sign. With probability \(1-n^{-\Omega_c(1)}\), their product takes
+\(\exp(O_c(\log^2 n))\poly(\beta)\) time, even though it fails to extend
+from the first standard field of degree at least \((\log n)^2\).
+For prime ideals sampled uniformly subject to absolute norm at most
+\(B=n^{cn}\), almost all are completely split primes \(P\) above
+\(p>\sqrt B\), and \(W_d(P)=p\) at every \(d<n\). The width theorem
+leaves exact SVP in that regime open. Felderhoff, Pellet-Mary, Stehlé
+and Wesolowski study reductions for the distribution indexed by
+absolute norm. \href{https://eprint.iacr.org/2023/1370}{TCC 2023}.
+
+\paragraph{A check in the original metric.}
+In degree eight take \(d=2\), \(i=\zeta^4\), \(P=(17,\zeta-3)\), and
+target \((9,-13,18,4,-17,11,7,-3)/11\). Independent enumeration in
+all eight coordinates checked the reported distances and multiplicities.
+\[
+\begin{array}{lrrr}
+\toprule
+ I & W_2 & \text{squared minimum (count)}&\text{squared target distance}\\
+\midrule
+ \pi(2+i)P                 &17&20\ (80)&838/121\\
+ \pi^{-5}(2+i)^{-1}P^{-1} &17&1/17\ (16)&302/10285\\
+\bottomrule
+\end{array}
+\]
+In degree 64 the product at 17 and 257 needed 4,369 states at its
+widest cut. Independent enumeration in eight smaller blocks was
+faster on the reported target.
+
+\paragraph{Where to find the proofs.}
+The main paper \href{../exact-decoding.pdf}{\emph{Small Carries, Large
+Moduli}} proves both theorems in \emph{The algorithm from an ideal basis}
+and \emph{An arithmetic bound for the measured width}. The separation
+example and both sampling laws are proved in \emph{Where the gain occurs}.
+The section \emph{Exact shortest vectors for trinomials of bounded
+coefficient height} gives a complementary quasipolynomial algorithm
+for ideals presented by a sparse generator.
+The \href{dyadic-companion.pdf}{\emph{Reference theory for exact lattice
+decoding}} develops the local prime arithmetic in \emph{Prime descent
+in the power basis}, the trellis in \emph{A decoder from the lattice
+basis}, and a version for invariant metrics in \emph{A hidden subfield
+with a bounded odd ideal factor}.
+\end{document}

@@ -1,0 +1,115 @@
+\section{Lee decoding from reciprocal odd checks}
+\label{sec:reciprocal-lee}
+
+Let \(R=\Z[X]/(X^n+1)\), where \(n\ge2\) is a power of two. Write
+\(\|x\|_1=\sum_i|x_i|\) and \(\|x\|^2=\sum_i x_i^2\) in the coefficient
+basis. Fix a prime \(p\equiv-1\bmod 2n\), an element
+\(\omega\in\F_{p^2}\) of order \(2n\), and \(1\le 2k\le n\) with \(2k<p\).
+Consider the ring homomorphism
+\[
+  \Phi(x)=\bigl(x(1)\bmod 2,\ S_1(x),\ldots,S_k(x)\bigr),
+  \qquad S_j(x)=x(\omega^{2j-1})\in\F_{p^2}.
+\]
+Berlekamp's negacyclic Lee decoder uses odd moments
+\cite{berlekampLee}. In the present residue class, Frobenius supplies
+the inverse moments as well. Reciprocal defining sets also occur in
+the theory of reversible negacyclic codes \cite{reversibleLee}.
+
+\begin{theorem}\label{thm:reciprocal-lee}
+Given \(\omega\) and a value of \(\Phi\), a deterministic algorithm
+polynomial in \(n\) and \(\log p\) returns the unique integer word of
+Lee weight at most \(2k\) with that value, or reports its absence.
+The ideal \(I=\ker\Phi\) has index \(2p^{2k}\), and every nonzero
+\(x\in I\) satisfies \(\|x\|^2\ge\|x\|_1\ge4k+2\).
+\end{theorem}
+
+\begin{proof}
+For a word of Lee weight \(w\le2k\), form a multiset \(U\) containing
+\(|x_i|\) copies of \(\operatorname{sgn}(x_i)\omega^i\) at each nonzero
+coordinate \(i\). Thus \(U\) never contains both \(a\) and \(-a\).
+Its odd power sums are \(S_j(x)\), and the corresponding sums of the
+inverse elements are \(S_j(x)^p\), since \(\omega^p=\omega^{-1}\).
+Set \(D(T)=\prod_{a\in U}(1-aT)\) and \(f(T)=D(-T)/D(T)\).
+The given moments determine
+\[
+ F(T)=\exp\!\left(2\sum_{j=1}^k
+       S_j\,\frac{T^{2j-1}}{2j-1}\right)
+       \pmod {T^{2k+1}}.
+\]
+Indeed, expansion of the logarithm of each
+\((1+aT)/(1-aT)\) gives \(f(T)\equiv F(T)\). All divisions through
+degree \(2k\) are valid. At infinity each such factor satisfies
+\((T+a)/(T-a)=-(1+a^{-1}T)/(1-a^{-1}T)\). Consequently
+\[
+ f(1/T)\equiv(-1)^s F^{(p)}(T)\pmod {T^{2k+1}},
+ \qquad s=x(1)\bmod 2=w\bmod 2,
+\]
+where the superscript applies Frobenius to the coefficients.
+
+Take \(s\in\{0,1\}\), put \(h=2k-s\), and write
+\(Q^*(T)=T^hQ(1/T)\) for any polynomial of degree at most \(h\).
+Solve the following affine linear equations for \(Q\), with \(Q(0)=1\):
+\[
+ \begin{aligned}
+ Q(-T)&\equiv F(T)Q(T)                    &&\pmod {T^{2k+1}},\\
+ Q^*(-T)&\equiv F^{(p)}(T)Q^*(T)           &&\pmod {T^{2k+1}}.
+ \end{aligned}
+\]
+The signs in the second line cancel because \(h\equiv s\bmod2\).
+Any true denominator gives a solution
+\(P(T)=D(T)(1+T^2)^{(h-w)/2}\). The even factor pads the degree
+to \(h\) while preserving the ratio at both places.
+
+For any two solutions \(P,Q\), the first line implies that
+\(C(T)=Q(-T)P(T)-P(-T)Q(T)\) is divisible by \(T^{2k+1}\).
+The second implies that \(T^{2h}C(1/T)\) is divisible by the same
+power. Hence \(\deg C\le2h-2k-1<2k+1\) unless \(C=0\), forcing
+\(C=0\). This argument also covers solutions of degree less than \(h\).
+When a true word exists, coprimality of \(D(T)\) and \(D(-T)\) now
+shows that every solution is \(Q(T)=D(T)H(T)\), with the common
+multiplier \(H(-T)=H(T)\). Thus any solution yields the true reduced
+denominator upon cancellation of \(\gcd(Q(T),Q(-T))\) and normalization
+at zero. Test all \(2n\) factors \(1-aT\), with \(a=\pm\omega^i\),
+by repeated division to recover signed integer multiplicities. Accept
+only a fully split denominator giving a word of weight at most \(2k\)
+with the prescribed checks and parity. Inconsistency or failed
+verification proves absence, and the reduced denominator proves
+uniqueness. The linear system, trial divisions, and verification use
+polynomially many finite-field operations.
+
+Frobenius pairs the exponents \(2j-1\) and \(-(2j-1)\bmod 2n\).
+These \(k\) distinct pairs give distinct quadratic factors of
+\(X^n+1\bmod p\). The Chinese remainder theorem gives surjectivity
+onto the \(k\) field coordinates, independently of reduction
+modulo \((2,X-1)\), proving the index. A kernel word of Lee weight
+at most \(4k\) can be written as \(x'-x''\) by splitting its signed
+units into two groups of size at most \(2k\) and negating the second.
+Then \(\Phi(x')=\Phi(x'')\), so uniqueness gives \(x'=x''\).
+Every kernel word has even Lee weight, which gives the stated bound.
+\end{proof}
+
+\begin{corollary}\label{cor:reciprocal-lee-graph}
+For any \(a\in R/I\), give the graph
+\(\{(x,y)\in R^2:x\bmod I=a(y\bmod I)\}\) the squared norm
+\(\|x\|^2+2k\|y\|^2\). For any bound \(B<4k\), one call to the
+decoder decides whether the graph contains a nonzero word of squared
+norm at most \(B\). If it does, the algorithm finds the exact minimum
+and every minimizing word.
+\end{corollary}
+
+\begin{proof}
+A nonzero word with \(y=0\) costs at least \(4k+2\). Every remaining
+word under the bound has \(\|y\|^2=1\), so its tag \(y=\pm X^i\) is a
+unit acting by a signed coordinate permutation. Multiplying both
+coordinates by \(y^{-1}\) gives \((z,1)\) with \(z\bmod I=a\) and
+\(\|z\|_1\le\|z\|^2\le B-2k\). Decode \(a\) and test this squared
+norm bound. Upon acceptance the minimum is \(2k+\|z\|^2\) and the
+minimizers are exactly \((yz,y)\) for the \(2n\) signed monomials \(y\).
+\end{proof}
+
+For \(4k\le n\), the \(\binom n{4k}\) binary words of weight \(4k\)
+all have even parity. Some coset of \(I\) thus contains at least
+\(\lceil\binom n{4k}/p^{2k}\rceil\) such words, each of squared norm
+strictly below the kernel minimum. At \(n=65536\), \(p=131071=2n-1\)
+and \(k=22\), this gives more than \(2^{213}\) weight-\(88\) words in
+one coset. This counting argument proves existence of the coset.

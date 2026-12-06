@@ -1,0 +1,96 @@
+{
+  "all_proofs_passed_with_warnings_as_errors": true,
+  "source_sha256": "f66785e5f7f0aac62e6b6b7981f157ee38e4f6de1f51507e47f17ff1f5c861c8",
+  "lean_version": "Lean (version 4.35.0, arm64-apple-darwin24.6.0, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+  "axioms": {
+    "Rumor.CanonicalCode.scalar_commutes": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Rumor.CanonicalCode.pi_scalar": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Rumor.CanonicalCode.scalar_pi": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rumor.CanonicalCode.inverse_half_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rumor.CanonicalCode.scalar_injective": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Rumor.CanonicalCode.pi_injective": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rumor.CanonicalCode.power_mem": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Rumor.CanonicalCode.scalar_mem": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Rumor.CanonicalCode.pi_mem": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Rumor.CanonicalCode.scalar_coset_image": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rumor.CanonicalCode.kernel_gap_transfer": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rumor.CanonicalCode.allOdd_iff_double_coset": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rumor.CanonicalCode.double_injective": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Rumor.CanonicalCode.odd_code_restoration": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rumor.CanonicalCode.odd_code_decision": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rumor.CanonicalCode.coefficient_inverse_half": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "formalized_scope": [
+    "Actual geometric endomorphism with pi*S=S*pi=2 under J^n=-1",
+    "All-odd integer coefficient class as an ambient doubled coset",
+    "Exact scalar image of the primitive coset on a twice-saturated J-stable subgroup",
+    "Transported bounded decision predicate and strict even-kernel gap",
+    "Integral coefficient inverse characterized by pi*y=2*x"
+  ],
+  "explicit_interface_hypotheses": [
+    "I is a twice-saturated additive subgroup of the coefficient lattice",
+    "I is stable under the supplied integral action J",
+    "The supplied primitive anchor delta has all-odd S*delta"
+  ],
+  "analytic_frame_or_condition_number_formalized": false,
+  "rational_subspace_intersection_instantiation_formalized": false,
+  "optimizer_or_quantum_runtime_formalized": false,
+  "global_audit_modified": false
+}

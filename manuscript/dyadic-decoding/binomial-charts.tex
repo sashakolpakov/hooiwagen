@@ -1,0 +1,93 @@
+\subsection{Decoding through a binomial subideal}\label{sec:binomial-charts}
+
+An ideal of large index can contain a subideal with a basis of
+two-coordinate vectors. The relevant index is then the number of
+cosets of this smaller lattice in the input.
+
+\begin{theorem}\label{thm:binomial-charts}
+Let \(n\ge2\) be a power of two, \(\zeta=\zeta_{2n}\), and let \(I\)
+be a fractional ideal of \(R=\Z[\zeta]\) given by a rational coefficient basis. For
+\(1\le j<n\) and \(a,b\in\Q\), let \(g=a-b\zeta^j\ne0\) range over
+the elements of \(I\) of this form, and put \(H=\min_g[I:gR]\).
+One shortest nonzero vector of \(I\), or one closest vector to an
+arbitrary rational target in the coefficient metric, can be found
+deterministically in \(H\poly(n,\beta)\) bit operations. The minimizing
+binomial and its index can be found in polynomial time before decoding.
+\end{theorem}
+
+\begin{proof}
+Fix \(j\) and put \(m=n/\gcd(n,j)\). Multiplication by \(\zeta^j\)
+in the power basis is a signed permutation \(U\). Each cycle has
+length \(m\) and sign product \(-1\), since \(j/\gcd(n,j)\) is odd.
+Thus the eigenvalues on each cycle are the roots of \(X^m+1\).
+For \(B=a\,\mathrm{Id}-bU\),
+\[
+   [I:gR]=\frac{|\det B|}{\operatorname{covol}(I)}
+      =\frac{(|a|^m+|b|^m)^{n/m}}{\operatorname{covol}(I)}.
+\]
+To minimize this expression, compute the planar lattice
+\(\{(a,b)\in\Q^2:a-b\zeta^j\in I\}\) by integer normal form.
+It has full rank since \(I\) has full rank. Find its shortest
+Euclidean length \(\lambda\) by planar lattice reduction.
+Every minimizer of the \(\ell_m\)-norm has Euclidean length at most
+\(\sqrt2\,\lambda\), by comparison with a Euclidean shortest vector.
+Enumerate the nonzero lattice points in this disk using the reduced
+basis and compare their rational \(m\)th powers. Disks of radius
+\(\lambda/2\) about the enumerated points have disjoint interiors,
+so their number is bounded by an absolute constant. Take the best
+index over \(j\). This procedure also retains generators whose two
+coefficients have a common integer factor.
+
+Enumerate representatives \(u\) of \(I/gR\) by Smith form. For a target
+\(t\), set \(s=B^{-1}(t-u)\). In this coset we minimize
+\(\|B(z-s)\|_2^2\) over \(z\in\Z^n\). The cycles of \(U\) are
+independent. On one cycle all singular values lie between
+\((|a|+|b|)/m\) and \(|a|+|b|\). Indeed, each eigenvalue of \(U\)
+has angular distance at least \(\pi/m\) from either \(1\) or \(-1\),
+and \(\sin(\pi/(2m))\ge1/m\). Rounding the \(m\) entries of \(s\)
+therefore gives an incumbent of length at most
+\((|a|+|b|)\sqrt m/2\) on that cycle. Every optimum on it satisfies
+\[
+                     |z_i-s_i|\le m\sqrt m/2 .
+\]
+The integer choices in each interval are polynomially many regardless
+of the target coordinates. Each term
+\((a z_i-b(Uz)_i-(t-u)_i)^2\) uses only two adjacent choices.
+Fix the last choice on a cycle, keep the least prefix cost ending at
+each successive choice, and include the closing edge. Predecessors
+recover a minimizing vector. Rational arithmetic and comparison of
+squared bounds take polynomial bit length.
+
+For SVP, price the nonzero cosets at target zero. The zero coset has
+squared minimum \(a^2+b^2\), attained by \(Be_i\). For \(ab\ne0\)
+this follows from
+\[
+ \|Bz\|_2^2=(|a|-|b|)^2\|z\|_2^2+
+              |ab|\,\|z-\operatorname{sgn}(ab)Uz\|_2^2.
+\]
+For nonzero integral \(z\) the last difference is nonzero and has even
+coefficient sum, hence squared length at least two. When \(ab=0\)
+the basis is a scaled signed permutation.
+\end{proof}
+
+For odd \(j\) and coprime integers \(a,b\) with \(b\ne0\), reduction at
+\(\zeta^j=a/b\bmod (a^n+b^n)\) identifies \(R/gR\) with
+\(\Z/(a^n+b^n)\Z\), since the denominator is invertible and the two
+rings have the same order. For the ideal \(P\) of a single check at this
+root modulo an odd prime \(p\mid a^n+b^n\), it follows that
+\([P:gR]=(a^n+b^n)/p\). In degrees 256 and 512 the respective primes
+\(14^{256}+5^{256}\) and \(13^{512}+2^{512}\) give index one.
+In degree 128 the prime \((3^{128}+2^{128})/257\) gives 257 cosets
+for the displayed binomial.
+
+For the integer base \(a\) with \(|a|\ge2\) and \(b=1\), each site
+needs at most six choices. At an optimum, testing \(z\pm e_i\) gives
+\(|(B^tB(z-s))_i|\le(a^2+1)/2\). The diagonal exceeds the absolute
+off-diagonal row sum by at least \((|a|-1)^2\), so
+\(\|z-s\|_\infty\le (a^2+1)/(2(|a|-1)^2)\le5/2\).
+Micciancio's linear-time algorithm for parity-check power gadgets
+treats the triangular radix basis at modulus \(a^n\). The cyclotomic
+binomial here has a signed closing edge at each cycle and allows a
+finite-index overideal.
+\href{https://eprint.iacr.org/2026/2833}{\emph{The Closest Vector
+Problem on Gadget Lattices}, Theorem~4.3 (2026).}

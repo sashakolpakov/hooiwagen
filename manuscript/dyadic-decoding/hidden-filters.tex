@@ -1,0 +1,72 @@
+\subsection{Finding generators from a Gram matrix}
+\label{sec:hidden-filters}
+
+The trinomial bound has a deterministic consequence when only the
+invariant Gram matrix and root action are supplied. Suppose the input is
+isometric, compatibly with this action and up to a positive scale, to
+\(gR\) for a trinomial of primitive height at most \(H\). Try the
+\(O(n^2 H^3)\) signed triples and placements after a monomial rotation,
+forming the ideal \(J=gR\) for each. The determinant and
+prescribed-generator test in Proposition~\ref{prop:hidden-chart} applies
+to any one specified \(J\) in polynomial bit time. It supplies the
+isometry or rules out the candidate. Apply Theorem~\ref{thm:trinomial-svp}
+at the first match. This recognizes the promise and solves exact SVP in
+deterministic classical quasipolynomial time for
+\(\log(2H)=(\log n)^{O(1)}\).
+
+\paragraph{A hidden dominant generator of arbitrary height.}
+Suppose instead that some unknown compatible coordinates identify the
+input with \(gR\) in the coefficient norm up to scale, where \(g\)
+has a dominant coefficient. The following zero-error quantum
+quasipolynomial algorithm needs neither the coordinates nor \(g\).
+Clear the Gram denominators first. In the field coordinates of
+Proposition~\ref{prop:hidden-chart}, write the given squared norm as
+\(\operatorname{Tr}(\alpha x\bar x)/n\) on a known fractional ideal
+\(I\). Form \(P=\alpha I\bar I\) and \(s=\N(P)^{1/n}\). The hidden
+basis element \(b\) generates \(I\). Its profile
+\(h=\alpha b\bar b=cg\bar g\), with \(c>0\) the scale, generates
+\(P\). The ideal is integral: each coefficient of
+\(\alpha x\bar y\) is an inner product of \(x\) with a translate of
+\(y\), which is integral. In particular \(s\ge1\).
+
+Write \(\operatorname{GM}\) for the geometric mean over embeddings.
+Every filter in Proposition~\ref{prop:dominant-svp} is a nonzero
+algebraic integer, so \(\operatorname{GM}(|F|^2)\ge1\). Applying
+concavity of the logarithm at each embedding shows
+\(\operatorname{GM}(\mathbb E|F|^2)\ge1\).
+The same pointwise bound used there gives
+\(\operatorname{GM}(|g|)\ge A/2\). Hence
+\[
+ \|h\|_1\le c\|g\|_1^2\le4cA^2\le16s,
+ \qquad s=c\operatorname{GM}(|g|)^2.
+\]
+This last inequality makes the unknown profile accessible. Take
+\(D=\lceil16s\rceil\) by exact root comparison. Independently draw
+4096 atoms from the signed coefficient vectors and zero, with mean
+\(h/D\), assigning probability \(|h_j|/D\) to the signed \(j\)-th
+atom. The squared error of \(D\) times their empirical mean has
+expectation at most \(D^2/4096\). Try all such rational targets.
+One is within \(D/64\le17s/64<s/3\) of \(h\).
+
+Apply the zero-error bounded-distance list algorithm of
+\cite[Theorem~B(a)]{galactic} to the coefficient ideal \(P\) at each
+target, with parameter three. Its minimum normalized determinant is
+\(s\): the first space in the canonical filtration is invariant under
+multiplication by \(X\), which acts irreducibly. The algorithm returns
+at most one point and covers the ball of radius \(s/3\). A nonempty
+list consists of a nearest point, of bit length polynomial in the
+target and the ideal representation. Repeat flagged failures as in the
+zero-error algorithm. For each candidate \(h'\), test total positivity
+and \(P=h'R\). The prescribed-generator test
+\cite[Theorem~1.3]{lenstra} on \((I,h'/\alpha)\) finds a generator
+\(b'\) of that profile if one exists. In each recovered basis try
+every pair of filters from
+\(\{1\}\cup\{1\pm X^j:0<j<n\}\) and every output of squared
+length at most eight. Map the retained words back and keep the
+shortest in the input norm. Every candidate is an actual lattice
+point. For the true profile, any two generators differ by a unit
+\(v\) with \(v\bar v=1\), whose unit coefficient norm makes it a
+signed monomial. Thus the argument of Proposition~\ref{prop:dominant-svp}
+covers every minimum in that chart. The number of targets is at most
+\((2n+1)^{4096}\), and the expected time per target is quantum
+quasipolynomial in the written input. This is a promise algorithm.

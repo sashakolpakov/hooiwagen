@@ -1,0 +1,85 @@
+\subsection{Affordable projections at every rational cut}
+\label{sec:projection-enumeration}
+
+Let \(P\) be a prime above \(p\equiv1\bmod 2n\) in the coefficient lattice
+\(\Z[\zeta_{2n}]\), and write \(\mu=\min_{0\ne x\in P}\|x\|^2\).
+An orthogonal projection can have many short points even when just one
+orbit attains the original minimum. We count the points visited by
+complete sphere enumeration and the distinct compatibility classes they
+can represent. Both estimates allow the coordinates to depend on \(P\).
+
+\begin{proposition}\label{prop:projection-enumeration}
+Let \(n\) tend to infinity through powers of two and choose a split prime
+\(2^{n/4}\le p<2^{1+n/4}\) uniformly. Except for a fraction
+\(O(n^2\log n\,2^{-.017n})\), every \(P\mid p\) has \(\mu>n/32\)
+and satisfies the following statements for all sufficiently large \(n\).
+\begin{enumerate}
+\item For every rational subspace \(V\) of dimension at least \(n/64\),
+complete sphere enumeration of \(\pi_V P\) through squared radius
+\(\mu/2\) visits more than \(2^{.012n}\) nodes in every ordered basis.
+Here \(\pi_V\) denotes orthogonal projection.
+\item In every rational \(n/128\)-plane \(W\), more than \(2^{.006n}\)
+distinct classes of \(\pi_W P/(P\cap W)\) have representatives of
+squared length at most \(n/128\).
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+At \(t=1/64\) the number of integer words through squared radius \(n/32\)
+is bounded by
+\[
+   t^{-n/32}\Big(\sum_{j\in\Z}t^{j^2}\Big)^n
+   \le (2^{6/32}\,65/63)^n<2^{.233n}.
+\]
+Each nonzero word has absolute field norm at most \((n/32)^{n/2}\).
+It can lie above only \(O(\log n)\) rational primes in the interval.
+Siegel--Walfisz gives \(\gg 2^{n/4}/n^2\) split primes there
+\cite{sw}, proving the exceptional fraction claimed.
+
+Write \(P^\#\) for the Euclidean dual. Every rank-\(k\) sublattice of
+\(P^\#\) has covolume at least \(p^{-k/n}\).
+Indeed, in any lattice take a nonzero primitive sublattice minimizing
+the rank-th root of its covolume and having maximal rank among the
+minimizers. Its span is unique. For two primitive sublattices the
+product of the covolumes of their intersection and saturated sum is at
+most the product of their covolumes, by orthogonal projection modulo the
+intersection. The rank identity then makes the saturated sum of two
+minimizers a minimizer as well. Thus the chosen span in \(P^\#\) is
+invariant under the isometry \(\zeta_{2n}\). Its minimal polynomial
+\(X^n+1\) is irreducible, so this span is full, and
+\(\operatorname{covol}(P^\#)=1/p\) gives the assertion.
+
+For any rational \(k\)-plane \(W\), the identity
+\((\pi_W P)^\#=P^\#\cap W\) now gives
+\(\operatorname{covol}(\pi_W P)\le p^{k/n}\).
+Some translate of the \(k\)-ball of radius \(r/2\) contains at least
+its volume divided by this covolume in lattice points, by averaging over
+a fundamental domain. Subtract one of these points from all of them.
+The resulting distinct points lie in the centered ball of radius \(r\).
+For \(r^2=k\), Stirling's formula therefore gives
+\[
+ \log_2|\pi_W P\cap B_W(0,\sqrt{k})|
+ \ \ge\ k\left(\tfrac12\log_2(\pi\mathrm e/2)-\tfrac14-o(1)\right)
+ \ >\ .78k
+\]
+for both dimensions in the proposition.
+
+In an ordered basis of \(\pi_V P\), project off the first
+\(\dim V-k\) basis vectors, within \(V\). The resulting rational
+\(k\)-plane \(W\) satisfies \(\pi_W\pi_V P=\pi_W P\).
+The suffix tuples at this level of Gram--Schmidt enumeration are in
+bijection with the points of \(\pi_W P\) within the search radius.
+Take \(k=n/64<\mu/2\) to obtain the first bound.
+For the second take \(k=n/128\). Two representatives of norm at most
+\(\sqrt{k}\) in the same class differ by an element of \(P\) of squared
+norm at most \(4k<\mu\), so they coincide.
+\end{proof}
+
+The quotient in the second assertion records which projected prefixes
+can share the same complementary vector in \(P\). Each prefix counted
+has a lift in \(P\); its least-energy lift may exceed the search cap.
+The first assertion applies in particular to either real half
+\(vK^+\) or \(ivK^+\), with any rational anchor \(v\ne0\).
+It charges an explicit enumeration at its intermediate level.
+A procedure that prices a whole set of prefixes together can avoid
+visiting them individually.

@@ -1,0 +1,237 @@
+{
+  "cases": [
+    {
+      "degree": 2,
+      "modulus": 2,
+      "module_size": 4,
+      "scalar_group_size": 4,
+      "sector_dimension": 3,
+      "orbit_lengths": [
+        1,
+        2
+      ],
+      "projection_probability_for_maximally_mixed_position_state": "3/4",
+      "orbit_invariance": true,
+      "weighted_self_adjoint": true,
+      "commuting_compressions": true,
+      "orbit_convolution": true,
+      "checked_products": 32,
+      "ordinary_group_law_counterexample": {
+        "s": [
+          1,
+          0
+        ],
+        "t": [
+          0,
+          1
+        ],
+        "entry": [
+          0,
+          0
+        ],
+        "product_entry": "1/2",
+        "single_translation_entry": "0"
+      },
+      "example_matrix": null
+    },
+    {
+      "degree": 2,
+      "modulus": 3,
+      "module_size": 9,
+      "scalar_group_size": 4,
+      "sector_dimension": 3,
+      "orbit_lengths": [
+        1,
+        4
+      ],
+      "projection_probability_for_maximally_mixed_position_state": "1/3",
+      "orbit_invariance": true,
+      "weighted_self_adjoint": true,
+      "commuting_compressions": true,
+      "orbit_convolution": true,
+      "checked_products": 32,
+      "ordinary_group_law_counterexample": {
+        "s": [
+          2,
+          0
+        ],
+        "t": [
+          1,
+          0
+        ],
+        "entry": [
+          0,
+          0
+        ],
+        "product_entry": "1/4",
+        "single_translation_entry": "1"
+      },
+      "example_matrix": [
+        [
+          "0",
+          "1",
+          "0"
+        ],
+        [
+          "1/4",
+          "1/4",
+          "1/2"
+        ],
+        [
+          "0",
+          "1/2",
+          "1/2"
+        ]
+      ]
+    },
+    {
+      "degree": 2,
+      "modulus": 4,
+      "module_size": 16,
+      "scalar_group_size": 4,
+      "sector_dimension": 6,
+      "orbit_lengths": [
+        1,
+        2,
+        4
+      ],
+      "projection_probability_for_maximally_mixed_position_state": "3/8",
+      "orbit_invariance": true,
+      "weighted_self_adjoint": true,
+      "commuting_compressions": true,
+      "orbit_convolution": true,
+      "checked_products": 32,
+      "ordinary_group_law_counterexample": {
+        "s": [
+          3,
+          1
+        ],
+        "t": [
+          3,
+          1
+        ],
+        "entry": [
+          0,
+          0
+        ],
+        "product_entry": "1/4",
+        "single_translation_entry": "0"
+      },
+      "example_matrix": null
+    },
+    {
+      "degree": 2,
+      "modulus": 5,
+      "module_size": 25,
+      "scalar_group_size": 4,
+      "sector_dimension": 7,
+      "orbit_lengths": [
+        1,
+        4
+      ],
+      "projection_probability_for_maximally_mixed_position_state": "7/25",
+      "orbit_invariance": true,
+      "weighted_self_adjoint": true,
+      "commuting_compressions": true,
+      "orbit_convolution": true,
+      "checked_products": 32,
+      "ordinary_group_law_counterexample": {
+        "s": [
+          2,
+          3
+        ],
+        "t": [
+          2,
+          2
+        ],
+        "entry": [
+          0,
+          0
+        ],
+        "product_entry": "1/4",
+        "single_translation_entry": "0"
+      },
+      "example_matrix": null
+    },
+    {
+      "degree": 4,
+      "modulus": 2,
+      "module_size": 16,
+      "scalar_group_size": 8,
+      "sector_dimension": 6,
+      "orbit_lengths": [
+        1,
+        2,
+        4
+      ],
+      "projection_probability_for_maximally_mixed_position_state": "3/8",
+      "orbit_invariance": true,
+      "weighted_self_adjoint": true,
+      "commuting_compressions": true,
+      "orbit_convolution": true,
+      "checked_products": 32,
+      "ordinary_group_law_counterexample": {
+        "s": [
+          0,
+          1,
+          1,
+          1
+        ],
+        "t": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "entry": [
+          0,
+          2
+        ],
+        "product_entry": "1/2",
+        "single_translation_entry": "0"
+      },
+      "example_matrix": null
+    },
+    {
+      "degree": 4,
+      "modulus": 3,
+      "module_size": 81,
+      "scalar_group_size": 8,
+      "sector_dimension": 11,
+      "orbit_lengths": [
+        1,
+        8
+      ],
+      "projection_probability_for_maximally_mixed_position_state": "11/81",
+      "orbit_invariance": true,
+      "weighted_self_adjoint": true,
+      "commuting_compressions": true,
+      "orbit_convolution": true,
+      "checked_products": 32,
+      "ordinary_group_law_counterexample": {
+        "s": [
+          2,
+          0,
+          0,
+          0
+        ],
+        "t": [
+          1,
+          2,
+          2,
+          0
+        ],
+        "entry": [
+          0,
+          2
+        ],
+        "product_entry": "1/8",
+        "single_translation_entry": "1"
+      },
+      "example_matrix": null
+    }
+  ],
+  "all_checks_passed": true,
+  "quantum_state_factory_implemented": false,
+  "universal_svp_solver_implemented": false
+}

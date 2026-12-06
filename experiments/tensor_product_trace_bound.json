@@ -1,0 +1,69 @@
+{
+  "all_exact_checks_passed": true,
+  "small_Sym2_inverse_norm_identity_checked": true,
+  "small_Sym2_trace_identity_checked": true,
+  "base_input_sha256": "8ce2722857f9eed8b32c355c62cc89b7f727e76df3c33b53364ec6ec762394eb",
+  "characteristic_obstruction_sha256": "65e547cd890074c418362550da4d6297e975b2167352e73e9b6e4d8c6a95aba7",
+  "characteristic_lower_bound_dependency": "Previously verified complete norm<=8 exclusion and modulo8 argument",
+  "degree2_obstruction_all_odd_covector_products": true,
+  "degree2_obstruction_arbitrary_nonnegative_weights": true,
+  "records": [
+    {
+      "scalar_extension_copies": 1,
+      "dimension": 32,
+      "full_upper_action_used": true,
+      "trace_A": 576,
+      "trace_A_squared": 10432,
+      "trace_Sym2_A": 171104,
+      "odd_dual_minimum": 16,
+      "degree2_certificate_weight_cap": "5347/4",
+      "raw_q_cap_strictly_less_than": 37,
+      "primitive_minimum_lower_from_base_bounds": 52,
+      "primitive_upper_witness_energy": 54,
+      "kernel_lower_bound": 68,
+      "adjacent_minimum_orbit_inner_product": null,
+      "affine_grid_energy_witnesses": null
+    },
+    {
+      "scalar_extension_copies": 2,
+      "dimension": 64,
+      "full_upper_action_used": true,
+      "trace_A": 1152,
+      "trace_A_squared": 20864,
+      "trace_Sym2_A": 673984,
+      "odd_dual_minimum": 32,
+      "degree2_certificate_weight_cap": "10531/8",
+      "raw_q_cap_strictly_less_than": 38,
+      "primitive_minimum_lower_from_base_bounds": 54,
+      "primitive_upper_witness_energy": 54,
+      "kernel_lower_bound": 68,
+      "adjacent_minimum_orbit_inner_product": null,
+      "affine_grid_energy_witnesses": null
+    },
+    {
+      "scalar_extension_copies": 4,
+      "dimension": 128,
+      "full_upper_action_used": true,
+      "trace_A": 2304,
+      "trace_A_squared": 41728,
+      "trace_Sym2_A": 2675072,
+      "odd_dual_minimum": 64,
+      "degree2_certificate_weight_cap": "20899/16",
+      "raw_q_cap_strictly_less_than": 38,
+      "primitive_minimum_lower_from_base_bounds": 54,
+      "primitive_upper_witness_energy": 54,
+      "kernel_lower_bound": 68,
+      "adjacent_minimum_orbit_inner_product": -3,
+      "affine_grid_energy_witnesses": [
+        54,
+        90,
+        124
+      ]
+    }
+  ],
+  "available_cvxpy_solvers": [],
+  "SDP_job_run": false,
+  "large_Sym2_matrix_constructed": false,
+  "Gram_freedom_or_full_SOS_refuted": false,
+  "quasipolynomial_exact_svp_refuted": false
+}

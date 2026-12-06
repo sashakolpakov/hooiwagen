@@ -1,0 +1,7 @@
+'Rumor.UnimodularProjection.gram_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rumor.UnimodularProjection.projection_commutes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rumor.UnimodularProjection.restricted_surjective_of_retraction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Rumor.UnimodularProjection.gram_nonunit_of_proper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rumor.UnimodularProjection.gram_det_at_least_two' depends on axioms: [propext, Classical.choice, Quot.sound]

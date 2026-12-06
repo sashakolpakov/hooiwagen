@@ -1,0 +1,121 @@
+{
+  "all_proofs_passed_with_warnings_as_errors": true,
+  "source_sha256": "34382798e89bf6124bce5ac661dee3262342be68b2b4155e5798df3c11a7758f",
+  "lean_version": "Lean (version 4.35.0, arm64-apple-darwin24.6.0, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+  "axioms": {
+    "Rumor.QuarticResponse.normSq_nonneg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rumor.QuarticResponse.normSq_expand": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rumor.QuarticResponse.correlation_bounds": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rumor.QuarticResponse.energy_sandwich": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rumor.QuarticResponse.reduced_sandwich_constants": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rumor.QuarticResponse.round_error": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rumor.QuarticResponse.sum_update": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rumor.QuarticResponse.normSq_update": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rumor.QuarticResponse.displacement_update": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rumor.QuarticResponse.coordinate_sq_le_norm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rumor.QuarticResponse.normSq_le_four_max": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rumor.QuarticResponse.parity_covering": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rumor.QuarticResponse.norm_le_six_window": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rumor.QuarticResponse.outside_strict_improvement": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rumor.QuarticResponse.window_decision_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rumor.QuarticResponse.mem_windowFinset": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rumor.QuarticResponse.windowFinset_card": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rumor.QuarticResponse.global_minimizer_in_window": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rumor.QuarticResponse.every_global_minimizer_in_window": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "formalized_scope": [
+    "Actual quartic real displacement energy, not an abstract promised quadratic",
+    "Proved rational spectral sandwich for that actual energy",
+    "Actual half-up coordinate rounding and either-parity radius-one witness",
+    "Strict improvement of every integer point outside the 625-point window",
+    "Global parity-CVP bounded decision iff finite-window decision at every threshold",
+    "Exact finite-window cardinality 625",
+    "Finite argmin gives a global parity-restricted closest point",
+    "Every global parity-restricted minimizer lies in the window"
+  ],
+  "explicit_mathematical_hypotheses": [
+    "Real quartic metric parameters c,a with c>0 and 2*abs(a)<=c",
+    "Arbitrary real four-coordinate target and integer parity parameter"
+  ],
+  "closest_point_existence_assumed": false,
+  "covering_or_spectral_bounds_assumed": false,
+  "unit_preprocessing_formalized_in_this_file": false,
+  "growing_degree_or_quantum_optimizer_formalized": false,
+  "global_audit_modified": false
+}

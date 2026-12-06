@@ -1,0 +1,14 @@
+[
+  {
+    "path": "manuscript/review-2026-12-05/exact-decoding-26pp.pdf",
+    "sha256": "85ae6509aa49f3c3204778a9295a224fea8266a520aa3ec0e2a143d23720f68f"
+  },
+  {
+    "path": "manuscript/review-2026-12-05/reference-77pp.pdf",
+    "sha256": "f7fee8255598f9670dfcd5dff862e14d74126066ebec206e01e8bfd30ad7b137"
+  },
+  {
+    "path": "manuscript/review-2026-12-05/exact-decoding-26pp-source.zip",
+    "sha256": "9a7cb346d72a098e0039537403ae09d776279ec182fc5fdb96de4aa890290b68"
+  }
+]

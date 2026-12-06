@@ -1,0 +1,53 @@
+\subsection{One dominant coefficient suffices in any support size}
+\label{sec:dominant-svp}
+
+Suppose a coefficient of \(g\) has magnitude \(A\) at least the sum of
+the magnitudes of all its other coefficients. There can be arbitrarily
+many of them, and equality is allowed. A signed rotation puts the
+dominant term at the constant coefficient, with positive sign. Write
+\[
+ g/A=1-\sum_i p_i U_i,\qquad p_i>0,\quad
+ \delta=1-\sum_i p_i\ge0,
+\]
+where the \(U_i\) are signed nonconstant powers of \(X\). Draw an
+element \(F\) from the list \(1-U_i\) with respective probabilities
+\(p_i\), taking \(F=1\) with the remaining probability \(\delta\).
+Every listed element is nonzero in the field \(\Q[X]/(X^n+1)\).
+
+\begin{proposition}\label{prop:dominant-svp}
+For a supplied nonzero rational generator with a dominant coefficient,
+a deterministic algorithm lists the entire shortest shell in polynomial
+bit time, uniformly in its coefficients, positions and degree.
+\end{proposition}
+
+\begin{proof}
+At each complex embedding, writing \(u_i\) for the value of \(U_i\),
+\[
+ \mathbb E|F|^2=\delta+\sum_i p_i|1-u_i|^2
+               =2\operatorname{Re}(g/A)-\delta\le 2|g|/A.
+\]
+Let \(F'\) be an independent draw. The coefficient norm squared is
+the average of squared absolute values over the embeddings, by
+orthogonality of the powers of \(X\). Consequently
+\[
+ \mathbb E\|FF'x\|^2\le 4\|gx\|^2/A^2.
+\]
+The incumbent \(g\) has squared norm at most \(2A^2\). For each
+shortest \(gx\) there is therefore a pair in the list for which
+the nonzero integral word \(y=FF'x\) has squared norm at most eight.
+Try all pairs and all such \(y\), form \(y/(FF')\) by rational linear
+algebra, and retain it if its coefficients are integers. Evaluate each
+retained word in the original metric and keep all minimizers.
+There are at most \(n^2\) pairs of positive-probability choices and
+\((2n+1)^8\) words, since an integer vector of squared norm at most
+eight is a sum of at most eight signed coordinate vectors. The
+probabilities serve only to prove coverage. The algorithm uses exact
+rational arithmetic of polynomial bit length.
+\end{proof}
+
+The supplied generator itself can miss the minimum. In degrees
+\(n\ge4\) take \(g=2-X-X^{-1}=(1-X)(1-X^{-1})\), of squared length
+six. Both \(1-X\) and \(1+X\) generate the same ideal: their quotients
+are given by the same evaluation map to \(\mathbb F_2\). Thus
+\(gR=(1-X^2)R\) has a vector of squared length two, and its
+properness excludes the signed monomials of squared length one.

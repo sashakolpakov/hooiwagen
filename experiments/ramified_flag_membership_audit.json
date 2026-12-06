@@ -1,0 +1,194 @@
+{
+  "cases": [
+    {
+      "id": "order17-base",
+      "energy": 3,
+      "selected_layer": 0,
+      "layers_with_optimal_columns": [
+        0
+      ],
+      "line_shell_words": 8,
+      "line_smith_factors": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "order17-failed-sampler",
+      "energy": 19,
+      "selected_layer": 0,
+      "layers_with_optimal_columns": [
+        0
+      ],
+      "line_shell_words": 8,
+      "line_smith_factors": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "fresh-nonfree-0",
+      "energy": 88,
+      "selected_layer": 0,
+      "layers_with_optimal_columns": [
+        0
+      ],
+      "line_shell_words": 8,
+      "line_smith_factors": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "fresh-free-0",
+      "energy": 38,
+      "selected_layer": 0,
+      "layers_with_optimal_columns": [
+        0
+      ],
+      "line_shell_words": 8,
+      "line_smith_factors": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "fresh-nonfree-1",
+      "energy": 87,
+      "selected_layer": 0,
+      "layers_with_optimal_columns": [
+        0
+      ],
+      "line_shell_words": 8,
+      "line_smith_factors": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "fresh-free-1",
+      "energy": 45,
+      "selected_layer": 0,
+      "layers_with_optimal_columns": [
+        0
+      ],
+      "line_shell_words": 8,
+      "line_smith_factors": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "fresh-nonfree-2",
+      "energy": 100,
+      "selected_layer": 3,
+      "layers_with_optimal_columns": [
+        3,
+        4
+      ],
+      "line_shell_words": 8,
+      "line_smith_factors": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "fresh-free-2",
+      "energy": 43,
+      "selected_layer": 0,
+      "layers_with_optimal_columns": [
+        0
+      ],
+      "line_shell_words": 8,
+      "line_smith_factors": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "fresh-nonfree-3",
+      "energy": 88,
+      "selected_layer": 0,
+      "layers_with_optimal_columns": [
+        0,
+        1
+      ],
+      "line_shell_words": 8,
+      "line_smith_factors": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "fresh-free-3",
+      "energy": 42,
+      "selected_layer": 0,
+      "layers_with_optimal_columns": [
+        0
+      ],
+      "line_shell_words": 8,
+      "line_smith_factors": [
+        1,
+        1,
+        1,
+        1
+      ]
+    }
+  ],
+  "seed_two_nested_membership": [
+    {
+      "j": 0,
+      "root_shell_surviving": 64,
+      "root_first_eight_surviving": 8,
+      "root_all_lll_surviving": 32
+    },
+    {
+      "j": 1,
+      "root_shell_surviving": 64,
+      "root_first_eight_surviving": 2,
+      "root_all_lll_surviving": 13
+    },
+    {
+      "j": 2,
+      "root_shell_surviving": 64,
+      "root_first_eight_surviving": 1,
+      "root_all_lll_surviving": 8
+    },
+    {
+      "j": 3,
+      "root_shell_surviving": 64,
+      "root_first_eight_surviving": 0,
+      "root_all_lll_surviving": 1
+    },
+    {
+      "j": 4,
+      "root_shell_surviving": 64,
+      "root_first_eight_surviving": 0,
+      "root_all_lll_surviving": 0
+    },
+    {
+      "j": 5,
+      "root_shell_surviving": 0,
+      "root_first_eight_surviving": 0,
+      "root_all_lll_surviving": 0
+    }
+  ]
+}

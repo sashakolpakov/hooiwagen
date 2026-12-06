@@ -1,0 +1,22 @@
+Checking QuarticResponse.lean
+
+Checking QuarticResponseAudit.lean
+'Rumor.QuarticResponse.normSq_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rumor.QuarticResponse.normSq_expand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rumor.QuarticResponse.correlation_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rumor.QuarticResponse.energy_sandwich' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rumor.QuarticResponse.reduced_sandwich_constants' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rumor.QuarticResponse.round_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rumor.QuarticResponse.sum_update' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rumor.QuarticResponse.normSq_update' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rumor.QuarticResponse.displacement_update' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rumor.QuarticResponse.coordinate_sq_le_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rumor.QuarticResponse.normSq_le_four_max' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rumor.QuarticResponse.parity_covering' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rumor.QuarticResponse.norm_le_six_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rumor.QuarticResponse.outside_strict_improvement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rumor.QuarticResponse.window_decision_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rumor.QuarticResponse.mem_windowFinset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rumor.QuarticResponse.windowFinset_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rumor.QuarticResponse.global_minimizer_in_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rumor.QuarticResponse.every_global_minimizer_in_window' depends on axioms: [propext, Classical.choice, Quot.sound]

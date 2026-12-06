@@ -1,0 +1,224 @@
+\section{Shortest vectors for a uniform ring multiplier}\label{sec:uniform-graph}
+
+Let \(R=\Z[\zeta]\), where \(\zeta\) has order \(2n\) and \(n\) is a
+power of two. Give \(R^2\) the ordinary Euclidean coefficient norm.
+For a nonzero integral ideal \(\mathfrak m\) and \(A\in R/\mathfrak m\), put
+\[
+ \Gamma_A(\mathfrak m)=\{(x,y)\in R^2:y\equiv Ax\pmod{\mathfrak m}\},
+ \qquad M=(\N\mathfrak m)^{1/n}.
+\]
+Call a word mixed if both \(x\) and \(y\) are nonzero as elements of
+\(R\). The probabilities below are over the public multiplier. Related
+packing results use double-circulant codes \cite{gz} and cyclotomic
+lattices constructed from codes \cite{moustrou}. Bi and Cheng give
+lower bounds relative to a planted key for random NTRU lattices
+\cite{bicheng}. Here we determine the entire shortest shell with high
+probability on the specified uniform multiplier ensembles.
+The probability calculation for a fixed word is already in
+Gaborit and Zémor's Lemma~3. Lyubashevsky, Peikert and Regev group
+a Gaussian sum for uniform ring equations by ideal divisors in
+the proof of their Theorem~7.4 \cite{lprkit}. Pellet-Mary and Stehlé
+use this principle for a lower bound on the Euclidean minimum with
+a uniform multiplier at unramified prime modulus
+\cite[Lemma~B.1]{pmsntru}. We use a reverse Minkowski estimate to
+bound the ideal-divisor sum at a radius that reaches the
+coordinate vectors.
+
+\begin{proposition}\label{prop:uniform-mixed}
+Fix \(C>0\) and \(0<\varepsilon<1\). Suppose \(M\le n^C\) and
+\[
+ T^2\le\min\{(2-\varepsilon)M^2,\,
+                     (1-\varepsilon)nM/(\pi\mathrm e)\}.
+\]
+For uniform \(A\in R/\mathfrak m\), the probability of a mixed word
+of length at most \(T\) is \(\exp(-\Omega_{C,\varepsilon}(n))\) or
+smaller. This estimate also holds conditional on \(A\) being a unit.
+\end{proposition}
+
+\begin{proof}
+For fixed \(x\), write \(D=xR+\mathfrak m\), \(E=\mathfrak m D^{-1}\),
+\(d=\N D\), and \(v=\N E\), so \(dv=M^n\). Multiplication by \(x\)
+sends the uniform residue to the uniform distribution on
+\(D/\mathfrak m\), of size \(v\). A fixed \(y\in D\) thus gives a
+graph word with probability \(1/v\); other \(y\) cannot occur.
+For this divisor \(D\), bound the number of possible pairs by all
+pairs in \(D\oplus D\) in the ball of radius \(T\).
+
+The determinant-one coefficient lattice \(L=d^{-1/n}D\) and its
+Euclidean dual are stable: every nonzero sublattice has determinant
+at least one in its span. Here are the details. In either lattice take
+a sublattice of maximal rank minimizing determinant to the reciprocal
+rank power. The minimum exists by discreteness of exterior powers.
+For sublattices \(S,V\) the volume inequality
+\(\det(S+V)\det(S\cap V)\le\det(S)\det(V)\) follows by projecting
+a basis extending one for the intersection (use primitive sublattices);
+the zero lattice has determinant one. Consequently the sum of two
+minimizers also minimizes, and maximal rank makes the minimizing
+span unique. Rotation by \(\zeta\) preserves this rational span.
+Its characteristic polynomial \(X^n+1\) is irreducible, so the span
+is full. The minimum is one. The dual has the same rotation symmetry
+and determinant.
+
+Write \(t=10(\log n+2)\), with logarithm base two, and
+\(\rho_s(L)=\sum_{z\in L}\exp(-\pi\|z\|^2/s^2)\).
+The reverse Minkowski theorem gives
+\(\rho_{1/t}(L),\rho_{1/t}(L^*)\le3/2\) \cite[Theorem 1.2]{rsd}.
+Poisson summation gives \(\rho_s(L)=s^n\rho_{1/s}(L^*)\).
+For \(u=T/d^{1/n}\), the number of pairs under consideration is
+therefore bounded by either of
+\[
+ \tfrac94\exp(\pi t^2u^2),\qquad
+ \tfrac94\exp(\pi u^2/s^2)s^{2n}\quad(s\ge t).
+\]
+A nonzero member of \(L\) has length at least one, so a contributing
+divisor must have \(u\ge\sqrt2\). Since \(v^{1/n}=Mu/T\), this implies
+\(v\ge(2/(2-\varepsilon))^{n/2}\).
+
+We will sum these bounds after dividing by \(v\). For any odd prime
+ideal \(P\) the image of \(\zeta\) in its residue field has order
+\(2n\), whence \(\N P\ge2n+1\). There is one dyadic prime of norm
+two, and \(\mathfrak m\) has \(O_C(n)\) distinct odd prime divisors
+by its norm bound. Bounding each local divisor sum by a geometric
+series yields
+\[
+ \sum_{E\mid\mathfrak m}(\N E)^{-1/2}\le\exp(O_C(\sqrt n)),
+ \qquad \sum_{E\mid\mathfrak m}(\N E)^{-1}=O_C(1).
+\]
+The same product bound at exponent one gives
+\(\Pr[A\text{ unit}]=\prod_{P\mid\mathfrak m}(1-1/\N P)=\Omega_C(1)\).
+
+For \(u\le n^{1/4}\) the first Gaussian bound is \(\exp(o(n))\).
+One factor \(v^{-1/2}\) saves \(\exp(-\Omega_\varepsilon(n))\); sum
+the other using the divisor bound. For
+\(n^{1/4}<u\le t\sqrt{n/\pi}\), the second bound with \(s=t\)
+is \(\exp(O(n\log\log n))\), whereas \(v\ge(u/\sqrt2)^n\).
+Again use half of \(v^{-1}\) to sum the divisors.
+For \(u>t\sqrt{n/\pi}\) take \(s=u\sqrt{\pi/n}\). The bound
+including the probability \(1/v\) becomes
+\[
+    \frac{9}{4d}\left(\frac{\pi\mathrm e T^2}{nM}\right)^n
+      \le\frac{9}{4d}(1-\varepsilon)^n .
+\]
+Summing \(1/d\) now costs \(O_C(1)\). The expected mixed count bounds
+the required probability, and conditioning on units changes it by
+at most a bounded factor.
+\end{proof}
+
+\begin{theorem}\label{thm:uniform-rational-graph}
+Fix \(0<\varepsilon<1\). For integers
+\(2\le Q\le(1-\varepsilon)n/(\pi\mathrm e)\), sample \(A\) uniformly
+in \(R/QR\), including nonunits. With probability
+\(1-\exp(-\Omega_\varepsilon(n))\), the squared minimum is \(Q^2\)
+and the shortest vectors are exactly the \(4n\) words
+\((\pm Q\zeta^j,0),(0,\pm Q\zeta^j)\), \(0\le j<n\).
+If \(Q\ge(2+\varepsilon)n/(\pi\mathrm e)\), every multiplier has a
+word of squared norm strictly below \(Q^2\) for sufficiently large \(n\).
+\end{theorem}
+
+\begin{proof}
+Take \(M=T=Q\) in Proposition~\ref{prop:uniform-mixed}. A pure word
+in the second row lies in \(QR\). In the first row it lies in
+\(QJ^{-1}\), where \(J=AR+QR\), by taking valuations in the condition
+\(Ax\in QR\). For each ideal \(E\mid QR\), the event \(E\mid J\) has
+probability \(1/\N E\). Thus
+\[
+ \Pr[\N J\ge2^{n/4}]
+ \le \sum_{\substack{E\mid QR\\\N E\ge2^{n/4}}}\frac1{\N E}
+ \le 2^{-n/8}\sum_{E\mid QR}(\N E)^{-1/2}
+ =\exp(-\Omega(n)).
+\]
+To see why this controls the pure words, take \(z\in J^{-1}\) of
+length at most one. Its denominator ideal
+\(B=\{a\in R:az\in R\}\) has norm at most \(\N J\).
+Separate the even and odd coefficients, writing \(z=u+\zeta v\)
+over \(\Q(\zeta^2)\); the squared norms add. If one component
+vanishes, remove the power of \(\zeta\) and descend. For an element
+of the smaller field its denominator extends to the larger field,
+as is seen on prime valuations. Its denominator norm is squared on
+extension, so the bound \((\N B)^{1/n}<2^{1/4}\) persists at each degree.
+At a first nontrivial split in degree \(d\), let \(H\) be the current
+denominator norm. Its contraction to the half-degree subring has
+index at most \(H\) by injection of the quotients. Multiplying either
+component by this contracted ideal gives an integral ideal. Each
+nonzero component thus has absolute field norm at least \(1/H\)
+and squared coefficient length at least \(H^{-4/d}\), by the
+arithmetic--geometric mean in its embeddings. Two nonzero components
+would have squared lengths summing to more than one. Descent must
+therefore end at a rational number with positive denominator less
+than \(2^{1/4}\), hence an integer. The only nonzero possibilities
+of length at most one are \(\pm1\) times the removed powers of
+\(\zeta\), proving the pure-shell assertion.
+
+For the upper bound, Blichfeldt's argument in dimension \(2n\)
+gives squared minimum
+\[
+        \lambda_1(\Lambda)^2
+         \le\frac{2}{\pi}((n+1)!)^{1/n}\det(\Lambda)^{1/n}.
+\]
+Indeed, scale the lattice to minimum length two. For the \(h\) points
+\(z_i\) of any translate in the ball of radius \(\sqrt2\), pairwise
+separation gives
+\(h\sum_i\|z_i\|^2\ge\sum_{i<j}\|z_i-z_j\|^2\ge2h(h-1)\).
+Consequently the sum of \((1-\|z\|^2/2)_+\) over the translate is
+at most one. Average over a fundamental domain. The integral of the
+weight is \((2\pi)^n/(n+1)!\); rescaling gives the inequality.
+Our graph has determinant \(Q^n\), since the syndrome map is onto.
+Stirling's formula now gives the strict upper bound in the theorem.
+\end{proof}
+
+\paragraph{Digit moduli.}
+Let \(b\ge2\), \(h=1\) or \(h=2\) with \(b\) odd in the second
+case, and \(q=(b^n+1)/h\). Evaluation at \(b\) gives the cyclic
+quotient \(R/\mathfrak m=\Z/q\Z\). For \(h=1\) its kernel is
+\((b-\zeta)R\). For \(h=2\) it is
+\((b-\zeta)(1-\zeta)^{-1}R\): the generator is integral, evaluates
+to \(q\), and has field norm \(q\). For a unit multiplier both pure
+rows have lattice \(\mathfrak m\). To compute its first shell, note
+\[
+ \|(b-\zeta)z\|^2=(b-1)^2\|z\|^2+b\|(1-\zeta)z\|^2.
+\]
+For nonzero integral \(z\), the last squared norm is at least two
+because the coefficient sum in \((1-\zeta)R\) is even. Thus the
+minimum \(b^2+1\) occurs exactly for \(z=\pm\zeta^j\). In the extra
+coset for \(h=2\) all coefficients of \(z\) are half integers, since
+\((1-\zeta)^{-1}=\tfrac12\sum_{j<n}\zeta^j\). There the lower bound
+is \(n(b-1)^2/4+b\), greater than \(b^2+1\) for \(n\ge16\).
+
+For \(b\le(1-\varepsilon)n/(\pi\mathrm e)\), take
+\(M=q^{1/n}\) and \(T^2=b^2+1\) in Proposition~\ref{prop:uniform-mixed}.
+Its two strict margins hold for all large \(n\), using a smaller fixed
+\(\varepsilon\), since \(M/b=1+O(1/n)\). More explicitly,
+\((b^2+1)/M^2\le5/4+O(1/n)\) and
+\((b^2+1)/M=(b+1/b)(1+O(1/n))\).
+For uniform units, with probability \(1-\exp(-\Omega_\varepsilon(n))\)
+the entire shell consists of the \(4n\) signed rotations of the carry
+\(b-\zeta\) in the two rows. For \(b\ge(2+\varepsilon)n/(\pi\mathrm e)\),
+Blichfeldt's bound with graph determinant \(q\) forces a word strictly
+shorter than the carry for every multiplier, asymptotically.
+
+These are distributional statements. Returning a coordinate or a carry
+succeeds with the stated probability and supplies no certificate of
+minimality for an individual multiplier. At \(n=16,Q=2\), exactly
+65,152 of 65,536 ring multipliers had squared minimum four; 57,664
+had only the 64 coordinate minimizers. At \(n=16,b=2,q=65537\), exactly
+11,136 of 65,536 units had only the 64 carry minimizers.
+
+\paragraph{Why the sign in the ring relation matters.}
+Conrad, Eisert and Seifert discuss the corresponding length scale
+for random cyclic lattices in their study of GKP codes \cite[Section~4.3]{ces}.
+Even the Euclidean probability changes when \(X^n+1\) is
+replaced by \(X^n-1\). Fix \(0<c<1/(\pi\mathrm e)\) and take primes
+\(Q\) with \(Q/n\to c\). Write \(S=1+X+\cdots+X^{n-1}\).
+If \(v\equiv A(1)u\bmod Q\), then \((uS,vS)\) belongs to the cyclic
+graph and has squared length \(n(u^2+v^2)\). For each primitive
+integer pair with \(uv\ne0\) and \(u^2+v^2<Q^2/n\), this gives a
+word shorter than \(Q\) for one residue \(A(1)\). Distinct pairs up
+to simultaneous sign give distinct residues because the absolute
+determinant is less than \(Q^2/n<Q\) for large \(n\); congruence
+therefore forces proportionality over the rationals. By counting
+primitive pairs in the disk, the number of residues obtained is
+\((3/\pi+o(1))Q^2/n\). Indeed Möbius inversion in the disk of radius
+\(r=Q/\sqrt n\) gives \(\pi r^2/\zeta(2)+O(r\log r)\) primitive
+pairs before dividing by two. Since \(A(1)\) is uniform, a proportion
+at least \(3c/\pi-o(1)\) of these cyclic graphs have a word shorter
+than \(Q\). This calculation concerns ordinary Euclidean minima.

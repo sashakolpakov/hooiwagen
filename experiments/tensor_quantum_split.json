@@ -1,0 +1,43 @@
+{
+  "all_exact_checks_passed": true,
+  "records": [
+    {
+      "degree_n": 2,
+      "Hilbert_dimension": 4,
+      "exact_orthogonality_PhiT_Phi_equals_nI": true,
+      "exact_QFT_factorization_phase_checks": 16,
+      "frequency_permutation_bijective": true,
+      "integral_image_index": 4,
+      "cokernel_exponent_divides": 2,
+      "integer_glue_roundtrip_verified": true,
+      "independent_component_unit_vector_rejected": true
+    },
+    {
+      "degree_n": 4,
+      "Hilbert_dimension": 16,
+      "exact_orthogonality_PhiT_Phi_equals_nI": true,
+      "exact_QFT_factorization_phase_checks": 256,
+      "frequency_permutation_bijective": true,
+      "integral_image_index": 65536,
+      "cokernel_exponent_divides": 4,
+      "integer_glue_roundtrip_verified": true,
+      "independent_component_unit_vector_rejected": true
+    },
+    {
+      "degree_n": 8,
+      "Hilbert_dimension": 64,
+      "exact_orthogonality_PhiT_Phi_equals_nI": true,
+      "exact_QFT_factorization_phase_checks": 4096,
+      "frequency_permutation_bijective": true,
+      "integral_image_index": 79228162514264337593543950336,
+      "cokernel_exponent_divides": 8,
+      "integer_glue_roundtrip_verified": true,
+      "independent_component_unit_vector_rejected": true
+    }
+  ],
+  "arithmetic": "Integers and exact phases modulo 2n; no floating point",
+  "encoding": "Amplitude-encoded canonical coefficient-index registers",
+  "unknown_short_vector_prepared": false,
+  "arbitrary_input_basis_conversion_free": false,
+  "quasipolynomial_exact_svp_proved": false
+}

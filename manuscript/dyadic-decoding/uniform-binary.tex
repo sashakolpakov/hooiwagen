@@ -1,0 +1,30 @@
+\paragraph{Every graph at modulus two.}
+A deterministic test takes \(O(n)\) bit operations for every
+\(A\in R/2R\). Represent \(A\) by its \(n\) binary coefficients and
+take the first applicable row.
+\[
+\begin{array}{lll}
+\toprule
+\text{condition}&\text{squared minimum}&(x,y)\\
+\midrule
+A=0&1&(1,0)\\
+A\text{ has weight one}&2&(1,A)\\
+\text{both halves of }A\text{ agree}&2&(1+\zeta^{n/2},0)\\
+A\text{ has weight two}&3&(1,A)\\
+\text{otherwise}&4&(2,0)\\
+\bottomrule
+\end{array}
+\]
+A word of squared norm below four has at most three nonzero entries,
+each \(1\) or \(-1\), so its support determines its reduction modulo
+two. If \(x\) is a monomial, multiplication rotates \(A\), and the
+least total weight for this \(x\) is \(1+\mathrm{wt}(A)\).
+An \(x\) of weight two cannot give a \(y\) of weight one, by parity
+at \(\zeta=1\bmod2\). To yield \(y=0\), it requires \(A\) to be
+fixed by a nontrivial cyclic shift. Since \(n\) is a power of two,
+this implies fixation by the half-shift, namely equality of the two
+halves. Conversely \(1+\zeta^{n/2}\) annihilates such an \(A\)
+modulo two. Weight-three \(x\) would require \(y=0\); its odd weight
+makes it a unit in \(\F_2[X]/((X+1)^n)\), forcing \(A=0\).
+Finally \(x=0\) gives only even \(y\). This proves the rule and
+the listed integral witnesses.

@@ -1,0 +1,103 @@
+\section{The algorithm from an ideal basis}\label{sec:profile}
+
+Fix the block dimension \(d\mid n\). Write \(e=n/d\), \(\xi=\zeta^e\), \(E=\Q(\xi)\), \(S=\Z[\xi]\) and \(\rho=1-\xi\). When \(d=1\) these conventions give \(S=\Z\), \(\rho=2\). Sorting the power basis by its exponent modulo \(e\) writes each element uniquely as
+\[
+          x=\sum_{j=0}^{e-1}\zeta^j x_j,\qquad x_j\in E,\qquad
+          q(x)=\sum_{j=0}^{e-1}q_E(x_j).
+\]
+Here \(q_E\) is the sum of the squares of the \(d\) coefficients in \(S\)'s power basis. These are orthogonal groups of coordinates, yet membership in \(I\) usually couples them.
+
+\paragraph{What to do with the prime above two.}
+The polynomials \(X^n+1\) and \(X^d+1\) become Eisenstein at two after the substitution \(X\mapsto X+1\). Thus two is totally ramified, \(\pi\) and \(\rho\) generate the respective primes, and \(\rho R=\pi^e R\). If \(B\) is the rational column basis of \(I\), the number
+\[
+        r=v_2(|\det B|)\bmod e,\qquad 0\le r<e,
+\]
+is the residue of its exponent at \(\pi\), since this prime has residue field \(\F_2\). Form \(V=\pi^{-r}I\). Project its columns onto the coefficient block \(j=0\), and let \(A\) be their integer span in \(E\). This is an \(S\)-ideal because projection commutes with \(S\). Multiplication by \(\zeta\) permutes the block projections of \(V\), with the \(S\)-unit \(\xi\) at the wrap. Hence every projection is \(A\), and \(V\subseteq AR=\bigoplus_j\zeta^j A\).
+
+\begin{lemma}\label{lem:binary-separation}
+The index of \(V\) in \(AR\) is odd, and \(I=V\cap\pi^r AR\).
+\end{lemma}
+\begin{proof}
+At two the exponent of \(V\) is \(e k\) for some integer \(k\). There \(V=\rho^kR\), and its block projection is \(\rho^k S\), with all three lattices understood locally. This follows also by expressing a basis of \(\rho^kR\) in the displayed direct sum. Localizing a projection commutes with taking its image. Thus \(V\) and \(AR\) coincide at two. At every odd prime \(\pi\) is a unit and \(V\subseteq AR\). The two sides of the claimed equality are equal after localization everywhere, which proves it.
+\end{proof}
+
+\paragraph{How much must pass through a cut?}
+Order the \(e\) blocks by reversing the \(\log_2 e\) binary digits of \(j\) and sorting the resulting integers. For \(e=8\) the order is \(0,4,2,6,1,5,3,7\). At any cut let \(U_-,U_+\) denote the spans of the blocks on its two sides. For a fractional lattice \(L\) define
+\[
+  C(L)=L/\big((L\cap U_-)\oplus(L\cap U_+)\big),\qquad
+  W_d(I)=\max_{\text{block cuts}} |C(V)|.
+\]
+Include the two endpoint cuts, of size one. All quantities in this formula come from the input basis. Hermite normal form computes sums, images and integer kernels of lattice maps after common denominators are cleared. Smith normal form computes the order of a finite lattice quotient from its invariant factors. These operations have polynomial bit cost. In particular one can compute every \(W_d(I)\) without generating any elements of a large quotient.
+
+\begin{theorem}\label{thm:profile}
+For every fractional \(R\)-ideal the deterministic cost at degree \(d\) is
+\[
+                   2^{O(d)}\, e W_d(I)^3\poly(\beta).
+\]
+It returns an exact SVP or CVP witness. In particular \(d,\log W_d(I)=O((\log\beta)^c)\) for any fixed \(c\) is a directly testable sufficient condition for quasipolynomial time. All \(1+\log_2 n\) choices of \(d\) may be run in parallel or interleaved to obtain the best bound.
+\end{theorem}
+
+\begin{proof}
+Take the finite additive quotient \(T=AR/V\) and let \(\varphi:AR\to T\) be the quotient map. A partial word to the left of a cut can be completed to a vector of \(V\) exactly when its image lies in
+\[
+             \mathcal S=\varphi(AR\cap U_-)\cap\varphi(AR\cap U_+).
+\]
+The sign of the completing suffix is immaterial for the subgroup. Sending a vector of \(V\) to the image of its prefix gives a surjection onto \(\mathcal S\) with kernel \((V\cap U_-)\oplus(V\cap U_+)\). Thus the group just computed is the set of states we need. Two prefixes in the same state admit identical suffixes. To construct the representatives, intersect the two lattices \((AR\cap U_\pm)+V\) and take the quotient by \(V\) using Smith form. Only this last quotient has to be enumerated.
+
+\emph{Price a single block.}
+A transition from state \(s\) to state \(s'\) in block \(j\) uses a coefficient \(z\in A\) satisfying \(\varphi(\zeta^j z)=s'-s\). Fix also the residue \(b\) of \(z\) in \(A/\rho A\simeq\F_2\). This quotient has order two because multiplication by \(\rho=1-\xi\) has determinant \(\mathrm N_{E/\Q}(1-\xi)=2\) on any rational basis, obtained by evaluating \(X^d+1\) at one. These are linear congruences on a basis of \(A\). Their solutions are empty or a translate of the full lattice \(\{z\in\rho A:\zeta^j z\in V\}\). In the latter case solve exact degree-\(d\) CVP for that translate and the projected target. Its rational coefficient basis and target suffice for the deterministic \(2^{O(d)}\poly(\beta)\) exact lattice algorithm of Micciancio and Voulgaris \cite{mv}. Retain one minimizing block and its cost. For SVP take target zero and keep separate entries for a zero and a nonzero block. When a translate contains zero it is the lattice itself, where the best nonzero choice is given by degree-\(d\) SVP.
+
+\emph{Enforce the remaining binary condition.}
+In \(AR/\rho AR\) the \(e\) residues just recorded form a word in \(\F_2[X]/(X^e+1)\). Indeed, multiplication by \(\zeta\) shifts them cyclically, with wrap factor \(\xi=1\bmod\rho\). The image of \(\pi^r AR\) is the ideal generated by \((1+X)^r\). Since \(\rho AR=\pi^e AR\subseteq\pi^r AR\), testing this binary word suffices.
+
+For length \(N=2h\), write a word as \(u+X^h v=(u+v)+(1+X)^h v\), with \(u,v\) of degree less than \(h\). If \(r\le h\), it suffices to apply the length-\(h\) divisibility test with exponent \(r\) to \(u+v\). If \(r>h\), first \(u=v\), then the exponent on \(v\) is \(r-h\). In bit-reversed order each pair of positions \(j,j+h\) is adjacent and the resulting positions are in bit-reversed order again. For fixed outer states and a proposed new bit, minimize the sum of the two child costs over their shared middle state and over their two bits subject to this rule. Concatenation preserves the transitions, so induction gives the least cost on each interval. At length one require zero if the remaining exponent is one and allow either bit otherwise. The outer states are zero. For SVP carry the logical OR of the nonzero flags and require it at the end. Following the stored choices returns the original coefficient vector, with no nonisometric rescaling of the target.
+
+There are \(O(eW_d^2)\) leaf pairs and \(O(eW_d^3)\) triples at the joins. Periods, targets and branch costs have polynomial bit length by integer determinant bounds and a common denominator for the rational input. The binary recursion is the classical recursion for repeated-root codes \cite{salagean,lauder}. Its two boundary states here enforce the odd-index lattice on the same vector.
+\end{proof}
+
+\section{An arithmetic bound for the measured width}\label{sec:cost}
+
+Let \(\mathfrak q\) run through the odd prime ideals of \(S\). For each one, take all exponents \(v_P(I)\) at primes of \(R\) over \(\mathfrak q\), including zeros. Let \(m_{\mathfrak q}\) be a median of this finite list. Define
+\[
+  \Delta_d(I)=
+    \sum_{\mathfrak q\ {\rm odd}}\log p(\mathfrak q)
+       \sum_{P\mid\mathfrak q}|v_P(I)-m_{\mathfrak q}|.
+\]
+Here and below logarithms inside exponential bounds are natural. If three primes over \(\mathfrak q\) have a common exponent \(k\) and a fourth has exponent \(k+1\), the entire group contributes \(\log p(\mathfrak q)\), for every integer \(k\). In general \(\Delta_d(I)\) is exactly the least \(\log X\) possible in Theorem~\ref{thm:ideal-product} at this \(d\). Indeed, extension from \(S\) adds a common exponent at every prime over an odd \(\mathfrak q\), and a median minimizes the sum of absolute differences. At two the free exponent \(a\) accounts for the remainder. These medians explain the running time; computing them is unnecessary.
+
+\begin{proposition}\label{prop:median}
+At every \(d\), \(\log W_d(I)\le 2\Delta_d(I)\). Consequently the deterministic cost is \(\exp(O(d+\Delta_d(I)))\poly(\beta)\).
+\end{proposition}
+
+\begin{proof}
+First recall the local subfields used in prime-ideal descent \cite{pan}. Write \(2n=2^\ell\). For an odd rational prime \(p\), put
+\[
+ t_p=\begin{cases}
+  \min(\ell,v_2(p-1)), &p=1\bmod 4,\\
+  \min(\ell,1+v_2(p+1)), &p=3\bmod 4,
+ \end{cases}
+ \quad h_p=2^{\ell-t_p},\quad S_p=\Z[\zeta^{h_p}].
+\]
+At conductor \(2^{t_p}\), \(p\) has residue degree \(f_p\le2\). Indeed the roots of the cyclotomic polynomial are the primitive roots of that order, and Frobenius acts by raising them to \(p\). Above this conductor the multiplicative order of \(p\) doubles at every step. For \(p=1\bmod4\), successive squaring increases \(v_2(p^{2^j}-1)\) by one each time. For \(p=3\bmod4\), start with \(v_2(p^2-1)=1+v_2(p+1)\) and apply the same argument. The total increase of residue degree equals the relative field degree \(h_p\). Thus each prime \(Q_P=P\cap S_p\) above \(p\) has just one extension \(P=Q_PR\), and \(|S_p/Q_P|=p^{f_p}\).
+
+Take an \(S\)-ideal \(B\) whose odd valuations are the chosen medians and whose valuation above two is \((v_\pi(I)-r)/e\). The ideal \(H=V/(BR)\) has trivial valuation at two and odd valuations \(c_P=v_P(I)-m_{P\cap S}\). For a block cut, \(C(V)\) and \(C(H)\) have the same order. To see this, work at a rational prime \(p\), allowing denominators prime to \(p\). The ideal \(B\) has a single generator over \(S\otimes\Z_p\), a product of discrete valuation rings. Multiplication by that generator identifies the localizations of \(H\) and \(V\) and preserves each block space \(\zeta^j E\otimes\Q_p\). Taking the intersection with a support space means taking the kernel of a coordinate projection, which commutes with localization. Therefore the \(p\)-parts of the cut groups agree for every \(p\). This argument also works when \(B\) and \(H\) share a prime.
+
+It remains to bound the \(p\)-part for \(H\). In \(S_p\) put
+\[
+     U=\prod_{P\mid p}Q_P^{\max(c_P,0)},\qquad
+     D=\prod_{P\mid p}Q_P^{\max(-c_P,0)},\qquad J=UD^{-1}.
+\]
+At \(p\), \(H\) agrees with \(JR\). This last ideal is a direct sum of the \(h_p\) lattices \(\zeta^i J\) supported on exponents congruent to \(i\bmod h_p\). Reverse all the bits of a full coefficient exponent. The low bits specifying any congruence class modulo a power of two now come first. Thus each of these \(h_p\) supports is an interval. The cut after any of our degree-\(d\) blocks is a cut in this same full order. At most one of the \(h_p\) intervals can meet both sides. For that interval,
+\[
+      |C(J)|\le[J:U]\,|C(U)|\le {\rm N}(D)\,{\rm N}(U)
+            =p^{\,f_p\sum_{P\mid p}|c_P|}.
+\]
+The first inequality follows by using the supported sublattices of \(U\subset J\) in the denominator. The second follows because the prefix of a word of the integral ideal \(U\), taken modulo \(U\), embeds its cut group into \(S_p/U\). Norms here are indices in \(S_p\). The other intervals contribute one. Multiplying over the odd primes proves the sharper inequality
+\[
+     \log W_d(I)\le \sum_{p\ {\rm odd}} f_p\log p\sum_{P\mid p}|c_P|.
+\]
+There is no contribution at two by Lemma~\ref{lem:binary-separation}. Since \(f_p\le2\), this proves the proposition. In the decomposition of Theorem~\ref{thm:ideal-product}, the exponents of the proposed subfield ideal \(J\) are possible trial medians. Their total deviation is \(\log X\), so the minimizing medians give \(\Delta_d(I)\le\log X\). Applying Theorem~\ref{thm:profile} gives the claimed bit bound.
+\end{proof}
+
+\paragraph{Reading the congruence criterion.}
+For \(2\le d<n\), the local ring \(S_p\) is contained in \(E\) whenever \(p\not\equiv1\bmod 4d\) and \(p\not\equiv-1\bmod 2d\), by the formula for \(t_p\). Each prime over such a \(p\) is extended from \(E\), so it contributes zero to \(\Delta_d\) whatever its exponent. There are \(2d-3\) allowed odd classes out of \(2d\) modulo \(4d\). Taking \(d=16\) proves the assertion in the introduction. Taking \(d\) of order \(\log n\) permits a fraction \(1-O(1/\log n)\) of rational congruence classes at polynomial cost for the descended part. At the exceptional primes the valuation formula still allows arbitrary shared exponents.

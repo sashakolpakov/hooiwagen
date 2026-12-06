@@ -1,0 +1,40 @@
+{
+  "artifacts": {
+    "manuscript/dyadic-decoding/dyadic-companion.pdf": {
+      "bytes": 746359,
+      "pages": 91,
+      "sha256": "a0a00e4c632af350192c873558c90b174bafda333f6d96b4122b6197126c668b"
+    },
+    "manuscript/dyadic-decoding/dyadic-decoding.pdf": {
+      "bytes": 169498,
+      "pages": 3,
+      "sha256": "7d62b3ee63ede2dd5174d5caed3e5fd28e7e2c323814e6e590822b40dd67827e"
+    },
+    "manuscript/dyadic-decoding/dyadic-decoding.zip": {
+      "bytes": 3716511,
+      "members": 232,
+      "sha256": "2c4e89af9b2dd038a1f4244e3e0c4e8f19561fa3bb353086e20f12311813baf2"
+    },
+    "manuscript/exact-decoding.pdf": {
+      "bytes": 348664,
+      "pages": 27,
+      "sha256": "13088b497ccaf3e21b40e61bc70d7b052c1ca0ffdc803558fe79c3eb331e5dc1"
+    },
+    "manuscript/hexagon-source.zip": {
+      "bytes": 39338,
+      "members": 1,
+      "sha256": "b6c22932ea7f3e2d180712a9659f01a646c18b7f88db49d48bd6c2ba67fc8845"
+    },
+    "manuscript/power-gadget/power-gadget.pdf": {
+      "bytes": 173953,
+      "pages": 2,
+      "sha256": "d9c43f43aa7b3f78a96a0873a7bbbec2ca496f4c4820bfadba3d9b19ba9310a2"
+    },
+    "manuscript/power-gadget/power-gadget.zip": {
+      "bytes": 1455735,
+      "members": 69,
+      "sha256": "69e67f523d33d8f8b92180c6c56bb040c0ca12d1707766852ff97ee106599d47"
+    }
+  },
+  "research_bundle_source_files": 225
+}

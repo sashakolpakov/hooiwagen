@@ -1,0 +1,66 @@
+\subsection{An equivalent problem for bounded numerical minima}
+\label{sec:unimodular-cap}
+
+For this statement the input is an integral positive Gram matrix with
+its isometric dyadic root action, of fixed ring rank \(r\). The module
+may be nonfree. Write \(S\) for the input bit length and \(\mu\) for
+the squared minimum, in the supplied integral normalization. Common
+integer content can be removed before applying the result.
+
+\begin{corollary}\label{cor:unimodular-cap}
+Exact shortest-vector search on these inputs with
+\(\mu\le\exp((\log(2S))^{O(1)})\) reduces in expected zero-error
+quantum quasipolynomial time to exact shortest-vector search on even
+unimodular dyadic lattices of fixed ring rank. The converse inclusion
+holds with \(\mu\) bounded by the integer dimension. Consequently a
+quasipolynomial quantum algorithm for either class yields one for the other.
+\end{corollary}
+
+\begin{proof}
+For a module of integer dimension \(d\), Theorem~B(b) of
+\cite{galactic} supplies a nonzero lattice vector of length at most
+\(F_d\lambda_1\), with \(F_d=(d+7)^2\) a convenient upper bound on
+its approximation factor. Use it on the original lattice to obtain an
+incumbent of squared length \(B\le F_d^2\mu\). At each stage apply it
+to the current Euclidean dual to obtain \(w\).
+If \(\|w\|^2<1/B\), every vector of squared length at most \(B\)
+has zero pairing with \(w\) by integrality and Cauchy--Schwarz.
+The same holds for all its root translates. Intersect the lattice
+with the orthogonal complement of their rational span by exact linear
+algebra. This preserves the entire shell through \(B\) and lowers
+the ring rank. The incumbent survives, so the lattice stays nonzero.
+There are at most \(r-1\) such restrictions.
+
+On stopping we have \(\mu(L^\#)\ge1/(BF_d^2)\) and
+\(\mu(L)\le B\) on the remaining lattice, where the original
+dimension may be kept in \(F_d\). Apply
+Theorem~\ref{thm:general-unimodular-lift} with
+\(K=\lceil B^2 F_d^2\rceil\).
+Its output size is polynomial in \(K\) and in the written data,
+hence quasipolynomial in \(S\). Orthogonal restrictions, the
+dual lattices and root actions use rational linear algebra at fixed
+ring rank. The approximation bounds control the bit lengths of the
+vectors in integer coordinates through the eigenvalue bounds on the
+given rational Grams. The approximation routine reports flagged
+failures; repeating it gives the stated zero-error expected bound.
+In the reverse direction, a lattice of covolume one in dimension
+\(d\) has squared minimum at most \(d\) by Minkowski's theorem for
+a cube in orthonormal coordinates.
+\end{proof}
+
+For an integral ideal \(I\subset R\) in the coefficient norm one
+can skip all dual pruning. Put \(c=\N(I)^{1/n}\). Collision of
+digits in \([0,\lfloor c\rfloor]\) gives \(\mu(I)\le n\lfloor c\rfloor^2\),
+and the norm argument for \(\bar I^{-1}\) gives
+\(\mu(I^\#)\ge c^{-2}\). Thus every such ideal with
+\(\N(I)\le n^{Cn}\), for fixed \(C\), has a polynomial-size reduction
+regardless of its ideal class, prime factors or an available
+factorization. For completely split prime ideals the preceding rank-two
+construction gives a deterministic reduction directly.
+
+The bound on the numerical minimum leaves a genuine restriction on
+the reduction. The primitive integral Gram with two scalar blocks
+\(2^n I_n,(2^n+1)I_n\) has polynomial bit length and squared
+minimum \(2^n\). Its shortest vectors are immediate in the displayed
+coordinates, but the quantitative bound used here is exponential on
+this presentation.

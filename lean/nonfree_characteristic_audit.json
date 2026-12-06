@@ -1,0 +1,24 @@
+{
+  "local_lean_check_passed": true,
+  "warning_as_error": true,
+  "checked_sources_sha256": {
+    "lean/NonfreeCharacteristicData.lean": "59e39346df84ef9332f95a3a35ebf1c3c69ff07e4d77fa4a8bcdf70aecde361a",
+    "lean/Audit.lean": "e642fb72e572dedeeed5bd36fe5b07ad302aed6e713b3553d1544fa19f22ca34"
+  },
+  "new_named_theorems": {
+    "Rumor.NonfreeCharacteristic.form_nonnegative": [],
+    "Rumor.NonfreeCharacteristic.certificate_checked": [
+      "propext"
+    ],
+    "Rumor.NonfreeCharacteristic.no_bounded_input": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "total_audited_theorems": 184,
+  "full_number_field_and_lattice_instantiation_formalized": false,
+  "published_decoder_executed": false,
+  "metric_dependent_phase_factory_implemented": false,
+  "quasipolynomial_exact_svp_proved": false
+}

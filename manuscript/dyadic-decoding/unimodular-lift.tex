@@ -1,0 +1,126 @@
+\section{Putting a split-prime shortest vector in a unimodular lattice}
+\label{sec:unimodular-lift}
+
+Let \(n\ge2\) be a power of two, \(R=\Z[\zeta_{2n}]\), and
+\(P=(p,\zeta_{2n}-\omega)\), where \(p\) is prime and \(\omega\) has
+order \(2n\) modulo \(p\). The squared norm is the sum of the squares
+of the power-basis coefficients. We give a reduction to integral
+unimodular lattices. Both the ring rank of the output and the level of
+its theta series are bounded independently of \(p\).
+
+\begin{theorem}\label{thm:prime-unimodular-lift}
+Put \(b=\lfloor p^{1/n}\rfloor\), \(B=nb^2\), and
+\(K=B\lceil p^{2/n}\rceil\). In time polynomial in \(n,K,\log p\)
+one can construct a positive integral unimodular lattice \(\Lambda\)
+of ring rank two over \(\Z[\zeta_{2N}]\), with \(N=O(nK^2)\). In
+specified coordinates its vectors through squared length \(B\) are
+exactly those of an orthogonal sum of \(2N/n\) copies of \(P\) through
+the same bound. In particular their minima coincide, and every shortest
+output vector gives a shortest input vector by reading one block.
+
+The construction is deterministic and polynomial in the written input
+for every fixed \(C\) throughout \(p\le n^{Cn}\). For
+\(2^{n/4}\le p<2^{1+n/4}\) it has \(N=O(n^3)\). The scalar theta
+series \(\sum_{v\in\Lambda} e^{2\pi i\tau\|v\|^2}\) has level
+dividing four and weight \(N\).
+\end{theorem}
+
+\begin{proof}
+The \((b+1)^n>p\) coefficient words with digits in \([0,b]\) give two
+equal evaluations at \(\omega\). Their difference proves
+\(\mu(P)\le B\). The Euclidean dual is \(P^\#=\bar P^{-1}\).
+For nonzero \(z\in P^\#\), the inclusion \(zR\subseteq P^\#\)
+implies \(|\N(z)|\ge1/p\). The arithmetic--geometric mean applied to
+\(|\sigma z|^2\) gives \(\|z\|^2\ge p^{-2/n}\).
+
+The finite group \(D=P^\#/P\) has order \(p^2\) and a perfect
+bilinear pairing induced by the inner product modulo \(\Z\).
+It is the direct sum of the two lines \(D_+=R/P\) and
+\(D_-=(P\bar P^{-1})/P\). Indeed \(R\cap P\bar P^{-1}=P\), as
+seen at the two distinct primes \(P,\bar P\). Each numerator is
+integral for the coefficient pairing: the second ideal multiplied by
+its complex conjugate is \(R\). Both lines pair to zero with themselves
+and pair perfectly with each other. Multiplication by \(\zeta_{2n}\)
+preserves both.
+
+Choose a power of two \(t\) and a set \(S\subset\Z/t\Z\) as follows.
+We need \(K+1\) elements whose ordered differences between distinct
+elements occur at most once. Choose an odd prime \(l>K\) with
+\(l=O(K+1)\), by trial division and Bertrand's postulate, and take
+\[
+      S=\{2lj+(j^2\bmod l):0\le j\le K\},\qquad t>2\max S
+\]
+with \(t\) the least such power of two. This is the Sidon set of
+Erd\H{o}s and Tur\'an \cite{erdosturan}. Equality of positive
+differences determines the difference of the indices from the high
+digits, because the low-digit differences are strictly between
+\(-l\) and \(l\). Reducing modulo \(l\) then determines the sum of
+the indices modulo \(l\). Since two is invertible, the two indices
+are determined individually. The choice of \(t\) preserves signed
+differences modulo \(t\), and \(t=O(K^2)\).
+
+Put \(N=nt\), \(Y=\zeta_{2N}\), and embed \(R\) by
+\(\zeta_{2n}=Y^t\). In the extended power basis the blocks
+\(Y^jR\), \(0\le j<t\), are orthogonal. Let \(L=P\Z[Y]\).
+Its dual consists of the corresponding \(P^\#\) blocks.
+The discriminant group \(L^\#/L\) splits into \(E_+\oplus E_-\)
+with \(E_\pm=D_\pm^t\). The shift \(Y\) cycles the blocks and
+applies the original root action on wrapping. Thus any power of \(Y\)
+preserves support size and sends each nonzero block to a nonzero block.
+Write \(a=\sum_{j\in S}Y^j\), whose adjoint is
+\(a^*=\sum_{j\in S}Y^{-j}\).
+
+For either sign, applying \(a\) to a word occupying \(s\) blocks,
+\(1\le s\le K\), leaves at least \(s(K+2-s)>K\) nonzero blocks.
+Indeed the \(s\) translates of \(S\) each meet any other one in at
+most one position. Each translate has at least \(K+2-s\) positions
+where its contribution is the only one. The same argument works for
+\(a^*\) with \(-S\). This reasoning only uses addition and
+invertibility of the block shift.
+
+Define \(\Lambda\) as the inverse image in \((L^\#)^2\) of the
+following subgroup of \((L^\#/L)^2\):
+\[
+       \big\{(u-a^*v,\;au+v): u\in E_+,\ v\in E_-\big\}.
+\]
+The plus and minus parameters can be read off the first and second
+word, respectively. The subgroup therefore has order
+\(|E_+||E_-|=|L^\#/L|\). Its pairing is identically zero: the only
+possible terms pair opposite signs, and
+\(\langle au,v\rangle=\langle u,a^*v\rangle\) cancels each one.
+It follows by the index formula that \(\Lambda\) is integral of
+covolume one. It contains \(L^2\), is stable under \(Y\), and has
+field rank two. All the data can be written by rational basis
+arithmetic. For example lift bases for \(D_+,D_-\) from their two
+numerator ideals, shift them through the blocks, add the resulting
+graph generators to a basis of \(L^2\), and take Hermite normal form.
+The Gram matrix and action matrix then have polynomial bit length
+in the claimed parameters.
+
+At energy at most \(B\), a vector in \((L^\#)^2\) occupies at most
+\(B p^{2/n}\le K\) original blocks. If its residue has \(u\ne0\),
+the second word has plus projection \(au\) occupying more than \(K\)
+blocks. If \(v\ne0\), the first word has minus projection \(-a^*v\)
+with the same property. Thus every such vector of \(\Lambda\) belongs
+to \(L^2\). Conversely every vector of \(L^2\) lies in \(\Lambda\).
+At the first positive energy exactly one original block can be
+nonzero, which proves recovery including ties. The theta assertion
+uses the usual theta transformation theorem: for the even Gram
+\(2G\) of an integral unimodular Gram \(G\),
+\(4(2G)^{-1}=2G^{-1}\) is even integral \cite{weiltheta}.
+\end{proof}
+
+This identifies a specific remaining calculation. An algorithm obtaining
+the first occupied positive coefficient of the output theta series would
+give the input minimum. The level and weight bound the dimension of
+the modular-form space. They do not specify the coordinates of this
+particular theta series in that space. The construction supplies a Gram
+matrix and a scalar action, with no minimum or initial coefficients as
+advice.
+
+In the example of degree eight at \(p=17\), \(\omega=3\), the
+construction takes \(B=8\), \(K=24\) and \(t=4096\). Exact native
+enumeration gives 32 words at squared minimum three. Hence the lift
+has 262,144 shortest vectors in integer dimension 65,536. The replay
+checks the support and adjoint calculations at that dimension. Its
+independent dense Gram and isometry check uses dimension 64.

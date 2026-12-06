@@ -1,0 +1,66 @@
+# Exact terminal sources for wide-carry scalar replicas
+
+Each independent replica has actual half records \(u,v\) with written integer root representatives \(s,t\), where \(s-t\) is its scaled discrepancy. A root cell may require both halves in the same written window. Each half record includes its concrete support and local grade. Pair acceptance requires disjoint physical support, so the two fixed grades give the actual parent energy. Other guards need their own price. The tapes and every local cell placement are charged. [Scalar discrepancy matching](SCALAR_REPLICA_WINDOWS.md)
+
+The relaxed trajectory satisfies
+\[
+           d_{j+1}=k d_j+e_j,\qquad |e_j|\le E,
+           \qquad |d_j|\le M,
+\]
+with \(0\le E\le\lfloor(k-1)/4\rfloor\). For a fixed terminal reading \(D=d_{r-1}\), each predecessor follows uniquely by rounding to the nearest integer after division by \(k\) and checking the error and cap. If \(M/k^{r-1}+E/(k-1)<1\), the first reading is zero. An actual first replica at that reading gives a verified original native word. The other parents may be physically different and may have nonzero discrepancies. The scalar count and actual donor availability are separate requirements.
+
+## Exact physical scalar counts from half tapes
+
+Inside one cell, subtract the left minimum and reflect the right labels about their maximum. Divide both normalized exponents by their common within-tape stride. A pair with normalized exponents \(x,y\) has actual discrepancy \(a+g(x+y)\) for the known origin \(a\) and stride \(g\). For a support subset \(S\), form \(L_S(T),R_S(T)\) from the actual half records containing \(S\), adding coefficient one at each label per record. Then
+\[
+                    H(T)=\sum_S(-1)^{|S|}L_S(T)R_S(T)
+\]
+counts physical support-disjoint pairs. For every candidate pair the signed sum is the binomial sum over subsets of its support intersection. All coefficients of \(H\) are nonnegative. Only the possible overlapping sites matter. If the largest overlap is at most \(b\), keep orders at most \(b\). An input upper bound follows from the two actual support maxima on the common coordinate set. A smaller bound can also be certified independently by the positive mark \(\sum_{|S|=b+1}\# L_S\,\# R_S=0\), which prices exceedances on the actual pair product.
+
+When the normalized score width is affordable, use a base exceeding \(2^b|L||R|\). Pack the actual polynomial rows into integers, compute all active products, accumulate the even and odd sums separately and subtract. This gives exact physical count digits. The base covers every coefficient of each signed accumulator before subtraction, and the final coefficient differences are nonnegative. The price includes all subsets, all packed words, the input and output spans, and the signed accumulations. Keeping independent cells as separate pages avoids expanding the span between their origins.
+
+### Sparse coefficients at large bit height
+
+An auxiliary modulus replaces the exponent by its residue. In each subset row keep counts and the first two powers of the **unwrapped** exponent; six products give the count, sum and square sum of normalized pair scores. Apply the same support inclusion–exclusion to all three polynomials and fold cyclic bins at the end. Use a base above \(2^b|L||R|(1+H)^2\), where \(H\) is the unwrapped normalized height. A bin with \(CQ=S^2\) and \(C>0\) is a singleton at the exact score \(S/C\), with exact multiplicity \(C\). Distinct fully recovered labels can be merged across trial moduli. Once their multiplicities sum to the exact population, the entire physical scalar support is certified. An incomplete run can keep its known counts attached to the original disjoint cell and report the uncovered mass separately.
+
+If the actual score support has size \(s\), each score collides with an unequal score at at most \(s\lfloor\log_2\max(2,H)\rfloor\) distinct prime moduli. In a bank twice that size, each independent draw isolates it with probability at least one half. A logarithmic number of trials per bank suffices for simultaneous isolation with high probability. The exact total-mass test verifies completion regardless of the trial sequence, and bank sizes can be doubled if \(s\) is unknown. Failed trials and their widths are charged. Large dense spectra can still exceed the available price.
+
+## Normalize on available ancestors
+
+Once terminal counts \(N(D)\) are known, decode each occupied terminal label. Push its weight \(N(D)\) back to every uniquely decoded earlier key. This produces an exposure histogram on the earlier arm with a number of distinct queries equal to its actual decoded targets. Query each such donor key once on its own physical tape. A known empty donor drops all terminal descendants that rely on it. The weighted mass of missing donors on each arm gives a union-bound certificate, and checking the exact availability flags gives the exact retained terminal population. Unknown keys can be kept out of a certified lower source. Known donor flags can be exposed in descending terminal mass before making this decision.
+
+One integer rank in the retained population chooses a terminal score and one actual terminal record. Exact named prefix counts or a named detector on the chosen score provide its physical lift. Only the occupied predecessor keys need named donors. If exact earlier counts are also available, weighting each terminal key by the product of its independently counted multiplicities instead prepares all available trajectories. One rank then unpacks each chosen local path by mixed-radix division. Neither version needs to construct a table of joined physical histories. The weighted counts are counts of the represented records. For uniform distinct words use an unambiguous physical chart or a separate correction for multiplicities.
+
+## Wide carry windows as an orthogonal range query
+
+The terminal language itself has a short expression even if it contains exponentially many numerical labels. Put \(W_h=E(k^h-1)/(k-1)\). The signed carry digits are legal exactly when the centered remainders satisfy
+\[
+                    |[D]_{\mathrm{cen}\bmod k^h}|\le W_h
+                    \qquad (1\le h\le r-1).
+\]
+Necessity follows by expanding the lower digits. For sufficiency, these remainders are less than half their respective moduli and agree at the smaller modulus. Their difference divided by \(k^{h-1}\) is the next signed digit. Its magnitude is at most \((W_h+W_{h-1})/k^{h-1}<E+1\), since \(2W_{h-1}<k^{h-1}\). Thus the digit is integral and has magnitude at most \(E\). The quotient at depth \(h\) is \((D-[D]_{\mathrm{cen}\bmod k^h})/k^h\).
+
+A certified ancestor availability piece \([L,U]\cap(o+g\mathbb Z)\) at depth \(h\) adds the terminal inequalities
+\[
+   k^h L-W_h\le D\le k^h U+W_h,\qquad
+   D\bmod k^h g\in[k^h o-W_h,k^h o+W_h]\bmod k^h g.
+\]
+For a singleton use the first interval with \(L=U\) and omit the congruence. Given the remainder bound, the integer interval is equivalent to the quotient bound. The congruence is equivalent to its stride because the permitted centered remainder is unique. Intersect all cap and quotient intervals with the original terminal interval. The result is one numerical interval and \(O(r)\) cyclic modular intervals. For a small disjoint AP cover per ancestor, sum the clauses over choices of the pieces. The reverse uniqueness makes clauses with disjoint ancestor pieces physically disjoint. Piece counts and all refused covers are charged.
+
+For each fixed actual left record at score \(s\), the right score \(t\) must satisfy these same intervals translated and reflected by \(s\). Store each actual right score in a static range tree on \((t,t\bmod m_1,\ldots,t\bmod m_\ell)\). A cyclic arc becomes at most two ordinary intervals. Each subset bucket of the physical disjointness sum gets its own index. Thus membership in all numeric guards and support disjointness can be counted exactly by a signed sum of \(2^{O(r)}\) ordinary orthogonal queries per active subset. With \(N\) right entries, standard nested range trees use \(N\log^{O(r)}(2N)\) records and query work \(\log^{O(r)}(2N)\), apart from the physical subset factor and integer bit operations. Measuring only a new numerical interval uses the same underlying right indexes. Cumulative counts over left records give one exact population and a rank representation. Binary search on right-record order runs the same queries with an additional prefix bound on the first axis. This draws an actual disjoint terminal pair without expanding the numerical range or listing the scalar labels.
+
+Without an availability cover, setting the ancestor cells to their arithmetic caps prices the entire arithmetically legal terminal source. With two copies and the first discrepancy forced to zero, a single named donor suffices to decide availability of that entire source. For more copies the accepted precursor cells, or their exact occupancy on the attained keys, must still be supplied. A compact full-count or partial certified source from earlier cells is enough. The width-free method pays for existing half records and the subset multiplicities; these may still be large on a general input.
+
+### Acquire occupied pieces on an injective chart
+
+When the physical chart is unambiguous and its scalar key is injective, an exact count in a trial interval of the candidate AP gives the number of occupied labels there. Count zero certifies empty and count equal to the grid size certifies full. Binary split only mixed cells and merge adjacent full cells. If the true support has \(K\) contiguous runs, there are at most \(2K\) mixed cells at any fixed depth, giving \(O((K+1)\log(2|J|))\) exact range queries. The AP may come from an attained affine span, while the saturation tests independently certify all its claimed filled pieces. This also gives an incremental lower cover under a time cap.
+
+On a certified first-energy cap, fixed physical parity and an orientation excluding antipodes make the original scalar injective on distinct physical words. Equal checksums and equal parity would otherwise give a shorter original native half-difference. A small-radius physical cell can also give injectivity directly from the norm bound on differences. Above the first cap, a count exceeding the grid size certifies a scalar collision. Bisect the overfull interval by exact counts so a child remains overfull, until one key has two distinct actual parents. With equal parity and the stated orientation their half-difference is strictly shorter. Saturation at an unverified injectivity claim remains unresolved, because holes can cancel duplicate counts.
+
+## Exact replays
+
+Run `python3 experiments/packed_replica_donors.py`. The input is \(n=16,p=1153,\omega=194\). The first cohort has original grade four, and the later two use actual grade-eight words in fixed disjoint coordinate halves. Use \((M,k,E,r)=(50,9,2,3)\). The actual terminal population is 13,864, of which 5,316 histories have legal arithmetic and occupied predecessor keys. They lie on 25 terminal labels. One root query and five distinct middle queries suffice. After 2,130 physical half records and 3,250 placements, the terminal pack uses 23 products, 4,214 input bytes and 4,169 output bytes. The named tests and terminal rank recovery together use 40 endpoint lookups and 27 compatible-pair tests. One terminal rank gives trajectory \((0,-2,-20)\) and a verified energy-four first word. Separate local-pool audits across all three charts use 28,232 explicit tile pair tests. Replaying the aliased path on a 123-bit synthetic score span recovers all 599 actual labels with total population 90,000 after a non-isolating modulus. The only nonaligned score belongs to a physically forbidden overlap, and the recovery counts exactly the accepted pairs.
+
+Run `python3 experiments/replica_range_sampler.py` for the width-free calculation. The same native arithmetic population of 5,316 is counted directly from orthogonal guards. The narrower middle window rules out two donor keys by its actual width; three remaining named donor lookups suffice to certify the available intervals. Reusing the static range index gives exactly 3,543 eligible terminal histories and certifies 1,773 missing. One rank returns trajectory \((0,0,1)\) with a verified first word. The wider case uses six additional rank-count calls to recover a terminal pair after preflight. A separate synthetic half-tape control at a 120-bit cap counts and samples from 347 allowed physical pairs under an ancestor stride-seven guard. The arithmetic-window equivalence is checked on 48,890 literal scalar instances.
+
+The same script acquires an occupied donor cover on a genuine degree-16 signed binary score chart at \(p=65537,\omega=2\). A fixed sign orientation and consecutive binary weights make the actual raw keys injective. Removing two right half records creates two blocks of holes on a candidate grid of 32,768 labels. The independent range protocol returns all three maximal occupied runs, with 32,512 labels, by 31 counted intervals. It charges 3,968 left-count visits and 3,712 signed range queries after a 254-entry right index. The example concerns an actual fixed-support donor family; it does not require a shortest word to lie in that high-grade chart.

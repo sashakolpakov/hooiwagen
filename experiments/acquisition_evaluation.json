@@ -1,0 +1,440 @@
+{
+  "manifest_sha256": "945771b5ba6b271cb996864a7ac7c405deb87d92863c6aea435592de47ee5590",
+  "reference_sha256": "6ce3e61bf66801931cb565dbb422df8a4208363eb9b9a3c8b1f4fb63faacfea2",
+  "cases": [
+    {
+      "id": "order17-base",
+      "minimum": 3,
+      "minimum_words": 1024,
+      "minimum_orbits": 16,
+      "selected_energy": 3,
+      "stages": {
+        "anchors": {
+          "best_energy": 3,
+          "minimum_words_recovered": 256,
+          "minimum_orbits_recovered": 4
+        },
+        "singletons": {
+          "best_energy": 3,
+          "minimum_words_recovered": 256,
+          "minimum_orbits_recovered": 4
+        },
+        "pairs": {
+          "best_energy": 3,
+          "minimum_words_recovered": 320,
+          "minimum_orbits_recovered": 5
+        }
+      },
+      "coverage": true,
+      "selection_complete": true,
+      "strict_pair_improvement": false,
+      "pair_adds_optimal_orbits": true,
+      "attempted": 296,
+      "status_counts": {
+        "complete": 183,
+        "duplicate": 113
+      },
+      "completed_nonoptimal_children": 0,
+      "nodes_in_nonoptimal_children": 0,
+      "selector_nodes": 14911,
+      "selector_seconds": 1.6294685839675367,
+      "truth_certification_nodes": 1367731,
+      "truth_seconds": 13.738446499919519,
+      "canonical_energy_orbits": {
+        "3": 16
+      }
+    },
+    {
+      "id": "order17-failed-sampler",
+      "minimum": 19,
+      "minimum_words": 64,
+      "minimum_orbits": 1,
+      "selected_energy": 19,
+      "stages": {
+        "anchors": {
+          "best_energy": 19,
+          "minimum_words_recovered": 64,
+          "minimum_orbits_recovered": 1
+        },
+        "singletons": {
+          "best_energy": 19,
+          "minimum_words_recovered": 64,
+          "minimum_orbits_recovered": 1
+        },
+        "pairs": {
+          "best_energy": 19,
+          "minimum_words_recovered": 64,
+          "minimum_orbits_recovered": 1
+        }
+      },
+      "coverage": true,
+      "selection_complete": true,
+      "strict_pair_improvement": false,
+      "pair_adds_optimal_orbits": false,
+      "attempted": 296,
+      "status_counts": {
+        "complete": 132,
+        "duplicate": 164
+      },
+      "completed_nonoptimal_children": 63,
+      "nodes_in_nonoptimal_children": 4847,
+      "selector_nodes": 8374,
+      "selector_seconds": 1.36224037501961,
+      "truth_certification_nodes": 122951,
+      "truth_seconds": 1.6488543329760432,
+      "canonical_energy_orbits": {
+        "3": 1
+      }
+    },
+    {
+      "id": "fresh-nonfree-0",
+      "minimum": 88,
+      "minimum_words": 64,
+      "minimum_orbits": 1,
+      "selected_energy": 88,
+      "stages": {
+        "anchors": {
+          "best_energy": 88,
+          "minimum_words_recovered": 64,
+          "minimum_orbits_recovered": 1
+        },
+        "singletons": {
+          "best_energy": 88,
+          "minimum_words_recovered": 64,
+          "minimum_orbits_recovered": 1
+        },
+        "pairs": {
+          "best_energy": 88,
+          "minimum_words_recovered": 64,
+          "minimum_orbits_recovered": 1
+        }
+      },
+      "coverage": true,
+      "selection_complete": true,
+      "strict_pair_improvement": false,
+      "pair_adds_optimal_orbits": false,
+      "attempted": 296,
+      "status_counts": {
+        "complete": 181,
+        "duplicate": 115
+      },
+      "completed_nonoptimal_children": 133,
+      "nodes_in_nonoptimal_children": 8827,
+      "selector_nodes": 11329,
+      "selector_seconds": 1.8333828749600798,
+      "truth_certification_nodes": 912083,
+      "truth_seconds": 14.21425550011918,
+      "canonical_energy_orbits": {
+        "5": 1
+      }
+    },
+    {
+      "id": "fresh-free-0",
+      "minimum": 38,
+      "minimum_words": 64,
+      "minimum_orbits": 1,
+      "selected_energy": 38,
+      "stages": {
+        "anchors": {
+          "best_energy": 38,
+          "minimum_words_recovered": 64,
+          "minimum_orbits_recovered": 1
+        },
+        "singletons": {
+          "best_energy": 38,
+          "minimum_words_recovered": 64,
+          "minimum_orbits_recovered": 1
+        },
+        "pairs": {
+          "best_energy": 38,
+          "minimum_words_recovered": 64,
+          "minimum_orbits_recovered": 1
+        }
+      },
+      "coverage": true,
+      "selection_complete": true,
+      "strict_pair_improvement": false,
+      "pair_adds_optimal_orbits": false,
+      "attempted": 296,
+      "status_counts": {
+        "complete": 36,
+        "duplicate": 260
+      },
+      "completed_nonoptimal_children": 0,
+      "nodes_in_nonoptimal_children": 0,
+      "selector_nodes": 2468,
+      "selector_seconds": 0.46994362492114305,
+      "truth_certification_nodes": 1091,
+      "truth_seconds": 0.0981319579295814,
+      "canonical_energy_orbits": {
+        "1": 1
+      }
+    },
+    {
+      "id": "fresh-nonfree-1",
+      "minimum": 87,
+      "minimum_words": 64,
+      "minimum_orbits": 1,
+      "selected_energy": 87,
+      "stages": {
+        "anchors": {
+          "best_energy": 87,
+          "minimum_words_recovered": 64,
+          "minimum_orbits_recovered": 1
+        },
+        "singletons": {
+          "best_energy": 87,
+          "minimum_words_recovered": 64,
+          "minimum_orbits_recovered": 1
+        },
+        "pairs": {
+          "best_energy": 87,
+          "minimum_words_recovered": 64,
+          "minimum_orbits_recovered": 1
+        }
+      },
+      "coverage": true,
+      "selection_complete": true,
+      "strict_pair_improvement": false,
+      "pair_adds_optimal_orbits": false,
+      "attempted": 296,
+      "status_counts": {
+        "complete": 185,
+        "duplicate": 111
+      },
+      "completed_nonoptimal_children": 63,
+      "nodes_in_nonoptimal_children": 4625,
+      "selector_nodes": 10901,
+      "selector_seconds": 1.9423827088903636,
+      "truth_certification_nodes": 355389,
+      "truth_seconds": 5.201125958003104,
+      "canonical_energy_orbits": {
+        "3": 1
+      }
+    },
+    {
+      "id": "fresh-free-1",
+      "minimum": 45,
+      "minimum_words": 64,
+      "minimum_orbits": 1,
+      "selected_energy": 45,
+      "stages": {
+        "anchors": {
+          "best_energy": 45,
+          "minimum_words_recovered": 64,
+          "minimum_orbits_recovered": 1
+        },
+        "singletons": {
+          "best_energy": 45,
+          "minimum_words_recovered": 64,
+          "minimum_orbits_recovered": 1
+        },
+        "pairs": {
+          "best_energy": 45,
+          "minimum_words_recovered": 64,
+          "minimum_orbits_recovered": 1
+        }
+      },
+      "coverage": true,
+      "selection_complete": true,
+      "strict_pair_improvement": false,
+      "pair_adds_optimal_orbits": false,
+      "attempted": 296,
+      "status_counts": {
+        "complete": 36,
+        "duplicate": 260
+      },
+      "completed_nonoptimal_children": 0,
+      "nodes_in_nonoptimal_children": 0,
+      "selector_nodes": 2468,
+      "selector_seconds": 0.504737125011161,
+      "truth_certification_nodes": 1109,
+      "truth_seconds": 0.09214745787903666,
+      "canonical_energy_orbits": {
+        "1": 1
+      }
+    },
+    {
+      "id": "fresh-nonfree-2",
+      "minimum": 100,
+      "minimum_words": 64,
+      "minimum_orbits": 1,
+      "selected_energy": 109,
+      "stages": {
+        "anchors": {
+          "best_energy": 109,
+          "minimum_words_recovered": 0,
+          "minimum_orbits_recovered": 0
+        },
+        "singletons": {
+          "best_energy": 109,
+          "minimum_words_recovered": 0,
+          "minimum_orbits_recovered": 0
+        },
+        "pairs": {
+          "best_energy": 109,
+          "minimum_words_recovered": 0,
+          "minimum_orbits_recovered": 0
+        }
+      },
+      "coverage": false,
+      "selection_complete": true,
+      "strict_pair_improvement": false,
+      "pair_adds_optimal_orbits": false,
+      "attempted": 296,
+      "status_counts": {
+        "complete": 212,
+        "duplicate": 84
+      },
+      "completed_nonoptimal_children": 212,
+      "nodes_in_nonoptimal_children": 13884,
+      "selector_nodes": 13884,
+      "selector_seconds": 2.142015165882185,
+      "truth_certification_nodes": 1750427,
+      "truth_seconds": 28.03670375002548,
+      "canonical_energy_orbits": {
+        "4": 1
+      }
+    },
+    {
+      "id": "fresh-free-2",
+      "minimum": 43,
+      "minimum_words": 64,
+      "minimum_orbits": 1,
+      "selected_energy": 43,
+      "stages": {
+        "anchors": {
+          "best_energy": 43,
+          "minimum_words_recovered": 64,
+          "minimum_orbits_recovered": 1
+        },
+        "singletons": {
+          "best_energy": 43,
+          "minimum_words_recovered": 64,
+          "minimum_orbits_recovered": 1
+        },
+        "pairs": {
+          "best_energy": 43,
+          "minimum_words_recovered": 64,
+          "minimum_orbits_recovered": 1
+        }
+      },
+      "coverage": true,
+      "selection_complete": true,
+      "strict_pair_improvement": false,
+      "pair_adds_optimal_orbits": false,
+      "attempted": 296,
+      "status_counts": {
+        "complete": 36,
+        "duplicate": 260
+      },
+      "completed_nonoptimal_children": 0,
+      "nodes_in_nonoptimal_children": 0,
+      "selector_nodes": 2468,
+      "selector_seconds": 0.47580929193645716,
+      "truth_certification_nodes": 1089,
+      "truth_seconds": 0.09035004209727049,
+      "canonical_energy_orbits": {
+        "1": 1
+      }
+    },
+    {
+      "id": "fresh-nonfree-3",
+      "minimum": 88,
+      "minimum_words": 64,
+      "minimum_orbits": 1,
+      "selected_energy": 88,
+      "stages": {
+        "anchors": {
+          "best_energy": 88,
+          "minimum_words_recovered": 64,
+          "minimum_orbits_recovered": 1
+        },
+        "singletons": {
+          "best_energy": 88,
+          "minimum_words_recovered": 64,
+          "minimum_orbits_recovered": 1
+        },
+        "pairs": {
+          "best_energy": 88,
+          "minimum_words_recovered": 64,
+          "minimum_orbits_recovered": 1
+        }
+      },
+      "coverage": true,
+      "selection_complete": true,
+      "strict_pair_improvement": false,
+      "pair_adds_optimal_orbits": false,
+      "attempted": 296,
+      "status_counts": {
+        "complete": 186,
+        "duplicate": 110
+      },
+      "completed_nonoptimal_children": 146,
+      "nodes_in_nonoptimal_children": 9098,
+      "selector_nodes": 11278,
+      "selector_seconds": 1.9408196250442415,
+      "truth_certification_nodes": 1242587,
+      "truth_seconds": 18.5553368749097,
+      "canonical_energy_orbits": {
+        "4": 1
+      }
+    },
+    {
+      "id": "fresh-free-3",
+      "minimum": 42,
+      "minimum_words": 64,
+      "minimum_orbits": 1,
+      "selected_energy": 42,
+      "stages": {
+        "anchors": {
+          "best_energy": 42,
+          "minimum_words_recovered": 64,
+          "minimum_orbits_recovered": 1
+        },
+        "singletons": {
+          "best_energy": 42,
+          "minimum_words_recovered": 64,
+          "minimum_orbits_recovered": 1
+        },
+        "pairs": {
+          "best_energy": 42,
+          "minimum_words_recovered": 64,
+          "minimum_orbits_recovered": 1
+        }
+      },
+      "coverage": true,
+      "selection_complete": true,
+      "strict_pair_improvement": false,
+      "pair_adds_optimal_orbits": false,
+      "attempted": 296,
+      "status_counts": {
+        "complete": 36,
+        "duplicate": 260
+      },
+      "completed_nonoptimal_children": 0,
+      "nodes_in_nonoptimal_children": 0,
+      "selector_nodes": 2468,
+      "selector_seconds": 0.4912284577731043,
+      "truth_certification_nodes": 1219,
+      "truth_seconds": 0.08498908393085003,
+      "canonical_energy_orbits": {
+        "1": 1
+      }
+    }
+  ],
+  "total_statuses": {
+    "complete": 1223,
+    "duplicate": 1737
+  },
+  "covered_cases": 9,
+  "certified_failures": [
+    "fresh-nonfree-2"
+  ],
+  "selector_nodes": 80549,
+  "completed_nonoptimal_children": 617,
+  "nodes_in_nonoptimal_children": 41281,
+  "selector_seconds": 12.792027833405882,
+  "truth_certification_nodes": 5755676,
+  "truth_seconds": 81.76034145778976
+}

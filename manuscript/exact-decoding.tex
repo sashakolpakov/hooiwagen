@@ -1,0 +1,210 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amsthm,mathtools,newpxtext,newpxmath,booktabs,array,microtype}
+\usepackage[dvipsnames]{xcolor}
+\usepackage[colorlinks=true,linkcolor=MidnightBlue,citecolor=MidnightBlue,urlcolor=MidnightBlue]{hyperref}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\R}{\mathbb R}
+\newcommand{\F}{\mathbb F}
+\newcommand{\N}{\mathrm N}
+\newcommand{\g}{\mathbf g}
+\newcommand{\V}{\mathcal V}
+\newcommand{\ip}[2]{\langle #1,#2\rangle}
+\DeclareMathOperator{\Tr}{Tr}
+\DeclareMathOperator{\poly}{poly}
+\makeatletter\def\input@path{{dyadic-decoding/}{power-gadget/}}\makeatother
+\newcommand{\UnifiedDecoding}{}
+\newcommand{\GadgetReferences}{\input{power-gadget/gadget-references}
+\input{power-gadget/coupling-references}
+\input{dyadic-decoding/uniform-references}
+\bibitem{lll} A. K. Lenstra, H. W. Lenstra, Jr., and L. Lovász. \emph{Factoring polynomials with rational coefficients}. Math. Ann. 261 (1982), 515--534. \href{https://doi.org/10.1007/BF01457454}{Article}.}
+\hypersetup{pdftitle={Small Carries, Large Moduli}}
+\begin{document}
+\begin{center}
+{\LARGE\bfseries Small Carries, Large Moduli\par}
+\vspace{5pt}
+{\large Exact decoding of power gadgets and dyadic cyclotomic lattices\par}
+\vspace{5pt}{\small 5 December 2026}
+\end{center}
+\begin{abstract}
+For every integer \(q\ge2\) we solve exact closest-vector search for
+the binary parity-check power gadget in \(O(n^{3/2})\) arithmetic
+operations at its usual digit length \(n=\lceil\log_2 q\rceil\).
+The target and residue are arbitrary. This answers the polynomial-time
+part of Micciancio's arbitrary-modulus question for parity-check
+gadgets at every fixed base. Once the represented integer is fixed,
+six possible values per carry suffice.
+For dyadic cyclotomic ideals, the input basis alone gives exact shortest
+and closest vectors in \(\exp(O(\log^2 n))\) time up to polynomial
+input arithmetic for \(O(\log n)\) signed prime ideal factors above
+polynomial-size primes. There is also a sharp boundary for principal
+ideals given by a generator. Two nonzero coefficients admit polynomial-time
+closest-vector search. With the three coefficients of
+\(9+X+X^{\sqrt n+1}\), decision-CVP is NP-complete as the degree grows,
+even though every supporting prime splits completely and the shortest
+vectors are precisely the signed generator rotations. For every three-term
+generator whose primitive coefficients have polylogarithmic bit length,
+we solve exact shortest-vector search in deterministic quasipolynomial
+time. With one dominant coefficient, polynomial time suffices at any
+height and support size. In the two-string binary gadget, three nonzero digits in
+an invertible multiplier likewise suffice for NP-complete decision-CVP.
+Finally, in the negacyclic graph \(y=Ax\bmod Q\), choose \(A\)
+uniformly from the full residue ring of degree \(n\). For every fixed
+\(\epsilon>0\) and \(2\le Q\le(1-\epsilon)n/(\pi\mathrm e)\),
+the \(4n\) signed coordinate multiples of \(Q\) are the entire
+shortest shell with exponentially high probability. At \(Q=2\)
+a linear-time test finds a shortest vector for every multiplier.
+\end{abstract}
+
+\noindent\textbf{Full paper.}
+This article gives the proofs of the main results announced in
+\emph{Exact closest vectors for power gadgets at arbitrary moduli} and
+\emph{Exact decoding of dyadic cyclotomic ideals beyond common subfield descent}.
+The accompanying \emph{Reference Theory for Exact Lattice Decoding}
+develops the module extensions, hidden metrics and further reductions.
+
+\section{What must one block tell the next?}
+Imagine choosing the integer coordinates of a point nearest to a target
+one at a time. A choice contributes a squared error immediately, but a
+congruence may be settled only at the last coordinate. Two partial
+answers can share one entry in a table if the same choices can follow
+either of them with the same additional cost. Only their smaller cost
+then matters. This observation underlies classical trellis decoding
+\cite{forney}. The work in the two problems below is to find the data
+that blocks must exchange and to prove a bound on their number.
+
+Here is the form of the calculation we will use. Divide an ordered word
+into adjacent intervals, starting from single blocks. A state at a cut
+records what must pass between the two sides. An interval may also have
+a label, for example a parity bit. Write \(D_I(a,b,h)\) for the least
+cost on interval \(I\) with left and right states \(a,b\) and label \(h\).
+An impossible entry has cost \(+\infty\). For adjacent intervals
+\(I,J\), suppose a pair of partial solutions can be joined exactly when
+their common state agrees and their labels obey a specified rule
+\(\mathcal A(h_I,h_J,h)\). The cost of a join is the sum of the costs.
+Then
+\[
+ D_{I\cup J}(a,b,h)=
+   \min_{\substack{c,h_I,h_J\\\mathcal A(h_I,h_J,h)}}
+       \bigl(D_I(a,c,h_I)+D_J(c,b,h_J)\bigr).
+\]
+Every feasible solution gives a pair on the right. Conversely an
+attaining pair joins to a solution on the left. Induction from the
+leaves proves the formula and stored choices recover a vector.
+A chain with one fixed starting state and at most \(W\) states at each
+cut costs \(O(NW^2)\) transitions for \(N\) blocks. A binary tree of
+intervals costs \(O(NW^3)\) when the label alphabet has bounded size.
+These counts are in addition to constructing the states and solving
+the single blocks. If every representation is unique, adding the
+products of child counts over tied choices also counts the minimizers.
+
+For the power gadget we first choose the exact integer value represented
+by all the digits. Within each such layer the state is an ordinary carry.
+For an ideal we read blocks in an order determined by the dyadic field
+tower. The state is a partial residue which the remaining blocks can
+cancel. A parity label handles the prime above two. In the first
+application the state bound comes from comparing a nearest point with
+its neighbors. In the second it comes from indices of explicitly
+computable sublattices. All stated bit bounds use rational inputs.
+
+The same congruences lead to a distributional question. Two coupled
+strings always admit the vectors coming from each string on its own.
+How often does their interaction create a shorter word?
+Section~\ref{sec:uniform-graph} counts such words by the ideal generated
+by an input and its modulus. This leads to an exact answer for almost
+every multiplier in a range where the modulus grows with the degree.
+
+\paragraph{The lattice calculations used below.}
+A lattice with rational basis matrix \(B\) consists of the vectors
+\(Bz\) with \(z\) integral. The closest vector problem (CVP) minimizes
+squared distance to a given point. The shortest vector problem (SVP)
+minimizes squared distance to zero over nonzero lattice points. We use
+two standard operations on integer matrices. Hermite normal form gives
+a basis for the integer span of a list of columns. Smith normal form
+diagonalizes an integer map by invertible integer changes of basis. It
+therefore solves simultaneous integer equations, gives generators of
+their kernel, and lists a finite quotient as a product of cyclic groups.
+For example, to intersect two lattices with bases \(B,C\), clear
+denominators and solve \(Bu=Cv\) in integers, then take the span of the
+vectors \(Bu\) so obtained. These operations have polynomial bit cost.
+
+Several blocks below are small Euclidean lattices in their own right.
+The precise running times use the deterministic \(2^{O(h)}\) exact
+lattice algorithm of Micciancio and Voulgaris in block dimension \(h\)
+\cite{mv}, times a polynomial in the bit length. There is also a short
+route to a quasipolynomial guarantee using ordinary basis reduction.
+In a basis reduced by the Lenstra--Lenstra--Lovász algorithm \cite{lll} with parameter \(3/4\), the perpendicular
+Gram--Schmidt vectors satisfy
+\(\|b_i^*\|^2\le 2^{j-i}\|b_j^*\|^2\) for \(i\le j\).
+In a prefix of length \(j\), project the target onto its span.
+Rounding its coefficients successively from the last perpendicular
+direction gives a point at squared distance at most
+\(\tfrac14\sum_{i\le j}\|b_i^*\|^2\). The last integer coefficient
+of any optimum must then be within \(2^{j/2}\) of its projected real
+coefficient. Try those integers and solve the remaining prefix for
+each shifted target, using a fresh rounding bound. For SVP at zero,
+use \(\|b_1\|\) as the incumbent and require a nonzero prefix when
+the suffix is zero. The same coefficient count applies. The product
+over the levels is \(2^{O(h^2)}\), with polynomial-sized rational
+arithmetic. This elementary substitute preserves quasipolynomial time
+for polylogarithmic block dimensions. The sharper exponents stated
+below use the cited bound.
+
+\input{power-gadget/scalar}
+\input{power-gadget/tensor}
+\input{power-gadget/two-strings}
+\input{dyadic-decoding/three-shifts}
+\input{dyadic-decoding/trinomial-svp}
+\input{dyadic-decoding/dominant-svp}
+\input{dyadic-decoding/trinomial-placements}
+\input{power-gadget/sparse-multiplier}
+\input{power-gadget/checks}
+
+\section{One lattice seen both ways}
+Take a power of two \(n\ge2\), an integer \(b\ge2\), and \(q=b^n+1\).
+Put \(R=\Z[X]/(X^n+1)\) and let \(\zeta\) be the class of \(X\). Here we use \(n\) digits, one fewer than the standard length for this modulus.
+Evaluation at \(b\) induces an isomorphism
+\[
+                 R/(b-\zeta)R \ \simeq\ \Z/q\Z .
+\]
+Indeed, setting \(X=b\) in the presentation leaves the single integer
+relation \(b^n+1=0\). Thus the gadget with residue zero is exactly
+the ideal \((b-\zeta)R\) in the same Euclidean coefficient coordinates.
+
+In the original digits, every interior cut has all \(q\) partial
+residues. Each nonempty side contains a power of \(b\), a unit modulo
+\(q\), and can attain any prescribed residue. For the same target and
+ideal one can use at most six carry values per site. Let \(U\) be the
+signed shift given by multiplication by \(\zeta\), put \(B=bI-U\),
+and take \(u=s e_0\) for residue \(s\). A word is
+\(u+Bz\) for an integer vector \(z\). Its continuous center in these
+coordinates is \(c=B^{-1}(t-u)\). Comparing an optimum with \(z\pm e_i\)
+gives \(\|B^{\mathsf T}B(z-c)\|_\infty\le(b^2+1)/2\).
+The diagonal is \(b^2+1\), and the absolute off-diagonal row sum is
+at most \(2b\). The argument of Lemma~\ref{lem:box} gives
+\(\|z-c\|_\infty\le5/2\). Each squared digit error depends only on
+two consecutive carries, including the signed wrap at the end.
+Fixing the closing carry and running the chain therefore costs \(O(n)\)
+arithmetic operations. The center itself takes \(O(n)\) operations by
+solving the first-order cyclic recurrence. For \(b=2\) the original
+residue table grows as \(2^n+1\).
+
+For a general ideal such a binomial basis need not be available.
+The next construction starts with the basis the reader is given and
+computes the number of residue classes at every block boundary.
+
+\input{dyadic-decoding/ideal-introduction}
+\input{dyadic-decoding/block-profile}
+\input{dyadic-decoding/ideal-evidence}
+\input{dyadic-decoding/uniform-graph}
+\input{dyadic-decoding/uniform-binary}
+\paragraph{Use of AI.} OpenAI Codex assisted with the mathematical arguments, literature comparisons, exact computation programs and preparation of the text.
+\input{dyadic-decoding/core-references}
+\end{document}

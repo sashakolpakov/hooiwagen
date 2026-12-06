@@ -1,0 +1,367 @@
+{
+  "certificate": {
+    "divisor": [
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "inverse_numerator": [
+      7,
+      -4,
+      -5,
+      -2,
+      6,
+      -1,
+      3,
+      -9
+    ],
+    "algebraic_norm": 17,
+    "comparisons": [
+      [
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        -1,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        0,
+        -1,
+        0,
+        0,
+        -1,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "comparison_inverse_numerators": [
+      [
+        -1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        -1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        -1,
+        0,
+        1
+      ],
+      [
+        -1,
+        -1,
+        1,
+        1,
+        1,
+        -1,
+        -1,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "comparison_inverse_denominators": [
+      1,
+      1,
+      2,
+      1
+    ],
+    "weights": [
+      1,
+      2,
+      4,
+      3
+    ],
+    "energy_multiplier": 8,
+    "weight_sum": 10,
+    "norm_polynomial_identity": [
+      24,
+      8,
+      8,
+      8,
+      0,
+      -8,
+      -8,
+      -8
+    ],
+    "all_integer_polynomial_identities_verified": true
+  },
+  "cases": [
+    {
+      "field_degree": 8,
+      "ring_rank": 1,
+      "dimension": 8,
+      "basis_is_nonorthogonal": true,
+      "metric_has_module_cross_terms": false,
+      "verified_divisions": 48,
+      "verified_strict_descents": 48,
+      "arbitrary_point_membership_checks": 48,
+      "normalization_chain": [
+        {
+          "odd_power": 1,
+          "energy_before": 110751,
+          "energy_after": 15925
+        },
+        {
+          "odd_power": 1,
+          "energy_before": 15925,
+          "energy_after": 2481
+        },
+        {
+          "odd_power": 1,
+          "energy_before": 2481,
+          "energy_after": 731
+        },
+        {
+          "odd_power": 13,
+          "energy_before": 731,
+          "energy_after": 181
+        }
+      ],
+      "normalizer_output_passes_all_eight_divisor_tests": true
+    },
+    {
+      "field_degree": 8,
+      "ring_rank": 2,
+      "dimension": 16,
+      "basis_is_nonorthogonal": true,
+      "metric_has_module_cross_terms": true,
+      "verified_divisions": 48,
+      "verified_strict_descents": 48,
+      "arbitrary_point_membership_checks": 48,
+      "normalization_chain": [
+        {
+          "odd_power": 1,
+          "energy_before": 20339,
+          "energy_after": 3253
+        },
+        {
+          "odd_power": 1,
+          "energy_before": 3253,
+          "energy_after": 641
+        },
+        {
+          "odd_power": 1,
+          "energy_before": 641,
+          "energy_after": 215
+        }
+      ],
+      "normalizer_output_passes_all_eight_divisor_tests": true
+    },
+    {
+      "field_degree": 16,
+      "ring_rank": 1,
+      "dimension": 16,
+      "basis_is_nonorthogonal": true,
+      "metric_has_module_cross_terms": false,
+      "verified_divisions": 48,
+      "verified_strict_descents": 48,
+      "arbitrary_point_membership_checks": 48,
+      "normalization_chain": [
+        {
+          "odd_power": 1,
+          "energy_before": 65758,
+          "energy_after": 11374
+        },
+        {
+          "odd_power": 1,
+          "energy_before": 11374,
+          "energy_after": 2682
+        },
+        {
+          "odd_power": 1,
+          "energy_before": 2682,
+          "energy_after": 1026
+        }
+      ],
+      "normalizer_output_passes_all_eight_divisor_tests": true
+    },
+    {
+      "field_degree": 16,
+      "ring_rank": 2,
+      "dimension": 32,
+      "basis_is_nonorthogonal": true,
+      "metric_has_module_cross_terms": true,
+      "verified_divisions": 48,
+      "verified_strict_descents": 48,
+      "arbitrary_point_membership_checks": 48,
+      "normalization_chain": [
+        {
+          "odd_power": 1,
+          "energy_before": 57841,
+          "energy_after": 11925
+        },
+        {
+          "odd_power": 1,
+          "energy_before": 11925,
+          "energy_after": 3571
+        },
+        {
+          "odd_power": 1,
+          "energy_before": 3571,
+          "energy_after": 1951
+        }
+      ],
+      "normalizer_output_passes_all_eight_divisor_tests": true
+    },
+    {
+      "field_degree": 32,
+      "ring_rank": 1,
+      "dimension": 32,
+      "basis_is_nonorthogonal": true,
+      "metric_has_module_cross_terms": false,
+      "verified_divisions": 48,
+      "verified_strict_descents": 48,
+      "arbitrary_point_membership_checks": 48,
+      "normalization_chain": [
+        {
+          "odd_power": 1,
+          "energy_before": 168550,
+          "energy_after": 25382
+        },
+        {
+          "odd_power": 1,
+          "energy_before": 25382,
+          "energy_after": 4474
+        },
+        {
+          "odd_power": 1,
+          "energy_before": 4474,
+          "energy_after": 1490
+        }
+      ],
+      "normalizer_output_passes_all_eight_divisor_tests": true
+    },
+    {
+      "field_degree": 32,
+      "ring_rank": 2,
+      "dimension": 64,
+      "basis_is_nonorthogonal": true,
+      "metric_has_module_cross_terms": true,
+      "verified_divisions": 48,
+      "verified_strict_descents": 48,
+      "arbitrary_point_membership_checks": 48,
+      "normalization_chain": [
+        {
+          "odd_power": 1,
+          "energy_before": 264409,
+          "energy_after": 42017
+        },
+        {
+          "odd_power": 1,
+          "energy_before": 42017,
+          "energy_after": 8479
+        },
+        {
+          "odd_power": 1,
+          "energy_before": 8479,
+          "energy_after": 3175
+        }
+      ],
+      "normalizer_output_passes_all_eight_divisor_tests": true
+    },
+    {
+      "field_degree": 64,
+      "ring_rank": 1,
+      "dimension": 64,
+      "basis_is_nonorthogonal": true,
+      "metric_has_module_cross_terms": false,
+      "verified_divisions": 48,
+      "verified_strict_descents": 48,
+      "arbitrary_point_membership_checks": 48,
+      "normalization_chain": [
+        {
+          "odd_power": 1,
+          "energy_before": 341721,
+          "energy_after": 58287
+        },
+        {
+          "odd_power": 1,
+          "energy_before": 58287,
+          "energy_after": 12991
+        },
+        {
+          "odd_power": 1,
+          "energy_before": 12991,
+          "energy_after": 5321
+        }
+      ],
+      "normalizer_output_passes_all_eight_divisor_tests": true
+    },
+    {
+      "field_degree": 64,
+      "ring_rank": 2,
+      "dimension": 128,
+      "basis_is_nonorthogonal": true,
+      "metric_has_module_cross_terms": true,
+      "verified_divisions": 48,
+      "verified_strict_descents": 48,
+      "arbitrary_point_membership_checks": 48,
+      "normalization_chain": [
+        {
+          "odd_power": 1,
+          "energy_before": 2010280,
+          "energy_after": 321626
+        },
+        {
+          "odd_power": 1,
+          "energy_before": 321626,
+          "energy_after": 64188
+        },
+        {
+          "odd_power": 1,
+          "energy_before": 64188,
+          "energy_after": 21818
+        }
+      ],
+      "normalizer_output_passes_all_eight_divisor_tests": true
+    }
+  ],
+  "all_checks_passed": true,
+  "universal_svp_solver_implemented": false
+}

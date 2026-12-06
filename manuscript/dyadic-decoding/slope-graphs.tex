@@ -1,0 +1,179 @@
+\subsection{Two complementary slopes at an odd modulus}
+\label{sec:slope-graphs}
+
+Let \(Q\ge3\) be odd and suppose \(h^2=1\) and \(\bar h=-h\) in
+\(R/QR\). In each prime-power CRT component the multiplier is either
+\(+1\) or \(-1\), and conjugation interchanges the choices. Write
+\(\Gamma=\Gamma_h(Q)\) and \(A=(Q,h-1)\), using any integral lift of
+\(h\). The ideals \(A\) and \(\bar A=(Q,h+1)\) are comaximal and
+\(A\bar A=QR\). Indeed, \(h-1\) and \(h+1\) differ by a unit modulo
+\(Q\), and their product vanishes modulo \(Q\).
+
+\begin{proposition}\label{prop:two-slope-graph}
+One can decide in deterministic polynomial time which of the following
+holds for the squared minimum of \(\Gamma\).
+\begin{enumerate}
+\item If \(A=aR\), choose \(a\bar a=Q\) and put \(k=a^2\bmod 2R\).
+If \(k\) is a monomial, then \(\Gamma\) with its metric divided by \(Q\) is cubic and its
+minimum in the original metric is \(Q\). Otherwise the minimum is
+\(2Q\). In both cases one can list every shortest vector in polynomial
+time.
+\item If \(A\) is nonprincipal, every nonzero graph word has squared
+length at least \(3Q\).
+\end{enumerate}
+In the cubic case coordinate rounding solves arbitrary-target CVP.
+For every principal \(A\), CVP reduces to two binary graph lattices
+over a cyclotomic ring of half the degree.
+\end{proposition}
+
+\begin{proof}
+Form the Hadamard coordinates \(u=y-x\), \(v=y+x\). The graph
+condition at the two CRT factors and the integrality of the inverse map
+give precisely
+\[
+ u\in A,\qquad v\in\bar A,\qquad u\equiv v\pmod{2R},\qquad
+ q_0(x)+q_0(y)=\tfrac12\bigl(q_0(u)+q_0(v)\bigr).
+\]
+Since \(A\) has odd index, \(A\cap2R=2A\), and likewise for \(\bar A\).
+If both coordinates are nonzero, their average squared length is at
+least \(\mu(A)=\mu(\bar A)\). If just one is nonzero, the parity
+condition gives length at least \(2\mu(A)\) in the graph. This value
+is attained by taking twice a shortest word in one coordinate. Hence
+\(\mu(A)\le\mu(\Gamma)\le2\mu(A)\). Lemma~\ref{lem:selfdual-class}
+applied to \((A,q_0/Q)\) gives the nonprincipal bound.
+
+The same lemma and the prescribed-generator test on \((A,Q)\) decide
+principality and produce \(a\) with \(a\bar a=Q\)
+\cite[Theorem~1.3]{lenstra}. Set \(u=as\), \(v=\bar a t\). Both
+generators are units modulo two, and \(a/\bar a\equiv a^2=k\).
+Thus the remaining condition is \(t\equiv ks\pmod{2R}\), and graph
+energies are \(Q/2\) times \(q_0(s)+q_0(t)\). This is the classical
+binary Construction~A applied to a double circulant code \cite{forney}.
+The map applies to arbitrary rational targets by linearity.
+
+If \(k\) is a monomial, rotate \(t\) by its inverse. Each paired
+coordinate now has equal parity, and its half-sum and half-difference
+are independent integers. Their squared norm is the original graph
+energy divided by \(Q\), proving cubicity and the rounding assertion.
+For general \(k\), evaluation at \(X=1\) in \(\F_2\) gives \(k(1)=1\)
+because \(k\) is a unit. Every word in the binary lift therefore has
+even squared length. A word of length squared two must consist of one
+signed coordinate unit in each half, since multiplication by \(k\)
+is invertible modulo two. It exists exactly when \(k\) is a monomial. The word
+\((s,t)=(2,0)\) always has squared length four. Listing integer
+vectors of squared length at most four uses \(O(n^4)\) candidates and
+gives the whole shortest shell after the congruence test.
+
+Finally, squaring in characteristic two gives
+\(k\in\F_2[\zeta^2]\), so the even and odd coefficient indices give
+two orthogonal copies of a graph of integer dimension \(n\). More
+generally, if a monomial multiple of \(k\) lies in
+\(\F_2[\zeta^{n/d}]\), rotating one coordinate gives \(n/d\) blocks
+of dimension \(2d\). Exact CVP then takes
+\(2^{O(d)}\poly(\beta)\) time \cite{mv}.
+\end{proof}
+
+For a split prime \(p\), assign \(+1\) on the designated Jacobi
+half-set of Theorem~\ref{thm:jacobi-half} and \(-1\) on its
+complement. The Jacobi generator \(a=\sum_z\chi(z)\chi(1-z)\)
+reduces to \(\chi(1/2)^2\) modulo two, since \(z\mapsto1-z\)
+pairs every other summand. Hence the graph rounds exactly. Any
+prescribed generator differs by a root of unity, which only rotates
+\(k\). For a product of split prime powers one can choose a Galois
+translate of the Jacobi half independently at each prime. Multiplying
+the corresponding powers of their generators gives a monomial modulo two.
+The algorithm itself uses only \(Q,h\) and ideal linear algebra.
+
+For all these examples the optimal image size \(H\) in
+Proposition~\ref{prop:graph-subfield} is \(Q^{n/2}\) for every proper
+standard subfield. At each split prime power the slots \(j,j+n\)
+have opposite signs, also after any odd Galois multiplier. Every
+proper standard subfield gives the same value at both slots. Its
+difference from \(h\) is a unit in at least one slot of each pair,
+as two is invertible. Multiplying the local image sizes gives the
+lower bound, and the constant multiplier \(1\) attains it.
+
+\begin{corollary}\label{cor:orthogonal-slope-graph}
+Let \(a,b\) be coprime integers, put \(D=a^2+b^2\), and suppose
+\(\gcd(abD,Q)=1\). Suppose \(h\) takes the slopes \(b/a\) and
+\(-a/b\) on complementary conjugate CRT factors modulo \(Q\).
+If \(A=(Q,ah-b)\) is principal, exact SVP takes
+\((2n)^{\lfloor D^2/2\rfloor}\poly(\beta)\) bit operations. Thus
+each fixed pair of slopes gives polynomial time for arbitrary \(Q\).
+The Jacobi choices above still have optimal image size \(Q^{n/2}\),
+since the two slopes differ by the unit \(D/(ab)\) modulo \(Q\).
+\end{corollary}
+
+\begin{proof}
+The prescribed-generator test supplies \(g\) with \(A=gR\) and
+\(g\bar g=Q\). Put \(ay-bx=gs\) and \(ax+by=\bar g t\). The
+original graph has squared metric \(Q(q_0(s)+q_0(t))/D\) on
+\[
+                   t\equiv ks\pmod{DR},\qquad
+             k=(b/a)g/\bar g\bmod DR .
+\]
+Indeed the inverse transformation divides \(a\bar g t-bgs\)
+and \(ags+b\bar g t\) by \(D\), and \(a\) is a unit modulo \(D\).
+Here \(k\bar k=-1\bmod DR\), so \((s,t)\mapsto(-\bar t,\bar s)\)
+preserves the congruence and interchanges the two squared lengths.
+For the centered coefficient lift \(k_0\) of \(k\), the words
+\((0,D)\) and \((1,k_0)\) give the upper bound
+\(B=\min(D^2,1+q_0(k_0))\) on \(q_0(s)+q_0(t)\).
+A shortest word can therefore be chosen with \(q_0(s)\le B/2\).
+Keep \((0,D)\) as a candidate. For each nonzero \(s\) through this
+bound, round the coefficients of \(ks\bmod DR\) to their least
+absolute representatives to obtain an optimal \(t\). There are
+\(O((2n)^{\lfloor B/2\rfloor})\) such \(s\), since each is a sum
+of at most \(\lfloor B/2\rfloor\) signed coordinate units. Enumerating
+its coefficients within the remaining squared-length budget costs
+polynomial time per vector. The inverse transformation recovers the
+shortest graph word.
+\end{proof}
+
+\begin{proposition}\label{prop:sparse-slope-graphs}
+Let \(h\in R/QR\) be arbitrary at an odd modulus. Suppose there is a
+two-slope multiplier \(h_0\) of Proposition~\ref{prop:two-slope-graph}
+such that \(|(h-h_0)(R/QR)|\le H\). For a cubic center
+\(\Gamma_{h_0}(Q)\), exact SVP and arbitrary-target CVP in
+\(\Gamma_h(Q)\) take \(H^{O(1)}\poly(\beta)\) bit operations. For a
+center with principal constituent, exact SVP takes
+\(H^{O(1)}(2n)^{O(\log(2H))}\poly(\beta)\). For the prescribed
+orthogonal slopes of Corollary~\ref{cor:orthogonal-slope-graph}, the
+latter exponent is \(O(D^2\log(2H))\). Each bound includes finding
+the center from \(h,Q\).
+\end{proposition}
+
+\begin{proof}
+List the ideals \(QR\subseteq J\subseteq R\) of index
+\([J:QR]\le H\) by enumerating the integral ideals \(QJ^{-1}\) of
+norm at most \(H\), as in Proposition~\ref{prop:graph-subfield}.
+For each, enumerate \(\delta\in J/QR\) by Smith form and test the
+required slope and generator conditions on \(h_0=h-\delta\).
+This takes \(H^{O(1)}\poly(\beta)\) time and includes the actual image
+ideal of any admissible difference. A doubling search also works when
+the budget is unknown.
+
+Write \(L=\Gamma_h(Q)\), \(E=\Gamma_{h_0}(Q)\), and \(N=L\cap E\).
+The image of \((h-h_0)x\bmod QR\) has order \(H_0=[L:N]=[E:N]\le H\).
+In the cubic coordinates of \(E\), the coset and label algorithm of
+Proposition~\ref{prop:graph-subfield} uses \(2n\) orthogonal lines
+and a label group of order \(H_0\), proving the first bound.
+
+For the principal case the rational similarity above identifies \(E\)
+with a lattice \(D\Z^m\subseteq C\subseteq\Z^m\), where \(m=2n\) and
+\(D=2\) for the sign slopes. Write \(N'\subset C\) for the image
+of \(N\). If \(H_0\ge2^m\), exact SVP in dimension \(m\) already
+takes \(H_0^{O(1)}\poly(\beta)\) time \cite{mv}. Otherwise put
+\(l=1+\lfloor\log_2 H_0\rfloor\le m\). Two subset sums of
+\(De_1,\ldots,De_l\) coincide modulo \(N'\), since \([C:N']=H_0\).
+Their difference is nonzero and has squared length at most \(B=D^2l\).
+
+Smith form supplies representatives \(c\) for the \(H_0\) cosets of
+\(N'\) in the transformed \(L\). Round \(-c\) coordinatewise to
+\(z\in\Z^m\). If \(c+w\) in this coset has squared length at most
+\(B\), then \(w\in N'\subseteq\Z^m\) and
+\(\|w-z\|\le\|w+c\|+\|z+c\|\le2\sqrt B\).
+Enumerate \(w=z+v\) for integer \(v\) of squared length at most
+\(4B\), test \(w\in N'\), and retain the shortest nonzero \(c+w\).
+The signed-unit count in the preceding proof gives the claimed bound.
+\end{proof}

@@ -1,0 +1,34 @@
+# Research announcement on exact closest vectors for power gadgets
+
+For the binary parity-check power gadget at its usual digit length, the decoder finds an exact closest vector and counts all ties in \(O(n^{3/2})\) arithmetic operations for every modulus, rational target and residue. The announcement states the general bound for arbitrary bases and digit lengths, explains the six possible carries, and gives the corresponding theorem for digits in a supplied rank-\(m\) lattice. [Research announcement](power-gadget.pdf) · [Announcement source](power-gadget.tex)
+
+The main article gives the full scalar and tensor proofs in “The congruence as a family of hyperplanes” and “When the coefficients belong to another lattice.” The reference volume also includes these proofs and develops the connection to binomial cyclotomic ideals. [Main article](../exact-decoding.pdf) · [Main article source](../exact-decoding.tex) · [Reference volume](../dyadic-decoding/dyadic-companion.pdf) · [Reference volume source](../dyadic-decoding/dyadic-companion.tex)
+
+## Use the scalar decoder
+
+Python 3.9 or later suffices. From this directory, the following finds a closest vector to a rational target in a specified syndrome, followed by a nonzero shortest vector in the homogeneous lattice.
+
+~~~python
+from fractions import Fraction
+from decode import decode
+
+q = 3329
+n = (q - 1).bit_length()
+target = [Fraction((7*i*i + 5*i + 8) % 19 - 9, 11) for i in range(n)]
+closest = decode(n, 2, q, target=target, syndrome=14)
+assert closest.squared_distance == Fraction(28, 11)
+assert closest.ties == 1
+shortest = decode(n, 2, q)
+~~~
+
+The result includes one witness, its squared distance, the number of ties, and the number of layers and transitions priced. Omitting the target requests SVP. An explicit zero target requests ordinary CVP.
+
+## Reproduce the results
+
+~~~sh
+python3 verify.py
+python3 tensor_check.py
+latexmk -pdf -halt-on-error power-gadget.tex
+~~~
+
+The scalar verifier uses an independent table over all residues at small moduli, then checks two larger cases by enumerating every physical point in a certified ball. The 256-bit and 512-bit runs verify the witness and distance by direct substitution. The tensor program verifies three instances with a skew rank-two factor using independent physical-coordinate enumeration. [Scalar verifier](verify.py) · [Tensor checks](tensor_check.py) · [Full numerical results](checks.tex)

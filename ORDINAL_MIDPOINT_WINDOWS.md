@@ -1,0 +1,63 @@
+# Recovering a shortest word from local measurements of foreign halves
+
+Consider a tower chart with a nonsingular integral reading frame \(A\). Write \(Y=Af\in\mathbb Z^d\). Assume all proposed digits have a written bound \(H\), polynomial in the calibrated dimension as in the full-metric construction. Use a fixed injective binary encoding of each possible emitted digit in \([-2H,2H]\), and let \(D\) be the length of the concatenated encoding. A decoded reading is checked by solving \(Af=Y\) and testing integrality, membership, \(f\ne0\), and the original energy threshold. [Tower coordinates](PRIMITIVE_PAIRED_FRAMES.md)
+
+**Local readout theorem.** Fix \(1\le k\le D\). At each set of \(k\) bit positions the input can select its own bank of at most \(J\) pairs of donor laws. A donor emits an ordinary vector with digits in \([-H,H]\). Its primitive operation is an exact probability of simultaneous unary interval restrictions on at most \(k\) coordinates of **one** donor. Correlations between coordinates of that donor are included in the price. For each pair in the bank, pool its two sides with equal probabilities and draw \(t=\lceil\log_2(4k)\rceil\) independent records. Use only the coordinates underlying the selected bits. Discard a batch if the range of any such coordinate exceeds one, and on the surviving coordinates emit their minimum plus maximum.
+
+For each bank member compute its local output-pattern probabilities, optionally normalized by its own passing mass. Ignore a zero-mass member. Keep the patterns of probability at least \(\tau\) from **any** member. If \(J/\tau<2^k\), the resulting list omits at least one of the \(2^k\) patterns at each scope. A strict comparison at \(\tau=J/2^k\) works too. Any physical word whose bits belong to a kept pattern on every scope is on an input-computable list of size at most
+\[
+                  \sum_{i=0}^{k-1}\binom Di .
+\]
+The algorithm recovers and verifies the list in \((D(2H+1))^{O(k)}\operatorname{poly}(t,J)\) times the largest cost of a donor query and the rational arithmetic cost. This statement allows unrelated supporting records and different successful bank members on different scopes. All panels are fixed across the candidate search. The computation can also use any other input certificates of missing patterns with the same preservation property.
+
+## Exact local measurements
+
+For \(t\ge1\) and one coordinate, the indicator that the output is an *even* digit \(2a\) and the range is at most one is the indicator that every record equals \(a\). For output \(2a+1\) it is
+\[
+ \prod_j {\bf1}_{u_j\in[a,a+1]}
+       -\prod_j {\bf1}_{u_j=a}-\prod_j {\bf1}_{u_j=a+1}.
+\]
+This selects the batches containing both endpoints. Sum over the emitted digits consistent with the requested bits, then multiply over the at most \(k\) distinct underlying coordinates. Independence between records turns each term into the product of separate donor prices. For identical pooled draws it is the \(t\)-th power of the pooled single-donor price. Computing all bit patterns and summing gives the local normalizer as well. Thus \(t\) need not multiply the number of pinned positions on one donor. An ordered donor catalogue where each requested interval is a written union of ordinal intervals can use intersections and prefix counts for this primitive. Univariate histograms on each coordinate alone generally do not determine a donor's simultaneous restrictions.
+
+Extend binary prefixes by both next values and reject any prefix violating one of its fully assigned scopes. At depth \(j\), if the surviving family shatters a \(k\)-set of bit positions, every pattern occurs there, contrary to the fixed omission. The Sauer–Shelah bound gives \(\sum_{i<k}\binom ji\) prefixes at this depth. One short proof splits the family by the last bit. The union of the two projected families has shattering dimension at most \(k-1\), and their intersection has dimension at most \(k-2\) since the last bit extends any shattered subset of the intersection. Induction and Pascal's identity give the bound. Trying the full word is cheap at every retained leaf. The cost includes all \(\binom Dk\) panels. A failure to verify any candidate certifies failure of this retention condition for every affordable word. Emptiness of the shell follows only with a sound covering argument. [Sauer's counting theorem](https://doi.org/10.1016/0097-3165(72)90019-2) · [Extension to many violated panels](ROBUST_LOCAL_PATTERN_LIST.md)
+
+## A sufficient condition on projected donors
+
+For a scope with underlying coordinates \(I\) put \(C=\prod_{i\in I}\{\lfloor Y_i/2\rfloor,\lceil Y_i/2\rceil\}\). Let \(L,R\) be the two actual donor marginals on \(I\), and write
+\[
+             b=\sum_{u\in C}\min\{L(u),R(Y_I-u)\}.
+\]
+The pooled law dominates \(b\) times a probability law on \(C\) symmetric under \(u\mapsto Y_I-u\) when \(b>0\). Indeed normalize the pointwise minimum and mix it equally with its reflection. At every odd coordinate the two endpoints each have conditional probability \(1/2\) in this symmetric component. The coordinates can be dependent. In \(t\) independent draws from the component the chance that any odd position never shows both endpoints is at most \(k2^{1-t}\le1/2\). Its correct **unnormalized** pattern therefore has probability at least \(b^t/2\). Normalization by a passing mass \(Z\) gives the lower bound \(b^t/(2Z)\). The local readout keeps the word if **one** available pair at each scope attains the threshold for that word. No common lower bound on overlap of full donor vectors is needed. [Full-vector complementary-mass argument](BALANCED_FOREIGN_MIDPOINT_READOUT.md)
+
+A fixed \(J\) and \(b\ge1/\operatorname{poly}(D)\) on these projected coordinates permit \(k=O(\log D\log\log(4D))\) with a suitable constant for large \(D\). In general use the numerical test \(2^k>2J/b^t\) for a common lower bound \(b\). The algorithm can keep every pattern strictly above \(J/2^k\), dispensing with a supplied value of \(b\). It can run a prescribed range of \(k\)'s and verify all outputs. A large overlap only on scopes of *smaller* size does not imply it at a larger tested size.
+
+## An exact Hadamard family with no successful full batch
+
+Take the integral rank-two cyclotomic Hadamard frame of dimension \(d=2n\) constructed from Rudin–Shapiro polynomials, \(A^\top A=dI\) in coefficient coordinates. Work in \(A\mathbb Z^d\) with ambient squared energy \(\|x\|^2/d\). Its minimum is one and its complete shell consists of the \(2d\) signed columns of \(A\), each a sign vector. The construction respects the signed cyclotomic rotation. This family has an easily recognized minimum and serves to distinguish the local and full measurements. [Frame construction](BALANCED_FOREIGN_MIDPOINT_READOUT.md#a-separation-on-an-exact-hadamard-frame)
+
+For even \(d\ge 10\) use the same law for either donor. Choose a uniformly random signed column \(C\), choose one uniformly random site \(j\), and choose \(s=d/2-4\) other sites uniformly without replacement. Emit \(+2\) at \(j\), the corresponding signs of \(C\) on the \(s\) sites, and zeros elsewhere. No column or coordinate gets priority from a minimizing-word oracle. Every donor is an integral foreign word of energy **exactly \(1/2\)**. In a globally range-one batch, any site with a \(+2\) must have minimum at least one and maximum two. Its emitted digit is at least three. Consequently **no globally accepted batch of any positive size can emit any minimum**.
+
+Fix any signed column \(Y\) and any \(u\le k\) coordinates. The event \(C=Y,\ j\) outside those coordinates has probability \((1-u/d)/(2d)\). On that event, the probability of any one projected support pattern with \(a\) selected coordinates is
+\[
+                  \frac{(s)_a(d-1-s)_{u-a}}{(d-1)_u},
+\]
+where the falling factorial counts ordered choices. For \(k^2/d\to0\) this is at least \(2^{-u}/2\) uniformly for all sufficiently large \(d\). For example the numerator has each factor at least \(d/2-k-4\), and the denominator is at most \(d^u\). Hence the projected donor dominates \((8d)^{-1}\) times the fair law on the balanced cube for \(Y\). That fair law equals its own reflection about \(Y/2\), giving \(b\ge1/(8d)\) for each scope. Use \(J=1\), \(k=\lceil\log_2^2(2d)\rceil\). Then \(k^2/d\to0\) and \(k>1+t\log_2(8d)\) for sufficiently large \(d\). The local readout keeps **every** minimum. Every local price is exact from the column, fault-site and hypergeometric formula, or by summing over the \(2^u\) projected patterns and the \(2d^2\) column and fault choices. No raw spectrum, named winning center or simulation enters the proof.
+
+This example uses all the signed columns of the specified frame as an input bank. It establishes no general coverage theorem for an arbitrary cyclotomic ideal or invariant metric. Its point is that individual foreign words within the half-budget can support exact reconstruction through separately priced views even when the global range-conditioned source assigns the entire shortest shell mass zero.
+
+## Pricing a native repair on a local window
+
+In the original coefficient problem write \(\sigma(x)=h^\top x\bmod p\), with an input lift \(h\in\mathbb Z^d\). Donors now emit physical coefficient digits. Fix any one locally admitted pattern and its batch event \(U\) of positive probability. Define \(m_i=\min_j u_{ji}+\max_j u_{ji}\) even on unread coordinates, with no range restriction there. For all \(a\le b\), the indicator of minimum \(a\) and maximum \(b\) is \(K[a,b]-K[a+1,b]-K[a,b-1]+K[a+1,b-1]\), where \(K[c,d]\) requires every draw in \([c,d]\) and is zero for \(c>d\). This holds also at \(a=b\). Consequently every conditional moment of the full vector \(m\) through total degree \(s\) needs just \(k+s\) coordinate restrictions on any single donor. Sum over endpoint pairs on the added coordinates, then divide by the locally priced mass. All sums have polynomial numerical digit range. In particular an *original-metric* squared exterior distance from a written affine space is quadratic in \(m\) and can be priced before naming its complete value.
+
+To turn this into an upper bound on a genuine native completion, use any input vector \(v\in\mathbb Z^d\) supported outside the protected coordinates with \(h^\top v\not\equiv0\bmod p\). A coordinate unit suffices when that exterior coefficient of \(h\) is nonzero. Linear protected readings may instead use \(v\) in their common kernel, modulo the indicated modulus if appropriate. For any lift \(a\in\mathbb Z^d\) of \(h/(h^\top v)\bmod p\) and integer \(z\), use
+\[
+                    T_z(m)=m-v(a^\top m+pz).
+\]
+For every integer \(m\), \(T_z(m)\) is native and preserves the protected coordinates. For a written original metric \(G\), put \(X=T_0(m)\) and \(q(x)=x^\top Gx\). Two extra donor coordinates price
+\[
+ \mathbb E[q(T_z(m))\mid U]
+   =\mathbb E[q(X)\mid U]-2pz\,v^\top G\mathbb E[X\mid U]+p^2z^2 q(v).
+\]
+For each \(a,v\) the best integer \(z\) is a nearest integer to \(v^\top G\mathbb E[X\mid U]/(p q(v))\). Try any input-priced bank of \(a,v\), and retain its lowest measured value. This gives an upper bound on the cheapest actual completion of the window when the protected pattern forces a nonzero word. The linear repair is an explicit construction on actual donor tuples. For general paired-frame coordinates a separate integral map into the original lattice would be required.
+
+There is also a physical readout when zero is possible. Choose \(B'>B\) as the next energy-grid value, so \(q(x)\ge B'\) for every original word above \(B\). A positive expectation on \(U\) of \(q(T_z(m))(B'-q(T_z(m)))\) certifies a nonzero native word through \(B\). This costs at most four extra donor coordinates. Keep the chosen repair fixed. Suppose each donor has a finite ordinal address and the preceding local price accepts one additional interval on that donor's address. Bisect the first address, retaining a child with positive **unnormalized** signed sum. Continue through that address and then the other addresses, retaining fixed addresses as singletons. Additivity guarantees a positive child, regardless of negative terms in the other part. The total number of bisections is bounded by the sum of the donor address bit lengths. At the resulting tuple return its repaired word and verify it. A nonzero protected pattern can instead use the quadratic guard \(B'-q(T_z(m))\). This price uses neither a named native residue fiber on the unread coordinates nor a lower bound on the probability of the successful tuple. Large conditional repair energy, or an expensive ordinal interval price on the actual donors, can defeat the test.

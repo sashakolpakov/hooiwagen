@@ -1,0 +1,92 @@
+\section{Recovering coefficient coordinates}\label{sec:hidden}
+
+Let \(K=\Q(\zeta)\), where \(\zeta=\zeta_{2n}\), let \(R=\Z[\zeta]\),
+and put \(q_0(x)=\Tr_{K/\Q}(x\bar x)/n\).
+We give the recognition step for Theorem~\ref{thm:main}. The input is a
+positive definite rational Gram matrix \(G\) on \(\Z^n\) and the integral
+matrix \(T\) of multiplication by \(\zeta\). The conditions \(T^n=-1\)
+and \(T^{\mathsf T}GT=G\) can be checked directly. Since \(X^n+1\) is
+irreducible, the rational span has dimension one over \(K\).
+
+\begin{lemma}\label{lem:bounded-ideal-list}
+For an integer \(X\ge1\), write
+\[
+ M(J)=\prod_{P}p(P)^{|v_P(J)|}.
+\]
+All fractional ideals \(J\) with \(M(J)\le X\) can be listed in
+deterministic time \(X^{O(1)}\poly(n,\log(2X))\).
+\end{lemma}
+
+\begin{proof}
+There are at most \(p\) prime ideals above each rational prime \(p\).
+There is one above \(2\). For odd \(p\) their number is \(n/f\), where
+\(f\) is the order of \(p\) modulo \(2n\). If \(f=1\), then
+\(n\le(p-1)/2\). Otherwise \(f\) is even and a power of two. Factoring
+\(p^f-1\) by repeated differences of squares gives
+\[
+ v_2(p^f-1)=v_2(p-1)+v_2(p+1)+v_2(f)-1.
+\]
+One of \(p-1,p+1\) has 2-adic valuation one, so \(2n\mid p^f-1\)
+implies \(n/f\le(p+1)/2\).
+
+For each \(m\le X\), factor \(m\) by trial division. For each occurrence
+of a prime \(p\mid m\), choose a prime ideal above \(p\) and an exponent
+sign. These prime ideals are \((p,g(\zeta))\) for the distinct monic
+irreducible factors \(g\) of \(X^n+1\) modulo \(p\), obtainable
+deterministically in time polynomial in \(p,n\) by Berlekamp
+factorization. For a given \(m\) there are at most
+\(\prod_{p^a\parallel m}(2p)^a\le m^2\) assignments. Multiplication and
+inversion of the selected ideals give the candidates. Each ideal of cost
+at most \(X\) occurs at \(m=M(J)\). Cancellations only decrease the cost.
+The integral numerator and denominator ideals of any candidate have
+absolute norms at most \(X^n\). Their Hermite normal forms and the
+intermediate products have polynomial bit length in \(n,\log(2X)\).
+\end{proof}
+
+\begin{proposition}\label{prop:hidden-chart}
+In deterministic time \(X^{O(1)}\poly(n,\beta)\) one can decide whether
+the input is \(R\)-linearly isometric to \((J,cq_0)\) for some fractional
+ideal \(J\) with \(M(J)\le X\) and some positive scale \(c\). On success
+one obtains \(c\in\Q_{>0}\), the ideal and the isometry. On this class
+exact SVP and arbitrary rational-target CVP have the same time bound.
+Here \(\beta\) includes the written input, the budget and any target.
+\end{proposition}
+
+\begin{proof}
+Choose a nonzero input basis vector \(e\). The rational isomorphism
+\(\psi:K\to\Q^n\) given by \(\psi(\zeta^i)=T^ie\) identifies the
+input lattice with the fractional ideal \(I=\psi^{-1}(\Z^n)\).
+For the transported inner product \(B\), isometry of \(T\) gives
+\(B(ax,y)=B(x,\bar a y)\) for all \(a\in K\). Thus
+\(B(x,y)=B(x\bar y,1)=\Tr_{K/\Q}(\alpha x\bar y)\),
+where trace duality gives \(\alpha\) by a rational linear system.
+Symmetry and positive definiteness give \(\bar\alpha=\alpha\) and
+positivity at every real embedding of \(K^+\).
+
+An \(R\)-linear isomorphism \(I\to J\) extends to multiplication by
+some \(u\in K^\times\). The coefficient power basis of \(R\) is
+orthonormal, so the determinant of the Gram of \(q_0\) on \(J\) is
+\(\N(J)^2\), where \(\N(J)\) is its positive rational absolute ideal
+norm. For each candidate \(J\) of Lemma~\ref{lem:bounded-ideal-list},
+the only possible scale is therefore
+\[
+ c=\left(\frac{\det G}{\N(J)^2}\right)^{1/n}.
+\]
+If a chart exists, evaluation on any nonzero lattice vector expresses
+\(c\) as a quotient of positive rationals. Test this by taking exact
+integer \(n\)-th roots of the reduced numerator and denominator.
+For each rational candidate put \(V=JI^{-1}\) and \(w=n\alpha/c\).
+The required conditions are \(V=uR\) and \(u\bar u=w\). First check
+\(V\bar V=wR\). When it holds, the prescribed-generator algorithm
+of Lenstra and Silverberg \cite[Theorem~1.3]{lenstra} decides the two
+conditions and computes \(u\) in deterministic polynomial time. Its
+positivity hypothesis holds by construction.
+
+The resulting map on input coordinates is \(u\psi^{-1}\). Use it on
+the target, decode in \(J\) by the supplied-coordinate algorithm of
+Theorem~\ref{thm:main}, and apply the inverse map to the answer. The
+positive scale multiplies every squared distance by the same factor.
+If the list is exhausted, no chart within the given budget exists.
+Powers of \(T\) through degree \(n\), rational linear algebra and the
+ideal operations all have polynomial bit cost per candidate.
+\end{proof}

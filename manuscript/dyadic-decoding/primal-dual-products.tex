@@ -1,0 +1,88 @@
+\subsection{Short products of a prime ideal and its inverse}
+\label{sec:primal-dual-products}
+
+Keep \(R=\Z[\zeta_{2n}]\), write \(\zeta=\zeta_{2n}\), and let
+\(q_0(w)=\Tr_{K/\Q}(w\bar w)/n\) be the squared coefficient norm.
+Although \(PP^{-1}=R\), the shortest \emph{single product} of nonzero
+elements of these two ideals can have growing coefficient norm.
+
+\begin{proposition}\label{prop:primal-dual-products}
+Let \(n\) tend to infinity through powers of two, put \(X=2^{n/7}\),
+and consider the primes \(X\le p<2X\) with \(p\equiv1\pmod{2n}\).
+Except for a fraction at most \(2^{-n/56+o(n)}\) of these primes,
+\[
+   q_0(xv)>n^{1/4}
+   \qquad\text{for every } P\mid p,\quad
+           0\ne x\in P,\quad 0\ne v\in P^{-1}.
+\]
+For any fixed \(0<\eta<2/7\), the same statement holds with threshold
+\(n^\eta\) and exceptional fraction at most
+\(2^{-(1/7-\eta/2)n+o(n)}\).
+\end{proposition}
+
+\begin{proof}
+First, all prime ideals over this whole interval represent distinct
+ideal classes for sufficiently large \(n\). Suppose to the contrary that
+\(P/P'=(a)\) with \(P\ne P'\), and set \(u=a/\bar a\). Then
+\[
+   (u)=\frac{P\bar P'}{P'\bar P},\qquad
+   u\bar u=1,\qquad N\mathfrak d(u)\le NP'\,N\bar P<4X^2 .
+\]
+The displayed ideal is nontrivial because the numerator contains \(P\)
+and neither denominator factor equals \(P\). This also covers \(P'=\bar P\). Thus \(u\) is a
+nonroot of squared norm one. Its denominator is odd. The odd-denominator
+consequence of Proposition~\ref{prop:certified-shell} requires
+\(N\mathfrak d(u)\ge 1.23^n\), whereas \(4X^2<1.23^n\) for sufficiently
+large \(n\).
+
+Fix a nonzero integral word \(w=xv\). The two integral ideals
+\((x)P^{-1}\) and \((v)P\) have product \((w)\). The class of the first
+is \([P]^{-1}\), so each ideal divisor of \((w)\) can account for at most
+one prime ideal \(P\) in the interval. If \(q_0(w)\le n^\eta\), the
+arithmetic--geometric mean inequality over the embeddings gives
+\[
+                 |N_{K/\Q}(w)|\le q_0(w)^{n/2}\le n^{\eta n/2}.
+\]
+The residue field at any odd prime ideal contains the reduction of
+\(\zeta\) of order \(2n\), since its \(n\)-th power is \(-1\) and \(n\)
+is dyadic. Each odd prime ideal factor therefore has norm at least
+\(2n+1\). Counting with multiplicity, \((w)\) has at most
+\(\log |N_{K/\Q}(w)|/\log(2n+1)\le\eta n/2\) such factors, hence at
+most \(2^{\eta n/2}\) odd ideal divisors. The unique prime above two
+contributes at most \(1+\log_2|N_{K/\Q}(w)|=O(n\log n)\) choices.
+
+Finally, an integer coefficient word of squared norm at most \(n^\eta\)
+has coefficient \(\ell_1\)-norm at most \(\lfloor n^\eta\rfloor\).
+Encoding it by signed coordinate units and padding with zeros gives at
+most \((2n+1)^{\lfloor n^\eta\rfloor}=2^{o(n)}\) words. Altogether at
+most \(2^{\eta n/2+o(n)}\) rational primes can have even one offending
+prime ideal. The Siegel--Walfisz theorem applies since
+\(2n=O(\log X)\), and gives \((1+o(1))X/(\varphi(2n)\log X)\) primes
+in the indicated interval and progression \cite{sw}. Dividing the
+two counts proves the bound.
+\end{proof}
+
+This statement also describes every integral trace probe on \(P\).
+Any \(\Z\)-linear functional \(c:P\to\Z\) extends uniquely by \(\Q\)-linearity
+to the form
+\(c(x)=\Tr_{K/\Q}(xv)/n\) on \(K\), by nondegeneracy of the trace pairing.
+The normalized trace reads the constant coefficient in the power basis.
+Consequently, if \(xv=\sum_{j=0}^{n-1}w_j\zeta^j\), its complete set
+of rotated readings is
+\[
+       \bigl(c(\zeta^i x)\bigr)_{0\le i<n}
+             =(w_0,-w_{n-1},\ldots,-w_1).
+\]
+As \(\zeta^i x\in P\), integrality of the functional is equivalent to
+\(vP\subseteq R\), or \(v\in P^{-1}\). The sum of the squared readings
+is exactly \(q_0(xv)\). Thus the lower bound applies even if the probe
+is chosen after the nonzero vector \(x\) is known. For that fixed
+\(x\), any nonzero \(R\)-linear combination of the products still lies
+in \(xP^{-1}\) and obeys the same bound.
+
+Allowing the first factors to vary, two products suffice to give one.
+Choose an integer
+representative of the root \(\omega\) defining \(P=(p,\zeta-\omega)\).
+Multiplying this presentation by \(P^{-1}\) gives
+\(R=pP^{-1}+(\zeta-\omega)P^{-1}\), so some \(v_1,v_2\in P^{-1}\)
+satisfy \(1=pv_1+(\zeta-\omega)v_2\).

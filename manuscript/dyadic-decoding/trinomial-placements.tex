@@ -1,0 +1,33 @@
+\subsection{Arbitrary coefficient heights at all but one orbit of placements}
+\label{sec:trinomial-placements}
+
+Even without a height bound, at most one orbit of placements can escape
+the quasipolynomial estimate for fixed coefficient magnitudes. Normalize
+as in Theorem~\ref{thm:trinomial-svp} and fix \(A\ge B\ge C>0\).
+A placement is the ordered pair of signed powers \((U,V)\), with
+\(1,U,V\) in distinct coefficient positions. The Galois group acts by
+simultaneously raising \(U,V\) to an odd power. For \(A\ge B+C\) all
+placements are already covered by Proposition~\ref{prop:dominant-svp}.
+In the strict triangle case, outside at most one orbit,
+\(\min_\sigma |\sigma(g)|\ge A/(4n^2)\).
+Theorem~\ref{thm:trinomial-svp} then gives deterministic classical time
+\(\exp(O(\log^2(2n)))\operatorname{poly}(\beta)\) for a supplied
+generator of arbitrary height.
+
+Write \(\epsilon=1/(4n^2)\). In a bad embedding put
+\(u=\sigma(U),v=\sigma(V)\), so \(|A+Bu+Cv|<\epsilon A\).
+Both \(u,v\) are nonreal \(2n\)-th roots. Hence
+\(B>A/2\) and \(|A+Bu|\ge B|\operatorname{Im}u|\ge A/n\), using
+\(\sin(\pi/n)\ge2/n\). In particular \(C>A/(2n)\).
+For any bad pair, inequality \((*)\) in the theorem gives
+\[
+ \left|u+u^{-1}-\frac{C^2-A^2-B^2}{AB}\right|<6\epsilon .
+\]
+Distinct values \(2\cos(j\pi/n)\), \(0\le j\le n\), differ by
+at least \(4\sin^2(\pi/(2n))\ge4/n^2>12\epsilon\).
+Thus the trace selects \(u\) up to complex conjugation. Conjugate a
+second bad pair if necessary to give it the same \(u\). Its other
+component \(v'\) then satisfies \(C|v-v'|<2\epsilon A\), so
+\(|v-v'|<4n\epsilon=1/n\). Distinct \(2n\)-th roots are separated
+by at least \(2\sin(\pi/(2n))\ge2/n\). Hence \(v=v'\). Pulling the
+pair back under all embeddings gives at most one Galois orbit.

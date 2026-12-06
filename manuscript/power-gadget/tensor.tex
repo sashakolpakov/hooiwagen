@@ -1,0 +1,33 @@
+\section{When the coefficients belong to another lattice}
+
+One can replace each integer digit by a point of a Euclidean lattice \(D\). The target is now a sequence of vectors, and the objective is the sum of their squared errors. This gives the tensor-product problem discussed for nonorthogonal factors in \cite[Section 8]{mic}. A basis for \(D\) is supplied. If necessary, first project the targets onto its real span. The discarded squared distance is a known constant.
+
+\begin{theorem}\label{thm:tensor}
+Let \(D\) be any rank-\(m\) Euclidean lattice with a rational coordinate basis. For \(s\in D\), an exact closest point in
+\[
+       \{(x_0,\ldots,x_{n-1})\in D^n:\ \sum_i b^i x_i\in s+qD\}
+\]
+and an exact shortest nonzero vector at \(s=0\) take
+\[
+       2^{O(m)}\left(1+(b+1)\sqrt{nS}/q\right)^{O(m)}\poly(\beta)
+\]
+deterministic bit operations, where \(\beta\) is the full input length. At standard digit length the bound is \((nb)^{O(m)}\poly(\beta)\). Thus for fixed base the time is polynomial for fixed \(m\), and quasipolynomial for \(m\) polylogarithmic in \(\beta\). The zero-residue lattice is \(L_0\otimes D\), as is seen by expanding each \(x_i\) in a basis of \(D\).
+\end{theorem}
+
+\begin{proof}
+Write \(\V(D)\) for the points in the span of \(D\) at least as close to zero as to any other member of \(D\). This Voronoi cell is convex, symmetric about zero, and characterized by \(2|\ip{y}{u}|\le\|u\|^2\) for all \(u\in D\). We use a simple way to cover the lattice points in a translate \(c+k\V(D)\). Pick an integer \(T>k\). In each of the \(T^m\) cosets of \(TD\) in \(D\), compute one closest point to \(c\). Every point in the translate occurs in this list because its displacement is strictly inside \(T\V(D)\) and it is the unique closest member of its coset. The list may contain further points, all of which belong to \(D\). Constructing it takes \(T^m2^{O(m)}\poly(\beta,\log T)\) bit operations by exact CVP in dimension \(m\) \cite{mv}.
+
+Let \(x\) be an optimum and \(h_i=x_i-t_i\). For \(u\in D\setminus\{0\}\), the scalar vector with coordinates \(\ip{h_i}{u}/\|u\|^2\) belongs to \(\V(L_0)\). Indeed every \(v\in L_0\) gives two admissible moves \(x\pm v\otimes u\). Comparing costs gives the defining inequalities for \(\V(L_0)\). For a target in \(\V(L_0)\), zero is closest, so equation~\eqref{eq:cover} bounds the squared radius of the cell by \(R_0^2=q^2/(4S)+(b+1)^2(n-1)/4\). By Cauchy--Schwarz, for every \(u\in D\),
+\[
+  2\left|\left\langle\frac{\sum_i b^i h_i}{q},u\right\rangle\right|
+    \le K\|u\|^2,\qquad
+      K=\sqrt{1+(b+1)^2(n-1)S/q^2}.
+\]
+Here \(K=2\sqrt S\,R_0/q\). The layer label \((\sum_i b^i x_i-s)/q\) therefore lies in \(c_0+K\V(D)\), with \(c_0=(\sum_i b^i t_i-s)/q\). Taking \(T=\lfloor K\rfloor+1\) gives a list covering every optimal layer, regardless of the shape of \(D\).
+
+In a fixed layer \(\sum_i b^i x_i=M\), write \(x=M e_0+Ez\) with \(z\in D^{n-1}\), where \(M e_0\) means \((M,0,\ldots,0)\). Projection yields real vector centers \(c_j\) exactly as in the scalar problem. Put \(w=z-c\). Comparing a layer optimum with the moves \(z_j\mapsto z_j\pm u\) for all \(u\in D\) gives \((Gw)_j\in(b^2+1)\V(D)\). The largest absolute row sum of \(G^{-1}\) is at most \((b-1)^{-2}\). Indeed, choosing a coordinate of largest magnitude in any scalar vector \(a\) gives \(\|Ga\|_\infty\ge(b-1)^2\|a\|_\infty\). By convexity and symmetry of the cell this gives \(w_j\in5\V(D)\). Use \(T=6\) to obtain at most \(6^m\) candidates at each position. Apply the same path minimization with vector-valued transitions and Euclidean squared costs. Every candidate word is feasible and every optimum appears. There are at most \(T^m\) outer classes, and each uses at most \(n6^m\) local closest-point calls and \(n6^{2m}\) transitions. This proves the CVP assertion. The case \(n=1\) is a single call on \(qD\).
+
+For SVP first compute a shortest pure tensor, meaning \(v\otimes u\) with nonzero \(v\in L_0\) and \(u\in D\). This takes the scalar shortest-vector algorithm and one rank-\(m\) SVP call. Every nonzero tensor of matrix rank one is a pure tensor because in integral bases its columns are integer multiples of a single primitive integer column. For any shortest tensor of matrix rank at least two, none of the pure-tensor moves used above can send it to zero. All the same comparisons therefore hold. Run the layer and position searches at target zero, keeping a flag that requires at least one nonzero physical coordinate. Compare their best nonzero output, if any, with the pure-tensor incumbent. This covers both cases.
+\end{proof}
+
+There is a simpler shortest-vector result for small bases, valid for every dimension of \(D\). Write \(\mu\) for squared minimum. For \(2\le b\le6\), every shortest vector in \(L_0\otimes D\) is a pure tensor and \(\mu(L_0\otimes D)=\mu(L_0)\mu(D)\). This is a consequence of Kitaoka's theorem that a factor of rank at most 43 has only pure shortest tensors \cite{kit}. For \(n\ge2\), we have \(\mu(L_0)\le b^2+1\le37\). The product of two shortest vectors is an incumbent, so a shortest tensor has at most 37 nonzero physical rows, each costing at least \(\mu(D)\). Restrict \(L_0\) to the coordinates in their support by requiring zeros elsewhere. Expansion in a basis of \(D\) shows that the tensor belongs to the product with this restricted lattice. It is still shortest there, and the first factor now has rank at most 37. The case \(n=1\) is immediate. This identity reduces tensor SVP to the two separate minima. Finding a shortest vector of an arbitrary \(D\) retains its own complexity.

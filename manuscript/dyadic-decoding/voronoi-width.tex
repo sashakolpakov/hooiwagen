@@ -1,0 +1,116 @@
+\section{A computable bound for coupled block metrics}\label{sec:voronoi-width}
+
+Let \(z=(z_0,\ldots,z_{n-1})\in\Lambda^n\), where \(\Lambda\) is a
+full lattice of fixed rank \(r\) in rational coordinates. Give this
+product a positive rational Gram matrix \(H=(H_{ij})\), with a common
+diagonal block \(D=H_{ii}\). Suppose \(H_{ij}=0\) whenever the cyclic
+distance between \(i\) and \(j\) exceeds \(w\). Off-diagonal blocks can
+be arbitrary subject to symmetry and positivity. Write \(V\) for the
+Voronoi cell of \(0\) in \(\Lambda\) under \(D\), and
+\(h_V(a)=\max_{v\in V}a^{\mathsf T}v\). Use a finite set of normals
+\(\mathcal F\) giving the half-space description
+\(V=\{v:a^{\mathsf T}v\le h_V(a),\ a\in\mathcal F\}\). Define
+\[
+ T=(I_n\otimes D^{-1})H,\qquad B=T^{-1},\qquad
+ K=\max_{i,\ a\in\mathcal F}
+      \frac{\sum_j h_V(B_{ij}^{\mathsf T}a)}{h_V(a)},\qquad
+ k=1+\lfloor K\rfloor .
+\]
+
+\begin{theorem}\label{thm:voronoi-width}
+Given these coordinates, \(K\) is computable in polynomial bit time
+for fixed \(r\). One closest vector to any rational target or a
+shortest nonzero vector can be computed deterministically in
+\(n k^{r(2w+1)}\poly_r(\beta)\) bit operations, where \(\beta\) is the
+binary input length. In particular the time is quasipolynomial when
+\((w+1)\log k\) is polylogarithmic in \(\beta\).
+\end{theorem}
+
+\begin{proof}
+Let \(z\) be closest to \(t\), and write \(e=z-t\). Adding or
+subtracting any \(u\in\Lambda\) at site \(i\) gives
+\[
+             2|u^{\mathsf T}(He)_i|\le u^{\mathsf T}D u .
+\]
+These are exactly the inequalities \((Te)_i\in V\). It follows that
+\(e_i\in\sum_j B_{ij} V\). Taking the support function in each
+defining normal gives \(e_i\in KV\), which is contained in the
+interior of \(kV\). Consequently \(z_i\) is the unique point of
+\(z_i+k\Lambda\) closest to \(t_i\) in the \(D\)-metric. For each
+site, solve one rank-\(r\) CVP in each of the \(k^r\) residue classes
+of \(\Lambda/k\Lambda\), keeping one answer per class. Any tie in
+such a call can be broken arbitrarily because every site of every
+global optimum satisfies the strict interior condition.
+
+Now charge the diagonal terms and the terms
+\(2e_i^{\mathsf T}H_{ij}e_j\) for \(i<j\) as soon as their sites
+are assigned. Hold the first \(w\) choices fixed and retain the last
+\(w\) choices at each step. This prices every edge including those
+across the cyclic boundary. Keeping a least-cost prefix and an
+attaining predecessor takes at most \(n k^{r(2w+1)}\) transitions.
+If \(2w\ge n\), direct enumeration also satisfies this bound.
+For SVP take \(t=0\). Every shortest vector supported on at least two
+sites still satisfies all single-site comparisons, since a single
+change leaves at least one nonzero site. Run the same recurrence with
+a nonzero flag. Compare its best eligible result, if any, with a
+shortest vector supported at one site, found by rank-\(r\) SVP in
+\((\Lambda,D)\).
+
+For the computation of \(V\), the Voronoi algorithm of
+Micciancio and Voulgaris gives its defining inequalities and exact
+CVP in the block dimension \cite{mv}. Equivalently, choose a shortest
+representative from each nonzero class modulo \(2\Lambda\), and
+include it and its negative in the Voronoi inequalities. These
+include every facet, since a facet vector is the unique shortest
+vector of its parity class up to sign. Intersect the resulting
+half-spaces and enumerate their vertices by rational elimination in
+fixed dimension. Maximization over these vertices computes every
+support value in the formula for \(K\). Rational matrix inversion
+and every fixed-dimensional lattice call have polynomial bit
+complexity, including the bit lengths of the residue representatives.
+\end{proof}
+
+\paragraph{Obtaining the blocks from a marked lattice.}
+Given an integral lattice basis, its Gram matrix \(G\), the action
+\(J\), and \(r\) chosen lattice vectors forming the columns of \(U\),
+build \(C=[U,JU,\ldots,J^{n-1}U]\) in that basis. A nonzero
+determinant certifies a free submodule of index \(Y=|\det C|\).
+Its block lattice is \(\Z^r\), its Gram is \(C^{\mathsf T}GC\), and
+the diagonal blocks coincide because \(J\) is an isometry. Compute
+the actual bandwidth and \(K\) from this matrix. Smith form lists the
+\(Y\) cosets. In the coset represented by \(c\), decode at
+\(C^{-1}(t-c)\) and lift the result by \(z\mapsto c+Cz\).
+For SVP only the zero coset requires a nonzero flag. This multiplies
+the time bound by \(Y\). Without a chosen \(U\), all \(r\)-subsets of
+the supplied basis and all odd reindexings \(J\mapsto J^a\) can be
+tested in polynomial time for fixed \(r\). Computing the bounds
+before decoding gives the least bound among these charts.
+
+\paragraph{Unbounded conditioning in two channels.}
+Take \(\Lambda=\Z^2\), \(n\ge4\), \(M\ge1\), and let \(J\) denote
+the signed negacyclic shift on the sites. Set
+\[
+ D=10\operatorname{diag}(1,M),\qquad
+ U=\begin{pmatrix}1&1\\0&M\end{pmatrix},\qquad
+ H=I_n\otimes D+J\otimes U+J^{\mathsf T}\otimes U^{\mathsf T}.
+\]
+Here \(V=[-1/2,1/2]^2\). The maximum absolute row sum of \(I-T\)
+is at most \(3/10\). Since \(T\) is similar to a real symmetric
+matrix, its eigenvalues are positive and \(H\) is positive definite.
+The geometric series for \(T^{-1}\) gives \(K\le10/7\), so two
+residues per scalar coordinate suffice. The Rayleigh quotients on
+the two coordinate axes of one site differ by a factor of \(M\).
+Thus the ordinary condition number can be arbitrarily large even
+with a constant bound on the candidate lists.
+
+For a scalar coupling \(H=A\otimes D_0\), with common scalar diagonal
+\(A_{ii}=a_0\), the same calculation gives
+\(K=a_0\|A^{-1}\|_\infty\le\sqrt n\,\kappa_2(A)\).
+For example take \(A=\sum_s c_s f_s(J)^{\mathsf T} f_s(J)\) with
+\(c_s>0\) and nonzero real-rooted polynomials of degree at most \(w\).
+For each real root \(u\), every eigenvalue \(\xi\) of \(J\) satisfies
+\((1+|u|)/n\le |\xi-u|\le1+|u|\), by the angular separation
+from \(1\) and \(-1\). Multiplication over the roots and addition of
+the positive forms give \(\kappa_2(A)\le n^{2w}\).
+The resulting \(n^{O(r(w+1)^2)}\poly_r(\beta)\) bound holds for
+all positive rational \(D_0\), regardless of its conditioning.

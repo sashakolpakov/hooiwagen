@@ -1,0 +1,155 @@
+\section{Two strings coupled by one multiplier}\label{sec:two-strings}
+
+Write \(X=x(b)=\sum_{i<n}x_i b^i\) and \(Y=y(b)\) for the evaluations
+of two integer strings. A unit \(A\bmod q\) defines the full lattice
+\[
+   \Lambda_{b,q,A}=\{(x,y)\in\Z^{2n}: X\equiv AY\pmod q\}.
+\]
+Both strings have ordinary Euclidean cost. Given a target \(t\) and
+a squared radius \(R\), decision-CVP asks whether
+\(\|w-t\|^2\le R\) for some \(w\in\Lambda_{b,q,A}\).
+With \(\phi(x,y)=X-AY\), an integer basis consists of \(qe_0\) and
+\(e_j-(\phi(e_j)\bmod q)e_0\) for \(1\le j<2n\), since the
+coefficient of the first coordinate is one.
+
+\begin{theorem}\label{thm:two-strings}\label{thm:digit-pair-hardness}
+Decision-CVP is NP-complete in each of the three families
+\[
+ (b,q)=(2,2^n),\qquad (2,2^n+1),\qquad (3,(3^n+1)/2),
+\]
+with \(n\) a power of two and \(A\) a unit. The targets use only
+\(0,1/2,1\). The reduction fixes the lattice and radius for each
+part size in the source matching problem. Only the target depends
+on the allowed triples.
+The first and third families have the standard length
+\(n=\lceil\log_b q\rceil\). In the second family that length is \(n+1\).
+\end{theorem}
+
+We reduce three-dimensional matching \cite{karp}. Micciancio studied
+the fixed-lattice question for general CVP \cite{cvpp}, and Matsui
+proved hardness for restoring missing digits in schoolbook
+multiplication at fixed bases of at least three \cite{matsui}.
+Liu, Feng and Pan used products to check incidences
+and a fixed list of triples to encode the instance in a target mask
+\cite[Sections 3.1 and 4]{liu}. Here three groups of digits in a
+single integer product check the three matching constraints.
+
+\begin{proof}
+Identify each of the three parts with \(D=\{0,\ldots,d-1\}\). The
+input specifies a subset of the \(v=d^3\) triples \(j\in D^3\).
+A perfect matching selects allowed triples so that each element of
+each part appears exactly once. Set \(c=2d+1\), \(w=(1,c,c^2)\),
+\(\alpha(j)=w\cdot j\), and \(F=(d-1)(1+c+c^2)\). Choose the least
+\(L\ge1\) with \(Z=b^L>d^2\). For a Boolean choice \(\epsilon_j\)
+of triples, form
+\[
+ Y=\sum_{j\in D^3}\epsilon_j Z^{\alpha(j)},\qquad
+ C_\ell=\prod_{t\ne\ell}\sum_{h=0}^{d-1} Z^{w_t h},\qquad
+ A_0=1+\sum_{\ell=1}^3 Z^{B_\ell} C_\ell,\quad B_\ell=\ell(2F+1).
+\]
+The low digits of \(A_0Y\) represent \(Y\). Band \(\ell\) occupies
+base-\(Z\) positions in \([B_\ell,B_\ell+2F]\), disjoint from the
+other bands and the low digits. Its offsets have the form
+\(\sum_t w_t k_t\), with \(k_\ell=j_\ell\) and
+\(k_t=j_t+h_t\le2d-2<c\) for \(t\ne\ell\). The offset therefore
+determines all three \(k_t\). Each selected \(j\) with the given
+\(j_\ell\) contributes at most once, because \(j\) then determines
+the two \(h_t\). Every coefficient is at most \(d^2<Z\), so there
+are no carries between these digits. In particular the digit at
+\[
+  B_\ell+w_\ell a+\sum_{t\ne\ell}w_t(d-1)
+  \qquad (a\in D)
+\]
+counts precisely the selected triples with \(j_\ell=a\), since each such
+triple contributes with \(h_t=d-1-j_t\). In a perfect matching every
+coefficient throughout each band is zero or one, since its prescribed
+\(j_\ell\) occurs in just one selected triple.
+
+Take the least power of two
+\(n\ge\max\{64,8v,32L(B_3+2F+2)\}\).
+For \(q=2^n\), take the odd multiplier \(A=A_0\). For either remaining
+modulus use \(A=A_0+b^e\) for the least \(n/2\le e<3n/4\) with
+\(\gcd(A,q)=1\). Such an exponent can be found by scanning gcds.
+Indeed \(q\) is odd, and each prime \(p\mid q\) gives \(b\) order
+\(2n\) modulo \(p\), because \(b^n=-1\bmod p\) and \(n\) is dyadic.
+Thus \(p\ge2n+1\) and excludes at most one candidate exponent.
+There are fewer than \(n/4\) distinct prime divisors, since
+\(q\le3^n\) and \(2n+1>3^4\). The extra term places isolated bits at
+\(e+L\alpha(j)\), above the original digits and below \(7n/8\).
+In all cases \(0\le AY<b^{7n/8}<q\) and its \(v\) highest digit
+positions are zero, since \(v\le n/8\).
+The dimension is \(O(d^3\log(2d))\), all integers have
+\(O(n)\) bits, and all parameters so far depend only on \(d\) and the
+chosen family.
+
+A target entry \(1/2\) allows either zero or one at its minimum
+squared cost \(1/4\). An entry zero or one pins that digit at cost zero.
+In \(y\), allow a bit at \(L\alpha(j)\) for each allowed triple and pin all
+other digits to zero. In \(x\), pin the \(L\) base-\(b\) digits of each
+of the \(3d\) displayed count positions to \((1,0,\ldots,0)\), least
+significant first. Assign the \(v\) highest positions bijectively to
+the triples in lexicographic order. Pin each to zero if its triple is
+allowed, and allow a bit otherwise. Allow a bit at all remaining positions of \(x\).
+There are exactly \(n-3dL\) half entries across the two strings,
+so set \(R=(n-3dL)/4\). A word within this squared radius must attain
+each coordinate minimum. Every resulting Boolean \(x\) satisfies
+\(0\le X<q\), since its maximum is \(2^n-1\) in binary and
+\((3^n-1)/2=q-1\) in ternary. Thus the congruence forces the integer
+equality \(X=AY\). Its pinned blocks demand precisely one selected
+triple through each element. Conversely a perfect matching gives Boolean
+digits at every position of \(AY\), satisfies all pins and attains \(R\).
+A candidate within the input radius has polynomial coordinate bit
+length and can be checked directly, giving NP membership.
+\end{proof}
+
+In the odd binary case these graphs even have a two-column basis
+over the dyadic cyclotomic ring \(R=\Z[\zeta]\), with \(\zeta\) a
+primitive \(2n\)-th root of unity. Setting \(\zeta=2\) gives
+\(R/(2-\zeta)R\simeq\Z/(2^n+1)\Z\). The columns
+\((A,1)\) and \((2-\zeta,0)\) therefore generate the graph freely.
+Only one column couples neighboring coefficient positions.
+
+A uniform deterministic classical quasipolynomial-time decoder for any one of the three
+families would put every problem in NP in quasipolynomial time.
+Polynomial-size lattice advice and polynomial-time online decoding
+would put NP in \(\mathsf P/\mathrm{poly}\), since the length of the
+allowed-triple mask determines \(d\).
+
+Counting all tied closest points is also \(\#\mathsf P\)-hard under
+polynomial-time Turing reductions. Given a bipartite graph on two
+parts of size \(d\), allow triple \((i,j,i)\) for each edge \((i,j)\).
+A bipartite matching algorithm first tests whether a perfect matching
+exists. If it does, the squared minimum distance is \(R\), and every
+perfect matching gives exactly one nearest point because the digits
+of \(AY\) are unique. Counting these points would compute the
+permanent of the bipartite adjacency matrix \cite{valiant}. If no
+perfect matching exists, its permanent is already known to be zero.
+
+For shortest vectors there is a simpler calculation. Suppose \(q\mid b^n\),
+and take the first nonzero digit pair \((x_j,y_j)\) of a feasible word.
+Multiply its congruence by \(b^{n-1-j}\). All later terms vanish, so
+this pair alone is feasible in the last position. Euclidean costs add
+across positions. It follows that every shortest word occupies one
+position, and the squared minimum is that of the planar lattice
+\[
+   \{(u,v)\in\Z^2:u\equiv Av\pmod{q/\gcd(q,b^{n-1})}\}.
+\]
+Gauss reduction solves this planar problem in polynomial bit time,
+even for a variable base. In particular \(b=2,\ q=2^n\) and odd \(A\)
+give squared minimum two, attained by the pair \((1,1)\) in the last
+position. There is also a polynomial algorithm at every fixed base, for any
+\(q,A\) and \(n\ge2\). The word with \((b,-1)\) in the first two
+positions of one stream and zeros elsewhere has evaluation zero and
+squared norm \(b^2+1\). Enumerate all vectors through that squared norm
+and test the congruence. Each uses at most \(b^2+1\) nonzero positions
+and each entry has absolute value at most \(b\), giving
+\(n^{O(b^2)}\) trials for fixed \(b\).
+
+For an exact finite check, at \(d=2\) the eight triples give 256
+selection masks. In each of the three modulus families, the four
+perfect matchings were precisely the selections giving admissible
+products. Of the 256 possible targets, 175 attained the threshold
+and 81 did not. In a separate 16-coordinate check with \(q=256\),
+\(A=15\) and the same squared threshold \(5/4\), direct distance
+enumeration gave \(5/4\) when the sole triple was allowed and \(9/4\)
+when it was forbidden.

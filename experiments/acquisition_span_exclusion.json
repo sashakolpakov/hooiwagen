@@ -1,0 +1,128 @@
+{
+  "case": "fresh-nonfree-2",
+  "minimum": 100,
+  "first_shell_words": 64,
+  "first_shell_root_orbits": 1,
+  "frozen_minimum_candidate": 109,
+  "anchor_energies": [
+    109,
+    115,
+    117,
+    117,
+    117,
+    117,
+    122,
+    128
+  ],
+  "lll_column_order": [
+    5,
+    12,
+    3,
+    8,
+    11,
+    24,
+    26,
+    18,
+    6,
+    29,
+    28,
+    25,
+    23,
+    30,
+    2,
+    19,
+    10,
+    13,
+    14,
+    27,
+    31,
+    17,
+    21,
+    0,
+    1,
+    7,
+    15,
+    4,
+    20,
+    22,
+    9,
+    16
+  ],
+  "anchor_word_orbits": 6,
+  "anchor_field_lines_up_to_rotation": 6,
+  "relative_support_histograms_per_anchor": [
+    {
+      "8": 64
+    },
+    {
+      "8": 64
+    },
+    {
+      "8": 64
+    },
+    {
+      "8": 64
+    },
+    {
+      "8": 64
+    },
+    {
+      "8": 64
+    },
+    {
+      "8": 64
+    },
+    {
+      "8": 64
+    }
+  ],
+  "slots_per_anchor_chart": 8,
+  "frozen": {
+    "m": 4,
+    "anchors": 8,
+    "attempts": 296,
+    "distinct_subspaces": 212,
+    "rational_rank_counts": {
+      "4": 19,
+      "8": 277
+    },
+    "excluded_word_subspace_pairs": 18944,
+    "contained_word_subspace_pairs": 0,
+    "covered_shell_words": 0,
+    "covering_attempts": 0,
+    "distinct_covering_subspaces": 0,
+    "first_cover": null
+  },
+  "posthoc_larger_subfield": {
+    "m": 8,
+    "anchors": 8,
+    "attempts": 152,
+    "distinct_subspaces": 94,
+    "rational_rank_counts": {
+      "8": 19,
+      "16": 133
+    },
+    "excluded_word_subspace_pairs": 9728,
+    "contained_word_subspace_pairs": 0,
+    "covered_shell_words": 0,
+    "covering_attempts": 0,
+    "distinct_covering_subspaces": 0,
+    "first_cover": null
+  },
+  "posthoc_all_anchors": {
+    "m": 4,
+    "anchors": 32,
+    "attempts": 4256,
+    "distinct_subspaces": 3279,
+    "rational_rank_counts": {
+      "4": 75,
+      "8": 4181
+    },
+    "excluded_word_subspace_pairs": 272384,
+    "contained_word_subspace_pairs": 0,
+    "covered_shell_words": 0,
+    "covering_attempts": 0,
+    "distinct_covering_subspaces": 0,
+    "first_cover": null
+  }
+}

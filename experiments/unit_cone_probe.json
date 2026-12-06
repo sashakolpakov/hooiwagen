@@ -1,0 +1,12 @@
+{
+  "degree": 8,
+  "ring_rank": 1,
+  "integer_ball_squared_radius": 9,
+  "nonzero_candidate_count": 33808,
+  "distinct_autocorrelation_features": 969,
+  "dyadic_unit_features": 90,
+  "linear_programs_solved": 879,
+  "exactly_certified_metrics": 0,
+  "counterexample": null,
+  "universal_svp_solver_implemented": false
+}

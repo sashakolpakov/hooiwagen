@@ -1,0 +1,27 @@
+{
+  "all_exact_checks_passed": true,
+  "I_times_sigmaI_principal_verified_without_class_group_oracle": true,
+  "ordinary_class_order_17_reference": "nonfree_class.json",
+  "lattice_preserving_sigma_semilinear_map_excluded": true,
+  "tau_is_involution": true,
+  "tau_is_isometry": true,
+  "tau_anticommutes_with_J": true,
+  "tau_denominator": 31,
+  "rank_tau_numerator_mod31": 4,
+  "overlap_index": 923521,
+  "plus_and_minus_ordinary_ranks": [
+    16,
+    16
+  ],
+  "exact_eigenmodule_sum_equals_overlap": true,
+  "each_eigenmodule_minimum_from_base_certificate": 3,
+  "shortest_vector_supplied_only_for_verification": true,
+  "computable_quasipolynomial_involution_family_proved": false,
+  "quasipolynomial_exact_svp_proved": false,
+  "source_sha256": {
+    "nonfree_class_data": "a1bfc0979c24401a2296c33ef6be96001d17a6dea5646ca9f3e41cef527b79f7",
+    "nonfree_class": "8ce2722857f9eed8b32c355c62cc89b7f727e76df3c33b53364ec6ec762394eb",
+    "nonfree_search": "3fd961e658ba7d1816efb4a31b5fe7609a863a3338828d9dfb517d1d0b2a42fc",
+    "semilinear_descent_data": "6d5023e26a7eea468974c43436937b1d0cf4cf2665f1bca05ca38e8e9346f891"
+  }
+}

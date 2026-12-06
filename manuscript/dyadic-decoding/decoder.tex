@@ -1,0 +1,280 @@
+\section{An explicit decoder from prime factors}\label{sec:decoder}
+
+Write \(e_P=v_P(I)\) and
+\(M=\prod_{P:e_P\ne0}p^{|e_P|}\), where \(p\Z=P\cap\Z\).
+In products indexed by \(p\) below, include each supporting rational
+prime once. For a fixed \(p\), take \(Q=P\cap S_p\) and set
+\[
+ A_p=\prod_{\substack{P\mid p\\e_P>0}}Q^{e_P},\qquad
+ B_p=\prod_{\substack{P\mid p\\e_P<0}}Q^{-e_P},\qquad
+ J_p=A_pB_p^{-1}.
+\]
+The empty product is \(S_p\). Let \(b_p\) be the largest absolute
+negative exponent at \(p\), and let \(c_p\) be the largest positive
+exponent there, taking each empty maximum to be zero. Set
+\begin{equation}\label{eq:decoder-moduli}
+ D=\prod_p p^{b_p},\qquad L=\prod_p p^{b_p+c_p}.
+\end{equation}
+We have \(D\mid L\) and \(L\le M\), including when a single rational
+prime supports both signs. Indeed, \(b_p+c_p\le\sum_{P\mid p}|e_P|\).
+Also \(p^{b_p}J_p\subseteq S_p\) and \(p^{c_p}S_p\subseteq A_p\).
+These inclusions follow by comparing valuations at each prime over
+\(p\), where the valuation of \(p\) is at least one, and at the
+remaining primes, where all the ideals involved are units.
+
+\begin{lemma}\label{lem:decoder-membership}
+The lattice \(DI\) is integral. For \(y=\sum_i y_i\zeta^i\in R\), set
+\[
+ y_{p,j}=\sum_{k=0}^{d_p-1} y_{j+h_pk}\xi_p^k \quad(0\le j<h_p).
+\]
+Then \(y\in DI\) if and only if \(y_{p,j}/p^{b_p}\in J_p\) for every
+supporting \(p\) and every \(j\).
+\end{lemma}
+
+\begin{proof}
+The valuation of \(D\) at \(P\mid p\) is at least \(b_p\), proving
+integrality. Localize at the rational prime \(p\), by inverting the
+integers prime to \(p\). Lemma~\ref{lem:decoder-descent} gives
+\(I_{(p)}=(J_p R)_{(p)}\), since all factors of \(I\) away from \(p\)
+become units. The scalar \(D/p^{b_p}\) is also a unit there. By
+\eqref{eq:decoder-blocks}, \(y/D\in I_{(p)}\) is therefore equivalent to
+\(y_{p,j}/p^{b_p}\in (J_p)_{(p)}\) for every \(j\).
+Each tested element is integral away from \(p\), where \(J_p\) is the
+unit ideal. Its localized membership is equivalent to membership in
+\(J_p\) itself. Finally, away from the supporting rational primes,
+\(I\) is locally the unit ideal and \(y/D\) is integral. These checks
+account for every prime.
+\end{proof}
+
+For each \(p\), choose a set \(\Delta_p\) of representatives of the
+additive quotient \(J_p/A_p\), and put \(G_p=S_p/A_p\). The sizes are
+\begin{equation}\label{eq:decoder-width}
+ |\Delta_p|=[J_p:A_p]=|S_p/B_p|,\qquad
+ \prod_p|\Delta_p||G_p|
+   =\prod_{p}\prod_{\substack{P\mid p\\ e_P\ne0}}
+                 |S_p/(P\cap S_p)|^{|e_P|}\le M^2 .
+\end{equation}
+The first index follows from multiplicativity of fractional ideal norms.
+Hermite and Smith forms give quotient operations and representatives.
+For example \(\Delta_p\) can be enumerated as the quotient of the
+integral lattices \(p^{b_p}J_p\) and \(p^{b_p}A_p\), then divided by
+\(p^{b_p}\). Each representative occurs once.
+
+Fix a \(p\)-block \(j\). A candidate \(\delta\in\Delta_p\) has power
+coordinates \(\delta_k\). The block lies in \(p^{b_p}(\delta+A_p)\)
+exactly when
+\begin{equation}\label{eq:decoder-syndrome}
+ z_{p,i}=\frac{y_i-p^{b_p}\delta_k}{p^{b_p}}\in\Z
+ \quad(i=j+h_pk),\qquad
+ \sum_{i\equiv j\bmod h_p} z_{p,i}[\xi_p^{\lfloor i/h_p\rfloor}]
+           =0\quad\text{in } G_p .
+\end{equation}
+Here brackets denote a class in \(G_p\). The first conditions test that
+the translated block is in \(S_p\), and the last tests its membership in
+\(A_p\). Changing \(y_i\) by a multiple of \(L\) preserves integrality
+and changes \(z_{p,i}\) by a multiple of \(p^{c_p}\).
+Thus the tests and the individual contributions to the sum depend only
+on \(y_i\bmod L\). Every feasible block selects exactly one \(\delta\).
+
+\subsection*{The recurrence}
+Read the coefficient indices in increasing order of their bit reversals,
+using precisely \(a-1\) binary digits including leading zeros. Every
+class \(i\bmod h_p\) specifies a suffix of those digits. After reversal
+that suffix becomes a prefix, so each block is one contiguous interval.
+At each position and each \(p\), precisely one block is active.
+
+We use a shortest-path computation in layers, as in syndrome trellis
+decoding \cite{wolf,forney}. An active \(p\)-component consists of a
+chosen representative \(\delta_p\in\Delta_p\) and the partial sum
+\(s_p\in G_p\) in \eqref{eq:decoder-syndrome}.
+Write \(t_i\) for the input target coordinate, taking \(t_i=0\) for SVP.
+The cost of an integer lift \(v\) at index \(i\) is \((v-Dt_i)^2\).
+For CVP, the admissible lifts of residue \(r\bmod L\) minimize this
+cost in \(r+L\Z\). They are obtained by rounding \((Dt_i-r)/L\) and
+adding \(r\) to \(L\) times the rounded integer. For SVP also keep
+a Boolean flag recording whether any chosen lift is nonzero. In the
+zero residue admit both the lift zero and the least-cost nonzero lifts
+\(\pm L\). In all other residues the ordinary closest lifts are nonzero.
+
+\begin{quote}
+\textbf{Signed-ideal decoder.}
+\begin{enumerate}
+\item Initialize the empty state at cost zero, with the SVP flag false
+when present.
+\item For each index \(i\) in bit-reversed order, perform the following
+three operations in separate layers. Whenever paths meet at a state,
+keep the minimum cost and an attaining predecessor.
+  \begin{enumerate}
+  \item For each block starting at \(i\), initialize its component
+  to \((\delta_p,0)\), trying every \(\delta_p\in\Delta_p\). Carry the
+  already active components into the new layer.
+  \item For each state and \(0\le r<L\), test integrality in
+  \eqref{eq:decoder-syndrome} using \(y_i=r\). On success update all
+  partial sums using that same residue. For each admissible lift \(v\),
+  add its cost, attach \(v\) to the edge, and set the flag if \(v\ne0\).
+  \item For each block ending at \(i\), require its updated sum to be
+  zero. Discard states failing this test and erase the completed
+  components from the others, retaining the flag when present.
+  \end{enumerate}
+\item At the final empty state require the flag to be true for SVP.
+Recover the coefficients \(y_i\) on a minimum-cost path. Return
+\(y/D\) and the path cost divided by \(D^2\).
+\end{enumerate}
+\end{quote}
+
+\begin{proposition}\label{prop:decoder-recurrence}
+The recurrence returns an exact closest vector, or an exact shortest
+nonzero vector. It uses \(O(nM^3)\) transitions. After preprocessing,
+all vectors attaining the optimum can be enumerated with polynomial
+delay in the input length.
+\end{proposition}
+
+\begin{proof}
+The block tests characterize \(DI\) by Lemma~\ref{lem:decoder-membership}.
+For a fixed residue, replacing a coefficient by a closest lift has no
+effect on any block test or subsequent choice. For SVP make this
+replacement within its zero or nonzero class to preserve the flag.
+Consequently every vector attaining the optimum uses admissible lifts.
+Conversely, every accepting path yields a feasible vector whose squared
+distance from the target equals its cost divided by \(D^2\). All future
+choices and costs depend on a prefix only through its active components
+and flag. Keeping the cheapest prefix to each state therefore preserves
+the optimum. When \(I=R\) the products are empty and \(D=L=1\),
+so the recurrence is coordinate rounding with the same flag rule.
+
+By \eqref{eq:decoder-width} every layer has at most \(2M^2\) states.
+For the initialization operation each new tuple has a unique restricted
+tuple before the starting components were added. Hence there are at
+most \(2M^2\) initialization edges in that layer. At closure each
+surviving tuple has a single restriction, again giving at most
+\(2M^2\) edges. These two operations are separated by merging paths at
+the closed-block state, even when several blocks start immediately
+after several others end. The coefficient layer has \(L\le M\) residue
+choices per state and at most three lifts per choice. This proves the
+transition bound.
+
+For enumeration store every minimizing predecessor, including tied
+lifts. The predecessor graph rooted at the accepted state has depth
+\(O(n)\), and each backward path ends at the initial state. Enumerating
+its paths by depth-first search takes \(O(n)\) pointer steps between
+outputs. Given a vector, the representative of each block is uniquely
+determined by that block, and its partial sums and flag are then fixed.
+Thus distinct paths produce distinct vectors.
+\end{proof}
+
+\subsection*{Arithmetic and recovery of the factors}
+Suppose first that the prime power factorization is available.
+Contraction to \(S_p\) is an intersection of integer lattices in the
+power basis. Ideal products, containment tests, quotients and quotient
+group operations can all be performed by integer matrix arithmetic
+in dimension polynomial in \(n\). For example, a basis of \(B_p^{-1}\)
+is obtained by imposing the integral linear conditions \(uB_p\subseteq
+S_p\) on the power coordinates of \(u\). Ideal products are generated
+by pairwise basis products, with reduction modulo the cyclotomic
+polynomial and Hermite normalization. Both \(A_p\) and \(B_p\) have
+indices at most \(M^2\), and \(p^{b_p}J_p\) is integral and contains
+\(p^{b_p+c_p}S_p\). These bounds give polynomial-bit Hermite bases.
+Normalizing after each product or exponentiation keeps the same
+index bounds for intermediate positive powers within the specified
+exponents. Coset representatives can be taken as integral representatives
+of \(p^{b_p}J_p\) reduced modulo \(p^{b_p}A_p\), before rescaling.
+Consequently all state arithmetic uses polynomially many bit operations
+in \(n,\beta,\log(2M)\).
+
+For rational targets take a single positive denominator \(T\) for all
+\(t_i\), for example the least common multiple of their denominators.
+Its bit length is bounded by the sum of their input bit lengths. Use
+integer costs \((Tv-DTt_i)^2\) and after traceback divide their sum by
+\(T^2D^2\). Every admissible lift satisfies
+\(|v-Dt_i|\le L\), including the extra SVP lifts. Each edge cost is
+at most \(T^2L^2\) and a path contains \(n\) coefficient edges.
+Thus comparisons, predecessors and output coordinates all have
+polynomial bit complexity. Given the original rational ideal basis,
+one linear solve also returns the integer coordinates of the answer
+in that basis.
+
+Finally, suppose the input consists only of a fractional ideal basis.
+Compute the least positive integer \(w\) clearing its denominators, and
+put \(H=[R:wI]\), obtained from an integral determinant. A rational
+prime \(p\) supports \(I\) exactly when \(p\mid wH\). Indeed, if
+\(p\mid w\), minimality of \(w\) implies some input basis coefficient
+is nonintegral at \(p\), so \(I\) is nonintegral there. For \(p\nmid w\),
+multiplication by \(w\) is a local unit and \(p\mid H\) exactly when
+some valuation of \(I\) above \(p\) is positive. Both \(w\) and \(H\)
+have polynomial bit length by denominator clearing and the determinant
+bound. Trial division of \(wH\), removing all powers of a divisor when
+it is found, finishes after trying integers at most the largest
+supporting rational prime, which is at most \(M\). The case \(wH=1\)
+requires no factorization.
+
+For each resulting \(p\), factor \(X^n+1\bmod p\) by deterministic
+Berlekamp factorization in time polynomial in \(n,p\). At \(p=2\)
+the only factor is \(X+1\). The distinct factors \(g\) give exactly
+the primes \(P=(p,g(\zeta))\). This follows from
+\(R/pR=\F_p[X]/(X^n+1)\). Compute \(v_P(wI)\) by testing
+\(wI\subseteq P^k\) for \(1\le k\le\lfloor\log_2 H\rfloor\), a valid
+bound since \(P^k\) has index at least \(2^k\). Subtract
+\(v_p(w)\) for odd \(p\), or \(n v_2(w)\) at the totally ramified
+prime. The remaining nonzero exponents are the desired \(e_P\).
+All containment tests use polynomial-bit integer bases, since
+\(\log [R:P^k]\le kn\log p\). There are at most \(n\) primes of \(R\)
+above each prime divisor of \(wH\), and each recovered \(|e_P|\) is
+at most \(\log_2 H+n\log_2 w\). It follows that \(\log(2M)\) is
+polynomially bounded in the input length.
+This proves the claimed deterministic bit bound
+\(M^{O(1)}\poly(n,\beta)\) in Theorem~\ref{thm:main} for an
+unfactored input basis as well.
+
+\subsection*{A faster update for one minimizing vector}
+
+\begin{proposition}\label{prop:decoder-transform}
+Put \(G=\prod_pG_p\), \(\Delta=\prod_p\Delta_p\), and \(W=|\Delta||G|\le M^2\).
+Given the local quotient data, one closest vector to a rational target
+or one shortest nonzero vector can be found in \(O(nW)\) operations on quotient tuples and
+polynomial-bit numbers.
+\end{proposition}
+
+\begin{proof}
+Fix \(i\) and the offset tuple \(\delta\in\Delta\). With
+\(k_p=\lfloor i/h_p\rfloor\), the integrality tests
+\eqref{eq:decoder-syndrome} force \(y_i\equiv p^{b_p}\delta_{p,k_p}\bmod
+p^{b_p}\). The Chinese remainder theorem gives one residue \(r\bmod D\).
+For \(y_i=r+Dk\) the syndrome increment is \(v+kg\), where
+\[
+ v_p=\frac{r-p^{b_p}\delta_{p,k_p}}{p^{b_p}}[\xi_p^{k_p}],
+ \qquad g_p=\frac{D}{p^{b_p}}[\xi_p^{k_p}].
+\]
+Write \(m\) for the additive order of \(g\). On each cycle
+\(s+\langle g\rangle\), let \(a_l\) be the cost at \(s+lg\), with
+infinite cost at unreachable states. For \(\theta=(Dt_i-r)/D\), the
+minimum at \(s+v+jg\) equals
+\[
+ \min_{\substack{0\le l<m\\ z\in\Z}}
+       \{a_l+D^2(j-l+mz-\theta)^2\},\qquad 0\le j<m.
+\]
+Choose \(b\in\Z\) nearest to \(\theta/m\) and put \(\alpha=\theta-mb\).
+Since \(|j-l-\alpha|<3m/2\), the three centers \(c=l+\alpha+um\),
+\(u=-1,0,1\), suffice for each finite \(a_l\). Subtracting \(D^2j^2\)
+leaves lines of slope \(-2D^2c\) and intercept \(a_l+D^2c^2\).
+Their centers and the queries are ordered, so the lower-envelope
+algorithm takes \(O(m)\) operations and stores a minimizing \((l,u)\)
+at each output. The recovered coefficient is
+\(r+D(j-l+m(b-u))\). See Section~\ref{sec:basis-trellis} for the
+envelope construction \cite{distance}.
+
+For SVP use this update on prefixes whose nonzero flag is true. For
+fixed offsets the all-zero prefix determines every partial sum, so at
+most one syndrome tuple has a reachable false flag. From that
+tuple try each \(k_0\bmod m\). In \(r+Dk_0+Dm\Z\) the coefficient
+zero, when present, preserves the false flag. A cheapest nonzero
+coefficient leads to the true flag and is obtained by rounding,
+using either neighbor \(\pm Dm\) if zero is closest. This adds \(O(m)\)
+work per offset tuple.
+
+Translation by \(v\) bijects input and output cycles. Their lengths
+sum to \(|G|\), and repeated addition of \(g\) with a visited table
+lists them in that many steps. Including block starts and ends thus
+costs \(O(W)\) per coordinate. Since \((L/D)g=0\), the progression
+spacing \(Dm\) is at most \(L\). The earlier bit bounds apply to lifts
+and costs, and the envelope uses exact rational comparisons.
+\end{proof}

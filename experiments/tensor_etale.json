@@ -1,0 +1,171 @@
+{
+  "all_exact_checks_passed": true,
+  "etale_integral_index_checks": [
+    {
+      "degree_n": 2,
+      "tensor_dimension": 4,
+      "integral_image_index": 4
+    },
+    {
+      "degree_n": 4,
+      "tensor_dimension": 16,
+      "integral_image_index": 65536
+    },
+    {
+      "degree_n": 8,
+      "tensor_dimension": 64,
+      "integral_image_index": 79228162514264337593543950336
+    }
+  ],
+  "gaussian_idempotent_preimage": [
+    "1/2",
+    "0",
+    "0",
+    "-1/2"
+  ],
+  "gaussian_relaxed_energy": "1/2",
+  "gaussian_true_integral_tensor_minimum": 1,
+  "rank_one_quartic_metric": {
+    "alpha": [
+      9,
+      -4,
+      0,
+      4
+    ],
+    "gram": [
+      [
+        9,
+        -4,
+        0,
+        4
+      ],
+      [
+        -4,
+        9,
+        -4,
+        0
+      ],
+      [
+        0,
+        -4,
+        9,
+        -4
+      ],
+      [
+        4,
+        0,
+        -4,
+        9
+      ]
+    ],
+    "original_minimum": 9,
+    "same_field_squared_metric_minimum": 51,
+    "original_witness": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "powered_witness": [
+      1,
+      1,
+      0,
+      -1
+    ]
+  },
+  "trace_power_examples": [
+    {
+      "x": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "original_q": 9,
+      "same_field_diagonal_energy": 113,
+      "all_twisted_component_energies": [
+        113,
+        49,
+        49,
+        113
+      ],
+      "full_average": 81
+    },
+    {
+      "x": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "original_q": 10,
+      "same_field_diagonal_energy": 102,
+      "all_twisted_component_energies": [
+        102,
+        98,
+        98,
+        102
+      ],
+      "full_average": 100
+    }
+  ],
+  "full_metric_transport_verified": true,
+  "independent_component_tuple": [
+    [
+      1,
+      1,
+      0,
+      -1
+    ],
+    [
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      1,
+      0,
+      -1
+    ]
+  ],
+  "component_energies": [
+    51,
+    49,
+    49,
+    51
+  ],
+  "relaxed_average_energy": 50,
+  "fractional_tensor_preimage": [
+    "1",
+    "1/2",
+    "0",
+    "-1/2",
+    "1/2",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "-1/2",
+    "0",
+    "0",
+    "0"
+  ],
+  "preimage_denominators": [
+    1,
+    2
+  ],
+  "integral_tensor_compatibility_fails": true,
+  "full_tensor_lattice_minimum_computed": false,
+  "quasipolynomial_exact_svp_proved": false
+}

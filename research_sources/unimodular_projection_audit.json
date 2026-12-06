@@ -1,0 +1,35 @@
+{
+  "local_lean_check_passed": true,
+  "warning_as_error": true,
+  "toolchain": "leanprover/lean4:v4.34.1",
+  "source_sha256": "0c2e4c5a41485fd4cf621e118290e5f756238f0a539beabd954e87916377a9cf",
+  "axioms": {
+    "Rumor.UnimodularProjection.gram_split": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rumor.UnimodularProjection.projection_commutes": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rumor.UnimodularProjection.restricted_surjective_of_retraction": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rumor.UnimodularProjection.gram_nonunit_of_proper": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rumor.UnimodularProjection.gram_det_at_least_two": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Integral orthogonal projection, equivariance, surjectivity transfer and the indecomposable determinant corollary; no optimizer or SVP algorithm",
+  "pinned_published_sources_modified": false
+}

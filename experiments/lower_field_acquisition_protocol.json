@@ -1,0 +1,15 @@
+{
+  "name": "lower-field-acquisition-v1",
+  "input": "Integral symmetric positive definite G, integral J acting on column vectors, J^n=-I with n the least dyadic n, J^t G J=G; id is an output label only.",
+  "anchors": 8,
+  "anchor_order": "The repository's deterministic_gram_lll.lll_basis, delta=3/4 and its specified tie handling; order the columns by increasing exact G-energy, breaking ties by their 0-based positions in the reduced basis; take up to eight.",
+  "subfield_degrees": [1, 2, 4],
+  "subfield_rule": "Choose the largest m in the list with 2m<=n/2. F=Q(J^(n/m)). If no such m, use m=1. Ignore rank-zero and full ambient spans.",
+  "singleton": "In anchor order, use the rational F-line of each anchor.",
+  "pair": "In lexicographic (i,j,t) order for 0<=i<=j<anchor count and 0<=t<n/m, use the rational subspace F b_i + F J^t b_j, including repeated anchor indices.",
+  "pricing": "Intersect each distinct rational subspace with the whole input integer lattice; use exact HNF saturation with a primitivity certificate, exact Gram-LLL and branch and bound through the energy of the child's first reduced column. Return all ties on each completed child. No parent minimum or cap as input. Duplicates reference the first trial.",
+  "nodes_per_child": 200000,
+  "nodes_per_case": 10000000,
+  "censor": "Cap exceptions conservatively charge the full available child budget. Attempt and classify all subspaces even after exhaustion. All incomplete children remain explicitly unresolved.",
+  "report": "Show anchor-only, singleton-only and pair best and all those tied witnesses; child records include rank, status, provenance, initial local cap, best, one witness, tie count and charged nodes as applicable. No mechanism tuning by corpus or truth."
+}

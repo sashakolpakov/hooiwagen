@@ -1,0 +1,200 @@
+\section{What the parameters look like in examples}\label{sec:experiments}
+
+\paragraph{The binary constraint together with an odd ideal.}
+In degree eight we used \(P_{17}=(17,\zeta-3)\),
+\(P_3=(3,\zeta^4+\zeta^2+2)\) and \(I=(1-\zeta)^aP_3P_{17}\).
+For each \(0\le r\le8\) the replay takes \(a=-8+r\) and \(a=8+r\).
+All 18 answers, including ties, agree with exact rational ellipsoid
+enumeration in the original ideal. For example the target used at
+\(a=9\) has three closest points at squared distance \(70/3\).
+
+A second check uses \(n=16\), \(\xi=\zeta^4\), \(A=(2-\xi)\) in
+\(\Z[\xi]\), and \(H=(97,\zeta-19)\). We took \(w=2+\zeta\) and
+\(\alpha=(3+\xi+\bar\xi)/(w\bar w)\). The algorithm priced all
+194 binary and mod-97 labels on each quartic block. For the lattice
+\(w(1-\zeta)^r ARH\), with the target specified in the replay,
+the squared distances at \(r=1,3\) were respectively
+\(41372048/1638425\) and \(52487168/1638425\), each attained once.
+Independent enumeration in the original metric verified both answers
+and two affine congruence variants. This experiment supplies the
+change of coordinates \(w\); recognition from a hidden chart uses the
+prescribed-generator algorithm. The program also exhausts all binary
+words through block length 16 to check the recursion with unequal
+symbol costs.
+
+
+\paragraph{A prime ideal with two growing degrees.}
+At \(n=1024\) and \(p=97\), the order of \(97\) modulo \(2048\) is 64.
+There are 64 coefficient blocks, each of dimension 16. In each block a
+single equation takes values in \(\F_{97}\). The index of one prime ideal
+in \(R\) is \(97^{64}\), yet \(97\) possible partial sums per block suffice
+for arbitrary-target CVP. For the prime \((97,\zeta^{64}-19)\) and the
+target sequence specified below, the exact squared distance was \(124484/961\),
+with 16 closest points. The direct recurrence compared 9,038,848 predecessor
+costs. The cyclic distance transform inserted 279,552 parabolas and
+queried 99,328 positions. An independent solver reduced each block basis
+and used exact rational ellipsoid enumeration starting from its own
+nearest-plane radius. It returned the same distance and multiplicity
+after 13,039 search nodes. The independently implemented block solver took less wall time here than
+either Python recurrence. Node counts, parabola insertions and
+comparisons represent different units of work. One can therefore have
+a better worst-case guarantee without a faster computation on this target.
+ More generally, for a single prime ideal in
+supplied coordinates, or its inverse, the two algorithms together give
+\[
+            2^{O(\min\{d_p,\log(2p)\})}\poly(n,\beta).
+\]
+For the dimension bound, take the contraction of the underlying prime
+by integer linear algebra, invert that contraction for an inverse prime,
+and use exact CVP or SVP in each block \cite{mv}. Given the prime
+ideal basis the contraction needs no modular polynomial factorization.
+For the \(p\)-bound use Theorem~\ref{thm:main}. This choice retains the
+bit-polynomial single-prime regimes of the subfield algorithm.
+
+Both degrees can grow indefinitely. For each \(b\ge2\), take
+\(n=2^{2b-1}\) and a prime \(p\equiv1+2^b\bmod 2^{b+1}\) with
+\(p=2^{O(b)}\). Linnik's theorem supplies such a prime \cite{linnik}.
+Lemma~\ref{lem:decoder-descent} gives \(d_p=2^{b-1}\) and residue degree
+\(2^b\) upstairs. Thus the prime ideal index is at least
+\(2^{\Omega(\sqrt n\log n)}\), the block dimension is
+\(\Theta(\sqrt n)\), and Theorem~\ref{thm:main} is polynomial in the
+input length. For a version with only odd primes in which common descent
+also stops, multiply by one prime over \(q\equiv1\bmod 2n\) with
+\(q=n^{O(1)}\), again supplied by Linnik. Here \(q\ne p\).
+The mixed decoder still has \(M=pq=n^{O(1)}\). In fact the product
+cannot even be Euclidean-similar to an ideal extended from a proper
+subfield \(E\). If \(I\) were similar to \(JR\), with squared scale
+\(c>0\), evaluation on any nonzero lattice vector would give \(c\in\Q\).
+Taking Gram determinants would then give
+\[
+              \N(I)^2=c^n\N_E(J)^{\,2[K:E]} .
+\]
+The \(q\)-valuation of the left side is two. On the right it is divisible
+by four because \(4\mid n\) and \(2\mid[K:E]\). This contradiction
+uses only the determinant and holds for any choice of the two primes
+above \(p\) and \(q\).
+
+\paragraph{Measuring the number of partial sums.}
+Return to \(P_2P_3\). One can implement this example using ordinary integer
+arithmetic. Take \(h=n/4\) and represent \(\F_9\) as
+\(\F_3[T]/(T^2+T+2)\). Here \(T\) has order eight. In the group of
+indices \(j,j+h,j+2h,j+3h\), accumulate the four coefficients with
+weights \(1,T,T^2,T^3\), and require a zero sum before leaving the group.
+Also carry the parity of all coefficients read so far. Six candidate
+residues per coefficient suffice for both tests. This is a direct
+implementation of the recurrence in Appendix~\ref{sec:decoder}.
+It also gives a short stand-alone algorithm for this example.
+
+What does the choice of order save? At the halfway cut in ordinary
+coefficient order, each group has supplied the columns \(1,T\) and still
+has to supply \(T^2,T^3\). Both pairs span \(\F_9\). Either half can
+therefore attain every tuple of \(n/4\) sums, and either parity can be
+chosen independently by adding 3 to one coefficient. A partial tuple
+requires its own complementary suffix. Thus the smallest possible
+number of conventional trellis states at this cut in the written axes is
+\(2\cdot9^{n/4}\). In bit-reversed order, the two pairs within an active
+group are \(1,T^2\) and \(T,T^3\), which again each span \(\F_9\).
+The corresponding peak is exactly 18.
+
+There is also a shorter decoder for this particular ideal. Put
+\(\xi=\zeta^h\) and \(g=1+\xi+\xi^3\). Since
+\((\xi+\xi^3)^2=-2\) and \(\overline{\xi+\xi^3}=-(\xi+\xi^3)\),
+we have \(g\bar g=3\). At \(T\), \(1+T+T^3=0\), hence \(g\in P_3\);
+equality of ideal norms gives \(P_3=gR\).
+The condition for \(P_2\) is that the coefficient sum is even. Divide
+the target by \(g\), round each coordinate, and if the sum is odd,
+change one rounded coordinate in the direction with least added cost.
+Indeed any correction to an odd sum has at least one odd coordinate
+change, and all changes from nearest integers have nonnegative cost.
+Multiplying back by \(g\) solves CVP in \(P_2P_3\). The table below
+compares state counts in the written coordinates. The parity decoder
+explains why this example alone cannot demonstrate a practical advantage
+over a method that changes coordinates.
+
+\begin{center}
+\begin{tabular}{rrrr}
+\toprule
+Degree & Exact squared CVP distance & Peak states & Residue trials\\
+\midrule
+4    & \(1502/961\)   & 18 & 258\\
+8    & \(2251/961\)   & 18 & 522\\
+32   & \(9314/961\)   & 18 & 2106\\
+128  & \(28343/961\)  & 18 & 8442\\
+512  & \(129707/961\) & 18 & 33786\\
+1024 & \(237820/961\) & 18 & 67578\\
+\bottomrule
+\end{tabular}
+\end{center}
+The targets use the same deterministic sequence in every degree.
+Start with \(u_0=17\), set
+\(u_{i+1}=(1664525u_i+1013904223)\bmod 2^{32}\), and take
+\(t_i=((\lfloor u_{i+1}/2^{16}\rfloor\bmod97)-48)/31\).
+A trial is one outgoing residue tested at one reachable state, including
+a trial discarded at the end of a block. All denominators are cleared
+before comparing costs. In degrees four and eight we also enumerated
+every integer point in the closed ball through the reported candidate
+and tested the defining congruences. The parity-correction decoder
+independently confirmed the distance in every row.
+
+\paragraph{Positive and negative factors above one prime.}
+Take \(n=8\) and
+\[
+ I=(5,\zeta^4-2)(17,\zeta-3)(17,\zeta-5)^{-1}.
+\]
+The coefficient order is \(0,4,2,6,1,5,3,7\).
+At 5 the algorithm closes a block at each pair. At 17 it carries an
+offset and a partial sum through all eight coordinates.
+The squared minimum is \(115/17\), with 16 shortest vectors. For the target
+\[
+                    (41,-19,34,22,-37,20,-36,44)/34
+\]
+the squared distance is \(4447/1156\) and the closest point is unique.
+For example, a shortest vector has numerator
+\((-14,4,-6,-8,12,33,-7,19)\) over \(17\), and the closest point has
+numerator \((16,-7,2,31,-38,6,-26,22)\) over \(17\).
+A direct computation formed a basis of \(I\) from its three defining
+ideals and enumerated the rational ellipsoid through each candidate.
+It agreed with the signed decoder on both optima.
+
+\paragraph{An all-odd mixed product.}
+In degree 64 take \(I=(17,\zeta^8-3)(257,\zeta-9)\), with index
+\(17^8\cdot257\). The determinant argument above applies at 257.
+The local condition at 17 uses eight groups and the one at 257 spans
+all 64 coefficients. On the target sequence above, the cyclic update
+reached \(17\cdot257=4369\) states and found a unique closest point at
+squared distance \(9949/961\). A second solver enumerated short candidates
+within each group and combined their evaluations modulo 257. Starting
+from its own lower bound \(9298/961\), it reached the same optimum in
+five rounds, visiting 5,812 local search nodes and testing 4,527
+combinations. This sparse search took less time in the two Python
+implementations on this target. The dense algorithm gives a bound
+uniform over targets, including those with many competitive partial sums.
+
+\paragraph{Reproducing the calculations.}
+The companion archive contains the sources and offline experiments.
+The program \texttt{basis\_decode.py} accepts a full rational column basis,
+a coordinate order and an optional rational target. Applied directly to a
+basis of the signed ideal above, it found the same two optima. Its cut widths
+were \(1,1445,289,1445,289,1445,289,1445,1\). It also verifies that a
+one-dimensional lattice with a 101-digit coordinate period needs only one
+state at either cut. The basis program uses SymPy for integer linear algebra.
+Run \texttt{python3 mixed\_width.py} for the table and
+\texttt{python3 reproduce.py} for the ideal, graph and Jacobi
+examples. For the scaled fractional vectors themselves run
+\texttt{python3 mixed\_signed.py}. The \texttt{reproduce.py} driver uses PARI/GP for ideal arithmetic and the
+small-dimensional enumerations. The companion also contains the cyclic distance transform and the independently
+initialized block solver. In degree 64 the deletion check
+enumerates the cosets of the one-check dual, and the addition check tests
+the one- and two-term obstructions and a three-term witness
+(Section~\ref{sec:jacobi}). These are classical computations with exact
+integer or rational comparisons.
+
+\paragraph{A remaining case.}
+A particularly short description of an open algorithmic case is one
+evaluation at a split prime \(p\) of size \(2^{\Theta(n)}\). The syndrome
+table for a general target can then have \(p\) entries. At the designated
+half-set, the similarity in Theorem~\ref{thm:jacobi-half} bypasses this
+table altogether. Adding a single further check gives an ideal similar
+to the one-check ideal itself. Thus a bound quasipolynomial in \(n\) and
+polynomial in \(\log p\) for that neighbouring family would already advance
+the one-check problem.

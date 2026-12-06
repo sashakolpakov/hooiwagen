@@ -1,0 +1,99 @@
+\section{A rational certificate for the shell bound 1.23}
+\label{app:certificate}
+
+\begin{proposition}\label{prop:certified-shell}
+The conclusions of Theorem~\ref{thm:denominator-shell} hold whenever
+\([R:D]<(123/100)^n\). In particular, deleting any \(v\) checks from the
+Jacobi half-set preserves all its shortest vectors if \(p^v<(123/100)^n\).
+\end{proposition}
+
+\begin{proof}
+The auxiliary-function method for small traces of totally positive
+algebraic integers uses norms of integer polynomials evaluated at the
+element \cite{smyth}. Here its denominator gives a quantitative version
+of that norm constraint. Use the first mixed degree \(d\), its subfield
+\(F\) of degree \(d/2\), and \(C=A(x)\cap O_F\) from
+Section~\ref{sec:shells}. Put \(H_d=[O_{\Q(\zeta_{2d})}:A(x)]\) in this
+degree and \(z=H_d^{-4/d}\). Let \(w\) be one of the two nonzero
+components of \(x\) and \(b=w\bar w\). Its conjugates are positive and
+have arithmetic mean \(q_F(w)\).
+
+For an integer polynomial \(P\) of degree \(k\) with \(P(b)\ne0\),
+the ideal \(P(b)(C\bar C)^k\) is integral. Indeed \(Cw\subset O_F\)
+gives \(bC\bar C\subset O_F\), and \(C\bar C\) is itself integral.
+Since \([O_F:C]\le H_d\), taking norms and then the \(2/d\)-th power
+gives
+\[
+                   \operatorname{GM}|P(b)|\ \ge\ z^k .
+\]
+Here and below the geometric mean runs over the embeddings of \(F\).
+Assume \(H_d^{1/d}<123/100\) and \(q_F(w)\le1/2\). Applying this bound
+to \(P(t)=t\) excludes \(b=1/3\) because \(z>(100/123)^4>1/3\).
+The quadratic \(Q(t)=5t^2-5t+1\) cannot vanish at \(b\). Either root
+generates \(\Q(\sqrt5)\), which ramifies at 5, whereas the dyadic
+cyclotomic field and all its subfields are unramified there.
+
+Suppose \(b\ne1/2\). Define
+\[
+       h(t)=\frac{279+2t}{280},\qquad
+       S(t)=\frac{t^{24}|2t-1|^4|Q(t)|\,|3t-1|}{h(t)^{7967}} .
+\]
+Applying the norm bound to each of the four nonvanishing factors in the
+numerator gives a geometric mean of at least \(z^{24+4+2+1}=z^{31}\).
+The affine function \(h\) gives
+\(\operatorname{GM} h(b)\le h(q_F(w))\le h(1/2)=1\).
+We obtain
+\(\operatorname{GM} S(b)\ge z^{31}>(100/123)^{124}\).
+We now verify the contradictory pointwise bound
+\[
+                       S(t)<(100/123)^{124}\qquad(t\ge0).
+\]
+
+Away from its zeros the logarithmic derivative of \(S\) is
+\[
+ L(t)=\frac{24}{t}+\frac{8}{2t-1}+\frac{10t-5}{Q(t)}
+                 +\frac{3}{3t-1}-\frac{15934}{279+2t}.
+\]
+Its numerator over the common denominator has degree at most five.
+Each column of the following table specifies an interval
+\([a,b']=[j/10^6,(j+1)/10^6]\). The first two sign rows are evaluations
+at its endpoints. Each interval avoids the poles of \(L\) and the turning
+point \(1/2\) of \(Q\).
+\[
+ \begin{array}{c|rrrrr}
+ j&229302&304458&381043&647674&816196\\ \hline
+ \operatorname{sgn} L(a)&+&+&+&+&+\\
+ \operatorname{sgn} L(b')&-&-&-&-&-\\
+ k_j&98&47&90&96&98
+ \end{array}
+\]
+These five disjoint sign changes exhaust the zeros of \(L\). The
+function \(S\) vanishes at zero and at its numerator zeros, and tends
+to zero at infinity. A positive global maximum thus belongs to one
+of the five intervals. For a polynomial \(P\) put
+\(M_P=\max(|P(a)|,|P(b')|)\). Each numerator factor is monotone on the
+interval before taking absolute values. In each column direct rational
+evaluation bounds \(S(t)\) from above by the left-hand side of
+\[
+  \frac{(b')^{24}M_{2t-1}^{\,4} M_Q M_{3t-1}}{h(a)^{7967}}
+                  <\frac{k_j}{100}\left(\frac{100}{123}\right)^{124}.
+\]
+The displayed endpoints determine all entries by integer arithmetic after
+clearing denominators. The accompanying script
+\texttt{denominator\_auxiliary\_certificate.py} reproduces the signs
+and all five upper bounds.
+
+We conclude \(w\bar w=1/2\) whenever a component has cost at most
+\(1/2\). For a mixed word of total cost at most one, both components
+must therefore have cost exactly \(1/2\).
+The quartic classification in Theorem~\ref{thm:denominator-shell} now
+applies in full because its remaining numerical condition is
+\(123/100<2^{3/8}\), equivalently \(123^8<8\cdot100^8\).
+It gives the \(2n\) signed units and the possible \(4n\) quartic
+vectors according to the same ideal-divisibility test. At a rational
+endpoint the normalized denominator is an integer below \(123/100\),
+so the only possibilities at positive squared length at most one are
+\(\pm1\). Finally, deleting \(v\) checks gives an
+odd-index overideal of index \(p^v\) after division by the Jacobi
+generator, as in Proposition~\ref{prop:half-windows}.
+\end{proof}

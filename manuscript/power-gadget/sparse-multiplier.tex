@@ -1,0 +1,81 @@
+\subsection{Three digits suffice for hardness in the coupled strings}
+\label{sec:sparse-multiplier}
+
+The triangular grid also gives a sparse multiplier for the two strings in
+Theorem~\ref{thm:two-strings}. In each of its three modulus families,
+decision-CVP is NP-complete even when the unit multiplier has the form
+\[
+                         A=1+b^2+b^{2h}.
+\]
+We allow signed rational targets here. On these same graphs the word
+with one input bit and its three output bits has squared length four.
+Enumerating the integer vectors through that bound solves ordinary SVP
+in polynomial time, even for a variable base when the three positions
+are available.
+
+\begin{proof}
+Use a nonempty triangular grid mask \(S\subset[0,s]^2\) as above.
+Put \(V=\{(0,0),(1,0),(0,1)\}\). Two distinct translates of \(V\)
+by marked sites overlap exactly when those sites are neighbors.
+Take \(n\) to be the least power of two at least \(64(s+1)^2\)
+and set \(m=n/2\). For \(q=2^n\) take \(h=4(s+1)\) so that the
+expanded grid \([0,s+1]^2\) embeds by \(t(i,j)=i+hj\) in
+\([0,m)\). The multiplier is odd.
+
+For either odd modulus, choose \(2\le h<m\) so that \(A\) is a
+unit modulo \(q\) and \(t(i,j)\bmod m\) is injective on the same
+expanded grid. These are polynomial-time tests. A collision requires
+\(u+hv=0\bmod m\), with \(|u|,|v|\le s+1\) and \(v\ne0\).
+Negate the relation if necessary so \(1\le v\le s+1\).
+For fixed \(v\) put \(c=\gcd(v,m)\). Only multiples of \(c\)
+can occur as \(u\), and each rules out \(c\) slopes. Thus this
+\(v\) forbids at most \(2(s+1)+c\le3(s+1)\) choices. Summing
+gives at most \(3(s+1)^2\) bad slopes. Every prime dividing
+\(q\) gives \(b\) order \(2n\), as in Theorem~\ref{thm:two-strings};
+thus \(b^2\) has order \(n\), and each prime rules out at most one
+choice with \(A=0\) modulo that prime. There are fewer than \(n/4\)
+such primes, since each is at least \(2n+1\) and \(q\le3^n\).
+At least one permissible \(h\) remains. Use the first one so that
+the lattice depends only on the box size.
+
+Write \(t(z)=a(z)m+j(z)\) with \(0\le j(z)<m\), and put
+\(\sigma(z)=(-1)^{a(z)}\). In the nonwrapping case all signs
+are positive. For \(z\in S\) take input target
+\(\sigma(z)(1/2+\epsilon)\) at digit \(2j(z)\), where
+\(\epsilon=1/(16|S|)\). For \(z\in S+V\) take output target
+\(\sigma(z)/2\) at digit \(2j(z)\). Set every other target digit
+to zero.
+
+Let \(C_0\) be the squared distance of the zero word. Relative to this
+incumbent only a selected input bit can save anything, at most
+\(2\epsilon\) per site. A nonzero digit at an unmarked position or a
+digit outside \(\{0,\sigma(z)\}\) at a marked position costs at
+least one extra unit there. Thus every optimum uses only the
+indicated signed bits, since the total possible saving is at most
+\(1/8\).
+
+Each selected input bit has three translates under multiplication by
+\(A\). At an output site \(z\), each contribution has sign
+\(\sigma(z)\): for an odd modulus, crossing a period uses
+\(b^{2m}=-1\bmod q\). The grid embedding is injective, so no
+other sites are identified. Subtract the allowed output from the
+translated input. Its evaluation in radix \(b^2\) now has
+coefficients of absolute value at most three, including after a
+collision. For the odd moduli its absolute value is at most
+\(3(b^n-1)/(b^2-1)<q\). For \(q=2^n\) the same estimate gives
+\(2^n-1<q\). Hence the congruence makes this integer zero.
+Reduction successively modulo \(b^2\) forces every coefficient to
+vanish, since \(b^2\ge4\). Thus at most one selected bit covers
+each output site, which is precisely independence of the selected
+set \(U\). Conversely every independent set gives a feasible output.
+Its squared cost is \(C_0-2\epsilon|U|\). Comparing with
+\(C_0-2\epsilon k\) decides whether \(\alpha(S)\ge k\).
+All dimensions and bit lengths are polynomial.
+\end{proof}
+
+An exhaustive check of the 63 nonempty masks of a two-by-three grid
+found the predicted optimum for every mask in all three modulus
+families. The tests included sites with negative sign after wrapping
+and sites receiving three contributions. On a separate 32-coordinate
+example, direct enumeration of signed integer vectors gave squared
+distance \(897/512\) and two closest points in each modulus family.

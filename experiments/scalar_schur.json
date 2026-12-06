@@ -1,0 +1,210 @@
+{
+  "counterexample": {
+    "degree": 8,
+    "ring_rank": 1,
+    "gram_first_row": [
+      161,
+      148,
+      112,
+      60,
+      0,
+      -60,
+      -112,
+      -148
+    ],
+    "ambient_minimum_from_isometry": 1,
+    "kernel_minimum_from_parity_isometry": 2,
+    "lower_primitive_minimum_from_identity": "5/119",
+    "all_shortest_odd_projection_energies": [
+      "71/119",
+      "71/119",
+      "71/119",
+      "71/119",
+      "71/119",
+      "71/119",
+      "71/119",
+      "71/119"
+    ],
+    "raw_greedy_retention_false": true
+  },
+  "locally_reduced_counterexample": {
+    "degree": 8,
+    "ring_rank": 1,
+    "gram_first_row": [
+      141,
+      -44,
+      -89,
+      126,
+      0,
+      -126,
+      89,
+      44
+    ],
+    "current_diagonal": 141,
+    "unit_neighbor_diagonals": [
+      251,
+      299
+    ],
+    "ambient_minimum_from_isometry": 1,
+    "lower_primitive_minimum_from_quartic_reduction": "67/4039",
+    "all_shortest_odd_projection_energies": [
+      "1971/4039",
+      "1971/4039",
+      "1971/4039",
+      "1971/4039",
+      "1971/4039",
+      "1971/4039",
+      "1971/4039",
+      "1971/4039"
+    ],
+    "two_unit_local_reduction_suffices": false
+  },
+  "normalization_checks": [
+    {
+      "degree": 4,
+      "test_exponent_not_given_to_solver": -64,
+      "steps": 64,
+      "input_diagonal_bits": 162,
+      "output_coordinate_bits": 81,
+      "isometry_certificate_verified": true
+    },
+    {
+      "degree": 4,
+      "test_exponent_not_given_to_solver": -3,
+      "steps": 3,
+      "input_diagonal_bits": 7,
+      "output_coordinate_bits": 3,
+      "isometry_certificate_verified": true
+    },
+    {
+      "degree": 4,
+      "test_exponent_not_given_to_solver": 0,
+      "steps": 0,
+      "input_diagonal_bits": 1,
+      "output_coordinate_bits": 1,
+      "isometry_certificate_verified": true
+    },
+    {
+      "degree": 4,
+      "test_exponent_not_given_to_solver": 3,
+      "steps": 3,
+      "input_diagonal_bits": 7,
+      "output_coordinate_bits": 3,
+      "isometry_certificate_verified": true
+    },
+    {
+      "degree": 4,
+      "test_exponent_not_given_to_solver": 64,
+      "steps": 64,
+      "input_diagonal_bits": 162,
+      "output_coordinate_bits": 81,
+      "isometry_certificate_verified": true
+    },
+    {
+      "degree": 8,
+      "test_exponent_not_given_to_solver": -16,
+      "steps": 16,
+      "input_diagonal_bits": 73,
+      "output_coordinate_bits": 36,
+      "isometry_certificate_verified": true
+    },
+    {
+      "degree": 8,
+      "test_exponent_not_given_to_solver": -2,
+      "steps": 2,
+      "input_diagonal_bits": 8,
+      "output_coordinate_bits": 3,
+      "isometry_certificate_verified": true
+    },
+    {
+      "degree": 8,
+      "test_exponent_not_given_to_solver": 0,
+      "steps": 0,
+      "input_diagonal_bits": 1,
+      "output_coordinate_bits": 1,
+      "isometry_certificate_verified": true
+    },
+    {
+      "degree": 8,
+      "test_exponent_not_given_to_solver": 2,
+      "steps": 2,
+      "input_diagonal_bits": 8,
+      "output_coordinate_bits": 3,
+      "isometry_certificate_verified": true
+    },
+    {
+      "degree": 8,
+      "test_exponent_not_given_to_solver": 16,
+      "steps": 16,
+      "input_diagonal_bits": 73,
+      "output_coordinate_bits": 36,
+      "isometry_certificate_verified": true
+    },
+    {
+      "degree": 16,
+      "test_exponent_not_given_to_solver": -8,
+      "steps": 8,
+      "input_diagonal_bits": 51,
+      "output_coordinate_bits": 24,
+      "isometry_certificate_verified": true
+    },
+    {
+      "degree": 16,
+      "test_exponent_not_given_to_solver": -2,
+      "steps": 2,
+      "input_diagonal_bits": 11,
+      "output_coordinate_bits": 4,
+      "isometry_certificate_verified": true
+    },
+    {
+      "degree": 16,
+      "test_exponent_not_given_to_solver": 0,
+      "steps": 0,
+      "input_diagonal_bits": 1,
+      "output_coordinate_bits": 1,
+      "isometry_certificate_verified": true
+    },
+    {
+      "degree": 16,
+      "test_exponent_not_given_to_solver": 2,
+      "steps": 2,
+      "input_diagonal_bits": 11,
+      "output_coordinate_bits": 4,
+      "isometry_certificate_verified": true
+    },
+    {
+      "degree": 16,
+      "test_exponent_not_given_to_solver": 8,
+      "steps": 8,
+      "input_diagonal_bits": 51,
+      "output_coordinate_bits": 24,
+      "isometry_certificate_verified": true
+    },
+    {
+      "degree": 32,
+      "test_exponent_not_given_to_solver": -2,
+      "steps": 2,
+      "input_diagonal_bits": 14,
+      "output_coordinate_bits": 5,
+      "isometry_certificate_verified": true
+    },
+    {
+      "degree": 32,
+      "test_exponent_not_given_to_solver": 0,
+      "steps": 0,
+      "input_diagonal_bits": 1,
+      "output_coordinate_bits": 1,
+      "isometry_certificate_verified": true
+    },
+    {
+      "degree": 32,
+      "test_exponent_not_given_to_solver": 2,
+      "steps": 2,
+      "input_diagonal_bits": 14,
+      "output_coordinate_bits": 5,
+      "isometry_certificate_verified": true
+    }
+  ],
+  "all_checks_passed": true,
+  "universal_svp_solver_implemented": false
+}

@@ -1,0 +1,185 @@
+\section{Two and three nonzero generator coefficients}
+\label{sec:three-shifts}
+
+Write \(R_n=\Z[X]/(X^n+1)\) for dyadic \(n\), with the Euclidean norm
+of the coefficient vector. Multiplication by \(X\) is the signed cyclic
+shift \(P\). Liu, Feng and Pan proved NP-completeness of exact CVP on
+principal ideals of \(R_n\), including families fixed before the target
+is given \cite{liu}. Ordentlich and Roth earlier proved hardness of
+Euclidean detection for a fixed three-term filter on a two-dimensional
+binary array \cite[Theorem~1.3]{ordroth}. Our variables range over the
+full integer lattice in a single negacyclic ring. Here three nonzero
+coefficients with fixed values suffice. The number of coefficients is sharp for a supplied generator.
+
+\begin{proposition}\label{prop:two-shift-cvp}
+Exact CVP for a principal ideal with a supplied one- or two-term rational
+generator takes deterministic polynomial time.
+\end{proposition}
+
+\begin{proof}
+A monomial gives a scaled orthogonal basis. Otherwise rotate the generator
+to \(a-bX^j\), \(0<j<n\), and put \(B=aI-bP^j\).
+Each signed cycle of \(P^j\) has even length \(m=n/\gcd(n,j)\) and sign
+product \(-1\). Its eigenvalues are the roots of \(Z^m+1\), all at
+angular distance at least \(\pi/m\) from both \(1\) and \(-1\).
+Thus on each cycle the singular values of \(B\) lie between
+\((|a|+|b|)\sin(\pi/(2m))\ge (|a|+|b|)/m\) and \(|a|+|b|\).
+For target \(T\), rounding \(s=B^{-1}T\) on this cycle gives error of
+length at most \((|a|+|b|)\sqrt m/2\). Every optimum on the cycle
+therefore has \(|x_i-s_i|\le m\sqrt m/2\). Each coordinate has
+polynomially many integer choices, and each squared residual involves
+only adjacent choices. Fix the first choice, propagate minimum costs
+along the cycle, and charge the closing edge. The cycles are independent.
+Exact rational comparisons and predecessor pointers recover a closest
+vector in polynomial bit time.
+\end{proof}
+
+\begin{theorem}\label{thm:three-shift-cvp}
+Fix an integer \(M\ge9\) and \(\delta\in\{0,1\}\). For powers of two
+\(L\ge4\), put
+\[
+ n=L^2,\quad h=L+\delta,\quad g_L=M+X+X^h,\quad
+ I_L=g_LR_n,\quad Q=8n(M+2).
+\]
+Exact decision-CVP on this family is NP-complete even for targets in
+\(Q^{-1}\Z^n\) whose coordinates are bounded by a constant depending only
+on \(M\). Finding a closest vector is NP-hard. The only shortest vectors
+of \(I_L\) are the \(2n\) signed rotations of \(g_L\), of squared length
+\(M^2+2\), and its multiplication basis attains every successive minimum.
+If \(M\) is odd and \(h=L+1\), every rational prime dividing
+\([R_n:I_L]\) splits completely in \(\Q(\zeta_{2n})\).
+\end{theorem}
+
+\begin{proof}
+Bringmann, Cabello and Emmerich prove NP-completeness of independent set
+on induced subgraphs of the triangular grid, using a polynomial-size
+grid drawing \cite[Lemma~3.1]{triangular}. In integer coordinates the
+six neighbor differences are
+\(\pm(1,0),\pm(0,1),\pm(-1,1)\). On each axis shorten gaps between
+successive occupied coordinates to at most two, preserving all unit
+and zero differences. Translate the sites into \([0,b]^2\) with
+\(b\le2|S_0|\) for the input set \(S_0\), choose the least dyadic
+\(L\ge4(b+1)\), and encode
+\((i,j)\) by \(i+hj\). Let \(S\) be the resulting site set,
+\(s=\mathbf 1_S\), and \(\alpha(S)\) its independence number.
+The encoded sites lie in the first half of the coefficient vector.
+Two differ by one of the lags \(1,h,h-1\) in absolute value exactly
+when they are grid neighbors, since their first-coordinate difference
+has magnitude at most \(b\). The spacing also excludes wraparound
+interactions on \(S\).
+
+Put \(B=MI+P+P^h\) and \(H=B^{\mathsf T}B\).
+The diagonal of \(H\) is \(D=M^2+2\), and the absolute off-diagonal
+row sum is \(r=4M+2\). On \(S\), its three nonzero off-diagonal lags
+have positive entries \(M,M,1\), respectively. Define the rational
+target \(T\) by \(2B^{\mathsf T}T=(D+1)s\). The inverse exists since
+\(\|P+P^h\|_2\le2<M\). We first establish the exact identity
+\[
+       \operatorname{dist}(T,I_L)^2=\|T\|^2-\alpha(S).
+\]
+The same localization argument will handle rounding. Write
+\(2B^{\mathsf T}T'=(D+1)s+d\), with \(\|d\|_\infty\le1/8\).
+If \(Bx\) is closest to \(T'\), testing \(x\pm e_i\) gives
+\[
+       |2(Hx)_i-(D+1)s_i-d_i|\le D .
+\]
+At a coordinate of maximum \(|x_i|\) this implies
+\(\|x\|_\infty\le(2D+1+1/8)/(2(D-r))<2\) for \(M\ge9\).
+Thus all entries are \(0,\pm1\). Off \(S\), a nonzero entry would give
+\(|(Hx)_i|\ge D-r>(D+1/8)/2\). On \(S\), a negative entry would give
+\((Hx)_i\le-D+r<0\), whereas the coordinate test gives
+\((Hx)_i\ge(1-1/8)/2\).
+Hence \(x=\mathbf 1_U\) for some \(U\subseteq S\).
+Expanding the objective gives
+\[
+ \|Bx-T'\|^2-\|T'\|^2
+   =-|U|+2\sum_{\{i,j\}\subseteq U,\ H_{ij}>0}H_{ij}
+          -\sum_{i\in U}d_i .
+\]
+If \(U\) contains an edge, deleting either endpoint strictly decreases
+this expression, since an occupied edge costs at least two. For \(T'=T\)
+we have \(d=0\), proving the identity and identifying the closest
+vectors exactly with the maximum independent sets.
+
+Now round each coordinate of \(T\) to the nearest multiple of \(1/Q\)
+to obtain \(T'\). Then \(\|d\|_\infty\le(M+2)/Q=1/(8n)\), so the
+perturbation of every binary cost is at most \(1/8\). All closest
+vectors still give maximum independent sets. In particular
+\(\alpha(S)\ge k\) if and only if
+\(\operatorname{dist}(T',I_L)^2\le\|T'\|^2-k+1/2\).
+The inverse bound \(\|(B^{\mathsf T})^{-1}\|_\infty\le1/(M-2)\)
+gives \(\|T\|_\infty\le(D+1)/(2(M-2))\). Thus the rounded numerators
+are \(O_M(n)\), and rational linear solving and rounding take
+polynomial bit time. A negative squared decision bound is an immediate
+NO instance and may be replaced by any fixed NO instance. Membership
+in NP follows by certifying an integer preimage \(x\), whose bit length
+is polynomial since \(\|Bx\|\ge(M-2)\|x\|\).
+
+Finally, every signed coordinate word has image of squared length \(D\).
+Every other nonzero integer word has image of squared length at least
+\(2(M-2)^2>D\). The \(n\) rotations giving the multiplication basis
+are independent, proving the assertion about successive minima.
+
+For the splitting assertion, write \(\zeta=\zeta_{2n}\) and suppose
+that \(M\) and \(h=L+1\) are odd. At the unique prime over two,
+\(\zeta\) reduces to one and \(g_L\) reduces to one. Let \(P_0\mid I_L\)
+lie over an odd \(p\), and write \(\alpha=\zeta\bmod P_0\) and
+\(\beta=\alpha^h\). Then \(\alpha\) has order \(2n\), since
+\(\alpha^n=-1\) and \(2n\) is a power of two. Also \(p\nmid M\):
+otherwise \(\alpha+\beta=0\) would give
+\(\alpha^{h-1}=-1\), although \(0<h-1<n\).
+For the involution \(\sigma(\zeta)=-\zeta\) we have
+\(\sigma(g_L)=2M-g_L\). Thus \(I_L\) and \(\sigma(I_L)\) are coprime.
+
+The decomposition group at \(P_0\) is generated by
+\(\zeta\mapsto\zeta^p\). If \(p\bmod 2n\) had order greater than two,
+the involution in its cyclic subgroup would be an even power of \(p\),
+and hence \(1\bmod4\). The only nonidentity involution \(1\bmod4\) is
+\(1+n\bmod 2n\), as follows from factoring \(u^2-1\). This would place
+\(\sigma\) in the decomposition group, contrary to coprimality.
+The involution \(1+n\) itself is excluded for the same reason. The two
+remaining possibilities other than \(1\) are \(-1\) and \(n-1\).
+In these cases, respectively, put \(s_0=1\) and \(s_0=-1\).
+Then \(\alpha^p=s_0/\alpha\) and \(\beta^p=s_0/\beta\), since \(h\)
+is odd. Applying Frobenius to \(\alpha+\beta=-M\) gives
+\(s_0(\alpha+\beta)/(\alpha\beta)=-M\). As \(p\nmid M\), this forces
+\(\alpha^{h+1}=\alpha\beta=s_0\), impossible for \(0<h+1=L+2<n\).
+Consequently \(p\equiv1\bmod 2n\), which proves complete splitting.
+\end{proof}
+
+For arbitrary rational targets on this trinomial family, exact CVP also
+has a \(2^{O(\sqrt n)}\) algorithm up to polynomial bit cost. At an
+optimum the coordinate test gives
+\(\|x-B^{-1}T\|_\infty\le D/(2(D-r))<1\), so each coordinate has at
+most two possible integers. Every interaction spans at most \(h\)
+positions in cyclic order. Fix the first \(h\) labels, retain the last
+\(h\) in each subsequent dynamic-programming state, and charge closing
+interactions with their original signs.
+
+For \(h=L=4\) in degree 16, an exact enumeration checked all 512 masks in a
+three-by-three patch for \(g=9+X+X^4\). It recovered all 1,132 closest
+vectors across the exact targets. Rounding the target coordinates to
+denominator 705 kept the predicted independence number for every mask
+and broke nearest-point ties on 305 of them. The shortest shell had
+32 vectors of squared length 83. For the completely split choice
+\(h=5\) at the same degree, 15 further masks gave all 24 predicted
+closest points. The ideal norm is \(193\cdot276449\cdot34815041\);
+each factor is prime and congruent to one modulo 32. 
+
+For odd \(M\) and \(h=L+1\), one can also compute the minimum cost
+of removing the part extended from a proper standard subfield
+\(E=\Q(\zeta^{\,e})\), where \(e\mid n\) and \(e\ge2\).
+The involution \(\sigma\) fixes \(E\). Over each prime of \(E\),
+every \(P_0\) of positive valuation in \(I_L\) is paired with a
+distinct \(\sigma(P_0)\) of valuation zero. At least half of the
+valuations upstairs are therefore zero. Zero is a median, so subtracting
+a common integer valuation cannot decrease the sum of their absolute
+values. Writing \(p(P_0)\) for the rational prime below \(P_0\), the
+least residual product of rational primes, counted with absolute
+valuation multiplicity over all odd prime ideals, is consequently
+\[
+    \prod_{P_0\mid I_L} p(P_0)^{v_{P_0}(I_L)}
+      =[R_n:I_L]=|\det B|\ \ge (M-2)^n .
+\]
+The equality uses complete splitting; the bound follows from the
+least singular value of \(B\).

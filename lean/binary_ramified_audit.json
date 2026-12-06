@@ -1,0 +1,31 @@
+{
+  "local_lean_check_passed": true,
+  "warning_as_error": true,
+  "checked_sources_sha256": {
+    "lean/BinaryRamified.lean": "a1cd2b51c8d3fe7e8ba8ebaab259a0b2bf6a9af1cca5c9465dec022ab890935c",
+    "lean/Audit.lean": "e642fb72e572dedeeed5bd36fe5b07ad302aed6e713b3553d1544fa19f22ca34"
+  },
+  "new_named_theorems": {
+    "Rumor.BinaryRamified.unit_affine_mem": [
+      "propext"
+    ],
+    "Rumor.BinaryRamified.unit_affine_bounded_iff": [
+      "propext"
+    ],
+    "Rumor.BinaryRamified.product_factor_units": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Rumor.BinaryRamified.embedding_product_window": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "total_audited_theorems": 184,
+  "full_number_field_and_lattice_instantiation_formalized": false,
+  "published_decoder_executed": false,
+  "metric_dependent_phase_factory_implemented": false,
+  "quasipolynomial_exact_svp_proved": false
+}

@@ -1,0 +1,69 @@
+\section{Two power gadgets with a scalar multiplier}\label{sec:digit-pair}
+
+For \(m\ge2\), write \(x(m)=\sum_{i=0}^{n-1}x_i m^i\).
+Given \(q\mid m^n+1\), a multiplier \(A\) and a residue \(s\), consider
+the integer pairs \((x,y)\) satisfying \(y(m)-A x(m)\equiv s\pmod q\).
+The squared distance to a rational target \((t_x,t_y)\) is the sum of
+the ordinary squared distances in the two streams.
+
+\begin{proposition}\label{prop:digit-pair-slope}
+Suppose \(n\ge2\), \(q\ge2\), and put \(h=(m^n+1)/q\).
+For each \(0\le j<n\), consider all coprime integers \(u,v\) with
+\(v\equiv A m^j u\pmod q\). Let \(H\) be the smallest \(|u|+|v|\)
+over these choices. Exact CVP, and ordinary SVP when \(s=0\), take
+\(O(hn(1+H)^3)\poly(\beta)\) bit operations. The algorithm finds
+the pair and rotation from the input. In particular the bound is
+quasipolynomial in the input length \(\beta\) whenever
+\(\log h+\log(1+H)\le(\log\beta)^{O(1)}\).
+\end{proposition}
+
+\begin{proof}
+Let \(Je_i=e_{i+1}\) for \(i<n-1\), \(Je_{n-1}=-e_0\), and
+\(B=mI-J\). Substituting \(x_{\rm old}=J^j x\) replaces \(A\)
+by \(A m^j\) and the first target by \(J^{-j}t_x\).
+After this rotation, \(u\) is a unit modulo \(q\), since any prime
+dividing both \(u\) and \(q\) would divide \(v\). Evaluation identifies
+\(\Z^n/B\Z^n\) with \(\Z/(m^n+1)\Z\), by setting \(X=m\) in the
+presentation \(\Z[X]/(X^n+1,m-X)\). The required pairs therefore
+satisfy exactly one of the equations
+\[
+           uy-vx=(us+\ell q)e_0+Bz,\qquad
+           0\le\ell<h,\quad z\in\Z^n .
+\]
+Each of the moves \(\pm Be_i\) in either stream preserves the original
+congruence. Comparing a closest point with both moves gives
+\(\|B^{\mathsf T}(x-t_x)\|_\infty\le(m^2+1)/2\), and likewise for
+\(y\). Both \(B^{-1}\) and \(B^{-\mathsf T}\) have maximum absolute
+row sum at most \(1/(m-1)\), by the geometric series in \(J/m\).
+In its equation each closest point consequently satisfies
+\[
+ \left\|z-B^{-1}\big(ut_y-vt_x-(us+\ell q)e_0\big)\right\|_\infty
+ \le \frac{(m^2+1)H}{2(m-1)^2}\le\frac52 H .
+\]
+For two adjacent carry values the right hand side of the site
+equation \(uy_i-vx_i=c_i\) is fixed, with the signed wrap at site
+zero. Bezout gives one integer solution. The others differ by
+multiples of \((u,v)\) in \((x_i,y_i)\) coordinates, so one rational
+rounding gives the least squared error. Each carry interval contains
+at most \(5H+1\) integers. Fix the closing carry, then minimize
+over each pair of successive carry intervals in order, recording
+predecessors for a witness. This takes \(O(n(1+H)^3)\) transitions
+per equation. The centers, local costs and comparisons have
+polynomial bit length by rational arithmetic in the displayed formulas.
+For SVP use
+a nonzero flag and compare with the elementary candidates \(\pm Be_i\)
+in either stream. Only these candidates can lose the single-move
+inequality through comparison with zero. When a local line contains
+zero, retain its cheapest nonzero point as a separate choice.
+Finally, by doubling a height limit and testing the integer pairs in
+each box, all \(n\) rotation tests take \(O(n(1+H)^2)\) trials.
+\end{proof}
+
+For example, let \(m=3\), let \(n\ge4\) be a power of two, and take
+\(q=(3^n+1)/2\) and \(A=(q+5)/2\). Here \(q\) is odd and
+\(q\equiv1\pmod5\), so \(A\) is a unit. The pair \((2,5)\)
+gives \(H\le7\) and \(h=2\), hence polynomial time even though
+\(q\) and the least positive residue of \(A\) grow exponentially.
+For each rotation a primitive
+pair of height at most \(H\) determines at most one \(A\bmod q\).
+Thus at most \(O(nH^2)\) residues have such a description.
