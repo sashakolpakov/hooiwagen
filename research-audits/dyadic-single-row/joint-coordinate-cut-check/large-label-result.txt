@@ -1,0 +1,4 @@
+incumbent 9, maximum numerical coordinate radius 2318635914329199678943
+individual alphabet sizes [7, 7, 7, 7, 3, 3, 3, 3]
+pin (4,), exact cuts 16, cost 4, physical word (-1180591620717411303425, 0, 0, 0, -1, 0, 0, 0)
+independent grade 4, signed ties 8, y assignments 2401

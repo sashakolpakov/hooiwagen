@@ -1,0 +1,203 @@
+{
+  "candidates_priced": 1024,
+  "cheapest_energy": 36,
+  "cheapest_ties": 1,
+  "first_energy_cap": 36,
+  "attempts": [
+    {
+      "rounded_column_one_based": 797,
+      "axis_search": {
+        "factor_energy": 6,
+        "input_energy": 36,
+        "axis_energy": 6,
+        "nonzero_half_lags": [
+          [
+            30,
+            1
+          ],
+          [
+            39,
+            -1
+          ],
+          [
+            60,
+            1
+          ],
+          [
+            75,
+            1
+          ],
+          [
+            90,
+            1
+          ],
+          [
+            105,
+            1
+          ],
+          [
+            143,
+            1
+          ],
+          [
+            165,
+            2
+          ],
+          [
+            182,
+            -1
+          ],
+          [
+            203,
+            1
+          ],
+          [
+            204,
+            -1
+          ],
+          [
+            233,
+            1
+          ],
+          [
+            240,
+            1
+          ],
+          [
+            242,
+            -1
+          ]
+        ],
+        "off_diagonal_absolute_mass": 30,
+        "search": {
+          "square_patterns": 2,
+          "mass_excluded_patterns": 1,
+          "supports": 2,
+          "signed_candidates": 2,
+          "exact_correlation_matches": 2,
+          "nonintegral_divisions": 1,
+          "integral_divisions": 1
+        },
+        "status": "verified",
+        "factor": [
+          [
+            0,
+            1
+          ],
+          [
+            30,
+            1
+          ],
+          [
+            105,
+            1
+          ],
+          [
+            270,
+            1
+          ],
+          [
+            309,
+            -1
+          ],
+          [
+            452,
+            -1
+          ]
+        ],
+        "saturated_lag_mass": true,
+        "inverse_denominator_bits": 454,
+        "axis_nonzero_coordinates": 73,
+        "axis_maximum_coordinate": 1,
+        "orbit_gram_entries_checked": 262144
+      },
+      "completion": {
+        "projected_cost": 3,
+        "cheapest_projected_ties": 4,
+        "projected_units_priced": 1024,
+        "projected_differences_priced": 523776,
+        "least_positive_unit_cost": 7,
+        "attempts": [
+          {
+            "unit_one_based": 350,
+            "subtract_one_based": 419,
+            "axis_search": {
+              "factor_energy": 3,
+              "input_energy": 18,
+              "axis_energy": 6,
+              "nonzero_half_lags": [
+                [
+                  86,
+                  1
+                ],
+                [
+                  153,
+                  1
+                ],
+                [
+                  239,
+                  1
+                ]
+              ],
+              "off_diagonal_absolute_mass": 6,
+              "search": {
+                "square_patterns": 1,
+                "mass_excluded_patterns": 0,
+                "supports": 2,
+                "signed_candidates": 2,
+                "exact_correlation_matches": 2,
+                "nonintegral_divisions": 1,
+                "integral_divisions": 1
+              },
+              "status": "verified",
+              "factor": [
+                [
+                  0,
+                  1
+                ],
+                [
+                  86,
+                  1
+                ],
+                [
+                  359,
+                  -1
+                ]
+              ],
+              "saturated_lag_mass": true,
+              "inverse_denominator_bits": 239,
+              "axis_nonzero_coordinates": 933,
+              "axis_maximum_coordinate": 74,
+              "orbit_gram_entries_checked": 262144
+            },
+            "status": "orthogonal second orbit"
+          }
+        ],
+        "status": "full frame"
+      }
+    }
+  ],
+  "status": "full frame",
+  "acquisition_seconds": 10.979,
+  "certificate": {
+    "dimension": 1024,
+    "columns_checked_mod_both": 1024,
+    "relative_shift": 7,
+    "binary_seed": [
+      2,
+      4,
+      5,
+      6,
+      7,
+      8,
+      15
+    ],
+    "binary_distance": 8,
+    "minors": 52700,
+    "squared_minimum": 6,
+    "signed_shortest_vectors": 2048
+  },
+  "verification_seconds": 11.189,
+  "frame_npy_sha256": "89f60f03b4568d3b8709c161d8d393ae8247aa89e64e7d6602032bec9668ef88",
+  "seconds": 22.174
+}

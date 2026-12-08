@@ -1,0 +1,61 @@
+{
+  "status": "PASS",
+  "scope": "Frozen arithmetic/accounting replay and direct PARI ideal checks; no solver timing rerun.",
+  "cases": [
+    {
+      "name": "F",
+      "theta": [
+        1,
+        0,
+        0,
+        2048,
+        146304
+      ],
+      "minimum": 3,
+      "zero_DFS_replaced": 10507649
+    },
+    {
+      "name": "E",
+      "theta": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        9344
+      ],
+      "minimum": 5,
+      "zero_DFS_replaced": 254508161
+    },
+    {
+      "name": "FE",
+      "theta": [
+        1,
+        0,
+        0,
+        0,
+        256
+      ],
+      "minimum": 4,
+      "zero_DFS_replaced": 10507649
+    }
+  ],
+  "literal_ideal_and_zero_fiber_checks": true,
+  "packed_word_controls": 288,
+  "freeze_hashes_checked": 8,
+  "totals": {
+    "dp_cells_scanned": 67634176,
+    "dp_transition_attempts": 86597640,
+    "dp_energy_rejects": 52952218,
+    "dp_updates": 33645422,
+    "dp_created_states": 17763055,
+    "fractional_nodes": 443205,
+    "fractional_child_attempts": 10911989,
+    "fractional_cap_rejects": 10468944
+  },
+  "dense_array_bytes": 12681408,
+  "recorded_wall_seconds": 0.9564064999576658,
+  "recorded_internal_seconds": 0.455727,
+  "checker_sha256": "7b0b9bffdc78924a26d47f7a4e454ae90e533ee429c1d2bfbf476d42667cae65",
+  "seconds": 3.505004792008549
+}

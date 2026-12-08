@@ -1,0 +1,598 @@
+{
+  "inputs": {
+    "control_0.json": "467df69f1ca270967caad0d952c597e7a16877186e141b8a065af1a9dfcd90e4",
+    "control_1.json": "dcb97e056456eb1adfe6be652a711f03d034cb64b3506992390e0749837e99de",
+    "control_2.json": "e216d9582e3fc27584dc354fa71cf0e59fecdb43d1512da90d99d16cf56335cd",
+    "control_3.json": "b8afd0767b31fc779ed2ec776a66ea25fff3d40e58f1877e2a1fa65316c556dd",
+    "controls.json": "b9c0efb9f6bbe3c46e8651bc83de73a7aad2f078990093462e5f9721d87b33ed",
+    "prepare.json": "7330fb5fd6a55a1a3f56f5b6a1bb5d7d2019f65fb65dd9d5ed0e8323643a5c1c"
+  },
+  "max_recorded_numeric_bits": 24,
+  "panel_sha256": "16d0297dccb1ea0011df613708e484a9d19f4954cdcd4b12d5045da17d764b1b",
+  "phase": "directions",
+  "result": {
+    "accepted_rows": [],
+    "completed_rows": [
+      0
+    ],
+    "dictionary": {
+      "field_calls": {
+        "field_coefficient_products": 38018,
+        "field_inversions": 1084,
+        "field_multiplications": 1951
+      },
+      "offer_count": 36,
+      "offers": [
+        {
+          "max_recorded_numeric_bits": 2,
+          "path": "offer_000.json",
+          "sha256": "1b1230c96b3e9c495e6038dddf0f1f231bd1d3b4c56bb6d349af697b41f74eff"
+        },
+        {
+          "max_recorded_numeric_bits": 2,
+          "path": "offer_001.json",
+          "sha256": "c6765ca5072baca1d86da58b0078b97c3a4a9070468c05c0b7c14086e458cdc6"
+        },
+        {
+          "max_recorded_numeric_bits": 2,
+          "path": "offer_002.json",
+          "sha256": "b6f57bcb38aea6e6ba8fadea19aa383d325cc250b7181f39f088f5ad8d7776bb"
+        },
+        {
+          "max_recorded_numeric_bits": 2,
+          "path": "offer_003.json",
+          "sha256": "ed09092342573459293ad980aee794af208c6bfaec052d4ea4c5f48af60f949f"
+        },
+        {
+          "max_recorded_numeric_bits": 9,
+          "path": "offer_004.json",
+          "sha256": "046d4fae50b3ed225936cd3f601b4137c59d84239270c68a8165e2dda21081d0"
+        },
+        {
+          "max_recorded_numeric_bits": 9,
+          "path": "offer_005.json",
+          "sha256": "3ba0f6cf90e56386aefd948a6262ae00d1c950a2a77edfcae1f6796f2d7ee3bc"
+        },
+        {
+          "max_recorded_numeric_bits": 9,
+          "path": "offer_006.json",
+          "sha256": "f65c0f704181366697eb4948dc497fc23c033b773be70cb15ea78728c845790b"
+        },
+        {
+          "max_recorded_numeric_bits": 9,
+          "path": "offer_007.json",
+          "sha256": "469f436ad4370e1a415f3f42d5c752a45ac25cfe7d87e1555fca262ac0253ad7"
+        },
+        {
+          "max_recorded_numeric_bits": 9,
+          "path": "offer_008.json",
+          "sha256": "eee7b845b43c584c35ae1629a0a6a9499ebf244c6409d401950a2c2a765f59d2"
+        },
+        {
+          "max_recorded_numeric_bits": 9,
+          "path": "offer_009.json",
+          "sha256": "b4752a47d2d3155d55c926ccd1555e2f832b2f5f29b566d8651ed07dd196deed"
+        },
+        {
+          "max_recorded_numeric_bits": 9,
+          "path": "offer_010.json",
+          "sha256": "c2a5bd11bf7f351623db830e19d42f8d34fecc2a0a0e8aa2e3290038b05b4016"
+        },
+        {
+          "max_recorded_numeric_bits": 9,
+          "path": "offer_011.json",
+          "sha256": "9fd5ee37c8fba55b7f68fe0989a6648c32462e486f5eeab61e4b7b8642fc6af4"
+        },
+        {
+          "max_recorded_numeric_bits": 9,
+          "path": "offer_012.json",
+          "sha256": "03533668f9678450c3bb1c49da6a918e96a8a384c16389a69c9976851254dffa"
+        },
+        {
+          "max_recorded_numeric_bits": 9,
+          "path": "offer_013.json",
+          "sha256": "7bdae4a1a2bc4eea14a71eb81380dcb1b750041b5d7a998785fd4f6ab5ea48c2"
+        },
+        {
+          "max_recorded_numeric_bits": 9,
+          "path": "offer_014.json",
+          "sha256": "45d21885e2d8cdf0f0efd41db1319a8e621031a138530363714994a45b58e320"
+        },
+        {
+          "max_recorded_numeric_bits": 9,
+          "path": "offer_015.json",
+          "sha256": "6f0081248d441fcf1460633925a61ee701b8187d6c8dd7aea61e48dc86f9cbed"
+        },
+        {
+          "max_recorded_numeric_bits": 9,
+          "path": "offer_016.json",
+          "sha256": "e13e96114d5c31ba879e2133e39cddeeb8f77396b7d0165b06791362eccda796"
+        },
+        {
+          "max_recorded_numeric_bits": 9,
+          "path": "offer_017.json",
+          "sha256": "f64a16c9b48255616f0e32a1b68831f49da533a828ac5b8f323cf1e1bb83af3e"
+        },
+        {
+          "max_recorded_numeric_bits": 9,
+          "path": "offer_018.json",
+          "sha256": "89a847af52c3c487fa90ea918118e80841807fe46a3e7cbcb172e125607c41b2"
+        },
+        {
+          "max_recorded_numeric_bits": 9,
+          "path": "offer_019.json",
+          "sha256": "d3bee420f413f895465ac79190b667ee2af85f5d5e8f2100644610612829ee0e"
+        },
+        {
+          "max_recorded_numeric_bits": 9,
+          "path": "offer_020.json",
+          "sha256": "31b7616e315503ae48f9991284bba8f6e3b75282f7c13121170d84e1a787db5c"
+        },
+        {
+          "max_recorded_numeric_bits": 9,
+          "path": "offer_021.json",
+          "sha256": "5682543a29be51790d90c598e873c49900d64ffd088327967dd0ec435ecb2564"
+        },
+        {
+          "max_recorded_numeric_bits": 9,
+          "path": "offer_022.json",
+          "sha256": "de012100a937d17be0fe177318bf2de8ad2a03f9639a326afd57924ac381482c"
+        },
+        {
+          "max_recorded_numeric_bits": 9,
+          "path": "offer_023.json",
+          "sha256": "b5467003fdb6d938837839948a13d275aa911206a004c27d518d0bac2117c9cc"
+        },
+        {
+          "max_recorded_numeric_bits": 9,
+          "path": "offer_024.json",
+          "sha256": "d1945bf01388f900a3570692260a307ef8f2ff5594b9f43fcaed0119ec496392"
+        },
+        {
+          "max_recorded_numeric_bits": 9,
+          "path": "offer_025.json",
+          "sha256": "01d9dc2ec100f31a6ce0d8bc9b05b51bf18357584d1bd6e977851c19cf7b82af"
+        },
+        {
+          "max_recorded_numeric_bits": 9,
+          "path": "offer_026.json",
+          "sha256": "679152cc990f279ad55fb9efce570046b8fc55a5d44490ae5229e030ad52e6d0"
+        },
+        {
+          "max_recorded_numeric_bits": 9,
+          "path": "offer_027.json",
+          "sha256": "7c1d7ba80547f4143a23c40bd7b53e61c7cf11bc29a8aa9c3643fc460eea9f49"
+        },
+        {
+          "max_recorded_numeric_bits": 9,
+          "path": "offer_028.json",
+          "sha256": "7aa7ea49a8953cabb84c0909f0b7be62a465ffa7b2d5e798b69174fbcb4527e3"
+        },
+        {
+          "max_recorded_numeric_bits": 9,
+          "path": "offer_029.json",
+          "sha256": "4d64dd87c6da81b20767e0879cba4b606c0bd76e1007771f392f17cdb289ecf1"
+        },
+        {
+          "max_recorded_numeric_bits": 9,
+          "path": "offer_030.json",
+          "sha256": "166307c30fc7d91012730772f2112b59ea3e568d3cc7bfe656cdcd8e956aea63"
+        },
+        {
+          "max_recorded_numeric_bits": 9,
+          "path": "offer_031.json",
+          "sha256": "c780a490b89d86b99c115f273cb8fd3e61c6fec390ef1005b15c491f03f9b11f"
+        },
+        {
+          "max_recorded_numeric_bits": 9,
+          "path": "offer_032.json",
+          "sha256": "1378538ab2921cef94081f260b1d911e26d4ca117ec6900dca46adb4207c7b44"
+        },
+        {
+          "max_recorded_numeric_bits": 9,
+          "path": "offer_033.json",
+          "sha256": "4a7b22485963b4a6a7880a185da85cc4cb430a4ab0fa9ca58881f9048b87f12b"
+        },
+        {
+          "max_recorded_numeric_bits": 26,
+          "path": "offer_034.json",
+          "sha256": "d1cf8a635f5922cb19fec3684b7dc0415067496b555820d29637bf3b032af92a"
+        },
+        {
+          "max_recorded_numeric_bits": 24,
+          "path": "offer_035.json",
+          "sha256": "aa2de0f990428706f5043b97fb877d093d92ba5d49fc93f8676381a905e9d2bd"
+        }
+      ],
+      "retained": [
+        {
+          "coefficients": [
+            [
+              "1",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0"
+            ]
+          ],
+          "index": 0,
+          "offer_index": 0,
+          "orbit_key": [
+            [
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "1",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0"
+            ]
+          ]
+        },
+        {
+          "coefficients": [
+            [
+              "1",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "5/21",
+              "-2/21",
+              "-2/21",
+              "1/21",
+              "1/21",
+              "-1/21",
+              "-1/21",
+              "2/21"
+            ],
+            [
+              "-2/7",
+              "-2/7",
+              "-2/7",
+              "1/7",
+              "1/7",
+              "-1/7",
+              "-1/7",
+              "2/7"
+            ],
+            [
+              "-2/21",
+              "5/21",
+              "-2/21",
+              "1/21",
+              "1/21",
+              "-1/21",
+              "-1/21",
+              "2/21"
+            ]
+          ],
+          "index": 1,
+          "offer_index": 4,
+          "orbit_key": [
+            [
+              "1",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "-129/97",
+              "-300/97",
+              "-339/97",
+              "-159/97",
+              "-72/97",
+              "-93/97",
+              "-108/97",
+              "6/97"
+            ],
+            [
+              "-41/97",
+              "40/97",
+              "-13/97",
+              "60/97",
+              "29/97",
+              "-7/97",
+              "-5/97",
+              "38/97"
+            ],
+            [
+              "6/97",
+              "420/97",
+              "300/97",
+              "339/97",
+              "159/97",
+              "72/97",
+              "93/97",
+              "108/97"
+            ]
+          ]
+        },
+        {
+          "coefficients": [
+            [
+              "1",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "-402124/3806113",
+              "-2478993/7612226",
+              "-2102209/7612226",
+              "3000168/3806113",
+              "1051270/3806113",
+              "-4935007/7612226",
+              "-3355691/7612226",
+              "1729871/3806113"
+            ],
+            [
+              "-908682/3806113",
+              "257488/3806113",
+              "-2753879/7612226",
+              "5665885/7612226",
+              "995750/3806113",
+              "-541661/3806113",
+              "-3268547/7612226",
+              "3098209/7612226"
+            ],
+            [
+              "2222643/7612226",
+              "8630919/7612226",
+              "-257255/7612226",
+              "-362643/7612226",
+              "740727/7612226",
+              "-171419/7612226",
+              "1608839/7612226",
+              "2405309/7612226"
+            ]
+          ],
+          "index": 2,
+          "offer_index": 34,
+          "orbit_key": [
+            [
+              "1",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "-402124/3806113",
+              "-2478993/7612226",
+              "-2102209/7612226",
+              "3000168/3806113",
+              "1051270/3806113",
+              "-4935007/7612226",
+              "-3355691/7612226",
+              "1729871/3806113"
+            ],
+            [
+              "-908682/3806113",
+              "257488/3806113",
+              "-2753879/7612226",
+              "5665885/7612226",
+              "995750/3806113",
+              "-541661/3806113",
+              "-3268547/7612226",
+              "3098209/7612226"
+            ],
+            [
+              "2222643/7612226",
+              "8630919/7612226",
+              "-257255/7612226",
+              "-362643/7612226",
+              "740727/7612226",
+              "-171419/7612226",
+              "1608839/7612226",
+              "2405309/7612226"
+            ]
+          ]
+        },
+        {
+          "coefficients": [
+            [
+              "1",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "473634/770321",
+              "-317423/770321",
+              "208499/770321",
+              "281488/770321",
+              "650680/770321",
+              "657411/770321",
+              "480379/770321",
+              "690242/770321"
+            ],
+            [
+              "-3676239/1540642",
+              "-3301347/1540642",
+              "-2844503/1540642",
+              "-1059181/1540642",
+              "472151/1540642",
+              "687029/1540642",
+              "2257841/1540642",
+              "3206403/1540642"
+            ],
+            [
+              "-1755361/770321",
+              "-1156473/770321",
+              "-1835236/770321",
+              "-764212/770321",
+              "-649691/770321",
+              "-216721/770321",
+              "443118/770321",
+              "928190/770321"
+            ]
+          ],
+          "index": 3,
+          "offer_index": 35,
+          "orbit_key": [
+            [
+              "1",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "181075/1651522",
+              "-709843/1651522",
+              "-254607/825761",
+              "827357/1651522",
+              "428616/825761",
+              "-352240/825761",
+              "-751669/1651522",
+              "265878/825761"
+            ],
+            [
+              "157377/825761",
+              "-288253/825761",
+              "-102836/825761",
+              "228049/825761",
+              "294031/825761",
+              "-425833/825761",
+              "-518501/825761",
+              "371563/825761"
+            ],
+            [
+              "427189/1651522",
+              "725857/825761",
+              "333727/1651522",
+              "-276371/1651522",
+              "-2048/825761",
+              "-342542/825761",
+              "-81124/825761",
+              "416235/1651522"
+            ]
+          ]
+        }
+      ],
+      "retained_count": 4
+    },
+    "phase": "direction_complete",
+    "rows": [
+      {
+        "max_recorded_numeric_bits": 708,
+        "path": "row_000.json",
+        "sha256": "90bbf38267a3140d7ccb0bddffcac5e92c356cf6cd2bf3885972cd20641fbdc4"
+      }
+    ],
+    "unstarted_rows": [
+      1,
+      2,
+      3
+    ],
+    "work": {
+      "field_calls": {
+        "complete_image_ideal_acquisitions": 1,
+        "field_coefficient_products": 9718,
+        "field_inversions": 4,
+        "field_multiplications": 835,
+        "four_factor_permanent_terms": 24,
+        "image_ideal_determinants": 1,
+        "real_field_norms": 1
+      },
+      "polynomial_calls": {
+        "polynomial_additions": 89,
+        "polynomial_divisions": 58,
+        "polynomial_evaluations": 376,
+        "polynomial_multiplications": 4,
+        "polynomial_scalings": 143,
+        "signed_remainder_chains": 4
+      },
+      "polynomial_max_observed_numeric_bits": 708
+    }
+  },
+  "source_sha256": "ad5c81c92b80916d711dc3f06f8e1fb9c3983c78af2f9aa4cafbc9fd08c3d69b"
+}

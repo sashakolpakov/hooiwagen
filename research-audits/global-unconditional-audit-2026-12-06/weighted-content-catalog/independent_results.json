@@ -1,0 +1,61 @@
+{
+  "status": "PASS",
+  "cases": [
+    {
+      "name": "binary-three",
+      "catalog_size": 3,
+      "literal_residues": 64,
+      "literal_profiles": 19,
+      "weight_queries": 32,
+      "maximum_depth": 2,
+      "constructor_nodes": 10,
+      "input_coefficient_bits": 1
+    },
+    {
+      "name": "binary-four",
+      "catalog_size": 4,
+      "literal_residues": 256,
+      "literal_profiles": 34,
+      "weight_queries": 87,
+      "maximum_depth": 3,
+      "constructor_nodes": 20,
+      "input_coefficient_bits": 1
+    },
+    {
+      "name": "binary-near-1000",
+      "catalog_size": 3,
+      "literal_residues": 256,
+      "literal_profiles": 31,
+      "weight_queries": 87,
+      "maximum_depth": 2,
+      "constructor_nodes": 10,
+      "input_coefficient_bits": 1001
+    },
+    {
+      "name": "binary-affine-cover",
+      "catalog_size": 2,
+      "literal_residues": 4,
+      "literal_profiles": 4,
+      "weight_queries": 13,
+      "maximum_depth": 2,
+      "constructor_nodes": 5,
+      "input_coefficient_bits": 1
+    },
+    {
+      "name": "ternary-projective-cover",
+      "catalog_size": 4,
+      "literal_residues": 6561,
+      "literal_profiles": 41,
+      "weight_queries": 87,
+      "maximum_depth": 2,
+      "constructor_nodes": 57,
+      "input_coefficient_bits": 1
+    }
+  ],
+  "corruptions_rejected": [
+    "minimum",
+    "witness",
+    "large_input"
+  ],
+  "seconds": 0.028354958863928914
+}

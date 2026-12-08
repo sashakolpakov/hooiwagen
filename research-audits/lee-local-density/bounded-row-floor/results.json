@@ -1,0 +1,49 @@
+{
+  "dimension": 8,
+  "modulus": 7,
+  "lee_cap": 3,
+  "rows": 256,
+  "lee_words": 833,
+  "row_word_pairs": 213248,
+  "scalar_readings": 1705984,
+  "collisions": 0,
+  "all_syndromes_sha256": "3df32e7ed7b3c262be64aad3cc8f53f72abb48a3260a70064b46474295866b3e",
+  "boundary_modulus": 6,
+  "boundary_words": [
+    [
+      3,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      -3,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  ],
+  "boundary_common_syndrome": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+  ],
+  "frozen_sources": {
+    "PROTOCOL.md": "e745c7ee5a50fc0ccdbee7408ab72583944d1cc634ed6e1da02801ede6a6cc4d",
+    "check.py": "4d75594ee32031340c56ca2fcc4962adf629951f979a946aad08ff7055021142"
+  },
+  "seconds": 1.6090988339856267
+}

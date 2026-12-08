@@ -1,0 +1,88 @@
+{
+  "status": "PASS",
+  "comparison_scope": "Subsequent exploratory B32 extension, distinct from frozen B4.",
+  "first_five_coefficients": [
+    1,
+    0,
+    0,
+    1024,
+    73152
+  ],
+  "modular_coordinates": [
+    1,
+    -64,
+    576,
+    0,
+    0
+  ],
+  "independent_delta_definition": "theta2^4 theta4^4/16, with q^(squared energy)",
+  "all_coefficients_through_32_match": true,
+  "witness_checks": [
+    {
+      "coset": 0,
+      "energy": 3,
+      "integral": true,
+      "direct_p2_membership": true
+    },
+    {
+      "coset": 1,
+      "energy": 3,
+      "integral": false,
+      "direct_p2_membership": true
+    },
+    {
+      "coset": 2,
+      "energy": 4,
+      "integral": false,
+      "direct_p2_membership": true
+    },
+    {
+      "coset": 4,
+      "energy": 3,
+      "integral": false,
+      "direct_p2_membership": true
+    }
+  ],
+  "reported_main_dp_scans": 5502763,
+  "reported_main_positive_transitions": 4492641,
+  "unreported_traceback_reruns": [
+    {
+      "kind": "fractional traceback rerun",
+      "coset": 1,
+      "cap": 3,
+      "scanned_transitions": 6362,
+      "positive_transitions": 1399
+    },
+    {
+      "kind": "fractional traceback rerun",
+      "coset": 2,
+      "cap": 4,
+      "scanned_transitions": 6793,
+      "positive_transitions": 3319
+    },
+    {
+      "kind": "fractional traceback rerun",
+      "coset": 4,
+      "cap": 3,
+      "scanned_transitions": 3374,
+      "positive_transitions": 840
+    },
+    {
+      "kind": "native traceback rerun",
+      "cap": 3,
+      "scanned_transitions": 61760,
+      "positive_transitions": 21613
+    }
+  ],
+  "total_dp_scans_including_reruns": 5581052,
+  "total_positive_transitions_including_reruns": 4519812,
+  "performance_run_repeated": false,
+  "only_small_traceback_dps_replayed": true,
+  "source_sha256": {
+    "unitary-neighbor-dp/results.json": "a907d7739c5a0bdcbfb7b875c7e9b7d4d49c6b6850e7887bc7e50c38de55f7df",
+    "unitary-neighbor-dp/check.py": "fc93878e8f313ae672527a76fe813e203269efd15433c328f44fc298bed150a7",
+    "unitary-neighbor-dp/README.md": "74f094eeea9419bef9c28ad32fe43b2914d7b3c12f9c8e0de2578cd80146b2b4",
+    "unitary-neighbor-theta/results.json": "da4c1451a63926e611a22be61cae6c5c2978b536d1248a247a9f955419a3a30c"
+  },
+  "checker_sha256": "901ac343ffa45649a563b0b0b80017ccba8dcbf587f49bcdae367a6aab17b871"
+}

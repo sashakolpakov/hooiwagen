@@ -1,0 +1,7 @@
+{
+  "returncode": 0,
+  "stdout": "{\"status\": \"PASS\", \"supported_cases\": 8, \"unsupported_cases\": 2, \"targets_compared\": 270, \"wall_seconds\": 0.008960125036537647}\n",
+  "stderr": "",
+  "timed_out": false,
+  "external_wall_seconds": 0.0635342919267714
+}

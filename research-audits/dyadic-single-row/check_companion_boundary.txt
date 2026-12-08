@@ -1,0 +1,15 @@
+n=2 Q=4 lifts=4 (boundary order, ring substitution, count)=[(1, True, 4)]
+n=2 Q=8 lifts=16 (boundary order, ring substitution, count)=[(1, False, 8), (1, True, 8)]
+n=2 Q=16 lifts=64 (boundary order, ring substitution, count)=[(1, False, 24), (1, True, 8), (2, False, 32)]
+n=2 Q=32 lifts=256 (boundary order, ring substitution, count)=[(1, False, 24), (1, True, 8), (2, False, 96), (4, False, 128)]
+n=4 Q=4 lifts=16 (boundary order, ring substitution, count)=[(1, True, 16)]
+n=4 Q=8 lifts=256 (boundary order, ring substitution, count)=[(1, True, 256)]
+n=4 Q=16 lifts=4096 (boundary order, ring substitution, count)=[(1, False, 3584), (1, True, 512)]
+n=4 Q=32 lifts=65536 (boundary order, ring substitution, count)=[(1, False, 7680), (1, True, 512), (2, False, 57344)]
+n=2 Q=4 all invertible conjugators=96; conjugate allowed slopes=1/1
+n=2 Q=8 all invertible conjugators=1536; conjugate allowed slopes=4/4
+n=2 Q=16 all invertible conjugators=24576; conjugate allowed slopes=8/16
+n=2 T=X(1+2X) gcd(8n, coefficients(T^n+1))=4
+n=4 T=X(1+2X) gcd(8n, coefficients(T^n+1))=8
+n=8 T=X(1+2X) gcd(8n, coefficients(T^n+1))=16
+n=16 T=X(1+2X) gcd(8n, coefficients(T^n+1))=32

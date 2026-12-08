@@ -1,0 +1,25 @@
+{
+  "base_membership_evaluations": 1024,
+  "base_minimum": 3,
+  "cases": 2,
+  "composed_minimum": 54,
+  "corruptions": [
+    {
+      "field": "gram",
+      "rejected": true
+    },
+    {
+      "field": "action",
+      "rejected": true
+    },
+    {
+      "field": "witness",
+      "rejected": true
+    }
+  ],
+  "factor_minimum": 18,
+  "maximum_input_integer_bits": 176,
+  "reruns_base_or_factor_search": false,
+  "status": "PASS",
+  "worker_seconds": 0.15141195780597627
+}

@@ -1,0 +1,4879 @@
+{
+  "started_utc": "2026-12-06T22:39:06.637674+00:00",
+  "per_case_timeout_seconds": 30,
+  "solver_sha256": "42de2aec074ea8a11b3adbe48788ce07e32c01c2f987f4ea33c1d8965c52d45c",
+  "runner_sha256": "90a64d58d2ef9ac07c24c567f11c57ca63708cdfe7a6a81e8df7e1a3142152ea",
+  "scope": "Exact arbitrary written canonical-unitary-ideal DP; numerical-index cost, not uniform QP.",
+  "fixture_files": [
+    {
+      "name": "main_fixtures.json",
+      "sha256": "501b47ba0239b518af0a40fd988bb83f84845e6eb47121b6a63db76bf37beb1b"
+    },
+    {
+      "name": "tiny_fixtures.json",
+      "sha256": "32e1f87b31c9bc3f86a38429a6cfc3391a9bda5f2160b75950ac4f1c3ae118fc"
+    }
+  ],
+  "cases": [
+    {
+      "name": "archived_n32",
+      "fixture_file": "main_fixtures.json",
+      "input_entry_max_bits": 8,
+      "input_denominator_bits": 8,
+      "result": {
+        "status": "complete",
+        "input_model": "rational coefficient basis; vectors are columns",
+        "n": 32,
+        "N": 193,
+        "cap": 4,
+        "theta": [
+          1,
+          0,
+          0,
+          1024,
+          73152
+        ],
+        "minimum": 3,
+        "minimum_witness": {
+          "numerator": [
+            -1,
+            0,
+            0,
+            -1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "denominator": 1,
+          "original_basis_coordinates": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "energy": 3,
+          "verified_original_basis_membership": true,
+          "verified_original_gram_energy": true
+        },
+        "witnesses_by_energy": {
+          "0": {
+            "numerator": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "denominator": 1,
+            "original_basis_coordinates": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "energy": 0,
+            "verified_original_basis_membership": true,
+            "verified_original_gram_energy": true
+          },
+          "3": {
+            "numerator": [
+              -1,
+              0,
+              0,
+              -1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "denominator": 1,
+            "original_basis_coordinates": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "energy": 3,
+            "verified_original_basis_membership": true,
+            "verified_original_gram_energy": true
+          },
+          "4": {
+            "numerator": [
+              -1,
+              -1,
+              0,
+              0,
+              -1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              -1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "denominator": 1,
+            "original_basis_coordinates": [
+              -1,
+              -1,
+              -1,
+              0,
+              0,
+              0,
+              1,
+              -1,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "energy": 4,
+            "verified_original_basis_membership": true,
+            "verified_original_gram_energy": true
+          }
+        },
+        "X_hnf_diagonal": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          193
+        ],
+        "Y_hnf_diagonal": [
+          193,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "denominator_order_histogram": {
+          "1": 1,
+          "193": 192
+        },
+        "orbit_size_histogram": {
+          "1": 1,
+          "64": 3
+        },
+        "orbits_processed": 4,
+        "denominator_cosets": 193,
+        "peak_states": 643,
+        "state_bound": 965,
+        "work": {
+          "coordinate_options_considered": 896,
+          "coordinate_options_rejected": 505,
+          "states_processed": 28607,
+          "transition_attempts": 111308,
+          "accepted_updates": 57201,
+          "layers_completed": 128,
+          "cap_rejected_transitions": 54107,
+          "merged_updates": 27283,
+          "final_wrong_syndrome_states": 1307,
+          "final_target_states": 8
+        },
+        "X_reduction_calls": 6180,
+        "Y_reduction_calls": 193,
+        "generator_permutations_acquired": 32,
+        "generator_permutation_entries": 6176,
+        "bounded_digit_permutation_entries": 43232,
+        "scalar_quotient_permutation_entries": 193,
+        "quotient_box_integer_entries": 12352,
+        "full_rank_column_hnf_calls": 4,
+        "validation": {
+          "integral_gram": true,
+          "gram_determinant_one": true,
+          "integral_scalar_rotation": true,
+          "odd_intersection_index": true,
+          "all_nonzero_scalar_orbits_free": true
+        },
+        "setup_seconds": 0.02417016588151455,
+        "permutation_seconds": 0.04254537518136203,
+        "seconds": 0.12697208300232887,
+        "orbits": [
+          {
+            "representative_label": 0,
+            "orbit_size": 1,
+            "denominator_order": 1,
+            "baseline_scaled": 0,
+            "cost_cap": 4,
+            "target_syndrome": 0,
+            "theta_one_fiber": [
+              1,
+              0,
+              0,
+              192,
+              2944
+            ],
+            "peak_states": 643,
+            "state_bound": 965,
+            "work": {
+              "coordinate_options_considered": 224,
+              "coordinate_options_rejected": 64,
+              "states_processed": 15609,
+              "transition_attempts": 78045,
+              "accepted_updates": 36763,
+              "layers_completed": 32,
+              "cap_rejected_transitions": 41282,
+              "merged_updates": 20512,
+              "final_wrong_syndrome_states": 640,
+              "final_target_states": 3
+            }
+          },
+          {
+            "representative_label": 1,
+            "orbit_size": 64,
+            "denominator_order": 193,
+            "baseline_scaled": 494,
+            "cost_cap": 278,
+            "target_syndrome": 58,
+            "theta_one_fiber": [
+              0,
+              0,
+              0,
+              4,
+              424
+            ],
+            "peak_states": 247,
+            "state_bound": 965,
+            "work": {
+              "coordinate_options_considered": 224,
+              "coordinate_options_rejected": 144,
+              "states_processed": 5074,
+              "transition_attempts": 12676,
+              "accepted_updates": 8084,
+              "layers_completed": 32,
+              "cap_rejected_transitions": 4592,
+              "merged_updates": 2764,
+              "final_wrong_syndrome_states": 245,
+              "final_target_states": 2
+            }
+          },
+          {
+            "representative_label": 2,
+            "orbit_size": 64,
+            "denominator_order": 193,
+            "baseline_scaled": 431,
+            "cost_cap": 341,
+            "target_syndrome": 189,
+            "theta_one_fiber": [
+              0,
+              0,
+              0,
+              9,
+              534
+            ],
+            "peak_states": 286,
+            "state_bound": 965,
+            "work": {
+              "coordinate_options_considered": 224,
+              "coordinate_options_rejected": 132,
+              "states_processed": 5595,
+              "transition_attempts": 16135,
+              "accepted_updates": 9018,
+              "layers_completed": 32,
+              "cap_rejected_transitions": 7117,
+              "merged_updates": 3138,
+              "final_wrong_syndrome_states": 284,
+              "final_target_states": 2
+            }
+          },
+          {
+            "representative_label": 4,
+            "orbit_size": 64,
+            "denominator_order": 193,
+            "baseline_scaled": 627,
+            "cost_cap": 145,
+            "target_syndrome": 178,
+            "theta_one_fiber": [
+              0,
+              0,
+              0,
+              0,
+              139
+            ],
+            "peak_states": 139,
+            "state_bound": 965,
+            "work": {
+              "coordinate_options_considered": 224,
+              "coordinate_options_rejected": 165,
+              "states_processed": 2329,
+              "transition_attempts": 4452,
+              "accepted_updates": 3336,
+              "layers_completed": 32,
+              "cap_rejected_transitions": 1116,
+              "merged_updates": 869,
+              "final_wrong_syndrome_states": 138,
+              "final_target_states": 1
+            }
+          }
+        ]
+      },
+      "index_postcheck": true,
+      "postcompute_archived_theta_comparison": true,
+      "comparison_artifact_sha256": "a907d7739c5a0bdcbfb7b875c7e9b7d4d49c6b6850e7887bc7e50c38de55f7df",
+      "status": "PASS",
+      "elapsed_seconds_including_postchecks": 0.12757245800457895
+    },
+    {
+      "name": "sheared_n32",
+      "fixture_file": "main_fixtures.json",
+      "input_entry_max_bits": 304,
+      "input_denominator_bits": 8,
+      "result": {
+        "status": "complete",
+        "input_model": "rational coefficient basis; vectors are columns",
+        "n": 32,
+        "N": 193,
+        "cap": 4,
+        "theta": [
+          1,
+          0,
+          0,
+          1024,
+          73152
+        ],
+        "minimum": 3,
+        "minimum_witness": {
+          "numerator": [
+            -1,
+            0,
+            0,
+            -1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "denominator": 1,
+          "original_basis_coordinates": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "energy": 3,
+          "verified_original_basis_membership": true,
+          "verified_original_gram_energy": true
+        },
+        "witnesses_by_energy": {
+          "0": {
+            "numerator": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "denominator": 1,
+            "original_basis_coordinates": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "energy": 0,
+            "verified_original_basis_membership": true,
+            "verified_original_gram_energy": true
+          },
+          "3": {
+            "numerator": [
+              -1,
+              0,
+              0,
+              -1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "denominator": 1,
+            "original_basis_coordinates": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "energy": 3,
+            "verified_original_basis_membership": true,
+            "verified_original_gram_energy": true
+          },
+          "4": {
+            "numerator": [
+              -1,
+              -1,
+              0,
+              0,
+              -1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              -1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "denominator": 1,
+            "original_basis_coordinates": [
+              -1,
+              -1,
+              -1,
+              0,
+              0,
+              0,
+              1,
+              -1,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              -20282409603651670423947251286003,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "energy": 4,
+            "verified_original_basis_membership": true,
+            "verified_original_gram_energy": true
+          }
+        },
+        "X_hnf_diagonal": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          193
+        ],
+        "Y_hnf_diagonal": [
+          193,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "denominator_order_histogram": {
+          "1": 1,
+          "193": 192
+        },
+        "orbit_size_histogram": {
+          "1": 1,
+          "64": 3
+        },
+        "orbits_processed": 4,
+        "denominator_cosets": 193,
+        "peak_states": 643,
+        "state_bound": 965,
+        "work": {
+          "coordinate_options_considered": 896,
+          "coordinate_options_rejected": 505,
+          "states_processed": 28607,
+          "transition_attempts": 111308,
+          "accepted_updates": 57201,
+          "layers_completed": 128,
+          "cap_rejected_transitions": 54107,
+          "merged_updates": 27283,
+          "final_wrong_syndrome_states": 1307,
+          "final_target_states": 8
+        },
+        "X_reduction_calls": 6180,
+        "Y_reduction_calls": 193,
+        "generator_permutations_acquired": 32,
+        "generator_permutation_entries": 6176,
+        "bounded_digit_permutation_entries": 43232,
+        "scalar_quotient_permutation_entries": 193,
+        "quotient_box_integer_entries": 12352,
+        "full_rank_column_hnf_calls": 4,
+        "validation": {
+          "integral_gram": true,
+          "gram_determinant_one": true,
+          "integral_scalar_rotation": true,
+          "odd_intersection_index": true,
+          "all_nonzero_scalar_orbits_free": true
+        },
+        "setup_seconds": 0.03631054097786546,
+        "permutation_seconds": 0.041998749831691384,
+        "seconds": 0.13955062488093972,
+        "orbits": [
+          {
+            "representative_label": 0,
+            "orbit_size": 1,
+            "denominator_order": 1,
+            "baseline_scaled": 0,
+            "cost_cap": 4,
+            "target_syndrome": 0,
+            "theta_one_fiber": [
+              1,
+              0,
+              0,
+              192,
+              2944
+            ],
+            "peak_states": 643,
+            "state_bound": 965,
+            "work": {
+              "coordinate_options_considered": 224,
+              "coordinate_options_rejected": 64,
+              "states_processed": 15609,
+              "transition_attempts": 78045,
+              "accepted_updates": 36763,
+              "layers_completed": 32,
+              "cap_rejected_transitions": 41282,
+              "merged_updates": 20512,
+              "final_wrong_syndrome_states": 640,
+              "final_target_states": 3
+            }
+          },
+          {
+            "representative_label": 1,
+            "orbit_size": 64,
+            "denominator_order": 193,
+            "baseline_scaled": 494,
+            "cost_cap": 278,
+            "target_syndrome": 58,
+            "theta_one_fiber": [
+              0,
+              0,
+              0,
+              4,
+              424
+            ],
+            "peak_states": 247,
+            "state_bound": 965,
+            "work": {
+              "coordinate_options_considered": 224,
+              "coordinate_options_rejected": 144,
+              "states_processed": 5074,
+              "transition_attempts": 12676,
+              "accepted_updates": 8084,
+              "layers_completed": 32,
+              "cap_rejected_transitions": 4592,
+              "merged_updates": 2764,
+              "final_wrong_syndrome_states": 245,
+              "final_target_states": 2
+            }
+          },
+          {
+            "representative_label": 2,
+            "orbit_size": 64,
+            "denominator_order": 193,
+            "baseline_scaled": 431,
+            "cost_cap": 341,
+            "target_syndrome": 189,
+            "theta_one_fiber": [
+              0,
+              0,
+              0,
+              9,
+              534
+            ],
+            "peak_states": 286,
+            "state_bound": 965,
+            "work": {
+              "coordinate_options_considered": 224,
+              "coordinate_options_rejected": 132,
+              "states_processed": 5595,
+              "transition_attempts": 16135,
+              "accepted_updates": 9018,
+              "layers_completed": 32,
+              "cap_rejected_transitions": 7117,
+              "merged_updates": 3138,
+              "final_wrong_syndrome_states": 284,
+              "final_target_states": 2
+            }
+          },
+          {
+            "representative_label": 4,
+            "orbit_size": 64,
+            "denominator_order": 193,
+            "baseline_scaled": 627,
+            "cost_cap": 145,
+            "target_syndrome": 178,
+            "theta_one_fiber": [
+              0,
+              0,
+              0,
+              0,
+              139
+            ],
+            "peak_states": 139,
+            "state_bound": 965,
+            "work": {
+              "coordinate_options_considered": 224,
+              "coordinate_options_rejected": 165,
+              "states_processed": 2329,
+              "transition_attempts": 4452,
+              "accepted_updates": 3336,
+              "layers_completed": 32,
+              "cap_rejected_transitions": 1116,
+              "merged_updates": 869,
+              "final_wrong_syndrome_states": 138,
+              "final_target_states": 1
+            }
+          }
+        ]
+      },
+      "index_postcheck": true,
+      "postcompute_archived_theta_comparison": true,
+      "comparison_artifact_sha256": "a907d7739c5a0bdcbfb7b875c7e9b7d4d49c6b6850e7887bc7e50c38de55f7df",
+      "status": "PASS",
+      "elapsed_seconds_including_postchecks": 0.14034112496301532
+    },
+    {
+      "name": "n4_distinct_primes_17_41",
+      "fixture_file": "tiny_fixtures.json",
+      "input_entry_max_bits": 19,
+      "input_denominator_bits": 10,
+      "result": {
+        "status": "complete",
+        "input_model": "rational coefficient basis; vectors are columns",
+        "n": 4,
+        "N": 697,
+        "cap": 2,
+        "theta": [
+          1,
+          8,
+          24
+        ],
+        "minimum": 1,
+        "minimum_witness": {
+          "numerator": [
+            78,
+            275,
+            210,
+            -600
+          ],
+          "denominator": 697,
+          "original_basis_coordinates": [
+            -243,
+            330,
+            325,
+            -600
+          ],
+          "energy": 1,
+          "verified_original_basis_membership": true,
+          "verified_original_gram_energy": true
+        },
+        "witnesses_by_energy": {
+          "0": {
+            "numerator": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "denominator": 1,
+            "original_basis_coordinates": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "energy": 0,
+            "verified_original_basis_membership": true,
+            "verified_original_gram_energy": true
+          },
+          "1": {
+            "numerator": [
+              78,
+              275,
+              210,
+              -600
+            ],
+            "denominator": 697,
+            "original_basis_coordinates": [
+              -243,
+              330,
+              325,
+              -600
+            ],
+            "energy": 1,
+            "verified_original_basis_membership": true,
+            "verified_original_gram_energy": true
+          },
+          "2": {
+            "numerator": [
+              -678,
+              -353,
+              -485,
+              390
+            ],
+            "denominator": 697,
+            "original_basis_coordinates": [
+              158,
+              -215,
+              -211,
+              390
+            ],
+            "energy": 2,
+            "verified_original_basis_membership": true,
+            "verified_original_gram_energy": true
+          }
+        },
+        "X_hnf_diagonal": [
+          1,
+          1,
+          1,
+          697
+        ],
+        "Y_hnf_diagonal": [
+          697,
+          1,
+          1,
+          1
+        ],
+        "denominator_order_histogram": {
+          "1": 1,
+          "17": 16,
+          "41": 40,
+          "697": 640
+        },
+        "orbit_size_histogram": {
+          "1": 1,
+          "8": 87
+        },
+        "orbits_processed": 88,
+        "denominator_cosets": 697,
+        "peak_states": 33,
+        "state_bound": 2091,
+        "work": {
+          "coordinate_options_considered": 1760,
+          "coordinate_options_rejected": 826,
+          "states_processed": 1872,
+          "transition_attempts": 4923,
+          "accepted_updates": 3542,
+          "layers_completed": 352,
+          "cap_rejected_transitions": 1381,
+          "final_wrong_syndrome_states": 1753,
+          "final_target_states": 5
+        },
+        "X_reduction_calls": 2876,
+        "Y_reduction_calls": 697,
+        "generator_permutations_acquired": 4,
+        "generator_permutation_entries": 2788,
+        "bounded_digit_permutation_entries": 13940,
+        "scalar_quotient_permutation_entries": 697,
+        "quotient_box_integer_entries": 5576,
+        "full_rank_column_hnf_calls": 4,
+        "validation": {
+          "integral_gram": true,
+          "gram_determinant_one": true,
+          "integral_scalar_rotation": true,
+          "odd_intersection_index": true,
+          "all_nonzero_scalar_orbits_free": true
+        },
+        "setup_seconds": 0.004010415868833661,
+        "permutation_seconds": 0.0059759169816970825,
+        "seconds": 0.016718250000849366,
+        "orbits": [
+          {
+            "representative_label": 0,
+            "orbit_size": 1,
+            "denominator_order": 1,
+            "baseline_scaled": 0,
+            "cost_cap": 2,
+            "target_syndrome": 0,
+            "theta_one_fiber": [
+              1,
+              0,
+              0
+            ],
+            "peak_states": 33,
+            "state_bound": 2091,
+            "work": {
+              "coordinate_options_considered": 20,
+              "coordinate_options_rejected": 8,
+              "states_processed": 32,
+              "transition_attempts": 96,
+              "accepted_updates": 64,
+              "layers_completed": 4,
+              "cap_rejected_transitions": 32,
+              "final_wrong_syndrome_states": 32,
+              "final_target_states": 1
+            }
+          },
+          {
+            "representative_label": 1,
+            "orbit_size": 8,
+            "denominator_order": 697,
+            "baseline_scaled": 346,
+            "cost_cap": 1048,
+            "target_syndrome": 601,
+            "theta_one_fiber": [
+              0,
+              0,
+              0
+            ],
+            "peak_states": 19,
+            "state_bound": 2091,
+            "work": {
+              "coordinate_options_considered": 20,
+              "coordinate_options_rejected": 11,
+              "states_processed": 21,
+              "transition_attempts": 43,
+              "accepted_updates": 39,
+              "layers_completed": 4,
+              "cap_rejected_transitions": 4,
+              "final_wrong_syndrome_states": 19
+            }
+          },
+          {
+            "representative_label": 2,
+            "orbit_size": 8,
+            "denominator_order": 697,
+            "baseline_scaled": 135,
+            "cost_cap": 1259,
+            "target_syndrome": 501,
+            "theta_one_fiber": [
+              0,
+              0,
+              0
+            ],
+            "peak_states": 17,
+            "state_bound": 2091,
+            "work": {
+              "coordinate_options_considered": 20,
+              "coordinate_options_rejected": 9,
+              "states_processed": 20,
+              "transition_attempts": 57,
+              "accepted_updates": 36,
+              "layers_completed": 4,
+              "cap_rejected_transitions": 21,
+              "final_wrong_syndrome_states": 17
+            }
+          },
+          {
+            "representative_label": 3,
+            "orbit_size": 8,
+            "denominator_order": 697,
+            "baseline_scaled": 195,
+            "cost_cap": 1199,
+            "target_syndrome": 405,
+            "theta_one_fiber": [
+              0,
+              0,
+              0
+            ],
+            "peak_states": 20,
+            "state_bound": 2091,
+            "work": {
+              "coordinate_options_considered": 20,
+              "coordinate_options_rejected": 9,
+              "states_processed": 19,
+              "transition_attempts": 52,
+              "accepted_updates": 38,
+              "layers_completed": 4,
+              "cap_rejected_transitions": 14,
+              "final_wrong_syndrome_states": 20
+            }
+          },
+          {
+            "representative_label": 4,
+            "orbit_size": 8,
+            "denominator_order": 697,
+            "baseline_scaled": 65,
+            "cost_cap": 1329,
+            "target_syndrome": 624,
+            "theta_one_fiber": [
+              0,
+              0,
+              0
+            ],
+            "peak_states": 18,
+            "state_bound": 2091,
+            "work": {
+              "coordinate_options_considered": 20,
+              "coordinate_options_rejected": 8,
+              "states_processed": 23,
+              "transition_attempts": 69,
+              "accepted_updates": 40,
+              "layers_completed": 4,
+              "cap_rejected_transitions": 29,
+              "final_wrong_syndrome_states": 18
+            }
+          },
+          {
+            "representative_label": 5,
+            "orbit_size": 8,
+            "denominator_order": 697,
+            "baseline_scaled": 243,
+            "cost_cap": 1151,
+            "target_syndrome": 528,
+            "theta_one_fiber": [
+              0,
+              0,
+              0
+            ],
+            "peak_states": 23,
+            "state_bound": 2091,
+            "work": {
+              "coordinate_options_considered": 20,
+              "coordinate_options_rejected": 9,
+              "states_processed": 23,
+              "transition_attempts": 66,
+              "accepted_updates": 45,
+              "layers_completed": 4,
+              "cap_rejected_transitions": 21,
+              "final_wrong_syndrome_states": 23
+            }
+          },
+          {
+            "representative_label": 6,
+            "orbit_size": 8,
+            "denominator_order": 697,
+            "baseline_scaled": 154,
+            "cost_cap": 1240,
+            "target_syndrome": 428,
+            "theta_one_fiber": [
+              0,
+              0,
+              0
+            ],
+            "peak_states": 19,
+            "state_bound": 2091,
+            "work": {
+              "coordinate_options_considered": 20,
+              "coordinate_options_rejected": 8,
+              "states_processed": 23,
+              "transition_attempts": 69,
+              "accepted_updates": 41,
+              "layers_completed": 4,
+              "cap_rejected_transitions": 28,
+              "final_wrong_syndrome_states": 19
+            }
+          },
+          {
+            "representative_label": 7,
+            "orbit_size": 8,
+            "denominator_order": 697,
+            "baseline_scaled": 46,
+            "cost_cap": 1348,
+            "target_syndrome": 332,
+            "theta_one_fiber": [
+              0,
+              0,
+              0
+            ],
+            "peak_states": 20,
+            "state_bound": 2091,
+            "work": {
+              "coordinate_options_considered": 20,
+              "coordinate_options_rejected": 8,
+              "states_processed": 22,
+              "transition_attempts": 66,
+              "accepted_updates": 41,
+              "layers_completed": 4,
+              "cap_rejected_transitions": 25,
+              "final_wrong_syndrome_states": 20
+            }
+          },
+          {
+            "representative_label": 8,
+            "orbit_size": 8,
+            "denominator_order": 697,
+            "baseline_scaled": 260,
+            "cost_cap": 1134,
+            "target_syndrome": 551,
+            "theta_one_fiber": [
+              0,
+              0,
+              0
+            ],
+            "peak_states": 20,
+            "state_bound": 2091,
+            "work": {
+              "coordinate_options_considered": 20,
+              "coordinate_options_rejected": 11,
+              "states_processed": 20,
+              "transition_attempts": 41,
+              "accepted_updates": 39,
+              "layers_completed": 4,
+              "cap_rejected_transitions": 2,
+              "final_wrong_syndrome_states": 20
+            }
+          },
+          {
+            "representative_label": 9,
+            "orbit_size": 8,
+            "denominator_order": 697,
+            "baseline_scaled": 119,
+            "cost_cap": 1275,
+            "target_syndrome": 136,
+            "theta_one_fiber": [
+              0,
+              0,
+              0
+            ],
+            "peak_states": 18,
+            "state_bound": 2091,
+            "work": {
+              "coordinate_options_considered": 20,
+              "coordinate_options_rejected": 8,
+              "states_processed": 24,
+              "transition_attempts": 72,
+              "accepted_updates": 41,
+              "layers_completed": 4,
+              "cap_rejected_transitions": 31,
+              "final_wrong_syndrome_states": 18
+            }
+          },
+          {
+            "representative_label": 10,
+            "orbit_size": 8,
+            "denominator_order": 697,
+            "baseline_scaled": 303,
+            "cost_cap": 1091,
+            "target_syndrome": 355,
+            "theta_one_fiber": [
+              0,
+              0,
+              0
+            ],
+            "peak_states": 20,
+            "state_bound": 2091,
+            "work": {
+              "coordinate_options_considered": 20,
+              "coordinate_options_rejected": 10,
+              "states_processed": 19,
+              "transition_attempts": 42,
+              "accepted_updates": 38,
+              "layers_completed": 4,
+              "cap_rejected_transitions": 4,
+              "final_wrong_syndrome_states": 20
+            }
+          },
+          {
+            "representative_label": 11,
+            "orbit_size": 8,
+            "denominator_order": 697,
+            "baseline_scaled": 27,
+            "cost_cap": 1367,
+            "target_syndrome": 259,
+            "theta_one_fiber": [
+              0,
+              0,
+              0
+            ],
+            "peak_states": 19,
+            "state_bound": 2091,
+            "work": {
+              "coordinate_options_considered": 20,
+              "coordinate_options_rejected": 8,
+              "states_processed": 23,
+              "transition_attempts": 69,
+              "accepted_updates": 41,
+              "layers_completed": 4,
+              "cap_rejected_transitions": 28,
+              "final_wrong_syndrome_states": 19
+            }
+          },
+          {
+            "representative_label": 12,
+            "orbit_size": 8,
+            "denominator_order": 697,
+            "baseline_scaled": 443,
+            "cost_cap": 951,
+            "target_syndrome": 163,
+            "theta_one_fiber": [
+              0,
+              0,
+              0
+            ],
+            "peak_states": 24,
+            "state_bound": 2091,
+            "work": {
+              "coordinate_options_considered": 20,
+              "coordinate_options_rejected": 11,
+              "states_processed": 22,
+              "transition_attempts": 45,
+              "accepted_updates": 45,
+              "layers_completed": 4,
+              "final_wrong_syndrome_states": 24
+            }
+          },
+          {
+            "representative_label": 13,
+            "orbit_size": 8,
+            "denominator_order": 697,
+            "baseline_scaled": 54,
+            "cost_cap": 1340,
+            "target_syndrome": 63,
+            "theta_one_fiber": [
+              0,
+              0,
+              0
+            ],
+            "peak_states": 20,
+            "state_bound": 2091,
+            "work": {
+              "coordinate_options_considered": 20,
+              "coordinate_options_rejected": 8,
+              "states_processed": 23,
+              "transition_attempts": 69,
+              "accepted_updates": 42,
+              "layers_completed": 4,
+              "cap_rejected_transitions": 27,
+              "final_wrong_syndrome_states": 20
+            }
+          },
+          {
+            "representative_label": 14,
+            "orbit_size": 8,
+            "denominator_order": 697,
+            "baseline_scaled": 184,
+            "cost_cap": 1210,
+            "target_syndrome": 664,
+            "theta_one_fiber": [
+              0,
+              0,
+              0
+            ],
+            "peak_states": 21,
+            "state_bound": 2091,
+            "work": {
+              "coordinate_options_considered": 20,
+              "coordinate_options_rejected": 9,
+              "states_processed": 19,
+              "transition_attempts": 52,
+              "accepted_updates": 39,
+              "layers_completed": 4,
+              "cap_rejected_transitions": 13,
+              "final_wrong_syndrome_states": 21
+            }
+          },
+          {
+            "representative_label": 15,
+            "orbit_size": 8,
+            "denominator_order": 697,
+            "baseline_scaled": 138,
+            "cost_cap": 1256,
+            "target_syndrome": 186,
+            "theta_one_fiber": [
+              0,
+              0,
+              0
+            ],
+            "peak_states": 23,
+            "state_bound": 2091,
+            "work": {
+              "coordinate_options_considered": 20,
+              "coordinate_options_rejected": 8,
+              "states_processed": 24,
+              "transition_attempts": 72,
+              "accepted_updates": 46,
+              "layers_completed": 4,
+              "cap_rejected_transitions": 26,
+              "final_wrong_syndrome_states": 23
+            }
+          },
+          {
+            "representative_label": 16,
+            "orbit_size": 8,
+            "denominator_order": 697,
+            "baseline_scaled": 195,
+            "cost_cap": 1199,
+            "target_syndrome": 468,
+            "theta_one_fiber": [
+              0,
+              0,
+              0
+            ],
+            "peak_states": 21,
+            "state_bound": 2091,
+            "work": {
+              "coordinate_options_considered": 20,
+              "coordinate_options_rejected": 9,
+              "states_processed": 23,
+              "transition_attempts": 66,
+              "accepted_updates": 43,
+              "layers_completed": 4,
+              "cap_rejected_transitions": 23,
+              "final_wrong_syndrome_states": 21
+            }
+          },
+          {
+            "representative_label": 17,
+            "orbit_size": 8,
+            "denominator_order": 41,
+            "baseline_scaled": 7,
+            "cost_cap": 75,
+            "target_syndrome": 687,
+            "theta_one_fiber": [
+              0,
+              0,
+              0
+            ],
+            "peak_states": 22,
+            "state_bound": 2091,
+            "work": {
+              "coordinate_options_considered": 20,
+              "coordinate_options_rejected": 8,
+              "states_processed": 22,
+              "transition_attempts": 66,
+              "accepted_updates": 43,
+              "layers_completed": 4,
+              "cap_rejected_transitions": 23,
+              "final_wrong_syndrome_states": 22
+            }
+          },
+          {
+            "representative_label": 18,
+            "orbit_size": 8,
+            "denominator_order": 697,
+            "baseline_scaled": 81,
+            "cost_cap": 1313,
+            "target_syndrome": 591,
+            "theta_one_fiber": [
+              0,
+              0,
+              0
+            ],
+            "peak_states": 21,
+            "state_bound": 2091,
+            "work": {
+              "coordinate_options_considered": 20,
+              "coordinate_options_rejected": 8,
+              "states_processed": 23,
+              "transition_attempts": 69,
+              "accepted_updates": 43,
+              "layers_completed": 4,
+              "cap_rejected_transitions": 26,
+              "final_wrong_syndrome_states": 21
+            }
+          },
+          {
+            "representative_label": 19,
+            "orbit_size": 8,
+            "denominator_order": 697,
+            "baseline_scaled": 370,
+            "cost_cap": 1024,
+            "target_syndrome": 491,
+            "theta_one_fiber": [
+              0,
+              0,
+              1
+            ],
+            "peak_states": 22,
+            "state_bound": 2091,
+            "work": {
+              "coordinate_options_considered": 20,
+              "coordinate_options_rejected": 11,
+              "states_processed": 22,
+              "transition_attempts": 45,
+              "accepted_updates": 43,
+              "layers_completed": 4,
+              "cap_rejected_transitions": 2,
+              "final_wrong_syndrome_states": 21,
+              "final_target_states": 1
+            }
+          },
+          {
+            "representative_label": 21,
+            "orbit_size": 8,
+            "denominator_order": 697,
+            "baseline_scaled": 259,
+            "cost_cap": 1135,
+            "target_syndrome": 613,
+            "theta_one_fiber": [
+              0,
+              0,
+              0
+            ],
+            "peak_states": 20,
+            "state_bound": 2091,
+            "work": {
+              "coordinate_options_considered": 20,
+              "coordinate_options_rejected": 10,
+              "states_processed": 19,
+              "transition_attempts": 42,
+              "accepted_updates": 38,
+              "layers_completed": 4,
+              "cap_rejected_transitions": 4,
+              "final_wrong_syndrome_states": 20
+            }
+          },
+          {
+            "representative_label": 22,
+            "orbit_size": 8,
+            "denominator_order": 697,
+            "baseline_scaled": 108,
+            "cost_cap": 1286,
+            "target_syndrome": 518,
+            "theta_one_fiber": [
+              0,
+              0,
+              0
+            ],
+            "peak_states": 18,
+            "state_bound": 2091,
+            "work": {
+              "coordinate_options_considered": 20,
+              "coordinate_options_rejected": 8,
+              "states_processed": 23,
+              "transition_attempts": 69,
+              "accepted_updates": 40,
+              "layers_completed": 4,
+              "cap_rejected_transitions": 29,
+              "final_wrong_syndrome_states": 18
+            }
+          },
+          {
+            "representative_label": 23,
+            "orbit_size": 8,
+            "denominator_order": 697,
+            "baseline_scaled": 326,
+            "cost_cap": 1068,
+            "target_syndrome": 417,
+            "theta_one_fiber": [
+              0,
+              0,
+              0
+            ],
+            "peak_states": 20,
+            "state_bound": 2091,
+            "work": {
+              "coordinate_options_considered": 20,
+              "coordinate_options_rejected": 11,
+              "states_processed": 22,
+              "transition_attempts": 45,
+              "accepted_updates": 41,
+              "layers_completed": 4,
+              "cap_rejected_transitions": 4,
+              "final_wrong_syndrome_states": 20
+            }
+          },
+          {
+            "representative_label": 25,
+            "orbit_size": 8,
+            "denominator_order": 697,
+            "baseline_scaled": 227,
+            "cost_cap": 1167,
+            "target_syndrome": 226,
+            "theta_one_fiber": [
+              0,
+              0,
+              0
+            ],
+            "peak_states": 23,
+            "state_bound": 2091,
+            "work": {
+              "coordinate_options_considered": 20,
+              "coordinate_options_rejected": 9,
+              "states_processed": 24,
+              "transition_attempts": 65,
+              "accepted_updates": 46,
+              "layers_completed": 4,
+              "cap_rejected_transitions": 19,
+              "final_wrong_syndrome_states": 23
+            }
+          },
+          {
+            "representative_label": 26,
+            "orbit_size": 8,
+            "denominator_order": 697,
+            "baseline_scaled": 216,
+            "cost_cap": 1178,
+            "target_syndrome": 126,
+            "theta_one_fiber": [
+              0,
+              0,
+              0
+            ],
+            "peak_states": 21,
+            "state_bound": 2091,
+            "work": {
+              "coordinate_options_considered": 20,
+              "coordinate_options_rejected": 9,
+              "states_processed": 20,
+              "transition_attempts": 57,
+              "accepted_updates": 40,
+              "layers_completed": 4,
+              "cap_rejected_transitions": 17,
+              "final_wrong_syndrome_states": 21
+            }
+          },
+          {
+            "representative_label": 27,
+            "orbit_size": 8,
+            "denominator_order": 697,
+            "baseline_scaled": 130,
+            "cost_cap": 1264,
+            "target_syndrome": 30,
+            "theta_one_fiber": [
+              0,
+              0,
+              0
+            ],
+            "peak_states": 21,
+            "state_bound": 2091,
+            "work": {
+              "coordinate_options_considered": 20,
+              "coordinate_options_rejected": 8,
+              "states_processed": 24,
+              "transition_attempts": 72,
+              "accepted_updates": 44,
+              "layers_completed": 4,
+              "cap_rejected_transitions": 28,
+              "final_wrong_syndrome_states": 21
+            }
+          },
+          {
+            "representative_label": 28,
+            "orbit_size": 8,
+            "denominator_order": 697,
+            "baseline_scaled": 138,
+            "cost_cap": 1256,
+            "target_syndrome": 249,
+            "theta_one_fiber": [
+              0,
+              0,
+              0
+            ],
+            "peak_states": 21,
+            "state_bound": 2091,
+            "work": {
+              "coordinate_options_considered": 20,
+              "coordinate_options_rejected": 8,
+              "states_processed": 21,
+              "transition_attempts": 63,
+              "accepted_updates": 41,
+              "layers_completed": 4,
+              "cap_rejected_transitions": 22,
+              "final_wrong_syndrome_states": 21
+            }
+          },
+          {
+            "representative_label": 29,
+            "orbit_size": 8,
+            "denominator_order": 697,
+            "baseline_scaled": 170,
+            "cost_cap": 1224,
+            "target_syndrome": 153,
+            "theta_one_fiber": [
+              0,
+              0,
+              0
+            ],
+            "peak_states": 21,
+            "state_bound": 2091,
+            "work": {
+              "coordinate_options_considered": 20,
+              "coordinate_options_rejected": 9,
+              "states_processed": 24,
+              "transition_attempts": 69,
+              "accepted_updates": 44,
+              "layers_completed": 4,
+              "cap_rejected_transitions": 25,
+              "final_wrong_syndrome_states": 21
+            }
+          },
+          {
+            "representative_label": 30,
+            "orbit_size": 8,
+            "denominator_order": 697,
+            "baseline_scaled": 281,
+            "cost_cap": 1113,
+            "target_syndrome": 53,
+            "theta_one_fiber": [
+              0,
+              0,
+              0
+            ],
+            "peak_states": 22,
+            "state_bound": 2091,
+            "work": {
+              "coordinate_options_considered": 20,
+              "coordinate_options_rejected": 10,
+              "states_processed": 21,
+              "transition_attempts": 49,
+              "accepted_updates": 42,
+              "layers_completed": 4,
+              "cap_rejected_transitions": 7,
+              "final_wrong_syndrome_states": 22
+            }
+          },
+          {
+            "representative_label": 32,
+            "orbit_size": 8,
+            "denominator_order": 697,
+            "baseline_scaled": 262,
+            "cost_cap": 1132,
+            "target_syndrome": 175,
+            "theta_one_fiber": [
+              0,
+              0,
+              0
+            ],
+            "peak_states": 20,
+            "state_bound": 2091,
+            "work": {
+              "coordinate_options_considered": 20,
+              "coordinate_options_rejected": 10,
+              "states_processed": 22,
+              "transition_attempts": 48,
+              "accepted_updates": 41,
+              "layers_completed": 4,
+              "cap_rejected_transitions": 7,
+              "final_wrong_syndrome_states": 20
+            }
+          },
+          {
+            "representative_label": 33,
+            "orbit_size": 8,
+            "denominator_order": 697,
+            "baseline_scaled": 154,
+            "cost_cap": 1240,
+            "target_syndrome": 458,
+            "theta_one_fiber": [
+              0,
+              0,
+              0
+            ],
+            "peak_states": 19,
+            "state_bound": 2091,
+            "work": {
+              "coordinate_options_considered": 20,
+              "coordinate_options_rejected": 9,
+              "states_processed": 21,
+              "transition_attempts": 60,
+              "accepted_updates": 39,
+              "layers_completed": 4,
+              "cap_rejected_transitions": 21,
+              "final_wrong_syndrome_states": 19
+            }
+          },
+          {
+            "representative_label": 34,
+            "orbit_size": 8,
+            "denominator_order": 41,
+            "baseline_scaled": 13,
+            "cost_cap": 69,
+            "target_syndrome": 676,
+            "theta_one_fiber": [
+              0,
+              0,
+              0
+            ],
+            "peak_states": 21,
+            "state_bound": 2091,
+            "work": {
+              "coordinate_options_considered": 20,
+              "coordinate_options_rejected": 9,
+              "states_processed": 21,
+              "transition_attempts": 57,
+              "accepted_updates": 41,
+              "layers_completed": 4,
+              "cap_rejected_transitions": 16,
+              "final_wrong_syndrome_states": 21
+            }
+          },
+          {
+            "representative_label": 36,
+            "orbit_size": 8,
+            "denominator_order": 697,
+            "baseline_scaled": 324,
+            "cost_cap": 1070,
+            "target_syndrome": 485,
+            "theta_one_fiber": [
+              0,
+              0,
+              0
+            ],
+            "peak_states": 20,
+            "state_bound": 2091,
+            "work": {
+              "coordinate_options_considered": 20,
+              "coordinate_options_rejected": 10,
+              "states_processed": 22,
+              "transition_attempts": 57,
+              "accepted_updates": 41,
+              "layers_completed": 4,
+              "cap_rejected_transitions": 16,
+              "final_wrong_syndrome_states": 20
+            }
+          },
+          {
+            "representative_label": 37,
+            "orbit_size": 8,
+            "denominator_order": 697,
+            "baseline_scaled": 135,
+            "cost_cap": 1259,
+            "target_syndrome": 385,
+            "theta_one_fiber": [
+              0,
+              0,
+              0
+            ],
+            "peak_states": 21,
+            "state_bound": 2091,
+            "work": {
+              "coordinate_options_considered": 20,
+              "coordinate_options_rejected": 8,
+              "states_processed": 23,
+              "transition_attempts": 69,
+              "accepted_updates": 43,
+              "layers_completed": 4,
+              "cap_rejected_transitions": 26,
+              "final_wrong_syndrome_states": 21
+            }
+          },
+          {
+            "representative_label": 39,
+            "orbit_size": 8,
+            "denominator_order": 697,
+            "baseline_scaled": 211,
+            "cost_cap": 1183,
+            "target_syndrome": 508,
+            "theta_one_fiber": [
+              0,
+              0,
+              0
+            ],
+            "peak_states": 21,
+            "state_bound": 2091,
+            "work": {
+              "coordinate_options_considered": 20,
+              "coordinate_options_rejected": 9,
+              "states_processed": 23,
+              "transition_attempts": 57,
+              "accepted_updates": 43,
+              "layers_completed": 4,
+              "cap_rejected_transitions": 14,
+              "final_wrong_syndrome_states": 21
+            }
+          },
+          {
+            "representative_label": 41,
+            "orbit_size": 8,
+            "denominator_order": 17,
+            "baseline_scaled": 5,
+            "cost_cap": 29,
+            "target_syndrome": 311,
+            "theta_one_fiber": [
+              0,
+              0,
+              0
+            ],
+            "peak_states": 22,
+            "state_bound": 2091,
+            "work": {
+              "coordinate_options_considered": 20,
+              "coordinate_options_rejected": 9,
+              "states_processed": 21,
+              "transition_attempts": 52,
+              "accepted_updates": 42,
+              "layers_completed": 4,
+              "cap_rejected_transitions": 10,
+              "final_wrong_syndrome_states": 22
+            }
+          },
+          {
+            "representative_label": 42,
+            "orbit_size": 8,
+            "denominator_order": 697,
+            "baseline_scaled": 62,
+            "cost_cap": 1332,
+            "target_syndrome": 216,
+            "theta_one_fiber": [
+              0,
+              0,
+              0
+            ],
+            "peak_states": 20,
+            "state_bound": 2091,
+            "work": {
+              "coordinate_options_considered": 20,
+              "coordinate_options_rejected": 8,
+              "states_processed": 24,
+              "transition_attempts": 72,
+              "accepted_updates": 43,
+              "layers_completed": 4,
+              "cap_rejected_transitions": 29,
+              "final_wrong_syndrome_states": 20
+            }
+          },
+          {
+            "representative_label": 43,
+            "orbit_size": 8,
+            "denominator_order": 697,
+            "baseline_scaled": 319,
+            "cost_cap": 1075,
+            "target_syndrome": 434,
+            "theta_one_fiber": [
+              0,
+              0,
+              0
+            ],
+            "peak_states": 20,
+            "state_bound": 2091,
+            "work": {
+              "coordinate_options_considered": 20,
+              "coordinate_options_rejected": 11,
+              "states_processed": 21,
+              "transition_attempts": 43,
+              "accepted_updates": 40,
+              "layers_completed": 4,
+              "cap_rejected_transitions": 3,
+              "final_wrong_syndrome_states": 20
+            }
+          },
+          {
+            "representative_label": 44,
+            "orbit_size": 8,
+            "denominator_order": 697,
+            "baseline_scaled": 81,
+            "cost_cap": 1313,
+            "target_syndrome": 20,
+            "theta_one_fiber": [
+              0,
+              0,
+              0
+            ],
+            "peak_states": 21,
+            "state_bound": 2091,
+            "work": {
+              "coordinate_options_considered": 20,
+              "coordinate_options_rejected": 8,
+              "states_processed": 24,
+              "transition_attempts": 72,
+              "accepted_updates": 44,
+              "layers_completed": 4,
+              "cap_rejected_transitions": 28,
+              "final_wrong_syndrome_states": 21
+            }
+          },
+          {
+            "representative_label": 47,
+            "orbit_size": 8,
+            "denominator_order": 697,
+            "baseline_scaled": 291,
+            "cost_cap": 1103,
+            "target_syndrome": 42,
+            "theta_one_fiber": [
+              0,
+              0,
+              0
+            ],
+            "peak_states": 20,
+            "state_bound": 2091,
+            "work": {
+              "coordinate_options_considered": 20,
+              "coordinate_options_rejected": 10,
+              "states_processed": 22,
+              "transition_attempts": 57,
+              "accepted_updates": 41,
+              "layers_completed": 4,
+              "cap_rejected_transitions": 16,
+              "final_wrong_syndrome_states": 20
+            }
+          },
+          {
+            "representative_label": 49,
+            "orbit_size": 8,
+            "denominator_order": 697,
+            "baseline_scaled": 162,
+            "cost_cap": 1232,
+            "target_syndrome": 548,
+            "theta_one_fiber": [
+              0,
+              0,
+              0
+            ],
+            "peak_states": 21,
+            "state_bound": 2091,
+            "work": {
+              "coordinate_options_considered": 20,
+              "coordinate_options_rejected": 9,
+              "states_processed": 24,
+              "transition_attempts": 65,
+              "accepted_updates": 44,
+              "layers_completed": 4,
+              "cap_rejected_transitions": 21,
+              "final_wrong_syndrome_states": 21
+            }
+          },
+          {
+            "representative_label": 50,
+            "orbit_size": 8,
+            "denominator_order": 697,
+            "baseline_scaled": 338,
+            "cost_cap": 1056,
+            "target_syndrome": 70,
+            "theta_one_fiber": [
+              0,
+              0,
+              0
+            ],
+            "peak_states": 20,
+            "state_bound": 2091,
+            "work": {
+              "coordinate_options_considered": 20,
+              "coordinate_options_rejected": 10,
+              "states_processed": 20,
+              "transition_attempts": 47,
+              "accepted_updates": 39,
+              "layers_completed": 4,
+              "cap_rejected_transitions": 8,
+              "final_wrong_syndrome_states": 20
+            }
+          },
+          {
+            "representative_label": 53,
+            "orbit_size": 8,
+            "denominator_order": 697,
+            "baseline_scaled": 151,
+            "cost_cap": 1243,
+            "target_syndrome": 475,
+            "theta_one_fiber": [
+              0,
+              0,
+              0
+            ],
+            "peak_states": 21,
+            "state_bound": 2091,
+            "work": {
+              "coordinate_options_considered": 20,
+              "coordinate_options_rejected": 8,
+              "states_processed": 24,
+              "transition_attempts": 72,
+              "accepted_updates": 44,
+              "layers_completed": 4,
+              "cap_rejected_transitions": 28,
+              "final_wrong_syndrome_states": 21
+            }
+          },
+          {
+            "representative_label": 54,
+            "orbit_size": 8,
+            "denominator_order": 697,
+            "baseline_scaled": 221,
+            "cost_cap": 1173,
+            "target_syndrome": 374,
+            "theta_one_fiber": [
+              0,
+              0,
+              0
+            ],
+            "peak_states": 21,
+            "state_bound": 2091,
+            "work": {
+              "coordinate_options_considered": 20,
+              "coordinate_options_rejected": 9,
+              "states_processed": 22,
+              "transition_attempts": 63,
+              "accepted_updates": 42,
+              "layers_completed": 4,
+              "cap_rejected_transitions": 21,
+              "final_wrong_syndrome_states": 21
+            }
+          },
+          {
+            "representative_label": 56,
+            "orbit_size": 8,
+            "denominator_order": 697,
+            "baseline_scaled": 173,
+            "cost_cap": 1221,
+            "target_syndrome": 497,
+            "theta_one_fiber": [
+              0,
+              0,
+              0
+            ],
+            "peak_states": 23,
+            "state_bound": 2091,
+            "work": {
+              "coordinate_options_considered": 20,
+              "coordinate_options_rejected": 8,
+              "states_processed": 25,
+              "transition_attempts": 75,
+              "accepted_updates": 47,
+              "layers_completed": 4,
+              "cap_rejected_transitions": 28,
+              "final_wrong_syndrome_states": 23
+            }
+          },
+          {
+            "representative_label": 57,
+            "orbit_size": 8,
+            "denominator_order": 697,
+            "baseline_scaled": 243,
+            "cost_cap": 1151,
+            "target_syndrome": 83,
+            "theta_one_fiber": [
+              0,
+              0,
+              0
+            ],
+            "peak_states": 21,
+            "state_bound": 2091,
+            "work": {
+              "coordinate_options_considered": 20,
+              "coordinate_options_rejected": 9,
+              "states_processed": 20,
+              "transition_attempts": 57,
+              "accepted_updates": 40,
+              "layers_completed": 4,
+              "cap_rejected_transitions": 17,
+              "final_wrong_syndrome_states": 21
+            }
+          },
+          {
+            "representative_label": 58,
+            "orbit_size": 8,
+            "denominator_order": 697,
+            "baseline_scaled": 186,
+            "cost_cap": 1208,
+            "target_syndrome": 301,
+            "theta_one_fiber": [
+              0,
+              0,
+              0
+            ],
+            "peak_states": 20,
+            "state_bound": 2091,
+            "work": {
+              "coordinate_options_considered": 20,
+              "coordinate_options_rejected": 9,
+              "states_processed": 22,
+              "transition_attempts": 60,
+              "accepted_updates": 41,
+              "layers_completed": 4,
+              "cap_rejected_transitions": 19,
+              "final_wrong_syndrome_states": 20
+            }
+          },
+          {
+            "representative_label": 63,
+            "orbit_size": 8,
+            "denominator_order": 697,
+            "baseline_scaled": 173,
+            "cost_cap": 1221,
+            "target_syndrome": 132,
+            "theta_one_fiber": [
+              0,
+              0,
+              0
+            ],
+            "peak_states": 20,
+            "state_bound": 2091,
+            "work": {
+              "coordinate_options_considered": 20,
+              "coordinate_options_rejected": 9,
+              "states_processed": 22,
+              "transition_attempts": 55,
+              "accepted_updates": 41,
+              "layers_completed": 4,
+              "cap_rejected_transitions": 14,
+              "final_wrong_syndrome_states": 20
+            }
+          },
+          {
+            "representative_label": 64,
+            "orbit_size": 8,
+            "denominator_order": 697,
+            "baseline_scaled": 227,
+            "cost_cap": 1167,
+            "target_syndrome": 415,
+            "theta_one_fiber": [
+              0,
+              0,
+              0
+            ],
+            "peak_states": 20,
+            "state_bound": 2091,
+            "work": {
+              "coordinate_options_considered": 20,
+              "coordinate_options_rejected": 9,
+              "states_processed": 22,
+              "transition_attempts": 63,
+              "accepted_updates": 41,
+              "layers_completed": 4,
+              "cap_rejected_transitions": 22,
+              "final_wrong_syndrome_states": 20
+            }
+          },
+          {
+            "representative_label": 65,
+            "orbit_size": 8,
+            "denominator_order": 697,
+            "baseline_scaled": 124,
+            "cost_cap": 1270,
+            "target_syndrome": 633,
+            "theta_one_fiber": [
+              0,
+              0,
+              1
+            ],
+            "peak_states": 21,
+            "state_bound": 2091,
+            "work": {
+              "coordinate_options_considered": 20,
+              "coordinate_options_rejected": 8,
+              "states_processed": 22,
+              "transition_attempts": 66,
+              "accepted_updates": 42,
+              "layers_completed": 4,
+              "cap_rejected_transitions": 24,
+              "final_wrong_syndrome_states": 20,
+              "final_target_states": 1
+            }
+          },
+          {
+            "representative_label": 66,
+            "orbit_size": 8,
+            "denominator_order": 697,
+            "baseline_scaled": 97,
+            "cost_cap": 1297,
+            "target_syndrome": 538,
+            "theta_one_fiber": [
+              0,
+              0,
+              0
+            ],
+            "peak_states": 20,
+            "state_bound": 2091,
+            "work": {
+              "coordinate_options_considered": 20,
+              "coordinate_options_rejected": 8,
+              "states_processed": 22,
+              "transition_attempts": 66,
+              "accepted_updates": 41,
+              "layers_completed": 4,
+              "cap_rejected_transitions": 25,
+              "final_wrong_syndrome_states": 20
+            }
+          },
+          {
+            "representative_label": 67,
+            "orbit_size": 8,
+            "denominator_order": 697,
+            "baseline_scaled": 230,
+            "cost_cap": 1164,
+            "target_syndrome": 59,
+            "theta_one_fiber": [
+              0,
+              0,
+              0
+            ],
+            "peak_states": 19,
+            "state_bound": 2091,
+            "work": {
+              "coordinate_options_considered": 20,
+              "coordinate_options_rejected": 10,
+              "states_processed": 21,
+              "transition_attempts": 54,
+              "accepted_updates": 39,
+              "layers_completed": 4,
+              "cap_rejected_transitions": 15,
+              "final_wrong_syndrome_states": 19
+            }
+          },
+          {
+            "representative_label": 68,
+            "orbit_size": 8,
+            "denominator_order": 41,
+            "baseline_scaled": 10,
+            "cost_cap": 72,
+            "target_syndrome": 342,
+            "theta_one_fiber": [
+              0,
+              0,
+              0
+            ],
+            "peak_states": 21,
+            "state_bound": 2091,
+            "work": {
+              "coordinate_options_considered": 20,
+              "coordinate_options_rejected": 8,
+              "states_processed": 23,
+              "transition_attempts": 69,
+              "accepted_updates": 43,
+              "layers_completed": 4,
+              "cap_rejected_transitions": 26,
+              "final_wrong_syndrome_states": 21
+            }
+          },
+          {
+            "representative_label": 73,
+            "orbit_size": 8,
+            "denominator_order": 697,
+            "baseline_scaled": 151,
+            "cost_cap": 1243,
+            "target_syndrome": 173,
+            "theta_one_fiber": [
+              0,
+              0,
+              0
+            ],
+            "peak_states": 20,
+            "state_bound": 2091,
+            "work": {
+              "coordinate_options_considered": 20,
+              "coordinate_options_rejected": 9,
+              "states_processed": 22,
+              "transition_attempts": 60,
+              "accepted_updates": 41,
+              "layers_completed": 4,
+              "cap_rejected_transitions": 19,
+              "final_wrong_syndrome_states": 20
+            }
+          },
+          {
+            "representative_label": 74,
+            "orbit_size": 8,
+            "denominator_order": 697,
+            "baseline_scaled": 238,
+            "cost_cap": 1156,
+            "target_syndrome": 391,
+            "theta_one_fiber": [
+              0,
+              0,
+              0
+            ],
+            "peak_states": 21,
+            "state_bound": 2091,
+            "work": {
+              "coordinate_options_considered": 20,
+              "coordinate_options_rejected": 10,
+              "states_processed": 22,
+              "transition_attempts": 51,
+              "accepted_updates": 42,
+              "layers_completed": 4,
+              "cap_rejected_transitions": 9,
+              "final_wrong_syndrome_states": 21
+            }
+          },
+          {
+            "representative_label": 75,
+            "orbit_size": 8,
+            "denominator_order": 697,
+            "baseline_scaled": 162,
+            "cost_cap": 1232,
+            "target_syndrome": 674,
+            "theta_one_fiber": [
+              0,
+              0,
+              0
+            ],
+            "peak_states": 20,
+            "state_bound": 2091,
+            "work": {
+              "coordinate_options_considered": 20,
+              "coordinate_options_rejected": 8,
+              "states_processed": 24,
+              "transition_attempts": 72,
+              "accepted_updates": 43,
+              "layers_completed": 4,
+              "cap_rejected_transitions": 29,
+              "final_wrong_syndrome_states": 20
+            }
+          },
+          {
+            "representative_label": 77,
+            "orbit_size": 8,
+            "denominator_order": 697,
+            "baseline_scaled": 186,
+            "cost_cap": 1208,
+            "target_syndrome": 100,
+            "theta_one_fiber": [
+              0,
+              0,
+              0
+            ],
+            "peak_states": 21,
+            "state_bound": 2091,
+            "work": {
+              "coordinate_options_considered": 20,
+              "coordinate_options_rejected": 8,
+              "states_processed": 23,
+              "transition_attempts": 69,
+              "accepted_updates": 43,
+              "layers_completed": 4,
+              "cap_rejected_transitions": 26,
+              "final_wrong_syndrome_states": 21
+            }
+          },
+          {
+            "representative_label": 78,
+            "orbit_size": 8,
+            "denominator_order": 697,
+            "baseline_scaled": 194,
+            "cost_cap": 1200,
+            "target_syndrome": 696,
+            "theta_one_fiber": [
+              0,
+              1,
+              0
+            ],
+            "peak_states": 21,
+            "state_bound": 2091,
+            "work": {
+              "coordinate_options_considered": 20,
+              "coordinate_options_rejected": 9,
+              "states_processed": 22,
+              "transition_attempts": 63,
+              "accepted_updates": 42,
+              "layers_completed": 4,
+              "cap_rejected_transitions": 21,
+              "final_wrong_syndrome_states": 20,
+              "final_target_states": 1
+            }
+          },
+          {
+            "representative_label": 84,
+            "orbit_size": 8,
+            "denominator_order": 697,
+            "baseline_scaled": 248,
+            "cost_cap": 1146,
+            "target_syndrome": 432,
+            "theta_one_fiber": [
+              0,
+              0,
+              0
+            ],
+            "peak_states": 20,
+            "state_bound": 2091,
+            "work": {
+              "coordinate_options_considered": 20,
+              "coordinate_options_rejected": 10,
+              "states_processed": 21,
+              "transition_attempts": 54,
+              "accepted_updates": 40,
+              "layers_completed": 4,
+              "cap_rejected_transitions": 14,
+              "final_wrong_syndrome_states": 20
+            }
+          },
+          {
+            "representative_label": 87,
+            "orbit_size": 8,
+            "denominator_order": 697,
+            "baseline_scaled": 92,
+            "cost_cap": 1302,
+            "target_syndrome": 454,
+            "theta_one_fiber": [
+              0,
+              0,
+              0
+            ],
+            "peak_states": 18,
+            "state_bound": 2091,
+            "work": {
+              "coordinate_options_considered": 20,
+              "coordinate_options_rejected": 8,
+              "states_processed": 22,
+              "transition_attempts": 66,
+              "accepted_updates": 39,
+              "layers_completed": 4,
+              "cap_rejected_transitions": 27,
+              "final_wrong_syndrome_states": 18
+            }
+          },
+          {
+            "representative_label": 88,
+            "orbit_size": 8,
+            "denominator_order": 697,
+            "baseline_scaled": 324,
+            "cost_cap": 1070,
+            "target_syndrome": 40,
+            "theta_one_fiber": [
+              0,
+              0,
+              0
+            ],
+            "peak_states": 18,
+            "state_bound": 2091,
+            "work": {
+              "coordinate_options_considered": 20,
+              "coordinate_options_rejected": 11,
+              "states_processed": 20,
+              "transition_attempts": 41,
+              "accepted_updates": 37,
+              "layers_completed": 4,
+              "cap_rejected_transitions": 4,
+              "final_wrong_syndrome_states": 18
+            }
+          },
+          {
+            "representative_label": 95,
+            "orbit_size": 8,
+            "denominator_order": 697,
+            "baseline_scaled": 354,
+            "cost_cap": 1040,
+            "target_syndrome": 372,
+            "theta_one_fiber": [
+              0,
+              0,
+              0
+            ],
+            "peak_states": 23,
+            "state_bound": 2091,
+            "work": {
+              "coordinate_options_considered": 20,
+              "coordinate_options_rejected": 10,
+              "states_processed": 22,
+              "transition_attempts": 57,
+              "accepted_updates": 44,
+              "layers_completed": 4,
+              "cap_rejected_transitions": 13,
+              "final_wrong_syndrome_states": 23
+            }
+          },
+          {
+            "representative_label": 98,
+            "orbit_size": 8,
+            "denominator_order": 697,
+            "baseline_scaled": 157,
+            "cost_cap": 1237,
+            "target_syndrome": 16,
+            "theta_one_fiber": [
+              0,
+              0,
+              0
+            ],
+            "peak_states": 20,
+            "state_bound": 2091,
+            "work": {
+              "coordinate_options_considered": 20,
+              "coordinate_options_rejected": 9,
+              "states_processed": 22,
+              "transition_attempts": 63,
+              "accepted_updates": 41,
+              "layers_completed": 4,
+              "cap_rejected_transitions": 22,
+              "final_wrong_syndrome_states": 20
+            }
+          },
+          {
+            "representative_label": 99,
+            "orbit_size": 8,
+            "denominator_order": 697,
+            "baseline_scaled": 259,
+            "cost_cap": 1135,
+            "target_syndrome": 299,
+            "theta_one_fiber": [
+              0,
+              0,
+              0
+            ],
+            "peak_states": 19,
+            "state_bound": 2091,
+            "work": {
+              "coordinate_options_considered": 20,
+              "coordinate_options_rejected": 9,
+              "states_processed": 21,
+              "transition_attempts": 52,
+              "accepted_updates": 39,
+              "layers_completed": 4,
+              "cap_rejected_transitions": 13,
+              "final_wrong_syndrome_states": 19
+            }
+          },
+          {
+            "representative_label": 101,
+            "orbit_size": 8,
+            "denominator_order": 697,
+            "baseline_scaled": 275,
+            "cost_cap": 1119,
+            "target_syndrome": 422,
+            "theta_one_fiber": [
+              0,
+              0,
+              0
+            ],
+            "peak_states": 20,
+            "state_bound": 2091,
+            "work": {
+              "coordinate_options_considered": 20,
+              "coordinate_options_rejected": 9,
+              "states_processed": 20,
+              "transition_attempts": 50,
+              "accepted_updates": 39,
+              "layers_completed": 4,
+              "cap_rejected_transitions": 11,
+              "final_wrong_syndrome_states": 20
+            }
+          },
+          {
+            "representative_label": 106,
+            "orbit_size": 8,
+            "denominator_order": 697,
+            "baseline_scaled": 278,
+            "cost_cap": 1116,
+            "target_syndrome": 248,
+            "theta_one_fiber": [
+              0,
+              0,
+              0
+            ],
+            "peak_states": 20,
+            "state_bound": 2091,
+            "work": {
+              "coordinate_options_considered": 20,
+              "coordinate_options_rejected": 9,
+              "states_processed": 22,
+              "transition_attempts": 60,
+              "accepted_updates": 41,
+              "layers_completed": 4,
+              "cap_rejected_transitions": 19,
+              "final_wrong_syndrome_states": 20
+            }
+          },
+          {
+            "representative_label": 108,
+            "orbit_size": 8,
+            "denominator_order": 697,
+            "baseline_scaled": 291,
+            "cost_cap": 1103,
+            "target_syndrome": 57,
+            "theta_one_fiber": [
+              0,
+              0,
+              0
+            ],
+            "peak_states": 18,
+            "state_bound": 2091,
+            "work": {
+              "coordinate_options_considered": 20,
+              "coordinate_options_rejected": 11,
+              "states_processed": 19,
+              "transition_attempts": 39,
+              "accepted_updates": 36,
+              "layers_completed": 4,
+              "cap_rejected_transitions": 3,
+              "final_wrong_syndrome_states": 18
+            }
+          },
+          {
+            "representative_label": 112,
+            "orbit_size": 8,
+            "denominator_order": 697,
+            "baseline_scaled": 357,
+            "cost_cap": 1037,
+            "target_syndrome": 680,
+            "theta_one_fiber": [
+              0,
+              0,
+              0
+            ],
+            "peak_states": 19,
+            "state_bound": 2091,
+            "work": {
+              "coordinate_options_considered": 20,
+              "coordinate_options_rejected": 11,
+              "states_processed": 20,
+              "transition_attempts": 41,
+              "accepted_updates": 38,
+              "layers_completed": 4,
+              "cap_rejected_transitions": 3,
+              "final_wrong_syndrome_states": 19
+            }
+          },
+          {
+            "representative_label": 115,
+            "orbit_size": 8,
+            "denominator_order": 697,
+            "baseline_scaled": 214,
+            "cost_cap": 1180,
+            "target_syndrome": 6,
+            "theta_one_fiber": [
+              0,
+              0,
+              0
+            ],
+            "peak_states": 21,
+            "state_bound": 2091,
+            "work": {
+              "coordinate_options_considered": 20,
+              "coordinate_options_rejected": 9,
+              "states_processed": 23,
+              "transition_attempts": 62,
+              "accepted_updates": 43,
+              "layers_completed": 4,
+              "cap_rejected_transitions": 19,
+              "final_wrong_syndrome_states": 21
+            }
+          },
+          {
+            "representative_label": 119,
+            "orbit_size": 8,
+            "denominator_order": 41,
+            "baseline_scaled": 26,
+            "cost_cap": 56,
+            "target_syndrome": 316,
+            "theta_one_fiber": [
+              0,
+              0,
+              0
+            ],
+            "peak_states": 18,
+            "state_bound": 2091,
+            "work": {
+              "coordinate_options_considered": 20,
+              "coordinate_options_rejected": 11,
+              "states_processed": 20,
+              "transition_attempts": 41,
+              "accepted_updates": 37,
+              "layers_completed": 4,
+              "cap_rejected_transitions": 4,
+              "final_wrong_syndrome_states": 18
+            }
+          },
+          {
+            "representative_label": 123,
+            "orbit_size": 8,
+            "denominator_order": 17,
+            "baseline_scaled": 7,
+            "cost_cap": 27,
+            "target_syndrome": 620,
+            "theta_one_fiber": [
+              0,
+              0,
+              0
+            ],
+            "peak_states": 19,
+            "state_bound": 2091,
+            "work": {
+              "coordinate_options_considered": 20,
+              "coordinate_options_rejected": 10,
+              "states_processed": 19,
+              "transition_attempts": 44,
+              "accepted_updates": 37,
+              "layers_completed": 4,
+              "cap_rejected_transitions": 7,
+              "final_wrong_syndrome_states": 19
+            }
+          },
+          {
+            "representative_label": 125,
+            "orbit_size": 8,
+            "denominator_order": 697,
+            "baseline_scaled": 157,
+            "cost_cap": 1237,
+            "target_syndrome": 46,
+            "theta_one_fiber": [
+              0,
+              0,
+              0
+            ],
+            "peak_states": 20,
+            "state_bound": 2091,
+            "work": {
+              "coordinate_options_considered": 20,
+              "coordinate_options_rejected": 8,
+              "states_processed": 21,
+              "transition_attempts": 63,
+              "accepted_updates": 40,
+              "layers_completed": 4,
+              "cap_rejected_transitions": 23,
+              "final_wrong_syndrome_states": 20
+            }
+          },
+          {
+            "representative_label": 126,
+            "orbit_size": 8,
+            "denominator_order": 697,
+            "baseline_scaled": 302,
+            "cost_cap": 1092,
+            "target_syndrome": 643,
+            "theta_one_fiber": [
+              0,
+              0,
+              0
+            ],
+            "peak_states": 20,
+            "state_bound": 2091,
+            "work": {
+              "coordinate_options_considered": 20,
+              "coordinate_options_rejected": 10,
+              "states_processed": 20,
+              "transition_attempts": 51,
+              "accepted_updates": 39,
+              "layers_completed": 4,
+              "cap_rejected_transitions": 12,
+              "final_wrong_syndrome_states": 20
+            }
+          },
+          {
+            "representative_label": 130,
+            "orbit_size": 8,
+            "denominator_order": 697,
+            "baseline_scaled": 402,
+            "cost_cap": 992,
+            "target_syndrome": 256,
+            "theta_one_fiber": [
+              0,
+              0,
+              0
+            ],
+            "peak_states": 18,
+            "state_bound": 2091,
+            "work": {
+              "coordinate_options_considered": 20,
+              "coordinate_options_rejected": 11,
+              "states_processed": 19,
+              "transition_attempts": 39,
+              "accepted_updates": 36,
+              "layers_completed": 4,
+              "cap_rejected_transitions": 3,
+              "final_wrong_syndrome_states": 18
+            }
+          },
+          {
+            "representative_label": 132,
+            "orbit_size": 8,
+            "denominator_order": 697,
+            "baseline_scaled": 341,
+            "cost_cap": 1053,
+            "target_syndrome": 378,
+            "theta_one_fiber": [
+              0,
+              0,
+              1
+            ],
+            "peak_states": 19,
+            "state_bound": 2091,
+            "work": {
+              "coordinate_options_considered": 20,
+              "coordinate_options_rejected": 10,
+              "states_processed": 20,
+              "transition_attempts": 44,
+              "accepted_updates": 38,
+              "layers_completed": 4,
+              "cap_rejected_transitions": 6,
+              "final_wrong_syndrome_states": 18,
+              "final_target_states": 1
+            }
+          },
+          {
+            "representative_label": 136,
+            "orbit_size": 8,
+            "denominator_order": 41,
+            "baseline_scaled": 14,
+            "cost_cap": 68,
+            "target_syndrome": 305,
+            "theta_one_fiber": [
+              0,
+              0,
+              0
+            ],
+            "peak_states": 20,
+            "state_bound": 2091,
+            "work": {
+              "coordinate_options_considered": 20,
+              "coordinate_options_rejected": 9,
+              "states_processed": 22,
+              "transition_attempts": 63,
+              "accepted_updates": 41,
+              "layers_completed": 4,
+              "cap_rejected_transitions": 22,
+              "final_wrong_syndrome_states": 20
+            }
+          },
+          {
+            "representative_label": 137,
+            "orbit_size": 8,
+            "denominator_order": 697,
+            "baseline_scaled": 205,
+            "cost_cap": 1189,
+            "target_syndrome": 205,
+            "theta_one_fiber": [
+              0,
+              0,
+              0
+            ],
+            "peak_states": 19,
+            "state_bound": 2091,
+            "work": {
+              "coordinate_options_considered": 20,
+              "coordinate_options_rejected": 8,
+              "states_processed": 21,
+              "transition_attempts": 63,
+              "accepted_updates": 39,
+              "layers_completed": 4,
+              "cap_rejected_transitions": 24,
+              "final_wrong_syndrome_states": 19
+            }
+          },
+          {
+            "representative_label": 139,
+            "orbit_size": 8,
+            "denominator_order": 697,
+            "baseline_scaled": 287,
+            "cost_cap": 1107,
+            "target_syndrome": 328,
+            "theta_one_fiber": [
+              0,
+              0,
+              0
+            ],
+            "peak_states": 18,
+            "state_bound": 2091,
+            "work": {
+              "coordinate_options_considered": 20,
+              "coordinate_options_rejected": 10,
+              "states_processed": 20,
+              "transition_attempts": 44,
+              "accepted_updates": 37,
+              "layers_completed": 4,
+              "cap_rejected_transitions": 7,
+              "final_wrong_syndrome_states": 18
+            }
+          },
+          {
+            "representative_label": 143,
+            "orbit_size": 8,
+            "denominator_order": 697,
+            "baseline_scaled": 430,
+            "cost_cap": 964,
+            "target_syndrome": 637,
+            "theta_one_fiber": [
+              0,
+              0,
+              0
+            ],
+            "peak_states": 16,
+            "state_bound": 2091,
+            "work": {
+              "coordinate_options_considered": 20,
+              "coordinate_options_rejected": 12,
+              "states_processed": 15,
+              "transition_attempts": 30,
+              "accepted_updates": 30,
+              "layers_completed": 4,
+              "final_wrong_syndrome_states": 16
+            }
+          },
+          {
+            "representative_label": 147,
+            "orbit_size": 8,
+            "denominator_order": 697,
+            "baseline_scaled": 230,
+            "cost_cap": 1164,
+            "target_syndrome": 245,
+            "theta_one_fiber": [
+              0,
+              0,
+              0
+            ],
+            "peak_states": 20,
+            "state_bound": 2091,
+            "work": {
+              "coordinate_options_considered": 20,
+              "coordinate_options_rejected": 9,
+              "states_processed": 21,
+              "transition_attempts": 60,
+              "accepted_updates": 40,
+              "layers_completed": 4,
+              "cap_rejected_transitions": 20,
+              "final_wrong_syndrome_states": 20
+            }
+          },
+          {
+            "representative_label": 150,
+            "orbit_size": 8,
+            "denominator_order": 697,
+            "baseline_scaled": 398,
+            "cost_cap": 996,
+            "target_syndrome": 587,
+            "theta_one_fiber": [
+              0,
+              0,
+              0
+            ],
+            "peak_states": 16,
+            "state_bound": 2091,
+            "work": {
+              "coordinate_options_considered": 20,
+              "coordinate_options_rejected": 12,
+              "states_processed": 15,
+              "transition_attempts": 30,
+              "accepted_updates": 30,
+              "layers_completed": 4,
+              "final_wrong_syndrome_states": 16
+            }
+          },
+          {
+            "representative_label": 154,
+            "orbit_size": 8,
+            "denominator_order": 697,
+            "baseline_scaled": 390,
+            "cost_cap": 1004,
+            "target_syndrome": 577,
+            "theta_one_fiber": [
+              0,
+              0,
+              0
+            ],
+            "peak_states": 16,
+            "state_bound": 2091,
+            "work": {
+              "coordinate_options_considered": 20,
+              "coordinate_options_rejected": 12,
+              "states_processed": 15,
+              "transition_attempts": 30,
+              "accepted_updates": 30,
+              "layers_completed": 4,
+              "final_wrong_syndrome_states": 16
+            }
+          },
+          {
+            "representative_label": 161,
+            "orbit_size": 8,
+            "denominator_order": 697,
+            "baseline_scaled": 340,
+            "cost_cap": 1054,
+            "target_syndrome": 527,
+            "theta_one_fiber": [
+              0,
+              0,
+              0
+            ],
+            "peak_states": 17,
+            "state_bound": 2091,
+            "work": {
+              "coordinate_options_considered": 20,
+              "coordinate_options_rejected": 11,
+              "states_processed": 18,
+              "transition_attempts": 37,
+              "accepted_updates": 34,
+              "layers_completed": 4,
+              "cap_rejected_transitions": 3,
+              "final_wrong_syndrome_states": 17
+            }
+          },
+          {
+            "representative_label": 163,
+            "orbit_size": 8,
+            "denominator_order": 697,
+            "baseline_scaled": 319,
+            "cost_cap": 1075,
+            "target_syndrome": 649,
+            "theta_one_fiber": [
+              0,
+              0,
+              0
+            ],
+            "peak_states": 18,
+            "state_bound": 2091,
+            "work": {
+              "coordinate_options_considered": 20,
+              "coordinate_options_rejected": 10,
+              "states_processed": 20,
+              "transition_attempts": 44,
+              "accepted_updates": 37,
+              "layers_completed": 4,
+              "cap_rejected_transitions": 7,
+              "final_wrong_syndrome_states": 18
+            }
+          },
+          {
+            "representative_label": 174,
+            "orbit_size": 8,
+            "denominator_order": 697,
+            "baseline_scaled": 368,
+            "cost_cap": 1026,
+            "target_syndrome": 211,
+            "theta_one_fiber": [
+              0,
+              0,
+              0
+            ],
+            "peak_states": 16,
+            "state_bound": 2091,
+            "work": {
+              "coordinate_options_considered": 20,
+              "coordinate_options_rejected": 12,
+              "states_processed": 15,
+              "transition_attempts": 30,
+              "accepted_updates": 30,
+              "layers_completed": 4,
+              "final_wrong_syndrome_states": 16
+            }
+          },
+          {
+            "representative_label": 185,
+            "orbit_size": 8,
+            "denominator_order": 697,
+            "baseline_scaled": 310,
+            "cost_cap": 1084,
+            "target_syndrome": 151,
+            "theta_one_fiber": [
+              0,
+              0,
+              0
+            ],
+            "peak_states": 17,
+            "state_bound": 2091,
+            "work": {
+              "coordinate_options_considered": 20,
+              "coordinate_options_rejected": 11,
+              "states_processed": 18,
+              "transition_attempts": 37,
+              "accepted_updates": 34,
+              "layers_completed": 4,
+              "cap_rejected_transitions": 3,
+              "final_wrong_syndrome_states": 17
+            }
+          },
+          {
+            "representative_label": 250,
+            "orbit_size": 8,
+            "denominator_order": 697,
+            "baseline_scaled": 453,
+            "cost_cap": 941,
+            "target_syndrome": 93,
+            "theta_one_fiber": [
+              0,
+              0,
+              0
+            ],
+            "peak_states": 16,
+            "state_bound": 2091,
+            "work": {
+              "coordinate_options_considered": 20,
+              "coordinate_options_rejected": 12,
+              "states_processed": 15,
+              "transition_attempts": 30,
+              "accepted_updates": 30,
+              "layers_completed": 4,
+              "final_wrong_syndrome_states": 16
+            }
+          },
+          {
+            "representative_label": 274,
+            "orbit_size": 8,
+            "denominator_order": 697,
+            "baseline_scaled": 471,
+            "cost_cap": 923,
+            "target_syndrome": 414,
+            "theta_one_fiber": [
+              0,
+              0,
+              0
+            ],
+            "peak_states": 16,
+            "state_bound": 2091,
+            "work": {
+              "coordinate_options_considered": 20,
+              "coordinate_options_rejected": 12,
+              "states_processed": 15,
+              "transition_attempts": 30,
+              "accepted_updates": 30,
+              "layers_completed": 4,
+              "final_wrong_syndrome_states": 16
+            }
+          }
+        ]
+      },
+      "index_postcheck": true,
+      "status": "PASS",
+      "elapsed_seconds_including_postchecks": 0.01706420793198049
+    },
+    {
+      "name": "n4_two_pairs_p17",
+      "fixture_file": "tiny_fixtures.json",
+      "input_entry_max_bits": 9,
+      "input_denominator_bits": 5,
+      "result": {
+        "status": "complete",
+        "input_model": "rational coefficient basis; vectors are columns",
+        "n": 4,
+        "N": 289,
+        "cap": 2,
+        "theta": [
+          1,
+          8,
+          24
+        ],
+        "minimum": 1,
+        "minimum_witness": {
+          "numerator": [
+            -12,
+            0,
+            -12,
+            -1
+          ],
+          "denominator": 17,
+          "original_basis_coordinates": [
+            0,
+            0,
+            0,
+            -1
+          ],
+          "energy": 1,
+          "verified_original_basis_membership": true,
+          "verified_original_gram_energy": true
+        },
+        "witnesses_by_energy": {
+          "0": {
+            "numerator": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "denominator": 1,
+            "original_basis_coordinates": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "energy": 0,
+            "verified_original_basis_membership": true,
+            "verified_original_gram_energy": true
+          },
+          "1": {
+            "numerator": [
+              -12,
+              0,
+              -12,
+              -1
+            ],
+            "denominator": 17,
+            "original_basis_coordinates": [
+              0,
+              0,
+              0,
+              -1
+            ],
+            "energy": 1,
+            "verified_original_basis_membership": true,
+            "verified_original_gram_energy": true
+          },
+          "2": {
+            "numerator": [
+              1,
+              0,
+              1,
+              -24
+            ],
+            "denominator": 17,
+            "original_basis_coordinates": [
+              1,
+              1,
+              0,
+              -24
+            ],
+            "energy": 2,
+            "verified_original_basis_membership": true,
+            "verified_original_gram_energy": true
+          }
+        },
+        "X_hnf_diagonal": [
+          1,
+          1,
+          17,
+          17
+        ],
+        "Y_hnf_diagonal": [
+          17,
+          17,
+          1,
+          1
+        ],
+        "denominator_order_histogram": {
+          "1": 1,
+          "17": 288
+        },
+        "orbit_size_histogram": {
+          "1": 1,
+          "8": 36
+        },
+        "orbits_processed": 37,
+        "denominator_cosets": 289,
+        "peak_states": 33,
+        "state_bound": 867,
+        "work": {
+          "coordinate_options_considered": 740,
+          "coordinate_options_rejected": 344,
+          "states_processed": 786,
+          "transition_attempts": 2117,
+          "accepted_updates": 1513,
+          "layers_completed": 148,
+          "cap_rejected_transitions": 604,
+          "final_wrong_syndrome_states": 759,
+          "final_target_states": 5
+        },
+        "X_reduction_calls": 1193,
+        "Y_reduction_calls": 289,
+        "generator_permutations_acquired": 4,
+        "generator_permutation_entries": 1156,
+        "bounded_digit_permutation_entries": 5780,
+        "scalar_quotient_permutation_entries": 289,
+        "quotient_box_integer_entries": 2312,
+        "full_rank_column_hnf_calls": 4,
+        "validation": {
+          "integral_gram": true,
+          "gram_determinant_one": true,
+          "integral_scalar_rotation": true,
+          "odd_intersection_index": true,
+          "all_nonzero_scalar_orbits_free": true
+        },
+        "setup_seconds": 0.002145542064681649,
+        "permutation_seconds": 0.0020467080175876617,
+        "seconds": 0.006410042056813836,
+        "orbits": [
+          {
+            "representative_label": 0,
+            "orbit_size": 1,
+            "denominator_order": 1,
+            "baseline_scaled": 0,
+            "cost_cap": 2,
+            "target_syndrome": 0,
+            "theta_one_fiber": [
+              1,
+              0,
+              0
+            ],
+            "peak_states": 33,
+            "state_bound": 867,
+            "work": {
+              "coordinate_options_considered": 20,
+              "coordinate_options_rejected": 8,
+              "states_processed": 32,
+              "transition_attempts": 96,
+              "accepted_updates": 64,
+              "layers_completed": 4,
+              "cap_rejected_transitions": 32,
+              "final_wrong_syndrome_states": 32,
+              "final_target_states": 1
+            }
+          },
+          {
+            "representative_label": 1,
+            "orbit_size": 8,
+            "denominator_order": 17,
+            "baseline_scaled": 3,
+            "cost_cap": 31,
+            "target_syndrome": 272,
+            "theta_one_fiber": [
+              0,
+              0,
+              1
+            ],
+            "peak_states": 16,
+            "state_bound": 867,
+            "work": {
+              "coordinate_options_considered": 20,
+              "coordinate_options_rejected": 8,
+              "states_processed": 17,
+              "transition_attempts": 51,
+              "accepted_updates": 32,
+              "layers_completed": 4,
+              "cap_rejected_transitions": 19,
+              "final_wrong_syndrome_states": 15,
+              "final_target_states": 1
+            }
+          },
+          {
+            "representative_label": 2,
+            "orbit_size": 8,
+            "denominator_order": 17,
+            "baseline_scaled": 1,
+            "cost_cap": 33,
+            "target_syndrome": 238,
+            "theta_one_fiber": [
+              0,
+              0,
+              0
+            ],
+            "peak_states": 20,
+            "state_bound": 867,
+            "work": {
+              "coordinate_options_considered": 20,
+              "coordinate_options_rejected": 8,
+              "states_processed": 23,
+              "transition_attempts": 69,
+              "accepted_updates": 42,
+              "layers_completed": 4,
+              "cap_rejected_transitions": 27,
+              "final_wrong_syndrome_states": 20
+            }
+          },
+          {
+            "representative_label": 3,
+            "orbit_size": 8,
+            "denominator_order": 17,
+            "baseline_scaled": 2,
+            "cost_cap": 32,
+            "target_syndrome": 221,
+            "theta_one_fiber": [
+              0,
+              0,
+              0
+            ],
+            "peak_states": 21,
+            "state_bound": 867,
+            "work": {
+              "coordinate_options_considered": 20,
+              "coordinate_options_rejected": 8,
+              "states_processed": 23,
+              "transition_attempts": 69,
+              "accepted_updates": 43,
+              "layers_completed": 4,
+              "cap_rejected_transitions": 26,
+              "final_wrong_syndrome_states": 21
+            }
+          },
+          {
+            "representative_label": 4,
+            "orbit_size": 8,
+            "denominator_order": 17,
+            "baseline_scaled": 4,
+            "cost_cap": 30,
+            "target_syndrome": 187,
+            "theta_one_fiber": [
+              0,
+              0,
+              0
+            ],
+            "peak_states": 21,
+            "state_bound": 867,
+            "work": {
+              "coordinate_options_considered": 20,
+              "coordinate_options_rejected": 8,
+              "states_processed": 23,
+              "transition_attempts": 69,
+              "accepted_updates": 43,
+              "layers_completed": 4,
+              "cap_rejected_transitions": 26,
+              "final_wrong_syndrome_states": 21
+            }
+          },
+          {
+            "representative_label": 5,
+            "orbit_size": 8,
+            "denominator_order": 17,
+            "baseline_scaled": 3,
+            "cost_cap": 31,
+            "target_syndrome": 170,
+            "theta_one_fiber": [
+              0,
+              1,
+              0
+            ],
+            "peak_states": 21,
+            "state_bound": 867,
+            "work": {
+              "coordinate_options_considered": 20,
+              "coordinate_options_rejected": 8,
+              "states_processed": 25,
+              "transition_attempts": 75,
+              "accepted_updates": 45,
+              "layers_completed": 4,
+              "cap_rejected_transitions": 30,
+              "final_wrong_syndrome_states": 20,
+              "final_target_states": 1
+            }
+          },
+          {
+            "representative_label": 6,
+            "orbit_size": 8,
+            "denominator_order": 17,
+            "baseline_scaled": 8,
+            "cost_cap": 26,
+            "target_syndrome": 153,
+            "theta_one_fiber": [
+              0,
+              0,
+              0
+            ],
+            "peak_states": 20,
+            "state_bound": 867,
+            "work": {
+              "coordinate_options_considered": 20,
+              "coordinate_options_rejected": 11,
+              "states_processed": 19,
+              "transition_attempts": 40,
+              "accepted_updates": 38,
+              "layers_completed": 4,
+              "cap_rejected_transitions": 2,
+              "final_wrong_syndrome_states": 20
+            }
+          },
+          {
+            "representative_label": 7,
+            "orbit_size": 8,
+            "denominator_order": 17,
+            "baseline_scaled": 6,
+            "cost_cap": 28,
+            "target_syndrome": 119,
+            "theta_one_fiber": [
+              0,
+              0,
+              0
+            ],
+            "peak_states": 20,
+            "state_bound": 867,
+            "work": {
+              "coordinate_options_considered": 20,
+              "coordinate_options_rejected": 10,
+              "states_processed": 21,
+              "transition_attempts": 56,
+              "accepted_updates": 40,
+              "layers_completed": 4,
+              "cap_rejected_transitions": 16,
+              "final_wrong_syndrome_states": 20
+            }
+          },
+          {
+            "representative_label": 8,
+            "orbit_size": 8,
+            "denominator_order": 17,
+            "baseline_scaled": 9,
+            "cost_cap": 25,
+            "target_syndrome": 102,
+            "theta_one_fiber": [
+              0,
+              0,
+              0
+            ],
+            "peak_states": 22,
+            "state_bound": 867,
+            "work": {
+              "coordinate_options_considered": 20,
+              "coordinate_options_rejected": 11,
+              "states_processed": 21,
+              "transition_attempts": 44,
+              "accepted_updates": 42,
+              "layers_completed": 4,
+              "cap_rejected_transitions": 2,
+              "final_wrong_syndrome_states": 22
+            }
+          },
+          {
+            "representative_label": 18,
+            "orbit_size": 8,
+            "denominator_order": 17,
+            "baseline_scaled": 6,
+            "cost_cap": 28,
+            "target_syndrome": 288,
+            "theta_one_fiber": [
+              0,
+              0,
+              0
+            ],
+            "peak_states": 20,
+            "state_bound": 867,
+            "work": {
+              "coordinate_options_considered": 20,
+              "coordinate_options_rejected": 10,
+              "states_processed": 19,
+              "transition_attempts": 42,
+              "accepted_updates": 38,
+              "layers_completed": 4,
+              "cap_rejected_transitions": 4,
+              "final_wrong_syndrome_states": 20
+            }
+          },
+          {
+            "representative_label": 19,
+            "orbit_size": 8,
+            "denominator_order": 17,
+            "baseline_scaled": 2,
+            "cost_cap": 32,
+            "target_syndrome": 254,
+            "theta_one_fiber": [
+              0,
+              0,
+              0
+            ],
+            "peak_states": 20,
+            "state_bound": 867,
+            "work": {
+              "coordinate_options_considered": 20,
+              "coordinate_options_rejected": 8,
+              "states_processed": 24,
+              "transition_attempts": 72,
+              "accepted_updates": 43,
+              "layers_completed": 4,
+              "cap_rejected_transitions": 29,
+              "final_wrong_syndrome_states": 20
+            }
+          },
+          {
+            "representative_label": 20,
+            "orbit_size": 8,
+            "denominator_order": 17,
+            "baseline_scaled": 3,
+            "cost_cap": 31,
+            "target_syndrome": 237,
+            "theta_one_fiber": [
+              0,
+              0,
+              0
+            ],
+            "peak_states": 21,
+            "state_bound": 867,
+            "work": {
+              "coordinate_options_considered": 20,
+              "coordinate_options_rejected": 8,
+              "states_processed": 23,
+              "transition_attempts": 69,
+              "accepted_updates": 43,
+              "layers_completed": 4,
+              "cap_rejected_transitions": 26,
+              "final_wrong_syndrome_states": 21
+            }
+          },
+          {
+            "representative_label": 21,
+            "orbit_size": 8,
+            "denominator_order": 17,
+            "baseline_scaled": 3,
+            "cost_cap": 31,
+            "target_syndrome": 203,
+            "theta_one_fiber": [
+              0,
+              0,
+              0
+            ],
+            "peak_states": 21,
+            "state_bound": 867,
+            "work": {
+              "coordinate_options_considered": 20,
+              "coordinate_options_rejected": 8,
+              "states_processed": 23,
+              "transition_attempts": 69,
+              "accepted_updates": 43,
+              "layers_completed": 4,
+              "cap_rejected_transitions": 26,
+              "final_wrong_syndrome_states": 21
+            }
+          },
+          {
+            "representative_label": 22,
+            "orbit_size": 8,
+            "denominator_order": 17,
+            "baseline_scaled": 2,
+            "cost_cap": 32,
+            "target_syndrome": 186,
+            "theta_one_fiber": [
+              0,
+              0,
+              0
+            ],
+            "peak_states": 20,
+            "state_bound": 867,
+            "work": {
+              "coordinate_options_considered": 20,
+              "coordinate_options_rejected": 8,
+              "states_processed": 24,
+              "transition_attempts": 72,
+              "accepted_updates": 43,
+              "layers_completed": 4,
+              "cap_rejected_transitions": 29,
+              "final_wrong_syndrome_states": 20
+            }
+          },
+          {
+            "representative_label": 23,
+            "orbit_size": 8,
+            "denominator_order": 17,
+            "baseline_scaled": 6,
+            "cost_cap": 28,
+            "target_syndrome": 152,
+            "theta_one_fiber": [
+              0,
+              0,
+              0
+            ],
+            "peak_states": 20,
+            "state_bound": 867,
+            "work": {
+              "coordinate_options_considered": 20,
+              "coordinate_options_rejected": 10,
+              "states_processed": 19,
+              "transition_attempts": 46,
+              "accepted_updates": 38,
+              "layers_completed": 4,
+              "cap_rejected_transitions": 8,
+              "final_wrong_syndrome_states": 20
+            }
+          },
+          {
+            "representative_label": 26,
+            "orbit_size": 8,
+            "denominator_order": 17,
+            "baseline_scaled": 5,
+            "cost_cap": 29,
+            "target_syndrome": 202,
+            "theta_one_fiber": [
+              0,
+              0,
+              0
+            ],
+            "peak_states": 22,
+            "state_bound": 867,
+            "work": {
+              "coordinate_options_considered": 20,
+              "coordinate_options_rejected": 9,
+              "states_processed": 21,
+              "transition_attempts": 62,
+              "accepted_updates": 42,
+              "layers_completed": 4,
+              "cap_rejected_transitions": 20,
+              "final_wrong_syndrome_states": 22
+            }
+          },
+          {
+            "representative_label": 27,
+            "orbit_size": 8,
+            "denominator_order": 17,
+            "baseline_scaled": 4,
+            "cost_cap": 30,
+            "target_syndrome": 185,
+            "theta_one_fiber": [
+              0,
+              0,
+              0
+            ],
+            "peak_states": 22,
+            "state_bound": 867,
+            "work": {
+              "coordinate_options_considered": 20,
+              "coordinate_options_rejected": 9,
+              "states_processed": 22,
+              "transition_attempts": 65,
+              "accepted_updates": 43,
+              "layers_completed": 4,
+              "cap_rejected_transitions": 22,
+              "final_wrong_syndrome_states": 22
+            }
+          },
+          {
+            "representative_label": 28,
+            "orbit_size": 8,
+            "denominator_order": 17,
+            "baseline_scaled": 6,
+            "cost_cap": 28,
+            "target_syndrome": 151,
+            "theta_one_fiber": [
+              0,
+              0,
+              0
+            ],
+            "peak_states": 21,
+            "state_bound": 867,
+            "work": {
+              "coordinate_options_considered": 20,
+              "coordinate_options_rejected": 10,
+              "states_processed": 20,
+              "transition_attempts": 48,
+              "accepted_updates": 40,
+              "layers_completed": 4,
+              "cap_rejected_transitions": 8,
+              "final_wrong_syndrome_states": 21
+            }
+          },
+          {
+            "representative_label": 30,
+            "orbit_size": 8,
+            "denominator_order": 17,
+            "baseline_scaled": 6,
+            "cost_cap": 28,
+            "target_syndrome": 117,
+            "theta_one_fiber": [
+              0,
+              0,
+              0
+            ],
+            "peak_states": 21,
+            "state_bound": 867,
+            "work": {
+              "coordinate_options_considered": 20,
+              "coordinate_options_rejected": 10,
+              "states_processed": 22,
+              "transition_attempts": 48,
+              "accepted_updates": 42,
+              "layers_completed": 4,
+              "cap_rejected_transitions": 6,
+              "final_wrong_syndrome_states": 21
+            }
+          },
+          {
+            "representative_label": 31,
+            "orbit_size": 8,
+            "denominator_order": 17,
+            "baseline_scaled": 4,
+            "cost_cap": 30,
+            "target_syndrome": 83,
+            "theta_one_fiber": [
+              0,
+              0,
+              0
+            ],
+            "peak_states": 22,
+            "state_bound": 867,
+            "work": {
+              "coordinate_options_considered": 20,
+              "coordinate_options_rejected": 9,
+              "states_processed": 24,
+              "transition_attempts": 65,
+              "accepted_updates": 45,
+              "layers_completed": 4,
+              "cap_rejected_transitions": 20,
+              "final_wrong_syndrome_states": 22
+            }
+          },
+          {
+            "representative_label": 32,
+            "orbit_size": 8,
+            "denominator_order": 17,
+            "baseline_scaled": 5,
+            "cost_cap": 29,
+            "target_syndrome": 66,
+            "theta_one_fiber": [
+              0,
+              0,
+              0
+            ],
+            "peak_states": 22,
+            "state_bound": 867,
+            "work": {
+              "coordinate_options_considered": 20,
+              "coordinate_options_rejected": 9,
+              "states_processed": 22,
+              "transition_attempts": 60,
+              "accepted_updates": 43,
+              "layers_completed": 4,
+              "cap_rejected_transitions": 17,
+              "final_wrong_syndrome_states": 22
+            }
+          },
+          {
+            "representative_label": 37,
+            "orbit_size": 8,
+            "denominator_order": 17,
+            "baseline_scaled": 5,
+            "cost_cap": 29,
+            "target_syndrome": 235,
+            "theta_one_fiber": [
+              0,
+              0,
+              0
+            ],
+            "peak_states": 23,
+            "state_bound": 867,
+            "work": {
+              "coordinate_options_considered": 20,
+              "coordinate_options_rejected": 8,
+              "states_processed": 23,
+              "transition_attempts": 69,
+              "accepted_updates": 45,
+              "layers_completed": 4,
+              "cap_rejected_transitions": 24,
+              "final_wrong_syndrome_states": 23
+            }
+          },
+          {
+            "representative_label": 38,
+            "orbit_size": 8,
+            "denominator_order": 17,
+            "baseline_scaled": 5,
+            "cost_cap": 29,
+            "target_syndrome": 201,
+            "theta_one_fiber": [
+              0,
+              0,
+              0
+            ],
+            "peak_states": 20,
+            "state_bound": 867,
+            "work": {
+              "coordinate_options_considered": 20,
+              "coordinate_options_rejected": 9,
+              "states_processed": 22,
+              "transition_attempts": 60,
+              "accepted_updates": 41,
+              "layers_completed": 4,
+              "cap_rejected_transitions": 19,
+              "final_wrong_syndrome_states": 20
+            }
+          },
+          {
+            "representative_label": 39,
+            "orbit_size": 8,
+            "denominator_order": 17,
+            "baseline_scaled": 6,
+            "cost_cap": 28,
+            "target_syndrome": 184,
+            "theta_one_fiber": [
+              0,
+              0,
+              0
+            ],
+            "peak_states": 21,
+            "state_bound": 867,
+            "work": {
+              "coordinate_options_considered": 20,
+              "coordinate_options_rejected": 9,
+              "states_processed": 24,
+              "transition_attempts": 65,
+              "accepted_updates": 44,
+              "layers_completed": 4,
+              "cap_rejected_transitions": 21,
+              "final_wrong_syndrome_states": 21
+            }
+          },
+          {
+            "representative_label": 40,
+            "orbit_size": 8,
+            "denominator_order": 17,
+            "baseline_scaled": 9,
+            "cost_cap": 25,
+            "target_syndrome": 151,
+            "theta_one_fiber": [
+              0,
+              0,
+              0
+            ],
+            "peak_states": 20,
+            "state_bound": 867,
+            "work": {
+              "coordinate_options_considered": 20,
+              "coordinate_options_rejected": 11,
+              "states_processed": 18,
+              "transition_attempts": 38,
+              "accepted_updates": 37,
+              "layers_completed": 4,
+              "cap_rejected_transitions": 1,
+              "final_wrong_syndrome_states": 20
+            }
+          },
+          {
+            "representative_label": 42,
+            "orbit_size": 8,
+            "denominator_order": 17,
+            "baseline_scaled": 9,
+            "cost_cap": 25,
+            "target_syndrome": 117,
+            "theta_one_fiber": [
+              0,
+              0,
+              0
+            ],
+            "peak_states": 20,
+            "state_bound": 867,
+            "work": {
+              "coordinate_options_considered": 20,
+              "coordinate_options_rejected": 11,
+              "states_processed": 19,
+              "transition_attempts": 40,
+              "accepted_updates": 38,
+              "layers_completed": 4,
+              "cap_rejected_transitions": 2,
+              "final_wrong_syndrome_states": 20
+            }
+          },
+          {
+            "representative_label": 43,
+            "orbit_size": 8,
+            "denominator_order": 17,
+            "baseline_scaled": 6,
+            "cost_cap": 28,
+            "target_syndrome": 201,
+            "theta_one_fiber": [
+              0,
+              0,
+              0
+            ],
+            "peak_states": 21,
+            "state_bound": 867,
+            "work": {
+              "coordinate_options_considered": 20,
+              "coordinate_options_rejected": 9,
+              "states_processed": 22,
+              "transition_attempts": 65,
+              "accepted_updates": 42,
+              "layers_completed": 4,
+              "cap_rejected_transitions": 23,
+              "final_wrong_syndrome_states": 21
+            }
+          },
+          {
+            "representative_label": 44,
+            "orbit_size": 8,
+            "denominator_order": 17,
+            "baseline_scaled": 5,
+            "cost_cap": 29,
+            "target_syndrome": 184,
+            "theta_one_fiber": [
+              0,
+              0,
+              0
+            ],
+            "peak_states": 20,
+            "state_bound": 867,
+            "work": {
+              "coordinate_options_considered": 20,
+              "coordinate_options_rejected": 9,
+              "states_processed": 21,
+              "transition_attempts": 62,
+              "accepted_updates": 40,
+              "layers_completed": 4,
+              "cap_rejected_transitions": 22,
+              "final_wrong_syndrome_states": 20
+            }
+          },
+          {
+            "representative_label": 45,
+            "orbit_size": 8,
+            "denominator_order": 17,
+            "baseline_scaled": 5,
+            "cost_cap": 29,
+            "target_syndrome": 150,
+            "theta_one_fiber": [
+              0,
+              0,
+              0
+            ],
+            "peak_states": 23,
+            "state_bound": 867,
+            "work": {
+              "coordinate_options_considered": 20,
+              "coordinate_options_rejected": 8,
+              "states_processed": 24,
+              "transition_attempts": 72,
+              "accepted_updates": 46,
+              "layers_completed": 4,
+              "cap_rejected_transitions": 26,
+              "final_wrong_syndrome_states": 23
+            }
+          },
+          {
+            "representative_label": 59,
+            "orbit_size": 8,
+            "denominator_order": 17,
+            "baseline_scaled": 9,
+            "cost_cap": 25,
+            "target_syndrome": 115,
+            "theta_one_fiber": [
+              0,
+              0,
+              0
+            ],
+            "peak_states": 21,
+            "state_bound": 867,
+            "work": {
+              "coordinate_options_considered": 20,
+              "coordinate_options_rejected": 10,
+              "states_processed": 20,
+              "transition_attempts": 48,
+              "accepted_updates": 40,
+              "layers_completed": 4,
+              "cap_rejected_transitions": 8,
+              "final_wrong_syndrome_states": 21
+            }
+          },
+          {
+            "representative_label": 61,
+            "orbit_size": 8,
+            "denominator_order": 17,
+            "baseline_scaled": 7,
+            "cost_cap": 27,
+            "target_syndrome": 182,
+            "theta_one_fiber": [
+              0,
+              0,
+              0
+            ],
+            "peak_states": 19,
+            "state_bound": 867,
+            "work": {
+              "coordinate_options_considered": 20,
+              "coordinate_options_rejected": 10,
+              "states_processed": 19,
+              "transition_attempts": 50,
+              "accepted_updates": 37,
+              "layers_completed": 4,
+              "cap_rejected_transitions": 13,
+              "final_wrong_syndrome_states": 19
+            }
+          },
+          {
+            "representative_label": 62,
+            "orbit_size": 8,
+            "denominator_order": 17,
+            "baseline_scaled": 7,
+            "cost_cap": 27,
+            "target_syndrome": 148,
+            "theta_one_fiber": [
+              0,
+              0,
+              0
+            ],
+            "peak_states": 19,
+            "state_bound": 867,
+            "work": {
+              "coordinate_options_considered": 20,
+              "coordinate_options_rejected": 10,
+              "states_processed": 18,
+              "transition_attempts": 48,
+              "accepted_updates": 36,
+              "layers_completed": 4,
+              "cap_rejected_transitions": 12,
+              "final_wrong_syndrome_states": 19
+            }
+          },
+          {
+            "representative_label": 64,
+            "orbit_size": 8,
+            "denominator_order": 17,
+            "baseline_scaled": 9,
+            "cost_cap": 25,
+            "target_syndrome": 98,
+            "theta_one_fiber": [
+              0,
+              0,
+              0
+            ],
+            "peak_states": 21,
+            "state_bound": 867,
+            "work": {
+              "coordinate_options_considered": 20,
+              "coordinate_options_rejected": 10,
+              "states_processed": 21,
+              "transition_attempts": 46,
+              "accepted_updates": 41,
+              "layers_completed": 4,
+              "cap_rejected_transitions": 5,
+              "final_wrong_syndrome_states": 21
+            }
+          },
+          {
+            "representative_label": 73,
+            "orbit_size": 8,
+            "denominator_order": 17,
+            "baseline_scaled": 6,
+            "cost_cap": 28,
+            "target_syndrome": 182,
+            "theta_one_fiber": [
+              0,
+              0,
+              1
+            ],
+            "peak_states": 19,
+            "state_bound": 867,
+            "work": {
+              "coordinate_options_considered": 20,
+              "coordinate_options_rejected": 9,
+              "states_processed": 20,
+              "transition_attempts": 54,
+              "accepted_updates": 38,
+              "layers_completed": 4,
+              "cap_rejected_transitions": 16,
+              "final_wrong_syndrome_states": 18,
+              "final_target_states": 1
+            }
+          },
+          {
+            "representative_label": 74,
+            "orbit_size": 8,
+            "denominator_order": 17,
+            "baseline_scaled": 6,
+            "cost_cap": 28,
+            "target_syndrome": 148,
+            "theta_one_fiber": [
+              0,
+              0,
+              1
+            ],
+            "peak_states": 19,
+            "state_bound": 867,
+            "work": {
+              "coordinate_options_considered": 20,
+              "coordinate_options_rejected": 9,
+              "states_processed": 18,
+              "transition_attempts": 53,
+              "accepted_updates": 36,
+              "layers_completed": 4,
+              "cap_rejected_transitions": 17,
+              "final_wrong_syndrome_states": 18,
+              "final_target_states": 1
+            }
+          },
+          {
+            "representative_label": 93,
+            "orbit_size": 8,
+            "denominator_order": 17,
+            "baseline_scaled": 11,
+            "cost_cap": 23,
+            "target_syndrome": 95,
+            "theta_one_fiber": [
+              0,
+              0,
+              0
+            ],
+            "peak_states": 16,
+            "state_bound": 867,
+            "work": {
+              "coordinate_options_considered": 20,
+              "coordinate_options_rejected": 12,
+              "states_processed": 15,
+              "transition_attempts": 30,
+              "accepted_updates": 30,
+              "layers_completed": 4,
+              "final_wrong_syndrome_states": 16
+            }
+          },
+          {
+            "representative_label": 95,
+            "orbit_size": 8,
+            "denominator_order": 17,
+            "baseline_scaled": 11,
+            "cost_cap": 23,
+            "target_syndrome": 180,
+            "theta_one_fiber": [
+              0,
+              0,
+              0
+            ],
+            "peak_states": 16,
+            "state_bound": 867,
+            "work": {
+              "coordinate_options_considered": 20,
+              "coordinate_options_rejected": 12,
+              "states_processed": 15,
+              "transition_attempts": 30,
+              "accepted_updates": 30,
+              "layers_completed": 4,
+              "final_wrong_syndrome_states": 16
+            }
+          }
+        ]
+      },
+      "index_postcheck": true,
+      "status": "PASS",
+      "elapsed_seconds_including_postchecks": 0.007580165984109044
+    },
+    {
+      "name": "n8_residue_degree_two_p7",
+      "fixture_file": "tiny_fixtures.json",
+      "input_entry_max_bits": 6,
+      "input_denominator_bits": 3,
+      "result": {
+        "status": "complete",
+        "input_model": "rational coefficient basis; vectors are columns",
+        "n": 8,
+        "N": 49,
+        "cap": 2,
+        "theta": [
+          1,
+          16,
+          112
+        ],
+        "minimum": 1,
+        "minimum_witness": {
+          "numerator": [
+            2,
+            0,
+            2,
+            -2,
+            4,
+            1,
+            -4,
+            -2
+          ],
+          "denominator": 7,
+          "original_basis_coordinates": [
+            -3,
+            -2,
+            4,
+            2,
+            2,
+            1,
+            -4,
+            -2
+          ],
+          "energy": 1,
+          "verified_original_basis_membership": true,
+          "verified_original_gram_energy": true
+        },
+        "witnesses_by_energy": {
+          "0": {
+            "numerator": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "denominator": 1,
+            "original_basis_coordinates": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "energy": 0,
+            "verified_original_basis_membership": true,
+            "verified_original_gram_energy": true
+          },
+          "1": {
+            "numerator": [
+              2,
+              0,
+              2,
+              -2,
+              4,
+              1,
+              -4,
+              -2
+            ],
+            "denominator": 7,
+            "original_basis_coordinates": [
+              -3,
+              -2,
+              4,
+              2,
+              2,
+              1,
+              -4,
+              -2
+            ],
+            "energy": 1,
+            "verified_original_basis_membership": true,
+            "verified_original_gram_energy": true
+          },
+          "2": {
+            "numerator": [
+              -6,
+              0,
+              -6,
+              -1,
+              2,
+              4,
+              -2,
+              -1
+            ],
+            "denominator": 7,
+            "original_basis_coordinates": [
+              -1,
+              -1,
+              1,
+              1,
+              1,
+              1,
+              -2,
+              -1
+            ],
+            "energy": 2,
+            "verified_original_basis_membership": true,
+            "verified_original_gram_energy": true
+          }
+        },
+        "X_hnf_diagonal": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          7,
+          7
+        ],
+        "Y_hnf_diagonal": [
+          7,
+          7,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "denominator_order_histogram": {
+          "1": 1,
+          "7": 48
+        },
+        "orbit_size_histogram": {
+          "1": 1,
+          "16": 3
+        },
+        "orbits_processed": 4,
+        "denominator_cosets": 49,
+        "peak_states": 65,
+        "state_bound": 147,
+        "work": {
+          "coordinate_options_considered": 160,
+          "coordinate_options_rejected": 78,
+          "states_processed": 564,
+          "transition_attempts": 1469,
+          "accepted_updates": 898,
+          "layers_completed": 32,
+          "cap_rejected_transitions": 571,
+          "merged_updates": 135,
+          "final_wrong_syndrome_states": 198,
+          "final_target_states": 5
+        },
+        "X_reduction_calls": 396,
+        "Y_reduction_calls": 49,
+        "generator_permutations_acquired": 8,
+        "generator_permutation_entries": 392,
+        "bounded_digit_permutation_entries": 1960,
+        "scalar_quotient_permutation_entries": 49,
+        "quotient_box_integer_entries": 784,
+        "full_rank_column_hnf_calls": 4,
+        "validation": {
+          "integral_gram": true,
+          "gram_determinant_one": true,
+          "integral_scalar_rotation": true,
+          "odd_intersection_index": true,
+          "all_nonzero_scalar_orbits_free": true
+        },
+        "setup_seconds": 0.0009701671078801155,
+        "permutation_seconds": 0.001101457979530096,
+        "seconds": 0.003362666815519333,
+        "orbits": [
+          {
+            "representative_label": 0,
+            "orbit_size": 1,
+            "denominator_order": 1,
+            "baseline_scaled": 0,
+            "cost_cap": 2,
+            "target_syndrome": 0,
+            "theta_one_fiber": [
+              1,
+              0,
+              0
+            ],
+            "peak_states": 65,
+            "state_bound": 147,
+            "work": {
+              "coordinate_options_considered": 40,
+              "coordinate_options_rejected": 16,
+              "states_processed": 216,
+              "transition_attempts": 648,
+              "accepted_updates": 344,
+              "layers_completed": 8,
+              "cap_rejected_transitions": 304,
+              "merged_updates": 64,
+              "final_wrong_syndrome_states": 64,
+              "final_target_states": 1
+            }
+          },
+          {
+            "representative_label": 1,
+            "orbit_size": 16,
+            "denominator_order": 7,
+            "baseline_scaled": 3,
+            "cost_cap": 11,
+            "target_syndrome": 32,
+            "theta_one_fiber": [
+              0,
+              0,
+              2
+            ],
+            "peak_states": 46,
+            "state_bound": 147,
+            "work": {
+              "coordinate_options_considered": 40,
+              "coordinate_options_rejected": 17,
+              "states_processed": 121,
+              "transition_attempts": 345,
+              "accepted_updates": 188,
+              "layers_completed": 8,
+              "cap_rejected_transitions": 157,
+              "merged_updates": 22,
+              "final_wrong_syndrome_states": 45,
+              "final_target_states": 1
+            }
+          },
+          {
+            "representative_label": 2,
+            "orbit_size": 16,
+            "denominator_order": 7,
+            "baseline_scaled": 5,
+            "cost_cap": 9,
+            "target_syndrome": 8,
+            "theta_one_fiber": [
+              0,
+              1,
+              3
+            ],
+            "peak_states": 46,
+            "state_bound": 147,
+            "work": {
+              "coordinate_options_considered": 40,
+              "coordinate_options_rejected": 22,
+              "states_processed": 108,
+              "transition_attempts": 236,
+              "accepted_updates": 177,
+              "layers_completed": 8,
+              "cap_rejected_transitions": 59,
+              "merged_updates": 24,
+              "final_wrong_syndrome_states": 44,
+              "final_target_states": 2
+            }
+          },
+          {
+            "representative_label": 3,
+            "orbit_size": 16,
+            "denominator_order": 7,
+            "baseline_scaled": 6,
+            "cost_cap": 8,
+            "target_syndrome": 40,
+            "theta_one_fiber": [
+              0,
+              0,
+              2
+            ],
+            "peak_states": 46,
+            "state_bound": 147,
+            "work": {
+              "coordinate_options_considered": 40,
+              "coordinate_options_rejected": 23,
+              "states_processed": 119,
+              "transition_attempts": 240,
+              "accepted_updates": 189,
+              "layers_completed": 8,
+              "cap_rejected_transitions": 51,
+              "merged_updates": 25,
+              "final_wrong_syndrome_states": 45,
+              "final_target_states": 1
+            }
+          }
+        ]
+      },
+      "index_postcheck": true,
+      "status": "PASS",
+      "elapsed_seconds_including_postchecks": 0.004034375073388219
+    }
+  ],
+  "validation_controls": {
+    "invalid_inputs": [
+      {
+        "name": "nonintegral_gram",
+        "correctly_rejected": true,
+        "reason": "expected an integer matrix"
+      },
+      {
+        "name": "nonunimodular_gram",
+        "correctly_rejected": true,
+        "reason": "coefficient Gram must be integral and unimodular"
+      },
+      {
+        "name": "unmarked_rational_isometry",
+        "correctly_rejected": true,
+        "reason": "expected an integer matrix"
+      }
+    ],
+    "ordinary_Z4_theta": [
+      1,
+      8,
+      24
+    ]
+  },
+  "finished_utc": "2026-12-06T22:39:06.939144+00:00",
+  "all_passed": true
+}

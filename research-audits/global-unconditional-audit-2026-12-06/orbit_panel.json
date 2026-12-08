@@ -1,0 +1,20 @@
+{
+  "graphs": 90,
+  "complete_shell_comparisons": "PASS",
+  "orbit_partition_tests": 18,
+  "reference_counts": {
+    "initial carry candidates": 8234,
+    "solvable carries priced": 1721,
+    "coarse representatives": 1512
+  },
+  "orbit_variant_counts": {
+    "anchored candidates": 3385,
+    "nonzero carry orbits": 1523,
+    "canonical rejects": 1862,
+    "initial carry candidates": 1613,
+    "solvable carries priced": 255,
+    "coarse representatives": 1135,
+    "elapsed seconds": 0.1067187103908509
+  },
+  "scope": "Classical exact scalar half-prefix variant; no unrestricted QP claim."
+}

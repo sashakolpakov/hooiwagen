@@ -1,0 +1,17 @@
+degree 64, p 257, prime quartet 9 248 200 57
+R cutoff 4 denominator 1 cosets 1 center_pass 1 DFS_nodes 10507649
+  signed 1 128 8064 333312 10166144
+  integral 1 128 8064 333312 10166144
+  h1,h2 both attained by displayed integral witnesses
+F cutoff 4 denominator 257 cosets 66049 center_pass 513 DFS_nodes 10616959
+  signed 1 0 0 2048 146304
+  integral 1 0 0 256 4352
+  h1,h2 signed 0 0
+E cutoff 5 denominator 257 cosets 66049 center_pass 18945 DFS_nodes 254841936
+  signed 1 0 0 0 0 9344
+  integral 1 0 0 0 0 4480
+  h1,h2 signed 0 0
+FE cutoff 4 denominator 66049 cosets 66049 center_pass 1025 DFS_nodes 10507769
+  signed 1 0 0 0 256
+  integral 1 0 0 0 256
+  h1,h2 signed 128 128

@@ -1,0 +1,84 @@
+{
+  "status": "complete",
+  "exitcode": 0,
+  "stderr": "",
+  "record": {
+    "rows": [
+      {
+        "n": 4,
+        "numerator": 1,
+        "denominator": 4,
+        "masks": 16,
+        "residue_count": 1,
+        "counts": [
+          16
+        ],
+        "transported_gates_checked": 16,
+        "representative_differs_from_generator": 12
+      },
+      {
+        "n": 4,
+        "numerator": 3,
+        "denominator": 4,
+        "masks": 16,
+        "residue_count": 1,
+        "counts": [
+          16
+        ],
+        "transported_gates_checked": 16,
+        "representative_differs_from_generator": 12
+      },
+      {
+        "n": 4,
+        "numerator": 1,
+        "denominator": 2,
+        "masks": 16,
+        "residue_count": 1,
+        "counts": [
+          16
+        ],
+        "transported_gates_checked": 0,
+        "representative_differs_from_generator": 0
+      },
+      {
+        "n": 8,
+        "numerator": 1,
+        "denominator": 4,
+        "masks": 256,
+        "residue_count": 1,
+        "counts": [
+          256
+        ],
+        "transported_gates_checked": 256,
+        "representative_differs_from_generator": 252
+      },
+      {
+        "n": 8,
+        "numerator": 3,
+        "denominator": 4,
+        "masks": 256,
+        "residue_count": 1,
+        "counts": [
+          256
+        ],
+        "transported_gates_checked": 256,
+        "representative_differs_from_generator": 252
+      },
+      {
+        "n": 8,
+        "numerator": 1,
+        "denominator": 2,
+        "masks": 256,
+        "residue_count": 4,
+        "counts": [
+          64
+        ],
+        "transported_gates_checked": 0,
+        "representative_differs_from_generator": 0
+      }
+    ],
+    "assertion_failures": 0
+  },
+  "seconds": 5.534,
+  "protocol_sha256": "199512452a34683103d488cd7d26348b155fd57c0fdb9072c73b8462e2702485"
+}

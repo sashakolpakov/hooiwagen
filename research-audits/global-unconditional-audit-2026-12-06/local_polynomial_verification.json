@@ -1,0 +1,111 @@
+{
+  "cases": [
+    {
+      "index": 0,
+      "passing_rows": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "status": "EXACT",
+      "upper": "3"
+    },
+    {
+      "index": 1,
+      "passing_rows": [],
+      "status": "UNKNOWN",
+      "upper": "1"
+    }
+  ],
+  "child_gram_checks": 3,
+  "document_count": 15,
+  "documents": [
+    {
+      "local_links": 71,
+      "path": "README.md",
+      "sha256": "c4bb3c7be932754b7f0a186a76c9414d1cb6cede4945f989518a2866eee673e2"
+    },
+    {
+      "local_links": 91,
+      "path": "USEFUL_TRICKS_LEDGER.md",
+      "sha256": "a215f1bfcf8f8d7096cb8ca71234f8d09ca628f73153c39bec444f8a84a8d53e"
+    },
+    {
+      "local_links": 36,
+      "path": "SOCRATIC_DISCUSSION.md",
+      "sha256": "727dd5a337e3d678b74ede061ff047dbedc6f16345a8fa0dfe8b4f055a16e2dd"
+    },
+    {
+      "local_links": 8,
+      "path": "LOCAL_POLYNOMIAL_ACQUISITION_CONTINUATION.md",
+      "sha256": "912af6de8bce150bac813addfa3a7e57fc9217727805ac4622484a41d989c660"
+    },
+    {
+      "local_links": 4,
+      "path": "Q_ORDERING_JOINT_E_VALUE_MODULES.md",
+      "sha256": "b1dbc089c7e0ae6a9d046014d9eccf38832c359b9866bb4fc89e487c87f073f9"
+    },
+    {
+      "local_links": 7,
+      "path": "Q_ORDERING_GEOMETRIC_SELECTION_AUDIT.md",
+      "sha256": "865b0ce256aacab0cc12d798e3a368d792b9bdac5edb8a950a50aa4763ac3483"
+    },
+    {
+      "local_links": 4,
+      "path": "COMPLETE_NONHOLOMORPHIC_NORM_RAY_DIVISORS.md",
+      "sha256": "fd72260956a2fdc9342acf6d09ca9664089b337a78bd9dd748194148e4bdd77a"
+    },
+    {
+      "local_links": 3,
+      "path": "SMALL_GALOIS_BLOCK_VALUE_MODULES.md",
+      "sha256": "aa0966015b0ce2dbae080d8f14bd7713456fde9bbc184c472b025bf4b05b42ae"
+    },
+    {
+      "local_links": 3,
+      "path": "FOUR_BLOCK_ESCAPE_OF_HOMOGENEOUS_RAY_LIMIT.md",
+      "sha256": "43f03aadaf3f90f6e044e490d5b17f15ae63b9466ff9a0ab9b98edd4be02ef97"
+    },
+    {
+      "local_links": 4,
+      "path": "NONHOLOMORPHIC_AND_GALOIS_BLOCK_VALUE_AUDIT.md",
+      "sha256": "d9e79a6bce8356e8f03ae4a96bd99180afd2b215a290be53a30ba1d1fde737a3"
+    },
+    {
+      "local_links": 5,
+      "path": "GLOBAL_BALL_NONHOLOMORPHIC_POWER_ACQUISITION.md",
+      "sha256": "a4a646ffa59c67cbfe4032d619877fb2f4b46ae956e4749933339bcac7f03693"
+    },
+    {
+      "local_links": 9,
+      "path": "local-before-norm-acquisition/README.md",
+      "sha256": "92f2bccff0ca968c3d9eb5530b5527fc6f40562318e825b6805f2b947b77ef58"
+    },
+    {
+      "local_links": 4,
+      "path": "local-before-norm-acquisition/PROTOCOL.md",
+      "sha256": "dc59fdbb81c4421b14d95fd1265b388e0774c09b6cb0bc92797ac6aba0e12b24"
+    },
+    {
+      "local_links": 0,
+      "path": "local-before-norm-acquisition/SOURCE_REVIEW.md",
+      "sha256": "dff5382068f7f297e1036c77e3138b5d7173f318333e469a6820d61bfc814ada"
+    },
+    {
+      "local_links": 0,
+      "path": "local-before-norm-acquisition/INDEPENDENT_REVIEW.md",
+      "sha256": "0ba2eedbc9e6ebd0def9ae1aed1f2c12bf07869e40725e9489b71c7dd77153b7"
+    }
+  ],
+  "final_inventory_entries": 38,
+  "four_block_fifth_power_score": "70527747686400000000000000000000/85075920917498922886652190874861",
+  "frozen_hashes": 13,
+  "initial_inventory_entries": 31,
+  "local_links": 249,
+  "original_word_checks": 5,
+  "python_asts": 10,
+  "rational_score_checks": 16,
+  "scope": "saved artifacts and direct rational checks only",
+  "seconds": 0.061018875101581216,
+  "status": "PASS"
+}

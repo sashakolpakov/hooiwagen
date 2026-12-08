@@ -1,0 +1,57 @@
+[
+  {
+    "id": "fresh-nonfree-2",
+    "status": "complete",
+    "reference_minimum": 100,
+    "columns": 109,
+    "pairs": 115,
+    "raw": 109,
+    "corrected": 100,
+    "selected": 100,
+    "hit": true
+  },
+  {
+    "id": "hermitian-nonfree-12",
+    "status": "complete",
+    "reference_minimum": 122,
+    "columns": 126,
+    "pairs": 138,
+    "raw": 126,
+    "corrected": 122,
+    "selected": 122,
+    "hit": true
+  },
+  {
+    "id": "hermitian-nonfree-13",
+    "status": "complete",
+    "reference_minimum": 114,
+    "columns": 128,
+    "pairs": 146,
+    "raw": 128,
+    "corrected": 114,
+    "selected": 114,
+    "hit": true
+  },
+  {
+    "id": "hermitian-nonfree-14",
+    "status": "complete",
+    "reference_minimum": 94,
+    "columns": 94,
+    "pairs": 118,
+    "raw": 94,
+    "corrected": 94,
+    "selected": 94,
+    "hit": true
+  },
+  {
+    "id": "hermitian-nonfree-15",
+    "status": "complete",
+    "reference_minimum": 105,
+    "columns": 109,
+    "pairs": 123,
+    "raw": 109,
+    "corrected": 105,
+    "selected": 105,
+    "hit": true
+  }
+]

@@ -1,0 +1,9 @@
+# A square-minor tensor below the true minimum
+
+Alexander Kolpakov
+
+For the degree-32 ideal U = P₁₉₃ / conj(P₁₉₃), the two-by-two identity belongs even to the **integer span of actual word covariances** in the physical real coordinates u = a+ib. Its trace is two and each principal minor equals one. The independently enumerated squared minimum of U is three. Thus tensor membership, positive semidefiniteness, and square principal minors all hold strictly below the first shell. A single real word covariance has rank one. The cost also excludes a nonempty sum of positive global word covariances. [Prior exact source-shell replay](../covariance-independent-replay.json)
+
+The calculation used the actual 32-vector integer basis of the fractional ideal. In the integral basis 1, ζʲ+ζ⁻ʲ of the real field, its physical real and imaginary coordinates had common denominator 386. The three independent tensor entries had common denominator 148,996. In these coordinates the 32 basis squares and 496 polarizations spanned a rank-48 integer lattice. HNF confirmed identity membership before adjoining real-field coefficients. Closing under multiplication by ζ+ζ⁻¹ enlarged the lattice by index 65,536, after which a second HNF step certified stability. This difference records the effect of the dyadic coordinates explicitly.
+
+The frozen computation completed in 0.249 seconds under a 60-second cap, with no errors. It did not re-enumerate shortest vectors or compute local generators. The local identity follows separately by taking the sum of the two real outer products attached to a local norm-one generator z and its multiple iz. The finite computation verifies global membership in the square-generated tensor lattice, not a positive factorization. [Protocol](PROTOCOL.md) · [Source](check.gp) · [Freeze hashes](freeze.sha256) · [Exact output](results.json)

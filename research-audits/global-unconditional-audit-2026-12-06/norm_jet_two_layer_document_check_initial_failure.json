@@ -1,0 +1,9 @@
+{
+  "status": "FAIL",
+  "scope": "New read-only document checker only",
+  "reason": "The link regular expression treated the indented mathematical notation P_i^[2^j](U) as a Markdown link to U. It did not skip code blocks.",
+  "phase": "First document, before report publication or portfolio binding check",
+  "frozen_artifacts_changed": false,
+  "solver_or_historical_checker_rerun": false,
+  "correction": "Exclude indented and fenced code blocks before scanning inline Markdown links."
+}

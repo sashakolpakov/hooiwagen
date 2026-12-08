@@ -1,0 +1,9 @@
+{
+  "original_dimension": 1024,
+  "signed_words": 2048,
+  "mutual_gram_diagonal": 6,
+  "all_off_diagonal_entries_zero": true,
+  "max_written_coordinate": 40,
+  "signed_words_sha256": "d00ac481fa4c3406574b45e2e93ed07f6974968680a128137dd977b76b8299a0"
+}
+Seconds 10.539

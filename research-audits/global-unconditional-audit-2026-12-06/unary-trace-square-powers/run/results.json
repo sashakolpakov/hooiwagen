@@ -1,0 +1,107 @@
+{
+  "authorization_sha256": "c131b99eae33ca9736ddc22e408b4ff0796e2f1986f0ca588878589598636557",
+  "cases": [
+    {
+      "index": 0,
+      "path": "case_0.json",
+      "sha256": "ed4d1a4dc6afcd6fda4638844f4e0cb9d427bfafff78c7205747dfc617c64f9c",
+      "status": "completed"
+    },
+    {
+      "index": 1,
+      "path": "case_1.json",
+      "sha256": "0ca65d89908f2b2bb13aaf98aa2770a3ec8c8cb1928e35934ff51594c250603f",
+      "status": "completed"
+    }
+  ],
+  "controls_process": {
+    "arguments": [
+      "worker.py",
+      "controls"
+    ],
+    "cap_seconds": 5,
+    "elapsed_seconds": 0.19751704204827547,
+    "exit_code": 0,
+    "launch_or_wait_error": null,
+    "stderr": "controls.stderr",
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "stdout": "controls.stdout",
+    "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "timed_out": false
+  },
+  "controls_read_error": null,
+  "controls_sha256": "e1a058cea229f4158471e3c46359dfcf18a8bd8c37f0663b5fb5df5cea7fd4f6",
+  "freeze_sha256": "026cd184bdacff63068c75a7b4d9cb78f9e3ea84a574dfd14e91d287c04d8c15",
+  "panel_sha256": "d917b9f69c3a8d0fafcc388acc88101b4ce931484ae626cfd2236d62ebd2549a",
+  "power_processes": [
+    {
+      "arguments": [
+        "worker.py",
+        "power",
+        "0"
+      ],
+      "cap_seconds": 25,
+      "elapsed_seconds": 0.3819914171472192,
+      "exit_code": 0,
+      "launch_or_wait_error": null,
+      "stderr": "power_case_0.stderr",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "power_case_0.stdout",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "timed_out": false
+    },
+    {
+      "arguments": [
+        "worker.py",
+        "power",
+        "1"
+      ],
+      "cap_seconds": 25,
+      "elapsed_seconds": 1.54558966611512,
+      "exit_code": 0,
+      "launch_or_wait_error": null,
+      "stderr": "power_case_1.stderr",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "power_case_1.stdout",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "timed_out": false
+    }
+  ],
+  "producer_envelope_seconds": 2.572644375031814,
+  "readout_authorized": true,
+  "readout_processes": [
+    {
+      "arguments": [
+        "worker.py",
+        "readout",
+        "0"
+      ],
+      "cap_seconds": 29.61800858285278,
+      "elapsed_seconds": 0.19052495900541544,
+      "exit_code": 0,
+      "launch_or_wait_error": null,
+      "stderr": "readout_case_0.stderr",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "readout_case_0.stdout",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "timed_out": false
+    },
+    {
+      "arguments": [
+        "worker.py",
+        "readout",
+        "1"
+      ],
+      "cap_seconds": 28.45441033388488,
+      "elapsed_seconds": 0.2451975829899311,
+      "exit_code": 0,
+      "launch_or_wait_error": null,
+      "stderr": "readout_case_1.stderr",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "readout_case_1.stdout",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "timed_out": false
+    }
+  ],
+  "status": "PASS"
+}

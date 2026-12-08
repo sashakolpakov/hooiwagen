@@ -1,0 +1,22 @@
+{
+  "sha256": {
+    "PROTOCOL.md": "63c0a8c126dd36548bb0f05027c1b83d327cb344e2bd6eefab19fb2df3edf04e",
+    "PROPOSAL.md": "83767bad0757034b2eac8cd40bff63d11d04e02b3b5404d8536ef25ee0bf7bd6",
+    "build_panel.py": "968cf3400a2bf2cf6051d114090ff2955458431f77e88a0bb6fdfba17a22c259",
+    "arithmetic.py": "61a19673a237ad2b9080724909f5c912653fed945fd248270b5082dc13ea43dc",
+    "solver.py": "3f5fba72157b75d4c899b1d57ef8434db96b9c88d498dd4f34e98dc2623146f7",
+    "family_selector.py": "12f0389a3f13a950feab32b2c36b8efe2942b2457e570a00b99cd10b20b63e11",
+    "case_worker.py": "beb71e92051b5e822ec20c7a6857a4927a2a57a980f2122c940ae8794532b8ce",
+    "run_panel.py": "ec2b6fc5c1a7df7a38bb2697a7f4b8ab14cfed2bd726b7f38ac5416781c533e9",
+    "run_once.py": "e3a1eecbefd44cafe708459d266260be50830357ecc8aef3b9179714c9b1fbb2",
+    "freeze.py": "e47eb28b71bb371c8b0723e368f91294e93b1343ae3a64a14ce9b5f5d3a1d3ad",
+    "check_independent.py": "5c5f3ddcdfcdedb299574554840a97be53f35323ec828f3c606b804253f377b2",
+    "panel.json": "7f36db3d5ab2a3f62e4f6c6e117bdb723b69c30ce78b495f735a8b86975fcd5c",
+    "provenance.json": "8a754fc9c4cea493818b09bf963aecd68f46b3d2d61e20efe82598ae4ed1ae79",
+    "../slope-family-selector/solver.py": "c9afd9cc09312dbbf068ab085e598506d22623efa98b5fa03b4bca387c43b8f3",
+    "../slope-family-selector/check_independent.py": "664b2f9ed3de59c75006c1c45cbc041dafd2852e2ad2e0ece1b63f9a635ce542"
+  },
+  "fixture_and_hash_seconds": 1.0424024590756744,
+  "interpreter": "/Users/sasha/.venvs/global/bin/python",
+  "source_review_required_before_execution": true
+}

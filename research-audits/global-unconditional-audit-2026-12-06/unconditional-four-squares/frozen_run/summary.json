@@ -1,0 +1,9 @@
+{
+  "gp_phase_seconds": 3.368240750161931,
+  "gp_returncode": 0,
+  "integer_count": 223,
+  "integer_phase_seconds": 21.804675625171512,
+  "setup_seconds": 0.00522537506185472,
+  "status": "PASS",
+  "worker_total_seconds": 25.178694250062108
+}

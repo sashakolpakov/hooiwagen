@@ -1,0 +1,181 @@
+{
+  "status": "PASS",
+  "posthoc_read_only": true,
+  "cases": [
+    {
+      "id": "saved-unary-1",
+      "n": 8,
+      "status": "EXACT",
+      "minimum": 3,
+      "seed_energy": 3,
+      "factor_attempts": 0,
+      "process_seconds": 0.1149172920268029,
+      "worker_seconds": 0.06296737515367568,
+      "input_max_bits": 2,
+      "embedding_max_bits": 0
+    },
+    {
+      "id": "saved-unary-4",
+      "n": 8,
+      "status": "UNKNOWN",
+      "minimum": null,
+      "seed_energy": 7,
+      "factor_attempts": 0,
+      "process_seconds": 0.10945166600868106,
+      "worker_seconds": 0.05874408292584121,
+      "input_max_bits": 3,
+      "embedding_max_bits": 0
+    },
+    {
+      "id": "saved-unary-5",
+      "n": 16,
+      "status": "EXACT",
+      "minimum": 3,
+      "seed_energy": 3,
+      "factor_attempts": 18,
+      "process_seconds": 0.15406808396801353,
+      "worker_seconds": 0.10029004188254476,
+      "input_max_bits": 2,
+      "embedding_max_bits": 1,
+      "factor_support": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          -1
+        ],
+        [
+          6,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "saved-unary-6",
+      "n": 32,
+      "status": "EXACT",
+      "minimum": 3,
+      "seed_energy": 3,
+      "factor_attempts": 142,
+      "process_seconds": 0.3473702911287546,
+      "worker_seconds": 0.2915442909579724,
+      "input_max_bits": 8,
+      "embedding_max_bits": 9,
+      "factor_support": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          -1
+        ],
+        [
+          8,
+          1
+        ]
+      ],
+      "index": 193,
+      "theta": [
+        1,
+        0,
+        0
+      ],
+      "theta_work": {
+        "accepted_updates": 7582,
+        "baseline_skipped_orbits": 3,
+        "cap_rejected_transitions": 9020,
+        "coordinate_options_considered": 160,
+        "coordinate_options_rejected": 64,
+        "final_target_states": 1,
+        "final_wrong_syndrome_states": 256,
+        "layers_completed": 32,
+        "merged_updates": 1792,
+        "states_processed": 5534,
+        "transition_attempts": 16602
+      },
+      "theta_seconds": 0.1657744999974966
+    },
+    {
+      "id": "gaussian-1",
+      "n": 2,
+      "status": "EXACT",
+      "minimum": 1,
+      "seed_energy": 1,
+      "factor_attempts": 1,
+      "process_seconds": 0.12645645905286074,
+      "worker_seconds": 0.06366275018081069,
+      "input_max_bits": 1,
+      "embedding_max_bits": 1,
+      "factor_support": [
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "gaussian-3",
+      "n": 2,
+      "status": "UNKNOWN",
+      "minimum": null,
+      "seed_energy": 3,
+      "factor_attempts": 0,
+      "process_seconds": 0.12734866701066494,
+      "worker_seconds": 0.06210312503390014,
+      "input_max_bits": 2,
+      "embedding_max_bits": 0
+    },
+    {
+      "id": "local-obstruction-8",
+      "n": 8,
+      "status": "EXACT",
+      "minimum": 3,
+      "seed_energy": 3,
+      "factor_attempts": 0,
+      "process_seconds": 0.11885887500829995,
+      "worker_seconds": 0.0608924999833107,
+      "input_max_bits": 2,
+      "embedding_max_bits": 0
+    },
+    {
+      "id": "local-obstruction-32",
+      "n": 32,
+      "status": "EXACT",
+      "minimum": 3,
+      "seed_energy": 3,
+      "factor_attempts": 0,
+      "process_seconds": 0.15667137480340898,
+      "worker_seconds": 0.10288270795717835,
+      "input_max_bits": 2,
+      "embedding_max_bits": 0
+    }
+  ],
+  "hashes": {
+    "freeze.json": "ed4f73691229ebaf5a0b017b61956275309579fd57afd79888b50d524d1a503b",
+    "run/results.json": "89571de728e8c4ded1c60f1b7c768292e5b822d54fd685493e84867721527f25",
+    "run/independent_results.json": "0f6eab121509ca29fd8c30e17625d0e442164ac0c74d22aea84aa6dece03d7a2",
+    "run/process.json": "6a96626df8225ea629e2945081d0081ba915e098c4a12f38c7f10fac4c6342ba"
+  },
+  "inherited_case_process_seconds_sum": 2.7270120829343796,
+  "inherited_case_process_costs": [
+    {
+      "id": "saved-unary-1",
+      "source_case_seconds": 0.23362587508745492
+    },
+    {
+      "id": "saved-unary-4",
+      "source_case_seconds": 0.24236766691319644
+    },
+    {
+      "id": "saved-unary-5",
+      "source_case_seconds": 0.488659790949896
+    },
+    {
+      "id": "saved-unary-6",
+      "source_case_seconds": 1.7623587499838322
+    }
+  ]
+}

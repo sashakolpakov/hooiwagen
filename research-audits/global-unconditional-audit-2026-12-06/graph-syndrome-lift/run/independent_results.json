@@ -1,0 +1,31 @@
+{
+  "status": "PASS",
+  "certificate": {
+    "proposals_checked": 2496,
+    "systematic_parity_words": 256,
+    "contexts_checked": 38,
+    "exhaustive_sign_assignments": 496,
+    "parity_supports": 22,
+    "consistent_contexts": 0,
+    "inconsistent_contexts": 38,
+    "returned_status": "EXACT",
+    "attained_incumbent": 6,
+    "complete_context_coverage": true
+  },
+  "corruption_checks": [
+    "support_coverage",
+    "left_null_obstruction",
+    "original_witness"
+  ],
+  "source_hashes_verified": 15,
+  "results_sha256": "d5fbedb69bc792b2c97ed68a73eecfee9b8c4f64fbc4d49cebae7f5763683cd7",
+  "input_sha256": "c196972db3e4ac5557f824440bf8421d2cca477d58dda0c6bcd6dee6c30df758",
+  "inherited_costs": {
+    "case_sha256": "3a87e5463dd5ed35d8ebbfc0454d6e3ae4ee7e6000c3f6f56e7fbec0b56ad194",
+    "input_sha256": "116872eefb17b8cffb068965c6a1ec7ce9145384647634c6c44a4f34817e8888",
+    "old_fixture_and_seal_seconds": 0.292568625183776,
+    "old_full_worker_seconds": 1.0247542499564588,
+    "old_metric_preparation_seconds": 0.0333511249627918
+  },
+  "seconds": 0.42797004198655486
+}

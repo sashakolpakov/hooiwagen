@@ -1,0 +1,1 @@
+{"command":["c++","-O3","-std=c++17","/Users/sasha/morerumor/research-audits/global-unconditional-audit-2026-12-06/coupled-implicit-closure/backend.cpp","-o","/Users/sasha/morerumor/research-audits/global-unconditional-audit-2026-12-06/coupled-implicit-closure/run/backend"],"returncode":0,"seconds":1.6960885408334434,"timed_out":false}

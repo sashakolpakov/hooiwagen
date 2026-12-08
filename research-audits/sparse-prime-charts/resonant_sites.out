@@ -1,0 +1,32 @@
+n=4 cutoff=8 probes=12 nonunits=6 prime_tests=6 nonsplit_tests=6 geometric_roots_hist={2: 6} D_gate_count=6
+  max_geometric=(2, (4, 1, 2, -1, -1), 3, 2, (2,)) max_Dsmall[small,all,Nf,probe]=(9, 9, 9, (4, 1, 2, -1, -1)) max_Dall[all,small,Nf,probe]=(9, 9, 9, (4, 1, 2, -1, -1))
+  maximum_geometric_roots_accumulated_across_all_primes=(2, (4, 1, 2, -1, -1), 9, 9, [(3, 2, (2,))])
+  first_nonsplit= ((4, 1, 2, -1, -1), 3, 2, (2,))
+n=8 cutoff=22 probes=72 nonunits=60 prime_tests=60 nonsplit_tests=12 geometric_roots_hist={1: 48, 2: 12} D_gate_count=12
+  max_geometric=(2, (8, 1, 2, -1, -1), 7, 2, (2,)) max_Dsmall[small,all,Nf,probe]=(49, 49, 49, (8, 1, 2, -1, -1)) max_Dall[all,small,Nf,probe]=(49, 49, 49, (8, 1, 2, -1, -1))
+  maximum_geometric_roots_accumulated_across_all_primes=(2, (8, 1, 2, -1, -1), 49, 49, [(7, 2, (2,))])
+  first_nonsplit= ((8, 1, 2, -1, -1), 7, 2, (2,))
+n=16 cutoff=64 probes=336 nonunits=312 prime_tests=312 nonsplit_tests=24 geometric_roots_hist={1: 288, 2: 24} D_gate_count=312
+  max_geometric=(2, (16, 1, 2, -1, -1), 47, 2, (2,)) max_Dsmall[small,all,Nf,probe]=(2209, 2209, 2209, (16, 1, 2, -1, -1)) max_Dall[all,small,Nf,probe]=(2209, 2209, 2209, (16, 1, 2, -1, -1))
+  maximum_geometric_roots_accumulated_across_all_primes=(2, (16, 1, 2, -1, -1), 2209, 2209, [(47, 2, (2,))])
+  first_nonsplit= ((16, 1, 2, -1, -1), 47, 2, (2,))
+n=32 cutoff=181 probes=1440 nonunits=1392 prime_tests=1584 nonsplit_tests=48 geometric_roots_hist={1: 1536, 2: 48} D_gate_count=1440
+  max_geometric=(2, (32, 1, 2, -1, -1), 2207, 2, (2,)) max_Dsmall[small,all,Nf,probe]=(1, 4870849, 4870849, (32, 1, 2, -1, -1)) max_Dall[all,small,Nf,probe]=(4870849, 1, 4870849, (32, 1, 2, -1, -1))
+  maximum_geometric_roots_accumulated_across_all_primes=(2, (32, 1, 2, -1, -1), 1, 4870849, [(2207, 2, (2,))])
+  first_nonsplit= ((32, 1, 2, -1, -1), 2207, 2, (2,))
+n=64 cutoff=512 probes=5952 nonunits=5856 prime_tests=9600 nonsplit_tests=96 geometric_roots_hist={1: 9216, 2: 384} D_gate_count=5952
+  max_geometric=(2, (64, 1, 2, -1, -1), 1087, 2, (2,)) max_Dsmall[small,all,Nf,probe]=(66049, 2105179777, 2105179777, (64, 1, 19, -1, 1)) max_Dall[all,small,Nf,probe]=(23725150497409, 1, 23725150497409, (64, 1, 2, -1, -1))
+  maximum_geometric_roots_accumulated_across_all_primes=(4, (64, 1, 2, -1, -1), 1, 23725150497409, [(1087, 2, (2,)), (4481, 2, (1, 1))])
+  first_nonsplit= ((64, 1, 2, -1, -1), 1087, 2, (2,))
+n=128 cutoff=1448 probes=13440 nonunits=13248 prime_tests=29952 nonsplit_tests=192 geometric_roots_hist={1: 27264, 2: 2304, 3: 384} D_gate_count=13440
+  max_geometric=(3, (128, 1, 26, -1, -1), 257, 3, (1, 1, 1)) max_Dsmall[small,all,Nf,probe]=(16974593, 11745388008542427137, 11745388008542427137, (128, 1, 26, -1, -1)) max_Dall[all,small,Nf,probe]=(562882766124611619513723649, 16129, 562882766124611619513723649, (128, 1, 2, -1, -1))
+  maximum_geometric_roots_accumulated_across_all_primes=(4, (128, 1, 2, -1, -1), 16129, 562882766124611619513723649, [(127, 2, (2,)), (186812208641, 2, (1, 1))])
+  first_nonsplit= ((128, 1, 2, -1, -1), 127, 2, (2,))
+n=256 cutoff=4096 probes=26880 nonunits=26496 prime_tests=70656 nonsplit_tests=384 geometric_roots_hist={1: 69888, 2: 768} D_gate_count=26880
+  max_geometric=(2, (256, 1, 2, -1, -1), 119809, 2, (1, 1)) max_Dsmall[small,all,Nf,probe]=(1, 316837008400094222150776738483768236006420971486980609, 316837008400094222150776738483768236006420971486980609, (256, 1, 2, -1, -1)) max_Dall[all,small,Nf,probe]=(316837008400094222150776738483768236006420971486980609, 1, 316837008400094222150776738483768236006420971486980609, (256, 1, 2, -1, -1))
+  maximum_geometric_roots_accumulated_across_all_primes=(5, (256, 1, 7, -1, -1), 1, 3235706300519202377207000196426040321, [(18433, 1, (1,)), (324097, 1, (1,)), (50177, 1, (1,)), (63501147137, 1, (1,)), (169985468929, 1, (1,))])
+  first_nonsplit= ((256, 1, 2, -1, -1), 4698167634523379875583, 2, (2,))
+combined_probes= 48132 combined_prime_tests= 112170 combined_nonsplit_tests= 762 largest_geometric_root_count= 3
+quadratic_n64=(norm,NDsmall,NDall, prime multiplicities and degrees) (23725150497409, 1, 23725150497409, [(1087, 2, (2,)), (4481, 2, (1, 1))])
+large n=65536 f=1+X-X^2 cutoff=16777216 eligible_residue_primes=66 eligible_prime_ideals=2818048 actual_small_sites=[] ND=1 norm_bits=45498 D_gate=True
+without primitivity: n=65536 p=257 exponent_gcd=512 geometric_roots=1536 prime_sites=3 residue_degree=512

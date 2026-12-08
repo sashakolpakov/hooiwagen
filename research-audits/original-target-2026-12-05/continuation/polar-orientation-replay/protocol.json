@@ -1,0 +1,8 @@
+{
+ "scope": "Exact finite checks of orbit parity mark and polar group-algebra recurrence. Not an SVP algorithm benchmark.",
+ "cases": [[2,5,2,2,3],[2,5,2,4,3],[2,5,2,8,10],[4,17,2,3,3],[4,17,2,7,5],[8,17,3,2,3],[8,17,3,4,3]],
+ "case_fields": ["degree","prime","root","second_track_weight_h","inclusive_squared_cap"],
+ "direct": "Enumerate complete ordinary two-track and weighted single-native-track balls with their own costs. Partition by all 2n signed rotations. Direct orientation divides first nonzero track by 2^k then repeatedly divides by 1-X over integers; binomial transform cross-checks s. Record mark multiplicities, all grade bits and first-track counts.",
+ "polar": "Independent F2-truncated group ring on p-syndrome, orientation mod8, grade. Exact valuation by XOR-pair or matched-pair recursion. Verify all k,s,pivot,grade branches against the direct enumeration. Prefix bit computed by binary product.",
+ "extra": "Prescribed native signed orbit of all coefficients equal to 60,136,136 in n=2,4,8 respectively forces k>=2 and s=n-1. This check is not a complete low ball. Original requested n=2,p=5,omega=2,h=2,T=3 is a known counterexample; disclose its retrospective status."
+}

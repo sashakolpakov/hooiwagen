@@ -1,0 +1,24 @@
+{
+  "command": [
+    "gp",
+    "-fq",
+    "-s",
+    "64000000",
+    "experiments/norm_three_residue_lift.gp"
+  ],
+  "cwd": "/Users/sasha/morerumor",
+  "source_sha256": "cd148273d48c89ed9d7c5183e4c07d8e0330d96fe34c6448f5807fd7e07a3274",
+  "timeout_seconds": 60,
+  "bytes_per_output_stream": 65536,
+  "expected_result_lines": 3,
+  "exit_code": 0,
+  "timeout": false,
+  "elapsed_seconds": 0.332956,
+  "stdout_bytes": 350,
+  "stderr_bytes": 0,
+  "stdout_sha256": "854656226735f3466e1587806399ccb89f665e6ccb76612ac7277371a272b19e",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "stdout_rows": 3,
+  "source_sha256_after": "cd148273d48c89ed9d7c5183e4c07d8e0330d96fe34c6448f5807fd7e07a3274",
+  "all_rows_emitted_no_error": true
+}

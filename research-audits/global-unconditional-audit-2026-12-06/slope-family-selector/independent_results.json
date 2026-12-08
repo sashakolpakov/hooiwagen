@@ -1,0 +1,111 @@
+{
+  "status": "PASS",
+  "imports_solver": false,
+  "imports_sympy": false,
+  "column_rank": 9,
+  "mixed_flattening_ranks": [
+    2,
+    2
+  ],
+  "rational_purity_pencil_determinant": "2*u^2-v^2",
+  "no_nonzero_rational_pure_combination": true,
+  "cases": [
+    {
+      "id": "mixed_relation_basis",
+      "relation_rank": 2,
+      "equations": 7,
+      "samples": 2,
+      "lines": 2,
+      "counts": {
+        "combination_degree_attempts": 2,
+        "combination_matrix_entries": 182,
+        "membership_equations": 7,
+        "real_samples": 2,
+        "line_candidates": 4
+      },
+      "status": "PASS"
+    },
+    {
+      "id": "empty_relation_space",
+      "relation_rank": 0,
+      "equations": 9,
+      "samples": 0,
+      "lines": 0,
+      "counts": {
+        "combination_degree_attempts": 1,
+        "combination_matrix_entries": 117,
+        "membership_equations": 9,
+        "real_samples": 0,
+        "line_candidates": 0
+      },
+      "status": "PASS"
+    },
+    {
+      "id": "infinity_relation",
+      "relation_rank": 1,
+      "equations": 8,
+      "samples": 0,
+      "lines": 1,
+      "counts": {
+        "combination_degree_attempts": 1,
+        "combination_matrix_entries": 80,
+        "membership_equations": 8,
+        "real_samples": 0,
+        "line_candidates": 0
+      },
+      "status": "PASS"
+    }
+  ],
+  "complete_ball": {
+    "cap": 3,
+    "complete_box_points": 6561,
+    "ball_words": 577,
+    "cases": [
+      {
+        "id": "mixed_relation_basis",
+        "relation_zero_words": 17,
+        "decoded_words": 17,
+        "family_found": true,
+        "failed_family_is_not_empty_group": false,
+        "status": "PASS"
+      },
+      {
+        "id": "empty_relation_space",
+        "relation_zero_words": 577,
+        "decoded_words": 0,
+        "family_found": false,
+        "failed_family_is_not_empty_group": true,
+        "status": "PASS"
+      },
+      {
+        "id": "infinity_relation",
+        "relation_zero_words": 65,
+        "decoded_words": 65,
+        "family_found": true,
+        "failed_family_is_not_empty_group": false,
+        "status": "PASS"
+      }
+    ]
+  },
+  "corruptions": [
+    {
+      "kind": "equation",
+      "rejected": true,
+      "reason": "membership equation mismatch"
+    },
+    {
+      "kind": "line",
+      "rejected": true,
+      "reason": "line action mismatch"
+    },
+    {
+      "kind": "sample",
+      "rejected": true,
+      "reason": "sample minimal polynomial mismatch"
+    }
+  ],
+  "seconds": 1.566276750061661,
+  "panel_sha256": "a140920564d8e2824e23b42dda9e2dd41d4e7f3d16e15e9165967105f07b59b1",
+  "results_sha256": "3a70b15b2b27fe16f424677e366f7bf1820257d93a5e7f58862fd87e084697e5",
+  "checker_sha256": "664b2f9ed3de59c75006c1c45cbc041dafd2852e2ad2e0ece1b63f9a635ce542"
+}

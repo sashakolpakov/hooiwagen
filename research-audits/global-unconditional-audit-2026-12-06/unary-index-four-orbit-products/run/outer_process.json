@@ -1,0 +1,13 @@
+{
+  "cap_seconds": 225,
+  "exit_code": 0,
+  "freeze_sha256": "8759ca7a137e6dd1410e85f6fb2e2432775c31fba936b3e2c76bd1fb3a9984b0",
+  "launch_or_wait_error": null,
+  "outer_seconds": 3.791010375134647,
+  "panel_read_error": null,
+  "panel_results_sha256": "b6a1302af20be5fed365ad0b2a34ed299f57da383077918e0663309a10b0889a",
+  "status": "PASS",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "timed_out": false
+}

@@ -1,0 +1,12 @@
+{
+  "sources_sha256": {
+    "run.py": "286fe12932a4afd30e0e8c2bf2f74e157c82a5876ddde048c2fdd49b51ca29cc",
+    "acoustic_first_shell.py": "f9310a7d68e2bcc4da1e839a35716ea696d110446cdef5a534ed6665ecddd0f2",
+    "cases.json": "54151e61909266c78270f67c81c916d37c5a47ca3c9281359aa4ee58523aadc2",
+    "protocol.json": "d3176447e3601b16074942eeb1ae6dc3489592145f4617377476f2f65d56afe2"
+  },
+  "gp_binary_sha256": "8f9d67b6b86a84b0ee531e14dafd2f380df74803acbb42cfe8a8febc17c014e2",
+  "gp_version": "GP/PARI CALCULATOR Version 2.17.4 (released)\n         arm64 running darwin (aarch64/GMP-6.3.0 kernel) 64-bit version\n    compiled: Jun 20 2026, Apple clang version 21.0.0 (clang-2100.0.123.102)\n                           threading engine: pthread\n                (readline v8.3 disabled, extended help enabled)",
+  "python": "3.14.6",
+  "platform": "macOS-26.4.1-arm64-arm-64bit-Mach-O"
+}

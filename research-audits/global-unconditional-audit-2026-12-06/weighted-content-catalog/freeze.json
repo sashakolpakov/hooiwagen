@@ -1,0 +1,10 @@
+{
+  "sources": {
+    "PROTOCOL.md": "de7e3628548d9452fee38ffdd96229634da70bda6adb2ba3d79f4d77a2c7d9f3",
+    "build.py": "7ad4e0cb461a606c4145a1341ee6b73c4ddbce1f6cc57e2facf5cf1f27e72ca5",
+    "check_independent.py": "a61dc9f6db6ba20ed21c48a4ee2dfa3866fde6560ebd4cf5348cd81810f9e32a",
+    "worker.py": "6eb805e62c68f6f4a3378c6a57aa220a6637e7f29c2c749adda1a6fba04faed2",
+    "run_once.py": "b3a2c6cf5be9ca3baf02ec0e2e6a44dee50b5423b9b700e5f579cabae70c293c"
+  },
+  "cap_seconds": 30
+}

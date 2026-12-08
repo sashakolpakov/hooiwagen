@@ -1,0 +1,12 @@
+{
+  "research-audits/original-target-2026-12-05/continuation/compiler-modulus-thinning/check.py": "2a1d725ed3c52e391a228108cdac06843480381ad762bd62ad17635f1cce04d9",
+  "research-audits/original-target-2026-12-05/continuation/compiler-modulus-thinning/PROTOCOL.md": "b0b749ed9a7e79d184a3b1661150abd41373a4287de8607ce613775142ea7776",
+  "experiments/dyadic_graph_lift.py": "e0494e877a41f63436c553289dc8049c742eb3874d23034fef7b8099294868c5",
+  "experiments/deterministic_gram_lll.py": "ddf551f285115e34928e7018e28c46d4b61bdc46565b707d2bf5d4d901ccd89f",
+  "experiments/exact_svp.py": "c5cee8d70aea7c9213aa4e5019510690b0d685c3c0ab2c9af0c2e1967b20890f",
+  "experiments/sunit_probe.py": "412f12444a3bc9c34c04fea50a6d5ea674d25b46a7dbecd733ade591a3f6b0f2",
+  "experiments/ramified_filtration.py": "3e2e491faa32700927a0cdf2cd97078f3dc1c9bed5fcb1576bd922c07b5b6bcc",
+  "DYADIC_GRAPH_LIFT.md": "e246cd445fd56d1ced33f8d6f4ce4668706e59a4b60bc1fc08439be228b3968f",
+  "CYCLOTOMIC_SIMILITUDE.md": "2d4eb4d1a045f9cec7429dc664e6d59db01ec3e8f8b1cdec495fe14c445bd5b9",
+  "SHORT_GALOIS_CLASS_RELATIONS.md": "5499e2dd1210101b367476a26dd7c60a5714c7ba1002fb34cc2805c2cab22ef0"
+}

@@ -1,0 +1,31 @@
+# Listing affordable words along an entire polynomial syndrome curve
+
+Let \(\omega\) have order \(2N\) in a finite extension \(K/\mathbb F_p\) of odd characteristic, \(N\) dyadic. Let \(b\) be odd. The input consists of polynomials \(P_0,\ldots,P_{2s-1}\in K[A]\) of degree at most \(h\), and a finite written alphabet \(C\subset\mathbb F_p^\times\) of allowed nonzero coefficients. For \(a\in\mathbb F_p\) seek a word \(w\) with at most \(s\) nonzero entries, all in \(C\), such that
+\[
+         w(\omega^{b+2j})=P_j(a),\qquad 0\le j<2s .
+\]
+For signed integer lifts require distinct residues for the allowed integers, or supply and charge the lift menu separately. There is a randomized expected polynomial bit-time algorithm in \(N,s,h,|C|,[K:\mathbb F_p],\log p\) and the written data. It lists every compatible word together with its parameter set, representing the whole field by a single label if all inputs give the same syndrome. Thus it prices the word and parameter jointly, including at binary-size primes.
+
+## The locator over the rational function field
+
+Use each candidate support size \(t=1,\dots,\min(s,N)\). Form the Hankel determinant \(\Delta_t(A)=\det(P_{i+j}(A))_{0\le i,j<t}\). On a genuine size-\(t\) word the determinant is nonzero, since it is a Vandermonde square times the product of its nonzero amplitudes \(w_d\omega^{bd}\). If the polynomial is identically zero, skip the size. Otherwise use Cramer's rule on these \(t\) rows and the next column \(P_{i+t}\) to form a locator \(L_t(A,Z)\), with leading coefficient \(\Delta_t(A)\) in \(Z\). It has \(Z\)-degree \(t\) and its coefficients have \(A\)-degree at most \(th\). On a size-\(t\) word its roots are precisely \(\omega^{2d}\) for the occupied sites \(d\).
+
+Test the \(N\) site roots \(\eta_d=\omega^{2d}\) by polynomial identity in \(A\). At most \(t\) sites give \(L_t(A,\eta_d)\equiv0\). If fewer than \(t\) do, every genuine parameter is a root of some nonzero \(L_t(A,\eta_d)\). There are at most \(Nth\) such parameters. Find roots by finite-field polynomial arithmetic, retaining only \(a\in\mathbb F_p\), and check the actual support, weights, alphabet and all \(2s\) moments. Points with \(\Delta_t(a)=0\) cannot have size \(t\); the smaller sizes are tested independently.
+
+If exactly \(t\) identities hold, they specify the only possible size-\(t\) support. Invert its constant Vandermonde matrix on the first \(t\) rows and divide out the fixed phases. Each coefficient is now an explicit polynomial in \(A\) of degree at most \(h\). Any nonidentical excess moment restricts \(a\) to at most \(h\) roots. If all excess equations are identities but one coefficient is nonconstant, requiring it to lie in \(C\) gives at most \(|C|h\) candidates. Verify all candidates as above. If the coefficients and the excess moments all agree identically, one constant word works on the whole field when its coefficients are in \(C\). The zero word is handled by the simultaneous zeros of the input polynomials, again returning the whole field if all vanish identically. Root extraction can use a gcd with \(A^p-A\) computed by modular powering before randomized finite-field factoring. The field degree, the actual polynomial degrees and the numerical alphabet size are all charged.
+
+## A consequence for transporting odd-prime moment checks
+
+Assign arbitrary integral symbols \(w_a\in R_N\) with support at most \(s\) and coefficients of magnitude at most \(W<p/2\). Suppose every sum-zero word passing the first \(k\) source moments vanishes after placement at the \(2s\) target checks above. For each \(j\), the function \(a\mapsto w_a(\omega^{b+2j})\) then belongs to the row span of the source check matrix over \(K\). Indeed the integral exact-sum-zero lifts cover its entire \(\mathbb F_p\) kernel. Its entries are therefore values of a polynomial of degree at most \(k-1\).
+
+In fact the simultaneous table is constant once
+\[
+                 p>N(k-1),\qquad p>(2W+1)(k-1).
+\]
+To see this, let \(t>0\) be the largest actual support size. The Cramer locator can be written as the determinant of the \(t\)-by-\((t+1)\) Hankel rows augmented by the last row \(1,Z,\ldots,Z^t\), up to sign. At a size-\(t\) label it vanishes at its \(t\) site roots. At a label of smaller size all the \(t\)-by-\(t\) Hankel minors vanish, so the locator vanishes at **every** site root. Count pairs of a parameter and a site at which it vanishes. There are at least \(tp\) such pairs. If every \(L_t(A,\eta_d)\) were nonzero, the degree bound would give at most \(Nth\), with \(h=k-1\). Hence some fixed site \(\eta\) is identically a root, and occurs at every size-\(t\) label.
+
+Replace \(P_j\) by \(P_{j+1}-\eta P_j\). This removes that site whenever present, preserves each other nonzero amplitude up to a nonzero site multiplier, and reduces the maximum support by at least one on the entire table. There are still enough consecutive readings for twice the new maximum. Repeat with the remaining sites. This proves that the union of the original supports has size at most \(s\). Constant Vandermonde inversion on this union expresses each original coefficient as a polynomial of degree at most \(k-1\). Its values lie in the \(2W+1\) signed residues, so the second inequality forces it to be constant. The signed lifts are distinct.
+
+The order of the \(N(k-1)\) condition is necessary already for two checks and one-term symbols. For \(p\equiv1\bmod 2N\), put \(u=(p-1)/(2N)\), take \(b=1\), and set the zero label to zero. At each other \(a\), choose the signed monomial with value \(a^u\) at \(\omega\). Its value at \(\omega^3\) is \(a^{3u}\), including the sign. This varying table therefore transfers \(k=3u+1\) moments into both checks. Here \(p/ (N(k-1))\) approaches \(2/3\) as \(p\) grows.
+
+The placement result applies even when \(p\) splits. It requires these consecutive target checks and leaves other defining sets and larger physical symbol costs open. In the positive listing algorithm the syndrome curve and its degree bound are supplied. There is no construction here of a curve of bounded degree covering a minimizer on every unrestricted input. [Arbitrary-track index bound](ARBITRARY_TABLE_MOMENT_TRANSFER.md)

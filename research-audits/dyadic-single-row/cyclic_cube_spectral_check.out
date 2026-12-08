@@ -1,0 +1,9 @@
+t=4 determinant=8282 quotient_order=4141 generator_trials=[((2, 0, 2, 0), 101), ((1, -1, 0, 0), 41), ((1, 1, 0, 0), 41), ((1, 0, -1, 0), 4141)]
+a=Q*F^-1*g=(499, -60, -410, 41) nonzero_labels=4140 grade_two_words=24
+distinct_squared_costs=838 distinct_walk_gaps=1035
+squared_cost_min=339562/17147881 minimizing_labels=[697, 1312, 2829, 3444] source_grades={2: 4}
+squared_cost_next=343703/17147881 next_labels=[415, 1726, 2415, 3726]
+Fourier_min_labels=[697, 1312, 2829, 3444] signature=(41, 41, 410, 410) source_grades={2: 4}
+Fourier_winning_words=[(697, (0, -1, 0, -1)), (1312, (1, 0, 1, 0)), (2829, (-1, 0, -1, 0)), (3444, (0, 1, 0, 1))]
+walk_gap=[0.09463824451907769648152418935535655125 +/- 7.45e-39] next_gap=[0.09564818814148755106288645531196962117 +/- 8.88e-39] precision_bits=128
+all_label_rows_sha256=161e358df0aa2eb912f3e1355d54ae3632c41f592c412c892804831ed80da2ce

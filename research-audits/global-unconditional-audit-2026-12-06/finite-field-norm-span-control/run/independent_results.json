@@ -1,0 +1,287 @@
+{
+  "status": "PASS",
+  "completed_cases": 8,
+  "independent_domain_points": 187,
+  "cases": [
+    {
+      "id": "q2_f1_r1_k3",
+      "points": 2,
+      "columns": 9,
+      "rank": 2,
+      "strata": [
+        {
+          "active": [],
+          "points": 1,
+          "rank": 1
+        },
+        {
+          "active": [
+            0
+          ],
+          "points": 1,
+          "rank": 1
+        }
+      ],
+      "tuple_offers": 2,
+      "maximum_carry_width": 4,
+      "physical_norm_method": "multiplication-matrix determinant",
+      "wrap_verified": true,
+      "zero_support_verified": true,
+      "other_field_operation_counts": "Producer instrumentation; nonnegativity and table counts checked.",
+      "status": "PASS",
+      "sha256": "f2180b074bf49db5ad720ab32d89df14a0a475f4ba2202b56350309083298bf9"
+    },
+    {
+      "id": "q2_f2_r1_k2",
+      "points": 4,
+      "columns": 7,
+      "rank": 3,
+      "strata": [
+        {
+          "active": [],
+          "points": 1,
+          "rank": 1
+        },
+        {
+          "active": [
+            0
+          ],
+          "points": 3,
+          "rank": 2
+        }
+      ],
+      "tuple_offers": 6,
+      "maximum_carry_width": 3,
+      "physical_norm_method": "multiplication-matrix determinant",
+      "wrap_verified": true,
+      "zero_support_verified": true,
+      "other_field_operation_counts": "Producer instrumentation; nonnegativity and table counts checked.",
+      "status": "PASS",
+      "sha256": "69d96d2fa88c45fab19ddc3aa54deed219e457462b2a5e97d8992162dea2ffd2"
+    },
+    {
+      "id": "q2_f3_r1_k2",
+      "points": 8,
+      "columns": 7,
+      "rank": 3,
+      "strata": [
+        {
+          "active": [],
+          "points": 1,
+          "rank": 1
+        },
+        {
+          "active": [
+            0
+          ],
+          "points": 7,
+          "rank": 2
+        }
+      ],
+      "tuple_offers": 14,
+      "maximum_carry_width": 3,
+      "physical_norm_method": "multiplication-matrix determinant",
+      "wrap_verified": true,
+      "zero_support_verified": true,
+      "other_field_operation_counts": "Producer instrumentation; nonnegativity and table counts checked.",
+      "status": "PASS",
+      "sha256": "9875e9acf25e8d969c176c345ae1d91c882f9851cbd0d4b867eecdb34e84a930"
+    },
+    {
+      "id": "q3_f1_r1_k3",
+      "points": 3,
+      "columns": 9,
+      "rank": 3,
+      "strata": [
+        {
+          "active": [],
+          "points": 1,
+          "rank": 1
+        },
+        {
+          "active": [
+            0
+          ],
+          "points": 2,
+          "rank": 2
+        }
+      ],
+      "tuple_offers": 3,
+      "maximum_carry_width": 2,
+      "physical_norm_method": "multiplication-matrix determinant",
+      "wrap_verified": true,
+      "zero_support_verified": true,
+      "other_field_operation_counts": "Producer instrumentation; nonnegativity and table counts checked.",
+      "status": "PASS",
+      "sha256": "364677802b0b010fedbbcee462a370e53b38796b2d0285debb26dfa82c326bd0"
+    },
+    {
+      "id": "q3_f2_r1_k3",
+      "points": 9,
+      "columns": 9,
+      "rank": 6,
+      "strata": [
+        {
+          "active": [],
+          "points": 1,
+          "rank": 1
+        },
+        {
+          "active": [
+            0
+          ],
+          "points": 8,
+          "rank": 5
+        }
+      ],
+      "tuple_offers": 12,
+      "maximum_carry_width": 2,
+      "physical_norm_method": "multiplication-matrix determinant",
+      "wrap_verified": true,
+      "zero_support_verified": true,
+      "other_field_operation_counts": "Producer instrumentation; nonnegativity and table counts checked.",
+      "status": "PASS",
+      "sha256": "cd0c49ede64f2421b0702e527f9465809bb8276cfd4c01c93024cf3552a540f5"
+    },
+    {
+      "id": "q2_f2_r2_k2",
+      "points": 16,
+      "columns": 14,
+      "rank": 8,
+      "strata": [
+        {
+          "active": [],
+          "points": 1,
+          "rank": 1
+        },
+        {
+          "active": [
+            0
+          ],
+          "points": 3,
+          "rank": 2
+        },
+        {
+          "active": [
+            1
+          ],
+          "points": 3,
+          "rank": 2
+        },
+        {
+          "active": [
+            0,
+            1
+          ],
+          "points": 9,
+          "rank": 5
+        }
+      ],
+      "tuple_offers": 32,
+      "maximum_carry_width": 9,
+      "physical_norm_method": "multiplication-matrix determinant",
+      "wrap_verified": true,
+      "zero_support_verified": true,
+      "other_field_operation_counts": "Producer instrumentation; nonnegativity and table counts checked.",
+      "status": "PASS",
+      "sha256": "e47559d7a5703fcded3edca5e0654fafb1bc7d6ce08e8768f2028a54e306b37c"
+    },
+    {
+      "id": "q2_f3_r2_k2",
+      "points": 64,
+      "columns": 14,
+      "rank": 8,
+      "strata": [
+        {
+          "active": [],
+          "points": 1,
+          "rank": 1
+        },
+        {
+          "active": [
+            0
+          ],
+          "points": 7,
+          "rank": 2
+        },
+        {
+          "active": [
+            1
+          ],
+          "points": 7,
+          "rank": 2
+        },
+        {
+          "active": [
+            0,
+            1
+          ],
+          "points": 49,
+          "rank": 5
+        }
+      ],
+      "tuple_offers": 112,
+      "maximum_carry_width": 9,
+      "physical_norm_method": "multiplication-matrix determinant",
+      "wrap_verified": true,
+      "zero_support_verified": true,
+      "other_field_operation_counts": "Producer instrumentation; nonnegativity and table counts checked.",
+      "status": "PASS",
+      "sha256": "2e839c3e277acb43981c3c79bd456208a9c19029b7bc418302160d8419041591"
+    },
+    {
+      "id": "q3_f2_r2_k2",
+      "points": 81,
+      "columns": 14,
+      "rank": 13,
+      "strata": [
+        {
+          "active": [],
+          "points": 1,
+          "rank": 1
+        },
+        {
+          "active": [
+            0
+          ],
+          "points": 8,
+          "rank": 3
+        },
+        {
+          "active": [
+            1
+          ],
+          "points": 8,
+          "rank": 3
+        },
+        {
+          "active": [
+            0,
+            1
+          ],
+          "points": 64,
+          "rank": 11
+        }
+      ],
+      "tuple_offers": 114,
+      "maximum_carry_width": 4,
+      "physical_norm_method": "multiplication-matrix determinant",
+      "wrap_verified": true,
+      "zero_support_verified": true,
+      "other_field_operation_counts": "Producer instrumentation; nonnegativity and table counts checked.",
+      "status": "PASS",
+      "sha256": "136ddcf99cb931b4111d04d79423db72ab7450532b0ae36f34a559b4aa000ccd"
+    }
+  ],
+  "corruptions_rejected": 3,
+  "corruption_scope": [
+    "known constant coefficient in a true relation",
+    "origin omitted from the first case",
+    "one times one multiplication"
+  ],
+  "panel_sha256": "8b9bf7b30713b643618679e71ef63237cc45d31073cc614529a495b79af342ba",
+  "results_sha256": "c3207e878717094f99face5ad53e7871c8b8cde666802b560e74010aefcddde8",
+  "freeze_sha256": "d51264cc7dc5731fe61b61ab7ce1b775c0d407eef9fee2ccb1b4c9be45722515",
+  "producer_imports": false,
+  "seconds": 0.07662504189647734
+}

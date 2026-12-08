@@ -1,0 +1,33 @@
+{
+  "profile": [
+    28,
+    8,
+    0,
+    4,
+    0,
+    -4,
+    0,
+    -8
+  ],
+  "profile_norm": 132705746944,
+  "carry": [
+    -2,
+    1,
+    3,
+    5,
+    5,
+    0,
+    1,
+    2
+  ],
+  "ideal_norm_histogram": {
+    "16": 16,
+    "1": 128,
+    "2": 64,
+    "4": 32,
+    "8": 16
+  },
+  "zero_determinant_prefixes": 16,
+  "rejected_prefixes": 0,
+  "prefixes": 256
+}

@@ -1,0 +1,3 @@
+n=8, norm-four numerators=2848, stabilizer=32, nonzero diagonal k<=n-2: {0: 1, 1: 1, 2: 4, 3: 8, 4: 12, 5: 32, 6: 56}
+n=16, norm-four numerators=19520, stabilizer=64, nonzero diagonal k<=n-2: {0: 1, 1: 1, 6: 8, 7: 16, 8: 8, 10: 16, 11: 32, 12: 48, 13: 128, 14: 192}
+n=32, norm-four numerators=143488, stabilizer=128, nonzero diagonal k<=n-2: {0: 1, 1: 1, 14: 16, 15: 32, 16: 16, 22: 32, 23: 64, 24: 32, 26: 64, 27: 128, 28: 192, 29: 512, 30: 704}

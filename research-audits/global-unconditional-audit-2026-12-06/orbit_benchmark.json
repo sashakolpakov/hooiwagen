@@ -1,0 +1,70 @@
+{
+  "fixture": "K=1+X+X^3, S=M=4",
+  "rows": [
+    {
+      "degree": 16,
+      "method": "reference",
+      "minimum": 32,
+      "signed_shell_size": 32,
+      "shell_sha256": "8f5bb6af9f1add0b5feca9b6b11e4357c7b878f99e5c105e222007c8395127cf",
+      "seconds": 4.200028458144516,
+      "counts": {
+        "initial carry candidates": 34145,
+        "solvable carries priced": 34145,
+        "coarse representatives": 33
+      },
+      "status": "completed",
+      "process_seconds": 4.295690624974668
+    },
+    {
+      "degree": 16,
+      "method": "orbit",
+      "minimum": 32,
+      "signed_shell_size": 32,
+      "shell_sha256": "8f5bb6af9f1add0b5feca9b6b11e4357c7b878f99e5c105e222007c8395127cf",
+      "seconds": 0.13727475004270673,
+      "counts": {
+        "anchored candidates": 4092,
+        "nonzero carry orbits": 1067,
+        "canonical rejects": 3025,
+        "initial carry candidates": 1068,
+        "solvable carries priced": 1068,
+        "coarse representatives": 33,
+        "elapsed seconds": 0.13724779104813933
+      },
+      "status": "completed",
+      "process_seconds": 0.2374906660988927
+    },
+    {
+      "degree": 32,
+      "method": "reference",
+      "status": "timeout",
+      "wall_cap_seconds": 45,
+      "process_seconds": 45.017236666055396
+    },
+    {
+      "degree": 32,
+      "method": "orbit",
+      "minimum": 32,
+      "signed_shell_size": 64,
+      "shell_sha256": "d21c976aa305745ccb1b3ca05b6ddc40b6da6848e7d700084e2a485fb061dc29",
+      "seconds": 4.9128270000219345,
+      "counts": {
+        "anchored candidates": 37884,
+        "nonzero carry orbits": 9643,
+        "canonical rejects": 28241,
+        "initial carry candidates": 9644,
+        "solvable carries priced": 9644,
+        "coarse representatives": 65,
+        "elapsed seconds": 4.912749832961708
+      },
+      "status": "completed",
+      "process_seconds": 5.069633624982089
+    }
+  ],
+  "source_sha256": {
+    "ORBIT_PROTOCOL.md": "00c60bc92c0d355b9735a7bb4aeeee180937ddf7265d9f400f674577466e6912",
+    "orbit_carry_check.py": "045142754c8e922b9815bb2927ae5a076d319909111e2c916759f8d47d3e4556",
+    "orbit_benchmark.py": "4601f23734407d03073e7aa5df8b46a899da93fc4a2d87c66ddf0334abe3695d"
+  }
+}

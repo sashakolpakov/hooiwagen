@@ -1,0 +1,45 @@
+{
+  "corruptions": [
+    {
+      "kind": "original_word",
+      "rejected": true
+    },
+    {
+      "kind": "square_completion",
+      "rejected": true
+    },
+    {
+      "kind": "tree_digest_binding",
+      "rejected": true
+    }
+  ],
+  "corruptions_rejected": 3,
+  "digest": 1514139613850735798,
+  "freeze_sha256": "052c895658bb74cd90addd4c02af53e969a53c7deebb905cf269b796c08a8088",
+  "frontier": [],
+  "frozen_hashes_checked": 34,
+  "improvement_count": 1,
+  "independent_processed_nodes": 790092,
+  "inherited_lower_bound": 34,
+  "lower_bound": 44,
+  "mathematical_status": "EXACT",
+  "minimum": 44,
+  "replayed_counts": {
+    "candidate_offers": 790091,
+    "empty_intervals": 178524,
+    "events": 2370276,
+    "grid_tightenings": 0,
+    "improvements": 1,
+    "leaf_nodes": 2,
+    "nonzero_leaves": 1,
+    "processed_nodes": 790092,
+    "used_rejections": 3
+  },
+  "results_sha256": "da2e6de6d76245f1658ce25e0441f03f9281989ab6fd34096301c89e95590c4c",
+  "scope": "Independent complete deterministic tree or stopped prefix; no GP producer import.",
+  "seconds": 15.346734165912494,
+  "status": "PASS",
+  "stop_code": 0,
+  "tree_verified": true,
+  "validated_upper_bound": 44
+}

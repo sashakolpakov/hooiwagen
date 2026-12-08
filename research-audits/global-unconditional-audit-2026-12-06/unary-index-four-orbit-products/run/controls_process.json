@@ -1,0 +1,15 @@
+{
+  "args": [
+    "controls"
+  ],
+  "cap_seconds": 15,
+  "elapsed_seconds": 0.35614729207009077,
+  "exit_code": 0,
+  "launch_or_wait_error": null,
+  "script": "worker.py",
+  "stderr": "controls.stderr",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "stdout": "controls.stdout",
+  "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "timed_out": false
+}

@@ -1,0 +1,21 @@
+{
+  "command": [
+    "gp",
+    "-q",
+    "-f",
+    "-s",
+    "768000000",
+    "experiments/one_word_lll_selector.gp"
+  ],
+  "source_sha256": {
+    "experiments/one_word_lll_selector.gp": "3cf6b7cda3dca66e2065a0583b45b1a07bad843e191b5eb8cec2ab961d396522",
+    "experiments/one_word_binary_frame.gp": "03f4b37b16bcd17d5236a3288b49144dee8bad8de1c02771cbaa4c9b8a6058a8",
+    "experiments/exact_gram_ball.gp": "57cd8c0eb22b8aa27d2d61faef7c77e505fda2c93a9a7ee69da61d50e43dedc3"
+  },
+  "protocol_sha256": "b4a2d25388b34c3f1fdbce92f89562d9333bbbed457aef7c86e6811e987628ef",
+  "wall_limit_seconds": 20,
+  "wall_seconds": 6.138415707973763,
+  "returncode": 0,
+  "stdout": "native_fixture p=3 degree=16 binary_distance=8 odd_distance=9 normalized_odd_tracks_tested=8182 mixed_support=1 square_outside_scalars=1\nnative_fixture p=11 degree=16 binary_distance=8 odd_distance=6 normalized_odd_tracks_tested=302 mixed_support=1 square_outside_scalars=1\ncase n=16 true_p=3 LLL_column_energies=[2, 2, 2, 2, 2, 4, 4, 4, 4, 4, 4, 4, 4, 4, 2, 4, 4, 4, 6, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4] cheapest_LLL=2 parent_min=2\n trial_p=3 probes=32 total_p_divisions=0 distinct_raw=26 raw_pA_columns=[] admitted_columns=[] admitted_pA_columns=[]\n  root_calls_[column,true_pA,[status,[signed_count,rank,frame]]]=[] rejected=32 reused=0 skipped_distinct=0 timeouts=0\n  hit_energies=[] cheapest_LLL_hits=0 true_shortest_LLL_hits=0\n trial_p=11 probes=32 total_p_divisions=0 distinct_raw=26 raw_pA_columns=[] admitted_columns=[] admitted_pA_columns=[]\n  root_calls_[column,true_pA,[status,[signed_count,rank,frame]]]=[] rejected=32 reused=0 skipped_distinct=0 timeouts=0\n  hit_energies=[] cheapest_LLL_hits=0 true_shortest_LLL_hits=0\ncase n=16 true_p=11 LLL_column_energies=[2, 2, 2, 2, 2, 4, 2, 2, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 6, 4, 4, 4, 4, 6, 4, 4, 4, 4, 6] cheapest_LLL=2 parent_min=2\n trial_p=3 probes=32 total_p_divisions=0 distinct_raw=27 raw_pA_columns=[] admitted_columns=[] admitted_pA_columns=[]\n  root_calls_[column,true_pA,[status,[signed_count,rank,frame]]]=[] rejected=32 reused=0 skipped_distinct=0 timeouts=0\n  hit_energies=[] cheapest_LLL_hits=0 true_shortest_LLL_hits=0\n trial_p=11 probes=32 total_p_divisions=0 distinct_raw=27 raw_pA_columns=[] admitted_columns=[] admitted_pA_columns=[]\n  root_calls_[column,true_pA,[status,[signed_count,rank,frame]]]=[] rejected=32 reused=0 skipped_distinct=0 timeouts=0\n  hit_energies=[] cheapest_LLL_hits=0 true_shortest_LLL_hits=0\ncase n=32 true_p=3 LLL_column_energies=[6, 6, 6, 8, 8, 12, 12, 14, 12, 14, 12, 14, 14, 12, 14, 10, 16, 12, 14, 12, 12, 12, 14, 12, 10, 16, 14, 12, 12, 10, 12, 12, 20, 16, 12, 12, 10, 10, 10, 12, 16, 14, 14, 12, 12, 18, 14, 10, 12, 12, 16, 12, 14, 14, 10, 14, 16, 12, 14, 12, 14, 10, 12, 10] cheapest_LLL=6 parent_min=timeout_3s\n trial_p=3 probes=64 total_p_divisions=0 distinct_raw=62 raw_pA_columns=[1, 2, 3] admitted_columns=[1, 2, 3] admitted_pA_columns=[1, 2, 3]\n  root_calls_[column,true_pA,[status,[signed_count,rank,frame]]]=[[1, 1, [\"done\", [128, 64, 1]]]] rejected=61 reused=2 skipped_distinct=0 timeouts=0\n  hit_energies=[6, 6, 6] cheapest_LLL_hits=3 true_shortest_LLL_hits=unknown\n trial_p=11 probes=64 total_p_divisions=0 distinct_raw=62 raw_pA_columns=[] admitted_columns=[] admitted_pA_columns=[]\n  root_calls_[column,true_pA,[status,[signed_count,rank,frame]]]=[] rejected=64 reused=0 skipped_distinct=0 timeouts=0\n  hit_energies=[] cheapest_LLL_hits=0 true_shortest_LLL_hits=unknown\n",
+  "stderr": ""
+}

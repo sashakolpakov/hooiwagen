@@ -1,0 +1,8661 @@
+{
+  "manifest_sha256": "5fcd8aa516e76f4f2bcc160ce5822a12059e807c16e480a9801b2c0804cd031d",
+  "shells": [
+    {
+      "id": "3R-n4",
+      "dimension": 16,
+      "word_count": 8,
+      "distinct_trit_labels": 8,
+      "base_energy": 18,
+      "degree": 4,
+      "A": 1537,
+      "unique_trials": 253,
+      "tie_multiplicities": {
+        "1": 253,
+        "2": 3
+      },
+      "untreated_source_tie_histogram": {
+        "8": 256
+      },
+      "words": [
+        [
+          1,
+          0,
+          0,
+          0,
+          3,
+          0,
+          0,
+          0,
+          2,
+          0,
+          0,
+          0,
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          3,
+          0,
+          0,
+          0,
+          2,
+          0,
+          0,
+          0,
+          2,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          3,
+          0,
+          0,
+          0,
+          2,
+          0,
+          0,
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          3,
+          0,
+          0,
+          0,
+          2,
+          0,
+          0,
+          0,
+          2
+        ],
+        [
+          -1,
+          0,
+          0,
+          0,
+          -3,
+          0,
+          0,
+          0,
+          -2,
+          0,
+          0,
+          0,
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          -1,
+          0,
+          0,
+          0,
+          -3,
+          0,
+          0,
+          0,
+          -2,
+          0,
+          0,
+          0,
+          -2,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          -1,
+          0,
+          0,
+          0,
+          -3,
+          0,
+          0,
+          0,
+          -2,
+          0,
+          0,
+          0,
+          -2,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          0,
+          -3,
+          0,
+          0,
+          0,
+          -2,
+          0,
+          0,
+          0,
+          -2
+        ]
+      ],
+      "trials": [
+        {
+          "seed": 0,
+          "minimum_score": 624,
+          "tied_word_indices": [
+            7
+          ],
+          "lexicographic_minimum": 28290
+        },
+        {
+          "seed": 1,
+          "minimum_score": 605,
+          "tied_word_indices": [
+            6
+          ],
+          "lexicographic_minimum": 28271
+        },
+        {
+          "seed": 2,
+          "minimum_score": 704,
+          "tied_word_indices": [
+            3
+          ],
+          "lexicographic_minimum": 28370
+        },
+        {
+          "seed": 3,
+          "minimum_score": 615,
+          "tied_word_indices": [
+            3
+          ],
+          "lexicographic_minimum": 28281
+        },
+        {
+          "seed": 4,
+          "minimum_score": 797,
+          "tied_word_indices": [
+            2
+          ],
+          "lexicographic_minimum": 28463
+        },
+        {
+          "seed": 5,
+          "minimum_score": 732,
+          "tied_word_indices": [
+            2,
+            6
+          ],
+          "lexicographic_minimum": 28398
+        },
+        {
+          "seed": 6,
+          "minimum_score": 708,
+          "tied_word_indices": [
+            3
+          ],
+          "lexicographic_minimum": 28374
+        },
+        {
+          "seed": 7,
+          "minimum_score": 707,
+          "tied_word_indices": [
+            3
+          ],
+          "lexicographic_minimum": 28373
+        },
+        {
+          "seed": 8,
+          "minimum_score": 535,
+          "tied_word_indices": [
+            4
+          ],
+          "lexicographic_minimum": 28201
+        },
+        {
+          "seed": 9,
+          "minimum_score": 633,
+          "tied_word_indices": [
+            4
+          ],
+          "lexicographic_minimum": 28299
+        },
+        {
+          "seed": 10,
+          "minimum_score": 776,
+          "tied_word_indices": [
+            3,
+            7
+          ],
+          "lexicographic_minimum": 28442
+        },
+        {
+          "seed": 11,
+          "minimum_score": 791,
+          "tied_word_indices": [
+            5
+          ],
+          "lexicographic_minimum": 28457
+        },
+        {
+          "seed": 12,
+          "minimum_score": 667,
+          "tied_word_indices": [
+            2
+          ],
+          "lexicographic_minimum": 28333
+        },
+        {
+          "seed": 13,
+          "minimum_score": 726,
+          "tied_word_indices": [
+            3
+          ],
+          "lexicographic_minimum": 28392
+        },
+        {
+          "seed": 14,
+          "minimum_score": 636,
+          "tied_word_indices": [
+            7
+          ],
+          "lexicographic_minimum": 28302
+        },
+        {
+          "seed": 15,
+          "minimum_score": 590,
+          "tied_word_indices": [
+            4
+          ],
+          "lexicographic_minimum": 28256
+        },
+        {
+          "seed": 16,
+          "minimum_score": 705,
+          "tied_word_indices": [
+            2
+          ],
+          "lexicographic_minimum": 28371
+        },
+        {
+          "seed": 17,
+          "minimum_score": 881,
+          "tied_word_indices": [
+            2
+          ],
+          "lexicographic_minimum": 28547
+        },
+        {
+          "seed": 18,
+          "minimum_score": 788,
+          "tied_word_indices": [
+            6
+          ],
+          "lexicographic_minimum": 28454
+        },
+        {
+          "seed": 19,
+          "minimum_score": 798,
+          "tied_word_indices": [
+            5
+          ],
+          "lexicographic_minimum": 28464
+        },
+        {
+          "seed": 20,
+          "minimum_score": 637,
+          "tied_word_indices": [
+            0
+          ],
+          "lexicographic_minimum": 28303
+        },
+        {
+          "seed": 21,
+          "minimum_score": 541,
+          "tied_word_indices": [
+            0
+          ],
+          "lexicographic_minimum": 28207
+        },
+        {
+          "seed": 22,
+          "minimum_score": 696,
+          "tied_word_indices": [
+            6
+          ],
+          "lexicographic_minimum": 28362
+        },
+        {
+          "seed": 23,
+          "minimum_score": 674,
+          "tied_word_indices": [
+            0
+          ],
+          "lexicographic_minimum": 28340
+        },
+        {
+          "seed": 24,
+          "minimum_score": 548,
+          "tied_word_indices": [
+            7
+          ],
+          "lexicographic_minimum": 28214
+        },
+        {
+          "seed": 25,
+          "minimum_score": 579,
+          "tied_word_indices": [
+            6
+          ],
+          "lexicographic_minimum": 28245
+        },
+        {
+          "seed": 26,
+          "minimum_score": 699,
+          "tied_word_indices": [
+            7
+          ],
+          "lexicographic_minimum": 28365
+        },
+        {
+          "seed": 27,
+          "minimum_score": 639,
+          "tied_word_indices": [
+            0
+          ],
+          "lexicographic_minimum": 28305
+        },
+        {
+          "seed": 28,
+          "minimum_score": 623,
+          "tied_word_indices": [
+            1
+          ],
+          "lexicographic_minimum": 28289
+        },
+        {
+          "seed": 29,
+          "minimum_score": 605,
+          "tied_word_indices": [
+            0
+          ],
+          "lexicographic_minimum": 28271
+        },
+        {
+          "seed": 30,
+          "minimum_score": 847,
+          "tied_word_indices": [
+            7
+          ],
+          "lexicographic_minimum": 28513
+        },
+        {
+          "seed": 31,
+          "minimum_score": 670,
+          "tied_word_indices": [
+            4
+          ],
+          "lexicographic_minimum": 28336
+        },
+        {
+          "seed": 32,
+          "minimum_score": 487,
+          "tied_word_indices": [
+            2
+          ],
+          "lexicographic_minimum": 28153
+        },
+        {
+          "seed": 33,
+          "minimum_score": 415,
+          "tied_word_indices": [
+            2
+          ],
+          "lexicographic_minimum": 28081
+        },
+        {
+          "seed": 34,
+          "minimum_score": 735,
+          "tied_word_indices": [
+            3
+          ],
+          "lexicographic_minimum": 28401
+        },
+        {
+          "seed": 35,
+          "minimum_score": 692,
+          "tied_word_indices": [
+            6
+          ],
+          "lexicographic_minimum": 28358
+        },
+        {
+          "seed": 36,
+          "minimum_score": 667,
+          "tied_word_indices": [
+            1
+          ],
+          "lexicographic_minimum": 28333
+        },
+        {
+          "seed": 37,
+          "minimum_score": 568,
+          "tied_word_indices": [
+            2
+          ],
+          "lexicographic_minimum": 28234
+        },
+        {
+          "seed": 38,
+          "minimum_score": 816,
+          "tied_word_indices": [
+            3
+          ],
+          "lexicographic_minimum": 28482
+        },
+        {
+          "seed": 39,
+          "minimum_score": 826,
+          "tied_word_indices": [
+            3
+          ],
+          "lexicographic_minimum": 28492
+        },
+        {
+          "seed": 40,
+          "minimum_score": 642,
+          "tied_word_indices": [
+            2
+          ],
+          "lexicographic_minimum": 28308
+        },
+        {
+          "seed": 41,
+          "minimum_score": 547,
+          "tied_word_indices": [
+            4
+          ],
+          "lexicographic_minimum": 28213
+        },
+        {
+          "seed": 42,
+          "minimum_score": 709,
+          "tied_word_indices": [
+            1
+          ],
+          "lexicographic_minimum": 28375
+        },
+        {
+          "seed": 43,
+          "minimum_score": 676,
+          "tied_word_indices": [
+            3
+          ],
+          "lexicographic_minimum": 28342
+        },
+        {
+          "seed": 44,
+          "minimum_score": 743,
+          "tied_word_indices": [
+            0
+          ],
+          "lexicographic_minimum": 28409
+        },
+        {
+          "seed": 45,
+          "minimum_score": 747,
+          "tied_word_indices": [
+            5
+          ],
+          "lexicographic_minimum": 28413
+        },
+        {
+          "seed": 46,
+          "minimum_score": 697,
+          "tied_word_indices": [
+            5
+          ],
+          "lexicographic_minimum": 28363
+        },
+        {
+          "seed": 47,
+          "minimum_score": 881,
+          "tied_word_indices": [
+            5
+          ],
+          "lexicographic_minimum": 28547
+        },
+        {
+          "seed": 48,
+          "minimum_score": 735,
+          "tied_word_indices": [
+            0
+          ],
+          "lexicographic_minimum": 28401
+        },
+        {
+          "seed": 49,
+          "minimum_score": 530,
+          "tied_word_indices": [
+            2
+          ],
+          "lexicographic_minimum": 28196
+        },
+        {
+          "seed": 50,
+          "minimum_score": 777,
+          "tied_word_indices": [
+            2,
+            7
+          ],
+          "lexicographic_minimum": 28443
+        },
+        {
+          "seed": 51,
+          "minimum_score": 656,
+          "tied_word_indices": [
+            6
+          ],
+          "lexicographic_minimum": 28322
+        },
+        {
+          "seed": 52,
+          "minimum_score": 863,
+          "tied_word_indices": [
+            5
+          ],
+          "lexicographic_minimum": 28529
+        },
+        {
+          "seed": 53,
+          "minimum_score": 738,
+          "tied_word_indices": [
+            5
+          ],
+          "lexicographic_minimum": 28404
+        },
+        {
+          "seed": 54,
+          "minimum_score": 641,
+          "tied_word_indices": [
+            0
+          ],
+          "lexicographic_minimum": 28307
+        },
+        {
+          "seed": 55,
+          "minimum_score": 581,
+          "tied_word_indices": [
+            6
+          ],
+          "lexicographic_minimum": 28247
+        },
+        {
+          "seed": 56,
+          "minimum_score": 598,
+          "tied_word_indices": [
+            7
+          ],
+          "lexicographic_minimum": 28264
+        },
+        {
+          "seed": 57,
+          "minimum_score": 653,
+          "tied_word_indices": [
+            3
+          ],
+          "lexicographic_minimum": 28319
+        },
+        {
+          "seed": 58,
+          "minimum_score": 635,
+          "tied_word_indices": [
+            4
+          ],
+          "lexicographic_minimum": 28301
+        },
+        {
+          "seed": 59,
+          "minimum_score": 650,
+          "tied_word_indices": [
+            7
+          ],
+          "lexicographic_minimum": 28316
+        },
+        {
+          "seed": 60,
+          "minimum_score": 826,
+          "tied_word_indices": [
+            7
+          ],
+          "lexicographic_minimum": 28492
+        },
+        {
+          "seed": 61,
+          "minimum_score": 770,
+          "tied_word_indices": [
+            6
+          ],
+          "lexicographic_minimum": 28436
+        },
+        {
+          "seed": 62,
+          "minimum_score": 680,
+          "tied_word_indices": [
+            4
+          ],
+          "lexicographic_minimum": 28346
+        },
+        {
+          "seed": 63,
+          "minimum_score": 680,
+          "tied_word_indices": [
+            4
+          ],
+          "lexicographic_minimum": 28346
+        },
+        {
+          "seed": 64,
+          "minimum_score": 723,
+          "tied_word_indices": [
+            0
+          ],
+          "lexicographic_minimum": 28389
+        },
+        {
+          "seed": 65,
+          "minimum_score": 761,
+          "tied_word_indices": [
+            4
+          ],
+          "lexicographic_minimum": 28427
+        },
+        {
+          "seed": 66,
+          "minimum_score": 682,
+          "tied_word_indices": [
+            1
+          ],
+          "lexicographic_minimum": 28348
+        },
+        {
+          "seed": 67,
+          "minimum_score": 776,
+          "tied_word_indices": [
+            6
+          ],
+          "lexicographic_minimum": 28442
+        },
+        {
+          "seed": 68,
+          "minimum_score": 652,
+          "tied_word_indices": [
+            1
+          ],
+          "lexicographic_minimum": 28318
+        },
+        {
+          "seed": 69,
+          "minimum_score": 587,
+          "tied_word_indices": [
+            0
+          ],
+          "lexicographic_minimum": 28253
+        },
+        {
+          "seed": 70,
+          "minimum_score": 784,
+          "tied_word_indices": [
+            0
+          ],
+          "lexicographic_minimum": 28450
+        },
+        {
+          "seed": 71,
+          "minimum_score": 698,
+          "tied_word_indices": [
+            0
+          ],
+          "lexicographic_minimum": 28364
+        },
+        {
+          "seed": 72,
+          "minimum_score": 658,
+          "tied_word_indices": [
+            1
+          ],
+          "lexicographic_minimum": 28324
+        },
+        {
+          "seed": 73,
+          "minimum_score": 556,
+          "tied_word_indices": [
+            5
+          ],
+          "lexicographic_minimum": 28222
+        },
+        {
+          "seed": 74,
+          "minimum_score": 711,
+          "tied_word_indices": [
+            0
+          ],
+          "lexicographic_minimum": 28377
+        },
+        {
+          "seed": 75,
+          "minimum_score": 807,
+          "tied_word_indices": [
+            1
+          ],
+          "lexicographic_minimum": 28473
+        },
+        {
+          "seed": 76,
+          "minimum_score": 849,
+          "tied_word_indices": [
+            7
+          ],
+          "lexicographic_minimum": 28515
+        },
+        {
+          "seed": 77,
+          "minimum_score": 782,
+          "tied_word_indices": [
+            2
+          ],
+          "lexicographic_minimum": 28448
+        },
+        {
+          "seed": 78,
+          "minimum_score": 650,
+          "tied_word_indices": [
+            3
+          ],
+          "lexicographic_minimum": 28316
+        },
+        {
+          "seed": 79,
+          "minimum_score": 762,
+          "tied_word_indices": [
+            0
+          ],
+          "lexicographic_minimum": 28428
+        },
+        {
+          "seed": 80,
+          "minimum_score": 832,
+          "tied_word_indices": [
+            2
+          ],
+          "lexicographic_minimum": 28498
+        },
+        {
+          "seed": 81,
+          "minimum_score": 618,
+          "tied_word_indices": [
+            0
+          ],
+          "lexicographic_minimum": 28284
+        },
+        {
+          "seed": 82,
+          "minimum_score": 704,
+          "tied_word_indices": [
+            5
+          ],
+          "lexicographic_minimum": 28370
+        },
+        {
+          "seed": 83,
+          "minimum_score": 745,
+          "tied_word_indices": [
+            5
+          ],
+          "lexicographic_minimum": 28411
+        },
+        {
+          "seed": 84,
+          "minimum_score": 795,
+          "tied_word_indices": [
+            1
+          ],
+          "lexicographic_minimum": 28461
+        },
+        {
+          "seed": 85,
+          "minimum_score": 577,
+          "tied_word_indices": [
+            3
+          ],
+          "lexicographic_minimum": 28243
+        },
+        {
+          "seed": 86,
+          "minimum_score": 817,
+          "tied_word_indices": [
+            4
+          ],
+          "lexicographic_minimum": 28483
+        },
+        {
+          "seed": 87,
+          "minimum_score": 604,
+          "tied_word_indices": [
+            6
+          ],
+          "lexicographic_minimum": 28270
+        },
+        {
+          "seed": 88,
+          "minimum_score": 700,
+          "tied_word_indices": [
+            6
+          ],
+          "lexicographic_minimum": 28366
+        },
+        {
+          "seed": 89,
+          "minimum_score": 661,
+          "tied_word_indices": [
+            2
+          ],
+          "lexicographic_minimum": 28327
+        },
+        {
+          "seed": 90,
+          "minimum_score": 670,
+          "tied_word_indices": [
+            3
+          ],
+          "lexicographic_minimum": 28336
+        },
+        {
+          "seed": 91,
+          "minimum_score": 748,
+          "tied_word_indices": [
+            7
+          ],
+          "lexicographic_minimum": 28414
+        },
+        {
+          "seed": 92,
+          "minimum_score": 521,
+          "tied_word_indices": [
+            2
+          ],
+          "lexicographic_minimum": 28187
+        },
+        {
+          "seed": 93,
+          "minimum_score": 548,
+          "tied_word_indices": [
+            0
+          ],
+          "lexicographic_minimum": 28214
+        },
+        {
+          "seed": 94,
+          "minimum_score": 616,
+          "tied_word_indices": [
+            2
+          ],
+          "lexicographic_minimum": 28282
+        },
+        {
+          "seed": 95,
+          "minimum_score": 661,
+          "tied_word_indices": [
+            1
+          ],
+          "lexicographic_minimum": 28327
+        },
+        {
+          "seed": 96,
+          "minimum_score": 715,
+          "tied_word_indices": [
+            7
+          ],
+          "lexicographic_minimum": 28381
+        },
+        {
+          "seed": 97,
+          "minimum_score": 572,
+          "tied_word_indices": [
+            3
+          ],
+          "lexicographic_minimum": 28238
+        },
+        {
+          "seed": 98,
+          "minimum_score": 726,
+          "tied_word_indices": [
+            2
+          ],
+          "lexicographic_minimum": 28392
+        },
+        {
+          "seed": 99,
+          "minimum_score": 632,
+          "tied_word_indices": [
+            2
+          ],
+          "lexicographic_minimum": 28298
+        },
+        {
+          "seed": 100,
+          "minimum_score": 544,
+          "tied_word_indices": [
+            2
+          ],
+          "lexicographic_minimum": 28210
+        },
+        {
+          "seed": 101,
+          "minimum_score": 831,
+          "tied_word_indices": [
+            4
+          ],
+          "lexicographic_minimum": 28497
+        },
+        {
+          "seed": 102,
+          "minimum_score": 777,
+          "tied_word_indices": [
+            1
+          ],
+          "lexicographic_minimum": 28443
+        },
+        {
+          "seed": 103,
+          "minimum_score": 489,
+          "tied_word_indices": [
+            4
+          ],
+          "lexicographic_minimum": 28155
+        },
+        {
+          "seed": 104,
+          "minimum_score": 480,
+          "tied_word_indices": [
+            7
+          ],
+          "lexicographic_minimum": 28146
+        },
+        {
+          "seed": 105,
+          "minimum_score": 749,
+          "tied_word_indices": [
+            3
+          ],
+          "lexicographic_minimum": 28415
+        },
+        {
+          "seed": 106,
+          "minimum_score": 553,
+          "tied_word_indices": [
+            5
+          ],
+          "lexicographic_minimum": 28219
+        },
+        {
+          "seed": 107,
+          "minimum_score": 564,
+          "tied_word_indices": [
+            0
+          ],
+          "lexicographic_minimum": 28230
+        },
+        {
+          "seed": 108,
+          "minimum_score": 543,
+          "tied_word_indices": [
+            5
+          ],
+          "lexicographic_minimum": 28209
+        },
+        {
+          "seed": 109,
+          "minimum_score": 597,
+          "tied_word_indices": [
+            4
+          ],
+          "lexicographic_minimum": 28263
+        },
+        {
+          "seed": 110,
+          "minimum_score": 409,
+          "tied_word_indices": [
+            4
+          ],
+          "lexicographic_minimum": 28075
+        },
+        {
+          "seed": 111,
+          "minimum_score": 738,
+          "tied_word_indices": [
+            1
+          ],
+          "lexicographic_minimum": 28404
+        },
+        {
+          "seed": 112,
+          "minimum_score": 859,
+          "tied_word_indices": [
+            6
+          ],
+          "lexicographic_minimum": 28525
+        },
+        {
+          "seed": 113,
+          "minimum_score": 694,
+          "tied_word_indices": [
+            2
+          ],
+          "lexicographic_minimum": 28360
+        },
+        {
+          "seed": 114,
+          "minimum_score": 634,
+          "tied_word_indices": [
+            2
+          ],
+          "lexicographic_minimum": 28300
+        },
+        {
+          "seed": 115,
+          "minimum_score": 676,
+          "tied_word_indices": [
+            4
+          ],
+          "lexicographic_minimum": 28342
+        },
+        {
+          "seed": 116,
+          "minimum_score": 622,
+          "tied_word_indices": [
+            2
+          ],
+          "lexicographic_minimum": 28288
+        },
+        {
+          "seed": 117,
+          "minimum_score": 583,
+          "tied_word_indices": [
+            1
+          ],
+          "lexicographic_minimum": 28249
+        },
+        {
+          "seed": 118,
+          "minimum_score": 613,
+          "tied_word_indices": [
+            3
+          ],
+          "lexicographic_minimum": 28279
+        },
+        {
+          "seed": 119,
+          "minimum_score": 663,
+          "tied_word_indices": [
+            2
+          ],
+          "lexicographic_minimum": 28329
+        },
+        {
+          "seed": 120,
+          "minimum_score": 829,
+          "tied_word_indices": [
+            0
+          ],
+          "lexicographic_minimum": 28495
+        },
+        {
+          "seed": 121,
+          "minimum_score": 710,
+          "tied_word_indices": [
+            2
+          ],
+          "lexicographic_minimum": 28376
+        },
+        {
+          "seed": 122,
+          "minimum_score": 581,
+          "tied_word_indices": [
+            6
+          ],
+          "lexicographic_minimum": 28247
+        },
+        {
+          "seed": 123,
+          "minimum_score": 653,
+          "tied_word_indices": [
+            5
+          ],
+          "lexicographic_minimum": 28319
+        },
+        {
+          "seed": 124,
+          "minimum_score": 658,
+          "tied_word_indices": [
+            0
+          ],
+          "lexicographic_minimum": 28324
+        },
+        {
+          "seed": 125,
+          "minimum_score": 721,
+          "tied_word_indices": [
+            2
+          ],
+          "lexicographic_minimum": 28387
+        },
+        {
+          "seed": 126,
+          "minimum_score": 761,
+          "tied_word_indices": [
+            6
+          ],
+          "lexicographic_minimum": 28427
+        },
+        {
+          "seed": 127,
+          "minimum_score": 716,
+          "tied_word_indices": [
+            0
+          ],
+          "lexicographic_minimum": 28382
+        },
+        {
+          "seed": 128,
+          "minimum_score": 521,
+          "tied_word_indices": [
+            3
+          ],
+          "lexicographic_minimum": 28187
+        },
+        {
+          "seed": 129,
+          "minimum_score": 812,
+          "tied_word_indices": [
+            1
+          ],
+          "lexicographic_minimum": 28478
+        },
+        {
+          "seed": 130,
+          "minimum_score": 620,
+          "tied_word_indices": [
+            0
+          ],
+          "lexicographic_minimum": 28286
+        },
+        {
+          "seed": 131,
+          "minimum_score": 693,
+          "tied_word_indices": [
+            6
+          ],
+          "lexicographic_minimum": 28359
+        },
+        {
+          "seed": 132,
+          "minimum_score": 791,
+          "tied_word_indices": [
+            5
+          ],
+          "lexicographic_minimum": 28457
+        },
+        {
+          "seed": 133,
+          "minimum_score": 619,
+          "tied_word_indices": [
+            1
+          ],
+          "lexicographic_minimum": 28285
+        },
+        {
+          "seed": 134,
+          "minimum_score": 731,
+          "tied_word_indices": [
+            7
+          ],
+          "lexicographic_minimum": 28397
+        },
+        {
+          "seed": 135,
+          "minimum_score": 661,
+          "tied_word_indices": [
+            5
+          ],
+          "lexicographic_minimum": 28327
+        },
+        {
+          "seed": 136,
+          "minimum_score": 775,
+          "tied_word_indices": [
+            3
+          ],
+          "lexicographic_minimum": 28441
+        },
+        {
+          "seed": 137,
+          "minimum_score": 734,
+          "tied_word_indices": [
+            4
+          ],
+          "lexicographic_minimum": 28400
+        },
+        {
+          "seed": 138,
+          "minimum_score": 672,
+          "tied_word_indices": [
+            2
+          ],
+          "lexicographic_minimum": 28338
+        },
+        {
+          "seed": 139,
+          "minimum_score": 688,
+          "tied_word_indices": [
+            5
+          ],
+          "lexicographic_minimum": 28354
+        },
+        {
+          "seed": 140,
+          "minimum_score": 790,
+          "tied_word_indices": [
+            4
+          ],
+          "lexicographic_minimum": 28456
+        },
+        {
+          "seed": 141,
+          "minimum_score": 939,
+          "tied_word_indices": [
+            5
+          ],
+          "lexicographic_minimum": 28605
+        },
+        {
+          "seed": 142,
+          "minimum_score": 589,
+          "tied_word_indices": [
+            6
+          ],
+          "lexicographic_minimum": 28255
+        },
+        {
+          "seed": 143,
+          "minimum_score": 521,
+          "tied_word_indices": [
+            7
+          ],
+          "lexicographic_minimum": 28187
+        },
+        {
+          "seed": 144,
+          "minimum_score": 638,
+          "tied_word_indices": [
+            7
+          ],
+          "lexicographic_minimum": 28304
+        },
+        {
+          "seed": 145,
+          "minimum_score": 685,
+          "tied_word_indices": [
+            3
+          ],
+          "lexicographic_minimum": 28351
+        },
+        {
+          "seed": 146,
+          "minimum_score": 568,
+          "tied_word_indices": [
+            2
+          ],
+          "lexicographic_minimum": 28234
+        },
+        {
+          "seed": 147,
+          "minimum_score": 788,
+          "tied_word_indices": [
+            1
+          ],
+          "lexicographic_minimum": 28454
+        },
+        {
+          "seed": 148,
+          "minimum_score": 640,
+          "tied_word_indices": [
+            5
+          ],
+          "lexicographic_minimum": 28306
+        },
+        {
+          "seed": 149,
+          "minimum_score": 762,
+          "tied_word_indices": [
+            5
+          ],
+          "lexicographic_minimum": 28428
+        },
+        {
+          "seed": 150,
+          "minimum_score": 601,
+          "tied_word_indices": [
+            6
+          ],
+          "lexicographic_minimum": 28267
+        },
+        {
+          "seed": 151,
+          "minimum_score": 631,
+          "tied_word_indices": [
+            1
+          ],
+          "lexicographic_minimum": 28297
+        },
+        {
+          "seed": 152,
+          "minimum_score": 535,
+          "tied_word_indices": [
+            7
+          ],
+          "lexicographic_minimum": 28201
+        },
+        {
+          "seed": 153,
+          "minimum_score": 568,
+          "tied_word_indices": [
+            5
+          ],
+          "lexicographic_minimum": 28234
+        },
+        {
+          "seed": 154,
+          "minimum_score": 599,
+          "tied_word_indices": [
+            4
+          ],
+          "lexicographic_minimum": 28265
+        },
+        {
+          "seed": 155,
+          "minimum_score": 650,
+          "tied_word_indices": [
+            5
+          ],
+          "lexicographic_minimum": 28316
+        },
+        {
+          "seed": 156,
+          "minimum_score": 908,
+          "tied_word_indices": [
+            1
+          ],
+          "lexicographic_minimum": 28574
+        },
+        {
+          "seed": 157,
+          "minimum_score": 668,
+          "tied_word_indices": [
+            4
+          ],
+          "lexicographic_minimum": 28334
+        },
+        {
+          "seed": 158,
+          "minimum_score": 577,
+          "tied_word_indices": [
+            6
+          ],
+          "lexicographic_minimum": 28243
+        },
+        {
+          "seed": 159,
+          "minimum_score": 647,
+          "tied_word_indices": [
+            3
+          ],
+          "lexicographic_minimum": 28313
+        },
+        {
+          "seed": 160,
+          "minimum_score": 700,
+          "tied_word_indices": [
+            4
+          ],
+          "lexicographic_minimum": 28366
+        },
+        {
+          "seed": 161,
+          "minimum_score": 694,
+          "tied_word_indices": [
+            4
+          ],
+          "lexicographic_minimum": 28360
+        },
+        {
+          "seed": 162,
+          "minimum_score": 693,
+          "tied_word_indices": [
+            5
+          ],
+          "lexicographic_minimum": 28359
+        },
+        {
+          "seed": 163,
+          "minimum_score": 729,
+          "tied_word_indices": [
+            4
+          ],
+          "lexicographic_minimum": 28395
+        },
+        {
+          "seed": 164,
+          "minimum_score": 606,
+          "tied_word_indices": [
+            4
+          ],
+          "lexicographic_minimum": 28272
+        },
+        {
+          "seed": 165,
+          "minimum_score": 694,
+          "tied_word_indices": [
+            2
+          ],
+          "lexicographic_minimum": 28360
+        },
+        {
+          "seed": 166,
+          "minimum_score": 834,
+          "tied_word_indices": [
+            7
+          ],
+          "lexicographic_minimum": 28500
+        },
+        {
+          "seed": 167,
+          "minimum_score": 733,
+          "tied_word_indices": [
+            4
+          ],
+          "lexicographic_minimum": 28399
+        },
+        {
+          "seed": 168,
+          "minimum_score": 655,
+          "tied_word_indices": [
+            0
+          ],
+          "lexicographic_minimum": 28321
+        },
+        {
+          "seed": 169,
+          "minimum_score": 561,
+          "tied_word_indices": [
+            7
+          ],
+          "lexicographic_minimum": 28227
+        },
+        {
+          "seed": 170,
+          "minimum_score": 654,
+          "tied_word_indices": [
+            1
+          ],
+          "lexicographic_minimum": 28320
+        },
+        {
+          "seed": 171,
+          "minimum_score": 737,
+          "tied_word_indices": [
+            5
+          ],
+          "lexicographic_minimum": 28403
+        },
+        {
+          "seed": 172,
+          "minimum_score": 464,
+          "tied_word_indices": [
+            7
+          ],
+          "lexicographic_minimum": 28130
+        },
+        {
+          "seed": 173,
+          "minimum_score": 713,
+          "tied_word_indices": [
+            4
+          ],
+          "lexicographic_minimum": 28379
+        },
+        {
+          "seed": 174,
+          "minimum_score": 697,
+          "tied_word_indices": [
+            4
+          ],
+          "lexicographic_minimum": 28363
+        },
+        {
+          "seed": 175,
+          "minimum_score": 663,
+          "tied_word_indices": [
+            5
+          ],
+          "lexicographic_minimum": 28329
+        },
+        {
+          "seed": 176,
+          "minimum_score": 765,
+          "tied_word_indices": [
+            4
+          ],
+          "lexicographic_minimum": 28431
+        },
+        {
+          "seed": 177,
+          "minimum_score": 668,
+          "tied_word_indices": [
+            0
+          ],
+          "lexicographic_minimum": 28334
+        },
+        {
+          "seed": 178,
+          "minimum_score": 683,
+          "tied_word_indices": [
+            4
+          ],
+          "lexicographic_minimum": 28349
+        },
+        {
+          "seed": 179,
+          "minimum_score": 748,
+          "tied_word_indices": [
+            6
+          ],
+          "lexicographic_minimum": 28414
+        },
+        {
+          "seed": 180,
+          "minimum_score": 706,
+          "tied_word_indices": [
+            6
+          ],
+          "lexicographic_minimum": 28372
+        },
+        {
+          "seed": 181,
+          "minimum_score": 474,
+          "tied_word_indices": [
+            2
+          ],
+          "lexicographic_minimum": 28140
+        },
+        {
+          "seed": 182,
+          "minimum_score": 740,
+          "tied_word_indices": [
+            5
+          ],
+          "lexicographic_minimum": 28406
+        },
+        {
+          "seed": 183,
+          "minimum_score": 721,
+          "tied_word_indices": [
+            2
+          ],
+          "lexicographic_minimum": 28387
+        },
+        {
+          "seed": 184,
+          "minimum_score": 744,
+          "tied_word_indices": [
+            3
+          ],
+          "lexicographic_minimum": 28410
+        },
+        {
+          "seed": 185,
+          "minimum_score": 780,
+          "tied_word_indices": [
+            6
+          ],
+          "lexicographic_minimum": 28446
+        },
+        {
+          "seed": 186,
+          "minimum_score": 630,
+          "tied_word_indices": [
+            2
+          ],
+          "lexicographic_minimum": 28296
+        },
+        {
+          "seed": 187,
+          "minimum_score": 643,
+          "tied_word_indices": [
+            0
+          ],
+          "lexicographic_minimum": 28309
+        },
+        {
+          "seed": 188,
+          "minimum_score": 594,
+          "tied_word_indices": [
+            4
+          ],
+          "lexicographic_minimum": 28260
+        },
+        {
+          "seed": 189,
+          "minimum_score": 599,
+          "tied_word_indices": [
+            4
+          ],
+          "lexicographic_minimum": 28265
+        },
+        {
+          "seed": 190,
+          "minimum_score": 731,
+          "tied_word_indices": [
+            7
+          ],
+          "lexicographic_minimum": 28397
+        },
+        {
+          "seed": 191,
+          "minimum_score": 732,
+          "tied_word_indices": [
+            7
+          ],
+          "lexicographic_minimum": 28398
+        },
+        {
+          "seed": 192,
+          "minimum_score": 798,
+          "tied_word_indices": [
+            3
+          ],
+          "lexicographic_minimum": 28464
+        },
+        {
+          "seed": 193,
+          "minimum_score": 490,
+          "tied_word_indices": [
+            0
+          ],
+          "lexicographic_minimum": 28156
+        },
+        {
+          "seed": 194,
+          "minimum_score": 823,
+          "tied_word_indices": [
+            6
+          ],
+          "lexicographic_minimum": 28489
+        },
+        {
+          "seed": 195,
+          "minimum_score": 559,
+          "tied_word_indices": [
+            5
+          ],
+          "lexicographic_minimum": 28225
+        },
+        {
+          "seed": 196,
+          "minimum_score": 695,
+          "tied_word_indices": [
+            1
+          ],
+          "lexicographic_minimum": 28361
+        },
+        {
+          "seed": 197,
+          "minimum_score": 658,
+          "tied_word_indices": [
+            3
+          ],
+          "lexicographic_minimum": 28324
+        },
+        {
+          "seed": 198,
+          "minimum_score": 795,
+          "tied_word_indices": [
+            6
+          ],
+          "lexicographic_minimum": 28461
+        },
+        {
+          "seed": 199,
+          "minimum_score": 805,
+          "tied_word_indices": [
+            4
+          ],
+          "lexicographic_minimum": 28471
+        },
+        {
+          "seed": 200,
+          "minimum_score": 699,
+          "tied_word_indices": [
+            1
+          ],
+          "lexicographic_minimum": 28365
+        },
+        {
+          "seed": 201,
+          "minimum_score": 765,
+          "tied_word_indices": [
+            7
+          ],
+          "lexicographic_minimum": 28431
+        },
+        {
+          "seed": 202,
+          "minimum_score": 602,
+          "tied_word_indices": [
+            4
+          ],
+          "lexicographic_minimum": 28268
+        },
+        {
+          "seed": 203,
+          "minimum_score": 463,
+          "tied_word_indices": [
+            7
+          ],
+          "lexicographic_minimum": 28129
+        },
+        {
+          "seed": 204,
+          "minimum_score": 629,
+          "tied_word_indices": [
+            3
+          ],
+          "lexicographic_minimum": 28295
+        },
+        {
+          "seed": 205,
+          "minimum_score": 558,
+          "tied_word_indices": [
+            7
+          ],
+          "lexicographic_minimum": 28224
+        },
+        {
+          "seed": 206,
+          "minimum_score": 639,
+          "tied_word_indices": [
+            0
+          ],
+          "lexicographic_minimum": 28305
+        },
+        {
+          "seed": 207,
+          "minimum_score": 644,
+          "tied_word_indices": [
+            3
+          ],
+          "lexicographic_minimum": 28310
+        },
+        {
+          "seed": 208,
+          "minimum_score": 653,
+          "tied_word_indices": [
+            4
+          ],
+          "lexicographic_minimum": 28319
+        },
+        {
+          "seed": 209,
+          "minimum_score": 800,
+          "tied_word_indices": [
+            2
+          ],
+          "lexicographic_minimum": 28466
+        },
+        {
+          "seed": 210,
+          "minimum_score": 723,
+          "tied_word_indices": [
+            3
+          ],
+          "lexicographic_minimum": 28389
+        },
+        {
+          "seed": 211,
+          "minimum_score": 720,
+          "tied_word_indices": [
+            5
+          ],
+          "lexicographic_minimum": 28386
+        },
+        {
+          "seed": 212,
+          "minimum_score": 847,
+          "tied_word_indices": [
+            4
+          ],
+          "lexicographic_minimum": 28513
+        },
+        {
+          "seed": 213,
+          "minimum_score": 812,
+          "tied_word_indices": [
+            4
+          ],
+          "lexicographic_minimum": 28478
+        },
+        {
+          "seed": 214,
+          "minimum_score": 688,
+          "tied_word_indices": [
+            1
+          ],
+          "lexicographic_minimum": 28354
+        },
+        {
+          "seed": 215,
+          "minimum_score": 559,
+          "tied_word_indices": [
+            3
+          ],
+          "lexicographic_minimum": 28225
+        },
+        {
+          "seed": 216,
+          "minimum_score": 681,
+          "tied_word_indices": [
+            4
+          ],
+          "lexicographic_minimum": 28347
+        },
+        {
+          "seed": 217,
+          "minimum_score": 628,
+          "tied_word_indices": [
+            5
+          ],
+          "lexicographic_minimum": 28294
+        },
+        {
+          "seed": 218,
+          "minimum_score": 704,
+          "tied_word_indices": [
+            6
+          ],
+          "lexicographic_minimum": 28370
+        },
+        {
+          "seed": 219,
+          "minimum_score": 605,
+          "tied_word_indices": [
+            2
+          ],
+          "lexicographic_minimum": 28271
+        },
+        {
+          "seed": 220,
+          "minimum_score": 666,
+          "tied_word_indices": [
+            5
+          ],
+          "lexicographic_minimum": 28332
+        },
+        {
+          "seed": 221,
+          "minimum_score": 771,
+          "tied_word_indices": [
+            5
+          ],
+          "lexicographic_minimum": 28437
+        },
+        {
+          "seed": 222,
+          "minimum_score": 638,
+          "tied_word_indices": [
+            1
+          ],
+          "lexicographic_minimum": 28304
+        },
+        {
+          "seed": 223,
+          "minimum_score": 567,
+          "tied_word_indices": [
+            6
+          ],
+          "lexicographic_minimum": 28233
+        },
+        {
+          "seed": 224,
+          "minimum_score": 664,
+          "tied_word_indices": [
+            3
+          ],
+          "lexicographic_minimum": 28330
+        },
+        {
+          "seed": 225,
+          "minimum_score": 581,
+          "tied_word_indices": [
+            5
+          ],
+          "lexicographic_minimum": 28247
+        },
+        {
+          "seed": 226,
+          "minimum_score": 672,
+          "tied_word_indices": [
+            5
+          ],
+          "lexicographic_minimum": 28338
+        },
+        {
+          "seed": 227,
+          "minimum_score": 678,
+          "tied_word_indices": [
+            3
+          ],
+          "lexicographic_minimum": 28344
+        },
+        {
+          "seed": 228,
+          "minimum_score": 634,
+          "tied_word_indices": [
+            6
+          ],
+          "lexicographic_minimum": 28300
+        },
+        {
+          "seed": 229,
+          "minimum_score": 615,
+          "tied_word_indices": [
+            1
+          ],
+          "lexicographic_minimum": 28281
+        },
+        {
+          "seed": 230,
+          "minimum_score": 637,
+          "tied_word_indices": [
+            3
+          ],
+          "lexicographic_minimum": 28303
+        },
+        {
+          "seed": 231,
+          "minimum_score": 636,
+          "tied_word_indices": [
+            0
+          ],
+          "lexicographic_minimum": 28302
+        },
+        {
+          "seed": 232,
+          "minimum_score": 711,
+          "tied_word_indices": [
+            5
+          ],
+          "lexicographic_minimum": 28377
+        },
+        {
+          "seed": 233,
+          "minimum_score": 664,
+          "tied_word_indices": [
+            0
+          ],
+          "lexicographic_minimum": 28330
+        },
+        {
+          "seed": 234,
+          "minimum_score": 759,
+          "tied_word_indices": [
+            5
+          ],
+          "lexicographic_minimum": 28425
+        },
+        {
+          "seed": 235,
+          "minimum_score": 707,
+          "tied_word_indices": [
+            3
+          ],
+          "lexicographic_minimum": 28373
+        },
+        {
+          "seed": 236,
+          "minimum_score": 575,
+          "tied_word_indices": [
+            4
+          ],
+          "lexicographic_minimum": 28241
+        },
+        {
+          "seed": 237,
+          "minimum_score": 756,
+          "tied_word_indices": [
+            7
+          ],
+          "lexicographic_minimum": 28422
+        },
+        {
+          "seed": 238,
+          "minimum_score": 695,
+          "tied_word_indices": [
+            4
+          ],
+          "lexicographic_minimum": 28361
+        },
+        {
+          "seed": 239,
+          "minimum_score": 834,
+          "tied_word_indices": [
+            0
+          ],
+          "lexicographic_minimum": 28500
+        },
+        {
+          "seed": 240,
+          "minimum_score": 789,
+          "tied_word_indices": [
+            0
+          ],
+          "lexicographic_minimum": 28455
+        },
+        {
+          "seed": 241,
+          "minimum_score": 707,
+          "tied_word_indices": [
+            0
+          ],
+          "lexicographic_minimum": 28373
+        },
+        {
+          "seed": 242,
+          "minimum_score": 747,
+          "tied_word_indices": [
+            3
+          ],
+          "lexicographic_minimum": 28413
+        },
+        {
+          "seed": 243,
+          "minimum_score": 796,
+          "tied_word_indices": [
+            5
+          ],
+          "lexicographic_minimum": 28462
+        },
+        {
+          "seed": 244,
+          "minimum_score": 697,
+          "tied_word_indices": [
+            6
+          ],
+          "lexicographic_minimum": 28363
+        },
+        {
+          "seed": 245,
+          "minimum_score": 716,
+          "tied_word_indices": [
+            7
+          ],
+          "lexicographic_minimum": 28382
+        },
+        {
+          "seed": 246,
+          "minimum_score": 677,
+          "tied_word_indices": [
+            7
+          ],
+          "lexicographic_minimum": 28343
+        },
+        {
+          "seed": 247,
+          "minimum_score": 601,
+          "tied_word_indices": [
+            5
+          ],
+          "lexicographic_minimum": 28267
+        },
+        {
+          "seed": 248,
+          "minimum_score": 720,
+          "tied_word_indices": [
+            0
+          ],
+          "lexicographic_minimum": 28386
+        },
+        {
+          "seed": 249,
+          "minimum_score": 653,
+          "tied_word_indices": [
+            2
+          ],
+          "lexicographic_minimum": 28319
+        },
+        {
+          "seed": 250,
+          "minimum_score": 825,
+          "tied_word_indices": [
+            0
+          ],
+          "lexicographic_minimum": 28491
+        },
+        {
+          "seed": 251,
+          "minimum_score": 631,
+          "tied_word_indices": [
+            0
+          ],
+          "lexicographic_minimum": 28297
+        },
+        {
+          "seed": 252,
+          "minimum_score": 561,
+          "tied_word_indices": [
+            0
+          ],
+          "lexicographic_minimum": 28227
+        },
+        {
+          "seed": 253,
+          "minimum_score": 704,
+          "tied_word_indices": [
+            5
+          ],
+          "lexicographic_minimum": 28370
+        },
+        {
+          "seed": 254,
+          "minimum_score": 727,
+          "tied_word_indices": [
+            5
+          ],
+          "lexicographic_minimum": 28393
+        },
+        {
+          "seed": 255,
+          "minimum_score": 821,
+          "tied_word_indices": [
+            5
+          ],
+          "lexicographic_minimum": 28487
+        }
+      ]
+    },
+    {
+      "id": "3R-n8",
+      "dimension": 32,
+      "word_count": 16,
+      "distinct_trit_labels": 16,
+      "base_energy": 18,
+      "degree": 8,
+      "A": 6145,
+      "unique_trials": 251,
+      "tie_multiplicities": {
+        "1": 251,
+        "2": 5
+      },
+      "untreated_source_tie_histogram": {
+        "16": 256
+      },
+      "words": [
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          3,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          3,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          3,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          3,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          3,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          3,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          3,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          3,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2
+        ],
+        [
+          -1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          -3,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          -2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          -2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          -3,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          -2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          -2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          -3,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          -2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          -2,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          -3,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          -2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          -2,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          -3,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          -2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          -3,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          -2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          -2,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          -3,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          -2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          -2,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          -3,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          -2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          -2
+        ]
+      ],
+      "trials": [
+        {
+          "seed": 0,
+          "minimum_score": 3022,
+          "tied_word_indices": [
+            4
+          ],
+          "lexicographic_minimum": 113632
+        },
+        {
+          "seed": 1,
+          "minimum_score": 2711,
+          "tied_word_indices": [
+            12
+          ],
+          "lexicographic_minimum": 113321
+        },
+        {
+          "seed": 2,
+          "minimum_score": 2555,
+          "tied_word_indices": [
+            0
+          ],
+          "lexicographic_minimum": 113165
+        },
+        {
+          "seed": 3,
+          "minimum_score": 2469,
+          "tied_word_indices": [
+            13
+          ],
+          "lexicographic_minimum": 113079
+        },
+        {
+          "seed": 4,
+          "minimum_score": 3369,
+          "tied_word_indices": [
+            8
+          ],
+          "lexicographic_minimum": 113979
+        },
+        {
+          "seed": 5,
+          "minimum_score": 2740,
+          "tied_word_indices": [
+            1
+          ],
+          "lexicographic_minimum": 113350
+        },
+        {
+          "seed": 6,
+          "minimum_score": 2617,
+          "tied_word_indices": [
+            2
+          ],
+          "lexicographic_minimum": 113227
+        },
+        {
+          "seed": 7,
+          "minimum_score": 3000,
+          "tied_word_indices": [
+            15
+          ],
+          "lexicographic_minimum": 113610
+        },
+        {
+          "seed": 8,
+          "minimum_score": 3251,
+          "tied_word_indices": [
+            3
+          ],
+          "lexicographic_minimum": 113861
+        },
+        {
+          "seed": 9,
+          "minimum_score": 2819,
+          "tied_word_indices": [
+            11
+          ],
+          "lexicographic_minimum": 113429
+        },
+        {
+          "seed": 10,
+          "minimum_score": 2788,
+          "tied_word_indices": [
+            11
+          ],
+          "lexicographic_minimum": 113398
+        },
+        {
+          "seed": 11,
+          "minimum_score": 3015,
+          "tied_word_indices": [
+            9
+          ],
+          "lexicographic_minimum": 113625
+        },
+        {
+          "seed": 12,
+          "minimum_score": 2711,
+          "tied_word_indices": [
+            3
+          ],
+          "lexicographic_minimum": 113321
+        },
+        {
+          "seed": 13,
+          "minimum_score": 2976,
+          "tied_word_indices": [
+            15
+          ],
+          "lexicographic_minimum": 113586
+        },
+        {
+          "seed": 14,
+          "minimum_score": 3363,
+          "tied_word_indices": [
+            1
+          ],
+          "lexicographic_minimum": 113973
+        },
+        {
+          "seed": 15,
+          "minimum_score": 2839,
+          "tied_word_indices": [
+            0
+          ],
+          "lexicographic_minimum": 113449
+        },
+        {
+          "seed": 16,
+          "minimum_score": 2828,
+          "tied_word_indices": [
+            6
+          ],
+          "lexicographic_minimum": 113438
+        },
+        {
+          "seed": 17,
+          "minimum_score": 2636,
+          "tied_word_indices": [
+            12
+          ],
+          "lexicographic_minimum": 113246
+        },
+        {
+          "seed": 18,
+          "minimum_score": 2818,
+          "tied_word_indices": [
+            14
+          ],
+          "lexicographic_minimum": 113428
+        },
+        {
+          "seed": 19,
+          "minimum_score": 2887,
+          "tied_word_indices": [
+            15
+          ],
+          "lexicographic_minimum": 113497
+        },
+        {
+          "seed": 20,
+          "minimum_score": 2727,
+          "tied_word_indices": [
+            14
+          ],
+          "lexicographic_minimum": 113337
+        },
+        {
+          "seed": 21,
+          "minimum_score": 2393,
+          "tied_word_indices": [
+            6,
+            10
+          ],
+          "lexicographic_minimum": 113003
+        },
+        {
+          "seed": 22,
+          "minimum_score": 2103,
+          "tied_word_indices": [
+            4
+          ],
+          "lexicographic_minimum": 112713
+        },
+        {
+          "seed": 23,
+          "minimum_score": 3045,
+          "tied_word_indices": [
+            13
+          ],
+          "lexicographic_minimum": 113655
+        },
+        {
+          "seed": 24,
+          "minimum_score": 3108,
+          "tied_word_indices": [
+            10
+          ],
+          "lexicographic_minimum": 113718
+        },
+        {
+          "seed": 25,
+          "minimum_score": 2752,
+          "tied_word_indices": [
+            2
+          ],
+          "lexicographic_minimum": 113362
+        },
+        {
+          "seed": 26,
+          "minimum_score": 2764,
+          "tied_word_indices": [
+            15
+          ],
+          "lexicographic_minimum": 113374
+        },
+        {
+          "seed": 27,
+          "minimum_score": 2425,
+          "tied_word_indices": [
+            12
+          ],
+          "lexicographic_minimum": 113035
+        },
+        {
+          "seed": 28,
+          "minimum_score": 3125,
+          "tied_word_indices": [
+            1
+          ],
+          "lexicographic_minimum": 113735
+        },
+        {
+          "seed": 29,
+          "minimum_score": 2698,
+          "tied_word_indices": [
+            11
+          ],
+          "lexicographic_minimum": 113308
+        },
+        {
+          "seed": 30,
+          "minimum_score": 3344,
+          "tied_word_indices": [
+            8
+          ],
+          "lexicographic_minimum": 113954
+        },
+        {
+          "seed": 31,
+          "minimum_score": 2776,
+          "tied_word_indices": [
+            0
+          ],
+          "lexicographic_minimum": 113386
+        },
+        {
+          "seed": 32,
+          "minimum_score": 3144,
+          "tied_word_indices": [
+            8
+          ],
+          "lexicographic_minimum": 113754
+        },
+        {
+          "seed": 33,
+          "minimum_score": 2556,
+          "tied_word_indices": [
+            14
+          ],
+          "lexicographic_minimum": 113166
+        },
+        {
+          "seed": 34,
+          "minimum_score": 2965,
+          "tied_word_indices": [
+            10
+          ],
+          "lexicographic_minimum": 113575
+        },
+        {
+          "seed": 35,
+          "minimum_score": 3053,
+          "tied_word_indices": [
+            8
+          ],
+          "lexicographic_minimum": 113663
+        },
+        {
+          "seed": 36,
+          "minimum_score": 2383,
+          "tied_word_indices": [
+            14
+          ],
+          "lexicographic_minimum": 112993
+        },
+        {
+          "seed": 37,
+          "minimum_score": 3064,
+          "tied_word_indices": [
+            9
+          ],
+          "lexicographic_minimum": 113674
+        },
+        {
+          "seed": 38,
+          "minimum_score": 3040,
+          "tied_word_indices": [
+            8
+          ],
+          "lexicographic_minimum": 113650
+        },
+        {
+          "seed": 39,
+          "minimum_score": 2975,
+          "tied_word_indices": [
+            11
+          ],
+          "lexicographic_minimum": 113585
+        },
+        {
+          "seed": 40,
+          "minimum_score": 3154,
+          "tied_word_indices": [
+            1
+          ],
+          "lexicographic_minimum": 113764
+        },
+        {
+          "seed": 41,
+          "minimum_score": 2847,
+          "tied_word_indices": [
+            5
+          ],
+          "lexicographic_minimum": 113457
+        },
+        {
+          "seed": 42,
+          "minimum_score": 3025,
+          "tied_word_indices": [
+            1
+          ],
+          "lexicographic_minimum": 113635
+        },
+        {
+          "seed": 43,
+          "minimum_score": 3150,
+          "tied_word_indices": [
+            7
+          ],
+          "lexicographic_minimum": 113760
+        },
+        {
+          "seed": 44,
+          "minimum_score": 3386,
+          "tied_word_indices": [
+            8
+          ],
+          "lexicographic_minimum": 113996
+        },
+        {
+          "seed": 45,
+          "minimum_score": 2882,
+          "tied_word_indices": [
+            7
+          ],
+          "lexicographic_minimum": 113492
+        },
+        {
+          "seed": 46,
+          "minimum_score": 2633,
+          "tied_word_indices": [
+            8
+          ],
+          "lexicographic_minimum": 113243
+        },
+        {
+          "seed": 47,
+          "minimum_score": 3010,
+          "tied_word_indices": [
+            0
+          ],
+          "lexicographic_minimum": 113620
+        },
+        {
+          "seed": 48,
+          "minimum_score": 2624,
+          "tied_word_indices": [
+            4
+          ],
+          "lexicographic_minimum": 113234
+        },
+        {
+          "seed": 49,
+          "minimum_score": 2743,
+          "tied_word_indices": [
+            7
+          ],
+          "lexicographic_minimum": 113353
+        },
+        {
+          "seed": 50,
+          "minimum_score": 2818,
+          "tied_word_indices": [
+            6
+          ],
+          "lexicographic_minimum": 113428
+        },
+        {
+          "seed": 51,
+          "minimum_score": 3309,
+          "tied_word_indices": [
+            5
+          ],
+          "lexicographic_minimum": 113919
+        },
+        {
+          "seed": 52,
+          "minimum_score": 2980,
+          "tied_word_indices": [
+            13
+          ],
+          "lexicographic_minimum": 113590
+        },
+        {
+          "seed": 53,
+          "minimum_score": 3045,
+          "tied_word_indices": [
+            6
+          ],
+          "lexicographic_minimum": 113655
+        },
+        {
+          "seed": 54,
+          "minimum_score": 3250,
+          "tied_word_indices": [
+            12
+          ],
+          "lexicographic_minimum": 113860
+        },
+        {
+          "seed": 55,
+          "minimum_score": 2773,
+          "tied_word_indices": [
+            15
+          ],
+          "lexicographic_minimum": 113383
+        },
+        {
+          "seed": 56,
+          "minimum_score": 2806,
+          "tied_word_indices": [
+            3
+          ],
+          "lexicographic_minimum": 113416
+        },
+        {
+          "seed": 57,
+          "minimum_score": 2906,
+          "tied_word_indices": [
+            6,
+            10
+          ],
+          "lexicographic_minimum": 113516
+        },
+        {
+          "seed": 58,
+          "minimum_score": 2548,
+          "tied_word_indices": [
+            1
+          ],
+          "lexicographic_minimum": 113158
+        },
+        {
+          "seed": 59,
+          "minimum_score": 2408,
+          "tied_word_indices": [
+            4
+          ],
+          "lexicographic_minimum": 113018
+        },
+        {
+          "seed": 60,
+          "minimum_score": 3140,
+          "tied_word_indices": [
+            5
+          ],
+          "lexicographic_minimum": 113750
+        },
+        {
+          "seed": 61,
+          "minimum_score": 2699,
+          "tied_word_indices": [
+            9
+          ],
+          "lexicographic_minimum": 113309
+        },
+        {
+          "seed": 62,
+          "minimum_score": 2718,
+          "tied_word_indices": [
+            7
+          ],
+          "lexicographic_minimum": 113328
+        },
+        {
+          "seed": 63,
+          "minimum_score": 3173,
+          "tied_word_indices": [
+            5
+          ],
+          "lexicographic_minimum": 113783
+        },
+        {
+          "seed": 64,
+          "minimum_score": 3169,
+          "tied_word_indices": [
+            3
+          ],
+          "lexicographic_minimum": 113779
+        },
+        {
+          "seed": 65,
+          "minimum_score": 3077,
+          "tied_word_indices": [
+            0
+          ],
+          "lexicographic_minimum": 113687
+        },
+        {
+          "seed": 66,
+          "minimum_score": 2511,
+          "tied_word_indices": [
+            11
+          ],
+          "lexicographic_minimum": 113121
+        },
+        {
+          "seed": 67,
+          "minimum_score": 2364,
+          "tied_word_indices": [
+            15
+          ],
+          "lexicographic_minimum": 112974
+        },
+        {
+          "seed": 68,
+          "minimum_score": 2939,
+          "tied_word_indices": [
+            13
+          ],
+          "lexicographic_minimum": 113549
+        },
+        {
+          "seed": 69,
+          "minimum_score": 2392,
+          "tied_word_indices": [
+            5
+          ],
+          "lexicographic_minimum": 113002
+        },
+        {
+          "seed": 70,
+          "minimum_score": 2977,
+          "tied_word_indices": [
+            1
+          ],
+          "lexicographic_minimum": 113587
+        },
+        {
+          "seed": 71,
+          "minimum_score": 2722,
+          "tied_word_indices": [
+            7
+          ],
+          "lexicographic_minimum": 113332
+        },
+        {
+          "seed": 72,
+          "minimum_score": 3038,
+          "tied_word_indices": [
+            2
+          ],
+          "lexicographic_minimum": 113648
+        },
+        {
+          "seed": 73,
+          "minimum_score": 2877,
+          "tied_word_indices": [
+            13
+          ],
+          "lexicographic_minimum": 113487
+        },
+        {
+          "seed": 74,
+          "minimum_score": 2938,
+          "tied_word_indices": [
+            5
+          ],
+          "lexicographic_minimum": 113548
+        },
+        {
+          "seed": 75,
+          "minimum_score": 2990,
+          "tied_word_indices": [
+            10
+          ],
+          "lexicographic_minimum": 113600
+        },
+        {
+          "seed": 76,
+          "minimum_score": 2880,
+          "tied_word_indices": [
+            10
+          ],
+          "lexicographic_minimum": 113490
+        },
+        {
+          "seed": 77,
+          "minimum_score": 2752,
+          "tied_word_indices": [
+            6
+          ],
+          "lexicographic_minimum": 113362
+        },
+        {
+          "seed": 78,
+          "minimum_score": 3070,
+          "tied_word_indices": [
+            15
+          ],
+          "lexicographic_minimum": 113680
+        },
+        {
+          "seed": 79,
+          "minimum_score": 3095,
+          "tied_word_indices": [
+            7
+          ],
+          "lexicographic_minimum": 113705
+        },
+        {
+          "seed": 80,
+          "minimum_score": 2569,
+          "tied_word_indices": [
+            9
+          ],
+          "lexicographic_minimum": 113179
+        },
+        {
+          "seed": 81,
+          "minimum_score": 2882,
+          "tied_word_indices": [
+            11
+          ],
+          "lexicographic_minimum": 113492
+        },
+        {
+          "seed": 82,
+          "minimum_score": 3026,
+          "tied_word_indices": [
+            3
+          ],
+          "lexicographic_minimum": 113636
+        },
+        {
+          "seed": 83,
+          "minimum_score": 2859,
+          "tied_word_indices": [
+            1
+          ],
+          "lexicographic_minimum": 113469
+        },
+        {
+          "seed": 84,
+          "minimum_score": 2731,
+          "tied_word_indices": [
+            3
+          ],
+          "lexicographic_minimum": 113341
+        },
+        {
+          "seed": 85,
+          "minimum_score": 3093,
+          "tied_word_indices": [
+            0
+          ],
+          "lexicographic_minimum": 113703
+        },
+        {
+          "seed": 86,
+          "minimum_score": 2961,
+          "tied_word_indices": [
+            9
+          ],
+          "lexicographic_minimum": 113571
+        },
+        {
+          "seed": 87,
+          "minimum_score": 3127,
+          "tied_word_indices": [
+            6
+          ],
+          "lexicographic_minimum": 113737
+        },
+        {
+          "seed": 88,
+          "minimum_score": 2938,
+          "tied_word_indices": [
+            6
+          ],
+          "lexicographic_minimum": 113548
+        },
+        {
+          "seed": 89,
+          "minimum_score": 3005,
+          "tied_word_indices": [
+            0
+          ],
+          "lexicographic_minimum": 113615
+        },
+        {
+          "seed": 90,
+          "minimum_score": 2741,
+          "tied_word_indices": [
+            12
+          ],
+          "lexicographic_minimum": 113351
+        },
+        {
+          "seed": 91,
+          "minimum_score": 2796,
+          "tied_word_indices": [
+            0
+          ],
+          "lexicographic_minimum": 113406
+        },
+        {
+          "seed": 92,
+          "minimum_score": 3205,
+          "tied_word_indices": [
+            8
+          ],
+          "lexicographic_minimum": 113815
+        },
+        {
+          "seed": 93,
+          "minimum_score": 2787,
+          "tied_word_indices": [
+            14
+          ],
+          "lexicographic_minimum": 113397
+        },
+        {
+          "seed": 94,
+          "minimum_score": 2517,
+          "tied_word_indices": [
+            15
+          ],
+          "lexicographic_minimum": 113127
+        },
+        {
+          "seed": 95,
+          "minimum_score": 2662,
+          "tied_word_indices": [
+            2
+          ],
+          "lexicographic_minimum": 113272
+        },
+        {
+          "seed": 96,
+          "minimum_score": 3306,
+          "tied_word_indices": [
+            2
+          ],
+          "lexicographic_minimum": 113916
+        },
+        {
+          "seed": 97,
+          "minimum_score": 2522,
+          "tied_word_indices": [
+            4
+          ],
+          "lexicographic_minimum": 113132
+        },
+        {
+          "seed": 98,
+          "minimum_score": 2874,
+          "tied_word_indices": [
+            4
+          ],
+          "lexicographic_minimum": 113484
+        },
+        {
+          "seed": 99,
+          "minimum_score": 2758,
+          "tied_word_indices": [
+            15
+          ],
+          "lexicographic_minimum": 113368
+        },
+        {
+          "seed": 100,
+          "minimum_score": 3022,
+          "tied_word_indices": [
+            6
+          ],
+          "lexicographic_minimum": 113632
+        },
+        {
+          "seed": 101,
+          "minimum_score": 2663,
+          "tied_word_indices": [
+            3
+          ],
+          "lexicographic_minimum": 113273
+        },
+        {
+          "seed": 102,
+          "minimum_score": 2321,
+          "tied_word_indices": [
+            7
+          ],
+          "lexicographic_minimum": 112931
+        },
+        {
+          "seed": 103,
+          "minimum_score": 2985,
+          "tied_word_indices": [
+            13
+          ],
+          "lexicographic_minimum": 113595
+        },
+        {
+          "seed": 104,
+          "minimum_score": 3267,
+          "tied_word_indices": [
+            6
+          ],
+          "lexicographic_minimum": 113877
+        },
+        {
+          "seed": 105,
+          "minimum_score": 2882,
+          "tied_word_indices": [
+            1
+          ],
+          "lexicographic_minimum": 113492
+        },
+        {
+          "seed": 106,
+          "minimum_score": 3126,
+          "tied_word_indices": [
+            14
+          ],
+          "lexicographic_minimum": 113736
+        },
+        {
+          "seed": 107,
+          "minimum_score": 2632,
+          "tied_word_indices": [
+            2
+          ],
+          "lexicographic_minimum": 113242
+        },
+        {
+          "seed": 108,
+          "minimum_score": 3086,
+          "tied_word_indices": [
+            1
+          ],
+          "lexicographic_minimum": 113696
+        },
+        {
+          "seed": 109,
+          "minimum_score": 3327,
+          "tied_word_indices": [
+            6
+          ],
+          "lexicographic_minimum": 113937
+        },
+        {
+          "seed": 110,
+          "minimum_score": 2260,
+          "tied_word_indices": [
+            15
+          ],
+          "lexicographic_minimum": 112870
+        },
+        {
+          "seed": 111,
+          "minimum_score": 2770,
+          "tied_word_indices": [
+            15
+          ],
+          "lexicographic_minimum": 113380
+        },
+        {
+          "seed": 112,
+          "minimum_score": 3059,
+          "tied_word_indices": [
+            6
+          ],
+          "lexicographic_minimum": 113669
+        },
+        {
+          "seed": 113,
+          "minimum_score": 2637,
+          "tied_word_indices": [
+            7
+          ],
+          "lexicographic_minimum": 113247
+        },
+        {
+          "seed": 114,
+          "minimum_score": 2709,
+          "tied_word_indices": [
+            10
+          ],
+          "lexicographic_minimum": 113319
+        },
+        {
+          "seed": 115,
+          "minimum_score": 2909,
+          "tied_word_indices": [
+            2
+          ],
+          "lexicographic_minimum": 113519
+        },
+        {
+          "seed": 116,
+          "minimum_score": 2806,
+          "tied_word_indices": [
+            11
+          ],
+          "lexicographic_minimum": 113416
+        },
+        {
+          "seed": 117,
+          "minimum_score": 2389,
+          "tied_word_indices": [
+            1
+          ],
+          "lexicographic_minimum": 112999
+        },
+        {
+          "seed": 118,
+          "minimum_score": 3249,
+          "tied_word_indices": [
+            10,
+            11
+          ],
+          "lexicographic_minimum": 113859
+        },
+        {
+          "seed": 119,
+          "minimum_score": 2814,
+          "tied_word_indices": [
+            4
+          ],
+          "lexicographic_minimum": 113424
+        },
+        {
+          "seed": 120,
+          "minimum_score": 2970,
+          "tied_word_indices": [
+            11
+          ],
+          "lexicographic_minimum": 113580
+        },
+        {
+          "seed": 121,
+          "minimum_score": 2932,
+          "tied_word_indices": [
+            3
+          ],
+          "lexicographic_minimum": 113542
+        },
+        {
+          "seed": 122,
+          "minimum_score": 2790,
+          "tied_word_indices": [
+            9
+          ],
+          "lexicographic_minimum": 113400
+        },
+        {
+          "seed": 123,
+          "minimum_score": 2545,
+          "tied_word_indices": [
+            12
+          ],
+          "lexicographic_minimum": 113155
+        },
+        {
+          "seed": 124,
+          "minimum_score": 2956,
+          "tied_word_indices": [
+            4
+          ],
+          "lexicographic_minimum": 113566
+        },
+        {
+          "seed": 125,
+          "minimum_score": 2899,
+          "tied_word_indices": [
+            1
+          ],
+          "lexicographic_minimum": 113509
+        },
+        {
+          "seed": 126,
+          "minimum_score": 2454,
+          "tied_word_indices": [
+            10
+          ],
+          "lexicographic_minimum": 113064
+        },
+        {
+          "seed": 127,
+          "minimum_score": 2861,
+          "tied_word_indices": [
+            9
+          ],
+          "lexicographic_minimum": 113471
+        },
+        {
+          "seed": 128,
+          "minimum_score": 2343,
+          "tied_word_indices": [
+            14
+          ],
+          "lexicographic_minimum": 112953
+        },
+        {
+          "seed": 129,
+          "minimum_score": 3098,
+          "tied_word_indices": [
+            2
+          ],
+          "lexicographic_minimum": 113708
+        },
+        {
+          "seed": 130,
+          "minimum_score": 2983,
+          "tied_word_indices": [
+            11
+          ],
+          "lexicographic_minimum": 113593
+        },
+        {
+          "seed": 131,
+          "minimum_score": 2727,
+          "tied_word_indices": [
+            9
+          ],
+          "lexicographic_minimum": 113337
+        },
+        {
+          "seed": 132,
+          "minimum_score": 3008,
+          "tied_word_indices": [
+            2
+          ],
+          "lexicographic_minimum": 113618
+        },
+        {
+          "seed": 133,
+          "minimum_score": 2637,
+          "tied_word_indices": [
+            10
+          ],
+          "lexicographic_minimum": 113247
+        },
+        {
+          "seed": 134,
+          "minimum_score": 2679,
+          "tied_word_indices": [
+            4
+          ],
+          "lexicographic_minimum": 113289
+        },
+        {
+          "seed": 135,
+          "minimum_score": 3208,
+          "tied_word_indices": [
+            13
+          ],
+          "lexicographic_minimum": 113818
+        },
+        {
+          "seed": 136,
+          "minimum_score": 2481,
+          "tied_word_indices": [
+            3
+          ],
+          "lexicographic_minimum": 113091
+        },
+        {
+          "seed": 137,
+          "minimum_score": 3224,
+          "tied_word_indices": [
+            3
+          ],
+          "lexicographic_minimum": 113834
+        },
+        {
+          "seed": 138,
+          "minimum_score": 2855,
+          "tied_word_indices": [
+            2
+          ],
+          "lexicographic_minimum": 113465
+        },
+        {
+          "seed": 139,
+          "minimum_score": 3207,
+          "tied_word_indices": [
+            9
+          ],
+          "lexicographic_minimum": 113817
+        },
+        {
+          "seed": 140,
+          "minimum_score": 3094,
+          "tied_word_indices": [
+            11
+          ],
+          "lexicographic_minimum": 113704
+        },
+        {
+          "seed": 141,
+          "minimum_score": 3125,
+          "tied_word_indices": [
+            15
+          ],
+          "lexicographic_minimum": 113735
+        },
+        {
+          "seed": 142,
+          "minimum_score": 2617,
+          "tied_word_indices": [
+            3,
+            14
+          ],
+          "lexicographic_minimum": 113227
+        },
+        {
+          "seed": 143,
+          "minimum_score": 3106,
+          "tied_word_indices": [
+            12
+          ],
+          "lexicographic_minimum": 113716
+        },
+        {
+          "seed": 144,
+          "minimum_score": 2555,
+          "tied_word_indices": [
+            15
+          ],
+          "lexicographic_minimum": 113165
+        },
+        {
+          "seed": 145,
+          "minimum_score": 2948,
+          "tied_word_indices": [
+            4
+          ],
+          "lexicographic_minimum": 113558
+        },
+        {
+          "seed": 146,
+          "minimum_score": 2308,
+          "tied_word_indices": [
+            0
+          ],
+          "lexicographic_minimum": 112918
+        },
+        {
+          "seed": 147,
+          "minimum_score": 3037,
+          "tied_word_indices": [
+            7
+          ],
+          "lexicographic_minimum": 113647
+        },
+        {
+          "seed": 148,
+          "minimum_score": 2949,
+          "tied_word_indices": [
+            12
+          ],
+          "lexicographic_minimum": 113559
+        },
+        {
+          "seed": 149,
+          "minimum_score": 3300,
+          "tied_word_indices": [
+            1
+          ],
+          "lexicographic_minimum": 113910
+        },
+        {
+          "seed": 150,
+          "minimum_score": 2335,
+          "tied_word_indices": [
+            7
+          ],
+          "lexicographic_minimum": 112945
+        },
+        {
+          "seed": 151,
+          "minimum_score": 2794,
+          "tied_word_indices": [
+            12
+          ],
+          "lexicographic_minimum": 113404
+        },
+        {
+          "seed": 152,
+          "minimum_score": 3000,
+          "tied_word_indices": [
+            1
+          ],
+          "lexicographic_minimum": 113610
+        },
+        {
+          "seed": 153,
+          "minimum_score": 2471,
+          "tied_word_indices": [
+            6
+          ],
+          "lexicographic_minimum": 113081
+        },
+        {
+          "seed": 154,
+          "minimum_score": 3027,
+          "tied_word_indices": [
+            14
+          ],
+          "lexicographic_minimum": 113637
+        },
+        {
+          "seed": 155,
+          "minimum_score": 2914,
+          "tied_word_indices": [
+            11
+          ],
+          "lexicographic_minimum": 113524
+        },
+        {
+          "seed": 156,
+          "minimum_score": 2771,
+          "tied_word_indices": [
+            13
+          ],
+          "lexicographic_minimum": 113381
+        },
+        {
+          "seed": 157,
+          "minimum_score": 2939,
+          "tied_word_indices": [
+            10
+          ],
+          "lexicographic_minimum": 113549
+        },
+        {
+          "seed": 158,
+          "minimum_score": 3622,
+          "tied_word_indices": [
+            0,
+            2
+          ],
+          "lexicographic_minimum": 114232
+        },
+        {
+          "seed": 159,
+          "minimum_score": 3189,
+          "tied_word_indices": [
+            15
+          ],
+          "lexicographic_minimum": 113799
+        },
+        {
+          "seed": 160,
+          "minimum_score": 2840,
+          "tied_word_indices": [
+            6
+          ],
+          "lexicographic_minimum": 113450
+        },
+        {
+          "seed": 161,
+          "minimum_score": 2817,
+          "tied_word_indices": [
+            9
+          ],
+          "lexicographic_minimum": 113427
+        },
+        {
+          "seed": 162,
+          "minimum_score": 3349,
+          "tied_word_indices": [
+            1
+          ],
+          "lexicographic_minimum": 113959
+        },
+        {
+          "seed": 163,
+          "minimum_score": 2239,
+          "tied_word_indices": [
+            1
+          ],
+          "lexicographic_minimum": 112849
+        },
+        {
+          "seed": 164,
+          "minimum_score": 2943,
+          "tied_word_indices": [
+            14
+          ],
+          "lexicographic_minimum": 113553
+        },
+        {
+          "seed": 165,
+          "minimum_score": 2973,
+          "tied_word_indices": [
+            11
+          ],
+          "lexicographic_minimum": 113583
+        },
+        {
+          "seed": 166,
+          "minimum_score": 2660,
+          "tied_word_indices": [
+            7
+          ],
+          "lexicographic_minimum": 113270
+        },
+        {
+          "seed": 167,
+          "minimum_score": 3337,
+          "tied_word_indices": [
+            3
+          ],
+          "lexicographic_minimum": 113947
+        },
+        {
+          "seed": 168,
+          "minimum_score": 3044,
+          "tied_word_indices": [
+            13
+          ],
+          "lexicographic_minimum": 113654
+        },
+        {
+          "seed": 169,
+          "minimum_score": 2798,
+          "tied_word_indices": [
+            4
+          ],
+          "lexicographic_minimum": 113408
+        },
+        {
+          "seed": 170,
+          "minimum_score": 2844,
+          "tied_word_indices": [
+            9
+          ],
+          "lexicographic_minimum": 113454
+        },
+        {
+          "seed": 171,
+          "minimum_score": 2940,
+          "tied_word_indices": [
+            13
+          ],
+          "lexicographic_minimum": 113550
+        },
+        {
+          "seed": 172,
+          "minimum_score": 2779,
+          "tied_word_indices": [
+            15
+          ],
+          "lexicographic_minimum": 113389
+        },
+        {
+          "seed": 173,
+          "minimum_score": 2827,
+          "tied_word_indices": [
+            7
+          ],
+          "lexicographic_minimum": 113437
+        },
+        {
+          "seed": 174,
+          "minimum_score": 2948,
+          "tied_word_indices": [
+            12
+          ],
+          "lexicographic_minimum": 113558
+        },
+        {
+          "seed": 175,
+          "minimum_score": 3021,
+          "tied_word_indices": [
+            10
+          ],
+          "lexicographic_minimum": 113631
+        },
+        {
+          "seed": 176,
+          "minimum_score": 2913,
+          "tied_word_indices": [
+            12
+          ],
+          "lexicographic_minimum": 113523
+        },
+        {
+          "seed": 177,
+          "minimum_score": 2714,
+          "tied_word_indices": [
+            13
+          ],
+          "lexicographic_minimum": 113324
+        },
+        {
+          "seed": 178,
+          "minimum_score": 3144,
+          "tied_word_indices": [
+            8
+          ],
+          "lexicographic_minimum": 113754
+        },
+        {
+          "seed": 179,
+          "minimum_score": 2669,
+          "tied_word_indices": [
+            7
+          ],
+          "lexicographic_minimum": 113279
+        },
+        {
+          "seed": 180,
+          "minimum_score": 2802,
+          "tied_word_indices": [
+            15
+          ],
+          "lexicographic_minimum": 113412
+        },
+        {
+          "seed": 181,
+          "minimum_score": 3111,
+          "tied_word_indices": [
+            9
+          ],
+          "lexicographic_minimum": 113721
+        },
+        {
+          "seed": 182,
+          "minimum_score": 2970,
+          "tied_word_indices": [
+            10
+          ],
+          "lexicographic_minimum": 113580
+        },
+        {
+          "seed": 183,
+          "minimum_score": 2900,
+          "tied_word_indices": [
+            9
+          ],
+          "lexicographic_minimum": 113510
+        },
+        {
+          "seed": 184,
+          "minimum_score": 3173,
+          "tied_word_indices": [
+            1
+          ],
+          "lexicographic_minimum": 113783
+        },
+        {
+          "seed": 185,
+          "minimum_score": 3205,
+          "tied_word_indices": [
+            7
+          ],
+          "lexicographic_minimum": 113815
+        },
+        {
+          "seed": 186,
+          "minimum_score": 3796,
+          "tied_word_indices": [
+            10
+          ],
+          "lexicographic_minimum": 114406
+        },
+        {
+          "seed": 187,
+          "minimum_score": 2589,
+          "tied_word_indices": [
+            7
+          ],
+          "lexicographic_minimum": 113199
+        },
+        {
+          "seed": 188,
+          "minimum_score": 3020,
+          "tied_word_indices": [
+            9
+          ],
+          "lexicographic_minimum": 113630
+        },
+        {
+          "seed": 189,
+          "minimum_score": 3024,
+          "tied_word_indices": [
+            10
+          ],
+          "lexicographic_minimum": 113634
+        },
+        {
+          "seed": 190,
+          "minimum_score": 3329,
+          "tied_word_indices": [
+            13
+          ],
+          "lexicographic_minimum": 113939
+        },
+        {
+          "seed": 191,
+          "minimum_score": 2648,
+          "tied_word_indices": [
+            5
+          ],
+          "lexicographic_minimum": 113258
+        },
+        {
+          "seed": 192,
+          "minimum_score": 3121,
+          "tied_word_indices": [
+            4
+          ],
+          "lexicographic_minimum": 113731
+        },
+        {
+          "seed": 193,
+          "minimum_score": 2337,
+          "tied_word_indices": [
+            0
+          ],
+          "lexicographic_minimum": 112947
+        },
+        {
+          "seed": 194,
+          "minimum_score": 2661,
+          "tied_word_indices": [
+            0
+          ],
+          "lexicographic_minimum": 113271
+        },
+        {
+          "seed": 195,
+          "minimum_score": 2447,
+          "tied_word_indices": [
+            3
+          ],
+          "lexicographic_minimum": 113057
+        },
+        {
+          "seed": 196,
+          "minimum_score": 2695,
+          "tied_word_indices": [
+            7
+          ],
+          "lexicographic_minimum": 113305
+        },
+        {
+          "seed": 197,
+          "minimum_score": 2817,
+          "tied_word_indices": [
+            6
+          ],
+          "lexicographic_minimum": 113427
+        },
+        {
+          "seed": 198,
+          "minimum_score": 2711,
+          "tied_word_indices": [
+            0
+          ],
+          "lexicographic_minimum": 113321
+        },
+        {
+          "seed": 199,
+          "minimum_score": 2613,
+          "tied_word_indices": [
+            5
+          ],
+          "lexicographic_minimum": 113223
+        },
+        {
+          "seed": 200,
+          "minimum_score": 3189,
+          "tied_word_indices": [
+            15
+          ],
+          "lexicographic_minimum": 113799
+        },
+        {
+          "seed": 201,
+          "minimum_score": 2723,
+          "tied_word_indices": [
+            1
+          ],
+          "lexicographic_minimum": 113333
+        },
+        {
+          "seed": 202,
+          "minimum_score": 3024,
+          "tied_word_indices": [
+            13
+          ],
+          "lexicographic_minimum": 113634
+        },
+        {
+          "seed": 203,
+          "minimum_score": 2982,
+          "tied_word_indices": [
+            0
+          ],
+          "lexicographic_minimum": 113592
+        },
+        {
+          "seed": 204,
+          "minimum_score": 3258,
+          "tied_word_indices": [
+            1
+          ],
+          "lexicographic_minimum": 113868
+        },
+        {
+          "seed": 205,
+          "minimum_score": 2826,
+          "tied_word_indices": [
+            4
+          ],
+          "lexicographic_minimum": 113436
+        },
+        {
+          "seed": 206,
+          "minimum_score": 3342,
+          "tied_word_indices": [
+            15
+          ],
+          "lexicographic_minimum": 113952
+        },
+        {
+          "seed": 207,
+          "minimum_score": 3034,
+          "tied_word_indices": [
+            11
+          ],
+          "lexicographic_minimum": 113644
+        },
+        {
+          "seed": 208,
+          "minimum_score": 2934,
+          "tied_word_indices": [
+            4
+          ],
+          "lexicographic_minimum": 113544
+        },
+        {
+          "seed": 209,
+          "minimum_score": 2859,
+          "tied_word_indices": [
+            6
+          ],
+          "lexicographic_minimum": 113469
+        },
+        {
+          "seed": 210,
+          "minimum_score": 2267,
+          "tied_word_indices": [
+            1
+          ],
+          "lexicographic_minimum": 112877
+        },
+        {
+          "seed": 211,
+          "minimum_score": 2695,
+          "tied_word_indices": [
+            1
+          ],
+          "lexicographic_minimum": 113305
+        },
+        {
+          "seed": 212,
+          "minimum_score": 2772,
+          "tied_word_indices": [
+            15
+          ],
+          "lexicographic_minimum": 113382
+        },
+        {
+          "seed": 213,
+          "minimum_score": 3252,
+          "tied_word_indices": [
+            15
+          ],
+          "lexicographic_minimum": 113862
+        },
+        {
+          "seed": 214,
+          "minimum_score": 2998,
+          "tied_word_indices": [
+            8
+          ],
+          "lexicographic_minimum": 113608
+        },
+        {
+          "seed": 215,
+          "minimum_score": 2754,
+          "tied_word_indices": [
+            6
+          ],
+          "lexicographic_minimum": 113364
+        },
+        {
+          "seed": 216,
+          "minimum_score": 2479,
+          "tied_word_indices": [
+            15
+          ],
+          "lexicographic_minimum": 113089
+        },
+        {
+          "seed": 217,
+          "minimum_score": 2666,
+          "tied_word_indices": [
+            10
+          ],
+          "lexicographic_minimum": 113276
+        },
+        {
+          "seed": 218,
+          "minimum_score": 2606,
+          "tied_word_indices": [
+            2
+          ],
+          "lexicographic_minimum": 113216
+        },
+        {
+          "seed": 219,
+          "minimum_score": 2538,
+          "tied_word_indices": [
+            15
+          ],
+          "lexicographic_minimum": 113148
+        },
+        {
+          "seed": 220,
+          "minimum_score": 3065,
+          "tied_word_indices": [
+            2
+          ],
+          "lexicographic_minimum": 113675
+        },
+        {
+          "seed": 221,
+          "minimum_score": 2985,
+          "tied_word_indices": [
+            9
+          ],
+          "lexicographic_minimum": 113595
+        },
+        {
+          "seed": 222,
+          "minimum_score": 3049,
+          "tied_word_indices": [
+            10
+          ],
+          "lexicographic_minimum": 113659
+        },
+        {
+          "seed": 223,
+          "minimum_score": 2819,
+          "tied_word_indices": [
+            9
+          ],
+          "lexicographic_minimum": 113429
+        },
+        {
+          "seed": 224,
+          "minimum_score": 2730,
+          "tied_word_indices": [
+            7
+          ],
+          "lexicographic_minimum": 113340
+        },
+        {
+          "seed": 225,
+          "minimum_score": 2440,
+          "tied_word_indices": [
+            11
+          ],
+          "lexicographic_minimum": 113050
+        },
+        {
+          "seed": 226,
+          "minimum_score": 3127,
+          "tied_word_indices": [
+            3
+          ],
+          "lexicographic_minimum": 113737
+        },
+        {
+          "seed": 227,
+          "minimum_score": 3227,
+          "tied_word_indices": [
+            13
+          ],
+          "lexicographic_minimum": 113837
+        },
+        {
+          "seed": 228,
+          "minimum_score": 3109,
+          "tied_word_indices": [
+            13
+          ],
+          "lexicographic_minimum": 113719
+        },
+        {
+          "seed": 229,
+          "minimum_score": 2792,
+          "tied_word_indices": [
+            11
+          ],
+          "lexicographic_minimum": 113402
+        },
+        {
+          "seed": 230,
+          "minimum_score": 2553,
+          "tied_word_indices": [
+            0
+          ],
+          "lexicographic_minimum": 113163
+        },
+        {
+          "seed": 231,
+          "minimum_score": 3174,
+          "tied_word_indices": [
+            5
+          ],
+          "lexicographic_minimum": 113784
+        },
+        {
+          "seed": 232,
+          "minimum_score": 3099,
+          "tied_word_indices": [
+            14
+          ],
+          "lexicographic_minimum": 113709
+        },
+        {
+          "seed": 233,
+          "minimum_score": 3546,
+          "tied_word_indices": [
+            10
+          ],
+          "lexicographic_minimum": 114156
+        },
+        {
+          "seed": 234,
+          "minimum_score": 3025,
+          "tied_word_indices": [
+            1
+          ],
+          "lexicographic_minimum": 113635
+        },
+        {
+          "seed": 235,
+          "minimum_score": 2512,
+          "tied_word_indices": [
+            9
+          ],
+          "lexicographic_minimum": 113122
+        },
+        {
+          "seed": 236,
+          "minimum_score": 3022,
+          "tied_word_indices": [
+            6
+          ],
+          "lexicographic_minimum": 113632
+        },
+        {
+          "seed": 237,
+          "minimum_score": 2835,
+          "tied_word_indices": [
+            7
+          ],
+          "lexicographic_minimum": 113445
+        },
+        {
+          "seed": 238,
+          "minimum_score": 2946,
+          "tied_word_indices": [
+            0
+          ],
+          "lexicographic_minimum": 113556
+        },
+        {
+          "seed": 239,
+          "minimum_score": 3246,
+          "tied_word_indices": [
+            10
+          ],
+          "lexicographic_minimum": 113856
+        },
+        {
+          "seed": 240,
+          "minimum_score": 2548,
+          "tied_word_indices": [
+            0
+          ],
+          "lexicographic_minimum": 113158
+        },
+        {
+          "seed": 241,
+          "minimum_score": 2833,
+          "tied_word_indices": [
+            15
+          ],
+          "lexicographic_minimum": 113443
+        },
+        {
+          "seed": 242,
+          "minimum_score": 2153,
+          "tied_word_indices": [
+            1
+          ],
+          "lexicographic_minimum": 112763
+        },
+        {
+          "seed": 243,
+          "minimum_score": 2831,
+          "tied_word_indices": [
+            12
+          ],
+          "lexicographic_minimum": 113441
+        },
+        {
+          "seed": 244,
+          "minimum_score": 3251,
+          "tied_word_indices": [
+            6
+          ],
+          "lexicographic_minimum": 113861
+        },
+        {
+          "seed": 245,
+          "minimum_score": 2920,
+          "tied_word_indices": [
+            15
+          ],
+          "lexicographic_minimum": 113530
+        },
+        {
+          "seed": 246,
+          "minimum_score": 2511,
+          "tied_word_indices": [
+            11
+          ],
+          "lexicographic_minimum": 113121
+        },
+        {
+          "seed": 247,
+          "minimum_score": 2989,
+          "tied_word_indices": [
+            4
+          ],
+          "lexicographic_minimum": 113599
+        },
+        {
+          "seed": 248,
+          "minimum_score": 2839,
+          "tied_word_indices": [
+            8
+          ],
+          "lexicographic_minimum": 113449
+        },
+        {
+          "seed": 249,
+          "minimum_score": 2792,
+          "tied_word_indices": [
+            13
+          ],
+          "lexicographic_minimum": 113402
+        },
+        {
+          "seed": 250,
+          "minimum_score": 2839,
+          "tied_word_indices": [
+            13
+          ],
+          "lexicographic_minimum": 113449
+        },
+        {
+          "seed": 251,
+          "minimum_score": 2941,
+          "tied_word_indices": [
+            1
+          ],
+          "lexicographic_minimum": 113551
+        },
+        {
+          "seed": 252,
+          "minimum_score": 2868,
+          "tied_word_indices": [
+            9
+          ],
+          "lexicographic_minimum": 113478
+        },
+        {
+          "seed": 253,
+          "minimum_score": 3102,
+          "tied_word_indices": [
+            0
+          ],
+          "lexicographic_minimum": 113712
+        },
+        {
+          "seed": 254,
+          "minimum_score": 2677,
+          "tied_word_indices": [
+            0
+          ],
+          "lexicographic_minimum": 113287
+        },
+        {
+          "seed": 255,
+          "minimum_score": 2996,
+          "tied_word_indices": [
+            11
+          ],
+          "lexicographic_minimum": 113606
+        }
+      ]
+    },
+    {
+      "id": "given-conjugate-orbits-n16",
+      "dimension": 16,
+      "word_count": 64,
+      "distinct_trit_labels": 64,
+      "base_energy": 14,
+      "degree": 16,
+      "A": 1537,
+      "unique_trials": 254,
+      "tie_multiplicities": {
+        "1": 254,
+        "2": 2
+      },
+      "untreated_source_tie_histogram": {},
+      "words": [
+        [
+          0,
+          2,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          1,
+          2,
+          0,
+          1,
+          1,
+          -1,
+          -1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          2,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          1,
+          2,
+          0,
+          1,
+          1,
+          -1,
+          -1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          1,
+          2,
+          0,
+          1,
+          1,
+          -1,
+          -1
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          2,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          1,
+          2,
+          0,
+          1,
+          1,
+          -1
+        ],
+        [
+          1,
+          1,
+          0,
+          0,
+          0,
+          2,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          1,
+          2,
+          0,
+          1,
+          1
+        ],
+        [
+          -1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          2,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          1,
+          2,
+          0,
+          1
+        ],
+        [
+          -1,
+          -1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          2,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          1,
+          2,
+          0
+        ],
+        [
+          0,
+          -1,
+          -1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          2,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          1,
+          2
+        ],
+        [
+          -2,
+          0,
+          -1,
+          -1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          2,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          1
+        ],
+        [
+          -1,
+          -2,
+          0,
+          -1,
+          -1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          2,
+          0,
+          0,
+          -1,
+          0,
+          0
+        ],
+        [
+          0,
+          -1,
+          -2,
+          0,
+          -1,
+          -1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          2,
+          0,
+          0,
+          -1,
+          0
+        ],
+        [
+          0,
+          0,
+          -1,
+          -2,
+          0,
+          -1,
+          -1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          2,
+          0,
+          0,
+          -1
+        ],
+        [
+          1,
+          0,
+          0,
+          -1,
+          -2,
+          0,
+          -1,
+          -1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          2,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          -1,
+          -2,
+          0,
+          -1,
+          -1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          -1,
+          -2,
+          0,
+          -1,
+          -1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          2
+        ],
+        [
+          -2,
+          0,
+          0,
+          1,
+          0,
+          0,
+          -1,
+          -2,
+          0,
+          -1,
+          -1,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          -2,
+          0,
+          0,
+          1,
+          0,
+          0,
+          -1,
+          -2,
+          0,
+          -1,
+          -1,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          -2,
+          0,
+          0,
+          1,
+          0,
+          0,
+          -1,
+          -2,
+          0,
+          -1,
+          -1,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          -2,
+          0,
+          0,
+          1,
+          0,
+          0,
+          -1,
+          -2,
+          0,
+          -1,
+          -1,
+          1,
+          1
+        ],
+        [
+          -1,
+          0,
+          0,
+          0,
+          -2,
+          0,
+          0,
+          1,
+          0,
+          0,
+          -1,
+          -2,
+          0,
+          -1,
+          -1,
+          1
+        ],
+        [
+          -1,
+          -1,
+          0,
+          0,
+          0,
+          -2,
+          0,
+          0,
+          1,
+          0,
+          0,
+          -1,
+          -2,
+          0,
+          -1,
+          -1
+        ],
+        [
+          1,
+          -1,
+          -1,
+          0,
+          0,
+          0,
+          -2,
+          0,
+          0,
+          1,
+          0,
+          0,
+          -1,
+          -2,
+          0,
+          -1
+        ],
+        [
+          1,
+          1,
+          -1,
+          -1,
+          0,
+          0,
+          0,
+          -2,
+          0,
+          0,
+          1,
+          0,
+          0,
+          -1,
+          -2,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          -1,
+          -1,
+          0,
+          0,
+          0,
+          -2,
+          0,
+          0,
+          1,
+          0,
+          0,
+          -1,
+          -2
+        ],
+        [
+          2,
+          0,
+          1,
+          1,
+          -1,
+          -1,
+          0,
+          0,
+          0,
+          -2,
+          0,
+          0,
+          1,
+          0,
+          0,
+          -1
+        ],
+        [
+          1,
+          2,
+          0,
+          1,
+          1,
+          -1,
+          -1,
+          0,
+          0,
+          0,
+          -2,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          2,
+          0,
+          1,
+          1,
+          -1,
+          -1,
+          0,
+          0,
+          0,
+          -2,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          2,
+          0,
+          1,
+          1,
+          -1,
+          -1,
+          0,
+          0,
+          0,
+          -2,
+          0,
+          0,
+          1
+        ],
+        [
+          -1,
+          0,
+          0,
+          1,
+          2,
+          0,
+          1,
+          1,
+          -1,
+          -1,
+          0,
+          0,
+          0,
+          -2,
+          0,
+          0
+        ],
+        [
+          0,
+          -1,
+          0,
+          0,
+          1,
+          2,
+          0,
+          1,
+          1,
+          -1,
+          -1,
+          0,
+          0,
+          0,
+          -2,
+          0
+        ],
+        [
+          0,
+          0,
+          -1,
+          0,
+          0,
+          1,
+          2,
+          0,
+          1,
+          1,
+          -1,
+          -1,
+          0,
+          0,
+          0,
+          -2
+        ],
+        [
+          2,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          1,
+          2,
+          0,
+          1,
+          1,
+          -1,
+          -1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          1,
+          -1,
+          -1,
+          0,
+          -2,
+          -1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          -2
+        ],
+        [
+          2,
+          0,
+          0,
+          0,
+          1,
+          1,
+          -1,
+          -1,
+          0,
+          -2,
+          -1,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          0,
+          0,
+          0,
+          1,
+          1,
+          -1,
+          -1,
+          0,
+          -2,
+          -1,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          2,
+          0,
+          0,
+          0,
+          1,
+          1,
+          -1,
+          -1,
+          0,
+          -2,
+          -1,
+          0,
+          0,
+          1
+        ],
+        [
+          -1,
+          0,
+          0,
+          2,
+          0,
+          0,
+          0,
+          1,
+          1,
+          -1,
+          -1,
+          0,
+          -2,
+          -1,
+          0,
+          0
+        ],
+        [
+          0,
+          -1,
+          0,
+          0,
+          2,
+          0,
+          0,
+          0,
+          1,
+          1,
+          -1,
+          -1,
+          0,
+          -2,
+          -1,
+          0
+        ],
+        [
+          0,
+          0,
+          -1,
+          0,
+          0,
+          2,
+          0,
+          0,
+          0,
+          1,
+          1,
+          -1,
+          -1,
+          0,
+          -2,
+          -1
+        ],
+        [
+          1,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          2,
+          0,
+          0,
+          0,
+          1,
+          1,
+          -1,
+          -1,
+          0,
+          -2
+        ],
+        [
+          2,
+          1,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          2,
+          0,
+          0,
+          0,
+          1,
+          1,
+          -1,
+          -1,
+          0
+        ],
+        [
+          0,
+          2,
+          1,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          2,
+          0,
+          0,
+          0,
+          1,
+          1,
+          -1,
+          -1
+        ],
+        [
+          1,
+          0,
+          2,
+          1,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          2,
+          0,
+          0,
+          0,
+          1,
+          1,
+          -1
+        ],
+        [
+          1,
+          1,
+          0,
+          2,
+          1,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          2,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          -1,
+          1,
+          1,
+          0,
+          2,
+          1,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          2,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          -1,
+          -1,
+          1,
+          1,
+          0,
+          2,
+          1,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          -1,
+          -1,
+          1,
+          1,
+          0,
+          2,
+          1,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          2,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          -1,
+          -1,
+          1,
+          1,
+          0,
+          2,
+          1,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          -1,
+          -1,
+          1,
+          1,
+          0,
+          2,
+          1,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          2
+        ],
+        [
+          -2,
+          0,
+          0,
+          0,
+          -1,
+          -1,
+          1,
+          1,
+          0,
+          2,
+          1,
+          0,
+          0,
+          -1,
+          0,
+          0
+        ],
+        [
+          0,
+          -2,
+          0,
+          0,
+          0,
+          -1,
+          -1,
+          1,
+          1,
+          0,
+          2,
+          1,
+          0,
+          0,
+          -1,
+          0
+        ],
+        [
+          0,
+          0,
+          -2,
+          0,
+          0,
+          0,
+          -1,
+          -1,
+          1,
+          1,
+          0,
+          2,
+          1,
+          0,
+          0,
+          -1
+        ],
+        [
+          1,
+          0,
+          0,
+          -2,
+          0,
+          0,
+          0,
+          -1,
+          -1,
+          1,
+          1,
+          0,
+          2,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          -2,
+          0,
+          0,
+          0,
+          -1,
+          -1,
+          1,
+          1,
+          0,
+          2,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          -2,
+          0,
+          0,
+          0,
+          -1,
+          -1,
+          1,
+          1,
+          0,
+          2,
+          1
+        ],
+        [
+          -1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          -2,
+          0,
+          0,
+          0,
+          -1,
+          -1,
+          1,
+          1,
+          0,
+          2
+        ],
+        [
+          -2,
+          -1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          -2,
+          0,
+          0,
+          0,
+          -1,
+          -1,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          -2,
+          -1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          -2,
+          0,
+          0,
+          0,
+          -1,
+          -1,
+          1,
+          1
+        ],
+        [
+          -1,
+          0,
+          -2,
+          -1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          -2,
+          0,
+          0,
+          0,
+          -1,
+          -1,
+          1
+        ],
+        [
+          -1,
+          -1,
+          0,
+          -2,
+          -1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          -2,
+          0,
+          0,
+          0,
+          -1,
+          -1
+        ],
+        [
+          1,
+          -1,
+          -1,
+          0,
+          -2,
+          -1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          -2,
+          0,
+          0,
+          0,
+          -1
+        ],
+        [
+          1,
+          1,
+          -1,
+          -1,
+          0,
+          -2,
+          -1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          -1,
+          -1,
+          0,
+          -2,
+          -1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          -2,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          1,
+          -1,
+          -1,
+          0,
+          -2,
+          -1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          -2,
+          0
+        ]
+      ],
+      "trials": [
+        {
+          "seed": 0,
+          "minimum_score": 434,
+          "tied_word_indices": [
+            31
+          ]
+        },
+        {
+          "seed": 1,
+          "minimum_score": 491,
+          "tied_word_indices": [
+            58
+          ]
+        },
+        {
+          "seed": 2,
+          "minimum_score": 495,
+          "tied_word_indices": [
+            62
+          ]
+        },
+        {
+          "seed": 3,
+          "minimum_score": 570,
+          "tied_word_indices": [
+            0
+          ]
+        },
+        {
+          "seed": 4,
+          "minimum_score": 495,
+          "tied_word_indices": [
+            13
+          ]
+        },
+        {
+          "seed": 5,
+          "minimum_score": 735,
+          "tied_word_indices": [
+            24
+          ]
+        },
+        {
+          "seed": 6,
+          "minimum_score": 525,
+          "tied_word_indices": [
+            1
+          ]
+        },
+        {
+          "seed": 7,
+          "minimum_score": 479,
+          "tied_word_indices": [
+            0
+          ]
+        },
+        {
+          "seed": 8,
+          "minimum_score": 452,
+          "tied_word_indices": [
+            2
+          ]
+        },
+        {
+          "seed": 9,
+          "minimum_score": 565,
+          "tied_word_indices": [
+            51
+          ]
+        },
+        {
+          "seed": 10,
+          "minimum_score": 592,
+          "tied_word_indices": [
+            24
+          ]
+        },
+        {
+          "seed": 11,
+          "minimum_score": 696,
+          "tied_word_indices": [
+            8
+          ]
+        },
+        {
+          "seed": 12,
+          "minimum_score": 576,
+          "tied_word_indices": [
+            9
+          ]
+        },
+        {
+          "seed": 13,
+          "minimum_score": 672,
+          "tied_word_indices": [
+            26
+          ]
+        },
+        {
+          "seed": 14,
+          "minimum_score": 585,
+          "tied_word_indices": [
+            15
+          ]
+        },
+        {
+          "seed": 15,
+          "minimum_score": 522,
+          "tied_word_indices": [
+            0
+          ]
+        },
+        {
+          "seed": 16,
+          "minimum_score": 665,
+          "tied_word_indices": [
+            38
+          ]
+        },
+        {
+          "seed": 17,
+          "minimum_score": 717,
+          "tied_word_indices": [
+            26
+          ]
+        },
+        {
+          "seed": 18,
+          "minimum_score": 528,
+          "tied_word_indices": [
+            26
+          ]
+        },
+        {
+          "seed": 19,
+          "minimum_score": 653,
+          "tied_word_indices": [
+            15
+          ]
+        },
+        {
+          "seed": 20,
+          "minimum_score": 687,
+          "tied_word_indices": [
+            30
+          ]
+        },
+        {
+          "seed": 21,
+          "minimum_score": 537,
+          "tied_word_indices": [
+            61
+          ]
+        },
+        {
+          "seed": 22,
+          "minimum_score": 640,
+          "tied_word_indices": [
+            57
+          ]
+        },
+        {
+          "seed": 23,
+          "minimum_score": 583,
+          "tied_word_indices": [
+            54
+          ]
+        },
+        {
+          "seed": 24,
+          "minimum_score": 518,
+          "tied_word_indices": [
+            56
+          ]
+        },
+        {
+          "seed": 25,
+          "minimum_score": 703,
+          "tied_word_indices": [
+            56
+          ]
+        },
+        {
+          "seed": 26,
+          "minimum_score": 664,
+          "tied_word_indices": [
+            43
+          ]
+        },
+        {
+          "seed": 27,
+          "minimum_score": 411,
+          "tied_word_indices": [
+            59
+          ]
+        },
+        {
+          "seed": 28,
+          "minimum_score": 579,
+          "tied_word_indices": [
+            12
+          ]
+        },
+        {
+          "seed": 29,
+          "minimum_score": 559,
+          "tied_word_indices": [
+            61
+          ]
+        },
+        {
+          "seed": 30,
+          "minimum_score": 523,
+          "tied_word_indices": [
+            46
+          ]
+        },
+        {
+          "seed": 31,
+          "minimum_score": 637,
+          "tied_word_indices": [
+            14
+          ]
+        },
+        {
+          "seed": 32,
+          "minimum_score": 686,
+          "tied_word_indices": [
+            59
+          ]
+        },
+        {
+          "seed": 33,
+          "minimum_score": 585,
+          "tied_word_indices": [
+            29
+          ]
+        },
+        {
+          "seed": 34,
+          "minimum_score": 651,
+          "tied_word_indices": [
+            20
+          ]
+        },
+        {
+          "seed": 35,
+          "minimum_score": 518,
+          "tied_word_indices": [
+            2
+          ]
+        },
+        {
+          "seed": 36,
+          "minimum_score": 665,
+          "tied_word_indices": [
+            1
+          ]
+        },
+        {
+          "seed": 37,
+          "minimum_score": 562,
+          "tied_word_indices": [
+            44
+          ]
+        },
+        {
+          "seed": 38,
+          "minimum_score": 699,
+          "tied_word_indices": [
+            7
+          ]
+        },
+        {
+          "seed": 39,
+          "minimum_score": 644,
+          "tied_word_indices": [
+            42
+          ]
+        },
+        {
+          "seed": 40,
+          "minimum_score": 555,
+          "tied_word_indices": [
+            28
+          ]
+        },
+        {
+          "seed": 41,
+          "minimum_score": 536,
+          "tied_word_indices": [
+            22
+          ]
+        },
+        {
+          "seed": 42,
+          "minimum_score": 489,
+          "tied_word_indices": [
+            45
+          ]
+        },
+        {
+          "seed": 43,
+          "minimum_score": 515,
+          "tied_word_indices": [
+            32
+          ]
+        },
+        {
+          "seed": 44,
+          "minimum_score": 525,
+          "tied_word_indices": [
+            21
+          ]
+        },
+        {
+          "seed": 45,
+          "minimum_score": 560,
+          "tied_word_indices": [
+            54
+          ]
+        },
+        {
+          "seed": 46,
+          "minimum_score": 616,
+          "tied_word_indices": [
+            48
+          ]
+        },
+        {
+          "seed": 47,
+          "minimum_score": 573,
+          "tied_word_indices": [
+            14
+          ]
+        },
+        {
+          "seed": 48,
+          "minimum_score": 649,
+          "tied_word_indices": [
+            0
+          ]
+        },
+        {
+          "seed": 49,
+          "minimum_score": 490,
+          "tied_word_indices": [
+            5
+          ]
+        },
+        {
+          "seed": 50,
+          "minimum_score": 495,
+          "tied_word_indices": [
+            20
+          ]
+        },
+        {
+          "seed": 51,
+          "minimum_score": 565,
+          "tied_word_indices": [
+            37
+          ]
+        },
+        {
+          "seed": 52,
+          "minimum_score": 444,
+          "tied_word_indices": [
+            10
+          ]
+        },
+        {
+          "seed": 53,
+          "minimum_score": 567,
+          "tied_word_indices": [
+            37
+          ]
+        },
+        {
+          "seed": 54,
+          "minimum_score": 593,
+          "tied_word_indices": [
+            11
+          ]
+        },
+        {
+          "seed": 55,
+          "minimum_score": 586,
+          "tied_word_indices": [
+            50
+          ]
+        },
+        {
+          "seed": 56,
+          "minimum_score": 448,
+          "tied_word_indices": [
+            48
+          ]
+        },
+        {
+          "seed": 57,
+          "minimum_score": 569,
+          "tied_word_indices": [
+            5
+          ]
+        },
+        {
+          "seed": 58,
+          "minimum_score": 708,
+          "tied_word_indices": [
+            57
+          ]
+        },
+        {
+          "seed": 59,
+          "minimum_score": 619,
+          "tied_word_indices": [
+            14
+          ]
+        },
+        {
+          "seed": 60,
+          "minimum_score": 578,
+          "tied_word_indices": [
+            32
+          ]
+        },
+        {
+          "seed": 61,
+          "minimum_score": 533,
+          "tied_word_indices": [
+            35
+          ]
+        },
+        {
+          "seed": 62,
+          "minimum_score": 459,
+          "tied_word_indices": [
+            17
+          ]
+        },
+        {
+          "seed": 63,
+          "minimum_score": 538,
+          "tied_word_indices": [
+            44
+          ]
+        },
+        {
+          "seed": 64,
+          "minimum_score": 580,
+          "tied_word_indices": [
+            52
+          ]
+        },
+        {
+          "seed": 65,
+          "minimum_score": 607,
+          "tied_word_indices": [
+            24
+          ]
+        },
+        {
+          "seed": 66,
+          "minimum_score": 637,
+          "tied_word_indices": [
+            63
+          ]
+        },
+        {
+          "seed": 67,
+          "minimum_score": 542,
+          "tied_word_indices": [
+            6
+          ]
+        },
+        {
+          "seed": 68,
+          "minimum_score": 473,
+          "tied_word_indices": [
+            18
+          ]
+        },
+        {
+          "seed": 69,
+          "minimum_score": 582,
+          "tied_word_indices": [
+            24
+          ]
+        },
+        {
+          "seed": 70,
+          "minimum_score": 555,
+          "tied_word_indices": [
+            23
+          ]
+        },
+        {
+          "seed": 71,
+          "minimum_score": 551,
+          "tied_word_indices": [
+            31
+          ]
+        },
+        {
+          "seed": 72,
+          "minimum_score": 423,
+          "tied_word_indices": [
+            12
+          ]
+        },
+        {
+          "seed": 73,
+          "minimum_score": 419,
+          "tied_word_indices": [
+            20
+          ]
+        },
+        {
+          "seed": 74,
+          "minimum_score": 553,
+          "tied_word_indices": [
+            12
+          ]
+        },
+        {
+          "seed": 75,
+          "minimum_score": 606,
+          "tied_word_indices": [
+            57
+          ]
+        },
+        {
+          "seed": 76,
+          "minimum_score": 681,
+          "tied_word_indices": [
+            6
+          ]
+        },
+        {
+          "seed": 77,
+          "minimum_score": 440,
+          "tied_word_indices": [
+            25
+          ]
+        },
+        {
+          "seed": 78,
+          "minimum_score": 566,
+          "tied_word_indices": [
+            34
+          ]
+        },
+        {
+          "seed": 79,
+          "minimum_score": 605,
+          "tied_word_indices": [
+            41
+          ]
+        },
+        {
+          "seed": 80,
+          "minimum_score": 503,
+          "tied_word_indices": [
+            56
+          ]
+        },
+        {
+          "seed": 81,
+          "minimum_score": 584,
+          "tied_word_indices": [
+            37
+          ]
+        },
+        {
+          "seed": 82,
+          "minimum_score": 524,
+          "tied_word_indices": [
+            49
+          ]
+        },
+        {
+          "seed": 83,
+          "minimum_score": 466,
+          "tied_word_indices": [
+            23
+          ]
+        },
+        {
+          "seed": 84,
+          "minimum_score": 526,
+          "tied_word_indices": [
+            13
+          ]
+        },
+        {
+          "seed": 85,
+          "minimum_score": 398,
+          "tied_word_indices": [
+            39
+          ]
+        },
+        {
+          "seed": 86,
+          "minimum_score": 544,
+          "tied_word_indices": [
+            36
+          ]
+        },
+        {
+          "seed": 87,
+          "minimum_score": 555,
+          "tied_word_indices": [
+            18
+          ]
+        },
+        {
+          "seed": 88,
+          "minimum_score": 685,
+          "tied_word_indices": [
+            38
+          ]
+        },
+        {
+          "seed": 89,
+          "minimum_score": 628,
+          "tied_word_indices": [
+            7
+          ]
+        },
+        {
+          "seed": 90,
+          "minimum_score": 684,
+          "tied_word_indices": [
+            43
+          ]
+        },
+        {
+          "seed": 91,
+          "minimum_score": 590,
+          "tied_word_indices": [
+            45
+          ]
+        },
+        {
+          "seed": 92,
+          "minimum_score": 434,
+          "tied_word_indices": [
+            57
+          ]
+        },
+        {
+          "seed": 93,
+          "minimum_score": 709,
+          "tied_word_indices": [
+            3
+          ]
+        },
+        {
+          "seed": 94,
+          "minimum_score": 462,
+          "tied_word_indices": [
+            34
+          ]
+        },
+        {
+          "seed": 95,
+          "minimum_score": 585,
+          "tied_word_indices": [
+            48
+          ]
+        },
+        {
+          "seed": 96,
+          "minimum_score": 427,
+          "tied_word_indices": [
+            61
+          ]
+        },
+        {
+          "seed": 97,
+          "minimum_score": 543,
+          "tied_word_indices": [
+            1
+          ]
+        },
+        {
+          "seed": 98,
+          "minimum_score": 540,
+          "tied_word_indices": [
+            25
+          ]
+        },
+        {
+          "seed": 99,
+          "minimum_score": 475,
+          "tied_word_indices": [
+            8
+          ]
+        },
+        {
+          "seed": 100,
+          "minimum_score": 570,
+          "tied_word_indices": [
+            59
+          ]
+        },
+        {
+          "seed": 101,
+          "minimum_score": 589,
+          "tied_word_indices": [
+            24
+          ]
+        },
+        {
+          "seed": 102,
+          "minimum_score": 563,
+          "tied_word_indices": [
+            47
+          ]
+        },
+        {
+          "seed": 103,
+          "minimum_score": 645,
+          "tied_word_indices": [
+            32
+          ]
+        },
+        {
+          "seed": 104,
+          "minimum_score": 529,
+          "tied_word_indices": [
+            61
+          ]
+        },
+        {
+          "seed": 105,
+          "minimum_score": 614,
+          "tied_word_indices": [
+            18
+          ]
+        },
+        {
+          "seed": 106,
+          "minimum_score": 455,
+          "tied_word_indices": [
+            27
+          ]
+        },
+        {
+          "seed": 107,
+          "minimum_score": 581,
+          "tied_word_indices": [
+            27
+          ]
+        },
+        {
+          "seed": 108,
+          "minimum_score": 542,
+          "tied_word_indices": [
+            8
+          ]
+        },
+        {
+          "seed": 109,
+          "minimum_score": 694,
+          "tied_word_indices": [
+            7
+          ]
+        },
+        {
+          "seed": 110,
+          "minimum_score": 569,
+          "tied_word_indices": [
+            49
+          ]
+        },
+        {
+          "seed": 111,
+          "minimum_score": 642,
+          "tied_word_indices": [
+            62
+          ]
+        },
+        {
+          "seed": 112,
+          "minimum_score": 532,
+          "tied_word_indices": [
+            14
+          ]
+        },
+        {
+          "seed": 113,
+          "minimum_score": 571,
+          "tied_word_indices": [
+            36
+          ]
+        },
+        {
+          "seed": 114,
+          "minimum_score": 635,
+          "tied_word_indices": [
+            24
+          ]
+        },
+        {
+          "seed": 115,
+          "minimum_score": 516,
+          "tied_word_indices": [
+            22
+          ]
+        },
+        {
+          "seed": 116,
+          "minimum_score": 596,
+          "tied_word_indices": [
+            60
+          ]
+        },
+        {
+          "seed": 117,
+          "minimum_score": 543,
+          "tied_word_indices": [
+            5
+          ]
+        },
+        {
+          "seed": 118,
+          "minimum_score": 499,
+          "tied_word_indices": [
+            21
+          ]
+        },
+        {
+          "seed": 119,
+          "minimum_score": 607,
+          "tied_word_indices": [
+            35
+          ]
+        },
+        {
+          "seed": 120,
+          "minimum_score": 620,
+          "tied_word_indices": [
+            23
+          ]
+        },
+        {
+          "seed": 121,
+          "minimum_score": 583,
+          "tied_word_indices": [
+            54
+          ]
+        },
+        {
+          "seed": 122,
+          "minimum_score": 643,
+          "tied_word_indices": [
+            6
+          ]
+        },
+        {
+          "seed": 123,
+          "minimum_score": 513,
+          "tied_word_indices": [
+            61
+          ]
+        },
+        {
+          "seed": 124,
+          "minimum_score": 560,
+          "tied_word_indices": [
+            43
+          ]
+        },
+        {
+          "seed": 125,
+          "minimum_score": 620,
+          "tied_word_indices": [
+            26
+          ]
+        },
+        {
+          "seed": 126,
+          "minimum_score": 523,
+          "tied_word_indices": [
+            28
+          ]
+        },
+        {
+          "seed": 127,
+          "minimum_score": 614,
+          "tied_word_indices": [
+            23
+          ]
+        },
+        {
+          "seed": 128,
+          "minimum_score": 597,
+          "tied_word_indices": [
+            19
+          ]
+        },
+        {
+          "seed": 129,
+          "minimum_score": 570,
+          "tied_word_indices": [
+            8
+          ]
+        },
+        {
+          "seed": 130,
+          "minimum_score": 588,
+          "tied_word_indices": [
+            56
+          ]
+        },
+        {
+          "seed": 131,
+          "minimum_score": 514,
+          "tied_word_indices": [
+            1
+          ]
+        },
+        {
+          "seed": 132,
+          "minimum_score": 434,
+          "tied_word_indices": [
+            34
+          ]
+        },
+        {
+          "seed": 133,
+          "minimum_score": 546,
+          "tied_word_indices": [
+            54
+          ]
+        },
+        {
+          "seed": 134,
+          "minimum_score": 569,
+          "tied_word_indices": [
+            38
+          ]
+        },
+        {
+          "seed": 135,
+          "minimum_score": 734,
+          "tied_word_indices": [
+            4
+          ]
+        },
+        {
+          "seed": 136,
+          "minimum_score": 628,
+          "tied_word_indices": [
+            49
+          ]
+        },
+        {
+          "seed": 137,
+          "minimum_score": 622,
+          "tied_word_indices": [
+            20
+          ]
+        },
+        {
+          "seed": 138,
+          "minimum_score": 678,
+          "tied_word_indices": [
+            15
+          ]
+        },
+        {
+          "seed": 139,
+          "minimum_score": 578,
+          "tied_word_indices": [
+            63
+          ]
+        },
+        {
+          "seed": 140,
+          "minimum_score": 700,
+          "tied_word_indices": [
+            38
+          ]
+        },
+        {
+          "seed": 141,
+          "minimum_score": 449,
+          "tied_word_indices": [
+            46
+          ]
+        },
+        {
+          "seed": 142,
+          "minimum_score": 566,
+          "tied_word_indices": [
+            10
+          ]
+        },
+        {
+          "seed": 143,
+          "minimum_score": 608,
+          "tied_word_indices": [
+            50
+          ]
+        },
+        {
+          "seed": 144,
+          "minimum_score": 717,
+          "tied_word_indices": [
+            37
+          ]
+        },
+        {
+          "seed": 145,
+          "minimum_score": 501,
+          "tied_word_indices": [
+            24
+          ]
+        },
+        {
+          "seed": 146,
+          "minimum_score": 676,
+          "tied_word_indices": [
+            58
+          ]
+        },
+        {
+          "seed": 147,
+          "minimum_score": 546,
+          "tied_word_indices": [
+            60
+          ]
+        },
+        {
+          "seed": 148,
+          "minimum_score": 706,
+          "tied_word_indices": [
+            3
+          ]
+        },
+        {
+          "seed": 149,
+          "minimum_score": 545,
+          "tied_word_indices": [
+            33
+          ]
+        },
+        {
+          "seed": 150,
+          "minimum_score": 673,
+          "tied_word_indices": [
+            20
+          ]
+        },
+        {
+          "seed": 151,
+          "minimum_score": 559,
+          "tied_word_indices": [
+            44
+          ]
+        },
+        {
+          "seed": 152,
+          "minimum_score": 629,
+          "tied_word_indices": [
+            61
+          ]
+        },
+        {
+          "seed": 153,
+          "minimum_score": 594,
+          "tied_word_indices": [
+            49
+          ]
+        },
+        {
+          "seed": 154,
+          "minimum_score": 537,
+          "tied_word_indices": [
+            7
+          ]
+        },
+        {
+          "seed": 155,
+          "minimum_score": 604,
+          "tied_word_indices": [
+            0
+          ]
+        },
+        {
+          "seed": 156,
+          "minimum_score": 542,
+          "tied_word_indices": [
+            1
+          ]
+        },
+        {
+          "seed": 157,
+          "minimum_score": 534,
+          "tied_word_indices": [
+            44
+          ]
+        },
+        {
+          "seed": 158,
+          "minimum_score": 643,
+          "tied_word_indices": [
+            15
+          ]
+        },
+        {
+          "seed": 159,
+          "minimum_score": 650,
+          "tied_word_indices": [
+            45
+          ]
+        },
+        {
+          "seed": 160,
+          "minimum_score": 602,
+          "tied_word_indices": [
+            0
+          ]
+        },
+        {
+          "seed": 161,
+          "minimum_score": 517,
+          "tied_word_indices": [
+            19
+          ]
+        },
+        {
+          "seed": 162,
+          "minimum_score": 588,
+          "tied_word_indices": [
+            23
+          ]
+        },
+        {
+          "seed": 163,
+          "minimum_score": 575,
+          "tied_word_indices": [
+            32
+          ]
+        },
+        {
+          "seed": 164,
+          "minimum_score": 522,
+          "tied_word_indices": [
+            12
+          ]
+        },
+        {
+          "seed": 165,
+          "minimum_score": 492,
+          "tied_word_indices": [
+            3
+          ]
+        },
+        {
+          "seed": 166,
+          "minimum_score": 531,
+          "tied_word_indices": [
+            45
+          ]
+        },
+        {
+          "seed": 167,
+          "minimum_score": 491,
+          "tied_word_indices": [
+            52
+          ]
+        },
+        {
+          "seed": 168,
+          "minimum_score": 447,
+          "tied_word_indices": [
+            42
+          ]
+        },
+        {
+          "seed": 169,
+          "minimum_score": 655,
+          "tied_word_indices": [
+            27
+          ]
+        },
+        {
+          "seed": 170,
+          "minimum_score": 643,
+          "tied_word_indices": [
+            11
+          ]
+        },
+        {
+          "seed": 171,
+          "minimum_score": 576,
+          "tied_word_indices": [
+            37
+          ]
+        },
+        {
+          "seed": 172,
+          "minimum_score": 668,
+          "tied_word_indices": [
+            55
+          ]
+        },
+        {
+          "seed": 173,
+          "minimum_score": 506,
+          "tied_word_indices": [
+            17
+          ]
+        },
+        {
+          "seed": 174,
+          "minimum_score": 484,
+          "tied_word_indices": [
+            20
+          ]
+        },
+        {
+          "seed": 175,
+          "minimum_score": 636,
+          "tied_word_indices": [
+            54
+          ]
+        },
+        {
+          "seed": 176,
+          "minimum_score": 415,
+          "tied_word_indices": [
+            52
+          ]
+        },
+        {
+          "seed": 177,
+          "minimum_score": 528,
+          "tied_word_indices": [
+            39
+          ]
+        },
+        {
+          "seed": 178,
+          "minimum_score": 535,
+          "tied_word_indices": [
+            62
+          ]
+        },
+        {
+          "seed": 179,
+          "minimum_score": 646,
+          "tied_word_indices": [
+            30
+          ]
+        },
+        {
+          "seed": 180,
+          "minimum_score": 466,
+          "tied_word_indices": [
+            44
+          ]
+        },
+        {
+          "seed": 181,
+          "minimum_score": 462,
+          "tied_word_indices": [
+            16
+          ]
+        },
+        {
+          "seed": 182,
+          "minimum_score": 683,
+          "tied_word_indices": [
+            26
+          ]
+        },
+        {
+          "seed": 183,
+          "minimum_score": 532,
+          "tied_word_indices": [
+            13
+          ]
+        },
+        {
+          "seed": 184,
+          "minimum_score": 508,
+          "tied_word_indices": [
+            6
+          ]
+        },
+        {
+          "seed": 185,
+          "minimum_score": 637,
+          "tied_word_indices": [
+            49
+          ]
+        },
+        {
+          "seed": 186,
+          "minimum_score": 508,
+          "tied_word_indices": [
+            8
+          ]
+        },
+        {
+          "seed": 187,
+          "minimum_score": 624,
+          "tied_word_indices": [
+            41
+          ]
+        },
+        {
+          "seed": 188,
+          "minimum_score": 571,
+          "tied_word_indices": [
+            36
+          ]
+        },
+        {
+          "seed": 189,
+          "minimum_score": 587,
+          "tied_word_indices": [
+            47
+          ]
+        },
+        {
+          "seed": 190,
+          "minimum_score": 528,
+          "tied_word_indices": [
+            42
+          ]
+        },
+        {
+          "seed": 191,
+          "minimum_score": 544,
+          "tied_word_indices": [
+            22
+          ]
+        },
+        {
+          "seed": 192,
+          "minimum_score": 470,
+          "tied_word_indices": [
+            52
+          ]
+        },
+        {
+          "seed": 193,
+          "minimum_score": 555,
+          "tied_word_indices": [
+            52
+          ]
+        },
+        {
+          "seed": 194,
+          "minimum_score": 581,
+          "tied_word_indices": [
+            1
+          ]
+        },
+        {
+          "seed": 195,
+          "minimum_score": 409,
+          "tied_word_indices": [
+            37
+          ]
+        },
+        {
+          "seed": 196,
+          "minimum_score": 438,
+          "tied_word_indices": [
+            11
+          ]
+        },
+        {
+          "seed": 197,
+          "minimum_score": 593,
+          "tied_word_indices": [
+            47
+          ]
+        },
+        {
+          "seed": 198,
+          "minimum_score": 586,
+          "tied_word_indices": [
+            61
+          ]
+        },
+        {
+          "seed": 199,
+          "minimum_score": 585,
+          "tied_word_indices": [
+            22
+          ]
+        },
+        {
+          "seed": 200,
+          "minimum_score": 525,
+          "tied_word_indices": [
+            8
+          ]
+        },
+        {
+          "seed": 201,
+          "minimum_score": 616,
+          "tied_word_indices": [
+            21
+          ]
+        },
+        {
+          "seed": 202,
+          "minimum_score": 670,
+          "tied_word_indices": [
+            42
+          ]
+        },
+        {
+          "seed": 203,
+          "minimum_score": 554,
+          "tied_word_indices": [
+            57
+          ]
+        },
+        {
+          "seed": 204,
+          "minimum_score": 561,
+          "tied_word_indices": [
+            26
+          ]
+        },
+        {
+          "seed": 205,
+          "minimum_score": 510,
+          "tied_word_indices": [
+            13
+          ]
+        },
+        {
+          "seed": 206,
+          "minimum_score": 503,
+          "tied_word_indices": [
+            0
+          ]
+        },
+        {
+          "seed": 207,
+          "minimum_score": 550,
+          "tied_word_indices": [
+            17
+          ]
+        },
+        {
+          "seed": 208,
+          "minimum_score": 674,
+          "tied_word_indices": [
+            63
+          ]
+        },
+        {
+          "seed": 209,
+          "minimum_score": 476,
+          "tied_word_indices": [
+            34
+          ]
+        },
+        {
+          "seed": 210,
+          "minimum_score": 698,
+          "tied_word_indices": [
+            48,
+            61
+          ]
+        },
+        {
+          "seed": 211,
+          "minimum_score": 515,
+          "tied_word_indices": [
+            9
+          ]
+        },
+        {
+          "seed": 212,
+          "minimum_score": 616,
+          "tied_word_indices": [
+            25
+          ]
+        },
+        {
+          "seed": 213,
+          "minimum_score": 610,
+          "tied_word_indices": [
+            20
+          ]
+        },
+        {
+          "seed": 214,
+          "minimum_score": 600,
+          "tied_word_indices": [
+            56
+          ]
+        },
+        {
+          "seed": 215,
+          "minimum_score": 691,
+          "tied_word_indices": [
+            34
+          ]
+        },
+        {
+          "seed": 216,
+          "minimum_score": 577,
+          "tied_word_indices": [
+            18
+          ]
+        },
+        {
+          "seed": 217,
+          "minimum_score": 425,
+          "tied_word_indices": [
+            59
+          ]
+        },
+        {
+          "seed": 218,
+          "minimum_score": 564,
+          "tied_word_indices": [
+            6
+          ]
+        },
+        {
+          "seed": 219,
+          "minimum_score": 635,
+          "tied_word_indices": [
+            54
+          ]
+        },
+        {
+          "seed": 220,
+          "minimum_score": 601,
+          "tied_word_indices": [
+            1
+          ]
+        },
+        {
+          "seed": 221,
+          "minimum_score": 568,
+          "tied_word_indices": [
+            28
+          ]
+        },
+        {
+          "seed": 222,
+          "minimum_score": 502,
+          "tied_word_indices": [
+            9
+          ]
+        },
+        {
+          "seed": 223,
+          "minimum_score": 582,
+          "tied_word_indices": [
+            5
+          ]
+        },
+        {
+          "seed": 224,
+          "minimum_score": 687,
+          "tied_word_indices": [
+            58
+          ]
+        },
+        {
+          "seed": 225,
+          "minimum_score": 458,
+          "tied_word_indices": [
+            2
+          ]
+        },
+        {
+          "seed": 226,
+          "minimum_score": 515,
+          "tied_word_indices": [
+            35
+          ]
+        },
+        {
+          "seed": 227,
+          "minimum_score": 601,
+          "tied_word_indices": [
+            55
+          ]
+        },
+        {
+          "seed": 228,
+          "minimum_score": 622,
+          "tied_word_indices": [
+            8
+          ]
+        },
+        {
+          "seed": 229,
+          "minimum_score": 604,
+          "tied_word_indices": [
+            59
+          ]
+        },
+        {
+          "seed": 230,
+          "minimum_score": 640,
+          "tied_word_indices": [
+            53
+          ]
+        },
+        {
+          "seed": 231,
+          "minimum_score": 485,
+          "tied_word_indices": [
+            60
+          ]
+        },
+        {
+          "seed": 232,
+          "minimum_score": 445,
+          "tied_word_indices": [
+            26
+          ]
+        },
+        {
+          "seed": 233,
+          "minimum_score": 556,
+          "tied_word_indices": [
+            16
+          ]
+        },
+        {
+          "seed": 234,
+          "minimum_score": 737,
+          "tied_word_indices": [
+            49
+          ]
+        },
+        {
+          "seed": 235,
+          "minimum_score": 640,
+          "tied_word_indices": [
+            0
+          ]
+        },
+        {
+          "seed": 236,
+          "minimum_score": 390,
+          "tied_word_indices": [
+            4
+          ]
+        },
+        {
+          "seed": 237,
+          "minimum_score": 618,
+          "tied_word_indices": [
+            26
+          ]
+        },
+        {
+          "seed": 238,
+          "minimum_score": 604,
+          "tied_word_indices": [
+            12
+          ]
+        },
+        {
+          "seed": 239,
+          "minimum_score": 557,
+          "tied_word_indices": [
+            0
+          ]
+        },
+        {
+          "seed": 240,
+          "minimum_score": 498,
+          "tied_word_indices": [
+            53
+          ]
+        },
+        {
+          "seed": 241,
+          "minimum_score": 632,
+          "tied_word_indices": [
+            60
+          ]
+        },
+        {
+          "seed": 242,
+          "minimum_score": 522,
+          "tied_word_indices": [
+            21
+          ]
+        },
+        {
+          "seed": 243,
+          "minimum_score": 478,
+          "tied_word_indices": [
+            25
+          ]
+        },
+        {
+          "seed": 244,
+          "minimum_score": 597,
+          "tied_word_indices": [
+            36
+          ]
+        },
+        {
+          "seed": 245,
+          "minimum_score": 430,
+          "tied_word_indices": [
+            20
+          ]
+        },
+        {
+          "seed": 246,
+          "minimum_score": 797,
+          "tied_word_indices": [
+            38
+          ]
+        },
+        {
+          "seed": 247,
+          "minimum_score": 379,
+          "tied_word_indices": [
+            14
+          ]
+        },
+        {
+          "seed": 248,
+          "minimum_score": 539,
+          "tied_word_indices": [
+            17
+          ]
+        },
+        {
+          "seed": 249,
+          "minimum_score": 726,
+          "tied_word_indices": [
+            46
+          ]
+        },
+        {
+          "seed": 250,
+          "minimum_score": 478,
+          "tied_word_indices": [
+            10
+          ]
+        },
+        {
+          "seed": 251,
+          "minimum_score": 656,
+          "tied_word_indices": [
+            34,
+            57
+          ]
+        },
+        {
+          "seed": 252,
+          "minimum_score": 604,
+          "tied_word_indices": [
+            55
+          ]
+        },
+        {
+          "seed": 253,
+          "minimum_score": 650,
+          "tied_word_indices": [
+            42
+          ]
+        },
+        {
+          "seed": 254,
+          "minimum_score": 481,
+          "tied_word_indices": [
+            51
+          ]
+        },
+        {
+          "seed": 255,
+          "minimum_score": 672,
+          "tied_word_indices": [
+            59
+          ]
+        }
+      ]
+    }
+  ],
+  "local": {
+    "summary": {
+      "direct_lifts": 319889,
+      "trit_residue_pairs": 29529,
+      "compatible_residue_pairs": 9843,
+      "checks": 3281,
+      "ordinary_ties": 68,
+      "weighted_ties": 7,
+      "resolved_ordinary_ties": 61
+    },
+    "ordinary_tie_cases": [
+      {
+        "assignment": "flat",
+        "v": -75,
+        "price": 3127,
+        "ordinary": 125,
+        "winners": [
+          [
+            -5,
+            -10
+          ],
+          [
+            2,
+            -11
+          ]
+        ]
+      },
+      {
+        "assignment": "flat",
+        "v": -25,
+        "price": 627,
+        "ordinary": 25,
+        "winners": [
+          [
+            -4,
+            -3
+          ],
+          [
+            3,
+            -4
+          ]
+        ]
+      },
+      {
+        "assignment": "flat",
+        "v": 25,
+        "price": 627,
+        "ordinary": 25,
+        "winners": [
+          [
+            -3,
+            4
+          ],
+          [
+            4,
+            3
+          ]
+        ]
+      },
+      {
+        "assignment": "flat",
+        "v": 75,
+        "price": 3127,
+        "ordinary": 125,
+        "winners": [
+          [
+            -2,
+            11
+          ],
+          [
+            5,
+            10
+          ]
+        ]
+      },
+      {
+        "assignment": "0",
+        "v": -75,
+        "price": 3142,
+        "ordinary": 125,
+        "winners": [
+          [
+            2,
+            -11
+          ]
+        ]
+      },
+      {
+        "assignment": "0",
+        "v": -25,
+        "price": 634,
+        "ordinary": 25,
+        "winners": [
+          [
+            3,
+            -4
+          ]
+        ]
+      },
+      {
+        "assignment": "0",
+        "v": 25,
+        "price": 632,
+        "ordinary": 25,
+        "winners": [
+          [
+            -3,
+            4
+          ]
+        ]
+      },
+      {
+        "assignment": "0",
+        "v": 75,
+        "price": 3142,
+        "ordinary": 125,
+        "winners": [
+          [
+            5,
+            10
+          ]
+        ]
+      },
+      {
+        "assignment": "1",
+        "v": -75,
+        "price": 3130,
+        "ordinary": 125,
+        "winners": [
+          [
+            -5,
+            -10
+          ]
+        ]
+      },
+      {
+        "assignment": "1",
+        "v": -25,
+        "price": 635,
+        "ordinary": 25,
+        "winners": [
+          [
+            -4,
+            -3
+          ]
+        ]
+      },
+      {
+        "assignment": "1",
+        "v": 25,
+        "price": 635,
+        "ordinary": 25,
+        "winners": [
+          [
+            4,
+            3
+          ]
+        ]
+      },
+      {
+        "assignment": "1",
+        "v": 75,
+        "price": 3130,
+        "ordinary": 125,
+        "winners": [
+          [
+            -2,
+            11
+          ]
+        ]
+      },
+      {
+        "assignment": "2",
+        "v": -75,
+        "price": 3136,
+        "ordinary": 125,
+        "winners": [
+          [
+            2,
+            -11
+          ]
+        ]
+      },
+      {
+        "assignment": "2",
+        "v": -25,
+        "price": 639,
+        "ordinary": 25,
+        "winners": [
+          [
+            -4,
+            -3
+          ]
+        ]
+      },
+      {
+        "assignment": "2",
+        "v": 25,
+        "price": 644,
+        "ordinary": 25,
+        "winners": [
+          [
+            -3,
+            4
+          ]
+        ]
+      },
+      {
+        "assignment": "2",
+        "v": 75,
+        "price": 3136,
+        "ordinary": 125,
+        "winners": [
+          [
+            5,
+            10
+          ]
+        ]
+      },
+      {
+        "assignment": "3",
+        "v": -75,
+        "price": 3136,
+        "ordinary": 125,
+        "winners": [
+          [
+            -5,
+            -10
+          ]
+        ]
+      },
+      {
+        "assignment": "3",
+        "v": -25,
+        "price": 636,
+        "ordinary": 25,
+        "winners": [
+          [
+            3,
+            -4
+          ]
+        ]
+      },
+      {
+        "assignment": "3",
+        "v": 25,
+        "price": 640,
+        "ordinary": 25,
+        "winners": [
+          [
+            -3,
+            4
+          ],
+          [
+            4,
+            3
+          ]
+        ]
+      },
+      {
+        "assignment": "3",
+        "v": 75,
+        "price": 3136,
+        "ordinary": 125,
+        "winners": [
+          [
+            -2,
+            11
+          ]
+        ]
+      },
+      {
+        "assignment": "4",
+        "v": -75,
+        "price": 3131,
+        "ordinary": 125,
+        "winners": [
+          [
+            2,
+            -11
+          ]
+        ]
+      },
+      {
+        "assignment": "4",
+        "v": -25,
+        "price": 629,
+        "ordinary": 25,
+        "winners": [
+          [
+            -4,
+            -3
+          ]
+        ]
+      },
+      {
+        "assignment": "4",
+        "v": 25,
+        "price": 640,
+        "ordinary": 25,
+        "winners": [
+          [
+            -3,
+            4
+          ],
+          [
+            4,
+            3
+          ]
+        ]
+      },
+      {
+        "assignment": "4",
+        "v": 75,
+        "price": 3131,
+        "ordinary": 125,
+        "winners": [
+          [
+            5,
+            10
+          ]
+        ]
+      },
+      {
+        "assignment": "5",
+        "v": -75,
+        "price": 3132,
+        "ordinary": 125,
+        "winners": [
+          [
+            2,
+            -11
+          ]
+        ]
+      },
+      {
+        "assignment": "5",
+        "v": -25,
+        "price": 633,
+        "ordinary": 25,
+        "winners": [
+          [
+            3,
+            -4
+          ]
+        ]
+      },
+      {
+        "assignment": "5",
+        "v": 25,
+        "price": 633,
+        "ordinary": 25,
+        "winners": [
+          [
+            -3,
+            4
+          ]
+        ]
+      },
+      {
+        "assignment": "5",
+        "v": 75,
+        "price": 3132,
+        "ordinary": 125,
+        "winners": [
+          [
+            5,
+            10
+          ]
+        ]
+      },
+      {
+        "assignment": "6",
+        "v": -75,
+        "price": 3137,
+        "ordinary": 125,
+        "winners": [
+          [
+            -5,
+            -10
+          ]
+        ]
+      },
+      {
+        "assignment": "6",
+        "v": -25,
+        "price": 636,
+        "ordinary": 25,
+        "winners": [
+          [
+            -4,
+            -3
+          ]
+        ]
+      },
+      {
+        "assignment": "6",
+        "v": 25,
+        "price": 629,
+        "ordinary": 25,
+        "winners": [
+          [
+            4,
+            3
+          ]
+        ]
+      },
+      {
+        "assignment": "6",
+        "v": 75,
+        "price": 3137,
+        "ordinary": 125,
+        "winners": [
+          [
+            -2,
+            11
+          ]
+        ]
+      },
+      {
+        "assignment": "7",
+        "v": -75,
+        "price": 3135,
+        "ordinary": 125,
+        "winners": [
+          [
+            2,
+            -11
+          ]
+        ]
+      },
+      {
+        "assignment": "7",
+        "v": -25,
+        "price": 634,
+        "ordinary": 25,
+        "winners": [
+          [
+            -4,
+            -3
+          ]
+        ]
+      },
+      {
+        "assignment": "7",
+        "v": 25,
+        "price": 635,
+        "ordinary": 25,
+        "winners": [
+          [
+            4,
+            3
+          ]
+        ]
+      },
+      {
+        "assignment": "7",
+        "v": 75,
+        "price": 3135,
+        "ordinary": 125,
+        "winners": [
+          [
+            5,
+            10
+          ]
+        ]
+      },
+      {
+        "assignment": "8",
+        "v": -75,
+        "price": 3138,
+        "ordinary": 125,
+        "winners": [
+          [
+            -5,
+            -10
+          ]
+        ]
+      },
+      {
+        "assignment": "8",
+        "v": -25,
+        "price": 642,
+        "ordinary": 25,
+        "winners": [
+          [
+            -4,
+            -3
+          ]
+        ]
+      },
+      {
+        "assignment": "8",
+        "v": 25,
+        "price": 634,
+        "ordinary": 25,
+        "winners": [
+          [
+            4,
+            3
+          ]
+        ]
+      },
+      {
+        "assignment": "8",
+        "v": 75,
+        "price": 3138,
+        "ordinary": 125,
+        "winners": [
+          [
+            -2,
+            11
+          ]
+        ]
+      },
+      {
+        "assignment": "9",
+        "v": -75,
+        "price": 3137,
+        "ordinary": 125,
+        "winners": [
+          [
+            -5,
+            -10
+          ]
+        ]
+      },
+      {
+        "assignment": "9",
+        "v": -25,
+        "price": 635,
+        "ordinary": 25,
+        "winners": [
+          [
+            3,
+            -4
+          ]
+        ]
+      },
+      {
+        "assignment": "9",
+        "v": 25,
+        "price": 637,
+        "ordinary": 25,
+        "winners": [
+          [
+            -3,
+            4
+          ]
+        ]
+      },
+      {
+        "assignment": "9",
+        "v": 75,
+        "price": 3137,
+        "ordinary": 125,
+        "winners": [
+          [
+            -2,
+            11
+          ]
+        ]
+      },
+      {
+        "assignment": "10",
+        "v": -75,
+        "price": 3137,
+        "ordinary": 125,
+        "winners": [
+          [
+            -5,
+            -10
+          ]
+        ]
+      },
+      {
+        "assignment": "10",
+        "v": -25,
+        "price": 634,
+        "ordinary": 25,
+        "winners": [
+          [
+            -4,
+            -3
+          ]
+        ]
+      },
+      {
+        "assignment": "10",
+        "v": 25,
+        "price": 636,
+        "ordinary": 25,
+        "winners": [
+          [
+            4,
+            3
+          ]
+        ]
+      },
+      {
+        "assignment": "10",
+        "v": 75,
+        "price": 3137,
+        "ordinary": 125,
+        "winners": [
+          [
+            -2,
+            11
+          ]
+        ]
+      },
+      {
+        "assignment": "11",
+        "v": -75,
+        "price": 3140,
+        "ordinary": 125,
+        "winners": [
+          [
+            2,
+            -11
+          ]
+        ]
+      },
+      {
+        "assignment": "11",
+        "v": -25,
+        "price": 637,
+        "ordinary": 25,
+        "winners": [
+          [
+            3,
+            -4
+          ]
+        ]
+      },
+      {
+        "assignment": "11",
+        "v": 25,
+        "price": 636,
+        "ordinary": 25,
+        "winners": [
+          [
+            -3,
+            4
+          ]
+        ]
+      },
+      {
+        "assignment": "11",
+        "v": 75,
+        "price": 3140,
+        "ordinary": 125,
+        "winners": [
+          [
+            5,
+            10
+          ]
+        ]
+      },
+      {
+        "assignment": "12",
+        "v": -75,
+        "price": 3137,
+        "ordinary": 125,
+        "winners": [
+          [
+            2,
+            -11
+          ]
+        ]
+      },
+      {
+        "assignment": "12",
+        "v": -25,
+        "price": 638,
+        "ordinary": 25,
+        "winners": [
+          [
+            -4,
+            -3
+          ]
+        ]
+      },
+      {
+        "assignment": "12",
+        "v": 25,
+        "price": 634,
+        "ordinary": 25,
+        "winners": [
+          [
+            4,
+            3
+          ]
+        ]
+      },
+      {
+        "assignment": "12",
+        "v": 75,
+        "price": 3137,
+        "ordinary": 125,
+        "winners": [
+          [
+            5,
+            10
+          ]
+        ]
+      },
+      {
+        "assignment": "13",
+        "v": -75,
+        "price": 3135,
+        "ordinary": 125,
+        "winners": [
+          [
+            -5,
+            -10
+          ]
+        ]
+      },
+      {
+        "assignment": "13",
+        "v": -25,
+        "price": 630,
+        "ordinary": 25,
+        "winners": [
+          [
+            3,
+            -4
+          ]
+        ]
+      },
+      {
+        "assignment": "13",
+        "v": 25,
+        "price": 640,
+        "ordinary": 25,
+        "winners": [
+          [
+            -3,
+            4
+          ]
+        ]
+      },
+      {
+        "assignment": "13",
+        "v": 75,
+        "price": 3135,
+        "ordinary": 125,
+        "winners": [
+          [
+            -2,
+            11
+          ]
+        ]
+      },
+      {
+        "assignment": "14",
+        "v": -75,
+        "price": 3132,
+        "ordinary": 125,
+        "winners": [
+          [
+            2,
+            -11
+          ]
+        ]
+      },
+      {
+        "assignment": "14",
+        "v": -25,
+        "price": 632,
+        "ordinary": 25,
+        "winners": [
+          [
+            -4,
+            -3
+          ]
+        ]
+      },
+      {
+        "assignment": "14",
+        "v": 25,
+        "price": 633,
+        "ordinary": 25,
+        "winners": [
+          [
+            -3,
+            4
+          ],
+          [
+            4,
+            3
+          ]
+        ]
+      },
+      {
+        "assignment": "14",
+        "v": 75,
+        "price": 3132,
+        "ordinary": 125,
+        "winners": [
+          [
+            5,
+            10
+          ]
+        ]
+      },
+      {
+        "assignment": "15",
+        "v": -75,
+        "price": 3136,
+        "ordinary": 125,
+        "winners": [
+          [
+            2,
+            -11
+          ]
+        ]
+      },
+      {
+        "assignment": "15",
+        "v": -25,
+        "price": 634,
+        "ordinary": 25,
+        "winners": [
+          [
+            3,
+            -4
+          ]
+        ]
+      },
+      {
+        "assignment": "15",
+        "v": 25,
+        "price": 631,
+        "ordinary": 25,
+        "winners": [
+          [
+            -3,
+            4
+          ]
+        ]
+      },
+      {
+        "assignment": "15",
+        "v": 75,
+        "price": 3136,
+        "ordinary": 125,
+        "winners": [
+          [
+            5,
+            10
+          ]
+        ]
+      }
+    ]
+  }
+}

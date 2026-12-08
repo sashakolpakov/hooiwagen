@@ -1,0 +1,63 @@
+# Interpolating a weighted sum of two exponential Fourier energies
+
+For mutually independent unit exponentials \(U,V\), put \(Y=U+tV\), \(t>0\), \(g=\exp(\mathbb E\log Y)\), and \(X=Y/g\). For an independent copy \(X'\), the normalized logarithmic energy is
+\[
+ \mathcal E=\mathbb E\log|X-X'|
+ =\frac{t\log t}{1-t^2}<0
+\]
+with limit \(-1/2\) at \(t=1\). This negative quantity supplies an input-independent degree and positive definite rational polynomial metric with a strict determinant gap.
+
+## The law and its margins
+
+For \(t\ne1\) the density of \(Y\) on \(y>0\) is \((e^{-y}-e^{-y/t})/(1-t)\), by convolution. The difference \(Y-Y'\) is a sum of independent Laplace variables of scales \(1,t\). Partial fractions of its characteristic function \(1/((1+s^2)(1+t^2s^2))\) give the density of \(|Y-Y'|\) as \((e^{-y}-t e^{-y/t})/(1-t^2)\). Integration yields
+\[
+ \mathbb E\log Y=-\gamma-\frac{t\log t}{1-t},\quad
+ \mathbb E\log|Y-Y'|=-\gamma-\frac{t^2\log t}{1-t^2},\quad
+ \mathbb E Y^{-1}=\frac{-\log t}{1-t}.
+\]
+For the last identity one may integrate \((e^{-y}-e^{-y/t})/y\) by introducing a scale parameter. The formulas extend at \(t=1\), where \(Y\) is gamma of shape two. At \(t=1/4096\) the energy is \(-0.00203070475\ldots\), the arithmetic/geometric mean ratio is \(1.7778923242\ldots\), and \((\mathbb EY)(\mathbb E Y^{-1})=8.3218285678\ldots\). These exceed respectively the previous raw-axis trace ratio \(1.733458\ldots\) and the scalar two-sided sufficient constant \(3.328\ldots\). The first comparison concerns a cap obtained by testing an axis. It does not decide whether a cheaper shortest word could satisfy the older condition. [Trace enumeration](../../../TRACE_BOUND_EXACT_SVP.md) · [Scalar metric recovery](../../../BINARY_CHART_DETERMINANT_REWEIGHTING.md)
+
+## An input-independent interpolation inequality
+
+Let \(X\) be a positive variable of density bounded by \(D\), with the absolute logarithmic moments below finite. Let \(v(x)=(1,x,\ldots,x^{k-1})^{\mathsf T}\), \(k\ge2\). There exists a real positive definite \(Q\) of determinant one such that
+\[
+ \mathbb E\log(v(X)^{\mathsf T}Qv(X))
+ \ \le\ (k+1)\mathbb E\log|X-X'|+2\log(\max(1,6Dk))+2 . \tag{1}
+\]
+Take \(k\) independent training nodes \(x_i\), independent of a test \(X\). As rows of \(B\) use the power coefficients of \(P_i(z)=\prod_{j\ne i}(z-x_j)\). Evaluation on the nodes gives a diagonal matrix, showing \(|\det B|=\prod_{i<j}|x_i-x_j|\). Nodes are distinct almost surely. With \(Q=B^{\mathsf T}B/|\det B|^{2/k}\), the log squared length at \(X\) is
+\[
+  -\tfrac2k\log|\det B|+2\sum_i\log|X-x_i|+
+                 \log\sum_i |X-x_i|^{-2}.
+\]
+The expectations of the first two terms sum to \((k+1)\mathbb E\log|X-X'|\). Conditional on \(X\), \(Z_i=|X-x_i|^{-2}\) has tail at most \(2D/\sqrt s\). For the sum to exceed \(s\), either some \(Z_i>s\) or the sum clipped at \(s\) exceeds \(s\). A union bound and tail integration followed by Markov yield probability at most \(6Dk/\sqrt s\). Integrating this estimate above \(s_0=\max(1,6Dk)^2\) bounds \(\mathbb E\log^+\sum_i Z_i\) by \(\log s_0+2\). Averaging the nodes proves (1).
+
+Interchanging the filters and rescaling reduces to \(0<t\le1\). The density of \(Y\) is bounded by one, since it is the convolution of the unit exponential with a probability density. Consequently \(D\le g\le\mathbb E Y\le2\). Put \(\delta=-\mathcal E\). Taking \(k=O(\delta^{-1}\log(2+\delta^{-1}))\) makes the right-hand side of (1) strictly negative for small \(\delta\). Since \(\delta\sim t\log(1/t)\), \(k=O(1/t)\) suffices as \(t\downarrow0\). At \(t=1/4096\), \(k=16384\) already gives a negative right-hand side. This is a sufficient existence bound, not an optimized degree or a practical runtime estimate.
+
+A sufficiently close rational positive definite matrix preserves the strict inequality after subtracting \((\log\det Q)/k\). Indeed a relative matrix perturbation bounds the log length change uniformly in \(X\). The training nodes are used to establish existence of a *fixed* metric for the law. On an independent input the ordinary law of large numbers then applies to its log length, bounded below and growing only as \(O_k(1+\log^+X)\). A uniform algorithm may enumerate rational positive definite metrics and degrees with independently verifiable successful candidates. The law-dependent enumeration index can be very large. No numerical input-dependent choice of training nodes or optimization over the unknown spectrum is needed for (1).
+
+## Scope of the zero-energy comparison
+
+For \(m\) distinct samples \(x_i>0\) and \(2\le k\le m\), Hadamard's determinant inequality applied to each \(k\)-point Vandermonde and then averaged over all \(k\)-subsets gives, simultaneously for every common \(Q\succ0\),
+\[
+ \frac1m\sum_i\log(v(x_i)^{\mathsf T}Qv(x_i))-\tfrac1k\log\det Q
+ \ \ge\ (k-1)\binom m2^{-1}\sum_{i<j}\log|x_i-x_j| . \tag{2}
+\]
+For normalized unit-exponential samples \(x_i=Y_i/\exp(m^{-1}\sum_j\log Y_j)\), this pair mean is \(O_{\Pr}(m^{-1/2})\). The log difference and the log observation each have finite second moment, since \(|Y-Y'|\) and \(Y\) have the same exponential law. Only \(O(m^3)\) pairs of pair summands share an index, giving the variance bound by direct covariance counting. Thus even input-dependent common \(Q\) and degrees bounded by \(o(\sqrt m)\) cannot give a fixed negative gap with high probability. Use one sample per conjugate pair.
+
+At each *fixed* \(k\ge2\), the infimum of the population objective over determinant-one \(Q\) is strictly positive for the normalized exponential law. First, Hadamard is strict almost surely: conditioned on \(X_1\), \(v(X_1)^{\mathsf T}Qv(X_2)\) is a nonzero polynomial evaluated at an independent continuous variable. Its finite log determinant lower bound has expectation zero. Second, for \(\epsilon<1/(2k)\) there are \(R,\eta>0\) such that for every unit real coefficient vector \(u\), the event \(X\le R,\ |u^{\mathsf T}v(X)|\ge\eta\) has probability at least \(1-\epsilon\). Otherwise a convergent subsequence of unit vectors gives a nonzero limiting polynomial vanishing on a set of positive measure; choose \(R\) first with sufficiently small tail. A finite net of unit vectors, with uniformly bounded \(v\) on this interval, gives the same empirical bound with \(2\epsilon\) in place of \(\epsilon\), with probability tending to one. Choose \(\epsilon<1/(4k)\). For the maximal eigenvector of \(Q\), \(\lambda_{\min}(Q)\ge\lambda_{\max}(Q)^{-(k-1)}\) and \(\|v\|\ge1\). Hence the objective is at least \((1-2k\epsilon)\log\lambda_{\max}(Q)+2\log\min(1,\eta)\), both empirically on that event and in the population. Its near-minimizers stay in a fixed compact set, where a finite relative-matrix net gives uniform convergence of the empirical objective by the ordinary law of large numbers. Compactness and strictness therefore give a positive fixed-\(k\) gap, even for a sample-dependent common \(Q\). Using the empirical instead of population geometric scale changes normalized objectives by \(o_{\Pr}(1)\) uniformly in this assertion: a common rescaling \(x\mapsto cx\) conjugates \(Q\) by \(\operatorname{diag}(1,c,\ldots,c^{k-1})\) and shifts its log-determinant-normalized infimum by \((k-1)\log c\).
+
+In particular no fixed degree works for all arbitrarily small positive second-filter weights in this marginal test. As \(t\downarrow0\), the normalized laws converge weakly to the normalized exponential and have uniformly bounded means. The preceding finite-net lower bounds on a bounded interval persist by weak convergence, choosing interval and level boundaries with zero limiting mass. This gives the same compact set for near-minimizers. On that compact set the log length tests have uniformly negligible positive tails, since \(\log(1+x)/x\to0\), so their minimum converges to the strictly positive exponential-law minimum. Combined with (1), this proves divergence of the required degree as \(t\downarrow0\) and a sufficient \(O(1/t)\) upper bound, leaving the sharp order open.
+
+These lower bounds concern one common univariate monomial metric, its stated determinant comparison and the specific normalized line. They give no general limit on hidden chart recovery, Galois-dependent measurements, multivariate polynomial spaces or arbitrary exact SVP algorithms.
+
+## Rational input model
+
+Continuous Gaussian filter coefficients generally produce \(h\notin K\); a fractional value ideal requires a rational marked Gram. One concrete ensemble clips and rounds the filters to dyadic mesh \(n^{-6}\) before hiding the basis, and uses fixed rational \(t>0\) or polynomial-bit rational \(t_n=t+O(n^{-6})\). On the Gaussian draw, for any fixed \(t>0\), a union bound using \(\Pr(Y<y)\le y^2/(2t)\) puts the minimum of \(m=n/2\) eigenvalues above \(n^{-1}\) with probability \(1-O_t(1/n)\). The maximum is \(O_t(\log n)\) with high probability. Clipping the original \(N(0,1/n)\) coefficients to \([-2,2]\) changes none with high probability. Filter rounding then perturbs every eigenvalue by \(O_t(n^{-5}\sqrt{\log n}+n^{-6}\log n)\). Relative perturbations are uniformly \(o(1)\), and inverse means change by \(o(1)\) even in absolute value. The fixed-metric log length objective is stable under these relative scalar perturbations: use \(v((1+\epsilon)x)=\operatorname{diag}(1,1+\epsilon,\ldots,(1+\epsilon)^{k-1})v(x)\) and the finite condition number of the chosen \(Q\). Thus the negative-law interpolation result holds for these rational data. The one-filter positive fixed-degree lower bound likewise survives rounding via its compact-set argument and samples staying in fixed nonzero intervals; (2)'s rate also survives since minimum pair spacing exceeds \(n^{-3}\) with probability \(1-O(1/n)\) for unit-exponential samples of bounded density.
+
+## Check against the posted hidden-input algorithm
+
+The posted [unequal-filter theorem](../../../UNEQUAL_FILTER_HIDDEN_SVP.md) uses bounded symmetric integer filters rather than continuous Gaussian inputs. This supplies an exact rational Gram from the start. Its limiting normalized embedding law is the same \(X\). Joint finite-dimensional Gaussian convergence at two nonconjugate frequencies and a second-moment argument suffice for bounded continuous empirical tests. The independent filters give the required two-variable small-ball bound, and the weighted inequality \(t(|f|^2+|g|^2)\le |f|^2+t|g|^2\) when \(t\le1\) transfers the uniform-integrability estimates for logarithms and reciprocals. Smooth truncation of the inverse lags works with the second filter multiplied by \(\sqrt t\). All constants may depend on fixed \(t\). [Dependent-frequency bounds](../../../RANDOM_INTEGER_FILTER_SVP.md)
+
+For its interpolation module \(\bigoplus_{j=0}^{k-1}(VO_K)^{-j}T^j\), evaluation at the unknown \(h\) takes values in \(O_K\) since \(V=hO_F\). With \(P_i(T/s)\) orthonormal, the local operator norm of evaluation is \(\|(P_i(h_\sigma/s))_i\|_2\). The squared, log determinant-normalized expression is exactly the objective in (1) plus the scale adjustment \((k-1)\log(s/b)\), with \(b=N(V)^{1/[F:\mathbb Q]}\). A rational \(s/b\to1\) is sufficient. When the operator/determinant product is less than one, the existing evaluation lemma makes the first nonzero canonical filtration term vanish at \(h\), by projection to an integral rank-one ideal of normalized covolume at least one. Factoring any nonzero polynomial from that term lists at most \(k-1\) candidate roots. The generator and module-span tests are exact. [Evaluation lemma](../../../TRACE_BOUND_EXACT_SVP.md#an-evaluation-lemma-for-the-canonical-filtration)
+
+The final certificate extends beyond the two-filter balanced criterion. Write \(a,c\) for the forward and inverse off-diagonal bounds and \(T,D\) for the respective diagonal energies. The good chart has \(T,D\) converging to finite positive constants at fixed \(t\), and \(a,c\to0\). In an integral word of coefficient energy \(m\) through the axis energy \(T\), Cauchy–Schwarz gives \(m\le T(D-c)/(1-Tc)=O_t(1)\). Forward entry bounds give physical energy at least \(mT-a(m^2-m)=T+(m-1)(T-am)\). Thus every \(m\ge2\) is excluded eventually in probability, and the same applies to the dual chart by interchanging \(H,H^{-1}\). On these events the old raw-axis comparisons above are indeed comparisons of actual minimum ratios. Once the chart is verified, classical dual-axis enumeration also costs polynomial time on these inputs. The acquisition of the chart is the additional quantum step, and the stated running time is an expected bound on each good input. [Exact checks and final shell](../../../UNEQUAL_FILTER_HIDDEN_SVP.md#exact-shell-and-verification)

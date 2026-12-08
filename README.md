@@ -6,6 +6,8 @@ The current results include deterministic polynomial-time exact decoding of fixe
 
 **The general fixed-rank dyadic SVP problem with arbitrary invariant metrics remains open.** Structured-family theorems and uniform-ensemble results have different hypotheses; the manuscripts state these explicitly.
 
+The [independent results audit as of 7 December 2026, 19:37 Toronto](AS_OF_RESULTS_AUDIT_2026_12_07_1937_ET.md) reviews the published input theorem, constructive membership and projected-image certificates, exact support readout, fixed-energy results, saved computations, and the remaining global bound. It preserves the earlier snapshot and is a source and saved-evidence review, without rerunning experiments or formal builds.
+
 | Read | Purpose |
 | --- | --- |
 | [Power-gadget announcement](manuscript/power-gadget/power-gadget.pdf) | Results, motivation, proof ideas and pointers |

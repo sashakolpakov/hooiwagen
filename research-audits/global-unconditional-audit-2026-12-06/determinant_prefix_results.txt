@@ -1,0 +1,8 @@
+physical_ball=17 anchors=16 tested=4096
+ideal_norms=[1, 2, 4, 8, 16]
+profile_norms=[132705746944]
+off_line_rejections=0 zero_determinant_possible=256
+slope_coeff=[15, 12, 0, 12, 4, 12, 12, 10]
+last_v1=[0, -2, -1, -2, 0, 2, 1, 0]
+last_v2=[0, 0, 1, 2, 0, 0, 3, 0]
+last_hv=[28, 8, 0, 4, 0, -4, 0, -8]

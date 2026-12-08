@@ -1,0 +1,12 @@
+{
+  "frozen_at_utc": "2026-12-06T22:22:04.750320+00:00",
+  "whole_process_timeout_seconds": 30,
+  "sha256": {
+    "research-audits/global-unconditional-audit-2026-12-06/unitary-neighbor-windows/PROTOCOL.md": "f7328b673e3a7148f9821e0db0ec7a183e4718a3ed16ab739cd88b37fc1bbaad",
+    "research-audits/global-unconditional-audit-2026-12-06/unitary-neighbor-windows/check.py": "7d1aafa37c05f939b08db14f7dbfae92fd70b30c2144b5563306743bce6bc074",
+    "experiments/native_modular_orbit.py": "9398a775d7787958d58963d31b6ee85b27f27472ef452dfcf85863489cadcc5e",
+    "experiments/cold_window_state.py": "6c5e9f0e62b40d6f300093ec02d428a19dae428841b1c8e7232110d6edd2b27d",
+    "experiments/native_interval_progressions.py": "990ba07f688d64fa331168c8ea60f0adc91b9be884149729c33b56853db7ebd2",
+    "experiments/permutation_phase_sweep.py": "83e30ec1960771f68fdcf0463f94b46184ec6132db15a1d75734d433e3f425b9"
+  }
+}

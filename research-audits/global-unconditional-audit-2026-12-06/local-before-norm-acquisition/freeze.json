@@ -1,0 +1,78 @@
+{
+  "budgets": {
+    "aggregate_seconds": 40,
+    "checker_seconds": 20,
+    "lll_iterations_per_case": 20000,
+    "producer_seconds": 15
+  },
+  "constructor_and_prepublication_seconds": 0.29227304202504456,
+  "constructor_seconds": 0.29037833283655345,
+  "files": [
+    {
+      "bytes": 7373,
+      "path": "PROTOCOL.md",
+      "sha256": "dc59fdbb81c4421b14d95fd1265b388e0774c09b6cb0bc92797ac6aba0e12b24"
+    },
+    {
+      "bytes": 1693,
+      "path": "SOURCE_REVIEW.md",
+      "sha256": "dff5382068f7f297e1036c77e3138b5d7173f318333e469a6820d61bfc814ada"
+    },
+    {
+      "bytes": 5404,
+      "path": "field.py",
+      "sha256": "7633a6df0645de50d057552f42b2d4f2a493aeeeceb0760fab6565c3a74fb7ac"
+    },
+    {
+      "bytes": 2063,
+      "path": "lll.py",
+      "sha256": "10dfc6c67e30b3f46b00b4e73744c85711fa8c169f986e366d6e18f5aa63e0a5"
+    },
+    {
+      "bytes": 6005,
+      "path": "solver.py",
+      "sha256": "a66627c2f51e456975ee2e2853b9c57d7eec54b42b39c4d245579489a0613017"
+    },
+    {
+      "bytes": 616,
+      "path": "build_panel.py",
+      "sha256": "8e0865e45889e4a7e524426ed97a3a9bdd1d50a5a354245772082e2adaafaebe"
+    },
+    {
+      "bytes": 1126,
+      "path": "record_io.py",
+      "sha256": "326ee9ffd99177e4d7456cee29c0331a9a4e18dd405ef00411438aeb3c179c65"
+    },
+    {
+      "bytes": 1579,
+      "path": "worker.py",
+      "sha256": "10e54528b864e8abb1f8eb4007ffd5e44367b5d5d8167a59423379d42990579b"
+    },
+    {
+      "bytes": 1285,
+      "path": "freeze.py",
+      "sha256": "de653a58698cce60e383f60e4fe7ce6046765cbad6d72c81dd337ec576935d5d"
+    },
+    {
+      "bytes": 2687,
+      "path": "run_panel.py",
+      "sha256": "067e94b7098a8082e45cc441a938144ff957dd34e3fa5553d2a4f764664182be"
+    },
+    {
+      "bytes": 2324,
+      "path": "run_once.py",
+      "sha256": "ce7fbcd3d162f8065f43743aec040600844c1837251d49f120836bbed1d3cece"
+    },
+    {
+      "bytes": 25565,
+      "path": "check_independent.py",
+      "sha256": "606d21548e6390b066c70a6f73156af9d40a697d43665c5e342a7305576c2230"
+    },
+    {
+      "bytes": 5695,
+      "path": "panel.json",
+      "sha256": "81ddb5b6109b6a76d357691f4b6cfd871ab935593fcb21df996d22455260a666"
+    }
+  ],
+  "status": "SEALED"
+}

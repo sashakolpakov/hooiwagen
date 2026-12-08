@@ -1,0 +1,24 @@
+{
+  "arguments": [
+    "/usr/bin/clang++",
+    "-v",
+    "-std=c++17",
+    "-O2",
+    "/Users/sasha/morerumor/research-audits/global-unconditional-audit-2026-12-06/unary-nearest-neighbor-transfer/producer.cpp",
+    "-o",
+    "/Users/sasha/morerumor/research-audits/global-unconditional-audit-2026-12-06/unary-nearest-neighbor-transfer/run/producer"
+  ],
+  "cap_seconds": 15,
+  "exit_code": 0,
+  "joined": true,
+  "launch_or_wait_error": null,
+  "logs_closed": true,
+  "seconds": 2.029307167045772,
+  "stage": "compile",
+  "status": "PASS",
+  "stderr": "compile_stderr.log",
+  "stderr_sha256": "068fb9c6d6b598504dc33c0e992cb62e18c3247e265aa0a1b98ed883f8f8480c",
+  "stdout": "compile_stdout.log",
+  "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "timed_out": false
+}

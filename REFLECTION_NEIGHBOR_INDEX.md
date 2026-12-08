@@ -59,3 +59,20 @@ Let \(\Lambda_{24}\) be the even unimodular Leech lattice, of squared minimum fo
 Every such \(w\) is primitive. Perfectness of the Leech pairing gives \(\langle\Lambda_{24},w\rangle=\mathbf Z\). The saturated scalar line is \(R\otimes\mathbf Zw\), and taking \(x=1\otimes w\) gives \(h=4\), \(\mathfrak a=\mathfrak b=R\). Formula (2) yields \(\Delta_L(Kx)=2^n\) on **every** shortest line. Directly, \(s\) reflects each coefficient \(y\in\Lambda_{24}\) to \(y-\langle y,w\rangle w/2\), which belongs to \(\Lambda_{24}\) precisely when \(\langle y,w\rangle\) is even. These \(n\) independent parity tests give the same index.
 
 By (3), any commensurable lattice making one of these scalar-line involutions integral has product of the two neighbor indices at least \(2^n\). The bound also applies to any scalar-linear unitary acting nontrivially by a phase on this line and fixing its orthogonal complement, provided it preserves the neighbor. Such a unitary has finite order, its phase is a power of \(\zeta_{2n}\), and some power of it acts as \(s\). This example bounds the neighbor-index method even though the visible orthogonal decomposition makes its own minimum immediate.
+
+## Any reflection requires exponential index in a rootless unimodular parent
+
+Suppose \(L\) is integral and unimodular and \(\mu(L)\ge3\) in squared length. If any scalar-stable finite-index sublattice \(M\subset L\) admits even one ordinary reflecting vector, then \([L:M]\ge(3/2)^{n/2}\). Neither retention of a shortest vector nor reflectivity of a parent minimum is required. By duality the same bound holds for \([A:L]\) of every scalar-stable finite overlattice \(A\supset L\) with a reflecting direction.
+
+Write the primitive reflector of \(M\) as \(x=kv\), with \(v\) primitive in \(L\), \(k\) a positive integer. Put \(E=q(v)\), \(m=E/\gcd(E,2)\), and \(\mathfrak b=H(L,v)\). Reflectivity gives \(2B(y,v)/(kE)\in\mathbb Z\) for \(y\in M\). Apply this to every scalar rotation of \(y\). Then \(M\) lies in the kernel of \(y\mapsto H(y,v)\bmod mR\), and
+\[
+              [L:M]\ge \frac{m^n}{N(mR+\mathfrak b)}
+                         \ge \frac{m^n}{N\mathfrak b}.
+\]
+Let \(\mathfrak a\) be the ideal of evaluations on \(v\) by the \(R\)-dual of \(L\). Locally in a free module it is the coordinate content, so \(v\in\mathfrak a L\). Unimodularity gives \(\mathfrak b=\bar{\mathfrak a}\), with the convention that \(H\) is linear on the left. Hence \(H(v,v)\in\mathfrak a\bar{\mathfrak a}\). Norm divisibility and AM–GM give
+\[
+          (N\mathfrak b)^2\le N_K(H(v,v))\le E^n .
+\]
+Thus \([L:M]\ge(m/\sqrt E)^n\). For odd \(E\ge3\) the base is at least \(\sqrt3\), and for even \(E\ge6\) it is at least \(\sqrt6/2\). If \(E=4\), membership in \((1+i)L\) would give \(q(v/(1+i))=2\), contrary to the hypothesis. At the unique dyadic prime this says \(v_\pi(\mathfrak b)<n/2\). With \(m=2\) the exact image index above is at least \(2^{n/2+1}\). This exhausts the integral lengths. The dual of an overlattice \(A\) is a scalar-stable sublattice of \(L=L^\#\) of the same index, and every reflection preserving \(A\) also preserves its dual.
+
+This excludes creating a spanning reflection system by passing to a subexponential-index sublattice or overlattice of the rootless quaternary input, even when the desired word is a combination of several child roots. Containment is essential here. In every dyadic degree \(n\ge16\), an indecomposable quaternary graph of squared minimum four has a scalar-stable neighbor with spanning roots and index two on each side of the intersection. For \(n\ge32\) the neighbor even contains every shortest vector of the parent. Formula (3) concerns a prescribed scalar-line involution, while the index-two construction acquires roots outside the parent. [Index-two construction](TWO_SIDED_REFLECTION_NEIGHBOR.md) · [Using a verified system of reflections](REFLECTION_SPAN_SVP.md)

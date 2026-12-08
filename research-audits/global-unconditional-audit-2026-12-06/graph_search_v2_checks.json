@@ -1,0 +1,14 @@
+{
+  "cases": 292,
+  "minimum_and_witness_checks": "PASS",
+  "modes": {
+    "one-sided fallback": 186,
+    "two-sided": 106
+  },
+  "tiny_budget_checks": 1200,
+  "tiny_budget_failures": 0,
+  "source_sha256": {
+    "global_graph_search_v2.py": "8319fc0c53bbde2690ea95ac4ac53350ead8cb1217027c0af58d460b059ca9fe",
+    "check_graph_search_v2.py": "44cb6a604cb335712858d00cbfa890fd7189881bdccc2ca5e5f8b9b7b4dbdd22"
+  }
+}

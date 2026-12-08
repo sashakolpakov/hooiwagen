@@ -1,0 +1,64 @@
+{
+  "status": "PASS",
+  "execution": "document hashes and local links only",
+  "mathematical_proof_check": "independent human-readable arguments, not a formal proof checker",
+  "goal_status": "unrestricted exact SVP remains open",
+  "documents": [
+    {
+      "file": "ODD_NONHOLOMORPHIC_NORM_VALUE_SATURATION.md",
+      "sha256": "bd43c17c03943590639942508d2675c6953534f99f81114c45552e132e6c54ea"
+    },
+    {
+      "file": "DYADIC_UNIT_ORDER_VALUE_MODULES.md",
+      "sha256": "17b1a874e1bcb58d92c22d1b066ccbb87dcca2c04f1e441f194ac187f0c0e801"
+    },
+    {
+      "file": "DYADIC_TWO_LAYER_NORM_LINEARIZATION.md",
+      "sha256": "3117562004d12879ad1e0962b604c65e2aa7667412d60021be651aa4459313c0"
+    },
+    {
+      "file": "UNIT_ORDER_AND_TWO_LAYER_INDEPENDENT_AUDIT.md",
+      "sha256": "dfe6aafee0468d1703a37682f372adeed94134f6cbd664863d23d9e2cc211800"
+    },
+    {
+      "file": "GLOBAL_AND_DYADIC_PAIR_NORM_AUDIT.md",
+      "sha256": "2ae42e892954e086f7c61be7b98a092a6ef65aad5a03a7b0f1c3948d7385941d"
+    },
+    {
+      "file": "JOINT_NORM_RESATURATION_BOUNDARY.md",
+      "sha256": "58726a0caedf1b6b7e51ee5e02d57d2795f262648ee1bf13627097bd312e720f"
+    },
+    {
+      "file": "DYADIC_TWO_NORM_COORDINATE_MODULES.md",
+      "sha256": "25f09ff298ba1887ffc25e568149eab2d7b2d64a9276cddfe6fe96107a3977b9"
+    },
+    {
+      "file": "GLOBAL_ODD_NORM_VALUE_SATURATION.md",
+      "sha256": "22dec598ac981b60dc2fc261ec0141d2bc224388578208fbe9af2efdac5f0169"
+    },
+    {
+      "file": "DYADIC_RELATIVE_NORM_IMAGE_MODULES.md",
+      "sha256": "4920faf5c91f9985be60f3e5beff9891f9b9bfdd1986a0538d88434f9f3b9469"
+    },
+    {
+      "file": "RAMIFIED_SPARSE_TENSOR_CONTINUATION.md",
+      "sha256": "b5ced77788a46579e4b695eac3d09354501f1403c96efa5a544cf8995b18a63d"
+    },
+    {
+      "file": "README.md",
+      "sha256": "b08ae90348fce8b534389a11000e675ef19b616acd20fbe20d243afb6c7bef53"
+    },
+    {
+      "file": "SOCRATIC_DISCUSSION.md",
+      "sha256": "8cdc278fafa39154f6ed19d6aa439c8333ff526db3489bb32a92735805f734fa"
+    },
+    {
+      "file": "USEFUL_TRICKS_LEDGER.md",
+      "sha256": "e59d7d56ca598c3ab3465a7ab423024208537022671eeb2ada8860d82092b6e6"
+    }
+  ],
+  "local_links": 198,
+  "previous_verification_sha256": "cb8732f163d3773f39886bb172c13360ac0c5b8b370d905b329b497338384c37",
+  "verifier_sha256": "55d0c2879f7d1b0d71f21fc2692c40e450490db249dffa13ba9d7656f6433748",
+  "seconds": 0.021567167015746236
+}

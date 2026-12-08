@@ -1,0 +1,14 @@
+{
+  "protocol": "gaussian-binary-reduction-v1",
+  "sha256": {
+    "PROTOCOL.md": "38f151833c9e6b17bb0d443786a25a030b045dbb89d2b5538d795c162b12579e",
+    "THEOREM.md": "d08201043e2ca8a69be3498843ec8d9ca2bc8835dfd9ae75f61c8166b8d7f9aa",
+    "solver.py": "a698d80a1c2f14fecce596afae41dcdf0d84d919b76ba7ad1415e8205e4bb5bb",
+    "build_panel.py": "b9074f5311fff375ff1073f9f03b716fab7a18da471db205cdfba912593b2840",
+    "panel.json": "b4ece0521a109012b39a4d94b2aa810c5e181e47af331b53c7e6008079ea00ca",
+    "run_panel.py": "ea1c4b5fc1d333d0f4f5b00bcaea7e42f36c15101d752780bc40764bd31f30a5",
+    "run_once.py": "d087d046d829139d3a24367b3baab7e17150e650b71fd56f10b865a9696f6398",
+    "freeze.py": "2f7d0bcd561505fd2a67371c9dfeebf9d55c0ec9f27861858ba061ef19fdd2df",
+    "check_independent.py": "abaf4f48cccef62878b2072b679e9244c05284d4ffaaa79f686fd046729f174c"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "manifest_sha256": "644dfbfc10f713d56476cff3c824cf97c8b26f98b4144b5db6ed79b30f81b801",
+  "all_frozen_source_hashes_match": {
+    "research-audits/cm-packet-audit/phase-pair-selector/PROTOCOL.md": true,
+    "research-audits/cm-packet-audit/phase-pair-selector/phase.py": true,
+    "research-audits/cm-packet-audit/phase-pair-selector/replay.py": true,
+    "research-audits/cm-packet-audit/phase-pair-selector/fixture.gp": true,
+    "experiments/one_word_lll_selector.gp": true,
+    "experiments/one_word_binary_frame.gp": true,
+    "experiments/exact_gram_ball.gp": true,
+    "research-audits/odd-graph-lll-protocol.txt": true,
+    "research-audits/cm-packet-audit/ODD_PHASE_PAIR_SELECTOR.md": true
+  },
+  "fresh_cases": 6,
+  "fresh_native_admitted": 3,
+  "fresh_native_pair": 2,
+  "fresh_pair_incremental": 0,
+  "fresh_additional_pair_only_neighbors": 84787,
+  "fresh_cases_with_baseline_frame": 5,
+  "all_root_calls": 72,
+  "all_timeouts": 28,
+  "qualification": "Independent source-hash and exact ledger arithmetic audit; not a new complete selector execution."
+}

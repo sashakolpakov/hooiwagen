@@ -1,0 +1,49 @@
+# Searching all large moduli from one integer affine space
+
+Density proposed correcting a modular forecast with k written error directions of unknown amplitude. Trace checked its decoding cost. The following search also removes the modulus from the input.
+
+Let L have a positive integral Gram and marked dyadic scalar action, physical dimension D and fixed ring rank r. In written lattice coordinates supply an offset a and a matrix U with k integer columns, k≤D. Put m₀=ceil(4√D), d₀=nd_min(L) and B=floor(D d₀²). The algorithm lists **exactly** the words through squared cost B satisfying x∈a+Uℤᵏ+mL for at least one integer m≥m₀. Its quantum bit cost is exp(Oᵣ(log²(2D)+(k+1)log(2D))) times a fixed polynomial in written length. Every original minimum lies in the ball. If the union contains one, taking the least positive cost in the list recovers a global minimum. Trying all k-column subsets of a public basis adds at most Dᵏ calls.
+
+## Bounded readings
+
+The canonical filtration gives d₀ from the normalized covolume of its first component. Taking the floor in B uses integer power comparisons. Minkowski on a sublattice attaining d₀ gives λ₁(L)≤√D d₀. A shortest line gives d₀≤λ₁(L). Published approximate SIVP on the dual gives a nonsingular integer matrix P of covectors, all of dual length ≤Φ_D λ_D(L*), with Φ_D=(√D+7)²/(2π). Clear the dual Gram denominator for the call and undo that scaling for lengths. Banaszczyk's inequality λ₁(L)λ_D(L*)≤D bounds each reading of b=Px throughout the ball by A=(D+7)²D². This loose polynomial bound is independent of the written metric height. [Published algorithms](../../PUBLISHED_BOUNDARY.md) · [Earlier use of the bounded readings](../../NEAR_PROFILE_UNIMODULAR_REDUCTION.md) · [Transference inequality](https://doi.org/10.1007/BF01445125)
+
+## Finding the modulus through its effects
+
+Try every m from m₀ through 2A m₀. A qualifying M with all prime factors ≤2A has a divisor in this interval, by accumulating factors with multiplicity. For each tried m enumerate the mᵏ combinations of columns modulo m. In each resulting coset v+mL use the published shifted list decoder on mL at −v, with γ=3. Its guaranteed radius m d₀/3 exceeds √B. Add back v and test original energy. This prices each unsuccessful trial. [Earlier decoding at one fixed residue](../../DYADIC_MINIMUM_RESIDUES.md)
+
+For a large prime p>2A dividing a qualifying M, set c=Pa and V=PU. The unknown bounded integer b belongs to c+im V over the prime field. Try all t≤k and all t rows E and columns J giving nonzero integer pivot determinant δ=det V[E,J]. Include t=0 and δ=1. Enumerate all bounded readings u on the pivot rows. Compute
+
+    Nᵢ = δ cᵢ + V[i,J] adj(V[E,J]) (u−c[E]).
+
+For a pivot of rank equal to rank(V mod p) that is invertible modulo p, δbᵢ≡Nᵢ mod p for every row. At least one such pivot is tried. If every equality holds integrally, test N/δ directly. Otherwise some nonzero |Nᵢ−δz| with |z|≤A is divisible by p. Try all these integers as seeds, stripping all prime support shared with (2A)!δ by repeated gcd and exact division.
+
+From each remaining seed H>1 grow bounded digit prefixes. At row j retain z if gcd(H,Nⱼ−δz)>1, passing that gcd to the child. Different children have disjoint prime support since distinct digits differ by at most 2A and the primes do not divide δ. Consequently every depth has at most log₂ of the original seed many nodes. One path preserves the true p throughout. At every leaf and exact candidate, invert P over the rationals and check integrality and original energy. All singular pivots, rejected seeds and failed extensions are included in the bound. The earlier determinant search used a supplied multiple of the hidden modulus. Here bounded discrepancies produce all needed seed multiples. [Prior determinant and gcd search](../../GAUGING_MODULAR_CONTROLS.md)
+
+There are D^O(k) minors, (2A+1)ᵏ trials per minor, and at most D(2A+1) seeds per trial. Minor and seed bit lengths are polynomial in the written data and in the lengths of the dual probes. The gcd tree has polynomial work per seed, with an absolute exponent on bit length. The fixed-rank quantum preprocessing and coset decoder have quasipolynomial dependence on D and polynomial dependence on written height. Flagged failures can be retried in expected time or amplified across the full work budget for bounded error.
+
+## Exact union membership
+
+The prime-digit search can also recover points at smaller moduli. Test the union on every candidate. Compute Smith coordinates of z=x−a in ℤᴰ/Uℤᵏ. Write tᵢ for the torsion moduli and d≥0 for the gcd of the free coordinates. If d=0, any sufficiently large m coprime to all tᵢ works. Otherwise m must divide d, and gcd(m,tᵢ) must divide zᵢ for each torsion coordinate. For each i put g=gcd(tᵢ,zᵢ), h=gcd(d,g). Remove from d/h all prime support shared with tᵢ/g, then set d to h times the remainder. This caps the exponent at exactly v_p(g) for each offending prime p. The final d is the greatest eligible divisor. Accept precisely when d≥m₀. Deduplicate the accepted words. Thus an empty list certifies absence in the stated union even on inputs where that union misses the entire first shell.
+
+## Arithmetic replay and coverage
+
+The degree-four coefficient cube has B=4. Using the exact reading bound 2, the replay compared the entire large-prime output with an independent Smith-coordinate test on all 625 bounded readings per fixture. It also compared the complete union result with exhaustive enumeration through cost 4. The four cases tested a smooth modulus, a rank drop at 11, an unsupplied 61-bit prime, and an empty result. The lists through the cap contained 2, 10, 9 and 0 words respectively. The least positive cost was 1 in each nonempty list. Small-modulus closest points here use exact coordinate rounding. The replay did not run a quantum subroutine. [Replay source](../../experiments/unknown_modulus_affine_hints.py)
+
+A low-dimensional input-generated family still needs to contain a minimum. For example, take the coefficient cube in even dimension D and present its shortest axes in written coordinates as columns of I+𝟏vᵀ, where v is a balanced sign vector. This matrix has determinant one. Every column has D−1 off-diagonal entries equal to ±1. At all moduli ≥2 and with zero offset, every minimum therefore needs at least D−1 written coordinate directions. Basis reduction or an input-dependent affine space can succeed here.
+
+Trace tested the zero-offset support condition retrospectively on all 256 certified minima in the archived degree-64 input. Over all integers m≥32 the smallest number of nonzero residues in any one minimum was 53 in the written basis, 50 after the archived Gram–LLL reduction at 3/4, and 1 after the archived reduction at 99/100. Each of those best supports already occurred over the integers. The last result corresponds to five previously known columns and their negatives. Exact gcd closure and independent divisor enumeration agreed for all 768 word/basis pairs. This measures coverage using saved solutions. It does not time the new algorithm or establish asymptotic behavior. [Reproducible diagnostic](../../experiments/modular_support_64.py) · [Original fixture](no-descent-64/README.md)
+
+## What scalar-invariant forecasts can capture
+
+Fix one m≥4√D and a subgroup generated by k ordinary residues in L/mL. Among the globally shortest points in one translate let s be their real affine dimension. For s≥1 take s independent differences from one of those points and let E be the saturation of their integer span in L. Each difference has length at most 2λ₁(L). Hadamard bounds their covolume by (2λ₁(L))ˢ. Minkowski gives covol(E)≥(λ₁(L)/√s)ˢ. The image of E in L/mL has order mˢ by saturation, while the differences lie in a subgroup of order at most mᵏ. Hence
+
+    m^(s−k) ≤ [E : integer span of the differences] ≤ (2√s)^s.
+
+It follows that s≤k log₂(4√D). Indeed s≤k log(m)/log(m/(2√s)), and this ratio of logarithms decreases with m and increases with s≤D. Substitution gives s≤(1+o(1))k for k at most polylogarithmic in D. For fixed k it eventually gives s≤k. These bounds concern one translate at one modulus.
+
+If that affine coset is invariant under the supplied cyclotomic generator and contains a global minimizer w, it contains the entire signed orbit. This orbit has affine dimension n, since it includes negatives and the first n rotations of a nonzero word are linearly independent in written coordinates by irreducibility. Thus at fixed ring rank, a forecast with polylogarithmically many ordinary error generators that is invariant at each modulus misses **every** minimum for all sufficiently large degrees. A small family of noninvariant translates permuted by the scalar action can still contain a winner. A uniform algorithm using this correction must account for choosing such translates or for a different recovery mechanism.
+
+For comparison, the canonical filtration prices a full coset search. Sampling independent complex phases has a separate quantitative limitation even with adjustable metrics. [Full coset search](HN_DECODING_INDEX.md) · [Phase prediction estimate](PHASE_PREDICTOR_COST.md)
+
+Density sharpened the dyadic case. If 4 divides m, an invariant affine coset containing even one primitive w needs k≥n. In the saturated unary lattice E=L∩Kw, w∉2E; at the unique dyadic prime π the valuation of (w)E⁻¹ is therefore <n. Differences of the signed orbit generate πRw, whose dyadic localization contains 2E because πⁿR=2R. For a=v₂(m)≥2, reduction of the difference subgroup in E/2ᵃE thus contains 2E/2ᵃE, an ordinary abelian group requiring n generators. Saturation embeds this reduction into L/2ᵃL. Any k-generated abelian error group containing it has k≥n. This is a constraint on individual invariant cosets; distinct cosets in an orbit of forecasts need not obey it.

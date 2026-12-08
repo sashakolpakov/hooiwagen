@@ -1,0 +1,49 @@
+{
+  "cases": [
+    {
+      "checkpoints": 12,
+      "complete": true,
+      "id": "unresolved_unary_degree8",
+      "lower": 6,
+      "passing_rows": 0,
+      "status": "UNKNOWN",
+      "upper": "7"
+    },
+    {
+      "checkpoints": 36,
+      "complete": true,
+      "id": "perturbed_nonprincipal_degree32",
+      "lower": 3,
+      "passing_rows": 0,
+      "status": "UNKNOWN",
+      "upper": "9"
+    }
+  ],
+  "controls": {
+    "complete_box_words": 81,
+    "controls": 4,
+    "minimum": "2"
+  },
+  "corruptions": [
+    "value_content",
+    "missing_nonaxis_root",
+    "integral_parameter_restriction"
+  ],
+  "counts": {
+    "candidate_rows": 40,
+    "control_box_words": 81,
+    "independent_cross_generators": 8592,
+    "lll_events": 510,
+    "search_nodes": 8,
+    "square_root_calls": 10,
+    "value_points": 564
+  },
+  "freeze_sha256": "e502fdefb276c043ce5e06d144d984cf77e50d454caa0b1dc8c5f32a2ea77f31",
+  "frozen_files_checked": 23,
+  "inventory_files_checked": 61,
+  "panel_sha256": "b307eba949b600d46223fa46c7cc8534d5580e531928cf93b148bdb4ae4f989b",
+  "producer_field_operation_counters": "instrumentation; independent mathematical counts listed separately",
+  "results_sha256": "40cb7721095daabd9ade7d93da9ba2d3726685a9f4ac8c324ce71e959d50b16d",
+  "seconds": 18.891793082933873,
+  "status": "PASS"
+}

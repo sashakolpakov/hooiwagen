@@ -1,0 +1,71 @@
+{
+  "elapsed": 6.125859375111759,
+  "total": 4196352,
+  "positive_through_36": [
+    [
+      "rounded/rounded",
+      -1,
+      847,
+      912,
+      18
+    ]
+  ],
+  "zero_representations": 2188,
+  "groups": [
+    {
+      "family": "raw/raw",
+      "sign": -1,
+      "total": 524800,
+      "zero": 1024,
+      "minimum": 1010,
+      "ties": 1,
+      "bounded": 0
+    },
+    {
+      "family": "raw/raw",
+      "sign": 1,
+      "total": 524800,
+      "zero": 0,
+      "minimum": 606,
+      "ties": 1,
+      "bounded": 0
+    },
+    {
+      "family": "raw/rounded",
+      "sign": -1,
+      "total": 1048576,
+      "zero": 140,
+      "minimum": 602,
+      "ties": 1,
+      "bounded": 0
+    },
+    {
+      "family": "raw/rounded",
+      "sign": 1,
+      "total": 1048576,
+      "zero": 0,
+      "minimum": 598,
+      "ties": 1,
+      "bounded": 0
+    },
+    {
+      "family": "rounded/rounded",
+      "sign": -1,
+      "total": 524800,
+      "zero": 1024,
+      "minimum": 18,
+      "ties": 1,
+      "bounded": 1
+    },
+    {
+      "family": "rounded/rounded",
+      "sign": 1,
+      "total": 524800,
+      "zero": 0,
+      "minimum": 592,
+      "ties": 1,
+      "bounded": 0
+    }
+  ],
+  "all_group_counts_and_minima_equal": true
+}

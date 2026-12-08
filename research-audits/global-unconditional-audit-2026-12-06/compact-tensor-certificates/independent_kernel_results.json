@@ -1,0 +1,139 @@
+{
+  "cases": [
+    {
+      "explicit_dimension": 3,
+      "name": "normalization-xy",
+      "ordered_tensor_expansion": true
+    },
+    {
+      "explicit_dimension": 3,
+      "name": "coupled-degree-1",
+      "ordered_tensor_expansion": true
+    },
+    {
+      "explicit_dimension": 6,
+      "name": "coupled-degree-2",
+      "ordered_tensor_expansion": true
+    },
+    {
+      "explicit_dimension": 10,
+      "name": "coupled-degree-3",
+      "ordered_tensor_expansion": true
+    },
+    {
+      "explicit_dimension": 15,
+      "name": "coupled-degree-4",
+      "ordered_tensor_expansion": true
+    },
+    {
+      "explicit_dimension": 2,
+      "name": "gaussian-boundary-1",
+      "ordered_tensor_expansion": true
+    },
+    {
+      "explicit_dimension": 3,
+      "name": "gaussian-boundary-2",
+      "ordered_tensor_expansion": true
+    },
+    {
+      "explicit_dimension": 5,
+      "name": "gaussian-boundary-4",
+      "ordered_tensor_expansion": true
+    },
+    {
+      "explicit_dimension": 5,
+      "name": "gaussian-threshold-equality",
+      "ordered_tensor_expansion": true
+    },
+    {
+      "explicit_dimension": 5,
+      "name": "gaussian-overweight",
+      "ordered_tensor_expansion": true
+    },
+    {
+      "invalidity_independently_checked": true,
+      "name": "gaussian-parity-error"
+    },
+    {
+      "invalidity_independently_checked": true,
+      "name": "gaussian-negative-weight"
+    },
+    {
+      "explicit_dimension": 5,
+      "name": "gaussian-zero-weight-removal",
+      "ordered_tensor_expansion": true
+    },
+    {
+      "explicit_dimension": 6,
+      "name": "quartic-fixed-gram-declines",
+      "ordered_tensor_expansion": true
+    },
+    {
+      "explicit_dimension": 3,
+      "name": "perturbed-coordinate-quadratic",
+      "ordered_tensor_expansion": true
+    },
+    {
+      "explicit_dimension": 3,
+      "name": "perturbed-full-odd-linear",
+      "ordered_tensor_expansion": true
+    },
+    {
+      "answer_denominator_bits": 123,
+      "answer_numerator_bits": 262,
+      "closed_sum_terms": 65,
+      "name": "nonorthogonal-repeated-128"
+    },
+    {
+      "answer_denominator_bits": 490,
+      "answer_numerator_bits": 1044,
+      "closed_sum_terms": 257,
+      "name": "nonorthogonal-repeated-512"
+    },
+    {
+      "answer_denominator_bits": 1016,
+      "answer_numerator_bits": 2124,
+      "closed_sum_terms": 513,
+      "name": "nonorthogonal-repeated-1024"
+    },
+    {
+      "name": "pure-power-1024",
+      "pure_power_checked": true
+    },
+    {
+      "name": "high-dimensional-repeated-1024",
+      "orthogonal_repeated_factor_formula": true,
+      "unmaterialized_symmetric_dimension": "15471495121023892990205885989778749660024964908595385398664765795155500439661110423094448795678835381025"
+    },
+    {
+      "name": "high-dimensional-overweight",
+      "orthogonal_repeated_factor_formula": true,
+      "unmaterialized_symmetric_dimension": "15471495121023892990205885989778749660024964908595385398664765795155500439661110423094448795678835381025"
+    },
+    {
+      "name": "work-budget-stop",
+      "resource_stop_preserved": true
+    },
+    {
+      "name": "bit-budget-stop",
+      "resource_stop_preserved": true
+    },
+    {
+      "explicit_dimension": 2,
+      "name": "zero-pivot-nonzero-row",
+      "ordered_tensor_expansion": true
+    }
+  ],
+  "imports_verifier": false,
+  "largest_explicit_ambient_dimension": 3,
+  "largest_explicit_degree": 4,
+  "seconds": 0.03953112498857081,
+  "status": "PASS",
+  "work": {
+    "dual_entries_checked": 216,
+    "maximum_explicit_tensor_dimension": 15,
+    "ordered_scalar_multiplications": 29865,
+    "ordered_tensor_pairs": 7762,
+    "principal_minors_checked": 192
+  }
+}

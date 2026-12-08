@@ -1,0 +1,68 @@
+{
+  "checkpoint_count": 2,
+  "id": "gaussian-3",
+  "import_seconds": 0.0597332080360502,
+  "index": 5,
+  "panel_sha256": "a210407f7683890d7831a3e7fdcbbeadd2543dea581c3206bab563edb4d030c4",
+  "result": {
+    "autocorrelation": [
+      3,
+      0
+    ],
+    "determinant": "9",
+    "factor_attempts": 0,
+    "factor_search_complete": true,
+    "local_gate": {
+      "eligible": false,
+      "odd_coefficient_sum": 0,
+      "passes": false
+    },
+    "n": 2,
+    "orbit": [
+      [
+        "1",
+        "0"
+      ],
+      [
+        "0",
+        "1"
+      ]
+    ],
+    "original_input": {
+      "G": [
+        [
+          3,
+          0
+        ],
+        [
+          0,
+          3
+        ]
+      ],
+      "J": [
+        [
+          0,
+          -1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "id": "gaussian-3"
+    },
+    "phase": "finished",
+    "reason": "complete bounded integral spectral search found no factor",
+    "seconds": 0.001467167166993022,
+    "seed": [
+      1,
+      0
+    ],
+    "seed_energy": 3,
+    "seed_index": 0,
+    "spectral_budget": 3,
+    "status": "UNKNOWN"
+  },
+  "status": "completed",
+  "worker_seconds": 0.06210312503390014
+}

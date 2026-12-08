@@ -1,0 +1,6 @@
+{
+  "original_sha256": "7a145850f41480c311ac5872886061a16ca2b0f0023cd2d866d531ab2df40de1",
+  "failure": "The first decomposition assertion compared Fraction values against flint.fmpz entries; numeric equality is not interoperable (Fraction(1)==fmpz(1) is False).",
+  "correction": "Convert the independently computed integer reduced Gram entries to Python int before rational comparison. Enumeration and all budgets unchanged.",
+  "corrected_sha256": "f3853ab62013f597b57abdb2264d215ea923bf625d4670aea91022150bd712cd"
+}

@@ -1,0 +1,40 @@
+{
+  "status": "PASS",
+  "cases": [
+    {
+      "description": "split denominator factors modulo (5, 13)",
+      "n": 2,
+      "N": 65,
+      "nonzero_orbits": 16,
+      "all_nonzero_orbit_sizes": 4
+    },
+    {
+      "description": "split denominator factors modulo (25, 13)",
+      "n": 2,
+      "N": 325,
+      "nonzero_orbits": 81,
+      "all_nonzero_orbit_sizes": 4
+    },
+    {
+      "description": "split denominator factors modulo (17, 17)",
+      "n": 4,
+      "N": 289,
+      "nonzero_orbits": 36,
+      "all_nonzero_orbit_sizes": 8
+    },
+    {
+      "description": "split denominator factors modulo (289,)",
+      "n": 4,
+      "N": 289,
+      "nonzero_orbits": 36,
+      "all_nonzero_orbit_sizes": 8
+    },
+    {
+      "description": "one residue-degree-two denominator prime",
+      "n": 4,
+      "N": 9,
+      "nonzero_orbits": 1,
+      "all_nonzero_orbit_sizes": 8
+    }
+  ]
+}

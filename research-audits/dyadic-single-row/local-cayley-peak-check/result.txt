@@ -1,0 +1,17 @@
+n=4 index=268435457 cap=16385 precision_bits=128
+p | canonical peak representative | coherent matching roots | targeted matching sites
+41 | 1 | [3] | 4
+73 | 6 | [] | 4
+89 | 5 | [] | 4
+97 | 4 | [] | 4
+113 | 7 | [] | 4
+137 | 3 | [] | 4
+193 | 5 | [184] | 4
+233 | 5 | [] | 4
+241 | 1 | [8] | 4
+257 | 1 | [] | 4
+modulus=1114117162315780130617 universal_power_coefficient_bound=19031147999601100801
+full_site_rows_sha256=dc4179f3564bf9092cfad1b593bae091bf319ec1b1bf53881279c8e3d17da81c
+coherent: matching_sites=3/40 CRT=(229054591679946517574, 0, 0, 0) field_roots=0 repriced=[]
+targeted: matching_sites=40/40 CRT=(72057575247446017, 4503599509929984, 123145301852160, 1924145347584) field_roots=8 repriced=[((-128, -1, 0, 0), 16385), ((-1, 0, 0, 128), 16385), ((0, -128, -1, 0), 16385), ((0, 0, -128, -1), 16385), ((0, 0, 128, 1), 16385), ((0, 128, 1, 0), 16385), ((1, 0, 0, -128), 16385), ((128, 1, 0, 0), 16385)]
+Targeted tables used the known g(omega). The pencils were checked locally; the CRT decoder used only the tables.

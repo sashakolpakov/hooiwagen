@@ -1,0 +1,52 @@
+{
+  "artifact_sha256": "4ae1c7e0a2b57a5208e76c1cdc1fd6d14adff4d38897dc626600585d83d8ea7e",
+  "method": "Independent inclusion-exclusion rows with exact rational arithmetic; no original builder or numerical LP.",
+  "physical": {
+    "minimum": 4,
+    "minimum_vectors": 4,
+    "physical_cap_solutions": 0,
+    "boolean_assignments_checked": 4096,
+    "boolean_cap_solutions": 0
+  },
+  "records": [
+    {
+      "degree": 2,
+      "status": "exact_feasible_pseudomoments",
+      "independently_verified": true,
+      "moments": 79,
+      "equalities": 3,
+      "inequalities": 339,
+      "certificate_nonzeros": 4,
+      "max_numerator_bits": 1,
+      "max_denominator_bits": 3,
+      "minimum_positive_slack": "0",
+      "positive_slack_rows": 105
+    },
+    {
+      "degree": 3,
+      "status": "exact_feasible_pseudomoments",
+      "independently_verified": true,
+      "moments": 299,
+      "equalities": 51,
+      "inequalities": 2627,
+      "certificate_nonzeros": 177,
+      "max_numerator_bits": 44,
+      "max_denominator_bits": 48,
+      "minimum_positive_slack": "0",
+      "positive_slack_rows": 2259
+    },
+    {
+      "degree": 4,
+      "status": "exact_farkas_refutation",
+      "independently_verified": true,
+      "moments": 794,
+      "equalities": 579,
+      "inequalities": 14067,
+      "certificate_nonzeros": 268,
+      "max_numerator_bits": 65,
+      "max_denominator_bits": 61,
+      "polynomial_identity_zero": true,
+      "normalization_multiplier": "-1"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "author": "Alexander Kolpakov",
+  "id": "unitary-no-descent-64-seed-20261206006401",
+  "seed": 20261206006401,
+  "generated_at_utc": "2026-12-06T23:18:09.812350+00:00",
+  "versions": {
+    "python": "3.14.6 (main, Jun 10 2026, 10:03:53) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "python_flint": "0.9.0",
+    "pari": "[2, 17, 4]",
+    "platform": "macOS-26.4.1-arm64-arm-64bit-Mach-O"
+  },
+  "producer_sha256_at_start": {
+    "produce.py": "f565549309538fea847bf79fd757ad8b52771f2053d856f6db85bed9cfae7695",
+    "native_basis.gp": "7f47d1ef223d344368deeae0293295441082df9006af001cd19844823a6e6435"
+  },
+  "frozen_sources": {
+    "research-audits/dyadic-single-row/no-descent-64/PROTOCOL.md": "72fe1ba66030458dfff830c45e4464d60c538f89280acef32f6656430b57fa64",
+    "research-audits/dyadic-single-row/half-class-coupling-replay/ideal_control.gp": "bcc0684c1be5ef6aa13f68cbb39ff29d129067107a6e81ccca18caecf7101657",
+    "research-audits/dyadic-single-row/half-class-coupling-replay/RESULTS.md": "f6f3d3b78ce118cf17e9e52625d42f87f036b4e93587cfff134c49f6c6b815e9",
+    "research-audits/dyadic-single-row/half-class-coupling-replay/check.cpp": "9c60fd8125294b726502b71f2f74142d3e26910661df9b02aad764297af2284e",
+    "research-audits/dyadic-single-row/half-class-coupling-replay/check.out": "7d1677eabe60b8c653189f4a7a3736ac19de33595fe6d9b94c0fec592b596112",
+    "research-audits/dyadic-single-row/DETERMINISTIC_HALF_FIELD_FACTORS_AUDIT.md": "fbd6fd5a358d94bf02c42075a353e2bd6bf399c1f1290c3ef3b88e1c1cc6919c"
+  },
+  "validation": {
+    "public_keys_exactly_id_G_J": true,
+    "dimension": 64,
+    "gram_integral_symmetric": true,
+    "gram_determinant": 1,
+    "positive_definite_certificate": "Exact G=B^t B with det(B) nonzero",
+    "scramble_determinant": 1,
+    "action_integral": true,
+    "J_power_64_minus_identity": true,
+    "J_preserves_G": true,
+    "transport_identity_BJ_CB": true,
+    "verified_distinct_signed_reference_words": 256,
+    "each_reference_squared_energy": 4,
+    "complete_signed_shell_size_from_archive": 256,
+    "minimum_from_archive": 4,
+    "determinant_scale_g": 1,
+    "lower_bound_search_rerun": false,
+    "LLL_SVP_or_qfminim_called": false,
+    "max_G_entry_bits": 43,
+    "max_J_entry_bits": 27
+  },
+  "artifact_sha256": {
+    "PROTOCOL.md": "72fe1ba66030458dfff830c45e4464d60c538f89280acef32f6656430b57fa64",
+    "freeze.json": "ab721eed4c3c04a6b238b32a8a8742bb6bab76d1463873b76c2e8a3b8e928e4c",
+    "produce.py": "f565549309538fea847bf79fd757ad8b52771f2053d856f6db85bed9cfae7695",
+    "native_basis.gp": "7f47d1ef223d344368deeae0293295441082df9006af001cd19844823a6e6435",
+    "input.json": "42f92222a56516740eb934b800595a7bfe55ee1aa7667d6944385397490461c6",
+    "verification-only.json": "3197d3d5d5fd7fb892db058e28be24f0cbcbd4a3d6f44a2cdc5e79b5704b74a7",
+    "README.md": "3c4ba08f2dd407dac2a1f6ce161e4e2e4249a7a3b14c09cf142aa0eced67d181"
+  }
+}

@@ -1,0 +1,350 @@
+{
+  "generic_checks": 108,
+  "cases": [
+    {
+      "n": 2,
+      "t": 2,
+      "h": 0,
+      "T": 12,
+      "states": 4,
+      "native_grade_counts": {
+        "10": 4,
+        "5": 4,
+        "0": 1
+      },
+      "prefix_bits": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "traces": [
+        {
+          "ell": 2,
+          "trace": 1056,
+          "cones": [
+            1056,
+            0
+          ],
+          "residue_grade_pairs": 7
+        },
+        {
+          "ell": 1,
+          "trace": 512,
+          "cones": [
+            512,
+            0
+          ],
+          "residue_grade_pairs": 1
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "t": 3,
+      "h": 1,
+      "T": 12,
+      "states": 3,
+      "native_grade_counts": {
+        "10": 4,
+        "6": 4,
+        "0": 1
+      },
+      "prefix_bits": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "traces": [
+        {
+          "ell": 2,
+          "trace": 1088,
+          "cones": [
+            1088,
+            0
+          ],
+          "residue_grade_pairs": 9
+        },
+        {
+          "ell": 1,
+          "trace": 256,
+          "cones": [
+            256,
+            0
+          ],
+          "residue_grade_pairs": 1
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "t": 4,
+      "h": -3,
+      "T": 10,
+      "states": 4,
+      "native_grade_counts": {
+        "0": 1,
+        "3": 4,
+        "10": 4,
+        "6": 4,
+        "9": 4
+      },
+      "prefix_bits": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "traces": [
+        {
+          "ell": 2,
+          "trace": 584,
+          "cones": [
+            1608,
+            1024
+          ],
+          "residue_grade_pairs": 21
+        },
+        {
+          "ell": 1,
+          "trace": 1056,
+          "cones": [
+            1056,
+            0
+          ],
+          "residue_grade_pairs": 1
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "t": 2,
+      "h": 2,
+      "T": 6,
+      "states": 6,
+      "native_grade_counts": {
+        "2": 8,
+        "3": 8,
+        "5": 80,
+        "0": 1,
+        "4": 40,
+        "6": 40
+      },
+      "prefix_bits": [
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      "traces": [
+        {
+          "ell": 4,
+          "trace": 12,
+          "cones": [
+            28,
+            16
+          ],
+          "residue_grade_pairs": 85
+        },
+        {
+          "ell": 2,
+          "trace": 92,
+          "cones": [
+            76,
+            16
+          ],
+          "residue_grade_pairs": 11
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "t": 3,
+      "h": -3,
+      "T": 7,
+      "states": 5,
+      "native_grade_counts": {
+        "2": 8,
+        "4": 24,
+        "6": 48,
+        "0": 1
+      },
+      "prefix_bits": [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "traces": [
+        {
+          "ell": 4,
+          "trace": 4,
+          "cones": [
+            20,
+            16
+          ],
+          "residue_grade_pairs": 173
+        },
+        {
+          "ell": 2,
+          "trace": 4,
+          "cones": [
+            20,
+            16
+          ],
+          "residue_grade_pairs": 15
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "t": 5,
+      "h": 11,
+      "T": 6,
+      "states": 7,
+      "native_grade_counts": {
+        "6": 8,
+        "0": 1
+      },
+      "prefix_bits": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "traces": [
+        {
+          "ell": 4,
+          "trace": 64,
+          "cones": [
+            64,
+            0
+          ],
+          "residue_grade_pairs": 749
+        },
+        {
+          "ell": 2,
+          "trace": 80,
+          "cones": [
+            64,
+            16
+          ],
+          "residue_grade_pairs": 21
+        }
+      ]
+    },
+    {
+      "n": 8,
+      "t": 2,
+      "h": 0,
+      "T": 5,
+      "states": 3,
+      "native_grade_counts": {
+        "5": 16,
+        "0": 1
+      },
+      "prefix_bits": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "traces": [
+        {
+          "ell": 8,
+          "trace": 32,
+          "cones": [
+            32,
+            0
+          ],
+          "residue_grade_pairs": 481
+        },
+        {
+          "ell": 4,
+          "trace": 32,
+          "cones": [
+            32,
+            0
+          ],
+          "residue_grade_pairs": 45
+        }
+      ]
+    },
+    {
+      "n": 8,
+      "t": 3,
+      "h": 5,
+      "T": 4,
+      "states": 6,
+      "native_grade_counts": {
+        "4": 32,
+        "0": 1
+      },
+      "prefix_bits": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "traces": [
+        {
+          "ell": 8,
+          "trace": 0,
+          "cones": [
+            16,
+            16
+          ],
+          "residue_grade_pairs": 3377
+        },
+        {
+          "ell": 4,
+          "trace": 0,
+          "cones": [
+            0,
+            0
+          ],
+          "residue_grade_pairs": 141
+        }
+      ]
+    }
+  ]
+}

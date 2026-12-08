@@ -1,0 +1,255 @@
+{
+  "bindings": [
+    {
+      "path": "../unary-trace-square-acquisition/freeze.json",
+      "sha256": "e502fdefb276c043ce5e06d144d984cf77e50d454caa0b1dc8c5f32a2ea77f31"
+    },
+    {
+      "path": "../unary-trace-square-acquisition/panel.json",
+      "sha256": "b307eba949b600d46223fa46c7cc8534d5580e531928cf93b148bdb4ae4f989b"
+    },
+    {
+      "path": "../unary-trace-square-acquisition/run/results.json",
+      "sha256": "40cb7721095daabd9ade7d93da9ba2d3726685a9f4ac8c324ce71e959d50b16d"
+    },
+    {
+      "path": "../unary-trace-square-acquisition/run/independent_results.json",
+      "sha256": "b69f4190d51797b457cd3525af1192a83cc138a60b389cfd42c20af3cc18372f"
+    },
+    {
+      "path": "../unary-trace-square-acquisition/run/outer_process.json",
+      "sha256": "87b7338843bd6cad7a9d73814e0e2abd8462fb0f1e9b039926b8c980d448e529"
+    },
+    {
+      "path": "../unary-trace-square-acquisition/run/completion.json",
+      "sha256": "9c83b21260cd4a3a235760759d09480e69c5e279b38eb18587943f2b4b4bcf72"
+    },
+    {
+      "path": "../unary-trace-square-powers/freeze.json",
+      "sha256": "026cd184bdacff63068c75a7b4d9cb78f9e3ea84a574dfd14e91d287c04d8c15"
+    },
+    {
+      "path": "../unary-trace-square-powers/panel.json",
+      "sha256": "d917b9f69c3a8d0fafcc388acc88101b4ce931484ae626cfd2236d62ebd2549a"
+    },
+    {
+      "path": "../unary-trace-square-powers/run/results.json",
+      "sha256": "28c044e271db4af4910d04667d5c0c5c1c4bb26a1080484c14a9dada6f8376b6"
+    },
+    {
+      "path": "../unary-trace-square-powers/run/independent_results.json",
+      "sha256": "e29d91e0aed2439457c9579ff61bfde32a98412804391c039258c3086400e779"
+    },
+    {
+      "path": "../unary-trace-square-powers/run/outer_process.json",
+      "sha256": "180fd1a609f92d01a58b83ed01ee04c061fbdba1cbbc6190e8f3c41d6478efcd"
+    },
+    {
+      "path": "../unary-trace-square-powers/run/completion.json",
+      "sha256": "ae4ab553ab32880836731b93b87c34b8ef486526b584b74f3cae769bec1e5e11"
+    }
+  ],
+  "controls": 3,
+  "earlier_source_envelopes": [
+    {
+      "id": "saved-unary-4",
+      "source_case_seconds": 0.24236766691319644
+    },
+    {
+      "id": "saved-unary-6",
+      "source_case_seconds": 1.7623587499838322
+    }
+  ],
+  "inherited_costs": {
+    "unary-trace-square-acquisition": {
+      "constructor_seconds": 0.09719062480144203,
+      "outer_seconds": 35.21082174987532,
+      "prepublication_seconds": 0.10070404084399343
+    },
+    "unary-trace-square-powers": {
+      "constructor_seconds": 0.00782825006172061,
+      "outer_seconds": 13.054707291070372,
+      "prepublication_seconds": 0.021378957899287343
+    }
+  },
+  "original_input": {
+    "action": [
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-1"
+      ],
+      [
+        "1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "1",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "1",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1",
+        "0"
+      ]
+    ],
+    "cap": 6,
+    "gram": [
+      [
+        "7",
+        "1",
+        "1",
+        "-2",
+        "0",
+        "2",
+        "-1",
+        "-1"
+      ],
+      [
+        "1",
+        "7",
+        "1",
+        "1",
+        "-2",
+        "0",
+        "2",
+        "-1"
+      ],
+      [
+        "1",
+        "1",
+        "7",
+        "1",
+        "1",
+        "-2",
+        "0",
+        "2"
+      ],
+      [
+        "-2",
+        "1",
+        "1",
+        "7",
+        "1",
+        "1",
+        "-2",
+        "0"
+      ],
+      [
+        "0",
+        "-2",
+        "1",
+        "1",
+        "7",
+        "1",
+        "1",
+        "-2"
+      ],
+      [
+        "2",
+        "0",
+        "-2",
+        "1",
+        "1",
+        "7",
+        "1",
+        "1"
+      ],
+      [
+        "-1",
+        "2",
+        "0",
+        "-2",
+        "1",
+        "1",
+        "7",
+        "1"
+      ],
+      [
+        "-1",
+        "-1",
+        "2",
+        "0",
+        "-2",
+        "1",
+        "1",
+        "7"
+      ]
+    ],
+    "id": "unresolved_unary_degree8"
+  },
+  "power": 256,
+  "row_index": 2,
+  "sources": {
+    "acquisition_case": {
+      "path": "../unary-trace-square-acquisition/run/case_0.json",
+      "sha256": "79ad31251b3ac1a3e587b8cd935151651360754acb28a2445ac4cbb6dadaf0f9"
+    },
+    "power_row": {
+      "path": "../unary-trace-square-powers/run/power_row_0_002.json",
+      "sha256": "e9dce4633cb78e40b216e7c98ddc3bfc858984ec2cd68609fc3055130fd741d3"
+    }
+  }
+}

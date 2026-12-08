@@ -1,0 +1,22 @@
+{
+  "before_kernel_execution": true,
+  "cases": 25,
+  "default_instrumented_work_limit": 2000000,
+  "default_stored_integer_bit_limit": 200000,
+  "frozen_utc": "2026-12-07T00:08:55.243483+00:00",
+  "process_group_cap_seconds": 30,
+  "python": "3.14.6 (main, Jun 10 2026, 10:03:53) [Clang 21.0.0 (clang-2100.0.123.102)]",
+  "python_flint": "0.9.0",
+  "sha256": {
+    "PROTOCOL.md": "0f6382e3e2e5cd312388b7ca9735f0117dd26a6213538937afac6b36403baf0c",
+    "amplification.json": "db7ac8da21983e0876197bb48e59ad4fdc97699fe83e6d0d5ba7cc15b94e1267",
+    "build_panel.py": "6ef689e588b6fb080cb620b895fcbda2b2a98bc1e0c0db464165a861bc116f82",
+    "check_amplification.py": "c1b28dca21b37102228e27d221217f05b5bf6360981136bd1cb045b52514e935",
+    "check_kernels.py": "919aae4bbd04698a4699827df69a74e9b617a5f57ea400370f8ba4fdfbf86177",
+    "freeze.py": "5b69a2978944e2dc0a3426345fca77555d414d3b206b2e8742f7e0b53ef6e849",
+    "panel.json": "219b0192b7ea6a40b0de7e390ba924f83d0ca0bf687418a34a7582d2f3fc7da3",
+    "run_once.py": "fcd7bdb483223df498481376f5d981a9d19d187b84e2a68d18cfe0b013b2babd",
+    "run_panel.py": "ea0635324fa3c071f3022c53203fd1406c2c4ceacbdafe2cd49c4e0a699e1d29",
+    "verifier.py": "10181729c59277e917d96da2786b1b790a9ea5422613799407e2729dffeccbeb"
+  }
+}

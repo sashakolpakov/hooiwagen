@@ -1,0 +1,585 @@
+{
+  "manifest_sha256": "7fc41166ce7b92f12abf8681ec0d3b32f435e9c4080e5ad00a3ac9b55312b7ee",
+  "cases": [
+    {
+      "n": 2,
+      "t": 3,
+      "Q": 10,
+      "h": 1,
+      "T": 6,
+      "R": 1,
+      "interval_size": 3,
+      "unpruned_dense_matrix_entries": 9,
+      "physical_ball_candidates": 233,
+      "physical_accepted_including_zero": 25,
+      "distinct_affordable_cycles": 5,
+      "physical_minimum_all_nonzero_pairs": 2,
+      "physical_minimum_nonzero_image": 6,
+      "cycle_minimum": 6,
+      "cycle_minimizers": 4,
+      "alphabet_size": 7,
+      "distinct_last_site_over_all_affordable_cycles": 3,
+      "max_abs_state_range_among_winners": [
+        1,
+        1
+      ],
+      "winning_cycles": [
+        [
+          -1,
+          0
+        ],
+        [
+          0,
+          -1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "meet": {
+        "half_words_per_side": 7,
+        "right_residues": 7,
+        "cheapest_right_residue_flags": 7,
+        "candidate_complete_pairs": 5,
+        "pricing_right_lookups": 13,
+        "pricing_matches": 4
+      },
+      "sparse_transfer": {
+        "best": 6,
+        "initial_states": 3,
+        "local_tests": 21,
+        "affordable_directed_edges": 7,
+        "visited_states": 10,
+        "attempted_relaxations": 24
+      },
+      "unsigned_seam_control_minimum": 4
+    },
+    {
+      "n": 2,
+      "t": 4,
+      "Q": 17,
+      "h": 5,
+      "T": 5,
+      "R": 3,
+      "interval_size": 7,
+      "unpruned_dense_matrix_entries": 49,
+      "physical_ball_candidates": 137,
+      "physical_accepted_including_zero": 5,
+      "distinct_affordable_cycles": 5,
+      "physical_minimum_all_nonzero_pairs": 3,
+      "physical_minimum_nonzero_image": 3,
+      "cycle_minimum": 3,
+      "cycle_minimizers": 4,
+      "alphabet_size": 21,
+      "distinct_last_site_over_all_affordable_cycles": 3,
+      "max_abs_state_range_among_winners": [
+        1,
+        1
+      ],
+      "winning_cycles": [
+        [
+          -1,
+          0
+        ],
+        [
+          0,
+          -1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "meet": {
+        "half_words_per_side": 21,
+        "right_residues": 17,
+        "cheapest_right_residue_flags": 17,
+        "candidate_complete_pairs": 29,
+        "pricing_right_lookups": 41,
+        "pricing_matches": 20
+      },
+      "sparse_transfer": {
+        "best": 3,
+        "initial_states": 7,
+        "local_tests": 147,
+        "affordable_directed_edges": 39,
+        "visited_states": 46,
+        "attempted_relaxations": 252
+      },
+      "unsigned_seam_control_minimum": 2
+    },
+    {
+      "n": 4,
+      "t": 3,
+      "Q": 82,
+      "h": 10,
+      "T": 5,
+      "R": 11,
+      "interval_size": 23,
+      "unpruned_dense_matrix_entries": 529,
+      "physical_ball_candidates": 3729,
+      "physical_accepted_including_zero": 33,
+      "distinct_affordable_cycles": 33,
+      "physical_minimum_all_nonzero_pairs": 3,
+      "physical_minimum_nonzero_image": 3,
+      "cycle_minimum": 3,
+      "cycle_minimizers": 8,
+      "alphabet_size": 21,
+      "distinct_last_site_over_all_affordable_cycles": 9,
+      "max_abs_state_range_among_winners": [
+        3,
+        3
+      ],
+      "winning_cycles": [
+        [
+          -3,
+          -1,
+          0,
+          0
+        ],
+        [
+          -1,
+          0,
+          0,
+          3
+        ],
+        [
+          0,
+          -3,
+          -1,
+          0
+        ],
+        [
+          0,
+          0,
+          -3,
+          -1
+        ],
+        [
+          0,
+          0,
+          3,
+          1
+        ],
+        [
+          0,
+          3,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          -3
+        ],
+        [
+          3,
+          1,
+          0,
+          0
+        ]
+      ],
+      "meet": {
+        "half_words_per_side": 137,
+        "right_residues": 78,
+        "cheapest_right_residue_flags": 78,
+        "candidate_complete_pairs": 237,
+        "pricing_right_lookups": 273,
+        "pricing_matches": 132
+      },
+      "sparse_transfer": {
+        "best": 3,
+        "initial_states": 23,
+        "local_tests": 483,
+        "affordable_directed_edges": 161,
+        "visited_states": 707,
+        "attempted_relaxations": 4949
+      },
+      "unsigned_seam_control_minimum": 2
+    },
+    {
+      "n": 4,
+      "t": 5,
+      "Q": 626,
+      "h": -3,
+      "T": 7,
+      "R": 2,
+      "interval_size": 5,
+      "unpruned_dense_matrix_entries": 25,
+      "physical_ball_candidates": 12369,
+      "physical_accepted_including_zero": 17,
+      "distinct_affordable_cycles": 9,
+      "physical_minimum_all_nonzero_pairs": 6,
+      "physical_minimum_nonzero_image": 6,
+      "cycle_minimum": 6,
+      "cycle_minimizers": 8,
+      "alphabet_size": 15,
+      "distinct_last_site_over_all_affordable_cycles": 3,
+      "max_abs_state_range_among_winners": [
+        1,
+        1
+      ],
+      "winning_cycles": [
+        [
+          -1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          -1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          -1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          -1
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "meet": {
+        "half_words_per_side": 189,
+        "right_residues": 79,
+        "cheapest_right_residue_flags": 80,
+        "candidate_complete_pairs": 57,
+        "pricing_right_lookups": 377,
+        "pricing_matches": 25
+      },
+      "sparse_transfer": {
+        "best": 6,
+        "initial_states": 5,
+        "local_tests": 75,
+        "affordable_directed_edges": 15,
+        "visited_states": 60,
+        "attempted_relaxations": 180
+      },
+      "unsigned_seam_control_minimum": 6
+    },
+    {
+      "n": 2,
+      "t": 12,
+      "Q": 145,
+      "h": 61,
+      "T": 9,
+      "R": 16,
+      "interval_size": 33,
+      "unpruned_dense_matrix_entries": 1089,
+      "physical_ball_candidates": 425,
+      "physical_accepted_including_zero": 5,
+      "distinct_affordable_cycles": 5,
+      "physical_minimum_all_nonzero_pairs": 9,
+      "physical_minimum_nonzero_image": 9,
+      "cycle_minimum": 9,
+      "cycle_minimizers": 4,
+      "alphabet_size": 29,
+      "distinct_last_site_over_all_affordable_cycles": 5,
+      "max_abs_state_range_among_winners": [
+        10,
+        10
+      ],
+      "winning_cycles": [
+        [
+          -10,
+          -1
+        ],
+        [
+          -1,
+          10
+        ],
+        [
+          1,
+          -10
+        ],
+        [
+          10,
+          1
+        ]
+      ],
+      "meet": {
+        "half_words_per_side": 29,
+        "right_residues": 29,
+        "cheapest_right_residue_flags": 29,
+        "candidate_complete_pairs": 9,
+        "pricing_right_lookups": 57,
+        "pricing_matches": 8
+      },
+      "sparse_transfer": {
+        "best": 9,
+        "initial_states": 33,
+        "local_tests": 957,
+        "affordable_directed_edges": 87,
+        "visited_states": 120,
+        "attempted_relaxations": 314
+      },
+      "unsigned_seam_control_minimum": null
+    },
+    {
+      "n": 2,
+      "t": 22,
+      "Q": 485,
+      "h": 221,
+      "T": 9,
+      "R": 31,
+      "interval_size": 63,
+      "unpruned_dense_matrix_entries": 3969,
+      "physical_ball_candidates": 425,
+      "physical_accepted_including_zero": 5,
+      "distinct_affordable_cycles": 5,
+      "physical_minimum_all_nonzero_pairs": 9,
+      "physical_minimum_nonzero_image": 9,
+      "cycle_minimum": 9,
+      "cycle_minimizers": 4,
+      "alphabet_size": 29,
+      "distinct_last_site_over_all_affordable_cycles": 5,
+      "max_abs_state_range_among_winners": [
+        20,
+        20
+      ],
+      "winning_cycles": [
+        [
+          -20,
+          -1
+        ],
+        [
+          -1,
+          20
+        ],
+        [
+          1,
+          -20
+        ],
+        [
+          20,
+          1
+        ]
+      ],
+      "meet": {
+        "half_words_per_side": 29,
+        "right_residues": 29,
+        "cheapest_right_residue_flags": 29,
+        "candidate_complete_pairs": 5,
+        "pricing_right_lookups": 57,
+        "pricing_matches": 4
+      },
+      "sparse_transfer": {
+        "best": 9,
+        "initial_states": 63,
+        "local_tests": 1827,
+        "affordable_directed_edges": 87,
+        "visited_states": 150,
+        "attempted_relaxations": 288
+      },
+      "unsigned_seam_control_minimum": null
+    },
+    {
+      "n": 4,
+      "t": 36,
+      "Q": 1679617,
+      "h": 839773,
+      "T": 9,
+      "R": 71980,
+      "interval_size": 143961,
+      "unpruned_dense_matrix_entries": 20724769521,
+      "physical_ball_candidates": 33809,
+      "physical_accepted_including_zero": 9,
+      "distinct_affordable_cycles": 9,
+      "physical_minimum_all_nonzero_pairs": 9,
+      "physical_minimum_nonzero_image": 9,
+      "cycle_minimum": 9,
+      "cycle_minimizers": 8,
+      "alphabet_size": 29,
+      "distinct_last_site_over_all_affordable_cycles": 9,
+      "max_abs_state_range_among_winners": [
+        46654,
+        46654
+      ],
+      "winning_cycles": [
+        [
+          -46654,
+          -1296,
+          -36,
+          -1
+        ],
+        [
+          -1296,
+          -36,
+          -1,
+          46654
+        ],
+        [
+          -36,
+          -1,
+          46654,
+          1296
+        ],
+        [
+          -1,
+          46654,
+          1296,
+          36
+        ],
+        [
+          1,
+          -46654,
+          -1296,
+          -36
+        ],
+        [
+          36,
+          1,
+          -46654,
+          -1296
+        ],
+        [
+          1296,
+          36,
+          1,
+          -46654
+        ],
+        [
+          46654,
+          1296,
+          36,
+          1
+        ]
+      ],
+      "meet": {
+        "half_words_per_side": 425,
+        "right_residues": 315,
+        "cheapest_right_residue_flags": 316,
+        "candidate_complete_pairs": 21,
+        "pricing_right_lookups": 849,
+        "pricing_matches": 15
+      },
+      "sparse_transfer": {
+        "skipped": "frozen interval-radius limit 128"
+      }
+    },
+    {
+      "n": 4,
+      "t": 70,
+      "Q": 24010001,
+      "h": 12004931,
+      "T": 9,
+      "R": 521953,
+      "interval_size": 1043907,
+      "unpruned_dense_matrix_entries": 1089741824649,
+      "physical_ball_candidates": 33809,
+      "physical_accepted_including_zero": 9,
+      "distinct_affordable_cycles": 9,
+      "physical_minimum_all_nonzero_pairs": 9,
+      "physical_minimum_nonzero_image": 9,
+      "cycle_minimum": 9,
+      "cycle_minimizers": 8,
+      "alphabet_size": 29,
+      "distinct_last_site_over_all_affordable_cycles": 9,
+      "max_abs_state_range_among_winners": [
+        342998,
+        342998
+      ],
+      "winning_cycles": [
+        [
+          -342998,
+          -4900,
+          -70,
+          -1
+        ],
+        [
+          -4900,
+          -70,
+          -1,
+          342998
+        ],
+        [
+          -70,
+          -1,
+          342998,
+          4900
+        ],
+        [
+          -1,
+          342998,
+          4900,
+          70
+        ],
+        [
+          1,
+          -342998,
+          -4900,
+          -70
+        ],
+        [
+          70,
+          1,
+          -342998,
+          -4900
+        ],
+        [
+          4900,
+          70,
+          1,
+          -342998
+        ],
+        [
+          342998,
+          4900,
+          70,
+          1
+        ]
+      ],
+      "meet": {
+        "half_words_per_side": 425,
+        "right_residues": 315,
+        "cheapest_right_residue_flags": 316,
+        "candidate_complete_pairs": 21,
+        "pricing_right_lookups": 849,
+        "pricing_matches": 15
+      },
+      "sparse_transfer": {
+        "skipped": "frozen interval-radius limit 128"
+      }
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "all_frozen_hashes_match": true,
+  "all_exact_outputs_reproduced": true,
+  "elapsed_seconds": 0.08799816691316664,
+  "original_minima": 16,
+  "negative_control": {
+    "rounded_scaled_gram": [
+      [
+        32,
+        0,
+        0,
+        0,
+        16,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        32,
+        0,
+        0,
+        0,
+        16,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        32,
+        0,
+        0,
+        0,
+        16,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        32,
+        0,
+        0,
+        0,
+        16
+      ],
+      [
+        16,
+        0,
+        0,
+        0,
+        32,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        16,
+        0,
+        0,
+        0,
+        32,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        16,
+        0,
+        0,
+        0,
+        32,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        16,
+        0,
+        0,
+        0,
+        32
+      ]
+    ],
+    "rounding_denominator": 32,
+    "integral_scaled_minimum": 32,
+    "shell_count": 24,
+    "original_minima_retained": 16,
+    "extra": 8,
+    "lost": 0,
+    "original_energy_histogram": {
+      "115792089237316195423570985008687907853269984665640564039457584007913129639937": 16,
+      "115792089237316195423570985008687907853269984665640564039457584007913129639938": 8
+    },
+    "nodes": 101,
+    "seconds": 0.002322582993656397,
+    "mark_preserved": true
+  },
+  "checker_retry": "First comparison failed on integer dictionary keys; JSON-normalizing the live result fixes only the checker."
+}

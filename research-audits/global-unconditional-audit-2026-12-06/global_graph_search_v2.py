@@ -1,0 +1,173 @@
+"""Budgeted exact shortest-vector SEARCH for arbitrary module graphs.
+
+Returns one verified attaining word, never requests the entire shortest shell.
+Searches only strict improvements over its incumbent; midpoint ties choose one
+lift. Verified inversion permits half-energy search in both orientations.
+Completion certifies exact optimality; caps return a verified incumbent only.
+There is no quasipolynomial running-time claim.
+"""
+from collections import Counter
+from itertools import combinations, product
+from math import gcd, isqrt
+from time import perf_counter
+
+
+def rotate(word, shift, n):
+    out=[0]*len(word)
+    for p,a in enumerate(word):
+        track,j=divmod(p,n)
+        winding,jj=divmod(j+shift,n)
+        out[track*n+jj]=a*(-1 if winding & 1 else 1)
+    return tuple(out)
+
+
+def anchored_rotation(word,pivot,n):
+    sign=1 if dict(word)[pivot]>0 else -1
+    offset=pivot % n
+    return tuple(sorted((track*n+(j-offset)%n,sign*a*(-1 if j<offset else 1))
+                        for p,a in word for track,j in [divmod(p,n)]))
+
+
+def exact_magnitudes(k, energy, cap, charge):
+    charge('magnitude recursion nodes')
+    if k==0:
+        if energy==0:
+            yield ()
+        return
+    if energy<k or energy>k*cap*cap:
+        return
+    for a in range(1,min(cap,isqrt(energy-k+1))+1):
+        for rest in exact_magnitudes(k-1,energy-a*a,cap,charge):
+            yield (a,)+rest
+
+
+def inverse_graph(H,Q,charge):
+    if len(H)!=len(H[0]):
+        return None
+    r,n=len(H),len(H[0][0]); d=r*n
+    A=[[H[i//n][j//n][(i%n-j%n)%n]*(1 if i%n>=j%n else -1)%Q for j in range(d)] for i in range(d)]
+    rows=[row+[int(i==j) for j in range(d)] for i,row in enumerate(A)]
+    for k in range(d):
+        pivot=next((i for i in range(k,d) if gcd(rows[i][k],Q)==1),None)
+        if pivot is None:
+            return None
+        rows[k],rows[pivot]=rows[pivot],rows[k]
+        inverse=pow(rows[k][k],-1,Q)
+        rows[k]=[(a*inverse)%Q for a in rows[k]]
+        charge('modular inverse arithmetic',2*d)
+        for i in range(d):
+            if i==k:
+                continue
+            c=rows[i][k]
+            rows[i]=[(a-c*b)%Q for a,b in zip(rows[i],rows[k])]
+            charge('modular inverse arithmetic',2*d)
+    inverse=[row[d:] for row in rows]
+    assert all(sum(A[i][k]*inverse[k][j] for k in range(d))%Q==int(i==j) for i in range(d) for j in range(d))
+    charge('modular inverse verification',d**3)
+    G=tuple(tuple(tuple(inverse[i*n+j][k*n] for j in range(n)) for k in range(r)) for i in range(r))
+    assert all(inverse[i][j]==G[i//n][j//n][(i%n-j%n)%n]*(1 if i%n>=j%n else -1)%Q for i in range(d) for j in range(d))
+    return G
+
+
+def solve_search(H,Q,work_limit=200000,time_limit=10):
+    start=perf_counter()
+    if Q<2 or not H or not H[0]:
+        raise ValueError('Require Q>=2 and a nonempty polynomial matrix')
+    outputs,inputs,n=len(H),len(H[0]),len(H[0][0])
+    if n<2 or n & (n-1) or any(len(row)!=inputs or any(len(a)!=n for a in row) for row in H):
+        raise ValueError('Require rectangular H with common dyadic degree >=2')
+    H=tuple(tuple(tuple(int(a)%Q for a in h) for h in row) for row in H)
+    nx,ny=inputs*n,outputs*n
+    best=Q*Q
+    witness=((Q,)+(0,)*(nx-1),(0,)*ny)
+    stats=Counter()
+    inverse=None
+    certified_through=0
+    search_grade=0
+
+    class Budget(Exception):
+        pass
+
+    class Optimal(Exception):
+        pass
+
+    def charge(key,amount=1):
+        stats[key]+=amount
+        stats['total charged work']+=amount
+        if stats['total charged work']>work_limit:
+            raise Budget('work limit')
+        if perf_counter()-start>time_limit:
+            raise Budget('time limit')
+
+    def price(word,energy,polynomials=H,reverse=False):
+        nonlocal best,witness
+        charge('representatives priced')
+        residue=[]
+        for row in polynomials:
+            for j in range(n):
+                total=0
+                for p,a in word:
+                    track,k=divmod(p,n)
+                    total+=a*row[track][(j-k)%n]*(1 if j>=k else -1)
+                residue.append(total%Q)
+        charge('convolution multiply-adds',ny*len(word))
+        y=tuple(r if 2*r<=Q else r-Q for r in residue)
+        value=energy+sum(c*c for c in y)
+        if value>=best:
+            charge('nonimproving point prices')
+            return
+        x=[0]*nx
+        for p,a in word:
+            x[p]=a
+        x=tuple(x)
+        # Atomic bound-and-witness update before any budget check can throw.
+        best,witness=value,((y,x) if reverse else (x,y))
+        charge('incumbent improvements')
+        strict_cap=(best-1)//2 if inverse is not None else best-1
+        if search_grade and strict_cap<search_grade:
+            assert strict_cap<=certified_through
+            raise Optimal
+
+    # A public nonzero incumbent needs no LLL or exact-SVP call.
+    try:
+        inverse=inverse_graph(H,Q,charge)
+        for track in range(inputs):
+            price(((track*n,1),),1)
+            if inverse is not None:
+                price(((track*n,1),),1,inverse,True)
+        grade=1
+        while grade<=((best-1)//2 if inverse is not None else best-1):
+            search_grade=grade
+            charge('input grades visited')
+            for support in range(1,min(nx,grade)+1):
+                for first_track in range(inputs):
+                    anchor=first_track*n
+                    if nx-anchor<support:
+                        continue
+                    for tail in combinations(range(anchor+1,nx),support-1):
+                        charge('support configurations')
+                        positions=(anchor,)+tail
+                        for magnitudes in exact_magnitudes(support,grade,Q//2,charge):
+                            for signs in product((-1,1),repeat=support-1):
+                                charge('anchored candidates')
+                                word=tuple(zip(positions,(magnitudes[0],)+tuple(a*s for a,s in zip(magnitudes[1:],signs))))
+                                pivots=[p for p in tail if p//n==first_track]
+                                if any(anchored_rotation(word,p,n)<word for p in pivots):
+                                    charge('canonical rejects')
+                                    continue
+                                price(word,grade)
+                                if inverse is not None:
+                                    price(word,grade,inverse,True)
+            certified_through=grade
+            grade+=1
+        status='complete'
+        reason=None
+    except Optimal:
+        status='complete'
+        reason=None
+    except Budget as e:
+        status='incomplete'
+        reason=str(e)
+    return {'mode':'two-sided' if inverse is not None else 'one-sided fallback','status':status,'reason':reason,'minimum':best if status=='complete' else None,
+            'incumbent':best,'witness':witness,'certified_input_energy_through':certified_through,
+            'counts':dict(stats),'seconds':perf_counter()-start}

@@ -1,0 +1,20 @@
+{
+  "checker_process": {
+    "arguments": [
+      "check_independent.py"
+    ],
+    "cap_seconds": 90,
+    "elapsed_seconds": 10.333433208055794,
+    "exit_code": 0,
+    "launch_or_wait_error": null,
+    "stderr": "checker.stderr",
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "stdout": "checker.stdout",
+    "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "timed_out": false
+  },
+  "checker_read_error": null,
+  "independent_sha256": "e29d91e0aed2439457c9579ff61bfde32a98412804391c039258c3086400e779",
+  "panel_seconds": 12.918656166177243,
+  "status": "PASS"
+}

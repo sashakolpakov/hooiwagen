@@ -1,0 +1,2076 @@
+# Socratic audit record, 6 December 2026
+
+## 7 December: testing a tensor lift for the norm-six decision
+
+**Root:** Can the polynomial that separates an integral norm-k shell
+produce a positive integral norm-one lattice of affordable rank?
+
+**Proof auditor:** Its values on the unknown shell are an identity
+matrix, but its Gram on the actual words 1 and 2 in (R,k q_coeff) has
+negative determinant for every k>=2. The published construction keeps
+positive tensor blocks to prove a shell Gram lower bound; that does not
+supply the unknown shell span or preserve norm-one normalization.
+
+**Root:** Could harmonic corrections give a universal positive kernel
+with the same shell zeros?
+
+**Proof auditor and peer:** Distinct nonantipodal minima have angle at
+most 1/2 in absolute value; the larger angle 1-1/k is unnecessary.
+Nevertheless angle 1/2 occurs on the unary parity ideal at every even k.
+Schoenberg positivity and the Gegenbauer Jacobi bound force degree at
+least 1+D/16 and exponential explicit feature rank for a rotational
+kernel vanishing there. The original polynomial also has a negative
+harmonic coefficient on the whole sphere in sufficiently large dimension.
+
+**Results auditor:** Fixed-cap profile catalogues, free-unary square
+recovery, homogeneous allocation relations, and metric-dependent
+isotropic covers are already prior. The unresolved norm-six operation
+is global representation, not the existence of a sparse profile. A
+centered dual Gaussian at squared width O_k(log D) would suffice by the
+existing shell-moment reduction, but the published sampler's guaranteed
+squared width is of order D.
+
+The [saved kernel audit](ROTATIONAL_SHELL_KERNEL_LIMIT.md) leaves
+input-dependent, J-equivariant and implicit tensor constructions open.
+The root and all three agents checked the saved mathematics and scope.
+No mathematical execution occurred. This narrows one proposed reduction;
+it does not establish the unrestricted quasipolynomial theorem.
+
+## 7 December: acquiring support through shared linear information
+
+**Root:** The previous status answer restated the gap. Can a direct
+support solver avoid the cost of counting and of conditioning every bit
+that appears in two expressions?
+
+**Results auditor:** A full LLL basis already gives O(D^2) signed physical
+bits. Every code is an integral word. Count-free OR alternatives can
+overlap, and a global NONZERO gate would introduce an unnecessary full
+overlap. Keep the energy predicate and detect nonzero words at readout.
+
+**Root:** For affine-literal NNF, retain an affine context U. At an AND,
+its shared information is (W_left+U) intersect (W_right+U). Condition only
+on the new independent rows. Keep the whole context on descent. Its
+strict changes are determined by gate identities and each raises rank,
+giving at most sum_{j<=kappa} s^j possible context spaces.
+
+**Socratic peer and proof auditor:** The conditioned feature spaces are
+independent, so actual child witnesses glue. Their binary affine hulls
+can be propagated without substituting fictitious hull points: vary one
+child's actual witness basis at a time and add the unread kernel. Retain
+at most N+1 actual points. This decides nonzero feasibility as well as
+emptiness. The hull is over F2; it is not a rational affine hull.
+
+**Socratic peer:** The exponent now involves circuit size s. External
+threshold bits alone do not prevent beta^{O(kappa)}. Apply the existing
+marked height compression before building this verifier. Then ordinary
+LLL and the protected incumbent give a source-free exact energy search.
+
+**Results auditor:** Shared-row-space gluing and actual witness bases
+already occur in the affine-separator and weighted-feature notes. Affine
+decision trees and BDD affine envelopes are also prior. The specific
+addition is the acquired context bound for an arbitrary logical DAG and
+its lattice composition. The dense independent parity-pair example
+separates physical overlap N from affine context dimension zero.
+
+The [saved derivation](AFFINE_INTERFACE_SUPPORT_READOUT.md) also projects
+the binary hull to all valid original-coordinate parity equations. Their
+preimage is marking-stable and preserves the cap. A uniform small context
+bound for arbitrary cyclotomic energy remains unproved. No mathematical
+program or frozen experiment was executed.
+The root and all three agents completed saved-text review. The final
+coordinate check shows that a common invertible binary rebase preserves
+the parameter for a fixed DAG; a useful rewrite must change more than
+the names of its linear coordinates.
+
+## 7 December: constructing acceptance before exact counting
+
+**Root:** Can formal PIT acquire the isolated acceptance tensor without
+an unpriced native equivalence test?
+
+**Proof auditor:** A field-valued homomorphism of the split grid algebra
+selects one grid factor; a k-dimensional matrix representation selects
+at most k. Extension-field evaluation is not generic quotient testing.
+The existing inverse learner instead pays for squared-defect contractions.
+This distinction does not rule out nonhomomorphic aggregation or circuits.
+
+**Socratic peer:** Construct the reduced representative by conditioning
+on shared physical variables at each multiplication. Memoize each gate
+with its partial assignment. The maximum UNION of shared supports along
+a path bounds every context; repeated powers on one small support are
+charged once. This gives s*(N+2)^{O(kappa+1)} compilation work. Its Boolean
+multilinear output has exact prefix count 2^L C(prefix,1/2,T).
+
+**Root:** Keep threshold bits as external coefficient parameters, and
+evaluate modulo an odd integer larger than 2^N and coprime to all written
+constant denominators. Compile once, then decide thresholds and extract
+an original word. The free grid stays at O(D log D) bits even at large
+original coefficient height.
+
+**Independent reviewers:** The construction checks after explicitly
+restricting query parameters to integers. Direct frame validation
+certifies cap coverage without knowing the minimum; SOURCE_FAIL and
+overlap overflow are explicit, while returned minima are exact.
+Shannon conditioning is established machinery. The
+[saved composition](PHYSICAL_VARIABLE_ACCEPTANCE_COMPILER.md) adds the
+measured DAG-context and original-bit accounting. No all-input small
+overlap bound is established, and the global goal remains unchanged.
+Root completed full saved-text review after the domain and source
+clarifications. No mathematical code ran.
+
+## 7 December: constructive completion of every short measured image
+
+**Root:** Is polynomial acquisition still missing after fixing a small
+integral measurement space, or can the existing interval construction
+be made complete for its actual image lattice?
+
+**Results auditor and peer:** HNF plus an interval polynomial in a full
+image-dual basis gives completeness. A short basis reduces the numerical
+degree, but exact basis acquisition need not be the chosen operation.
+
+**Root:** Apply the existing nearest-plane generating-frame completion
+to that dual. The standard coordinate rows already belong to it. Reduce
+each HNF dual generator modulo their integer span, then retain the rows
+and residuals. Their norm grows by at most a square-root dimension factor.
+
+**Proof auditor:** The construction passes: polynomial frame acquisition,
+degree O(sqrt(d)*max(1,W)), strict supremum below 1/64, and exact image
+integrality inside the projected ellipsoid. Retaining the d coordinate
+interval equations gives a split radical d+1-equation presentation.
+Optional full value-gcd normalization is separate; no coefficient-SVP
+or unknown margin is required.
+
+**Agreed next operation:** These equations already exhaust the general
+fixed-image strict-gate information. Joining their labels must retain
+one common original integer lift and its energy. The
+[saved construction](EXACT_PROJECTED_IMAGE_CERTIFICATES.md) prices the
+local acquisition, including every small subset, without claiming that
+the remaining global contraction is quasipolynomial. Root and the proof
+auditor passed the saved proof, including the centered affine-section
+extension; the Socratic peer also completed full saved-text review.
+The same norm estimate gives a global common-width SOS of degree
+O(N^(7/2)) without a further power. Root and the proof auditor passed
+that saved corollary too. No mathematical code ran.
+
+**Root:** Can we strengthen the local tables to exact integer-fiber
+prices and close the bank under all marking translates, then join by
+overlap consistency and the common cap?
+
+**Socratic peer:** Even then the natural join can retain an over-cap
+tuple. In the full unimodular orbit frame U=(I+J)/(I-J), every at-most-d
+subset of the all-ones label has an integer lift through 2 ceil(d/2),
+whereas its unique full lift has energy n. The cap is above the true
+minimum. A bond-four step-string tensor reads that minimum shell, and
+the signed local-carry identity prices the whole displayed cap. These
+are explicit positive repairs, not a lower bound against tensoring.
+
+**Proof auditor:** Independently summing exact marginal prices is not a
+valid repair. For x_1+x_2 and x_1-x_2, the real projector energies sum to
+q, but the two integer-fiber prices at the true minimum (1,0) sum to two
+while q is one. Retain an allocated energy decomposition or one common
+completion state. Root checked the full saved
+[orbit-frame proof](ORBIT_CLOSED_LOCAL_ENERGY_JOIN_LIMIT.md), including
+the affordable acquisition of the example's exact local tables.
+
+## 7 December: live optimization versus raw ranks and local covers
+
+**Root:** Could cyclotomic invariance supply a low-rank coefficient tree
+for exact contraction, or could scalar energy scaling invoke norm-one
+listing without the original optimization?
+
+**Socratic peer:** There is a polynomial-bit sampling family whose raw
+cross ranks are linear on EVERY balanced coefficient cut. But every draw
+has a diagonal-dominance inequality proving that only signed axes reach
+its incumbent. The first-shell tensor has bond two, and the prior filtered
+Gram contraction keeps only 2|S|+1 keys. The rank bound does not survive
+this energy-aware restriction. Both positive operations are credited prior.
+
+**Root:** Even singleton isolation already gives an existential rank-one
+acceptance tensor. The missing theorem must construct it from the input
+without a hidden native equivalence oracle.
+
+**Proof auditor:** Scalar scaling has a separate distinction. J-stability
+plus integrality of G/m forces all rotations of a retained energy-m word
+to be orthogonal. Ordinary additive sublattices repair existence, and
+the published norm-one solver does not require the marking. Nevertheless
+a free unary minimum-nine family needs exponentially many sublattices
+for a complete locally eligible cover. Two explicit sublattices suffice
+for its actual minima. A globally informed selector can beat that cover.
+
+**Results auditor:** The existing full-profile cover, exact live-response
+Bellman procedure and sharp local-product tests already price their
+operations. The new [width](INVARIANT_METRIC_AND_ACCEPTANCE_WIDTH.md) and
+[scaling](SCALAR_ENERGY_NORM_ONE_COVER.md) audits retain their successful
+repairs and identify exactly which structural implications fail. The
+authors, opposite reviewers and root passed the saved proofs. No new
+uniform global bound or mathematical execution is claimed.
+
+## 7 December: auditing the complete-catalogue bridge
+
+**Root:** Does the all-cap sparse-window catalogue supply the individual
+constraints required by lacunary readout?
+
+**Auditors:** Individual pins exist already: use shifted bounded source
+readings. There are D of them. A fixed window hypothesis fixes at most
+j^2+2rt entries; its remaining window equations are identities on the
+affine fiber. Few controls do not give a few-parameter original word.
+
+**Proof auditor and peer:** One canonical S={0} branch with x_0=1,x_1=0
+contains 3^(n-2) capped words. A QP explicit-list processor cannot preserve
+that entire image, although compact energy calculation finds its easy
+minimum. Supplied relevant histories have bounded free-coordinate pins
+too, but O(rT) parameters and general Cramer denominators.
+
+**Root:** Could dyadic powers put the minimum-relative amplitude in a
+small subfield?
+
+**Peer:** Not automatically. For b=1+zeta, alpha_k=zeta^k/b has powered
+degree n before 2n divides the power and n/2 afterward. Its modulus
+restricts the stabilizer to identity and conjugation; conjugation fixes
+the power precisely at that threshold. The inverse of b has simple
+alternating coefficients, so other tensor descriptions remain useful.
+
+**Agreed correction:** The [addendum](LACUNARY_PARAMETER_READOUT.md)
+replaces the loose claim that pins are missing by the precise need for
+minimum-preserving parameter compression or compact joint optimization.
+Both reviewers passed its full saved text. No mathematical code ran.
+
+## 7 December: sparse factors and joint parameter constraints
+
+**Root:** Can polynomial rigidity exploit bounded parameter degree,
+while leaving huge sparse exponents unexpanded?
+
+**Proof auditor:** Lenstra's theorem extracts low-degree factors in
+polynomial sparse-input cost. Factor each bounded-label equation
+P_i-a Q_i and retain one common factor across every reading. Exclude
+poles by factor comparison too; huge value evaluation is unnecessary.
+
+**Socratic peer:** A repeated multiplier in a small standard subfield E
+works after regrouping K-readings into bounded E-labels. A common
+E-denominator preserves sparsity; an arbitrary K-denominator can mix
+blocks. This is distinct from treating a general K-element as one scalar.
+
+**Root:** With several individually constrained parameters, try their
+low-degree factors and evaluate the coupled formulas in a finite tensor
+algebra. Does this keep the correct local guesses compatible?
+
+**Proof auditor:** Quotient by the ideal (F_i-a) for each label.
+Comaximality bounds total surviving dimension by the initial d^k.
+The true compositum has a residue place preserving the entire word.
+Height-independent factor counts keep the original-bit exponent fixed.
+Nilpotents are harmless; additive denominators need separate treatment.
+
+**Results auditor:** Prior chart processors already enforce common
+parameters, but their general bounds charge numerical degree. Toric and
+prefix-rank methods have different assumptions. No globally complete
+supplier is known to satisfy this new sparse interface. The
+[recorded derivation](LACUNARY_PARAMETER_READOUT.md) improves readout;
+it does not complete the global theorem. Review was analytic only.
+
+## 7 December: testing coverage and removing arbitrary dual-frame encoding
+
+**Root:** The scheduled tensor bank is acquired. Do short frames and
+field-line isolation force a minimum into its low-rank strata?
+
+**Proof auditor:** No such implication follows from those properties.
+On the coefficient lattice, take binary kappa of weight n/2 with last
+coefficient zero, and b_kappa=1+zeta*kappa. Both orbit frames are short,
+independent, and together generate the entire module. Yet the number of
+kappa whose readings contain ANY minimum in ANY scheduled power and bit
+order is at most 16n^3 H (log_2 n)! p^{2(log_2 n)b^2}. This is
+quasipolynomial, whereas there are binomial(n-1,n/2) eligible kappa.
+
+**Root and Socratic peer:** The saved
+[coverage-limit note](SHORT_FRAME_TENSOR_COVERAGE_LIMIT.md) passes. It
+keeps the original lattice and its complete minimum shell fixed. This
+is about legal source outputs, not the distribution of the actual source
+algorithm. The correction b_kappa-zeta*kappa=1 solves the family, so
+it gives no impossibility result for adaptive or general tensor search.
+
+**Root:** Express the word relative to acquired primal vectors instead:
+alpha=C^-1 A(x), with C=A[P]. Then the auxiliary dual map cancels.
+Recover a modular relative tag, restore A(x), and lift only those small
+original readings. Can we acquire a prime without a height-dependent cost?
+
+**Results auditor:** Use full orbit-frame indices. The greedy primal
+and dual frames each have additive index at most
+I0=(11D)^D D^(D/2). Thus |Norm(det C)|<=I0^2=(121D^3)^D.
+Replace primal column j and its entire orbit by a capped x. Its length
+is below that column's assigned successive-minimum bound, so its
+determinant is zero or obeys the same index bound. Every nonzero Cramer
+numerator therefore has norm at most I0^2 as well.
+
+**Root, proof auditor, and Socratic peer:** This checks. At a public
+p=3 mod 8 with p>(121D^3)^(2r), each prime-ideal norm p^(n/2)
+exceeds those nonzero norms. The determinant and nonzero relative
+coordinates are units at both places. The prime has size D^{O(r)},
+independent of the particular dual frame; coefficient heights enter only
+through their fixed-polynomial written-bit cost. No gap cut is needed.
+
+The [normalization note](PRIMAL_FRAME_TENSOR_NORMALIZATION.md) uses the
+existing bounded-fiber power decoder, localizes denominator minors, and
+checks original membership and energy. Its first incumbent has relative
+vector e1 and is always found. This does not force an improvement.
+
+**Proof auditor:** Arbitrary legal primal anchors can still miss all
+minimum tags: use kappa as primal anchor and identity dual frame, so
+the tags are (zeta^j/kappa)^(2^h). Inversion preserves the same bounded
+fiber count. Thus the remaining preparation or correction must use more
+than its shortness guarantee. This again does not refute the actual
+preparation's possible coverage probability.
+
+**Results auditor and root:** The agreement alternative now also has
+explicit growing-rank processing costs: D^{O(r(t+1)^2)} or
+D^{O(k^3+rk^2+r+1)}, with menu factors and fixed bit exponent charged.
+The globally covering derivation has only the weaker bound
+2^{O(r)}(16D)^{4r}D^{O(1)}. Retain the factor 16^{4r} when r grows;
+it cannot be silently absorbed into a rank-independent polynomial.
+The proof auditor passed the saved core updates. No mathematical
+execution accompanied this continuation.
+
+## 7 December: sums of tensor products and an acquired power schedule
+
+**Root:** Scalar monomial specialization does not cover general sums.
+Can cancellation between tensor summands be handled at the small readout
+prime without guessing their characteristic-zero denominators?
+
+**Socratic peer:** Use the final integral coefficient tensor. If it is a
+sum of b separable products, each unfolding has rank at most b. Every
+(b+1)-minor is then the integer zero, so the rank bound survives at EVERY
+prime regardless of denominators or cancellations in the summands.
+
+**Proof auditor and root:** Successive row-space factorizations give TT
+cores over Fp itself, with O(b^2 log N) scalar entries. Enumerating all
+core assignments is a complete p^{O(b^2 log N)} search, and the existing
+modular power decoder recovers original-cap words with exact checks.
+This composes the prior tensor charts with the new auxiliary-prime
+decoder; it does not claim a new tensor factorization theorem.
+
+**Root:** We can also acquire the exponent and ordering menu. For fixed a,
+take s=ceil(log_2(2D)), b=s^a, and enumerate h<2^b, every permutation of
+the binary tensor positions, and every pivot. The whole search remains
+quasipolynomial. Numerical e=2^h can be enormous; only binary h and
+small-field powers are processed.
+
+**Socratic peer:** Agreed. The [saved tensor-rank processor](ALL_PRIME_TENSOR_RANK_READOUT.md)
+specifies padding and undoing the bit permutation, and recovers every
+capped word satisfying any scheduled modular rank bound. The remaining
+claim would be that at least one original minimum always satisfies one.
+Neither small module rank nor low TT rank before powering proves it.
+These are analytic results; no mathematical execution or benchmark ran.
+
+## 7 December: toric specialization, boundary points, and original-alphabet branches
+
+**Root:** A characteristic-zero monomial chart may use parameters with
+poles at the readout prime. Can we preserve its integral outputs without
+guessing those denominators or expanding its binary exponents?
+
+**Results auditor and proof auditor:** Yes. Write the output valuations as
+w+A lambda. Feasible active supports are found by at most rank(A)
+independent coordinate hyperplanes. On an active support, use a coherent
+normalization of the parameter valuations and saturate the exponent-column
+lattice. Its integer left inverse proves that every Fp-rational point of
+the image torus has Fp* parameters. Direct enumeration costs
+(1+Np)^{O(rank(A))} times a fixed polynomial in written data, at every prime.
+
+**Proof auditor:** Zero factors in ordinary monomials need no additional
+support enumeration: sufficiently large surrogate valuations make all
+their killed outputs positive while leaving surviving outputs unchanged.
+
+**Root:** This extends to every integer point of the affine toric closure.
+Binomial relations force its nonzero support to be an exposed face; a
+strict-linear alternative proves the supporting weight exists. The same
+relations give an algebraic parameter witness on the surviving coordinates.
+Twist that witness by p to a large integral multiple of the supporting
+weight. All other outputs become p-adically positive, while the surviving
+integer outputs stay exactly fixed.
+
+**Both auditors:** The argument passes, including empty supports, signed
+exponents and constants. The twisted outside outputs need only be
+p-integral algebraic numbers; the active outputs are still ordinary
+integers. The original face algorithm already covers these residues.
+No support enumeration or expanded toric ideal is introduced. See the
+[saved toric compiler](TORIC_CHART_ALL_PRIME_READOUT.md). Exponent-rank
+compression itself already appears in MONOMIAL_PARAMETER_SCALE_CUTS;
+the extra operation here is the all-prime physical covering list.
+
+**Root:** Can root decoding precede prefix search so the alphabet remains
+the original [-U,U] instead of all Fp?
+
+**Proof auditor:** Yes. Enumerate the at most 4n^2 two-primary phase pairs,
+express odd-part roots by modular exponentiation, and substitute
+Y_i=Z_i*t(Z_j)*Z_j^(Q-2). These are polynomial field-coordinate circuits.
+The inverse identity is required only at the actual original-field target
+tuple. It need not hold generically after extending the parameter field
+for PIT. Extra chart outputs receive exact original-word checks.
+
+The [saved branch composition](ORIGINAL_FRAME_MODULAR_POWER_READOUT.md#7-compile-the-root-branches-before-searching-the-small-original-alphabet)
+passed root and proof-auditor review. Its formal ranks belong to the
+composed reading charts and are fully charged. These constructions price
+additional supplied families; they do not prove a uniformly affordable
+minimum-containing bank for arbitrary original inputs. No mathematical
+executable, experiment, verifier, or quantum execution accompanied them.
+
+## 7 December: binary-written tensor powers with a small modular inverse
+
+**Root:** The archimedean power alphabet grows as n^(e-1)U^e. Can a
+modular readout retain the original word while allowing much larger e?
+
+**Proof auditor:** Yes, for dyadic powers. Take p=3 mod 8 above (nU)^2.
+The residue ring is a product of two fields of size p^(n/2). A nonzero
+original reading with coefficients bounded by U cannot vanish in either:
+its integer norm is at most (nU)^n, below the prime-ideal norm p^(n/2).
+
+**Root and results auditor:** Both multiplicative groups have two-primary
+part of order 2n, generated by the image of zeta. For e=2^h, the odd part
+is invertible and the two-primary roots can be listed directly. Binary
+modular exponentiation handles h without constructing e or taking h
+successive field squarings. Two fields give at most 4n^2 CRT roots.
+
+**Socratic peer:** The same nonzero pivot works in both fields. Use
+y_i=Z_i*t/Z_j, center its coefficients, and only then invert the rational
+original frame. The prime need not avoid the frame's index or denominators.
+This gives an exact finite preimage list through the original cap.
+
+**Root and both reviewers:** The
+[saved modular decoder](ORIGINAL_FRAME_MODULAR_POWER_READOUT.md) passes
+full review, including polynomial numerical-prime setup, binary-h costs,
+all false tuples, and original membership and energy checks. Existing
+two-field geometry, bounded-fiber tags, and short coordinates receive credit.
+
+**Root:** The circuit-prefix algorithm also works over the supplied prime
+field: acquire an extension field larger than the formal degree/error ratio
+and use fresh evaluation points there. Its written bit size is polynomial
+even when formal degree is exponential.
+
+**Proof auditor:** Both saved additions pass. With formal rank cap R, one
+modular chart produces at most R tuples and at most 4n^2R original
+candidates per pivot, at the stated polynomial processing cost. Coverage
+is Monte Carlo; every output is checked exactly. This is still formal
+rank, not a free native quotient-rank computation.
+
+**Socratic peer:** A rational chart cannot simply be reduced at the chosen
+prime: P(t)=p*t represents one in characteristic zero and loses it modulo p.
+Uniform minimum-containing modular-image acquisition remains the missing
+substantive theorem. No experiment or quantum execution accompanied these
+analytic compositions.
+
+## 7 December: circuit readout and renewal potentials
+
+**Root:** Must polynomial-prefix readout expand a high-degree tensor chart?
+
+**Proof auditor and results auditor:** No. Polynomials f_1,...,f_m are
+linearly independent exactly when det(f_j(theta^(i))) is a nonzero
+polynomial in independent parameter blocks. The determinant has a small
+division-free circuit, and modular PIT has polynomial written-bit cost
+even at exponential formal degree. Keep actual prefix-product circuits.
+
+**Root:** A Lagrange identity also makes prefix ranks nondecreasing:
+sum_b H_(a,b)/prod_(c!=b)(b-c)=Q_a^(L_a-1). Thus an affordable final
+rank bounds every intermediate prefix rank. Stop on R+1 independent
+products and price every attempted test and its fresh randomness.
+
+**Both reviewers:** This passes, with an essential distinction. A nonzero
+modular determinant certifies independence exactly; a false-zero test can
+silently discard a needed prefix. Original-word outputs and overflow are
+sound on every run, but completeness and optimality are Monte Carlo.
+Formal polynomial rank is not rank after imposing native membership or
+the energy cap. Multiplying by a common nonzero filter does not lower it.
+
+The [saved circuit implementation](CIRCUIT_PREFIX_RANK_READOUT.md) passed
+full root, proof-auditor, and Socratic-peer review. It composes the old
+prefix-coverage proof with standard circuit PIT and removes a mandatory
+expansion cost. No all-input rank bound is claimed.
+
+**Root:** Could a decreasing cofactor norm price the additive renewals?
+
+**Socratic peer:** A saved degree-16 principal example has nonunit minima
+below every unit. Interpolate its metric with the identity. Finite rational
+energy envelopes have a rational crossing, so a best unit can miss the
+minimum by arbitrarily little. Orthogonal subfield extension gives every
+dyadic degree n>=16: the incumbent orbit is a full index-one basis, yet
+every minimum has cofactor index at least 2^(n/16).
+
+**Root and proof auditor:** The
+[saved renewal audit](COFACTOR_MONOTONE_RENEWAL_LIMIT.md) passes. This
+excludes cofactor-nonincreasing exact renewal and a fixed fractional final
+improvement requirement. Its known 16-dimensional stride section repairs
+the example; nonmonotone and tensor searches remain available. These are
+analytic continuations. No mathematical executable or frozen replay ran.
+
+## 7 December: the remaining unconditional bound and original-frame power readout
+
+**Root:** The user asks what is missing for an unconditional quasipolynomial
+bound. Is calling the gap certificate acquisition still precise?
+
+**Socratic peer:** It is too broad. The input-derived starting pool and
+polynomial-size successful relevant derivations already exist. The sparse
+window catalogue also has deterministic local coverage and a quasipolynomial
+shared representation. What is unproved is a uniformly affordable search
+or joint contraction retaining original membership and energy.
+
+**Root:** A concrete sufficient theorem, at fixed ring rank, would give one
+minimum a derivation with polylogarithmically many gates or polylogarithmic
+history-wide span over the degree-four field E. Existing searches cost
+n^{O_r((t+1)^2)} or n^{O_r((k+1)^3)}, with fixed polynomial bit overhead.
+
+**Both auditors:** Correct. Count all DAG gates or all used words and input
+reads, including the constant. Small depth or small endpoint span does not
+give this bound. These sufficient conditions are not necessary: a different
+tensor contraction could process larger histories within the budget. The
+O_r notation alone does not establish the polylogarithmic-rank case.
+
+**Root:** Does tensor power readout itself require a new large-rank oracle?
+
+**Proof auditor and as-of auditor:** No. The original short field readings
+y_i have integral coefficients bounded by U. Every degree-e product has
+coefficient bound n^(e-1)U^e. A pivot keeps only y_j^(e-1)y_i, then one
+field-root choice recovers the common phase and the original word.
+
+**Root and both reviewers:** The saved
+[power-readout note](ORIGINAL_FRAME_POWER_READOUT.md) passes review.
+For k shared rational scalar parameters and resulting degree Delta', its
+prefix basis has size binomial(k+2D U_e Delta',k). This makes polynomial
+rigidity quantitative once the chart is supplied, including arbitrary
+invariant metrics and nonfree inputs. Uniformly small chart parameters,
+menu size, and charged construction remain unproved. Extra verified
+original words are harmless; eliminating every false chart is unnecessary.
+
+The signed-multiplier extension also retains the prior unit-image/exponent
+tradeoff |eH| n^{O(e^2 log^9(2n))}. Its short-generator counterfamily shows
+why full additive generation alone need not give multiplicative coverage;
+the rotated additive repair remains available. Both additions passed
+saved-text review. No mathematical executable, experiment, or replay ran.
+
+## 7 December: signed powers, overlapping ideals, and compact reconstruction
+
+**Root:** The sparse-product search and circular search already cover many
+full-support repairs. Can repetitions and overlapping finite-prime
+supports be priced without an expanded factor-count bound?
+
+**Peer:** With an injective written multiplier ideal map, enumerate only
+independent final cofactor coordinates. A shortest word has bounded
+cofactor norm, so these coordinates determine arbitrary signed exponents.
+Gcd-free ideal refinement provides the rows without factoring primes.
+Modular reconstruction avoids expanding huge cancelling powers.
+
+**Root and both auditors:** The ingredients have antecedents. Combining
+Galois windows already uses divisor pivots; ideal-class windows already
+has compact logarithms and modular power-product recovery. The useful
+composition directly recovers the word in a specified multiplier family,
+with overlapping supports and a fixed exponent on original bit length.
+
+**Root:** A public cap between n g_C and 2n g_C contains every minimum of
+the saturated reference line. Every word through that cap has cofactor
+norm at most (2n)^(n/2). Thus this supplier needs no approximation call.
+Add arbitrary circular units by computing the physical log shift from
+the compact powers, then evaluating the entire correction modulo a
+single good composite modulus.
+
+**Proof auditor:** This passes. Only the binary lengths of the recovered
+exponents enter logarithmic precision and modular powering. The original
+coordinate cap gives unique centered recovery. Additional verified words
+from false hypotheses are harmless; the list covers the specified family.
+
+**Root:** What if the multiplier ideals are dependent?
+
+**Both auditors:** Select q independent rows and solve the pivot equations
+over the integers. Kernel vectors give compact algebraic units. Their
+rational circular coordinates compute the exact subgroup H of units
+modulo circular units. Enumerate that subgroup, with its order explicitly
+charged. The cost is (O(n log n))^q |H| exp(O(log^10(2n))) poly(beta).
+When every kernel unit is circular, |H|=1 even with many supplied factors.
+Small ideal rank alone does not bound the remaining unit subgroup.
+
+The [supplier note](SIGNED_MULTIPLIER_IDEAL_COMPRESSION.md) records the
+algorithm, original-word output semantics and prior credit. The global
+task still needs input-derived factor families covering a minimum at the
+required total cost. No mathematical executable or frozen replay was run.
+
+## 7 December: local index stabilization and the precise global gap
+
+**Root:** Can the minimum-preserving index filter produce actual progress
+with a dimension-only iteration bound, including improvements smaller
+than the existing half-cost interventions?
+
+**Peer and proof auditor:** Yes. Hermite and Hadamard give
+q_new/q <= (j^j/I^2)^(1/j). If I^2>j^j, integrality supplies I^2>=j^j+1,
+so every violating section gives progress at least 1/[j(j^j+1)].
+Use epsilon_s=1/[s(s^s+1)], restart the entire subset scan after an
+accepted update, and retain original coordinates. A polynomial initial
+approximation permits only O(epsilon_s^-1 log D) updates. Running exact
+SVP on every tested section also gives local near-optimality at that cost.
+
+**Root:** Does this make the remaining global implication true?
+
+**Peer and proof auditor:** No. For x=1+A*zeta on the canonical coefficient
+lattice, EVERY proper orbit section has index one and exact minimum
+A^2+1, while the original minimum is one. This family still has a
+logarithmic-size binomial product for x^-1, with explicit denominator
+1+A^n. The earlier sparse-binomial search and full-primal completion
+also escape it. This limits the local tests, not full-support tensors.
+
+**As-of auditor:** Credit the earlier saturation and half-cost operations.
+Their restart count from an approximate incumbent was already
+dimension-dependent. The refinement is reaching the exact necessary
+threshold I^2<=j^j with the smaller integer-gap improvements.
+
+**Root:** What quantitative theorem is still missing globally?
+
+**Peer:** Relevant closure already reaches a minimum using polynomially
+many operations after input-only preparation. Existing endpoint search
+costs n^{O_r((t+1)^2)} for t<=n total DAG operations, or
+n^{O_r((k+1)^3)} for history-wide span dimension k over the degree-four
+field E. A uniform polylogarithmic t OR k for one successful history
+would suffice. Depth, current-state size and the original module rank
+do not bound this history-wide span. Larger histories could instead be
+handled by a tensor evaluation with uniformly affordable membership,
+energy and readout; that bound remains unproved.
+
+The [saved stabilization proof](SATURATION_INDEX_STABILIZATION.md) records
+the exact stopping rule, original-bit costs, counterfamily and repairs.
+The root, as-of auditor and proof auditor passed the full saved text
+without mathematical corrections.
+No mathematical executable or historical replay was run.
+
+## 7 December: deterministic windows and an explicit shared-variable network
+
+**Root:** Can the acquired sparse windows be joined without multiplying
+their menu sizes, and can later conditioning reuse the same source data?
+
+**Peer:** There is a stronger local supplier first. For any nonzero
+capped word, its j orbit vectors on S-S are independent. Evaluating
+them on the fixed short dual basis gives a rank-j integer matrix with
+bounded entries. Enumerate a nonzero j-minor and its entries; its signed
+adjugate gives a positive delta impulse. The corrected lanes and existing
+packing inverse then cover EVERY nonzero cap word, deterministically
+after source acquisition. This reuses the older minor/adjugate methods.
+
+**Root and proof auditor:** The construction and all-hypothesis inverse
+pass. Distinguish a complete label supplied for decoding from enumeration
+of the entire label box. Only the former is priced quasipolynomially.
+
+**As-of auditor:** Keep one common bounded reading array z. Attach all
+minor charts as deterministic functions of its coordinates, marking zero
+determinants inactive. A full-label coordinate depends on at most
+3j²+4rt original entries. Every local table and the whole chart network
+therefore have quasipolynomial description size. No tuple of independent
+local choices is enumerated to write that network.
+
+**Root:** Does this give the missing global tensor computation?
+
+**Peer:** Not yet. Substituting symbolic entries makes C adj(C)=det(C)I
+and the corrected window equations identities. Every nonzero rational
+source vector has an active chart. Exact original membership and energy
+must still enter the shared network, and contraction with those factors
+has no uniform cost bound. Small description size is not a contraction
+algorithm; an exponential branch count is not a lower bound either.
+
+**As-of auditor:** Scalar pinning generally destroys the supplied field
+action on its affine kernel. A complete subfield stride retains a field
+action but increases the relative module rank. Reusing the original
+frame and cap avoids new marked-lattice calls: the all-cap catalogue
+remains complete under adaptive filtering. It does not select a feasible
+assignment to the remaining shared variables.
+
+**As-of auditor:** The intrinsic scale can also be acquired deterministically.
+Complete the original short frame with R=I-round(A^-1)A. The gcd of all
+j-minors in its orbit-reading matrix is exactly the saturation index I.
+Successive gcd drops halve, so O(j log D) minors witness I. Bounded Bezout
+coefficients combine their adjugate impulses without a new sampler.
+
+**Root and proof auditor:** This passes with every failed hypothesis and
+coefficient height charged. The filter I<=j^(j/2) retains every minimum;
+the larger (j c_D²)^(j/2) bound retains every nonzero capped word. The
+smaller filter can exclude longer words. Receiver norms can exceed the
+Gaussian construction's bounds, so retain both variants. Full saved-text
+review of the refinement passed after clarifying that the final adjusted
+Bezout coefficient, rather than the amount of adjustment, has the bound.
+
+**Root:** Can polynomial rigidity turn these scalar pins directly into
+a small-field RANSAC problem?
+
+**Proof auditor:** A rational affine subspace of E^p of codimension
+s<[E:Q] is E-Zariski dense. Every E-line meets its translated linear
+part nontrivially; rational multiples separate every homogeneous part
+of a putative vanishing polynomial. Thus pins alone yield no nonzero
+holomorphic E-equation, even at high degree. Additional cap-certified
+or nonholomorphic/SOS relations remain available. The saved note includes
+this proof and the exact rank obstruction to re-marking a pinned kernel.
+
+The [saved construction](DETERMINISTIC_SPARSE_WINDOW_CATALOGUE.md) records
+the prior credit, exact costs, and compatibility representation. Root and
+the as-of auditor passed its full initial saved-text review. No mathematical
+executable, frozen result or quantum routine was run.
+
+## 7 December: sparse windows and the remaining joint computation
+
+**Root:** The user asks what exactly remains before an unconditional
+quasipolynomial bound. Have we acquired useful local guesses, or only
+postulated that they exist?
+
+**Both auditors:** The [new sparse-window composition](SPARSE_ORBIT_WINDOW_ACQUISITION.md)
+acquires them on every input. For each shortest word x and each small
+index set S, a common input-built pool and enumerated correction menu
+contain a receiver giving a prescribed scaled delta on S, simultaneously
+with prescribed high probability. Use S-S,
+its saturated orbit span, and an integer multiplier at most
+|S-S|^(|S-S|/2). This replaces the consecutive-window primitivity premise.
+The exact packed inverse works on every hypothesis, including false ones.
+
+**Root:** Since tensoring includes every choice, does at least one correct
+choice now settle the problem?
+
+**Peer:** Tensor factors sharing the original-word variable do include a
+tuple correct for the same minimum. The missing upper bound is for
+constructing and contracting that joint object, and reading out a word,
+in quasipolynomial work. Different receivers can be combined exactly in
+original coordinates; they are not inherently incompatible. Separate
+marginals do not enforce this compatibility. Multiplying all menu sizes
+may cost exponentially much, but exponentially many branches might still
+have a small tensor or dynamic-program representation.
+
+**Root:** How does polynomial rigidity enter a concrete finishing target?
+
+**Peer:** The existing decoder already uses it. A sufficient all-input
+prediction theorem would supply lists with b^2 >= (1+1/Q(d))(d-1)z for
+ONE physical word at every occupied threshold, in Q(d) beta^C work and
+with probability at least 1/Q(d). Q is dimension-only quasipolynomial
+and C is fixed. This includes all acquisition, contraction and readout.
+It yields bounded-error exact SVP; sampling failure alone does not
+certify exclusion. The criterion is sufficient, not necessary for all
+possible tensor methods. No general tensor lower bound is established.
+
+**Root and proof auditor:** The square-frame stochastic refinement also
+admits deterministic postprocessing. Explicit nets and certified intervals
+for a pessimistic exponential estimator give normalized scale below
+128d sqrt(nq) Phi_d^2, q=O(log n+r log(r+1)). Root and peer passed
+full saved-text reviews of the [proof](ORBIT_FRAME_STOCHASTIC_ROUNDING.md).
+This leaves the source quantum acquisition probabilistic. No mathematical
+executable or frozen result was run or changed in this continuation.
+
+## 7 December: use short-dual rounding before enlarging the tensor bank
+
+**Root:** Can coded parity rows be shortened beyond their first-frame
+cosets while preserving the actual code?
+
+**Peer and auditor:** Yes. For an already acquired independent short
+dual basis with maximum norm b, nearest-plane on a/ell gives
+a'=a-ell v of norm at most ell sqrt(d)b/2. Rotate seeds and retain
+the original full generating bank separately. All residues and parity
+bank nonsingularity survive. Choose the shorter old/new seed by exact
+norm comparison. The new cap width is at most ell d^(3/2) Phi_d^2/2.
+This is a covering estimate, not a multiplicative full-coset CVP guarantee.
+
+**Root:** The square-frame proof itself used coefficient rounding.
+Can the already available nearest-plane operation improve that bound?
+
+**Both auditors:** Yes. Per-seed error is at most sqrt(d)b/2, giving
+full error norm at most db/2. Thus sigma>=4db suffices and
+sigma sqrt(U)<8d^2 Phi_d^2. The historical executable already used
+nearest-plane; its runs are not new evidence for the strengthened proof.
+
+**Root:** Unbiased backwards GS rounding gives a subgaussian bound
+in every fixed physical direction, even though GS errors are dependent.
+Does character-block concentration let exactly r seeds use a smaller scale?
+
+**Both auditors:** Yes. Independent seeds give the same bound for
+each complex bilinear block test. Two proof-only 1/4-nets and the
+sqrt(n) Fourier normalization give error at most 2b sqrt(nL) with
+probability at least one half, for L=ceil(log_2(8n))+16r. The scale
+sigma>=16b sqrt(nL) therefore passes the same exact rational certificates.
+Its normalized bound is 32d sqrt(nL) Phi_d^2. Capped exact coin rejection
+leaves success at least 3/8 per complete trial; exhausted trials return
+FAIL, and expected repetition is constant.
+
+**Root:** This makes the fixed-rank reading-energy counter bound
+O(d^3 log(d) Phi_d^4), compared with O(d^5 Phi_d^4) previously.
+Since Phi_d=O(d), these are O(d^7 log d) and O(d^9).
+The [complete proof](ORBIT_FRAME_STOCHASTIC_ROUNDING.md) and both primary
+constructors are updated. This is an unconditional preprocessing
+improvement, not a new exact-SVP coverage theorem or a measured speedup.
+
+**Root and auditor:** Direct acceptance learning still needs full-support
+features: on the [isolated alias cube](ISOLATING_SCORE_ALIAS_MASS_AUDIT.md),
+a one-dimensional multiplication kernel has no nonzero element of
+Boolean degree below M. Its generator is nevertheless a bond-one
+product. The [existing direct Gram method](../../FOREIGN_GRAM_RESTORATION.md)
+already reads out a supported function when the acquired bank contains
+one. Singleton rank does not prove that bank can be acquired cheaply.
+No mathematical executable or frozen result was rerun.
+
+## 7 December, 18:21 UTC: state the missing quantitative theorem
+
+**Root:** "Acquire a useful certificate" is too general. What specific
+inequality would finish the coded sparse-tensor/RANSAC approach?
+
+**Peer, with independent proof-auditor check:** Let d>=2 be the processed
+integer dimension and beta the original written input length. Specify
+a dimension-only quasipolynomial Q. At every occupied integer threshold
+T through the incumbent, construct literal coded symbol lists L_i with
+z=sum_i |L_i|>0 in Q(d) beta^C total work, with fixed C. Require probability
+at least 1/Q(d) that ONE original nonzero through-threshold word agrees
+at b sites and
+
+    b^2 >= (1+1/Q(d)) (d-1) z.
+
+The existing decoder can use the smallest qualifying integer b, without
+knowing the word. Its interpolation, list size and original-coordinate
+readout are priced. Fresh repetitions and O(log B) threshold queries give
+bounded-error exact SVP. The original canonical prefix preserves all
+incumbent-cap words; even a minimum-preserving reduction suffices for
+threshold decisions. d=1 is handled directly. This is a sufficient open
+prediction lemma, not a proved new global result.
+
+**Root:** Does failure after repetition certify an empty cap?
+
+**Both auditors:** No. Exact verification prevents false positive words,
+but prediction can miss an occupied cap. Certified minimality additionally
+needs complete coverage of the missed words: for example the old checked
+squared-mass majorant with mass below one, or quasipolynomial mass and
+complete exception readout. A uniformly constructed finite catalogue
+with a proved hit on every occupied cap would also give exact exclusion
+after exhausting its decoders. These alternatives must be distinguished
+from a sampling probability guarantee.
+
+**Root:** Does sparse tensoring supply coherence automatically?
+
+**Peer:** Separate plausible digits can come from different words. The
+displayed inequality counts hits on ONE word. Full-support products of
+sparse leaves can preserve that common word, and high degree itself is
+not an obstruction. The still-missing bound is on acquiring and contracting
+such a predictor with the required agreement on every input.
+
+**Proof auditor and root:** Exact dense-energy readout is already priced
+after acquiring acceptance; the [energy-register composition](ENERGY_REGISTER_INVERSE_READOUT_AUDIT.md)
+makes this explicit. Its reciprocal learner cannot close the gap by a
+uniform inverse-rank assertion: a simple diagonally dominant unary dyadic
+family has exponential reciprocal ranks in every order while its actual
+minimum-shell tensor has two states. This instantiates the old reciprocal
+rank mechanism, not a new SVP lower bound. Similarly the
+[reviewed isolation example](ISOLATING_SCORE_ALIAS_MASS_AUDIT.md) leaves
+exponential above-cap aliases after every scalar tag but admits a direct
+two-state energy-counter solution. No mathematical executable was run.
+
+## 7 December: remove the coded-frame shift before seeking prediction
+
+**Root:** Can more parity banks lower the decoding rate enough for the
+energy-cap interval lists to succeed?
+
+**Peer and auditor:** The old bank is (ell*4d*I+C0+W)A. Its covariance
+is at least 9d^2 ell^2 lambda I. Every residue tuple in one bank has a
+real representative through any occupied cap. Those parity lists are
+full; their total reciprocal-list contribution is (N-d)/ell<1. The
+soft decoder then needs at most two nonsingleton systematic lists.
+An occupied invariant cap has at least n such lists by root rotation,
+so this particular unconditioned method cannot pass when n>=4.
+
+**Root:** Is the large shift actually needed for invertibility?
+
+**Peer:** No. Center the exact coefficients C0+W modulo ell in each
+orbit seed and then rotate. K_* reduces to the invertible RS matrix M,
+and A is invertible modulo ell. Thus B_*=K_*A remains nonsingular.
+It differs from the old complete generator by integer combinations of
+A, preserving the full dual. Tightness makes coordinate centering a
+5/3 approximation in each coset modulo ell row_Z(A).
+
+**Auditor:** The full saved proof passes. This does not minimize over
+the larger ell L* coset, transfer old donor tables, or guarantee a
+decoding margin. Reacquire actual cap/conditioned data on the new rows.
+
+**Root:** A proposed extra height-budget claim was redundant: the old
+canonical prefix already explicitly proves I<=(hU)^(d/2). We retained
+that credit. The [reviewed repair](CODED_CAP_PREDICTION_AND_CENTERED_LIFTS.md)
+is now in CODED_PRIMITIVE_DUAL_FRAMES.md; its downstream code and decoding
+theorems keep their hypotheses. No executable or frozen run changed.
+
+**Independent literature audit and root:** Checked primary preprints
+retain the target distinction. The [rank-two Euclidean result](https://arxiv.org/html/2609.01469v2)
+uses odd-prime conductors and expressly excludes a power-of-two conclusion.
+The [power-of-two ideal result](https://arxiv.org/html/2611.14334v1)
+uses coefficient infinity norm. Neither statement supplies the requested
+dyadic quadratic-norm algorithm or an impossibility result for it. This
+was a theorem-scope check, not independent verification of those full proofs.
+
+## 7 December: exact projectors and predictive tensor products
+
+**Root:** Does the old minimum-preserving gap cut price every small
+measurement quotient numerically?
+
+**Auditor:** If T bounds a full primal frame and R bounds d dual rows,
+the saturation S has dual equal to the projected primal lattice.
+Thus covol(S)>=T^-d and the index is at most (RT)^d. The image quotient
+is dual to the row-saturation quotient; preserve its labels.
+
+**Root:** Small-span saturation was already priced. What extra operation
+is explicit now?
+
+**Peer:** Complete character projection by exact Q[G] shifts with
+(RT)^d states. This is standard finite Fourier projection, and the older
+tight paired frames also imply the numerical bound. The
+[composition](SMALL_SPAN_INDEX_AND_FIBER_AUDIT.md) gives an additive
+lift bound too. Exact occupancy remains different: even an index-one
+image can have cheap real points whose integer lifts all exceed the cap.
+Adding measurements repairs the explicit example; it is not a general
+obstruction.
+
+**Root:** Does the low-order filter bound exclude sparse tensoring?
+
+**Independent auditor:** No. A two-state product of N one-coordinate
+leaves gives the canonical first shell, while the complete span on o(N)
+coordinates has exponentially small shell mass. The
+[comparison](SPARSE_LEAF_TENSOR_FIRST_SHELL.md) preserves full-support
+products and the old packed supplier's affordable linear moment order.
+
+**Root:** What concrete lemma would complete the RANSAC/rigidity route?
+
+**Peer and root:** The old [coded primitive frames](../../CODED_PRIMITIVE_DUAL_FRAMES.md)
+already give input-built observations and exact decoding. Lists of total
+size z with b agreements on a minimum decode when b^2>(N-1)z with a
+priced margin; folded affine windows have another explicit threshold.
+Uniformly acquire such predictions from the physical cap, charged donor
+laws or joint energy. All at-most-N native residue projections are
+surjective, so membership alone gives no strict local omissions.
+Acquisition and compatible contraction must include unsuccessful branches.
+A delta at a known minimum has bond one, so abstract width existence is
+insufficient. No mathematical executable or frozen experiment was run.
+
+The latest [paired-seed exchange](SHORT_MODULE_GENERATOR_ACQUISITION.md)
+reuses an older useful construction before proposing a larger random bank.
+
+**Root:** Can the short full dual frame use only O(r) cyclotomic seeds?
+
+**Peer and auditor:** PRIMITIVE_PAIRED_FRAMES already does this with r
+uniform additive quotient samples, followed by centering. Apply the same
+operation to the free orbit frame selected from ordered approximate dual
+vectors. It has index I<=(11N)^N N^(N/2), with no filtration needed here.
+
+**Root:** At each residue q the spanning probability is bounded below by
+product_(j>=1)(1-q^-j), independently of r. The dyadic factor exceeds
+1/4 and the total odd logarithmic loss is at most a harmonic number.
+
+**Peer and auditor:** This proves success at least
+1/[12(1+log_2 I)], polynomial expected postprocessing, and 2r short
+seeds with exact HNF acceptance. Their 2N translates give an O(N^5)
+SOS circuit and dimension-only membership coefficient heights in the
+orbit grid. The parent full-read the saved proof; the older sampling
+and centering construction is explicitly credited.
+
+**Root:** Can the membership polynomial and original dense energy be
+contracted together without dropping their dependence?
+
+**Implementation reviewer and auditor:** Yes for exact mixed moments.
+Binomial-update ridge tensors and a bond-N+2 quadratic tensor give
+N^O(t+1) pinned product-grid work through order t. The
+[saved adapter](GRID_IMAGE_AND_MOMENT_CONTRACTION.md) retains the exact
+image D Z^N and credits the earlier packed-moment principle. It does
+not compute the zero-set or energy-threshold indicator.
+
+**Root:** Full joint arithmetic itself is inexpensive: a full dual frame A
+has an integer left inverse U, so its image is exactly A U y=y. A proposed
+small-bag scheme can verify image completeness by HNF and a local energy
+identity by rational linear algebra before running its finite dynamic program.
+
+**Auditor:** The [compiler](SHORT_FULL_DUAL_FRAME_GLUING.md) checks.
+Proper subset images alone do not ensure global compatibility; the
+coordinate-plus-sum example has affordable proper-subset lifts but no
+joint lift. Orbit closure repairs that example, so it is not a universal
+barrier. A uniformly affordable successful layout or filtered contraction
+remains unproved. No mathematical executable or frozen run was repeated.
+
+The 7 December [global interval-frame exchange](GLOBAL_BOUNDED_DEGREE_MEMBERSHIP_CERTIFICATE.md)
+removes the supplied-short-frame hypothesis and tests the user's rigidity
+suggestion on an explicit system.
+
+**Root:** Apply the published approximate-minima theorem to the primal and
+dual, then complete the independent dual rows D by R=I-round(D^-1)D.
+The rows generate the whole dual with normalized width at most 121N^4.
+Does this acquire the compact interval SOS on every admissible input?
+
+**Peer and auditor:** Yes. The source theorem's first primal output is
+bounded relative to lambda_1, the dual input remains admissible, and
+transference gives the stated width. Exact generation and norm inequalities
+independently verify the final certificate. Capped repetition may explicitly
+fail; repeat-until-success has constant expected overhead. This is not a
+practical execution of the source quantum algorithm.
+
+**Root:** Polynomial rigidity can be strengthened further. The independent
+interval equations split the rational coordinate algebra into a product
+of Q. Adding residual equations only deletes factors. The ideal is radical,
+and all its complex points are original integer words. Keeping the N
+independent equations plus the even SOS generates the same full ideal.
+
+**Peer and auditor:** Both assertions check. There are no multiplicities
+or extra complex roots to explain away. The product algebra may still
+have exponential dimension; the proof does not acquire its entire basis
+or price selection of its least-energy nonzero point. That is the exact
+readout obligation left by this construction.
+
+**Root:** Reuse nearest-plane reduction of each original dual generator
+modulo D. Orthogonal residuals replace the triangle-inequality factor N/2
+by sqrt(N)/2. Then use actual per-row intervals and even powers whose
+exact summed bounds are strictly below one.
+
+**Implementation reviewer and auditor:** The degree becomes
+O(N^(7/2) log N), with polynomial exact postprocessing. This reuses the
+repo's earlier nearest-plane generator trick. Keep the independent
+equations unpowered for radicality, and only claim equality with the
+old grid INSIDE the cap. The [adaptive refinement](ADAPTIVE_INTERVAL_FRAME_DEGREE.md)
+and its full independent audit pass; no implementation speedup was measured.
+
+**Root:** Could a Johnson--Lindenstrauss sketch of the residual equations
+turn the finite locus into a few-variable problem?
+
+**Peer:** Coefficient-norm sketches remain useful, and the even SOS already
+compresses the real locus to one displayed output. But any linear sketch
+of the odd residual vector with fewer than N REAL outputs has a zero on
+every sufficiently small sphere, by Borsuk--Ulam. Those zeros are nonlattice.
+Keep exact joint arithmetic and distinguish this operation from JL on a
+fixed sparse tensor dictionary. The [saved sketch audit](FINITE_GRID_RADICALITY_AND_SKETCH_READOUT.md)
+also verifies compact scalar coding and its numerical-degree cost; the
+independent auditor fully checked the proof and its limited scope.
+
+The [sparse trace-index exchange](NORMALIZED_ORBIT_TRACE_IMAGE_MODULES.md)
+gives a positive response to changing subsets before tensoring.
+
+**Root:** Consecutive coordinates repeat each odd local component weight
+by its residue degree f. Use the stride f instead, equivalently normalized
+trace to K=Q(zeta^f). Does the shorter tuple retain the component profile?
+
+**Peer and auditor:** Yes. Its weights occur once each. At Gaussian prime
+3 the pair {0,h/2} detects valuations (0,k), k>0, while every consecutive
+window of at most h/2 outputs is locally the full product. All tower images
+can be acquired without factoring. The full corrected multiplier lattice
+is J_K^-1=J^-1 intersect K, and exact shortest-covector search inside a
+polylog-dimensional such line has a priced cost. Geometry and integer-lift
+cost are still needed to turn the correction into minimum readout.
+
+**Root:** Can one fixed small stride cover all small odd primes, instead
+of selecting a separate stride after learning a prime?
+
+**Peer and auditor:** Yes. Remove dyadic valuation with the bounded binary
+multiplier, then trace to the fixed degree-2t subfield. If the E-completion
+has u<=t components, each subfield component has exactly one component
+above it and every valuation survives. Information can be lost only when
+u>t, which forces Gaussian residue norm q=1 modulo 8t, hence q>=8t+1.
+The single t-coordinate image is therefore exact at all q<=8t simultaneously.
+The parent full-read the saved proof. This is a uniform sparse arithmetic
+selection rule; it does not bound the residual large-prime index or solve
+the metric/fiber selection problem.
+
+The latest [fiber-cost exchange](PROJECTED_FIBER_COST_AND_CONDITIONING.md)
+states the remaining difficulty in terms of two exact optimization problems.
+
+**Root:** For a measured value y, q_out minimizes energy over real lifts,
+whereas psi minimizes over original integer lifts. A strict integrality
+gate must vanish at every actual image point with q_out<=B, even if psi>B.
+Can more tensor powers or a better joint divisor remove such a point?
+
+**Peer:** Not while the gate remains on that same image and domain. The
+point's value belongs to the acquired ideal, so every passing equation
+still vanishes there. Legitimate residue partitions preserve it in its
+branch. This is a restriction on that operation, not on all conditioning.
+
+**Root:** On Z[i]^2 with y=z1+z2 and B=3/4, the point y=1 has
+q_out=1/2 but psi=1. It survives every such equation despite having no
+short original lift. Does an additional measurement repair the example?
+
+**Peer:** Yes. Add u=z1-z2 and retain the actual joint congruence
+y=u mod 2Z[i]. Then (y+u)/2 and (y-u)/2 are integer-valued and each has
+squared supremum at most 3/4. The two strict equations force the source
+word to zero. New information and the joint arithmetic division matter.
+
+**Root:** The concrete transfer now supplies a successful exact fiber
+readout: the degree-32 input has minimum eight. Its single run certified
+all 64 contexts and 5,193,757 transitions, with three controls and four
+rejected corruptions, in 6.582699 seconds including compilation and
+independent verification. Keep the global goal open: the numerical ideal
+index and metric interaction width still lack uniform bounds.
+
+**Root:** Which canonical shell produced the perturbed minimum? The
+two terms q0(x) and q0((I+J)x) sum to eight; the second is positive
+even and at least four.
+
+**Peer:** Parity forces the first to be even too, so both equal four.
+Every canonical minimum-three word has odd perturbed energy, hence at
+least nine by the certified minimum-eight result. Restricting the search
+to canonical shortest words would miss the optimum. This deduction was
+checked from saved proofs and results without another candidate evaluation.
+
+The latest [integer-interval sparse tensor exchange](INTEGER_INTERVAL_SPARSE_TENSOR_CERTIFICATES.md)
+separates equation discovery from the cost of its finite zero locus.
+
+**Root:** For an integer-valued measurement a, the full product
+binomial(a+m,2m+1) is integer-valued. If the cap ellipsoid gives |a|<=m,
+its absolute value is at most 1/[4(2m+1)] on the entire ellipsoid.
+Does this give a passing high-degree equation unconditionally?
+
+**Peer:** Yes. The factorial is a genuine divisor of the complete affine
+factor product. Primitive a gives value ideal Z; otherwise only that
+integer divisor is claimed. The degree and numerical m must be charged.
+
+**Root:** Sum the squares of these one-measurement products. If there
+are M rows and M<16(2m+1)^2, the sum is less than one and integer-valued.
+It forces every measurement into its integer root interval simultaneously.
+A full frame gives a finite real locus without expanding an ambient tensor.
+
+**Peer:** Full-text review passes. The circuit has O(M(N+m)) scalar
+operations including dense measurements. The locus can still have
+(2m+1)^N points. A root branch is an affine CVP child, and scalar
+translation does not automatically control joint root assignments.
+
+**Root:** On the saved degree-32 ideal chart, rows of 193 B and m=579
+give a degree-2318 certificate for the physical coordinate box. The
+nearest-neighbor syndrome transfer is a separate exact readout for this
+particular locus. The construction is positive, but neither its numerical
+degree nor the transfer's numerical ideal index is uniformly bounded for
+arbitrary binary inputs. This is not the requested global theorem.
+
+The [three-measurement recurrence exchange](THREE_MEASUREMENT_POWER_CLASS_RECURRENCE.md)
+also tested stronger polynomial rigidity rather than treating all finite
+zero loci as equally useful.
+
+**Peer:** A product of relations y0*y2=a^h*y1^2, translated around
+the scalar orbit, forces beta(x)=0: nonzero successive ratios would
+make i an h-th power in Q(i). This avoids enumerating every local factor
+choice and gives one E-kernel child.
+
+**Root:** Can a short projected lattice point obstruct every such menu,
+regardless of degree? Modulo the Gaussian prime 3, the three traces are
+surjective for h>=8. The residue (1,1,2) has a ratio that is not an h-th
+power. Covering transference puts such a point in the output ellipsoid
+whenever B*mu_star>=81.
+
+**Peer and auditor:** Both the rigidity and that obstruction check.
+Every menu then has a nonzero value at this actual image point, so its
+whole-ball gate fails even with the full value divisor. This excludes
+that recurrence family at those caps, not all small-measurement polynomials.
+
+The [nearest-neighbor transfer operation](unary-nearest-neighbor-transfer/PROTOCOL.md)
+uses the original acquired degree-32 basis and metric. The failed four-block
+orbit-product run is preserved: all four directions refused. A separately
+reviewed identity qprime(x)=q0(x)+q0((I+J)x), the saved base minimum three,
+and positivity/evenness of the second term improve the analytic interval
+to seven through nine. The new transfer acquires the intersection syndrome
+and quotient orbits afresh. It keeps the previous coordinate and nonzero
+flag, checks every initial digit and negacyclic closing edge, and certifies
+all Bellman edges independently. Its separately frozen
+[completed run](unary-nearest-neighbor-transfer/README.md) now proves exact
+squared minimum eight. No failed historical run was repeated or rewritten.
+
+The next [sparse-subset exchange](SPARSE_ORBIT_SUBSET_VALUE_AND_READOUT.md)
+keeps the user's suggestion of tensoring on smaller index sets.
+
+**Root:** The simultaneous attainer proves the exact ideal for every
+subset too. At Q(i), project the source ball through the selected
+linear measurements. Does that remove the ambient norm dimension?
+
+**Peer and auditor:** Yes. The covariance P G^-1 P^T gives the exact
+least preimage energy, and two weak polynomial inequalities decide
+the strict gate in 2s real variables. Equality refuses. A checked
+edge cover forces sparse support; an independent frame then gives
+small terminal children with an explicit exact enumeration cost.
+
+**Peer:** Existence of a useful cover is false for this product family
+on some canonical unitary ideals. Primitive scalar dual vectors all
+have large norm. A complex-sphere logarithmic mean lower-bounds every
+product's sharp norm. Local Haar valuations bound even its extra
+joint divisor. Arbitrary multiplicities do not repair this inequality.
+
+**Root:** Then retain sums and acquire the FULL polynomial value
+module on the actual low-dimensional measurement image. Its degree-D
+Newton simplex has binomial(2p+D,2p) points, independent of the original
+source dimension. Exact norm validation still has only 2p variables.
+
+**Peer:** Full-text review passes. This retains the arithmetic tensor
+correction. Polynomial D is affordable when p is polylogarithmic;
+successful coefficient selection and the common-zero readout remain
+unproved. The product obstruction does not exclude this larger bank.
+
+The [sparse orbit-product exchange](EXACT_FOUR_BLOCK_ORBIT_PRODUCT_GATE.md)
+on 7 December supplies a different constructive family.
+
+**Root:** Use only the h factors ell(J^j v) in a relative field block.
+Fourier orthogonality bounds their summed squared magnitudes; AM--GM
+bounds the product. A vector in one embedding attains both inequalities.
+Does this give an exact norm without expanding the tensor?
+
+**Peer and auditor:** Yes, for every original module rank and invariant
+metric. The sharp value is (max_sigma h*beta H^(-T)bar(beta))^h.
+The maximizing conjugates and their product stay in E+. Exact signs
+have polynomial bit cost. The h distinct hyperplanes form one
+J-isometry orbit, though the surviving child has rank rh-1.
+
+**Root:** All rotated factors have image ideal A=ell(L). The element
+g0=zeta*(w-1)/(w*(zeta-1)) has valuation h-1 and every rotated trace
+equal to h. It fits every dyadic ideal residue class after scaling
+and attains all factor minima simultaneously.
+
+**Peer and auditor:** This proves J_f=A^h dyadically at every precision.
+
+**Auditor:** Every odd prime also admits simultaneous attainers, even
+when its residue field is small. In a component of degree f, zeta^f
+lies in the base completion and the relative power basis has unit
+trace pairing. Prescribe f equal minimal traces in one component;
+every remaining orbit trace is a unit multiple of one of them.
+
+**Root and peer:** Checked, with the completed-product algebra and
+source approximation kept explicit. Hence J_f=A^h globally for all
+dyadic blocks with lower field containing Q(i). No interpolation or
+prime factoring is needed to compute the ideal of a single ray.
+
+**Root:** The exact gate is B^k*M<Norm(A), where M is the product of
+selected conjugates of u=h*beta H^(-T)bar(beta), k=[F:Q(i)]. This
+prices each proposed sparse product. We still need a uniform successful
+selector and a recursion measure controlling child ranks. The canonical
+block-four pass is an escape example, not that missing global theorem.
+
+The [complete-bank preflight](INTRINSIC_TRACE_BANK_DETERMINANT_PREFLIGHT.md)
+on 7 December changed the next practical step before execution.
+
+**Peer:** Better reduction may not help. The complete square-value
+span is O_F+2*zeta*O_F. Does its trace-ideal norm bound rule out every
+quadratic direction at this cap?
+
+**Root and auditor:** Independently, yes. Local fractional ideal
+generators give Norm(J)<=2^(4m)*sqrt(Norm(beta*I^2)); paired maxima
+are at least geometric means. Cancelling beta yields
+rho>=[B/(2*det(G)^(1/n))]^(2m).
+
+**Root:** The saved original determinant/grid lower bound is three.
+At cap eight, every direction therefore has rho>=(4/3)^16>1.
+Withdraw the native proposal; do not run it or relabel this as an
+improved SVP lower bound.
+
+**Peer and root:** Tensoring still needs examination. At every even
+degree D>=4 the full dyadic power span is O_F+D*pi*zeta*O_F.
+For power-of-two D, all odd localizations are full: at an inert prime,
+failure would require q+1|D, impossible since q=1 mod4. This gives
+explicit quartic/eighth-degree cutoffs and excludes higher dyadic
+trace degrees above the determinant baseline.
+
+**Root:** This theorem concerns two-column trace subbanks. The full
+quartic pencil needs its own analysis. The sparse-family task is to
+cross the demonstrated bank/test restrictions, then acquire and read
+out a passing certificate within the total budget.
+
+The [source bundle](unary-native-sharp-gate/README.md) remains unsealed
+and unexecuted. Producer static reviews completed; checker integration
+and final reciprocal review stopped before completion. No candidate
+score or native call was run. Earlier frozen experiments are unchanged.
+
+**Peer:** The full three-column quartic bank also needs a preflight.
+Its representation beta*z^4+gamma*z²*z'²+tau(beta)*z'^4 exposes
+diagonal endpoints that no mixed term can cancel.
+
+**Root and auditor:** The exact dyadic module J=(a,pi*b,d) bounds
+the endpoint coefficient denominators. Combining the two bounds gives
+rho>=[B/(2*Delta)]^(4m), or (B/Delta)^(4m) for the pure norm square.
+The [separate full proof](FULL_EQUIVARIANT_QUARTIC_DETERMINANT_BOUND.md)
+passes independent review. This also rules out that entire quartic
+bank on the current cap, without dismissing larger block products.
+
+**Root:** A genuinely four-coordinate product has canonical sharp
+score (B/4)^(4k), so it crosses this particular cutoff. Study products
+of four rotated covectors, their complete value ideals and their four
+isometric hyperplane children. Arbitrary-input capture is still an
+obligation, not an inferred consequence of the number of tensor indices.
+
+The [exact intrinsic sharp-product exchange](EXACT_INTRINSIC_UNARY_QUADRATIC_SHARP_PRODUCT.md)
+on 7 December removed another direction-level assumption.
+
+**Root:** A generic product of separately chosen radical roots could
+have exponential algebraic degree. Does the original unary symmetry
+put all of our quadratic roots into one already specified field?
+
+**Peer and auditor:** Yes. Root invariance gives H00=H11 and
+H10=w*H01. With z=x+zeta*y and its relative conjugate, both metric
+and intrinsic quadratic diagonalize. Their Takagi squared values are
+u=4*beta*bar(beta)/c^2 and tau(u), both in E+.
+
+**Root:** The maximizing choices vary by embedding. Does that destroy
+membership of their product in E+?
+
+**Auditor:** No. E+ is Galois. Each selected conjugate is in that same
+field, so their product remains there even when the selection pattern
+is not Galois invariant. There are only m factors and polynomial height.
+
+**Peer:** Real representatives are odd a<n, paired as a and n-a.
+Exact signs choose one per pair. Clear denominators in the final
+comparison and use its nonzero integral norm to bound its distance
+from zero. Exact zero is detected first. Sign decisions then have
+polynomial bit cost without a favorable-margin promise.
+
+**Root, peer and auditor:** Full proofs and factors check. This gives
+an unconditional exact norm oracle for each direction of the intrinsic
+pencil on arbitrary invariant unary inputs, including nonfree sources.
+It does not solve integer selection of a successful direction. The
+then-proposed practical operation was to finish the incomplete
+degree-32 coefficient reduction and use this exact gate. The later
+complete-bank argument recorded above withdrew that proposal before
+any new direction was evaluated.
+
+The [power-direction exchange](QUADRATIC_POWER_DIRECTION_AUDIT.md)
+on 7 December produced an exact analytic result on a previously
+unresolved input, while preserving every failed experiment.
+
+**Root:** All 120 fixed tests at powers 2,4,8 declined. Does this exhaust
+the saved directions, or merely the tested exponents?
+
+**Auditor:** The degree-32 base scores exceed 2^8, so every power of
+those particular directions fails. The proposed common 3/4 bound on
+the degree-eight Takagi ratio works on only four rows; it fails on
+the other four. That failed assertion is preserved.
+
+**Root:** Those other scores plateau near 2.56. Diagnose their sharp
+product exactly before switching to a different tensor bank.
+
+**Auditor:** It is strictly below 12393/12500. Larger powers must pass.
+
+**Root:** Vandermonde also gives a constant prefactor
+T_s/lambda^s <= 1/(1-mu/lambda), instead of a growing dimension loss.
+
+**Auditor and peer:** The exact inequalities now guarantee power 256
+with score below 85/99, without evaluating that power. Independent
+binomial and exponential estimates agree.
+
+**Root:** Read the original bxy equation. The two axes are saturated
+even/odd coordinate lattices and are J-isometric. Their Gram is 5I
+plus four signed-edge squares; unit words have energy 7 and every
+other nonzero integer word has energy at least 10.
+
+**Auditor:** Original chart, matrices, row and value ideal all bind to
+the saved input. The sharp certificate already proves the exact
+original minimum 7 analytically. Keep the old UNKNOWN records intact;
+the new power-256 implementation will be a separate validation.
+
+That [single validation](unary-certified-power256/README.md) has now
+passed. It reports exact squared minimum seven with original word e0,
+score approximately 0.0058457558, two freshly saturated children and
+no LLL or enumeration. The new outer time is 1.203259333 seconds,
+including independent contraction checking. Both earlier failed menus
+and their acquisition costs remain recorded separately. The theorem
+selected power 256 before it was evaluated; the failed low-power menu
+was never rerun or retuned.
+
+The [scalar-norm and unary-descent exchange](SCALAR_NORM_AND_UNARY_DESCENT_CONTINUATION.md)
+on 7 December continues the sparse tensor question with exact arithmetic
+and an input-derived unary bank.
+
+**Root:** Does full coefficient normalization already remove every value
+division for a small bank of linear norms?
+
+**Auditor and peer:** No in general. Four E-valued slopes give one genuine
+additional dyadic division. But four actual evaluations certify the entire
+repair, independently of field degree and cluster height.
+
+**Root:** Can the scalar-slope first-residue theorem control all later
+divisions, rather than assuming its degree bound survives them?
+
+**Auditor:** There is a stronger route. The trace-power functions
+tau(z^j), 0<=j<=e, are independent on an explicit set of at most 2e
+points. Square-zero increments kill a hypothetical relation's derivative;
+squaring reduces the degree of the residue ring. The unit minor gives
+the whole normalized-polarization value module at every precision.
+
+**Root and peer:** The induction, explicit points and endpoint columns
+check. Projecting this full module gives V=C for every Gaussian scalar
+slope bank, even with close rational slopes and dependencies. Odd-prime
+linear norm acquisition globalizes it on a free pair.
+
+**Peer:** On a nonfree input choose global vectors that form a dyadic local
+basis. The same points are actual original words. A nonsingular evaluation
+minor would let us factor and finish the remaining localizations.
+
+**Root:** The existing compact embedding coefficient module C' avoids that
+factoring. At two e*C' is contained in V; at odd primes V=C'. If S is
+the actual calibration span, S already equals V at two. Hence V=S+e*C'
+globally.
+
+**Peer and auditor:** The localization proof checks. This is deterministic
+polynomial acquisition, including nonfree source arithmetic, with no
+precision loop or unverified physical coefficient sampler. It does not
+extend the scalar-slope equality to arbitrary E-valued slopes.
+
+**Root:** Does complete scalar linear saturation mean tensoring adds no
+arithmetic information?
+
+**Peer:** No. For r=e/4, the four products G0*G_(3r), Ge*G_r,
+G0*G_(2r), Ge*G_(2r) have a new joint rho division at every e>=4.
+Their coefficient module is full, while the value module has one
+congruence. The residue calculation reduces to C_4.
+
+**Root and peer:** Both an explicit resultant and a shorter two-layer
+trace calculation produce an attaining word. Four actual words have
+determinant valuation one, proving the full correction for every
+mixture. F/rho cannot be generated by integral polynomial combinations
+of the already saturated linear bank. This supplies the requested
+concrete distinction between linear normalization and tensor normalization.
+
+**Root:** How does a certified equation on a generic unary input produce
+affordable children when its cyclic chart is not unimodular?
+
+**Peer and auditor:** Keep the fractional source. The pencil
+(x^2+w*y^2,x*y) and its symmetric powers are intrinsic character spaces.
+Every homogeneous relation permits pairing its F-lines by alpha->w/alpha.
+Discard unpaired lines, saturate in original coordinates, and solve one
+child per exact J-isometric pair. This works for nonprincipal ideals and
+varying metrics. It still needs a successful certified equation.
+
+The new practical operation passed independent checking in its single
+35.211-second run. Root caught a generic search helper incorrectly
+inheriting a unary determinant bound before execution. All forty saved
+quadratic rows failed, leaving bounds 6..7 and 3..9; the higher-degree
+LLL soft stop and every failed score are retained. The four controls
+passed, but no main child was acquired. Root then proposed the exact
+binary-quadratic power recurrence, so these declines will not be confused
+with failure after same-variable tensor amplification.
+
+The latest [local-coefficient and small-block exchange](LOCAL_POLYNOMIAL_ACQUISITION_CONTINUATION.md)
+acquires all admissible local combinations, then tests their geometry.
+Peer supplied complete q-ordering value modules; root sharpened binary
+acquisition to K+1 projective points, with classical interpolation credit.
+Auditor checked all source/target ideals, denominators and bit costs, then
+proved a scoped whole-ball obstruction for homogeneous E-norm rays.
+The new single-run control discovers a missing non-Gaussian line, repairs
+its failing score by full value division and certifies minimum 3. Its
+isotropic bank decline, sixteen row tests and every child are retained.
+
+**Root:** Can a real-subfield chart handle conjugation without a physical
+dimension-sized polynomial expansion?
+
+**Peer:** Yes, it doubles only the module rank. Two joint value modules
+handle every later coefficient mixture.
+
+**Root and auditor:** The old CRT shortcut would separate coupled prime
+components incorrectly. Use F-source CRT and the degree-2K product. Its
+small-prime discrepancy is exact; discard the split part and retain the
+inert correction. Both symbolic counterchecks pass.
+
+**Root:** What about tensoring on fewer field factors first?
+
+**Peer and auditor:** Small dyadic Galois blocks admit complete joint
+saturation after their partial norms. Combining within a block before the
+outer norm gives a genuinely broader polynomial family, with the displayed
+binomial acquisition cost. Its uniform geometric success is still unproved.
+
+**Root:** Can that broader operation actually beat the restricted failure,
+on the very same input family?
+
+**Peer and auditor:** Yes. Restrict to four field blocks. Their coordinate
+product has a strict fifth-power Fock bound, with the exact constant checked
+by two small integer inequalities. Fifteen partial norms polarize to the
+product, and its four saturated rank-seven F-children cover the original
+through-cap words. The trace factor and fractional ideal phase are retained.
+This is a constructive escape, not a blanket obstruction to tensoring.
+
+The preceding [projective-tree and convex-weight exchange](SPARSE_PROJECTIVE_TENSOR_CONTINUATION.md)
+turns sparse residue-covering subsets into exact tensor corrections.
+Root and peer derived a universal O(t)-witness projective catalog; the
+auditor checked complete global normalization on nonfree binary modules.
+Root then formulated corrected sharp log capacity as a convex function
+of tensor weights. Peer supplied explicit projected-subgradient constants,
+and both auditors checked local stationary-component acquisition, rounding
+and exact final acceptance. A uniform four-vertex tensor cover handles
+every Gaussian-constant binary metric. Two new sealed controls pass,
+including universal catalog checking over 37,728 projective points.
+The unrestricted requirement is an affordable dictionary with a guaranteed
+inverse-QP negative margin, or a priced alternative, followed by readout.
+
+**Root:** Products keep their factor directions. Can local sums introduce
+new directions while retaining affordable exact normalization?
+
+**Peer and auditor:** Yes. Residual-root multiplicities replace individual
+factor roots. Taylor substitution removes content at most the root
+multiplicity, and the residual degree drops within that budget. The
+resulting O(K)-node tree handles every written binary homogeneous local
+polynomial. Its ideal-weighted coefficients on a nonfree pseudo-basis
+give the full global norm-value divisor after only small-prime corrections.
+This prices normalization and finite line readout for an acquired local
+polynomial; successful coefficient selection remains separate.
+
+The preceding [higher-precision/global exchange](HIGH_PRECISION_AND_GLOBAL_JET_CONTINUATION.md)
+controls characteristic-four carries instead of stopping at the second
+layer. Peer derived the Newton valuation filtration and lifted-power
+coefficient extractor; root and auditor checked their precise precision
+cost. Auditor supplied the bounded-trace unit-action module, root supplied
+the deterministic precision bound, and peer checked both. Root then
+composed low-index coordinate polarizations globally; peer checked every
+prime, nonfree local coordinates, full interpolation degree and failure
+budget. These are complete normalization operations for their written
+banks, with uniform successful-bank selection still unproved.
+
+**Root:** Can the acquired division actually change a geometric decision,
+and can its sparse factors be found rather than supplied?
+
+**Implementer and auditor:** The new
+[compiler](joint-divisor-geometry-compiler/README.md) scans all subsets of
+sizes one through three. No singleton or pair works; eight triples do.
+Complementary triples each contribute a rho division, and their tensor
+improves squared bounds by four. Two previously failing bounds now
+certify minima 2^65, including all saturated line children. The higher
+degree and unsupported metric cases remain UNKNOWN. Independent
+arithmetic, the complete small reference and corruption tests pass.
+The dictionary remains specific to the recognized family; its arbitrary-
+metric replacement is the next quantitative question.
+
+The preceding [second-layer exchange](SPARSE_NORM_JET_SECOND_LAYER_CONTINUATION.md)
+extends the trace-divisor family to polynomial tensor parameters and
+precision rho^2. Peer supplied the parameter extension; root and auditor
+independently simplified endpoint division using the valuation split.
+Root then proposed retaining both characteristic-two layers. The auditor
+checked the multiplication-algebra adjugate, Frobenius coefficient twist
+and larger physical cube. Both agents full-read the saved theorem.
+The bound 2R+v(log_2(e)+1) now supports ONE newly acquired joint
+rho-division; arbitrary iteration and global coverage remain open.
+
+The preceding [norm-coefficient and exact-readout exchange](SPARSE_NORM_JETS_AND_EXACT_READOUT_CONTINUATION.md)
+proves uniform sampling mass after specified trace divisions. Root proposed
+binary polarizations; the peer derived explicit residues for powers and
+mixed weights; root and auditor checked the common-input degree bound
+R+v(log_2(e)+1). The resulting exact support test does not assume a useful
+random index. Root also proposed extension sampling for the true coefficient
+module; the auditor checked its error budget and the distinction from
+physical values. General further divisions remain separate. The newly
+sealed original-Gram fallback proves minimum44 by full independent replay,
+completing eight finite cases without proving unrestricted QP complexity.
+
+The preceding [ramified sparse-subset exchange](RAMIFIED_SPARSE_TENSOR_CONTINUATION.md)
+includes a uniform support≤R+1 generating theorem for the first TWO
+dyadic layers of linear norm banks. Root derived norm additivity modulo2;
+peer extended the matrix argument to torsion-aware sparse kernel generators.
+Multiplicative order units also admit all-precision Hadamard module closure.
+The general Boolean result
+proves that high Boolean supports vanish at specified dyadic precision,
+independently of ramification degree. Root and auditor checked the peer's
+formal trace proof and weighted near-minimum refinement. A norm-power
+example rules out uniformly small residual depth; exact scalar and pair
+norm images instead process large depth with polynomial height cost.
+The global odd normalization avoids factoring a sampled determinant.
+Root then proposed all absolute embeddings and alternating Frobenius
+layers to retain conjugate features; the auditor checked and saved the
+[complete extension](ODD_NONHOLOMORPHIC_NORM_VALUE_SATURATION.md). Global
+two-coordinate normalization now includes those features too. Changing
+the directions to (x+y,x-y) also repairs the quadratic fixed-pair example.
+Complete bank saturation still does not imply uniform useful-equation
+coverage. One full-cap run passes, but leaves **34 <= minimum <= 45**.
+
+The preceding [prime-power sparse-tensor exchange](SPARSE_PRIME_POWER_TENSOR_CONTINUATION.md)
+separates input digit count from output precision. Root challenged the
+residual-depth tensor bound; the peer supplied an arbitrary-representative
+Newton interpolation lemma, independently checked by root and auditor.
+Logarithmically many Teichmuller input digits and ring-carry module compression
+now acquire complete value modules at ALL unramified primes. A separate
+scalar dyadic correction lattice is complete on the necessary norm set.
+Growing ramified joint normalization and uniform useful-certificate coverage
+remain open. The new signed-component run gives **34 <= minimum <= 45**.
+
+The preceding [sparse carry and exact residue-span exchange](SPARSE_CARRY_AND_RESIDUE_SPAN_CONTINUATION.md)
+produces a new positive arithmetic acquisition result from the user's sparse
+tensor direction. Root and peer independently proposed finite carry-state
+contractions; the auditor checked cyclic closure, canonical digit masks,
+zero strata and base-field descent. Exact first-layer divisibilities of
+sparse norm combinations are now acquired without expanding the residue
+extension. Full prime-power normalization and uniform useful-equation
+coverage remain separate obligations. The new independently checked fixed
+benchmark batch yields **33 <= minimum <= 45**, with exactness still UNKNOWN.
+
+The preceding [small-defect inversion exchange](SMALL_DEFECT_CLASS_INVERSION_CONTINUATION.md)
+turns a sparse Fourier complement into an input-acquired target inverse.
+The agents independently checked normalization, precision, cyclic integration
+and the distinction between exact positives and bounded-error negatives.
+They also proved that the one-hole physical case already has a small raw
+allocation box, preventing a false new-coverage claim. The classical control
+passes all 270 targets. The signed-variance extension includes multiple
+fibers, crediting the repository's reciprocal and minority-pin readout.
+The coupled Bellman experiment passes full independent replay and improves
+the unresolved case to 28 <= minimum <= 45. A separately priced same-state
+cover raises the lower bound to 30. Complete sparse-anchor closure then
+excludes energy 30, yielding **31 <= minimum <= 45**. Earlier frozen
+mathematical outcomes remain UNKNOWN.
+
+The preceding [sparse class pins and modular readout exchange](SPARSE_CLASS_PINS_AND_MODULAR_READOUT.md)
+proves sparse collision-isolating coordinate guesses, then challenges the
+incorrect inference from injectivity to radius decoding or cheap quantum
+inversion. A separate coupled-graph audit proves why new orthogonal-pair
+directions cannot pass its cap, while the exact recurrence admits six pending
+residue registers and local lift minimization. Closed-path selection remains
+priced separately. The mod-four graph compiler keeps the full congruence
+and solves signs simultaneously on each acquired sparse support.
+Its one frozen run and independent checker certified minimum 6 on the dense
+degree-8 graph, bringing the composed portfolio to seven of eight inputs.
+The degree-16 cap-47 exclusion and the unrestricted theorem remain open.
+
+The preceding [sparse profile exchange](SPARSE_PROFILE_RIGIDITY_CONTINUATION.md)
+recovers and independently audits the existing bounded-energy sparse profile
+bank and stronger Fourier list, then asks exactly what remains after profile
+recovery. Ideal allocations and norm-compatible generation make that cost
+explicit in rank one. Three frozen input-derived experiments repair a missing
+direction, a nonfree unary readout and direct-sum readout; preserved old failures
+remain visible.
+
+The preceding [sparse high-multiplicity and powered-search exchange](SPARSE_POWER_ACQUISITION_CONTINUATION.md)
+proves coefficient acquisition by convex tensor-power norms and weighted
+value normalization independent of numerical multiplicities. Both were
+independently audited. A complete tiny coefficient search actually acquires
+a relation after squaring where the original norm has none. The discussion
+also rejects an invalid powered Schur-projection shortcut and distinguishes
+uniform support strength from the now-priced coefficient search.
+The subsequent global-ball exchange removes holomorphy using a sphere
+projection and compact Wick moments. Both reviewers checked it; the fixed
+real-polynomial control passes only after tensor amplification. It retains
+the warning that separate degree coefficients need not be positive kernels
+for a JL sketch, even when their integrated moment Gram is positive.
+
+The preceding [sparse tensor and RANSAC exchange](SPARSE_TENSOR_RANSAC_CONTINUATION.md)
+follows the user's proposal to combine rigidity, RANSAC and tensoring over
+smaller subsets, with a Johnson--Lindenstrauss embedding.
+
+**Root:** Can d+1 random combinations of a written polynomial system in d
+parameters retain its whole locus, even when empty or positive dimensional?
+
+**Peer:** Yes. Outside the true base locus each proper cut drops dimension;
+Bezout bounds the component count by D^i. Bad coefficient rows lie in proper
+linear subspaces. The failure bound is (1+D+...+D^d)/M. Exact full-locus
+consensus is necessary; agreement on a finite sample is insufficient.
+
+**Root:** Does sparse tensoring repair small sampling mass without guessing
+the integer coefficients of a promising relation?
+
+**Peer and auditor:** Products of s dictionary factors and t-support search
+cost quasipolynomial time when s,t and log p are polylogarithmic. Exact
+coefficient-lattice SVP removes coefficient-box guessing. A designated
+t-support has inverse hit probability at most binomial(P,t). This prices
+search, not coverage.
+
+**Root:** Compress after each tensor merge. Independent sign maps extended
+by identity preserve fixed tensors by quadratic-form concentration; nets
+over every small support should permit adaptive support choices.
+
+**Peer:** The proof checks with K=O(h^2 epsilon^-2
+[t log(eP/t)+log(h/delta)]). Already symmetrized local features retain
+the mixed-product gain. Numerical rounding must preserve column identities;
+exact Grams and rational lifts give a priced fallback.
+
+**Auditor:** Every supplied mixed product admits exact primitive value-ideal
+normalization in exp(O(kR))*poly(input). Only primes of residue size at
+most k need local enumeration. Truncated valuation expectation and module
+CRT prove the full Gaussian divisor, including for nonfree modules.
+
+**Peer:** True isolated coefficient relations already have two-sparse
+generators A_a(v)A_j-A_j(v)A_a. Their certified norm or SOS strength after
+affordable corrections is the remaining assertion. A bad PSD dictionary
+can require dense aggregation; input-derived LP conditioning or a better
+coefficient basis repairs the exhibited example.
+
+**Practical decision:** A coefficient unit minor proves the graph's old
+quadratic bank is fully saturated. The next distinct protocol changes to
+mixed quartics, full value saturation, zero-lock reduction and exact-consensus
+product fitting. Its execution is recorded separately.
+
+**Verified execution:** The new panel passes in 23.735 seconds including
+independent checking, with 29 frozen hashes and three rejected corruptions.
+Both anisotropic cases acquire five Gaussian relations and one line cover.
+The graph and isotropic full banks still fail with cap-scaled floors
+625/512 and 32. All four compressed finite families are empty and pass
+full consensus; infinity squared supplies the successful covers. No
+nonempty algebraic fitting or numerical JL execution is claimed.
+
+**Peer:** There is an isolated-line family H_M for which the primitive
+true equation Norm_rel(y)=0 fails every pure-power pointwise certificate,
+even with optimal scalar normalization.
+
+**Root:** That does not settle the mixed route. Take the six primitive
+Gaussian minimal directions of H0 and multiply their linear factors.
+Recompute the local contraction and seek an explicit stronger correction.
+
+**Peer:** The mixed product has Fock constant 1/48, but the sharp corrected
+constant is 1/216. A rational weighted SOS identity proves it. Tensoring
+over relative embeddings gives (8/27)^m<1, acquiring six proper lines.
+Their exact integral minima give 2M uniquely on y=0.
+
+**Auditor:** Independently verified the polynomial identity, rational SOS,
+six primitive line intersections and every scalar energy. This is a
+successful mixed-tensor repair at every conductor. The separate symbolic
+script passes 30 exact checks; it does not rerun any frozen experiment.
+
+**Root:** Test stronger local pair bounds on the graph, including exact
+value normalization. Preserve the failed acquisition run.
+
+**Practical agent:** All fixed pointwise candidates fail at cap five.
+The better input-derived orthogonal pair has kappa=1/512. But the energy
+content is two: the same candidate set has cap four, giving 1/2<1.
+
+**Root and auditor:** Apply that existing energy-grid trick before the
+tensor test. With w=1+zeta+zeta^2+zeta^3 the product is
+P=Norm_rel(z1*(w*z2-z1)), integral and primitive. Exact square completion
+proves |P|^2<=q^4/512. Its two saturated children have minimum eight;
+the original word (-1,1,1,0,1,0,0,0) has energy six. This certifies minimum
+six without new lattice reduction or child search.
+
+**Independent execution:** The separate root matrix verifier passes,
+reconstructing the original-coordinate completion, scalar action, child
+bases, energy contents and witness from the input panel. The old cap-five
+failures remain unchanged. Arbitrary-input certificate strength is still
+unproved; the specific graph control is now resolved.
+
+The preceding [normalization and rigidity exchange](NORMALIZATION_AND_RIGIDITY_CONTINUATION.md)
+asks whether the exhibited bank obstruction survives input reduction and
+whether polynomial rigidity needs nearly complete relation capture.
+
+**Root:** Ordinary metric LLL should repair an arbitrary presentation of
+the easy anisotropic example. Does that establish a general chart theorem?
+
+**Auditor and peer:** It repairs that example because its intrinsic gap
+exceeds the LLL factor. General height bounds and bounded-prefix/core
+refresh are unconditional operations, but do not guarantee the gap.
+
+**Verified experiment:** The distinct normalized panel passes in 42.911
+seconds. Native and transported inputs each yield eight absolute relations
+and Gaussian rank two, recovering one original-lattice line covering all
+eight nonzero candidates. Graph and isotropic controls still decline.
+Exact graph floors 625/64 and 125/92 exclude every strict-test combination
+in its two fixed banks. Old runs were not repeated or overwritten.
+
+**Root:** Does reacquiring a pure relative-norm power automatically improve
+its Gram? Which tensor operations actually retain a gain?
+
+**Peer and auditor:** Pure same-slope kernels are exact Hadamard powers.
+Mixed local factors do gain from symmetrization; stronger local SOS gives
+the orthogonal product coefficient 4^-m. Proved coefficient divisions also
+enlarge the integer lattice. Existing trace divisors must be retained when
+comparing powers, rather than comparing only against a raw unsaturated bank.
+
+**Root:** Instead of introducing many rank-one minors, parameterize the
+coefficient matrix as b*b^* and solve the few acquired quadratic equations.
+Component samples alone do not prove finiteness. For each sample-coordinate
+polynomial H, test whether another solution can satisfy t*H(x)=1.
+
+**Peer:** The Grigoriev--Pasechnik primary theorem and its exact bit bounds
+support this construction. The escape test adds only two quadratic-map
+components. It prices finite-locus decision and complete ray readout as
+r^O((k+1)^2). Three equations can leave exactly two physical rays even
+when the linear matrix annihilator has dimension r^2-3.
+
+**Further checked operations:** A positive combination of acquired matrix
+relations yields linear coefficient equations; algebraic weights can be
+descended exactly. Full integer-valued quadratic saturation uses O(d^2)
+physical evaluations, with a charged Newton-simplex extension. Local
+optimization of any written product uses only 2R real variables per
+embedding; field interpolation supplies a nearly optimal rational norm
+bound without building a joint optimum field. No unknown tiny-gap precision
+or unrestricted repeated facial-reduction bound is assumed.
+
+**Scope:** These results strengthen both acquisition and readout. They do
+not prove a uniform bounded schedule that supplies a finite cover, a word
+or exclusion at every required threshold. General real-algebraic samplers,
+joint saturation and mixed-product optimization were not executed in the
+fixed normalized panel. No quantum algorithm was run.
+
+The preceding [input-only polynomial acquisition exchange](POLYNOMIAL_RELATION_ACQUISITION_CONTINUATION.md)
+tests how equations can actually be acquired, then strengthens their readout.
+
+**Root:** Can a squared-distance aggregate recover the many invariant values
+encoded by isolation while using only a few integer observables?
+
+**Peer and auditor:** It retains acquired centers but does not acquire them.
+Integer means need not have zero variance, even after every scalar integer
+positivity constraint. Exact zero equations, however, admit a small Schur
+conditioning update without keeping one integer coordinate per equation.
+
+**Root:** Reduce the lattice of integer-valued polynomials in that compact
+Gram. A strict norm bound below one forces a polynomial to vanish. Then
+project it out and repeat, using primitive lifts and original coordinates
+to prevent coefficient growth.
+
+**Auditor:** The operation and its polynomial bit-height bound check. It can
+acquire more equations than the original short-vector span, but a declined
+LLL test is not an exclusion certificate.
+
+**Peer:** Local circle corrections followed by tensoring and AM--GM yield
+the stronger all-combination Gram K!/[f^K(s!)^f] times the canonical one.
+The shifted construction needs a different local contraction and explicit
+projection of the identities created by sharing the homogenizing variable.
+
+**User:** The discovery description is too general; polynomial equations
+have rigidity.
+
+**Root and peer:** Make that rigidity explicit. The common-parameter norm
+polynomial is the squared modulus of a relative norm polynomial. Its
+Hermitian coefficient matrix is rational and rank one. Isolation puts the
+true relations on a hyperplane. Acquired relations impose linear equations
+on that matrix; rank-one minors supply additional quadratic equations.
+A finite real rank-one locus in polylogarithmically many remaining variables
+has priced exact readout, including several line orbits that no one slope
+relation covers. The missing uniform statement concerns obtaining that
+finite locus or resolving its positive-dimensional remainder, together with
+all below-minimum thresholds. It is not a claim that polynomial equations
+lack rigidity.
+
+**Further constructive step:** Retaining the Gaussian-valued relative norm
+before squaring gives m+1 complex coefficient polynomials at half the degree.
+Their determinant proves integrality, and a local holomorphic tensor Gram
+prices their lattice reduction and same-variable powers. The true isolated
+relation space again has codimension one. A two-dimensional coefficient
+pencil can still contain infinitely many physical line ratios, so the
+energy/arithmetic constraints must resolve that case. The
+[relative-norm note](RELATIVE_NORM_POLYNOMIAL_LATTICE_ACQUISITION.md) makes both
+the smaller acquisition and that remaining obligation explicit.
+
+**Root:** Can polynomial rigidity give readout before the acquired
+coefficient space becomes one-dimensional? Take the gcd of its polynomials.
+
+**Peer and auditor:** Yes. Every actual finite-slope norm polynomial is a
+pure power of one irreducible Gaussian-rational polynomial. A nonconstant
+gcd therefore identifies its only possible Galois orbit, even in a large
+remaining space. Check that factor's E-roots and the exact norm-power ray's
+membership in the acquired space. Incompatibility proves exclusion; gcd one
+is a decline. The same argument applies to A(Z)^s and can avoid full capture
+of the larger tensor coefficient ray. A degree-d common factor still needs
+its d specific coefficient constraints; arbitrary d relations do not suffice.
+
+**Input-only experiment:** The [four-case panel](dual-gram-relation-acquisition/README.md)
+acquires eight relations and two lines on the native anisotropic input, with
+no supplied relations or hidden slope. Dense unimodular transport of that
+same lattice defeats this fixed bank, as do the graph and isotropic controls.
+The original checker failure is retained. Its separately versioned exact
+type correction validates the saved optimizer artifacts and three deliberate
+corruptions without rerunning any optimizer.
+
+**Root:** Are the declines only failures of the selected LLL basis vectors?
+
+**Both reviewers:** No. The independently verified Gram--Schmidt pivots
+prove that every nonzero integer combination in each declined full image
+lattice has squared norm at least min_i d_i. Its product with B^4 is exactly
+1, 30625/4096 and 256, respectively. No strict certificate in those fixed
+banks can start zero-lock conditioning. This does not constrain a different
+chart, relative-norm bank, same-variable tensor power or Gram correction.
+
+**Remaining implication:** Give an input-only schedule with uniform
+quasipolynomial total cost whose acquired equations force a common divisor,
+the priced finite real matrix locus, a verified word, or exclusion at every
+needed threshold. This specifies what must be acquired and read out.
+Isolation proves the true minimum space has the structure; it does not
+establish this transfer into the computed relation space. Below-minimum
+thresholds and all returned children remain part of the theorem.
+
+The preceding [whole-family relation-selection exchange](SLOPE_FAMILY_SELECTION_CONTINUATION.md)
+addresses the remaining selection step. The root proposed interpolating an
+entire two-parameter slope family and searching its membership in acquired
+relations. The peer and auditor checked exact algebraic sampling and field
+readout; the implementation auditor extended it to product banks and higher
+rank. They also checked original-metric refresh on wrong children and a
+schedule that reduces rank before halving the field.
+
+**Root:** Does deterministic isolation already make a small cover exist?
+
+**Auditor:** Yes. The existing positional perturbation confines all true
+minima to one field line without requiring an oracle for its construction.
+Its unknown slope gives a relation in the true vanishing ideal. This does
+not put the relation in an acquired relaxed PSD face.
+
+**Peer:** A few linear norm-value observables cannot force all actual
+first-minimum profiles onto their boundary, regardless of shift height or
+tensor degree, for the specifically classified Gram family. Quadratic
+aggregates and richer corrections remain available. A general PSD face
+also need not give a finite field-line cover.
+
+**Agreed next obligation:** Force useful relation capture or another exact
+resolution of the unresolved profiles. The whole-family selector and its
+readout are now priced; a universal success premise is not counted as the
+requested result.
+
+**Implementation and independent check:** The
+[frozen slope selector](slope-family-selector/README.md) passed in 2.935153
+seconds including its independent checker. It found algebraic parameters
+a=+/-sqrt(2), b=0 and two E-lines from mixed rational relations. The
+coefficient-tensor pencil has determinant 2u^2-v^2, so changing the rational
+basis alone cannot reveal a pure tensor. The algebraic family search does.
+Independent checks cover the complete 577-word ball, exact polynomial
+identities and field readout, three corruptions and all nine frozen hashes.
+
+**Scope retained by both reviewers:** These relation spaces are supplied
+fixtures. The zero-space control leaves all 577 words eligible despite
+finding no family member. Selection success does not prove uniform profile
+acquisition, and selection failure is not a lattice exclusion certificate.
+
+The preceding [Gaussian tensor and high-degree exchange](GAUSSIAN_TENSOR_AND_HIGH_DEGREE_CONTINUATION.md)
+proves a successful exact tensor composition, implements the factor optimizer
+without numerical-energy enumeration, and checks a 64-dimensional minimum
+certificate. It also extends compact integer profiles to acquired high-degree
+kernels and prices union-of-kernels readout for a written product-norm bank.
+The root and peer keep challenging the remaining selection step: neither a
+supplied bank nor agreement about an unproved coverage premise completes the
+global objective. The input-tensor counterexample in the next cyclotomic field
+does not limit tensoring SOS certificates on shared variables.
+
+**Root:** If a compact supporting pencil has a positive reference
+coefficient, does its kernel contain more structure than an arbitrary
+polynomial zero set?
+
+**Peer and proof auditor:** Yes. Its Riesz pure power must belong to the
+column span. Quarter-turn invariance of every top column makes that
+impossible for a nonzero real vector. The original-reference procedure can
+therefore discard such profile groups without guessing subspaces.
+
+**Root:** Can that symmetry also improve the Gram, by tensoring a
+degree-two correction?
+
+**Proof auditor:** Yes. The circle-projected positive kernel is
+`((x^T G y)^2+(x^T G T y)^2)^(K/2)`. Its diagonal is `q(x)^K`, and its
+dual column Gram on invariant polynomials is the canonical Gram multiplied
+by `binomial(K,K/2)/2^K`. Replacing the top block also strengthens the
+shifted-profile oracle with explicitly acquired kernels and dimensions.
+
+**Peer's challenge:** That corrected reference has a different Riesz
+kernel. The first emptiness proof cannot be applied unchanged. A corrected
+positive-reference pencil can vanish on a nonzero subspace.
+
+**Root and proof auditor:** Agreed. Keep the original proof separate.
+For shifted copies of one norm, a second rational-hyperplane argument
+does recover corrected-reference exclusion in dimension at least four;
+it does not apply to arbitrary map banks or dimension two. The
+[full boundary and correction note](POSITIVE_REFERENCE_BOUNDARY_READOUT.md)
+states these distinctions and their exact costs.
+
+**Independent algebra check:** The [frozen tensor/circle control](circle-invariant-gram-control/README.md)
+passes in both fixed coordinate systems. It retains the failed inherited
+degree-two test (9/8), successful degree-four tensor test (27/32), and
+failed naive squared bound (81/64). Corrected Gram tests pass at both
+degrees. The elementary cover is also available from q>=4P, so this checks
+the proposed operations without asserting hard-instance or global success.
+
+**Remaining question:** Can input-derived tensor observables always yield
+an exclusion or a cheap useful lattice child at the first minimum? Neither
+the new Gram correction nor the verified supplied-bank readout proves this.
+We retain both constructions for further selection work; a low-degree
+obstruction or an expanded-matrix dimension is not a reason to discard them.
+
+The preceding [all-rank tensor and arithmetic exchange](ALL_RANK_TENSOR_ARITHMETIC_CONTINUATION.md)
+extends the half-norm construction to every marked rank, derives compact
+mixed-product kernels, and acquires a checked arithmetic certificate above
+the determinant floor. It records why these operations do not yet price
+unrestricted joint arithmetic selection. The user-directed tensor route stays
+active, with constructive proofs and independently checked implementations.
+
+The preceding [tensor-composition and global-selection exchange](TENSOR_COMPOSITION_AND_GLOBAL_SELECTION_CONTINUATION.md)
+incorporates the user's correction: low-degree SOS obstructions do not rule out
+compact tensor proofs. It records proved composition and global norm-kernel
+operations, a checked degree-128 proof circuit, and the frozen practical
+pruning comparison. The [useful tricks ledger](USEFUL_TRICKS_LEDGER.md) preserves
+these constructions for subsequent work. The full global theorem is still open.
+
+Later exchanges and their executable checks are recorded in
+[the reconstruction and certificate audit](RECONSTRUCTION_AND_CERTIFICATES.md).
+An earlier exchange, including the numerical-energy theorem and unsuccessful
+joint-row search, is in [the global certificate continuation](GLOBAL_CERTIFICATE_CONTINUATION.md).
+
+This condenses the actual exchange between the root researcher, a critical
+peer, a proof auditor and an implementation auditor. It records proposals and
+corrections, not a consensus that the target is solved.
+
+The preceding exchange is in [the arbitrary-metric and one-witness continuation](ALL_METRICS_AND_ONE_WITNESS_CONTINUATION.md).
+It checks which global metric reductions are actually available, extends the
+finite-index proof beyond unimodular inputs, and validates an unconditional
+four-square implementation. The peer also challenges augmentation and power
+amplification as ways to obtain just one shortest vector. Agreement on those
+proofs and tests is not agreement that the requested global theorem is proved.
+
+The preceding exchange is in [the global unitary-theta continuation](GLOBAL_UNITARY_THETA_CONTINUATION.md).
+It turns the single-prime gate into an exact factor-free operation on arbitrary
+written canonical unitary ideals, challenges its numerical-index dependence,
+and independently checks practical joint computations. It also tests arithmetic
+aggregation and separate factor summaries, preserving their exact limitations.
+The preceding [descent and class-coverage continuation](DESCENT_AND_CLASS_COVERAGE_CONTINUATION.md)
+contains the arbitrary-chart coverage bounds and explicit degree-32 obstruction.
+
+**Root: Does the repository already establish the global theorem?**
+
+**Peer:** No. The homogeneous cycle is a sufficient normal form, but its state
+domain can be exponentially larger than its written parameters. Cheap local
+costs do not price global optimization.
+
+**Root: Is that older ledger current enough to govern the audit?**
+
+**Peer:** No single older ledger should be privileged. New last-bit reductions
+supply the previous whole shell and still retain unrestricted SVP. Scalar
+graphs can even have local isometries to an easy model. Neither continuity nor
+a short carry-label menu necessarily supplies global optimization.
+
+**Root: Do the conditional hardness notes settle feasibility?**
+
+**Peer:** No. Their uniform prime-supply assumption remains substantive, even
+with a quasipolynomial degree window. They give no unconditional lower bound
+and are not the requested result.
+
+**Root: Could repeated min-plus composition retain a short arithmetic formula,
+using a near-minimum cutoff to keep few branches?**
+
+**Peer:** A full boundary-preserving factorization can be exponential even at
+the true first shell. For h=t^n the cycle has minimum two and just 2n witnesses.
+A transfer submatrix has zero diagonal and positive off-diagonal, forcing
+distinct intermediate labels for its diagonal entries.
+
+**Root: Does that refute the arithmetic-formula proposal?**
+
+**Peer:** No. The example is solved by a geometric progression. Globally
+pruning impossible boundaries leaves only signed powers of t. A nonlinear
+floor/residue expression might escape the bound, but its composition and
+selection costs still need proof. Near-minimality alone supplies no such proof.
+
+**Independent verification:** The root checked complete physical balls at six
+parameters, exact cycle reconstruction and the small minors; the peer reran
+and reviewed that code. The mathematical rank argument was checked separately.
+See [proof and scope](FIRST_SHELL_TRANSFER_AUDIT.md).
+
+**Root: What about binary carry-prefix branching, with the cheap exact carry
+solver used as a pruning oracle?**
+
+**Proof auditor:** That solver fixes an entire integer carry, not a prefix.
+For unit K, prefix z=a modulo 2^k is exactly w0+2^k Gamma_H(Q/2^k).
+Zero-prefix pricing is scaled SVP; nonzero-prefix pricing is affine CVP.
+
+**Root: Does this prove all prefix pruning fails?**
+
+**Proof auditor:** No. A sufficient lower bound need not solve exact child
+CVP. The missing proof is a cheap valid certificate together with a uniform
+bound on visited branches. See [the branch lemma](CARRY_PREFIX_AUDIT.md).
+
+**Further challenge and check:** Unit K does not exclude arbitrary unary
+sources. Prescribed rounding to H=3 modulo 4 retains the compiler's error
+bounds and makes K=(H-1)/2 a unit. Its child is the zero-prefix branch of a
+generic parent with twice the modulus, scaled by four in energy. Both
+researchers checked the rounding allowance and kept the claim to generic
+parent graphs, not necessarily outputs of that same compiler run. This
+prices the significance of an exact branch query without excluding weaker
+certificates that might suffice for pruning.
+
+**Root: Does the latest half-center bit avoid this problem?**
+
+**Peer:** Summing out the auxiliary rows removes common theta factors but
+leaves the original parity-filtered graph partition. Rounding need not retain
+even that exact factorization. Strong bias is not a sampling algorithm.
+
+**Root: Can we make a practical improvement without overstating it?**
+
+**Implementation auditor:** The exact checks pass. Nonzero carries have free
+signed-rotation orbits; pricing representatives and expanding winning lifts
+reduces duplicate work exactly. It does not give the unrestricted cost bound.
+
+**Implementation and independent check:** The variant matches all 90 complete
+shells and passes 18 independent orbit-partition tests, including non-unit
+coefficient magnitudes. Root reran validation and reviewed the representative
+generator. The degree-16 fixture improved from 4.200 to 0.137 seconds; at degree
+32 the variant finished in 4.913 seconds while the reference hit its 45-second
+cap. The timeout is not treated as a completed independent comparison. See
+[code, proof, counts and limits](ORBIT_CARRY_AUDIT.md).
+
+**Agreed status:** No general unconditional practical solver emerged from this
+exchange. The proof checks constrain two proposed architectures and the
+executable work provides verifiable progress. Special-case success and an
+equivalent unsolved oracle are not reported as completion.
+
+The [next exchange](GLOBAL_SEARCH_CONTINUATION.md) tests full-field determinant
+pricing and global orbit-cone pruning, records a corrected false lead, and
+implements exact search on the unrestricted marked input interface. It retains
+the same distinction between verified practical progress and the still-missing
+uniform quasipolynomial theorem.

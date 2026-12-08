@@ -1,0 +1,999 @@
+# Audit toward unrestricted, unconditional, practical dyadic SVP
+
+**The requested global result has not been established.** Conditional results,
+promised-family algorithms and new equivalent oracle problems do not count as
+completion. This audit checks that boundary, tests proposed approaches and
+improves a concrete implementation without claiming a general solver.
+
+The [affine-interface support solver](AFFINE_INTERFACE_SUPPORT_READOUT.md)
+acquires exact binary affine hulls with actual satisfying witnesses directly
+from an AND/OR DAG. At an AND, retain the whole affine context U and
+condition on (W_left+U) intersect (W_right+U). Independent child features
+then glue by linear elimination; OR alternatives may overlap. If kappa is
+the maximum context dimension, the discovered-context cost is
+(s+2)^{O(kappa+1)} poly(N). Dense physical overlap can have kappa zero.
+Marked height compression followed by ordinary LLL supplies a complete
+O(D^2)-bit signed coordinate box. Its energy-only verifier needs neither a
+quantum source nor range, image or nonzero gates: actual hull witnesses
+detect a word distinct from zero. Completed threshold queries give exact
+SVP and all valid marking-stable parity cuts. Compression precedes the
+s-dependent exponent, keeping the original bit exponent fixed. No uniform
+small-kappa bound, practical execution, or global QP theorem is claimed.
+
+The [rotational shell-kernel audit](ROTATIONAL_SHELL_KERNEL_LIMIT.md)
+checks a proposed tensor lift into the published norm-one solver. The
+integer shell-interpolation polynomial is indefinite already on two
+actual words in a free unary lattice. Any replacement that is positive
+on the whole real sphere, depends only on the angle, and orthogonalizes
+angle 1/2 requires exponential explicit feature rank. That angle occurs
+on a rank-one dyadic norm-six shell. The result concerns this universal
+rotational lift; input-dependent, J-equivariant and implicit tensor
+constructions remain open. The published positive tensor blocks give a
+shell Gram lower bound, not an acquired integral norm-one instance.
+
+The [physical-variable acceptance compiler](PHYSICAL_VARIABLE_ACCEPTANCE_COMPILER.md)
+constructs an exact joint readout directly from the Boolean verifier.
+Condition on physical variables shared at multiplication gates and cache
+(gate, restriction). If kappa bounds the distinct shared variables along
+any path, compilation costs s*(N+2)^{O(kappa+1)}. Its multilinear output
+gives exact prefix counts by modular half-point evaluation, without a
+native equivalence oracle or tensor-rank promise. On the acquired grid,
+N=O(D log D); threshold bits remain external parameters, preserving a
+fixed polynomial exponent on original input height. Validated source data
+and completed compilation give an exact minimum. Source failure and
+budget overflow are explicit; no uniformly small kappa is proved.
+
+The [exact projected-image construction](EXACT_PROJECTED_IMAGE_CERTIFICATES.md)
+removes polynomial-certificate search from every short integral measurement
+space in the general real/conjugated interface. HNF and nearest-plane
+completion give a complete dual generating frame in polynomial bit time.
+For d real measurements of normalized width W, the resulting SOS has
+degree O(sqrt(d)*max(1,W)), cap supremum below 1/64, and real zeros exactly
+the actual image-lattice points inside the projected ellipsoid. The
+unpowered coordinate equations plus that SOS form a split radical ideal.
+All polylogarithmic subsets of the acquired short frame and their exact
+tables are available at quasipolynomial total cost. Original integer-fiber
+energy and a uniform bound for joining the tables remain unresolved.
+The same construction handles written affine sections by centering each
+dual reading at a nearby integer; large affine origins affect bit length,
+not the numerical degree or local table width.
+The same estimate yields a [global common-width refinement](ADAPTIVE_INTERVAL_FRAME_DEGREE.md):
+degree O(N^(7/2)) and direct orbit circuit O(N^(11/2)), retaining exact
+membership, invariance and radicality without an extra logarithmic power.
+
+The [orbit-closed local-energy audit](ORBIT_CLOSED_LOCAL_ENERGY_JOIN_LIMIT.md)
+tests a stronger proposed join. On a canonical free unary source, a full
+unimodular orbit frame has an all-ones label whose EVERY at-most-d subset
+has an actual integer lift of energy at most 2 ceil(d/2), but whose unique
+full lift has energy n. These exact local tables can themselves be
+acquired in n^{O(d)} work. The cap is above the true minimum, and this
+does not obstruct global pruning: an explicit bond-four tensor reads the
+minimum shell, while a small carry state solves the full displayed cap.
+Thus orbit closure and exact marginal energies still need a valid joint
+energy calculation; compact full-support tensors provide that repair here.
+
+The [metric/acceptance width audit](INVARIANT_METRIC_AND_ACCEPTANCE_WIDTH.md)
+gives polynomial-bit free unary inputs with raw cross rank at least
+floor(n/12) on EVERY balanced coefficient cut, with probability at least
+47/48 under its explicit sampler. Every sample nevertheless has a proved
+signed-axis minimum shell and an acquired bond-two acceptance tensor.
+The same energy inequality bounds the existing filtered Gram tables by
+2|S|+1 keys, hence O(n^3) pairs. Raw metric rank and live optimization
+width must be distinguished. After singleton isolation, acceptance rank
+one is automatic; acquiring its entries remains the substantive operation.
+
+The [scalar norm-one scaling audit](SCALAR_ENERGY_NORM_ONE_COVER.md)
+keeps both versions of that reduction explicit. A marking-preserving
+integral scaling by 1/m containing an energy-m word requires its whole
+rotation orbit to be orthogonal. Dropping the marking repairs existence:
+the published norm-one algorithm accepts every ordinary integral Gram.
+On a constant-entry free unary family with minimum nine, a full locally
+eligible residue cover needs at least 3^(n/2-1)+1 sublattices, while TWO
+input-written sublattices cover the actual minima. This separates local
+cover size from useful global selection and leaves compact unions open.
+
+The [lacunary-parameter readout](LACUNARY_PARAMETER_READOUT.md) uses
+low-degree sparse factors to handle additive formulas with enormous
+binary exponents. For one scalar parameter of degree <=d, intersect
+factor keys across all bounded original readings. Exact image readout
+costs polynomial sparse-input size, U and d. A repeated parameter in
+a standard degree-d subfield costs (2U+1)^{O(d)} times a fixed polynomial
+in written bits. Several parameters can be joined when each has a supplied
+sparse univariate bounded reading: their finite algebra has dimension
+at most d^k, and quotient refinements preserve this total dimension bound.
+Height-independent factor counts retain a fixed original-bit exponent.
+For polylogarithmic k,d this prices a further class of sparse tensor
+corrections. Uniform minimum-containing acquisition remains unproved;
+no executable solver is claimed by this analytic addition.
+The composition audit sharpens that obligation: bounded integer pins
+already exist for all D source readings, but their factor-key product
+is exponential. One fixed sparse-window branch can retain 3^(n-2)
+capped words, so its all-cap coverage cannot be losslessly transferred
+to a quasipolynomial explicit list. A minimum-preserving restriction or
+compact joint optimization is still needed. Dyadic powering alone also
+does not force relative minimum coordinates into a small subfield.
+
+The [primal-frame tensor normalization](PRIMAL_FRAME_TENSOR_NORMALIZATION.md)
+removes arbitrary short-dual-frame encoding from the tensor search.
+Acquire full greedy primal and dual orbit frames. Each additive index is
+at most I0=(11D)^D D^(D/2). The transition determinant and every nonzero
+capped Cramer numerator therefore have absolute field norm at most
+I0^2=(121D^3)^D, even when their coefficients have large input height.
+One public prime p=3 mod 8 above (121D^3)^(2r), of size D^{O(r)}, makes
+all relative coordinates defined and every nonzero coordinate a unit
+at both residue fields. Decode relative power tags, restore the original
+bounded readings, and check the original word. No gap cut or coefficient
+height enumeration is required. The known incumbent always has rank-one
+relative tags; a guaranteed improvement or minimum is not inferred.
+
+The [short-frame coverage audit](SHORT_FRAME_TENSOR_COVERAGE_LIMIT.md)
+shows why more than source shortness is needed. On the canonical unary
+coefficient lattice, some legal short frames miss every minimum in the
+entire scheduled power/order bank, even with full dual generation.
+The same count applies to legal short primal anchors after normalization.
+It does not describe the actual randomized preparation's distribution.
+The exhibited family has the explicit additive repair b-zeta*a=1;
+input-derived anchor corrections and general tensor methods remain open.
+
+The [all-prime toric compiler](TORIC_CHART_ALL_PRIME_READOUT.md) now
+constructs a covering residue list for every integer point in the affine
+closure of a supplied scalar monomial family. If its exponent matrix has
+ordinary rank q and N output coordinates, the cost is
+(1+Np)^{O(q)} times a fixed polynomial in written bits, at EVERY prime p.
+Valuation faces and saturated residue tori handle arbitrary written
+heights, binary exponents, unknown parameter poles, and zero-coordinate
+boundary points. No separate zero-support search is needed. Composing
+with the original-frame decoder covers the entire supplied family through
+the physical cap. The scalar-rank and family-acquisition bounds needed to
+cover one minimum on every input remain unproved.
+
+The [all-prime tensor-rank readout](ALL_PRIME_TENSOR_RANK_READOUT.md)
+also handles sums of separable products and arbitrary tensor-train cores
+when the FINAL integral powered coefficient tensor has unfolding ranks
+at most b. Vanishing integer minors preserve those ranks at every prime,
+even when the characteristic-zero factors have poles or cancel. Enumerate
+all finite-field cores in p^{O(b^2 log N)} work, then use the exact
+original-frame power decoder. No correct core decomposition is supplied.
+For fixed a, the input-derived schedule tries b=ceil(log_2(2D))^a,
+every 0<=h<2^b, every bit-position permutation, and all pivots, at
+quasipolynomial total cost with a fixed original-bit exponent. It recovers
+the entire cap portion satisfying one of those modular rank bounds.
+The existence of a minimum in that portion on every input is still
+unproved; low rank before powering does not establish low rank afterward.
+
+The [modular power decoder](ORIGINAL_FRAME_MODULAR_POWER_READOUT.md)
+now handles e=2^h with h supplied in binary. An input-acquired prime
+p=3 mod 8 above (nU)^2 splits the residue ring into two fields; every
+nonzero original capped reading is a unit in both. Their two-primary
+subgroups have order 2n, so a supplied common-pivot tuple has at most
+4n^2 preimages, independent of numerical e. Centered lifting and the
+original inverse frame verify every word. Prime setup is polynomial in
+dimension for U<=121D^3; per-tuple decoding is polynomial in written
+bits and log(h+1). The finite-field circuit-prefix algorithm below
+prices a supplied modular chart by its actual formal rank, without
+monomial expansion. Uniform minimum-containing modular-chart acquisition
+is still unproved; characteristic-zero coverage cannot be reduced for free.
+Its polynomial root-branch composition now searches the original alphabet
+[-U,U] directly, with polynomial written circuit size and at most 4n^2
+branches. It charges the formal prefix ranks of the COMPOSED reading
+charts. Field inversion is evaluated as c^(Q-2) on actual field points;
+no generic inversion over a PIT extension is assumed. This removes
+numerical p from the enumerated alphabet, not from possible rank growth.
+
+The [circuit prefix-rank readout](CIRCUIT_PREFIX_RANK_READOUT.md) replaces
+monomial expansion by modular polynomial-identity tests. Its cost is
+polynomial in the written chart circuits, numerical alphabets, a formal
+prefix-rank cap R, and the confidence parameter, with a fixed bit exponent.
+A Lagrange identity proves that final rank bounds every prefix rank.
+Returned original words and rank-overflow witnesses are always sound;
+list coverage and optimality have a stated Monte Carlo error. Exponential
+formal degree alone therefore need not force expansion. No uniform bound
+on R for the original image-and-energy problem is established, and ordinary
+identity testing does not supply rank modulo those constraints.
+The same formal-rank algorithm works over a supplied prime field using
+an explicitly acquired extension field for identity tests.
+
+The [original-frame power readout](ORIGINAL_FRAME_POWER_READOUT.md)
+now decodes supplied polynomial-power charts in arbitrary invariant metrics
+and nonfree modules. Original short integral readings have width U<=121D^3;
+degree-e products have width U_e=n^(e-1)U^e. A nonzero pivot uses only D
+scalar endpoint labels. For k shared rational scalar parameters and degree
+Delta', the prefix basis has size at most binomial(k+2D U_e Delta',k).
+Polylogarithmic e and k and quasipolynomial chart size and degree therefore
+permit quasipolynomial readout with a fixed original-bit exponent. This
+extends the existing two-pencil square endpoint beyond native metrics,
+while retaining its supplied-guide and unit-image obligations. Uniformly
+acquiring an affordable chart family containing a minimum is still open.
+
+The [signed multiplier supplier](SIGNED_MULTIPLIER_IDEAL_COMPRESSION.md)
+prices arbitrary signed repetitions of explicitly written field factors,
+including overlapping prime supports, with an optional circular-unit
+factor. A factor-free ideal matrix has rank q; its integer kernel supplies
+a computable subgroup H of units modulo circular units. The total cost is
+(O(n log n))^q |H| exp(O(log^10(2n))) poly(beta), with a fixed exponent
+on original bits. Full column rank gives |H|=1, as does a kernel consisting
+of circular units. The pure-product full-column-rank version omits the
+circular-search factor. Actual ideal norms sharpen the branching factor
+to a minimum product of per-row budgets; zero-budget rows impose exact
+constraints without branching. The prior unit-coordinate exponent tradeoff
+replaces |H| exp(O(log^10(2n))) by
+|eH| n^{O(e^2 log^9(2n))}; the numerical e is charged. A small subgroup
+exponent can therefore suffice even when its order is large. A
+determinant-based cap contains all minima of
+the named field line and requires no quantum approximation call.
+Huge exponents stay in binary; modular evaluation reconstructs the
+original bounded word without expanding cancelling intermediate powers.
+This composes prior divisor pivots, compact log/CRT arithmetic and
+circular recovery. It does not uniformly bound the unit price or acquire
+a minimum-bearing list on every input. It is a broader priced operation
+for the full-support product route, not a global exact-SVP theorem.
+Short full module generators alone do not imply multiplicative coverage:
+the checked coprime pair a=1+A*zeta, b=1+zeta+A*zeta^2 can miss the entire
+cap under signed ratios and all units. Its additive repair b-zeta*a=1
+shows why additive renewal remains available; this is no tensor lower bound.
+
+The [cofactor-monotone renewal audit](COFACTOR_MONOTONE_RENEWAL_LIMIT.md)
+also shows that cofactor norm cannot serve as a universally nonincreasing
+potential. In every dyadic degree n>=16, a full best-unit orbit basis can
+have index one and energy arbitrarily close to the minimum, while EVERY
+minimum has cofactor index at least 2^(n/16). This composes a saved
+degree-16 nonunit minimum with rational metric walls and orthogonal
+extension. A fixed 16-dimensional stride section solves this particular
+family, so the result constrains the monotonicity rule, not general tensor
+or additive search.
+
+The precise gap already has a global starting point:
+[relevant-vector closure](../../RELEVANT_AGREEMENT_CLOSURE.md) reaches a
+minimum from an input-acquired generating pool, and its prepared geometry
+gives a successful relevant-word derivation with at most
+2^{O(r)}(16D)^{4r}D^{O(1)} gates. Existence and global coverage are proved.
+The [explicit-rank endpoint search](../../AGREEMENT_DERIVATIONS.md#explicit-dependence-on-the-module-rank)
+costs D^{O(r(t+1)^2)} poly(beta) for t<=n total operations, or
+D^{O(k^3+rk^2+r+1)} poly(beta) for history-wide E-span dimension k,
+where [E:Q]=4, with the starting-menu factors charged separately.
+These processors remain quasipolynomial when r and t, or r and k,
+are polylogarithmic. A uniform polylogarithmic bound on either history
+quantity for ONE minimum-reaching derivation would finish this route.
+Neither is proved.
+The span includes all words and input reads used in the history; it is
+not the original module rank, the endpoint span, or circuit depth.
+Alternatively a tensor computation could handle larger histories within
+the budget, retaining the exact original lattice image, energy and word
+reconstruction. No uniform bound for that evaluation is yet established.
+
+The [saturation-index stabilization](SATURATION_INDEX_STABILIZATION.md)
+now gives a uniform local improvement procedure. For every orbit subset
+P of size j<=s, exact section SVP fixes violations of I_P^2<=j^j with
+relative energy progress at least 1/[s(s^s+1)]. Starting at a polynomial
+approximation, only O(s(s^s+1) log D) updates are possible, and a complete
+terminal scan is quasipolynomial for polylogarithmic s. The optional
+stronger loop certifies local near-optimality in every such section.
+This refines earlier half-cost saturation descent; it does not improve
+the global approximation guarantee. On the coefficient lattice,
+x=1+A*zeta is already exactly optimal in EVERY proper orbit section,
+at energy A^2+1 versus original minimum 1. Existing sparse-binomial
+division, full-generator completion, and a logarithmic-size product for
+its inverse all escape this example. Sparse factors with full expanded
+support remain available.
+
+The [deterministic sparse-window catalogue](DETERMINISTIC_SPARSE_WINDOW_CATALOGUE.md)
+now covers EVERY nonzero word in the original cap after the published
+short-frame acquisition. Enumerate bounded small reading minors, form an
+adjugate impulse, and use the exact packed inverse. This removes the
+Gaussian hitting step and its extra coverage error. The operation composes
+prior minor/adjugate methods with the recent sparse-window decoder.
+
+A deterministic full-dual completion and a bounded gcd certificate also
+recover the intrinsic scale. The gcd of all j-row reading minors is
+I=[U_sat:U]; O(j log D) minors suffice to witness that gcd. Bounded
+Bezout coefficients combine their impulses, with complete all-cap
+coverage for I<=(j c_D^2)^(j/2), or minimum-preserving coverage for the
+smaller filter I<=j^(j/2). This remains quasipolynomial for sparse windows.
+The smaller filter can exclude longer words; no uniform minimum readout
+bound is inferred from it.
+
+Its shared-variable network has quasipolynomial description size: all
+local charts use one original reading array, with no product of menu
+cardinalities needed to write their joint witnesses. This prices the
+representation of compatibility. The unresolved bound concerns contraction
+and readout WITH the original lattice image and energy factors. Symbolic
+adjugates alone make the window equations identities on every source word;
+they do not distinguish a minimum. Exponentially many represented branches
+could still admit a small dynamic program; no general tensor lower bound
+follows.
+
+The [Gaussian sparse-window construction](SPARSE_ORBIT_WINDOW_ACQUISITION.md)
+remains useful for its smaller geometric row bounds and intrinsic scale
+on shortest words. The deterministic gcd refinement matches that scale
+but can have larger receiver rows. The two constructions retain their
+different quantitative strengths.
+
+One sufficient target is the [coded agreement guarantee](../../CODED_PRIMITIVE_DUAL_FRAMES.md):
+at every occupied threshold, acquire lists of total size z agreeing with
+ONE original through-threshold word at b positions, with
+b^2 >= (1+1/Q(d))(d-1)z and z>0. Here Q is dimension-only quasipolynomial;
+the acquisition cost is at most Q(d) beta^C for fixed C, and the success
+probability is at least 1/Q(d). All hypotheses, contractions, interpolation
+and original-word reconstruction must be included. Repetition and threshold
+search would give bounded-error exact SVP. Failed samples would not certify
+emptiness. A different uniformly affordable tensor or integer-fiber selector
+could suffice without satisfying this particular decoding criterion.
+
+The [square-frame refinement](ORBIT_FRAME_STOCHASTIC_ROUNDING.md) improves
+the unconditional preprocessing bound while retaining exactly r orbit
+seeds. Deterministic nearest-plane gives normalized scale below
+8 d^2 Phi_d^2. Certified stochastic rounding gives, at fixed ring rank,
+O(d^(3/2) sqrt(log d) Phi_d^2), with constant expected trials and exact
+rational output checks. Its integer reading-energy counter bound falls
+from O(d^5 Phi_d^4) to O(d^3 log d Phi_d^4). These are proved bounds,
+not benchmark speedups or a global exact-SVP solver.
+
+An explicit-net pessimistic estimator now gives deterministic rounding
+with the same fixed-rank asymptotic counter bound and larger constants:
+sigma sqrt(U)<128d sqrt(nq) Phi_d^2, where
+q=O(log n+r log(r+1)). The net overhead is exp(O(r log(r+1))) with
+fixed-polynomial dependence on original bits. This derandomizes only
+the postprocessing after source quantum acquisition.
+
+The [coded-frame repair](CODED_CAP_PREDICTION_AND_CENTERED_LIFTS.md) is
+also integrated into the root construction. First-frame centering keeps
+its 5/3 specified-coset guarantee. A subsequent short-dual nearest-plane
+step gives cap width at most ell d^(3/2) Phi_d^2/2, preserving the residue
+code and retaining the original full generating bank separately. The
+former shifted banks
+gave completely full real projected-cap windows; their unconditioned
+interval-list certificate cannot pass at an occupied invariant cap for
+field degree at least four. The repaired construction still needs a
+uniform useful prediction bound. No new experiment was performed.
+
+The [small-span composition](SMALL_SPAN_INDEX_AND_FIBER_AUDIT.md) bounds
+every d-dimensional image index by [11N^3(16N)^r]^d after the existing
+minimum-preserving gap cut. Its arithmetic projector has an exact rational
+group-algebra contraction. This also follows for the earlier tight paired
+frames; exact integer-fiber energy and global selection remain unpriced.
+
+The [sparse-leaf comparison](SPARSE_LEAF_TENSOR_FIRST_SHELL.md) constructs
+the canonical first-shell indicator with N one-coordinate leaves and two
+states. The small-support-span bound on the same grid therefore leaves
+full-support sparse products available. Input-only acquisition on arbitrary
+lattices remains open, and packed moments of linear order remain affordable.
+
+The latest [paired-seed composition](SHORT_MODULE_GENERATOR_ACQUISITION.md)
+reuses the existing paired-frame trick on the full original module. It
+acquires at most 2r short module generators of the entire dual, with 2N
+scalar translates and an O(N^5) interval-SOS circuit. The checked success
+bound 1/[12(1+log_2 I)] is independent of r; log I=O(N log N). Exact HNF
+acceptance uses no numerical-index scan. The original operation is credited
+to PRIMITIVE_PAIRED_FRAMES, not presented as a new few-generator theorem.
+
+The [grid/moment adapter](GRID_IMAGE_AND_MOMENT_CONTRACTION.md) retains the
+actual image D Z^N and original dense energy. It contracts pinned mixed
+moments through order t in N^O(t+1) work for the present polynomial-degree
+bank. This is a product-grid contraction, not a lattice/threshold-filtered
+count. The [full-image gluing test](SHORT_FULL_DUAL_FRAME_GLUING.md) verifies
+local image completeness and local quadratic costs before a small-bag
+readout. Uniformly affordable filtered readout remains open.
+
+The [global membership construction](GLOBAL_BOUNDED_DEGREE_MEMBERSHIP_CERTIFICATE.md)
+now ACQUIRES a full generating dual frame with polynomial normalized width,
+using the published approximate-minima theorem on the primal and dual plus
+an exact finite-index completion. Its compact invariant SOS has degree
+484N^4+2 and cuts out exactly the original lattice inside the incumbent
+ball, for every admissible marked module. The joint equation ideal is
+radical and split over Q, with only original integer points. This is
+unconditional certificate acquisition in the source theorem's zero-error
+quantum model; it is not practical quantum execution or exact minimum
+readout. Both independent audits pass. The finite locus can still contain
+exponentially many points. See the [source-scope review](PAPER_BB_DUAL_PREPROCESSING_SCOPE_AUDIT.md)
+and [original interval products](INTEGER_INTERVAL_SPARSE_TENSOR_CERTIFICATES.md).
+
+An [adaptive refinement](ADAPTIVE_INTERVAL_FRAME_DEGREE.md) reuses exact
+nearest-plane completion and chooses individual measurement intervals.
+Its even-power SOS has degree O(N^(7/2) log N), with exact cap membership
+and the same radical presentation using unpowered independent equations.
+This is a proved representation bound, not a measured implementation gain.
+
+The [finite-grid and sketch audit](FINITE_GRID_RADICALITY_AND_SKETCH_READOUT.md)
+separates exact equation compression from JL norm screening. N independent
+interval equations plus one even SOS generate the complete radical ideal.
+By contrast, a linear sketch of the odd residuals into fewer than N real
+outputs necessarily adds nonlattice zeros near the origin. This does not
+restrict JL on declared sparse tensor coefficient spaces, even nonlinear
+SOS aggregation, or projection followed by exact integer-fiber acquisition.
+
+Sparse index selection also gives a positive
+[trace-image refinement](NORMALIZED_ORBIT_TRACE_IMAGE_MODULES.md).
+At Gaussian prime 3, the two strided indices {0,h/2} can retain a nontrivial
+Smith factor invisible to every consecutive window of size at most h/2.
+Normalized traces to the dyadic subfield tower acquire these exact images
+without factoring. After the bounded dyadic correction, ONE t-coordinate
+stride retains every component valuation at all odd Gaussian residue norms
+q<=8t simultaneously; any lost ideal information lies at q=1 modulo 8t.
+Their inverse ideals supply all corrected covectors in
+each selected small subfield line, with a priced exact shortest-covector
+operation. This improves arithmetic selection; a useful quotient metric
+and inexpensive original integer fibers still need proof.
+
+The [fiber-cost distinction](PROJECTED_FIBER_COST_AND_CONDITIONING.md)
+makes the remaining task precise: the least continuous energy of a measured
+point can be smaller than the energy of every original integer lift.
+
+The new [nearest-neighbor run](unary-nearest-neighbor-transfer/README.md)
+closes the saved degree-32 input with **exact squared minimum 8** and an
+original-coordinate word. All 64 contexts and 5,193,757 transitions were
+independently certified. Three original-coordinate controls and four
+corruption checks passed. The outer time was 6.582699 seconds, including
+both compilations and verification; the separate seal took 0.369979 seconds.
+No retry occurred. This is a completed concrete-input result, not the
+requested uniform quasipolynomial quantum algorithm.
+
+Sparse subsets now have a
+[complete arithmetic and support-cover processor](SPARSE_ORBIT_SUBSET_VALUE_AND_READOUT.md).
+At the Gaussian base, [exact small-edge decisions](EXACT_SMALL_ORBIT_EDGE_GATE.md)
+reduce the norm problem to twice the number of factors in real variables,
+including equality. A verified support cover for an independent frame
+gives terminal children of dimension at most 2rt with a priced exact
+solver. Root and auditor have fully reviewed these statements.
+
+Plain sparse products are not a uniform selector: the
+[unitary-ideal bound](GAUSSIAN_LINEAR_PRODUCT_SELECTION_BOUND.md)
+excludes products of polylogarithmically many Gaussian linear factors
+on an actual input family, even with full product divisibility and
+arbitrary powers. Sums remain outside that restriction. The
+[small-measurement joint processor](SMALL_MEASUREMENT_JOINT_TENSOR_PROCESSOR.md)
+acquires their full value module before coefficient selection. For p
+measurements and numerical tensor degree D it uses
+binomial(2p+D,2p) evaluations and (D+1)^O(p) sharp-decision work.
+Thus polynomial degree is affordable on polylogarithmically many
+measurements. For this small-measurement route, uniformly acquiring
+equations with an inexpensive readout is still required; the global interval
+construction above acquires a finite locus but does not price its readout.
+The [fixed four-factor experiment](unary-index-four-orbit-products/README.md)
+completed and independently passed in 3.791 seconds. All 36 offers
+reduced to four distinct rays, and all four exact sharp tests refused;
+no main child was acquired. Its software result remains 3--9.
+
+The provenance audit recovered a separate
+[analytic bound of 7--9](PERTURBED_UNARY_METRIC_BASE_PROVENANCE.md)
+for the same degree-32 input. Its known embedding also yields a
+[nearest-neighbor transfer algorithm](NEAREST_NEIGHBOR_UNITARY_IDEAL_TRANSFER.md):
+one syndrome modulo 193, a seven-digit coordinate alphabet and four
+coset orbits give a complete finite min-plus computation. This next
+operation has now completed as reported above, proving the exact minimum
+eight. Its numerical-index cost is not a global theorem.
+
+The underlying constructive result is an
+[exact sparse orbit-product gate](EXACT_FOUR_BLOCK_ORBIT_PRODUCT_GATE.md),
+with [independent review](ORBIT_PRODUCT_SHARP_GATE_INDEPENDENT_AUDIT.md).
+For arbitrary module rank and invariant metric, a product of h rotated
+trace covectors has an exact sharp norm computable in the original real
+field. Its complete value ideal is the h-th power of the linear image
+ideal for every dyadic block whose lower field contains Q(i). Individual
+rays need no polynomial expansion or interpolation grid. A passing ray
+gives h saturated hyperplanes in one isometry orbit. Covector selection
+and control of the rank-rh-1 child remain unproved; the global goal is open.
+
+The newest [sharp-margin audit](QUADRATIC_POWER_DIRECTION_AUDIT.md)
+closes the previously unresolved degree-eight input analytically: its
+exact squared minimum is **7**. Powers 2,4,8 of all forty saved rows
+were [tested and verified](unary-trace-square-powers/README.md); all 120
+declined. Exact analysis then distinguishes the directions: four of
+the degree-eight rows have a strict sharp margin and a guaranteed passing
+power 256. Their original quadratic forces an axis pair; a four-square
+identity proves both saturated children have minimum 7. The frozen
+UNKNOWN run records remain unchanged. The separately fixed
+[power-256 implementation](unary-certified-power256/README.md) passed
+in 1.203 seconds of new outer time, including independent verification,
+with score 0.0058457558 and EXACT minimum seven. No child enumeration
+or LLL was needed; inherited acquisition costs remain charged.
+The degree-32 input is now solved at eight by the separate transfer run; the
+frozen acquisition/power records retain their original 3..9 interval. A new
+[complete-bank determinant bound](INTRINSIC_TRACE_BANK_DETERMINANT_PREFLIGHT.md)
+excludes EVERY intrinsic quadratic direction at cap eight, including
+all same-variable powers and exact value normalization. It also limits
+the specified two-column dyadic trace-power banks. A
+[separate theorem](FULL_EQUIVARIANT_QUARTIC_DETERMINANT_BOUND.md)
+excludes the full positive three-column quartic bank at this cap,
+including its joint tensor divisor. The proposed
+[native reduction run](unary-native-sharp-gate/README.md) was withdrawn
+before execution. Richer tensor constructions and conditioning remain
+open. The
+[current continuation](POWER_CERTIFICATE_AND_DIVIDED_POWER_CONTINUATION.md)
+also records compact divided-power value acquisition for arbitrary
+nonfree inputs and the precise remaining cost obligation.
+
+The new [exact intrinsic sharp-product theorem](EXACT_INTRINSIC_UNARY_QUADRATIC_SHARP_PRODUCT.md)
+removes the favorable-margin assumption from quadratic norm decision
+on arbitrary invariant unary inputs. The original root symmetry puts
+all selected Takagi values and their product inside E+, so exact
+comparison with the cutoff has polynomial bit cost, including equality.
+It decides eventual pure-power capture for each acquired direction;
+it does not guarantee successful integer coefficient selection.
+
+The latest [scalar-norm and unary-descent continuation](SCALAR_NORM_AND_UNARY_DESCENT_CONTINUATION.md)
+acquires complete scalar-slope norm value modules at every precision.
+For arbitrary nonfree inputs, at most 2e actual value rows and the compact
+embedding coefficient module give the exact global formula `V=S+e*C'`,
+without factoring. A separate intrinsic unary polynomial bank yields at
+most floor(d/2) isometry classes of children from every certified degree-d
+homogeneous relation. A [four-column tensor correction](TENSOR_CORRECTION_OF_SCALAR_SLOPE_MODULES.md)
+then gains a genuine new rho divisor beyond the completely saturated
+linear bank, uniformly at every dyadic relative degree at least four.
+Four actual words certify its full value module, with a deterministic
+nonfree global extension. The [new unary trace-square run](unary-trace-square-acquisition/README.md)
+passed independent verification in 35.211 seconds but retained both
+declines: all forty rows failed, leaving bounds 6..7 and 3..9. Those row
+failures alone did not establish whole-bank impossibility. The later
+power-256 success and degree-32 complete-bank bound above distinguish
+the two cases. Uniform successful equation acquisition remains unproved.
+
+The latest [local coefficient and block continuation](LOCAL_POLYNOMIAL_ACQUISITION_CONTINUATION.md)
+acquires complete joint E-value modules: a degree-K homogeneous binary bank
+needs only K+1 projective evaluations. Its
+[new control](local-before-norm-acquisition/README.md) discovers a non-Gaussian
+line from G/J and certifies minimum 3 in 2.077 seconds, including independent
+checking; the entire isotropic bank decline is retained. Full value
+normalization changes a failing score of 1.327 into a passing score of 0.663.
+The [conjugate-variable extension](COMPLETE_NONHOLOMORPHIC_NORM_RAY_DIVISORS.md)
+acquires complete norm-ray divisors through two value modules over the
+maximal real subfield; only bounded small inert primes need correction.
+The [small Galois block construction](SMALL_GALOIS_BLOCK_VALUE_MODULES.md)
+permits complete saturation and mixing after partial norms, before forming
+the remaining tensor. Both arithmetic extensions pass
+[independent review](NONHOLOMORPHIC_AND_GALOIS_BLOCK_VALUE_AUDIT.md).
+The [geometric audit](Q_ORDERING_GEOMETRIC_SELECTION_AUDIT.md) precisely
+limits the single homogeneous E-norm whole-ball test; it does not exclude
+these broader operations. A [four-block fifth-power construction](FOUR_BLOCK_ESCAPE_OF_HOMOGENEOUS_RAY_LIMIT.md)
+now passes on the very family used in that restriction, with fifteen
+partial-norm columns and four explicit proper children. Uniform successful acquisition and readout
+within the global QP budget remain unproved.
+
+The preceding [sparse projective continuation](SPARSE_PROJECTIVE_TENSOR_CONTINUATION.md)
+combines a small exact residue catalog, convex tensor-weight acquisition
+and two independently checked practical controls. Its
+[projective residue tree](PROJECTIVE_TRIE_PRODUCT_VALUE_DIVISORS.md)
+replaces exponential residue catalogs by O(t) witnesses for products of
+t binary linear forms. One catalog handles every nonnegative multiplicity
+vector. Its [global composition](GLOBAL_BINARY_PRODUCT_VALUE_DIVISORS.md)
+acquires the complete product value divisor in polynomial time, including
+nonfree rank-two modules and all primes, with factored output for large
+weights. A separate [uniform tensor cover](UNIFORM_GAUSSIAN_BINARY_TENSOR_COVER.md)
+works for every Gaussian-constant binary metric at every conductor, using
+at most 24 factors and degree 768. That subclass was already solvable;
+varying E-valued metrics still require a uniform capture theorem.
+The [convex weight algorithm](CONVEX_BINARY_PRODUCT_WEIGHT_ACQUISITION.md)
+acquires tensor multiplicities on a fixed dictionary with a prescribed
+negative margin, without enumerating weights. The new local catalog
+implementation passes ten cases and forty weighted queries in 3.131
+seconds, including universal domination checks at 37,728 projective points.
+The [polynomial extension](BINARY_HOMOGENEOUS_POLYNOMIAL_VALUE_DIVISORS.md)
+also acquires full global normalization of any written binary homogeneous
+local polynomial, including sums with new directions, using an O(K)-node
+residual-multiplicity tree and the nonfree module's coefficient ideal.
+Numerical degree K and expanded coefficient heights are charged.
+
+The preceding [higher-precision and global continuation](HIGH_PRECISION_AND_GLOBAL_JET_CONTINUATION.md)
+extends normalized norm-jet acquisition modulo 2^a with support degree
+`2R+[2(a-1)+v](log_2(e)+1)`, independent of multiplicities. Its explicit
+2^a extraction cost prices polylogarithmic precision. A different unit-action
+method acquires complete value modules at ALL precisions for bounded
+trace products and coordinate norm characters. Combining it with the
+unramified algorithm gives complete GLOBAL saturation of low-index
+coordinate-jet banks, including nonfree modules. Numerical degree remains
+charged; accepted normalizations are exact and capped randomized/quantum
+suppliers may decline. Uniform successful-certificate coverage is unproved.
+
+The new [sparse-divisor compiler](joint-divisor-geometry-compiler/README.md)
+acquires eight useful triples among twenty candidates and tensors two
+complementary value divisions. This changes failing raw bounds into
+passing bounds on two recognized inputs, with exact minimum 2^65 and
+complete original-coordinate line readout. The single independently
+checked run takes 1.154 seconds; two other inputs remain UNKNOWN.
+This is a complete arithmetic-to-geometry control for an existing family,
+not a global successful-bank theorem.
+
+The preceding [second-layer continuation](SPARSE_NORM_JET_SECOND_LAYER_CONTINUATION.md)
+extends sparse acquisition to polynomial tensor parameters and precision
+rho^2. Products of v known-normalized coefficients on a common rank-R
+source have Boolean degree at most 2R+v(log_2(e)+1), independent of
+multiplicities. This acquires one NEW joint division by rho and its
+residue; further iterations and global certificate coverage remain open.
+Binary carries charge numerical parameter degree, without expanding weights.
+
+The preceding [sparse norm-coefficient and exact-readout continuation](SPARSE_NORM_JETS_AND_EXACT_READOUT_CONTINUATION.md)
+proves a uniform low-support residue bound after specified trace divisions:
+products of v normalized norm coefficients on rank R have Boolean degree
+at most R+v(log_2(e)+1), independently of their multiplicities. This gives
+exact first-layer acquisition and a proved sampling-mass guarantee. A
+separate Monte Carlo construction acquires the complete physical coefficient
+module without tensor expansion. Unrestricted further joint divisions and
+uniform successful-certificate coverage remain open.
+The new independently checked original-Gram search proves **minimum 44**
+for the remaining input in 35.232 seconds, with 790,092 replayed nodes.
+The [composed finite portfolio](EIGHT_CASE_PORTFOLIO.md) is now **eight of
+eight exact**, with every original input bound to its saved certificate. This final
+fallback is exponential enumeration; no global QP result or quantum
+execution is claimed.
+
+The preceding [ramified sparse-tensor continuation](RAMIFIED_SPARSE_TENSOR_CONTINUATION.md)
+gives complete first-two-layer congruences for linear norm banks with
+generators supported on at most R+1 columns. It also
+acquires complete dyadic joint modules at fixed precision using small
+Boolean supports, with a weighted-product cutoff independent of
+multiplicity. Exact local images give complete corrections at every
+precision for two shared norm coordinates. Combined with the new global
+odd-prime normalization and its
+[conjugate extension](ODD_NONHOLOMORPHIC_NORM_VALUE_SATURATION.md), this
+saturates two-coordinate banks including conjugate features.
+An acquired multiplicative-order unit stratum also admits complete
+joint saturation with polynomial dependence on precision.
+General high-precision joint banks and uniform useful-certificate coverage
+remain open. The full-cap implicit-graph run passes checking in 8.371
+seconds and preserved **34 <= minimum <= 45**; its surviving cyclic fiber
+then still needed exact length/energy readout. That checkpoint had seven
+of eight exact inputs. The later original-Gram fallback above resolves
+the eighth; the earlier UNKNOWN record remains unchanged.
+
+The preceding [prime-power sparse-tensor continuation](SPARSE_PRIME_POWER_TENSOR_CONTINUATION.md)
+acquires complete norm-bank value modules at every unramified prime and
+every output precision. Logarithmically many input digits and exact carry
+contractions keep the cost quasipolynomial, with polynomial dependence on
+original coefficient height. Complete scalar dyadic norm-set corrections
+are also priced; the growing ramified joint module and uniform successful
+certificate coverage remain open. The signed-component run excludes energy
+33 in 11.333 seconds, giving **34 <= minimum <= 45** for the remaining case.
+The portfolio remains seven of eight exact; no quantum circuit was run.
+
+The preceding [sparse carry and residue-span continuation](SPARSE_CARRY_AND_RESIDUE_SPAN_CONTINUATION.md)
+acquires exact first-residue value spans of sparse norm banks by finite
+carry-state tensor contractions. Its cost is polynomial in extension degree
+and bank size, times (k+1)^O(R), without enumerating the extension field.
+This strengthened arithmetic normalization of combinations; the new result
+above now resolves all its unramified higher valuation layers.
+The operation includes individually primitive-normalized product rays through
+priced local valuation tables and CRT calibration. Its separate finite-field
+control passes all 187 oracle points in eight cases in 0.395 seconds; the
+calibration and full-saturation acceptance criterion are proved, not executed.
+A separate optimal signed-carry supplier contracts very long empty orbit
+intervals, with physical height checks keeping its scope explicit.
+The new fixed sparse-closure batch passes independent checking in 11.013
+seconds and raises the remaining benchmark interval to **33 <= minimum <= 45**.
+The portfolio remains seven of eight exact; no quantum circuit was run.
+
+The preceding [small-defect class inversion continuation](SMALL_DEFECT_CLASS_INVERSION_CONTINUATION.md)
+gives a bounded-error quantum acquisition of sparse class multiplicity
+deviations, including noninjective boxes, followed by priced target readout.
+Its classical supplied-hole control passes all 270 targets in eight groups.
+The one-hole physical regime is already raw-small by rigidity and height;
+no uniform variance or general target-coverage theorem is claimed. The
+separately sealed Bellman experiment improves the remaining coupled graph
+to **28 <= minimum <= 45** in 16.775 seconds including independent replay
+of all 19.9 million potential values. A separate 1.176-second same-state
+cover scan raises the lower bound to 30; complete sparse-anchor closure
+then excludes energy 30 in another 1.929 seconds, giving its recorded interval
+**31 <= minimum <= 45** before the newer batch above.
+
+The preceding [sparse class pins and modular readout continuation](SPARSE_CLASS_PINS_AND_MODULAR_READOUT.md)
+proves a quasipolynomial family of sparse allocation-coordinate guesses
+whose slices are injective in each ideal class. The prescribed-class inverse
+is still required. Its independently checked coupled-graph diagnosis rules
+out the old orthogonal-pair model at the current threshold and acquires an
+exact recurrence; a six-slot representation preserves its negacyclic closure.
+The new mod-four support/sign compiler certifies the dense degree-8 graph's
+minimum 6 in 0.794 seconds including independent checking. The separately
+verified portfolio now covers seven of eight original inputs; the degree-16
+coupled graph and unrestricted goal remain unresolved.
+
+The preceding [sparse profile rigidity continuation](SPARSE_PROFILE_RIGIDITY_CONTINUATION.md)
+recovers the existing correlation-sparsity and Fourier-list results, connects
+them to exact moment compression, and rechecks rank-one profile realization
+by split-prime ideal allocations; the resulting raw-allocation
+fixed-cap bound is subexponential, not quasipolynomial. Three new independently
+checked runs repair the chart miss, the nonfree unary stop and direct-sum readout.
+Their composed certificates resolve six of the eight preceding parent
+inputs while preserving every original UNKNOWN record. All costs and the
+remaining general-energy and realization obligations are explicit. Complete
+profile selection at polylogarithmic energy was already priced by the
+repository's Fourier-atom list; it must not be counted as a new unresolved step.
+The [structured-block note](POSITIVE_PROFILE_SUPPORT_LOWER_BOUND.md) preserves
+sparse representations even for dense coefficients. The
+[allocation-relation composition](FOURIER_ALLOCATION_RELATION_LIST.md)
+prices all homogeneous class changes at polylogarithmic energy, leaving the
+specific target-class selection explicit.
+
+The preceding [sparse power acquisition continuation](SPARSE_POWER_ACQUISITION_CONTINUATION.md)
+prices normalization by distinct factors even at large multiplicities,
+and exact integer coefficient search using recomputed tensor powers.
+The powered norm is convex on each sparse coefficient support and
+approximates its best continuous pointwise certificate. The weighted
+normalization control passes 306 comparisons in 0.1290 seconds; a separate
+complete coefficient search passes in 1.0498 seconds and acquires a relation
+after squaring where the original norm finds none. The general convex
+integer optimizer is proved, not benchmarked. A uniform guarantee of
+successful supports and useful loci for arbitrary inputs remains open.
+The [global-ball version](GLOBAL_BALL_NONHOLOMORPHIC_POWER_ACQUISITION.md)
+also covers sparse mixtures of represented real polynomials, including
+conjugate variables and unequal degrees. Exact moment contraction avoids
+the full ambient tensor; arithmetic normalizers and useful zero-set
+readout remain separately required.
+Its [four-case exact control](ball-moment-kernel-control/README.md) passes
+in 0.186 seconds: a supplied real polynomial's bound changes from
+273/160 to 8019/20480 after recomputing its square. This exercises the
+moment operation, not arbitrary-bank discovery.
+The [trace/norm extension](TRACE_NORM_BALL_POWER_ACQUISITION.md) includes
+integer energy and other trace observables without a separate coefficient
+for every embedding. Its integer-valued energy bank is acquired directly
+from the Gram; its sharp boundary limitation is also proved.
+The subsequent [rank-two product processor](arithmetic-rounded-products/README.md)
+passes independent checking in 33.22 seconds, with three exact minima and
+five preserved UNKNOWN outcomes. It exercises fractional image normalization
+on nonfree modules, while retaining both a chart-selection miss and an
+unresolved unary child. No pair in that fixed panel passes.
+
+The preceding [sparse tensor and RANSAC continuation](SPARSE_TENSOR_RANSAC_CONTINUATION.md)
+prices complete small-support coefficient search and recursive tensor-JL
+screening without ambient expansion. After isolation, true coefficient
+relations already have two-sparse generators; the remaining assertion is
+their uniform certificate strength after affordable tensoring and conditioning.
+Exact mixed-product value-ideal normalization and whole-locus RANSAC
+consensus are proved operations. The distinct mixed-quartic panel passes
+in 23.735 seconds including independent checking: both anisotropic inputs
+yield Gaussian rank five and a line cover; graph and isotropic controls
+still decline with exact bank floors 625/512 and 32. The run exercises
+empty-locus consensus and infinity readout, not nonempty algebraic fitting.
+The [six-factor mixed-SOS repair](MIXED_SIX_FACTOR_ISOLATED_LINE_REPAIR.md)
+also proves a strict (8/27)^m certificate and exact line readout for a
+growing-conductor family where every pure power of one correct relation
+fails. Its 30 exact symbolic checks pass. This is a constructive family
+result; the global arbitrary-input theorem remains open.
+The subsequent [energy-rounded sparse-pair repair](ENERGY_ROUNDED_MIXED_PAIR_GRAPH_REPAIR.md)
+resolves the formerly declining graph: its even energy grid makes cap five
+equivalent to four, where the corrected mixed product has score 1/2.
+Both saturated child lines have minimum eight, and an input-derived word
+has energy six. This certifies minimum six while preserving all old failures.
+
+The preceding [normalization and rigidity continuation](NORMALIZATION_AND_RIGIDITY_CONTINUATION.md)
+repairs the exhibited coordinate defect by ordinary metric LLL. Its distinct
+input-only panel passes in 42.911 seconds including independent checking:
+both anisotropic presentations yield eight absolute relations and one
+Gaussian-bank field line; graph and isotropic controls still decline.
+Exact full-bank floors and every old result are retained. The continuation
+also prices mixed-tensor corrections, proved coefficient divisions, full
+integer-valued polynomial-image acquisition when affordable, finite readout
+from few quadratic equations, and nearly optimal local product bounds.
+These strengthen acquisition and readout without a global success theorem.
+
+The preceding [polynomial-relation acquisition continuation](POLYNOMIAL_RELATION_ACQUISITION_CONTINUATION.md)
+uses a stronger product reference, exact integer-polynomial lattice reduction
+and conditioned quotient reduction to acquire equations from the input.
+Its norm-matrix rigidity theorem describes the true isolated-line relation
+space exactly and prices finite line recovery from a small acquired matrix
+space. Keeping the Gaussian relative norm halves the degree; the gcd of its
+surviving coefficient space can recover a line orbit without full relation
+capture, including after tensor powers. Shared-variable identities remain
+available in the shifted extension. Uniform threshold coverage, including
+thresholds below the minimum, remains unproved.
+
+The [new input-only acquisition panel](dual-gram-relation-acquisition/README.md)
+recovers eight relations and two lines on the native anisotropic input.
+Three controls decline; exact Gram--Schmidt bounds rule out every strict
+certificate in their fixed image lattices, including a transported copy of
+the successful lattice. The original 43.847-second execution retains its
+checker FAIL. A separately frozen verifier fixes an integer-to-float type
+boundary and passes all four saved cases and three corruptions in another
+20.878 seconds, without rerunning the optimizer. These are finite operations,
+not a global solver or a quantum execution.
+
+The preceding [whole-family selection continuation](SLOPE_FAMILY_SELECTION_CONTINUATION.md)
+prices a search over all lower-field slope parameters inside an acquired
+equation space. Algebraic samples give exact exclusions or actual lattice
+children; the product/higher-rank extension includes coefficient descent,
+all-child height refresh and bounded-rank scheduling. Existing deterministic
+isolation proves that a suitable relation exists for the true minimum set.
+Getting it into an affordable compact profile's equation space remains
+unproved. The audit also classifies a restricted linear-value profile family
+to identify why larger shifts alone do not force the needed boundary.
+
+Its [frozen selector control](slope-family-selector/README.md) recovers two
+field lines from mixed rational relations in 2.935 seconds, including an
+independent checker. Algebraic selection succeeds even though no nonzero
+rational relation combination is a pure tensor. All 577 words in the small
+reference ball, three corruption controls and nine frozen hashes are checked.
+The relation space is supplied; acquiring such useful relations uniformly
+from arbitrary lattice inputs remains the gap.
+
+The preceding [Gaussian tensor and high-degree continuation](GAUSSIAN_TENSOR_AND_HIGH_DEGREE_CONTINUATION.md)
+proves exact minimum multiplicativity for a binary Gaussian factor and an
+arbitrary Gaussian base. Its input-only binary solver passed 12 full cases,
+two invalid-input controls and a deliberate incomplete control in 1.185 seconds.
+A separately checked 64-dimensional composition certifies minimum 54 against
+Smith/orbit floor 2, retaining the initial schema failure and its corrected run.
+Compact high-degree integer-profile acquisition now also prices certificates
+and exact lattice readout for a written bank of proper subspaces. Selecting a
+bank that always succeeds remains unproved.
+
+The [subsequent boundary readout and circle correction](POSITIVE_REFERENCE_BOUNDARY_READOUT.md)
+uses norm symmetries to discard some spurious boundary-profile groups and
+constructs a stronger compact Gram by tensoring a degree-two positive kernel.
+The [higher-rank Gaussian audit](GAUSSIAN_HIGHER_RANK_MULTIPLICATIVITY.md)
+extends minimum-value composition through complex factor rank four, with
+explicit acquisition and output costs; the specialized implementation remains
+binary. These are unconditional operations, not the missing global selector.
+An [exact norm-factor recognizer](NORM_FACTOR_BOUNDARY_RECOGNITION.md)
+also acquires lower-field lines from some zero-reference boundary equations,
+with algebraic coefficient descent and identity verification included.
+The [frozen circle-Gram control](circle-invariant-gram-control/README.md)
+demonstrates the user's tensoring point exactly: an inherited degree-two
+test fails at 9/8 while its recomputed degree-four tensor test passes at
+27/32. Two coordinate systems, independent positive-feature constructions,
+complete small balls and corruption controls all pass. This is a finite
+algebra check, not unrestricted certificate selection.
+
+The preceding [all-rank tensor and arithmetic continuation](ALL_RANK_TENSOR_ARITHMETIC_CONTINUATION.md)
+proves input-derived half-norm/Pfaffian and mixed tensor-kernel operations for
+every marked ring rank. Its single-kernel panel passed 42 kernels in 1.926 seconds.
+An independently checked Gaussian compiler acquired an exact minimum-18 proof,
+above determinant floor 2 and the two-energy relaxation 4, in a six-case panel
+lasting 0.145 seconds. The new arithmetic aggregates have explicit acquisition
+costs; they still leave unrestricted certificate selection and witness extraction.
+
+The user's [tensoring correction and useful-constructions ledger](USEFUL_TRICKS_LEDGER.md)
+is a standing part of this audit: low-degree SOS obstructions do not rule out
+compact high-degree tensor certificates. The current
+[circuit continuation](COMPACT_TENSOR_PROOF_CIRCUITS.md) gives sound composition,
+efficient supplied-proof verification, and a constructive shared Boolean proof
+family. Finding uniformly affordable proofs for arbitrary marked inputs remains
+open; this route must not be dismissed by degree or full-matrix size alone.
+The [latest tensor-composition and selection continuation](TENSOR_COMPOSITION_AND_GLOBAL_SELECTION_CONTINUATION.md)
+records the actual Socratic challenges, proved norm-kernel operation, checked
+proof circuits, and the nine-case pruning comparison with all failures retained.
+
+The [subsequent global-search continuation](GLOBAL_SEARCH_CONTINUATION.md)
+adds a solver for arbitrary marked Grams, a general coefficient-graph search,
+independent nonprincipal-source checks, and a corrected full-field determinant
+experiment. These are exact classical methods with measured improvements and
+recorded failures; their global search cost is still not quasipolynomial.
+
+The next [reconstruction and certificate audit](RECONSTRUCTION_AND_CERTIFICATES.md)
+proves a nonprincipal-source exclusion for the companion inverse method,
+implements class-independent line saturation and global certification, and
+checks exact arithmetic relaxation certificates. It preserves the remaining
+unbounded unary search and the missing certificate-depth theorem explicitly.
+
+The [global certificate continuation](GLOBAL_CERTIFICATE_CONTINUATION.md)
+proves degree at most `2B+4` for every empty integer-graph threshold B,
+constructs exact constant-degree scalar certificates, and records a failed
+row-discovery experiment with an exact impossibility ceiling for its fixed
+portfolio. The theorem's numerical-energy dependence still does not meet the
+requested quasipolynomial bound.
+
+The [descent and class-coverage continuation](DESCENT_AND_CLASS_COVERAGE_CONTINUATION.md)
+audits the newest relative-denominator theorem, proves coverage bounds across
+all field-linear charts at every fixed rank, and gives an explicit degree-32
+input on which every proper standard cut fails. Exact class-number calculations
+and independent replays verify finite bounds through degree 4096. It also prices
+the literal certificate DAG construction and records the next proposed
+class-aware operation with its missing acquisition cost.
+
+That discussion led to an [exact integer theta DP](unitary-neighbor-theta/README.md)
+for supplied split-prime unitary neighbors. On the degree-32 nonprincipal
+example it certified minimum three and 1,024 signed minima in 0.137 seconds;
+an independent implementation recovered its modular theta coordinates. Its
+cost is polynomial in the numerical prime, so it remains a specified-family
+algorithm rather than the requested unrestricted theorem.
+
+The [global unitary-theta continuation](GLOBAL_UNITARY_THETA_CONTINUATION.md)
+extends that operation to every supplied canonical unitary ideal basis,
+without prime factorization, and verifies counts and original-basis witnesses
+on five frozen inputs. It also implements the degree-64 joint-syndrome hybrid,
+checks large-prime arithmetic aggregates, and proves that separate unmarked
+factor isometry types do not determine a product minimum. The new solver is
+priced in the numerical intersection index; the unrestricted quasipolynomial
+bound is still missing.
+
+The preceding [arbitrary-metric and one-witness continuation](ALL_METRICS_AND_ONE_WITNESS_CONTINUATION.md)
+audits global metric normalization, proves and checks the finite-index
+recurrence without unimodularity, and implements an unconditional integer
+four-square primitive for the existing real-field tower. Its frozen panel
+passed in 25.231 seconds with 232 independently verified integer identities
+and two field identities. It also challenges augmentation and tensor-power
+shortcuts. These improve preprocessing and audit coverage; the unrestricted
+minimum-selection algorithm remains missing.
+
+## What would count as completion
+
+The repository's target takes an arbitrary positive definite integral Gram G
+and integral action J with J^n=-I and J^T G J=G, for dyadic n and integer
+dimension rn at fixed ring rank r. Nonfree modules, nonprincipal ideals,
+arbitrary invariant metrics and written bases are included. The output is one
+nonzero integer vector attaining the exact minimum. The required cost is
+exp((log n)^O(1)) times a polynomial in written input length, counting all failed
+searches, preprocessing, quantum operations and classical readout. Listing
+every shortest vector is not required.
+
+Practical progress also needs executable evidence with actual resource counts.
+An asymptotic polynomial with an enormous exponent does not demonstrate it.
+The checks in this audit are classical; no quantum routine was run.
+
+## Findings
+
+1. **The newest reductions leave an unevaluated operation.**
+   [The single-row compiler](../dyadic-single-row/REDUCTION.md) covers arbitrary
+   marked inputs. [Last-bit decision](../../LAST_BIT_DOUBLING_DECISION.md)
+   retains the original problem even with a supplied complete predecessor shell.
+   [The canonical half-center construction](../dyadic-single-row/HALF_CENTER_GLOBAL_BIT.md)
+   reduces it to a strongly biased Gaussian bit at a public center and fixed
+   width. The sampler is not supplied. These are unconditional reductions,
+   not unconditional quasipolynomial optimizers.
+2. **A specified carry and a carry prefix are different problems.**
+   A scalar carry fiber is a tractable unary ramified-ideal problem. An
+   unfinished prefix gives an affine copy of a lower-modulus graph; exact
+   pricing still entails graph SVP/CVP. Our [prefix audit](CARRY_PREFIX_AUDIT.md)
+   makes the distinction algebraic. It does not exclude cheaper sufficient
+   lower bounds or a successful branch-pruning algorithm.
+3. **Near-minimality does not compress the full transfer table.**
+   Our [first-shell transfer audit](FIRST_SHELL_TRANSFER_AUDIT.md) gives an easy
+   two-weight cycle with exactly one shortest scalar orbit, yet an exponential
+   lower bound for exact boundary-preserving min-plus or linear factorization.
+   Its scalar optimum is trivial. This excludes a representation, not general
+   algorithms or nonlinear arithmetic expressions.
+4. **Selected implementations pass, but their practical scope is limited.**
+   All 90 half-prefix fixtures agree with independent exhaustive residue
+   enumeration. A public degree-32 graph has certified squared minimum 1286
+   and 64 signed minima. The existing carry traversal can nevertheless visit
+   173,452,033 candidates at degree 128 in its polynomial regime. The
+   [practical audit](PRACTICAL_AUDIT.md) records the exact evidence and scope.
+5. **Lean does not certify the requested theorem.**
+   [Problem.lean](../../lean/Problem.lean) specifies the task and explicitly
+   supplies no solver or quantum complexity theorem.
+   [audit.py](../../lean/audit.py) explicitly records that the complete
+   number-field instantiation and quasipolynomial exact SVP are not proved.
+   We inspected this scope; we did not rebuild the whole Lean development.
+
+The [conditional first-minimum hardness discussion](../original-target-2026-12-05/continuation/UNRESTRICTED_CYCLE_RESULT.md)
+requires an unproved uniform supply of small primes in specified progressions.
+It neither establishes unconditional impossibility nor satisfies this goal.
+The [upstream paper stored locally](../../research_sources/anthropic_lattices/papers/01-quasi-polynomial-quantum-algorithms.txt)
+states approximate module SVP and canonical-filtration results, and explicitly
+calls its quantum algorithms galactic. These cannot be promoted to practical
+unrestricted exact SVP.
+
+## Fresh evidence
+
+- [Socratic exchange and remaining obligation](SOCRATIC_DISCUSSION.md).
+- [First-shell checks](first_shell_transfer_checks.json): six physical balls,
+  11,046 words and 33,677 transfer-minor entries checked. The two largest
+  minors were not materialized. Reproduce with
+  `python3 -B research-audits/global-unconditional-audit-2026-12-06/check_first_shell_transfer.py`.
+- [Existing-implementation replays and hashes](practical_checks.json).
+- [Verified carry-orbit implementation](ORBIT_CARRY_AUDIT.md): preserves all
+  shortest vectors on 90 comparisons and passes 18 orbit-partition checks.
+  One degree-16 fixture improved from 4.200 to 0.137 seconds with identical
+  answers. At degree 32 the variant finished in 4.913 seconds; the reference
+  timed out at 45 seconds, so that row has no completed baseline comparison.
+  These are single classical timings within the existing parameter range.
+- [Carry-prefix identity checks](carry_prefix_results.json): 131 parent and
+  31,388 child memberships, 332 prefixes and three minimum controls.
+
+The root independently reran both new Python validation suites after reviewing
+the proofs and code. The orbit variant is an audit-only executable; the frozen
+reference implementation was preserved. Run its full small-panel comparison:
+`python3 -B research-audits/global-unconditional-audit-2026-12-06/orbit_carry_check.py`.
+
+This was a targeted audit of the original target, current reductions, selected
+proofs and executable evidence, not a line-by-line verification of the more
+than one thousand research notes and programs. The supplied workspace has no
+root Git metadata; we make no commit-level provenance or clean-diff claim.
+Existing frozen records and manuscript releases were not overwritten.
+
+## Remaining operation
+
+Acquire a globally compatible minimum-bearing branch, or compute its aggregate,
+with a uniform bound on all work. An arithmetic-response approach needs a
+defined expression representation, a proof that composition remains affordable,
+and minimum extraction without expanding numerical state or energy intervals.
+A prefix-pruning approach needs valid rejection certificates and a bounded
+total number of visited branches.
+
+The new arguments sharpen these tests. Neither substitutes for the missing
+algorithm. The research goal remains active and incomplete.

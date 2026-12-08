@@ -1,0 +1,15 @@
+{
+  "created_utc": "2026-12-07T02:19:39.319863+00:00",
+  "fixture_and_hash_seconds": 1.9845955411437899,
+  "sha256": {
+    "PROTOCOL.md": "1b8e34fe72b6c61ee5d0a205cbf35735954e764086436376c849de3b6f23ff9d",
+    "build_panel.py": "9b8df16a6861cafad586390c0ed66d5d93ed7e0c1568c7b96f644191bb549132",
+    "solver.py": "c9afd9cc09312dbbf068ab085e598506d22623efa98b5fa03b4bca387c43b8f3",
+    "run_worker.py": "cae6d4fb08c67fe7a6d8b868999a1e2b4a66713847d51149fcd5af9a50b4c69f",
+    "run_once.py": "e3251c98611c66ca947c6ec148f416589d551423cd24614557df9940a9cef337",
+    "freeze.py": "aaf83bccb2af6c4dddf1a58dc1997d3a2550ad81f2693da96d86ea4931729b10",
+    "check_independent.py": "664b2f9ed3de59c75006c1c45cbc041dafd2852e2ad2e0ece1b63f9a635ce542",
+    "panel.json": "a140920564d8e2824e23b42dda9e2dd41d4e7f3d16e15e9165967105f07b59b1",
+    "provenance.json": "d6f67e92a63bf92b10032cc3ada94a858decaa88a81a6d77f916a9384d130ca3"
+  }
+}

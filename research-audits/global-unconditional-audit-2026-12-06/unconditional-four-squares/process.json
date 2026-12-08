@@ -1,0 +1,8 @@
+{
+  "cap_includes": "worker startup, GP startup, all leaf processes and arithmetic",
+  "cap_seconds": 30,
+  "returncode": 0,
+  "status": "PASS",
+  "verification_outside_cap": true,
+  "wall_seconds": 25.23081991705112
+}

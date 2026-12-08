@@ -1,0 +1,10 @@
+{
+  "panel_sha256": "a140920564d8e2824e23b42dda9e2dd41d4e7f3d16e15e9165967105f07b59b1",
+  "construction_seconds": 1.3309920001775026,
+  "constructor_uses_no_svp": true,
+  "relation_fixture_not_profile_acquired": true,
+  "expected_main_equations": [
+    "b=0",
+    "a^2=2"
+  ]
+}

@@ -1,0 +1,158 @@
+{
+  "sources": {
+    "check.gp": "dd808298be7dd2c72bc443f1b56342e0542d3e515d1a050f1732e9f61f46fdcc",
+    "acoustic_block_recovery.gp": "4cb7c88f38aece02e248f4fb5009560429b886d49a89f9d017d596a04646de34",
+    "acoustic_fold_certificate.py": "4598f402190f7db983d70b533ebd93f422e7ebdb250c7b4821424fd63c3a49ef",
+    "acoustic_first_shell.py": "f9310a7d68e2bcc4da1e839a35716ea696d110446cdef5a534ed6665ecddd0f2",
+    "exact_gram_ball.gp": "57cd8c0eb22b8aa27d2d61faef7c77e505fda2c93a9a7ee69da61d50e43dedc3"
+  },
+  "wall_seconds": 6.446350499987602,
+  "cases": [
+    {
+      "n": 8,
+      "m": 2,
+      "parent_ball": 801,
+      "mu": 167,
+      "shell_size": 16,
+      "children": 121,
+      "fractional_children": 56,
+      "strict_cap_children": 121,
+      "strict_fractional_children": 56,
+      "lifting_children": 113,
+      "lifting_fractional_children": 48,
+      "good_positions": 1506,
+      "physical_words_lost_by_integrality": 384,
+      "shortest_lost_by_integrality": 16,
+      "physical_word_witness": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "nonlifting_fractional_child_witness": [
+        -3,
+        -2,
+        0,
+        2
+      ]
+    },
+    {
+      "n": 8,
+      "m": 4,
+      "parent_ball": 801,
+      "mu": 167,
+      "shell_size": 16,
+      "children": 37,
+      "fractional_children": 16,
+      "strict_cap_children": 37,
+      "strict_fractional_children": 16,
+      "lifting_children": 25,
+      "lifting_fractional_children": 12,
+      "good_positions": 3204,
+      "physical_words_lost_by_integrality": 80,
+      "shortest_lost_by_integrality": 0,
+      "physical_word_witness": [
+        3,
+        1,
+        0,
+        -1,
+        -2,
+        -3,
+        -3,
+        -3
+      ],
+      "nonlifting_fractional_child_witness": [
+        -3,
+        0
+      ]
+    },
+    {
+      "n": 16,
+      "m": 2,
+      "parent_ball": 62753,
+      "mu": 56502,
+      "shell_size": 32,
+      "children": 8625,
+      "fractional_children": 4416,
+      "strict_cap_children": 8625,
+      "strict_fractional_children": 4416,
+      "lifting_children": 7777,
+      "lifting_fractional_children": 3952,
+      "good_positions": 99906,
+      "physical_words_lost_by_integrality": 31232,
+      "shortest_lost_by_integrality": 0,
+      "physical_word_witness": [
+        9,
+        6,
+        3,
+        0,
+        -3,
+        -6,
+        -8,
+        -10,
+        -12,
+        -14,
+        -15,
+        -16,
+        -16,
+        -15,
+        -13,
+        -11
+      ],
+      "nonlifting_fractional_child_witness": [
+        -18,
+        -17,
+        -13,
+        -8,
+        -1,
+        6,
+        12,
+        16
+      ]
+    },
+    {
+      "n": 16,
+      "m": 4,
+      "parent_ball": 62753,
+      "mu": 56502,
+      "shell_size": 32,
+      "children": 2617,
+      "fractional_children": 1312,
+      "strict_cap_children": 2617,
+      "strict_fractional_children": 1312,
+      "lifting_children": 2105,
+      "lifting_fractional_children": 1080,
+      "good_positions": 228004,
+      "physical_words_lost_by_integrality": 8192,
+      "shortest_lost_by_integrality": 32,
+      "physical_word_witness": [
+        18,
+        8,
+        -2,
+        -12,
+        -21,
+        -30,
+        -37,
+        -43,
+        -47,
+        -50,
+        -51,
+        -50,
+        -47,
+        -42,
+        -35,
+        -27
+      ],
+      "nonlifting_fractional_child_witness": [
+        -20,
+        -16,
+        -3,
+        12
+      ]
+    }
+  ]
+}

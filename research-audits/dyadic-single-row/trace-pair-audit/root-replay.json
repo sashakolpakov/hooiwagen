@@ -1,0 +1,34 @@
+{
+  "audit": "Independent isolated replay of frozen trace-pair acquisition controls",
+  "author": "Alexander Kolpakov",
+  "original_hashes_before": {
+    "PROTOCOL.md": "c18a3bbdbddc01315d9918d386ee5e7a2480baa9e78414ec27d8eeb4c95d8e8c",
+    "check.py": "fc0086fc9dc6ef9436292060f970f02f61e0e9ad9d1bd8da06dcddf42ed1d4f8",
+    "results.json": "d06aa4e3e64c0cc460a7b2bda5199d6f8baa88008f6aedc42a6bfa24baa07eb9"
+  },
+  "original_hashes_after": {
+    "PROTOCOL.md": "c18a3bbdbddc01315d9918d386ee5e7a2480baa9e78414ec27d8eeb4c95d8e8c",
+    "check.py": "fc0086fc9dc6ef9436292060f970f02f61e0e9ad9d1bd8da06dcddf42ed1d4f8",
+    "results.json": "d06aa4e3e64c0cc460a7b2bda5199d6f8baa88008f6aedc42a6bfa24baa07eb9"
+  },
+  "original_files_unchanged": true,
+  "frozen_copy_unchanged": {
+    "PROTOCOL.md": true,
+    "check.py": true
+  },
+  "exit_code": 0,
+  "stdout": "{\"total_views\": 1520, \"total_seed_representatives\": 8000, \"total_parent_projection_checks\": 22848, \"total_certified_signed_minima\": 56, \"failures\": [], \"elapsed_seconds\": 1.356643}\n",
+  "stderr": "",
+  "all_non_timing_results_equal": true,
+  "wall_elapsed_seconds": 3.003657,
+  "checker_elapsed_seconds": 1.356643,
+  "floating_numeric_literals_in_checker": [],
+  "certificate_arithmetic": "Python/SymPy exact integers; no numerical approximations in certificate inequalities, modular inverses, HNF, norms or shell membership. Floating arithmetic is confined to elapsed timing.",
+  "failures": [],
+  "total_views": 1520,
+  "total_seed_representatives": 8000,
+  "total_parent_projection_checks": 22848,
+  "total_certified_signed_minima": 56,
+  "affine_cvp_calls": 0,
+  "scope": "Principal constructed controls only. Complete parent shells certified by reduction inequalities. 8000 seeds are counted signed child units with repeated views, proven unusable by certified parent projections; no affine CVP oracle was executed per seed."
+}

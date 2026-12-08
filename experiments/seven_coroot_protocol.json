@@ -1,0 +1,36 @@
+{
+  "protocol_version": 1,
+  "status": "Frozen before executing the replay. These are two theorem-selected examples, with known predictions.",
+  "scope": "Classical supplied-root verification in two fixed lattices. No reflector discovery experiment.",
+  "replay_source": "experiments/seven_coroot_replay.py",
+  "replay_source_sha256": "912c150c854589a8a04ccfdd9d01532013b8e9e0f38c2450df38e5e8e532cbc0",
+  "squared_label_budget": 7,
+  "label_enumeration": "Visit all signed integer tuples with squared sum at most 7 in coordinate order. Verify total in every squared-norm layer against coefficients of (1+2t+2t^4)^D.",
+  "reconstruction_and_filter_order": [
+    "Verify the supplied column roots are primitive lattice members with integral coroot pairings, span, and have an obtuse Gram. The written lattice is even integral.",
+    "Form the rational square matrix of coroot pairings in the written ambient chart, invert it and reconstruct each point. For speed precompose the basis-coordinate map and energy form with the inverse.",
+    "Count outside lattice first, then inside but above radius, then accepted. Verify accepted points individually against the original written basis, metric and readings.",
+    "Store counts for every label layer, the entire signed minimum shell in the native chart, ball energy counts, and a hash of the sorted full ball."
+  ],
+  "glued_case": {
+    "p": 3, "n": 2, "dimension": 12, "squared_radius": 6,
+    "block_order": ["a0", "a1", "b0", "b1", "c0", "c1"],
+    "definition": "Six copies of the weight lattice A2* with the Euclidean metric times 3. Class h has points z-(h/3)(1,1,1) with sum z = h. Glue imposes a0+b0+c0-c1=0 and a1+b1+c1+c0=0 modulo 3.",
+    "native_coordinates": "First two physical coordinates per block, third equal to minus their sum. Output numerators have denominator 3.",
+    "supplied_simple_roots": "e1-e2, e2-e3 in each of the six blocks, in that order.",
+    "written_lattice_basis": "For each block use coroot readings r,s with h=r-s mod 3. Solve the two linear glue equations for the first and third readings, leaving a free multiple of three in each. Map this integer basis to physical coordinates by inverting the block pairing matrices.",
+    "second_written_chart": "T is a rational upper bidiagonal matrix with unit diagonal and T[j,j+1]=(-1)^j/2 for zero-based j=0,...,10. Transform all root and lattice basis columns by T and replace G by T^(-t) G T^(-1). Repeat the entire enumeration and compare native vectors, readings, energies and counts.",
+    "independent_reference": "Use no coroot readings or written basis. For each h in 0,1,2 enumerate all integer triples summing to h with 3*sum(z_i^2)-h^2 <= 6 by the resulting coordinate bound. Consider all 3^6 class tuples, retain those satisfying the two glue equations, and join all local points of total energy <= 6. Compare weighted full sets in the native chart.",
+    "historical_predictions": {"squared_minimum": 4, "signed_shortest_count": 36, "shortest_reflecting_squared_length": 6},
+    "nonreflection_check": "For every shortest x, find a supplied root whose pairing with the coroot of x is nonintegral."
+  },
+  "d4_case": {
+    "dimension": 4, "squared_radius": 2,
+    "native_coordinates": "Ordinary Euclidean integer coordinates of even sum.",
+    "supplied_simple_roots_and_basis_columns": [[0,1,-1,0],[1,-1,0,0],[0,0,1,-1],[0,0,1,1]],
+    "independent_reference": "Zero and every signed two-coordinate unit vector. Compare the entire ball including zero.",
+    "historical_prediction": "The central root (0,1,-1,0) has labels (2,-1,-1,-1), of squared sum seven. Count all shortest vectors with that label cost."
+  },
+  "replay": "python3 experiments/seven_coroot_replay.py --output experiments/seven_coroot_results.json",
+  "failure_reporting": "Retain any discrepancy or incomplete case. A source correction after the first run requires a separately disclosed revision."
+}

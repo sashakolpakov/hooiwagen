@@ -1,0 +1,86 @@
+{
+  "status": "PASS",
+  "goal_status": "unrestricted exact SVP remains open",
+  "execution": "read-only hashes, ASTs, saved edge ranks and links; no solver/checker",
+  "manifest_entries": 33,
+  "artifact_entries": 4,
+  "source_asts": [
+    "acquisition.py",
+    "check_independent.py",
+    "components.py",
+    "core.py",
+    "dp.py",
+    "freeze.py",
+    "record_io.py",
+    "run_once.py",
+    "run_panel.py",
+    "solver.py",
+    "worker.py"
+  ],
+  "saved_edges_checked": 1032,
+  "interval": [
+    34,
+    45
+  ],
+  "exact_minimum": null,
+  "documents": [
+    {
+      "file": "README.md",
+      "sha256": "eaa64f21d352bcf0e4785c11a9322bdae3f3604a6068fac1b4ea6ad3275a607b"
+    },
+    {
+      "file": "SOCRATIC_DISCUSSION.md",
+      "sha256": "a34806133b1e5411d9704fd4af6fa29dcb93aa7bf250576fdb092848f8cf9196"
+    },
+    {
+      "file": "USEFUL_TRICKS_LEDGER.md",
+      "sha256": "407acd291eaeaeb91ec988169e2b84d97aa4e4bd4f7f207336e1e06f776f3d45"
+    },
+    {
+      "file": "SPARSE_PRIME_POWER_TENSOR_CONTINUATION.md",
+      "sha256": "1db1d86fbc5e62952885545e87cabae877af6632cbdc8a530d665fdc24538832"
+    },
+    {
+      "file": "SPARSE_CARRY_AND_RESIDUE_SPAN_CONTINUATION.md",
+      "sha256": "95de66908dc3f788ddb6c156a3a2d0be044421237bd2614ec610f686185889f9"
+    },
+    {
+      "file": "UNRAMIFIED_NORM_COEFFICIENT_MODULES.md",
+      "sha256": "f93058b9793b06fe18e1b1ce0f985b1bddc63b71d9e060b926f5099f72866cba"
+    },
+    {
+      "file": "UNRAMIFIED_MODULES_INDEPENDENT_AUDIT.md",
+      "sha256": "527adea074932e73b83ffbec0fdf9161661843d8e90bf92f187c5bff7d69df7f"
+    },
+    {
+      "file": "TEICHMULLER_DIGIT_VALUE_MODULES.md",
+      "sha256": "290a9a8a083d439b3d5ab600dbac19935a72c457bb690374d63deae0a2207f71"
+    },
+    {
+      "file": "DYADIC_NORM_STRATUM_VALUE_MODULE.md",
+      "sha256": "88a0c5b0d27a5db98aa5bc1301c737c350850242192b69400a7ba3531f86d718"
+    },
+    {
+      "file": "coupled-component-closure/README.md",
+      "sha256": "ef70c83979d2dbc5090666a7dc9fc5dd3e02db3fb0c01c0561d5d80a84648706"
+    },
+    {
+      "file": "coupled-component-closure/INDEPENDENT_REVIEW.md",
+      "sha256": "b3b948638657218a61334f2c6a08b35d1b3198c91b7e2de38f54189310b02eeb"
+    },
+    {
+      "file": "coupled-component-closure/PROPOSAL.md",
+      "sha256": "7a8e3cda0bbd0eaf9769ed4dabd2e049994c1f30abf9b92e60c35ae4b1542040"
+    },
+    {
+      "file": "coupled-implicit-closure/DESIGN.md",
+      "sha256": "e6858e2e2e5c03a5c418048d9bd08e5779c2b7279b05a93b78cf48ed3591ffb3"
+    }
+  ],
+  "local_links": 186,
+  "freeze_sha256": "8aaaecbc4ea332be9cd170cd349b0a191b15dfea4152090121f2d7c00893291c",
+  "results_sha256": "51394fbd71fe2ade6579df645bcfb2f8cd4e3b2b3b6f9dc47ed72b055f11b1ff",
+  "independent_sha256": "b79179e13175133dfe69f315cd44dcd2c212ce622d1674e43ae4e7481ef4b2b6",
+  "verifier_sha256": "6e29d94f708a3b702e84255bc21c2e8902c51dcff8dbd1038ee3d425714b8a56",
+  "seconds": 0.055790208047255874
+}

@@ -1,0 +1,4 @@
+root 7 double 1024 both checks nonzero 1024 bad even-tag hits 0 good 1024 with two distinct positive positions in some block 528
+first (syndrome, payload block, word 1, word 2) ((170, 26754), 0, (0, 485, 66, 43), (64, 293, 66, 235))
+root 9 double 1024 both checks nonzero 1024 bad even-tag hits 0 good 1024 with two distinct positive positions in some block 544
+first (syndrome, payload block, word 1, word 2) ((31, 23256), 3, (224, 357, 482, 11), (288, 37, 482, 203))

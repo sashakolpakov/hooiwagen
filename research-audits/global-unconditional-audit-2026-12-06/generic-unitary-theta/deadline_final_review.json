@@ -1,0 +1,36 @@
+{
+  "status": "PASS",
+  "final_run": "run_20261206T224233_268962Z.json",
+  "earlier_run": "run_20261206T223906_637674Z.json",
+  "source_fixture_and_summary_hashes_match": true,
+  "subprocess_timeout_code_review": "timeout=30 kills and waits for the isolated worker, including when FLINT is running; old SIGALRM records preserved",
+  "checkpoint_granularity": "preparation and orbit boundaries, not coordinate layers",
+  "cases": [
+    {
+      "name": "archived_n32",
+      "all_non_timing_result_fields_identical": true,
+      "whole_case_seconds": 0.26736258296296
+    },
+    {
+      "name": "sheared_n32",
+      "all_non_timing_result_fields_identical": true,
+      "whole_case_seconds": 0.2543141250498593
+    },
+    {
+      "name": "n4_distinct_primes_17_41",
+      "all_non_timing_result_fields_identical": true,
+      "whole_case_seconds": 0.23180962493643165
+    },
+    {
+      "name": "n4_two_pairs_p17",
+      "all_non_timing_result_fields_identical": true,
+      "whole_case_seconds": 0.1645262090023607
+    },
+    {
+      "name": "n8_residue_degree_two_p7",
+      "all_non_timing_result_fields_identical": true,
+      "whole_case_seconds": 0.1291942079551518
+    }
+  ],
+  "solver_rerun": false
+}

@@ -1,0 +1,13 @@
+{
+  "cap_seconds": 30,
+  "critical_peer_source_review": "passed before freeze",
+  "pre_execution": true,
+  "sha256": {
+    "PROTOCOL.md": "54733734a22fba93668862ff10366a2e7628c3f0a11861dc6480521c08765875",
+    "backend.py": "a430bc5ddad63d997906af76334b0209513b128aa6ea5c1d933955d86796d71a",
+    "check.py": "4dd5e92983dcf647261f117b9403d8a85ff357d495de0c5172d166028ec666d6",
+    "fixtures.py": "8213024b63be2b9b0a541f0969d4a3ef92db8dd6246166951fec350434a8b3a0",
+    "run_once.py": "beb6252a8ad64bd80c5100aa5d49955ed66eed114958c68d1c664e4d236af843",
+    "run_panel.py": "80ffe15e557bc9f32335b54450c2749b3e0d38c6f54e55e6200f1c561374962c"
+  }
+}

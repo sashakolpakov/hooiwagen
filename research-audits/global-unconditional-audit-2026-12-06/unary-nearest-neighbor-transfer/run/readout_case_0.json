@@ -1,0 +1,28 @@
+{
+  "backend_sha256": "7d76e37db2f1225d53487432f3455f11fd09598242f924c3a654ec36e3e9aa93",
+  "panel_sha256": "4e45d52e9e299119d4e8b376d7c17a054b6d7b122edf67becd29d141ac3c224a",
+  "preparation_sha256": "135ec0780430729767499d6f64b1deb6ef8b9ea0c0e0ee5502a9d9ac3269cb53",
+  "result": {
+    "complete": true,
+    "completed_contexts": 7,
+    "expected_contexts": 7,
+    "id": "integral_index1",
+    "index": 0,
+    "lower": "3",
+    "minimum_context": 2,
+    "physical": [
+      "-1",
+      "0",
+      "0",
+      "0"
+    ],
+    "status": "EXACT",
+    "upper": "3",
+    "word": [
+      -1,
+      0,
+      0,
+      0
+    ]
+  }
+}

@@ -1,0 +1,488 @@
+{
+  "manifest_sha256": "455f3df8a5a0f314748906d2a665d99b72ce3286067697f4c2e5eae078f1210f",
+  "interpreter": "/Users/sasha/.venvs/global/bin/python",
+  "all_matches": true,
+  "cases": [
+    {
+      "case": "prime17",
+      "q": 2,
+      "wall_seconds": 0.19601879199035466,
+      "non_time_equal": true,
+      "result": {
+        "case": "prime17",
+        "n": 4,
+        "rank": 1,
+        "q": 2,
+        "Q": 2097152,
+        "B": 5,
+        "a": 512,
+        "K": 262145,
+        "T": "2883595/2",
+        "child": {
+          "first_grade": 2,
+          "signed_shell_count": 16,
+          "shell_residue_count": 4,
+          "ray_union": 5,
+          "multiple_insertions": 8,
+          "residues_priced": 4,
+          "within_sublevel": 4
+        },
+        "lifts": {
+          "fibres_with_word": 4,
+          "fibres_without_word": 1,
+          "affine_prefixes": 155,
+          "affine_pruned_edges": 104,
+          "empty_by_coordinate_range": 0,
+          "empty_by_squared_lower_bound": 0,
+          "x_priced_including_zero": 65,
+          "energy_rejects": 56,
+          "zero_words": 1
+        },
+        "truth": {
+          "enumeration_prefixes": 221,
+          "all_x_priced_including_zero": 137,
+          "nonmember_rejects": 128,
+          "affordable_nonzero_words": 8,
+          "source_mu": 5,
+          "source_minimizers": 8,
+          "parent_mu": 1307658,
+          "parent_minimizers": 8
+        },
+        "recovered_parent_minima": 8,
+        "affordable_survivors": 8,
+        "least_survivor": 1307658,
+        "true_minimum_child_residue_grade": {
+          "2": 8
+        },
+        "true_minimum_parity_weight": {
+          "1": 8
+        },
+        "example_parent_min_x": [
+          -2,
+          1,
+          0,
+          0
+        ],
+        "example_hit_x": [
+          -2,
+          1,
+          0,
+          0
+        ],
+        "seconds": {
+          "compiler": 0.0019544169772416353,
+          "child": 0.0009025409817695618,
+          "lifts": 0.0005015840288251638,
+          "truth": 0.0004940410144627094,
+          "total": 0.0038525830022990704
+        }
+      }
+    },
+    {
+      "case": "prime17",
+      "q": 4,
+      "wall_seconds": 0.14090054179541767,
+      "non_time_equal": true,
+      "result": {
+        "case": "prime17",
+        "n": 4,
+        "rank": 1,
+        "q": 4,
+        "Q": 2097152,
+        "B": 5,
+        "a": 512,
+        "K": 262145,
+        "T": "2883595/2",
+        "child": {
+          "first_grade": 2,
+          "signed_shell_count": 8,
+          "shell_residue_count": 8,
+          "ray_union": 13,
+          "multiple_insertions": 32,
+          "residues_priced": 162,
+          "within_sublevel": 84
+        },
+        "lifts": {
+          "fibres_with_word": 0,
+          "fibres_without_word": 13,
+          "affine_prefixes": 75,
+          "affine_pruned_edges": 0,
+          "empty_by_coordinate_range": 0,
+          "empty_by_squared_lower_bound": 0,
+          "x_priced_including_zero": 17,
+          "energy_rejects": 16,
+          "zero_words": 1
+        },
+        "truth": {
+          "enumeration_prefixes": 221,
+          "all_x_priced_including_zero": 137,
+          "nonmember_rejects": 128,
+          "affordable_nonzero_words": 8,
+          "source_mu": 5,
+          "source_minimizers": 8,
+          "parent_mu": 1307658,
+          "parent_minimizers": 8
+        },
+        "recovered_parent_minima": 0,
+        "affordable_survivors": 0,
+        "least_survivor": null,
+        "true_minimum_child_residue_grade": {
+          "10": 8
+        },
+        "true_minimum_parity_weight": {
+          "1": 8
+        },
+        "example_parent_min_x": [
+          -2,
+          1,
+          0,
+          0
+        ],
+        "example_hit_x": null,
+        "seconds": {
+          "compiler": 0.0023329590912908316,
+          "child": 0.0017483329866081476,
+          "lifts": 0.0002823749091476202,
+          "truth": 0.0005102499853819609,
+          "total": 0.00487391697242856
+        }
+      }
+    },
+    {
+      "case": "prime193",
+      "q": 2,
+      "wall_seconds": 7.827503375010565,
+      "non_time_equal": true,
+      "result": {
+        "case": "prime193",
+        "n": 32,
+        "rank": 1,
+        "q": 2,
+        "Q": 67108864,
+        "B": 3,
+        "a": 4096,
+        "K": 16777217,
+        "T": "117440519/2",
+        "child": {
+          "first_grade": 2,
+          "signed_shell_count": 128,
+          "shell_residue_count": 32,
+          "ray_union": 33,
+          "multiple_insertions": 64,
+          "residues_priced": 32,
+          "within_sublevel": 32
+        },
+        "lifts": {
+          "fibres_with_word": 0,
+          "fibres_without_word": 33,
+          "affine_prefixes": 1617,
+          "affine_pruned_edges": 0,
+          "empty_by_coordinate_range": 0,
+          "empty_by_squared_lower_bound": 0,
+          "x_priced_including_zero": 65,
+          "energy_rejects": 64,
+          "zero_words": 1
+        },
+        "truth": {
+          "enumeration_prefixes": 350273,
+          "all_x_priced_including_zero": 41729,
+          "nonmember_rejects": 41536,
+          "affordable_nonzero_words": 192,
+          "source_mu": 3,
+          "source_minimizers": 192,
+          "parent_mu": 50339862,
+          "parent_minimizers": 64
+        },
+        "recovered_parent_minima": 0,
+        "affordable_survivors": 0,
+        "least_survivor": null,
+        "true_minimum_child_residue_grade": {
+          "6": 64
+        },
+        "true_minimum_parity_weight": {
+          "3": 64
+        },
+        "example_parent_min_x": [
+          -1,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "example_hit_x": null,
+        "seconds": {
+          "compiler": 7.313029292039573,
+          "child": 0.0008607909549027681,
+          "lifts": 0.0026563750579953194,
+          "truth": 0.3661502921022475,
+          "total": 7.682696750154719
+        }
+      }
+    },
+    {
+      "case": "prime193",
+      "q": 4,
+      "wall_seconds": 8.758284041192383,
+      "non_time_equal": true,
+      "result": {
+        "case": "prime193",
+        "n": 32,
+        "rank": 1,
+        "q": 4,
+        "Q": 67108864,
+        "B": 3,
+        "a": 4096,
+        "K": 16777217,
+        "T": "117440519/2",
+        "child": {
+          "first_grade": 8,
+          "signed_shell_count": 128,
+          "shell_residue_count": 32,
+          "ray_union": 33,
+          "multiple_insertions": 128,
+          "residues_priced": 679120,
+          "within_sublevel": 32
+        },
+        "lifts": {
+          "fibres_with_word": 0,
+          "fibres_without_word": 33,
+          "affine_prefixes": 33,
+          "affine_pruned_edges": 0,
+          "empty_by_coordinate_range": 32,
+          "empty_by_squared_lower_bound": 0,
+          "x_priced_including_zero": 1,
+          "energy_rejects": 0,
+          "zero_words": 1
+        },
+        "truth": {
+          "enumeration_prefixes": 350273,
+          "all_x_priced_including_zero": 41729,
+          "nonmember_rejects": 41536,
+          "affordable_nonzero_words": 192,
+          "source_mu": 3,
+          "source_minimizers": 192,
+          "parent_mu": 50339862,
+          "parent_minimizers": 64
+        },
+        "recovered_parent_minima": 0,
+        "affordable_survivors": 0,
+        "least_survivor": null,
+        "true_minimum_child_residue_grade": {
+          "22": 64
+        },
+        "true_minimum_parity_weight": {
+          "3": 64
+        },
+        "example_parent_min_x": [
+          -1,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "example_hit_x": null,
+        "seconds": {
+          "compiler": 7.387858625035733,
+          "child": 0.843736165901646,
+          "lifts": 0.0008833750616759062,
+          "truth": 0.3758587089832872,
+          "total": 8.608336874982342
+        }
+      }
+    },
+    {
+      "case": "two_rows",
+      "q": 2,
+      "wall_seconds": 0.14415008411742747,
+      "non_time_equal": true,
+      "result": {
+        "case": "two_rows",
+        "n": 2,
+        "rank": 2,
+        "q": 2,
+        "Q": 33554432,
+        "B": 7,
+        "a": 1024,
+        "K": 1048577,
+        "T": "15728655/2",
+        "child": {
+          "first_grade": 2,
+          "signed_shell_count": 16,
+          "shell_residue_count": 4,
+          "ray_union": 5,
+          "multiple_insertions": 8,
+          "residues_priced": 4,
+          "within_sublevel": 4
+        },
+        "lifts": {
+          "fibres_with_word": 0,
+          "fibres_without_word": 5,
+          "affine_prefixes": 155,
+          "affine_pruned_edges": 104,
+          "empty_by_coordinate_range": 0,
+          "empty_by_squared_lower_bound": 0,
+          "x_priced_including_zero": 65,
+          "energy_rejects": 64,
+          "zero_words": 1
+        },
+        "truth": {
+          "enumeration_prefixes": 405,
+          "all_x_priced_including_zero": 297,
+          "nonmember_rejects": 292,
+          "affordable_nonzero_words": 4,
+          "source_mu": 7,
+          "source_minimizers": 4,
+          "parent_mu": 7346190,
+          "parent_minimizers": 4
+        },
+        "recovered_parent_minima": 0,
+        "affordable_survivors": 0,
+        "least_survivor": null,
+        "true_minimum_child_residue_grade": {
+          "6": 4
+        },
+        "true_minimum_parity_weight": {
+          "3": 4
+        },
+        "example_parent_min_x": [
+          -1,
+          -1,
+          1,
+          2
+        ],
+        "example_hit_x": null,
+        "seconds": {
+          "compiler": 0.0016765419859439135,
+          "child": 0.00028245802968740463,
+          "lifts": 0.0005959169939160347,
+          "truth": 0.0005883330013602972,
+          "total": 0.00314325001090765
+        }
+      }
+    },
+    {
+      "case": "two_rows",
+      "q": 4,
+      "wall_seconds": 0.13811387494206429,
+      "non_time_equal": true,
+      "result": {
+        "case": "two_rows",
+        "n": 2,
+        "rank": 2,
+        "q": 4,
+        "Q": 33554432,
+        "B": 7,
+        "a": 1024,
+        "K": 1048577,
+        "T": "15728655/2",
+        "child": {
+          "first_grade": 2,
+          "signed_shell_count": 4,
+          "shell_residue_count": 4,
+          "ray_union": 7,
+          "multiple_insertions": 16,
+          "residues_priced": 162,
+          "within_sublevel": 76
+        },
+        "lifts": {
+          "fibres_with_word": 0,
+          "fibres_without_word": 7,
+          "affine_prefixes": 42,
+          "affine_pruned_edges": 0,
+          "empty_by_coordinate_range": 0,
+          "empty_by_squared_lower_bound": 0,
+          "x_priced_including_zero": 9,
+          "energy_rejects": 8,
+          "zero_words": 1
+        },
+        "truth": {
+          "enumeration_prefixes": 405,
+          "all_x_priced_including_zero": 297,
+          "nonmember_rejects": 292,
+          "affordable_nonzero_words": 4,
+          "source_mu": 7,
+          "source_minimizers": 4,
+          "parent_mu": 7346190,
+          "parent_minimizers": 4
+        },
+        "recovered_parent_minima": 0,
+        "affordable_survivors": 0,
+        "least_survivor": null,
+        "true_minimum_child_residue_grade": {
+          "14": 4
+        },
+        "true_minimum_parity_weight": {
+          "3": 4
+        },
+        "example_parent_min_x": [
+          -1,
+          -1,
+          1,
+          2
+        ],
+        "example_hit_x": null,
+        "seconds": {
+          "compiler": 0.001371040940284729,
+          "child": 0.0015845419839024544,
+          "lifts": 0.0001634580548852682,
+          "truth": 0.0005049589090049267,
+          "total": 0.0036239998880773783
+        }
+      }
+    }
+  ]
+}

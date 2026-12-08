@@ -1,0 +1,18 @@
+{
+  "sources": {
+    "replay.py": "291617dfd13fec2cb23fd0f0f8026d4b8c593aced6f91e1747d9a803ead2ecff",
+    "base.gp": "6d4963f0152d7e64c887d724a3af4dfabf2ca4ec09b88044e0b303dd29ba735f",
+    "select.gp": "2f25af5d022f4d39044bac08910a7a6efcbb88e64319ce7b77130aeecf6157a5",
+    "PROTOCOL.md": "57fd1f1fa298f71fbdb16a3de437a7c5a9eab5e65adbf0e51d76ea8c2719ded8",
+    "bounded_profile_descent.gp": "d3aa8dadd6da1b38be293573cfe3a6f35e94946b26096081031c2eb348f23a73",
+    "exact_gram_ball.gp": "57cd8c0eb22b8aa27d2d61faef7c77e505fda2c93a9a7ee69da61d50e43dedc3"
+  },
+  "seeds": [
+    2026120601,
+    2026120602,
+    2026120603
+  ],
+  "tag": "balanced-profile-cover-2026-12-06-v1",
+  "seconds_common": 60,
+  "seconds_case": 60
+}

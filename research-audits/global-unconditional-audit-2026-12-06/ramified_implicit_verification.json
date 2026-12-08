@@ -1,0 +1,102 @@
+{
+  "status": "PASS",
+  "goal_status": "unrestricted exact SVP remains open",
+  "execution": "read-only hashes, ASTs, saved counters and links; no solver/checker/edge traversal",
+  "manifest_entries": 41,
+  "initial_inventory_entries": 15,
+  "final_inventory_entries": 23,
+  "final_inventory_bytes": 20701697,
+  "source_asts": [
+    "check_independent.py",
+    "freeze.py",
+    "prepare.py",
+    "record_io.py",
+    "run_once.py",
+    "run_panel.py",
+    "worker.py"
+  ],
+  "interval": [
+    34,
+    45
+  ],
+  "exact_minimum": null,
+  "saved_result_status": "UNKNOWN",
+  "streamed_edges_in_bound_report": 26595698,
+  "surviving_nodes": 2008661,
+  "documents": [
+    {
+      "file": "README.md",
+      "sha256": "eb1a862cc9edcfdb4623f001d2e718306005ccb65c57e6943092bf6c40a06eca"
+    },
+    {
+      "file": "SOCRATIC_DISCUSSION.md",
+      "sha256": "f5736a8f5484ab8fced9de5a322ca85c13bf465f0b76b2455ce72fc8df2c9b32"
+    },
+    {
+      "file": "USEFUL_TRICKS_LEDGER.md",
+      "sha256": "90cb9ff9bf631b3bac43af742356b99c3a7db94c383eba2b28ba18636824095d"
+    },
+    {
+      "file": "RAMIFIED_SPARSE_TENSOR_CONTINUATION.md",
+      "sha256": "405a04523f8d1992524880e7777143430f14f03eaad9d5da2e14ae6196a6f8cf"
+    },
+    {
+      "file": "SPARSE_PRIME_POWER_TENSOR_CONTINUATION.md",
+      "sha256": "eb618ec7d5d24266a0909c7a9470aa91db5b3abf5f08861e244140fddf4cef7d"
+    },
+    {
+      "file": "RAMIFIED_BOOLEAN_NORM_VALUE_MODULES.md",
+      "sha256": "e1d42c065b2f0c2ba3c215126ec548cab4dd892bed6b3d2245a21bfb3b95c983"
+    },
+    {
+      "file": "RAMIFIED_BOOLEAN_NORM_INDEPENDENT_AUDIT.md",
+      "sha256": "3e09c55347e246a2172ca6a5fd2410def6db88972cd1edeec6bb5f75af85b3d9"
+    },
+    {
+      "file": "GLOBAL_ODD_NORM_VALUE_SATURATION.md",
+      "sha256": "22dec598ac981b60dc2fc261ec0141d2bc224388578208fbe9af2efdac5f0169"
+    },
+    {
+      "file": "DYADIC_RELATIVE_NORM_IMAGE_MODULES.md",
+      "sha256": "4920faf5c91f9985be60f3e5beff9891f9b9bfdd1986a0538d88434f9f3b9469"
+    },
+    {
+      "file": "DYADIC_TWO_NORM_COORDINATE_MODULES.md",
+      "sha256": "b4656944e48ced8505759fad1bd5bb4ea95debe21459f717174070196763efcb"
+    },
+    {
+      "file": "GLOBAL_AND_DYADIC_PAIR_NORM_AUDIT.md",
+      "sha256": "a24dcaddf99eea67a5e1e140ae2b9d54cb41e9b4f7d904a2a72a91eb1c7d3642"
+    },
+    {
+      "file": "JOINT_NORM_RESATURATION_BOUNDARY.md",
+      "sha256": "ed9f021dfdf6239a99c700ea5b201ed75e5b70a166f2100d708a7e5a8d8423c3"
+    },
+    {
+      "file": "coupled-implicit-closure/README.md",
+      "sha256": "a563bdbc3bba71bfcb89edf36458775fa7423a28defbb450a1eddce07c671a81"
+    },
+    {
+      "file": "coupled-implicit-closure/INDEPENDENT_REVIEW.md",
+      "sha256": "a983a026be94baa686534197b757055d992f6b7ed2f1f83c9d25b90c733a41d9"
+    },
+    {
+      "file": "coupled-implicit-closure/EXACT_CLOSURE_READOUT_DESIGN.md",
+      "sha256": "a5ef74537ccb22c223de929791699d758d1c150c1580f492634f1892a5760e7c"
+    },
+    {
+      "file": "coupled-implicit-closure/DESIGN.md",
+      "sha256": "f6d673f161e4411f2f77468be16c3b5258868e8f870228260c6892bafa913f48"
+    },
+    {
+      "file": "coupled-implicit-closure/PROTOCOL.md",
+      "sha256": "15f18a466604a5dca4901386c1e6af7c94300cae6add62fcfe5e8197ba0a373a"
+    }
+  ],
+  "local_links": 210,
+  "freeze_sha256": "f1826e4e9e39d0ee844bf47c949e4619919ee73c1034c2271b80ad106816171e",
+  "results_sha256": "87cac3a99e25bead8133113eca4c38188720ed335d803a4e05d74e8300048e22",
+  "independent_sha256": "90733cb7d1764b5fdb345afc1e1b88a7dff1e80bd9b92ff7b0e8939cb5fe2cb1",
+  "verifier_sha256": "d1e626aa6b931a549aa5c111edfedd28a6b74198486bb7d367fa4111a82ea8c8",
+  "seconds": 0.11517695896327496
+}

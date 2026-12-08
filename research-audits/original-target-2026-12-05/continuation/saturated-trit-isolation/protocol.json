@@ -1,0 +1,8 @@
+{
+ "scope":"Finite theorem validation, not an acquisition/coverage experiment or global minimization algorithm.",
+ "cubic_sources":"n=4,8: x in 3R with ordinary coefficient metric. Full physical first shell x=3 signed monomial. Map to (u,3u,2u,2u), u=x/3; compare all signed vectors and their coordinate trits. Check score bound and scalarization A=6N²+1 against the whole next u-shell q(u)=2.",
+ "given_shell":"n=16; two prescribed signed rotation orbits on f=2X-X⁴+X⁷+2X⁸+X¹⁰+X¹¹-X¹²-X¹³ and its conjugate. This is only a given list, never an ambient SVP reference.",
+ "scores":"For each fixture and each seed 0..255 independently derive the 3N positive literal weights using SHA256(big endian) of saturated-trit-isolation-replay-2026-12-05-v1/name/seed/site/trit/counter, rejection to the largest multiple of 6N below 2^256, then 1+residue. No replacement or tuning. Record every tied word index at the best score, including nonunique trials.",
+ "local":"w=(1,7), v=-96..96, A=25; two trits have total score at most 24. One flat assignment of all ones plus first sixteen seeded local assignments. Enumerate all nine trit pairs and price the compatible affine one-dimensional fibers by exact adjacent integer rounding; compare the full optimum and all ties to direct exhaustive integer lifts y with A*y²<=cost(v,0). Retain ordinary tie cases.",
+ "changes":"No input, score law, seed, bounds or reference can be modified after manifest creation."
+}

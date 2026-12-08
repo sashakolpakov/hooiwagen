@@ -1,0 +1,112 @@
+{
+  "verification": "PASS",
+  "unavailable_cases": [],
+  "cases": [
+    {
+      "id": "native-algebraic-anisotropy",
+      "verification": "PASS",
+      "value_lattice_index": 1,
+      "known_zero_real_rank": 10,
+      "closure_lll_calls": 3,
+      "fitter": {
+        "status": "complete_line_cover",
+        "complete": true,
+        "lines": 1,
+        "relation_rank": 5,
+        "selected_chart": "infinity_squared"
+      },
+      "physical": {
+        "complete_ball_size": 9,
+        "nonzero_cover_checks": 8
+      },
+      "physical_points_inspected": 9,
+      "maximum_rational_bits": 259,
+      "seconds": 2.1339725831057876
+    },
+    {
+      "id": "dense-chart-transport",
+      "verification": "PASS",
+      "value_lattice_index": 1,
+      "known_zero_real_rank": 10,
+      "closure_lll_calls": 4,
+      "fitter": {
+        "status": "complete_line_cover",
+        "complete": true,
+        "lines": 1,
+        "relation_rank": 5,
+        "selected_chart": "infinity_squared"
+      },
+      "physical": {
+        "complete_ball_size": 9,
+        "nonzero_cover_checks": 8
+      },
+      "physical_points_inspected": 9,
+      "maximum_rational_bits": 317,
+      "seconds": 1.8012625421397388
+    },
+    {
+      "id": "archived-dense-n4-q4",
+      "verification": "PASS",
+      "value_lattice_index": 1,
+      "known_zero_real_rank": 0,
+      "closure_lll_calls": 1,
+      "fitter": {
+        "status": "declined_no_accepted_family",
+        "complete": false,
+        "lines": 0,
+        "relation_rank": 0
+      },
+      "physical": {
+        "complete_ball_size": 1,
+        "nonzero_cover_checks": 0
+      },
+      "physical_points_inspected": 3729,
+      "maximum_rational_bits": 15,
+      "seconds": 1.2362894169054925
+    },
+    {
+      "id": "isotropic-decline",
+      "verification": "PASS",
+      "value_lattice_index": 1,
+      "known_zero_real_rank": 0,
+      "closure_lll_calls": 1,
+      "fitter": {
+        "status": "declined_no_accepted_family",
+        "complete": false,
+        "lines": 0,
+        "relation_rank": 0
+      },
+      "physical": {
+        "complete_ball_size": 1713,
+        "nonzero_cover_checks": 0
+      },
+      "physical_points_inspected": 1713,
+      "maximum_rational_bits": 12,
+      "seconds": 4.45204654103145
+    }
+  ],
+  "corruption_checks": [
+    {
+      "corruption": "mixed_kernel",
+      "rejected": true
+    },
+    {
+      "corruption": "full_integer_value_lattice",
+      "rejected": true
+    },
+    {
+      "corruption": "zero_lock_strict_bound",
+      "rejected": true
+    }
+  ],
+  "producer_instrumentation": [
+    "native Groebner/factorization internal operations",
+    "LLL operation totals except recorded algebraic identities",
+    "phase wall times",
+    "display-only algebraic sample strings"
+  ],
+  "source_sha256": "02d3da761987553e4f291882f6da80c672f4e7aad80d1170fef49a510f07df9f",
+  "result_sha256": "7e267b8e5478f70eee35df9879135303c01bf79c38d60786c21542afde924218",
+  "inherited_preprocessing_seconds": 28.631170125911012,
+  "seconds": 11.401303499937057
+}

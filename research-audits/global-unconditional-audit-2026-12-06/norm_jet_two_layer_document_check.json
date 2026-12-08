@@ -1,0 +1,888 @@
+{
+  "status": "PASS",
+  "scope": "Read-only document/link and saved portfolio-report binding check; no mathematical experiment, solver, historical checker, or frozen-source execution.",
+  "documents": [
+    {
+      "path": "TWO_LAYER_POLYNOMIAL_NORM_JETS.md",
+      "sha256": "6f1a442989d87f3d34e0cdd81c128263ebccd0f7f71bae003109a222068562b7",
+      "bytes": 9193
+    },
+    {
+      "path": "TWO_LAYER_POLYNOMIAL_NORM_JET_AUDIT.md",
+      "sha256": "dda58e290b67f66135403109dd3d65f09327681b1e5c5f0701ae93343e070ce6",
+      "bytes": 9762
+    },
+    {
+      "path": "ARBITRARY_PARAMETER_NORM_JET_DRAFT.md",
+      "sha256": "a4fafa882a5b7afebe6f37555be8419ce2928a688e03f766ca38d97e8a30285f",
+      "bytes": 12517
+    },
+    {
+      "path": "SPARSE_NORM_JET_SECOND_LAYER_CONTINUATION.md",
+      "sha256": "97bcc80c4555813643ff9bd7352f683f281dbebc3e9436bf0504b10d3d5a9fe8",
+      "bytes": 5891
+    },
+    {
+      "path": "SPARSE_NORM_JETS_AND_EXACT_READOUT_CONTINUATION.md",
+      "sha256": "0b206bc9628e4eda577f4ea2ad09ec443cda6a0e15725e9231b9a6e3f390a768",
+      "bytes": 11260
+    },
+    {
+      "path": "EIGHT_CASE_PORTFOLIO.md",
+      "sha256": "27a8cff644be2a6f4eef8522454b5c9512e9515cb9962b16f4b8a4724d30d1c6",
+      "bytes": 4089
+    },
+    {
+      "path": "README.md",
+      "sha256": "31f2545a2c005dbc6429d119efd185747da8959e9b47af64cfc9846381b03588",
+      "bytes": 27346
+    },
+    {
+      "path": "SOCRATIC_DISCUSSION.md",
+      "sha256": "708754220104fca015f082e04a9f2b046297fc0e066bf0f2acf492cc6b9620c6",
+      "bytes": 33496
+    },
+    {
+      "path": "USEFUL_TRICKS_LEDGER.md",
+      "sha256": "57c345e0545adf4ad47303ab216ac8094df26db529e7b569046a0757d94daaa0",
+      "bytes": 39491
+    }
+  ],
+  "local_links_checked": 205,
+  "links": [
+    {
+      "source": "TWO_LAYER_POLYNOMIAL_NORM_JETS.md",
+      "target": "TWO_LAYER_POLYNOMIAL_NORM_JET_AUDIT.md"
+    },
+    {
+      "source": "TWO_LAYER_POLYNOMIAL_NORM_JET_AUDIT.md",
+      "target": "ARBITRARY_PARAMETER_NORM_JET_DRAFT.md"
+    },
+    {
+      "source": "TWO_LAYER_POLYNOMIAL_NORM_JET_AUDIT.md",
+      "target": "TWO_LAYER_POLYNOMIAL_NORM_JETS.md"
+    },
+    {
+      "source": "ARBITRARY_PARAMETER_NORM_JET_DRAFT.md",
+      "target": "TRACE_NORMALIZED_NORM_JET_RESIDUES.md"
+    },
+    {
+      "source": "ARBITRARY_PARAMETER_NORM_JET_DRAFT.md",
+      "target": "SHARP_DYADIC_NORM_CONGRUENCE.md"
+    },
+    {
+      "source": "ARBITRARY_PARAMETER_NORM_JET_DRAFT.md",
+      "target": "RELATIVE_NORM_POLYNOMIAL_LATTICE_ACQUISITION.md"
+    },
+    {
+      "source": "ARBITRARY_PARAMETER_NORM_JET_DRAFT.md",
+      "target": "TWO_LAYER_POLYNOMIAL_NORM_JETS.md"
+    },
+    {
+      "source": "ARBITRARY_PARAMETER_NORM_JET_DRAFT.md",
+      "target": "INTEGER_VALUED_POLYNOMIAL_IMAGE_ACQUISITION.md"
+    },
+    {
+      "source": "ARBITRARY_PARAMETER_NORM_JET_DRAFT.md",
+      "target": "TWO_LAYER_POLYNOMIAL_NORM_JETS.md"
+    },
+    {
+      "source": "ARBITRARY_PARAMETER_NORM_JET_DRAFT.md",
+      "target": "TWO_LAYER_POLYNOMIAL_NORM_JET_AUDIT.md"
+    },
+    {
+      "source": "SPARSE_NORM_JET_SECOND_LAYER_CONTINUATION.md",
+      "target": "TWO_LAYER_POLYNOMIAL_NORM_JETS.md"
+    },
+    {
+      "source": "SPARSE_NORM_JET_SECOND_LAYER_CONTINUATION.md",
+      "target": "SPARSE_NORM_JETS_AND_EXACT_READOUT_CONTINUATION.md"
+    },
+    {
+      "source": "SPARSE_NORM_JET_SECOND_LAYER_CONTINUATION.md",
+      "target": "ARBITRARY_PARAMETER_NORM_JET_DRAFT.md"
+    },
+    {
+      "source": "SPARSE_NORM_JET_SECOND_LAYER_CONTINUATION.md",
+      "target": "TWO_LAYER_POLYNOMIAL_NORM_JET_AUDIT.md"
+    },
+    {
+      "source": "SPARSE_NORM_JET_SECOND_LAYER_CONTINUATION.md",
+      "target": "EIGHT_CASE_PORTFOLIO.md"
+    },
+    {
+      "source": "SPARSE_NORM_JETS_AND_EXACT_READOUT_CONTINUATION.md",
+      "target": "SPARSE_NORM_JET_SECOND_LAYER_CONTINUATION.md"
+    },
+    {
+      "source": "SPARSE_NORM_JETS_AND_EXACT_READOUT_CONTINUATION.md",
+      "target": "TRACE_NORMALIZED_NORM_JET_RESIDUES.md"
+    },
+    {
+      "source": "SPARSE_NORM_JETS_AND_EXACT_READOUT_CONTINUATION.md",
+      "target": "TRACE_NORM_JET_INDEPENDENT_AUDIT.md"
+    },
+    {
+      "source": "SPARSE_NORM_JETS_AND_EXACT_READOUT_CONTINUATION.md",
+      "target": "RANDOMIZED_PHYSICAL_COEFFICIENT_MODULES.md"
+    },
+    {
+      "source": "SPARSE_NORM_JETS_AND_EXACT_READOUT_CONTINUATION.md",
+      "target": "AFFINE_UNIT_NORM_ACTION_SCOPE.md"
+    },
+    {
+      "source": "SPARSE_NORM_JETS_AND_EXACT_READOUT_CONTINUATION.md",
+      "target": "coupled-exact-gram-fallback/README.md"
+    },
+    {
+      "source": "SPARSE_NORM_JETS_AND_EXACT_READOUT_CONTINUATION.md",
+      "target": "coupled-exact-gram-fallback/INDEPENDENT_REVIEW.md"
+    },
+    {
+      "source": "SPARSE_NORM_JETS_AND_EXACT_READOUT_CONTINUATION.md",
+      "target": "EIGHT_CASE_PORTFOLIO.md"
+    },
+    {
+      "source": "SPARSE_NORM_JETS_AND_EXACT_READOUT_CONTINUATION.md",
+      "target": "eight_case_portfolio_bindings.json"
+    },
+    {
+      "source": "SPARSE_NORM_JETS_AND_EXACT_READOUT_CONTINUATION.md",
+      "target": "norm_jet_exact_verification.json"
+    },
+    {
+      "source": "SPARSE_NORM_JETS_AND_EXACT_READOUT_CONTINUATION.md",
+      "target": "norm_jet_exact_verification_initial_failure.json"
+    },
+    {
+      "source": "EIGHT_CASE_PORTFOLIO.md",
+      "target": "arithmetic-rounded-products/panel.json"
+    },
+    {
+      "source": "EIGHT_CASE_PORTFOLIO.md",
+      "target": "basis-direction-product-bank/run/case_0.json"
+    },
+    {
+      "source": "EIGHT_CASE_PORTFOLIO.md",
+      "target": "basis-direction-product-bank/run/case_1.json"
+    },
+    {
+      "source": "EIGHT_CASE_PORTFOLIO.md",
+      "target": "graph-syndrome-lift/run/result.json"
+    },
+    {
+      "source": "EIGHT_CASE_PORTFOLIO.md",
+      "target": "coupled-exact-gram-fallback/run/producer.json"
+    },
+    {
+      "source": "EIGHT_CASE_PORTFOLIO.md",
+      "target": "basis-direction-product-bank/run/case_4.json"
+    },
+    {
+      "source": "EIGHT_CASE_PORTFOLIO.md",
+      "target": "basis-direction-product-bank/run/case_5.json"
+    },
+    {
+      "source": "EIGHT_CASE_PORTFOLIO.md",
+      "target": "orthogonal-sum-readout/run/case_6.json"
+    },
+    {
+      "source": "EIGHT_CASE_PORTFOLIO.md",
+      "target": "orthogonal-sum-readout/run/case_7.json"
+    },
+    {
+      "source": "EIGHT_CASE_PORTFOLIO.md",
+      "target": "eight_case_portfolio_bindings.json"
+    },
+    {
+      "source": "EIGHT_CASE_PORTFOLIO.md",
+      "target": "arithmetic-rounded-products/run/case_5.json"
+    },
+    {
+      "source": "EIGHT_CASE_PORTFOLIO.md",
+      "target": "orthogonal-sum-readout/run/case_5.json"
+    },
+    {
+      "source": "EIGHT_CASE_PORTFOLIO.md",
+      "target": "bind_eight_case_portfolio.py"
+    },
+    {
+      "source": "EIGHT_CASE_PORTFOLIO.md",
+      "target": "coupled-exact-gram-fallback/README.md"
+    },
+    {
+      "source": "README.md",
+      "target": "SPARSE_NORM_JET_SECOND_LAYER_CONTINUATION.md"
+    },
+    {
+      "source": "README.md",
+      "target": "SPARSE_NORM_JETS_AND_EXACT_READOUT_CONTINUATION.md"
+    },
+    {
+      "source": "README.md",
+      "target": "EIGHT_CASE_PORTFOLIO.md"
+    },
+    {
+      "source": "README.md",
+      "target": "RAMIFIED_SPARSE_TENSOR_CONTINUATION.md"
+    },
+    {
+      "source": "README.md",
+      "target": "ODD_NONHOLOMORPHIC_NORM_VALUE_SATURATION.md"
+    },
+    {
+      "source": "README.md",
+      "target": "SPARSE_PRIME_POWER_TENSOR_CONTINUATION.md"
+    },
+    {
+      "source": "README.md",
+      "target": "SPARSE_CARRY_AND_RESIDUE_SPAN_CONTINUATION.md"
+    },
+    {
+      "source": "README.md",
+      "target": "SMALL_DEFECT_CLASS_INVERSION_CONTINUATION.md"
+    },
+    {
+      "source": "README.md",
+      "target": "SPARSE_CLASS_PINS_AND_MODULAR_READOUT.md"
+    },
+    {
+      "source": "README.md",
+      "target": "SPARSE_PROFILE_RIGIDITY_CONTINUATION.md"
+    },
+    {
+      "source": "README.md",
+      "target": "POSITIVE_PROFILE_SUPPORT_LOWER_BOUND.md"
+    },
+    {
+      "source": "README.md",
+      "target": "FOURIER_ALLOCATION_RELATION_LIST.md"
+    },
+    {
+      "source": "README.md",
+      "target": "SPARSE_POWER_ACQUISITION_CONTINUATION.md"
+    },
+    {
+      "source": "README.md",
+      "target": "GLOBAL_BALL_NONHOLOMORPHIC_POWER_ACQUISITION.md"
+    },
+    {
+      "source": "README.md",
+      "target": "ball-moment-kernel-control/README.md"
+    },
+    {
+      "source": "README.md",
+      "target": "TRACE_NORM_BALL_POWER_ACQUISITION.md"
+    },
+    {
+      "source": "README.md",
+      "target": "arithmetic-rounded-products/README.md"
+    },
+    {
+      "source": "README.md",
+      "target": "SPARSE_TENSOR_RANSAC_CONTINUATION.md"
+    },
+    {
+      "source": "README.md",
+      "target": "MIXED_SIX_FACTOR_ISOLATED_LINE_REPAIR.md"
+    },
+    {
+      "source": "README.md",
+      "target": "ENERGY_ROUNDED_MIXED_PAIR_GRAPH_REPAIR.md"
+    },
+    {
+      "source": "README.md",
+      "target": "NORMALIZATION_AND_RIGIDITY_CONTINUATION.md"
+    },
+    {
+      "source": "README.md",
+      "target": "POLYNOMIAL_RELATION_ACQUISITION_CONTINUATION.md"
+    },
+    {
+      "source": "README.md",
+      "target": "dual-gram-relation-acquisition/README.md"
+    },
+    {
+      "source": "README.md",
+      "target": "SLOPE_FAMILY_SELECTION_CONTINUATION.md"
+    },
+    {
+      "source": "README.md",
+      "target": "slope-family-selector/README.md"
+    },
+    {
+      "source": "README.md",
+      "target": "GAUSSIAN_TENSOR_AND_HIGH_DEGREE_CONTINUATION.md"
+    },
+    {
+      "source": "README.md",
+      "target": "POSITIVE_REFERENCE_BOUNDARY_READOUT.md"
+    },
+    {
+      "source": "README.md",
+      "target": "GAUSSIAN_HIGHER_RANK_MULTIPLICATIVITY.md"
+    },
+    {
+      "source": "README.md",
+      "target": "NORM_FACTOR_BOUNDARY_RECOGNITION.md"
+    },
+    {
+      "source": "README.md",
+      "target": "circle-invariant-gram-control/README.md"
+    },
+    {
+      "source": "README.md",
+      "target": "ALL_RANK_TENSOR_ARITHMETIC_CONTINUATION.md"
+    },
+    {
+      "source": "README.md",
+      "target": "USEFUL_TRICKS_LEDGER.md"
+    },
+    {
+      "source": "README.md",
+      "target": "COMPACT_TENSOR_PROOF_CIRCUITS.md"
+    },
+    {
+      "source": "README.md",
+      "target": "TENSOR_COMPOSITION_AND_GLOBAL_SELECTION_CONTINUATION.md"
+    },
+    {
+      "source": "README.md",
+      "target": "GLOBAL_SEARCH_CONTINUATION.md"
+    },
+    {
+      "source": "README.md",
+      "target": "RECONSTRUCTION_AND_CERTIFICATES.md"
+    },
+    {
+      "source": "README.md",
+      "target": "GLOBAL_CERTIFICATE_CONTINUATION.md"
+    },
+    {
+      "source": "README.md",
+      "target": "DESCENT_AND_CLASS_COVERAGE_CONTINUATION.md"
+    },
+    {
+      "source": "README.md",
+      "target": "unitary-neighbor-theta/README.md"
+    },
+    {
+      "source": "README.md",
+      "target": "GLOBAL_UNITARY_THETA_CONTINUATION.md"
+    },
+    {
+      "source": "README.md",
+      "target": "ALL_METRICS_AND_ONE_WITNESS_CONTINUATION.md"
+    },
+    {
+      "source": "README.md",
+      "target": "../dyadic-single-row/REDUCTION.md"
+    },
+    {
+      "source": "README.md",
+      "target": "../../LAST_BIT_DOUBLING_DECISION.md"
+    },
+    {
+      "source": "README.md",
+      "target": "../dyadic-single-row/HALF_CENTER_GLOBAL_BIT.md"
+    },
+    {
+      "source": "README.md",
+      "target": "CARRY_PREFIX_AUDIT.md"
+    },
+    {
+      "source": "README.md",
+      "target": "FIRST_SHELL_TRANSFER_AUDIT.md"
+    },
+    {
+      "source": "README.md",
+      "target": "PRACTICAL_AUDIT.md"
+    },
+    {
+      "source": "README.md",
+      "target": "../../lean/Problem.lean"
+    },
+    {
+      "source": "README.md",
+      "target": "../../lean/audit.py"
+    },
+    {
+      "source": "README.md",
+      "target": "../original-target-2026-12-05/continuation/UNRESTRICTED_CYCLE_RESULT.md"
+    },
+    {
+      "source": "README.md",
+      "target": "../../research_sources/anthropic_lattices/papers/01-quasi-polynomial-quantum-algorithms.txt"
+    },
+    {
+      "source": "README.md",
+      "target": "SOCRATIC_DISCUSSION.md"
+    },
+    {
+      "source": "README.md",
+      "target": "first_shell_transfer_checks.json"
+    },
+    {
+      "source": "README.md",
+      "target": "practical_checks.json"
+    },
+    {
+      "source": "README.md",
+      "target": "ORBIT_CARRY_AUDIT.md"
+    },
+    {
+      "source": "README.md",
+      "target": "carry_prefix_results.json"
+    },
+    {
+      "source": "SOCRATIC_DISCUSSION.md",
+      "target": "SPARSE_NORM_JET_SECOND_LAYER_CONTINUATION.md"
+    },
+    {
+      "source": "SOCRATIC_DISCUSSION.md",
+      "target": "SPARSE_NORM_JETS_AND_EXACT_READOUT_CONTINUATION.md"
+    },
+    {
+      "source": "SOCRATIC_DISCUSSION.md",
+      "target": "RAMIFIED_SPARSE_TENSOR_CONTINUATION.md"
+    },
+    {
+      "source": "SOCRATIC_DISCUSSION.md",
+      "target": "ODD_NONHOLOMORPHIC_NORM_VALUE_SATURATION.md"
+    },
+    {
+      "source": "SOCRATIC_DISCUSSION.md",
+      "target": "SPARSE_PRIME_POWER_TENSOR_CONTINUATION.md"
+    },
+    {
+      "source": "SOCRATIC_DISCUSSION.md",
+      "target": "SPARSE_CARRY_AND_RESIDUE_SPAN_CONTINUATION.md"
+    },
+    {
+      "source": "SOCRATIC_DISCUSSION.md",
+      "target": "SMALL_DEFECT_CLASS_INVERSION_CONTINUATION.md"
+    },
+    {
+      "source": "SOCRATIC_DISCUSSION.md",
+      "target": "SPARSE_CLASS_PINS_AND_MODULAR_READOUT.md"
+    },
+    {
+      "source": "SOCRATIC_DISCUSSION.md",
+      "target": "SPARSE_PROFILE_RIGIDITY_CONTINUATION.md"
+    },
+    {
+      "source": "SOCRATIC_DISCUSSION.md",
+      "target": "SPARSE_POWER_ACQUISITION_CONTINUATION.md"
+    },
+    {
+      "source": "SOCRATIC_DISCUSSION.md",
+      "target": "SPARSE_TENSOR_RANSAC_CONTINUATION.md"
+    },
+    {
+      "source": "SOCRATIC_DISCUSSION.md",
+      "target": "NORMALIZATION_AND_RIGIDITY_CONTINUATION.md"
+    },
+    {
+      "source": "SOCRATIC_DISCUSSION.md",
+      "target": "POLYNOMIAL_RELATION_ACQUISITION_CONTINUATION.md"
+    },
+    {
+      "source": "SOCRATIC_DISCUSSION.md",
+      "target": "RELATIVE_NORM_POLYNOMIAL_LATTICE_ACQUISITION.md"
+    },
+    {
+      "source": "SOCRATIC_DISCUSSION.md",
+      "target": "dual-gram-relation-acquisition/README.md"
+    },
+    {
+      "source": "SOCRATIC_DISCUSSION.md",
+      "target": "SLOPE_FAMILY_SELECTION_CONTINUATION.md"
+    },
+    {
+      "source": "SOCRATIC_DISCUSSION.md",
+      "target": "slope-family-selector/README.md"
+    },
+    {
+      "source": "SOCRATIC_DISCUSSION.md",
+      "target": "GAUSSIAN_TENSOR_AND_HIGH_DEGREE_CONTINUATION.md"
+    },
+    {
+      "source": "SOCRATIC_DISCUSSION.md",
+      "target": "POSITIVE_REFERENCE_BOUNDARY_READOUT.md"
+    },
+    {
+      "source": "SOCRATIC_DISCUSSION.md",
+      "target": "circle-invariant-gram-control/README.md"
+    },
+    {
+      "source": "SOCRATIC_DISCUSSION.md",
+      "target": "ALL_RANK_TENSOR_ARITHMETIC_CONTINUATION.md"
+    },
+    {
+      "source": "SOCRATIC_DISCUSSION.md",
+      "target": "TENSOR_COMPOSITION_AND_GLOBAL_SELECTION_CONTINUATION.md"
+    },
+    {
+      "source": "SOCRATIC_DISCUSSION.md",
+      "target": "USEFUL_TRICKS_LEDGER.md"
+    },
+    {
+      "source": "SOCRATIC_DISCUSSION.md",
+      "target": "RECONSTRUCTION_AND_CERTIFICATES.md"
+    },
+    {
+      "source": "SOCRATIC_DISCUSSION.md",
+      "target": "GLOBAL_CERTIFICATE_CONTINUATION.md"
+    },
+    {
+      "source": "SOCRATIC_DISCUSSION.md",
+      "target": "ALL_METRICS_AND_ONE_WITNESS_CONTINUATION.md"
+    },
+    {
+      "source": "SOCRATIC_DISCUSSION.md",
+      "target": "GLOBAL_UNITARY_THETA_CONTINUATION.md"
+    },
+    {
+      "source": "SOCRATIC_DISCUSSION.md",
+      "target": "DESCENT_AND_CLASS_COVERAGE_CONTINUATION.md"
+    },
+    {
+      "source": "SOCRATIC_DISCUSSION.md",
+      "target": "FIRST_SHELL_TRANSFER_AUDIT.md"
+    },
+    {
+      "source": "SOCRATIC_DISCUSSION.md",
+      "target": "CARRY_PREFIX_AUDIT.md"
+    },
+    {
+      "source": "SOCRATIC_DISCUSSION.md",
+      "target": "ORBIT_CARRY_AUDIT.md"
+    },
+    {
+      "source": "SOCRATIC_DISCUSSION.md",
+      "target": "GLOBAL_SEARCH_CONTINUATION.md"
+    },
+    {
+      "source": "USEFUL_TRICKS_LEDGER.md",
+      "target": "TWO_LAYER_POLYNOMIAL_NORM_JETS.md"
+    },
+    {
+      "source": "USEFUL_TRICKS_LEDGER.md",
+      "target": "TRACE_NORMALIZED_NORM_JET_RESIDUES.md"
+    },
+    {
+      "source": "USEFUL_TRICKS_LEDGER.md",
+      "target": "RANDOMIZED_PHYSICAL_COEFFICIENT_MODULES.md"
+    },
+    {
+      "source": "USEFUL_TRICKS_LEDGER.md",
+      "target": "AFFINE_UNIT_NORM_ACTION_SCOPE.md"
+    },
+    {
+      "source": "USEFUL_TRICKS_LEDGER.md",
+      "target": "coupled-exact-gram-fallback/README.md"
+    },
+    {
+      "source": "USEFUL_TRICKS_LEDGER.md",
+      "target": "DYADIC_TWO_LAYER_NORM_LINEARIZATION.md"
+    },
+    {
+      "source": "USEFUL_TRICKS_LEDGER.md",
+      "target": "RAMIFIED_BOOLEAN_NORM_VALUE_MODULES.md"
+    },
+    {
+      "source": "USEFUL_TRICKS_LEDGER.md",
+      "target": "DYADIC_RELATIVE_NORM_IMAGE_MODULES.md"
+    },
+    {
+      "source": "USEFUL_TRICKS_LEDGER.md",
+      "target": "DYADIC_TWO_NORM_COORDINATE_MODULES.md"
+    },
+    {
+      "source": "USEFUL_TRICKS_LEDGER.md",
+      "target": "GLOBAL_ODD_NORM_VALUE_SATURATION.md"
+    },
+    {
+      "source": "USEFUL_TRICKS_LEDGER.md",
+      "target": "ODD_NONHOLOMORPHIC_NORM_VALUE_SATURATION.md"
+    },
+    {
+      "source": "USEFUL_TRICKS_LEDGER.md",
+      "target": "JOINT_NORM_RESATURATION_BOUNDARY.md"
+    },
+    {
+      "source": "USEFUL_TRICKS_LEDGER.md",
+      "target": "DYADIC_UNIT_ORDER_VALUE_MODULES.md"
+    },
+    {
+      "source": "USEFUL_TRICKS_LEDGER.md",
+      "target": "coupled-implicit-closure/README.md"
+    },
+    {
+      "source": "USEFUL_TRICKS_LEDGER.md",
+      "target": "TEICHMULLER_DIGIT_VALUE_MODULES.md"
+    },
+    {
+      "source": "USEFUL_TRICKS_LEDGER.md",
+      "target": "UNRAMIFIED_NORM_COEFFICIENT_MODULES.md"
+    },
+    {
+      "source": "USEFUL_TRICKS_LEDGER.md",
+      "target": "DYADIC_NORM_STRATUM_VALUE_MODULE.md"
+    },
+    {
+      "source": "USEFUL_TRICKS_LEDGER.md",
+      "target": "coupled-component-closure/README.md"
+    },
+    {
+      "source": "USEFUL_TRICKS_LEDGER.md",
+      "target": "NEAR_TILING_FOURIER_CLASS_INVERSION.md"
+    },
+    {
+      "source": "USEFUL_TRICKS_LEDGER.md",
+      "target": "KNOWN_HOLE_CLASS_BOX_DECODER.md"
+    },
+    {
+      "source": "USEFUL_TRICKS_LEDGER.md",
+      "target": "SPARSE_VARIANCE_CLASS_BOX_INVERSION.md"
+    },
+    {
+      "source": "USEFUL_TRICKS_LEDGER.md",
+      "target": "QUOTIENT_BACKGROUND_CLASS_INVERSION.md"
+    },
+    {
+      "source": "USEFUL_TRICKS_LEDGER.md",
+      "target": "coupled-bellman-potentials/README.md"
+    },
+    {
+      "source": "USEFUL_TRICKS_LEDGER.md",
+      "target": "coupled-bellman-gap-cover/README.md"
+    },
+    {
+      "source": "USEFUL_TRICKS_LEDGER.md",
+      "target": "SPARSE_ANCHOR_CLOSED_WORD_READOUT.md"
+    },
+    {
+      "source": "USEFUL_TRICKS_LEDGER.md",
+      "target": "TARGET_CLASS_INVERSION_AUDIT.md"
+    },
+    {
+      "source": "USEFUL_TRICKS_LEDGER.md",
+      "target": "COUPLED_GRAPH_SIX_SLOT_TRANSFER.md"
+    },
+    {
+      "source": "USEFUL_TRICKS_LEDGER.md",
+      "target": "graph-syndrome-lift/README.md"
+    },
+    {
+      "source": "USEFUL_TRICKS_LEDGER.md",
+      "target": "SPARSE_PROFILE_RIGIDITY_CONTINUATION.md"
+    },
+    {
+      "source": "USEFUL_TRICKS_LEDGER.md",
+      "target": "../../FOURIER_SQUARE_RECOVERY.md"
+    },
+    {
+      "source": "USEFUL_TRICKS_LEDGER.md",
+      "target": "../../BOUNDED_PROFILE_DESCENT.md"
+    },
+    {
+      "source": "USEFUL_TRICKS_LEDGER.md",
+      "target": "POSITIVE_PROFILE_SUPPORT_LOWER_BOUND.md"
+    },
+    {
+      "source": "USEFUL_TRICKS_LEDGER.md",
+      "target": "FOURIER_ALLOCATION_RELATION_LIST.md"
+    },
+    {
+      "source": "USEFUL_TRICKS_LEDGER.md",
+      "target": "SPARSE_POWER_ACQUISITION_CONTINUATION.md"
+    },
+    {
+      "source": "USEFUL_TRICKS_LEDGER.md",
+      "target": "GLOBAL_BALL_NONHOLOMORPHIC_POWER_ACQUISITION.md"
+    },
+    {
+      "source": "USEFUL_TRICKS_LEDGER.md",
+      "target": "TRACE_NORM_BALL_POWER_ACQUISITION.md"
+    },
+    {
+      "source": "USEFUL_TRICKS_LEDGER.md",
+      "target": "SPARSE_TENSOR_RANSAC_CONTINUATION.md"
+    },
+    {
+      "source": "USEFUL_TRICKS_LEDGER.md",
+      "target": "COMPACT_TENSOR_PROOF_CIRCUITS.md"
+    },
+    {
+      "source": "USEFUL_TRICKS_LEDGER.md",
+      "target": "TENSOR_DIAGONAL_AMPLIFICATION_EXAMPLE.md"
+    },
+    {
+      "source": "USEFUL_TRICKS_LEDGER.md",
+      "target": "COMPACT_TENSOR_GRAM_AND_COMPOSITION.md"
+    },
+    {
+      "source": "USEFUL_TRICKS_LEDGER.md",
+      "target": "GLOBAL_NORM_TENSOR_KERNEL.md"
+    },
+    {
+      "source": "USEFUL_TRICKS_LEDGER.md",
+      "target": "NORM_POLYNOMIAL_GRAM_CORRECTION.md"
+    },
+    {
+      "source": "USEFUL_TRICKS_LEDGER.md",
+      "target": "ALL_RANK_HERMITIAN_TENSOR_KERNEL.md"
+    },
+    {
+      "source": "USEFUL_TRICKS_LEDGER.md",
+      "target": "ALL_RANK_PFAFFIAN_NORM_AUDIT.md"
+    },
+    {
+      "source": "USEFUL_TRICKS_LEDGER.md",
+      "target": "TWO_ENERGY_CONGRUENCE_AGGREGATION.md"
+    },
+    {
+      "source": "USEFUL_TRICKS_LEDGER.md",
+      "target": "NORM_RECTANGLE_AGGREGATION.md"
+    },
+    {
+      "source": "USEFUL_TRICKS_LEDGER.md",
+      "target": "SHARP_DYADIC_NORM_CONGRUENCE.md"
+    },
+    {
+      "source": "USEFUL_TRICKS_LEDGER.md",
+      "target": "HEIGHT_INDEPENDENT_GRAPH_ALIGNMENT_CERTIFICATE.md"
+    },
+    {
+      "source": "USEFUL_TRICKS_LEDGER.md",
+      "target": "GAUSSIAN_BINARY_MINIMUM_MULTIPLICATIVITY.md"
+    },
+    {
+      "source": "USEFUL_TRICKS_LEDGER.md",
+      "target": "gaussian-binary-reduction/README.md"
+    },
+    {
+      "source": "USEFUL_TRICKS_LEDGER.md",
+      "target": "gaussian-tensor-composition/README.md"
+    },
+    {
+      "source": "USEFUL_TRICKS_LEDGER.md",
+      "target": "COMPACT_HIGH_DEGREE_PROFILE_ACQUISITION.md"
+    },
+    {
+      "source": "USEFUL_TRICKS_LEDGER.md",
+      "target": "POSITIVE_REFERENCE_BOUNDARY_READOUT.md"
+    },
+    {
+      "source": "USEFUL_TRICKS_LEDGER.md",
+      "target": "GAUSSIAN_HIGHER_RANK_MULTIPLICATIVITY.md"
+    },
+    {
+      "source": "USEFUL_TRICKS_LEDGER.md",
+      "target": "NORM_FACTOR_BOUNDARY_RECOGNITION.md"
+    },
+    {
+      "source": "USEFUL_TRICKS_LEDGER.md",
+      "target": "circle-invariant-gram-control/README.md"
+    },
+    {
+      "source": "USEFUL_TRICKS_LEDGER.md",
+      "target": "GLOBAL_SLOPE_RELATION_SEARCH.md"
+    },
+    {
+      "source": "USEFUL_TRICKS_LEDGER.md",
+      "target": "ADAPTIVE_NORM_BANK_ACQUISITION.md"
+    },
+    {
+      "source": "USEFUL_TRICKS_LEDGER.md",
+      "target": "NORM_RELATION_SELECTION_AUDIT.md"
+    },
+    {
+      "source": "USEFUL_TRICKS_LEDGER.md",
+      "target": "BASIC_LINEAR_NORM_PROFILE_BOUNDARY.md"
+    },
+    {
+      "source": "USEFUL_TRICKS_LEDGER.md",
+      "target": "POLYNOMIAL_RELATION_ACQUISITION_CONTINUATION.md"
+    },
+    {
+      "source": "USEFUL_TRICKS_LEDGER.md",
+      "target": "HOMOGENEOUS_PRODUCT_REFERENCE_ACQUISITION.md"
+    },
+    {
+      "source": "USEFUL_TRICKS_LEDGER.md",
+      "target": "SHARED_T_PRODUCT_REFERENCE_ACQUISITION.md"
+    },
+    {
+      "source": "USEFUL_TRICKS_LEDGER.md",
+      "target": "ZERO_LOCK_POLYNOMIAL_LATTICE_ACQUISITION.md"
+    },
+    {
+      "source": "USEFUL_TRICKS_LEDGER.md",
+      "target": "NORM_MATRIX_RIGIDITY_AND_LINE_READOUT.md"
+    },
+    {
+      "source": "USEFUL_TRICKS_LEDGER.md",
+      "target": "RELATIVE_NORM_POLYNOMIAL_LATTICE_ACQUISITION.md"
+    },
+    {
+      "source": "USEFUL_TRICKS_LEDGER.md",
+      "target": "slope-family-selector/README.md"
+    },
+    {
+      "source": "USEFUL_TRICKS_LEDGER.md",
+      "target": "../../TENSOR_CERTIFICATE_ROUTE.md"
+    },
+    {
+      "source": "USEFUL_TRICKS_LEDGER.md",
+      "target": "../../TENSOR_ETALE_TRACE.md"
+    },
+    {
+      "source": "USEFUL_TRICKS_LEDGER.md",
+      "target": "../../TENSOR_QUANTUM_SPLIT.md"
+    },
+    {
+      "source": "USEFUL_TRICKS_LEDGER.md",
+      "target": "../../NATIVE_TENSOR_CONTRACTION.md"
+    },
+    {
+      "source": "USEFUL_TRICKS_LEDGER.md",
+      "target": "SPARSE_LOCAL_NORM_VALUE_SPANS.md"
+    },
+    {
+      "source": "USEFUL_TRICKS_LEDGER.md",
+      "target": "finite-field-norm-span-control/README.md"
+    },
+    {
+      "source": "USEFUL_TRICKS_LEDGER.md",
+      "target": "SPARSE_OPTIMAL_FROBENIUS_CARRIES.md"
+    },
+    {
+      "source": "USEFUL_TRICKS_LEDGER.md",
+      "target": "PHYSICAL_CLASS_RECIPROCAL_PREFLIGHT.md"
+    },
+    {
+      "source": "USEFUL_TRICKS_LEDGER.md",
+      "target": "coupled-sparse-anchor-closure/README.md"
+    },
+    {
+      "source": "USEFUL_TRICKS_LEDGER.md",
+      "target": "coupled-sparse-closure-batch/README.md"
+    }
+  ],
+  "portfolio_report_sha256": "8c51eeed50225fe15ae1940bd146f8e4ba170fe99bb0da866cfbee71980af447",
+  "portfolio_minima": [
+    6,
+    2,
+    6,
+    44,
+    2,
+    3,
+    3,
+    3
+  ],
+  "initial_failure": "norm_jet_two_layer_document_check_initial_failure.json",
+  "notes": "Document hashes are snapshots before the final link to this report is added. Code blocks excluded from inline-link scan. Mathematical claims have separate full-read independent reviews.",
+  "seconds": 0.009893457870930433
+}

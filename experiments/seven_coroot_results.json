@@ -1,0 +1,899 @@
+{
+  "protocol_sha256": "e36ebfd8f972c57cc5a430981e7aef500f88e558f0dc9478256d24d9aae079fa",
+  "source_sha256": "912c150c854589a8a04ccfdd9d01532013b8e9e0f38c2450df38e5e8e532cbc0",
+  "scope": "Classical supplied-root verification in two fixed lattices. No reflector discovery experiment.",
+  "glued_case": {
+    "native": {
+      "dimension": 12,
+      "verified_primitive_roots_supplied": 12,
+      "supplied_root_energies": [
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6
+      ],
+      "tested_labels": 233337,
+      "counts_by_squared_label_norm_from_0": [
+        {
+          "outside_lattice": 0,
+          "inside_above_radius": 0,
+          "accepted": 1
+        },
+        {
+          "outside_lattice": 24,
+          "inside_above_radius": 0,
+          "accepted": 0
+        },
+        {
+          "outside_lattice": 236,
+          "inside_above_radius": 0,
+          "accepted": 28
+        },
+        {
+          "outside_lattice": 1552,
+          "inside_above_radius": 0,
+          "accepted": 208
+        },
+        {
+          "outside_lattice": 7080,
+          "inside_above_radius": 572,
+          "accepted": 292
+        },
+        {
+          "outside_lattice": 22984,
+          "inside_above_radius": 2720,
+          "accepted": 168
+        },
+        {
+          "outside_lattice": 57240,
+          "inside_above_radius": 7152,
+          "accepted": 24
+        },
+        {
+          "outside_lattice": 118368,
+          "inside_above_radius": 14688,
+          "accepted": 0
+        }
+      ],
+      "totals": {
+        "outside_lattice": 207484,
+        "inside_above_radius": 25132,
+        "accepted": 721
+      }
+    },
+    "rational_shear": {
+      "dimension": 12,
+      "verified_primitive_roots_supplied": 12,
+      "supplied_root_energies": [
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6
+      ],
+      "tested_labels": 233337,
+      "counts_by_squared_label_norm_from_0": [
+        {
+          "outside_lattice": 0,
+          "inside_above_radius": 0,
+          "accepted": 1
+        },
+        {
+          "outside_lattice": 24,
+          "inside_above_radius": 0,
+          "accepted": 0
+        },
+        {
+          "outside_lattice": 236,
+          "inside_above_radius": 0,
+          "accepted": 28
+        },
+        {
+          "outside_lattice": 1552,
+          "inside_above_radius": 0,
+          "accepted": 208
+        },
+        {
+          "outside_lattice": 7080,
+          "inside_above_radius": 572,
+          "accepted": 292
+        },
+        {
+          "outside_lattice": 22984,
+          "inside_above_radius": 2720,
+          "accepted": 168
+        },
+        {
+          "outside_lattice": 57240,
+          "inside_above_radius": 7152,
+          "accepted": 24
+        },
+        {
+          "outside_lattice": 118368,
+          "inside_above_radius": 14688,
+          "accepted": 0
+        }
+      ],
+      "totals": {
+        "outside_lattice": 207484,
+        "inside_above_radius": 25132,
+        "accepted": 721
+      }
+    },
+    "identical_complete_native_and_sheared_ball": true,
+    "independent_glue_reference": {
+      "class_tuples_considered": 729,
+      "glued_class_tuples": 81,
+      "local_ball_energies_by_class": [
+        {
+          "0": 1,
+          "6": 6
+        },
+        {
+          "2": 3
+        },
+        {
+          "2": 3
+        }
+      ]
+    },
+    "identical_reference_ball": true,
+    "native_point_denominator": 3,
+    "nonreflecting_shortest_count": 36,
+    "squared_minimum": 4,
+    "signed_shortest_count": 36,
+    "ball_counts_by_squared_energy": {
+      "0": 1,
+      "4": 36,
+      "6": 684
+    },
+    "ball_sha256": "899914032b0e92bb1e4fd020d3e25271a5210d97bb811a454b470e3a6f665b54",
+    "signed_shortest_native_numerators": [
+      [
+        -2,
+        1,
+        0,
+        0,
+        -1,
+        -1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        -2,
+        1,
+        0,
+        0,
+        -1,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        -2,
+        1,
+        0,
+        0,
+        2,
+        -1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        -1,
+        -1,
+        0,
+        0,
+        -2,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        -1,
+        -1,
+        0,
+        0,
+        1,
+        -2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        -1,
+        -1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        -1,
+        2,
+        0,
+        0,
+        -2,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        -1,
+        2,
+        0,
+        0,
+        1,
+        -2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        -1,
+        2,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        -2,
+        1,
+        0,
+        0,
+        -1,
+        -1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        -2,
+        1,
+        0,
+        0,
+        -1,
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        -2,
+        1,
+        0,
+        0,
+        2,
+        -1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        -1,
+        -1,
+        0,
+        0,
+        -2,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        -1,
+        -1,
+        0,
+        0,
+        1,
+        -2,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        -1,
+        -1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        -1,
+        2,
+        0,
+        0,
+        -2,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        -1,
+        2,
+        0,
+        0,
+        1,
+        -2,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        -1,
+        2,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        -2,
+        0,
+        0,
+        -1,
+        -1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        -2,
+        0,
+        0,
+        -1,
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        -2,
+        0,
+        0,
+        2,
+        -1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        -1,
+        -1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        -1,
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        2,
+        -1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        2,
+        -1,
+        0,
+        0,
+        -2,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        2,
+        -1,
+        0,
+        0,
+        1,
+        -2,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        2,
+        -1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        -2,
+        0,
+        0,
+        -1,
+        -1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        -2,
+        0,
+        0,
+        -1,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        -2,
+        0,
+        0,
+        2,
+        -1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        -1,
+        -1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        -1,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        2,
+        -1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        2,
+        -1,
+        0,
+        0,
+        -2,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        2,
+        -1,
+        0,
+        0,
+        1,
+        -2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        2,
+        -1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ]
+  },
+  "d4_case": {
+    "dimension": 4,
+    "verified_primitive_roots_supplied": 4,
+    "supplied_root_energies": [
+      2,
+      2,
+      2,
+      2
+    ],
+    "tested_labels": 297,
+    "counts_by_squared_label_norm_from_0": [
+      {
+        "outside_lattice": 0,
+        "inside_above_radius": 0,
+        "accepted": 1
+      },
+      {
+        "outside_lattice": 6,
+        "inside_above_radius": 0,
+        "accepted": 2
+      },
+      {
+        "outside_lattice": 24,
+        "inside_above_radius": 0,
+        "accepted": 0
+      },
+      {
+        "outside_lattice": 24,
+        "inside_above_radius": 2,
+        "accepted": 6
+      },
+      {
+        "outside_lattice": 0,
+        "inside_above_radius": 16,
+        "accepted": 8
+      },
+      {
+        "outside_lattice": 36,
+        "inside_above_radius": 6,
+        "accepted": 6
+      },
+      {
+        "outside_lattice": 96,
+        "inside_above_radius": 0,
+        "accepted": 0
+      },
+      {
+        "outside_lattice": 48,
+        "inside_above_radius": 14,
+        "accepted": 2
+      }
+    ],
+    "totals": {
+      "outside_lattice": 234,
+      "inside_above_radius": 38,
+      "accepted": 25
+    },
+    "squared_minimum": 2,
+    "signed_shortest_count": 24,
+    "ball_counts_by_squared_energy": {
+      "0": 1,
+      "2": 24
+    },
+    "ball_sha256": "8e84048a222bb6148548ad571bd5901f227ed1b9373772a22e331cf96a5ce5bd",
+    "signed_shortest_native_numerators": [
+      [
+        -1,
+        -1,
+        0,
+        0
+      ],
+      [
+        -1,
+        0,
+        -1,
+        0
+      ],
+      [
+        -1,
+        0,
+        0,
+        -1
+      ],
+      [
+        -1,
+        0,
+        0,
+        1
+      ],
+      [
+        -1,
+        0,
+        1,
+        0
+      ],
+      [
+        -1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        -1,
+        -1,
+        0
+      ],
+      [
+        0,
+        -1,
+        0,
+        -1
+      ],
+      [
+        0,
+        -1,
+        0,
+        1
+      ],
+      [
+        0,
+        -1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        -1,
+        -1
+      ],
+      [
+        0,
+        0,
+        -1,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        -1
+      ],
+      [
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        -1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        -1
+      ],
+      [
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        -1,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        -1,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        -1
+      ],
+      [
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        0
+      ]
+    ],
+    "native_point_denominator": 1,
+    "identical_direct_D4_ball": true,
+    "central_root": [
+      0,
+      1,
+      -1,
+      0
+    ],
+    "central_root_readings": [
+      2,
+      -1,
+      -1,
+      -1
+    ],
+    "shell_size_requiring_seven": 2
+  }
+}

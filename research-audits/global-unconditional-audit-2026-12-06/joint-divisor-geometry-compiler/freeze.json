@@ -1,0 +1,24 @@
+{
+  "files": {
+    "PROTOCOL.md": "fde8707c673a652b9e88d1a0250d56d7b6d0e55199f81c89629f454f295543cb",
+    "SOURCE_REVIEW.md": "937b27a25e3e74f112a2b86d3856cf19ede55ce91d8492dbcd2edfa224647447",
+    "arithmetic.py": "c4fbd3f07e26d02e82f1f61781a96ef43a9970f32e16dcbbedfa2ecf6245f446",
+    "build_panel.py": "e29a93ed696f5264b0a65031846d62e71e43d8ff9ffe4cdb3f29dec9261a529d",
+    "check_independent.py": "9cab5e54b63f0f51f8f755dbdc20321d9862c83d74193ac81a78efb7a3c2f8de",
+    "freeze.py": "f9f1c28a780af67e006a64ca8ec804cdd6afd0dbf3739579a6426dca48777bbf",
+    "matrices.py": "49f7463f5a5be5aaa310e73a09cf69b5aca4308797f10d9394d45cd5be777878",
+    "panel.json": "42695773b9c90a43c68dfbccedba3281e84f412935fd343204e1efcbd29872a5",
+    "record_io.py": "a74aa2d15b71e139d12f7ee5fddefd7e621175347758f71c96304e0ed7076ae0",
+    "run_once.py": "280c65d47bc1d67c9b7c1cbc180b900379ffa67d0b052c68398c2b91935c13bc",
+    "run_panel.py": "41a8ac62dcbd2380da42dd4bc98b922178ed0aa3a5a02dcdff8d664e2773b4ce",
+    "solver.py": "519c4f2d2dddbca9f5f08ba66a889fe5ccd7ec1c72e5453c592dae1f9a4db42b",
+    "worker.py": "ce58d820280744456a3ad93eaca4b28a6d3d2c270e08531595ba8fda0ae43cc5"
+  },
+  "limits": {
+    "checker_seconds": 15,
+    "outer_seconds": 35,
+    "producer_seconds": 15
+  },
+  "source_input_and_hash_seconds": 0.0027432080823928118,
+  "status": "SEALED"
+}

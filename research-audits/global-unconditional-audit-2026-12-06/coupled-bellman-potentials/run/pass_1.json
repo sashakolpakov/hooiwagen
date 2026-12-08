@@ -1,0 +1,1 @@
+{"pass":1,"array":"pass_1.u16","entries":4980736,"minimum":2,"maximum":167,"eligible_count":1333742,"minimum_gap":2,"passing":false,"work":{"offered_parabolas":77070336,"hull_removals":36507585,"value_queries":79691776,"state_updates":4194304,"completed_layers":16},"seconds":1.2735027919999999}

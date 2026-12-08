@@ -1,0 +1,792 @@
+{
+  "auxiliary_producer_instrumentation": [
+    "seconds",
+    "inverse Gaussian-elimination pivot values"
+  ],
+  "cases": [
+    {
+      "case_index": 0,
+      "case_sha256": "3c2ea8f80bfbe0403db0048884e5c103eba3af2d87761bc16c07929137b2444e",
+      "catalog_size": 3,
+      "complete_oracle": {
+        "catalog_domination_tests": 48,
+        "minima": [
+          "1",
+          "340282366920938463463374607431768211456",
+          "340282366920938463463374607431768211457",
+          "1"
+        ],
+        "minimum_points": [
+          {
+            "chart": 0,
+            "digit_code": 3
+          },
+          {
+            "chart": 0,
+            "digit_code": 3
+          },
+          {
+            "chart": 0,
+            "digit_code": 2
+          },
+          {
+            "chart": 0,
+            "digit_code": 3
+          }
+        ],
+        "points": 24,
+        "precision": 4,
+        "query_comparisons": 96,
+        "truncated_valuations": 72,
+        "weighted_terms": 288
+      },
+      "contents": [
+        0,
+        0,
+        0
+      ],
+      "forms": 3,
+      "id": "full-n4-depth1",
+      "minima": [
+        "1",
+        "340282366920938463463374607431768211456",
+        "340282366920938463463374607431768211457",
+        "1"
+      ],
+      "stats": {
+        "branching_nodes": 1,
+        "calibration_rows": 9,
+        "catalog_size": 3,
+        "digit_offers": 6,
+        "field": {
+          "coefficient_products": 816,
+          "inverse_pivots": 12,
+          "inverse_updates": 180,
+          "multiplications": 51,
+          "pi_divisions": 9
+        },
+        "max_prefix_length": 2,
+        "query_comparisons": 12,
+        "query_terms": 36,
+        "terminal_nodes": 3,
+        "tree_nodes": 4,
+        "unit_inverses": 3
+      },
+      "status": "PASS",
+      "uncapped_witness_rows": 9
+    },
+    {
+      "case_index": 1,
+      "case_sha256": "49528ab64d99d262cb88458b97168d917ca6aa89eafb537881f941a61628eacf",
+      "catalog_size": 6,
+      "complete_oracle": {
+        "catalog_domination_tests": 672,
+        "minima": [
+          "3",
+          "1020847100762815390390123822295304634368",
+          "1020847100762815390390123822295304634373",
+          "340282366920938463463374607431768211458"
+        ],
+        "minimum_points": [
+          {
+            "chart": 0,
+            "digit_code": 6
+          },
+          {
+            "chart": 0,
+            "digit_code": 6
+          },
+          {
+            "chart": 0,
+            "digit_code": 4
+          },
+          {
+            "chart": 0,
+            "digit_code": 5
+          }
+        ],
+        "points": 192,
+        "precision": 7,
+        "query_comparisons": 768,
+        "truncated_valuations": 1152,
+        "weighted_terms": 4608
+      },
+      "contents": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "forms": 6,
+      "id": "full-n4-depth2",
+      "minima": [
+        "3",
+        "1020847100762815390390123822295304634368",
+        "1020847100762815390390123822295304634373",
+        "340282366920938463463374607431768211458"
+      ],
+      "stats": {
+        "branching_nodes": 4,
+        "calibration_rows": 36,
+        "catalog_size": 6,
+        "digit_offers": 18,
+        "field": {
+          "coefficient_products": 2624,
+          "inverse_pivots": 24,
+          "inverse_updates": 360,
+          "multiplications": 164,
+          "pi_divisions": 38
+        },
+        "max_prefix_length": 3,
+        "query_comparisons": 24,
+        "query_terms": 144,
+        "terminal_nodes": 6,
+        "tree_nodes": 10,
+        "unit_inverses": 6
+      },
+      "status": "PASS",
+      "uncapped_witness_rows": 36
+    },
+    {
+      "case_index": 2,
+      "case_sha256": "8153ffe538d5ca9a413050fe09cc0dbab17148bc1934dfa74a07530d45e2a15f",
+      "catalog_size": 12,
+      "complete_oracle": {
+        "catalog_domination_tests": 79872,
+        "minima": [
+          "7",
+          "2381976568446569244243622252022377480192",
+          "2381976568446569244243622252022377480215",
+          "1361129467683753853853498429727072845827"
+        ],
+        "minimum_points": [
+          {
+            "chart": 0,
+            "digit_code": 12
+          },
+          {
+            "chart": 0,
+            "digit_code": 12
+          },
+          {
+            "chart": 0,
+            "digit_code": 8
+          },
+          {
+            "chart": 0,
+            "digit_code": 9
+          }
+        ],
+        "points": 12288,
+        "precision": 13,
+        "query_comparisons": 49152,
+        "truncated_valuations": 147456,
+        "weighted_terms": 589824
+      },
+      "contents": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "forms": 12,
+      "id": "full-n4-depth3",
+      "minima": [
+        "7",
+        "2381976568446569244243622252022377480192",
+        "2381976568446569244243622252022377480215",
+        "1361129467683753853853498429727072845827"
+      ],
+      "stats": {
+        "branching_nodes": 10,
+        "calibration_rows": 144,
+        "catalog_size": 12,
+        "digit_offers": 48,
+        "field": {
+          "coefficient_products": 8768,
+          "inverse_pivots": 48,
+          "inverse_updates": 720,
+          "multiplications": 548,
+          "pi_divisions": 140
+        },
+        "max_prefix_length": 4,
+        "query_comparisons": 48,
+        "query_terms": 576,
+        "terminal_nodes": 12,
+        "tree_nodes": 22,
+        "unit_inverses": 12
+      },
+      "status": "PASS",
+      "uncapped_witness_rows": 144
+    },
+    {
+      "case_index": 3,
+      "case_sha256": "92a4f8500e436d438c6a23fb1f780557f9592b3d2da66c20e8515296134aab2a",
+      "catalog_size": 3,
+      "complete_oracle": {
+        "catalog_domination_tests": 48,
+        "minima": [
+          "1",
+          "340282366920938463463374607431768211456",
+          "340282366920938463463374607431768211457",
+          "1"
+        ],
+        "minimum_points": [
+          {
+            "chart": 0,
+            "digit_code": 3
+          },
+          {
+            "chart": 0,
+            "digit_code": 3
+          },
+          {
+            "chart": 0,
+            "digit_code": 2
+          },
+          {
+            "chart": 0,
+            "digit_code": 3
+          }
+        ],
+        "points": 24,
+        "precision": 4,
+        "query_comparisons": 96,
+        "truncated_valuations": 72,
+        "weighted_terms": 288
+      },
+      "contents": [
+        0,
+        0,
+        0
+      ],
+      "forms": 3,
+      "id": "full-n8-depth1",
+      "minima": [
+        "1",
+        "340282366920938463463374607431768211456",
+        "340282366920938463463374607431768211457",
+        "1"
+      ],
+      "stats": {
+        "branching_nodes": 1,
+        "calibration_rows": 9,
+        "catalog_size": 3,
+        "digit_offers": 6,
+        "field": {
+          "coefficient_products": 4032,
+          "inverse_pivots": 24,
+          "inverse_updates": 1512,
+          "multiplications": 63,
+          "pi_divisions": 9
+        },
+        "max_prefix_length": 2,
+        "query_comparisons": 12,
+        "query_terms": 36,
+        "terminal_nodes": 3,
+        "tree_nodes": 4,
+        "unit_inverses": 3
+      },
+      "status": "PASS",
+      "uncapped_witness_rows": 9
+    },
+    {
+      "case_index": 4,
+      "case_sha256": "aa82b65e2b059eda56b787b5037af9b28428f681cc024cd2b576ad1cfc3a7585",
+      "catalog_size": 6,
+      "complete_oracle": {
+        "catalog_domination_tests": 672,
+        "minima": [
+          "3",
+          "1020847100762815390390123822295304634368",
+          "1020847100762815390390123822295304634373",
+          "340282366920938463463374607431768211458"
+        ],
+        "minimum_points": [
+          {
+            "chart": 0,
+            "digit_code": 6
+          },
+          {
+            "chart": 0,
+            "digit_code": 6
+          },
+          {
+            "chart": 0,
+            "digit_code": 4
+          },
+          {
+            "chart": 0,
+            "digit_code": 5
+          }
+        ],
+        "points": 192,
+        "precision": 7,
+        "query_comparisons": 768,
+        "truncated_valuations": 1152,
+        "weighted_terms": 4608
+      },
+      "contents": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "forms": 6,
+      "id": "full-n8-depth2",
+      "minima": [
+        "3",
+        "1020847100762815390390123822295304634368",
+        "1020847100762815390390123822295304634373",
+        "340282366920938463463374607431768211458"
+      ],
+      "stats": {
+        "branching_nodes": 4,
+        "calibration_rows": 36,
+        "catalog_size": 6,
+        "digit_offers": 18,
+        "field": {
+          "coefficient_products": 12032,
+          "inverse_pivots": 48,
+          "inverse_updates": 3024,
+          "multiplications": 188,
+          "pi_divisions": 38
+        },
+        "max_prefix_length": 3,
+        "query_comparisons": 24,
+        "query_terms": 144,
+        "terminal_nodes": 6,
+        "tree_nodes": 10,
+        "unit_inverses": 6
+      },
+      "status": "PASS",
+      "uncapped_witness_rows": 36
+    },
+    {
+      "case_index": 5,
+      "case_sha256": "c367aa7e18d64ba3f81cb2e8995e4d3494c190f352bec8b2b1dd3727f435a6bd",
+      "catalog_size": 12,
+      "complete_oracle": {
+        "catalog_domination_tests": 79872,
+        "minima": [
+          "7",
+          "2381976568446569244243622252022377480192",
+          "2381976568446569244243622252022377480215",
+          "1361129467683753853853498429727072845827"
+        ],
+        "minimum_points": [
+          {
+            "chart": 0,
+            "digit_code": 12
+          },
+          {
+            "chart": 0,
+            "digit_code": 12
+          },
+          {
+            "chart": 0,
+            "digit_code": 8
+          },
+          {
+            "chart": 0,
+            "digit_code": 9
+          }
+        ],
+        "points": 12288,
+        "precision": 13,
+        "query_comparisons": 49152,
+        "truncated_valuations": 147456,
+        "weighted_terms": 589824
+      },
+      "contents": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "forms": 12,
+      "id": "full-n8-depth3",
+      "minima": [
+        "7",
+        "2381976568446569244243622252022377480192",
+        "2381976568446569244243622252022377480215",
+        "1361129467683753853853498429727072845827"
+      ],
+      "stats": {
+        "branching_nodes": 10,
+        "calibration_rows": 144,
+        "catalog_size": 12,
+        "digit_offers": 48,
+        "field": {
+          "coefficient_products": 38144,
+          "inverse_pivots": 96,
+          "inverse_updates": 6048,
+          "multiplications": 596,
+          "pi_divisions": 140
+        },
+        "max_prefix_length": 4,
+        "query_comparisons": 48,
+        "query_terms": 576,
+        "terminal_nodes": 12,
+        "tree_nodes": 22,
+        "unit_inverses": 12
+      },
+      "status": "PASS",
+      "uncapped_witness_rows": 144
+    },
+    {
+      "case_index": 6,
+      "case_sha256": "a116e5f52b71934db5c87b75a4a1ddcc92e490de3f84b48f58df902487dc6324",
+      "catalog_size": 12,
+      "complete_oracle": {
+        "catalog_domination_tests": 79872,
+        "minima": [
+          "7",
+          "2381976568446569244243622252022377480192",
+          "2381976568446569244243622252022377480215",
+          "1361129467683753853853498429727072845827"
+        ],
+        "minimum_points": [
+          {
+            "chart": 0,
+            "digit_code": 1
+          },
+          {
+            "chart": 0,
+            "digit_code": 1
+          },
+          {
+            "chart": 0,
+            "digit_code": 2
+          },
+          {
+            "chart": 0,
+            "digit_code": 2
+          }
+        ],
+        "points": 12288,
+        "precision": 13,
+        "query_comparisons": 49152,
+        "truncated_valuations": 147456,
+        "weighted_terms": 589824
+      },
+      "contents": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "forms": 12,
+      "id": "sheared-n8-depth3-height1024",
+      "minima": [
+        "7",
+        "2381976568446569244243622252022377480192",
+        "2381976568446569244243622252022377480215",
+        "1361129467683753853853498429727072845827"
+      ],
+      "stats": {
+        "branching_nodes": 10,
+        "calibration_rows": 144,
+        "catalog_size": 12,
+        "digit_offers": 48,
+        "field": {
+          "coefficient_products": 38336,
+          "inverse_pivots": 96,
+          "inverse_updates": 6048,
+          "multiplications": 599,
+          "pi_divisions": 143
+        },
+        "max_prefix_length": 4,
+        "query_comparisons": 48,
+        "query_terms": 576,
+        "terminal_nodes": 12,
+        "tree_nodes": 22,
+        "unit_inverses": 12
+      },
+      "status": "PASS",
+      "uncapped_witness_rows": 144
+    },
+    {
+      "case_index": 7,
+      "case_sha256": "533aad7eb4ad876a06ebdad532e6b676a985017cb7718ded0ffc7aa4f42b7867",
+      "catalog_size": 4,
+      "complete_oracle": {
+        "catalog_domination_tests": 544,
+        "minima": [
+          "8",
+          "2722258935367507707706996859454145691648",
+          "2722258935367507707706996859454145691680",
+          "1701411834604692317316873037158841057284"
+        ],
+        "minimum_points": [
+          {
+            "chart": 0,
+            "digit_code": 3
+          },
+          {
+            "chart": 0,
+            "digit_code": 3
+          },
+          {
+            "chart": 0,
+            "digit_code": 3
+          },
+          {
+            "chart": 0,
+            "digit_code": 6
+          }
+        ],
+        "points": 192,
+        "precision": 7,
+        "query_comparisons": 768,
+        "truncated_valuations": 1152,
+        "weighted_terms": 4608
+      },
+      "contents": [
+        0,
+        1,
+        2,
+        0,
+        1,
+        2
+      ],
+      "forms": 6,
+      "id": "mixed-depth-and-content-n8",
+      "minima": [
+        "8",
+        "2722258935367507707706996859454145691648",
+        "2722258935367507707706996859454145691680",
+        "1701411834604692317316873037158841057284"
+      ],
+      "stats": {
+        "branching_nodes": 2,
+        "calibration_rows": 24,
+        "catalog_size": 4,
+        "digit_offers": 14,
+        "field": {
+          "coefficient_products": 12352,
+          "inverse_pivots": 48,
+          "inverse_updates": 3024,
+          "multiplications": 193,
+          "pi_divisions": 75
+        },
+        "max_prefix_length": 3,
+        "query_comparisons": 16,
+        "query_terms": 96,
+        "terminal_nodes": 4,
+        "tree_nodes": 6,
+        "unit_inverses": 6
+      },
+      "status": "PASS",
+      "uncapped_witness_rows": 24
+    },
+    {
+      "case_index": 8,
+      "case_sha256": "3beedc469c13708be163689d57fb1159f1d4554c48625d1a83ad2ee40c26eaee",
+      "catalog_size": 3,
+      "complete_oracle": {
+        "catalog_domination_tests": 384,
+        "minima": [
+          "2",
+          "680564733841876926926749214863536422912",
+          "680564733841876926926749214863536422918",
+          "340282366920938463463374607431768211457"
+        ],
+        "minimum_points": [
+          {
+            "chart": 0,
+            "digit_code": 3
+          },
+          {
+            "chart": 0,
+            "digit_code": 3
+          },
+          {
+            "chart": 1,
+            "digit_code": 1
+          },
+          {
+            "chart": 0,
+            "digit_code": 2
+          }
+        ],
+        "points": 192,
+        "precision": 7,
+        "query_comparisons": 768,
+        "truncated_valuations": 1152,
+        "weighted_terms": 4608
+      },
+      "contents": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "forms": 6,
+      "id": "gaussian-six-lift-n8",
+      "minima": [
+        "2",
+        "680564733841876926926749214863536422912",
+        "680564733841876926926749214863536422918",
+        "340282366920938463463374607431768211457"
+      ],
+      "stats": {
+        "branching_nodes": 1,
+        "calibration_rows": 18,
+        "catalog_size": 3,
+        "digit_offers": 12,
+        "field": {
+          "coefficient_products": 8192,
+          "inverse_pivots": 48,
+          "inverse_updates": 3024,
+          "multiplications": 128,
+          "pi_divisions": 26
+        },
+        "max_prefix_length": 2,
+        "query_comparisons": 12,
+        "query_terms": 72,
+        "terminal_nodes": 3,
+        "tree_nodes": 4,
+        "unit_inverses": 6
+      },
+      "status": "PASS",
+      "uncapped_witness_rows": 18
+    },
+    {
+      "case_index": 9,
+      "case_sha256": "d38ddfabea60c97b24dc20aaec357b76da5533b4667aec8ae62f9df3cf10522d",
+      "catalog_size": 1,
+      "complete_oracle": {
+        "catalog_domination_tests": 48,
+        "minima": [
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "minimum_points": [
+          {
+            "chart": 1,
+            "digit_code": 0
+          },
+          {
+            "chart": 1,
+            "digit_code": 0
+          },
+          {
+            "chart": 1,
+            "digit_code": 0
+          },
+          {
+            "chart": 1,
+            "digit_code": 0
+          }
+        ],
+        "points": 48,
+        "precision": 5,
+        "query_comparisons": 192,
+        "truncated_valuations": 192,
+        "weighted_terms": 768
+      },
+      "contents": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "forms": 4,
+      "id": "missing-projective-class-n4",
+      "minima": [
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "stats": {
+        "branching_nodes": 0,
+        "calibration_rows": 4,
+        "catalog_size": 1,
+        "digit_offers": 0,
+        "field": {
+          "coefficient_products": 160,
+          "inverse_pivots": 0,
+          "inverse_updates": 0,
+          "multiplications": 10,
+          "pi_divisions": 1
+        },
+        "max_prefix_length": 1,
+        "query_comparisons": 4,
+        "query_terms": 16,
+        "terminal_nodes": 1,
+        "tree_nodes": 1,
+        "unit_inverses": 0
+      },
+      "status": "PASS",
+      "uncapped_witness_rows": 4
+    }
+  ],
+  "corruptions": [
+    {
+      "name": "wrong_weighted_minimum",
+      "rejected": true
+    },
+    {
+      "name": "wrong_terminal_word",
+      "rejected": true
+    },
+    {
+      "name": "wrong_root_partition",
+      "rejected": true
+    }
+  ],
+  "freeze_sha256": "b2888bde3d333e9feda9a302f416f887250c8e92c2b09ea5038055e3e0c458f2",
+  "initial_inventory_sha256": "61fc121525c2081d1872aec9c16d85a2a3a60b1e8691c0cd2a61bd557d1ed07b",
+  "methods": [
+    "independent pi-basis arithmetic",
+    "full finite P1 oracle by Gray-code evaluation",
+    "componentwise universal catalog domination",
+    "exact uncapped leaf valuations"
+  ],
+  "missing_cases": [],
+  "oracle_totals": {
+    "catalog_domination_tests": 242032,
+    "points": 37728,
+    "query_comparisons": 150912,
+    "truncated_valuations": 447312,
+    "weighted_terms": 1789248
+  },
+  "panel_sha256": "c5922def1feef84d9b72ad304921519b347671a7594b6a2690fd16112205cd88",
+  "results_sha256": "b8889947c565f2dc247f518c72d452556de9a42e46c7e04853fe438ff3fcedc6",
+  "seconds": 2.3543505410198122,
+  "status": "PASS"
+}

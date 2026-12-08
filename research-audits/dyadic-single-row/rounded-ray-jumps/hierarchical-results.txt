@@ -1,0 +1,8 @@
+Small exhaustive comparisons: 5250 passed
+Signed hierarchical comparisons: 96 passed (120 fast witnesses, 544 explicit slow events)
+Mixed-sign seam: both strict cells decode to zero
+Ideal control: n=8, a=3, radix=2^20, Q=6562, rank=8, index=6562
+Distinct interior jumps: 730751515564403527815533951863390402984402223104
+Integer hull: 2e0+(3I−J)Z^8; 8 fast witnesses in 8 probes, 0 slow events
+Coefficient cap 1: 17/17 strictly attained on the full period, 0/17 in this interval
+Exact interval minimum 2, strict witness at 2/Q: (-1, 1, 0, 0, 0, 0, 0, 0)

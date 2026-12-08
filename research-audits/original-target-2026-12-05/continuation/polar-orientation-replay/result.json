@@ -1,0 +1,958 @@
+{
+  "manifest_sha256": "cd1907f491d2c6e5f202e919b9ded6f1f9d16195e3743a8b626ff200b52bae97",
+  "cases": [
+    {
+      "n": 2,
+      "prime": 5,
+      "root": 2,
+      "h": 2,
+      "cap": 3,
+      "M": 5,
+      "physical": {
+        "words_including_zero": 13,
+        "orbits": 3,
+        "marked_words": 3,
+        "orbit_count_by_grade": [
+          0,
+          0,
+          1,
+          2
+        ],
+        "mark_count_by_grade": [
+          0,
+          0,
+          1,
+          2
+        ],
+        "orbits_by_first_nonzero_track": {
+          "0": 3
+        },
+        "orbits_by_mark_multiplicity": {
+          "1": 3
+        },
+        "orbits_by_track_k_s": [
+          [
+            0,
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            0,
+            1,
+            1
+          ]
+        ],
+        "polar_bits_by_grade": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "prefix_bit": 1,
+        "polar_classes_checked": 4
+      },
+      "native": {
+        "words_including_zero": 9,
+        "orbits": 2,
+        "marked_words": 2,
+        "orbit_count_by_grade": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "mark_count_by_grade": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "orbits_by_first_nonzero_track": {
+          "0": 2
+        },
+        "orbits_by_mark_multiplicity": {
+          "1": 2
+        },
+        "orbits_by_track_k_s": [
+          [
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            1,
+            1
+          ]
+        ],
+        "polar_bits_by_grade": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "prefix_bit": 0,
+        "polar_classes_checked": 4
+      }
+    },
+    {
+      "n": 2,
+      "prime": 5,
+      "root": 2,
+      "h": 4,
+      "cap": 3,
+      "M": 17,
+      "physical": {
+        "words_including_zero": 13,
+        "orbits": 3,
+        "marked_words": 3,
+        "orbit_count_by_grade": [
+          0,
+          0,
+          1,
+          2
+        ],
+        "mark_count_by_grade": [
+          0,
+          0,
+          1,
+          2
+        ],
+        "orbits_by_first_nonzero_track": {
+          "0": 3
+        },
+        "orbits_by_mark_multiplicity": {
+          "1": 3
+        },
+        "orbits_by_track_k_s": [
+          [
+            0,
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            0,
+            1,
+            1
+          ]
+        ],
+        "polar_bits_by_grade": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "prefix_bit": 1,
+        "polar_classes_checked": 4
+      },
+      "native": {
+        "words_including_zero": 13,
+        "orbits": 3,
+        "marked_words": 3,
+        "orbit_count_by_grade": [
+          0,
+          0,
+          1,
+          2
+        ],
+        "mark_count_by_grade": [
+          0,
+          0,
+          1,
+          2
+        ],
+        "orbits_by_first_nonzero_track": {
+          "0": 3
+        },
+        "orbits_by_mark_multiplicity": {
+          "1": 3
+        },
+        "orbits_by_track_k_s": [
+          [
+            0,
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            0,
+            1,
+            1
+          ]
+        ],
+        "polar_bits_by_grade": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "prefix_bit": 1,
+        "polar_classes_checked": 6
+      }
+    },
+    {
+      "n": 2,
+      "prime": 5,
+      "root": 2,
+      "h": 8,
+      "cap": 10,
+      "M": 65,
+      "physical": {
+        "words_including_zero": 121,
+        "orbits": 30,
+        "marked_words": 30,
+        "orbit_count_by_grade": [
+          0,
+          0,
+          1,
+          2,
+          1,
+          4,
+          4,
+          2,
+          1,
+          4,
+          11
+        ],
+        "mark_count_by_grade": [
+          0,
+          0,
+          1,
+          2,
+          1,
+          4,
+          4,
+          2,
+          1,
+          4,
+          11
+        ],
+        "orbits_by_first_nonzero_track": {
+          "0": 28,
+          "1": 2
+        },
+        "orbits_by_mark_multiplicity": {
+          "1": 30
+        },
+        "orbits_by_track_k_s": [
+          [
+            0,
+            0,
+            0,
+            16
+          ],
+          [
+            0,
+            0,
+            1,
+            6
+          ],
+          [
+            0,
+            1,
+            0,
+            4
+          ],
+          [
+            0,
+            1,
+            1,
+            2
+          ],
+          [
+            1,
+            0,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1,
+            1
+          ]
+        ],
+        "polar_bits_by_grade": [
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        "prefix_bit": 0,
+        "polar_classes_checked": 8
+      },
+      "native": {
+        "words_including_zero": 121,
+        "orbits": 30,
+        "marked_words": 30,
+        "orbit_count_by_grade": [
+          0,
+          0,
+          1,
+          2,
+          1,
+          4,
+          4,
+          2,
+          1,
+          4,
+          11
+        ],
+        "mark_count_by_grade": [
+          0,
+          0,
+          1,
+          2,
+          1,
+          4,
+          4,
+          2,
+          1,
+          4,
+          11
+        ],
+        "orbits_by_first_nonzero_track": {
+          "0": 30
+        },
+        "orbits_by_mark_multiplicity": {
+          "1": 30
+        },
+        "orbits_by_track_k_s": [
+          [
+            0,
+            0,
+            0,
+            16
+          ],
+          [
+            0,
+            0,
+            1,
+            6
+          ],
+          [
+            0,
+            1,
+            0,
+            4
+          ],
+          [
+            0,
+            1,
+            1,
+            2
+          ],
+          [
+            0,
+            3,
+            0,
+            1
+          ],
+          [
+            0,
+            3,
+            1,
+            1
+          ]
+        ],
+        "polar_bits_by_grade": [
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        "prefix_bit": 0,
+        "polar_classes_checked": 10
+      }
+    },
+    {
+      "n": 4,
+      "prime": 17,
+      "root": 2,
+      "h": 3,
+      "cap": 3,
+      "M": 10,
+      "physical": {
+        "words_including_zero": 33,
+        "orbits": 4,
+        "marked_words": 8,
+        "orbit_count_by_grade": [
+          0,
+          0,
+          0,
+          4
+        ],
+        "mark_count_by_grade": [
+          0,
+          0,
+          0,
+          8
+        ],
+        "orbits_by_first_nonzero_track": {
+          "0": 4
+        },
+        "orbits_by_mark_multiplicity": {
+          "1": 2,
+          "3": 2
+        },
+        "orbits_by_track_k_s": [
+          [
+            0,
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            0,
+            1,
+            1
+          ],
+          [
+            0,
+            0,
+            2,
+            1
+          ]
+        ],
+        "polar_bits_by_grade": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "prefix_bit": 0,
+        "polar_classes_checked": 8
+      },
+      "native": {
+        "words_including_zero": 33,
+        "orbits": 4,
+        "marked_words": 8,
+        "orbit_count_by_grade": [
+          0,
+          0,
+          0,
+          4
+        ],
+        "mark_count_by_grade": [
+          0,
+          0,
+          0,
+          8
+        ],
+        "orbits_by_first_nonzero_track": {
+          "0": 4
+        },
+        "orbits_by_mark_multiplicity": {
+          "1": 2,
+          "3": 2
+        },
+        "orbits_by_track_k_s": [
+          [
+            0,
+            0,
+            0,
+            4
+          ]
+        ],
+        "polar_bits_by_grade": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "prefix_bit": 0,
+        "polar_classes_checked": 12
+      }
+    },
+    {
+      "n": 4,
+      "prime": 17,
+      "root": 2,
+      "h": 7,
+      "cap": 5,
+      "M": 50,
+      "physical": {
+        "words_including_zero": 225,
+        "orbits": 28,
+        "marked_words": 58,
+        "orbit_count_by_grade": [
+          0,
+          0,
+          0,
+          4,
+          10,
+          14
+        ],
+        "mark_count_by_grade": [
+          0,
+          0,
+          0,
+          8,
+          20,
+          30
+        ],
+        "orbits_by_first_nonzero_track": {
+          "0": 27,
+          "1": 1
+        },
+        "orbits_by_mark_multiplicity": {
+          "1": 13,
+          "3": 15
+        },
+        "orbits_by_track_k_s": [
+          [
+            0,
+            0,
+            0,
+            15
+          ],
+          [
+            0,
+            0,
+            1,
+            8
+          ],
+          [
+            0,
+            0,
+            2,
+            3
+          ],
+          [
+            0,
+            0,
+            3,
+            1
+          ],
+          [
+            1,
+            0,
+            0,
+            1
+          ]
+        ],
+        "polar_bits_by_grade": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "prefix_bit": 0,
+        "polar_classes_checked": 16
+      },
+      "native": {
+        "words_including_zero": 225,
+        "orbits": 28,
+        "marked_words": 56,
+        "orbit_count_by_grade": [
+          0,
+          0,
+          0,
+          4,
+          10,
+          14
+        ],
+        "mark_count_by_grade": [
+          0,
+          0,
+          0,
+          8,
+          20,
+          28
+        ],
+        "orbits_by_first_nonzero_track": {
+          "0": 28
+        },
+        "orbits_by_mark_multiplicity": {
+          "1": 14,
+          "3": 14
+        },
+        "orbits_by_track_k_s": [
+          [
+            0,
+            0,
+            0,
+            18
+          ],
+          [
+            0,
+            0,
+            1,
+            5
+          ],
+          [
+            0,
+            0,
+            2,
+            3
+          ],
+          [
+            0,
+            0,
+            3,
+            2
+          ]
+        ],
+        "polar_bits_by_grade": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "prefix_bit": 0,
+        "polar_classes_checked": 16
+      }
+    },
+    {
+      "n": 8,
+      "prime": 17,
+      "root": 3,
+      "h": 2,
+      "cap": 3,
+      "M": 5,
+      "physical": {
+        "words_including_zero": 305,
+        "orbits": 19,
+        "marked_words": 51,
+        "orbit_count_by_grade": [
+          0,
+          0,
+          1,
+          18
+        ],
+        "mark_count_by_grade": [
+          0,
+          0,
+          1,
+          50
+        ],
+        "orbits_by_first_nonzero_track": {
+          "0": 17,
+          "1": 2
+        },
+        "orbits_by_mark_multiplicity": {
+          "1": 9,
+          "3": 6,
+          "5": 2,
+          "7": 2
+        },
+        "orbits_by_track_k_s": [
+          [
+            0,
+            0,
+            0,
+            10
+          ],
+          [
+            0,
+            0,
+            1,
+            4
+          ],
+          [
+            0,
+            0,
+            2,
+            2
+          ],
+          [
+            0,
+            0,
+            4,
+            1
+          ],
+          [
+            1,
+            0,
+            0,
+            2
+          ]
+        ],
+        "polar_bits_by_grade": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "prefix_bit": 1,
+        "polar_classes_checked": 16
+      },
+      "native": {
+        "words_including_zero": 289,
+        "orbits": 18,
+        "marked_words": 46,
+        "orbit_count_by_grade": [
+          0,
+          0,
+          1,
+          17
+        ],
+        "mark_count_by_grade": [
+          0,
+          0,
+          1,
+          45
+        ],
+        "orbits_by_first_nonzero_track": {
+          "0": 18
+        },
+        "orbits_by_mark_multiplicity": {
+          "1": 9,
+          "3": 5,
+          "5": 3,
+          "7": 1
+        },
+        "orbits_by_track_k_s": [
+          [
+            0,
+            0,
+            0,
+            9
+          ],
+          [
+            0,
+            0,
+            1,
+            4
+          ],
+          [
+            0,
+            0,
+            2,
+            2
+          ],
+          [
+            0,
+            0,
+            4,
+            1
+          ],
+          [
+            0,
+            1,
+            0,
+            2
+          ]
+        ],
+        "polar_bits_by_grade": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "prefix_bit": 0,
+        "polar_classes_checked": 16
+      }
+    },
+    {
+      "n": 8,
+      "prime": 17,
+      "root": 3,
+      "h": 4,
+      "cap": 3,
+      "M": 17,
+      "physical": {
+        "words_including_zero": 305,
+        "orbits": 19,
+        "marked_words": 51,
+        "orbit_count_by_grade": [
+          0,
+          0,
+          1,
+          18
+        ],
+        "mark_count_by_grade": [
+          0,
+          0,
+          1,
+          50
+        ],
+        "orbits_by_first_nonzero_track": {
+          "0": 17,
+          "1": 2
+        },
+        "orbits_by_mark_multiplicity": {
+          "1": 9,
+          "3": 6,
+          "5": 2,
+          "7": 2
+        },
+        "orbits_by_track_k_s": [
+          [
+            0,
+            0,
+            0,
+            10
+          ],
+          [
+            0,
+            0,
+            1,
+            4
+          ],
+          [
+            0,
+            0,
+            2,
+            2
+          ],
+          [
+            0,
+            0,
+            4,
+            1
+          ],
+          [
+            1,
+            0,
+            0,
+            2
+          ]
+        ],
+        "polar_bits_by_grade": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "prefix_bit": 1,
+        "polar_classes_checked": 16
+      },
+      "native": {
+        "words_including_zero": 305,
+        "orbits": 19,
+        "marked_words": 51,
+        "orbit_count_by_grade": [
+          0,
+          0,
+          1,
+          18
+        ],
+        "mark_count_by_grade": [
+          0,
+          0,
+          1,
+          50
+        ],
+        "orbits_by_first_nonzero_track": {
+          "0": 19
+        },
+        "orbits_by_mark_multiplicity": {
+          "1": 9,
+          "3": 6,
+          "5": 2,
+          "7": 2
+        },
+        "orbits_by_track_k_s": [
+          [
+            0,
+            0,
+            0,
+            10
+          ],
+          [
+            0,
+            0,
+            1,
+            4
+          ],
+          [
+            0,
+            0,
+            2,
+            2
+          ],
+          [
+            0,
+            0,
+            4,
+            1
+          ],
+          [
+            0,
+            2,
+            0,
+            2
+          ]
+        ],
+        "polar_bits_by_grade": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "prefix_bit": 1,
+        "polar_classes_checked": 24
+      }
+    }
+  ],
+  "explicit_high_valuation_orbits": [
+    {
+      "n": 2,
+      "word": [
+        60,
+        60
+      ],
+      "k": 2,
+      "s": 1,
+      "pi_valuation": 5,
+      "marked_rotations": 1
+    },
+    {
+      "n": 4,
+      "word": [
+        136,
+        136,
+        136,
+        136
+      ],
+      "k": 3,
+      "s": 3,
+      "pi_valuation": 15,
+      "marked_rotations": 1
+    },
+    {
+      "n": 8,
+      "word": [
+        136,
+        136,
+        136,
+        136,
+        136,
+        136,
+        136,
+        136
+      ],
+      "k": 3,
+      "s": 7,
+      "pi_valuation": 31,
+      "marked_rotations": 1
+    }
+  ]
+}

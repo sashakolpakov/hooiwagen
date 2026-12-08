@@ -1,0 +1,15 @@
+ordinary entry gcd 1; initial H = 325000
+Gaussian Smith factors 1, 2 + I, 1 + 3*I, 1 + 3*I, 19 + 17*I; oriented median 1 - 3*I
+minimum H_g = 1300 (index improvement 250x)
+176 primitive oriented pairs checked, |a|,|b| <= 8
+minimizing pairs in the box: [(-3, -1), (-1, 3), (1, -3), (3, 1)]
+  g=(1,0)  direct HNF index 325000
+  g=(1,-1)  direct HNF index 162500
+  g=(2,-1)  direct HNF index 2600
+  g=(1,-3)  direct HNF index 1300
+  g=(1,3)  direct HNF index 507812500
+all 176 projected HNFs equal the annihilator-divisor HNF; 140 multipliers strictly shrink in norm
+  k=(7, 5) -> (1, -1), identical projection, physical Schur grades multiplied by 37
+Separate physical count check, weights (100,100,1):
+  g=(1,0)  H_g 5, carries of Schur grade < 5: 5
+  g=(2,-1)  H_g 25, carries of Schur grade < 5: 1

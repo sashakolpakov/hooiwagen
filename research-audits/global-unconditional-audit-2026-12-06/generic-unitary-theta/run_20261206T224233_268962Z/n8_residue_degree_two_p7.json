@@ -1,0 +1,300 @@
+{
+  "name": "n8_residue_degree_two_p7",
+  "fixture_file": "tiny_fixtures.json",
+  "input_entry_max_bits": 6,
+  "input_denominator_bits": 3,
+  "result": {
+    "status": "complete",
+    "input_model": "rational coefficient basis; vectors are columns",
+    "n": 8,
+    "N": 49,
+    "cap": 2,
+    "theta": [
+      1,
+      16,
+      112
+    ],
+    "minimum": 1,
+    "minimum_witness": {
+      "numerator": [
+        2,
+        0,
+        2,
+        -2,
+        4,
+        1,
+        -4,
+        -2
+      ],
+      "denominator": 7,
+      "original_basis_coordinates": [
+        -3,
+        -2,
+        4,
+        2,
+        2,
+        1,
+        -4,
+        -2
+      ],
+      "energy": 1,
+      "verified_original_basis_membership": true,
+      "verified_original_gram_energy": true
+    },
+    "witnesses_by_energy": {
+      "0": {
+        "numerator": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "denominator": 1,
+        "original_basis_coordinates": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "energy": 0,
+        "verified_original_basis_membership": true,
+        "verified_original_gram_energy": true
+      },
+      "1": {
+        "numerator": [
+          2,
+          0,
+          2,
+          -2,
+          4,
+          1,
+          -4,
+          -2
+        ],
+        "denominator": 7,
+        "original_basis_coordinates": [
+          -3,
+          -2,
+          4,
+          2,
+          2,
+          1,
+          -4,
+          -2
+        ],
+        "energy": 1,
+        "verified_original_basis_membership": true,
+        "verified_original_gram_energy": true
+      },
+      "2": {
+        "numerator": [
+          -6,
+          0,
+          -6,
+          -1,
+          2,
+          4,
+          -2,
+          -1
+        ],
+        "denominator": 7,
+        "original_basis_coordinates": [
+          -1,
+          -1,
+          1,
+          1,
+          1,
+          1,
+          -2,
+          -1
+        ],
+        "energy": 2,
+        "verified_original_basis_membership": true,
+        "verified_original_gram_energy": true
+      }
+    },
+    "X_hnf_diagonal": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      7,
+      7
+    ],
+    "Y_hnf_diagonal": [
+      7,
+      7,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "denominator_order_histogram": {
+      "1": 1,
+      "7": 48
+    },
+    "orbit_size_histogram": {
+      "1": 1,
+      "16": 3
+    },
+    "orbits_processed": 4,
+    "denominator_cosets": 49,
+    "peak_states": 65,
+    "state_bound": 147,
+    "work": {
+      "coordinate_options_considered": 160,
+      "coordinate_options_rejected": 78,
+      "states_processed": 564,
+      "transition_attempts": 1469,
+      "accepted_updates": 898,
+      "layers_completed": 32,
+      "cap_rejected_transitions": 571,
+      "merged_updates": 135,
+      "final_wrong_syndrome_states": 198,
+      "final_target_states": 5
+    },
+    "X_reduction_calls": 396,
+    "Y_reduction_calls": 49,
+    "generator_permutations_acquired": 8,
+    "generator_permutation_entries": 392,
+    "bounded_digit_permutation_entries": 1960,
+    "scalar_quotient_permutation_entries": 49,
+    "quotient_box_integer_entries": 784,
+    "full_rank_column_hnf_calls": 4,
+    "validation": {
+      "integral_gram": true,
+      "gram_determinant_one": true,
+      "integral_scalar_rotation": true,
+      "odd_intersection_index": true,
+      "all_nonzero_scalar_orbits_free": true
+    },
+    "setup_seconds": 0.0010886250529438257,
+    "permutation_seconds": 0.0009980839677155018,
+    "seconds": 0.011555542005226016,
+    "orbits": [
+      {
+        "representative_label": 0,
+        "orbit_size": 1,
+        "denominator_order": 1,
+        "baseline_scaled": 0,
+        "cost_cap": 2,
+        "target_syndrome": 0,
+        "theta_one_fiber": [
+          1,
+          0,
+          0
+        ],
+        "peak_states": 65,
+        "state_bound": 147,
+        "work": {
+          "coordinate_options_considered": 40,
+          "coordinate_options_rejected": 16,
+          "states_processed": 216,
+          "transition_attempts": 648,
+          "accepted_updates": 344,
+          "layers_completed": 8,
+          "cap_rejected_transitions": 304,
+          "merged_updates": 64,
+          "final_wrong_syndrome_states": 64,
+          "final_target_states": 1
+        }
+      },
+      {
+        "representative_label": 1,
+        "orbit_size": 16,
+        "denominator_order": 7,
+        "baseline_scaled": 3,
+        "cost_cap": 11,
+        "target_syndrome": 32,
+        "theta_one_fiber": [
+          0,
+          0,
+          2
+        ],
+        "peak_states": 46,
+        "state_bound": 147,
+        "work": {
+          "coordinate_options_considered": 40,
+          "coordinate_options_rejected": 17,
+          "states_processed": 121,
+          "transition_attempts": 345,
+          "accepted_updates": 188,
+          "layers_completed": 8,
+          "cap_rejected_transitions": 157,
+          "merged_updates": 22,
+          "final_wrong_syndrome_states": 45,
+          "final_target_states": 1
+        }
+      },
+      {
+        "representative_label": 2,
+        "orbit_size": 16,
+        "denominator_order": 7,
+        "baseline_scaled": 5,
+        "cost_cap": 9,
+        "target_syndrome": 8,
+        "theta_one_fiber": [
+          0,
+          1,
+          3
+        ],
+        "peak_states": 46,
+        "state_bound": 147,
+        "work": {
+          "coordinate_options_considered": 40,
+          "coordinate_options_rejected": 22,
+          "states_processed": 108,
+          "transition_attempts": 236,
+          "accepted_updates": 177,
+          "layers_completed": 8,
+          "cap_rejected_transitions": 59,
+          "merged_updates": 24,
+          "final_wrong_syndrome_states": 44,
+          "final_target_states": 2
+        }
+      },
+      {
+        "representative_label": 3,
+        "orbit_size": 16,
+        "denominator_order": 7,
+        "baseline_scaled": 6,
+        "cost_cap": 8,
+        "target_syndrome": 40,
+        "theta_one_fiber": [
+          0,
+          0,
+          2
+        ],
+        "peak_states": 46,
+        "state_bound": 147,
+        "work": {
+          "coordinate_options_considered": 40,
+          "coordinate_options_rejected": 23,
+          "states_processed": 119,
+          "transition_attempts": 240,
+          "accepted_updates": 189,
+          "layers_completed": 8,
+          "cap_rejected_transitions": 51,
+          "merged_updates": 25,
+          "final_wrong_syndrome_states": 45,
+          "final_target_states": 1
+        }
+      }
+    ]
+  },
+  "index_postcheck": true,
+  "status": "PASS",
+  "worker_seconds_including_postchecks": 0.0118864169344306
+}

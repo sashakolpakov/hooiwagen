@@ -1,0 +1,32 @@
+{
+  "kind": "post hoc comparison with completed selector",
+  "python": "3.14.6",
+  "flint": "0.9.0",
+  "seconds_per_case": 60,
+  "cases": [
+    "fresh-nonfree-2",
+    "hermitian-nonfree-12",
+    "hermitian-nonfree-13",
+    "hermitian-nonfree-14",
+    "hermitian-nonfree-15"
+  ],
+  "sha256": {
+    "research-audits/dyadic-single-row/affine-orbit-diagnostic/diagnose.py": "40bf763ff4833a4a10c842de218fe3a0586523cba085cfca02487d9e8defba78",
+    "research-audits/dyadic-single-row/affine-orbit-diagnostic/PROTOCOL.md": "54ad35e86b4e21ea95aea08aa7b26dfed4536c769f2b7f152cbb3f3cb0c25fff",
+    "research-audits/dyadic-single-row/affine-orbit-pilot/run.py": "6413cd6561a871d8101385ec836daed2548311fd2a0fe4db8a6cb165a7296fdb",
+    "research-audits/dyadic-single-row/affine-orbit-pilot/protocol.md": "0abb4cd4484715262c79c4958d4ee5e5e523ab9434d2de07985fa6c797b6a40a",
+    "research-audits/dyadic-single-row/affine-orbit-pilot/results.json": "e699207577e6b05aa5b2672bcf98829bc14e45e508761f0b5fed5fc5010e3920",
+    "research-audits/dyadic-single-row/affine-orbit-pilot/comparison.json": "12884b8c230fa20542e1a17be5ec970df8f5f4955336d7d1d4c5b215f56172de",
+    "research-audits/dyadic-single-row/affine-orbit-pilot/frozen.json": "3ec8f983f49be85f27a7bd5d4cd202769b98c0b3c73204d0619027da9f5e6655",
+    "research-audits/original-target-2026-12-05/hermitian-projection/inputs.json": "0c6d644457790dad68c48025b5822617f94ba205332249be3bb830ab2ff169b6",
+    "experiments/deterministic_gram_lll.py": "ddf551f285115e34928e7018e28c46d4b61bdc46565b707d2bf5d4d901ccd89f",
+    "experiments/exact_svp.py": "c5cee8d70aea7c9213aa4e5019510690b0d685c3c0ab2c9af0c2e1967b20890f",
+    "experiments/scalar_schur.py": "934c0f514803288574788061420cefe3ace44acb432cb20e2348973283513ac0",
+    "experiments/sunit_probe.py": "412f12444a3bc9c34c04fea50a6d5ea674d25b46a7dbecd733ade591a3f6b0f2",
+    "experiments/ramified_pullback_truth.json": "aadbb81a44a4e78c958686b4a1f12a2bc55a3538652ec4c41b09c6e8d2cd6bb2",
+    "research-audits/original-target-2026-12-05/hermitian-projection/truth/hermitian-nonfree-12.json": "49d43feb155e7487b07b05a0e6f177ecb8178888bda381005645542963874691",
+    "research-audits/original-target-2026-12-05/hermitian-projection/truth/hermitian-nonfree-13.json": "07f715701ce73f11fe1368c6f860543c01f77a53db215e1b1488b31cda6d44a0",
+    "research-audits/original-target-2026-12-05/hermitian-projection/truth/hermitian-nonfree-14.json": "bfd358962adaf42b5873b5f4fc40e93ba46e6ef12835f7449e500ac0b1e3ce74",
+    "research-audits/original-target-2026-12-05/hermitian-projection/truth/hermitian-nonfree-15.json": "590919d9e7a11f078ceef2be957fec90b88cd8060c7e45a57b400f1f39ff02d9"
+  }
+}

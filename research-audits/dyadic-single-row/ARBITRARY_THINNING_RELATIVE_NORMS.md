@@ -1,0 +1,33 @@
+# Recovering lower-field norms before the hidden split-prime mask
+
+Alexander Kolpakov
+
+Let \(K=\mathbb Q(\zeta_{2n})\), \(F=K^+\), and \(R=\mathcal O_K\), with \(n\) dyadic. From a marked unary Gram matrix, an orbit basis gives a fractional ideal \(I\) and a totally positive \(\alpha\in F\) with squared norm \(q(x)=\operatorname{av}(\alpha x\bar x)\). In this chart assume \(I=w(A')^{-1}\), where \(A'\) is an arbitrary thinning of the one-visible-factor denominator at coefficient-energy cap two. Thus \(A'\) is squarefree over one completely split prime \(p=n^{O(1)}\) in the construction's known range. Assume \(\lambda\le\sigma(\alpha w\bar w)\le1.1\lambda\) for every real embedding and some unknown \(\lambda>0\). The cap-two guard persists on every divisor and shows that the actual first shell is the signed rotation orbit of \(w\). [Ideal chart from the input](TWO_UNIT_ARM_SEARCH.md#obtaining-the-two-elements) · [Guard, prime interval, and one visible factor](../../CERTIFIED_TWO_SCALE_SPLIT_IDEALS.md#one-visible-factor)
+
+**Theorem.** For each standard subfield \(K_m=\mathbb Q(\zeta_{2m})\), \(16\le m\mid n\) and \(m=O(\log n)\), a deterministic classical algorithm using the written data alone returns a list containing \(N_{K/K_m}(w)\) and the norms of all its signed rotations. Its bit complexity is
+\[
+                (n+1)^{O(m)}2^{O(m^2)}\operatorname{poly}(S)
+                  =n^{O(\log n)}\operatorname{poly}(S).
+\]
+Here \(S\) is the input bit length. The list may include elements with no lift to a shortest word in \(I\).
+
+### The ideal and metric filters
+
+Put \(F_m=K_m^+\), \(d=m/2\), \(e=n/m\), \(J=N_{K/K_m}I\) and \(a=N_{F/F_m}\alpha\). Compute the two norms by products over the relative Galois group, using ideal contraction for \(J\). Try the allowed primes by scanning the polynomial numerical range, which also pays for a hidden prime. For each split \(p\) list its \(m\) primes in \(K_m\) and try every ideal \(C\) supported there with individual exponents between zero and \(e\). For the true choice \(C=N_{K/K_m}A'\) the exponents count occupied sites in the fibers. The ideal \(T=JC\) and the real ideal \(\mathfrak q=aN_{K_m/F_m}(T)\) then satisfy
+\[
+ T=(u),\qquad \mathfrak q=(b),\qquad
+ u=N_{K/K_m}w,\qquad b=a u\bar u=N_{F/F_m}(\alpha w\bar w).
+\]
+For every guess, compute \(G_{\mathfrak q}=(N\mathfrak q)^{1/d}\). On the true branch this equals the geometric mean of \(b\). Each normalized log coordinate \(\log(\sigma b/G_{\mathfrak q})\) is between \(-e\log(1.1)\) and \(e\log(1.1)\), independently of the common scale. Enumerate the integer grid of step \(1/64\) in those \(d\) intervals, rounding the endpoints outward by one grid unit. For a grid point \(l\), set target coordinates \(t_i=G_{\mathfrak q}\exp(l_i)\). Skip it if \(|d^{-1}\sum_i l_i|>1/32\). Nearest rounding of the true logs passes this test.
+
+Use inverse real cyclotomic interpolation to produce \(c\in F_m\) with \(|\sigma_i c/t_i-1|\le1/128\) at each embedding. One may duplicate conjugate coordinates and round the inverse Fourier coefficients in the real power basis. Absolute coefficient precision below \(\min_i t_i/(1024m)\), with certified elementary approximations, suffices. On every branch \(|\log G_{\mathfrak q}|\) is polynomial in \(n,S\) by determinants, and all log offsets are \(O(n)\). Thus the written precision and sizes of the metric coefficients are polynomial. Equip \(\mathfrak q\) with the rational squared metric \(\operatorname{av}(x^2/c^2)\). For each nonzero \(x\in\mathfrak q\), its length is at least \(G_{\mathfrak q}/\operatorname{GM}(c)>0.9\) by the field norm and the accepted mean-log bound. In a box covering the desired \(b\), the point \(b\) lies within distance \(1/16\) of \(c\). Enumerate the points out to this radius and retain only totally positive \(b\) generating \(\mathfrak q\).
+
+Finally enumerate \(T\) in the metric \(\operatorname{av}(a y\bar y/b)\) up to squared norm one. The ideal identity \((b)=aN_{K_m/F_m}(T)\) gives length at least one to every nonzero \(y\in T\), by ideal inclusion and AM–GM. Equality forces \(a y\bar y=b\) at every embedding and \((y)=T\). Test both equations and retain the resulting elements. In particular the true branch supplies the literal \(u\); all its root multiples are affordable. The cofactor and generator checks precede selection by physical energy, so cheaper elements of unrelated downstream ideals do not have to be listed.
+
+There are at most \((e+1)^m\) cofactor trials and \((O(n+1))^d\) log boxes per trial. For both capped enumerations, Gram–LLL with parameter \(3/4\) gives every Gram–Schmidt length at least \(2^{-(m-1)/2}\lambda_1\). Thus each successive coefficient has at most \(1+O(2^{m/2})\) choices in the indicated ball, also for the affine center \(c\). Fincke–Pohst costs \(2^{O(m^2)}\operatorname{poly}(n,S)\), including for empty boxes and nonprincipal trial ideals. Ideal powers, norm determinants and interpolated rationals have polynomial bit length. No factorization of an unbounded integer or undisclosed generator is required. [Earlier use of log boxes for a norm-constrained search](TWO_UNIT_ARM_SEARCH.md#listing-over-the-entire-unit-group-without-computing-it)
+
+### General unary inputs and the cost of their cofactor menu
+
+For an arbitrary nonzero \(x\in I\) with \(q(x)\le B\), set \(g=(N_K\alpha)^{1/n}(NI)^{2/n}\). The same search works given any menu containing \(C=N_{K/K_m}((x)/I)\). On the true branch \(\operatorname{GM}(b)\ge g^e\). Each embedding of \(b=N_{F/F_m}(\alpha x\bar x)\) is a product of \(e\) positive factors whose sum is at most the full trace \(nB/2\). Consequently \(\sigma b\le(dB)^e\). With \(L=e\log(d B/g)\), all normalized logs of \(b\) lie in \([-(d-1)L,L]\), by their zero sum. The same fixed grid now costs \((1+O(d e\log(2+dB/g)))^{O(d)}\) per ideal. The final unit-ball proof is unchanged.
+
+With only the norm bound, the available cofactor menu consists of every integral ideal of \(K_m\) of norm at most \(H=(B/g)^{n/2}\). Relative norm does not take an \(e\)-th root of this absolute bound. The known exhaustive ideal algorithm costs \(H^{O(1)}\operatorname{poly}(n,S)\), so a quasipolynomial \(H\) suffices. Already the distinct ideals \(j\mathcal O_{K_m}\) for \(1\le j\le H^{1/m}\) show why a scan of this numerical bound can greatly exceed quasipolynomial size at the general Minkowski cap \(B=ng\). That count concerns this enumeration strategy. It is not a lower bound on determining one minimum. [Bounded-norm ideal enumeration](../../OBLIQUE_OVERIDEAL_DESCENT.md#searching-for-the-defects-and-verifying-the-minima) · [Cofactors of minima on many unitary classes](../../IDEAL_CLASS_MINIMUM.md)

@@ -1,0 +1,38 @@
+[
+  {
+    "id": "n64-a001-s0",
+    "status": "ok",
+    "seconds": 0.1971,
+    "stdout": "STRICT 4481 4481",
+    "stderr": "",
+    "public_sha256": "e63fb7b2a469c2beeb419b8f89a9f236e485827ea3727fb9d5572cc922081ca0",
+    "public_bytes": 65067
+  },
+  {
+    "id": "n64-a110-s1",
+    "status": "ok",
+    "seconds": 0.2015,
+    "stdout": "STRICT 4481 5294610689",
+    "stderr": "",
+    "public_sha256": "43158ca8e8888c4c62c93b47bedbf0defe77bc1614f484007d5a2b7f7f3ba205",
+    "public_bytes": 86463
+  },
+  {
+    "id": "n128-a001-s2",
+    "status": "ok",
+    "seconds": 1.5434,
+    "stdout": "STRICT 186812208641 186812208641",
+    "stderr": "",
+    "public_sha256": "3f830ae751dfb1fd34ac6069b7306317e6bcffd0bbd65d1a61d15a56662befa7",
+    "public_bytes": 521245
+  },
+  {
+    "id": "n128-a011-s3",
+    "status": "ok",
+    "seconds": 1.5902,
+    "stdout": "STRICT 16129 34898801297328515066881",
+    "stderr": "",
+    "public_sha256": "84ac456dbd8b707327babb9e4a8bae6e07adc8211b3d5cd50325fd2c41b12226",
+    "public_bytes": 579735
+  }
+]

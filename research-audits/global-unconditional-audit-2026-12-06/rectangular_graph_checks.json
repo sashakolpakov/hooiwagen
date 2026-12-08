@@ -1,0 +1,9 @@
+{
+  "cases": 292,
+  "complete_shell_comparisons": "PASS",
+  "modes": {
+    "one-sided fallback": 186,
+    "two-sided": 106
+  },
+  "panel": "All256 binary2x2 polynomial matrices at degree2;36seeded rectangular/ternary/quaternary cases."
+}

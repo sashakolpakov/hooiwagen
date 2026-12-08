@@ -1,0 +1,65 @@
+{
+  "source_and_input_hashes_match_manifest": true,
+  "manifest_sha256": "99d7bdc03e104c9f9029bdd6247ea3e3b56fb2415650cc4784bbb7b01092dbf2",
+  "before_sha256": {
+    "PROTOCOL.md": "5ec55157a5be3cc8d751f65b6968d93ac61d88aadc9b653148dfb5e682c6e022",
+    "run.py": "64ab62965d6515868d91f5ba95281ff301cda050b98a16f386c145aab6eebbe2",
+    "20261206512401.public.npy.gz": "5d8e6ff0718dadd5fb446eab8672312fc77038dbca6a2aac163ca641a8ee684d",
+    "20261206512401.public-J.npy.gz": "78855f9b14affefedc903711e349082b4985f263d28c436dc073ccf6bbdf7d90",
+    "solve_public.py": "0f95e7a04c6f64caea0f9390009ff40e6bd35720280db01b7128dbe017390b12",
+    "complete_frames.py": "296b769c0b2bbdd27de15532ee5ebf47f34542ab4fcc051697842b437d5dc0c1",
+    "phase_division.py": "0a5b8d2017b2be1091baf05b8fff22bd87524f9767019802ec845b17a0dda9c0",
+    "verify_frame.py": "d0e409c162e4a38f9564ad7f82ca9f57c1a7bfcce6a1643c72919590ee3688b6",
+    "certify.py": "7bae8049db399f14ad433fd4d157b7b3c5bdaae09af105674bd3715553301c78"
+  },
+  "cap": 120,
+  "command": [
+    "/Users/sasha/.venvs/global/bin/python",
+    "-B",
+    "research-audits/odd-graph-block-distance/holdout-401-pairs/run.py",
+    "run"
+  ],
+  "wall_seconds": 27.055675291921943,
+  "returncode": 0,
+  "all_nontiming_fields_match": true,
+  "npy_frame_sha256": "aa5ee462e5cada8d6523f7a410edb9b71a334ee11d14302912d42f9d81b03d18",
+  "frame_bytes_identical": true,
+  "logged_opens": {
+    "local": [
+      "research-audits/cm-packet-audit/rounded-gs-scramble-holdout/data/20261206512401.public-J.npy.gz",
+      "research-audits/cm-packet-audit/rounded-gs-scramble-holdout/data/20261206512401.public.npy.gz",
+      "research-audits/odd-graph-block-distance/__pycache__/certify.cpython-314.pyc",
+      "research-audits/odd-graph-block-distance/__pycache__/complete_frames.cpython-314.pyc",
+      "research-audits/odd-graph-block-distance/__pycache__/phase_division.cpython-314.pyc",
+      "research-audits/odd-graph-block-distance/__pycache__/solve_public.cpython-314.pyc",
+      "research-audits/odd-graph-block-distance/__pycache__/verify_frame.cpython-314.pyc",
+      "research-audits/odd-graph-block-distance/certify.py",
+      "research-audits/odd-graph-block-distance/complete_frames.py",
+      "research-audits/odd-graph-block-distance/holdout-401-pairs/PROTOCOL.md",
+      "research-audits/odd-graph-block-distance/holdout-401-pairs/full-frame.npy.gz",
+      "research-audits/odd-graph-block-distance/holdout-401-pairs/manifest.json",
+      "research-audits/odd-graph-block-distance/holdout-401-pairs/result.json",
+      "research-audits/odd-graph-block-distance/holdout-401-pairs/run.py",
+      "research-audits/odd-graph-block-distance/phase_division.py",
+      "research-audits/odd-graph-block-distance/solve_public.py",
+      "research-audits/odd-graph-block-distance/verify_frame.py"
+    ],
+    "forbidden": []
+  },
+  "public_input_sha256": {
+    "20261206512401.public.npy.gz": "e20ebb95cfdd77a97caf24e46e4754aec2af597f0030ba5fe3067cae8e371425",
+    "20261206512401.public-J.npy.gz": "5d3341eb0a8890b9762e9b2f0aff56100c0169237f3b4c74f92c9fddb5f7ea03"
+  },
+  "after_sha256": {
+    "PROTOCOL.md": "5ec55157a5be3cc8d751f65b6968d93ac61d88aadc9b653148dfb5e682c6e022",
+    "run.py": "64ab62965d6515868d91f5ba95281ff301cda050b98a16f386c145aab6eebbe2",
+    "20261206512401.public.npy.gz": "5d8e6ff0718dadd5fb446eab8672312fc77038dbca6a2aac163ca641a8ee684d",
+    "20261206512401.public-J.npy.gz": "78855f9b14affefedc903711e349082b4985f263d28c436dc073ccf6bbdf7d90",
+    "solve_public.py": "0f95e7a04c6f64caea0f9390009ff40e6bd35720280db01b7128dbe017390b12",
+    "complete_frames.py": "296b769c0b2bbdd27de15532ee5ebf47f34542ab4fcc051697842b437d5dc0c1",
+    "phase_division.py": "0a5b8d2017b2be1091baf05b8fff22bd87524f9767019802ec845b17a0dda9c0",
+    "verify_frame.py": "d0e409c162e4a38f9564ad7f82ca9f57c1a7bfcce6a1643c72919590ee3688b6",
+    "certify.py": "7bae8049db399f14ad433fd4d157b7b3c5bdaae09af105674bd3715553301c78"
+  },
+  "all_frozen_files_unchanged": true
+}

@@ -1,0 +1,175 @@
+{
+  "earlier_source_envelopes": [
+    {
+      "id": "saved-unary-4",
+      "source_case_seconds": 0.24236766691319644
+    },
+    {
+      "id": "saved-unary-6",
+      "source_case_seconds": 1.7623587499838322
+    }
+  ],
+  "freeze_sha256": "8759ca7a137e6dd1410e85f6fb2e2432775c31fba936b3e2c76bd1fb3a9984b0",
+  "inherited_costs": {
+    "unary-trace-square-acquisition": {
+      "constructor_seconds": 0.09719062480144203,
+      "outer_seconds": 35.21082174987532,
+      "prepublication_seconds": 0.10070404084399343
+    },
+    "unary-trace-square-powers": {
+      "constructor_seconds": 0.00782825006172061,
+      "outer_seconds": 13.054707291070372,
+      "prepublication_seconds": 0.021378957899287343
+    }
+  },
+  "panel_sha256": "16d0297dccb1ea0011df613708e484a9d19f4954cdcd4b12d5045da17d764b1b",
+  "producer_envelope_seconds": 2.1517393328249454,
+  "result": {
+    "all_retained_gates_complete": true,
+    "child": null,
+    "incumbent": {
+      "energy": "9",
+      "index": 0,
+      "word": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "lower": 3,
+    "seconds": 0.004161000018939376,
+    "selected_offer": null,
+    "selected_row": null,
+    "status": "UNKNOWN",
+    "upper": "9"
+  },
+  "stages": [
+    {
+      "completed": true,
+      "last_checkpoint": null,
+      "phase": "prepare",
+      "process": {
+        "args": [
+          "prepare"
+        ],
+        "cap_seconds": 5,
+        "elapsed_seconds": 0.4260485421400517,
+        "exit_code": 0,
+        "launch_or_wait_error": null,
+        "script": "worker.py",
+        "stderr": "prepare.stderr",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout": "prepare.stdout",
+        "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "timed_out": false
+      },
+      "read_error": null,
+      "record_sha256": "7330fb5fd6a55a1a3f56f5b6a1bb5d7d2019f65fb65dd9d5ed0e8323643a5c1c"
+    },
+    {
+      "completed": true,
+      "last_checkpoint": null,
+      "phase": "controls",
+      "process": {
+        "args": [
+          "controls"
+        ],
+        "cap_seconds": 15,
+        "elapsed_seconds": 0.35614729207009077,
+        "exit_code": 0,
+        "launch_or_wait_error": null,
+        "script": "worker.py",
+        "stderr": "controls.stderr",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout": "controls.stdout",
+        "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "timed_out": false
+      },
+      "read_error": null,
+      "record_sha256": "b9c0efb9f6bbe3c46e8651bc83de73a7aad2f078990093462e5f9721d87b33ed"
+    },
+    {
+      "completed": true,
+      "last_checkpoint": {
+        "path": "checkpoint_directions_0004.json",
+        "read_error": null,
+        "sha256": "26bdb523d1fbb529309b451d34c2ba8667be6fda837c176ceda99d8e7ec4933a"
+      },
+      "phase": "directions",
+      "process": {
+        "args": [
+          "directions"
+        ],
+        "cap_seconds": 60,
+        "elapsed_seconds": 1.156579416943714,
+        "exit_code": 0,
+        "launch_or_wait_error": null,
+        "script": "worker.py",
+        "stderr": "directions.stderr",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout": "directions.stdout",
+        "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "timed_out": false
+      },
+      "read_error": null,
+      "record_sha256": "9d4a69eca5f3fd2c9e5ae462cf0bfd68e48cc1a1bba1f4c50dead7c9a54cbc5e"
+    },
+    {
+      "completed": true,
+      "last_checkpoint": {
+        "path": "checkpoint_readout_0000.json",
+        "read_error": null,
+        "sha256": "b11a66a9fcfaf9e56fabb6b90bea7210c14d6918f6551fd6d0099c1abf11fd2c"
+      },
+      "phase": "readout",
+      "process": {
+        "args": [
+          "readout"
+        ],
+        "cap_seconds": 15,
+        "elapsed_seconds": 0.20207604207098484,
+        "exit_code": 0,
+        "launch_or_wait_error": null,
+        "script": "worker.py",
+        "stderr": "readout.stderr",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout": "readout.stdout",
+        "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "timed_out": false
+      },
+      "read_error": null,
+      "record_sha256": "328da612578b7a2c852aaf9a68fcbfb15a89f744e7289a8ec3a04a2fcab08841"
+    }
+  ],
+  "status": "PASS",
+  "unstarted_stages": []
+}

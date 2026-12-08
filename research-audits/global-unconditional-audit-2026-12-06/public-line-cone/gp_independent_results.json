@@ -1,0 +1,298 @@
+{
+  "cases": 12,
+  "all_checks": "PASS",
+  "records": [
+    {
+      "gram": [
+        [
+          6,
+          1
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "reference_box_vectors": 3,
+      "minimum": 2,
+      "backend_nodes": 3,
+      "result": "PASS"
+    },
+    {
+      "gram": [
+        [
+          3,
+          1
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "reference_box_vectors": 3,
+      "minimum": 2,
+      "backend_nodes": 3,
+      "result": "PASS"
+    },
+    {
+      "gram": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          9
+        ]
+      ],
+      "reference_box_vectors": 3,
+      "minimum": 1,
+      "backend_nodes": 3,
+      "result": "PASS"
+    },
+    {
+      "gram": [
+        [
+          3,
+          3
+        ],
+        [
+          3,
+          6
+        ]
+      ],
+      "reference_box_vectors": 9,
+      "minimum": 3,
+      "backend_nodes": 3,
+      "result": "PASS"
+    },
+    {
+      "gram": [
+        [
+          9,
+          0
+        ],
+        [
+          0,
+          9
+        ]
+      ],
+      "reference_box_vectors": 9,
+      "minimum": 9,
+      "backend_nodes": 3,
+      "result": "PASS"
+    },
+    {
+      "gram": [
+        [
+          6,
+          0
+        ],
+        [
+          0,
+          6
+        ]
+      ],
+      "reference_box_vectors": 9,
+      "minimum": 6,
+      "backend_nodes": 3,
+      "result": "PASS"
+    },
+    {
+      "gram": [
+        [
+          7,
+          4,
+          -2,
+          0
+        ],
+        [
+          4,
+          7,
+          1,
+          -2
+        ],
+        [
+          -2,
+          1,
+          8,
+          -2
+        ],
+        [
+          0,
+          -2,
+          -2,
+          5
+        ]
+      ],
+      "reference_box_vectors": 27,
+      "minimum": 5,
+      "backend_nodes": 5,
+      "result": "PASS"
+    },
+    {
+      "gram": [
+        [
+          14,
+          -2,
+          -1,
+          -5
+        ],
+        [
+          -2,
+          7,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          4,
+          1
+        ],
+        [
+          -5,
+          -1,
+          1,
+          4
+        ]
+      ],
+      "reference_box_vectors": 9,
+      "minimum": 4,
+      "backend_nodes": 5,
+      "result": "PASS"
+    },
+    {
+      "gram": [
+        [
+          6,
+          3,
+          1,
+          -3
+        ],
+        [
+          3,
+          11,
+          -4,
+          6
+        ],
+        [
+          1,
+          -4,
+          5,
+          -4
+        ],
+        [
+          -3,
+          6,
+          -4,
+          11
+        ]
+      ],
+      "reference_box_vectors": 81,
+      "minimum": 4,
+      "backend_nodes": 5,
+      "result": "PASS"
+    },
+    {
+      "gram": [
+        [
+          11,
+          -7,
+          0,
+          -1
+        ],
+        [
+          -7,
+          11,
+          4,
+          -1
+        ],
+        [
+          0,
+          4,
+          5,
+          -3
+        ],
+        [
+          -1,
+          -1,
+          -3,
+          10
+        ]
+      ],
+      "reference_box_vectors": 27,
+      "minimum": 5,
+      "backend_nodes": 5,
+      "result": "PASS"
+    },
+    {
+      "gram": [
+        [
+          7,
+          4,
+          -3,
+          -3
+        ],
+        [
+          4,
+          10,
+          -3,
+          -2
+        ],
+        [
+          -3,
+          -3,
+          4,
+          1
+        ],
+        [
+          -3,
+          -2,
+          1,
+          6
+        ]
+      ],
+      "reference_box_vectors": 9,
+      "minimum": 4,
+      "backend_nodes": 5,
+      "result": "PASS"
+    },
+    {
+      "gram": [
+        [
+          11,
+          4,
+          1,
+          -2
+        ],
+        [
+          4,
+          13,
+          6,
+          -6
+        ],
+        [
+          1,
+          6,
+          10,
+          -3
+        ],
+        [
+          -2,
+          -6,
+          -3,
+          4
+        ]
+      ],
+      "reference_box_vectors": 9,
+      "minimum": 4,
+      "backend_nodes": 5,
+      "result": "PASS"
+    }
+  ],
+  "sha256": {
+    "gp_exact_search.py": "f3853ab62013f597b57abdb2264d215ea923bf625d4670aea91022150bd712cd",
+    "check_gp_independent.py": "5343d05c43dabf3b90c63803ec62c5ca7016d1b4babe01f854917e7964157589"
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "fixture_summaries": [
+    {
+      "energy": "5",
+      "fixture": "n2-r1-base",
+      "half_norm": "5",
+      "seconds": 0.0005130830686539412
+    },
+    {
+      "energy": "5",
+      "fixture": "n2-r1-transported",
+      "half_norm": "5",
+      "seconds": 0.0003532909322530031
+    },
+    {
+      "energy": "27",
+      "fixture": "n2-r3-base",
+      "half_norm": "27",
+      "seconds": 0.0004532500170171261
+    },
+    {
+      "energy": "27",
+      "fixture": "n2-r3-transported",
+      "half_norm": "27",
+      "seconds": 0.0004345409106463194
+    },
+    {
+      "energy": "11",
+      "fixture": "n4-r1-base",
+      "half_norm": "23",
+      "seconds": 0.0016319169662892818
+    },
+    {
+      "energy": "11",
+      "fixture": "n4-r1-transported",
+      "half_norm": "23",
+      "seconds": 0.0008294580038636923
+    },
+    {
+      "energy": "29",
+      "fixture": "n4-r2-base",
+      "half_norm": "329",
+      "seconds": 0.0009921251330524683
+    },
+    {
+      "energy": "29",
+      "fixture": "n4-r2-transported",
+      "half_norm": "329",
+      "seconds": 0.0010863749776035547
+    },
+    {
+      "energy": "59",
+      "fixture": "n8-r2-base",
+      "half_norm": "52321",
+      "seconds": 0.0055385001469403505
+    },
+    {
+      "energy": "59",
+      "fixture": "n8-r2-transported",
+      "half_norm": "52321",
+      "seconds": 0.004077957943081856
+    },
+    {
+      "energy": "133",
+      "fixture": "n16-r2-base",
+      "half_norm": "7586474081",
+      "seconds": 0.04682974983006716
+    },
+    {
+      "energy": "133",
+      "fixture": "n16-r2-transported",
+      "half_norm": "7586474081",
+      "seconds": 0.06284037488512695
+    },
+    {
+      "energy": "219",
+      "fixture": "n32-r2-base",
+      "half_norm": "7404417773739127681",
+      "seconds": 0.583261749939993
+    },
+    {
+      "energy": "219",
+      "fixture": "n32-r2-transported",
+      "half_norm": "7404417773739127681",
+      "seconds": 0.567519374890253
+    }
+  ],
+  "fixtures": 14,
+  "independent": {
+    "corrupted_profile_rejected": true,
+    "explicit_polynomial_terms": 6081,
+    "explicit_tensor_pairings": 24,
+    "imports_production_backend": false,
+    "negative_norm_checked": true,
+    "real_field_determinants": 450,
+    "status": "PASS",
+    "unimodular_transports": 7
+  },
+  "kernels": 42,
+  "negative_norm_control": true,
+  "status": "PASS",
+  "worker_seconds": 1.7757536659482867,
+  "zero_norm_control": true
+}

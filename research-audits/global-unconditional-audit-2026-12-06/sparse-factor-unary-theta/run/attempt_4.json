@@ -1,0 +1,108 @@
+{
+  "checkpoint": null,
+  "id": "gaussian-1",
+  "process": {
+    "cap_seconds": 20,
+    "returncode": 0,
+    "seconds": 0.12645645905286074,
+    "stderr": "",
+    "stdout": "",
+    "timed_out": false
+  },
+  "record": {
+    "checkpoint_count": 3,
+    "id": "gaussian-1",
+    "import_seconds": 0.060516417026519775,
+    "index": 4,
+    "panel_sha256": "a210407f7683890d7831a3e7fdcbbeadd2543dea581c3206bab563edb4d030c4",
+    "result": {
+      "autocorrelation": [
+        1,
+        0
+      ],
+      "coefficient_shell": {
+        "attempts": 0,
+        "cap": 0,
+        "theta": [
+          1
+        ],
+        "witnesses": {}
+      },
+      "determinant": "1",
+      "embedding": [
+        [
+          "1",
+          "0"
+        ],
+        [
+          "0",
+          "1"
+        ]
+      ],
+      "embedding_verified": true,
+      "factor": [
+        1,
+        0
+      ],
+      "factor_attempts": 1,
+      "factor_search_complete": false,
+      "local_gate": {
+        "eligible": false,
+        "odd_coefficient_sum": 0,
+        "passes": false
+      },
+      "minimum": 1,
+      "n": 2,
+      "orbit": [
+        [
+          "1",
+          "0"
+        ],
+        [
+          "0",
+          "1"
+        ]
+      ],
+      "original_input": {
+        "G": [
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "J": [
+          [
+            0,
+            -1
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "id": "gaussian-1"
+      },
+      "phase": "finished",
+      "reason": "integral canonical embedding and complete coefficient shells",
+      "seconds": 0.0022557091433554888,
+      "seed": [
+        1,
+        0
+      ],
+      "seed_energy": 1,
+      "seed_index": 0,
+      "spectral_budget": 3,
+      "status": "EXACT",
+      "witness": [
+        1,
+        0
+      ]
+    },
+    "status": "completed",
+    "worker_seconds": 0.06366275018081069
+  }
+}

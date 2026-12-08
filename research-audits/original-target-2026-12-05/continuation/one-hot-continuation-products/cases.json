@@ -1,0 +1,107 @@
+[
+  {
+    "label": "gaussian-equal-tracks",
+    "n": 2,
+    "bulk_precision_k": null,
+    "d": 0,
+    "t": "0"
+  },
+  {
+    "label": "gaussian-equal-tracks",
+    "n": 2,
+    "bulk_precision_k": null,
+    "d": 0,
+    "t": "1/281474976710656"
+  },
+  {
+    "label": "gaussian-equal-tracks",
+    "n": 2,
+    "bulk_precision_k": null,
+    "d": 0,
+    "t": "1/16777216"
+  },
+  {
+    "label": "gaussian-equal-tracks",
+    "n": 2,
+    "bulk_precision_k": null,
+    "d": 0,
+    "t": "1/4"
+  },
+  {
+    "label": "gaussian-equal-tracks",
+    "n": 2,
+    "bulk_precision_k": null,
+    "d": 0,
+    "t": "1"
+  },
+  {
+    "label": "quartic-binomial-k32",
+    "n": 4,
+    "bulk_precision_k": 32,
+    "d": 36,
+    "t": "0"
+  },
+  {
+    "label": "quartic-binomial-k32",
+    "n": 4,
+    "bulk_precision_k": 32,
+    "d": 36,
+    "t": "1/281474976710656"
+  },
+  {
+    "label": "quartic-binomial-k32",
+    "n": 4,
+    "bulk_precision_k": 32,
+    "d": 36,
+    "t": "1/16777216"
+  },
+  {
+    "label": "quartic-binomial-k32",
+    "n": 4,
+    "bulk_precision_k": 32,
+    "d": 36,
+    "t": "1/4"
+  },
+  {
+    "label": "quartic-binomial-k32",
+    "n": 4,
+    "bulk_precision_k": 32,
+    "d": 36,
+    "t": "1"
+  },
+  {
+    "label": "quartic-binomial-k96",
+    "n": 4,
+    "bulk_precision_k": 96,
+    "d": 100,
+    "t": "0"
+  },
+  {
+    "label": "quartic-binomial-k96",
+    "n": 4,
+    "bulk_precision_k": 96,
+    "d": 100,
+    "t": "1/281474976710656"
+  },
+  {
+    "label": "quartic-binomial-k96",
+    "n": 4,
+    "bulk_precision_k": 96,
+    "d": 100,
+    "t": "1/16777216"
+  },
+  {
+    "label": "quartic-binomial-k96",
+    "n": 4,
+    "bulk_precision_k": 96,
+    "d": 100,
+    "t": "1/4"
+  },
+  {
+    "label": "quartic-binomial-k96",
+    "n": 4,
+    "bulk_precision_k": 96,
+    "d": 100,
+    "t": "1"
+  }
+]

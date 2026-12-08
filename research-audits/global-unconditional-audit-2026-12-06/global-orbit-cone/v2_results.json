@@ -1,0 +1,419 @@
+{
+  "post_hoc_optimization": true,
+  "source_sha256": {
+    "V2_PROTOCOL.md": "6aaf7a289d780bfbe5519d2a6d3ff5450079db70311a70de3c3337cd53127213",
+    "orbit_cone_v2.py": "e7c67a7c48fd5539901cd4875f8f805429fcb60e6a696291668d439779890b06",
+    "benchmark_v2.py": "c99ba3beb50cc0388172f4cb40677b89c04285f9833266a711ef5725aaf5d58b",
+    "fixtures.json": "30304b095ab91ed31fb7d4ae57895bfe91091c5881f93ef2e42f61af8b71ffcc",
+    "results.json": "a56040612e58729601a300f731fc5aaf2bc3551e3488ffb7bbdd831fd76811f0",
+    "orbit_cone.py": "567b18932003a4b96e02458c23c0c0b06be33c416ba8fb1cd71ac62948f604e6"
+  },
+  "cases": [
+    {
+      "name": "filter-n2",
+      "run": {
+        "status": "complete",
+        "reason": null,
+        "minimum": 11,
+        "incumbent": 11,
+        "initial_bound": 11,
+        "witness": [
+          -1,
+          0
+        ],
+        "retained_leaves": 1,
+        "counts": {
+          "enumeration_nodes": 8,
+          "cone_inequalities_tested": 17,
+          "cone_pruned_nodes": 4,
+          "nonzero_leaves": 1
+        },
+        "mode": "lex",
+        "preparation_seconds": 0.04436425003223121,
+        "cone_setup_seconds": 0.0010983329266309738,
+        "enumeration_seconds": 0.00019787508063018322,
+        "separator_bits": 3,
+        "cone_rows": 3,
+        "maximum_cone_scale_bits": 1,
+        "shell_size": 4,
+        "shell_sha256": "82ba645cf0857e71e2d7e0d25b9c32d820282a90f8c05ec40b108038f98ce051",
+        "verified_basis_sha256": "ec913dcc6b1af7b085d2d9bf4daf2b547d21accd21447826997a26c277b04489",
+        "witness_checks": "PASS",
+        "process_seconds": 0.8558329581283033,
+        "frozen_lex_comparison": "PASS"
+      }
+    },
+    {
+      "name": "filter-n4",
+      "run": {
+        "status": "complete",
+        "reason": null,
+        "minimum": 15,
+        "incumbent": 15,
+        "initial_bound": 15,
+        "witness": [
+          -8,
+          14,
+          -14,
+          -1
+        ],
+        "retained_leaves": 1,
+        "counts": {
+          "enumeration_nodes": 16,
+          "cone_inequalities_tested": 73,
+          "cone_pruned_nodes": 8,
+          "nonzero_leaves": 1
+        },
+        "mode": "lex",
+        "preparation_seconds": 0.04133195895701647,
+        "cone_setup_seconds": 0.0009517918806523085,
+        "enumeration_seconds": 0.0004099169746041298,
+        "separator_bits": 7,
+        "cone_rows": 7,
+        "maximum_cone_scale_bits": 12,
+        "shell_size": 8,
+        "shell_sha256": "da4fc1a43f9ceddebb0fde4e04f197eab3a6d91f58f57738e8daea07b42697c4",
+        "verified_basis_sha256": "28a44954df3385f5a910d220b2251bddc1d5fccf6fb6a3b0cd4c6bafc9d2d83a",
+        "witness_checks": "PASS",
+        "process_seconds": 0.829554749885574,
+        "frozen_lex_comparison": "PASS"
+      }
+    },
+    {
+      "name": "filter-n8",
+      "run": {
+        "status": "complete",
+        "reason": null,
+        "minimum": 35,
+        "incumbent": 35,
+        "initial_bound": 35,
+        "witness": [
+          0,
+          0,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          0
+        ],
+        "retained_leaves": 1,
+        "counts": {
+          "enumeration_nodes": 40,
+          "cone_inequalities_tested": 445,
+          "cone_pruned_nodes": 18,
+          "nonzero_leaves": 1
+        },
+        "mode": "lex",
+        "preparation_seconds": 0.04407316702418029,
+        "cone_setup_seconds": 0.004834832856431603,
+        "enumeration_seconds": 0.0014758340548723936,
+        "separator_bits": 15,
+        "cone_rows": 15,
+        "maximum_cone_scale_bits": 98,
+        "shell_size": 16,
+        "shell_sha256": "f51dbf6a7d465195ae51213c51444799fa7dc8cc79c633a433801f6f1e66e438",
+        "verified_basis_sha256": "e4777af9a2c70156389b1d6fea44c2fab0a98638439ae5aaa04c5ae8ea765565",
+        "witness_checks": "PASS",
+        "process_seconds": 0.8642120831646025,
+        "frozen_lex_comparison": "PASS"
+      }
+    },
+    {
+      "name": "filter-n16",
+      "run": {
+        "status": "complete",
+        "reason": null,
+        "minimum": 30,
+        "incumbent": 30,
+        "initial_bound": 30,
+        "witness": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "retained_leaves": 1,
+        "counts": {
+          "enumeration_nodes": 64,
+          "cone_inequalities_tested": 1277,
+          "cone_pruned_nodes": 32,
+          "nonzero_leaves": 1
+        },
+        "mode": "lex",
+        "preparation_seconds": 0.1149668749421835,
+        "cone_setup_seconds": 0.054841832956299186,
+        "enumeration_seconds": 0.006504666991531849,
+        "separator_bits": 31,
+        "cone_rows": 31,
+        "maximum_cone_scale_bits": 408,
+        "shell_size": 32,
+        "shell_sha256": "cc40afe47ba3ea78e224739e16bff293cadae2283962d63aee05f05df2bd128d",
+        "verified_basis_sha256": "65c6be0c63e5044fd48804840505e8603c88e5eebb972bd7a5964daf1fbf6465",
+        "witness_checks": "PASS",
+        "process_seconds": 0.9274915000423789,
+        "frozen_lex_comparison": "PASS"
+      }
+    },
+    {
+      "name": "graph-n2-q8",
+      "run": {
+        "status": "complete",
+        "reason": null,
+        "minimum": 4,
+        "incumbent": 4,
+        "initial_bound": 4,
+        "witness": [
+          3,
+          2,
+          2,
+          -2
+        ],
+        "retained_leaves": 1,
+        "counts": {
+          "enumeration_nodes": 10,
+          "cone_inequalities_tested": 24,
+          "cone_pruned_nodes": 4,
+          "nonzero_leaves": 1
+        },
+        "mode": "lex",
+        "preparation_seconds": 0.04553700005635619,
+        "cone_setup_seconds": 0.0010795420967042446,
+        "enumeration_seconds": 0.0008034578058868647,
+        "separator_bits": 7,
+        "cone_rows": 3,
+        "maximum_cone_scale_bits": 2,
+        "shell_size": 4,
+        "shell_sha256": "1fc786d92690cac64ef64a09f73dfb7bf895aab7433f35d7844891d4bd22d98c",
+        "verified_basis_sha256": "ac3c47962eb436709f07e29f498e214054ab8dfa00bda6b5a1bf15f220d4c757",
+        "witness_checks": "PASS",
+        "process_seconds": 0.8334062090143561,
+        "frozen_lex_comparison": "PASS"
+      }
+    },
+    {
+      "name": "graph-n2-q16",
+      "run": {
+        "status": "complete",
+        "reason": null,
+        "minimum": 11,
+        "incumbent": 11,
+        "initial_bound": 11,
+        "witness": [
+          2,
+          0,
+          -1,
+          -4
+        ],
+        "retained_leaves": 1,
+        "counts": {
+          "enumeration_nodes": 10,
+          "cone_inequalities_tested": 24,
+          "cone_pruned_nodes": 4,
+          "nonzero_leaves": 1
+        },
+        "mode": "lex",
+        "preparation_seconds": 0.04251691605895758,
+        "cone_setup_seconds": 0.0005934580694884062,
+        "enumeration_seconds": 0.00025062495842576027,
+        "separator_bits": 7,
+        "cone_rows": 3,
+        "maximum_cone_scale_bits": 4,
+        "shell_size": 4,
+        "shell_sha256": "a31fd0d3e482183c3bd225fa58ebc17cb36f49b31504acc4235671cd67a43bde",
+        "verified_basis_sha256": "c14df403401213acf0c98275e140f2337eeb853726f8921ae5bcfb20ddae0be7",
+        "witness_checks": "PASS",
+        "process_seconds": 0.9502554589416832,
+        "frozen_lex_comparison": "PASS"
+      }
+    },
+    {
+      "name": "graph-n4-q8",
+      "run": {
+        "status": "complete",
+        "reason": null,
+        "minimum": 8,
+        "incumbent": 8,
+        "initial_bound": 8,
+        "witness": [
+          -1,
+          0,
+          0,
+          0,
+          1,
+          -4,
+          0,
+          2
+        ],
+        "retained_leaves": 1,
+        "counts": {
+          "enumeration_nodes": 22,
+          "cone_inequalities_tested": 118,
+          "cone_pruned_nodes": 9,
+          "nonzero_leaves": 1
+        },
+        "mode": "lex",
+        "preparation_seconds": 0.04626012500375509,
+        "cone_setup_seconds": 0.01716749998740852,
+        "enumeration_seconds": 0.0007092081941664219,
+        "separator_bits": 15,
+        "cone_rows": 7,
+        "maximum_cone_scale_bits": 10,
+        "shell_size": 8,
+        "shell_sha256": "787eda78892ab7e3563f425f7457ac725e2fcf8a9eacdbf79c787585e808f5e6",
+        "verified_basis_sha256": "d4dc41867488d1f4ec9e634e053d278f4cf96e7bafdb7edf36cfcc7193b31222",
+        "witness_checks": "PASS",
+        "process_seconds": 0.8203633751254529,
+        "frozen_lex_comparison": "PASS"
+      }
+    },
+    {
+      "name": "graph-n4-q16",
+      "run": {
+        "status": "complete",
+        "reason": null,
+        "minimum": 15,
+        "incumbent": 15,
+        "initial_bound": 15,
+        "witness": [
+          13,
+          -1,
+          -8,
+          2,
+          -6,
+          0,
+          1,
+          -1
+        ],
+        "retained_leaves": 1,
+        "counts": {
+          "enumeration_nodes": 20,
+          "cone_inequalities_tested": 97,
+          "cone_pruned_nodes": 8,
+          "nonzero_leaves": 1
+        },
+        "mode": "lex",
+        "preparation_seconds": 0.05026650009676814,
+        "cone_setup_seconds": 0.002081874990835786,
+        "enumeration_seconds": 0.0006490000523626804,
+        "separator_bits": 15,
+        "cone_rows": 7,
+        "maximum_cone_scale_bits": 20,
+        "shell_size": 8,
+        "shell_sha256": "2ae36ea578c0d01416288b2f1ba9a3bcbabb33334fdf68785d6a43e0b5956ff8",
+        "verified_basis_sha256": "b6b8dfe77be2109ac5e03d2fbe6d72ba3ca0983b50442f62125cc46011a19452",
+        "witness_checks": "PASS",
+        "process_seconds": 0.8235849170014262,
+        "frozen_lex_comparison": "PASS"
+      }
+    },
+    {
+      "name": "graph-n8-q8",
+      "run": {
+        "status": "complete",
+        "reason": null,
+        "minimum": 12,
+        "incumbent": 12,
+        "initial_bound": 12,
+        "witness": [
+          -1,
+          0,
+          -1,
+          -1,
+          0,
+          1,
+          -2,
+          2,
+          3,
+          1,
+          1,
+          -1,
+          -1,
+          -1,
+          2,
+          -1
+        ],
+        "retained_leaves": 1,
+        "counts": {
+          "enumeration_nodes": 181,
+          "cone_inequalities_tested": 2302,
+          "cone_pruned_nodes": 52,
+          "nonzero_leaves": 1
+        },
+        "mode": "lex",
+        "preparation_seconds": 0.12419095798395574,
+        "cone_setup_seconds": 0.029119084123522043,
+        "enumeration_seconds": 0.015373915899544954,
+        "separator_bits": 39,
+        "cone_rows": 15,
+        "maximum_cone_scale_bits": 174,
+        "shell_size": 16,
+        "shell_sha256": "01c180ec43d4a19c6bd8a65642c6f07d5d0f0e2eec22985c24e2d290cf99faf7",
+        "verified_basis_sha256": "01b3e218acbddb4d43b302a0ff8ef5858394c7a3d8effc594f671c8a9d9aaa67",
+        "witness_checks": "PASS",
+        "process_seconds": 1.0586384998168796,
+        "frozen_lex_comparison": "PASS"
+      }
+    },
+    {
+      "name": "graph-n8-q16",
+      "run": {
+        "status": "complete",
+        "reason": null,
+        "minimum": 31,
+        "incumbent": 31,
+        "initial_bound": 31,
+        "witness": [
+          0,
+          2,
+          6,
+          2,
+          0,
+          1,
+          -3,
+          3,
+          0,
+          -3,
+          -11,
+          6,
+          5,
+          4,
+          0,
+          -12
+        ],
+        "retained_leaves": 1,
+        "counts": {
+          "enumeration_nodes": 836,
+          "cone_inequalities_tested": 10805,
+          "cone_pruned_nodes": 164,
+          "nonzero_leaves": 1
+        },
+        "mode": "lex",
+        "preparation_seconds": 0.10778745892457664,
+        "cone_setup_seconds": 0.03386483411304653,
+        "enumeration_seconds": 0.04752049990929663,
+        "separator_bits": 39,
+        "cone_rows": 15,
+        "maximum_cone_scale_bits": 237,
+        "shell_size": 16,
+        "shell_sha256": "36904da176e2ed6b57d31b08d078edc65e1c2284cb39ca881388a53b47c389ce",
+        "verified_basis_sha256": "015f2691d5e2893ec662c9f8412b2784c493ecd3a3be75ddb4043a3719956c2e",
+        "witness_checks": "PASS",
+        "process_seconds": 0.9477597500663251,
+        "frozen_lex_comparison": "PASS"
+      }
+    }
+  ]
+}

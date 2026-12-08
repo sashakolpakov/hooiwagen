@@ -1,0 +1,16 @@
+{
+  "sha256": {
+    "research-audits/dyadic-single-row/affine-orbit-degree64/run.py": "42463c547d35300d69f2c259b0fe4bf29adf3dff8574f2e041dbf3f04b8e5a47",
+    "research-audits/dyadic-single-row/affine-orbit-degree64/protocol.md": "7eb75f29619d0367962919416c2bb4631d4f6a3af867d4519e106859c7d01c63",
+    "research-audits/dyadic-single-row/affine-orbit-pilot/run.py": "6413cd6561a871d8101385ec836daed2548311fd2a0fe4db8a6cb165a7296fdb",
+    "research-audits/dyadic-single-row/affine-orbit-pilot/protocol.md": "0abb4cd4484715262c79c4958d4ee5e5e523ab9434d2de07985fa6c797b6a40a",
+    "research-audits/dyadic-single-row/affine-orbit-pilot/frozen.json": "3ec8f983f49be85f27a7bd5d4cd202769b98c0b3c73204d0619027da9f5e6655",
+    "experiments/deterministic_gram_lll.py": "ddf551f285115e34928e7018e28c46d4b61bdc46565b707d2bf5d4d901ccd89f",
+    "experiments/exact_svp.py": "c5cee8d70aea7c9213aa4e5019510690b0d685c3c0ab2c9af0c2e1967b20890f",
+    "experiments/scalar_schur.py": "934c0f514803288574788061420cefe3ace44acb432cb20e2348973283513ac0",
+    "experiments/sunit_probe.py": "412f12444a3bc9c34c04fea50a6d5ea674d25b46a7dbecd733ade591a3f6b0f2"
+  },
+  "python": "3.14.6",
+  "python_flint": "0.9.0",
+  "deadline_seconds": 60
+}

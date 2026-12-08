@@ -1,0 +1,43 @@
+# A full-rank matching after quotienting a short shell by scalar rotations
+
+For every dyadic \(n\ge16\) there is a public one-check lattice in \(R^2\), \(R=\mathbb Z[X]/(X^n+1)\), whose ordinary automorphism group is the scalar cyclic group of order \(2n\). On an explicit energy shell, the matrix that counts completions between two scalar orbits, divided by \(2n\), contains an identity matrix of order \(2^{n/8-1}\). Hence this matrix has exponential rank in characteristic two and at every positive 2-adic precision. The same submatrix occurs for Boolean nonemptiness. With all its rows and columns allowed, the normalized count is exactly \(2^{n/8-1}\).
+
+## An instance with a known minimum
+
+Use the rank-one source \(U=1\) of the one-quadratic-place reduction. Write \(\zeta=\zeta_{2n}\), \(d=n/8-1\), \(k=d+2\), and take the source cap \(B=k\). A binary word with \(k\) ones is primitive and extends to an integer basis of \(R\), so \(k\) is an admissible basis-vector squared length. Use the strengthened grid \(g=4n+14\), the rounding-error bound \(C=n+2g\), and a power of two \(a\ge16C(k+2)\). Take the allowed correction \(X\). The integer multiplier is \(H=p+a+X\). The public congruence is
+\[
+          e(\omega)=(a+\omega)x(\omega),\qquad
+          \omega\in\mathbb F_{p^2},\quad \operatorname{ord}(\omega)=2n,
+          \qquad p\equiv-1\pmod{2n}.
+\]
+Choose \(p\) above the separation threshold of the reduction and increase its lower bound so that
+\[
+             p^2>\max\{(2n)^n,((a+1)^4+2)^n\}.
+\]
+The same progression search gives polynomial-bit primes in expected polynomial time with the least admissible power of two \(a\). An element of \(R\) vanishing at \(\omega\) has field norm divisible by \(p^2\), since the place has residue degree two. Thus any nonzero algebraic integer used below survives reduction when the product of its absolute conjugate bounds is less than \(p^2\). [Separation, prime selection and rigidity criteria](ONE_PLACE_LCD_SVP.md)
+
+Here are the rigidity checks for this particular correction. In the complex embedding \(\zeta=e^{\pi i/n}\), one has \(0<\arg(a+\zeta)<\pi/(2n)\) for \(a>1\). Consequently \((a+\bar\zeta)/(a+\zeta)\notin\langle\zeta\rangle\). For every \(j\), each conjugate of \((a+\bar\zeta)-\zeta^j(a+\zeta)\) has absolute value at most \(2(a+1)\), so the same exclusion holds after reduction. In particular \(v=-(a+\omega)\) and \(1\) have disjoint projective scalar orbits, as a common projective line would give \(\bar v/v\in\langle\omega\rangle\). Put \(\nu=(a+\zeta)(a+\bar\zeta)\). The nonzero integers of \(R\) given by \(\nu^2-1\) and \(\nu+1\) have all conjugates below \((a+1)^4+2\) in absolute value. Their reductions show that the two squared norm labels are distinct and the sum of the two norms is nonzero. These are precisely the rank-one guards. The coefficient code is LCD with GRS parameters \([2n,2n-2,3]\); the ordinary automorphism group is \(\langle X\rangle\), and the lattice is indecomposable.
+
+Through \(T=(1+a^2)(k+\tfrac12)\) the words are exactly the actual lifts \((x,(a+X)x)\) of source words with \(q(x)\le k\), where \(q\) denotes the coefficient squared norm. Its unrestricted squared minimum is \(a^2+2\), attained by the \(2n\) signed monomials in the first track and their forced second tracks. In fact \(q(x)+q((a+X)x)\ge(1+(a-1)^2)q(x)\), which exceeds \(a^2+2\) when \(q(x)\ge2\). The earlier unconditioned ball matching has one entry for each source word through its cap. Here we keep one exact joint energy, count independent track-orbit choices, and divide by the scalar action on each accepted pair. [Unconditioned ball matching](ONE_PLACE_LCD_SVP.md#a-precise-remaining-decision-question) · [Earlier split-place matching at a common short grade](LIVE_SPLIT_PRIME_TRELLIS.md)
+
+## Orbit counts at one exact joint energy
+
+Among the even positions \(0,2,\ldots,n/2-2\), always choose the two endpoints. Partition the \(n/4-2\) interior positions into \(d\) pairs and choose one position from each pair. Let \(x_S\) be the binary indicator of such a choice and \(e_S=(a+X)x_S\). There are \(2^d\) choices, each of weight \(k\). No two choices are in the same signed scalar orbit. Indeed every support has the unique longest circular gap from \(n/2-2\) to zero. A rotation between two such supports fixes this directed gap and hence is the identity on positions. Only the positive sign preserves their nonzero binary entries.
+
+The supports of \(x_S\) and \(Xx_S\) are disjoint, so \(q(e_S)=(a^2+1)k\). Every cross pair between the orbits of \(x_S\) and \(e_{S'}\) has the same squared length \(E=(a^2+2)k<T\), including the mismatched pairs. The low-ball graph identity forces its second track to equal \((a+X)\) times its first track in \(R\). Multiplication commutes with rotations and is injective. Each orbit has size \(2n\), since no nonidentity scalar fixes a nonzero word in the field. If \(A_{S,S'}\) counts feasible pairs from these two orbits at grade \(E\), this proves
+\[
+                  A_{S,S'}=2n\,\mathbf1_{S=S'}.
+\]
+In particular \(A/(2n)\) is literally an identity matrix over the integers. Factoring its reduction into two matrices with inner dimension \(w\) requires \(w\ge 2^d\) even over \(\mathbb Z/2^h\mathbb Z\), by further reduction to \(\mathbb F_2\). Likewise an accepting rectangle in the Boolean matrix covers at most one diagonal entry. With all these orbit choices available, the normalized count \(2^d\) vanishes modulo \(2^h\) for every \(h\le d\). Restricting the first and second choices at the first interior pair to different alternatives gives a genuinely empty family with the same modular count. A modular test on those numbers alone cannot distinguish them.
+
+These statements price representations supporting the indicated separate restrictions on the two tracks. The unconditioned minimum of this family is explicit. In particular the example proves no lower bound for deciding that minimum, for nonlinear symbolic algorithms, or for a different cut. There is also a direct distinction from the split-place Frobenius shortcut. In the group algebra of \((\mathbb F_{p^2},+)\) in characteristic \(\ell\ne p\), an \(\ell\)-power sends the individual check label \(u\) to \(\ell u\), on the same \(\mathbb F_p\)-line. The MDS condition puts different positions on distinct lines, so Frobenius alone cannot generate their factors from one coefficient direction. [Homogeneous transfer powers and the split-place specialization](NATIVE_TENSOR_CONTRACTION.md)
+
+## An existential family within a factor \(2+\varepsilon\) of the minimum
+
+Fix \(0<\delta<1\) and \(\varepsilon>0\), and take \(0<\eta<\min(1/2,\varepsilon/2)\). The earlier split-prime trellis theorem supplies polynomial-bit rank-one ideals \(I\) with squared minimum \(\mu=\Theta(n^\delta)\). For any one balanced coordinate cut it supplies \(n^{\Omega_{\delta,\eta}(n^\delta)}\) different accepted words at one squared grade \(B\le(2+\eta)\mu\). Those are distinct whole words because their first parts are distinct. Each is primitive in \(I\), since dividing a proper integer multiple would produce a word of squared length at most \(B/4<\mu\). Thus \(B\) is a valid basis-vector cap. [Live split-prime trellis, theorem and proof](LIVE_SPLIT_PRIME_TRELLIS.md)
+
+Apply the rigid one-place reduction to \(I\) with this cap. The low-word map \(x\mapsto(x,Dx)\) is exact, with \(D=aI+E_0\) an injective scalar-equivariant operator, \(\|E_0\|\le C<a\). If \(K=1+a^2\) and \(\Delta=2aC+C^2\), a lift has squared length between \((K-\Delta)q(x)\) and \((K+\Delta)q(x)\). The new squared minimum \(\mu'\) is at least \((K-\Delta)\mu\). Take the least allowed \(a\); then \(C=O(n)\), \(a=O(n(B+2))\), and \(\Delta/K=O(1/B)\). All the given words lift into the cap, at only polynomially many possible integer grades. At one such grade at least \(n^{\Omega_{\delta,\eta}(n^\delta)}\) survive, even after choosing just one word per scalar orbit. This grade is at most
+\[
+       \frac{K+\Delta}{K-\Delta}(2+\eta)\mu' \le (2+\varepsilon)\mu'
+\]
+for sufficiently large \(n\). Every selected first track has squared length \(B\), so the second tracks also have one common squared length and all cross pairs stay at the selected joint grade. Since \(D\) commutes with rotations and is injective, independent input and output orbit choices from this collection give exactly the same normalized identity matrix as above. Taking any power-of-two size subcollection gives an occupied orbit menu whose normalized count vanishes at \(\Omega(n^\delta\log n)\) bits of precision. Here the matching width already occurs within the stated factor of the minimum; the argument does not localize it to the first shell.

@@ -1,0 +1,17 @@
+{
+  "sealed_hashes": 37,
+  "statuses": [
+    "UNKNOWN",
+    "UNKNOWN",
+    "UNKNOWN",
+    "UNKNOWN",
+    "UNKNOWN",
+    "EXACT",
+    "EXACT",
+    "EXACT"
+  ],
+  "original_witnesses": 8,
+  "status": "PASS",
+  "scope": "Root read-only hash, original witness and saved checker review; no solver execution.",
+  "prior_review_attempt": "An initial inline review used the wrong panel schema and raised KeyError G. Corrected to cases[i].input.G; no benchmark or frozen file changed."
+}

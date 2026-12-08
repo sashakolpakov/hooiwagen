@@ -1,0 +1,355 @@
+{
+  "interpreter": "/Users/sasha/.venvs/global/bin/python",
+  "source_sha256": {
+    "solve.py": "077bee32029f97a5246c3de39a90e09d0401dafe1a4e3ce4ec8516d80adfb108",
+    "mixed2.public.json": "8ca5002de1a4d1fe86825d5df8bb5a4c3e2c065da5f8a559898a11827f121ee2",
+    "mixed5.public.json": "811b4c1291d75dfeee3b7ea00a49bbb925eae1d99f99bb9e07087fdab6dcf01c",
+    "seed14693.public.json": "39c9acf98b37721d4f521480def13d1278d631ae8feaddc94e96d8929046c01e"
+  },
+  "elapsed_seconds": 2.19505445798859,
+  "expected_nontiming_equal": true,
+  "input_scope": "Temporary copy of solve.py and public G,J,J0 JSON files only; no fixture generator copied.",
+  "earlier_attempt": {
+    "command": "python3 -B solve.py mixed2.public.json mixed5.public.json seed14693.public.json",
+    "status": "failed before candidate search: numpy missing"
+  },
+  "results": [
+    {
+      "status": "certified",
+      "caps": [
+        {
+          "cap": 1,
+          "written_primitive_sign_reps": 4,
+          "systematic_pairs_precomputed": 32,
+          "singular_systematic_pairs": 16,
+          "written_pairs_examined": 6,
+          "singular_written_pairs": 0,
+          "determinant_matched": 32,
+          "unimodular": 32,
+          "scale_guard": 0,
+          "graph_accepted": 0
+        },
+        {
+          "cap": 2,
+          "written_primitive_sign_reps": 16,
+          "systematic_pairs_precomputed": 512,
+          "singular_systematic_pairs": 96,
+          "written_pairs_examined": 120,
+          "singular_written_pairs": 0,
+          "determinant_matched": 1632,
+          "unimodular": 1472,
+          "scale_guard": 0,
+          "graph_accepted": 0
+        },
+        {
+          "cap": 3,
+          "written_primitive_sign_reps": 56,
+          "systematic_pairs_precomputed": 6272,
+          "singular_systematic_pairs": 416,
+          "written_pairs_examined": 7,
+          "singular_written_pairs": 0,
+          "determinant_matched": 1824,
+          "unimodular": 1696,
+          "scale_guard": 16,
+          "graph_accepted": 1
+        }
+      ],
+      "modulus": 3,
+      "F": [
+        [
+          -2,
+          7
+        ],
+        [
+          -7,
+          -2
+        ]
+      ],
+      "systematic_to_written": [
+        [
+          7,
+          0,
+          0,
+          -5
+        ],
+        [
+          0,
+          1,
+          2,
+          0
+        ],
+        [
+          -4,
+          0,
+          0,
+          3
+        ],
+        [
+          0,
+          -1,
+          -3,
+          0
+        ]
+      ],
+      "written": [
+        [
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          -1
+        ]
+      ],
+      "systematic": [
+        [
+          0,
+          2,
+          -1,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ]
+      ],
+      "ball_histogram": {
+        "2": 24,
+        "3": 32,
+        "1": 8,
+        "0": 1
+      },
+      "full_ball_sha256": "646f9dfca74d6eef93510ace8fe73f96844b9e184b64f9f55ca631b2eb93671a",
+      "fixture": "mixed2.public.json",
+      "seconds": 0.3084
+    },
+    {
+      "status": "certified",
+      "caps": [
+        {
+          "cap": 1,
+          "written_primitive_sign_reps": 4,
+          "systematic_pairs_precomputed": 32,
+          "singular_systematic_pairs": 16,
+          "written_pairs_examined": 6,
+          "singular_written_pairs": 0,
+          "determinant_matched": 32,
+          "unimodular": 32,
+          "scale_guard": 0,
+          "graph_accepted": 0
+        },
+        {
+          "cap": 2,
+          "written_primitive_sign_reps": 16,
+          "systematic_pairs_precomputed": 512,
+          "singular_systematic_pairs": 96,
+          "written_pairs_examined": 120,
+          "singular_written_pairs": 0,
+          "determinant_matched": 1632,
+          "unimodular": 1472,
+          "scale_guard": 0,
+          "graph_accepted": 0
+        },
+        {
+          "cap": 3,
+          "written_primitive_sign_reps": 56,
+          "systematic_pairs_precomputed": 6272,
+          "singular_systematic_pairs": 416,
+          "written_pairs_examined": 166,
+          "singular_written_pairs": 0,
+          "determinant_matched": 17328,
+          "unimodular": 13904,
+          "scale_guard": 8,
+          "graph_accepted": 1
+        }
+      ],
+      "modulus": 5,
+      "F": [
+        [
+          -5,
+          -7
+        ],
+        [
+          7,
+          -5
+        ]
+      ],
+      "systematic_to_written": [
+        [
+          0,
+          2,
+          3,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          3
+        ],
+        [
+          0,
+          -1,
+          -2,
+          0
+        ],
+        [
+          -2,
+          0,
+          0,
+          -5
+        ]
+      ],
+      "written": [
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          -1
+        ]
+      ],
+      "systematic": [
+        [
+          0,
+          2,
+          -1,
+          0
+        ],
+        [
+          -2,
+          0,
+          0,
+          1
+        ]
+      ],
+      "ball_histogram": {
+        "5": 48,
+        "3": 32,
+        "4": 24,
+        "2": 24,
+        "1": 8,
+        "0": 1
+      },
+      "full_ball_sha256": "bf3c49c9ee3e12d336d152c69f823cdb6bc91c7059052b25bcec2f7b59689373",
+      "fixture": "mixed5.public.json",
+      "seconds": 0.5643
+    },
+    {
+      "status": "certified",
+      "caps": [
+        {
+          "cap": 1,
+          "written_primitive_sign_reps": 4,
+          "systematic_pairs_precomputed": 32,
+          "singular_systematic_pairs": 16,
+          "written_pairs_examined": 6,
+          "singular_written_pairs": 1,
+          "determinant_matched": 32,
+          "unimodular": 32,
+          "scale_guard": 0,
+          "graph_accepted": 0
+        },
+        {
+          "cap": 2,
+          "written_primitive_sign_reps": 16,
+          "systematic_pairs_precomputed": 512,
+          "singular_systematic_pairs": 96,
+          "written_pairs_examined": 18,
+          "singular_written_pairs": 2,
+          "determinant_matched": 2144,
+          "unimodular": 1440,
+          "scale_guard": 8,
+          "graph_accepted": 1
+        }
+      ],
+      "modulus": 5,
+      "F": [
+        [
+          -7,
+          5
+        ],
+        [
+          -5,
+          -7
+        ]
+      ],
+      "systematic_to_written": [
+        [
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          -1
+        ],
+        [
+          0,
+          -1,
+          -1,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          -1
+        ]
+      ],
+      "written": [
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          -1
+        ]
+      ],
+      "systematic": [
+        [
+          1,
+          -1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          -1,
+          0
+        ]
+      ],
+      "ball_histogram": {
+        "4": 24,
+        "2": 24,
+        "3": 32,
+        "5": 48,
+        "1": 8,
+        "0": 1
+      },
+      "full_ball_sha256": "a3f77ced87629f3a022e182fd3743b032f18dae256ea69a1e3afa30bf31c7ad7",
+      "fixture": "seed14693.public.json",
+      "seconds": 0.2847
+    }
+  ]
+}

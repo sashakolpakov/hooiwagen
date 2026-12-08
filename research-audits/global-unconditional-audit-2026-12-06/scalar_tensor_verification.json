@@ -1,0 +1,106 @@
+{
+  "cases": [
+    {
+      "best_saved_score": "1165752/638401",
+      "id": "unresolved_unary_degree8",
+      "lll_status": "complete",
+      "lower": 6,
+      "rows": 8,
+      "upper": "7"
+    },
+    {
+      "best_saved_score": "538095715894003963508981497856/23725150497409",
+      "id": "perturbed_nonprincipal_degree32",
+      "lll_status": "soft_time_limit",
+      "lower": 3,
+      "rows": 32,
+      "upper": "9"
+    }
+  ],
+  "constructor_seconds": 0.09719062480144203,
+  "direct_original_words_checked": 3,
+  "document_snapshots": [
+    {
+      "path": "FOUR_LINEAR_NORMS_AFTER_COEFFICIENT_NORMALIZATION.md",
+      "sha256": "a365d3ac5443348487bf31d1f8e1d751e8f628ad4bafdafa1cd427fcf31977eb"
+    },
+    {
+      "path": "SCALAR_SLOPE_COEFFICIENT_NORMALIZED_RESIDUES.md",
+      "sha256": "e4e16c3d4b86f35bcaf40112d8658f7987511952dcddbafcafcc7c87a69e3def"
+    },
+    {
+      "path": "SCALAR_SLOPE_ALL_PRECISION_VALUE_MODULES.md",
+      "sha256": "ac4cc73ebf41e1a0509af9ae8222536c548278c4c988c1336de0f2ae31b3685d"
+    },
+    {
+      "path": "GLOBAL_SCALAR_SLOPE_NORM_VALUE_MODULES.md",
+      "sha256": "bf6c080f627c8a444a3ca74754111f574259e9c50ec4274dd6541e738babea7b"
+    },
+    {
+      "path": "TENSOR_CORRECTION_OF_SCALAR_SLOPE_MODULES.md",
+      "sha256": "aa1d0293a60e60fba5e8643eb24a93d4a288e35044bbe66d78274d67d86805f7"
+    },
+    {
+      "path": "EQUIVARIANT_UNARY_POLYNOMIAL_DESCENT.md",
+      "sha256": "c92828588f08e54cb01a891d6ba8aa3836435818ae2e856e7415299d292175ca"
+    },
+    {
+      "path": "SCALAR_NORM_AND_UNARY_DESCENT_CONTINUATION.md",
+      "sha256": "6727d52ccb63add54a3fd472914b0286b5dfd69cf430f44579d65b1a3beca82f"
+    },
+    {
+      "path": "README.md",
+      "sha256": "eaa603b7e0811c37a9c3eb11c569d5a945290e7233c8a6430a7952b70361c68e"
+    },
+    {
+      "path": "USEFUL_TRICKS_LEDGER.md",
+      "sha256": "efc72663a8a6de6b6d8229c264eacda6155f980ee9eabf550a9c1426694cbcc7"
+    },
+    {
+      "path": "SOCRATIC_DISCUSSION.md",
+      "sha256": "645b5004b6716354a25965da036382752caf27dd8921e12c6142664b3a735f36"
+    },
+    {
+      "path": "unary-trace-square-acquisition/PROPOSAL.md",
+      "sha256": "cbd7c727934bb77220c30f3f44c7b386b21c4156e6131cb8640e929670e5403c"
+    },
+    {
+      "path": "unary-trace-square-acquisition/PROTOCOL.md",
+      "sha256": "d7cb439dbdd6c2c9230194ea64f73e618507cef666f6cf329ee7df1d83ebdc3c"
+    },
+    {
+      "path": "unary-trace-square-acquisition/SOURCE_REVIEW.md",
+      "sha256": "ef106c50226a2c19e138cce6162328fab652353738b101f1cbb65d336ff22f1d"
+    },
+    {
+      "path": "unary-trace-square-acquisition/README.md",
+      "sha256": "8b4113b3fa5ca6e9da014ee32b99e04672ac73ed9f85a8031e4cc940d553bd76"
+    },
+    {
+      "path": "unary-trace-square-acquisition/INDEPENDENT_REVIEW.md",
+      "sha256": "5347356cbca5861e7a5407220b40d893c58fafbb6ec6cff4aa6feeae803372b6"
+    }
+  ],
+  "experiment_outer_seconds": 35.21082174987532,
+  "frozen_files": 23,
+  "inventories": {
+    "final_inventory.json": {
+      "bytes": 23490427,
+      "count": 68
+    },
+    "initial_inventory.json": {
+      "bytes": 23478398,
+      "count": 61
+    }
+  },
+  "local_links_checked": 255,
+  "parsed_sources": 13,
+  "prepublication_seal_seconds": 0.10070404084399343,
+  "preserved_initial_failure_sha256": "7554fb7ff7fe5c700a1640090b13143c451a22387b3322ff13ffacc76c357a51",
+  "preserved_initial_source_sha256": "0edd65119ceada79d9f3c043359fd86d886d3c68c941282fead53ba0f286ac46",
+  "saved_scores_checked": 40,
+  "scope": "Read-only artifact review; no producer, checker or optimizer replay.\n\nParse sources, bind frozen files/inventories, inspect all saved decisions,\nand evaluate the three already supplied original-coordinate witness words.\nThe initial markup-parser failure and source are preserved. This corrected\nreview skips inline/fenced code when finding Markdown links and publishes\none exclusive result. It does not rerun any experiment or prior verifier.\n",
+  "seconds": 0.08013970917090774,
+  "source_sha256": "dc88638ee4a80e8522f531a2c19ca4a4e99a3eea72062f15018279b25b146e06",
+  "status": "PASS"
+}

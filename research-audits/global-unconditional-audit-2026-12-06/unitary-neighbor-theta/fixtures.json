@@ -1,0 +1,50 @@
+[
+  {
+    "name": "n2-p5",
+    "n": 2,
+    "p": 5,
+    "r": 2,
+    "B": 2,
+    "control": true
+  },
+  {
+    "name": "n2-p13",
+    "n": 2,
+    "p": 13,
+    "r": 5,
+    "B": 2,
+    "control": true
+  },
+  {
+    "name": "n2-p17",
+    "n": 2,
+    "p": 17,
+    "r": 4,
+    "B": 2,
+    "control": true
+  },
+  {
+    "name": "n4-p17",
+    "n": 4,
+    "p": 17,
+    "r": 2,
+    "B": 2,
+    "control": true
+  },
+  {
+    "name": "n4-p41",
+    "n": 4,
+    "p": 41,
+    "r": 3,
+    "B": 2,
+    "control": true
+  },
+  {
+    "name": "n32-p193",
+    "n": 32,
+    "p": 193,
+    "r": 94,
+    "B": 4,
+    "control": false
+  }
+]

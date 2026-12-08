@@ -1,0 +1,15 @@
+{
+  "command": [
+    "/Users/sasha/morerumor/research-audits/global-unconditional-audit-2026-12-06/coupled-implicit-closure/run/independent_replay",
+    "/Users/sasha/morerumor/research-audits/global-unconditional-audit-2026-12-06/coupled-implicit-closure/run/parameters.txt",
+    "/Users/sasha/morerumor/research-audits/global-unconditional-audit-2026-12-06/coupled-implicit-closure/run/anchors.bits",
+    "/Users/sasha/morerumor/research-audits/global-unconditional-audit-2026-12-06/coupled-implicit-closure/run/ranks.u32",
+    "/Users/sasha/morerumor/research-audits/global-unconditional-audit-2026-12-06/coupled-bellman-potentials/run",
+    "/Users/sasha/morerumor/research-audits/global-unconditional-audit-2026-12-06/coupled-implicit-closure/run/independent_stream.json",
+    "115.8003471668344"
+  ],
+  "returncode": 0,
+  "stdout": "",
+  "stderr": "",
+  "seconds": 2.580666541820392
+}

@@ -1,0 +1,33 @@
+{
+  "degree": 512,
+  "physical_squared_cutoff": 6,
+  "native_squared_cutoff": 36,
+  "components": [
+    {
+      "factor": "x^32 + x^16 + 2",
+      "nonzero_eight_column_minors": 12870,
+      "nine_column_supports": 11440,
+      "max_monomial_image_hamming_weight": 2,
+      "minimum_normalized_projected_hamming_weight": 138,
+      "supports_with_minimum_weight": 1,
+      "supports_passing_projected_cap_72": 0
+    },
+    {
+      "factor": "x^32 + 2*x^16 + 2",
+      "nonzero_eight_column_minors": 12870,
+      "nine_column_supports": 11440,
+      "max_monomial_image_hamming_weight": 2,
+      "minimum_normalized_projected_hamming_weight": 141,
+      "supports_with_minimum_weight": 2,
+      "supports_passing_projected_cap_72": 0
+    }
+  ],
+  "nonzero_odd_residue_through_cutoff": 0,
+  "number_at_physical_squared_grades_0_2_4_6": [
+    1,
+    0,
+    0,
+    2048
+  ],
+  "shell": "signed numerator coordinate vectors with one entry of magnitude 6"
+}

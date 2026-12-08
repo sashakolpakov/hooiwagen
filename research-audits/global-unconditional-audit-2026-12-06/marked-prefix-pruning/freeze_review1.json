@@ -1,0 +1,29 @@
+{
+  "before_any_optimizer_execution": true,
+  "fixtures": 9,
+  "frozen_utc": "2026-12-06T23:44:00.670478+00:00",
+  "modes": 4,
+  "sha256": {
+    "../../../experiments/dyadic_counterexample.json": "a9abad2a9d5d114dd96ae82e8c6ab84e04bf94a780483fb390e0a23bfea11634",
+    "../../../experiments/nonfree_class.json": "8ce2722857f9eed8b32c355c62cc89b7f727e76df3c33b53364ec6ec762394eb",
+    "../../../experiments/odd_dual_certificate.py": "46a29056dad6c9c3241b3ad1f92f5d3b9748d4f30b782c8882d5fa9a39304652",
+    "../../../experiments/one_word_lll_selector.gp": "3cf6b7cda3dca66e2065a0583b45b1a07bad843e191b5eb8cec2ab961d396522",
+    "../../../research-audits/fresh-odd-graph-parity.md": "3badc8025ed609618221685b533a663e28909c78645e79e4a68970f4dcd03846",
+    "../../../research-audits/global-unconditional-audit-2026-12-06/global_graph_fixtures.json": "eaf9f43f506e43c8b2c4a062ffc44d22543f4cd399192175206e2bd3c818d75c",
+    "../../../research-audits/global-unconditional-audit-2026-12-06/public-line-cone/gp_exact_search.py": "f3853ab62013f597b57abdb2264d215ea923bf625d4670aea91022150bd712cd",
+    "PROTOCOL.md": "5f1dfabe3976bc8ddea3d8330348e3f09a6f6d8495030752d47dbea340b33015",
+    "backend.py": "ae3a477fa5903c1376a61355eb0aa71d85944660288ec195b66618ab5ebe82d4",
+    "build_panel.py": "9db76955432f7ecccfe1f38ccf11038e2f5c976559ca965d73a7ea1c4cb6877c",
+    "check_artifacts.py": "ac930c08ff21632914b49fef533b320556974cda06735cda6e57d2490de0e957",
+    "freeze.py": "8034bb1864c1e28ab2e439116b55b1a5c577896ec9c69800e854a2043b95d015",
+    "fresh32_fixture.gp": "77b4a455a5bcf1ded689d3301418aacc763cc35e9cdd0a0ff651d660c582bb5e",
+    "independent_tiny.py": "abfec3663f01c8ef2c8509f248f22430eefab3dc2446d6c53fc59387c15c1135",
+    "panel.json": "f49a1a58923914049a58898676f4c0c39cd60b18406e04481de4f4a4bbb58dbe",
+    "prepare.gp": "133c0964874e2a7e0c43d30110c783705fe47c2883c57affcf047e76a188d6a2",
+    "provenance.json": "05f09a3e33de33bb4804e4e9e57d8f083f7fc0edf120c1ff2212136e23b3c45a",
+    "run_once.py": "21f0adaff1d8b45780633d458d4481620e6714379ef386c27b4b921413e97adc",
+    "run_panel.py": "5224a0433615f7c2b0bf30d2205e2a77fe86a779bb488a7b8c336234560ceca3",
+    "search.gp": "ff4f74e7fbca065d3d71360a4875cf70ad883e4aa543c800ccefaa7baf7cbc3e",
+    "worker.py": "aeb6510010e5dda6049a66b702b96a2b0aa5db3ce1a612b857c98e49420939c8"
+  }
+}

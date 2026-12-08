@@ -1,0 +1,1 @@
+{"status": "PASS", "cases": 2, "degrees": 2, "corruptions": 3, "reference_box_points": 1038}

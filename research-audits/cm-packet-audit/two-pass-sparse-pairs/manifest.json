@@ -1,0 +1,36 @@
+{
+  "tag": "two-pass-circuit-check-20261206",
+  "cases": [
+    [
+      256,
+      null
+    ],
+    [
+      256,
+      2026120601
+    ],
+    [
+      256,
+      2026120602
+    ],
+    [
+      512,
+      null
+    ],
+    [
+      512,
+      2026120601
+    ],
+    [
+      512,
+      2026120602
+    ]
+  ],
+  "r": 2,
+  "L": 48,
+  "seconds": 60,
+  "hashes": {
+    "check.py": "804da3ef1f3ec3f76e860eaa726fcaddd24f36c463f212035bada6558a59324f",
+    "PROTOCOL.md": "f2ba4b32db9f4ab9eefa236d5ba21d6584bfa9acbd022dec757c712b8b74e925"
+  }
+}

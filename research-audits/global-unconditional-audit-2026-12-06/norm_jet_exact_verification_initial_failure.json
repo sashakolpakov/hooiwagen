@@ -1,0 +1,9 @@
+{
+  "status": "FAIL",
+  "scope": "new read-only root verifier only",
+  "verifier_sha256": "15766ea94543d6698b436dccb37ac0e013687e63690e7469c370742f6c3de2b8",
+  "reason": "TypeError in direct witness energy: saved Gram entries are decimal strings and the verifier did not convert them to integers",
+  "phase": "witness arithmetic after successful frozen/hash/count checks",
+  "solver_or_checker_rerun": false,
+  "frozen_artifacts_changed": false
+}

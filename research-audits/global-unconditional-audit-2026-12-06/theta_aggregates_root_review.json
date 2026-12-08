@@ -1,0 +1,41 @@
+{
+  "status": "PASS",
+  "signed_floor_sum_checks": 1000,
+  "complete_residue_moment_controls": [
+    {
+      "n": 2,
+      "p": 5,
+      "complete_residues": 4
+    },
+    {
+      "n": 4,
+      "p": 41,
+      "complete_residues": 40
+    },
+    {
+      "n": 8,
+      "p": 97,
+      "complete_residues": 96
+    },
+    {
+      "n": 32,
+      "p": 193,
+      "complete_residues": 192
+    }
+  ],
+  "large_field_residues_enumerated": 0,
+  "large_second_moment_matches_archive": true,
+  "baseline_at_most_16_orbits_lower_bound": 16368022,
+  "distinct_raw_cost_responses_lower_bound": 4846754,
+  "coordinate_event_sum": 126291913046,
+  "fixed_floor_interval_lower_bound": 2146503342,
+  "rank_select_checks": 384,
+  "source_sha256": {
+    "unitary-neighbor-moments/check.py": "f3c62e991c696c36ea5d3fccb276096f801057d0c1766e3ec32fd9ae9d735e6d",
+    "unitary-neighbor-moments/results.json": "8c6b5316c5993dce2063ed739ecda481c386dbad2962313536e6ab810b17171d",
+    "unitary-neighbor-windows/check.py": "7d1aafa37c05f939b08db14f7dbfae92fd70b30c2144b5563306743bce6bc074",
+    "unitary-neighbor-windows/results.json": "343c98e9abc5218f1b4bca9c339fbe4d1677bd062a5c7646eba02875c71924a6"
+  },
+  "seconds": 1.9885908749420196,
+  "scope": "Arithmetic and descriptor checks only; no large-prime theta coefficients or SVP."
+}

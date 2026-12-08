@@ -1,0 +1,20 @@
+{
+  "arguments": [
+    "/Users/sasha/.venvs/global/bin/python",
+    "-B",
+    "/Users/sasha/morerumor/research-audits/global-unconditional-audit-2026-12-06/unary-nearest-neighbor-transfer/check_independent.py"
+  ],
+  "cap_seconds": 60,
+  "exit_code": 0,
+  "joined": true,
+  "launch_or_wait_error": null,
+  "logs_closed": true,
+  "seconds": 2.6544152088463306,
+  "stage": "checker",
+  "status": "PASS",
+  "stderr": "checker_stderr.log",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "stdout": "checker_stdout.log",
+  "stdout_sha256": "572163be85bceee7362815c2785d3d7de87ab00c0371bdca5437fc6bcf367baf",
+  "timed_out": false
+}

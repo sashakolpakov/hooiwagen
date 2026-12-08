@@ -1,0 +1,11 @@
+{
+  "verification": "PASS",
+  "checking_process": {
+    "status": "exited",
+    "returncode": 0,
+    "seconds": 13.800237958086655,
+    "cap_seconds": 60
+  },
+  "failed_or_timed_out_cases": [],
+  "seconds": 42.728316166903824
+}

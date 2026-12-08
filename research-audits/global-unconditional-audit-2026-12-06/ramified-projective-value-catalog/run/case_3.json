@@ -1,0 +1,729 @@
+{
+  "input": {
+    "forms": [
+      {
+        "a": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "b": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "a": [
+          -1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "b": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "a": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "b": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    "id": "full-n8-depth1",
+    "n": 8,
+    "queries": [
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        340282366920938463463374607431768211456,
+        340282366920938463463374607431768211456,
+        340282366920938463463374607431768211456
+      ],
+      [
+        340282366920938463463374607431768211457,
+        340282366920938463463374607431768211458,
+        340282366920938463463374607431768211459
+      ],
+      [
+        1,
+        1,
+        340282366920938463463374607431768211456
+      ]
+    ]
+  },
+  "result": {
+    "catalog": [
+      {
+        "prefix": [
+          0,
+          1
+        ],
+        "primitive_valuations": [
+          1,
+          0,
+          0
+        ],
+        "root_class": 0,
+        "source_node": 1,
+        "valuations": [
+          1,
+          0,
+          0
+        ],
+        "x": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "y": [
+          1,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "prefix": [
+          1,
+          1
+        ],
+        "primitive_valuations": [
+          0,
+          1,
+          0
+        ],
+        "root_class": 1,
+        "source_node": 2,
+        "valuations": [
+          0,
+          1,
+          0
+        ],
+        "x": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "y": [
+          2,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "prefix": [
+          0,
+          1
+        ],
+        "primitive_valuations": [
+          0,
+          0,
+          1
+        ],
+        "root_class": 2,
+        "source_node": 3,
+        "valuations": [
+          0,
+          0,
+          1
+        ],
+        "x": [
+          1,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "y": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    "id": "full-n8-depth1",
+    "input_coefficient_bits": 48,
+    "input_sha256": "573924d5287763a6e2269c50ae3011d88ea186070a444fa8c6db5c2b64f6a62b",
+    "max_input_coefficient_bits": 1,
+    "max_query_weight_bits": 129,
+    "n": 8,
+    "queries": [
+      {
+        "catalog_index": 0,
+        "minimum": "1",
+        "minimum_bits": 1,
+        "primitive_excess": "1",
+        "weighted_content": "0",
+        "weights": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "catalog_index": 0,
+        "minimum": "340282366920938463463374607431768211456",
+        "minimum_bits": 129,
+        "primitive_excess": "340282366920938463463374607431768211456",
+        "weighted_content": "0",
+        "weights": [
+          340282366920938463463374607431768211456,
+          340282366920938463463374607431768211456,
+          340282366920938463463374607431768211456
+        ]
+      },
+      {
+        "catalog_index": 0,
+        "minimum": "340282366920938463463374607431768211457",
+        "minimum_bits": 129,
+        "primitive_excess": "340282366920938463463374607431768211457",
+        "weighted_content": "0",
+        "weights": [
+          340282366920938463463374607431768211457,
+          340282366920938463463374607431768211458,
+          340282366920938463463374607431768211459
+        ]
+      },
+      {
+        "catalog_index": 0,
+        "minimum": "1",
+        "minimum_bits": 1,
+        "primitive_excess": "1",
+        "weighted_content": "0",
+        "weights": [
+          1,
+          1,
+          340282366920938463463374607431768211456
+        ]
+      }
+    ],
+    "query_weight_bits": 908,
+    "roots": [
+      {
+        "chart": "finite",
+        "denominator": [
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "digits": [
+          0,
+          0
+        ],
+        "final_tail": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "inverse": [
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "inverse_pivots": [
+          {
+            "column": 0,
+            "pivot": "1",
+            "row": 0
+          },
+          {
+            "column": 1,
+            "pivot": "1",
+            "row": 1
+          },
+          {
+            "column": 2,
+            "pivot": "1",
+            "row": 2
+          },
+          {
+            "column": 3,
+            "pivot": "1",
+            "row": 3
+          },
+          {
+            "column": 4,
+            "pivot": "1",
+            "row": 4
+          },
+          {
+            "column": 5,
+            "pivot": "1",
+            "row": 5
+          },
+          {
+            "column": 6,
+            "pivot": "1",
+            "row": 6
+          },
+          {
+            "column": 7,
+            "pivot": "1",
+            "row": 7
+          }
+        ],
+        "root": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "row": 0
+      },
+      {
+        "chart": "finite",
+        "denominator": [
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "digits": [
+          1,
+          0
+        ],
+        "final_tail": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "inverse": [
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "inverse_pivots": [
+          {
+            "column": 0,
+            "pivot": "1",
+            "row": 0
+          },
+          {
+            "column": 1,
+            "pivot": "1",
+            "row": 1
+          },
+          {
+            "column": 2,
+            "pivot": "1",
+            "row": 2
+          },
+          {
+            "column": 3,
+            "pivot": "1",
+            "row": 3
+          },
+          {
+            "column": 4,
+            "pivot": "1",
+            "row": 4
+          },
+          {
+            "column": 5,
+            "pivot": "1",
+            "row": 5
+          },
+          {
+            "column": 6,
+            "pivot": "1",
+            "row": 6
+          },
+          {
+            "column": 7,
+            "pivot": "1",
+            "row": 7
+          }
+        ],
+        "root": [
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "row": 1
+      },
+      {
+        "chart": "infinity",
+        "denominator": [
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "digits": [
+          0,
+          0
+        ],
+        "final_tail": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "inverse": [
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "inverse_pivots": [
+          {
+            "column": 0,
+            "pivot": "1",
+            "row": 0
+          },
+          {
+            "column": 1,
+            "pivot": "1",
+            "row": 1
+          },
+          {
+            "column": 2,
+            "pivot": "1",
+            "row": 2
+          },
+          {
+            "column": 3,
+            "pivot": "1",
+            "row": 3
+          },
+          {
+            "column": 4,
+            "pivot": "1",
+            "row": 4
+          },
+          {
+            "column": 5,
+            "pivot": "1",
+            "row": 5
+          },
+          {
+            "column": 6,
+            "pivot": "1",
+            "row": 6
+          },
+          {
+            "column": 7,
+            "pivot": "1",
+            "row": 7
+          }
+        ],
+        "root": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "row": 2
+      }
+    ],
+    "rows": [
+      {
+        "a": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "b": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "coefficient_valuations": [
+          null,
+          0
+        ],
+        "content": 0,
+        "root_class": 0
+      },
+      {
+        "a": [
+          -1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "b": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "coefficient_valuations": [
+          0,
+          0
+        ],
+        "content": 0,
+        "root_class": 1
+      },
+      {
+        "a": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "b": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "coefficient_valuations": [
+          0,
+          null
+        ],
+        "content": 0,
+        "root_class": 2
+      }
+    ],
+    "seconds": 0.006069749826565385,
+    "stats": {
+      "branching_nodes": 1,
+      "calibration_rows": 9,
+      "catalog_size": 3,
+      "digit_offers": 6,
+      "field": {
+        "coefficient_products": 4032,
+        "inverse_pivots": 24,
+        "inverse_updates": 1512,
+        "multiplications": 63,
+        "pi_divisions": 9
+      },
+      "max_prefix_length": 2,
+      "query_comparisons": 12,
+      "query_terms": 36,
+      "terminal_nodes": 3,
+      "tree_nodes": 4,
+      "unit_inverses": 3
+    },
+    "status": "COMPLETE",
+    "tree": [
+      {
+        "children": [
+          1,
+          2,
+          3
+        ],
+        "groups": [
+          [
+            0
+          ],
+          [
+            1
+          ],
+          [
+            2
+          ]
+        ],
+        "id": 0,
+        "kind": "root_split"
+      },
+      {
+        "active": [
+          0
+        ],
+        "catalog_index": 0,
+        "empty_digit": 1,
+        "groups": [
+          [
+            0
+          ],
+          []
+        ],
+        "id": 1,
+        "kind": "terminal",
+        "prefix": [
+          0
+        ],
+        "root_class": 0
+      },
+      {
+        "active": [
+          1
+        ],
+        "catalog_index": 1,
+        "empty_digit": 1,
+        "groups": [
+          [
+            1
+          ],
+          []
+        ],
+        "id": 2,
+        "kind": "terminal",
+        "prefix": [
+          1
+        ],
+        "root_class": 1
+      },
+      {
+        "active": [
+          2
+        ],
+        "catalog_index": 2,
+        "empty_digit": 1,
+        "groups": [
+          [
+            2
+          ],
+          []
+        ],
+        "id": 3,
+        "kind": "terminal",
+        "prefix": [
+          0
+        ],
+        "root_class": 2
+      }
+    ]
+  }
+}

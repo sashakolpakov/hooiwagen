@@ -1,0 +1,7 @@
+Verified the four input hashes and both signed minimum orbits of grade 4.
+written, orbit 1: raw hits [], arithmetic-average hit False, cone misses; smallest exact separating pairing 2
+written, orbit 2: raw hits [], arithmetic-average hit False, cone misses; smallest exact separating pairing 2
+LLL-3/4, orbit 1: raw hits [], arithmetic-average hit False, cone misses; smallest exact separating pairing 2
+LLL-3/4, orbit 2: raw hits [], arithmetic-average hit False, cone misses; smallest exact separating pairing 2
+LLL-99/100, orbit 1: raw hits [0, 1, 8, 10, 15], arithmetic-average hit False, cone hits via column 0
+LLL-99/100, orbit 2: raw hits [], arithmetic-average hit False, cone misses; smallest exact separating pairing 25052739860

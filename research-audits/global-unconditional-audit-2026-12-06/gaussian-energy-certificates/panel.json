@@ -1,0 +1,8 @@
+[
+  {"name":"main-cap17","h":[1,4],"Q":16,"cap":17,"expected":"excluded"},
+  {"name":"main-boundary18","h":[1,4],"Q":16,"cap":18,"expected":"witness"},
+  {"name":"energy-control5","h":[1,2],"Q":8,"cap":5,"expected":"excluded"},
+  {"name":"energy-boundary6","h":[1,2],"Q":8,"cap":6,"expected":"witness"},
+  {"name":"pure-axis","h":[0,0],"Q":2,"cap":4,"expected":"witness"},
+  {"name":"odd-modulus-invalid","h":[1,4],"Q":3,"cap":1,"expected":"invalid"}
+]

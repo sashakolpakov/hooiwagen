@@ -1,0 +1,46 @@
+{
+  "status": "PASS",
+  "manifest_sha256": "05e09ed581d2b9bb4052198de90c5573eebaeaaafd8554331753206359567848",
+  "totals": {
+    "proposals": 54528,
+    "children": 44826,
+    "nodes": 1200940,
+    "minimum_containing_children": 130,
+    "unsuccessful_nodes": 1197670,
+    "unsuccessful_children": 44696
+  },
+  "failures": [
+    {
+      "id": "fresh-nonfree-6",
+      "minimum": 90,
+      "shell_size": 64,
+      "annihilator_exclusions": 1881,
+      "least_reported_child_energy": 92
+    },
+    {
+      "id": "fresh-nonfree-8",
+      "minimum": 79,
+      "shell_size": 64,
+      "annihilator_exclusions": 1891,
+      "least_reported_child_energy": 84
+    },
+    {
+      "id": "pullback-nonfree-4",
+      "minimum": 66,
+      "shell_size": 64,
+      "annihilator_exclusions": 1922,
+      "least_reported_child_energy": 74
+    }
+  ],
+  "fresh_child_gp_check": {
+    "cap": 73,
+    "children": 1922,
+    "nodes": 9672,
+    "nonzero_words": 0
+  },
+  "inputs_sha256": {
+    "ramified_pullback_inputs.json": "20124498a89f6fa02819dd405a0fc77b2e29d347b77fa708ead4d802c270a771",
+    "ramified_pullback_selector.json": "7cfea5201b1d715facca2c28fd1983e26c02d5c7c742a239a9d4d46ece70ea76",
+    "ramified_pullback_truth.json": "aadbb81a44a4e78c958686b4a1f12a2bc55a3538652ec4c41b09c6e8d2cd6bb2"
+  }
+}

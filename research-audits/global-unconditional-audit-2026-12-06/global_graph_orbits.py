@@ -1,0 +1,144 @@
+"""Budgeted exact arbitrary-modulus module graph SVP by physical scalar orbits.
+
+H is a rectangular matrix of negacyclic polynomials, each length n. The graph
+is y=H*x modulo Q with ordinary coefficient norm. No prefix or sparse-H promise
+is used. Completion certifies the entire shell; budget exhaustion certifies only
+an incumbent. There is no quasipolynomial running-time claim.
+"""
+from collections import Counter
+from itertools import combinations, product
+from math import isqrt
+from time import perf_counter
+
+
+def rotate(word, shift, n):
+    out=[0]*len(word)
+    for p,a in enumerate(word):
+        track,j=divmod(p,n)
+        winding,jj=divmod(j+shift,n)
+        out[track*n+jj]=a*(-1 if winding & 1 else 1)
+    return tuple(out)
+
+
+def anchored_rotation(word,pivot,n):
+    sign=1 if dict(word)[pivot]>0 else -1
+    offset=pivot % n
+    return tuple(sorted((track*n+(j-offset)%n,sign*a*(-1 if j<offset else 1))
+                        for p,a in word for track,j in [divmod(p,n)]))
+
+
+def exact_magnitudes(k, energy, cap, charge):
+    charge('magnitude recursion nodes')
+    if k==0:
+        if energy==0:
+            yield ()
+        return
+    if energy<k or energy>k*cap*cap:
+        return
+    for a in range(1,min(cap,isqrt(energy-k+1))+1):
+        for rest in exact_magnitudes(k-1,energy-a*a,cap,charge):
+            yield (a,)+rest
+
+
+def solve(H,Q,work_limit=200000,time_limit=10):
+    start=perf_counter()
+    if Q<2 or not H or not H[0]:
+        raise ValueError('Require Q>=2 and a nonempty polynomial matrix')
+    outputs,inputs,n=len(H),len(H[0]),len(H[0][0])
+    if n<2 or n & (n-1) or any(len(row)!=inputs or any(len(a)!=n for a in row) for row in H):
+        raise ValueError('Require rectangular H with common dyadic degree >=2')
+    H=tuple(tuple(tuple(int(a)%Q for a in h) for h in row) for row in H)
+    nx,ny=inputs*n,outputs*n
+    best=Q*Q
+    winners=set()
+    stats=Counter()
+    # These are all zero-residue words of the possible minimum Q^2.
+    for j in range(nx+ny):
+        for s in (-1,1):
+            w=tuple(s*Q*int(i==j) for i in range(nx+ny))
+            winners.add((w[:nx],w[nx:]))
+    partial=set()
+    certified_through=0
+
+    class Budget(Exception):
+        pass
+
+    def charge(key,amount=1):
+        stats[key]+=amount
+        stats['total charged work']+=amount
+        if stats['total charged work']>work_limit:
+            raise Budget('work limit')
+        if perf_counter()-start>time_limit:
+            raise Budget('time limit')
+
+    def price(word,energy):
+        nonlocal best,partial,winners
+        charge('representatives priced')
+        residue=[]
+        for row in H:
+            for j in range(n):
+                total=0
+                for p,a in word:
+                    track,k=divmod(p,n)
+                    total+=a*row[track][(j-k)%n]*(1 if j>=k else -1)
+                residue.append(total%Q)
+        charge('convolution multiply-adds',ny*len(word))
+        choices=[(r,-r) if 2*r==Q else ((r,) if 2*r<Q else (r-Q,)) for r in residue]
+        value=energy+sum(c[0]*c[0] for c in choices)
+        if value>best:
+            charge('point prices rejected')
+            return
+        x=[0]*nx
+        for p,a in word:
+            x[p]=a
+        x=tuple(x)
+        if value<best:
+            best=value
+            partial=set()
+            winners=set()
+            charge('incumbent improvements')
+        for y in product(*choices):
+            charge('stored representative lifts')
+            partial.add((x,y))
+
+    # A public nonzero incumbent needs no LLL or exact-SVP call.
+    try:
+        for track in range(inputs):
+            price(((track*n,1),),1)
+        grade=1
+        while grade<=best:
+            charge('input grades visited')
+            for support in range(1,min(nx,grade)+1):
+                for first_track in range(inputs):
+                    anchor=first_track*n
+                    if nx-anchor<support:
+                        continue
+                    for tail in combinations(range(anchor+1,nx),support-1):
+                        charge('support configurations')
+                        positions=(anchor,)+tail
+                        for magnitudes in exact_magnitudes(support,grade,Q//2,charge):
+                            for signs in product((-1,1),repeat=support-1):
+                                charge('anchored candidates')
+                                word=tuple(zip(positions,(magnitudes[0],)+tuple(a*s for a,s in zip(magnitudes[1:],signs))))
+                                pivots=[p for p in tail if p//n==first_track]
+                                if any(anchored_rotation(word,p,n)<word for p in pivots):
+                                    charge('canonical rejects')
+                                    continue
+                                price(word,grade)
+            certified_through=grade
+            grade+=1
+        for x,y in partial:
+            for j in range(2*n):
+                charge('expanded output vectors')
+                winners.add((rotate(x,j,n),rotate(y,j,n)))
+        status='complete'
+        reason=None
+    except Budget as e:
+        status='incomplete'
+        reason=str(e)
+        # Keep a checked incumbent without pretending to have the full shell.
+        if partial:
+            winners={next(iter(partial))}
+    return {'status':status,'reason':reason,'minimum':best if status=='complete' else None,
+            'incumbent':best,'shell':winners,'certified_input_energy_through':certified_through,
+            'counts':dict(stats),'seconds':perf_counter()-start}

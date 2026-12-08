@@ -1,0 +1,10 @@
+degree 16: raw columns 16 at 100; signed pairs 240, minimum 116
+max abs(GS) 1093068480008807007/2312493408538778960; min Lovasz ratio 5772582695010067627/7399978907324092672; min bare pivot ratio 4152827062546536327518717844366383551/5347625764535300051028474127738681600
+least LDL pivot 50253605110271/1635829283937; one distinct anchor at column 15 (zero based)
+zero Babai residuals 256/256; selector value 100
+closed ball through 90: zero and 32 signed rotations of w, 867 partial nodes
+degree 32: raw columns 32 at 100; signed pairs 992, minimum 116
+max abs(GS) 1093068480008807007/2312493408538778960; min Lovasz ratio 4152827062546536327518717844366383551/5347625764535300051028474127738681600; min bare pivot ratio 4152827062546536327518717844366383551/5347625764535300051028474127738681600
+least LDL pivot 50253605110271/1635829283937; one distinct anchor at column 31 (zero based)
+zero Babai residuals 1024/1024; selector value 100
+closed ball through 90: zero and 64 signed rotations of w, 4501 partial nodes

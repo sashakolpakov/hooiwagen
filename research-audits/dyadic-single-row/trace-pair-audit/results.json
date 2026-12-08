@@ -1,0 +1,157 @@
+{
+  "protocol": "Frozen constructed controls; no quantum or Gaussian sampling",
+  "hashes": {
+    "PROTOCOL.md": "c18a3bbdbddc01315d9918d386ee5e7a2480baa9e78414ec27d8eeb4c95d8e8c",
+    "check.py": "fc0086fc9dc6ef9436292060f970f02f61e0e9ad9d1bd8da06dcddf42ed1d4f8"
+  },
+  "cases": [
+    {
+      "n": 2,
+      "k": 2,
+      "source_scale": 4,
+      "source_minimum": 16,
+      "a": 2048,
+      "parent_modulus": 2147483648,
+      "folded_modulus": 1073741824,
+      "folded_slope": [
+        805305345,
+        1048575
+      ],
+      "folded_minimum": 33521712,
+      "certified_signed_minima": 4,
+      "projected_views": 8,
+      "projected_first_shell_seeds": 32,
+      "parent_shell_projection_checks": 32,
+      "retained_minima": 0,
+      "seed_representatives_proved_unusable": 32,
+      "nonzero_winning_projection_energy_lower_bound": 4
+    },
+    {
+      "n": 2,
+      "k": 3,
+      "source_scale": 8,
+      "source_minimum": 64,
+      "a": 8192,
+      "parent_modulus": 549755813888,
+      "folded_modulus": 274877906944,
+      "folded_slope": [
+        34359734273,
+        16777215
+      ],
+      "folded_minimum": 2146959552,
+      "certified_signed_minima": 4,
+      "projected_views": 8,
+      "projected_first_shell_seeds": 32,
+      "parent_shell_projection_checks": 32,
+      "retained_minima": 0,
+      "seed_representatives_proved_unusable": 32,
+      "nonzero_winning_projection_energy_lower_bound": 16
+    },
+    {
+      "n": 4,
+      "k": 2,
+      "source_scale": 4,
+      "source_minimum": 16,
+      "a": 4096,
+      "parent_modulus": 137438953472,
+      "folded_modulus": 68719476736,
+      "folded_slope": [
+        60129542145,
+        68719476735,
+        17179871232,
+        68715282432
+      ],
+      "folded_minimum": 134152240,
+      "certified_signed_minima": 8,
+      "projected_views": 80,
+      "projected_first_shell_seeds": 384,
+      "parent_shell_projection_checks": 640,
+      "retained_minima": 0,
+      "seed_representatives_proved_unusable": 384,
+      "nonzero_winning_projection_energy_lower_bound": 4
+    },
+    {
+      "n": 4,
+      "k": 5,
+      "source_scale": 32,
+      "source_minimum": 1024,
+      "a": 262144,
+      "parent_modulus": 147573952589676412928,
+      "folded_modulus": 73786976294838206464,
+      "folded_slope": [
+        73784724495024521217,
+        73786976294838206463,
+        2305843009213825024,
+        73786976277658337280
+      ],
+      "folded_minimum": 35184103656448,
+      "certified_signed_minima": 8,
+      "projected_views": 80,
+      "projected_first_shell_seeds": 384,
+      "parent_shell_projection_checks": 640,
+      "retained_minima": 0,
+      "seed_representatives_proved_unusable": 384,
+      "nonzero_winning_projection_energy_lower_bound": 256
+    },
+    {
+      "n": 8,
+      "k": 2,
+      "source_scale": 4,
+      "source_minimum": 16,
+      "a": 8192,
+      "parent_modulus": 140737488355328,
+      "folded_modulus": 70368744177664,
+      "folded_slope": [
+        1,
+        70368744177663,
+        17592186048512,
+        70368727400448,
+        68719476736,
+        0,
+        0,
+        0
+      ],
+      "folded_minimum": 536739888,
+      "certified_signed_minima": 16,
+      "projected_views": 672,
+      "projected_first_shell_seeds": 3584,
+      "parent_shell_projection_checks": 10752,
+      "retained_minima": 0,
+      "seed_representatives_proved_unusable": 3584,
+      "nonzero_winning_projection_energy_lower_bound": 4
+    },
+    {
+      "n": 8,
+      "k": 9,
+      "source_scale": 512,
+      "source_minimum": 262144,
+      "a": 134217728,
+      "parent_modulus": 44601490397061246283071436545296723011960832,
+      "folded_modulus": 22300745198530623141535718272648361505980416,
+      "folded_slope": [
+        1,
+        22300745198530623141535718272648361505980415,
+        43556142965880123323311949751266398175232,
+        22300745198530623141535718268144761878609920,
+        302231454903657293676544,
+        22300745198510340731932066602224414254694400,
+        1361129467683753853853498429727072845824,
+        0
+      ],
+      "folded_minimum": 2361183206250451304448,
+      "certified_signed_minima": 16,
+      "projected_views": 672,
+      "projected_first_shell_seeds": 3584,
+      "parent_shell_projection_checks": 10752,
+      "retained_minima": 0,
+      "seed_representatives_proved_unusable": 3584,
+      "nonzero_winning_projection_energy_lower_bound": 65536
+    }
+  ],
+  "failures": [],
+  "total_views": 1520,
+  "total_seed_representatives": 8000,
+  "total_parent_projection_checks": 22848,
+  "total_certified_signed_minima": 56,
+  "elapsed_seconds": 1.38489
+}

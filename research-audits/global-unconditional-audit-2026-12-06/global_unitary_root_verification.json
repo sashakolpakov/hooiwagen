@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "frozen_hashes_checked": 26,
+  "python_sources_parsed": 15,
+  "markdown_files_checked": 23,
+  "local_links_checked": 122,
+  "exact_index_thresholds_checked": 16,
+  "generic_final_vs_independent_cases_checked": 5,
+  "scope": "Artifact integrity, source syntax, links and exact saved-output arithmetic; not a new SVP run."
+}

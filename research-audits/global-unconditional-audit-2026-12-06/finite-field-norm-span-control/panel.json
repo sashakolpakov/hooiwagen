@@ -1,0 +1,15 @@
+{
+  "cases": [
+    {"id":"q2_f1_r1_k3","Q":2,"f":1,"R":1,"k":3,"modulus":[0,1]},
+    {"id":"q2_f2_r1_k2","Q":2,"f":2,"R":1,"k":2,"modulus":[1,1,1]},
+    {"id":"q2_f3_r1_k2","Q":2,"f":3,"R":1,"k":2,"modulus":[1,1,0,1]},
+    {"id":"q3_f1_r1_k3","Q":3,"f":1,"R":1,"k":3,"modulus":[0,1]},
+    {"id":"q3_f2_r1_k3","Q":3,"f":2,"R":1,"k":3,"modulus":[1,0,1]},
+    {"id":"q2_f2_r2_k2","Q":2,"f":2,"R":2,"k":2,"modulus":[1,1,1]},
+    {"id":"q2_f3_r2_k2","Q":2,"f":3,"R":2,"k":2,"modulus":[1,1,0,1]},
+    {"id":"q3_f2_r2_k2","Q":3,"f":2,"R":2,"k":2,"modulus":[1,0,1]}
+  ],
+  "aggregate_seconds":30,
+  "independent_domain_points":187,
+  "scope":"tiny exact algebra control; no general field enumeration claim"
+}

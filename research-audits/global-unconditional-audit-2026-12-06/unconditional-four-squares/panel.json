@@ -1,0 +1,903 @@
+{
+  "field_targets": [
+    "original 4+T1 and 1301-bit quaternion rotation",
+    "(2^128+51)/(2^64+13)",
+    "2^160+T1 in degree 4 real subfield of Q(zeta_16)"
+  ],
+  "integers": [
+    {
+      "label": "exhaustive_0",
+      "value": 0
+    },
+    {
+      "label": "exhaustive_1",
+      "value": 1
+    },
+    {
+      "label": "exhaustive_2",
+      "value": 2
+    },
+    {
+      "label": "exhaustive_3",
+      "value": 3
+    },
+    {
+      "label": "exhaustive_4",
+      "value": 4
+    },
+    {
+      "label": "exhaustive_5",
+      "value": 5
+    },
+    {
+      "label": "exhaustive_6",
+      "value": 6
+    },
+    {
+      "label": "exhaustive_7",
+      "value": 7
+    },
+    {
+      "label": "exhaustive_8",
+      "value": 8
+    },
+    {
+      "label": "exhaustive_9",
+      "value": 9
+    },
+    {
+      "label": "exhaustive_10",
+      "value": 10
+    },
+    {
+      "label": "exhaustive_11",
+      "value": 11
+    },
+    {
+      "label": "exhaustive_12",
+      "value": 12
+    },
+    {
+      "label": "exhaustive_13",
+      "value": 13
+    },
+    {
+      "label": "exhaustive_14",
+      "value": 14
+    },
+    {
+      "label": "exhaustive_15",
+      "value": 15
+    },
+    {
+      "label": "exhaustive_16",
+      "value": 16
+    },
+    {
+      "label": "exhaustive_17",
+      "value": 17
+    },
+    {
+      "label": "exhaustive_18",
+      "value": 18
+    },
+    {
+      "label": "exhaustive_19",
+      "value": 19
+    },
+    {
+      "label": "exhaustive_20",
+      "value": 20
+    },
+    {
+      "label": "exhaustive_21",
+      "value": 21
+    },
+    {
+      "label": "exhaustive_22",
+      "value": 22
+    },
+    {
+      "label": "exhaustive_23",
+      "value": 23
+    },
+    {
+      "label": "exhaustive_24",
+      "value": 24
+    },
+    {
+      "label": "exhaustive_25",
+      "value": 25
+    },
+    {
+      "label": "exhaustive_26",
+      "value": 26
+    },
+    {
+      "label": "exhaustive_27",
+      "value": 27
+    },
+    {
+      "label": "exhaustive_28",
+      "value": 28
+    },
+    {
+      "label": "exhaustive_29",
+      "value": 29
+    },
+    {
+      "label": "exhaustive_30",
+      "value": 30
+    },
+    {
+      "label": "exhaustive_31",
+      "value": 31
+    },
+    {
+      "label": "exhaustive_32",
+      "value": 32
+    },
+    {
+      "label": "exhaustive_33",
+      "value": 33
+    },
+    {
+      "label": "exhaustive_34",
+      "value": 34
+    },
+    {
+      "label": "exhaustive_35",
+      "value": 35
+    },
+    {
+      "label": "exhaustive_36",
+      "value": 36
+    },
+    {
+      "label": "exhaustive_37",
+      "value": 37
+    },
+    {
+      "label": "exhaustive_38",
+      "value": 38
+    },
+    {
+      "label": "exhaustive_39",
+      "value": 39
+    },
+    {
+      "label": "exhaustive_40",
+      "value": 40
+    },
+    {
+      "label": "exhaustive_41",
+      "value": 41
+    },
+    {
+      "label": "exhaustive_42",
+      "value": 42
+    },
+    {
+      "label": "exhaustive_43",
+      "value": 43
+    },
+    {
+      "label": "exhaustive_44",
+      "value": 44
+    },
+    {
+      "label": "exhaustive_45",
+      "value": 45
+    },
+    {
+      "label": "exhaustive_46",
+      "value": 46
+    },
+    {
+      "label": "exhaustive_47",
+      "value": 47
+    },
+    {
+      "label": "exhaustive_48",
+      "value": 48
+    },
+    {
+      "label": "exhaustive_49",
+      "value": 49
+    },
+    {
+      "label": "exhaustive_50",
+      "value": 50
+    },
+    {
+      "label": "exhaustive_51",
+      "value": 51
+    },
+    {
+      "label": "exhaustive_52",
+      "value": 52
+    },
+    {
+      "label": "exhaustive_53",
+      "value": 53
+    },
+    {
+      "label": "exhaustive_54",
+      "value": 54
+    },
+    {
+      "label": "exhaustive_55",
+      "value": 55
+    },
+    {
+      "label": "exhaustive_56",
+      "value": 56
+    },
+    {
+      "label": "exhaustive_57",
+      "value": 57
+    },
+    {
+      "label": "exhaustive_58",
+      "value": 58
+    },
+    {
+      "label": "exhaustive_59",
+      "value": 59
+    },
+    {
+      "label": "exhaustive_60",
+      "value": 60
+    },
+    {
+      "label": "exhaustive_61",
+      "value": 61
+    },
+    {
+      "label": "exhaustive_62",
+      "value": 62
+    },
+    {
+      "label": "exhaustive_63",
+      "value": 63
+    },
+    {
+      "label": "exhaustive_64",
+      "value": 64
+    },
+    {
+      "label": "exhaustive_65",
+      "value": 65
+    },
+    {
+      "label": "exhaustive_66",
+      "value": 66
+    },
+    {
+      "label": "exhaustive_67",
+      "value": 67
+    },
+    {
+      "label": "exhaustive_68",
+      "value": 68
+    },
+    {
+      "label": "exhaustive_69",
+      "value": 69
+    },
+    {
+      "label": "exhaustive_70",
+      "value": 70
+    },
+    {
+      "label": "exhaustive_71",
+      "value": 71
+    },
+    {
+      "label": "exhaustive_72",
+      "value": 72
+    },
+    {
+      "label": "exhaustive_73",
+      "value": 73
+    },
+    {
+      "label": "exhaustive_74",
+      "value": 74
+    },
+    {
+      "label": "exhaustive_75",
+      "value": 75
+    },
+    {
+      "label": "exhaustive_76",
+      "value": 76
+    },
+    {
+      "label": "exhaustive_77",
+      "value": 77
+    },
+    {
+      "label": "exhaustive_78",
+      "value": 78
+    },
+    {
+      "label": "exhaustive_79",
+      "value": 79
+    },
+    {
+      "label": "exhaustive_80",
+      "value": 80
+    },
+    {
+      "label": "exhaustive_81",
+      "value": 81
+    },
+    {
+      "label": "exhaustive_82",
+      "value": 82
+    },
+    {
+      "label": "exhaustive_83",
+      "value": 83
+    },
+    {
+      "label": "exhaustive_84",
+      "value": 84
+    },
+    {
+      "label": "exhaustive_85",
+      "value": 85
+    },
+    {
+      "label": "exhaustive_86",
+      "value": 86
+    },
+    {
+      "label": "exhaustive_87",
+      "value": 87
+    },
+    {
+      "label": "exhaustive_88",
+      "value": 88
+    },
+    {
+      "label": "exhaustive_89",
+      "value": 89
+    },
+    {
+      "label": "exhaustive_90",
+      "value": 90
+    },
+    {
+      "label": "exhaustive_91",
+      "value": 91
+    },
+    {
+      "label": "exhaustive_92",
+      "value": 92
+    },
+    {
+      "label": "exhaustive_93",
+      "value": 93
+    },
+    {
+      "label": "exhaustive_94",
+      "value": 94
+    },
+    {
+      "label": "exhaustive_95",
+      "value": 95
+    },
+    {
+      "label": "exhaustive_96",
+      "value": 96
+    },
+    {
+      "label": "exhaustive_97",
+      "value": 97
+    },
+    {
+      "label": "exhaustive_98",
+      "value": 98
+    },
+    {
+      "label": "exhaustive_99",
+      "value": 99
+    },
+    {
+      "label": "exhaustive_100",
+      "value": 100
+    },
+    {
+      "label": "exhaustive_101",
+      "value": 101
+    },
+    {
+      "label": "exhaustive_102",
+      "value": 102
+    },
+    {
+      "label": "exhaustive_103",
+      "value": 103
+    },
+    {
+      "label": "exhaustive_104",
+      "value": 104
+    },
+    {
+      "label": "exhaustive_105",
+      "value": 105
+    },
+    {
+      "label": "exhaustive_106",
+      "value": 106
+    },
+    {
+      "label": "exhaustive_107",
+      "value": 107
+    },
+    {
+      "label": "exhaustive_108",
+      "value": 108
+    },
+    {
+      "label": "exhaustive_109",
+      "value": 109
+    },
+    {
+      "label": "exhaustive_110",
+      "value": 110
+    },
+    {
+      "label": "exhaustive_111",
+      "value": 111
+    },
+    {
+      "label": "exhaustive_112",
+      "value": 112
+    },
+    {
+      "label": "exhaustive_113",
+      "value": 113
+    },
+    {
+      "label": "exhaustive_114",
+      "value": 114
+    },
+    {
+      "label": "exhaustive_115",
+      "value": 115
+    },
+    {
+      "label": "exhaustive_116",
+      "value": 116
+    },
+    {
+      "label": "exhaustive_117",
+      "value": 117
+    },
+    {
+      "label": "exhaustive_118",
+      "value": 118
+    },
+    {
+      "label": "exhaustive_119",
+      "value": 119
+    },
+    {
+      "label": "exhaustive_120",
+      "value": 120
+    },
+    {
+      "label": "exhaustive_121",
+      "value": 121
+    },
+    {
+      "label": "exhaustive_122",
+      "value": 122
+    },
+    {
+      "label": "exhaustive_123",
+      "value": 123
+    },
+    {
+      "label": "exhaustive_124",
+      "value": 124
+    },
+    {
+      "label": "exhaustive_125",
+      "value": 125
+    },
+    {
+      "label": "exhaustive_126",
+      "value": 126
+    },
+    {
+      "label": "exhaustive_127",
+      "value": 127
+    },
+    {
+      "label": "exhaustive_128",
+      "value": 128
+    },
+    {
+      "label": "exhaustive_129",
+      "value": 129
+    },
+    {
+      "label": "exhaustive_130",
+      "value": 130
+    },
+    {
+      "label": "exhaustive_131",
+      "value": 131
+    },
+    {
+      "label": "exhaustive_132",
+      "value": 132
+    },
+    {
+      "label": "exhaustive_133",
+      "value": 133
+    },
+    {
+      "label": "exhaustive_134",
+      "value": 134
+    },
+    {
+      "label": "exhaustive_135",
+      "value": 135
+    },
+    {
+      "label": "exhaustive_136",
+      "value": 136
+    },
+    {
+      "label": "exhaustive_137",
+      "value": 137
+    },
+    {
+      "label": "exhaustive_138",
+      "value": 138
+    },
+    {
+      "label": "exhaustive_139",
+      "value": 139
+    },
+    {
+      "label": "exhaustive_140",
+      "value": 140
+    },
+    {
+      "label": "exhaustive_141",
+      "value": 141
+    },
+    {
+      "label": "exhaustive_142",
+      "value": 142
+    },
+    {
+      "label": "exhaustive_143",
+      "value": 143
+    },
+    {
+      "label": "exhaustive_144",
+      "value": 144
+    },
+    {
+      "label": "exhaustive_145",
+      "value": 145
+    },
+    {
+      "label": "exhaustive_146",
+      "value": 146
+    },
+    {
+      "label": "exhaustive_147",
+      "value": 147
+    },
+    {
+      "label": "exhaustive_148",
+      "value": 148
+    },
+    {
+      "label": "exhaustive_149",
+      "value": 149
+    },
+    {
+      "label": "exhaustive_150",
+      "value": 150
+    },
+    {
+      "label": "exhaustive_151",
+      "value": 151
+    },
+    {
+      "label": "exhaustive_152",
+      "value": 152
+    },
+    {
+      "label": "exhaustive_153",
+      "value": 153
+    },
+    {
+      "label": "exhaustive_154",
+      "value": 154
+    },
+    {
+      "label": "exhaustive_155",
+      "value": 155
+    },
+    {
+      "label": "exhaustive_156",
+      "value": 156
+    },
+    {
+      "label": "exhaustive_157",
+      "value": 157
+    },
+    {
+      "label": "exhaustive_158",
+      "value": 158
+    },
+    {
+      "label": "exhaustive_159",
+      "value": 159
+    },
+    {
+      "label": "exhaustive_160",
+      "value": 160
+    },
+    {
+      "label": "exhaustive_161",
+      "value": 161
+    },
+    {
+      "label": "exhaustive_162",
+      "value": 162
+    },
+    {
+      "label": "exhaustive_163",
+      "value": 163
+    },
+    {
+      "label": "exhaustive_164",
+      "value": 164
+    },
+    {
+      "label": "exhaustive_165",
+      "value": 165
+    },
+    {
+      "label": "exhaustive_166",
+      "value": 166
+    },
+    {
+      "label": "exhaustive_167",
+      "value": 167
+    },
+    {
+      "label": "exhaustive_168",
+      "value": 168
+    },
+    {
+      "label": "exhaustive_169",
+      "value": 169
+    },
+    {
+      "label": "exhaustive_170",
+      "value": 170
+    },
+    {
+      "label": "exhaustive_171",
+      "value": 171
+    },
+    {
+      "label": "exhaustive_172",
+      "value": 172
+    },
+    {
+      "label": "exhaustive_173",
+      "value": 173
+    },
+    {
+      "label": "exhaustive_174",
+      "value": 174
+    },
+    {
+      "label": "exhaustive_175",
+      "value": 175
+    },
+    {
+      "label": "exhaustive_176",
+      "value": 176
+    },
+    {
+      "label": "exhaustive_177",
+      "value": 177
+    },
+    {
+      "label": "exhaustive_178",
+      "value": 178
+    },
+    {
+      "label": "exhaustive_179",
+      "value": 179
+    },
+    {
+      "label": "exhaustive_180",
+      "value": 180
+    },
+    {
+      "label": "exhaustive_181",
+      "value": 181
+    },
+    {
+      "label": "exhaustive_182",
+      "value": 182
+    },
+    {
+      "label": "exhaustive_183",
+      "value": 183
+    },
+    {
+      "label": "exhaustive_184",
+      "value": 184
+    },
+    {
+      "label": "exhaustive_185",
+      "value": 185
+    },
+    {
+      "label": "exhaustive_186",
+      "value": 186
+    },
+    {
+      "label": "exhaustive_187",
+      "value": 187
+    },
+    {
+      "label": "exhaustive_188",
+      "value": 188
+    },
+    {
+      "label": "exhaustive_189",
+      "value": 189
+    },
+    {
+      "label": "exhaustive_190",
+      "value": 190
+    },
+    {
+      "label": "exhaustive_191",
+      "value": 191
+    },
+    {
+      "label": "exhaustive_192",
+      "value": 192
+    },
+    {
+      "label": "exhaustive_193",
+      "value": 193
+    },
+    {
+      "label": "exhaustive_194",
+      "value": 194
+    },
+    {
+      "label": "exhaustive_195",
+      "value": 195
+    },
+    {
+      "label": "exhaustive_196",
+      "value": 196
+    },
+    {
+      "label": "exhaustive_197",
+      "value": 197
+    },
+    {
+      "label": "exhaustive_198",
+      "value": 198
+    },
+    {
+      "label": "exhaustive_199",
+      "value": 199
+    },
+    {
+      "label": "exhaustive_200",
+      "value": 200
+    },
+    {
+      "label": "power_two_64",
+      "value": 9223372036854775808
+    },
+    {
+      "label": "square_64",
+      "value": 9223372037000250000
+    },
+    {
+      "label": "composite_64",
+      "value": 9223372039002259455
+    },
+    {
+      "label": "fixed_sum_64",
+      "value": 11529215046068482105
+    },
+    {
+      "label": "power_two_128",
+      "value": 170141183460469231731687303715884105728
+    },
+    {
+      "label": "square_128",
+      "value": 170141183460469231748655437451289177369
+    },
+    {
+      "label": "composite_128",
+      "value": 170141183460469231740910675752738881535
+    },
+    {
+      "label": "fixed_sum_128",
+      "value": 212676479325586539664609129644855144505
+    },
+    {
+      "label": "power_two_256",
+      "value": 57896044618658097711785492504343953926634992332820282019728792003956564819968
+    },
+    {
+      "label": "square_256",
+      "value": 57896044618658097711785492504343953927060891866263161402490839837475240797184
+    },
+    {
+      "label": "composite_256",
+      "value": 57896044618658097711785492504343953926805133516280751251460479307672448925695
+    },
+    {
+      "label": "fixed_sum_256",
+      "value": 72370055773322622139731865630429942408293740416025352524660990004945706037305
+    },
+    {
+      "label": "power_two_512",
+      "value": 6703903964971298549787012499102923063739682910296196688861780721860882015036773488400937149083451713845015929093243025426876941405973284973216824503042048
+    },
+    {
+      "label": "square_512",
+      "value": 6703903964971298549787012499102923063739682910296196688861780721860882015036889276837588324402487952936694050191356001165268021112471349900015433172340196
+    },
+    {
+      "label": "composite_512",
+      "value": 6703903964971298549787012499102923063739682910296196688861780721860882015036831384445555807181163499337520273047169660419209761687993013765220781067862015
+    },
+    {
+      "label": "fixed_sum_512",
+      "value": 8379879956214123187233765623878653829674603637870245861077225902326102518795966860501171436354314642306269911366553781783596176757466606216521030628814905
+    },
+    {
+      "label": "power_two_1024",
+      "value": 89884656743115795386465259539451236680898848947115328636715040578866337902750481566354238661203768010560056939935696678829394884407208311246423715319737062188883946712432742638151109800623047059726541476042502884419075341171231440736956555270413618581675255342293149119973622969239858152417678164812112068608
+    },
+    {
+      "label": "square_1024",
+      "value": 89884656743115795386465259539451236680898848947115328636715040578866337902750481566354238661203768010560056939935696678829394884407208311246423715319737065586718030843157817492184338350286971830210012134019806798591012639118662284505342896981846606313503895233843362812028610102093630476446797828492672444689
+    },
+    {
+      "label": "composite_1024",
+      "value": 89884656743115795386465259539451236680898848947115328636715040578866337902750481566354238661203768010560056939935696678829394884407208311246423715319737068892787911683731292425163608903546110799409451772239191746199797202053246477510444956207562702033389100358222242362999049846181264125702651381636615110655
+    },
+    {
+      "label": "fixed_sum_1024",
+      "value": 112355820928894744233081574424314045851123561183894160795893800723582922378438101957942798326504710013200071174919620848536743605509010389058029644149671327736104933390540928297688887250778808824658176845053128605523844176464039300921195694088017023227094069177866436399967028711549822690522097706015140098105
+    },
+    {
+      "label": "power_three_40",
+      "value": 12157665459056928801
+    },
+    {
+      "label": "power_three_646",
+      "value": 166085052802334249071698173012318266377090314221836038405624081264312004535368411213882210420911325849217643483175642178117589293984700913410158163128380945274525164734707988099102348195826982095574448167592415830999693168152203192072486723685128099869307736906836693804557289630130245874228969230203908723929
+    }
+  ],
+  "seed": 202612070413,
+  "wall_cap_seconds": 30
+}

@@ -1,0 +1,10 @@
+{
+  "files": {
+    "run.py": "cd626933dc03178c2356a46b94d91f2912d8b615eef3d0153d30c2f62eb5939b",
+    "gate.gp": "474de8a8f1e17155aee01baadcea58e15a63e39794d9927d2be98a9448ed8227",
+    "cases.json": "f2ebabc45c3b1075f69ea1139005440f5d9d785b7998dd0d7651bec61ffa075f",
+    "protocol.json": "d0cf8352a3114280ad0e1637af24b80f825f1723b410af58bfdb9a136b4d8ee4"
+  },
+  "gp": "/opt/homebrew/Cellar/pari/2.17.4/bin/gp-2.17",
+  "gp_sha256": "8f9d67b6b86a84b0ee531e14dafd2f380df74803acbb42cfe8a8febc17c014e2"
+}

@@ -1,0 +1,25 @@
+{
+  "fixture_and_hash_seconds": 0.013410415966063738,
+  "hashes": {
+    "../arithmetic-rounded-products/run/case_1.json": "2da5dd3308587536b5f8f2d96c4c8cddf8d1b0111ec35316aa4b32fad0f3fb6e",
+    "../arithmetic-rounded-products/run/case_1_process.json": "72ab9029d51db7a4cee98531b8cf212db1bea3db69c57dfaa148abb0365f1463",
+    "../arithmetic-rounded-products/run/case_4.json": "ac8c0dd77b33e0ae729bdb705b7dad9bc32e426dc5d709711fa73f7e646371be",
+    "../arithmetic-rounded-products/run/case_4_process.json": "90c1d53f36a67f9ddf04caca1c3621bf5843cc962cb1a0fc47bc30dedecdbf86",
+    "../arithmetic-rounded-products/run/case_5.json": "70921453c72062ff2448e9e0a51a32426f7fa69b402f5ffb81e2a06b1a0a3015",
+    "../arithmetic-rounded-products/run/case_5_process.json": "cf6ef65962004546a39b820b36f17df36ce6009758567d8527f5904ec3498c13",
+    "../arithmetic-rounded-products/run/case_6.json": "3bba9f43e5c35d8323cd47e07fc185a09168ff69cf0ad595e13eaa6f9255ce27",
+    "../arithmetic-rounded-products/run/case_6_process.json": "bbd12ee9953b2a718e934920785551f4d51872d64c6bb96499210acba4873413",
+    "../generic-unitary-theta/solver.py": "f45ab9824481b93f3ce08ed37d5f3211f63d3c7461e5cfeed518d60cb0093724",
+    "PROPOSAL.md": "654b99634fd9f9f64515aad10a76f5a9abd3ade03434a83bcaf29cd64b76fa56",
+    "PROTOCOL.md": "0ddc918bc8709ed2138a09b8ab223fa17d867a51a223231dbb150977020c64ad",
+    "build_panel.py": "67417a39b866c0fd039490d098139c6f99ff7f16654aed0ffd51cf8f967efba4",
+    "check_independent.py": "98792fdc5d75524249f5bf7680af55f71a43cccc9693c25bd7d013da18703f5f",
+    "freeze.py": "c00d2de9b96f2f2745ca21f042f93cc0237a002d574b5fdf3c0f0275f528855e",
+    "panel.json": "a210407f7683890d7831a3e7fdcbbeadd2543dea581c3206bab563edb4d030c4",
+    "record_io.py": "5840f3d6d6210271cf528f7713391a0f7ddc2213a7a6cbc8fad7f13fc7c2cf7e",
+    "run_once.py": "e8407a84bd836e650ad1ecee334cef87ef44f782e2fa46cb4c61987529c7ab9b",
+    "run_panel.py": "72b53df78b90429d290644fd9e44b38a6dc0deda84d165856f5888c076fa851c",
+    "solver.py": "1fe023e6694d55ab2b55f4427a34462a4b0b3a021fa3db1ef6a0a4bcf4c5a2e6",
+    "worker.py": "147fb29abae5bc37b87f4881375629bdbd0d65e829c85ff32967983460b8833c"
+  }
+}

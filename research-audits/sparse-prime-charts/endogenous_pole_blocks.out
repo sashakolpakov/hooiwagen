@@ -1,0 +1,12 @@
+model centered_idempotents top_p_sites=[11] lower_q_site=121 NA=12747457 least_integer_den=49601 q(x)=119176/49601 numerator=[-4630, 4369, -7007, -4883, 22488, 20046, -634, 3855, -23371, 10280, -1013, -5654, -2058, 17990, -11085, 14906, 24094, 6682, 17416, 1285, 10802, -13107, 18126, 14649, -17477, -10537, 8464, -11565, -16737, 18761, 14619, 16962]
+  e=2 d=16 contracted_p_sites=[121] N(A cap lower)=49601 block_Nden=[49601, 193] nonzero=2 exact_Fourier_and_AMGM=1
+  e=4 d=8 contracted_p_sites=[166] N(A cap lower)=49601 block_Nden=[49601, 193, 49601, 193] nonzero=4 exact_Fourier_and_AMGM=1
+  e=8 d=4 contracted_p_sites=[150] N(A cap lower)=49601 block_Nden=[49601, 193, 49601, 193, 49601, 193, 49601, 193] nonzero=8 exact_Fourier_and_AMGM=1
+model centered_idempotents top_p_sites=[11, 35] lower_q_site=121 NA=2460259201 least_integer_den=49601 q(x)=167075/49601 numerator=[-6172, 21331, 4815, 13878, 14521, 8481, -22222, -6682, -6666, -24672, -13349, -18761, -6684, 19275, 24381, 21588, 193, 21588, 2253, 19275, 11316, -18761, -18882, -24672, 18246, -6682, 15660, 8481, 10762, 13878, 18731, 21331]
+  e=2 d=16 contracted_p_sites=[67, 121] N(A cap lower)=9572993 block_Nden=[9572993, 37249] nonzero=2 exact_Fourier_and_AMGM=1
+  e=4 d=8 contracted_p_sites=[50, 166] N(A cap lower)=9572993 block_Nden=[9572993, 37249, 9572993, 37249] nonzero=4 exact_Fourier_and_AMGM=1
+  e=8 d=4 contracted_p_sites=[150, 184] N(A cap lower)=9572993 block_Nden=[9572993, 37249, 9572993, 37249, 9572993, 37249, 9572993, 37249] nonzero=8 exact_Fourier_and_AMGM=1
+model prior_minimum top_p_sites=[11, 35] lower_q_site=121 NA=2460259201 least_integer_den=49601 q(x)=36275/49601 numerator=[-6564, 4955, 10230, -12654, -9074, 20294, -5969, 8842, -15121, 8450, 6111, -1298, -8679, 1321, 3316, 869, 9855, 124, 1256, -2261, 6446, -1943, 3184, -12728, 5812, -7178, 373, 2105, 1201, -452, -4255, -231]
+  e=2 d=16 contracted_p_sites=[67, 121] N(A cap lower)=9572993 block_Nden=[9572993, 9572993] nonzero=2 exact_Fourier_and_AMGM=1
+  e=4 d=8 contracted_p_sites=[50, 166] N(A cap lower)=9572993 block_Nden=[9572993, 9572993, 9572993, 9572993] nonzero=4 exact_Fourier_and_AMGM=1
+  e=8 d=4 contracted_p_sites=[150, 184] N(A cap lower)=9572993 block_Nden=[9572993, 9572993, 9572993, 9572993, 9572993, 9572993, 9572993, 9572993] nonzero=8 exact_Fourier_and_AMGM=1

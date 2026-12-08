@@ -1,0 +1,9 @@
+n=8 p=5 f=4 m=4 d=4 k=1 w=1 Pade; alpha=315 beta=2
+  all raw tuples: 625; exact list-size histogram [(0, 369), (1, 256)]
+n=16 p=17 f=2 m=2 d=4 k=2 w=2 Pade; alpha=190 beta=3
+  all raw tuples: 83521; exact list-size histogram [(0, 79425), (1, 4096)]
+n=16 p=3 f=8 m=4 d=8 k=4 w=2 Prony; alpha=3835 beta=6323
+  all occupied plus fixed negatives: 66081; exact list-size histogram [(0, 545), (1, 65536)]
+n=8 p=3 f=4 m=2 d=4 k=2 w=2 two-symbol list; alpha=31 beta=73
+  all raw tuples: 6561; exact list-size histogram [(0, 6497), (4, 64)]
+  maximum example; packed syndrome (3, 27) two of its signed words [(8, 9, 2, 3), (8, 13, 2, 11)]

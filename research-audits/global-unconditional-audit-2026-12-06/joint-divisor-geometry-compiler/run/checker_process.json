@@ -1,0 +1,8 @@
+{
+  "cap_seconds": 15,
+  "exit_code": 0,
+  "launch_or_wait_error": null,
+  "script": "check_independent.py",
+  "seconds": 0.8716219998896122,
+  "timed_out": false
+}

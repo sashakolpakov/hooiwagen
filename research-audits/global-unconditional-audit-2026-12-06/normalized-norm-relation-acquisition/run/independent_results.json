@@ -1,0 +1,216 @@
+{
+  "verification": "PASS",
+  "unavailable_cases": [],
+  "cases": [
+    {
+      "id": "native-algebraic-anisotropy",
+      "verification": "PASS",
+      "normalization_status": "complete",
+      "absolute_relation_counts": {
+        "canonical": 8,
+        "circle": 8,
+        "balanced": 8
+      },
+      "absolute_selectors": [
+        {
+          "status": "complete_family_search",
+          "relation_rank": 8,
+          "lines": 1,
+          "samples": 0,
+          "family_found": true,
+          "nonzero_word_excluded": false,
+          "sos_accepted": 0,
+          "ideal_certificate_entries": 1
+        }
+      ],
+      "relative_readout": {
+        "status": "complete_line_cover",
+        "rank": 2,
+        "complete": true,
+        "excluded": false,
+        "infinity_admissible": true,
+        "lines": 1
+      },
+      "relative_passing_rows": 4,
+      "full_bank_floors": {
+        "absolute": {
+          "canonical": "1/169617318218724895639996560071320177519438454100059419979674195324091498496",
+          "circle": "1/452312848583266388373324160190187140051835877600158453279131187530910662656",
+          "balanced": "1/1809251394333065553493296640760748560207343510400633813116524750123642650624"
+        },
+        "relative": "1/340282366920938463463374607431768211456"
+      },
+      "original_input_bits": 66,
+      "normalized_input_bits": 65,
+      "result_max_rational_bits": 257,
+      "complete_physical_ball_size": 9,
+      "absolute_physical_cover_checks": 8,
+      "relative_physical_cover_checks": 8,
+      "physical_integer_points_inspected": 9,
+      "seconds": 2.9647894999943674
+    },
+    {
+      "id": "dense-chart-transport",
+      "verification": "PASS",
+      "normalization_status": "complete",
+      "absolute_relation_counts": {
+        "canonical": 8,
+        "circle": 8,
+        "balanced": 8
+      },
+      "absolute_selectors": [
+        {
+          "status": "complete_family_search",
+          "relation_rank": 8,
+          "lines": 1,
+          "samples": 0,
+          "family_found": true,
+          "nonzero_word_excluded": false,
+          "sos_accepted": 0,
+          "ideal_certificate_entries": 1
+        }
+      ],
+      "relative_readout": {
+        "status": "complete_line_cover",
+        "rank": 2,
+        "complete": true,
+        "excluded": false,
+        "infinity_admissible": true,
+        "lines": 1
+      },
+      "relative_passing_rows": 4,
+      "full_bank_floors": {
+        "absolute": {
+          "canonical": "1/169617318218724895639996560071320177519438454100059419979674195324091498496",
+          "circle": "1/452312848583266388373324160190187140051835877600158453279131187530910662656",
+          "balanced": "1/1809251394333065553493296640760748560207343510400633813116524750123642650624"
+        },
+        "relative": "1/340282366920938463463374607431768211456"
+      },
+      "original_input_bits": 195,
+      "normalized_input_bits": 65,
+      "result_max_rational_bits": 257,
+      "complete_physical_ball_size": 9,
+      "absolute_physical_cover_checks": 8,
+      "relative_physical_cover_checks": 8,
+      "physical_integer_points_inspected": 9,
+      "seconds": 2.5925214579328895
+    },
+    {
+      "id": "archived-dense-n4-q4",
+      "verification": "PASS",
+      "normalization_status": "complete",
+      "absolute_relation_counts": {
+        "canonical": 0,
+        "circle": 0,
+        "balanced": 0
+      },
+      "absolute_selectors": [
+        {
+          "status": "complete_family_search",
+          "relation_rank": 0,
+          "lines": 0,
+          "samples": 0,
+          "family_found": false,
+          "nonzero_word_excluded": false,
+          "sos_accepted": 1,
+          "ideal_certificate_entries": 90
+        }
+      ],
+      "relative_readout": {
+        "status": "unresolved_constant_gcd",
+        "rank": 0,
+        "complete": false,
+        "excluded": false,
+        "infinity_admissible": true,
+        "lines": 0
+      },
+      "relative_passing_rows": 0,
+      "full_bank_floors": {
+        "absolute": {
+          "canonical": "625/6",
+          "circle": "625/16",
+          "balanced": "625/64"
+        },
+        "relative": "125/92"
+      },
+      "original_input_bits": 5,
+      "normalized_input_bits": 4,
+      "result_max_rational_bits": 47,
+      "complete_physical_ball_size": 1,
+      "absolute_physical_cover_checks": 0,
+      "relative_physical_cover_checks": 0,
+      "physical_integer_points_inspected": 3729,
+      "seconds": 3.3029614582192153
+    },
+    {
+      "id": "isotropic-decline",
+      "verification": "PASS",
+      "normalization_status": "complete",
+      "absolute_relation_counts": {
+        "canonical": 0,
+        "circle": 0,
+        "balanced": 0
+      },
+      "absolute_selectors": [
+        {
+          "status": "complete_family_search",
+          "relation_rank": 0,
+          "lines": 0,
+          "samples": 0,
+          "family_found": false,
+          "nonzero_word_excluded": false,
+          "sos_accepted": 1,
+          "ideal_certificate_entries": 90
+        }
+      ],
+      "relative_readout": {
+        "status": "unresolved_constant_gcd",
+        "rank": 0,
+        "complete": false,
+        "excluded": false,
+        "infinity_admissible": true,
+        "lines": 0
+      },
+      "relative_passing_rows": 0,
+      "full_bank_floors": {
+        "absolute": {
+          "canonical": "8192/3",
+          "circle": "1024",
+          "balanced": "256"
+        },
+        "relative": "8"
+      },
+      "original_input_bits": 3,
+      "normalized_input_bits": 3,
+      "result_max_rational_bits": 50,
+      "complete_physical_ball_size": 1713,
+      "absolute_physical_cover_checks": 0,
+      "relative_physical_cover_checks": 0,
+      "physical_integer_points_inspected": 1713,
+      "seconds": 3.815421875100583
+    }
+  ],
+  "corruption_checks": [
+    {
+      "corruption": "corrupted_normalization_action",
+      "rejected": true
+    },
+    {
+      "corruption": "corrupted_relative_kernel",
+      "rejected": true
+    },
+    {
+      "corruption": "corrupted_Gaussian_readout",
+      "rejected": true
+    }
+  ],
+  "producer_instrumentation": [
+    "LLL operation totals except GS count identity",
+    "maximum intermediate bit heights",
+    "phase times"
+  ],
+  "source_sha256": "9f60ee0851aafff4626f7b2cceadd88380f75a3dfce0ee2f7c48fe0a1c1b4fe6",
+  "result_sha256": "cc32d93b7eaad1c9509a2fd220f433f79fcb139105e33ea34f9fc141b561a624",
+  "seconds": 13.234107042197138
+}

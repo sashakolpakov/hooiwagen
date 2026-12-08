@@ -1,0 +1,13 @@
+{
+  "frozen_utc": "2026-12-06T09:37:25.263203+00:00",
+  "degrees": [
+    8,
+    16
+  ],
+  "depth": 4,
+  "source_sha256": "3585a3d7cfd2922777f4a6e86df1d82820e9e26ed41fbc4f429dd6aed202d966",
+  "inputs": "All 16 binary words c=\u03a3_{j=1}^4 c_j \u03bb^j per degree, \u03bb=\u2212(\u03b6\u2212\u03b6\u207b\u00b9)\u00b2, including c=0. No random seeds, filtering or replacement.",
+  "checks": "Exact field identities v=u/\u03c4u=(1+t h)/(1\u2212t h) with w=1+c\u03b6, u=w/bar(w), h=c/(1\u2212c\u00b2). For z=u f, f=1+\u03b6\u2212\u03b6\u00b2, check Hermitian norm, absolute norm via resultant, both unit relative norms of z/\u03c4z; exact valuation for each pair independently by \u03c0-Taylor coefficients and digit stripping. Count all tags at \u03c0 precisions 0 through max(3n,n+20), modulo all root multiples as well as literally. Independently reduce odd denominator rational coefficients modulo 2,4,8.",
+  "scope": "Finite exact local and field arithmetic demonstration, not an SVP or acquisition test, and no assertion that f is a shortest word in these two fields.",
+  "cap_seconds": 30
+}

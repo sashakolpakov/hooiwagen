@@ -1,0 +1,14 @@
+{
+  "author": "Alexander Kolpakov",
+  "frozen_at_utc": "2026-12-06T23:15:31.397916+00:00",
+  "seed": 20261206006401,
+  "generation_started": false,
+  "sha256": {
+    "research-audits/dyadic-single-row/no-descent-64/PROTOCOL.md": "72fe1ba66030458dfff830c45e4464d60c538f89280acef32f6656430b57fa64",
+    "research-audits/dyadic-single-row/half-class-coupling-replay/ideal_control.gp": "bcc0684c1be5ef6aa13f68cbb39ff29d129067107a6e81ccca18caecf7101657",
+    "research-audits/dyadic-single-row/half-class-coupling-replay/RESULTS.md": "f6f3d3b78ce118cf17e9e52625d42f87f036b4e93587cfff134c49f6c6b815e9",
+    "research-audits/dyadic-single-row/half-class-coupling-replay/check.cpp": "9c60fd8125294b726502b71f2f74142d3e26910661df9b02aad764297af2284e",
+    "research-audits/dyadic-single-row/half-class-coupling-replay/check.out": "7d1677eabe60b8c653189f4a7a3736ac19de33595fe6d9b94c0fec592b596112",
+    "research-audits/dyadic-single-row/DETERMINISTIC_HALF_FIELD_FACTORS_AUDIT.md": "fbd6fd5a358d94bf02c42075a353e2bd6bf399c1f1290c3ef3b88e1c1cc6919c"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "scope": "First two baseline moments only; not theta coefficients or SVP",
+  "literal_floor_sum_checks": 33600,
+  "literal_correlation_checks": 212,
+  "cases": [
+    {
+      "n": 32,
+      "p": 193,
+      "root": 94,
+      "mean": {
+        "numerator": 1552,
+        "denominator": 579
+      },
+      "second": {
+        "numerator": 822926,
+        "denominator": 111747
+      },
+      "variance": {
+        "numerator": 60074,
+        "denominator": 335241
+      },
+      "floor_sum_states": 4160,
+      "elapsed_seconds": 0.08359158388338983,
+      "iterations_over_prime_field": 0
+    },
+    {
+      "n": 128,
+      "p": 4294968833,
+      "root": 3579871529,
+      "mean": {
+        "numerator": 45813000896,
+        "denominator": 4294968833
+      },
+      "second": {
+        "numerator": 17716316470951858311315445928,
+        "denominator": 154742671003486216969266179
+      },
+      "variance": {
+        "numerator": 110039228578867725348317352,
+        "denominator": 154742671003486216969266179
+      },
+      "floor_sum_states": 65436,
+      "elapsed_seconds": 1.4115375000983477,
+      "iterations_over_prime_field": 0
+    }
+  ]
+}

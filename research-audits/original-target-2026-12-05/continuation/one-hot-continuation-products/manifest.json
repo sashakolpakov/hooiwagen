@@ -1,0 +1,16 @@
+{
+  "files": {
+    "research-audits/original-target-2026-12-05/continuation/one-hot-continuation-products/run.py": "ee675e9e60fe7fadc587857994643ffed816e214fdc3ecd4428c7305ab3a6b15",
+    "research-audits/original-target-2026-12-05/continuation/one-hot-continuation-products/check.gp": "f7cb36b6c7089afb413a76362aac4e18da04003a9e01c4e8927dcb9681c75ad5",
+    "research-audits/original-target-2026-12-05/continuation/one-hot-continuation-products/cases.json": "d14d61724d1ccb8c46266550faef153a29ef5ae3ea95bcc9b770c9832ad62c73",
+    "research-audits/original-target-2026-12-05/continuation/one-hot-continuation-products/protocol.json": "60d838a468b3299f3387c2e2460e4ac7211e6d7aeec2201ca5eb63f054824e31",
+    "experiments/one_hot_fourier_place.py": "ee477d3223602c8e1505b7114a2e6af5f385304325d21031cb72760b6f712f1e"
+  },
+  "gp": "/opt/homebrew/Cellar/pari/2.17.4/bin/gp-2.17",
+  "gp_sha256": "8f9d67b6b86a84b0ee531e14dafd2f380df74803acbb42cfe8a8febc17c014e2",
+  "preflight": {
+    "earlier_manifest_sha256": "84969d395c7d5fb001cd4bcc72a7f54e82d46c808239ac455f0442cb1ce94ddb",
+    "earlier_source_sha256": "d5665ec65647955c3a6bf729c7046df3c2f0d1c171d1a2acc03d5ad4aa028406",
+    "fix": "GP help reported matdiagonalblock unavailable before any run. Replaced with explicit matconcat for the same block diagonal matrix. No candidate or truth outcomes generated; no case or budget changed."
+  }
+}

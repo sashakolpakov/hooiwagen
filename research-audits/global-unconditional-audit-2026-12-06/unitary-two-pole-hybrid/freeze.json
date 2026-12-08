@@ -1,0 +1,15 @@
+{
+  "frozen_at_utc": "2026-12-06T22:32:53.543196+00:00",
+  "whole_executable_timeout_seconds": 30,
+  "compilation_excluded": true,
+  "sha256": {
+    "research-audits/global-unconditional-audit-2026-12-06/unitary-two-pole-hybrid/PROTOCOL.md": "cb9bf42bb4b090a855fd8b57853eebd03d6db9fac36edbd7890f7261abaf6b76",
+    "research-audits/global-unconditional-audit-2026-12-06/unitary-two-pole-hybrid/hybrid.cpp": "b4e58966fa6d0bceeeedfc08058d117d7da8ace1e947f51a402c0eb11f9361ab",
+    "research-audits/global-unconditional-audit-2026-12-06/unitary-two-pole-hybrid/run.py": "0a733f07a3d6d7b923a267eb36fd3fee634c7e5fd9ef592b2be8173af74433db",
+    "research-audits/global-unconditional-audit-2026-12-06/unitary-two-pole-hybrid/original_check.cpp": "9c60fd8125294b726502b71f2f74142d3e26910661df9b02aad764297af2284e",
+    "research-audits/global-unconditional-audit-2026-12-06/unitary-two-pole-hybrid/original_check.out": "7d1677eabe60b8c653189f4a7a3736ac19de33595fe6d9b94c0fec592b596112",
+    "research-audits/dyadic-single-row/half-class-coupling-replay/check.cpp": "9c60fd8125294b726502b71f2f74142d3e26910661df9b02aad764297af2284e",
+    "research-audits/dyadic-single-row/half-class-coupling-replay/check.out": "7d1677eabe60b8c653189f4a7a3736ac19de33595fe6d9b94c0fec592b596112",
+    "research-audits/dyadic-single-row/half-class-coupling-replay/RESULTS.md": "f6f3d3b78ce118cf17e9e52625d42f87f036b4e93587cfff134c49f6c6b815e9"
+  }
+}

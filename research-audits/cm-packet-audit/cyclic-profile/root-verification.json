@@ -1,0 +1,85 @@
+{
+  "kind": "Separate execution of the same frozen selector; the frozen fixture and selector outputs were not regenerated or modified.",
+  "utc_completed": "2026-12-06T13:01:12.781675+00:00",
+  "manifest_sha256": "dfe6612538898a86a41d94d4489b6b1b1a0d714682dc5c2935f349e6c7fc4351",
+  "source_hashes_checked_before_and_after": {
+    "fixture.py": "0f80c1decca79282a7a57d203d109e81d7aab9f885b50da8667e0711b0ee005b",
+    "runner.py": "3bc04b5eb3a8f64b3e6f4e56369218a66a47f8b7b58c83a2f38f1b28ce192857",
+    "select.gp": "b45752c4008f8ec89763fad9f9a5a8e08f1e2b6cc71c367719679849d4291ce3",
+    "PROTOCOL.md": "47f9bbd8350d5d790a5eb24e2b052f07ded5fff131c4454936ba7f7472215440",
+    "nonfree_class_data.json": "a1bfc0979c24401a2296c33ef6be96001d17a6dea5646ca9f3e41cef527b79f7",
+    "nonfree_class.py": "a824218a00d52d87872708bddc7714854a5bd93cb70b79705d7912423e19977b",
+    "nonfree_indecomposable.py": "821da4b4a333c32b25bf9a49d220eab2d75dbf6b62f0a13f1df27a9a283ad4ae"
+  },
+  "source_hash_count": 7,
+  "public_gzip_sha256": "377bf9e6e0feb10d9b1732bc3bd716347f931a907ca5def47e105d31116a8f51",
+  "public_uncompressed_sha256": "7dd03b124a12233f44b8bd122f77ed61647426b2170214f2815222447095b278",
+  "public_uncompressed_bytes": 392321,
+  "frozen_result_sha256": "0499927430ca48aa195acc14077dd0829b74eccde26d19eef54e07d10e2bb76f",
+  "GP_version": "2.17.4",
+  "GP_argv": [
+    "gp",
+    "-fq",
+    "-s",
+    "512000000"
+  ],
+  "invocation": "selectall(G,J,h,193)",
+  "GP_working_directory": "Empty temporary directory before and after execution",
+  "solver_received_only": "Frozen selector source plus public G,J,h and budget 193 on stdin",
+  "solver_timeout_seconds": 60,
+  "solver_elapsed_seconds": 2.255374,
+  "GP_exit_code": 0,
+  "stderr_empty_in_both": true,
+  "reference_stdout_sha256": "7f6812994af09b790edd6dc8f1e4d0262f62f8ab17c83f5c9f2307037f26e829",
+  "replay_stdout_sha256": "df14a898986541ffe391cc3f3d0639d618e7744b3540f75b99175948ee66f6af",
+  "ignored_zero_based_timing_fields": {
+    "BASELINE": [
+      0
+    ],
+    "INDEX": [
+      0
+    ],
+    "PRICED": [
+      6
+    ],
+    "DONE": [
+      2,
+      3
+    ]
+  },
+  "timing_values_ignored_per_run": 7,
+  "reference_record_count": 502,
+  "replay_record_count": 502,
+  "record_tag_counts": {
+    "START": 1,
+    "BASELINE": 1,
+    "INDEX": 1,
+    "ODD_SUPPORT": 1,
+    "DYADIC": 8,
+    "CLASS": 385,
+    "P_TORSION": 1,
+    "SITE": 32,
+    "CLASS_TOTAL": 1,
+    "GROUP": 3,
+    "PRICED": 3,
+    "WORD": 64,
+    "DONE": 1
+  },
+  "comparison": "All ordered fully parsed GP stdout records. Removed only named elapsed-time fields. Checked integer values, vector coordinates, class witnesses, nodes, and record ordering.",
+  "reference_normalized_sha256": "cc677eef637b85d9ac9d6d67fb7911b3a97099b6cdd5eb775a033e5ab835a3f0",
+  "replay_normalized_sha256": "cc677eef637b85d9ac9d6d67fb7911b3a97099b6cdd5eb775a033e5ab835a3f0",
+  "all_nontime_fields_exactly_equal": true,
+  "compared_final_record": [
+    "DONE",
+    [
+      64,
+      1619
+    ]
+  ],
+  "compared_class_total": [
+    385,
+    3,
+    32
+  ],
+  "compared_baseline_columns_at_h": 32
+}

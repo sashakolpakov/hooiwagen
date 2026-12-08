@@ -1,0 +1,15 @@
+{
+  "args": [
+    "directions"
+  ],
+  "cap_seconds": 60,
+  "elapsed_seconds": 1.156579416943714,
+  "exit_code": 0,
+  "launch_or_wait_error": null,
+  "script": "worker.py",
+  "stderr": "directions.stderr",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "stdout": "directions.stdout",
+  "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "timed_out": false
+}

@@ -1,0 +1,18 @@
+{
+  "source_sha256": {
+    "fixture.py": "0f80c1decca79282a7a57d203d109e81d7aab9f885b50da8667e0711b0ee005b",
+    "runner.py": "3bc04b5eb3a8f64b3e6f4e56369218a66a47f8b7b58c83a2f38f1b28ce192857",
+    "select.gp": "b45752c4008f8ec89763fad9f9a5a8e08f1e2b6cc71c367719679849d4291ce3",
+    "PROTOCOL.md": "47f9bbd8350d5d790a5eb24e2b052f07ded5fff131c4454936ba7f7472215440",
+    "nonfree_class_data.json": "a1bfc0979c24401a2296c33ef6be96001d17a6dea5646ca9f3e41cef527b79f7",
+    "nonfree_class.py": "a824218a00d52d87872708bddc7714854a5bd93cb70b79705d7912423e19977b",
+    "nonfree_indecomposable.py": "821da4b4a333c32b25bf9a49d220eab2d75dbf6b62f0a13f1df27a9a283ad4ae"
+  },
+  "n": 32,
+  "p": 193,
+  "Wcap": 193,
+  "H": "1+193*2^256",
+  "seed": 20261206,
+  "seconds_per_stage": 60,
+  "nodes_all_submodules": 2000000
+}

@@ -1,0 +1,132 @@
+{
+  "budgets": {
+    "aggregate_seconds": 155,
+    "checker_seconds": 90,
+    "child_nodes": 100000,
+    "child_seconds": 5,
+    "coefficient_lll_seconds": 10,
+    "controls_seconds": 5,
+    "lll_iterations": 20000,
+    "main_case_seconds": 30
+  },
+  "constructor_and_prepublication_seconds": 0.10070404084399343,
+  "constructor_seconds": 0.09719062480144203,
+  "files": [
+    {
+      "bytes": 14144,
+      "path": "PROPOSAL.md",
+      "sha256": "cbd7c727934bb77220c30f3f44c7b386b21c4156e6131cb8640e929670e5403c"
+    },
+    {
+      "bytes": 5627,
+      "path": "PROTOCOL.md",
+      "sha256": "d7cb439dbdd6c2c9230194ea64f73e618507cef666f6cf329ee7df1d83ebdc3c"
+    },
+    {
+      "bytes": 2429,
+      "path": "SOURCE_REVIEW.md",
+      "sha256": "ef106c50226a2c19e138cce6162328fab652353738b101f1cbb65d336ff22f1d"
+    },
+    {
+      "bytes": 4282,
+      "path": "exact.py",
+      "sha256": "f51dc10072265494df613a4bdb9fddd84e3c0605c357730d60e04eac8c1acc83"
+    },
+    {
+      "bytes": 6386,
+      "path": "field.py",
+      "sha256": "e67d458d980e23201ed7ef90eaee62de32a1e00137a8298578d2cc6e38d8997d"
+    },
+    {
+      "bytes": 2142,
+      "path": "lll.py",
+      "sha256": "bf06396a462e3d3f9ba8fd80ea827a5203483d807edb1ea54b6185940deed97a"
+    },
+    {
+      "bytes": 3201,
+      "path": "search.py",
+      "sha256": "22d73c3854bfdc1c12314bd2e4ee351a03164e98003e9f6b18feb5001bc5eb72"
+    },
+    {
+      "bytes": 8327,
+      "path": "solver.py",
+      "sha256": "cd96b85edd1a39fc0ffc6b428dfd8923e009c27bc6f70a6cfc8464320903b7f8"
+    },
+    {
+      "bytes": 1947,
+      "path": "build_panel.py",
+      "sha256": "100a712c054f8c89f57b2d9644cc626a3dbc4e30c2e2f454bcb18839a72da735"
+    },
+    {
+      "bytes": 1261,
+      "path": "controls.py",
+      "sha256": "82975c38b02d4cf8aac03b3ca3c7278d0477290ba81847df0635ad924934a4ab"
+    },
+    {
+      "bytes": 1126,
+      "path": "record_io.py",
+      "sha256": "326ee9ffd99177e4d7456cee29c0331a9a4e18dd405ef00411438aeb3c179c65"
+    },
+    {
+      "bytes": 1541,
+      "path": "worker.py",
+      "sha256": "cf353a8784f5f999377e6b63ce3403cff2d61eb97294c3adbbb91659c7dfc096"
+    },
+    {
+      "bytes": 5063,
+      "path": "run_panel.py",
+      "sha256": "3b58a41f53363c6868bf8e413b34772e96ad495396644769dff8c3559155dd4d"
+    },
+    {
+      "bytes": 2429,
+      "path": "run_once.py",
+      "sha256": "da36c45ae36f582995bb8f7487497b2d1e94affcadfe68e72317fa8ab92654c0"
+    },
+    {
+      "bytes": 1787,
+      "path": "freeze.py",
+      "sha256": "93f2c38e4b8b3877b3378935c09f2580d16ea6af82ec3e2c01b233d5ebf9efb3"
+    },
+    {
+      "bytes": 36296,
+      "path": "check_independent.py",
+      "sha256": "c44994ca6717d4450f64fcd4c7bf5068ed674d115088239bf842a9dfaeff9aa5"
+    },
+    {
+      "bytes": 77704,
+      "path": "../sparse-factor-unary-theta/panel.json",
+      "sha256": "a210407f7683890d7831a3e7fdcbbeadd2543dea581c3206bab563edb4d030c4"
+    },
+    {
+      "bytes": 2154,
+      "path": "../sparse-factor-unary-theta/freeze.json",
+      "sha256": "ed4f73691229ebaf5a0b017b61956275309579fd57afd79888b50d524d1a503b"
+    },
+    {
+      "bytes": 16962,
+      "path": "../arithmetic-rounded-products/run/case_4.json",
+      "sha256": "ac8c0dd77b33e0ae729bdb705b7dad9bc32e426dc5d709711fa73f7e646371be"
+    },
+    {
+      "bytes": 106,
+      "path": "../arithmetic-rounded-products/run/case_4_process.json",
+      "sha256": "90c1d53f36a67f9ddf04caca1c3621bf5843cc962cb1a0fc47bc30dedecdbf86"
+    },
+    {
+      "bytes": 471878,
+      "path": "../arithmetic-rounded-products/run/case_6.json",
+      "sha256": "3bba9f43e5c35d8323cd47e07fc185a09168ff69cf0ad595e13eaa6f9255ce27"
+    },
+    {
+      "bytes": 105,
+      "path": "../arithmetic-rounded-products/run/case_6_process.json",
+      "sha256": "bbd12ee9953b2a718e934920785551f4d51872d64c6bb96499210acba4873413"
+    },
+    {
+      "bytes": 75730,
+      "path": "panel.json",
+      "sha256": "b307eba949b600d46223fa46c7cc8534d5580e531928cf93b148bdb4ae4f989b"
+    }
+  ],
+  "status": "SEALED"
+}

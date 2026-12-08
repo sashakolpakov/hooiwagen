@@ -1,0 +1,7 @@
+{
+  "cap_seconds": 30,
+  "includes_construction_validation_checks_and_startup": true,
+  "returncode": 0,
+  "status": "PASS",
+  "wall_seconds": 1.9261669169645756
+}

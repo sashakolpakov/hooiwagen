@@ -1,0 +1,186 @@
+[
+  {
+    "id": "n64-a001-s0",
+    "status": "ok",
+    "seconds": 7.0523,
+    "marked_reductions": 64,
+    "completed_reductions": 64,
+    "LLL_seconds": 5.343,
+    "priced_levels": 64,
+    "baseline": [
+      3,
+      3
+    ],
+    "best": [
+      [
+        3,
+        0
+      ],
+      [
+        3,
+        0
+      ]
+    ],
+    "costs": [
+      4096,
+      258048
+    ],
+    "counts_loose_tight_exact": [
+      [
+        4096,
+        209021
+      ],
+      [
+        519,
+        539
+      ],
+      [
+        6,
+        2
+      ]
+    ],
+    "public_input_integer_bits": [
+      31,
+      19
+    ],
+    "winners_checked": 2
+  },
+  {
+    "id": "n64-a110-s1",
+    "status": "ok",
+    "seconds": 19.5596,
+    "marked_reductions": 64,
+    "completed_reductions": 64,
+    "LLL_seconds": 17.744,
+    "priced_levels": 64,
+    "baseline": [
+      3,
+      4
+    ],
+    "best": [
+      [
+        3,
+        0
+      ],
+      [
+        4,
+        0
+      ]
+    ],
+    "costs": [
+      4096,
+      258048
+    ],
+    "counts_loose_tight_exact": [
+      [
+        4086,
+        197254
+      ],
+      [
+        695,
+        938
+      ],
+      [
+        13,
+        0
+      ]
+    ],
+    "public_input_integer_bits": [
+      50,
+      17
+    ],
+    "winners_checked": 2
+  },
+  {
+    "id": "n128-a001-s2",
+    "status": "timeout",
+    "seconds": 60.0111,
+    "marked_reductions": 48,
+    "completed_reductions": 47,
+    "LLL_seconds": 52.305,
+    "priced_levels": 47,
+    "baseline": [
+      3,
+      3
+    ],
+    "best": [
+      [
+        3,
+        0
+      ],
+      [
+        3,
+        0
+      ]
+    ],
+    "costs": [
+      6016,
+      764032
+    ],
+    "counts_loose_tight_exact": [
+      [
+        883,
+        25443
+      ],
+      [
+        24,
+        100
+      ],
+      [
+        9,
+        2
+      ]
+    ],
+    "public_input_integer_bits": [
+      83,
+      44
+    ],
+    "winners_checked": 2
+  },
+  {
+    "id": "n128-a011-s3",
+    "status": "timeout",
+    "seconds": 60.0251,
+    "marked_reductions": 32,
+    "completed_reductions": 31,
+    "LLL_seconds": 53.112,
+    "priced_levels": 31,
+    "baseline": [
+      3,
+      6
+    ],
+    "best": [
+      [
+        3,
+        0
+      ],
+      [
+        6,
+        0
+      ]
+    ],
+    "costs": [
+      3968,
+      503936
+    ],
+    "counts_loose_tight_exact": [
+      [
+        6,
+        20
+      ],
+      [
+        5,
+        3
+      ],
+      [
+        2,
+        0
+      ]
+    ],
+    "public_input_integer_bits": [
+      84,
+      46
+    ],
+    "winners_checked": 2
+  }
+]

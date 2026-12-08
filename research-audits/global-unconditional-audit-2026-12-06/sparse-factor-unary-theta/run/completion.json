@@ -1,0 +1,132 @@
+{
+  "seconds": 1.8246587498579174,
+  "status": "PASS",
+  "verification": {
+    "cases": [
+      {
+        "completed": true,
+        "id": "saved-unary-1",
+        "independent_branch": "dyadic norm obstruction",
+        "status": "EXACT"
+      },
+      {
+        "completed": true,
+        "id": "saved-unary-4",
+        "status": "UNKNOWN"
+      },
+      {
+        "completed": true,
+        "corruption_rejections": 4,
+        "factor_search": {
+          "full_coefficient_words": 4480,
+          "matching_words": 64
+        },
+        "id": "saved-unary-5",
+        "independent_coefficient_shell": {
+          "attempts": 512,
+          "theta": [
+            1,
+            0,
+            0
+          ]
+        },
+        "minimum": 3,
+        "status": "EXACT"
+      },
+      {
+        "completed": true,
+        "corruption_rejections": 4,
+        "factor_search": {
+          "full_coefficient_words": 39680,
+          "matching_words": 128
+        },
+        "id": "saved-unary-6",
+        "independent_all_cosets": {
+          "N": 193,
+          "denominator_histogram": {
+            "1": 1,
+            "193": 192
+          },
+          "seconds": 0.1597879168111831,
+          "theta": [
+            1,
+            0,
+            0
+          ],
+          "work": {
+            "baseline_rejected": 192,
+            "cosets": 193,
+            "peak_states": 257,
+            "states": 5534,
+            "transitions": 27670
+          }
+        },
+        "minimum": 3,
+        "status": "EXACT"
+      },
+      {
+        "completed": true,
+        "corruption_rejections": 4,
+        "factor_search": {
+          "full_coefficient_words": 4,
+          "matching_words": 4
+        },
+        "id": "gaussian-1",
+        "independent_coefficient_shell": {
+          "attempts": 0,
+          "theta": [
+            1
+          ]
+        },
+        "minimum": 1,
+        "status": "EXACT"
+      },
+      {
+        "completed": true,
+        "factor_search": {
+          "full_coefficient_words": 0,
+          "matching_words": 0
+        },
+        "id": "gaussian-3",
+        "status": "UNKNOWN"
+      },
+      {
+        "completed": true,
+        "id": "local-obstruction-8",
+        "independent_branch": "dyadic norm obstruction",
+        "status": "EXACT"
+      },
+      {
+        "completed": true,
+        "id": "local-obstruction-32",
+        "independent_branch": "dyadic norm obstruction",
+        "status": "EXACT"
+      }
+    ],
+    "gaussian_box_controls": {
+      "1": {
+        "box_points": 25,
+        "counts_through_three": {
+          "0": 1,
+          "1": 4,
+          "2": 4
+        },
+        "minimum": 1
+      },
+      "3": {
+        "box_points": 25,
+        "counts_through_three": {
+          "0": 1,
+          "3": 4
+        },
+        "minimum": 3
+      }
+    },
+    "invalid_action_rejected": true,
+    "retained_process_failures": [],
+    "scope": "Exact independent checks of saved claims; UNKNOWN and interrupted cases remain unresolved.",
+    "seconds": 0.429460208164528,
+    "source_bindings": 8,
+    "status": "PASS"
+  }
+}

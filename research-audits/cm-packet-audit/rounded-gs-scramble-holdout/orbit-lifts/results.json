@@ -1,0 +1,76 @@
+{
+  "records": {
+    "20261206512402": {
+      "mark": {
+        "status": "complete",
+        "J_sha256": "fab06ef019d2c176d97705fba4682d44eb12a3d3364d1208f645bf3268c356b9",
+        "word_sha256": "cc059025cfd1eb49ce98d5ebe3883c2550003856548489d7545d578e8c7bbb66",
+        "column_one_based": 908,
+        "energy": 24,
+        "seconds": 3.5138220419175923,
+        "process_seconds": 4.2346516670659184
+      },
+      "lift": {
+        "status": "complete",
+        "orbit_rank": 512,
+        "used_opposite_annihilator": false,
+        "candidate_dimension": 512,
+        "stability_verified": true,
+        "totally_isotropic": true,
+        "square_integral_basis": true,
+        "index_decimal": "19323349832288915105454068722019581055401465761603328550184537628902466746415537000017939429786029354390082329294586119505153509101332940884098040478728639542560550133727399482778062322407372338121043399668242276591791504658985882995272436541441",
+        "pivot_count": 512,
+        "basis_sha256": "5b3252b168591ba0f2c44dc2d69c823d5b3dca33d7b5d367a12f55049eccfc23",
+        "seconds": 2.8259909581393003,
+        "process_seconds": 3.550720375031233
+      },
+      "compare": {
+        "status": "complete",
+        "native_rank": 512,
+        "all_columns_inside_native": true,
+        "equal_index": true,
+        "exact_native_equality": true,
+        "seconds": 0.3996468330733478,
+        "process_seconds": 1.1347516251262277
+      }
+    },
+    "20261206512403": {
+      "mark": {
+        "status": "complete",
+        "J_sha256": "682a91e95235c14567d1b3b2429c12db2bd5df00ac0129c6edc0ff6400342eb0",
+        "word_sha256": "7d1f1ce86de280a0b67c46793b3c64bb271a69c356363790cad9b208341b38f9",
+        "column_one_based": 797,
+        "energy": 36,
+        "seconds": 3.5672520420048386,
+        "process_seconds": 4.297933124937117
+      },
+      "lift": {
+        "status": "complete",
+        "orbit_rank": 512,
+        "used_opposite_annihilator": false,
+        "candidate_dimension": 512,
+        "stability_verified": true,
+        "totally_isotropic": true,
+        "square_integral_basis": true,
+        "index_decimal": "19323349832288915105454068722019581055401465761603328550184537628902466746415537000017939429786029354390082329294586119505153509101332940884098040478728639542560550133727399482778062322407372338121043399668242276591791504658985882995272436541441",
+        "pivot_count": 512,
+        "basis_sha256": "cd72209d8ef30d96f920f45fd1bc39f1aae590524ae057867bfe61b9d15e896a",
+        "seconds": 2.7811656249687076,
+        "process_seconds": 3.5234876251779497
+      },
+      "compare": {
+        "status": "complete",
+        "native_rank": 512,
+        "all_columns_inside_native": true,
+        "equal_index": true,
+        "exact_native_equality": true,
+        "seconds": 0.39311004197224975,
+        "process_seconds": 1.1368715839926153
+      }
+    }
+  },
+  "source_sha256": "dcdf3d278d0f53de2a119108a977c04f6741a11491964aff7fea109d890c7343",
+  "per_stage_cap_seconds": 60,
+  "executed_source_sha256": "124dfc49bd007c36d01c6fdcea7e9f55146124ae4979767a7fc9c9c397f899c7",
+  "metadata_check": "Converted the recorded zero-based array index to its one-based column label after matching each saved public word to the unique frozen minimum-energy column. Numeric outputs are the original run."
+}

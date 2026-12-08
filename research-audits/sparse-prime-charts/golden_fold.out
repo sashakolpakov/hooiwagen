@@ -1,0 +1,11 @@
+n=64 Nf=23725150497409 prime_groups=[p,e,first site,last site] [[1087, 1, 1, 1], [4481, 1, 2, 3]]
+  top-fail b=[0, 0, 0] top_ND=23725150497409 child_ND=1 grandchild_N=1
+  nonprincipal certificate b=[0, 1, 0] NB=4481 less than 1.23^n; gate_class=3
+  both-pass b=[0, 1, 0] top_ND=1181569 child_ND=4481 grandchild_N=1
+  allocation counts [top-fail,child-fail,both-pass]=[4, 0, 4]
+n=128 Nf=562882766124611619513723649 prime_groups=[p,e,first site,last site] [[127, 1, 1, 1], [186812208641, 1, 2, 3]]
+  top-fail b=[0, 0, 0] top_ND=562882766124611619513723649 child_ND=1 grandchild_N=1
+  nonprincipal certificate b=[1, 0, 0] NB=16129 less than 1.23^n; gate_class=1
+  nonprincipal certificate b=[0, 1, 0] NB=186812208641 less than 1.23^n; gate_class=2
+  child-fail b=[0, 1, 0] top_ND=16129 child_ND=186812208641 grandchild_N=1
+  allocation counts [top-fail,child-fail,both-pass]=[4, 4, 0]

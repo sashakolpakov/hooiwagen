@@ -1,0 +1,17 @@
+{
+  "status": "PASS",
+  "elapsed_seconds": 1.6525876249652356,
+  "command": [
+    "clang++",
+    "-O3",
+    "-std=c++17",
+    "-Wall",
+    "-Wextra",
+    "/Users/sasha/morerumor/research-audits/global-unconditional-audit-2026-12-06/unitary-two-pole-hybrid/hybrid.cpp",
+    "-o",
+    "/Users/sasha/morerumor/research-audits/global-unconditional-audit-2026-12-06/unitary-two-pole-hybrid/hybrid"
+  ],
+  "returncode": 0,
+  "stdout": "",
+  "stderr": ""
+}

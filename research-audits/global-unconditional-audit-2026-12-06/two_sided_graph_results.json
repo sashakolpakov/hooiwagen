@@ -1,0 +1,420 @@
+{
+  "source_sha256": {
+    "TWO_SIDED_GRAPH_PROTOCOL.md": "5db8bf14b5f3c660266a5b9d11def091a7d429a5402bddc44630008eeb3770fb",
+    "global_graph_two_sided.py": "bac03a3d73ba03fd9df710121bba1ea0a56c6808e52a9003de6477a66b5a740f",
+    "two_sided_graph_benchmark.py": "d152657f7ee693d9b01ad05ff1aafcfbfae9e11b00b8afb2cdc477266667fc5f",
+    "global_graph_fixtures.json": "eaf9f43f506e43c8b2c4a062ffc44d22543f4cd399192175206e2bd3c818d75c"
+  },
+  "cases": [
+    {
+      "name": "dense-n2-q3",
+      "run": {
+        "mode": "two-sided",
+        "status": "complete",
+        "reason": null,
+        "minimum": 3,
+        "incumbent": 3,
+        "certified_input_energy_through": 1,
+        "counts": {
+          "modular inverse arithmetic": 16,
+          "total charged work": 54,
+          "modular inverse verification": 8,
+          "representatives priced": 4,
+          "convolution multiply-adds": 8,
+          "incumbent improvements": 1,
+          "stored representative lifts": 4,
+          "input grades visited": 1,
+          "support configurations": 1,
+          "magnitude recursion nodes": 2,
+          "anchored candidates": 1,
+          "expanded output vectors": 8
+        },
+        "seconds": 0.00022816704586148262,
+        "witness_checks": "PASS",
+        "signed_shell_size": 8,
+        "shell_sha256": "17b390c51f03dbf785d8864556a0475a62d48c7ac81b04f3ebddce9e10b43079",
+        "process_seconds": 0.096904540900141,
+        "complete_shell_comparison": "PASS"
+      }
+    },
+    {
+      "name": "dense-n4-q4",
+      "run": {
+        "mode": "two-sided",
+        "status": "complete",
+        "reason": null,
+        "minimum": 6,
+        "incumbent": 6,
+        "certified_input_energy_through": 3,
+        "counts": {
+          "modular inverse arithmetic": 128,
+          "total charged work": 552,
+          "modular inverse verification": 64,
+          "representatives priced": 18,
+          "convolution multiply-adds": 160,
+          "incumbent improvements": 3,
+          "stored representative lifts": 32,
+          "input grades visited": 3,
+          "support configurations": 12,
+          "magnitude recursion nodes": 36,
+          "anchored candidates": 19,
+          "point prices rejected": 2,
+          "canonical rejects": 11,
+          "expanded output vectors": 64
+        },
+        "seconds": 0.0007233750075101852,
+        "witness_checks": "PASS",
+        "signed_shell_size": 32,
+        "shell_sha256": "76ac68dbd472fa3287e5157f3ec27be1e4bed4c2176f1a40de37b2dd6cae9d5d",
+        "process_seconds": 0.0878937910310924,
+        "complete_shell_comparison": "PASS"
+      }
+    },
+    {
+      "name": "dense-n4-q8",
+      "run": {
+        "mode": "one-sided fallback",
+        "status": "complete",
+        "reason": null,
+        "minimum": 8,
+        "incumbent": 8,
+        "certified_input_energy_through": 8,
+        "counts": {
+          "modular inverse arithmetic": 96,
+          "total charged work": 1190,
+          "representatives priced": 41,
+          "convolution multiply-adds": 460,
+          "incumbent improvements": 2,
+          "stored representative lifts": 3,
+          "input grades visited": 8,
+          "support configurations": 52,
+          "magnitude recursion nodes": 294,
+          "anchored candidates": 114,
+          "point prices rejected": 38,
+          "canonical rejects": 74,
+          "expanded output vectors": 8
+        },
+        "seconds": 0.0013364169280976057,
+        "witness_checks": "PASS",
+        "signed_shell_size": 8,
+        "shell_sha256": "295645c55c328db200d75de6cc79e07a58f0ea14795f2f8c20b8afcd5b2733dd",
+        "process_seconds": 0.08886962500400841,
+        "complete_shell_comparison": "PASS"
+      }
+    },
+    {
+      "name": "dense-n4-q16",
+      "run": {
+        "mode": "two-sided",
+        "status": "complete",
+        "reason": null,
+        "minimum": 16,
+        "incumbent": 16,
+        "certified_input_energy_through": 8,
+        "counts": {
+          "modular inverse arithmetic": 128,
+          "total charged work": 1831,
+          "modular inverse verification": 64,
+          "representatives priced": 82,
+          "convolution multiply-adds": 920,
+          "incumbent improvements": 5,
+          "stored representative lifts": 6,
+          "point prices rejected": 76,
+          "input grades visited": 8,
+          "support configurations": 52,
+          "magnitude recursion nodes": 294,
+          "anchored candidates": 114,
+          "canonical rejects": 74,
+          "expanded output vectors": 8
+        },
+        "seconds": 0.001991625176742673,
+        "witness_checks": "PASS",
+        "signed_shell_size": 8,
+        "shell_sha256": "4db3062b37f0cb9c90235708bc937e15d14e12f9b9613eb60ed9a97a02d89d03",
+        "process_seconds": 0.08803887502290308,
+        "complete_shell_comparison": "PASS"
+      }
+    },
+    {
+      "name": "dense-n8-q4",
+      "run": {
+        "mode": "two-sided",
+        "status": "complete",
+        "reason": null,
+        "minimum": 8,
+        "incumbent": 8,
+        "certified_input_energy_through": 4,
+        "counts": {
+          "modular inverse arithmetic": 1024,
+          "total charged work": 9328,
+          "modular inverse verification": 512,
+          "representatives priced": 216,
+          "convolution multiply-adds": 6096,
+          "incumbent improvements": 3,
+          "stored representative lifts": 17,
+          "input grades visited": 4,
+          "support configurations": 102,
+          "magnitude recursion nodes": 415,
+          "anchored candidates": 380,
+          "point prices rejected": 206,
+          "canonical rejects": 273,
+          "expanded output vectors": 80
+        },
+        "seconds": 0.006104832980781794,
+        "witness_checks": "PASS",
+        "signed_shell_size": 48,
+        "shell_sha256": "d06f4efe685d78e49faf8d689b809c3a9c0484d21309d8cb0937f0f0654793fe",
+        "process_seconds": 0.09856079099699855,
+        "complete_shell_comparison": "PASS"
+      }
+    },
+    {
+      "name": "dense-n8-q8",
+      "run": {
+        "mode": "two-sided",
+        "status": "complete",
+        "reason": null,
+        "minimum": 12,
+        "incumbent": 12,
+        "certified_input_energy_through": 6,
+        "counts": {
+          "modular inverse arithmetic": 1024,
+          "total charged work": 38982,
+          "modular inverse verification": 512,
+          "representatives priced": 860,
+          "convolution multiply-adds": 30288,
+          "incumbent improvements": 4,
+          "stored representative lifts": 15,
+          "input grades visited": 6,
+          "support configurations": 321,
+          "magnitude recursion nodes": 1716,
+          "anchored candidates": 1892,
+          "point prices rejected": 849,
+          "canonical rejects": 1463,
+          "expanded output vectors": 32
+        },
+        "seconds": 0.030428583035245538,
+        "witness_checks": "PASS",
+        "signed_shell_size": 16,
+        "shell_sha256": "e2a0b668d96592cb7f916f140196ce163485595fa607495d81e89176b9754369",
+        "process_seconds": 0.11937841679900885,
+        "complete_shell_comparison": "PASS"
+      }
+    },
+    {
+      "name": "dense-n8-q16",
+      "run": {
+        "mode": "one-sided fallback",
+        "status": "incomplete",
+        "reason": "work limit",
+        "minimum": null,
+        "incumbent": 30,
+        "certified_input_energy_through": 18,
+        "counts": {
+          "modular inverse arithmetic": 768,
+          "total charged work": 2000038,
+          "representatives priced": 32798,
+          "convolution multiply-adds": 1509208,
+          "incumbent improvements": 9,
+          "stored representative lifts": 11,
+          "input grades visited": 19,
+          "support configurations": 1945,
+          "magnitude recursion nodes": 85727,
+          "anchored candidates": 184782,
+          "point prices rejected": 32786,
+          "canonical rejects": 151985
+        },
+        "seconds": 5.068247207906097,
+        "witness_checks": "PASS",
+        "retained_incumbent_witnesses": 1,
+        "shell_sha256": "39e6b9ec0311476ce17728f032fccc873f4ce6a86345cf9ef580aa23eca7d451",
+        "process_seconds": 5.163232082966715
+      }
+    },
+    {
+      "name": "dense-n16-q4",
+      "run": {
+        "mode": "one-sided fallback",
+        "status": "incomplete",
+        "reason": "work limit",
+        "minimum": null,
+        "incumbent": 11,
+        "certified_input_energy_through": 5,
+        "counts": {
+          "modular inverse arithmetic": 7680,
+          "total charged work": 2000016,
+          "representatives priced": 20356,
+          "convolution multiply-adds": 1825168,
+          "point prices rejected": 20350,
+          "input grades visited": 6,
+          "support configurations": 5456,
+          "magnitude recursion nodes": 31831,
+          "anchored candidates": 54756,
+          "stored representative lifts": 9,
+          "canonical rejects": 34401,
+          "incumbent improvements": 3
+        },
+        "seconds": 2.1479878341779113,
+        "witness_checks": "PASS",
+        "retained_incumbent_witnesses": 1,
+        "shell_sha256": "b5e3e113410662519b482e59243b014e593ec8ca610e4394e6973a65ddd590d9",
+        "process_seconds": 2.2515684159006923
+      }
+    },
+    {
+      "name": "dense-n16-q8",
+      "run": {
+        "mode": "one-sided fallback",
+        "status": "incomplete",
+        "reason": "work limit",
+        "minimum": null,
+        "incumbent": 21,
+        "certified_input_energy_through": 5,
+        "counts": {
+          "modular inverse arithmetic": 7168,
+          "total charged work": 2000074,
+          "representatives priced": 20361,
+          "convolution multiply-adds": 1825648,
+          "point prices rejected": 20353,
+          "input grades visited": 6,
+          "support configurations": 5457,
+          "magnitude recursion nodes": 31872,
+          "anchored candidates": 54777,
+          "incumbent improvements": 7,
+          "stored representative lifts": 8,
+          "canonical rejects": 34417
+        },
+        "seconds": 2.2615245000924915,
+        "witness_checks": "PASS",
+        "retained_incumbent_witnesses": 1,
+        "shell_sha256": "608593693e184c900d7417f81945d74d348b8548c50261e6e80342f62242ddef",
+        "process_seconds": 2.3469316251575947
+      }
+    },
+    {
+      "name": "dense-n16-q16",
+      "run": {
+        "mode": "one-sided fallback",
+        "status": "incomplete",
+        "reason": "work limit",
+        "minimum": null,
+        "incumbent": 80,
+        "certified_input_energy_through": 5,
+        "counts": {
+          "modular inverse arithmetic": 7168,
+          "total charged work": 2000072,
+          "representatives priced": 20361,
+          "convolution multiply-adds": 1825648,
+          "point prices rejected": 20355,
+          "input grades visited": 6,
+          "support configurations": 5457,
+          "magnitude recursion nodes": 31872,
+          "anchored candidates": 54777,
+          "canonical rejects": 34417,
+          "incumbent improvements": 5,
+          "stored representative lifts": 6
+        },
+        "seconds": 3.5407505000475794,
+        "witness_checks": "PASS",
+        "retained_incumbent_witnesses": 1,
+        "shell_sha256": "71e4328db4fd184938e68581e9049943e0aadcf46a79ea424fb5fd7bac0e9cc8",
+        "process_seconds": 3.7001872500404716
+      }
+    },
+    {
+      "name": "dense-rectangular-n4-q8",
+      "run": {
+        "mode": "one-sided fallback",
+        "status": "complete",
+        "reason": null,
+        "minimum": 4,
+        "incumbent": 4,
+        "certified_input_energy_through": 4,
+        "counts": {
+          "representatives priced": 216,
+          "total charged work": 4700,
+          "convolution multiply-adds": 3048,
+          "incumbent improvements": 4,
+          "stored representative lifts": 7,
+          "point prices rejected": 209,
+          "input grades visited": 4,
+          "support configurations": 122,
+          "magnitude recursion nodes": 480,
+          "anchored candidates": 408,
+          "canonical rejects": 194,
+          "expanded output vectors": 8
+        },
+        "seconds": 0.004813499981537461,
+        "witness_checks": "PASS",
+        "signed_shell_size": 8,
+        "shell_sha256": "a0f826c314ec45a1d1c5540243f58ee29a4e9853f3ab2a947a7276b5fbaa3e10",
+        "process_seconds": 0.11909412499517202,
+        "complete_shell_comparison": "PASS"
+      }
+    },
+    {
+      "name": "sparse-n8-q16",
+      "run": {
+        "mode": "two-sided",
+        "status": "complete",
+        "reason": null,
+        "minimum": 4,
+        "incumbent": 4,
+        "certified_input_energy_through": 2,
+        "counts": {
+          "modular inverse arithmetic": 1024,
+          "total charged work": 1903,
+          "modular inverse verification": 512,
+          "representatives priced": 18,
+          "convolution multiply-adds": 256,
+          "incumbent improvements": 1,
+          "stored representative lifts": 2,
+          "point prices rejected": 16,
+          "input grades visited": 2,
+          "support configurations": 9,
+          "magnitude recursion nodes": 25,
+          "anchored candidates": 15,
+          "canonical rejects": 7,
+          "expanded output vectors": 16
+        },
+        "seconds": 0.001047166995704174,
+        "witness_checks": "PASS",
+        "signed_shell_size": 16,
+        "shell_sha256": "bae2f9a82a78c94844afc92c3ce5bc47022f85c067c48958289d52ac05b0a44e",
+        "process_seconds": 0.0897967501077801,
+        "complete_shell_comparison": "PASS"
+      }
+    },
+    {
+      "name": "half-prefix-n16-q16",
+      "run": {
+        "mode": "two-sided",
+        "status": "incomplete",
+        "reason": "work limit",
+        "minimum": null,
+        "incumbent": 42,
+        "certified_input_energy_through": 5,
+        "counts": {
+          "modular inverse arithmetic": 8192,
+          "total charged work": 2000084,
+          "modular inverse verification": 4096,
+          "representatives priced": 21954,
+          "convolution multiply-adds": 1849568,
+          "incumbent improvements": 2,
+          "stored representative lifts": 3,
+          "input grades visited": 6,
+          "support configurations": 4879,
+          "magnitude recursion nodes": 27826,
+          "anchored candidates": 36292,
+          "point prices rejected": 21950,
+          "canonical rejects": 25316
+        },
+        "seconds": 2.696010584011674,
+        "witness_checks": "PASS",
+        "retained_incumbent_witnesses": 1,
+        "shell_sha256": "a340b5ca655a92ea6d206e0e98dea83d2c60e6ddb2306ff74101c56333de600b",
+        "process_seconds": 2.8230990830343217
+      }
+    }
+  ]
+}

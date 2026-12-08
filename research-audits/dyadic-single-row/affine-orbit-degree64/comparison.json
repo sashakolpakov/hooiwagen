@@ -1,0 +1,21 @@
+{
+  "result_sha256": "e4e2c7213d05ddc431f6a52e9fe126122bef99ba521db4e77c56804be3c9c3f6",
+  "exhaustive_reference_sha256": "7d1677eabe60b8c653189f4a7a3736ac19de33595fe6d9b94c0fec592b596112",
+  "verification_only_sha256": "3197d3d5d5fd7fb892db058e28be24f0cbcbd4a3d6f44a2cdc5e79b5704b74a7",
+  "actual_squared_minimum": 4,
+  "verified_distinct_minimizers": 256,
+  "minimum_search_rerun": false,
+  "raw_attempts": 4096,
+  "corrected_attempts": 32768,
+  "corrected_zero": 8,
+  "nonzero_corrected_cheaper_than_own_target": 17488,
+  "squared_minima": {
+    "columns": 47,
+    "pairs": 72,
+    "raw": 47,
+    "corrected": 47,
+    "selected": 47
+  },
+  "total_hits": 0,
+  "wall_seconds": 46.8755
+}

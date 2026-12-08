@@ -1,0 +1,19 @@
+{
+  "arguments": [
+    "/usr/bin/clang++",
+    "-v",
+    "-std=c++17",
+    "-O2",
+    "/Users/sasha/morerumor/research-audits/global-unconditional-audit-2026-12-06/unary-nearest-neighbor-transfer/check_bellman.cpp",
+    "-o",
+    "/Users/sasha/morerumor/research-audits/global-unconditional-audit-2026-12-06/unary-nearest-neighbor-transfer/run/check_bellman"
+  ],
+  "cap": 54.36233904096298,
+  "exit_code": 0,
+  "launch_or_wait_error": null,
+  "pid": 96979,
+  "seconds": 1.280625417130068,
+  "stderr_sha256": "3a1c01b827ed121c369614eb7c6159736fc888134be0418e2cd026e886466e22",
+  "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "timed_out": false
+}

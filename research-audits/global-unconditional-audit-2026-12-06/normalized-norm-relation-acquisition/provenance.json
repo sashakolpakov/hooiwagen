@@ -1,0 +1,41 @@
+{
+  "panel_sha256": "e3e1ab73e5e94d871387ea65b01393453823a27a9a464f95bb8812207b653892",
+  "source_panel_sha256": "7f36db3d5ab2a3f62e4f6c6e117bdb723b69c30ce78b495f735a8b86975fcd5c",
+  "source_results_sha256": "76ba08757aa767280a250f306ecc48c3b4e44367ca7cb0884a92b0c228a42811",
+  "source_check_sha256": "e2678ce44deb0a372a638a85c572904e2ebd97b21be7b3f40ea23974da76edc5",
+  "original_comparison": [
+    {
+      "id": "native-algebraic-anisotropy",
+      "relation_counts": {
+        "canonical": 8,
+        "circle": 8,
+        "balanced": 8
+      }
+    },
+    {
+      "id": "dense-chart-transport",
+      "relation_counts": {
+        "canonical": 0,
+        "circle": 0,
+        "balanced": 0
+      }
+    },
+    {
+      "id": "archived-dense-n4-q4",
+      "relation_counts": {
+        "canonical": 0,
+        "circle": 0,
+        "balanced": 0
+      }
+    },
+    {
+      "id": "isotropic-decline",
+      "relation_counts": {
+        "canonical": 0,
+        "circle": 0,
+        "balanced": 0
+      }
+    }
+  ],
+  "construction_seconds": 0.0284529160708189
+}

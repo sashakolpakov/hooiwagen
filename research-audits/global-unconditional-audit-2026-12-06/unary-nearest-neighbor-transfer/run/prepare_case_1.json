@@ -1,0 +1,408 @@
+{
+  "panel_sha256": "4e45d52e9e299119d4e8b376d7c17a054b6d7b122edf67becd29d141ac3c224a",
+  "result": {
+    "B_inverse": [
+      [
+        "3/5",
+        "4/5"
+      ],
+      [
+        "-4/5",
+        "3/5"
+      ]
+    ],
+    "G0_pivots": [
+      "1",
+      "1"
+    ],
+    "G_pivots": [
+      "3",
+      "3"
+    ],
+    "T": [
+      [
+        "0",
+        "-1"
+      ],
+      [
+        "1",
+        "0"
+      ]
+    ],
+    "action_difference_in_intersection": [
+      -1,
+      -1
+    ],
+    "canonical_gram": [
+      [
+        "3",
+        "0"
+      ],
+      [
+        "0",
+        "3"
+      ]
+    ],
+    "context_count": 13,
+    "cosets": [
+      {
+        "centered_numerators": [
+          0,
+          0
+        ],
+        "digits": [
+          [
+            -3,
+            -2,
+            -1,
+            0,
+            1,
+            2,
+            3
+          ],
+          [
+            -3,
+            -2,
+            -1,
+            0,
+            1,
+            2,
+            3
+          ]
+        ],
+        "index": 0,
+        "integer_shift": [
+          0,
+          0
+        ],
+        "numerators": [
+          [
+            -15,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            15
+          ],
+          [
+            -15,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            15
+          ]
+        ],
+        "orbit": [
+          0
+        ],
+        "representative": 0,
+        "target_syndrome": 0
+      },
+      {
+        "centered_numerators": [
+          -2,
+          -1
+        ],
+        "digits": [
+          [
+            -2,
+            -1,
+            0,
+            1,
+            2,
+            3
+          ],
+          [
+            -2,
+            -1,
+            0,
+            1,
+            2,
+            3
+          ]
+        ],
+        "index": 1,
+        "integer_shift": [
+          1,
+          1
+        ],
+        "numerators": [
+          [
+            -12,
+            -7,
+            -2,
+            3,
+            8,
+            13
+          ],
+          [
+            -11,
+            -6,
+            -1,
+            4,
+            9,
+            14
+          ]
+        ],
+        "orbit": [
+          1,
+          2,
+          4,
+          3
+        ],
+        "representative": 1,
+        "target_syndrome": 4
+      }
+    ],
+    "cost_absolute_bound": 2250,
+    "dual_generators": [
+      [
+        "3/5",
+        "4/5"
+      ],
+      [
+        "-4/5",
+        "3/5"
+      ],
+      [
+        "1",
+        "0"
+      ],
+      [
+        "0",
+        "1"
+      ]
+    ],
+    "dual_sum": {
+      "basis": [
+        [
+          "1/5",
+          "0"
+        ],
+        [
+          "3/5",
+          "1"
+        ]
+      ],
+      "batches": [
+        {
+          "basis_sha256": "bac4e7764258852ab7c043e55b296de7791872c772b205488fd548273db4b116",
+          "count": 4,
+          "offset": 0,
+          "rank": 2
+        }
+      ],
+      "denominator": 5,
+      "generator_count": 4,
+      "generator_sha256": "df49170ece7ccf2cc0b5d2660a5c2dd84994a2ed12b8aadd3e79f8953a986268",
+      "integer_basis": [
+        [
+          "1",
+          "0"
+        ],
+        [
+          "3",
+          "5"
+        ]
+      ],
+      "max_retained_columns": 4,
+      "seconds": 8.233310654759407e-05
+    },
+    "dual_sum_generator_coordinates": [
+      [
+        "3",
+        "-4",
+        "5",
+        "0"
+      ],
+      [
+        "-1",
+        "3",
+        "-3",
+        "1"
+      ]
+    ],
+    "euclid": {
+      "gcd": 1,
+      "inverse": 2,
+      "s": 2,
+      "steps": [
+        {
+          "quotient": 0,
+          "r0": 3,
+          "r1": 5,
+          "s0": 1,
+          "s1": 0,
+          "t0": 0,
+          "t1": 1
+        },
+        {
+          "quotient": 1,
+          "r0": 5,
+          "r1": 3,
+          "s0": 0,
+          "s1": 1,
+          "t0": 1,
+          "t1": 0
+        },
+        {
+          "quotient": 1,
+          "r0": 3,
+          "r1": 2,
+          "s0": 1,
+          "s1": -1,
+          "t0": 0,
+          "t1": 1
+        },
+        {
+          "quotient": 2,
+          "r0": 2,
+          "r1": 1,
+          "s0": -1,
+          "s1": 2,
+          "t0": 1,
+          "t1": -1
+        }
+      ],
+      "t": -1
+    },
+    "fractional_coordinate": 0,
+    "generator": [
+      "3/5",
+      "4/5"
+    ],
+    "generator_column": 0,
+    "incumbent": {
+      "energy": "3",
+      "index": 0,
+      "physical": [
+        "3/5",
+        "4/5"
+      ],
+      "word": [
+        1,
+        0
+      ]
+    },
+    "input": {
+      "B": [
+        [
+          "3/5",
+          "-4/5"
+        ],
+        [
+          "4/5",
+          "3/5"
+        ]
+      ],
+      "G": [
+        [
+          "3",
+          "0"
+        ],
+        [
+          "0",
+          "3"
+        ]
+      ],
+      "G0": [
+        [
+          "1",
+          "0"
+        ],
+        [
+          "0",
+          "1"
+        ]
+      ],
+      "J": [
+        [
+          "0",
+          "-1"
+        ],
+        [
+          "1",
+          "0"
+        ]
+      ],
+      "expected_index": 5,
+      "expected_upper": 3,
+      "id": "gaussian_index5",
+      "index": 1,
+      "inherited_lower": 1
+    },
+    "input_grid": 3,
+    "intersection_action": [
+      [
+        "3",
+        "-2"
+      ],
+      [
+        "5",
+        "-3"
+      ]
+    ],
+    "intersection_basis": [
+      [
+        "5",
+        "-3"
+      ],
+      [
+        "0",
+        "1"
+      ]
+    ],
+    "intersection_inverse": [
+      [
+        "1/5",
+        "3/5"
+      ],
+      [
+        "0",
+        "1"
+      ]
+    ],
+    "intersection_original_coordinates": [
+      [
+        "3",
+        "-1"
+      ],
+      [
+        "-4",
+        "3"
+      ]
+    ],
+    "lambda_value": 2,
+    "n": 2,
+    "orbits": [
+      {
+        "classes": [
+          0
+        ],
+        "representative": 0
+      },
+      {
+        "classes": [
+          1,
+          2,
+          4,
+          3
+        ],
+        "representative": 1
+      }
+    ],
+    "p": 5,
+    "prime_trial_divisors": [
+      2
+    ],
+    "seconds": 0.0005355831235647202,
+    "syndrome": [
+      1,
+      3
+    ],
+    "syndrome_row_index": 0
+  }
+}

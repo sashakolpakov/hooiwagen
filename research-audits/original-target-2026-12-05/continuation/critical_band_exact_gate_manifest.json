@@ -1,0 +1,9 @@
+{
+  "purpose": "Fixed exact gate verification; not a minimum enumeration or empirical coverage claim.",
+  "frozen_utc": "2026-12-06T05:55:04.537131+00:00",
+  "sha256": {
+    "research-audits/original-target-2026-12-05/continuation/critical_band_exact_gate.py": "e77ead26438510eb2b5f5e5f931c45a50a8bd47f45c0f8843706fa2b97e48206",
+    "experiments/acoustic_first_shell.py": "f9310a7d68e2bcc4da1e839a35716ea696d110446cdef5a534ed6665ecddd0f2",
+    "research-audits/original-target-2026-12-05/continuation/CRITICAL_BAND_EXACT_FOLD_AUDIT.md": "8f7f1ef81d83e76ac2e3f228e86e3bb8907aa6dfc7684e566530542b52413cfd"
+  }
+}

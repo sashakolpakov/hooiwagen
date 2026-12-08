@@ -1,0 +1,22 @@
+{
+  "checker": {
+    "cap_seconds": 60,
+    "exit_code": 0,
+    "launch_or_wait_error": null,
+    "script": "check_independent.py",
+    "seconds": 2.43374679191038,
+    "timed_out": false
+  },
+  "independent_status": "PASS",
+  "malformed_or_missing": null,
+  "panel_seconds": 3.0198655831627548,
+  "producer": {
+    "cap_seconds": 30,
+    "exit_code": 0,
+    "launch_or_wait_error": null,
+    "script": "worker.py",
+    "seconds": 0.577881040982902,
+    "timed_out": false
+  },
+  "status": "PASS"
+}

@@ -1,0 +1,22 @@
+check(ok,msg)=if(!ok,error(msg));
+makefixture(n,b,perm,signs,steps,path)={
+  my(phi='z^n+1,z=Mod('z,phi),K=nfinit(phi),f=1+z-z^2);
+  my(basis=matrix(n,n,i,j,polcoef(K.zk[j],i-1)),J0=matrix(n,n,i,j,if(j<n,i==j+1,-(i==1))));
+  my(jbar=basis^-1*matconcat(vector(n,j,Vecrev(lift(z^(1-j)),n)~))*basis);
+  my(rats=if(n==64,[1087,4481],[127,186812208641]),sites=List(),R=matid(n));
+  for(i=1,2,my(p=rats[i],g=gcd(Mod(1,p)*phi,Mod(1,p)*lift(f)),fac=factormod(g,p));
+    for(j=1,matsize(fac)[1],listput(sites,idealhnf(K,p,Mod(lift(fac[j,1]),phi)))));
+  check(#sites==3 && idealmul(K,sites[1],idealmul(K,sites[2],sites[3]))==idealhnf(K,f),"full golden allocation mismatch");
+  my(B=R,B0=R,m=if(vecsum(b)==1,b,vector(3,i,1-b[i])));
+  for(i=1,3,if(b[i],B=idealmul(K,B,sites[i]));if(m[i],B0=idealmul(K,B0,sites[i])));
+  check(B0!=R && idealadd(K,B0,idealhnf(K,jbar*B0))==R && idealnorm(K,B0)*100^n<123^n,"strict singleton certificate");
+  my(I=idealdiv(K,B,idealhnf(K,jbar*B)),C=basis*I);
+  my(S=matrix(n,n,i,j,signs[j]*(i==perm[j])));
+  for(k=1,#steps,my(o=steps[k]);S[,o[1]]+=o[3]*S[,o[2]]);
+  check(abs(matdet(S))==1,"nonunimodular scramble");C=C*S;
+  my(G=C~*C,J=C^-1*J0*C,word=C^-1*Vecrev(lift(f),n)~);
+  check(denominator(G)==1 && matdet(G)==1 && denominator(J)==1 && J~*G*J==G,"public input verification");
+  check(denominator(word)==1 && (word~*G*word)==3,"failure of private golden witness");
+  write(path,"G=",G,";");write(path,"J=",J,";");
+  print("STRICT ",idealnorm(K,B0)," ",idealnorm(K,B));
+};

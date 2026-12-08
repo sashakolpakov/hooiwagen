@@ -1,0 +1,56 @@
+{
+  "cases": [
+    {
+      "candidate_rows": 8,
+      "case_sha256": "41ddd0d08b719e99977627801349c69958c59e4ecc20609ed0e0bd2ab380fe6c",
+      "checkpoints": 14,
+      "children": 3,
+      "complete_ball_points": 0,
+      "index": 0,
+      "lll_replayed_iterations": 53,
+      "lll_status": "complete",
+      "lower_simplex_points": 10,
+      "minimum": "3",
+      "outcome": "EXACT",
+      "passing_rows": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "projective_points": 4,
+      "recorded_numeric_bits": 434,
+      "status": "PASS",
+      "validated_upper_bound": "3"
+    },
+    {
+      "candidate_rows": 8,
+      "case_sha256": "b589a30006d74169c096eda6958a683ad9940d44989f19aaca98c7c010654f55",
+      "checkpoints": 11,
+      "children": 0,
+      "complete_ball_points": 129,
+      "index": 1,
+      "lll_replayed_iterations": 12,
+      "lll_status": "complete",
+      "lower_simplex_points": 10,
+      "outcome": "UNKNOWN",
+      "passing_rows": [],
+      "projective_points": 4,
+      "recorded_numeric_bits": 9,
+      "status": "PASS",
+      "validated_upper_bound": "1"
+    }
+  ],
+  "corruptions": [
+    "value_module_content",
+    "local_kernel_normalization",
+    "line_intersection"
+  ],
+  "frozen_hashes": 13,
+  "initial_inventory_hashes": 31,
+  "method": "quadratic Gaussian field; diagonal Fock; Smith image; original-Gram LLL replay",
+  "panel_sha256": "81ddb5b6109b6a76d357691f4b6cfd871ab935593fcb21df996d22455260a666",
+  "results_sha256": "660d60f355c0f934f8e41a0e4499f3cdafa8f2f6531c94d1ef4e5679f3239ae0",
+  "seconds": 0.695049291010946,
+  "status": "PASS"
+}

@@ -1,0 +1,24 @@
+{
+  "files": {
+    "research-audits/dyadic-single-row/affine-orbit-diagnostic/holdout-misses/check-v2.py": "cadb2e3d238e9bf17cc3a321b3c72c0ce69eedd313532aea0266e400ac4b977f",
+    "research-audits/dyadic-single-row/affine-orbit-diagnostic/holdout-misses/PROTOCOL.md": "c8bb047048883c23c970f805e0e8c4b407781a1123a2049597a0e879968d95bd",
+    "research-audits/dyadic-single-row/affine-orbit-diagnostic/holdout-misses/check.py": "a32617eafdfec4e8c00994ff3a38b6f08a755da2e14850758245b200ff935adc",
+    "research-audits/dyadic-single-row/affine-orbit-diagnostic/holdout-misses/freeze.json": "625ab45a65a09f524011cc38d6ff1fb7cac5eff8cd0531508d49ee748c3f27a4",
+    "research-audits/dyadic-single-row/affine-orbit-diagnostic/holdout-misses/first-attempt.md": "0f8da8259ed6db4a48ce1c0ee7d5b73c73a9f92f180308d6e09a0c5d84610f7f",
+    "research-audits/dyadic-single-row/affine-orbit-diagnostic/diagnose.py": "40bf763ff4833a4a10c842de218fe3a0586523cba085cfca02487d9e8defba78",
+    "research-audits/dyadic-single-row/affine-orbit-diagnostic/freeze.json": "3101aadc7a51229171cd304e1a0d48f2d11d03d85a178ff7600ea4cc79ac76a9",
+    "research-audits/dyadic-single-row/affine-orbit-holdout/run.py": "db61bc6de6717ea0899e01b3f5b5ac5994a09d89aef7b08bfc8342b8816a4163",
+    "research-audits/dyadic-single-row/affine-orbit-holdout/verify_grades.py": "6ea8e653e401ecec294626a26245156ced1351ac9d71b53ef99cbb450408cbf6",
+    "research-audits/dyadic-single-row/affine-orbit-holdout/frozen.json": "0fa872045a5d9f615bde67d377f8170b3d83b3ce47c5433411781f46f902e56c",
+    "research-audits/dyadic-single-row/affine-orbit-holdout/protocol.md": "e796dab7c3c3884e05548d785d85e04514e6a3cf566eb1a014282204c24b3a0a",
+    "research-audits/original-target-2026-12-05/hermitian-projection/inputs.json": "0c6d644457790dad68c48025b5822617f94ba205332249be3bb830ab2ff169b6",
+    "experiments/ramified_pullback_truth.json": "aadbb81a44a4e78c958686b4a1f12a2bc55a3538652ec4c41b09c6e8d2cd6bb2",
+    "research-audits/dyadic-single-row/affine-orbit-pilot/run.py": "6413cd6561a871d8101385ec836daed2548311fd2a0fe4db8a6cb165a7296fdb",
+    "experiments/deterministic_gram_lll.py": "ddf551f285115e34928e7018e28c46d4b61bdc46565b707d2bf5d4d901ccd89f",
+    "experiments/exact_svp.py": "c5cee8d70aea7c9213aa4e5019510690b0d685c3c0ab2c9af0c2e1967b20890f",
+    "experiments/scalar_schur.py": "934c0f514803288574788061420cefe3ace44acb432cb20e2348973283513ac0",
+    "experiments/sunit_probe.py": "412f12444a3bc9c34c04fea50a6d5ea674d25b46a7dbecd733ade591a3f6b0f2"
+  },
+  "case_seconds": 60,
+  "selector": "0fa872045a5d9f615bde67d377f8170b3d83b3ce47c5433411781f46f902e56c"
+}

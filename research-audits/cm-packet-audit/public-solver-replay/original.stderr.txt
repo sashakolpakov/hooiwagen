@@ -1,0 +1,1 @@
+AUDITED_FILE_OPENS {"local": ["__pycache__/certify.cpython-314.pyc", "__pycache__/complete_frames.cpython-314.pyc", "__pycache__/phase_division.cpython-314.pyc", "__pycache__/verify_frame.cpython-314.pyc", "action.npy.gz", "certify.py", "complete_frames.py", "gram.gp.gz", "phase_division.py", "solve_public.py", "verify_frame.py"], "forbidden": []}

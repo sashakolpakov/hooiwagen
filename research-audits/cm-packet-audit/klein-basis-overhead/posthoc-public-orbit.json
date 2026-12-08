@@ -1,0 +1,32 @@
+{
+  "seconds": 4.674899625126272,
+  "public_action_sha256": "193f19fce40ad77c64d5ada024f1d1b2f40755e11a5bb0e339ab84af657f0b00",
+  "cases": [
+    {
+      "rank": 512,
+      "isotropic": true,
+      "dimension": 1024,
+      "W_is_stable": true,
+      "balanced_candidate": true,
+      "name": "raw",
+      "first_cheapest": 514,
+      "word_energy": 48,
+      "orbit_sha256": "cd6f8f059a8a64cf654062576af2d91f0c6d173f0e837056f980073b85ee9f70",
+      "all_generators_in_native_target": true,
+      "exact_native_equality": true
+    },
+    {
+      "rank": 512,
+      "isotropic": true,
+      "dimension": 1024,
+      "W_is_stable": true,
+      "balanced_candidate": true,
+      "name": "rounded_trial",
+      "first_cheapest": 615,
+      "word_energy": 6,
+      "orbit_sha256": "70f32f81803e5d1fe8076896fef314ecdff2d3d2e054ad318cf7d348a4ff9299",
+      "all_generators_in_native_target": true,
+      "exact_native_equality": true
+    }
+  ]
+}

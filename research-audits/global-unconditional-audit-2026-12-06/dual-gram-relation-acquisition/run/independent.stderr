@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "/Users/sasha/morerumor/research-audits/global-unconditional-audit-2026-12-06/dual-gram-relation-acquisition/check_independent.py", line 888, in <module>
+    raise SystemExit(main())
+                     ~~~~^^
+  File "/Users/sasha/morerumor/research-audits/global-unconditional-audit-2026-12-06/dual-gram-relation-acquisition/check_independent.py", line 864, in main
+    ctx = check_core(case, result)
+  File "/Users/sasha/morerumor/research-audits/global-unconditional-audit-2026-12-06/dual-gram-relation-acquisition/check_independent.py", line 212, in check_core
+    assert r == u.rank(full) == 9
+           ^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

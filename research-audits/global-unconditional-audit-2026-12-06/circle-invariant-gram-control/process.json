@@ -1,0 +1,7 @@
+{
+  "status": "PASS",
+  "returncode": 0,
+  "aggregate_seconds": 1.9622530839405954,
+  "resource_cap_seconds": 30,
+  "algebra_verification_only": true
+}

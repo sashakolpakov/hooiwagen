@@ -1,0 +1,30 @@
+# Integer-state size and physical-word pricing in a homogeneous cycle
+
+Let \(n=2m\ge4\) be dyadic, \(t=2n\), \(h=t^m\), \(Q=t^n+1\), and \(R=\mathbb Z[X]/(X^n+1)\). The cycle writes \(z=(t-X)u\), with local cost \(\phi_h(z_j)=\min_{x+hy=z_j}(x^2+y^2)\) and the negacyclic end condition. Its accepted \(z\)'s are exactly the words with \(z(t)=0\bmod Q\), since \(R/(t-X)=\mathbb Z/Q\). The multiplier \(h\) is already its positive centered representative modulo \(Q\). The numbers \(t,h,Q\) require \(O(n\log n)\) bits. [Periodic coefficient cost](../../../NATIVE_PRIME_PERIODIC_COST.md) · [Oriented orbit bit](PERIODIC_SYMBOLIC_ROUTE.md)
+
+## An exactly priced example with exponentially large optimal states
+
+For any \(z\) of cost at most \(B=n\), take a minimizing physical lift \(z=x+hy\). Then \(f=x+X^m y\) lies in \((t-X)R\) and \(\|f\|\le\sqrt{2n}<t-1\). Every nonzero member of this principal ideal has length at least \(t-1\), by the reverse triangle inequality and the signed-shift isometry. Thus \(x=-X^m y\). Conversely each such pair with \(2q(y)\le n\) gives an affordable word \(z=(h-X^m)y\); this determines \(y\) uniquely. Its exact cost is \(2q(y)\), since any cheaper lift would satisfy the same relation. The whole affordable ball, with its signed scalar action, is therefore identified with the ordinary cubic ball \(q(y)\le\lfloor n/2\rfloor\).
+
+In particular the minimum is two and its entire shell is one orbit, \(y=\pm X^j\). For **every** optimum,
+\[
+ u=\big(t^{m-1}+t^{m-2}X+\cdots+X^{m-1}\big)y,\qquad
+ \|u\|_\infty=t^{m-1}.
+\]
+A scan limited to \(|u_j|<t^{m-1}\) loses all solutions even at cutoff two. The general a priori radius at cutoff two, \(\sqrt{2(1+h^2)}/(t-1)\), is within a constant factor of this necessary value. Enumerating a contiguous interval of carry states has exponential cost here; the optimal carries themselves have sparse descriptions. Binary-cutoff and bit-length bounds on the *number* of states must be accounted for separately from the descriptions of the transitions.
+
+## Exponential boundary rank at cap \(n\), even after fixing the orientation
+
+Consider a physical word in two consecutive halves. On the left choose coefficients \(a_i\in\{0,1\}\), on the right choose \(h b_i\) with \(b_i\in\{0,1\}\). Every pair has total cost \(\mathrm{wt}(a)+\mathrm{wt}(b)\le n\), since the nonzero digits 1 and \(h\) both cost one. Write \(A=\sum_{i<m}t^ia_i,\ C=\sum_{i<m}t^ib_i\). At the place the word evaluates to \(A+t^mhC\equiv A-C\bmod Q\); \(0\le A,C<t^m<Q\) and base-\(t\) digits are unique. Hence eligibility across the cut is precisely \(a=b\).
+
+Restrict both halves to patterns with zeroth bit one and odd weight. There are \(2^{m-2}\) choices. The resulting word has odd constant coefficient one, while the sum of all coefficients is odd since \(h\) is even. Thus \(v_{1-X}(z)=0\) and the dyadic origin mark reads one modulo four for **every** pair. No auxiliary conditioning on the other half is necessary. The oriented physically indexed acceptance matrix is exactly the identity of order \(2^{m-2}\), over any field. A scalar-field matrix-product representation of this predicate with fixed endpoints has cut width at least \(2^{m-2}\); a cyclic trace with a twist and uniform width \(k\) has cut rank at most \(k^2\), hence \(k\ge2^{(m-2)/2}\). Input-dependent entries and position-dependent local kernels are allowed. Group-algebra elements with uncharged coefficient-return access are outside these scalar-field bounds.
+
+This example also separates physical-word rank from pricing the orbit count. The rank lower bound holds at the same cutoff \(n\) where the scalar orbit count reduces to the ordinary cubic ball above, whose cardinality is obtained in polynomial time by the truncated product \((\sum_{|j|\le\sqrt{n/2}} Z^{j^2})^n\). Sum the coefficients through \(\lfloor n/2\rfloor\), subtract the zero word, divide by \(2n\), and take parity. All integers in this finite computation have polynomially many bits. The high boundary rank provides no lower bound for this scalar calculation.
+
+## What reducing the integer carry modulo a period preserves
+
+For arbitrary integer \(t\ge2\), reducing the carry variables modulo \(M\) while retaining the same transitions accepts exactly the physical words with \(z(t)=0\bmod \gcd(M,t^n+1)\). In fact elimination of \(u\) gives the cokernel \(R/((t-X),M)\cong\mathbb Z/\gcd(M,t^n+1)\). Thus the whole physical ball through \(B=n(t-1)^2\), at *any* two-track weight \(h\), can be preserved this way only when \(t^n+1\mid M\). If \(g=\gcd(M,t^n+1)<t^n+1\), write the positive proper divisor \(g\le(t^n+1)/2<t^n\) with \(n\) base-\(t\) digits. The resulting word has cost at most the sum of its squared digits, at most \(B\), and evaluates to \(g\). The smaller period accepts it but the true congruence rejects it. With \(t=2\) this already holds at \(B=n\). The assertion is about lossless membership on actual words; an extraneous word alone does not prove a wrong scalar parity or a different minimum.
+
+The homogeneous-matrix contraction prices powers only when its *matrix dimension*, physical emission model and coefficient-return costs have the prescribed bounds. A constant number of adjacent integers per local transition does not bound the number of states. The rank obstruction uses the displayed cyclic order. Interleaving \(i\) and \(m+i\) puts each equality test on adjacent symbols for the restricted matrix. A state-free calculation for general binary \(t,h\) remains open. [Homogeneous matrix power](../../../NATIVE_TENSOR_CONTRACTION.md#which-long-tensor-powers-can-we-contract-directly) · [General cycle reduction and existing state bound](../../../HOMOGENEOUS_INTEGER_CYCLE.md)
+
+An independent integer enumeration at \(n=4,t=8,h=64\) found 1, 8 and 24 distinct native words at energies 0, 2 and 4. All minimizers had largest carry 8. At \(n=8,t=16,h=65536\), enumeration through two found zero and sixteen minimizers, all with largest carry 4096. Explicit ordered-pair tests of the oriented binary restrictions at \(n=4,8,16\) gave identity matrices of orders 1, 4 and 64. These are classical checks of the examples.

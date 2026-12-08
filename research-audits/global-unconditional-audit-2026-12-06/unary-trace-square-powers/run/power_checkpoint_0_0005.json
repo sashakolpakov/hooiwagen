@@ -1,0 +1,242 @@
+{
+  "authorization_sha256": null,
+  "input_index": 0,
+  "mode": "power",
+  "panel_sha256": "d917b9f69c3a8d0fafcc388acc88101b4ce931484ae626cfd2236d62ebd2549a",
+  "result": {
+    "children": [],
+    "elapsed_seconds": 0.02079304214566946,
+    "incumbent": {
+      "energy": "7",
+      "word": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "lower": 6,
+    "max_recorded_numeric_bits": 182,
+    "original_input": {
+      "action": [
+        [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1"
+        ],
+        [
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "1",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "1",
+          "0"
+        ]
+      ],
+      "cap": 6,
+      "gram": [
+        [
+          "7",
+          "1",
+          "1",
+          "-2",
+          "0",
+          "2",
+          "-1",
+          "-1"
+        ],
+        [
+          "1",
+          "7",
+          "1",
+          "1",
+          "-2",
+          "0",
+          "2",
+          "-1"
+        ],
+        [
+          "1",
+          "1",
+          "7",
+          "1",
+          "1",
+          "-2",
+          "0",
+          "2"
+        ],
+        [
+          "-2",
+          "1",
+          "1",
+          "7",
+          "1",
+          "1",
+          "-2",
+          "0"
+        ],
+        [
+          "0",
+          "-2",
+          "1",
+          "1",
+          "7",
+          "1",
+          "1",
+          "-2"
+        ],
+        [
+          "2",
+          "0",
+          "-2",
+          "1",
+          "1",
+          "7",
+          "1",
+          "1"
+        ],
+        [
+          "-1",
+          "2",
+          "0",
+          "-2",
+          "1",
+          "1",
+          "7",
+          "1"
+        ],
+        [
+          "-1",
+          "-1",
+          "2",
+          "0",
+          "-2",
+          "1",
+          "1",
+          "7"
+        ]
+      ],
+      "id": "unresolved_unary_degree8"
+    },
+    "phase": "powers",
+    "power_rows": [
+      {
+        "index": 0,
+        "max_recorded_numeric_bits": 180,
+        "passing_powers": [],
+        "path": "power_row_0_000.json",
+        "sha256": "83b6554dd344ee283fc18bfef3660ef2f0516d508d57f0e80b7ee62a0db5adf5"
+      },
+      {
+        "index": 1,
+        "max_recorded_numeric_bits": 180,
+        "passing_powers": [],
+        "path": "power_row_0_001.json",
+        "sha256": "ec5f9bc542602bde199ef30436905838722d26ec1d99b6162843c9cb2ececb0e"
+      },
+      {
+        "index": 2,
+        "max_recorded_numeric_bits": 182,
+        "passing_powers": [],
+        "path": "power_row_0_002.json",
+        "sha256": "e9dce4633cb78e40b216e7c98ddc3bfc858984ec2cd68609fc3055130fd741d3"
+      },
+      {
+        "index": 3,
+        "max_recorded_numeric_bits": 182,
+        "passing_powers": [],
+        "path": "power_row_0_003.json",
+        "sha256": "9a4f9eec06000f22721ee95000dbdbefee418dbca5b93d94cbd77130ad31de0b"
+      },
+      {
+        "index": 4,
+        "max_recorded_numeric_bits": 180,
+        "passing_powers": [],
+        "path": "power_row_0_004.json",
+        "sha256": "865580b0f768c58f3e970f5797de7fa7aef6603bb0f6df2af09e4fba0c1b5b8a"
+      }
+    ],
+    "score_tests": 15,
+    "status": "UNKNOWN",
+    "work": {
+      "field_coefficient_products": 896,
+      "field_inversions": 5,
+      "field_multiplications": 110,
+      "power_recurrence_updates": 35,
+      "power_score_tests": 15,
+      "real_field_norms": 15
+    }
+  },
+  "source_case_sha256": "79ad31251b3ac1a3e587b8cd935151651360754acb28a2445ac4cbb6dadaf0f9"
+}

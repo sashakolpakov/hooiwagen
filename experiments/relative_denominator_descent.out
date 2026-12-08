@@ -1,0 +1,10 @@
+n=16 m=2 r=2 p=2 omega=1 contraction_index=2 quotient=2 W=log2(2) c=1 delta=1
+  base_mu=2 base_ties=24 ambient_mu=2 signed_ties=192 outsider_q0_min=8 minimizing_nonzero_cosets=1
+  outsider_energy_lower=8 example_outsider_energy=8
+n=32 m=2 r=2 p=2 omega=1 contraction_index=2 quotient=2 W=log2(2) c=1 delta=1/2
+  base_mu=8 base_ties=24 ambient_mu=8 signed_ties=384 outsider_q0_min=16 minimizing_nonzero_cosets=1
+  outsider_energy_lower=32 example_outsider_energy=94
+n=256 m=2 r=2 p=7681 omega=7146 contraction_index=2 quotient=7681 W=log2(7681) c=1 delta=1
+  base_mu=2 base_ties=24 ambient_mu=2 signed_ties=3072 outsider_q0_min=297920/7681 minimizing_nonzero_cosets=512
+  outsider_energy_lower=297920/7681 example_outsider_energy=1307058/7681
+L=R,n=16,H=3+X+X^-1: W=c=0, q(x)=8, beta(x)=18, delta<=4/9; decline

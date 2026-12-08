@@ -1,0 +1,24 @@
+{
+  "source_results_sha256": "cc32d93b7eaad1c9509a2fd220f433f79fcb139105e33ea34f9fc141b561a624",
+  "source_checker_sha256": "a92b647d87d143e51d6a82f7fbb0ad0ee2026be8ab25ba247b3ce8dfab999af1",
+  "source_freeze_sha256": "40dc841862e47f209898df3cf8af489706d2aeb75f29f6dca3cff9ad1e82a702",
+  "inherited_preprocessing": [
+    {
+      "id": "native-algebraic-anisotropy",
+      "inherited_case_process_seconds": 10.449460916919634
+    },
+    {
+      "id": "dense-chart-transport",
+      "inherited_case_process_seconds": 8.17492241715081
+    },
+    {
+      "id": "archived-dense-n4-q4",
+      "inherited_case_process_seconds": 5.708335292059928
+    },
+    {
+      "id": "isotropic-decline",
+      "inherited_case_process_seconds": 4.29845149978064
+    }
+  ],
+  "construction_seconds": 0.024337208829820156
+}

@@ -1,0 +1,7 @@
+D=64, n=32, H=63, Q=4096, minimum=3970, signed minima=64
+label  shell  positive interior nodes  boundary nodes  normalized multiplier error
+(0, 0)     60                     3125               0  <10^-21
+(0, 1)      2                     3116               0  <10^-21
+(1, 0)      2                     3116               0  <10^-21
+(1, 1)      0                     3096              16  <10^-21
+All 28 monomials through degree six agree exactly on each label.

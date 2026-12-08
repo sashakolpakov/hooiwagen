@@ -1,0 +1,80 @@
+{
+  "artifact_errors": [],
+  "cases": [
+    {
+      "checkpoints": {
+        "power": 10,
+        "readout": 2
+      },
+      "complete": true,
+      "id": "unresolved_unary_degree8",
+      "lower": 6,
+      "passing_rows": 0,
+      "status": "UNKNOWN",
+      "upper": "7"
+    },
+    {
+      "checkpoints": {
+        "power": 34,
+        "readout": 2
+      },
+      "complete": true,
+      "id": "perturbed_nonprincipal_degree32",
+      "lower": 3,
+      "passing_rows": 0,
+      "status": "UNKNOWN",
+      "upper": "9"
+    }
+  ],
+  "controls": {
+    "controls": 4,
+    "maximum_power": 8,
+    "power_tests": 12,
+    "root_control": "both roots +i and -i"
+  },
+  "corruptions": [
+    "wrong_s2_recurrence_coefficient",
+    "wrong_nonunit_ideal_exponent",
+    "missing_root_of_x2_plus_y2"
+  ],
+  "counts": {},
+  "counts_before_corruptions": {
+    "coefficient_contraction_slots": 3564,
+    "coefficient_convolution_products": 8448,
+    "main_rows_checked": 40,
+    "power_score_tests": 132,
+    "square_root_calls": 1
+  },
+  "counts_including_corruptions": {
+    "coefficient_contraction_slots": 4050,
+    "coefficient_convolution_products": 9600,
+    "main_rows_checked": 40,
+    "power_score_tests": 147,
+    "square_root_calls": 2
+  },
+  "freeze_sha256": "026cd184bdacff63068c75a7b4d9cb78f9e3ea84a574dfd14e91d287c04d8c15",
+  "frozen_files_checked": 49,
+  "inherited_costs": {
+    "earlier_source_envelopes": [
+      {
+        "id": "saved-unary-4",
+        "source_case_seconds": 0.24236766691319644
+      },
+      {
+        "id": "saved-unary-6",
+        "source_case_seconds": 1.7623587499838322
+      }
+    ],
+    "prior_constructor_seconds": 0.09719062480144203,
+    "prior_outer_seconds": 35.21082174987532,
+    "prior_prepublication_seconds": 0.10070404084399343
+  },
+  "inventory_files_checked": 112,
+  "panel_sha256": "d917b9f69c3a8d0fafcc388acc88101b4ce931484ae626cfd2236d62ebd2549a",
+  "producer_status": "PASS",
+  "producer_work_counters": "producer instrumentation; direct independent operation counts are separate",
+  "results_sha256": "28c044e271db4af4910d04667d5c0c5c1c4bb26a1080484c14a9dada6f8376b6",
+  "seconds": 10.156324166804552,
+  "status": "PASS",
+  "verified_row_files": 40
+}

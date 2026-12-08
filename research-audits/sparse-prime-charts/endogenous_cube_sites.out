@@ -1,0 +1,10 @@
+n=16 primes=[97, 193] roots=[19, 8] expected_cube_min=1 expected_cube_shell=32
+  cross_mask=0 NA=350475841 ND=1 NC=18721 gates[original,top,child]=[0, 1, 0] physical_min=1853/18721 shell=32 least_denominators=[18721] denominator_ideal_norm_per_orbit=[350475841] same_cube_shell=0
+  cross_mask=1 NA=350475841 ND=9409 NC=193 gates[original,top,child]=[0, 0, 0] physical_min=1853/18721 shell=32 least_denominators=[18721] denominator_ideal_norm_per_orbit=[350475841] same_cube_shell=0
+  cross_mask=2 NA=350475841 ND=37249 NC=97 gates[original,top,child]=[0, 0, 0] physical_min=1853/18721 shell=32 least_denominators=[18721] denominator_ideal_norm_per_orbit=[350475841] same_cube_shell=0
+  cross_mask=3 NA=350475841 ND=350475841 NC=1 gates[original,top,child]=[0, 0, 1] physical_min=1853/18721 shell=32 least_denominators=[18721] denominator_ideal_norm_per_orbit=[350475841] same_cube_shell=0
+n=32 primes=[193, 257] roots=[11, 11] expected_cube_min=1 expected_cube_shell=64
+  cross_mask=0 NA=2460259201 ND=1 NC=49601 gates[original,top,child]=[0, 1, 0] physical_min=22027/49601 shell=64 least_denominators=[49601] denominator_ideal_norm_per_orbit=[2460259201] same_cube_shell=0
+  cross_mask=1 NA=2460259201 ND=37249 NC=257 gates[original,top,child]=[0, 1, 0] physical_min=36275/49601 shell=128 least_denominators=[49601] denominator_ideal_norm_per_orbit=[2460259201, 2460259201] same_cube_shell=0
+  cross_mask=2 NA=2460259201 ND=66049 NC=193 gates[original,top,child]=[0, 0, 1] physical_min=32987/49601 shell=64 least_denominators=[49601] denominator_ideal_norm_per_orbit=[2460259201] same_cube_shell=0
+  cross_mask=3 NA=2460259201 ND=2460259201 NC=1 gates[original,top,child]=[0, 0, 1] physical_min=34269/49601 shell=64 least_denominators=[49601] denominator_ideal_norm_per_orbit=[2460259201] same_cube_shell=0

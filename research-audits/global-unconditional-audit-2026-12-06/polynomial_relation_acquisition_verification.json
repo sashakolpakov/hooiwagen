@@ -1,0 +1,108 @@
+{
+  "verification": "PASS",
+  "scope": "Read-only source/artifact audit and new exact saved-Gram diagnostic; no producer, solver, or frozen checker execution.",
+  "frozen_hashes": {
+    "original_acquisition": {
+      "PROTOCOL.md": "63c0a8c126dd36548bb0f05027c1b83d327cb344e2bd6eefab19fb2df3edf04e",
+      "PROPOSAL.md": "83767bad0757034b2eac8cd40bff63d11d04e02b3b5404d8536ef25ee0bf7bd6",
+      "build_panel.py": "968cf3400a2bf2cf6051d114090ff2955458431f77e88a0bb6fdfba17a22c259",
+      "arithmetic.py": "61a19673a237ad2b9080724909f5c912653fed945fd248270b5082dc13ea43dc",
+      "solver.py": "3f5fba72157b75d4c899b1d57ef8434db96b9c88d498dd4f34e98dc2623146f7",
+      "family_selector.py": "12f0389a3f13a950feab32b2c36b8efe2942b2457e570a00b99cd10b20b63e11",
+      "case_worker.py": "beb71e92051b5e822ec20c7a6857a4927a2a57a980f2122c940ae8794532b8ce",
+      "run_panel.py": "ec2b6fc5c1a7df7a38bb2697a7f4b8ab14cfed2bd726b7f38ac5416781c533e9",
+      "run_once.py": "e3a1eecbefd44cafe708459d266260be50830357ecc8aef3b9179714c9b1fbb2",
+      "freeze.py": "e47eb28b71bb371c8b0723e368f91294e93b1343ae3a64a14ce9b5f5d3a1d3ad",
+      "check_independent.py": "5c5f3ddcdfcdedb299574554840a97be53f35323ec828f3c606b804253f377b2",
+      "panel.json": "7f36db3d5ab2a3f62e4f6c6e117bdb723b69c30ce78b495f735a8b86975fcd5c",
+      "provenance.json": "8a754fc9c4cea493818b09bf963aecd68f46b3d2d61e20efe82598ae4ed1ae79",
+      "../slope-family-selector/solver.py": "c9afd9cc09312dbbf068ab085e598506d22623efa98b5fa03b4bca387c43b8f3",
+      "../slope-family-selector/check_independent.py": "664b2f9ed3de59c75006c1c45cbc041dafd2852e2ad2e0ece1b63f9a635ce542"
+    },
+    "verifier_v2": {
+      "VERIFIER_V2.md": "9e149bd9d0a37807abfb11934aa144408ca83486d18aa677306d731c7a962d2a",
+      "check_independent_v2.py": "1e4bae6a68cf4fcb14b813ef87cc959b2253d1092e86c778bbd3a51be7e2545f",
+      "check_independent.py": "5c5f3ddcdfcdedb299574554840a97be53f35323ec828f3c606b804253f377b2",
+      "run/results.json": "76ba08757aa767280a250f306ecc48c3b4e44367ca7cb0884a92b0c228a42811",
+      "freeze.json": "63299ca5efa01ac0be99094197c7ab48b6204e1843519c64e9f789103097712e"
+    },
+    "preceding_selector": {
+      "PROTOCOL.md": "1b8e34fe72b6c61ee5d0a205cbf35735954e764086436376c849de3b6f23ff9d",
+      "build_panel.py": "9b8df16a6861cafad586390c0ed66d5d93ed7e0c1568c7b96f644191bb549132",
+      "solver.py": "c9afd9cc09312dbbf068ab085e598506d22623efa98b5fa03b4bca387c43b8f3",
+      "run_worker.py": "cae6d4fb08c67fe7a6d8b868999a1e2b4a66713847d51149fcd5af9a50b4c69f",
+      "run_once.py": "e3251c98611c66ca947c6ec148f416589d551423cd24614557df9940a9cef337",
+      "freeze.py": "aaf83bccb2af6c4dddf1a58dc1997d3a2550ad81f2693da96d86ea4931729b10",
+      "check_independent.py": "664b2f9ed3de59c75006c1c45cbc041dafd2852e2ad2e0ece1b63f9a635ce542",
+      "panel.json": "a140920564d8e2824e23b42dda9e2dd41d4e7f3d16e15e9165967105f07b59b1",
+      "provenance.json": "d6f67e92a63bf92b10032cc3ada94a858decaa88a81a6d77f916a9384d130ca3"
+    }
+  },
+  "corrected_checker_result_sha256": "e2678ce44deb0a372a638a85c572904e2ebd97b21be7b3f40ea23974da76edc5",
+  "original_failure_preserved": true,
+  "verifier_difference": "Fraction conversion and distinct output path only",
+  "gram_schmidt_floor_proof": "In the verified integral basis, take the last nonzero integer coordinate z_j; its GS summand is d_j*z_j^2 >= min_i d_i.",
+  "fixed_bank_diagnostics": [
+    {
+      "id": "native-algebraic-anisotropy",
+      "minimum_gs_squared": "5444517870735015415561567671497967796225/28948022309329048855892746252171976963317496166410141009864396001978282409984",
+      "cap_power": 4,
+      "cap_scaled_gs_floor": "5444517870735015415561567671497967796225/28948022309329048855892746252171976963317496166410141009864396001978282409984",
+      "no_strict_certificate_in_fixed_integer_bank": false
+    },
+    {
+      "id": "dense-chart-transport",
+      "minimum_gs_squared": "1",
+      "cap_power": 4,
+      "cap_scaled_gs_floor": "1",
+      "no_strict_certificate_in_fixed_integer_bank": true
+    },
+    {
+      "id": "archived-dense-n4-q4",
+      "minimum_gs_squared": "49/4096",
+      "cap_power": 4,
+      "cap_scaled_gs_floor": "30625/4096",
+      "no_strict_certificate_in_fixed_integer_bank": true
+    },
+    {
+      "id": "isotropic-decline",
+      "minimum_gs_squared": "1",
+      "cap_power": 4,
+      "cap_scaled_gs_floor": "256",
+      "no_strict_certificate_in_fixed_integer_bank": true
+    }
+  ],
+  "ast_sources_checked": [
+    "dual-gram-relation-acquisition/arithmetic.py",
+    "dual-gram-relation-acquisition/build_panel.py",
+    "dual-gram-relation-acquisition/case_worker.py",
+    "dual-gram-relation-acquisition/check_independent.py",
+    "dual-gram-relation-acquisition/check_independent_v2.py",
+    "dual-gram-relation-acquisition/family_selector.py",
+    "dual-gram-relation-acquisition/freeze.py",
+    "dual-gram-relation-acquisition/run_once.py",
+    "dual-gram-relation-acquisition/run_panel.py",
+    "dual-gram-relation-acquisition/solver.py",
+    "verify_polynomial_relation_acquisition.py"
+  ],
+  "current_document_snapshots": {
+    "README.md": "62fe8604bd2f74c9588cfe4e1dfb99a9ff65d94088efdf7d88dc3f230c76dae9",
+    "SOCRATIC_DISCUSSION.md": "06622ec7abee11ca2ea975549186796791263bac4eb30ae6d9e8419fe661412c",
+    "USEFUL_TRICKS_LEDGER.md": "a47da1d9116cd5ad9e4dd63bee5093b02c76d40d78a591b3a045ec9e6be68317",
+    "POLYNOMIAL_RELATION_ACQUISITION_CONTINUATION.md": "a18d616432cfff4938cda58beb490c6ee4557d904b17727283907f8c05b25734",
+    "ZERO_LOCK_POLYNOMIAL_LATTICE_ACQUISITION.md": "4fd6558cc73420d1c8a19622d21b32b70ae0150c401edf93226dc62195523975",
+    "HOMOGENEOUS_PRODUCT_REFERENCE_ACQUISITION.md": "d2c9c519437c85443a8d9e9a3b615c8632b801e551aedecdfe68bbe31630f2fd",
+    "SHARED_T_PRODUCT_REFERENCE_ACQUISITION.md": "dd11bc7cc797efccf9d2b24e66763b53cad8c4b2e221711376d1e6bdce343f47",
+    "NORM_MATRIX_RIGIDITY_AND_LINE_READOUT.md": "a7707068ee4b8190d58d96195b73c048d647f513a669ee802b50c19bc21ed95c",
+    "RELATIVE_NORM_POLYNOMIAL_LATTICE_ACQUISITION.md": "7605c80de297ff32bfa8848dc610d7eca4d880d2ff0e79965d402f35c07b7b6d",
+    "dual-gram-relation-acquisition/INDEPENDENT_REVIEW.md": "1d3c3b6f88bab6f9e5e2239997e366bbcef3e22c3fa4d7eb663d35f836029989",
+    "dual-gram-relation-acquisition/PRE_EXECUTION_MATHEMATICAL_REVIEW.md": "b9fc0b228a4a6ab7466cbab90463947c164eca1f6f7d07ef173eecd6ecf5a668",
+    "dual-gram-relation-acquisition/PROPOSAL.md": "83767bad0757034b2eac8cd40bff63d11d04e02b3b5404d8536ef25ee0bf7bd6",
+    "dual-gram-relation-acquisition/PROTOCOL.md": "63c0a8c126dd36548bb0f05027c1b83d327cb344e2bd6eefab19fb2df3edf04e",
+    "dual-gram-relation-acquisition/README.md": "edba895473ae2311387ae19ac11b5f73013f046283f3a0553f779021320a7431",
+    "dual-gram-relation-acquisition/VERIFIER_V2.md": "9e149bd9d0a37807abfb11934aa144408ca83486d18aa677306d731c7a962d2a"
+  },
+  "local_document_links_checked": 133,
+  "source_sha256": "92f80a2b499bf8b86dba3e7960f10d7308b089fa9be14c1da853a57d3437db0e",
+  "seconds": 1.039879749994725
+}

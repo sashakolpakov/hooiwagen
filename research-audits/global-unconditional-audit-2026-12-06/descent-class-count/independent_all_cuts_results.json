@@ -1,0 +1,74 @@
+{
+  "source_sha256": "aba9de8c24263735d0b5e34f03e1878f3bcf35f2a2dcde5232b70c25cb5f408c",
+  "independent_class_number_replay_sha256": "ea0748814e3d68534956ea76e3f5c7223ba5eddd9ae16e75003fb7309eaf1736",
+  "method": "Rational ratios and repeated doubling; source class numbers independently recomputed in the preceding replay.",
+  "records": [
+    {
+      "n": 8,
+      "relative_class_number_quotient_exact": true,
+      "any_proper_first_cut_power_of_two_saving": 0
+    },
+    {
+      "n": 16,
+      "relative_class_number_quotient_exact": true,
+      "any_proper_first_cut_power_of_two_saving": 0
+    },
+    {
+      "n": 32,
+      "relative_class_number_quotient_exact": true,
+      "any_proper_first_cut_power_of_two_saving": 0,
+      "chain_to_degree_at_most_16_power_of_two_saving": 0
+    },
+    {
+      "n": 64,
+      "relative_class_number_quotient_exact": true,
+      "any_proper_first_cut_power_of_two_saving": 0,
+      "chain_to_degree_at_most_16_power_of_two_saving": 0
+    },
+    {
+      "n": 128,
+      "relative_class_number_quotient_exact": true,
+      "any_proper_first_cut_power_of_two_saving": 0,
+      "chain_to_degree_at_most_16_power_of_two_saving": 0
+    },
+    {
+      "n": 256,
+      "relative_class_number_quotient_exact": true,
+      "any_proper_first_cut_power_of_two_saving": 0,
+      "chain_to_degree_at_most_16_power_of_two_saving": 0
+    },
+    {
+      "n": 512,
+      "relative_class_number_quotient_exact": true,
+      "any_proper_first_cut_power_of_two_saving": 43,
+      "chain_to_degree_at_most_16_power_of_two_saving": 0
+    },
+    {
+      "n": 1024,
+      "relative_class_number_quotient_exact": true,
+      "any_proper_first_cut_power_of_two_saving": 216,
+      "chain_to_degree_at_most_16_power_of_two_saving": 187
+    },
+    {
+      "n": 2048,
+      "relative_class_number_quotient_exact": true,
+      "any_proper_first_cut_power_of_two_saving": 689,
+      "chain_to_degree_at_most_16_power_of_two_saving": 879
+    },
+    {
+      "n": 4096,
+      "relative_class_number_quotient_exact": true,
+      "any_proper_first_cut_power_of_two_saving": 1891,
+      "chain_to_degree_at_most_16_power_of_two_saving": 2772
+    }
+  ],
+  "all_independent_arithmetic_checks_passed": true,
+  "frozen_source_hashes_match_current": {
+    "research-audits/global-unconditional-audit-2026-12-06/descent-class-count/ALL_CUTS_PROTOCOL.md": true,
+    "research-audits/global-unconditional-audit-2026-12-06/descent-class-count/all_cuts.py": true,
+    "research-audits/global-unconditional-audit-2026-12-06/descent-class-count/results.json": true,
+    "SLOPE_IDEAL_DESCENT.md": true,
+    "research-audits/dyadic-single-row/RELATIVE_DENOMINATOR_DESCENT.md": true,
+    "research-audits/global-unconditional-audit-2026-12-06/RELATIVE_DESCENT_CHAIN_COVERAGE.md": true
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "purpose": "Retrospective fixture inputs; the frozen supplier used only its Gram.",
+  "make_mark_file_sha256": "6fdfd388f4b5ed071fd14c3b52b6abafe7489acdf6aab7ca547f31bc73b1c1ac",
+  "cases": [
+    {
+      "seed": 20261206512401,
+      "public_gram_sha256": "e20ebb95cfdd77a97caf24e46e4754aec2af597f0030ba5fe3067cae8e371425",
+      "path": "data/20261206512401.public-J.npy.gz",
+      "uncompressed_npy_sha256": "5d3341eb0a8890b9762e9b2f0aff56100c0169237f3b4c74f92c9fddb5f7ea03",
+      "gzip_sha256": "78855f9b14affefedc903711e349082b4985f263d28c436dc073ccf6bbdf7d90",
+      "file_bytes": 589242,
+      "mod3_npy_sha256": "778c4bc270d6852e2d38605f4e2610ed2c2e06364ca3e6edf6e60d42f84c888c",
+      "previous_mod3_byte_equal": null,
+      "int64_g_isometry_exact": true,
+      "reverse_similarity_to_standard_blocks": true,
+      "J_power_512_is_minus_I": true,
+      "seconds": 5.90143416589126
+    },
+    {
+      "seed": 20261206512402,
+      "public_gram_sha256": "5b9dec0fc623d004cd492692e9482906c18b561b0d50b5e87d422fc676dc63c5",
+      "path": "data/20261206512402.public-J.npy.gz",
+      "uncompressed_npy_sha256": "e427e8f59550d5625b98ed69cdf1def0313029a856a6465ef186bfe67813959d",
+      "gzip_sha256": "aea2a2aa041fc9a2f01eaef3c507413af9a2bf95334a1c649be3057f196ba03c",
+      "file_bytes": 591443,
+      "mod3_npy_sha256": "fab06ef019d2c176d97705fba4682d44eb12a3d3364d1208f645bf3268c356b9",
+      "previous_mod3_byte_equal": true,
+      "int64_g_isometry_exact": true,
+      "reverse_similarity_to_standard_blocks": true,
+      "J_power_512_is_minus_I": true,
+      "seconds": 6.225656874943525
+    },
+    {
+      "seed": 20261206512403,
+      "public_gram_sha256": "3ead54f8e0c84590175f93ed59cfa69ea178fe13d01dffc83807d6f75b1c60cb",
+      "path": "data/20261206512403.public-J.npy.gz",
+      "uncompressed_npy_sha256": "2369080316ed053ea805e5d601d64a695c01c9a8a067c8f3c275078c9167f6cf",
+      "gzip_sha256": "d7408a8f96321539730c52e411c535da9f338189384c88e94a416dab8f21f74f",
+      "file_bytes": 592646,
+      "mod3_npy_sha256": "682a91e95235c14567d1b3b2429c12db2bd5df00ac0129c6edc0ff6400342eb0",
+      "previous_mod3_byte_equal": true,
+      "int64_g_isometry_exact": true,
+      "reverse_similarity_to_standard_blocks": true,
+      "J_power_512_is_minus_I": true,
+      "seconds": 6.343080416787416
+    }
+  ]
+}

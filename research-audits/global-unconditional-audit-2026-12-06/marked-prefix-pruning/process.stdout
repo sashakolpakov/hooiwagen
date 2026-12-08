@@ -1,0 +1,19 @@
+{"start_fixture": "ordinary-prefix-modulus"}
+{"finished_fixture": "ordinary-prefix-modulus", "setup": "PASS", "modes": ["complete", "complete", "complete", "complete"]}
+{"start_fixture": "even-minimum-six"}
+{"finished_fixture": "even-minimum-six", "setup": "PASS", "modes": ["incomplete", "incomplete", "incomplete", "incomplete"]}
+{"start_fixture": "norm97-primitive"}
+{"finished_fixture": "norm97-primitive", "setup": "PASS", "modes": ["complete", "complete", "complete", "complete"]}
+{"start_fixture": "norm97-large-shear"}
+{"finished_fixture": "norm97-large-shear", "setup": "PASS", "modes": ["complete", "complete", "complete", "complete"]}
+{"start_fixture": "norm97-large-scale"}
+{"finished_fixture": "norm97-large-scale", "setup": "PASS", "modes": ["complete", "complete", "complete", "complete"]}
+{"start_fixture": "unitary-I193"}
+{"finished_fixture": "unitary-I193", "setup": "PASS", "modes": ["complete", "complete", "incomplete", "incomplete"]}
+{"start_fixture": "dense-n8-q16"}
+{"finished_fixture": "dense-n8-q16", "setup": "PASS", "modes": ["complete", "complete", "complete", "complete"]}
+{"start_fixture": "tiny-marked-11-4"}
+{"finished_fixture": "tiny-marked-11-4", "setup": "PASS", "modes": ["complete", "complete", "complete", "complete"]}
+{"start_fixture": "tiny-marked-101-11"}
+{"finished_fixture": "tiny-marked-101-11", "setup": "PASS", "modes": ["complete", "complete", "complete", "complete"]}
+{"status": "finished", "seconds": 39.48875583289191, "cases": 9, "budget_checks": 36, "verification": "PASS"}

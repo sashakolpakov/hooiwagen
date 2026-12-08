@@ -1,0 +1,8 @@
+{
+  "status": "PASS",
+  "returncode": 0,
+  "elapsed_seconds": 2.9351530419662595,
+  "hard_cap_seconds": 30,
+  "includes_startup_and_independent_check": true,
+  "excludes_fixture_construction_and_freezing": true
+}

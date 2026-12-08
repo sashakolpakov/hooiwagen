@@ -1,0 +1,4 @@
+degree 8, axis incumbent 111, radii [2, 2, 2, 2, 2, 2, 2, 2]
+tested pin sets 45, first passing set (0, 2, 4), exact cuts 134
+physical minimum 109, returned word (-1, -1, -1, -1, -1, 0, 1, 1)
+exhaustive words including zero 390625, signed minimum ties 32

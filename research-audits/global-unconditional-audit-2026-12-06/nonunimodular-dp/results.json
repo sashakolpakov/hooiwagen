@@ -1,0 +1,398 @@
+{
+  "cap": 5,
+  "cases": [
+    {
+      "a": 5,
+      "b": 10,
+      "complete_ball_vector_count": 11,
+      "cosets": [
+        {
+          "D": 1,
+          "character_order": 1,
+          "fiber_size": 10,
+          "k0": 0,
+          "maximum_layer_states": 19,
+          "smaller_b_over_D_insufficient": false,
+          "theta": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            2
+          ],
+          "zero_cost_coordinate_choices": [
+            [
+              0
+            ],
+            [
+              0
+            ]
+          ]
+        },
+        {
+          "D": 5,
+          "character_order": 5,
+          "fiber_size": 2,
+          "k0": 1,
+          "maximum_layer_states": 15,
+          "smaller_b_over_D_insufficient": false,
+          "theta": [
+            0,
+            1,
+            0,
+            0,
+            1,
+            0
+          ],
+          "zero_cost_coordinate_choices": [
+            [
+              0
+            ],
+            [
+              0
+            ]
+          ]
+        },
+        {
+          "D": 5,
+          "character_order": 5,
+          "fiber_size": 2,
+          "k0": 1,
+          "maximum_layer_states": 15,
+          "smaller_b_over_D_insufficient": false,
+          "theta": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            1
+          ],
+          "zero_cost_coordinate_choices": [
+            [
+              0
+            ],
+            [
+              0
+            ]
+          ]
+        },
+        {
+          "D": 5,
+          "character_order": 5,
+          "fiber_size": 2,
+          "k0": 1,
+          "maximum_layer_states": 15,
+          "smaller_b_over_D_insufficient": false,
+          "theta": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            1
+          ],
+          "zero_cost_coordinate_choices": [
+            [
+              0
+            ],
+            [
+              0
+            ]
+          ]
+        },
+        {
+          "D": 5,
+          "character_order": 5,
+          "fiber_size": 2,
+          "k0": 1,
+          "maximum_layer_states": 15,
+          "smaller_b_over_D_insufficient": false,
+          "theta": [
+            0,
+            1,
+            0,
+            0,
+            1,
+            0
+          ],
+          "zero_cost_coordinate_choices": [
+            [
+              0
+            ],
+            [
+              0
+            ]
+          ]
+        }
+      ],
+      "denominator_class_count": 5,
+      "intersection_residue_checks": 100,
+      "name": "odd_index_nonunimodular",
+      "prefix_character_checks": 102,
+      "status": "PASS",
+      "theta": [
+        1,
+        2,
+        0,
+        0,
+        4,
+        4
+      ]
+    },
+    {
+      "a": 2,
+      "b": 4,
+      "complete_ball_vector_count": 71,
+      "cosets": [
+        {
+          "D": 1,
+          "character_order": 1,
+          "fiber_size": 4,
+          "k0": 0,
+          "maximum_layer_states": 11,
+          "smaller_b_over_D_insufficient": false,
+          "theta": [
+            1,
+            0,
+            12,
+            0,
+            8,
+            0
+          ],
+          "zero_cost_coordinate_choices": [
+            [
+              0
+            ],
+            [
+              0
+            ],
+            [
+              0
+            ],
+            [
+              0
+            ]
+          ]
+        },
+        {
+          "D": 2,
+          "character_order": 1,
+          "fiber_size": 4,
+          "k0": 2,
+          "maximum_layer_states": 12,
+          "smaller_b_over_D_insufficient": true,
+          "theta": [
+            0,
+            6,
+            0,
+            8,
+            0,
+            36
+          ],
+          "zero_cost_coordinate_choices": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ]
+          ]
+        }
+      ],
+      "denominator_class_count": 2,
+      "intersection_residue_checks": 256,
+      "name": "even_index_half_centers",
+      "prefix_character_checks": 70,
+      "status": "PASS",
+      "theta": [
+        1,
+        6,
+        12,
+        8,
+        8,
+        36
+      ]
+    }
+  ],
+  "fixtures": [
+    {
+      "a": 5,
+      "b": 10,
+      "denominator": 5,
+      "denominator_representatives": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          4,
+          0
+        ]
+      ],
+      "integer_quotient_representatives": [
+        [
+          0,
+          0
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          14,
+          0
+        ],
+        [
+          21,
+          0
+        ],
+        [
+          28,
+          0
+        ],
+        [
+          35,
+          0
+        ],
+        [
+          42,
+          0
+        ],
+        [
+          49,
+          0
+        ],
+        [
+          56,
+          0
+        ],
+        [
+          63,
+          0
+        ]
+      ],
+      "name": "odd_index_nonunimodular",
+      "numerator": [
+        [
+          6,
+          -4
+        ],
+        [
+          8,
+          3
+        ]
+      ],
+      "syndrome_row": [
+        3,
+        4
+      ]
+    },
+    {
+      "a": 2,
+      "b": 4,
+      "denominator": 2,
+      "denominator_representatives": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "integer_quotient_representatives": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          3,
+          0,
+          0,
+          0
+        ]
+      ],
+      "name": "even_index_half_centers",
+      "numerator": [
+        [
+          1,
+          1,
+          1,
+          2
+        ],
+        [
+          1,
+          -1,
+          1,
+          -2
+        ],
+        [
+          1,
+          1,
+          -1,
+          -2
+        ],
+        [
+          1,
+          -1,
+          -1,
+          2
+        ]
+      ],
+      "syndrome_row": [
+        1,
+        -1,
+        -1,
+        1
+      ]
+    }
+  ],
+  "sha256": {
+    "PROTOCOL.md": "d93f0f640e0f8a6a0d6b9b5b61c178a52efb2b9e28ef2ddc29947fdbb9b46af4",
+    "check.py": "8fd0590e42578bba0510ba6b3c09cf57a7eba8d632b8d07fd11a2014629b12a8"
+  },
+  "status": "PASS"
+}

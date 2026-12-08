@@ -1,0 +1,10 @@
+{
+  "frozen_at_utc": "2026-12-06T22:45:06.250785+00:00",
+  "sha256": {
+    "research-audits/global-unconditional-audit-2026-12-06/unitary-index-coverage/PROTOCOL.md": "493c90ce91539b2a8190d8bbc30752d92cd3dfae06d15beced8a7fdbf8d1dd01",
+    "research-audits/global-unconditional-audit-2026-12-06/unitary-index-coverage/check.py": "ce762b7b60c76a32d3823f8739b766156ff3cef9ded26acf955d407ca8710669",
+    "research-audits/global-unconditional-audit-2026-12-06/descent-class-count/results.json": "8669de161bce7fcbef9ada036461a1ccd9039be49fb67949f44ffa465c5f120c",
+    "IDEAL_CLASS_MINIMUM.md": "7bf83c9ba0fca786d06214ecec1cfdf8b31831e5bcfe0a5617c8b52b8d003a2e",
+    "SLOPE_IDEAL_DESCENT.md": "1fb98e5b10b387a4e091886ee6fee62639dcc41b261538bc52dbb51b5b5a3b22"
+  }
+}

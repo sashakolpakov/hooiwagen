@@ -1,0 +1,8 @@
+{
+  "returncode": 0,
+  "timeout": false,
+  "stdout": "{\"status\": \"PASS\", \"seconds\": 0.6280059160199016, \"search\": [{\"power\": 1, \"count\": 0, \"rank\": 0}, {\"power\": 2, \"count\": 4, \"rank\": 2}]}\n",
+  "stderr": "",
+  "wall_seconds": 1.049776750151068,
+  "frozen_hashes_unchanged": true
+}

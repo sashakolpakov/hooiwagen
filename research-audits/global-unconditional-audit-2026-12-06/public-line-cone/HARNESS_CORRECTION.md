@@ -1,0 +1,3 @@
+# Representation-only harness correction
+
+The first frozen run reached the post-selector ideal-equality check on both degree32 cases, then raised SymPy DMDomainError. The recovered basis has exact integer-valued entries but a QQ matrix domain. The corrected harness converts those already verified integer entries with applyfunc(int) before HNF. Solver code and all arithmetic algorithms, parameters and caps remain unchanged. Retain original results.json and freeze.json. Rerun only the two affected degree32 cases, saving v2_results.json and v2_freeze.json; the five completed gate declines are not rerun. This correction does not imply the inner search completed.

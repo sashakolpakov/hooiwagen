@@ -1,0 +1,21 @@
+{
+  "exit_code": 0,
+  "stdout": "degree=32 real_degree=16 p=193 r=94 actual_ideal_basis_det=1\nphysical_real_coordinate_denominator=386 raw_tensor_denominator=148996 fixed_scale=148996\nraw_columns=528 diagonal=32 polarized=496 ambient_rows=48 rank=48\nmembership_before_O_F_closure=1 membership_after_O_F_closure=1 HNF_rounds=2\ninitial_to_final_index=65536 integral_target_coordinates=[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]\ntarget_upper_entries=[1,0,1] trace_cost=2 principal_minors=[1,1,1]\n",
+  "stderr": "",
+  "timed_out": false,
+  "wall_seconds": 0.249061,
+  "wall_limit_seconds": 60,
+  "command": [
+    "/opt/homebrew/bin/gp",
+    "-q",
+    "-f",
+    "-s",
+    "128000000",
+    "check.gp"
+  ],
+  "source_hashes": {
+    "PROTOCOL.md": "68398ed1687b924663c743e8d8d5522626c0a6bc8020748df901a574ee7c61f6",
+    "check.gp": "0544073e491b61003b8dcf4ca20cac24d8e5258681a73d6b31601179d46620c9",
+    "freeze.sha256": "6f0d5aae1dce68960d727be9dda9058eeaf87f55bafcbc9222f7cd5376ec803a"
+  }
+}

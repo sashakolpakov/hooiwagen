@@ -1,0 +1,5035 @@
+{
+  "cases": 98,
+  "all_checks": "PASS",
+  "records": [
+    {
+      "bits": 1,
+      "target": "-1/3",
+      "signed": false,
+      "status": "refuted",
+      "rows": 2,
+      "degree_bound": 2,
+      "numerator_bits": 2,
+      "denominator_bits": 1,
+      "certificate_sha256": "d178a4b0486ce176aa0c5046ba776a7d448295d9260ad8fc442e953711a6df36",
+      "certificate": [
+        {
+          "row": [
+            "c",
+            1,
+            0
+          ],
+          "coefficient": "3"
+        },
+        {
+          "row": [
+            "e",
+            0
+          ],
+          "coefficient": "-3"
+        }
+      ],
+      "exhaustive_truth": "PASS",
+      "seconds": 0.00016633421182632446
+    },
+    {
+      "bits": 1,
+      "target": "-1/3",
+      "signed": true,
+      "status": "refuted",
+      "rows": 3,
+      "degree_bound": 4,
+      "numerator_bits": 4,
+      "denominator_bits": 2,
+      "certificate_sha256": "89934e7f66919066caef1208ae3196fb8f354b3cbd55a31e571de8d740c0cbeb",
+      "certificate": [
+        {
+          "row": [
+            "c",
+            1,
+            2
+          ],
+          "coefficient": "3"
+        },
+        {
+          "row": [
+            "e",
+            0
+          ],
+          "coefficient": "-3"
+        },
+        {
+          "row": [
+            "e",
+            3
+          ],
+          "coefficient": "9/2"
+        }
+      ],
+      "exhaustive_truth": "PASS",
+      "seconds": 0.00013749999925494194
+    },
+    {
+      "bits": 1,
+      "target": "1/3",
+      "signed": false,
+      "status": "refuted",
+      "rows": 2,
+      "degree_bound": 2,
+      "numerator_bits": 4,
+      "denominator_bits": 2,
+      "certificate_sha256": "bb72ba3393398077b49e3dde123c431b53ccd80055b65b8b44ca5353bf990de7",
+      "certificate": [
+        {
+          "row": [
+            "e",
+            0
+          ],
+          "coefficient": "3"
+        },
+        {
+          "row": [
+            "e",
+            1
+          ],
+          "coefficient": "-9/2"
+        }
+      ],
+      "exhaustive_truth": "PASS",
+      "seconds": 6.66249543428421e-05
+    },
+    {
+      "bits": 1,
+      "target": "1/3",
+      "signed": true,
+      "status": "refuted",
+      "rows": 4,
+      "degree_bound": 4,
+      "numerator_bits": 4,
+      "denominator_bits": 2,
+      "certificate_sha256": "56d9bd143d8d7bc0af8268a5667c1ba8c1d88fb4557def884da49da017f8cc51",
+      "certificate": [
+        {
+          "row": [
+            "c",
+            3,
+            0
+          ],
+          "coefficient": "3"
+        },
+        {
+          "row": [
+            "e",
+            0
+          ],
+          "coefficient": "3"
+        },
+        {
+          "row": [
+            "e",
+            1
+          ],
+          "coefficient": "-9/2"
+        },
+        {
+          "row": [
+            "e",
+            3
+          ],
+          "coefficient": "9/2"
+        }
+      ],
+      "exhaustive_truth": "PASS",
+      "seconds": 0.00011224998161196709
+    },
+    {
+      "bits": 1,
+      "target": "1/2",
+      "signed": false,
+      "status": "refuted",
+      "rows": 2,
+      "degree_bound": 2,
+      "numerator_bits": 3,
+      "denominator_bits": 1,
+      "certificate_sha256": "e5bd6c33f3685ab4e1da845d388fa147a3e495e5155a222bf141165f8d17aac9",
+      "certificate": [
+        {
+          "row": [
+            "e",
+            0
+          ],
+          "coefficient": "2"
+        },
+        {
+          "row": [
+            "e",
+            1
+          ],
+          "coefficient": "-4"
+        }
+      ],
+      "exhaustive_truth": "PASS",
+      "seconds": 5.333288572728634e-05
+    },
+    {
+      "bits": 1,
+      "target": "1/2",
+      "signed": true,
+      "status": "refuted",
+      "rows": 4,
+      "degree_bound": 4,
+      "numerator_bits": 3,
+      "denominator_bits": 1,
+      "certificate_sha256": "533ecfbfd1175567edad7c061728412007373b2601504ede044e971e69ba56a0",
+      "certificate": [
+        {
+          "row": [
+            "c",
+            3,
+            0
+          ],
+          "coefficient": "2"
+        },
+        {
+          "row": [
+            "e",
+            0
+          ],
+          "coefficient": "2"
+        },
+        {
+          "row": [
+            "e",
+            1
+          ],
+          "coefficient": "-4"
+        },
+        {
+          "row": [
+            "e",
+            3
+          ],
+          "coefficient": "4"
+        }
+      ],
+      "exhaustive_truth": "PASS",
+      "seconds": 0.0001016249880194664
+    },
+    {
+      "bits": 1,
+      "target": "1/3",
+      "signed": false,
+      "status": "refuted",
+      "rows": 2,
+      "degree_bound": 2,
+      "numerator_bits": 4,
+      "denominator_bits": 2,
+      "certificate_sha256": "bb72ba3393398077b49e3dde123c431b53ccd80055b65b8b44ca5353bf990de7",
+      "certificate": [
+        {
+          "row": [
+            "e",
+            0
+          ],
+          "coefficient": "3"
+        },
+        {
+          "row": [
+            "e",
+            1
+          ],
+          "coefficient": "-9/2"
+        }
+      ],
+      "exhaustive_truth": "PASS",
+      "seconds": 5.124998278915882e-05
+    },
+    {
+      "bits": 1,
+      "target": "1/3",
+      "signed": true,
+      "status": "refuted",
+      "rows": 4,
+      "degree_bound": 4,
+      "numerator_bits": 4,
+      "denominator_bits": 2,
+      "certificate_sha256": "56d9bd143d8d7bc0af8268a5667c1ba8c1d88fb4557def884da49da017f8cc51",
+      "certificate": [
+        {
+          "row": [
+            "c",
+            3,
+            0
+          ],
+          "coefficient": "3"
+        },
+        {
+          "row": [
+            "e",
+            0
+          ],
+          "coefficient": "3"
+        },
+        {
+          "row": [
+            "e",
+            1
+          ],
+          "coefficient": "-9/2"
+        },
+        {
+          "row": [
+            "e",
+            3
+          ],
+          "coefficient": "9/2"
+        }
+      ],
+      "exhaustive_truth": "PASS",
+      "seconds": 0.00010187504813075066
+    },
+    {
+      "bits": 1,
+      "target": "4/3",
+      "signed": false,
+      "status": "refuted",
+      "rows": 2,
+      "degree_bound": 2,
+      "numerator_bits": 2,
+      "denominator_bits": 1,
+      "certificate_sha256": "5e3e7715ff171a179d433a111b5bb9f697a23134e634571dcb4fffedfbe54601",
+      "certificate": [
+        {
+          "row": [
+            "c",
+            0,
+            1
+          ],
+          "coefficient": "3"
+        },
+        {
+          "row": [
+            "e",
+            0
+          ],
+          "coefficient": "3"
+        }
+      ],
+      "exhaustive_truth": "PASS",
+      "seconds": 4.441593773663044e-05
+    },
+    {
+      "bits": 1,
+      "target": "4/3",
+      "signed": true,
+      "status": "refuted",
+      "rows": 4,
+      "degree_bound": 4,
+      "numerator_bits": 4,
+      "denominator_bits": 3,
+      "certificate_sha256": "86f2f7d7308313db50e0361f7220269c4853b140dfb8df12ff066ac5d827bedd",
+      "certificate": [
+        {
+          "row": [
+            "c",
+            0,
+            3
+          ],
+          "coefficient": "3"
+        },
+        {
+          "row": [
+            "c",
+            3,
+            0
+          ],
+          "coefficient": "3/4"
+        },
+        {
+          "row": [
+            "e",
+            0
+          ],
+          "coefficient": "3"
+        },
+        {
+          "row": [
+            "e",
+            2
+          ],
+          "coefficient": "-9/4"
+        }
+      ],
+      "exhaustive_truth": "PASS",
+      "seconds": 9.620795026421547e-05
+    },
+    {
+      "bits": 1,
+      "target": "0",
+      "signed": false,
+      "status": "feasible",
+      "exhaustive_truth": "PASS",
+      "seconds": 1.1415919288992882e-05
+    },
+    {
+      "bits": 1,
+      "target": "0",
+      "signed": true,
+      "status": "feasible",
+      "exhaustive_truth": "PASS",
+      "seconds": 9.499955922365189e-06
+    },
+    {
+      "bits": 1,
+      "target": "1",
+      "signed": false,
+      "status": "feasible",
+      "exhaustive_truth": "PASS",
+      "seconds": 7.041962817311287e-06
+    },
+    {
+      "bits": 1,
+      "target": "1",
+      "signed": true,
+      "status": "feasible",
+      "exhaustive_truth": "PASS",
+      "seconds": 7.082941010594368e-06
+    },
+    {
+      "bits": 2,
+      "target": "-1/3",
+      "signed": false,
+      "status": "refuted",
+      "rows": 3,
+      "degree_bound": 2,
+      "numerator_bits": 3,
+      "denominator_bits": 1,
+      "certificate_sha256": "3b0c913119cfae8df963f65c15c79d0af7d431cf0753375b9018aa007b068103",
+      "certificate": [
+        {
+          "row": [
+            "c",
+            1,
+            0
+          ],
+          "coefficient": "3"
+        },
+        {
+          "row": [
+            "c",
+            2,
+            0
+          ],
+          "coefficient": "6"
+        },
+        {
+          "row": [
+            "e",
+            0
+          ],
+          "coefficient": "-3"
+        }
+      ],
+      "exhaustive_truth": "PASS",
+      "seconds": 5.4416945204138756e-05
+    },
+    {
+      "bits": 2,
+      "target": "-1/3",
+      "signed": true,
+      "status": "refuted",
+      "rows": 6,
+      "degree_bound": 4,
+      "numerator_bits": 6,
+      "denominator_bits": 3,
+      "certificate_sha256": "edae1a4c6b91545e796194f009ef94a5728596754e5c5a04ce3facf232a5b135",
+      "certificate": [
+        {
+          "row": [
+            "c",
+            1,
+            4
+          ],
+          "coefficient": "3"
+        },
+        {
+          "row": [
+            "c",
+            2,
+            4
+          ],
+          "coefficient": "6"
+        },
+        {
+          "row": [
+            "c",
+            7,
+            0
+          ],
+          "coefficient": "63/5"
+        },
+        {
+          "row": [
+            "e",
+            0
+          ],
+          "coefficient": "-3"
+        },
+        {
+          "row": [
+            "e",
+            5
+          ],
+          "coefficient": "9/2"
+        },
+        {
+          "row": [
+            "e",
+            6
+          ],
+          "coefficient": "18/5"
+        }
+      ],
+      "exhaustive_truth": "PASS",
+      "seconds": 0.00018924986943602562
+    },
+    {
+      "bits": 2,
+      "target": "1/3",
+      "signed": false,
+      "status": "refuted",
+      "rows": 4,
+      "degree_bound": 2,
+      "numerator_bits": 6,
+      "denominator_bits": 3,
+      "certificate_sha256": "088808d61c2b70fc0021d104c28b7669ca3b52810140ac1ed8f5126a21b3772d",
+      "certificate": [
+        {
+          "row": [
+            "c",
+            3,
+            0
+          ],
+          "coefficient": "63/5"
+        },
+        {
+          "row": [
+            "e",
+            0
+          ],
+          "coefficient": "3"
+        },
+        {
+          "row": [
+            "e",
+            1
+          ],
+          "coefficient": "-9/2"
+        },
+        {
+          "row": [
+            "e",
+            2
+          ],
+          "coefficient": "-18/5"
+        }
+      ],
+      "exhaustive_truth": "PASS",
+      "seconds": 0.00010845810174942017
+    },
+    {
+      "bits": 2,
+      "target": "1/3",
+      "signed": true,
+      "status": "refuted",
+      "rows": 8,
+      "degree_bound": 4,
+      "numerator_bits": 6,
+      "denominator_bits": 3,
+      "certificate_sha256": "5035f6472ed4761674e50a250a1e626b1e1cbec1e9abe2548fc1591903d44ee4",
+      "certificate": [
+        {
+          "row": [
+            "c",
+            3,
+            4
+          ],
+          "coefficient": "63/5"
+        },
+        {
+          "row": [
+            "c",
+            5,
+            0
+          ],
+          "coefficient": "3"
+        },
+        {
+          "row": [
+            "c",
+            6,
+            0
+          ],
+          "coefficient": "6"
+        },
+        {
+          "row": [
+            "e",
+            0
+          ],
+          "coefficient": "3"
+        },
+        {
+          "row": [
+            "e",
+            1
+          ],
+          "coefficient": "-9/2"
+        },
+        {
+          "row": [
+            "e",
+            2
+          ],
+          "coefficient": "-18/5"
+        },
+        {
+          "row": [
+            "e",
+            5
+          ],
+          "coefficient": "9/2"
+        },
+        {
+          "row": [
+            "e",
+            6
+          ],
+          "coefficient": "18/5"
+        }
+      ],
+      "exhaustive_truth": "PASS",
+      "seconds": 0.0002138749696314335
+    },
+    {
+      "bits": 2,
+      "target": "3/2",
+      "signed": false,
+      "status": "refuted",
+      "rows": 4,
+      "degree_bound": 2,
+      "numerator_bits": 3,
+      "denominator_bits": 1,
+      "certificate_sha256": "8b95a02428aa8a4dd5a22fdbb122475c3576bd4b57ed57801ea20b593a6fdc52",
+      "certificate": [
+        {
+          "row": [
+            "c",
+            0,
+            3
+          ],
+          "coefficient": "2"
+        },
+        {
+          "row": [
+            "c",
+            3,
+            0
+          ],
+          "coefficient": "2"
+        },
+        {
+          "row": [
+            "e",
+            0
+          ],
+          "coefficient": "2"
+        },
+        {
+          "row": [
+            "e",
+            2
+          ],
+          "coefficient": "-4"
+        }
+      ],
+      "exhaustive_truth": "PASS",
+      "seconds": 9.074993431568146e-05
+    },
+    {
+      "bits": 2,
+      "target": "3/2",
+      "signed": true,
+      "status": "refuted",
+      "rows": 8,
+      "degree_bound": 4,
+      "numerator_bits": 3,
+      "denominator_bits": 2,
+      "certificate_sha256": "7adf38be5da28a81e04efab29a3f715ea92832231c573856c2547935859d9f5d",
+      "certificate": [
+        {
+          "row": [
+            "c",
+            0,
+            7
+          ],
+          "coefficient": "2"
+        },
+        {
+          "row": [
+            "c",
+            3,
+            4
+          ],
+          "coefficient": "2"
+        },
+        {
+          "row": [
+            "c",
+            5,
+            0
+          ],
+          "coefficient": "2/3"
+        },
+        {
+          "row": [
+            "c",
+            6,
+            0
+          ],
+          "coefficient": "4/3"
+        },
+        {
+          "row": [
+            "e",
+            0
+          ],
+          "coefficient": "2"
+        },
+        {
+          "row": [
+            "e",
+            2
+          ],
+          "coefficient": "-4"
+        },
+        {
+          "row": [
+            "e",
+            4
+          ],
+          "coefficient": "-4/3"
+        },
+        {
+          "row": [
+            "e",
+            6
+          ],
+          "coefficient": "4"
+        }
+      ],
+      "exhaustive_truth": "PASS",
+      "seconds": 0.0001998748630285263
+    },
+    {
+      "bits": 2,
+      "target": "4/3",
+      "signed": false,
+      "status": "refuted",
+      "rows": 4,
+      "degree_bound": 2,
+      "numerator_bits": 4,
+      "denominator_bits": 2,
+      "certificate_sha256": "678d9619c308793333551cb1b28d4f8fbe9804a050dbe03ec38768bcbaebc420",
+      "certificate": [
+        {
+          "row": [
+            "c",
+            0,
+            3
+          ],
+          "coefficient": "3"
+        },
+        {
+          "row": [
+            "c",
+            3,
+            0
+          ],
+          "coefficient": "3/2"
+        },
+        {
+          "row": [
+            "e",
+            0
+          ],
+          "coefficient": "3"
+        },
+        {
+          "row": [
+            "e",
+            2
+          ],
+          "coefficient": "-9/2"
+        }
+      ],
+      "exhaustive_truth": "PASS",
+      "seconds": 9.004189632833004e-05
+    },
+    {
+      "bits": 2,
+      "target": "4/3",
+      "signed": true,
+      "status": "refuted",
+      "rows": 8,
+      "degree_bound": 4,
+      "numerator_bits": 4,
+      "denominator_bits": 3,
+      "certificate_sha256": "7d20c02196d62485dbdbc1e1ea33c17adfbec5f8b231481eca2fe26fa33f9086",
+      "certificate": [
+        {
+          "row": [
+            "c",
+            0,
+            7
+          ],
+          "coefficient": "3"
+        },
+        {
+          "row": [
+            "c",
+            3,
+            4
+          ],
+          "coefficient": "3/2"
+        },
+        {
+          "row": [
+            "c",
+            5,
+            0
+          ],
+          "coefficient": "3/4"
+        },
+        {
+          "row": [
+            "c",
+            6,
+            0
+          ],
+          "coefficient": "3/2"
+        },
+        {
+          "row": [
+            "e",
+            0
+          ],
+          "coefficient": "3"
+        },
+        {
+          "row": [
+            "e",
+            2
+          ],
+          "coefficient": "-9/2"
+        },
+        {
+          "row": [
+            "e",
+            4
+          ],
+          "coefficient": "-9/4"
+        },
+        {
+          "row": [
+            "e",
+            6
+          ],
+          "coefficient": "9/2"
+        }
+      ],
+      "exhaustive_truth": "PASS",
+      "seconds": 0.00020224996842443943
+    },
+    {
+      "bits": 2,
+      "target": "10/3",
+      "signed": false,
+      "status": "refuted",
+      "rows": 3,
+      "degree_bound": 2,
+      "numerator_bits": 3,
+      "denominator_bits": 1,
+      "certificate_sha256": "4ecea0687882ad2e96a246996d460064767a135b25df6c90825a53c22258ac7f",
+      "certificate": [
+        {
+          "row": [
+            "c",
+            0,
+            1
+          ],
+          "coefficient": "3"
+        },
+        {
+          "row": [
+            "c",
+            0,
+            2
+          ],
+          "coefficient": "6"
+        },
+        {
+          "row": [
+            "e",
+            0
+          ],
+          "coefficient": "3"
+        }
+      ],
+      "exhaustive_truth": "PASS",
+      "seconds": 6.241700612008572e-05
+    },
+    {
+      "bits": 2,
+      "target": "10/3",
+      "signed": true,
+      "status": "refuted",
+      "rows": 6,
+      "degree_bound": 4,
+      "numerator_bits": 5,
+      "denominator_bits": 4,
+      "certificate_sha256": "9d094dadc42c9e6936758cab653ab4a0fa6f3336e804ef3a7eceda1a93f9a94d",
+      "certificate": [
+        {
+          "row": [
+            "c",
+            0,
+            5
+          ],
+          "coefficient": "3"
+        },
+        {
+          "row": [
+            "c",
+            0,
+            6
+          ],
+          "coefficient": "6"
+        },
+        {
+          "row": [
+            "c",
+            5,
+            0
+          ],
+          "coefficient": "3/10"
+        },
+        {
+          "row": [
+            "c",
+            6,
+            0
+          ],
+          "coefficient": "3/5"
+        },
+        {
+          "row": [
+            "e",
+            0
+          ],
+          "coefficient": "3"
+        },
+        {
+          "row": [
+            "e",
+            4
+          ],
+          "coefficient": "-27/10"
+        }
+      ],
+      "exhaustive_truth": "PASS",
+      "seconds": 0.00015050009824335575
+    },
+    {
+      "bits": 2,
+      "target": "0",
+      "signed": false,
+      "status": "feasible",
+      "exhaustive_truth": "PASS",
+      "seconds": 8.292030543088913e-06
+    },
+    {
+      "bits": 2,
+      "target": "0",
+      "signed": true,
+      "status": "feasible",
+      "exhaustive_truth": "PASS",
+      "seconds": 8.499948307871819e-06
+    },
+    {
+      "bits": 2,
+      "target": "3",
+      "signed": false,
+      "status": "feasible",
+      "exhaustive_truth": "PASS",
+      "seconds": 7.500173524022102e-06
+    },
+    {
+      "bits": 2,
+      "target": "3",
+      "signed": true,
+      "status": "feasible",
+      "exhaustive_truth": "PASS",
+      "seconds": 7.541151717305183e-06
+    },
+    {
+      "bits": 4,
+      "target": "-1/3",
+      "signed": false,
+      "status": "refuted",
+      "rows": 5,
+      "degree_bound": 2,
+      "numerator_bits": 5,
+      "denominator_bits": 1,
+      "certificate_sha256": "bf59c6dc37cfc56e4a72299fb72bd1893c634437e23868014ba6af47d95a8b76",
+      "certificate": [
+        {
+          "row": [
+            "c",
+            1,
+            0
+          ],
+          "coefficient": "3"
+        },
+        {
+          "row": [
+            "c",
+            2,
+            0
+          ],
+          "coefficient": "6"
+        },
+        {
+          "row": [
+            "c",
+            4,
+            0
+          ],
+          "coefficient": "12"
+        },
+        {
+          "row": [
+            "c",
+            8,
+            0
+          ],
+          "coefficient": "24"
+        },
+        {
+          "row": [
+            "e",
+            0
+          ],
+          "coefficient": "-3"
+        }
+      ],
+      "exhaustive_truth": "PASS",
+      "seconds": 8.770800195634365e-05
+    },
+    {
+      "bits": 4,
+      "target": "-1/3",
+      "signed": true,
+      "status": "refuted",
+      "rows": 15,
+      "degree_bound": 4,
+      "numerator_bits": 14,
+      "denominator_bits": 8,
+      "certificate_sha256": "b0b0fbbe4ec2281d55c20e51382e0ca9bbc0fe79f993dc66cb218a931f2ea3ab",
+      "certificate": [
+        {
+          "row": [
+            "c",
+            1,
+            16
+          ],
+          "coefficient": "3"
+        },
+        {
+          "row": [
+            "c",
+            2,
+            16
+          ],
+          "coefficient": "6"
+        },
+        {
+          "row": [
+            "c",
+            4,
+            16
+          ],
+          "coefficient": "12"
+        },
+        {
+          "row": [
+            "c",
+            8,
+            16
+          ],
+          "coefficient": "24"
+        },
+        {
+          "row": [
+            "c",
+            19,
+            0
+          ],
+          "coefficient": "63/5"
+        },
+        {
+          "row": [
+            "c",
+            21,
+            0
+          ],
+          "coefficient": "234/11"
+        },
+        {
+          "row": [
+            "c",
+            22,
+            0
+          ],
+          "coefficient": "1152/55"
+        },
+        {
+          "row": [
+            "c",
+            25,
+            0
+          ],
+          "coefficient": "900/23"
+        },
+        {
+          "row": [
+            "c",
+            26,
+            0
+          ],
+          "coefficient": "4032/115"
+        },
+        {
+          "row": [
+            "c",
+            28,
+            0
+          ],
+          "coefficient": "9792/253"
+        },
+        {
+          "row": [
+            "e",
+            0
+          ],
+          "coefficient": "-3"
+        },
+        {
+          "row": [
+            "e",
+            17
+          ],
+          "coefficient": "9/2"
+        },
+        {
+          "row": [
+            "e",
+            18
+          ],
+          "coefficient": "18/5"
+        },
+        {
+          "row": [
+            "e",
+            20
+          ],
+          "coefficient": "36/11"
+        },
+        {
+          "row": [
+            "e",
+            24
+          ],
+          "coefficient": "72/23"
+        }
+      ],
+      "exhaustive_truth": "PASS",
+      "seconds": 0.00047312513925135136
+    },
+    {
+      "bits": 4,
+      "target": "1/3",
+      "signed": false,
+      "status": "refuted",
+      "rows": 11,
+      "degree_bound": 2,
+      "numerator_bits": 14,
+      "denominator_bits": 8,
+      "certificate_sha256": "4369fef3252d9b09b3b2440e3b50edf111e18dfd971412edc2430cb59347cf5a",
+      "certificate": [
+        {
+          "row": [
+            "c",
+            3,
+            0
+          ],
+          "coefficient": "63/5"
+        },
+        {
+          "row": [
+            "c",
+            5,
+            0
+          ],
+          "coefficient": "234/11"
+        },
+        {
+          "row": [
+            "c",
+            6,
+            0
+          ],
+          "coefficient": "1152/55"
+        },
+        {
+          "row": [
+            "c",
+            9,
+            0
+          ],
+          "coefficient": "900/23"
+        },
+        {
+          "row": [
+            "c",
+            10,
+            0
+          ],
+          "coefficient": "4032/115"
+        },
+        {
+          "row": [
+            "c",
+            12,
+            0
+          ],
+          "coefficient": "9792/253"
+        },
+        {
+          "row": [
+            "e",
+            0
+          ],
+          "coefficient": "3"
+        },
+        {
+          "row": [
+            "e",
+            1
+          ],
+          "coefficient": "-9/2"
+        },
+        {
+          "row": [
+            "e",
+            2
+          ],
+          "coefficient": "-18/5"
+        },
+        {
+          "row": [
+            "e",
+            4
+          ],
+          "coefficient": "-36/11"
+        },
+        {
+          "row": [
+            "e",
+            8
+          ],
+          "coefficient": "-72/23"
+        }
+      ],
+      "exhaustive_truth": "PASS",
+      "seconds": 0.0005249581299722195
+    },
+    {
+      "bits": 4,
+      "target": "1/3",
+      "signed": true,
+      "status": "refuted",
+      "rows": 19,
+      "degree_bound": 4,
+      "numerator_bits": 14,
+      "denominator_bits": 8,
+      "certificate_sha256": "454fad42f4a7c8488f0db47f3e4b95056af07abc0dab72a143c4eea0ca554987",
+      "certificate": [
+        {
+          "row": [
+            "c",
+            3,
+            16
+          ],
+          "coefficient": "63/5"
+        },
+        {
+          "row": [
+            "c",
+            5,
+            16
+          ],
+          "coefficient": "234/11"
+        },
+        {
+          "row": [
+            "c",
+            6,
+            16
+          ],
+          "coefficient": "1152/55"
+        },
+        {
+          "row": [
+            "c",
+            9,
+            16
+          ],
+          "coefficient": "900/23"
+        },
+        {
+          "row": [
+            "c",
+            10,
+            16
+          ],
+          "coefficient": "4032/115"
+        },
+        {
+          "row": [
+            "c",
+            12,
+            16
+          ],
+          "coefficient": "9792/253"
+        },
+        {
+          "row": [
+            "c",
+            17,
+            0
+          ],
+          "coefficient": "3"
+        },
+        {
+          "row": [
+            "c",
+            18,
+            0
+          ],
+          "coefficient": "6"
+        },
+        {
+          "row": [
+            "c",
+            20,
+            0
+          ],
+          "coefficient": "12"
+        },
+        {
+          "row": [
+            "c",
+            24,
+            0
+          ],
+          "coefficient": "24"
+        },
+        {
+          "row": [
+            "e",
+            0
+          ],
+          "coefficient": "3"
+        },
+        {
+          "row": [
+            "e",
+            1
+          ],
+          "coefficient": "-9/2"
+        },
+        {
+          "row": [
+            "e",
+            2
+          ],
+          "coefficient": "-18/5"
+        },
+        {
+          "row": [
+            "e",
+            4
+          ],
+          "coefficient": "-36/11"
+        },
+        {
+          "row": [
+            "e",
+            8
+          ],
+          "coefficient": "-72/23"
+        },
+        {
+          "row": [
+            "e",
+            17
+          ],
+          "coefficient": "9/2"
+        },
+        {
+          "row": [
+            "e",
+            18
+          ],
+          "coefficient": "18/5"
+        },
+        {
+          "row": [
+            "e",
+            20
+          ],
+          "coefficient": "36/11"
+        },
+        {
+          "row": [
+            "e",
+            24
+          ],
+          "coefficient": "72/23"
+        }
+      ],
+      "exhaustive_truth": "PASS",
+      "seconds": 0.0006014169193804264
+    },
+    {
+      "bits": 4,
+      "target": "15/2",
+      "signed": false,
+      "status": "refuted",
+      "rows": 8,
+      "degree_bound": 2,
+      "numerator_bits": 4,
+      "denominator_bits": 1,
+      "certificate_sha256": "9f7d714688bc3a81042db63de1c19048166a97662cb4518ea023fe6e79d0f7e7",
+      "certificate": [
+        {
+          "row": [
+            "c",
+            0,
+            9
+          ],
+          "coefficient": "2"
+        },
+        {
+          "row": [
+            "c",
+            0,
+            10
+          ],
+          "coefficient": "4"
+        },
+        {
+          "row": [
+            "c",
+            0,
+            12
+          ],
+          "coefficient": "8"
+        },
+        {
+          "row": [
+            "c",
+            9,
+            0
+          ],
+          "coefficient": "2"
+        },
+        {
+          "row": [
+            "c",
+            10,
+            0
+          ],
+          "coefficient": "4"
+        },
+        {
+          "row": [
+            "c",
+            12,
+            0
+          ],
+          "coefficient": "8"
+        },
+        {
+          "row": [
+            "e",
+            0
+          ],
+          "coefficient": "2"
+        },
+        {
+          "row": [
+            "e",
+            8
+          ],
+          "coefficient": "-4"
+        }
+      ],
+      "exhaustive_truth": "PASS",
+      "seconds": 0.00018458417616784573
+    },
+    {
+      "bits": 4,
+      "target": "15/2",
+      "signed": true,
+      "status": "refuted",
+      "rows": 14,
+      "degree_bound": 4,
+      "numerator_bits": 5,
+      "denominator_bits": 4,
+      "certificate_sha256": "1cedae4b52359f6f78878c770baba9bce404e278708e5e56f4e5ce8e240774c7",
+      "certificate": [
+        {
+          "row": [
+            "c",
+            0,
+            25
+          ],
+          "coefficient": "2"
+        },
+        {
+          "row": [
+            "c",
+            0,
+            26
+          ],
+          "coefficient": "4"
+        },
+        {
+          "row": [
+            "c",
+            0,
+            28
+          ],
+          "coefficient": "8"
+        },
+        {
+          "row": [
+            "c",
+            9,
+            16
+          ],
+          "coefficient": "2"
+        },
+        {
+          "row": [
+            "c",
+            10,
+            16
+          ],
+          "coefficient": "4"
+        },
+        {
+          "row": [
+            "c",
+            12,
+            16
+          ],
+          "coefficient": "8"
+        },
+        {
+          "row": [
+            "c",
+            17,
+            0
+          ],
+          "coefficient": "2/15"
+        },
+        {
+          "row": [
+            "c",
+            18,
+            0
+          ],
+          "coefficient": "4/15"
+        },
+        {
+          "row": [
+            "c",
+            20,
+            0
+          ],
+          "coefficient": "8/15"
+        },
+        {
+          "row": [
+            "c",
+            24,
+            0
+          ],
+          "coefficient": "16/15"
+        },
+        {
+          "row": [
+            "e",
+            0
+          ],
+          "coefficient": "2"
+        },
+        {
+          "row": [
+            "e",
+            8
+          ],
+          "coefficient": "-4"
+        },
+        {
+          "row": [
+            "e",
+            16
+          ],
+          "coefficient": "-28/15"
+        },
+        {
+          "row": [
+            "e",
+            24
+          ],
+          "coefficient": "4"
+        }
+      ],
+      "exhaustive_truth": "PASS",
+      "seconds": 0.00038941693492233753
+    },
+    {
+      "bits": 4,
+      "target": "16/3",
+      "signed": false,
+      "status": "refuted",
+      "rows": 11,
+      "degree_bound": 2,
+      "numerator_bits": 10,
+      "denominator_bits": 3,
+      "certificate_sha256": "28d76b0226a529ce339386b424d6facb5df83a019c9f2c964080ffb524c41b4b",
+      "certificate": [
+        {
+          "row": [
+            "c",
+            0,
+            3
+          ],
+          "coefficient": "3"
+        },
+        {
+          "row": [
+            "c",
+            0,
+            5
+          ],
+          "coefficient": "18/7"
+        },
+        {
+          "row": [
+            "c",
+            0,
+            6
+          ],
+          "coefficient": "162/7"
+        },
+        {
+          "row": [
+            "c",
+            3,
+            0
+          ],
+          "coefficient": "3/2"
+        },
+        {
+          "row": [
+            "c",
+            9,
+            0
+          ],
+          "coefficient": "117/7"
+        },
+        {
+          "row": [
+            "c",
+            10,
+            0
+          ],
+          "coefficient": "486/7"
+        },
+        {
+          "row": [
+            "c",
+            12,
+            0
+          ],
+          "coefficient": "612/7"
+        },
+        {
+          "row": [
+            "e",
+            0
+          ],
+          "coefficient": "39/7"
+        },
+        {
+          "row": [
+            "e",
+            2
+          ],
+          "coefficient": "-9/2"
+        },
+        {
+          "row": [
+            "e",
+            4
+          ],
+          "coefficient": "-18/7"
+        },
+        {
+          "row": [
+            "e",
+            8
+          ],
+          "coefficient": "-117/7"
+        }
+      ],
+      "exhaustive_truth": "PASS",
+      "seconds": 0.00031233392655849457
+    },
+    {
+      "bits": 4,
+      "target": "16/3",
+      "signed": true,
+      "status": "refuted",
+      "rows": 19,
+      "degree_bound": 4,
+      "numerator_bits": 10,
+      "denominator_bits": 7,
+      "certificate_sha256": "a4cbfe48f6328e3f4c2cc1f99fc2dddbf76c4b75ca13f0955dc0f85281155e5d",
+      "certificate": [
+        {
+          "row": [
+            "c",
+            0,
+            19
+          ],
+          "coefficient": "3"
+        },
+        {
+          "row": [
+            "c",
+            0,
+            21
+          ],
+          "coefficient": "18/7"
+        },
+        {
+          "row": [
+            "c",
+            0,
+            22
+          ],
+          "coefficient": "162/7"
+        },
+        {
+          "row": [
+            "c",
+            3,
+            16
+          ],
+          "coefficient": "3/2"
+        },
+        {
+          "row": [
+            "c",
+            9,
+            16
+          ],
+          "coefficient": "117/7"
+        },
+        {
+          "row": [
+            "c",
+            10,
+            16
+          ],
+          "coefficient": "486/7"
+        },
+        {
+          "row": [
+            "c",
+            12,
+            16
+          ],
+          "coefficient": "612/7"
+        },
+        {
+          "row": [
+            "c",
+            17,
+            0
+          ],
+          "coefficient": "3/16"
+        },
+        {
+          "row": [
+            "c",
+            18,
+            0
+          ],
+          "coefficient": "3/8"
+        },
+        {
+          "row": [
+            "c",
+            20,
+            0
+          ],
+          "coefficient": "3/4"
+        },
+        {
+          "row": [
+            "c",
+            24,
+            0
+          ],
+          "coefficient": "3/2"
+        },
+        {
+          "row": [
+            "e",
+            0
+          ],
+          "coefficient": "39/7"
+        },
+        {
+          "row": [
+            "e",
+            2
+          ],
+          "coefficient": "-9/2"
+        },
+        {
+          "row": [
+            "e",
+            4
+          ],
+          "coefficient": "-18/7"
+        },
+        {
+          "row": [
+            "e",
+            8
+          ],
+          "coefficient": "-117/7"
+        },
+        {
+          "row": [
+            "e",
+            16
+          ],
+          "coefficient": "-603/112"
+        },
+        {
+          "row": [
+            "e",
+            18
+          ],
+          "coefficient": "9/2"
+        },
+        {
+          "row": [
+            "e",
+            20
+          ],
+          "coefficient": "18/7"
+        },
+        {
+          "row": [
+            "e",
+            24
+          ],
+          "coefficient": "117/7"
+        }
+      ],
+      "exhaustive_truth": "PASS",
+      "seconds": 0.0006360828410834074
+    },
+    {
+      "bits": 4,
+      "target": "46/3",
+      "signed": false,
+      "status": "refuted",
+      "rows": 5,
+      "degree_bound": 2,
+      "numerator_bits": 5,
+      "denominator_bits": 1,
+      "certificate_sha256": "b9b48629bccd79f65190b476939b23eb60736a6cabd40de6edf76459246e8e63",
+      "certificate": [
+        {
+          "row": [
+            "c",
+            0,
+            1
+          ],
+          "coefficient": "3"
+        },
+        {
+          "row": [
+            "c",
+            0,
+            2
+          ],
+          "coefficient": "6"
+        },
+        {
+          "row": [
+            "c",
+            0,
+            4
+          ],
+          "coefficient": "12"
+        },
+        {
+          "row": [
+            "c",
+            0,
+            8
+          ],
+          "coefficient": "24"
+        },
+        {
+          "row": [
+            "e",
+            0
+          ],
+          "coefficient": "3"
+        }
+      ],
+      "exhaustive_truth": "PASS",
+      "seconds": 0.00010808301158249378
+    },
+    {
+      "bits": 4,
+      "target": "46/3",
+      "signed": true,
+      "status": "refuted",
+      "rows": 10,
+      "degree_bound": 4,
+      "numerator_bits": 8,
+      "denominator_bits": 6,
+      "certificate_sha256": "81739ab5d8f4ddcce5bb729e5b5d9d4806ed0bffbce657a467ae52c2fdf4b127",
+      "certificate": [
+        {
+          "row": [
+            "c",
+            0,
+            17
+          ],
+          "coefficient": "3"
+        },
+        {
+          "row": [
+            "c",
+            0,
+            18
+          ],
+          "coefficient": "6"
+        },
+        {
+          "row": [
+            "c",
+            0,
+            20
+          ],
+          "coefficient": "12"
+        },
+        {
+          "row": [
+            "c",
+            0,
+            24
+          ],
+          "coefficient": "24"
+        },
+        {
+          "row": [
+            "c",
+            17,
+            0
+          ],
+          "coefficient": "3/46"
+        },
+        {
+          "row": [
+            "c",
+            18,
+            0
+          ],
+          "coefficient": "3/23"
+        },
+        {
+          "row": [
+            "c",
+            20,
+            0
+          ],
+          "coefficient": "6/23"
+        },
+        {
+          "row": [
+            "c",
+            24,
+            0
+          ],
+          "coefficient": "12/23"
+        },
+        {
+          "row": [
+            "e",
+            0
+          ],
+          "coefficient": "3"
+        },
+        {
+          "row": [
+            "e",
+            16
+          ],
+          "coefficient": "-135/46"
+        }
+      ],
+      "exhaustive_truth": "PASS",
+      "seconds": 0.00024987501092255116
+    },
+    {
+      "bits": 4,
+      "target": "0",
+      "signed": false,
+      "status": "feasible",
+      "exhaustive_truth": "PASS",
+      "seconds": 1.8833903595805168e-05
+    },
+    {
+      "bits": 4,
+      "target": "0",
+      "signed": true,
+      "status": "feasible",
+      "exhaustive_truth": "PASS",
+      "seconds": 1.8707942217588425e-05
+    },
+    {
+      "bits": 4,
+      "target": "15",
+      "signed": false,
+      "status": "feasible",
+      "exhaustive_truth": "PASS",
+      "seconds": 1.7124926671385765e-05
+    },
+    {
+      "bits": 4,
+      "target": "15",
+      "signed": true,
+      "status": "feasible",
+      "exhaustive_truth": "PASS",
+      "seconds": 1.8290942534804344e-05
+    },
+    {
+      "bits": 8,
+      "target": "-1/3",
+      "signed": false,
+      "status": "refuted",
+      "rows": 9,
+      "degree_bound": 2,
+      "numerator_bits": 9,
+      "denominator_bits": 1,
+      "certificate_sha256": "aed797277031a6da245a83d43957ce95151fe81d4910ccf529abf97f8d24b6f3",
+      "certificate": [
+        {
+          "row": [
+            "c",
+            1,
+            0
+          ],
+          "coefficient": "3"
+        },
+        {
+          "row": [
+            "c",
+            2,
+            0
+          ],
+          "coefficient": "6"
+        },
+        {
+          "row": [
+            "c",
+            4,
+            0
+          ],
+          "coefficient": "12"
+        },
+        {
+          "row": [
+            "c",
+            8,
+            0
+          ],
+          "coefficient": "24"
+        },
+        {
+          "row": [
+            "c",
+            16,
+            0
+          ],
+          "coefficient": "48"
+        },
+        {
+          "row": [
+            "c",
+            32,
+            0
+          ],
+          "coefficient": "96"
+        },
+        {
+          "row": [
+            "c",
+            64,
+            0
+          ],
+          "coefficient": "192"
+        },
+        {
+          "row": [
+            "c",
+            128,
+            0
+          ],
+          "coefficient": "384"
+        },
+        {
+          "row": [
+            "e",
+            0
+          ],
+          "coefficient": "-3"
+        }
+      ],
+      "seconds": 0.0001291248481720686
+    },
+    {
+      "bits": 8,
+      "target": "-1/3",
+      "signed": true,
+      "status": "refuted",
+      "rows": 45,
+      "degree_bound": 4,
+      "numerator_bits": 26,
+      "denominator_bits": 17,
+      "certificate_sha256": "457d1f4235d1d4bf2dd67fa9df5dbd456d068213471343a688e234269155d3ee",
+      "certificate": [
+        {
+          "row": [
+            "c",
+            1,
+            256
+          ],
+          "coefficient": "3"
+        },
+        {
+          "row": [
+            "c",
+            2,
+            256
+          ],
+          "coefficient": "6"
+        },
+        {
+          "row": [
+            "c",
+            4,
+            256
+          ],
+          "coefficient": "12"
+        },
+        {
+          "row": [
+            "c",
+            8,
+            256
+          ],
+          "coefficient": "24"
+        },
+        {
+          "row": [
+            "c",
+            16,
+            256
+          ],
+          "coefficient": "48"
+        },
+        {
+          "row": [
+            "c",
+            32,
+            256
+          ],
+          "coefficient": "96"
+        },
+        {
+          "row": [
+            "c",
+            64,
+            256
+          ],
+          "coefficient": "192"
+        },
+        {
+          "row": [
+            "c",
+            128,
+            256
+          ],
+          "coefficient": "384"
+        },
+        {
+          "row": [
+            "c",
+            259,
+            0
+          ],
+          "coefficient": "63/5"
+        },
+        {
+          "row": [
+            "c",
+            261,
+            0
+          ],
+          "coefficient": "234/11"
+        },
+        {
+          "row": [
+            "c",
+            262,
+            0
+          ],
+          "coefficient": "1152/55"
+        },
+        {
+          "row": [
+            "c",
+            265,
+            0
+          ],
+          "coefficient": "900/23"
+        },
+        {
+          "row": [
+            "c",
+            266,
+            0
+          ],
+          "coefficient": "4032/115"
+        },
+        {
+          "row": [
+            "c",
+            268,
+            0
+          ],
+          "coefficient": "9792/253"
+        },
+        {
+          "row": [
+            "c",
+            273,
+            0
+          ],
+          "coefficient": "3528/47"
+        },
+        {
+          "row": [
+            "c",
+            274,
+            0
+          ],
+          "coefficient": "14976/235"
+        },
+        {
+          "row": [
+            "c",
+            276,
+            0
+          ],
+          "coefficient": "33408/517"
+        },
+        {
+          "row": [
+            "c",
+            280,
+            0
+          ],
+          "coefficient": "80640/1081"
+        },
+        {
+          "row": [
+            "c",
+            289,
+            0
+          ],
+          "coefficient": "13968/95"
+        },
+        {
+          "row": [
+            "c",
+            290,
+            0
+          ],
+          "coefficient": "2304/19"
+        },
+        {
+          "row": [
+            "c",
+            292,
+            0
+          ],
+          "coefficient": "122112/1045"
+        },
+        {
+          "row": [
+            "c",
+            296,
+            0
+          ],
+          "coefficient": "271872/2185"
+        },
+        {
+          "row": [
+            "c",
+            304,
+            0
+          ],
+          "coefficient": "654336/4465"
+        },
+        {
+          "row": [
+            "c",
+            321,
+            0
+          ],
+          "coefficient": "55584/191"
+        },
+        {
+          "row": [
+            "c",
+            322,
+            0
+          ],
+          "coefficient": "225792/955"
+        },
+        {
+          "row": [
+            "c",
+            324,
+            0
+          ],
+          "coefficient": "465408/2101"
+        },
+        {
+          "row": [
+            "c",
+            328,
+            0
+          ],
+          "coefficient": "986112/4393"
+        },
+        {
+          "row": [
+            "c",
+            336,
+            0
+          ],
+          "coefficient": "2193408/8977"
+        },
+        {
+          "row": [
+            "c",
+            352,
+            0
+          ],
+          "coefficient": "5271552/18145"
+        },
+        {
+          "row": [
+            "c",
+            385,
+            0
+          ],
+          "coefficient": "221760/383"
+        },
+        {
+          "row": [
+            "c",
+            386,
+            0
+          ],
+          "coefficient": "893952/1915"
+        },
+        {
+          "row": [
+            "c",
+            388,
+            0
+          ],
+          "coefficient": "1815552/4213"
+        },
+        {
+          "row": [
+            "c",
+            392,
+            0
+          ],
+          "coefficient": "3741696/8809"
+        },
+        {
+          "row": [
+            "c",
+            400,
+            0
+          ],
+          "coefficient": "7925760/18001"
+        },
+        {
+          "row": [
+            "c",
+            416,
+            0
+          ],
+          "coefficient": "17620992/36385"
+        },
+        {
+          "row": [
+            "c",
+            448,
+            0
+          ],
+          "coefficient": "42319872/73153"
+        },
+        {
+          "row": [
+            "e",
+            0
+          ],
+          "coefficient": "-3"
+        },
+        {
+          "row": [
+            "e",
+            257
+          ],
+          "coefficient": "9/2"
+        },
+        {
+          "row": [
+            "e",
+            258
+          ],
+          "coefficient": "18/5"
+        },
+        {
+          "row": [
+            "e",
+            260
+          ],
+          "coefficient": "36/11"
+        },
+        {
+          "row": [
+            "e",
+            264
+          ],
+          "coefficient": "72/23"
+        },
+        {
+          "row": [
+            "e",
+            272
+          ],
+          "coefficient": "144/47"
+        },
+        {
+          "row": [
+            "e",
+            288
+          ],
+          "coefficient": "288/95"
+        },
+        {
+          "row": [
+            "e",
+            320
+          ],
+          "coefficient": "576/191"
+        },
+        {
+          "row": [
+            "e",
+            384
+          ],
+          "coefficient": "1152/383"
+        }
+      ],
+      "seconds": 0.0017925410065799952
+    },
+    {
+      "bits": 8,
+      "target": "1/3",
+      "signed": false,
+      "status": "refuted",
+      "rows": 37,
+      "degree_bound": 2,
+      "numerator_bits": 26,
+      "denominator_bits": 17,
+      "certificate_sha256": "4ff45b685efddd73588ddd0b719a56c3d0f90ec29d82e55fe7b648d30eb32674",
+      "certificate": [
+        {
+          "row": [
+            "c",
+            3,
+            0
+          ],
+          "coefficient": "63/5"
+        },
+        {
+          "row": [
+            "c",
+            5,
+            0
+          ],
+          "coefficient": "234/11"
+        },
+        {
+          "row": [
+            "c",
+            6,
+            0
+          ],
+          "coefficient": "1152/55"
+        },
+        {
+          "row": [
+            "c",
+            9,
+            0
+          ],
+          "coefficient": "900/23"
+        },
+        {
+          "row": [
+            "c",
+            10,
+            0
+          ],
+          "coefficient": "4032/115"
+        },
+        {
+          "row": [
+            "c",
+            12,
+            0
+          ],
+          "coefficient": "9792/253"
+        },
+        {
+          "row": [
+            "c",
+            17,
+            0
+          ],
+          "coefficient": "3528/47"
+        },
+        {
+          "row": [
+            "c",
+            18,
+            0
+          ],
+          "coefficient": "14976/235"
+        },
+        {
+          "row": [
+            "c",
+            20,
+            0
+          ],
+          "coefficient": "33408/517"
+        },
+        {
+          "row": [
+            "c",
+            24,
+            0
+          ],
+          "coefficient": "80640/1081"
+        },
+        {
+          "row": [
+            "c",
+            33,
+            0
+          ],
+          "coefficient": "13968/95"
+        },
+        {
+          "row": [
+            "c",
+            34,
+            0
+          ],
+          "coefficient": "2304/19"
+        },
+        {
+          "row": [
+            "c",
+            36,
+            0
+          ],
+          "coefficient": "122112/1045"
+        },
+        {
+          "row": [
+            "c",
+            40,
+            0
+          ],
+          "coefficient": "271872/2185"
+        },
+        {
+          "row": [
+            "c",
+            48,
+            0
+          ],
+          "coefficient": "654336/4465"
+        },
+        {
+          "row": [
+            "c",
+            65,
+            0
+          ],
+          "coefficient": "55584/191"
+        },
+        {
+          "row": [
+            "c",
+            66,
+            0
+          ],
+          "coefficient": "225792/955"
+        },
+        {
+          "row": [
+            "c",
+            68,
+            0
+          ],
+          "coefficient": "465408/2101"
+        },
+        {
+          "row": [
+            "c",
+            72,
+            0
+          ],
+          "coefficient": "986112/4393"
+        },
+        {
+          "row": [
+            "c",
+            80,
+            0
+          ],
+          "coefficient": "2193408/8977"
+        },
+        {
+          "row": [
+            "c",
+            96,
+            0
+          ],
+          "coefficient": "5271552/18145"
+        },
+        {
+          "row": [
+            "c",
+            129,
+            0
+          ],
+          "coefficient": "221760/383"
+        },
+        {
+          "row": [
+            "c",
+            130,
+            0
+          ],
+          "coefficient": "893952/1915"
+        },
+        {
+          "row": [
+            "c",
+            132,
+            0
+          ],
+          "coefficient": "1815552/4213"
+        },
+        {
+          "row": [
+            "c",
+            136,
+            0
+          ],
+          "coefficient": "3741696/8809"
+        },
+        {
+          "row": [
+            "c",
+            144,
+            0
+          ],
+          "coefficient": "7925760/18001"
+        },
+        {
+          "row": [
+            "c",
+            160,
+            0
+          ],
+          "coefficient": "17620992/36385"
+        },
+        {
+          "row": [
+            "c",
+            192,
+            0
+          ],
+          "coefficient": "42319872/73153"
+        },
+        {
+          "row": [
+            "e",
+            0
+          ],
+          "coefficient": "3"
+        },
+        {
+          "row": [
+            "e",
+            1
+          ],
+          "coefficient": "-9/2"
+        },
+        {
+          "row": [
+            "e",
+            2
+          ],
+          "coefficient": "-18/5"
+        },
+        {
+          "row": [
+            "e",
+            4
+          ],
+          "coefficient": "-36/11"
+        },
+        {
+          "row": [
+            "e",
+            8
+          ],
+          "coefficient": "-72/23"
+        },
+        {
+          "row": [
+            "e",
+            16
+          ],
+          "coefficient": "-144/47"
+        },
+        {
+          "row": [
+            "e",
+            32
+          ],
+          "coefficient": "-288/95"
+        },
+        {
+          "row": [
+            "e",
+            64
+          ],
+          "coefficient": "-576/191"
+        },
+        {
+          "row": [
+            "e",
+            128
+          ],
+          "coefficient": "-1152/383"
+        }
+      ],
+      "seconds": 0.001012084074318409
+    },
+    {
+      "bits": 8,
+      "target": "1/3",
+      "signed": true,
+      "status": "refuted",
+      "rows": 53,
+      "degree_bound": 4,
+      "numerator_bits": 26,
+      "denominator_bits": 17,
+      "certificate_sha256": "2377b656b963f547997554b9f08801f24b4f7616d456f2147ee9f86f8c5d57c4",
+      "certificate": [
+        {
+          "row": [
+            "c",
+            3,
+            256
+          ],
+          "coefficient": "63/5"
+        },
+        {
+          "row": [
+            "c",
+            5,
+            256
+          ],
+          "coefficient": "234/11"
+        },
+        {
+          "row": [
+            "c",
+            6,
+            256
+          ],
+          "coefficient": "1152/55"
+        },
+        {
+          "row": [
+            "c",
+            9,
+            256
+          ],
+          "coefficient": "900/23"
+        },
+        {
+          "row": [
+            "c",
+            10,
+            256
+          ],
+          "coefficient": "4032/115"
+        },
+        {
+          "row": [
+            "c",
+            12,
+            256
+          ],
+          "coefficient": "9792/253"
+        },
+        {
+          "row": [
+            "c",
+            17,
+            256
+          ],
+          "coefficient": "3528/47"
+        },
+        {
+          "row": [
+            "c",
+            18,
+            256
+          ],
+          "coefficient": "14976/235"
+        },
+        {
+          "row": [
+            "c",
+            20,
+            256
+          ],
+          "coefficient": "33408/517"
+        },
+        {
+          "row": [
+            "c",
+            24,
+            256
+          ],
+          "coefficient": "80640/1081"
+        },
+        {
+          "row": [
+            "c",
+            33,
+            256
+          ],
+          "coefficient": "13968/95"
+        },
+        {
+          "row": [
+            "c",
+            34,
+            256
+          ],
+          "coefficient": "2304/19"
+        },
+        {
+          "row": [
+            "c",
+            36,
+            256
+          ],
+          "coefficient": "122112/1045"
+        },
+        {
+          "row": [
+            "c",
+            40,
+            256
+          ],
+          "coefficient": "271872/2185"
+        },
+        {
+          "row": [
+            "c",
+            48,
+            256
+          ],
+          "coefficient": "654336/4465"
+        },
+        {
+          "row": [
+            "c",
+            65,
+            256
+          ],
+          "coefficient": "55584/191"
+        },
+        {
+          "row": [
+            "c",
+            66,
+            256
+          ],
+          "coefficient": "225792/955"
+        },
+        {
+          "row": [
+            "c",
+            68,
+            256
+          ],
+          "coefficient": "465408/2101"
+        },
+        {
+          "row": [
+            "c",
+            72,
+            256
+          ],
+          "coefficient": "986112/4393"
+        },
+        {
+          "row": [
+            "c",
+            80,
+            256
+          ],
+          "coefficient": "2193408/8977"
+        },
+        {
+          "row": [
+            "c",
+            96,
+            256
+          ],
+          "coefficient": "5271552/18145"
+        },
+        {
+          "row": [
+            "c",
+            129,
+            256
+          ],
+          "coefficient": "221760/383"
+        },
+        {
+          "row": [
+            "c",
+            130,
+            256
+          ],
+          "coefficient": "893952/1915"
+        },
+        {
+          "row": [
+            "c",
+            132,
+            256
+          ],
+          "coefficient": "1815552/4213"
+        },
+        {
+          "row": [
+            "c",
+            136,
+            256
+          ],
+          "coefficient": "3741696/8809"
+        },
+        {
+          "row": [
+            "c",
+            144,
+            256
+          ],
+          "coefficient": "7925760/18001"
+        },
+        {
+          "row": [
+            "c",
+            160,
+            256
+          ],
+          "coefficient": "17620992/36385"
+        },
+        {
+          "row": [
+            "c",
+            192,
+            256
+          ],
+          "coefficient": "42319872/73153"
+        },
+        {
+          "row": [
+            "c",
+            257,
+            0
+          ],
+          "coefficient": "3"
+        },
+        {
+          "row": [
+            "c",
+            258,
+            0
+          ],
+          "coefficient": "6"
+        },
+        {
+          "row": [
+            "c",
+            260,
+            0
+          ],
+          "coefficient": "12"
+        },
+        {
+          "row": [
+            "c",
+            264,
+            0
+          ],
+          "coefficient": "24"
+        },
+        {
+          "row": [
+            "c",
+            272,
+            0
+          ],
+          "coefficient": "48"
+        },
+        {
+          "row": [
+            "c",
+            288,
+            0
+          ],
+          "coefficient": "96"
+        },
+        {
+          "row": [
+            "c",
+            320,
+            0
+          ],
+          "coefficient": "192"
+        },
+        {
+          "row": [
+            "c",
+            384,
+            0
+          ],
+          "coefficient": "384"
+        },
+        {
+          "row": [
+            "e",
+            0
+          ],
+          "coefficient": "3"
+        },
+        {
+          "row": [
+            "e",
+            1
+          ],
+          "coefficient": "-9/2"
+        },
+        {
+          "row": [
+            "e",
+            2
+          ],
+          "coefficient": "-18/5"
+        },
+        {
+          "row": [
+            "e",
+            4
+          ],
+          "coefficient": "-36/11"
+        },
+        {
+          "row": [
+            "e",
+            8
+          ],
+          "coefficient": "-72/23"
+        },
+        {
+          "row": [
+            "e",
+            16
+          ],
+          "coefficient": "-144/47"
+        },
+        {
+          "row": [
+            "e",
+            32
+          ],
+          "coefficient": "-288/95"
+        },
+        {
+          "row": [
+            "e",
+            64
+          ],
+          "coefficient": "-576/191"
+        },
+        {
+          "row": [
+            "e",
+            128
+          ],
+          "coefficient": "-1152/383"
+        },
+        {
+          "row": [
+            "e",
+            257
+          ],
+          "coefficient": "9/2"
+        },
+        {
+          "row": [
+            "e",
+            258
+          ],
+          "coefficient": "18/5"
+        },
+        {
+          "row": [
+            "e",
+            260
+          ],
+          "coefficient": "36/11"
+        },
+        {
+          "row": [
+            "e",
+            264
+          ],
+          "coefficient": "72/23"
+        },
+        {
+          "row": [
+            "e",
+            272
+          ],
+          "coefficient": "144/47"
+        },
+        {
+          "row": [
+            "e",
+            288
+          ],
+          "coefficient": "288/95"
+        },
+        {
+          "row": [
+            "e",
+            320
+          ],
+          "coefficient": "576/191"
+        },
+        {
+          "row": [
+            "e",
+            384
+          ],
+          "coefficient": "1152/383"
+        }
+      ],
+      "seconds": 0.001944374991580844
+    },
+    {
+      "bits": 8,
+      "target": "255/2",
+      "signed": false,
+      "status": "refuted",
+      "rows": 16,
+      "degree_bound": 2,
+      "numerator_bits": 8,
+      "denominator_bits": 1,
+      "certificate_sha256": "da827345974d5cea4c1956a6a443de899c9bad756659ef0bae3db6525c298f04",
+      "certificate": [
+        {
+          "row": [
+            "c",
+            0,
+            129
+          ],
+          "coefficient": "2"
+        },
+        {
+          "row": [
+            "c",
+            0,
+            130
+          ],
+          "coefficient": "4"
+        },
+        {
+          "row": [
+            "c",
+            0,
+            132
+          ],
+          "coefficient": "8"
+        },
+        {
+          "row": [
+            "c",
+            0,
+            136
+          ],
+          "coefficient": "16"
+        },
+        {
+          "row": [
+            "c",
+            0,
+            144
+          ],
+          "coefficient": "32"
+        },
+        {
+          "row": [
+            "c",
+            0,
+            160
+          ],
+          "coefficient": "64"
+        },
+        {
+          "row": [
+            "c",
+            0,
+            192
+          ],
+          "coefficient": "128"
+        },
+        {
+          "row": [
+            "c",
+            129,
+            0
+          ],
+          "coefficient": "2"
+        },
+        {
+          "row": [
+            "c",
+            130,
+            0
+          ],
+          "coefficient": "4"
+        },
+        {
+          "row": [
+            "c",
+            132,
+            0
+          ],
+          "coefficient": "8"
+        },
+        {
+          "row": [
+            "c",
+            136,
+            0
+          ],
+          "coefficient": "16"
+        },
+        {
+          "row": [
+            "c",
+            144,
+            0
+          ],
+          "coefficient": "32"
+        },
+        {
+          "row": [
+            "c",
+            160,
+            0
+          ],
+          "coefficient": "64"
+        },
+        {
+          "row": [
+            "c",
+            192,
+            0
+          ],
+          "coefficient": "128"
+        },
+        {
+          "row": [
+            "e",
+            0
+          ],
+          "coefficient": "2"
+        },
+        {
+          "row": [
+            "e",
+            128
+          ],
+          "coefficient": "-4"
+        }
+      ],
+      "seconds": 0.0003415411338210106
+    },
+    {
+      "bits": 8,
+      "target": "255/2",
+      "signed": true,
+      "status": "refuted",
+      "rows": 26,
+      "degree_bound": 4,
+      "numerator_bits": 9,
+      "denominator_bits": 8,
+      "certificate_sha256": "3f3d3fe4a2a2c20fc40e69b60f7ab5b15a1b7fa2e41ddea625174198b1d24968",
+      "certificate": [
+        {
+          "row": [
+            "c",
+            0,
+            385
+          ],
+          "coefficient": "2"
+        },
+        {
+          "row": [
+            "c",
+            0,
+            386
+          ],
+          "coefficient": "4"
+        },
+        {
+          "row": [
+            "c",
+            0,
+            388
+          ],
+          "coefficient": "8"
+        },
+        {
+          "row": [
+            "c",
+            0,
+            392
+          ],
+          "coefficient": "16"
+        },
+        {
+          "row": [
+            "c",
+            0,
+            400
+          ],
+          "coefficient": "32"
+        },
+        {
+          "row": [
+            "c",
+            0,
+            416
+          ],
+          "coefficient": "64"
+        },
+        {
+          "row": [
+            "c",
+            0,
+            448
+          ],
+          "coefficient": "128"
+        },
+        {
+          "row": [
+            "c",
+            129,
+            256
+          ],
+          "coefficient": "2"
+        },
+        {
+          "row": [
+            "c",
+            130,
+            256
+          ],
+          "coefficient": "4"
+        },
+        {
+          "row": [
+            "c",
+            132,
+            256
+          ],
+          "coefficient": "8"
+        },
+        {
+          "row": [
+            "c",
+            136,
+            256
+          ],
+          "coefficient": "16"
+        },
+        {
+          "row": [
+            "c",
+            144,
+            256
+          ],
+          "coefficient": "32"
+        },
+        {
+          "row": [
+            "c",
+            160,
+            256
+          ],
+          "coefficient": "64"
+        },
+        {
+          "row": [
+            "c",
+            192,
+            256
+          ],
+          "coefficient": "128"
+        },
+        {
+          "row": [
+            "c",
+            257,
+            0
+          ],
+          "coefficient": "2/255"
+        },
+        {
+          "row": [
+            "c",
+            258,
+            0
+          ],
+          "coefficient": "4/255"
+        },
+        {
+          "row": [
+            "c",
+            260,
+            0
+          ],
+          "coefficient": "8/255"
+        },
+        {
+          "row": [
+            "c",
+            264,
+            0
+          ],
+          "coefficient": "16/255"
+        },
+        {
+          "row": [
+            "c",
+            272,
+            0
+          ],
+          "coefficient": "32/255"
+        },
+        {
+          "row": [
+            "c",
+            288,
+            0
+          ],
+          "coefficient": "64/255"
+        },
+        {
+          "row": [
+            "c",
+            320,
+            0
+          ],
+          "coefficient": "128/255"
+        },
+        {
+          "row": [
+            "c",
+            384,
+            0
+          ],
+          "coefficient": "256/255"
+        },
+        {
+          "row": [
+            "e",
+            0
+          ],
+          "coefficient": "2"
+        },
+        {
+          "row": [
+            "e",
+            128
+          ],
+          "coefficient": "-4"
+        },
+        {
+          "row": [
+            "e",
+            256
+          ],
+          "coefficient": "-508/255"
+        },
+        {
+          "row": [
+            "e",
+            384
+          ],
+          "coefficient": "4"
+        }
+      ],
+      "seconds": 0.0007609589956700802
+    },
+    {
+      "bits": 8,
+      "target": "256/3",
+      "signed": false,
+      "status": "refuted",
+      "rows": 37,
+      "degree_bound": 2,
+      "numerator_bits": 31,
+      "denominator_bits": 14,
+      "certificate_sha256": "3fe07110b87cdd206ceeb3b16c8253352322b5bc1fab1e42c1a48dc77b6ab200",
+      "certificate": [
+        {
+          "row": [
+            "c",
+            0,
+            3
+          ],
+          "coefficient": "3"
+        },
+        {
+          "row": [
+            "c",
+            0,
+            5
+          ],
+          "coefficient": "18/7"
+        },
+        {
+          "row": [
+            "c",
+            0,
+            6
+          ],
+          "coefficient": "162/7"
+        },
+        {
+          "row": [
+            "c",
+            0,
+            17
+          ],
+          "coefficient": "6120/133"
+        },
+        {
+          "row": [
+            "c",
+            0,
+            18
+          ],
+          "coefficient": "21816/133"
+        },
+        {
+          "row": [
+            "c",
+            0,
+            20
+          ],
+          "coefficient": "29952/133"
+        },
+        {
+          "row": [
+            "c",
+            0,
+            24
+          ],
+          "coefficient": "84528/133"
+        },
+        {
+          "row": [
+            "c",
+            0,
+            65
+          ],
+          "coefficient": "631008/1273"
+        },
+        {
+          "row": [
+            "c",
+            0,
+            66
+          ],
+          "coefficient": "1628640/1273"
+        },
+        {
+          "row": [
+            "c",
+            0,
+            68
+          ],
+          "coefficient": "19134720/8911"
+        },
+        {
+          "row": [
+            "c",
+            0,
+            72
+          ],
+          "coefficient": "44868672/8911"
+        },
+        {
+          "row": [
+            "c",
+            0,
+            80
+          ],
+          "coefficient": "96915456/8911"
+        },
+        {
+          "row": [
+            "c",
+            0,
+            96
+          ],
+          "coefficient": "229605696/8911"
+        },
+        {
+          "row": [
+            "c",
+            3,
+            0
+          ],
+          "coefficient": "3/2"
+        },
+        {
+          "row": [
+            "c",
+            9,
+            0
+          ],
+          "coefficient": "117/7"
+        },
+        {
+          "row": [
+            "c",
+            10,
+            0
+          ],
+          "coefficient": "486/7"
+        },
+        {
+          "row": [
+            "c",
+            12,
+            0
+          ],
+          "coefficient": "612/7"
+        },
+        {
+          "row": [
+            "c",
+            33,
+            0
+          ],
+          "coefficient": "20583/133"
+        },
+        {
+          "row": [
+            "c",
+            34,
+            0
+          ],
+          "coefficient": "60318/133"
+        },
+        {
+          "row": [
+            "c",
+            36,
+            0
+          ],
+          "coefficient": "93276/133"
+        },
+        {
+          "row": [
+            "c",
+            40,
+            0
+          ],
+          "coefficient": "235800/133"
+        },
+        {
+          "row": [
+            "c",
+            48,
+            0
+          ],
+          "coefficient": "75024/19"
+        },
+        {
+          "row": [
+            "c",
+            129,
+            0
+          ],
+          "coefficient": "14630229/8911"
+        },
+        {
+          "row": [
+            "c",
+            130,
+            0
+          ],
+          "coefficient": "34393194/8911"
+        },
+        {
+          "row": [
+            "c",
+            132,
+            0
+          ],
+          "coefficient": "61453908/8911"
+        },
+        {
+          "row": [
+            "c",
+            136,
+            0
+          ],
+          "coefficient": "136106280/8911"
+        },
+        {
+          "row": [
+            "c",
+            144,
+            0
+          ],
+          "coefficient": "286568784/8911"
+        },
+        {
+          "row": [
+            "c",
+            160,
+            0
+          ],
+          "coefficient": "644687136/8911"
+        },
+        {
+          "row": [
+            "c",
+            192,
+            0
+          ],
+          "coefficient": "1501717824/8911"
+        },
+        {
+          "row": [
+            "e",
+            0
+          ],
+          "coefficient": "4876743/8911"
+        },
+        {
+          "row": [
+            "e",
+            2
+          ],
+          "coefficient": "-9/2"
+        },
+        {
+          "row": [
+            "e",
+            4
+          ],
+          "coefficient": "-18/7"
+        },
+        {
+          "row": [
+            "e",
+            8
+          ],
+          "coefficient": "-117/7"
+        },
+        {
+          "row": [
+            "e",
+            16
+          ],
+          "coefficient": "-6120/133"
+        },
+        {
+          "row": [
+            "e",
+            32
+          ],
+          "coefficient": "-20583/133"
+        },
+        {
+          "row": [
+            "e",
+            64
+          ],
+          "coefficient": "-631008/1273"
+        },
+        {
+          "row": [
+            "e",
+            128
+          ],
+          "coefficient": "-14630229/8911"
+        }
+      ],
+      "seconds": 0.0015698748175054789
+    },
+    {
+      "bits": 8,
+      "target": "256/3",
+      "signed": true,
+      "status": "refuted",
+      "rows": 53,
+      "degree_bound": 4,
+      "numerator_bits": 31,
+      "denominator_bits": 22,
+      "certificate_sha256": "3b37cb9b3b4c8b5c5ca50d8afc3ed689b3c04914d4b42b86232c34c9f25a2a31",
+      "certificate": [
+        {
+          "row": [
+            "c",
+            0,
+            259
+          ],
+          "coefficient": "3"
+        },
+        {
+          "row": [
+            "c",
+            0,
+            261
+          ],
+          "coefficient": "18/7"
+        },
+        {
+          "row": [
+            "c",
+            0,
+            262
+          ],
+          "coefficient": "162/7"
+        },
+        {
+          "row": [
+            "c",
+            0,
+            273
+          ],
+          "coefficient": "6120/133"
+        },
+        {
+          "row": [
+            "c",
+            0,
+            274
+          ],
+          "coefficient": "21816/133"
+        },
+        {
+          "row": [
+            "c",
+            0,
+            276
+          ],
+          "coefficient": "29952/133"
+        },
+        {
+          "row": [
+            "c",
+            0,
+            280
+          ],
+          "coefficient": "84528/133"
+        },
+        {
+          "row": [
+            "c",
+            0,
+            321
+          ],
+          "coefficient": "631008/1273"
+        },
+        {
+          "row": [
+            "c",
+            0,
+            322
+          ],
+          "coefficient": "1628640/1273"
+        },
+        {
+          "row": [
+            "c",
+            0,
+            324
+          ],
+          "coefficient": "19134720/8911"
+        },
+        {
+          "row": [
+            "c",
+            0,
+            328
+          ],
+          "coefficient": "44868672/8911"
+        },
+        {
+          "row": [
+            "c",
+            0,
+            336
+          ],
+          "coefficient": "96915456/8911"
+        },
+        {
+          "row": [
+            "c",
+            0,
+            352
+          ],
+          "coefficient": "229605696/8911"
+        },
+        {
+          "row": [
+            "c",
+            3,
+            256
+          ],
+          "coefficient": "3/2"
+        },
+        {
+          "row": [
+            "c",
+            9,
+            256
+          ],
+          "coefficient": "117/7"
+        },
+        {
+          "row": [
+            "c",
+            10,
+            256
+          ],
+          "coefficient": "486/7"
+        },
+        {
+          "row": [
+            "c",
+            12,
+            256
+          ],
+          "coefficient": "612/7"
+        },
+        {
+          "row": [
+            "c",
+            33,
+            256
+          ],
+          "coefficient": "20583/133"
+        },
+        {
+          "row": [
+            "c",
+            34,
+            256
+          ],
+          "coefficient": "60318/133"
+        },
+        {
+          "row": [
+            "c",
+            36,
+            256
+          ],
+          "coefficient": "93276/133"
+        },
+        {
+          "row": [
+            "c",
+            40,
+            256
+          ],
+          "coefficient": "235800/133"
+        },
+        {
+          "row": [
+            "c",
+            48,
+            256
+          ],
+          "coefficient": "75024/19"
+        },
+        {
+          "row": [
+            "c",
+            129,
+            256
+          ],
+          "coefficient": "14630229/8911"
+        },
+        {
+          "row": [
+            "c",
+            130,
+            256
+          ],
+          "coefficient": "34393194/8911"
+        },
+        {
+          "row": [
+            "c",
+            132,
+            256
+          ],
+          "coefficient": "61453908/8911"
+        },
+        {
+          "row": [
+            "c",
+            136,
+            256
+          ],
+          "coefficient": "136106280/8911"
+        },
+        {
+          "row": [
+            "c",
+            144,
+            256
+          ],
+          "coefficient": "286568784/8911"
+        },
+        {
+          "row": [
+            "c",
+            160,
+            256
+          ],
+          "coefficient": "644687136/8911"
+        },
+        {
+          "row": [
+            "c",
+            192,
+            256
+          ],
+          "coefficient": "1501717824/8911"
+        },
+        {
+          "row": [
+            "c",
+            257,
+            0
+          ],
+          "coefficient": "3/256"
+        },
+        {
+          "row": [
+            "c",
+            258,
+            0
+          ],
+          "coefficient": "3/128"
+        },
+        {
+          "row": [
+            "c",
+            260,
+            0
+          ],
+          "coefficient": "3/64"
+        },
+        {
+          "row": [
+            "c",
+            264,
+            0
+          ],
+          "coefficient": "3/32"
+        },
+        {
+          "row": [
+            "c",
+            272,
+            0
+          ],
+          "coefficient": "3/16"
+        },
+        {
+          "row": [
+            "c",
+            288,
+            0
+          ],
+          "coefficient": "3/8"
+        },
+        {
+          "row": [
+            "c",
+            320,
+            0
+          ],
+          "coefficient": "3/4"
+        },
+        {
+          "row": [
+            "c",
+            384,
+            0
+          ],
+          "coefficient": "3/2"
+        },
+        {
+          "row": [
+            "e",
+            0
+          ],
+          "coefficient": "4876743/8911"
+        },
+        {
+          "row": [
+            "e",
+            2
+          ],
+          "coefficient": "-9/2"
+        },
+        {
+          "row": [
+            "e",
+            4
+          ],
+          "coefficient": "-18/7"
+        },
+        {
+          "row": [
+            "e",
+            8
+          ],
+          "coefficient": "-117/7"
+        },
+        {
+          "row": [
+            "e",
+            16
+          ],
+          "coefficient": "-6120/133"
+        },
+        {
+          "row": [
+            "e",
+            32
+          ],
+          "coefficient": "-20583/133"
+        },
+        {
+          "row": [
+            "e",
+            64
+          ],
+          "coefficient": "-631008/1273"
+        },
+        {
+          "row": [
+            "e",
+            128
+          ],
+          "coefficient": "-14630229/8911"
+        },
+        {
+          "row": [
+            "e",
+            256
+          ],
+          "coefficient": "-1248419475/2281216"
+        },
+        {
+          "row": [
+            "e",
+            258
+          ],
+          "coefficient": "9/2"
+        },
+        {
+          "row": [
+            "e",
+            260
+          ],
+          "coefficient": "18/7"
+        },
+        {
+          "row": [
+            "e",
+            264
+          ],
+          "coefficient": "117/7"
+        },
+        {
+          "row": [
+            "e",
+            272
+          ],
+          "coefficient": "6120/133"
+        },
+        {
+          "row": [
+            "e",
+            288
+          ],
+          "coefficient": "20583/133"
+        },
+        {
+          "row": [
+            "e",
+            320
+          ],
+          "coefficient": "631008/1273"
+        },
+        {
+          "row": [
+            "e",
+            384
+          ],
+          "coefficient": "14630229/8911"
+        }
+      ],
+      "seconds": 0.0036321659572422504
+    },
+    {
+      "bits": 8,
+      "target": "766/3",
+      "signed": false,
+      "status": "refuted",
+      "rows": 9,
+      "degree_bound": 2,
+      "numerator_bits": 9,
+      "denominator_bits": 1,
+      "certificate_sha256": "b1738f378784fc6c8f5a0981a660dffc12419b7526ec454f6a877cc8be9b7d4f",
+      "certificate": [
+        {
+          "row": [
+            "c",
+            0,
+            1
+          ],
+          "coefficient": "3"
+        },
+        {
+          "row": [
+            "c",
+            0,
+            2
+          ],
+          "coefficient": "6"
+        },
+        {
+          "row": [
+            "c",
+            0,
+            4
+          ],
+          "coefficient": "12"
+        },
+        {
+          "row": [
+            "c",
+            0,
+            8
+          ],
+          "coefficient": "24"
+        },
+        {
+          "row": [
+            "c",
+            0,
+            16
+          ],
+          "coefficient": "48"
+        },
+        {
+          "row": [
+            "c",
+            0,
+            32
+          ],
+          "coefficient": "96"
+        },
+        {
+          "row": [
+            "c",
+            0,
+            64
+          ],
+          "coefficient": "192"
+        },
+        {
+          "row": [
+            "c",
+            0,
+            128
+          ],
+          "coefficient": "384"
+        },
+        {
+          "row": [
+            "e",
+            0
+          ],
+          "coefficient": "3"
+        }
+      ],
+      "seconds": 0.0002079999540001154
+    },
+    {
+      "bits": 8,
+      "target": "766/3",
+      "signed": true,
+      "status": "refuted",
+      "rows": 18,
+      "degree_bound": 4,
+      "numerator_bits": 12,
+      "denominator_bits": 10,
+      "certificate_sha256": "7c90bd93da4e56d26fd780c56b34901abed37cc3fd2c93d9f68ce8bcfdacd54a",
+      "certificate": [
+        {
+          "row": [
+            "c",
+            0,
+            257
+          ],
+          "coefficient": "3"
+        },
+        {
+          "row": [
+            "c",
+            0,
+            258
+          ],
+          "coefficient": "6"
+        },
+        {
+          "row": [
+            "c",
+            0,
+            260
+          ],
+          "coefficient": "12"
+        },
+        {
+          "row": [
+            "c",
+            0,
+            264
+          ],
+          "coefficient": "24"
+        },
+        {
+          "row": [
+            "c",
+            0,
+            272
+          ],
+          "coefficient": "48"
+        },
+        {
+          "row": [
+            "c",
+            0,
+            288
+          ],
+          "coefficient": "96"
+        },
+        {
+          "row": [
+            "c",
+            0,
+            320
+          ],
+          "coefficient": "192"
+        },
+        {
+          "row": [
+            "c",
+            0,
+            384
+          ],
+          "coefficient": "384"
+        },
+        {
+          "row": [
+            "c",
+            257,
+            0
+          ],
+          "coefficient": "3/766"
+        },
+        {
+          "row": [
+            "c",
+            258,
+            0
+          ],
+          "coefficient": "3/383"
+        },
+        {
+          "row": [
+            "c",
+            260,
+            0
+          ],
+          "coefficient": "6/383"
+        },
+        {
+          "row": [
+            "c",
+            264,
+            0
+          ],
+          "coefficient": "12/383"
+        },
+        {
+          "row": [
+            "c",
+            272,
+            0
+          ],
+          "coefficient": "24/383"
+        },
+        {
+          "row": [
+            "c",
+            288,
+            0
+          ],
+          "coefficient": "48/383"
+        },
+        {
+          "row": [
+            "c",
+            320,
+            0
+          ],
+          "coefficient": "96/383"
+        },
+        {
+          "row": [
+            "c",
+            384,
+            0
+          ],
+          "coefficient": "192/383"
+        },
+        {
+          "row": [
+            "e",
+            0
+          ],
+          "coefficient": "3"
+        },
+        {
+          "row": [
+            "e",
+            256
+          ],
+          "coefficient": "-2295/766"
+        }
+      ],
+      "seconds": 0.0004566670395433903
+    },
+    {
+      "bits": 8,
+      "target": "0",
+      "signed": false,
+      "status": "feasible",
+      "seconds": 7.916940376162529e-06
+    },
+    {
+      "bits": 8,
+      "target": "0",
+      "signed": true,
+      "status": "feasible",
+      "seconds": 5.4158736020326614e-06
+    },
+    {
+      "bits": 8,
+      "target": "255",
+      "signed": false,
+      "status": "feasible",
+      "seconds": 3.833090886473656e-06
+    },
+    {
+      "bits": 8,
+      "target": "255",
+      "signed": true,
+      "status": "feasible",
+      "seconds": 3.834022209048271e-06
+    },
+    {
+      "bits": 16,
+      "target": "-1/3",
+      "signed": false,
+      "status": "refuted",
+      "rows": 17,
+      "degree_bound": 2,
+      "numerator_bits": 17,
+      "denominator_bits": 1,
+      "certificate_sha256": "73a724b20d287b7149a9abf4e687b663f6ae137304fb3f54b36a62eb87f628cd",
+      "seconds": 0.00024283304810523987
+    },
+    {
+      "bits": 16,
+      "target": "-1/3",
+      "signed": true,
+      "status": "refuted",
+      "rows": 153,
+      "degree_bound": 4,
+      "numerator_bits": 50,
+      "denominator_bits": 33,
+      "certificate_sha256": "771401bb33fd75c4e5e6095cdea2a16ab58c907318628fcdacd32726d0f6ea34",
+      "seconds": 0.00719425012357533
+    },
+    {
+      "bits": 16,
+      "target": "1/3",
+      "signed": false,
+      "status": "refuted",
+      "rows": 137,
+      "degree_bound": 2,
+      "numerator_bits": 50,
+      "denominator_bits": 33,
+      "certificate_sha256": "187896f774a3e6e17a4356a604be3f9f77f18d7f71b49e082d5b9cdb887046a4",
+      "seconds": 0.004193415865302086
+    },
+    {
+      "bits": 16,
+      "target": "1/3",
+      "signed": true,
+      "status": "refuted",
+      "rows": 169,
+      "degree_bound": 4,
+      "numerator_bits": 50,
+      "denominator_bits": 33,
+      "certificate_sha256": "5b2f90e54cf5dd3fc543eafcd0943d9146038dd0a8246fbecd7bf082f2a65349",
+      "seconds": 0.008275333093479276
+    },
+    {
+      "bits": 16,
+      "target": "65535/2",
+      "signed": false,
+      "status": "refuted",
+      "rows": 32,
+      "degree_bound": 2,
+      "numerator_bits": 16,
+      "denominator_bits": 1,
+      "certificate_sha256": "dc801e530418874e768edfd98a5e60a95007da68b13978e528aaa0456608360e",
+      "seconds": 0.0016469999682158232
+    },
+    {
+      "bits": 16,
+      "target": "65535/2",
+      "signed": true,
+      "status": "refuted",
+      "rows": 50,
+      "degree_bound": 4,
+      "numerator_bits": 17,
+      "denominator_bits": 16,
+      "certificate_sha256": "e1c53cb50c21f33dee5e226c4e1d73f0d78dc1c5512129f6f10962666a4fdcbc",
+      "seconds": 0.001553833018988371
+    },
+    {
+      "bits": 16,
+      "target": "65536/3",
+      "signed": false,
+      "status": "refuted",
+      "rows": 137,
+      "degree_bound": 2,
+      "numerator_bits": 96,
+      "denominator_bits": 58,
+      "certificate_sha256": "bfce653a7f60931ab4d6eac128c1c899f9a6d054f9df3042a9c1ba38d6a47594",
+      "seconds": 0.017541874898597598
+    },
+    {
+      "bits": 16,
+      "target": "65536/3",
+      "signed": true,
+      "status": "refuted",
+      "rows": 169,
+      "degree_bound": 4,
+      "numerator_bits": 97,
+      "denominator_bits": 74,
+      "certificate_sha256": "a061fe88ec414275441407b29d303552cad25ac33a310cacf75b5fe23300359c",
+      "seconds": 0.019393834052607417
+    },
+    {
+      "bits": 16,
+      "target": "196606/3",
+      "signed": false,
+      "status": "refuted",
+      "rows": 17,
+      "degree_bound": 2,
+      "numerator_bits": 17,
+      "denominator_bits": 1,
+      "certificate_sha256": "d88e242dad749b7f702c9977f88adde6328d5f1347e2f096efcff34810cda7fb",
+      "seconds": 0.00036633387207984924
+    },
+    {
+      "bits": 16,
+      "target": "196606/3",
+      "signed": true,
+      "status": "refuted",
+      "rows": 34,
+      "degree_bound": 4,
+      "numerator_bits": 20,
+      "denominator_bits": 18,
+      "certificate_sha256": "3e06464556abd0a995cddc0fc9e61f6856ed489a5f8cc47b0c54e4459fe21039",
+      "seconds": 0.0012524169869720936
+    },
+    {
+      "bits": 16,
+      "target": "0",
+      "signed": false,
+      "status": "feasible",
+      "seconds": 1.337495632469654e-05
+    },
+    {
+      "bits": 16,
+      "target": "0",
+      "signed": true,
+      "status": "feasible",
+      "seconds": 6.042188033461571e-06
+    },
+    {
+      "bits": 16,
+      "target": "65535",
+      "signed": false,
+      "status": "feasible",
+      "seconds": 4.916917532682419e-06
+    },
+    {
+      "bits": 16,
+      "target": "65535",
+      "signed": true,
+      "status": "feasible",
+      "seconds": 4.58303838968277e-06
+    },
+    {
+      "bits": 32,
+      "target": "-1/3",
+      "signed": false,
+      "status": "refuted",
+      "rows": 33,
+      "degree_bound": 2,
+      "numerator_bits": 33,
+      "denominator_bits": 1,
+      "certificate_sha256": "f2df43901aae2708cbf1f0dfa47c461bb12ff5658d2c60e8db2858becd6fb650",
+      "seconds": 0.0010359170846641064
+    },
+    {
+      "bits": 32,
+      "target": "-1/3",
+      "signed": true,
+      "status": "refuted",
+      "rows": 561,
+      "degree_bound": 4,
+      "numerator_bits": 98,
+      "denominator_bits": 65,
+      "certificate_sha256": "a43f58983a030188e134470c2c6ddda3570b9519c90e158b07ec35edd177a95b",
+      "seconds": 0.03271029097959399
+    },
+    {
+      "bits": 32,
+      "target": "1/3",
+      "signed": false,
+      "status": "refuted",
+      "rows": 529,
+      "degree_bound": 2,
+      "numerator_bits": 98,
+      "denominator_bits": 65,
+      "certificate_sha256": "c0c204469e9dac10c6a6dd851c26a7826bf0a88e7b227666132196578315bf3b",
+      "seconds": 0.06986074987798929
+    },
+    {
+      "bits": 32,
+      "target": "1/3",
+      "signed": true,
+      "status": "refuted",
+      "rows": 593,
+      "degree_bound": 4,
+      "numerator_bits": 98,
+      "denominator_bits": 65,
+      "certificate_sha256": "26303397f74cb7628e07764f08cf9292deed8147256465b5d6e4ebd9541bd782",
+      "seconds": 0.07908104197122157
+    },
+    {
+      "bits": 32,
+      "target": "4294967295/2",
+      "signed": false,
+      "status": "refuted",
+      "rows": 64,
+      "degree_bound": 2,
+      "numerator_bits": 32,
+      "denominator_bits": 1,
+      "certificate_sha256": "44ab3614fd3e62a5966f5dbe3c86578f91ccaafba839edabc133cac19f0ce1a3",
+      "seconds": 0.00207929196767509
+    },
+    {
+      "bits": 32,
+      "target": "4294967295/2",
+      "signed": true,
+      "status": "refuted",
+      "rows": 98,
+      "degree_bound": 4,
+      "numerator_bits": 33,
+      "denominator_bits": 32,
+      "certificate_sha256": "0f1842c294603aff275abccb110b9719b9fd4ed4880ddfe286e11bd1316d9ce2",
+      "seconds": 0.00564854103140533
+    },
+    {
+      "bits": 32,
+      "target": "4294967296/3",
+      "signed": false,
+      "status": "refuted",
+      "rows": 529,
+      "degree_bound": 2,
+      "numerator_bits": 321,
+      "denominator_bits": 238,
+      "certificate_sha256": "2234cbee6d381d9f39140287e9d2ab331ccb2417cbb1cfb25a31c775ca48dddb",
+      "seconds": 0.7940682501066476
+    },
+    {
+      "bits": 32,
+      "target": "4294967296/3",
+      "signed": true,
+      "status": "refuted",
+      "rows": 593,
+      "degree_bound": 4,
+      "numerator_bits": 321,
+      "denominator_bits": 270,
+      "certificate_sha256": "b20b9ca4c9b2c9f66d1a0ea95c2daeef318bc6d9e8529347d088fdd775803c3b",
+      "seconds": 0.7476052911952138
+    },
+    {
+      "bits": 32,
+      "target": "12884901886/3",
+      "signed": false,
+      "status": "refuted",
+      "rows": 33,
+      "degree_bound": 2,
+      "numerator_bits": 33,
+      "denominator_bits": 1,
+      "certificate_sha256": "16fa73f95265f9bac94dad7dda94ba66e68611f5ab2fd882f1b2c1deeb51f586",
+      "seconds": 0.0007857501041144133
+    },
+    {
+      "bits": 32,
+      "target": "12884901886/3",
+      "signed": true,
+      "status": "refuted",
+      "rows": 66,
+      "degree_bound": 4,
+      "numerator_bits": 36,
+      "denominator_bits": 34,
+      "certificate_sha256": "a887b703e4376b944aee3b9c2868fe8b3a522410913acd7433f612d31a315a19",
+      "seconds": 0.0017724158242344856
+    },
+    {
+      "bits": 32,
+      "target": "0",
+      "signed": false,
+      "status": "feasible",
+      "seconds": 2.1415995433926582e-05
+    },
+    {
+      "bits": 32,
+      "target": "0",
+      "signed": true,
+      "status": "feasible",
+      "seconds": 6.3749030232429504e-06
+    },
+    {
+      "bits": 32,
+      "target": "4294967295",
+      "signed": false,
+      "status": "feasible",
+      "seconds": 4.958128556609154e-06
+    },
+    {
+      "bits": 32,
+      "target": "4294967295",
+      "signed": true,
+      "status": "feasible",
+      "seconds": 4.624947905540466e-06
+    },
+    {
+      "bits": 64,
+      "target": "-1/3",
+      "signed": false,
+      "status": "refuted",
+      "rows": 65,
+      "degree_bound": 2,
+      "numerator_bits": 65,
+      "denominator_bits": 1,
+      "certificate_sha256": "d826ab924798843a3ab97f70ea297a3b145d744bfd8cd36243086c1e1596bfc0",
+      "seconds": 0.0009517499711364508
+    },
+    {
+      "bits": 64,
+      "target": "-1/3",
+      "signed": true,
+      "status": "refuted",
+      "rows": 2145,
+      "degree_bound": 4,
+      "numerator_bits": 194,
+      "denominator_bits": 129,
+      "certificate_sha256": "2ba1c520448148228dbab425f4c65377fa57420794dc2b74deb674b84aa7c18c",
+      "seconds": 0.23822849988937378
+    },
+    {
+      "bits": 64,
+      "target": "1/3",
+      "signed": false,
+      "status": "refuted",
+      "rows": 2081,
+      "degree_bound": 2,
+      "numerator_bits": 194,
+      "denominator_bits": 129,
+      "certificate_sha256": "ff695f3ed6ce727035483c2721d22625e176d34b66a9a62f74b14efd578a4d43",
+      "seconds": 0.16806529182940722
+    },
+    {
+      "bits": 64,
+      "target": "1/3",
+      "signed": true,
+      "status": "refuted",
+      "rows": 2209,
+      "degree_bound": 4,
+      "numerator_bits": 194,
+      "denominator_bits": 129,
+      "certificate_sha256": "2479672b7ad3a07b1c0cbe1b2e92cd4362f446a9bf1be1b213b74516dce61233",
+      "seconds": 0.3452933330554515
+    },
+    {
+      "bits": 64,
+      "target": "18446744073709551615/2",
+      "signed": false,
+      "status": "refuted",
+      "rows": 128,
+      "degree_bound": 2,
+      "numerator_bits": 64,
+      "denominator_bits": 1,
+      "certificate_sha256": "93014c5219e50d787d53d63e72640134cbb452e459d7e5c8660d3c7c7b2482e1",
+      "seconds": 0.005995874991640449
+    },
+    {
+      "bits": 64,
+      "target": "18446744073709551615/2",
+      "signed": true,
+      "status": "refuted",
+      "rows": 194,
+      "degree_bound": 4,
+      "numerator_bits": 65,
+      "denominator_bits": 64,
+      "certificate_sha256": "73cfd6da4acd9a41c9f42bc722dd120c29963044b4f02afffbdc10508a491cab",
+      "seconds": 0.00870895804837346
+    },
+    {
+      "bits": 64,
+      "target": "18446744073709551616/3",
+      "signed": false,
+      "status": "refuted",
+      "rows": 2081,
+      "degree_bound": 2,
+      "numerator_bits": 1149,
+      "denominator_bits": 979,
+      "certificate_sha256": "40c620c31df8f08841ed5f6c5065e4b66ab16fa0903004b01fef5aed2cd8fe99",
+      "seconds": 17.573502709157765
+    },
+    {
+      "bits": 64,
+      "target": "18446744073709551616/3",
+      "signed": true,
+      "status": "refuted",
+      "rows": 2209,
+      "degree_bound": 4,
+      "numerator_bits": 1149,
+      "denominator_bits": 1043,
+      "certificate_sha256": "5822f96f9749ec2277d1b27dad1cc07ce9f45f7a7b6d4fdbb7f51875570ce642",
+      "seconds": 16.03706825012341
+    },
+    {
+      "bits": 64,
+      "target": "55340232221128654846/3",
+      "signed": false,
+      "status": "refuted",
+      "rows": 65,
+      "degree_bound": 2,
+      "numerator_bits": 65,
+      "denominator_bits": 1,
+      "certificate_sha256": "33fe47d77dc2e0d6c8e70f67e86fd09dbf76e31cc534ece236e21f4a9ae7a0e4",
+      "seconds": 0.0021324169356375933
+    },
+    {
+      "bits": 64,
+      "target": "55340232221128654846/3",
+      "signed": true,
+      "status": "refuted",
+      "rows": 130,
+      "degree_bound": 4,
+      "numerator_bits": 68,
+      "denominator_bits": 66,
+      "certificate_sha256": "b86b3e307ce4d0b4e366495cd7feaf2ed101db3dfca8dc883fa1b90804a0ae81",
+      "seconds": 0.0600187920499593
+    },
+    {
+      "bits": 64,
+      "target": "0",
+      "signed": false,
+      "status": "feasible",
+      "seconds": 2.3624859750270844e-05
+    },
+    {
+      "bits": 64,
+      "target": "0",
+      "signed": true,
+      "status": "feasible",
+      "seconds": 8.209142833948135e-06
+    },
+    {
+      "bits": 64,
+      "target": "18446744073709551615",
+      "signed": false,
+      "status": "feasible",
+      "seconds": 6.084097549319267e-06
+    },
+    {
+      "bits": 64,
+      "target": "18446744073709551615",
+      "signed": true,
+      "status": "feasible",
+      "seconds": 5.041947588324547e-06
+    }
+  ],
+  "source_sha256": {
+    "certificate.py": "6af6ee71abddf03ae74e1d7b9966d779af8ca7f238263c8f36ed2e30f6056f49",
+    "check.py": "7bbc899a0c572b9476ecd7564eb8dfddf1c0a0a05ed18042fa0039023b776ff4",
+    "PROTOCOL.md": "c284418385510a8690d46fd76fda62bab0de9d59dd5008c7d4fbf417ec840df5"
+  }
+}

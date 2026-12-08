@@ -1,0 +1,20 @@
+{
+  "python": "3.14.6",
+  "python_flint": "0.9.0",
+  "sha256": {
+    "research-audits/dyadic-single-row/affine-orbit-pilot/run.py": "6413cd6561a871d8101385ec836daed2548311fd2a0fe4db8a6cb165a7296fdb",
+    "research-audits/dyadic-single-row/affine-orbit-pilot/protocol.md": "0abb4cd4484715262c79c4958d4ee5e5e523ab9434d2de07985fa6c797b6a40a",
+    "research-audits/original-target-2026-12-05/hermitian-projection/inputs.json": "0c6d644457790dad68c48025b5822617f94ba205332249be3bb830ab2ff169b6",
+    "experiments/deterministic_gram_lll.py": "ddf551f285115e34928e7018e28c46d4b61bdc46565b707d2bf5d4d901ccd89f",
+    "experiments/exact_svp.py": "c5cee8d70aea7c9213aa4e5019510690b0d685c3c0ab2c9af0c2e1967b20890f",
+    "experiments/scalar_schur.py": "934c0f514803288574788061420cefe3ace44acb432cb20e2348973283513ac0",
+    "experiments/sunit_probe.py": "412f12444a3bc9c34c04fea50a6d5ea674d25b46a7dbecd733ade591a3f6b0f2"
+  },
+  "public_case_sha256": {
+    "fresh-nonfree-2": "24ce81b21ca06a87f6d06587e58c1aba581366f5babf41481efdd2093b935122",
+    "hermitian-nonfree-12": "b822954a93e1a2a57aaeb6040453bcbd8ebd42c61f76db9837bdca499a8278f4",
+    "hermitian-nonfree-13": "0530189f535ed7ea61fcbe33d6cd535c7e3b6086472488b989fbb850ca8d90a1",
+    "hermitian-nonfree-14": "5c2b04a0e3e2a013471b75edaab32fbb3dca17ccf9472f9478154994710619b1",
+    "hermitian-nonfree-15": "ebaafc0446c6fb74b5162ef1314d5eaf97b517307f9971e3e6b797c01645b038"
+  }
+}

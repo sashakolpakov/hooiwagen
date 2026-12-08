@@ -1,0 +1,17 @@
+{
+  "wall_cap_seconds": 120,
+  "files": {
+    "research-audits/dyadic-single-row/affine-orbit-diagnostic/all-columns64/check.py": "d86e74a0805d598283b47faae5b57c478600aecf653b5b466f2b07547096f350",
+    "research-audits/dyadic-single-row/affine-orbit-diagnostic/all-columns64/PROTOCOL.md": "d43c7a4fabf1185066f15f6db04aa9a6456b0025c44c53ea2f1fd71a8245d641",
+    "research-audits/dyadic-single-row/affine-orbit-pilot/run.py": "6413cd6561a871d8101385ec836daed2548311fd2a0fe4db8a6cb165a7296fdb",
+    "experiments/deterministic_gram_lll.py": "ddf551f285115e34928e7018e28c46d4b61bdc46565b707d2bf5d4d901ccd89f",
+    "experiments/exact_svp.py": "c5cee8d70aea7c9213aa4e5019510690b0d685c3c0ab2c9af0c2e1967b20890f",
+    "experiments/scalar_schur.py": "934c0f514803288574788061420cefe3ace44acb432cb20e2348973283513ac0",
+    "experiments/sunit_probe.py": "412f12444a3bc9c34c04fea50a6d5ea674d25b46a7dbecd733ade591a3f6b0f2",
+    "research-audits/dyadic-single-row/no-descent-64/input.json": "42f92222a56516740eb934b800595a7bfe55ee1aa7667d6944385397490461c6",
+    "research-audits/dyadic-single-row/no-descent-64/verification-only.json": "3197d3d5d5fd7fb892db058e28be24f0cbcbd4a3d6f44a2cdc5e79b5704b74a7",
+    "research-audits/dyadic-single-row/affine-orbit-degree64/progress.jsonl": "bc32de7ca40fe4263f9280a1f96c3f761431924419dd19ceea10003a994b9b84",
+    "research-audits/dyadic-single-row/affine-orbit-degree64/public-receipt.json": "d263b27766dae384d529189c432af35701e0d37f326a05a7a8d159d1edc723a7",
+    "research-audits/dyadic-single-row/affine-orbit-diagnostic/degree64/results.json": "9812e27928ca83c74f8fea170376257d2385b0b533f1a71d2f3c6ff3bc6705c6"
+  }
+}

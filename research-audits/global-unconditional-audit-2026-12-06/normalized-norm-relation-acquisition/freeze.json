@@ -1,0 +1,33 @@
+{
+  "sha256": {
+    "PROPOSAL.md": "fe6f84ae60a4e82fbbf38adfc99f3588e906959e09f0c40437849c2328b4dade",
+    "PROTOCOL.md": "c66ad25771da994d142f006b360f24041630c0d0446290a28f01571ee08c31dd",
+    "build_panel.py": "3866a72ed5babcedf154ff5c28bbaccd6b38c8a4a92863d2e806f1e24cfe1246",
+    "dependencies.py": "0bb4b58124834cb365daa58925479828e5fe1b028e6e6af8dc57f0947c22a975",
+    "gaussian.py": "c987a296916d160ef29b1189c7e3e326e9e9f1e86f8c080ea4814341a5906396",
+    "relative_bank.py": "a167f5ce784e94c36998016a4ca088724bc20dba5bf1e75ce8f99b4270efc7ba",
+    "normalized_solver.py": "6f35d488eff4fbde29e525d9d9888b151611350a6358306401b1645cb531ad04",
+    "record_io.py": "3ab9d5604f51aabb01d9ea5f27d2cc1b6719a5f11f8d53d5bceb6bd32ba952a1",
+    "case_worker.py": "c9002274e55d599684f3842649d6063c120480f1039dafe52e763949d93e7ea8",
+    "run_panel.py": "d49e851c0c6a3b1daed0810b558d56511598376143581c6c3f115b6e06a626e0",
+    "run_once.py": "f69bede5004f0fcd69f0a4a745f502a2ff77f77f1c5e3efa310c7bd615aff56a",
+    "freeze.py": "c94784050ad312c31971504b6933897f787b75714d228b70755a87bd5209f268",
+    "check_independent.py": "9f60ee0851aafff4626f7b2cceadd88380f75a3dfce0ee2f7c48fe0a1c1b4fe6",
+    "panel.json": "e3e1ab73e5e94d871387ea65b01393453823a27a9a464f95bb8812207b653892",
+    "provenance.json": "e1e44c34dd41a1e3b2eb6a401b7adeb761489b1ff7a557eb3f7dcced9fa95ece",
+    "../dual-gram-relation-acquisition/arithmetic.py": "61a19673a237ad2b9080724909f5c912653fed945fd248270b5082dc13ea43dc",
+    "../dual-gram-relation-acquisition/solver.py": "3f5fba72157b75d4c899b1d57ef8434db96b9c88d498dd4f34e98dc2623146f7",
+    "../dual-gram-relation-acquisition/family_selector.py": "12f0389a3f13a950feab32b2c36b8efe2942b2457e570a00b99cd10b20b63e11",
+    "../dual-gram-relation-acquisition/check_independent_v2.py": "1e4bae6a68cf4fcb14b813ef87cc959b2253d1092e86c778bbd3a51be7e2545f",
+    "../dual-gram-relation-acquisition/panel.json": "7f36db3d5ab2a3f62e4f6c6e117bdb723b69c30ce78b495f735a8b86975fcd5c",
+    "../dual-gram-relation-acquisition/provenance.json": "8a754fc9c4cea493818b09bf963aecd68f46b3d2d61e20efe82598ae4ed1ae79",
+    "../dual-gram-relation-acquisition/freeze.json": "63299ca5efa01ac0be99094197c7ab48b6204e1843519c64e9f789103097712e",
+    "../dual-gram-relation-acquisition/verifier_v2_freeze.json": "494abef3de604c288485a366e647755190b32aa3fd969fea8f7642cf4b54dbf5",
+    "../dual-gram-relation-acquisition/run/results.json": "76ba08757aa767280a250f306ecc48c3b4e44367ca7cb0884a92b0c228a42811",
+    "../dual-gram-relation-acquisition/run/independent_results_v2.json": "e2678ce44deb0a372a638a85c572904e2ebd97b21be7b3f40ea23974da76edc5",
+    "../slope-family-selector/solver.py": "c9afd9cc09312dbbf068ab085e598506d22623efa98b5fa03b4bca387c43b8f3",
+    "../slope-family-selector/check_independent.py": "664b2f9ed3de59c75006c1c45cbc041dafd2852e2ad2e0ece1b63f9a635ce542"
+  },
+  "fixture_and_hash_seconds": 0.04685854213312268,
+  "interpreter": "/Users/sasha/.venvs/global/bin/python"
+}

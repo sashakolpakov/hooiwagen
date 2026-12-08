@@ -1,0 +1,5 @@
+n=2, rank=2, X=2, radix=128, N=2^30, guard=32
+source mu=1, 8 signed words; target mu 1077936129 signed words 4
+nonzero guard words 5064 ordered pairs 25644096 orthogonal 12304
+scaled physical cap 17246980096 universal cap pool 1272
+unmarked comparisons 241 certified via connected irreducibles 241

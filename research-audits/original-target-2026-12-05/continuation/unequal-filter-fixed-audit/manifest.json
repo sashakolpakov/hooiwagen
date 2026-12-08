@@ -1,0 +1,26 @@
+{
+  "scope": "Independent fixed-positive-weight audit only. No variable-weight or spike theorem included. Source files preserved exactly at this audit time.",
+  "created_utc": "2026-12-06T07:37:10.126751+00:00",
+  "files": {
+    "UNEQUAL_FILTER_HIDDEN_SVP.md.txt": {
+      "source": "UNEQUAL_FILTER_HIDDEN_SVP.md",
+      "sha256": "dca6a5ab974592fb64f2c377b9aa057ed39d57939e03a51b4acf161c6bee377f"
+    },
+    "RANDOM_INTEGER_FILTER_SVP.md.txt": {
+      "source": "RANDOM_INTEGER_FILTER_SVP.md",
+      "sha256": "96d1901daa19eff328a07f861c9c424a1a661d48a0095b1dc873cfe4cd7a6525"
+    },
+    "WEIGHTED_FILTER_INTERPOLATION_AUDIT.md.txt": {
+      "source": "research-audits/original-target-2026-12-05/continuation/WEIGHTED_FILTER_INTERPOLATION_AUDIT.md",
+      "sha256": "5c1f1efec5bc57cae5230c873733637986469955ef86343244a29992d17de140"
+    },
+    "UNEQUAL_FILTER_RANK_PRICING.md.txt": {
+      "source": "research-audits/original-target-2026-12-05/continuation/UNEQUAL_FILTER_RANK_PRICING.md",
+      "sha256": "afbbcee8f337586ad146e57264e6d09c076aa8c84e5ebfba7adfee843e8109b9"
+    },
+    "UNEQUAL_FILTER_PRIOR_AUDIT.md.txt": {
+      "source": "research-audits/original-target-2026-12-05/continuation/UNEQUAL_FILTER_PRIOR_AUDIT.md",
+      "sha256": "6fd686fe52d42daef1c6c8f8c0ffb1a475f2efe2b4be36f86e11b21da5c545f9"
+    }
+  }
+}

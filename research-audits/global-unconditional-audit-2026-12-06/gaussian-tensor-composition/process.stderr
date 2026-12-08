@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "/Users/sasha/morerumor/research-audits/global-unconditional-audit-2026-12-06/gaussian-tensor-composition/run.py", line 189, in <module>
+    main()
+    ~~~~^^
+  File "/Users/sasha/morerumor/research-audits/global-unconditional-audit-2026-12-06/gaussian-tensor-composition/run.py", line 138, in main
+    base = bind_dependencies()
+  File "/Users/sasha/morerumor/research-audits/global-unconditional-audit-2026-12-06/gaussian-tensor-composition/run.py", line 37, in bind_dependencies
+    assert theta['source_sha256'] == sha256((old/'solver.py').read_bytes()).hexdigest()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

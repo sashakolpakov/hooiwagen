@@ -1,0 +1,3 @@
+# Public-row reconstruction checks
+
+Run the inverse and line certificate in [the proof](../COMPANION_GRAPH_OPTIMIZATION.md) on \(w=2,4,8,16\), with \(K=256w,\ n=16K,\ Q=nK\). The generator passes only \(n,Q,H\) to the selector. Verify exact physical membership, the two numerical certificates, shell size and equality with the planted pair after the selector returns. Retain the \(n=4,\ Q=16,\ H=13+2X+4X^2+4X^3\) control, including any decline. Enumerate its centered residues to determine the actual minimum independently. Use python-flint for exact polynomial products. The test does not enumerate the exponentially many words in the energy-order bound.

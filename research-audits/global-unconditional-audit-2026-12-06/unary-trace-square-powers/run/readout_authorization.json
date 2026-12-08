@@ -1,0 +1,15 @@
+{
+  "controls_sha256": "e1a058cea229f4158471e3c46359dfcf18a8bd8c37f0663b5fb5df5cea7fd4f6",
+  "panel_sha256": "d917b9f69c3a8d0fafcc388acc88101b4ce931484ae626cfd2236d62ebd2549a",
+  "powers": [
+    {
+      "path": "power_case_0.json",
+      "sha256": "f5ba121e1f7becdd78a1a41fd344e6b0c790e207b128fe6f9673918fa93ec7e6"
+    },
+    {
+      "path": "power_case_1.json",
+      "sha256": "b6c8b2dd044afb3533ec46686ea62e8e9d8d05830dd7573bd7410468af98a0e7"
+    }
+  ],
+  "score_tests": 120
+}

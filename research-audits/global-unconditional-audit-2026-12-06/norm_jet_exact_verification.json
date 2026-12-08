@@ -1,0 +1,83 @@
+{
+  "status": "PASS",
+  "goal_status": "unrestricted exact SVP remains open",
+  "execution": "read-only hashes, ASTs, saved counts, witness arithmetic and links; no solver/checker/tree traversal",
+  "manifest_entries": 34,
+  "initial_inventory_entries": 12,
+  "final_inventory_entries": 17,
+  "source_asts": [
+    "check_independent.py",
+    "common.py",
+    "freeze.py",
+    "prepare_worker.py",
+    "record_io.py",
+    "run_once.py",
+    "run_panel.py",
+    "worker.py"
+  ],
+  "minimum": 44,
+  "counted_nodes_in_bound_replay": 790092,
+  "original_witness_checked": true,
+  "composed_portfolio_exact_cases": 8,
+  "portfolio_scope": "eight separately checked finite cases; no cold replay or uniform QP bound",
+  "documents": [
+    {
+      "file": "README.md",
+      "sha256": "42cdb49415fd1b795e92aa83bbfdc6a3fa0245b1b2a6c4a6efcc3451a25ff03e"
+    },
+    {
+      "file": "SOCRATIC_DISCUSSION.md",
+      "sha256": "7e6a383c38df07cf01d655b0dcf1c429f6606f55e8156e089f672aa2f6dc85ba"
+    },
+    {
+      "file": "USEFUL_TRICKS_LEDGER.md",
+      "sha256": "b08290661eb441298bfb9496aba61096283042160a5ac6033d62b7c86b3977fd"
+    },
+    {
+      "file": "SPARSE_NORM_JETS_AND_EXACT_READOUT_CONTINUATION.md",
+      "sha256": "245f03d703c3c0b933827fe0d8cd7c110edd1e33dfc332e21724f4a502d68295"
+    },
+    {
+      "file": "RAMIFIED_SPARSE_TENSOR_CONTINUATION.md",
+      "sha256": "9ad0fb23e2201b77165da000323eeabce6d69c654ae38bbbe091cb1161ac8504"
+    },
+    {
+      "file": "RANDOMIZED_PHYSICAL_COEFFICIENT_MODULES.md",
+      "sha256": "3e675648ad37ffee83b4008bfbb2c9e3174bebab3ccb7f69e29e5ca2019c82fc"
+    },
+    {
+      "file": "TRACE_NORMALIZED_NORM_JET_RESIDUES.md",
+      "sha256": "fe8e1b9ba75601ada60e75870885c3e0c7e21e810aa6b8e91f1b84fa5a798e59"
+    },
+    {
+      "file": "TRACE_NORM_JET_INDEPENDENT_AUDIT.md",
+      "sha256": "de58c3f2839856d0db2c1a07ea52d4f3a7dd418251fab0034afd3d5e7cfb1665"
+    },
+    {
+      "file": "AFFINE_UNIT_NORM_ACTION_SCOPE.md",
+      "sha256": "0b9206e37f2bbf77051040a8bdb2635d7fecb2605770814504646982e7f06a58"
+    },
+    {
+      "file": "coupled-exact-gram-fallback/README.md",
+      "sha256": "391b5fc394664e1a91ad1adad5da4432be75ec6c3e83f920ff72bd9be3ab27fe"
+    },
+    {
+      "file": "coupled-exact-gram-fallback/INDEPENDENT_REVIEW.md",
+      "sha256": "bfb29972dbdf6b038f10533ab42788393d2f807050de7cde7ca06d04720f8470"
+    },
+    {
+      "file": "coupled-exact-gram-fallback/PROTOCOL.md",
+      "sha256": "86314816dd57a9dae9b53f0defa54fd9800258a96397ca4b151c0564fb54e773"
+    },
+    {
+      "file": "coupled-exact-gram-fallback/SOURCE_PREFLIGHT.md",
+      "sha256": "cc0dc8daa2d6e9b6ecd7d70f4348e88c0fb2b702c4c278dc71c89c869813f6b5"
+    }
+  ],
+  "local_links": 202,
+  "freeze_sha256": "052c895658bb74cd90addd4c02af53e969a53c7deebb905cf269b796c08a8088",
+  "results_sha256": "da2e6de6d76245f1658ce25e0441f03f9281989ab6fd34096301c89e95590c4c",
+  "independent_sha256": "f6f3a2c07137fdecc7af521c8ec71b534cd5bdad1cba563c3b84bf2f2f1999c9",
+  "verifier_sha256": "e7199ff6a2f51ad4f7f24585819eafff0659553e0f1dbd24e0acb82feae2af04",
+  "seconds": 0.028018500190228224
+}

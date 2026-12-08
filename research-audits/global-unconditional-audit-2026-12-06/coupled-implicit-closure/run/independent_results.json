@@ -1,0 +1,55 @@
+{
+  "status": "PASS",
+  "global_lower_bound": 34,
+  "upper_bound": 45,
+  "complete": true,
+  "scope": "Complete anchors and edges; no SCC recomputation or closure DP.",
+  "source": {
+    "coupled-bellman-potentials/input.json": "5fa74655dff809f5e58eaa8f3c96969856bb07342d32743f5046f542ffc600c9",
+    "coupled-bellman-potentials/run/results.json": "3e86356a7a154f83bceccab94fd8966c1d0168b9131ee06b81b9392cbbf79d28",
+    "coupled-bellman-potentials/run/independent_results.json": "1ea9336f3f2d87322c4e2ebf92316e8ba52d1d9be64537f2c07da6d295514df0",
+    "coupled-bellman-gap-cover/run/result.json": "d963b318d27fa952fe0167951c0fb660820157aae2d6adc01d3eee2d35ee5786",
+    "coupled-component-closure/run/results.json": "51394fbd71fe2ade6579df645bcfb2f8cd4e3b2b3b6f9dc47ed72b055f11b1ff",
+    "coupled-component-closure/run/independent_results.json": "b79179e13175133dfe69f315cd44dcd2c212ce622d1674e43ae4e7481ef4b2b6"
+  },
+  "freeze_sha256": "f1826e4e9e39d0ee844bf47c949e4619919ee73c1034c2271b80ad106816171e",
+  "prepare_sha256": "466fa13da229d07dd675e72f78706d1ea654c13f8fef3676a72bda159183f851",
+  "results_sha256": "87cac3a99e25bead8133113eca4c38188720ed335d803a4e05d74e8300048e22",
+  "result_status": "UNKNOWN",
+  "minimum": null,
+  "anchors": 1329427,
+  "signed_nodes": 2139655,
+  "survivors": 2008661,
+  "matching_rank_nodes": 2008673,
+  "matching_positive_nodes": 1250704,
+  "cyclic_rank_fibers": 1,
+  "positive_survivors": 1250692,
+  "work": {
+    "scalar_reads": 19922944,
+    "rank_values_checked": 4980736,
+    "actions": 23929686,
+    "prefixes": 55867572,
+    "cut_actions": 23892528,
+    "full_actions": 37158,
+    "omitted_suffixes": 327007404,
+    "retained_edges": 26595698,
+    "equal_rank_edges": 25058494
+  },
+  "corruption_spot_reads": 4,
+  "corruptions_rejected": {
+    "anchor_bit": true,
+    "signed_rank_sentinel": true,
+    "cutoff_counter": true
+  },
+  "artifact_hashes": {
+    "anchors.bits": "c861e928ff0efa303ebfb08d66e8ea9d87571bc929dc85ac93d57de1cfa2d410",
+    "ranks.u32": "e10422ebf9d43bf2b12dc1594d7874b17c920557790c6c735d0f27f5c679e300",
+    "backend_result.json": "7c94aa44c34881bee8329a97acd376bba15fd8a16393d5fe8ba7f041796d667c",
+    "independent_stream.json": "81b44cb99f6a8c8e3e2704e31d00b789592947fe62b9cba48b641601e6971c2d"
+  },
+  "producer_instrumentation": {
+    "dfs_frames_max": 1329832,
+    "tarjan_stack_max": 2008663
+  },
+  "seconds": 3.7962119169533253
+}

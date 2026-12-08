@@ -1,0 +1,18 @@
+{
+  "all_nontiming_fields_match": true,
+  "source_results_sha256": "b321cce016f5b3532fc829996fb35d617a1098d1b0539c00fd002d2cb171a876",
+  "seconds": 0.34567845915444195,
+  "squared_coset_minimum": 4,
+  "full_coset_shell_count": 2608,
+  "affine_rank_lower_bound": 128,
+  "graph_squared_minimum": "5",
+  "full_graph_first_shell_count": 16128,
+  "frozen_sources": {
+    "research-audits/lee-local-density/exact-floor-audit/parity/check.py": "9ff59591213ec69b48b17c66777ce26844b7c41ac9f1fce0d853f2335a1e7cb9",
+    "research-audits/lee-local-density/exact-floor-audit/parity/PROTOCOL.md": "231b697d513398f98abc55ecd486f99e09c586021bc7daf8928bd30d57d493aa",
+    "research-audits/lee-local-density/exact-floor-audit/results.json": "747353a41b4097726ceab4d11dbc27fd92e6156be72cc2f60d18e2b1948ef324",
+    "research-audits/lee-local-density/exact-floor-audit/manifest.json": "e2f9f7e0ef04d1b3a3af35b377c760a046f81c32dabf54f019876367fe42ab5e",
+    "research-audits/lee-local-density/exact-floor-audit/check.py": "0c2a683fa839dcbf89acd466a48ae8ddf9cec51ba42975b0b52e7cb456f55016",
+    "experiments/dense_odd_syndrome_cosets.py": "a70b9ca2c78c58d9542db554fe2327d0c0178143513098183f8641df6bf2c1c1"
+  }
+}

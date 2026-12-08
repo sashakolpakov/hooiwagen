@@ -1,0 +1,8 @@
+{
+  "cap_seconds": 45,
+  "returncode": 0,
+  "seconds": 0.5411389588844031,
+  "stderr": "",
+  "stdout": "{\"status\": \"PASS\", \"cases\": 8, \"seconds\": 0.429460208164528}\n",
+  "timed_out": false
+}

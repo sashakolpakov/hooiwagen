@@ -1,0 +1,31 @@
+{
+  "original_archive": "/private/tmp/hooiwagen-trinomial-three-v1",
+  "frozen_files": [
+    {
+      "archived": "frozen/protocol.json",
+      "original_path": "/private/tmp/hooiwagen-trinomial-three-v1/protocol.json",
+      "sha256": "5931585adbc0a699c75fd31a5cbfea10013cd434d26ac260e098596cbdb5076e"
+    },
+    {
+      "archived": "frozen/replay.py",
+      "original_path": "/private/tmp/hooiwagen-trinomial-three-v1/replay.py",
+      "sha256": "8dd5da57bf926221ea4d847bef548aca0d52678fd6e62f9046670e710daf2f4c"
+    },
+    {
+      "archived": "frozen/results.json",
+      "original_path": "/private/tmp/hooiwagen-trinomial-three-v1/results.json",
+      "sha256": "b7640955935e0be430887517a3833d99125d5bddd4f36db3ece65d3c952d880c"
+    },
+    {
+      "archived": "frozen/native.gp",
+      "original_path": "/Users/sasha/morerumor/experiments/dyadic_winding_reconstruction.gp",
+      "sha256": "894a23dd624135afb291f66cf2755398af2ee14c51dfde227efed844edd0252e"
+    }
+  ],
+  "post_audit_supplement": {
+    "path": "independent-proof.md",
+    "original_path": "/private/tmp/hooiwagen-trinomial-three-v1/PROOF.md",
+    "sha256": "aa8f36db2fbbc028687193224cbd9a1623794c757b2c394770edc940a89d3bc7"
+  },
+  "scope": "The four recognition cases were frozen before results. The known boundary shell was independently replicated. No released manuscript files were changed."
+}

@@ -1,0 +1,69 @@
+{
+  "all_rank_controls": [
+    {
+      "delta_4": 1,
+      "diagonal_blocks": [
+        1,
+        100
+      ],
+      "full_determinant_floor_would_be_false": true,
+      "gram_determinant": 100000000,
+      "witness_energy": 1
+    },
+    {
+      "delta_4": 16,
+      "diagonal_blocks": [
+        2,
+        6
+      ],
+      "full_determinant_floor_would_be_false": true,
+      "gram_determinant": 20736,
+      "witness_energy": 2
+    }
+  ],
+  "budget_checks": 36,
+  "complete_main_minima_checked": 30,
+  "counter_identity_checks": 36,
+  "imports_pruning_backend": false,
+  "original_gram_witnesses_checked": 72,
+  "smith_checks": [
+    {
+      "independent_flint_snf_matches": true,
+      "name": "ordinary-prefix-modulus"
+    },
+    {
+      "independent_flint_snf_matches": true,
+      "name": "even-minimum-six"
+    },
+    {
+      "independent_flint_snf_matches": true,
+      "name": "norm97-primitive"
+    },
+    {
+      "independent_flint_snf_matches": true,
+      "name": "norm97-large-shear"
+    },
+    {
+      "independent_flint_snf_matches": true,
+      "name": "norm97-large-scale"
+    },
+    {
+      "independent_flint_snf_matches": true,
+      "name": "unitary-I193"
+    },
+    {
+      "independent_flint_snf_matches": true,
+      "name": "dense-n8-q16"
+    },
+    {
+      "independent_flint_snf_matches": true,
+      "name": "tiny-marked-11-4"
+    },
+    {
+      "independent_flint_snf_matches": true,
+      "name": "tiny-marked-101-11"
+    }
+  ],
+  "status": "PASS",
+  "tiny_independent_status": "PASS"
+}

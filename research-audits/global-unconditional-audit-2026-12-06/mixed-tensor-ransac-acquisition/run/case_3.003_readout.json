@@ -1,0 +1,655 @@
+{
+  "annihilator": [
+    [
+      [
+        "1",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ]
+    ],
+    [
+      [
+        "0",
+        "0"
+      ],
+      [
+        "1",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ]
+    ],
+    [
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "1",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ]
+    ],
+    [
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "1",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ]
+    ],
+    [
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "1",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ]
+    ],
+    [
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "1",
+        "0"
+      ]
+    ]
+  ],
+  "equations": [
+    [
+      {
+        "exponents": [
+          0,
+          0
+        ],
+        "coefficient": [
+          "1",
+          "0"
+        ]
+      }
+    ],
+    [
+      {
+        "exponents": [
+          1,
+          0
+        ],
+        "coefficient": [
+          "2",
+          "0"
+        ]
+      }
+    ],
+    [
+      {
+        "exponents": [
+          2,
+          0
+        ],
+        "coefficient": [
+          "1",
+          "0"
+        ]
+      },
+      {
+        "exponents": [
+          0,
+          1
+        ],
+        "coefficient": [
+          "-2",
+          "0"
+        ]
+      }
+    ],
+    [
+      {
+        "exponents": [
+          0,
+          1
+        ],
+        "coefficient": [
+          "4",
+          "0"
+        ]
+      }
+    ],
+    [
+      {
+        "exponents": [
+          1,
+          1
+        ],
+        "coefficient": [
+          "2",
+          "0"
+        ]
+      }
+    ],
+    [
+      {
+        "exponents": [
+          0,
+          2
+        ],
+        "coefficient": [
+          "1",
+          "0"
+        ]
+      }
+    ]
+  ],
+  "trials": [
+    {
+      "trial": 0,
+      "weights": [
+        [
+          11,
+          43,
+          54,
+          41,
+          3,
+          39
+        ],
+        [
+          45,
+          42,
+          51,
+          63,
+          8,
+          1
+        ],
+        [
+          7,
+          15,
+          0,
+          23,
+          51,
+          38
+        ]
+      ],
+      "compressed": [
+        [
+          {
+            "exponents": [
+              2,
+              0
+            ],
+            "coefficient": [
+              "54",
+              "0"
+            ]
+          },
+          {
+            "exponents": [
+              1,
+              1
+            ],
+            "coefficient": [
+              "6",
+              "0"
+            ]
+          },
+          {
+            "exponents": [
+              1,
+              0
+            ],
+            "coefficient": [
+              "86",
+              "0"
+            ]
+          },
+          {
+            "exponents": [
+              0,
+              2
+            ],
+            "coefficient": [
+              "39",
+              "0"
+            ]
+          },
+          {
+            "exponents": [
+              0,
+              1
+            ],
+            "coefficient": [
+              "56",
+              "0"
+            ]
+          },
+          {
+            "exponents": [
+              0,
+              0
+            ],
+            "coefficient": [
+              "11",
+              "0"
+            ]
+          }
+        ],
+        [
+          {
+            "exponents": [
+              2,
+              0
+            ],
+            "coefficient": [
+              "51",
+              "0"
+            ]
+          },
+          {
+            "exponents": [
+              1,
+              1
+            ],
+            "coefficient": [
+              "16",
+              "0"
+            ]
+          },
+          {
+            "exponents": [
+              1,
+              0
+            ],
+            "coefficient": [
+              "84",
+              "0"
+            ]
+          },
+          {
+            "exponents": [
+              0,
+              2
+            ],
+            "coefficient": [
+              "1",
+              "0"
+            ]
+          },
+          {
+            "exponents": [
+              0,
+              1
+            ],
+            "coefficient": [
+              "150",
+              "0"
+            ]
+          },
+          {
+            "exponents": [
+              0,
+              0
+            ],
+            "coefficient": [
+              "45",
+              "0"
+            ]
+          }
+        ],
+        [
+          {
+            "exponents": [
+              1,
+              1
+            ],
+            "coefficient": [
+              "102",
+              "0"
+            ]
+          },
+          {
+            "exponents": [
+              1,
+              0
+            ],
+            "coefficient": [
+              "30",
+              "0"
+            ]
+          },
+          {
+            "exponents": [
+              0,
+              2
+            ],
+            "coefficient": [
+              "38",
+              "0"
+            ]
+          },
+          {
+            "exponents": [
+              0,
+              1
+            ],
+            "coefficient": [
+              "92",
+              "0"
+            ]
+          },
+          {
+            "exponents": [
+              0,
+              0
+            ],
+            "coefficient": [
+              "7",
+              "0"
+            ]
+          }
+        ]
+      ],
+      "groebner": [
+        [
+          {
+            "exponents": [
+              0,
+              0
+            ],
+            "coefficient": [
+              "1",
+              "0"
+            ]
+          }
+        ]
+      ],
+      "consensus": [
+        {
+          "equation_index": 0,
+          "passed": true,
+          "groebner": [
+            [
+              {
+                "exponents": [
+                  0,
+                  0,
+                  0
+                ],
+                "coefficient": [
+                  "1",
+                  "0"
+                ]
+              }
+            ]
+          ]
+        },
+        {
+          "equation_index": 1,
+          "passed": true,
+          "groebner": [
+            [
+              {
+                "exponents": [
+                  0,
+                  0,
+                  0
+                ],
+                "coefficient": [
+                  "1",
+                  "0"
+                ]
+              }
+            ]
+          ]
+        },
+        {
+          "equation_index": 2,
+          "passed": true,
+          "groebner": [
+            [
+              {
+                "exponents": [
+                  0,
+                  0,
+                  0
+                ],
+                "coefficient": [
+                  "1",
+                  "0"
+                ]
+              }
+            ]
+          ]
+        },
+        {
+          "equation_index": 3,
+          "passed": true,
+          "groebner": [
+            [
+              {
+                "exponents": [
+                  0,
+                  0,
+                  0
+                ],
+                "coefficient": [
+                  "1",
+                  "0"
+                ]
+              }
+            ]
+          ]
+        },
+        {
+          "equation_index": 4,
+          "passed": true,
+          "groebner": [
+            [
+              {
+                "exponents": [
+                  0,
+                  0,
+                  0
+                ],
+                "coefficient": [
+                  "1",
+                  "0"
+                ]
+              }
+            ]
+          ]
+        },
+        {
+          "equation_index": 5,
+          "passed": true,
+          "groebner": [
+            [
+              {
+                "exponents": [
+                  0,
+                  0,
+                  0
+                ],
+                "coefficient": [
+                  "1",
+                  "0"
+                ]
+              }
+            ]
+          ]
+        }
+      ],
+      "full_consensus": true,
+      "sampling": {
+        "kind": "empty"
+      }
+    }
+  ],
+  "readout_complete": false,
+  "nonzero_word_excluded": false,
+  "lines": [],
+  "counts": {
+    "random_trials": 1,
+    "compression_groebner_calls": 1,
+    "consensus_groebner_calls": 6,
+    "zero_dimensional_solves": 0,
+    "slices": 0,
+    "joint_field_calls": 0,
+    "resultants": 0,
+    "field_factorizations": 0,
+    "line_intersections": 0,
+    "infinity_gcd_calls": 6
+  },
+  "finite_family_empty": true,
+  "infinity_squared_accepted": false,
+  "infinity_mixed_equations": [
+    [],
+    [],
+    [
+      {
+        "exponents": [
+          0
+        ],
+        "coefficient": [
+          "1",
+          "0"
+        ]
+      }
+    ],
+    [],
+    [
+      {
+        "exponents": [
+          1
+        ],
+        "coefficient": [
+          "2",
+          "0"
+        ]
+      }
+    ],
+    [
+      {
+        "exponents": [
+          2
+        ],
+        "coefficient": [
+          "1",
+          "0"
+        ]
+      }
+    ]
+  ],
+  "infinity_gcd": [
+    {
+      "exponents": [
+        0
+      ],
+      "coefficient": [
+        "1",
+        "0"
+      ]
+    }
+  ],
+  "status": "declined_no_accepted_family",
+  "seconds": 0.30108699994161725
+}

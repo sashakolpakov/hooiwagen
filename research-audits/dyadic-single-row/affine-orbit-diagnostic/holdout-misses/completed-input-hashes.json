@@ -1,0 +1,143 @@
+{
+  "selector_results_sha256": "c9b24f31b1a3731e67b0edcb7e66b6b71b2c85693c8786a5f8e7924aafff828f",
+  "grade_comparison_sha256": "9a375b9d3d8b5893587acd6b5ed662a956e37ecb850f8c84ab679fd6ab6a9183",
+  "cases": [
+    {
+      "id": "order17-base",
+      "selector_outcome": "hit"
+    },
+    {
+      "id": "order17-failed-sampler",
+      "selector_outcome": "hit"
+    },
+    {
+      "id": "fresh-nonfree-0",
+      "selector_outcome": "hit"
+    },
+    {
+      "id": "fresh-free-0",
+      "selector_outcome": "hit"
+    },
+    {
+      "id": "fresh-nonfree-1",
+      "selector_outcome": "hit"
+    },
+    {
+      "id": "fresh-free-1",
+      "selector_outcome": "hit"
+    },
+    {
+      "id": "fresh-free-2",
+      "selector_outcome": "hit"
+    },
+    {
+      "id": "fresh-nonfree-3",
+      "selector_outcome": "hit"
+    },
+    {
+      "id": "fresh-free-3",
+      "selector_outcome": "hit"
+    },
+    {
+      "id": "fresh-nonfree-4",
+      "selector_outcome": "hit"
+    },
+    {
+      "id": "fresh-nonfree-5",
+      "selector_outcome": "hit"
+    },
+    {
+      "id": "fresh-nonfree-6",
+      "selector_outcome": "miss"
+    },
+    {
+      "id": "fresh-nonfree-7",
+      "selector_outcome": "hit"
+    },
+    {
+      "id": "fresh-nonfree-8",
+      "selector_outcome": "hit"
+    },
+    {
+      "id": "fresh-nonfree-9",
+      "selector_outcome": "hit"
+    },
+    {
+      "id": "fresh-nonfree-10",
+      "selector_outcome": "hit"
+    },
+    {
+      "id": "fresh-nonfree-11",
+      "selector_outcome": "hit"
+    },
+    {
+      "id": "delayed-grade-2",
+      "selector_outcome": "unsupported_rank"
+    },
+    {
+      "id": "delayed-grade-4",
+      "selector_outcome": "unsupported_rank"
+    },
+    {
+      "id": "pullback-nonfree-0",
+      "selector_outcome": "hit"
+    },
+    {
+      "id": "pullback-nonfree-1",
+      "selector_outcome": "hit"
+    },
+    {
+      "id": "pullback-nonfree-2",
+      "selector_outcome": "hit"
+    },
+    {
+      "id": "pullback-nonfree-3",
+      "selector_outcome": "hit"
+    },
+    {
+      "id": "pullback-nonfree-4",
+      "selector_outcome": "hit"
+    },
+    {
+      "id": "pullback-nonfree-5",
+      "selector_outcome": "hit"
+    },
+    {
+      "id": "pullback-nonfree-6",
+      "selector_outcome": "hit"
+    },
+    {
+      "id": "pullback-nonfree-7",
+      "selector_outcome": "hit"
+    }
+  ],
+  "per_case": {
+    "order17-base": "a31a1cb717fcb466d3dc34575a8f7d0e62dc3a3c818fcfd6fbc66b872a5196a6",
+    "order17-failed-sampler": "90651650eb311e5fba346983d8548e8345ad512abbc7cbc927ca729e33f8a383",
+    "fresh-nonfree-0": "40aed6e41c3fd209cfd7cf12edc26eb07720cc58be99394794b458011b178ec1",
+    "fresh-free-0": "c35e0004938193d95179d36ea997a78a4361c6eaad76709dfdb5d416b85c102d",
+    "fresh-nonfree-1": "76492f47ed27e151511d992312d6c007e78872b6c0c503278f973ade6479ab38",
+    "fresh-free-1": "2602ae145481229418caf28beb10fe59b613e0e14ef9f95bbb835501eaff1eea",
+    "fresh-free-2": "ea3f0ad0d41d071172d34491fae833d91b9a1a454ae9dc6de34d1f161b5a0f56",
+    "fresh-nonfree-3": "6e820da7bc85bab5f4c2512fd648f592d1afe9ef436d2d63a2d8a46a9833ee76",
+    "fresh-free-3": "2b9d2aa80749dcddd147f0760fe251fc7a2a2c46820ee412a4d20d1544f88ad9",
+    "fresh-nonfree-4": "ee6b5d69c3b45b8c12382340fd51f06e7a27155b0041ace4265821af978326b3",
+    "fresh-nonfree-5": "710d1317aa296168d627915128481dac2be4a7154e972dd833465cf117739746",
+    "fresh-nonfree-6": "32628a9f4538e612502be5871ce5c089274f2adf8cf94fdc0137e30fff2ec497",
+    "fresh-nonfree-7": "d74eadb6c26daaa418ff2c9e21bb9221823f97337a37157019972173679d2966",
+    "fresh-nonfree-8": "76c8a47b852d8d1845123e709ef15d2c723e550f6a825aade7e45a4810b69574",
+    "fresh-nonfree-9": "50b1262e579ddcbd670494f9c7a0960937754a53b1071cfa2faeb2b9d14cbbf1",
+    "fresh-nonfree-10": "230a58cb6a09600f444c744cb8417011d49f6571442315d57389d7fd35151313",
+    "fresh-nonfree-11": "1d45fcb87bda562c3735e6d8885a63fe9756e5efcbb829fbcabd7c3792fb123c",
+    "delayed-grade-2": "e7ff32844ab3a82b32405a6fd2b3065193c71e879a7f5e9e573abcaf26ad58f0",
+    "delayed-grade-4": "c3f0586cfddb0eb70349dfa9d9783b354e42743e91167240f34e495a04549ba2",
+    "pullback-nonfree-0": "014e6e0838088296050d04a81678bcb2b5db50bb27f2ba07fb0b9a2138b2bd6e",
+    "pullback-nonfree-1": "1c7bbfadd833cc34e90a190419ca8cbd94aed05ae12f2fcd8b828608a9b89ca4",
+    "pullback-nonfree-2": "8bc08aeacb6e01e1514f9f06e75b0af18f1399bb9d682f1731b2d00434cf7a4c",
+    "pullback-nonfree-3": "3541c852631811b7c06de1e555644a0ac41e9573d40b59733c9c0c5d76ff764c",
+    "pullback-nonfree-4": "b38c168ebe70e1ab4f00143da453506822149336ed40eb0c3cd7a36a2c259a0b",
+    "pullback-nonfree-5": "fc0f418181a93056658131ca2cd79f08a1a1195c0ea5abd3706d434fd2e29215",
+    "pullback-nonfree-6": "ef99c1734742e261a9e81376607d860e6f548e3124f1f1061cebbc70c8465db9",
+    "pullback-nonfree-7": "880707798a13df3187ffae6e6a2a5dd319c6ba9dc725e85ce30208a57f726f82"
+  }
+}

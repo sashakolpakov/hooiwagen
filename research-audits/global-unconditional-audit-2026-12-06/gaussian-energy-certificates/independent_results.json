@@ -1,0 +1,229 @@
+{
+  "artifact_sha256": "706f21fd75e1b99e0f2282fbc59420b999a83435a047b83347a1918f85aa3bd9",
+  "cases": [
+    {
+      "bezout_certificates_checked": 3,
+      "correlation_leaves_checked": 3,
+      "energy_content": 2,
+      "energy_contexts_checked": 170,
+      "gaussian_divisions_checked": 7,
+      "name": "main-cap17",
+      "pfaffian_divisor": 2,
+      "polynomial_identities": 6,
+      "smith_product_first_two": 4,
+      "status": "PASS",
+      "two_by_two_minors_checked": 36,
+      "work_counter_checks": 3
+    },
+    {
+      "bezout_certificates_checked": 1,
+      "correlation_leaves_checked": 1,
+      "energy_content": 2,
+      "energy_contexts_checked": 36,
+      "gaussian_divisions_checked": 1,
+      "name": "main-boundary18",
+      "pfaffian_divisor": 2,
+      "polynomial_identities": 6,
+      "smith_product_first_two": 4,
+      "status": "PASS",
+      "two_by_two_minors_checked": 36,
+      "witness_energy": 18,
+      "work_counter_checks": 3
+    },
+    {
+      "bezout_certificates_checked": 0,
+      "correlation_leaves_checked": 0,
+      "energy_content": 2,
+      "energy_contexts_checked": 20,
+      "gaussian_divisions_checked": 0,
+      "name": "energy-control5",
+      "pfaffian_divisor": 2,
+      "polynomial_identities": 6,
+      "smith_product_first_two": 4,
+      "status": "PASS",
+      "two_by_two_minors_checked": 36,
+      "work_counter_checks": 3
+    },
+    {
+      "bezout_certificates_checked": 1,
+      "correlation_leaves_checked": 1,
+      "energy_content": 2,
+      "energy_contexts_checked": 12,
+      "gaussian_divisions_checked": 1,
+      "name": "energy-boundary6",
+      "pfaffian_divisor": 2,
+      "polynomial_identities": 6,
+      "smith_product_first_two": 4,
+      "status": "PASS",
+      "two_by_two_minors_checked": 36,
+      "witness_energy": 6,
+      "work_counter_checks": 3
+    },
+    {
+      "bezout_certificates_checked": 0,
+      "correlation_leaves_checked": 0,
+      "energy_content": 1,
+      "energy_contexts_checked": 4,
+      "gaussian_divisions_checked": 0,
+      "name": "pure-axis",
+      "pfaffian_divisor": 1,
+      "polynomial_identities": 6,
+      "smith_product_first_two": 1,
+      "status": "PASS",
+      "two_by_two_minors_checked": 36,
+      "witness_energy": 4,
+      "work_counter_checks": 3
+    },
+    {
+      "input_rejection_checked": true,
+      "name": "odd-modulus-invalid",
+      "status": "PASS"
+    }
+  ],
+  "checker_sha256": "ab58609d3391cc2f9ad2479ef0b4d08727e8b9eb39f9b9e8dec21f6af52d91d1",
+  "corruption_checks": [
+    {
+      "name": "energy_coverage",
+      "reason": "incomplete or reordered energy coverage",
+      "rejected": true
+    },
+    {
+      "name": "polynomial_coefficient",
+      "reason": "wrong defining polynomial S",
+      "rejected": true
+    },
+    {
+      "name": "bezout_identity",
+      "reason": "Bezout identity failed",
+      "rejected": true
+    }
+  ],
+  "imports_constructor": false,
+  "panel_sha256": "d703e43a26944872b051477df58dba511cc5881710ba68d1a4bef3a9c584d21f",
+  "physical_reference": {
+    "box_points_checked": 6561,
+    "cap": 18,
+    "coordinate_bound": 4,
+    "minimum": 18,
+    "nonzero_vectors": [
+      {
+        "energy": 18,
+        "x": [
+          -4,
+          -1
+        ],
+        "y": [
+          0,
+          -1
+        ]
+      },
+      {
+        "energy": 18,
+        "x": [
+          -1,
+          0
+        ],
+        "y": [
+          -1,
+          -4
+        ]
+      },
+      {
+        "energy": 18,
+        "x": [
+          -1,
+          4
+        ],
+        "y": [
+          -1,
+          0
+        ]
+      },
+      {
+        "energy": 18,
+        "x": [
+          0,
+          -1
+        ],
+        "y": [
+          4,
+          -1
+        ]
+      },
+      {
+        "energy": 18,
+        "x": [
+          0,
+          1
+        ],
+        "y": [
+          -4,
+          1
+        ]
+      },
+      {
+        "energy": 18,
+        "x": [
+          1,
+          -4
+        ],
+        "y": [
+          1,
+          0
+        ]
+      },
+      {
+        "energy": 18,
+        "x": [
+          1,
+          0
+        ],
+        "y": [
+          1,
+          4
+        ]
+      },
+      {
+        "energy": 18,
+        "x": [
+          4,
+          1
+        ],
+        "y": [
+          0,
+          1
+        ]
+      }
+    ],
+    "physical_coordinates": "x0,x1,y0,y1",
+    "status": "PASS",
+    "theta": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      8
+    ]
+  },
+  "seconds": 0.007580667035654187,
+  "status": "PASS",
+  "weaker_two_energy_survivor": {
+    "S": 2,
+    "T": 2,
+    "energy": 4
+  }
+}

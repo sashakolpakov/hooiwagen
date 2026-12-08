@@ -1,0 +1,14 @@
+{
+  "files": {
+    "gram-only-root-spans/run.py": "0476d1a9e9a8c0e1f1a3477fc95ce0c4a38f1fe6d3d46131067a5dcb00086f4e",
+    "gram-only-root-spans/selector.gp": "9218bbeab92028d333bad62bd3a314e015aad1a0d1745a88af5616a230d9a26d",
+    "gram-only-root-spans/reference.gp": "d57b34f965b8b52ca5fdc4967e025b800af11c303e26d0e38ecb9ec8d29b32d0",
+    "gram-only-root-spans/inputs.json": "9f5d9997870ea6e8fd4a8b83bda2bb0b623ccd2b05a8aba6ddaf206bfd638122",
+    "gram-only-root-spans/protocol.json": "0799ede13a2bcac86ba7a8a646c64e06f6d9bae9e0c1040cfbc58496ea8319f1",
+    "gram-only-graph-acquisition/manifest.json": "9e73610682e119e699ac4a95b3cf25f246f269fe6aca502c65c3e7133c2b4507",
+    "gram-only-graph-acquisition/public.json": "3fd544abc4f85977f02bc043db5062173aa4fa116614ccd5143471b8c27c24a1",
+    "gram-only-graph-acquisition/points.jsonl": "ce9e2bb28d7bf9b1a8b415806bac93b2bd1323049d1f0009a405a3c0ba11af6f"
+  },
+  "gp": "/opt/homebrew/Cellar/pari/2.17.4/bin/gp-2.17",
+  "gp_sha256": "8f9d67b6b86a84b0ee531e14dafd2f380df74803acbb42cfe8a8febc17c014e2"
+}

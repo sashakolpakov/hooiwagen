@@ -1,0 +1,272 @@
+{
+  "post_selection_diagnostic": true,
+  "manifest_sha256": "a8a489fa3532bc26fed96b2830b0d5d24987d0acd20524362f01338a226af31e",
+  "cases": [
+    {
+      "id": "historical-314",
+      "seeds": {
+        "column": {
+          "seed_grade": 16,
+          "hidden_support": "second_track",
+          "axes_in_saturation_unsigned": 64,
+          "orbit_pricer_status": "complete",
+          "axes_found_by_orbit_pricer_unsigned": 64
+        },
+        "pair": {
+          "seed_grade": 56,
+          "hidden_support": "second_track",
+          "axes_in_saturation_unsigned": 64,
+          "orbit_pricer_status": "complete",
+          "axes_found_by_orbit_pricer_unsigned": 64
+        }
+      }
+    },
+    {
+      "id": "historical-315",
+      "seeds": {
+        "column": {
+          "seed_grade": 8,
+          "hidden_support": "second_track",
+          "axes_in_saturation_unsigned": 64,
+          "orbit_pricer_status": "complete",
+          "axes_found_by_orbit_pricer_unsigned": 64
+        },
+        "pair": {
+          "seed_grade": 8,
+          "hidden_support": "second_track",
+          "axes_in_saturation_unsigned": 64,
+          "orbit_pricer_status": "complete",
+          "axes_found_by_orbit_pricer_unsigned": 64
+        }
+      }
+    },
+    {
+      "id": "historical-316",
+      "seeds": {
+        "column": {
+          "seed_grade": 24,
+          "hidden_support": "second_track",
+          "axes_in_saturation_unsigned": 64,
+          "orbit_pricer_status": "complete",
+          "axes_found_by_orbit_pricer_unsigned": 64
+        },
+        "pair": {
+          "seed_grade": 60,
+          "hidden_support": "mixed",
+          "axes_in_saturation_unsigned": 0,
+          "orbit_pricer_status": "complete",
+          "axes_found_by_orbit_pricer_unsigned": 0
+        }
+      }
+    },
+    {
+      "id": "rescramble-0",
+      "seeds": {
+        "column": {
+          "seed_grade": 32,
+          "hidden_support": "second_track",
+          "axes_in_saturation_unsigned": 64,
+          "orbit_pricer_status": "complete",
+          "axes_found_by_orbit_pricer_unsigned": 64
+        },
+        "pair": {
+          "seed_grade": 32,
+          "hidden_support": "second_track",
+          "axes_in_saturation_unsigned": 64,
+          "orbit_pricer_status": "complete",
+          "axes_found_by_orbit_pricer_unsigned": 64
+        }
+      }
+    },
+    {
+      "id": "rescramble-1",
+      "seeds": {
+        "column": {
+          "seed_grade": 70,
+          "hidden_support": "mixed",
+          "axes_in_saturation_unsigned": 0,
+          "orbit_pricer_status": "complete",
+          "axes_found_by_orbit_pricer_unsigned": 0
+        },
+        "pair": {
+          "seed_grade": 90,
+          "hidden_support": "mixed",
+          "axes_in_saturation_unsigned": 0,
+          "orbit_pricer_status": "complete",
+          "axes_found_by_orbit_pricer_unsigned": 0
+        }
+      }
+    },
+    {
+      "id": "rescramble-2",
+      "seeds": {
+        "column": {
+          "seed_grade": 32,
+          "hidden_support": "second_track",
+          "axes_in_saturation_unsigned": 64,
+          "orbit_pricer_status": "complete",
+          "axes_found_by_orbit_pricer_unsigned": 64
+        },
+        "pair": {
+          "seed_grade": 68,
+          "hidden_support": "mixed",
+          "axes_in_saturation_unsigned": 0,
+          "orbit_pricer_status": "complete",
+          "axes_found_by_orbit_pricer_unsigned": 0
+        }
+      }
+    },
+    {
+      "id": "fresh-lift-0",
+      "seeds": {
+        "column": {
+          "seed_grade": 16,
+          "hidden_support": "second_track",
+          "axes_in_saturation_unsigned": 64,
+          "orbit_pricer_status": "complete",
+          "axes_found_by_orbit_pricer_unsigned": 64
+        },
+        "pair": {
+          "seed_grade": 32,
+          "hidden_support": "second_track",
+          "axes_in_saturation_unsigned": 64,
+          "orbit_pricer_status": "complete",
+          "axes_found_by_orbit_pricer_unsigned": 64
+        }
+      }
+    },
+    {
+      "id": "fresh-lift-1",
+      "seeds": {
+        "column": {
+          "seed_grade": 24,
+          "hidden_support": "second_track",
+          "axes_in_saturation_unsigned": 64,
+          "orbit_pricer_status": "complete",
+          "axes_found_by_orbit_pricer_unsigned": 64
+        },
+        "pair": {
+          "seed_grade": 48,
+          "hidden_support": "second_track",
+          "axes_in_saturation_unsigned": 64,
+          "orbit_pricer_status": "complete",
+          "axes_found_by_orbit_pricer_unsigned": 64
+        }
+      }
+    },
+    {
+      "id": "fresh-lift-2",
+      "seeds": {
+        "column": {
+          "seed_grade": 32,
+          "hidden_support": "second_track",
+          "axes_in_saturation_unsigned": 64,
+          "orbit_pricer_status": "complete",
+          "axes_found_by_orbit_pricer_unsigned": 64
+        },
+        "pair": {
+          "seed_grade": 72,
+          "hidden_support": "second_track",
+          "axes_in_saturation_unsigned": 64,
+          "orbit_pricer_status": "complete",
+          "axes_found_by_orbit_pricer_unsigned": 64
+        }
+      }
+    },
+    {
+      "id": "fresh-lift-3",
+      "seeds": {
+        "column": {
+          "seed_grade": 60,
+          "hidden_support": "mixed",
+          "axes_in_saturation_unsigned": 0,
+          "orbit_pricer_status": "complete",
+          "axes_found_by_orbit_pricer_unsigned": 0
+        },
+        "pair": {
+          "seed_grade": 64,
+          "hidden_support": "mixed",
+          "axes_in_saturation_unsigned": 0,
+          "orbit_pricer_status": "complete",
+          "axes_found_by_orbit_pricer_unsigned": 0
+        }
+      }
+    },
+    {
+      "id": "fresh-lift-4",
+      "seeds": {
+        "column": {
+          "seed_grade": 24,
+          "hidden_support": "second_track",
+          "axes_in_saturation_unsigned": 64,
+          "orbit_pricer_status": "complete",
+          "axes_found_by_orbit_pricer_unsigned": 64
+        },
+        "pair": {
+          "seed_grade": 48,
+          "hidden_support": "second_track",
+          "axes_in_saturation_unsigned": 64,
+          "orbit_pricer_status": "complete",
+          "axes_found_by_orbit_pricer_unsigned": 64
+        }
+      }
+    },
+    {
+      "id": "fresh-lift-5",
+      "seeds": {
+        "column": {
+          "seed_grade": 32,
+          "hidden_support": "second_track",
+          "axes_in_saturation_unsigned": 64,
+          "orbit_pricer_status": "complete",
+          "axes_found_by_orbit_pricer_unsigned": 64
+        },
+        "pair": {
+          "seed_grade": 48,
+          "hidden_support": "second_track",
+          "axes_in_saturation_unsigned": 64,
+          "orbit_pricer_status": "complete",
+          "axes_found_by_orbit_pricer_unsigned": 64
+        }
+      }
+    },
+    {
+      "id": "fresh-lift-6",
+      "seeds": {
+        "column": {
+          "seed_grade": 32,
+          "hidden_support": "second_track",
+          "axes_in_saturation_unsigned": 64,
+          "orbit_pricer_status": "complete",
+          "axes_found_by_orbit_pricer_unsigned": 64
+        },
+        "pair": {
+          "seed_grade": 96,
+          "hidden_support": "mixed",
+          "axes_in_saturation_unsigned": 0,
+          "orbit_pricer_status": "complete",
+          "axes_found_by_orbit_pricer_unsigned": 0
+        }
+      }
+    },
+    {
+      "id": "fresh-lift-7",
+      "seeds": {
+        "column": {
+          "seed_grade": 16,
+          "hidden_support": "second_track",
+          "axes_in_saturation_unsigned": 64,
+          "orbit_pricer_status": "complete",
+          "axes_found_by_orbit_pricer_unsigned": 64
+        },
+        "pair": {
+          "seed_grade": 32,
+          "hidden_support": "second_track",
+          "axes_in_saturation_unsigned": 64,
+          "orbit_pricer_status": "complete",
+          "axes_found_by_orbit_pricer_unsigned": 64
+        }
+      }
+    }
+  ]
+}

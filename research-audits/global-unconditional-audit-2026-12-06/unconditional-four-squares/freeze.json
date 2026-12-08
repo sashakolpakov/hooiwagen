@@ -1,0 +1,17 @@
+{
+  "algorithm": "Section 4 amended trial; bit-length small-prime cutoff",
+  "frozen_utc": "2026-12-06T23:12:48.519767+00:00",
+  "sha256": {
+    "../../../experiments/dyadic_four_squares.gp": "eae990ac1480867304ca712e9495cf5c801ad79ad3b831fd99774e096c5da4a1",
+    "PROTOCOL.md": "ba276daec231b4a13a16b96ed7bbcffc364bf01f7fe7c5dced310116456c3420",
+    "four_squares.py": "249620b9d23f3e3d36d3123191cdfed1a32b9b2cdf10e20bc7f8f1fdc318aca0",
+    "freeze_panel.py": "cd3501491a4c1744eb40f5e47acf4af4b24b2716d598d1508bf98aae08f30ed9",
+    "leaf_worker.py": "423f8897bc874c692d3006130c6b705dbfa2a6dbe8da290355c0e0f7778ada8a",
+    "panel.json": "2c9a6ea7d5dc83993ad8dafa76c64a4edc8c2f1f7ab1d14dea04ccfdcfb2c0d9",
+    "run_once.py": "b243797a68235b1eae679cb9fac97e0ea496c630ecc12292d84fcb7154328cb7",
+    "run_panel.py": "6d95e47007d64de51163e19dc1984c8746598af494641621206cebf7e35e5a0a",
+    "tower_adapter.gp": "13289263a2c81362e9b1ce2185e5f443d15a6efbb1d58989904d47701fc4880d",
+    "verify.py": "43522492a732d06d2bc8bb3cd08ea2d81c26cdf0363827c7a544a2a69a90f775"
+  },
+  "source": "https://www.pollack-math.net/finding4squares.pdf"
+}

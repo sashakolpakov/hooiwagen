@@ -1,0 +1,21 @@
+{
+  "arguments": [
+    "/Users/sasha/morerumor/research-audits/global-unconditional-audit-2026-12-06/unary-nearest-neighbor-transfer/run/producer",
+    "/Users/sasha/morerumor/research-audits/global-unconditional-audit-2026-12-06/unary-nearest-neighbor-transfer/run/parameters.txt",
+    "/Users/sasha/morerumor/research-audits/global-unconditional-audit-2026-12-06/unary-nearest-neighbor-transfer/run",
+    "4eb23ee46771e3f4310a84a27f22a90c037f041d2885d0f2fc2db22f22cbbb2c"
+  ],
+  "cap_seconds": 30,
+  "exit_code": 0,
+  "joined": true,
+  "launch_or_wait_error": null,
+  "logs_closed": true,
+  "seconds": 0.6049569160677493,
+  "stage": "producer",
+  "status": "PASS",
+  "stderr": "producer_stderr.log",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "stdout": "producer_stdout.log",
+  "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "timed_out": false
+}

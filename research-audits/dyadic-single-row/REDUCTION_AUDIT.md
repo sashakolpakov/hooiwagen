@@ -1,0 +1,41 @@
+# Independent audit of the single dyadic congruence
+
+The stabilization preserves the physical coefficient norm on the original tracks, up to one known common scale. The rounding that follows it can distinguish tied shortest vectors. Every shortest vector returned from the graph still yields an original shortest vector. The construction works in fixed ring rank, for arbitrary input heights and module classes. [Primary proof](REDUCTION.md) · [Original coefficient reduction](../../COEFFICIENT_REDUCTION.md)
+
+I checked the proof through its graph equality and witness decoder at SHA-256 569e266cc02ffa576559ae425ab655aaebb12f7619d728afca18bcf99d057b61. The finite three-track example is a separate peer replay. This audit does not use its outcome.
+
+## The determinant ideal in physical coordinates
+
+Let \(L\subset R^r\) be the full integral module obtained from the marked Gram construction, and \(c=[R^r:L]\). For an \(R\)-generating set \(w_j\) of \(L\), their first coordinates \(a_j\) generate the first coordinate ideal \(I\). Since \(II^{-1}=R\), solve \(\sum_j a_jb_j=1\), \(b_j\in I^{-1}\). The field vector \(v=\sum_j b_jw_j\) has first coordinate one. For every \(t\in I\), \(tv\in L\), because all \(tb_j\in R\). Thus \(t\mapsto tv\) splits the projection in the actual ambient coordinates. The kernel is \(L\cap(0\oplus K^{r-1})\), so the same computation applies recursively.
+
+This yields a triangular field matrix of determinant one and fractional coordinates belonging to the integral ideals \(I_1,\ldots,I_r\). At each stage the index splits as the index of the coordinate ideal times the index of the kernel in its ambient coordinates. Consequently \(\mathfrak d=\prod I_j=\bigwedge^r_RL\) in the stated coefficient chart, and \(N\mathfrak d=c\). Tracking the diagonal-one matrix matters. In an arbitrary pseudobasis with column matrix \(V\) the physical determinant ideal would be \((\det V)\prod I_j\). Finally \(cR\subseteq\mathfrak d\) since \(R/\mathfrak d\) has order \(c\), so \(c\mathfrak d^{-1}\subseteq R\).
+
+## Freeness and cost of the construction
+
+For invertible fractional ideals \(I,J\), take \(0\ne a\in I^{-1}\). For an integer basis \(b_k\) of \(J^{-1}\), the integral ideals \(b_kJ\) sum to \(R\). At every prime dividing \(aI\) some \(b_kJ\) is a local unit ideal. Starting with \(V=aI\), take \(V_{\rm bad}=V+(b_kJ)^u\), where \(u\ge\max(1,\lceil\log_2 N(aI)\rceil)\). At each prime of \(V\) its valuation in \(V_{\rm bad}\) is either its whole valuation in \(V\) or zero, depending on whether that prime divides \(b_kJ\). Set aside \(V/V_{\rm bad}\) for this \(k\) and continue on \(V_{\rm bad}\). The resulting factors are coprime. Their CRT idempotents give \(b\in J^{-1}\) with \(aI+bJ=R\), by taking the prescribed \(b_k\) modulo the corresponding factor times \(J^{-1}\). When \(aI=R\), \(b=0\) suffices.
+
+Choose \(v\in I,w\in J\) with \(av+bw=1\). The matrix with columns \((v,w),(b,-a)\) sends \(R\oplus IJ\) into \(I\oplus J\). Its inverse takes \((x,y)\) to \((ax+by,wx-vy)\in R\oplus IJ\). Its determinant is \(-1\). Repeated joins, including the final join with \(\mathfrak d^{-1}\), followed by the original triangular parametrization, give \(PR^{r+1}=L\oplus\mathfrak d^{-1}\). A column sign fixes the determinant at \(+1\).
+
+An ordinary basis of \(L\) already generates it over \(R\). Ideals, projection kernels and inverse ideal conditions such as \(bI\subset R\) are computed using ordinary integer lattices in the power basis. The displayed Bézout equations become solvable integer linear systems on those bases. HNF and minor bounds give polynomial-size solutions. To price an ideal power in the packet construction, reduce its basis after each multiplication. Its index is \(N(b_kJ)^u\), whose logarithm is polynomial, and \(u\) is polynomial in the input bit size. There are at most \(n\) trials per join and a fixed number of joins. No factorization of \(c\) or principal generator of \(\mathfrak d\) is requested.
+
+## The extra coordinate and numerical precision
+
+Let \(m=r+1\) and choose \(M=2^{mj}>2c(B+2)\), with \(B\) a nonnegative integral coefficient cutoff or a known feasible squared energy. For \(Pz=(v,y)\), the matrix \(A=2^{-j}\operatorname{diag}(1,\ldots,1,M)P\) has determinant exactly one and squared norm on \(z\) equal to
+
+\[
+             2^{-2j}\left(\|v\|^2+M^2\|y\|^2\right).
+\]
+
+Every nonzero \(y\in\mathfrak d^{-1}\) has \(\|y\|\ge1/c\), so the parenthesized energy exceeds \(4(B+2)^2\) on every nonzero extra coordinate. On \(y=0\) it is exactly the original coefficient norm, with its integer grade gap. One can apply this argument to decision cuts even when there is no feasible vector through \(B\).
+
+The fixed last-row addition \(C\) precedes the approximation of \(C^{-1}A\). Thus the exact product before rounding is \(A\) itself. Over \(K\), elimination and elementary expressions for signed swaps and determinant-one diagonal pairs give a fixed-rank bounded word in alternating upper and lower unitriangular matrices; take at least one factor and start with an upper one. On the dyadic grid \(2^{-k}\), adjusting adjacent strict entries to odd coefficient sum costs at most one further grid step per such entry. The sum of the entrywise coefficient \(\ell_1\) norms bounds the Euclidean operator norm and is submultiplicative. Telescoping \(h\) factors, including \(C\) on the left and \(A^{-1}\) on the right, gives error less than \(\varepsilon=1/[32(B+1)]\) using the primary precision bound. Rational field arithmetic uses polynomial bit size at fixed \(r\); in particular \(\log\|A^{-1}\|\) and \(k\) have polynomial bounds.
+
+Let \(T=2^{kh}\) and \(G=T\widehat A\), so that \(\det G=T^m=Q\). Write \(S=T^2 2^{-2j}\). The affordable energies of \(Gz\), divided by \(S\), lie between \((1-\varepsilon)^2\|v\|^2\) and \((1+\varepsilon)^2\|v\|^2\) for \(y=0\). A nonzero extra coordinate still costs more than \(B+1/2\). The inequalities \((1+\varepsilon)^2 B<B+1/2<(1-\varepsilon)^2(B+1)\) separate the decision grades. In optimization the same inequalities with any attained \(b\le B\) in place of \(B\) prevent a nonminimum grade from winning. From an integral graph word one recovers \(z=G^{-1}\mathrm{word}\) exactly, then \(Pz=(v,0)\) and the original marked witness by the coefficient reduction. For the original decision cutoff \(B_0\), its known squared scale multiplies the *whole* expression \(B_0+1/2\) before flooring.
+
+## Why one graph row captures the whole lattice
+
+Modulo \(2R\), the integral numerators of upper factors are strictly upper triangular with units on the adjacent superdiagonal. This uses the unique dyadic residue prime \((1-X)\): an element of \(R/2R\) is a unit exactly when its coefficient sum is odd. Each such matrix maps the last \(m-1\) coordinate lanes isomorphically to the first \(m-1\), with kernel the first lane. The lower triangular factors exchange these roles. Their alternating product, beginning with an upper factor on the left, has image exactly the first \(m-1\) lanes. The signed determinant of the appropriate \((m-1)\)-square coordinate minor is a unit. After multiplication by \(C\), the last row modulo \(2R\) is the sum of the first \(m-1\) rows.
+
+The same minor in the top rows is invertible modulo \(QR\). It determines \(H\) by solving for the last row on those columns. On the remaining column, multiplying the residual by the minor gives, up to sign, \(\det G=Q\), so the equation holds there too. Modulo \(2R\) uniqueness gives every \(H_i=1\) as an element of the entire ring \(R/2R\). Thus \(GR^m\) lies in the proposed kernel. Both have ordinary index \(Q^n\), by the field norm of the determinant on one side and the surjective systematic congruence on the other. This proves equality and completes the witness decoder.
+
+The resulting oracle problem uses \(r+1\) tracks at the same conductor and one power-of-two congruence. The bit length of \(Q\) is polynomial in the original input. A bound polynomial in the numerical modulus would give a different running time. The reduction supplies no uniform quasipolynomial optimizer for this graph. The prior dyadic graph used \(2r\) tracks and already gave the same track count when \(r=1\). [Earlier dyadic graph](../../DYADIC_GRAPH_LIFT.md)

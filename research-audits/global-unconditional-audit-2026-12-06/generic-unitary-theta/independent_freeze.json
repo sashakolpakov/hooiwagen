@@ -1,0 +1,13 @@
+{
+  "frozen_at_utc": "2026-12-06T22:43:20.458452+00:00",
+  "gp_subprocess_timeout_seconds": 30,
+  "sha256": {
+    "research-audits/global-unconditional-audit-2026-12-06/generic-unitary-theta/INDEPENDENT_PROTOCOL.md": "55b1c6aa8241602a454595833697020af7588f838fe9dd6607a2f2536e49bd88",
+    "research-audits/global-unconditional-audit-2026-12-06/generic-unitary-theta/independent_check.py": "fdb96e3ce064e25e3c408790954a1894ecd3d20fc1c8eb141ab9426f18d9eb3c",
+    "research-audits/global-unconditional-audit-2026-12-06/generic-unitary-theta/solver.py": "f45ab9824481b93f3ce08ed37d5f3211f63d3c7461e5cfeed518d60cb0093724",
+    "research-audits/global-unconditional-audit-2026-12-06/generic-unitary-theta/main_fixtures.json": "501b47ba0239b518af0a40fd988bb83f84845e6eb47121b6a63db76bf37beb1b",
+    "research-audits/global-unconditional-audit-2026-12-06/generic-unitary-theta/tiny_fixtures.json": "32e1f87b31c9bc3f86a38429a6cfc3391a9bda5f2160b75950ac4f1c3ae118fc",
+    "research-audits/global-unconditional-audit-2026-12-06/generic-unitary-theta/run_20261206T223906_637674Z.json": "e686f4b6b50841f4cf85b5e587d4098d5ba43fc47e3849f273e61c1226e0283a",
+    "experiments/exact_gram_ball.gp": "57cd8c0eb22b8aa27d2d61faef7c77e505fda2c93a9a7ee69da61d50e43dedc3"
+  }
+}

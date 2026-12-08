@@ -1,0 +1,10 @@
+{
+  "candidates_priced": 1024,
+  "cheapest_energy": 512,
+  "cheapest_ties": 1,
+  "first_energy_cap": 36,
+  "attempts": [],
+  "status": "declined: least rounded energy above cap",
+  "acquisition_seconds": 2.178,
+  "seconds": 2.178
+}

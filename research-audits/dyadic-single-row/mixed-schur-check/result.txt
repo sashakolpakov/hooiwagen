@@ -1,0 +1,4 @@
+n 8 written basis cap 5 source-only inputs G,J
+local digit radii [2, 2, 2, 2, 2, 2, 2, 2] DP widths [1, 5, 7, 10, 10, 10, 10, 6, 2] tested transitions 295
+pure incumbent 1023 exact minimum 1017 signed minima 16 support 7
+independent native cube radius 2 words scanned 390625

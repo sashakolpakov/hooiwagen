@@ -1,0 +1,72 @@
+# One native split-prime ideal with a periodic coefficient cost
+
+Let \(n\ge2\) be a power of two, \(R=\mathbb Z[X]/(X^n+1)\), let \(p\equiv1\bmod 2n\) be prime, and let \(\omega\in\mathbb F_p\) have order \(2n\). Write \(P=(p,X-\omega)=\{z\in R:z(\omega)=0\}\). For a supplied integer row \(w=(1,h_2,\ldots,h_m)\), define
+\[
+ \phi_w(t)=\min_{\substack{u\in\mathbb Z^m\\ w\cdot u=t}}\|u\|^2,\qquad
+ \Phi_w(z)=\sum_{j=0}^{n-1}\phi_w(z_j),\qquad z=\sum_j z_j X^j.
+\]
+
+**Reduction.** At each fixed ring rank \(r\), exact shortest-vector search in an arbitrary positive integral dyadic invariant metric reduces in expected polynomial bit time to minimizing \(\Phi_w\) on \(P\setminus\{0\}\) with \(m=2r\). Every minimizer supplies an original shortest word. The conductor and the degree of the native ideal stay the same. One numerical minimum also supplies the original value by the known energy scaling and rounding. The new objective and prime require polynomially many bits to specify. A uniform \(n^{O_r(\log n)}\operatorname{poly}(\beta)\) algorithm for these targets would transfer that bound to the original problem, where \(\beta\) includes the binary prime, row and threshold. Ordinary Euclidean SVP on this one ideal uses a different objective.
+
+## Collapsing the tracks without losing a word
+
+The split-syndrome reduction gives \(m=2r\) tracks \(u_i\in R\) in the ordinary coefficient norm, a nonzero check row \(c\) over \(\mathbb F_p\), and a polynomial-bit upper energy cap \(T\) containing a nonzero solution. The check is \(\sum_i c_i u_i(\omega)=0\). Permute a nonzero coefficient to the first slot and divide by it, so \(c_1=1\). Choose integer representatives \(w_i\equiv c_i\bmod p\) with \(w_1=1\), and form \(z=\sum_i w_i u_i\). The check says precisely \(z\in P\), and each \(z\in P\) has a lift since \(w_1=1\). The least energy in its fiber is \(\Phi_w(z)\) because the integer equalities \(w\cdot u_{*,j}=z_j\) are independent across the \(n\) positions. [Single split-syndrome reduction and value rounding](SINGLE_SPLIT_SYNDROME_REDUCTION.md) · [Coefficient reduction](COEFFICIENT_REDUCTION.md) · [Earlier projection and affine-CVP decomposition](SCHUR_FIBER_RADIUS.md)
+
+For general representatives the zero fiber also contains words. Its least positive energy for \(m\ge2\) equals the ordinary squared minimum of \(\ker_{\mathbb Z}w\) at one site. Thus the unrestricted homogeneous track minimum is the smaller of this number and the native nonzero minimum. To exclude this ambiguity through \(T\), let \(D=2\lceil\sqrt T\rceil\). For \(i>1\) take the smallest positive representative satisfying \(w_i>D\sum_{s<i}|w_s|\). If a nonzero integer \(v\in\ker_{\mathbb Z}w\) had \(\|v\|\le2\sqrt T\), its last nonzero term would dominate the earlier ones. Therefore the only zero-fiber word through \(T\) is zero, and two distinct lifts through \(T\) cannot project to the same \(z\). At a site where they differ, their difference would have norm at most \(2\sqrt T\). The two balls through \(T\) consequently correspond bijectively, preserving their actual squared costs. Conversely, on this separated class, writing an integer basis for the split check and using its ordinary Gram gives an invariant lattice of ring rank \(m\); its minimizers and value solve the priced native instance through the promised feasible cap. The same construction applies to a strict cap. Since \(w_i\le D\sum_{s<i}|w_s|+p\), all bit lengths are \(O(\log(2p)+m\log(2+D)+\log(2m))\).
+
+## Explicit prices and a ready quasipolynomial case
+
+Put \(M=w\cdot w\). Adding \(w\) to a local lift maps the fiber of \(t\) bijectively to that of \(t+M\) and changes every squared cost by \(2t+M\). Thus \(M\phi_w(t)-t^2\) is a nonnegative \(M\)-periodic integer. To evaluate \(\phi_w(t)\), start from \(t e_1\) and solve exact CVP in the rank-\((m-1)\) lattice with basis \(e_i-w_i e_1\), \(2\le i\le m\), projecting the target onto its span if needed. This gives a minimizing lift and its cost in fixed-dimensional polynomial bit time. The period has \(\log_2 M+O(1)\) bits. A table of \(M\) prices is unnecessary. [Exact fixed-dimensional lattice search](https://cseweb.ucsd.edu/~daniele/papers/Voronoi.pdf)
+
+In particular \(w=(1,h)\) has \(M=1+h^2\). For \(x+hy=t\), put \(s=hx-y=ht-My\). Then \(x^2+y^2=(t^2+s^2)/M\), so
+\[
+     \phi_h(t)=\frac{t^2+\operatorname{center}_{M}(ht)^2}{M},
+     \qquad x=\frac{t+hs}{M},\quad y=\frac{ht-s}{M},
+\]
+where \(s\) is a centered representative. Either sign at a centered tie gives a minimizer. The separation proof excludes ties on the low ball of the reduced instance.
+
+**Small numerical prime.** For fixed \(m\) there is a deterministic algorithm taking
+\[
+                \bigl((2p+1)^m+np^2\bigr)\operatorname{poly}(n,m,\log p,\log(2M)).
+\]
+For each residue modulo \(p\), store the least local cost for a zero or nonzero **integer** coefficient \(t\), together with a lift. Enumerating \(u\in[-p,p]^m\) suffices. The first coordinate alone realizes any nonzero residue at cost at most \(p^2\), and \(p e_1\) realizes a nonzero \(t\) of residue zero at that cost. The zero coefficient has price zero. Run a trellis with \(p\) syndrome states and one bit recording whether a nonzero coefficient was used. A local residue \(s\) at position \(j\) adds \(s\omega^j\). Keep a lowest cost and a predecessor; read the nonzero flag at final syndrome zero. This works for arbitrary supplied representatives. Hence \(p\le n^{O(\log n)}\) gives \(n^{O_m(\log n)}\operatorname{poly}(\log(2M))\) time. The general reduction can produce much larger primes. [Coefficient-trellis method](COEFFICIENT_TREE.md)
+
+**Decision and search.** The public predicate takes \(p,\omega,w\) and a binary integer \(B\) and asks whether some \(0\ne z\in P\) has \(\Phi_w(z)\le B\). Binary search requires \(O(\log p)\) queries, since \(z=p\) is feasible at cost at most \(p^2\). For the separated instances a native minimizer directly gives a track witness by the local CVP, then an original minimizer. To use only decisions, compose value recovery with the invariant search-to-value reduction. Its deterministic route uses at most \(\log_2 n\) original value queries on dyadic descendants of rank at most \(\max(r,2)\), hence at most \(2\max(r,2)\) local coefficients per query here. Alternatively the fixed-field route uses one rank-\(r\) value query, then polynomially many rank-one threshold queries, with bounded-error quantum polynomial additional work for integer factorization. In particular **two-coefficient periodic-cost decisions alone suffice for search at original rank one in this quantum model**. All query lengths are polynomial in the initial bit length. [Exact scope of the search-to-value reductions](INVARIANT_SEARCH_TO_VALUE.md)
+## A bound linear in the numerical prime
+
+The single-place trellis can handle a growing number \(m\) of local weights in
+\[
+       O\bigl(mp(n+\log^2(2pM))\bigr)
+\]
+arithmetic operations and polynomial bit cost per operation. It returns one shortest weighted native word. The bound applies to arbitrary integer representatives with \(w_1=1\), including instances having all minimizing native words in \(pR\). All minimizers have squared cost at most \(p^2\), by the word \(p\). By a negacyclic shift one can arrange that the *integer* coefficient \(t=z_0\) is nonzero. Cauchy–Schwarz gives \(|t|\le p\sqrt M\) for an optimal lift.
+
+Choose \(K=O(\log(2pM))\) with \(\operatorname{lcm}(1,\ldots,K)>p\sqrt M\). Such a \(K\) can be found by successive integer gcds. Indeed each \(\binom K j\) divides this lcm: each term in the prime-power floor-sum formula for its valuation is zero or one. The lcm is therefore at least \(2^K/(K+1)\). Every admissible \(t\ne0\) in the bound is nonzero modulo at least one \(k\in\{2,\ldots,K\}\).
+
+For the first coefficient and each such \(k\), use the additive group \(\mathbb Z/p\times\mathbb Z/k\). Process its \(m\) integer digits \(u_i\), updating the group label by \(u_i(w_i,w_i)\) and adding cost \(u_i^2\). Start with label zero of cost zero. For each first residue \(a\), retain the best price at \((a,b)\) for any \(b\ne0\) and any \(k\), with a predecessor. This supplies exactly the needed first-site costs through \(p^2\). Each path retained has a genuinely nonzero integer \(t\). The lcm bound ensures that some path retains every optimal first-site possibility. Subsequent sites need only a residue modulo \(p\). At site \(j\) add its \(m\) digits along the columns \(w_i\omega^j\bmod p\). Minimize at final syndrome zero and backtrack. Independent minimization of lifts gives exactly the weighted objective.
+
+For the stated cost, partition the finite group into cycles of translation by the current column. On a cycle of length \(l\), with old costs \(f(i)\), the new cost at \(j\) is \(\min_i(f(i)+\operatorname{center}_l(j-i)^2)\). Sort centers by their existing cyclic order and take the lower envelope of the parabolas on three consecutive periods. Subtracting \(j^2\) gives lines of monotone slopes, so the envelope and all integer queries cost \(O(l)\). Missing states can be discarded. This includes a zero column, whose cycles have length one. Summing the group sizes in the first stage gives \(mp\sum_{k\le K}k=O(mpK^2)\); the remaining stages take \(O(nmp)\). Predecessors need only recover one witness. No table proportional to the numerical period \(M\) is used. [Earlier cyclic syndrome update](JOINT_SYNDROME_SEARCH.md) · [Exact parabola implementation](experiments/cyclic_syndrome_transform.py)
+
+Six finite checks reconstruct a minimizing integer lift and compare its cost with exhaustive physical enumeration. With \(p=37,n=2,w=(1,18)\) the minimum is five and all four minimizing native words are in \(pR\); the extra first-site test is essential here. Other cases include forty tracks and signed 121-bit weights. [Trellis and independent ball checks](experiments/periodic_cost_trellis.py)
+
+## Every split prime admits a long ordinary list before the optimum
+
+
+Fix \(n\ge2\) as above and any such named place with \(p>1353^{n/2}\). The two centered residues \(h_\pm=\operatorname{center}_p(-\omega\pm1/4)\) differ by \(1/2\bmod p\), whose cyclic distance to zero is \((p-1)/2\). Choose a sign \(\sigma\in\{-1,1\}\) for which the corresponding \(h\) has \(|h|\ge(p-1)/4\). This is a canonical centered lift once the sign is chosen.
+
+**Uniform example.** The minimum of \(\Phi_h\) on this very \(P\) is 33. Every one of its \(2n\) minimizers has ordinary squared length
+\[
+                         (4h-\sigma)^2+16 .
+\]
+All have length at least \(p-2\) and lie outside \(pR\). At fixed \(n\), the number of nonzero ordinary native words strictly shorter than any of these minimizers is \(\Theta_n(p^{\,n-1})\).
+
+Indeed \(x(\omega)+h y(\omega)=0\) implies \(4x-(4X-\sigma)y\in P\). When \(q(x)+q(y)\le33\), the squared coefficient norm of this last polynomial is at most \((4^2+5^2)33=1353\), since a signed shift is orthogonal. For \(v\in R\), Parseval and arithmetic-geometric mean give \(|N(v)|\le q(v)^{n/2}\), whereas membership in \(P\) forces \(p\mid N(v)\). Therefore \(4x=(4X-\sigma)y\) in \(R\). Reduction modulo four gives \(y=4s,\ x=(4X-\sigma)s\). A signed monomial \(s\) gives energy \(16+17=33\). For all \(s\) the energy is at least \((16+3^2)q(s)\), excluding all other nonzero \(s\) through 33. Their native images \(z=(4h-\sigma+4X)s\) are distinct, have the stated length, and their coefficient of magnitude four excludes \(pR\).
+
+Put \(D_0=\lfloor(p-3)/\sqrt n\rfloor\). One among the \(p\) evaluation residues contains at least \(\lceil(D_0+1)^n/p\rceil\) points of \(\{0,\ldots,D_0\}^n\). Differences from one fixed point there are distinct words of \(P\) of length at most \(p-3\), with only one zero. Conversely all points shorter than the displayed minimizers lie in a box of side \(O(p)\) with an absolute implied constant. Fixing the first \(n-1\) coordinates determines the last modulo \(p\), so at fixed \(n\) this box has only \(O_n(p^{n-1})\) points of \(P\). Factoring by signed scalar rotations changes the count by at most \(2n\).
+
+## A fixed slope prescription in degree four
+
+For \(n=4\) put \(h=\operatorname{center}_p(-1-\omega)\), with no choice between slopes. For \(p>225\), every feasible pair of energy at most three satisfies \(x=(1+X)y\) by the same norm argument, since \(q(x-(1+X)y)\le5\cdot3\). The field norm of \(1+X\) is two, so a nonzero integral multiple cannot be a signed monomial. Consequently \(q(x)\ge2\), \(q(y)=1\), and there are exactly eight minimizing pairs, the signed rotations of \((1+X,1)\). Every minimizing native word has ordinary squared length \((h+1)^2+1\).
+
+For all but \(O(Y^{3/4})\) of the primes \(p\equiv1\bmod8\) in \([Y,2Y]\), every primitive eighth root gives \(|h|>Y^{3/4}\). Otherwise \(p\) would divide one of the \(O(Y^{3/4})\) positive integers \((h+1)^4+1\) indexed by smaller \(h\). Each has only \(O(1)\) prime divisors at least \(Y\). The prime number theorem for the fixed progression gives \(\Theta(Y/\log Y)\) primes there, so the assertion has relative density one. A box of side \(\lfloor Y^{3/4}/4\rfloor\) yields \(\Omega(p^2)\) strictly shorter nonzero native words for each good prime. Replacing the excluded interval for \(h\) by \(|h|\le Y/(\log Y)^{1+\delta}\), for any fixed \(\delta>0\), gives \(\Omega_\delta(p^3/(\log p)^{4+4\delta})\) shorter words on a relative-density-one set by the same argument.
+
+The finite replay independently enumerates the physical ball and the priced native ball at \(p=65537,\ \omega=4096,\ h=-4097\). Both have exactly 17 words through squared cost four. The minimum is three with eight signed ties. Their ordinary squared length is \(16\,777\,217\), with at least **268,956,024** strictly shorter nonzero words of the same \(P\). The small control \(p=17,\omega=2,h=20\) uses a noncentered representative and has 32 ties. For the uniform family the replay also checks \(p=2013265921,\omega=1592366214,h=924216187,\sigma=-1\). The eight minimizers of cost 33 have ordinary squared length \(13\,666\,808\,972\,398\,833\,017\); the difference-box bound gives at least \(5\,798\,466\,118\,591\,625\,402\,588\,382\,483\) strictly shorter nonzero native words. These bounds concern the order in which an ordinary norm search encounters a priced minimizer. At fixed degree the original fixed-track problem admits fixed-dimensional lattice search. [Exact finite replay](experiments/native_periodic_cost.py)

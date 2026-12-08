@@ -1,0 +1,24 @@
+{
+  "command": [
+    "gp",
+    "-fq",
+    "-s",
+    "256000000",
+    "experiments/quaternion_similitude_glue.gp"
+  ],
+  "cwd": "/Users/sasha/morerumor",
+  "source_sha256": "9eaac85f7b1099c6611d0f717ee422ac242326a7913fc044d2dd207ecace94ba",
+  "timeout_seconds": 60,
+  "bytes_per_output_stream": 65536,
+  "expected_result_lines": 5,
+  "exit_code": 0,
+  "timeout": false,
+  "elapsed_seconds": 3.963661,
+  "stdout_bytes": 789,
+  "stderr_bytes": 0,
+  "stdout_sha256": "6ecaec6763f347b0f849ddd9456fb551ac2787f5e6a3bb8b6e550a1d5115b67d",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "stdout_rows": 5,
+  "source_sha256_after": "9eaac85f7b1099c6611d0f717ee422ac242326a7913fc044d2dd207ecace94ba",
+  "all_rows_emitted_no_error": true
+}

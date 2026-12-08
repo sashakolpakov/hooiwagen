@@ -1,0 +1,55 @@
+{
+  "candidates_priced": 1024,
+  "cheapest_energy": 6,
+  "cheapest_ties": 26,
+  "first_energy_cap": 36,
+  "attempts": [
+    {
+      "rounded_column_one_based": 615,
+      "axis_search": {
+        "status": "direct candidate"
+      },
+      "completion": {
+        "projected_cost": 1,
+        "cheapest_projected_ties": 137,
+        "projected_units_priced": 1024,
+        "projected_differences_priced": 523776,
+        "least_positive_unit_cost": 1,
+        "attempts": [
+          {
+            "unit_one_based": 72,
+            "subtract_one_based": null,
+            "axis_search": {
+              "status": "direct candidate"
+            },
+            "status": "orthogonal second orbit"
+          }
+        ],
+        "status": "full frame"
+      }
+    }
+  ],
+  "status": "full frame",
+  "acquisition_seconds": 3.777,
+  "certificate": {
+    "dimension": 1024,
+    "columns_checked_mod_both": 1024,
+    "relative_shift": 20,
+    "binary_seed": [
+      0,
+      7,
+      10,
+      12,
+      13,
+      14,
+      15
+    ],
+    "binary_distance": 8,
+    "minors": 52700,
+    "squared_minimum": 6,
+    "signed_shortest_vectors": 2048
+  },
+  "verification_seconds": 12.062,
+  "frame_npy_sha256": "2130587b52935b12b7e979640ea9612473e2150f14e7eb9c36ef56698fe7af2c",
+  "seconds": 15.852
+}

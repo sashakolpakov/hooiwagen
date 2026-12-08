@@ -1,0 +1,7 @@
+# Post hoc replacement of the unary search backend
+
+Preserve both original cone timeouts, the first harness errors, and all five covolume declines. Reuse only the two degree32 public inputs. Their rational reconstruction, saturation, covolume gate and exact global inequality are unchanged. Replace the Python orbit-cone traversal with general exact rational PARI square-completion enumeration; this is a backend comparison on known inputs, not a holdout.
+
+The new backend uses qflllgram only for a unimodular proposal and a basis-column incumbent, never qfminim. Verify its integer basis, determinant, rational triangular decomposition and every returned witness independently in Python. Search only strict improvements over the current integer incumbent. Cap at100,000 enumeration nodes and20seconds per GP subprocess, with25seconds for each whole public-input worker. No completed global certificate is returned after a timeout or node stop.
+
+Before the degree32 comparison, validate the backend on16 small exact positive Gram matrices from four Gaussian graph rows at each Q=2,4,8,16. Compare minima with the existing independent rational enumerator. On each Gram test node budgets0,1,2 to require a valid retained incumbent; separately force one near-zero subprocess cap. No threshold tuning after the outcomes. Record all failures. Source hashes include this protocol, GP backend, unchanged saturation solver, new wrapper and benchmark.

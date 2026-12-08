@@ -1,0 +1,30 @@
+{
+  "checker_process": {
+    "cap_seconds": 20,
+    "elapsed_seconds": 1.150809207931161,
+    "exit_code": 0,
+    "launch_or_wait_error": null,
+    "script": "check_independent.py",
+    "stderr": "checker.stderr",
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "stdout": "checker.stdout",
+    "stdout_sha256": "e09ac1960f86866f9db5503078e2ec8408751a25b6c81997570382711f01d302",
+    "timed_out": false
+  },
+  "checker_read_error": null,
+  "independent_sha256": "83dac95c166ef991aa096b59df4173d88375b08b9640fdc4ff394a22580fbd77",
+  "panel_seconds": 1.9707356251310557,
+  "producer_process": {
+    "cap_seconds": 15,
+    "elapsed_seconds": 0.8131353750359267,
+    "exit_code": 0,
+    "launch_or_wait_error": null,
+    "script": "worker.py",
+    "stderr": "producer.stderr",
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "stdout": "producer.stdout",
+    "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "timed_out": false
+  },
+  "status": "PASS"
+}

@@ -1,0 +1,1 @@
+{"status":"PASS","envelope_controls":60,"direct_value_checks":604,"direct_paths":20000,"closed_paths":250,"envelope_work":{"offered_parabolas":440,"hull_removals":200,"value_queries":604,"state_updates":0,"completed_layers":0},"tiny_block_work":{"offered_parabolas":272,"hull_removals":52,"value_queries":320,"state_updates":64,"completed_layers":4}}

@@ -1,0 +1,11 @@
+{
+  "id": "delayed-grade-2",
+  "status": "unsupported_rank",
+  "reason": "a single scalar orbit has rank at most the field degree",
+  "dimension": 16,
+  "corrected_attempts": 0,
+  "field_degree": 8,
+  "ring_rank": 2,
+  "cpu_seconds": 0.1376,
+  "wall_seconds": 0.1538
+}

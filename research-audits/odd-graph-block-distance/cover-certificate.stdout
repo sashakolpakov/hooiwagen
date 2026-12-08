@@ -1,0 +1,41 @@
+{
+  "factors": {
+    "+1": {
+      "determinant_digest": "58dedf29c25aef53fe9f0f0e37c57e8565b9fb70240f239830b51ff347df88af",
+      "nonzero": 3220,
+      "sizes": {
+        "0": 1,
+        "2": 8,
+        "4": 100,
+        "6": 392,
+        "8": 2218,
+        "10": 392,
+        "12": 100,
+        "14": 8,
+        "16": 1
+      }
+    },
+    "-1": {
+      "determinant_digest": "bb101fd66823811cf9ffcc14df5d5c73f97a84badfa03aa07d220eca8159f036",
+      "nonzero": 3220,
+      "sizes": {
+        "0": 1,
+        "2": 8,
+        "4": 100,
+        "6": 392,
+        "8": 2218,
+        "10": 392,
+        "12": 100,
+        "14": 8,
+        "16": 1
+      }
+    }
+  },
+  "matrix_dimensions": [
+    16,
+    32
+  ],
+  "simultaneous_rotation_representatives": 3220,
+  "supersets": 38470
+}
+Seconds 2.393

@@ -1,0 +1,82 @@
+{
+  "kind": "Independent reproduction of an existing degree-32 arithmetic control",
+  "command": [
+    "gp",
+    "-q",
+    "-f",
+    "-s",
+    "384000000",
+    "experiments/half_field_factor_separation.gp"
+  ],
+  "gp_path": "/opt/homebrew/bin/gp",
+  "wall_cap_seconds": 60,
+  "elapsed_seconds": 12.889342,
+  "exit_code": 0,
+  "timed_out": false,
+  "hashes_before": {
+    "experiments/half_field_factor_separation.gp": "4f58432ba631fa89705f8d0e3b65cd213dab7e6ddf32e09bb3daa3cb3727347d",
+    "experiments/half_field_factor_separation.md": "140ff60fc97fa9067e0f250b152b7538b9a337f060f89125019e915c5365461e",
+    "experiments/half_field_factor_separation.out": "06cf33935a188455cccc4778fd5ac27c32ccef586d5328ce254b2ae55b39dce8"
+  },
+  "hashes_after": {
+    "experiments/half_field_factor_separation.gp": "4f58432ba631fa89705f8d0e3b65cd213dab7e6ddf32e09bb3daa3cb3727347d",
+    "experiments/half_field_factor_separation.md": "140ff60fc97fa9067e0f250b152b7538b9a337f060f89125019e915c5365461e",
+    "experiments/half_field_factor_separation.out": "06cf33935a188455cccc4778fd5ac27c32ccef586d5328ce254b2ae55b39dce8"
+  },
+  "files_unchanged": true,
+  "input_note": "All three ideal inputs are literal constructions in the GP source; no external input data.",
+  "stdout_sha256": "06cf33935a188455cccc4778fd5ac27c32ccef586d5328ce254b2ae55b39dce8",
+  "archived_stdout_sha256": "06cf33935a188455cccc4778fd5ac27c32ccef586d5328ce254b2ae55b39dce8",
+  "stdout_byte_identical": true,
+  "stdout": "K_degree=32 M_degree=16 resultant_h_minus=17 bnf_cyc=[17]\nactual lower class groups F=[] E=[17]\ncase=P shear_N=1 shear_vpi=0 class_I=[1]~ class_D=[2]~ class_C=[1]~ norm_B=56897\n  F class_norm=[]~ class_power=[]~ lower_power=9 lower_N_positive_part=56897\n  E class_norm=[16]~ class_power=[8]~ lower_power=9 lower_N_positive_part=56897\n  generator_root_shift=0 vpi_after_H90=-4 dyadic_remainder=0 descended_rank=16 extended=exact rebuilt=exact all_three_factors=exact additive_index=2\n  generator_root_shift=1 vpi_after_H90=-1 dyadic_remainder=1 descended_rank=16 extended=exact rebuilt=exact all_three_factors=exact additive_index=2\ncase=integral_principal_shear shear_N=8589934594 shear_vpi=1 class_I=[1]~ class_D=[2]~ class_C=[1]~ norm_B=776449\n  F class_norm=[]~ class_power=[]~ lower_power=9 lower_N_positive_part=776449\n  E class_norm=[16]~ class_power=[8]~ lower_power=9 lower_N_positive_part=776449\n  generator_root_shift=0 vpi_after_H90=0 dyadic_remainder=0 descended_rank=16 extended=exact rebuilt=exact all_three_factors=exact additive_index=2\n  generator_root_shift=1 vpi_after_H90=-1 dyadic_remainder=1 descended_rank=16 extended=exact rebuilt=exact all_three_factors=exact additive_index=2\ncase=fractional_principal_shear shear_N=4294967297/8 shear_vpi=-3 class_I=[1]~ class_D=[2]~ class_C=[1]~ norm_B=6337\n  F class_norm=[]~ class_power=[]~ lower_power=9 lower_N_positive_part=6337\n  E class_norm=[16]~ class_power=[8]~ lower_power=9 lower_N_positive_part=6337\n  generator_root_shift=0 vpi_after_H90=-4 dyadic_remainder=0 descended_rank=16 extended=exact rebuilt=exact all_three_factors=exact additive_index=2\n  generator_root_shift=1 vpi_after_H90=-5 dyadic_remainder=1 descended_rank=16 extended=exact rebuilt=exact all_three_factors=exact additive_index=2\n",
+  "stderr": "",
+  "cases": [
+    {
+      "input": "P",
+      "ramified_remainders": [
+        0,
+        1
+      ],
+      "descent_ranks": [
+        16,
+        16
+      ],
+      "additive_indices": [
+        2,
+        2
+      ]
+    },
+    {
+      "input": "integral_principal_shear",
+      "ramified_remainders": [
+        0,
+        1
+      ],
+      "descent_ranks": [
+        16,
+        16
+      ],
+      "additive_indices": [
+        2,
+        2
+      ]
+    },
+    {
+      "input": "fractional_principal_shear",
+      "ramified_remainders": [
+        0,
+        1
+      ],
+      "descent_ranks": [
+        16,
+        16
+      ],
+      "additive_indices": [
+        2,
+        2
+      ]
+    }
+  ],
+  "exact_reconstruction_branches": 6,
+  "scope": "PARI bnfisprincipal computed classes and principal generators of seventeenth powers. Ideal equalities, unitary witness, transported metric and additive index were exactly verified. No Lenstra\u2013Silverberg prescribed-generator implementation and no SVP computation were run."
+}

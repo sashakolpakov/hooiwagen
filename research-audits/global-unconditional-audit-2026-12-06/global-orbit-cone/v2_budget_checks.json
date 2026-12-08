@@ -1,0 +1,358 @@
+{
+  "seed": 70913,
+  "comparisons": 30,
+  "all_fields_identical": true,
+  "records": [
+    {
+      "degree": 2,
+      "tracks": 1,
+      "mode": "coordinate",
+      "node_limit": 0,
+      "status": "incomplete",
+      "counts": {
+        "enumeration_nodes": 1
+      }
+    },
+    {
+      "degree": 2,
+      "tracks": 1,
+      "mode": "coordinate",
+      "node_limit": 1,
+      "status": "incomplete",
+      "counts": {
+        "enumeration_nodes": 1,
+        "cone_inequalities_tested": 3
+      }
+    },
+    {
+      "degree": 2,
+      "tracks": 1,
+      "mode": "coordinate",
+      "node_limit": 5,
+      "status": "incomplete",
+      "counts": {
+        "enumeration_nodes": 6,
+        "cone_inequalities_tested": 13,
+        "cone_pruned_nodes": 2
+      }
+    },
+    {
+      "degree": 2,
+      "tracks": 1,
+      "mode": "coordinate",
+      "node_limit": 20,
+      "status": "complete",
+      "counts": {
+        "enumeration_nodes": 8,
+        "cone_inequalities_tested": 20,
+        "cone_pruned_nodes": 3,
+        "nonzero_leaves": 1
+      }
+    },
+    {
+      "degree": 2,
+      "tracks": 1,
+      "mode": "coordinate",
+      "node_limit": 10000,
+      "status": "complete",
+      "counts": {
+        "enumeration_nodes": 8,
+        "cone_inequalities_tested": 20,
+        "cone_pruned_nodes": 3,
+        "nonzero_leaves": 1
+      }
+    },
+    {
+      "degree": 2,
+      "tracks": 1,
+      "mode": "lex",
+      "node_limit": 0,
+      "status": "incomplete",
+      "counts": {
+        "enumeration_nodes": 1
+      }
+    },
+    {
+      "degree": 2,
+      "tracks": 1,
+      "mode": "lex",
+      "node_limit": 1,
+      "status": "incomplete",
+      "counts": {
+        "enumeration_nodes": 1,
+        "cone_inequalities_tested": 3
+      }
+    },
+    {
+      "degree": 2,
+      "tracks": 1,
+      "mode": "lex",
+      "node_limit": 5,
+      "status": "incomplete",
+      "counts": {
+        "enumeration_nodes": 6,
+        "cone_inequalities_tested": 10,
+        "cone_pruned_nodes": 3
+      }
+    },
+    {
+      "degree": 2,
+      "tracks": 1,
+      "mode": "lex",
+      "node_limit": 20,
+      "status": "complete",
+      "counts": {
+        "enumeration_nodes": 8,
+        "cone_inequalities_tested": 17,
+        "cone_pruned_nodes": 4,
+        "nonzero_leaves": 1
+      }
+    },
+    {
+      "degree": 2,
+      "tracks": 1,
+      "mode": "lex",
+      "node_limit": 10000,
+      "status": "complete",
+      "counts": {
+        "enumeration_nodes": 8,
+        "cone_inequalities_tested": 17,
+        "cone_pruned_nodes": 4,
+        "nonzero_leaves": 1
+      }
+    },
+    {
+      "degree": 4,
+      "tracks": 1,
+      "mode": "coordinate",
+      "node_limit": 0,
+      "status": "incomplete",
+      "counts": {
+        "enumeration_nodes": 1
+      }
+    },
+    {
+      "degree": 4,
+      "tracks": 1,
+      "mode": "coordinate",
+      "node_limit": 1,
+      "status": "incomplete",
+      "counts": {
+        "enumeration_nodes": 1,
+        "cone_inequalities_tested": 7
+      }
+    },
+    {
+      "degree": 4,
+      "tracks": 1,
+      "mode": "coordinate",
+      "node_limit": 5,
+      "status": "incomplete",
+      "counts": {
+        "enumeration_nodes": 3,
+        "cone_inequalities_tested": 21
+      }
+    },
+    {
+      "degree": 4,
+      "tracks": 1,
+      "mode": "coordinate",
+      "node_limit": 20,
+      "status": "complete",
+      "counts": {
+        "enumeration_nodes": 16,
+        "cone_inequalities_tested": 88,
+        "cone_pruned_nodes": 7,
+        "nonzero_leaves": 1
+      }
+    },
+    {
+      "degree": 4,
+      "tracks": 1,
+      "mode": "coordinate",
+      "node_limit": 10000,
+      "status": "complete",
+      "counts": {
+        "enumeration_nodes": 16,
+        "cone_inequalities_tested": 88,
+        "cone_pruned_nodes": 7,
+        "nonzero_leaves": 1
+      }
+    },
+    {
+      "degree": 4,
+      "tracks": 1,
+      "mode": "lex",
+      "node_limit": 0,
+      "status": "incomplete",
+      "counts": {
+        "enumeration_nodes": 1
+      }
+    },
+    {
+      "degree": 4,
+      "tracks": 1,
+      "mode": "lex",
+      "node_limit": 1,
+      "status": "incomplete",
+      "counts": {
+        "enumeration_nodes": 1,
+        "cone_inequalities_tested": 7
+      }
+    },
+    {
+      "degree": 4,
+      "tracks": 1,
+      "mode": "lex",
+      "node_limit": 5,
+      "status": "incomplete",
+      "counts": {
+        "enumeration_nodes": 3,
+        "cone_inequalities_tested": 21
+      }
+    },
+    {
+      "degree": 4,
+      "tracks": 1,
+      "mode": "lex",
+      "node_limit": 20,
+      "status": "complete",
+      "counts": {
+        "enumeration_nodes": 16,
+        "cone_inequalities_tested": 71,
+        "cone_pruned_nodes": 8,
+        "nonzero_leaves": 1
+      }
+    },
+    {
+      "degree": 4,
+      "tracks": 1,
+      "mode": "lex",
+      "node_limit": 10000,
+      "status": "complete",
+      "counts": {
+        "enumeration_nodes": 16,
+        "cone_inequalities_tested": 71,
+        "cone_pruned_nodes": 8,
+        "nonzero_leaves": 1
+      }
+    },
+    {
+      "degree": 4,
+      "tracks": 2,
+      "mode": "coordinate",
+      "node_limit": 0,
+      "status": "incomplete",
+      "counts": {
+        "enumeration_nodes": 1
+      }
+    },
+    {
+      "degree": 4,
+      "tracks": 2,
+      "mode": "coordinate",
+      "node_limit": 1,
+      "status": "incomplete",
+      "counts": {
+        "enumeration_nodes": 1,
+        "cone_inequalities_tested": 7
+      }
+    },
+    {
+      "degree": 4,
+      "tracks": 2,
+      "mode": "coordinate",
+      "node_limit": 5,
+      "status": "incomplete",
+      "counts": {
+        "enumeration_nodes": 3,
+        "cone_inequalities_tested": 21
+      }
+    },
+    {
+      "degree": 4,
+      "tracks": 2,
+      "mode": "coordinate",
+      "node_limit": 20,
+      "status": "incomplete",
+      "counts": {
+        "enumeration_nodes": 20,
+        "cone_inequalities_tested": 140,
+        "nonzero_leaves": 5,
+        "leaf_tie_rejections": 5
+      }
+    },
+    {
+      "degree": 4,
+      "tracks": 2,
+      "mode": "coordinate",
+      "node_limit": 10000,
+      "status": "complete",
+      "counts": {
+        "enumeration_nodes": 40,
+        "cone_inequalities_tested": 256,
+        "nonzero_leaves": 8,
+        "leaf_tie_rejections": 7,
+        "cone_pruned_nodes": 7
+      }
+    },
+    {
+      "degree": 4,
+      "tracks": 2,
+      "mode": "lex",
+      "node_limit": 0,
+      "status": "incomplete",
+      "counts": {
+        "enumeration_nodes": 1
+      }
+    },
+    {
+      "degree": 4,
+      "tracks": 2,
+      "mode": "lex",
+      "node_limit": 1,
+      "status": "incomplete",
+      "counts": {
+        "enumeration_nodes": 1,
+        "cone_inequalities_tested": 7
+      }
+    },
+    {
+      "degree": 4,
+      "tracks": 2,
+      "mode": "lex",
+      "node_limit": 5,
+      "status": "incomplete",
+      "counts": {
+        "enumeration_nodes": 3,
+        "cone_inequalities_tested": 21
+      }
+    },
+    {
+      "degree": 4,
+      "tracks": 2,
+      "mode": "lex",
+      "node_limit": 20,
+      "status": "incomplete",
+      "counts": {
+        "enumeration_nodes": 21,
+        "cone_inequalities_tested": 98,
+        "cone_pruned_nodes": 8,
+        "nonzero_leaves": 1
+      }
+    },
+    {
+      "degree": 4,
+      "tracks": 2,
+      "mode": "lex",
+      "node_limit": 10000,
+      "status": "complete",
+      "counts": {
+        "enumeration_nodes": 31,
+        "cone_inequalities_tested": 139,
+        "cone_pruned_nodes": 15,
+        "nonzero_leaves": 1
+      }
+    }
+  ]
+}

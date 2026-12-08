@@ -1,0 +1,66 @@
+{
+  "global_graph_orbits": {
+    "checks": 1200,
+    "failure_count": 8,
+    "failures": [
+      {
+        "fixture": 0,
+        "work_limit": 3,
+        "incumbent": 2,
+        "status": "incomplete"
+      },
+      {
+        "fixture": 0,
+        "work_limit": 4,
+        "incumbent": 2,
+        "status": "incomplete"
+      },
+      {
+        "fixture": 1,
+        "work_limit": 3,
+        "incumbent": 3,
+        "status": "incomplete"
+      },
+      {
+        "fixture": 1,
+        "work_limit": 4,
+        "incumbent": 3,
+        "status": "incomplete"
+      },
+      {
+        "fixture": 2,
+        "work_limit": 3,
+        "incumbent": 3,
+        "status": "incomplete"
+      },
+      {
+        "fixture": 2,
+        "work_limit": 4,
+        "incumbent": 3,
+        "status": "incomplete"
+      },
+      {
+        "fixture": 3,
+        "work_limit": 3,
+        "incumbent": 1,
+        "status": "incomplete"
+      },
+      {
+        "fixture": 3,
+        "work_limit": 4,
+        "incumbent": 1,
+        "status": "incomplete"
+      }
+    ]
+  },
+  "global_graph_orbits_v2": {
+    "checks": 1200,
+    "failure_count": 0,
+    "failures": []
+  },
+  "global_graph_two_sided": {
+    "checks": 1200,
+    "failure_count": 0,
+    "failures": []
+  }
+}

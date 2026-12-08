@@ -1,0 +1,72 @@
+{
+  "attained_minima": [
+    4,
+    33
+  ],
+  "auxiliary_grid_also_proves_33": true,
+  "base_affine_grid": {
+    "binomial_coefficients": [
+      24,
+      24,
+      24,
+      16,
+      16,
+      16,
+      8,
+      8,
+      8
+    ],
+    "modulus": 8,
+    "residue": 4
+  },
+  "boolean_degree_two_value": 3,
+  "boolean_identity_exact": true,
+  "boolean_quartic_value": 4,
+  "checker_sha256": "c1b28dca21b37102228e27d221217f05b5bf6360981136bd1cb045b52514e935",
+  "coordinate_quadratic_optima": [
+    "3",
+    "25"
+  ],
+  "corrected_gram_leading_minors": [
+    "4",
+    "1280/81",
+    "45056/729",
+    "45056/2187",
+    "11264/2187",
+    "22528/19683"
+  ],
+  "fixed_gram_negative_principal_minor": {
+    "determinant": "-32/9",
+    "indices": [
+      0,
+      3,
+      4
+    ]
+  },
+  "fixture_sha256": "db7ac8da21983e0876197bb48e59ad4fdc97699fe83e6d0d5ba7cc15b94e1267",
+  "full_odd_form_also_proves_33": true,
+  "imports_tensor_verifier": false,
+  "moment_matrix_principal_minors_nonnegative": true,
+  "perturbed_affine_grid": {
+    "binomial_coefficients": [
+      200,
+      192,
+      192,
+      136,
+      128,
+      128,
+      64,
+      64,
+      64
+    ],
+    "modulus": 8,
+    "residue": 1
+  },
+  "perturbed_final_grid_bound_after_quartic": 33,
+  "perturbed_final_grid_bound_before": 25,
+  "quartic_identity": true,
+  "scope": "fixed coordinate portfolio plus final-objective rounding only",
+  "status": "PASS",
+  "veronese_null_identity": true,
+  "wall_seconds": 0.0027377919759601355
+}

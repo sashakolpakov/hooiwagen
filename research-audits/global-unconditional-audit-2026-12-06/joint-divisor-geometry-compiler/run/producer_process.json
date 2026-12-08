@@ -1,0 +1,8 @@
+{
+  "cap_seconds": 15,
+  "exit_code": 0,
+  "launch_or_wait_error": null,
+  "script": "worker.py",
+  "seconds": 0.20145750022493303,
+  "timed_out": false
+}

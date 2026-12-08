@@ -1,0 +1,106 @@
+{
+  "status": "PASS",
+  "binding": {
+    "cases_bound_to_public_constructions": 8,
+    "unitary_fixture_gram_determinant": 1
+  },
+  "cases": [
+    {
+      "id": "regression-n4-q4",
+      "status": "UNKNOWN",
+      "incumbent": 6,
+      "images": 10,
+      "attempts": 18,
+      "children": 0,
+      "unary_replayed_nodes": 0,
+      "source": "final_record"
+    },
+    {
+      "id": "coupled-free-n8",
+      "status": "EXACT",
+      "incumbent": 2,
+      "images": 1,
+      "attempts": 1,
+      "children": 1,
+      "unary_replayed_nodes": 0,
+      "source": "final_record"
+    },
+    {
+      "id": "dense-graph-n8-q4",
+      "status": "UNKNOWN",
+      "incumbent": 6,
+      "images": 10,
+      "attempts": 18,
+      "children": 0,
+      "unary_replayed_nodes": 0,
+      "source": "final_record"
+    },
+    {
+      "id": "coupled-graph-n16-q8",
+      "status": "UNKNOWN",
+      "incumbent": 48,
+      "images": 10,
+      "attempts": 18,
+      "children": 0,
+      "unary_replayed_nodes": 0,
+      "source": "final_record"
+    },
+    {
+      "id": "finite-index-n8-p17",
+      "status": "EXACT",
+      "incumbent": 2,
+      "images": 1,
+      "attempts": 1,
+      "children": 1,
+      "unary_replayed_nodes": 0,
+      "source": "final_record"
+    },
+    {
+      "id": "finite-index-n16-p97",
+      "status": "EXACT",
+      "incumbent": 3,
+      "images": 2,
+      "attempts": 2,
+      "children": 1,
+      "unary_replayed_nodes": 177,
+      "source": "final_record"
+    },
+    {
+      "id": "nonfree-U193-plus-scaled-R",
+      "status": "UNKNOWN",
+      "incumbent": 3,
+      "images": 2,
+      "attempts": 2,
+      "children": 1,
+      "unary_replayed_nodes": 25001,
+      "source": "final_record"
+    },
+    {
+      "id": "nonfree-U193-plus-U193",
+      "status": "UNKNOWN",
+      "incumbent": 3,
+      "images": 8,
+      "attempts": 18,
+      "children": 0,
+      "unary_replayed_nodes": 0,
+      "source": "final_record"
+    }
+  ],
+  "corruptions": [
+    {
+      "kind": "image_divisor",
+      "status": "rejected"
+    },
+    {
+      "kind": "attempt_score",
+      "status": "rejected"
+    },
+    {
+      "kind": "child_witness",
+      "status": "rejected"
+    }
+  ],
+  "source_hashes_unchanged": true,
+  "counter_scope": "Exact low-level producer operation counters are instrumentation; their sum and recorded Gaussian-division lower bound are verified.",
+  "seconds": 12.400354709010571
+}

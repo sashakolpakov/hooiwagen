@@ -1,0 +1,6 @@
+Accepted cube pencil: n=8, s=1096956808325554176000, Q_bits=560.
+1024 disjoint terminal cores, 246 nonempty window choices each.
+Exact trace-budget upper bounds through every core are below mu/100.
+One integer reading excludes cores 3 through 1024 at the upper cap.
+Q=17, stride=8, 16 nonzero label visits, 8 capped labels, optimum numerator=85.
+Q=257, stride=64, 52 nonzero label visits, 8 capped labels, optimum numerator=4369.

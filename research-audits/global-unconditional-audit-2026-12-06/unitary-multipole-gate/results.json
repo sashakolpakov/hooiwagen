@@ -1,0 +1,120 @@
+{
+  "status": "PASS",
+  "distinct_primes": {
+    "n": 2,
+    "primes": [
+      5,
+      13
+    ],
+    "cosets": 65,
+    "words_checked": 274625,
+    "fully_active_words_checked": 202800,
+    "norm_only_false_positives_on_boundary": 10400,
+    "all_active_gate_and_boundary_syndrome_equivalences": true,
+    "zero_coset_counts_norm_vs_membership": [
+      4225,
+      65
+    ]
+  },
+  "two_pairs_one_prime": {
+    "n": 4,
+    "p": 17,
+    "positive_roots": [
+      2,
+      8
+    ],
+    "cases": [
+      {
+        "amplitudes": [
+          1,
+          1
+        ],
+        "norm_gate_count": 17,
+        "membership_count": 1,
+        "gate_plus_remaining_syndrome": 1
+      },
+      {
+        "amplitudes": [
+          1,
+          0
+        ],
+        "norm_gate_count": 17,
+        "membership_count": 1,
+        "gate_plus_remaining_syndrome": 1
+      },
+      {
+        "amplitudes": [
+          0,
+          1
+        ],
+        "norm_gate_count": 17,
+        "membership_count": 1,
+        "gate_plus_remaining_syndrome": 1
+      },
+      {
+        "amplitudes": [
+          0,
+          0
+        ],
+        "norm_gate_count": 289,
+        "membership_count": 1,
+        "gate_plus_remaining_syndrome": 1
+      }
+    ]
+  },
+  "residue_degree_two": {
+    "n": 4,
+    "p": 3,
+    "residue_degree": 2,
+    "centered_idempotent": [
+      -1,
+      1,
+      0,
+      1
+    ],
+    "positive_hensel_factor_mod_9": [
+      8,
+      5,
+      1
+    ],
+    "words_checked": 81,
+    "norm_gate_count": 27,
+    "two_observables_count": 9,
+    "membership_count": 9
+  },
+  "exact_character_fibers": [
+    {
+      "group_moduli": [
+        25
+      ],
+      "group_size": 25,
+      "characters_checked": 25
+    },
+    {
+      "group_moduli": [
+        9,
+        9
+      ],
+      "group_size": 81,
+      "characters_checked": 81
+    },
+    {
+      "group_moduli": [
+        5,
+        13
+      ],
+      "group_size": 65,
+      "characters_checked": 65
+    },
+    {
+      "group_moduli": [
+        17,
+        17
+      ],
+      "group_size": 289,
+      "characters_checked": 289
+    }
+  ],
+  "checker_sha256": "c5ce97481418c19d6334ec94e74ee6ef77731e5c3c12475584b7e5b0cf341362",
+  "seconds": 1.080190540989861
+}

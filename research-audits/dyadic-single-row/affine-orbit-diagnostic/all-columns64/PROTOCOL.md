@@ -1,0 +1,9 @@
+# Frozen full-column degree-64 coset diagnostic
+
+Use the unique existing degree-64 public \(G,J\) fixture, its established 256 signed shortest vectors and the previous eight-anchor diagnostic. Keep the pilot's exact ordinary Gram-LLL with \(\delta=3/4\) on the supplied Gram. Select **every one of its 64 columns**, in the original returned order, without orbit deduplication or a stopping rule. The omitted 56 columns have not been tested in this diagnostic before this freeze.
+
+Use all 64 single column targets and, for \(i<j\), \(b_i+b_j,b_i-b_j\), in the pilot's order. Verify all 4,096 squared lengths against its public progress records. Add zero as target index 4,096, with target and minimum indices starting at zero. Verify squared energy four, distinctness and \(J\)-closure for the 256 archived vectors. Their completeness comes from the earlier independent enumeration.
+
+For each anchor \(y\), compute \(C=[y,Jy,\ldots,J^{63}y]\). Verify full rank. Solve exactly for the first row \(u/d\) of its inverse, check \(uC=d e_1^{\mathsf T}\), and test the sets of all \(ux\bmod d\) and \(uv\bmod d\) for targets and minima. Disjoint sets prove all pairs disjoint modulo \(C\mathbb Z^{64}\). When they intersect, use the exact full inverse on every candidate target and minimum in the common first-row residues. Verify example differences in every matching full class with integer coefficients. Record the zero-target and raw-target match counts separately. Crosscheck the original eight results.
+
+Freeze source, input, historical result and full-shell file hashes before running. Use one worker with a 120-second wall cap including public LLL and validation. Flush each completed column to a write-once progress ledger. Preserve failures and timeouts. There is no new nearest-plane, CVP or SVP search. This retrospective diagnostic asks whether the existing certified winners are reachable within the prescribed affine cosets.

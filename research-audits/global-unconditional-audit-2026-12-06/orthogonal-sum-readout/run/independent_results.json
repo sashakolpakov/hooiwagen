@@ -1,0 +1,259 @@
+{
+  "status": "PASS",
+  "panel_sha256": "7646e82ad7b6e0d4ac87f0becf4a83f8d3612e1cf1c7dac00e3c1891fd340d26",
+  "results_sha256": "062ac6c609e45925fdb9fe2a714bfb025af8b26bf27a231d56a5591fb8724ff8",
+  "cases": [
+    {
+      "id": "regression-n4-q4",
+      "status": "UNKNOWN",
+      "projectors": 8,
+      "children": 0,
+      "recognizers": [],
+      "normalization_contents": [],
+      "incumbent": 6,
+      "original_metric_incumbent": "6",
+      "source": "final_record"
+    },
+    {
+      "id": "coupled-free-n8",
+      "status": "UNKNOWN",
+      "projectors": 16,
+      "children": 0,
+      "recognizers": [],
+      "normalization_contents": [],
+      "incumbent": 2,
+      "original_metric_incumbent": "2",
+      "source": "final_record"
+    },
+    {
+      "id": "dense-graph-n8-q4",
+      "status": "UNKNOWN",
+      "projectors": 16,
+      "children": 0,
+      "recognizers": [],
+      "normalization_contents": [],
+      "incumbent": 6,
+      "original_metric_incumbent": "6",
+      "source": "final_record"
+    },
+    {
+      "id": "coupled-graph-n16-q8",
+      "status": "UNKNOWN",
+      "projectors": 32,
+      "children": 0,
+      "recognizers": [],
+      "normalization_contents": [],
+      "incumbent": 48,
+      "original_metric_incumbent": "48",
+      "source": "final_record"
+    },
+    {
+      "id": "finite-index-n8-p17",
+      "status": "UNKNOWN",
+      "projectors": 16,
+      "children": 0,
+      "recognizers": [],
+      "normalization_contents": [],
+      "incumbent": 2,
+      "original_metric_incumbent": "2",
+      "source": "final_record"
+    },
+    {
+      "id": "finite-index-n16-p97",
+      "status": "EXACT",
+      "projectors": 1,
+      "children": 2,
+      "recognizers": [
+        {
+          "child": 0,
+          "normal_completion": true,
+          "process_returncode": 0,
+          "timed_out": false,
+          "verification": {
+            "id": "finite-index-n16-p97/child-0",
+            "status": "EXACT",
+            "completed": true,
+            "factor_search": {
+              "full_coefficient_words": 4480,
+              "matching_words": 64
+            },
+            "corruption_rejections": 4,
+            "independent_coefficient_shell": {
+              "theta": [
+                1,
+                0,
+                0
+              ],
+              "attempts": 512
+            },
+            "minimum": 3
+          }
+        }
+      ],
+      "normalization_contents": [
+        1,
+        4
+      ],
+      "incumbent": 3,
+      "original_metric_incumbent": "3",
+      "source": "final_record"
+    },
+    {
+      "id": "nonfree-U193-plus-scaled-R",
+      "status": "EXACT",
+      "projectors": 1,
+      "children": 2,
+      "recognizers": [
+        {
+          "child": 0,
+          "normal_completion": true,
+          "process_returncode": 0,
+          "timed_out": false,
+          "verification": {
+            "id": "nonfree-U193-plus-scaled-R/child-0",
+            "status": "EXACT",
+            "completed": true,
+            "factor_search": {
+              "full_coefficient_words": 39680,
+              "matching_words": 128
+            },
+            "corruption_rejections": 4,
+            "independent_all_cosets": {
+              "theta": [
+                1,
+                0,
+                0
+              ],
+              "N": 193,
+              "work": {
+                "cosets": 193,
+                "states": 5534,
+                "transitions": 27670,
+                "peak_states": 257,
+                "baseline_rejected": 192
+              },
+              "denominator_histogram": {
+                "1": 1,
+                "193": 192
+              },
+              "seconds": 0.20428604213520885
+            },
+            "minimum": 3
+          }
+        }
+      ],
+      "normalization_contents": [
+        1,
+        8
+      ],
+      "incumbent": 3,
+      "original_metric_incumbent": "3",
+      "source": "final_record"
+    },
+    {
+      "id": "nonfree-U193-plus-U193",
+      "status": "EXACT",
+      "projectors": 1,
+      "children": 2,
+      "recognizers": [
+        {
+          "child": 0,
+          "normal_completion": true,
+          "process_returncode": 0,
+          "timed_out": false,
+          "verification": {
+            "id": "nonfree-U193-plus-U193/child-0",
+            "status": "EXACT",
+            "completed": true,
+            "factor_search": {
+              "full_coefficient_words": 39680,
+              "matching_words": 128
+            },
+            "corruption_rejections": 4,
+            "independent_all_cosets": {
+              "theta": [
+                1,
+                0,
+                0
+              ],
+              "N": 193,
+              "work": {
+                "cosets": 193,
+                "states": 5534,
+                "transitions": 27670,
+                "peak_states": 257,
+                "baseline_rejected": 192
+              },
+              "denominator_histogram": {
+                "1": 1,
+                "193": 192
+              },
+              "seconds": 0.191458250163123
+            },
+            "minimum": 3
+          }
+        },
+        {
+          "child": 1,
+          "normal_completion": true,
+          "process_returncode": 0,
+          "timed_out": false,
+          "verification": {
+            "id": "nonfree-U193-plus-U193/child-1",
+            "status": "EXACT",
+            "completed": true,
+            "factor_search": {
+              "full_coefficient_words": 39680,
+              "matching_words": 128
+            },
+            "corruption_rejections": 4,
+            "independent_all_cosets": {
+              "theta": [
+                1,
+                0,
+                0
+              ],
+              "N": 193,
+              "work": {
+                "cosets": 193,
+                "states": 5534,
+                "transitions": 27670,
+                "peak_states": 257,
+                "baseline_rejected": 192
+              },
+              "denominator_histogram": {
+                "1": 1,
+                "193": 192
+              },
+              "seconds": 0.1914125841576606
+            },
+            "minimum": 3
+          }
+        }
+      ],
+      "normalization_contents": [
+        1,
+        1
+      ],
+      "incumbent": 3,
+      "original_metric_incumbent": "3",
+      "source": "final_record"
+    }
+  ],
+  "corruptions": [
+    {
+      "kind": "projector_denominator",
+      "status": "rejected"
+    },
+    {
+      "kind": "primitive_completion",
+      "status": "rejected"
+    },
+    {
+      "kind": "scaled_lower_bound",
+      "status": "rejected"
+    }
+  ],
+  "sealed_hashes_unchanged": 37,
+  "seconds": 7.843964249826968
+}

@@ -1,0 +1,10 @@
+{
+  "arguments": [
+    "/Users/sasha/.venvs/global/bin/python",
+    "-B",
+    "/Users/sasha/morerumor/research-audits/global-unconditional-audit-2026-12-06/unary-nearest-neighbor-transfer/check_independent.py"
+  ],
+  "group": 96952,
+  "pid": 96978,
+  "stage": "checker"
+}

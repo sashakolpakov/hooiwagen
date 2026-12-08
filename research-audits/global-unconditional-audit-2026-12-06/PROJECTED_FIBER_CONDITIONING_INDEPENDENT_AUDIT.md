@@ -1,0 +1,13 @@
+# Independent projected-fiber and conditioning review
+
+Full-text review of [PROJECTED_FIBER_COST_AND_CONDITIONING.md](PROJECTED_FIBER_COST_AND_CONDITIONING.md): **PASS**. This is an analytic review; no source import, numerical probe, solver, checker or historical experiment was executed.
+
+The continuous quotient metric follows by the constrained positive-definite quadratic minimization and is attained at the displayed vector. For every point of the actual rational image lattice, the integer fiber is nonempty and discrete; positive definiteness gives an attained integer minimum. Thus `q_out <= psi` is exact, while equality is not implicit in image or value-module acquisition. The separate zero-word qualification is necessary and is present.
+
+A polynomial whose actual-image values lie in a verified nonzero Gaussian ideal and whose squared whole-ellipsoid norm is strictly below that ideal's norm must vanish at every actual image point within the quotient ellipsoid. This proof is independent of the representation or saturation method. Powers, sums and newly certified combinations obey it individually. The branchwise statement is valid with its explicit condition that every branch's tested domain still contains its legitimate quotient-cap points. It does not prohibit imposing an independently proved integer-fiber lower bound or adding measurements.
+
+For the Gaussian example, `y=z1+z2` has quotient energy `|y|^2/2`, and `psi(1)=1` follows from integral positive source energy and the word `(1,0)`. At cap `3/4`, every same-image strict gate vanishes at the projected point `1`, although that point has no through-cap original integer lift. The scalar `i` preserves this measurement space and adds no missing compatibility.
+
+The repair is exact. The two measurements have actual image `y-u in 2 Z[i]`; this condition also makes `(y+u)/2` integral. Hence the two divided linear functions recover the original Gaussian coordinates with unit value ideals. Their squared norms are individually bounded by the joint energy, so at cap `3/4` both strict gates force zero. A joint lift of `y=1` requires `u` congruent to one modulo two and therefore has energy at least one. This genuinely uses new measurement information and joint division, without claiming a uniform small frame or affordable arbitrary-fiber solver.
+
+The note consistently separates exact image arithmetic, continuous sharp gates and original integer-fiber optimization. Its connections to interval/SOS equations and the nearest-neighbor transfer retain the latter's numerical-index and source-recognition limits. No global lower bound against conditioned tensors, changing measurement spaces, or additional valid lift-energy information is asserted.

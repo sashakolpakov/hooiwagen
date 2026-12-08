@@ -1,0 +1,19 @@
+{
+  "purpose": "One bounded exact classical control of supplied-hole marginal inversion; no quantum sampling or SVP execution",
+  "run_limit_seconds": 20,
+  "retries": 0,
+  "oracle": "Independently enumerate every box tuple and every explicit group element, certify injectivity, and supply the complete complement to the decoder. Charge these control-only acquisition costs.",
+  "comparison": "Compare every target with the independently enumerated tuple map; retain unsupported inputs without an exclusion claim.",
+  "cases": [
+    {"name":"binary_C17","moduli":[17],"lengths":[2,2,2,2],"charges":[[1],[2],[4],[8]]},
+    {"name":"binary_C19","moduli":[19],"lengths":[2,2,2,2],"charges":[[1],[2],[4],[8]]},
+    {"name":"binary_C21","moduli":[21],"lengths":[2,2,2,2],"charges":[[1],[2],[4],[8]]},
+    {"name":"binary_C65","moduli":[65],"lengths":[2,2,2,2,2,2],"charges":[[1],[2],[4],[8],[16],[32]]},
+    {"name":"length4_C17","moduli":[17],"lengths":[4,4],"charges":[[1],[4]]},
+    {"name":"mixed_lengths_C17","moduli":[17],"lengths":[3,4],"charges":[[1],[3]]},
+    {"name":"product_C3_C3","moduli":[3,3],"lengths":[2,2],"charges":[[1,0],[0,1]]},
+    {"name":"product_C3_C5_C7","moduli":[3,5,7],"lengths":[2,2,2],"charges":[[1,0,0],[0,1,0],[0,0,1]]},
+    {"name":"unsupported_gcd","moduli":[9],"lengths":[3],"charges":[[1]],"expected_status":"UNSUPPORTED_GCD"},
+    {"name":"unsupported_noninjective","moduli":[17],"lengths":[2,2,2],"charges":[[1],[2],[3]],"expected_status":"UNSUPPORTED_NONINJECTIVE"}
+  ]
+}

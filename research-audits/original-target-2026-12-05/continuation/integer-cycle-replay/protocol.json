@@ -1,0 +1,9 @@
+{
+ "purpose":"Exact numerical control of the signed homogeneous integer cycle and enumeration/state counts. All inputs and cutoffs fixed before the new replay. Historical n=2,t=3,h=1 and n=4,t=3,h=10 come from the author, but the implementation is independent.",
+ "literal_controls":[[2,3,1,6],[2,4,5,5],[4,3,10,5],[4,5,-3,7]],
+ "literal_fields":["n","t","h","inclusive_squared_cap"],
+ "growing_carry_controls":[[2,12],[2,22],[4,36],[4,70]],
+ "family_rule":"Even t, Q=t^n+1, h=(Q+1)/2-t, inclusive cap T=9. Composite Q on these four cases. No search for favorable t or h.",
+ "verification":"Enumerate all ordinary integer physical words through the cap and test the mod-Q check. Independently form local minimum-cost alphabet, join half-word evaluations, compare every resulting minimum per image with the direct ball. Compute each cycle by exact division and check seam and energy. Count exact optimizer lookup loads separately from all-completion checks.",
+ "transfer":"Only if R=floor(sqrt((1+h²)T)/(t-1)) <=128 enumerate every initial state, construct only affordable edges by residue and run cutoff min-plus to its negative, counting state visits and attempted relaxations. Otherwise explicitly report skip. Unsigned closing seam control for all completed transfers. No cap on direct or half-word verification."
+}

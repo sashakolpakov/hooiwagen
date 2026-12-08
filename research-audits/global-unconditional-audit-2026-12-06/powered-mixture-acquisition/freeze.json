@@ -1,0 +1,8 @@
+{
+  "sources": {
+    "PROTOCOL.md": "869c468d746990f86a7a132dedc9be89db6b80b058e209b674ee468728b232a9",
+    "check.py": "1e0240f32985a3b00f961267e2c4ee4a2d953013569f76db131348803dac8fad"
+  },
+  "timeout_seconds": 120,
+  "source_review": "socratic_peer read-only; projection derivation corrected before freeze"
+}

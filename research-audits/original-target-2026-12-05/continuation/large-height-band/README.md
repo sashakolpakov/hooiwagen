@@ -1,0 +1,16 @@
+# Recovering a hidden width-one profile at two coefficient heights
+
+The decoder recovered **both the exact band profile and a change of generator** on both frozen degree-64 inputs. It received only the coefficients of the public polynomial $H=h\,u\bar u$. The fixtures use $a=2^{64}+1$ and $2^{256}+1$, $h=(5a+1)+2a(X+X^{-1})$, and $u=1+X+X^2$. The bound $h(\omega)\ge a+1>h_0/5$ holds at every embedding. The experiment exercises the single $g=v=1$ candidate on explicit public power-basis polynomials. [Frozen protocol](protocol.json) · [Raw results](results.json) · [General theorem](../../../../HIDDEN_BAND_METRIC_RECOVERY.md)
+
+| Exponent in $a$ | Public coefficient bits | Largest intersection-basis entry, bits | Intersection index, bits | Shortest squared row norm, bits | End-to-end local seconds |
+|---:|---:|---:|---:|---:|---:|
+| 64 | 69 | 2,082 | 4,164 | 134 | 0.097 |
+| 256 | 261 | 8,226 | 16,452 | 518 | 0.499 |
+
+Let $M_H$ be the integer negacyclic multiplication matrix and $E$ the first three identity columns. Exact polynomial inversion gives $Y=M_H^{-1}E$, checked by $M_HY=E$. Then $Ep\in HR$ for an integer column $p\in\mathbb Z^3$ precisely when $Yp$ is integral. Clear denominators by $C$ and take row HNF $D$ of the stacked rows of $CI_3$ and $CY$. The **column** intersection basis is $B=CD^{-1}$. The decoder verified all integral preimages, $DB=CI_3$, and the equality of the constraint row lattices. It wrote the stacked matrix as $VD$ over the integers and verified that the gcd of maximal minors of $V$ was one. In each case 6,242 minors sufficed.
+
+Exact-Gram LLL on $B^\top$ gave the first row $p=(2a,5a+1,2a)$ up to sign, so $p(X)=Xh(X)$. Both later squared Gram–Schmidt lengths strictly exceed the actual squared length of row one. Hence any integer combination whose last occupied row is later cannot tie the first. This certifies the complete shortest pair of the three-dimensional intersection. The change of basis was checked unimodular. Dividing by $X$ and fixing positive constant coefficient yields raw $h$. Both public Grams have content two for these odd $a$; normalizing by content gives $h/2$.
+
+The public quotient $q=H/h$ was integral. The announced trial $X^2q$ gave the ordinary polynomial square $(1+X+X^2)^2$. Its exact integer square root supplied the public-to-band unit up to sign. The decoder computed its integral inverse and verified $u\bar u=q$ and $M_u^\top M_h M_u=M_H$ in dimension 64. The band generator in public coordinates is $u^{-1}$. Private verification data were read only after decoding both public inputs. The general prescribed-generator step, other root phases, the cofactor menu, arbitrary input bases and the final SVP/CVP optimization are outside the measured run.
+
+The timings are single-run local wall times. HNF and its independent verification took 0.065 and 0.405 seconds; LLL and its short-pair certificate took 0.0047 and 0.0035 seconds; chart recovery took 0.0078 and 0.043 seconds. The SHA-256 of the manifest frozen before either decode was **cfbbbbaff4453ac067549e0175e3afcb4ecfbeaadc5968c853cab40ad317f10c**. Run the replay with Python 3 and python-flint from this directory. [Implementation](replay.py) · [Public input](public.json) · [Frozen hashes](manifest.json)

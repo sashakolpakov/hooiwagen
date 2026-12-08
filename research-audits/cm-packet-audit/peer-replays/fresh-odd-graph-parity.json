@@ -1,0 +1,51 @@
+{
+  "source_sha256": "d46ef3341116fa6d7bf153d468c5de878d4f41c8e6ec44c7bba675ab9ff11b86",
+  "selector_sha256": "3cf6b7cda3dca66e2065a0583b45b1a07bad843e191b5eb8cec2ab961d396522",
+  "protocol_sha256": "b4a2d25388b34c3f1fdbce92f89562d9333bbbed457aef7c86e6811e987628ef",
+  "compiler": "Apple clang version 21.0.0 (clang-2100.1.1.101)",
+  "compile": {
+    "command": [
+      "c++",
+      "-O3",
+      "-std=c++20",
+      "fresh_odd_graph_parity.cpp",
+      "-o",
+      "parity"
+    ],
+    "wall_limit_seconds": 30,
+    "wall_seconds": 1.5634947908110917,
+    "returncode": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  "replay": {
+    "command": [
+      "./parity"
+    ],
+    "wall_limit_seconds": 60,
+    "wall_seconds": 1.4029531669802964,
+    "returncode": 0,
+    "stdout": " witness numerator_energy=36 x= 0:6 y=\n witness numerator_energy=36 x= 0:2 29:-2 31:-2 y= 5:2 6:2 8:2 21:2 22:2 24:2\nfixed n=32 p=3 binary_distance=8 single_odd_transfer_weights=26,26\ncap=12 found=0 all_even=32 weight8=0 weight12=0 transfer_support_pass=0\ncap=24 found=0 all_even=20864 weight8=250880 weight12=1785856 transfer_support_pass=4588\ncertified_minimum=6\n",
+    "stderr": ""
+  },
+  "independent_binary_support_counts": {
+    "words_at_given_weight": {
+      "8": 620,
+      "12": 13888
+    },
+    "orbit_representatives_at_given_weight": {
+      "8": 40,
+      "12": 872
+    },
+    "predicted_probes_cap12": [
+      32,
+      0,
+      0
+    ],
+    "predicted_probes_cap24": [
+      20864,
+      250880,
+      1785856
+    ]
+  }
+}

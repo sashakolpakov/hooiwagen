@@ -1,0 +1,91 @@
+{
+  "L": 30,
+  "acquisition_seconds": 0.048209082800894976,
+  "arrays": [
+    {
+      "bytes": 9961472,
+      "name": "pass_1.u16",
+      "sha256": "0fc78ead5016377bb61a379ec51ddac72169b33fe531fe623442c04fe31677b7"
+    },
+    {
+      "bytes": 9961472,
+      "name": "pass_2.u16",
+      "sha256": "2cca184ad64897944455b75b3b7b4c659add556461531d0ecc01d82169ab7552"
+    },
+    {
+      "bytes": 9961472,
+      "name": "pass_3.u16",
+      "sha256": "7e7f000dd9eca4eb420c40e612420b2fa80f867cfc77df336160adfa967d3fb6"
+    },
+    {
+      "bytes": 9961472,
+      "name": "pass_4.u16",
+      "sha256": "fd7a5f044162de7da72a1012702a35ffb05497e5deffc77c3687a4848651ff7b"
+    }
+  ],
+  "boundary_indices_visited": 4980736,
+  "cap": 44,
+  "certified_minimum": null,
+  "combined_lower_bound": 30,
+  "eligible_count": 1333742,
+  "freeze_sha256": "9d01896b9bf0f8fb632687ded56574d1e46d2b93d8183a5da5d1137d7162c22b",
+  "gap_cover_lower_bound": 30,
+  "histogram": {
+    "30": 10,
+    "31": 88,
+    "32": 682,
+    "33": 2805,
+    "34": 16182,
+    "35": 38020,
+    "36": 80958,
+    "37": 109478,
+    "38": 151020,
+    "39": 148987,
+    "40": 171514,
+    "41": 151831,
+    "42": 171205,
+    "43": 147899,
+    "44": 138748,
+    "45": 1898,
+    "46": 1522,
+    "47": 144,
+    "48": 751
+  },
+  "incumbent": 45,
+  "inherited_wrapper_seconds": 16.77536220778711,
+  "minimizing_state": {
+    "differences": [
+      30,
+      27,
+      28,
+      30
+    ],
+    "index": 164262,
+    "maximum": 30,
+    "previous_coefficient": -2,
+    "residue_digits": [
+      5,
+      0,
+      7,
+      0,
+      2,
+      0
+    ],
+    "residue_index": 8645,
+    "values": [
+      0,
+      30,
+      57,
+      85,
+      115
+    ]
+  },
+  "saved_telescoping_lower_bound": 28,
+  "scope": "Posthoc same-state cover from fixed arrays; no Bellman or optimizer rerun.",
+  "seconds": 1.122073750011623,
+  "source_independent_sha256": "1ea9336f3f2d87322c4e2ebf92316e8ba52d1d9be64537f2c07da6d295514df0",
+  "source_result_sha256": "3e86356a7a154f83bceccab94fd8966c1d0168b9131ee06b81b9392cbbf79d28",
+  "status": "PASS",
+  "threshold_excluded": false,
+  "value_reads": 8981962
+}

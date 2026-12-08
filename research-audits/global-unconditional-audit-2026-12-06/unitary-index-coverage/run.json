@@ -1,0 +1,7 @@
+{
+  "status": "PASS",
+  "seconds": 0.05447658314369619,
+  "stdout": "32 2 0 1\n32 100 None 0\n64 2 7 211\n64 100 4 29\n128 2 30 1142890680\n128 100 27 161629150\n256 2 89 (exact value in JSON)\n256 100 86 (exact value in JSON)\n512 2 240 (exact value in JSON)\n512 100 237 (exact value in JSON)\n1024 2 605 (exact value in JSON)\n1024 100 602 (exact value in JSON)\n2048 2 1463 (exact value in JSON)\n2048 100 1460 (exact value in JSON)\n4096 2 3433 (exact value in JSON)\n4096 100 3431 (exact value in JSON)\n",
+  "stderr": "",
+  "returncode": 0
+}

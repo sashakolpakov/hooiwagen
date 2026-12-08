@@ -1,0 +1,20 @@
+{
+  "all_nontiming_fields_match": true,
+  "roots": 128,
+  "failures": [],
+  "totals": {
+    "support_hashes": 634880,
+    "unordered_collisions": 5002520,
+    "differences_verified": 587688,
+    "all_offsets_checked": 47232,
+    "designated_orbit_memberships": 3022848,
+    "accepted_orientations": 8192,
+    "homogeneous_memberships_verified": 47232
+  },
+  "seconds": 5.564622832927853,
+  "original_results_sha256": "0e7f56f32932781492cae03dcf6a13f9d050364c20eeda574d82570808aeeab5",
+  "frozen_source_hashes": {
+    "PROTOCOL.md": "4ff973b9334ffb641cfedc55462897619c41fbbd1b5569be4c409e7946bc8510",
+    "check.py": "4e577859e10df019e19b6da3ecd395f4ee6bb05c96bfccc52ff9e019cffa65cd"
+  }
+}

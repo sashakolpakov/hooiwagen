@@ -1,0 +1,8 @@
+{
+  "cap_seconds": 35,
+  "exit_code": 0,
+  "freeze_sha256": "78a546ded7252727a81f8917d59cb7a4efb3e6470b3a50028658bcd495b9268a",
+  "launch_or_wait_error": null,
+  "seconds": 1.1542091669980437,
+  "timed_out": false
+}

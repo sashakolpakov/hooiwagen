@@ -1,0 +1,23 @@
+{
+  "verification": "PASS",
+  "scope": "Read-only followup bindings and exact score checks; no producer or checker replay.",
+  "diagnostic_frozen_hashes": {
+    "PROTOCOL.md": "5ec8bdec07f33c8f67159f941f55692eb75293f0a08fee465062b510754a244b",
+    "calculate.py": "358de0e16ed29ec3900c92a3218e2ef0b126b2718d1800a257e3e951f558ec5d",
+    "run_once.py": "1fafc3e1f10478f7a677824990710ba98235e8d69431d73c43716bd70b916279",
+    "../mixed-tensor-ransac-acquisition/panel.json": "33f24067352454fa7df8d1633a3817c14c6a5786f97099933e8b28909046e020"
+  },
+  "unrounded_candidates": 9,
+  "unrounded_failures": 9,
+  "rounded_score": "1/2",
+  "child_minima": [
+    8,
+    8
+  ],
+  "certified_minimum": 6,
+  "diagnostic_result_sha256": "23628d29e606fab5f6e613422e78bd29050c4dc59db1dffe67c6fc4295159c4a",
+  "rounded_verification_sha256": "bbfb22739fdad7614204bcb557dceb5b24fdb82c959e1e3cd2f6971ba512d09e",
+  "previous_root_verification_sha256": "3f622095c8626c5a41917389b87c4371183e45f0b0d22d3b4396a49d4c3d38e8",
+  "ast_sources": 3,
+  "local_links_checked": 130
+}

@@ -1,0 +1,138 @@
+Verified archived Gram and binary seed
+Completed sign +1, direction forward
+Completed sign +1, direction inverse
+Completed sign -1, direction forward
+Completed sign -1, direction inverse
+{
+  "binary_nonzero_weights": {
+    "8": 620,
+    "12": 13888,
+    "16": 36518,
+    "20": 13888,
+    "24": 620,
+    "32": 1
+  },
+  "block_modulus": 16,
+  "factors": {
+    "+1": {
+      "forward": [
+        {
+          "actual_output_weight": 16,
+          "entries": 16,
+          "source_weight": 1,
+          "supports": 1
+        },
+        {
+          "maximum_zeros": 8,
+          "source_weight": 2,
+          "square_minors": 120,
+          "supports": 15
+        },
+        {
+          "maximum_zeros": 8,
+          "source_weight": 3,
+          "square_minors": 1680,
+          "supports": 105
+        },
+        {
+          "maximum_zeros": 9,
+          "source_weight": 4,
+          "square_minors": 11375,
+          "supports": 455
+        }
+      ],
+      "inverse": [
+        {
+          "actual_output_weight": 16,
+          "entries": 16,
+          "source_weight": 1,
+          "supports": 1
+        },
+        {
+          "maximum_zeros": 8,
+          "source_weight": 2,
+          "square_minors": 120,
+          "supports": 15
+        },
+        {
+          "maximum_zeros": 8,
+          "source_weight": 3,
+          "square_minors": 1680,
+          "supports": 105
+        },
+        {
+          "maximum_zeros": 9,
+          "source_weight": 4,
+          "square_minors": 11375,
+          "supports": 455
+        }
+      ]
+    },
+    "-1": {
+      "forward": [
+        {
+          "actual_output_weight": 16,
+          "entries": 16,
+          "source_weight": 1,
+          "supports": 1
+        },
+        {
+          "maximum_zeros": 8,
+          "source_weight": 2,
+          "square_minors": 120,
+          "supports": 15
+        },
+        {
+          "maximum_zeros": 8,
+          "source_weight": 3,
+          "square_minors": 1680,
+          "supports": 105
+        },
+        {
+          "maximum_zeros": 9,
+          "source_weight": 4,
+          "square_minors": 11375,
+          "supports": 455
+        }
+      ],
+      "inverse": [
+        {
+          "actual_output_weight": 16,
+          "entries": 16,
+          "source_weight": 1,
+          "supports": 1
+        },
+        {
+          "maximum_zeros": 8,
+          "source_weight": 2,
+          "square_minors": 120,
+          "supports": 15
+        },
+        {
+          "maximum_zeros": 8,
+          "source_weight": 3,
+          "square_minors": 1680,
+          "supports": 105
+        },
+        {
+          "maximum_zeros": 9,
+          "source_weight": 4,
+          "square_minors": 11375,
+          "supports": 455
+        }
+      ]
+    }
+  },
+  "flint": "3.6.0",
+  "lattice_minimum": 6,
+  "minimum_nonzero_projected_lane_blocks_at_least": 10,
+  "n": 512,
+  "numerator_energy_for_nonzero_odd_residue_at_least": 40,
+  "prime": 3,
+  "public_sha256": "5ef8545b25bd92d095bccb8d8dfc7eadd2de4b8d940ebdc0620ac7ed20ee8a69",
+  "seed": 2026120651201,
+  "shears_checked": 3068,
+  "signed_shortest_words": 2048,
+  "slope_sha256": "249703131985e390bf9c34a219329466a2519304211a0d7fa8a49056f3a8ee5d"
+}
+Seconds 1.464

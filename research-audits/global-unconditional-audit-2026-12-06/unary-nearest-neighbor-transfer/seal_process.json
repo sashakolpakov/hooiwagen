@@ -1,0 +1,13 @@
+{
+  "cap_seconds": 10,
+  "exit_code": 0,
+  "freeze_sha256": "9e04967cd7a7044cb6ac98685168a7049b56569824dba6609361b4ccc576a22a",
+  "launch_or_wait_error": null,
+  "seconds": 0.3699790418613702,
+  "status": "PASS",
+  "stderr": "seal_stderr.log",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "stdout": "seal_stdout.log",
+  "stdout_sha256": "569c10f56151c36e00d82ae7ef8fd7a82afd7c163fb163af914a1149c1136076",
+  "timed_out": false
+}

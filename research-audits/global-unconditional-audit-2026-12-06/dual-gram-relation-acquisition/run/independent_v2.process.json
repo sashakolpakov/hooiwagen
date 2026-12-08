@@ -1,0 +1,8 @@
+{
+  "status": "exited",
+  "returncode": 0,
+  "seconds": 20.878125250106677,
+  "cap_seconds": 35,
+  "source_sha256": "1e4bae6a68cf4fcb14b813ef87cc959b2253d1092e86c778bbd3a51be7e2545f",
+  "saved_results_sha256": "76ba08757aa767280a250f306ecc48c3b4e44367ca7cb0884a92b0c228a42811"
+}

@@ -1,0 +1,86 @@
+{
+  "source_sha256": {
+    "public-line-cone/PROTOCOL.md": "e6758c851149c5fb7fe84c312930a7626eef0697eac38f05b56d2219918007de",
+    "public-line-cone/solver.py": "2f723e3b7f039f6e267f0fa9d55b47c6c4ba4a400d9b8d10e581d8f59f3a5a09",
+    "public-line-cone/benchmark.py": "01d7330d8dc15592eb267a41141c5f1507a0cfaa52546ababcd7e0b5ecede49a",
+    "public-line-cone/fixtures.json": "3a61e181b4d345d3013269070583cc2a534cf2100b43be201b5f23c589bdf16f",
+    "global-orbit-cone/orbit_cone.py": "567b18932003a4b96e02458c23c0c0b06be33c416ba8fb1cd71ac62948f604e6",
+    "global-orbit-cone/orbit_cone_v2.py": "e7c67a7c48fd5539901cd4875f8f805429fcb60e6a696291668d439779890b06"
+  },
+  "cases": [
+    {
+      "status": "error",
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"/Users/sasha/morerumor/research-audits/global-unconditional-audit-2026-12-06/public-line-cone/benchmark.py\", line 78, in <module>\n    if len(sys.argv)>1:worker(fixtures()[int(sys.argv[2])])\n                       ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/sasha/morerumor/research-audits/global-unconditional-audit-2026-12-06/public-line-cone/benchmark.py\", line 45, in worker\n    report['recovered_source_ideal_equal']=hermite_normal_form(line['B'])==hermite_normal_form(expected)\n                                           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^\n  File \"/Users/sasha/.venvs/global/lib/python3.14/site-packages/sympy/matrices/normalforms.py\", line 156, in hermite_normal_form\n    return _hnf(A._rep, D=D, check_rank=check_rank).to_Matrix()\n           ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/sasha/.venvs/global/lib/python3.14/site-packages/sympy/polys/matrices/normalforms.py\", line 536, in hermite_normal_form\n    raise DMDomainError('Matrix must be over domain ZZ.')\nsympy.polys.matrices.exceptions.DMDomainError: Matrix must be over domain ZZ.\n",
+      "name": "nonprincipal-prescribed-prefix",
+      "process_seconds": 12.402607375057414
+    },
+    {
+      "status": "error",
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"/Users/sasha/morerumor/research-audits/global-unconditional-audit-2026-12-06/public-line-cone/benchmark.py\", line 78, in <module>\n    if len(sys.argv)>1:worker(fixtures()[int(sys.argv[2])])\n                       ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/sasha/morerumor/research-audits/global-unconditional-audit-2026-12-06/public-line-cone/benchmark.py\", line 45, in worker\n    report['recovered_source_ideal_equal']=hermite_normal_form(line['B'])==hermite_normal_form(expected)\n                                           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^\n  File \"/Users/sasha/.venvs/global/lib/python3.14/site-packages/sympy/matrices/normalforms.py\", line 156, in hermite_normal_form\n    return _hnf(A._rep, D=D, check_rank=check_rank).to_Matrix()\n           ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/sasha/.venvs/global/lib/python3.14/site-packages/sympy/polys/matrices/normalforms.py\", line 536, in hermite_normal_form\n    raise DMDomainError('Matrix must be over domain ZZ.')\nsympy.polys.matrices.exceptions.DMDomainError: Matrix must be over domain ZZ.\n",
+      "name": "nonprincipal-known-rational-line",
+      "process_seconds": 12.278027250198647
+    },
+    {
+      "degree": 8,
+      "modulus_bits": 5,
+      "reconstruction_denominator": 12,
+      "saturated_ideal_index": 429981696,
+      "line_gram_determinant": 151837941120072888283561984,
+      "covolume_gate": false,
+      "preprocessing_seconds": 0.010009750025346875,
+      "status": "declined_covolume_gate",
+      "name": "dense-n8-q16",
+      "process_seconds": 0.9992605000734329
+    },
+    {
+      "degree": 16,
+      "modulus_bits": 3,
+      "reconstruction_denominator": 2,
+      "saturated_ideal_index": 65536,
+      "line_gram_determinant": 173947700240044785664,
+      "covolume_gate": false,
+      "preprocessing_seconds": 0.0377675408963114,
+      "status": "declined_covolume_gate",
+      "name": "dense-n16-q4",
+      "process_seconds": 0.7597713340073824
+    },
+    {
+      "degree": 16,
+      "modulus_bits": 4,
+      "reconstruction_denominator": 2,
+      "saturated_ideal_index": 32768,
+      "line_gram_determinant": 48531307891426252681646178304,
+      "covolume_gate": false,
+      "preprocessing_seconds": 0.049033291870728135,
+      "status": "declined_covolume_gate",
+      "name": "dense-n16-q8",
+      "process_seconds": 0.7954210410825908
+    },
+    {
+      "degree": 16,
+      "modulus_bits": 5,
+      "reconstruction_denominator": 12,
+      "saturated_ideal_index": 184884258895036416,
+      "line_gram_determinant": 252120306316634617080613409820067644040870170198016,
+      "covolume_gate": false,
+      "preprocessing_seconds": 0.03770316601730883,
+      "status": "declined_covolume_gate",
+      "name": "dense-n16-q16",
+      "process_seconds": 0.6807713750749826
+    },
+    {
+      "degree": 16,
+      "modulus_bits": 5,
+      "reconstruction_denominator": 12,
+      "saturated_ideal_index": 46221064723759104,
+      "line_gram_determinant": 11529215046068469760000000000000000,
+      "covolume_gate": false,
+      "preprocessing_seconds": 0.02286450006067753,
+      "status": "declined_covolume_gate",
+      "name": "half-prefix-n16-q16",
+      "process_seconds": 0.6535618328489363
+    }
+  ]
+}

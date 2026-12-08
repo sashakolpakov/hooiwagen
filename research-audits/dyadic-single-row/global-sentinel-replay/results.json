@@ -1,0 +1,153 @@
+{
+  "source": {
+    "box_visits": 625,
+    "candidate_grades": {
+      "4": 4,
+      "0": 1
+    }
+  },
+  "cases": [
+    {
+      "cutoff": 3,
+      "source_min_grade": 7,
+      "winning_bit": 1,
+      "source_min_count": 4,
+      "precision_bits": 20,
+      "alternating_factors": 10,
+      "modulus_exponent": 600,
+      "determinant_index_exponent": 1200,
+      "verified_graph_columns": 6,
+      "newton_steps": 10,
+      "parity_residues": 64,
+      "cost": {
+        "box": 5625,
+        "energy_rejected": 5500,
+        "membership_rejected": 116,
+        "accepted": 9
+      },
+      "omitted_source_grade_at_least": 10,
+      "lower_minor_bits": [
+        407,
+        814,
+        1221,
+        1629,
+        2035,
+        2441
+      ],
+      "upper_minor_bits": [
+        405,
+        809,
+        1214,
+        1620,
+        2023,
+        2427
+      ],
+      "physical_first_grade_by_bit": [
+        "2699753525487618593818370844773540220861609812835346839276890595358436282250699510073440895891604664862003405698331909028",
+        "2362309796735185694705555205346099138181059233710237916360583376422474276658351196762451932256401052138826352397364168386"
+      ],
+      "physical_shell_size_by_bit": [
+        4,
+        4
+      ],
+      "exact_sentinel_energy": 7,
+      "wrong_weight_over_one_correct_word_bound": "1/255"
+    },
+    {
+      "cutoff": 4,
+      "source_min_grade": 8,
+      "winning_bit": 0,
+      "source_min_count": 4,
+      "precision_bits": 20,
+      "alternating_factors": 10,
+      "modulus_exponent": 600,
+      "determinant_index_exponent": 1200,
+      "verified_graph_columns": 6,
+      "newton_steps": 10,
+      "parity_residues": 64,
+      "cost": {
+        "box": 5625,
+        "energy_rejected": 5452,
+        "membership_rejected": 164,
+        "accepted": 9
+      },
+      "omitted_source_grade_at_least": 12,
+      "lower_minor_bits": [
+        402,
+        803,
+        1205,
+        1607,
+        2008,
+        2408
+      ],
+      "upper_minor_bits": [
+        408,
+        815,
+        1223,
+        1630,
+        2037,
+        2443
+      ],
+      "physical_first_grade_by_bit": [
+        "2482804969576444361727988196010454312232715690930549715073964611860561599737368321067541660506817032642768591347362375044",
+        "2793189697657196830612084834870046535518207662828032242978334517507277413666882711013493844256254201455759858866532806642"
+      ],
+      "physical_shell_size_by_bit": [
+        4,
+        4
+      ],
+      "exact_sentinel_energy": 9,
+      "wrong_weight_over_one_correct_word_bound": "1/255"
+    },
+    {
+      "cutoff": 5,
+      "source_min_grade": 8,
+      "winning_bit": 0,
+      "source_min_count": 4,
+      "precision_bits": 20,
+      "alternating_factors": 10,
+      "modulus_exponent": 600,
+      "determinant_index_exponent": 1200,
+      "verified_graph_columns": 6,
+      "newton_steps": 10,
+      "parity_residues": 64,
+      "cost": {
+        "box": 5625,
+        "energy_rejected": 5356,
+        "membership_rejected": 244,
+        "accepted": 25
+      },
+      "omitted_source_grade_at_least": 14,
+      "lower_minor_bits": [
+        408,
+        816,
+        1224,
+        1631,
+        2038,
+        2445
+      ],
+      "upper_minor_bits": [
+        408,
+        816,
+        1224,
+        1631,
+        2038,
+        2445
+      ],
+      "physical_first_grade_by_bit": [
+        "2322163553340227787763930710293719124045273132833388421967501018842740787261875439410551106743653805784030984730585830180",
+        "3193005519478732231785571849976803777191144426044204906061136281585707612515395850851088432118881462404500297069198183762"
+      ],
+      "physical_shell_size_by_bit": [
+        4,
+        4
+      ],
+      "exact_sentinel_energy": 11,
+      "wrong_weight_over_one_correct_word_bound": "1/255"
+    }
+  ],
+  "hashes": {
+    "check.py": "8f05c5aa3ceb04a580cf6998bf3eb378a411679d898288b50afa1dd16006b320",
+    "PROTOCOL.md": "6e2b881356625eff7e19e68cb8d686002215c9cd5a56d372558809a1f8742a40"
+  }
+}

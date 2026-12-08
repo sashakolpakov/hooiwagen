@@ -1,0 +1,119 @@
+{
+  "status": "PASS",
+  "source_execution": "none; AST parsing only",
+  "manifests": [
+    {
+      "directory": "coupled-sparse-closure-batch",
+      "checked": 26,
+      "sha256": "9b8d17844fd4293f4141ed34a482a22a6d672f50a97a6541ad7f478e0c15ec5e"
+    },
+    {
+      "directory": "finite-field-norm-span-control",
+      "checked": 9,
+      "sha256": "d51264cc7dc5731fe61b61ab7ce1b775c0d407eef9fee2ccb1b4c9be45722515"
+    }
+  ],
+  "inventories": [
+    {
+      "directory": "coupled-sparse-closure-batch",
+      "checked": 1761
+    },
+    {
+      "directory": "finite-field-norm-span-control",
+      "checked": 14
+    }
+  ],
+  "source_asts": [
+    "coupled-sparse-closure-batch/acquisition.py",
+    "coupled-sparse-closure-batch/check_independent.py",
+    "coupled-sparse-closure-batch/core.py",
+    "coupled-sparse-closure-batch/dp.py",
+    "coupled-sparse-closure-batch/freeze.py",
+    "coupled-sparse-closure-batch/record_io.py",
+    "coupled-sparse-closure-batch/run_once.py",
+    "coupled-sparse-closure-batch/run_panel.py",
+    "coupled-sparse-closure-batch/solver.py",
+    "coupled-sparse-closure-batch/worker.py",
+    "finite-field-norm-span-control/arithmetic.py",
+    "finite-field-norm-span-control/check_independent.py",
+    "finite-field-norm-span-control/freeze.py",
+    "finite-field-norm-span-control/producer.py",
+    "finite-field-norm-span-control/record_io.py",
+    "finite-field-norm-span-control/run_once.py",
+    "finite-field-norm-span-control/worker.py"
+  ],
+  "documents": [
+    {
+      "file": "README.md",
+      "sha256": "e7e9de8e2472479105d81330d38dd8cce571ad643811659c79b3dc6da5e128eb"
+    },
+    {
+      "file": "SOCRATIC_DISCUSSION.md",
+      "sha256": "08da282294459657e97efba1e2da3901747c957130a8003537c8efab0af7340a"
+    },
+    {
+      "file": "USEFUL_TRICKS_LEDGER.md",
+      "sha256": "bb6f260f3ddc9fb936721ef7663372e0ae2527452460a201eee7ece48416208f"
+    },
+    {
+      "file": "SPARSE_CARRY_AND_RESIDUE_SPAN_CONTINUATION.md",
+      "sha256": "34959a27401df64a09d4f5a29914e5545b210c6ececb837cbece4d4aad92ee6b"
+    },
+    {
+      "file": "SPARSE_LOCAL_NORM_VALUE_SPANS.md",
+      "sha256": "8ed2bb03d9d368b32773e2e18a62be21e6fd8ab5492a05daadd068b03910ef39"
+    },
+    {
+      "file": "FINITE_FIELD_NORM_VALUE_RANK_AUDIT.md",
+      "sha256": "4821ef36a3182e067bb9f52f267b70bcc20177167d81adc667bde1c332685fde"
+    },
+    {
+      "file": "SPARSE_OPTIMAL_FROBENIUS_CARRIES.md",
+      "sha256": "4ca09199af72c40763fa04d9267a049b6ec7315617056fd6be83fe2d0198f811"
+    },
+    {
+      "file": "PHYSICAL_CLASS_RECIPROCAL_PREFLIGHT.md",
+      "sha256": "d3f356c21cb7abf44e9bc9c9e7da37cbd9f64afe3000e26e6e1118f8d6883192"
+    },
+    {
+      "file": "SMALL_DEFECT_STRUCTURE_AUDIT.md",
+      "sha256": "4b76f8a59b46e146e2268566333e9132cd6a3071ae00717f26b981199c717b31"
+    },
+    {
+      "file": "SMALL_DEFECT_CLASS_INVERSION_CONTINUATION.md",
+      "sha256": "085e2b03703e6dc9ef798f8f6b3bc289c90a7ceb2ea98d83146c5fcdb4ed1811"
+    },
+    {
+      "file": "coupled-sparse-closure-batch/README.md",
+      "sha256": "d1b892ef1217dbd237d6f538b5b8a973a467cb8bf4a6c6ca1e58a84395a87fd5"
+    },
+    {
+      "file": "coupled-sparse-closure-batch/INDEPENDENT_REVIEW.md",
+      "sha256": "64c6870fd3427ee38a439c80040b122b23973ca1cc95e2d28d7efd8c934ff410"
+    },
+    {
+      "file": "finite-field-norm-span-control/README.md",
+      "sha256": "352e2698097fb99b2bc72c66d5f9f125b5b7a5695764c82aa99c437c7cfa9661"
+    },
+    {
+      "file": "finite-field-norm-span-control/INDEPENDENT_REVIEW.md",
+      "sha256": "fdfe80c7bbc27edbbaefa3809aa5bd168689fea87ed2826e02ccf53558476fd4"
+    },
+    {
+      "file": "coupled-component-closure/PROPOSAL.md",
+      "sha256": "bb6c0c7864d19f53c838164fb07cfa640037b213a4f9266077a20fcdec1f4b79"
+    }
+  ],
+  "local_links": 192,
+  "document_hash_scope": "point-in-time explanatory snapshots",
+  "coupled_interval": [
+    33,
+    45
+  ],
+  "exact_coupled_minimum": null,
+  "control_completed_cases": 8,
+  "independent_domain_points": 187,
+  "control_results_sha256": "c3207e878717094f99face5ad53e7871c8b8cde666802b560e74010aefcddde8",
+  "control_independent_sha256": "c2adf4554ea6f86ee66881492249cb38ba2980acda0bd7a2f17ea92c7b79c8a1",
+  "seconds": 0.15114983287639916
+}

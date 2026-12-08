@@ -1,0 +1,10 @@
+{
+  "status": "FAIL",
+  "scope": "read-only document verifier, not producer or independent checker",
+  "error": "The initial Markdown-link regex misread an indented mathematical expression [Q^j](X_1^(Q^j) as a local file link.",
+  "document": "FINITE_FIELD_NORM_VALUE_RANK_AUDIT.md",
+  "spurious_target": "X_1^(Q^j",
+  "process_seconds": 0.098766292,
+  "completed_before_failure": "Both manifests, all inventories, source ASTs and saved result bindings passed; failure occurred in document-link parsing.",
+  "correction": "Exclude fenced, indented and inline code from the Markdown-link scan. Frozen sources and results remain unchanged."
+}

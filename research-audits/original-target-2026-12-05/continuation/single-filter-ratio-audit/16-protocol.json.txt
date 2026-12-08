@@ -1,0 +1,39 @@
+{
+  "tag": "pure-filter-ratio-panel-v1-2026-12-06",
+  "created_utc": "2026-12-06T07:50:10.363712+00:00",
+  "source_sha256": "90e9133c04a29b412c2cd5fd80d7606d84f2999ed2316f49a42e67a2334f0a30",
+  "inputs_sha256": "5cc8d544519f336b7f5894cce8f0276a9301c5310f859eaed3fa4e71eea972ad",
+  "field_degrees": [
+    8,
+    16,
+    32,
+    64,
+    128
+  ],
+  "laws": [
+    "unbiased signs",
+    "uniform -1,0,1"
+  ],
+  "seed_ids": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "input_generation": "Hashed tag, degree, canonical law string, seed, page; sample bytes modulo 2 or 3 after dropping bytes >=floor(256/alphabet)*alphabet. First n accepted. No exclusions or replacements.",
+  "gates": [
+    "nonzero f or singular",
+    "y mod2 at the unique prime; r=min(A intersect positive integers), test r in A and (y-r)/2 in A",
+    "Conservative GM(z)/GM(h)<11/4",
+    "exact Cheb formula k128 and primary k127; exact dyadic brackets then direct equality-safe integer fallback",
+    "mean(z)/GM(z)<3/2",
+    "chi<=3ceil(log2(2n))",
+    "also check rank-one decoder squared-distance at specified rational rounded 4GM(z)/3 center vs (20GM(z)/21)^2"
+  ],
+  "budgets": "15 wall seconds/case, up to 4 concurrent independent processes. Retain all failures and timeouts; no replacements. No full shell or quantum run.",
+  "scope": "Planted chart arithmetic checks. Do not use outcomes to choose parameters or cases."
+}

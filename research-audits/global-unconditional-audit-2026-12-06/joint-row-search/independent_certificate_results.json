@@ -1,0 +1,36 @@
+{
+  "results_sha256": "56e8cd55c69226f03d857429c3179e21e659c783221247d66d7e55b253e81849",
+  "checker_sha256": "9d0da06c3559995ef91d02b6423e7cb290a150b1d686c461e577bb3e9b388d80",
+  "cases": [
+    {
+      "name": "identity-n4-q16",
+      "rows": 7,
+      "active_rows": 5,
+      "primitivity": true,
+      "exact_positive_definite_residual": true,
+      "verified_bound": "99999899000001/50000000000000",
+      "witness": true,
+      "status": "PASS"
+    },
+    {
+      "name": "dense-n8-q16",
+      "rows": 92,
+      "active_rows": 16,
+      "primitivity": true,
+      "exact_positive_definite_residual": true,
+      "verified_bound": "277806097221939/20000000000000",
+      "witness": true,
+      "status": "PASS"
+    },
+    {
+      "name": "dense-n16-q4",
+      "rows": 263,
+      "active_rows": 28,
+      "primitivity": true,
+      "exact_positive_definite_residual": true,
+      "verified_bound": "266705697332943/100000000000000",
+      "witness": true,
+      "status": "PASS"
+    }
+  ]
+}

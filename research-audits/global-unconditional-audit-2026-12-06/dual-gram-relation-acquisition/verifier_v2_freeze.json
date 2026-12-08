@@ -1,0 +1,11 @@
+{
+  "cap_seconds": 35,
+  "operation": "saved-artifact verification only",
+  "sha256": {
+    "VERIFIER_V2.md": "9e149bd9d0a37807abfb11934aa144408ca83486d18aa677306d731c7a962d2a",
+    "check_independent_v2.py": "1e4bae6a68cf4fcb14b813ef87cc959b2253d1092e86c778bbd3a51be7e2545f",
+    "check_independent.py": "5c5f3ddcdfcdedb299574554840a97be53f35323ec828f3c606b804253f377b2",
+    "run/results.json": "76ba08757aa767280a250f306ecc48c3b4e44367ca7cb0884a92b0c228a42811",
+    "freeze.json": "63299ca5efa01ac0be99094197c7ab48b6204e1843519c64e9f789103097712e"
+  }
+}

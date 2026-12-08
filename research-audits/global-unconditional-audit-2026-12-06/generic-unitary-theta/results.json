@@ -1,0 +1,123 @@
+{
+  "status": "PASS",
+  "scope": "Exact generic canonical-unitary-ideal basis DP; numerical-index complexity, not full QP target.",
+  "case_timeout_seconds": 30,
+  "timeout_enforcement": "separate subprocess killed and waited on expiry",
+  "final_run": "run_20261206T224233_268962Z.json",
+  "final_run_sha256": "51709d7ea407772f6c38ce133476a4aedf6640463ae375b8a7cc3ae9706433ee",
+  "independently_checked_run": "run_20261206T223906_637674Z.json",
+  "independently_checked_run_sha256": "e686f4b6b50841f4cf85b5e587d4098d5ba43fc47e3849f273e61c1226e0283a",
+  "independent_audit": "independent_results.json",
+  "independent_audit_sha256": "700bf35f7eae47f0ffe532967348df6652044255b5ea7ae3aaa79bdb2bbf578b",
+  "preserved_runs": [
+    "run_20261206T223522_149102Z.json",
+    "run_20261206T223906_637674Z.json",
+    "run_20261206T224233_268962Z.json"
+  ],
+  "cases": [
+    {
+      "name": "archived_n32",
+      "status": "PASS",
+      "n": 32,
+      "index": 193,
+      "cap": 4,
+      "theta": [
+        1,
+        0,
+        0,
+        1024,
+        73152
+      ],
+      "minimum": 3,
+      "elapsed_seconds": 0.26736258296296,
+      "attempted_transitions": 111308,
+      "peak_states": 643,
+      "orbit_count": 4,
+      "baseline_eligible_orbits": 4,
+      "positive_energy_occupied_orbits": 4,
+      "all_counts_witnesses_and_work_identical_to_independently_checked_run": true
+    },
+    {
+      "name": "sheared_n32",
+      "status": "PASS",
+      "n": 32,
+      "index": 193,
+      "cap": 4,
+      "theta": [
+        1,
+        0,
+        0,
+        1024,
+        73152
+      ],
+      "minimum": 3,
+      "elapsed_seconds": 0.2543141250498593,
+      "attempted_transitions": 111308,
+      "peak_states": 643,
+      "orbit_count": 4,
+      "baseline_eligible_orbits": 4,
+      "positive_energy_occupied_orbits": 4,
+      "all_counts_witnesses_and_work_identical_to_independently_checked_run": true
+    },
+    {
+      "name": "n4_distinct_primes_17_41",
+      "status": "PASS",
+      "n": 4,
+      "index": 697,
+      "cap": 2,
+      "theta": [
+        1,
+        8,
+        24
+      ],
+      "minimum": 1,
+      "elapsed_seconds": 0.23180962493643165,
+      "attempted_transitions": 4923,
+      "peak_states": 33,
+      "orbit_count": 88,
+      "baseline_eligible_orbits": 88,
+      "positive_energy_occupied_orbits": 4,
+      "all_counts_witnesses_and_work_identical_to_independently_checked_run": true
+    },
+    {
+      "name": "n4_two_pairs_p17",
+      "status": "PASS",
+      "n": 4,
+      "index": 289,
+      "cap": 2,
+      "theta": [
+        1,
+        8,
+        24
+      ],
+      "minimum": 1,
+      "elapsed_seconds": 0.1645262090023607,
+      "attempted_transitions": 2117,
+      "peak_states": 33,
+      "orbit_count": 37,
+      "baseline_eligible_orbits": 37,
+      "positive_energy_occupied_orbits": 4,
+      "all_counts_witnesses_and_work_identical_to_independently_checked_run": true
+    },
+    {
+      "name": "n8_residue_degree_two_p7",
+      "status": "PASS",
+      "n": 8,
+      "index": 49,
+      "cap": 2,
+      "theta": [
+        1,
+        16,
+        112
+      ],
+      "minimum": 1,
+      "elapsed_seconds": 0.1291942079551518,
+      "attempted_transitions": 1469,
+      "peak_states": 65,
+      "orbit_count": 4,
+      "baseline_eligible_orbits": 4,
+      "positive_energy_occupied_orbits": 3,
+      "all_counts_witnesses_and_work_identical_to_independently_checked_run": true
+    }
+  ]
+}

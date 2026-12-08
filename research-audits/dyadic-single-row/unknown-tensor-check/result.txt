@@ -1,0 +1,4 @@
+public Gram and mark SHA256 798593d59632f49ff8047b25c5ca694a88817cb12f8fe0b6943cb143d12621fa
+{"status": "recovered", "progress": {"commutant_rank": 8, "ordinary_component_ranks": [4, 4], "mark_permutation": [1, 0], "alignments_total": 2, "alignments_examined": 2, "accepted_charts": 1}, "result": {"track": [["8", "3"], ["3", "4"]], "chart_determinant": 1, "shortest_order_hs_squared": "16/23", "minimum": "4", "shell": [[-6, -1, 3, -6], [-1, 4, 0, -2], [1, -4, 0, 2], [6, 1, -3, 6]]}}
+PASS: independent native scoring agrees on squared minimum 4 and all 4 signed words.
+Quantum orthogonal decomposition and a general component-recovery guarantee were outside this run.

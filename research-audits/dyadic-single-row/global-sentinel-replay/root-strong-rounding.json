@@ -1,0 +1,65 @@
+[
+  {
+    "B": 3,
+    "epsilon": "1/4100",
+    "lower_minor_bits": [
+      409,
+      818,
+      1228,
+      1638,
+      2046,
+      2455
+    ],
+    "upper_minor_bits": [
+      407,
+      814,
+      1221,
+      1628,
+      2034,
+      2441
+    ],
+    "strong_rounding_passed": true
+  },
+  {
+    "B": 4,
+    "epsilon": "1/4300",
+    "lower_minor_bits": [
+      407,
+      814,
+      1222,
+      1629,
+      2035,
+      2441
+    ],
+    "upper_minor_bits": [
+      410,
+      819,
+      1228,
+      1638,
+      2046,
+      2455
+    ],
+    "strong_rounding_passed": true
+  },
+  {
+    "B": 5,
+    "epsilon": "1/4500",
+    "lower_minor_bits": [
+      408,
+      816,
+      1224,
+      1632,
+      2039,
+      2446
+    ],
+    "upper_minor_bits": [
+      410,
+      819,
+      1229,
+      1639,
+      2047,
+      2455
+    ],
+    "strong_rounding_passed": true
+  }
+]

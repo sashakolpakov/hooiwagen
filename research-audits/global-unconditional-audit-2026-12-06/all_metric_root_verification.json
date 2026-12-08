@@ -1,0 +1,18 @@
+{
+  "benchmark_rerun": false,
+  "checked_documents": 10,
+  "construction_backend_imported": false,
+  "degree_64_half_field_class_arithmetic": "PASS",
+  "field_certificates": 2,
+  "frozen_hashes": 10,
+  "independent_diagonal_gram_ball_vectors": 82,
+  "integer_certificates": 232,
+  "local_file_links": 81,
+  "nonunimodular_control_hashes": 2,
+  "original_sources_and_records_unchanged": true,
+  "parsed_python_sources": 9,
+  "real_field_coordinates_checked": 8,
+  "seconds": 0.019192792009562254,
+  "status": "PASS",
+  "trial_accounting": "PASS"
+}

@@ -1,0 +1,39 @@
+{
+  "frozen_utc": "2026-12-06T07:44:35.382895+00:00",
+  "cases": [
+    [
+      4,
+      1,
+      4
+    ],
+    [
+      4,
+      3,
+      4
+    ],
+    [
+      4,
+      1,
+      2
+    ],
+    [
+      8,
+      1,
+      4
+    ],
+    [
+      8,
+      3,
+      4
+    ],
+    [
+      8,
+      1,
+      2
+    ]
+  ],
+  "inputs": "Every binary coefficient tuple lexicographically. Enumeration covers the support, without Bernoulli probability weighting.",
+  "checks": "For q4 compare integral z and delta h=4hz, primitive residue, HNF lift and rational transport by 4/delta. Check gcd odd and covolume ratio 2^d in real degree d. For fair q2 compare all primitive residues and equal fiber counts to 1+Y\u00b2S.",
+  "scope": "Finite algebra identities using supplied arithmetic, no hidden chart or shortest-shell assertion. No outcome tuning. 60 sec subprocess cap for whole replay. If cap expires record censored.",
+  "source_sha256": "c6230d4e1dabe37b2600b8c4c1ebe18997ba05febe737de3badbdabb5e1c5d47"
+}

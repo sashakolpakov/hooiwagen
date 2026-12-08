@@ -1,0 +1,9 @@
+{
+  "question": "Compare complete native orbits, folded one-insertion traces, and the state-free pair of arithmetic-progression cone returns at every individual grade and every prefix.",
+  "inputs_n_t_h_T": [[2,2,0,12],[2,3,1,12],[2,4,-3,10],[4,2,2,6],[4,3,-3,7],[4,5,11,6],[8,2,0,5],[8,3,5,4]],
+  "generic_noncommuting_checks": "For dimensions 2,3,4, powers 2,4,8 and 12 deterministic generated pairs per dimension, compare integer trace difference divided by 2n to the characteristic-two insertion traces.",
+  "reference": "Enumerate the entire Euclidean two-track ball using its integer sum-of-squares bound. Project each word to z, retain the minimum cost per distinct z, test z(t)=0 mod (t^n+1), then divide positive grade counts by 2n. No use of a carry-state recurrence.",
+  "matrix": "Construct A and B directly on magnitudes 0 through floor(sqrt((1+h^2)T)/(t-1)). Use independent finite binary-polynomial matrix multiplication to compute tr(BA^(ell-1)) for ell=n and n/2.",
+  "scalar": "Compute only the ordinary equality-digit histogram P_m with physical-energy truncation and the two signed arithmetic-progression windows, including all strict and weak boundaries.",
+  "obligations": "All integer, finite and exact; include empty and tied grades, h=0, negative slopes, noninjective small fibers and a larger slope. Preserve every case and do not retune on outputs."
+}

@@ -1,0 +1,3 @@
+n=4 positive Hermitian-norm-four words=144 orthogonal-pair orbit trials=144 marked group size=192 recovered lifts=4
+n=8 positive Hermitian-norm-four words=288 orthogonal-pair orbit trials=288 marked group size=384 recovered lifts=4
+n=8 local-only Hermitian-norm-four words=288 orthogonal-pair orbit trials=288 marked group size=256 recovered lifts=0

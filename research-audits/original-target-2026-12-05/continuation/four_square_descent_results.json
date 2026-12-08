@@ -1,0 +1,130 @@
+{
+  "quadratic_examples": [
+    {
+      "a": [
+        3,
+        1
+      ],
+      "numerators": [
+        [
+          16,
+          3
+        ],
+        [
+          -2,
+          -1
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          4,
+          0
+        ]
+      ],
+      "denominator": [
+        10,
+        0
+      ]
+    },
+    {
+      "a": [
+        5,
+        2
+      ],
+      "numerators": [
+        [
+          37,
+          8
+        ],
+        [
+          -5,
+          -2
+        ],
+        [
+          -9,
+          -2
+        ],
+        [
+          -1,
+          0
+        ]
+      ],
+      "denominator": [
+        18,
+        0
+      ]
+    }
+  ],
+  "reflections": [
+    {
+      "norm_bits_before": 1453,
+      "norm_bits_after": 1320
+    },
+    {
+      "norm_bits_before": 1320,
+      "norm_bits_after": 1213
+    },
+    {
+      "norm_bits_before": 1213,
+      "norm_bits_after": 1102
+    },
+    {
+      "norm_bits_before": 1102,
+      "norm_bits_after": 996
+    },
+    {
+      "norm_bits_before": 996,
+      "norm_bits_after": 885
+    },
+    {
+      "norm_bits_before": 885,
+      "norm_bits_after": 779
+    },
+    {
+      "norm_bits_before": 779,
+      "norm_bits_after": 672
+    },
+    {
+      "norm_bits_before": 672,
+      "norm_bits_after": 558
+    },
+    {
+      "norm_bits_before": 558,
+      "norm_bits_after": 440
+    },
+    {
+      "norm_bits_before": 440,
+      "norm_bits_after": 332
+    },
+    {
+      "norm_bits_before": 332,
+      "norm_bits_after": 221
+    },
+    {
+      "norm_bits_before": 221,
+      "norm_bits_after": 116
+    }
+  ],
+  "final_integer_denominator": "1746410",
+  "final_numerators": [
+    [
+      1547996,
+      135775
+    ],
+    [
+      -794642,
+      -1654575
+    ],
+    [
+      218224,
+      -386187
+    ],
+    [
+      434608,
+      193911
+    ]
+  ],
+  "check": "All identities and shrink inequalities verified exactly."
+}

@@ -1,0 +1,111 @@
+{
+  "created_utc": "2026-12-06T07:52:41.388030+00:00",
+  "scope": "Independent rank-128 ratio-to-sum single-filter theorem, lower-field affine acquisition, module extensions, uniform interpolation audit and frozen 80-case arithmetic panel. Rank-18 refinement is NOT reviewed in this snapshot. No quantum execution. Published release unchanged.",
+  "files": [
+    {
+      "source": "RATIO_TO_SUM_FILTER_ACQUISITION.md",
+      "copy": "00-RATIO_TO_SUM_FILTER_ACQUISITION.md.txt",
+      "sha256": "5b8f7cb4084a36ea392678471ab0843703ce79a2cc3d981279503c559b2bd8ae"
+    },
+    {
+      "source": "RANDOM_INTEGER_FILTER_SVP.md",
+      "copy": "01-RANDOM_INTEGER_FILTER_SVP.md.txt",
+      "sha256": "c2ed16bf22d35d5a0f03c0741081f723c4428fb4dc234a5358a70f1cd823f83d"
+    },
+    {
+      "source": "TRACE_BOUND_EXACT_SVP.md",
+      "copy": "02-TRACE_BOUND_EXACT_SVP.md.txt",
+      "sha256": "f2b5cb33fe07321378b3fec1c170e41ea723a9fdb808a12ddbf5e0c7807856bd"
+    },
+    {
+      "source": "VANISHING_FILTER_WEIGHT_SVP.md",
+      "copy": "03-VANISHING_FILTER_WEIGHT_SVP.md.txt",
+      "sha256": "301a1a3b185bc5f04afcf74eb3a81aa9ff02b23d94625c1dc83ceb6149d52100"
+    },
+    {
+      "source": "QUANTILE_STENCIL_FILTER_ENERGY.md",
+      "copy": "04-QUANTILE_STENCIL_FILTER_ENERGY.md.txt",
+      "sha256": "37f25558eff12d1b4ba398808a28fab6a586572a78435fe75dc9e36b5c1bf09c"
+    },
+    {
+      "source": "SINGLE_SPIKE_FILTER_ENERGY.md",
+      "copy": "05-SINGLE_SPIKE_FILTER_ENERGY.md.txt",
+      "sha256": "746eac1c8af7dbe8498076df53421c5373946e013264f0c8f7cbbaf0ee90ea0f"
+    },
+    {
+      "source": "research-audits/original-target-2026-12-05/continuation/RESIDUE_RATIO_CHEBYSHEV_AUDIT.md",
+      "copy": "06-RESIDUE_RATIO_CHEBYSHEV_AUDIT.md.txt",
+      "sha256": "b233d022c7987943f0b73e7f29aba164ac10b6129fb697416d13f79a7e3fc72a"
+    },
+    {
+      "source": "research-audits/original-target-2026-12-05/continuation/RATIO_FILTER_CHEBYSHEV_AUDIT.md",
+      "copy": "07-RATIO_FILTER_CHEBYSHEV_AUDIT.md.txt",
+      "sha256": "22639813996e25dcd8a7c9a8772faf326b015e2839d2a5bd2c2bd789a3364853"
+    },
+    {
+      "source": "research-audits/original-target-2026-12-05/continuation/RATIO_LOWER_FIELD_ACQUISITION.md",
+      "copy": "08-RATIO_LOWER_FIELD_ACQUISITION.md.txt",
+      "sha256": "8b63bf2a74269238e55eaf65d1331011a78ac825ac090d582cec877faabe842f"
+    },
+    {
+      "source": "research-audits/original-target-2026-12-05/continuation/FILTER_MODULE_EXTENSION_AUDIT.md",
+      "copy": "09-FILTER_MODULE_EXTENSION_AUDIT.md.txt",
+      "sha256": "51a3e405100c209419123246b91dc6590e23fff534f6ccdbcaa1f330ba9cfd17"
+    },
+    {
+      "source": "research-audits/original-target-2026-12-05/continuation/VANISHING_FILTER_STENCIL_AUDIT.md",
+      "copy": "10-VANISHING_FILTER_STENCIL_AUDIT.md.txt",
+      "sha256": "b1cfcfe30d33b0d1c25f3667be571bf20bef8845cef4be9d02739723bd826220"
+    },
+    {
+      "source": "research-audits/original-target-2026-12-05/continuation/FILTER_PROBABILITY_UNIFORMITY_AUDIT.md",
+      "copy": "11-FILTER_PROBABILITY_UNIFORMITY_AUDIT.md.txt",
+      "sha256": "4ac9a61e945ae3d543e5d3b511bd1667745a64b7fdbe9f769ef51f630b4c4467"
+    },
+    {
+      "source": "research-audits/original-target-2026-12-05/continuation/VARIABLE_WEIGHT_SPIKE_INDEPENDENT_AUDIT.md",
+      "copy": "12-VARIABLE_WEIGHT_SPIKE_INDEPENDENT_AUDIT.md.txt",
+      "sha256": "7514bc9a943ee4ac2f05b536f08032fd46f895fb5f8dfe363cb40cc6492d1167"
+    },
+    {
+      "source": "research-audits/original-target-2026-12-05/continuation/BERNOULLI_RESIDUE_IDEAL_AUDIT.md",
+      "copy": "13-BERNOULLI_RESIDUE_IDEAL_AUDIT.md.txt",
+      "sha256": "12b006b40b7f42b65a222fda67047855f4190ada00d4e5236b9ae6b5aa4b5d07"
+    },
+    {
+      "source": "research-audits/original-target-2026-12-05/continuation/BINARY_GRAPH_ROOT_SPANS.md",
+      "copy": "14-BINARY_GRAPH_ROOT_SPANS.md.txt",
+      "sha256": "df320073e0942877da2428e0ce56d4d943678e05317fcb8bc3399892838c7de2"
+    },
+    {
+      "source": "research-audits/original-target-2026-12-05/continuation/BINARY_METRIC_RANK_COMPLEXITY.md",
+      "copy": "15-BINARY_METRIC_RANK_COMPLEXITY.md.txt",
+      "sha256": "a8ae5036d71ebc29a9cdc3664ac2999e3b43843a72d2dd6f4153721da2c4ca4a"
+    },
+    {
+      "source": "research-audits/original-target-2026-12-05/continuation/pure-filter-ratio-panel/protocol.json",
+      "copy": "16-protocol.json.txt",
+      "sha256": "72c8ee8d0ad4860eebf014a61a30490fc42ea9a1064f695a7495e048f1d683ba"
+    },
+    {
+      "source": "research-audits/original-target-2026-12-05/continuation/pure-filter-ratio-panel/inputs.json",
+      "copy": "17-inputs.json.txt",
+      "sha256": "5cc8d544519f336b7f5894cce8f0276a9301c5310f859eaed3fa4e71eea972ad"
+    },
+    {
+      "source": "research-audits/original-target-2026-12-05/continuation/pure-filter-ratio-panel/panel.py",
+      "copy": "18-panel.py.txt",
+      "sha256": "90e9133c04a29b412c2cd5fd80d7606d84f2999ed2316f49a42e67a2334f0a30"
+    },
+    {
+      "source": "research-audits/original-target-2026-12-05/continuation/pure-filter-ratio-panel/result.json",
+      "copy": "19-result.json.txt",
+      "sha256": "ac3d2df084e7f7c9fd27157728e6cfccc6421d3e66a8de114011945322d91cda"
+    },
+    {
+      "source": "research-audits/original-target-2026-12-05/continuation/pure-filter-ratio-panel/README.md",
+      "copy": "20-README.md.txt",
+      "sha256": "a34d187a79d5533ef74740f18b3a4b5fefa434226a036c4989dc8c15e8d35f93"
+    }
+  ]
+}

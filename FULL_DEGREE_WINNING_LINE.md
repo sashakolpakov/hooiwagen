@@ -1,0 +1,27 @@
+# Recovering the winning line and solving the lattice on it
+
+Let a marked dyadic lattice of module rank two and ordinary dimension \(2n\) be given by its rational Gram and action. For a saturated rank-one submodule \(M\), put \(d_M=(\det G_M)^{1/n}\) and \(d_Q=(\det G_L/\det G_M)^{1/n}\). These are squared determinant scales on \(M\) and its metric quotient. Every nonzero word on either side has \(n\) independent equal-length rotations. Hadamard's inequality bounds its squared length below by the corresponding scale.
+
+**Positive test.** If \(\mu(M)<d_Q\), the whole first shell lies on \(M\), where \(\mu\) means squared minimum. The canonical filtration recovers \(M\) from the marked Gram in zero-error expected quantum quasipolynomial time. Indeed \(d_M\le\mu(M)<d_Q\), so \(M\) destabilizes \(L\). The first canonical term is \(J\)-invariant, hence has ordinary dimension \(n\), and its squared determinant scale is at most \(d_M\). A different \(K\)-line projects injectively into \(L/M\). Orthogonal projection contracts volume, and its full-rank image is a sublattice of \(L/M\), so its squared determinant scale is at least \(d_Q\). [Canonical filtration, Corollary 9.9](research_sources/formal-math/lattices/PaperDefs/P01/PartTwo.lean#L385)
+
+For \(d_Q>2^{2n-1}\mu(M)\), a classical LLL call suffices. Its first vector \(v\) has squared length at most \(2^{2n-1}\mu(L)\), so it belongs to \(M\). Take the rational span of its rotations and saturate in \(L\). Any proposed vector gives a checkable certificate when \(q(v)^n\det G_M<\det G_L\).
+
+Once the line is known, its restricted Gram and scalar action are explicit. If its rank-one subfield recognition succeeds at standard degree \(d\), the repository algorithm finds a shortest word in \(2^{O(d)}\operatorname{poly}(\beta)\). Check its energy against \(d_Q\). Polylogarithmic recognized degree therefore gives exact search in quantum quasipolynomial time from the original Gram and action alone, or classically under the LLL separation. For a recovered orthogonal scalar extension, each shortest word lies in one summand and the entire first shell can be listed in \((n/d)2^{O(d)}\operatorname{poly}(\beta)\). The field intrinsic to the restricted lattice can be small even when the slope of the line generates the full ambient field. [Rank-one subfield recognition](BOUNDED_PROFILE_DESCENT.md) · [Complementary coordinate-subfield test](ONE_HOT_AUXILIARY_LINE.md)
+
+## An arbitrarily large gap can preserve an arbitrary rank-one problem
+
+In the exact two-track construction the graph \(M=\{(x,Fx):x\in I\}\) is saturated. Its inherited metric is exactly \(A^2q_\alpha\). The quotient ideal in the coordinate \(y-Fx\) is \(R+FR\subseteq d^{-1}R\), where \(dF\) is integral. Its weights are the Schur complements in the transfer proof. Hence \(d_Q\ge\mathrm{gm}(C)/d^2\). In the quotient bound alone use the larger cap \(2^{2n}A^2\max(B,B_0)\), where \(B_0\) is the cost of a source basis vector. This costs polynomially many bits. The whole winning line can now be recovered by classical LLL. Its metric still contains the entire original rank-one problem, including all ties. Conversely an easy source, such as an orthogonal extension of a fixed nonprincipal ideal, produces a classically solvable rank-two instance even at arbitrary peak height and in a scrambled input basis. [Exact transfer theorem](EXACT_TWO_TRACK_METRIC.md)
+
+## No coordinate subfield need contain its direction
+
+Every root-of-unity multiple of \(F\) can simultaneously be required to generate \(K\). In the rounding step use the central embedding values \(A\sqrt{\sigma\alpha}-12n\), with \(A\sqrt{\sigma\alpha}\ge2^{k+16}n\), and replace the first rounded multiplier by
+\[
+                         F_\ell=F+\ell(1+\zeta),\qquad 0\le\ell\le3n .
+\]
+Take \(F\in e+R\) by rounding in the power basis, with embedding error at most \(n\) relative to the central values. The extra perturbation has magnitude at most \(6n\) everywhere. Thus \(A\sqrt{\sigma\alpha}-19n\le|\sigma F_\ell|\le A\sqrt{\sigma\alpha}-5n\). These bounds still give \(\Delta\ge1\), \(w\le2^{-k}/128\) and exactly the same membership test.
+
+For any \(j\), the element \(\zeta^j(1+\zeta)\) generates \(K\). Its product with its conjugate is \(2+\zeta+\bar\zeta\), a generator of \(K^+\). Since the Galois group is abelian, an automorphism fixing the element fixes this product, hence belongs to \(\{1,\text{conjugation}\}\). Conjugation cannot fix it, as that would give \(\zeta^{2j+1}=1\). For each nontrivial involution and \(j\bmod n\), at most one \(\ell\) can therefore make \(\zeta^j F_\ell\) fixed by that involution. There are at most three involutions, and every nontrivial subgroup contains one. Testing the \(3n+1\) candidates exactly finds the desired slope. The same exclusion holds after reciprocal slope and signed rotations of the two coefficient tracks.
+
+Consequently no nonzero pure pair over any proper subfield lies on this graph in any of these coordinate choices. Nevertheless, after LLL recovers the line, its own restricted lattice can have degree bounded independently of \(n\). On unrestricted sources the exact shortest-vector problem on that line remains.
+
+The additional degree-four replay tries all four root twists up to sign, verifies that each slope generates the full field, and recovers the saturated line by LLL and rotations from a scrambled eight-dimensional Gram and action. Its restricted Gram has eight signed shortest words. [Full-degree fixture](experiments/exact_two_track_metric.gp)

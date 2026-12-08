@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-06",
+  "python": "3.14.6 (main, Jun 10 2026, 10:03:53) [Clang 21.0.0 (clang-2100.0.123.102)]",
+  "platform": "macOS-26.4.1-arm64-arm-64bit-Mach-O",
+  "source_sha256": {
+    "research-audits/dyadic-single-row/check_half_prefix.py": "879c1232ca4b35452d6c35c04a8da5149f97ec3ff833e8fd96d850ab84300ff0",
+    "research-audits/dyadic-single-row/HALF_PREFIX_AND_RANK.md": "4a7b1a84e85eb1cf3e9d3c4bdb655b2e34316516f78d42b75b74a113e78aaa1a",
+    "SCALAR_GRAPH_FRAME_INDEX.md": "253805558e55027c96a62b65f47e313368dc7444a520d9b6a89bb26726dd87db",
+    "experiments/exact_gram_ball.gp": "57cd8c0eb22b8aa27d2d61faef7c77e505fda2c93a9a7ee69da61d50e43dedc3",
+    "research-audits/global-unconditional-audit-2026-12-06/scalar_graph_replay.gp": "c6f9b3a0fc34e8d8b4b1b0a878aee933320bdd18e9f2e2b2e6ff3e1692469aca"
+  },
+  "half_prefix": {
+    "command": "python3 -B research-audits/dyadic-single-row/check_half_prefix.py",
+    "exit_code": 0,
+    "graphs": 90,
+    "direct_residue_tuples": 109221,
+    "signed_minima": 432,
+    "zero_carry_only_graphs": 44,
+    "mixed_carry_graphs": 2,
+    "nonzero_carry_only_graphs": 44,
+    "initial_carry_candidates": 8234,
+    "solvable_carries_priced": 1721,
+    "coarse_representatives": 1512
+  },
+  "scalar_graph": {
+    "command": "gp -q -f -s 512000000 research-audits/global-unconditional-audit-2026-12-06/scalar_graph_replay.gp",
+    "exit_code": 0,
+    "degree": 32,
+    "modulus": "2^100",
+    "reconstructed_prime": 193,
+    "reconstructed_roots": [
+      94
+    ],
+    "ideal_index": 193,
+    "lll_incumbent_energy": 1286,
+    "words_through_incumbent_including_zero": 65,
+    "minimum": 1286,
+    "signed_shell_size": 64,
+    "first_coordinate_norm": 49601,
+    "off_line_certificate": "PASS"
+  },
+  "carry_loop_volume": {
+    "scope": "Exact initial number of integer_ball(n,4) leaves for v_pi(K)=0 and S=M in the current implementation; no lattice solve was attempted at these dimensions.",
+    "formula": "1+4*n+4*binom(n,2)+8*binom(n,3)+16*binom(n,4)",
+    "counts": {
+      "32": 617153,
+      "64": 10507649,
+      "128": 173452033,
+      "256": 2818921985,
+      "512": 45456468993,
+      "1024": 730150033409
+    }
+  },
+  "limitations": [
+    "Classical exact checks only; no quantum routine executed.",
+    "Fixed selected fixtures, not a held-out distribution or worst-case runtime guarantee.",
+    "No unrestricted quasipolynomial solver established.",
+    "Enumeration volume is an implementation cost, not a lower bound on other algorithms."
+  ]
+}

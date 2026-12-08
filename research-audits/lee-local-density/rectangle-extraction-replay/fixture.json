@@ -1,0 +1,13 @@
+{
+  "n": 8,
+  "Q": 16,
+  "bit_positions": [0, 1, 2, 3],
+  "twice_center_each_track": [1, 1, 1, 1, 0, 0, 0, 0],
+  "syndrome": [0, 0, 0, 0, 0, 0, 0, 0],
+  "squared_affine_cap": 2,
+  "squared_independent_homogeneous_test_cap": 2,
+  "graphs": {
+    "identity": [1, 0, 0, 0, 0, 0, 0, 0],
+    "perturbed": [1, 8, 0, 0, 0, 0, 0, 8]
+  }
+}

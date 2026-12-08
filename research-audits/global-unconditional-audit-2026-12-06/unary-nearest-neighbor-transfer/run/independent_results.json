@@ -1,0 +1,290 @@
+{
+  "cases": [
+    {
+      "complete": true,
+      "completed_contexts": 7,
+      "expected_contexts": 7,
+      "id": "integral_index1",
+      "independently_certified_contexts": 7,
+      "index": 0,
+      "lower": "3",
+      "minimum_context": 2,
+      "physical": [
+        "-1",
+        "0",
+        "0",
+        "0"
+      ],
+      "status": "EXACT",
+      "upper": "3",
+      "word": [
+        -1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "complete": true,
+      "completed_contexts": 13,
+      "expected_contexts": 13,
+      "id": "gaussian_index5",
+      "independently_certified_contexts": 13,
+      "index": 1,
+      "lower": "3",
+      "minimum_context": 17,
+      "physical": [
+        "3/5",
+        "4/5"
+      ],
+      "status": "EXACT",
+      "upper": "3",
+      "word": [
+        1,
+        0
+      ]
+    },
+    {
+      "complete": true,
+      "completed_contexts": 19,
+      "expected_contexts": 19,
+      "id": "quartic_index17",
+      "independently_certified_contexts": 19,
+      "index": 2,
+      "lower": "3",
+      "minimum_context": 30,
+      "physical": [
+        "12/17",
+        "-10/17",
+        "-3/17",
+        "-6/17"
+      ],
+      "status": "EXACT",
+      "upper": "3",
+      "word": [
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "complete": true,
+      "completed_contexts": 25,
+      "expected_contexts": 25,
+      "id": "perturbed_nonprincipal_degree32",
+      "independently_certified_contexts": 25,
+      "index": 3,
+      "lower": "8",
+      "minimum_context": 49,
+      "physical": [
+        "27/193",
+        "29/193",
+        "24/193",
+        "133/193",
+        "-43/193",
+        "11/193",
+        "69/193",
+        "-76/193",
+        "-3/193",
+        "104/193",
+        "-67/193",
+        "71/193",
+        "-81/193",
+        "106/193",
+        "-72/193",
+        "-13/193",
+        "-64/193",
+        "-33/193",
+        "-14/193",
+        "35/193",
+        "9/193",
+        "74/193",
+        "8/193",
+        "-20/193",
+        "50/193",
+        "-125/193",
+        "23/193",
+        "39/193",
+        "-1/193",
+        "99/193",
+        "-151/193",
+        "88/193"
+      ],
+      "status": "EXACT",
+      "upper": "8",
+      "word": [
+        -30,
+        -35,
+        -16,
+        -11,
+        -39,
+        -45,
+        -19,
+        -40,
+        -9,
+        -24,
+        -24,
+        -37,
+        -9,
+        -12,
+        -40,
+        -40,
+        -9,
+        -11,
+        -21,
+        -23,
+        -5,
+        -5,
+        -12,
+        -8,
+        -38,
+        -42,
+        -17,
+        -17,
+        -33,
+        -50,
+        -10,
+        -43
+      ]
+    }
+  ],
+  "controls": [
+    {
+      "index": 0,
+      "minimum": "3",
+      "witness": [
+        -1,
+        0,
+        0,
+        0
+      ],
+      "words": 2401
+    },
+    {
+      "index": 1,
+      "minimum": "3",
+      "witness": [
+        -1,
+        0
+      ],
+      "words": 49
+    },
+    {
+      "index": 2,
+      "minimum": "3",
+      "witness": [
+        -1,
+        0,
+        0,
+        0
+      ],
+      "words": 2401
+    }
+  ],
+  "corruptions": [
+    {
+      "id": "wrong_index5_syndrome",
+      "reason": "syndrome differs from the prescribed first nonintegral dual row",
+      "status": "REJECTED"
+    },
+    {
+      "id": "omitted_index17_orbit",
+      "reason": "quotient orbit list is incomplete",
+      "status": "REJECTED"
+    },
+    {
+      "id": "altered_nonwinning_terminal_wrap",
+      "reason": "wrong signed negacyclic terminal closure",
+      "status": "REJECTED"
+    },
+    {
+      "id": "zero_accepted_as_minimum",
+      "reason": "zero path cannot carry the nonzero terminal flag",
+      "status": "REJECTED"
+    }
+  ],
+  "counts": {
+    "corruption_extra_cell_reads": 2,
+    "corruption_extra_closure_checks": 2,
+    "dual_sum_smith_index_certificates": 4,
+    "frozen_files_checked": 138,
+    "historical_manifest_bindings": 181,
+    "independent_control_box_words": 4851,
+    "independent_header_bytes": 19864,
+    "inherited_file_bindings": 16,
+    "initial_inventory_bytes": 24446644,
+    "initial_inventory_files": 156,
+    "original_words_checked": 126,
+    "quotient_classes_checked": 216,
+    "quotient_orbits": 10,
+    "verified_original_geometries": 4
+  },
+  "freeze_sha256": "9e04967cd7a7044cb6ac98685168a7049b56569824dba6609361b4ccc576a22a",
+  "inherited_records": {
+    "canonical_fixture": 0.013410415966063738,
+    "canonical_run": {
+      "cap_seconds": 220,
+      "returncode": 0,
+      "seconds": 1.948141915956512,
+      "status": "PASS",
+      "stderr": "",
+      "stdout": "",
+      "timed_out": false
+    },
+    "later_outer": {
+      "unary-index-four-orbit-products": 3.791010375134647,
+      "unary-trace-square-acquisition": 35.21082174987532,
+      "unary-trace-square-powers": 13.054707291070372
+    },
+    "original_children": [
+      {
+        "id": "saved-unary-1",
+        "source_case_seconds": 0.23362587508745492
+      },
+      {
+        "id": "saved-unary-4",
+        "source_case_seconds": 0.24236766691319644
+      },
+      {
+        "id": "saved-unary-5",
+        "source_case_seconds": 0.488659790949896
+      },
+      {
+        "id": "saved-unary-6",
+        "source_case_seconds": 1.7623587499838322
+      }
+    ]
+  },
+  "native_counts": {
+    "backtrack_cells": 928,
+    "cells": 1957812,
+    "contexts": 64,
+    "finite_cells": 855018,
+    "header_bytes": 19864,
+    "initialization_checks": 65664,
+    "payload_bytes": 23493744,
+    "predecessor_attainments": 854954,
+    "table_bytes": 23513608,
+    "terminal_checks": 412,
+    "tie_checks": 985622,
+    "transition_checks": 5193757,
+    "unreachable_cells": 1102794
+  },
+  "native_status": "PASS",
+  "panel_sha256": "4e45d52e9e299119d4e8b376d7c17a054b6d7b122edf67becd29d141ac3c224a",
+  "producer_work_instrumentation": {
+    "finite_cells": 855018,
+    "published_cells": 1957812,
+    "published_payload_bytes": 23493744,
+    "strict_updates": 2926500,
+    "tie_updates": 0,
+    "transition_offers": 5193757
+  },
+  "results_sha256": "096058b7d186cf59d10d5b60dfff278b80bfe7e670a7dfdf1f61af4c958e569f",
+  "scope": "Original rational geometry plus complete Bellman certificate traversal; no second optimizer.",
+  "seconds": 2.4615792501717806,
+  "status": "PASS",
+  "table_schedule_complete": true,
+  "unpublished_files": []
+}

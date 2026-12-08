@@ -1,0 +1,71 @@
+{
+  "cases": [
+    {
+      "n": 2,
+      "t": 2,
+      "h": 4,
+      "physical_words_checked": 33,
+      "squared_minimum": 2,
+      "signed_minimizers": 4,
+      "cycle_state_bound": 5,
+      "factorization_dimension_lower_bound": 3,
+      "minor_entries_checked": 9
+    },
+    {
+      "n": 4,
+      "t": 2,
+      "h": 16,
+      "physical_words_checked": 129,
+      "squared_minimum": 2,
+      "signed_minimizers": 8,
+      "cycle_state_bound": 22,
+      "factorization_dimension_lower_bound": 12,
+      "minor_entries_checked": 144
+    },
+    {
+      "n": 4,
+      "t": 3,
+      "h": 81,
+      "physical_words_checked": 129,
+      "squared_minimum": 2,
+      "signed_minimizers": 8,
+      "cycle_state_bound": 57,
+      "factorization_dimension_lower_bound": 20,
+      "minor_entries_checked": 400
+    },
+    {
+      "n": 8,
+      "t": 2,
+      "h": 256,
+      "physical_words_checked": 513,
+      "squared_minimum": 2,
+      "signed_minimizers": 16,
+      "cycle_state_bound": 362,
+      "factorization_dimension_lower_bound": 182,
+      "minor_entries_checked": 33124
+    },
+    {
+      "n": 16,
+      "t": 2,
+      "h": 65536,
+      "physical_words_checked": 2049,
+      "squared_minimum": 2,
+      "signed_minimizers": 32,
+      "cycle_state_bound": 92681,
+      "factorization_dimension_lower_bound": 46341,
+      "minor_entries_checked": 0
+    },
+    {
+      "n": 32,
+      "t": 2,
+      "h": 4294967296,
+      "physical_words_checked": 8193,
+      "squared_minimum": 2,
+      "signed_minimizers": 64,
+      "cycle_state_bound": 6074000999,
+      "factorization_dimension_lower_bound": 3037000500,
+      "minor_entries_checked": 0
+    }
+  ],
+  "scope": "Exact small-energy checks; rank bound concerns full boundary-preserving tables, not all algorithms."
+}

@@ -1,0 +1,69 @@
+{
+  "exit": 0,
+  "wall_seconds": 11.408,
+  "stderr": "",
+  "source_hashes_before": {
+    "half-center-replay/PROTOCOL.md": "132a481d9b6c740cd58909d7aec7acd4396e771922ad2a247ce665d69c7d59ae",
+    "half-center-replay/check.py": "6133e7afad61c83d7da69830d0b3232a65b6b93762e382ebf6129b2d0395eb86",
+    "check_global_theta_parity.py": "496bf212b4a64c1d02ee7d0c4687f3d2189113d35fab2b6afc50b45ecc4612c2",
+    "half-center-replay/results.json": "7ecaa1ee599e122428b39c545829da47679a381acf1de72b18f5bb730cce4330"
+  },
+  "source_hashes_after": {
+    "half-center-replay/PROTOCOL.md": "132a481d9b6c740cd58909d7aec7acd4396e771922ad2a247ce665d69c7d59ae",
+    "half-center-replay/check.py": "6133e7afad61c83d7da69830d0b3232a65b6b93762e382ebf6129b2d0395eb86",
+    "check_global_theta_parity.py": "496bf212b4a64c1d02ee7d0c4687f3d2189113d35fab2b6afc50b45ecc4612c2",
+    "half-center-replay/results.json": "7ecaa1ee599e122428b39c545829da47679a381acf1de72b18f5bb730cce4330"
+  },
+  "all_json_fields_equal": true,
+  "exact_stdout_equal": true,
+  "observations": [
+    {
+      "slope": "1",
+      "source_minimum": 2,
+      "source_shell": 4,
+      "output_dimension": 20,
+      "modulus_bits": 5281,
+      "payload_box": 6561,
+      "payload_passes": 9,
+      "lifts_through_reference": 32,
+      "lifts_at_first_source_grade": 16,
+      "compiled_closest_points": 2,
+      "decoded_source_words": 2,
+      "expected_bit": 0,
+      "gaussian_failure_bound": "1/255",
+      "public_row_sha256": "bfd105d2c998702e97ecec967a1bcb98ad82e3b13cc10c183e44f3e508343aef"
+    },
+    {
+      "slope": "63",
+      "source_minimum": 2,
+      "source_shell": 4,
+      "output_dimension": 20,
+      "modulus_bits": 5281,
+      "payload_box": 6561,
+      "payload_passes": 9,
+      "lifts_through_reference": 48,
+      "lifts_at_first_source_grade": 32,
+      "compiled_closest_points": 2,
+      "decoded_source_words": 2,
+      "expected_bit": 0,
+      "gaussian_failure_bound": "1/255",
+      "public_row_sha256": "cd97a3918792e7a571cb9cab7feafba89646bc5c05d6e8cd13deb52dd6badc7b"
+    },
+    {
+      "slope": "1+2X",
+      "source_minimum": 6,
+      "source_shell": 4,
+      "output_dimension": 20,
+      "modulus_bits": 5281,
+      "payload_box": 6561,
+      "payload_passes": 1,
+      "lifts_through_reference": 16,
+      "lifts_at_first_source_grade": 16,
+      "compiled_closest_points": 2,
+      "decoded_source_words": 0,
+      "expected_bit": 1,
+      "gaussian_failure_bound": "1/255",
+      "public_row_sha256": "8cf5ec1bc9480a14a143ab32ca82ee38ae64c97bd34de4d756f0bfb7b5971ce2"
+    }
+  ]
+}

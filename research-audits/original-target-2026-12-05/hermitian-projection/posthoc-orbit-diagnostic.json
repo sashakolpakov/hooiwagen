@@ -1,0 +1,290 @@
+[
+  {
+    "case": "order17-base",
+    "cohort": "original10",
+    "mu": 3,
+    "baseline_orbits": 4,
+    "selected_orbits": 4,
+    "ambient_orbits": 16,
+    "max_gram_bits": 49
+  },
+  {
+    "case": "order17-failed-sampler",
+    "cohort": "original10",
+    "mu": 19,
+    "baseline_orbits": 1,
+    "selected_orbits": 1,
+    "ambient_orbits": 1,
+    "max_gram_bits": 53
+  },
+  {
+    "case": "fresh-nonfree-0",
+    "cohort": "original10",
+    "mu": 88,
+    "baseline_orbits": 1,
+    "selected_orbits": 1,
+    "ambient_orbits": 1,
+    "max_gram_bits": 58
+  },
+  {
+    "case": "fresh-free-0",
+    "cohort": "original10",
+    "mu": 38,
+    "baseline_orbits": 1,
+    "selected_orbits": 1,
+    "ambient_orbits": 1,
+    "max_gram_bits": 7
+  },
+  {
+    "case": "fresh-nonfree-1",
+    "cohort": "original10",
+    "mu": 87,
+    "baseline_orbits": 1,
+    "selected_orbits": 1,
+    "ambient_orbits": 1,
+    "max_gram_bits": 60
+  },
+  {
+    "case": "fresh-free-1",
+    "cohort": "original10",
+    "mu": 45,
+    "baseline_orbits": 1,
+    "selected_orbits": 1,
+    "ambient_orbits": 1,
+    "max_gram_bits": 7
+  },
+  {
+    "case": "fresh-nonfree-2",
+    "cohort": "original10",
+    "mu": 100,
+    "baseline_orbits": 0,
+    "selected_orbits": 0,
+    "ambient_orbits": 1,
+    "max_gram_bits": 65
+  },
+  {
+    "case": "fresh-free-2",
+    "cohort": "original10",
+    "mu": 43,
+    "baseline_orbits": 1,
+    "selected_orbits": 1,
+    "ambient_orbits": 1,
+    "max_gram_bits": 7
+  },
+  {
+    "case": "fresh-nonfree-3",
+    "cohort": "original10",
+    "mu": 88,
+    "baseline_orbits": 1,
+    "selected_orbits": 1,
+    "ambient_orbits": 1,
+    "max_gram_bits": 58
+  },
+  {
+    "case": "fresh-free-3",
+    "cohort": "original10",
+    "mu": 42,
+    "baseline_orbits": 1,
+    "selected_orbits": 1,
+    "ambient_orbits": 1,
+    "max_gram_bits": 7
+  },
+  {
+    "case": "fresh-nonfree-4",
+    "cohort": "holdout8",
+    "mu": 115,
+    "baseline_orbits": 1,
+    "selected_orbits": 1,
+    "ambient_orbits": 1,
+    "max_gram_bits": 70
+  },
+  {
+    "case": "fresh-nonfree-5",
+    "cohort": "holdout8",
+    "mu": 93,
+    "baseline_orbits": 0,
+    "selected_orbits": 0,
+    "ambient_orbits": 1,
+    "max_gram_bits": 63
+  },
+  {
+    "case": "fresh-nonfree-6",
+    "cohort": "holdout8",
+    "mu": 90,
+    "baseline_orbits": 0,
+    "selected_orbits": 0,
+    "ambient_orbits": 1,
+    "max_gram_bits": 60
+  },
+  {
+    "case": "fresh-nonfree-7",
+    "cohort": "holdout8",
+    "mu": 88,
+    "baseline_orbits": 0,
+    "selected_orbits": 0,
+    "ambient_orbits": 1,
+    "max_gram_bits": 64
+  },
+  {
+    "case": "fresh-nonfree-8",
+    "cohort": "holdout8",
+    "mu": 79,
+    "baseline_orbits": 0,
+    "selected_orbits": 0,
+    "ambient_orbits": 1,
+    "max_gram_bits": 64
+  },
+  {
+    "case": "fresh-nonfree-9",
+    "cohort": "holdout8",
+    "mu": 69,
+    "baseline_orbits": 1,
+    "selected_orbits": 1,
+    "ambient_orbits": 1,
+    "max_gram_bits": 59
+  },
+  {
+    "case": "fresh-nonfree-10",
+    "cohort": "holdout8",
+    "mu": 85,
+    "baseline_orbits": 0,
+    "selected_orbits": 0,
+    "ambient_orbits": 1,
+    "max_gram_bits": 68
+  },
+  {
+    "case": "fresh-nonfree-11",
+    "cohort": "holdout8",
+    "mu": 87,
+    "baseline_orbits": 1,
+    "selected_orbits": 1,
+    "ambient_orbits": 1,
+    "max_gram_bits": 60
+  },
+  {
+    "case": "delayed-grade-2",
+    "cohort": "delayed",
+    "mu": 68,
+    "baseline_orbits": 2,
+    "selected_orbits": 2,
+    "ambient_orbits": 2,
+    "max_gram_bits": 57
+  },
+  {
+    "case": "delayed-grade-4",
+    "cohort": "delayed",
+    "mu": 264,
+    "baseline_orbits": 2,
+    "selected_orbits": 2,
+    "ambient_orbits": 2,
+    "max_gram_bits": 71
+  },
+  {
+    "case": "pullback-nonfree-0",
+    "cohort": "pullback8",
+    "mu": 102,
+    "baseline_orbits": 1,
+    "selected_orbits": 1,
+    "ambient_orbits": 2,
+    "max_gram_bits": 61
+  },
+  {
+    "case": "pullback-nonfree-1",
+    "cohort": "pullback8",
+    "mu": 96,
+    "baseline_orbits": 1,
+    "selected_orbits": 1,
+    "ambient_orbits": 1,
+    "max_gram_bits": 63
+  },
+  {
+    "case": "pullback-nonfree-2",
+    "cohort": "pullback8",
+    "mu": 77,
+    "baseline_orbits": 0,
+    "selected_orbits": 0,
+    "ambient_orbits": 1,
+    "max_gram_bits": 63
+  },
+  {
+    "case": "pullback-nonfree-3",
+    "cohort": "pullback8",
+    "mu": 105,
+    "baseline_orbits": 0,
+    "selected_orbits": 0,
+    "ambient_orbits": 1,
+    "max_gram_bits": 63
+  },
+  {
+    "case": "pullback-nonfree-4",
+    "cohort": "pullback8",
+    "mu": 66,
+    "baseline_orbits": 0,
+    "selected_orbits": 0,
+    "ambient_orbits": 1,
+    "max_gram_bits": 64
+  },
+  {
+    "case": "pullback-nonfree-5",
+    "cohort": "pullback8",
+    "mu": 110,
+    "baseline_orbits": 0,
+    "selected_orbits": 0,
+    "ambient_orbits": 1,
+    "max_gram_bits": 65
+  },
+  {
+    "case": "pullback-nonfree-6",
+    "cohort": "pullback8",
+    "mu": 116,
+    "baseline_orbits": 0,
+    "selected_orbits": 0,
+    "ambient_orbits": 1,
+    "max_gram_bits": 55
+  },
+  {
+    "case": "pullback-nonfree-7",
+    "cohort": "pullback8",
+    "mu": 114,
+    "baseline_orbits": 0,
+    "selected_orbits": 0,
+    "ambient_orbits": 1,
+    "max_gram_bits": 19
+  },
+  {
+    "case": "hermitian-nonfree-12",
+    "cohort": "fresh4",
+    "mu": 122,
+    "baseline_orbits": 0,
+    "selected_orbits": 0,
+    "ambient_orbits": 1,
+    "max_gram_bits": 64
+  },
+  {
+    "case": "hermitian-nonfree-13",
+    "cohort": "fresh4",
+    "mu": 114,
+    "baseline_orbits": 0,
+    "selected_orbits": 0,
+    "ambient_orbits": 1,
+    "max_gram_bits": 59
+  },
+  {
+    "case": "hermitian-nonfree-14",
+    "cohort": "fresh4",
+    "mu": 94,
+    "baseline_orbits": 1,
+    "selected_orbits": 1,
+    "ambient_orbits": 1,
+    "max_gram_bits": 56
+  },
+  {
+    "case": "hermitian-nonfree-15",
+    "cohort": "fresh4",
+    "mu": 105,
+    "baseline_orbits": 0,
+    "selected_orbits": 0,
+    "ambient_orbits": 1,
+    "max_gram_bits": 20
+  }
+]

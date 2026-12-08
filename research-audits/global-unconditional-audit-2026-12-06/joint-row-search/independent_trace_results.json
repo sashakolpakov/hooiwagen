@@ -1,0 +1,39 @@
+{
+  "source_sha256": "56e8cd55c69226f03d857429c3179e21e659c783221247d66d7e55b253e81849",
+  "scope": "Checks exact trace ceiling and row algebra; does not recheck primitivity or PSD weights.",
+  "cases": [
+    {
+      "name": "identity-n4-q16",
+      "rows": 7,
+      "groups": 7,
+      "independent_trace_ceiling": "256/65",
+      "attaining_group_count": 2,
+      "sum_cheapest_beta": "65/128",
+      "incumbent": 2,
+      "portfolio_cannot_certify_incumbent": false,
+      "all_row_norms_valuations_prices_and_groups_checked": true
+    },
+    {
+      "name": "dense-n8-q16",
+      "rows": 92,
+      "groups": 91,
+      "independent_trace_ceiling": "5120/317",
+      "attaining_group_count": 11,
+      "sum_cheapest_beta": "317/256",
+      "incumbent": 27,
+      "portfolio_cannot_certify_incumbent": true,
+      "all_row_norms_valuations_prices_and_groups_checked": true
+    },
+    {
+      "name": "dense-n16-q4",
+      "rows": 263,
+      "groups": 263,
+      "independent_trace_ceiling": "160/51",
+      "attaining_group_count": 6,
+      "sum_cheapest_beta": "51/16",
+      "incumbent": 12,
+      "portfolio_cannot_certify_incumbent": true,
+      "all_row_norms_valuations_prices_and_groups_checked": true
+    }
+  ]
+}

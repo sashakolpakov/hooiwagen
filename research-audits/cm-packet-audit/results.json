@@ -1,0 +1,28 @@
+[
+  {
+    "p": 3,
+    "neighbors_requested": 10,
+    "neighbors": [],
+    "stage": "setup",
+    "status": "error",
+    "failure": "AssertionError()",
+    "seconds": 0.0034,
+    "actual_ideals_built": 0,
+    "distinct_right_orders": 0,
+    "nodes": 0,
+    "work": {}
+  },
+  {
+    "p": 11,
+    "neighbors_requested": 122,
+    "neighbors": [],
+    "stage": "setup",
+    "status": "error",
+    "failure": "AssertionError()",
+    "seconds": 7e-05,
+    "actual_ideals_built": 0,
+    "distinct_right_orders": 0,
+    "nodes": 0,
+    "work": {}
+  }
+]

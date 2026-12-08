@@ -1,0 +1,38 @@
+{
+  "author": "Alexander Kolpakov",
+  "attempt_count": 1,
+  "scope": "Post hoc exact Gram-LLL delta99/100 and4096 raw proposals; no replacement of prior baseline",
+  "versions": {
+    "python": "3.14.6 (main, Jun 10 2026, 10:03:53) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "platform": "macOS-26.4.1-arm64-arm-64bit-Mach-O"
+  },
+  "frozen_input_and_source_sha256": {
+    "experiments/deterministic_gram_lll.py": "ddf551f285115e34928e7018e28c46d4b61bdc46565b707d2bf5d4d901ccd89f",
+    "experiments/exact_svp.py": "c5cee8d70aea7c9213aa4e5019510690b0d685c3c0ab2c9af0c2e1967b20890f",
+    "experiments/scalar_schur.py": "934c0f514803288574788061420cefe3ace44acb432cb20e2348973283513ac0",
+    "experiments/sunit_probe.py": "412f12444a3bc9c34c04fea50a6d5ea674d25b46a7dbecd733ade591a3f6b0f2",
+    "experiments/box_union.py": "6729faceb536c48d8293e8b00132f5138cf4bfb81fffe58aa396e9fa57085a19",
+    "experiments/ramified_filtration.py": "3e2e491faa32700927a0cdf2cd97078f3dc1c9bed5fcb1576bd922c07b5b6bcc",
+    "experiments/coherent_sectors.py": "0602e2065a07a1cf6d65a9578b50b5d954090c00ede048cb1f2f0e12a116704f",
+    "research-audits/dyadic-single-row/no-descent-64/lll99-baseline/PROTOCOL.md": "b0b88c2edd306715d26e8692734a057a1fe8f874ea99d68daf2d0c51235c17ee",
+    "research-audits/dyadic-single-row/no-descent-64/lll99-baseline/gram_lll.py": "2b5949a850af89bac37868ae2d7fc1effd6f20ebd6bcf53f01313342c648cbab",
+    "research-audits/dyadic-single-row/no-descent-64/lll99-baseline/worker.py": "9a9a0a6a3b48795c163935f9865068c2c71f8b35848295374abc444b58ebed49",
+    "research-audits/dyadic-single-row/no-descent-64/lll99-baseline/run_once.py": "fc900a89b5087f3bde4ebaa7d21df584c0866b934d4f661074e13c3914282a12",
+    "research-audits/dyadic-single-row/no-descent-64/input.json": "42f92222a56516740eb934b800595a7bfe55ee1aa7667d6944385397490461c6"
+  },
+  "artifact_sha256": {
+    "PROTOCOL.md": "b0b88c2edd306715d26e8692734a057a1fe8f874ea99d68daf2d0c51235c17ee",
+    "README.md": "e3176641497ffba934a6cec4a07d30db7099201ec26259eec12bd91264ace9a5",
+    "attempt.json": "13a9c6233ced1ec55717677f5720eb1a3b812996bd97ba3989c6d37a2fe8dc45",
+    "checkpoint.json": "e82bc33d19abc4f22996a8b98b333db1b11e2b5277be58e7a3a5781ad21eddca",
+    "evaluation.json": "8fd96129cdf7cd3b0d0fa7e1d4b1f05f182a7db8565c22f1fa23ff5e08405667",
+    "freeze.json": "9a52508a90c6b6a3663cb6d27978d38c6404bd95e669d228fc8e7609cb666bb3",
+    "gram_lll.py": "2b5949a850af89bac37868ae2d7fc1effd6f20ebd6bcf53f01313342c648cbab",
+    "result.json": "f406a81c95fc990730373c37ec809610de1fbe352ecca68fcd154124d63bd8b3",
+    "run_once.py": "fc900a89b5087f3bde4ebaa7d21df584c0866b934d4f661074e13c3914282a12",
+    "worker-result.json": "d80fcf8f91950717e0b5f682481cd66017da1ffdd19703c077a71357c4ca15cd",
+    "worker.py": "9a9a0a6a3b48795c163935f9865068c2c71f8b35848295374abc444b58ebed49",
+    "worker.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "worker.stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

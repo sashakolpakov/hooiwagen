@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "cases": 15,
+  "expected_statuses_match": true,
+  "independent_returncode": 0,
+  "independent_process_seconds": 0.938214958878234,
+  "solver_seconds": 0.11068408447317779,
+  "worker_seconds": 1.1106912910472602,
+  "panel_sha256": "b4ece0521a109012b39a4d94b2aa810c5e181e47af331b53c7e6008079ea00ca"
+}

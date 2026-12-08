@@ -1,0 +1,11 @@
+{
+  "max_fixture_integer_bits": 112,
+  "max_kernel_seconds": 0.21049183304421604,
+  "max_stored_profile_bits": 346,
+  "omitted_dim_Sym32_of_R65": 29701747773016666409906415,
+  "reruns_kernels_or_checkers": false,
+  "saved_fixtures": 14,
+  "saved_kernels": 42,
+  "source_hashes": 6,
+  "status": "PASS"
+}

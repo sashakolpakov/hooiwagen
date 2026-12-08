@@ -1,0 +1,7 @@
+{
+  "status": "PASS",
+  "returncode": 0,
+  "aggregate_seconds": 1.1852957918308675,
+  "hard_cap_seconds": 30,
+  "includes_startup_and_independent_checks": true
+}

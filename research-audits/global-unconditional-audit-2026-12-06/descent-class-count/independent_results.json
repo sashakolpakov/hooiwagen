@@ -1,0 +1,184 @@
+{
+  "source_sha256": "8669de161bce7fcbef9ada036461a1ccd9039be49fb67949f44ffa465c5f120c",
+  "method": "Separate cyclotomic-factor integer norm product, direct finite-field resultants, and rational doubling for final bounds; root code never imported.",
+  "base_class_numbers": [
+    {
+      "n": 1,
+      "class_number": 1,
+      "independently_certified": true
+    },
+    {
+      "n": 2,
+      "class_number": 1,
+      "independently_certified": true
+    },
+    {
+      "n": 4,
+      "class_number": 1,
+      "independently_certified": true
+    },
+    {
+      "n": 8,
+      "class_number": 1,
+      "independently_certified": true
+    },
+    {
+      "n": 16,
+      "class_number": 1,
+      "independently_certified": true
+    }
+  ],
+  "relative_class_numbers": [
+    {
+      "n": 4,
+      "exact_h_minus_matches": true,
+      "cyclotomic_norm_factors": 2,
+      "direct_finite_field_resultant_primes": [
+        998244353,
+        1000000007,
+        1000000009
+      ]
+    },
+    {
+      "n": 8,
+      "exact_h_minus_matches": true,
+      "cyclotomic_norm_factors": 3,
+      "direct_finite_field_resultant_primes": [
+        998244353,
+        1000000007,
+        1000000009
+      ]
+    },
+    {
+      "n": 16,
+      "exact_h_minus_matches": true,
+      "cyclotomic_norm_factors": 4,
+      "direct_finite_field_resultant_primes": [
+        998244353,
+        1000000007,
+        1000000009
+      ]
+    },
+    {
+      "n": 32,
+      "exact_h_minus_matches": true,
+      "cyclotomic_norm_factors": 5,
+      "direct_finite_field_resultant_primes": [
+        998244353,
+        1000000007,
+        1000000009
+      ],
+      "coverage_upper_bound_matches": true,
+      "fraction_matches": true,
+      "independent_power_of_two_saving": 0,
+      "bound": "trivial"
+    },
+    {
+      "n": 64,
+      "exact_h_minus_matches": true,
+      "cyclotomic_norm_factors": 6,
+      "direct_finite_field_resultant_primes": [
+        998244353,
+        1000000007,
+        1000000009
+      ],
+      "coverage_upper_bound_matches": true,
+      "fraction_matches": true,
+      "independent_power_of_two_saving": 0,
+      "bound": "trivial"
+    },
+    {
+      "n": 128,
+      "exact_h_minus_matches": true,
+      "cyclotomic_norm_factors": 7,
+      "direct_finite_field_resultant_primes": [
+        998244353,
+        1000000007,
+        1000000009
+      ],
+      "coverage_upper_bound_matches": true,
+      "fraction_matches": true,
+      "independent_power_of_two_saving": 0,
+      "bound": "trivial"
+    },
+    {
+      "n": 256,
+      "exact_h_minus_matches": true,
+      "cyclotomic_norm_factors": 8,
+      "direct_finite_field_resultant_primes": [
+        998244353,
+        1000000007,
+        1000000009
+      ],
+      "coverage_upper_bound_matches": true,
+      "fraction_matches": true,
+      "independent_power_of_two_saving": 0,
+      "bound": "trivial"
+    },
+    {
+      "n": 512,
+      "exact_h_minus_matches": true,
+      "cyclotomic_norm_factors": 9,
+      "direct_finite_field_resultant_primes": [
+        998244353,
+        1000000007,
+        1000000009
+      ],
+      "coverage_upper_bound_matches": true,
+      "fraction_matches": true,
+      "independent_power_of_two_saving": 0,
+      "bound": "trivial"
+    },
+    {
+      "n": 1024,
+      "exact_h_minus_matches": true,
+      "cyclotomic_norm_factors": 10,
+      "direct_finite_field_resultant_primes": [
+        998244353,
+        1000000007,
+        1000000009
+      ],
+      "coverage_upper_bound_matches": true,
+      "fraction_matches": true,
+      "independent_power_of_two_saving": 0,
+      "bound": "trivial"
+    },
+    {
+      "n": 2048,
+      "exact_h_minus_matches": true,
+      "cyclotomic_norm_factors": 11,
+      "direct_finite_field_resultant_primes": [
+        998244353,
+        1000000007,
+        1000000009
+      ],
+      "coverage_upper_bound_matches": true,
+      "fraction_matches": true,
+      "independent_power_of_two_saving": 0,
+      "bound": "trivial"
+    },
+    {
+      "n": 4096,
+      "exact_h_minus_matches": true,
+      "cyclotomic_norm_factors": 12,
+      "direct_finite_field_resultant_primes": [
+        998244353,
+        1000000007,
+        1000000009
+      ],
+      "coverage_upper_bound_matches": true,
+      "fraction_matches": true,
+      "independent_power_of_two_saving": 723,
+      "bound": "at most 2^(-723)"
+    }
+  ],
+  "frozen_source_hashes_match_current": {
+    "research-audits/global-unconditional-audit-2026-12-06/descent-class-count/PROTOCOL.md": true,
+    "research-audits/global-unconditional-audit-2026-12-06/descent-class-count/count.py": true,
+    "IDEAL_CLASS_MINIMUM.md": true,
+    "research-audits/global-unconditional-audit-2026-12-06/RELATIVE_DESCENT_CHAIN_COVERAGE.md": true
+  },
+  "natural_and_free_graph_chart_values_independently_verified": 3,
+  "seconds": 0.8862819171044976,
+  "all_independent_checks_passed": true
+}

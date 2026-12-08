@@ -1,0 +1,9 @@
+{
+  "utc": "2026-12-07T07:23:59.655847+00:00",
+  "sha256": {
+    "protocol.json": "ee03ae9f2f437b61ee5605b2e107955bed592ec60eff41c84ee05f484c373481",
+    "verify_once.py": "436641ec8c4645577ca3d583807b2ba54e7d30c6764e261b2f8eb731424f9c7f"
+  },
+  "review": "Independent proof auditor statically checked CRT, sparse integration, oracle separation and all cases before execution. Root reviewed source and parsed AST.",
+  "seal_seconds": 0.0005475829821079969
+}

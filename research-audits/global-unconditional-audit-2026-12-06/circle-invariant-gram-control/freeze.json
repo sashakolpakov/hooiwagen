@@ -1,0 +1,11 @@
+{
+  "protocol": "circle-invariant-gram-control-v1",
+  "sha256": {
+    "PROTOCOL.md": "e4b2a022728ace32cd79641cd41162279f5589dc1c5b8c32cf66c70b4f6707d8",
+    "construct.py": "01881f6c252ea88f4f3ed35044c0f558d080fc53fde06c80cea31c95d760a229",
+    "check_independent.py": "a71ec5bf4c2cd5eca72bb5e822214640e6ed19287e3e515850b9d6666ee4635b",
+    "run_worker.py": "022da9aeab7385c874c1ab043fffacfa4fd8bc1606603b4efa7dbf0d92da9988",
+    "run_once.py": "3b1a5eece9cbbe3d31ebb4664bc5451589708b5e68a40c0fb30d9247baac25ce",
+    "freeze.py": "d64bfb24fd18be6dad76cc305454be27dd248f7e277e042eec14475d6bdd1747"
+  }
+}

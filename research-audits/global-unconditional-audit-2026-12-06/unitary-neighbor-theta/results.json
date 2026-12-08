@@ -1,0 +1,1133 @@
+{
+  "source_sha256": {
+    "PROTOCOL.md": "7f3288e17e4b728fa3fc8d4f2cfc5da81f1eea001e2328f25949eb61a7dfc338",
+    "solver.py": "18552c477cf74ac22c1e7494cbccf9a068e99a8669a22fe33460ab64d8bbf4e5",
+    "check_controls.py": "5d382f185f6f22b60340d2839641e71644c714fb1d14b823691a90b153c02212",
+    "run.py": "baec7f2eb13a122e2ce83538a001b98ef8f28184e5edb3e592b9fab6dcbde51e",
+    "fixtures.json": "a1edf18a86623d252a0fea3bcf67e275a82fcc130cb90543b4d8512e6c5d6659"
+  },
+  "cases": [
+    {
+      "status": "complete",
+      "n": 2,
+      "p": 5,
+      "r": 2,
+      "B": 2,
+      "theta": [
+        1,
+        4,
+        4
+      ],
+      "minimum": 1,
+      "minimum_certified": true,
+      "witness": {
+        "numerator": [
+          3,
+          -4
+        ],
+        "denominator": 5,
+        "coset": 1
+      },
+      "preflight": {
+        "split_root_checks": 4,
+        "constant_checks": 4,
+        "linear_coefficient_checks": 8
+      },
+      "primality_trial_divisors": 1,
+      "orbit_residues_processed": 4,
+      "orbit_count": 1,
+      "zero_coset_theta": [
+        1,
+        0,
+        0
+      ],
+      "zero_coset_counts": {
+        "states_processed": 4,
+        "coordinate_options": 6,
+        "transition_attempts": 12,
+        "accepted_updates": 12,
+        "states_created": 12,
+        "peak_states": 9,
+        "stored_predecessors": 12,
+        "count_bits": 1
+      },
+      "nonzero_cosets": [
+        {
+          "t": 1,
+          "baseline_scaled": 1,
+          "cap": 9,
+          "skipped": false,
+          "counts": {
+            "states_processed": 4,
+            "coordinate_options": 6,
+            "transition_attempts": 12,
+            "accepted_updates": 10,
+            "states_created": 10,
+            "peak_states": 7,
+            "cap_rejections": 2,
+            "stored_predecessors": 10,
+            "count_bits": 1
+          },
+          "orbit": [
+            1,
+            3,
+            4,
+            2
+          ],
+          "theta_per_coset": [
+            0,
+            1,
+            1
+          ]
+        }
+      ],
+      "seconds": 0.00018387497402727604,
+      "independent_control": {
+        "status": "PASS",
+        "theta": [
+          1,
+          4,
+          4
+        ],
+        "minimum": 1,
+        "physical_nodes": 57,
+        "physical_leaf_words": 37,
+        "membership_rejections": 28,
+        "all_residue_cosets": 5
+      },
+      "name": "n2-p5",
+      "process_seconds": 0.06352716614492238
+    },
+    {
+      "status": "complete",
+      "n": 2,
+      "p": 13,
+      "r": 5,
+      "B": 2,
+      "theta": [
+        1,
+        4,
+        4
+      ],
+      "minimum": 1,
+      "minimum_certified": true,
+      "witness": {
+        "numerator": [
+          -12,
+          5
+        ],
+        "denominator": 13,
+        "coset": 2
+      },
+      "preflight": {
+        "split_root_checks": 12,
+        "constant_checks": 12,
+        "linear_coefficient_checks": 24
+      },
+      "primality_trial_divisors": 2,
+      "orbit_residues_processed": 12,
+      "orbit_count": 3,
+      "zero_coset_theta": [
+        1,
+        0,
+        0
+      ],
+      "zero_coset_counts": {
+        "states_processed": 4,
+        "coordinate_options": 6,
+        "transition_attempts": 12,
+        "accepted_updates": 12,
+        "states_created": 12,
+        "peak_states": 9,
+        "stored_predecessors": 12,
+        "count_bits": 1
+      },
+      "nonzero_cosets": [
+        {
+          "t": 1,
+          "baseline_scaled": 4,
+          "cap": 22,
+          "skipped": false,
+          "counts": {
+            "states_processed": 3,
+            "coordinate_options": 5,
+            "transition_attempts": 8,
+            "accepted_updates": 8,
+            "states_created": 8,
+            "peak_states": 6,
+            "stored_predecessors": 8,
+            "count_bits": 1
+          },
+          "orbit": [
+            1,
+            8,
+            12,
+            5
+          ],
+          "theta_per_coset": [
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "t": 2,
+          "baseline_scaled": 2,
+          "cap": 24,
+          "skipped": false,
+          "counts": {
+            "states_processed": 4,
+            "coordinate_options": 6,
+            "transition_attempts": 12,
+            "accepted_updates": 10,
+            "states_created": 10,
+            "peak_states": 7,
+            "cap_rejections": 2,
+            "stored_predecessors": 10,
+            "count_bits": 1
+          },
+          "orbit": [
+            2,
+            3,
+            11,
+            10
+          ],
+          "theta_per_coset": [
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "t": 4,
+          "baseline_scaled": 1,
+          "cap": 25,
+          "skipped": false,
+          "counts": {
+            "states_processed": 4,
+            "coordinate_options": 6,
+            "transition_attempts": 12,
+            "accepted_updates": 10,
+            "states_created": 10,
+            "peak_states": 7,
+            "cap_rejections": 2,
+            "stored_predecessors": 10,
+            "count_bits": 1
+          },
+          "orbit": [
+            4,
+            6,
+            9,
+            7
+          ],
+          "theta_per_coset": [
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "seconds": 0.0003005408216267824,
+      "independent_control": {
+        "status": "PASS",
+        "theta": [
+          1,
+          4,
+          4
+        ],
+        "minimum": 1,
+        "physical_nodes": 139,
+        "physical_leaf_words": 89,
+        "membership_rejections": 80,
+        "all_residue_cosets": 13
+      },
+      "name": "n2-p13",
+      "process_seconds": 0.06457445793785155
+    },
+    {
+      "status": "complete",
+      "n": 2,
+      "p": 17,
+      "r": 4,
+      "B": 2,
+      "theta": [
+        1,
+        4,
+        4
+      ],
+      "minimum": 1,
+      "minimum_certified": true,
+      "witness": {
+        "numerator": [
+          -8,
+          -15
+        ],
+        "denominator": 17,
+        "coset": 1
+      },
+      "preflight": {
+        "split_root_checks": 16,
+        "constant_checks": 16,
+        "linear_coefficient_checks": 32
+      },
+      "primality_trial_divisors": 3,
+      "orbit_residues_processed": 16,
+      "orbit_count": 4,
+      "zero_coset_theta": [
+        1,
+        0,
+        0
+      ],
+      "zero_coset_counts": {
+        "states_processed": 4,
+        "coordinate_options": 6,
+        "transition_attempts": 12,
+        "accepted_updates": 12,
+        "states_created": 12,
+        "peak_states": 9,
+        "stored_predecessors": 12,
+        "count_bits": 1
+      },
+      "nonzero_cosets": [
+        {
+          "t": 1,
+          "baseline_scaled": 4,
+          "cap": 30,
+          "skipped": false,
+          "counts": {
+            "states_processed": 3,
+            "coordinate_options": 5,
+            "transition_attempts": 8,
+            "accepted_updates": 8,
+            "states_created": 8,
+            "peak_states": 6,
+            "stored_predecessors": 8,
+            "count_bits": 1
+          },
+          "orbit": [
+            1,
+            13,
+            16,
+            4
+          ],
+          "theta_per_coset": [
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "t": 2,
+          "baseline_scaled": 1,
+          "cap": 33,
+          "skipped": false,
+          "counts": {
+            "states_processed": 4,
+            "coordinate_options": 6,
+            "transition_attempts": 12,
+            "accepted_updates": 10,
+            "states_created": 10,
+            "peak_states": 7,
+            "cap_rejections": 2,
+            "stored_predecessors": 10,
+            "count_bits": 1
+          },
+          "orbit": [
+            2,
+            9,
+            15,
+            8
+          ],
+          "theta_per_coset": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 3,
+          "baseline_scaled": 5,
+          "cap": 29,
+          "skipped": false,
+          "counts": {
+            "states_processed": 3,
+            "coordinate_options": 5,
+            "transition_attempts": 8,
+            "accepted_updates": 7,
+            "states_created": 7,
+            "peak_states": 5,
+            "cap_rejections": 1,
+            "stored_predecessors": 7,
+            "count_bits": 1
+          },
+          "orbit": [
+            3,
+            5,
+            14,
+            12
+          ],
+          "theta_per_coset": [
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "t": 6,
+          "baseline_scaled": 2,
+          "cap": 32,
+          "skipped": false,
+          "counts": {
+            "states_processed": 4,
+            "coordinate_options": 6,
+            "transition_attempts": 12,
+            "accepted_updates": 10,
+            "states_created": 10,
+            "peak_states": 7,
+            "cap_rejections": 2,
+            "stored_predecessors": 10,
+            "count_bits": 1
+          },
+          "orbit": [
+            6,
+            10,
+            11,
+            7
+          ],
+          "theta_per_coset": [
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "seconds": 0.00027658301405608654,
+      "independent_control": {
+        "status": "PASS",
+        "theta": [
+          1,
+          4,
+          4
+        ],
+        "minimum": 1,
+        "physical_nodes": 175,
+        "physical_leaf_words": 109,
+        "membership_rejections": 100,
+        "all_residue_cosets": 17
+      },
+      "name": "n2-p17",
+      "process_seconds": 0.059490415966138244
+    },
+    {
+      "status": "complete",
+      "n": 4,
+      "p": 17,
+      "r": 2,
+      "B": 2,
+      "theta": [
+        1,
+        8,
+        24
+      ],
+      "minimum": 1,
+      "minimum_certified": true,
+      "witness": {
+        "numerator": [
+          -12,
+          10,
+          3,
+          6
+        ],
+        "denominator": 17,
+        "coset": 3
+      },
+      "preflight": {
+        "split_root_checks": 48,
+        "constant_checks": 16,
+        "linear_coefficient_checks": 64
+      },
+      "primality_trial_divisors": 3,
+      "orbit_residues_processed": 16,
+      "orbit_count": 2,
+      "zero_coset_theta": [
+        1,
+        0,
+        0
+      ],
+      "zero_coset_counts": {
+        "states_processed": 30,
+        "coordinate_options": 12,
+        "transition_attempts": 90,
+        "accepted_updates": 62,
+        "states_created": 54,
+        "peak_states": 25,
+        "cap_rejections": 28,
+        "stored_predecessors": 54,
+        "count_bits": 2
+      },
+      "nonzero_cosets": [
+        {
+          "t": 1,
+          "baseline_scaled": 5,
+          "cap": 29,
+          "skipped": false,
+          "counts": {
+            "states_processed": 23,
+            "coordinate_options": 11,
+            "transition_attempts": 66,
+            "accepted_updates": 44,
+            "states_created": 40,
+            "peak_states": 18,
+            "cap_rejections": 22,
+            "stored_predecessors": 40,
+            "count_bits": 2
+          },
+          "orbit": [
+            1,
+            9,
+            13,
+            15,
+            16,
+            8,
+            4,
+            2
+          ],
+          "theta_per_coset": [
+            0,
+            0,
+            2
+          ]
+        },
+        {
+          "t": 3,
+          "baseline_scaled": 7,
+          "cap": 27,
+          "skipped": false,
+          "counts": {
+            "states_processed": 20,
+            "coordinate_options": 10,
+            "transition_attempts": 46,
+            "accepted_updates": 38,
+            "states_created": 36,
+            "peak_states": 17,
+            "cap_rejections": 8,
+            "stored_predecessors": 36,
+            "count_bits": 2
+          },
+          "orbit": [
+            3,
+            10,
+            5,
+            11,
+            14,
+            7,
+            12,
+            6
+          ],
+          "theta_per_coset": [
+            0,
+            1,
+            1
+          ]
+        }
+      ],
+      "seconds": 0.0004052089061588049,
+      "independent_control": {
+        "status": "PASS",
+        "theta": [
+          1,
+          8,
+          24
+        ],
+        "minimum": 1,
+        "physical_nodes": 743,
+        "physical_leaf_words": 361,
+        "membership_rejections": 328,
+        "all_residue_cosets": 17
+      },
+      "name": "n4-p17",
+      "process_seconds": 0.06487816595472395
+    },
+    {
+      "status": "complete",
+      "n": 4,
+      "p": 41,
+      "r": 3,
+      "B": 2,
+      "theta": [
+        1,
+        8,
+        24
+      ],
+      "minimum": 1,
+      "minimum_certified": true,
+      "witness": {
+        "numerator": [
+          12,
+          36,
+          -15,
+          -4
+        ],
+        "denominator": 41,
+        "coset": 7
+      },
+      "preflight": {
+        "split_root_checks": 120,
+        "constant_checks": 40,
+        "linear_coefficient_checks": 160
+      },
+      "primality_trial_divisors": 5,
+      "orbit_residues_processed": 40,
+      "orbit_count": 5,
+      "zero_coset_theta": [
+        1,
+        0,
+        0
+      ],
+      "zero_coset_counts": {
+        "states_processed": 32,
+        "coordinate_options": 12,
+        "transition_attempts": 96,
+        "accepted_updates": 64,
+        "states_created": 64,
+        "peak_states": 33,
+        "cap_rejections": 32,
+        "stored_predecessors": 64,
+        "count_bits": 1
+      },
+      "nonzero_cosets": [
+        {
+          "t": 1,
+          "baseline_scaled": 14,
+          "cap": 68,
+          "skipped": false,
+          "counts": {
+            "states_processed": 21,
+            "coordinate_options": 11,
+            "transition_attempts": 52,
+            "accepted_updates": 40,
+            "states_created": 40,
+            "peak_states": 20,
+            "cap_rejections": 12,
+            "stored_predecessors": 40,
+            "count_bits": 1
+          },
+          "orbit": [
+            1,
+            14,
+            32,
+            38,
+            40,
+            27,
+            9,
+            3
+          ],
+          "theta_per_coset": [
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "t": 2,
+          "baseline_scaled": 26,
+          "cap": 56,
+          "skipped": false,
+          "counts": {
+            "states_processed": 15,
+            "coordinate_options": 9,
+            "transition_attempts": 38,
+            "accepted_updates": 32,
+            "states_created": 32,
+            "peak_states": 18,
+            "cap_rejections": 6,
+            "stored_predecessors": 32,
+            "count_bits": 1
+          },
+          "orbit": [
+            2,
+            28,
+            23,
+            35,
+            39,
+            13,
+            18,
+            6
+          ],
+          "theta_per_coset": [
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "t": 4,
+          "baseline_scaled": 7,
+          "cap": 75,
+          "skipped": false,
+          "counts": {
+            "states_processed": 22,
+            "coordinate_options": 12,
+            "transition_attempts": 66,
+            "accepted_updates": 43,
+            "states_created": 43,
+            "peak_states": 22,
+            "cap_rejections": 23,
+            "stored_predecessors": 43,
+            "count_bits": 1
+          },
+          "orbit": [
+            4,
+            15,
+            5,
+            29,
+            37,
+            26,
+            36,
+            12
+          ],
+          "theta_per_coset": [
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "t": 7,
+          "baseline_scaled": 10,
+          "cap": 72,
+          "skipped": false,
+          "counts": {
+            "states_processed": 24,
+            "coordinate_options": 12,
+            "transition_attempts": 72,
+            "accepted_updates": 44,
+            "states_created": 44,
+            "peak_states": 21,
+            "cap_rejections": 28,
+            "stored_predecessors": 44,
+            "count_bits": 1
+          },
+          "orbit": [
+            7,
+            16,
+            19,
+            20,
+            34,
+            25,
+            22,
+            21
+          ],
+          "theta_per_coset": [
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "t": 8,
+          "baseline_scaled": 13,
+          "cap": 69,
+          "skipped": false,
+          "counts": {
+            "states_processed": 21,
+            "coordinate_options": 11,
+            "transition_attempts": 57,
+            "accepted_updates": 41,
+            "states_created": 41,
+            "peak_states": 21,
+            "cap_rejections": 16,
+            "stored_predecessors": 41,
+            "count_bits": 1
+          },
+          "orbit": [
+            8,
+            30,
+            10,
+            17,
+            33,
+            11,
+            31,
+            24
+          ],
+          "theta_per_coset": [
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "seconds": 0.0006827500183135271,
+      "independent_control": {
+        "status": "PASS",
+        "theta": [
+          1,
+          8,
+          24
+        ],
+        "minimum": 1,
+        "physical_nodes": 1771,
+        "physical_leaf_words": 849,
+        "membership_rejections": 816,
+        "all_residue_cosets": 41
+      },
+      "name": "n4-p41",
+      "process_seconds": 0.06822158303111792
+    },
+    {
+      "status": "complete",
+      "n": 32,
+      "p": 193,
+      "r": 94,
+      "B": 4,
+      "theta": [
+        1,
+        0,
+        0,
+        1024,
+        73152
+      ],
+      "minimum": 3,
+      "minimum_certified": true,
+      "witness": {
+        "numerator": [
+          -193,
+          0,
+          0,
+          -193,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          193,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "denominator": 193,
+        "coset": 0
+      },
+      "preflight": {
+        "split_root_checks": 5952,
+        "constant_checks": 192,
+        "linear_coefficient_checks": 6144
+      },
+      "primality_trial_divisors": 12,
+      "orbit_residues_processed": 192,
+      "orbit_count": 3,
+      "zero_coset_theta": [
+        1,
+        0,
+        0,
+        192,
+        2944
+      ],
+      "zero_coset_counts": {
+        "states_processed": 15609,
+        "coordinate_options": 160,
+        "transition_attempts": 78045,
+        "accepted_updates": 36763,
+        "states_created": 16251,
+        "peak_states": 643,
+        "cap_rejections": 41282,
+        "stored_predecessors": 16251,
+        "count_bits": 12
+      },
+      "nonzero_cosets": [
+        {
+          "t": 1,
+          "baseline_scaled": 431,
+          "cap": 341,
+          "skipped": false,
+          "counts": {
+            "states_processed": 5254,
+            "coordinate_options": 92,
+            "transition_attempts": 14836,
+            "accepted_updates": 8555,
+            "states_created": 5539,
+            "peak_states": 286,
+            "cap_rejections": 6281,
+            "stored_predecessors": 5539,
+            "count_bits": 10
+          },
+          "orbit": [
+            1,
+            154,
+            170,
+            125,
+            143,
+            20,
+            185,
+            119,
+            184,
+            158,
+            14,
+            33,
+            64,
+            13,
+            72,
+            87,
+            81,
+            122,
+            67,
+            89,
+            3,
+            76,
+            124,
+            182,
+            43,
+            60,
+            169,
+            164,
+            166,
+            88,
+            42,
+            99,
+            192,
+            39,
+            23,
+            68,
+            50,
+            173,
+            8,
+            74,
+            9,
+            35,
+            179,
+            160,
+            129,
+            180,
+            121,
+            106,
+            112,
+            71,
+            126,
+            104,
+            190,
+            117,
+            69,
+            11,
+            150,
+            133,
+            24,
+            29,
+            27,
+            105,
+            151,
+            94
+          ],
+          "theta_per_coset": [
+            0,
+            0,
+            0,
+            9,
+            534
+          ]
+        },
+        {
+          "t": 2,
+          "baseline_scaled": 627,
+          "cap": 145,
+          "skipped": false,
+          "counts": {
+            "states_processed": 2392,
+            "coordinate_options": 59,
+            "transition_attempts": 4327,
+            "accepted_updates": 3319,
+            "states_created": 2530,
+            "peak_states": 139,
+            "cap_rejections": 1008,
+            "stored_predecessors": 2530,
+            "count_bits": 8
+          },
+          "orbit": [
+            2,
+            115,
+            147,
+            57,
+            93,
+            40,
+            177,
+            45,
+            175,
+            123,
+            28,
+            66,
+            128,
+            26,
+            144,
+            174,
+            162,
+            51,
+            134,
+            178,
+            6,
+            152,
+            55,
+            171,
+            86,
+            120,
+            145,
+            135,
+            139,
+            176,
+            84,
+            5,
+            191,
+            78,
+            46,
+            136,
+            100,
+            153,
+            16,
+            148,
+            18,
+            70,
+            165,
+            127,
+            65,
+            167,
+            49,
+            19,
+            31,
+            142,
+            59,
+            15,
+            187,
+            41,
+            138,
+            22,
+            107,
+            73,
+            48,
+            58,
+            54,
+            17,
+            109,
+            188
+          ],
+          "theta_per_coset": [
+            0,
+            0,
+            0,
+            0,
+            139
+          ]
+        },
+        {
+          "t": 4,
+          "baseline_scaled": 494,
+          "cap": 278,
+          "skipped": false,
+          "counts": {
+            "states_processed": 5027,
+            "coordinate_options": 80,
+            "transition_attempts": 13017,
+            "accepted_updates": 7782,
+            "states_created": 5273,
+            "peak_states": 247,
+            "cap_rejections": 5235,
+            "stored_predecessors": 5273,
+            "count_bits": 9
+          },
+          "orbit": [
+            4,
+            37,
+            101,
+            114,
+            186,
+            80,
+            161,
+            90,
+            157,
+            53,
+            56,
+            132,
+            63,
+            52,
+            95,
+            155,
+            131,
+            102,
+            75,
+            163,
+            12,
+            111,
+            110,
+            149,
+            172,
+            47,
+            97,
+            77,
+            85,
+            159,
+            168,
+            10,
+            189,
+            156,
+            92,
+            79,
+            7,
+            113,
+            32,
+            103,
+            36,
+            140,
+            137,
+            61,
+            130,
+            141,
+            98,
+            38,
+            62,
+            91,
+            118,
+            30,
+            181,
+            82,
+            83,
+            44,
+            21,
+            146,
+            96,
+            116,
+            108,
+            34,
+            25,
+            183
+          ],
+          "theta_per_coset": [
+            0,
+            0,
+            0,
+            4,
+            424
+          ]
+        }
+      ],
+      "seconds": 0.07445462513715029,
+      "name": "n32-p193",
+      "process_seconds": 0.1366459580603987
+    }
+  ]
+}

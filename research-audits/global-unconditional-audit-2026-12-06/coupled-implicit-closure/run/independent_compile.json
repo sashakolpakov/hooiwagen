@@ -1,0 +1,16 @@
+{
+  "command": [
+    "c++",
+    "-O3",
+    "-std=c++17",
+    "/Users/sasha/morerumor/research-audits/global-unconditional-audit-2026-12-06/coupled-implicit-closure/replay.cpp",
+    "-o",
+    "/Users/sasha/morerumor/research-audits/global-unconditional-audit-2026-12-06/coupled-implicit-closure/run/independent_replay"
+  ],
+  "returncode": 0,
+  "stdout": "",
+  "stderr": "",
+  "seconds": 1.0697614999953657,
+  "source_sha256": "5835f6d46d228dc133a4a42606db2a0f93f6ad8ab0985ca7f8d7005db7daf43c",
+  "executable_sha256": "0c319cdbf753e95d4732c727ffb16b875007ae5a44e68fdff020da09691c35ed"
+}

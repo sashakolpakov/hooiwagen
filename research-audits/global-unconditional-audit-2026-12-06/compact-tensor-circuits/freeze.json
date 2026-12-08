@@ -1,0 +1,12 @@
+{
+  "aggregate_cap_seconds": 30,
+  "before_any_construction_run": true,
+  "frozen_utc": "2026-12-07T00:02:34.596565+00:00",
+  "sha256": {
+    "PROTOCOL.md": "551167c64f28a2698f0e368cbe25171d91109f99f8ace591387e589ce850f8a9",
+    "build_cardinality.py": "2711d042b2370f717935c628fe5af1f67a683a3bc5f47a9efc610994ad54c114",
+    "check_cardinality.py": "af2fd50d1f0df2ae77f6a40e3cf7175af247df6bf599ef9060a94c74f49dd46a",
+    "run_once.py": "473f3a38fb7c673edf55411f3607e6363d5d258c8f2ea626261d30de8fa8b295",
+    "run_panel.py": "c0b0874de52b7b5031e8493b2ee8870e41e049dcbefa159621043d6a0d01ca03"
+  }
+}

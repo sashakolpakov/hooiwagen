@@ -1,0 +1,6 @@
+odd-degree triples verifying both jets and sign 448
+syndrome (12, 10) weights (0, 2) words [(0, 1, 2, 12), (0, 9, 3, 4)] work {'multiplicity': 3, 'field rows': 84, 'field columns': 88, 'series': 5, 'rational root trials': 5}
+syndrome (0, 1) weights (0, 2) words [] work {'multiplicity': 3, 'field rows': 84, 'field columns': 88, 'series': 2, 'rational root trials': 0}
+syndrome (0, 0) weights (-2, 4) words [] work {}
+physical words with both jets verified 128 qualifying words 72 nonempty syndromes 59
+all 961 syndromes; exact list-size histogram [(0, 902), (1, 46), (2, 13)] forced-direction cases 1

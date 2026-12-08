@@ -1,0 +1,16 @@
+{
+  "documents": 19,
+  "frozen_source_hashes": 16,
+  "integer_hull_implementation_claimed": false,
+  "local_links": 101,
+  "python_syntax_checks": 11,
+  "reruns_any_benchmark": false,
+  "saved_gaussian_minimum": 18,
+  "saved_gaussian_outcomes": 6,
+  "saved_literal_level_counts": 13200,
+  "saved_product_controls": 2,
+  "saved_single_kernels": 42,
+  "status": "PASS",
+  "verification_source_sha256": "47982642047fd92635c3c7f08ecf1ca50242d1734576854137bc13980ec509c4",
+  "wall_seconds": 0.03531179088167846
+}

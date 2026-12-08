@@ -1,0 +1,11 @@
+{
+  "command": "python3 -B research-audits/global-unconditional-audit-2026-12-06/check_carry_prefix.py",
+  "parent_membership_checks": 131,
+  "child_membership_checks": 31388,
+  "prefixes_checked": 332,
+  "separable_minimum_controls": 3,
+  "all_exact_checks_passed": true,
+  "quantum_computation_performed": false,
+  "uniform_quasipolynomial_optimizer_established": false,
+  "compiler_rounding_extension_computationally_tested": false
+}

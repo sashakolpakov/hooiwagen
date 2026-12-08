@@ -1,0 +1,17 @@
+{
+  "source_sha256": {
+    "replay.py": "f072fff84dc14b486fc3af3507f56296207bf38ad67822091a07a567d2953902",
+    "PROTOCOL.md": "7e63d8665bd83d30f196b3ddb746be5f447c86dc22114429fc80832bb0b0801d",
+    "hecke_replay.py": "a6f1e11304a2877a9aaf92706e01bc88dc9b63bff784cf9bb97e54c8e5e64274",
+    "quaternion_norm_ideals.gp": "a00f993591514c13f114b483bbc1f27a345cd8900842e7587a18c7a1e6389d8e",
+    "exact_svp.py": "c5cee8d70aea7c9213aa4e5019510690b0d685c3c0ab2c9af0c2e1967b20890f",
+    "deterministic_gram_lll.py": "ddf551f285115e34928e7018e28c46d4b61bdc46565b707d2bf5d4d901ccd89f",
+    "scalar_schur.py": "934c0f514803288574788061420cefe3ace44acb432cb20e2348973283513ac0",
+    "sunit_probe.py": "412f12444a3bc9c34c04fea50a6d5ea674d25b46a7dbecd733ade591a3f6b0f2"
+  },
+  "n": 4,
+  "scaled_energy_cap": 2,
+  "real_energy_cap": 4,
+  "node_cap": 2000000,
+  "wall_seconds": 60
+}

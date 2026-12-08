@@ -1,0 +1,11 @@
+{
+  "complete_main_results": 30,
+  "imports_pruning_backend": false,
+  "incomplete_main_results": 6,
+  "main_node_entry_attempts": 423960,
+  "original_gram_witnesses": 72,
+  "reruns_optimizer": false,
+  "source_hashes": 21,
+  "status": "PASS",
+  "wall_seconds": 0.00961941690184176
+}

@@ -1,0 +1,28 @@
+{
+  "author": "Alexander Kolpakov",
+  "evaluated_at_utc": "2026-12-06T23:24:57.504302+00:00",
+  "selection_result_sha256_before_reference_read": "f406a81c95fc990730373c37ec809610de1fbe352ecca68fcd154124d63bd8b3",
+  "verification_sha256": "3197d3d5d5fd7fb892db058e28be24f0cbcbd4a3d6f44a2cdc5e79b5704b74a7",
+  "reference_shell_size": 256,
+  "stages": [
+    {
+      "name": "columns",
+      "minimum": 4,
+      "proposals": 64,
+      "minimum_proposals": 5,
+      "minimum_proposals_in_reference_shell": 5,
+      "seconds": 0.027367041911929846
+    },
+    {
+      "name": "signed_pairs",
+      "minimum": 5,
+      "proposals": 4032,
+      "minimum_proposals": 1,
+      "minimum_proposals_in_reference_shell": 0,
+      "seconds": 2.2200920418836176
+    }
+  ],
+  "selected_minimum": 4,
+  "selected_in_reference_shell": 5,
+  "all_selected_words_in_reference_shell": true
+}

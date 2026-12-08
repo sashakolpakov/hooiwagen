@@ -1,0 +1,633 @@
+{
+  "audit_scope": "Read-only JSON/text/SHA binding audit; no matrix, field, recurrence, original-energy, optimizer, producer, checker or verifier replay.",
+  "cases": [
+    {
+      "context_count": 7,
+      "degree": 4,
+      "finite_cells": 156,
+      "intersection_index": 1,
+      "lambda_value": null,
+      "orbit_lengths": [
+        1
+      ],
+      "payload_bytes": 4704,
+      "preparation_internal_seconds": 0.0015954591799527407,
+      "representatives": [
+        0
+      ],
+      "result": {
+        "complete": true,
+        "completed_contexts": 7,
+        "expected_contexts": 7,
+        "id": "integral_index1",
+        "index": 0,
+        "lower": "3",
+        "minimum_context": 2,
+        "physical": [
+          "-1",
+          "0",
+          "0",
+          "0"
+        ],
+        "status": "EXACT",
+        "upper": "3",
+        "word": [
+          -1,
+          0,
+          0,
+          0
+        ]
+      },
+      "table_cells": 392,
+      "transition_offers": 742,
+      "unreachable_terminal_contexts": []
+    },
+    {
+      "context_count": 13,
+      "degree": 2,
+      "finite_cells": 98,
+      "intersection_index": 5,
+      "lambda_value": 2,
+      "orbit_lengths": [
+        1,
+        4
+      ],
+      "payload_bytes": 20400,
+      "preparation_internal_seconds": 0.0005355831235647202,
+      "representatives": [
+        0,
+        1
+      ],
+      "result": {
+        "complete": true,
+        "completed_contexts": 13,
+        "expected_contexts": 13,
+        "id": "gaussian_index5",
+        "index": 1,
+        "lower": "3",
+        "minimum_context": 17,
+        "physical": [
+          "3/5",
+          "4/5"
+        ],
+        "status": "EXACT",
+        "upper": "3",
+        "word": [
+          1,
+          0
+        ]
+      },
+      "table_cells": 1700,
+      "transition_offers": 85,
+      "unreachable_terminal_contexts": [
+        10
+      ]
+    },
+    {
+      "context_count": 19,
+      "degree": 4,
+      "finite_cells": 2901,
+      "intersection_index": 17,
+      "lambda_value": 9,
+      "orbit_lengths": [
+        1,
+        8,
+        8
+      ],
+      "payload_bytes": 197472,
+      "preparation_internal_seconds": 0.001382916932925582,
+      "representatives": [
+        0,
+        1,
+        3
+      ],
+      "result": {
+        "complete": true,
+        "completed_contexts": 19,
+        "expected_contexts": 19,
+        "id": "quartic_index17",
+        "index": 2,
+        "lower": "3",
+        "minimum_context": 30,
+        "physical": [
+          "12/17",
+          "-10/17",
+          "-3/17",
+          "-6/17"
+        ],
+        "status": "EXACT",
+        "upper": "3",
+        "word": [
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      "table_cells": 16456,
+      "transition_offers": 5889,
+      "unreachable_terminal_contexts": []
+    },
+    {
+      "context_count": 25,
+      "degree": 32,
+      "finite_cells": 851863,
+      "intersection_index": 193,
+      "lambda_value": 154,
+      "orbit_lengths": [
+        1,
+        64,
+        64,
+        64
+      ],
+      "payload_bytes": 23271168,
+      "preparation_internal_seconds": 0.1783033749088645,
+      "representatives": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "result": {
+        "complete": true,
+        "completed_contexts": 25,
+        "expected_contexts": 25,
+        "id": "perturbed_nonprincipal_degree32",
+        "index": 3,
+        "lower": "8",
+        "minimum_context": 49,
+        "physical": [
+          "27/193",
+          "29/193",
+          "24/193",
+          "133/193",
+          "-43/193",
+          "11/193",
+          "69/193",
+          "-76/193",
+          "-3/193",
+          "104/193",
+          "-67/193",
+          "71/193",
+          "-81/193",
+          "106/193",
+          "-72/193",
+          "-13/193",
+          "-64/193",
+          "-33/193",
+          "-14/193",
+          "35/193",
+          "9/193",
+          "74/193",
+          "8/193",
+          "-20/193",
+          "50/193",
+          "-125/193",
+          "23/193",
+          "39/193",
+          "-1/193",
+          "99/193",
+          "-151/193",
+          "88/193"
+        ],
+        "status": "EXACT",
+        "upper": "8",
+        "word": [
+          -30,
+          -35,
+          -16,
+          -11,
+          -39,
+          -45,
+          -19,
+          -40,
+          -9,
+          -24,
+          -24,
+          -37,
+          -9,
+          -12,
+          -40,
+          -40,
+          -9,
+          -11,
+          -21,
+          -23,
+          -5,
+          -5,
+          -12,
+          -8,
+          -38,
+          -42,
+          -17,
+          -17,
+          -33,
+          -50,
+          -10,
+          -43
+        ]
+      },
+      "table_cells": 1939264,
+      "transition_offers": 5187041,
+      "unreachable_terminal_contexts": []
+    }
+  ],
+  "checkpoint_bindings": 8,
+  "context_bindings": 64,
+  "controls": [
+    {
+      "index": 0,
+      "minimum": "3",
+      "witness": [
+        -1,
+        0,
+        0,
+        0
+      ],
+      "words": 2401
+    },
+    {
+      "index": 1,
+      "minimum": "3",
+      "witness": [
+        -1,
+        0
+      ],
+      "words": 49
+    },
+    {
+      "index": 2,
+      "minimum": "3",
+      "witness": [
+        -1,
+        0,
+        0,
+        0
+      ],
+      "words": 2401
+    }
+  ],
+  "corruptions": [
+    {
+      "id": "wrong_index5_syndrome",
+      "reason": "syndrome differs from the prescribed first nonintegral dual row",
+      "status": "REJECTED"
+    },
+    {
+      "id": "omitted_index17_orbit",
+      "reason": "quotient orbit list is incomplete",
+      "status": "REJECTED"
+    },
+    {
+      "id": "altered_nonwinning_terminal_wrap",
+      "reason": "wrong signed negacyclic terminal closure",
+      "status": "REJECTED"
+    },
+    {
+      "id": "zero_accepted_as_minimum",
+      "reason": "zero path cannot carry the nonzero terminal flag",
+      "status": "REJECTED"
+    }
+  ],
+  "frozen_files_checked": 138,
+  "hashes": {
+    "freeze.json": "9e04967cd7a7044cb6ac98685168a7049b56569824dba6609361b4ccc576a22a",
+    "panel.json": "4e45d52e9e299119d4e8b376d7c17a054b6d7b122edf67becd29d141ac3c224a",
+    "run/backend_result.json": "7d76e37db2f1225d53487432f3455f11fd09598242f924c3a654ec36e3e9aa93",
+    "run/completion.json": "a08260e13295143bb11f857d573e9c12a896430b0077b80dc2b174c02331ab69",
+    "run/context_0049.json": "5378c64f10657701ed5e110bcc32fbb71796154f68f0d9944a403234344e7141",
+    "run/independent_results.json": "16e0c2f33c2285ff7d613452c84678eb0ae948ef1769e8231b07a4a94d6ad308",
+    "run/outer_process.json": "b0384505850ed2c61f31ed4aac46dc132e411a8d9858b2799c4b098b835b4b43",
+    "run/preparation.json": "135ec0780430729767499d6f64b1deb6ef8b9ea0c0e0ee5502a9d9ac3269cb53",
+    "run/readout.json": "5f8a3beacd5eef3b3f3b95f37c11ad776f21dababf25865484e281fa5bde5f61",
+    "run/results.json": "096058b7d186cf59d10d5b60dfff278b80bfe7e670a7dfdf1f61af4c958e569f",
+    "run/table_0049.bin": "df4dbb7cd851f3fa382b267752e4d01e97cd15f2ab4d1255bb7077ba650fe267",
+    "seal_process.json": "6dd90b97176f17dfa13e15250d6d22f8ff8b394ebb88158265a28655ed518453"
+  },
+  "historical_executable_replays": 0,
+  "independent_counts": {
+    "corruption_extra_cell_reads": 2,
+    "corruption_extra_closure_checks": 2,
+    "dual_sum_smith_index_certificates": 4,
+    "frozen_files_checked": 138,
+    "historical_manifest_bindings": 181,
+    "independent_control_box_words": 4851,
+    "independent_header_bytes": 19864,
+    "inherited_file_bindings": 16,
+    "initial_inventory_bytes": 24446644,
+    "initial_inventory_files": 156,
+    "original_words_checked": 126,
+    "quotient_classes_checked": 216,
+    "quotient_orbits": 10,
+    "verified_original_geometries": 4
+  },
+  "independent_native_counts": {
+    "backtrack_cells": 928,
+    "cells": 1957812,
+    "contexts": 64,
+    "finite_cells": 855018,
+    "header_bytes": 19864,
+    "initialization_checks": 65664,
+    "payload_bytes": 23493744,
+    "predecessor_attainments": 854954,
+    "table_bytes": 23513608,
+    "terminal_checks": 412,
+    "tie_checks": 985622,
+    "transition_checks": 5193757,
+    "unreachable_cells": 1102794
+  },
+  "inherited_records": {
+    "canonical_fixture": 0.013410415966063738,
+    "canonical_run": {
+      "cap_seconds": 220,
+      "returncode": 0,
+      "seconds": 1.948141915956512,
+      "status": "PASS",
+      "stderr": "",
+      "stdout": "",
+      "timed_out": false
+    },
+    "later_outer": {
+      "unary-index-four-orbit-products": 3.791010375134647,
+      "unary-trace-square-acquisition": 35.21082174987532,
+      "unary-trace-square-powers": 13.054707291070372
+    },
+    "original_children": [
+      {
+        "id": "saved-unary-1",
+        "source_case_seconds": 0.23362587508745492
+      },
+      {
+        "id": "saved-unary-4",
+        "source_case_seconds": 0.24236766691319644
+      },
+      {
+        "id": "saved-unary-5",
+        "source_case_seconds": 0.488659790949896
+      },
+      {
+        "id": "saved-unary-6",
+        "source_case_seconds": 1.7623587499838322
+      }
+    ]
+  },
+  "inventories": {
+    "final_inventory.json": {
+      "bytes": 24626560,
+      "excluded": [
+        "completion.json",
+        "final_inventory.json",
+        "outer_process.json"
+      ],
+      "files": 175,
+      "sha256": "9d5535d53c97800b47762d8d5ccdc07abdddcd47471521cf0c132773cc4a0172"
+    },
+    "initial_inventory.json": {
+      "bytes": 24446644,
+      "excluded": [
+        "active_process.json",
+        "active_transfer.json",
+        "checker_process.json",
+        "checker_stderr.log",
+        "checker_stdout.log",
+        "completion.json",
+        "final_inventory.json",
+        "independent_results.json",
+        "initial_inventory.json",
+        "outer_process.json",
+        "panel_stderr.log",
+        "panel_stdout.log"
+      ],
+      "files": 156,
+      "sha256": "de919fcdffc1ed6ca19de3563822c3ec8000d11b2ba9a1f17bd0cf6ee9ba1ae6"
+    }
+  },
+  "orphans": [],
+  "producer_work": {
+    "finite_cells": 855018,
+    "published_cells": 1957812,
+    "published_payload_bytes": 23493744,
+    "strict_updates": 2926500,
+    "tie_updates": 0,
+    "transition_offers": 5193757
+  },
+  "readonly_audit_seconds": 0.11919441702775657,
+  "readout_work": {
+    "coordinate_matrix_terms": 52128,
+    "hashed_table_bytes": 23513608,
+    "original_gram_terms": 26064,
+    "table_header_bytes": 19864,
+    "verified_words": 63
+  },
+  "recorded_bits": {
+    "preparation": 65,
+    "readout": 25
+  },
+  "retries": 0,
+  "run_invocations": 1,
+  "scope_limit": "The fixed-input minimum 8 is unconditional: all canonical-embedding and original-source identities were verified. The general transfer requires an acquired chart and has numerical-index complexity; it does not establish the unrestricted global quasipolynomial goal.",
+  "seal_invocations": 1,
+  "status": "PASS",
+  "timings": {
+    "checker_internal_seconds": 2.4615792501717806,
+    "constructor_and_prepublication_seconds": 0.2941974999848753,
+    "constructor_seconds": 0.2338709169998765,
+    "independent_native_internal_seconds": 0.23142,
+    "native_producer_internal_seconds": 0.138027,
+    "outer": {
+      "cap_seconds": 130,
+      "exit_code": 0,
+      "final_inventory_seconds": 0.03346674982458353,
+      "final_inventory_sha256": "9d5535d53c97800b47762d8d5ccdc07abdddcd47471521cf0c132773cc4a0172",
+      "freeze_sha256": "9e04967cd7a7044cb6ac98685168a7049b56569824dba6609361b4ccc576a22a",
+      "group_cleanup_attempted": true,
+      "independent_sha256": "16e0c2f33c2285ff7d613452c84678eb0ae948ef1769e8231b07a4a94d6ad308",
+      "launch_or_wait_error": null,
+      "outer_seconds": 6.582698834128678,
+      "results_sha256": "096058b7d186cf59d10d5b60dfff278b80bfe7e670a7dfdf1f61af4c958e569f",
+      "source_verification_seconds": 0.021568584023043513,
+      "status": "PASS",
+      "stderr": "panel_stderr.log",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "panel_stdout.log",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "through_cleanup_seconds": 6.548716709017754,
+      "timed_out": false
+    },
+    "panel": {
+      "checker_process_sha256": "8b525978d6dee98b3f3520011c3b9b5e446f29e149d2c6090e99888325d7a662",
+      "independent_sha256": "16e0c2f33c2285ff7d613452c84678eb0ae948ef1769e8231b07a4a94d6ad308",
+      "results_sha256": "096058b7d186cf59d10d5b60dfff278b80bfe7e670a7dfdf1f61af4c958e569f",
+      "seconds": 6.399747333023697,
+      "status": "PASS"
+    },
+    "preparation_internal_seconds": 0.20585241704247892,
+    "producer_aggregate_seconds": 3.716248541139066,
+    "readout_internal_seconds": 0.46660804213024676,
+    "seal": {
+      "cap_seconds": 10,
+      "exit_code": 0,
+      "freeze_sha256": "9e04967cd7a7044cb6ac98685168a7049b56569824dba6609361b4ccc576a22a",
+      "launch_or_wait_error": null,
+      "seconds": 0.3699790418613702,
+      "status": "PASS",
+      "stderr": "seal_stderr.log",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "seal_stdout.log",
+      "stdout_sha256": "569c10f56151c36e00d82ae7ef8fd7a82afd7c163fb163af914a1149c1136076",
+      "timed_out": false
+    },
+    "stages": {
+      "checker_process.json": {
+        "arguments": [
+          "/Users/sasha/.venvs/global/bin/python",
+          "-B",
+          "/Users/sasha/morerumor/research-audits/global-unconditional-audit-2026-12-06/unary-nearest-neighbor-transfer/check_independent.py"
+        ],
+        "cap_seconds": 60,
+        "exit_code": 0,
+        "joined": true,
+        "launch_or_wait_error": null,
+        "logs_closed": true,
+        "seconds": 2.6544152088463306,
+        "stage": "checker",
+        "status": "PASS",
+        "stderr": "checker_stderr.log",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout": "checker_stdout.log",
+        "stdout_sha256": "572163be85bceee7362815c2785d3d7de87ab00c0371bdca5437fc6bcf367baf",
+        "timed_out": false
+      },
+      "compile_process.json": {
+        "arguments": [
+          "/usr/bin/clang++",
+          "-v",
+          "-std=c++17",
+          "-O2",
+          "/Users/sasha/morerumor/research-audits/global-unconditional-audit-2026-12-06/unary-nearest-neighbor-transfer/producer.cpp",
+          "-o",
+          "/Users/sasha/morerumor/research-audits/global-unconditional-audit-2026-12-06/unary-nearest-neighbor-transfer/run/producer"
+        ],
+        "cap_seconds": 15,
+        "exit_code": 0,
+        "joined": true,
+        "launch_or_wait_error": null,
+        "logs_closed": true,
+        "seconds": 2.029307167045772,
+        "stage": "compile",
+        "status": "PASS",
+        "stderr": "compile_stderr.log",
+        "stderr_sha256": "068fb9c6d6b598504dc33c0e992cb62e18c3247e265aa0a1b98ed883f8f8480c",
+        "stdout": "compile_stdout.log",
+        "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "timed_out": false
+      },
+      "independent_bellman_process.json": {
+        "arguments": [
+          "/Users/sasha/morerumor/research-audits/global-unconditional-audit-2026-12-06/unary-nearest-neighbor-transfer/run/check_bellman",
+          "/Users/sasha/morerumor/research-audits/global-unconditional-audit-2026-12-06/unary-nearest-neighbor-transfer/run/independent_jobs.txt",
+          "/Users/sasha/morerumor/research-audits/global-unconditional-audit-2026-12-06/unary-nearest-neighbor-transfer/run",
+          "/Users/sasha/morerumor/research-audits/global-unconditional-audit-2026-12-06/unary-nearest-neighbor-transfer/run/independent_bellman.json",
+          "53.0804767080117"
+        ],
+        "cap": 55.0804322080221,
+        "exit_code": 0,
+        "launch_or_wait_error": null,
+        "pid": 96994,
+        "seconds": 0.5314744580537081,
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "timed_out": false
+      },
+      "independent_compile_process.json": {
+        "arguments": [
+          "/usr/bin/clang++",
+          "-v",
+          "-std=c++17",
+          "-O2",
+          "/Users/sasha/morerumor/research-audits/global-unconditional-audit-2026-12-06/unary-nearest-neighbor-transfer/check_bellman.cpp",
+          "-o",
+          "/Users/sasha/morerumor/research-audits/global-unconditional-audit-2026-12-06/unary-nearest-neighbor-transfer/run/check_bellman"
+        ],
+        "cap": 54.36233904096298,
+        "exit_code": 0,
+        "launch_or_wait_error": null,
+        "pid": 96979,
+        "seconds": 1.280625417130068,
+        "stderr_sha256": "3a1c01b827ed121c369614eb7c6159736fc888134be0418e2cd026e886466e22",
+        "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "timed_out": false
+      },
+      "prepare_process.json": {
+        "arguments": [
+          "/Users/sasha/.venvs/global/bin/python",
+          "-B",
+          "/Users/sasha/morerumor/research-audits/global-unconditional-audit-2026-12-06/unary-nearest-neighbor-transfer/stage_worker.py",
+          "prepare"
+        ],
+        "cap_seconds": 10,
+        "exit_code": 0,
+        "joined": true,
+        "launch_or_wait_error": null,
+        "logs_closed": true,
+        "seconds": 0.4235223748255521,
+        "stage": "prepare",
+        "status": "PASS",
+        "stderr": "prepare_stderr.log",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout": "prepare_stdout.log",
+        "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "timed_out": false
+      },
+      "producer_process.json": {
+        "arguments": [
+          "/Users/sasha/morerumor/research-audits/global-unconditional-audit-2026-12-06/unary-nearest-neighbor-transfer/run/producer",
+          "/Users/sasha/morerumor/research-audits/global-unconditional-audit-2026-12-06/unary-nearest-neighbor-transfer/run/parameters.txt",
+          "/Users/sasha/morerumor/research-audits/global-unconditional-audit-2026-12-06/unary-nearest-neighbor-transfer/run",
+          "4eb23ee46771e3f4310a84a27f22a90c037f041d2885d0f2fc2db22f22cbbb2c"
+        ],
+        "cap_seconds": 30,
+        "exit_code": 0,
+        "joined": true,
+        "launch_or_wait_error": null,
+        "logs_closed": true,
+        "seconds": 0.6049569160677493,
+        "stage": "producer",
+        "status": "PASS",
+        "stderr": "producer_stderr.log",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout": "producer_stdout.log",
+        "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "timed_out": false
+      },
+      "readout_process.json": {
+        "arguments": [
+          "/Users/sasha/.venvs/global/bin/python",
+          "-B",
+          "/Users/sasha/morerumor/research-audits/global-unconditional-audit-2026-12-06/unary-nearest-neighbor-transfer/stage_worker.py",
+          "readout"
+        ],
+        "cap_seconds": 5,
+        "exit_code": 0,
+        "joined": true,
+        "launch_or_wait_error": null,
+        "logs_closed": true,
+        "seconds": 0.6519340409431607,
+        "stage": "readout",
+        "status": "PASS",
+        "stderr": "readout_stderr.log",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout": "readout_stdout.log",
+        "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "timed_out": false
+      }
+    }
+  },
+  "unexercised": [
+    "hard timeout",
+    "launcher failure",
+    "operation-budget partial prefix",
+    "checker partial prefix",
+    "strict tie replacement"
+  ]
+}

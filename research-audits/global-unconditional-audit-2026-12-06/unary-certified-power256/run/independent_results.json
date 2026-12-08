@@ -1,0 +1,61 @@
+{
+  "artifact_errors": [],
+  "controls": {
+    "complete_symbolic_axes": true,
+    "controls": 3,
+    "power": 256,
+    "strict_boundary_rejected": true
+  },
+  "corruptions": [
+    "altered_final_power",
+    "wrong_nonunit_ideal_power",
+    "omitted_axis"
+  ],
+  "counts_before_corruptions": {
+    "binomial_updates": 1024,
+    "kernel_certificates": 3,
+    "pure_monomial_terms": 1,
+    "ratio_power_updates": 512,
+    "saturated_children": 2,
+    "xy_monomial_terms": 514
+  },
+  "counts_including_corruptions": {
+    "binomial_updates": 1536,
+    "kernel_certificates": 3,
+    "pure_monomial_terms": 2,
+    "ratio_power_updates": 768,
+    "saturated_children": 2,
+    "xy_monomial_terms": 771
+  },
+  "freeze_sha256": "ed0bb4ff5fc19b74caef390bb16045c38a2fe0b504431062842e56411a76344e",
+  "frozen_files_checked": 77,
+  "height_scope": "Independent observed contraction operand/result positions only; native matrix/normal-form intermediates are not bounded here.",
+  "inherited_costs": {
+    "unary-trace-square-acquisition": {
+      "constructor_seconds": 0.09719062480144203,
+      "outer_seconds": 35.21082174987532,
+      "prepublication_seconds": 0.10070404084399343
+    },
+    "unary-trace-square-powers": {
+      "constructor_seconds": 0.00782825006172061,
+      "outer_seconds": 13.054707291070372,
+      "prepublication_seconds": 0.021378957899287343
+    }
+  },
+  "inventory_files_checked": 21,
+  "observed_contraction_bits_before_corruptions": 5939,
+  "observed_contraction_bits_including_corruptions": 5939,
+  "panel_sha256": "4f84fc22bb21a6f7a68b47bd20b7930537ae3cad7195c35437052956f625f931",
+  "producer_transcript_scope": "Hashes/counter shapes and progress bindings checked; no recurrence replay. Exact final values use independent contraction.",
+  "result": {
+    "checkpoints": 14,
+    "children": 2,
+    "complete": true,
+    "lower": "7",
+    "status": "EXACT",
+    "upper": "7"
+  },
+  "results_sha256": "b018ff98fb85f96343ae66576880ed9f5c378a17536fbdafe5496eb90d5af09b",
+  "seconds": 0.11914962506853044,
+  "status": "PASS"
+}

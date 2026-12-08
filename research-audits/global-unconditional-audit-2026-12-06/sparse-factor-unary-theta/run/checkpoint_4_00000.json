@@ -1,0 +1,56 @@
+{
+  "index": 4,
+  "panel_sha256": "a210407f7683890d7831a3e7fdcbbeadd2543dea581c3206bab563edb4d030c4",
+  "result": {
+    "autocorrelation": [
+      1,
+      0
+    ],
+    "determinant": "1",
+    "factor_attempts": 0,
+    "n": 2,
+    "orbit": [
+      [
+        "1",
+        "0"
+      ],
+      [
+        "0",
+        "1"
+      ]
+    ],
+    "original_input": {
+      "G": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "J": [
+        [
+          0,
+          -1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "id": "gaussian-1"
+    },
+    "phase": "validated",
+    "seconds": 0.00029545905999839306,
+    "seed": [
+      1,
+      0
+    ],
+    "seed_energy": 1,
+    "seed_index": 0,
+    "spectral_budget": 3,
+    "status": "UNKNOWN"
+  }
+}

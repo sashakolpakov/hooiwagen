@@ -1,0 +1,16 @@
+{
+  "sha256": {
+    "PROTOCOL.md": "5ec55157a5be3cc8d751f65b6968d93ac61d88aadc9b653148dfb5e682c6e022",
+    "run.py": "64ab62965d6515868d91f5ba95281ff301cda050b98a16f386c145aab6eebbe2",
+    "20261206512401.public.npy.gz": "5d8e6ff0718dadd5fb446eab8672312fc77038dbca6a2aac163ca641a8ee684d",
+    "20261206512401.public-J.npy.gz": "78855f9b14affefedc903711e349082b4985f263d28c436dc073ccf6bbdf7d90",
+    "solve_public.py": "0f95e7a04c6f64caea0f9390009ff40e6bd35720280db01b7128dbe017390b12",
+    "complete_frames.py": "296b769c0b2bbdd27de15532ee5ebf47f34542ab4fcc051697842b437d5dc0c1",
+    "phase_division.py": "0a5b8d2017b2be1091baf05b8fff22bd87524f9767019802ec845b17a0dda9c0",
+    "verify_frame.py": "d0e409c162e4a38f9564ad7f82ca9f57c1a7bfcce6a1643c72919590ee3688b6",
+    "certify.py": "7bae8049db399f14ad433fd4d157b7b3c5bdaae09af105674bd3715553301c78"
+  },
+  "cap": 36,
+  "distinct_tie_cap": 32,
+  "seconds": 180
+}

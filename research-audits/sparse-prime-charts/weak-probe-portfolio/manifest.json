@@ -1,0 +1,54 @@
+{
+  "source_sha256": {
+    "fixture.gp": "63e64a10a37c32649e24ee844f958b784f49e64184f22ca8eeaebb4d6f3e9487",
+    "selector.gp": "3c480f82df2c25c7047417ec65da8a932d394ec5f126cd4cdc3c691017e14f06",
+    "replay.py": "fe7155931dd4589369d9af9fa53eef334d01178a9fdee0b91eff57572373ddc0",
+    "PROTOCOL.md": "b96c16daecdb893d9ef361f4e6fbad20f39bd068df08bcf8002db5d5688f9aaf"
+  },
+  "cases": [
+    {
+      "id": "n64-a001-s0",
+      "n": 64,
+      "allocation": [
+        0,
+        0,
+        1
+      ],
+      "scramble_sha256": "21571fb5339b1d9327076cc622a0d66c99e2ac69e590cea324703b4bcd5c0d22"
+    },
+    {
+      "id": "n64-a110-s1",
+      "n": 64,
+      "allocation": [
+        1,
+        1,
+        0
+      ],
+      "scramble_sha256": "6f9ee8d225de43b5dd69b67eb48eab5718424a1ec06a05332bd4411300e911cb"
+    },
+    {
+      "id": "n128-a001-s2",
+      "n": 128,
+      "allocation": [
+        0,
+        0,
+        1
+      ],
+      "scramble_sha256": "a7fb6676447c4074759fc8eda3a26bf805c17a549be2c2dc128901b8e18b5e0a"
+    },
+    {
+      "id": "n128-a011-s3",
+      "n": 128,
+      "allocation": [
+        0,
+        1,
+        1
+      ],
+      "scramble_sha256": "647ece67665f79f2a2eb5fe275c46dc41727683b39a714db0fe308d3d2ae6108"
+    }
+  ],
+  "tag": "golden-canonical-weak-probe-portfolio-2026-12-06-v1",
+  "generation_timeout_seconds": 60,
+  "selector_timeout_seconds": 60,
+  "jobs": 2
+}

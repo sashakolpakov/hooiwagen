@@ -43,6 +43,73 @@ Order the operations and input reads chronologically. Retain an \(E\)-basis by a
 
 This construction uses \(O_s((k+1)^2)\) parameters and \(n^{O_s(k+1)}\) discrete choices. Combining up to \(k\) rational word expressions costs at most the sum of their degrees plus one by taking a common denominator. Hence each extension multiplies degree by at most \(O_s(nk)\), and the final degree remains \(n^{O_s(k+1)}\) since \(k=O_s(n)\). The monomial count and rational bit estimates give the displayed bound. A uniform polylogarithmic span bound for one derivation of a minimum would suffice even without a uniform bound on its length.
 
+## Explicit dependence on the module rank
+
+The preceding processing bounds can be made uniform in the module rank.
+Write \(r\) for that rank, \(D=rn\), \(N_0\) for the number of written
+starting words, and \(\beta\) for their charged input bit length together
+with the original instance and acquired frame. Keep the same
+polynomial-size menu of allowed linear transformations. For \(t\le n\)
+total operations, a uniform upper bound after preprocessing is
+
+\[
+ (N_0+t+1)^{O(t+1)}\,
+ D^{O(r(t+1)^2)}\operatorname{poly}(\beta).                 \tag{U1}
+\]
+
+Indeed there are \(O(rt)\) scalar parameters and \(D^{O(r)}\)
+pattern/minor choices per operation. Combining the component denominators
+into one denominator for a word multiplies the degree bound by \(O(r)\),
+not by an exponent of the original bit length. Together with the kernel
+charts, the degree recurrence is bounded by
+\(\Delta_{\mathrm{new}}\le CD(\Delta+1)\) for an absolute constant
+\(C\). Thus the final degree is \(D^{O(t+1)}\). The original endpoint
+has \(D\) labels in an alphabet of polynomial numerical size in \(D\),
+so its prefix monomial bound is \(D^{O(r(t+1)^2)}\). The first factor in
+(U1) separately charges the starting-word and parent choices.
+
+For arbitrary-length histories of total \(E\)-span dimension \(k\),
+including all input reads, a uniform bound is
+
+\[
+ (N_0+1)^{O(k+1)}\,
+ D^{O(k^3+rk^2+r+1)}\operatorname{poly}(\beta).             \tag{U2}
+\]
+
+Each of at most \(k\) span extensions uses \(O(k)\) parameters for
+the two \(E\)-linear combinations and \(O(r)\) parameters for the
+component kernels. The total is \(O(k^2+rk)\), with
+\(D^{O(rk)}\) discrete kernel-chart choices. Combining \(k\) preceding
+words multiplies degrees by at most \(O(k)\); the degree recurrence
+per extension is therefore \(O(Dk)(\Delta+1)\). Since \(k=O(D)\),
+the final degree is \(D^{O(k+1)}\), giving (U2). The starting-menu
+factor is charged only on span-increasing reads; dependent reads are
+already represented by the \(E\)-linear combinations.
+
+If the polynomial-size transformation menu is used, a span extension
+may instead apply one menu map to an \(E\)-linear combination of the
+retained words. This adds \(O(k)\) parameters, polynomially many choices,
+and at most a factor \(O(k)\) in the degree recurrence, so it fits (U2).
+Every transformed word actually used belongs to the history counted by
+\(k\); transformations leaving that span are not free.
+
+The coefficient-height recurrences use determinant expansion and shared
+denominators with factors polynomial in the dimensions, parameter counts
+and monomial-table sizes. They multiply the original bit length by the
+displayed dimension costs; they do not raise \(\beta\) to a rank- or
+history-dependent exponent. Exact elimination and final original-word
+verification therefore retain one fixed polynomial exponent on
+\(\beta\).
+
+Consequently the processing is quasipolynomial when \(r\) and \(t\),
+or \(r\) and \(k\), are polylogarithmic in \(D\), provided the
+starting menu and its construction also have quasipolynomial cost.
+This removes a hidden-rank ambiguity in the processing estimate. It
+does not prove the required small successful history: the globally
+covering prepared pool still gives only a \(D^{O(r+1)}\) relevant-gate
+bound. Its full dependence is recorded in
+[relevant agreement closure](RELEVANT_AGREEMENT_CLOSURE.md).
+
 ## Exact reconstruction across two operations
 
 There is a direct inverse test for a given endpoint \(f\). Let \(V\) be the first rational child, fix the other second-stage parent \(c\), and write \(U=\operatorname{span}_K(T_J(1),T_J(c))\) for the second pattern. If \(T_J(f)\in U\), any nonzero first child word suffices. Otherwise an admissible intermediate \(v\) exists exactly when

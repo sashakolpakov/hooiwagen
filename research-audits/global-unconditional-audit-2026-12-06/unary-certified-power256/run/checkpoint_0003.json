@@ -1,0 +1,222 @@
+{
+  "panel_sha256": "4f84fc22bb21a6f7a68b47bd20b7930537ae3cad7195c35437052956f625f931",
+  "result": {
+    "children": [],
+    "incumbent": {
+      "energy": "7",
+      "word": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "kernel_progress": {
+      "arithmetic": {
+        "explicit_calls": {
+          "field_add": 1,
+          "field_conjugate": 8,
+          "field_divide": 4,
+          "field_inverse": 8,
+          "field_multiply": 224,
+          "field_negate": 5,
+          "field_scale": 97,
+          "field_subtract": 101,
+          "rational_add": 2203,
+          "rational_divide": 103,
+          "rational_multiply": 4215,
+          "rational_negate": 40,
+          "rational_subtract": 1735,
+          "recurrence_update": 95
+        },
+        "max_observed_rational_bits": 2035
+      },
+      "completed_power": 96,
+      "transcript_sha256": "07cb6fd548371f58d4863050f10d475ecb555bc9c0600fb67d824be12162ea5c"
+    },
+    "lower": 6,
+    "max_recorded_numeric_bits": 13,
+    "original_input": {
+      "action": [
+        [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1"
+        ],
+        [
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "1",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "1",
+          "0"
+        ]
+      ],
+      "cap": 6,
+      "gram": [
+        [
+          "7",
+          "1",
+          "1",
+          "-2",
+          "0",
+          "2",
+          "-1",
+          "-1"
+        ],
+        [
+          "1",
+          "7",
+          "1",
+          "1",
+          "-2",
+          "0",
+          "2",
+          "-1"
+        ],
+        [
+          "1",
+          "1",
+          "7",
+          "1",
+          "1",
+          "-2",
+          "0",
+          "2"
+        ],
+        [
+          "-2",
+          "1",
+          "1",
+          "7",
+          "1",
+          "1",
+          "-2",
+          "0"
+        ],
+        [
+          "0",
+          "-2",
+          "1",
+          "1",
+          "7",
+          "1",
+          "1",
+          "-2"
+        ],
+        [
+          "2",
+          "0",
+          "-2",
+          "1",
+          "1",
+          "7",
+          "1",
+          "1"
+        ],
+        [
+          "-1",
+          "2",
+          "0",
+          "-2",
+          "1",
+          "1",
+          "7",
+          "1"
+        ],
+        [
+          "-1",
+          "-1",
+          "2",
+          "0",
+          "-2",
+          "1",
+          "1",
+          "7"
+        ]
+      ],
+      "id": "unresolved_unary_degree8"
+    },
+    "phase": "power_progress",
+    "readout_work": {},
+    "row_index": 2,
+    "seconds": 0.06463874992914498,
+    "source_row_sha256": "068aad41f6b3e9c59b642f877176f52c8473e44b590d9137dde37998df4dbcf7",
+    "status": "UNKNOWN"
+  },
+  "source_sha256": {
+    "acquisition_case": "79ad31251b3ac1a3e587b8cd935151651360754acb28a2445ac4cbb6dadaf0f9",
+    "power_row": "e9dce4633cb78e40b216e7c98ddc3bfc858984ec2cd68609fc3055130fd741d3"
+  }
+}

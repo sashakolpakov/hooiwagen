@@ -1,0 +1,88 @@
+{
+  "status": "PASS",
+  "global_lower_bound": 34,
+  "upper_bound": 45,
+  "minimum": null,
+  "verified_starts": 0,
+  "completed_table_bytes": 0,
+  "excluded_components": 0,
+  "graph": {
+    "nodes": 7168,
+    "edges": 1032,
+    "prefix_work": {
+      "actions": 57360,
+      "prefixes": 917760,
+      "endpoint_rejections": 895412,
+      "cost_rejections": 864380,
+      "both_rejections": 843064,
+      "retained_edges": 1032
+    },
+    "sha256": "72ac0a18cb46b006eee5c0703cf0f03e148b06b916099d25578cd69048a2d777"
+  },
+  "components": {
+    "components": 7168,
+    "retained": [],
+    "work": {
+      "adjacency_edges": 1032,
+      "components": 7168,
+      "condensation_edges": 1024,
+      "condensation_offers": 1032,
+      "edges": 1032,
+      "first_edge_visits": 1032,
+      "first_visits": 7168,
+      "in_tree_edge_visits": 1032,
+      "in_tree_links": 0,
+      "negation_nodes": 7168,
+      "nodes": 7168,
+      "out_tree_edge_visits": 1032,
+      "out_tree_links": 0,
+      "partner_comparisons": 1032,
+      "partner_sort_records": 2064,
+      "retained_components": 0,
+      "retained_nodes": 0,
+      "retained_positive_starts": 0,
+      "reverse_edge_visits": 1032,
+      "reverse_visits": 7168
+    },
+    "sha256": "8e6825a8743493cd64fa3d3157b2cc5bb9307b5dd96f3117ce55f51017c736cc",
+    "independent_algorithm": "iterative Tarjan plus both proof trees and condensation order",
+    "self_negative_nodes": 0
+  },
+  "contexts": [],
+  "work": {
+    "digit_attempts": 0,
+    "prefix_steps": 917760,
+    "macro_offers_replayed": 0
+  },
+  "spot_value_reads": 14344,
+  "corruptions": [
+    {
+      "name": "anchor scalar",
+      "rejected": true
+    },
+    {
+      "name": "component partition",
+      "rejected": true
+    },
+    {
+      "name": "signed edge partner",
+      "rejected": true
+    }
+  ],
+  "corruptions_rejected": 3,
+  "interrupted": null,
+  "witness_record": null,
+  "array_integrity_bytes_hashed": 39845888,
+  "acquisition_scope": "Complete frozen histogram plus direct scalar spots; no second numeric array scan. Gate count is producer instrumentation.",
+  "results_sha256": "51394fbd71fe2ade6579df645bcfb2f8cd4e3b2b3b6f9dc47ed72b055f11b1ff",
+  "freeze_sha256": "8aaaecbc4ea332be9cd170cd349b0a191b15dfea4152090121f2d7c00893291c",
+  "source": {
+    "coupled-bellman-potentials/input.json": "5fa74655dff809f5e58eaa8f3c96969856bb07342d32743f5046f542ffc600c9",
+    "coupled-bellman-potentials/run/results.json": "3e86356a7a154f83bceccab94fd8966c1d0168b9131ee06b81b9392cbbf79d28",
+    "coupled-bellman-potentials/run/independent_results.json": "1ea9336f3f2d87322c4e2ebf92316e8ba52d1d9be64537f2c07da6d295514df0",
+    "coupled-bellman-gap-cover/run/result.json": "d963b318d27fa952fe0167951c0fb660820157aae2d6adc01d3eee2d35ee5786",
+    "coupled-sparse-closure-batch/run/results.json": "11d08206e6a20a4dd821f753a1045e36cd2cc2fe0bd437d413761151383267e9",
+    "coupled-sparse-closure-batch/run/independent_results.json": "51697bb1b732d57c7c480203121cabe33b9213b3b8b4c44cc999390c8673aeb3"
+  },
+  "seconds": 6.082006459124386
+}

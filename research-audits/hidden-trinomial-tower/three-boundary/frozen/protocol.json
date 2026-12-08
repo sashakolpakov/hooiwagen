@@ -1,0 +1,33 @@
+{
+  "created_utc": "2026-12-06T09:06:01.923638+00:00",
+  "source_sha256": "8dd5da57bf926221ea4d847bef548aca0d52678fd6e62f9046670e710daf2f4c",
+  "native_sha256": "894a23dd624135afb291f66cf2755398af2ee14c51dfde227efed844edd0252e",
+  "cases": [
+    [
+      16,
+      3,
+      1,
+      1
+    ],
+    [
+      32,
+      3,
+      -1,
+      5
+    ],
+    [
+      16,
+      510423550381407695195061911147652317194,
+      170141183460469231731687303715884105731,
+      3
+    ],
+    [
+      32,
+      510423550381407695195061911147652317194,
+      170141183460469231731687303715884105731,
+      7
+    ]
+  ],
+  "recognizer": "Use native definitions exactly except for changing the A<4B gate to A<3B. No change to H or rational lift. Every order 2m winding modulo sign, all rejects recorded, one exact operator expected per case. Integral sheared Gram and hidden lower scalar. 30s per case.",
+  "boundary": "Replication: n16, child D8=(1\u2212Y)S, energy 3+X+X^-1, a=1. Test all physical words ordinary norm\u00b2\u22644 and both parity conditions: spectral min>1 plus even q0 proves this covers full ball through6. Compare complete signed shell to independent PARI qfminim on (I\u2212S\u00b2)^T H (I\u2212S\u00b2). Report pure/mixed counts, degree16 mixed witness (X\u22121)(1+X\u00b2), full-shell size vs256, partner counts per pure even child root. No additional cases if disagreement."
+}

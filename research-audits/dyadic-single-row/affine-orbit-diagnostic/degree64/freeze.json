@@ -1,0 +1,24 @@
+{
+  "case": "degree64-canonical-half-class-product",
+  "seconds": 60,
+  "sha256": {
+    "research-audits/dyadic-single-row/affine-orbit-diagnostic/degree64/check.py": "7e4e053e364b0e3fd7736c4058c8561d0640840986e759a11bbd2b5a0e31b357",
+    "research-audits/dyadic-single-row/affine-orbit-diagnostic/degree64/PROTOCOL.md": "7c19bbb520c31b7d3ba2333381b791a137812f38bdcc5752618c3d9f70cb9679",
+    "research-audits/dyadic-single-row/affine-orbit-diagnostic/diagnose.py": "40bf763ff4833a4a10c842de218fe3a0586523cba085cfca02487d9e8defba78",
+    "research-audits/dyadic-single-row/affine-orbit-degree64/protocol.md": "7eb75f29619d0367962919416c2bb4631d4f6a3af867d4519e106859c7d01c63",
+    "research-audits/dyadic-single-row/affine-orbit-degree64/run.py": "42463c547d35300d69f2c259b0fe4bf29adf3dff8574f2e041dbf3f04b8e5a47",
+    "research-audits/dyadic-single-row/affine-orbit-degree64/frozen.json": "783905b7aa3588a4f70d4f9869e4efb01e064c18fa07cf4b3afb647e627a2c79",
+    "research-audits/dyadic-single-row/affine-orbit-degree64/results.json": "e4e2c7213d05ddc431f6a52e9fe126122bef99ba521db4e77c56804be3c9c3f6",
+    "research-audits/dyadic-single-row/affine-orbit-degree64/progress.jsonl": "bc32de7ca40fe4263f9280a1f96c3f761431924419dd19ceea10003a994b9b84",
+    "research-audits/dyadic-single-row/affine-orbit-degree64/public-receipt.json": "d263b27766dae384d529189c432af35701e0d37f326a05a7a8d159d1edc723a7",
+    "research-audits/dyadic-single-row/affine-orbit-degree64/comparison.json": "c4ef4bd30d271d98a24f1f5ae5179d3222c27cbd6d2869f7d568227c5a997c7c",
+    "research-audits/dyadic-single-row/no-descent-64/input.json": "42f92222a56516740eb934b800595a7bfe55ee1aa7667d6944385397490461c6",
+    "research-audits/dyadic-single-row/no-descent-64/manifest.json": "51a4a712a4c89b44f15f7281794fa25a73e90f2d03ae7b9a06de1ae68f36fbb3",
+    "research-audits/dyadic-single-row/no-descent-64/verification-only.json": "3197d3d5d5fd7fb892db058e28be24f0cbcbd4a3d6f44a2cdc5e79b5704b74a7",
+    "research-audits/dyadic-single-row/affine-orbit-pilot/run.py": "6413cd6561a871d8101385ec836daed2548311fd2a0fe4db8a6cb165a7296fdb",
+    "experiments/deterministic_gram_lll.py": "ddf551f285115e34928e7018e28c46d4b61bdc46565b707d2bf5d4d901ccd89f",
+    "experiments/exact_svp.py": "c5cee8d70aea7c9213aa4e5019510690b0d685c3c0ab2c9af0c2e1967b20890f",
+    "experiments/scalar_schur.py": "934c0f514803288574788061420cefe3ace44acb432cb20e2348973283513ac0",
+    "experiments/sunit_probe.py": "412f12444a3bc9c34c04fea50a6d5ea674d25b46a7dbecd733ade591a3f6b0f2"
+  }
+}

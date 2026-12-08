@@ -1,0 +1,172 @@
+{
+  "cases": [
+    {
+      "Q": 2,
+      "H": [
+        0,
+        0
+      ],
+      "minimum": 1,
+      "reference_nodes": 11,
+      "gp_nodes": 5
+    },
+    {
+      "Q": 2,
+      "H": [
+        1,
+        0
+      ],
+      "minimum": 2,
+      "reference_nodes": 25,
+      "gp_nodes": 5
+    },
+    {
+      "Q": 2,
+      "H": [
+        1,
+        1
+      ],
+      "minimum": 2,
+      "reference_nodes": 25,
+      "gp_nodes": 5
+    },
+    {
+      "Q": 2,
+      "H": [
+        2,
+        3
+      ],
+      "minimum": 2,
+      "reference_nodes": 64,
+      "gp_nodes": 5
+    },
+    {
+      "Q": 4,
+      "H": [
+        0,
+        0
+      ],
+      "minimum": 1,
+      "reference_nodes": 11,
+      "gp_nodes": 5
+    },
+    {
+      "Q": 4,
+      "H": [
+        1,
+        0
+      ],
+      "minimum": 2,
+      "reference_nodes": 11,
+      "gp_nodes": 5
+    },
+    {
+      "Q": 4,
+      "H": [
+        1,
+        1
+      ],
+      "minimum": 3,
+      "reference_nodes": 11,
+      "gp_nodes": 5
+    },
+    {
+      "Q": 4,
+      "H": [
+        2,
+        3
+      ],
+      "minimum": 4,
+      "reference_nodes": 31,
+      "gp_nodes": 5
+    },
+    {
+      "Q": 8,
+      "H": [
+        0,
+        0
+      ],
+      "minimum": 1,
+      "reference_nodes": 11,
+      "gp_nodes": 5
+    },
+    {
+      "Q": 8,
+      "H": [
+        1,
+        0
+      ],
+      "minimum": 2,
+      "reference_nodes": 11,
+      "gp_nodes": 5
+    },
+    {
+      "Q": 8,
+      "H": [
+        1,
+        1
+      ],
+      "minimum": 3,
+      "reference_nodes": 11,
+      "gp_nodes": 5
+    },
+    {
+      "Q": 8,
+      "H": [
+        2,
+        3
+      ],
+      "minimum": 6,
+      "reference_nodes": 25,
+      "gp_nodes": 5
+    },
+    {
+      "Q": 16,
+      "H": [
+        0,
+        0
+      ],
+      "minimum": 1,
+      "reference_nodes": 11,
+      "gp_nodes": 5
+    },
+    {
+      "Q": 16,
+      "H": [
+        1,
+        0
+      ],
+      "minimum": 2,
+      "reference_nodes": 11,
+      "gp_nodes": 5
+    },
+    {
+      "Q": 16,
+      "H": [
+        1,
+        1
+      ],
+      "minimum": 3,
+      "reference_nodes": 11,
+      "gp_nodes": 5
+    },
+    {
+      "Q": 16,
+      "H": [
+        2,
+        3
+      ],
+      "minimum": 14,
+      "reference_nodes": 11,
+      "gp_nodes": 5
+    }
+  ],
+  "comparison": "PASS",
+  "node_budget_checks": 48,
+  "forced_time_stop": "PASS",
+  "source_sha256": {
+    "V3_GP_PROTOCOL.md": "332f65fe222632a9b449868610888c802e78a9d7e871379335be235cef9286b6",
+    "gp_exact_search.py": "f3853ab62013f597b57abdb2264d215ea923bf625d4670aea91022150bd712cd",
+    "check_gp.py": "cdd4aa52682fe5df03255dd0513a2e897e9ea54eab035a2e7e37cef21bcaef4e"
+  }
+}

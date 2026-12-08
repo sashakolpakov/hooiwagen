@@ -1,0 +1,278 @@
+{
+  "backend_sha256": "7d76e37db2f1225d53487432f3455f11fd09598242f924c3a654ec36e3e9aa93",
+  "case_statuses": [
+    {
+      "complete": true,
+      "completed_contexts": 7,
+      "expected_contexts": 7,
+      "id": "integral_index1",
+      "index": 0,
+      "lower": "3",
+      "minimum_context": 2,
+      "physical": [
+        "-1",
+        "0",
+        "0",
+        "0"
+      ],
+      "status": "EXACT",
+      "upper": "3",
+      "word": [
+        -1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "complete": true,
+      "completed_contexts": 13,
+      "expected_contexts": 13,
+      "id": "gaussian_index5",
+      "index": 1,
+      "lower": "3",
+      "minimum_context": 17,
+      "physical": [
+        "3/5",
+        "4/5"
+      ],
+      "status": "EXACT",
+      "upper": "3",
+      "word": [
+        1,
+        0
+      ]
+    },
+    {
+      "complete": true,
+      "completed_contexts": 19,
+      "expected_contexts": 19,
+      "id": "quartic_index17",
+      "index": 2,
+      "lower": "3",
+      "minimum_context": 30,
+      "physical": [
+        "12/17",
+        "-10/17",
+        "-3/17",
+        "-6/17"
+      ],
+      "status": "EXACT",
+      "upper": "3",
+      "word": [
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "complete": true,
+      "completed_contexts": 25,
+      "expected_contexts": 25,
+      "id": "perturbed_nonprincipal_degree32",
+      "index": 3,
+      "lower": "8",
+      "minimum_context": 49,
+      "physical": [
+        "27/193",
+        "29/193",
+        "24/193",
+        "133/193",
+        "-43/193",
+        "11/193",
+        "69/193",
+        "-76/193",
+        "-3/193",
+        "104/193",
+        "-67/193",
+        "71/193",
+        "-81/193",
+        "106/193",
+        "-72/193",
+        "-13/193",
+        "-64/193",
+        "-33/193",
+        "-14/193",
+        "35/193",
+        "9/193",
+        "74/193",
+        "8/193",
+        "-20/193",
+        "50/193",
+        "-125/193",
+        "23/193",
+        "39/193",
+        "-1/193",
+        "99/193",
+        "-151/193",
+        "88/193"
+      ],
+      "status": "EXACT",
+      "upper": "8",
+      "word": [
+        -30,
+        -35,
+        -16,
+        -11,
+        -39,
+        -45,
+        -19,
+        -40,
+        -9,
+        -24,
+        -24,
+        -37,
+        -9,
+        -12,
+        -40,
+        -40,
+        -9,
+        -11,
+        -21,
+        -23,
+        -5,
+        -5,
+        -12,
+        -8,
+        -38,
+        -42,
+        -17,
+        -17,
+        -33,
+        -50,
+        -10,
+        -43
+      ]
+    }
+  ],
+  "inherited_records": {
+    "canonical_fixture": 0.013410415966063738,
+    "canonical_run": {
+      "cap_seconds": 220,
+      "returncode": 0,
+      "seconds": 1.948141915956512,
+      "status": "PASS",
+      "stderr": "",
+      "stdout": "",
+      "timed_out": false
+    },
+    "later_outer": {
+      "unary-index-four-orbit-products": 3.791010375134647,
+      "unary-trace-square-acquisition": 35.21082174987532,
+      "unary-trace-square-powers": 13.054707291070372
+    },
+    "original_children": [
+      {
+        "id": "saved-unary-1",
+        "source_case_seconds": 0.23362587508745492
+      },
+      {
+        "id": "saved-unary-4",
+        "source_case_seconds": 0.24236766691319644
+      },
+      {
+        "id": "saved-unary-5",
+        "source_case_seconds": 0.488659790949896
+      },
+      {
+        "id": "saved-unary-6",
+        "source_case_seconds": 1.7623587499838322
+      }
+    ]
+  },
+  "panel_sha256": "4e45d52e9e299119d4e8b376d7c17a054b6d7b122edf67becd29d141ac3c224a",
+  "preparation_sha256": "135ec0780430729767499d6f64b1deb6ef8b9ea0c0e0ee5502a9d9ac3269cb53",
+  "processes": [
+    {
+      "arguments": [
+        "/Users/sasha/.venvs/global/bin/python",
+        "-B",
+        "/Users/sasha/morerumor/research-audits/global-unconditional-audit-2026-12-06/unary-nearest-neighbor-transfer/stage_worker.py",
+        "prepare"
+      ],
+      "cap_seconds": 10,
+      "exit_code": 0,
+      "joined": true,
+      "launch_or_wait_error": null,
+      "logs_closed": true,
+      "seconds": 0.4235223748255521,
+      "stage": "prepare",
+      "status": "PASS",
+      "stderr": "prepare_stderr.log",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "prepare_stdout.log",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "timed_out": false
+    },
+    {
+      "arguments": [
+        "/usr/bin/clang++",
+        "-v",
+        "-std=c++17",
+        "-O2",
+        "/Users/sasha/morerumor/research-audits/global-unconditional-audit-2026-12-06/unary-nearest-neighbor-transfer/producer.cpp",
+        "-o",
+        "/Users/sasha/morerumor/research-audits/global-unconditional-audit-2026-12-06/unary-nearest-neighbor-transfer/run/producer"
+      ],
+      "cap_seconds": 15,
+      "exit_code": 0,
+      "joined": true,
+      "launch_or_wait_error": null,
+      "logs_closed": true,
+      "seconds": 2.029307167045772,
+      "stage": "compile",
+      "status": "PASS",
+      "stderr": "compile_stderr.log",
+      "stderr_sha256": "068fb9c6d6b598504dc33c0e992cb62e18c3247e265aa0a1b98ed883f8f8480c",
+      "stdout": "compile_stdout.log",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "timed_out": false
+    },
+    {
+      "arguments": [
+        "/Users/sasha/morerumor/research-audits/global-unconditional-audit-2026-12-06/unary-nearest-neighbor-transfer/run/producer",
+        "/Users/sasha/morerumor/research-audits/global-unconditional-audit-2026-12-06/unary-nearest-neighbor-transfer/run/parameters.txt",
+        "/Users/sasha/morerumor/research-audits/global-unconditional-audit-2026-12-06/unary-nearest-neighbor-transfer/run",
+        "4eb23ee46771e3f4310a84a27f22a90c037f041d2885d0f2fc2db22f22cbbb2c"
+      ],
+      "cap_seconds": 30,
+      "exit_code": 0,
+      "joined": true,
+      "launch_or_wait_error": null,
+      "logs_closed": true,
+      "seconds": 0.6049569160677493,
+      "stage": "producer",
+      "status": "PASS",
+      "stderr": "producer_stderr.log",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "producer_stdout.log",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "timed_out": false
+    },
+    {
+      "arguments": [
+        "/Users/sasha/.venvs/global/bin/python",
+        "-B",
+        "/Users/sasha/morerumor/research-audits/global-unconditional-audit-2026-12-06/unary-nearest-neighbor-transfer/stage_worker.py",
+        "readout"
+      ],
+      "cap_seconds": 5,
+      "exit_code": 0,
+      "joined": true,
+      "launch_or_wait_error": null,
+      "logs_closed": true,
+      "seconds": 0.6519340409431607,
+      "stage": "readout",
+      "status": "PASS",
+      "stderr": "readout_stderr.log",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "readout_stdout.log",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "timed_out": false
+    }
+  ],
+  "readout_sha256": "5f8a3beacd5eef3b3f3b95f37c11ad776f21dababf25865484e281fa5bde5f61",
+  "seconds": 3.716248541139066,
+  "status": "COMPLETE"
+}

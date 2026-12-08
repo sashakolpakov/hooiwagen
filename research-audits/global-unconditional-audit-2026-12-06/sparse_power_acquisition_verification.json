@@ -1,0 +1,95 @@
+{
+  "status": "PASS",
+  "seconds": 0.22860941593535244,
+  "source_sha256": "5571491378175053aae4ded855bf2be81b5f67efcca8709c50c72324b6483f1c",
+  "frozen_hash_counts": {
+    "weighted-content-catalog": 5,
+    "powered-mixture-acquisition": 2,
+    "arithmetic-rounded-products": 18,
+    "ball-moment-kernel-control": 8,
+    "mixed-tensor-ransac-acquisition": 29,
+    "mixed-tensor-pointwise-diagnostic": 4
+  },
+  "ast_files": 50,
+  "local_links": 162,
+  "weighted_queries": 306,
+  "weighted_residues": 7141,
+  "powered_passing_counts": [
+    0,
+    4
+  ],
+  "marked_rank_two_outcomes": [
+    {
+      "id": "regression-n4-q4",
+      "status": "UNKNOWN",
+      "energy": "6"
+    },
+    {
+      "id": "coupled-free-n8",
+      "status": "EXACT",
+      "energy": "2"
+    },
+    {
+      "id": "dense-graph-n8-q4",
+      "status": "UNKNOWN",
+      "energy": "6"
+    },
+    {
+      "id": "coupled-graph-n16-q8",
+      "status": "UNKNOWN",
+      "energy": "48"
+    },
+    {
+      "id": "finite-index-n8-p17",
+      "status": "EXACT",
+      "energy": "2"
+    },
+    {
+      "id": "finite-index-n16-p97",
+      "status": "EXACT",
+      "energy": "3"
+    },
+    {
+      "id": "nonfree-U193-plus-scaled-R",
+      "status": "UNKNOWN",
+      "energy": "3"
+    },
+    {
+      "id": "nonfree-U193-plus-U193",
+      "status": "UNKNOWN",
+      "energy": "3"
+    }
+  ],
+  "ball_power_ratios": [
+    {
+      "d": 1,
+      "ratio": "273/160",
+      "passes": false
+    },
+    {
+      "d": 2,
+      "ratio": "8019/20480",
+      "passes": true
+    },
+    {
+      "d": 4,
+      "ratio": "53811135/2399141888",
+      "passes": true
+    }
+  ],
+  "document_snapshots": {
+    "README.md": "8d596d011f149b57a52b0ef8f4c667105a217d8f77b905abad1f7aa660d13598",
+    "SOCRATIC_DISCUSSION.md": "fcd1a075a2a1fb9c4824f0f33c4f3b683378df7cf25f9fe2270b6413542abf16",
+    "USEFUL_TRICKS_LEDGER.md": "95c568e49c6319ec45d942c4aa43ce691088400201edeae94a0d4bc111c3d633",
+    "SPARSE_POWER_ACQUISITION_CONTINUATION.md": "6494a0dece37aaccec53740849774dcd87bda97a0d86e70937c2753743847c98",
+    "POWERED_CONVEX_COEFFICIENT_ACQUISITION.md": "33a280e20f84c1020e529d0edb3573cfd61fbd62255c806ddd0336e870181a3f",
+    "GLOBAL_SPHERE_AFFINE_POWER_ACQUISITION.md": "533a4546431502d3e0e2dc7da5164b4f2d17fc7a8aaf22b1c315584eb3c7c333",
+    "GLOBAL_BALL_NONHOLOMORPHIC_POWER_ACQUISITION.md": "22d0eb378ccd27f37a59028c05eb0a22586eeb87d69a29cf2202c3d2b56bdb16",
+    "HOLOMORPHIC_TENSOR_POWER_AMPLIFICATION.md": "1fedf9c846327f35cdb907f0025e404f0233b4357bc4261ff3b7f93d4789cde3",
+    "SPARSE_HIGH_MULTIPLICITY_TENSOR_PROCESSOR.md": "812c161262d02f944bd45b5564583b27ae0152103d90f13ca188d71fe43a6506",
+    "weighted-content-catalog/README.md": "dea4881bdb9b8ddcc09078172bdbd1d1d6937d72e310ef7dcd5c35f5ee2fbf5e",
+    "powered-mixture-acquisition/README.md": "e978df45b9d435f159a4bf701587600b6414ad3346c720ea33c3a48e4a7baadb",
+    "arithmetic-rounded-products/README.md": "c3448e9393ae9ab58b8ee20fff46a5f8c9e8fc8ff3d1b915d2b7f0a928f0deff",
+    "ball-moment-kernel-control/README.md": "0d89021736ef9c28151f8acb1e87c50948578eb422438d83080b494a889b0938"
+  }
+}

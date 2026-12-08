@@ -1,0 +1,29 @@
+{
+  "comparison_file_sha256": "5d168d350d2e98e6038e532d42e4a80ef6e13aafaf8dcaf1f514b12b9809ba12",
+  "cases": {
+    "original": {
+      "all_nontiming_solver_fields_match": true,
+      "gram_digest_matches": true,
+      "action_digest_matches": true,
+      "exit_matched": true
+    },
+    "20261206512401": {
+      "all_nontiming_solver_fields_match": true,
+      "gram_digest_matches": true,
+      "action_digest_matches": true,
+      "exit_matched": true
+    },
+    "20261206512402": {
+      "all_nontiming_solver_fields_match": true,
+      "gram_digest_matches": true,
+      "action_digest_matches": true,
+      "exit_matched": true
+    },
+    "20261206512403": {
+      "all_nontiming_solver_fields_match": true,
+      "gram_digest_matches": true,
+      "action_digest_matches": true,
+      "exit_matched": true
+    }
+  }
+}

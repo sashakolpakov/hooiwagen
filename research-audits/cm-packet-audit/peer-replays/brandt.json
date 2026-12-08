@@ -1,0 +1,22 @@
+{
+  "command": [
+    "python3",
+    "-B",
+    "experiments/dyadic_brandt_paths.py"
+  ],
+  "cwd": "/Users/sasha/morerumor",
+  "source_sha256": "32b1d5defb0f76037beca112404835fea32a4a9a9612b7f82fd81056d060dfdb",
+  "timeout_seconds": 60,
+  "bytes_per_output_stream": 65536,
+  "expected_result_lines": 3,
+  "exit_code": 0,
+  "timeout": false,
+  "elapsed_seconds": 1.700263,
+  "stdout_bytes": 447,
+  "stderr_bytes": 0,
+  "stdout_sha256": "3c0c296926b2e88e86ae6654adfc2836564591cb28bf40e30e02ea9d02d81dc5",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "stdout_rows": 3,
+  "source_sha256_after": "32b1d5defb0f76037beca112404835fea32a4a9a9612b7f82fd81056d060dfdb",
+  "all_rows_emitted_no_error": true
+}

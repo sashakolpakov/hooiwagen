@@ -1,0 +1,20 @@
+{
+  "all_frozen_hashes_verified": true,
+  "all_non_time_outputs_match": true,
+  "cases": [
+    {
+      "p": 3,
+      "neighbors": 10,
+      "nodes": 3309,
+      "sum_N1": 180,
+      "seconds": 0.08122
+    },
+    {
+      "p": 11,
+      "neighbors": 122,
+      "nodes": 318571,
+      "sum_N1": 2196,
+      "seconds": 2.88299
+    }
+  ]
+}

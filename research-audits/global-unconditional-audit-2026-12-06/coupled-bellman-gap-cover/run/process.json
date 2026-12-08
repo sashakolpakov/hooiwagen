@@ -1,0 +1,8 @@
+{
+  "returncode": 0,
+  "seconds": 1.1756823749747127,
+  "status": "PASS",
+  "stderr": "",
+  "stdout": "{\"status\": \"PASS\", \"L\": 30, \"combined_lower_bound\": 30, \"incumbent\": 45, \"threshold_excluded\": false, \"seconds\": 1.122073750011623}\n",
+  "timed_out": false
+}

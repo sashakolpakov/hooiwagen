@@ -1,0 +1,16 @@
+mixed quartic: n=4 Q=4 cap=6 image_gcd=(2, 0) kernel_gcd(x,y,all)=((2, 0), (2, 0), (2, 0))
+  multiplier_Zi=(2, 0) multiplier_Qi=('2', '0'); Gaussian residues checked twice=16
+  determinant candidates/image/affordable=761/761/25; priced x=10921
+  grades={0: 1, 6: 32}; minimum=6; signed minima=32; signed-pair SHA256=958858608f5f2e041cd857e70b7e291f0202eeec92ed1d2085caf8bed4e0d422
+  affordable determinants (coordinates, number of lifts): [((-4, -2, 0, 0), 1), ((-4, 2, 0, 0), 1), ((-2, 0, 0, -4), 1), ((-2, 0, 0, 0), 2), ((-2, 0, 0, 4), 1), ((0, -4, -2, 0), 1), ((0, -4, 2, 0), 1), ((0, -2, 0, 0), 2), ((0, 0, -4, -2), 1), ((0, 0, -4, 2), 1), ((0, 0, -2, 0), 2), ((0, 0, 0, -2), 2), ((0, 0, 0, 0), 1), ((0, 0, 0, 2), 2), ((0, 0, 2, 0), 2), ((0, 0, 4, -2), 1), ((0, 0, 4, 2), 1), ((0, 2, 0, 0), 2), ((0, 4, -2, 0), 1), ((0, 4, 2, 0), 1), ((2, 0, 0, -4), 1), ((2, 0, 0, 0), 2), ((2, 0, 0, 4), 1), ((4, -2, 0, 0), 1), ((4, 2, 0, 0), 1)]
+common factor: n=2 Q=8 cap=12 image_gcd=(6, 0) kernel_gcd(x,y,all)=((4, 4), (4, 4), (4, 4))
+  multiplier_Zi=(4, 0) multiplier_Qi=('4/3', '0'); Gaussian residues checked twice=64
+  determinant candidates/image/affordable=69/69/13; priced x=77
+  grades={0: 1, 6: 4, 12: 8}; minimum=6; signed minima=4; signed-pair SHA256=8be8067fc74f1ee0364d0752f6de70f0424f6b3e7b55dce98e729d7f48dd3495
+  affordable determinants (coordinates, number of lifts): [((-18, 6), 1), ((-12, -6), 1), ((-6, -18), 1), ((-6, -6), 1), ((-6, 6), 1), ((-6, 12), 1), ((0, 0), 1), ((6, -12), 1), ((6, -6), 1), ((6, 6), 1), ((6, 18), 1), ((12, 6), 1), ((18, -6), 1)]
+graph generator: n=4 Q=4 cap=2 image_gcd=(4, 4) kernel_gcd(x,y,all)=((1, 0), (1, 0), (1, 0))
+  multiplier_Zi=(1, 0) multiplier_Qi=('1/2', '-1/2'); Gaussian residues checked twice=16
+  determinant candidates/image/affordable=1/1/1; priced x=33
+  grades={0: 1, 2: 8}; minimum=2; signed minima=8; signed-pair SHA256=8601f945dc96f3ae982658745cf63f56cf76e79614f38a1d2385b21ecd191e98
+  affordable determinants (coordinates, number of lifts): [((0, 0, 0, 0), 9)]
+PASS: complete signed sets in every affordable fiber agree with direct enumeration.

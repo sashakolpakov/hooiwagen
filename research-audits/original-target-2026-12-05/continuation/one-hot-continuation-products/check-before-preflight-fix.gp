@@ -1,0 +1,69 @@
+verify(a,msg)=if(!a,error(msg));
+rat(x)=[numerator(x),denominator(x)];
+shiftmat(n)=matconcat([matid(n)[,2..n],-matid(n)[,1]]);
+prep(Q)={my(U=qflllgram(Q));verify(abs(matdet(U))==1 && qfsign(Q)==[matsize(Q)[1],0],"positive reduced lattice");[Q,U,U^-1,qfgaussred(U~*Q*U)]};
+visit(k,slack)={
+  nodes++;if(!k,listput(points,trans*digs);return());
+  my(off=-center[k]+sum(j=k+1,#digs,tri[k,j]*(digs[j]-center[j])),den=denominator(off));
+  my(rad=sqrtint(floor(slack*den^2/tri[k,k])),lo=ceil((-rad-numerator(off))/den),hi=floor((rad-numerator(off))/den));
+  if(lo>hi,empties++);
+  for(z=lo,hi,digs[k]=z;visit(k-1,slack-tri[k,k]*(z+off)^2));
+};
+ell(P,c,T)={
+  calls++;trans=P[2];tri=P[4];center=P[3]*c;digs=vector(#c)~;points=List();visit(#c,T);
+  leafct+=#points;Vec(points);
+};
+cost(Q,x,c)=(x-c)~*Q*(x-c);
+svp(P)={
+  my(d=#P[1],c=vector(d)~,T=vecmin(vector(d,j,P[2][,j]~*P[1]*P[2][,j])));
+  my(v=select(z->z!=c,ell(P,c,T)),idx,price=vecmin(apply(z->z~*P[1]*z,v),&idx));[price,v[idx]];
+};
+nearest(P,c)={
+  ncvp++;my(d=#c,t=P[3]*c,b=vector(d)~,H=P[4]);
+  forstep(k=d,1,-1,b[k]=floor(t[k]-sum(j=k+1,d,H[k,j]*(b[j]-t[j]))+1/2));
+  my(v=ell(P,c,cost(P[1],P[2]*b,c)),idx,q=vecmin(apply(z->cost(P[1],z,c),v),&idx));
+  [q,v[idx]];
+};
+pack(x,u,a,dual)=if(dual,concat(u+a~*x,x),concat(x,u-a*x));
+orbit(z,J)=matrix(#z,#J/2,i,j,(J^(j-1)*z)[i]);
+side(QG,QA,QW,F,a,dual)={
+  nodes=0;empties=0;leafct=0;calls=0;ncvp=0;
+  my(n=#QA,N=2*n,c=vector(n)~,P=prep(QA),W=prep(QW),J=matdiagonalblock([shiftmat(n),shiftmat(n)]));
+  my(E=if(dual,matconcat([a~,matid(n);matid(n),0*matid(n)]),matconcat([matid(n),0*matid(n);-a,matid(n)])));
+  verify(E~*QG*E==matconcat([QA,-QA*F;-F~*QA,QW+F~*QA*F]),"exact block completion");
+  my(k0=svp(P),kappa=k0[1],sw=svp(W),c0=nearest(P,F*sw[2]),outside=sw[1]+c0[1],u0=sw[2],x0=c0[2]);
+  my(tested=0,boundout=outside,us=ell(W,c,boundout));
+  for(j=1,#us,my(u=us[j]);if(u==c,next());
+    my(v=nearest(P,F*u),price=u~*QW*u+v[1]);tested++;
+    if(price<outside,outside=price;u0=u;x0=v[2]));
+  my(kernelword=pack(k0[2],c,a,dual),outsideword=pack(x0,u0,a,dual));
+  verify(kernelword~*QG*kernelword==kappa && outsideword~*QG*outsideword==outside,"quotient witnesses");
+  my(values,selected,fullct=0);
+  if(kappa<=outside,
+    selected=matconcat([orbit(kernelword,J),orbit(outsideword,J)]);
+    values=vector(N,j,if(j<=n,kappa,outside));
+  ,
+    my(col=List(),proj=ell(W,c,kappa));
+    for(j=1,#proj,my(u=proj[j],left=kappa-u~*QW*u);
+      my(fiber=ell(P,F*u,left));for(i=1,#fiber,listput(col,pack(fiber[i],u,a,dual))));
+    fullct=#col;
+    my(w=select(z->z!=0*z,Vec(col)),keys=vecsort(vector(#w,j,[w[j]~*QG*w[j],j])),grades=List());
+    selected=matrix(N,0);
+    for(j=1,#keys,my(new=matconcat([selected,w[keys[j][2]]]));if(matrank(new)>#grades,selected=new;listput(grades,keys[j][1]));if(#grades==N,break));
+    values=Vec(grades);
+  );
+  verify(matrank(selected)==N && #values==N,"full witness rank");
+  for(j=1,N,verify(selected[,j]~*QG*selected[,j]==values[j],"witness energy"));
+  [apply(rat,values),rat(kappa),rat(outside),tested,ncvp,calls,nodes,empties,leafct,fullct,vector(N,j,Vec(selected[,j]))];
+};
+run(n,d,t)={
+  my(id=matid(n),J=shiftmat(n),I2=matid(2*n),a=if(n==2,id,-2*id+J));
+  my(w=if(n==2,2^96*id,((2*id+J+J~)/3)^(16*d)),M=id+a*a~,h=id+t*w*M,arow=matconcat([a,id]));
+  my(G=I2+t*arow~*w*arow,bc=0);
+  for(i=1,2*n,for(j=1,2*n,bc=max(bc,max(logint(max(1,abs(numerator(G[i,j]))),2),logint(denominator(G[i,j]),2))+1)));
+  my(pr=side(G,M,t*w+M^-1,M^-1*a~,a,0));
+  my(du=side(G^-1,M*h^-1,M^-1,-M^-1*a,a,1));
+  my(p=pr[1][2*n],q=du[1][2*n],prod=p[1]/p[2]*q[1]/q[2]);
+  if(n==2,my(v=1+2^96*t);verify(prod==v^2/(2*v-1),"Gaussian binary-form endpoint formula"));
+  print([bc,rat(prod),pr,du]);
+};

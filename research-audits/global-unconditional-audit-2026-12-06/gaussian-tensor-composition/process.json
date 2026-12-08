@@ -1,0 +1,8 @@
+{
+  "cap_seconds": 30,
+  "includes_all_new_work_and_startup": true,
+  "reruns_archived_searches": false,
+  "returncode": 1,
+  "status": "FAIL",
+  "wall_seconds": 0.3429397919680923
+}

@@ -1,0 +1,10 @@
+{
+  "documents": 26,
+  "frozen_source_hashes": 36,
+  "local_file_links": 134,
+  "norm_orbit_prototype_not_frozen": true,
+  "python_syntax_checks": 20,
+  "reruns_any_benchmark": false,
+  "status": "PASS",
+  "wall_seconds": 0.046217374969273806
+}

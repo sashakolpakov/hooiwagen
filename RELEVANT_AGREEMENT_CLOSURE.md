@@ -38,6 +38,47 @@ There is an input-only preparation guaranteeing \(K=D^{O_s(1)}\) for **every** m
 
 This preparation uses one quasipolynomial zero-error fixed-rank approximation with a reported failure outcome and polynomial exact arithmetic. The gate-count guarantee is for the finite relevant lists returned by each child. If arbitrary vectors of a two-parent span are allowed for free, ordinary summation of a lattice-basis expression already gives a linear operation count. The sublattice and its centered representatives need only have good additive geometry. Each pair is subsequently priced in an actual original child containing it. The degree-16 replay constructs the starting pool before computing the minimum. All 64 minimizing vectors admit the claimed representations both in an HNF basis and after a 150-bit integral shear of that basis. [Exact starting-pool replay](experiments/relevant_pair_budget.gp)
 
+## Keeping the dependence on module rank explicit
+
+Write \(r\) for the module rank and \(D=rn\). In the preparation above,
+the retained primal frame has maximum length
+\(T\le(16D)^r\sqrt\mu\), the auxiliary sublattice scale is
+\(C=4d^2T\), and \(d\le D\). The determinant estimate gives
+\(\log(2N)=O(rD\log(2D))\), so the number of centered binary
+representatives, and the quotient-expression length bound, obey
+
+\[
+ m_0=O(rD^2\log(2D)),\qquad
+ N_0=O(rD^2\log(2D)).
+\]
+
+The displayed energy estimate \((35m_0d+20d)C^2\) therefore gives
+
+\[
+ K\le O(rD^7\log(2D))\,(16D)^{2r}.
+\]
+
+There are at most \(K^2/2\) existential pair queries. If one gate must
+name only one output, the relevant list in a child of dimension at most
+\(12r\) costs an additional \(2^{O(r)}\) gates. Consequently a safe
+uniform bound for a successful relevant-word derivation is
+
+\[
+ 2^{O(r)}(16D)^{4r}D^{O(1)}=D^{O(r+1)}.                    \tag{R}
+\]
+
+The factor \(16^{4r}\) is retained rather than absorbed into a
+rank-independent polynomial in \(D\). For growing \(r\), the sharper
+notation \(D^{4r+O(1)}\) does not follow just by dropping that factor.
+
+At polylogarithmic module rank, (R) is a quasipolynomial *number of
+gates*. Exhaustively guessing those gates still does not give
+quasipolynomial total time. The
+[explicit endpoint bounds](AGREEMENT_DERIVATIONS.md#explicit-dependence-on-the-module-rank)
+instead give quasipolynomial processing for polylogarithmic operation
+count or history-wide span, with their own input-menu costs charged.
+No such uniform compression of (R) is proved here.
+
 ## Exponentially many relevant vectors below twice the native minimum
 
 The obstruction to computing a whole relevant pool occurs already for rank-one split-prime ideals with the original coefficient norm. Put \(2^{n/4}\le p<2^{n/4+1}\), \(p=1\bmod 2n\), and \(P=(p,X-\omega)\) as usual. For almost all such primes as dyadic \(n\) grows, every choice of \(\omega\) has at least

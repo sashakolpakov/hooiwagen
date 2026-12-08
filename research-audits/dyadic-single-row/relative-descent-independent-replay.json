@@ -1,0 +1,56 @@
+{
+  "prefrozen_protocol": {
+    "hashes_before": {
+      "experiments/relative_denominator_descent.gp": "6320afa0891a6e856c475ac19786051ead37007b728c39abf4cb78fee16d299c",
+      "experiments/relative_denominator_descent.out": "b9c9a1821d06d02e4592ace950c77bd1a214e0ca959c621766dd17457cbdf5d7",
+      "experiments/relative_denominator_descent.md": "fcf9cc93c9a801b957ed5442d920fb5a119c26057b325b9f88f98e8d7bd3f1b4"
+    },
+    "source": "experiments/relative_denominator_descent.gp",
+    "expected": "experiments/relative_denominator_descent.out",
+    "command": [
+      "/opt/homebrew/bin/gp",
+      "-q",
+      "-f",
+      "-s",
+      "256000000",
+      "relative_denominator_descent.gp"
+    ],
+    "wall_limit_seconds": 60,
+    "scope": "One isolated re-execution of all three archived cases and the decline control. Compare every stdout byte; preserve failures, truncation and timeout. No further fixtures."
+  },
+  "prefrozen_protocol_sha256": "89eb85501fbd3bc2a05a95aae1ddb327b5e8662bc54c873652d55bf89bfd50fe",
+  "elapsed_seconds": 10.605353,
+  "exit_code": 0,
+  "timed_out": false,
+  "stderr": "",
+  "stdout": "n=16 m=2 r=2 p=2 omega=1 contraction_index=2 quotient=2 W=log2(2) c=1 delta=1\n  base_mu=2 base_ties=24 ambient_mu=2 signed_ties=192 outsider_q0_min=8 minimizing_nonzero_cosets=1\n  outsider_energy_lower=8 example_outsider_energy=8\nn=32 m=2 r=2 p=2 omega=1 contraction_index=2 quotient=2 W=log2(2) c=1 delta=1/2\n  base_mu=8 base_ties=24 ambient_mu=8 signed_ties=384 outsider_q0_min=16 minimizing_nonzero_cosets=1\n  outsider_energy_lower=32 example_outsider_energy=94\nn=256 m=2 r=2 p=7681 omega=7146 contraction_index=2 quotient=7681 W=log2(7681) c=1 delta=1\n  base_mu=2 base_ties=24 ambient_mu=2 signed_ties=3072 outsider_q0_min=297920/7681 minimizing_nonzero_cosets=512\n  outsider_energy_lower=297920/7681 example_outsider_energy=1307058/7681\nL=R,n=16,H=3+X+X^-1: W=c=0, q(x)=8, beta(x)=18, delta<=4/9; decline\n",
+  "replay_stdout_sha256": "b9c9a1821d06d02e4592ace950c77bd1a214e0ca959c621766dd17457cbdf5d7",
+  "matches_archived_stdout_byte_for_byte": true,
+  "hashes_after": {
+    "experiments/relative_denominator_descent.gp": "6320afa0891a6e856c475ac19786051ead37007b728c39abf4cb78fee16d299c",
+    "experiments/relative_denominator_descent.out": "b9c9a1821d06d02e4592ace950c77bd1a214e0ca959c621766dd17457cbdf5d7",
+    "experiments/relative_denominator_descent.md": "fcf9cc93c9a801b957ed5442d920fb5a119c26057b325b9f88f98e8d7bd3f1b4"
+  },
+  "source_audit": {
+    "input_construction": "The planted D4 basis generates the fixture HNF. The subsequent contraction uses the full fractional HNF and prescribed base coordinate positions, computes the integral kernel of the off-base coordinates and HNFs the restriction. The planted basis is then an equality check. This is a supplied physical chart.",
+    "quotient": "The recomputed contraction is extended to the full degree. Its index is an integer determinant; the planted outsider generator then verifies the modulus action and annihilator.",
+    "metrics": "Degrees 16 and 256 use coefficient length. Degree 32 uses the Hermitian metric 4I plus the two-lane coupling X+X^-1. Every eigenvalue exceeds 2, so the outsider H-energy is strictly greater than twice its least coefficient energy; only an upper and lower bound for that outsider H-minimum is reported.",
+    "shell_coverage": "Every core block has even coefficient energy, a nonzero block costs at least two, and the program prices all 24 D4 roots in every block. Above the window, it uses the spectral/lower bound. The split case enumerates each nonzero coset by centering all 256 coordinates, with identical corrections in the two lanes ensuring attainability.",
+    "decline": "The degree-16 six-term witness gives actual H-energy 8 and relative average energy 18, proving the admissible delta at most 4/9; this is an explicit declined control.",
+    "limitations": "No black-box arbitrary coordinate descent, quantum computation, or direct full 512-dimensional SVP enumeration. Enumeration node counts and per-case wall times are not emitted by the archived GP program."
+  },
+  "source_files_unchanged": true,
+  "enumerated_work": {
+    "coefficient_or_mixed_cases": 3,
+    "declines": 1,
+    "base_root_box_points_per_case": 81,
+    "base_root_choices_per_case": 24,
+    "ambient_root_images": [
+      192,
+      384,
+      3072
+    ],
+    "split_nonzero_cosets": 7680,
+    "split_centered_coordinate_residues": 1966080
+  }
+}

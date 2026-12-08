@@ -1,0 +1,67 @@
+{
+  "scope": "Independent re-execution of existing deterministic degree-32 control. No new input or quantum computation.",
+  "source_hashes_before": {
+    "research-audits/dyadic-single-row/check_covariance_gap.py": "1ca19b258465fb1883a4fc5ba096c294c0b6f58718d044e92f7482172559b33b",
+    "research-audits/dyadic-single-row/check_covariance_shell.gp": "6fb87b39d72e9bce75fae8fc6ebe89ea2c49b4334b56b132ff4b2fcb36f3e465",
+    "experiments/exact_gram_ball.gp": "57cd8c0eb22b8aa27d2d61faef7c77e505fda2c93a9a7ee69da61d50e43dedc3",
+    "research-audits/dyadic-single-row/HERMITIAN_COVARIANCE_GAP.md": "07ad4d4de5c65836de59e0d0a8983f509b81ce44c4563dd6e7264f232f0d3cfe"
+  },
+  "observations": {
+    "arithmetic": {
+      "command": [
+        "/Users/sasha/.venvs/global/bin/python3",
+        "-B",
+        "research-audits/dyadic-single-row/check_covariance_gap.py"
+      ],
+      "wall_limit_seconds": 30,
+      "elapsed_seconds": 0.067802,
+      "timed_out": false,
+      "exit_code": 0,
+      "stdout": "n=32 p=193 root mod p^2=13797 reciprocal=23121\na=67108864 Q=79228162514264337593543950336 distinct CRT sites=32\nrank-one locally realized tensor trace=167754580422503634974\ncertified graph minimum interval=[503263267609946073219, 503263745668778423058]\ntensor trace below 2Q; check row denominator=37249; all 32 free-tensor Hermitian-square divisibility tests pass\n",
+      "stderr": "",
+      "stdout_matches_all_expected_lines": true,
+      "work": {
+        "hensel_root_candidates": 193,
+        "verified_split_evaluation_sites": 32,
+        "fixed_ring_coefficient_tests_per_polynomial": 32,
+        "physical_witnesses_checked": 1
+      }
+    },
+    "shell": {
+      "command": [
+        "/opt/homebrew/bin/gp",
+        "-q",
+        "-f",
+        "-s",
+        "128000000",
+        "research-audits/dyadic-single-row/check_covariance_shell.gp"
+      ],
+      "wall_limit_seconds": 60,
+      "elapsed_seconds": 35.365614,
+      "timed_out": false,
+      "exit_code": 0,
+      "stdout": "source signed shortest words=1024 compiled graph minimum=503263723625127475422 signed ties=64\n",
+      "stderr": "",
+      "stdout_matches_expected_line": true,
+      "work": {
+        "source_dimension": 32,
+        "squared_cap": 3,
+        "source_closed_ball_including_zero": 1025,
+        "nonzero_vectors_repriced": 1024,
+        "ties": 64,
+        "enumeration_nodes": "not reported"
+      }
+    }
+  },
+  "source_hashes_after": {
+    "research-audits/dyadic-single-row/check_covariance_gap.py": "1ca19b258465fb1883a4fc5ba096c294c0b6f58718d044e92f7482172559b33b",
+    "research-audits/dyadic-single-row/check_covariance_shell.gp": "6fb87b39d72e9bce75fae8fc6ebe89ea2c49b4334b56b132ff4b2fcb36f3e465",
+    "experiments/exact_gram_ball.gp": "57cd8c0eb22b8aa27d2d61faef7c77e505fda2c93a9a7ee69da61d50e43dedc3",
+    "research-audits/dyadic-single-row/HERMITIAN_COVARIANCE_GAP.md": "07ad4d4de5c65836de59e0d0a8983f509b81ce44c4563dd6e7264f232f0d3cfe"
+  },
+  "interpretation": [
+    "Python verifies arithmetic, CRT and an interval using the prior source minimum three.",
+    "GP enumerates a signed closed source ball by exact rational triangular recursion, then prices each nonzero word. Global graph optimality also uses the compiler inequalities for omitted and off-line words.",
+    "Local factorization at every prime is an analytic argument and is not an exhaustive numerical local test."
+  ]
+}

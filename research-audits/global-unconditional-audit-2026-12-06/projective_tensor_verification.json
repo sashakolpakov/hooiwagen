@@ -1,0 +1,79 @@
+{
+  "documents": {
+    "count": 24,
+    "local_links": 269,
+    "sha256_at_check": {
+      "ALL_PRECISION_TRACE_PRODUCT_VALUE_MODULES.md": "539833ff986fbf8207ddc1e5ec684b947dd907baf1f01c326e46306b213bdd42",
+      "BINARY_HOMOGENEOUS_POLYNOMIAL_VALUE_DIVISORS.md": "245bee71a65097bf026f1728e9c6d33c5a48362931f1b72e7686c77f58b380a9",
+      "BINARY_POLYNOMIAL_VALUE_DIVISOR_INDEPENDENT_AUDIT.md": "e01972dfb6f3e8d485285895bbab51e0cbf3e7ff8df48981bddd232433233aa8",
+      "BINARY_PRODUCT_DIVISOR_INDEPENDENT_AUDIT.md": "d828dae73bfa0d7dd8a5dcc7a00307e24075de62c26c285d2e79f043e0907ad9",
+      "CONVEX_BINARY_PRODUCT_WEIGHT_ACQUISITION.md": "336c58851d27f2ec8f15be885d39b3381a5ad32e6fefceb65a7dbd7f698668a3",
+      "CONVEX_BINARY_PRODUCT_WEIGHT_INDEPENDENT_AUDIT.md": "ff6318c22d876a3bdd5d0e69759824eb3f71849360bb7372961dbf72f2cfed92",
+      "CONVEX_BINARY_WEIGHT_INDEPENDENT_AUDIT.md": "0326bf2d635da0c385216619538f375f60e3f57d7cedef7b0c64756f6d110508",
+      "GLOBAL_BINARY_PRODUCT_VALUE_DIVISORS.md": "dff5281f825f819a33af4a6d17d7e144611d9ccb2f219b995b84e309c28c4a50",
+      "GLOBAL_LOW_INDEX_NORM_JET_SATURATION.md": "fae8ac86d8f9aefe4788954c069dde86d857e86f7715947a7546e16a02377fec",
+      "GLOBAL_LOW_INDEX_NORM_JET_SATURATION_AUDIT.md": "4918b49fad27ac25f1c5dccbf03d88e4626f9ee5eefd5b56581427a424168aa0",
+      "HIGHER_PRECISION_NORM_JET_INDEPENDENT_AUDIT.md": "a264f58c498bcf696570244c8a1db0bccf3f9b370b1eb70f4f3098df1cb8c329",
+      "HIGHER_PRECISION_POLYNOMIAL_NORM_JETS.md": "5b2128834ccbc00eb45c35d831615a631ff9884e42a25f04dca91ede9bf64305",
+      "HIGH_PRECISION_AND_GLOBAL_JET_CONTINUATION.md": "29644be7e01b69bf602a435b999d596d0f7e75242f29448eaf6ed5a66de96c52",
+      "PROJECTIVE_TRIE_PRODUCT_VALUE_DIVISORS.md": "7440afb07e57c141cc52755fae276638363b9d239f108a5b75db4e297f278732",
+      "README.md": "c8a9b15bbfa68d5001e35b903cd7911ac0c8f4063559c772f6378805a66e9643",
+      "RESIDUE_COVER_TENSOR_EFFICIENCY.md": "ed262942080455804e1a8c2711f1d30bc4d7ee09491b4ff4e6e5b9b29a9faa60",
+      "SOCRATIC_DISCUSSION.md": "0353653e8586524a9db49eec690ff3546aeaf98227a70bc183960206a39bedd0",
+      "SPARSE_PROJECTIVE_TENSOR_CONTINUATION.md": "735b40a5d7f84dc9a99f4222694fa0d8f2bd7259e0efe356a024b6d7bbafed52",
+      "UNIFORM_GAUSSIAN_BINARY_TENSOR_COVER.md": "65e4d0f4e54fe62eb06c41aa971b69bb894a40fcd397eac9c540c967064ef25e",
+      "USEFUL_TRICKS_LEDGER.md": "56c446b4afd70a1edbb9dfcfda035750d8f2d30decb803a99ebe7114edecf6d0",
+      "joint-divisor-geometry-compiler/INDEPENDENT_REVIEW.md": "55578dd1b66defe8f125c614b23610406a77920865f354946dba3e29c94b97f4",
+      "joint-divisor-geometry-compiler/README.md": "03c2058aaddf5a50e4d1bbcb2ed7913149b5f1fdfd68cfd62f4e593a3cabb1cf",
+      "ramified-projective-value-catalog/INDEPENDENT_REVIEW.md": "23e509e33a5bc44c4fef2c9b75312ba2c24b2f97d4c4c8b6771a8046d77f8f58",
+      "ramified-projective-value-catalog/README.md": "e539917ebe43630483472032524902d4d8af7c61fcb9d2c9e3aba94c531cdae2"
+    }
+  },
+  "experiments": {
+    "joint-divisor-geometry-compiler": {
+      "case_bindings": 4,
+      "direct_Gram_words": 4,
+      "freeze_sha256": "78a546ded7252727a81f8917d59cb7a4efb3e6470b3a50028658bcd495b9268a",
+      "frozen_hashes": 13,
+      "independent_sha256": "9585fffc5561e6303a8e40f38a493f69d738658ed6d2d013bb8fd401193318a1",
+      "inventories": {
+        "final_inventory.json": {
+          "bytes": 505671,
+          "entries": 16
+        },
+        "initial_inventory.json": {
+          "bytes": 500892,
+          "entries": 10
+        }
+      },
+      "outer_seconds": 1.1542091669980437,
+      "results_sha256": "c1fbc1d91a7a05c50592919484bff0f80ceafa8eab8885149b8a707e6ae462d7",
+      "saved_weight_queries": 0,
+      "source_asts": 10
+    },
+    "ramified-projective-value-catalog": {
+      "case_bindings": 10,
+      "direct_Gram_words": 0,
+      "freeze_sha256": "b2888bde3d333e9feda9a302f416f887250c8e92c2b09ea5038055e3e0c458f2",
+      "frozen_hashes": 12,
+      "independent_sha256": "ad365899ace390922e299daf2273d7bdddcb90f30f631399a00f4426e27e6f9a",
+      "inventories": {
+        "final_inventory.json": {
+          "bytes": 2142250,
+          "entries": 22
+        },
+        "initial_inventory.json": {
+          "bytes": 2120677,
+          "entries": 16
+        }
+      },
+      "outer_seconds": 3.1308812079951167,
+      "results_sha256": "b8889947c565f2dc247f518c72d452556de9a42e46c7e04853fe438ff3fcedc6",
+      "saved_weight_queries": 40,
+      "source_asts": 9
+    }
+  },
+  "scope": "Read-only hashes, syntax, saved bindings, four original Gram energies, forty saved dot-product minima and local document links. No solver, checker, field arithmetic or oracle replay.",
+  "seconds": 0.05900283297523856,
+  "status": "PASS"
+}

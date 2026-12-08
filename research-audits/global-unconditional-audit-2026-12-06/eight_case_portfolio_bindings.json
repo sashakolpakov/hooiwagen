@@ -1,0 +1,1447 @@
+{
+  "alternate_case5_certificates": [
+    {
+      "aggregate_results": {
+        "bytes": 5578056,
+        "path": "arithmetic-rounded-products/run/results.json",
+        "sha256": "aab0f01a738c9ebf7cf2cbc7be13f13118063689dfa5d5ddbef2ff3fdf02e0d3"
+      },
+      "case_process": {
+        "bytes": 104,
+        "path": "arithmetic-rounded-products/run/case_5_process.json",
+        "sha256": "cf6ef65962004546a39b820b36f17df36ce6009758567d8527f5904ec3498c13"
+      },
+      "certificate": {
+        "bytes": 97982,
+        "path": "arithmetic-rounded-products/run/case_5.json",
+        "sha256": "70921453c72062ff2448e9e0a51a32426f7fa69b402f5ffb81e2a06b1a0a3015"
+      },
+      "certificate_status": "EXACT",
+      "freeze": {
+        "bytes": 1550,
+        "path": "arithmetic-rounded-products/freeze.json",
+        "sha256": "6c8ff7e0c56b2175a5f0798e011c0044c759db34640ea70830e6dc8aa6f83716"
+      },
+      "independent_binding_scope": "Original verifier stores case/construction binding, not aggregate-result SHA; this report binds both saved files and the matching case fields.",
+      "independent_result": {
+        "bytes": 2392,
+        "path": "arithmetic-rounded-products/run/independent_results.json",
+        "sha256": "372a985b0862dd388b5ba04809804c632ad9efdb06cc190b278567d03baf49bb"
+      },
+      "independent_status": "PASS",
+      "input_equal": true,
+      "input_record": {
+        "bytes": 93532,
+        "path": "arithmetic-rounded-products/panel.json",
+        "sha256": "116872eefb17b8cffb068965c6a1ec7ce9145384647634c6c44a4f34817e8888"
+      },
+      "method": "arithmetic-rounded-products",
+      "minimum": 3,
+      "original_energy_checked": true,
+      "original_gram_energy": "3",
+      "original_word": [
+        0,
+        -1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "outer_process": {
+        "bytes": 104,
+        "path": "arithmetic-rounded-products/run/process.json",
+        "sha256": "04d6db3e9566f768dea7423845b6df0776f58f2591067847be9382546fa73876"
+      }
+    },
+    {
+      "aggregate_results": {
+        "bytes": 541655,
+        "path": "orthogonal-sum-readout/run/results.json",
+        "sha256": "062ac6c609e45925fdb9fe2a714bfb025af8b26bf27a231d56a5591fb8724ff8"
+      },
+      "case_process": {
+        "bytes": 105,
+        "path": "orthogonal-sum-readout/run/case_5_process.json",
+        "sha256": "fadb19f1541ce40229d22ca43830eca52c7db68dc08c995ccef04becda62eadd"
+      },
+      "certificate": {
+        "bytes": 53083,
+        "path": "orthogonal-sum-readout/run/case_5.json",
+        "sha256": "ee74c5fe0d24e4632e65951078c952e273f5f0fa6c3dc337c295f4df8e50e08b"
+      },
+      "certificate_status": "EXACT",
+      "freeze": {
+        "bytes": 3950,
+        "path": "orthogonal-sum-readout/freeze.json",
+        "sha256": "41d9b6752c9bfc7901cd1ec39d4f3cdcf92ce4047726d1e5b08b51d5ebf1dc31"
+      },
+      "independent_binding_scope": "Stored independent panel and aggregate-result SHA bindings verified.",
+      "independent_result": {
+        "bytes": 6632,
+        "path": "orthogonal-sum-readout/run/independent_results.json",
+        "sha256": "b68d9b64ac67caad785432fc611bc8a0f2e3ae6562789e8342296319b8e77e79"
+      },
+      "independent_status": "PASS",
+      "input_equal": true,
+      "input_record": {
+        "bytes": 142192,
+        "path": "orthogonal-sum-readout/panel.json",
+        "sha256": "7646e82ad7b6e0d4ac87f0becf4a83f8d3612e1cf1c7dac00e3c1891fd340d26"
+      },
+      "method": "orthogonal-sum-readout",
+      "minimum": 3,
+      "original_energy_checked": true,
+      "original_gram_energy": "3",
+      "original_word": [
+        0,
+        -1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "outer_process": {
+        "bytes": 104,
+        "path": "orthogonal-sum-readout/run/process.json",
+        "sha256": "79dd38c369a2f151444dc82e86e5735a8236bc28343aba2be672c0b7cc3e56e3"
+      }
+    }
+  ],
+  "cases": [
+    {
+      "aggregate_results": {
+        "bytes": 7673193,
+        "path": "basis-direction-product-bank/run/results.json",
+        "sha256": "3242c6cb2bd85f2f86cbb3f0b8e50f0fcdf6fe84156294c5bb40988a500d74a9"
+      },
+      "case_process": {
+        "bytes": 105,
+        "path": "basis-direction-product-bank/run/case_0_process.json",
+        "sha256": "7c1cda8097bba2740465f03eea64dfbb6ea783c33d7624cd2bfc03e8d9093b4e"
+      },
+      "certificate": {
+        "bytes": 50004,
+        "path": "basis-direction-product-bank/run/case_0.json",
+        "sha256": "4d7103d728316d887e8145cb73650fed2c78eb6bd8e1909079bd50e0291c29dd"
+      },
+      "certificate_status": "EXACT",
+      "freeze": {
+        "bytes": 3983,
+        "path": "basis-direction-product-bank/freeze.json",
+        "sha256": "7e83e031d482614b5b102fd82fd012c1703c167e5aeaeef9f2e492d3209751b5"
+      },
+      "independent_binding_scope": "Stored independent panel and aggregate-result SHA bindings verified.",
+      "independent_result": {
+        "bytes": 2625,
+        "path": "basis-direction-product-bank/run/independent_results.json",
+        "sha256": "d78525a96976e4dfdff969c2be0c234d30956f35b6e5894a95e6eed28c8afa52"
+      },
+      "independent_status": "PASS",
+      "index": 0,
+      "input_equal": true,
+      "input_record": {
+        "bytes": 187897,
+        "path": "basis-direction-product-bank/panel.json",
+        "sha256": "9609587ce4cd621712d58de10b964dd4d5270eb53cb3f3eb2b04d1df19277be2"
+      },
+      "method": "basis-direction-product-bank",
+      "minimum": 6,
+      "original_energy_checked": true,
+      "original_gram_energy": "6",
+      "original_id": "regression-n4-q4",
+      "original_input_json_sha256": "6f049c7bb96965f031217a795bad1a98e29c26d51a91969fc335a4000ef4c298",
+      "original_word": [
+        -1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "outer_process": {
+        "bytes": 104,
+        "path": "basis-direction-product-bank/run/process.json",
+        "sha256": "c9d92062a8c7ec17140104bbce8ad37e9d06bcf70213d3e0881fcf49b33bd356"
+      },
+      "real_dimension": 8,
+      "ring_degree": 4
+    },
+    {
+      "aggregate_results": {
+        "bytes": 7673193,
+        "path": "basis-direction-product-bank/run/results.json",
+        "sha256": "3242c6cb2bd85f2f86cbb3f0b8e50f0fcdf6fe84156294c5bb40988a500d74a9"
+      },
+      "case_process": {
+        "bytes": 106,
+        "path": "basis-direction-product-bank/run/case_1_process.json",
+        "sha256": "a4e8e3922765de746dfd55765d4e6814056964c02930bf17d3dcb8a5b84bd9f3"
+      },
+      "certificate": {
+        "bytes": 41544,
+        "path": "basis-direction-product-bank/run/case_1.json",
+        "sha256": "7ef03d8706a47f1635afa7f2ffa2b3adc408750adfdda2d68b8b6c36c37a6b02"
+      },
+      "certificate_status": "EXACT",
+      "freeze": {
+        "bytes": 3983,
+        "path": "basis-direction-product-bank/freeze.json",
+        "sha256": "7e83e031d482614b5b102fd82fd012c1703c167e5aeaeef9f2e492d3209751b5"
+      },
+      "independent_binding_scope": "Stored independent panel and aggregate-result SHA bindings verified.",
+      "independent_result": {
+        "bytes": 2625,
+        "path": "basis-direction-product-bank/run/independent_results.json",
+        "sha256": "d78525a96976e4dfdff969c2be0c234d30956f35b6e5894a95e6eed28c8afa52"
+      },
+      "independent_status": "PASS",
+      "index": 1,
+      "input_equal": true,
+      "input_record": {
+        "bytes": 187897,
+        "path": "basis-direction-product-bank/panel.json",
+        "sha256": "9609587ce4cd621712d58de10b964dd4d5270eb53cb3f3eb2b04d1df19277be2"
+      },
+      "method": "basis-direction-product-bank",
+      "minimum": 2,
+      "original_energy_checked": true,
+      "original_gram_energy": "2",
+      "original_id": "coupled-free-n8",
+      "original_input_json_sha256": "0f0d900b82633060459dc3a40ac7a8b475d64a79a62c498d36966d089e389b33",
+      "original_word": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "outer_process": {
+        "bytes": 104,
+        "path": "basis-direction-product-bank/run/process.json",
+        "sha256": "c9d92062a8c7ec17140104bbce8ad37e9d06bcf70213d3e0881fcf49b33bd356"
+      },
+      "real_dimension": 16,
+      "ring_degree": 8
+    },
+    {
+      "aggregate_results": {
+        "bytes": 10782,
+        "path": "graph-syndrome-lift/run/results.json",
+        "sha256": "d5fbedb69bc792b2c97ed68a73eecfee9b8c4f64fbc4d49cebae7f5763683cd7"
+      },
+      "certificate": {
+        "bytes": 10611,
+        "path": "graph-syndrome-lift/run/result.json",
+        "sha256": "af5d699c2901ff380d32580102ff93bbcc1df32557c7648d06cb268e0d78be42"
+      },
+      "certificate_status": "EXACT",
+      "freeze": {
+        "bytes": 1433,
+        "path": "graph-syndrome-lift/freeze.json",
+        "sha256": "02b7851f7a0d9fb3f05a398457f2c230d8596d37c8a6c066e9a60dff473ee4e2"
+      },
+      "independent_result": {
+        "bytes": 1083,
+        "path": "graph-syndrome-lift/run/independent_results.json",
+        "sha256": "40ae9c226e551f36a28a10843270034bf6054898b1b3d896179f5fc0018c765d"
+      },
+      "independent_status": "PASS",
+      "index": 2,
+      "input_equal": true,
+      "input_record": {
+        "bytes": 3703,
+        "path": "graph-syndrome-lift/input.json",
+        "sha256": "c196972db3e4ac5557f824440bf8421d2cca477d58dda0c6bcd6dee6c30df758"
+      },
+      "method": "graph-syndrome-lift",
+      "minimum": 6,
+      "original_energy_checked": true,
+      "original_gram_energy": "6",
+      "original_id": "dense-graph-n8-q4",
+      "original_input_json_sha256": "19b692db3491a4c54b018ebbd3f501e748e34b2a1b64db6dcc7eb9ef9a2a5939",
+      "original_word": [
+        0,
+        0,
+        0,
+        -1,
+        0,
+        -1,
+        1,
+        -1,
+        -1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "outer_process": {
+        "bytes": 104,
+        "path": "graph-syndrome-lift/run/process.json",
+        "sha256": "f02c33e9c3f8ee96028c8076ed7bd710adac32f4b5da6959a3255547e4c6bf27"
+      },
+      "real_dimension": 16,
+      "ring_degree": 8
+    },
+    {
+      "aggregate_results": {
+        "bytes": 4171,
+        "path": "coupled-exact-gram-fallback/run/results.json",
+        "sha256": "da2e6de6d76245f1658ce25e0441f03f9281989ab6fd34096301c89e95590c4c"
+      },
+      "certificate": {
+        "bytes": 1370,
+        "path": "coupled-exact-gram-fallback/run/producer.json",
+        "sha256": "c03650aec8813ff52695ebc8056c58813c749f5c5a22c7b754220d032272683e"
+      },
+      "certificate_status": "EXACT",
+      "freeze": {
+        "bytes": 3691,
+        "path": "coupled-exact-gram-fallback/freeze.json",
+        "sha256": "052c895658bb74cd90addd4c02af53e969a53c7deebb905cf269b796c08a8088"
+      },
+      "independent_result": {
+        "bytes": 1182,
+        "path": "coupled-exact-gram-fallback/run/independent_results.json",
+        "sha256": "f6f3a2c07137fdecc7af521c8ec71b534cd5bdad1cba563c3b84bf2f2f1999c9"
+      },
+      "independent_status": "PASS",
+      "index": 3,
+      "input_equal": true,
+      "input_record": {
+        "bytes": 20457,
+        "path": "coupled-exact-gram-fallback/input.json",
+        "sha256": "2e2551f0895587614faba3ac352fc7a4e49125404daeff954a38bf7f2ac32116"
+      },
+      "method": "coupled-exact-gram-fallback",
+      "minimum": 44,
+      "original_energy_checked": true,
+      "original_gram_energy": "44",
+      "original_id": "coupled-graph-n16-q8",
+      "original_input_json_sha256": "fe089375b6464339470ffbd6775fa4b8c9426fa4cde4f2d3232bca21dd7c15ff",
+      "original_word": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        -2,
+        0,
+        1,
+        -1,
+        2,
+        0,
+        0,
+        0,
+        1,
+        -2,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        -1,
+        0,
+        1,
+        0,
+        -1,
+        0,
+        0,
+        0
+      ],
+      "outer_process": {
+        "bytes": 104,
+        "path": "coupled-exact-gram-fallback/run/process.json",
+        "sha256": "496acb965fa08a83e07c5446082e3b73100cc242724e025e14a84b7f655b006f"
+      },
+      "real_dimension": 32,
+      "ring_degree": 16
+    },
+    {
+      "aggregate_results": {
+        "bytes": 7673193,
+        "path": "basis-direction-product-bank/run/results.json",
+        "sha256": "3242c6cb2bd85f2f86cbb3f0b8e50f0fcdf6fe84156294c5bb40988a500d74a9"
+      },
+      "case_process": {
+        "bytes": 105,
+        "path": "basis-direction-product-bank/run/case_4_process.json",
+        "sha256": "9c8912feea0164b5c7fdc24c5aa258c048a89669833821eb68db03b4bdfb6e9f"
+      },
+      "certificate": {
+        "bytes": 148282,
+        "path": "basis-direction-product-bank/run/case_4.json",
+        "sha256": "745b8a3fc62a41b4277ef10291c1b1834de7fab568f864455de885fd0a8f1f56"
+      },
+      "certificate_status": "EXACT",
+      "freeze": {
+        "bytes": 3983,
+        "path": "basis-direction-product-bank/freeze.json",
+        "sha256": "7e83e031d482614b5b102fd82fd012c1703c167e5aeaeef9f2e492d3209751b5"
+      },
+      "independent_binding_scope": "Stored independent panel and aggregate-result SHA bindings verified.",
+      "independent_result": {
+        "bytes": 2625,
+        "path": "basis-direction-product-bank/run/independent_results.json",
+        "sha256": "d78525a96976e4dfdff969c2be0c234d30956f35b6e5894a95e6eed28c8afa52"
+      },
+      "independent_status": "PASS",
+      "index": 4,
+      "input_equal": true,
+      "input_record": {
+        "bytes": 187897,
+        "path": "basis-direction-product-bank/panel.json",
+        "sha256": "9609587ce4cd621712d58de10b964dd4d5270eb53cb3f3eb2b04d1df19277be2"
+      },
+      "method": "basis-direction-product-bank",
+      "minimum": 2,
+      "original_energy_checked": true,
+      "original_gram_energy": "2",
+      "original_id": "finite-index-n8-p17",
+      "original_input_json_sha256": "ec4e3baf3eb6aeb394af44c921ca1305a1d7bd71b27509c0cae0a4231b7f2b25",
+      "original_word": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "outer_process": {
+        "bytes": 104,
+        "path": "basis-direction-product-bank/run/process.json",
+        "sha256": "c9d92062a8c7ec17140104bbce8ad37e9d06bcf70213d3e0881fcf49b33bd356"
+      },
+      "real_dimension": 16,
+      "ring_degree": 8
+    },
+    {
+      "aggregate_results": {
+        "bytes": 7673193,
+        "path": "basis-direction-product-bank/run/results.json",
+        "sha256": "3242c6cb2bd85f2f86cbb3f0b8e50f0fcdf6fe84156294c5bb40988a500d74a9"
+      },
+      "case_process": {
+        "bytes": 105,
+        "path": "basis-direction-product-bank/run/case_5_process.json",
+        "sha256": "fa93170040674c5fe05eb5c26389b0c7344b45e90a9444550fd6dec36be4bc78"
+      },
+      "certificate": {
+        "bytes": 105569,
+        "path": "basis-direction-product-bank/run/case_5.json",
+        "sha256": "8d7824181581bb64e6d779e9a503d4d7350ed8de9c21d9282e65a0e39f9a95e7"
+      },
+      "certificate_status": "EXACT",
+      "freeze": {
+        "bytes": 3983,
+        "path": "basis-direction-product-bank/freeze.json",
+        "sha256": "7e83e031d482614b5b102fd82fd012c1703c167e5aeaeef9f2e492d3209751b5"
+      },
+      "independent_binding_scope": "Stored independent panel and aggregate-result SHA bindings verified.",
+      "independent_result": {
+        "bytes": 2625,
+        "path": "basis-direction-product-bank/run/independent_results.json",
+        "sha256": "d78525a96976e4dfdff969c2be0c234d30956f35b6e5894a95e6eed28c8afa52"
+      },
+      "independent_status": "PASS",
+      "index": 5,
+      "input_equal": true,
+      "input_record": {
+        "bytes": 187897,
+        "path": "basis-direction-product-bank/panel.json",
+        "sha256": "9609587ce4cd621712d58de10b964dd4d5270eb53cb3f3eb2b04d1df19277be2"
+      },
+      "method": "basis-direction-product-bank",
+      "minimum": 3,
+      "original_energy_checked": true,
+      "original_gram_energy": "3",
+      "original_id": "finite-index-n16-p97",
+      "original_input_json_sha256": "648b1904693308e2a8078cbd2dfe4ad0245d4d27136c7820ff9936d99e6770c9",
+      "original_word": [
+        0,
+        -1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "outer_process": {
+        "bytes": 104,
+        "path": "basis-direction-product-bank/run/process.json",
+        "sha256": "c9d92062a8c7ec17140104bbce8ad37e9d06bcf70213d3e0881fcf49b33bd356"
+      },
+      "real_dimension": 32,
+      "ring_degree": 16
+    },
+    {
+      "aggregate_results": {
+        "bytes": 541655,
+        "path": "orthogonal-sum-readout/run/results.json",
+        "sha256": "062ac6c609e45925fdb9fe2a714bfb025af8b26bf27a231d56a5591fb8724ff8"
+      },
+      "case_process": {
+        "bytes": 105,
+        "path": "orthogonal-sum-readout/run/case_6_process.json",
+        "sha256": "a34b26957cc3fe066d29f368eae81fbb3752543a2655d48298b5357baed128c8"
+      },
+      "certificate": {
+        "bytes": 209307,
+        "path": "orthogonal-sum-readout/run/case_6.json",
+        "sha256": "b268d03d406370fb17930a562ca0c5b8efc0506b612d677fe102c19f716b0179"
+      },
+      "certificate_status": "EXACT",
+      "freeze": {
+        "bytes": 3950,
+        "path": "orthogonal-sum-readout/freeze.json",
+        "sha256": "41d9b6752c9bfc7901cd1ec39d4f3cdcf92ce4047726d1e5b08b51d5ebf1dc31"
+      },
+      "independent_binding_scope": "Stored independent panel and aggregate-result SHA bindings verified.",
+      "independent_result": {
+        "bytes": 6632,
+        "path": "orthogonal-sum-readout/run/independent_results.json",
+        "sha256": "b68d9b64ac67caad785432fc611bc8a0f2e3ae6562789e8342296319b8e77e79"
+      },
+      "independent_status": "PASS",
+      "index": 6,
+      "input_equal": true,
+      "input_record": {
+        "bytes": 142192,
+        "path": "orthogonal-sum-readout/panel.json",
+        "sha256": "7646e82ad7b6e0d4ac87f0becf4a83f8d3612e1cf1c7dac00e3c1891fd340d26"
+      },
+      "method": "orthogonal-sum-readout",
+      "minimum": 3,
+      "original_energy_checked": true,
+      "original_gram_energy": "3",
+      "original_id": "nonfree-U193-plus-scaled-R",
+      "original_input_json_sha256": "6165be57c39b626d133d5eacd0faf238357622346beba05eb6366bbe002db917",
+      "original_word": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "outer_process": {
+        "bytes": 104,
+        "path": "orthogonal-sum-readout/run/process.json",
+        "sha256": "79dd38c369a2f151444dc82e86e5735a8236bc28343aba2be672c0b7cc3e56e3"
+      },
+      "real_dimension": 64,
+      "ring_degree": 32
+    },
+    {
+      "aggregate_results": {
+        "bytes": 541655,
+        "path": "orthogonal-sum-readout/run/results.json",
+        "sha256": "062ac6c609e45925fdb9fe2a714bfb025af8b26bf27a231d56a5591fb8724ff8"
+      },
+      "case_process": {
+        "bytes": 103,
+        "path": "orthogonal-sum-readout/run/case_7_process.json",
+        "sha256": "e278f9316d13c0b585226d48d1fbcffc64cff867a3c98c76af0642645bcedede"
+      },
+      "certificate": {
+        "bytes": 266806,
+        "path": "orthogonal-sum-readout/run/case_7.json",
+        "sha256": "b08c1feeae73062b54e109796e901a03f5f08f90722ce8830355f335299e38ef"
+      },
+      "certificate_status": "EXACT",
+      "freeze": {
+        "bytes": 3950,
+        "path": "orthogonal-sum-readout/freeze.json",
+        "sha256": "41d9b6752c9bfc7901cd1ec39d4f3cdcf92ce4047726d1e5b08b51d5ebf1dc31"
+      },
+      "independent_binding_scope": "Stored independent panel and aggregate-result SHA bindings verified.",
+      "independent_result": {
+        "bytes": 6632,
+        "path": "orthogonal-sum-readout/run/independent_results.json",
+        "sha256": "b68d9b64ac67caad785432fc611bc8a0f2e3ae6562789e8342296319b8e77e79"
+      },
+      "independent_status": "PASS",
+      "index": 7,
+      "input_equal": true,
+      "input_record": {
+        "bytes": 142192,
+        "path": "orthogonal-sum-readout/panel.json",
+        "sha256": "7646e82ad7b6e0d4ac87f0becf4a83f8d3612e1cf1c7dac00e3c1891fd340d26"
+      },
+      "method": "orthogonal-sum-readout",
+      "minimum": 3,
+      "original_energy_checked": true,
+      "original_gram_energy": "3",
+      "original_id": "nonfree-U193-plus-U193",
+      "original_input_json_sha256": "d31a65f415ce12c87a46e874aa1188129be2d72483382dc85ff85f0a4ec125b7",
+      "original_word": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "outer_process": {
+        "bytes": 104,
+        "path": "orthogonal-sum-readout/run/process.json",
+        "sha256": "79dd38c369a2f151444dc82e86e5735a8236bc28343aba2be672c0b7cc3e56e3"
+      },
+      "real_dimension": 64,
+      "ring_degree": 32
+    }
+  ],
+  "direct_original_witness_checks": 10,
+  "exact_cases": 8,
+  "hash_entries_checked": 141,
+  "manifests": [
+    {
+      "bytes": 1550,
+      "checked_entries": 18,
+      "entries": [
+        {
+          "path": "arithmetic-rounded-products/../public-line-cone/gp_exact_search.py",
+          "sha256": "f3853ab62013f597b57abdb2264d215ea923bf625d4670aea91022150bd712cd"
+        },
+        {
+          "path": "arithmetic-rounded-products/PROPOSAL.md",
+          "sha256": "3e71cb05ad20b2f01418cbfb0cb69beb73155f630207b59328fbe713aa759c6b"
+        },
+        {
+          "path": "arithmetic-rounded-products/PROTOCOL.md",
+          "sha256": "f03a1b13339ea6a1f67263edd1879e09abb0296ebab614caa3c90a4919b1a757"
+        },
+        {
+          "path": "arithmetic-rounded-products/build_panel.py",
+          "sha256": "82c2e0663dbcba3bd08542735747fdcf708f82b78acd74d43e57880c3b840ad5"
+        },
+        {
+          "path": "arithmetic-rounded-products/check_independent.py",
+          "sha256": "a0599a07466aef661585207143da0c9fa1201cdb3be6d413f3738a1b138dc858"
+        },
+        {
+          "path": "arithmetic-rounded-products/controls.py",
+          "sha256": "4a9eefa1b87ef1f7f2b613902b5f1c8dfa662d2c09019b77cc8dde6d61422f78"
+        },
+        {
+          "path": "arithmetic-rounded-products/exact.py",
+          "sha256": "c4be42038799c7551dcefff1a990faac1af490fafbbd079400561ab59443d941"
+        },
+        {
+          "path": "arithmetic-rounded-products/freeze.py",
+          "sha256": "fff3d84b8f8084ad6a65580971ac7edbb2f1c2127c8d67eb0c856ab980ed3eab"
+        },
+        {
+          "path": "arithmetic-rounded-products/images.py",
+          "sha256": "3eb7f143da22e05ed4b1e2b7661d88c439377e3dea8eff62063f84ff62c0ae6a"
+        },
+        {
+          "path": "arithmetic-rounded-products/panel.json",
+          "sha256": "116872eefb17b8cffb068965c6a1ec7ce9145384647634c6c44a4f34817e8888"
+        },
+        {
+          "path": "arithmetic-rounded-products/prepare.py",
+          "sha256": "a0d451a0147ad01127f755b2a1070ff1cc449f60dd07521b4372044bd19e0280"
+        },
+        {
+          "path": "arithmetic-rounded-products/processor.py",
+          "sha256": "9ca973ea9628f8d788b3fc0ff4c5e50e3108f26e7c2934b466384fb3f1440cc6"
+        },
+        {
+          "path": "arithmetic-rounded-products/provenance.json",
+          "sha256": "8dca1b5d7e0f16fa15ba204dfff0170fc57fa4b89e7453bf5dae47956b2ed7f5"
+        },
+        {
+          "path": "arithmetic-rounded-products/record_io.py",
+          "sha256": "c3a09c6f4fe17a9d4a296ec27fbe34d3e94e8c89d7552c9129fa1a32f412410d"
+        },
+        {
+          "path": "arithmetic-rounded-products/run_once.py",
+          "sha256": "a6cf3c34d4d77daf46a891250ae84b990a5bd30675587a758b0655274ed2ac94"
+        },
+        {
+          "path": "arithmetic-rounded-products/run_panel.py",
+          "sha256": "611ef4892b4cd99131249fa81931faa331182cfb500cd8dbecddd32b224d7cde"
+        },
+        {
+          "path": "arithmetic-rounded-products/unary.py",
+          "sha256": "397a7b36bf2c404179e64cb3a5a7813bc59525e97687f5b6c9d4aeebfa45d6bb"
+        },
+        {
+          "path": "arithmetic-rounded-products/worker.py",
+          "sha256": "366dd6dc67db601e222621d4414549b3d00e3f002168aaa878e25fc66a645761"
+        }
+      ],
+      "path": "arithmetic-rounded-products/freeze.json",
+      "sha256": "6c8ff7e0c56b2175a5f0798e011c0044c759db34640ea70830e6dc8aa6f83716"
+    },
+    {
+      "bytes": 3983,
+      "checked_entries": 37,
+      "entries": [
+        {
+          "path": "basis-direction-product-bank/../arithmetic-rounded-products/check_independent.py",
+          "sha256": "a0599a07466aef661585207143da0c9fa1201cdb3be6d413f3738a1b138dc858"
+        },
+        {
+          "path": "basis-direction-product-bank/../arithmetic-rounded-products/exact.py",
+          "sha256": "c4be42038799c7551dcefff1a990faac1af490fafbbd079400561ab59443d941"
+        },
+        {
+          "path": "basis-direction-product-bank/../arithmetic-rounded-products/freeze.json",
+          "sha256": "6c8ff7e0c56b2175a5f0798e011c0044c759db34640ea70830e6dc8aa6f83716"
+        },
+        {
+          "path": "basis-direction-product-bank/../arithmetic-rounded-products/freeze_process.json",
+          "sha256": "f197e61f0581fce1ae2907e7bdc8121f2e9f179bb3ed860de2d99612f73aa788"
+        },
+        {
+          "path": "basis-direction-product-bank/../arithmetic-rounded-products/images.py",
+          "sha256": "3eb7f143da22e05ed4b1e2b7661d88c439377e3dea8eff62063f84ff62c0ae6a"
+        },
+        {
+          "path": "basis-direction-product-bank/../arithmetic-rounded-products/panel.json",
+          "sha256": "116872eefb17b8cffb068965c6a1ec7ce9145384647634c6c44a4f34817e8888"
+        },
+        {
+          "path": "basis-direction-product-bank/../arithmetic-rounded-products/prepare.py",
+          "sha256": "a0d451a0147ad01127f755b2a1070ff1cc449f60dd07521b4372044bd19e0280"
+        },
+        {
+          "path": "basis-direction-product-bank/../arithmetic-rounded-products/processor.py",
+          "sha256": "9ca973ea9628f8d788b3fc0ff4c5e50e3108f26e7c2934b466384fb3f1440cc6"
+        },
+        {
+          "path": "basis-direction-product-bank/../arithmetic-rounded-products/run/case_0.json",
+          "sha256": "d91d3b53322ec02cbd01df899ae1f37f27ff3572fef4ec52cce357d278ea4cc6"
+        },
+        {
+          "path": "basis-direction-product-bank/../arithmetic-rounded-products/run/case_0_process.json",
+          "sha256": "0771cc470f1c9c22b8081a9128009cc5128e11fbd8eef537f9622b7db3b59a83"
+        },
+        {
+          "path": "basis-direction-product-bank/../arithmetic-rounded-products/run/case_1.json",
+          "sha256": "2da5dd3308587536b5f8f2d96c4c8cddf8d1b0111ec35316aa4b32fad0f3fb6e"
+        },
+        {
+          "path": "basis-direction-product-bank/../arithmetic-rounded-products/run/case_1_process.json",
+          "sha256": "72ab9029d51db7a4cee98531b8cf212db1bea3db69c57dfaa148abb0365f1463"
+        },
+        {
+          "path": "basis-direction-product-bank/../arithmetic-rounded-products/run/case_2.json",
+          "sha256": "3a87e5463dd5ed35d8ebbfc0454d6e3ae4ee7e6000c3f6f56e7fbec0b56ad194"
+        },
+        {
+          "path": "basis-direction-product-bank/../arithmetic-rounded-products/run/case_2_process.json",
+          "sha256": "26438561cc8b475638d59c0c62976f57f55b0786c4857be73e9cfeae66284b58"
+        },
+        {
+          "path": "basis-direction-product-bank/../arithmetic-rounded-products/run/case_3.json",
+          "sha256": "ba296c49a89fd76ee28f9eebb2f1a475d80ba406d3b72fbac1125ad8033493d0"
+        },
+        {
+          "path": "basis-direction-product-bank/../arithmetic-rounded-products/run/case_3_process.json",
+          "sha256": "94c35e4503d1d3fdec258e774adcdeaffcabcaeca8d54c49c462de2c64be9135"
+        },
+        {
+          "path": "basis-direction-product-bank/../arithmetic-rounded-products/run/case_4.json",
+          "sha256": "ac8c0dd77b33e0ae729bdb705b7dad9bc32e426dc5d709711fa73f7e646371be"
+        },
+        {
+          "path": "basis-direction-product-bank/../arithmetic-rounded-products/run/case_4_process.json",
+          "sha256": "90c1d53f36a67f9ddf04caca1c3621bf5843cc962cb1a0fc47bc30dedecdbf86"
+        },
+        {
+          "path": "basis-direction-product-bank/../arithmetic-rounded-products/run/case_5.json",
+          "sha256": "70921453c72062ff2448e9e0a51a32426f7fa69b402f5ffb81e2a06b1a0a3015"
+        },
+        {
+          "path": "basis-direction-product-bank/../arithmetic-rounded-products/run/case_5_process.json",
+          "sha256": "cf6ef65962004546a39b820b36f17df36ce6009758567d8527f5904ec3498c13"
+        },
+        {
+          "path": "basis-direction-product-bank/../arithmetic-rounded-products/run/case_6.json",
+          "sha256": "3bba9f43e5c35d8323cd47e07fc185a09168ff69cf0ad595e13eaa6f9255ce27"
+        },
+        {
+          "path": "basis-direction-product-bank/../arithmetic-rounded-products/run/case_6_process.json",
+          "sha256": "bbd12ee9953b2a718e934920785551f4d51872d64c6bb96499210acba4873413"
+        },
+        {
+          "path": "basis-direction-product-bank/../arithmetic-rounded-products/run/case_7.json",
+          "sha256": "1773f932b8d96e0dc638cf710e1c59012a1b4261f74871bf73aa0579b63e46f1"
+        },
+        {
+          "path": "basis-direction-product-bank/../arithmetic-rounded-products/run/case_7_process.json",
+          "sha256": "6512fcfa74060ca18856874e7f55dd84bcfbea936f3f93b9d8461fd1afba498f"
+        },
+        {
+          "path": "basis-direction-product-bank/../arithmetic-rounded-products/unary.py",
+          "sha256": "397a7b36bf2c404179e64cb3a5a7813bc59525e97687f5b6c9d4aeebfa45d6bb"
+        },
+        {
+          "path": "basis-direction-product-bank/PROPOSAL.md",
+          "sha256": "2279f71dd2de1c9d92feb9966dcacd49beba7b4c9774d07ac53bc4b9b14bb5e5"
+        },
+        {
+          "path": "basis-direction-product-bank/PROTOCOL.md",
+          "sha256": "b92bb4b2d4eff105e1642396ee77eb3ed6136eb8413522149df59bfb62621ca5"
+        },
+        {
+          "path": "basis-direction-product-bank/build_inputs.py",
+          "sha256": "e5e924db7b77f2adee8c6734199cf9e1d9d0ccd79a335bda02b921c1e6e97876"
+        },
+        {
+          "path": "basis-direction-product-bank/check_independent.py",
+          "sha256": "a8e920a82e3261cc67a30960d0dfbb95cbf7855b17708edc6ebeb8533688f764"
+        },
+        {
+          "path": "basis-direction-product-bank/dependencies.py",
+          "sha256": "9a879f8849e270d86cf48553c318f240f95b3718ec204fcb9ff3ab16afbda2ae"
+        },
+        {
+          "path": "basis-direction-product-bank/freeze.py",
+          "sha256": "a5484599b91249b99ad90f26bbcb8d9688ba4efea816da1a4e058a1bac06840f"
+        },
+        {
+          "path": "basis-direction-product-bank/panel.json",
+          "sha256": "9609587ce4cd621712d58de10b964dd4d5270eb53cb3f3eb2b04d1df19277be2"
+        },
+        {
+          "path": "basis-direction-product-bank/record_io.py",
+          "sha256": "c3a09c6f4fe17a9d4a296ec27fbe34d3e94e8c89d7552c9129fa1a32f412410d"
+        },
+        {
+          "path": "basis-direction-product-bank/run_once.py",
+          "sha256": "a6cf3c34d4d77daf46a891250ae84b990a5bd30675587a758b0655274ed2ac94"
+        },
+        {
+          "path": "basis-direction-product-bank/run_panel.py",
+          "sha256": "383a29816a40686e8f00025bc870d71bbd8ebd7a4bf7490443cfac1b8287308b"
+        },
+        {
+          "path": "basis-direction-product-bank/solver.py",
+          "sha256": "f6cdeff7d1b3a0bf63e49204654593bd81888525d52dc8abeb29d4af7e79db03"
+        },
+        {
+          "path": "basis-direction-product-bank/worker.py",
+          "sha256": "3b313b387d62eee9c2dddb3ce67b4e977d59412a2d1d8a06570a6f3f0b16c607"
+        }
+      ],
+      "path": "basis-direction-product-bank/freeze.json",
+      "sha256": "7e83e031d482614b5b102fd82fd012c1703c167e5aeaeef9f2e492d3209751b5"
+    },
+    {
+      "bytes": 1433,
+      "checked_entries": 15,
+      "entries": [
+        {
+          "path": "graph-syndrome-lift/../arithmetic-rounded-products/freeze_process.json",
+          "sha256": "f197e61f0581fce1ae2907e7bdc8121f2e9f179bb3ed860de2d99612f73aa788"
+        },
+        {
+          "path": "graph-syndrome-lift/../arithmetic-rounded-products/panel.json",
+          "sha256": "116872eefb17b8cffb068965c6a1ec7ce9145384647634c6c44a4f34817e8888"
+        },
+        {
+          "path": "graph-syndrome-lift/../arithmetic-rounded-products/run/case_2.json",
+          "sha256": "3a87e5463dd5ed35d8ebbfc0454d6e3ae4ee7e6000c3f6f56e7fbec0b56ad194"
+        },
+        {
+          "path": "graph-syndrome-lift/../arithmetic-rounded-products/run/case_2_process.json",
+          "sha256": "26438561cc8b475638d59c0c62976f57f55b0786c4857be73e9cfeae66284b58"
+        },
+        {
+          "path": "graph-syndrome-lift/PROPOSAL.md",
+          "sha256": "bb4e79805d65aee151677a71f0a625c8b991aa28bbf5c8edd6bf6308f2ee9256"
+        },
+        {
+          "path": "graph-syndrome-lift/PROTOCOL.md",
+          "sha256": "ec3613e11b711a997b2a1dc7a061858bef5e079086fd08036071cddb3d4bb400"
+        },
+        {
+          "path": "graph-syndrome-lift/build_input.py",
+          "sha256": "77da4cd6ebe0d8be2435992fe9d791e1d2007f0fed8c9c9d997f4e9f2b4bdecb"
+        },
+        {
+          "path": "graph-syndrome-lift/check_independent.py",
+          "sha256": "c0e9b55a1eb879c3eecd05446b98906875e22d1bfa77bd070e88edc7fdcabcdf"
+        },
+        {
+          "path": "graph-syndrome-lift/freeze.py",
+          "sha256": "b297b3a0a9a1ff57efbdb8f440defdaa48f20a5cc04f81572acb654482d26a67"
+        },
+        {
+          "path": "graph-syndrome-lift/input.json",
+          "sha256": "c196972db3e4ac5557f824440bf8421d2cca477d58dda0c6bcd6dee6c30df758"
+        },
+        {
+          "path": "graph-syndrome-lift/record_io.py",
+          "sha256": "c3a09c6f4fe17a9d4a296ec27fbe34d3e94e8c89d7552c9129fa1a32f412410d"
+        },
+        {
+          "path": "graph-syndrome-lift/run_once.py",
+          "sha256": "2e358b4aed3407bb925ff8f196a09b260f1d355aa67595898d18e91aa1d51af8"
+        },
+        {
+          "path": "graph-syndrome-lift/run_panel.py",
+          "sha256": "c60c4b0c3f958c37cad763d1a45afc9ee982ffa2cf05151b591ccecc59fa69cb"
+        },
+        {
+          "path": "graph-syndrome-lift/solver.py",
+          "sha256": "92204dfd33fc963965fc9f83562bc8820270141802401af3cbba3a059bc731e4"
+        },
+        {
+          "path": "graph-syndrome-lift/worker.py",
+          "sha256": "ee9b406b29e5d4ca25bd6942ca18d5c1e59e1a1c366944f7279600bb9449952f"
+        }
+      ],
+      "path": "graph-syndrome-lift/freeze.json",
+      "sha256": "02b7851f7a0d9fb3f05a398457f2c230d8596d37c8a6c066e9a60dff473ee4e2"
+    },
+    {
+      "bytes": 3950,
+      "checked_entries": 37,
+      "entries": [
+        {
+          "path": "orthogonal-sum-readout/../arithmetic-rounded-products/check_independent.py",
+          "sha256": "a0599a07466aef661585207143da0c9fa1201cdb3be6d413f3738a1b138dc858"
+        },
+        {
+          "path": "orthogonal-sum-readout/../arithmetic-rounded-products/freeze.json",
+          "sha256": "6c8ff7e0c56b2175a5f0798e011c0044c759db34640ea70830e6dc8aa6f83716"
+        },
+        {
+          "path": "orthogonal-sum-readout/../arithmetic-rounded-products/freeze_process.json",
+          "sha256": "f197e61f0581fce1ae2907e7bdc8121f2e9f179bb3ed860de2d99612f73aa788"
+        },
+        {
+          "path": "orthogonal-sum-readout/../arithmetic-rounded-products/panel.json",
+          "sha256": "116872eefb17b8cffb068965c6a1ec7ce9145384647634c6c44a4f34817e8888"
+        },
+        {
+          "path": "orthogonal-sum-readout/../arithmetic-rounded-products/run/case_0.json",
+          "sha256": "d91d3b53322ec02cbd01df899ae1f37f27ff3572fef4ec52cce357d278ea4cc6"
+        },
+        {
+          "path": "orthogonal-sum-readout/../arithmetic-rounded-products/run/case_0_process.json",
+          "sha256": "0771cc470f1c9c22b8081a9128009cc5128e11fbd8eef537f9622b7db3b59a83"
+        },
+        {
+          "path": "orthogonal-sum-readout/../arithmetic-rounded-products/run/case_1.json",
+          "sha256": "2da5dd3308587536b5f8f2d96c4c8cddf8d1b0111ec35316aa4b32fad0f3fb6e"
+        },
+        {
+          "path": "orthogonal-sum-readout/../arithmetic-rounded-products/run/case_1_process.json",
+          "sha256": "72ab9029d51db7a4cee98531b8cf212db1bea3db69c57dfaa148abb0365f1463"
+        },
+        {
+          "path": "orthogonal-sum-readout/../arithmetic-rounded-products/run/case_2.json",
+          "sha256": "3a87e5463dd5ed35d8ebbfc0454d6e3ae4ee7e6000c3f6f56e7fbec0b56ad194"
+        },
+        {
+          "path": "orthogonal-sum-readout/../arithmetic-rounded-products/run/case_2_process.json",
+          "sha256": "26438561cc8b475638d59c0c62976f57f55b0786c4857be73e9cfeae66284b58"
+        },
+        {
+          "path": "orthogonal-sum-readout/../arithmetic-rounded-products/run/case_3.json",
+          "sha256": "ba296c49a89fd76ee28f9eebb2f1a475d80ba406d3b72fbac1125ad8033493d0"
+        },
+        {
+          "path": "orthogonal-sum-readout/../arithmetic-rounded-products/run/case_3_process.json",
+          "sha256": "94c35e4503d1d3fdec258e774adcdeaffcabcaeca8d54c49c462de2c64be9135"
+        },
+        {
+          "path": "orthogonal-sum-readout/../arithmetic-rounded-products/run/case_4.json",
+          "sha256": "ac8c0dd77b33e0ae729bdb705b7dad9bc32e426dc5d709711fa73f7e646371be"
+        },
+        {
+          "path": "orthogonal-sum-readout/../arithmetic-rounded-products/run/case_4_process.json",
+          "sha256": "90c1d53f36a67f9ddf04caca1c3621bf5843cc962cb1a0fc47bc30dedecdbf86"
+        },
+        {
+          "path": "orthogonal-sum-readout/../arithmetic-rounded-products/run/case_5.json",
+          "sha256": "70921453c72062ff2448e9e0a51a32426f7fa69b402f5ffb81e2a06b1a0a3015"
+        },
+        {
+          "path": "orthogonal-sum-readout/../arithmetic-rounded-products/run/case_5_process.json",
+          "sha256": "cf6ef65962004546a39b820b36f17df36ce6009758567d8527f5904ec3498c13"
+        },
+        {
+          "path": "orthogonal-sum-readout/../arithmetic-rounded-products/run/case_6.json",
+          "sha256": "3bba9f43e5c35d8323cd47e07fc185a09168ff69cf0ad595e13eaa6f9255ce27"
+        },
+        {
+          "path": "orthogonal-sum-readout/../arithmetic-rounded-products/run/case_6_process.json",
+          "sha256": "bbd12ee9953b2a718e934920785551f4d51872d64c6bb96499210acba4873413"
+        },
+        {
+          "path": "orthogonal-sum-readout/../arithmetic-rounded-products/run/case_7.json",
+          "sha256": "1773f932b8d96e0dc638cf710e1c59012a1b4261f74871bf73aa0579b63e46f1"
+        },
+        {
+          "path": "orthogonal-sum-readout/../arithmetic-rounded-products/run/case_7_process.json",
+          "sha256": "6512fcfa74060ca18856874e7f55dd84bcfbea936f3f93b9d8461fd1afba498f"
+        },
+        {
+          "path": "orthogonal-sum-readout/../generic-unitary-theta/solver.py",
+          "sha256": "f45ab9824481b93f3ce08ed37d5f3211f63d3c7461e5cfeed518d60cb0093724"
+        },
+        {
+          "path": "orthogonal-sum-readout/../sparse-factor-unary-theta/check_independent.py",
+          "sha256": "98792fdc5d75524249f5bf7680af55f71a43cccc9693c25bd7d013da18703f5f"
+        },
+        {
+          "path": "orthogonal-sum-readout/../sparse-factor-unary-theta/freeze.json",
+          "sha256": "ed4f73691229ebaf5a0b017b61956275309579fd57afd79888b50d524d1a503b"
+        },
+        {
+          "path": "orthogonal-sum-readout/../sparse-factor-unary-theta/solver.py",
+          "sha256": "1fe023e6694d55ab2b55f4427a34462a4b0b3a021fa3db1ef6a0a4bcf4c5a2e6"
+        },
+        {
+          "path": "orthogonal-sum-readout/PROPOSAL.md",
+          "sha256": "c313d6c9601d07cbdeba0b1dd86428ba48d6fbdb58ed5329a9982fd417fb60ab"
+        },
+        {
+          "path": "orthogonal-sum-readout/PROTOCOL.md",
+          "sha256": "850bbeec14b069f8ea8508d72fc819f0c6de3fb595c207e69a18917ff66ad818"
+        },
+        {
+          "path": "orthogonal-sum-readout/arith.py",
+          "sha256": "6419a5228a98ce939423ca223f3750a6168d73dc356c06f6eb444d991d07be1e"
+        },
+        {
+          "path": "orthogonal-sum-readout/build_inputs.py",
+          "sha256": "66a99bf070695f4de1fa1289a588854501b047a0d642ca303996a3e0fefeb061"
+        },
+        {
+          "path": "orthogonal-sum-readout/check_independent.py",
+          "sha256": "db26605bb6626facc9494a1205d11321bf77b0bbc0ecf4398cd6c47c17d79d65"
+        },
+        {
+          "path": "orthogonal-sum-readout/freeze.py",
+          "sha256": "feb1d0f7a30d69d69c4d3cef15b1fbf53d40b5c9486f40de1ce0340bb1f8df9b"
+        },
+        {
+          "path": "orthogonal-sum-readout/panel.json",
+          "sha256": "7646e82ad7b6e0d4ac87f0becf4a83f8d3612e1cf1c7dac00e3c1891fd340d26"
+        },
+        {
+          "path": "orthogonal-sum-readout/record_io.py",
+          "sha256": "c3a09c6f4fe17a9d4a296ec27fbe34d3e94e8c89d7552c9129fa1a32f412410d"
+        },
+        {
+          "path": "orthogonal-sum-readout/run_once.py",
+          "sha256": "6a8c555d1a6c00e6c378fe7322119f1f6b3b8ad81d0dde33db56fa07b44acacc"
+        },
+        {
+          "path": "orthogonal-sum-readout/run_panel.py",
+          "sha256": "1a7aac50e86a8911f968c4afc74cb40a64ffba3d06429c9a9afa312d91cb9f8f"
+        },
+        {
+          "path": "orthogonal-sum-readout/solver.py",
+          "sha256": "172e52d7edf65e2e98b034e7dfa666384b951f101a92b8d6581a0395e52a569d"
+        },
+        {
+          "path": "orthogonal-sum-readout/unary_worker.py",
+          "sha256": "518e5c8949201354218742c78d23cbce8456aa9a10cf099c8b5eeea665ea869b"
+        },
+        {
+          "path": "orthogonal-sum-readout/worker.py",
+          "sha256": "17ad8906e0b56f7d7f60689840c02802d29c7b84687639897f9ba44e7b60eb43"
+        }
+      ],
+      "path": "orthogonal-sum-readout/freeze.json",
+      "sha256": "41d9b6752c9bfc7901cd1ec39d4f3cdcf92ce4047726d1e5b08b51d5ebf1dc31"
+    },
+    {
+      "bytes": 3691,
+      "checked_entries": 34,
+      "entries": [
+        {
+          "path": "coupled-exact-gram-fallback/../arithmetic-rounded-products/check_independent.py",
+          "sha256": "a0599a07466aef661585207143da0c9fa1201cdb3be6d413f3738a1b138dc858"
+        },
+        {
+          "path": "coupled-exact-gram-fallback/../arithmetic-rounded-products/freeze.json",
+          "sha256": "6c8ff7e0c56b2175a5f0798e011c0044c759db34640ea70830e6dc8aa6f83716"
+        },
+        {
+          "path": "coupled-exact-gram-fallback/../arithmetic-rounded-products/panel.json",
+          "sha256": "116872eefb17b8cffb068965c6a1ec7ce9145384647634c6c44a4f34817e8888"
+        },
+        {
+          "path": "coupled-exact-gram-fallback/../arithmetic-rounded-products/run/case_3.json",
+          "sha256": "ba296c49a89fd76ee28f9eebb2f1a475d80ba406d3b72fbac1125ad8033493d0"
+        },
+        {
+          "path": "coupled-exact-gram-fallback/../arithmetic-rounded-products/run/independent_results.json",
+          "sha256": "372a985b0862dd388b5ba04809804c632ad9efdb06cc190b278567d03baf49bb"
+        },
+        {
+          "path": "coupled-exact-gram-fallback/../coupled-bellman-potentials/freeze.json",
+          "sha256": "26e0198a4c4f57edc34e1cc10905a5507586032d60eee5c3326bfe61cb77fb6e"
+        },
+        {
+          "path": "coupled-exact-gram-fallback/../coupled-bellman-potentials/input.json",
+          "sha256": "5fa74655dff809f5e58eaa8f3c96969856bb07342d32743f5046f542ffc600c9"
+        },
+        {
+          "path": "coupled-exact-gram-fallback/../coupled-bellman-potentials/run/independent_results.json",
+          "sha256": "1ea9336f3f2d87322c4e2ebf92316e8ba52d1d9be64537f2c07da6d295514df0"
+        },
+        {
+          "path": "coupled-exact-gram-fallback/../coupled-bellman-potentials/run/preparation.json",
+          "sha256": "dd8b313fcfcc9686a27ac7311fc4ea3f28add18d9e1099811ef766b8bd11fba8"
+        },
+        {
+          "path": "coupled-exact-gram-fallback/../coupled-bellman-potentials/run/results.json",
+          "sha256": "3e86356a7a154f83bceccab94fd8966c1d0168b9131ee06b81b9392cbbf79d28"
+        },
+        {
+          "path": "coupled-exact-gram-fallback/../coupled-component-closure/freeze.json",
+          "sha256": "8aaaecbc4ea332be9cd170cd349b0a191b15dfea4152090121f2d7c00893291c"
+        },
+        {
+          "path": "coupled-exact-gram-fallback/../coupled-component-closure/run/independent_results.json",
+          "sha256": "b79179e13175133dfe69f315cd44dcd2c212ce622d1674e43ae4e7481ef4b2b6"
+        },
+        {
+          "path": "coupled-exact-gram-fallback/../coupled-component-closure/run/results.json",
+          "sha256": "51394fbd71fe2ade6579df645bcfb2f8cd4e3b2b3b6f9dc47ed72b055f11b1ff"
+        },
+        {
+          "path": "coupled-exact-gram-fallback/../coupled-implicit-closure/EXACT_CLOSURE_READOUT_DESIGN.md",
+          "sha256": "a5ef74537ccb22c223de929791699d758d1c150c1580f492634f1892a5760e7c"
+        },
+        {
+          "path": "coupled-exact-gram-fallback/../coupled-implicit-closure/freeze.json",
+          "sha256": "f1826e4e9e39d0ee844bf47c949e4619919ee73c1034c2271b80ad106816171e"
+        },
+        {
+          "path": "coupled-exact-gram-fallback/../coupled-implicit-closure/freeze_process.json",
+          "sha256": "b68097630ad8ee72679d7cb4f4606d6ba5dc6aa4c6739071dffae1cf3b6a1be2"
+        },
+        {
+          "path": "coupled-exact-gram-fallback/../coupled-implicit-closure/run/independent_results.json",
+          "sha256": "90733cb7d1764b5fdb345afc1e1b88a7dff1e80bd9b92ff7b0e8939cb5fe2cb1"
+        },
+        {
+          "path": "coupled-exact-gram-fallback/../coupled-implicit-closure/run/prepare.json",
+          "sha256": "466fa13da229d07dd675e72f78706d1ea654c13f8fef3676a72bda159183f851"
+        },
+        {
+          "path": "coupled-exact-gram-fallback/../coupled-implicit-closure/run/process.json",
+          "sha256": "15713616fe406473e937c707ae2069cb0697ae0e5693b23365545ef25c503ad6"
+        },
+        {
+          "path": "coupled-exact-gram-fallback/../coupled-implicit-closure/run/results.json",
+          "sha256": "87cac3a99e25bead8133113eca4c38188720ed335d803a4e05d74e8300048e22"
+        },
+        {
+          "path": "coupled-exact-gram-fallback/../marked-prefix-pruning/search.gp",
+          "sha256": "ff4f74e7fbca065d3d71360a4875cf70ad883e4aa543c800ccefaa7baf7cbc3e"
+        },
+        {
+          "path": "coupled-exact-gram-fallback/../public-line-cone/gp_exact_search.py",
+          "sha256": "f3853ab62013f597b57abdb2264d215ea923bf625d4670aea91022150bd712cd"
+        },
+        {
+          "path": "coupled-exact-gram-fallback/PROTOCOL.md",
+          "sha256": "86314816dd57a9dae9b53f0defa54fd9800258a96397ca4b151c0564fb54e773"
+        },
+        {
+          "path": "coupled-exact-gram-fallback/SOURCE_PREFLIGHT.md",
+          "sha256": "cc0dc8daa2d6e9b6ecd7d70f4348e88c0fb2b702c4c278dc71c89c869813f6b5"
+        },
+        {
+          "path": "coupled-exact-gram-fallback/check_independent.py",
+          "sha256": "94924d58670feb55985e2b02f702ffd375234bc69ab02273ebec88fea80ff263"
+        },
+        {
+          "path": "coupled-exact-gram-fallback/common.py",
+          "sha256": "cbc2af458d017f2dc48a04712d537e2be4daee944107d008778bc3e007f92af1"
+        },
+        {
+          "path": "coupled-exact-gram-fallback/freeze.py",
+          "sha256": "cf28f15a5cc072ecbe0c017f0f65687b18ac7960baff54b1ed5c72d242e20c6e"
+        },
+        {
+          "path": "coupled-exact-gram-fallback/input.json",
+          "sha256": "2e2551f0895587614faba3ac352fc7a4e49125404daeff954a38bf7f2ac32116"
+        },
+        {
+          "path": "coupled-exact-gram-fallback/prepare_worker.py",
+          "sha256": "23ab3e2f2d21489f156aba45c13c29f8011e518b9dcd1f29b4b325443f9f5e84"
+        },
+        {
+          "path": "coupled-exact-gram-fallback/record_io.py",
+          "sha256": "fcb2dfb63f64727f28e7a901e2ebf90ab46dc7ba411f87dd4dccda6de026e4e8"
+        },
+        {
+          "path": "coupled-exact-gram-fallback/run_once.py",
+          "sha256": "712cf786567a992f20764852bf3e40b0086f77c589a3684599e579bb86c81ad9"
+        },
+        {
+          "path": "coupled-exact-gram-fallback/run_panel.py",
+          "sha256": "d10b7948f732760f38a11105ae6de2718ab0469268410b0c623e77dae4ae00e2"
+        },
+        {
+          "path": "coupled-exact-gram-fallback/search.gp",
+          "sha256": "139b95cf7469d2eba6fe5a061bc2ff5c62ef856e6699b277d938061782f74a83"
+        },
+        {
+          "path": "coupled-exact-gram-fallback/worker.py",
+          "sha256": "58e4482fc1af4a49c1622ff6c065ef5fa8dbca7c30cd0608df823ca869cbda3f"
+        }
+      ],
+      "path": "coupled-exact-gram-fallback/freeze.json",
+      "sha256": "052c895658bb74cd90addd4c02af53e969a53c7deebb905cf269b796c08a8088"
+    }
+  ],
+  "minima": [
+    6,
+    2,
+    6,
+    44,
+    2,
+    3,
+    3,
+    3
+  ],
+  "original_panel": {
+    "bytes": 93532,
+    "path": "arithmetic-rounded-products/panel.json",
+    "sha256": "116872eefb17b8cffb068965c6a1ec7ce9145384647634c6c44a4f34817e8888"
+  },
+  "scope": "Read-only composition of immutable exact certificates; no solver, optimizer or old checker execution.",
+  "script_sha256": "2da8bb45b2a1c7aaa0126cfa5fb10d3d7afcc6913576396f9647583e96dccc9a",
+  "seconds": 0.7043144579511136,
+  "status": "PASS",
+  "total_cases": 8,
+  "unique_bytes_read": 21174072,
+  "unique_files_read": 140
+}

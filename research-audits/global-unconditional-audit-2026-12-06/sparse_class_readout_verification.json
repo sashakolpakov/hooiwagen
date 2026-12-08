@@ -1,0 +1,15 @@
+{
+  "scope": "Read-only root checks; no optimizer or earlier checker was imported or rerun.",
+  "status": "PASS",
+  "frozen_hashes": 15,
+  "original_input_binding": true,
+  "original_witnesses": 2,
+  "complete_parity_supports": 22,
+  "exact_left_null_obstructions": 38,
+  "parsed_python_sources": 9,
+  "documents": 12,
+  "local_links": 160,
+  "graph_results_sha256": "d5fbedb69bc792b2c97ed68a73eecfee9b8c4f64fbc4d49cebae7f5763683cd7",
+  "structure_results_sha256": "fdbd24652cb9f93ec7206a5e071e391f242988aadd14c1a07abed36ffed29f52",
+  "seconds": 0.027781875105574727
+}

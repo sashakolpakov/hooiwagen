@@ -1,0 +1,8 @@
+degree 32 mask 0 minimum 173/193 signed minimizers 64 words through one 256 D4-tensor minimum 346/193 signed minimizers 768
+degree 32 mask 1 minimum 173/193 signed minimizers 64 words through one 256 D4-tensor minimum 346/193 signed minimizers 768
+degree 32 mask 2 minimum 173/193 signed minimizers 64 words through one 256 D4-tensor minimum 346/193 signed minimizers 768
+degree 32 mask 3 minimum 173/193 signed minimizers 64 words through one 256 D4-tensor minimum 346/193 signed minimizers 768
+degree 64 mask 0 minimum 1 signed minimizers 128 words through one 128 D4-tensor minimum 2 signed minimizers 1536
+degree 64 mask 1 minimum 1 signed minimizers 128 words through one 128 D4-tensor minimum 2 signed minimizers 1536
+degree 64 mask 2 minimum 1 signed minimizers 128 words through one 128 D4-tensor minimum 2 signed minimizers 1536
+degree 64 mask 3 minimum 1 signed minimizers 128 words through one 128 D4-tensor minimum 2 signed minimizers 1536

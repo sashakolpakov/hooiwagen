@@ -1,0 +1,5 @@
+n=2 positive residue_weight=3 dyadic_den=1 binary_distance=4 norm4=240 eligible_images=240 glue_pairs=480 marked_aut=384 W_lifts=8 source_norm3=32/32
+n=4 positive residue_weight=3 dyadic_den=1 binary_distance=4 norm4=480 eligible_images=480 glue_pairs=960 marked_aut=768 W_lifts=8 source_norm3=160/448
+n=4 negative-weight-seven residue_weight=7 dyadic_den=7 binary_distance=4 norm4=480 eligible_images=416 glue_pairs=832 marked_aut=512 W_lifts=0 source_norm3=160/448
+n=8 positive residue_weight=3 dyadic_den=1 binary_distance=4 norm4=960 eligible_images=960 glue_pairs=960 marked_aut=768 W_lifts=8 source_norm3=576/4480
+n=8 negative-unitary-twist residue_weight=7 dyadic_den=193 binary_distance=4 norm4=192 eligible_images=192 glue_pairs=192 marked_aut=128 W_lifts=0 source_norm3=576/4480

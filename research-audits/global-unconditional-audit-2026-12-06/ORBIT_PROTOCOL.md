@@ -1,0 +1,5 @@
+# Carry-orbit audit protocol
+
+Frozen before observing the larger-degree timings: use degrees 16 and 32, S=M=4, and K=1+X+X^3. Run both original carry traversal and direct orbit representative traversal as separate processes, each with a 45-second wall-clock cap. Compare squared minima and SHA-256 hashes of the complete sorted signed shells. Count initial carries, solvable carries, coarse representatives; for the orbit variant also count anchored generated candidates, canonical rejects and surviving nonzero carry orbits. Report timeouts without treating them as completed validation.
+
+The 90-case inherited small panel is independently compared against complete original graph-residue enumeration. The orbit partition is separately checked against full integer balls in degrees 2,4,8 and squared radii 1 through 6. These are deterministic regression fixtures, not a held-out success-rate experiment. The new traversal also changes iteration order, which can change incumbent-dependent pruning; timing differences are not solely the ratio of orbit sizes.

@@ -1,0 +1,117 @@
+{
+  "candidates_priced": 1024,
+  "cheapest_energy": 24,
+  "cheapest_ties": 1,
+  "first_energy_cap": 36,
+  "attempts": [
+    {
+      "rounded_column_one_based": 908,
+      "axis_search": {
+        "factor_energy": 4,
+        "input_energy": 24,
+        "axis_energy": 6,
+        "nonzero_half_lags": [
+          [
+            2,
+            -1
+          ],
+          [
+            89,
+            1
+          ],
+          [
+            91,
+            -1
+          ],
+          [
+            195,
+            -1
+          ],
+          [
+            226,
+            -1
+          ],
+          [
+            228,
+            1
+          ]
+        ],
+        "off_diagonal_absolute_mass": 12,
+        "search": {
+          "square_patterns": 2,
+          "mass_excluded_patterns": 1,
+          "supports": 1,
+          "signed_candidates": 1,
+          "exact_correlation_matches": 1,
+          "nonintegral_divisions": 0,
+          "integral_divisions": 1
+        },
+        "status": "verified",
+        "factor": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            -1
+          ],
+          [
+            91,
+            -1
+          ],
+          [
+            286,
+            1
+          ]
+        ],
+        "saturated_lag_mass": true,
+        "inverse_denominator_bits": 315,
+        "axis_nonzero_coordinates": 71,
+        "axis_maximum_coordinate": 2,
+        "orbit_gram_entries_checked": 262144
+      },
+      "completion": {
+        "projected_cost": 1,
+        "cheapest_projected_ties": 1,
+        "projected_units_priced": 1024,
+        "projected_differences_priced": 523776,
+        "least_positive_unit_cost": 6,
+        "attempts": [
+          {
+            "unit_one_based": 487,
+            "subtract_one_based": 611,
+            "axis_search": {
+              "status": "direct candidate"
+            },
+            "status": "orthogonal second orbit"
+          }
+        ],
+        "status": "full frame"
+      }
+    }
+  ],
+  "status": "full frame",
+  "acquisition_seconds": 8.208,
+  "certificate": {
+    "dimension": 1024,
+    "columns_checked_mod_both": 1024,
+    "relative_shift": 2,
+    "binary_seed": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      12,
+      15
+    ],
+    "binary_distance": 8,
+    "minors": 52700,
+    "squared_minimum": 6,
+    "signed_shortest_vectors": 2048
+  },
+  "verification_seconds": 12.534,
+  "frame_npy_sha256": "af9ff17938343810529706a1824e5a3fc1279845c27af7fcda93d01f38a8f0b5",
+  "seconds": 20.748
+}

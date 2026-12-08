@@ -1,0 +1,7 @@
+# Constructing a full public frame from one previously found word
+
+Use the original frozen rank-1,024 public Gram and its public integral cyclotomic action, and supply column 615 of the original rounded Gram–Schmidt proposal. Its already published squared length is six. Freeze the source, supplied word, all input digests, scan order and caps before computing projected costs. The native slope, native coordinates, previous frame and parent shell files are excluded from this calculation.
+
+Generate the 512 rotations Z of the given word. Check the return to the negative word after 512 rotations and verify ZᵗGZ=6I exactly. Form P=6G−(GZ)(GZ)ᵗ. The squared cost of the orthogonal projection of an integral w is wᵗPw/6. Allow 60 seconds for setup.
+
+Scan all 1,024 written unit columns in index order. Only if needed, scan all e_i−e_j with i<j in lexicographic order. Each menu has a 60-second wall cap including lift and frame verification. Record all attempted projected costs and rejections using the histogram and fixed order. At cost one in P, form u=6w−Z(ZᵗGw). Check uᵗGu=6 and ZᵗGu=0. Generate the orbit Y of u, verify closure, YᵗGY=6I and ZᵗGY=0, then directly verify the full combined Gram of [Z,Y]. Stop on the first full frame. Record timeout, error or exhaustion; do not widen the menu. Save the new word and complete frame in public coordinates. No native comparison or parent minimum assumption is needed.

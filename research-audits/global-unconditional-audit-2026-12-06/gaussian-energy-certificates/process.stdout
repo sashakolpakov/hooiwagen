@@ -1,0 +1,1 @@
+{"all_statuses_match": true, "cases": 6, "checker_returncode": 0, "checker_seconds_including_startup": 0.07020029192790389, "construction_case_seconds": 0.002853916957974434, "status": "PASS", "statuses": ["excluded", "witness", "excluded", "witness", "witness", "invalid"], "worker_seconds": 0.07702374993823469}

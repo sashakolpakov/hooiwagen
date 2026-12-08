@@ -1,0 +1,7 @@
+{
+  "status": "PASS",
+  "returncode": 0,
+  "elapsed_seconds": 0.056651416933164,
+  "stdout": "{\n  \"status\": \"PASS\",\n  \"input\": {\n    \"n\": 128,\n    \"p\": 4294968833,\n    \"r\": 3579871529,\n    \"B\": 16\n  },\n  \"orbit_bounds\": {\n    \"nonzero_scalar_orbits\": 16777222,\n    \"sum_orbit_baseline_scaled_energy\": 768614886518390912,\n    \"affordable_baseline_scaled_limit\": 64424532495,\n    \"excluded_orbits_upper_bound\": 11930468,\n    \"distinct_raw_responses_through_degree_p_minus_1_lower_bound\": 4846754,\n    \"mean_baseline_energy_numerator\": 549756010752,\n    \"mean_baseline_energy_denominator\": 51539625996\n  },\n  \"elapsed_seconds\": 0.005664166063070297\n}\noriginal minimum intervals: 2146503342\nreparameterized minimum intervals: 2137831225\n",
+  "stderr": ""
+}

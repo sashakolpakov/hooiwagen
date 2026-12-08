@@ -1,0 +1,5 @@
+{
+  "seconds": 0.06083333306014538,
+  "status": "FAIL",
+  "traceback": "Traceback (most recent call last):\n  File \"/Users/sasha/morerumor/research-audits/global-unconditional-audit-2026-12-06/verify_projective_tensor_continuation.py\", line 102, in main\n    'documents':documents(),\n                ~~~~~~~~~^^\n  File \"/Users/sasha/morerumor/research-audits/global-unconditional-audit-2026-12-06/verify_projective_tensor_continuation.py\", line 91, in documents\n    assert (path.parent/dest).exists(),(name,dest)\n           ~~~~~~~~~~~~~~~~~~~~~~~~~^^\nAssertionError: ('README.md', 'log_2(e')\n"
+}

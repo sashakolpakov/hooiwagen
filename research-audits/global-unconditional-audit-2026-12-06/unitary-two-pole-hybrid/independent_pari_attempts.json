@@ -1,0 +1,16 @@
+[
+  {
+    "status": "CHECKER_SETUP_FAILURE",
+    "reason": "Initial independent control used the default 8 MB PARI stack, which overflowed, and conj(POLMOD), which GP rejects. No solver was rerun. Corrected to an explicit 600 MB stack and cyclotomic substitution x -> 1/x."
+  },
+  {
+    "returncode": 0,
+    "stdout": "PASS\n",
+    "stderr": "  ***   at top-level: check(nftrace(K,w*subst(lift(w),x,1/z))/64==3,\n  ***                       ^----------------------------------------\n  ***   not a function in function call\n  ***   at top-level: check(nftrace(K,w*subst(lift(w),x,1/z))/64==5,\n  ***                       ^----------------------------------------\n  ***   not a function in function call\n  ***   at top-level: check(nftrace(K,w*subst(lift(w),x,1/z))/64==4,\n  ***                       ^----------------------------------------\n  ***   not a function in function call\n"
+  },
+  {
+    "returncode": 0,
+    "stdout": "PASS\n",
+    "stderr": ""
+  }
+]

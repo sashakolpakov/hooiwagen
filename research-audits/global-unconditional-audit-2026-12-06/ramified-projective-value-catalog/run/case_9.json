@@ -1,0 +1,309 @@
+{
+  "input": {
+    "forms": [
+      {
+        "a": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "b": [
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "a": [
+          -1,
+          1,
+          0,
+          0
+        ],
+        "b": [
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "a": [
+          -1,
+          0,
+          0,
+          0
+        ],
+        "b": [
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "a": [
+          3,
+          4,
+          -10,
+          10
+        ],
+        "b": [
+          1,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    "id": "missing-projective-class-n4",
+    "n": 4,
+    "queries": [
+      [
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        340282366920938463463374607431768211456,
+        340282366920938463463374607431768211456,
+        340282366920938463463374607431768211456,
+        340282366920938463463374607431768211456
+      ],
+      [
+        340282366920938463463374607431768211457,
+        340282366920938463463374607431768211458,
+        340282366920938463463374607431768211459,
+        340282366920938463463374607431768211460
+      ],
+      [
+        1,
+        1,
+        340282366920938463463374607431768211456,
+        340282366920938463463374607431768211456
+      ]
+    ]
+  },
+  "result": {
+    "catalog": [
+      {
+        "prefix": [
+          0
+        ],
+        "primitive_valuations": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "root_class": 2,
+        "source_node": 0,
+        "valuations": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "x": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "y": [
+          1,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    "id": "missing-projective-class-n4",
+    "input_coefficient_bits": 41,
+    "input_sha256": "734d3f8040abc0f8ccbefdde7cc4cd0d81f2d52efd1168fdda69b3cb85bc06e3",
+    "max_input_coefficient_bits": 4,
+    "max_query_weight_bits": 129,
+    "n": 4,
+    "queries": [
+      {
+        "catalog_index": 0,
+        "minimum": "0",
+        "minimum_bits": 0,
+        "primitive_excess": "0",
+        "weighted_content": "0",
+        "weights": [
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "catalog_index": 0,
+        "minimum": "0",
+        "minimum_bits": 0,
+        "primitive_excess": "0",
+        "weighted_content": "0",
+        "weights": [
+          340282366920938463463374607431768211456,
+          340282366920938463463374607431768211456,
+          340282366920938463463374607431768211456,
+          340282366920938463463374607431768211456
+        ]
+      },
+      {
+        "catalog_index": 0,
+        "minimum": "0",
+        "minimum_bits": 0,
+        "primitive_excess": "0",
+        "weighted_content": "0",
+        "weights": [
+          340282366920938463463374607431768211457,
+          340282366920938463463374607431768211458,
+          340282366920938463463374607431768211459,
+          340282366920938463463374607431768211460
+        ]
+      },
+      {
+        "catalog_index": 0,
+        "minimum": "0",
+        "minimum_bits": 0,
+        "primitive_excess": "0",
+        "weighted_content": "0",
+        "weights": [
+          1,
+          1,
+          340282366920938463463374607431768211456,
+          340282366920938463463374607431768211456
+        ]
+      }
+    ],
+    "query_weight_bits": 1296,
+    "roots": [],
+    "rows": [
+      {
+        "a": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "b": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "coefficient_valuations": [
+          null,
+          0
+        ],
+        "content": 0,
+        "root_class": 0
+      },
+      {
+        "a": [
+          -1,
+          1,
+          0,
+          0
+        ],
+        "b": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "coefficient_valuations": [
+          1,
+          0
+        ],
+        "content": 0,
+        "root_class": 0
+      },
+      {
+        "a": [
+          -1,
+          0,
+          0,
+          0
+        ],
+        "b": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "coefficient_valuations": [
+          0,
+          0
+        ],
+        "content": 0,
+        "root_class": 1
+      },
+      {
+        "a": [
+          3,
+          4,
+          -10,
+          10
+        ],
+        "b": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "coefficient_valuations": [
+          0,
+          0
+        ],
+        "content": 0,
+        "root_class": 1
+      }
+    ],
+    "seconds": 0.0003422920126467943,
+    "stats": {
+      "branching_nodes": 0,
+      "calibration_rows": 4,
+      "catalog_size": 1,
+      "digit_offers": 0,
+      "field": {
+        "coefficient_products": 160,
+        "inverse_pivots": 0,
+        "inverse_updates": 0,
+        "multiplications": 10,
+        "pi_divisions": 1
+      },
+      "max_prefix_length": 1,
+      "query_comparisons": 4,
+      "query_terms": 16,
+      "terminal_nodes": 1,
+      "tree_nodes": 1,
+      "unit_inverses": 0
+    },
+    "status": "COMPLETE",
+    "tree": [
+      {
+        "catalog_index": 0,
+        "groups": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3
+          ],
+          []
+        ],
+        "id": 0,
+        "kind": "root_empty",
+        "selected_class": 2
+      }
+    ]
+  }
+}

@@ -1,0 +1,289 @@
+{
+  "status": "PASS",
+  "imports_constructor": false,
+  "cases": [
+    {
+      "id": "standard",
+      "forms": [
+        {
+          "degree": 2,
+          "dimension": 10,
+          "ranks": {
+            "canonical": 10,
+            "corrected": 4
+          },
+          "dual_norms": {
+            "canonical": "1/8",
+            "corrected": "1/16"
+          },
+          "canonical_features": 16,
+          "corrected_complex_features": 4,
+          "status": "PASS"
+        },
+        {
+          "degree": 4,
+          "dimension": 35,
+          "ranks": {
+            "canonical": 35,
+            "corrected": 9
+          },
+          "dual_norms": {
+            "canonical": "1/96",
+            "corrected": "1/256"
+          },
+          "canonical_features": 256,
+          "corrected_complex_features": 9,
+          "status": "PASS"
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "id": "unimodular_transport",
+      "forms": [
+        {
+          "degree": 2,
+          "dimension": 10,
+          "ranks": {
+            "canonical": 10,
+            "corrected": 4
+          },
+          "dual_norms": {
+            "canonical": "1/8",
+            "corrected": "1/16"
+          },
+          "canonical_features": 16,
+          "corrected_complex_features": 4,
+          "status": "PASS"
+        },
+        {
+          "degree": 4,
+          "dimension": 35,
+          "ranks": {
+            "canonical": 35,
+            "corrected": 9
+          },
+          "dual_norms": {
+            "canonical": "1/96",
+            "corrected": "1/256"
+          },
+          "canonical_features": 256,
+          "corrected_complex_features": 9,
+          "status": "PASS"
+        }
+      ],
+      "status": "PASS"
+    }
+  ],
+  "complete_balls": [
+    {
+      "id": "standard",
+      "bounds": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "box_points": 9,
+      "ball_size": 9,
+      "members": [
+        {
+          "vector": [
+            -1,
+            -1,
+            0,
+            0
+          ],
+          "energy": "2"
+        },
+        {
+          "vector": [
+            -1,
+            0,
+            0,
+            0
+          ],
+          "energy": "1"
+        },
+        {
+          "vector": [
+            -1,
+            1,
+            0,
+            0
+          ],
+          "energy": "2"
+        },
+        {
+          "vector": [
+            0,
+            -1,
+            0,
+            0
+          ],
+          "energy": "1"
+        },
+        {
+          "vector": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "energy": "0"
+        },
+        {
+          "vector": [
+            0,
+            1,
+            0,
+            0
+          ],
+          "energy": "1"
+        },
+        {
+          "vector": [
+            1,
+            -1,
+            0,
+            0
+          ],
+          "energy": "2"
+        },
+        {
+          "vector": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "energy": "1"
+        },
+        {
+          "vector": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "energy": "2"
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "id": "unimodular_transport",
+      "bounds": [
+        3,
+        3,
+        3,
+        1
+      ],
+      "box_points": 1029,
+      "ball_size": 9,
+      "members": [
+        {
+          "vector": [
+            -2,
+            0,
+            2,
+            -1
+          ],
+          "energy": "2"
+        },
+        {
+          "vector": [
+            -2,
+            1,
+            0,
+            0
+          ],
+          "energy": "1"
+        },
+        {
+          "vector": [
+            -2,
+            2,
+            -2,
+            1
+          ],
+          "energy": "2"
+        },
+        {
+          "vector": [
+            0,
+            -1,
+            2,
+            -1
+          ],
+          "energy": "1"
+        },
+        {
+          "vector": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "energy": "0"
+        },
+        {
+          "vector": [
+            0,
+            1,
+            -2,
+            1
+          ],
+          "energy": "1"
+        },
+        {
+          "vector": [
+            2,
+            -2,
+            2,
+            -1
+          ],
+          "energy": "2"
+        },
+        {
+          "vector": [
+            2,
+            -1,
+            0,
+            0
+          ],
+          "energy": "1"
+        },
+        {
+          "vector": [
+            2,
+            0,
+            -2,
+            1
+          ],
+          "energy": "2"
+        }
+      ],
+      "status": "PASS"
+    }
+  ],
+  "corruption_checks": [
+    {
+      "kind": "dual_norm",
+      "rejected": true,
+      "reason": "dual norm mismatch"
+    },
+    {
+      "kind": "corrected_gram",
+      "rejected": true,
+      "reason": "feature Gram mismatch"
+    },
+    {
+      "kind": "divisor",
+      "rejected": true,
+      "reason": "false integer divisor"
+    }
+  ],
+  "results_sha256": "1c02aec5f6c9738bdd848d20999db37be887b9b45854b8104d38894f63e28755",
+  "checker_sha256": "a71ec5bf4c2cd5eca72bb5e822214640e6ed19287e3e515850b9d6666ee4635b"
+}

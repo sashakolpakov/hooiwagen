@@ -1,0 +1,15 @@
+{
+  "arguments": [
+    "worker.py",
+    "1"
+  ],
+  "cap_seconds": 30,
+  "elapsed_seconds": 15.434095917036757,
+  "exit_code": 0,
+  "launch_or_wait_error": null,
+  "stderr": "case_1.stderr",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "stdout": "case_1.stdout",
+  "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "timed_out": false
+}

@@ -1,0 +1,71 @@
+{
+  "source_degree": 4,
+  "source_rank": 2,
+  "packed_degree": 8,
+  "cap": 8,
+  "p": 37,
+  "frobenius_eigenvalues": [
+    1,
+    31,
+    36,
+    6
+  ],
+  "kernel_sizes_distribution": {
+    "37": 34,
+    "1369": 3
+  },
+  "exceptional_lambda_for_dimension_two": [
+    6,
+    31,
+    36
+  ],
+  "kernel_members_with_repeats": 5365,
+  "distinct_residue_roots_including_zero": 4033,
+  "gaussian_roundings": 4033,
+  "rejected_above_cap": 3600,
+  "rejected_by_exact_rank_inside_cap": 0,
+  "all_reference_words": 21697,
+  "reference_ranks": {
+    "0": 1,
+    "1": 24,
+    "2": 408,
+    "3": 21264
+  },
+  "retained_signed_words_by_grade": {
+    "0": 1,
+    "1": 16,
+    "2": 32,
+    "3": 32,
+    "4": 64,
+    "5": 64,
+    "6": 96,
+    "7": 64,
+    "8": 64
+  },
+  "retained_count_including_zero": 433,
+  "least_nonzero_grade": 1,
+  "retained_signed_first_shell": 16,
+  "dense_packed_word": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "dense_feature_rank": 2,
+  "dense_source": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "complete_source_set_matches": true,
+  "source_set_sha256": "c08b3ae2eac9273505b87bf5955e365eaea3af1d6a7adfec1970af880ab8ba01"
+}

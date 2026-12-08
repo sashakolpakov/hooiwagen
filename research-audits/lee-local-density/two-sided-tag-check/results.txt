@@ -1,0 +1,5 @@
+n=8 p=17 root, zero-count histogram (8 checks), zero-count histogram (first 4), totals
+((3, 0), {0: 2656, 1: 1280, 2: 448}, {0: 3392, 1: 896, 2: 96}, {'groups': 336768, 'guarded_runs': 182784, 'runs': 245504, 'zero_groups': 1152, 'zero_runs': 128})
+n=8 p=31 root, zero-count histogram (8 checks), zero-count histogram (first 4), totals
+((7, 13), {0: 4384}, {0: 4384}, {'groups': 336768, 'guarded_runs': 182784, 'runs': 245504, 'zero_groups': 0, 'zero_runs': 0})
+additional single tag n=16 p=31 weight=6 root=(2, 11) zero_indices=[0, 15]

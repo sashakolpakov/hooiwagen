@@ -1,0 +1,5325 @@
+{
+  "manifest_sha256": "0eb57d6fea73c6b667882ad9569134c5a45891b20fa3fcc10cead2a047d10a83",
+  "scalar_fibers_checked": 1349,
+  "ties_examples": [
+    {
+      "h": 1,
+      "t": 1,
+      "minimum": 1,
+      "lifts": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "h": 3,
+      "t": 5,
+      "minimum": 5,
+      "lifts": [
+        [
+          -1,
+          2
+        ],
+        [
+          2,
+          1
+        ]
+      ]
+    }
+  ],
+  "cases": [
+    {
+      "p": 17,
+      "omega": 2,
+      "centered_h": -3,
+      "h": -3,
+      "M": 10,
+      "pair_minimum": 3,
+      "weighted_minimum": 3,
+      "pair_shell": 32,
+      "weighted_shell": 32,
+      "pair_words_through_cap": 32,
+      "weighted_words_through_cap": 32,
+      "first_winning_ordinary_energy": 5,
+      "winning_native_words_at_first_radius": 8,
+      "unsuccessful_native_words_tied_at_first_radius": 0,
+      "ordinary_minimum_squared": 5,
+      "strictly_earlier_nonzero_words": 0,
+      "strictly_earlier_occupied_shells": 0,
+      "all_native_words_at_first_winning_radius": 8,
+      "original_minimizers": [
+        [
+          -1,
+          -1,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          0
+        ],
+        [
+          -1,
+          0,
+          -1,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          -1,
+          0,
+          0,
+          0,
+          0,
+          -1,
+          -1,
+          0
+        ],
+        [
+          -1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          -1
+        ],
+        [
+          -1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          -1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          -1,
+          -1,
+          0,
+          0,
+          -1,
+          0,
+          0
+        ],
+        [
+          0,
+          -1,
+          0,
+          -1,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          -1,
+          -1
+        ],
+        [
+          0,
+          -1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          -1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          -1,
+          -1,
+          0,
+          0,
+          -1,
+          0
+        ],
+        [
+          0,
+          0,
+          -1,
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          -1,
+          0,
+          1,
+          0,
+          0,
+          -1
+        ],
+        [
+          0,
+          0,
+          0,
+          -1,
+          -1,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          -1,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          -1,
+          -1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          -1,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          -1,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          -1,
+          0,
+          -1
+        ],
+        [
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          -1,
+          0,
+          -1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          -1,
+          0,
+          -1,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          -1
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          -1,
+          0,
+          -1,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          0,
+          -1
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          -1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          -1,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "weighted_minimizers": [
+        [
+          -4,
+          0,
+          1,
+          0
+        ],
+        [
+          -3,
+          -3,
+          0,
+          -1
+        ],
+        [
+          -3,
+          -1,
+          -3,
+          0
+        ],
+        [
+          -3,
+          0,
+          -1,
+          3
+        ],
+        [
+          -3,
+          0,
+          3,
+          1
+        ],
+        [
+          -2,
+          1,
+          0,
+          0
+        ],
+        [
+          -1,
+          -3,
+          0,
+          3
+        ],
+        [
+          -1,
+          0,
+          -4,
+          0
+        ],
+        [
+          -1,
+          0,
+          0,
+          -2
+        ],
+        [
+          -1,
+          3,
+          3,
+          0
+        ],
+        [
+          0,
+          -4,
+          0,
+          1
+        ],
+        [
+          0,
+          -3,
+          -1,
+          -3
+        ],
+        [
+          0,
+          -2,
+          1,
+          0
+        ],
+        [
+          0,
+          -1,
+          0,
+          -4
+        ],
+        [
+          0,
+          -1,
+          3,
+          3
+        ],
+        [
+          0,
+          0,
+          -2,
+          1
+        ],
+        [
+          0,
+          0,
+          2,
+          -1
+        ],
+        [
+          0,
+          1,
+          -3,
+          -3
+        ],
+        [
+          0,
+          1,
+          0,
+          4
+        ],
+        [
+          0,
+          2,
+          -1,
+          0
+        ],
+        [
+          0,
+          3,
+          1,
+          3
+        ],
+        [
+          0,
+          4,
+          0,
+          -1
+        ],
+        [
+          1,
+          -3,
+          -3,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          2
+        ],
+        [
+          1,
+          0,
+          4,
+          0
+        ],
+        [
+          1,
+          3,
+          0,
+          -3
+        ],
+        [
+          2,
+          -1,
+          0,
+          0
+        ],
+        [
+          3,
+          0,
+          -3,
+          -1
+        ],
+        [
+          3,
+          0,
+          1,
+          -3
+        ],
+        [
+          3,
+          1,
+          3,
+          0
+        ],
+        [
+          3,
+          3,
+          0,
+          1
+        ],
+        [
+          4,
+          0,
+          -1,
+          0
+        ]
+      ]
+    },
+    {
+      "p": 17,
+      "omega": 8,
+      "centered_h": 8,
+      "h": 8,
+      "M": 65,
+      "pair_minimum": 2,
+      "weighted_minimum": 2,
+      "pair_shell": 8,
+      "weighted_shell": 8,
+      "pair_words_through_cap": 24,
+      "weighted_words_through_cap": 24,
+      "first_winning_ordinary_energy": 65,
+      "winning_native_words_at_first_radius": 8,
+      "unsuccessful_native_words_tied_at_first_radius": 40,
+      "ordinary_minimum_squared": 5,
+      "strictly_earlier_nonzero_words": 1176,
+      "strictly_earlier_occupied_shells": 53,
+      "all_native_words_at_first_winning_radius": 48,
+      "original_minimizers": [
+        [
+          -1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          -1
+        ],
+        [
+          0,
+          -1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          -1,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          -1,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          -1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "weighted_minimizers": [
+        [
+          -8,
+          1,
+          0,
+          0
+        ],
+        [
+          -1,
+          0,
+          0,
+          -8
+        ],
+        [
+          0,
+          -8,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          -8,
+          1
+        ],
+        [
+          0,
+          0,
+          8,
+          -1
+        ],
+        [
+          0,
+          8,
+          -1,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          8
+        ],
+        [
+          8,
+          -1,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "p": 17,
+      "omega": 9,
+      "centered_h": 7,
+      "h": 7,
+      "M": 50,
+      "pair_minimum": 3,
+      "weighted_minimum": 3,
+      "pair_shell": 32,
+      "weighted_shell": 32,
+      "pair_words_through_cap": 32,
+      "weighted_words_through_cap": 32,
+      "first_winning_ordinary_energy": 51,
+      "winning_native_words_at_first_radius": 8,
+      "unsuccessful_native_words_tied_at_first_radius": 56,
+      "ordinary_minimum_squared": 5,
+      "strictly_earlier_nonzero_words": 736,
+      "strictly_earlier_occupied_shells": 40,
+      "all_native_words_at_first_winning_radius": 64,
+      "original_minimizers": [
+        [
+          -1,
+          -1,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          0
+        ],
+        [
+          -1,
+          0,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          -1
+        ],
+        [
+          -1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          -1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          -1,
+          0
+        ],
+        [
+          -1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          -1,
+          0,
+          1,
+          0,
+          0,
+          -1,
+          0,
+          0
+        ],
+        [
+          0,
+          -1,
+          -1,
+          0,
+          0,
+          -1,
+          0,
+          0
+        ],
+        [
+          0,
+          -1,
+          0,
+          -1,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          -1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          -1
+        ],
+        [
+          0,
+          -1,
+          0,
+          1,
+          0,
+          0,
+          -1,
+          0
+        ],
+        [
+          0,
+          0,
+          -1,
+          -1,
+          0,
+          0,
+          -1,
+          0
+        ],
+        [
+          0,
+          0,
+          -1,
+          0,
+          -1,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          -1,
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          -1,
+          -1,
+          -1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          -1,
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          -1,
+          0,
+          -1
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          -1,
+          0,
+          -1,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          -1
+        ],
+        [
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          -1,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          -1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          -1,
+          -1
+        ],
+        [
+          0,
+          1,
+          0,
+          1,
+          -1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          -1,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          0,
+          -1
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          -1,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          -1,
+          -1,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "weighted_minimizers": [
+        [
+          -8,
+          -1,
+          0,
+          0
+        ],
+        [
+          -7,
+          -7,
+          0,
+          -1
+        ],
+        [
+          -7,
+          0,
+          -6,
+          0
+        ],
+        [
+          -7,
+          0,
+          -1,
+          7
+        ],
+        [
+          -7,
+          1,
+          0,
+          1
+        ],
+        [
+          -6,
+          0,
+          7,
+          0
+        ],
+        [
+          -1,
+          -7,
+          1,
+          0
+        ],
+        [
+          -1,
+          0,
+          -1,
+          -7
+        ],
+        [
+          -1,
+          0,
+          0,
+          8
+        ],
+        [
+          -1,
+          7,
+          7,
+          0
+        ],
+        [
+          0,
+          -8,
+          -1,
+          0
+        ],
+        [
+          0,
+          -7,
+          0,
+          -6
+        ],
+        [
+          0,
+          -6,
+          0,
+          7
+        ],
+        [
+          0,
+          -1,
+          -7,
+          1
+        ],
+        [
+          0,
+          -1,
+          7,
+          7
+        ],
+        [
+          0,
+          0,
+          -8,
+          -1
+        ],
+        [
+          0,
+          0,
+          8,
+          1
+        ],
+        [
+          0,
+          1,
+          -7,
+          -7
+        ],
+        [
+          0,
+          1,
+          7,
+          -1
+        ],
+        [
+          0,
+          6,
+          0,
+          -7
+        ],
+        [
+          0,
+          7,
+          0,
+          6
+        ],
+        [
+          0,
+          8,
+          1,
+          0
+        ],
+        [
+          1,
+          -7,
+          -7,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          -8
+        ],
+        [
+          1,
+          0,
+          1,
+          7
+        ],
+        [
+          1,
+          7,
+          -1,
+          0
+        ],
+        [
+          6,
+          0,
+          -7,
+          0
+        ],
+        [
+          7,
+          -1,
+          0,
+          -1
+        ],
+        [
+          7,
+          0,
+          1,
+          -7
+        ],
+        [
+          7,
+          0,
+          6,
+          0
+        ],
+        [
+          7,
+          7,
+          0,
+          1
+        ],
+        [
+          8,
+          1,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "p": 17,
+      "omega": 15,
+      "centered_h": 1,
+      "h": 18,
+      "M": 325,
+      "pair_minimum": 2,
+      "weighted_minimum": 2,
+      "pair_shell": 8,
+      "weighted_shell": 8,
+      "pair_words_through_cap": 24,
+      "weighted_words_through_cap": 24,
+      "first_winning_ordinary_energy": 289,
+      "winning_native_words_at_first_radius": 8,
+      "unsuccessful_native_words_tied_at_first_radius": 264,
+      "ordinary_minimum_squared": 5,
+      "strictly_earlier_nonzero_words": 23912,
+      "strictly_earlier_occupied_shells": 275,
+      "all_native_words_at_first_winning_radius": 272,
+      "original_minimizers": [
+        [
+          -1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          -1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          -1,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          -1
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          -1,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          -1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "weighted_minimizers": [
+        [
+          -17,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          -17,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          -17,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          -17
+        ],
+        [
+          0,
+          0,
+          0,
+          17
+        ],
+        [
+          0,
+          0,
+          17,
+          0
+        ],
+        [
+          0,
+          17,
+          0,
+          0
+        ],
+        [
+          17,
+          0,
+          0,
+          0
+        ]
+      ],
+      "unadjusted_centered_lift": {
+        "M": 2,
+        "nonzero_image_minimum_through_cap": 3,
+        "native_shell_size": 8,
+        "off_origin_fiber_extremizers": 16,
+        "predicted_pair_minimum": 2
+      }
+    },
+    {
+      "p": 41,
+      "omega": 3,
+      "centered_h": -4,
+      "h": -4,
+      "M": 17,
+      "pair_minimum": 3,
+      "weighted_minimum": 3,
+      "pair_shell": 16,
+      "weighted_shell": 16,
+      "pair_words_through_cap": 16,
+      "weighted_words_through_cap": 16,
+      "first_winning_ordinary_energy": 10,
+      "winning_native_words_at_first_radius": 8,
+      "unsuccessful_native_words_tied_at_first_radius": 0,
+      "ordinary_minimum_squared": 7,
+      "strictly_earlier_nonzero_words": 8,
+      "strictly_earlier_occupied_shells": 1,
+      "all_native_words_at_first_winning_radius": 8,
+      "original_minimizers": [
+        [
+          -1,
+          -1,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          0
+        ],
+        [
+          -1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          -1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          -1,
+          -1,
+          0,
+          0,
+          -1,
+          0,
+          0
+        ],
+        [
+          0,
+          -1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          -1,
+          -1,
+          0,
+          0,
+          -1,
+          0
+        ],
+        [
+          0,
+          0,
+          -1,
+          0,
+          -1,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          -1,
+          0,
+          -1,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          -1
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          -1,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          -1,
+          0,
+          -1
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          0,
+          -1
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          -1,
+          0,
+          -1,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "weighted_minimizers": [
+        [
+          -5,
+          0,
+          -4,
+          0
+        ],
+        [
+          -4,
+          0,
+          5,
+          0
+        ],
+        [
+          -3,
+          1,
+          0,
+          0
+        ],
+        [
+          -1,
+          0,
+          0,
+          -3
+        ],
+        [
+          0,
+          -5,
+          0,
+          -4
+        ],
+        [
+          0,
+          -4,
+          0,
+          5
+        ],
+        [
+          0,
+          -3,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          -3,
+          1
+        ],
+        [
+          0,
+          0,
+          3,
+          -1
+        ],
+        [
+          0,
+          3,
+          -1,
+          0
+        ],
+        [
+          0,
+          4,
+          0,
+          -5
+        ],
+        [
+          0,
+          5,
+          0,
+          4
+        ],
+        [
+          1,
+          0,
+          0,
+          3
+        ],
+        [
+          3,
+          -1,
+          0,
+          0
+        ],
+        [
+          4,
+          0,
+          -5,
+          0
+        ],
+        [
+          5,
+          0,
+          4,
+          0
+        ]
+      ]
+    },
+    {
+      "p": 41,
+      "omega": 14,
+      "centered_h": -15,
+      "h": -15,
+      "M": 226,
+      "pair_minimum": 3,
+      "weighted_minimum": 3,
+      "pair_shell": 16,
+      "weighted_shell": 16,
+      "pair_words_through_cap": 16,
+      "weighted_words_through_cap": 16,
+      "first_winning_ordinary_energy": 197,
+      "winning_native_words_at_first_radius": 8,
+      "unsuccessful_native_words_tied_at_first_radius": 8,
+      "ordinary_minimum_squared": 7,
+      "strictly_earlier_nonzero_words": 4632,
+      "strictly_earlier_occupied_shells": 159,
+      "all_native_words_at_first_winning_radius": 16,
+      "original_minimizers": [
+        [
+          -1,
+          -1,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          0
+        ],
+        [
+          -1,
+          0,
+          0,
+          0,
+          0,
+          -1,
+          0,
+          -1
+        ],
+        [
+          -1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          -1,
+          -1,
+          0,
+          0,
+          -1,
+          0,
+          0
+        ],
+        [
+          0,
+          -1,
+          0,
+          0,
+          1,
+          0,
+          -1,
+          0
+        ],
+        [
+          0,
+          0,
+          -1,
+          -1,
+          0,
+          0,
+          -1,
+          0
+        ],
+        [
+          0,
+          0,
+          -1,
+          0,
+          0,
+          1,
+          0,
+          -1
+        ],
+        [
+          0,
+          0,
+          0,
+          -1,
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          -1,
+          0,
+          -1,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          -1,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          -1,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          0,
+          -1
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "weighted_minimizers": [
+        [
+          -15,
+          -1,
+          15,
+          0
+        ],
+        [
+          -15,
+          0,
+          -15,
+          -1
+        ],
+        [
+          -14,
+          1,
+          0,
+          0
+        ],
+        [
+          -1,
+          0,
+          0,
+          -14
+        ],
+        [
+          -1,
+          15,
+          0,
+          15
+        ],
+        [
+          0,
+          -15,
+          -1,
+          15
+        ],
+        [
+          0,
+          -14,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          -14,
+          1
+        ],
+        [
+          0,
+          0,
+          14,
+          -1
+        ],
+        [
+          0,
+          14,
+          -1,
+          0
+        ],
+        [
+          0,
+          15,
+          1,
+          -15
+        ],
+        [
+          1,
+          -15,
+          0,
+          -15
+        ],
+        [
+          1,
+          0,
+          0,
+          14
+        ],
+        [
+          14,
+          -1,
+          0,
+          0
+        ],
+        [
+          15,
+          0,
+          15,
+          1
+        ],
+        [
+          15,
+          1,
+          -15,
+          0
+        ]
+      ]
+    },
+    {
+      "p": 41,
+      "omega": 27,
+      "centered_h": 13,
+      "h": 13,
+      "M": 170,
+      "pair_minimum": 3,
+      "weighted_minimum": 3,
+      "pair_shell": 8,
+      "weighted_shell": 8,
+      "pair_words_through_cap": 8,
+      "weighted_words_through_cap": 8,
+      "first_winning_ordinary_energy": 197,
+      "winning_native_words_at_first_radius": 8,
+      "unsuccessful_native_words_tied_at_first_radius": 8,
+      "ordinary_minimum_squared": 7,
+      "strictly_earlier_nonzero_words": 4632,
+      "strictly_earlier_occupied_shells": 159,
+      "all_native_words_at_first_winning_radius": 16,
+      "original_minimizers": [
+        [
+          -1,
+          -1,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          0
+        ],
+        [
+          -1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          -1,
+          -1,
+          0,
+          0,
+          -1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          -1,
+          -1,
+          0,
+          0,
+          -1,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          0,
+          -1
+        ],
+        [
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "weighted_minimizers": [
+        [
+          -14,
+          -1,
+          0,
+          0
+        ],
+        [
+          -1,
+          0,
+          0,
+          14
+        ],
+        [
+          0,
+          -14,
+          -1,
+          0
+        ],
+        [
+          0,
+          0,
+          -14,
+          -1
+        ],
+        [
+          0,
+          0,
+          14,
+          1
+        ],
+        [
+          0,
+          14,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          -14
+        ],
+        [
+          14,
+          1,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "p": 41,
+      "omega": 38,
+      "centered_h": 2,
+      "h": 2,
+      "M": 5,
+      "pair_minimum": 3,
+      "weighted_minimum": 3,
+      "pair_shell": 8,
+      "weighted_shell": 8,
+      "pair_words_through_cap": 8,
+      "weighted_words_through_cap": 8,
+      "first_winning_ordinary_energy": 10,
+      "winning_native_words_at_first_radius": 8,
+      "unsuccessful_native_words_tied_at_first_radius": 0,
+      "ordinary_minimum_squared": 7,
+      "strictly_earlier_nonzero_words": 8,
+      "strictly_earlier_occupied_shells": 1,
+      "all_native_words_at_first_winning_radius": 8,
+      "original_minimizers": [
+        [
+          -1,
+          -1,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          0
+        ],
+        [
+          -1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          -1,
+          -1,
+          0,
+          0,
+          -1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          -1,
+          -1,
+          0,
+          0,
+          -1,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          0,
+          -1
+        ],
+        [
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "weighted_minimizers": [
+        [
+          -3,
+          -1,
+          0,
+          0
+        ],
+        [
+          -1,
+          0,
+          0,
+          3
+        ],
+        [
+          0,
+          -3,
+          -1,
+          0
+        ],
+        [
+          0,
+          0,
+          -3,
+          -1
+        ],
+        [
+          0,
+          0,
+          3,
+          1
+        ],
+        [
+          0,
+          3,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          -3
+        ],
+        [
+          3,
+          1,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "p": 73,
+      "omega": 10,
+      "centered_h": -11,
+      "h": -11,
+      "M": 122,
+      "pair_minimum": 3,
+      "weighted_minimum": 3,
+      "pair_shell": 8,
+      "weighted_shell": 8,
+      "pair_words_through_cap": 8,
+      "weighted_words_through_cap": 8,
+      "first_winning_ordinary_energy": 101,
+      "winning_native_words_at_first_radius": 8,
+      "unsuccessful_native_words_tied_at_first_radius": 8,
+      "ordinary_minimum_squared": 9,
+      "strictly_earlier_nonzero_words": 672,
+      "strictly_earlier_occupied_shells": 49,
+      "all_native_words_at_first_winning_radius": 16,
+      "original_minimizers": [
+        [
+          -1,
+          -1,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          0
+        ],
+        [
+          -1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          -1,
+          -1,
+          0,
+          0,
+          -1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          -1,
+          -1,
+          0,
+          0,
+          -1,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          0,
+          -1
+        ],
+        [
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "weighted_minimizers": [
+        [
+          -10,
+          1,
+          0,
+          0
+        ],
+        [
+          -1,
+          0,
+          0,
+          -10
+        ],
+        [
+          0,
+          -10,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          -10,
+          1
+        ],
+        [
+          0,
+          0,
+          10,
+          -1
+        ],
+        [
+          0,
+          10,
+          -1,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          10
+        ],
+        [
+          10,
+          -1,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "p": 73,
+      "omega": 22,
+      "centered_h": -23,
+      "h": -23,
+      "M": 530,
+      "pair_minimum": 3,
+      "weighted_minimum": 3,
+      "pair_shell": 8,
+      "weighted_shell": 8,
+      "pair_words_through_cap": 8,
+      "weighted_words_through_cap": 8,
+      "first_winning_ordinary_energy": 485,
+      "winning_native_words_at_first_radius": 8,
+      "unsuccessful_native_words_tied_at_first_radius": 56,
+      "ordinary_minimum_squared": 9,
+      "strictly_earlier_nonzero_words": 15960,
+      "strictly_earlier_occupied_shells": 403,
+      "all_native_words_at_first_winning_radius": 64,
+      "original_minimizers": [
+        [
+          -1,
+          -1,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          0
+        ],
+        [
+          -1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          -1,
+          -1,
+          0,
+          0,
+          -1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          -1,
+          -1,
+          0,
+          0,
+          -1,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          0,
+          -1
+        ],
+        [
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "weighted_minimizers": [
+        [
+          -22,
+          1,
+          0,
+          0
+        ],
+        [
+          -1,
+          0,
+          0,
+          -22
+        ],
+        [
+          0,
+          -22,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          -22,
+          1
+        ],
+        [
+          0,
+          0,
+          22,
+          -1
+        ],
+        [
+          0,
+          22,
+          -1,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          22
+        ],
+        [
+          22,
+          -1,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "p": 73,
+      "omega": 51,
+      "centered_h": 21,
+      "h": 21,
+      "M": 442,
+      "pair_minimum": 3,
+      "weighted_minimum": 3,
+      "pair_shell": 8,
+      "weighted_shell": 8,
+      "pair_words_through_cap": 8,
+      "weighted_words_through_cap": 8,
+      "first_winning_ordinary_energy": 485,
+      "winning_native_words_at_first_radius": 8,
+      "unsuccessful_native_words_tied_at_first_radius": 56,
+      "ordinary_minimum_squared": 9,
+      "strictly_earlier_nonzero_words": 15960,
+      "strictly_earlier_occupied_shells": 403,
+      "all_native_words_at_first_winning_radius": 64,
+      "original_minimizers": [
+        [
+          -1,
+          -1,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          0
+        ],
+        [
+          -1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          -1,
+          -1,
+          0,
+          0,
+          -1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          -1,
+          -1,
+          0,
+          0,
+          -1,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          0,
+          -1
+        ],
+        [
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "weighted_minimizers": [
+        [
+          -22,
+          -1,
+          0,
+          0
+        ],
+        [
+          -1,
+          0,
+          0,
+          22
+        ],
+        [
+          0,
+          -22,
+          -1,
+          0
+        ],
+        [
+          0,
+          0,
+          -22,
+          -1
+        ],
+        [
+          0,
+          0,
+          22,
+          1
+        ],
+        [
+          0,
+          22,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          -22
+        ],
+        [
+          22,
+          1,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "p": 73,
+      "omega": 63,
+      "centered_h": 9,
+      "h": 9,
+      "M": 82,
+      "pair_minimum": 3,
+      "weighted_minimum": 3,
+      "pair_shell": 8,
+      "weighted_shell": 8,
+      "pair_words_through_cap": 8,
+      "weighted_words_through_cap": 8,
+      "first_winning_ordinary_energy": 101,
+      "winning_native_words_at_first_radius": 8,
+      "unsuccessful_native_words_tied_at_first_radius": 8,
+      "ordinary_minimum_squared": 9,
+      "strictly_earlier_nonzero_words": 672,
+      "strictly_earlier_occupied_shells": 49,
+      "all_native_words_at_first_winning_radius": 16,
+      "original_minimizers": [
+        [
+          -1,
+          -1,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          0
+        ],
+        [
+          -1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          -1,
+          -1,
+          0,
+          0,
+          -1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          -1,
+          -1,
+          0,
+          0,
+          -1,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          0,
+          -1
+        ],
+        [
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "weighted_minimizers": [
+        [
+          -10,
+          -1,
+          0,
+          0
+        ],
+        [
+          -1,
+          0,
+          0,
+          10
+        ],
+        [
+          0,
+          -10,
+          -1,
+          0
+        ],
+        [
+          0,
+          0,
+          -10,
+          -1
+        ],
+        [
+          0,
+          0,
+          10,
+          1
+        ],
+        [
+          0,
+          10,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          -10
+        ],
+        [
+          10,
+          1,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "p": 97,
+      "omega": 33,
+      "centered_h": -34,
+      "h": -34,
+      "M": 1157,
+      "pair_minimum": 3,
+      "weighted_minimum": 3,
+      "pair_shell": 8,
+      "weighted_shell": 8,
+      "pair_words_through_cap": 8,
+      "weighted_words_through_cap": 8,
+      "first_winning_ordinary_energy": 1090,
+      "winning_native_words_at_first_radius": 8,
+      "unsuccessful_native_words_tied_at_first_radius": 184,
+      "ordinary_minimum_squared": 13,
+      "strictly_earlier_nonzero_words": 60264,
+      "strictly_earlier_occupied_shells": 968,
+      "all_native_words_at_first_winning_radius": 192,
+      "original_minimizers": [
+        [
+          -1,
+          -1,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          0
+        ],
+        [
+          -1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          -1,
+          -1,
+          0,
+          0,
+          -1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          -1,
+          -1,
+          0,
+          0,
+          -1,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          0,
+          -1
+        ],
+        [
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "weighted_minimizers": [
+        [
+          -33,
+          1,
+          0,
+          0
+        ],
+        [
+          -1,
+          0,
+          0,
+          -33
+        ],
+        [
+          0,
+          -33,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          -33,
+          1
+        ],
+        [
+          0,
+          0,
+          33,
+          -1
+        ],
+        [
+          0,
+          33,
+          -1,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          33
+        ],
+        [
+          33,
+          -1,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "p": 97,
+      "omega": 47,
+      "centered_h": -48,
+      "h": -48,
+      "M": 2305,
+      "pair_minimum": 3,
+      "weighted_minimum": 3,
+      "pair_shell": 8,
+      "weighted_shell": 8,
+      "pair_words_through_cap": 8,
+      "weighted_words_through_cap": 8,
+      "first_winning_ordinary_energy": 2210,
+      "winning_native_words_at_first_radius": 8,
+      "unsuccessful_native_words_tied_at_first_radius": 408,
+      "ordinary_minimum_squared": 13,
+      "strictly_earlier_nonzero_words": 247960,
+      "strictly_earlier_occupied_shells": 2076,
+      "all_native_words_at_first_winning_radius": 416,
+      "original_minimizers": [
+        [
+          -1,
+          -1,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          0
+        ],
+        [
+          -1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          -1,
+          -1,
+          0,
+          0,
+          -1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          -1,
+          -1,
+          0,
+          0,
+          -1,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          0,
+          -1
+        ],
+        [
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "weighted_minimizers": [
+        [
+          -47,
+          1,
+          0,
+          0
+        ],
+        [
+          -1,
+          0,
+          0,
+          -47
+        ],
+        [
+          0,
+          -47,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          -47,
+          1
+        ],
+        [
+          0,
+          0,
+          47,
+          -1
+        ],
+        [
+          0,
+          47,
+          -1,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          47
+        ],
+        [
+          47,
+          -1,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "p": 97,
+      "omega": 50,
+      "centered_h": 46,
+      "h": 46,
+      "M": 2117,
+      "pair_minimum": 3,
+      "weighted_minimum": 3,
+      "pair_shell": 8,
+      "weighted_shell": 8,
+      "pair_words_through_cap": 8,
+      "weighted_words_through_cap": 8,
+      "first_winning_ordinary_energy": 2210,
+      "winning_native_words_at_first_radius": 8,
+      "unsuccessful_native_words_tied_at_first_radius": 408,
+      "ordinary_minimum_squared": 13,
+      "strictly_earlier_nonzero_words": 247960,
+      "strictly_earlier_occupied_shells": 2076,
+      "all_native_words_at_first_winning_radius": 416,
+      "original_minimizers": [
+        [
+          -1,
+          -1,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          0
+        ],
+        [
+          -1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          -1,
+          -1,
+          0,
+          0,
+          -1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          -1,
+          -1,
+          0,
+          0,
+          -1,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          0,
+          -1
+        ],
+        [
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "weighted_minimizers": [
+        [
+          -47,
+          -1,
+          0,
+          0
+        ],
+        [
+          -1,
+          0,
+          0,
+          47
+        ],
+        [
+          0,
+          -47,
+          -1,
+          0
+        ],
+        [
+          0,
+          0,
+          -47,
+          -1
+        ],
+        [
+          0,
+          0,
+          47,
+          1
+        ],
+        [
+          0,
+          47,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          -47
+        ],
+        [
+          47,
+          1,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "p": 97,
+      "omega": 64,
+      "centered_h": 32,
+      "h": 32,
+      "M": 1025,
+      "pair_minimum": 3,
+      "weighted_minimum": 3,
+      "pair_shell": 8,
+      "weighted_shell": 8,
+      "pair_words_through_cap": 8,
+      "weighted_words_through_cap": 8,
+      "first_winning_ordinary_energy": 1090,
+      "winning_native_words_at_first_radius": 8,
+      "unsuccessful_native_words_tied_at_first_radius": 184,
+      "ordinary_minimum_squared": 13,
+      "strictly_earlier_nonzero_words": 60264,
+      "strictly_earlier_occupied_shells": 968,
+      "all_native_words_at_first_winning_radius": 192,
+      "original_minimizers": [
+        [
+          -1,
+          -1,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          0
+        ],
+        [
+          -1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          -1,
+          -1,
+          0,
+          0,
+          -1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          -1,
+          -1,
+          0,
+          0,
+          -1,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          0,
+          -1
+        ],
+        [
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "weighted_minimizers": [
+        [
+          -33,
+          -1,
+          0,
+          0
+        ],
+        [
+          -1,
+          0,
+          0,
+          33
+        ],
+        [
+          0,
+          -33,
+          -1,
+          0
+        ],
+        [
+          0,
+          0,
+          -33,
+          -1
+        ],
+        [
+          0,
+          0,
+          33,
+          1
+        ],
+        [
+          0,
+          33,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          -33
+        ],
+        [
+          33,
+          1,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "p": 113,
+      "omega": 18,
+      "centered_h": -19,
+      "h": -19,
+      "M": 362,
+      "pair_minimum": 3,
+      "weighted_minimum": 3,
+      "pair_shell": 8,
+      "weighted_shell": 8,
+      "pair_words_through_cap": 8,
+      "weighted_words_through_cap": 8,
+      "first_winning_ordinary_energy": 325,
+      "winning_native_words_at_first_radius": 8,
+      "unsuccessful_native_words_tied_at_first_radius": 24,
+      "ordinary_minimum_squared": 11,
+      "strictly_earlier_nonzero_words": 4632,
+      "strictly_earlier_occupied_shells": 211,
+      "all_native_words_at_first_winning_radius": 32,
+      "original_minimizers": [
+        [
+          -1,
+          -1,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          0
+        ],
+        [
+          -1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          -1,
+          -1,
+          0,
+          0,
+          -1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          -1,
+          -1,
+          0,
+          0,
+          -1,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          0,
+          -1
+        ],
+        [
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "weighted_minimizers": [
+        [
+          -18,
+          1,
+          0,
+          0
+        ],
+        [
+          -1,
+          0,
+          0,
+          -18
+        ],
+        [
+          0,
+          -18,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          -18,
+          1
+        ],
+        [
+          0,
+          0,
+          18,
+          -1
+        ],
+        [
+          0,
+          18,
+          -1,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          18
+        ],
+        [
+          18,
+          -1,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "p": 113,
+      "omega": 44,
+      "centered_h": -45,
+      "h": -45,
+      "M": 2026,
+      "pair_minimum": 3,
+      "weighted_minimum": 3,
+      "pair_shell": 8,
+      "weighted_shell": 8,
+      "pair_words_through_cap": 8,
+      "weighted_words_through_cap": 8,
+      "first_winning_ordinary_energy": 1937,
+      "winning_native_words_at_first_radius": 8,
+      "unsuccessful_native_words_tied_at_first_radius": 152,
+      "ordinary_minimum_squared": 11,
+      "strictly_earlier_nonzero_words": 164032,
+      "strictly_earlier_occupied_shells": 1776,
+      "all_native_words_at_first_winning_radius": 160,
+      "original_minimizers": [
+        [
+          -1,
+          -1,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          0
+        ],
+        [
+          -1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          -1,
+          -1,
+          0,
+          0,
+          -1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          -1,
+          -1,
+          0,
+          0,
+          -1,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          0,
+          -1
+        ],
+        [
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "weighted_minimizers": [
+        [
+          -44,
+          1,
+          0,
+          0
+        ],
+        [
+          -1,
+          0,
+          0,
+          -44
+        ],
+        [
+          0,
+          -44,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          -44,
+          1
+        ],
+        [
+          0,
+          0,
+          44,
+          -1
+        ],
+        [
+          0,
+          44,
+          -1,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          44
+        ],
+        [
+          44,
+          -1,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "p": 113,
+      "omega": 69,
+      "centered_h": 43,
+      "h": 43,
+      "M": 1850,
+      "pair_minimum": 3,
+      "weighted_minimum": 3,
+      "pair_shell": 8,
+      "weighted_shell": 8,
+      "pair_words_through_cap": 8,
+      "weighted_words_through_cap": 8,
+      "first_winning_ordinary_energy": 1937,
+      "winning_native_words_at_first_radius": 8,
+      "unsuccessful_native_words_tied_at_first_radius": 152,
+      "ordinary_minimum_squared": 11,
+      "strictly_earlier_nonzero_words": 164032,
+      "strictly_earlier_occupied_shells": 1776,
+      "all_native_words_at_first_winning_radius": 160,
+      "original_minimizers": [
+        [
+          -1,
+          -1,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          0
+        ],
+        [
+          -1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          -1,
+          -1,
+          0,
+          0,
+          -1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          -1,
+          -1,
+          0,
+          0,
+          -1,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          0,
+          -1
+        ],
+        [
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "weighted_minimizers": [
+        [
+          -44,
+          -1,
+          0,
+          0
+        ],
+        [
+          -1,
+          0,
+          0,
+          44
+        ],
+        [
+          0,
+          -44,
+          -1,
+          0
+        ],
+        [
+          0,
+          0,
+          -44,
+          -1
+        ],
+        [
+          0,
+          0,
+          44,
+          1
+        ],
+        [
+          0,
+          44,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          -44
+        ],
+        [
+          44,
+          1,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "p": 113,
+      "omega": 95,
+      "centered_h": 17,
+      "h": 17,
+      "M": 290,
+      "pair_minimum": 3,
+      "weighted_minimum": 3,
+      "pair_shell": 8,
+      "weighted_shell": 8,
+      "pair_words_through_cap": 8,
+      "weighted_words_through_cap": 8,
+      "first_winning_ordinary_energy": 325,
+      "winning_native_words_at_first_radius": 8,
+      "unsuccessful_native_words_tied_at_first_radius": 24,
+      "ordinary_minimum_squared": 11,
+      "strictly_earlier_nonzero_words": 4632,
+      "strictly_earlier_occupied_shells": 211,
+      "all_native_words_at_first_winning_radius": 32,
+      "original_minimizers": [
+        [
+          -1,
+          -1,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          0
+        ],
+        [
+          -1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          -1,
+          -1,
+          0,
+          0,
+          -1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          -1,
+          -1,
+          0,
+          0,
+          -1,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          0,
+          -1
+        ],
+        [
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "weighted_minimizers": [
+        [
+          -18,
+          -1,
+          0,
+          0
+        ],
+        [
+          -1,
+          0,
+          0,
+          18
+        ],
+        [
+          0,
+          -18,
+          -1,
+          0
+        ],
+        [
+          0,
+          0,
+          -18,
+          -1
+        ],
+        [
+          0,
+          0,
+          18,
+          1
+        ],
+        [
+          0,
+          18,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          -18
+        ],
+        [
+          18,
+          1,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "p": 193,
+      "omega": 9,
+      "centered_h": -10,
+      "h": -10,
+      "M": 101,
+      "pair_minimum": 3,
+      "weighted_minimum": 3,
+      "pair_shell": 8,
+      "weighted_shell": 8,
+      "pair_words_through_cap": 8,
+      "weighted_words_through_cap": 8,
+      "first_winning_ordinary_energy": 82,
+      "winning_native_words_at_first_radius": 8,
+      "unsuccessful_native_words_tied_at_first_radius": 8,
+      "ordinary_minimum_squared": 15,
+      "strictly_earlier_nonzero_words": 160,
+      "strictly_earlier_occupied_shells": 15,
+      "all_native_words_at_first_winning_radius": 16,
+      "original_minimizers": [
+        [
+          -1,
+          -1,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          0
+        ],
+        [
+          -1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          -1,
+          -1,
+          0,
+          0,
+          -1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          -1,
+          -1,
+          0,
+          0,
+          -1,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          0,
+          -1
+        ],
+        [
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "weighted_minimizers": [
+        [
+          -9,
+          1,
+          0,
+          0
+        ],
+        [
+          -1,
+          0,
+          0,
+          -9
+        ],
+        [
+          0,
+          -9,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          -9,
+          1
+        ],
+        [
+          0,
+          0,
+          9,
+          -1
+        ],
+        [
+          0,
+          9,
+          -1,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          9
+        ],
+        [
+          9,
+          -1,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "p": 193,
+      "omega": 43,
+      "centered_h": -44,
+      "h": -44,
+      "M": 1937,
+      "pair_minimum": 3,
+      "weighted_minimum": 3,
+      "pair_shell": 8,
+      "weighted_shell": 8,
+      "pair_words_through_cap": 8,
+      "weighted_words_through_cap": 8,
+      "first_winning_ordinary_energy": 1850,
+      "winning_native_words_at_first_radius": 8,
+      "unsuccessful_native_words_tied_at_first_radius": 144,
+      "ordinary_minimum_squared": 15,
+      "strictly_earlier_nonzero_words": 87336,
+      "strictly_earlier_occupied_shells": 1587,
+      "all_native_words_at_first_winning_radius": 152,
+      "original_minimizers": [
+        [
+          -1,
+          -1,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          0
+        ],
+        [
+          -1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          -1,
+          -1,
+          0,
+          0,
+          -1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          -1,
+          -1,
+          0,
+          0,
+          -1,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          0,
+          -1
+        ],
+        [
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "weighted_minimizers": [
+        [
+          -43,
+          1,
+          0,
+          0
+        ],
+        [
+          -1,
+          0,
+          0,
+          -43
+        ],
+        [
+          0,
+          -43,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          -43,
+          1
+        ],
+        [
+          0,
+          0,
+          43,
+          -1
+        ],
+        [
+          0,
+          43,
+          -1,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          43
+        ],
+        [
+          43,
+          -1,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "p": 193,
+      "omega": 150,
+      "centered_h": 42,
+      "h": 42,
+      "M": 1765,
+      "pair_minimum": 3,
+      "weighted_minimum": 3,
+      "pair_shell": 8,
+      "weighted_shell": 8,
+      "pair_words_through_cap": 8,
+      "weighted_words_through_cap": 8,
+      "first_winning_ordinary_energy": 1850,
+      "winning_native_words_at_first_radius": 8,
+      "unsuccessful_native_words_tied_at_first_radius": 144,
+      "ordinary_minimum_squared": 15,
+      "strictly_earlier_nonzero_words": 87336,
+      "strictly_earlier_occupied_shells": 1587,
+      "all_native_words_at_first_winning_radius": 152,
+      "original_minimizers": [
+        [
+          -1,
+          -1,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          0
+        ],
+        [
+          -1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          -1,
+          -1,
+          0,
+          0,
+          -1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          -1,
+          -1,
+          0,
+          0,
+          -1,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          0,
+          -1
+        ],
+        [
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "weighted_minimizers": [
+        [
+          -43,
+          -1,
+          0,
+          0
+        ],
+        [
+          -1,
+          0,
+          0,
+          43
+        ],
+        [
+          0,
+          -43,
+          -1,
+          0
+        ],
+        [
+          0,
+          0,
+          -43,
+          -1
+        ],
+        [
+          0,
+          0,
+          43,
+          1
+        ],
+        [
+          0,
+          43,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          -43
+        ],
+        [
+          43,
+          1,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "p": 193,
+      "omega": 184,
+      "centered_h": 8,
+      "h": 8,
+      "M": 65,
+      "pair_minimum": 3,
+      "weighted_minimum": 3,
+      "pair_shell": 8,
+      "weighted_shell": 8,
+      "pair_words_through_cap": 8,
+      "weighted_words_through_cap": 8,
+      "first_winning_ordinary_energy": 82,
+      "winning_native_words_at_first_radius": 8,
+      "unsuccessful_native_words_tied_at_first_radius": 8,
+      "ordinary_minimum_squared": 15,
+      "strictly_earlier_nonzero_words": 160,
+      "strictly_earlier_occupied_shells": 15,
+      "all_native_words_at_first_winning_radius": 16,
+      "original_minimizers": [
+        [
+          -1,
+          -1,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          0
+        ],
+        [
+          -1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          -1,
+          -1,
+          0,
+          0,
+          -1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          -1,
+          -1,
+          0,
+          0,
+          -1,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          0,
+          -1
+        ],
+        [
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "weighted_minimizers": [
+        [
+          -9,
+          -1,
+          0,
+          0
+        ],
+        [
+          -1,
+          0,
+          0,
+          9
+        ],
+        [
+          0,
+          -9,
+          -1,
+          0
+        ],
+        [
+          0,
+          0,
+          -9,
+          -1
+        ],
+        [
+          0,
+          0,
+          9,
+          1
+        ],
+        [
+          0,
+          9,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          -9
+        ],
+        [
+          9,
+          1,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "p": 257,
+      "omega": 4,
+      "centered_h": -5,
+      "h": -5,
+      "M": 26,
+      "pair_minimum": 3,
+      "weighted_minimum": 3,
+      "pair_shell": 8,
+      "weighted_shell": 8,
+      "pair_words_through_cap": 8,
+      "weighted_words_through_cap": 8,
+      "first_winning_ordinary_energy": 17,
+      "winning_native_words_at_first_radius": 8,
+      "unsuccessful_native_words_tied_at_first_radius": 0,
+      "ordinary_minimum_squared": 17,
+      "strictly_earlier_nonzero_words": 0,
+      "strictly_earlier_occupied_shells": 0,
+      "all_native_words_at_first_winning_radius": 8,
+      "original_minimizers": [
+        [
+          -1,
+          -1,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          0
+        ],
+        [
+          -1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          -1,
+          -1,
+          0,
+          0,
+          -1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          -1,
+          -1,
+          0,
+          0,
+          -1,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          0,
+          -1
+        ],
+        [
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "weighted_minimizers": [
+        [
+          -4,
+          1,
+          0,
+          0
+        ],
+        [
+          -1,
+          0,
+          0,
+          -4
+        ],
+        [
+          0,
+          -4,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          -4,
+          1
+        ],
+        [
+          0,
+          0,
+          4,
+          -1
+        ],
+        [
+          0,
+          4,
+          -1,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          4
+        ],
+        [
+          4,
+          -1,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "p": 257,
+      "omega": 64,
+      "centered_h": -65,
+      "h": -65,
+      "M": 4226,
+      "pair_minimum": 3,
+      "weighted_minimum": 3,
+      "pair_shell": 8,
+      "weighted_shell": 8,
+      "pair_words_through_cap": 8,
+      "weighted_words_through_cap": 8,
+      "first_winning_ordinary_energy": 4097,
+      "winning_native_words_at_first_radius": 8,
+      "unsuccessful_native_words_tied_at_first_radius": 168,
+      "ordinary_minimum_squared": 17,
+      "strictly_earlier_nonzero_words": 322504,
+      "strictly_earlier_occupied_shells": 3688,
+      "all_native_words_at_first_winning_radius": 176,
+      "original_minimizers": [
+        [
+          -1,
+          -1,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          0
+        ],
+        [
+          -1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          -1,
+          -1,
+          0,
+          0,
+          -1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          -1,
+          -1,
+          0,
+          0,
+          -1,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          0,
+          -1
+        ],
+        [
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "weighted_minimizers": [
+        [
+          -64,
+          1,
+          0,
+          0
+        ],
+        [
+          -1,
+          0,
+          0,
+          -64
+        ],
+        [
+          0,
+          -64,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          -64,
+          1
+        ],
+        [
+          0,
+          0,
+          64,
+          -1
+        ],
+        [
+          0,
+          64,
+          -1,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          64
+        ],
+        [
+          64,
+          -1,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "p": 257,
+      "omega": 193,
+      "centered_h": 63,
+      "h": 63,
+      "M": 3970,
+      "pair_minimum": 3,
+      "weighted_minimum": 3,
+      "pair_shell": 8,
+      "weighted_shell": 8,
+      "pair_words_through_cap": 8,
+      "weighted_words_through_cap": 8,
+      "first_winning_ordinary_energy": 4097,
+      "winning_native_words_at_first_radius": 8,
+      "unsuccessful_native_words_tied_at_first_radius": 168,
+      "ordinary_minimum_squared": 17,
+      "strictly_earlier_nonzero_words": 322504,
+      "strictly_earlier_occupied_shells": 3688,
+      "all_native_words_at_first_winning_radius": 176,
+      "original_minimizers": [
+        [
+          -1,
+          -1,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          0
+        ],
+        [
+          -1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          -1,
+          -1,
+          0,
+          0,
+          -1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          -1,
+          -1,
+          0,
+          0,
+          -1,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          0,
+          -1
+        ],
+        [
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "weighted_minimizers": [
+        [
+          -64,
+          -1,
+          0,
+          0
+        ],
+        [
+          -1,
+          0,
+          0,
+          64
+        ],
+        [
+          0,
+          -64,
+          -1,
+          0
+        ],
+        [
+          0,
+          0,
+          -64,
+          -1
+        ],
+        [
+          0,
+          0,
+          64,
+          1
+        ],
+        [
+          0,
+          64,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          -64
+        ],
+        [
+          64,
+          1,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "p": 257,
+      "omega": 253,
+      "centered_h": 3,
+      "h": 3,
+      "M": 10,
+      "pair_minimum": 3,
+      "weighted_minimum": 3,
+      "pair_shell": 8,
+      "weighted_shell": 8,
+      "pair_words_through_cap": 8,
+      "weighted_words_through_cap": 8,
+      "first_winning_ordinary_energy": 17,
+      "winning_native_words_at_first_radius": 8,
+      "unsuccessful_native_words_tied_at_first_radius": 0,
+      "ordinary_minimum_squared": 17,
+      "strictly_earlier_nonzero_words": 0,
+      "strictly_earlier_occupied_shells": 0,
+      "all_native_words_at_first_winning_radius": 8,
+      "original_minimizers": [
+        [
+          -1,
+          -1,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          0
+        ],
+        [
+          -1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          -1,
+          -1,
+          0,
+          0,
+          -1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          -1,
+          -1,
+          0,
+          0,
+          -1,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          0,
+          -1
+        ],
+        [
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "weighted_minimizers": [
+        [
+          -4,
+          -1,
+          0,
+          0
+        ],
+        [
+          -1,
+          0,
+          0,
+          4
+        ],
+        [
+          0,
+          -4,
+          -1,
+          0
+        ],
+        [
+          0,
+          0,
+          -4,
+          -1
+        ],
+        [
+          0,
+          0,
+          4,
+          1
+        ],
+        [
+          0,
+          4,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          -4
+        ],
+        [
+          4,
+          1,
+          0,
+          0
+        ]
+      ]
+    }
+  ]
+}

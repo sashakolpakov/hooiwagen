@@ -1,0 +1,20 @@
+{
+  "original_manifest_sha256": "32eb8dcdb2ff16bbe29ad900d5e61e24dc667110b754a12af8d9c8499d8fd987",
+  "original_results_sha256": "fe40369bc982427628202b420311b9884e5d9aeb40656a7c0ee296d466a1416e",
+  "retry_sha256": "3e4332cf740a6d69afa1a3cdcb5fc2d7ad010dcad77c3ee096e03de34885c54f",
+  "exact_replacements": [
+    [
+      "abs(phys.det())==Fraction(1,4)",
+      "4*abs(phys.det())==1"
+    ],
+    [
+      "g,div=(pure.transpose()*pure).numer_denom()",
+      "g,div=(pure.transpose()*pure).numer_denom();div=int(div)"
+    ],
+    [
+      "signal.alarm(60)",
+      "signal.alarm(59)"
+    ]
+  ],
+  "remaining_seconds_per_case": 59
+}

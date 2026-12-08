@@ -1,0 +1,14 @@
+{
+  "arguments": [
+    "check_independent.py"
+  ],
+  "cap_seconds": 90,
+  "elapsed_seconds": 10.333433208055794,
+  "exit_code": 0,
+  "launch_or_wait_error": null,
+  "stderr": "checker.stderr",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "stdout": "checker.stdout",
+  "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "timed_out": false
+}

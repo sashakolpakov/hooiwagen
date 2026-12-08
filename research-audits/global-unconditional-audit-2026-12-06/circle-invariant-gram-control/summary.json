@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "stages": [
+    {
+      "stage": "construct",
+      "returncode": 0
+    },
+    {
+      "stage": "check_independent",
+      "returncode": 0
+    }
+  ]
+}

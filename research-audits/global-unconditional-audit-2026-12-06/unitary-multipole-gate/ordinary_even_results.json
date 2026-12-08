@@ -1,0 +1,35 @@
+{
+  "status": "PASS",
+  "n": 4,
+  "intersection_index": 2,
+  "theta": [
+    1,
+    8,
+    24
+  ],
+  "denominator_fibers": [
+    {
+      "D": 1,
+      "theta": [
+        1,
+        0,
+        24
+      ],
+      "peak_states": 3
+    },
+    {
+      "D": 2,
+      "theta": [
+        0,
+        8,
+        0
+      ],
+      "peak_states": 2
+    }
+  ],
+  "zero_cost_options_retained_in_nonzero_fiber": [
+    0,
+    1
+  ],
+  "even_group_characters_checked": 74
+}

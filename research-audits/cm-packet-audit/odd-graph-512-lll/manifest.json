@@ -1,0 +1,1 @@
+{"tag":"odd-phase-pair-v1-2026-12-06","seed":2026120651201,"n":512,"public_inputs":["G"],"prep_seconds":60,"lll_seconds":120,"audit_seconds":60,"hashes":{"replay.py":"3163154fcac376b677daae57930547cc968c178005c01986455c27aa6f3496eb","PROTOCOL.md":"2639a520fa614effcfbec5e3aac35464933d78d83cb1140cacf6b007a264d85f"}}

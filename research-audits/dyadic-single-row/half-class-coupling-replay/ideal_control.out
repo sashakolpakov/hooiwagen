@@ -1,0 +1,5 @@
+PARI [2, 17, 4] prime norms [257, 257, 257, 257]
+product ideal equality passed, four physical Grams integral of determinant one
+witness 1 literal membership [R,F,E,FE] [1, 0, 0, 1] energy 4
+witness 2 literal membership [R,F,E,FE] [1, 0, 0, 1] energy 4
+F ordinary PARI nonzero signed count through 2,3 [0, 2048]

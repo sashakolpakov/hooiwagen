@@ -1,0 +1,20 @@
+{
+  "cap_seconds": 130,
+  "exit_code": 0,
+  "final_inventory_seconds": 0.03346674982458353,
+  "final_inventory_sha256": "9d5535d53c97800b47762d8d5ccdc07abdddcd47471521cf0c132773cc4a0172",
+  "freeze_sha256": "9e04967cd7a7044cb6ac98685168a7049b56569824dba6609361b4ccc576a22a",
+  "group_cleanup_attempted": true,
+  "independent_sha256": "16e0c2f33c2285ff7d613452c84678eb0ae948ef1769e8231b07a4a94d6ad308",
+  "launch_or_wait_error": null,
+  "outer_seconds": 6.582698834128678,
+  "results_sha256": "096058b7d186cf59d10d5b60dfff278b80bfe7e670a7dfdf1f61af4c958e569f",
+  "source_verification_seconds": 0.021568584023043513,
+  "status": "PASS",
+  "stderr": "panel_stderr.log",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "stdout": "panel_stdout.log",
+  "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "through_cleanup_seconds": 6.548716709017754,
+  "timed_out": false
+}

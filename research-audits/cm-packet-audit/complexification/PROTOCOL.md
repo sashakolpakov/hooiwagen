@@ -1,0 +1,9 @@
+# Frozen scalar-extension and projection check
+
+Use the previously supplied maximal order in B=K+KS, K=Q(ζ₈), F=Q(√2), written as O_K+O_K(1+S)/√2. In the eight rational power coordinates compute the ordinary coefficient Gram on its rank-six trace-zero lattice and the operator, here denoted S₀, of real scalar multiplication by s=√2=ζ−ζ³. Recover the entire integral kernel by a unimodular row-HNF change. Check its integral left inverse, the two-copy left inverse in M⊕M, and S₀²=2I.
+
+Extend scalars from D=Z[√2] to O_K=D+Dζ in the two-copy basis. The proposed Gram has blocks G, GS₀/2, S₀ᵀG/2, G. The action J of ζ maps (u,v) to (−v,u+S₀v). Verify JᵀG_KJ=G_K, J⁴=−I, and integrality of 2G_K. Record det G and det(2G_K). The independent numerical predictions 1/2 and 16 are comparison fields, not gates that would discard contrary data.
+
+Completely enumerate the closed 2G_K-ball through two, including zero and both signs, by exact input Gram LLL and exact LDL recursion. Separately enumerate the pure G-ball through four. For every returned (u,v), take a=2u+S₀v, b=S₀v and check q(a)+q(b)=4q_K(u,v) as exact rationals and membership in the source lattice. Report both projected energies and the smaller nonzero one, the source minimum and shell, and covered source minima. No division or choice of a favorable root rotation when scoring the extracted word.
+
+Independently join all ordered source pairs (a,b) with q(a)+q(b)≤4, demanding that (a−b)/2 and S₀b/2 be integral. These formulas uniquely recover (u,v). Compare the entire resulting word set with direct rank-12 enumeration, and record rejected parity pairs. The combined limit is 60 seconds and two million enumeration-prefix and accepted-grade-pair work units (one unit per candidate before parity tests). Report incomplete stages, assertion failures, and all performed work. There is one supplied order and no presentation sampling, Hecke-neighbor search, or dimension-growing claim.

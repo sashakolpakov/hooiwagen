@@ -1,0 +1,113 @@
+{
+  "source_sha256": {
+    "no-descent-64/input.json": "42f92222a56516740eb934b800595a7bfe55ee1aa7667d6944385397490461c6",
+    "no-descent-64/verification-only.json": "3197d3d5d5fd7fb892db058e28be24f0cbcbd4a3d6f44a2cdc5e79b5704b74a7",
+    "affine-orbit-diagnostic/all-columns64/results.json": "3efe298b017aa57beeefd13619e2117d38f8db37c75f86565ac0f53e3d05d526",
+    "no-descent-64/lll99-baseline/worker-result.json": "d80fcf8f91950717e0b5f682481cd66017da1ffdd19703c077a71357c4ca15cd"
+  },
+  "cases": {
+    "written, orbit 1": {
+      "separating_row": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "written, orbit 2": {
+      "separating_row": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "LLL-3/4, orbit 1": {
+      "separating_row": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "LLL-3/4, orbit 2": {
+      "separating_row": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "LLL-99/100, orbit 1": {
+      "hit_column_zero_based": 0
+    },
+    "LLL-99/100, orbit 2": {
+      "separating_row": [
+        -12950109285,
+        -849142556,
+        2807941357,
+        5460496449,
+        -7374705574,
+        -6568075898,
+        -1621520561,
+        -3748798658,
+        -1013882024,
+        -4947373308,
+        -3505726131,
+        3325276554,
+        7285411627,
+        -2319705049,
+        -8077369404,
+        -10391150035
+      ]
+    }
+  }
+}

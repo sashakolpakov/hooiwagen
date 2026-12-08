@@ -1,0 +1,10 @@
+{
+  "purpose": "Supplied-chart deterministic exploration on all 16 specified pairs. Existing alpha=1 controls overlap prior work. No coverage inference.",
+  "matrix": "A*I-B*(J+transpose(J)); J sends e_i to e_(i+1), signed wrap.",
+  "rail": "B=2^floor(alpha*n), A least odd >=1+2B*cos(pi/n); exact radical enclosure in hashed generator.",
+  "order": "Increasing degree; alpha=1/5,1/4,1/2,1. At most two concurrent cases.",
+  "algorithm": "Vanilla PARI qflllgram(G,0), process EVERY column in returned order, including sign/rotation-related proposals. /opt/homebrew/bin/gp -fq -s 256M; no enumeration or additional rounding/reduction.",
+  "validation": "Compare exact GP v^t G v with Python signed-adjacency formula; assert dimension, gcd=1, strictly positive energy. Record all completed column energy, peak, l2-squared and hash; retain first best full vector and count all ties, all strict improvements. Signed-interval comparator includes all lengths 1..n and wrap.",
+  "time_limit": "Hard 15 wall seconds from worker launch inclusive of GP launch, LLL, pricing, validation and output. Kill process group on timeout; count every previously flushed validated column. GP LLL termination timestamp is receipt of ready marker, wall rather than CPU time. No retries.",
+  "scope": "An improvement proves a strict upper bound on SVP and excludes interval optimality. Equal or worse and timeouts give no general lower bound. No hidden acquisition or quantum computation."
+}

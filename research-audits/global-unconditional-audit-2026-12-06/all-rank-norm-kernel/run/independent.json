@@ -1,0 +1,10 @@
+{
+  "corrupted_profile_rejected": true,
+  "explicit_polynomial_terms": 6081,
+  "explicit_tensor_pairings": 24,
+  "imports_production_backend": false,
+  "negative_norm_checked": true,
+  "real_field_determinants": 450,
+  "status": "PASS",
+  "unimodular_transports": 7
+}

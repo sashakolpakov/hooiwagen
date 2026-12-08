@@ -1,0 +1,144 @@
+{
+  "sha256": {
+    "PROTOCOL.md": "c32bfae03981de5a7e686e0fb7028aed264deb4fbbf62e29e12df3feb8aa4fda",
+    "check.py": "39e87ca6b57ffa6e07b255d106b32c1165274545ffed77d514c7a82309cef6fd"
+  },
+  "unary_box_candidates": 625,
+  "unary_shells": [
+    1,
+    8,
+    24,
+    32,
+    24
+  ],
+  "controls": [
+    {
+      "slope": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "counts": [
+        1,
+        0,
+        8,
+        0,
+        24
+      ],
+      "minimum": 2,
+      "minimum_orbit_sizes": [
+        8
+      ]
+    },
+    {
+      "slope": [
+        5,
+        0,
+        4,
+        0
+      ],
+      "counts": [
+        1,
+        0,
+        0,
+        0,
+        8
+      ],
+      "minimum": 4,
+      "minimum_orbit_sizes": [
+        8
+      ]
+    },
+    {
+      "slope": [
+        1,
+        4,
+        0,
+        4
+      ],
+      "counts": [
+        1,
+        0,
+        0,
+        0,
+        8
+      ],
+      "minimum": 4,
+      "minimum_orbit_sizes": [
+        8
+      ]
+    },
+    {
+      "slope": [
+        5,
+        4,
+        4,
+        4
+      ],
+      "counts": [
+        1,
+        0,
+        0,
+        0,
+        24
+      ],
+      "minimum": 4,
+      "minimum_orbit_sizes": [
+        8,
+        8,
+        8
+      ]
+    }
+  ],
+  "depths": [
+    {
+      "depth": 4,
+      "subgroup_order": 256,
+      "shell_means": [
+        "1",
+        "0",
+        "1/16",
+        "0",
+        "1/2"
+      ],
+      "residual_diagonal": [
+        "0",
+        "127/16",
+        "47/2",
+        "31",
+        "22"
+      ],
+      "grade2_bound": "127/16",
+      "grade4_refined_bound": "47/2",
+      "grade4_unrefined_bound": {
+        "constant": "47/2",
+        "twice_square_root": "3937/16"
+      }
+    },
+    {
+      "depth": 10,
+      "subgroup_order": 4,
+      "shell_means": [
+        "1",
+        "0",
+        "2",
+        "0",
+        "16"
+      ],
+      "residual_diagonal": [
+        "0",
+        "6",
+        "8",
+        "24",
+        "0"
+      ],
+      "grade2_bound": "6",
+      "grade4_refined_bound": "8",
+      "grade4_unrefined_bound": {
+        "constant": "8",
+        "twice_square_root": "144"
+      }
+    }
+  ]
+}

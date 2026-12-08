@@ -1,0 +1,20 @@
+{
+  "cases": [
+    {
+      "index": 0,
+      "path": "case_0.json",
+      "sha256": "41ddd0d08b719e99977627801349c69958c59e4ecc20609ed0e0bd2ab380fe6c",
+      "status": "completed"
+    },
+    {
+      "index": 1,
+      "path": "case_1.json",
+      "sha256": "b589a30006d74169c096eda6958a683ad9940d44989f19aaca98c7c010654f55",
+      "status": "completed"
+    }
+  ],
+  "freeze_sha256": "a44b1779b2d12367f1e5ba29b3d54b52a8fd63b2728c9a96b9b03d19be5999fd",
+  "panel_sha256": "81ddb5b6109b6a76d357691f4b6cfd871ab935593fcb21df996d22455260a666",
+  "producer_internal_seconds": 0.39790633297525346,
+  "status": "PASS"
+}

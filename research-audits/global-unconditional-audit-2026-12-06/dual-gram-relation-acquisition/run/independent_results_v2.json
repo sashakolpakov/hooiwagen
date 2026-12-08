@@ -1,0 +1,156 @@
+{
+  "verification": "PASS",
+  "unavailable_cases": [],
+  "cases": [
+    {
+      "id": "native-algebraic-anisotropy",
+      "verification": "PASS",
+      "image_rank": 9,
+      "modes": {
+        "canonical": 8,
+        "circle": 8,
+        "balanced": 8
+      },
+      "selectors": [
+        {
+          "status": "complete_family_search",
+          "relation_rank": 8,
+          "lines": 2,
+          "samples": 2,
+          "family_found": true,
+          "nonzero_word_excluded": false,
+          "sos_accepted": 1,
+          "ideal_certificate_entries": 76
+        }
+      ],
+      "physical": {
+        "physical_integer_points_inspected": 9,
+        "complete_cap_ball_size": 9,
+        "nonzero_candidates": 8,
+        "actual_line_cover_checks": 8
+      },
+      "lll_status": "complete",
+      "input_max_integer_bits": 66,
+      "result_max_rational_bits": 277,
+      "seconds": 3.508610666031018
+    },
+    {
+      "id": "dense-chart-transport",
+      "verification": "PASS",
+      "image_rank": 9,
+      "modes": {
+        "canonical": 0,
+        "circle": 0,
+        "balanced": 0
+      },
+      "selectors": [
+        {
+          "status": "complete_family_search",
+          "relation_rank": 0,
+          "lines": 0,
+          "samples": 0,
+          "family_found": false,
+          "nonzero_word_excluded": false,
+          "sos_accepted": 1,
+          "ideal_certificate_entries": 90
+        }
+      ],
+      "physical": {
+        "physical_integer_points_inspected": 9,
+        "complete_cap_ball_size": 9,
+        "nonzero_candidates": 8,
+        "actual_line_cover_checks": 0
+      },
+      "lll_status": "complete",
+      "input_max_integer_bits": 195,
+      "result_max_rational_bits": 816,
+      "seconds": 6.830317832995206
+    },
+    {
+      "id": "archived-dense-n4-q4",
+      "verification": "PASS",
+      "image_rank": 9,
+      "modes": {
+        "canonical": 0,
+        "circle": 0,
+        "balanced": 0
+      },
+      "selectors": [
+        {
+          "status": "complete_family_search",
+          "relation_rank": 0,
+          "lines": 0,
+          "samples": 0,
+          "family_found": false,
+          "nonzero_word_excluded": false,
+          "sos_accepted": 1,
+          "ideal_certificate_entries": 90
+        }
+      ],
+      "physical": {
+        "physical_integer_points_inspected": 3729,
+        "complete_cap_ball_size": 1,
+        "nonzero_candidates": 0,
+        "actual_line_cover_checks": 0
+      },
+      "lll_status": "complete",
+      "input_max_integer_bits": 5,
+      "result_max_rational_bits": 50,
+      "seconds": 4.627354749944061
+    },
+    {
+      "id": "isotropic-decline",
+      "verification": "PASS",
+      "image_rank": 9,
+      "modes": {
+        "canonical": 0,
+        "circle": 0,
+        "balanced": 0
+      },
+      "selectors": [
+        {
+          "status": "complete_family_search",
+          "relation_rank": 0,
+          "lines": 0,
+          "samples": 0,
+          "family_found": false,
+          "nonzero_word_excluded": false,
+          "sos_accepted": 1,
+          "ideal_certificate_entries": 90
+        }
+      ],
+      "physical": {
+        "physical_integer_points_inspected": 1713,
+        "complete_cap_ball_size": 1713,
+        "nonzero_candidates": 1712,
+        "actual_line_cover_checks": 0
+      },
+      "lll_status": "complete",
+      "input_max_integer_bits": 3,
+      "result_max_rational_bits": 50,
+      "seconds": 5.115133375162259
+    }
+  ],
+  "corruption_checks": [
+    {
+      "corruption": "false_dual_norm",
+      "rejected": true
+    },
+    {
+      "corruption": "false_integer_lift",
+      "rejected": true
+    },
+    {
+      "corruption": "false_real_SOS_selection",
+      "rejected": true
+    }
+  ],
+  "producer_instrumentation": [
+    "LLL operation counts except GS count identity",
+    "reported maximum intermediate bit heights",
+    "phase times"
+  ],
+  "source_sha256": "1e4bae6a68cf4fcb14b813ef87cc959b2253d1092e86c778bbd3a51be7e2545f",
+  "result_sha256": "76ba08757aa767280a250f306ecc48c3b4e44367ca7cb0884a92b0c228a42811",
+  "seconds": 20.240085249999538
+}

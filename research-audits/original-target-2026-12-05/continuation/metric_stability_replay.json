@@ -1,0 +1,35 @@
+{
+  "scope": "Existing native controls; complete coefficient balls through squared energy three, then exact integer/rational certificate comparison. No quantum routine.",
+  "cases": [
+    {
+      "n": 32,
+      "p": 193,
+      "omega": 125,
+      "counts": {
+        "1": 0,
+        "2": 0,
+        "3": 192
+      },
+      "attempts": 41728,
+      "minimum": 3,
+      "c": "17/10",
+      "condition_cap": "6/5",
+      "strict_exclusion_verified": true
+    },
+    {
+      "n": 64,
+      "p": 65537,
+      "omega": 13987,
+      "counts": {
+        "1": 0,
+        "2": 0,
+        "3": 128
+      },
+      "attempts": 341504,
+      "minimum": 3,
+      "c": "17/10",
+      "condition_cap": "6/5",
+      "strict_exclusion_verified": true
+    }
+  ]
+}

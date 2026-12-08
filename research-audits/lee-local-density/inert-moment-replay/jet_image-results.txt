@@ -1,0 +1,3 @@
+k=2 orbit moduli [9, 1]; 6561 coefficient words; 81 distinct jets, uniform fibers 81, zero kernel 81; 6480 rejected (all normalized candidate jets); common CRT modulus 1.
+k=3 orbit moduli [9, 3]; 6561 coefficient words; 729 distinct jets, uniform fibers 9, zero kernel 9; 729 rejected (last-coefficient corruptions); common CRT modulus 3.
+k=23 orbit moduli [81, 27]; CRT modulus 27; all 16 signs of (6,6,6,6) recovered from the jet at energy 144, Lee weight 24>23; one genuine off-ball jet rejected.

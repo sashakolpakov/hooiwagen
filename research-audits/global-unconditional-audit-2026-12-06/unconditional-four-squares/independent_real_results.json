@@ -1,0 +1,18 @@
+{
+  "checker_sha256": "ffa1cc958d113409ebb6a036374013a36f9b11d01c8ffaa93e8f3e7181062380",
+  "records": [
+    {
+      "label": "large_rational",
+      "rational_coordinates_required": true,
+      "real_field_coordinate_checks": 4
+    },
+    {
+      "label": "nonrational_quartic",
+      "rational_coordinates_required": false,
+      "real_field_coordinate_checks": 4
+    }
+  ],
+  "solver_or_norm_verifier_rerun": false,
+  "source_sha256": "8fe2938965f8a475232d0a5e3a79b00e2ce2805a3dd7209920334462f8b50235",
+  "status": "PASS"
+}

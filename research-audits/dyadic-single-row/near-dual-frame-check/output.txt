@@ -1,0 +1,12 @@
+degree, ring rank, named sublattice index = [16, 2, 2]
+orbit seed columns (one-based) = [1, 6]
+equivariant integral tensor dimension = 64
+rational scale from full dual determinant = 14757445/16777216
+qfcvp surrogate scale / points in search ball = [8192, 1]
+exact squared error in [71803140,71803141] / 10^9
+exact GS squared-length lower bound in [480083581,480083582] / 10^9
+strict 4*error < GS lower bound = 1
+verified hidden inverse tensor; max absolute entry = 35
+nd lower bound 4/5; strict 4*error < (4/5)^2 = 1
+reference primal squared minimum / signed minimum count = [2, 32]
+PASS

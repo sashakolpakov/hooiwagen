@@ -1,0 +1,19 @@
+{
+  "error": "AssertionError(('README.md', 'log_2(e'))",
+  "frozen_files": 23,
+  "inventories": {
+    "final_inventory.json": {
+      "bytes": 23490427,
+      "count": 68
+    },
+    "initial_inventory.json": {
+      "bytes": 23478398,
+      "count": 61
+    }
+  },
+  "parsed_sources": 13,
+  "scope": "One read-only artifact review; no producer, checker or optimizer replay.\n\nParse sources, bind frozen files/inventories, inspect all saved decisions,\nand evaluate the three already supplied original-coordinate witness words.\nPublish a new exclusive review result and retain any initial failure.\n",
+  "seconds": 0.08271716698072851,
+  "source_sha256": "0edd65119ceada79d9f3c043359fd86d886d3c68c941282fead53ba0f286ac46",
+  "status": "FAIL"
+}

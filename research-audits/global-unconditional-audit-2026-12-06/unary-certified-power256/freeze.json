@@ -1,0 +1,407 @@
+{
+  "budgets": {
+    "aggregate_seconds": 95,
+    "checker_seconds": 60,
+    "child_nodes": 100000,
+    "child_seconds": 5,
+    "producer_seconds": 30
+  },
+  "constructor_and_prepublication_seconds": 0.01484825019724667,
+  "constructor_seconds": 0.0032942499965429306,
+  "copied_helpers": [
+    "exact.py",
+    "field.py",
+    "lll.py",
+    "search.py",
+    "record_io.py",
+    "readout.py"
+  ],
+  "files": [
+    {
+      "bytes": 5098,
+      "path": "PROTOCOL.md",
+      "sha256": "95af88f83d39b880b17223946d43440df33830ceb30659261e22c0704665a8fd"
+    },
+    {
+      "bytes": 2234,
+      "path": "SOURCE_REVIEW.md",
+      "sha256": "02f0d24d78c0e7bd9bfa87157c9f868d2927ecfb3ee61948fac6c66973e65f07"
+    },
+    {
+      "bytes": 4282,
+      "path": "exact.py",
+      "sha256": "f51dc10072265494df613a4bdb9fddd84e3c0605c357730d60e04eac8c1acc83"
+    },
+    {
+      "bytes": 6386,
+      "path": "field.py",
+      "sha256": "e67d458d980e23201ed7ef90eaee62de32a1e00137a8298578d2cc6e38d8997d"
+    },
+    {
+      "bytes": 2142,
+      "path": "lll.py",
+      "sha256": "bf06396a462e3d3f9ba8fd80ea827a5203483d807edb1ea54b6185940deed97a"
+    },
+    {
+      "bytes": 3201,
+      "path": "search.py",
+      "sha256": "22d73c3854bfdc1c12314bd2e4ee351a03164e98003e9f6b18feb5001bc5eb72"
+    },
+    {
+      "bytes": 1126,
+      "path": "record_io.py",
+      "sha256": "326ee9ffd99177e4d7456cee29c0331a9a4e18dd405ef00411438aeb3c179c65"
+    },
+    {
+      "bytes": 2163,
+      "path": "readout.py",
+      "sha256": "0a22166075b49e99398cc323105966240a5b95ace717d13c7789c8f24f046d91"
+    },
+    {
+      "bytes": 5821,
+      "path": "kernel.py",
+      "sha256": "3c3c2c5f7e48e3bcd59c05f6dfb8ab2f4f20cc737bf8650906849c162d93d07a"
+    },
+    {
+      "bytes": 4073,
+      "path": "solver.py",
+      "sha256": "acd5d93d2426452e2d338df75b0291b903eb3ee9564d694cce9eaeda51671852"
+    },
+    {
+      "bytes": 1133,
+      "path": "controls.py",
+      "sha256": "67544651bb9cbc7c951d6d39bf38ccf68d7067162e5c0a004d81df527655e7a2"
+    },
+    {
+      "bytes": 1849,
+      "path": "build_panel.py",
+      "sha256": "0303c57ac7070a9b9cbc95350debceb31002e73fa2e1a110603c2b9b8abe24d1"
+    },
+    {
+      "bytes": 2019,
+      "path": "worker.py",
+      "sha256": "aabf6265c1010a4d16826ab28d6f150d5f872ebc5db40e4ce756485733a43752"
+    },
+    {
+      "bytes": 4166,
+      "path": "run_panel.py",
+      "sha256": "b89c5ed1a8cb495669972015e242d56c3f19ebc70b84ea8b0a3b0b5dff63c264"
+    },
+    {
+      "bytes": 2426,
+      "path": "run_once.py",
+      "sha256": "0fcd03cdce2aef6ef1ffc7de16e3a835e74e38175727adaf48528911dfe3ca4e"
+    },
+    {
+      "bytes": 2111,
+      "path": "freeze.py",
+      "sha256": "ac33d8796f47eef7d164ac85226a727da28cf7f79c27e78dd8c3de1a8db5baa6"
+    },
+    {
+      "bytes": 35186,
+      "path": "check_independent.py",
+      "sha256": "c08aad1bf5c5bd467564823567367d7bb06e0e65917efa9680c59dccdf600b49"
+    },
+    {
+      "bytes": 9076,
+      "path": "../QUADRATIC_POWER_DIRECTION_AUDIT.md",
+      "sha256": "d9095fef20b94b374d404dcf2256670706d55bd9a8e019af8ebb05554b9f9d65"
+    },
+    {
+      "bytes": 7615,
+      "path": "../EXACT_BINARY_QUADRATIC_POWER_KERNELS.md",
+      "sha256": "706197c459164de4f7fbd6a0a19206dd3db48e864cf7267b4d1772e20a0eca5e"
+    },
+    {
+      "bytes": 16962,
+      "path": "../arithmetic-rounded-products/run/case_4.json",
+      "sha256": "ac8c0dd77b33e0ae729bdb705b7dad9bc32e426dc5d709711fa73f7e646371be"
+    },
+    {
+      "bytes": 106,
+      "path": "../arithmetic-rounded-products/run/case_4_process.json",
+      "sha256": "90c1d53f36a67f9ddf04caca1c3621bf5843cc962cb1a0fc47bc30dedecdbf86"
+    },
+    {
+      "bytes": 471878,
+      "path": "../arithmetic-rounded-products/run/case_6.json",
+      "sha256": "3bba9f43e5c35d8323cd47e07fc185a09168ff69cf0ad595e13eaa6f9255ce27"
+    },
+    {
+      "bytes": 105,
+      "path": "../arithmetic-rounded-products/run/case_6_process.json",
+      "sha256": "bbd12ee9953b2a718e934920785551f4d51872d64c6bb96499210acba4873413"
+    },
+    {
+      "bytes": 2154,
+      "path": "../sparse-factor-unary-theta/freeze.json",
+      "sha256": "ed4f73691229ebaf5a0b017b61956275309579fd57afd79888b50d524d1a503b"
+    },
+    {
+      "bytes": 77704,
+      "path": "../sparse-factor-unary-theta/panel.json",
+      "sha256": "a210407f7683890d7831a3e7fdcbbeadd2543dea581c3206bab563edb4d030c4"
+    },
+    {
+      "bytes": 14144,
+      "path": "../unary-trace-square-acquisition/PROPOSAL.md",
+      "sha256": "cbd7c727934bb77220c30f3f44c7b386b21c4156e6131cb8640e929670e5403c"
+    },
+    {
+      "bytes": 5627,
+      "path": "../unary-trace-square-acquisition/PROTOCOL.md",
+      "sha256": "d7cb439dbdd6c2c9230194ea64f73e618507cef666f6cf329ee7df1d83ebdc3c"
+    },
+    {
+      "bytes": 2429,
+      "path": "../unary-trace-square-acquisition/SOURCE_REVIEW.md",
+      "sha256": "ef106c50226a2c19e138cce6162328fab652353738b101f1cbb65d336ff22f1d"
+    },
+    {
+      "bytes": 1947,
+      "path": "../unary-trace-square-acquisition/build_panel.py",
+      "sha256": "100a712c054f8c89f57b2d9644cc626a3dbc4e30c2e2f454bcb18839a72da735"
+    },
+    {
+      "bytes": 36296,
+      "path": "../unary-trace-square-acquisition/check_independent.py",
+      "sha256": "c44994ca6717d4450f64fcd4c7bf5068ed674d115088239bf842a9dfaeff9aa5"
+    },
+    {
+      "bytes": 1261,
+      "path": "../unary-trace-square-acquisition/controls.py",
+      "sha256": "82975c38b02d4cf8aac03b3ca3c7278d0477290ba81847df0635ad924934a4ab"
+    },
+    {
+      "bytes": 4282,
+      "path": "../unary-trace-square-acquisition/exact.py",
+      "sha256": "f51dc10072265494df613a4bdb9fddd84e3c0605c357730d60e04eac8c1acc83"
+    },
+    {
+      "bytes": 6386,
+      "path": "../unary-trace-square-acquisition/field.py",
+      "sha256": "e67d458d980e23201ed7ef90eaee62de32a1e00137a8298578d2cc6e38d8997d"
+    },
+    {
+      "bytes": 3975,
+      "path": "../unary-trace-square-acquisition/freeze.json",
+      "sha256": "e502fdefb276c043ce5e06d144d984cf77e50d454caa0b1dc8c5f32a2ea77f31"
+    },
+    {
+      "bytes": 1787,
+      "path": "../unary-trace-square-acquisition/freeze.py",
+      "sha256": "93f2c38e4b8b3877b3378935c09f2580d16ea6af82ec3e2c01b233d5ebf9efb3"
+    },
+    {
+      "bytes": 2142,
+      "path": "../unary-trace-square-acquisition/lll.py",
+      "sha256": "bf06396a462e3d3f9ba8fd80ea827a5203483d807edb1ea54b6185940deed97a"
+    },
+    {
+      "bytes": 75730,
+      "path": "../unary-trace-square-acquisition/panel.json",
+      "sha256": "b307eba949b600d46223fa46c7cc8534d5580e531928cf93b148bdb4ae4f989b"
+    },
+    {
+      "bytes": 1126,
+      "path": "../unary-trace-square-acquisition/record_io.py",
+      "sha256": "326ee9ffd99177e4d7456cee29c0331a9a4e18dd405ef00411438aeb3c179c65"
+    },
+    {
+      "bytes": 47538,
+      "path": "../unary-trace-square-acquisition/run/case_0.json",
+      "sha256": "79ad31251b3ac1a3e587b8cd935151651360754acb28a2445ac4cbb6dadaf0f9"
+    },
+    {
+      "bytes": 857520,
+      "path": "../unary-trace-square-acquisition/run/case_1.json",
+      "sha256": "ad5c81c92b80916d711dc3f06f8e1fb9c3983c78af2f9aa4cafbc9fd08c3d69b"
+    },
+    {
+      "bytes": 117,
+      "path": "../unary-trace-square-acquisition/run/completion.json",
+      "sha256": "9c83b21260cd4a3a235760759d09480e69c5e279b38eb18587943f2b4b4bcf72"
+    },
+    {
+      "bytes": 1309,
+      "path": "../unary-trace-square-acquisition/run/independent_results.json",
+      "sha256": "b69f4190d51797b457cd3525af1192a83cc138a60b389cfd42c20af3cc18372f"
+    },
+    {
+      "bytes": 538,
+      "path": "../unary-trace-square-acquisition/run/outer_process.json",
+      "sha256": "87b7338843bd6cad7a9d73814e0e2abd8462fb0f1e9b039926b8c980d448e529"
+    },
+    {
+      "bytes": 2552,
+      "path": "../unary-trace-square-acquisition/run/results.json",
+      "sha256": "40cb7721095daabd9ade7d93da9ba2d3726685a9f4ac8c324ce71e959d50b16d"
+    },
+    {
+      "bytes": 2429,
+      "path": "../unary-trace-square-acquisition/run_once.py",
+      "sha256": "da36c45ae36f582995bb8f7487497b2d1e94affcadfe68e72317fa8ab92654c0"
+    },
+    {
+      "bytes": 5063,
+      "path": "../unary-trace-square-acquisition/run_panel.py",
+      "sha256": "3b58a41f53363c6868bf8e413b34772e96ad495396644769dff8c3559155dd4d"
+    },
+    {
+      "bytes": 3201,
+      "path": "../unary-trace-square-acquisition/search.py",
+      "sha256": "22d73c3854bfdc1c12314bd2e4ee351a03164e98003e9f6b18feb5001bc5eb72"
+    },
+    {
+      "bytes": 8327,
+      "path": "../unary-trace-square-acquisition/solver.py",
+      "sha256": "cd96b85edd1a39fc0ffc6b428dfd8923e009c27bc6f70a6cfc8464320903b7f8"
+    },
+    {
+      "bytes": 1541,
+      "path": "../unary-trace-square-acquisition/worker.py",
+      "sha256": "cf353a8784f5f999377e6b63ce3403cff2d61eb97294c3adbbb91659c7dfc096"
+    },
+    {
+      "bytes": 6387,
+      "path": "../unary-trace-square-powers/PROPOSAL.md",
+      "sha256": "5a64165f5365b095e2a0b754669d443b636e4512cbfe7f3b029022e6371206c0"
+    },
+    {
+      "bytes": 4270,
+      "path": "../unary-trace-square-powers/PROTOCOL.md",
+      "sha256": "b0b59381a6d475e9ad3417fb9c6ff3818cc1345d34cdd9a415172d6dafa335d5"
+    },
+    {
+      "bytes": 2084,
+      "path": "../unary-trace-square-powers/SOURCE_REVIEW.md",
+      "sha256": "8edde323595bde8a35c4f5f95483e69bccf2095541fc5d35ae01ee8147c18c72"
+    },
+    {
+      "bytes": 1842,
+      "path": "../unary-trace-square-powers/build_panel.py",
+      "sha256": "1ecd7e776ae7c38fccdf6bfd86f10ebee53d1ca7bda0aadb1eeb3e14b1973378"
+    },
+    {
+      "bytes": 45284,
+      "path": "../unary-trace-square-powers/check_independent.py",
+      "sha256": "96401d7d98af7b94b95bf5654f0fd01dbdb4430ca42a99d790325b7a179e2159"
+    },
+    {
+      "bytes": 1878,
+      "path": "../unary-trace-square-powers/controls.py",
+      "sha256": "44879c260cd64a19996d59327c1425979240880d91c13b963210791ad22c52ea"
+    },
+    {
+      "bytes": 4282,
+      "path": "../unary-trace-square-powers/exact.py",
+      "sha256": "f51dc10072265494df613a4bdb9fddd84e3c0605c357730d60e04eac8c1acc83"
+    },
+    {
+      "bytes": 6386,
+      "path": "../unary-trace-square-powers/field.py",
+      "sha256": "e67d458d980e23201ed7ef90eaee62de32a1e00137a8298578d2cc6e38d8997d"
+    },
+    {
+      "bytes": 8735,
+      "path": "../unary-trace-square-powers/freeze.json",
+      "sha256": "026cd184bdacff63068c75a7b4d9cb78f9e3ea84a574dfd14e91d287c04d8c15"
+    },
+    {
+      "bytes": 2211,
+      "path": "../unary-trace-square-powers/freeze.py",
+      "sha256": "268fc32ba3945c67f725974c4d76141c561907954bf6d039a9851fd56e22e6e8"
+    },
+    {
+      "bytes": 2142,
+      "path": "../unary-trace-square-powers/lll.py",
+      "sha256": "bf06396a462e3d3f9ba8fd80ea827a5203483d807edb1ea54b6185940deed97a"
+    },
+    {
+      "bytes": 36433,
+      "path": "../unary-trace-square-powers/panel.json",
+      "sha256": "d917b9f69c3a8d0fafcc388acc88101b4ce931484ae626cfd2236d62ebd2549a"
+    },
+    {
+      "bytes": 1675,
+      "path": "../unary-trace-square-powers/power_kernel.py",
+      "sha256": "1c59a3be9acfe979022516a59d7e315fb8e4ed3b3f0428215f31c9cd7d10b2c5"
+    },
+    {
+      "bytes": 2163,
+      "path": "../unary-trace-square-powers/readout.py",
+      "sha256": "0a22166075b49e99398cc323105966240a5b95ace717d13c7789c8f24f046d91"
+    },
+    {
+      "bytes": 1126,
+      "path": "../unary-trace-square-powers/record_io.py",
+      "sha256": "326ee9ffd99177e4d7456cee29c0331a9a4e18dd405ef00411438aeb3c179c65"
+    },
+    {
+      "bytes": 7411,
+      "path": "../unary-trace-square-powers/run/case_0.json",
+      "sha256": "ed4d1a4dc6afcd6fda4638844f4e0cb9d427bfafff78c7205747dfc617c64f9c"
+    },
+    {
+      "bytes": 117,
+      "path": "../unary-trace-square-powers/run/completion.json",
+      "sha256": "ae4ab553ab32880836731b93b87c34b8ef486526b584b74f3cae769bec1e5e11"
+    },
+    {
+      "bytes": 2201,
+      "path": "../unary-trace-square-powers/run/independent_results.json",
+      "sha256": "e29d91e0aed2439457c9579ff61bfde32a98412804391c039258c3086400e779"
+    },
+    {
+      "bytes": 539,
+      "path": "../unary-trace-square-powers/run/outer_process.json",
+      "sha256": "180fd1a609f92d01a58b83ed01ee04c061fbdba1cbbc6190e8f3c41d6478efcd"
+    },
+    {
+      "bytes": 5271,
+      "path": "../unary-trace-square-powers/run/power_case_0.json",
+      "sha256": "f5ba121e1f7becdd78a1a41fd344e6b0c790e207b128fe6f9673918fa93ec7e6"
+    },
+    {
+      "bytes": 4525,
+      "path": "../unary-trace-square-powers/run/power_row_0_002.json",
+      "sha256": "e9dce4633cb78e40b216e7c98ddc3bfc858984ec2cd68609fc3055130fd741d3"
+    },
+    {
+      "bytes": 3450,
+      "path": "../unary-trace-square-powers/run/results.json",
+      "sha256": "28c044e271db4af4910d04667d5c0c5c1c4bb26a1080484c14a9dada6f8376b6"
+    },
+    {
+      "bytes": 2429,
+      "path": "../unary-trace-square-powers/run_once.py",
+      "sha256": "da36c45ae36f582995bb8f7487497b2d1e94affcadfe68e72317fa8ab92654c0"
+    },
+    {
+      "bytes": 8049,
+      "path": "../unary-trace-square-powers/run_panel.py",
+      "sha256": "3b62cdeba1bc1a21180eb504fcf93e93d781ec4ec489a1ef07df82683ec189d4"
+    },
+    {
+      "bytes": 3201,
+      "path": "../unary-trace-square-powers/search.py",
+      "sha256": "22d73c3854bfdc1c12314bd2e4ee351a03164e98003e9f6b18feb5001bc5eb72"
+    },
+    {
+      "bytes": 6058,
+      "path": "../unary-trace-square-powers/solver.py",
+      "sha256": "00e62ce29e68a7de6c2048f80d3b7e7022e6a2cfcd2aab6cff07386f2aa63637"
+    },
+    {
+      "bytes": 3174,
+      "path": "../unary-trace-square-powers/worker.py",
+      "sha256": "3c1e24b2603e29a8726f72abec75697cd9c711ea1dbd60029e0fcc89a0c03305"
+    },
+    {
+      "bytes": 5094,
+      "path": "panel.json",
+      "sha256": "4f84fc22bb21a6f7a68b47bd20b7930537ae3cad7195c35437052956f625f931"
+    }
+  ],
+  "status": "SEALED"
+}

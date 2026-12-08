@@ -1,0 +1,17 @@
+K_degree=32 M_degree=16 resultant_h_minus=17 bnf_cyc=[17]
+actual lower class groups F=[] E=[17]
+case=P shear_N=1 shear_vpi=0 class_I=[1]~ class_D=[2]~ class_C=[1]~ norm_B=56897
+  F class_norm=[]~ class_power=[]~ lower_power=9 lower_N_positive_part=56897
+  E class_norm=[16]~ class_power=[8]~ lower_power=9 lower_N_positive_part=56897
+  generator_root_shift=0 vpi_after_H90=-4 dyadic_remainder=0 descended_rank=16 extended=exact rebuilt=exact all_three_factors=exact additive_index=2
+  generator_root_shift=1 vpi_after_H90=-1 dyadic_remainder=1 descended_rank=16 extended=exact rebuilt=exact all_three_factors=exact additive_index=2
+case=integral_principal_shear shear_N=8589934594 shear_vpi=1 class_I=[1]~ class_D=[2]~ class_C=[1]~ norm_B=776449
+  F class_norm=[]~ class_power=[]~ lower_power=9 lower_N_positive_part=776449
+  E class_norm=[16]~ class_power=[8]~ lower_power=9 lower_N_positive_part=776449
+  generator_root_shift=0 vpi_after_H90=0 dyadic_remainder=0 descended_rank=16 extended=exact rebuilt=exact all_three_factors=exact additive_index=2
+  generator_root_shift=1 vpi_after_H90=-1 dyadic_remainder=1 descended_rank=16 extended=exact rebuilt=exact all_three_factors=exact additive_index=2
+case=fractional_principal_shear shear_N=4294967297/8 shear_vpi=-3 class_I=[1]~ class_D=[2]~ class_C=[1]~ norm_B=6337
+  F class_norm=[]~ class_power=[]~ lower_power=9 lower_N_positive_part=6337
+  E class_norm=[16]~ class_power=[8]~ lower_power=9 lower_N_positive_part=6337
+  generator_root_shift=0 vpi_after_H90=-4 dyadic_remainder=0 descended_rank=16 extended=exact rebuilt=exact all_three_factors=exact additive_index=2
+  generator_root_shift=1 vpi_after_H90=-5 dyadic_remainder=1 descended_rank=16 extended=exact rebuilt=exact all_three_factors=exact additive_index=2

@@ -1,0 +1,13 @@
+{
+  "sha256": {
+    "fixture.py": "4e5b0ae5e391fde5985eaa7c2880ad3d7a5c55cba97bc2e7e9bb48266000e9e9",
+    "selector.gp": "28d5f24371a85601e92d511d2b489ca952c3f933ed7aa27036cbfeb4e7a9727d",
+    "run.py": "f0d5c80d51da3803c04aa6378ceb87ba98df4e3993d5df14122fef1ab03e3b8a",
+    "public.json": "3fd544abc4f85977f02bc043db5062173aa4fa116614ccd5143471b8c27c24a1",
+    "verification-only.json": "2dad4782fe97a5a1f75cf8450e34c2579ad862508041a649bbdb942d18297db4",
+    "protocol.json": "7846f2fe4fe863681f1bc8d5392e2097fc5c8008fc0e12a70e5caaad0ae7dbdd"
+  },
+  "gp_executable": "/opt/homebrew/Cellar/pari/2.17.4/bin/gp-2.17",
+  "gp_sha256": "8f9d67b6b86a84b0ee531e14dafd2f380df74803acbb42cfe8a8febc17c014e2",
+  "gp_version": "GP/PARI CALCULATOR Version 2.17.4 (released)\n         arm64 running darwin (aarch64/GMP-6.3.0 kernel) 64-bit version\n    compiled: Jun 20 2026, Apple clang version 21.0.0 (clang-2100.0.123.102)\n                           threading engine: pthread\n                (readline v8.3 disabled, extended help enabled)"
+}

@@ -1,0 +1,19 @@
+{
+  "command": [
+    "gp",
+    "-q",
+    "-f",
+    "-s",
+    "512000000",
+    "experiments/one_word_binary_frame.gp"
+  ],
+  "source_sha256": {
+    "experiments/one_word_binary_frame.gp": "e3195140d29a65d3005ec2703ad906afc7dc762b9337aa22e004f67e259ef603",
+    "experiments/exact_gram_ball.gp": "57cd8c0eb22b8aa27d2d61faef7c77e505fda2c93a9a7ee69da61d50e43dedc3"
+  },
+  "combined_wall_limit_seconds": 60,
+  "wall_seconds": 1.640455791959539,
+  "returncode": 0,
+  "stdout": "native_fixture p=3 degree=16 binary_distance=8 odd_distance=9 normalized_odd_tracks_tested=8182 mixed_support=1 square_outside_scalars=1\np=3 seed_squared_norm=12 seed_p_primitive=1 generic_components=[1, 1] single_component_seed_norms=[36, 36] each_single_component_verified=1 index=43046721 recovered_norm2_roots=64 frame_rank=32 pA_equal=1\np=3 p_squared_multiple_norm=972 divisions=2 normalized_in_pA=1 same_preimage_frame_shell=1 distance_promise=0\np=3 original_min=2 signed_minimizers=64 outside_pA=64 direct_vector_set_equal=1 wrong_prime=anisotropic supplied word normalized_subroutine_rejection=zero residue\nnative_fixture p=11 degree=16 binary_distance=8 odd_distance=6 normalized_odd_tracks_tested=302 mixed_support=1 square_outside_scalars=1\np=11 seed_squared_norm=44 seed_p_primitive=1 generic_components=[1, 1] single_component_seed_norms=[484, 484] each_single_component_verified=1 index=45949729863572161 recovered_norm2_roots=64 frame_rank=32 pA_equal=1\np=11 p_squared_multiple_norm=644204 divisions=2 normalized_in_pA=1 same_preimage_frame_shell=1 distance_promise=0\np=11 original_min=2 signed_minimizers=64 outside_pA=64 direct_vector_set_equal=1 wrong_prime=anisotropic supplied word normalized_subroutine_rejection=zero residue\n",
+  "stderr": ""
+}

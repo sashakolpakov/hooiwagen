@@ -1,0 +1,119 @@
+{
+  "status": "PASS",
+  "panel_sha256": "9609587ce4cd621712d58de10b964dd4d5270eb53cb3f3eb2b04d1df19277be2",
+  "results_sha256": "3242c6cb2bd85f2f86cbb3f0b8e50f0fcdf6fe84156294c5bb40988a500d74a9",
+  "cases": [
+    {
+      "status": "EXACT",
+      "incumbent": 6,
+      "columns": 8,
+      "flags": 5,
+      "evaluations": 5,
+      "images": 10,
+      "children": 2,
+      "unary_replayed_nodes": 0,
+      "id": "regression-n4-q4",
+      "source": "final_record"
+    },
+    {
+      "status": "EXACT",
+      "incumbent": 2,
+      "columns": 16,
+      "flags": 2,
+      "evaluations": 2,
+      "images": 4,
+      "children": 1,
+      "unary_replayed_nodes": 0,
+      "id": "coupled-free-n8",
+      "source": "final_record"
+    },
+    {
+      "status": "UNKNOWN",
+      "incumbent": 6,
+      "columns": 16,
+      "flags": 6,
+      "evaluations": 6,
+      "images": 12,
+      "children": 0,
+      "unary_replayed_nodes": 0,
+      "id": "dense-graph-n8-q4",
+      "source": "final_record"
+    },
+    {
+      "status": "UNKNOWN",
+      "incumbent": 48,
+      "columns": 32,
+      "flags": 27,
+      "evaluations": 27,
+      "images": 54,
+      "children": 0,
+      "unary_replayed_nodes": 0,
+      "id": "coupled-graph-n16-q8",
+      "source": "final_record"
+    },
+    {
+      "status": "EXACT",
+      "incumbent": 2,
+      "columns": 16,
+      "flags": 5,
+      "evaluations": 5,
+      "images": 10,
+      "children": 1,
+      "unary_replayed_nodes": 0,
+      "id": "finite-index-n8-p17",
+      "source": "final_record"
+    },
+    {
+      "status": "EXACT",
+      "incumbent": 3,
+      "columns": 32,
+      "flags": 1,
+      "evaluations": 1,
+      "images": 2,
+      "children": 1,
+      "unary_replayed_nodes": 177,
+      "id": "finite-index-n16-p97",
+      "source": "final_record"
+    },
+    {
+      "status": "UNKNOWN",
+      "incumbent": 3,
+      "columns": 64,
+      "flags": 1,
+      "evaluations": 1,
+      "images": 2,
+      "children": 1,
+      "unary_replayed_nodes": 25001,
+      "id": "nonfree-U193-plus-scaled-R",
+      "source": "final_record"
+    },
+    {
+      "status": "UNKNOWN",
+      "incumbent": 3,
+      "columns": 64,
+      "flags": 1,
+      "evaluations": 1,
+      "images": 2,
+      "children": 0,
+      "unary_replayed_nodes": 0,
+      "id": "nonfree-U193-plus-U193",
+      "source": "final_record"
+    }
+  ],
+  "corruptions": [
+    {
+      "kind": "raw_flag",
+      "status": "rejected"
+    },
+    {
+      "kind": "pair_score",
+      "status": "rejected"
+    },
+    {
+      "kind": "child_witness",
+      "status": "rejected"
+    }
+  ],
+  "sealed_hashes_unchanged": 37,
+  "seconds": 27.11866187490523
+}

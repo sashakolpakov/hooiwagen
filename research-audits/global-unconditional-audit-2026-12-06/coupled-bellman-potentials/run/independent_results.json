@@ -1,0 +1,57 @@
+{
+  "status": "PASS",
+  "result_status": "UNKNOWN",
+  "minimum": null,
+  "incumbent": 45,
+  "proposal_checks": 20864,
+  "recurrence_checks": 8,
+  "completed_passes": 4,
+  "compared_potential_entries": 19922944,
+  "passing_certificate": false,
+  "corruptions_rejected": 3,
+  "arrays": [
+    {
+      "name": "pass_1.u16",
+      "bytes": 9961472,
+      "sha256": "0fc78ead5016377bb61a379ec51ddac72169b33fe531fe623442c04fe31677b7"
+    },
+    {
+      "name": "pass_2.u16",
+      "bytes": 9961472,
+      "sha256": "2cca184ad64897944455b75b3b7b4c659add556461531d0ecc01d82169ab7552"
+    },
+    {
+      "name": "pass_3.u16",
+      "bytes": 9961472,
+      "sha256": "7e7f000dd9eca4eb420c40e612420b2fa80f867cfc77df336160adfa967d3fb6"
+    },
+    {
+      "name": "pass_4.u16",
+      "bytes": 9961472,
+      "sha256": "fd7a5f044162de7da72a1012702a35ffb05497e5deffc77c3687a4848651ff7b"
+    }
+  ],
+  "results_sha256": "3e86356a7a154f83bceccab94fd8966c1d0168b9131ee06b81b9392cbbf79d28",
+  "freeze_sha256": "26e0198a4c4f57edc34e1cc10905a5507586032d60eee5c3326bfe61cb77fb6e",
+  "source_hashes": {
+    "../arithmetic-rounded-products/freeze_process.json": "f197e61f0581fce1ae2907e7bdc8121f2e9f179bb3ed860de2d99612f73aa788",
+    "../arithmetic-rounded-products/panel.json": "116872eefb17b8cffb068965c6a1ec7ce9145384647634c6c44a4f34817e8888",
+    "../arithmetic-rounded-products/run/case_3.json": "ba296c49a89fd76ee28f9eebb2f1a475d80ba406d3b72fbac1125ad8033493d0",
+    "../arithmetic-rounded-products/run/case_3_process.json": "94c35e4503d1d3fdec258e774adcdeaffcabcaeca8d54c49c462de2c64be9135",
+    "PROPOSAL.md": "a248931b91f80bb826559d977bccb1462290208095f201f0947f018921ce102b",
+    "PROTOCOL.md": "639c245f6879aa739ed308cc3380b40f57f076547badb2abb1bb8edac1b35d2d",
+    "backend.cpp": "ab373b18f625ea6cdca04fc703f6987d4382904ac536c7d4ab8b02eaad75d582",
+    "build_input.py": "dd9189f4f3b14d273c895afeec459b75149a640f16154ada024a82660aef4fde",
+    "check_independent.py": "b884055c3b844799a17597b970265472816a4f2de38f27c2e63da42697740ac8",
+    "freeze.py": "bc4da8b6566cd53e656b87245dea26f0ebce97382ce666ebf17554bc968552ba",
+    "independent_backend.cpp": "8a333176e12b9d8d3b747a0c300b6005d68568cb1497bbc096ab786059a4e351",
+    "input.json": "5fa74655dff809f5e58eaa8f3c96969856bb07342d32743f5046f542ffc600c9",
+    "prepare.py": "c56c96aa5e17ef228e1f0265e6436f1337e4a5be22418b31acf0d5fee36b2203",
+    "record_io.py": "c3a09c6f4fe17a9d4a296ec27fbe34d3e94e8c89d7552c9129fa1a32f412410d",
+    "run_once.py": "0ed2c78f920cacb7652beebdef797981bf5d63653f3a7791432bb501412ace13",
+    "run_panel.py": "88515fa70692a9cc6769ede8be79d88decfbece3781fc599b04ce66f360296b1",
+    "worker.py": "074427128d2ecc6e4f2663e10db1a86ffa9a0339022037ee353dc6787dad9f49"
+  },
+  "seconds": 7.502252166857943,
+  "scope": "Exact input reconstruction and every-state replay; a declined Bellman certificate is not an SVP exclusion."
+}

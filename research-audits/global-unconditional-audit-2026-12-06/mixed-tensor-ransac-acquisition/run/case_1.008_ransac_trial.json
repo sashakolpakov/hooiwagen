@@ -1,0 +1,149 @@
+{
+  "annihilator": [
+    [
+      [
+        "1",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ]
+    ]
+  ],
+  "equations": [
+    [
+      {
+        "exponents": [
+          0,
+          0
+        ],
+        "coefficient": [
+          "1",
+          "0"
+        ]
+      }
+    ]
+  ],
+  "trials": [
+    {
+      "trial": 0,
+      "weights": [
+        [
+          50
+        ],
+        [
+          12
+        ],
+        [
+          35
+        ]
+      ],
+      "compressed": [
+        [
+          {
+            "exponents": [
+              0,
+              0
+            ],
+            "coefficient": [
+              "50",
+              "0"
+            ]
+          }
+        ],
+        [
+          {
+            "exponents": [
+              0,
+              0
+            ],
+            "coefficient": [
+              "12",
+              "0"
+            ]
+          }
+        ],
+        [
+          {
+            "exponents": [
+              0,
+              0
+            ],
+            "coefficient": [
+              "35",
+              "0"
+            ]
+          }
+        ]
+      ],
+      "groebner": [
+        [
+          {
+            "exponents": [
+              0,
+              0
+            ],
+            "coefficient": [
+              "1",
+              "0"
+            ]
+          }
+        ]
+      ],
+      "consensus": [
+        {
+          "equation_index": 0,
+          "passed": true,
+          "groebner": [
+            [
+              {
+                "exponents": [
+                  0,
+                  0,
+                  0
+                ],
+                "coefficient": [
+                  "1",
+                  "0"
+                ]
+              }
+            ]
+          ]
+        }
+      ],
+      "full_consensus": true
+    }
+  ],
+  "readout_complete": false,
+  "nonzero_word_excluded": false,
+  "lines": [],
+  "counts": {
+    "random_trials": 1,
+    "compression_groebner_calls": 1,
+    "consensus_groebner_calls": 1,
+    "zero_dimensional_solves": 0,
+    "slices": 0,
+    "joint_field_calls": 0,
+    "resultants": 0,
+    "field_factorizations": 0,
+    "line_intersections": 0,
+    "infinity_gcd_calls": 0
+  }
+}

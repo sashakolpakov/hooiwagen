@@ -1,0 +1,26 @@
+{"started": "normalization-xy"}
+{"started": "coupled-degree-1"}
+{"started": "coupled-degree-2"}
+{"started": "coupled-degree-3"}
+{"started": "coupled-degree-4"}
+{"started": "gaussian-boundary-1"}
+{"started": "gaussian-boundary-2"}
+{"started": "gaussian-boundary-4"}
+{"started": "gaussian-threshold-equality"}
+{"started": "gaussian-overweight"}
+{"started": "gaussian-parity-error"}
+{"started": "gaussian-negative-weight"}
+{"started": "gaussian-zero-weight-removal"}
+{"started": "quartic-fixed-gram-declines"}
+{"started": "perturbed-coordinate-quadratic"}
+{"started": "perturbed-full-odd-linear"}
+{"started": "nonorthogonal-repeated-128"}
+{"started": "nonorthogonal-repeated-512"}
+{"started": "nonorthogonal-repeated-1024"}
+{"started": "pure-power-1024"}
+{"started": "high-dimensional-repeated-1024"}
+{"started": "high-dimensional-overweight"}
+{"started": "work-budget-stop"}
+{"started": "bit-budget-stop"}
+{"started": "zero-pivot-nonzero-row"}
+{"all_statuses_match": true, "cases": 25, "independent_checks": {"check_amplification.py": {"returncode": 0, "seconds": 0.05556108383461833, "status": "PASS"}, "check_kernels.py": {"returncode": 0, "seconds": 0.13253470789641142, "status": "PASS"}}, "main_phase_seconds": 1.5571906671393663, "setup_seconds": 0.05666983313858509, "status": "PASS", "statuses": ["computed", "verified", "verified", "verified", "verified", "verified", "verified", "verified", "verified", "rejected", "invalid", "invalid", "verified", "rejected", "verified", "verified", "computed", "computed", "computed", "computed", "verified", "rejected", "incomplete", "incomplete", "rejected"], "total_seconds": 1.7454168749973178}

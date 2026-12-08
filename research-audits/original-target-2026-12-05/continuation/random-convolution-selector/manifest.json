@@ -1,0 +1,14 @@
+{
+  "sources": {
+    "research-audits/original-target-2026-12-05/continuation/random-convolution-selector/run.py": "f9f0e0d05340de9d9dcbc13183ce5b07b3f68df79133e9cd8f81260a7df96611",
+    "research-audits/original-target-2026-12-05/continuation/random-convolution-selector/exact.gp": "f8eae1172b1d470e586fa93538622cef8dad17194cb9f3d21b14a8ae59bca931",
+    "experiments/exact_gram_ball.gp": "57cd8c0eb22b8aa27d2d61faef7c77e505fda2c93a9a7ee69da61d50e43dedc3",
+    "research-audits/original-target-2026-12-05/continuation/random-convolution-selector/cases.json": "e34c2cb27aa6159cc34af7776ad0e6b13247cc9894c01a767c0babb61d4861c8",
+    "research-audits/original-target-2026-12-05/continuation/random-convolution-selector/protocol.json": "c51b02d013a840b9534958e8210ee7c3a9db507075e568bc8793c0daa50c7a42"
+  },
+  "gp": "/opt/homebrew/Cellar/pari/2.17.4/bin/gp-2.17",
+  "gp_sha256": "8f9d67b6b86a84b0ee531e14dafd2f380df74803acbb42cfe8a8febc17c014e2",
+  "numpy": "2.4.4",
+  "python": "3.14.6",
+  "platform": "macOS-26.4.1-arm64-arm-64bit-Mach-O"
+}
