@@ -5,6 +5,16 @@ promised-family algorithms and new equivalent oracle problems do not count as
 completion. This audit checks that boundary, tests proposed approaches and
 improves a concrete implementation without claiming a general solver.
 
+The [half-layer minimum reduction](PRIMITIVE_HALF_LAYER_MINIMUM_REDUCTION.md)
+strengthens the outer reduction for arbitrary integral positive marked
+inputs of fixed ring rank, including nonfree modules. The ideal identity
+pi^(n/2)R=(1-i)R doubles the minimum, so only n/2 layers are needed for
+the existing positive-only primitive-coset promise. Doubling and bisection
+use O(n(2^r-1)(1+log U)) decoder blocks, with every repetition and unpromised
+call charged. Existing height compression preserves a fixed polynomial
+exponent on the original written input. This does not construct that
+decoder or turn the numerical thresholds into a fixed energy cap.
+
 The user's descent step is exact for the
 [actual projected image on a nonsplit orthogonal site](QUADRATIC_PROJECTOR_MINIMUM_DESCENT.md).
 For M=P_+L, the inverse is x=z+sigma(z), and its ordinary Gram is G/2:
@@ -59,8 +69,9 @@ algebra. These compose the existing homogeneous finite-fibre readout
 with acquired fractional tag ideals, controlled moments and priced
 contractions. Every retained vector is checked in ORIGINAL L. A
 nonzero ball yields its global minimum; an empty nonzero ball gives
-mu(L)>6. Uniform passing contractions, coverage of every canonical
-rank, and arbitrary numerical-minimum reduction remain unproved.
+mu(L)>6. Uniform passing contractions and coverage of every canonical
+rank remain unproved; the outer minimum reduction still requires its
+unconstructed primitive-coset decoder.
 
 For the same FREE integral selfdual binary source with canonical
 quartic rank four, the [discriminant-normalized sextic pair](QUARTIC_SEXTIC_DISCRIMINANT_TAGS.md)
@@ -91,6 +102,30 @@ repository precedents. Neither new note proves a uniform passing
 contraction or a strict new passing-input example relative to the
 earlier bank. Global coverage and arbitrary-minimum optimization
 remain open.
+
+For the same FREE integral selfdual binary canonical rank-four source,
+the [fixed cubic resolvent](SEXTIC_FIXED_RESOLVENT_AND_PROFILE_READOUT.md)
+now gives exact profile recovery and stronger supplied-pair decoding.
+If Q_i are the roots of Z^3+(t/20)Z+s, then
+h^2=(sum |Q_i|)/2. Calibration at an acquired original vector, with no
+shortness premise, reduces decoding to quadratic roots in the fixed
+source cubic algebra and a pure-square test. The complete bounds per
+SUPPLIED pair are 4, 12, 16 and 96 vectors for a non-Galois cubic field,
+a cyclic cubic field, a mixed algebra and the split algebra respectively.
+The actual canonical discriminant bound also excludes W(z)=0 for every
+nonzero K-word; this zero exclusion alone extends to projective nonfree
+sources. The acquired reading span differs from the saturated plane's
+dual by index at most 64, but its bounded nonlinear readings are not
+thereby acquired.
+
+The [octahedral frame audit](OCTAHEDRAL_FRAME_AND_ORIGINAL_GLUE.md)
+acquires a CM frame extension of relative degree at most 192 and its
+maximal order in quantum polynomial written time. Original integral
+unitary automorphisms fix the three spectral axes. Adjoining the full
+octahedral orbit gives a controlled overmodule and exact original
+membership, but the proved glue-index bound is exp(O(n)). Neither the
+frame nor the supplied-pair decoder prices the missing reading supplier
+or completes unrestricted minimum optimization.
 
 For that same FREE integral selfdual binary source with canonical
 quartic rank four, [exact denominator cancellation](QUARTIC_REDUCED_TAG_DENOMINATORS.md)

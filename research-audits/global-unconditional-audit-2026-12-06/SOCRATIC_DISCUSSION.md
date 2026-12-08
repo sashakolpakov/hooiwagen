@@ -1,5 +1,51 @@
 # Socratic audit record, 6 December 2026
 
+## 8 December: half-layer minimum reduction and fixed-cubic decoding
+
+**Root:** Can the outer reduction to primitive cosets be improved for
+an arbitrary numerical minimum, including nonfree inputs?
+
+**Proof auditor:** Yes. The exact ideal equality
+pi^(n/2)R=(1-i)R doubles the minimum. Only n/2 layers are needed by
+the existing positive-only primitive-coset decoder promise. Doubling
+from one and then bisection use O(n(2^r-1)(1+log U)) decoder blocks;
+all repetitions, failed unpromised calls and adaptive error budgets
+are charged. The first successful threshold is below twice the
+minimum on the good event. Existing height compression keeps the
+original-input bit exponent fixed. This improves the unconditional
+outer reduction without constructing the decoder or lowering the
+numerical cap to six.
+[Half-layer proof and complete cost](PRIMITIVE_HALF_LAYER_MINIMUM_REDUCTION.md)
+
+**Root:** Once the sextic tags are supplied, can the actual canonical
+source remove geometric ambiguity and recover the full profile?
+
+**All reviewers:** For the FREE integral selfdual binary canonical
+rank-four source, the fixed cubic algebra does both. The roots Q_i
+of Z^3+(t/20)Z+s give h^2=(sum |Q_i|)/2. An acquired calibration
+vector with T nonzero normalizes the classical quadratic square;
+no shortness premise is needed. Componentwise square roots and an
+exact original pure-square test give at most 4, 12, 16 or 96 vectors
+per SUPPLIED pair, according to the cubic algebra. Repeated cubics
+and zero components are retained. The canonical discriminant bound
+excludes W=0 for nonzero K-words, and that exclusion alone extends
+to projective nonfree sources. The acquired evaluation span has
+index at most 64 in the transported plane dual; it still does not
+list the bounded nonlinear readings.
+[Exact profile, fixed-resolvent and calibrated readout](SEXTIC_FIXED_RESOLVENT_AND_PROFILE_READOUT.md)
+
+**Root:** Does the fixed octahedral shape provide an integral frame
+that supplies those readings?
+
+**All reviewers:** A frame extension of relative degree at most 192
+and its maximal order are quantum-polynomial acquisitions. However,
+original integral unitary automorphisms fix the spectral axes. The
+full octahedral orbit requires an overmodule with exact original glue,
+whose proved index bound is exp(O(n)). This is neither a QP glue
+enumeration nor a short-reading supplier. The finite tests and outer
+minimum reduction leave the unrestricted acquisition task open.
+[Actual frame and original glue](OCTAHEDRAL_FRAME_AND_ORIGINAL_GLUE.md)
+
 ## 8 December: sextic tags and the actual covariant plane
 
 **Root:** Can the canonical quartic's discriminant normalize a new

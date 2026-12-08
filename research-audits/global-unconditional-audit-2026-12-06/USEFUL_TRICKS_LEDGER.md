@@ -1,5 +1,16 @@
 # Useful constructions to preserve across continuations
 
+Use the [half-period ideal identity](PRIMITIVE_HALF_LAYER_MINIMUM_REDUCTION.md)
+pi^(n/2)R=(1-i)R to restrict the primitive-coset minimum reduction to
+n/2 layers. It applies to integral positive marked modules of fixed
+ring rank, including nonfree inputs. The first successful doubling
+threshold lies below twice the minimum on the amplified good event;
+subsequent bisection stays inside that band. Verify every returned
+original word, and charge uniformly bounded unpromised calls and
+adaptive failure probabilities. Height compression retains the fixed
+polynomial original-bit exponent. The primitive decoder and a bounded
+numerical cap are not supplied by this outer reduction.
+
 Use the [actual projected-site image](QUADRATIC_PROJECTOR_MINIMUM_DESCENT.md)
 for the literal extension-site descent. For a nonsplit orthogonal pair,
 M=P_+L has inverse z to z+sigma(z), Gram G/2, and ordinary rank 2n.
@@ -82,6 +93,30 @@ acquisition is still unpriced. P^vee has the original relative rank
 two and a generally nonintegral metric. Keep the classical-covariant and
 symmetry-shell credits, and do not infer a uniform passing gate,
 a strict new passing-input example, or an unrestricted optimizer.
+
+For the same FREE integral selfdual binary canonical rank-four source,
+use the [fixed source cubic](SEXTIC_FIXED_RESOLVENT_AND_PROFILE_READOUT.md)
+to filter and decode SUPPLIED sextic tag pairs. The roots Q_i of
+Z^3+(t/20)Z+s recover h^2=(sum |Q_i|)/2 exactly. Seven slopes find an
+original calibration vector with T nonzero; it need not be short.
+The classical normalized quadratic square gives an isomorphism from
+binary symmetric squares to the cubic algebra. Enumerating square
+roots there and checking the original word yields at most 4/12/16/96
+vectors in the non-Galois/cyclic/mixed/split cases. Keep zero components
+and repeated cubics. The actual canonical discriminant excludes W=0
+on nonzero K-points, even for projective nonfree sources; only that
+exclusion is extended beyond the free hypothesis. The simultaneous
+evaluation module has index at most 64 in the transported plane dual,
+but its span is not the bounded nonlinear image.
+
+The [octahedral frame](OCTAHEDRAL_FRAME_AND_ORIGINAL_GLUE.md) is acquired
+over a CM extension of relative degree at most 192, with quantum-polynomial
+maximal-order acquisition. It does not act integrally on the original
+source in general: original unitary automorphisms fix each spectral
+axis. The orbit overmodule has index bounded by exp(O(n)), and its
+dual intersection retains exact original-membership tests. Preserve
+that glue; the numerical index bound does not price its QP enumeration
+or acquire a short reading.
 
 First [cancel the exact tag denominators](QUARTIC_REDUCED_TAG_DENOMINATORS.md)
 for the same free integral selfdual binary source with canonical
