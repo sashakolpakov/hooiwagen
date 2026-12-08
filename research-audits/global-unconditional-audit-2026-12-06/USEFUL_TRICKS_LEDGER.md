@@ -56,6 +56,38 @@ Retain the free-source, canonical-rank and contraction hypotheses,
 the fixed polynomial input/budget-bit exponent, and the distinction
 between a bounded ball and an unrestricted minimum algorithm.
 
+First [cancel the exact tag denominators](QUARTIC_REDUCED_TAG_DENOMINATORS.md)
+for the same free integral selfdual binary source with canonical
+quartic rank four. The scalar span of BOTH old tag images on all L
+is b^-1, including at the dyadic prime. Each pencil's optimal integral
+denominator is q_red=q/(q+b^2), with unchanged tags, budget and decoder.
+Its contraction norms never exceed the old ones. This does not make
+arbitrary scalar values or ordered pairs attainable.
+Keep all [28 bounded normalizations](QUARTIC_INVARIANT_NORMALIZATION_AND_LIFT.md).
+The common ideal g has norm root below two; the first two reduced
+pencils have gcd h=g/(g+b^2), also with full root below two and odd
+root below2^(1/3). No bounded h^-1 tag is inferred. A passing reduced
+contraction with polylogarithmic degree AND normalized norm prices
+complete readout, including failed trials and fixed written-bit costs.
+The rational invariant frame and its kernel have exact coefficient-
+ideal isometries; an integral lift still requires a coset correction.
+Do not replace its energy with the rational quotient energy. The
+explicit n/8 lift example is only a positive-pair control, not a
+canonical-source or complexity counterexample. The last reduced
+pencil is (4)b, equivalent to the old QP regime. Neither strict
+coverage enlargement nor a uniform passing member is proved.
+
+The [full-real-form threshold](QUARTIC_INVARIANT_TENSOR_THRESHOLD.md)
+rules out only the gate using embeddingwise full-U-real-sphere suprema
+and delta_0=96^(-1/5): every nonconstant coefficient-integral invariant
+degree fails it. Homogeneous K-coefficient laws integer-valued on ALL
+quartic coefficient tuples R^5 also fail in degree d<=2n for n>=16,
+using the exact dyadic q-ordering factorial.
+Actual-source value divisors, correlated embedding values, tighter
+measured slopes and mixed covariants are outside this conclusion.
+Exact value-module acquisition is already available; obtaining a
+correction with sufficient geometric gain remains the task.
+
 Retain DIFFERENCES of split allocation valuations using the
 [conductor-free readout](CONDUCTOR_FREE_VALUE_ALLOCATION_READOUT.md).
 Locally O={(a,b):a-b in pi^c}; original membership forces j1=j2 or

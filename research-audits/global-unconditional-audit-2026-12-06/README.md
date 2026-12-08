@@ -62,6 +62,42 @@ nonzero ball yields its global minimum; an empty nonzero ball gives
 mu(L)>6. Uniform passing contractions, coverage of every canonical
 rank, and arbitrary numerical-minimum reduction remain unproved.
 
+For that same FREE integral selfdual binary source with canonical
+quartic rank four, [exact denominator cancellation](QUARTIC_REDUCED_TAG_DENOMINATORS.md)
+improves the acquired normalization bank. The scalar ideal spanned by
+BOTH old tag images on all original words is exactly b^(-1). For each
+real or complex pencil ideal q, its least-norm integral denominator is
+q_red=q/(q+b^2). Tags, energy budgets and the decoder are unchanged;
+every old contraction gate also passes for q_red. This is an identity
+of scalar spans, not surjectivity of the tag-pair map.
+
+The [28 bounded normalizations](QUARTIC_INVARIANT_NORMALIZATION_AND_LIFT.md)
+have common ideal g=(J_cl^2,Delta)A^6 with Norm(g)^(1/n)<2. The first
+two reduced pencils have common ideal h=g/(g+b^2), with full norm
+root below two and odd-part root below 2^(1/3). No bounded tag in
+h^(-1) follows. Any reduced member with polylogarithmic contraction
+degree AND normalized norm gives complete QP ordinary-six readout,
+with all trials and a fixed polynomial input/budget-bit exponent
+charged. No uniform passing member or strict coverage enlargement
+is proved; q_(27,red)=(4)b retains the old QP regime.
+The invariant frame and its integral-lift kernel are coefficient
+ideals, but the correction remains a coset CVP. A bounded-root
+positive-pair control has rational lift energy below1/32 and integral
+lift energy at least n/8; it is neither a canonical-source example
+nor an algorithmic lower bound.
+
+The [invariant-tensor threshold](QUARTIC_INVARIANT_TENSOR_THRESHOLD.md)
+isolates one unsuccessful vanishing test: an embeddingwise supremum
+on the ENTIRE U-real unit sphere combined with the worst canonical
+slope delta_0=96^(-1/5). No nonconstant coefficient-integral homogeneous
+invariant of any degree makes that test pass. The same holds for
+homogeneous K-coefficient invariants integer-valued on ALL quartic
+coefficient tuples R^5, in degree d<=2n when n>=16. These bounds do
+not concern actual embeddingwise values,
+tighter measured slopes, larger divisors on the actual coefficient
+line, or mixed covariants. Those remain possible sources of a useful
+correction; the global theorem remains open.
+
 The [conductor-free allocation bound](CONDUCTOR_FREE_VALUE_ALLOCATION_READOUT.md)
 now removes conductor exponents from the remaining menu size. For every
 integer profile k>=1, the CENTRAL value beta*z*z^dagger=k/2 has complete

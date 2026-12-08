@@ -1,5 +1,57 @@
 # Socratic audit record, 6 December 2026
 
+## 8 December: invariant normalizations and the exact missing correction
+
+**Root:** Can the canonical quartic invariants improve the acquired
+tag ideals without choosing another quadratic algebra?
+
+**Results auditor:** They give a finite bank with exact denominator
+cancellation. For the same FREE integral selfdual binary source with
+canonical quartic rank four, the two old tag images together span
+b^-1 on all original words. Thus each pencil q has least-norm integral
+denominator q_red=q/(q+b^2), with unchanged tag budgets and decoder;
+its contraction tests can only improve. This scalar-span identity
+does not assert that every tag pair occurs.
+[Exact cancellation and dyadic local proof](QUARTIC_REDUCED_TAG_DENOMINATORS.md)
+
+**All reviewers:** There are 27 real and one complex bounded
+normalizations. Their common ideal g has norm root below two. The
+first two reduced pencils have gcd h=g/(g+b^2), with full root below
+two and odd-part root below2^(1/3), but no bounded tag in h^-1 is
+inferred. A reduced member with polylogarithmic contraction degree
+AND normalized norm supplies complete QP ordinary-six readout, with
+failed trials and written-bit costs charged. The last reduced pencil
+is (4)b and has the old QP regime. Uniform passing coverage and a
+strict enlargement of the passing-input class remain unproved.
+
+**Root:** Does the small common ideal or a rational frame supply the
+missing short integral lift?
+
+**All reviewers:** The frame IS an acquired coefficient ideal, and
+the exact ideal-sum kernel is also a coefficient ideal with its
+coefficient metric. But the minimum integral lift is the rational
+minimum plus a kernel-coset closest-vector cost. A positive comparable
+pair with bounded norm roots has rational lift energy below1/32 and
+integral lift energy at least n/8. This is not a canonical-source
+example, an algorithmic lower bound, or an exclusion of mixed-tensor
+corrections. It identifies the integral correction that must be priced.
+[Normalization bank, exact frame and lift proof](QUARTIC_INVARIANT_NORMALIZATION_AND_LIFT.md)
+
+**Root:** Can taking higher scalar invariant powers force a new equation?
+
+**All reviewers:** The full-U-real-sphere supremum combined with the
+worst slope delta_0=96^(-1/5) cannot do so for any nonconstant
+coefficient-integral homogeneous invariant. Homogeneous K-coefficient
+laws integer-valued on ALL quartic coefficient tuples R^5 also fail
+this test for d<=2n and n>=16. The proof
+uses the saturated integral invariant ring, a reciprocal-dyadic norm
+bound and the exact q-ordering denominator. It does not substitute
+these suprema for the actual product of canonical evaluations.
+Source-specific value divisors, tighter measured slopes, restricted
+archimedean ranges and mixed covariants remain open routes. The
+global acquisition and arbitrary-minimum gaps are unchanged.
+[Precisely scoped tensor threshold](QUARTIC_INVARIANT_TENSOR_THRESHOLD.md)
+
 ## 8 December: finite tag fibres recover ordinary energy balls
 
 **Root:** The global reduction asks whether an ordinary word of energy
