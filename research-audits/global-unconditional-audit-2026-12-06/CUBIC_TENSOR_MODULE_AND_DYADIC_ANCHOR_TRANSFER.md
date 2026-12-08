@@ -3,16 +3,18 @@
 The entire symmetric-square module of a projective integral selfdual binary
 source in the canonical rank-four branch has an acquired weighted unary
 representation over its cubic resolvent. An explicitly acting suborder and
-an exact dyadic enlargement retain the original arithmetic. Any acquired
+an exact dyadic enlargement retain the original arithmetic. Doubling the
+metric makes the enlargement integral; it is selfdual when the local
+odd-coefficient content is a dyadic unit. Any acquired
 K-square in that enlargement yields an original anchor with the norm bound
 in (9), without enumerating the glue. A uniform supplier for such a short
 square remains open. Shell completion additionally requires the determinant-
 line condition stated in Section 5.
 
 **Review status:** author, root, proof auditor and results auditor completed
-full saved reviews of this final repository copy through (9), all PASS.
-The mathematical source is frozen; only this factual review record
-followed the completed reviews.
+full saved reviews, including (6a), the extended (7) and (9a), all PASS.
+The mathematical source is frozen; only this factual review record followed
+the completed final reviews.
 No mathematical program, experiment, verifier, build or replay was run.
 
 ## 1. Full cubic representation, including projective sources
@@ -152,6 +154,35 @@ quotient. Equivalently, modulo 2 the odd coefficient pair transforms by
 a unit times an invertible Frobenius-square GL2 matrix. No enumeration of
 this possibly exponential quotient is used.
 
+### The doubled metric is integral, with an exact dual defect
+
+The acquired order is adjoint-stable. For a,b in O3 and u,v in S,
+
+    2H_S(au,bv)=H_S(2b^dagger a u,v) in R,
+
+because 2O3 preserves S. By linearity, M with H_tilde=2H_S is integral.
+The ORIGINAL inherited H_S on M need not be integral. Let d=log_2[M:S]
+be given by (6). Then
+
+    |M^#_(H_tilde)/M|=2^(4n-2d).
+    If a=0, then d=2n and (M,H_tilde) is selfdual.          (6a)
+
+The dual is the R-Hermitian dual; the displayed number is its ordinary
+integer quotient size. For normalization, selfduality of L and the local
+symmetric-square weights 1,2,1 give |S^#_(H_S)/S|=N(2R)=2^n.
+Equivalently its ordinary normalized-trace Gram determinant is 2^n: R has
+an orthonormal power basis for its coefficient metric. Doubling a metric
+in ordinary rank 3n multiplies the determinant by 2^(3n); passing to an
+index-2^d overmodule divides it by 2^(2d). This proves (6a), also in
+projective local charts. The entire dual defect is dyadic.
+
+In the selfdual case the actual multiplier order of M is adjoint-stable:
+an operator preserving M has adjoint preserving M^#=M. It contains O3,
+so its trace discriminant divides disc(O3) by the usual square-index
+formula. This supplies an acquired integral selfdual weighted unary cubic
+module in that case, without asserting invertibility over its multiplier
+order or acquiring a short K-square tensor.
+
 ## 4. Both quadratic maps land in the actual codifferent
 
 Let O3^vee be the R-trace dual of O3. In the projective source
@@ -160,12 +191,18 @@ B_omega(S,S) subset D^2. Equations (2) and (5) give, for a in O3 and v in S,
     Tr(a gamma(v))=H_S(2av,v) in R,
     Tr(a theta(v))=-B_omega(v,2av) in D^2.
 
-Therefore on the ENTIRE original tensor module,
+These constraints extend unchanged to the ENTIRE order closure M.
+Indeed E is B_omega-selfadjoint, so for a,b in O3 and u,v in S,
+2B_omega(au,bv)=B_omega(2ba u,v) lies in D^2. Thus
+2B_omega(M,M) subset D^2. Since O3 preserves M, for v in M and a in O3
+one has Tr(a gamma(v))=2H_S(av,v) in R and
+Tr(a theta(v))=-2B_omega(av,v) in D^2. Consequently
 
-    gamma(S) subset O3^vee,
-    theta(S) subset D^2 O3^vee.                           (7)
+    gamma(M) subset O3^vee,
+    theta(M) subset D^2 O3^vee.                           (7)
 
-This is stronger than a pure-square-only value formula. The Hermitian
+No new scaling of theta or gamma is used. This is stronger than a
+pure-square-only value formula on S. The Hermitian
 reading needs no determinant trivialization. The theta twist cannot be
 discarded for a general projective determinant line.
 
@@ -200,6 +237,11 @@ closedness forces those coordinates to be integral. Thus
 
     (1-i)z in L,
     q_L((1-i)z) <= 2 sqrt(q_S(v)).                        (9)
+
+With the integral doubled metric of (6a), write q_tilde(v)=2q_S(v).
+The same anchor bound is
+
+    q_L((1-i)z) <= sqrt(2 q_tilde(v)).                    (9a)
 
 The inequality is Jensen applied to the positive Hermitian value h_z.
 This gives a factor-two anchor transfer without enumerating the dyadic

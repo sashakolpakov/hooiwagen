@@ -127,12 +127,16 @@ scalar test and original membership. The order acts through R+2O3.
 Its order closure M=O3S lies in (1/2)S, with exact dyadic lengths
 n-a and max(n-2a,0), where a=min(v_pi(z1),v_pi(z3),n).
 The original S and its weighted unary image have an integral metric;
-M inherits a generally nonintegral one.
-The entire tensor module has quadratic codifferent readings; retain
-the D^2 twist on the bilinear one when det L=D omega is projective.
+M inherits a generally nonintegral one, but H_tilde=2H_S is integral
+on M. Put d=(n-a)+max(n-2a,0). The Hermitian dual quotient for
+H_tilde has size 2^(4n-2d); at a=0 it is trivial, so the corrected
+cubic module is selfdual. Both unchanged quadratic codifferent
+readings extend to ALL M; retain the D^2 twist on the bilinear one
+when det L=D omega is projective.
 
 An acquired nonzero K-square v=z^2 in M returns (1-i)z in L with
-ordinary energy at most 2sqrt(q_S(v)), without enumerating M/S.
+ordinary energy at most 2sqrt(q_S(v))=sqrt(2q_tilde(v)), where
+q_tilde=2q_S, without enumerating M/S.
 Bounded or polylogarithmic tensor energy therefore supplies an anchor
 for complete QP readout through ordinary energy six when the known integral
 isometric determinant-line embedding is available, automatically for

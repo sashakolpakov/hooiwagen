@@ -135,13 +135,17 @@ cubic algebra. The conic Tr(delta w^2)=0 and a K-square scalar test
 recover original pure squares. The acquired order acts through
 R+2O3, and S subset M=O3S subset (1/2)S; its exact dyadic index is
 computed without enumerating the glue. The original S has an integral
-metric; its order closure M inherits a generally nonintegral metric.
-Both quadratic readings land
-in the actual trace codifferent, with the determinant-square twist
-retained for the bilinear reading on projective sources.
+metric; its order closure M inherits a generally nonintegral metric H_S.
+The corrected metric H_tilde=2H_S on M is integral. With
+d=log_2[M:S], its Hermitian dual quotient has size 2^(4n-2d).
+When a=min(v_pi(z1),v_pi(z3),n)=0, one has d=2n and the corrected
+cubic module is selfdual. Both unchanged quadratic readings on ALL M
+land in the actual trace codifferent, with the determinant-square
+twist retained for the bilinear reading on projective sources.
 
 An ACQUIRED nonzero K-square v=z^2 in M gives (1-i)z in ORIGINAL L
-with energy at most 2sqrt(q_S(v)). This transfer needs no glue list.
+with energy at most 2sqrt(q_S(v))=sqrt(2q_tilde(v)), where
+q_tilde=2q_S is the integral corrected metric. This transfer needs no glue list.
 A bounded or polylogarithmic-energy square anchor then gives complete
 QP ordinary-energy-at-most-six output by the existing shell theorem
 when a known integral isometric determinant-line embedding is

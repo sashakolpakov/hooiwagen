@@ -23,10 +23,20 @@ The exact dyadic elementary lengths are n-a and max(n-2a,0), for
 a=min(v_pi(z1),v_pi(z3),n). Multiplication and HNF acquire the modules
 without enumerating this possibly exponential quotient.
 
+**Root:** Can an integral metric retain the acquired order closure?
+
+**All reviewers:** Yes. The adjoint-stable order and 2O3S subset S
+give 2H_S(M,M) subset R. Thus H_tilde=2H_S is integral on M,
+with Hermitian dual quotient of size 2^(4n-2d), where
+d=(n-a)+max(n-2a,0). At a=0 the corrected module is selfdual.
+The same quadratic readings gamma and theta land in the actual
+codifferent on ALL M, with the projective D^2 twist on theta unchanged.
+
 **Root:** Does the enlargement still permit original-word recovery?
 
 **All reviewers:** Every ACQUIRED nonzero K-square v=z^2 in M gives
-(1-i)z in ORIGINAL L with energy at most 2sqrt(q_S(v)). No glue
+(1-i)z in ORIGINAL L with energy at most
+2sqrt(q_S(v))=sqrt(2q_tilde(v)), where q_tilde=2q_S. No glue
 enumeration is needed for this transfer. A bounded or polylogarithmic
 square anchor gives complete QP output at ordinary energy at most six through the prior
 shell-completion theorem when its known integral isometric determinant-
