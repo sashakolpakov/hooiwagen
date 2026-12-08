@@ -103,6 +103,35 @@ Failed gates still decline and retain the complete menu below. This
 is a polynomial-cost exclusion after the stated order and ideal-square
 acquisition; it does not change the exponential fallback cost.
 
+The [quadratic norm tensor exclusion](QUADRATIC_NORM_TENSOR_PROFILE_EXCLUSION.md)
+also applies to nonsplit actual orders. A norm-one generator of the
+actual determinant line makes \(s=(N_{E/K}(z)/g)^2\) a scalar tag
+of coefficient energy at most \(6^4/16\), with denominator bounded
+by the actual order discriminant. Every odd discriminant prime outside
+six forces an odd pole at it or its conjugate, including conductor
+primes. Hence \(D^{324}\leq2^n\) certifies NO constant-profile-six
+word after the determinant test succeeds. For a nonsplit compatible
+field, that size bound itself ensures the odd-prime condition; for
+the general split-or-field interface the condition is tested by gcds.
+The determinant test always succeeds for free \(L\), without finding
+a free basis or principalizing \(I\). All failed gates decline.
+
+Under the **strict** bound \(D^{324}<2^n\), the same note gives a
+complete value menu without determinant orientation, also on nonfree
+inputs. For every positive \(\gamma\in\mathfrak D^{-1}\) of
+relative trace six, \(u=N_{E/K}(\gamma)\) is integral. Write
+\(u=c+\sum a_j(\zeta^j+\zeta^{-j})\). The bounds
+\(0<u\leq9\) give \(q_0(u)\leq9c\), strictly for nonconstant
+\(u\), hence \(\sum a_j^2\leq9\). Together with the constant
+candidates this gives \(O(n^9)\) possible scalar norms. A quadratic
+over \(K\) gives at most two values per norm; exact checks retain
+the entire positive trace-six codifferent slice. The cost per
+candidate is polynomial in the written input. This replaces the
+exponential value-enumeration step in that regime, but not the actual
+cofactor allocations required for original-word realization below.
+The general complete fallback and the split endpoint tests remain
+applicable outside this strict small-discriminant regime.
+
 ## Selfduality fixes the value ideal
 
 Let

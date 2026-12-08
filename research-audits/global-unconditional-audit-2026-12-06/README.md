@@ -148,6 +148,33 @@ decline. This is a further polynomial-cost exclusion after order
 acquisition, not an exact optimizer or a claim about arbitrary
 energy-six words.
 
+The [quadratic norm tensor](QUADRATIC_NORM_TENSOR_PROFILE_EXCLUSION.md)
+now gives both an exclusion and a complete value menu for small
+discriminant. Normalize N_E/K(z) by a norm-one generator of the actual
+determinant line, then square its trace-zero value. The scalar tag has
+energy at most k^4/16 and denominator bounded by the actual order
+discriminant. An odd discriminant prime outside k forces an odd pole,
+including at conductor-only primes. For a nonsplit compatible field
+under the small bound, such a prime exists automatically. Thus
+D^324<=2^n certifies NO constant-profile-six word after one successful
+determinant-line test, which always succeeds for free L. Split/general
+inputs retain a gcd-only prime gate; the specialized split bound above
+is stronger. This exclusion has polynomial written-bit postprocessing
+cost after acquiring the exact order.
+
+Under the STRICT bound D^324<2^n, value selection itself is now priced
+even for nonfree inputs, without determinant orientation. For every
+positive codifferent value gamma of relative trace six, its norm u is
+an algebraic integer with 0<u<=9 at all real embeddings. Its real
+coefficient variance gives sum a_j^2<=9 for nonconstant u, hence
+O(n^9) norm candidates with constants handled separately. A field
+quadratic gives at most two gamma per candidate, with polynomial
+written-bit processing and exact membership checks. This lists the
+whole positive value slice. Realization in the ORIGINAL ideal still
+requires the cofactor allocations and prescribed-generator test; their
+QP total cost remains unproved. Constant profile six remains stronger
+than arbitrary energy six, and failed exclusion gates decline.
+
 The [automatic quartic theorem](QUARTIC_RANK_TWO_AUTOMATIC_VANISHING.md)
 removes the extra vanishing assumption when the first canonical piece
 has rank two. A traceless selfadjoint matrix model bounds the binary

@@ -1,5 +1,53 @@
 # Socratic audit record, 6 December 2026
 
+## 8 December: a nonsplit norm tag and a complete small-discriminant value menu
+
+**Root:** Can the split same-word product be replaced by the quadratic
+relative norm, without principalizing the original ideal or enlarging
+its order?
+
+**Results auditor and root, derived independently:** The actual
+determinant line has a canonical realization W in E^-. One
+prescribed-generator call supplies its norm-one generator g when that
+unitary line is trivial. The tag t=N_E/K(z)/g is still in E^-, not K.
+Squaring gives s in K, energy at most k^4/16 on constant profile k,
+and denominator bounded by the actual order discriminant.
+
+**Proof auditor and peer, independently checked:** At an odd actual
+discriminant prime outside k, integrality at both conjugate primes
+would put the local word and its adjoint in the dual-number nilradical.
+Trace duality would force the profile into that prime, a contradiction.
+This includes conductor-only primes. The strict denominator theorem
+gives D^(1/n)>2^(4/k^4), k>=2. Under the opposite size bound, the
+prime-orbit bound and outside-two classification make the odd-prime
+gate automatic for a nonsplit compatible field. Thus D^324<=2^n
+certifies NO constant-profile-six word after a successful determinant
+test. Free L passes that test without a free basis; other failures decline.
+
+**Root:** Is there a constructive step even when the determinant line
+does not principalize?
+
+**All reviewers:** Yes, under the STRICT bound D^324<2^n. For any
+positive codifferent value gamma of trace six, u=N(gamma) has scalar
+energy at most81. The non-strict denominator gap forces u integral,
+without any orientation. Write u=c+sum a_j(zeta^j+zeta^-j).
+Its embedding bounds 0<u<=9 give q_0(u)<=9c. For nonconstant u this
+is strict, so the integral sum of a_j^2 is at most nine. Constants
+are handled separately: O(n^9) norm candidates suffice, and one
+quadratic over K yields at most two gamma per candidate. Exact checks
+list the ENTIRE positive trace-six codifferent slice, including on
+nonfree original inputs.
+
+**All reviewers:** Candidate processing has a fixed polynomial
+original-bit cost. The strict value-menu gate and the non-strict
+exclusion gate are different. The original invertible cofactor
+allocations still must be acquired before prescribed-generator
+recognition realizes a listed value. No QP bound for that remaining
+step, or for arbitrary exact minima, is claimed. Split endpoints are
+handled by the existing profile-six tests; a constant profile is
+stronger than average energy six.
+[Norm tags, complete value selection and exact scope](QUADRATIC_NORM_TENSOR_PROFILE_EXCLUSION.md)
+
 ## 8 December: positive quartic norms and two matrix subclasses
 
 **Root:** Does the complex-sphere bound of the ternary catalecticant

@@ -181,6 +181,36 @@ principalize, but handles cases that the older test leaves unresolved.
 Only polynomial written-bit postprocessing is charged after order/P
 acquisition; no tensor purity search or value enumeration is used.
 
+For the [actual-order quadratic norm tensor](QUADRATIC_NORM_TENSOR_PROFILE_EXCLUSION.md),
+use the canonical wedge map det_R L -> E^- with metric N(beta)g g^dagger.
+One prescribed-generator call obtains W=gR of norm one when the
+determinant line is trivial. Then t=N_E/K(z)/g lies in E^-, while
+s=t^2 lies in K with q_0(s)<=k^4/16 and s in disc_R(O)^(-1).
+At any odd actual-discriminant prime outside k, integrality at both
+conjugate primes would put the local word and its adjoint in the
+dual-number nilradical, forcing its trace profile into that prime.
+The strict scalar gap gives D^(1/n)>2^(4/k^4), k>=2, with no maximal
+order or field-ramification oracle. Under the opposite size bound,
+prime-orbit estimates and the outside-two classification make the
+prime gate automatic for nonsplit fields; use gcd stripping otherwise.
+For k6, D^324<=2^n is an acquired NO certificate after the determinant
+test. The specialized split tag remains stronger; failures decline.
+
+Keep the separate ORIENTATION-FREE value menu under the STRICT gate
+D^(k^4)<2^(4n). For every positive gamma in Different^(-1) of trace k,
+u=N(gamma) is in disc^(-1), has q_0(u)<=k^4/16, and the scalar gap
+forces u integral. Write u=c+sum a_j(zeta^j+zeta^-j). Then
+c is an integer and sum a_j^2<=c(k^2/4-c)/2<=k^4/128.
+At k6, strictness for nonconstant u gives sum a_j^2<=9; constants
+are handled separately. Enumerate O(n^9) norm candidates and solve
+a^2=(k^2-4u)/delta^2 for delta in E^-; gamma=(k+delta a)/2 has at
+most two possibilities. Exact codifferent/positivity checks give the
+ENTIRE value slice, with polynomial work per candidate. General cost
+is (k^2+1)n^{O(k^4)} times a fixed polynomial in original bits.
+This is distinct from the exclusion test's polynomial-in-log(k) cost.
+Actual invertible cofactor allocations and original-word realization
+are still required; no individual principalization has been supplied.
+
 Preserve [automatic rank-two quartic vanishing](QUARTIC_RANK_TWO_AUTOMATIC_VANISHING.md).
 On the antiunitary real form a quartic is a traceless selfadjoint
 three-by-three matrix with HS squared norm q and determinant 2J.
