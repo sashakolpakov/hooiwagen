@@ -97,6 +97,21 @@ columns. The top-half norm J sigma(J) has measurement energy14 and
 factor-free allocation formula pi^(-1)((V)+(h)). All failed class
 tests decline, and the complete coefficient bank is charged.
 
+Use the [determinant PRODUCT tag](FREE_SPLIT_PROFILE_SIX_PRODUCT_READOUT.md)
+to obtain complete ALL-profile-six readout on a FREE split source
+under D^18<2^n. A unitary generator g of fJ_1J_2 gives
+y=z_1z_2/g in f^(-1) with q_0(y)<=9. The sharp scalar gap makes
+y integral; enumerate its complete coefficient bank, then solve
+X^2-6X+y bar(y)=0. Integrality of the component values follows.
+The retained tag fixes B_1B_2=(y)f, so original local gluing leaves
+at most two joint baselines, only at the single conjugate pair over3.
+One prescribed generator plus all 2n phases recovers each case;
+test the exact second coordinate in ORIGINAL I and include both
+endpoint shells. This is polynomial with a fixed original-bit
+exponent. Norm-only enumeration would lose this product coupling.
+The free, split and strict discriminant hypotheses remain essential
+to the proved scope; no arbitrary numerical minimum is supplied.
+
 For a FREE split binary source, preserve the stronger class isometry
 J=J_2/J_1 to U=B_1/bar(B_1) attached to each first-coordinate cofactor.
 Its dyadic denominators cancel and H(y)<=D_odd^(1/4). The general

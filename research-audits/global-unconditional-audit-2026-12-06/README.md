@@ -99,17 +99,23 @@ for J sigma(J), sigma(zeta)=-zeta, the unsquared measurement has energy
 fourteen and an ideal gcd recovers the allocation without factoring the
 target norm. Its class gate is tested, not inferred from freeness.
 
-For a FREE original binary source, the same note gives complete QP
-readout of every supplied pair (2+epsilon t_a,4-epsilon t_a), including
-nonprimitive frequencies of coefficient degree m>=4, under
-D_odd^4<=2^n and 4^(1/m)D^(1/(2n))<=c for a fixed c<2. It lists every
-first coordinate, constructs an exact scalar isometry for each, and
-the strict odd-denominator gap forces the remaining energy-four word
-into the integral coefficient list. Every output is checked in the
-original module. D^324<2^n supplies both gates. For primitive a and
+The stronger [determinant-product readout](FREE_SPLIT_PROFILE_SIX_PRODUCT_READOUT.md)
+now lists the ENTIRE constant-profile-six shell of an acquired FREE
+integral selfdual split binary source under D^18<2^n, in bounded-error
+quantum polynomial time. A normalized product y=z_1 z_2/g lies in
+f^(-1) and has coefficient energy at most nine. The denominator gap
+makes it integral; its norm then makes BOTH component values integral,
+without assuming that premise. Keeping y fixes the cofactor product
+T=(y)f. Original gluing leaves at most two joint allocations; prescribed
+generators, all phases and exact original membership complete the shell.
+All failed candidates and the original bit costs are charged.
+
+For coefficient degree m>=4, the earlier pair-family processor retains its separate gates
+D_odd^4<=2^n and 4^(1/m)D^(1/(2n))<=fixed c<2. For primitive a and
 n>=16, the [principal target exclusion](PRIMITIVE_UNARY_PRINCIPAL_AND_DYADIC_RESTRICTIONS.md)
-makes this branch NO: a positive original word would force D_odd^4>2^n.
-Nonfree sources and general split values remain outside this readout.
+gives NO under the first gate. The new all-value theorem does not
+require primitive or single-lag values. Nonfree sources, nonsplit
+orders, arbitrary discriminants and arbitrary minima remain outside it.
 
 There is also a positive
 [quadratic-orbit moment reduction](PRIMITIVE_UNARY_QUADRATIC_ORBIT_READOUT.md).

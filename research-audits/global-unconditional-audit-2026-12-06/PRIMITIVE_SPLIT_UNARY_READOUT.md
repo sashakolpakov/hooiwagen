@@ -25,6 +25,11 @@ tested on the input, not inferred from binary freeness or canonical rank.
 Section 10 combines prescribed first-coordinate completion with the
 denominator bound to price the entire split pair family, including
 nonprimitive frequencies, on a free source under two explicit gates.
+The subsequent [determinant-product theorem](FREE_SPLIT_PROFILE_SIX_PRODUCT_READOUT.md)
+gives polynomial readout of ALL free split profile-six values under
+the separate gate D^18<2^n, including initially nonintegral component
+values. The class-guided and two-gate branches here retain their
+independently stated scopes.
 
 Use an acquired actual split order O in E=K x K, K=Q(zeta_(2n)), R=O_K, n>=4
 dyadic, with conductor f and positive componentwise conjugation dagger.
@@ -700,6 +705,11 @@ acquisition under its fixed root bound, but the isometry(34) and
 the scalar integrality reduction are not inferred. Other split
 value families, nonsplit orders, arbitrary numerical minima and
 uniform original-word coverage remain outside this theorem.
+For a subsequent all-value result, the
+[product-tag readout](FREE_SPLIT_PROFILE_SIX_PRODUCT_READOUT.md)
+uses a single determinant generator and the bound D^18<2^n to list
+the entire profile-six shell on a free split source. It retains
+the original module and does not assert an arbitrary minimum theorem.
 
 ## Review record
 

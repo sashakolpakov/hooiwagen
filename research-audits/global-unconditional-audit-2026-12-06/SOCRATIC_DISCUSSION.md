@@ -116,6 +116,28 @@ or a principalization of the two projection ideals.
 [Class selector and complete free-source family readout](PRIMITIVE_SPLIT_UNARY_READOUT.md#8-joint-readout-from-one-useful-input-class-relation) ·
 [Principal target and forced dyadic coset](PRIMITIVE_UNARY_PRINCIPAL_AND_DYADIC_RESTRICTIONS.md)
 
+**Root:** Can the coordinate product cover every trace-six value,
+including values that were not assumed integral?
+
+**All reviewers:** On a FREE split source under D^18<2^n, yes.
+The original determinant line fJ_1J_2 has a unitary generator g.
+Every mixed word gives y=z_1z_2/g in f^(-1), of coefficient energy
+at most nine. The general denominator-energy bound makes y integral.
+Its complete coefficient bank supplies u=y bar(y); roots of
+X^2-6X+u give all component values and prove their integrality.
+
+**Results auditor:** Crucially, retain y itself. It fixes the product
+of the two cofactor ideals as T=(y)f. Intersecting that product with
+both original local gluing conditions leaves at most two allocations,
+with the only possible choice at the conjugate prime pair above3.
+For each, one prescribed generator and all 2n phases recover the
+exact second coordinate; test ORIGINAL I. The two endpoint shells
+are already priced. This gives complete polynomial quantum readout
+of the entire profile-six shell, including all failed trials and
+fixed original-bit costs. Nonfree determinants, nonsplit orders,
+arbitrary discriminants and numerical minima remain outside scope.
+[Complete product-tag proof and original-module recovery](FREE_SPLIT_PROFILE_SIX_PRODUCT_READOUT.md)
+
 **Root:** What concrete tensor input would now suffice for an arbitrary
 remaining unary target?
 
