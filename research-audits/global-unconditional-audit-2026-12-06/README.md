@@ -15,10 +15,23 @@ call charged. Existing height compression preserves a fixed polynomial
 exponent on the original written input. This does not construct that
 decoder or turn the numerical thresholds into a fixed energy cap.
 
-The user's descent step is exact for the
+The [primitive orbit-span decoder](PRIMITIVE_ORBIT_SPAN_AND_TENSOR_SEPARATOR.md)
+now handles an arbitrary binary-written bound B from a SUPPLIED rational
+span of the ordinary squares of one target root orbit. Simultaneous
+diagonalization recovers the original rational lines in polynomial written
+time, including nonfree inputs. The primitive promise makes their integer
+generators exactly the signed target orbit; no feature-metric integrality
+or orbit-saturation hypothesis is needed. In the same coset, target
+correlations outside antipodal pairs are bounded by one half, giving a
+logarithmic-degree ordinary tensor separator in QP ambient dimension. Neither separation
+nor this readout acquires the required span or fourth-moment bank, so
+the global primitive decoder remains unconstructed.
+
+The user's quadratic-extension minimum recovery is fully settled for the
 [actual projected image on a nonsplit orthogonal site](QUADRATIC_PROJECTOR_MINIMUM_DESCENT.md).
-For M=P_+L, the inverse is x=z+sigma(z), and its ordinary Gram is G/2:
-every minimum of this image descends to an original minimum. The image
+For M=P_+L, q_E(P_+x)=q_L(x)/2 and the inverse is x=y+sigma(y).
+Its ordinary Gram is G/2, so every minimum of this image descends to an
+original minimum. There is no individual-site minimum-capture gate. The image
 retains the whole original lattice and its conductor conditions, in
 the same ordinary dimension. No minimum-site capture assumption or
 maximal-order saturation is needed. A minimum of an arbitrary site
@@ -150,9 +163,36 @@ A bounded or polylogarithmic-energy square anchor then gives complete
 QP ordinary-energy-at-most-six output by the existing shell theorem
 when a known integral isometric determinant-line embedding is
 available, automatically in the free
-selfdual binary case. The construction does not acquire such a square,
-assert invertibility of the cubic module, or supply arbitrary numerical
-minimum optimization.
+selfdual binary case. The construction does not acquire such a square
+or supply arbitrary numerical minimum optimization.
+
+For these PROJECTIVE integral selfdual binary canonical rank-four sources,
+the [complete low-square supplier](CUBIC_LOW_SQUARE_COMPLETE_SUPPLIER.md)
+lists every nonzero K-square in M of corrected energy q_tilde<8 in
+polynomial written time. The actual cubic codifferent and discriminant
+force every such square onto the at most six K-lines where the sextic
+vanishes. Exact rank-one small-energy recognition and complete original
+line lists finish the acquisition; the cubic-field case is empty. This
+does not capture all original words of ordinary energy at most six:
+an original constant-profile-six square has corrected energy 72.
+
+The [uniform selfdual normalization](CUBIC_SELFDUAL_INVERTIBLE_NORMALIZATION.md)
+now acquires an integral SELFDUAL cubic lattice for every such projective
+source. The canonical discriminant forces a<n/2; the exact local dual is
+M^#_(2H_S)=p2^(-2a)M. Thus Mhat=p2^(-a)M is selfdual for 2H_S and
+S subset Mhat subset (1/2)S. Its scale is recovered directly from
+a=(2n-log_2[M:S])/3, with no local-class or glue enumeration.
+The actual multiplier order O, containing O3, is adjoint-stable and
+Gorenstein; both M and Mhat are invertible fractional O-ideals.
+In the calibrated chart alpha=2beta gives the exact compatibility
+alpha Ihat bar(Ihat)=O^vee. Both quadratic readings satisfy the
+actual-O codifferent constraints, retaining the projective D^2 twist.
+Every original square is retained, and a supplied nonzero square z^2
+in Mhat returns (1-i)z in ORIGINAL L with energy at most sqrt(2qhat).
+The complete strict qhat<8 supplier applies to Mhat as well. These
+conclusions have fixed-polynomial written-bit cost; a useful square
+on every positive query, a prescribed generator and unrestricted
+minimum optimization remain unacquired.
 
 For that same FREE integral selfdual binary source with canonical
 quartic rank four, [exact denominator cancellation](QUARTIC_REDUCED_TAG_DENOMINATORS.md)

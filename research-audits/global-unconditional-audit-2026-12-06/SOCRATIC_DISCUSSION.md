@@ -1,5 +1,79 @@
 # Socratic audit record, 6 December 2026
 
+## 8 December: arbitrary-cap orbit readout and two cubic acquisitions
+
+**Root:** Can an exact minimum over the quadratic extension recover the
+original minimum, as in the tower construction?
+
+**All reviewers:** Yes, on the ACTUAL projected image of an orthogonal
+nonsplit pair in the original binary space: M=P_+L has
+q_E(P_+x)=q_L(x)/2 and inverse y to y+sigma(y). Every image minimum
+therefore returns an original minimum, with no individual-site capture
+gate. The remaining optimization is on that exact image, still of
+ordinary rank 2n and Gram G/2; an arbitrary site intersection is different.
+[Settled projected-image minimum descent](QUADRATIC_PROJECTOR_MINIMUM_DESCENT.md)
+
+**Root:** What does the primitive-coset promise give without fixing the
+numerical energy bound B?
+
+**Proof auditor:** Every target is primitive as an integer vector, and
+target words in the same coset, outside antipodal pairs, have absolute
+normalized ordinary correlation below one half. Logarithmic-degree
+ordinary tensor powers therefore separate one root orbit in QP ambient dimension. More directly,
+a SUPPLIED quadratic span of its n orbit squares has a polynomial
+decoder: rational simultaneous diagonalization recovers the n original
+lines, and their primitive integer generators give the exact signed
+orbit. No special profile, integral feature repair or orbit-saturation
+theorem is needed. This applies to arbitrary binary B and nonfree inputs.
+
+**All reviewers:** The algebraic readout is now priced, including invalid
+candidate spans and original-word checks. The span or orbit fourth moment
+still has to be acquired. The separator does not itself give an SDP,
+representation-theoretic or sampling acquisition theorem, and the global
+primitive decoder remains open.
+[Primitive orbit span and tensor separator](PRIMITIVE_ORBIT_SPAN_AND_TENSOR_SEPARATOR.md)
+
+**Root:** Does the corrected integral cubic module have any complete
+short-square supplier, including projective canonical rank-four sources?
+
+**Results auditor:** Yes, for the strict corrected cap q_tilde<8. The
+actual codifferent/discriminant bound excludes regular readings below
+three. Square-profile integrality and trace-two rigidity leave only
+corrected energies two and three; the latter reduces by an R-unit to
+one. Thus every desired square lies on a sextic-zero K-line. At most
+six original line intersections, rank-one small-energy recognition and
+complete coefficient-energy-two lists recover them all in polynomial
+written time. The cubic-field branch is empty. An original
+constant-profile-six square has corrected energy 72, so this does not
+yet supply all positive ordinary-energy-at-most-six queries.
+[Complete low-square supplier](CUBIC_LOW_SQUARE_COMPLETE_SUPPLIER.md)
+
+**Root:** Can the cubic metric and ideal be normalized uniformly without
+searching local classes or discarding original squares?
+
+**Socratic peer:** Yes. The canonical discriminant forces a<n/2, and the
+exact local Gram gives M^#_(2H_S)=p2^(-2a)M. Therefore
+Mhat=p2^(-a)M is integral and selfdual for 2H_S, with
+S subset Mhat subset (1/2)S. The scale a=(2n-log_2[M:S])/3 is acquired
+from the index. The actual multiplier order O is adjoint-stable and
+Gorenstein; cubic local classification proves that M and Mhat themselves
+are invertible over O. No local-class or glue list is needed.
+
+**Proof auditor:** The calibrated metric now has exact trace compatibility
+alpha Ihat bar(Ihat)=O^vee, with alpha=2beta. Both quadratic readings
+land in the actual-O codifferent, retaining D^2 for the bilinear one.
+Every original square remains in Mhat; a supplied nonzero square z^2
+returns (1-i)z in ORIGINAL L with energy at most sqrt(2qhat). The strict
+qhat<8 supplier extends to this selfdual lattice, including the empty
+cubic-field branch.
+
+**All reviewers:** The theorem acquires the selfdual metric and invertible
+fractional ideal uniformly in fixed-polynomial written time. It does not
+yet acquire a useful conic K-square on every positive query, a prescribed
+generator or an unrestricted optimizer. The original determinant-line
+condition for shell completion is still retained.
+[Selfdual invertible cubic normalization](CUBIC_SELFDUAL_INVERTIBLE_NORMALIZATION.md)
+
 ## 8 December: a full cubic tensor module and dyadic anchor transfer
 
 **Root:** Can the fixed spectral cubic represent the whole square

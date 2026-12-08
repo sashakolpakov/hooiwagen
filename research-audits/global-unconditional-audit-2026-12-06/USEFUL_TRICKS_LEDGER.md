@@ -11,10 +11,25 @@ adaptive failure probabilities. Height compression retains the fixed
 polynomial original-bit exponent. The primitive decoder and a bounded
 numerical cap are not supplied by this outer reduction.
 
+For an arbitrary numerical primitive-coset bound B, a supplied
+[quadratic orbit span](PRIMITIVE_ORBIT_SPAN_AND_TENSOR_SEPARATOR.md)
+has a polynomial original-word decoder. Recover its contraction image,
+form the split diagonal algebra using one nonsingular symmetric tensor,
+and recover the rational axes by a separating matrix. Bounded integer
+grids find both matrices; exact factorization and original line
+intersections finish the readout. The promise makes the axes' primitive
+generators exactly the signed target orbit, even for nonfree inputs.
+All invalid candidates and binary-written heights are charged. The
+one-half coherence bound outside antipodal pairs supplies a logarithmic-degree ORDINARY
+tensor separator; it does not price a span or moment bank. Do not replace
+ordinary tensor pairings by balanced field-profile moments.
+
 Use the [actual projected-site image](QUADRATIC_PROJECTOR_MINIMUM_DESCENT.md)
 for the literal extension-site descent. For a nonsplit orthogonal pair,
-M=P_+L has inverse z to z+sigma(z), Gram G/2, and ordinary rank 2n.
-Every exact minimum of M descends, without minimum-site capture.
+M=P_+L has q_E(P_+x)=q_L(x)/2, inverse y to y+sigma(y), Gram G/2,
+and ordinary rank 2n. Every exact minimum of M descends; no
+individual-site minimum-capture gate remains. Optimization of this actual
+image is still the same-dimensional problem.
 Its multiplier order is the original E intersect End_Z(L), so keep
 the image and its conductor conditions. Replacing M with the site
 INTERSECTION or O_E M changes the lattice. The saved primitive vector
@@ -140,9 +155,37 @@ q_tilde=2q_S, without enumerating M/S.
 Bounded or polylogarithmic tensor energy therefore supplies an anchor
 for complete QP readout through ordinary energy six when the known integral
 isometric determinant-line embedding is available, automatically for
-free selfdual binary L. Do not assume invertibility over the cubic
-order or that a short unary element satisfies the conic and square
-filters. Uniform acquisition of such an anchor remains unproved.
+free selfdual binary L. A short unary element still has to satisfy the
+conic and K-square filters. Uniform acquisition of such an anchor
+remains unproved.
+
+There is now a [complete low-square acquisition](CUBIC_LOW_SQUARE_COMPLETE_SUPPLIER.md)
+for the same PROJECTIVE canonical rank-four source: all nonzero K-squares in M
+with q_tilde<8 are listed in polynomial written time. A regular cubic
+reading has corrected energy greater than two. Square-profile integrality,
+trace-two rigidity and a unit rescaling force every desired square to
+be nonregular, hence onto one of at most six K-rational sextic-zero
+lines. The existing rank-one recognition plus O(n^2) proposals per line
+lists every original energy-two word needed for exact recovery. The
+field branch is empty. Keep the strict cap eight; original profile-six
+squares can have corrected energy 72, so higher-cap capture is unproved.
+
+The [uniform selfdual cubic normalization](CUBIC_SELFDUAL_INVERTIBLE_NORMALIZATION.md)
+uses the canonical discriminant to force a<n/2 and prove
+M^#_(2H_S)=p2^(-2a)M. Recover a=(2n-log_2[M:S])/3 and acquire
+Mhat=p2^(-a)M, an integral SELFDUAL lattice for 2H_S with
+S subset Mhat subset (1/2)S. The actual multiplier order O contains
+O3, is adjoint-stable and Gorenstein, and both cubic modules are
+invertible fractional O-ideals. This does not assert invertibility
+over O3. In calibrated coordinates alpha=2beta satisfies the exact
+trace compatibility alpha Ihat bar(Ihat)=O^vee; the actual-O
+codifferent constraints keep the bilinear D^2 twist.
+A nonzero K-square z^2 in Mhat returns (1-i)z in ORIGINAL L with
+energy at most sqrt(2qhat). The complete strict qhat<8 supplier
+extends unchanged, with final Mhat membership tests. All operations
+have fixed-polynomial written-bit cost without local-class or glue
+enumeration. The useful conic K-square, prescribed generator and
+general optimizer are not acquired by these identities.
 
 First [cancel the exact tag denominators](QUARTIC_REDUCED_TAG_DENOMINATORS.md)
 for the same free integral selfdual binary source with canonical
