@@ -1,5 +1,40 @@
 # Socratic audit record, 6 December 2026
 
+## 8 December: a completely acquired canonical-line cap and integral probes
+
+**Root:** Is acquiring a short canonical quartic-line word itself an
+unpriced operation, or is its existence the missing step?
+
+**Socratic peer:** The capped acquisition is already priced. For an
+acquired integral selfdual projective binary source in canonical rank
+four, use B=C tensor_R (det_R L)^2 and its integral antiunitary involution.
+In a fixed rational chart, A=bar(A) and 6alpha_B A^2 subset R.
+The prior Fourier-square list therefore acquires every nonzero b of
+energy at most Q in 2^O((1+Q^2)log^2(2n)) poly(written source and cap bits).
+It includes failed roots and exact original-line membership checks.
+
+**Proof auditor:** Each b supplies phi_b=-6A_b in O3 subset O, with
+exact energy 36q_B(b). Its simple spectrum gives the K-basis
+1,phi_b,phi_b^2 for every etale cubic type. This is an integral element
+generating the cubic algebra, not a claim of global order monogeneity.
+
+**Results auditor:** In the FREE source with its acquired unitary
+determinant orientation, the two theta readings have Fourier budgets
+sqrt(36Q T6) and 72H6^2 Q. The second uses the fixed original profile's
+house bound, so it does not require a higher moment of the growing probe.
+Complete reading lists, trace inversion and at most 16 proposals per
+theta recover the entire ORIGINAL ordinary-energy-at-most-six ball.
+All rejected pairs and original checks are charged; the cost is QP for
+polylogarithmic Q, after canonical-source acquisition.
+
+**All reviewers:** The unresolved implication is positive original query
+implies a nonempty polylogarithmic B-cap. An empty capped list gives no
+original NO. The projective acquisition and integral-probe theorem remain
+valid, but projective word readings carry the determinant-ideal-square
+twist and need a separate correction. Neither this bridge nor the small
+canonical slope completes the global minimum theorem.
+[Canonical-line acquisition and integral spectral probes](CANONICAL_LINE_INTEGRAL_SPECTRAL_PROBES.md)
+
 ## 8 December: a symmetric nuclear body and the positive-only interface
 
 **Root:** Can the matrix formulation dispense with positivity while

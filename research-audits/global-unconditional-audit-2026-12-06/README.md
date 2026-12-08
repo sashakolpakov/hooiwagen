@@ -52,6 +52,24 @@ canonical cubic source, two bounded spanning order probes give complete
 ordinary-energy-at-most-six readings; in a cubic field one bounded
 nonconstant probe suffices. Their uniform existence is still unproved.
 
+The [canonical-line spectral probe](CANONICAL_LINE_INTEGRAL_SPECTRAL_PROBES.md)
+prices a stronger route on an acquired integral selfdual projective binary
+source in canonical quartic rank four. Its intrinsic line
+B=C tensor_R (det_R L)^2 has an integral antiunitary involution, so the
+existing Fourier-square algorithm lists its ENTIRE nonzero ball through
+Q in 2^O((1+Q^2)log^2(2n)) times a fixed polynomial in written source
+and cap bits. Every nonzero b gives phi_b=-6A_b in the actual cubic order,
+with q_O(phi_b)=36q_B(b) and 1,phi_b,phi_b^2 a K-basis in every cubic type.
+For a FREE source with its acquired unitary determinant orientation,
+one such probe gives complete ORIGINAL ordinary-energy-at-most-six
+readout in QP time when Q is polylogarithmic. The fixed original-profile
+house bounds the second reading without a higher-moment assumption on
+the growing probe. All rejected reading pairs and word checks are charged.
+What remains unproved is that a positive original query makes this B-cap
+nonempty. An empty B-list is not an original NO; projective word readings
+retain their determinant-line correction, and global minimum coverage
+remains open.
+
 The [Hermitian class algorithm](CM_ORDER_HERMITIAN_CLASS_RELATIONS.md)
 computes relations among SUPPLIED norm-compatible ideals over ANY CM
 order in quantum-polynomial written time. Actual codifferent-compatible

@@ -50,6 +50,25 @@ source, bounded spanning probes then give integral theta readings and
 complete ordinary-six output. Neither the order's discriminant bound
 nor this list proves that an affordable spanning frame exists.
 
+Use the [intrinsic canonical line](CANONICAL_LINE_INTEGRAL_SPECTRAL_PROBES.md)
+B=C tensor_R (det_R L)^2 for an acquired integral selfdual projective
+binary canonical rank-four source. A rational fixed chart has
+B=A b0, A=bar(A), and 6alpha_B A^2 subset R. The integral square
+6alpha_B a^2 has mean absolute value 6q_B(a b0), so the existing
+Fourier-square list recovers the COMPLETE nonzero B-ball through Q in
+2^O((1+Q^2)log^2(2n)) poly(written source and cap bits).
+Every output yields phi_b=-6A_b in O3 subset O with energy 36q_B(b);
+its simple spectrum makes 1,phi_b,phi_b^2 a K-basis, without claiming
+that O3 is globally monogenic. In the FREE unitary-oriented source,
+Tr(phi_b theta) and Tr(phi_b^2 theta) are integral readings with budgets
+sqrt(36Q T6) and 72H6^2 Q. The fixed original cap supplies H6 and T6;
+no growing-probe higher moment is needed. Exact trace inversion and
+at most 16 original proposals per theta give the complete ordinary-six
+ball, including all failed candidates in the QP bound for polylog Q.
+Keep short-B existence separate from this capped algorithm: an empty
+B-cap does not exclude an original word. Projective theta readings
+lie in the determinant-ideal square and need their own correction.
+
 Use [general CM Hermitian class states](CM_ORDER_HERMITIAN_CLASS_RELATIONS.md)
 for supplied norm-compatible ideals. Uniform LS reduced bounds and
 a compact root-of-unity phase register price the relations over ANY
