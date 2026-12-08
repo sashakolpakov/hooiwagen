@@ -1,5 +1,61 @@
 # Useful constructions to preserve across continuations
 
+For [canonical catalecticant vanishing](CANONICAL_CATALECTICANT_VANISHING.md),
+keep the integral polarization cost. On Gamma_R^(2s)L let d=s+1,
+P_s=product_i binomial(s,i), and D(T)=det(a_(i+j)). For the first
+canonical submodule S of ring rank j, put delta=nd(S)^2 and let c
+be the lcm of degree-d multinomial coefficients in j variables.
+The strict test c^2 binomial(j+d-1,d) delta^d < d^d P_s^2 forces
+D|S=0, using the cited all-rank tensor-semistability preprint.
+Raise to the ordinary rank nj to compare exact rational quantities.
+Do not replace a diagonal polynomial bound by a Hilbert functional
+bound without the binomial factor, or drop c: the full bank has an
+actual d! polarization denominator. Direct coefficient expansion
+also validates D|S=0 in QP cost for s=O(log n). Singularity yields
+an acquired apolar recurrence; it does not guarantee K-linear factors
+or a minimum direction. No uniform small-rank bound is known here.
+
+Use [binary covariants](HESSIAN_AND_APOLAR_TENSOR_READOUT.md) before
+discarding a tensor row that is not a power. For orbit-sum coordinates a_j,
+the polynomial is F_T=sum_j binomial(k,j)a_j X^(k-j)Y^j. A two-power
+mixture has Hessian proportional to ell_u^(k-2)ell_v^(k-2), so factor
+COEFFICIENTS give the original directions. In contrast, a linear factor
+alpha xi+beta eta of an APOLAR generator gives the kernel direction
+K(beta,-alpha). Compute apolar kernels from (a_(i+j)); a first kernel in
+degree d with 2d<=k+1 is one-dimensional. Repeated factors encode jets
+and can still identify useful lines. At k=16 ceil(log_2(2n)), integral
+coefficients on a normalized hidden orthogonal cube force two end bands;
+the minimal apolar generator then yields an axis for every valid first
+source row. This is an input-derived recurrence, unlike a universal
+Veronese identity. The graph's 6^(-k) coefficient ideals defeat that
+particular support proof. Candidate lines must still be saturated and
+realized in the original lattice; an unsuccessful finite menu is unresolved.
+For a mixed tensor in Sym^ell(V) tensor U, read its flattening columns.
+Quotient-Sym polynomial coefficients b_j must be divided by binomial(ell,j)
+before forming the catalecticants. If the image lies in jets of total
+multiplicity at most (ell+1)/2, scanning a basis recovers every active
+direction. The image need not contain a pure power; the degree-seven
+example in the note demonstrates this. Acquisition of such an image
+remains an additional requirement on a Frobenius or mixed-Galois supplier.
+
+For [local shell arithmetic](LOCAL_SHELL_DENOMINATOR_REDUCTION.md), acquire
+the four-dimensional chart over O_F localized at three, with F=K^+,
+from the original marked module. No global free basis is needed.
+Let e be the least coefficient valuation
+of Q. For supplied nonzero h, e>v_3(h) excludes that local shell.
+Otherwise use Q'=Q/3^e and c=h/3^e. The residue is
+u_1 v_1+epsilon u_2 v_2, epsilon=0 or 1. A smooth rational grid of
+O((d+1)^3) points is unisolvent modulo Q'-c when 2d<3^(n/2)-1;
+use both smooth branches for the reducible u_1 v_1=0 case.
+One unit pivot gives a monic X_1^2 relation. A polynomial is integral
+on the whole local shell exactly when its reduced coefficients are
+integral at three. Keep the local counterwitness and its precision
+accounting; do not substitute approximate evaluation of an expression
+with uncharged denominators. Local holomorphic shell powers span all
+Gamma in the stated degree range. This is not the global minimum span,
+and it does not cover mixed-Galois/Frobenius columns or arbitrary
+polynomials in all ordinary coefficient coordinates.
+
 For [tensor-to-word readout](BALANCED_TENSOR_WEAK_WORD_READOUT.md), keep
 the tensor product convention explicit. In ordinary integral factors,
 saturating the row and column supports of a tensor of squared norm B

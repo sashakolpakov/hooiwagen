@@ -1,5 +1,118 @@
 # Socratic audit record, 6 December 2026
 
+## 7 December: canonical submodules and an acquired vanishing equation
+
+**Root and proof auditor:** The middle catalecticant determinant is an
+integral polynomial law even on a nonfree binary module: its values
+lie in the appropriate power of the determinant line. A weighted
+Frobenius calculation bounds its diagonal norm. Can tensor
+semistability turn that bound into an identically vanishing equation
+on the first canonical submodule?
+
+**Peer and results auditor:** Only after paying for polarization.
+The symmetric multilinear functional needs both a Hilbert-norm
+dimension factor and an integral denominator. On the full bank,
+the squarefree coefficient a_0 a_2 ... a_(2s) forces a genuine d!
+denominator, where d=s+1. A diagonal estimate alone misses this loss.
+
+**Root and proof auditor:** With both factors included, an exact
+strict inequality still proves vanishing for sufficiently small
+canonical rank. The determinant-valued construction and the test
+extend to projective nonfree inputs. At logarithmic tensor degree,
+direct expansion independently validates the identity within the
+quasipolynomial budget and with a fixed original-bit exponent.
+
+**Peer:** This produces a low-degree apolar recurrence, but no proof
+yet bounds the first canonical rank uniformly. Even after vanishing,
+the recurrence may have no factors over K or may expose directions
+that contain no minimum. Polynomial rigidity supplies the readout;
+it does not by itself establish minimum coverage.
+
+The [complete criterion](CANONICAL_CATALECTICANT_VANISHING.md) records
+the exact arithmetic comparison, the corrected asymptotic constant,
+and its dependence on the November 2026 Chen--Yuan preprint. All four
+reviewers checked the saved text. No mathematical execution occurred.
+
+## 7 December: acquiring a recurrence from the returned tensor itself
+
+**Root:** The cyclic frame shows that a dense combination can be cheap.
+Can polynomial rigidity acquire a useful combination from a returned
+tensor without supplying the hidden directions first?
+
+**Peer:** Yes in a concrete enlarged readout. If T=lambda u^k+mu v^k,
+the Hessian of its binomial-weighted binary polynomial is proportional
+to ell_u^(k-2)ell_v^(k-2). Factoring it recovers both original directions
+even when factoring the row itself finds neither. No kth root of lambda
+or mu is required.
+
+**Results auditor and root:** More generally compute the first nonzero
+catalecticant kernel. Below half the tensor degree its apolar generator
+is unique. Its repeated linear factors describe finite-direction jet
+components, so this retains more than pure powers or a sparse coordinate
+span. An apolar factor is a covector: take its kernel to obtain the
+original line. A Hessian factor instead gives that line through its
+coefficients. Field factorization and original-line realization are priced.
+
+**Peer and proof auditor:** There is an all-valid-first-output theorem
+on a hidden orthogonal cube. With k=16 ceil(log_2(2n)), every middle
+binomial weight exceeds the approximation energy bound. Integral
+coefficients force the tensor into two end bands. A low-degree product
+of the two hidden differential axes annihilates it, so its acquired
+minimal apolar generator divides that product and reveals an axis.
+This works for every valid first row, including dense written mixtures.
+
+**Root:** The operation uses the actual row to acquire an equation;
+it is not merely a universal relation on all powers. Does it prove
+coverage on the free unimodular norm-six graph?
+
+**Peer and results auditor:** Its separate coefficient ideals are
+6^(-k)R in the normalized minimum frame. The one-coordinate support
+test would require a binomial weight greater than A^2 6^(2k), which
+none can meet. Joint graph congruences are stronger than separate
+denominator bounds, but their evident determinant divisibility does
+not yet force a vanishing Hankel minor at the source energy bound.
+
+**Proof auditor:** The local shell arithmetic itself can be acquired
+without enumerating the residue field. At three, the four-variable real
+quadratic shell has a split residue chart. A grid of O(d^3) smooth points
+detects every degree-d function modulo its equation when
+2d<3^(n/2)-1. A unit pivot gives a monic quadratic normal form, whose
+coefficient valuations decide integrality on the entire local shell.
+A failed test returns a local counterwitness with charged precision.
+
+**Root and peer:** The construction extends to every integral binary
+projective module and every supplied nonzero profile h. Extract the
+common coefficient valuation e. If e>v_3(h), the local shell is empty.
+Otherwise scale by 3^e. A rank-one residue pairing may leave the
+reducible equation u_1 v_1=0; two smooth grids handle its two components.
+No global principal basis or unimodularity promise remains.
+
+**Results auditor:** Every nonempty local shell still spans the full
+holomorphic invariant-power module at low degree, whereas the global
+norm-six minimum shell may have only two field lines. This local result
+does not cover mixed-Galois features. The existing Frobenius bank and
+complete odd-prime value saturation remain available. Their flattening
+rows can use the apolar decoder, but a useful row is not guaranteed by
+those acquisition bounds.
+
+**Root and peer:** The mixed-bank readout is strictly more permissive
+than asking for a power in the flattening image. A two-dimensional
+degree-seven image can contain no pure power and still have the common
+apolar generator xi^2 eta^2, which recovers both axes. More generally,
+a basis of an image supported on jets of total multiplicity at most
+(ell+1)/2 exposes every active direction through its minimal generators.
+This is a priced correction after acquiring the tensor, not a stronger
+radius theorem for the existing Frobenius supplier.
+
+The [saved covariant processor](HESSIAN_AND_APOLAR_TENSOR_READOUT.md)
+credits classical Sylvester/apolarity and the repository's recurrence
+and frame-recovery priors. The orthogonal family was already solvable;
+the addition is an acquired dense-row correction with an exact coverage
+proof there. The [local shell operation](LOCAL_SHELL_DENOMINATOR_REDUCTION.md)
+prices another exact arithmetic step for arbitrary binary inputs.
+Useful-direction coverage on arbitrary global inputs remains unproved.
+No mathematical execution occurred.
+
 ## 7 December: correcting the tensor Gram and testing every source row
 
 **Root:** The earlier refusal concerns one ambient shortest output.

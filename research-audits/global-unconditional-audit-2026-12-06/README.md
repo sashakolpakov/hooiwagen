@@ -5,6 +5,51 @@ promised-family algorithms and new equivalent oracle problems do not count as
 completion. This audit checks that boundary, tests proposed approaches and
 improves a concrete implementation without claiming a general solver.
 
+The [canonical catalecticant criterion](CANONICAL_CATALECTICANT_VANISHING.md)
+gives an exact sufficient test for acquiring apolar recurrences from the
+first canonical submodule of an even invariant-power bank. It includes
+the polarization denominator and applies to nonfree unimodular binary
+inputs. The test succeeds for sufficiently small canonical rank, and
+the resulting polynomial identity can also be validated directly within
+the quasipolynomial budget. Its proof imports the all-rank tensor-
+semistability theorem from the November 2026 Chen--Yuan preprint.
+Neither a uniform bound on that canonical rank nor minimum-direction
+coverage by the recurrence has been proved. This is a priced vanishing
+criterion, not the requested global result.
+
+The [binary tensor covariant readout](HESSIAN_AND_APOLAR_TENSOR_READOUT.md)
+acquires original directions from mixtures of powers and from repeated-node
+tensor components. A Hessian recovers the two directions in a nondegenerate
+two-power mixture. More generally, exact catalecticant kernels acquire a
+minimal apolar polynomial; its linear factors give a finite menu of original
+field lines, including when a pure-power test fails. At an explicit
+logarithmic degree this recovers a hidden axis from EVERY valid first tensor
+output on an orthogonal binary cube. The computation is polynomial in the
+written row, and each candidate line has the priced profile-six decoder.
+This is a concrete repair using the row's coefficients; the cube was already
+solvable by prior methods. Applied to a mixed tensor's flattening columns,
+the same method recovers every active direction in a small jet family,
+even when their span contains no pure power. This enlarges the available
+Frobenius readout without proving a stronger supplier guarantee.
+On the unimodular norm-six graph, the coefficient
+ideals have denominators 6^k, so the support bound used by that proof does
+not apply. Uniform capture by these covariants remains unproved.
+
+The [local shell reduction](LOCAL_SHELL_DENOMINATOR_REDUCTION.md)
+acquires exact low-degree arithmetic on the entire 3-adic shell Q=h
+for a supplied nonzero profile h and every integral marked binary module,
+including nonfree inputs.
+It tests local emptiness by the common coefficient valuation. Otherwise
+an O((d+1)^3)-point residue grid and a monic quotient calculation decide
+whether a written F-polynomial is integral on that shell, and supply an
+integral representative or a local counterwitness. The degree range is
+2d<3^(n/2)-1; acquisition has polynomial bit cost without enumerating the
+residue field. On every nonempty such shell, local holomorphic powers
+span the full invariant module for k<3^(n/2). Global minimum directions
+can still span a proper space. This prices the local arithmetic and
+separates it from global capture; mixed-Galois and Frobenius corrections
+remain outside this fixed-F-polynomial statement.
+
 The [tensor readout audit](BALANCED_TENSOR_WEAK_WORD_READOUT.md) distinguishes
 ordinary integral tensors from tensor products over the cyclotomic ring.
 An ordinary tensor of squared norm at most B has matrix rank at most B;
