@@ -126,6 +126,29 @@ exponent. Norm-only enumeration would lose this product coupling.
 The free, split and strict discriminant hypotheses remain essential
 to the proved scope; no arbitrary numerical minimum is supplied.
 
+Acquire fractional product tags through
+[small conductor contractions](FRACTIONAL_SPLIT_PRODUCT_TAG_REDUCTION.md).
+Retain the acquired FREE integral selfdual SPLIT binary source.
+Compute a_m=f intersection R_m by exact integer linear algebra.
+Its extension lies inside f, so f^(-1) lies in the orthogonal block
+lattice a_m^(-1)R. A bound (Norm a_m)^(2/m)<=C limits radius-three
+tags to floor(9C) occupied blocks. Enumerate the base coefficient
+cosets and bounded integer corrections, assemble sparse blocks, and
+filter exact f^(-1) and ORIGINAL membership. Complete profile-six
+readout costs exp(O(C log(2n)+C m log(2C)))poly(input and budget bits), with
+a fixed bit exponent. This is QP for polylogarithmic C,m and polynomial
+for fixed C and m=O(log n). Neither the original I nor the conductor must
+descend. Bounded-Droot low-degree odd-conductor descent is a sufficient
+corollary. At bounded Droot, pure dyadic conductors pass with m=2.
+
+For supplied y the signed-valuation decoder works at ANY discriminant:
+at most two baselines per ordered component-value pair, four trials
+per tag, with all phases and ORIGINAL membership retained. The actual
+mixed Gamma_R^2 image is f^(-1), with quotient metric 2q_0, and can be
+nonintegral. Outside the priced contraction regime, reverse Minkowski's
+QP tag count at bounded Droot is separate from a listing algorithm;
+the stated narrow sampler remains conditional there.
+
 For a FREE split binary source, preserve the stronger class isometry
 J=J_2/J_1 to U=B_1/bar(B_1) attached to each first-coordinate cofactor.
 Its dyadic denominators cancel and H(y)<=D_odd^(1/4). The general

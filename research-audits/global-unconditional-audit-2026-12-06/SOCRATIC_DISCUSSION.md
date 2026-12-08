@@ -169,6 +169,36 @@ fixed original-bit costs. Nonfree determinants, nonsplit orders,
 arbitrary discriminants and numerical minima remain outside scope.
 [Complete product-tag proof and original-module recovery](FREE_SPLIT_PROFILE_SIX_PRODUCT_READOUT.md)
 
+**Root:** Is the discriminant bound needed by the decoder itself?
+
+**All reviewers:** No. Once an exact fractional y is supplied, negative
+value valuations force both local sides into singleton cases. The
+same interval argument leaves at most two baselines per ordered root
+pair, at most four trials per tag, at any discriminant. Exact phases
+and original-module checks complete that conditional readout.
+
+**Results auditor:** The acquired FREE integral selfdual SPLIT binary
+source now has a priced acquisition branch. Compute
+the conductor contraction a_m=f intersection R_m. If its normalized
+ideal norm (Norm a_m)^(2/m) is at most C, then f^(-1) lies inside an
+explicit orthogonal block lattice with nonzero block cost at least
+1/C. Radius-three tags use at most floor(9C) blocks. Finite coefficient
+cosets and bounded integer corrections list each base ball; sparse
+assembly and exact original checks recover the entire profile-six
+shell in exp(O(C log(2n)+C m log(2C)))poly(input and budget bits).
+Polylogarithmic C,m give QP readout, and fixed C with m=O(log n) give
+polynomial readout. No descent of the original I or extension equality
+for f is assumed. At bounded Droot, low-degree odd-conductor descent
+and pure dyadic conductors are concrete passing cases.
+
+**Socratic peer:** Its actual balanced-square image is still f^(-1)
+with metric 2q_0 and need not be integral. Outside the priced contraction
+regime, bounded Droot gives a QP point count, not a listing
+algorithm. The narrower sampling or positive-tag proposal interface
+remains conditional in that case. None of this changes the distinction
+between constant profile six and an arbitrary numerical minimum.
+[Fractional decoding and recognized conductor acquisition](FRACTIONAL_SPLIT_PRODUCT_TAG_REDUCTION.md)
+
 **Root:** What concrete tensor input would now suffice for an arbitrary
 remaining unary target?
 

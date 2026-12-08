@@ -123,6 +123,29 @@ T=(y)f. Original gluing leaves at most two joint allocations; prescribed
 generators, all phases and exact original membership complete the shell.
 All failed candidates and the original bit costs are charged.
 
+The [fractional-tag continuation](FRACTIONAL_SPLIT_PRODUCT_TAG_REDUCTION.md)
+also supplies complete profile-six readout for an acquired FREE integral
+selfdual SPLIT binary source passing an exact input test. Intersect
+the conductor f with a standard degree-m subfield ring R_m, obtaining
+a_m=f intersection R_m. If (Norm a_m)^(2/m)<=C, the tag lattice lies
+inside an explicit orthogonal block lattice whose nonzero blocks cost
+at least 1/C. A radius-three tag uses at most floor(9C) blocks.
+Finite coefficient-coset listing and sparse assembly cost
+exp(O(C log(2n)+C m log(2C))) times a fixed polynomial in the written
+input and budget bits. Polylogarithmic C and m give QP complete readout;
+fixed C and m=O(log n) give polynomial readout. No descent of the original module
+or equality f=a_m R is required. At bounded Droot, low-degree descent
+of the odd conductor implies this test, and pure dyadic conductors
+pass with m=2 under the same root bound.
+
+At ANY discriminant the exact decoder still accepts a supplied
+fractional tag, with at most two allocations per ordered value pair,
+or four trials per tag. Its actual tensor image is f^(-1) with metric
+2q_0 and may be nonintegral. Outside the priced contraction regime,
+the bounded-Droot QP tag count and a conditional narrow-sampling
+interface do not themselves price acquisition. Arbitrary numerical
+minima and the unrestricted global theorem remain open.
+
 For coefficient degree m>=4, the earlier pair-family processor retains its separate gates
 D_odd^4<=2^n and 4^(1/m)D^(1/(2n))<=fixed c<2. For primitive a and
 n>=16, the [principal target exclusion](PRIMITIVE_UNARY_PRINCIPAL_AND_DYADIC_RESTRICTIONS.md)
