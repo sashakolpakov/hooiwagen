@@ -91,6 +91,18 @@ factorization when needed; it does not enumerate conductor residues.
 In the stated small-conductor regime a positive query must retain a
 nonprincipal unitary ideal.
 
+The [mixed determinant exclusion](MIXED_DETERMINANT_PROFILE_EXCLUSION.md)
+handles part of that remaining branch. With the same proper odd square
+conductor, one prescribed-generator call on the unitary product
+\(B_1B_2\simeq\det_R L\) suffices to certify NO profile-six word
+when \((N\mathfrak P)^{72}\leq2^n\). Neither endpoint ideal needs
+to be principal. The product generator exists for free \(L\), and
+its acquisition requires no free basis. The proof uses the exact
+same-word mixed denominator \(A^2\), not an enlarged value ideal.
+Failed gates still decline and retain the complete menu below. This
+is a polynomial-cost exclusion after the stated order and ideal-square
+acquisition; it does not change the exponential fallback cost.
+
 ## Selfduality fixes the value ideal
 
 Let

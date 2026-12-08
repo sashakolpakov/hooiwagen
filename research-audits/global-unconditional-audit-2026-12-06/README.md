@@ -119,6 +119,21 @@ pretest does not assume that an arbitrary positive query principalizes
 those unitary ideals. Nonsplit inputs, the remaining mixed-site positive
 queries and other tensor corrections remain open.
 
+The [mixed determinant test](MIXED_DETERMINANT_PROFILE_EXCLUSION.md)
+now covers part of that nonprincipal endpoint branch. One norm-one
+generator of B_1 B_2, the actual determinant line, suffices; neither
+endpoint ideal is principalized. For proper odd conductor P^2 with
+P+kR=R, a hypothetical profile-k word gives the same-word tag x_1 x_2/g
+with exact denominator A^2 and coefficient
+energy at most k^2/4. The strict denominator theorem forces
+D^(1/n)>2^(2/k^2). Thus (NP)^72<=2^n certifies NO profile-six word
+after one prescribed-generator call, including free inputs whose two
+endpoint classes remain nonprincipal. The determinant test succeeds
+automatically for free L without acquiring a free basis. Failed gates
+decline. This is a further polynomial-cost exclusion after order
+acquisition, not an exact optimizer or a claim about arbitrary
+energy-six words.
+
 The [automatic quartic theorem](QUARTIC_RANK_TWO_AUTOMATIC_VANISHING.md)
 removes the extra vanishing assumption when the first canonical piece
 has rank two. A traceless selfadjoint matrix model bounds the binary

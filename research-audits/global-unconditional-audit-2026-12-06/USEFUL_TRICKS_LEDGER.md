@@ -146,6 +146,23 @@ a nonprincipal unitary ideal; the positive-unit-square theorem justifies
 the ordinary ideal-class conclusion. For free L the two endpoint classes
 are inverse, which permits cancellation without principalizing either.
 
+Use that cancellation in the
+[same-word mixed determinant tensor](MIXED_DETERMINANT_PROFILE_EXCLUSION.md).
+The unitary product line B_1 B_2 is det_R L. A single prescribed-generator
+call obtains g with beta_1 beta_2 g bar(g)=1 whenever this line is
+principal, in particular for free L. For a profile-k word the local
+graph gives the SAME nontrivial relative pole ideal A in both endpoint
+coordinates. Consequently t=x_1 x_2/g has scalar denominator EXACTLY
+A^2, while q_0(t)=av(h_1 h_2)<=k^2/4. The odd-denominator theorem gives
+D^(1/n)>2^(2/k^2), including its large-denominator edge case.
+For k=6, (NP)^72<=2^n is therefore an acquired NO certificate without
+principalizing either endpoint. Retain proper odd square conductor,
+coprimality and the actual original ideal; failed gates decline.
+This threshold is weaker than exponent12 when both endpoints
+principalize, but handles cases that the older test leaves unresolved.
+Only polynomial written-bit postprocessing is charged after order/P
+acquisition; no tensor purity search or value enumeration is used.
+
 Preserve [automatic rank-two quartic vanishing](QUARTIC_RANK_TWO_AUTOMATIC_VANISHING.md).
 On the antiunitary real form a quartic is a traceless selfadjoint
 three-by-three matrix with HS squared norm q and determinant 2J.

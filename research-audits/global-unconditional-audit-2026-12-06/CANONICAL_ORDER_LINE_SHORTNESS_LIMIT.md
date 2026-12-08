@@ -529,6 +529,19 @@ to the dyadic unit theorem, not a general CM principle. Moreover,
 \(L\) the two ideal classes are inverse; their cancellation does
 not make either class principal. The pretest retains this branch.
 
+The later [mixed determinant test](MIXED_DETERMINANT_PROFILE_EXCLUSION.md)
+uses precisely that product cancellation while preserving the two
+individual classes. One norm-one generator of the determinant line
+gives a same-word scalar tag with exact denominator \(A^2\) and
+coefficient energy at most \(k^2/4\). Under the same proper odd
+square-conductor and coprimality hypotheses, a represented constant
+profile requires \(D^{1/n}>2^{2/k^2}\). For \(k=6\), the test
+therefore excludes \((N\mathfrak P)^{72}\leq2^n\) even when both
+endpoint ideals are nonprincipal, provided the product generator is
+acquired. This generator always exists for free \(L\). Its failed
+tests decline, and the stronger exponent12 threshold above remains
+available when both individual endpoint generators exist.
+
 ## 7. Cost, provenance, and the remaining positive questions
 
 For each fixed \(\eta>0\), preprocessing the prime and evaluating

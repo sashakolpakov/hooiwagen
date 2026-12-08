@@ -1,5 +1,37 @@
 # Socratic audit record, 6 December 2026
 
+## 8 December: a mixed tensor retains the nonprincipal endpoint classes
+
+**Root:** On the acquired split branch, the two unitary endpoint ideals
+can be nonprincipal even when the original binary module is free. Can
+mixed same-word tensoring use their inverse classes without discarding
+the original realization condition?
+
+**Results auditor and root, derived independently:** Yes, for a new
+negative test. Their product is the actual unitary determinant line.
+One prescribed-generator call supplies its norm-one generator g, without
+principalizing either endpoint. Local gluing forces the two coordinates
+of a hypothetical constant-profile-k word, with proper odd conductor
+P^2 and P+kR=R, to have the same nontrivial relative pole ideal A.
+Hence x_1 x_2/g has exact scalar denominator A^2,
+while its coefficient energy is av(h_1 h_2)<=k^2/4.
+
+**Proof auditor and peer, independently checked:** The strict odd
+denominator theorem yields k^2 log_2(NP)>n/2, including the case
+(NA)^2>2^n. Thus for proper odd conductor P^2 coprime to six,
+(NP)^72<=2^n certifies NO constant-profile-six word whenever the
+determinant-line test succeeds. It always succeeds for free L, without
+requiring a free basis. This covers some previously unresolved
+nonprincipal endpoint inputs. The numerical threshold is weaker than
+the older exponent12 test, whose two endpoint generators need not exist.
+
+**All reviewers:** The actual ideal and both endpoint classes remain
+in the proof. A failed gate declines, and an energy-six word need not
+have constant profile six. The new operation does not acquire a minimum
+or establish a global optimization bound. Its full saved proof passed
+all four reviews; no mathematical execution accompanied the argument.
+[Mixed determinant exclusion and priced acquisition](MIXED_DETERMINANT_PROFILE_EXCLUSION.md)
+
 ## 8 December: acquired exclusions and cubic-order arithmetic
 
 **Root:** Could the canonical split counterfamily be modified to contain
@@ -528,6 +560,17 @@ its support need not contain a minimum. Tracing every multiple of an
 extension site fills K^2; it does not turn the scheme into a proper
 original cut. The degree-four argument does not establish a uniform
 higher-degree or minimum-coverage theorem.
+
+**8 December correction:** The later
+[actual projected-image theorem](QUADRATIC_PROJECTOR_MINIMUM_DESCENT.md)
+removes that site-capture requirement for an acquired orthogonal
+quadratic pair. On the nonsplit branch, M=P_+L satisfies
+mu(M)=mu(L)/2, and z maps back to z+sigma(z). Every minimum of this
+EXACT image therefore descends; it need not lie in an original site
+intersection. The outstanding task is optimizing the image with its
+original membership conditions, not proving that a site contains an
+original minimum. The preceding paragraph is retained as the historical
+qualification that this later theorem corrected.
 
 **Root and peer:** A separate tensor correction can be fully priced:
 try all invariant harmonic-sector supports. At logarithmic degree
