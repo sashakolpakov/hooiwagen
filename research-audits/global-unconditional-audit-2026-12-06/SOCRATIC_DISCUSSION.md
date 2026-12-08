@@ -1,5 +1,42 @@
 # Socratic audit record, 6 December 2026
 
+## 8 December: a full cubic tensor module and dyadic anchor transfer
+
+**Root:** Can the fixed spectral cubic represent the whole square
+lattice, including projective sources, instead of only its quartic
+reading plane?
+
+**All reviewers:** Yes. For an integral selfdual projective binary
+source in canonical quartic rank four, a cyclic square on seven
+original slopes identifies S=Gamma_R^2 L with an acquired weighted
+rank-one module in the cubic algebra. The equation Tr(delta w^2)=0
+tests rank one; a K-square scalar test and original membership recover
+the word. The Hermitian and bilinear quadratic readings lie in the
+actual codifferent, with the determinant-square twist retained in
+the projective bilinear case. No invertible cubic ideal is assumed.
+
+**Proof auditor:** The formerly abstract order has the acting suborder
+R+2O3. Its order closure M=O3S satisfies S subset M subset (1/2)S.
+The original tensor metric is integral, while M inherits a generally
+nonintegral metric.
+The exact dyadic elementary lengths are n-a and max(n-2a,0), for
+a=min(v_pi(z1),v_pi(z3),n). Multiplication and HNF acquire the modules
+without enumerating this possibly exponential quotient.
+
+**Root:** Does the enlargement still permit original-word recovery?
+
+**All reviewers:** Every ACQUIRED nonzero K-square v=z^2 in M gives
+(1-i)z in ORIGINAL L with energy at most 2sqrt(q_S(v)). No glue
+enumeration is needed for this transfer. A bounded or polylogarithmic
+square anchor gives complete QP output at ordinary energy at most six through the prior
+shell-completion theorem when its known integral isometric determinant-
+line embedding is present, automatically for free selfdual binary L.
+The projective transfer itself does not assert that extra hypothesis.
+The remaining task is acquiring a useful square on the conic; an
+arbitrary short unary element or order multiplication need not do so.
+This does not settle unrestricted numerical-minimum optimization.
+[Full cubic representation and exact dyadic transfer](CUBIC_TENSOR_MODULE_AND_DYADIC_ANCHOR_TRANSFER.md)
+
 ## 8 December: half-layer minimum reduction and fixed-cubic decoding
 
 **Root:** Can the outer reduction to primitive cosets be improved for

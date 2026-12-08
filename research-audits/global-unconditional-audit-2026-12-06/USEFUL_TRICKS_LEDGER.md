@@ -118,6 +118,28 @@ dual intersection retains exact original-membership tests. Preserve
 that glue; the numerical index bound does not price its QP enumeration
 or acquire a short reading.
 
+Use the [full cubic tensor module](CUBIC_TENSOR_MODULE_AND_DYADIC_ANCHOR_TRANSFER.md)
+to retain the whole S=Gamma_R^2 L on projective integral selfdual
+binary sources in canonical quartic rank four. A cyclic square on
+seven original slopes acquires a weighted rank-one cubic module;
+Tr(delta w^2)=0 is its pure-rank-one conic, followed by a K-square
+scalar test and original membership. The order acts through R+2O3.
+Its order closure M=O3S lies in (1/2)S, with exact dyadic lengths
+n-a and max(n-2a,0), where a=min(v_pi(z1),v_pi(z3),n).
+The original S and its weighted unary image have an integral metric;
+M inherits a generally nonintegral one.
+The entire tensor module has quadratic codifferent readings; retain
+the D^2 twist on the bilinear one when det L=D omega is projective.
+
+An acquired nonzero K-square v=z^2 in M returns (1-i)z in L with
+ordinary energy at most 2sqrt(q_S(v)), without enumerating M/S.
+Bounded or polylogarithmic tensor energy therefore supplies an anchor
+for complete QP readout through ordinary energy six when the known integral
+isometric determinant-line embedding is available, automatically for
+free selfdual binary L. Do not assume invertibility over the cubic
+order or that a short unary element satisfies the conic and square
+filters. Uniform acquisition of such an anchor remains unproved.
+
 First [cancel the exact tag denominators](QUARTIC_REDUCED_TAG_DENOMINATORS.md)
 for the same free integral selfdual binary source with canonical
 quartic rank four. The scalar span of BOTH old tag images on all L

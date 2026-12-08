@@ -127,6 +127,29 @@ membership, but the proved glue-index bound is exp(O(n)). Neither the
 frame nor the supplied-pair decoder prices the missing reading supplier
 or completes unrestricted minimum optimization.
 
+The [full cubic tensor model](CUBIC_TENSOR_MODULE_AND_DYADIC_ANCHOR_TRANSFER.md)
+retains the ENTIRE square lattice S=Gamma_R^2 L, including projective
+integral selfdual binary sources in canonical quartic rank four.
+Calibration gives an acquired weighted rank-one module in the spectral
+cubic algebra. The conic Tr(delta w^2)=0 and a K-square scalar test
+recover original pure squares. The acquired order acts through
+R+2O3, and S subset M=O3S subset (1/2)S; its exact dyadic index is
+computed without enumerating the glue. The original S has an integral
+metric; its order closure M inherits a generally nonintegral metric.
+Both quadratic readings land
+in the actual trace codifferent, with the determinant-square twist
+retained for the bilinear reading on projective sources.
+
+An ACQUIRED nonzero K-square v=z^2 in M gives (1-i)z in ORIGINAL L
+with energy at most 2sqrt(q_S(v)). This transfer needs no glue list.
+A bounded or polylogarithmic-energy square anchor then gives complete
+QP ordinary-energy-at-most-six output by the existing shell theorem
+when a known integral isometric determinant-line embedding is
+available, automatically in the free
+selfdual binary case. The construction does not acquire such a square,
+assert invertibility of the cubic module, or supply arbitrary numerical
+minimum optimization.
+
 For that same FREE integral selfdual binary source with canonical
 quartic rank four, [exact denominator cancellation](QUARTIC_REDUCED_TAG_DENOMINATORS.md)
 improves the acquired normalization bank. The scalar ideal spanned by
