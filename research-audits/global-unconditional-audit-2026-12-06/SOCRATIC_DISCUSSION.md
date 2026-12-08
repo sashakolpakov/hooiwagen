@@ -1,5 +1,88 @@
 # Socratic audit record, 6 December 2026
 
+## 8 December: the full clearing ideal and an anchor-adapted determinant functional
+
+**Root:** The short difference-product bank is too narrow. What is the
+actual arithmetic set of scalar corrections on the projected module?
+
+**Proof auditor:** For the ACTUAL image Y=PL, generate its full pairing
+ideal V(Y). Then C(Y)=V(Y)^(-1) consists of precisely the scalars c with
+cH(Y,Y) subset R; positivity is a separate cone condition. Both ideals
+are acquired by exact module arithmetic without prime factorization.
+
+**Root:** The existing Fourier bank already enumerates every positive
+integral c of bounded house. Membership in C(Y) is an exact filter.
+Thus the integral correction search needs no new proposal distribution.
+
+**Socratic peer:** Agreed. The entire house-T bank costs
+2^O((1+T^2)log^2(2n)) poly(written bits). Doubling is an unconditional
+algorithm measured by the minimum integral house. A failed stage certifies
+absence of that correction class, not absence of original short words.
+For fractional scalars the prior contraction and centered-coset method
+prices a complete bank at its measured denominator parameters.
+
+**Proof auditor:** Selfduality gives a further exact identity. With
+M=L intersect W and N=L intersect W^perp, Y=N^#, and the original gluing
+quotient identifies M^#/M with N^#/N. Therefore
+C(Y)=Ann_R(M^#/M) subset R. This is the full rational clearing ideal,
+not merely its integral part. For a free saturated frame it cancels the
+adjugate-entry content from the determinant. No small-house bound follows
+from that identity alone.
+[Complete clearing-ideal acquisition](SCHUR_CLEARING_IDEAL_ACQUISITION.md)
+
+**Root:** In free selfdual binary rank, the prior quaternionic symmetry
+already turns one short anchor into a complete equal-energy frame. What
+can replace its unit determinant functional on a nonfree input?
+
+**Socratic peer:** Apply the existing isometric descent to the linear
+dual determinant line D^vee. On a selfdual input, its lower model is
+selfdual and has no residual dyadic twist. Exact lower-field SVP gives
+a nonunit functional with controlled profile, so the two known-anchor
+readings still invert.
+
+**Root:** Choose that functional using the anchor. The normalized relative
+trace h_E of H(a,a) is an integral positive coefficient projection with
+mean q(a). Weight the lower SVP metric by h_E. Its determinant bound then
+gives weighted energy at most e q(a), improving the earlier house-based
+bound and avoiding large profile moments.
+
+**Results auditor:** This extends to arbitrary integral binary inputs.
+D is integral, so D^vee is rational with value ideal containing R and
+covolume at most one. The descent retains A=c pi^r J R. Initially a
+factor 1-i clears the residual at constant cost, but its actual lower
+intersection gives a sharper result.
+
+**Proof auditor:** Put V_0=gamma J bar(J). At the dyadic prime its
+valuation is even, while s v(V_0)+2r<=0. If r>0 this forces v(V_0)<=-2.
+Hence J_0=p_E J, or J if r=0, still has lower value ideal containing
+O_E and covolume at most one. It is exactly the actual contracted core.
+Weighted SVP there gives an ACTUAL integral functional u satisfying
+av(H_(D^vee)(u,u) H(a,a))<=e q(a), with no scalar loss.
+
+**Socratic peer:** The readings H(x,a) and u(x wedge a) consequently have
+mean-absolute budgets sqrt(Bq(a)) and sqrt(eBq(a)). Their kernels are
+a^perp and Ka, so every pair is inverted and checked in the ORIGINAL
+module. This recovers the entire original cap-B ball. Outside selfduality
+we assert the integral reading, not an original orthogonal mate.
+
+**Results auditor:** A supplied nonzero ordinary symmetric integral
+HS-cap-C tensor acquires an anchor of energy <=C^2. The complete binary
+readout therefore costs
+2^O((1+e B C^2)log^2(2n)) poly(written input, tensor and cap bits),
+including all failed recognition and reading trials. A supplied
+codimension-one frame in higher rank works similarly, with its actual
+exterior-profile mean explicitly charged. No uniform useful frame,
+tensor or descent-degree bound follows.
+[Anchor-adapted determinant readout](DUAL_DETERMINANT_ANCHOR_READOUT.md)
+
+**Agreed status:** These operations acquire the full bounded correction
+bank and the missing determinant functional at their displayed parameters.
+They extend readout to general integral projective inputs in the stated
+cases. Numerical cap dependence and uniform certificate acquisition remain
+unresolved; the unrestricted quasipolynomial theorem is not proved.
+No mathematical program, experiment, verifier, build, import or replay
+was run in this continuation.
+
 ## 8 December: complete Schur fibers and sparse positive metric corrections
 
 **Root:** A useful ordinary tensor can miss all target words in its field

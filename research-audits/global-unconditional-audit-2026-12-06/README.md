@@ -5,6 +5,39 @@ promised-family algorithms and new equivalent oracle problems do not count as
 completion. This audit checks that boundary, tests proposed approaches and
 improves a concrete implementation without claiming a general solver.
 
+The [anchor-adapted determinant readout](DUAL_DETERMINANT_ANCHOR_READOUT.md)
+now applies to ANY positive integral projective binary input, including
+nonfree and nonselfdual modules. A supplied nonzero ordinary symmetric
+integral tensor of HS norm at most C gives an original anchor a with
+q(a)<=C^2. Recognize
+isometric descent of the rational dual determinant line at degree e,
+then choose a determinant functional by exact lower-field SVP weighted
+by the anchor's conditional trace. The acquired functional u satisfies
+av(H_(D^vee)(u,u) H(a,a))<=e q(a). Its integral wedge reading, together
+with H(x,a), recovers the COMPLETE original cap-B ball at cost
+2^O((1+e B C^2)log^2(2n)) poly(written input, tensor and cap bits).
+The actual contracted lower ideal absorbs the dyadic residual without
+an extra scalar loss. No bound on the functional's house is needed.
+The same construction completes a supplied codimension-one frame in
+higher rank, with its exterior-profile mean explicitly charged.
+This acquires the missing functional on the recognized determinant
+line; it does not acquire F, bound e uniformly, or remove numerical
+dependence on B and C.
+
+The [full Schur clearing-ideal acquisition](SCHUR_CLEARING_IDEAL_ACQUISITION.md)
+also replaces the restricted scalar-product bank by a complete search
+of the actual arithmetic correction space. For Y=PL, acquire
+C(Y)=<H(Y,Y)>^(-1) exactly. On selfdual inputs it is the INTEGRAL ideal
+Ann_R(M^#/M), where M=L intersect W is the saturated frame module;
+it need not equal the full frame-determinant ideal. The existing Fourier
+bank lists EVERY positive integral c in C(Y) of house at most T in
+2^O((1+T^2)log^2(2n)) poly(written bits), including all failed trials.
+Doubling gives an unconditional search measured by the smallest such
+house, without assuming that this parameter is small. A separately
+priced contraction bank covers fractional corrections at its recognized
+denominator parameters. Uniform bounds making these searches and the
+tensor acquisition quasipolynomial remain unproved.
+
 The [HS-frame Schur continuation](HS_FRAME_SCHUR_RECURSION.md) now prices
 the fibers outside a supplied tensor's field range. Project the ACTUAL
 module orthogonally to its acquired short frame and multiply the metric

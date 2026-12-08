@@ -1,5 +1,46 @@
 # Useful constructions to preserve across continuations
 
+Use the [determinant functional adapted to the anchor](DUAL_DETERMINANT_ANCHOR_READOUT.md)
+before paying for a Schur correction on a binary input. For any integral
+projective L, its linear dual determinant line D^vee has value ideal
+containing R and covolume at most one. The existing rational-metric
+recognizer acquires A=c pi^r J R at degree e. Contract to the actual
+lower core J_0=J for r=0, or p_E J otherwise. Even dyadic valuation of
+gamma J bar(J) shows that this core still has covolume at most one.
+Weight it by h_E=Tr_(K/E) H(a,a)/(n/e), an INTEGRAL positive coefficient
+projection. Exact e-dimensional SVP then acquires a functional u with
+av(H_(D^vee)(u,u) H(a,a))<=e q(a). No generic house bound or Cohen
+moment is needed. The integral readings H(x,a) and u(x wedge a) invert
+the original binary input, including nonfree and nonselfdual cases.
+From a supplied nonzero ordinary symmetric integral HS-cap-C tensor,
+complete cap-B readout costs
+2^O((1+e B C^2)log^2(2n)) poly(written bits). Selfduality is needed
+only to interpret the second reading as an actual orthogonal mate.
+For a supplied codimension-one frame in higher rank, replace H(a,a)
+by its exterior profile and charge its actual mean Q_A. The acquired
+degree e and the original tensor still have no uniform useful bound.
+
+Acquire the [ENTIRE Schur clearing ideal](SCHUR_CLEARING_IDEAL_ACQUISITION.md)
+C(Y)=<H(Y,Y)>^(-1), with Y the actual projected module. Use ideal
+inversion or coefficient-integrality equations; no generator or prime
+factorization is required. For selfdual L, projection/duality and gluing
+give C(Y)=Ann_R(M^#/M) subset R. For free saturated M with Gram Q,
+C(Y)=(det Q)(entries of adj Q)^(-1); Q=hI_t cancels t-1 determinant
+powers. In binary rank this is exactly the common value ideal of the
+two saturated orthogonal lines.
+
+The complete Fourier bank acquires all positive integral corrections
+of house <=T in 2^O((1+T^2)log^2(2n)) poly(written bits). Failure is
+an exact absence statement for that correction class and threshold,
+not a NO answer for original SVP. Doubling finds a correction within
+factor two of the smallest integral house, with every failed stage
+charged. For fractional corrections, set f=(R+C)^(-1), contract f to
+R_m, and test Norm(f intersect R_m)^(2/m)<=A. The prior centered-coset
+and sparse-block enumeration lists the full house-T correction bank in
+exp(O(A T^2[log(2n)+m log(2AT)])) poly(written bits). None of these
+numerical parameters is automatically small. Keep the already acquired
+free-selfdual-binary quaternionic mate as a simpler bypass where it applies.
+
 Use [actual Schur images and complete fiber readings](HS_FRAME_SCHUR_RECURSION.md)
 when a tensor's field range misses the target. An acquired original frame
 with Gram Q gives d=det Q and dH(PL,PL) subset R on the ACTUAL projected
