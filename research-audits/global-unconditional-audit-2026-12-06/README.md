@@ -20,24 +20,39 @@ This is the spectral form of the
 The true dyadic scalar extension separately has
 q'(a+xi b)=q(a)+q(b), so its minimum decodes through one occupied block.
 
-There is now a complete polynomial test for the fixed CENTRAL value
-beta*z*z^dagger=3 on any acquired compatible quadratic CM order,
-including split algebras, nonprincipal ideals and arbitrary conductor.
-The [relative-allocation processor](RELATIVE_ALLOCATION_CLASS_READOUT.md)
-uses the norm of a baseline ideal and deterministic dyadic class
-correction to acquire complete ORIGINAL K-line shells for all extended
-unitary-base-ideal changes at once. The
-[ramified squareclass processor](RAMIFIED_ALLOCATION_SQUARECLASS_READOUT.md)
-handles the remaining ramified choices by a squared-ideal generator
-test and at most two valuation-forced masks per phase. Only polynomially
-many exceptional allocations over two and three remain for gamma=3.
-Factoring and presentation acquisition are charged; subsequent readout
-has a fixed polynomial original-bit cost. The split algebra also admits
-a complete polynomial test for all five positive INTEGER component
-values (g1,g2) with g1+g2=6. These results require neither small D nor
-principal endpoint ideals. They do not cover every noncentral algebraic
-value of trace six or turn a profile-six word into a minimum without a
-separate lower bound. The global theorem remains open.
+The [conductor-free allocation bound](CONDUCTOR_FREE_VALUE_ALLOCATION_READOUT.md)
+now removes conductor exponents from the remaining menu size. For every
+integer profile k>=1, the CENTRAL value beta*z*z^dagger=k/2 has complete
+decision and original-word readout in 2^{O(k)} times a fixed polynomial
+in the written input. This includes odd k and nonprincipal ideals in
+any acquired compatible quadratic CM order, with no small-D premise.
+At profile six, gamma=3 needs at most THREE quotient baselines. The
+[relative class](RELATIVE_ALLOCATION_CLASS_READOUT.md) and
+[ramified squareclass](RAMIFIED_ALLOCATION_SQUARECLASS_READOUT.md)
+processors handle all shared shifts and ramified masks jointly;
+complete ORIGINAL K-line shells restore the actual module.
+
+The entire rational-INTEGER-relative-norm slice at profile k>=2 is also
+acquired and read in 2^{O(k^2)} times a fixed polynomial. At six there
+are O(n) quotient baselines across this value bank. Its
+[explicit value classification](RATIONAL_NORM_PROFILE_SIX_READOUT.md)
+adds four split sqrt(2) pairs to the five positive integer-component
+pairs. A supplied general integral value of trace k has complete
+exp(O(n log k/log(2n)+k)) readout for arbitrary conductor. Factoring and
+presentation acquisition are charged, with a fixed original-bit
+exponent. These results do not acquire every noncentral algebraic value,
+bound arbitrary numerical minima, or make a profile-six word minimal
+without a separate lower bound.
+
+The [balanced-pair equations](BALANCED_PAIR_ACQUISITION_EQUATIONS.md)
+make one remaining coverage problem explicit. An unknown profile-six
+word in a FREE unimodular binary lattice supplies an integral
+selfadjoint A with A^2=36I whose two sites balance that word; the central
+processor then applies. Acquiring such an operator is reduced to n/2
+integer coefficient quadratics in 3n/2 variables of polynomial written
+height, with a charged 2^{O(n^2)} finite-box fallback. A polynomial
+shell count and the local conic do not supply a QP acquisition method.
+Mixed and sparse tensor cuts remain open. The global theorem remains open.
 
 The [rank-three commutator](QUARTIC_RANK_THREE_COMMUTATOR_ORDER.md)
 now acquires an actual adjoint-stable quadratic order for every

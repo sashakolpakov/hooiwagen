@@ -175,6 +175,16 @@ J=(z)I^(-1) is integral invertible and satisfies
 J J^dagger=(gamma) Different(O/R). This is the precise remaining
 cost in that branch, rather than a further trace-descent condition.
 
+Subsequent [conductor-free allocation readout](CONDUCTOR_FREE_VALUE_ALLOCATION_READOUT.md)
+now prices some of these value families completely: central gamma=k/2
+in 2^{O(k)} fixed-polynomial input cost, and the acquired rational-
+INTEGER-relative-norm slice in 2^{O(k^2)}. At six, these use at most
+three central baselines and O(n) baselines across the rational-norm
+slice. A supplied integral value has conductor-independent
+exp(O(n log k/log(2n)+k)) readout. These results keep ORIGINAL I and
+do not require small discriminant. General value selection and exact
+optimization of the entire same-dimensional image remain unpriced in QP.
+
 ## 4. The older tower minimum identity
 
 For the particular next dyadic field K'=K(eta), eta^2=zeta_(2n),

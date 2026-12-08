@@ -13,6 +13,35 @@ although the original minimum is one. This positive image theorem is
 the spectral version of the existing whole-I transfer, not a new
 CM-order optimizer.
 
+Retain DIFFERENCES of split allocation valuations using the
+[conductor-free readout](CONDUCTOR_FREE_VALUE_ALLOCATION_READOUT.md).
+Locally O={(a,b):a-b in pi^c}; original membership forces j1=j2 or
+min(j1,j2)>=c. For an integral value with valuations g1,g2 this gives
+-g2<=j1-j2<=g1, independently of c. Equal differences differ by a
+unitary base-ideal extension, so pinning both full baseline exponents
+would lose the useful shifts. Fixed-prime parities and ramified masks
+are handled separately by the existing selectors. A supplied integral
+trace-k value costs exp(O(n log k/log(2n)+k)) with a fixed original-bit
+exponent and arbitrary conductor.
+
+Acquire rational-INTEGER norms u=1,...,floor(k^2/4) and solve
+gamma^2-k gamma+u=0 with exact positivity, trace and original-codifferent
+checks. The complete slice costs 2^{O(k^2)} times a fixed polynomial.
+Central gamma=k/2 has the stronger 2^{O(k)} bound even for odd k, where
+the dyadic original congruence forces equal exponents rather than an
+integral-value assumption. At six the whole rational-norm slice uses
+O(n) quotient baselines and gamma=3 uses at most THREE. The
+[explicit profile-six classification](RATIONAL_NORM_PROFILE_SIX_READOUT.md)
+includes four split sqrt(2) pairs; no general value-bank coverage follows.
+
+Preserve the [balanced-pair acquisition formulation](BALANCED_PAIR_ACQUISITION_EQUATIONS.md)
+without promoting it to a solver. In the acquired pure quaternionic
+endomorphism lattice, U=iA has U^2=-36I and half-normalized HS energy36.
+The full equation gives n/2 integral coefficient quadratics in 3n/2
+integer variables. LLL supplies O(n^2) physical bits and a charged
+2^{O(n^2)} fallback. Same-operator power traces follow from U^2=-36I;
+mixed/sparse tensor cuts and a QP balancing-operator selector remain open.
+
 Process literal extended-base allocation classes with
 [relative class readout](RELATIVE_ALLOCATION_CLASS_READOUT.md).
 For J0=I_S B0, its relative norm class x is anti-invariant. Deterministic

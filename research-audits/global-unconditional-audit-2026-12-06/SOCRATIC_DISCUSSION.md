@@ -1,5 +1,55 @@
 # Socratic audit record, 6 December 2026
 
+## 8 December: conductor-free value readout and the balancing equations
+
+**Root:** Do value-dividing conductor primes still require long exponent
+intervals after the class and squareclass selectors?
+
+**All reviewers:** No. In the local split order a-b in pi^c, an original
+word has equal lane valuations or both are at least c. The difference
+therefore lies between -v(gamma2) and v(gamma1). Its range depends on
+the value, not the conductor. Keep that difference as the pin; the
+common shift is processed by the base-ideal selector. Fixed primes
+have explicit parity constraints, and all ramified ranges are already
+processed jointly. A supplied integral value of trace k has complete
+exp(O(n log k/log(2n)+k)) readout for arbitrary conductor.
+[Exact local proof and all failed-branch costs](CONDUCTOR_FREE_VALUE_ALLOCATION_READOUT.md)
+
+**Root:** Which values can now be acquired without a supplied-value
+promise, and what is their dependence on the numerical profile?
+
+**All reviewers:** Rational-INTEGER norms u range from one to
+floor(k^2/4). Solving gamma^2-k gamma+u=0 and applying the exact filters
+gives the complete slice in 2^{O(k^2)} times fixed polynomial input
+cost. Central gamma=k/2 has a stronger 2^{O(k)} bound for every integer
+k>=1, including odd k. At six, gamma=3 needs at most three baselines;
+all rational-norm values together need O(n). The split list includes
+four irrational sqrt(2) component pairs in addition to the five positive
+integer pairs. In a field, noncentral rational-norm values force
+K(sqrt(3)), K(sqrt(5)) or K(sqrt(7)), which the tiny-D gate excludes.
+[Exact profile-six value classification](RATIONAL_NORM_PROFILE_SIX_READOUT.md)
+
+**Results auditor:** These are complete processors for the stated
+value slices, with factoring and source acquisition charged. They do
+not force an arbitrary unknown word into one of those slices or bound
+an arbitrary numerical minimum. Exact projected-image descent still
+has Gram G/2 and trace inverse; optimization of that entire image is
+the obligation that remains.
+
+**Root:** Can a different pair balance the unknown profile-six word?
+
+**All reviewers:** For a free unimodular binary input, its integral
+quaternionic antiunitary T gives A_z=z(Tz)^*+Tz z^*, with A_z^2=36I.
+That pair balances z and allows central-value readout. The unknown
+operator is an acquired finite integer problem: n/2 coefficient
+quadratics in 3n/2 variables, polynomial written heights, and an LLL
+box with O(n^2) bits. Exhaustion costs 2^{O(n^2)}, including failures.
+The polynomial shell count, finite-field conic and exact individual
+Hecke-sum identity do not yet acquire a QP bank. Powers of the same
+operator give dependent equations; mixed and sparse tensor cuts are
+still possible avenues, not ruled out by that observation.
+[Exact balancing equations and scope](BALANCED_PAIR_ACQUISITION_EQUATIONS.md)
+
 ## 8 December: entire allocation classes and ramified square classes
 
 **Root:** Can the shared conductor orientations be selected without
