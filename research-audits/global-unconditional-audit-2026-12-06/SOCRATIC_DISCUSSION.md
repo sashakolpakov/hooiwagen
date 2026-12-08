@@ -1,5 +1,69 @@
 # Socratic audit record, 6 December 2026
 
+## 8 December: conductor constraints and a complete acquired energy ball
+
+**Root:** Can the actual order constrain allocation choices without
+turning a uniqueness statement into an unpriced selection oracle?
+
+**Peer, independently checked by all reviewers:** A small unitary
+denominator forces a phase in either quadratic-etale algebra. Thus,
+after fixing choices outside a dagger-stable set T, at most one
+allocation succeeds when its target norm X_T<2^(n/8). At an odd
+actual-discriminant base prime outside the profile, integrality of the
+value forces a shared orientation on every extension prime above it.
+If that base prime is conjugation-fixed, the local unit statuses
+contradict each other and certify NO. Conductor-only primes are
+included. These are acquired constraints; they do not find an unknown
+successful allocation or bound the remaining orientation count.
+
+**Root:** Is there also a complete positive readout after directly
+checkable gates, rather than another profile-specific exclusion?
+
+**All reviewers:** Yes. In the split branch, verify P*bar(P)=f for
+the actual conductor and run two unitary prescribed-generator tests
+on B_i=P I_i. On success their generators give coefficient-isometric
+axes for the projection ideals, while retaining ORIGINAL I membership.
+Under D^6<2^n, any nonintegral coordinate of an original word of energy
+at most six would contradict the scalar denominator gap. All words
+in that ball therefore occur among O(n^6) integral coefficient proposals.
+Exact filtering gives the entire original ball. A least nonzero word
+is a global minimum; if the ball has no such word, the minimum exceeds
+six. Failure to find a useful P or principalize an axis declines, and
+trying all P is not free. This is an energy-ball theorem, not an
+inference from the absence of a constant-profile-six word.
+[Exact constraints, gates and costs](CONDUCTOR_ALLOCATION_AND_AXIS_READOUT.md)
+
+**Results auditor:** The literal extension-site minimum still descends
+through M=P_+L, with Gram G/2 and inverse trace. The new branch prices
+optimization only after its verified split-axis gates. The complete
+tiny-discriminant fixed-profile algorithm remains subexponential in
+general, and arbitrary numerical minima remain outside a uniform QP
+theorem. Neither uniqueness nor bounded local fan-in supplies that
+missing global selector.
+
+## 8 December: a sharper unconditional positive-quartic norm bound
+
+**Root:** Can the general ternary bound improve without assuming that
+the quartic is even, a sum of two squares, or a special source tensor?
+
+**All reviewers:** Yes. The binary interval 0<=c<=q^2 has sharp squared
+Bombieri bound 8/3, and its exposed faces give the exact maximum-point
+jet constraint. Hilbert's ternary sum-of-squares theorem gives the
+linear support functional [2tr(A^2)+(tr|A|)^2]/3 on quadratic squares.
+Its dual constant lambda=(7+2sqrt(6))/5 combines with the existing
+gradient/harmonic inequality to prove
+||p||_B^2<=(14+54sqrt(6))M^2/25 whenever 0<=p<=M q^2.
+The sign averaging in the proof evaluates a linear functional; it
+does not eliminate non-even terms from a general norm maximizer.
+
+**All reviewers:** This improves 49M^2/8 for ALL nonnegative ternary
+quartics. The conjectured sharper 16M^2/3 bound and the proposed
+high-norm flattening-purity inequality remain unproved. No automatic
+vanishing of a first canonical sextic piece of rank three or global
+exact optimizer is claimed. Only the proved inequalities are promoted
+from the working discussion.
+[Binary interval, exact dual support and uniform bound](BINARY_INTERVAL_AND_QUARTIC_DUAL_BOUNDS.md)
+
 ## 8 December: maximal allocations complete the tiny-discriminant profile test
 
 **Root:** The new value menu is polynomial at profile six. Can the

@@ -101,6 +101,16 @@ The same binary-plane argument gives ||grad p||^2<=16Mp on the real
 unit sphere when its cap is M. Harmonic decomposition then gives the
 uniform squared Bombieri bound d(d+4)^2 M^2/24 in d>=2 variables,
 including 49M^2/8 for every nonnegative ternary quartic.
+The [binary interval and dual refinement](BINARY_INTERVAL_AND_QUARTIC_DUAL_BOUNDS.md)
+improves that ternary squared norm bound to (14+54sqrt(6))M^2/25.
+For binary 0<=c<=q^2, the sharp squared Bombieri bound is 8/3.
+For ternary quartics the exact support functional on (x^T A x)^2 is
+[2tr(A^2)+(tr|A|)^2]/3. Its dual constant is
+lambda=(7+2sqrt(6))/5. With unit cap and spherical mean m, combine
+N<=5(lambda-1)+5(2-lambda)m with
+N<=(35/2)m-(25/2)m^2. Sign averaging is used for that linear support
+functional, not to discard non-even terms from the norm problem.
+No high-N purity inequality or rank-three canonical vanishing follows.
 For p=(x^T A x)^2+(x^T B x)^2 and Q=A+iB with real symmetric A,B,
 R(p)=w(Q)^2 and
 6||p||_B^2=||Q||_F^4+|tr(Q^2)|^2+4||Q^2||_F^2.
@@ -235,6 +245,31 @@ the O(n^9) value bank and endpoint pretests give COMPLETE profile-six
 decision/search in exp(O(n/log(n+1))) poly(original bits), with no
 orientation or freeness premise after the exact presentation is acquired.
 This is still not QP.
+
+Use the [actual-order conductor constraints](CONDUCTOR_ALLOCATION_AND_AXIS_READOUT.md)
+before a broad allocation search. For a unitary quadratic-etale ratio,
+denominator norm H<2^(n/16) makes both trace and norm integral and
+forces a phase. Consequently, after fixing allocations outside a
+dagger-stable support T, target norm X_T<2^(n/8) permits at most one
+successful allocation. This is uniqueness, not a completion oracle.
+At odd actual-discriminant base primes outside k, an integral gamma
+forces ALL primes above one base prime to choose zero together and
+their mirrors to choose the full target exponents together, or the
+reverse. A conjugation-fixed base prime gives a direct NO filter.
+Factor acquisition is charged; the remaining shared sign count is
+not asserted small.
+
+The same note gives a separate COMPLETE original-ball processor in
+the split branch. Acquire and verify P*bar(P)=f, and let B_i=P I_i
+for the two projection ideals. Two successful norm-compatible generator
+tests supply beta_i g_i bar(g_i)=1. Under D^k<2^n the denominator gap
+forces both coordinates of every original word of energy at most k
+to lie in R. Enumerate n^{O(k)} signed coefficient proposals and retain
+exact ORIGINAL membership. At k=6 there are O(n^6) proposals and fixed
+polynomial written-bit processing per proposal. The nonzero least word
+is a global minimum; if none exists, mu>k. Failed P/axis tests decline;
+neither the supplied axes nor their maximal span replace original I.
+This result uses energy bounds directly, not profile-specific NO tests.
 
 Keep the [raw-allocation example](SPARSE_NORM_ALLOCATION_COUNT_LIMIT.md):
 gamma=(3,3), norm9, can have exp(Omega(n/log n)) distinct invertible

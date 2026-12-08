@@ -80,7 +80,13 @@ The [positive-quartic norm estimates](POSITIVE_QUARTIC_COMPLEX_NORM_AND_MATRIX_B
 prove that every nonnegative real quartic has the same supremum on the
 real and complex unit spheres. Under 0<=p(x)<=||x||^4, a gradient
 argument gives the uniform squared Bombieri bound 49/8 in three
-variables. For a ternary sum of two quadratic squares, the squared
+variables. The later [binary interval and quartic dual bounds](BINARY_INTERVAL_AND_QUARTIC_DUAL_BOUNDS.md)
+improve the general ternary bound to (14+54sqrt(6))/25. They prove the
+sharp binary interval bound 8/3 and an exact support functional on
+squares, then combine the resulting dual inequality with the gradient
+bound. These are squared Bombieri norms at unit cap; general cap M
+multiplies the bounds by M^2. For a ternary sum of two quadratic squares,
+the squared
 Bombieri norm becomes an exact numerical-radius matrix objective.
 The sharper bound 16/3 holds when
 the associated matrix is traceless, or when its numerical range is a
@@ -88,7 +94,7 @@ disk centered at zero.
 These are two proved subclasses; some nonnegative ternary quartics
 require three squares. The general 16/3 bound, vanishing on a first
 canonical sextic piece of rank three, and global exact optimization
-remain unproved.
+remain unproved. No conjectured high-norm purity inequality is used.
 
 For any acquired SPLIT pair, the
 [endpoint profile-six test](SPLIT_ENDPOINT_PROFILE_SIX_TEST.md)
@@ -187,6 +193,27 @@ Whole-shell listing expands the root-of-unity orbits afterward.
 Together with the existing endpoint tests,
 this is complete constant-profile-six decision and original-word search,
 including nonfree inputs, after acquiring the exact order presentation.
+
+The [conductor constraints and coefficient-axis readout](CONDUCTOR_ALLOCATION_AND_AXIS_READOUT.md)
+add exact filters and a separate complete small-ball branch. Small
+unitary denominators force at most one successful allocation after the
+other prime choices are fixed; this does not find that allocation.
+At an odd actual-discriminant base prime outside the profile, an
+integral value forces a shared orientation on all extension primes.
+A conjugation-fixed base prime instead certifies NO such word. These
+facts include conductor-only primes and do not require freeness.
+
+For an acquired split order with conductor f, verify P*bar(P)=f and
+two norm-one prescribed-generator tests on B_i=P I_i, where I_i are
+the projection ideals.
+If those tests pass and D^6<2^n, the scalar denominator gap forces
+EVERY original word of energy at most six into integral coefficient
+coordinates. O(n^6) proposals, each with fixed polynomial original-bit
+processing and exact original membership, list the whole ball.
+If the ball contains a nonzero word, it returns a global minimum;
+otherwise the minimum exceeds six. Failed structural or generator gates decline,
+and trying all choices of P is not free. This energy-ball result does
+not infer absence of energy-six words from a constant-profile-six test.
 
 The [allocation-count construction](SPARSE_NORM_ALLOCATION_COUNT_LIMIT.md)
 shows why a constant scalar norm does not make the raw list small:

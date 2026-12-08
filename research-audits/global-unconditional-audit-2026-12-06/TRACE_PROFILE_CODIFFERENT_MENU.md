@@ -27,6 +27,24 @@ membership. The deterministic HNF fallback below remains available;
 the improved route charges quantum factorization. Neither bound is
 quasipolynomial, and both start from the acquired exact presentation.
 
+The later [conductor constraints](CONDUCTOR_ALLOCATION_AND_AXIS_READOUT.md)
+couple maximal-prime allocations above one discriminant base prime.
+For integral values, an odd conjugation-fixed base prime outside the
+profile gives a direct NO filter; small unitary denominators also give
+uniqueness after outside-support choices are fixed. These constraints
+do not acquire the remaining successful orientation.
+
+That note's separate split-axis branch verifies a norm factor
+\(P\bar P=\mathfrak f\) of the actual conductor and two unitary
+prescribed-generator tests on \(B_i=P I_i\), where \(I_i\) are the
+projection ideals. If those gates
+pass and \(D^6<2^n\), it lists the ENTIRE original energy ball through
+six with \(O(n^6)\) proposals and fixed polynomial written-bit work
+per proposal. If the ball contains a nonzero word it supplies a global minimum; otherwise
+the original minimum exceeds six. It retains original membership,
+can decline on nonprincipal lanes, and does not confuse an energy
+ball with the constant-profile query treated below.
+
 The root, proof auditor, Socratic peer and as-of auditor completed
 full saved-text review and returned PASS, including the split-algebra
 endpoint separation, regular-word extension and unchanged full cost.
