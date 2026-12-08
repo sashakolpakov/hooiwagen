@@ -211,6 +211,40 @@ This is distinct from the exclusion test's polynomial-in-log(k) cost.
 Actual invertible cofactor allocations and original-word realization
 are still required; no individual principalization has been supplied.
 
+Use the [maximal-order realization](MAXIMAL_ORDER_PROFILE_READOUT.md)
+to price that remaining step without enumerating nonmaximal residue
+classes. For S the maximal order, enumerate integral B with
+BB^dagger=A_S, where A=(gamma)Different and I_S=IS. Then
+(I_S B)(I_S B)^dagger=(gamma/beta)S is the precise prescribed-generator
+input. After success, test every mu(S)/mu(K) representative in ORIGINAL I,
+with diagonal mu(K) for the split algebra. This is complete because
+norm-compatible generators differ by roots of unity and original
+membership is constant on R-unit orbits. Whole-shell listing expands
+accepted orbits afterward. Enlarging the allocation ring never enlarges
+the accepted physical lattice. Charge maximal-order acquisition, integer
+factorization, all failed generator calls and original membership.
+
+With X=N(A_S)<=D(k^2/4)^n, the old odd-residue argument bounds the
+allocation count by (1+log_2 X)2^[log_2 X/(2log_2(2n+1))]. There are
+at most two dyadic primes. Field phases have exact order 2n, 4n or 6n,
+recognized by two quadratic root tests; the latter two fields require
+relative discriminants 4R or 3R. Under the strict small-D gate the
+field phase group equals mu(K), so ONE original-membership test suffices
+per allocation; the split quotient requires 2n tests. Therefore
+the O(n^9) value bank and endpoint pretests give COMPLETE profile-six
+decision/search in exp(O(n/log(n+1))) poly(original bits), with no
+orientation or freeness premise after the exact presentation is acquired.
+This is still not QP.
+
+Keep the [raw-allocation example](SPARSE_NORM_ALLOCATION_COUNT_LIMIT.md):
+gamma=(3,3), norm9, can have exp(Omega(n/log n)) distinct invertible
+allocations even under D^324<2^n, and their maximal extensions remain
+distinct. Its negative canonical graph has a fast exclusion; the
+positive projective variant has a known word. The count only rejects
+the inference from sparse norm to a QP raw list, not compressed search.
+Fixed-profile readout does not remove the numerical-minimum dependence
+of the [bounded-minimum reduction](../../BOUNDED_MINIMUM_FREE_EVEN_DECISION.md).
+
 Preserve [automatic rank-two quartic vanishing](QUARTIC_RANK_TWO_AUTOMATIC_VANISHING.md).
 On the antiunitary real form a quartic is a traceless selfadjoint
 three-by-three matrix with HS squared norm q and determinant 2J.

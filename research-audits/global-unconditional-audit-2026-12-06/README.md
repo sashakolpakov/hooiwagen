@@ -170,10 +170,35 @@ coefficient variance gives sum a_j^2<=9 for nonconstant u, hence
 O(n^9) norm candidates with constants handled separately. A field
 quadratic gives at most two gamma per candidate, with polynomial
 written-bit processing and exact membership checks. This lists the
-whole positive value slice. Realization in the ORIGINAL ideal still
-requires the cofactor allocations and prescribed-generator test; their
-QP total cost remains unproved. Constant profile six remains stronger
-than arbitrary energy six, and failed exclusion gates decline.
+whole positive value slice.
+
+The [maximal-order readout](MAXIMAL_ORDER_PROFILE_READOUT.md) now completes
+realization in the ORIGINAL ideal in
+exp(O(n/log(n+1))) times a fixed polynomial in the written input,
+under the same STRICT bound D^324<2^n. Extend the allocation calculation
+to the maximal order, apply the prescribed-generator test, enumerate
+complete phase representatives, and test original membership. This removes a
+separate enumeration of conductor gluing choices without changing the
+physical lattice. The old odd-residue-size count bounds the remaining
+valuation allocations; factoring is charged as quantum work. Original
+R-unit invariance reduces the phase check to ONE membership test per
+field allocation in this regime, or 2n tests per split allocation.
+Whole-shell listing expands the root-of-unity orbits afterward.
+Together with the existing endpoint tests,
+this is complete constant-profile-six decision and original-word search,
+including nonfree inputs, after acquiring the exact order presentation.
+
+The [allocation-count construction](SPARSE_NORM_ALLOCATION_COUNT_LIMIT.md)
+shows why a constant scalar norm does not make the raw list small:
+one value with norm nine has exp(Omega(n/log n)) distinct allocations,
+also after maximal extension. The canonical free graph is an easy
+negative query; a positive projective variant has explicitly planted
+words. This is no lower bound against compressed selection or exact SVP.
+The complete readout is subexponential, not quasipolynomial. Constant
+profile six remains stronger than arbitrary energy six, and
+[height compression](../../MARKED_SVP_HEIGHT_COMPRESSION.md) does not
+turn an arbitrary numerical minimum into a fixed cap. Failed exclusion
+gates still decline.
 
 The [automatic quartic theorem](QUARTIC_RANK_TWO_AUTOMATIC_VANISHING.md)
 removes the extra vanishing assumption when the first canonical piece

@@ -17,6 +17,16 @@ an original word. The new step is the exact codifferent and
 discriminant accounting in the acquired CM order; affine enumeration
 and prescribed-value ideal allocation are established prior tools.
 
+Under the stricter gate \(D^{324}<2^n\), the later
+[maximal-order readout](MAXIMAL_ORDER_PROFILE_READOUT.md) improves this
+to a complete \(\exp(O(n/\log(n+1)))\operatorname{poly}(\beta_{\rm in})\)
+profile-six decision and original-word search. It combines the
+orientation-free polynomial value menu with maximal-order allocations,
+prescribed generators, a complete phase check and exact ORIGINAL-ideal
+membership. The deterministic HNF fallback below remains available;
+the improved route charges quantum factorization. Neither bound is
+quasipolynomial, and both start from the acquired exact presentation.
+
 The root, proof auditor, Socratic peer and as-of auditor completed
 full saved-text review and returned PASS, including the split-algebra
 endpoint separation, regular-word extension and unchanged full cost.
@@ -127,8 +137,9 @@ candidates this gives \(O(n^9)\) possible scalar norms. A quadratic
 over \(K\) gives at most two values per norm; exact checks retain
 the entire positive trace-six codifferent slice. The cost per
 candidate is polynomial in the written input. This replaces the
-exponential value-enumeration step in that regime, but not the actual
-cofactor allocations required for original-word realization below.
+exponential value-enumeration step in that regime. The maximal-order
+realization described below then prices the remaining allocations in
+\(\exp(O(n/\log(n+1)))\operatorname{poly}(\beta_{\rm in})\) total time.
 The general complete fallback and the split endpoint tests remain
 applicable outside this strict small-discriminant regime.
 
@@ -338,6 +349,40 @@ and its cited earlier routes. The additional issue here is that
 Dedekind prime allocations, discard conductor congruences, or
 include noninvertible ideals without a separate justification.
 
+The later [maximal-order construction](MAXIMAL_ORDER_PROFILE_READOUT.md)
+provides such a justification while retaining exact original membership.
+Let \(S\) be the maximal order, \(I_S=IS\), and
+\(A_S=A_\gamma S\). Enumerate integral \(S\)-ideals \(C\) with
+\(CC^\dagger=A_S\). Then
+\((I_SC)(I_SC)^\dagger=wS\), so the prescribed-generator test applies.
+After success, a complete root-of-unity phase check followed by
+membership in ORIGINAL \(I\) recovers exactly the required words.
+Membership is constant on \(\mu(K)\)-orbits: decision/search needs
+one representative per \(\mu(S)/\mu(K)\), with diagonal \(\mu(K)\)
+in the split case. Under the strict gate there is only ONE field
+representative, or \(2n\) split representatives. Full-shell listing
+expands accepted orbits afterward.
+Every original witness supplies \(C=(z)I_S^{-1}\); all compatible
+generators of that principal ideal differ by a root of unity. This
+argument does not assert that every maximal-order allocation descends
+to an invertible \(O\)-ideal, or replace the physical lattice by
+\(I_S\).
+
+Writing \(X=N_S(A_S)\leq D9^n\), the old residue-size argument gives
+at most
+\((1+\log_2X)2^{\log_2X/(2\log_2(2n+1))}\) maximal allocations.
+Every odd residue field contains the original \(2n\)-th roots, and
+there are at most two dyadic primes. Thus the per-value cost is
+\(\exp(O(n/\log(n+1)))\operatorname{poly}(\beta_{\rm in})\) when
+\(D=\exp(O(n))\), with factorization, all failed calls and phases
+charged. Under \(D^{324}<2^n\), the complete polynomial value menu
+and split endpoint tests give the same total bound. This bypasses a
+separate conductor residue loop, not the conductor-supported valuation
+choices. The [constant-norm construction](SPARSE_NORM_ALLOCATION_COUNT_LIMIT.md)
+has \(\exp(\Omega(n/\log n))\) distinct raw allocations even at one
+norm-nine value; it does not give a lower bound against compressed
+selection.
+
 ## A factoring-free full cost for the ideal step
 
 AM--GM applied to the positive pair
@@ -395,12 +440,12 @@ that the original lattice has profile six. Ideal allocation and
 the prescribed-generator test are essential.
 
 The relative discriminant bound controls the separation (10) and
-the cofactor norm (16), but the displayed bounds remain
-exponential. In particular it can still permit exponentially
-large conductor index. Neither the fractional identity (9) nor
-the automatic norm-square property (6) has been proved here to
-compress the menu or the realization tests to quasipolynomial
-cost. A useful next theorem would have to price that compression,
+the cofactor norm (16), but can still permit exponentially large
+conductor index. The later maximal-order route improves realization
+to subexponential cost, and the strict small-discriminant gate makes
+value selection polynomial at profile six. No quasipolynomial total
+bound follows, either in that regime or for the general fallback.
+A useful next theorem would have to compress the remaining selection,
 or bypass it while retaining the exact word fibers. The prior
 Fourier, changed-support, signed-ideal and tensor methods remain
 available; this accounting is not a lower bound against them.

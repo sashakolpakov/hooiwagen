@@ -1,5 +1,61 @@
 # Socratic audit record, 6 December 2026
 
+## 8 December: maximal allocations complete the tiny-discriminant profile test
+
+**Root:** The new value menu is polynomial at profile six. Can the
+remaining original-order realization be priced without enumerating
+every conductor residue or assuming a principal endpoint ideal?
+
+**Peer, independently checked by all reviewers:** Yes, with a
+subexponential bound. Extend the actual ideal I and value ideal A to
+the maximal order S. For each integral B with BB^dagger=A_S, the ideal
+I_S B and prescribed norm gamma/beta satisfy exactly the
+Lenstra--Silverberg hypotheses. After finding a generator, enumerate
+the complete phase quotient by mu(K) and test membership in ORIGINAL I.
+Every original witness supplies one such maximal allocation, and all
+its norm-compatible generators differ by a root of unity. Original
+R-unit invariance makes membership constant on each mu(K)-orbit;
+whole-shell listing expands accepted orbits afterward.
+No maximal-order saturation of the physical lattice is performed.
+
+**All reviewers:** The old odd-residue-size count bounds the remaining
+allocations by exp(O(n/log n)) when D=exp(O(n)) and the profile is fixed.
+The dyadic contribution is polynomial, and all factoring and rejected
+tests are charged. In a quadratic field the exact phase group has
+order 2n, 4n or 6n; the two exceptional fields have relative
+discriminants 4R and 3R. Under D^324<2^n the field group is exactly
+mu(K), so ONE membership test suffices per allocation. A split algebra
+has 2n phase representatives modulo diagonal mu(K). Combining this
+readout with the O(n^9) complete value menu and the endpoint tests gives COMPLETE
+constant-profile-six decision and original-word search in
+exp(O(n/log(n+1))) poly(original written bits), without a freeness
+or determinant-orientation assumption after acquiring the presentation.
+[Exact readout, phase list and costs](MAXIMAL_ORDER_PROFILE_READOUT.md)
+
+**Root:** Does the sparse norm menu now make allocation quasipolynomial?
+
+**All reviewers:** No raw-list bound follows. One constant norm nine
+already permits exp(Omega(n/log n)) distinct invertible allocations,
+which remain distinct after maximal extension. The canonical free
+example is quickly rejected by the existing NO test; a positive
+projective variant has explicitly known profile-six and profile-two
+words. Neither example is a lower bound against finding one success
+or a compressed algorithm.
+[Exact allocation count and its scope](SPARSE_NORM_ALLOCATION_COUNT_LIMIT.md)
+
+**Results auditor:** This advances a fixed-profile branch, not the
+unrestricted goal. Height compression bounds written bits but does not
+bound the numerical minimum. The globally complete relevant-closure
+history also does not acquire a small interface merely from small
+child dimension: dropping the actual relevant-output restriction lets
+ordinary doubling and addition encode arbitrary bounded words. Even
+actual relevance and its energy decrease occur for ordinary
+two-dimensional children. Any useful compatibility compression must
+use additional cyclotomic structure; no relaxed-history theorem is
+being claimed.
+[Height boundary](../../MARKED_SVP_HEIGHT_COMPRESSION.md) ·
+[Complete relevant closure and its priced history bound](../../RELEVANT_AGREEMENT_CLOSURE.md)
+
 ## 8 December: a nonsplit norm tag and a complete small-discriminant value menu
 
 **Root:** Can the split same-word product be replaced by the quadratic
