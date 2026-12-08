@@ -33,6 +33,35 @@ case is NO by the norm-tensor theorem, and the split case has complete
 product readout. Tower extension alone neither reaches this gate nor
 turns an arbitrary minimum into a constant-profile-six word.
 
+Two new readouts handle the ENTIRE ordinary energy-at-most-six ball,
+including nonconstant Hermitian profiles, on recognized FREE integral
+selfdual binary inputs. The
+[two-quadratic-tag theorem](TWO_QUADRATIC_TAG_ORDINARY_BALL.md)
+acquires two distinct compatible quadratic algebras in polynomial
+written time. Their squared holomorphic norm tags lie in the inverses
+of their ACTUAL discriminant ideals, and each tag pair leaves at most
+16 original-space vectors. A complete Fourier profile bank computes
+a uniform moment budget at this fixed energy cap. When both
+discriminant contractions have polylogarithmic degree and normalized
+norm, complete tag acquisition and original-word readout are QP,
+with a fixed polynomial exponent on input and budget bits. Generic
+algebra acquisition alone does not guarantee those numerical gates.
+
+The [quartic-Hessian readout](QUARTIC_HESSIAN_TAG_ORDINARY_BALL.md)
+instead uses a rank-four first canonical piece of Gamma_R^4 L.
+Its squarefree dual quartic F and undivided Hessian give two tags in
+one acquired ideal inverse, with at most32 vectors per tag pair.
+The ideal b has Norm(b)^(1/n)<=6/96^(1/5); a contraction with
+polylogarithmic degree AND normalized norm prices the complete
+ordinary-six ball. This includes the irreducible cubic-resolvent
+branch and needs no second quadratic
+algebra. These compose the existing homogeneous finite-fibre readout
+with acquired fractional tag ideals, controlled moments and priced
+contractions. Every retained vector is checked in ORIGINAL L. A
+nonzero ball yields its global minimum; an empty nonzero ball gives
+mu(L)>6. Uniform passing contractions, coverage of every canonical
+rank, and arbitrary numerical-minimum reduction remain unproved.
+
 The [conductor-free allocation bound](CONDUCTOR_FREE_VALUE_ALLOCATION_READOUT.md)
 now removes conductor exponents from the remaining menu size. For every
 integer profile k>=1, the CENTRAL value beta*z*z^dagger=k/2 has complete

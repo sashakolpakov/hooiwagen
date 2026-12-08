@@ -27,6 +27,35 @@ integral selfdual binary quadratic source, the common D^324<2^n gate
 combines nonsplit NO with complete split profile-six readout. Acquiring
 a better algebra or bank, and optimizing arbitrary minima, remain open.
 
+Use [two independent holomorphic norm tags](TWO_QUADRATIC_TAG_ORDINARY_BALL.md)
+to avoid profile-prime allocations for an acquired FREE integral
+selfdual binary source. Compatible quadratic pairs have coprime norm
+forms Q_1,Q_2. For supplied values, v_2 Q_1-v_1 Q_2 has at most two
+original K-lines, and one remaining quadratic has at most two scales.
+Taking both square roots of each squared tag gives at most16 vector
+proposals, including cases with exactly one zero tag. A generic pair
+is acquired in polynomial written time. Complete profile-bank fourth
+moments bound the tag energies uniformly at fixed ordinary cap; two
+passing discriminant contractions give QP ENTIRE ordinary-ball output.
+The costs include unsuccessful pairs and original membership checks.
+Small written height does not imply affordable contraction parameters.
+
+For canonical quartic rank four, use
+[F squared and the undivided Hessian](QUARTIC_HESSIAN_TAG_ORDINARY_BALL.md).
+With the unitary determinant orientation and actual dual line C=A F,
+I_cl(F)=6||F||^2 and b=(I_cl(F))A^2 is integral, with
+Norm(b)^(1/n)<=6/96^(1/5). Both F(z)^2/I_cl and Hess(F)(z)/I_cl lie
+in b^(-1); squarefreeness makes their joint fibres finite, at most32
+vectors even in the zero-tag cases. The computed fixed-cap eighth
+and fourth moments and one contraction with polylogarithmic degree
+AND normalized norm supply the complete ordinary-six ball, including
+an irreducible cubic resolvent. The
+general finite-fibre principle is prior symmetry-shell readout; these
+compositions acquire the fractional ideals and price their value lists.
+Retain the free-source, canonical-rank and contraction hypotheses,
+the fixed polynomial input/budget-bit exponent, and the distinction
+between a bounded ball and an unrestricted minimum algorithm.
+
 Retain DIFFERENCES of split allocation valuations using the
 [conductor-free readout](CONDUCTOR_FREE_VALUE_ALLOCATION_READOUT.md).
 Locally O={(a,b):a-b in pi^c}; original membership forces j1=j2 or

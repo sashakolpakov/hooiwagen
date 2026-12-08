@@ -1,5 +1,52 @@
 # Socratic audit record, 6 December 2026
 
+## 8 December: finite tag fibres recover ordinary energy balls
+
+**Root:** The global reduction asks whether an ordinary word of energy
+at most six exists. Can the new readouts handle a nonconstant field
+profile?
+
+**Results auditor:** Yes, under measured input conditions. All positive
+integral profiles of bounded average energy already have a complete
+QP Fourier bank. Their moments provide a written, uniformly bounded
+tag radius at the fixed cap six. For a FREE integral selfdual binary
+source, two distinct compatible quadratic algebras have coprime
+holomorphic norm forms. Two squared tags leave at most16 vectors by
+binary factoring and field roots, followed by exact ORIGINAL lattice
+and energy checks. This bypasses ideal-allocation loops and retains
+split endpoints. Both actual discriminant contractions must pass the
+priced degree and normalized-norm gates. The generic compatible pair
+is polynomial-bit computable; its gates need not be affordable.
+[Two-quadratic-tag proof and full ordinary-ball cost](TWO_QUADRATIC_TAG_ORDINARY_BALL.md)
+
+**Root:** Does the irreducible cubic resolvent still block rank four?
+
+**All reviewers:** Not on the new measured-contraction branch. The
+canonical squarefree dual quartic F and its undivided Hessian have no
+common projective root. Their normalized tags lie in the inverse of
+one acquired integral invariant ideal b, and each tag pair has at
+most32 original-space candidates. A contraction of b with polylogarithmic
+degree AND normalized norm therefore lists the ENTIRE ordinary-six ball
+without acquiring a second algebra or a rational cubic-resolvent root.
+The root bound
+Norm(b)^(1/n)<=6/96^(1/5) alone does not imply a small passing degree.
+[Canonical quartic-Hessian proof](QUARTIC_HESSIAN_TAG_ORDINARY_BALL.md)
+
+**Results auditor:** The general homogeneous finite-fibre readout and
+completion from a supplied ordinary short anchor are already proved
+in [symmetry-shell measurements](../../SYMMETRY_SHELL_MEASUREMENTS.md).
+The new work supplies the actual fractional tag ideals, controls their
+moments and prices their complete lists on the measured input classes.
+
+**All reviewers:** Both theorems retain the original module and charge
+all failed tag pairs, arithmetic and membership tests with a fixed
+polynomial input/budget-bit exponent. A nonzero complete ball supplies
+a global minimum; an empty nonzero ball proves only mu(L)>6. They
+improve ordinary bounded-energy readout, not just constant-profile
+tests. Uniform gate coverage and the arbitrary numerical-minimum
+bridge remain open. Exact projected-image and tower minimum recovery
+continue to hold independently of those optimization costs.
+
 ## 8 December: exact tower descent and unchanged actual-order gates
 
 **Root:** Does the minimum-preserving tower also improve the arithmetic
