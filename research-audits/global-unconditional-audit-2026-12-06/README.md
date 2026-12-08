@@ -61,8 +61,12 @@ dyadic subfield of degree O(log log n), at fixed profile. It uses the
 smaller absolute norm while retaining the original ideal and metric.
 [Dyadic rigidity](DYADIC_SPARSE_NORM_RIGIDITY.md) supplies additional
 necessary pruning: an integral norm at profile six and D<2^n has at most
-one odd real Fourier lag, with coefficient +/-2. Its sparse tower example
-has tiny local dyadic defect but large odd discriminant, so local
+one odd real Fourier lag, with coefficient +/-2. For n>=8 and D^324<2^n, an
+exact binary coefficient test leaves only means four or six when that
+odd lag is present. Every mean-six case has a global square radicand;
+a nonsplit survivor must have mean four and even coefficient energy
+at most five. That residual branch is not yet classified. The note's
+sparse tower example has tiny local dyadic defect but large odd discriminant, so local
 precision alone does not force the missing global structure.
 
 The [balanced-pair equations](BALANCED_PAIR_ACQUISITION_EQUATIONS.md)

@@ -26,6 +26,16 @@ slice, without descending I or beta. The dyadic discriminant identity
 also gives useful necessary tests: for an integral norm at six and
 D<2^n, positivity and the square congruence allow at most one odd
 Fourier lag, of size two.
+For n>=8 under the stronger gate D^324<2^n, the high-precision square condition
+gives an exact binary coefficient-product identity and leaves means
+four or six when an odd lag is present. The mean-six case is now forced
+to split: a positive relative-trace Gram gives an integral totally
+positive element of mean one, forcing equality in AM--GM. This removes
+all lags divisible by four, and the binary identity leaves
+u=6-t_(2a)+2 epsilon t_a with 9-u=(t_a-epsilon)^2 globally.
+Thus every nonsplit odd-lag survivor has mean four and even coefficient
+energy at most five. Neither the full classification of that branch
+nor its uniform support readout is supplied.
 A sparse tower family with constant local defect still has large odd
 discriminant. Thus local precision does not by itself force a small
 coefficient field or exhaust the remaining global cases.

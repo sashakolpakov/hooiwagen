@@ -52,7 +52,13 @@ count is bounded using M_0<= (k^2/4)^m, without descending the original
 ideal. At fixed k and m=O(log log n), the entire acquired slice has
 QP readout. The [dyadic tests](DYADIC_SPARSE_NORM_RIGIDITY.md) prune
 integral norms further; at six and D<2^n they allow at most one odd
-lag +/-2. The sparse tower counterexample preserves large odd D,
+lag +/-2. For n>=8, under D^324<2^n and with an odd lag present, the high-precision
+square condition gives the exact binary-product test AB and means four
+or six. For mean six, the positive relative-trace Gram forces
+u=6-t_(2a)+2 epsilon t_a and 9-u=(t_a-epsilon)^2 globally. The remaining
+nonsplit odd-lag branch has mean four and even coefficient energy<=5;
+its full classification and support readout are still open.
+The sparse tower counterexample preserves large odd D,
 so it does not rule out a stronger argument using the full discriminant.
 
 Preserve the [balanced-pair acquisition formulation](BALANCED_PAIR_ACQUISITION_EQUATIONS.md)

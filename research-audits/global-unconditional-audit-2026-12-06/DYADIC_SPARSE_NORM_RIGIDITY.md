@@ -6,7 +6,7 @@ exclusions. An explicit sparse tower family also shows why local
 precision alone cannot replace the full discriminant condition.
 
 Author, root, proof auditor and as-of auditor completed full saved-text
-reviews of this repository copy, including Section 2a, with PASS.
+reviews of this repository copy, including Sections 2a--2c, with PASS.
 No mathematical program, experiment, import, producer, verifier, build
 or replay was executed.
 
@@ -91,9 +91,10 @@ order realizing this radicand has D>=2^n. This exclusion needs no
 factorization estimate for its odd-prime norm.
 
 Under D^324<2^n, (1) gives the stronger precision almost pi^{2n}, not
-merely pi^n. Turning that precision into further cheap sparse
-coefficient restrictions is open here; no global field exclusion is
-asserted. Prior [dyadic square readout](../../DYADIC_SQUARE_READOUT.md)
+merely pi^n. Section 2b turns part of that precision into an exact
+sparse binary-product test and two possible means for the one-odd-lag
+branch. Uniform classification of the remaining values is not proved.
+Prior [dyadic square readout](../../DYADIC_SQUARE_READOUT.md)
 and [low-dimensional norm windows](../../LOW_DIMENSIONAL_NORM_WINDOW.md)
 already acquire supplied local square roots. The present observation
 composes the local discriminant basis identity with the sparse norm menu.
@@ -135,6 +136,156 @@ This contradicts |f|<9/2. Consequently under D<2^n the integral
 profile-six norm has at most ONE nonzero odd real Fourier coefficient,
 and that coefficient is +2 or -2. This is a necessary value restriction,
 not a classification of all remaining even coefficients or fields.
+
+### 2b. The high-precision square condition restricts a primitive odd lag
+
+Suppose n>=8 and exactly one odd lag remains. Write
+
+    u=c+2 epsilon t_a+sum_(even j, 0<j<n/2) a_j t_j,
+    a odd, 0<a<n/2, epsilon in {1,-1}, 0<u<9.        (5a)
+
+If the maximal local discriminant exponent delta of the quadratic
+value algebra is less than n/2, then
+
+    c=4 or6,
+    sum_(j=2 mod4) a_j is odd;
+    sum_even a_j^2<=5 if c=4, and <=4 if c=6.        (5b)
+
+The exact binary-product identity below is a stronger polynomial-time
+coefficient filter than these consequences alone. It requires no
+local-root search and no factorization of an odd norm. The actual gate
+D^324<2^n implies delta<n/324, so implies the stated local hypothesis.
+
+Put x=zeta, i=x^(n/2), N=n/4. The integral-basis identity (1) gives an
+integral square approximation alpha to d=9-u with
+
+    v_pi(d-alpha^2)>=2n-delta+v_pi(d)>3n/2.
+
+Choose an R representative of the local approximation to this finite
+precision. In R/2=F_2[X]/(X^n+1), choose the sparse square root
+
+    a_0=e_0+sum_(1<=r<N)e_r(x^r+x^(n/2-r)),
+    e_0=(9-c) mod2, e_r=a_(2r) mod2,
+    e_r in {0,1}.                                  (5c)
+
+The square-root kernel modulo2 is (1+i)(R/2). Thus
+alpha=a_0+(1+i)b modulo2 for an integral b. Using (1+i)^2=2i and
+dividing the square expansion by2 gives
+
+    h:=(d-a_0^2)/2
+      =(1+i)a_0 b+i b^2 modulo pi^(n/2).           (5d)
+
+Changes of the chosen lift modulo2 vanish in this quotient. Reduction
+modulo pi^(n/2) kills 1+i and sends i to1; the right side therefore
+has only even powers of x. No exact square modulo4 is inferred.
+
+Now work in F_2[x]/(x^(n/2)+1), put y=x^2 and
+C=F_2[y]/(y^N+1). Write a_0=A(y)+xB(y). Explicitly in C,
+
+    A=e_0+sum_(even r)e_r(y^(r/2)+y^(-r/2)),
+    B=sum_(odd r)e_r(y^((r-1)/2)+y^(-(r+1)/2)).
+
+The coefficients at odd physical powers of d are divisible by2;
+after division their contribution is epsilon(x^a+x^(n-a)) modulo2.
+The odd part contributed by a_0^2/2 is xAB. Taking the odd part of
+(5d) consequently gives the EXACT, acquired coefficient test
+
+    A B=y^((a-1)/2)+y^(-(a+1)/2) in C.             (5e)
+
+The right side is y^(-(a+1)/2)(1+y^a), of valuation exactly1 at y=1.
+Since N is even, the reciprocal formulas give
+
+    A(1)=e_0, B(1)=0,
+    B'(1)=sum_(odd r)e_r=sum_(j=2 mod4)a_j mod2.
+
+Thus (5e), in C=F_2[y]/((y+1)^N), forces A to be a unit and B to have
+valuation1. It follows that c is even and the sum in (5b) is odd.
+No Galois normalization of a was used, so changing representatives or
+signs of an even lag cannot invalidate this conclusion.
+
+Finally orthogonality and positivity give
+
+    c^2+8+2 sum_even a_j^2=av(u^2)<9c.             (5f)
+
+The integer c is in {1,...,8}, hence now in {2,4,6,8}. Equation(5f)
+excludes8 and gives the bounds in (5b) at4 and6. At c=2 it gives
+sum_even a_j^2<=2. But the deck automorphism tau:x->-x makes both
+u=e+f and tau(u)=e-f positive, where e is the even part and
+f=2 epsilon t_a. Therefore
+
+    0<av(u tau(u))=c^2+2 sum_even a_j^2-8,
+
+which contradicts c=2. This proves (5b). At c=6 all nonzero even
+coefficients are +/-1: a coefficient of magnitude2 exhausts the
+energy budget4 and violates the odd parity sum in (5b).
+
+If exactly ONE even coefficient is nonzero, it also has magnitude1:
+otherwise the parity sum fails. Equation(5e) then has A=1 and B one
+shifted reciprocal pair. Equality of its two monomials forces that
+even real lag to represent t_(2a), with its folding sign absorbed.
+Write u=c+s t_(2a)+2 epsilon t_a, s in {1,-1}. The conjugates of t_a
+include +/-T, where T=2 cos(pi/n). For n>=8, (1+T)^2>8. Using
+t_(2a)=t_a^2-2, the c=4,s=+1 case exceeds9 at epsilon t_a=T;
+the c=4,s=-1 case equals 7-(t_a-epsilon)^2 and is negative at
+epsilon t_a=-T; and c=6,s=+1 exceeds9. The only remaining pattern is
+
+    u=6-t_(2a)+2 epsilon t_a,
+    d=9-u=(t_a-epsilon)^2.                        (5g)
+
+It has a GLOBAL square radicand and hence split quadratic value
+algebra. For the inequality used above, T>=sqrt(2+sqrt(2))>9/5 and
+sqrt(2)>7/5 imply (1+T)^2>=3+sqrt(2)+2T>8.
+
+Section 2c settles the entire mean-six branch. The mean-four branch
+still lacks a uniform splitting or norm-support bound. If there is no odd lag, the
+norm lies in the next smaller standard dyadic field, but one such
+descent alone does not meet the small-field QP threshold.
+
+### 2c. The entire mean-six primitive branch is globally split
+
+Retain the one-odd-lag hypotheses and delta<n/2 of Section 2b, and
+suppose c=6. Then d=9-u has mean3 and its only odd real coefficient
+is -2 epsilon at t_a. Every nonzero even coefficient is +/-1 by (5b).
+Let K_0=Q(x^4), of relative degree4 below K; at n=8 it is Q(i).
+Normalized relative trace retains exactly physical exponents divisible
+by4. Consequently
+
+    e=Tr_(K/K_0)(d)/4
+      =3+sum_(4|j, 0<j<n/2) d_j t_j               (5h)
+
+is an INTEGRAL real element of K_0, where d_j are the real coefficients
+of d. Use the positive weight d to form the normalized relative-trace
+Hermitian Gram on 1,x^a. In its off-diagonal, every even-frequency term
+times x^a has odd exponent and zero relative trace. Of the two odd
+terms, only the constant term in x^a x^(-a) survives; 2a is not
+divisible by4. The Gram is exactly
+
+    [[e,-2 epsilon],[-2 epsilon,e]].               (5i)
+
+It is strictly positive at every embedding of K_0. Indeed the four
+extensions have the distinct phases x^a,i^a x^a,-x^a,-i^a x^a, and
+the four weights d are positive. Thus e>2 at every embedding.
+
+The explicit expression (5h) makes e-2 integral and totally positive,
+with normalized rational trace1. Its integral norm is at least1,
+whereas AM--GM makes that norm at most1. Equality forces e-2=1.
+Independence of the real coefficient basis therefore makes EVERY
+coefficient with 4|j in (5h) zero exactly.
+
+These are exactly the nonconstant terms of A in Section 2b, so A=1.
+Equation(5e) now makes B the single shifted reciprocal pair on its
+right side. The supports of the pairs defining B are disjoint as r
+ranges over the allowed odd representatives. Since all the original
+even coefficients are +/-1, exactly one even coefficient remains.
+The already proved sign/positivity test (5g) gives
+
+    u=6-t_(2a)+2 epsilon t_a,
+    9-u=(t_a-epsilon)^2.                           (5j)
+
+This is a GLOBAL square radicand. Hence every nonsplit one-odd-lag
+survivor has mean c=4, even coefficient energy at most5, and satisfies
+the exact binary-product test (5e). This does not classify the
+remaining mean-four branch or price all its norm-support patterns.
 
 ## 3. A separate small-house restriction on nonsplit values
 
@@ -323,4 +474,4 @@ The local integral-basis proof, elementary Kronecker argument and
 explicit examples are the proved scope here. No sparse-polynomial
 Mahler bound is converted into an odd discriminant lower bound.
 All four reviewers completed full saved-text reviews of this repository
-copy, including Section 2a, with PASS. No mathematical execution was used.
+copy, including Sections 2a--2c, with PASS. No mathematical execution was used.
