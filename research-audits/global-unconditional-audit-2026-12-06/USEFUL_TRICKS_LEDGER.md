@@ -34,6 +34,27 @@ O(n) quotient baselines and gamma=3 uses at most THREE. The
 [explicit profile-six classification](RATIONAL_NORM_PROFILE_SIX_READOUT.md)
 includes four split sqrt(2) pairs; no general value-bank coverage follows.
 
+Acquire all bounded integral norms at ANY discriminant with the
+[residue-support processor](RESIDUE_SUPPORT_PROFILE_READOUT.md).
+The positive real coefficient bank has O(n^9) candidates at six.
+For M=Norm_K(u), compute G(u)=sum_(odd p|M) g_p(K). The quotient count
+is at most (1+n log_2(k^2/4))^{G(u)+1}, with shared and ramified changes
+still processed jointly. Unit norms need one quotient baseline;
+polylogarithmic profile and G give complete QP readout. Smooth norms
+with odd primes at most polylog(n) also pass. Full-degree examples show
+this is distinct from coefficient-field descent. Integral values at
+fixed profile have an exp(O(n/log n)) complete fallback at ANY D;
+nonintegral values and arbitrary numerical minima are not covered.
+
+Use the [smaller absolute norm](LOW_SUBFIELD_NORM_PROFILE_READOUT.md)
+when u belongs to the standard degree-m dyadic field. Its quotient
+count is bounded using M_0<= (k^2/4)^m, without descending the original
+ideal. At fixed k and m=O(log log n), the entire acquired slice has
+QP readout. The [dyadic tests](DYADIC_SPARSE_NORM_RIGIDITY.md) prune
+integral norms further; at six and D<2^n they allow at most one odd
+lag +/-2. The sparse tower counterexample preserves large odd D,
+so it does not rule out a stronger argument using the full discriminant.
+
 Preserve the [balanced-pair acquisition formulation](BALANCED_PAIR_ACQUISITION_EQUATIONS.md)
 without promoting it to a solver. In the acquired pure quaternionic
 endomorphism lattice, U=iA has U^2=-36I and half-normalized HS energy36.
@@ -41,6 +62,18 @@ The full equation gives n/2 integral coefficient quadratics in 3n/2
 integer variables. LLL supplies O(n^2) physical bits and a charged
 2^{O(n^2)} fallback. Same-operator power traces follow from U^2=-36I;
 mixed/sparse tensor cuts and a QP balancing-operator selector remain open.
+
+An exact [subset-moment bank](DEGREE_TWO_FEATURE_INTEGRALITY.md#8-exact-shell-moments-do-supply-a-positive-integral-higher-degree-repair)
+has a positive integral feature compiler. In the actual degree<=2k
+feature lattice, shell columns U and integer-valued cardinal rows E
+satisfy EU=I. The Gram E^T E+(I-UE)^T H_0(I-UE) is integral positive
+and makes those columns units. Its matrices use moments through4k,
+so one nonempty subset suffices for verified search; the full shell
+moments give complete output. Failed arrays and unit candidates are
+charged and checked. Moment acquisition remains unpriced. The fixed
+degree-two map on a full ordinary orthogonal signed frame forces the pairing
+2b/k, excluding integral correction on a unimodular input when k>2;
+that argument does not cover the higher-degree construction.
 
 Process literal extended-base allocation classes with
 [relative class readout](RELATIVE_ALLOCATION_CLASS_READOUT.md).

@@ -1,5 +1,64 @@
 # Socratic audit record, 6 December 2026
 
+## 8 December: value-support slices and a positive feature repair
+
+**Root:** Can full-degree noncentral values be read without forcing
+the original module down a field tower?
+
+**All reviewers:** Yes, for acquired norm-support slices. Enumerate all
+positive integral norms bounded by k^2/4, solve the relative quadratic
+and retain the exact value filters. This acquires the entire integral-
+value bank at ANY actual discriminant, with O(n^9) norm proposals at six.
+For M=Norm_K(u), the support parameter G(u)=sum_(odd p|M) g_p(K)
+bounds quotient baselines by (1+n log_2(k^2/4))^{G(u)+1}.
+The entire unit-norm slice has polynomial readout at fixed profile,
+even for full-degree norms. Polylogarithmic profile and support give
+QP; smooth odd norm support is one sufficient condition. All fixed-
+profile integral values have a complete exp(O(n/log n)) fallback.
+Actual module membership is retained throughout.
+[Complete acquisition, counts and full-degree controls](RESIDUE_SUPPORT_PROFILE_READOUT.md)
+
+**Root:** Does a small norm coefficient field provide another route?
+
+**All reviewers:** The smaller absolute norm does. At fixed profile,
+degree m=O(log log n) gives complete QP readout of that entire norm
+slice, without descending I or beta. The dyadic discriminant identity
+also gives useful necessary tests: for an integral norm at six and
+D<2^n, positivity and the square congruence allow at most one odd
+Fourier lag, of size two.
+A sparse tower family with constant local defect still has large odd
+discriminant. Thus local precision does not by itself force a small
+coefficient field or exhaust the remaining global cases.
+[Small-field readout](LOW_SUBFIELD_NORM_PROFILE_READOUT.md) ·
+[Dyadic pruning and exact examples](DYADIC_SPARSE_NORM_RIGIDITY.md)
+
+**Root:** Can integer-valued higher features repair the integral
+norm-one reduction, instead of merely finding another obstruction?
+
+**All reviewers:** Supplied exact moments do provide such a repair.
+Use all features through degree2k and cardinal polynomials
+binom(b(v,x)+k,2k) for a nonempty selected shell subset. Their integer
+rows E and feature columns U obey EU=I. Therefore
+E^T E+(I-UE)^T H_0(I-UE) is positive integral and makes those features
+orthonormal units. Its entries use moments only through degree4k;
+the ordinary unit-vector algorithm and exact feature/original checks
+recover a valid word. A QP bank containing one correct subset array
+would suffice for search, charging all failed arrays and calls.
+This extends the existing centered-moment readout with an explicit
+integral Gram; it does not acquire the moments.
+[Positive construction, costs and prior credit](DEGREE_TWO_FEATURE_INTEGRALITY.md#8-exact-shell-moments-do-supply-a-positive-integral-higher-degree-repair)
+
+**Results auditor:** The degree-two obstruction is narrower: on its
+fixed map on a full ordinary orthogonal signed frame, orthonormal images force
+linear-block pairing
+2b/k and hence k|2 content(b). It does not prohibit higher odd or mixed
+features. In the free unimodular binary case, a positive profile word
+also supplies an unknown full Pauli frame, with multiplication relations
+but no cheap index guarantee.
+The new processors cover stated integral-value slices; nonintegral
+values, uniform coverage and arbitrary numerical minima remain open.
+Exact projected-image descent still has Gram G/2 and trace inverse.
+
 ## 8 December: conductor-free value readout and the balancing equations
 
 **Root:** Do value-dividing conductor primes still require long exponent

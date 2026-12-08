@@ -44,6 +44,27 @@ exponent. These results do not acquire every noncentral algebraic value,
 bound arbitrary numerical minima, or make a profile-six word minimal
 without a separate lower bound.
 
+The [value-prime support readout](RESIDUE_SUPPORT_PROFILE_READOUT.md)
+acquires the ENTIRE integral-value bank at any actual discriminant.
+For a norm u, let G(u) be the number of base primes above its distinct
+odd rational norm divisors. Polylogarithmic G(u) and profile give QP
+complete original-word readout. At fixed profile the entire unit-norm
+slice has polynomial readout, including norms of full real-field degree;
+smooth norm support supplies another QP slice. All integral values at
+fixed profile have a complete exp(O(n/log n)) fallback at ANY conductor
+and discriminant. Nonintegral codifferent values remain outside this
+bank. These are acquired slices, not uniform minimum coverage.
+
+The [small-coefficient-field route](LOW_SUBFIELD_NORM_PROFILE_READOUT.md)
+gives complete QP readout when the integral norm lies in a standard
+dyadic subfield of degree O(log log n), at fixed profile. It uses the
+smaller absolute norm while retaining the original ideal and metric.
+[Dyadic rigidity](DYADIC_SPARSE_NORM_RIGIDITY.md) supplies additional
+necessary pruning: an integral norm at profile six and D<2^n has at most
+one odd real Fourier lag, with coefficient +/-2. Its sparse tower example
+has tiny local dyadic defect but large odd discriminant, so local
+precision alone does not force the missing global structure.
+
 The [balanced-pair equations](BALANCED_PAIR_ACQUISITION_EQUATIONS.md)
 make one remaining coverage problem explicit. An unknown profile-six
 word in a FREE unimodular binary lattice supplies an integral
@@ -53,6 +74,17 @@ integer coefficient quadratics in 3n/2 variables of polynomial written
 height, with a charged 2^{O(n^2)} finite-box fallback. A polynomial
 shell count and the local conic do not supply a QP acquisition method.
 Mixed and sparse tensor cuts remain open. The global theorem remains open.
+
+There is a positive [higher-degree feature repair](DEGREE_TWO_FEATURE_INTEGRALITY.md#8-exact-shell-moments-do-supply-a-positive-integral-higher-degree-repair):
+exact moments through degree4k of any nonempty subset of the norm-k
+shell construct an integral positive Gram making its feature vectors
+units. Ordinary unit-vector readout and exact original checks then
+find a shell word in QP work for polylogarithmic k. A QP moment bank
+containing one such subset would suffice; acquiring that bank is still
+open. The same note confines the degree-two obstruction to its fixed
+map on a full ordinary orthogonal signed frame, and gives the free
+unimodular binary word's Pauli frame. It
+does not extend that obstruction to higher mixed features.
 
 The [rank-three commutator](QUARTIC_RANK_THREE_COMMUTATOR_ORDER.md)
 now acquires an actual adjoint-stable quadratic order for every
