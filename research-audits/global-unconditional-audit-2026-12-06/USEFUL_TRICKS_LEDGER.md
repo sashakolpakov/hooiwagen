@@ -13,6 +13,30 @@ although the original minimum is one. This positive image theorem is
 the spectral version of the existing whole-I transfer, not a new
 CM-order optimizer.
 
+Process literal extended-base allocation classes with
+[relative class readout](RELATIVE_ALLOCATION_CLASS_READOUT.md).
+For J0=I_S B0, its relative norm class x is anti-invariant. Deterministic
+reduced ideal powering with 4e=-1 modulo the odd h_minus supplies a
+unitary C0 of class -x/2. One prescribed-generator test on J0 C0 S
+then acquires every possible phase K-line in that allocation class.
+Intersect each with ORIGINAL I and list its complete unary profile-six
+shell before enforcing outside pins. This handles nonprincipal inputs
+and all shared unramified value-unit conductor orientations together.
+
+Use the [ramified squareclass decoder](RAMIFIED_ALLOCATION_SQUARECLASS_READOUT.md)
+for exchanged ramified prime pairs. Correct R_i=P_i/P_i^dagger by a
+unitary base ideal so U_i^2=(a_i)S, with a_i in K and distinguished odd
+valuation parity. A generator g0 of F0^2 with norm w^2 reduces every
+mask to whether epsilon*g0*product(a_i^b_i) is an E-square. The identity
+(a+c)^2=(Tr(a)+2c)a, c^2=N(a), reduces this to two K-square tests;
+known prime parities determine at most one mask for each. Complete
+original-line shells handle all even exponent changes and restore pins.
+This gives polynomial fixed-CENTRAL-value gamma=3 readout after the
+charged arithmetic acquisition, with only the exceptional 2/3 baseline
+choices enumerated. The split positive integer gamma pairs of trace six
+also have polynomial readout. Noncentral algebraic values and arbitrary
+numerical minima remain outside these conclusions.
+
 Use the [rank-three spin commutator](QUARTIC_RANK_THREE_COMMUTATOR_ORDER.md)
 on the ACTUAL quotient-dual rank-two bank C. Its slope satisfies
 delta(C)^2=delta(S)^3/96. In ordinary dual coefficients form the natural
@@ -277,6 +301,8 @@ allocations even under D^324<2^n, and their maximal extensions remain
 distinct. Its negative canonical graph has a fast exclusion; the
 positive projective variant has a known word. The count only rejects
 the inference from sparse norm to a QP raw list, not compressed search.
+The new central-value processors above now process this example's
+conductor orientations jointly in polynomial time.
 Fixed-profile readout does not remove the numerical-minimum dependence
 of the [bounded-minimum reduction](../../BOUNDED_MINIMUM_FREE_EVEN_DECISION.md).
 

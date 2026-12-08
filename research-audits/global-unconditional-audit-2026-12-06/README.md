@@ -20,6 +20,25 @@ This is the spectral form of the
 The true dyadic scalar extension separately has
 q'(a+xi b)=q(a)+q(b), so its minimum decodes through one occupied block.
 
+There is now a complete polynomial test for the fixed CENTRAL value
+beta*z*z^dagger=3 on any acquired compatible quadratic CM order,
+including split algebras, nonprincipal ideals and arbitrary conductor.
+The [relative-allocation processor](RELATIVE_ALLOCATION_CLASS_READOUT.md)
+uses the norm of a baseline ideal and deterministic dyadic class
+correction to acquire complete ORIGINAL K-line shells for all extended
+unitary-base-ideal changes at once. The
+[ramified squareclass processor](RAMIFIED_ALLOCATION_SQUARECLASS_READOUT.md)
+handles the remaining ramified choices by a squared-ideal generator
+test and at most two valuation-forced masks per phase. Only polynomially
+many exceptional allocations over two and three remain for gamma=3.
+Factoring and presentation acquisition are charged; subsequent readout
+has a fixed polynomial original-bit cost. The split algebra also admits
+a complete polynomial test for all five positive INTEGER component
+values (g1,g2) with g1+g2=6. These results require neither small D nor
+principal endpoint ideals. They do not cover every noncentral algebraic
+value of trace six or turn a profile-six word into a minimum without a
+separate lower bound. The global theorem remains open.
+
 The [rank-three commutator](QUARTIC_RANK_THREE_COMMUTATOR_ORDER.md)
 now acquires an actual adjoint-stable quadratic order for every
 projective unimodular binary input whose first canonical quartic piece
@@ -220,9 +239,11 @@ shows why a constant scalar norm does not make the raw list small:
 one value with norm nine has exp(Omega(n/log n)) distinct allocations,
 also after maximal extension. The canonical free graph is an easy
 negative query; a positive projective variant has explicitly planted
-words. This is no lower bound against compressed selection or exact SVP.
-The complete readout is subexponential, not quasipolynomial. Constant
-profile six remains stronger than arbitrary energy six, and
+words. The new central-value processors handle these conductor choices
+jointly in polynomial time; the raw count remains correct. It is no
+lower bound against compressed selection or exact SVP. Under D^324<2^n,
+the general all-value readout remains subexponential, not quasipolynomial.
+Constant profile six remains stronger than arbitrary energy six, and
 [height compression](../../MARKED_SVP_HEIGHT_COMPRESSION.md) does not
 turn an arbitrary numerical minimum into a fixed cap. Failed exclusion
 gates still decline.

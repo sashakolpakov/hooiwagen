@@ -14,6 +14,16 @@ auditor completed full saved-text reviews of this publication copy with
 PASS. No mathematical program, verifier, experiment, build, import or
 replay was executed.
 
+Subsequent [relative-allocation class readout](RELATIVE_ALLOCATION_CLASS_READOUT.md)
+processes the shared unramified value-unit orientations jointly, using
+the complete ORIGINAL K-line shells. The
+[ramified squareclass companion](RAMIFIED_ALLOCATION_SQUARECLASS_READOUT.md)
+adds all exchanged ramified choices and proves a complete polynomial
+central-value gamma=3 test after charged arithmetic acquisition. These
+later selectors do not require principal coordinate axes; they do not
+extend this note's energy-ball conclusion to all inputs or cover every
+noncentral algebraic value of trace six.
+
 ## 1. Exact setup and direct priors
 
 Let n>=4 be dyadic, K=Q(zeta_(2n)), R=O_K, and E/K a quadratic etale

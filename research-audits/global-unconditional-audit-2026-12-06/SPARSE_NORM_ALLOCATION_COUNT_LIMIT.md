@@ -161,6 +161,15 @@ different nonzero valuations at the chosen base primes. That readout
 therefore retains a subexponential raw-list bound, while either example
 here has a much cheaper direct repair.
 
+The subsequent [relative-allocation selector](RELATIVE_ALLOCATION_CLASS_READOUT.md)
+processes this example's shared conductor orientations in one scalar
+ideal class, and the [ramified companion](RAMIFIED_ALLOCATION_SQUARECLASS_READOUT.md)
+gives complete polynomial readout for the central value gamma=3 over
+any acquired compatible quadratic order. Thus the raw allocations
+counted here remain distinct, but no longer need to be visited one by
+one for this value. The count is not an obstruction to these selectors
+or to a future treatment of noncentral values.
+
 Final publication saved-text review record: author/proof auditor, root,
 Socratic peer and as-of auditor all returned PASS. The full construction,
 source credit, publication links and final scope were reviewed.

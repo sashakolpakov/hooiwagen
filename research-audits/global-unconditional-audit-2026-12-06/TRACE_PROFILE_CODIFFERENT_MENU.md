@@ -27,12 +27,27 @@ membership. The deterministic HNF fallback below remains available;
 the improved route charges quantum factorization. Neither bound is
 quasipolynomial, and both start from the acquired exact presentation.
 
+For the fixed CENTRAL value \(\gamma=3\), the later
+[relative-allocation](RELATIVE_ALLOCATION_CLASS_READOUT.md) and
+[ramified squareclass](RAMIFIED_ALLOCATION_SQUARECLASS_READOUT.md)
+processors improve realization to polynomial time after charged
+arithmetic acquisition, without a small-discriminant or freeness
+assumption. They process extended unitary-base-ideal changes and
+ramified parity masks jointly, list complete original K-line shells,
+and restore all pinned valuations. Only polynomially many exceptional
+baselines over two and three remain. In the split algebra the same
+scope includes all positive INTEGER component pairs summing to six.
+Under \(D^{324}<2^n\), general noncentral algebraic values still retain
+the complete subexponential fallback above; a central-value test alone does not
+decide the full trace-six slice.
+
 The later [conductor constraints](CONDUCTOR_ALLOCATION_AND_AXIS_READOUT.md)
 couple maximal-prime allocations above one discriminant base prime.
 For integral values, an odd conjugation-fixed base prime outside the
 profile gives a direct NO filter; small unitary denominators also give
 uniqueness after outside-support choices are fixed. These constraints
-do not acquire the remaining successful orientation.
+alone do not acquire the remaining successful orientation; the later
+processors just cited supply joint selection in their stated classes.
 
 That note's separate split-axis branch verifies a norm factor
 \(P\bar P=\mathfrak f\) of the actual conductor and two unitary
@@ -400,6 +415,12 @@ choices. The [constant-norm construction](SPARSE_NORM_ALLOCATION_COUNT_LIMIT.md)
 has \(\exp(\Omega(n/\log n))\) distinct raw allocations even at one
 norm-nine value; it does not give a lower bound against compressed
 selection.
+
+That central value is now handled by the two later class processors
+linked above, despite its large raw list. Their complete-line readout
+retains the original ideal rather than accepting maximal-order words.
+This improvement does not bound the remaining unramified classes for
+an arbitrary noncentral algebraic value.
 
 ## A factoring-free full cost for the ideal step
 

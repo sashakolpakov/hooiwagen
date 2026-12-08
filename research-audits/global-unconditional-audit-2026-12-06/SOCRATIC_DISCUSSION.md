@@ -1,5 +1,48 @@
 # Socratic audit record, 6 December 2026
 
+## 8 December: entire allocation classes and ramified square classes
+
+**Root:** Can the shared conductor orientations be selected without
+enumerating them or treating a uniqueness statement as an oracle?
+
+**All reviewers:** Yes. The norm of a baseline maximal ideal gives an
+anti-invariant class in the dyadic base. Deterministic class correction
+and one prescribed-generator test acquire all possible phase K-lines
+for every extended unitary-base-ideal change. Complete unary profile-six
+shells on the ORIGINAL line intersections allow exact outside-pin
+filtering. All shared unramified value-unit conductor orientations are
+processed at once, including nonprincipal original ideals.
+[Exact class correction and full-line readout](RELATIVE_ALLOCATION_CLASS_READOUT.md)
+
+**Root:** What about the ramified choices that are not base extensions?
+
+**All reviewers:** After a base correction each has a principal square
+U_i^2=(a_i)S, with a distinguished odd valuation at its own base-prime
+pair. One squared-ideal generator test and a quadratic trace/norm
+identity reduce each phase to two K-square conditions. Those parities
+force at most one mask per condition. Exact square tests, original-line
+shells and cofactor filters recover every successful word. Even changes
+of a ramified exponent extend from K, so the same decoder handles the
+whole exponent range, not merely full-or-zero orientations.
+[Squared ideals, complete masks and costs](RAMIFIED_ALLOCATION_SQUARECLASS_READOUT.md)
+
+**Results auditor:** Together these give COMPLETE polynomial decision
+and original-word search for beta*z*z^dagger=3 on an acquired compatible
+quadratic CM order. Only polynomially many exceptional baselines over
+two and three remain. Factoring is charged quantum work; all subsequent
+tests have fixed polynomial written-bit cost. There is no small-D,
+free-module or principal-lane premise. On a split algebra all positive
+integer component pairs summing to six are also covered. The raw
+norm-nine allocation examples still contain many distinct ideals, but
+their conductor choices are now processed jointly.
+
+**All reviewers:** This does not prove that a useful acquired pair
+balances an unknown profile-six word, cover every noncentral algebraic
+gamma, or solve arbitrary numerical minima. Exact projected-image
+descent remains valid, with Gram G/2 and trace inverse; optimizing the
+whole image remains the global obligation. No new tensor coverage or
+relaxed-history theorem is asserted.
+
 ## 8 December: conductor constraints and a complete acquired energy ball
 
 **Root:** Can the actual order constrain allocation choices without

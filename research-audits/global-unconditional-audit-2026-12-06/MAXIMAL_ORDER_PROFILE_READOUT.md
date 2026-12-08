@@ -15,6 +15,16 @@ after acquiring the exact quadratic-order presentation. Its factoring
 stage is quantum; prescribed-generator calls and original membership
 checks are deterministic. This is not an all-input exact-SVP theorem.
 
+Subsequent [relative-allocation class readout](RELATIVE_ALLOCATION_CLASS_READOUT.md)
+and [ramified squareclass readout](RAMIFIED_ALLOCATION_SQUARECLASS_READOUT.md)
+avoid this raw list for the central value gamma=3: they give complete
+polynomial original-word decision/search on any acquired compatible
+quadratic order, with arbitrary conductor and nonprincipal I. The split
+case also covers all positive INTEGER component values of trace six.
+They preserve the maximal-order completion and ORIGINAL-I filters here.
+Under D^324<2^n the general all-value fallback remains subexponential; neither
+result supplies uniform exact optimization of the original image.
+
 ## 1. Input and direct antecedents
 
 Let n>=4 be dyadic, K=Q(zeta_(2n)), and R=O_K. The acquired exact
@@ -265,6 +275,12 @@ graph has a polynomial exclusion; its positive projective variant has
 an obvious planted word. Neither gives a lower bound against a
 compressed selector. A QP method must avoid the remaining raw list,
 not merely replace actual-order ideals by maximal ones.
+
+The later class processors linked in the opening now perform such a
+joint readout for gamma=3, including this count example. They use exact
+dyadic class corrections, squared ideals and complete original K-line
+shells, rather than an unpriced equality or class-relation oracle. The
+raw-list bound above remains valid for the older general-value method.
 
 Final publication saved-text review record: author, root, proof auditor
 and as-of auditor all returned PASS. The complete proof, phase
