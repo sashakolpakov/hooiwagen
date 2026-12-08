@@ -1,5 +1,94 @@
 # Socratic audit record, 6 December 2026
 
+## 8 December: positive tensor readout, both orthogonal spaces, and phase powers
+
+**Root:** Can a nonsquare short tensor still give an original word without
+first isolating a pure-square orbit span?
+
+**Socratic peer:** The prior ordinary support theorem already acquires an
+anchor. For nonzero symmetric integral F with HS<=C, its saturated ordinary
+range S has dimension s<=C^2, and determinant bounds give mu(S)<=C sqrt(s).
+Exact support SVP therefore supplies an original anchor of energy at most
+C^2. This is not a new rank or weak-word theorem.
+
+**Root:** In unary rank that anchor suffices for complete recovery. If
+q(a)<=C^2 and q(x)<=B, then alpha x bar(a) is integral with mean absolute
+value at most C sqrt(B). The existing Fourier bank and division recover
+the entire original ball. Every valid below-cap tensor works, without
+purity, exact minimization or a prescribed tensor residue.
+
+**Results auditor:** The composed bound is
+2^O((1+B C^2)log^2(2n)) poly(written input, tensor and cap bits), including
+support acquisition and rejected Fourier proposals. For all ordinary
+lattices, there is a sharper low-cap conclusion: if HS^2<=43, the support
+has rank at most 43 and is E-type by Kitaoka. Hence mu(S)<=HS, and exact
+fixed-dimensional SVP returns an original word through that cap. It need
+not have the originally requested residue. Neither operation supplies F.
+[Positive ordinary tensor readout](ORDINARY_HS_TENSOR_READOUT.md)
+
+**Socratic peer:** One can acquire a full short frame as well. The tensor
+map FG injects the ordinary dual support into the original support.
+Banaszczyk transference and exact dual SIVP produce s independent images
+of energy at most C^2 s^2<=C^6. Selecting t field-independent anchors
+spanning W=K im(F) gives t integral Hermitian readings, each of Fourier
+budget C^3 sqrt(B).
+
+**Proof auditor:** Complete reading enumeration and original inversion
+list the whole cap-B ball in L intersect W, with specified-residue checks,
+in 2^O((C^2+t B C^6)log^2(2n)) poly(written input, proposal and cap bits).
+This applies to projective modules in arbitrary ring rank. If W is the
+whole ambient space it recovers the whole original ball. Otherwise it
+prices the range's ball, without asserting that a target lies there.
+
+**Root:** Does arbitrary shortness preserve the requested cap in the
+whole orbit range at larger thresholds?
+
+**Socratic peer:** No. A FREE rank-53 family has mu=30, min(pi L)=60 and
+target-class minimum B=44. A supplied PSD tensor has HS^2=1872<44^2,
+but the target-class minimum in its entire orbit range is 120. A second,
+existential fixed-rank construction has no original global minimum in
+that range at all. Exact HS optimality of these tensors is unproved.
+
+**Proof auditor:** Their complementary metric-operator kernels recover
+the original solutions. In the explicit family the rational projector
+has a dyadic denominator, but exact intersection gives the original
+unary lattice R(w+2e) directly. Enumerating all glue classes is unnecessary
+there. The kernel is that of FG, not the bare coordinate matrix F.
+[Range failure and successful kernel recovery](PRIMITIVE_HS_ORBIT_RANGE_AND_KERNEL.md)
+
+**Results auditor:** For a general proposed tensor, the Gram-square orbit
+sum S=sum_j F_j G F_j is positive semidefinite, integral and scalar-invariant.
+A=S G retains exactly the entire orbit range and its orthogonal kernel;
+its integral field trace has average HS^2. This acquires bounded-profile
+operator data at fixed cap. For a single F, its nonzero characteristic
+factor also bounds the support projector denominator and original gluing.
+The scalar-invariant orbit sum can have much greater ordinary rank;
+minimum-bearing components and affine kernel optimization still need work.
+
+**Root:** Can recursive correction ideals reduce that missing acquisition?
+
+**Proof auditor:** An original x always gives t_x=alpha bar(x)^2 in
+D=bar(I)/I, with A_K(t_x)=q(x) and q_D(t_x)=av(h_x^2). The positive-profile
+bank computes the needed moment bound; any acquired correction within it
+completes the original ball. This is a reduction to selfdual unary point
+acquisition of the same degree, not its solution.
+
+**Root:** What precisely happens on repeating the phase quotient?
+
+**Proof auditor:** D_j=D^((-2)^j). Oddness of the dyadic class group and
+the real-unit normalization show that every subfield recognition test
+has exactly the same answer at every j. Thus e(D_j)=e(D). In a fixed chart,
+the index is H(D)^(2^j), and the displayed word witnesses have moments
+av(h_x^(2^(j+1))). Neither field degree nor these charged quantities give
+a descent proof. A better chart or a different tensor operation remains
+possible, but needs its own acquisition and cost theorem.
+[Correction reduction and exact power invariance](PHASE_CORRECTOR_REDUCTION_AND_POWER_INVARIANCE.md)
+
+**Agreed status:** These are analytic readout and accounting results.
+They neither supply a uniform short-tensor proposal rule nor establish
+the unrestricted quasipolynomial minimum bound. No mathematical program,
+experiment, verifier, build or replay was run in this continuation.
+
 ## 8 December: an acquired phase correction from a small auxiliary field
 
 **Root:** Can the mixed-product approach supply original words, rather

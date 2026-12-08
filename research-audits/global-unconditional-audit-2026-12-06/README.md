@@ -5,6 +5,58 @@ promised-family algorithms and new equivalent oracle problems do not count as
 completion. This audit checks that boundary, tests proposed approaches and
 improves a concrete implementation without claiming a general solver.
 
+The [ordinary HS tensor readout](ORDINARY_HS_TENSOR_READOUT.md) gives a
+positive alternative to demanding tensor purity. From ANY supplied nonzero
+ordinary symmetric integral tensor F with HS_G(F)<=C, acquire an original
+anchor of energy at most C^2 in ordinary dimension at most C^2. For an
+integral UNARY input, the existing linear Fourier reading then lists the
+COMPLETE NONZERO original ball through B in
+2^O((1+B C^2)log^2(2n)) poly(written input, proposal and cap bits).
+For C=B the exponent uses B^3. Neither exact tensor minimization nor a
+specified diagonal residue is needed for this readout. At HS squared cost
+at most 43, Kitaoka's E-type theorem strengthens support recovery to an
+original word of energy at most HS, in polynomial written time, at every
+ordinary lattice rank. That last word need not have a requested residue.
+These are compositions of existing support, E-type and Fourier results;
+they do not acquire the short tensor.
+
+There is also complete range processing in arbitrary ring rank. Exact
+SIVP on the ordinary dual support, followed by the integral tensor map,
+acquires a frame of ORIGINAL vectors of energy at most C^6. Select t
+field-independent anchors spanning W=K im(F). Their integral Hermitian
+readings list the COMPLETE original ball restricted to W, including any
+specified residue, in
+2^O((C^2+t B C^6)log^2(2n)) poly(written input, proposal and cap bits).
+If W is the entire ambient field space, a directly checkable condition,
+this is the whole original ball. For proper W, processing its ball is
+priced; covering an original target remains a separate obligation.
+
+The same note acquires the positive-semidefinite integral R-linear operator
+sum_j F_j G F_j G from a tensor's scalar orbit, retaining its entire
+range and orthogonal kernel. Its field trace has average HS_G(F)^2.
+For a SINGLE tensor, its characteristic polynomial also bounds the
+projector denominator and original support/kernel gluing by a function
+of C alone. Such a bound does not automatically survive passage to the
+entire orbit, or solve the remaining large-dimensional affine kernel.
+The [range and kernel control](PRIMITIVE_HS_ORBIT_RANGE_AND_KERNEL.md)
+shows why both spaces matter: a fixed-rank positive query has a below-cap
+PSD tensor whose entire orbit range misses its requested class through
+the cap, while its kernel recovers that class minimum. A larger fixed-rank
+existence variant loses every global minimum in the orbit range.
+These supplied tensors are not proved exact HS minimizers.
+
+The [phase-correction reduction](PHASE_CORRECTOR_REDUCTION_AND_POWER_INVARIANCE.md)
+proves that every original unary word x supplies an existential correction
+t_x=alpha bar(x)^2 in D=bar(I)/I with A_K(t_x)=q(x). Computed positive-profile
+moments price full-ball recovery from any acquired bounded correction.
+At fixed B this reduces arbitrary integral unary positives to bounded
+coefficient-metric selfdual positives. Repeated phase quotients give
+D_j=D^((-2)^j), and EVERY recognized subfield test is invariant:
+e(D_j)=e(D). The fixed-chart index instead becomes H(D)^(2^j), and the
+special witnesses acquire higher profile moments. Thus this recursion
+alone supplies no smaller descent field or bounded acquisition cost.
+The unrestricted quasipolynomial minimum theorem remains unproved.
+
 The [half-layer minimum reduction](PRIMITIVE_HALF_LAYER_MINIMUM_REDUCTION.md)
 strengthens the outer reduction for arbitrary integral positive marked
 inputs of fixed ring rank, including nonfree modules. The ideal identity

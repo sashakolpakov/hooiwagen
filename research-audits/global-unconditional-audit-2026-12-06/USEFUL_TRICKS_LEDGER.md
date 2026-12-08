@@ -1,5 +1,55 @@
 # Useful constructions to preserve across continuations
 
+Use [ordinary HS tensor readout](ORDINARY_HS_TENSOR_READOUT.md) before
+rejecting a nonsquare proposal. For a nonzero symmetric integral F with
+HS<=C, its saturated support has dimension at most C^2; the existing
+determinant/Hermite argument and exact support SVP acquire an original
+anchor of energy at most C^2. On an integral UNARY input, the reading
+alpha x bar(a) then has Fourier budget C sqrt(B) for the entire original
+ball through B. This gives complete nonzero-ball recovery in
+2^O((1+B C^2)log^2(2n)) poly(written input, proposal and cap bits), with
+no purity or exact-HS-minimum promise. At HS squared cost at most 43,
+Kitaoka's E-type theorem instead gives an original support word of energy
+at most HS in polynomial written time for any ordinary integral lattice.
+That sharper support word is not promised to have a specified residue.
+Both constructions still need a supplied short tensor.
+
+For complete processing of the tensor's field span, use its map
+FG:T_1^# -> T_1 on the saturated ordinary support. Banaszczyk transference
+and exact dual SIVP acquire an original frame of energy at most C^6.
+Select t K-independent anchors spanning W=K im(F), and enumerate their
+Hermitian readings at budget C^3 sqrt(B). Exact inversion and original
+membership, energy and residue checks list the COMPLETE cap-B ball in W
+in 2^O((C^2+t B C^6)log^2(2n)) poly(written input, proposal and cap bits).
+This works in arbitrary projective ring rank. Whole-space coverage is
+checkable; a proper W is not automatically minimum-bearing.
+
+Keep BOTH spaces in [orbit range and kernel recovery](PRIMITIVE_HS_ORBIT_RANGE_AND_KERNEL.md).
+A positive rank-53 query at B=44 has a PSD tensor of HS squared cost 1872
+whose orbit-range class minimum is 120. Its orthogonal kernel nevertheless
+recovers the class minimum 44. An existential larger fixed-rank variant
+even loses all global minima in the range. Neither tensor is proved an
+exact HS minimizer. Use the metric operator FG and the ORIGINAL lattice
+intersection; bare ker(F) is not its orthogonal kernel.
+For any tensor proposal, sum_j F_j G F_j G is an acquired positive-semidefinite
+integral R-linear endomorphism retaining the whole orbit range and its orthogonal
+kernel. Its field trace has average HS^2. A single-F characteristic
+polynomial also bounds projector denominators and original gluing by
+the numerical HS cap. Do not transfer that ordinary-rank bound to the
+entire orbit or treat an acquired large affine kernel as already solved.
+
+Preserve the [existential phase correction and power accounting](PHASE_CORRECTOR_REDUCTION_AND_POWER_INVARIANCE.md).
+Every original unary x gives t_x=alpha bar(x)^2 in D=bar(I)/I with
+A_K(t_x)=q(x) and q_D(t_x)=av(h_x^2). Compute the complete positive-profile
+bank and its actual maxima T_B= max av(h^2), L_B=max coefficient-l1(h).
+Any correction with q_D(t)<=C gives original Fourier budget sqrt(C T_B);
+mean-absolute bound C instead gives L_B C, not automatically B C.
+Fixed-cap original positives thus reduce to selfdual unary positives,
+but correction acquisition remains required. Repeated D->bar(D)/D
+preserves every subfield test, while fixed-chart indices and the special
+witness moments grow as the explicitly charged powers. A reduced-height
+presentation or a class doubling is not a new small-energy guarantee.
+
 Use the [half-period ideal identity](PRIMITIVE_HALF_LAYER_MINIMUM_REDUCTION.md)
 pi^(n/2)R=(1-i)R to restrict the primitive-coset minimum reduction to
 n/2 layers. It applies to integral positive marked modules of fixed
