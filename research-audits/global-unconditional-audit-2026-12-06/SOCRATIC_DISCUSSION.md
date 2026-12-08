@@ -1,5 +1,73 @@
 # Socratic audit record, 6 December 2026
 
+## 8 December: an acquired phase correction from a small auxiliary field
+
+**Root:** Can the mixed-product approach supply original words, rather
+than only price the processing of a hypothetical reading?
+
+**Proof auditor:** For a recognized unary family, yes. Apply the existing
+hidden-subfield algorithm to D=bar(I)/I with its selfdual coefficient
+metric. At recognized degree e, the acquired ramified remainder is zero.
+Exact lower-dimensional SVP gives t in D whose profile lies in the
+lower field, with |rho(t)|<=e at every embedding. Therefore t alpha x^2
+is integral and has mean-absolute budget eB for every original q(x)<=B
+word, even when the original integral metric does not descend.
+
+**Results auditor:** The established nonunit Fourier-square routine now
+lists the COMPLETE NONZERO original unary ball in
+2^O((1+e^2 B^2)log^2(2n)) poly(written input and cap bits). Every failed
+recognition, prefix, root and original check is charged. A passing
+proper-subgroup mixed phase test with d real cycles supplies recognition
+at degree at most 4d. No bounded scalar denominator is assumed.
+[Acquired small-field phase correction](PHASE_QUOTIENT_SMALL_SUBFIELD_SUPPLIER.md)
+
+**Socratic peer:** The full-generator phase criterion still equals the
+older unitary-square criterion. The order-17 proper-subgroup example
+separates those tests, but earlier weight-three and nonunit square
+corrections already handle it. The new statement is the uniform e,B
+construction and bound, not a demonstrated input outside every prior
+algorithm.
+
+**Root:** What remains useful in arbitrary ring rank?
+
+**Proof auditor:** For n>=4, a SUPPLIED full mixed-product matrix for a real
+generator gives a rational subspace of dimension at most four; exact
+affine CVP there solves the original specified nonzero residue at
+arbitrary binary B in polynomial written time. Some generator product
+has squared tensor energy at most B^2 by averaging. These facts do not
+acquire the matrix. Some bounded-minimum inputs have e_D=n, although
+the prior finite-index method handles that control family. Uniform small
+auxiliary degree and an affordable numerical cap remain unavailable;
+the global minimum goal is incomplete.
+[Full mixed-tag recovery and the phase-test collapse](MIXED_GALOIS_FULL_TAG_READOUT.md)
+
+## 8 December: exact Euclidean matrix minima and richer tensor readout
+
+**Root:** Could exact Hilbert--Schmidt minimization in the acquired parity
+class supply the signed square required by the narrower primitive call?
+
+**Results auditor:** It need not. For every dyadic n>=2 there is a FREE
+marked input of ring rank 48 with mu>=311, min(pi L)>=622 and target-class
+minimum 448. An integral PSD nonsquare has HS squared cost 195648<448^2,
+so every exact HS minimizer is nonsquare. The construction uses a
+published extremal rank-48 lattice; no instance or minimum was rerun.
+It does not settle the rank-one or rank-two questions, or change the
+nuclear and PSD-trace capture theorems.
+
+**Proof auditor:** Nonzero primitive diagonal parity forces every rational
+cyclic constituent and an orbit span of dimension n. That fact alone
+does not supply the pure-square span required by the earlier decoder:
+this example's orbit span contains no nonzero pure square.
+
+**Socratic peer:** The nonsquare still carries useful original structure.
+Its cyclic translates F_j yield integral orthogonal projectors
+F_j(sum F_j)^(-1), splitting the original lattice into ordinary rank-48 blocks.
+Fixed-dimensional optimization solves the original minimum and present
+affine cap query. Thus a short tensor need not itself be a square to be
+useful. A general algebra/decomposition readout would still need priced
+projectors and control of the original lattice's gluing.
+[Exact HS counterexample and original block readout](PRIMITIVE_HILBERT_SCHMIDT_COUNTEREXAMPLE.md)
+
 ## 8 December: a completely acquired canonical-line cap and integral probes
 
 **Root:** Is acquiring a short canonical quartic-line word itself an

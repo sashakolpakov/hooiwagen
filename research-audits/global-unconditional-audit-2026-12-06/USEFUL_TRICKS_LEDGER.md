@@ -38,6 +38,46 @@ certificates, but must charge all unpromised calls and rejected proposals.
 Height compression retains the fixed original-bit exponent. The integral
 point supplier itself remains open.
 
+Use the [selfdual phase quotient](PHASE_QUOTIENT_SMALL_SUBFIELD_SUPPLIER.md)
+D=bar(I)/I of an integral positive unary input, independently of its
+metric alpha. Run the existing hidden-subfield recognizer on (D,1).
+At a recognized degree e, selfduality forces the acquired ramified
+remainder to vanish. Exact lower-dimensional SVP supplies t in D with
+profile in that field and |rho(t)|<=e. Then t alpha I^2 subset R, so
+the existing nonunit Fourier-square correction at budget eB lists the
+complete original nonzero ball. The cost is
+2^O((1+e^2 B^2)log^2(2n)) poly(written input and cap bits), with all
+recognition failures, prefixes, roots and original tests charged.
+No original metric descent or small scalar denominator is assumed.
+Keep uniform small-e existence and numerical B separate from this QP
+recognized-family algorithm.
+
+For n>=4 and [supplied full mixed products](MIXED_GALOIS_FULL_TAG_READOUT.md),
+use a nonzero diagonal pivot to recover an original rational subspace
+of dimension at most four for a real generator. Exact original affine
+CVP has polynomial cost in the tag/input bits and log B. A subgroup
+phase test with d real cycles supplies the preceding recognition at
+degree at most 4d.
+Full-generator phase recognition collapses exactly to the prior unitary
+square criterion; the order-17 proper-subgroup example also has older
+weight-three and nonunit square corrections. Averaging and this readout
+do not acquire full matrices in arbitrary ring rank.
+
+Retain the distinction between nuclear capture and
+[exact Hilbert--Schmidt minimization](PRIMITIVE_HILBERT_SCHMIDT_COUNTEREXAMPLE.md).
+An all-dyadic FREE family of ring rank 48 has target-class minimum 448,
+mu>=311 and min(pi L)>=622, but an integral PSD nonsquare with HS
+squared cost 195648<448^2. Thus every exact HS minimizer is nonsquare;
+signed-square-only acceptance fails even under the narrower promise.
+Primitive diagonal parity nevertheless forces cyclic minimal polynomial
+X^n-1 and orbit dimension n. This is insufficient for the prior supplied
+pure-square-span decoder. In the example, F_j(sum F_j)^(-1) instead gives
+integral orthogonal original coefficient projectors, so ordinary
+dimension-48 solves recover original minima and the specified cap class.
+Use this concrete structural readout without inferring a general bound
+on projector denominators or lattice gluing. Ring ranks one and two
+remain separate questions.
+
 Acquire [complete fixed-cap order trace balls](CM_ORDER_TRACE_BALL_ACQUISITION.md)
 in any involution-stable order of an etale CM algebra over the dyadic
 base. A nonzero component costs its relative degree, leaving total

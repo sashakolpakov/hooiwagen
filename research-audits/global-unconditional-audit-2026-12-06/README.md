@@ -41,6 +41,46 @@ needed: it need not certify absence on empty inputs. All failures and
 amplification remain charged. Neither a supplier for this symmetric
 convex body nor the global QP minimum algorithm has been constructed.
 
+For an integral positive UNARY input (I,alpha), the
+[phase-quotient supplier](PHASE_QUOTIENT_SMALL_SUBFIELD_SUPPLIER.md)
+applies the existing hidden-subfield recognizer to the auxiliary selfdual
+ideal D=bar(I)/I. If it recognizes a field of degree e, its acquired
+lower model has no residual dyadic twist. Exact e-dimensional SVP gives
+t in D with |rho(t)|<=e at every embedding. Hence t alpha x^2 is integral
+and has Fourier budget eB for every original q(x)<=B word. The prior
+square recovery now lists the COMPLETE NONZERO original ball in
+2^O((1+e^2 B^2)log^2(2n)) poly(written input and cap bits), including
+all failed roots and original checks. The original metric need not
+descend. This is QP for polylogarithmic e,B. Actual bounded-minimum
+inputs can have e_D=n; the parameter supplies no uniform coverage.
+
+For n>=4, the [full mixed-tag readout](MIXED_GALOIS_FULL_TAG_READOUT.md)
+works in arbitrary original projective ring rank: a supplied full product
+matrix for a real Galois generator gives a rational subspace of dimension
+at most four, where exact affine CVP solves the specified nonzero
+residue query in polynomial written time, even at arbitrary binary B.
+Averaging guarantees some such matrix has squared tensor energy at most
+B^2. A passing proper-subgroup phase test supplies the preceding
+quotient recognition at degree at most 4d, where d is its number of real
+cycles. The full-generator phase test itself equals the older unitary
+square test. The known order-17 separation from that test overlaps other
+prior algorithms; no new passing-input separation from the entire prior
+portfolio or global minimum solver is asserted.
+
+The [exact Hilbert--Schmidt control](PRIMITIVE_HILBERT_SCHMIDT_COUNTEREXAMPLE.md)
+shows that replacing nuclear cost by the natural Euclidean matrix norm
+does not preserve signed-square capture. For every dyadic n>=2, a FREE
+marked input of ring rank 48 has a positive target class of minimum 448,
+mu>=311 and min(pi L)>=622, while an integral PSD nonsquare in that class
+has HS squared cost 195648<448^2. Every exact HS minimizer is therefore
+nonsquare, even in the narrower positive band. This does not settle ring
+ranks one or two. Nonzero primitive parity forces the full n-dimensional
+cyclic orbit span, but that alone does not make it a pure-square span.
+The displayed nonsquare instead exposes integral orthogonal ordinary rank-48
+coefficient blocks, which price original optimization for this example.
+Richer tensor-algebra readout remains a positive direction; no general
+projector-denominator or gluing bound is supplied.
+
 There are two newly priced operations on acquired CM orders. The
 [trace-ball algorithm](CM_ORDER_TRACE_BALL_ACQUISITION.md) lists EVERY
 order element at each fixed cap B, even when the relative rank r varies.
