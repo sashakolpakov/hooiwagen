@@ -1,5 +1,73 @@
 # Socratic audit record, 6 December 2026
 
+## 8 December: acquired exclusions and cubic-order arithmetic
+
+**Root:** Could the canonical split counterfamily be modified to contain
+a profile-six word, defeating a short-certificate theorem even on a
+positive query?
+
+**Peer, independently checked:** Its two coordinates have the SAME
+denominator ideal. At every prime dividing P, the unit coupling
+y-ux in P forces their negative valuations to agree. Apply the existing
+strict scalar denominator theorem to each coordinate and add: a constant
+profile k coprime to P forces k log_2(NP)>n/2, hence
+D^(1/n)>2^(2/k). For k=6 this is incompatible with the entire sufficient
+canonical-plane regime D^(1/n)<2^(1/3). The previous tuple bound was valid
+but weaker. The apparent planting interval in this graph model is closed.
+[Coupled denominator proof](CANONICAL_ORDER_LINE_SHORTNESS_LIMIT.md#6-a-positive-constant-profile-query-needs-a-larger-discriminant)
+
+**Root:** Can we acquire the coefficient chart needed by that exclusion
+from an actual split order?
+
+**Peer and root, checked independently:** For proper conductor a=P^2
+coprime to six, the projected ideals I_i give weighted unitary ideals
+B_i=P I_i. Two prescribed norm-one generator tests either recover
+orthonormal coefficient axes or decline. On success, HNF solves and
+checks the exact graph gluing, without enumerating R/P^2. The integer
+comparison (NP)^12<=2^n certifies absence of an original profile-six word.
+Ideal square-root acquisition is charged by polynomial quantum
+factorization if it is not supplied already.
+
+**Results and proof auditors:** The failed branches must decline, and
+the proper-conductor gate is essential. In the small-conductor regime,
+a positive query therefore forces a nontrivial weighted unitary class.
+Here the dyadic positive-unit-square theorem makes that an ordinary
+nonprincipal ideal class. Even for free L the inverse endpoint classes
+can cancel without either being principal. This is the remaining class
+branch, not a proof that all positive queries admit the coefficient chart.
+[Input-derived exclusion test](CANONICAL_ORDER_LINE_SHORTNESS_LIMIT.md#an-acquired-split-order-exclusion-test)
+
+**Root:** Can the irreducible spectral cubic be constrained by its actual
+arithmetic, rather than by generic polynomial rigidity alone?
+
+**Results auditor, with independent checks:** The classical integral
+shift t=z2/3-2A glues by unit scaling and integral translation. Intrinsically
+6A mod3 gives kappa on B=C tensor (det L)^2. Congruence HNF acquires
+F1={a/3-2A_b : a mod3=kappa(b)}, and one product step gives the full
+locally monogenic order O3=F1+F1^2. Dagger preserves this order. It need
+not preserve the original square tensor lattice. Wood already supplies
+the general nonfree resolvent construction; the explicit acquisition and
+canonical metric bound are the composition here.
+
+**Root:** The nonzero cubic invariant also consumes discriminant budget.
+The real identity Delta+J_cl^2/27=32q^3 and geometric means give
+D3^(1/n)+J3^(2/n)/27<=32delta(C)^3 for its ACTUAL invariant ideal norm J3.
+
+**Peer, checked independently:** J_cl=-2z2^3 modulo nine. Normalize the
+projective coefficient line and source basis at both primes over three;
+norming then gives J3=+/-2^n modulo nine whenever prime to three. Thus
+J3 is at least four for n=2 mod6, and at least two for n=4 mod6.
+The normalization does not principalize either module globally.
+
+**Results and proof auditors:** Horie's theorem rules out a totally real
+cubic ramified only at two, including the S3 case after its quadratic
+resolvent. The small order discriminant excludes odd primes below seventeen.
+Together with the strengthened invariant bound this excludes the
+irreducible branch at n=4 and n=8. Higher degrees still allow odd
+ramification numerically. The original projected image keeps scalar
+order R, and exact optimization remains unpriced.
+[Acquired cubic order, congruence and ramification proof](CUBIC_RESOLVENT_ORDER_AND_RAMIFICATION.md)
+
 ## 8 December: the tower recovery question and the exact image
 
 **User:** Can a minimum over the quadratic extension recover an original

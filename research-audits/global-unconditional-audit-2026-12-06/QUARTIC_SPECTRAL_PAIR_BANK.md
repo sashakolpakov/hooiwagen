@@ -392,6 +392,16 @@ not restricted by this statement.
 
 ## 6. Written cost, prior operations and remaining scope
 
+The separate [cubic-order audit](CUBIC_RESOLVENT_ORDER_AND_RAMIFICATION.md)
+now acquires an adjoint-stable ABSTRACT order in the spectral cubic
+algebra by congruence HNF and one product step. Its relative discriminant
+root is at most 32/96^(3/5)-j_n^(2/n)/27, with j_n=4 for n=2 mod6
+and j_n=2 for n=4 mod6. The invariant norm congruence modulo nine,
+Horie's theorem and the odd-prime costs exclude the irreducible branch
+for n=4 and 8. They give no exclusion for arbitrary n. The cubic order
+need not act integrally on Gamma^2 L and does not alter the exact
+scalar-stabilizer result (14) for the original projected image.
+
 Starting from the priced canonical C, all new matrices have
 fixed size over fields of degree O(n). Exact Hilbert-90, the
 fixed-real-space equations, cubic factorization, eigenline

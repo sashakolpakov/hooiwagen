@@ -49,6 +49,20 @@ Neither case supplies a quasipolynomial exact optimizer. The earlier
 31/127 prime exclusions do not automatically apply to these larger
 rank-three and spectral-order bounds.
 
+The [cubic-order construction](CUBIC_RESOLVENT_ORDER_AND_RAMIFICATION.md)
+now gives an explicit adjoint-stable order in the spectral cubic algebra,
+including nonfree coefficient lines. A modulo-three congruence and one
+product/HNF step acquire it in polynomial written-bit cost. Its relative
+discriminant root is at most 32/96^(3/5)-j_n^(2/n)/27, where j_n is four
+for n=2 mod6 and two for n=4 mod6. The nonzero cubic-invariant ideal norm
+has residues +/-2^n modulo nine when prime to three, so it cannot be one.
+An irreducible totally real cubic must ramify at an odd prime; the order
+bound excludes all such primes below 17. This rules out the irreducible
+branch for n=4 and n=8, but not uniformly in n. The abstract cubic order
+does not act on the original projected image
+or remove that image's membership constraints. The general nonfree
+quartic/resolvent construction is classical; the note credits Wood.
+
 The [sextic canonical branch](SEXTIC_CANONICAL_ORTHOGONAL_PAIR.md)
 adds a further acquired pair whenever the first piece of Gamma^6 L
 has rank one or two. Its real middle-catalecticant determinant is a
@@ -93,9 +107,17 @@ This refutes a polylog-energy cap from small discriminant ALONE in the
 SPLIT branch. Its new denominator test proves that NO constant-profile-six
 word exists in this family. More generally, this coefficient graph with
 odd denominator ideal coprime to k can contain constant profile k only
-if D^(1/n)>2^(1/k). Thus the counterfamily does not refute a short-word
-theorem conditioned on a positive profile-six query. Nonsplit inputs,
-mixed-site positive queries and other tensor corrections remain open.
+if D^(1/n)>2^(2/k): the graph forces BOTH scalar coordinates to have the
+same denominator, so the scalar energy theorem applies twice. For profile
+six this excludes the entire sufficient canonical-plane regime
+D^(1/n)<2^(1/3), closing the apparent planting interval in that construction.
+There is also an acquired negative pretest: for a proper split conductor
+a=P^2 coprime to six, two unitary prescribed-generator tests can recover
+the coefficient chart; exact gluing checks and (NP)^12<=2^n then certify
+NO constant-profile-six word. Failed recognition tests decline. This
+pretest does not assume that an arbitrary positive query principalizes
+those unitary ideals. Nonsplit inputs, the remaining mixed-site positive
+queries and other tensor corrections remain open.
 
 The [automatic quartic theorem](QUARTIC_RANK_TWO_AUTOMATIC_VANISHING.md)
 removes the extra vanishing assumption when the first canonical piece
@@ -1265,7 +1287,7 @@ The checks in this audit are classical; no quantum routine was run.
 The [conditional first-minimum hardness discussion](../original-target-2026-12-05/continuation/UNRESTRICTED_CYCLE_RESULT.md)
 requires an unproved uniform supply of small primes in specified progressions.
 It neither establishes unconditional impossibility nor satisfies this goal.
-The [upstream paper stored locally](../../research_sources/anthropic_lattices/papers/01-quasi-polynomial-quantum-algorithms.txt)
+The [upstream paper at the pinned source commit](https://github.com/anthropics/formal-math/blob/487d55985d80f85f6b749248c513ec43eae38336/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf)
 states approximate module SVP and canonical-filtration results, and explicitly
 calls its quantum algorithms galactic. These cannot be promoted to practical
 unrestricted exact SVP.

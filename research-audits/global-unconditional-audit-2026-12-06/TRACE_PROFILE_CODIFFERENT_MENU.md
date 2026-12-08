@@ -78,6 +78,19 @@ nonzero word is already regular. The value and ideal steps below search
 only for these regular witnesses. This separates zero divisors without
 replacing the original order or its gluing conditions.
 
+Before enumerating split mixed-site values, the
+[acquired split-order exclusion test](CANONICAL_ORDER_LINE_SHORTNESS_LIMIT.md#an-acquired-split-order-exclusion-test)
+can certify additional negative inputs. For a proper conductor
+\(\mathfrak a=\mathfrak P^2\) coprime to six, two unitary
+prescribed-generator tests may recover an orthonormal coefficient chart.
+Exact HNF gluing checks and \((N\mathfrak P)^{12}\leq2^n\) then prove
+that the original lattice has no constant-profile-six word. All failed
+structural or generator tests decline and leave the menu below applicable.
+The test has polynomial quantum postprocessing cost, including ideal
+factorization when needed; it does not enumerate conductor residues.
+In the stated small-conductor regime a positive query must retain a
+nonprincipal unitary ideal.
+
 ## Selfduality fixes the value ideal
 
 Let

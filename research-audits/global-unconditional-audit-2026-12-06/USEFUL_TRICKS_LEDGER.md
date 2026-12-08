@@ -60,6 +60,23 @@ K-space; a nonscalar member would define the spectral pair over K and
 force a real K-eigenvalue of the irreducible cubic. Thus changing scalar
 language cannot remove this image's rational membership conditions.
 
+Acquire the [abstract cubic resolvent order](CUBIC_RESOLVENT_ORDER_AND_RAMIFICATION.md)
+from B=C tensor (det L)^2. The scalar 6A_b modulo three gives an intrinsic
+kappa:B->R/3R. Congruence HNF acquires
+F1={a/3-2A_b : a mod3=kappa(b)}; one product/HNF step gives O3=F1+F1^2.
+Locally this is R[t], t=z2/3-2A, and the affine integral transition
+formula glues the nonfree line. It is adjoint-stable; integral action on
+Gamma^2 L is not asserted. Its exact discriminant ideal is Delta(B^6).
+With J3=N(image J_cl), geometric means give
+D3^(1/n)+J3^(2/n)/27<=32delta(C)^3. The congruence
+J_cl=-2z2^3 mod9, normalized at both three-primes before norming,
+forces J3>=4 for n=2 mod6 and J3>=2 for n=4 mod6. Horie's theorem
+excludes a totally real cubic ramified only at two; conjugation-orbit
+costs exclude odd primes below seventeen. The refined bound rules out
+the irreducible branch at n=4 and 8, not at every degree. Credit Wood's
+classical nonfree resolvent construction and preserve the original
+projected-image constraints; this order is no new action on that image.
+
 Try the [sixth invariant power](SEXTIC_CANONICAL_ORTHOGONAL_PAIR.md)
 as another fixed-degree canonical bank. If its first piece S has rank
 one or two, the middle determinant D vanishes automatically. On its
@@ -110,9 +127,24 @@ This disproves a polylog order-line cap from small D ALONE in the
 split branch. Section 6 now proves the family has NO constant-profile-six
 word. In this coefficient graph, an integral tuple has profile in P;
 a nonintegral tuple has odd denominator norm h<=N(P), so the strict
-denominator-energy gap forces D^(1/n)>2^(1/k) for profile k coprime
+denominator-energy gap, applied separately to the two coordinates with
+their SAME denominator ideal, forces D^(1/n)>2^(2/k) for profile k coprime
 to P. This is a graph-specific necessary bound, not an obstruction
 for general metrics, nonsplit fields, or positive mixed-site queries.
+
+Apply the [acquired split-order exclusion test](CANONICAL_ORDER_LINE_SHORTNESS_LIMIT.md#an-acquired-split-order-exclusion-test)
+before the broad value menu. For a proper split conductor a=P^2 coprime
+to six, the projected ideals I_i give unitary B_i=P I_i. Two prescribed
+norm-one generator tests either supply orthonormal coefficient axes or
+decline. HNF acquires and verifies the graph gluing without enumerating
+R/P^2. If (NP)^12<=2^n, the coupled denominator bound then certifies NO
+constant-profile-six word in the original lattice. Charge polynomial
+quantum ideal factorization when the square root P is not already given.
+This is sound input recognition, not a promise that the tests succeed.
+Within those conductor and size hypotheses, a positive query must retain
+a nonprincipal unitary ideal; the positive-unit-square theorem justifies
+the ordinary ideal-class conclusion. For free L the two endpoint classes
+are inverse, which permits cancellation without principalizing either.
 
 Preserve [automatic rank-two quartic vanishing](QUARTIC_RANK_TWO_AUTOMATIC_VANISHING.md).
 On the antiunitary real form a quartic is a traceless selfadjoint

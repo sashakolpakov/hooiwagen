@@ -25,9 +25,11 @@ lower bound against arbitrary corrections, other measurements, or exact
 SVP algorithms. The nonsplit CM-field question remains separate.
 
 The root, proof auditor, Socratic peer and as-of auditor completed
-full saved-text review of the construction and the additional
-positive-query denominator test in Section 6, and returned PASS. No mathematical
-program, source call, experiment, import, build or replay was executed.
+full saved-text review of the construction, the strengthened coupled-
+denominator proof, and the acquired exclusion pretest with its
+unitary-class contrapositive in Section 6, and returned PASS.
+No mathematical program, source call, experiment, import, build or replay
+was executed.
 
 ## 1. Parameters and a polynomial-size prime supply
 
@@ -364,7 +366,7 @@ For an integer \(k\geq1\), assume
 \(\mathfrak P+kR=R\). If this graph contains a word \(v=(x,y)\)
 with the **constant Hermitian profile** \(H(v,v)=k\), then
 \[
-                         D^{1/n}>2^{1/k}.
+                         D^{1/n}>2^{2/k}.
  \tag{20}
 \]
 This implication does not assume that the graph's endpoint plane is
@@ -378,24 +380,41 @@ Thus \(k\in\mathfrak P\), contradicting the coprimality assumption.
 There is no claim here that those cross terms lie in
 \(\mathfrak P^2\).
 
-Otherwise \(v\) is a nonintegral coefficient tuple. Its denominator
-ideal
+The graph coupling makes the two scalar denominator ideals equal.
+Indeed \(u\) is a unit at every prime dividing \(\mathfrak P\).
+At such a prime, any negative valuation of \(x\) is also the
+valuation of \(y=ux+a\), because \(a\in\mathfrak P\) has positive
+valuation; the reverse implication is the same. Away from
+\(\mathfrak P\), both coordinates are integral. Consequently
 \[
- \mathfrak d(v)=\{a\in R:av\in R^2\},\qquad
- h=N\mathfrak d(v)
+ \mathfrak d(x)=\mathfrak d(y)=\mathfrak d(v),\qquad
+ \mathfrak d(x)=\{a\in R:ax\in R\}.
 \]
-contains \(\mathfrak P\), so \(1<h\leq N\mathfrak P\) and
-\(h\) is odd. The existing
+Thus if one coordinate is integral, both are, which is the excluded
+case above. Otherwise both coordinates are nonzero and nonintegral.
+Their common denominator norm \(h\) satisfies
+\(1<h\leq N\mathfrak P\), and \(h\) is odd.
+
+Apply the existing
 [sharp denominator-energy theorem](../../SHARP_DENOMINATOR_ENERGY_GAP.md)
-applies to arbitrary coefficient tuples, not just unary elements.
-For \(h\leq2^n\) it gives
-\(q_0(v)\log_2 h\geq n/4\), with strict inequality for an odd
-denominator. Here \(q_0(v)=k\). If \(h>2^n\), the same strict
-inequality follows immediately from \(k\geq1\). Therefore
+to each scalar coordinate separately. For \(h\leq2^n\), its
+strict odd-denominator clause gives
 \[
-          k\log_2 N\mathfrak P>n/4,
+ q_0(x)\log_2 h>n/4,
+ \qquad q_0(y)\log_2 h>n/4.
+\]
+Adding and using \(q_0(x)+q_0(y)=k\) gives
+\(k\log_2 h>n/2\). If \(h>2^n\), this conclusion instead
+follows immediately from \(k\geq1\). Hence
+\[
+          k\log_2 N\mathfrak P>n/2,
 \]
 which is (20).
+The earlier application of the theorem once to the whole tuple gave
+the valid weaker bound \(D^{1/n}>2^{1/k}\). The factor of two here
+comes from the exact common denominator in both coupled coordinates;
+no stronger denominator theorem for arbitrary constant-profile tuples
+is asserted.
 
 For the family (3), the selected prime is greater than six and
 \(D^{1/n}\leq2^{1/6}\). Equation (20) proves that there is no
@@ -403,13 +422,112 @@ constant-profile-six word. More generally it excludes constant
 integer profiles one through six. It does not equate an arbitrary
 energy-six word with constant profile six.
 
-This explains why the family cannot answer the stronger question
-conditioned on actual profile-six representability. A modification of
-this coefficient-graph construction with such a witness would need
-\(D^{1/n}>2^{1/6}\). The all-plane separation argument alone still
-permits \(D^{1/n}<2^{1/3}\), so these two tests leave a nonempty
-interval; they do not construct a positive example there. No general
-metric or nonsplit CM-field restriction is inferred from (20).
+The stronger bound also closes the apparent planting interval for this
+construction. The all-plane separation in (19) works whenever
+\(T^{6/n}<\sqrt2\), equivalently \(D^{1/n}<2^{1/3}\).
+A constant-profile-six word would instead require
+\(D^{1/n}>2^{1/3}\). Therefore no modification retaining this
+coefficient graph and that sufficient canonical-separation regime can
+plant such a word. This does not say that the regime is necessary for
+the endpoint plane to be canonical. Nor does it impose a restriction
+on arbitrary metrics, other graph presentations, or nonsplit CM fields.
+
+### An acquired split-order exclusion test
+
+There is a priced way to recognize a subclass to which this exclusion
+applies, without receiving the coefficient axes in advance. Suppose the
+input is an integral unimodular binary lattice with an already acquired
+orthogonal split algebra and its **actual** multiplier order \(O\).
+The acquisition of that algebra retains its separate stated cost.
+Use its two idempotents to write the original lattice as an invertible
+\(O\)-ideal \(I\subset K\times K\), with metric
+\(\beta_1x\bar x+\beta_2y\bar y\). These are the exact original
+module and metric, not their maximal-order enlargement. Let
+\[
+ O=\{(a,b)\in R^2:a-b\in\mathfrak a\},\qquad
+ I_i=\operatorname{pr}_i I.
+\]
+The conductor \(\mathfrak a\) and both projection ideals are
+computed by integer normal forms. Local principality of \(I\) and
+\(\beta I I^\dagger=\operatorname{Diff}(O/R)^{-1}\) give
+\[
+ I\cap K e_i=\mathfrak a I_i e_i,
+ \qquad \beta_i I_i\bar I_i=\mathfrak a^{-1}.
+ \tag{21}
+\]
+For example, locally write \(I=(v_1,v_2)O\). Its projections are
+\(v_iR\), its axis intersections are \(\mathfrak a v_iR\),
+and the two projections of the codifferent are \(\mathfrak a^{-1}\).
+This proves (21) and includes nonprincipal projection ideals.
+The exact invertibility and duality statements are those of
+[the original-module transfer](QUADRATIC_SITE_MINIMUM_TRANSFER.md).
+
+Test that \(\mathfrak a\ne R\),
+\(\mathfrak a+6R=R\), and \(\mathfrak a=\mathfrak P^2\)
+for an integral ideal \(\mathfrak P\). Conjugation-stability of
+\(\mathfrak a\) makes its ideal square root conjugation-stable.
+If any test fails, this procedure declines. Ideal factorization finds
+and verifies the square root with polynomial quantum bit cost, charging
+integer factorization and finite-field factorization; a supplied square
+root can instead be verified directly by ideal multiplication and HNF.
+No numerical enumeration of the conductor quotient is used.
+
+The two weighted unary lattices
+\[
+ B_i=\mathfrak P I_i
+      =\mathfrak P^{-1}(I\cap Ke_i),
+ \qquad \beta_i B_i\bar B_i=R
+ \tag{22}
+\]
+are now acquired. Run one deterministic polynomial prescribed-generator
+test on each, asking for \(b_i\in B_i\) with
+\(\beta_i b_i\bar b_i=1\). This is the norm-one special case of
+the existing [unary prescribed-value interface](SPLIT_ENDPOINT_PROFILE_SIX_TEST.md#3-one-prescribed-generator-call-per-endpoint),
+with unit cofactor. If either test fails, the procedure declines; it
+does not report absence of a mixed-site word. Successful tests give
+\(B_i=Rb_i\), hence actual orthonormal coefficient axes.
+
+In these axes, (21)--(22) put both projections at
+\(\mathfrak P^{-1}\) and both axis intersections at
+\(\mathfrak P\). The quotient gluing is an isomorphism of the
+rank-one \(R/\mathfrak P^2\)-modules
+\(\mathfrak P^{-1}/\mathfrak P\), so it is multiplication by
+some \(u\in(R/\mathfrak P^2)^\times\). Solve the linear
+congruences \(y_j-u x_j\in\mathfrak P\) for the written original
+basis by HNF, and verify equality with the full resulting graph
+lattice. Integrality gives \(u\bar u\equiv-1\pmod{\mathfrak P^2}\);
+this congruence can also be checked directly. These operations cost
+polynomial time in the written ideal and lattice data, including large
+conductor bit lengths. They do not search all residues for \(u\).
+
+If, in addition,
+\[
+                  (N\mathfrak P)^{12}\leq2^n,
+ \tag{23}
+\]
+equation (20) certifies that the **original** lattice has no
+constant-profile-six word. The comparison (23) is an exact integer
+comparison of polynomial bit length. The requirement
+\(\mathfrak a\ne R\) is essential: at the maximal split order,
+successful norm-one generators would instead give profile-six words.
+The postprocessing uses at most two prescribed-generator calls,
+polynomial quantum factorization, and polynomial exact arithmetic.
+This is an acquired negative test. It does not prove that the unary
+ideals in (22) principalize on positive queries, or decide the branches
+where it declines.
+
+In particular, under the proper-conductor, coprimality, square-ideal
+and size hypotheses above, a positive profile-six query forces at
+least one \(B_i\) to represent a nontrivial weighted unitary class.
+Here it is also a nonprincipal ordinary ideal class: if
+\(B_i=bR\), then \(\beta_i b\bar b\) is a totally positive unit
+of \(F\), and the dyadic
+[positive-unit-square theorem](../../CLASS_COFACTOR_HEIGHT.md)
+rescales \(b\) to a norm-one generator. This implication is specific
+to the dyadic unit theorem, not a general CM principle. Moreover,
+\(\det_R L\simeq\mathfrak a I_1I_2=B_1B_2\). Thus for free
+\(L\) the two ideal classes are inverse; their cancellation does
+not make either class principal. The pretest retains this branch.
 
 ## 7. Cost, provenance, and the remaining positive questions
 
