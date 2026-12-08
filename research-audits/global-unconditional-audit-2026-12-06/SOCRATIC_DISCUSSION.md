@@ -199,6 +199,36 @@ remains conditional in that case. None of this changes the distinction
 between constant profile six and an arbitrary numerical minimum.
 [Fractional decoding and recognized conductor acquisition](FRACTIONAL_SPLIT_PRODUCT_TAG_REDUCTION.md)
 
+**Root:** Does an exact minimum on the extension site recover the
+original minimum?
+
+**All reviewers:** Yes, for the ACTUAL projected image M=P_+L of an
+acquired orthogonal NONSPLIT quadratic pair.
+Its Gram is G/2, with inverse y+sigma(y), so every exact image minimum
+recovers an original minimum. The dyadic scalar tower also preserves
+minima, recovered from the single occupied coefficient block. Finding
+that upstairs minimum remains the general optimization task.
+
+**Proof auditor:** The new field processor concerns an acquired FREE
+integral selfdual binary source with a compatible quadratic CM FIELD.
+Its squared relative-norm tag lies in d^(-1) with energy at most81.
+At any discriminant, a supplied tag leaves at most8(n+1) cofactor trials,
+then all phases and original checks. A measured degree-m contraction
+of d with normalized norm at most C supplies every tag through81C
+blocks and19^m corrections per base coset. The terminal parameter is D^(2/n).
+Polylogarithmic C,m give complete QP profile-six output with fixed
+input/budget-bit exponent, not arbitrary numerical-minimum optimization.
+[Nonsplit supplied-tag decoder and constructive acquisition](NONSPLIT_SQUARED_NORM_TAG_READOUT.md)
+
+**Results auditor:** For any integral ideal A, the prime weight
+M=product_(P odd)p(P)^(v_P(A)), counting prime ideals separately,
+guarantees a degree O(min(n,1+log M)) contraction of normalized norm
+at most4(Norm A)^(2/n). This already covers the proposed trellis's
+QP regime; the latter may change costs but adds no coverage theorem.
+The exact original ideal and its membership conditions remain in the
+decoder. No general weighted image optimizer follows.
+[Prime-weight contraction bound](PRIME_WEIGHT_CONTRACTION_BOUND.md)
+
 **Root:** What concrete tensor input would now suffice for an arbitrary
 remaining unary target?
 

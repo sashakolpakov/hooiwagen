@@ -146,6 +146,28 @@ the bounded-Droot QP tag count and a conditional narrow-sampling
 interface do not themselves price acquisition. Arbitrary numerical
 minima and the unrestricted global theorem remain open.
 
+The [nonsplit squared-tag readout](NONSPLIT_SQUARED_NORM_TAG_READOUT.md)
+now gives complete profile-six output for an acquired FREE integral
+selfdual binary source with a compatible quadratic CM FIELD. A supplied
+tag a in d^(-1), q_0(a)<=81, leaves at most8(n+1) maximal-ideal trials
+at ANY discriminant, followed by every phase and exact ORIGINAL checks.
+Here d is the ACTUAL order discriminant. If its contraction to R_m has
+normalized norm at most C, complete tag acquisition costs
+exp(O(C log(2n)+C m log(2C)))poly(input and budget bits).
+Polylogarithmic C,m give QP output; the terminal norm is D^(2/n).
+[Minimum trace recovery](QUADRATIC_PROJECTOR_MINIMUM_DESCENT.md) is
+already exact: the actual image has Gram G/2 and inverse trace.
+Optimizing that arbitrary same-dimensional image remains separate.
+
+The [prime-weight bound](PRIME_WEIGHT_CONTRACTION_BOUND.md) supplies an
+explicit contraction criterion. For any integral ideal A, put
+c_0=(Norm A)^(2/n) and M=product_(P odd)p(P)^(v_P(A)), counting prime
+ideals separately. A standard degree O(min(n,1+log M)) contraction
+has normalized norm at most4c_0. Thus polylogarithmic c_0,log M give
+QP profile-six readout in the acquired free interfaces, with A=f for
+split tags and A=d for field tags. No original module descent is needed.
+The proposed trellis does not add coverage beyond this contraction test.
+
 For coefficient degree m>=4, the earlier pair-family processor retains its separate gates
 D_odd^4<=2^n and 4^(1/m)D^(1/(2n))<=fixed c<2. For primitive a and
 n>=16, the [principal target exclusion](PRIMITIVE_UNARY_PRINCIPAL_AND_DYADIC_RESTRICTIONS.md)

@@ -149,6 +149,26 @@ nonintegral. Outside the priced contraction regime, reverse Minkowski's
 QP tag count at bounded Droot is separate from a listing algorithm;
 the stated narrow sampler remains conditional there.
 
+For an acquired FREE integral selfdual binary source with a compatible
+quadratic CM FIELD, use the [squared norm tag](NONSPLIT_SQUARED_NORM_TAG_READOUT.md).
+It belongs to d^(-1) for the ACTUAL discriminant ideal d and has energy
+at most81. A supplied tag has at most8(n+1) maximal cofactor trials at
+ANY discriminant. All phases, relative norms and ORIGINAL membership
+are checked. A contraction of d with normalized norm at most C in
+degree m supplies all tags using at most81C blocks and19^m corrections
+per base coset, in exp(O(C log(2n)+C m log(2C)))poly(input and budget bits).
+The terminal norm is D^(2/n), not Droot. This prices profile six;
+the already-exact minimum trace recovery does not optimize the image.
+
+Measure [odd-prime weight](PRIME_WEIGHT_CONTRACTION_BOUND.md) by
+M=product_(P odd)p(P)^(v_P(A)), counting prime ideals separately.
+For c_0=(Norm A)^(2/n), a degree O(min(n,1+log M)) contraction has
+normalized norm at most4c_0. Quantum factoring recognizes this
+sufficient criterion; direct contraction needs no factoring.
+Polylogarithmic c_0,log M give QP readout, and bounded c_0 with
+polynomial M gives polynomial readout. Apply A=f for split tags and
+A=d for field tags, retaining all acquired free-source hypotheses.
+
 For a FREE split binary source, preserve the stronger class isometry
 J=J_2/J_1 to U=B_1/bar(B_1) attached to each first-coordinate cofactor.
 Its dyadic denominators cancel and H(y)<=D_odd^(1/4). The general
