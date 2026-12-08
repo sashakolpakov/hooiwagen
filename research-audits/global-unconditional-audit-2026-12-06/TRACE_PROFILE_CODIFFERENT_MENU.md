@@ -18,17 +18,20 @@ discriminant accounting in the acquired CM order; affine enumeration
 and prescribed-value ideal allocation are established prior tools.
 
 The root, proof auditor, Socratic peer and as-of auditor completed
-full saved-text review and returned PASS. No mathematical program,
-source call, experiment, build or replay was executed.
+full saved-text review and returned PASS, including the split-algebra
+endpoint separation, regular-word extension and unchanged full cost.
+No mathematical program, source call, experiment, build or replay was
+executed.
 
 ## The exact input and the scope of profile six
 
-Use the irreducible field case of
+Use the quadratic-etale algebra acquired by
 [quadratic-site minimum transfer](QUADRATIC_SITE_MINIMUM_TRANSFER.md).
 Its [determinant-twisted extension](DETERMINANT_TWISTED_CANONICAL_REAL_STRUCTURE.md)
 retains the same order and ideal construction for nonfree inputs.
 Let \(K=\mathbb Q(\zeta_{2n})\), \(R=\mathcal O_K\), \(F=K^+\),
-and \(E/K\) be the acquired quadratic CM field. Write
+and let \(E/K\) be the acquired quadratic CM field or the split CM
+algebra \(K\times K\). Write
 
 * \(\dagger\) for complex conjugation on \(E\);
 * \(\sigma\) for the nontrivial **\(K\)-linear** involution of \(E/K\);
@@ -64,6 +67,17 @@ the whole energy-six shell only in a family with an independently
 proved constant-profile statement, such as the relevant
 [norm-six benchmark](../../INDECOMPOSABLE_NORM_SIX_NEIGHBORS.md).
 
+For the split algebra, first run the
+[two endpoint tests](SPLIT_ENDPOINT_PROFILE_SIX_TEST.md) on the actual
+intersections of \(L\) with its two eigenspaces. These deterministic
+polynomial-time tests use at most one prescribed-generator call per
+line and either return a profile-six word or exclude every such word
+with a zero component. After both exclusions, any remaining witness is
+regular: its two components are nonzero. In the field case every
+nonzero word is already regular. The value and ideal steps below search
+only for these regular witnesses. This separates zero divisors without
+replacing the original order or its gluing conditions.
+
 ## Selfduality fixes the value ideal
 
 Let
@@ -93,8 +107,8 @@ Selfduality therefore gives the exact ideal identity
  \tag{4}
 \]
 In particular the value \(\gamma=\beta zz^\dagger\) of every
-nonzero \(z\in I\) belongs to \(C\cap E^+\) and is totally positive.
-The equation (2) becomes
+regular \(z\in I\) belongs to \(C\cap E^+\) and is totally positive.
+The regular part of (2) therefore becomes
 \[
  \gamma\in C\cap E^+,\qquad \gamma\gg0,\qquad
                   \operatorname{Tr}_{E/K}\gamma=6.
@@ -165,8 +179,10 @@ profiles do not apply to (9) without a further denominator argument.
 ## A complete menu with a dimension-only exponential bound
 
 Use the norm \(\|a\|_1=\operatorname{av}_E|a|\) on the real
-trace-zero space. If \(0\ne a\in C\), then \(aO\subset C\), so
-the index identity and AM--GM give
+trace-zero space. Every nonzero \(a\in C\cap\ker\operatorname{Tr}_{E/K}\)
+is regular: in the split algebra it has the form \((t,-t)\) with
+\(t\ne0\). Thus \(aO\subset C\) has full rank, and the index
+identity and AM--GM give
 \[
  |N_Ea|\geq D^{-1},\qquad
              \|a\|_1\geq g:=D^{-1/(2n)}.
@@ -204,8 +220,13 @@ This is the existing
 applied to this newly identified full trace slice. The
 [endpoint different bound](QUADRATIC_ENDPOINT_DIFFERENT_BOUND.md)
 gives \(D^{15}\leq96^{2n}\) in the canonical rank-two case and
-the stronger \(D^5\leq3^n\) in its rank-one case. Hence uniformly
-\(g\geq96^{-1/15}\), (11) is constant to the power \(n\), and
+the stronger \(D^5\leq3^n\) in its rank-one case. In those branches
+\(g\geq96^{-1/15}\). The later
+[rank-three commutator](QUARTIC_RANK_THREE_COMMUTATOR_ORDER.md) and
+[reducible rank-four resolvent](QUARTIC_SPECTRAL_PAIR_BANK.md)
+give weaker dimension-only bounds, still with \(D<2^{15n}\).
+Thus in all these acquired-order branches (11) is constant to the
+power \(n\), and
 (12) is \(2^{O(n^2)}\operatorname{poly}(\beta_{\rm in})\).
 These estimates do not bound either cost quasipolynomially.
 
@@ -234,7 +255,7 @@ the fractional ideal \(B=IJ\subset I\) satisfies
 The deterministic polynomial-time prescribed-generator theorem
 then tests and constructs a generator \(z\) of \(B\) with
 \(zz^\dagger=w\). It belongs to \(I\), and the exact original
-inverse verifies (2). Every word satisfying (2) supplies an
+inverse verifies (2). Every regular word satisfying (2) supplies an
 accepted pair \(\gamma,J\), and every returned word satisfies
 (2). Finding one generator per accepted pair suffices for decision
 and search; no enumeration of every root-of-unity multiple is
@@ -246,6 +267,15 @@ the CM order, ideal, positive element and equality (15) are all
 supplied and checked. It is not a call to an unrestricted principal
 ideal or prescribed-length oracle. In particular fixing \(\gamma\)
 does not specify \(zO\), and \(z\) need not generate \(I\).
+
+This application also covers the actual nonmaximal order
+\(O\subset K\times K\). The CM-order definition requires a reduced
+order with positive conjugation, and includes product algebras;
+it does not require a field. See
+[Lenstra--Silverberg, Definition 1.1 and Theorem 1.3](https://arxiv.org/html/1706.07373v3).
+Here \(\gamma\gg0\) ensures that \(w\) and the returned generator
+are regular. No maximal-order or separate-component replacement of
+\(O\) is used.
 
 The same value-to-ideal mechanism is already present in
 [the unary profile allocation audit](UNARY_PROFILE_ALLOCATION_BOUND.md)
@@ -293,6 +323,13 @@ coarse fallback is not claimed to improve general exponential
 lattice search. It makes the full CM-order endpoint and its
 original-bit dependence explicit, with no hidden ideal-allocation
 oracle.
+
+For a split algebra, the polynomial endpoint tests preceding (3)
+cover the nonregular words; (5)--(17) cover every regular word.
+Together they give the same complete constant-profile-six decision
+and original-word construction bound (17) for both quadratic-etale
+algebras. The strictly positive value menu alone would omit the
+endpoint words, so those tests are part of this complete algorithm.
 
 ## What the equations do and do not settle
 
@@ -367,7 +404,8 @@ gives the integral reading
 \]
 The first inequality follows placewise from positivity and
 \(\gamma+\sigma\gamma=6\). The last identity follows from the
-trace-zero conditions; \(b\ne0\) is invertible in this field case.
+trace-zero conditions; every nonzero trace-zero \(b\) is regular and
+invertible in either quadratic-etale algebra.
 Thus the integral Fourier menu at the displayed budget, followed by
 the exact tests (5), acquires every possible \(\gamma\). A word of
 polylogarithmic squared energy in \(M\) would make both its acquisition
@@ -380,8 +418,10 @@ rules out that implication for all acquired quadratic algebras together.
 For every fixed \(\eta>0\) it supplies actual first canonical square
 branches with \(D^{1/n}\leq1+\eta\), while the raw squared minimum of
 this exact order line grows as \(\Omega_\eta(\sqrt n/\log n)\). Its algebra
-is split. The construction does not assert profile-six representability,
-so it leaves open a short-word theorem using a positive profile-six
+is split. The later denominator test in that note proves that this family
+has no constant-profile-six word: in its specific coefficient graph,
+a positive profile-six query would require \(D^{1/n}>2^{1/6}\).
+It therefore leaves open a short-word theorem using a positive profile-six
 premise, as well as the nonsplit question. It also leaves available
 measurements or tensor corrections that avoid this particular short-word
 requirement.
@@ -400,9 +440,9 @@ This blocks the implication from original freeness alone; it does not
 assert phase failure for every nonsplit model.
 
 Even supplying both \(zz^\dagger\) and \(z\sigma z\) does not give
-a finite algebraic root decoder in general. The ratio of two nonzero
+a finite algebraic root decoder in general. The ratio of two regular
 solutions satisfies \(u^\dagger u=u\sigma u=1\), hence lies in
-the fixed field of \(\rho=\sigma\dagger\), with norm one to \(F\).
+the fixed subalgebra of \(\rho=\sigma\dagger\), with norm one to \(F\).
 Conversely every such \(u\) preserves both values. This is a
 positive-dimensional norm-one torus before the original ideal
 membership condition is imposed. An additional affordable measurement

@@ -1,5 +1,91 @@
 # Socratic audit record, 6 December 2026
 
+## 8 December: rank-three orders, spectral pairs, and an endpoint pretest
+
+**Root:** Can the remaining canonical quartic ranks supply useful
+quadratic orders without assuming a minimum lies on an individual site?
+
+**Proof auditor and independent reviewers:** Rank three now does.
+Its actual quotient-dual bank C has rank two and
+delta(C)^2=delta(S)^3/96. Convert each ordinary dual quartic into
+the natural operator A=B_2^(-1)B_f on quadratic tensors. The spin
+commutator cannot vanish: the zero equations would make 3Q an integral
+line map of norm three, contradicting the canonical slope. Its
+nonzero primal lift Y=[[0,-C'],[A',B']] acquires an adjoint-stable
+quadratic order with D^(1/n)<=(2/3)96^(3/5). The determinant-line
+twists glue the calculation on nonfree inputs.
+[Rank-three commutator order](QUARTIC_RANK_THREE_COMMUTATOR_ORDER.md)
+
+**Results auditor:** The primal/dual coordinate conversion matters.
+The untransported dual matrix has the wrong covariance; the saved
+formula uses the natural tensor action. The resulting whole-lattice
+CM presentation preserves all minima, but still needs an optimizer.
+
+**Peer:** In rank four, the squarefree dual annihilator also has
+J!=0. Its real selfadjoint operator has a separable cubic resolvent
+with no zero root, and each eigenline supplies an orthogonal binary
+pair. If the cubic is reducible, the rational eigenvalue supplies an
+actual quadratic order with D^(1/n)<2^15. The bound comes from the
+integral map 12A, a norm-216 adjugate and
+delta_max(Gamma^2 L)<=2, without a new source call.
+[Rank-four invariant restriction](QUARTIC_RANK_FOUR_DUAL_ANNIHILATOR.md)
+· [Spectral pair bank](QUARTIC_SPECTRAL_PAIR_BANK.md)
+
+**Root and independent reviewers:** For an irreducible cubic the
+pairs require a cubic real extension. Keep only P_+L: it has Gram
+G/2 and exact trace descent, but rational rank 2n inside a larger
+line. Enlarging it to a full order ideal loses original membership.
+The reducible case has a complete actual-order presentation, not a
+quasipolynomial optimizer. Its larger discriminant bound cannot
+inherit the earlier 31/127 prime exclusions automatically.
+
+**Root:** Does the split small-discriminant counterfamily survive
+conditioning on an actual profile-six word?
+
+**Results auditor, with independent checks:** No. An integral graph
+tuple has profile in P, so cannot have constant profile six when P
+is coprime to six. A nonintegral tuple has odd denominator norm
+h<=N(P). The existing sharp denominator-energy theorem gives the
+strict necessary inequality D^(1/n)>2^(1/k) for constant profile k.
+The saved family has D^(1/n)<=2^(1/6), so it has no constant-profile-six
+word. This leaves the positive-query-conditioned question open; it
+does not exclude nonconstant profiles of average energy six.
+[Counterfamily, Section 6](CANONICAL_ORDER_LINE_SHORTNESS_LIMIT.md#6-a-positive-constant-profile-query-needs-a-larger-discriminant)
+
+**Root:** First test the two actual endpoints. Their constant-profile-six
+problem already has the exact unary ideal-allocation solver.
+
+**Results auditor:** For an endpoint (I,h), T=(6)(hIbar(I))^(-1)
+must be integral. The dyadic allocation is forced; at three there
+are at most two. They differ by (1-sqrt(-2))/(1+sqrt(-2)), which has
+conjugate norm one, so one prescribed-generator call covers both.
+At most two deterministic polynomial calls decide the endpoint
+union, retaining nonprincipal ideals and original words. A successful
+endpoint also supplies the centered integral rank-one endomorphism
+in P(O), of squared energy 36. This specializes the existing unary
+and balanced-tensor profile-six readout; it is not a new LS algorithm.
+[Split endpoint test](SPLIT_ENDPOINT_PROFILE_SIX_TEST.md)
+
+**Root and auditors:** This also completes the split version of the
+exponential codifferent fallback. The endpoint tests cover all words
+with a zero component. Positive values and integral invertible actual-order
+allocations cover every regular word; trace-zero differences are regular
+in either quadratic-etale algebra, so the same separation proof applies.
+All acquired quadratic-order branches above obey D<2^(15n), giving a
+complete 2^O(n^2) fixed-original-bit profile-six algorithm, not a QP one.
+[Uniform field and split fallback](TRACE_PROFILE_CODIFFERENT_MENU.md)
+
+Within this binary-unimodular route, the structural cases still lacking
+an acquired bounded-discriminant quadratic order occur after a full
+first square: either a rank-four first quartic piece having irreducible
+cubic resolvent, or a full semistable quartic bank. Every acquired-order
+branch still lacks a quasipolynomial exact optimizer. Failed split
+endpoint tests leave mixed-site positive queries, and nonsplit queries
+retain their full value/ideal realization cost. This is not all-rank
+global coverage. All notes received full saved-text review; no
+mathematical program, source call, build or replay was run.
+The global unconditional exact-SVP goal remains open.
+
 ## 7 December: exact descent, the rank-four dual, and order-line limits
 
 **Root, on the descent question:** Does finding a minimum upstairs
@@ -73,9 +159,10 @@ piece, so the example retains the canonical hypothesis.
 **Proof auditor and peer, independent checks:** The finite-field
 support argument, exact probability constants, graph, actual order and
 canonical comparison pass. This is a raw-energy counterexample only
-for the SPLIT algebra. No profile-six word is proved to exist in this
-family. A short-word theorem conditioned on a positive profile-six
-query, or restricted to nonsplit fields, is not refuted. Other tensor
+for the SPLIT algebra. The subsequent denominator test in Section 6
+proves that no constant-profile-six word exists in this family. A
+short-word theorem conditioned on a positive profile-six query, or
+restricted to nonsplit fields, is not refuted. Other tensor
 corrections and the separate ideal-realization step remain live.
 [Canonical order-line limit](CANONICAL_ORDER_LINE_SHORTNESS_LIMIT.md)
 

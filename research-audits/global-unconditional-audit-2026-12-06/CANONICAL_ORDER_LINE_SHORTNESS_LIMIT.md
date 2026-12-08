@@ -18,15 +18,16 @@ The lower bound is on **raw squared energy** in this specified metric.
 It exceeds every fixed polylogarithm as \(n\) grows.
 
 The construction is confined to the **split algebra \(E=K\times K\)**.
-It makes **no assertion that the original lattice represents profile
-six**, or has any fixed minimum. Thus it does not refute a short-order-line
+In fact, **no constant-profile-six word exists in this family**, by the
+denominator test in Section 6 below. Thus it does not refute a short-order-line
 theorem conditioned on a positive profile-six query. It also gives no
 lower bound against arbitrary corrections, other measurements, or exact
 SVP algorithms. The nonsplit CM-field question remains separate.
 
 The root, proof auditor, Socratic peer and as-of auditor completed
-full saved-text review and returned PASS. No mathematical program,
-source call, experiment, import, build or replay was executed.
+full saved-text review of the construction and the additional
+positive-query denominator test in Section 6, and returned PASS. No mathematical
+program, source call, experiment, import, build or replay was executed.
 
 ## 1. Parameters and a polynomial-size prime supply
 
@@ -350,7 +351,67 @@ lanes \(Ke_1,Ke_2\). Their diagonal algebra and actual multiplier
 order are (11). This completes the canonical, rather than merely
 existential, assertion in (1).
 
-## 6. Cost, provenance, and the remaining positive questions
+## 6. A positive constant-profile query needs a larger discriminant
+
+There is a useful additional restriction on this particular coefficient
+graph model. Let \(\mathfrak P\) be any proper odd conjugation-stable
+integral ideal, let \(u\bar u\equiv-1\pmod{\mathfrak P^2}\), and
+use exactly the graph and coefficient metric (10). The extra condition
+\(u^2\equiv1\) is unnecessary here. Its actual diagonal order still
+has \(D=(N\mathfrak P)^4\), by (11)--(12).
+
+For an integer \(k\geq1\), assume
+\(\mathfrak P+kR=R\). If this graph contains a word \(v=(x,y)\)
+with the **constant Hermitian profile** \(H(v,v)=k\), then
+\[
+                         D^{1/n}>2^{1/k}.
+ \tag{20}
+\]
+This implication does not assume that the graph's endpoint plane is
+canonical. Its metric and denominator presentation are essential.
+
+First suppose \(x,y\in R\). Write \(y=ux+a\) with
+\(a\in\mathfrak P\). The expansion in Section 3 puts \(H(v,v)\)
+in \(\mathfrak P\): the two cross terms have one factor of
+\(\mathfrak P\), and the other terms have at least two.
+Thus \(k\in\mathfrak P\), contradicting the coprimality assumption.
+There is no claim here that those cross terms lie in
+\(\mathfrak P^2\).
+
+Otherwise \(v\) is a nonintegral coefficient tuple. Its denominator
+ideal
+\[
+ \mathfrak d(v)=\{a\in R:av\in R^2\},\qquad
+ h=N\mathfrak d(v)
+\]
+contains \(\mathfrak P\), so \(1<h\leq N\mathfrak P\) and
+\(h\) is odd. The existing
+[sharp denominator-energy theorem](../../SHARP_DENOMINATOR_ENERGY_GAP.md)
+applies to arbitrary coefficient tuples, not just unary elements.
+For \(h\leq2^n\) it gives
+\(q_0(v)\log_2 h\geq n/4\), with strict inequality for an odd
+denominator. Here \(q_0(v)=k\). If \(h>2^n\), the same strict
+inequality follows immediately from \(k\geq1\). Therefore
+\[
+          k\log_2 N\mathfrak P>n/4,
+\]
+which is (20).
+
+For the family (3), the selected prime is greater than six and
+\(D^{1/n}\leq2^{1/6}\). Equation (20) proves that there is no
+constant-profile-six word. More generally it excludes constant
+integer profiles one through six. It does not equate an arbitrary
+energy-six word with constant profile six.
+
+This explains why the family cannot answer the stronger question
+conditioned on actual profile-six representability. A modification of
+this coefficient-graph construction with such a witness would need
+\(D^{1/n}>2^{1/6}\). The all-plane separation argument alone still
+permits \(D^{1/n}<2^{1/3}\), so these two tests leave a nonempty
+interval; they do not construct a positive example there. No general
+metric or nonsplit CM-field restriction is inferred from (20).
+
+## 7. Cost, provenance, and the remaining positive questions
 
 For each fixed \(\eta>0\), preprocessing the prime and evaluating
 the selected congruences, ideal products, CRT and integer normal forms
@@ -379,6 +440,9 @@ and the least-prime theorem are not claimed as new. The composition
 here combines a single-prime mask excluding short coefficient words
 with a strict slope comparison proving that the resulting split order
 is acquired by the actual first canonical invariant-square piece.
+The positive-query restriction (20) is an application of the earlier
+sharp denominator-energy theorem, with the graph's exact denominator
+and order discriminant substituted into that theorem.
 
 Consequently a bound on \(D^{1/n}\) alone, even a fixed bound
 arbitrarily close to one, cannot supply a universally polylogarithmic

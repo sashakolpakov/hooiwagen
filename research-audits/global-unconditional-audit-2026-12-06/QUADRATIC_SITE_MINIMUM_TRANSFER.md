@@ -24,8 +24,14 @@ The [automatic quartic theorem](QUARTIC_RANK_TWO_AUTOMATIC_VANISHING.md)
 supplies the vanishing premise whenever the first piece has rank at most
 two. The [quadratic branch](QUADRATIC_CANONICAL_ENDPOINT_BRANCH.md)
 also acquires such an order when the first invariant-square piece has
-rank two. Higher canonical ranks and exact order optimization remain
-outside these conclusions.
+rank two. The later [commutator construction](QUARTIC_RANK_THREE_COMMUTATOR_ORDER.md)
+acquires a metric-compatible quadratic order for every first quartic
+piece of rank three, with a dimension-only bound on its actual order
+discriminant. The [spectral construction](QUARTIC_SPECTRAL_PAIR_BANK.md)
+does so for rank four when its cubic resolvent is reducible over the
+real base field. Both constructions use the same exact whole-lattice
+transfer below. Exact order optimization remains unpriced; the
+irreducible cubic and full semistable quartic cases remain separate.
 
 The root, proof auditor, Socratic peer and as-of auditor completed
 full saved-text review, including the generic construction and

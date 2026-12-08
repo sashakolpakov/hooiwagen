@@ -6,6 +6,8 @@ rank four. Its rank-one annihilator in the dual is then a squarefree
 binary quartic: it has four distinct geometric zeros. A repeated-root
 annihilator would supply an endpoint plane of too small a slope inside
 the canonical piece, contradicting semistability.
+Its cubic invariant J is also nonzero, by the integral invariant
+comparison below.
 
 The proof retains the actual quadratic multiplier order and its
 different. In particular, it does not discard dyadic saturation or
@@ -14,9 +16,10 @@ exclude rank four, force any of the four zeros to be rational over the
 original field, or place an original minimum at one of those zeros.
 
 The root, proof auditor, Socratic peer and as-of auditor completed full
-saved-text reviews and returned PASS. This is an analytic note; no
-mathematical program, source call, experiment or historical replay was
-executed.
+saved-text reviews and returned PASS, including the J-nonvanishing
+refinement (15)--(16) and the structural companion links. This is an
+analytic note; no mathematical program, source call, experiment or
+historical replay was executed.
 
 ## The actual dual line and its coefficient convention
 
@@ -247,6 +250,38 @@ Consequently the dual annihilator quartic of a rank-four first
 canonical piece is squarefree. Equations (6)--(7) apply to its
 necessarily nonzero discriminant.
 
+## The cubic invariant cannot vanish either
+
+Suppose J_cl vanishes on C_K. Since Delta is nonzero by the
+preceding theorem, I_cl is nonzero. Its integral restriction is
+
+    I_cl:C^2 --> (det_R L)^(-4).
+
+In any local generator of C and the determinant line,
+Delta=4 I_cl^3/27 is integral. At every prime above three,
+valuation comparison gives
+
+    3 v(I_cl) >= 3 v(3),
+    I_cl(C^2) subset 3 (det_R L)^(-4).                  (15)
+
+This does not require that three be unramified: v(4)=0 at those
+primes and v(27)=3v(3). At other primes the inclusion is just
+the original integrality assertion.
+
+On the U-real dual line, I_cl=6||F||^2 in unit determinant
+coordinates. Thus the operator norm of this quadratic map of
+lines is six. The target subline in (15) has normalized
+determinant three, while the image has normalized determinant
+at most 6 delta(C). Consequently
+
+    3 <= 6 delta(C),
+    delta(C)>=1/2 > 96^(-1/5),                         (16)
+
+contradicting (1). Hence J and J_cl are nonzero on C_K.
+The associated traceless selfadjoint cubic resolvent is therefore
+separable and has no zero eigenvalue. This is an additional
+arithmetic restriction, not a rational-root or optimization theorem.
+
 ## Acquisition and the remaining branch
 
 The existing fixed-rank canonical supplier acquires S inside the
@@ -270,8 +305,18 @@ The preceding low-rank theorem handles first quartic ranks one
 and two. This note narrows rank four to a squarefree dual
 quartic with the bounds (6)--(7). It does not supply rational
 roots, a common apolar quadratic, an original minimum, or an
-algorithm for the remaining rank-four case. Rank three and a
-full semistable quartic bank also remain open in this route.
+exact optimizer for the remaining rank-four case. The
+[rank-three commutator construction](QUARTIC_RANK_THREE_COMMUTATOR_ORDER.md)
+now acquires an actual quadratic order with a controlled
+discriminant in rank three. The
+[spectral pair bank](QUARTIC_SPECTRAL_PAIR_BANK.md) acquires a
+finite bank in rank four and bounds the actual quadratic-order
+discriminant whenever its cubic resolvent is reducible. These
+structural transfers preserve whole-lattice minima without
+requiring a minimum at an individual site. Exact optimization
+over the resulting orders, the irreducible-resolvent image
+constraints and a full semistable quartic bank remain open in
+this route.
 
 The integral polynomial dual is the one already used in
 [binary-form descent](../../BINARY_FORM_DESCENT.md). The new
