@@ -1,5 +1,96 @@
 # Useful constructions to preserve across continuations
 
+Preserve the [exact endpoint different formula](QUADRATIC_ENDPOINT_DIFFERENT_BOUND.md).
+In the actual quadratic multiplier order, selfduality gives
+beta I I-dagger=Different^(-1). Invariant orbit-sum coordinates show
+that the SATURATED degree-k endpoint bank is I^k Different^(k-1),
+whose ordinary determinant is D^(k-1), D=Norm disc(O/R).
+The trace applies to the whole spectral fraction, including its
+different denominator; this retains odd-degree signs and every dyadic
+factor. For a rank-two canonical quartic piece, saturation gives
+D^15<=96^(2n). For rank one, normalize a generator to be fixed by
+Gamma^4(T) using Hilbert 90. The endpoint metric contributions then
+agree, giving delta(S)>=2D^(1/n) and D^5<=3^n.
+These exclude the next dyadic field in this canonical branch, but
+do not invalidate the separately valid upward tower transfer.
+Rank-one canonical quartic vanishing is itself automatic: restrict the
+integral catalecticant cubic to the projective line. A nonzero map
+S^3 to (det L)^6 and the diagonal norm bound would force
+delta(S)>=3*2^(2/3)>96^(1/5). No polarization denominator or
+all-rank tensor-semistability theorem is used in this line argument.
+
+For [upstairs profile selection](TRACE_PROFILE_CODIFFERENT_MENU.md),
+retain gamma in Different^(-1), gamma-dagger=gamma>0 and
+Tr_(E/K)(gamma)=6. A fixed trace does not specify gamma. A selected
+gamma also leaves integral invertible ideal allocations B satisfying
+B B-dagger=(gamma) Different; apply prescribed-generator readout
+to I B with target gamma/beta only after this equation is verified.
+The complete exponential menu is a priced fallback, not a QP bound.
+
+Preserve [quadratic minimum transfer](QUADRATIC_SITE_MINIMUM_TRANSFER.md).
+The actual dyadic extension gives L'=L+xi L and q'(a+xi b)=q(a)+q(b),
+even for nonfree L. An upstairs minimum decodes through its occupied
+original block. An irreducible site line in that extension has two nonzero
+blocks, so a site word through 2mu gives two original minima (cap twelve
+on the norm-six benchmark). More strongly, for a FREE unimodular canonical
+quartic pair, the integral antiunitary exchanges the sites orthogonally.
+Its diagonal quadratic field E is CM and adjoint-stable. Acquire
+O=E intersect End_Z(L) and pull back the ACTUAL L, with
+q=av_E(2 beta z z-dagger). Any exact minimum there decodes exactly;
+minimum-site containment is unnecessary. Keep the actual order and ideal:
+maximal-order saturation needs a separate minimum-preservation proof.
+This prices representation and decoding, not optimization over the new order.
+The metric-adapted field trick is already available generically: for
+diag(alpha,beta), the self-adjoint matrix with off-diagonal entries
+beta,alpha squares to alpha*beta. If that is a square u^2 in K,
+add diagonal entries 2u,-2u to obtain square 5u^2 and a genuine
+quadratic CM field. Keep the unimodularity hypothesis for adjoint
+stability of the actual multiplier order. This generic representation
+does not make the remaining optimization a new solved problem.
+
+For [quartic canonical rigidity](QUARTIC_CANONICAL_COMMON_ANNIHILATOR.md),
+distinguish an arbitrary singular pencil from an acquired canonical one.
+Every linear space of singular 3-by-3 Hankel matrices has dimension at
+most two. A pencil without a common quadratic kernel has a cubic
+Pluecker parametrization P_q; after primitive local saturation, its
+determinant pairing still lies in 16(det L)^8. The norm-one pairing
+then forces squared determinant scale at least four, larger than
+96^(1/5). A repeated-site jet plane has successive squared line slopes
+a^4 and 4a^2, hence scale 2a^3; canonical semistability forces a>=2.
+A non-pure jet line has scale at least 4a^2>=4. Thus verified canonical
+quartic vanishing gives a pure-power line or common squarefree quadratic
+support. For the free unimodular case, use the whole-lattice CM transfer
+above rather than imposing an unnecessary minimum-site containment
+condition. Its remaining optimization and the general nonfree extension
+still require separate arguments.
+
+For [harmonic-sector tensoring](HARMONIC_SECTOR_TENSOR_ACQUISITION.md),
+enumerate all 2^(floor(k/2)+1)-1 nonempty invariant supports when k=O(log n).
+Acquire each projected ACTUAL module and its saturated kernel. If h_j
+is sector dimension and kappa_j its power mass, the optimal metric
+weight is h_j/(H_A kappa_j). The exact determinant is the inherited
+determinant divided by the kernel determinant, times the metric weights;
+retain the real-order factor when extending back to R. Every nonconstant
+sector has a direction inverse: undo radial insertion and self-contract
+the remaining harmonic tensor. In real dimension d>2, subtract
+(ell-1)/[(d-1)(d+2ell-4)] times the contraction's trace. A genuine
+harmonic power gives a rank-one operator along its original direction;
+verify the whole feature and original lattice afterward. At d=4 the
+coefficient-image and eta-index bound closes the first-output power
+processor for EVERY invariant support on the norm-six family. It does
+not close affine, input-dependent or mixed-Galois corrections.
+
+For [Wronskian direction recovery](BINARY_WRONSKIAN_DIRECTION_READOUT.md),
+an acquired j-dimensional proper space in Sym^k(V) has a nonzero
+Wronskian of degree j(k-j+1). If its intersection with
+ell_v^(k-m+1) Sym^(m-1)(V) has dimension t, the factor ell_v has
+multiplicity at least max(0,t(k-m-j+t+1)). Positive excess gives a
+candidate original line without a pure-power containment promise.
+Take factor COEFFICIENTS as the primal direction. This complements
+apolar factors, whose KERNELS are the primal directions; neither rule
+substitutes for a minimum-coverage theorem. Tracing an entire irreducible
+quadratic extension site can span all K^2 and gives no proper cut.
+
 For [canonical catalecticant vanishing](CANONICAL_CATALECTICANT_VANISHING.md),
 keep the integral polarization cost. On Gamma_R^(2s)L let d=s+1,
 P_s=product_i binomial(s,i), and D(T)=det(a_(i+j)). For the first

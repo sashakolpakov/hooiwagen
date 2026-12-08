@@ -5,6 +5,87 @@ promised-family algorithms and new equivalent oracle problems do not count as
 completion. This audit checks that boundary, tests proposed approaches and
 improves a concrete implementation without claiming a general solver.
 
+The [endpoint different calculation](QUADRATIC_ENDPOINT_DIFFERENT_BOUND.md)
+now distinguishes the canonical quadratic algebra from a generic change
+of field. For its actual order O, let D be the absolute norm of the
+relative discriminant. The saturated degree-k endpoint bank is
+I^k Different^(k-1), with ordinary Gram determinant D^(k-1).
+For a free unimodular binary input with verified canonical quartic
+vanishing, a rank-two first piece gives D^15<=96^(2n). A rank-one
+piece gives the stronger D^5<=3^n: the acquired antiunitary forces
+equal metric contributions at the two sites. Both bounds retain
+all local saturation factors and are independent of coefficient height.
+For rank one, the required quartic vanishing is automatic: a nonzero
+integral cubic on the projective line would force its squared determinant
+scale to be at least 3*2^(2/3), above the canonical bound 96^(1/5).
+This argument needs neither polarization nor the tensor-semistability
+preprint. Rank two still requires the exact singularity test.
+The discriminant bounds exclude the next dyadic field and new rational quadratic
+composita, and force the acquired order to be maximal and unramified
+at three. They do not establish the vanishing premise for every input
+or price exact optimization over the remaining orders.
+
+The [quadratic-site transfer](QUADRATIC_SITE_MINIMUM_TRANSFER.md)
+uses the user's tower reminder to remove one of the coverage obligations.
+For a free unimodular binary input satisfying quartic canonical vanishing,
+the pair is exchanged by an acquired antiunitary and is orthogonal at every
+embedding. An irreducible pair defines a quadratic CM field. The ENTIRE
+original lattice and metric become a rank-one lattice over its computed
+multiplier order, with unchanged ordinary dimension and exact minimum
+decoding. No minimum-site containment assumption is needed for this
+transfer. Exact optimization over that new CM order remains unpriced.
+Such a unary CM reinterpretation can also be constructed directly from
+a binary Hermitian metric. The canonical argument proves compatibility
+of its specifically acquired site algebra; changing fields alone does
+not supply an easier optimizer.
+The prior dyadic tower separately preserves minima by the explicit
+identity q'(a+xi b)=q(a)+q(b), including nonfree inputs.
+
+The [codifferent profile menu](TRACE_PROFILE_CODIFFERENT_MENU.md)
+makes the latter optimization obligation explicit at constant profile six.
+An original word determines gamma=beta z z-dagger in the positive
+trace-six slice of the codifferent. This is an acquired affine lattice
+of real dimension n/2 inside a bounded box. After selecting gamma,
+one must also acquire an integral invertible ideal B with
+B B-dagger=(gamma) Different before prescribed-generator readout applies.
+The discriminant bound prices an exponential complete fallback;
+a quasipolynomial selection bound for these values and allocations
+has not been proved.
+
+The [quartic canonical theorem](QUARTIC_CANONICAL_COMMON_ANNIHILATOR.md)
+upgrades a verified vanishing equation to common support. For every
+unimodular integral projective binary input, an identically singular
+first canonical piece of Gamma^4 has dimension at most two. A moving
+quadratic-annihilator pencil has squared determinant scale at least
+four, exceeding the canonical upper bound 96^(1/5). Primitive local
+saturation, including ramification at two, is included in that bound.
+Semistability also excludes non-pure repeated-site cases. The result is
+a pure-power line or a common squarefree quadratic annihilator. This
+fixed-degree implication does not use the tensor-semistability preprint.
+Rank two still requires verified singularity; the rank-one vanishing
+argument above now removes that extra premise. The support theorem
+does not guarantee splitting over K or an original minimum in the pair.
+
+The [harmonic-sector supplier](HARMONIC_SECTOR_TENSOR_ACQUISITION.md)
+acquires every invariant harmonic-sector support at logarithmic tensor
+degree and fixed original rank. It retains the actual projected lattice
+and kernel index, supplies the optimal positive Gram on each support,
+and inverts genuine projected powers using any nonconstant sector.
+The finite support schedule has quasipolynomial total cost. On the
+norm-six family, however, every support still refuses the first
+approximate-shortest-output followed by the exact-cap power filter.
+This extends the earlier full-bank calculation to this entire invariant
+singular family; affine constraints, input-dependent supports and changed
+arithmetic banks remain separate possibilities.
+
+The [Wronskian readout](BINARY_WRONSKIAN_DIRECTION_READOUT.md)
+acquires a basis-independent polynomial from any proper binary tensor
+space. Its factors retain every direction with a sufficiently deep jet
+intersection, even when the space has no pure power or common polynomial
+factor. This complements the apolar decoder when individual sites move.
+It is polynomial in the written space; a uniform minimum-bearing jet
+intersection is not supplied by this readout alone.
+
 The [canonical catalecticant criterion](CANONICAL_CATALECTICANT_VANISHING.md)
 gives an exact sufficient test for acquiring apolar recurrences from the
 first canonical submodule of an even invariant-power bank. It includes

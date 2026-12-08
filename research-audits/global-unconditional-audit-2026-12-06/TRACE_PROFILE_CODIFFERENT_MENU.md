@@ -1,0 +1,313 @@
+# The exact trace-six codifferent menu and its realization cost
+
+The quadratic CM-order presentation of the original free unimodular
+binary lattice gives more than an arbitrary prescribed-value problem:
+selfduality identifies its full value ideal with the relative
+codifferent. The constant original profile six therefore lies in an
+explicit affine lattice of dimension \(n/2\), with a bounded positive
+box. A supplied value is realized by a precise integral-ideal equation
+followed by the Lenstra--Silverberg prescribed-generator test.
+
+This note prices a complete fallback. If the relative discriminant
+norm is \(\exp(O(n))\), the resulting decision and original-word
+construction cost \(2^{O(n^2)}\operatorname{poly}(\beta_{\rm in})\), with a
+fixed original-bit exponent. This is **not** a quasipolynomial bound,
+and existence of a positive codifferent value alone does not certify
+an original word. The new step is the exact codifferent and
+discriminant accounting in the acquired CM order; affine enumeration
+and prescribed-value ideal allocation are established prior tools.
+
+The root, proof auditor, Socratic peer and as-of auditor completed
+full saved-text review and returned PASS. No mathematical program,
+source call, experiment, build or replay was executed.
+
+## The exact input and the scope of profile six
+
+Use the irreducible field case of
+[quadratic-site minimum transfer](QUADRATIC_SITE_MINIMUM_TRANSFER.md).
+Let \(K=\mathbb Q(\zeta_{2n})\), \(R=\mathcal O_K\), \(F=K^+\),
+and \(E/K\) be the acquired quadratic CM field. Write
+
+* \(\dagger\) for complex conjugation on \(E\);
+* \(\sigma\) for the nontrivial **\(K\)-linear** involution of \(E/K\);
+* \(O=E\cap\operatorname{End}_{\mathbb Z}(L)\) for the actual
+  multiplier order;
+* \(I\subset E\) for the actual invertible fractional \(O\)-ideal
+  representing the original lattice;
+* \(\beta\in E^+\) for its totally positive metric coefficient.
+
+These involutions commute, but they are not interchangeable. The
+exact original Hermitian metric is
+\[
+ H(a,b)=\operatorname{Tr}_{E/K}(\beta a b^\dagger),
+ \qquad
+ q(a)=\frac1n\operatorname{Tr}_{E/\mathbb Q}(\beta aa^\dagger).
+ \tag{1}
+\]
+The underlying \(R\)-Hermitian lattice is selfdual. All the data in
+(1), including the original-coordinate inverse, are explicitly
+acquired by the preceding transfer. No replacement by
+\(\mathcal O_E I\) is made here. In complexity statements, the
+written input length is denoted by \(\beta_{\rm in}\), to
+distinguish it from the metric coefficient \(\beta\).
+
+The target in this note is
+\[
+                  H(z,z)=6\in K,\qquad z\in I.
+ \tag{2}
+\]
+This implies original squared energy six. Conversely an energy-six
+word need not have the constant profile (2). The procedure decides
+the whole energy-six shell only in a family with an independently
+proved constant-profile statement, such as the relevant
+[norm-six benchmark](../../INDECOMPOSABLE_NORM_SIX_NEIGHBORS.md).
+
+## Selfduality fixes the value ideal
+
+Let
+\[
+ C=O^\vee
+   =\{a\in E:\operatorname{Tr}_{E/K}(aO)\subset R\},
+ \qquad \mathfrak D=C^{-1},
+ \qquad D=N_{K/\mathbb Q}\operatorname{disc}(O/R).
+ \tag{3}
+\]
+Here \(D\) is a positive integer. A quadratic order over a DVR is
+locally monogenic, so \(C\) and \(\mathfrak D\) are invertible
+\(O\)-ideals. Trace matrices and integer normal forms acquire them
+in polynomial written-bit cost. The relative discriminant identity
+is \(N_O(\mathfrak D)=D\), where \(N_O(J)=[O:J]\) for an integral
+invertible ideal, extended multiplicatively to fractional ideals.
+
+The Hermitian dual of \(I\) is
+\[
+ I^{\#_H}=\beta^{-1}C(I^\dagger)^{-1}.
+\]
+Indeed the trace-dual of \(I^\dagger\) is
+\(C(I^\dagger)^{-1}\), checked locally where the ideal is principal.
+Selfduality therefore gives the exact ideal identity
+\[
+                  \boxed{\ \beta I I^\dagger=C.\ }
+ \tag{4}
+\]
+In particular the value \(\gamma=\beta zz^\dagger\) of every
+nonzero \(z\in I\) belongs to \(C\cap E^+\) and is totally positive.
+The equation (2) becomes
+\[
+ \gamma\in C\cap E^+,\qquad \gamma\gg0,\qquad
+                  \operatorname{Tr}_{E/K}\gamma=6.
+ \tag{5}
+\]
+
+There is a useful normalization check. Since
+\(N_E(\beta)=N_{E^+}(\beta)^2\), norming (4) yields
+\[
+ N_E(\beta)N_O(I)^2=D^{-1}.
+ \tag{6}
+\]
+Thus \(D\) is an integer square. This is a consequence of this
+selfdual presentation, not a claim about every quadratic CM order.
+For the same reason the elementary numerical-square test on
+\(N_O((\gamma)\mathfrak D)\) supplies no additional pruning for
+the candidates in (5). The ideal equation below is stronger.
+
+## The affine value lattice and its local denominators
+
+The inclusion \(O\subset C\) follows from integrality of the trace
+of elements of \(O\). In particular \(3\in C\). Define
+\[
+ T=C\cap E^+\cap\ker\operatorname{Tr}_{E/K}.
+\]
+It is a full integer lattice in the trace-zero \(F\)-line inside
+\(E^+\), of ordinary rank \(s=[F:\mathbb Q]=n/2\). Rational linear
+equations and HNF give its exact basis. All candidates are exactly
+\[
+ \gamma=3+t,\quad t\in T,\qquad
+                |\tau(t)|<3\quad\hbox{for every real embedding}.
+ \tag{7}
+\]
+The trace condition gives \(\sigma(t)=-t\); positivity of both
+\(3+t\) and \(3-t\) is precisely the box in (7).
+
+For clarity, over a localization \(D_0=R_{\mathfrak p}\), write
+\(O_{\mathfrak p}=D_0+D_0\tau\), put
+\(t_0=\tau+\sigma\tau\), and set \(\delta=\tau-\sigma\tau\).
+The trace-dual computation gives
+\[
+ C_{\mathfrak p}=\delta^{-1}O_{\mathfrak p},\qquad
+ \operatorname{Tr}_{E/K}\frac{a+b\tau}{\delta}=b.
+\]
+Consequently the entire local trace-six slice is
+\[
+ \frac{a+6\tau}{\delta}
+       =3+\frac{a+3t_0}{\delta},\qquad a\in D_0,
+ \quad\hbox{that is,}\quad 3+\delta^{-1}D_0.
+ \tag{8}
+\]
+The additional \(\dagger\)-reality constraint is still imposed.
+Formula (8) explains why these values need not be integral elements
+of \(R\), or of \(O\). The denominator is the actual relative
+different, including conductor contributions.
+
+For \(t\) in (7),
+\[
+ t^2\in F,\quad 0\leq\tau(t^2)<9,\qquad
+ \gamma\sigma\gamma=9-t^2\in F_{\gg0}.
+ \tag{9}
+\]
+These are exact extra algebraic equations. They do **not** make
+\(t^2\) integral: locally \(t^2\in\delta^{-2}D_0\). Thus the
+existing complete bounded-energy Fourier lists of integral dyadic
+profiles do not apply to (9) without a further denominator argument.
+
+## A complete menu with a dimension-only exponential bound
+
+Use the norm \(\|a\|_1=\operatorname{av}_E|a|\) on the real
+trace-zero space. If \(0\ne a\in C\), then \(aO\subset C\), so
+the index identity and AM--GM give
+\[
+ |N_Ea|\geq D^{-1},\qquad
+             \|a\|_1\geq g:=D^{-1/(2n)}.
+ \tag{10}
+\]
+Distinct \(t\)'s in (7) are therefore \(g\)-separated and belong
+to the radius-three ball centered at zero. Disjoint radius-\(g/2\)
+balls, using volume in the actual \(s\)-dimensional space, imply
+\[
+       \#\{\gamma\hbox{ satisfying (5)}\}
+            \leq (1+6/g)^s=(1+6D^{1/(2n)})^{n/2}.
+ \tag{11}
+\]
+This counts values, not original words.
+
+For a constructive list use the rational squared metric
+\(\operatorname{av}_E(t^2)\) on \(T\). Every eligible \(t\) has
+length less than three, while every nonzero lattice vector has
+length at least \(g\) by (10). In a \(3/4\)-LLL basis every
+Gram--Schmidt length is at least \(2^{-(s-1)/2}g\). Standard exact
+bounded enumeration, including failed prefixes, thus costs
+\[
+ 2^{O(s^2)}(1+3/g)^{O(s)}\operatorname{poly}(\beta_{\rm in}).
+ \tag{12}
+\]
+Retain only the exact positivity and trace tests (5). Positivity
+can be tested by the trace form of multiplication by \(\gamma\)
+on the totally real algebra \(E^+\). No floating-point sign oracle
+is assumed. Original coordinate bit sizes are bounded by the
+written inverse Gram and the radius, so the polynomial exponent
+in \(\beta_{\rm in}\) is fixed, independent of \(n\).
+
+This is the existing
+[affine-profile enumeration](../dyadic-single-row/AFFINE_PROFILE_SEARCH_AUDIT.md#searching-a-supplied-space)
+applied to this newly identified full trace slice. The
+[endpoint different bound](QUADRATIC_ENDPOINT_DIFFERENT_BOUND.md)
+gives \(D^{15}\leq96^{2n}\) in the canonical rank-two case and
+the stronger \(D^5\leq3^n\) in its rank-one case. Hence uniformly
+\(g\geq96^{-1/15}\), (11) is constant to the power \(n\), and
+(12) is \(2^{O(n^2)}\operatorname{poly}(\beta_{\rm in})\).
+These estimates do not bound either cost quasipolynomially.
+
+## Realization requires an ideal allocation as well as a value
+
+Fix a candidate \(\gamma\) in (5) and put
+\[
+       w=\gamma/\beta,\qquad A_\gamma=(\gamma)\mathfrak D.
+ \tag{13}
+\]
+The latter is an integral invertible \(O\)-ideal because
+\(\gamma\in\mathfrak D^{-1}\). A word \(z\in I\) with
+\(\beta zz^\dagger=\gamma\) determines an integral invertible
+ideal
+\[
+ J=(z)I^{-1}\subset O,\qquad
+                       JJ^\dagger=A_\gamma.
+ \tag{14}
+\]
+Conversely, for any integral invertible \(J\) satisfying (14),
+the fractional ideal \(B=IJ\subset I\) satisfies
+\[
+                    BB^\dagger=wO.
+ \tag{15}
+\]
+The deterministic polynomial-time prescribed-generator theorem
+then tests and constructs a generator \(z\) of \(B\) with
+\(zz^\dagger=w\). It belongs to \(I\), and the exact original
+inverse verifies (2). Every word satisfying (2) supplies an
+accepted pair \(\gamma,J\), and every returned word satisfies
+(2). Finding one generator per accepted pair suffices for decision
+and search; no enumeration of every root-of-unity multiple is
+needed.
+
+This uses exactly
+[Lenstra--Silverberg, Theorem 1.3](https://arxiv.org/html/1706.07373v3):
+the CM order, ideal, positive element and equality (15) are all
+supplied and checked. It is not a call to an unrestricted principal
+ideal or prescribed-length oracle. In particular fixing \(\gamma\)
+does not specify \(zO\), and \(z\) need not generate \(I\).
+
+The same value-to-ideal mechanism is already present in
+[the unary profile allocation audit](UNARY_PROFILE_ALLOCATION_BOUND.md)
+and its cited earlier routes. The additional issue here is that
+\(O\) can be nonmaximal. One may not replace (14) by unqualified
+Dedekind prime allocations, discard conductor congruences, or
+include noninvertible ideals without a separate justification.
+
+## A factoring-free full cost for the ideal step
+
+AM--GM applied to the positive pair
+\(\gamma,\sigma\gamma\), of sum six at every embedding, yields
+\[
+ N_E\gamma\leq3^{2n},\qquad
+ N_O(J)^2=N_O(A_\gamma)=N_E\gamma\,D
+                       \leq3^{2n}D.
+ \tag{16}
+\]
+Thus every necessary \(J\) has index at most
+\(M=\lfloor3^n\sqrt D\rfloor\). Enumerate all column-HNF
+sublattices of \(O\simeq\mathbb Z^{2n}\) of index at most \(M\).
+Check multiplication stability under a written basis of \(O\),
+compute the colon \(J^{-1}=(O:J)\), test \(JJ^{-1}=O\), and
+finally test (14). All these tests are exact polynomial bit work
+per written candidate. Apply (15) only to survivors.
+
+This enumeration has an elementary \(M^{O(n)}\) bound. There are
+at most \(M^{2n}\) positive diagonal tuples to consider. For a
+tuple of product at most \(M\), the number of reduced
+off-diagonal HNF entries is at most \(M^{2n-1}\). The entries have
+\(O(\log M)\) bits in the fixed original order basis. This bound
+explicitly charges all rejected tuples and all conductor choices;
+it neither factors the order discriminant nor enumerates an
+unpriced class group.
+
+Combining (12) and (16) gives a complete deterministic decision
+and search for (2) in
+\[
+ 2^{O(n^2)}D^{O(n)}\operatorname{poly}(\beta_{\rm in}).
+ \tag{17}
+\]
+In particular \(D=\exp(O(n))\) gives
+\(2^{O(n^2)}\operatorname{poly}(\beta_{\rm in})\). This deliberately
+coarse fallback is not claimed to improve general exponential
+lattice search. It makes the full CM-order endpoint and its
+original-bit dependence explicit, with no hidden ideal-allocation
+oracle.
+
+## What the equations do and do not settle
+
+The norm/trace equations (8), (9), (14) and (15) retain substantially
+more than a bare box. They give a complete finite test and preserve
+the actual original fibers. The affine box is always nonempty:
+\(\gamma=3\) belongs to it. Its existence therefore cannot prove
+that the original lattice has profile six. Ideal allocation and
+the prescribed-generator test are essential.
+
+The relative discriminant bound controls the separation (10) and
+the cofactor norm (16), but the displayed bounds remain
+exponential. In particular it can still permit exponentially
+large conductor index. Neither the fractional identity (9) nor
+the automatic norm-square property (6) has been proved here to
+compress the menu or the realization tests to quasipolynomial
+cost. A useful next theorem would have to price that compression,
+or bypass it while retaining the exact word fibers. The prior
+Fourier, changed-support, signed-ideal and tensor methods remain
+available; this accounting is not a lower bound against them.

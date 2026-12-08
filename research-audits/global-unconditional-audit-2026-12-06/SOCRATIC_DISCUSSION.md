@@ -1,5 +1,172 @@
 # Socratic audit record, 6 December 2026
 
+## 7 December: the canonical extension has a bounded different
+
+**Root:** A compatible CM presentation exists generically, so changing
+fields alone has not simplified SVP. Does the canonical endpoint tensor
+bank put an arithmetic restriction on its PARTICULAR quadratic order?
+
+**Peer and proof auditor, independently:** Yes. Locally write
+O=A+A tau and Delta=tau-sigma(tau). The endpoint tensor with coefficient
+x has orbit coordinates Tr(x(-sigma(tau))^(k-i)/Delta^k).
+Their integrality is exactly x in Delta^(k-1)O. Therefore the actual
+saturated endpoint ideal is J_k=I^k Different^(k-1), with no discarded
+binomial or ramified factors. Selfduality gives
+beta I I-dagger=Different^(-1), so J_k's dual quotient has index
+D^(k-1). For rank two, the canonical quartic piece IS this whole bank,
+and its small slope gives D^15<=96^(2n).
+
+**Proof auditor:** Rank one does not inherit the determinant bound of
+the full rank-two bank. That inference needs another argument.
+
+**Root:** Its line is preserved by Gamma^4(T). Can Hilbert 90 make a
+generator fixed, so that the antiunitary swaps equal-sized endpoint
+components?
+
+**Peer and proof auditor, independently:** Yes. For that generator x,
+h=beta^4 x x-dagger lies in F and is positive. Writing S=Cx gives
+delta(S)=2 Norm_K(h C Cbar)^(1/n). Extending S to the order and
+using Different^2=disc(O/R) O gives h C Cbar subset disc(O/R).
+Hence delta(S)>=2D^(1/n), and the canonical bound yields D^5<=3^n.
+This handles the actual rank-one lattice without substituting the
+full bank's slope. Both cases exclude the next cyclotomic quadratic
+field, while the old upward tower remains a valid minimum transfer.
+
+**Root:** Does rank one still need an extra vanishing assumption?
+
+**Peer and proof auditor:** No. The catalecticant restricts to an
+integral map S^3 to (det L)^6, with no polarization loss. If nonzero,
+its diagonal norm bound would force delta(S)>=3*2^(2/3), contradicting
+delta(S)<=96^(1/5). Thus the rank-one branch is automatic. Rank two
+still needs the exact cubic-restriction test, and a higher-rank first
+piece cannot satisfy quartic singularity.
+
+**Root:** Does this make the remaining upstairs minimization affordable?
+
+**Results auditor:** It removes coefficient-height dependence from
+the discriminant bound, but not the dimension dependence of selection.
+At original profile six, gamma=beta z z-dagger must lie in the positive
+trace-six codifferent slice. This is an explicit bounded affine lattice
+of real dimension n/2. Distinct values have a norm separation controlled
+by D, giving an exponential packing bound. A selected gamma still
+requires integral invertible ideal allocations B with
+B B-dagger=(gamma) Different, followed by prescribed-generator readout
+on I B. The complete fallback is charged; no QP bound follows merely
+from finiteness or a discriminant with O(n) bits.
+
+The [different theorem](QUADRATIC_ENDPOINT_DIFFERENT_BOUND.md) and
+[profile menu](TRACE_PROFILE_CODIFFERENT_MENU.md) record the exact
+arithmetic and remaining cost. No mathematical program or experiment
+was executed. Uniform canonical vanishing and QP selection of the
+remaining values and ideals are still unproved.
+
+## 7 December: retaining the tower's exact minimum transfer
+
+**User:** Can we recover the original minimum from a minimum over
+the quadratic extension, as in the tower construction?
+
+**Root and auditors:** Yes. The actual dyadic extension gives
+L'=L+xi L and q'(a+xi b)=q(a)+q(b), even for nonfree modules.
+An upstairs minimum decodes through its occupied block. A vector
+on an irreducible site line through 2mu has two nonzero blocks,
+both original minima; the corresponding norm-six cap is twelve.
+
+**Root:** The free unimodular canonical pair has further structure.
+The determinant orientation supplies an integral antiunitary T with
+T^2=-1. Its fourth tensor action preserves the canonical piece and
+its unique reduced support. Does that make the extension metric-compatible?
+
+**Peer, proof auditor and results auditor:** Yes. T exchanges the
+two sites orthogonally at every embedding. Their diagonal quadratic
+K-algebra is adjoint-stable and, in the nonsplit case, is a CM field E.
+Pull the ENTIRE original lattice back along a cyclic vector. Integer
+linear algebra acquires its multiplier order O=E intersect End_Z(L),
+and trace pairing gives the positive metric q=av_E(2 beta z z-dagger).
+Every minimum of this actual unary order-lattice maps back exactly.
+
+**Root:** This removes minimum-site containment from this route.
+The full-rank trace observation only ruled out a proper linear cut.
+
+**Auditors:** Keep the original lattice rather than its maximal-order
+saturation. The transfer preserves ordinary dimension and has fixed
+polynomial bit cost after canonical acquisition. Exact optimization
+over this new CM order is still unpriced. A prescribed-generator
+algorithm is not arbitrary SVP: original profile six fixes a relative
+trace, not the entire upstairs Hermitian value.
+
+The [saved transfer](QUADRATIC_SITE_MINIMUM_TRANSFER.md) records these
+distinctions and the positive construction. No mathematical program
+or experiment was executed.
+
+**Results auditor and root, prior-scope correction:** A compatible
+quadratic CM field can also be constructed directly from a diagonal
+binary Hermitian metric, using a self-adjoint two-by-two matrix. This
+is the existing metric-adapted field-transfer principle. The canonical
+argument shows that its particular acquired site algebra is compatible;
+existence of an exact unary representation is not itself a new optimizer
+or a global coverage theorem. The multiplier-order minimum still carries
+the original optimization problem.
+
+## 7 December: canonical arithmetic supplies more rigidity than a pencil alone
+
+**Root and auditors:** Singularity alone does not force common apolar
+sites. The quartic pencil span{X^3Y,XY^3} has singular catalecticants
+everywhere but moving quadratic kernels. Its Wronskian is proportional
+to X^3Y^3 and recovers the two exceptional axes. A general acquired
+proper binary space likewise has a finite Wronskian divisor, with a
+precise excess-jet-intersection coverage rule. This complements apolar
+readout without establishing minimum capture.
+
+**Root:** The bad pencil has squared determinant scale four in the
+standard chart, whereas a first canonical Gamma^4 piece has scale at
+most 96^(1/5). Does that exclusion survive a nonfree input and primitive
+saturation in a different chart?
+
+**Results auditor and proof auditor:** Yes. An adjugate argument
+classifies a pencil without a common kernel by a quadratic q. Its
+explicit cubic Pluecker coordinates retain divisibility by sixteen
+in the determinant pairing even after local content is removed at a
+ramified dyadic prime. The pairing has operator norm at most one, so
+every saturated realization has squared determinant scale at least
+four. This is an arithmetic exclusion, not a chosen-coordinate estimate.
+
+**Root and proof auditor:** The singular Hankel space also has dimension
+at most two. A moving pencil forces any larger space into a symmetric
+compression space, which the nondegenerate Hankel constraint cuts back
+to dimension two. Finally, a repeated-site jet plane has line slopes
+a^4 and 4a^2. Semistability makes its determinant scale at least sixteen;
+a non-pure jet line has scale at least four. Thus canonical quartic
+vanishing gives a pure-power line or a common squarefree quadratic.
+
+**Peer:** This is genuine additional rigidity from the acquired
+canonical piece. The quadratic can still be irreducible over K, and
+its support need not contain a minimum. Tracing every multiple of an
+extension site fills K^2; it does not turn the scheme into a proper
+original cut. The degree-four argument does not establish a uniform
+higher-degree or minimum-coverage theorem.
+
+**Root and peer:** A separate tensor correction can be fully priced:
+try all invariant harmonic-sector supports. At logarithmic degree
+there are only polynomially many subsets. Orthogonal projection and
+integer normal forms retain the actual arithmetic image, and each
+support has explicit maximum-determinant metric weights. Any retained
+nonconstant sector permits a direction inverse by self-contraction,
+followed by exact full-feature and original-word checks.
+
+**Peer and auditors:** Its whole first-output power processor still
+fails on the norm-six family. The matrix coefficient model bounds
+every support's determinant while charging the eta-index between real
+and complex coordinates. The result includes the singular top-harmonic
+bank and all mixtures of invariant sectors. It leaves affine shell
+conditioning, input-dependent subspaces and changed arithmetic banks
+open; it is not a general obstruction to tensoring over sparse subsets.
+
+The saved [quartic theorem](QUARTIC_CANONICAL_COMMON_ANNIHILATOR.md),
+[Wronskian processor](BINARY_WRONSKIAN_DIRECTION_READOUT.md), and
+[harmonic support supplier](HARMONIC_SECTOR_TENSOR_ACQUISITION.md)
+contain the proofs, exact arithmetic and scope. No mathematical program
+or experiment was executed. The global unconditional goal remains open.
+
 ## 7 December: canonical submodules and an acquired vanishing equation
 
 **Root and proof auditor:** The middle catalecticant determinant is an
