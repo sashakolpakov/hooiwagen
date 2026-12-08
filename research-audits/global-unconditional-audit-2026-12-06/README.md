@@ -15,6 +15,51 @@ call charged. Existing height compression preserves a fixed polynomial
 exponent on the original written input. This does not construct that
 decoder or turn the numerical thresholds into a fixed energy cap.
 
+The [integral PSD capture theorem](PRIMITIVE_INTEGRAL_PSD_CAPTURE.md)
+now gives an exact formulation at that arbitrary binary-written bound B.
+The primitive promise implies mu>B/2; every nonzero integral positive-
+semidefinite matrix of trace cost below 2mu is a primitive integer vector
+square. Thus positivity, Tr(GF)<=B and linear diagonal parity constraints
+capture precisely the original target words, including nonfree inputs.
+The affine matrix lattice, height bounds and readout are polynomially
+priced. Acquiring an integral point in this slice remains open.
+
+There are two newly priced operations on acquired CM orders. The
+[trace-ball algorithm](CM_ORDER_TRACE_BALL_ACQUISITION.md) lists EVERY
+order element at each fixed cap B, even when the relative rank r varies.
+Only field components of total degree at most B can be active; integral
+characteristic coefficients, Fourier profile lists and exact roots give
+cost (r+1)^O(B) 2^(K_B log^2(2n)) times a fixed polynomial in the written
+input. All failed subsets and root proposals are charged. In the FREE
+canonical cubic source, two bounded spanning order probes give complete
+ordinary-energy-at-most-six readings; in a cubic field one bounded
+nonconstant probe suffices. Their uniform existence is still unproved.
+
+The [Hermitian class algorithm](CM_ORDER_HERMITIAN_CLASS_RELATIONS.md)
+computes relations among SUPPLIED norm-compatible ideals over ANY CM
+order in quantum-polynomial written time. Actual codifferent-compatible
+models admit deterministic prescribed-isometry comparison. Twisting each
+projective cubic model by its inverse determinant ideal gives explicit
+order-two ratio classes, so supplied parity-mask class constraints reduce
+to linear algebra over F_2. This acquires neither candidate models nor
+a short reference, and it does not solve general valuation windows.
+
+For an acquired integral selfdual projective binary source in the
+canonical quartic rank-four branch, the
+[reflection supplier](CANONICAL_REFLECTION_CAP_TWO_SUPPLIER.md)
+lists the COMPLETE ORIGINAL NONZERO energy-at-most-two ball in polynomial
+written time. Integral reflections force every profile h dividing 2
+onto at most six acquired sextic-zero K-lines. A quarter-turn rules out
+h dividing 1-i, so only constant profile two remains at this cap; at
+most six prescribed-generator calls and O(n) phase proposals list it.
+A cubic-field resolvent has no such nonzero word. More generally, the complete
+h-dividing-2 slice at cap B costs 2^O((1+B^2)log^2(2n)) times a fixed
+polynomial in the written input and log B, hence is QP for polylogarithmic
+B. A successful free-source cap-two query also supplies the prior
+known-anchor ordinary-six readout. Empty queries and profiles outside
+this reflective slice still require further acquisition; neither
+general ordinary-six coverage nor arbitrary minimum optimization follows.
+
 The [primitive orbit-span decoder](PRIMITIVE_ORBIT_SPAN_AND_TENSOR_SEPARATOR.md)
 now handles an arbitrary binary-written bound B from a SUPPLIED rational
 span of the ordinary squares of one target root orbit. Simultaneous

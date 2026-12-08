@@ -11,6 +11,55 @@ adaptive failure probabilities. Height compression retains the fixed
 polynomial original-bit exponent. The primitive decoder and a bounded
 numerical cap are not supplied by this outer reduction.
 
+Use [ordinary integral PSD capture](PRIMITIVE_INTEGRAL_PSD_CAPTURE.md)
+under the primitive-coset promise, at arbitrary binary-written B.
+The promise gives mu>B/2. Every nonzero integral symmetric PSD matrix
+outside the primitive vector squares costs at least 2mu, so
+Tr(GF)<=B plus the linear parity condition on diag(F) captures exactly
+the requested original words. Acquire the affine matrix lattice and
+polynomial-height box, retaining ordinary integer coordinates rather
+than a balanced field covariance. An integer PSD point is still needed;
+the continuous relaxation is not its supplier.
+
+Acquire [complete fixed-cap order trace balls](CM_ORDER_TRACE_BALL_ACQUISITION.md)
+in any involution-stable order of an etale CM algebra over the dyadic
+base. A nonzero component costs its relative degree, leaving total
+active degree at most B. Characteristic coefficients have Fourier-list
+budgets controlled by acquired positive-profile moments; exact field
+roots and ORIGINAL order membership give all elements. At fixed B the
+cost is (r+1)^O(B) 2^(K_B log^2(2n)) poly(written input), with every
+failed subset and fixed input-bit exponent charged. In the free cubic
+source, bounded spanning probes then give integral theta readings and
+complete ordinary-six output. Neither the order's discriminant bound
+nor this list proves that an affordable spanning frame exists.
+
+Use [general CM Hermitian class states](CM_ORDER_HERMITIAN_CLASS_RELATIONS.md)
+for supplied norm-compatible ideals. Uniform LS reduced bounds and
+a compact root-of-unity phase register price the relations over ANY
+CM order, without an ordinary class-group or principal-different oracle.
+Ratios of compatible objects cancel the same codifferent. For projective
+cubic models, J=D^(-1)I and alpha_0=alpha/d retain compatibility and
+give J^2=(1/(2delta))O^vee. Ratio classes therefore have explicit
+order-two witnesses; supplied parity masks and linear pins are decoded
+over F_2. Keep model acquisition, original anchor transport and general
+bounded valuation windows separate.
+
+Use the [canonical reflection supplier](CANONICAL_REFLECTION_CAP_TWO_SUPPLIER.md)
+for the ENTIRE ORIGINAL NONZERO cap-two ball of an integral selfdual projective
+binary source in canonical rank four. When h divides 2, g=i r_x is an
+integral determinant-one unitary symmetry; the nonzero quartic invariants
+force it to fix F, hence T(x)=0. The quarter-turn excludes h dividing
+1-i, leaving only h=2 at cap two. On each of at most six original
+K-lines, the cofactor ideal is uniquely dyadic: one prescribed-generator
+test and all root phases give the complete profile. Thus cap two costs
+at most six such calls and O(n) proposals; the cubic-field branch has no
+nonzero word at this cap.
+At arbitrary B, complete Fourier profiles plus the same decoder list
+the entire h-dividing-2 slice in 2^O((1+B^2)log^2(2n)) poly(input bits+log B).
+Keep the known determinant-line embedding gate for anchor completion
+(automatic in the free selfdual case), and keep higher nonreflective
+profiles outside this coverage.
+
 For an arbitrary numerical primitive-coset bound B, a supplied
 [quadratic orbit span](PRIMITIVE_ORBIT_SPAN_AND_TENSOR_SEPARATOR.md)
 has a polynomial original-word decoder. Recover its contraction image,

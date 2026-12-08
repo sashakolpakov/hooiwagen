@@ -1,5 +1,71 @@
 # Socratic audit record, 6 December 2026
 
+## 8 December: integral PSD capture, CM-order algorithms and original cap two
+
+**Root:** Can the primitive-coset formulation retain arbitrary numerical
+B while simplifying the tensor equations?
+
+**Proof auditor:** Yes. The promise gives mu>B/2. An integral symmetric
+PSD matrix that is not a primitive vector square has trace cost at least
+2mu. Consequently F>=0, Tr(GF)<=B and the linear diagonal parity
+condition capture precisely the requested original word squares,
+including nonfree inputs. The affine lattice, candidate heights and
+readout are polynomially acquired. Finding an integral PSD point is
+still the missing operation; ordinary PSD feasibility is insufficient.
+[Exact primitive PSD capture](PRIMITIVE_INTEGRAL_PSD_CAPTURE.md)
+
+**Root:** Can the cubic order now supply actual bounded elements?
+
+**Socratic peer:** Yes. More generally any acquired CM order over the
+dyadic base has a complete fixed-cap trace-ball list. Only components
+of total relative degree at most B can be nonzero. Integral characteristic
+coefficients lie in complete Fourier banks with acquired moment budgets;
+exact roots and original-order tests recover every element. The cost is
+(r+1)^O(B) 2^(K_B log^2(2n)) poly(written input), with fixed input-bit
+exponent and every failed subset charged. For the FREE canonical cubic
+source, two bounded spanning probes give all ordinary-six readings;
+a cubic field needs one nonconstant probe and its square. Uniform
+existence of such a short frame remains open.
+[Complete CM-order trace-ball acquisition](CM_ORDER_TRACE_BALL_ACQUISITION.md)
+
+**Root:** Does the codifferent prevent using the ideal algorithms?
+
+**Results auditor:** It does not prevent exact comparison of two supplied
+compatible models: their ratio cancels the codifferent and fits LS.
+The discrete Hermitian class-state proof also extends to ANY CM order,
+using uniform reduced presentations and compact coherent root phases.
+For projective cubic sources, the inverse determinant twist gives an
+explicit corrected-square generator. Ratios have order at most two,
+so supplied parity-mask class constraints are solved over F_2 in quantum
+polynomial written time. Candidate models, a short reference and nonlinear
+valuation windows are not supplied by this operation.
+[CM Hermitian relations and projective parity masks](CM_ORDER_HERMITIAN_CLASS_RELATIONS.md)
+
+**Root:** Is the new original-word coverage only the earlier strict
+tensor-square cap below eight?
+
+**All reviewers:** The canonical reflection argument now lists the
+ENTIRE ORIGINAL NONZERO energy-at-most-two ball in polynomial written
+time after canonical-source acquisition,
+for integral selfdual projective binary sources in canonical quartic
+rank four. Whenever h divides 2, the integral reflection's determinant-one
+normalization fixes the canonical dual quartic and forces T(x)=0.
+A quarter-turn excludes every h dividing 1-i; trace-two rigidity then
+leaves only h=2 at cap two. The at most six original line intersections
+have uniquely pinned dyadic cofactors, so six prescribed-generator
+calls and O(n) phase proposals recover the complete ball. A cubic-field
+resolvent has no nonzero word at this cap.
+
+**Results auditor:** The same decoder and complete Fourier profiles
+list the full reflective h-dividing-2 slice at cap B in
+2^O((1+B^2)log^2(2n)) poly(input bits+log B), with every failed proposal
+charged. Thus polylogarithmic caps are affordable for this slice. A
+successful cap-two query on a free source gives the prior known-anchor
+ordinary-six completion. No anchor is supplied by an empty list, and
+nonreflective profiles remain outside this theorem. The global minimum
+goal still needs uniform acquisition beyond these operations.
+[Canonical reflection supplier](CANONICAL_REFLECTION_CAP_TWO_SUPPLIER.md)
+
 ## 8 December: arbitrary-cap orbit readout and two cubic acquisitions
 
 **Root:** Can an exact minimum over the quadratic extension recover the
