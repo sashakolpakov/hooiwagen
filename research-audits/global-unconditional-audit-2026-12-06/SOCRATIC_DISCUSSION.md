@@ -1,5 +1,61 @@
 # Socratic audit record, 6 December 2026
 
+## 8 December: the tower recovery question and the exact image
+
+**User:** Can a minimum over the quadratic extension recover an original
+minimum, as in the tower construction?
+
+**Root and peer:** Yes. The full next-dyadic scalar extension satisfies
+q'(a+eta b)=q(a)+q(b), so every minimum has one occupied coefficient
+block, which is an original minimum. For an acquired nonsplit orthogonal
+pair over a quadratic extension, the ACTUAL projected image M=P_+L
+satisfies mu(M)=mu(L)/2 and has inverse y to y+sigma(y). Hence an exact
+image minimum also recovers an original minimum even when neither site
+contains a nonzero original word. The earlier warning applies to a site
+intersection or an enlarged ideal, not to this projected-image theorem.
+[Exact descent and tower identity](QUADRATIC_PROJECTOR_MINIMUM_DESCENT.md)
+
+**Root:** Does the larger scalar field itself make that minimum easier
+to find?
+
+**Results auditor and independent reviewers:** The image Gram is G/2,
+so the representation alone gives no new optimization bound. Moreover,
+in the irreducible cubic spectral branch the actual rational image has
+scalar stabilizer exactly K and its lattice has multiplier order exactly
+R. Any nonscalar stabilizer would produce a K-defined spectral pair and
+a real K-eigenvalue, contradicting cubic irreducibility. This proves the
+precise scalar obstruction for that image; it does not prove the branch
+occurs or rule out other algorithms.
+[Scalar-stabilizer proof, Section 5](QUARTIC_SPECTRAL_PAIR_BANK.md#the-irreducible-image-has-exactly-the-original-scalar-multipliers)
+
+**Root:** Can another fixed tensor degree force a useful pair without
+assuming tensor semistability or a generic polynomial-rigidity claim?
+
+**Proof auditor, checked independently:** Degree six gives one further
+branch. Its U6-real middle catalecticant determinant is a nonnegative
+quartic with diagonal bound q^2/144. On a rank-two first canonical piece,
+Fourier averaging bounds its integral discriminant strongly enough to
+force a repeated factor. Every nonzero repeated-factor pattern then
+forces slope at least six or twelve, contradicting the canonical bound
+162000^(1/7). Rank one vanishes directly. Thus the middle determinant
+vanishes on every first sextic piece of rank at most two.
+
+**Peer and results auditor:** The support is common, not just rowwise.
+The unique minimum-degree apolar generator has degree at most three.
+The antipodal source involution forces a reduced degree-two pair; two
+different such pairs would give four sites and a degree-two catalecticant
+of rank three, a contradiction. The actual endpoint module then bounds
+the order root discriminant below two, with all coefficient ideals and
+determinant twists retained.
+[Sextic proof and exact order inequalities](SEXTIC_CANONICAL_ORTHOGONAL_PAIR.md)
+
+**Root:** Does this close the unconditional bound?
+
+**Auditors:** No. It neither forces sextic first rank at most two nor
+finds a minimum of the acquired quadratic-order lattice in QP time.
+It is another proved structural branch. The exact tower and image
+decoders remain available once the appropriate minimum is found.
+
 ## 8 December: rank-three orders, spectral pairs, and an endpoint pretest
 
 **Root:** Can the remaining canonical quartic ranks supply useful
@@ -85,6 +141,11 @@ retain their full value/ideal realization cost. This is not all-rank
 global coverage. All notes received full saved-text review; no
 mathematical program, source call, build or replay was run.
 The global unconditional exact-SVP goal remains open.
+
+The later sextic result recorded above narrows this structural remainder
+further: an input still lacking such an order must also have first sextic
+rank at least three. Its low-rank sextic branch can supply an order in
+either of the preceding quartic cases.
 
 ## 7 December: exact descent, the rank-four dual, and order-line limits
 

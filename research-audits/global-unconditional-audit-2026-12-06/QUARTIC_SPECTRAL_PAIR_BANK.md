@@ -22,7 +22,9 @@ the larger spectral line. The membership constraints cannot be
 discarded by replacing such an image with a full order ideal.
 
 The root, author, proof auditor and as-of auditor completed full
-saved-text reviews and returned PASS. The final cost paragraph
+saved-text reviews of the spectral construction and the Section 5
+scalar-stabilizer addendum, and returned PASS.
+The final cost paragraph
 uses the subsequent complete quadratic-etale menu, including its
 split endpoint pretest. No mathematical program, experiment,
 source call or replay was executed.
@@ -323,6 +325,71 @@ to K_h is also a different lattice; the special orthogonal
 coefficient identity for the next dyadic extension cannot be
 assumed for this cubic extension.
 
+### The irreducible image has exactly the original scalar multipliers
+
+Suppose chi is irreducible, so e=3. Set W_h=P_+V_K inside the
+tautological rank-one A_h-space, and define its scalar stabilizer
+
+    D_h={a in A_h : a W_h subset W_h}.                   (13)
+
+Then
+
+    D_h=K,
+    {a in A_h : a M_h subset M_h}=R.                    (14)
+
+Here the second equality concerns the ACTUAL lattice M_h=P_+L,
+not an A_h-saturation or its rational extension.
+
+To prove the first equality, D_h is a finite commutative reduced
+K-algebra, since it is a subalgebra of the quadratic-etale algebra
+A_h. Its action on the two-dimensional K-space W_h is faithful:
+W_h spans the ambient rank-one A_h-space after scalar extension.
+A faithful representation of a product of finite field extensions
+must contain each simple constituent, so its K-dimension is at
+least the algebra dimension. Thus dim_K D_h<=2. This uses
+commutativity and reducedness, not a dimension assertion for
+arbitrary matrix subalgebras.
+
+For a in D_h, transport multiplication through P_+ to obtain
+B_a in End_K(V_K). Extending the resulting identity to A_h gives
+
+    P_+ B_a=a P_+,
+    P_- B_a=sigma(a) P_-.                              (15)
+
+The second identity is the sigma-conjugate of the first; B_a has
+entries in K. If a=sigma(a), summing (15) gives B_a=a Id, which
+forces a in K. Otherwise the two spectral eigenvalues are
+distinct at every geometric component. Indeed a nonzero difference
+in one component makes B_a nonscalar, and its K-valued quadratic
+characteristic discriminant then stays nonzero at every embedding.
+The chosen orthogonal pair is therefore exactly the eigenpair of
+this nonscalar K-endomorphism.
+
+Consequently that unordered pair is K-defined. Its mixed quadratic
+tensor line is K-defined as well, and it is precisely the spectral
+eigenline g used in (4)--(5). A nonzero K-vector in this line is an
+eigenvector of the original operator M over K. Its eigenvalue
+therefore belongs to K. Selfadjointness at every embedding places
+that eigenvalue in F=K^+, contradicting irreducibility of chi over F.
+Thus no a outside K occurs, proving D_h=K.
+
+For the second equality, any scalar preserving M_h preserves its
+rational span and hence belongs to K. Transport it back to L. Its
+integer matrix on the full original lattice makes it integral over
+Z, so it belongs to the maximal order R of K. Conversely R already
+preserves L and M_h. This proves (14) without any ideal-class or
+free-basis assumption.
+
+The scalar stabilizer and its integral order can also be obtained
+directly by rational linear equations and integer normal forms in
+the acquired image basis, with polynomial written-bit cost. The
+lemma identifies their exact answers in the irreducible branch.
+It neither proves that this canonical branch occurs nor excludes
+it. It rules out a full unary-ideal reinterpretation through scalar
+multiplication in this spectral algebra while retaining the actual
+image; other input-derived structures and optimization methods are
+not restricted by this statement.
+
 ## 6. Written cost, prior operations and remaining scope
 
 Starting from the priced canonical C, all new matrices have
@@ -383,5 +450,6 @@ must exploit the acquired spectral structure while retaining
 those constraints. No such quasipolynomial optimizer is proved
 here, and the rank-four global branch is not completed.
 
-Full saved-text reviews: root, author, proof auditor and as-of
+Full saved-text reviews of the spectral construction and the Section 5
+scalar-stabilizer addendum: root, author, proof auditor and as-of
 auditor all PASS. The mathematical text is frozen.

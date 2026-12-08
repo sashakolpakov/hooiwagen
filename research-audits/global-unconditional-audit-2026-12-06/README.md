@@ -41,9 +41,26 @@ irreducible, the pairs live over a cubic real extension. Their actual
 projected original images still have Gram G/2 and exact descent, but
 are proper rational image lattices inside the larger spectral lines,
 not full unary ideals. Those membership constraints remain essential.
+In fact the irreducible branch's actual projected rational image has
+scalar stabilizer exactly K, and its integral multiplier order is exactly
+R. It cannot become a full unary ideal in that spectral algebra merely
+by changing its scalar description while retaining the same image.
 Neither case supplies a quasipolynomial exact optimizer. The earlier
 31/127 prime exclusions do not automatically apply to these larger
 rank-three and spectral-order bounds.
+
+The [sextic canonical branch](SEXTIC_CANONICAL_ORTHOGONAL_PAIR.md)
+adds a further acquired pair whenever the first piece of Gamma^6 L
+has rank one or two. Its real middle-catalecticant determinant is a
+nonnegative quartic bounded by q^2/144. An integral discriminant and the repeated-root
+coefficient maps force it to vanish on that piece. The unique low-degree
+apolar generator and a four-site evaluation argument then force a COMMON
+orthogonal pair. Its actual order satisfies D^(1/n)<=162000^(2/35)<2
+in rank two, and D^(1/n)<=sqrt(162000^(1/7)/2) in rank one, including
+nonfree inputs. No theorem here forces the first sextic rank to be at
+most two: ranks three through seven remain outside this branch. It
+preserves all minima through the existing whole-lattice transfer but
+does not give the required quasipolynomial optimizer.
 
 For any acquired SPLIT pair, the
 [endpoint profile-six test](SPLIT_ENDPOINT_PROFILE_SIX_TEST.md)
@@ -109,7 +126,9 @@ constructions above are structural reductions.
 Within this binary-unimodular route, the structural cases still lacking
 an acquired bounded-discriminant quadratic order occur after a full
 first square (rank three): either a rank-four first quartic piece with
-irreducible cubic resolvent, or a full semistable quartic bank (rank five).
+irreducible cubic resolvent, or a full semistable quartic bank (rank five),
+and additionally a first sextic piece of rank at least three. The sextic
+branch supplies an order whenever that additional rank is one or two.
 Every acquired-order branch still lacks a quasipolynomial exact optimizer.
 These reductions do not give global coverage at arbitrary original rank.
 

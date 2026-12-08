@@ -53,6 +53,29 @@ trace divides by the cubic degree. It is not a full ideal over that
 larger field. Even in the split etale algebra the tautological image
 retains both factor sites. No optimization or minimum-bearing
 individual-site assertion follows from the spectral list alone.
+For the irreducible cubic, its actual projected rational image has
+scalar stabilizer EXACTLY K and integral multiplier order EXACTLY R.
+A larger scalar stabilizer would act faithfully on a two-dimensional
+K-space; a nonscalar member would define the spectral pair over K and
+force a real K-eigenvalue of the irreducible cubic. Thus changing scalar
+language cannot remove this image's rational membership conditions.
+
+Try the [sixth invariant power](SEXTIC_CANONICAL_ORTHOGONAL_PAIR.md)
+as another fixed-degree canonical bank. If its first piece S has rank
+one or two, the middle determinant D vanishes automatically. On its
+U6-real form, the normalized catalecticant is skew-Hermitian with paired
+eigenvalues, giving 0<=D<=q^2/144. For the binary quartic D|S, Fourier
+averaging gives I<=144M^2/5 and Disc<=442368M^6/125. Nonzero integral
+discriminant contradicts delta(S)<=162000^(1/7); repeated factors force
+delta(S)>=6 or 12. A unique apolar generator of degree at most three
+must have even degree under the antipodal real structure, hence is a
+reduced orthogonal pair. Distinct pairs on two real rows would give a
+four-site sum with no quadratic annihilator, so the pair is common.
+Keep J6=I^6 Different^5 and the actual coefficient ideals: the order
+tests are D_order^35<=162000^(2n) in rank two and
+8^n D_order^14<=10125^n in rank one. Neither test forces S to have small
+rank or optimizes the transferred ideal. No general tensor-semistability
+theorem is used in this branch.
 
 Run the [split endpoint profile-six pretest](SPLIT_ENDPOINT_PROFILE_SIX_TEST.md)
 before searching mixed-site words. For each actual saturated endpoint
