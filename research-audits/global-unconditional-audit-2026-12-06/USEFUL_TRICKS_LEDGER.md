@@ -13,6 +13,20 @@ although the original minimum is one. This positive image theorem is
 the spectral version of the existing whole-I transfer, not a new
 CM-order optimizer.
 
+Preserve the SAME algebra and lattice under
+[dyadic scalar extension](TOWER_TRANSFER_PRESERVES_ORDER_GATES.md).
+The orthogonal block identity preserves the minimum and its field
+profile. Flat kernel base change gives the actual order O tensor_R R',
+so D'=D^s and every relative discriminant gate is invariant. Even when
+the field splits, conductor gluing remains; maximal saturation can
+change the minimum. Odd class number preserves a nonprincipal
+determinant. The same balanced Gamma_R bank has the same canonical
+flag and relative ranks; Gamma_Z on the larger ordinary lattice has
+new mixed blocks and is not covered. For an already acquired free
+integral selfdual binary quadratic source, the common D^324<2^n gate
+combines nonsplit NO with complete split profile-six readout. Acquiring
+a better algebra or bank, and optimizing arbitrary minima, remain open.
+
 Retain DIFFERENCES of split allocation valuations using the
 [conductor-free readout](CONDUCTOR_FREE_VALUE_ALLOCATION_READOUT.md).
 Locally O={(a,b):a-b in pi^c}; original membership forces j1=j2 or

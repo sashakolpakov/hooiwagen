@@ -1,5 +1,36 @@
 # Socratic audit record, 6 December 2026
 
+## 8 December: exact tower descent and unchanged actual-order gates
+
+**Root:** Does the minimum-preserving tower also improve the arithmetic
+conditions for the acquired quadratic optimizer?
+
+**Results auditor:** For the SAME algebra it preserves them exactly.
+The extended ordinary lattice is a repeated orthogonal sum. Every
+minimum occupies one block and retains its original field profile.
+The actual multiplier order is O tensor_R R' by flat kernel base
+change, so D'=D^s and all relative-root gates are unchanged. If the
+field splits, the original conductor persists; replacing the order by
+the maximal product order can lower the minimum. The nonprincipal
+determinant also stays nonprincipal by norm and odd class number.
+
+**All reviewers:** The same balanced Gamma_R tensor bank has the same
+ordinary canonical flag, slopes and relative ranks. This does not
+cover Gamma_Z of the enlarged ordinary lattice, with its new mixed
+blocks, or acquiring a different algebra. Nor does it contradict a
+maximal-field discriminant drop in a final twist: base change of the
+original lattice retains compensating conductor.
+
+**Root:** What is already complete in the acquired quadratic setting?
+
+**All reviewers:** For a FREE integral selfdual binary source under
+D^324<2^n, the nonsplit branch certifies NO and the split product
+processor lists the complete constant-profile-six shell. This is
+an acquired-algebra interface, not arbitrary numerical-minimum
+coverage. Exact descent remains valid; the missing general optimizer
+and new-bank acquisition are distinct tasks.
+[Proof, split gluing example and precise scope](TOWER_TRANSFER_PRESERVES_ORDER_GATES.md)
+
 ## 8 December: value-support slices and a positive feature repair
 
 **Root:** Can full-degree noncentral values be read without forcing

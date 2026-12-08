@@ -20,6 +20,19 @@ This is the spectral form of the
 The true dyadic scalar extension separately has
 q'(a+xi b)=q(a)+q(b), so its minimum decodes through one occupied block.
 
+The [exact tower-transfer audit](TOWER_TRANSFER_PRESERVES_ORDER_GATES.md)
+also keeps each minimum's field profile. For the SAME acquired algebra,
+the actual multiplier order is O tensor_R R', its discriminant norm is
+D'=D^s, and its relative root and D^c<2^n gates are unchanged. A nonfree
+determinant remains nonfree. Repeating the same balanced Gamma_R bank
+preserves its ordinary canonical flag, slopes and relative ranks;
+new ordinary mixed blocks or reselected algebras remain separate routes.
+For an acquired FREE integral selfdual binary quadratic presentation,
+D^324<2^n already gives complete profile-six decision/search: the field
+case is NO by the norm-tensor theorem, and the split case has complete
+product readout. Tower extension alone neither reaches this gate nor
+turns an arbitrary minimum into a constant-profile-six word.
+
 The [conductor-free allocation bound](CONDUCTOR_FREE_VALUE_ALLOCATION_READOUT.md)
 now removes conductor exponents from the remaining menu size. For every
 integer profile k>=1, the CENTRAL value beta*z*z^dagger=k/2 has complete
