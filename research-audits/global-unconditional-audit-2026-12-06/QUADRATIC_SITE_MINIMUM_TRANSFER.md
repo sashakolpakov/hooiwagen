@@ -211,6 +211,22 @@ not only a promise concerning a captured extension direction.
 The map \(\phi\) and its inverse recover original words exactly.
 Any candidate is checked against the original membership and Gram.
 
+There is also a literal extension-line version in the nonsplit case.
+Let \(P_+\) project onto one of the two orthogonal sites after extending
+scalars to \(E\), write \(q_E\) for the extended normalized-trace metric
+on \(V\otimes_K E\), and retain the actual image \(M=P_+L\). If \(\sigma\)
+is the nontrivial automorphism of \(E/K\), then
+\[
+ x=z+\sigma z,\qquad q_K(x)=2q_E(z),\qquad z=P_+x.
+\]
+Thus an exact minimum of this projected site lattice always recovers an
+original minimum by trace. The ordinary dimension remains \(2n\), and
+the actual order and membership constraints remain present. The
+[projector descent proof](QUADRATIC_PROJECTOR_MINIMUM_DESCENT.md)
+gives the exact image, metric normalization and polynomial-cost inverse.
+This supplies the requested minimum recovery over the quadratic
+extension without requiring that an original minimum occupy a site.
+
 ## The quadratic ideal is invertible over its multiplier order
 
 There is an elementary extra fact specific to this quadratic
@@ -358,6 +374,11 @@ routine reaches it. Orthogonal spectral projectors may have
 nonintegral denominators. Replacing the intersection by a larger
 ideal would not prove the needed cap bound. The exact full-lattice
 transfer (11) does not depend on this optional line-cap route.
+In particular, the projected image \(P_+L\) above is a different
+lattice from this intersection. Its exact minimum has unconditional
+trace recovery; the intersection alone can have a much larger minimum,
+as the explicit orthogonal-site example in the
+[projector note](QUADRATIC_PROJECTOR_MINIMUM_DESCENT.md) demonstrates.
 
 ## Generic balanced constructions and prior scope
 

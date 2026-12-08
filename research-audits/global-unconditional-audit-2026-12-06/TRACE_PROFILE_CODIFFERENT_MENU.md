@@ -372,7 +372,19 @@ Thus the integral Fourier menu at the displayed budget, followed by
 the exact tests (5), acquires every possible \(\gamma\). A word of
 polylogarithmic squared energy in \(M\) would make both its acquisition
 and this complete value menu quasipolynomial. The discriminant bound
-in (19) has not been proved to guarantee such a word.
+in (19) has not been proved to guarantee such a word in the nonsplit
+field case.
+
+The subsequent [canonical split-order construction](CANONICAL_ORDER_LINE_SHORTNESS_LIMIT.md)
+rules out that implication for all acquired quadratic algebras together.
+For every fixed \(\eta>0\) it supplies actual first canonical square
+branches with \(D^{1/n}\leq1+\eta\), while the raw squared minimum of
+this exact order line grows as \(\Omega_\eta(\sqrt n/\log n)\). Its algebra
+is split. The construction does not assert profile-six representability,
+so it leaves open a short-word theorem using a positive profile-six
+premise, as well as the nonsplit question. It also leaves available
+measurements or tensor corrections that avoid this particular short-word
+requirement.
 
 This still leaves (14)--(15). Freeness of the original binary
 \(R\)-module does not justify a phase-one square decoder for \(I\)

@@ -1,5 +1,52 @@
 # Useful constructions to preserve across continuations
 
+Use the [actual projected-site image](QUADRATIC_PROJECTOR_MINIMUM_DESCENT.md)
+for the literal extension-site descent. For a nonsplit orthogonal pair,
+M=P_+L has inverse z to z+sigma(z), Gram G/2, and ordinary rank 2n.
+Every exact minimum of M descends, without minimum-site capture.
+Its multiplier order is the original E intersect End_Z(L), so keep
+the image and its conductor conditions. Replacing M with the site
+INTERSECTION or O_E M changes the lattice. The saved primitive vector
+(2-eta,1+2eta) gives an orthogonal site whose intersection minima have
+energy ten and both original coefficient blocks have energy five,
+although the original minimum is one. This positive image theorem is
+the spectral version of the existing whole-I transfer, not a new
+CM-order optimizer.
+
+Preserve the [rank-four dual restriction](QUARTIC_RANK_FOUR_DUAL_ANNIHILATOR.md).
+For a rank-four first quartic piece S, its actual dual annihilator C has
+delta(C)=delta(S)^4/96. Use ordinary monomial coefficients in Gamma^4's
+polynomial dual, with Bombieri weights 1/binomial(4,i). Its integral
+quartic discriminant has line norm at most 32. A repeated root would
+give an orthogonal double pair, with exact coefficient ideal A^(-2)
+for the norm-square functional and delta(C)=D^(2/n)/6. Thus
+delta(S)=2sqrt(t), t=D^(1/n), while the saturated endpoint bank has
+delta=t^(3/2). Semistability forces t>=2 and contradicts the canonical
+bound. The conclusion is SQUAREFREE dual quartic, not rational sites,
+minimum capture, or a solved rank-four branch.
+
+Use the [necessary order-prime tests](CANONICAL_ORDER_RAMIFICATION_RESTRICTIONS.md)
+before a broad support search. For n=2^(a-1), put
+s=max(v_2(p-1),v_2(p+1)) and f=2^max(0,a-s). Conjugation stability
+forces D>=p^(2f) whenever an odd p divides the actual order discriminant.
+The square/quartic-rank-two bounds exclude every odd p<31; the
+quartic-rank-one bound excludes every odd p<127. These apply to field
+and conductor support. Separately, root discriminant below two forces
+an even number of odd F-primes of residue norm 3 modulo four ramified
+in E^+/F. This field-character parity is not a condition on arbitrary
+order-conductor primes and does not prove a nonsplit root bound of two.
+
+Retain the scope of the [canonical split counterfamily](CANONICAL_ORDER_LINE_SHORTNESS_LIMIT.md).
+For every fixed eta>0 it has actual first-square rank two,
+D^(1/n)<=min(1+eta,2^(1/6)), and raw order-line squared minimum
+Omega_eta(sqrt(n)/log(n)). A one-prime conjugate-pair mask and the
+finite-field shift-span support inequality exclude short words;
+weighted Pluecker bounds make the intended endpoint plane canonical.
+This disproves a polylog order-line cap from small D ALONE in the
+split branch. There is no profile-six representability claim, no
+nonsplit-field counterexample, and no lower bound against other
+corrections or algorithms.
+
 Preserve [automatic rank-two quartic vanishing](QUARTIC_RANK_TWO_AUTOMATIC_VANISHING.md).
 On the antiunitary real form a quartic is a traceless selfadjoint
 three-by-three matrix with HS squared norm q and determinant 2J.
@@ -65,7 +112,9 @@ and a selfadjoint trace-zero chart gives a conjugation-stable unary
 ideal, so the phase-one Fourier-square processor applies even when
 that ideal is nonprincipal. A short t gives b=2t in O and the complete
 reading r=Tr(b gamma), with A(r)<=6 sqrt(q_M(t)) and
-gamma=3+r/(2b). A uniform polylog-energy t is unproved. Even after
+gamma=3+r/(2b). Small D alone cannot guarantee a polylog-energy t in
+general: the split canonical counterfamily above refutes that claim.
+The nonsplit and positive-query-conditioned versions remain open. Even after
 acquiring gamma, retain the ideal-allocation cost: freeness over R
 does not force a unitary phase over the new order, and simultaneous
 dagger norm and relative norm leave a norm-one torus before membership.
@@ -83,6 +132,10 @@ O=E intersect End_Z(L) and pull back the ACTUAL L, with
 q=av_E(2 beta z z-dagger). Any exact minimum there decodes exactly;
 minimum-site containment is unnecessary. Keep the actual order and ideal:
 maximal-order saturation needs a separate minimum-preservation proof.
+An exact minimum of an arbitrary individual site intersection need not
+be a minimum of the original lattice; do not substitute that operation
+for the actual projected image above, the full scalar extension,
+or the transported ideal I.
 This prices representation and decoding, not optimization over the new order.
 The metric-adapted field trick is already available generically: for
 diag(alpha,beta), the self-adjoint matrix with off-diagonal entries

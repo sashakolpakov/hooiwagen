@@ -1,5 +1,88 @@
 # Socratic audit record, 6 December 2026
 
+## 7 December: exact descent, the rank-four dual, and order-line limits
+
+**Root, on the descent question:** Does finding a minimum upstairs
+already give a minimum downstairs?
+
+**Peer and independent reviewers:** Yes on the literal site as well,
+provided its lattice is the ACTUAL PROJECTED IMAGE M=P_+L of the
+original lattice for the nonsplit orthogonal pair. Its inverse is the
+vector trace z+sigma(z). Orthogonality gives q_K(x)=2q_E(P_+x), so the
+image Gram is G/2 and its ordinary dimension remains 2n. Every image
+minimum therefore descends exactly, with no minimum-site capture
+premise. Its multiplier order is precisely the original order, and
+no maximal-order saturation is taken. This is the spectral version
+of the previously acquired whole-I CM reinterpretation.
+[Projected-image minimum descent](QUADRATIC_PROJECTOR_MINIMUM_DESCENT.md)
+
+**Results auditor:** The distinction from a site INTERSECTION is real.
+The primitive vector (2-eta,1+2eta) defines an orthogonal nonsplit site
+whose intersection minima have energy ten, and both original blocks
+of every such minimum have energy five, while the original minimum is
+one. The image theorem uses a different, exactly acquired lattice.
+The true dyadic scalar extension also retains its earlier identity
+q'(a+xi b)=q(a)+q(b), so its global minimum decodes through one block.
+All these exact decoders preserve the specified lattice; they do not
+price optimization over an arbitrary new CM order.
+[Whole-lattice transfer and the earlier tower identity](QUADRATIC_SITE_MINIMUM_TRANSFER.md)
+
+**Root:** What does canonical arithmetic say about the rank-four
+quartic branch, beyond producing a single annihilating equation?
+
+**Proof auditor:** Its actual dual line C has
+delta(C)=delta(S)^4/96. The ordinary coefficient-integral quartic
+discriminant has line norm at most 32. If it vanished, the rational
+antiunitary would pair the repeated root with an orthogonal repeated
+root. In the resulting actual order, primitive local norm coordinates
+give coefficient ideal A^(-2) and delta(C)=D^(2/n)/6, including all
+different and nonfree factors. Thus delta(S)=2sqrt(t), t=D^(1/n).
+Its saturated endpoint bank has delta=t^(3/2); semistability would
+force t>=2 and contradict delta(S)<=96^(1/5).
+
+**Root and independent reviewers:** The annihilator is therefore
+squarefree. This gives four distinct geometric sites, not rational
+sites, minimum capture, or an exact optimizer for rank four.
+[Rank-four dual theorem](QUARTIC_RANK_FOUR_DUAL_ANNIHILATOR.md)
+
+**Peer:** The small discriminant also gives inexpensive necessary
+prime tests. The exact real residue degree and conjugation stability
+force D>=p^(2f) for each odd rational prime p in the actual order
+discriminant. All odd p<31 are excluded in the square and quartic
+rank-two branches; all odd p<127 are excluded in the quartic rank-one
+branch. A separate dyadic character argument shows that the number
+of odd F-primes of residue norm 3 modulo four ramified in E^+/F is
+even when D^(1/n)<2. This parity concerns the FIELD, not extra conductor
+support. Neither test proves that the nonsplit field is impossible.
+[Order and field restrictions](CANONICAL_ORDER_RAMIFICATION_RESTRICTIONS.md)
+
+**Root:** Does such a small discriminant force a polylog-energy word
+in the phase-one order line M=(1-Tr/2)O?
+
+**Results auditor:** Not from that bound alone in the split branch.
+Select sparse conjugate prime pairs over one polynomial-size split
+prime. The shift-span inequality rs>=n and a union bound give a
+conjugation-stable ideal P with no coefficient word through
+Omega(sqrt(n)/log(n)), while its norm root stays arbitrarily close to
+one. The norm-minus-one graph on P^(-1) and P is free, integral and
+unimodular. Its actual diagonal order has conductor P^2, discriminant
+P^4, and order line isometric to P^2. A weighted Pluecker comparison
+proves that its endpoint plane really is the first canonical square
+piece, so the example retains the canonical hypothesis.
+
+**Proof auditor and peer, independent checks:** The finite-field
+support argument, exact probability constants, graph, actual order and
+canonical comparison pass. This is a raw-energy counterexample only
+for the SPLIT algebra. No profile-six word is proved to exist in this
+family. A short-word theorem conditioned on a positive profile-six
+query, or restricted to nonsplit fields, is not refuted. Other tensor
+corrections and the separate ideal-realization step remain live.
+[Canonical order-line limit](CANONICAL_ORDER_LINE_SHORTNESS_LIMIT.md)
+
+All four notes received full independent saved-text review. No
+mathematical program, source call, experiment, build or replay was run.
+The unconditional global exact-SVP goal remains open.
+
 ## 7 December: automatic rank two, nonfree inputs, and the earlier square branch
 
 **Root:** Rank one now vanishes automatically. Can the same be proved

@@ -5,6 +5,49 @@ promised-family algorithms and new equivalent oracle problems do not count as
 completion. This audit checks that boundary, tests proposed approaches and
 improves a concrete implementation without claiming a general solver.
 
+The user's descent step is exact for the
+[actual projected image on a nonsplit orthogonal site](QUADRATIC_PROJECTOR_MINIMUM_DESCENT.md).
+For M=P_+L, the inverse is x=z+sigma(z), and its ordinary Gram is G/2:
+every minimum of this image descends to an original minimum. The image
+retains the whole original lattice and its conductor conditions, in
+the same ordinary dimension. No minimum-site capture assumption or
+maximal-order saturation is needed. A minimum of an arbitrary site
+INTERSECTION has no such guarantee; the note gives an exact orthogonal
+counterexample. The remaining cost is finding the minimum of the actual
+image, not proving another descent lemma.
+This is the spectral form of the
+[whole-lattice CM transfer](QUADRATIC_SITE_MINIMUM_TRANSFER.md).
+The true dyadic scalar extension separately has
+q'(a+xi b)=q(a)+q(b), so its minimum decodes through one occupied block.
+
+The [rank-four dual theorem](QUARTIC_RANK_FOUR_DUAL_ANNIHILATOR.md)
+now proves that a rank-four first canonical quartic piece has a
+squarefree dual annihilator. A repeated pair would make its actual
+norm-square functional line have slope D^(2/n)/6; the saturated endpoint
+bank would then contradict semistability. This narrows rank four to four
+distinct geometric sites. It does not force rational sites, establish
+minimum capture, or solve that branch.
+
+The [order-prime restrictions](CANONICAL_ORDER_RAMIFICATION_RESTRICTIONS.md)
+exclude every odd rational prime below 31 from the actual order
+discriminant in the square and quartic rank-two branches, and every odd
+prime below 127 in the quartic rank-one branch. They exclude both field
+ramification and conductor support at those primes. A separate dyadic
+character argument imposes a parity condition on odd FIELD ramification;
+it does not apply to arbitrary conductor primes. These are necessary
+tests, not a classification or a lower bound of two for every nonsplit
+relative root discriminant.
+
+The [canonical split counterfamily](CANONICAL_ORDER_LINE_SHORTNESS_LIMIT.md)
+also resolves one proposed shortcut negatively: even with D^(1/n)
+bounded arbitrarily close to one, the actual order line P(O) can have
+minimum squared energy Omega(sqrt(n)/log(n)). Its order is acquired by
+the actual first canonical square piece of a free unimodular input.
+This refutes a polylog-energy cap from small discriminant ALONE in the
+SPLIT branch. The family makes no profile-six representability claim,
+so nonsplit fields and positive-query-conditioned short-word theorems
+remain open. It is not a lower bound against other tensor corrections.
+
 The [automatic quartic theorem](QUARTIC_RANK_TWO_AUTOMATIC_VANISHING.md)
 removes the extra vanishing assumption when the first canonical piece
 has rank two. A traceless selfadjoint matrix model bounds the binary
@@ -27,8 +70,9 @@ An earlier [quadratic branch](QUADRATIC_CANONICAL_ENDPOINT_BRANCH.md)
 needs only Gamma^2. Its first canonical rank is two or three; rank one
 contradicts the integral quadratic determinant identity. In rank two,
 the orthogonal complement supplies a reduced orthogonal pair, and the
-actual endpoint-square determinant gives D<=2^(2n/3). The full rank-three
-square and quartic first ranks three through five remain untreated.
+actual endpoint-square determinant gives D<=2^(2n/3). Exact optimization
+for the full rank-three square and quartic first ranks three through
+five remains unresolved; the rank-four restriction above is structural.
 No uniform bound on those ranks or on the resulting order optimization
 has been established.
 
@@ -75,9 +119,10 @@ The discriminant bound prices an exponential complete fallback;
 a quasipolynomial selection bound for these values and allocations
 has not been proved. Its new discriminant-line reduction acquires a
 phase-one unary lattice of exact value ideal disc(O/R). A polylog-energy
-word there would price a complete Fourier menu of gamma values. Neither
-a uniform short-word guarantee nor the subsequent ideal realization is
-supplied by that reduction.
+word there would price a complete Fourier menu of gamma values. Small
+discriminant alone does not guarantee such a word in the split branch,
+as the counterfamily above shows. A nonsplit or positive-query-specific
+guarantee and the subsequent ideal realization remain unpriced.
 
 The [quartic canonical theorem](QUARTIC_CANONICAL_COMMON_ANNIHILATOR.md)
 upgrades a verified vanishing equation to common support. For every
