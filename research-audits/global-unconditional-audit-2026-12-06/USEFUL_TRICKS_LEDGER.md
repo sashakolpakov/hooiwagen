@@ -94,6 +94,24 @@ tests are D_order^35<=162000^(2n) in rank two and
 rank or optimizes the transferred ideal. No general tensor-semistability
 theorem is used in this branch.
 
+Use the [positive-quartic norm and matrix identities](POSITIVE_QUARTIC_COMPLEX_NORM_AND_MATRIX_BOUNDS.md)
+without adding an unnecessary complex-supremum hypothesis: every
+nonnegative real quartic has equal real and complex sphere suprema.
+The same binary-plane argument gives ||grad p||^2<=16Mp on the real
+unit sphere when its cap is M. Harmonic decomposition then gives the
+uniform squared Bombieri bound d(d+4)^2 M^2/24 in d>=2 variables,
+including 49M^2/8 for every nonnegative ternary quartic.
+For p=(x^T A x)^2+(x^T B x)^2 and Q=A+iB with real symmetric A,B,
+R(p)=w(Q)^2 and
+6||p||_B^2=||Q||_F^4+|tr(Q^2)|^2+4||Q^2||_F^2.
+The last expression is at most 32w(Q)^4 for all traceless complex
+three-by-three Q, and independently for all centered-disk Q. The disk
+calculation uses Lewis--Overton's classification, crediting Chien--Tam.
+Thus the normalized quartic bound 16/3 is sharp on these two subclasses.
+Scalar centering is not a free reduction, three quadratic squares can
+be necessary, and the sharper general ternary 16/3 bound and
+canonical-rank-three vanishing remain unproved.
+
 Run the [split endpoint profile-six pretest](SPLIT_ENDPOINT_PROFILE_SIX_TEST.md)
 before searching mixed-site words. For each actual saturated endpoint
 (I,h), T=(6)(hIbar(I))^(-1) must be integral; its dyadic exponent is

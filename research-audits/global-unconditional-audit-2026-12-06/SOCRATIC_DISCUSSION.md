@@ -1,5 +1,38 @@
 # Socratic audit record, 6 December 2026
 
+## 8 December: positive quartic norms and two matrix subclasses
+
+**Root:** Does the complex-sphere bound of the ternary catalecticant
+restriction give more rigidity than nonnegativity and its real bound?
+
+**Peer, independently checked:** Not for quartics. Every nonnegative
+real quartic has equal real and complex sphere suprema. Restricting to
+the real plane of a complex vector reduces the proof to a binary
+quartic, which factors as a sum of two quadratic squares. A numerical
+radius inequality for matrix elements then gives the exact comparison.
+
+**Root, independently checked:** The binary-plane argument also gives
+||grad p||^2<=16Mp on the real unit sphere for any nonnegative quartic
+of cap M. Spherical harmonics yield squared Bombieri norm at most
+d(d+4)^2 M^2/24 in d>=2 variables. Thus 49M^2/8 is a uniform ternary
+bound, beyond the previous determinant-specific calculation.
+
+**Root and results auditor, complementary derivations:** For a ternary
+two-square form with Q=A+iB, its squared Bombieri norm is one sixth of
+||Q||_F^4+|tr(Q^2)|^2+4||Q^2||_F^2. This expression is at most 32w(Q)^4
+for every traceless three-by-three Q, and also for every centered-disk
+Q. The first proof uses traceless Cayley--Hamilton and contraction
+bounds; the second uses the published Lewis--Overton disk
+classification, which credits Chien--Tam. Both bounds are sharp.
+
+**All reviewers:** The uniform 49/8 bound and the two sharper matrix
+subclasses do not prove the general 16/3 inequality. Some nonnegative
+ternary quartics require three squares, and neither hypothesis has
+been acquired for the canonical rank-three restriction. No minimum
+algorithm or global quasipolynomial bound follows. The work is analytic, without a
+mathematical execution.
+[Full norm identities, proofs and scope](POSITIVE_QUARTIC_COMPLEX_NORM_AND_MATRIX_BOUNDS.md)
+
 ## 8 December: a mixed tensor retains the nonprincipal endpoint classes
 
 **Root:** On the acquired split branch, the two unitary endpoint ideals

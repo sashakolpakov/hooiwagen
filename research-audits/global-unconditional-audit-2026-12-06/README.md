@@ -76,6 +76,20 @@ most two: ranks three through seven remain outside this branch. It
 preserves all minima through the existing whole-lattice transfer but
 does not give the required quasipolynomial optimizer.
 
+The [positive-quartic norm estimates](POSITIVE_QUARTIC_COMPLEX_NORM_AND_MATRIX_BOUNDS.md)
+prove that every nonnegative real quartic has the same supremum on the
+real and complex unit spheres. Under 0<=p(x)<=||x||^4, a gradient
+argument gives the uniform squared Bombieri bound 49/8 in three
+variables. For a ternary sum of two quadratic squares, the squared
+Bombieri norm becomes an exact numerical-radius matrix objective.
+The sharper bound 16/3 holds when
+the associated matrix is traceless, or when its numerical range is a
+disk centered at zero.
+These are two proved subclasses; some nonnegative ternary quartics
+require three squares. The general 16/3 bound, vanishing on a first
+canonical sextic piece of rank three, and global exact optimization
+remain unproved.
+
 For any acquired SPLIT pair, the
 [endpoint profile-six test](SPLIT_ENDPOINT_PROFILE_SIX_TEST.md)
 decides its two actual endpoint intersections with at most two
