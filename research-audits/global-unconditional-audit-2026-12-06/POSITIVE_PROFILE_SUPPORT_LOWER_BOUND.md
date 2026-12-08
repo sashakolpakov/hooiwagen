@@ -58,7 +58,13 @@ energy K_N and exactly the profile alpha_N. Thus a complete bank of
 profiles of all words through the stated cap really must include dense
 profiles on valid inputs. This does not prove that 1 is a shortest word,
 nor that alpha_N occurs in a canonical unitary ideal. A stronger theorem
-restricted to minimum profiles would require an additional argument.
+restricted to minimum profiles requires an additional argument. The later
+[minimum-profile transfer](SPARSE_SCHUR_PROFILE_CORRECTIONS.md) supplies it:
+replace alpha_N by alpha_N+K_N. The new free unary minimum is 2K_N,
+its only minima are signed monomials, and their common profile retains
+all the nonconstant coefficients above. That continuation also gives a
+successful sparse positive metric correction for this dense family;
+this individual monotone family supplies no lower bound against sparse factors.
 
 The result is consistent with
 [COHEN_SPARSE_POSITIVE_PROFILES](COHEN_SPARSE_POSITIVE_PROFILES.md), which

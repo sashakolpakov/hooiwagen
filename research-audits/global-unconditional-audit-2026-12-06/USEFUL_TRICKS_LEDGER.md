@@ -1,5 +1,48 @@
 # Useful constructions to preserve across continuations
 
+Use [actual Schur images and complete fiber readings](HS_FRAME_SCHUR_RECURSION.md)
+when a tensor's field range misses the target. An acquired original frame
+with Gram Q gives d=det Q and dH(PL,PL) subset R on the ACTUAL projected
+module PL. Recover all original fibers from its complete corrected ball
+and the frame's integral Hermitian readings, retaining original membership
+and residue tests. One projected short word is insufficient. A full valid
+chain down to rank zero certifies completeness; acquiring a uniformly
+affordable chain remains separate. The strong primitive supplier promise
+can be wrapped by the threshold/half-layer portfolio, with every call and
+amplification charged, but that supplier is not proved.
+
+Try [sparse positive metric corrections](SPARSE_SCHUR_PROFILE_CORRECTIONS.md)
+before accepting the raw determinant cap. For p=product(1-zeta^k),
+house(d p bar(p))<=2^s ||dp||_1, and integrality survives. Correct the
+individual diagonal profiles first: if house(h_i p_i bar(p_i))<=M_i,
+Hadamard gives corrected cap B product_i M_i. Minimize each certified
+M_i independently; a Cartesian product search is unnecessary. For
+h=b+sum a_j(zeta^j+zeta^-j), variation V=sum|a_j-a_(j+1)| gives
+M<=4b+8V. Nonnegative decreasing coefficients give M=4b exactly,
+even with dense support. A sum of suitably conjugated dense profiles
+defeats EVERY product of O(log log n) such factors: a free binary input
+with minimum O(log^4 n) has a frame formed by one minimum, while the
+projection of another original minimum has corrected energy Omega(sqrt(n)).
+This rules out uniform coverage of that
+precise short-product bank, including input-adaptive selection. The
+example still has successful inverse normalization and a public complete
+frame; it is no lower bound on general corrections or acquisition.
+Integral sums of absolute squares, without additional
+denominator cancellation, cannot improve this existential house bound
+over every nonzero summand; this says nothing against mixed corrections.
+
+Do not assume shortestness forces sparse or small-house profiles.
+For arbitrary positive integral h of mean b, the unary metric h+b has
+exactly the signed monomials as minima, all with profile h+b and energy
+2b. A uniform sparse-filter theorem restricted to these minimum profiles
+would already imply one for arbitrary h at twice the cap. The dense
+monotone examples still have the successful one-factor correction above.
+Also preserve the energy boundary: any ordinary short tensor of HS norm C
+implies mu(L)<=C^2. Polylogarithmic C cannot cover unnormalized inputs
+whose minimum grows linearly with the degree. Large-energy inputs need
+normalization or a different structural readout, such as the existing
+pure-square or full mixed-product mechanisms.
+
 Use [ordinary HS tensor readout](ORDINARY_HS_TENSOR_READOUT.md) before
 rejecting a nonsquare proposal. For a nonzero symmetric integral F with
 HS<=C, its saturated support has dimension at most C^2; the existing

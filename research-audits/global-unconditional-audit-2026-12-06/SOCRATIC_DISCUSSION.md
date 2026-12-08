@@ -1,5 +1,101 @@
 # Socratic audit record, 6 December 2026
 
+## 8 December: complete Schur fibers and sparse positive metric corrections
+
+**Root:** A useful ordinary tensor can miss all target words in its field
+range. Can we process the complement while retaining the original module?
+
+**Socratic peer:** Yes, with a complete projected ball. For the acquired
+frame Gram Q, the Schur identity gives dH(PL,PL) subset R, d=det Q.
+Use the ACTUAL image PL. Original integral anchor readings then recover
+every fiber, with exact original membership, energy and residue checks.
+There is one recursive rank drop per level, not one call per fiber.
+
+**Proof auditor:** A chain of valid tensors and corrected projected inputs
+ending at rank zero certifies the whole original ball. The uniform proposal
+supplier remains missing. The narrower primitive promise can be wrapped
+by the existing threshold and half-layer portfolio; repeat every call,
+because the promised positive call is unknown. Raw determinant bounds
+are dimension-independent at fixed caps, but do not preserve useful
+polylogarithmic caps automatically.
+[Complete Schur readout and its conditional supplier contract](HS_FRAME_SCHUR_RECURSION.md)
+
+**Root:** What about tensoring sparse difference factors instead of using
+that raw determinant estimate?
+
+**Socratic peer:** For p=product(1-zeta^k), c=d p bar(p) is still an integral
+clearing multiplier. Its house is at most 2^s ||dp||_1, an exact computed
+bound. The bank includes repeated factors and both signs, charges rejected
+trials, and needs no numerical embedding search. It has no proved uniform
+passing guarantee.
+
+**Root:** We can correct each diagonal profile h_i separately. Hadamard
+then bounds d|product p_i|^2 by product_i(h_i|p_i|^2). This avoids the
+uncorrected determinant's higher moments.
+
+**Proof auditor:** Agreed. Moreover each individual certified bound can
+be minimized independently. There is no need to enumerate the Cartesian
+product of all factor choices. Bounded coefficient variation gives an
+explicit correction; nonnegative decreasing coefficients give house at
+most four times the mean.
+
+**Socratic peer:** The prior dense Belov--Konyagin profile realizes a free
+binary Gram [[h,1],[1,h]]. Raw determinant correction sends an original
+polylogarithmic-cap word to a cap at least linear in the profile's support size.
+One factor 1-zeta repairs the ENTIRE projected ball to cap 4b^2. This
+particular free unary quotient also admits direct inverse-metric
+normalization, so it is not a counterexample to other normalizations.
+
+**Root:** Could a theorem about actual minimum profiles avoid the dense
+positive profiles altogether?
+
+**Proof auditor:** No. For ANY positive integral h with mean b, put
+alpha=h+b. Signed monomials have energy 2b. Every other nonzero integral
+coefficient vector has squared coefficient norm at least two and hence
+energy strictly greater than 2b. Thus all minima have profile alpha,
+with exactly the same nonconstant coefficients as h.
+
+**Socratic peer:** Also h|p|^2<=alpha|p|^2 pointwise. A uniform multiplier
+theorem for minimum profiles would already imply one for arbitrary positive
+profiles at twice the mean. This does not defeat the sparse proposal:
+the dense monotone family still has its one-factor repair.
+[Sparse corrections and minimum-profile transfer](SPARSE_SCHUR_PROFILE_CORRECTIONS.md)
+
+**Results auditor:** A final global-cost check is necessary. Every nonzero
+ordinary tensor of HS norm C yields an original anchor of energy at most
+C^2. Thus genuine large-minimum inputs cannot have a polylogarithmic-C
+supplier on the unchanged metric. These complete-ball readouts remain
+numerical-cap methods. An unrestricted theorem needs suitable normalization
+or stronger acquired tensor structure with cheaper large-energy readout;
+the existing pure-square and full mixed-product routes still address that.
+
+**Root:** Does that particular short-product bank actually cover arbitrary
+positive profiles at polylogarithmic cap?
+
+**Proof auditor:** No. For a product p of at most s difference factors,
+integrality gives mean log|sigma(p)|>=0, while |sigma(p)|<=2^s. Hence only
+an O(s/log n) fraction of the embeddings can have |sigma(p)|<n^(-1/4). Sum O(log n)
+suitably chosen Galois conjugates of a dense profile with a peak of size
+Omega(n). A union bound over ALL products with s=O(log log n) ensures
+that every product leaves one peak at corrected house Omega(sqrt(n)).
+The sum's mean remains O(log^4 n).
+
+**Socratic peer:** After a constant-profile shift, the free binary Gram
+has exactly the signed coordinate monomials as minima. The square of
+one minimum supplies the frame, and every product in the stated bank
+sends the projection of the other minimum to energy Omega(sqrt(n)).
+Thus this is a failure of the actual projected cap, not only of a loose
+house bound. Direct inverse normalization and the public full frame
+still solve this family. Joint polynomial corrections and other tensor
+constructions are not excluded.
+
+**Agreed status:** The correction banks, minimum-profile transfer and
+precise short-product control are proved analytic results. Broader
+correction coverage, affordable tensor acquisition, and the unrestricted
+quasipolynomial theorem remain unproved.
+No mathematical program, experiment, verifier, build, import or replay
+was run in this continuation.
+
 ## 8 December: positive tensor readout, both orthogonal spaces, and phase powers
 
 **Root:** Can a nonsquare short tensor still give an original word without

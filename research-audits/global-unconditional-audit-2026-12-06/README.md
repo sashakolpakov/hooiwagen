@@ -5,6 +5,45 @@ promised-family algorithms and new equivalent oracle problems do not count as
 completion. This audit checks that boundary, tests proposed approaches and
 improves a concrete implementation without claiming a general solver.
 
+The [HS-frame Schur continuation](HS_FRAME_SCHUR_RECURSION.md) now prices
+the fibers outside a supplied tensor's field range. Project the ACTUAL
+module orthogonally to its acquired short frame and multiply the metric
+by the frame determinant to retain integrality. A complete projected ball,
+together with the original integral anchor readings, recovers the COMPLETE
+original ball. A supplied chain of such steps down to rank zero is a
+checkable completeness certificate, without requiring any tensor range to
+contain a minimum. Uniform chain acquisition is still unproved. The
+primitive positive-only supplier wrapper and fixed-cap recursion are
+explicitly conditional; they do not count as the requested global result.
+
+The [sparse Schur corrections](SPARSE_SCHUR_PROFILE_CORRECTIONS.md) give
+an acquired finite bank that can control the projected cap. For a product
+p of s factors 1-zeta^k, d p bar(p) still clears the actual projected
+metric, with certified house at most 2^s ||dp||_1. More effectively,
+correct each anchor profile h_i separately and combine the corrections:
+Hadamard bounds the multiplier by the product of the individual bounds.
+The searches are independent, so no Cartesian product of their banks is
+needed. Monotone anchor profiles give the explicit cap B(4C^6)^t for
+an HS-cap-C frame of t anchors, replacing the raw moment bound. This
+is a proved, checkable class. A separate analytic control shows that
+O(log log n) difference factors do not cover all inputs: a sum of suitable
+Galois conjugates of dense profiles forces EVERY such product to send
+a projected original minimum to energy Omega(sqrt(n)), although the
+original cap is O(log^4 n). This limits that precise bank; joint polynomial
+corrections, other frame choices and inverse-metric normalization remain
+available. The displayed free quotient is easy by the latter method.
+
+That note also proves that ANY positive integral profile h of mean b,
+after adding its mean, becomes the profile of EVERY minimum of the free
+unary metric h+b, whose minimum is 2b. Thus the prior dense examples persist at actual
+minima. They nevertheless admit the one-factor correction 1-zeta;
+their support size does not obstruct sparse tensor corrections. Finally,
+mu(L)<=C^2 for every nonzero ordinary HS-cap-C tensor. On inputs with
+large minimum, the current numerical-cap readout therefore needs a
+normalization or stronger tensor structure with a different cost bound.
+The prior pure-square and full mixed-product routes remain available;
+no unconditional arbitrary-energy acquisition theorem is supplied here.
+
 The [ordinary HS tensor readout](ORDINARY_HS_TENSOR_READOUT.md) gives a
 positive alternative to demanding tensor purity. From ANY supplied nonzero
 ordinary symmetric integral tensor F with HS_G(F)<=C, acquire an original
@@ -28,8 +67,9 @@ readings list the COMPLETE original ball restricted to W, including any
 specified residue, in
 2^O((C^2+t B C^6)log^2(2n)) poly(written input, proposal and cap bits).
 If W is the entire ambient field space, a directly checkable condition,
-this is the whole original ball. For proper W, processing its ball is
-priced; covering an original target remains a separate obligation.
+this is the whole original ball. For proper W, its ball is priced; the
+Schur continuation above processes the other fibers when a complete
+corrected projected ball is acquired.
 
 The same note acquires the positive-semidefinite integral R-linear operator
 sum_j F_j G F_j G from a tensor's scalar orbit, retaining its entire
