@@ -1,5 +1,63 @@
 # Useful constructions to preserve across continuations
 
+For [tensor-to-word readout](BALANCED_TENSOR_WEAK_WORD_READOUT.md), keep
+the tensor product convention explicit. In ordinary integral factors,
+saturating the row and column supports of a tensor of squared norm B
+gives ranks at most B and factor minima at most B. Exact support SVP
+costs 2^{O(B^2)} times polynomial written-bit work; polylogarithmic B
+therefore suffices. For a tensor over R, the canonical integral transfer
+to the ordinary tensor product has squared norm nB, not B. Inverse
+unitary ideal classes can cancel to a norm-one balanced tensor while
+both factor supports have minimum proportional to n, even inside a
+free rank-two source. Field purity is not integral factorization.
+Preserve the same-original-word equations in a tensor correction:
+an actual power satisfies av(h^k)>=av(h)^k and admits field-root plus
+original-membership readout. Neither the short-vector oracle on the
+ambient tensor lattice nor its norm guarantee supplies that consistency.
+For a known profile h with average at most a fixed B, use the invariant
+module Gamma_R^k L with metric (H/h) tensor k, acquired by the original-
+generator divided-power supplier. Its rank is binomial(r+k-1,k).
+Choose k by B^k n(11n binomial(r+k-1,k))^2<(B+1)^k; fixed r,B give
+k=O(log n), and a verified original-word power under the displayed
+tensor bound gives an actual word through B. Mark by the single scalar
+zeta, not the diagonal action zeta^k, and clear rational Gram denominators
+before approximation. On the constant-profile-six benchmark the ambient
+minimum is too small: every valid approximate-shortest output that would
+pass the power test leads to a contradiction, in every candidate-profile
+branch. The binomial-LCM dual-integrality bound extends this to every
+published SIVP row. The same holds for the complete actual-power span
+when its one-prime formula applies. The cutoff-one canonical prefix at
+the true profile is the full bank. Proper combinations and subspaces
+still need a separate coverage argument.
+
+For a [real Gram correction](SPHERICAL_MAXDET_GRAM_CORRECTION.md), use
+the exact sphere moment matrix M of the degree-k monomial column v.
+Then G=M^(-1)/N, with N=binomial(d+k-1,k), is positive, satisfies
+v(x)^T G v(x)=q(x)^k, and uniquely maximizes determinant among all
+positive Grams with that diagonal. Wick coefficient extraction acquires
+M exactly without an SDP. Retain the actual nonfree divided-power
+module over O_(K^+) and its extension to R; the normalized real trace
+determinant delta_F=2^(n/2-1) contributes delta_F^(-2k/n) to the final
+squared determinant scale. The ordinary dimension after extension is
+nN. This correction is a priced operation, but its first-output power
+filter still fails on the norm-six family for n>=128. The result leaves
+shell-only identities, singular quotients, changed arithmetic modules
+and cross-embedding features open. The sphere metric itself is prior
+in mixed-form descent; preserve that attribution.
+
+Keep [sparse-frame coverage](SPARSE_SIVP_FRAME_COVERAGE_LIMIT.md)
+separate from the cost of a structured combination. With the orthogonal
+degree-k orbit sums E_i sorted by their binomial weights, the cyclic
+frame b_i=E_i+2E_(i+1) satisfies the published successive-determinant
+bounds on the easy source (R^2,6I), normalized by h=6. Every coordinate
+ray needs all M=k+1 frame elements, for every k. Nevertheless
+(1-(-2)^M)E_i=sum_(j=0)^(M-1)(-2)^j b_(i+j) gives an explicit repair;
+the coefficient bit lengths are O(M). M is already polylogarithmic at
+the exact-cap degree. Proper subsets of a fixed tensor frame need not
+supply a useful relation, even when enumerating them is affordable.
+Compact dense contractions can still be useful; this example does not
+address adaptive original-word RANSAC proposals.
+
 For support and actual witnesses, use the
 [affine-interface solver](AFFINE_INTERFACE_SUPPORT_READOUT.md) when dense
 physical-variable supports hide independent binary linear readings.
@@ -35,6 +93,14 @@ explicit feature rank. This angle already occurs on (1-zeta)R at every
 even minimum k, including six. A compact circuit or a metric-dependent
 correction is outside this explicit rotational bound and needs its own
 acquisition, integrality and readout proof.
+The same note's reflection appendix gives an exact selective test:
+equal-energy-k directions admit a common invariant integral lattice
+iff distinct-line pairings lie in {0,+k/2,-k/2}. For odd k they must
+be orthogonal. Clearing every source minimum reflection at once can
+erase all directional information in a continuous tensor feature, even
+if its target representation is nonfaithful. This requirement is
+stronger than J-equivariance; selective and non-equivariant lifts remain
+available, with their acquisition and index costs charged.
 
 Use the [physical-variable compiler](PHYSICAL_VARIABLE_ACCEPTANCE_COMPILER.md)
 for a verifier with limited variable reuse along product paths. Condition

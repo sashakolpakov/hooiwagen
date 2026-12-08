@@ -1,9 +1,12 @@
 # Limits of rotational positive kernels for an integral shell
 
-This note checks a specific proposed norm-one reduction. It does not
-rule out input-dependent, nonradial, or merely cyclotomic-equivariant
-tensor constructions. In particular it gives no lower bound for a
-compact implicit contraction or for exact SVP itself.
+This note checks a specific proposed norm-one reduction. In general it
+does not rule out input-dependent, nonradial, or merely
+cyclotomic-equivariant tensor constructions. The appendix separately
+tests the stronger requirement of intertwining every source-shell
+reflection with an integral isometry of one positive target lattice.
+Neither argument gives a lower bound for a compact implicit contraction
+or for exact SVP itself.
 
 The starting polynomial, for an integer k>=2, is
 
@@ -14,11 +17,15 @@ On representatives modulo sign of the norm-k shell of an integral
 lattice, P_k(<x,y>) is the identity matrix. This finite-shell assertion
 does not imply positivity on other lattice words or on the real sphere.
 
-The parent and proof auditor independently derived the results below.
+The parent and proof auditor independently derived the original results below.
 The parent, proof auditor, Socratic peer, and as-of results auditor have
-completed full saved-text reviews, with no remaining correction. The
-work uses only mathematical reasoning and source reading; no mathematical
-program, experiment, or historical verifier was run.
+completed full saved-text reviews of the original sections, with no
+remaining correction. The appendix was derived by the as-of results
+auditor and independently checked by the parent and proof auditor before
+writing. The parent, proof auditor, and Socratic peer have now completed
+full saved-text reviews of the appendix, with no remaining correction.
+The work uses only mathematical reasoning and source reading; no
+mathematical program, experiment, or historical verifier was run.
 
 ## An actual unary two-point failure for every k
 
@@ -158,3 +165,157 @@ isotropic-residue preimages, and apply the norm-one solver. The present
 note does not bound that menu or replace its acquisition. It motivates
 metric-dependent, J-only, or shared-variable corrections rather than
 claiming that tensor methods or norm-one reductions are impossible.
+
+## Appendix: clearing every reflection can erase all directions
+
+This appendix allows coordinate-dependent features and does not assume
+full rotational invariance of their kernel. Instead it examines a
+different, stronger requirement: the feature map must intertwine every
+reflection in the original minimum shell with an integral isometry of
+one common positive target lattice. Faithfulness is not assumed.
+
+Let n>=4 be dyadic, let L=Z[zeta_(2n)] in its power basis, and let J be
+the standard signed shift. Give L the integral invariant Gram matrix
+
+    G=3I-(J+J^T).                                          (9)
+
+Its least eigenvalue is 3-2 cos(pi/n)>1. A coefficient vector of squared
+Euclidean norm at least three therefore has G-energy strictly greater
+than three. A vector of squared coefficient norm two has G-energy at
+least 6-2=4. The signed coordinate axes have energy three, so
+
+    mu(L,G)=3,       Min(L,G)={+e_i,-e_i:0<=i<n}.            (10)
+
+This source family and its short-word search already occur in
+[LLL orbit support](../dyadic-single-row/LLL_ORBIT_SUPPORT.md) and
+[all-class Ritz presentations](../dyadic-single-row/ALL_CLASS_RITZ_PRESENTATIONS.md).
+The source example is not new, and its minimum is immediate in these
+coordinates.
+
+Write V=L tensor R, with its G-inner product, and let s_i be reflection
+in e_i. For 0<=i<n-1, the product s_i s_(i+1) fixes the orthogonal
+complement of span_R(e_i,e_(i+1)). On that plane it is a rotation with
+trace
+
+    4 <e_i,e_(i+1)>^2/(q(e_i)q(e_(i+1)))-2
+      =4/9-2=-14/9.                                      (11)
+
+A finite-order matrix has root-of-unity eigenvalues and hence
+algebraic-integer trace. Since a rational algebraic integer is an
+integer, this rotation has infinite order. Its powers, and the powers
+of each positive integer power of it, are dense in the plane rotation
+group.
+
+Suppose M is a full lattice in a finite-dimensional real inner-product
+space W with one positive-definite target metric. Let
+
+    Phi:V -> W
+
+be continuous, and suppose that for each i there is an integral
+isometry T_i in O(M) for that SAME target metric such that
+
+    Phi(s_i x)=T_i Phi(x)                 for every x in V. (12)
+
+The group O(M) is finite: a lattice basis can have only finitely many
+images of its prescribed positive lengths. Consequently T_i T_(i+1)
+has some finite order m_i. Iterating (12) gives
+
+    Phi((s_i s_(i+1))^(m_i) x)=Phi(x).
+
+Continuity and (11) imply invariance under every rotation in each
+adjacent coordinate plane. This argument does not need the assignments
+s_i -> T_i to induce a faithful representation, or even a separately
+specified homomorphism on the source reflection group.
+
+For completeness, these plane groups generate the full connected
+orthogonal group SO(G). Define the skew-adjoint operator
+
+    B(a,b)z=<b,z>a-<a,z>b.
+
+The Lie algebra of the adjacent plane group contains B(e_i,e_(i+1)).
+Direct expansion gives
+
+    [B(a,b),B(b,c)]
+      =<b,b>B(a,c)-<a,b>B(b,c)-<b,c>B(a,b).                 (13)
+
+Since <b,b>>0, induction along the coordinate chain obtains every
+B(e_i,e_j) from the adjacent ones. These operators span so(G).
+The closed subgroup generated by the plane groups therefore contains
+SO(G). It follows that Phi is constant on each real energy sphere:
+
+    Phi(x)=f(q(x))                         for some f.     (14)
+
+In particular all the distinct minimum words in (10) have identical
+features. Each s_i preserves q, so (12) also shows that every T_i acts
+as the identity on the span of Phi(V). If Phi additionally intertwines
+J with a target operator, that operator likewise fixes Phi(V).
+
+Every finite-degree polynomial or tensor feature map is continuous, so
+the conclusion applies at every degree, not just at bounded degree.
+For polynomial maps, imposing (12) on a full-rank sublattice of V already
+imposes the global identity, because such a sublattice is Zariski dense.
+It does not suffice to impose it only on the finite unknown shell.
+
+Thus merely allowing a nonfaithful quotient does not preserve a
+directional signal for this simultaneous reflection lift. The original
+integral fiber over the common feature can still contain useful words;
+recovering one from that fiber remains a separate operation. No hardness
+claim follows on this easy family. Merely J-equivariant maps,
+non-equivariant norm-one encodings, unrelated lifted reflections,
+discontinuous encodings, and independently priced fiber decoders are
+outside (12).
+
+## Compatible selected reflections have a constructive lattice
+
+There is also an exact positive criterion for a selected set. Let
+x_1,...,x_s be written vectors of an integral lattice L, all with the
+same positive energy k, taking only one representative of each line.
+Their ordinary reflections preserve some common full positive lattice
+in the original rational space if and only if
+
+    <x_i,x_j> belongs to {0,+k/2,-k/2}       for i!=j.       (15)
+
+For necessity, every pair product would have finite order. Its plane
+trace is 4(<x_i,x_j>/k)^2-2, a rational algebraic integer and hence an
+integer. Cauchy--Schwarz bounds this trace between -2 and 2. Because
+<x_i,x_j>/k is rational, the only possible ratios are
+0,+1/2,-1/2,+1,-1; the last two give the same line and were excluded.
+In particular, for odd integral k, compatible distinct lines must be
+pairwise orthogonal.
+
+Conversely, put Q=sum_i Z x_i and V_0=span_Q(Q). Under (15), the
+scaled form (2/k)< , > is integral on Q, has diagonal two on its
+generators, and is positive definite. Each selected reflection
+preserves Q because its correction coefficient on every generator is
+integral. It fixes V_0-perp pointwise. An explicit full invariant
+lattice is
+
+    M=Q direct-sum k(L intersect V_0-perp),                 (16)
+
+with the metric (2/k)< , >. The complement's pairings are integral
+after scaling, and the cross-pairings vanish. The selected vectors are
+roots of squared norm two in M. Rational kernels and integer normal
+forms construct (16) in polynomial written-bit cost from G, the x_i
+and k; no reflection-group enumeration is needed.
+
+The reflection action is unchanged by the scalar metric normalization,
+so M also establishes preservation for the original positive metric.
+The complement need not be reflective, M need not be J-stable, and its
+index in L need not be small. Most importantly, constructing (16)
+requires the selected directions. The criterion does not acquire a
+minimum-containing set on arbitrary input.
+
+This construction is the elementary root-lattice mechanism already
+underlying [reflector acquisition](../../REFLECTIVE_VECTORS.md) and
+[reflection-span enumeration and its prior art](../../REFLECTION_SPAN_PRIOR_ART.md).
+Once a spanning reflection system is supplied, the latter prices the
+original short-ball search using the classical Fincke--Pohst bound.
+The stronger existing input-derived repair is
+[reflective-neighbor SVP](../../REFLECTIVE_NEIGHBOR_SVP.md): a verified
+J-stable reflective neighbor with both intersection indices at most H
+gives exact SVP in H^(O_r(1)) D^(O_r(log(2D))) poly(beta), and a
+deterministic classical H^(O(1)) poly(beta) algorithm at unary rank.
+The [index-two rank-two family](../../TWO_SIDED_REFLECTION_NEIGHBOR.md)
+shows that this selective repair can work even when one-sided
+reflection acquisition needs exponential index. No uniform affordable
+neighbor or compatible-direction acquisition bound is proved here.

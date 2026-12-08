@@ -1,5 +1,141 @@
 # Socratic audit record, 6 December 2026
 
+## 7 December: correcting the tensor Gram and testing every source row
+
+**Root:** The earlier refusal concerns one ambient shortest output.
+Could later SIVP rows, a canonical prefix, or a polynomial Gram correction
+retain a minimum power while excluding the misleading short tensors?
+
+**Proof auditor:** For a free unimodular binary source, put
+c_k=lcm_j binomial(k,j). Multiplying the dual invariant-power Gram by
+c_k makes it integral, and c_k<=4^k/(k+1). Dual sublattice determinants
+therefore bound the largest canonical squared slope by
+c_k/GM(h)^k. The published source bounds every row by its corresponding
+slope. At the degree required for exact-cap readout, every candidate
+profile gives the same strict contradiction for every row. The actual
+value module has only the already-priced dyadic correction. At h=6,
+the cutoff-one canonical prefix is the entire bank.
+
+**Peer and root:** Enlarging to real homogeneous features does admit
+nontrivial Gram corrections. Let M be the sphere moment matrix and N
+the number of degree-k monomials. Transitivity gives the exact identity
+v^T M^(-1)v=N q^k. Integrating any other Gram with the same diagonal
+gives trace(GM)=1, so determinant AM--GM makes M^(-1)/N uniquely
+optimal. Exact Wick moments acquire it without an SDP. This is the
+primal counterpart of the existing mixed-form sphere metric.
+
+**Root and peer:** Restrict to the maximal real field, acquire the
+actual divided-power module, then extend back to R. The real trace
+determinant must be included. In real rank four the corrected determinant
+scale has numerator at most 8^k(k+1)/N. Hermite's bound uses ordinary
+dimension nN. These factors still force every valid first output to
+fail the original-word power filter, on every profile branch of the
+norm-six family for dyadic n>=128. This covers all positive definite
+local corrections preserving every real-power norm on that full bank.
+
+**Results auditor:** Do not ask for a full literal power if a relation
+will do. A nonzero binary homogeneous polynomial of degree k vanishing
+on a minimum yields at most k field lines. Saturation and the fixed-six
+ideal allocation reduce each line to at most two prescribed-generator
+problems, which Lenstra--Silverberg solves in polynomial time. This
+prices the consequence of acquiring a useful proper subspace. It does
+not prove that a sparse subset of source rows spans such a subspace.
+
+**Root:** Does a valid short frame force a minimum power into a proper
+coordinate subspace, so that enumerating subsets finds a useful relation?
+
+**Results auditor:** No such conclusion follows from the source bounds.
+On (R^2,6I) at h=6, sort the degree-k orbit sums by their binomial
+weights and use b_i=E_i+2E_(i+1) cyclically. This satisfies every row
+bound at every k, including the exact-cap degree, but every minimum
+power has all k+1 coordinates nonzero in that frame. The full rank is
+already polylogarithmic, so this does not obstruct subset enumeration.
+A geometric-series identity reconstructs each E_i with O(k)-bit
+coefficients. It is a counterexample to unchanged-frame proper-subset
+coverage with a constructive repair. Compact dense combinations and
+adaptive original-word proposals remain available.
+
+The [strengthened tensor audit](BALANCED_TENSOR_WEAK_WORD_READOUT.md),
+the [maximum-determinant construction](SPHERICAL_MAXDET_GRAM_CORRECTION.md),
+and the [sparse-frame example](SPARSE_SIVP_FRAME_COVERAGE_LIMIT.md)
+record the exact operations and their scopes. Proper combinations,
+shell-conditioned equations, changed modules and singular supports
+remain distinct routes. No mathematical execution occurred, and the
+global unconditional quasipolynomial theorem is still unproved.
+
+## 7 December: testing tensor approximation and its word readout
+
+**Root:** A balanced k-th tensor power has ring rank r^k. For fixed r
+and k of order log log n this is polylogarithmic, so the published
+approximation routine remains affordable. A constant-profile-six word
+has tensor energy 6^k. Could a short tensor supply a weak original word
+by taking a k-th root of its norm bound?
+
+**Proof auditor:** That root inequality holds for an actual power of
+one original word. It does not hold for an arbitrary vector in the
+tensor module. Take a canonical unitary ideal I of minimum at least cn.
+The free rank-two source I plus conjugate(I) has the same large minimum,
+yet its tensor square contains the mixed summand I conjugate(I)=R and
+an explicit norm-one tensor. That tensor is even rank one over K; its
+integral factor supports still have minimum at least cn.
+
+**Root and peer:** Ordinary integral tensors do have a constructive
+bound. Saturated supports and determinant AM--GM give rank rho<=B
+for a tensor of squared norm B, and both support determinants are at
+most (B/rho)^rho. Minkowski and exact low-dimensional SVP recover
+factor words through B in 2^{O(B^2)} polynomial-bit work. The canonical
+integral transfer from a balanced tensor has squared norm nB, explaining
+why this does not bypass the inverse-ideal example.
+
+**Root:** Keep the useful amplification: if the returned tensor is
+verified to be x tensor ... tensor x in the original module, Jensen's
+inequality gives q(x)<=q_tensor(T)^(1/k). At the proposed approximation
+bound this is 6(11nr^k)^(2/k)=n^{o(1)}. Field-root extraction and original
+membership checks are priced. The missing assertion is acquisition of
+such a compatible tensor, not permission to take the numerical root
+of the norm of an arbitrary tensor.
+
+**Root:** Can invariant powers keep the ring rank small at a larger
+degree? The existing divided-power supplier acquires Gamma_R^k L from
+the original generators with rank binomial(r+k-1,k). Normalize by a
+known profile h of mean at most B. A true-profile power then has norm
+one, and k=O_(r,B)(log n) makes a verified power below the ambient
+approximation bound return an original word of energy strictly below
+B+1. Integrality gives the exact cap B. The source marking acts by
+one scalar zeta, and rational metric denominators are charged.
+
+**Peer:** The readout is correct, but the ambient acquisition fails
+on the positive norm-six family with constant-profile-six minima.
+For M=k+1, N=nM and approximation A=11N, the symmetric tensor's
+squared determinant scale is at most 2^k/GM(h)^k. If an accepted
+power exists, its energy E=6^k average(h^(-k)) is at least one and
+forces GM(h)^k>=6^k/A^2. Minkowski plus the approximation guarantee
+then gives E<=A^4 N/3^k<1 at the chosen degree. This contradicts
+acceptance in EVERY profile branch, not only h=6.
+
+**Root and proof auditor:** Acquiring the entire actual-power value
+span does not repair this processor. Its exact dyadic index bound
+adds at most 2^(2k/n) to that determinant scale, which still gives
+the contradiction for n>=4 when k<=2n. Higher tensor shells, other
+SIVP outputs and corrections enforcing common-word equations are
+outside this proof. Repeating the approximate-shortest call is not
+a power-capture strategy on these inputs.
+
+**Results auditor:** Simultaneously lifting every source minimum
+reflection is also too restrictive. For G=3I-(J+J^T), adjacent minimum
+reflections generate dense plane rotations and then SO(G). Intertwining
+them with integral isometries of one positive target lattice forces
+every continuous feature to depend only on energy. Selected directions
+have a constructive compatible lift exactly when their equal-energy-k
+pairings lie in {0,+k/2,-k/2}. This does not forbid merely J-equivariant
+or non-equivariant tensor corrections.
+
+The [tensor readout audit](BALANCED_TENSOR_WEAK_WORD_READOUT.md) and
+[reflection appendix](ROTATIONAL_SHELL_KERNEL_LIMIT.md) keep the positive
+readout operations and their acquisition requirements separate. No
+mathematical program or historical replay was run. The global
+unconditional quasipolynomial theorem remains unproved.
+
 ## 7 December: testing a tensor lift for the norm-six decision
 
 **Root:** Can the polynomial that separates an integral norm-k shell

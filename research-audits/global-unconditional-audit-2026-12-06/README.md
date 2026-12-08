@@ -5,6 +5,52 @@ promised-family algorithms and new equivalent oracle problems do not count as
 completion. This audit checks that boundary, tests proposed approaches and
 improves a concrete implementation without claiming a general solver.
 
+The [tensor readout audit](BALANCED_TENSOR_WEAK_WORD_READOUT.md) distinguishes
+ordinary integral tensors from tensor products over the cyclotomic ring.
+An ordinary tensor of squared norm at most B has matrix rank at most B;
+its saturated factor supports each contain a word through B, found by
+exact search in at most B dimensions. The canonical integral lift of a
+balanced tensor multiplies squared norm by the field degree n. This loss
+is real for arbitrary tensor supports: a free rank-two module built from
+inverse unitary ideals can have minimum proportional to n while its
+balanced square contains an explicitly acquired norm-one tensor. Genuine
+powers of one original word have a different readout, giving the desired
+k-th-root gain. At fixed original rank and cap, profile normalization and logarithmic
+degree give an exact-cap readout in a polylogarithmic-rank invariant
+tensor module, acquired by the existing divided-power supplier. However,
+the published SIVP rows followed by a power test provably refuse every
+profile on the constant-profile norm-six example, even in the acquired
+span of actual powers where the one-prime formula applies. A bound on
+the largest canonical slope extends the earlier first-output result to
+every returned row. At the true profile, the cutoff-one canonical prefix
+is the whole bank. Combinations of rows and acquired proper subspaces
+remain separate possibilities.
+
+The [spherical Gram correction](SPHERICAL_MAXDET_GRAM_CORRECTION.md)
+explicitly acquires the unique maximum-determinant Gram preserving the
+full real-power diagonal: invert the degree-k spherical moment matrix
+and divide by its dimension. Exact moments, restriction to the real
+field and extension back to the cyclotomic ring keep logarithmic degree
+affordable at fixed original rank. Nevertheless, on the norm-six family
+even this optimal determinant forces every valid approximately shortest
+output to fail the original-word power filter, for all candidate
+profiles and dyadic n>=128. This includes all positive definite local
+Gram corrections on the same full real bank. Shell-only corrections,
+singular supports, different arithmetic banks and cross-embedding
+features are outside that result. No tensor impossibility theorem is
+claimed.
+
+The [sparse-frame audit](SPARSE_SIVP_FRAME_COVERAGE_LIMIT.md) separates
+subset coverage from structured combinations. On an easy free binary
+source, an explicit frame satisfies every published SIVP row bound but
+every minimum power needs all its tensor coordinates. Thus no subset
+whose K-span is proper captures a minimum power. The example
+works at the exact-cap tensor degree. The full frame already has
+polylogarithmic rank; the failed step is obtaining a useful proper
+subspace, not enumerating its subsets. A short cyclic recurrence repairs
+the example with polynomial-bit coefficients. Adaptive frame corrections
+and sparse proposals in original-word coordinates remain separate.
+
 The [affine-interface support solver](AFFINE_INTERFACE_SUPPORT_READOUT.md)
 acquires exact binary affine hulls with actual satisfying witnesses directly
 from an AND/OR DAG. At an AND, retain the whole affine context U and
@@ -30,6 +76,14 @@ on a rank-one dyadic norm-six shell. The result concerns this universal
 rotational lift; input-dependent, J-equivariant and implicit tensor
 constructions remain open. The published positive tensor blocks give a
 shell Gram lower bound, not an acquired integral norm-one instance.
+Its reflection appendix also tests a coordinate-dependent lift that
+intertwines every source minimum reflection with an integral target
+isometry. On an easy unary norm-three family every continuous such map
+loses all shell directions, even without faithfulness. A selected set
+of equal-energy-k reflections has a common invariant integral lattice
+precisely when distinct-line pairings are 0 or +/-k/2. The construction
+is explicit once those directions are supplied; acquiring a useful set
+or a uniformly affordable reflective neighbor remains separate.
 
 The [physical-variable acceptance compiler](PHYSICAL_VARIABLE_ACCEPTANCE_COMPILER.md)
 constructs an exact joint readout directly from the Boolean verifier.
