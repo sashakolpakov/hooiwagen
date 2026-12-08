@@ -397,6 +397,64 @@ In particular no D^324<2^n claim is made. The full odd discriminant
 and original-module arithmetic remain essential to a uniform
 argument beyond the local-only descent disproved here.
 
+### 5b. The full discriminant is an exact squarefree-part question
+
+The odd discriminant of this family can also be computed exactly.
+Keep q=m/2 and A_q from (17), and define
+
+    a_q=product_(p prime, v_p(A_q) odd) p.              (18d)
+
+This is the ODD-EXPONENT squarefree part, not the product of all
+prime divisors. Even positive multiplicities do not enter (18d).
+
+Every odd p dividing A_q is 1 modulo 4m by Section 5a, and hence
+splits completely in K_m. Exactly two primes above p divide d:
+the residue values of zeta are the distinct roots 3+/-2sqrt(2)
+of X^2-6X+1. Both have order 2m, since they are the squares
+of the order-4m reductions of eta and its inverse. Complex
+conjugation exchanges these two primes, and the real element d
+has equal valuations at them. The identity
+Norm_(K_m/Q)(d)=(2A_q)^2 therefore makes each valuation v_p(A_q).
+
+At an odd local prime, the maximal quadratic discriminant exponent
+is one precisely when the radicand valuation is odd. Removing a
+local square leaves either a unit, whose order discriminant is a
+unit, or a valuation-one Eisenstein radicand with maximal basis
+1,sqrt(d). Thus the odd discriminant norm at K_m is a_q^2.
+The tower is unramified at odd primes; the aggregate logarithmic
+norm is multiplied by n/m. Since the dyadic exponent upstairs is
+zero, the maximal relative field discriminant has absolute norm
+
+    D_(n,max)=a_q^(2n/m),
+    D_(n,max)^(1/n)=a_q^(2/m).                         (18e)
+
+Consequently its strict small-discriminant gate is exactly
+
+    D_(n,max)^324<2^n  iff  a_q^648<2^m.               (18f)
+
+It is independent of the higher tower degree n. Nonmaximal orders
+can only enlarge D by their conductor factor. The construction in
+Section 5a itself uses the maximal order, so it adds no conductor.
+
+Equation (18) proves that A_q is not a square. All its odd prime
+divisors are 1 modulo 4m, and A_q is odd. Therefore
+
+    a_q>=4m+1,
+    D_(n,max)^(1/n)>=(4m+1)^(2/m).                    (18g)
+
+This excludes the strict gate whenever (4m+1)^648>=2^m, but does
+not exclude it uniformly as m grows. A uniform exclusion through
+(18e) needs an additional bound a_q^648>=2^m. Exponential growth
+of the full Pell value A_q does not prove that assertion, because
+even prime multiplicities disappear from the discriminant. No
+squarefreeness assumption or uniform exponential lower bound on
+a_q is used here. In particular the family is not asserted to
+pass the small-full-discriminant gate.
+
+The exact discriminant calculation has author/root/peer saved
+working-proof reviews with PASS. Repository-copy review of this
+addition is recorded separately below.
+
 ## 6. Higher profiles do not inherit the even-mean theorem
 
 The profile-six primitive exclusion is essential in Section 2.
@@ -436,6 +494,7 @@ dyadic data alone cannot force repeated descent of all such values.
 No general QP allocation selector, nonintegral-value completeness,
 or global minimum recovery is inferred.
 
-Author, root, proof auditor and as-of auditor: full final saved
-repository-copy PASS, including (1)--(19) and the actual projective
-realization (18a)--(18c). Mathematical text frozen.
+Author, root, proof auditor and as-of auditor: full saved repository-copy
+PASS for the published core, including the actual projective realization
+(18a)--(18c), and for the subsequent exact-discriminant addition
+(18d)--(18g). Mathematical text frozen.

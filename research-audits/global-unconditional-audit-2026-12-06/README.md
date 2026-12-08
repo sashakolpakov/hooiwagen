@@ -79,6 +79,11 @@ family has a profile-six word with nonsplit norm of unbounded coefficient
 degree and delta=0. No freeness, shortest-word or tiny full-D claim is
 made. Local data alone therefore cannot force repeated descent of all
 values; full discriminant and original-module conditions remain relevant.
+For this counterfamily the full maximal discriminant is now exact:
+D_n=a_q^(2n/m), where a_q is the odd-exponent squarefree part of the
+Pell integer A_q, q=m/2. Its tiny-D gate is a_q^648<2^m. The proved
+lower bound a_q>=4m+1 does not settle that gate uniformly; growth of
+the entire Pell integer is not growth of its squarefree part.
 
 For the primitive split pair (2+epsilon t_a,4-epsilon t_a), the
 [ratio reduction](PRIMITIVE_SPLIT_UNARY_READOUT.md) acquires a unitary
@@ -88,8 +93,33 @@ four has integer readings of squared norm at most23. Polynomial ball
 enumeration then supplies every original line test. The target quotient
 is Z[sqrt(3)]/(A), with A=(2+sqrt(3))^(n/2)+(2-sqrt(3))^(n/2), but its
 Pell allocations still must satisfy the ORIGINAL cyclotomic ideal-class
-condition. Measured support gives a priced fallback; acquiring that first
-nonconstant-norm solution uniformly in QP time remains open.
+condition. There are now two further acquired routes. A short useful
+Galois product of J that is principal gives a joint allocation decoder;
+for J sigma(J), sigma(zeta)=-zeta, the unsquared measurement has energy
+fourteen and an ideal gcd recovers the allocation without factoring the
+target norm. Its class gate is tested, not inferred from freeness.
+
+For a FREE original binary source, the same note gives complete QP
+readout of every supplied pair (2+epsilon t_a,4-epsilon t_a), including
+nonprimitive frequencies of coefficient degree m>=4, under
+D_odd^4<=2^n and 4^(1/m)D^(1/(2n))<=c for a fixed c<2. It lists every
+first coordinate, constructs an exact scalar isometry for each, and
+the strict odd-denominator gap forces the remaining energy-four word
+into the integral coefficient list. Every output is checked in the
+original module. D^324<2^n supplies both gates. For primitive a and
+n>=16, the [principal target exclusion](PRIMITIVE_UNARY_PRINCIPAL_AND_DYADIC_RESTRICTIONS.md)
+makes this branch NO: a positive original word would force D_odd^4>2^n.
+Nonfree sources and general split values remain outside this readout.
+
+There is also a positive
+[quadratic-orbit moment reduction](PRIMITIVE_UNARY_QUADRATIC_ORBIT_READOUT.md).
+For n>=8 the squared target orbit is primitive in the actual divided-square
+lattice. Its exact rational span, or one fourth moment supplying that
+span, therefore gives an integral orthonormal lattice and QP unit readout.
+Acquiring a valid span or moment remains open. The separate low-degree
+integrality limits do not exclude this selected-orbit construction or
+higher mixed features. A uniform first-solution supplier on all remaining
+unary inputs and the global minimum theorem remain unproved.
 
 The [balanced-pair equations](BALANCED_PAIR_ACQUISITION_EQUATIONS.md)
 make one remaining coverage problem explicit. An unknown profile-six

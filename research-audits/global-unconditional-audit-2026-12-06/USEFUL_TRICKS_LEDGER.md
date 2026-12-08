@@ -70,6 +70,11 @@ profile-six word has nonsplit norm of unbounded coefficient degree
 and delta=0, without a freeness, minimum or tiny full-D claim. The
 ordinary tiny-D gate does not imply the stronger local bound needed
 for the even-mean QP slice.
+The counterfamily's full maximal discriminant is exactly
+D_n=a_q^(2n/m), q=m/2, with a_q the odd-exponent squarefree part
+of its Pell integer. The strict gate becomes a_q^648<2^m.
+Keep the proved lower bound a_q>=4m+1 separate from an unproved
+uniform exponential squarefree-part bound.
 
 For the [primitive split value](PRIMITIVE_SPLIT_UNARY_READOUT.md), preserve
 the ratio ideal J=J_2/J_1 and weight alpha=beta_2/beta_1. An original word
@@ -83,6 +88,36 @@ parameterizes cofactor ideals by a negative Pell norm, while [J B]=0
 must still hold in the original cyclotomic class group. Charge every
 allocation test; local two-generator structure does not supply the
 remaining global selector.
+
+Use the [joint class-relation continuation](PRIMITIVE_SPLIT_UNARY_READOUT.md#8-joint-readout-from-one-useful-input-class-relation)
+when a tested short Galois product J^psi is principal and
+psi(1-conjugation)!=0. Unitary normalization makes w^psi/g integral;
+one active pair per rational prime gives independent physical valuation
+columns. The top-half norm J sigma(J) has measurement energy14 and
+factor-free allocation formula pi^(-1)((V)+(h)). All failed class
+tests decline, and the complete coefficient bank is charged.
+
+For a FREE split binary source, preserve the stronger class isometry
+J=J_2/J_1 to U=B_1/bar(B_1) attached to each first-coordinate cofactor.
+Its dyadic denominators cancel and H(y)<=D_odd^(1/4). The general
+strict odd-denominator energy theorem, at q_0(y)=4, forces integrality
+under D_odd^4<=2^n. For the pair (2+epsilon t_a,4-epsilon t_a) of
+coefficient degree m>=4, the additional fixed gate
+4^(1/m)D^(1/(2n))<=c<2 lists all first coordinates by existing norm
+completion. Scalar sphere-four enumeration, inverse isometry and
+ORIGINAL membership then give complete QP readout. Tiny D^324<2^n
+implies both gates. The [principal target theorem](PRIMITIVE_UNARY_PRINCIPAL_AND_DYADIC_RESTRICTIONS.md)
+turns primitive n>=16 into NO under the first gate; do not extend
+that exclusion to lower-frequency targets or to nonfree sources.
+
+The [quadratic-orbit construction](PRIMITIVE_UNARY_QUADRATIC_ORBIT_READOUT.md)
+needs only one exact rational orbit span, or its fourth moment.
+For n>=8 the squared orbit is primitive in Gamma_Z^2(J), so the
+acquired inverse covariance restricts to an integral orthonormal
+rank-n lattice and the ordinary unit interface applies. A candidate
+span bank must still be acquired and all failed calls charged.
+The full-lattice whitening and all-target low-degree obstructions
+do not exclude this selected-orbit readout or higher mixed features.
 
 Preserve the [balanced-pair acquisition formulation](BALANCED_PAIR_ACQUISITION_EQUATIONS.md)
 without promoting it to a solver. In the acquired pure quaternionic

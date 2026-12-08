@@ -55,6 +55,12 @@ value algebra, delta=0 and unbounded norm coefficient degree. It does
 not assert freeness, minimum status or tiny full discriminant.
 Local-only repeated descent is therefore false in general; full
 discriminant and original realization still matter.
+The full maximal discriminant of this family is now
+D_n=a_q^(2n/m), where a_q is the odd-exponent squarefree part of
+the Pell integer A_q, q=m/2. Its tiny-D gate is exactly
+a_q^648<2^m. The proved bound a_q>=4m+1 does not settle that
+inequality uniformly, and exponential Pell growth cannot replace
+a bound on this squarefree part.
 [Tower bound, readout and final-twist counterexample](DYADIC_NORM_FIELD_BOUND_AND_FINAL_TWIST.md) ·
 [Complete primitive exclusion and all small-degree cases](NONSPLIT_PROFILE_SIX_NORM_DESCENT.md) ·
 [Small-field readout](LOW_SUBFIELD_NORM_PROFILE_READOUT.md) ·
@@ -79,6 +85,49 @@ allocation product is priced; a uniform QP first-solution selector
 remains open. The nonprincipal top-involution-fixed branch is separately
 excluded by the existing orthogonal descent and energy-two classification.
 [Exact ratio, one-word completion and remaining class predicate](PRIMITIVE_SPLIT_UNARY_READOUT.md)
+
+**Root:** Can the original class be used constructively rather than
+trying every prime orientation?
+
+**Results auditor:** A short useful Galois product that is principal
+gives such a branch. Unitary normalization makes its word measurement
+integral, and the one active pair per rational prime makes the physical
+valuation columns independent. For the top-half norm J sigma(J),
+the measurement has coefficient energy fourteen; an ideal gcd with
+the target, divided by the forced dyadic prime, recovers the allocation
+without factoring its large norm. The class gate is tested on the
+input; it is not inferred from a free binary determinant.
+
+**Root:** Does freeness nevertheless give a stronger route at small D?
+
+**All reviewers:** Yes. For each first-coordinate cofactor B_1,
+freeness gives an isometry of J with B_1/bar(B_1). Its dyadic
+denominators cancel, and the odd denominator norm is at most
+D_odd^(1/4). The sharp scalar energy theorem forces an energy-four
+target there to be integral when D_odd^4<=2^n. The independent
+cofactor-root gate 4^(1/m)D^(1/(2n))<=fixed c<2 acquires ALL first
+coordinates for the pair (2+epsilon t_a,4-epsilon t_a), m>=4.
+For each, scalar coefficient enumeration and exact original
+membership give complete QP readout, including nonprimitive lags.
+D^324<2^n supplies both gates. Primitive n>=16 instead gives NO,
+because its coefficient-lattice target has no integral solution.
+This is a free-source value-family theorem, not a uniform optimizer
+or a principalization of the two projection ideals.
+[Class selector and complete free-source family readout](PRIMITIVE_SPLIT_UNARY_READOUT.md#8-joint-readout-from-one-useful-input-class-relation) ·
+[Principal target and forced dyadic coset](PRIMITIVE_UNARY_PRINCIPAL_AND_DYADIC_RESTRICTIONS.md)
+
+**Root:** What concrete tensor input would now suffice for an arbitrary
+remaining unary target?
+
+**All reviewers:** One exact fourth moment of a target root orbit,
+or merely its rational squared-orbit span. For n>=8 that orbit is
+primitive in the actual divided-square lattice, so the known covariance
+inverse gives an integral orthonormal lattice after saturation.
+Ordinary unit readout recovers a target word. This improves the
+supplied-data interface but does not acquire a candidate span bank.
+The low-degree all-target obstructions are separate from this
+selected-orbit positive construction; higher mixed features remain open.
+[Primitive orbit, fourth-moment readout and exact scopes](PRIMITIVE_UNARY_QUADRATIC_ORBIT_READOUT.md)
 
 **Root:** Can integer-valued higher features repair the integral
 norm-one reduction, instead of merely finding another obstruction?
