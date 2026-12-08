@@ -56,6 +56,33 @@ Retain the free-source, canonical-rank and contraction hypotheses,
 the fixed polynomial input/budget-bit exponent, and the distinction
 between a bounded ball and an unrestricted minimum algorithm.
 
+Retain the [discriminant-normalized sextic tags](QUARTIC_SEXTIC_DISCRIMINANT_TAGS.md)
+for the same FREE integral selfdual binary canonical rank-four source.
+T=Jac(F,Hess(F))/36 and W=Hess(T)/5 are integral classical covariants;
+the actual U-real shape gives ||T||^2=4Delta/3 and sharp pointwise
+bounds |T(z)^2/Delta|<=(8/27)h^6, |W(z)/Delta|<=20h^4.
+Their squared-energy budgets use the complete profile bank's twelfth
+and eighth moments. The sextic is squarefree, so the joint tag fibre
+has at most 96 original vectors, with all zero readings retained.
+Acquire its coefficient content c and the exact value correction
+0<=e<=8 using 45 fixed-degree features. The least-norm integral
+denominator is a=d/(d+pi^e c^2), d=(Delta)A^6. Every passing old d
+contraction also passes for a. Both polylogarithmic contraction degree
+AND normalized norm are required for complete QP ordinary-six output;
+all branches and fixed input/budget-bit costs are charged. The scalar
+value ideal is exact, not a surjectivity assertion for tag pairs.
+
+Acquire the [actual saturated covariant plane](QUARTIC_COVARIANT_PLANE_SATURATION.md),
+including its index ideal w. Its determinant identity gives
+delta(P)^2=3 Norm(d)^(1/n)/Norm(w)^(2/n); the mandatory factor three
+implies delta(P)<1. The exact quotient metric gives a LOWER slope
+bound, not an upper contraction bound. Evaluation lies in P^vee and
+has at most 16 original-word preimages, but complete bounded reading
+acquisition is still unpriced. P^vee has the original relative rank
+two and a generally nonintegral metric. Keep the classical-covariant and
+symmetry-shell credits, and do not infer a uniform passing gate,
+a strict new passing-input example, or an unrestricted optimizer.
+
 First [cancel the exact tag denominators](QUARTIC_REDUCED_TAG_DENOMINATORS.md)
 for the same free integral selfdual binary source with canonical
 quartic rank four. The scalar span of BOTH old tag images on all L

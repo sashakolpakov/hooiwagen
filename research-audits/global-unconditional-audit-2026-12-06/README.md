@@ -62,6 +62,36 @@ nonzero ball yields its global minimum; an empty nonzero ball gives
 mu(L)>6. Uniform passing contractions, coverage of every canonical
 rank, and arbitrary numerical-minimum reduction remain unproved.
 
+For the same FREE integral selfdual binary source with canonical
+quartic rank four, the [discriminant-normalized sextic pair](QUARTIC_SEXTIC_DISCRIMINANT_TAGS.md)
+gives another complete ordinary-energy-at-most-six readout. With
+H=Hess(F), the classical integral covariants are T=Jac(F,H)/36 and
+W=Hess(T)/5. Their tags s=T(z)^2/Delta and t=W(z)/Delta satisfy the
+sharp embeddingwise bounds |s|<=(8/27)h^6 and |t|<=20h^4, where
+h=H_L(z,z). The existing profile bank supplies the required twelfth
+and eighth moments; each tag pair leaves at most 96 original vectors,
+including zero-tag cases. For sextic coefficient content c and
+d=(Delta)A^6, the exact integral denominator is
+a=d/(d+pi^e c^2), with 0<=e<=8 acquired from 45 fixed-degree value
+features. Scalar-span equality does not assert that arbitrary tag
+pairs occur. A contraction of a with polylogarithmic degree AND
+normalized norm gives complete QP readout, charging all failures and
+a fixed polynomial exponent on input and budget bits.
+
+The [saturated covariant plane](QUARTIC_COVARIANT_PLANE_SATURATION.md)
+P=(KF+K Hess(F)) intersect Sym^4(L^vee) is also acquired exactly.
+Its mandatory factor-three saturation gives delta(P)<=96^(1/5)/3<1;
+the quotient slope and its relation to sextic coefficient content are
+explicit. A supplied evaluation in P^vee leaves at most 16 original
+vectors, but listing its bounded readings remains unpriced. This
+plane retains relative rank two and inherits a nonintegral metric;
+its small slope does not supply an integral unit-vector problem.
+The covariants and general finite-fibre principle have classical and
+repository precedents. Neither new note proves a uniform passing
+contraction or a strict new passing-input example relative to the
+earlier bank. Global coverage and arbitrary-minimum optimization
+remain open.
+
 For that same FREE integral selfdual binary source with canonical
 quartic rank four, [exact denominator cancellation](QUARTIC_REDUCED_TAG_DENOMINATORS.md)
 improves the acquired normalization bank. The scalar ideal spanned by

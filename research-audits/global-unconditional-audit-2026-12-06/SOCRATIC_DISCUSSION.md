@@ -1,5 +1,51 @@
 # Socratic audit record, 6 December 2026
 
+## 8 December: sextic tags and the actual covariant plane
+
+**Root:** Can the canonical quartic's discriminant normalize a new
+pair of measurements without acquiring a second quadratic algebra?
+
+**Results auditor:** Yes, on the same acquired FREE integral selfdual
+binary source with canonical quartic rank four. The classical sextic
+T=Jac(F,Hess(F))/36 is integral and squarefree; W=Hess(T)/5 is integral.
+The normalized tags T(z)^2/Delta and W(z)/Delta have sharp bounds
+(8/27)h^6 and 20h^4 at each embedding. The complete bounded-average
+profile bank supplies their twelfth and eighth moment budgets.
+Each tag pair has at most 96 original-vector candidates, including
+the zero-tag cases. This composes the existing finite-fibre principle
+with an acquired arithmetic image and controlled tag energies.
+
+**All reviewers:** Sextic coefficient content must be retained. If
+d=(Delta)A^6 and c is the content ideal, the combined scalar value
+ideal is pi^e c^2 d^-1, with 0<=e<=8 acquired by 45 fixed-degree
+features. Its exact integral denominator is a=d/(d+pi^e c^2).
+Contraction gates can only improve relative to d, with unchanged
+tags and budget. A passing contraction with polylogarithmic degree
+AND normalized norm lists the ENTIRE original ordinary-energy-at-most-six
+ball in QP time, including failed trials and fixed input/budget-bit
+costs. A nonzero complete ball supplies a minimum; an empty ball
+only certifies mu(L)>6.
+[Sextic normalization, sharp bounds and exact readout](QUARTIC_SEXTIC_DISCRIMINANT_TAGS.md)
+
+**Root:** Does saturating the quartic-Hessian plane supply the missing
+short reading automatically?
+
+**All reviewers:** It supplies exact arithmetic and metric information.
+The acquired plane P has delta(P)<=96^(1/5)/3<1, and its quotient
+slope and sextic-content comparison are explicit. A supplied reading
+in P^vee leaves at most 16 original vectors. But P^vee retains relative
+rank two and a generally nonintegral metric; its bounded-ball listing is not
+priced. The quotient-slope inequality is a lower bound and does not
+force a small contraction. Scalar value spans also do not imply
+surjectivity of the ordered tag map.
+[Actual plane saturation and evaluation interface](QUARTIC_COVARIANT_PLANE_SATURATION.md)
+
+**Results auditor:** The classical covariants are credited explicitly.
+These are acquired measured branches and precise alternative reading
+interfaces, with no uniform passing contraction or strict new
+passing-input example relative to the earlier bank proved. They do
+not complete global coverage or arbitrary numerical-minimum optimization.
+
 ## 8 December: invariant normalizations and the exact missing correction
 
 **Root:** Can the canonical quartic invariants improve the acquired
