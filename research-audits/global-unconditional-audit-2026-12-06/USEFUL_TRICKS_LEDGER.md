@@ -59,9 +59,30 @@ fourth moments and actual embeddings exclude them, including n=32.
 Mean six has 9-u=(t_a-epsilon)^2 globally. Thus every NONSPLIT integral
 profile-six norm under that local condition has only even lags and lies
 in Q(zeta^2); D^324<2^n is a sufficient full-order gate. Retain the
-actual ideal and metric. Repeated gate transport, complete even-only
-classification and original-word optimization remain separate; one
-field step alone is not the small-field QP theorem.
+actual ideal and metric. The [tower and final-twist theorem](DYADIC_NORM_FIELD_BOUND_AND_FINAL_TWIST.md)
+now shows that an EVEN-mean integral norm in the nonsplit branch has
+minimal coefficient degree at most max(4,2delta). A bound
+delta=O(log log n) therefore prices complete QP readout of that slice
+using the original module. Only one final conductor cancellation is
+possible. Above this degree bound, odd means reduce to stated c=3/c=5
+coefficient shapes. A projective selfdual family with an actual
+profile-six word has nonsplit norm of unbounded coefficient degree
+and delta=0, without a freeness, minimum or tiny full-D claim. The
+ordinary tiny-D gate does not imply the stronger local bound needed
+for the even-mean QP slice.
+
+For the [primitive split value](PRIMITIVE_SPLIT_UNARY_READOUT.md), preserve
+the ratio ideal J=J_2/J_1 and weight alpha=beta_2/beta_1. An original word
+gives w=(1+epsilon*zeta^a)z_2/z_1 in J with profile4-epsilon*t_a.
+One such w is enough: its orbit Gram has spectrum in(2,6), so all
+energy-four ball readings have integer squared norm<=23. Enumerate,
+invert and filter them, then run complete constant-profile-six readout
+on every ORIGINAL line. This does not apply the constant-profile-four
+routine to a nonconstant target. The exact quotient Z[sqrt(3)]/(A)
+parameterizes cofactor ideals by a negative Pell norm, while [J B]=0
+must still hold in the original cyclotomic class group. Charge every
+allocation test; local two-generator structure does not supply the
+remaining global selector.
 
 Preserve the [balanced-pair acquisition formulation](BALANCED_PAIR_ACQUISITION_EQUATIONS.md)
 without promoting it to a solver. In the acquired pure quaternionic

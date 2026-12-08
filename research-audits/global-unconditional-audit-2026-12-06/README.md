@@ -67,11 +67,29 @@ now proves that, for every n>=8 and local dyadic discriminant exponent
 delta<n/2, a NONSPLIT integral profile-six norm has no odd lag at all.
 It therefore lies in Q(zeta^2). The strict gate D^324<2^n suffices.
 The mean-four branch is excluded by exact support, moment and embedding
-arguments; the mean-six branch has a global square radicand. Repeating
-the descent still requires transporting the discriminant condition,
-and one level does not reach the small-field QP threshold. The sparse
-tower example retains large odd discriminant; no original-word optimizer
-or uniform minimum coverage follows from this necessary restriction.
+arguments; the mean-six branch has a global square radicand.
+The [exact tower accounting](DYADIC_NORM_FIELD_BOUND_AND_FINAL_TWIST.md)
+now bounds the minimal coefficient degree of an EVEN-mean integral norm
+in the nonsplit branch by max(4,2delta). Thus delta=O(log log n) gives
+complete QP original-word readout of that slice, retaining the actual
+order, ideal and metric. The usual small-D gate alone does not give
+that stronger bound on delta. Above the degree bound, odd means are
+pruned to means three and five. An explicit projective selfdual binary
+family has a profile-six word with nonsplit norm of unbounded coefficient
+degree and delta=0. No freeness, shortest-word or tiny full-D claim is
+made. Local data alone therefore cannot force repeated descent of all
+values; full discriminant and original-module conditions remain relevant.
+
+For the primitive split pair (2+epsilon t_a,4-epsilon t_a), the
+[ratio reduction](PRIMITIVE_SPLIT_UNARY_READOUT.md) acquires a unitary
+unary ideal J with target alpha*w*bar(w)=4-epsilon t_a. ONE solution
+supplies a full integral dual frame: every unary word of energy at most
+four has integer readings of squared norm at most23. Polynomial ball
+enumeration then supplies every original line test. The target quotient
+is Z[sqrt(3)]/(A), with A=(2+sqrt(3))^(n/2)+(2-sqrt(3))^(n/2), but its
+Pell allocations still must satisfy the ORIGINAL cyclotomic ideal-class
+condition. Measured support gives a priced fallback; acquiring that first
+nonconstant-norm solution uniformly in QP time remains open.
 
 The [balanced-pair equations](BALANCED_PAIR_ACQUISITION_EQUATIONS.md)
 make one remaining coverage problem explicit. An unknown profile-six

@@ -42,15 +42,43 @@ LOCAL condition delta<n/2 already forces every NONSPLIT integral
 profile-six norm into Q(zeta^2), with no odd lag. The full gate above
 is sufficient for that local hypothesis.
 
-**Results auditor:** This is one necessary field step. We have not proved
-that the same discriminant condition survives repeated descent, nor
-that the remaining even-only value is realized in the original ideal.
-The low-subfield processor needs degree O(log log n), not one halving.
-The sparse tower family retains large odd discriminant, so the local
-restriction does not itself establish global coverage or an optimizer.
+**Results auditor:** The subsequent tower calculation now prices part
+of that question. There is only one possible final conductor cancellation.
+For an EVEN-mean integral trace-six norm in the nonsplit branch, it
+cannot occur, and the minimal coefficient degree is at most max(4,2delta).
+Consequently delta=O(log log n) gives complete QP readout of that slice
+without descending the original ideal or metric. The usual tiny-D gate
+does not imply this local bound. Above the degree bound, odd means are
+pruned to explicit c=3/c=5 shapes. The family u=3+t_1 gives actual
+projective selfdual binary lattices with a profile-six word, nonsplit
+value algebra, delta=0 and unbounded norm coefficient degree. It does
+not assert freeness, minimum status or tiny full discriminant.
+Local-only repeated descent is therefore false in general; full
+discriminant and original realization still matter.
+[Tower bound, readout and final-twist counterexample](DYADIC_NORM_FIELD_BOUND_AND_FINAL_TWIST.md) ·
 [Complete primitive exclusion and all small-degree cases](NONSPLIT_PROFILE_SIX_NORM_DESCENT.md) ·
 [Small-field readout](LOW_SUBFIELD_NORM_PROFILE_READOUT.md) ·
 [Dyadic pruning and exact examples](DYADIC_SPARSE_NORM_RIGIDITY.md)
+
+**Root:** Does the primitive split value require a complete unary supplier?
+
+**All reviewers:** One solution suffices. The exact ratio lies in the
+acquired unitary ideal J and has profile4-epsilon*t_a, not constant four.
+Its orbit gives integral dual readings; every energy-four word has
+reading squared norm at most23. Polynomial enumeration recovers the
+complete unary ball, followed by every original line and its constant
+profile-six shell. The initial solution's own line may fail, which is
+why the complete ball is read before accepting an original word.
+
+**Results auditor:** The quotient R/(4-xi-xi^(-1)) is exactly
+Z[sqrt(3)]/(A). Its local allocations have negative Pell generators,
+but they must also satisfy [J B]=0 in the ORIGINAL cyclotomic class
+group. A principal ideal in the fixed quadratic ring does not transfer
+its generator through a quotient-ring identification. The measured
+allocation product is priced; a uniform QP first-solution selector
+remains open. The nonprincipal top-involution-fixed branch is separately
+excluded by the existing orthogonal descent and energy-two classification.
+[Exact ratio, one-word completion and remaining class predicate](PRIMITIVE_SPLIT_UNARY_READOUT.md)
 
 **Root:** Can integer-valued higher features repair the integral
 norm-one reduction, instead of merely finding another obstruction?
