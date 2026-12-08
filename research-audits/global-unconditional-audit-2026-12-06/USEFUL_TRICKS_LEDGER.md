@@ -21,6 +21,23 @@ polynomial-height box, retaining ordinary integer coordinates rather
 than a balanced field covariance. An integer PSD point is still needed;
 the continuous relaxation is not its supplier.
 
+Use the [sharp nuclear-norm gap](PRIMITIVE_NUCLEAR_NORM_CAPTURE.md)
+to obtain a centrally symmetric convex candidate body without matrix
+positivity. Every nonzero integral symmetric F outside the signed
+primitive squares has N_G(F)>=sqrt(3)mu, with bound 2mu in ranks at
+least three. The original primitive promise alone does not suffice:
+an explicit marked cap-seven example contains an indefinite nonsquare.
+Instead use thresholds 1,2, then floor(3B/2). First success and later
+bisection stay below 3mu/2 on the amplified good event, and the half-layer
+argument supplies the strengthened positive promise. Radius B+1/8 and
+diagonal parity then retain exactly the desired signed squares.
+Weak norm evaluation uses rational GF root intervals; final acceptance
+uses exact signed-rank-one, coset and energy checks. The required
+QP proposal law needs positive success mass only, not empty-instance
+certificates, but must charge all unpromised calls and rejected proposals.
+Height compression retains the fixed original-bit exponent. The integral
+point supplier itself remains open.
+
 Acquire [complete fixed-cap order trace balls](CM_ORDER_TRACE_BALL_ACQUISITION.md)
 in any involution-stable order of an etale CM algebra over the dyadic
 base. A nonzero component costs its relative degree, leaving total

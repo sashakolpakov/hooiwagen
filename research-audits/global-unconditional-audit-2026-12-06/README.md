@@ -24,6 +24,23 @@ capture precisely the original target words, including nonfree inputs.
 The affine matrix lattice, height bounds and readout are polynomially
 priced. Acquiring an integral point in this slice remains open.
 
+The [signed-square nuclear gap](PRIMITIVE_NUCLEAR_NORM_CAPTURE.md)
+removes positivity from the matrix candidate at a narrower threshold.
+For every positive Gram G, every nonzero symmetric integral F other
+than a signed primitive vector square has
+Tr|G^(1/2)FG^(1/2)|>=sqrt(3)mu; the constant is sharp. On integral marked
+inputs, at integer B<3mu/2, the nuclear ball of radius B+1/8 with the
+same diagonal parity constraint
+therefore captures exactly the requested signed squares. Its norm is
+weakly evaluable in polynomial written time, and exact output checks
+need only signed-square, coset and original-energy tests.
+A 3/2 threshold grid and the same n/2 layers reach this narrower band
+with O(1+log U) blocks, including nonfree inputs and arbitrary numerical
+minimum. Only a uniformly bounded POSITIVE-ONLY proposal supplier is
+needed: it need not certify absence on empty inputs. All failures and
+amplification remain charged. Neither a supplier for this symmetric
+convex body nor the global QP minimum algorithm has been constructed.
+
 There are two newly priced operations on acquired CM orders. The
 [trace-ball algorithm](CM_ORDER_TRACE_BALL_ACQUISITION.md) lists EVERY
 order element at each fixed cap B, even when the relative rank r varies.

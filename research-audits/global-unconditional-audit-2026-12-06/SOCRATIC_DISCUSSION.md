@@ -1,5 +1,42 @@
 # Socratic audit record, 6 December 2026
 
+## 8 December: a symmetric nuclear body and the positive-only interface
+
+**Root:** Can the matrix formulation dispense with positivity while
+retaining original-word recovery at arbitrary numerical height?
+
+**Proof auditor:** Yes, with a smaller sharp gap. For any positive Gram,
+every nonzero symmetric integral matrix except a signed primitive vector
+square has nuclear cost at least sqrt(3)mu. Rank at least three costs
+at least 2mu; the hexagonal rank-two example attains sqrt(3)mu.
+On integral marked inputs, at integer B<3mu/2 the centrally symmetric
+nuclear ball of radius B+1/8,
+intersected with the acquired diagonal-parity affine lattice, consists
+exactly of the requested signed squares. Weak norm evaluation is
+polynomial, and accepted words need only exact signed-square/coset/energy
+checks. Convexity supplies no integer-point algorithm.
+
+**Results auditor:** The narrower band is reached by the grid
+1,2, then floor(3B/2), with the same first n/2 ramified layers. On the
+amplified success event its first word has energy below 3mu/2, so later
+bisection stays in the valid band. All layer calls, including unpromised
+ones, and all adaptive failure probabilities are charged. The resulting
+outer reduction still handles nonfree inputs and arbitrary binary minima
+with a fixed polynomial exponent on original bits.
+
+**Root:** Must the missing operation also certify that a slice is empty?
+
+**All reviewers:** No. The actual interface is POSITIVE-ONLY: on each
+promised positive input it must propose a valid matrix with sufficient
+probability, while keeping runtime uniformly bounded on every input.
+Exact word verification prevents false positives; repetition supplies
+the high-probability correctness of the outer search. A QP-cost proposal
+with inverse-QP positive mass would suffice. Neither that proposal law
+nor a general sampler has been acquired. This corrects any stronger
+interpretation requiring empty-instance certificates, without claiming
+completion of the global minimum theorem.
+[Nuclear capture and the narrower outer reduction](PRIMITIVE_NUCLEAR_NORM_CAPTURE.md)
+
 ## 8 December: integral PSD capture, CM-order algorithms and original cap two
 
 **Root:** Can the primitive-coset formulation retain arbitrary numerical
