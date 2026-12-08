@@ -1,6 +1,6 @@
 # The exact trace-six codifferent menu and its realization cost
 
-The quadratic CM-order presentation of the original free unimodular
+The quadratic CM-order presentation of the original projective unimodular
 binary lattice gives more than an arbitrary prescribed-value problem:
 selfduality identifies its full value ideal with the relative
 codifferent. The constant original profile six therefore lies in an
@@ -25,6 +25,8 @@ source call, experiment, build or replay was executed.
 
 Use the irreducible field case of
 [quadratic-site minimum transfer](QUADRATIC_SITE_MINIMUM_TRANSFER.md).
+Its [determinant-twisted extension](DETERMINANT_TWISTED_CANONICAL_REAL_STRUCTURE.md)
+retains the same order and ideal construction for nonfree inputs.
 Let \(K=\mathbb Q(\zeta_{2n})\), \(R=\mathcal O_K\), \(F=K^+\),
 and \(E/K\) be the acquired quadratic CM field. Write
 
@@ -311,3 +313,85 @@ cost. A useful next theorem would have to price that compression,
 or bypass it while retaining the exact word fibers. The prior
 Fourier, changed-support, signed-ideal and tensor methods remain
 available; this accounting is not a lower bound against them.
+
+## A short discriminant-line word would compress the value menu
+
+There is an input-derived unary lattice that can replace the full box
+enumeration when it supplies a sufficiently short nonzero word. Put
+\[
+ P(a)=a-\tfrac12\operatorname{Tr}_{E/K}(a),\qquad M=P(O),
+ \qquad H_M(t,u)=2\operatorname{Tr}_{E/K}(tu^\dagger).
+ \tag{18}
+\]
+The image lattice is acquired by rational linear algebra and integer
+normal forms; it is not replaced by the saturated intersection
+\(O\cap\ker\operatorname{Tr}\). For \(a,b\in O\),
+\[
+ H_M(Pa,Pb)=2\operatorname{Tr}_{E/K}(ab^\dagger)
+       -\operatorname{Tr}_{E/K}(a)\,
+          \overline{\operatorname{Tr}_{E/K}(b)}\in R.
+\]
+Thus the normalized absolute trace of \(H_M\) is an integral positive
+metric on the rank-one \(R\)-module \(M\).
+
+Locally \(M=\delta R_{\mathfrak p}/2\) in the notation of (8).
+Also \(M^\dagger=M\), and products of two trace-zero elements belong
+to \(K\). Consequently its exact Hermitian value ideal is
+\[
+ H_M(M,M)=4MM^\dagger=\operatorname{disc}(O/R),
+ \qquad \operatorname{nd}(M)^2=D^{1/n}.
+ \tag{19}
+\]
+Choose a nonzero selfadjoint element \(\theta\) on the trace-zero
+\(K\)-line, by linear algebra in \(E^+\). Write \(M=J\theta\).
+Then \(J=\bar J\), and the metric coefficient is
+\(\alpha=4\theta^2\in F_{\gg0}\), with
+\(\alpha J^2=\operatorname{disc}(O/R)\subset R\).
+Hence the existing
+[Fourier-square processor](../../FOURIER_SQUARE_RECOVERY.md#keeping-the-field-square)
+applies with phase one, including when \(J\) is nonprincipal. It
+lists the complete ball through a cap \(B_M\) in
+\(2^{O(B_M^2\log^2(2n))}\operatorname{poly}(\beta_{\rm in})\)
+time. This is an algorithm for the supplied cap, not a proof that
+the ball contains a nonzero word.
+
+For any acquired \(0\ne t\in M\), put \(b=2t\). Then
+\(b\in O\), \(\sigma b=-b\), and
+\(q_M(t)=\operatorname{av}_E(bb^\dagger)\). Each value in (5)
+gives the integral reading
+\[
+ r=\operatorname{Tr}_{E/K}(b\gamma)\in R,\qquad
+ A_K(r)\leq6A_E(b)\leq6\sqrt{q_M(t)},\qquad
+ \gamma=3+\frac{r}{2b}.
+ \tag{20}
+\]
+The first inequality follows placewise from positivity and
+\(\gamma+\sigma\gamma=6\). The last identity follows from the
+trace-zero conditions; \(b\ne0\) is invertible in this field case.
+Thus the integral Fourier menu at the displayed budget, followed by
+the exact tests (5), acquires every possible \(\gamma\). A word of
+polylogarithmic squared energy in \(M\) would make both its acquisition
+and this complete value menu quasipolynomial. The discriminant bound
+in (19) has not been proved to guarantee such a word.
+
+This still leaves (14)--(15). Freeness of the original binary
+\(R\)-module does not justify a phase-one square decoder for \(I\)
+over its new order. For example, in the split algebra take
+\(O=R\times R\), \(I=(A,\bar A)\), \(\beta=(1,1)\), with
+\(A\bar A=R\) and nontrivial odd-order ideal class \([A]\).
+The original rank-two module is free and unimodular and \(D=1\),
+but \(I^\dagger/I=(\bar A/A,A/\bar A)\) is nonprincipal.
+The supplied antiunitary involves \(\sigma\dagger\), not
+\(\dagger\) alone. Nonprincipal unitary ideals of this kind are
+already recorded in [the allocation examples](../../WITTPIC_ALLOCATION.md).
+This blocks the implication from original freeness alone; it does not
+assert phase failure for every nonsplit model.
+
+Even supplying both \(zz^\dagger\) and \(z\sigma z\) does not give
+a finite algebraic root decoder in general. The ratio of two nonzero
+solutions satisfies \(u^\dagger u=u\sigma u=1\), hence lies in
+the fixed field of \(\rho=\sigma\dagger\), with norm one to \(F\).
+Conversely every such \(u\) preserves both values. This is a
+positive-dimensional norm-one torus before the original ideal
+membership condition is imposed. An additional affordable measurement
+or the charged ideal-allocation step remains necessary.

@@ -9,12 +9,13 @@ The resulting common apolar scheme is reduced and has length at
 most two.
 
 The subsequent [endpoint different analysis](QUADRATIC_ENDPOINT_DIFFERENT_BOUND.md)
-proves that the vanishing premise is automatic when the first canonical
-piece has rank one. Restricting the integral cubic to that projective
-line incurs no polarization loss; a nonzero restriction would violate
-the canonical slope bound. Rank two still requires the exact vanishing
-test. In the free unimodular case, the same continuation also bounds
-the discriminant of the acquired quadratic-site order.
+proves automatic vanishing in rank one, and the
+[real-plane discriminant argument](QUARTIC_RANK_TWO_AUTOMATIC_VANISHING.md)
+now proves it in rank two. The
+[determinant twist](DETERMINANT_TWISTED_CANONICAL_REAL_STRUCTURE.md)
+retains these conclusions and the quadratic-order discriminant bounds
+for projective nonfree unimodular inputs. No uniform bound on the
+first canonical rank is supplied.
 
 The new step is an arithmetic lower bound for the moving-pencil
 case, including saturation at ramified dyadic primes. It links

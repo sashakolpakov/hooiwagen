@@ -1,5 +1,38 @@
 # Useful constructions to preserve across continuations
 
+Preserve [automatic rank-two quartic vanishing](QUARTIC_RANK_TWO_AUTOMATIC_VANISHING.md).
+On the antiunitary real form a quartic is a traceless selfadjoint
+three-by-three matrix with HS squared norm q and determinant 2J.
+The gradient identity gives ||J restricted to a real plane||_Bombieri^2
+<=1/54. The integral binary-cubic discriminant map then has norm
+<=1/432; a nonzero map would force delta(S)^6>=432, contradicting
+delta(S)<=96^(1/5). If J is a nonzero repeated-factor cubic l^2 m,
+local Gauss gives an integral map Q_l^2 Q_m to (det L)^6.
+Real quotient covectors have sup |l^2 m|>=2/(3 sqrt(3)), forcing
+delta(Q_l)^2 delta(Q_m)>=32; semistability gives the contradictory
+upper bound 96^(3/5). Thus BOTH low canonical ranks vanish automatically.
+
+Use the [determinant-valued antiisometry](DETERMINANT_TWISTED_CANONICAL_REAL_STRUCTURE.md)
+for nonfree inputs. Wedge duality gives L to L tensor conjugate(det L),
+an integral isometry into the twist. Degree-zero line twisting preserves
+canonical flags because their extremizers are scalar-stable. In a rational
+determinant frame of squared norm d, T_0^2=-1/d and U=d^2 Gamma^4(T_0)
+is an antiunitary involution preserving S_K. Do NOT claim U preserves
+the integral lattice. Its rational real form suffices for the archimedean
+proof while all integral polynomial and quotient maps stay on original S.
+This removes the free-source hypothesis from the low-rank CM transfer
+and endpoint bounds, including the rank-one equal-energy argument.
+
+Try the [invariant square first](QUADRATIC_CANONICAL_ENDPOINT_BRANCH.md).
+U_2=d Gamma^2(T_0) has the same rational real-structure property.
+The fixed quadratic determinant is q/2, so a rank-one first piece
+would have delta>=2>2^(1/3). If its rank is two, the orthogonal
+complement line factors into the two orthogonal primal sites, and
+S is the saturated endpoint-square bank. Its actual order obeys
+D^3<=2^(2n). Factor COEFFICIENTS give primal directions; for a tensor
+symbol aX^2+2bXY+cY^2 the site-zero equation is cX^2-2bXY+aY^2.
+The full rank-three square case is not disposed of by this argument.
+
 Preserve the [exact endpoint different formula](QUADRATIC_ENDPOINT_DIFFERENT_BOUND.md).
 In the actual quadratic multiplier order, selfduality gives
 beta I I-dagger=Different^(-1). Invariant orbit-sum coordinates show
@@ -9,7 +42,7 @@ The trace applies to the whole spectral fraction, including its
 different denominator; this retains odd-degree signs and every dyadic
 factor. For a rank-two canonical quartic piece, saturation gives
 D^15<=96^(2n). For rank one, normalize a generator to be fixed by
-Gamma^4(T) using Hilbert 90. The endpoint metric contributions then
+U=d^2 Gamma^4(T_0) using Hilbert 90. The endpoint metric contributions then
 agree, giving delta(S)>=2D^(1/n) and D^5<=3^n.
 These exclude the next dyadic field in this canonical branch, but
 do not invalidate the separately valid upward tower transfer.
@@ -26,14 +59,25 @@ gamma also leaves integral invertible ideal allocations B satisfying
 B B-dagger=(gamma) Different; apply prescribed-generator readout
 to I B with target gamma/beta only after this equation is verified.
 The complete exponential menu is a priced fallback, not a QP bound.
+The new order-line correction uses M=(1-Tr/2)O with metric
+H_M(t,u)=2Tr(t u-dagger). Its exact value ideal is disc(O/R),
+and a selfadjoint trace-zero chart gives a conjugation-stable unary
+ideal, so the phase-one Fourier-square processor applies even when
+that ideal is nonprincipal. A short t gives b=2t in O and the complete
+reading r=Tr(b gamma), with A(r)<=6 sqrt(q_M(t)) and
+gamma=3+r/(2b). A uniform polylog-energy t is unproved. Even after
+acquiring gamma, retain the ideal-allocation cost: freeness over R
+does not force a unitary phase over the new order, and simultaneous
+dagger norm and relative norm leave a norm-one torus before membership.
 
 Preserve [quadratic minimum transfer](QUADRATIC_SITE_MINIMUM_TRANSFER.md).
 The actual dyadic extension gives L'=L+xi L and q'(a+xi b)=q(a)+q(b),
 even for nonfree L. An upstairs minimum decodes through its occupied
 original block. An irreducible site line in that extension has two nonzero
 blocks, so a site word through 2mu gives two original minima (cap twelve
-on the norm-six benchmark). More strongly, for a FREE unimodular canonical
-quartic pair, the integral antiunitary exchanges the sites orthogonally.
+on the norm-six benchmark). More strongly, for a projective unimodular
+canonical quartic pair, the determinant-twisted rational antiunitary
+exchanges the sites orthogonally.
 Its diagonal quadratic field E is CM and adjoint-stable. Acquire
 O=E intersect End_Z(L) and pull back the ACTUAL L, with
 q=av_E(2 beta z z-dagger). Any exact minimum there decodes exactly;
@@ -59,10 +103,10 @@ then forces squared determinant scale at least four, larger than
 a^4 and 4a^2, hence scale 2a^3; canonical semistability forces a>=2.
 A non-pure jet line has scale at least 4a^2>=4. Thus verified canonical
 quartic vanishing gives a pure-power line or common squarefree quadratic
-support. For the free unimodular case, use the whole-lattice CM transfer
+support. For every projective unimodular low-rank canonical case, use the whole-lattice CM transfer
 above rather than imposing an unnecessary minimum-site containment
-condition. Its remaining optimization and the general nonfree extension
-still require separate arguments.
+condition. Its remaining optimization and coverage of higher canonical
+ranks still require separate arguments.
 
 For [harmonic-sector tensoring](HARMONIC_SECTOR_TENSOR_ACQUISITION.md),
 enumerate all 2^(floor(k/2)+1)-1 nonempty invariant supports when k=O(log n).

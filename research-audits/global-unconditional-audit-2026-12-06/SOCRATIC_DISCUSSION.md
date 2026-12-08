@@ -1,5 +1,90 @@
 # Socratic audit record, 6 December 2026
 
+## 7 December: automatic rank two, nonfree inputs, and the earlier square branch
+
+**Root:** Rank one now vanishes automatically. Can the same be proved
+for rank two without paying the old cubic polarization denominator?
+
+**Peer:** On the antiunitary fixed space, the weighted quartic
+catalecticant becomes a traceless selfadjoint three-by-three matrix M,
+with HS squared norm q and det M=2J. Its real diagonal bound is stronger:
+|J|<=q^(3/2)/(6 sqrt(6)). A real-sphere bound alone cannot replace the
+complex Bombieri norm in the old argument.
+
+**Root:** Use the binary cubic's discriminant instead of polarization.
+If the discriminant vanishes, its repeated linear factors give actual
+quotient lines, where semistability may be stronger than a general
+symmetric-tensor estimate.
+
+**Proof auditor:** The gradient identity ||grad det||^2=q^2/6 gives,
+after circle harmonic decomposition, ||J restricted to S||_Bombieri^2
+<=1/54. A two-by-two-by-two tensor calculation bounds the binary cubic
+discriminant by (27/4)||J||^4, hence by 1/432. Its integral line map
+would force delta(S)^6>=432 if nonzero, contradicting delta(S)<=96^(1/5).
+
+**Root and proof auditor:** A remaining nonzero cubic l^2 m induces
+an integral map Q_l^2 Q_m to (det L)^6 by primitive local Gauss lemma.
+For real unit quotient covectors, sup |l^2 m|>=2/(3 sqrt(3)). Thus
+delta(Q_l)^2 delta(Q_m)>=32, while canonical semistability bounds
+it by delta(S)^3<=96^(3/5)<32. The triple-root case is included.
+
+**Peer, independent check:** Both steps pass. Rank-two vanishing is
+automatic, with no tensor-semistability theorem or suppressed factor.
+
+**Root:** The integral determinant orientation still assumes a free
+source. Can we retain the determinant line instead of trivializing it?
+
+**Peer and results auditor, independently:** Yes. Wedge duality gives
+the integral antiisometry L to L tensor conjugate(D), D=det L. Unimodularity
+gives nd(D)=1. Existing ideal-twist covariance preserves the canonical
+flag: ordinary extremizers are scalar-stable, and line twisting preserves
+the slopes of every K-submodule. In a rational determinant frame of
+squared norm d, T_0^2=-1/d and U=d^2 Gamma^4(T_0) is an antiunitary
+involution preserving S_K. U need not preserve the integral lattice.
+All integral polynomial and quotient maps remain on original S, while
+the rational real form supplies the analytic estimates and site symmetry.
+
+**Root and all auditors:** This extends automatic low-rank quartic
+vanishing, orthogonal support, the whole-lattice CM transfer, and both
+endpoint discriminant bounds to projective nonfree unimodular inputs.
+The rank-one equal-energy calculation cancels every determinant-frame
+factor. A minimum need not lie on either individual site.
+
+**Root:** The same normalization works in degree two. Does the square
+provide a cheaper structural test before acquiring the quartic bank?
+
+**Results and proof auditors:** Yes. For U_2=d Gamma^2(T_0), the real
+quadratic determinant equals q/2. A rank-one first piece would force
+delta>=2, above the full-square bound 2^(1/3). Thus its rank is two or
+three. In rank two, its orthogonal complement is a quadratic tensor
+with two orthogonal primal factors. The canonical piece is exactly
+the saturated endpoint-square bank, so the actual order has D^3<=2^(2n).
+Use factor coefficients as primal directions; zeros of the tensor
+symbol require the symplectic-variable conversion.
+
+**Root:** Can the discriminant now remove the exponential value search?
+
+**Results auditor:** An explicit correction is M=(1-Tr/2)O with metric
+2Tr(t u-dagger). Its Hermitian value ideal is exactly disc(O/R), and
+a selfadjoint chart makes it a phase-one unary Fourier-square input.
+A short t gives b=2t in O and an integral reading r=Tr(b gamma), with
+A(r)<=6 sqrt(q_M(t)) and gamma=3+r/(2b). This would price the entire
+value menu at a polylogarithmic energy cap, but such a word is not yet
+guaranteed. Original R-freeness also does not supply an upstairs unitary
+phase: a split model from a nonprincipal odd-order unitary ideal is an
+explicit counterexample. Even two norm readings leave a norm-one torus
+before membership. Ideal realization still requires its own cost bound.
+
+All four saved-text reviews passed the
+[automatic quartic proof](QUARTIC_RANK_TWO_AUTOMATIC_VANISHING.md),
+[nonfree determinant twist](DETERMINANT_TWISTED_CANONICAL_REAL_STRUCTURE.md),
+[quadratic branch](QUADRATIC_CANONICAL_ENDPOINT_BRANCH.md), and the new
+[codifferent reading appendix](TRACE_PROFILE_CODIFFERENT_MENU.md).
+For this binary unimodular route, the unresolved structural case is a full rank-three first square and
+quartic first rank at least three; exact order optimization remains
+unpriced quasipolynomially even on the acquired branches. No mathematical
+program, experiment, build or historical replay was executed.
+
 ## 7 December: the canonical extension has a bounded different
 
 **Root:** A compatible CM presentation exists generically, so changing

@@ -5,21 +5,43 @@ promised-family algorithms and new equivalent oracle problems do not count as
 completion. This audit checks that boundary, tests proposed approaches and
 improves a concrete implementation without claiming a general solver.
 
+The [automatic quartic theorem](QUARTIC_RANK_TWO_AUTOMATIC_VANISHING.md)
+removes the extra vanishing assumption when the first canonical piece
+has rank two. A traceless selfadjoint matrix model bounds the binary
+cubic discriminant; its integral determinant-line map forces that
+discriminant to vanish. A nonzero repeated-factor cubic then contradicts
+semistability through its primitive quotient lines. Combined with the
+rank-one argument, every first quartic piece of rank at most two enters
+the reduced-pair branch automatically, without tensor semistability.
+
+The [determinant twist](DETERMINANT_TWISTED_CANONICAL_REAL_STRUCTURE.md)
+also removes freeness: wedge duality gives an integral antiisometry
+L to L tensor conjugate(det L). Degree-zero line twisting preserves
+canonical flags. In a rational determinant chart of squared norm d,
+U=d^2 Gamma^4(T_0) is an antiunitary involution preserving the rational
+canonical space. U need not preserve the integral lattice. This is
+enough for the real-form proof, orthogonal support and exact CM-order
+transfer on every projective unimodular binary input in this branch.
+
+An earlier [quadratic branch](QUADRATIC_CANONICAL_ENDPOINT_BRANCH.md)
+needs only Gamma^2. Its first canonical rank is two or three; rank one
+contradicts the integral quadratic determinant identity. In rank two,
+the orthogonal complement supplies a reduced orthogonal pair, and the
+actual endpoint-square determinant gives D<=2^(2n/3). The full rank-three
+square and quartic first ranks three through five remain untreated.
+No uniform bound on those ranks or on the resulting order optimization
+has been established.
+
 The [endpoint different calculation](QUADRATIC_ENDPOINT_DIFFERENT_BOUND.md)
 now distinguishes the canonical quadratic algebra from a generic change
 of field. For its actual order O, let D be the absolute norm of the
 relative discriminant. The saturated degree-k endpoint bank is
 I^k Different^(k-1), with ordinary Gram determinant D^(k-1).
-For a free unimodular binary input with verified canonical quartic
-vanishing, a rank-two first piece gives D^15<=96^(2n). A rank-one
+For a projective unimodular binary input, a rank-two first quartic
+piece gives D^15<=96^(2n). A rank-one
 piece gives the stronger D^5<=3^n: the acquired antiunitary forces
 equal metric contributions at the two sites. Both bounds retain
 all local saturation factors and are independent of coefficient height.
-For rank one, the required quartic vanishing is automatic: a nonzero
-integral cubic on the projective line would force its squared determinant
-scale to be at least 3*2^(2/3), above the canonical bound 96^(1/5).
-This argument needs neither polarization nor the tensor-semistability
-preprint. Rank two still requires the exact singularity test.
 The discriminant bounds exclude the next dyadic field and new rational quadratic
 composita, and force the acquired order to be maximal and unramified
 at three. They do not establish the vanishing premise for every input
@@ -27,8 +49,9 @@ or price exact optimization over the remaining orders.
 
 The [quadratic-site transfer](QUADRATIC_SITE_MINIMUM_TRANSFER.md)
 uses the user's tower reminder to remove one of the coverage obligations.
-For a free unimodular binary input satisfying quartic canonical vanishing,
-the pair is exchanged by an acquired antiunitary and is orthogonal at every
+For a projective unimodular binary input whose first quartic canonical
+piece has rank at most two, the pair is exchanged by the rational
+antiunitary symmetry and is orthogonal at every
 embedding. An irreducible pair defines a quadratic CM field. The ENTIRE
 original lattice and metric become a rank-one lattice over its computed
 multiplier order, with unchanged ordinary dimension and exact minimum
@@ -50,7 +73,11 @@ one must also acquire an integral invertible ideal B with
 B B-dagger=(gamma) Different before prescribed-generator readout applies.
 The discriminant bound prices an exponential complete fallback;
 a quasipolynomial selection bound for these values and allocations
-has not been proved.
+has not been proved. Its new discriminant-line reduction acquires a
+phase-one unary lattice of exact value ideal disc(O/R). A polylog-energy
+word there would price a complete Fourier menu of gamma values. Neither
+a uniform short-word guarantee nor the subsequent ideal realization is
+supplied by that reduction.
 
 The [quartic canonical theorem](QUARTIC_CANONICAL_COMMON_ANNIHILATOR.md)
 upgrades a verified vanishing equation to common support. For every
@@ -62,8 +89,8 @@ saturation, including ramification at two, is included in that bound.
 Semistability also excludes non-pure repeated-site cases. The result is
 a pure-power line or a common squarefree quadratic annihilator. This
 fixed-degree implication does not use the tensor-semistability preprint.
-Rank two still requires verified singularity; the rank-one vanishing
-argument above now removes that extra premise. The support theorem
+The automatic rank-one and rank-two arguments above now supply the
+vanishing premise in both low-rank cases. The support theorem
 does not guarantee splitting over K or an original minimum in the pair.
 
 The [harmonic-sector supplier](HARMONIC_SECTOR_TENSOR_ACQUISITION.md)

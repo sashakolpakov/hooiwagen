@@ -1,6 +1,6 @@
 # Exact minimum transfer through a canonical quadratic-site algebra
 
-For a free unimodular binary marked lattice, the reduced two-site
+For a projective unimodular binary marked lattice, the reduced two-site
 support obtained from quartic canonical vanishing is an orthogonal
 pair at every embedding. Its diagonal algebra gives an exact unary
 CM-order presentation of the ORIGINAL lattice. Every original
@@ -15,6 +15,17 @@ exact-SVP algorithm for an arbitrary unary CM-order metric.
 The ordinary dimension stays \(2n\). Existence of some balanced
 quadratic-field presentation is already generic; the canonical
 argument aligns its SPECIFIC acquired site algebra with the metric.
+
+The original oriented proof below treats a free source. The subsequent
+[determinant twist](DETERMINANT_TWISTED_CANONICAL_REAL_STRUCTURE.md)
+extends the transfer to nonfree inputs using a rational antiunitary on
+the canonical space, without assuming an integral determinant orientation.
+The [automatic quartic theorem](QUARTIC_RANK_TWO_AUTOMATIC_VANISHING.md)
+supplies the vanishing premise whenever the first piece has rank at most
+two. The [quadratic branch](QUADRATIC_CANONICAL_ENDPOINT_BRANCH.md)
+also acquires such an order when the first invariant-square piece has
+rank two. Higher canonical ranks and exact order optimization remain
+outside these conclusions.
 
 The root, proof auditor, Socratic peer and as-of auditor completed
 full saved-text review, including the generic construction and

@@ -13,10 +13,14 @@ has ordinary Gram determinant D^(k-1), where D is the absolute
 norm of the relative order discriminant. This holds for every
 numerical k>=1 and for split as well as nonsplit quadratic
 algebras. Both possible ranks of the first quartic canonical
-piece then give explicit bounds on D. In rank one, the needed
-catalecticant vanishing is automatic, with no polarization loss
-or tensor-semistability theorem. In rank two it remains an
-explicitly checked premise.
+piece then give explicit bounds on D. The subsequent
+[rank-two theorem](QUARTIC_RANK_TWO_AUTOMATIC_VANISHING.md) makes
+vanishing automatic in both ranks, and the
+[determinant twist](DETERMINANT_TWISTED_CANONICAL_REAL_STRUCTURE.md)
+extends all these consequences to projective nonfree unimodular
+binary inputs. Neither extension uses tensor semistability.
+The oriented argument below remains a direct proof in its original
+setting; the companions give the stronger current scope.
 
 The formulas and canonical consequences were independently
 derived before writing. Author, root, proof-auditor and results-auditor
@@ -186,6 +190,10 @@ I^dagger coincide. Hence D^(-1) is a rational square; since
 D is an integer, it is an integer square.
 
 ## 4. Both ranks of a quartic canonical piece
+
+This section records the oriented proof. The two companion results
+above remove its freeness and extra rank-two vanishing assumptions;
+their rational involution need not preserve the integral lattice.
 
 Return to a free unimodular binary marked L and its first
 canonical S in Gamma_R^4 L. The first canonical slope satisfies
@@ -431,8 +439,9 @@ unnecessary for the exact whole-lattice minimum transfer.
 Rank-one first canonical
 pieces have automatic catalecticant vanishing and therefore
 all the stated consequences without an additional vanishing
-premise. In rank two vanishing remains a checked condition;
-no uniform assertion for an arbitrary canonical rank follows.
+premise. The subsequent rank-two theorem and determinant twist
+give the same conclusion for either low rank on projective inputs.
+No uniform assertion for an arbitrary canonical rank follows.
 This is not a global unconditional QP exact-SVP theorem.
 
 Author, root, proof-auditor and results-auditor full saved-text
