@@ -93,7 +93,10 @@ factorization estimate for its odd-prime norm.
 Under D^324<2^n, (1) gives the stronger precision almost pi^{2n}, not
 merely pi^n. Section 2b turns part of that precision into an exact
 sparse binary-product test and two possible means for the one-odd-lag
-branch. Uniform classification of the remaining values is not proved.
+branch. The subsequent [complete primitive exclusion](NONSPLIT_PROFILE_SIX_NORM_DESCENT.md)
+eliminates mean four and proves one-level norm descent for nonsplit
+values when n>=8 and delta<n/2. Even-only values and repeated descent
+are not uniformly classified here.
 Prior [dyadic square readout](../../DYADIC_SQUARE_READOUT.md)
 and [low-dimensional norm windows](../../LOW_DIMENSIONAL_NORM_WINDOW.md)
 already acquire supplied local square roots. The present observation
@@ -236,10 +239,11 @@ It has a GLOBAL square radicand and hence split quadratic value
 algebra. For the inequality used above, T>=sqrt(2+sqrt(2))>9/5 and
 sqrt(2)>7/5 imply (1+T)^2>=3+sqrt(2)+2T>8.
 
-Section 2c settles the entire mean-six branch. The mean-four branch
-still lacks a uniform splitting or norm-support bound. If there is no odd lag, the
-norm lies in the next smaller standard dyadic field, but one such
-descent alone does not meet the small-field QP threshold.
+Section 2c settles the entire mean-six branch. The subsequent
+[mean-four exclusion](NONSPLIT_PROFILE_SIX_NORM_DESCENT.md) removes that
+branch under the same local condition for every n>=8. A nonsplit norm
+therefore has no odd lag and lies in the next smaller standard dyadic
+field. One such descent alone does not meet the small-field QP threshold.
 
 ### 2c. The entire mean-six primitive branch is globally split
 
@@ -282,10 +286,12 @@ The already proved sign/positivity test (5g) gives
     u=6-t_(2a)+2 epsilon t_a,
     9-u=(t_a-epsilon)^2.                           (5j)
 
-This is a GLOBAL square radicand. Hence every nonsplit one-odd-lag
-survivor has mean c=4, even coefficient energy at most5, and satisfies
-the exact binary-product test (5e). This does not classify the
-remaining mean-four branch or price all its norm-support patterns.
+This is a GLOBAL square radicand. At this stage every nonsplit
+one-odd-lag survivor has mean c=4, even coefficient energy at most5,
+and satisfies the exact binary-product test (5e). The subsequent
+[complete mean-four proof](NONSPLIT_PROFILE_SIX_NORM_DESCENT.md)
+excludes every such survivor. This supplies one-level norm descent,
+not repeated descent or original-word optimization.
 
 ## 3. A separate small-house restriction on nonsplit values
 

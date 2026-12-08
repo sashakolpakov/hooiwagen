@@ -61,13 +61,17 @@ dyadic subfield of degree O(log log n), at fixed profile. It uses the
 smaller absolute norm while retaining the original ideal and metric.
 [Dyadic rigidity](DYADIC_SPARSE_NORM_RIGIDITY.md) supplies additional
 necessary pruning: an integral norm at profile six and D<2^n has at most
-one odd real Fourier lag, with coefficient +/-2. For n>=8 and D^324<2^n, an
-exact binary coefficient test leaves only means four or six when that
-odd lag is present. Every mean-six case has a global square radicand;
-a nonsplit survivor must have mean four and even coefficient energy
-at most five. That residual branch is not yet classified. The note's
-sparse tower example has tiny local dyadic defect but large odd discriminant, so local
-precision alone does not force the missing global structure.
+one odd real Fourier lag, with coefficient +/-2. The
+[complete primitive exclusion](NONSPLIT_PROFILE_SIX_NORM_DESCENT.md)
+now proves that, for every n>=8 and local dyadic discriminant exponent
+delta<n/2, a NONSPLIT integral profile-six norm has no odd lag at all.
+It therefore lies in Q(zeta^2). The strict gate D^324<2^n suffices.
+The mean-four branch is excluded by exact support, moment and embedding
+arguments; the mean-six branch has a global square radicand. Repeating
+the descent still requires transporting the discriminant condition,
+and one level does not reach the small-field QP threshold. The sparse
+tower example retains large odd discriminant; no original-word optimizer
+or uniform minimum coverage follows from this necessary restriction.
 
 The [balanced-pair equations](BALANCED_PAIR_ACQUISITION_EQUATIONS.md)
 make one remaining coverage problem explicit. An unknown profile-six

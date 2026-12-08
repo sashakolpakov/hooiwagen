@@ -33,12 +33,22 @@ to split: a positive relative-trace Gram gives an integral totally
 positive element of mean one, forcing equality in AM--GM. This removes
 all lags divisible by four, and the binary identity leaves
 u=6-t_(2a)+2 epsilon t_a with 9-u=(t_a-epsilon)^2 globally.
-Thus every nonsplit odd-lag survivor has mean four and even coefficient
-energy at most five. Neither the full classification of that branch
-nor its uniform support readout is supplied.
-A sparse tower family with constant local defect still has large odd
-discriminant. Thus local precision does not by itself force a small
-coefficient field or exhaust the remaining global cases.
+The remaining primitive mean-four branch is now excluded as well.
+A positive relative-trace Gram leaves one 4-divisible lag; the exact
+binary-trinomial inverse restricts the other supports, and finite
+embedding and fourth-moment inequalities exclude all of them. The
+folded n=32 calculation completes every dyadic n>=8. Consequently the
+LOCAL condition delta<n/2 already forces every NONSPLIT integral
+profile-six norm into Q(zeta^2), with no odd lag. The full gate above
+is sufficient for that local hypothesis.
+
+**Results auditor:** This is one necessary field step. We have not proved
+that the same discriminant condition survives repeated descent, nor
+that the remaining even-only value is realized in the original ideal.
+The low-subfield processor needs degree O(log log n), not one halving.
+The sparse tower family retains large odd discriminant, so the local
+restriction does not itself establish global coverage or an optimizer.
+[Complete primitive exclusion and all small-degree cases](NONSPLIT_PROFILE_SIX_NORM_DESCENT.md) ·
 [Small-field readout](LOW_SUBFIELD_NORM_PROFILE_READOUT.md) ·
 [Dyadic pruning and exact examples](DYADIC_SPARSE_NORM_RIGIDITY.md)
 

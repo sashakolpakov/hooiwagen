@@ -52,14 +52,16 @@ count is bounded using M_0<= (k^2/4)^m, without descending the original
 ideal. At fixed k and m=O(log log n), the entire acquired slice has
 QP readout. The [dyadic tests](DYADIC_SPARSE_NORM_RIGIDITY.md) prune
 integral norms further; at six and D<2^n they allow at most one odd
-lag +/-2. For n>=8, under D^324<2^n and with an odd lag present, the high-precision
-square condition gives the exact binary-product test AB and means four
-or six. For mean six, the positive relative-trace Gram forces
-u=6-t_(2a)+2 epsilon t_a and 9-u=(t_a-epsilon)^2 globally. The remaining
-nonsplit odd-lag branch has mean four and even coefficient energy<=5;
-its full classification and support readout are still open.
-The sparse tower counterexample preserves large odd D,
-so it does not rule out a stronger argument using the full discriminant.
+lag +/-2. The [primitive mean-four exclusion](NONSPLIT_PROFILE_SIX_NORM_DESCENT.md)
+now closes that branch for every n>=8 under the LOCAL condition delta<n/2.
+The exact binary-product test reduces supports to explicit sparse families;
+fourth moments and actual embeddings exclude them, including n=32.
+Mean six has 9-u=(t_a-epsilon)^2 globally. Thus every NONSPLIT integral
+profile-six norm under that local condition has only even lags and lies
+in Q(zeta^2); D^324<2^n is a sufficient full-order gate. Retain the
+actual ideal and metric. Repeated gate transport, complete even-only
+classification and original-word optimization remain separate; one
+field step alone is not the small-field QP theorem.
 
 Preserve the [balanced-pair acquisition formulation](BALANCED_PAIR_ACQUISITION_EQUATIONS.md)
 without promoting it to a solver. In the acquired pure quaternionic
