@@ -5,6 +5,22 @@ promised-family algorithms and new equivalent oracle problems do not count as
 completion. This audit checks that boundary, tests proposed approaches and
 improves a concrete implementation without claiming a general solver.
 
+## Iterated odd pairings and homogeneous origin lists (9 December 2026)
+
+[Iterated odd Galois pairing](ITERATED_ODD_GALOIS_PAIRING_ORIGIN_LIST_SCOPE.md)
+preserves the canonical unitary class ensemble at every step. Outside a fraction
+at most (L+1)n^L exp(-c n), every sequence of depth at most L has no nonzero word
+through a sufficiently small linear squared cap c' n. The bound includes every
+adaptive choice from that complete sequence universe and, asymptotically,
+every fixed determinant-scale cap. It is exponentially small when L log n=o(n).
+
+Actual ideal acquisition costs exp(O(L log n)) times a fixed polynomial in the
+original height, charging the physical product degree 2^k at depth k. Averaging
+alone does not guarantee a constant-cap word on every input. This is an
+origin-list statement, not a restriction on affine centers, class-sensitive tubes,
+noncanonical metrics, mixed corrections or general tensor optimization. It
+supplies no new reader or minimum-bearing selector.
+
 ## Quartic tube readout and whole-source arithmetic limits (9 December 2026)
 
 [Quartic-value tubes](QUARTIC_TAG_TUBES_WITH_DIRECT_READOUT.md) give a reader on
