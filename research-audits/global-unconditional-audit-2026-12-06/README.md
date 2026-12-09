@@ -22,6 +22,19 @@ This generalizes the prior binary Gaussian argument and transports the
 ordinary PSD capture to an exact image with (rn/2)^2 integer coordinates.
 It acquires the formulation and decoder, not an integral point in it.
 
+The [full cyclotomic averaging audit](FULL_CYCLOTOMIC_AVERAGE_PARITY.md)
+prices a further compression to r^2 n/2 integer coordinates and proves
+that primitive residue still descends on every projective input.
+Projectivity lifts each residue functional to an integral invariant
+quadratic reading; ordinary HNF acquires the exact image and residue.
+This compression nevertheless loses Gaussian integral capture. On the
+existing degree-32 unitary ideal with mu=3 and mu(pi L)=4, its unique
+nonzero PSD trace minimizer is G^(-1)/32, of trace one and NONZERO
+primitive residue. Thus the false point survives even in a positive
+B=3 primitive call. Its actual image membership holds at every prime
+and hence globally. The prior prescribed-generator test rejects it;
+the example is not an acquisition lower bound or a new hard input.
+
 The [common-channel quotient audit](CROSS_PARITY_TENSOR_QUOTIENT.md)
 explains why keeping this diagonal information matters. For T=sqrt(2),
 P(F)=(2F-TFT^t)/4 retains primitive residue. On pure word squares its

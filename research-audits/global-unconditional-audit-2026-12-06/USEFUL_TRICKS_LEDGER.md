@@ -19,6 +19,23 @@ ordinary support rank other than two before fixed-dimensional readout
 on unpromised proposals. This is a complete capture test and bounded
 decoder; its integral PSD point is still unacquired.
 
+The [full cyclotomic average](FULL_CYCLOTOMIC_AVERAGE_PARITY.md)
+A(F)=sum_(j<n) J^j F (J^t)^j/n DOES retain primitive residue,
+including on nonfree projective modules. Lift each residue functional
+to an R-linear map ell:L->R; the integral invariant reading
+q_0(ell(x)) proves that every integral tensor in ker A has zero residue.
+Acquire the actual image and its residue by HNF on nA, retaining the
+denominator n. Its dimension is r^2 n/2.
+
+This parity theorem does not restore the original integral factor.
+The existing degree-32 unitary ideal has mu=3, mu(pi L)=4, but its
+unique nonzero PSD trace minimizer in the actual averaged image is
+G^(-1)/32, with trace one and the nonzero residue. Local norm-one
+factors prove exact image membership; they do not give a global word.
+The existing prescribed-generator operation rejects this tensor.
+The Gaussian image's stronger integral information must be retained
+or reacquired; full-field averaging is not an automatic replacement.
+
 Use the [cross-parity image](CROSS_PARITY_TENSOR_QUOTIENT.md) for its
 proved common-channel aggregate and small support, not an automatic
 minimum selector. P(F)=(2F-TFT^t)/4 with T=sqrt(2) preserves primitive

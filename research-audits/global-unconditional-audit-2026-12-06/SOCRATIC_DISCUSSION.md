@@ -1,5 +1,47 @@
 # Socratic audit record, 6 December 2026
 
+## 8 December: full averaging keeps parity but loses the integral factor
+
+**Root:** The Gaussian image still has (rn/2)^2 integer coordinates.
+Can averaging over all root-of-unity rotations reduce that count while
+keeping the original primitive class on a nonfree module?
+
+**Socratic peer:** Yes. The full average has rational image dimension
+r^2 n/2. For each residue functional lambda, projectivity lifts lambda
+to an R-linear map ell:L->R. The integral quadratic reading q_0(ell(x))
+is rotation invariant and reduces modulo two to lambda([x]). Its trace
+functional annihilates the averaging kernel, so primitive residue
+descends exactly. No global free R-basis is required.
+
+**Proof auditor:** Ordinary HNF on n times the averaging map acquires
+the actual image and residue. Keep the denominator n: for a unitary
+rank-one ideal with original Gram G, scalar covariance one is
+G^(-1)/n, of trace one. It is not G^(-1).
+
+**Root:** Does the original primitive promise then restore the exact
+capture proved for the Gaussian image?
+
+**Results auditor:** No. The existing degree-32 ideal P_193/bar(P_193)
+has minimum three and pi-layer minimum four. At every rational prime
+a local norm-one generator supplies the scalar-one covariance as an
+original square image. Local image membership everywhere gives exact
+global image membership. At two the generator can be one, so the
+descended residue is nonzero. The false trace-one tensor therefore
+survives a genuine positive primitive call at B=3.
+
+**Socratic peer:** It is even the UNIQUE exact nonzero PSD trace minimum.
+Every scalar image is a real algebraic integer; positivity and AM--GM
+force mean trace at least one, with equality only for scalar one.
+This does not contradict Gaussian capture: further averaging changes
+the integral image lattice while preserving trace and primitive parity.
+
+**Agreed status:** The existing covariance obstruction survives the exact
+primitive affine condition. Its prescribed-generator rejection was
+already priced, and no new acquisition lower bound is claimed. A smaller
+quotient must retain or reacquire the original integral lift information.
+The unconditional quasipolynomial minimum algorithm is still unproved.
+[Exact image, parity and positive control](FULL_CYCLOTOMIC_AVERAGE_PARITY.md)
+
 ## 8 December: common-channel tensors and a Gaussian diagonal correction
 
 **Root:** Independent short mixed points can come from unrelated source
