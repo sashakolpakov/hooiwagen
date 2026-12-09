@@ -5,6 +5,24 @@ promised-family algorithms and new equivalent oracle problems do not count as
 completion. This audit checks that boundary, tests proposed approaches and
 improves a concrete implementation without claiming a general solver.
 
+## An injective encoder preserving exact sphere geometry (9 December 2026)
+
+[The signed-base encoder](SIGNED_BASE_ENCODER_ORBIT_RECESSION.md) acquires an
+interior orbit-cone direction annihilating both the supplied Fourier readings
+and an injective bounded-word code. The two-anchor construction applies when
+their real Fourier rank is below n/4; the quartic readings satisfy this for
+dyadic n>=32. Its constants and common-field witness have polynomial bit height.
+The resulting isolation quadratic decodes each supplied rational value within
+the declared original cap, using the original polynomial-time membership test.
+Rational roots of a supplied nonzero polynomial are likewise completely priced.
+
+The combined reading image of the oriented sphere equals that of its ball.
+On a fixed energy grade, the isolation quadratic and quartic tag use at most
+five readings. Restrictions expressed in those readings preserve this image
+identity, but a proper cut still needs its own conditioning and coefficient
+bound. No polynomial first gap, uniformly passing relation, capped value module
+or consistent child-label pair is acquired. The unrestricted goal remains open.
+
 ## Exact oriented geometry and one-progression scope (9 December 2026)
 
 [All-orbit ball geometry](AFFINE_ORBIT_BALL_READING_PROJECTION.md) acquires the
