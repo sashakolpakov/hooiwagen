@@ -5,6 +5,29 @@ promised-family algorithms and new equivalent oracle problems do not count as
 completion. This audit checks that boundary, tests proposed approaches and
 improves a concrete implementation without claiming a general solver.
 
+## Mixed-bank processing and dyadic encoding (9 December 2026)
+
+[Projected mixed quadratic/quartic banks](PROJECTED_MIXED_QUADRATIC_QUARTIC_GRAM_INDEX.md)
+acquire the complete coefficient dual after selecting a tensor span, an exact
+four-form Gram on the actual affine quadratic ball, and a sufficient
+first-filtration determinant/index test. Native rank, numerical degree and
+all failed calls are charged; this test need not detect every passing powered norm.
+
+[Dyadic coarse/fine encoding](DYADIC_COARSE_FINE_QUADRATIC_ISOLATION.md) retains
+every-draw supplied-value decoding within the declared original cap. It gives
+the explicit first-word gap with probability at least 1/2, and every original
+Q/Delta value is dyadic.
+The canonical-unitary gap specialization uses the already acquired reading chart.
+
+Two scope results identify what these operations do not supply:
+[independent field-module boxes](FIELD_MODULE_BOX_CIRCUIT_SAMPLING.md) have
+exponentially small zero mass under the stated independent-leaf and
+quasipolynomial numerical-degree hypotheses;
+[whole energy-congruence annuli](ENERGY_CONGRUENCES_PRESERVE_ANNULAR_MONOMIAL_VALUES.md)
+retain their full monomial value ideal under the stated local and nonempty-source
+hypotheses. Neither result excludes genuine capped or jointly divided banks.
+No uniformly adequate mixed support, occupied first grade, or global SVP claim follows.
+
 [Whole-coset monomial eigenwords](AFFINE_COSET_MONOMIAL_EIGENWORD_COFACTOR.md)
 have an exact original-ideal cofactor bound. On an actual coset C=a+QI,
 with Q integral and a in I, let U=c*chi_A be one nonnegative conjugate
