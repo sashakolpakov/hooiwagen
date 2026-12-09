@@ -2,7 +2,7 @@
 
 Alexander Kolpakov · 9 December 2026
 
-A positive Hermitian Gram of field rank \(k\ge2\) gives a physical Reed–Solomon frame on **any prescribed \(N\ge2k\) distinct rational sites**. The construction computes the coordinate change, positive unary metrics, and exact image lattices of all the readings. If the sites are free, it can distribute each diagonal weight within a factor \(1.1\) of equal shares at every embedding. These are deterministic polynomial-bit operations for a varying written number field. The cost of acquiring the child lists and their agreement at the source minimum enters separately. [Recognition and decoding of physical Reed–Solomon readings](RECOGNIZING_PHYSICAL_REED_SOLOMON_READINGS.md)
+A positive Hermitian Gram of field rank \(k\ge2\) gives a physical Reed–Solomon frame on **any prescribed \(N\ge2k-1\) distinct rational sites**. The construction computes the coordinate change, positive unary metrics, and exact image lattices of all the readings. If the sites are free, it can distribute each diagonal weight within a factor \(1.1\) of equal shares at every embedding. These are deterministic polynomial-bit operations for a varying written number field. The cost of acquiring the child lists and their agreement at the source minimum enters separately. [Recognition and decoding of physical Reed–Solomon readings](RECOGNIZING_PHYSICAL_REED_SOLOMON_READINGS.md)
 
 ## From the written Gram to polynomial evaluation
 
@@ -33,7 +33,13 @@ Add a positive rational multiple of each resulting zero identity to the original
                  q(x)=\sum_z q_z(F_x(z)),\qquad
                  q_z(v)=\operatorname{av}(\beta_z v\bar v).             \tag{1}
 \]
-Any \(k\) evaluation rows are independent by the Vandermonde determinant. This construction also applies to sites in the real part of \(E\) if the displayed interleaving holds at every embedding. In choosing \(\epsilon\), bound \(C_i\) from above at every embedding. A finite set of rational projective sites containing infinity can first be moved to the affine line by an explicit rational fractional-linear map whose pole misses the set. Prescribing \(k\) sites alone uses the initial interpolation with all weights positive. The interleaving assertion for arbitrary offered sites uses \(N\ge2k\). At \(k=1\) one nonzero scalar reading suffices. The construction chooses the source coordinate change. A problem prescribing the physical rows as well has the separate recognition test in the linked note.
+Any \(k\) evaluation rows are independent by the Vandermonde determinant. This construction also applies to sites in the real part of \(E\) if the displayed interleaving holds at every embedding. In choosing \(\epsilon\), bound \(C_i\) from above at every embedding. A finite set of rational projective sites containing infinity can first be moved to the affine line by an explicit rational fractional-linear map whose pole misses the set. Prescribing \(k\) sites alone uses the initial interpolation with all weights positive. The interleaving of the offered sites alone uses \(N\ge2k\). At \(k=1\) one nonzero scalar reading suffices. The construction chooses the source coordinate change. A problem prescribing the physical rows as well has the separate recognition test in the linked note.
+
+At the endpoint \(N=2k-1\), sort the rational sites \(u_1<\cdots<u_N\) and insert a temporary anchor \(d=u_1-\eta\). Use \(d,u_2,u_4,\ldots,u_{2k-2}\) as the old sites and the odd-numbered offered sites as the new ones. Give the temporary anchor the first diagonal coefficient \(\alpha_1\). Add the zero identity with totally positive multiplier \(\alpha_1/|b_d|\). The temporary weight becomes exactly zero. To retain positivity at every other old site \(i\), let \(\Delta\) be the smallest offered gap and \(R=1+u_N-u_1\). For \(0<\eta\le1\), cancel the common factor \(|i-d|\) in the two barycentric denominators to get
+\[
+                         |b_i/b_d|\le \eta R^{2k-3}/\Delta^{2k-2} .
+\]
+Choose a positive rational \(\eta\) so that this upper bound times \(\max_\sigma\sigma(\alpha_1)\) is at most half the smallest old diagonal coefficient over all embeddings. All remaining weights are positive, and only the prescribed sites appear in (1). The bound uses polynomially many bits. This endpoint covers the smallest possible site count for a successful unweighted homogeneous decoder over \(\mathbf Q\), as shown below.
 
 ## Balanced weights when the sites are free
 

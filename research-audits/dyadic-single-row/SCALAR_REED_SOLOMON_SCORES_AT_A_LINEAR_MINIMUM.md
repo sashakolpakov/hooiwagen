@@ -63,3 +63,24 @@ As before take \(h=2+\lceil\log(2ND)\rceil\le k\), and treat \(H_i>ND\) separate
 \]
 Therefore \(S^2/W=o(k)\) uniformly for \(\log(2+N)=O(\log^2 D)\) and
 \(d\le (1-\varepsilon)\log D/\log\log D\), for any fixed \(\varepsilon>0\). This rules out the same score certificate on a growing range of CM subfields, including all the small dyadic complex subfields in that range. It uses the actual image ideal in both the count and the exterior volume. Larger fields, real quadratic readings, and constraints obtained from joint symbol compatibility remain separate cases. [Acquiring an exact positive reading frame](AFFINE_QUADRATURE_FRAMES_FROM_A_HERMITIAN_GRAM.md)
+
+## One archimedean place suffices, including over totally real fields
+
+The volume argument gives a stronger conclusion: for \(B,\nu\ge cD\) and quasipolynomially many readings, the independent-symbol energy certificate fails over every totally real or CM subfield as soon as the relative rank \(k\) is at least a constant \(K_c\). The field and its degree \(d=D/k\) may vary. Here \(M\) is an \(O_E\)-module and the metrics and rows are invariant and \(E\)-linear as above.
+
+In the aspect-free construction replace each exponent 2 in the product defining \(H_i^d\) by the real place dimension \(e_\sigma\in\{1,2\}\). Real places use intervals in place of disks. The row covolume is still exactly \(H_i^d\) by the real singular-value formula. Trace still funds all independent symbols with \(|z_\sigma|\le R_{i,\sigma}\sqrt{B/D}\). Half-body volume gives \(|A_i|\ge c_0^d (B/D)^{d/2}H_i^d\) for absolute \(c_0>0\), and Hermite gives \(H_i\ge\sqrt{\nu/d}\). In particular each inverse symbol count is at most \((C_c/\sqrt{k})^d\). Choose \(K_c\) large enough that the bracket is at most \(1/2\). If \(d\ge4\log_2(2ND)\), the sum of all \(N\) inverse counts is already \(o(1)\), without using the curve or any assumption on the relative archimedean row lengths.
+
+For smaller \(d\), let \(h=2+\lceil\log(2ND)\rceil\). Since \(d=O(\log^2 D)\), \(k=D/d\) is much greater than \(h^5\). Choose a single archimedean place of real dimension \(e\). Use its projective curve covering of size \(O(k/\theta^e)\) for cells of diameter \(\theta<1\), with absolute constant. The real covering follows from the spherical length proof; the complex one follows from the area proof. For \(h\) shell rows \(R/2<H_i\le R\) inside one such cell, the combined dual volume satisfies
+\[
+             (\nu/(dh))^{dh/2}\ \le\ \operatorname{vol}_{dh}
+                                 \ \le\ R^{dh}\theta^{e(h-1)} .
+\]
+Indeed \(E\)-linear independence supplies \(dh\) ordinary independent dual vectors. After the individual row covolumes are factored out, choose orthonormal bases for the row spaces place by place. At the chosen place each of the \(e\) directions per additional row projects to length at most \(\theta\) off the first row's space. At every other place all orthogonal projections contract. This argument uses the true row covolumes regardless of ideal shape.
+
+Put \(\delta=(\sqrt{\nu/(dh)}/R)^{dh/[e(h-1)]}\). Each cell of diameter below \(\delta\) contains fewer than \(h\) rows, giving a shell count \(O(kh(1+\delta^{-e}))\). Divide by \((R/2)^d\), use \(R\ge\sqrt{\nu/d}\), and observe that \((R\sqrt{dh/\nu})^{d/(h-1)}\le C_c^d\) for \(R\le2ND\). Sum the \(O(\log(2ND))\) shells, use the half-body estimate, and bound the tail beyond \(ND\) by its cardinality \(N\). The result is
+\[
+                 S^2/W\le Ck h^2(C_c\sqrt{h/k})^d+O_c(D^{-1}).
+\]
+This is \(o(k)\) even for \(d=1\), since \(k\gg h^5\). Together the two degree regimes imply \(S^2<(k-1)W\) uniformly for \(k\ge K_c\) and \(W>0\) at sufficiently large \(D\). One may remove zero from every independent comparison set, increasing the inverse-count bound by at most a factor two once each set has size at least two. Bounded small arities, compatibility constraints among different symbol values, and other proofs of first-shell agreement remain outside the argument. The physical reading frames themselves can be acquired from the input Gram.
+
+The conclusion permits arbitrary positive ordinary child metrics. Set \(T_i=P_iP_i^*\) for each scalar row in ordinary archimedean coordinates, and absorb the weight into its child Gram \(G_i\). Trace gives \(\sum_i\operatorname{tr}(G_iT_i)\le D\). Use the independent comparison ellipsoids \(z^TG_i z\le(B/D)\operatorname{tr}(G_iT_i)\). The volume of the half-ellipsoid divided by \(\operatorname{covol}(J_i)\) is at least \((B/D)^{d/2}H_i^d\) by \(\operatorname{tr}(G_iT_i)\ge d\det(G_iT_i)^{1/d}\) and the cube of side \(2/\sqrt d\) inside the Euclidean unit ball. The rest of the proof uses the invariant parent metric. [Physical frame construction](AFFINE_QUADRATURE_FRAMES_FROM_A_HERMITIAN_GRAM.md)
