@@ -121,6 +121,8 @@ If any unit-\(L^2\) linear combination in this span has residual Fourier correla
 
 This is the finite-bank counterpart of the comparison already in [physical leverage preparation](../../PIVOT_LEVERAGE_STATE.md). Neither construction supplies minimum-specific correlation. In particular a pointwise feature evaluator does not by itself price its Gram.
 
+There is now a distinct readout for banks of affine-supported quadratic or polynomial phases on the label group. Under the stated first-shell coverage hypothesis, [multi-bit support recovery](POLYNOMIAL_PHASE_SUPPORTS_AT_THE_FIRST_MINIMUM.md) uses only their affine supports and is insensitive to coherent conditioning. It includes Fourier-transformed physical quadratic chirps. The [exact spectral-pencil construction](EXACT_SPECTRAL_SHELL_PENCILS.md) gives separate moment prices; these must not be inferred from pointwise feature evaluation or from the bounded-sampling argument above.
+
 ## Relation to the existing signed-filter operations
 
 The [signed residual pencil](../../RESIDUAL_PENCIL_STATE.md) already prices joint moment matrices and positive-prefix extraction on product trial boxes. [Physical leverage preparation](../../PIVOT_LEVERAGE_STATE.md) and [detectable-shell recovery](../../CERTIFIED_SHELL_PREPARATION.md) price further readouts when their cross-Grams are available. In contrast, this audit supplies the explicit conditional physical sampler behind (3); no exact bucket-mass or joint-theta oracle is assumed.
