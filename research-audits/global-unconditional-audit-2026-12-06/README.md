@@ -5,6 +5,38 @@ promised-family algorithms and new equivalent oracle problems do not count as
 completion. This audit checks that boundary, tests proposed approaches and
 improves a concrete implementation without claiming a general solver.
 
+## Automatic mixed-relation capture under a separated margin (9 December 2026)
+
+[Compatible design metrics](OPTIMAL_DESIGN_FOR_AUTOMATIC_MIXED_RELATION_CAPTURE.md)
+control every combination in an acquired mixed Q/W coefficient space on a
+paid affine-sphere branch. If its complete degree-D module contains a
+nonzero restriction whose separate squared embedding suprema have geometric
+mean at most 1-delta, full degree-bank powering acquires a nonzero vanishing
+relation without supplying or guessing its numerator or coefficient height.
+The lower margin delta is supplied. Polylogarithmic D and delta^(-1) give
+quasipolynomial dimension cost on the already paid source portfolio, with a
+fixed original-height exponent and the full image rank charged.
+
+[The cap-design companion](OPTIMAL_DESIGN_ON_CAPS_AND_CONSTANT_DEGREE_CAPTURE.md)
+prices the same operation on positive-radius caps. On the published
+known-center growing-minimum towers, complete banks of degrees one and two
+already pass without powering or a supplied numerator. Their independently
+proved complete minimum shell supplies readout; the calibrated Q need not
+be injective. This acquires coefficients on those families, not an unknown
+winning center on arbitrary input.
+
+[Split primes on exact-score fibers](SPLIT_PRIME_PRODUCTS_ON_EXACT_SCORE_FIBERS.md)
+retain the local quadratic/tag product under the stated norm-unit prime
+threshold, with all-degree one-tag Newton coefficients and the stated sparse
+tag bounds. The threshold has polynomial written height; prime supply keeps
+its own cost. Same-prime locks, exact energy and caps are outside that density
+argument.
+
+The remaining uniform target is to prove the separated margin on some paid,
+input-derived branch containing an original minimum, with D and delta^(-1)
+polylogarithmic in n. Isolation, a singleton occupied reference or a joint
+field-norm bound does not by itself supply that premise. Global SVP remains open.
+
 ## Calibrated capture and exact-score sources (9 December 2026)
 
 The [explicit growing tower](GROWING_TOWER_SPHERE_FAILURE_AND_CALIBRATED_CAP_CAPTURE.md)
