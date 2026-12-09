@@ -5,6 +5,28 @@ promised-family algorithms and new equivalent oracle problems do not count as
 completion. This audit checks that boundary, tests proposed approaches and
 improves a concrete implementation without claiming a general solver.
 
+## Sharp integer-bank search on supplied proper cuts (9 December 2026)
+
+[Semialgebraic cut acquisition](SEMIALGEBRAIC_CUT_INTEGER_BANK_ACQUISITION.md)
+finds a nonzero restriction with uniform squared supremum below one whenever
+one exists in a supplied ordinary integral bank. Exact low-reading cuts may be
+lower-dimensional, open or unbounded. Jointly acquired evaluation rows exclude
+identities by linear sign branches; the inherited convex integer theorem needs
+neither a coercive Gram nor a coefficient box. The explicit uniform bound keeps
+pointwise strictness separate from strict supremum. Written bank rank, reading
+variables and numerical degrees are charged, with a fixed original-height
+exponent and no numerical inverse-gap loop. Exact source coverage and a valid
+original-word reader remain required; no occupied cut or passing bank is supplied.
+
+[Input-only caps and scalar strips](SIGNED_CODE_STRIPS_AND_INPUT_ONLY_CAP.md)
+give a polynomial normalized pole cap under the stated strict-win promise,
+without acquiring an affine incumbent. The whole-source signed code has image
+Z, forcing exponential degree for scalar strict certificates on the full
+oriented reference. A supplied narrow integer-code strip has an explicit linear
+certificate and exact bounded-word decoder, but enumerating every code can be
+too expensive. This does not rule out genuinely mixed or source-conditioned
+banks. A paid minimum-bearing cut family and uniform adequacy remain open.
+
 ## An injective encoder preserving exact sphere geometry (9 December 2026)
 
 [The signed-base encoder](SIGNED_BASE_ENCODER_ORBIT_RECESSION.md) acquires an
@@ -19,8 +41,9 @@ Rational roots of a supplied nonzero polynomial are likewise completely priced.
 The combined reading image of the oriented sphere equals that of its ball.
 On a fixed energy grade, the isolation quadratic and quartic tag use at most
 five readings. Restrictions expressed in those readings preserve this image
-identity, but a proper cut still needs its own conditioning and coefficient
-bound. No polynomial first gap, uniformly passing relation, capped value module
+identity. [The proper-cut theorem](SEMIALGEBRAIC_CUT_INTEGER_BANK_ACQUISITION.md)
+now prices a supplied integral bank without a conditioning or coefficient-box
+premise. No polynomial first gap, uniformly passing relation, capped value module
 or consistent child-label pair is acquired. The unrestricted goal remains open.
 
 ## Exact oriented geometry and one-progression scope (9 December 2026)
