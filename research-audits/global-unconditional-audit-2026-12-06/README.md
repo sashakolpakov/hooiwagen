@@ -5,6 +5,70 @@ promised-family algorithms and new equivalent oracle problems do not count as
 completion. This audit checks that boundary, tests proposed approaches and
 improves a concrete implementation without claiming a general solver.
 
+## Classical character inversion, packet covers, and full-ball limits (9 December 2026)
+
+[Classical dyadic inversion](CLASSICAL_DYADIC_INVERSION_OF_REGULAR_GALOIS_CHARACTERS.md)
+returns every nonzero capped solution of a supplied character equation
+chi_A(x)=b when A is invertible in Q[Gamma]. An explicit finite dyadic unit-group
+presentation, integer normal forms and bounded coefficient reconstruction
+replace integer factorization and quantum routines. There are at most 2n
+solutions. The cost is poly(n,S,beta), with a fixed original-height exponent
+and numerical S=1+sum |a_gamma| charged; polynomial cost in log S alone is not
+claimed. Arbitrary positive rational original Grams and the stated affine,
+shifted-ellipsoid extension are covered. Quasipolynomial numerical S gives
+strict quasipolynomial classical readout. Acquiring a useful equation remains
+a separate task.
+
+[Classical homogeneous binary readout](CLASSICAL_HOMOGENEOUS_BINARY_UNIT_TAG_READOUT.md)
+recovers the least original energy and all ties among the nonzero capped zeros
+of a supplied homogeneous relation F(Y,sigma Y). Polynomial factorization over
+K and bounded modular rational reconstruction recover the possible ratios
+sigma(x)/x without integer factoring. Each ratio gives an actual original
+fixed-field line, solved by exact ordinary SVP/CVP. If e is the fixed-field
+degree, the cost is 2^{O(e)} poly(n,h,D,beta), with a fixed original-height
+exponent. This is classical strict quasipolynomial time for e=O(log^2 n) and
+quasipolynomial numerical h,D. The stated extension covers two characters
+whose exponent difference is (sigma-1)C for a group-ring unit C. Coverage of a
+minimum is a separate premise; the output is not every zero under an arbitrary cap.
+
+[Acquired sparse packet covers](SUBGROUP_UNIT_TAGS_FROM_ACQUIRED_SPARSE_PACKETS.md)
+give a concrete classical supplier on recognized prime twists of orthogonal
+packets. An input-only recognition bank acquires small E-spaces covering every
+original minimum. A fixed order-eight group-ring unit yields a nonidentity
+homogeneous relation on each space by an exact nullspace calculation. Its
+negative mass is three, its padded tag degree is n+1, and relation degree is
+k^{O(k)} for packet budget k. Separate support calls retain a fixed exponent on
+original height. Direct optimization of the actual rank-at-most-ek sections is
+already classical and needs no tag decoder; this family already had a solver.
+The growing-budget example has normalized minimum Omega((log n)^{1/4}), without
+claiming its minima require growing support. Coverage on unrestricted inputs
+remains unproved.
+
+Complete whole-source character modules also have a
+[deterministic classical acquisition algorithm](https://github.com/sashakolpakov/hooiwagen/blob/b38bf819e05c667348b3c0bf98699c979a5eb679/research-audits/dyadic-single-row/DETERMINISTIC_GALOIS_CHARACTER_VALUE_MODULES.md).
+The special norm-padded exact-value inverse was already classical; the dyadic
+reader above extends that conclusion to general regular characters at its
+stated numerical-degree cost. The general multivariate dense-reader proof
+currently inherits quantum original-coset completion; this does not make the
+classical operations quantum or establish that quantum completion is necessary.
+
+[Joint unit-source modules](NORM_PADDED_JOINT_UNIT_MODULES_AND_DENOMINATORS.md)
+have an exact normalized image depending on the norm exponent D, independently
+of the chosen augmentation-one group-ring unit at fixed D. Whole-ring, unit,
+norm-one and capped sources remain distinct. A unit-only Newton interpolation
+argument repairs the missing premise in the inherited denominator bound and
+makes it independent of the number of monomials for conjugate-disjoint taps.
+
+[The continuous full-ball ceiling](NORM_PADDED_UNIT_TAG_CONTINUOUS_FULL_BALL_CEILING.md)
+combines that arithmetic with compatible phase averaging. For whole-source
+integrality, polylogarithmically many conjugate-disjoint taps, log h=polylog(n)
+and nontrivial padding D>=n+1, strict continuous full-ball norm
+contraction requires B/g<=1+o(1). This covers individual forms, including mixed
+degrees, and the stated arbitrary-metric first-filtration test. It says nothing
+about capped-only integrality, proper cuts, arithmetic shells, or the discrete
+packet supplier above. The general minimum-bearing relation supplier remains
+open.
+
 ## Original-energy sections, tensor blocks, and dense-tag readout (9 December 2026)
 
 [Elementary-symmetric energy content](ELEMENTARY_SYMMETRIC_ENERGY_CONTENT_AND_CAP_SPARSE_SECTIONS.md)
