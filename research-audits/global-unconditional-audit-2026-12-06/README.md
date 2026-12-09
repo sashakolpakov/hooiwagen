@@ -5,6 +5,32 @@ promised-family algorithms and new equivalent oracle problems do not count as
 completion. This audit checks that boundary, tests proposed approaches and
 improves a concrete implementation without claiming a general solver.
 
+## Conditioned spheres, caps and local arithmetic (9 December 2026)
+
+[Conditional sphere geometry](CONDITIONAL_GRADE_SPHERE_GRAM.md) acquires the
+exact mixed quadratic/quartic mean Gram after an energy grade is certified.
+It removes sphere identities and retains the actual image of the conditional
+coefficient lattice. The sphere test covers all words of that energy, including
+all minima at the first grade; it does not decide whether the grade is occupied.
+
+[Isolated cap geometry](ISOLATED_SPHERICAL_CAP_COMPATIBLE_GRAM.md) supplies a
+paid cutoff grid and one compatible rational upper Gram, within a factor 3/2
+of the true cap mean. A good isolation draw has a polynomially thick cutoff
+containing one original minimum on the canonical-unitary chart.
+The [explicit cap point factor](SPHERICAL_CAP_POINTWISE_FACTOR.md) has logarithm
+O(n log((T+1)/h0)), with all dimension and thickness costs exposed.
+Native coefficient rank and every failed branch remain charged; neither
+thickness nor a discrete isolation gap supplies a passing relation.
+
+[Local quadratic/tag separation at five](HIGH_RESIDUE_DEGREE_QUADRATIC_TAG_LOCAL_FACTORIZATION.md)
+gives an exact arithmetic boundary on canonical unitary inputs under its
+five-adic unit-normalization hypotheses and explicit tag-degree cutoff.
+At every precision, the full rectangular coefficient bank has only the
+denominators already present in its scalar integer-valued module.
+This does not exclude other primes, selected projections, sphere quotients
+or successful joint certificates. No uniformly adequate bank or global SVP
+claim follows from these four processing results.
+
 [Quadratic residue-conditioned values](QUADRATIC_RESIDUE_CONDITIONED_VALUE_MODULES.md)
 acquire every ordinary value module and an actual witness for each nonempty
 residue class of ONE dyadic-valued quadratic modulo a supplied odd prime p.
