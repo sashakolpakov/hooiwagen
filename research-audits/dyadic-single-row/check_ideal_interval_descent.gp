@@ -58,3 +58,46 @@ check_case(mode)={
   print("case ",mode,"  index=",idealnorm(K,P)/idealnorm(K,V),"  verified witnesses=",out[1],"  original-line witnesses=",out[2])
 };
 for(mode=1,3,check_case(mode));
+
+\\ A singleton interval containing no polarized extension, yet at exact
+\\ multiplicative distance 17 from one. The prime at z=3 has residue degree 1.
+check_soft_singleton()={
+  my(n=8,K=nfinit('x^n+1),z=Mod('x,K.pol),Kt=nfinit('x^2+1),one=matid(n));
+  my(conj(x)=subst(lift(x),'x,1/z),c=(2+z+z^3)/(1+z^2),alpha=1/(c*conj(c)));
+  my(C=idealhnf(K,c*(3+z^4)), prime=idealadd(K,17,z-3), I=idealmul(K,C,prime));
+  if(idealnorm(K,prime)!=17,error("expected a split prime"));
+  my(profile=idealmul(K,alpha,idealmul(K,I,nfgaloisapply(K,1/z,I))));
+  my(emb=embedding(K,Kt,z),lower=contract(Kt,profile,emb));
+  if(extendideal(K,Kt,lower,z)==profile,error("singleton unexpectedly descended"));
+  my(tau=nfgaloisapply(K,-z,profile), delta=idealdiv(K,profile,tau));
+  my(primes=idealprimedec(K,17),prid=select(p->idealhnf(K,p)==prime,primes));
+  if(#prid!=1 || idealval(K,delta,prid[1])!=1,error("missing witness at prime over 17"));
+  if(idealdiv(K,I,C)!=prime,error("positive extension at distance 17 failed"));
+  print("soft singleton  hard witness impossible at 17; minimum distance product=17")
+};
+check_soft_singleton();
+
+check_triangular_frame()={
+  my(z=Mod('x,'x^8+1),i=z^4);
+  my(star(M)=mattranspose(subst(lift(M),'x,1/z)));
+  my(a=2+z,b=1+z^3,c=1-z^2,B=[a,b;0,c],H0=[5,1+i;1-i,2]);
+  my(H=star(B^-1)*H0*B^-1,Q=[1,-H[1,2]/H[1,1];0,1]);
+  my(S=[1,-H0[1,2]/H0[1,1];0,1],D=matdiagonal([a,c]));
+  if(Q^-1*B*S!=D,error("unknown triangular frame did not diagonalize"));
+  my(C=star(D)*star(Q)*H*Q*D);
+  if(C!=[5,0;0,8/5],error("base metric failed to descend"));
+  print("two-track frame  corrected Hermitian diagonal=",lift(C[1,1]),", ",lift(C[2,2]))
+};
+check_triangular_frame();
+
+check_dense_gap()={
+  my(z=Mod('x,'x^8+1),star(M)=mattranspose(subst(lift(M),'x,1/z)));
+  my(B=[1+z,2;z^3,1+z^2],S=[1,0;1/2,1],C=matdiagonal([1,10000]));
+  my(H=star(B^-1)*C*B^-1,first=2*B[,1],second=B[,2]/2);
+  if(denominator(2*S)!=1||denominator(2*S^-1)!=1,error("guard inclusion"));
+  if(star(Mat(first))*H*Mat(first)!=Mat(4),error("first scale"));
+  if(star(Mat(second))*H*Mat(second)!=Mat(2500),error("quotient scale"));
+  if(B[1,1]==0||B[2,1]==0||2500<=16*4,error("dense flag or gap failed"));
+  print("dense two-track flag  first scale 4, quotient scale 2500, guard gap factor 16")
+};
+check_dense_gap();
