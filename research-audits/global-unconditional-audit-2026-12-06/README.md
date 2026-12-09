@@ -5,6 +5,29 @@ promised-family algorithms and new equivalent oracle problems do not count as
 completion. This audit checks that boundary, tests proposed approaches and
 improves a concrete implementation without claiming a general solver.
 
+[Robust blind tower recovery](ROBUST_BLIND_BINOMIAL_CURVATURE_RECOVERY.md)
+acquires unknown safe-binomial layers of arbitrary coefficient height from
+the original ideal and metric. Under its fixed guard house and norm bounds,
+a standard base of degree O(log^2 n), and the stated tower promise, it returns
+the original minimum and all ties in bounded-error quantum quasipolynomial
+time with an absolute exponent on the original bit length. Its
+[unary interval companion](IDEAL_INTERVAL_DESCENT.md) and reproduced complete
+reference-ball listing charge false paths and reset original-coordinate heights.
+
+[Root-orbit coefficient extraction](ROOT_ORBIT_MIXED_COEFFICIENT_EXTRACTION.md)
+uses an injective affine encoder to turn a supplied mixed equation of isolation
+degree below 2n, certified on the inflated whole cap, into equations in the
+root-invariant tags on the original cap. A nonzero one-tag coefficient has the existing complete readout;
+the argument does not acquire a uniformly passing equation.
+
+[Ideal-distance transfer width](IDEAL_DISTANCE_TRANSFER_WIDTH.md) shows that
+almost all canonical unitary classes require total ideal-transfer distance
+plus descended-reference interval width at least (n/8)log n-O(n), uniformly
+over intermediate fractional ideals. This is not a bit-complexity lower bound.
+The same note proves that the weighted quartic profile generates the same
+field as the original positive profile. Recognized towers therefore give
+new input families, while unrestricted minimum acquisition remains open.
+
 The [coarse-score/fine-code isolation](COARSE_SCORE_FINE_CODE_QUADRATIC_ISOLATION.md)
 acquires an affine quadratic on canonical unitary ideals using the paired
 primal/dual chart. A random score gives an inverse-polynomial relative gap
