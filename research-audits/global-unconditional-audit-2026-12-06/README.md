@@ -5,6 +5,59 @@ promised-family algorithms and new equivalent oracle problems do not count as
 completion. This audit checks that boundary, tests proposed approaches and
 improves a concrete implementation without claiming a general solver.
 
+The [sparse character acquisition theorem](NONNEGATIVE_MULTIPLICATIVE_CHARACTER_VALUE_ACQUISITION.md)
+separates numerical degree from native bank width on a supplied unary
+fractional ideal in a dyadic field. For P distinct
+nonnegative products of Galois conjugates of physical degree at most D,
+it acquires the COMPLETE actual integer-valued coefficient module in
+zero-error expected quantum poly(n,P,D,beta) time. Checked original-word
+rows bound its stopping index; coherent local ideal charts, unit generators
+and partial uniformizers cover every local multiplicative stratum.
+Exact module closure and global patching retain the original fractional
+ideal. Numerical D, factorization calls and all failed trials are charged.
+
+For n>=8, the [binary quartic processor](BINARY_QUARTIC_TAG_HOMOGENEOUS_READOUT.md)
+uses columns W^a sigma(W)^(d-a), where W=x^3 tau_0(x),
+tau_0(zeta)=zeta^(-3), and sigma generates Gal(K/Q(i)). Physical degree
+is 4d, but native rank is the number of written columns. Its exact
+homogeneous gate is lambda_A (2B)^(4d)<(4d)!, with lambda_A the first
+normalized squared slope in the stated factorial metric. Every nonzero
+passing equation has a complete original-word decoder: factor its ratio
+polynomial, apply the inherited exact quartic inverse and optimize on at
+most 2nd Gaussian lines. This gives minimum/empty-cap decision, not a list
+of an arbitrary binary-radius ball. A cap-free mode certifies its returned
+incumbent only when that same inequality passes at the incumbent's energy.
+
+All supports of size at most P are searched in
+(d+2)^P exp(O((P+1)^4 log^2(2n)+(P+1)^8)) poly(n,d,beta) time.
+Thus polylogarithmic native width and quasipolynomial numerical degree
+are compatible, with a fixed exponent on original height. No theorem
+yet forces an affordable support to pass at the original minimum;
+arbitrary-rank minimum-bearing unary lines remain a separate obligation.
+
+**9 December scope update:** The separately audited workspace result
+`research-audits/dyadic-single-row/BINARY_QUARTIC_LOCAL_INTERPOLATION_CEILING.md`
+(not bundled here) proves, for n>=16, that this exact binary gate has
+B/g<=1+o(1) as n grows at quasipolynomial numerical d, even with full
+support, so it does not cover the known linear-minimum ideal families.
+
+The [sparse-power specialization](SPARSE_QUARTIC_POWER_MONOID_ACQUISITION.md)
+uses deterministic generalized-Vandermonde calibration. Its one split-prime
+two-column Frobenius control bounds only that declared module/reference,
+leaving complete sparse saturation and other corrections open. The
+[full univariate processor](QUARTIC_TAG_UNIVARIATE_GAUSSIAN_PROCESSOR.md)
+lists every covered tag fibre, but its stated mean-Gaussian test has the
+ceiling B/g<16k^2/exp(1), where g is the original normalized determinant
+scale. The
+[uniform local conductor](QUARTIC_TAG_UNIFORM_DYADIC_VALUE_CLOSURE.md),
+[scaled-subfield pullback](QUARTIC_TAG_SUBFIELD_PULLBACK.md) and
+[normalized profile windows](QUARTIC_TAG_NORMALIZED_PROFILE_WINDOWS.md)
+price distinct supporting operations. Local openness and bounded inverse
+fibres do not select an attained short tag; a certified linear tag space
+need not generate a small field; fixed relative objective accuracy does
+not by itself distinguish adjacent exact energy grades. No global solver
+or new practical benchmark is claimed.
+
 The [sparse norm-jet search](SPARSE_HOMOGENEOUS_NORM_JET_CERTIFICATE_SEARCH.md)
 connects complete actual value acquisition to exact coefficient SVP on every
 support of at most u homogeneous columns. Compact product-reference Grams

@@ -1,5 +1,83 @@
 # Socratic audit record, 6 December 2026
 
+## 9 December: sparse multiplicative characters and quartic readout
+
+**Root:** Can a high numerical degree remain affordable when only a few
+coefficient columns are written, rather than expanding the full Newton
+grid or running filtration at the full degree rank?
+
+**Results auditor:** Yes for distinct nonnegative products of Galois
+conjugates on an actual unary fractional ideal. Checked original-word
+rows give a full-rank calibration matrix and a finite stopping index.
+At each relevant prime, normalize the source by an actual semilocal ideal
+generator. Unit generators and one partial uniformizer per local factor
+generate the entire finite-ring multiplicative monoid, including zeros.
+The old Hadamard module closure then acquires every value row. Global
+patching and dualization give complete coefficients in zero-error expected
+quantum poly(n,P,D,beta) time for P written characters of physical degree D.
+
+**Proof auditor:** Unit-order closure and finite-length stopping are prior
+work. The new composition adds the full semilocal nonunit generators,
+checked sparse calibration and actual-ideal global patch. Relative-to-ideal
+precision is polynomial in numerical degree and original height. Every
+factorization, residue-generator trial and failed sample is charged.
+This does not make exponentially large binary exponents free.
+
+**Peer:** For n>=8, the binary bank W^a sigma(W)^(d-a), where
+W=x^3 tau_0(x), tau_0(zeta)=zeta^(-3), and sigma generates Gal(K/Q(i)),
+has physical degree 4d but native rank equal to the number of columns.
+The factorial metric gives the exact gate
+lambda_A (2B)^(4d)<(4d)!, without Gaussian-parameter optimization.
+Every nonzero passing homogeneous equation reduces to finitely many
+sigma(W)/W values. The inherited quartic inverse supplies ratios
+sigma(x)/x, and their rational kernels are actual Gaussian lines.
+
+**Root:** Does that still leave an unpriced family-selection step or a
+large unary child?
+
+**Peer and results auditor:** No further family hypothesis is needed for
+this binary equation. There are at most 2nd proposed lines, each of
+ordinary dimension two. Original ideal intersection and original-metric
+SVP give a global minimum when the certified cap is nonempty, or an
+empty-cap certificate when all covered line minima exceed it. Requested
+classes retain their own CVP/SVP contract. This is search/decision rather
+than complete listing of an arbitrary binary-radius ball. Without an
+input cap, the least line incumbent is certified only if the same strict
+slope inequality passes at its own energy.
+
+**Proof auditor:** All supports of size at most P cost
+(d+2)^P exp(O((P+1)^4 log^2(2n)+(P+1)^8)) poly(n,d,beta).
+The remaining global issue is quantitative adequacy of the slope at an
+original minimum. Large numerical degree is now priced, but is not proof
+that a support passes. Higher-rank minimum-bearing unary lines are also
+outside this unary theorem.
+
+**Root, 9 December scope update:** The separately audited workspace result
+`research-audits/dyadic-single-row/BINARY_QUARTIC_LOCAL_INTERPOLATION_CEILING.md`
+(not bundled here) proves, for n>=16, that this exact binary gate has
+B/g<=1+o(1) as n grows at quasipolynomial numerical d, even with full
+support, so it does not cover the known linear-minimum ideal families.
+
+**Results auditor:** The companion results keep other possible inputs
+precise. A uniform local quartic conductor gives complete arithmetic
+closure, not an attained value. The full univariate factorial bank has
+complete root/fibre readout and a degree-dependent mean-Gaussian-test ceiling. A
+certified linear tag space has an acquired minimal scaled field, which
+may still be the whole field. Normalized inverse-profile windows give
+fixed relative accuracy, while exact-grade accuracy can require an
+original-height-dependent window. The simple split-prime Frobenius
+control applies only to its declared two-column metric/module.
+
+**Agreed scope:** The [general acquisition](NONNEGATIVE_MULTIPLICATIVE_CHARACTER_VALUE_ACQUISITION.md),
+[sparse-power specialization](SPARSE_QUARTIC_POWER_MONOID_ACQUISITION.md),
+[binary readout](BINARY_QUARTIC_TAG_HOMOGENEOUS_READOUT.md),
+[local conductor](QUARTIC_TAG_UNIFORM_DYADIC_VALUE_CLOSURE.md),
+[univariate processor](QUARTIC_TAG_UNIVARIATE_GAUSSIAN_PROCESSOR.md),
+[subfield pullback](QUARTIC_TAG_SUBFIELD_PULLBACK.md) and
+[profile window](QUARTIC_TAG_NORMALIZED_PROFILE_WINDOWS.md) have distinct
+contracts. These are analytic acquisition and readout results; no global
+exact-SVP completion, mathematical run or practical benchmark is claimed.
+
 ## 9 December: sparse certificates, common-ideal limits and affine jets
 
 **Root:** Does complete norm-jet value acquisition now give a priced
