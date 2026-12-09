@@ -5,6 +5,59 @@ promised-family algorithms and new equivalent oracle problems do not count as
 completion. This audit checks that boundary, tests proposed approaches and
 improves a concrete implementation without claiming a general solver.
 
+## Classical quadratic acquisition and exact conditional tensor transfer (9 December 2026)
+
+[Factor-free ONE-quadratic acquisition](FACTOR_FREE_ONE_QUADRATIC_VALUE_MODULE_ACQUISITION.md)
+computes the complete ordinary integer value module of one positive rational
+quadratic and additive readings on the actual unrestricted affine source.
+Composite-modulus symmetric blocks, integer Newton joins and CRT replace the
+original calibration-index factorization. The same replacement makes the
+quadratic residue-conditioned theorem deterministic classical, including all
+residue witnesses, empty branches and local patches. Both retain polynomial
+cost in the numerical degree, full downward dictionary and source dimensions,
+and a fixed exponent on original written height. Numerical p is charged for
+conditioning; no factorization or quantum routine is used by these acquisitions.
+
+[Exact conditional dual transfer](EXACT_CONDITIONAL_DUALS_FROM_FERMAT_MASKS.md)
+expresses the entire conditional coefficient bank using one enlarged
+whole-source acquisition shared across all p residue classes. Actual calibration
+supplies a common p-power conductor exponent k. Multiplication by
+[1-(Q0-Nt)^(p-1)]^k gives an exact dual pullback after intersection with the
+known p-power enlargement of the original dual; that intersection retains the
+necessary conditions at every other prime. Here Q0 is globally integral, and
+Nt is the actual grade value, not its least residue.
+
+With K0=k(p-1), the shared downward dictionary has at most (K0+1)M columns
+and feature degree at most D+K0. Original coefficient maps and identity quotients
+are retained. The mask equals one on Q0=Nt, preserving actual shell images,
+relations and norms. Ring-valued coefficient duals and ordinary integer value
+modules remain distinct: a separately stated ordinary scalar-dual and bidual
+construction recovers the latter. Every class, conductor, enlarged degree and
+failed branch is charged. This alternative can cost more than residue-state
+joins; no uniform speedup or improved geometric margin is claimed.
+
+[Energy-shell divisions and Fermat transfer](ENERGY_SHELL_QUADRIC_DIVISIONS_AND_FERMAT_TRANSFER.md)
+prove that below 2d<p-1, arbitrary p-denominator depth gives no extra divisions
+in the full degree-d polynomial image of the stated nonsingular local quadric.
+This does not identify restricted feature banks. At every degree a scalar
+Fermat multiplier lifts conditional arithmetic while preserving the exact
+shell, with an explicit degree cost. A bounded integral reading also supplies
+an integer-valued binomial certificate and a paid tuple cover; it does not
+by itself supply a small completion kernel or decide grade occupancy.
+
+[Measured dyadic kernels](CAP_VALID_DYADIC_CHARACTER_CONGRUENCES_AND_MEASURED_KERNELS.md)
+price a supplied cap-valid character congruence by the exact projected kernel
+size kappa. If dx=pi^t u and coefficient centering uses modulus 2^L, the required
+unit depth is nL-t. Normal forms acquire the kernel before any enumeration;
+reconstruction and original tests cost (1+kappa) times polynomial work.
+A congruence valid on every local unit has kappa=2^(nL-t-1), so formal powering
+alone supplies no selector. High-valuation strata and genuine cap restrictions
+remain separate. Numerical precision and every row/RHS branch are charged.
+
+These are classical arithmetic and conditional-reader results on the original
+source. A uniformly acquired nonidentity relation with a passing margin or
+small effective fiber on a minimum-bearing branch remains unproved.
+
 ## Binary-cost classical verification, matrix inversion, and section readers (9 December 2026)
 
 [Exact binary power-product verification](CLASSICAL_BINARY_POWER_PRODUCT_VERIFICATION.md)
@@ -695,10 +748,13 @@ claim follows from these four processing results.
 [Quadratic residue-conditioned values](QUADRATIC_RESIDUE_CONDITIONED_VALUE_MODULES.md)
 acquire every ordinary value module and an actual witness for each nonempty
 residue class of ONE dyadic-valued quadratic modulo a supplied odd prime p.
-All p branches form a paid cover of the source. The zero-error expected quantum
-cost is polynomial in numerical p and degree, source/feature dimensions and
-original written height. Empty-branch decisions concern the unbounded residue
-source, not a real cap.
+All p branches form a paid cover of the source. The original theorem stated a
+zero-error expected quantum bound. The
+[factor-free companion](FACTOR_FREE_ONE_QUADRATIC_VALUE_MODULE_ACQUISITION.md)
+now makes this same acquisition deterministic classical, with polynomial cost
+in numerical p and degree, source/feature dimensions and original written
+height. Empty-branch decisions concern the unbounded residue source, not a
+real cap.
 
 Conditioning original energy while outputting mixed isolated-Q/quartic features
 uses one quadratic and three additive readings, with O((D+1)^4) columns.
@@ -835,8 +891,10 @@ The [quadratic/readings interface](QUADRATIC_AND_READING_VALUE_MODULES.md)
 acquires the exact ordinary Z-module of values on an unrestricted affine
 lattice for a downward polynomial bank in ONE dense positive rational quadratic Q
 and ell additive K-valued readings. It charges all M downward features,
-degree D and source rank s, with zero-error expected quantum cost
-poly(n,s,ell,M,D+1,beta) and an absolute original-height exponent.
+degree D and source rank s. Its original zero-error expected quantum bound is
+poly(n,s,ell,M,D+1,beta), with an absolute original-height exponent. The
+[factor-free companion](FACTOR_FREE_ONE_QUADRATIC_VALUE_MODULE_ACQUISITION.md)
+now attains the same bound deterministically and classically.
 An actual diagonal calibration sublattice supplies a stopping index;
 full local Jordan blocks of size at most two recover the missing source
 residues. Integer module patching retains proper spans and every scale.
