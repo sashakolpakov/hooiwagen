@@ -5,6 +5,24 @@ promised-family algorithms and new equivalent oracle problems do not count as
 completion. This audit checks that boundary, tests proposed approaches and
 improves a concrete implementation without claiming a general solver.
 
+## Fixed-place operator sampling and recurrence coverage (9 December 2026)
+
+[Uniform fixed-place operator sampling](UNIFORM_FIXED_PLACE_RECURRENCE_SAMPLING_SCOPE.md)
+has an explicit small probability of hitting any original minimum by a short
+homogeneous recurrence. For a projective invariant-metric source in dyadic
+degree n>=8, put D=nr. If each trial's conditional residue law has density at
+most rho relative to uniform GL_(D/2)(F_5), the probability of a degree-at-most-k
+hit at any positive depth of P=(2+i)R is at most
+min(1, 4 rho 5^k (4/5)^(D/2)). The parity-shell count covers all minima,
+without treating their coordinates as random. A separate fixed-13 bound is
+also proved. At fixed r and k=O(log n), quasipolynomially many trials and
+quasipolynomial density bias still give exponentially small hit probability.
+
+The Gaussian-basis sampler and counting argument are explicit. This is a
+fixed-place homogeneous sampling limit: other-prime or aggregate recurrence
+content, canonical-flag maps, selected affine offsets and nonuniform geometric
+sampling without the stated density bound remain outside its scope.
+
 ## Named semilinear cuts and isotropic comparison limits (9 December 2026)
 
 [High-precision semilinear sections](HIGH_PRECISION_SEMILINEAR_MATRIX_SECTIONS.md)
