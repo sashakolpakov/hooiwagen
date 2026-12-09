@@ -1,0 +1,76 @@
+# Ramified height tags, orthogonal binary gluing and the affine complexity boundary
+
+Analytical note, 9 December 2026. Root and results auditor independently derived the marked scalar-height obstruction; the results auditor records its exact decomposition for an arbitrary invariant orthogonal height metric. All four FULL private saved-copy analytical reviews: PASS. All four FULL final repository-copy and exact README reviews: PASS. No mathematical execution.
+
+## 1. Precise marked source and tag
+
+Let n>=2 be dyadic, R=Z[zeta] with zeta of order 2n, pi=1-zeta, and let P be a full rank-r R-lattice in V=K^r with a positive rational invariant squared norm q. Suppose c belongs to V, c is not in P, and pi c belongs to P. Thus the R-annihilator of c+P is exactly pi R, not merely an unspecified additive order-two ideal. In particular C=c+P is fixed by zeta, and -C=C. Put alpha=min_C q and kappa=min_(P\{0}) q.
+
+Give R an arbitrary positive rational zeta-invariant squared norm h, orthogonal to V. Define
+
+    Lambda={(y-t c,t): y in P, t in R},
+    Q(u,t)=q(u)+h(t),
+    eta=min_(pi R\{0}) h,       nu=min_(1+pi R) h.             (1)
+
+This is an actual R-lattice of rank r+1, with the diagonal zeta action. An ordinary basis is obtained from the supplied basis of P and the n rotations of (-c,1). Clearing rational denominators preserves all comparisons. Construction has polynomial bit cost in the written source, c and both Grams; the formula below does not assert polynomial computation of its four separate minima.
+
+## 2. Exact three-sector minimum and unavoidable competitor
+
+The complete squared first minimum is
+
+    mu(Lambda)=min{kappa, eta, alpha+nu}.                      (2)
+
+For t=0 the nonzero words have minimum kappa. For nonzero t in pi R, tc belongs to P, so the horizontal coordinate ranges over P and can be zero; this sector has minimum eta. Every other t lies in 1+pi R, and y-tc ranges over -c+P=C. Horizontal minimization is independent of the choice of such t, giving alpha+nu. These cases exhaust R and include every unintended tag, not only roots.
+
+Let i=zeta^(n/2). Invariance gives i*=i^-1=-i, hence q((1-i)w)=2q(w). Since 1-i belongs to pi R, a minimizing w in C gives a nonzero (1-i)w in P. Apply the same argument to a minimizing tag in 1+pi R. Therefore
+
+    kappa<=2alpha,       eta<=2nu,
+    alpha+nu >= (kappa+eta)/2 >= min{kappa,eta}.                (3)
+
+Consequently the target-tag sector is NEVER strictly cheaper than both pure sectors, for any invariant orthogonal height metric h. If kappa<2alpha, its cost exceeds min{kappa,eta} by at least alpha-kappa/2. This is an exact comparison, not an unpriced robustness claim about an approximate compiler. If the q-grades on P and C lie in Delta Z, a strict kappa<2alpha makes this last absolute separation at least Delta/2; no uniform relative separation is asserted.
+
+For the scalar coefficient height h(t)=H q0(t), H>0 rational, coefficient-sum parity gives eta=2H and nu=H: nonzero even words have grade at least two, attained by 1-zeta, and odd words have grade at least one, attained by the signed roots. Thus (2) becomes min{kappa,2H,alpha+H}. Equality with both pure minima is possible, for example P=pi R, c=1, q=q0, H=1. Root rotations necessarily tie; a homogeneous optimizer may legally return a pure word, so the existence of a tied target word alone supplies no decoder. If h is not scalar, a minimum tag in 1+pi R need not be a root; no division-by-tag decoder is inferred.
+
+## 3. A positive minimum reduction for single-layer binary gluing
+
+Let N=orthogonal_sum_i N_i be supplied nonzero full R-lattices in zeta-stable rational subspaces V_i, with their original positive rational invariant squared norms q_i. Suppose N is contained in an R-lattice L contained in pi^-1 N. The quotient C=L/N is a binary linear code in direct_sum_i (pi^-1 N_i/N_i). Here the support of a codeword counts NONZERO BLOCK CLASSES, not individual bits inside a block. Write mu_i=mu(N_i) and j0=zeta^(n/2). For any nonzero coordinate class a_i+N_i, pi a_i belongs to N_i, and (1-j0)x_i belongs to N_i for every representative x_i. Since multiplication by 1-j0 is injective and has squared metric factor two, q_i(x_i)>=mu_i/2.
+
+If C has no nonzero word supported in one block, every x in L outside N has at least two nonzero coordinate classes. Orthogonality then gives q(x)>= (mu_i+mu_j)/2>=min_l mu_l. Words of N attain the last minimum. Thus, regardless of the number of glue labels,
+
+    mu(L)=min_i mu(N_i).                                      (4)
+
+There is no need to assume the no-one-block condition for an arbitrary supplied single-layer glue. Set N_i^*=L intersect V_i and N^*=orthogonal_sum_i N_i^*. These are actual pure sections, with N contained in N^* contained in L and pi L contained in N. Consequently L/N^* is still a binary code in direct_sum_i (pi^-1 N_i^*/N_i^*). It has no nonzero word supported in one block: subtracting its other coordinates in N_j^* would put the remaining coordinate in L intersect V_i=N_i^*, a contradiction. Applying the same argument gives mu(L)=min_i mu(N_i^*). This amounts to absorbing all codewords supported on one block before using (4).
+
+With rational bases for L and the V_i, integer normal forms compute every N_i^*, its basis in original coordinates, and the quotient/intersection tests in polynomial bit time in the original written input. Exact rational matrix operations verify the supplied orthogonality and mark invariance. Solving the block SVPs and taking their cheapest returned word therefore recovers one actual shortest word of L; the overhead is polynomial and no glue-label enumeration occurs. The oracle cost is the SUM of those block costs in their actual dimensions/heights, not asserted polynomial here. The ring ranks sum to the original rank, so at fixed rank there are only that many nonzero zeta-stable blocks. Mixed words can tie the minimum, and this procedure does not list all minima. No algorithm acquiring a useful orthogonal decomposition is supplied.
+
+This is a direct simultaneous consequence of the active-singleton argument in [RAMIFIED_TARGET_ON_KERNEL_COMPONENTS](https://github.com/sashakolpakov/hooiwagen/blob/b38bf819e05c667348b3c0bf98699c979a5eb679/research-audits/dyadic-single-row/RAMIFIED_TARGET_ON_KERNEL_COMPONENTS.md), whose proof already excludes two active fixed components below the kernel minimum. [REAL_IDEAL_PARITY_GRAPH](../dyadic-single-row/REAL_IDEAL_PARITY_GRAPH.md) supplies related two-arm coset pricing. The argument here is reproduced for a whole code and its pure-section absorption; it does not extend the result to arbitrary multilevel ramified gluing, odd-prime gluing, blocks merely permuted by zeta, or nonorthogonal metrics. [REGULAR_BINARY_GLUE_FLOORS](https://github.com/sashakolpakov/hooiwagen/blob/b38bf819e05c667348b3c0bf98699c979a5eb679/research-audits/dyadic-single-row/REGULAR_BINARY_GLUE_FLOORS.md) handles broader physically matched two-arm quotients and may require actual label enumeration; that different setting is not covered by (4).
+
+## 4. What the existing affine and homogeneous compilers establish
+
+The reviewed [RAMIFIED_AFFINE_CVP_COMPLEXITY](https://github.com/sashakolpakov/hooiwagen/blob/b38bf819e05c667348b3c0bf98699c979a5eb679/research-audits/dyadic-single-row/RAMIFIED_AFFINE_CVP_COMPLEXITY.md) construction starts from principal-ideal CVP (gR,T,Delta), sets C0=2+n||g||_1+||T||_1+Delta, b1=(2g/pi,0), b2=(-2T,2C0), and considers b2+pi L. Its squared minimum is 4(C0^2+dist(T,gR)^2). Its homogeneous partner contains (2g,0), of cost 4||g||^2<4C0^2. Thus this fixed-rank-two NP-hard affine construction explicitly violates strict winning. The signed monomial tags decode every accepted witness; they do not remove the cheaper horizontal word.
+
+[FIXED_AFFINE_SYNDROME_ON_ONE_SPLIT_PRIME](https://github.com/sashakolpakov/hooiwagen/blob/b38bf819e05c667348b3c0bf98699c979a5eb679/research-audits/dyadic-single-row/FIXED_AFFINE_SYNDROME_ON_ONE_SPLIT_PRIME.md) transfers an index-two marked pair to the fixed syndrome (1-a) sum c_j z_j(a)=1, at the SAME ring rank and conductor, preserving closed integral-grade thresholds with polynomial original-height work and expected polynomial prime generation. This carries the preceding unrestricted rank-two affine hardness. Its different reduction FROM homogeneous SVP scans a ramified flag: at least one call is strictly winning, and a time-bounded promise solver can be run on every call. The converse hardness inference is absent. The pole objective includes a linear shift; its centered order-two parity class and its uncentered coefficient objective must not be identified.
+
+[ONE_DELAY_DYADIC_FIRST_MINIMUM](https://github.com/sashakolpakov/hooiwagen/blob/b38bf819e05c667348b3c0bf98699c979a5eb679/research-audits/dyadic-single-row/ONE_DELAY_DYADIC_FIRST_MINIMUM.md) starts from the homogeneous coefficient/cyclic-numerator reduction. It transfers a homogeneous shortest-word problem to a one-delay graph with r input and r output tracks and a dyadic binary modulus. At the polynomial-bit guard cap, every graph word lies on the exact graph of the original numerator, and separated integral-grade intervals force every graph minimum to decode to a source minimum. This does not convert an arbitrary affine CVP to a homogeneous first minimum. The output graph has 2r tracks, still fixed rank; spatial delay one does not supply the missing affine-to-homogeneous step.
+
+All these statements refer to the original rational marked metric and written bit height. A polynomial bit length of a prime, modulus, cap or grade is not a polynomial numerical enumeration bound. The reviewed numerical examples in prior sources are not used here.
+
+## 5. A positive close-target transfer, with its precise rank condition
+
+[STRICT_GAP_RAMIFIED_BDD_TRANSFER](https://github.com/sashakolpakov/hooiwagen/blob/b38bf819e05c667348b3c0bf98699c979a5eb679/research-audits/dyadic-single-row/STRICT_GAP_RAMIFIED_BDD_TRANSFER.md) supplies a different construction. For an arbitrary target T of a marked lattice A with threshold s<rho lambda1(A), fixed rho<1/sqrt(2), choose a fixed rational 1<d<sqrt(rho^-2-1) and put C0=ds. Its rank-(r+1) lattice L=(2/pi)(A,0)+R(-2T,2C0) has target class (-2T,2C0)+pi L. Through b=4(C0^2+s^2), tags must be roots, every witness decodes to an original point within s, and
+
+    mu(pi L)>=4 min{lambda1(A)^2,2C0^2}>b.                    (5)
+
+This does give a strict-winning affine promise from an ALREADY close-target marked input. It does not contradict (2)--(3): pi T need not belong to A, so the cancellable tag pi used in Section 2 is unavailable. The same source obtains unconditional hardness from ordinary BDD by tensoring a dimension-D lattice with R; the marked source then has R-rank D, and the final rank is D+1. It does not supply a fixed-rank dyadic BDD hardness family. Adding an ordinary one-dimensional tag instead of R also does not retain a primitive cyclotomic mark: a rational one-dimensional space cannot carry that minimal polynomial for n>=2.
+
+The ordinary order-two embedding has minimum min{kappa,4H,alpha+H} and admits a strict tag-one winner exactly when alpha<3kappa/4 for some H. The prior [COMMON_AFFINE_CAP_AT_THE_CUBE_MINIMUM](../dyadic-single-row/COMMON_AFFINE_CAP_AT_THE_CUBE_MINIMUM.md) proves this ordinary statement. Replacing its scalar tag by a genuine R-coordinate introduces the pi tag of cost 2H, producing the stronger obstruction above. Adding an R-coordinate changes exact rank r to r+1; replacing an existing height coordinate leaves the old horizontal competitors. No same-rank arbitrary-affine repair is proved.
+
+## 6. Prior overlap, literature scope and remaining constructive step
+
+The half-bound kappa<=2alpha already appears in [FIXED_AFFINE_SYNDROME_ON_ONE_SPLIT_PRIME](https://github.com/sashakolpakov/hooiwagen/blob/b38bf819e05c667348b3c0bf98699c979a5eb679/research-audits/dyadic-single-row/FIXED_AFFINE_SYNDROME_ON_ONE_SPLIT_PRIME.md), and the extremal factor two appears in [STRICT_GAP_RAMIFIED_BDD_TRANSFER](https://github.com/sashakolpakov/hooiwagen/blob/b38bf819e05c667348b3c0bf98699c979a5eb679/research-audits/dyadic-single-row/STRICT_GAP_RAMIFIED_BDD_TRANSFER.md). [REAL_IDEAL_PARITY_GRAPH](../dyadic-single-row/REAL_IDEAL_PARITY_GRAPH.md) already prices orthogonal matched cosets and excludes certain fixed labels. [SATURATED_SPAN_AFFINE_LIFT](../lee-local-density/SATURATED_SPAN_AFFINE_LIFT.md) proves a stronger rigidity result for invariant metrics preserving EVERY affine comparison in its tagged hard family. [AFFINE_CVP_EMBEDDING_AUDIT](../lee-local-density/AFFINE_CVP_EMBEDDING_AUDIT.md) separately records zero-tag and nonroot-tag failures. The exact three-sector formula (2), with arbitrary invariant orthogonal height metric, was not found as a stated theorem in the searched sources; its proof is fully reproduced here rather than claimed as a new general homogenization barrier.
+
+Primary scope was reopened directly: [Liu--Feng--Pan, principal cyclotomic CVP, Theorem 1.1 and Section 5](https://arxiv.org/html/2608.23828v2) concerns dyadic Euclidean CVP and rank-two SIVP, not its homogeneous first minimum. [Their rank-two Euclidean SVP theorem](https://arxiv.org/html/2609.01469v2#S1.SS1) uses odd-prime conductor, explicitly outside the dyadic family. [Feng--Liu--Luo--Pan's dyadic first-minimum theorem](https://arxiv.org/html/2611.14334v1#S1.SS1) uses the coefficient infinity norm. [Kudria--Luo's threshold BDD theorem](https://arxiv.org/html/2611.09497v2#S1.SS2) concerns ordinary lattices; the rank cost in Section 5 remains. These theorem statements were checked for scope; their entire hardness proofs are not independently certified here.
+
+The six externally published notes linked above are pinned to commit b38bf819e05c667348b3c0bf98699c979a5eb679, with reviewed identities: RAMIFIED_AFFINE_CVP_COMPLEXITY.md SHA256 c37c128ebeaecda469e143e4ead47d1d7ff649a3a214c2066fe0dce4c0d63898; FIXED_AFFINE_SYNDROME_ON_ONE_SPLIT_PRIME.md SHA256 9331b96eab77300b6fb60cc13e44cfb26877042bd2589d2eec7709751cbaa868; ONE_DELAY_DYADIC_FIRST_MINIMUM.md SHA256 1d4274ba6d51193ec9bda328b5a3313eaabe5b276c37b1bc6fef9e6f9469dd2f; STRICT_GAP_RAMIFIED_BDD_TRANSFER.md SHA256 490862d19353a3323e475a137c49ce8a30548393dce273d44b0f1ccb89c6b2b9; RAMIFIED_TARGET_ON_KERNEL_COMPONENTS.md SHA256 947adce5a677f952d743af4ceeecae5f6b93d1ae29be311f6dc98febe6fd4247; REGULAR_BINARY_GLUE_FLOORS.md SHA256 2b8febcde8255d8b3bca333d574333bfdf063cc4c19e1050b026f0e0915a4a76. Their files are not imported; the height-tag and binary-glue proofs are reproduced here. This note leaves open metric changes preserving only a capturing subset, nonorthogonal couplings that change affine ordering, removal of pure competitors by a paid integral restriction, nonlinear encodings, and decoders that correctly interpret nonroot or pure answers. A homogeneous hardness reduction must establish such a step while retaining fixed dyadic rank, the original grade gap, every unintended ring multiple and polynomial output height. Arbitrary affine NP-hardness alone establishes none of these promises.
+
+Full analytical coverage through (5), Sections 1--6. All four FULL private saved-copy analytical reviews: PASS. All four FULL final repository-copy and exact README reviews: PASS.

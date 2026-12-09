@@ -5,6 +5,50 @@ promised-family algorithms and new equivalent oracle problems do not count as
 completion. This audit checks that boundary, tests proposed approaches and
 improves a concrete implementation without claiming a general solver.
 
+## Independent unit readings, marked lifts, and trace-recurrence scope (9 December 2026)
+
+[Independent quartic unit rows](INDEPENDENT_QUARTIC_UNIT_ROW_CATALOGUES.md)
+give an input-derived polynomial catalogue containing D/4 field-independent
+unit readings on every quartic-primitive minimum, after the inherited marked
+frame acquisition. Deterministic sparse augmentation uses no unknown minimum.
+Enumerating all subsets of O(log D) rows has quasipolynomial cost. The remaining
+requirement is a tuple whose continuous center captures enough original energy
+for the paid completion radius. An example separates independence and polynomial
+height from that energy condition; it concerns a different chosen catalogue,
+not the augmented bank. Coordinate rows and permitted sparse corrections repair
+that example on its easy coefficient-metric source.
+
+[Marked graph lifts](QUARTIC_UNIT_READING_PENALTIES_AND_MARKED_GRAPH_LIFTS.md)
+preserve the complete original first shell by an integral shear after appending
+one full ring coordinate. The new mark has ring rank r+1 and polynomial original
+height. For any named tuple of padded readings, its residual energy is no smaller
+than that of the pulled-back original tuple. A penalty of one fixed quartic
+reading fails to preserve the original high-degree mark; the displayed full
+rotation average can discard every original minimum. These statements leave
+better row selection and nonfaithful transformations open.
+
+[Ramified height tags and binary glue](RAMIFIED_HEIGHT_TAGS_AND_ORTHOGONAL_BINARY_GLUE.md)
+give an exact positive reduction for a supplied orthogonal, mark-stable product
+N inside L inside pi^(-1)N: one minimum of L comes from its cheapest actual pure
+section L intersect V_i. Computing those sections has polynomial overhead;
+their SVP costs remain charged, with no enumeration of glue labels. This is a
+single-layer statement. For a coset annihilated by pi, a separate exact formula
+shows that an orthogonal invariant height tag cannot make its affine sector
+strictly beat both pure sectors. Existing arbitrary rank-two affine hardness
+therefore does not itself yield homogeneous or strict-winning hardness.
+
+[Scalar trace collisions](SCALAR_TRACE_COLLISIONS_AND_GALOIS_RECURRENCE_ORDER.md)
+have an affordable sparse bank, but their scalar recurrence order is the exact
+sum of the active dyadic cyclotomic block degrees. Seeing the highest component
+of a profile of field degree d requires order at least d/2. An actual minimum
+of the stated unary ideal gives a one-site multiplier with a long initial zero
+run and recurrence order n/4, also realized by an equal-size subset collision.
+This tests the claimed propagation step; it does not exclude selecting several
+collisions, using additional cap arithmetic, or tensoring their equations.
+
+None of these results supplies a uniformly successful small tuple or profile
+constraint for every original input.
+
 ## Bit elimination, logarithmic models, and supplier limits (9 December 2026)
 
 [Singly exponential bit elimination](SINGLY_EXPONENTIAL_BIT_ELIMINATION_AND_LOGARITHMIC_MODEL_READERS.md)
