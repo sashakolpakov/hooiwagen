@@ -1,5 +1,71 @@
 # Socratic audit record, 6 December 2026
 
+## 9 December: complete value closure and measured certificate portfolios
+
+**Root:** Can we use actual slopes and smaller active tap sets rather than
+only the determinant radius?
+
+**Proof auditor:** The positive-degree Gaussian parameter has finite
+polynomial-bit cutoffs and a rational grid achieving 1-epsilon of its
+best measured radius. Retain every acquired first term with its label.
+Their span has at most N-1 strict jumps, and active-tap intersections
+maximize the guaranteed H/max(1,l-1) cap for those data. The amended
+portfolio uses the now-published direct-factorization cost.
+
+**Results auditor:** Complete listing is useful: a nonzero word in the selected
+ball leads to an original global minimum, while an empty list gives a
+valid lower bound. Full-cap binomial and folded-window branches are also
+priced. Whole product-template selection can work without a two-column
+equation, and every feasible sample covers the physical targets through
+its K-valued factors. None is proved to pass at an adequate label on
+every input.
+
+**Peer and root:** The coefficient envelope limits parameter tuning.
+Its Gaussian labels satisfy H/g<=D^2/exp(1). Mahler's coefficient bound
+extends the control to arbitrary positive metrics and exact continuous
+evaluation: for D<n, strict certification requires H<D^2 g. Larger acquired
+value modules and arithmetic-sensitive evaluation remain possible routes;
+this is not an impossibility theorem for SVP.
+
+**Results auditor:** The four correlated scalar-tensor coordinates admit
+a stronger acquisition operation. At (1,1-zeta), an explicit Jacobian
+minor has logarithmic valuation. Hensel supplies an output ball and
+q-ordering converts it to a stopping depth for complete degree-k value
+saturation. The norm-jet algorithm needs only O(k log e) precision,
+independently of original denominator heights.
+
+**Root and peer:** The full jet Jacobian is stronger still. Its row factors
+are e at the endpoints and gcd(e,j) inside; the remaining matrix is
+integral unimodular. Hence e times its inverse is integral regardless of
+the number of jets. All degree-k combinations of G_0,...,G_e have complete
+Gaussian-base value acquisition in QP time for polylog k. The written
+rank binom(e+k+1,k) can be QP, so this does not also price canonical
+filtration at that rank.
+
+**Proof auditor:** Global source conditions remain exact. Interpolate
+into a charged raw norm-product bank for odd completion. Apply structural
+dyadic acquisition before any large chart or interpolation denominators,
+then impose the final dyadic condition with polynomial-bit matrix
+arithmetic. This keeps original height out of exponential jet precision.
+
+**Peer:** The explicit second correction also records an exact small
+formula: two actual words give its two-column module and global
+S_rows+8rho C'. Its isolated radius factor is 2^(1/(2n)); repeated known
+products do not create a growing gain. Complete closure acquires more
+correlations, but no conductor-growing geometric margin follows yet.
+
+**Agreed scope:** The [portfolio](MEASURED_CAP_SUBSET_PORTFOLIO.md),
+[product selector](BINOMIAL_PRODUCT_FAMILY_SELECTION.md),
+[Witt](WITT_GAUSSIAN_RADIUS_CEILING.md) and
+[Mahler](WITT_ARBITRARY_METRIC_MAHLER_CEILING.md) controls, and
+[second correction](SECOND_SCALAR_TENSOR_CORRECTION.md),
+[four-U](SCALAR_TENSOR_POLYNOMIAL_VALUE_CLOSURE.md) and
+[full-jet](FULL_NORM_JET_POLYNOMIAL_VALUE_CLOSURE.md) acquisitions have
+distinct proved contracts. They do not establish successful certificates
+and complete original-word readout at every arbitrary minimum, or acquire
+a minimum-bearing unary line in general higher-rank modules. The global
+goal remains open; no mathematical executable or new benchmark was run.
+
 ## 9 December: factor irreducible hypersurfaces directly
 
 **Root:** The normalized-divisor system is finite, but it also enumerates

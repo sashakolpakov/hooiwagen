@@ -5,6 +5,60 @@ promised-family algorithms and new equivalent oracle problems do not count as
 completion. This audit checks that boundary, tests proposed approaches and
 improves a concrete implementation without claiming a general solver.
 
+The [full norm-jet closure](FULL_NORM_JET_POLYNOMIAL_VALUE_CLOSURE.md)
+acquires every Gaussian-integer-valued combination of degree at most k in
+the normalized coefficients G_0,...,G_e of Norm(x+Ty), on an acquired
+actual two-coordinate image, including nonfree inputs. An explicit
+Jacobian has inverse denominators dividing e, giving an O(k log e)
+stopping depth for complete dyadic saturation. Existing norm-jet and
+odd-prime algorithms with exact global gluing cost
+(e+k+2)^O(k log^2(e+2)) beta^O(1). Original denominator heights stay outside
+the exponential precision parameter. This is QP acquisition for polylog k;
+its written rank binom(e+k+1,k) can itself be QP, so it does not also
+establish QP canonical-filtration acquisition at that rank.
+
+The [four-coordinate closure](SCALAR_TENSOR_POLYNOMIAL_VALUE_CLOSURE.md)
+keeps output rank binom(k+4,4) while acquiring every degree-k combination
+of the correlated scalar-tensor coordinates U. An explicit
+[second correction](SECOND_SCALAR_TENSOR_CORRECTION.md) acquires another
+homogeneous two-column division by rho from two actual words and exact
+global patching. Its isolated arithmetic radius factor is 2^(1/(2n));
+products of the known divisors do not create a growing radius gain.
+Complete value acquisition exceeds separate ray normalization, but no
+conductor-growing geometric margin or original-minimum coverage is proved.
+
+The [measured portfolio](MEASURED_CAP_SUBSET_PORTFOLIO.md) optimizes the stated
+readout score for finite acquired Witt first terms. Its
+[parameter optimizer](ACTUAL_SLOPE_GAUSSIAN_PARAMETER_SEARCH.md) achieves
+1-epsilon of the best measured radius for each fixed tap subset and
+damping parameter. Exact labeled-span aggregation and active-tap tests
+maximize the guaranteed H/max(1,l-1) score for those finite data. The
+published [factorization decoder](FACTORIZATION_ODD_MOMENT_READOUT.md)
+lists the complete nonzero ball through the selected cap. A nonempty list contains
+an original global minimum; an empty list proves its corresponding lower
+bound. Full-cap binomial covers and the existing folded-window decoder
+are priced additional branches, not guaranteed fallbacks at every minimum.
+
+A [product-family selector](BINOMIAL_PRODUCT_FAMILY_SELECTION.md) can find
+a certified product of binomials without a two-column intersection.
+Every feasible algebraic sample covers all physical nonzero target words
+through its K-valued factors. Small-field line optimization gives an
+original global minimum or certifies the labeled nonzero ball empty. This is
+optimization/search, not complete listing; template feasibility and the
+O(D)-variable acquisition cost remain explicit.
+
+The [Gaussian Witt bound](WITT_GAUSSIAN_RADIUS_CEILING.md) gives
+H/g<=D^2/exp(1) within the proved coefficient envelope, including the
+reviewed independent diagonal parameter choices. The
+[Mahler bound](WITT_ARBITRARY_METRIC_MAHLER_CEILING.md) requires H<D^2 g
+for a strict continuous-ball certificate with any positive coefficient
+metric when D<n. These are controls on that envelope and evaluation
+domain, not on arbitrary joint-value closures or all exact-SVP algorithms.
+Neither the portfolio nor the tensor acquisition guarantees a successful
+original-word certificate on every input. The global result, including
+minimum-bearing reductions for higher-rank modules, remains unproved;
+no new practical benchmark is claimed.
+
 The [general odd-moment decoder](ODD_MOMENT_HYPERSURFACE_READOUT.md)
 lists the COMPLETE nonzero original unary ideal ball from ANY supplied nonzero equation
 on l distinct positive odd conjugate taps. If certified on the entire ball

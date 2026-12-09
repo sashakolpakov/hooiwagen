@@ -1,5 +1,76 @@
 # Useful constructions to preserve across continuations
 
+Acquire [complete norm-jet polynomial value modules](FULL_NORM_JET_POLYNOMIAL_VALUE_CLOSURE.md)
+on the ACTUAL rank-two coordinate image. Over Gaussian A, at (1,pi), the
+full normalized-jet Jacobian is diag(e,gcd(e,1),...,gcd(e,e-1),e) times an
+integral unimodular matrix. Hence e J^-1 is integral. Hensel gives image
+depth s=4 log_2(e)+1; q-ordering gives the explicit conductor bound
+rho^[sk+w_2(k)] A^N inside the degree-k value module,
+N=binom(e+k+1,k). The inherited norm-jet processor uses at most k jets per
+monomial and only this structural precision.
+
+Odd completion uses scalar-slope interpolation and (e+2)^O(k) raw norm
+products of LOCAL degree k. Original and interpolation denominators affect
+polynomial odd precision and the final dyadic-only matrix intersection,
+not exponential jet precision. The global cost is
+(e+k+2)^O(k log^2(e+2)) beta^O(1), with a fixed original-height exponent.
+This prices complete normalization, not HN at potentially QP output rank.
+
+The separate [four-U closure](SCALAR_TENSOR_POLYNOMIAL_VALUE_CLOSURE.md)
+has only binom(k+4,4) output coordinates. Its five-coordinate Jacobian
+determinant is unit*32r^5, r=e/4, and a complementary minor gives a
+logarithmic-depth U-image ball. The
+[second correction](SECOND_SCALAR_TENSOR_CORRECTION.md) gives the explicit
+two-column formula V=S_rows+8rho C' from two actual evaluations.
+Distinguish the physical coefficient module from the independent-embedding
+module carrying factor8. The correction is not integer-valued on independent
+(U_1,U_2,U_3,T_1/rho) coordinates, but is expressible using endpoint
+integer-valued polynomials in the full G-bank. Its factor 2^(1/(2n)) is not a
+geometric capture theorem.
+
+Use the [measured-rho search](ACTUAL_SLOPE_GAUSSIAN_PARAMETER_SEARCH.md)
+on positive-degree modules. The inequalities
+c lambda(rho)<=lambda(c rho)<=c^D lambda(rho) give polynomial-bit cutoffs
+and O(DH/epsilon) rational-grid filtration calls, with H the explicit
+cutoff-height parameter. Strict log intervals preserve certification and
+attain 1-epsilon of the best measured radius. Numerical 1/epsilon and
+every failed call are charged.
+
+The [subset portfolio](MEASURED_CAP_SUBSET_PORTFOLIO.md) acquires tap
+restrictions from the ORIGINAL coefficient lattice and retains each first
+term with its certified label. Their decreasing-label aggregation has at
+most N-1 strict span increases. Test all decoder-valid tap intersections.
+This exactly maximizes the guaranteed H/max(1,l-1) score for that finite
+labeled data; it is not optimality over all true equations or all
+continuous-rho active-span changes. Use the published direct-factorization
+cost, rather than the original Basu dictionary-size bound.
+
+Full-cap monomial/binomial tests and clipped folded-window readout are
+additional priced branches. An empty clipped list proves only its clipped
+cap. The [binomial-product selector](BINOMIAL_PRODUCT_FAMILY_SELECTION.md)
+can pass without a two-column equation: enumerate bounded product templates,
+impose membership in the labeled relation space, and sample the full
+feasible algebraic locus. Keep each K-valued factor even if other sampled
+factors lie outside K. Every physical nonzero target forces a retained
+factor to vanish. Run all small-field line SVPs without rejecting a shorter
+word merely because it fails the tag. Cost is
+(n+N+D+2)^O(D^2) beta^O(1). A feasible template gives global optimization
+or whole nonzero labeled-cap emptiness; failed template search is UNKNOWN.
+
+The [Witt envelope](WITT_GAUSSIAN_RADIUS_CEILING.md) is
+direct_sum z_j^-1 C_j X^j, z_j=product a^(j_a)j_a!.
+Diagonal Gaussian labels obey H/g<=D^2/exp(1), including the proved
+per-tap and embeddingwise diagonal optimizations. The
+[Mahler extension](WITT_ARBITRARY_METRIC_MAHLER_CEILING.md), for D<n,
+uses a coefficient functional of a semistable first term and balanced
+continuous phases to give lambda E_H>=(H/(D^2 g))^k, or >=1 for a constant
+coefficient. Arbitrary metric cross terms and exact continuous kernels
+therefore do not remove that scale inside the envelope. Larger acquired
+integer-valued modules, arithmetic-restricted sets and other features are
+outside this control. A locked Schur quotient cannot enlarge the physical
+set where its old equations are certified merely by changing its numerical
+slope. No uniform fallback coverage is proved.
+
 Use [ANY-equation odd-moment readout](ODD_MOMENT_HYPERSURFACE_READOUT.md)
 on unary ideals with the exact cap loss. A nonzero l-tap equation certified through dB,
 d=l-1>=1, forces the d-atom moment identity for every nonzero B-word when
