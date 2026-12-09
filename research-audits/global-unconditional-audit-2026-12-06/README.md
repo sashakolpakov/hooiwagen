@@ -5,6 +5,46 @@ promised-family algorithms and new equivalent oracle problems do not count as
 completion. This audit checks that boundary, tests proposed approaches and
 improves a concrete implementation without claiming a general solver.
 
+## Unknown-prime model recovery and supplier scope (9 December 2026)
+
+[Logarithmic-degree recurrence search](LOGARITHMIC_DEGREE_UNKNOWN_PRIME_RECURRENCES.md)
+extends the published unknown-prime reader to k=O(log n) at fixed ring rank
+and fixed-field degree. A global bound on the original characteristic roots
+keeps the exponent of the original input height fixed through every field
+conversion. Recovery remains conditional on a word through the original cap
+having a sufficiently large product of eligible local recurrence moduli.
+
+[Sparse Hom support search](SPARSE_HOM_SUPPORT_SEARCH_VIA_SEMILINEAR_PENCILS.md)
+acquires the actual ordinary integral Hom basis and searches common supports
+with locally varying fixed-ring coefficients. The same support must capture
+one word across the entire witnessing prime-power product; local
+invertibility is retained. With N=k+r+2 and e=[E:Q], N^2=O(log n) and
+eN=O(log n) give quasipolynomial cost. [Polynomial affine models](POLYNOMIAL_AFFINE_MODELS_FROM_READING_PREFIXES.md)
+allow explicitly written ordinary polynomial matrices and offsets, including
+all rational primes. At witnessed parameter tuples their nullity is bounded
+by a fixed constant; k^2=O(log D) gives quasipolynomial search. Both readers
+return a verified original word no more costly than the covered witness,
+without promising recovered parameters or model membership of the output.
+
+[The canonical-flag coverage audit](CANONICAL_FLAG_RECURRENCE_BANK_COVERAGE_SCOPE.md)
+separates acquired invertibility banks, a proved growing-minimum family and
+the still-missing uniform coverage claim. Faithful cap-preserving transport
+preserves existing recurrences; the whole-space nonexpanding restriction
+applies only to that specific integral-map strategy.
+
+[Uniform semilinear coefficient sampling](UNIFORM_SEMILINEAR_COEFFICIENT_RECURRENCE_SAMPLING.md)
+prices an actual projective-Hom sampler at P=(2+i)R. At fixed rank r and
+f=n/2, a conditional density bound rho relative to uniform GL_r(F_(5^f))
+gives all-minima, all-positive-depth hit probability at most
+min(1, 4 rho 5^((r+1)k) (4/5)^(rf)). The powered-map consequence uses its
+actual pushforward law. Other-prime products, affine offsets and geometric
+nonuniform laws outside that density hypothesis remain outside the bound.
+
+The operative external proofs are pinned to a verified immutable public
+checkpoint. These results price supplied models and identify precise
+coverage limits; they do not establish a minimum-capturing bank for every
+original marked Gram.
+
 ## Dyadic power collapse at the original local precision (9 December 2026)
 
 [Dyadic power collapse](DYADIC_POWER_COLLAPSE_OF_LOCAL_RECURRENCES.md)
