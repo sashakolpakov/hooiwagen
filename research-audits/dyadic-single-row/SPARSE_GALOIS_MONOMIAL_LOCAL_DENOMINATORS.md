@@ -68,6 +68,8 @@ At small \(r\) there is a further option. If \(\ell\) divides none of the nonzer
 
 The bounds are effective in numerical \(m\). Sieve rational primes through \(4m\), compute the Frobenius cycles from their residues modulo \(2n\), and test (4) by modular powering for each block. The targets have the same block criterion because the Galois group is abelian. At every exceptional odd prime use the rational factor \(\ell^{1+v_\ell(\gcd_i|e_i|)}\). At two use \((\pi)^{2n+v_\pi(w)}\) from the preceding section. Products over competitors give suitable \(\Delta_a\) in deterministic time polynomial in \(n,m,P\) and the written data, with fixed exponent. The local exponentials only enter the proof.
 
+The earlier value-module algorithm computes the full lattice of integral combinations on the given support by multiplying local evaluation vectors coordinatewise. The bounds above also give it a finite set of rational primes and sufficient local precisions independently of the height of the input ideal. [Complete value modules for sparse nonnegative multiplicative characters](../global-unconditional-audit-2026-12-06/NONNEGATIVE_MULTIPLICATIVE_CHARACTER_VALUE_ACQUISITION.md)
+
 ## A second bound from ordinary finite differences
 
 Put \(z_i=\gamma_i(\zeta_{2n})\) and \(\delta_i=\prod_{h\ne i}(z_i-z_h)\), with the empty product one. Independently of (2),
@@ -77,3 +79,36 @@ Put \(z_i=\gamma_i(\zeta_{2n})\) and \(\delta_i=\prod_{h\ne i}(z_i-z_h)\), with 
 At each rational prime use the same local generator \(c\) and substitute \(x=c\sum_{j=0}^{t-1}v_j\zeta_{2n}^j\) with ordinary integral variables \(v_j\). The resulting polynomial of total degree at most \(m\) takes integral local values on all integer tuples. Its coefficients in the basis \(\prod_j\binom{v_j}{s_j}\) are integral by finite differences. The product of factorials \(\prod_j s_j!\) divides \(m!\), so multiplying by \(m!\) makes its power-basis coefficients integral. The substitution on Galois coordinates is the matrix \((z_i^j)_{ij}\). Its inverse has column \(i\) in \(\delta_i^{-1}R^t\) by Lagrange interpolation. Substituting the inverse yields (5) for the coefficient of each monomial, including a lower-degree monomial in mixed support.
 
 Only the dyadic prime divides the \(\delta_i\). If \(z_i=\zeta_{2n}^{b_i}\), each factor has valuation \(2^{v_2(b_i-b_h)}\). In the whole set of \(n\) conjugates, the other positions contribute the sequence of valuations \(n\) once, \(n/2\) twice, \(n/4\) four times, and so forth. The largest \(t-1\) entries divided by \(n\) sum to at most \(\log_2 t\), by linear interpolation between successive powers of two and concavity of the logarithm. Thus (5) gives the alternative bound \(\log(m!)+|a|_1\log t\) on the normalized log denominator, with the individual \(\delta_i\) available exactly. It can be combined place by place with (2).
+
+## Prime counts near and above the conductor
+
+Here is an independent estimate using only primes in two progressions and the integral carries above. Put \(L_a=n^{-1}\log N\Delta_a\), and write \(\log^+x=\max(0,\log x)\). Uniformly for \(m\ge1\),
+\[
+ L_a\ \ll\ (P-1)\left[\sqrt{m\log(2m)}
+   +\frac{(1+m/n)\log(2m)}{1+\log^+(m/n)}\right].                     \tag{6}
+\]
+The constant is absolute. For \(m\ge n^2\) the direct estimate with the original conductor also gives
+\[
+ \frac{L_a}{m}\ll(P-1)\left[\frac1{\sqrt m}
+   +\frac{n\log(2m)}m
+   +\frac{\log(2m)}{n[1+\log(m/n^2)]}\right].                         \tag{7}
+\]
+
+Fix a difference with \(r\) nonzero coefficients and put \(Y=1+4m/r\). For (7), at most \(4r\) residue classes modulo \(2n\) have \(f<2r\). Since \(r\le n\), \(Y/(2n)\ge2m/n^2\ge2\). The Brun–Titchmarsh inequality bounds their combined prime log mass by
+\[
+ \frac{8rY\log Y}{n\log(Y/(2n))}
+ \ll \frac{m\log(2m)}{n[1+\log(m/n^2)]}.
+\]
+Here \(r\le2m\), so \(rY\le6m\). For \(f\ge2r\) the preceding largest-gap argument leaves only primes at most \(2\sqrt m\) and primes dividing some nonzero \(e_i\). Their log mass is \(O(\sqrt m+n\log(2m))\) by Chebyshev's estimate \(\sum_{\ell\le x}\log\ell=O(x)\). Add the \(O(\log(2m))\) excess and dyadic charges and sum over competitors. The inequality used for a single reduced class modulo \(M\) is \(\pi(Y;M,c)\le2Y/(\varphi(M)\log(Y/M))\) for \(Y>M\). [Montgomery and Vaughan, Theorem 2, equation (1.10)](https://personal.science.psu.edu/rcv4/personal/Publications/large_sieve.pdf#page=3)
+
+For the sharper (6), take \(h\) to be the smaller of \(n/2\) and the largest power of two strictly below \(2r\). Then \(r/2\le h<2r\). All odd primes with \(f<2r\) lie in the two classes \(1,-1\bmod M\), where \(M=2n/h\ge4\) and \(\varphi(M)=n/h\). Indeed for \(n\ge4\) the exponent of the dyadic unit group is \(n/2\), so \(f\mid h\). For \(h=1\) this forces the positive class. For even \(h\), the identity
+\[
+ v_2(\ell^h-1)=v_2(\ell-1)+v_2(\ell+1)+v_2(h)-1
+\]
+and \(\min(v_2(\ell-1),v_2(\ell+1))=1\) give the claimed two classes. When \(n=2\), these are simply the two odd classes modulo 4. If \(m\ge2n\), \(Y/M\ge m/n\ge2\) and \(hY=O(m)\). Brun–Titchmarsh at modulus \(M\) bounds the low-order log mass by \(O((m/n)\log(2m)/(1+\log(m/n)))\). At \(m<2n\) counting integers in these same two classes gives \(O((1+m/n)\log(2m))\).
+
+For the remaining divisors of the nonzero \(e_i\), the sum of the distinct primes in their union is at most \(\sum_i|e_i|\le2m\). This follows because the sum of the distinct prime divisors of a positive integer is at most their product if nonempty. Set \(y=\sqrt{m\log(2m)}\). The primes up to \(y\) contribute \(O(y)\) to their log mass, and there are at most \(2m/y\) above \(y\), each at most \(2m\). Thus all these divisors contribute \(O(\sqrt{m\log(2m)})\), including the bounded case \(m=1\) by adjusting the absolute constant. The other high-order primes up to \(2\sqrt m\) and the earlier excess terms fit in the same bound. This proves (6).
+
+As \(n\) tends to infinity, suppose \(P=O(n)\) and \(m\log n/P^2\to\infty\). Then (6) implies \(L_a/m=o(\log n)\) uniformly in the positions and the coefficient. Indeed its first normalized term is \(P\sqrt{\log(2m)/m}=o(\log n)\) for \(m\le n^3\). Above \(n^3\) the same follows by monotonicity. The contribution \(P\log(2m)/m\) fits in that term. For the remaining contribution, \(\log(2m)/(1+\log^+(m/n))=O(\log n)\) for every \(m\). On subsequences where \(P/n\to0\) this suffices. On subsequences bounded away from zero the hypothesis forces \(m/n\to\infty\), and the same quotient is \(o(\log n)\). This includes \(m/(nP)\to\infty\) and even \(m\ge c nP\) for a fixed \(c>0\). No upper bound on the mathematical degree is used.
+
+For the continuous-ball certificate with \(P\) active monomials and maximum active degree \(m\), the exposed-coefficient inequality gives \(B/g<4\exp(2L_a/m)=n^{o(1)}\) in this regime. In particular this certificate cannot reach \(B/g\ge cn\) there. The bound on denominators itself does not find a polynomial equation on an unknown first shell. A separately acquired equation in consecutive Frobenius positions does give a priced word recovery. The sharper shifted-floor prime estimate and the scope of the ordinary LLL guarantee are proved in the companion note. [Exposed-coefficient inequality and shifted-floor estimate](PHYSICAL_TAPS_AND_CONTINUOUS_COEFFICIENT_METRICS.md) · [Readout from an acquired equation](FROBENIUS_READOUT_ON_THE_QUARTIC_VALUE_IDEAL.md)
