@@ -5,6 +5,23 @@ promised-family algorithms and new equivalent oracle problems do not count as
 completion. This audit checks that boundary, tests proposed approaches and
 improves a concrete implementation without claiming a general solver.
 
+## Dyadic power collapse at the original local precision (9 December 2026)
+
+[Dyadic power collapse](DYADIC_POWER_COLLAPSE_OF_LOCAL_RECURRENCES.md)
+reduces a witnessed local recurrence for an integral invertible map A=D sigma5
+on a projective R-lattice of fixed rank r in dyadic degree n>=8. If its monic
+recurrence has degree at most k at an eligible odd prime power, the input-only
+power A^L has a monic recurrence of degree at most r at the same full depth,
+where L=min(n/2, 4*2^floor(log_2 k))<=4k. The proof includes repeated and
+coalescing characteristic roots. The same exponent works at every prime in a
+witnessed product and preserves its norm, the original word and every cap on
+that word in the unchanged metric.
+
+The powered map has fixed-field degree at most 8k and polynomial preparation
+cost in k and original written height. This is an unconditional structural
+implication from an existing recurrence. It does not supply a minimum-bearing
+map or recurrence product, and no unknown-prime recovery theorem is imported.
+
 ## Fixed-place operator sampling and recurrence coverage (9 December 2026)
 
 [Uniform fixed-place operator sampling](UNIFORM_FIXED_PLACE_RECURRENCE_SAMPLING_SCOPE.md)
