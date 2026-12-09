@@ -5,6 +5,48 @@ promised-family algorithms and new equivalent oracle problems do not count as
 completion. This audit checks that boundary, tests proposed approaches and
 improves a concrete implementation without claiming a general solver.
 
+## Reciprocal certificates, unit-row energy, and complete parity splits (9 December 2026)
+
+[Reciprocal dual-orbit probes](RECIPROCAL_DUAL_ORBIT_PROBES_AND_FOURIER_CAPTURE.md)
+give exact original-coordinate tests after a nonzero unary dual seed is acquired.
+Generator membership alone does not certify a minimum. A separate rational Gram
+test certifies the complete root first shell. Without generator membership, a
+coefficient pool of squared norm at most s is filtered in the actual source;
+a spectral bound and two endpoint inequalities can certify that the pool contains
+every minimum, at (2n+1)^s times polynomial original-height cost. This allows
+arbitrary reciprocal-overlattice index and includes an O(n^3) special case.
+On the Fourier family below, any acquired shortest dual seed recovers and
+certifies all primal minima, even in hidden marked coordinates. Suitable seed
+acquisition remains separately charged and is not guaranteed for a general bank.
+
+[Two complete parity families](TWO_PARITY_FAMILIES_FOR_ORDINARY_MARKED_DECOMPOSITION.md)
+make ordinary decomposition explicit at every fixed dyadic ring rank using the
+published isometry algorithm: commuting and anticommuting involutions congruent
+to the identity modulo two give actual integral orthogonal projectors. The
+bounded-error quantum procedure keeps a fixed original-height exponent.
+General quasipolynomial decomposition was already available; terminal dimensions
+and their exact SVP costs remain unrestricted. A [rank-two example](RANK_TWO_LIMIT_OF_UNARY_PARITY_LIFT_DECOMPOSITION.md)
+shows why testing only the unary anticommuting family cannot certify
+indecomposability; the commuting family supplies its missing split.
+
+The [joint-unit-row criterion](QUARTIC_UNIT_ROW_SPARSE_APPROXIMATION_CRITERION.md)
+identifies the exact remaining energy condition. In its stated small-residual
+range, the actual zero-reading difference space must approximate the perpendicular
+part of a base row at squared scale delta/mu^2. A supplied cap B gives the
+conservative sufficient scale delta/(4B^2). Independence alone supplies no such
+logarithmic-size approximation guarantee.
+
+[Fixed-template Fourier sources](FIXED_TEMPLATE_QUARTIC_CATALOGUES_ON_FOURIER_GRAM_SOURCES.md)
+separate this energy condition from the acquired unit-row catalogue. Against
+any polynomial coefficient-template bank fixed before choosing the Gram, there
+are rational unary inputs with growing normalized minimum on which every
+O(log n)-row tuple misses the stated completion radius. The result includes the
+specified coordinate-dual frame and all shortest cyclic frame rotations. It
+does not cover Gram-dependent templates, arbitrary noncyclic frames, or a
+different justified completion method. The reciprocal certificate above is
+a positive Gram-dependent repair with its dual-seed premise retained.
+
+
 ## Independent unit readings, marked lifts, and trace-recurrence scope (9 December 2026)
 
 [Independent quartic unit rows](INDEPENDENT_QUARTIC_UNIT_ROW_CATALOGUES.md)
