@@ -5,6 +5,60 @@ promised-family algorithms and new equivalent oracle problems do not count as
 completion. This audit checks that boundary, tests proposed approaches and
 improves a concrete implementation without claiming a general solver.
 
+## Original-energy sections, tensor blocks, and dense-tag readout (9 December 2026)
+
+[Elementary-symmetric energy content](ELEMENTARY_SYMMETRIC_ENERGY_CONTENT_AND_CAP_SPARSE_SECTIONS.md)
+gives a computed sufficient certificate for sparse original sections. For an
+acquired rational orthogonal block decomposition, it computes the exact value
+gcd of an elementary-symmetric polynomial in the block energies. If its sharp
+real-cap bound is smaller than that content, every capped original word uses
+at most s blocks. Actual lattice intersections of rank at most bs then recover
+every minimum. One frame costs D^{O(s)} + (t+1)^s 2^{O(bs)}, times a fixed
+polynomial in original height. All failed frame tests are charged. The stated
+parity-ideal control passes with nonintegral projectors; no general passing-frame
+or portfolio guarantee is proved.
+
+[Split-prime axis content](SPLIT_PRIME_POLE_AXIS_ENERGY_CONTENT.md) is exact on
+I=P/bar(P): delta_(k-1)=p^{-(2k-1)} for 2<=k<n, and delta_(n-1)=p^{-2n}.
+Every gate in this coordinate-axis elementary-symmetric family fails for B>=1.
+The calculation retains the actual fractional denominators. Other Gram-dependent
+or grouped frames, and the capped value content, remain outside this result.
+
+[Code-separated tensor blocks](CODE_SEPARATED_TENSOR_BLOCKS_AND_ORIGINAL_ENERGY_CAPTURE.md)
+partition all ordered tensor coordinates into n^{m-1} unary blocks and price
+their actual arithmetic modules at odd m=O(log n). A named repetition projection
+has an exact original-word reader; the reader does not acquire its tuple.
+Supported energy, coefficient-quotient energy and physical projection energy
+remain distinct. Independent nonzero block minima miss the first shell of an
+explicit ideal, even with exact pure-image minimization. A globally integral
+joint quartic relation on the original cap recovers that entire shell. These
+are a scoped selection failure and a positive control, not a tensor obstruction.
+
+[Dense unit Galois tags](DENSE_UNIT_GALOIS_TAGS_WITH_ORIGINAL_CAP_READOUT.md)
+list all nonzero original words in the cap satisfying a supplied polynomial
+relation, using one prime. A relative cofactor bound makes every nonzero capped
+word a unit in the normalized original-ideal chart. General group-ring units use
+two independently normalized conjugate residue-root lists and a scalar norm
+guess before original-cap completion. For relation degree h and normalized cap
+B/g polynomial in n, s=O(log n) taps and quasipolynomial tag degree D permit both
+whole-source coefficient acquisition and this reader in expected quantum
+quasipolynomial time, with a fixed original-height exponent. The bank has at most
+binomial(h+s,s) columns of physical degree at most Dh. All false branches and
+recognized-failure repetitions are charged. The computed whole-source module
+does not guarantee a nonzero
+coefficient combination vanishing on a minimum or its cap.
+
+[Norm-padded group-ring unit tags](NORM_PADDED_GROUP_RING_UNIT_TAGS_AND_SOURCE_IMAGE.md)
+give an explicit quasipolynomial candidate dictionary and a deterministic
+capped modular inverse. Their single-tag ordinary whole-source span is exactly
+the corresponding character ideal. Norm-one local units are merely permuted,
+and there is no dyadic unit-image loss. For nonprincipal canonical-unitary
+sources, no genuine nontrivially padded tag is a shortest word in its natural
+target metric. These statements leave joint features, cap-dependent arithmetic
+and different input-derived metrics open. Cheap inversion and complete
+whole-source coefficient acquisition do not supply minimum capture.
+
+
 ## Reciprocal certificates, unit-row energy, and complete parity splits (9 December 2026)
 
 [Reciprocal dual-orbit probes](RECIPROCAL_DUAL_ORBIT_PROBES_AND_FOURIER_CAPTURE.md)
