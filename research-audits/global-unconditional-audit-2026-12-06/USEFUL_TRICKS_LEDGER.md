@@ -1,5 +1,33 @@
 # Useful constructions to preserve across continuations
 
+Use the [complete fixed-field mixed-tag repair](MIXED_TAG_FIXED_FIELD_REPAIR.md)
+before rejecting a supplied tag for failed semilinear compatibility.
+For E=Q(zeta_8), d=n/4, theta=rho|E and t=N_(K/E)(p), all E-valued
+corrections are represented by z^d=t/theta(t), z theta(z)=1. Factor
+the degree-d polynomial over the FIXED field E and acquire
+U_z=ker_Q[rho^2-z rho(p)/p]. The union of their nonzero vectors is exactly
+{u!=0: u rho(u)/p belongs to E^*}. The full-matrix consistency identity
+then gives the complete original projective mixed-word locus. Each
+kernel has dimension four; no correction height or corrected mixed
+energy is needed for original affine CVP.
+
+The raw polynomial has at most eight E-roots. After the norm-one filter
+there are at most gcd(d,2) branches when theta(zeta_8)=zeta_8^5,
+or gcd(d,4) when theta(zeta_8)=zeta_8^3. All retained branches differ
+by ORIGINAL root phases, preserving the metric and every pi-residue.
+One retained branch therefore suffices for the cap/residue decision
+and word search. The whole operation costs a fixed polynomial in
+written input, tag and binary cap bits. It accepts an unknown E^*
+multiple of a genuine full mixed tag.
+
+Keep compatibility and cap coverage distinct. Every nonzero p admits
+the full-field repair p rho(p), whose recovered line is pE. On the
+proved free unary control 1+c|1-zeta|^2 with c>=n, the short mixed unit
+p=(1+zeta)/(1-zeta^e) has no E-valued repair for n>=16; its canonical
+full-field repair has no original minimum in pE already for n>=8.
+The complete E-repair operation and original filters are priced.
+Uniform acquisition of a tag that passes those filters remains open.
+
 Use the [determinant functional adapted to the anchor](DUAL_DETERMINANT_ANCHOR_READOUT.md)
 before paying for a Schur correction on a binary input. For any integral
 projective L, its linear dual determinant line D^vee has value ideal

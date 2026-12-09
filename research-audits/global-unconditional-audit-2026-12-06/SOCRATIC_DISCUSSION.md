@@ -1,5 +1,76 @@
 # Socratic audit record, 6 December 2026
 
+## 8 December: complete fixed-field repair of a projective mixed tag
+
+**Root:** The existing mixed decoder fails when
+N_(K/E)(rho(p)/p) is not one. Can we ACQUIRE a correction from the
+small fixed field, without first guessing the original minimum?
+
+**Proof auditor:** Put E=Q(zeta_8), d=n/4, theta=rho|E and
+t=N_(K/E)(p). A correction c in E works precisely when
+z=theta(c)/c satisfies z^d=t/theta(t) and z theta(z)=1.
+The degree-d polynomial has at most eight roots in E. Each retained
+root gives the rational kernel U_z=ker[rho^2-z rho(p)/p].
+Hilbert 90 proves that this kernel is an E-line, and that all
+corrections are covered. Its field F=E^theta can be Q(i) OR Q(sqrt(-2)).
+
+**Results auditor:** This is polynomial written arithmetic. We can use
+the kernel directly, without constructing or bounding c. Actual original
+affine intersection and dimension-four CVP test membership, residue and
+the binary energy cap. Corrections differing by F^* give the same line.
+
+**Root:** The operation accepts an unknown E-scalar multiple of a genuine
+tag. Can we characterize the entire accepted algebraic locus exactly?
+
+**Proof auditor:** Yes: union_z U_z minus zero is exactly
+{u!=0: u rho(u)/p belongs to E^*}. For a full matrix, the acquired pivot
+direction w must also satisfy Z_ij=p w_i rho(w_j). The resulting spaces
+wU_z are exactly the original-vector possibilities projectively compatible
+with Z over E. All malformed proposals still have bounded processing.
+
+**Root:** Ratios of retained roots are roots of unity with relative norm
+one. This reduces the branch counts to gcd(d,2) for theta exponent five
+and gcd(d,4) for exponent three.
+
+**Proof auditor:** Moreover every such ratio is rho^2(a)/a for an original
+root phase a. Thus the branches are aU_z. Root phases preserve the lattice,
+metric and every pi-residue; one affine CVP covers all branches for the
+decision and word-search task. This removes a finite ambiguity exactly.
+
+**Socratic peer:** The full correction and projective readout are useful.
+They do not yet make a short mixed-ideal point into a tag of a short
+original word. That distinction needs an actual promised-positive control.
+
+**Results auditor:** Take the free unary metric alpha=1+c|1-zeta|^2,
+c>=n, and B=2c+1. Its NONZERO cap-B words are exactly the signed monomials,
+and its next pi-layer minimum is B+1. For EVERY real-generator channel
+rho(zeta)=zeta^e, the unit p=(1+zeta)/(1-zeta^e) has mixed energy below
+B^2. Its relative norm is a root of unity times (1+sqrt(2))^(-1).
+The E-correction root equation would require a unit exponent k with
+(n/4)k=-2, impossible for n>=16.
+
+**Root:** A full-field correction removes that obstruction: replace p by
+p rho(p). Its recovered line is pE. Does this recover the minimum?
+
+**Results auditor:** On this control, no. If pE contained a signed
+monomial, relative norms would require (n/4)k=-1, impossible for n>=8.
+The corrected line contains an original integral word but misses the cap.
+The easy free input is solved by other corrections; this is a precise
+test of the proposed weak contract, not a general acquisition lower bound.
+
+**Agreed status:** All E-valued repairs and the resulting exact projective
+readout are now acquired in polynomial written time. A sufficient next
+step is an input-derived proposal rule with inverse-quasipolynomial mass
+on tags whose repaired original intersections contain a through-B word
+in the requested NONZERO primitive class,
+and quasipolynomial cost on ALL calls. Polynomial compatibility and
+shortness in the mixed ideal alone do not establish that mass. The
+unrestricted quasipolynomial minimum theorem remains unproved.
+[Full proof and exact controls](MIXED_TAG_FIXED_FIELD_REPAIR.md)
+
+No mathematical program, experiment, verifier, build, import or replay
+was run in this continuation.
+
 ## 8 December: the full clearing ideal and an anchor-adapted determinant functional
 
 **Root:** The short difference-product bank is too narrow. What is the

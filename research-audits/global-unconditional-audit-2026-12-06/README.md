@@ -5,6 +5,35 @@ promised-family algorithms and new equivalent oracle problems do not count as
 completion. This audit checks that boundary, tests proposed approaches and
 improves a concrete implementation without claiming a general solver.
 
+The [fixed-field mixed-tag repair](MIXED_TAG_FIXED_FIELD_REPAIR.md) now
+allows a supplied full mixed matrix to be known only up to an UNKNOWN
+nonzero scalar in E=Q(zeta_8). For a pivot p, acquire t=N_(K/E)(p)
+and solve z^(n/4)=t/theta(t), z theta(z)=1 in the fixed degree-four
+field. The resulting rational kernels give the EXACT projective
+mixed-word locus. There are at most two or four retained E-lines,
+according to the real-generator channel, and they are original
+root-phase translates. Consequently one original dimension-four affine
+CVP suffices for the entire repaired locus, in polynomial written time
+including arbitrary binary B. No correction-energy bound is required.
+This is a complete correction operation for a supplied tag; it does not
+acquire a tag whose line meets the original cap in the requested nonzero
+primitive class.
+
+The same note gives an exact positive primitive control in every channel
+for dyadic n>=8: the free unary metric 1+c|1-zeta|^2, c>=n,
+has minimum B=2c+1,
+next-layer minimum B+1, and short mixed-ideal UNITS of energy below B^2.
+For n>=16 none of these points admits any E-valued repair. The explicit
+full-field correction p -> p rho(p) always gives a compatible original
+line pE, but on this control that line contains no NONZERO through-B word.
+The useful acquisition target is therefore a tag whose repaired original
+intersection contains a through-B word in the requested NONZERO primitive
+class, with inverse-quasipolynomial success mass
+and quasipolynomial cost on every call. Merely returning a short mixed
+point or satisfying its polynomial compatibility equations does not
+supply that guarantee. The example limits those weaker contracts; it
+does not rule out other input-derived tensor or correction proposals.
+
 The [anchor-adapted determinant readout](DUAL_DETERMINANT_ANCHOR_READOUT.md)
 now applies to ANY positive integral projective binary input, including
 nonfree and nonselfdual modules. A supplied nonzero ordinary symmetric
