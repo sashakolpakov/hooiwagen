@@ -1,5 +1,82 @@
 # Socratic audit record, 6 December 2026
 
+## 8 December: sparse shared corrections and a growing interpolation radius
+
+**Root:** Further fixed-radius improvements do not settle the growing ratio
+mu/g(I). Can sparse tensor subsets retain corrections at many primes in one
+small space, with every acquisition cost charged?
+
+**Results auditor:** Complete odd-prime normalization of a written conjugate
+bank is already available through the layer-dependent Teichmuller transfer.
+Recasting that operation is not a new coverage theorem. We need a shared
+space whose arithmetic determinant gain actually grows.
+
+**Root:** Use odd taps X_a with weight a and all monomials of weight at most
+D. Frobenius corrections respect this grading. The rank is an odd-partition
+count exp(O(sqrt D)), instead of the rank of a full box on all taps.
+
+**Results auditor and peer:** Classical big-Witt coordinates give an explicit
+common correction: W_m=(X_m-sum_(d|m,d<m)d W_d^(m/d))/m. For an actual word,
+the Euler product with its integral power-basis coefficients has these
+coordinates in R. Odd ghost components are exactly its odd Galois taps.
+
+**Proof auditor:** Choose one coherent semilocal generator of I at each
+rational prime. The same construction then works for a nonprincipal
+fractional ideal. Its triangular determinant is product_(j,a) a^(-j_a),
+and integral ghost identities prove containment of the original module.
+Finite-quotient HNF acquires all corrections without increasing field rank.
+
+**Root:** Arithmetic gain must be compared with the actual metric. In the
+shifted Gaussian metric the logarithm of the exact squared scale is
+A log(rho/g(I))+F-2C. Glaisher's partition identity simplifies this to
+A log(2rho/g(I))-C-L log2. The weighted evaluation cutoff supplies
+t^(-D) exp(B S_D(t)/rho), including an arbitrary rational target.
+
+**Peer:** Canfield's partition asymptotic and explicit cumulative-count
+ratios give A of order sqrt(D)log D and C/A=(log D)/4+O(1).
+
+**Proof auditor:** Choose the rational t=D/(D+A), then rho=B S_D(t)/A.
+This gives a growing radius of order D^(1/4)(log D)^2. The exact rational
+cap uses root isolation and integer-power comparisons, with fixed slack.
+At D=O((log log n)^2), native rank stays polylogarithmic. Artin independence
+at D<2n proves that the acquired equation is physically nontrivial.
+
+**Root:** Polynomial rigidity still needs a complete readout. For an
+origin-centered ball with n>=4 and D>=3, root rotation separates weighted
+components. Treat zero directly. For nonzero x, divide a component of
+weight d by x^d and use z_a=sigma_a(x)/x^a.
+
+**Proof auditor:** We can ask less than finiteness of the whole quotient
+locus: only its z_3-image needs to be finite. Each connected component then
+has one z_3 value, so samples acquire every value even on a
+positive-dimensional locus.
+
+**Results auditor:** A three-block quantifier-elimination test prices that
+condition. One primitive-field variable avoids expanding into n real
+coordinates per unknown. Relative linear algebra retains exactly the z_3
+values in K, and the existing 3I-sigma_3 binomial decoder recovers all
+candidate original words. Every candidate is checked in the original input.
+
+**Root and peer:** This does not force the finite-image condition. Many
+low-slope equations may all be multiples of one equation. Known two-atom
+shells retain a positive-dimensional power-sum component, which has a
+separate structured decoder. The next missing argument must control the
+surviving components and price their readout, or acquire further equations;
+counting raw relations or citing isolated minima does not do that.
+
+**User's correction and agreed refinement:** In a bounded-degree space,
+a sufficiently large, suitably positioned FINITE collection can determine
+every relevant polynomial identity. The precise test is injectivity of
+evaluation on the polynomial space restricted to the proposed component.
+The finite root grid in the two-atom argument already forces its whole
+power-sum surface this way. Acquiring such a determining set and proving
+its relation to the sought words remain charged steps.
+
+**Agreed scope:** The [shared Witt construction and readout tests](SHARED_ODD_WITT_INTERPOLATION.md)
+give an unconditional growing-radius equation algorithm and a completely
+priced finite-image branch. They do not give a uniform complete-ball or
+global exact-SVP algorithm. No mathematical executable or benchmark was run.
+
 ## 8 December: a stronger tensor bank and the complete binary cap 12/5
 
 **Root:** The Frobenius binomial inverse is already priced. We need

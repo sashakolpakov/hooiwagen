@@ -1,5 +1,47 @@
 # Useful constructions to preserve across continuations
 
+Share odd-prime corrections in the [weighted Witt bank](SHARED_ODD_WITT_INTERPOLATION.md).
+Give X_a weight a for odd a<=D and retain every monomial of weight at most D.
+The number of columns is the cumulative odd-partition count exp(O(sqrt D)).
+Define W_m=(X_m-sum_(d|m,d<m) d W_d^(m/d))/m for odd m. On a common
+cyclotomic word, these are integral by the classical big-Witt Euler product.
+Their products form a triangular overmodule of the original monomial module,
+with diagonal entries product_a a^(-j_a). Thus corrections at every relevant
+odd prime share the SAME native rank. Coherent semilocal ideal generators
+make this valid for fractional and nonprincipal ideals, without supplying a
+global principal generator. Weighted degree is not physical homogeneity.
+
+Let A be mean odd-partition length, C mean sum_a j_a log a, F mean
+sum_a log(j_a!), and L mean strict-partition length through D. The exact
+identity F-C=(A-L)log2 gives Gaussian squared determinant scale
+log g(M)=A log(2 rho/g(I))-C-L log2. An arbitrary affine target changes
+the Gaussian basis by a unitriangular shift and leaves this determinant
+unchanged. Retain the weighted cutoff in the evaluation kernel:
+GM ||ev_x||^2<=t^(-D) exp(B S_D(t)/rho), S_D(t)=sum_(a odd<=D)t^a.
+Choose t=D/(D+A) and rho=B S_D(t)/A. Partition-ratio estimates then give
+a certified radius of order D^(1/4)(log D)^2; rational root isolation gives
+an exact cap with fixed slack. D=O((log log n)^2) fits the native-rank
+quasipolynomial budget. D<2n and Artin independence exclude universal
+physical polynomial identities from the nonzero output.
+
+For a root-stable homogeneous ball with n>=4 and D>=3, treat zero directly
+and pass to z_a=sigma_a(x)/x^a, z_1=1, on nonzero words.
+It suffices that the z_3-PROJECTION of the certified locus be finite.
+A three-block real-algebraic isolation test and connected-component samples
+acquire all its values using O(D) real variables plus one primitive-field
+variable. Keep only z_3 in K, even if the other sample coordinates are not
+in K. The invertible operator 3I-sigma_3 then gives the existing complete
+binomial decoder, followed by original membership and cap tests.
+Finite original balls do not force this projected finiteness. Many small
+relations can be multiples of one equation, and known power-sum components
+need their own structured readout. Preserve that next proof obligation.
+
+A FINITE determining set suffices for bounded-degree polynomial identities:
+evaluation must be injective on the written space modulo the proposed
+component's identities. Point count alone does not establish that rank.
+The finite root grids in the existing power-sum arguments are examples;
+acquisition and validation of an input-derived determining set remain priced.
+
 Iterate the [divided Frobenius difference inside the same tensor box](SECOND_FROBENIUS_CARRY_INTERPOLATION.md).
 For a coherent chain X_u=sigma^u(a), sigma(zeta)=zeta^3, with a locally
 integral at every prime above three, set

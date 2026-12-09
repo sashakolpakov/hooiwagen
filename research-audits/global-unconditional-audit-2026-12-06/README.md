@@ -5,6 +5,31 @@ promised-family algorithms and new equivalent oracle problems do not count as
 completion. This audit checks that boundary, tests proposed approaches and
 improves a concrete implementation without claiming a general solver.
 
+The [shared odd-Witt bank](SHARED_ODD_WITT_INTERPOLATION.md) acquires
+certified equations at a radius that GROWS with its degree parameter.
+For every fractional dyadic cyclotomic ideal I, arbitrary positive invariant
+metric, rational target v and rational cap B<=c_D g(I), it returns a nonzero
+polynomial vanishing on the entire ball q(x-v)<=B. The acquired rational c_D
+has order D^(1/4)(log D)^2. The Witt corrections at all relevant odd primes
+share one weighted polynomial space of ring rank exp(O(sqrt D)).
+Taking D=O((log log n)^2), with D<2n,
+keeps acquisition quantum quasipolynomial with a fixed polynomial exponent
+on original input bits. The equation is not a universal physical identity.
+The construction, ideal gluing, determinant, exact cap test and rank costs
+are proved; no implementation or performance benchmark is claimed.
+
+For an origin-centered ball with n>=4 and D>=3, root rotations split these
+equations by weight.
+The accompanying readout test asks whether the normalized invariant
+z_3=sigma_3(x)/x^3 has FINITE image on their common locus. If so, component
+sampling acquires every possible field-valued z_3, and the existing binomial
+decoder recovers and checks all nonzero original words; zero is handled
+directly. The rest of the locus may remain positive-dimensional.
+Neither finite image nor another uniformly
+priced readout is forced by the new determinant bound. In particular this
+is a growing-radius equation algorithm, not a complete-ball or global SVP
+algorithm; the requested unconditional global result remains open.
+
 The [second Frobenius carry](SECOND_FROBENIUS_CARRY_INTERPOLATION.md)
 improves an actual complete-ball algorithm. For EVERY projective marked
 binary module with positive invariant metric, the entire nonzero ball
