@@ -5,6 +5,55 @@ promised-family algorithms and new equivalent oracle problems do not count as
 completion. This audit checks that boundary, tests proposed approaches and
 improves a concrete implementation without claiming a general solver.
 
+## Bit elimination, logarithmic models, and supplier limits (9 December 2026)
+
+[Singly exponential bit elimination](SINGLY_EXPONENTIAL_BIT_ELIMINATION_AND_LOGARITHMIC_MODEL_READERS.md)
+closes the rational-construction and height interfaces for bounded-error
+algebraic-closure feasibility and integer obstruction outputs. On an empty
+characteristic-zero system it returns a positive integer in the original
+integer polynomial ideal, so every prime with a reduced solution divides it.
+Only that integer is promised; its polynomial multipliers need not be returned.
+The proof retains exact arithmetic-expression graphs, bounds common
+denominators for the same certificate polynomials, and amplifies independent
+certificate attempts by taking the product of their bounded integer outputs.
+
+[Modular simulation](MODULAR_SIMULATION_FOR_SMALL_INTEGER_OUTPUTS.md) and
+[common-denominator normalization](COMMON_DENOMINATOR_NORMALIZATION.md)
+provide the separate arithmetic lemmas. For fixed ring rank, fixed local
+nullity and polynomial model degree, the prefix-elimination factor improves
+from D^{O(k^2)} to D^{O(k)}, with a fixed exponent of the original input height.
+Together with the inherited quasipolynomial completion, the model reader
+permits k=O(log D) parameters at quasipolynomial cost.
+Its original cap, local-rank and prime-product witness premises,
+inherited quantum factoring and marked completion remain required. It returns
+a verified original word no more costly than the covered witness, without
+promising model parameters or model membership of that output.
+
+[A root-closed short Hom basis](ROOT_CLOSED_SHORT_HOM_BASIS_COUNTEREXAMPLE.md)
+shows that shortness and root closure alone do not imply sparse coverage:
+for the explicit unit-multiplied basis, no support smaller than n/2 hits any
+minimum at any eligible odd place or positive depth. The standard basis does
+hit a minimum. This is a chosen-basis counterexample, not a restriction on
+every input-derived bank or on higher-order recurrences.
+
+[Boolean tensor pencils](BOOLEAN_TENSOR_PENCILS_FOR_THE_COEFFICIENT_ROOT_SHELL.md)
+bypass that particular linear-support restriction on the same source. A
+logarithmic number of Boolean parameters produces all n/2 required root
+phases; every coefficient-root minimum satisfies an exact original-source
+equation of rank n-2 modulo every odd prime p, with kernel size p^(2v)
+at each positive depth v.
+All tuples and the expanded matrices have polynomial acquisition cost.
+This uses the known coefficient-metric root shell, where a minimum is already
+available from the supplied basis; it gives no unrestricted coverage theorem.
+
+[Quartic unit fibers](QUARTIC_UNIT_FIBER_RADIUS_AND_COMPLEMENTARY_PAIRS.md)
+quantify a separate selection issue. On the stated integral self-dual source,
+a unit reading can retain residual squared radius at least mu/10 for mu>=8.
+An unknown minimum determines an exact complementary pair, but that identity
+does not acquire the pair. A supplied pair catalogue has a paid original-lattice
+decoder only under its stated radius condition. These results do not establish
+a capturing model or sufficiently short complementary fiber for every input.
+
 ## Unknown-prime model recovery and supplier scope (9 December 2026)
 
 [Logarithmic-degree recurrence search](LOGARITHMIC_DEGREE_UNKNOWN_PRIME_RECURRENCES.md)
