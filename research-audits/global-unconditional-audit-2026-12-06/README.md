@@ -5,6 +5,33 @@ promised-family algorithms and new equivalent oracle problems do not count as
 completion. This audit checks that boundary, tests proposed approaches and
 improves a concrete implementation without claiming a general solver.
 
+## Sharp uniform search and affine-value scope (9 December 2026)
+
+[Direct sharp integer-bank search](DIRECT_SHARP_INTEGER_BANK_RELATION_ACQUISITION.md)
+acquires a nonzero restriction whenever a supplied ordinary integral coefficient
+bank contains one whose squared absolute value is strictly below one at EVERY
+embedding and point of the declared closed sphere or cap. A common field and
+at most five real readings give one six-variable universal block for the
+inherited convex integer algorithm. No numerator, reciprocal margin or powering
+is needed. Cost is polynomial at fixed ordinary bank rank and polynomial
+numerical degree, with a fixed original-height exponent; all written rows count.
+The weaker geometric-mean and joint field-norm tests are not substituted for
+this uniform premise. Existing reader hypotheses and known-center limitations
+remain; no passing bank on arbitrary input is proved.
+
+[Affine-orbit orientation](AFFINE_ORBIT_ORIENTATION_VALUE_SCOPE.md) leaves every
+finite-degree whole-source ordinary polynomial value module unchanged, by an
+explicit recession/Newton argument. A paid small-formula offset bank also fails
+to hit the parent minimum in the stated parameter range. Neither result extends
+to actual capped values or excludes a different cap-sensitive selector.
+
+The [quadratic tensor comparison](SCORE_CALIBRATED_QUADRATIC_TENSOR_BDD_COMPARISON.md)
+acquires the complete degree-two value lattice in polynomial time and improves
+the raw distance ratio from 1/sqrt(2) to 1/sqrt(8). Its known fixed coordinate
+already makes the projected closest-vector problem trivial at degree one.
+This is an exact arithmetic comparison, not a new bounded-distance solver or
+unknown-minimum capture theorem. The unrestricted global goal remains open.
+
 ## Classical cap acquisition and retained-energy arithmetic (9 December 2026)
 
 [Ordinary integer coefficient search](CLASSICAL_INTEGER_DESIGN_CALIBRATED_CAP_CAPTURE.md)
