@@ -146,6 +146,10 @@ When \(d=1\), \(P\) and its adjoint are integral. If \(P\) is oblique, \(P-P^*\)
 \]
 The one-block images cost at least \(3/2\), so even the least-support strengthening above survives when \(\Delta/B_0\le1/2\). Finally, for an integral orthogonal splitting the two projector costs sum to precisely the physical cost, contradicting the requirement that each be at least that cost. This proves both directions of the classification.
 
+The feasible comparisons above also hold at actual primitive lattice words. In an oblique splitting choose unit vectors \(u\in V_1,v\in V_2\) with \(\langle u,v\rangle=-c<0\), maximizing \(c\) if \(d=1\). In an orthogonal splitting with \(d\ge2\) take \(c=0\). At \(w=u+v\) the cost is \(2(1-c)\). If \(ab>0\), the cost of \(au+bv\) is \((a-b)^2+2(1-c)ab\ge q(w)\). If \(ab<0\), the cost is at least two. A nonzero one-block multiplier costs at least \(d^2\), giving a ratio to \(q(w)\) of at least two when \(d\ge2\) and at least \(1/(2-\sqrt2)>3/2\) in the integral oblique case.
+
+These comparisons, including the one-block ratio \(3/2\), persist on an open cone of both-active directions. The two-component Gram matrix divided by \(q(w)\) has least eigenvalue \(1/2\) at the displayed point. It stays above \(1/4\) nearby, so only the finitely many pairs with \(a^2+b^2\le 4\) require a further check there. The mixed comparisons are strict except for the identity and its negative, and for equally long sign flips when the summands are orthogonal. These equalities hold throughout the corresponding splitting. A rational point of the cone scales to an integral word; dividing its coordinates by their gcd gives a primitive word with the same homogeneous ratios. This gives a pointwise witness for the unrotated inequalities in both blocks. Prescribing the actual shortest grade would impose an additional condition.
+
 For the averaged test a separate fact holds in every metric. Put \(\theta=\dim V_1/D,\ s=(\|P\|_{\rm HS}^2-\dim V_1)/D\ge0\). At the invariant isotropic query the multiplier cost is
 \[
      \theta a^2+(1-\theta)b^2+s(a-b)^2 .
