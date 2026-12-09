@@ -5,6 +5,39 @@ promised-family algorithms and new equivalent oracle problems do not count as
 completion. This audit checks that boundary, tests proposed approaches and
 improves a concrete implementation without claiming a general solver.
 
+The [Gaussian affine PSD quotient](GAUSSIAN_AFFINE_PSD_CAPTURE.md)
+retains the required diagonal information at the SAME integer dimension
+as the common mixed-channel quotient. With I the original quarter-turn,
+Q(F)=(F+IFI^t)/2 has as its exact image the integral Gaussian Hermitian
+matrix lattice, represented in original coordinates with denominator two.
+The primitive diagonal residue descends exactly. Every nonzero
+positive-semidefinite image point either is Q(xx^t) for a
+Gaussian-primitive original word,
+or has trace at least 2 mu(L). Consequently the ORIGINAL primitive
+promise mu(pi L)>B makes the affine PSD trace-B slice consist exactly
+of genuine word images in the requested nonzero class. One original
+dimension-two support computation recovers a word in polynomial written
+time, also for arbitrary binary B and nonfree R-modules.
+This generalizes the prior binary Gaussian argument and transports the
+ordinary PSD capture to an exact image with (rn/2)^2 integer coordinates.
+It acquires the formulation and decoder, not an integral point in it.
+
+The [common-channel quotient audit](CROSS_PARITY_TENSOR_QUOTIENT.md)
+explains why keeping this diagonal information matters. For T=sqrt(2),
+P(F)=(2F-TFT^t)/4 retains primitive residue. On pure word squares its
+squared nuclear norm equals the averaged odd-Galois mixed energy.
+Under mu(L)>2B/3 and nuclear cap B+1/8, every
+point in its actual integral image has original support dimension at
+most ten. All supplied-point support tests therefore have polynomial
+written cost. But an exact positive binary example has mu(L)=B=17,
+mu(pi L)>=18, and a same-class quotient point of norm sqrt(199)<17.
+EVERY exact quotient minimizer misses the original cap on both its full
+field line and its original orthogonal complement. No integral PSD
+trace-cap lift preserving that quotient exists either. Projected images
+and gluing remain separate possibilities. The Gaussian replacement has
+the same number of coordinates and restores exact PSD capture; a uniform
+quasipolynomial integral-point acquisition algorithm remains unproved.
+
 The [fixed-field mixed-tag repair](MIXED_TAG_FIXED_FIELD_REPAIR.md) now
 allows a supplied full mixed matrix to be known only up to an UNKNOWN
 nonzero scalar in E=Q(zeta_8). For a pivot p, acquire t=N_(K/E)(p)

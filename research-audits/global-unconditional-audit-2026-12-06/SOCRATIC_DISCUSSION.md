@@ -1,5 +1,85 @@
 # Socratic audit record, 6 December 2026
 
+## 8 December: common-channel tensors and a Gaussian diagonal correction
+
+**Root:** Independent short mixed points can come from unrelated source
+words. Can the common all-channel aggregate be represented by one exact
+tensor quotient while retaining the requested primitive residue?
+
+**Socratic peer:** Yes. Let T be multiplication by sqrt(2) on the original
+ordinary module. The rational projector P(F)=(2F-TFT^t)/4 keeps its
+opposite-eigenspace blocks. For a pure square its nuclear norm is the
+square root of the averaged odd-channel mixed energy.
+
+**Root:** In an O=Z[sqrt(2)] basis, write F in blocks A,B,B^t,C.
+The image is exactly determined by integral X=A-2C and Y=B-B^t,
+with X symmetric and Y skew. Since T L is contained in pi L, the
+primitive diagonal residue depends only on diag(X). Its actual image
+and affine residue are acquired by ordinary integer HNF.
+
+**Proof auditor:** The saturated original support is an O-module of
+rank k. Its Hermitian coefficient determinant is a nonzero integer,
+and the ordinary Gram satisfies det Q=8^k det H_+ det H_-.
+Consequently the quotient nuclear norm is at least
+k/(sqrt(2) gamma_(2k)) times the original support minimum. Blichfeldt
+gives a coefficient greater than 3/2 for k>=6. Thus the strong band
+mu(L)>2B/3 and cap B+1/8 force ordinary support dimension at most ten.
+
+**Socratic peer:** This is bounded readout on all proposals: test actual
+image and residue, reject support dimension above ten, then solve the
+original fixed-dimensional problem and check the output. For k>=2 it
+gives some original cap-B word. The requested class needs its own affine
+test. For k=1, unit balancing leaves a possible sqrt(2) energy loss.
+
+**Root:** Perhaps an EXACT quotient minimum avoids that loss even though
+an arbitrary short quotient point need not do so.
+
+**Proof auditor:** It does not. Over Z[zeta_8], put
+C=1-zeta+zeta^2+zeta^3 and
+q(a,b)=q_0(4a+2bar(C)b)+q_0(a)+9q_0(b).
+The original minimum is seventeen, attained only by first-axis monomials
+through B=17; the next pi-layer has minimum at least eighteen.
+The same-class word (1,-zeta^2-zeta^3) has profile 19+9sqrt(2), so its
+quotient norm is sqrt(199)<17. Every exact quotient minimizer must have
+O-rank one and scalar coefficient +1 or -1. Its full field line cannot
+contain a nonzero cap word, because the quotient norm of any first-axis word
+is at least seventeen.
+
+**Results auditor:** Its original orthogonal complement cannot contain a
+nonzero cap word either: orthogonality to the first axis would force
+17a+8bar(C)b=0, hence a=0 modulo pi, contrary to the requested class.
+The ordinary PSD capture also rules out EVERY integral PSD trace<=17
+lift preserving that selected quotient. This is an actual positive
+same-class control, including exact minimizers. It does not exclude
+projected images, gluing, or constraints imposed before selection.
+[Exact image, readout and control](CROSS_PARITY_TENSOR_QUOTIENT.md)
+
+**Socratic peer:** There is an input-derived alternative with exactly
+the same number of image coordinates. For the original quarter-turn I,
+use Q(F)=(F+IFI^t)/2. It is the full integral Gaussian Hermitian image,
+and the primitive residue descends because i is one modulo pi.
+Pure word images now retain trace q(x), with no balancing loss.
+
+**Root:** The PSD trace gap strengthens to two in every Gaussian rank.
+The determinant/Hermite argument handles ranks at least four. At ranks
+two and three, a nonunit determinant supplies the extra factor; a
+unimodular positive coefficient form has a norm-one vector and splits
+integrally until it is the standard Gaussian form.
+
+**Proof auditor:** Therefore under the original primitive promise
+mu(pi L)>B every point in the affine integral PSD trace-B slice is
+Q(xx^t) for a genuine original word in the requested nonzero class.
+Its original support has dimension two and is decoded in polynomial
+written time. The lattice need not be free over the original ring.
+[Gaussian affine PSD capture](GAUSSIAN_AFFINE_PSD_CAPTURE.md)
+
+**Agreed status:** The Gaussian construction restores exact capture at
+the same quotient dimension. Its m^2 integer coordinates, m=rn/2,
+still require acquisition. Neither the sparse-dictionary processors
+nor polynomial rigidity currently turn that search into a uniformly
+quasipolynomial one. The unrestricted exact minimum theorem remains
+unproved. No mathematical program, experiment, build or replay was run.
+
 ## 8 December: complete fixed-field repair of a projective mixed tag
 
 **Root:** The existing mixed decoder fails when

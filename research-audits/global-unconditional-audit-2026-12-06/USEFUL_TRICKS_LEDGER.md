@@ -1,5 +1,36 @@
 # Useful constructions to preserve across continuations
 
+Retain the [Gaussian diagonal information](GAUSSIAN_AFFINE_PSD_CAPTURE.md)
+when acquiring an ordinary tensor quotient. For I=J^(n/2), use
+Q(F)=(F+IFI^t)/2. In a Gaussian basis its exact image is one half of
+the realification of an ARBITRARY integral Hermitian matrix; acquire
+the actual image and its primitive residue map by ordinary integer HNF.
+The image has (rn/2)^2 integer coordinates, the same as the cross-parity
+quotient. Pure word images retain trace q(x) exactly.
+
+For a nonzero PSD image, the trace gap is 2 mu(L) unless the point is
+a genuine Gaussian-primitive word image. The determinant/Hermite argument
+handles support ranks at least four and nonunit determinants at ranks
+two and three. Unimodular positive Gaussian forms of ranks at most three
+split into norm-one lines, completing the small-rank cases. Under the
+original promise mu(pi L)>B, exact image membership, PSD, trace<=B and
+the requested NONZERO residue therefore force an original word. Reject
+ordinary support rank other than two before fixed-dimensional readout
+on unpromised proposals. This is a complete capture test and bounded
+decoder; its integral PSD point is still unacquired.
+
+Use the [cross-parity image](CROSS_PARITY_TENSOR_QUOTIENT.md) for its
+proved common-channel aggregate and small support, not an automatic
+minimum selector. P(F)=(2F-TFT^t)/4 with T=sqrt(2) preserves primitive
+residue. In the strong band mu(L)>2B/3, nuclear cap B+1/8 bounds its original
+support dimension by ten, independent of numerical B. Original support
+SVP/CVP is priced on every proposal. Nevertheless the B=17 control shows
+that EVERY exact quotient minimizer can miss all original minima in
+both its full field range and original orthogonal kernel. Keeping that
+chosen quotient fixed also prevents an integral PSD lift at the cap.
+Additional constraints must influence selection or change the quotient;
+the original projected-image/gluing operations are not excluded.
+
 Use the [complete fixed-field mixed-tag repair](MIXED_TAG_FIXED_FIELD_REPAIR.md)
 before rejecting a supplied tag for failed semilinear compatibility.
 For E=Q(zeta_8), d=n/4, theta=rho|E and t=N_(K/E)(p), all E-valued
