@@ -5,6 +5,53 @@ promised-family algorithms and new equivalent oracle problems do not count as
 completion. This audit checks that boundary, tests proposed approaches and
 improves a concrete implementation without claiming a general solver.
 
+## Binary-cost classical verification, matrix inversion, and section readers (9 December 2026)
+
+[Exact binary power-product verification](CLASSICAL_BINARY_POWER_PRODUCT_VERIFICATION.md)
+decides equality of signed power products in deterministic classical polynomial
+time in their total written binary input. Gcd-free ideal coordinates certify
+global unit status; a fixed-accuracy conjugate-log guard and reduction modulo
+four then decide equality exactly. No integer factoring or expanded large
+power is needed. Substituting this verifier into the published regular dyadic
+reader removes its numerical-exponent cost: all nonzero capped solutions are
+returned in polynomial binary time, with a fixed original-height exponent.
+
+[Rectangular matrix-character inversion](CLASSICAL_DYADIC_INVERSION_OF_GROUP_RING_MATRIX_CHARACTERS.md)
+extends that reader to supplied systems on (K^times)^r whose rational regular
+matrix has full column rank. A group-ring left inverse, unique valuation vector
+and one simultaneous dyadic unit solve leave at most (2n)^r phase candidates.
+Actual source membership and the arbitrary positive rational original Gram are
+checked exactly. The total cost is (2n)^r poly(n,r,s,beta+1), with an absolute
+binary-height exponent. Every coordinate must be nonzero; unknown-denominator
+projective ratios and zero-coordinate strata need separately priced treatment.
+
+[Singular-character ratio covers](CLASSICAL_DYADIC_RATIO_COVERS_FOR_SINGULAR_CHARACTERS.md)
+use checked group-ring row identities to recover polynomially many actual
+fixed-field lines without integer factoring. The useful subgroup is acquired
+from A; if its fixed field has degree e, original section search costs
+2^{O(e)} poly(n,beta+1), including binary exponents and zero-augmentation
+valuation branches. A covered solution yields an original word no longer than
+it. Such a shorter word need not satisfy the binomial: the main contract is
+original-minimum retention, not a list of equation zeros. A trivial subgroup
+leaves e=n and supplies no general quasipolynomial bound.
+
+[Finite projective unit-tag readout](CLASSICAL_FINITE_PROJECTIVE_UNIT_TAG_READOUT.md)
+handles supplied homogeneous relations whose common geometric torus locus is
+finite. Exact extraction is priced for fixed variable count and degree, or for
+a separately supplied complete representation with its verification charged.
+Bounded modular ratios give simultaneous original fixed-field lines. Here
+homogeneity makes the equations constant in vanishing status along each line,
+so exact section search returns the least relation-zero energy and all ties.
+For fixed extraction parameters its classical cost is 2^{O(e)} poly(n,D,beta+1),
+charging numerical tag degree D; no growing-variable elimination bound or full
+binary-radius zero list is claimed.
+
+These results strengthen recovery and verification for supplied equations.
+They preserve original metrics and charge all false branches, with fixed
+polynomial exponents on original height. They do not supply a useful equation,
+a finite relation locus, a favorable fixed field, or minimum coverage on every
+input. The general original-source supplier remains open.
+
 ## Classical character inversion, packet covers, and full-ball limits (9 December 2026)
 
 [Classical dyadic inversion](CLASSICAL_DYADIC_INVERSION_OF_REGULAR_GALOIS_CHARACTERS.md)
@@ -12,12 +59,13 @@ returns every nonzero capped solution of a supplied character equation
 chi_A(x)=b when A is invertible in Q[Gamma]. An explicit finite dyadic unit-group
 presentation, integer normal forms and bounded coefficient reconstruction
 replace integer factorization and quantum routines. There are at most 2n
-solutions. The cost is poly(n,S,beta), with a fixed original-height exponent
-and numerical S=1+sum |a_gamma| charged; polynomial cost in log S alone is not
-claimed. Arbitrary positive rational original Grams and the stated affine,
-shifted-ellipsoid extension are covered. Quasipolynomial numerical S gives
-strict quasipolynomial classical readout. Acquiring a useful equation remains
-a separate task.
+solutions. That note retains its original poly(n,S,beta) bound, charging
+numerical S=1+sum |a_gamma|. The
+[binary-verification companion](CLASSICAL_BINARY_POWER_PRODUCT_VERIFICATION.md)
+now makes the complete regular-character algorithm polynomial in the total
+binary input, with a fixed original-height exponent. Arbitrary positive rational
+original Grams and the stated affine, shifted-ellipsoid extension remain covered.
+Acquiring a useful equation remains a separate task.
 
 [Classical homogeneous binary readout](CLASSICAL_HOMOGENEOUS_BINARY_UNIT_TAG_READOUT.md)
 recovers the least original energy and all ties among the nonzero capped zeros
@@ -47,8 +95,9 @@ remains unproved.
 Complete whole-source character modules also have a
 [deterministic classical acquisition algorithm](https://github.com/sashakolpakov/hooiwagen/blob/b38bf819e05c667348b3c0bf98699c979a5eb679/research-audits/dyadic-single-row/DETERMINISTIC_GALOIS_CHARACTER_VALUE_MODULES.md).
 The special norm-padded exact-value inverse was already classical; the dyadic
-reader above extends that conclusion to general regular characters at its
-stated numerical-degree cost. The general multivariate dense-reader proof
+reader above extends that conclusion to general regular characters; the
+binary-verification companion removes its numerical-exponent cost. The general
+multivariate dense-reader proof
 currently inherits quantum original-coset completion; this does not make the
 classical operations quantum or establish that quantum completion is necessary.
 
