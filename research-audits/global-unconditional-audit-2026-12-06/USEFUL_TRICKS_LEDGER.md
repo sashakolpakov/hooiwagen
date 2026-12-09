@@ -1,5 +1,62 @@
 # Useful constructions to preserve across continuations
 
+After [full value closure](FULL_NORM_JET_POLYNOMIAL_VALUE_CLOSURE.md),
+project the actual value module to a declared homogeneous support and
+take its Gaussian bilinear coefficient dual. The
+[sparse coefficient processor](SPARSE_HOMOGENEOUS_NORM_JET_CERTIFICATE_SEARCH.md)
+therefore includes every justified joint division on that support.
+Interpolate into charged raw norm products, contract their local Grams,
+and transport the exact metric back. G-degree k has physical degree k
+in each of e embedding blocks, so kappa B^(ek)<1 certifies vanishing on
+the entire original ball. Enumerating supports of size at most u costs
+(e+k+2)^O(k log^2(e+2)+ku) 2^O(u^2) beta^O(1). This does not run HN
+at the potentially QP full coefficient rank.
+
+The [powered pencil branch](SPARSE_NORM_PENCIL_FAMILY_READOUT.md) replaces
+one coefficient vector by the whole span passing B^(hed)||P^d||^2<1,
+with all numerical h,d and mixed-product costs charged. Test membership
+of G_e^v times products of N_b(G)=sum_j d_j G_j(-b)^j in that span.
+Every feasible algebraic sample gives a physical line cover after exact
+K-membership checks; N_b is an evaluation of the norm polynomial, not
+a relative norm with arbitrary K-valued b moved inside. There are at most
+eh+1 original K-lines. Proper children can use the existing original-height
+refresh, but no uniform adequate-cap tower is supplied.
+
+Before full saturation, the [arithmetic envelope](NORM_JET_SATURATION_ARITHMETIC_ENVELOPE.md)
+acquires the ideal-weighted coefficient module C' and an explicit scalar Q
+with Q C' subset V subset C'. For T=|Q|^2, exact support minima obey
+lambda_C/T<=lambda_V<=lambda_C. Thus lambda_C B^(ek)<1 passes directly,
+while lambda_C B^(ek)>=T excludes that saturated support test. The
+normalized scalar gain is exp(O(log(k+2)+log(e)/e)); it does not bound
+the geometric quality of the numerator or a different feature bank.
+
+Keep the [common-ideal limitation](COMMON_IDEAL_NORM_PENCIL_CONTAINMENT_CONTROL.md)
+explicit. For I bar(I)=O and any K-linear chart A, homogeneous G-degree-h
+value modules on A(I^2) equal beta^h times those on A(O^2), with |beta|=1.
+With a fixed positive reference metric c Id<=H<=C Id, every strict passing
+span therefore vanishes on a free ball containing 2^k distinct K-lines
+for B>=C, with k=min(n,floor(B/C-1)). A degree-h norm-pencil product covers at most eh
+lines, forcing eh>=2^k. Actual high-minimum ideals make k=Omega(n).
+This does not assert failure of indecomposable reduction, isometric
+descent, affine features, or every possible method on these inputs.
+
+For [unary affine jets](UNARY_AFFINE_NORM_JET_VALUE_CLOSURE.md), first set
+J=pi^(-v_pi(I)) I and transport alpha; only then define Norm(1+Tz).
+At z=zeta the normalized coefficient Jacobian is a unit permutation
+with row divisors gcd(e,j), so e times its inverse is integral. Hensel
+and q-ordering give depth O(k log e), and existing structural-precision
+jet extraction plus odd-place completion acquires the exact actual module.
+Large original denominator valuations remain outside exponential precision.
+
+The [affine support search](UNARY_AFFINE_GAUSSIAN_SUPPORT_SEARCH.md) uses
+local squared monomial norms j!(rho/sigma(alpha'))^j. Its product kernel
+is at most exp(e q_J/rho), while physical degrees 1,...,ek are orthogonal.
+Exclude the constant column; then c lambda(rho)<=lambda(c rho)<=c^(ek)lambda(rho).
+The published rho-grid argument, with exact small-support SVP, optimizes
+-(rho/e)log lambda(rho) to relative factor 1-epsilon over all declared
+supports, using fixed original-height costs and strict logarithmic slack.
+An arithmetic ideal distinction is not a proved adequate label or decoder.
+
 Acquire [complete norm-jet polynomial value modules](FULL_NORM_JET_POLYNOMIAL_VALUE_CLOSURE.md)
 on the ACTUAL rank-two coordinate image. Over Gaussian A, at (1,pi), the
 full normalized-jet Jacobian is diag(e,gcd(e,1),...,gcd(e,e-1),e) times an

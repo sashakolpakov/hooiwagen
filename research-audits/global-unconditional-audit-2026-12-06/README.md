@@ -5,6 +5,49 @@ promised-family algorithms and new equivalent oracle problems do not count as
 completion. This audit checks that boundary, tests proposed approaches and
 improves a concrete implementation without claiming a general solver.
 
+The [sparse norm-jet search](SPARSE_HOMOGENEOUS_NORM_JET_CERTIFICATE_SEARCH.md)
+connects complete actual value acquisition to exact coefficient SVP on every
+support of at most u homogeneous columns. Compact product-reference Grams
+retain the original K-Hermitian metric. For G-degree k, the strict test is
+kappa B^(ek)<1. The cost
+(e+k+2)^O(k log^2(e+2)+ku) 2^O(u^2) beta^O(1) is QP for numerical
+k,u polylogarithmic in e, with a fixed original-height exponent. Failure
+excludes that precise support/test portfolio, not original short words.
+
+The [powered norm-pencil processor](SPARSE_NORM_PENCIL_FAMILY_READOUT.md)
+uses all passing combinations on a declared homogeneous support and tests
+a complete product family. Every feasible sample covers the nonzero
+original B-ball by at most eh+1 K-lines, where h is its G-degree. Those
+lines retain original membership and metric; solving arbitrary unary
+children remains a separately priced obligation. Norm-pencil evaluation
+at b is not Norm(x-by) for an arbitrary b in K.
+
+Two controls identify what this route still needs. The
+[arithmetic envelope](NORM_JET_SATURATION_ARITHMETIC_ENVELOPE.md) gives an
+explicit Q C' subset V subset C' and an exact baseline-SVP prefilter;
+its normalized saturation gain is polynomial in k, without bounding the
+underlying geometric numerator. The
+[common-ideal control](COMMON_IDEAL_NORM_PENCIL_CONTAINMENT_CONTROL.md)
+shows that homogeneous value modules on I^2, for unitary I, transfer by a
+modulus-one scalar to the free comparison source. On actual high-minimum
+inputs, a norm-pencil product covering every word forced by this transfer
+needs exponential degree. This limits that homogeneous architecture,
+including its powered tests, rather than every prior reduction or solver.
+
+The [unary affine closure](UNARY_AFFINE_NORM_JET_VALUE_CLOSURE.md) instead
+acquires all degree-k combinations of the normalized coefficients of
+Norm(1+Tz), after an exact local source normalization and metric transport.
+A unary Jacobian gives the same O(k log e) stopping depth and QP acquisition
+cost; its first trace coordinate distinguishes nontrivial unitary ideals
+from the free source. This arithmetic distinction alone gives no radius
+gain. The [affine Gaussian search](UNARY_AFFINE_GAUSSIAN_SUPPORT_SEARCH.md)
+then prices complete nonconstant supports using the correct mixed-degree
+kernel exp(e q/rho), and acquires at least 1-epsilon of the best measured
+radius over its stated supports and rho choices. It does not reuse the
+homogeneous B^(ek) test. An adequate certificate and a useful original-word
+decoder at every minimum remain unproved; no global solver or practical
+benchmark is claimed.
+
 The [full norm-jet closure](FULL_NORM_JET_POLYNOMIAL_VALUE_CLOSURE.md)
 acquires every Gaussian-integer-valued combination of degree at most k in
 the normalized coefficients G_0,...,G_e of Norm(x+Ty), on an acquired

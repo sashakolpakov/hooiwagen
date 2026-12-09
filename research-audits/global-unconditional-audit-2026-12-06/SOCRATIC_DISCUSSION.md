@@ -1,5 +1,67 @@
 # Socratic audit record, 6 December 2026
 
+## 9 December: sparse certificates, common-ideal limits and affine jets
+
+**Root:** Does complete norm-jet value acquisition now give a priced
+coefficient search without a full-rank HN call?
+
+**Peer:** Yes, on declared small supports. Project the actual value module
+and take its coefficient dual, then acquire the compact exact Gram.
+All Gaussian-integer-valued combinations are included. Exact support SVP
+and support enumeration test kappa B^(ek)<1 in QP time for polylogarithmic
+jet degree and support size. A failed test says nothing about existence
+of an original short word outside that certificate portfolio.
+
+**Proof auditor:** Powered convex selection also acquires the whole passing
+span on a chosen homogeneous support. A complete product-family test
+then yields at most eh+1 original K-lines whenever it succeeds. These
+factors evaluate the norm polynomial; they are not Norm(x-by) for an
+arbitrary K-scalar b. Original unary children and adequate capture at
+every recursive node still need their own algorithms. The existing
+child-height refresh preserves a fixed exponent on original input bits.
+
+**Results auditor:** Full arithmetic normalization has a measured limit
+relative to the acquired ideal-weighted coefficient baseline. The exact
+scalar sandwich yields a support-SVP prefilter and a polynomial-in-degree
+normalized arithmetic gain. It does not bound the geometric numerator,
+so it is not an impossibility statement about all tensor metrics.
+
+**Root and proof auditor:** There is also an actual-input control for this
+homogeneous route. On unitary common-ideal sources I^2, its value modules
+are modulus-one scalar transforms of the free source, even after a
+K-linear chart change. Thus continuous-bound passing spans also vanish
+on a free ball with exponentially many K-lines at the known high-minimum
+scale. A polynomial-degree norm-pencil product cannot cover all of them.
+This is a limitation of that particular supplier/readout composition;
+existing orthogonal or isometric-descent branches may solve the input.
+
+**Results auditor:** An affine unary pencil changes the arithmetic data.
+Normalize the actual ideal locally and transport its metric before
+defining Norm(1+Tz). The unary coefficient Jacobian has inverse
+denominators dividing e, proving a structural stopping depth for complete
+value acquisition. Already the trace coordinate differs from the free
+source for every nontrivial unitary ideal. That is ideal sensitivity,
+not an established geometric improvement.
+
+**Peer:** These coefficients have different physical degrees, so the old
+homogeneous power test cannot simply be reused. The compact truncated
+Fock metric instead gives exp(e q/rho). On nonconstant supports the
+existing rational parameter grid and exact coefficient SVP acquire
+1-epsilon of the best measured Gaussian radius. This is a complete
+search within its stated finite support portfolio, without a claim that
+the radius reaches an arbitrary minimum or that the equations decode it.
+
+**Agreed scope:** The [sparse search](SPARSE_HOMOGENEOUS_NORM_JET_CERTIFICATE_SEARCH.md),
+[powered pencil](SPARSE_NORM_PENCIL_FAMILY_READOUT.md),
+[arithmetic envelope](NORM_JET_SATURATION_ARITHMETIC_ENVELOPE.md),
+[common-ideal control](COMMON_IDEAL_NORM_PENCIL_CONTAINMENT_CONTROL.md),
+[affine acquisition](UNARY_AFFINE_NORM_JET_VALUE_CLOSURE.md) and
+[affine Gaussian search](UNARY_AFFINE_GAUSSIAN_SUPPORT_SEARCH.md) have
+distinct contracts. They establish useful exact acquisition and priced
+processors, not a uniformly successful shortest-word supplier. The
+global exact-SVP goal remains open; no executable mathematical test or
+new practical benchmark was run.
+
 ## 9 December: complete value closure and measured certificate portfolios
 
 **Root:** Can we use actual slopes and smaller active tap sets rather than
