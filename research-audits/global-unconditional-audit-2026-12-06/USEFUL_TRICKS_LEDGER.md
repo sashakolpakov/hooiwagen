@@ -1,5 +1,59 @@
 # Useful constructions to preserve across continuations
 
+In a dyadic cyclotomic field of degree n>=4, the
+[global additive translation interface](ADDITIVE_TRANSLATION_POLYNOMIAL_VALUE_ACQUISITION.md)
+handles any written ordinary affine lattice a+Lambda, including additive
+hash buckets that are not ideal cosets. Close the requested monomials
+downward in ell additive field readings; charge all M columns, with
+M<=(D+1)^ell. After an explicit integral reading scale, signed source-basis
+translations act by integral binomial matrices. Bounded-length translation
+sequences acquire the rational orbit span. Inside its integral saturation,
+each strict integer-module enlargement divides a fixed acquired index
+by at least two. This yields the exact Z-value module and actual source
+generators in deterministic poly(n,r,s,ell,M,D+1,beta) time.
+
+Equivalently, integer Newton interpolation reduces the whole source to
+the grid 0..D in each source coordinate. Represent that grid by s one-state
+layers with D+1 edges each, and apply inherited integral HNF graph transfer
+on M features. This is a global composition of existing operations, not
+a new closure algorithm. Appending constant1 gives the exact integer
+affine hull by the level-one slice. Restore every column scale and output
+map. The hull need not consist of attained values, and its actual generating
+words need not satisfy an energy cap. Sparse requested P alone does not
+bound M or the cost of subsequent generic filtration.
+
+The [affine ideal-coset character theorem](AFFINE_IDEAL_COSET_CHARACTER_VALUE_ACQUISITION.md)
+uses a different compact structure. For a nonzero fractional ideal J,
+put C=r+J and H=J+(r), and acquire an
+actual b in C generating H at all places over a selected prime. Globally
+C/b=1+J/b; locally this is a product of full local rings at depth zero
+and principal-unit groups at positive depth. Nonnegative Galois characters
+remain multiplicative even when this source is not Galois-stable.
+Full monoid closure and an actual-row stopping index give exact sparse
+coefficients in zero-error expected quantum poly(n,P,D+1,beta) time.
+
+The [deterministic Taylor refinement](DETERMINISTIC_AFFINE_COSET_TAYLOR_VALUE_ACQUISITION.md)
+acquires the weighted Taylor coefficient module T by successive Hadamard
+products and HNF at ordinary rank at most nP. Put A=D! n^D and
+C_H=directsum_i product_sigma sigma(H)^a_(i,sigma). Then
+A T subset V subset T subset C_H. The acquired index m_T=[C_H:T]
+need not be factored: only primes dividing A require correction, at
+precision v_p(m_T)+v_p(A)+1. Deterministic CRT chooses b. Equality classes
+of free-factor Teichmuller characters supply literal class indicators,
+so no primitive residue-unit search is needed. Principal-unit and partial
+uniformizer closure then gives the exact local values. Patch INSIDE T.
+This costs deterministic classical poly(n,P,D+1,beta), with fixed original
+height exponent and numerical degree charged. All required arguments are
+reproduced with explicit concurrent external credit.
+
+For a proper K-value span U, output its K-annihilator together with a
+chosen lift of the finite dual lattice in U*. This represents the full
+integrality set and applies after rank-lowering output maps too. Metric
+transport on an identity quotient still needs its own justification.
+These operations acquire whole-source arithmetic, not capped values or
+occupancy. Their scope does not supply a first strict zero certificate,
+a useful attained value, or a uniform original-minimum decoder.
+
 For an actual unary fractional ideal I in a dyadic field, the
 [nonnegative-character theorem](NONNEGATIVE_MULTIPLICATIVE_CHARACTER_VALUE_ACQUISITION.md)
 acquires the full value module of P distinct written products of Galois

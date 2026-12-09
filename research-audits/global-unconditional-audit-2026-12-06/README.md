@@ -5,6 +5,43 @@ promised-family algorithms and new equivalent oracle problems do not count as
 completion. This audit checks that boundary, tests proposed approaches and
 improves a concrete implementation without claiming a general solver.
 
+For a dyadic cyclotomic field of degree n>=4, the
+[additive translation interface](ADDITIVE_TRANSLATION_POLYNOMIAL_VALUE_ACQUISITION.md)
+acquires the exact ordinary integer value module and affine integer hull
+of a written polynomial bank on an entire additive affine source a+Lambda.
+For ell field-valued additive readings and numerical degree D, it pays for
+the downward monomial closure M<=(D+1)^ell, with deterministic
+poly(n,r,s,ell,M,D+1,beta) bit cost and an absolute original-height exponent.
+A rectangular Newton grid is processed as a small layered translation
+graph by inherited integer HNF transfer; an independent orbit/index proof
+gives the same global interface. Neither proof enumerates the grid.
+Rank-deficient sources and identities are retained, and actual source
+generators are acquired without any promise that they are short.
+
+For a whole affine IDEAL coset r+J with J a nonzero fractional ideal, the
+[sparse character extension](AFFINE_IDEAL_COSET_CHARACTER_VALUE_ACQUISITION.md)
+instead keeps polynomial dependence on the written character count P and
+numerical degree D, without downward expansion. Its checked local source
+is a product of full DVR monoids and principal-unit groups. The
+[deterministic Taylor construction](DETERMINISTIC_AFFINE_COSET_TAYLOR_VALUE_ACQUISITION.md)
+removes random calibration and large-integer factorization from this
+operation. It acquires a compact weighted Taylor module T with
+D! n^D T subset V subset T, and patches only at primes dividing D! n^D,
+inside T. The resulting exact O-value module and coefficient dual cost
+deterministic classical poly(n,P,D+1,beta) time. The note reproduces the
+needed proofs and explicitly credits the concurrent external manuscript
+and dialogue; it does not import that unpublished work.
+
+These are three whole-source arithmetic contracts. A proper value span
+requires returning its identity space plus a finite coefficient dual on
+the quotient. None computes
+the values restricted to an energy cap, identifies an occupied hash
+bucket, or selects an attained useful tag. Coefficient shortness, its
+original evaluation bound and an adequate decoder remain separate.
+Even one scalar capped output can detect the original minimum threshold;
+the [occupied-coset audit](OCCUPIED_COSET_COMPRESSION_GAP.md) retains this
+search boundary. No global exact-SVP completion or benchmark is claimed.
+
 The [sparse character acquisition theorem](NONNEGATIVE_MULTIPLICATIVE_CHARACTER_VALUE_ACQUISITION.md)
 separates numerical degree from native bank width on a supplied unary
 fractional ideal in a dyadic field. For P distinct

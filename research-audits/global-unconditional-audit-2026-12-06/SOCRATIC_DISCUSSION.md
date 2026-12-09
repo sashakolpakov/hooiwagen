@@ -1,5 +1,67 @@
 # Socratic audit record, 6 December 2026
 
+## 9 December: complete arithmetic on affine sources
+
+**Root:** Can a whole affine hash bucket supply its exact polynomial-value
+module without a dense grid in the ordinary source dimension?
+
+**Peer and results auditor:** Yes, in a dyadic cyclotomic field of degree
+n>=4, when the charged downward feature closure is affordable.
+For ell additive field readings and degree D,
+its size is M<=(D+1)^ell. Integer Newton interpolation gives a rectangular
+source grid. That grid is a one-state layered additive graph, so the
+existing integral translation/HNF transfer processes it without listing
+its paths. An independent global orbit/index proof retains actual words
+reached by bounded-length translation sequences and stops after
+polynomially many index enlargements.
+The resulting deterministic cost is poly(n,r,s,ell,M,D+1,beta).
+
+**Proof auditor:** Use the ordinary Q-orbit and Z-module when the requested
+output is an integer affine hull. Taking a K-span or O-span too early can
+erase integral information. The constant-one slice is the exact affine
+integer hull of values, not the attained image itself. With a proper
+K-value span, the coefficient answer includes its entire K-annihilator;
+return that identity space and a section of the finite quotient dual.
+
+**Root:** Does the sparse ideal-coset case still require that downward
+expansion?
+
+**Proof auditor:** No. For a nonzero fractional ideal J and C=r+J, write
+H=J+(r) and choose an actual local generator b of H inside C.
+The normalized source C/b=1+J/b is locally a
+product of full DVR monoids and principal-unit groups. The inherited
+Hadamard closure therefore applies to P written nonnegative characters
+directly, at poly(n,P,D+1,beta) zero-error expected quantum cost. This
+includes every nonunit stratum and retains all original fractional data.
+
+**Root and results auditor:** The concurrent external manuscript and
+dialogue also supply a deterministic refinement. A compact weighted Taylor
+module T satisfies D! n^D T subset V subset T. Its index in the coordinate
+ideal module determines precision only at primes dividing D! n^D.
+Deterministic CRT replaces the local generator sampler; residue-character
+class indicators replace primitive-unit searches. The exact global patch
+is taken inside T, not the larger coordinate ideal module. The new note
+reproduces these arguments and credits that external unpublished work
+explicitly. Its deterministic classical cost is poly(n,P,D+1,beta),
+with an absolute exponent on original input height.
+
+**Peer:** This strengthens arithmetic on a named entire affine source.
+It does not say which members meet an energy cap. Translation generators
+can be long, and a residue indicator is a certified linear combination
+of value rows rather than an acquired physical preimage. A scalar capped
+feature already decides whether the original nonzero ball is empty.
+Counting adaptive rank increases does not price that escape query.
+
+**Agreed scope:** The [ideal-coset extension](AFFINE_IDEAL_COSET_CHARACTER_VALUE_ACQUISITION.md),
+[additive translation interface](ADDITIVE_TRANSLATION_POLYNOMIAL_VALUE_ACQUISITION.md)
+and [deterministic Taylor refinement](DETERMINISTIC_AFFINE_COSET_TAYLOR_VALUE_ACQUISITION.md)
+have distinct source, representation and witness contracts. The translation
+result is a precise global composition of existing Newton and graph/HNF
+operations, not a new closure algorithm. Uniform acquisition of passing
+geometric certificates and cap-restricted values, with original-minimum
+coverage, remains unproved. No mathematical run or practical benchmark
+is asserted.
+
 ## 9 December: sparse multiplicative characters and quartic readout
 
 **Root:** Can a high numerical degree remain affordable when only a few
