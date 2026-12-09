@@ -5,6 +5,46 @@ promised-family algorithms and new equivalent oracle problems do not count as
 completion. This audit checks that boundary, tests proposed approaches and
 improves a concrete implementation without claiming a general solver.
 
+The [general odd-moment decoder](ODD_MOMENT_HYPERSURFACE_READOUT.md)
+lists the COMPLETE nonzero original unary ideal ball from ANY supplied nonzero equation
+on l distinct positive odd conjugate taps. If certified on the entire ball
+through H, its guaranteed listing cap is H/max(1,l-1). For l>=2, set d=l-1
+and h to the least power of two at least d; the weighted degree must satisfy
+D<2n/h. The one-tap case instead requires certification through H itself
+and excludes nonzero targets when D<2n.
+
+Finite multiplier grids force a scaled moment hypersurface to divide the
+equation for every target word. Odd-exponent parity proves full Newton
+affine rank, making the coefficient-ratio binomials JOINTLY invertible.
+A finite normalized-divisor system acquires their parameters, and guarded
+ideal/profile reconstruction recovers every scale up to root phases.
+No further finite-locus or transporter-rank condition is needed. Acquisition
+uses O(N) real variables for the FULL weighted coefficient dictionary N;
+its cost is QP when N, not merely log N, is polylogarithmic in n. All binary
+cap, original-height, false-parameter and zero-error expected quantum
+arithmetic costs are included. No original SVP or CVP call is used.
+
+This gives complete readout of an acquired Witt equation at the reduced cap.
+At worst-case full active arity l about D/2, however, its known H/g of order
+D^(1/4)(log D)^2 loses a factor about D/2. Smaller active arity must be
+measured or acquired. A finite grid in R also bounds an unqualified uniform
+few-tap supplier plus this cap-loss composition to C<l/(l-1)<=2 for l>=2 under the
+separate condition D<2n-2(l-1). This is not an exact-SVP or portfolio lower bound;
+input-specific caps and high-minimum branches remain possible. Arbitrary
+minimum-to-determinant coverage remains unproved. Both new readouts are
+unary ideal procedures; the earlier arbitrary-module multiplier transfer
+does not acquire a minimum-bearing unary line in a higher-rank module.
+The global goal is still unproved.
+
+The independent [small-tap binomial cover](SMALL_TAP_BINOMIAL_LINE_COVERS.md)
+handles a supplied nonzero exponent operator that may be singular. For tap
+indices at most D, it acquires at most 2n lines over a subfield of degree
+at most 2D covering every capped tag solution. Exact original SVP, or CVP
+in a specified class not containing zero, gives an original cap word when
+a retained tag solution exists. This is SEARCH, not a complete tag-solution
+list: the shorter returned word need not satisfy the tag. The complete
+odd-moment decoder uses joint inversion instead of this optimization.
+
 The [finite multiplier-grid transfer](FINITE_MULTIPLIER_GRID_TRANSFER.md)
 extracts additional certified equations without a short-point sampler.
 For an arbitrary projective module and a written conjugate-polynomial bank

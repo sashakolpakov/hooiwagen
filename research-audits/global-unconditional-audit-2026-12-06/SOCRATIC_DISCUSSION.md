@@ -1,5 +1,58 @@
 # Socratic audit record, 6 December 2026
 
+## 8 December: any odd-tap equation and the precise price of readout
+
+**Root:** Can we remove the extra rank or finite-coordinate test after a
+certified equation has been acquired?
+
+**Peer:** Yes, with an explicit cap loss. For l>=2 taps use l-1 atoms.
+An equation certified through (l-1)B, under the root-grid degree condition,
+has a scaled moment-hypersurface factor for every nonzero B-word. We acquire the
+base equation from its first weighted kernel and the finitely many possible
+normalized divisors of the supplied equation.
+
+**Root and results auditor:** Odd parity makes the scale information
+complete. The tangent determinant has one odd doubled exponent and distinct
+even singleton exponents, forcing full Newton affine rank. All coefficient
+ratios together have no character kernel. Rational joint inversion recovers
+each original scale up to roots of unity, even when individual operators
+are singular.
+
+**Proof auditor:** Finite factor parameters are different from a finite
+physical word variety. Their acquisition pays for O(N) variables, where N
+is the FULL coefficient dictionary. We charge every raw divisor, joint-field
+test and failed arithmetic branch. Only verified scaled irreducible factors
+obey the smaller linear-in-degree count. This is COMPLETE original-ball
+listing with no small-field SVP. Its cost is QP for N=polylog(n), not merely
+log N=polylog(n), under the stated degree bound.
+
+**Results auditor:** The folded prior already supplies arbitrary-equation
+readout on short consecutive Frobenius windows. The new theorem handles
+arbitrary positive odd taps, binary caps and a measured full dictionary.
+Its exact unary listing cap is H/max(1,l-1), including the separate one-tap rule.
+It does not claim new portfolio coverage solely from differing hypotheses.
+
+**Root:** That loss is now the quantitative obstacle in this direct
+composition. The full Witt bank may use about D/2 taps while its certified
+radius grows only as D^(1/4)(log D)^2. We need smaller acquired active arity,
+stronger actual-input radii or another operation. The easy coefficient
+lattice's finite grid also bounds an unqualified uniform supplier-plus-loss
+guarantee by C<l/(l-1)<=2 for l>=2 under D<2n-2(l-1). This does not
+exclude portfolios, input-specific improvements or high-minimum branches.
+
+**Peer:** A separate singular-tag theorem remains useful for one supplied
+binomial. It acquires small-field lines covering its capped solutions, then
+original SVP or nonzero-class CVP finds a word. That shorter word need not
+obey the tag. This SEARCH contract is distinct from complete joint-inversion
+listing and is not a dependency of that stronger proof.
+
+**Agreed scope:** The [complete odd-moment decoder](ODD_MOMENT_HYPERSURFACE_READOUT.md)
+and [independent singular-tag cover](SMALL_TAP_BINOMIAL_LINE_COVERS.md)
+are proved processors with their stated costs. No supplier reaching every
+arbitrary minimum is established, and neither unary procedure acquires a
+minimum-bearing line in arbitrary small-rank modules. The global exact-SVP goal remains open;
+no mathematical executable or benchmark was run.
+
 ## 8 December: enough finite multipliers and exact cap transfer
 
 **Root:** Finite determining sets can force an identity. Can we obtain that

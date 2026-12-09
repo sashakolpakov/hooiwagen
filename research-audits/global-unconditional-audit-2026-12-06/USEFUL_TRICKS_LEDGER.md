@@ -1,5 +1,57 @@
 # Useful constructions to preserve across continuations
 
+Use [ANY-equation odd-moment readout](ODD_MOMENT_HYPERSURFACE_READOUT.md)
+on unary ideals with the exact cap loss. A nonzero l-tap equation certified through dB,
+d=l-1>=1, forces the d-atom moment identity for every nonzero B-word when
+D<2n/nextpow2(d). The first nonzero weighted kernel of the explicit atom
+coefficient matrices gives the absolutely irreducible base equation Q.
+No kernel through D certifies no nonzero target. For l=1 use certification
+through B and the root-orbit argument, not a zero inflated cap.
+
+The Newton differences span the hyperplane perpendicular to the odd tap
+weights. In the augmented tangent determinant, one variable has ODD doubled
+exponent a_j+a_k-1; distinct EVEN singleton exponents identify the remaining
+rows. Its coefficients force lambda_j a_k=lambda_k a_j. No unit-modulus
+character vector is proportional to the unequal positive weights. Rational
+group-algebra elimination therefore gives sum r_nu Theta_nu=1. Apply it to
+valuation and logarithm vectors; do not form field powers with rational r_nu.
+
+Acquire normalized factors by F G=P with F of first relation weight w.
+The divisor set is finite. At most 4N+1 real variables, including one
+primitive-field coordinate, suffice for component sampling and joint-field
+membership tests. Raw reducible/false divisors can number up to 2^(N-1).
+Only AFTER full scaled-Q verification are there at most floor(D/w) factors
+and 2n scales per factor. Original-cap guards bound every failed arithmetic
+trial before large powers or exponentials. Complete original checks retain
+all words and ties. A conservative cost is
+(n+D+N+binom(D+l-1,l-1)+2)^O((N+1)^2) poly(original bits).
+Under D<2n/h it is QP for N=polylog(n), with no exponential SVP term.
+
+The folded physical-root prior already handles ANY equation on a short
+consecutive Frobenius window at its stated numerical degree/cap bounds.
+The new theorem prices arbitrary positive odd taps and binary caps; differing
+hypotheses alone do not establish strict portfolio coverage. Its guarantee
+from a relation certified at H is H/max(1,l-1). The full Witt bank's
+worst-case arity consumes its displayed growing radius. On (R,q_0), an
+l-atom punctured grid has energy l and determines every polynomial of
+weight D<2n-2(l-1). Thus an unqualified supplier certified through c*g on
+EVERY unary input must have c<l, giving C<l/(l-1)<=2 for l>=2 under this
+composition. Input-specific caps and separate branches are not excluded.
+Neither new readout acquires a minimum-bearing unary line in an arbitrary
+small-rank module; arbitrary-rank certificate transfer alone does not do so.
+
+Keep [singular-binomial line covers](SMALL_TAP_BINOMIAL_LINE_COVERS.md)
+as an independent search operation. A nonzero exponent operator on odd
+indices at most D cannot vanish at a primitive character of conductor
+greater than 4D. An acquired subfield E of degree at most 2D contains the
+remaining character kernels. Rational elimination gives r Theta=h-1 for
+a generator h of Gal(K/E). Guarded ideal/profile arithmetic reconstructs
+h(x)/x up to 2n phases; exact kernels h(v)=y v give the E-lines. Intersect
+them with the ORIGINAL ideal, then use rank-[E:Q] SVP or nonzero-class CVP,
+at cost 2^O([E:Q]) times polynomial written bits. A shorter returned word
+need not satisfy the tag and must not be rejected for that reason. This
+gives original search, not complete listing or useful-tag acquisition.
+
 Use [finite-grid density to transfer certified caps](FINITE_MULTIPLIER_GRID_TRANSFER.md).
 For d atoms, take the first d columns of a Sylvester matrix of size
 h=2^ceil(log_2 d). Orthogonality gives
