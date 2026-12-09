@@ -5,6 +5,30 @@ promised-family algorithms and new equivalent oracle problems do not count as
 completion. This audit checks that boundary, tests proposed approaches and
 improves a concrete implementation without claiming a general solver.
 
+## Named semilinear cuts and isotropic comparison limits (9 December 2026)
+
+[High-precision semilinear sections](HIGH_PRECISION_SEMILINEAR_MATRIX_SECTIONS.md)
+solve a supplied local matrix cut through an unshifted cap in dyadic degree
+n>=8, for an ordinary lattice in a Q-integral field chart with any positive
+rational metric. Moore
+minors, algebraic norm divisibility and the last-pivot LLL prefix reduce the
+homogeneous solve to at most 4r dimensions. Affine cuts retain the actual
+integer h=1 slice and every original congruence. The deterministic cost is
+2^{O(r)} times a fixed polynomial in original written height; precision is
+paid in bits, without residue enumeration. A matrix capturing an original
+minimum must still be acquired; a previously fractional cut cannot be freely
+reinterpreted in a newly integral chart.
+
+[The isotropic comparison query](ISOTROPIC_COVARIANCE_AND_INTEGRAL_SEMILINEAR_BANKS.md)
+survives every injective integral-map comparison. For an invariant metric, in
+the stated termwise integral semilinear-plus-linear family singular maps cost more
+at this query. A unary stencil with h nonzero integral taps costs at least hB;
+the ordinary multiplier parameter also passes its determinant gate when B>=s0.
+These are exact query statements, not feasibility for all sector or reading
+constraints. Fractional cancellation, dense jointly integral maps, other
+parameter families and proper-sector constraints remain distinct. Existing
+generic sparse-map results are credited as unbundled antecedents only.
+
 ## High-precision matrix readout and common-prime alignment (9 December 2026)
 
 [Fixed-5 matrix readout](HIGH_PRECISION_GALOIS_PRODUCT_MATRIX_READOUT.md)
