@@ -5,6 +5,22 @@ promised-family algorithms and new equivalent oracle problems do not count as
 completion. This audit checks that boundary, tests proposed approaches and
 improves a concrete implementation without claiming a general solver.
 
+[Whole-coset monomial eigenwords](AFFINE_COSET_MONOMIAL_EIGENWORD_COFACTOR.md)
+have an exact original-ideal cofactor bound. On an actual coset C=a+QI,
+with Q integral and a in I, let U=c*chi_A be one nonnegative conjugate
+monomial of total degree m>1 that maps EVERY point of C into I.
+Any nonzero eigenword U(x)=+/-x in C then satisfies
+N((x)/I)<=N(Q)^(m/(m-1)). If Q is purely dyadic, an eigenword requires
+I to be principal; raising the degree or taking products that remain one
+monomial does not remove this restriction. The full coefficient ideal is
+acquired in polynomial time in n, numerical m and original written height.
+A cap-only rule with an eigenword in a dyadic annulus of a nonprincipal I
+needs odd capped-value divisibility of norm at least (2n+1)^(m-1).
+This also applies to sufficient value ideals that certify the rule's integrality.
+The note quantifies that arithmetic requirement without acquiring it.
+Joint sums and mixed coefficients remain outside the argument. No occupied
+coset, minimum-bearing coefficient or uniform minimum algorithm is acquired.
+
 [Robust blind tower recovery](ROBUST_BLIND_BINOMIAL_CURVATURE_RECOVERY.md)
 acquires unknown safe-binomial layers of arbitrary coefficient height from
 the original ideal and metric. Under its fixed guard house and norm bounds,
