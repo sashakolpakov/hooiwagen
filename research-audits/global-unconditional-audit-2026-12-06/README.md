@@ -5,6 +5,26 @@ promised-family algorithms and new equivalent oracle problems do not count as
 completion. This audit checks that boundary, tests proposed approaches and
 improves a concrete implementation without claiming a general solver.
 
+[The radial/quartic module](CANONICAL_UNITARY_RADIAL_QUARTIC_JOINT_MODULE.md)
+acquires every integer-valued coefficient in `P(q)+bW` on a canonical unitary
+ideal of dyadic degree `n>=8`, for positive radial degree and the single tag
+`W=x^3 sigma_(-3)(x)`. The separate binomial energy and inverse-tag-ideal
+module gains exactly one joint generator `(q-rW)/pi^4`, with quotient order 16.
+The same index holds for every `q^k,W`, `k>=1`. For any positive K-Hermitian
+coefficient metric, the declared continuous test on a first semistable term
+with nonzero tag projection requires `B<2^(2/n)`, below the known linear
+minima. Higher tag powers and non-invariant energies are outside this bound.
+
+[Isolated quadratic readout](ISOLATED_QUADRATIC_VALUE_READOUT.md) constructs
+`Q=q+epsilon ell^2` with polynomial bit height on a declared original cap.
+A supplied rational `Q`-value reveals the original energy grade and an
+integer square; balanced-base decoding returns at most one original plus/minus
+pair, with every false proposal checked. This also resolves rational pure-content
+roots in the existing unary supplied-bank reader, while retaining its original
+metric and cap costs. The arithmetic decoder does not pay numerical `1/epsilon`;
+a coefficient search requiring that inverse gap or a tiny strict margin must
+price it separately. Neither result supplies a uniformly passing relation.
+
 The [energy-tag composition](ENERGY_TAG_RESULTANTS_AND_JOINT_DIVISION.md)
 acquires whole-source values for degree-d polynomials in energy q and
 quartic tag W, using O((d+1)^3) downward features. Supplied equations
