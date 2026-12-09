@@ -1,0 +1,58 @@
+# Exact minimization across a low-rank interaction
+
+Alexander Kolpakov
+
+Two finite-state computations can be joined across a dense rational interaction of fixed rank in \(2^{O(\log^2 N)}\operatorname{poly}(\beta)\) bit time when each computation has polynomial size in \(N\) and logarithmic depth. The algorithm recovers the interaction coordinates from the written score, finds all arm responses needed for a minimum and returns the underlying assignments. Its running time is independent of the numerical range of the interaction coordinates. This applies to the marked residue-grid score whenever the two arm computations are available at the stated price. The general marked input still requires a way to find a suitable cut and represent its two arms. [Marked residue-grid score](ALL_RIGHT_HAND_SIDES_PAIRWISE_POLYNOMIAL.md)
+
+## Acquiring the interaction
+
+Consider a rational sum of unary and pairwise tables \(F\) on \(N\) sites with at most \(q\) labels per site. Choose a reference label \(0\) at every site and a cut \(I,J\). Put all terms depending on a single arm into \(E_I,E_J\), retaining a separate constant. The cross matrix has rows \((i,a)\) for \(i\in I,a\ne0\), columns \((j,b)\) for \(j\in J,b\ne0\), and entries
+
+\[
+ K_{ia,jb}=F(e_i(a)+e_j(b))-F(e_i(a))-F(e_j(b))+F(0).
+\]
+
+Here \(e_i(a)\) denotes the configuration using \(a\) only at site \(i\). The reference-label differences cancel the unary terms. Rational elimination gives \(K=UV^{\mathsf T}\) of rank \(k\), including \(k=0\). For an invertible \(k\)-minor \(K_{A,B}\) one can use \(U=K_{:,B}\) and \(V^{\mathsf T}=K_{A,B}^{-1}K_{A,:}\). Give reference labels zero rows. The full objective becomes
+
+\[
+       F(0)+E_I(x)+E_J(y)+p_I(x)^{\mathsf T}p_J(y),\qquad
+       p_I(x)=\sum_i U_{i,x_i},\qquad p_J(y)=\sum_j V_{j,y_j}.
+\]
+
+The table construction, factorization and bit lengths are polynomial in the written size. In particular this step can test a list of cuts and report its actual ranks. It also handles a cut after fixing named sites, by absorbing all their incident terms into unary tables. At each fixed pair of boundary states, the arm assignment domains must form a Cartesian product. The marked scorer already encodes global consistency in its objective. An additional cross-arm constraint would need its own representation.
+
+## Computing all necessary arm responses
+
+For an arm with assignments \(x\), scalar cost \(E(x)\) and additive rational reading \(p(x)\in\mathbb Q^k\), compute a list with a minimizer of \(E(x)+\lambda^{\mathsf T}p(x)\) for every \(\lambda\in\mathbb R^k\). A separate list for each Boolean nonzero flag preserves the homogeneous exclusion. States can also carry prescribed endpoint conditions. The arm computation must count the local cost and the reading contribution of each site exactly once.
+
+Suppose the arm has a finite-state tree computation with \(L\) synchronous levels and \(S\ge2\) explicit transitions and entries in total. At a state it minimizes over valid transitions, each adding the costs of the selected child states and a local contribution. When the local contribution includes the reading price it is affine in \(\lambda\). Keep one witness for identical affine functions, ordered deterministically. Empty states have no candidates.
+
+Start with the entire price space. On any open cell obtained after a level, all state winners so far have fixed affine costs and backpointers. Form the candidate affine costs at the next level. Cut that cell by all pairwise equality hyperplanes between candidates for each state, over all states **together**. There are at most \(S^2\) such hyperplanes. Each new full-dimensional cell has fixed winners for the new states. Repeating through \(L\) levels produces at most \((2S)^{O(kL)}\) cells for \(k\ge1\). For \(k=0\) just run the ordinary finite-state computation. This simultaneous partition is the argument used for linear parametric shortest paths, applied here also to a balanced tree of additive transitions. [Chillara, Gajjar and Raja, Theorems 2 and 11](https://arxiv.org/html/2607.21055v1#S3.SS1)
+
+An exact implementation splits each current cell incrementally. For each proposed side, maximize \(0\le\delta\le1\) subject to all its strict rational inequalities having slack at least \(\delta\). A positive optimum retains that open cell. At any intermediate hyperplane the arrangement has at most \(\sum_{i=0}^k\binom{S^2}{i}\) full-dimensional cells inside the old one. Therefore the same bound times a polynomial covers failed LPs. Each hyperplane compares sums of original rational transition data. For paths or assignment trees each reconstructed witness uses at most polynomially many such data, giving polynomial bit lengths after clearing denominators. The cell inequalities from previous levels are retained verbatim. They do not generate recursively enlarged coefficients. Backpointers concatenate actual assignments. The resulting bit cost is \((2S)^{O(kL)}\operatorname{poly}(S,L,\beta)\), where \(\beta\) includes the data and the written arm representation.
+
+The open cells suffice at ties. Their closures cover every price, and each winning affine form remains minimal on its closure by continuity. A representative from each nonempty final cell therefore supplies a minimizer at every price. The calculation does not need all paths tied at a chosen price.
+
+One input-only arm test uses an order of its sites. Compute, after every prefix, the processed sites that still interact with the suffix. If their maximum count is \(w\), recording their labels gives at most \(2q^w\) states per layer, including the nonzero flag. Charge each unary at introduction and each pair when its second site is introduced. For each consecutive interval and pair of endpoint states, compose two half-intervals by minimizing over the middle state. This gives \(O(1+\log N)\) synchronous levels and \(S=(Nq)^{O(w+1)}\) explicit transitions, including parallel choices and impossible endpoint pairs. The same construction balances any explicitly supplied layered trellis of polynomial size. Thus at fixed \(k,w\), polynomial numerical \(q\), and a polynomial-sized menu of cuts and orders, constructing, testing and searching the successful cuts has strict quasipolynomial cost. More general supplied additive tree computations are charged their actual sizes and depths.
+
+## Joining the arms
+
+Fix compatible flags, and start from a global optimum \(x,y\). With \(y\) fixed, replace \(x\) by a listed best response at price \(p_J(y)\). With that new \(x\) fixed, replace \(y\) by a listed best response at price \(p_I(x)\). Both replacements retain the optimum. Hence searching all pairs of listed records obtains the exact minimum. Take the least result among flag pairs with nonzero disjunction, follow the backpointers and verify the decoded word in the original Gram. Squaring the list bound retains \(2^{O(k\log^2 N)}\operatorname{poly}(\beta)\) when \(S=N^{O(1)}\) and \(L=O(\log N)\). An empty acceptable flag certifies that the arm representation has no such assignment. For a constant number of mutually bilinearly coupled arms, concatenate a given arm's readings for its incident interactions and use the same replacements, one arm at a time. The cost charges the Cartesian product of all the resulting lists.
+
+Only one arm actually needs a response list. For each listed \(x\), minimize the other arm directly with its extra unary prices \(p_I(x)^{\mathsf T}V_{j,b}\). The first replacement proves completeness, and the second minimization supplies an actual witness. This costs one ordinary minimization per left record and acceptable flag. In particular the right arm may be a dense set of simultaneously reorderable Monge tables. Recognize its label orders from the input and use the threshold-variable graph cut with the new unary prices. To require a nonzero right arm, take the best over one pinned nonzero site and label, at most \(N(q-1)\) cuts. This asymmetric version places the depth bound only on the arm whose list is constructed. [Recognition and minimization of permuted submodular functions](https://wwwpub.zih.tu-dresden.de/~ds24/publications/fulltext_persub.pdf)
+
+A finite check used two four-site binary chains with cost \(u\cdot x+\sum_{i=1}^3 h_i x_ix_{i+1}\). In the left chain \(u=(3,-1,4,2)\), \(h=(4,-5,2)\), and the reading rows were \((1,2,-1,1),(0,2,1,-3)\). The right chain used \(u=(2,3,-2,1)\), \(h=(3,-1,4)\), and rows \((2,-1,3,1),(1,-2,2,0)\). Exact elimination of the two price variables for strict exposure retained eleven left and ten right records across the two flags. Exhausting all 255 nonzero joint assignments, joining the lists, and enumerating only the left list against the whole right arm all gave the unique optimum \(-6\) at \(0110,0100\).
+
+The same response list suffices for a single arm with a final cost \(E(x)+g(p(x))\) for a concave \(g\) evaluated exactly at the records. The vertices of \(\operatorname{conv}\{(p(x),E(x))\}+\mathbb R_{\ge0}(0,1)\) are strictly exposed by weights \((\lambda,1)\), so occur in the list. Any other point lies above a convex combination of those vertices. Concavity bounds its objective below by the corresponding average of the vertex objectives. For independent binary sites and a negative semidefinite quadratic correction, this includes the established zonotope algorithm. [Ferrez, Fukuda and Liebling](https://www.cs.mcgill.ca/~fukuda/download/paper/qpzono040429.pdf)
+
+## A scalar correction at several levels
+
+There is also an exact variant for a finite-state binary tree with a scalar reading at every node. A transition takes \(p=a p_L+b p_R+c\), adds the local and child costs, and applies a concave cost \(g(p)\). All affine coefficients can depend on the transition. Assume the values of \(g\) at the reached readings are exact rationals with a priced bit bound. Store the lower polygon vertices of the pairs (reading, cost) for each state. At a fixed transition, scaling the two horizontal coordinates and summing the child polygons is a planar Minkowski sum. Its lower chain has at most the sum of the two input vertex counts, including zero or negative horizontal scales. Adding \(g\) requires testing only those lower vertices, since \(E+g(p)+\lambda p\) has a minimum there for every scalar \(\lambda\). Recompute the lower hull and take its union hull with those from other transitions of the state. Vertices carry witnesses for the contributing children. If there are at most \(t\) transitions per state, at most \(q_0\) initial vertices per state and \(L\) levels, the maximum stored count is at most \(q_0(2t)^L\). Planar hull computation, even by enumerating all pairs of the child vertices, costs a polynomial in that count and the written bit lengths. The transitions and the intermediate cost bit bounds must be included. Rational quadratic corrections on the additive digit readings have polynomial bit bounds.
+
+This form can be tested on a proposed scalar hierarchy. When child ports \(p_L,p_R\) have a sibling term \(\gamma p_Lp_R\) and the written parent reading is \(p=a p_L+b p_R\) with \(ab\ne0\), substitute
+
+\[
+ \gamma p_Lp_R=c p^2-ca^2p_L^2-cb^2p_R^2,\qquad c=\gamma/(2ab).
+\]
+
+Collect coefficients before testing concavity at the internal nodes, and absorb arbitrary leaf terms into their tables. A remaining single bilinear root can instead use the two-arm join. Minimizing the positive square \((\sum_i a_i x_i-T)^2\) on binary labels decides subset sum even though every cross cut has real rank one. This last example concerns general finite pairwise scores. The complexity of the marked homogeneous input remains open.

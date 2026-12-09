@@ -1,0 +1,54 @@
+# Learning modular boundary readings from physical edges
+
+Alexander Kolpakov
+
+Consider the guarded monic compiler's nonzero-height directed graph with \(1\le |s|\le U=\lfloor\sqrt L\rfloor\). The true minimum cycle mean is the signed first grade divided by \(n\). A bank of binary readings partitions these heights. Call the bank exact if some potential affine on each joint cell attains the true mean in the edge LP. Put \(E=\lceil\log_2(2U+1)\rceil\), and let \(D\) be the number of physical integer coordinates in a local record. If an exact bank consists of \(k\) *unknown dyadic residue classes*, a deterministic algorithm learns a sufficient partition, certifies the mean and returns a physical signed winner in
+\[
+               (2+E)^{O(k+1)}\operatorname{poly}_D(n,\beta)
+\]
+bit operations at fixed \(D\). The modulus, residue, potential, and true grade are all unknown. The same method with a search over pairs handles \(k\) unknown prime-power classes in \(2^{O_D((k+1)^2)}(2+E)^{O((k+1)^2)}\operatorname{poly}_D(n,\beta)\), entirely by integer gcds. Here \(\beta\) is the binary input size. For example the dyadic estimate is strict quasipolynomial in the degree times a fixed polynomial in \(\beta\) if \((k+1)\log(2+E)=O(\log^2 n+\log(2+\beta))\). The dependence on \(k\) and the height bits matters when \(\beta\) is large. [Physical LP and tight-cycle recovery](MONIC_BOUNDARY_POTENTIALS.md) · [True mean](MONIC_FREE_PERIOD_MINIMUM.md)
+
+## Extracting the physical conflict
+
+For a partition into \(z\) cells, optimize the inequality \(\eta\le q(y)+p(u)-p(v)\) at all legal records \(y\) with edge \(u\to v\). Write \(p(s)=a_Cs+b_C\) in cell \(C\). The fixed-bank LP and its tight-cycle test recover a signed winner when the bound is exact. Otherwise its optimal dual supplies a probability distribution on at most \(2z+1\) actual records, of expected cost \(\eta\). For its outgoing-minus-incoming histogram \(\Delta(s)\), the intercept and slope constraints give
+\[
+       \sum_{s\in C}\Delta(s)=0,\qquad \sum_{s\in C}s\Delta(s)=0 .
+\]
+For every exact potential \(p_*\), summing its inequalities against this distribution gives \(\sum_s\Delta(s)p_*(s)\ge\mu/n-\eta>0\). Thus at least one actual height has nonzero imbalance. Every singleton cell has zero imbalance.
+
+The sparse distribution can be extracted with the same physical LP separation oracle. At a trial mean just above its known rational optimum, run rational feasibility and retain the separating physical rows. Use a perturbation below the common separation bound on distinct basic objective values of all row subprograms, by Cramer's rule with \(2z+1\) variables and coefficient magnitudes \(O(L+1)\). The same determinant bound gives a coordinate box containing a feasible witness for every feasible row subsystem at this trial. Thus the finite infeasibility transcript remains infeasible there after dropping the bounding box. Its unboxed optimum equals the original optimum. Solve its explicit dual and take a basic solution. Its at most \(2z+1\) support rows and their rational weights have polynomial bit length in \(z,\beta\). This prices failed trials as well as success. [Related acquisition from actual signed discrepancies](ADAPTIVE_GLUE_ORBIT_PRICES.md) · [Earlier affine glue acquisition](LEARNING_AN_AFFINE_GLUE_COSET.md)
+
+## All dyadic precisions at one observed height
+
+Start with the root of the low-bit binary trie modulo \(2^E\). For every height with \(\Delta(s)\ne0\) in an unsuccessful trial, expose its full root-to-leaf path. The resulting leaf partition refines every dyadic class containing any exposed height. A class of precision greater than \(E\) contains at most one allowed integer, which this path already isolates. For \(t\) exposed heights there are at most \(1+tE\) leaves. Each leaf is a single congruence, so physical LP separation between a specified pair of leaves uses just one integer carry per endpoint. Strict physical convexity still permits the tight-record parity test. All leaf pairs and LP operations together cost \(\operatorname{poly}_D(z,n,\beta)\).
+
+Fix an unknown exact bank. An unsuccessful trial must have an imbalance height in one of its classes which the current leaves do not yet resolve. Indeed otherwise every unresolved test is false on the imbalance support. There the exact address would be determined by the current leaf alone. Its affine potential would then pair to zero with \(\Delta\) by the two moment identities. Exposing all imbalance heights therefore resolves at least one further target class. After at most \(k\) failures equality is certified. Each failed trial adds at most \(4z+2\) paths, so the leaf count grows by a factor \(O(1+E)\) per trial. This proves the stated cost without requiring \(k\) in advance. Empty leaves and either sign of a physical height are included. Every singleton-height certificate is a special case.
+
+## Unknown prime powers without integer factorization
+
+A search node stores singleton anchors. Some anchors \(y\) have an assigned second distinct integer \(y'\) and a difference \(d=|y'-y|>1\). Along a successful branch these two points belong to an unknown target class of modulus \(p^a\), with \(p^a\mid d\). For each assigned pair maintain a factorization
+\[
+             d=\prod_i b_i^{l_i}
+\]
+into pairwise coprime bases \(b_i>1\), initially just \(d\). Exponents and bases may be composite. Require each measured divisor \(\gcd(d,s-y)\) to be a product of powers of the same bases. This can be enforced by gcd splitting. For a new divisor, take its part in \(b_i^{l_i}\) by gcd, remove its maximal whole power of \(b_i\), and, if a nonunit part remains, split \(b_i\) by its gcd with that remainder. This is a proper split. Restore pairwise coprimality by gcd splitting unequal noncoprime bases and combining equal bases. Previously represented divisors remain representable. Each proper split increases \(\sum_i l_i\) by at least one, and merging identical bases preserves this sum. It is bounded by \(\log_2 d\), giving a deterministic polynomial bit bound.
+
+For each pair, try all proxy classes \(s=y\bmod b_i^j\) for \(1\le j\le l_i\). There are at most \(\log_2 d\) possibilities. For the actual \(p^a\mid d\), choose \(p\mid b_i\) and \(j=\lceil a/v_p(b_i)\rceil\). On every measured height this proxy agrees exactly with the target. This assertion uses the factorization of its measured gcd in the coprime bases and requires no knowledge of \(p\).
+
+At the node, run the physical LP and its equality test for every simultaneous choice of proxies, including all stored singleton predicates. Return a verified winner on any success. Otherwise take the imbalance supports from every failed trial and refine every assigned pair's bases to represent the corresponding divisors. Repeat the batch if some basis changed. Since the sum of all exponents increases in a changed batch, at most \(1+\sum_{\rm pairs}\log_2 d\) batches are needed. At stabilization the theoretically correct proxies agree with each assigned target on the imbalance support of their own failed LP.
+
+Branch over all heights \(x\) in the union of the stabilized imbalance supports. Either add \(x\) as a singleton anchor, or take an existing unpaired anchor \(y\) and make \(x\) its assigned second point. Discard \(d\le1\) for the latter option. To prove progress, match the anchors on one branch to distinct target classes. At stabilization the exact target potential cannot pair positively with the correct trial's histogram unless some target still lacking a pair contains an imbalance point \(x\). Otherwise all such target predicates are false on this support, the other targets agree there with their proxies, and cellwise affine moments give zero. As every stored singleton has zero imbalance, \(x\) differs from all these anchors. If that target already had a first anchor, assign its second point. If it had none, add \(x\) as its first. This gives a branch reaching success within \(2k\) moves and at most \(k\) first anchors. A target meeting the entire range in a single point is resolved at its first anchor.
+
+For a trial budget \(k\), enforce both limits and exhaust unsuccessful branches. Singleton predicates can use modulus \(2^E\). A proxy or its complement is a single cyclic interval, so a bank of at most \(2k\) predicates uses the original fixed-bank LP with \(D+O(k)\) physical and carry coordinates. Each batch has at most \((1+E)^k\) proxy tuples and each trial supplies \(2^{O(k)}\) endpoints, giving at most \((k+1)2^{O(k)}(1+E)^k\) children per node. These estimates and the gcd bound give the announced running time. Doubling the budget recovers the same form of bound if \(k\) was unknown.
+
+An unknown class modulo a composite \(d\le2U\) is the intersection of its prime-power classes. Refinement preserves a feasible potential, so the same acquisition bound applies with \(k\) equal to the total number of distinct prime-power factors across the target moduli, counted separately for each class. A larger modulus contributes at most one singleton. The algorithm never needs those factorizations. The positive result also covers an interval-valued reading when it or its complement is a union of sufficiently few such residue classes in the height domain. An arbitrary modular interval can require many classes. No uniform bound on the number of tests for the physical first minimum is known.
+
+## Cost on the binomial winning sweep
+
+For the unary family \(S=2^n,\ m=S^n+1\), the \(n\) distinct winning heights \(1,S,\ldots,S^{n-1}\) lie on a strictly concave interpolation of any exact potential. Each affine piece meets at most two of them. Any \(k\) dyadic residue classes are laminar and give at most \(k+1\) nonempty joint addresses. Thus exactness requires \(k\ge\lceil n/2\rceil-1\). The same address count holds for classes at any one fixed prime. [Winning-sweep interpolation](MONIC_BOUNDARY_POTENTIALS.md#how-many-addresses-can-meet-a-winning-sweep)
+
+For dyadic classes a stronger quantitative estimate follows from the [centered return-path inequality (4)](MONIC_MODULAR_INTERVAL_POTENTIAL_GAP.md#a-progression-where-the-tests-change-slowly). On \(1,S,\ldots,S^{n/2}\), a class \(a\bmod 2^e\) with \(a=0\bmod 2^e\) cuts out a suffix. A nonzero residue can hit only the position \(j\) with \(nj=v_2(a)<e\). There are at most \(2k+1\) consecutive runs of constant joint address. A run of \(\ell\ge\lceil(1+n/2)/(2k+1)\rceil\) heights has its cheapest end edge bounded by \(\alpha S^n\). Wherever \(\ell\ge2\), the same return inequality and \(\eta_*\ge\alpha S^{2n-2}/n\) yield
+\[
+ \frac{\eta}{\eta_*}
+ \ \le\ nS^{2-n}+\frac{n^2}{2}(1+S^{-n})^2 S^{4-\ell}.
+\]
+Hence at \(k=o(n)\) the best such LP achieves at most \(2^{-\Omega(n^2/(k+1))}\) times the true mean. The binomial source has an explicit shortest word. This is a limitation of the acquired certificate family on that input.

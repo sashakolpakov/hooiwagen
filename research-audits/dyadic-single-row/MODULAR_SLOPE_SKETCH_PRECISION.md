@@ -1,0 +1,24 @@
+# Exact precision of a dyadic modular slope sketch
+
+Let \(R=\mathbb Z_2[\zeta]\), where \(\zeta\) has order \(2n\) for a power of two \(n\ge2\). Normalize the valuation by \(v(1-\zeta)=1\), so \(v(2)=n\). Use the coefficient graph \(y=Hx\bmod 2^tR\). A modular projection \(\ell:R/2^tR\to A\) is an additive surjection. It retains an exact projected slope when there is an additive endomorphism \(C\) of \(A\) satisfying \(\ell(Hx)=C\ell(x)\) for every \(x\). The projected graph on the two copies of \(A\) then consists of the pairs \((a,Ca)\). All data of the integer ring at this modulus agree with this local formulation.
+
+**Precision and group size.** Suppose \(H=3+2\eta\) with \(v(\eta)=1\), as happens for every \(H=1+2\zeta\bmod4R\). If \(A\) has exponent \(2^b\), \(b\ge2\), and requires \(k<n\) abelian generators, then
+\[
+             k\ge b-1,\qquad |A|\ge 2^{\,1+b(b-1)/2}.
+\]
+For every such \(H\) and every \(2\le b\le\min(t,n)\), both bounds are attained simultaneously. The projections and their exact transitions can be constructed in polynomial bit time.
+
+Choose \(k\) generators of \(A\) and lift the action of \(C\) on them to a \(k\)-square matrix over \(\mathbb Z_2\). Its monic characteristic polynomial \(f\) annihilates \(C\), so \(f(H)R\subseteq\ker\ell\), taking the kernel in \(R\). In \(f(3+2\eta)=\sum_{j=0}^k a_j\eta^j\), the leading coefficient is \(2^k\). The nonzero terms have valuations in distinct classes \(j\bmod n\), so there is no cancellation at the least valuation. Consequently \(v(f(H))\le nk+k<n(k+1)\) and \(2^{k+1}R\subseteq\ker\ell\). Apply the same argument to \(2^j\ell\), for which the number \(r_j\) of required generators is at most \(k\). For \(0\le j<b\) it gives \(r_j\ge\max\{1,b-j-1\}\). Summing yields the group-size bound because \(2^{r_j}=|2^j A/2^{j+1}A|\). If the sketch must also retain the rotation \(\zeta\), the same characteristic-polynomial argument at \(\zeta=1+(\zeta-1)\) gives \(v(f(\zeta))\le k<n\), and hence \(2R\subseteq\ker\ell\).
+
+For attainment, write \(x=\sum_{i=0}^{n-1}x_i\eta^i\). These powers form an integral local basis: in the uniformizer basis modulo 2 their columns have successive distinct initial orders \(0,\ldots,n-1\). Write \(\eta^n=-\sum_i c_i\eta^i\). Reduction modulo 2 gives \(2\mid c_i\) for every \(i\). Store precisely
+\[
+       x_0\bmod 2^b,\qquad
+       x_{n-j}\bmod 2^{b-j-1}\quad(1\le j\le b-2).
+\]
+These independent entries have the claimed rank and size. Multiplication by \(H\) sends \(x_0\) to \(3x_0-2c_0 x_{n-1}\), determined since \(2c_0\) is divisible by four. It sends \(x_{n-j}\) to \(3x_{n-j}+2x_{n-j-1}-2c_{n-j}x_{n-1}\), determined at every retained precision including the final single bit. One may choose any integral lift of \(H\) in its congruence class, compute the powers and change coefficient basis by linear algebra modulo \(2^t\); the determinant is odd.
+
+**All such projections can agree across a minimum decision.** Fix \(1\le k<n\), choose \(d>8\) odd congruent to \(1\bmod 2^{k+1}\), and take dyadic \(Q>10(d^2+5)\). Set \(H_0=1+2\zeta\) and \(H_1=d^{-1}H_0\bmod QR\). Both satisfy the uniformizer condition. Every projected-slope sketch on at most \(k\) generators for either slope factors through \(R/2^{k+1}R\). Thus the set of admissible projections and every resulting exact projected graph are identical for both inputs, including the answers to adaptively chosen queries of this type. The word \((1,H_0)\) has squared length six. On the other graph any pair through six satisfies \(dy=H_0x\) integrally: the difference is divisible by \(Q\) and has Euclidean length at most \((d+3)\sqrt6<Q\). Thus \(d\|y\|\le3\sqrt6<d\), forcing \(y=x=0\).
+
+At \(n=4,Q=16,H_0=1+2\zeta\), exhausting the \(65{,}536\) inputs gives exactly \(4,16,128\) states with well-defined transitions for \(b=2,3,4\). At \((n,k,Q,d)=(4,2,1024,9)\) and \((4,3,4096,17)\), direct coefficient enumeration finds eight nonzero words through six on \(H_0\) and none on \(H_1\).
+
+This bounds information obtained from the indicated exact projected congruences. A procedure retaining the full written \(H\) can still use it to distinguish the lifts. Two unrelated projections, for example \(\ell_x=\ell_y\circ H\), can also give a valid relation between different input and output readings; that equality by itself does not price any physical word. At an auxiliary odd modulus coprime to \(Q\), the full graph maps onto both coefficient tracks independently by CRT. Short-shell information at such a place requires additional arithmetic or geometric constraints. A different method recovers the actual rational line on sufficiently deep graph compilations from the full \(H/Q\); optimizing on that line retains the original rank-one ideal and its Hermitian objective. [Rational line reconstruction and the exact remaining ideal](../../DYADIC_GRAPH_RATIONAL_LINE.md)
