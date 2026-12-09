@@ -5,6 +5,34 @@ promised-family algorithms and new equivalent oracle problems do not count as
 completion. This audit checks that boundary, tests proposed approaches and
 improves a concrete implementation without claiming a general solver.
 
+## Calibrated capture and exact-score sources (9 December 2026)
+
+The [explicit growing tower](GROWING_TOWER_SPHERE_FAILURE_AND_CALIBRATED_CAP_CAPTURE.md)
+has growing minimum/determinant ratio, yet its complete conditioned two-column
+bank {1,W} cannot pass on the full first sphere. A proper cap centered at its
+known public minimum admits a polynomial-degree, native-rank-one passing
+certificate. The [mixed companion](CALIBRATED_MIXED_QUADRATIC_QUARTIC_CAP_CAPTURE.md)
+gives a genuine Q/W numerator with the same priced pass and exact readout.
+Both are calibrated family examples; neither acquires an unknown winning center.
+
+[Energy and coarse-score locks](ENERGY_AND_COARSE_SCORE_AFFINE_SPHERE_LOCK.md)
+process every paid residue state and acquire a rational compatible Gram on the
+resulting affine sphere. On a good isolation draw, one such domain contains
+exactly one original minimum. [Exact score fibers](EXACT_COARSE_SCORE_AFFINE_SOURCE_VALUE_ACQUISITION.md)
+strengthen the arithmetic by acquiring the actual ordinary affine source and
+its complete conditional dual before taking the sphere image. Numerical
+portfolio size, native rank and original-height costs remain charged; a
+singleton reference domain does not supply a passing relation.
+
+[Completely split defect primes](SPLIT_PRIME_QUADRATIC_TAG_PRODUCT.md) give a
+product quadratic/tag value image and an exact rectangular integer-valued
+module; the stated sparse-tag extension excludes new local divisions below
+its degree thresholds. [Microscopic cap packing](COARSE_SCORE_MICROSCOPIC_CAP_PACKING.md)
+bounds the probability that the actual coarse-score draw produces a
+minimum-containing cap at its specified tiny angular scale. It does not
+exclude larger caps or the public-center calibrations above. These results
+supply no uniform mixed-bank capture or global SVP theorem.
+
 ## Conditioned spheres, caps and local arithmetic (9 December 2026)
 
 [Conditional sphere geometry](CONDITIONAL_GRADE_SPHERE_GRAM.md) acquires the
