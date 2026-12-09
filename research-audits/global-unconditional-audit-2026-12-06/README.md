@@ -16,13 +16,25 @@ and excludes nonzero targets when D<2n.
 Finite multiplier grids force a scaled moment hypersurface to divide the
 equation for every target word. Odd-exponent parity proves full Newton
 affine rank, making the coefficient-ratio binomials JOINTLY invertible.
-A finite normalized-divisor system acquires their parameters, and guarded
-ideal/profile reconstruction recovers every scale up to root phases.
-No further finite-locus or transporter-rank condition is needed. Acquisition
-uses O(N) real variables for the FULL weighted coefficient dictionary N;
-its cost is QP when N, not merely log N, is polylogarithmic in n. All binary
-cap, original-height, false-parameter and zero-error expected quantum
-arithmetic costs are included. No original SVP or CVP call is used.
+Guarded ideal/profile reconstruction recovers every scale up to root phases;
+no further finite-locus or transporter-rank condition is needed. The original
+Basu implementation acquires normalized divisors using O(N) real variables
+for the FULL weighted coefficient dictionary N, giving QP cost when N is
+polylogarithmic in n.
+
+The [direct-factorization upgrade](FACTORIZATION_ODD_MOMENT_READOUT.md)
+instead acquires the irreducible factors over the original K. Every target's
+scaled hypersurface is already absolutely irreducible. A deterministic monic
+coordinate conversion and Lenstra's exact factorization theorem give complete
+readout in (n+D+2)^O(l) beta^O(1), with an absolute exponent on ORIGINAL bits.
+Thus l=polylog(n) and the same D<2n/h suffice, even when N is larger than
+polylogarithmic; full coefficient expansions are charged. At most deg(P)
+irreducible factors are acquired, and at most floor(D/w) pass the weight and
+support tests before arithmetic reconstruction, where w is the first relation
+weight. All binary-cap, false-factor
+and zero-error expected quantum arithmetic costs are included. No original
+SVP or CVP call is used. This improves readout cost, not the supplier's rank
+or its certified radius.
 
 This gives complete readout of an acquired Witt equation at the reduced cap.
 At worst-case full active arity l about D/2, however, its known H/g of order

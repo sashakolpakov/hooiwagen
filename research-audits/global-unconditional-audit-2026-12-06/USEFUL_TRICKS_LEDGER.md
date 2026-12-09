@@ -16,16 +16,32 @@ character vector is proportional to the unequal positive weights. Rational
 group-algebra elimination therefore gives sum r_nu Theta_nu=1. Apply it to
 valuation and logarithm vectors; do not form field powers with rational r_nu.
 
-Acquire normalized factors by F G=P with F of first relation weight w.
-The divisor set is finite. At most 4N+1 real variables, including one
-primitive-field coordinate, suffice for component sampling and joint-field
-membership tests. Raw reducible/false divisors can number up to 2^(N-1).
-Only AFTER full scaled-Q verification are there at most floor(D/w) factors
-and 2n scales per factor. Original-cap guards bound every failed arithmetic
-trial before large powers or exponentials. Complete original checks retain
-all words and ties. A conservative cost is
+The original Basu implementation acquires normalized factors by F G=P with
+F of first relation weight w. Its finite divisor system uses at most 4N+1
+real variables and can have up to 2^(N-1) raw reducible/false divisors.
+Its conservative cost is
 (n+D+N+binom(D+l-1,l-1)+2)^O((N+1)^2) poly(original bits).
-Under D<2n/h it is QP for N=polylog(n), with no exponential SVP term.
+Its N=polylog(n) QP condition belongs to that implementation.
+
+Prefer [direct irreducible factorization](FACTORIZATION_ODD_MOMENT_READOUT.md)
+for this factor family. Every true scaled Q is absolutely irreducible over K,
+so factor P over K and test exact weight w and Q-support. There are at most
+deg(P) raw irreducible factors and floor(D/w) structurally retained factors;
+no reducible-divisor enumeration or extension-field samples are needed.
+To meet Lenstra's monic hypotheses, choose independent bounded integer
+directions avoiding the top homogeneous form's zero set. The resulting
+coordinate transform has every individual degree equal to deg(P) and a
+constant leading coefficient in its first variable. Factor in that chart,
+invert the transform and normalize at the fixed pivot.
+
+Full atom dictionaries and integer kernels cost (D+2)^O(l). Lenstra's explicit
+integer-operation and bit-length bounds give (n+D+2)^O(l) beta^O(1), with a
+fixed ORIGINAL-height exponent. Under D<2n/h, polylogarithmic l suffices for
+QP complete readout even if the full dictionary is quasipolynomial-sized.
+Original-cap guards bound every false arithmetic trial before powers or
+exponentials; joint reconstruction and exact original checks retain all words
+and ties, with at most 2n phases per retained factor. The upstream relation
+supplier's native rank and radius requirements are unchanged.
 
 The folded physical-root prior already handles ANY equation on a short
 consecutive Frobenius window at its stated numerical degree/cap bounds.

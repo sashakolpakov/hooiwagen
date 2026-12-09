@@ -1,5 +1,44 @@
 # Socratic audit record, 6 December 2026
 
+## 9 December: factor irreducible hypersurfaces directly
+
+**Root:** The normalized-divisor system is finite, but it also enumerates
+reducible products we never need. Every actual scale gives an absolutely
+irreducible Q-factor. Can exact factorization over K acquire those directly?
+
+**Results auditor:** Yes. I reread Lenstra's multivariate number-field theorem,
+including its monic hypotheses, integer-operation counts and coefficient-bit
+bounds. It factors over the supplied field K. A deterministic bounded-grid
+choice of independent directions gives a monic coordinate chart with every
+individual degree equal to deg(P); invert that chart after factoring.
+
+**Proof auditor:** The full atom relation is also affordable at this price.
+Expand the weighted X dictionaries and ordinary atom dictionaries, then find
+the first nonzero rational kernel. Their sizes are bounded by (D+1)^l and
+(D+1)^(l-1), and the entries have O(D log(l+1)) bits. No implicit-equation or
+generic-coordinate oracle is being assumed.
+
+**Peer:** Retain irreducible factors of the correct weight and exact Q-support,
+then normalize at the fixed pivot. There are at most deg(P) raw factors and
+floor(D/w) retained factors, even before the full scale check. The published
+joint inverse and guarded ideal/profile reconstruction recover all original
+words, with every false factor and arithmetic failure charged.
+
+**Root and results auditor:** The resulting complete-listing cost is
+(n+D+2)^O(l) beta^O(1), with an absolute exponent on ORIGINAL input bits.
+For l=polylog(n) and the same D<2n/h, this is QP even when the full dictionary
+is larger than polylogarithmic. The earlier N=polylog(n) restriction was the
+cost of its O(N)-variable Basu implementation, not a restriction of the
+underlying hypersurface argument. We still charge full polynomial expansions.
+
+**Agreed scope:** The [factorization upgrade](FACTORIZATION_ODD_MOMENT_READOUT.md)
+preserves the original complete-listing and binary-cap contract. It leaves
+the H/max(1,l-1) cap loss, relation supplier's native-rank cost, arbitrary
+minimum-to-determinant coverage and higher-rank minimum-bearing-line problem
+unchanged. The old method remains documented as an alternative. All four
+working-copy reviews passed; no mathematical executable or practical
+benchmark supports or is claimed for this result.
+
 ## 8 December: any odd-tap equation and the precise price of readout
 
 **Root:** Can we remove the extra rank or finite-coordinate test after a

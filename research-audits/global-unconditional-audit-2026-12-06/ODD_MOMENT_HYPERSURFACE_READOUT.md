@@ -2,6 +2,8 @@
 
 Analytical research note, 2026-12-08. The working proof and final repository copy received four full saved-copy reviews from root, proof auditor, Socratic peer and results auditor: all PASS. Mathematics and citations are frozen. The result gives complete listing from a supplied certified equation, with its cap loss and written-dictionary cost explicit; it does not supply that equation or establish global radius coverage. No mathematical programs or experiments were run.
 
+Cost upgrade, 9 December 2026: [direct number-field factorization](FACTORIZATION_ODD_MOMENT_READOUT.md) replaces the normalized-divisor acquisition below by irreducible factorization over K, giving (n+D+2)^{O(l)} beta^{O(1)} with an absolute exponent on ORIGINAL bit length. Under the same certificate and degree hypotheses, l=polylog(n) suffices for quasipolynomial readout even when the full dictionary is larger than polylogarithmic. Sections 1--7 below preserve the original Basu implementation and its valid, more conservative cost; their N=polylog(n) requirement is specific to that implementation. The complete-listing contract, H/max(1,l-1) cap loss, and missing relation/radius and higher-rank line acquisition are unchanged.
+
 ## 1. Statement and written parameters
 
 Let n>=2 be dyadic, K=Q(zeta_(2n)), R=O_K, and let I be any nonzero fractional R-ideal with positive invariant rational metric q(x)=av_K(alpha x bar(x)). Supply a rational B>=0 and distinct positive odd taps
