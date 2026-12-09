@@ -5,6 +5,21 @@ promised-family algorithms and new equivalent oracle problems do not count as
 completion. This audit checks that boundary, tests proposed approaches and
 improves a concrete implementation without claiming a general solver.
 
+The [energy-tag composition](ENERGY_TAG_RESULTANTS_AND_JOINT_DIVISION.md)
+acquires whole-source values for degree-d polynomials in energy q and
+quartic tag W, using O((d+1)^3) downward features. Supplied equations
+then use the resultant decoder with Z=q.
+Rationality and the exact additive grade step filter residual energy
+values; their physical fibres remain unresolved. Scalar-energy modules
+are invariant under exact local isometry: an explicit binary pair has
+identical such modules but different minima, one and two.
+A positive joint example retains physical compatibility: on Z^4 with
+q=sum x_i^2 and X=x_0, (1/2)binom(q-X^2,7) is integer-valued on every
+original word and has absolute value at most1/2 on the continuous ball
+q<=7. It therefore vanishes on that original integer ball, although it
+is not integer-valued at every independent pair (q,X) in Z^2.
+This fixed-dimensional certificate gives no uniform supplier, Gram adequacy or minimum guarantee.
+
 The [quadratic/readings interface](QUADRATIC_AND_READING_VALUE_MODULES.md)
 acquires the exact ordinary Z-module of values on an unrestricted affine
 lattice for a downward polynomial bank in ONE dense positive rational quadratic Q
