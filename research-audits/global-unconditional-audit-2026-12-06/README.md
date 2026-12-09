@@ -5,6 +5,37 @@ promised-family algorithms and new equivalent oracle problems do not count as
 completion. This audit checks that boundary, tests proposed approaches and
 improves a concrete implementation without claiming a general solver.
 
+## High-precision matrix readout and common-prime alignment (9 December 2026)
+
+[Fixed-5 matrix readout](HIGH_PRECISION_GALOIS_PRODUCT_MATRIX_READOUT.md)
+recovers an original minimum from a supplied sufficiently precise local product
+matrix that represents one, allowing the stated fixed-ring unit scale. In dyadic
+degree n>=8 it handles arbitrary projective modules with positive rational
+invariant metrics. An input-only unshifted cap, rational tensor-Gram bounds and
+ordinary LLL reduce at most eight branches to original sections of dimension at most
+four. The reader is deterministic classical polynomial in the original written
+input; no principal generator, tensor-slope theorem or filtration is required.
+The matrix supplier and minimum-bearing coverage remain open.
+
+[Local energy shells](LOCAL_ENERGY_SHELL_AND_GALOIS_PRODUCT_PRECISION.md) on
+canonical unitary inputs realize every unit first component at every exact
+local energy. An exact finite-precision product-image test and inverse include folded ranks
+divisible by the residue characteristic. These operations filter impossible
+values but do not select a short global word. Whole-local-shell interpolation
+gives the stated final-coefficient restriction; actual capped density is not
+inferred. Small-field coset completion keeps its decoding threshold and all
+root, failure and numerical-prime costs.
+
+[Cross-prime readings](CROSS_PRIME_INTEGER_READINGS_AND_FOLDED_ALIGNMENT.md)
+pull verified split-prime presentations back to their actual original integer
+rows. Aligning the same nonzero kernels by CRT forces the explicit dual norm
+and full-ball scalar-degree costs. At a common small auxiliary prime, unary
+folds instead align exactly by known nonzero factors. Transported regions then
+repeat one test; nontransported regions can differ, but their cost and ability
+to hit a minimum-bearing value still need proof. All constructions retain a
+fixed original-height exponent. No phase-distribution, useful-label or cap
+coverage claim is added.
+
 ## Iterated odd pairings and homogeneous origin lists (9 December 2026)
 
 [Iterated odd Galois pairing](ITERATED_ODD_GALOIS_PAIRING_ORIGIN_LIST_SCOPE.md)
