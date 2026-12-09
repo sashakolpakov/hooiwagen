@@ -5,6 +5,35 @@ promised-family algorithms and new equivalent oracle problems do not count as
 completion. This audit checks that boundary, tests proposed approaches and
 improves a concrete implementation without claiming a general solver.
 
+## Quartic tube readout and whole-source arithmetic limits (9 December 2026)
+
+[Quartic-value tubes](QUARTIC_TAG_TUBES_WITH_DIRECT_READOUT.md) give a reader on
+every unary weighted ideal for a supplied, fully charged bank of low-dimensional
+affine spaces. The input-only minimum cap gives a polynomial normalized tag
+radius; a rational mesh, determinant-radius lists and the exact quartic inverse
+recover a minimum whenever one of its tags lies in a tried tube. No separate
+norm-allocation success assumption is needed. Direction acquisition and
+minimum-tag coverage remain open, and all ties require all minimum tags covered.
+
+[Canonical profile scope](CANONICAL_UNITARY_PROFILE_TUBE_SELECTION_SCOPE.md)
+proves that any fixed polynomial bank in the entire norm profile has the same
+whole-source ordinary value module on every canonical unitary ideal and on R.
+A class-independent quasipolynomial bank of O(log n)-dimensional tubes
+of fixed width rho<1 in the canonical metric covers only a vanishing fraction
+of these classes. The full-ball Newton simplex also excludes profile-only
+strict norm certificates of physical degree T through a cap B>=T^2. These
+conclusions leave class-sensitive selection, actual capped modules and
+original-word mixed banks open.
+
+[Mixed pole modules and energy images](MIXED_POLE_MODULE_AND_ENERGY_IMAGE.md)
+compare low-degree signed-code/quartic banks on a supplied split-prime affine
+pole with their whole-source modules on R. Raw energy banks satisfy the stated
+degree bounds; after exact-energy substitution, arbitrary energy degree still
+leaves a necessary coefficient restriction at the defect prime. This is not a
+global image-module equality. The oriented-ball simplex and separated-supremum
+sphere transfer keep proper cuts and joint pointwise sphere norms distinct.
+None of these results acquires an occupied cut or a uniformly passing relation.
+
 ## Sharp integer-bank search on supplied proper cuts (9 December 2026)
 
 [Semialgebraic cut acquisition](SEMIALGEBRAIC_CUT_INTEGER_BANK_ACQUISITION.md)
