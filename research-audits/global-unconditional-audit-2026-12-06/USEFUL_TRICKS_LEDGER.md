@@ -1,5 +1,31 @@
 # Useful constructions to preserve across continuations
 
+Keep [field-valued PSD relations over their base field](FIELD_VALUED_PSD_FACE_CLOSURE.md).
+For K=Q(zeta_(2n)), F=K^+, and t Hermitian relations on K^M, the equations
+must be Tr(C_j X)=0 IN F; their averaged rational traces are insufficient.
+At each real place, exact PSD-stress sampling uses t coefficient variables
+and ONE primitive-element variable. Expand the real sample in a relative
+F-basis, descend the common kernel to K, then discard the sample field.
+Each successful restriction loses a dimension of the F-relation span.
+At most t steps cost (n(M+1))^O((t+2)^3) poly(original bits).
+
+Acquire a stopping witness too. At a terminal place of support dimension d>0,
+the trace-one log-determinant maximizer has inverse dI+sum lambda_j D_j.
+Search for Y=I+sum y_j D_j>0 with Tr(D_j adj(Y))=0, using the same small
+variable count; Y^(-1)/d is a local feasible PD moment. Its positivity
+margin follows from an upper bound on ||Y||. Expand these moments in a
+fixed F-basis of the exact constraint annihilator and round their
+coefficients simultaneously using the trace-dual field basis. This gives
+a totally PD K-moment on the terminal support with exact field equations,
+within the same bound and without composing sample fields. The witness
+certifies exhaustion of PSD cuts for that bank, not existence of a word.
+
+For dyadic n>=4, C=diag(1,sqrt(2),0) has terminal support Ke_3:
+one positive place kills the first two coordinates. No nonzero F-multiple
+of C is totally PSD, so requiring one stress positive at every place
+would miss this reduction. Literal scalar expansion has n/2 independent
+relations; keeping field values retains the small parameter t=1.
+
 Use the [original class filter and quartic image](QUARTIC_PRIMITIVE_IMAGE_READOUT.md)
 before requiring a tensor decoder to preserve a requested residue.
 For a requested NONZERO class a, L_a={x:[x] in {0,a}} is an acquired

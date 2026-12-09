@@ -5,6 +5,22 @@ promised-family algorithms and new equivalent oracle problems do not count as
 completion. This audit checks that boundary, tests proposed approaches and
 improves a concrete implementation without claiming a general solver.
 
+The [field-valued PSD closure](FIELD_VALUED_PSD_FACE_CLOSURE.md) keeps a
+small bank over the real cyclotomic subfield instead of expanding every
+field equation into n/2 scalar equations. For t certified FIELD-VALUED
+Hermitian relations on M field coordinates, it acquires the smallest
+K-subspace supporting all totally PSD K-rational feasible moments in
+(n(M+1))^O((t+2)^3) times a fixed polynomial in the original bit length.
+A stress may be positive at just one real place. Relative coefficient
+descent returns to K after each step, and each step lowers the relation
+dimension, so there are at most t reductions and no accumulated field tower.
+For nonzero terminal support it also acquires an exact feasible moment
+positive definite there: a small-variable inverse-matrix system gives local
+moments, and trace-dual-basis rounding joins them over K. The resulting
+certificate proves that no further PSD reduction follows from this bank.
+This is a complete processor, including its stopping witness; it does not
+acquire the useful initial relations or an original integral word.
+
 The [quartic primitive-class decoder](QUARTIC_PRIMITIVE_IMAGE_READOUT.md)
 extends the existing quartic Hermitian minimum theorem to arbitrary
 projective marked inputs. First acquire the original submodule whose

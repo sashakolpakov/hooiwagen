@@ -1,5 +1,79 @@
 # Socratic audit record, 6 December 2026
 
+## 8 December: field-valued reduction and an acquired stopping certificate
+
+**Root:** A tensor bank over K has small field rank. Expanding every
+field-valued equation into rational scalar equations can destroy the
+small-relation parameter of our new complete PSD processor. Can the
+reduction itself stay over K?
+
+**Proof auditor:** Yes, if the relations vanish IN F=K^+, rather than
+only after rational trace. At one chosen real embedding, encode F by
+one isolated primitive-element variable and search for a trace-one PSD
+stress. This adds one variable, not n/2 variables per relation.
+
+**Socratic peer:** The real sample field contains the selected F, and
+its intersection with K=F(i) is F. A relative F-basis therefore remains
+independent over K. Expanding the stress in this basis descends its
+kernel exactly to K. Every totally PSD K-rational feasible moment
+survives, even though the stress is positive at only the chosen place.
+
+**Results auditor:** The conversion is explicit. In a real sample field
+E=Q(theta) containing F=Q(alpha), the products alpha^i theta^j form a
+rational basis for 0<=i<[F:Q], 0<=j<[E:F]. One rational matrix inverse
+gives the relative coordinates. Discard E after descent. The restricted
+relation span loses at least one F-dimension, so at most t reductions
+are needed and the primary linear-height bounds compose within
+(n(M+1))^O((t+2)^3) poly(original bits).
+
+**Root:** For nonzero terminal support every real place has a positive-definite
+moment in the relation annihilator. Weak approximation proves a
+totally positive-definite K-moment exists. Can we actually acquire it
+without a semialgebraic search in M^2 variables?
+
+**Socratic peer:** On the local trace-one feasible slice, maximize
+log det(T). Its maximizer is interior and satisfies
+T^(-1)=dI+sum lambda_j D_j, since tracing against T fixes the identity
+coefficient to the support dimension d. Thus search instead for
+Y=I+sum y_j D_j>0 with Tr(D_j adj(Y))=0. This still has only as many
+free variables as relations. Then T=Y^(-1)/d is a feasible local moment.
+
+**Proof auditor:** An upper bound on ||Y|| gives the explicit margin
+lambda_min(T)>=1/(d||Y||). Express each local moment in one F-basis
+of the exact relation annihilator. Approximating its coefficient values
+at all real places and rounding within this margin preserves positivity;
+using the exact F-basis preserves every equation exactly.
+
+**Results auditor:** The trace-dual basis gives an explicit inverse
+embedding map for this rounding. Approximate the contributions from
+the separate local fields and add rational intervals; no compositum is
+formed. The required precision and resulting heights fit the same bound.
+Trace one need not survive rounding, but the acquired totally PD moment
+already certifies that the terminal support cannot be reduced further
+by these PSD equations.
+
+**Root:** For dyadic n>=4, diag(1,sqrt(2),0) makes the place selection
+substantive. A place with sqrt(2)>0 removes the first two coordinates,
+but no nonzero field multiple of this matrix is PSD at every place.
+One field relation suffices, while scalar expansion gives n/2
+independent relations. This is a complete acquired face computation.
+
+**Socratic peer:** It still processes a supplied bank. Universal
+Veronese identities alone have a positive-definite moment because
+genuine powers span the feature space. The earlier direct, real and
+harmonic tensor constructions already price their banks and readout;
+they do not guarantee an original factor in the approximate output.
+The Frobenius binomial inverse is also already priced, including its
+ideal, positive norm and original-word checks. We should retain those
+operations and seek threshold-specific arithmetic relations.
+
+**Agreed status:** The new [field-valued processor and terminal witness](FIELD_VALUED_PSD_FACE_CLOSURE.md)
+complete another acquisition operation within a specified bank. The
+global task still requires an input-derived bank whose certified
+equations force exclusion or a locus with priced original-word readout,
+uniformly across the threshold and tower queries. No mathematical
+program, experiment, build, import or replay was run.
+
 ## 8 December: quartic class filtering and complete small-bank PSD reduction
 
 **Root:** Further averaging changes the Gaussian integral image, but the
