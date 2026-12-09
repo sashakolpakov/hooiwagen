@@ -5,6 +5,33 @@ promised-family algorithms and new equivalent oracle problems do not count as
 completion. This audit checks that boundary, tests proposed approaches and
 improves a concrete implementation without claiming a general solver.
 
+The [coarse-score/fine-code isolation](COARSE_SCORE_FINE_CODE_QUADRATIC_ISOLATION.md)
+acquires an affine quadratic on canonical unitary ideals using the paired
+primal/dual chart. A random score gives an inverse-polynomial relative gap
+between the first nonzero word values with probability at least one half;
+the fine code checks every supplied rational value and returns at most one
+attaining original word in the declared cap, for every draw. The denominator
+has polynomial bit height and remains charged in coefficient arithmetic.
+
+[Quartic cycle contraction](ISOLATED_QUADRATIC_QUARTIC_NORM_CYCLE_MOMENTS.md)
+and its [affine-ball companion](AFFINE_ISOLATED_QUADRATIC_NORM_CYCLE_MOMENTS.md)
+compute exact norm powers for a supplied F(Q,W) on the original q-ball or
+the specified homogeneous/affine Q-ball, in poly(n,D,d,beta) bit cost.
+Center translation and covariance correction retain the actual physical
+degrees. Small ordinary-dimensional mixtures of supplied norm columns have
+the separately priced convex search; coefficients inside Norm(F) do not.
+
+Two scoped limits guide that search. On canonical unitary inputs with
+n>=8 and homogeneous tiny-dyadic encoder s>=4, [separated banks](ISOLATED_QUADRATIC_SEPARATED_QUARTIC_BANK_CEILING.md)
+P(Q)+R(tags) require B<128*2^(-s)*j^2 for the strict continuous test on a
+first semistable term with nonzero radial projection of highest degree j,
+for every compatible coefficient metric. This excludes neither Q/tag cross
+terms nor the affine joint encoder. One characteristic-zero [log-derivative equation](CHARACTERISTIC_LOG_DERIVATIVE_FINITE_COVERAGE.md)
+with t derivative rows covers at most [K:E]t field points: the canonical
+nonzero q<=2 ball requires t>=4n over E=Q(i). Isolated-minimum coverage
+and modular readers have different scopes. A gap between word values is
+not a continuous certificate margin; no uniformly passing relation is acquired.
+
 [The radial/quartic module](CANONICAL_UNITARY_RADIAL_QUARTIC_JOINT_MODULE.md)
 acquires every integer-valued coefficient in `P(q)+bW` on a canonical unitary
 ideal of dyadic degree `n>=8`, for positive radial degree and the single tag
