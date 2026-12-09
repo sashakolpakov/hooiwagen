@@ -1,5 +1,41 @@
 # Useful constructions to preserve across continuations
 
+Use the [original class filter and quartic image](QUARTIC_PRIMITIVE_IMAGE_READOUT.md)
+before requiring a tensor decoder to preserve a requested residue.
+For a requested NONZERO class a, L_a={x:[x] in {0,a}} is an acquired
+projective R-submodule of index
+2^(r-1). Under mu(pi L)>B, every nonzero L_a cap word has class a.
+Its actual quartic average has D^2/8 integer coordinates; HNF on four
+times the averaging map acquires it without an operational quartic
+module basis. Every nonzero PSD image point through B has original
+support dimension at most 508, or 32 in the strong band. Gate that
+rank before exact support SVP on arbitrary proposals. The larger
+constant is a proved uniform bound, not a practical benchmark.
+
+For an exact optimizer, the prior quartic argument gives support at
+most eight. To force a pure optimizer, lift a residue functional taking
+a to one to ell:L->R, put p=q_0(ell), choose integer C with p<=Cq,
+and set b=floor(B), M=Cb+1, q'=2Mq+p, b'=2Mb+Cb. For b>=1 this
+preserves the complete original cap set and its distinct energy-grade
+ordering. On a positive call the FILTERED global minimum becomes odd;
+every exact quartic optimizer is then a word covariance of ordinary
+rank four. This does not make every cap point pure or acquire an optimizer.
+
+Run [complete rational PSD-face closure](ITERATED_RATIONAL_PSD_FACE_CLOSURE.md)
+on a supplied small certified relation span. Every nonzero algebraic
+PSD stress is killed after rational coefficient-kernel descent, so the
+restricted rational relation dimension drops. There are at most t
+rounds for an original t-dimensional span. Primary real-algebraic
+height bounds are LINEAR in the current coefficient bit height; their
+composition gives (N+1)^O((t+1)^3) poly(original bits), with no field
+composita and no growing exponent on the original bit length.
+The output is the minimal rational support of feasible PSD MOMENTS,
+not a solution set for the rational rank-one equations. Certified tensor/norm features
+can use it, followed by their own original-word readout. An all-word
+face in original Gaussian coordinates still contains the n/2-dimensional
+root orbit, so a small original face needs a separately acquired gauge.
+The useful initial relation bank remains a separate acquisition task.
+
 Retain the [Gaussian diagonal information](GAUSSIAN_AFFINE_PSD_CAPTURE.md)
 when acquiring an ordinary tensor quotient. For I=J^(n/2), use
 Q(F)=(F+IFI^t)/2. In a Gaussian basis its exact image is one half of

@@ -5,6 +5,34 @@ promised-family algorithms and new equivalent oracle problems do not count as
 completion. This audit checks that boundary, tests proposed approaches and
 improves a concrete implementation without claiming a general solver.
 
+The [quartic primitive-class decoder](QUARTIC_PRIMITIVE_IMAGE_READOUT.md)
+extends the existing quartic Hermitian minimum theorem to arbitrary
+projective marked inputs. First acquire the original submodule whose
+residues are 0 and the requested NONZERO class a. The original pi-layer promise
+then makes every nonzero cap word in that module a valid answer.
+The exact quartic average is acquired by ordinary HNF and has D^2/8
+integer coordinates, half the Gaussian count. ANY nonzero PSD image
+point through B has original support dimension at most 508 under the
+original promise, or 32 in the stronger 3/2 band. Original support SVP
+therefore gives a bounded decoder for every proposal, with binary caps.
+An exact optimizer needs at most eight dimensions. An acquired integral
+metric change preserves the original cap and its grade ordering while
+making the filtered minimum odd on positive calls; every exact optimizer
+then is a true word covariance and needs only four-dimensional readout.
+These are exact formulation and readout results, not point acquisition.
+
+The [iterated rational PSD closure](ITERATED_RATIONAL_PSD_FACE_CLOSURE.md)
+completes a previously unpriced part of the small-relation-bank processor.
+For t certified Hermitian relations on N Gaussian-rational features,
+each PSD kernel reduction lowers the restricted relation-span dimension.
+At most t rounds acquire the minimal rational face containing all
+rational feasible PSD moments, in (N+1)^O((t+1)^3) times a fixed
+polynomial in the original bit length. Coefficient descent keeps every
+new stage rational; algebraic fields are not accumulated. This prices
+complete iteration for polylogarithmic t, including newly exposed PSD
+relations after restriction. It does not acquire a useful initial bank,
+solve all rational quadratic equations, or supply an integer cap point.
+
 The [Gaussian affine PSD quotient](GAUSSIAN_AFFINE_PSD_CAPTURE.md)
 retains the required diagonal information at the SAME integer dimension
 as the common mixed-channel quotient. With I the original quarter-turn,

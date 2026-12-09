@@ -1,5 +1,81 @@
 # Socratic audit record, 6 December 2026
 
+## 8 December: quartic class filtering and complete small-bank PSD reduction
+
+**Root:** Further averaging changes the Gaussian integral image, but the
+quartic prior already has a separate original-word decoder. Can that
+positive theorem handle arbitrary projective modules and the requested
+primitive class, rather than only its native split-prime formulation?
+
+**Results auditor:** For the requested NONZERO class a, filter the ORIGINAL
+module to L_a, the inverse image of {0,a} in L/pi L. Its index is 2^(r-1), and HNF acquires it without
+listing those cosets. Under the original pi-layer promise, every nonzero
+cap word in L_a has class a. The old quartic support-minimum inequality
+then supplies the right class whenever its support solver finds a word.
+
+**Root:** Its exact image can also be acquired without a quartic basis.
+In an abstract Z[zeta_8]-basis, norm squares span all real diagonal
+entries because 1 and |1+zeta_8|^2-2=sqrt(2) generate them. Polarization
+supplies every off-diagonal entry. Ordinary HNF on four times the
+averaging map therefore gives the entire native Hermitian image.
+
+**Proof auditor:** Under the ORIGINAL promise mu(pi L)>B we have
+mu(L_a)>B/2. Blichfeldt gives gamma_(4k)<k/2 for k>=128; an elementary
+factorial estimate proves that constant without a numerical rank search.
+A PSD point through B has quartic rank at most 127 and ordinary support
+at most 508. In the strong band the bound is 32; at the exact optimum
+the prior gives eight. Rank gates before support SVP price all proposals.
+
+**Root:** We can also acquire the old theorem's odd-minimum premise.
+Lift a residue functional taking a to one to ell:L->R. Its invariant
+integral norm p=q_0(ell) is odd on the requested class. With p<=Cq,
+b=floor(B), M=Cb+1, set q'=2Mq+p and b'=2Mb+Cb.
+
+**Socratic peer:** Those formulas preserve the complete original cap
+set and the order of its integer energy grades. On a positive query
+the filtered global q'-minimum lies in class a and is odd. The quartic
+equality argument then forces every EXACT optimizer to be a true word
+covariance, read in four original dimensions. Arbitrary cap points
+still need the general decoder; no optimizer has been acquired.
+[Quartic image and original-class readout](QUARTIC_PRIMITIVE_IMAGE_READOUT.md)
+
+**Root:** The small-bank positive-relation processor already finds a
+PSD stress and descends its algebraic kernel. Its source explicitly
+leaves repeated facial reduction unpriced. Can that iteration be bounded
+by the number of relations rather than the large feature dimension?
+
+**Proof auditor:** Yes. A nonzero PSD stress becomes zero after restriction
+to its rational kernel. The rational restriction map on the relation
+span therefore loses at least one dimension, even when the stress
+coefficients are algebraic. There are at most t successful rounds.
+
+**Socratic peer:** At each step the algebraic field is discarded after
+coefficient descent. Basu's explicit sample-height bound is linear in
+the current rational input height. Across t rounds it gives
+(N+1)^O((t+1)^3) times a fixed polynomial in the original bit length.
+This avoids an uncharged field tower or an input-bit exponent growing
+with the number of rounds.
+
+**Root:** When the terminal space is nonzero, the semidefinite alternative
+and rational density give a positive-definite rational moment there.
+Thus the output is the canonical smallest rational support of
+ALL feasible rational PSD moments. It need not describe the convex hull
+of rational word solutions, and the terminal moment need not be acquired
+to prove this equality.
+
+**Results auditor:** This genuinely completes the small-written-bank
+iteration. It does not choose a useful initial bank. Also, all-word
+relations in original Gaussian coordinates retain every root rotation
+of a minimum and therefore a Gaussian span of dimension n/2. A small
+face there requires a separately priced gauge; nonlinear norm features
+need their corresponding original-word decoder.
+[Complete iterated rational PSD closure](ITERATED_RATIONAL_PSD_FACE_CLOSURE.md)
+
+**Agreed status:** The quartic image/readout and the full small-bank PSD
+processor are acquired operations. Uniform quasipolynomial acquisition
+of a successful integral point or useful certified relation bank remains
+unproved. No mathematical program, experiment, build or replay was run.
+
 ## 8 December: full averaging keeps parity but loses the integral factor
 
 **Root:** The Gaussian image still has (rn/2)^2 integer coordinates.
