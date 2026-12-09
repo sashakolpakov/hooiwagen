@@ -5,6 +5,26 @@ promised-family algorithms and new equivalent oracle problems do not count as
 completion. This audit checks that boundary, tests proposed approaches and
 improves a concrete implementation without claiming a general solver.
 
+## Exact oriented geometry and one-progression scope (9 December 2026)
+
+[All-orbit ball geometry](AFFINE_ORBIT_BALL_READING_PROJECTION.md) acquires the
+exact image of the real oriented coefficient ball under d written readings,
+using n^{O(d+1)} contact charts with fixed original-height cost. A separately
+acquired recession witness upgrades that image to the exact sphere; pure
+Fourier readings of real rank below n/2 provide an explicit positive case.
+An arbitrary added score can destroy this gate. Exact inner-ball moments and
+the published sharp integer-bank search price a supplied integral bank on this
+reference without a reciprocal-margin loop. Geometry alone supplies neither
+an occupied source branch nor a uniformly passing relation or word reader.
+
+[Rational child progression scope](RATIONAL_CHILD_PROGRESSION_COMPILER_RANK_SCOPE.md)
+tracks the original words through an exact unary compiler. Its nonzero common
+residue scalar and an integer relation give a field-norm bound whenever one
+bounded rational progression captures many affinely independent, house-bounded
+source words. In the stated tall-prime range this limits that captured affine
+rank. It does not acquire the captured span, supply a prime, or exclude a paid
+portfolio meeting one unknown minimum. The unrestricted global goal stays open.
+
 ## Sharp uniform search and affine-value scope (9 December 2026)
 
 [Direct sharp integer-bank search](DIRECT_SHARP_INTEGER_BANK_RELATION_ACQUISITION.md)
