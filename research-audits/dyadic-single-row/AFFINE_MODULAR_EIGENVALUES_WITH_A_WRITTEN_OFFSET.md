@@ -18,7 +18,7 @@ Put \(\chi_0(t)=\det(A-tI)\) in \(E[t]\). Use any original \(E\)-basis, recordin
 \]
 Every solution modulo a first-layer eligible prime has \(p_{i,u}(c_P)=0\) there when its chart is integral. This follows by applying the adjugate identity, including at eigenvalues of \(A\). For fixed nonzero \(b\), at least one \(R_i(b)\ne0\). For this \(i\) all its polynomials are nonzero in characteristic zero, since \(R_i((A-tI)^{-1}b)\) has expansion \(-R_i(b)/t+O(t^{-2})\) at infinity.
 
-For each nonzero polynomial record the rational primes dividing its nonzero leading coefficient after clearing denominators, and the primes of all clearing factors. Factor its monic normalization over \(E\). For each root \(\lambda\) represented in a factor field \(F/E\), use the linear map on augmented coordinates
+For each nonzero polynomial record the rational prime divisors of the absolute field norm of its nonzero leading coefficient after clearing denominators, along with all rational primes below the clearing factors. Factor its monic normalization over \(E\). For each root \(\lambda\) represented in a factor field \(F/E\), use the linear map on augmented coordinates
 \[
        H_\lambda(z,t)=(A-\lambda)z-bt.
 \]
