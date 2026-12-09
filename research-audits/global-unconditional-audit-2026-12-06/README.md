@@ -5,6 +5,42 @@ promised-family algorithms and new equivalent oracle problems do not count as
 completion. This audit checks that boundary, tests proposed approaches and
 improves a concrete implementation without claiming a general solver.
 
+## Classical cap acquisition and retained-energy arithmetic (9 December 2026)
+
+[Ordinary integer coefficient search](CLASSICAL_INTEGER_DESIGN_CALIBRATED_CAP_CAPTURE.md)
+uses an explicit globally integral T/W bank and the rational trace of a
+compatible design metric. On the two calibrated growing-minimum tower caps,
+banks with three and six columns already contain passing integer vectors.
+Exact bounded integer search acquires a numerator deterministically in
+classical polynomial time, without a complete field-coefficient module or
+quantum filtration. Its sufficient margin is an arithmetic mean of embedding
+suprema; the known public center and independently paid minimum-shell reader
+remain part of these examples.
+
+[Retaining energy before restriction](ENERGY_RETAINING_EXACT_SCORE_IMAGE_READOUT.md)
+acquires P(q,ell,W) on the actual exact-score source and then takes its q=B
+image. This can strictly enlarge direct ell/W arithmetic. Fine-code content
+roots and a nonzero resultant have paid original-cap readout; every branch,
+image rank and original-height cost remains charged. Enlargement alone does
+not supply a passing margin.
+
+The [scalar closure](SCALAR_PARITY_CLOSURE_ON_EXACT_SCORE_FIBERS.md) is exactly
+Int_D(B+2Z,R) in the specified canonical chart. Its
+[parity-node consequence](SCALAR_PARITY_NODE_RIGIDITY_ON_SCORE_CAPS.md) forces
+exponential degree on the stated inverse-polynomial-height seed score caps,
+even for joint continuous field-norm contraction; W-containing lifts are excluded.
+The [dyadic four-column image](DYADIC_FOUR_COLUMN_ENERGY_IMAGE.md) is exact even
+with higher-degree energy lifts. A [degree-two tag correction](QUADRATIC_QUARTIC_TAG_DIVISION_AND_SCORE_RAY_TEST.md)
+gives an explicit further index and two-tag reader, but its displayed ray and
+powers fail on the stated full score spheres for dyadic n>=65536. Other
+combinations and proper caps are not excluded.
+
+The [complete affine norm family](QUARTIC_AFFINE_NORM_FAMILY_LINEAR_RANK.md)
+has linear rank 2^(n/2), also on a positive one-score sphere or open cap.
+That charges an explicit complete linear bank, not compact implicit or
+nonlinear parameter search. These results do not prove uniform capture on
+arbitrary inputs; the unrestricted global SVP goal remains open.
+
 ## Automatic mixed-relation capture under a separated margin (9 December 2026)
 
 [Compatible design metrics](OPTIMAL_DESIGN_FOR_AUTOMATIC_MIXED_RELATION_CAPTURE.md)
