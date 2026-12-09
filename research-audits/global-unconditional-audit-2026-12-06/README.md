@@ -5,6 +5,19 @@ promised-family algorithms and new equivalent oracle problems do not count as
 completion. This audit checks that boundary, tests proposed approaches and
 improves a concrete implementation without claiming a general solver.
 
+The [quadratic/readings interface](QUADRATIC_AND_READING_VALUE_MODULES.md)
+acquires the exact ordinary Z-module of values on an unrestricted affine
+lattice for a downward polynomial bank in ONE dense positive rational quadratic Q
+and ell additive K-valued readings. It charges all M downward features,
+degree D and source rank s, with zero-error expected quantum cost
+poly(n,s,ell,M,D+1,beta) and an absolute original-height exponent.
+An actual diagonal calibration sublattice supplies a stopping index;
+full local Jordan blocks of size at most two recover the missing source
+residues. Integer module patching retains proper spans and every scale.
+This avoids expanding Q into all physical monomials. It does not compute
+energy-capped values, establish coefficient-Gram adequacy, or guarantee
+an original minimum.
+
 For dyadic n>=4, the [dense-norm readout](DENSE_NORM_AGGREGATE_CONTENT_RESULTANT_READOUT.md)
 includes a complete decoder for the zeros of any supplied nonzero
 mixed polynomial P(W,sigma W), where W=x^3 tau(x), tau(zeta)=zeta^(-3),

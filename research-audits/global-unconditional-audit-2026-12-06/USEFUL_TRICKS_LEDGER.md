@@ -1,5 +1,19 @@
 # Useful constructions to preserve across continuations
 
+For [one dense quadratic and a few readings](QUADRATIC_AND_READING_VALUE_MODULES.md),
+clear scales and charge the downward feature bank of size M and degree D.
+Rational LDL gives an integral full-index diagonal calibration sublattice.
+Inherited Newton/HNF joins acquire its actual value module E; with
+C=(span_Q E) intersect Z^(nM), the index m=[C:E] bounds all missing values.
+At each p dividing m, exact rational Z_(p) elimination gives one- or
+two-dimensional Jordan blocks covering the FULL local source. Grids of
+side 2D+1 and feature joins compute its ordinary Z_p-span modulo
+p^(v_p(m)+1). Retract integrally onto saturated C, then patch inside C.
+Verified factoring of m is charged; no grid has side p. The total bound
+is poly(n,s,ell,M,D+1,beta), with an absolute original-height exponent.
+Restore output scales and maps exactly. This is a whole-source Z-module
+algorithm, not a capped-value, short-witness or geometric-adequacy theorem.
+
 The [aggregate-content processor](DENSE_NORM_AGGREGATE_CONTENT_RESULTANT_READOUT.md)
 starts with actual unary I, q, B, W=x^3 tau(x), tau(zeta)=zeta^(-3),
 sigma generating Gal(K/Q(i)), and an exactly evaluated tag Z in

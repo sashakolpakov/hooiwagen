@@ -1,5 +1,20 @@
 # Socratic audit record, 6 December 2026
 
+## 9 December: one dense quadratic without physical monomial expansion
+
+**Root:** Can exact whole-source values retain the original dense energy
+alongside a few additive readings without adding every quadratic monomial?
+
+**Peer:** Yes. A diagonal calibration sublattice provides an actual-row
+index; exact local Jordan blocks then cover the entire local source.
+Newton joins and integer patching acquire the ordinary Z-value module.
+
+**Results and proof auditors:** Charge M, source rank s and numerical D.
+The [proved interface](QUADRATIC_AND_READING_VALUE_MODULES.md) costs
+zero-error expected quantum poly(n,s,ell,M,D+1,beta), with a fixed
+original-height exponent. It supplies no capped values, Gram-adequacy
+guarantee or original minimum.
+
 ## 9 December: mixed tag readout and the capped-value boundary
 
 **Root:** Can supplied equations involving a dense norm tag be read
