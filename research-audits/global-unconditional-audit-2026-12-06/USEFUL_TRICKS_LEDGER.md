@@ -1,5 +1,68 @@
 # Useful constructions to preserve across continuations
 
+The [aggregate-content processor](DENSE_NORM_AGGREGATE_CONTENT_RESULTANT_READOUT.md)
+starts with actual unary I, q, B, W=x^3 tau(x), tau(zeta)=zeta^(-3),
+sigma generating Gal(K/Q(i)), and an exactly evaluated tag Z in
+E=Fix(sigma). For a nonempty bank of nonzero supplied F_j(Y,Z), write
+F_j=c_j(Z)G_j(Y,Z), with content_Y(G_j)=1, and h=gcd_j c_j.
+Outside h(Z(x))=0 some primitive equation and its sigma-conjugate
+hold with the SAME Z(x). When m=deg_Y G_j and d=deg_Z G_j are positive,
+R_j=Res_Z(G_j(Y,Z),sigma(G_j)(V,Z)) is nonzero, with bidegree at most
+(md,md). Primitivity prevents sigma(G_j)(V,a) from vanishing identically
+in V for any algebraic a; the common-root implication survives special
+leading-degree drops.
+Constant primitive parts exclude their stratum, and Z-independent parts
+use direct K-root factoring and the exact quartic inverse instead.
+
+Each resultant is decoded independently, then all original equations,
+membership, class and cap tests are applied. Factoring h and retaining
+its sigma-fixed roots gives the exact finite residual list. These are
+names of norm fibres, not acquired preimages. No E-root means complete
+readout of the supplied equation system; original-ball coverage is a
+separate premise for a whole-ball or global-minimum conclusion.
+
+The reproduced two-slot decoder transports the tag to
+J=I^3 tau(I), gamma=alpha^3 tau(alpha), g_J=g^4 and U=n^3 B^4.
+A prime ell>max(Delta,8U/g_J) with Frobenius sigma converts a nonzero
+degree-Delta relation into a nonzero residue polynomial of degree at
+most Delta ell. Every residue is completed in its actual coset r+pfrak J.
+On O_K plus (pfrak J)^(-1)S, the shifted degree-one metric with rho=2U
+has determinant/evaluation product at most sqrt(2 exp(1)U/(ell g_J))<1.
+Fixed-rank canonical filtration acquires a linear equation or excludes
+the residue. This supplies the point; uniqueness is not used as an oracle.
+All residue roots, empty calls, exact quartic inversions and error
+amplification are charged. For t equations of bidegree at most D the cost
+is 2^O(log^2(2n)) poly(t,n,D,2+n^3(B/g)^4,beta). At an outward universal
+minimum cap ng<=B<=2ng, the normalized tag cap is at most16n^7.
+
+For n>=8 and a fixed odd prime p congruent to3 or5 modulo8, the
+[ternary minor](TERNARY_FROBENIUS_MINOR_FIXED_PRIME_GAIN.md) uses
+Y_0^p Y_2 and Y_1^(p+1), where Y_j=sigma^j W and sigma(zeta)=zeta^p.
+Coherent actual-ideal normalization permits their divided difference
+by p at every place above p. The acquired global enlargement has index
+p^n. Its factorial gate is lambda(3B)^(4(p+1))<(4(p+1))!. A form with
+both coefficients nonzero reduces to t^p/sigma(t)=b; a monomial excludes
+nonzero physical zeros. Dominant-binomial inversion,
+quartic inversion and original dimension-two SVP/CVP price every branch.
+The one-step overmodule has exactly the baseline first slope in this
+diagonal metric. For complete p-saturation at physical degree D,
+Newton differences give p^v M_p subset M_base, v=v_p(D!), so the
+same-reference divisor-only radius gain is at most p^(2/(p-1)).
+The separate ordinary-LLL gate pays 2^(nP) at written native rank P;
+large P and support enumeration are never hidden in a fixed-rank call.
+
+The [cap/output-rank boundary](CAPPED_VALUE_OUTPUT_RANK_SCOPE.md) includes
+an actual positive exception. If a supplied rational orthogonal frame
+admits an acquired tree with blocks at most b and interface size at most
+2^k, tracked feature slicing and integer filtered joins acquire capped
+value modules at all thresholds in
+2^O((b+k+1)^2)(d+1)^O(b) poly(n,h,beta,L_eval) time. The verified quantum
+factoring used to acquire the tree is charged. This preserves physical
+costs and finite-index changes after span stabilization. A minimum-bearing
+semilinear child need not preserve the full capped value module. No
+uniform affordable tree, adequate equation bank, residual norm solver or
+coverage of all linear-minimum unitary ideals follows from these tools.
+
 In a dyadic cyclotomic field of degree n>=4, the
 [global additive translation interface](ADDITIVE_TRANSLATION_POLYNOMIAL_VALUE_ACQUISITION.md)
 handles any written ordinary affine lattice a+Lambda, including additive

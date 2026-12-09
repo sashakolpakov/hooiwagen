@@ -5,6 +5,47 @@ promised-family algorithms and new equivalent oracle problems do not count as
 completion. This audit checks that boundary, tests proposed approaches and
 improves a concrete implementation without claiming a general solver.
 
+For dyadic n>=4, the [dense-norm readout](DENSE_NORM_AGGREGATE_CONTENT_RESULTANT_READOUT.md)
+includes a complete decoder for the zeros of any supplied nonzero
+mixed polynomial P(W,sigma W), where W=x^3 tau(x), tau(zeta)=zeta^(-3),
+and sigma generates Gal(K/Q(i)). On an actual unary fractional ideal,
+it lists all such nonzero words through B in bounded-error expected
+quantum time 2^O(log^2(2n)) poly(n,deg P,2+n^3(B/g)^4,beta), with a
+fixed original-height exponent. No whole-ball vanishing promise is
+needed for this supplied-zero contract. The necessary two-slot proof is
+reproduced, with explicit credit to the unbundled concurrent manuscript.
+
+For one or more nonzero supplied equations F_j(W,Z)=0 with Z fixed by
+sigma, take their
+contents c_j(Z) in the W-variable and h=gcd_j c_j. Primitive parts yield
+nonzero two-slot resultants; constant and Z-independent cases are handled
+separately. The decoded union contains every solution outside the finite
+list of E-roots of h, where E=Fix(sigma). Those roots name residual norm
+fibres; factoring h does not solve their physical preimages. If h has no
+E-root, readout is complete for the supplied equations. Whole-ball or
+global-minimum conclusions additionally require the stated coverage.
+
+For n>=8 and an odd prime p congruent to3 or5 modulo8, the
+[ternary Frobenius construction](TERNARY_FROBENIUS_MINOR_FIXED_PRIME_GAIN.md)
+acquires an actual index-p^n correction on two columns of three quartic
+taps, at constant native rank and physical degree 4(p+1). Any passing
+equation gives minimum/empty-cap readout on dimension-two lines. The explicit
+one-step correction nevertheless leaves the first slope unchanged in
+its stated diagonal metric. Complete saturation at a fixed odd prime
+has divisor-only radius gain at most p^(2/(p-1)); neither statement
+bounds other metrics or proves an adequate certificate.
+
+The [capped-value scope note](CAPPED_VALUE_OUTPUT_RANK_SCOPE.md) records
+why small output rank does not price cap acquisition: one scalar capped
+module already detects whether B is below the original minimum.
+It also gives a positive composition on input-recognized bounded-width
+physical trees, using tracked slicing and integral feature joins. This
+is an input-class theorem, not a generic complexity lower bound.
+Useful equation acquisition, residual norm fibres and minimum-bearing
+unary-line acquisition in higher rank remain open. In particular these
+operations do not establish coverage of all
+[unitary ideals with linear minimum ratio](../../IDEAL_CLASS_MINIMUM.md).
+
 For a dyadic cyclotomic field of degree n>=4, the
 [additive translation interface](ADDITIVE_TRANSLATION_POLYNOMIAL_VALUE_ACQUISITION.md)
 acquires the exact ordinary integer value module and affine integer hull

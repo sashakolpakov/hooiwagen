@@ -1,5 +1,66 @@
 # Socratic audit record, 6 December 2026
 
+## 9 December: mixed tag readout and the capped-value boundary
+
+**Root:** Can supplied equations involving a dense norm tag be read
+without assuming that each equation is primitive or homogeneous?
+
+**Results auditor:** For a nonempty bank of nonzero F_j(W,Z), with Z
+fixed by sigma, take the
+contents c_j in W and their aggregate gcd h. Outside h(Z)=0, at least
+one primitive part vanishes together with its sigma-conjugate at the
+same Z. Their resultant is nonzero. Its degree is bounded explicitly,
+and special leading-degree drops do not invalidate the zero implication.
+Constants and Z-independent primitive parts have separate direct cases.
+
+**Proof auditor:** The needed readout is for arbitrary mixed equations
+in W and sigma W, not just the published homogeneous factorial gate.
+The new appendix reproduces the two-slot decoder with tracked inputs
+and explicit concurrent external credit. A larger Frobenius prime gives
+a finite residue-root list. In every actual tag coset, a shifted native
+rank-two coefficient module has determinant/evaluation product below one;
+its computed first term supplies a linear equation or excludes the residue.
+The whole procedure
+pays for empty residues and bounded-error amplification. It does not call
+an unpriced affine-CVP or norm-preimage oracle.
+
+**Root:** Does a nonconstant aggregate content stop all readout?
+
+**Results auditor:** No. Decode every resultant branch individually and
+filter by all original equations. Only fibres Z=a at the finite E-root
+list of h remain unresolved. If there are no such roots, the supplied
+system is completely decoded. Whole-ball completeness additionally needs
+equations certified on the whole ball. Factoring the residual polynomial
+does not solve its norm fibres.
+
+**Peer:** The ternary two-column Frobenius correction is also acquired
+on the actual ideal, with index p^n and constant native rank. A passing
+equation has a complete small-field line decoder. But its one-step
+enlargement leaves the first slope unchanged in the displayed diagonal
+metric. Complete saturation at one fixed prime has only the stated
+constant divisor-only radius gain. A genuine arithmetic enlargement is
+therefore not by itself a geometric adequacy theorem.
+
+**Root:** Could a small capped output module bypass equation acquisition?
+
+**Results auditor:** Its zero test already decides the original minimum
+threshold for one scalar quadratic output, or for the rank-one quartic
+tag. An adaptive outside-row routine must price that physical query.
+There is a positive bounded-width class: acquire the membership tree
+from an appropriate input frame, then compose tracked slicing with
+integer feature joins. Ordinary source dimensions, interface sizes and
+actual feature heights remain in the bound. A child known to contain a
+minimum need not preserve every capped polynomial value.
+
+**Agreed scope:** The [ternary construction](TERNARY_FROBENIUS_MINOR_FIXED_PRIME_GAIN.md),
+[aggregate-resultant readout](DENSE_NORM_AGGREGATE_CONTENT_RESULTANT_READOUT.md)
+and [capped-value scope note](CAPPED_VALUE_OUTPUT_RANK_SCOPE.md) preserve
+these different contracts. They do not acquire an adequate equation bank
+or uniformly remove residual norm fibres, and do not establish coverage
+of every growing-minimum unitary ideal. Acquiring a minimum-bearing unary
+line in an arbitrary higher-rank input also remains separate. No global
+exact-SVP completion or mathematical execution is claimed.
+
 ## 9 December: complete arithmetic on affine sources
 
 **Root:** Can a whole affine hash bucket supply its exact polynomial-value
