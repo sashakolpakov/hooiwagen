@@ -5,6 +5,24 @@ promised-family algorithms and new equivalent oracle problems do not count as
 completion. This audit checks that boundary, tests proposed approaches and
 improves a concrete implementation without claiming a general solver.
 
+The [second Frobenius carry](SECOND_FROBENIUS_CARRY_INTERPOLATION.md)
+improves an actual complete-ball algorithm. For EVERY projective marked
+binary module with positive invariant metric, the entire nonzero ball
+through (12/5)s_1 is acquired in quantum quasipolynomial time, where s_1
+is the computed least squared normalized determinant. This raises the
+prior's displayed uniform binary cap from 9/4 to 12/5. Empty calls,
+all original words and ties, and unsuccessful residue branches are covered.
+The new coefficient bank applies the divided Frobenius difference twice
+at three, gaining divisibility inside the SAME monomial box. Its second
+carry contributes mean degree gain 235/5832; a separate homogeneous proof
+preserves projective content and the original line decoder. The existing
+unary 5/2 theorem completes every recovered binary line. The affine version
+also raises the complete norm-one phase range to every fixed
+1<T<sqrt(2)*3^(1099/5832). These are acquired algorithms with fixed exponents
+on original input bits, not supplied-relation contracts. Their constants
+are not practical benchmarks, and they do not bound mu(L)/s_1 on arbitrary
+inputs. The unrestricted quasipolynomial SVP goal remains open.
+
 The [field-valued PSD closure](FIELD_VALUED_PSD_FACE_CLOSURE.md) keeps a
 small bank over the real cyclotomic subfield instead of expanding every
 field equation into n/2 scalar equations. For t certified FIELD-VALUED

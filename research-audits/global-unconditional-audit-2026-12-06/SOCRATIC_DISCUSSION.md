@@ -1,5 +1,70 @@
 # Socratic audit record, 6 December 2026
 
+## 8 December: a stronger tensor bank and the complete binary cap 12/5
+
+**Root:** The Frobenius binomial inverse is already priced. We need
+an improvement to the input-derived equations themselves. Can tensor
+corrections strengthen the existing phase interpolation bank while
+retaining its small field rank and common-word constraints?
+
+**Socratic peer:** Apply the divided Frobenius difference twice.
+For locally integral a at three and X_u=sigma^u(a), F_u=(X_u^3-X_(u+1))/3
+is integral at three, and its conjugate is F_(u+1). Consequently
+G_u=(F_u^3-F_(u+1))/3 is integral too. Its leading term is X_u^9/81,
+whereas three first differences have denominator 27 at that degree.
+
+**Root:** The extra future coordinate must fit in the original box.
+Retain h_u=min(floor(j_u/3),k-j_(u+1)), and replace at most
+g_u=min(floor(h_u/3),k-j_(u+2)-h_(u+1)) triples. The maximum degree
+at coordinate u is then j_u+h_(u-1)+g_(u-2)<=k.
+
+**Proof auditor:** The leading monomial stays X^j and the denominator
+is 3^(sum h_u+sum g_u). Clearing it gives an integral triangular
+matrix with diagonal one, so the new module contains ordinary
+monomials. We do not need to claim that it contains the old carry
+module. Exact local HNF glues this module and retains all indices.
+
+**Socratic peer:** The new mean carry is the integral of
+min(x/9,(1-y)/3,(1-z-y/3)_+) over the unit cube. Integrating in z
+first gives a(1-y/3)-a^2/2. The two y regions contribute 23/729 and
+17/1944, summing to 235/5832.
+
+**Root:** Independent hand integration agrees. Added to the old
+4/27 gain, this gives 1099/5832. The same residue polynomial has the
+same box degrees, so the complete phase decoder and its original-bit
+cost apply at every fixed 1<T<sqrt(2)*3^(1099/5832).
+
+**Root:** Can the correction also give an actual binary-word result?
+Homogenize G_u to multidegree (9,3,1). The unit-Y chart inherits the
+affine proof. On the other chart all coherent Y conjugates are
+divisible by three, and each numerator term has at least four Y
+factors, so the denominator 81 still clears.
+
+**Proof auditor:** The homogeneous basis leaves residual exponent
+k-j_u-h_(u-1)-g_(u-2) on Y_u, which is nonnegative. It keeps degree k
+at every site, the same determinant gain and the full projective
+content ideal. This covers nonfree modules and every local valuation.
+The existing Bombieri and reading-prime arguments therefore still
+acquire every line in the improved scale range.
+
+**Socratic peer:** At chain length 64 the limiting gain is
+G=3^(34501/93312)>3/2. The integer comparisons 2^46>3^29 and
+29*93312-46*58811=742 prove that inequality. Since e>8/3,
+(12/5)^2<6<eG^2, so a fixed finite degree acquires every needed
+complex line at cutoff 12/5.
+
+**Root:** Every nonzero original word through B<=(12/5)s_1 spans
+a listed saturated line S with g(S)>=s_1. Its required cap is below
+(5/2)g(S), so the already acquired unary complete-ball algorithm
+finishes every line. This proves a COMPLETE binary ball at 12/5,
+including all ties and empty inputs, with all failed branches charged.
+
+**Agreed status:** The [second-carry interpolation and binary readout](SECOND_FROBENIUS_CARRY_INTERPOLATION.md)
+provide a stronger acquired bank and complete algorithm, improving the
+prior's displayed binary cap 9/4. They do not establish a uniform bound
+on mu(L)/s_1 for arbitrary inputs. No mathematical program, experiment,
+verifier, build, import or replay was run; constants are not benchmarks.
+
 ## 8 December: field-valued reduction and an acquired stopping certificate
 
 **Root:** A tensor bank over K has small field rank. Expanding every

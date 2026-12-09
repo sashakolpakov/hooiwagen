@@ -1,5 +1,37 @@
 # Useful constructions to preserve across continuations
 
+Iterate the [divided Frobenius difference inside the same tensor box](SECOND_FROBENIUS_CARRY_INTERPOLATION.md).
+For a coherent chain X_u=sigma^u(a), sigma(zeta)=zeta^3, with a locally
+integral at every prime above three, set
+F_u=(X_u^3-X_(u+1))/3 and G_u=(F_u^3-F_(u+1))/3. Both evaluate
+integrally at three. G_u has leading term X_u^9/81. Replacing three
+F_u factors by G_u preserves leading degree nine and gains one factor
+of three in the denominator. Coherence of the conjugate inputs is essential.
+
+In the box 0<=j_u<=k, use h_u=min(floor(j_u/3),k-j_(u+1)) and
+g_u=min(floor(h_u/3),k-j_(u+2)-h_(u+1)). The resulting basis stays
+inside the original box because its coordinate degrees are at most
+j_u+h_(u-1)+g_(u-2)<=k. It contains the ordinary monomial module by
+integral triangularity; containment of the old first-carry module is
+unnecessary. The extra mean is (235/5832)k+O(1), and exact local HNF
+acquires the stronger coefficient bank without increasing its rank.
+
+Homogenize G_u to multidegree (9,3,1) with
+Y_u^9 Y_(u+1)^3 Y_(u+2). The unit-Y chart uses the affine argument;
+on the other chart every numerator term has at least four Y factors,
+which clears 81 at the unramified prime three. The residual Y exponent
+is k-j_u-h_(u-1)-g_(u-2)>=0. This preserves exact projective content,
+the Bombieri determinant calculation and the complete residue decoder.
+
+At chain length 64 the gain G=3^(34501/93312)>3/2 makes the complex
+line cutoff 12/5 valid. Every nonzero original word through (12/5)s_1 lies on
+a recovered line S with g(S)>=s_1, so the existing unary 5/2 complete
+ball algorithm covers its required cap. This gives the COMPLETE binary
+ball, including ties and empty calls, in quantum quasipolynomial time.
+The same affine bank lists every phase at each fixed
+1<T<sqrt(2)*3^(1099/5832). All degrees and chain lengths remain constants
+for these theorems; growing target radii need their own uniform cost bound.
+
 Keep [field-valued PSD relations over their base field](FIELD_VALUED_PSD_FACE_CLOSURE.md).
 For K=Q(zeta_(2n)), F=K^+, and t Hermitian relations on K^M, the equations
 must be Tr(C_j X)=0 IN F; their averaged rational traces are insufficient.
