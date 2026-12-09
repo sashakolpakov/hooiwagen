@@ -5,6 +5,43 @@ promised-family algorithms and new equivalent oracle problems do not count as
 completion. This audit checks that boundary, tests proposed approaches and
 improves a concrete implementation without claiming a general solver.
 
+The [finite multiplier-grid transfer](FINITE_MULTIPLIER_GRID_TRANSFER.md)
+extracts additional certified equations without a short-point sampler.
+For an arbitrary projective module and a written conjugate-polynomial bank
+of weighted degree at most D, equations valid through dB yield explicit
+coefficient equations valid through B whenever D<2n/h, where h is the least
+power of two at least d. A sign-matrix identity guarantees that at least
+1/h of a finite root grid is short; its density forces a polynomial
+identity. Symbolic expansion acquires its coefficients in the same written
+monomial space. In particular D<n gives exact 2B-to-B transfer.
+
+For unary inputs with n>=4, ANY supplied nonzero equation in taps 1,3,5
+of weight D<n, valid through 2B, gives the COMPLETE nonzero original B-ball.
+Every target word is itself the scale of a two-atom factor. A fixed-variable
+algebraic system acquires all factor parameters without multivariate
+factorization; the existing binomial arithmetic then gives at most
+2n floor(D/6) candidates. The readout has zero-error expected quantum
+polynomial cost in n,D and the written input, including binary cap bits.
+
+For a unary bank on more taps, certified at dB under the same degree bound,
+an exact linear test can instead force a
+dominant binomial directly. A checkable kernel-dimension and circuit
+condition guarantees that test succeeds or excludes all nonzero targets;
+a passing test gives at most 2n candidates for the entire B-ball. It needs
+no sampled scale or solution of the full nonlinear locus. Its cost is
+polynomial in the explicitly expanded coefficient matrices and original
+bits, fitting the shared-Witt quasipolynomial regime.
+
+This composes with the growing Witt bank by exact span intersection or a
+separately priced ideal truncation. It does not guarantee a nonzero
+three-tap equation: for n>=8, the even-sum ideal pi R at B=2 has none of
+weight D<n valid through 2B. That easy input still has its known
+minimum-shell decoder. Two separate gaps remain: the Witt radius need not
+reach an arbitrary minimum relative to the determinant scale, and even
+when it reaches the inflated cap, no uniform sparse rank/binomial test or
+other priced decoder is proved to pass. The unrestricted global exact-SVP
+result remains unproved.
+
 The [shared odd-Witt bank](SHARED_ODD_WITT_INTERPOLATION.md) acquires
 certified equations at a radius that GROWS with its degree parameter.
 For every fractional dyadic cyclotomic ideal I, arbitrary positive invariant

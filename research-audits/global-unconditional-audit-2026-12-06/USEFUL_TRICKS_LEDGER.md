@@ -1,5 +1,67 @@
 # Useful constructions to preserve across continuations
 
+Use [finite-grid density to transfer certified caps](FINITE_MULTIPLIER_GRID_TRANSFER.md).
+For d atoms, take the first d columns of a Sylvester matrix of size
+h=2^ceil(log_2 d). Orthogonality gives
+sum_rows q(x sum_i H_(row,i) xi_i)=h d q(x).
+Every phase tuple therefore has a row through dB when q(x)<=B. Row sign
+changes are grid bijections, so at least 1/h of the (2n)^d root grid is
+short. A nonzero polynomial of total degree D has zero fraction at most
+D/(2n). Thus D<2n/h forces the substituted polynomial to vanish identically.
+Its parameter coefficients are acquired equations on the original B-ball.
+
+For N written monomials the expansion costs at most
+O(N D d binom(D+d,d)) coefficient operations, plus written-bank accumulation;
+expansion multipliers have O(D log(d+1)) bits. No physical monomial is added.
+Keep at most N independent equations per round. Before a zero-lock lattice
+call, intersect their K-span with the ORIGINAL integral polynomial module:
+coefficient extraction does not itself preserve that module. Each binary
+round consumes another factor two of certified cap. For polylogarithmic d
+these costs fit the shared-Witt regime D=O((log log n)^2),
+N=exp(O(sqrt D)); the validity and
+height costs of repeated rounds must still be charged.
+
+A nonzero three-tap P certified through 2B, with n>=4 and D<n, is enough for complete
+unary half-cap readout. For each target u, the factor
+Q_(b,c)=X_1^6-5bX_1^3X_3-5b^2X_3^2+9cX_1X_5 divides P,
+where b=u^3/sigma_3(u), c=u^5/sigma_5(u). Substitute the rational expression
+for X_5 and clear its denominator to acquire the finite b,c parameter set.
+Five real variables, including one primitive-field coordinate, suffice.
+Keep only field-valued parameters, solve u^3=b sigma_3(u), and apply all
+original checks. There are at most floor(D/6) factors and 2n phases each.
+The sought word is the factor SCALE, so no enumeration of an entire
+two-atom surface is needed. An absent three-tap relation is unresolved,
+not an empty-ball certificate.
+
+For a homogeneous unary relation space U certified on the ENTIRE dB-ball,
+under w<=D<2n/h, let B_d have the d-atom power-sum
+coefficient columns and acquire T={z:B_d diag(z)U=0}. Every nonzero target
+supplies its all-nonzero monomial vector in T. A coordinate identically
+zero on T therefore excludes all nonzero targets. Proportionality between
+the pure X_1^w coordinate and any other coordinate gives a dominant
+binomial, acquired by field linear algebra. Its exponent operator has
+inverse infinity norm at most 1/(w-sum_a mu_a)<=1/2; guarded ideal/profile
+reconstruction gives at most 2n original candidates with all failure
+costs charged.
+
+The checkable conditions dim U=dim ker B_d and a column circuit touching
+the pure coordinate guarantee that proportionality or exclusion. The
+proof uses a formal all-nonzero transporter only existentially; no point
+on a torus is acquired or treated as a word. The direct test is exactly
+two-coordinate binomial search in the transferred span. Optional subset
+tests add no coverage beyond that full search. The matrices have N columns
+and at most binom(w+d-1,d-1) coefficient rows, so their written dimensions
+must be charged. For R with coefficient metric, B=1, d=2 and n>=8, take
+U=span(Q2), certified through 2B. Its four weight-six columns form the
+required circuit, giving x^3=sigma_3(x)
+and precisely the roots of unity. This is an explicit example of the gate,
+not a new claim of input coverage over the existing solver portfolio.
+
+Retain TWO coverage gates. The known growing Witt radius does not yet
+cover arbitrary minimum-to-determinant ratios. Even when that radius
+supplies a bank at the required inflated cap, a sparse rank/binomial test
+or another priced component decoder is not guaranteed to succeed.
+
 Share odd-prime corrections in the [weighted Witt bank](SHARED_ODD_WITT_INTERPOLATION.md).
 Give X_a weight a for odd a<=D and retain every monomial of weight at most D.
 The number of columns is the cumulative odd-partition count exp(O(sqrt D)).

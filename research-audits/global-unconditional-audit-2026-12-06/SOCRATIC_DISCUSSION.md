@@ -1,5 +1,59 @@
 # Socratic audit record, 6 December 2026
 
+## 8 December: enough finite multipliers and exact cap transfer
+
+**Root:** Finite determining sets can force an identity. Can we obtain that
+consequence without first acquiring a collection of short words?
+
+**Results auditor and peer:** Yes, for a supplied certified equation bank.
+For x through B, sign-matrix orthogonality guarantees that a 1/h fraction
+of its d-atom multiplier grid lies through dB. If D<2n/h, that fraction is
+too large for a nonzero degree-D polynomial. The multiplier substitution
+is an identity, and symbolic coefficient extraction gives equations valid
+through B. This works for arbitrary projective module rank and never
+selects a short sample. For two atoms the exact condition is D<n.
+
+**Proof auditor:** Expansion stays in the written physical monomial bank,
+but its parameter coefficients still have to be acquired and their heights
+charged. Their intersection with the original integral module is an HNF
+operation. Repeating the transfer consumes a factor two of cap per round;
+one cannot keep enlarging the relation span at an unchanged cap for free.
+
+**Root:** What can a nonzero three-tap equation do at the smaller cap?
+
+**Peer:** Every nonzero target is the scale of a two-atom surface dividing
+that equation. We acquire all normalized factor parameters using a finite
+fixed-variable algebraic system, without factoring an arbitrary multivariate
+polynomial. The existing invertible-binomial decoder recovers each scale.
+At most 2n floor(D/6) candidates cover the entire original B-ball from an
+equation certified through 2B. All failed parameters, original membership
+checks and binary-cap costs are included.
+
+**Results auditor:** This is a complete readout branch, not a guarantee
+that the Witt bank supplies its required relation. For n>=8, in pi R with coefficient
+metric and B=2, four pairwise nonopposite roots are through 2B and force any
+such low-weight three-tap relation to be zero. The known minimum-shell
+decoder still handles this easy input. The control rules out only the
+uniform twice-cap three-tap supply shortcut.
+
+**Proof auditor:** More taps need not force a full nonlinear locus solve.
+We acquire the linear transporter of the known power-sum coefficient
+matrix and the actual relation space. If its nonzero pure-power coordinate functional
+is proportional to another nonzero coordinate functional, all physical targets satisfy a
+dominant binomial. Full known-kernel dimension plus a circuit touching
+the pure coordinate guarantees this, or certifies no nonzero target.
+The test and binomial recovery are completely priced. The circuit proof
+does not acquire a formal scale and mistake it for an original word.
+
+**Agreed scope:** The [new certificate transfer and decoder](FINITE_MULTIPLIER_GRID_TRANSFER.md)
+price more consequences of the acquired growing-radius equations.
+The existing radius need not reach an arbitrary minimum relative to the
+determinant scale. Even when a bank reaches the inflated cap, uniform
+passage of a sparse rank/binomial test or another priced decoder remains
+unproved. The new transfer acquires equations without short samples; it
+does not remove either global coverage obligation.
+No mathematical executable or benchmark is claimed.
+
 ## 8 December: sparse shared corrections and a growing interpolation radius
 
 **Root:** Further fixed-radius improvements do not settle the growing ratio
