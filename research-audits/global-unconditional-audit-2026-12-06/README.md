@@ -5,6 +5,21 @@ promised-family algorithms and new equivalent oracle problems do not count as
 completion. This audit checks that boundary, tests proposed approaches and
 improves a concrete implementation without claiming a general solver.
 
+[Quadratic residue-conditioned values](QUADRATIC_RESIDUE_CONDITIONED_VALUE_MODULES.md)
+acquire every ordinary value module and an actual witness for each nonempty
+residue class of ONE dyadic-valued quadratic modulo a supplied odd prime p.
+All p branches form a paid cover of the source. The zero-error expected quantum
+cost is polynomial in numerical p and degree, source/feature dimensions and
+original written height. Empty-branch decisions concern the unbounded residue
+source, not a real cap.
+
+Conditioning original energy while outputting mixed isolated-Q/quartic features
+uses one quadratic and three additive readings, with O((D+1)^4) columns.
+For p>C0/Delta, a direct strict scalar certificate fixes the original energy
+grade of every capped word in its class. It does not decide grade occupancy
+or provide a finite word reader. Complete projected coefficient duals remain
+available, but no uniformly passing joint relation or global SVP claim follows.
+
 ## Mixed-bank processing and dyadic encoding (9 December 2026)
 
 [Projected mixed quadratic/quartic banks](PROJECTED_MIXED_QUADRATIC_QUARTIC_GRAM_INDEX.md)
