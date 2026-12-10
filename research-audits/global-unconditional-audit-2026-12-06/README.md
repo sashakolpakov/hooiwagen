@@ -5,6 +5,37 @@ promised-family algorithms and new equivalent oracle problems do not count as
 completion. This audit checks that boundary, tests proposed approaches and
 improves a concrete implementation without claiming a general solver.
 
+## Quantum coefficient extraction and complete classical ranges (9 December 2026)
+
+Two source audits separate complete algorithms in proved regimes from the
+still-open uniform exact-SVP goal. Their citations pin the actual source
+versions and distinguish published counterparts from private precursors.
+
+[Quantum minimum selection](QUANTUM_MINIMUM_SELECTION_AUDIT.md) applies the
+primary Theorem B(b) directly to an acquired R-integrality coefficient bank.
+Its sufficient squared-norm test uses a polynomial reduction factor in place
+of the classical LLL exponential factor. Averaging both output and source
+scalar actions gives orthogonal weight blocks with an acquired integral
+compatibility index. The cost uses each block's module rank and retains
+metric normalization, numerical degrees, failure probabilities and original
+input heights. Complete arithmetic does not guarantee an adequate bank,
+a relation new on an occupied grade, or affordable original-word recovery.
+
+[Classical exact-SVP coverage](EXACT_SVP_CLASSICAL_COVERAGE_AUDIT.md) records
+complete original-word algorithms under explicit small-index/distortion,
+recoverable hidden-band, residual-glue, subfield and other priced hypotheses.
+These are genuine growing-dimension regimes with polynomial original-height
+dependence. Compact polynomial-bit input generation alone does not guarantee
+their conditions; the cited high-minimum examples are not hardness proofs.
+
+Existing marked height compression means a uniform solver quasipolynomial
+in total input length would suffice after preprocessing. It does not bound
+the numerical minimum or establish a quantum path gap. The quantum audit
+credits clean coherent preparations while retaining their actual width,
+overlap and gap costs. Neither report proves unrestricted exact SVP or a
+general impossibility result. Both are analytical audits, with no numerical
+experiment, mathematical execution or new implementation claim.
+
 ## Normalized readings and fixed-rank conditional arithmetic (9 December 2026)
 
 [Weighted paired transfer](WEIGHTED_FIXED_RANK_PAIRED_TRANSFER_AND_RESIDUE_IMAGE.md)
