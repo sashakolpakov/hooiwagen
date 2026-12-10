@@ -5,6 +5,56 @@ promised-family algorithms and new equivalent oracle problems do not count as
 completion. This audit checks that boundary, tests proposed approaches and
 improves a concrete implementation without claiming a general solver.
 
+## Mixed finite-window arithmetic and uniform conditional transfer (9 December 2026)
+
+[Finite-window invariant energies](FINITE_WINDOW_INVARIANT_ENERGIES_AND_UNITARY_IDEAL_VALUE_MODULES.md)
+acquire the complete ordinary integer value module on an actual canonical
+unitary ideal, jointly for several invariant energies and arbitrary additive
+word readings. The common cyclic bandwidth w is tested in the fixed power
+coordinates. Original readings, including x and its conjugates, are transported
+through acquired norm-one local charts; their ideal-dependent coefficients
+are retained. Polynomial tags such as x^3 tau(x) are output polynomials whose
+full downward feature closure and numerical degree are charged.
+
+The zero-error expected classical cost is
+(2D+1)^{O(w+1)} poly(n,r,ell,M,D+1,beta+1), with an absolute original-height
+exponent. Composite norm tests and gcd-supported peeling acquire the charts
+without factoring. A finite-window graph carries the complete joint feature
+vector and uses integer normal forms, avoiding an n-dimensional Newton grid.
+Random chart trials are explicitly charged; this is an expected classical
+bound, whereas the earlier ONE-quadratic result is deterministic.
+
+For q0 and the lag energies E_j=2q0+t_j, a canonical cap B<=2n has a guaranteed
+paid cover by n^{O(w+1)} integer label tuples. On a supplied odd prime p, a
+Boolean graph with n p^{O(w+r+1)} states and transitions acquires actual
+original-source witnesses for every nonempty residue tuple and detects empty
+residue classes. At p>4B the capped energy labels in these classes are exact.
+The witnesses themselves need not satisfy the cap; exact-grade occupancy is
+not decided by this residue operation.
+
+[Uniform conductors and lag phase rank](LAG_PROFILE_PHASE_RANK_AND_UNIFORM_FERMAT_CONDUCTORS.md)
+prove p^nu V subset V_t for every acquired residue branch, with
+nu=T+v_p(T!) depending only on the original physical degree T. Integer p-step
+Newton interpolation proves the global inclusion without enumerating its
+simplex. Product Fermat masks then recover each exact conditional coefficient
+dual from one enlarged whole-source acquisition and the necessary p-power
+baseline intersection. The mask is one on the literal joint grade; original
+quotients, other-prime constraints and ordinary-versus-ring duals are retained.
+
+With w,r=O(log n), fixed ell, and polynomial numerical degree and p, the
+actual downward dictionary, its shifts, all p^r branches and the finite-window
+acquisition remain strict
+exp(O(log^2 n)) times a fixed polynomial in original height. This gives
+genuinely joint, ideal-dependent conditional arithmetic for the declared
+bandwidth family. The degree-only conductor prevents a beta^{O(log n)} loss.
+
+Every occupied exact lag branch nevertheless retains the full continuous
+phase torus of the independent quartic taps, even after the entire profile is
+fixed. Thus the lag equations alone do not force an algebraic tag-rank drop.
+This leaves arithmetic cap contraction open. A useful nonidentity equation
+and a small original-word fiber on a minimum-bearing branch remain unproved;
+no unrestricted shortest-vector algorithm follows from this acquisition.
+
 ## Classical quadratic acquisition and exact conditional tensor transfer (9 December 2026)
 
 [Factor-free ONE-quadratic acquisition](FACTOR_FREE_ONE_QUADRATIC_VALUE_MODULE_ACQUISITION.md)
