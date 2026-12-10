@@ -5,6 +5,58 @@ promised-family algorithms and new equivalent oracle problems do not count as
 completion. This audit checks that boundary, tests proposed approaches and
 improves a concrete implementation without claiming a general solver.
 
+## Fixed-five first-shell coverage and complete classical arithmetic (9 December 2026)
+
+[The fixed-five lag portfolio](FIXED_FIVE_LAG_RESIDUE_COVER_OF_THE_ENTIRE_FIRST_SHELL.md)
+acquires residue-conditioned banks whose union covers EVERY minimum of a
+canonical unitary ideal I, including minima with energy divisible by 5.
+A minimum cannot lie in (2+i)I or (2-i)I: division would reduce its energy
+by 5. Its profile is therefore a unit at both places above 5, and some row
+of the full integral trace basis has nonzero residue. A fixed prefix of
+k0=O(log n) lags plus one varied row gives at most 4(n/2)5^k0 branches,
+without knowing the minimum value or an occupied capped branch.
+
+[Selected-five mixed arithmetic](SELECTED_FIVE_PROFILE_AND_UNIT_CHARACTER_COEFFICIENT_BANK.md)
+proves an exact Cartesian image at EACH output place: the selected energy
+readings vary over their residue coset independently of the unit source
+for H-supported word characters. Actual fractional chart factors are
+retained. This includes normalized Gaussian norms and quartic taps, and
+acquires every mixed cancellation in the declared bank.
+
+For energy degree D polynomial in n, k=O(log n) readings, and character
+count and numerical physical degree at most 2^O(log^2 n), the COMPLETE
+5-supported enlargement of the natural R-coefficient bank has expected classical
+2^O(log^2 n) beta^C cost, with an absolute original-height exponent C.
+For D=O(log n), explicit n^D character expansion and deterministic global
+character acquisition give the COMPLETE ALL-PRIME conditional R-bank.
+The same costs cover the entire lag portfolio, including failed chart
+samples and empty capped branches. These are unbounded residue-source
+modules; they are not capped modules or automatic contraction certificates.
+
+[Ordinary unramified unit modules](ORDINARY_UNRAMIFIED_UNIT_CHARACTER_MODULES_WITH_BINARY_EXPONENTS.md)
+and [ordinary dyadic modules](ORDINARY_DYADIC_GALOIS_CHARACTER_MODULES_WITH_BINARY_EXPONENTS.md)
+acquire the actual Z_p-span of local unit-character values with signed
+BINARY exponents. Frobenius/fixed-field graph lattices retain correlations;
+binary-height conductors and finite unit closure give deterministic
+polynomial cost. Nonnegative characters also permit nonunit strata.
+These local theorems do not make global fractional-ideal output heights
+polynomial in binary exponent size.
+
+[Normalized-trace descent](NORMALIZED_TRACE_DESCENT_FOR_ORDINARY_CHARACTER_VALUES.md)
+gives the exact ordinary module from an acquired JOINT conjugate-expanded
+R-span: its normalized-trace image equals its semilinear fixed part.
+Because Tr(R)/n is integral in this dyadic ring, no dyadic congruence is
+lost. This upgrades low-D UNCONDITIONED mixed-bank acquisition to ordinary
+integer modules, with deterministic strict quasipolynomial cost and
+fixed original-height exponent. Numerical physical degree remains charged.
+
+Separate marginal ring spans do not provide that joint input. In particular,
+the selected-five conditional Cartesian proof does not acquire a bank with
+both conjugate-H tag families, so its ordinary conditional upgrade is open.
+All-minimum coverage by acquired arithmetic banks is now proved in the
+stated canonical setting. A passing mixed relation and a sufficiently small
+original-word recovery fiber on a minimum-bearing branch remain unproved.
+
 ## Gaussian norm divisions and the boundary of profile-only arithmetic (9 December 2026)
 
 [Normalized Gaussian norm divisions](NORMALIZED_GAUSSIAN_NORM_ENERGY_DIVISION_AND_PHASE_SCOPE.md)
