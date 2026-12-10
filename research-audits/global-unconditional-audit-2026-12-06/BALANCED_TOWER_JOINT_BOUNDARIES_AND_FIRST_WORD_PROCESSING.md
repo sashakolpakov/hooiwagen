@@ -77,6 +77,44 @@ Every candidate transition, including losing or impossible state combinations, i
 
 This is the ordinary finite-range dynamic program already explicit in [HIDDEN_BAND_METRIC_RECOVERY](../../HIDDEN_BAND_METRIC_RECOVERY.md), applied to the newly acquired honest integer basis; it is not a new general sparse-metric theorem. Unlike a proper-index reading frame, this basis leaves no separate original membership state. The free control in Section3 has a paired order of width one and polynomial coordinate bounds, so (6) processes its exponentially many low Schur labels implicitly. For the high-minimum product in Section4, the internal interaction of J still contributes its actual width. Determinant balance has not been shown to bound (6), the Schur cutoff price, or the physical marginal normalization price on every input.
 
+### 5.1. Counted and coherent readout from the paid table
+
+Use the actual integer basis, coordinate box, frontier states and nonzero flag of this section. For each state retain its least rational accumulated energy and the number of prefixes attaining that energy. Initialize the empty state with count one. On a strictly cheaper transition replace the count; on equality add counts. Each coordinate word gives exactly one path, so these counts have at most `sum_i log_2(2D_i+1)+1` bits. They add only a polynomial bit factor to the already priced transition count `T_order`.
+
+The terminal state with nonzero flag one has energy equal to the original minimum and count equal to the number of original shortest words. Every such word lies in the box. An optimal complete path must have a least-cost prefix for its frontier and flag: otherwise replacement by a cheaper prefix preserves all future interactions and the nonzero condition and lowers the complete energy. Thus no shortest word is lost by the table's minimization.
+
+Backwards from the terminal state, consider each predecessor transition that attains its stored least energy. Assign probability equal to the predecessor count divided by the current count. These probabilities sum to one. Along a complete backwards path they telescope to the reciprocal of the terminal count. This gives classical exact uniform sampling from all original shortest words using exact count-based integer draws with expected rejection sampling; it has no inverse-probability dependence on the number of minima.
+
+For a quantum version, prepare each predecessor-choice superposition with amplitudes given by the square roots of these known count ratios, to total state error at most epsilon. A binary cumulative-count tree supplies controlled rotations with polynomial dependence on the count bit length and log(1/epsilon); rotations are approximated sufficiently accurately for all n stages. Retain predecessor choices and history while descending. The complete coordinate word uniquely determines that history and every frontier state, so a reversible forward computation erases the ancillary history. Apply the acquired unimodular coordinate map reversibly. The resulting state is within epsilon of the uniform superposition of all original shortest words, with clean ancillary registers.
+
+No QRAM assumption is required: the written table can be compiled into a reversible lookup circuit by scanning its entries. Even this conservative implementation uses only a fixed polynomial in the paid table size, dimension, original bit length and log(1/epsilon). If the table was acquired in strict quasipolynomial time under the stated frontier bound, compilation and coherent readout remain in the same strict quasipolynomial class. This assertion is about that complexity class, not equality of leading constants or linear overhead.
+
+All basis-acquisition failures and all table transitions remain charged by the existing theorem. The quantum preparation starts from a classically constructed complete table and uses no postselection on an unknown winning branch. Conversely, it does not construct an affordable table on a general dense input. It is a concrete instance where acquisition and complete coherent original-word readout compose without a separate root-hit penalty. The counted transfer and history-erasure ideas are inherited from the repository's existing physical-child and Schur preparation interfaces.
+
+### 5.2. A weighted lower bound for this explicit table
+
+The determinant argument is inherited from [NEARBY_BLOCK_FLOORS_AND_CUT_SIGNALS](../dyadic-single-row/NEARBY_BLOCK_FLOORS_AND_CUT_SIGNALS.md), equation (4). It applies directly to (6); it is not a lower bound against compressed arithmetic or coherent processing.
+
+Let G be any positive rational n-by-n Gram matrix with det G=1, let mu be its nonzero squared integer minimum, and take B>=mu>=4. In any written integer basis put Z=G^{-1}, D_i=floor(sqrt(B Z_ii)), and w_i=log(2D_i+1). For any ordering let S_j be the past coordinates adjacent to a future coordinate by a nonzero Gram entry. The full-box dynamic program has transition budget
+
+    T=sum_i (2D_i+1) product_{j in S_{i-1}}(2D_j+1).
+
+Then, for every basis and every ordering,
+
+    T >= 2^{mu/8}.
+
+Here is a direct proof. Hermite's inequality gives mu<=n. Set s=floor(mu/2), so mu/4<=s<=n/2. Divide the order into consecutive intervals of size at most s. There are r=ceil(n/s)-1 positive boundary cuts, with 1<=r<n/s<=4n/mu. Let S be the union of their frontiers and a=|S|. Removing S removes every edge between different intervals, so the complementary principal Gram is block diagonal with block sizes d<=s. Every nonempty block is an actual sublattice of minimum at least mu. Since the Hermite constant gamma_d<=d, its determinant is at least (mu/d)^d. Therefore
+
+    det Z_SS = det G_{S^c,S^c} >= (mu/s)^{n-a} >= 2^{n-a}.
+
+The first equality is Jacobi's complementary-minor identity. Empty determinants are one. Hadamard and Z_ii<(D_i+1)^2/B give
+
+    2 sum_{i in S} log(D_i+1) > a log B+(n-a)log 2 >= n log 2.
+
+The case S empty would contradict the preceding determinant lower bound, so the strict upper comparison is legitimate; S all coordinates is allowed. Since log(D_i+1)<=w_i and the weight of a union is at most the sum of its frontier weights, one boundary frontier has total weight greater than n log(2)/(2r), hence greater than mu log(2)/8. Its product occurs in a transition term of T, proving the claim.
+
+Every tuple of frontier values from these independent digit boxes is attained by some prefix: assign those values and set all other processed coordinates to zero. Thus the bound also applies to the actual records materialized by the unpruned full-box processor, up to its Boolean nonzero flag. A processor using additional cap constraints, exact integral-suffix feasibility, or a symbolic representation need not materialize these tuples. On the known canonical unitary examples with mu>=c n, this particular table necessarily has exponential cost, even after the new balanced preprocessing. Counted coherent readout from a completed table remains valid; the bound concerns acquisition of that explicit table.
+
 ## 6. Source and review scope
 
 The linked operative source versions are those present at the [basis checkpoint b1b756a](https://github.com/sashakolpakov/hooiwagen/tree/b1b756a86278a73959e765aebf731f5687941457). Full source bodies were read for the tower, Schur, response, energy, physical-child and band interfaces. Only the stated typical-minimum subsection was freshly checked for the class-existence citation. Historical experiments and formalization reports were not run or independently certified.

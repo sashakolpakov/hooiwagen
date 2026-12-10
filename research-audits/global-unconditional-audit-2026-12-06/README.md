@@ -5,6 +5,48 @@ promised-family algorithms and new equivalent oracle problems do not count as
 completion. This audit checks that boundary, tests proposed approaches and
 improves a concrete implementation without claiming a general solver.
 
+## Fixed-rank balanced bases and equivariant towers (10 December 2026)
+
+[Canonical filtration reset](FIXED_RANK_BALANCED_DYADIC_BASES_BY_CANONICAL_FILTRATION_RESET.md)
+constructs an actual complete integer basis for every fixed-ring-rank marked
+dyadic lattice, including nonfree modules and arbitrary positive invariant
+rational metrics. Both basis operators are bounded by a quasipolynomial factor
+times the largest canonical length scale, or divided by the smallest scale.
+Resetting to semistable quotients at every field child prevents repeated
+amplification of the slope spread. Normalizing the acquired subspaces keeps
+a fixed exponent on original input bits. The quantum algorithm has recognized
+failure at most one half; restart gives the same expected quasipolynomial cost.
+
+For integral unimodular inputs this yields an exactly isometric Gram, inverse
+Gram and mark with O_r(N^2 log^2(2d)) total bits. General rational inputs retain
+their denominator costs. Earlier [polynomial affine readings](POLYNOMIAL_AFFINE_MODELS_FROM_READING_PREFIXES.md)
+already give a unimodular reading basis with polynomial alphabets. The new
+statement is simultaneous primal/dual control and compact integral marked
+presentations, not the first acquisition of bounded integer coordinates.
+
+[Unary equivariant Hom rounding](EQUIVARIANT_BALANCED_DYADIC_TOWER_BASES_VIA_HOM_ROUNDING.md)
+also keeps every half-field section equivariant. It acquires an actual integral
+section, then rounds its scalar in a valid short Hom sublattice; no ideal
+generator or short full Hom basis is supplied. Both basis bounds remain
+quasipolynomial. A scalar field channel does not make its discrete affine
+response automatically affordable.
+
+[Fixed-rank Reynolds rounding](REYNOLDS_HOM_ROUNDING_FOR_EQUIVARIANT_FIXED_RANK_BALANCED_TOWERS.md)
+extends equivariant sections to every fixed ring rank. Integral averages of
+short primal--dual maps span a valid Hom sublattice for rounding an acquired
+section. Physical shear bounds preserve simultaneous quasipolynomial basis
+bounds, without a short full Hom basis or tensor-semistability assumption.
+The sections respect the field that preserves each split.
+
+[Joint-boundary processing](BALANCED_TOWER_JOINT_BOUNDARIES_AND_FIRST_WORD_PROCESSING.md#51-counted-and-coherent-readout-from-the-paid-table)
+now includes exact counting and coherent uniform readout of all original minima
+from a completed frontier table, with clean history, no QRAM and no inverse
+tie-count penalty. Its cost is a fixed polynomial in the already paid table.
+For determinant-one inputs with squared minimum mu>=4, that explicit full-box
+table has T>=2^(mu/8) in every basis and ordering. This limits that materialized
+table, not compressed arithmetic or coherent optimization. None of these
+preprocessing results establishes unrestricted exact SVP.
+
 ## Exact joint boundaries and measured first-word processing (10 December 2026)
 
 [Balanced tower joint boundaries](BALANCED_TOWER_JOINT_BOUNDARIES_AND_FIRST_WORD_PROCESSING.md)
