@@ -5,6 +5,29 @@ promised-family algorithms and new equivalent oracle problems do not count as
 completion. This audit checks that boundary, tests proposed approaches and
 improves a concrete implementation without claiming a general solver.
 
+## Deterministic module arithmetic and affine-cube scope (10 December 2026)
+
+[The local-to-global module formula](LOCAL_GLOBAL_LARGE_SHELL_VALUE_MODULES_AND_DETERMINISTIC_GRADE_ARITHMETIC.md)
+computes the exact shell value module as the intersection of its integral
+energy-relation kernel with the preimage of a finite residue-value subgroup.
+Under the higher-degree theorem's hypotheses, the preprocessing and module-only
+evaluation are deterministic above the acquired large-even-grade threshold,
+with the same charged numerical degree, modulus, basis bound and feature width.
+Actual word generators retain the separate expected lifting cost.
+
+For a fixed written lattice and bounded grade register, this deterministic
+function has a paid compute-copy-uncompute circuit, including its complete
+finite-table cost. It supplies neither shell counts nor normalized physical
+word states, a passing equation gate or first-shell coverage.
+
+[Affine half-edge cubes](AFFINE_HALF_EDGE_CUBES_ON_A_FIRST_SHELL_AND_SHARP_E8_CONTROL.md)
+with all vertices in one actual shell satisfy g>=j*mu(L)/4. Thus a nondegenerate
+first-shell cube has at most four independent edge directions; an explicit
+E8 example attains four.
+The signed degree-j tensor has no hidden denominator. This is a sharp bound
+for the full signed-cube mechanism, with no exclusion of other configurations
+or quantum methods and no arbitrary-input cube-acquisition claim.
+
 ## Exact higher-degree modules on large even shells (10 December 2026)
 
 [Harmonic cubes and exact higher-degree shell modules](HIGHER_DEGREE_HARMONIC_CUBES_AND_EXACT_LARGE_EVEN_SHELL_VALUE_MODULES.md)
