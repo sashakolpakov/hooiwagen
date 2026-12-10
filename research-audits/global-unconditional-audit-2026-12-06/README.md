@@ -5,6 +5,49 @@ promised-family algorithms and new equivalent oracle problems do not count as
 completion. This audit checks that boundary, tests proposed approaches and
 improves a concrete implementation without claiming a general solver.
 
+## Original-scale coefficient search and packed binary banks (10 December 2026)
+
+[The coefficient processor](FINITE_INDEX_COEFFICIENT_DECODING_AND_POSITIVE_COMPLETION_COSTS.md)
+acquires a Smith-based integral/fractional split of any written positive
+rational coefficient Gram. For a verified split with integral G and C,
+ordinary rational-block rank k, and actual Schur class count
+J=[Z^k:{t:G^-1 C t is integral}], it finds one shortest nonzero coefficient
+when its original squared norm is at most one, at cost
+J[(d+1)^O(log(d+2))+2^O(k)] times a fixed polynomial in written bits and
+log(1/epsilon). Arbitrary binary-large denominators of the rational block
+are allowed. J divides det G and is acquired exactly; it can still be large.
+For J=1 and a strict threshold below one, the search is entirely classical
+rank-k Schur SVP. This is a measured ordinary-coordinate improvement, with
+no generic small module-rank or marked-bank gain asserted. A displayed
+rank-one example separates this cost from numerical denominator enumeration.
+
+The separate complete-ball processor pays the actual index of a verified
+integral sublattice and reuses primary short-dual advice. Its Smith defect
+presentation is acquired, rather than supplied; no uniformly small defect
+or index is asserted. The Schur operation returns one minimum, not every
+coefficient through the radius. Equation formation still requires actual
+coefficient integrality, a proved evaluation bound and an eligible nonidentity
+with a paid original-word reader. Extra filtering of one returned minimum
+is not an absence certificate for all useful coefficients.
+
+[The packed Gaussian-coordinate binary bank](PACKED_GAUSSIAN_COORDINATE_BINARY_BANKS_AND_ORIGINAL_SPHERE_READOUT.md)
+uses an actual Gaussian basis and retains an arbitrary original integral
+unimodular Hermitian metric. Its complete whole-source coefficient lattice,
+exact sphere Gram and common evaluation constant (m)_h/h! are acquired at
+polynomial cost in numerical h and written height. A supplied nonzero binary
+equation has at most h field-root branches, each with an actual original
+rank-two lattice reader. Original-mark weight processing must intersect its
+verified equations back with the binary space before using that reader.
+
+An explicit local-denominator and symmetric-tensor bound excludes the stated
+strict full-sphere member and first-slope gates when B>=4 exp(epsilon_(n,h));
+epsilon_(n,h) tends to zero for quasipolynomial numerical h in the stated
+degree range. This is a bound for the complete whole-source homogeneous
+bank, not actual radial-specialization images or a different reference.
+Neither note supplies an all-input minimum-bearing equation or unrestricted
+exact SVP; all advice, class, degree, failure and original-height costs remain
+explicit.
+
 ## Ordinary unimodular preprocessing for large shells (10 December 2026)
 
 [The ordinary preprocessing corollary](ORDINARY_UNIMODULAR_PREPROCESSING_AND_EXACT_LARGE_SHELL_MODULES.md)
