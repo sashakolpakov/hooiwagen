@@ -1,0 +1,54 @@
+# Primitive one-place ternary rays at the original grade
+
+Let \(n\ge8\) be dyadic, \(K=\mathbb Q(\zeta_{2n})\), \(R=\mathbb Z[\zeta_{2n}]\), and \(I\bar I=R\). Use the original squared coefficient norm \(q_0\). Let \(P\) be either of the two primes of \(R\) above three, \(Q=NP=3^{n/2}\), and \(c\in I\setminus PI\). The following set of original words uses just **three** of the \(Q\) second digits of the specified unit first digit:
+\[
+       \mathcal R_2(c)=(c+P^2I)\ \cup\ (4c+P^2I)\ \cup\ (7c+P^2I).
+\]
+Other primes, including the reciprocal of \(P\), are unrestricted. Put \(K_n=\lceil\log_2(3n/2-6)\rceil\). For \(g>0\), \(h\ge1\), \(v_2(g)\ge1+hK_n\), write \(N_g(U)\) for the number of words of squared grade \(g\) in \(U\). Then
+\[
+       N_g(\mathcal R_2(c))\equiv
+         (Q/3)^{-1}N_g(c+PI)\pmod{2^h}.                         \tag{1}
+\]
+The inverse exists since \(Q/3\) is odd. For \(h=1\) the answer, for **every** named unit ray, is precisely the square test
+\[
+  \boldsymbol1_{\{g/(2^{v_2(g)}\,3^{v_3(g)})\ {\rm is\ a\ square}\}}.
+\]
+In particular the ray has an odd number of actual words at \(g=4n\). None of these formulas increases the physical grade. Every shortest word of a unary ideal is a unit at both ternary places relative to the ideal, because division by a generator of either prime, when possible, would divide its grade by three. The high-valuation hypothesis in (1) is separate from this first-word property. [Local unit coordinates and first-word primitivity](TERNARY_SIGNED_NORM_HISTOGRAMS.md) · [Ternary square test on full addresses](PRESCRIBED_SHELLS_AT_EVERY_TERNARY_ADDRESS.md)
+
+## Comparing the projective lifts at level 36
+
+Write \(\eta=\zeta_{2n}^{n/4}\), \(b=1+\eta-\eta^2\), so \(b\bar b=3\). The two distinct factors of \(X^4+1\bmod3\) in the quartic field remain prime in \(K\), by the residue degree \(\operatorname{ord}_{2n}(3)=n/2\). Thus \(P=bR\) after conjugating \(b\) if needed. In particular \(T=(b/\bar b)I\) is a globally isometric integral unimodular ideal and
+\[
+                              3T=P^2 I\subset I .
+\]
+The doubled pairing on the difference lattice \(3T\) gives theta exponent \(q_0(x)\), square determinant and level dividing 36. Each of \(c,4c,7c\) belongs to its dual and is an isotropic discriminant class, since it lies in the integral lattice \(I\). Each class has order nine. A diamond on \(\Gamma_0(36)\) acts by scalar multiplication on these classes, with trivial scalar character and additive phase. Multiplication permutes the three entries up to simultaneous negation, which leaves their theta functions unchanged. Their sum is therefore an integral scalar modular form of weight \(n/2\) and trivial character on \(\Gamma_0(36)\). [Weil action and level of the doubled ternary lattice](AFFINE_TERNARY_SECTIONS_IN_THE_STANDARD_GENUS.md#from-local-isometry-to-the-coefficient)
+
+Any two unit rays are locally marked-isometric. At three, on the \(P\)-component choose a unit multiplying one unit address into the other modulo \(P^2I\), and on the reciprocal component use its inverse conjugate. This map preserves the metric and the difference lattice, and matches each of the three indicated classes. The local conditions at every other finite prime are vacuous. The induced isometry of discriminant forms gives the same constants at every cusp. The integral difference of the two sums is a cusp form. One \(U_2\) lowers the level to 18, and every further block of \(K_n\) applications gains a factor two on this cusp space. This proves equality of the two counts at the claimed grade and precision. Above the one fixed point \(c\bmod PI\) there are \(Q\) second digits, freely permuted in triples by the scalar subgroup \(1+3\mathbb Z\bmod9\). Summing their \(Q/3\) equal ray counts gives (1). [Integral cusp contraction](LEVEL_EIGHTEEN_CUSP_FORMS_AT_BINARY_PRECISION.md)
+
+The right side of (1) is an ordinary ternary affine system, because \(3I\subset PI\). It can be evaluated in time polynomial in \(n,h\), the written input length, the numerical odd part of \(g\), and the bit length of \(v_2(g)\). At \(h=1\) the square test instead has polynomial cost in the binary grade, including an unfactored odd part. Indeed, with the first ternary field component a fixed unit, the norm modulo three is a surjective linear trace functional of the unrestricted reciprocal component. Its coefficient in a local norm-one basis is nonzero and the field trace pairing is nondegenerate. Every required ternary norm therefore occurs \(3^{n/2-1}\) times, each at a nonzero full address. The full-address square test gives the stated answer. The maps, prime, unit test and three congruences take only field arithmetic and HNF at polynomial original bit height. The formula evaluates a specified ray without scanning its exponentially many siblings. [Pricing all ternary systems at the indicated precision](AFFINE_TERNARY_SECTIONS_IN_THE_STANDARD_GENUS.md)
+
+For pure dyadic \(G\) in the parity range there is a direct fixed-grade interpretation using the ordinary neighbor construction. On \(T\) take the primitive point \(v=3c\bmod9T\). Primitivity follows from \(c\notin T\), and \(q_0(v)\) is divisible by nine. Its ordinary projective ray at grade \(9G\) has odd count. Every word in that ray belongs to \(3a c+9T\) for \(a=1,4,7\). Dividing by three is an exact bijection to the physical shell \(\mathcal R_2(c)\) in \(I\) at grade \(G\). This division is possible because \(3T=P^2I\subset I\), and the resulting first digit at \(P\) is a unit. [Ordinary projective rays at powers of three](OCCUPIED_PROJECTIVE_RAYS_AT_POWERS_OF_THREE.md)
+
+## What a third digit can change
+
+For each \(n=4e\ge8\) dyadic, there are two canonically marked-isometric cubic inputs with **identical theta functions on every physical full modulo-nine parent** for which the same oriented projective \(P^3\) ray has different parities at every grade \(4n\cdot4^j\), \(j\ge0\). The distinction already occurs above a single physically matched \(P^2\) point.
+
+Work first in \(R_0=\mathbb Z[\eta]\) of degree four, where \(P_0=bR_0\) has norm nine. A quartic unit point modulo \(P_0^k\) will be used in all \(e\) packets of the cubic \(R\), by multiplying it by \(1+\cdots+\zeta^{e-1}\). These packets are orthogonal, and \(P^k\) extends \(P_0^k\) on each. For one scalar lift, the product of their theta functions modulo two is the quartic theta series at \(q^e\) by Frobenius. Summing the scalars \(a\equiv1\bmod3\), taken modulo \(3^k\), gives the same identity for an oriented ray.
+
+There are exactly 24 quartic words of squared grade sixteen. They are the eight signed coordinate axes of magnitude four and the sixteen vectors with all four coordinates of magnitude two. All are units at \(P_0\), by the physical factor \(b\bar b=3\). The eight signed roots act regularly on the eight nonzero residues at \(P_0\), giving exactly three words per first digit. Above each first digit are three \(P_0^2\) oriented rays. Their counts at sixteen are all odd by (1) with \(h=1\), applied to the repeated quartic point at \(n=8,\ g=32\). Hence each contains exactly one of the three quartic words. Each such ray splits into three \(P_0^3\) oriented rays. Exactly one now contains a quartic word, and the other two are empty at that grade. The same support persists at \(16\cdot4^j\) at all \(j\). Four squares summing to a multiple of eight have all coordinates even, by reduction modulo eight, so scaling by \(2^j\) gives precisely the new shell. After choosing its sign, \(2^j\) is a scalar congruent to one modulo three and preserves each oriented ray.
+
+Choose a positive and a zero child of one \(P_0^2\) ray. Multiplying a representative by a scalar congruent to one modulo three allows their representatives \(u,u'\) to agree literally modulo \(P_0^2\). Choose \(a\in R_0\) with \(a\equiv u'/u\bmod P_0^3\) and \(a\equiv1\bmod\bar P_0^3\); the indicated division is in the local unit ring. Then \(s=a/\bar a\) is a rational field element of norm one over the real subfield, a unit at three and equal to one modulo nine at three. It carries the first chosen child to the second at \(P_0^3\). In the upper field compare \(R,s^{-1}R\) at the same physical ray obtained by repeating \(u\). The global marked isometry by \(s\) identifies every physical modulo-nine point at three with itself. All physical data at \(P^2\) also agree. By the repeated-packet calculation the new \(P^3\) parities are one and zero at every \(4n\cdot4^j\). The complete \(P^3\) ray functions are locally marked-isometric at three by the identity in the two physical models, and at every other prime by the global scalar. Their projective theta difference thus also gives an integral cusp form with odd coefficients on this sequence at level \(4\cdot3^3=108\), using the same diamond argument and the similarity \(P^3I=b^3I\).
+
+For a small explicit choice use \(u=4,\ u'=4+b^2\), in the coefficient basis for \(\eta\). Multiplying a difference by \(\bar b^3\) and reducing each coefficient modulo 27 tests equivalence modulo \(P_0^3\). Among the 24 quartic words just displayed, the integer word \(4\) is the sole hit on the ray of \(u\). The ray of \(u'\) has no hit. The representatives differ by \(b^2\) and hence agree modulo \(P_0^2\). This finite test only involves nine scalar lifts of each point. Empty quartic support here gives an even upper count via Frobenius. That argument does not prove physical emptiness on every upper shell.
+
+## Actual emptiness at four digits
+
+At depth four and original cap \(4n\), some primitive projective rays on the cubic source contain **no word through the cap** when \(n\ge64\). There are \((Q^4-Q^3)/27\) primitive oriented rays mod \(P^4\). Meanwhile the standard Gaussian sum gives
+\[
+ \#\{x\in R:q_0(x)\le4n\}
+ \le \left(e^{1/2}\sum_{z\in\mathbb Z}e^{-z^2/8}\right)^n
+ < 8.27^n .
+\]
+The last inequality follows by the one-dimensional Poisson formula, since the sum is \(\sqrt{8\pi}(1+2\sum_{t\ge1}e^{-8\pi^2t^2})\). At \(n\ge64\) the number of rays exceeds this bound, and their ratio grows exponentially. The count also excludes universal occupancy for every higher depth at the same cap.
+
+In the direct marked-neighbor attempt \(T_k=(b/\bar b)^kI\), for \(k\ge2\) the prospective difference lattice \(3T_k=P^{k+1}\bar P^{1-k}I\) has fractional directions at the reciprocal place. Adding an affine offset cannot put an entire coset of this difference lattice into \(I\). A construction using only the short part of a coset may impose further global restrictions. The third-digit parity example and fourth-digit emptiness bound concern the actual named primitive rays. They leave open an input-dependent selection rule that hits one true minimum. [Fixed-grade ternary exchanges and other next-layer examples](EXCHANGING_TERNARY_DIGITS_AT_THE_SAME_PHYSICAL_GRADE.md)
