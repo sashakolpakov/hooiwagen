@@ -2,14 +2,17 @@
 
 **Alexander Kolpakov — Advent 2026**
 
-**WORKING MANUSCRIPT. The quantum proof is unfinished, and unrestricted exact SVP is not proved.** The recovery theorem assumes that an acquired metric cone protects at least one original minimum. Completeness of metric search does not establish that coverage premise.
+**WORKING MANUSCRIPT. The primary ordinary integral unit/summand algorithm is proved here in full exposition; unrestricted exact SVP is not.** The tensor-recovery theorem assumes that one written, fully charged metric cone protects at least one original minimum. Completeness of metric search does not establish that coverage premise.
 
 Read the chapters in this order:
 
-1. [Introduction and conditional recovery theorem](INTRODUCTION.md): actual tag arithmetic, rational-unit descent, ordinary feature dimension P, and the two-form metric bank.
+1. [Introduction and the two theorem statements](INTRODUCTION.md): the primary unconditional integral algorithm, conditional original recovery, exact tags, rational-unit descent and an elementary finite metric bank.
 2. [Classical foundations](CLASSICAL_FOUNDATIONS.md): integral duals, Boolean projections, unimodular summands, marked-line extraction and the concrete finite two-group.
 3. [Gaussian and class-state preparation](GAUSSIAN_CLASS_STATE.md): finite circuits, normalization, tail bounds, exact recovery registers and preparation error.
+4. [Subgroup conversion and recovery](SUBGROUP_RECOVERY.md): coherent central-layer conversion, binary Fourier sampling, generator lifting and total copy/error counts.
+5. [Integral summands and strict half-radius decoding](INTEGRAL_DECODER.md): simultaneous parameters, sound extraction, exact integral embeddings and original-metric target rounding.
+6. [Finite Fourier sampling and short-dual bootstrap](DUAL_GAUSSIAN_BOOTSTRAP.md): residual-register analysis, finite QFT normalization, independent short dual vectors and the complete original-height budget.
 
-The subgroup-conversion/recovery algorithm, integral bounded-distance decoder, short-dual bootstrap and combined end-to-end quantum budget remain to be written. Standard finite-gate compilation and the two-dimensional integer-hull algorithm are explicitly imported. The existing chapters are not a substitute for those missing proofs.
+The quantum part is the repeated ordinary unit/summand extraction subroutine, including its advice bootstrap and amplification. It is not a single gate/call or an unrestricted shortest-vector algorithm. Actual rational-tag acquisition, the two-form metric bank and projective original-word recovery are classical. Standard finite-gate compilation and exact integer linear algebra remain explicit foundations; Section 5 of the introduction gives the bank's rectangle-counting and witness algorithm without an integer-hull import.
 
-The [historical construction plan](CONSTRUCTION_MAP.md) records the dependency chain and separates this article from the earlier classical manuscript. Research statements and their exact scope are linked from the introduction; the [global audit](../../research-audits/global-unconditional-audit-2026-12-06/README.md) continues to state that the unrestricted target is open.
+The earlier chapters state obligations for their successors; Chapters 4--6 now discharge them. The [historical construction plan](CONSTRUCTION_MAP.md) preserves the original dependency report under a current-status preface. The [global audit](../../research-audits/global-unconditional-audit-2026-12-06/README.md) continues to state that unrestricted exact SVP remains open.

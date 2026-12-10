@@ -24,11 +24,19 @@ give an N-column alternative with a paid signed rational-root reader; their
 recognizable passing control is already classically solvable and has bounded
 normalized minimum. Neither tag construction proves universal metric coverage.
 
-The separate [working Advent 2026 manuscript](../../manuscript/advent-2026-working/README.md),
-by Alexander Kolpakov, contains the conditional theorem, classical structural
-proofs and Gaussian/class-state preparation. Subgroup recovery, integral
-decoding and short-dual acquisition are still unwritten. The manuscript is
-explicitly unfinished; the unrestricted exact-SVP target remains open.
+The [working Advent 2026 manuscript](../../manuscript/advent-2026-working/README.md),
+by Alexander Kolpakov, now supplies a complete exposition of the primary
+ordinary integral unit/summand proof: classical structure, finite Gaussian/class states,
+[subgroup recovery](../../manuscript/advent-2026-working/SUBGROUP_RECOVERY.md),
+[strict half-radius decoding](../../manuscript/advent-2026-working/INTEGRAL_DECODER.md)
+and the [finite Fourier/short-dual bootstrap](../../manuscript/advent-2026-working/DUAL_GAUSSIAN_BOOTSTRAP.md).
+Its introduction proves an elementary two-form metric bank using exact
+dyadic-rectangle counts. The quantum part is repeated ordinary extraction,
+including advice acquisition, not a single call or a universal SVP solver.
+The named unconditional integral theorem is separated from conditional
+tensor recovery: actual tag and metric arithmetic and projective recovery
+are classical, while one-minimum cone coverage remains unproved.
+The unrestricted exact-SVP target remains open.
 
 ## Finite integral metric banks and direct marked-line recovery (10 December 2026)
 
