@@ -5,6 +5,27 @@ promised-family algorithms and new equivalent oracle problems do not count as
 completion. This audit checks that boundary, tests proposed approaches and
 improves a concrete implementation without claiming a general solver.
 
+## Exact joint boundaries and measured first-word processing (10 December 2026)
+
+[Balanced tower joint boundaries](BALANCED_TOWER_JOINT_BOUNDARIES_AND_FIRST_WORD_PROCESSING.md)
+give the exact original minimum as two zero-label arms and the minimum of
+matched affine-child costs. Determinant balance, short split vectors and
+centered gluing do not by themselves make this boundary small: explicit
+permitted splits have exp(Omega(n log n)) low projected classes and every
+projected minimum completes above the original minimum. The construction
+also applies to products with linear normalized minimum. It is a limitation
+of those inferences, not a hardness claim for joint processing.
+
+There is a positive, fully measured processor. The acquired balanced integer
+basis bounds every coordinate of an original minimum by a quasipolynomial
+alphabet independent of input height. Exact dynamic programming on its actual
+Gram interaction frontiers returns an original minimum, with all transitions
+and signed intermediate energies charged. Constant frontier width, or the
+stated weighted-frontier bound, gives exp(O(log^2 n)) times a fixed polynomial
+in original input bits, including quantum basis acquisition and its failures.
+No affine-CVP oracle or extra membership state is needed. Affordable frontier
+width or another affordable joint processor has not been proved for all inputs.
+
 ## Balanced unary bases with short primal and dual vectors (10 December 2026)
 
 [Balanced dyadic tower bases](BALANCED_DYADIC_TOWER_BASES_WITH_SHORT_PRIMAL_AND_DUAL.md)
