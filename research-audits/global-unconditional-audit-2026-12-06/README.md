@@ -5,6 +5,33 @@ promised-family algorithms and new equivalent oracle problems do not count as
 completion. This audit checks that boundary, tests proposed approaches and
 improves a concrete implementation without claiming a general solver.
 
+## Dyadic degrees and actual finite-shell arithmetic (10 December 2026)
+
+[Every dyadic Taylor exponent](TAYLOR_COUPLED_BINARY_BANKS_AT_ALL_DYADIC_DEGREES.md)
+has complete actual graph arithmetic with a degree-priced dyadic index.
+For this two-column family, no dyadic exponent makes the declared full-sphere
+first-slope gate pass when B/g>=8s. Numerical degree remains charged;
+different banks, references and evaluation factors remain outside this bound.
+
+[An explicit free-source shell](PRESCRIBED_DYADIC_SHELL_AND_FREE_SOURCE_VALUE_MODULE_GAIN.md)
+has ordinary and R-value span exactly pi^(n/4)R at grade n/8 inside
+pi^(n/4-1)R. Two actual shell words and their rotations acquire the complete
+linear module, giving coefficient index gain 2 and power-feature R-index
+gain 2^h. The ambient sublattice pi^(n/4-1)R has minimum 2, and the gain alone supplies no vanishing
+equation or new growing-minimum family.
+
+[An exact local separation](PRESCRIBED_SHELL_LOCAL_POINTS_AND_ALL_DEGREE_GRADE_IMAGE_SEPARATION.md)
+shows that this free-shell coefficient cannot come from any finite-degree
+polynomial integral on the specified unbounded congruence source and then
+restricted modulo q0-B. The local construction applies to every canonical
+unitary ideal, but the asserted global coefficient gain is the free-source
+control. Finite-shell interpolation and direct value-module acquisition
+remain outside the separation.
+
+These results distinguish actual finite-shell arithmetic from local grade
+images. They do not establish an original-minimum-retaining shell reduction
+or unrestricted exact SVP.
+
 ## Affine reading banks, simultaneous offsets and graph arithmetic (10 December 2026)
 
 [Exact affine reading slices](AFFINE_READING_SLICES_AND_PERTURBED_SEMILINEAR_BINARY_BANKS.md)
