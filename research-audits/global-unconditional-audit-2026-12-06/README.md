@@ -5,6 +5,57 @@ promised-family algorithms and new equivalent oracle problems do not count as
 completion. This audit checks that boundary, tests proposed approaches and
 improves a concrete implementation without claiming a general solver.
 
+## Complete classical arithmetic on minimum-preserving sources at fixed rank (9 December 2026)
+
+[Marked pseudobases and primitive banks](MARKED_PSEUDOBASES_AND_FIXED_RANK_PRIMITIVE_CHARACTER_BANKS.md)
+start from the actual integral mark and any invariant positive rational
+Gram, at every fixed ring rank r. An input-only ideal splitting acquires
+an actual pseudobasis using integer normal forms, without principalizing
+ideals or factoring norms. The source excluding (2+i)L and (2-i)L contains
+EVERY original minimum: either divisibility would give a word of one fifth
+the energy. Both the source and its membership tests are acquired from input.
+
+On this source the theorem acquires the COMPLETE ordinary integer value
+module and scalar-integrality dual for the declared raw multicharacter bank,
+including weighted invariant-energy monomials of total degree D=O(log n).
+For fixed r, quasipolynomial raw feature count and numerical physical
+degree give expected classical 2^O(log^2 n) beta^C cost, with an absolute
+original-height exponent C. All local unit/nonunit patterns are included.
+The raw-expansion cost is essential: a norm of a dense linear combination
+can have r^(n/2) terms and is not treated as one coordinate character.
+
+[The direct two-unit source](TWO_UNIT_SOURCE_MIXED_CHARACTER_BANKS_AND_FIRST_SHELL_COVERAGE.md)
+specializes this first-shell preservation to canonical unitary ideals.
+It supplies a single input-testable source in place of the lag portfolio.
+Any proper subset of the integral trace-basis readings varies freely at 5
+with one component's unit characters. With O(log n) readings and quasipolynomial
+written count and numerical tag degree, this gives the complete enlargement at 5
+of the natural R-coefficient bank even at polynomial energy degree.
+At D=O(log n), a joint paired-unit patch and normalized-trace descent give
+the COMPLETE global ordinary mixed bank, with numerical tag degree charged.
+
+[Paired divided-power transfer](PAIRED_DIVIDED_POWER_PROFILE_TRANSFER_AND_CONDITIONAL_ORDINARY_BANKS.md)
+then acquires the JOINT local module with both conjugate character families
+and profile readings. Integral divided powers retain the actual q^alpha
+slots; compression is over the base valuation ring, without inserting
+unjustified parameter multiples. The physical degree remains T0+2H,
+and the carry computation uses logarithmically many input digits at every
+output precision. A compact coefficient lattice supplies its finite conductor.
+
+An exact Fermat-mask identity uses the ORIGINAL unmasked degree conductor.
+It acquires every profile-residue branch modulo 5, including the zero tuple,
+without circular degree inflation. At low original energy degree, the global
+joint patch and normalized-trace descent give the COMPLETE ordinary
+conditional bank. For k=O(log n) trace readings and polynomial physical
+tag degree, all branches cost expected classical 2^O(log^2 n) beta^C.
+The polynomial-tag restriction belongs to this compressed conditional
+construction; merely quasipolynomial tag degree does not ensure its cost.
+
+These are complete arithmetic banks on explicit unbounded sources covering
+the first shell. They do not identify an occupied capped branch or prove
+a passing relation, geometric contraction, or a small original-word fiber.
+The unrestricted shortest-word result remains open.
+
 ## Fixed-five first-shell coverage and complete classical arithmetic (9 December 2026)
 
 [The fixed-five lag portfolio](FIXED_FIVE_LAG_RESIDUE_COVER_OF_THE_ENTIRE_FIRST_SHELL.md)
@@ -50,9 +101,11 @@ lost. This upgrades low-D UNCONDITIONED mixed-bank acquisition to ordinary
 integer modules, with deterministic strict quasipolynomial cost and
 fixed original-height exponent. Numerical physical degree remains charged.
 
-Separate marginal ring spans do not provide that joint input. In particular,
-the selected-five conditional Cartesian proof does not acquire a bank with
-both conjugate-H tag families, so its ordinary conditional upgrade is open.
+Separate marginal ring spans do not provide that joint input. The selected-five
+Cartesian proof alone does not acquire both conjugate-H tag families.
+[Paired divided-power transfer](PAIRED_DIVIDED_POWER_PROFILE_TRANSFER_AND_CONDITIONAL_ORDINARY_BANKS.md)
+supplies the joint ordinary conditional upgrade under its polynomial physical
+tag-degree and low original energy-degree conditions.
 All-minimum coverage by acquired arithmetic banks is now proved in the
 stated canonical setting. A passing mixed relation and a sufficiently small
 original-word recovery fiber on a minimum-bearing branch remain unproved.
