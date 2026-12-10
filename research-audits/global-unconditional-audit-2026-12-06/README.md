@@ -5,6 +5,48 @@ promised-family algorithms and new equivalent oracle problems do not count as
 completion. This audit checks that boundary, tests proposed approaches and
 improves a concrete implementation without claiming a general solver.
 
+## Gaussian norm divisions and the boundary of profile-only arithmetic (9 December 2026)
+
+[Normalized Gaussian norm divisions](NORMALIZED_GAUSSIAN_NORM_ENERGY_DIVISION_AND_PHASE_SCOPE.md)
+acquire a possibly fractional Gaussian generator beta of the relative ideal
+norm of a canonical unitary ideal I, with beta bar(beta)=1. The normalized
+U(x)=N_(K/Q(i))(x)/beta is Gaussian-integer-valued on the actual source.
+At a supplied prime p congruent5 modulo2n, every nonzero energy residue
+forces U to be a unit at both Gaussian places. Consequently
+(U^(p-1)-1)/p is integral on that entire residue source. Its physical degree
+is (n/2)(p-1); numerical p and original height are charged. Obtaining the
+prime and residue witnesses remains a separate operation.
+
+This particular division and its powers do not give a strict continuous
+certificate through any occupied profile of a nonprincipal I. On a fixed
+profile its exact supremum is (|U|^(p-1)+1)/p, and every actual nonzero word
+has |U|^2>=2n+1. Mixed cancellations and actual capped value modules remain
+outside this single-polynomial calculation.
+
+[Simultaneous local profile and norm values](NORMALIZED_DENSE_NORM_AND_FULL_PROFILE_LOCAL_VALUE_EQUALITY.md)
+show that adding U does not restore ideal-class dependence to complete
+profile-polynomial arithmetic. Set J=I intersect R, choose a Gaussian
+generator a of N_(K/Q(i))(J), and fix beta=a/bar(a). At every rational prime
+there exists a generator b_p of I_p satisfying
+b_p bar(b_p)=1 and N_(K/Q(i))(b_p)=beta. Multiplication by b_p preserves
+the entire profile h=x bar(x) and sends U to the free-source relative norm.
+The dyadic existence argument uses the norm-reciprocity criterion;
+no algorithm for these prescribed local generators is claimed.
+
+Thus every SAME finite polynomial feature bank in (h,U) has exactly the
+same ordinary integer value module on I as on R. This also holds after
+any fixed system of profile residue conditions, including dyadic moduli
+and finite unions of allowed tuples. Ordinary scalar duals and ring-valued
+coefficient duals are distinguished. Numerical degree and dictionary size
+are not made free, and this equality is not a new general acquisition bound.
+
+The equality does not identify exact global profile fibers, exact energy
+grades or capped words. Original additive readings and holomorphic word tags
+are generally transformed by b_p and remain outside it; the mixed
+finite-window acquisition retains those class-dependent coefficients.
+Useful contraction and a small original-word fiber on a minimum-bearing
+branch remain unproved.
+
 ## Mixed finite-window arithmetic and uniform conditional transfer (9 December 2026)
 
 [Finite-window invariant energies](FINITE_WINDOW_INVARIANT_ENERGIES_AND_UNITARY_IDEAL_VALUE_MODULES.md)
