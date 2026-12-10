@@ -5,6 +5,42 @@ promised-family algorithms and new equivalent oracle problems do not count as
 completion. This audit checks that boundary, tests proposed approaches and
 improves a concrete implementation without claiming a general solver.
 
+## Exact quadratic modules on sufficiently large even shells (10 December 2026)
+
+[The exact quadratic shell module](EXACT_QUADRATIC_VALUE_MODULES_ON_SUFFICIENTLY_LARGE_EVEN_SHELLS.md)
+is acquired with actual word generators on every positive integral unimodular lattice
+of ordinary dimension D>=16, at every even grade above a computed threshold.
+Given a true basis of lengths at most B0, both that numerical threshold and
+the non-height cost are polynomial in 2D B0; the expected bit cost retains
+a fixed polynomial in the original input height and log(2+g).
+The construction is classical given this basis. On the stated fixed-ring-rank
+marked inputs, separately paid quantum short-basis preprocessing supplies
+polynomial B0. It is the only quantum preprocessing needed here.
+
+[Actual same-grade rectangles](LARGE_EVEN_SHELL_QUADRATIC_RECTANGLES_AND_POLYNOMIAL_MODULE_EXPONENT.md)
+supply 1536D times the full integral constant/linear/quadratic feature lattice
+subject to the energy identity. A prime-power residue dynamic program retains
+actual records, and the large-grade constructors lift polynomially many of
+them to original shell words. Their HNF span is the complete unsaturated
+integer value module; written output maps and coefficient duals follow.
+The higher-degree extension is only a finite-precision module theorem at its
+charged feature width and numerical modulus. No first-grade threshold,
+complete higher-degree integral module, or unrestricted exact-SVP theorem follows.
+
+[One constant and one Galois product](CONSTANT_GALOIS_PRODUCT_ENERGY_IMAGE_AND_COMPLETE_READOUT.md)
+have a complete all-finite-lift energy image of index four on canonical unitary
+ideals, already attained by the dictionary {1,q,x gamma(x)}. A useful supplied
+equation has a paid original rank-four reader. The natural full-sphere first
+scale is one at integer grades B>=2; the compatible-metric first-term test
+cannot pass there. A [separate member-wise bound](CONSTANT_GALOIS_PRODUCT_ALL_INTEGER_GRADE_MEMBER_BOUND.md)
+also covers B=1, without extending the determinant claim to that grade or
+excluding smaller reading-conditioned references.
+
+[Fixed sections of integral involutions](UNIMODULAR_INVOLUTION_FIXED_SECTIONS_AND_ORTHOGONAL_BLOCK_RANKS.md)
+have discriminant groups killed by two. Every nonzero block in an actual orthogonal
+lattice decomposition has rank at least mu(L)/2. This limits the specified
+small-block reader on linear-minimum inputs; it does not bound other methods.
+
 ## Exact shell modules, ternary routes and one-energy images (10 December 2026)
 
 [The central dyadic discriminant](CENTRAL_DYADIC_DISCRIMINANT_GAUSS_SUMS_AND_MIDDLE_COEFFICIENT_DEPENDENCY.md)
