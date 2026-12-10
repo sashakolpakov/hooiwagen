@@ -1,0 +1,22 @@
+# One affine representative per root orbit on a primitive stratum
+
+Let \(L\) be a projective lattice of rank \(r\) over \(R=\mathbb Z[\zeta_{2n}]\), with \(n\ge2\) a power of two and any written positive rational invariant squared norm. Write \(\pi=1-\zeta\). Every nonzero word has \(2n\) distinct root rotations. On each primitive valuation and pivot stratum, **one explicitly computed affine additive coset contains exactly one word of every such orbit**. All \(2n\) digit labels have exactly the same mass for every rotation-invariant summable weight on that stratum, even when concentrated at the unknown first grade.
+
+The mark supplies the zero digits without estimating a cold Gaussian. For the first shell, at most \(rn/2\) nonempty or empty affine problems suffice. The comparison with arbitrary prescribed ports, and the optimization inside the resulting cosets, remain substantive. This refines the consecutive pivot-bit construction by keeping the last sign bit in an affine chart. [Two-bit search and fixed temperature](SHORTEST_WORD_FROM_TWO_PARITY_BITS_OF_A_CENTERED_GAUSSIAN.md)
+
+## The last ramified digit
+
+For a word of exact valuation \(v\), put \(y=\pi^{-v}x\) and take a local \(R/\pi^{n+1}\)-basis of \(L/\pi^{n+1}L\). Choose the first coordinate of \(y\) which is a unit and denote it by \(u\). Its residue is one. The coordinates before it have zero residue. These tests partition the primitive words and are invariant under every root rotation. The pivot can be written uniquely
+\[
+              u=1+\pi h\pmod{\pi^{n+1}},\qquad
+              h\in R/\pi^n R=\mathbb F_2[\pi]/(\pi^n).
+\]
+The equality of rings follows from \((2)=(\pi^n)\), total ramification and the length of the quotient. In particular the \(n\) coefficients of \(h\) are binary **affine readings** on the unit pivot domain, including the coefficient of \(\pi^{n-1}\). Treating the entire ring modulo \(\pi^{n+1}\) as having characteristic two would give an incorrect last step.
+
+Prescribe one coefficient of \(h\) at each index \(2^j-1\), \(0\le j\le\log_2 n\). For \(j<\log_2 n\), the binomial expansion of \((1-\pi)^{2^j}\) shows \(v_\pi(\zeta^{2^j}-1)=2^j\); every intermediate binomial coefficient is even. At the last step \(\zeta^n=-1\) and the valuation is \(v_\pi(2)=n\). Thus multiplying any unit pivot by \(\zeta^{2^j}\) preserves all coefficients of \(h\) below index \(2^j-1\) and toggles that coefficient. Select the binary digits of the rotation exponent in increasing order. At each step there is exactly one choice producing the prescribed bit. This proves bijectivity between the \(2n\) rotations of an individual word and the \(2n\) label tuples. Each next bit is exactly fair conditional on all previously selected bits and on the stratum for an invariant distribution. The inverse sends a word to its chosen representative by these same digit operations.
+
+The digit conditions are linear on \((u-1)/\pi\), and the pivot class and earlier nonunit coordinates are affine or linear modulo \(\pi\). Their joint preimage is one affine coset of an ordinary full-rank sublattice in the original coordinates. A local basis can be acquired by taking a basis modulo \(\pi L\), lifting its \(r\) vectors to \(L\), and using their scalar multiples modulo \(\pi^{n+1}L\). The lifts generate by Nakayama, and the finite source and target have equal size \(2^{r(n+1)}\). This is a proof of invertibility; modular coordinate inversion uses ordinary Smith or Hermite form, without enumerating that size. Multiplication by \(\pi^v\) transports the affine formula back to \(x\). For a shortest word \(v<n/2\), since \(\pi^{n/2}L=(1-i)L\) and division by \(1-i\) would halve its squared length. All basis, chart and congruence computations thus have polynomial original bit cost.
+
+At high minimum the number of possible words remaining inside a single normalized coset can still be large. The factor \(2n\) is sharp for a selector covering every orbit of unit residues modulo \(\pi^{n+1}\): the root action is free there, and any transversal needs one residue per orbit. This count does not constrain a construction required to hit only one minimum.
+
+For a finite check, the action on the pivot parameter is \(h\mapsto1+(1+\pi)h\) modulo \(\pi^n\). Exhausting the binary polynomials for \(n=2,4,8,16\) gave respectively 1, 2, 16 and 2,048 rotation orbits. In each orbit every projected tuple occurred exactly once, including the last sign digit.
