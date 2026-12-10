@@ -5,6 +5,47 @@ promised-family algorithms and new equivalent oracle problems do not count as
 completion. This audit checks that boundary, tests proposed approaches and
 improves a concrete implementation without claiming a general solver.
 
+## Whole-prefix equations and large-bank affine labels (9 December 2026)
+
+[Canonical prefixes and affine decoding](CANONICAL_LOW_SLOPE_PREFIXES_AND_AFFINE_LABEL_DECODING.md)
+extract the whole coefficient prefix with kappa delta_i<1 as equations on
+the eligible original source. This uses the inherited semistable evaluation
+lemma without a short-vector factor; the returned basis may be long. Exact
+constant-lattice checks, an integral section and rational H-projection give
+joint affine labels on the constants quotient. The primary dual decoder
+handles a small-rank prefix when 4 kappa delta<1, with a fixed-parameter
+correlated-list extension.
+
+[Ordinary integral-dual content](ORDINARY_INTEGRAL_DUAL_CONTENT_AND_LARGE_BANK_AFFINE_LABEL_DECODING.md)
+provides a different gate without a small coefficient-module-rank condition.
+Let D be the ACTUAL quotient dual, c the rational gcd of all entries of its
+Gram, and kappa its centered squared-label error bound. If kappa<=c, the
+primary integral-lattice radius-one decoder acquires every label with high
+probability, using advice acquired from that same Gram. There are at most
+binom(d+5,4) labels in ordinary dimension d. All returned labels are valid,
+but omissions are not recognized: an empty output is a bounded-error result.
+
+There is also a deterministic classical alternative when a supplied integer
+matrix V satisfies V^t V=B for the ACTUAL normalized dual Gram B. Rounding
+Vt and testing at most O((h+1)^4) changes gives the exact closed-radius list,
+with h the written row count. Integral diagonal Grams have a polynomial-size
+binary construction; supplied tensor embeddings charge their row products.
+An arbitrary integral Gram need not admit such an embedding, and scaling
+the Gram changes the radius gate.
+
+The general quantum decoder's time is quasipolynomial in d with a fixed original-height exponent.
+Polynomial d gives strict exp(O(log^2 n)) structural time; quasipolynomial d
+gives general quasipolynomial time. The R-valued specialization retains
+normalized-trace duality and correlated R-linear labels. Linear readings
+yield actual affine sections; nonlinear fibers keep their separate reader
+costs. All acquisition, degree, advice, failure and portfolio costs are paid.
+
+The earlier quantum report's norm-short bounds remain correct, but are not
+the strongest equation supplier. These two measured gates do not assert
+that every input has a useful passing minimum-bearing branch. Their explicit
+passing examples isolate elementary points and are not new high-minimum
+SVP families. Uniform adequacy and affordable nonlinear recovery remain open.
+
 ## Quantum coefficient extraction and complete classical ranges (9 December 2026)
 
 Two source audits separate complete algorithms in proved regimes from the

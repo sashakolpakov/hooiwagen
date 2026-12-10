@@ -18,6 +18,19 @@ cost of putting sufficient weight on a minimum, or of a Hamiltonian path
 that achieves this. None of the obstructions below is a general quantum
 lower bound.
 
+**Subsequent equation-supplier companions.** The norm-short bounds below
+remain correct. [Canonical prefixes and affine labels](CANONICAL_LOW_SLOPE_PREFIXES_AND_AFFINE_LABEL_DECODING.md)
+extract the entire vanishing low-slope prefix without the short-vector factor
+and decode joint affine labels on a small-rank quotient. The separate
+[ordinary integral-dual content gate](ORDINARY_INTEGRAL_DUAL_CONTENT_AND_LARGE_BANK_AFFINE_LABEL_DECODING.md)
+uses the primary radius-one decoder without a small module-rank restriction,
+when the actual centered error is at most the dual Gram content. Its list
+completeness is bounded-error. A verified integer-coordinate embedding of
+the actual normalized dual Gram instead gives an exact classical list by
+rounding and at most four coordinate changes, with ambient dimension paid.
+Both retain exact acquisition and readout costs; a useful passing
+minimum-bearing branch remains unproved.
+
 ## 1. Actual target and sources recovered
 
 Write `n` for the dyadic field degree, `r` for the original fixed module rank,
