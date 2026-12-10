@@ -5,6 +5,27 @@ promised-family algorithms and new equivalent oracle problems do not count as
 completion. This audit checks that boundary, tests proposed approaches and
 improves a concrete implementation without claiming a general solver.
 
+## Ordinary unimodular preprocessing for large shells (10 December 2026)
+
+[The ordinary preprocessing corollary](ORDINARY_UNIMODULAR_PREPROCESSING_AND_EXACT_LARGE_SHELL_MODULES.md)
+extends the large-even-shell module algorithm to every written positive
+integral unimodular Gram, with no supplied mark or short basis.
+Primary Theorem 1.4(a) supplies independent primal words of length at most
+12D; the existing primitive-prefix conversion gives a true basis of lengths
+at most 12D^2, with polynomial original-coordinate bit cost.
+
+For D>=max(16,2d+12), the exact integer module of all ordinary monomials
+through degree d is computed at every even grade above an acquired threshold.
+For d=O(log D), the threshold and post-basis numerical work are bounded by
+general exp(O(log^4 D)), with a fixed polynomial in original input bits and
+log(2+g). The exact module and its identities are returned in the submitted
+coordinates; the module is not replaced by its saturation.
+
+The single quantum preprocessing stage is Las Vegas and its expected cost
+is charged. Threshold and module-only arithmetic are deterministic afterward;
+optional actual shell-word generators retain their expected classical lifting
+cost. This supplies neither first-shell coverage nor unrestricted exact SVP.
+
 ## Deterministic module arithmetic and affine-cube scope (10 December 2026)
 
 [The local-to-global module formula](LOCAL_GLOBAL_LARGE_SHELL_VALUE_MODULES_AND_DETERMINISTIC_GRADE_ARITHMETIC.md)
@@ -47,8 +68,9 @@ Given an actual basis of lengths at most B0, the threshold and expected cost
 are (2D d B0)^O(d^2) m_d^O(1), with the displayed feature-width factor and a
 fixed polynomial in original input bits and log(2+g). For polynomial B0 and
 d=O(log D), this is general exp(O(log^4 D)) time, not strict log-squared time.
-The construction is classical given the basis; applicable marked short-basis
-preprocessing is separately paid. These are sufficiently large whole even
+The construction is classical given the basis. The ordinary unimodular
+preprocessing corollary above supplies a polynomial-length basis from any
+written integral unimodular Gram, at its separately paid quantum cost. These are sufficiently large whole even
 shells. First-shell coverage and unrestricted exact SVP remain unproved.
 
 ## Exact quadratic modules on sufficiently large even shells (10 December 2026)
@@ -59,9 +81,10 @@ of ordinary dimension D>=16, at every even grade above a computed threshold.
 Given a true basis of lengths at most B0, both that numerical threshold and
 the non-height cost are polynomial in 2D B0; the expected bit cost retains
 a fixed polynomial in the original input height and log(2+g).
-The construction is classical given this basis. On the stated fixed-ring-rank
-marked inputs, separately paid quantum short-basis preprocessing supplies
-polynomial B0. It is the only quantum preprocessing needed here.
+The construction is classical given this basis. The ordinary unimodular
+preprocessing corollary above supplies polynomial B0 for every written
+integral unimodular Gram using primary Theorem 1.4(a); this is the only
+quantum preprocessing needed here.
 
 [Actual same-grade rectangles](LARGE_EVEN_SHELL_QUADRATIC_RECTANGLES_AND_POLYNOMIAL_MODULE_EXPONENT.md)
 supply 1536D times the full integral constant/linear/quadratic feature lattice
