@@ -5,6 +5,27 @@ promised-family algorithms and new equivalent oracle problems do not count as
 completion. This audit checks that boundary, tests proposed approaches and
 improves a concrete implementation without claiming a general solver.
 
+## Acquired nonannihilating and anisotropic metric families (10 December 2026)
+
+[The A2 correction](NONANNIHILATING_VERONESE_CORRECTION_AND_AN_EXACT_A2_UNIT_METRIC.md)
+acquires the unique integral positive Gram in its full one-parameter family.
+Its Veronese-ideal correction preserves every pure value without annihilating
+the protected tag. [The one-direction processor](ONE_VERONESE_IDEAL_DIRECTION_AND_EXACT_INTEGRAL_POSITIVE_METRIC_ACQUISITION.md)
+decides each declared correction family by exact integrality and positivity,
+at polynomial written-bit cost. Its only useful grade is the acquired value
+content; it requires no numerical grade or parameter scan.
+
+[Weighted paths](WEIGHTED_PATH_LATTICES_AND_UNIMODULAR_QUADRATIC_TAG_METRICS.md)
+and [connected graph Dirichlet forms](GRAPH_CUT_TENSOR_METRICS_AND_VERIFIED_ANISOTROPIC_PERTURBATIONS.md)
+have input-acquired integral quadratic-tag metrics retaining every minimum.
+The graph proof supplies its own rational tree-packing construction and
+also handles a verified perturbation class, including some positive
+off-diagonal inputs, with final comparison in the original metric.
+These families already have explicit classical unit/minimum readers and
+bounded normalized minimum; unrestricted coverage remains open.
+The [manuscript addendum](../../manuscript/advent-2026-working/ACQUIRED_METRIC_FAMILIES.md)
+explains their place in the metric-to-original-word pipeline.
+
 ## Rational tag descent and the working Advent manuscript (10 December 2026)
 
 [Finite reading labels and one-sign integral shear metrics](FINITE_READING_LABELS_AND_ONE_SIGN_INTEGRAL_SHEAR_METRICS.md)
