@@ -6,6 +6,8 @@ The subsequent [acquired-family addendum](ACQUIRED_METRIC_FAMILIES.md) now recor
 
 The [primitive-suspension chapter](PRIMITIVE_SUSPENSION_TAGS.md) additionally proves uniform acquired anchor/tag coverage on ordinary positive integral unimodular inputs of rank at least five, exact actual value lattices and a complete elementary original rank-two reader. Its remaining condition is source-derived successful integral metric supply; the historical report below is unchanged.
 
+The [integral-neighbor and finite-fiber chapter](INTEGRAL_NEIGHBORS_AND_FINITE_ISOMETRY_FIBERS.md) now proves exact neighbor readout, coherent advice cleanup, ordinary decomposition from a short primal frame, prescribed-residue isometry and complete small-discriminant fibers. The separate [common-address conversion](../../research-audits/global-unconditional-audit-2026-12-06/CHOSEN_CENTRAL_CHARACTERS_AND_CANONICAL_ADDRESS_GROUPOID_CONVERSION.md) retains an isometry-groupoid kernel; neither result supplies a minimum-bearing address. The historical report below is unchanged.
+
 ## 1. What exists and what does not
 
 The published `manuscript/exact-decoding.tex` is *Small Carries, Large Moduli*, dated 5 December 2026. Its abstract concerns power gadgets, measured dyadic ideal families, sparse principal generators, hardness boundaries and uniform graph families. Its initial lattice/HNF/SNF explanation and original-coordinate conventions are reusable background. It is not the new Advent quantum article. Current `manuscript/GUIDE.md` explicitly states that general fixed-rank exact SVP remains open and that the reference volume imports external algorithms. No Advent-dated manuscript or class-state/Simon/Regev decoder chapter was found in the manuscript source search.

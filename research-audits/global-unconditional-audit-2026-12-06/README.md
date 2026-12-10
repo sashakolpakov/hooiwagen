@@ -5,6 +5,34 @@ promised-family algorithms and new equivalent oracle problems do not count as
 completion. This audit checks that boundary, tests proposed approaches and
 improves a concrete implementation without claiming a general solver.
 
+## Integral neighbors, finite isometry fibers and common groupoid states (10 December 2026)
+
+[Integral neighbors](COMMENSURABLE_SHORT_LINES_AND_COMMON_ACTION_CLASS_STATES.md)
+turn a primitive original word of grade c into an actual unit with exact
+original-coordinate readout. [Coherent advice cleanup](COHERENT_SHORT_ADVICE_CLEANUP_AND_BINARY_HEIGHT_NEIGHBOR_COSTS.md)
+prices their class-state preparation and complete unit lists at polynomial
+binary-height cost in c. [Ordinary summand acquisition](ORDINARY_SUMMANDS_OF_LOW_MODULUS_SUBLATTICES_AND_REFLECTION_INCIDENCE.md)
+also handles written intermediate lattices, charging its numerical modulus.
+
+[Parity-glue isometry and finite fibers](PARITY_GLUE_ISOMETRY_AND_DISCRIMINANT_FIBER_ACQUISITION.md)
+acquire every original basis above a supplied mod-four class label through
+a discriminant group of order c^2. [Bottom parity normalization](BOTTOM_PARITY_FIBERS_AND_EXACT_ATOM_SIGN_NORMALIZATION.md)
+handles the remaining atom-sign multiplicities without enumerating the signs.
+[Chosen-character conversion](CHOSEN_CENTRAL_CHARACTERS_AND_CANONICAL_ADDRESS_GROUPOID_CONVERSION.md)
+then constructs a common canonical-address representation through all central
+layers down to modulus four, with exact cross-address isometry kernels and
+quasipolynomial cost for odd c<=N. Its two-address transporter consequence
+also follows from the simpler parity-glue decoder.
+
+These are acquired operations on supplied addresses and coarse labels.
+They do not select a minimum-bearing class. The
+[uniform-address estimate](OCCUPIED_NEIGHBOR_ADDRESSES_AT_THE_ACTUAL_FIRST_GRADE.md)
+quantifies the mass of occupied addresses for that particular preparation;
+it is not a bound on all quantum algorithms or input-dependent distributions.
+The [new manuscript chapter](../../manuscript/advent-2026-working/INTEGRAL_NEIGHBORS_AND_FINITE_ISOMETRY_FIBERS.md)
+proves the neighbor, cleanup, ordinary-decomposition and prescribed-residue
+isometry/fiber algorithms, with their original-height and error costs.
+
 ## Acquired primitive suspension tags on ordinary unimodular inputs (10 December 2026)
 
 [The sparse Bezout anchor bank](SPARSE_BEZOUT_ANCHORS_AND_PRIMITIVE_QUADRATIC_SUSPENSION_TAGS.md)

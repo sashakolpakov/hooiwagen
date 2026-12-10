@@ -15,6 +15,8 @@ Read the chapters in this order:
 7. [Acquired metric families](ACQUIRED_METRIC_FAMILIES.md): nonannihilating A2 corrections, an exact one-direction processor, and anisotropic path/graph banks with verified original-minimum retention.
 8. [Primitive suspension tags](PRIMITIVE_SUSPENSION_TAGS.md): an acquired anchor bank on every ordinary integral unimodular input of rank at least five, exact value lattices and a complete rank-two reader, with successful metric supply stated separately.
 
+9. [Integral neighbors and finite isometry fibers](INTEGRAL_NEIGHBORS_AND_FINITE_ISOMETRY_FIBERS.md): exact original units, coherent short-advice cleanup, ordinary orthogonal decomposition and acquired mod-four isometry fibers; successful-neighbor selection remains separate.
+
 The quantum part is the repeated ordinary unit/summand extraction subroutine, including its advice bootstrap and amplification. It is not a single gate/call or an unrestricted shortest-vector algorithm. Actual rational-tag acquisition, the two-form metric bank and projective original-word recovery are classical. Standard finite-gate compilation and exact integer linear algebra remain explicit foundations; Section 5 of the introduction gives the bank's rectangle-counting and witness algorithm without an integer-hull import.
 
 The earlier chapters state obligations for their successors; Chapters 4--6 now discharge them. The [historical construction plan](CONSTRUCTION_MAP.md) preserves the original dependency report under a current-status preface. The [global audit](../../research-audits/global-unconditional-audit-2026-12-06/README.md) continues to state that unrestricted exact SVP remains open.
