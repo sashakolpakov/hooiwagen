@@ -1,0 +1,53 @@
+# Exact shortest words from the supports of a regular residue code
+
+Let \(L\subseteq\mathbb Z^D\) be given by a full-rank integer basis, with \(q(x)=\sum_i w_i x_i^2\) for positive rational \(w_i\). At a supplied prime \(p\), compute the actual code \(C=L\bmod p\) and a parity-check matrix over \(\mathbb F_p\). Suppose the column matroid of that check is regular. Let \(\delta\) be its least circuit weight, with value \(+\infty\) if \(C=0\), and \(w_{\min}=\min_i w_i\). For \(\mu=\min q(L\setminus\{0\})\), put
+\[
+               A=\max(1,\mu/\delta),\qquad K=\mu/(p^2w_{\min}).
+\]
+There is a deterministic exact shortest-word algorithm with cost
+\[
+           (2+D)^{\,O(A\log(2+A)+K)}\operatorname{poly}(\text{input bits}).
+\]
+For \(L\) the whole inverse image of its code, \(K\le1\). Field symbols and signs can be arbitrarily rescaled in the code representation. The algorithm uses circuit *supports* and decodes their actual symbols in the original code. It also checks the full integer lattice when the residue constraint captures only part of its membership conditions.
+
+For the marked SVP question this gives a direct classical algorithm on any coefficient presentation passing the displayed cost. An arbitrary invariant rational Gram can first be reduced in polynomial bit time to a full integral coefficient submodule, with grade separation preserving shortest-word search. The numerical ratios in this theorem are those of the resulting chart. [Coefficient reduction for marked lattices](../../COEFFICIENT_REDUCTION.md)
+
+## Recognizing the matroid and listing supports
+
+Put the check in standard form \([I\ B]\), dropping redundant rows. Take the binary support \(N\) of \(B\) and compute a Camion signing \(T\). Check total unimodularity of \(T\) and test by propagation along its bipartite support graph whether \(B\) is obtained from \(T\bmod p\) by nonzero row and column scalings. Each is a polynomial bit test. A passing test proves equality of labelled matroids, including for restrictions. If the original matroid is regular, its binary standard form on the chosen basis has this same support, since each fundamental circuit is intrinsic. It has a TU signing; Camion signing then gives one up to signs of rows and columns. On every induced even cycle of the support graph, the two alternating products in the corresponding determinant cancel for the signing. They cancel for \(B\) too, since vanishing of the minor is a basis-exchange rank test in the same matroid. Thus the entrywise ratios satisfy the row/column scaling equations on each induced cycle, hence on all cycles by splitting at chords. Propagation succeeds. Loops, isolated rows and coloops cause no test failure. [Camion signing](https://discopt.github.io/cmr/camion.html) · [TU recognition](https://discopt.github.io/cmr/tu.html)
+
+At cap \(U\), write \(a=\max(1,U/\delta)\). A nonzero residue word of a physical \(x\) through \(U\) has support \(S\) of weight at most \(U\). Its restriction has no coloop, since the codeword gives a dependence nonzero on every column. Write \(d\) for the nullity of the restriction. By Knauer's cycle-space theorem it has a circuit basis of element congestion at most \(c\log(2+d)\), with an absolute constant, including \(d=1\). This basis covers \(S\). Indeed each element belongs to a circuit, and its coordinate on the binary cycle space cannot vanish on every basis member. Its \(d\) circuits each cost at least \(\delta\). Thus
+\[
+ d\delta\le cU\log(2+d),\qquad d=O(a\log(2+a)).
+\]
+The sum of their rounded costs \(\lceil w(\mathcal C)/\delta\rceil\) is at most \(c(U/\delta)\log(2+d)+d=O(a\log(2+a))\). Only the existence of the basis is needed. [Knauer, Theorem 1.5](https://arxiv.org/html/2609.02080v2)
+
+The signed ternary kernel of \([I\ T]\) supplies every circuit support. A pinned prefix LP minimizes weighted \(\ell_1\) in this kernel using positive and negative variables bounded by one, with identity bounds and pins. TU gives integral optima; positive weights remove overlap where the sign is unpinned. A prescribed zero pins both variables zero; a prescribed sign pins that literal pair. Test each nonzero coordinate sign to compute \(\delta\). At a general weight budget visit only feasible prefixes, with at most \(O(D)\) LPs per signed output plus the initial test. A signed ternary kernel word decomposes into sign-compatible disjoint oriented circuits. This follows by subtracting a primitive extreme ray of its kernel sign cone, whose nonzero entries have magnitude one by TU. Streit's weighted circuit bound gives \((2+D)^{O(j)}\) oriented circuits of weight at most \(j\delta\). Integer compositions of total rounded cost at most \(2j\) therefore bound the entire signed list by \((2+D)^{O(j)}\). Discard nonminimal supports after enumeration. Positive rational weights can be globally scaled to integers using polynomially many bits. This LP listing is also used in the earlier two-arm binary-glue algorithm. [Streit, Theorem 1](https://arxiv.org/html/2611.15755v1) · [Signed prefix listing](REGULAR_BINARY_GLUE_FLOORS.md)
+
+Enumerate ordered sequences of listed circuits with total rounded cost \(O(a\log(2+a))\) and take their unions. The product bound just proved, summed over integer compositions, gives \((2+D)^{O(a\log(2+a))}\) trials. A computable alternative to choosing the budget from the absolute theorem constant is to enumerate unions incrementally, keeping only unions of weight at most \(U\), and to deduplicate by support. Adjoin every listed circuit of weight at most \(U\) until closure. All retained unions are coloop-free restrictions and have the bounded-cost basis just proved. Thus their number satisfies the same bound, and checking all outgoing adjunctions from each union preserves it. This version requires no unknown basis and no search for the congestion constant.
+
+## Recovering field symbols and actual integer lifts
+
+For each retained union \(S\), shorten the **original** code to words supported in \(S\) by linear algebra over \(\mathbb F_p\). Its dimension is the same \(d\) just bounded. The positions with \(w_i\ge\delta/(2D)\) give an injective coordinate projection on this code, since all lighter positions together have weight less than \(\delta\) and cannot support a nonzero codeword. Select \(d\) independent readings among these positions. For a physical word through \(U\) the absolute reading is at most \(\sqrt{2Da}\). Try their integer values through this bound, reduce modulo \(p\), and solve the shortened code for the full residue. The count \((1+2\sqrt{2Da})^d\) is \((2+D)^{O(a\log(2+a))}\). For \(a>D\) use also \(d\le D\). No loop over the numerical field size is required. Include the zero residue separately, including when the entire code vanishes.
+
+Choose a centered integer representative \(c_i\) of every residue. For \(x=c+pz\) one has \(|p z_i|\le 2|x_i|\), since \(|c_i|\le|x_i|\). Thus \(\|z\|_1\le\|z\|_2^2\le4U/(p^2w_{\min})\). Enumerating sums of at most this many signed unit coordinates includes every correction; for a bound below one only zero is needed. Check membership in the actual HNF of \(L\), nonzeroness and \(q(x)\le U\). Repeated candidates can be discarded. On a full Construction A lattice the centered lift suffices for minimizing over each nonzero residue, and the cheapest pure multiple has grade \(p^2 w_{\min}\). General membership is necessary for proper sublattices. The support and correction loops also allow all ties to be retained, using the correction loop for ties at the endpoints of the centered interval.
+
+For search without a supplied cap, start at \(w_{\min}\) and double up to the squared length of any nonzero input basis vector, capping the last trial there. The first occupied tested cap is at most \(2\mu\); minimize over its verified candidates. The number of trials is polynomial in the written bit length. A useful prime can be measured per cap, independently of the unknown minimum. For a full lattice all prime divisors of its determinant can be tried after one quantum integer factorization, plus one prime outside that support where the code is full. A supplied prime or a prescribed polynomial list avoids this quantum preprocessing. For arbitrary sublattices, outside-support primes all have full code and thus identical girth; a binary-large prime controls the correction bound there.
+
+## What this test costs on high normalized minima
+
+Let \(d=\dim C\), \(r=D-d\), and sort the weights increasingly. If \(d>0\), the restriction to the \(i>r\) cheapest columns has nullity at least \(i-r\). Summing weights in its low-congestion circuit basis gives
+\[
+                  (i-r)\delta \le c\log(2+D)\,i w_i .
+\]
+No coloop-free hypothesis is needed for this inequality. Hence the product of the largest \(d\) weights is at least \((\delta/(c\log(2+D)))^d/\binom Dd\). Reduction modulo \(p\) gives \([\mathbb Z^D:L]\ge p^r\). Writing \(g(L)=(\det\operatorname{Gram} L)^{1/D}\), so that \(g(L)^D=[\mathbb Z^D:L]^2\prod_i w_i\), yields
+\[
+            \mu/g(L)\le 2\max\{K,\ cA\log(2+D)\}.
+\]
+When \(d=0\), use \(g(L)\ge p^2 w_{\min}\) directly. Thus a linear normalized minimum forces a large declared parameter in every weighted coefficient chart with regular check and the same normalized minimum. This restriction on the cost test does not give a running-time lower bound for other solvers or for a chart compiler that changes the normalized minimum.
+
+## A marked finite check
+
+In \(\mathbb Z[\zeta_{32}]\), put \(\eta=\zeta_{32}^2\) and write \(x=V_0(\eta)+\zeta_{32}V_1(\eta)\). In each eight-coordinate packet impose that the coefficient vector modulo 17 is a multiple of \((3^i)_{0\le i<8}\). Multiplication by \(\eta\) preserves that code since \(3^8=-1\bmod17\), and the original mark exchanges the two packets with this wrap. The least supported modular circuit has eight positions, but negacyclic rotation does not make its field symbols signed units. In every nonzero packet the centered magnitudes are exactly \(1,\ldots,8\), since the eight powers represent the nonzero residues modulo sign. The complete shortest shell has grade \(204\), comprising sixteen words in each of the two possible single occupied packets. A pure multiple of 17 costs at least 289. This is an exact control on the original metric; the direct packet decomposition also solves it.
+
+An independent finite comparison used the proper sublattice of \(\mathbb Z^4\) defined by \(x_1+2x_2+3x_3=x_4=0\bmod5\) and \(x_1+x_4=0\bmod7\), with diagonal weights \(2,3,1,1\). The support, pivot and correction search at \(U=35\) and direct integer enumeration agreed on all fifteen points. Ten needed a nonzero correction to the centered mod-five representative.
