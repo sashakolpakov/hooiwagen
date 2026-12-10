@@ -17,6 +17,8 @@ Read the chapters in this order:
 
 9. [Integral neighbors and finite isometry fibers](INTEGRAL_NEIGHBORS_AND_FINITE_ISOMETRY_FIBERS.md): exact original units, coherent short-advice cleanup, ordinary orthogonal decomposition and acquired mod-four isometry fibers; successful-neighbor selection remains separate.
 
+10. [Square-norm neighbors and original coset search](SQUARE_NORM_NEIGHBORS_AND_ORIGINAL_COSET_SEARCH.md): acquired square-line banks and exact original SVP/CVP through both finite quotients, with the remaining component rank explicitly priced.
+
 The quantum part is the repeated ordinary unit/summand extraction subroutine, including its advice bootstrap and amplification. It is not a single gate/call or an unrestricted shortest-vector algorithm. Actual rational-tag acquisition, the two-form metric bank and projective original-word recovery are classical. Standard finite-gate compilation and exact integer linear algebra remain explicit foundations; Section 5 of the introduction gives the bank's rectangle-counting and witness algorithm without an integer-hull import.
 
 The earlier chapters state obligations for their successors; Chapters 4--6 now discharge them. The [historical construction plan](CONSTRUCTION_MAP.md) preserves the original dependency report under a current-status preface. The [global audit](../../research-audits/global-unconditional-audit-2026-12-06/README.md) continues to state that unrestricted exact SVP remains open.

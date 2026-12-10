@@ -5,6 +5,40 @@ promised-family algorithms and new equivalent oracle problems do not count as
 completion. This audit checks that boundary, tests proposed approaches and
 improves a concrete implementation without claiming a general solver.
 
+## Square-line neighbors, exact quotient search and Gaussian conversion (10 December 2026)
+
+[The acquired square-line bank](SQUARE_LINE_NEIGHBOR_BANKS_AND_EXACT_CYCLIC_RESIDUE_MINIMIZATION.md)
+gives polynomially many written unimodular neighbors. Processing both finite
+quotients recovers exact original SVP and CVP from any one neighbor with
+tractable orthogonal components; the cost uses the minimum, over the bank,
+of the largest component rank. No uniform small-rank bound is asserted.
+The [manuscript chapter](../../manuscript/advent-2026-working/SQUARE_NORM_NEIGHBORS_AND_ORIGINAL_COSET_SEARCH.md)
+proves this all-coset processor and its original-height budget.
+
+[Cyclic discriminant packets](SQUARE_LINE_CYCLIC_DISCRIMINANT_PACKETS_AND_RECURSIVE_SYNDROMES.md)
+identify the remaining collinear affine queries and the exact syndrome after
+a further neighbor. [Prime-neighbor pairing](PRIME_NEIGHBOR_PAIRING_AND_EXTRA_SIGN_FIXED_POINTS.md)
+constructs a partial involution whose defined fixed points are extra parity
+signs, with exact rank-one readout; a favorable input distribution is separate.
+
+[Coherent Poisson conversion](SQUARE_LINE_DISCRIMINANT_THETA_VECTORS_AND_COHERENT_POISSON_CONVERSION.md)
+uses actual broad affine Gaussians, clean conditional erasure and a paid
+two-copy collision to prepare the normalized reciprocal-temperature theta
+amplitude vector on s^2 labels. This scalar state does not attach cold
+physical words. [One-direction cooling](ONE_DIRECTION_GAUSSIAN_COOLING_AND_ORIGIN_FREE_AFFINE_SLICES.md)
+prepares anisotropic Gaussians and a polynomial bank of nonempty, origin-free
+affine supports covering every first word, at its explicit perpendicular-width
+guard. The theorem does not lower-bound a first word's probability in a slice
+or assume additive costs for repeated cooling.
+
+[Fixed-width correction](FIXED_WIDTH_GAUSSIAN_CORRECTION_AND_ELEMENTARY_POSITIVE_POLAR_PREPARATION.md)
+removes the Gaussian precision floor at a fixed adequate basis width. Explicit
+finite conditional denominators give constant-success correction, and a proved
+positive binomial circuit with known-angle Grover rotations cleans the success
+flag using O(log^2(1/epsilon)) proposal calls. The same construction gives clean
+anisotropic cooling without shifted theta-normalizer evaluation. It does not
+supply cold first-word recovery. Earlier theta and cooling proofs are unchanged.
+
 ## Integral neighbors, finite isometry fibers and common groupoid states (10 December 2026)
 
 [Integral neighbors](COMMENSURABLE_SHORT_LINES_AND_COMMON_ACTION_CLASS_STATES.md)
