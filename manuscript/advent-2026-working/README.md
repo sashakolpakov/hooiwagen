@@ -27,6 +27,10 @@ Read the chapters in this order:
 
 14. [Integral Gram completions and original words](INTEGRAL_GRAM_COMPLETION_AND_ORIGINAL_READOUT.md): search all acquired identity directions in the exact content-normalized neighborhood, then read every admitted metric's units within the same quasipolynomial budget. Nearby protecting-metric existence remains explicit.
 
+15. [Classical integral Gram-correction lists](CLASSICAL_GRAM_CORRECTION_LISTS.md): complete Frobenius-neighborhood enumeration for quadratic Veronese and actual odd-row banks, with elementary constant-rank enumeration and polynomial merging. Nearby protecting-completion existence remains separate.
+
+16. [Input-derived tensor metrics at growing minimum](RECOGNIZED_TENSOR_METRIC_SUPPLY.md): written E8 tensor recognition, a full ambient congruence source, exact integral value metric and original cube readout; tested rational and dense integral perturbations use an acquired reference and scale. These families are classically solvable, and no arbitrary hidden-chart or all-input supply claim is made.
+
 The original unit-extraction construction uses the repeated ordinary unit/summand extraction subroutine, including its advice bootstrap and amplification. It is not a single gate/call or an unrestricted shortest-vector algorithm. Actual rational-tag acquisition, the two-form metric bank and projective original-word recovery are classical. Standard finite-gate compilation and exact integer linear algebra remain explicit foundations; Section 5 of the introduction gives the bank's rectangle-counting and witness algorithm without an integer-hull import. Chapter 11 additionally proves clean Gaussian preparation using classical counting and coherent rotations, with its stated rank, width and accuracy costs.
 
 The earlier chapters state obligations for their successors; Chapters 4--6 now discharge them. The [historical construction plan](CONSTRUCTION_MAP.md) preserves the original dependency report under a current-status preface. The [global audit](../../research-audits/global-unconditional-audit-2026-12-06/README.md) continues to state that unrestricted exact SVP remains open.

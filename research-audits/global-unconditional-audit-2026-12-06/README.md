@@ -5,6 +5,30 @@ promised-family algorithms and new equivalent oracle problems do not count as
 completion. This audit checks that boundary, tests proposed approaches and
 improves a concrete implementation without claiming a general solver.
 
+## Classical correction lists and acquired growing-minimum metrics (10 December 2026)
+
+[Classical support blocks](CLASSICAL_SUPPORT_BLOCKS_AND_EXACT_INTEGRAL_GRAM_CORRECTION_LISTS.md)
+list the complete content-normalized Frobenius neighborhood of integral
+Gram completions in polynomial time for the quadratic Veronese and actual
+odd-row banks. Their correction blocks have ranks at most 2, 8 and 6;
+the exact offset, boundary ties and polynomial intermediate lists are retained.
+The [complete classical chapter](../../manuscript/advent-2026-working/CLASSICAL_GRAM_CORRECTION_LISTS.md)
+includes elementary LLL enumeration. This search still requires an acquired
+reference and does not guarantee a nearby protecting completion.
+
+[Recognized E8 tensor metrics](RECOGNIZED_E8_TENSOR_CUBIC_METRICS_AND_ACTUAL_AMBIENT_VALUE_LATTICES.md)
+supply the reference, source and integral metric on an input-recognized family
+of dimension N=8^t and squared minimum 2^t=N^(1/3). A sparse original-degree-three
+tag has P=120^t coordinates; whole ambient congruence pairings and explicit
+orthogonal units determine its actual value lattice. Every original first is
+retained and recovered by coordinate cubes. Tested rational perturbations and
+dense integral G=mG0+11^T additionally acquire their reference and scale from
+the input; these perturbations are generally nonunimodular. The
+[full metric-supply chapter](../../manuscript/advent-2026-working/RECOGNIZED_TENSOR_METRIC_SUPPLY.md)
+proves the recognition, arithmetic, spectral gap and original comparison.
+These growing-normalized-minimum families are already classically solvable;
+arbitrary hidden charts and unrestricted metric supply remain outside the result.
+
 ## Affine harmonic caps and complete Gram-correction search (10 December 2026)
 
 [Arbitrary-grade affine caps](ARBITRARY_GRADE_AFFINE_HARMONIC_CAPS_AND_LOW_DEGREE_VALUE_LATTICES.md)
