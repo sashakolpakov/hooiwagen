@@ -271,7 +271,8 @@ def exact_first_shell(rows):
                 if spent < best:
                     best = spent
                     winners.clear()
-                vector = tuple(sum(z * row[j] for z, row in zip(coordinates, rows)) for j in range(rank))
+                vector = tuple(sum(z * row[j] for z, row in zip(coordinates, rows))
+                               for j in range(len(rows[0])))
                 winners.add(vector)
             return
         center = -sum((coordinates[j] * projections[j][i] for j in range(i + 1, rank)), Fraction(0))
