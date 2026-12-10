@@ -5,6 +5,52 @@ promised-family algorithms and new equivalent oracle problems do not count as
 completion. This audit checks that boundary, tests proposed approaches and
 improves a concrete implementation without claiming a general solver.
 
+## Acquired profile covers and integral-value tensor sections (10 December 2026)
+
+[The Part 1 integral-value processor](INTEGRAL_VALUE_METRICS_AND_PART_ONE_UNIMODULAR_TENSOR_SECTIONS.md)
+uses the actual marked value lattice and the content c of every ordinary
+Gram pairing. It retains every protected nonzero value whose product of
+local squared norms is strictly below 2 c^m. After division by c, each
+such field orbit has positive integer covolume below two and hence is an
+orthogonal unimodular summand. Primary 1.4(a,d) acquires the sum of all
+unimodular summands; uniqueness makes this sum marked. Full normalized
+covolume greater than one makes it proper and yields an equation.
+
+This processor has ordinary dimension D=nP and cost
+D^(4 log_2 D + 4 log_2 log_2(4D)) times a fixed polynomial in written bits
+and failure precision, without a separate ring-rank exponent. Thus an
+acquired quasipolynomial-size value bank can be processed at general
+quasipolynomial cost. The exact content and determinant tests still have
+to pass; scalar denominator clearing does not remove their loss. The
+open threshold two is sharp. Actual mixed one-energy images, integral
+metric construction and eligible original-word readers are separately
+priced; no finite-shell value-span oracle is assumed.
+
+[The profile-DAG optimizer](PROFILE_DAG_METRIC_OPTIMIZATION_AND_EXACT_TENSOR_EQUATIONS.md)
+acquires site weights by convex longest-path separation on a supplied
+finite correlated cover. Its explicit log-box and margin give polynomial
+bit cost, and certified field rounding produces one rational marked
+metric. [Rational orbit menus](UNIVERSAL_ORBIT_MENUS_AND_EXACT_BLOCK_REFERENCE_OPTIMIZATION.md)
+cover the projective line and decide the declared strict two-weight
+block-determinant test by fixed-variable real algebra. A feasible test
+returns rational weights without a supplied parameter box or margin.
+Both methods use actual projected value indices and the complete original
+binary reader; neither asserts that every input has a passing block.
+
+[The cyclic grid supplier](CYCLIC_EMBEDDING_GRIDS_AND_ACQUIRED_PROFILE_COVERS.md)
+acquires a finite score DAG covering all words in an explicit Euclidean
+relaxation of the submitted cap, without listing all address tuples.
+[The native Hermitian supplier](NATIVE_HERMITIAN_CAPS_AND_CYCLIC_PROFILE_DAG_ACQUISITION.md)
+retains the original cap for fixed native module rank, using exact local
+scores and a paid cyclotomic packing with an original rank-two reader.
+Both acquire local tensor-energy bounds and explicit finite refinement
+costs. Numerical mesh size is charged; a strict margin on the entire
+continuous reference is needed for their refinement guarantees.
+
+These results acquire covers, metrics and sections under their stated
+quantitative tests. An affordable portfolio that always passes on the
+unrestricted input class remains unproved.
+
 ## Symmetry blocks for larger-degree tensor equations (10 December 2026)
 
 [The symmetry-block companion](SYMMETRY_BLOCK_TENSOR_MENUS_AND_LARGE_DEGREE_QUANTUM_SECTIONS.md)
