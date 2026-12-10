@@ -5,6 +5,33 @@ promised-family algorithms and new equivalent oracle problems do not count as
 completion. This audit checks that boundary, tests proposed approaches and
 improves a concrete implementation without claiming a general solver.
 
+## Affine harmonic caps and complete Gram-correction search (10 December 2026)
+
+[Arbitrary-grade affine caps](ARBITRARY_GRADE_AFFINE_HARMONIC_CAPS_AND_LOW_DEGREE_VALUE_LATTICES.md)
+use O(N^2) quadratic features and the actual congruence value lattice to
+recover every grade-c word in a measured section with perpendicular squared
+residual at most 1+1/d. The optional degree-h construction has its separate
+width and numerical-modulus costs. The [complete cap chapter](../../manuscript/advent-2026-working/AFFINE_HARMONIC_CAPS.md)
+proves positivity, integrality, acquisition and original-word readout.
+
+[Integral Gram corrections](INTEGRAL_GRAM_CORRECTION_LATTICES_AND_QUANTUM_METRIC_ACQUISITION.md)
+acquire the full affine integer lattice of metrics satisfying a written
+pure-value identity. The ordinary closed-radius decoder searches all identity
+directions within the content-normalized ball around a rational reference,
+including its perpendicular offset. Actual integer values force even Frobenius
+correction content, so the measured squared radius is at least two whenever
+the correction space is nonzero. Every returned positive metric is sound;
+complete metric and unit lists have polynomial output bounds. Their original
+readers therefore fit the same quasipolynomial budget, without an extra
+useful-branch amplitude premise. Explicit A2 and rank-eight cubic controls
+supply passing calibrations, not uniform proximity on arbitrary banks.
+
+The manuscript gives the full [closed radius-one proof](../../manuscript/advent-2026-working/CLOSED_RADIUS_ONE_LIST_DECODING.md)
+and [correction-to-original-word composition](../../manuscript/advent-2026-working/INTEGRAL_GRAM_COMPLETION_AND_ORIGINAL_READOUT.md).
+The closed-ball quantum algorithm is attributed to the primary. A first must
+still lie in a passing cap or have pure value one for an admitted correction;
+unrestricted section or nearby-metric coverage is not established.
+
 ## Attained-projection cooling and actual tensor metrics (10 December 2026)
 
 [Coherent projected cooling](COHERENT_LOW_RANK_GAUSSIANS_AND_INDEX_FREE_PROJECTED_COOLING.md)

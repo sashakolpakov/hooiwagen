@@ -21,6 +21,12 @@ Read the chapters in this order:
 
 11. [Coherent Gaussians on attained projections](COHERENT_GAUSSIANS_ON_ATTAINED_PROJECTIONS.md): the complete affine-counting, mass-quadrature and coherent-cleanup proof; arbitrary cold rank k costs 2^{O(k)} poly(beta,1/epsilon), with the remaining basis-width guard explicit.
 
+12. [Closed radius-one list decoding](CLOSED_RADIUS_ONE_LIST_DECODING.md): the primary boundary-inclusive quantum algorithm, rational shifts, cyclic integral embeddings, advice costs and polynomial list bound.
+
+13. [Integral quadratic kernels on affine caps](AFFINE_HARMONIC_CAPS.md): every specified grade on a measured passing section, with actual congruence-module acquisition and complete original-word readout.
+
+14. [Integral Gram completions and original words](INTEGRAL_GRAM_COMPLETION_AND_ORIGINAL_READOUT.md): search all acquired identity directions in the exact content-normalized neighborhood, then read every admitted metric's units within the same quasipolynomial budget. Nearby protecting-metric existence remains explicit.
+
 The original unit-extraction construction uses the repeated ordinary unit/summand extraction subroutine, including its advice bootstrap and amplification. It is not a single gate/call or an unrestricted shortest-vector algorithm. Actual rational-tag acquisition, the two-form metric bank and projective original-word recovery are classical. Standard finite-gate compilation and exact integer linear algebra remain explicit foundations; Section 5 of the introduction gives the bank's rectangle-counting and witness algorithm without an integer-hull import. Chapter 11 additionally proves clean Gaussian preparation using classical counting and coherent rotations, with its stated rank, width and accuracy costs.
 
 The earlier chapters state obligations for their successors; Chapters 4--6 now discharge them. The [historical construction plan](CONSTRUCTION_MAP.md) preserves the original dependency report under a current-status preface. The [global audit](../../research-audits/global-unconditional-audit-2026-12-06/README.md) continues to state that unrestricted exact SVP remains open.
