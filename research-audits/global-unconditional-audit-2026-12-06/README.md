@@ -5,6 +5,31 @@ promised-family algorithms and new equivalent oracle problems do not count as
 completion. This audit checks that boundary, tests proposed approaches and
 improves a concrete implementation without claiming a general solver.
 
+## Acquired mixed tensor metrics and reference-free completion (10 December 2026)
+
+[Rank-eight tensor metrics](RANK_EIGHT_SMALL_DETERMINANT_TENSOR_METRICS_WITHOUT_ROOT_SEARCH.md)
+acquire a positive integral cubic metric and its actual whole-source value lattice
+before finding a shortest vector, on recognized even rank-eight tensor factors
+of determinant at most eight. An [integral envelope](INTEGRAL_CUBIC_TENSOR_ENVELOPES_AND_COMPLETE_GENUINE_UNIT_PURITY.md)
+gives the exact genuine-unit locus and a polynomial classical reader.
+[Input-acquired endpoint shears](ENDPOINT_SHEARS_AND_INPUT_ACQUIRED_MIXED_TENSOR_UNIT_METRICS.md)
+change the pure polynomial on the same actual lattice and retain all original
+firsts, including mixed tensor words. These recognized, classically solvable
+families have normalized squared minimum at least N^(5/24).
+[Chapter 17](../../manuscript/advent-2026-working/INTEGRAL_TENSOR_METRICS_AND_ACQUIRED_MIXED_MINIMA.md)
+contains all three proofs; arbitrary hidden-chart recognition remains outside them.
+
+[Small evaluation excess](SMALL_EVALUATION_EXCESS_AND_REFERENCE_FREE_INTEGRAL_GRAM_COMPLETION.md)
+lists every positive integral completion of a specified pure polynomial from
+an acquired basis of actual evaluations, without a reference metric.
+The complete classical cost is exp(O(T log(P+1)+T^2)) times the charged
+input and reader work. For quadratic and odd-row tags, any protected first
+also lies in an enumerated small span of the known source words.
+[Chapter 18](../../manuscript/advent-2026-working/SMALL_EVALUATION_EXCESS_AND_INTEGRAL_COMPLETION.md)
+proves both the completion search and an elementary section reader.
+Small excess and original-minimum unit coverage are explicit conditions;
+this is not unrestricted metric supply.
+
 ## Classical correction lists and acquired growing-minimum metrics (10 December 2026)
 
 [Classical support blocks](CLASSICAL_SUPPORT_BLOCKS_AND_EXACT_INTEGRAL_GRAM_CORRECTION_LISTS.md)
