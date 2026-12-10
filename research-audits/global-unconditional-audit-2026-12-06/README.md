@@ -5,6 +5,27 @@ promised-family algorithms and new equivalent oracle problems do not count as
 completion. This audit checks that boundary, tests proposed approaches and
 improves a concrete implementation without claiming a general solver.
 
+## Balanced unary bases with short primal and dual vectors (10 December 2026)
+
+[Balanced dyadic tower bases](BALANCED_DYADIC_TOWER_BASES_WITH_SHORT_PRIMAL_AND_DUAL.md)
+apply to every unary dyadic marked lattice with a rational positive invariant
+Gram matrix, including nonfree ideal modules. They compute an actual ordinary
+integer basis B with both ||B|| <= F_n delta and ||B^(-1)|| <= F_n/delta,
+where delta is the covolume scale and F_n=n^(log_2 n+5).
+The algorithm uses the primary quantum independent-vector operation at fixed
+ring rank, exact half-field intersections and projections, and integral block
+rounding. Its cost is exp(O(log^2(2n))) times a fixed polynomial in original
+input bits. The bounded-time algorithm either returns a correct basis or
+recognized failure, with success at least one half; restarting gives the same
+expected-time bound.
+
+For canonical integral unimodular inputs, this yields an exactly isometric
+marked presentation of O(n^2 log^2(2n)) bits. The original basis transformation
+is retained. This is unconditional unary preprocessing, not an exact SVP
+algorithm or a new bounded-reading representation: earlier tight and paired
+frames already provide polynomial digit bounds. No small-support or
+minimum-covering processor follows merely from the new basis bounds.
+
 ## Original-coordinate cells and projection-aware batching (9 December 2026)
 
 [Hopf and suspension cells](HOPF_SUSPENSION_CELLS_AND_ORIGINAL_AFFINE_LABEL_READOUT.md)
