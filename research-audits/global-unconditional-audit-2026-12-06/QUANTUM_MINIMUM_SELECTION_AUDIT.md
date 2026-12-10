@@ -705,6 +705,29 @@ independently checked the direct B(b) criterion and the weight-block
 determinant/glue derivation; this note is not an independent review of all
 upstream arithmetic proofs and is not formal verification.
 
+## Later geometric composition: original cells and projected families
+
+The [original-coordinate patch reader](HOPF_SUSPENSION_CELLS_AND_ORIGINAL_AFFINE_LABEL_READOUT.md)
+uses the complete affine-linear bank: refined radius is the actual squared
+distance to the center and dual content is gcd_Q(G). Thus each sufficiently
+small original-metric cell already has complete readout. The same written
+short-dual advice is reusable, but its acquisition and every general radius-one
+target query are quantum; the number of processed targets and errors are paid.
+
+[Low-rank discrete families](LOW_RANK_CENTER_DIFFERENCE_LATTICES_AND_BATCHED_ORIGINAL_READOUT.md)
+can be processed by one ball in L+C followed by actual original affine fibres.
+[Continuous projection](PROJECTION_AWARE_HOPF_BATCHING_AND_AFFINE_OFFSET_SCOPE.md)
+can remove the entire Hopf phase and suspension directions before that query,
+using the acquired Schur Gram and its content. This avoids enumerating those
+coordinates and avoids a grid denominator in the projected metric. It retains
+the original fibre dimension and a genuine minimum-containing tube condition.
+
+The positive sparse-active and standard Gaussian controls do not establish
+uniform coverage at growing canonical minimum. Neither leaf count nor a compact
+description settles the cost of shared arithmetic and decoding. A useful
+minimum-covering family with its total original-bit cost remains to be proved;
+there is no additional inverse or root-hit premise after a passing query.
+
 ## Source versions and review scope
 
 This is an analytical audit of the working sources read for the original report.

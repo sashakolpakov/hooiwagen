@@ -5,6 +5,42 @@ promised-family algorithms and new equivalent oracle problems do not count as
 completion. This audit checks that boundary, tests proposed approaches and
 improves a concrete implementation without claiming a general solver.
 
+## Original-coordinate cells and projection-aware batching (9 December 2026)
+
+[Hopf and suspension cells](HOPF_SUSPENSION_CELLS_AND_ORIGINAL_AFFINE_LABEL_READOUT.md)
+have a complete original-coordinate reader at every certified small patch.
+For rational center z and actual Gram G, the affine-linear bank has refined
+radius sup q_G(x-z) and dual content gcd_Q(G). Canonical unitary inputs have
+content1. One short-dual advice object serves all centers; advice acquisition
+and each general target query are quantum, and every target and failure is paid.
+Explicit Hopf/suspension radius bounds give an affordable complete cover in
+the certified sparse-active regime. Compact subdivisions are allowed; their
+total arithmetic and decoding work must still be bounded.
+
+[Low-rank center differences](LOW_RANK_CENTER_DIFFERENCE_LATTICES_AND_BATCHED_ORIGINAL_READOUT.md)
+permit one query in M=L+C for every center in z+C when the certified squared
+radius is at most the actual content of M. Each output gives an original
+affine intersection of rank at most rank(C), solved with the original metric,
+including zero and failed fibres.
+The number of centers and the index [M:L] need not multiply the cost.
+Rational grid denominators can reduce this content and are explicitly charged.
+
+[Projection-aware Hopf batching](PROJECTION_AWARE_HOPF_BATCHING_AND_AFFINE_OFFSET_SCOPE.md)
+instead removes a rational continuous center subspace and uses its actual
+Schur-complement projection lattice. When its transverse radius test passes,
+one query plus low-rank original fibres handles a whole Hopf circle and all
+suspension latitudes. This removes grid denominators from the projected metric,
+while retaining the projected-content
+test and the exponential dependence on fibre rank. A polynomial-size Gaussian
+direction portfolio is proved for the standard four-dimensional control.
+On a canonical unimodular source, a primitive Gaussian line of squared height H
+has projected content1/H; at minimum at least2 its zero-offset gate captures
+only words already on that line. Fractional transverse offsets remain allowed.
+
+These are complete processors in their stated regimes, not a uniform SVP
+solver or a lower bound against compressed quantum geometry. The remaining
+task is a paid minimum-covering family or shared processing of the full family.
+
 ## Complete quartic readout and same-variable arithmetic (9 December 2026)
 
 [Complete original quartic tags](CENTERED_LABEL_DECODING_WITH_COMPLETE_ORIGINAL_QUARTIC_TAGS.md)
