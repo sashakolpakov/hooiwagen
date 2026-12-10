@@ -5,6 +5,39 @@ promised-family algorithms and new equivalent oracle problems do not count as
 completion. This audit checks that boundary, tests proposed approaches and
 improves a concrete implementation without claiming a general solver.
 
+## Dense character banks and single-equation tests (10 December 2026)
+
+[Dense character banks](DENSE_CHARACTER_BANKS_AND_CLASS_INDEPENDENT_SPHERICAL_CONTENT.md)
+give an explicit polynomial-size dictionary with growing Galois support and
+degree O(n^2). Complete ordinary acquisition on the stated whole or two-unit
+energy-residue source, exact sphere moments and finite original-word recovery
+have paid quasipolynomial costs with a fixed exponent on original input bits.
+The actual standard-sphere joint-label content is class-independent. Its exact
+free-word count excludes the complete joint-label gate at growing grades 1<=B<=n
+when the ordinary bank dimension is polynomial.
+
+[Dyadic orbit slices](DYADIC_ORBIT_REPRESENTATIVE_SLICES_AND_STANDARD_SPHERE_JOINT_LABEL_CONTENT.md)
+retain one representative per root orbit at odd grade. The same count applies
+with no second orbit loss. This does not itself acquire the sliced high-degree
+coefficient bank or solve optimization inside the acquired affine coset.
+
+[Primal field-valued equations](PRIMAL_INTEGRAL_CONTENT_AND_SINGLE_FIELD_EQUATION_READOUT.md)
+offer a different conditional interface: a coefficient unit vector passing the
+strict measured norm test gives an R-valued zero equation. Ordinary integral
+list decoding and at most h*n/2 Gaussian-line proposals per equation pay for the complete
+original-word reader. A passing reference and a useful nonzero coefficient
+are not supplied by this interface.
+
+[The natural Gram calculation](DENSE_BINARY_NATURAL_GRAM_AND_EXACT_FIRST_PRIMAL_CONTENT.md)
+computes exact content at h=1; [ratio interpolation](DENSE_BINARY_RATIO_INTERPOLATION_AND_NATURAL_PRIMAL_CONTENT_THRESHOLD.md)
+gives an all-prime coefficient-denominator bound for the same dense binary
+family. At B>=2 and polynomial h, for sufficiently large n its natural
+full-sphere strict norm test admits no nonzero coefficient, including at
+larger search radii. The explicit finite degree and threshold hypotheses
+remain part of the result. This is a calculation for that bank, metric and
+stated source, not a general obstruction to single equations, other metrics
+or quantum processing. These notes do not establish unrestricted exact SVP.
+
 ## Fixed-rank balanced bases and equivariant towers (10 December 2026)
 
 [Canonical filtration reset](FIXED_RANK_BALANCED_DYADIC_BASES_BY_CANONICAL_FILTRATION_RESET.md)
