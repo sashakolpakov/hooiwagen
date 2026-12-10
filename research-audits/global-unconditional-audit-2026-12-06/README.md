@@ -5,6 +5,33 @@ promised-family algorithms and new equivalent oracle problems do not count as
 completion. This audit checks that boundary, tests proposed approaches and
 improves a concrete implementation without claiming a general solver.
 
+## Attained-projection cooling and actual tensor metrics (10 December 2026)
+
+[Coherent projected cooling](COHERENT_LOW_RANK_GAUSSIANS_AND_INDEX_FREE_PROJECTED_COOLING.md)
+prepares arbitrary rational Gaussians in cold rank k at cost
+2^{O(k)} poly(beta,1/epsilon), then attaches the broad original kernel
+through its actual attained projection and integer lifts. One correction
+removes conditional normalizers without enumerating a gluing index.
+The [complete manuscript proof](../../manuscript/advent-2026-working/COHERENT_GAUSSIANS_ON_ATTAINED_PROJECTIONS.md)
+includes affine hashing, positive mass quadrature and coherent estimator
+cleanup. The residual basis-width guard and inverse-accuracy cost remain
+explicit; no first-word probability is promised.
+
+[Joint finite-quotient cooling](JOINT_LOW_RANK_COOLING_THROUGH_TWO_FINITE_QUOTIENTS.md)
+instead handles many written orthogonal lines with one weighted group
+dynamic program and one final correction. It pays both numerical quotient
+sizes and has polylogarithmic inverse-accuracy dependence.
+
+[Affine grade-two harmonic metrics](AFFINE_GRADE_TWO_HARMONIC_KERNELS_AND_ACTUAL_CONGRUENCE_VALUE_LATTICES.md)
+acquire the exact congruence value lattice and recover every grade-two word
+on a passing slice by ordinary unit listing and constant/linear readout.
+The explicit positive criterion includes occupied controls with perpendicular
+squared residual above one; all-input passing coverage is not asserted.
+[Large odd row tags](LARGE_ODD_ROW_TAGS_EXACT_PARITY_VALUES_AND_INTEGRAL_PRODUCT_METRICS.md)
+have N^2 actual generators and a complete original-line reader at every odd
+h>=3, even at large numerical degree. Their product-metric integrality test
+does not decide the remaining nonproduct metric-supply question.
+
 ## Square-line neighbors, exact quotient search and Gaussian conversion (10 December 2026)
 
 [The acquired square-line bank](SQUARE_LINE_NEIGHBOR_BANKS_AND_EXACT_CYCLIC_RESIDUE_MINIMIZATION.md)
