@@ -7,6 +7,8 @@ Let \(n\ge4\) be dyadic, \(L\) any projective marked lattice of rank \(r\) over 
 \]
 Thus \(d=O(\log^2 n)\) gives a deterministic quasipolynomial list of **all possible common residues** at fixed marked rank. This trades a growing squared-length factor for shortening the address. At the original near-\(2\mu\) pair budget the common binary address can retain nearly the full ordinary dimension. [Odd shifts with small physical correlation](ODD_ROTATIONS_WITH_SMALL_PHYSICAL_CORRELATION.md)
 
+A separate construction uses one arm and its own rotation, retains the same address count, and attains the sharp individual cap. [Single-arm difference reader](ONE_ARM_DIFFERENCES_AT_A_SHORT_BINARY_ADDRESS.md)
+
 ## Complementary polynomials and the code modulo two
 
 Start with \(P_0=Q_0=1\). At stage \(i\) put \(P_{i+1}=P_i+X^{2^i d}Q_i\), \(Q_{i+1}=P_i-X^{2^i d}Q_i\), stopping after \(\log_2 m\) stages. This is the Rudin–Shapiro complementary pair evaluated at \(X^d\). Since \(J\) is orthogonal, each stage doubles the sum of the two squared norms. The adjoint identity follows by polarization. All computations and the list of generators for their binary images have polynomial original bit complexity. Previous complementary-row methods treat supplied graph readings with their actual image and kernel ideals. [Complementary recursion](https://www.math.umd.edu/~jjb/benedetto_sugar-moore_2009.pdf#page=3) · [Full-field complementary rows](THIN_GAUSSIAN_READINGS_AT_THE_FIRST_MINIMUM.md#supplied-full-field-rows-with-constant-squared-length)

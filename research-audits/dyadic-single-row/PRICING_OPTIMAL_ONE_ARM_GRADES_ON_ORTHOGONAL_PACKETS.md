@@ -1,0 +1,64 @@
+# Pricing optimal one-arm grades on orthogonal packets
+
+On a unary marked lattice with orthogonal packet rank \(b\), a prescribed compressed binary address has a computable optimal nonzero decoder value, a word attaining it, and a least physical arm grade attaining it. The deterministic time per address is \(2^{O(b)}\operatorname{poly}(N,\beta)\), where \(N\) is the degree and \(\beta\) is the original bit length. For the characteristic address the same bound gives **every physical grade** attaining the optimum, even for binary-height rational metrics. For every address of an integral unimodular input it gives this whole grade set as well. The degree-256 canonical example has 66 such grades, even though its extensions admit exponentially many individually cheaper arms in the same class. [One-arm address and inverse](ONE_ARM_DIFFERENCES_AT_A_SHORT_BINARY_ADDRESS.md) · [Canonical example and cheaper arms](CANONICAL_SHORTER_ARMS_IN_THE_CORRECT_BINARY_CLASS.md)
+
+Let \(J\) be the primitive order-\(2N\) mark, \(q\) its invariant squared norm, and write the actual orthogonal direct sum as \(L=\bigoplus_{k=0}^{e-1}J^k A\). The return map \(\tau=J^e\) on \(A\) is a primitive order-\(2b\) mark with \(b=N/e\). Denote by \(q_A\) the restricted metric. For unary inputs the deterministic cyclotomic orthogonal decomposition computes such a chart with \(A\) indecomposable, in original coordinates and polynomial original bit time. A supplied coarser chart can instead be checked by lattice equality, orthogonality and the written mark. [Orthogonal decomposition algorithm](ORTHOGONAL_DECOMPOSITION_AT_ARBITRARY_CYCLOTOMIC_CONDUCTOR.md)
+
+Choose dyadic \(d\mid N\) with \(m=N/d\ge2\), set \(\eta=J^d\), and put \(S_j=2/(1-\eta^j)\) for odd \(j\bmod 2m\). A raw address \(c\) in the image of \(S_1\) modulo \(2L\) has unique preimage \(t\bmod(1-\eta)L\), obtained by integer normal forms. Invalid addresses are rejected. For a nonzero arm \(y\in c+2L\), its decoder grade is \(\min_j q((1-\eta^j)y/2)\). Each inverse maps this coset bijectively onto \(t+(1-\eta)L\). Thus the optimal nonzero decoder grade \(D(t)\) is the least grade of a nonzero source word in that class. Its complete set of **physical arm grades** is
+\[
+ \mathcal G(t)=\{q(S_jx): x\in t+(1-\eta)L,\ x\ne0,\ q(x)=D(t),\ j\ \mathrm{odd}\}.
+\]
+Indeed equality of the decoder grade requires at least one inverse to reach \(D(t)\), and all of its other inverses stay in the same class. Intersecting this set with any physical cap preserves the exact set of optimal grades admitted by that cap. The scalar trace identity gives \(\min\mathcal G(t)\le mD(t)\). For \(d=1\) the unique nonzero address is fixed by all roots, has valuation \(N-1\), and its grade set also holds in the prescribed normalized slice. On a canonical unitary ideal this is the characteristic class, since locally at two the coefficient metric reduces to the usual dot product and the all-ones class represents its diagonal parity functional. For general \(d\) the statement uses the raw specified class; root normalization can rotate it. [Affine normalization](ONE_AFFINE_REPRESENTATIVE_PER_ROOT_ORBIT.md)
+
+## Computing the grade set
+
+Suppose first that \(d\mid e\) and write \(\ell=e/d\), so \(m=\ell b\). The packets in each group \(k=a+dh\), with \(0\le a<d\), form one length-\(\ell\) cycle under \(\eta\). The final step acts by \(\tau\) at the wrap. Passing to the quotient by \(1-\eta\) identifies successive packet copies, then imposes \(1-\tau\) on the last. Thus \(L/(1-\eta)L\cong (A/(1-\tau)A)^d=\mathbb F_2^d\). In these coordinates \(t_a\) is the **sum** of the lower residues in group \(a\), since \(\tau\) acts trivially on the quotient. Write \(\nu\) for the minimum in the nonzero lower coset and \(Z\) for the set of its nearest words.
+
+If \(t\ne0\) has Hamming weight \(s\), then \(D(t)=s\nu\). Every active group needs at least one nonzero lower residue. Equality requires precisely one member of \(Z\) in each active group and zero in every other packet. For \(\tau\) put \(S^{\rm low}_j=\sum_{u=0}^{b-1}\tau^{ju}=2/(1-\tau^j)\) and \(W_j=\{q_A(S^{\rm low}_j z):z\in Z\}\). Factor the upper geometric series as
+\[
+             S_j=\left(\sum_{v=0}^{\ell-1}J^{jdv}\right)
+                   \left(\sum_{u=0}^{b-1}(J^e)^{ju}\right).
+\]
+For a singleton \(J^kz\), the first factor visits each packet of its group once, as \(j\) is odd. On reducing \(k+jdv\) modulo \(e\) the corresponding coefficient is multiplied by \(\tau^{\lfloor(k+jdv)/e\rfloor}\), an isometry. Its grade is always \(q_A(S^{\rm low}_jz)\). Distinct active groups have disjoint supports. Consequently, with the same phase in every group,
+\[
+       \mathcal G(t)=
+       \bigcup_{\substack{j\bmod 2b\\j\ {\rm odd}}}
+         \ell\,\underbrace{(W_j+\cdots+W_j)}_{s\ {\rm independent\ choices}}.
+\]
+Each lower phase lifts upstairs. In particular \(\min\mathcal G(t)=\ell s\min_j\min W_j\). For \(d=1,t\ne0\), this is a union of individually computed lower lists scaled by \(e\). Predecessors in the lists give both a decoded source word and the arm at the requested attainable grade.
+
+For \(t=0\), put \(D_0=\mu((1-\tau)A)\). A minimum is either one nonzero lower word in the zero coset, or two nonzero-residue words in the same group. Hence \(D(0)=\min(D_0,2\nu)\) when \(\ell\ge2\), and \(D(0)=D_0\) when \(\ell=1\). The first alternative uses a singleton from the first shell of \((1-\tau)A\), the second a pair from \(Z\) in different positions of one group. Keep both alternatives at equality. Evaluating \(S_j\) on these explicit patterns for all phases gives the exact grade set, including the cross term when the two arms overlap. The number of choices is \(N^{O(1)}2^{O(b)}\).
+
+For the other dyadic ordering \(e\mid d\), put \(v=d/e\). Now \(\eta=\tau^v\) acts inside every packet. Write \(t=(t_0,\ldots,t_{e-1})\) in \((A/(1-\tau^v)A)^e\). If \(t\ne0\), take all nearest words \(Z_i\) in each indicated lower coset, with \(Z_i=\{0\}\) in a zero coordinate. Then \(D(t)\) is the sum of their individual minima and
+\[
+           \mathcal G(t)=\bigcup_{j\ {\rm odd}}\ \sum_{i<e}
+            \big\{q_A\big(2z/(1-\tau^{vj})\big):z\in Z_i\big\}.
+\]
+For \(t=0\) only singleton firsts of \((1-\tau^v)A\) occur. These formulas also give the least useful arm by minimizing separately in each packet at a common phase. The two descriptions agree at \(d=e\).
+
+## Exact work at the original input height
+
+In a lower affine class with direction lattice \(K\), computing one exact closest word in every subcoset modulo \(2K\) lists all nearest words after repricing. Two nearest words in one subcoset would have a strictly closer midpoint in the original class. A nonzero homogeneous first shell is recovered using classes modulo \(3K\), since two first words cannot differ by a nonzero vector of length at least three times their own length. Lower costs, including unsuccessful trials, are \(2^{O(b)}\operatorname{poly}(N,\beta)\) by exact ordinary CVP and SVP. There are at most \(N\) lower classes per specified address. Mark powers, coset representatives, heights of candidate words and physical grade comparisons cost polynomially many original bits by the packet chart construction and the rational positive Gram bounds. Trying every valid address adds the factor \(2^d\). If \(b\) exceeds the chosen budget the chart supplies its measured rank before those calls. [Deterministic exact CVP and SVP](https://epubs.siam.org/doi/10.1137/100811970)
+
+For arbitrary rational metric this work gives the least useful grade and a witness, and the complete spectrum for \(d=1\) or \(t=0\). For other addresses the displayed sumsets are compact descriptions. To decide or list grades through \(V\) on an integer grid of denominator \(D\), keep reachable integers from zero through \(\lfloor DV\rfloor\) for each fixed phase and store predecessors. Positivity allows truncation at each addition. Time is \(2^{O(b)}\operatorname{poly}(N,\beta)(1+\lfloor DV\rfloor)\) per address. Binary last digits of rational grades can make this numerical factor large.
+
+On any integral unimodular input the full grade set has a polynomial numerical bound. The direction \((1-\eta)L\) contains \(2L\), whose covering radius is at most \(N\) by Euclidean transference and \(\lambda_1(L^\#)\ge1\). Every nonzero class therefore has \(D(t)\le N^2\); on the zero class \(2L\) gives \(D(0)\le4\mu(L)\le4N\) by Minkowski. The operator norm of \(S_j\) is at most \(m\). All optimal physical arm grades are integers through \(m^2\max(N^2,4N)\), so the dynamic program prices them all without listing the Cartesian product of tied lower choices. In particular \(b,d=O(\log^2 N)\) gives deterministic \(2^{O(\log^2 N)}\operatorname{poly}(\beta)\) for all addresses together. The cost still depends exponentially on an indecomposable lower rank \(b\). [Covering-radius transference bound](https://arxiv.org/pdf/1907.09020#page=2)
+
+## Degree 256
+
+For the canonical ideal at \(b=256,p=67073\), the sole lower primitive minimum has value three and one signed rotation orbit, represented by \(w=1+\tau^{71}+\tau^{175}\). The characteristic address in every \(e\)-fold orthogonal extension has optimal decoded value three. Its useful physical grades are exactly \(e\) times 66 lower grades. The smallest is \(256e\) and the largest is \(2112e\), and 34 of the 128 phases modulo sign give the minimum. The following exact integer replay evaluates these phases on one representative. [Independent certification of the original shell and the grade-\(80e\) arms](CANONICAL_SHORTER_ARMS_IN_THE_CORRECT_BINARY_CLASS.md)
+
+~~~python
+from collections import Counter
+
+b = 256
+counts = Counter()
+for j in range(1, b, 2):
+    coefficients = [0] * b
+    for i in range(b):
+        for k in (0, 71, 175):
+            t = (i*j+k) % (2*b)
+            coefficients[t % b] += 1 if t < b else -1
+    counts[sum(a*a for a in coefficients)] += 1
+assert (len(counts), min(counts), max(counts), counts[256]) == (66, 256, 2112, 34)
+~~~
