@@ -4,6 +4,8 @@ On integral unimodular fixed-rank dyadic cyclotomic inputs, exact shortest-vecto
 
 The source is \(L=L^\#\), its dimension is \(N=rn\), and \(E=\mu(L)\le N\). We use the binary prefix construction, including its simultaneous primal and dual padding-distance estimates, and the split-site construction that orients a pair by one odd prime and recovers it by Chinese remaindering at others. The change here is to force both source and sponsor to appear in *every* affordable odd vector, so that existence alone selects the word. [Binary construction and padding estimates](BINARY_FIRST_SHELL_COUNTS_WITH_THE_ORIGINAL_CYCLOTOMIC_MARK.md) · [Split-site gluing and classical reconstruction](LIFTING_AN_ISOLATED_BINARY_FIRST_PAIR_AT_SPLIT_PRIMES.md)
 
+The subsequent deterministic construction removes the random padding and permits every oracle input to be free and odd. If the determinant may change, a direct kernel also covers every rational source using only one extra track. [Deterministic unimodular targets](DETERMINISTIC_SHORTEST_WORD_SEARCH_FROM_THE_LEAST_ODD_NORM.md) · [One extra track for arbitrary sources](EXACT_SEARCH_FROM_ODD_NORM_DECISIONS_IN_ONE_ADDITIONAL_TRACK.md)
+
 ## Making affordable odd words carry the source reading
 
 Let \(A=R/2R\), \(\pi=1-X\), and let \(F:L/2L\to A^q\) be a binary prefix reading. Only **nonzero** targets \(a\in A^q\) will be queried. At the odd-prime stages \(F\) is the identity in a local basis and \(a\) is the isolated binary address. Keep four source copies. The total source parity
