@@ -5,6 +5,48 @@ promised-family algorithms and new equivalent oracle problems do not count as
 completion. This audit checks that boundary, tests proposed approaches and
 improves a concrete implementation without claiming a general solver.
 
+## Complete quartic readout and same-variable arithmetic (9 December 2026)
+
+[Complete original quartic tags](CENTERED_LABEL_DECODING_WITH_COMPLETE_ORIGINAL_QUARTIC_TAGS.md)
+close the original-word reader for a concrete fixed-rank centered-label bank.
+A rational chart handles the actual nonfree marked module; degree-four
+Newton evaluation acquires its ordinary value lattice, including constants.
+The exact centered budget is R_0 = kappa - 1/H(1), rather than kappa.
+When R_0 is at most the acquired dual Gram content, one integral-lattice
+quantum list-decoder interface returns all relevant coefficient labels.
+Retained quartic and cross-product values then give at most 2n simultaneous
+original preimages, including the zero-coordinate cases. Every false tuple
+is checked, and there is no additional root-hit probability or nonlinear
+fibre premise. Acquisition, label lists and original input bits remain paid.
+
+[Coherent equation/recovery composition](COHERENT_EQUATION_AND_ORIGINAL_MINIMUM_RECOVERY_COMPOSITION.md)
+also checks the complete native supplied-equation readers: formation and
+readout can be interleaved or coherently implemented within their charged
+bounds. Tensor proof degree need not equal the returned equation degree.
+The still-unproved uniform assertion is a useful minimum-containing
+reference and passing bank/metric, not a root-selection probability.
+
+[Integer-section arithmetic enrichment](SAME_VARIABLE_INTEGER_SECTION_TENSORS_AND_CENTERED_CONTENT_AMPLIFICATION.md)
+gives an actual positive tensor control: complete reacquisition on the
+same integer source changes a failed three-value gate into a passing one.
+More generally, enlarging the arithmetic lattice in the same rational
+function space with the same metric preserves an existing pass.
+[Radial kernels and sector repair](SAME_VARIABLE_RADIAL_KERNEL_CONTENT_AND_SECTOR_REPAIR.md)
+compute a different chosen kernel's exact failure and its linear-sector
+repair. These are scoped controls, not high-minimum or universal coverage.
+
+[Larger classical radii](CENTERED_LABEL_KERNELS_AND_LARGER_INTEGRAL_EMBEDDING_RADII.md)
+allow squared radius r whenever an actual integer-coordinate embedding
+with h rows is supplied and verified. Rounding and sparse coordinate changes
+cost (h(2 sqrt(r)+3))^{O(r)}, with all membership failures charged.
+For polynomial h and r=O(log n), this is a strict quasipolynomial classical
+reader, composed with the same original-tag inverse. No automatic embedding
+or arbitrary-Gram larger-radius quantum decoder is asserted.
+
+The unrestricted exact-SVP goal remains open. In the complete-tag architecture,
+only uniform passing reference/bank acquisition remains; appending tags to
+another bank requires recomputing its metric and content gate.
+
 ## Whole-prefix equations and large-bank affine labels (9 December 2026)
 
 [Canonical prefixes and affine decoding](CANONICAL_LOW_SLOPE_PREFIXES_AND_AFFINE_LABEL_DECODING.md)
@@ -44,7 +86,9 @@ The earlier quantum report's norm-short bounds remain correct, but are not
 the strongest equation supplier. These two measured gates do not assert
 that every input has a useful passing minimum-bearing branch. Their explicit
 passing examples isolate elementary points and are not new high-minimum
-SVP families. Uniform adequacy and affordable nonlinear recovery remain open.
+SVP families. Uniform adequacy remains open. For the complete-quartic bank above, original
+recovery is fully priced; other nonlinear output classes retain their separate
+reader obligations.
 
 ## Quantum coefficient extraction and complete classical ranges (9 December 2026)
 

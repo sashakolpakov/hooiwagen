@@ -31,6 +31,29 @@ rounding and at most four coordinate changes, with ambient dimension paid.
 Both retain exact acquisition and readout costs; a useful passing
 minimum-bearing branch remains unproved.
 
+**Subsequent complete readout and arithmetic enrichment.** The historical
+outcome paragraph above must be read with the following stronger composition.
+[Complete original quartic tags](CENTERED_LABEL_DECODING_WITH_COMPLETE_ORIGINAL_QUARTIC_TAGS.md)
+retain all raw quartic/cross-product coordinates in the actual ordinary bank.
+Its refined radius is R_0=kappa-1/H(1). A passing content gate yields all labels
+through one ordinary integral-lattice quantum list-decoder interface, followed
+by at most 2n exact simultaneous original preimages and all original filters.
+There is no further nonlinear-fibre premise or root-hit probability for this
+architecture. [The composition audit](COHERENT_EQUATION_AND_ORIGINAL_MINIMUM_RECOVERY_COMPOSITION.md)
+also prices every root, pure-content branch and failed tuple in the native
+supplied-equation readers; simultaneous/coherent formation and readout do not
+create an additional root-selection loss.
+
+[Same-variable integer-section enrichment](SAME_VARIABLE_INTEGER_SECTION_TENSORS_AND_CENTERED_CONTENT_AMPLIFICATION.md)
+gives a genuine, easy-source improvement after complete arithmetic reacquisition.
+The [chosen radial-kernel comparison](SAME_VARIABLE_RADIAL_KERNEL_CONTENT_AND_SECTOR_REPAIR.md)
+is not a general obstruction to that operation. A verified integer embedding
+also permits the [larger-radius classical reader](CENTERED_LABEL_KERNELS_AND_LARGER_INTEGRAL_EMBEDDING_RADII.md),
+with (h(2 sqrt(r)+3))^{O(r)} trials; polynomial h and r=O(log n) fit strict
+quasipolynomial time. These additions do not establish a uniformly useful,
+minimum-containing passing reference/bank. Adding recoverable tags to another
+bank requires recomputing its actual arithmetic, metric and content.
+
 ## 1. Actual target and sources recovered
 
 Write `n` for the dyadic field degree, `r` for the original fixed module rank,
@@ -659,15 +682,23 @@ The immediate constructive next operation is therefore explicit:
    determinant or canonical-slope tests, and use Theorem B(b) at the actual
    block ranks to acquire a passing coefficient when those tests guarantee
    one. Include all failures, degrees and original-height bounds.
-3. Test whether the resulting relation is new on the occupied grade and
-   whether the available original-word reader has a paid small fiber.
+3. Test whether the resulting relation is nonidentically useful on the
+   occupied grade. For native F(Q_iso,W), the [complete supplied-equation
+   reader](COHERENT_EQUATION_AND_ORIGINAL_MINIMUM_RECOVERY_COMPOSITION.md)
+   is already paid, including all roots and failed branches. For the
+   [complete retained-tag bank](CENTERED_LABEL_DECODING_WITH_COMPLETE_ORIGINAL_QUARTIC_TAGS.md),
+   a passing refined content gate already includes complete original-word
+   recovery. General SOS or scalar-mixture outputs retain their separate
+   conversion or original-reader obligations.
 
 Steps 1--2 above specify an unconditional finite acquisition operation on
 the declared data, substantially stronger than LLL where its rank budget
-fits. This audit supplies no uniform theorem that it passes Step 2 and
-Step 3 on every original lattice. The older coherent/adiabatic route also
-remains open at its minimum-specific mass or gap estimate. Claiming either
-gap filled would be unsupported.
+fits. For the two reader-covered classes in Step 3, the missing uniform
+assertion is useful nonidentity formation or a minimum-containing passing
+bank/reference on every original lattice, not an additional small-fibre or
+root-hit premise. This audit does not establish that assertion. The older
+coherent/adiabatic route separately remains open at its minimum-specific
+mass or gap estimate. Neither statement is a general quantum lower bound.
 
 Analytical readback performed on the saved note. The requesting root thread
 independently checked the direct B(b) criterion and the weight-block
