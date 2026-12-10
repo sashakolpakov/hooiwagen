@@ -39,7 +39,7 @@ The map \(h:X\to R\) is surjective. At \(D\) it cancels the only possible pole, 
                      q_{1/D_b}(j),\qquad
                      D_b=\sum_{k=0}^t (b\bar b)^k .
 \]
-At each place this is the minimum energy of a realified lift of the reading \(j\), by orthogonal projection onto the adjoint row. All rational and integral lifts have at least that energy. Since \(|\sigma b|\ge2\), 
+At each place this is the minimum energy of a realified lift of the reading \(j\), by orthogonal projection onto the adjoint row. All rational and integral lifts have at least that energy. Since \(|\sigma b|\ge2\),
 \[
        \sigma D_b \le 2|\sigma b|^{2t}
                     \le 2^{t+2}P^{2t}/A_\sigma .
