@@ -5,6 +5,50 @@ promised-family algorithms and new equivalent oracle problems do not count as
 completion. This audit checks that boundary, tests proposed approaches and
 improves a concrete implementation without claiming a general solver.
 
+## Exact shell modules, ternary routes and one-energy images (10 December 2026)
+
+[The central dyadic discriminant](CENTRAL_DYADIC_DISCRIMINANT_GAUSS_SUMS_AND_MIDDLE_COEFFICIENT_DEPENDENCY.md)
+and its Gauss sums are explicit and input-independent; the middle theta
+coefficient is expressed through the original physical profile counts.
+[Exact finite-shell value modules](EXACT_DYADIC_SHELL_POLYNOMIAL_VALUE_MODULES_ON_PRICED_PACKET_TREES.md)
+and violating words are acquired on the stated paid packet trees, retaining
+exact grade and all terminal enumeration costs. [Deep dyadic counts](DEEP_DYADIC_COUNTS_AND_TWO_COEFFICIENT_SHELL_TARGET.md)
+give forward evaluations in their stated ranges; similarity cancellation
+leaves a separate two-coefficient target for the specified low-shell division.
+
+[Retained original membership](TERNARY_EXCHANGES_AND_RETAINED_ORIGINAL_MEMBERSHIP.md)
+must accompany ternary exchanges. [Four-neighbor covers](FOUR_TERNARY_NEIGHBOR_COVERS_AND_HOMOGENEOUS_CONTENT_GROWTH.md)
+retain every original word without selecting a minimum. Their
+[disjoint routes](DISJOINT_TERNARY_ROUTING_AND_WHOLE_SOURCE_POLYNOMIAL_VALUE_ACQUISITION.md)
+have at most 12^d actual source cells and complete whole-source polynomial
+arithmetic at the stated degree and height costs. This is not complete
+arithmetic on their capped or occupied shells.
+
+[Direct and affine-linear decoding scales](TERNARY_EXCHANGED_COSETS_INTEGRAL_DECODING_AND_LINEAR_COEFFICIENT_GATES.md)
+give exact tests for named exchanged cosets. A genuine two-reading content
+gain has [an explicitly priced original fiber](TWO_READING_CONTENT_GAIN_AND_EXACT_ORIGINAL_FIBER_COST.md)
+of rank N-2; label decoding alone does not solve that fiber.
+[Actual prescribed-shell ratios](ACTUAL_PRESCRIBED_SHELL_GALOIS_RATIOS_AND_HOMOGENEOUS_DEGREE_BOUNDS.md)
+bound homogeneous equations covering the entire stated shell.
+[Raw mixed coefficient arithmetic](TERNARY_AFFINE_SOURCES_AND_EXACT_BINARY_MIXED_COEFFICIENT_ARITHMETIC.md)
+is unchanged on the specified index-3^t affine sources below its degree
+threshold; scalar-reading features and finite-shell duals remain separate.
+
+[One energy and exact labels](ONE_ENERGY_SPECIALIZATION_AND_TERNARY_LOCAL_BINARY_COEFFICIENT_ARITHMETIC.md)
+preserve that local restriction at three under the stated rank and degree
+conditions. The [quantum cost audit](RAW_BINARY_ONE_ENERGY_AND_SHORT_READING_QUANTUM_COST_AUDIT.md)
+prices slicing, actual coefficient images, eligible small-rank or integral
+selectors, and all roots of the homogeneous original-word reader.
+General inputs retain supplied or independently priced grade portfolios.
+
+[Small homogeneous images](ENERGY_SPECIALIZATION_SMALL_HOMOGENEOUS_IMAGES_AND_EXACT_PARITY_POWER_GAIN.md)
+retain integral lifts and source identities before a fixed-rank coefficient
+call. On every canonical unitary ideal the exact one-column image over all
+finite energy lifts is I^-h at odd grades and pi^-h I^-h at even grades,
+giving an acquired index gain 2^h at even grades. That single column supplies no nonzero-word
+vanishing equation. A useful passing block on a minimum-bearing branch,
+uniform finite-shell acquisition and unrestricted exact SVP remain unproved.
+
 ## Dyadic degrees and actual finite-shell arithmetic (10 December 2026)
 
 [Every dyadic Taylor exponent](TAYLOR_COUPLED_BINARY_BANKS_AT_ALL_DYADIC_DEGREES.md)
