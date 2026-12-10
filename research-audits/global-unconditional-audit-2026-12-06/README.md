@@ -5,6 +5,54 @@ promised-family algorithms and new equivalent oracle problems do not count as
 completion. This audit checks that boundary, tests proposed approaches and
 improves a concrete implementation without claiming a general solver.
 
+## Affine reading banks, simultaneous offsets and graph arithmetic (10 December 2026)
+
+[Exact affine reading slices](AFFINE_READING_SLICES_AND_PERTURBED_SEMILINEAR_BINARY_BANKS.md)
+combine complete integer-value acquisition with a perturbed semilinear binary
+bank and original-metric recovery through at most h rank-two affine sections
+per equation. [Sparse columns](SPARSE_HIGH_DEGREE_PERTURBED_BINARY_BANKS.md)
+keep coefficient rank small while still charging numerical degree;
+[power ideals and torsion roots](SPARSE_BINARY_POWER_IDEALS_AND_TORSION_ROOT_REFINEMENTS.md)
+sharpen those arithmetic and root counts. No passing equation is supplied.
+
+[Joint integer offsets](JOINT_INTEGER_OFFSETS_AND_PERTURBED_BINARY_EQUATION_READOUT.md)
+remove enumeration of unknown lifts. A rounded lift of every original cap
+word lies in one acquired joint reference. A valid equation gives actual
+integer projection images of rank at most k+2, optimized in the original
+metric after dropping the auxiliary cap. The [fixed-rank extension](FIXED_RANK_DIAGONAL_JOINT_OFFSETS_AND_ORIGINAL_WORD_READOUT.md)
+uses one shared lift and original images of rank at most 2r+k, including
+zero-coordinate branches. All failed roots and image computations are paid.
+
+[Common coefficient families](COMMON_INTEGRAL_COEFFICIENTS_FOR_OFFSET_FAMILIES_AND_INTEGER_BOXES.md)
+acquire exact arithmetic on integer parameter boxes without enumerating the
+box. [Conditional auxiliary means](CONDITIONAL_AUXILIARY_SPHERE_MEANS_AND_ONE_QUADRATIC_IMAGES.md)
+give an actual one-quadratic image with a paid denominator, but averaging
+does not preserve a zero at an integer lift. [Fixed-arithmetic parameter search](FIXED_ARITHMETIC_REAL_PARAMETER_SEARCH_FOR_JOINT_OFFSET_EQUATIONS.md)
+decides the stated strict determinant gate and returns rational penalties
+when feasible. Every parameter retains the cap; uniform feasibility remains unproved.
+
+[Independent offsets](INDEPENDENT_INTEGER_OFFSETS_AND_THE_WEIGHTED_UNARY_SPHERE_GATE.md)
+provide no first-slope improvement for the same invariant unary sphere bank
+when the penalty readings vanish. For the repaired rank-two bank at
+h=n/2+1, [the correlated-penalty calculation](REPAIRED_BINARY_OFFSET_BANKS_AND_CORRELATED_PENALTY_SLOPE_BOUND.md)
+excludes its declared whole-determinant gate for all k>=1 and first-slope gate
+for k>=3 on the stated joint sphere. These bounds are specific to the bank,
+source and evaluation constant.
+
+[Integral reading graphs](INTEGRAL_READING_GRAPHS_AND_JOINT_COEFFICIENT_SLOPE_BOUND.md)
+remove cap inflation, but retain a quantified obstruction when the joint
+coefficient lattice is kept. [An exact dyadic control](INTEGRAL_READING_COUPLING_AND_AN_EXACT_DYADIC_BINARY_VALUE_IDEAL.md)
+shows that graph-only arithmetic can enlarge that lattice. The
+[direct-sphere index bound](GRAPH_SOURCE_COEFFICIENT_INDEX_AND_DIRECT_SPHERE_SLOPE_THRESHOLD.md)
+measures the required gain without asserting a general upper bound on it.
+[Explicit Taylor corrections](TAYLOR_COUPLED_BINARY_BANKS_DYADIC_INDEX_AND_SPHERE_COST.md)
+have complete graph arithmetic and a bounded dyadic index, yet still fail
+the declared full-sphere gate in their stated high-cap range.
+
+These results price acquisition, moments and original-word recovery, and test
+specific equation suppliers. They do not establish a uniformly passing
+minimum-bearing branch or unrestricted exact SVP.
+
 ## Original references, angular moments and retained Gaussian work (10 December 2026)
 
 [Original-reading disjunctions](DISJUNCTIVE_ORIGINAL_READING_CUTS_AND_LOW_RANK_DENSE_MOMENTS.md)
