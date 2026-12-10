@@ -5,6 +5,53 @@ promised-family algorithms and new equivalent oracle problems do not count as
 completion. This audit checks that boundary, tests proposed approaches and
 improves a concrete implementation without claiming a general solver.
 
+## Original references, angular moments and retained Gaussian work (10 December 2026)
+
+[Original-reading disjunctions](DISJUNCTIVE_ORIGINAL_READING_CUTS_AND_LOW_RANK_DENSE_MOMENTS.md)
+acquire a finite portfolio covering every original minimum before choosing a
+winner. Low-rank covariance contractions give exact dense-character moments
+with their numerical-degree, branch and original-bit costs. Whole-source
+coefficient arithmetic is retained. [Rational-weight optimization](REAL_ALGEBRAIC_QUADRATIC_REFERENCE_OPTIMIZATION_AND_DETERMINANT_EQUATIONS.md)
+decides the stated strict determinant gate and returns rational weights;
+actual small-rank filtration then extracts an equation whenever that gate
+passes. This does not prove that a minimum-bearing branch passes.
+
+[Actual angular sectors](ACTUAL_ANGULAR_SECTOR_MOMENTS_AND_QUANTUM_EQUATION_GATES.md)
+have compact moment formulas and certified rational upper Grams, without
+replacing the sectors by ellipsoids. The stated logarithmic reading count and
+paid numerical degrees give quasipolynomial processing with a fixed exponent
+on original input bits. Any original reader and its nonidentity requirements
+remain those of the chosen bank.
+
+[Exact-energy radial images](EXACT_ENERGY_RADIAL_IMAGES_OF_THE_DENSE_BINARY_BANK.md)
+control the actual specialization of a finite radial lift on an unbounded
+energy-congruence source. They do not acquire integer-valued functions on a
+finite global shell. [Ramp mean content](RAMP_BINARY_MEAN_CONTENT_AND_NEARLY_FLAT_NORM_CONTROL.md)
+gives a finite mean bound and a metric-independent flat-torus bound, together
+with a nearly flat norm-times-linear control. Its arbitrary radial-image
+acquisition premise remains explicit.
+
+For this ramp bank, [the Fock comparison](RAMP_FOCK_COMPARISON_ON_LOW_RANK_DISJUNCTIVE_ELLIPSOIDS.md)
+bounds all stated nonnegative-weight ellipsoid references.
+[Hermite occupation and angular interpolation](RAMP_HERMITE_OCCUPATION_AND_ACTUAL_ANGULAR_SECTOR_COMPARISON.md)
+also bound the actual continuous orthogonal-pair sectors, including every
+compatible-metric determinant gate in the stated asymptotic regime. These
+are bounds for this bank and unchanged arithmetic, not for other banks,
+further affine cuts, finite-shell arithmetic or quantum algorithms generally.
+
+[Affine primitive pairing trees](AFFINE_PRIMITIVE_PAIRING_TREES_AND_RETAINED_GAUSSIAN_GLUE.md)
+provide a paid coherent joint factory retaining the original minimum and all
+companion registers. The active marginal still contains a theta factor.
+[Shared-work cancellation](SHARED_WORK_GAUSSIAN_CLASS_CANCELLATION_AND_EXACT_ZERO_PORTS.md)
+and [common-grid overlaps](COMMON_GRID_GAUSSIAN_OVERLAPS_AND_CENTER_INDEPENDENT_WORK_ERASURE.md)
+prove exact zero-port identities for their explicitly aligned constructions,
+with gate-error and normalization costs retained. They do not exclude other
+uses of the work registers or direct arithmetic comparison.
+
+These results improve reference processing and identify precise limits of
+specified constructions. They do not establish unrestricted exact SVP or a
+uniformly passing minimum-bearing equation supplier.
+
 ## Dense character banks and single-equation tests (10 December 2026)
 
 [Dense character banks](DENSE_CHARACTER_BANKS_AND_CLASS_INDEPENDENT_SPHERICAL_CONTENT.md)
