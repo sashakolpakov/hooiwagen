@@ -5,6 +5,59 @@ promised-family algorithms and new equivalent oracle problems do not count as
 completion. This audit checks that boundary, tests proposed approaches and
 improves a concrete implementation without claiming a general solver.
 
+## Finite integral metric banks and direct marked-line recovery (10 December 2026)
+
+[The two-weight integer-hull theorem](TWO_WEIGHT_INTEGER_HULLS_HIT_EVERY_PRODUCT_SMALL_TAG.md)
+acquires a polynomial-size bank of integral metrics from two written
+positive-semidefinite marked generators with positive-definite sum.
+The bank preserves every individual product-bound success of integral
+metrics in their positive cone, including success after primitive-content
+normalization.
+It needs no useful tag, cap, successful weights, weight-height bound or
+margin as input. Actual Gram-entry integrality gives a two-dimensional
+weight lattice; integer-hull vertices and log-concavity provide the bank.
+This is polynomial in written bits, without denominator-index enumeration.
+
+[The marked-line processor](PRODUCT_SMALL_MARKED_LINES_AND_DIRECT_ORIGINAL_WORD_RECOVERY.md)
+uses primary integral-lattice decomposition and exact closure under the
+mark to acquire every protected product-below-two line on the completeness
+event. It returns at most P marked lines in field rank P, even when the
+full unimodular core is the whole lattice. No determinant gap is required.
+Full binary sigma_5 tags give original sections of rank at most two;
+artificial degree-one tags give rank at most one. All branches are paid.
+Together with the finite bank, this recovers an original minimum whenever
+its tag succeeds anywhere in the declared two-generator cone, without
+testing the unknown tag or guessing which metric succeeds.
+
+[The few-weight acquisition theorem](TWO_WEIGHT_INTEGRAL_METRIC_ACQUISITION_AND_TENSOR_SECTIONS.md)
+instead solves the declared convex integer-feasibility problem for a
+strict trace bound below two on a paid fixed-variable reference. Its
+exact weight lattice includes every bilinear integrality constraint.
+Two weights have polynomial bit cost; polylogarithmically many weights
+have general quasipolynomial cost with the dense determinant/formula price
+and a fixed exponent on original height. Integral unit tags have a complete
+direct inverse-tag reader for the stated full binary and scalar-extension
+maps. Proper-section extraction is a separate optional branch.
+
+[The full-Galois and scalar-extension companion](FULL_GALOIS_VALUE_PRIMITIVITY_AND_RECURSIVE_ORIGINAL_SECTION_READOUT.md)
+acquires the actual free marked value module and proves primitivity of
+original minima there. Proper sections strictly reduce original rank;
+an original-metric LLL prefix preserves all cap words and resets the next
+input height. A target-dependent metric exists at polynomial height,
+but that existence is not presented as target-free acquisition.
+
+[Normalized native radius optimization](NORMALIZED_NATIVE_CAPS_AND_CERTIFIED_RADIUS_OPTIMIZATION.md)
+uses one cap-one DAG and fixed homogeneous value lattice for all radii.
+It acquires a certified rational radius by robust logarithmic bisection,
+with an input-derived log interval and a paid original-word acceptance
+test. Its guarantee retains the stated weight-box, margin and radius-gap
+conditions; no numerical first-grade scan or changing grade image is used.
+
+All quantum advice, completeness errors, actual value acquisition and
+original readers remain charged. A useful generator cone or affordable
+successful reference portfolio for every unrestricted input is still
+unproved; no unrestricted exact-SVP theorem is asserted.
+
 ## Acquired profile covers and integral-value tensor sections (10 December 2026)
 
 [The Part 1 integral-value processor](INTEGRAL_VALUE_METRICS_AND_PART_ONE_UNIMODULAR_TENSOR_SECTIONS.md)
