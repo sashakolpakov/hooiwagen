@@ -5,6 +5,47 @@ promised-family algorithms and new equivalent oracle problems do not count as
 completion. This audit checks that boundary, tests proposed approaches and
 improves a concrete implementation without claiming a general solver.
 
+## Tensor patches, local root menus and exact original-word equations (10 December 2026)
+
+[The quantitative tensor-section processor](QUANTITATIVE_TENSOR_PATCHES_AND_EXACT_ARITHMETIC_SECTIONS.md)
+computes the canonical prefix of an actual marked tensor value lattice in a
+written positive metric. It retains every tensor whose product of local
+squared norms is at most one. Full covolume greater than one certifies a
+proper prefix and hence an exact binary equation. The actual joint value
+module is acquired, and its ordinary index enters the determinant exactly.
+A single primary filtration call costs exp(O(P^4 log^2(2n)+P^8)) beta^C;
+P=polylog(n) gives general quasipolynomial work. A separate integral LLL
+processor has an explicit, stronger tube-accuracy test.
+
+[Local root menus](LOCAL_ROOT_MENUS_AND_GLOBAL_BINARY_TENSOR_EQUATIONS.md)
+combine independently chosen centers at all complex embeddings into one
+field polynomial and one jet section. Certified coefficient approximation,
+root-disc precision, angular tails and product normalization are charged.
+There is no q^(n/2) enumeration of menu-address combinations. The method
+requires a proved original-minimum cover and a passing measured section
+test; neither is asserted for an arbitrary triangulation or input.
+
+[The binary pullback and mod-five reader](ACQUIRED_TENSOR_SECTIONS_BINARY_PULLBACK_AND_MOD_FIVE_READOUT.md)
+contract acquired common-target sections into readable binary equations.
+The input-derived dense Gaussian operator family has multiplier kernels
+of ordinary rank at most two. All field roots, actual integer sections
+and original-metric minima are processed, without a short-coefficient
+or normalized-shell-state premise.
+
+[Affine patch DAG globalization](AFFINE_PATCH_DAG_GLOBALIZATION_AND_ACTUAL_GRADE_TENSOR_EQUATIONS.md)
+uses sums of actual evaluation spans at shared nodes and preserves the
+meaning of unions and overlaps. A tested finite-score Hankel flatness
+condition supplies actual occupied-grade equations and representative
+words without scanning a binary-large grade interval. Its fixed-payload
+moment transfer, exact projected-lattice contraction reader, and coherent
+readout under a unique-parse/counting contract are separately priced.
+Vertices alone are not patch spans; low-order jets require error bounds.
+
+These are constructive section-to-equation and original-word processors.
+An affordable input-derived portfolio that always retains an original
+minimum and passes the stated tests remains to be proved. No unrestricted
+exact-SVP theorem is claimed.
+
 ## Original-scale coefficient search and packed binary banks (10 December 2026)
 
 [The coefficient processor](FINITE_INDEX_COEFFICIENT_DECODING_AND_POSITIVE_COMPLETION_COSTS.md)
