@@ -1,0 +1,75 @@
+# Binary first-shell counts with the original cyclotomic mark
+
+Let an integral unimodular lattice \(L\) of ordinary dimension \(rn\) have a specified isometry \(J\) with \(J^n=-1\), where \(n\) is a power of two. Write \(R=\mathbb Z[X]/(X^n+1)\), \(A=R/2R\), and \(E=\mu(L)\) for its least positive squared length. Given an \(A\)-linear reading \(F:L/2L\to A^q\) and a target \(a\in A^q\), four scalar theta coefficients on explicitly constructed integral unimodular marked lattices give the **number of shortest vectors with \(F(x)=a\)**. The queries use the same field degree \(n\), ring rank \(O(r+q+1)\), and the single grade \(E+1\). The construction has bounded error and polynomial classical bit cost apart from those coefficient queries. The bound is independent of the ordinary binary codimension, which can equal \(rn\). One draw of the random matrix below can serve every affine query with these dimensions, including adaptively chosen readings.
+
+A hyperplane fixed individually by the mark has a smaller two-neighbor construction. The scalar discriminant graph for more general cut lattices uses a larger field degree to protect the source shell. Here we use all rotations of the reading together and only binary congruences. Random quasi-cyclic distance bounds have an extensive coding-theoretic literature. We give the needed finite repeated-root estimate explicitly. [Single invariant parity](PHYSICAL_PARITY_FROM_TWO_INTEGRAL_NEIGHBOR_THETA_SERIES.md) · [Discriminant graph](../../RANK_TWO_UNIMODULAR_DISCRIMINANT_LIFT.md) · [Fan and Lin on random quasi-group codes](https://arxiv.org/abs/2203.00958)
+
+## A common set of cubic tags
+
+Put \(s=32(r+q+1)\). Choose \(C\in A^{s\times q}\) with independent uniform entries. Give \(R^s\) its usual integral coefficient inner product. Except on an event of probability less than \(1/16\),
+\[
+                 \mathrm{wt}(Cb)>rn+1\qquad(0\ne b\in A^q).                 \tag{1}
+\]
+Here weight counts ordinary binary coefficients over all tracks. To see this, put \(\pi=1+X\) in \(A=\mathbb F_2[\pi]/\pi^n\). If the ideal of the coordinates of \(b\) is \(\pi^{n-d}A\), each of the \(s\) coordinates of \(Cb\) is independent uniform in that ideal of binary dimension \(d\). Set \(h\) to the least dyadic integer at least \(d\). Every element of that ideal has period dividing \(h\), since \((1+X^h)\pi^{n-d}=0\). Its length-\(n\) coefficient word repeats a length-\(h\) word. The probability of total weight at most \((r+1)n\) for this input is at most \(2^{sh H_2((r+1)/s)-sd}\), where \(H_2\) is binary entropy. There are at most \(2^{qd}\) such inputs and \(h<2d\). Since \(H_2(1/32)<1/4\), summing \(2^{-d(s/2-q)}\) for \(d=1,\ldots,n\) proves (1). In particular the good encoder is injective. The algorithm samples the matrix directly. It does not test its distance.
+
+## Four marked lattices and one coefficient
+
+For each of the four choices of keeping or omitting the source group and the sponsor group, form an ambient integral unimodular lattice \(P\) as an orthogonal sum. The source group is four copies of \(L\). The sponsor group is four standard cubic \(R\)-tracks. The padding, always present, is four copies of \(R^s\). On binary reductions, transpose maps use the actual perfect bilinear pairings. Define a map \(D:A^q\to P/2P\) on the groups that are present by placing four identical copies of each of
+\[
+                    F^*b,\qquad (t\mapsto at)^*b,\qquad Cb .
+\]
+The coefficient pairing on \(A\) uses the signed shift becoming the cyclic shift modulo two. Since the marks are isometries, each transposed map commutes with the corresponding mark. Choose integral lifts of the images of the \(q\) module generators that are literally quadrupled on each group. Let \(W\subset P\) be their integral \(R\)-span, and put
+\[
+        K=\{z\in P:(z,W)\subseteq 2\mathbb Z\},\qquad M=K+\tfrac12 W.
+\]
+The Gram pairings of all elements of \(W\) are multiples of four. Consequently \(M\) is integral. If \(w\in W\cap 2P\), then \(w/2\) is still quadrupled and pairs evenly with \(W\), so \(w/2\in K\). Thus \(M\cap P=K\), and \([M:K]=|\operatorname{im}D|=[P:K]\) by unimodularity. This gives determinant one even for a bad random matrix. Each construction preserves the original scalar action exactly. Integral Gram, basis and mark follow by ordinary normal forms, with polynomial bit lengths from the submitted data.
+
+On event (1), a word of \(M\setminus K\) is associated to a nonzero \(b\). Each nonzero bit of \(Cb\) forces a half-integral coordinate in each of four cubic copies. Their total squared length is at least \(\mathrm{wt}(Cb)>rn+1\). Minkowski's bound gives \(E\le rn\), so through \(E+1\) only \(K\) contributes.
+
+Write \(T_{ij}=[Q^{E+1}]\Theta_{M_{ij}}\), where \(i,j\in\{0,1\}\) record the presence of the source and sponsor. In the integer parts, a zero group can be removed without changing any of the binary conditions. Hence \(T_{11}-T_{10}-T_{01}+T_{00}\) counts precisely the words using both groups. At this grade, exactly one source copy contributes a shortest word, exactly one sponsor copy contributes a signed power \(t=\pm X^j\), and padding is zero. Membership reduces to \(F(x)=at\). For every one of the \(2n\) choices of \(t\), multiplication by its inverse gives a bijection to the shortest words with \(F(x)=a\). Thus the exact count is
+\[
+            \frac{T_{11}-T_{10}-T_{01}+T_{00}}{32n}.                         \tag{2}
+\]
+The four terms also handle \(E=1\), zero readings, zero targets and empty answers. Homogeneous counts alone can instead use source on/off at grade \(E\) with no sponsor and divisor four. A scalar coefficient oracle run with bounded error can be amplified for the stated number of queries. With an exact oracle the sampled code is the only source of error.
+
+## Selecting a full binary residue
+
+A local module basis identifies \(L/2L\) with \(A^r\). For example choose a basis modulo \(\pi\) and lift, then use ordinary binary linear algebra on its rotations. For coordinate \(j\), multiplication by \(\pi^{n-k_j}\) tests equality modulo \(\pi^{k_j}\) in \(A\). Starting with all \(k_j=0\), choose the next digit by counting at one of its two possible lifts. Keep it if positive, and otherwise keep the other. Each step preserves a shortest word. After \(rn\) tests one knows the entire residue of a shortest word modulo \(2L\). The initial \(E\) can be obtained by querying the scalar series of \(L\) through grade \(rn\). A good code for \(q=r\) serves this entire process. Polynomially many source-height operations and scalar coefficient calls of unchanged conductor suffice.
+
+There are exactly two shortest words in the chosen binary class, \(x,-x\). If a different shortest \(y\) were in the class, both \((x+y)/2\) and \((x-y)/2\) would be nonzero source vectors, and their squared lengths sum to \(E\). Indeed every other member \(y\) of that class has squared length at least \(3E\). This isolates an unoriented line. Recovering its integral lift in general and evaluating the four scalar coefficients remain separate algorithmic tasks. For a supplied physical cubic chart a fine-residue decoder has a measured projection bound. [Projected-coordinate decoder](PROJECTED_CUBE_READOUT_FROM_A_FINE_ARM_RESIDUE.md)
+
+A direct finite calculation checked (2) for \(L=R\) with the cubic metric in degrees \(2,4,8\), the identity reading and targets \(0,1,1+X\). Three identical identity padding maps have distance three, sufficient for grade two in this check. Independent coordinate convolution in each integer kernel gave affine counts \(0,2,0\) in every degree. In degree eight the four coefficients for target one were \((6080,3840,3840,2112)\) in the order of (2).
+
+## Two coefficient queries with an explicit padding contribution
+
+Append \(q_d\) zero coordinates to the source reading and sponsor reading. Set \(s=128(r+q+1),\ q_d=s/2\). Take independent uniform \(C=(C_0,C_d)\in A^{s\times(q+q_d)}\), with \(q_d\) dummy columns, and put \(U=rn+1\). With probability greater than \(15/16\), both the full image on every nonzero input and every nonzero element of \(\ker C_d^*\subseteq A^s\) have ordinary weight greater than \(U\).
+
+For the image assertion, use the preceding repeated-root count with \(q+q_d\) input coordinates. At stratum \(d\) its failure probability is at most \(2^{-d(s-q-q_d-2s H_2((r+1)/s))}\). For the second assertion fix \(0\ne z\in A^s\) with coordinate ideal \(\pi^{n-d}A\). Each column of \(C_d\), independently, has adjoint product with \(z\) uniform on that same ideal. The adjoint conjugates uniform entries by \(X\mapsto X^{-1}\), a permutation of \(A\). Hence \(\Pr(C_d^*z=0)=2^{-q_dd}\). Every candidate \(z\) of weight at most \((r+1)n\) repeats a block of length \(h<2d\) in every track. Their number on this stratum is at most \(2^{2sd H_2((r+1)/s)}\). Since \(H_2(1/128)<1/8\) and \(q/s<1/128\), the sum of the two failure probabilities over all strata is at most \(2\sum_{d\ge1}2^{-sd/5}<1/16\). This is a sampling guarantee for one code shared by all four groups and all readings of the advertised dimensions.
+
+Through grade \(U\), the first condition again excludes every half-coset. In an integer tuple let \(z\) be the binary sum of its four padding vectors. Its Hamming weight is bounded by their total squared grade. The dummy equations give \(C_d^*z=0\), so the second condition forces \(z=0\). Conversely every padding tuple with \(z=0\) is available independently of the source and sponsor once their own condition holds. Thus the padding contributes the known series \(\Theta_{D_4}^{sn}\), where \(D_4\) consists of the integer four-tuples of even sum.
+
+For the sponsor-only group, the sum of the four binary sponsor words belongs to \(\operatorname{ann}(a)=\pi^t A\), where \(t=n-\min_i v_\pi(a_i)\) and \(t=0\) for \(a=0\). Let \(W_{n,t}(X,Y)\) be the homogeneous weight enumerator of this ideal, counting a zero bit with \(X\) and a one bit with \(Y\). At \(n=1\), \(W_{1,0}=X+Y\) and \(W_{1,1}=X\). For \(n=2h\),
+\[
+ W_{n,t}(X,Y)=
+ \begin{cases}
+ W_{h,t-h}(X^2,Y^2),&t\ge h,\\
+ W_{h,t}(X^2+Y^2,2XY),&t<h.
+ \end{cases}
+\]
+When \(t\ge h\), multiplication by \(\pi^h=1+X_{\rm mark}^h\) repeats two equal halves. When \(t<h\), the sum of the halves must be in the corresponding length-\(h\) ideal, and each bit in that sum has the indicated two possible decompositions. For \(f_0=(\theta_3^4+\theta_4^4)/2,\ f_1=(\theta_3^4-\theta_4^4)/2\), the sponsor contribution is \(W_{n,t}(f_0,f_1)\). The recursion uses polynomially many bit operations in \(n,U\) for truncated series through grade \(U\). Coefficients have \(O((s+1)n\log(2+U))\) bits by coordinate counting.
+
+Consequently the two oracle coefficients \(T_{11},T_{10}\) suffice in (2). The term \(T_{01}-T_{00}\) is the explicit coefficient
+\[
+ [Q^{E+1}]\ \Theta_{D_4}^{sn}\big(W_{n,t}(f_0,f_1)-1\big).
+\]
+For a homogeneous query at grade \(E\), one source-only coefficient and the explicit pure-padding baseline suffice. The joint code draw and all numerical operations retain polynomial classical bit cost at fixed \(r,q\), including zero targets and empty source fibers.
+
+## Same marked genus and identical coefficients through the first grade
+
+There are two deterministically constructed, ring-rank-16 targets of the **both-groups construction** with the same marked genus and the same scalar coefficients through \(E\), whose coefficients at \(E+1\) differ by exactly \(64n\). Here \(E\gg\sqrt n\) is the common first grade of their marked-isometric canonical unary sources. Use the protected packet model \(I\) of degree \(n=be\) with \(b\) fixed and its explicit norm-one transport \(uI\). Every first residue of \(I\) occupies exactly one upper packet. Every first residue of \(uI\) occupies exactly \(e-1\) packets. Take \(e>4\) and \(E>1\). Choose a lower first in packet zero of \(I\) by fixed-dimensional optimization and let \(a\) be its actual binary residue. In both tests use \(F=\mathrm{id}\) in the fixed ambient dyadic coefficient chart. Exactly the two signs of the chosen word satisfy the first test, and the second test is empty. [Growing-minimum sources, mask and proof of packet support](PHYSICAL_PARITY_FROM_TWO_INTEGRAL_NEIGHBOR_THETA_SERIES.md#a-physical-reading-and-an-intrinsic-ambiguity)
+
+Use two fourfold padding tracks, each with \(Cb=\gamma b,\ \gamma=1+X+X^2\) in \(A\); the letter \(b\) in this map denotes its binary message. The polynomial \(\gamma\) is a unit. Every nonzero half-message forces four nonzero binary source classes because \(F^*\) is invertible. Each of their half-cosets costs at least \(E/4\). The two padding blocks add at least two, so every half-message costs at least \(E+2\). In the integer kernel a single source vector with zero sponsor and padding must be even and costs at least \(4E\). Two nonzero source copies cost at least \(2E>E+1\). A first word together with a single padding unit would have residue a rotation of \(\bar\gamma\), which occupies exactly three upper packets. Neither source has such a first. It follows that, through \(E\), each series is exactly its common pure integer sponsor-and-padding series. At \(E+1\) the only additional terms come from a shortest vector and one signed-unit sponsor; their number is \(32n\,c(a)\). This gives the stated difference without any distance testing or random encoder.
+
+The common pure series can itself be computed through \(E+1\) in polynomial time for fixed \(b\). Let \(U,V\) be the binary coefficient sums of the four sponsors and eight padding tracks respectively. Its condition is \(aU+\bar\gamma V=0\). For given bit sums the individual cubic coordinates contribute the known even- or odd-parity theta polynomials for four or eight integers. In the grouping \(Y=X^e\), write \(U_i,V_i\) for their \(b\)-bit packets. Multiplication by \(a\in\mathbb F_2[Y]/(Y^b+1)\) stays within each packet, and \(\bar\gamma=1+X^{-1}+X^{-2}\) reads the current and next two packets, with the known \(Y\)-powers at wraparound. Condition on the first two \(V_i\), then keep only two consecutive \(V_i\) in a cyclic dynamic program. Sum over all \(2^b\) choices of each \(U_i\) passing its local equation and multiply the coordinate polynomials, truncated at the requested grade. This costs \(2^{O(b)}\operatorname{poly}(n,E,\beta)\) including zero terms.
+
+At two the physical local source ideals are both \(R\otimes\mathbb Z_2\), the reading and target are identical, and the glued lattices coincide locally. Changing a lift of a binary row by twice a literally quadrupled vector changes its half by an element of the local kernel. At every odd prime the integral lattices are locally the respective ambient sums. Multiplication by \(u\) on the source copies is an isometry there and over the reals, commuting with the mark. Thus the two targets have identical marked genus, and the two source scalar theta series agree in all grades. These data and the target coefficients through \(E\) allow two different values at \(E+1\). The model calculation above distinguishes them using the submitted physical ideals.
