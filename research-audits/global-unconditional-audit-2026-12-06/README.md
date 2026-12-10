@@ -5,6 +5,29 @@ promised-family algorithms and new equivalent oracle problems do not count as
 completion. This audit checks that boundary, tests proposed approaches and
 improves a concrete implementation without claiming a general solver.
 
+## Symmetry blocks for larger-degree tensor equations (10 December 2026)
+
+[The symmetry-block companion](SYMMETRY_BLOCK_TENSOR_MENUS_AND_LARGE_DEGREE_QUANTUM_SECTIONS.md)
+uses a verified orbit-closed menu p(t)=Q(t^m), with m=n/2 and the
+sigma_5 binary reading. Its coordinate blocks have field rank at most
+ceil((h+1)/m). The actual projected value modules Gamma_b=pr_b Gamma
+retain every protected word; intersections with the blocks are not
+substituted. Exact indices satisfy I=J product_b I_b, so the split
+covolume is the full covolume divided by the acquired glue index J.
+
+Each block has an exact determinant test, separately normalized field
+weights and a canonical-prefix equation processor. The actual diagonal
+mod-pi image supplies the certified factor 2^(P_b-1) in I_b. All field
+roots and original rank-two sections are processed. Neither the original
+metric nor the padded source must be invariant under the formal rotation.
+
+At most m filtration calls of the smaller field rank permit numerical
+degree h=O(n polylog n) at general quasipolynomial cost, with all value
+acquisition, precision, failure and readout costs charged. A certified
+minimum-covering menu and a passing measured block section are still
+required. No universal passing test or unrestricted exact-SVP result
+is asserted.
+
 ## Tensor patches, local root menus and exact original-word equations (10 December 2026)
 
 [The quantitative tensor-section processor](QUANTITATIVE_TENSOR_PATCHES_AND_EXACT_ARITHMETIC_SECTIONS.md)
