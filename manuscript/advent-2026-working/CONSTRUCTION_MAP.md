@@ -4,6 +4,8 @@
 
 The subsequent [acquired-family addendum](ACQUIRED_METRIC_FAMILIES.md) now records the exact A2, one-direction, weighted-path and graph constructions, including verified graph perturbations. These input-derived positive classes and their classical readers do not discharge unrestricted minimum coverage. The historical report below is unchanged.
 
+The [primitive-suspension chapter](PRIMITIVE_SUSPENSION_TAGS.md) additionally proves uniform acquired anchor/tag coverage on ordinary positive integral unimodular inputs of rank at least five, exact actual value lattices and a complete elementary original rank-two reader. Its remaining condition is source-derived successful integral metric supply; the historical report below is unchanged.
+
 ## 1. What exists and what does not
 
 The published `manuscript/exact-decoding.tex` is *Small Carries, Large Moduli*, dated 5 December 2026. Its abstract concerns power gadgets, measured dyadic ideal families, sparse principal generators, hardness boundaries and uniform graph families. Its initial lattice/HNF/SNF explanation and original-coordinate conventions are reusable background. It is not the new Advent quantum article. Current `manuscript/GUIDE.md` explicitly states that general fixed-rank exact SVP remains open and that the reference volume imports external algorithms. No Advent-dated manuscript or class-state/Simon/Regev decoder chapter was found in the manuscript source search.

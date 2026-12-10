@@ -5,6 +5,31 @@ promised-family algorithms and new equivalent oracle problems do not count as
 completion. This audit checks that boundary, tests proposed approaches and
 improves a concrete implementation without claiming a general solver.
 
+## Acquired primitive suspension tags on ordinary unimodular inputs (10 December 2026)
+
+[The sparse Bezout anchor bank](SPARSE_BEZOUT_ANCHORS_AND_PRIMITIVE_QUADRATIC_SUSPENSION_TAGS.md)
+is acquired on every ordinary positive integral unimodular input of rank N>=5.
+Verified quantum short-dual preprocessing gives an actual bounded dual basis;
+classical sparse label enumeration then covers every original minimum with
+an anchor satisfying <u,x>=1. The bank has exp(O(log^2(2N))) size and a fixed
+polynomial exponent on original bit height, without a minimum-grade scan.
+
+The N-coordinate quadratic suspension has exact actual value lattice
+Z*u+2L for odd sources with odd-norm anchors, and 2L for even sources.
+Every protected tag is primitive in that actual lattice. If an independently
+acquired integral positive metric makes one such tag a unit, ordinary unit
+listing and an exact original rank-two reader recover an original minimum.
+Successful source-derived metric supply remains the explicit open condition.
+
+[The Chebyshev companion](CHEBYSHEV_SUSPENSION_VALUES_AND_ORIGINAL_TWO_PLANE_READOUT.md)
+gives norm-preserving higher-degree maps and paid two-plane readers;
+[the even-unimodular companion](EVEN_UNIMODULAR_CHEBYSHEV_SUSPENSION_VALUE_LATTICES.md)
+computes their exact scaled value lattices in its stated odd-degree range.
+The [new manuscript chapter](../../manuscript/advent-2026-working/PRIMITIVE_SUSPENSION_TAGS.md)
+proves the complete quadratic bank, actual-module primitivity, an elementary
+Gauss rank-two reader with bit termination, and the precise metric criterion.
+This is uniform tag acquisition, not an unrestricted exact-SVP theorem.
+
 ## Acquired nonannihilating and anisotropic metric families (10 December 2026)
 
 [The A2 correction](NONANNIHILATING_VERONESE_CORRECTION_AND_AN_EXACT_A2_UNIT_METRIC.md)

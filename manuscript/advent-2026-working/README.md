@@ -13,6 +13,7 @@ Read the chapters in this order:
 5. [Integral summands and strict half-radius decoding](INTEGRAL_DECODER.md): simultaneous parameters, sound extraction, exact integral embeddings and original-metric target rounding.
 6. [Finite Fourier sampling and short-dual bootstrap](DUAL_GAUSSIAN_BOOTSTRAP.md): residual-register analysis, finite QFT normalization, independent short dual vectors and the complete original-height budget.
 7. [Acquired metric families](ACQUIRED_METRIC_FAMILIES.md): nonannihilating A2 corrections, an exact one-direction processor, and anisotropic path/graph banks with verified original-minimum retention.
+8. [Primitive suspension tags](PRIMITIVE_SUSPENSION_TAGS.md): an acquired anchor bank on every ordinary integral unimodular input of rank at least five, exact value lattices and a complete rank-two reader, with successful metric supply stated separately.
 
 The quantum part is the repeated ordinary unit/summand extraction subroutine, including its advice bootstrap and amplification. It is not a single gate/call or an unrestricted shortest-vector algorithm. Actual rational-tag acquisition, the two-form metric bank and projective original-word recovery are classical. Standard finite-gate compilation and exact integer linear algebra remain explicit foundations; Section 5 of the introduction gives the bank's rectangle-counting and witness algorithm without an integer-hull import.
 
