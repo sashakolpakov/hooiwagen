@@ -49,3 +49,9 @@ More generally suppose \(\Phi\) is homogeneous of degree \(h\ge1\), integral on 
        \le 2 b_h^2 h^2(h+1)^2 a\mu(L)^{h-1}g(L).
 \]
 Equation (1) again bounds \(\mu(L)/g(L)\) when \(T\) is comparable to \(a\mu(L)^h\), with the corresponding explicit degree loss. For coordinate polynomials having lattice-valued monomial coefficients in an original basis one may omit \(b_h\). This argument uses whole-source integrality, a global real bound and full differential rank. A lower-dimensional map with a separate inverse on selected words, or an arithmetic value lattice formed only on a finite cap, requires its own analysis.
+
+There is a consequence for a different decoder. If the value lattice itself has any positive **integral** Gram \(H\), then \(B_x\) of full rank has a positive integral Gram determinant. Therefore \(1\le g_{B_x}\le 4a\mu(L)g(L)\), regardless of any residue representation, and
+\[
+                    a\mu(L)^2\ge \mu(L)/(4g(L)).
+\]
+At a tag of squared norm one this is a lower bound on the worst global pure-value majorant relative to that tag. The same determinant argument applies to the higher-degree differential with its displayed degree loss. A radial filter can change the arithmetic lattice and fail the global growth premise, as addressed separately for degree-two raw tags. [Filtered quadratic value lattices](FILTERED_SQUARE_TENSORS_AND_INTEGRAL_COMPLETIONS.md)
