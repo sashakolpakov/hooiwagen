@@ -1,0 +1,348 @@
+# Integral lattices, Boolean projections, and the finite group behind the decoder
+
+**Alexander Kolpakov — Advent 2026**
+
+**WORKING MANUSCRIPT CHAPTER — 10 December 2026.** This chapter proves the classical structural and extraction results used by the proposed quantum exposition. It also gives the exact finite group supplied to that exposition. It does not yet construct the quantum hidden-subgroup procedure, prove its success probability, or establish unrestricted shortest-vector coverage.
+
+Throughout, a lattice is a free abelian group of finite rank in a real Euclidean space, with positive definite inner product $b$. Write $\|x\|^2=b(x,x)$. A lattice is **integral** if $b(L,L)\subseteq\mathbb Z$. All algorithmic statements use binary coordinates and exact rational arithmetic. A numerical bound on a vector's length is distinct from the bit length of its coordinates.
+
+## 1. Integral duals and the correct matrix convention
+
+Let $L=\bigoplus_{i=1}^d\mathbb Z e_i$ be integral, and let $G=(b(e_i,e_j))$ be its positive definite integral Gram matrix. Put $V=L\otimes_{\mathbb Z}\mathbb Q$. The dual lattice is
+
+\[
+L^\#=\{v\in V:b(v,L)\subseteq\mathbb Z\}.
+\]
+
+Its dual basis $e_1^*,\ldots,e_d^*$ satisfies $b(e_i,e_j^*)=\delta_{ij}$. Thus $L^\#=\bigoplus_j\mathbb Z e_j^*$, and
+
+\[
+e_j=\sum_iG_{ij}e_i^*,\qquad
+L^\#=G^{-1}\mathbb Z^d
+\quad\text{in the original basis.}                         \tag{1}
+\]
+
+In particular $L\subseteq L^\#$, $(L^\#)^\#=L$, and $[L^\#:L]=\det G$. We call $L$ **unimodular** when $L=L^\#$; equivalently $\det G=1$. The covolume measured with $b$ is $\sqrt{\det G}$.
+
+An orthogonal summand is an actual decomposition $L=P\perp Q$ of abelian groups and inner products. Merely having orthogonal rational subspaces does not imply this lattice decomposition. If an integral sublattice $P\subseteq L$ is unimodular in its own rational span, it is automatically an orthogonal summand: the orthogonal projection of $x\in L$ onto $P_{\mathbb Q}$ pairs integrally with $P$, hence lies in $P^\#=P$. Subtracting this projection gives
+
+\[
+L=P\perp(L\cap P_{\mathbb Q}^{\perp}).                       \tag{2}
+\]
+
+Let $O(L)$ be the group of rational linear isometries preserving $L$. Duality gives $O(L)=O(L^\#)$. This group is finite: each basis vector must go to a lattice vector of its prescribed length, and there are finitely many lattice points in a bounded ball. More quantitatively, if $h e_j=\sum_i h_{ij}e_i$, Cauchy–Schwarz gives
+
+\[
+|h_{ij}|=|b(he_j,e_i^*)|
+\leq\sqrt{G_{jj}(G^{-1})_{ii}}.
+\]
+
+The integral additive group needed below is
+
+\[
+\mathfrak n=\operatorname{Hom}_{\mathbb Z}(L^\#,L)
+=\{X\in\operatorname{End}_{\mathbb Q}(V):XL^\#\subseteq L\}.
+\]
+
+It is free of rank $d^2$ and closed under composition, because $L\subseteq L^\#$. It generally has no identity: $1\in\mathfrak n$ holds exactly when $L$ is unimodular.
+
+For $X\in\mathfrak n$, use its **mixed matrix** $x\in\mathbb Z^{d\times d}$, defined by
+
+\[
+Xe_j^*=\sum_i x_{ij}e_i.
+\]
+
+The input coordinates are in the dual basis, and the output coordinates are in the original basis. This convention accounts for the Gram matrix in every product:
+
+\[
+\begin{array}{c|c}
+\text{description of }X&\text{matrix}\\ \hline
+\text{mixed coordinates}&x\\
+\text{original basis on both sides}&xG\\
+\text{dual basis on both sides}&Gx
+\end{array}
+\qquad
+\operatorname{matrix}_{\rm mixed}(XY)=xGy.                   \tag{3}
+\]
+
+Indeed, substitute $e_k=\sum_lG_{lk}e_l^*$ when evaluating $XYe_j^*$. If $X^\dagger$ denotes the adjoint for $b$, its mixed matrix is $x^{\mathsf T}$. For example, if $u=\sum_i u_i e_i\in L$ has squared norm one, the orthogonal projection $v\mapsto b(v,u)u$ has mixed matrix $u u^{\mathsf T}$.
+
+For later verification, an ordinary rational matrix $p$ represents an orthogonal projection belonging to $\mathfrak n$ precisely when
+
+\[
+p^2=p,\qquad p^{\mathsf T}G=Gp,\qquad pG^{-1}\in\mathbb Z^{d\times d}.       \tag{4}
+\]
+
+Equivalently its mixed matrix $x=pG^{-1}$ is integral and satisfies $x^{\mathsf T}=x$ and $xGx=x$. These are exact tests, with no numerical tolerance.
+
+## 2. The modulus-four lemma and the involutions it forces
+
+**Lemma 1 (Minkowski's modulus-four lemma).** Let $M$ be any lattice and let $h\in O(M)$. If $(h-1)M\subseteq4M$, then $h=1$.
+
+**Proof.** If $h\ne1$, choose a moved vector $y\in M$ of least length. Write $hy-y=4v$, with $v\in M\setminus\{0\}$. The triangle inequality gives $4\|v\|\leq2\|y\|$, so $v$ is shorter than $y$ and therefore fixed by $h$. Isometry then gives
+
+\[
+b(y,v)=b(hy,hv)=b(y+4v,v)=b(y,v)+4b(v,v),
+\]
+
+contradicting positive definiteness. \(\square\)
+
+The argument does not require integrality of the metric. It also proves the usual matrix formulation: a finite-order integral matrix congruent to the identity modulo four is the identity. To reduce that formulation to the lemma, average any positive definite inner product over the finite cyclic group generated by the matrix.
+
+Applied to $M=L^\#$, the lemma says
+
+\[
+h\in O(L),\quad h-1\in4\mathfrak n\quad\Longrightarrow\quad h=1,          \tag{5}
+\]
+
+since $4\mathfrak n L^\#\subseteq4L\subseteq4L^\#$.
+
+Define
+
+\[
+\mathcal B(L)=\{p\in\mathfrak n:p^2=p=p^\dagger\},\qquad
+\mathcal H(L)=\{h\in O(L):h-1\in2\mathfrak n\}.
+\]
+
+**Proposition 2.** The map $p\mapsto1-2p$ is a bijection from $\mathcal B(L)$ to $\mathcal H(L)$. Every element of $\mathcal H(L)$ is an involution, and this finite group is abelian.
+
+**Proof.** If $p\in\mathcal B(L)$, then $1-2p$ is a self-adjoint isometry whose square is the identity. It maps $L^\#$ into itself, hence onto itself, and therefore belongs to $O(L)$.
+
+Conversely, write $h=1+2X\in\mathcal H(L)$. Closure of $\mathfrak n$ under composition gives $h^2-1=4(X+X^2)\in4\mathfrak n$. Equation (5) applied to $h^2$ yields $h^2=1$. Thus $p=-X=(1-h)/2$ is idempotent. Since $h^\dagger=h^{-1}=h$, it is self-adjoint as well.
+
+Products preserve the congruence condition, and every such element is its own inverse. Consequently $\mathcal H(L)$ is a subgroup of the finite group $O(L)$, with exponent at most two. For $g,h$ in this group, $gh=(gh)^{-1}=hg$. \(\square\)
+
+In particular, **all** the projections in $\mathcal B(L)$ commute. This conclusion is special to the integral dual-to-primal condition; arbitrary orthogonal projections need not commute.
+
+## 3. Boolean projections and the unimodular part of a lattice
+
+For $p,q\in\mathcal B(L)$, commutativity shows that
+
+\[
+pq,\qquad p-pq,\qquad p+q-pq
+\]
+
+are orthogonal projections. They belong to $\mathfrak n$ by its additive and multiplicative closure. With the order $q\leq p$ defined by $pq=q$, these operations are intersection, relative complement, and union. Moreover
+
+\[
+(1-2p)(1-2q)=1-2(p+q-2pq),                                \tag{6}
+\]
+
+so multiplication of involutions corresponds to symmetric difference.
+
+The set $\mathcal B(L)$ is finite by Proposition 2. Let $u$ be the union of all its elements. Its complement operation is $p\mapsto u-p$; the identity map on $V$ need not belong to $\mathcal B(L)$. Thus $\mathcal B(L)$, with top element $u$, is a finite Boolean algebra.
+
+An **atom** is a nonzero element with no smaller nonzero element. Two distinct atoms have product zero, since their product lies below each of them. Their ranges are therefore orthogonal. There are at most $d$ atoms. Every nonzero projection contains an atom, and subtracting that atom decreases rank; iteration proves that every $p\in\mathcal B(L)$ is the sum of the atoms below it.
+
+**Proposition 3.** The map $p\mapsto pL^\#$ is a bijection between $\mathcal B(L)$ and the unimodular orthogonal summands of $L$. Atoms correspond to indecomposable unimodular orthogonal summands. In particular these summands, as actual sublattices of $L$, are uniquely determined.
+
+**Proof.** Let $p\in\mathcal B(L)$ and $P=pL^\#\subseteq L$. Since $p$ is a projection, $pP=P$. The inclusions $L\subseteq L^\#$ and $P\subseteq L$ give $pL\subseteq P\subseteq pL$; hence $pL=P$. Also $1-p$ preserves $L^\#$, because $pL^\#\subseteq L\subseteq L^\#$. We obtain orthogonal lattice decompositions
+
+\[
+L=P\perp(1-p)L,\qquad L^\#=P\perp(1-p)L^\#.
+\]
+
+Dualizing the first decomposition and comparing its projection onto $P_{\mathbb Q}$ with the second gives $P^\#=P$.
+
+Conversely, if $L=P\perp Q$ with $P=P^\#$, then $L^\#=P\perp Q^\#$, and the projection onto $P_{\mathbb Q}$ lies in $\mathcal B(L)$. These constructions are inverse. The order of projections agrees with inclusion of summands. Every orthogonal summand of a unimodular lattice is unimodular, by dualizing its orthogonal decomposition. Consequently an atom corresponds exactly to an indecomposable unimodular summand. The preceding Boolean decomposition proves uniqueness. \(\square\)
+
+The **unimodular core** $U(L)=uL^\#$ is the sum of all these atoms. It is an actual orthogonal summand. It equals $L$ exactly when $L$ is unimodular. A vector $v\in L$ of squared norm one gives the atom $p_v(x)=b(x,v)v$; conversely a rank-one unimodular summand is generated by such a vector, up to sign.
+
+For a small example, take the Gram matrix $\operatorname{diag}(1,2)$. The only unit vectors are $\pm e_1$. The whole rank-two lattice has determinant two and is not unimodular. Hence its Boolean algebra consists of zero and the projection onto $\mathbb Qe_1$. Its top is a proper projection. This example also explains why replacing $u-p$ by $1-p$ would be wrong in general.
+
+## 4. Exact extraction, including incomplete or unsuccessful outputs
+
+The preceding results give a classical certification and refinement procedure. Suppose a preceding computation supplies rational matrices intended to represent projections. Test each by (4), discarding any failure. A passing matrix always gives a genuine unimodular orthogonal summand. This validity statement has no probability attached to it.
+
+Refine the passing projections into a pairwise orthogonal list. Start with the empty list. When a new passing projection $q$ arrives, split each current member $p$ into $pq$ and $p-pq$, omitting zeros. If $u_0$ was the sum of the old list, also add $q-qu_0$, if nonzero. Every expression belongs to $\mathcal B(L)$, and all the new members are pairwise orthogonal. Their sum is $u_0+q-u_0q$. At most $d$ nonzero members can occur.
+
+The result is the atom decomposition of the Boolean algebra generated by the supplied projections, with top their union. If the supplied projections generate all of $\mathcal B(L)$, the result is the complete list from Proposition 3. With fewer inputs, a returned member may be a sum of several true atoms, and some atoms may be absent. It is still a valid unimodular orthogonal summand. No claim of completeness follows from the local tests alone.
+
+For an ordinary projection matrix $p$, the columns of its integral mixed matrix $pG^{-1}$ generate $pL^\#$ in the original basis. Integer normal form therefore supplies an actual lattice basis; it is not a saturation of a rational span. All these operations have polynomial binary cost in the written matrices and their dimensions. There is also an intrinsic height bound on every passing projection. Its mixed entry satisfies
+
+\[
+|x_{ij}|=|b(pe_j^*,e_i^*)|
+\leq\sqrt{(G^{-1})_{jj}(G^{-1})_{ii}},                       \tag{7}
+\]
+
+because orthogonal projection does not increase length. Entries of $G^{-1}$ have polynomial bit length in the written integral Gram matrix. Thus repeated refinement does not introduce an uncontrolled height recurrence.
+
+Here is the exact lifting step needed later. Suppose $\chi_1,\ldots,\chi_d\in L^\#$ are independent and $\|\chi_i\|^2\leq R$. Choose $\kappa\geq2$ with $2^{\kappa-2}>R$. Suppose a residue class of a mixed matrix $x$, modulo $2^{\kappa-1}$, is intended to represent $-p\in\mathfrak n$. Let $X$ be any integral mixed-matrix lift and form the integers
+
+\[
+-b(X\chi_i,\chi_j)\pmod {2^{\kappa-1}}.
+\]
+
+These residues are well defined: changing $X$ by $2^{\kappa-1}Y$, $Y\in\mathfrak n$, changes each pairing by an integer multiple of $2^{\kappa-1}$. Choose their centered integer representatives $a_{ij}$, and solve the rational linear equations $b(p\chi_i,\chi_j)=a_{ij}$ for $p$. Independence of the $\chi_i$ makes the solution unique. Apply (4) to it.
+
+If the residue was genuinely $-p$ for a member of $\mathcal B(L)$, Cauchy–Schwarz gives $|b(p\chi_i,\chi_j)|\leq R<2^{\kappa-2}$, so centered lifting recovers it exactly. If the residue was incorrect, the test either rejects it or returns a genuine projection. Therefore arbitrary residue inputs cannot create an invalid accepted summand. Their coordinates, the original Gram, and $\kappa$ determine the complete classical bit cost.
+
+The eventual quantum theorem must supply sufficiently many correct residue classes with a stated joint success probability. Its short dual frame is another algorithmic input, not a consequence of having written $G$. On the event that those classes generate the required subgroup, the refinement is complete. Off that event, local validity survives but omissions need not be detectable. The quantum construction and its probability estimate belong to the following chapter.
+
+The classical amplification rule is also exact. Suppose independent runs of the forthcoming subroutine return complete atom lists with probability at least $3/4$, and always return valid pairwise orthogonal nonzero unimodular summands. Let $a$ be the unknown true number of atoms. Each returned member uses a nonempty set of atoms, disjoint from the sets used by the other members, so every list has at most $a$ members. A list of length $a$ must be the complete atom list. Run the subroutine $t$ times and retain a list of maximum length, with any fixed tie rule. If at least one run was complete, the retained list is complete; hence its failure probability is at most $4^{-t}$. For $0<\varepsilon<1$, taking $t=\lceil\log_4(1/\varepsilon)\rceil$ gives failure at most $\varepsilon$. The claimed single-run success probability is an input to this implication, not a quantum result proved in this chapter.
+
+## 5. Grouping ordinary summands into marked lines
+
+We now add the mark used in the tensor pipeline. Let $n\geq4$ be a power of two, $R=\mathbb Z[\zeta]\cong\mathbb Z[X]/(X^n+1)$, and $K=\mathbb Q(\zeta)$. Suppose an integral lattice $\Gamma$, of ordinary rank $D=nP$, is equipped with a written integral isometry $J$ satisfying $J^n=-1$. Since $X^n+1$ is irreducible over $\mathbb Q$, $J$ makes $\Gamma_{\mathbb Q}$ a $K$-vector space, with $\zeta$ acting as $J$. Every nonzero $J$-stable rational subspace has ordinary dimension a positive multiple of $n$.
+
+Conjugating a projection by $J$ preserves $\mathcal B(\Gamma)$. Thus $J$ permutes its unique atoms. Each orbit of atoms has an orthogonal sum that is $J$-stable and unimodular.
+
+**Proposition 4 (sound marked-line extraction).** From any finite list of verified unimodular orthogonal summands $Q_i\subseteq\Gamma$, form the actual lattice sums
+
+\[
+C_i=\sum_{a=0}^{n-1}J^aQ_i.                               \tag{8}
+\]
+
+Keep the distinct $C_i$ of ordinary rank $n$. Every kept lattice is a $J$-stable unimodular orthogonal summand and spans a $K$-line. Distinct kept lattices are orthogonal, and there are at most $P$ of them. These conclusions hold even if the input list is incomplete or contains sums of several true atoms.
+
+**Proof.** Each $Q_i$ is the sum of some atoms. Its images under $J$ are also sums of atoms, so (8) is the sum of precisely the atom orbits that meet $Q_i$. There is no distinction here between the actual lattice sum and the sum of those orthogonal lattices. The $n$ powers suffice because $J^n=-1$ fixes every sublattice. Consequently $C_i$ is $J$-stable and unimodular. Every atom-orbit sum has positive rank divisible by $n$. A $C_i$ of rank $n$ therefore consists of exactly one such orbit. Two distinct kept sums use disjoint orbits, hence are orthogonal. The total dimension bounds their number by $D/n=P$. \(\square\)
+
+This gives a stronger guarantee than taking the closure of the entire output list. A coarse $Q_i$ that meets two atom orbits closes to rank at least $2n$ and is discarded; it cannot become a false rank-$n$ answer. A $Q_i$ supported in one orbit closes to the correct line. Duplicate closures are removed by exact lattice comparison. HNF computes (8), and all matrices and checks have polynomial cost in their actual written heights.
+
+**Completeness for a protected line.** Suppose $Rv\subseteq\Gamma$, $v\ne0$, is unimodular. Its atoms must form a single $J$-orbit. Otherwise one orbit would span a nonzero proper $J$-stable rational subspace of its $K$-line, contradicting irreducibility. A complete ordinary atom list therefore produces $Rv$ in (8). An incomplete list still produces it whenever that list contains a nonzero summand made entirely of its atoms. The general completeness guarantee uses the upstream complete-list event; failure of that event cannot be converted into a certificate that no protected line exists.
+
+For example, consider $\Gamma=R^2$ with the normalized trace metric in each coordinate. The ordinary atoms are the power-basis axes. The mark has one orbit in each coordinate copy of $R$. Closing any one axis yields that whole coordinate line. Closing a summand consisting of one axis from each copy yields rank $2n$, which the rank-$n$ filter discards. This remains valid regardless of which axes a preceding computation happened to return.
+
+### Why a product-small tag is protected
+
+The arithmetic product threshold can also be proved here without converting it into a trace bound. Put $m=n/2$, $F=K\cap\mathbb R$, and
+
+\[
+q_0(r,s)=\frac1n\operatorname{Tr}_{K/\mathbb Q}(r\bar s).
+\]
+
+The power basis $1,\zeta,\ldots,\zeta^{n-1}$ is orthonormal for $q_0$: its off-diagonal trace sums are zero. Hence $R$ is self-dual for $q_0$.
+
+On the free rank-one lattice $Rv\subseteq\Gamma$, $J$-invariance implies that there is a unique totally positive $a\in F$ with
+
+\[
+b(rv,sv)=\frac1n\operatorname{Tr}_{K/\mathbb Q}(a r\bar s).                \tag{9}
+\]
+
+To see this, represent the functional $t\mapsto b(tv,v)$ by the nondegenerate field trace. The adjoint of multiplication by $\zeta$ is multiplication by $\zeta^{-1}$, so the functional gives (9); symmetry makes $a=\bar a$. On $K\otimes\mathbb R\cong\mathbb C^m$, positivity of $b$ makes every real embedding of $a$ positive. Integral pairings $b(v,\zeta^jv)$, together with the self-duality of $R$, force $a\in R\cap F$.
+
+The ordinary Gram determinant in (9) is $N_{K/\mathbb Q}(a)=N_{F/\mathbb Q}(a)^2$. Consequently
+
+\[
+\operatorname{covol}_b(Rv)=N_{F/\mathbb Q}(a)
+=\prod_{\sigma:F\hookrightarrow\mathbb R}\sigma(a)
+\quad\text{is a positive integer}.                         \tag{10}
+\]
+
+If this product is strictly less than two, it equals one. Equation (2) then makes $Rv$ a unimodular orthogonal summand, and Proposition 4 recovers it on the complete-list event. Here the local rank-one values are precisely the $\sigma(a)$ in the fixed normalization (9). Rescaling a proposed metric changes them and must be paid before applying (10).
+
+This is a sufficient arithmetic certificate for an actual tag and an actual integral metric. It does not assert that a desired shortest word has such a tag for a metric we have acquired. That minimum-coverage premise is separate. Given a kept line, the tensor pipeline must also perform its exact original-word reader, test original lattice membership and nonzeroness, and compare the original quadratic form. Those deterministic checks preserve soundness; shortest-word coverage requires both the coverage premise and successful completeness upstream.
+
+## 6. The finite two-group: coordinates, action, and filtration
+
+Return to an arbitrary integral lattice $L$ of rank $d$, with Gram matrix $G$. Fix $\kappa\geq2$, and set $M=2^{\kappa-1}$. Define
+
+\[
+\mathcal G^{(\kappa)}=(\mathbb Z/M\mathbb Z)^{d\times d},\qquad
+x*y=x+y+2xGy\pmod M.                                     \tag{11}
+\]
+
+Its identity will be the zero matrix. It is usually not an abelian group, despite its additive-looking coordinates.
+
+**Proposition 5.** Formula (11) defines a group of order $2^{d^2(\kappa-1)}$. It acts faithfully on $L^\#/2^\kappa L$, with $x$ acting by $1+2X$, where $X$ is any mixed-matrix lift of $x$.
+
+**Proof.** Since $X L\subseteq L$, the map $1+2X$ preserves the subgroup $2^\kappa L$ and acts on the quotient. Two lifts $X,X'$ give the same action exactly when $2(X-X')L^\#\subseteq2^\kappa L$, or equivalently $x\equiv x'\pmod M$. This proves both well-definedness and faithfulness.
+
+Composition gives
+
+\[
+(1+2X)(1+2Y)=1+2(X+Y+2XY),
+\]
+
+whose mixed matrix is (11), by (3). Moreover $(2X)^\kappa L^\#\subseteq2^\kappa L$, so the inverse on the quotient is the finite geometric series
+
+\[
+(1+2X)^{-1}=\sum_{j=0}^{\kappa-1}(-2X)^j.
+\]
+
+It has the form $1+2Y$ with $Y\in\mathfrak n$. Associativity and the group laws follow from this faithful action. The order is the number of mixed-matrix residue strings. \(\square\)
+
+No assumption that $1\in\mathfrak n$ was used: the identity in $1+2X$ is a rational endomorphism, whereas the correction $X$ belongs to $\mathfrak n$.
+
+An element of $\mathcal G^{(\kappa)}$ is encoded by exactly $d^2(\kappa-1)$ bits. Products use modular matrix multiplication. Inverses can use the preceding finite series, whose mixed terms are $x(Gx)^{j-1}$. Their bit cost is polynomial in $d,\kappa$ and the bit length of $G$, with reductions modulo $M$ throughout. This encoding does not enumerate the group, whose order is exponential in its encoding length.
+
+For precision about the action register, in dual-basis coordinates
+
+\[
+L^\#/2^\kappa L\cong\mathbb Z^d/(2^\kappa G\mathbb Z^d),\qquad
+u\longmapsto(1+2Gx)u.                                    \tag{12}
+\]
+
+Smith normal form of $G$ gives a product of cyclic groups of orders $2^\kappa s_i$, where $s_i$ are its positive Smith invariants. The order of this action space is $2^{\kappa d}\det G$. It need not be a power of two: it is the **acting group** $\mathcal G^{(\kappa)}$ that is a two-group. Coordinate conversion, reduction, and the action in (12) have polynomial binary cost. Preparing quantum states on such registers, with clean workspace and a quantified approximation error, is an additional circuit obligation.
+
+Define a descending filtration
+
+\[
+\mathcal G_i=\{x\in\mathcal G^{(\kappa)}:x\equiv0\pmod{2^i}\},
+\qquad 0\leq i\leq\kappa-1.                               \tag{13}
+\]
+
+Thus $\mathcal G_0=\mathcal G^{(\kappa)}$ and $\mathcal G_{\kappa-1}=\{0\}$. The superscript on the ambient group records its modulus parameter.
+
+**Proposition 6.** Every $\mathcal G_i$ is normal, its left and right cosets agree with additive cosets, and
+
+\[
+\mathcal G_i/\mathcal G_{i+1}\cong\mathbb F_2^{d\times d}
+\quad(0\leq i\leq\kappa-2).
+\]
+
+This quotient is central in $\mathcal G^{(\kappa)}/\mathcal G_{i+1}$.
+
+**Proof.** For $z\in\mathcal G_i$,
+
+\[
+x*z=x+(1+2xG)z,\qquad z*x=x+z(1+2Gx).
+\]
+
+Both matrices multiplying $z$ are invertible modulo $M$: they are the identity plus an even matrix, so again have finite geometric-series inverses. They permute the matrices divisible by $2^i$. Hence
+
+\[
+x*\mathcal G_i=x+\mathcal G_i=\mathcal G_i*x.
+\]
+
+The group law and inverses preserve divisibility by $2^i$, giving the subgroup and normality claims. The extra terms $2xGz$ and $2zGx$ are divisible by $2^{i+1}$. Thus $x*z$ and $z*x$ agree with $x+z$ modulo $\mathcal G_{i+1}$. On the $i$-th layer the law is addition, and $z\mapsto2^i z$ identifies the binary matrix space with that layer. \(\square\)
+
+Each layer is therefore a vector space on which elementary binary linear algebra is available. The difficulty is acquiring the correct hidden subspace and its lifts, not writing these ambient layers.
+
+## 7. The hidden subgroup and the interface to the quantum chapter
+
+Inside (11) define
+
+\[
+H_\kappa=\{-p\pmod {2^{\kappa-1}}:p\in\mathcal B(L)\},       \tag{14}
+\]
+
+where the residue uses the mixed matrix of $p$. Under the faithful action, the class $-p$ acts as the isometry $1-2p$.
+
+**Proposition 7.** The subgroup $H_\kappa$ consists exactly of those elements of $\mathcal G^{(\kappa)}$ whose action on $L^\#/2^\kappa L$ is induced by an isometry of $L$. It is elementary abelian, isomorphic to $\mathcal H(L)$, and generated by at most $d$ elements. Its reduction modulo two is injective:
+
+\[
+H_\kappa\cap\mathcal G_1=\{0\}.                           \tag{15}
+\]
+
+**Proof.** If $h\in O(L)$ induces the same quotient action as $1+2X$, then
+
+\[
+(h-1-2X)L^\#\subseteq2^\kappa L.
+\]
+
+Consequently $h-1\in2\mathfrak n$, so Proposition 2 gives $h=1-2p$ with $p\in\mathcal B(L)$. Equality of the quotient actions says exactly that $x\equiv-p\pmod {2^{\kappa-1}}$. The converse follows directly from (14).
+
+Equation (6) makes the map from $\mathcal H(L)$ to $H_\kappa$ a homomorphism. If the class of $-p$ lies in $\mathcal G_1$, all entries of its actual mixed matrix are even. Then $p\in2\mathfrak n$, and $1-2p\in1+4\mathfrak n$. Equation (5) forces $p=0$, proving (15) and injectivity. Finally every projection is a sum of its distinct atoms, and the corresponding involution is the product of their reflections. There are at most $d$ atoms. \(\square\)
+
+Thus the reduction of $H_\kappa$ is a binary linear subspace of $\mathbb F_2^{d\times d}$, of dimension at most $d$; every member has exactly one lift in $H_\kappa$. These are structural facts, not an algorithm for finding that subspace. In particular, enumerating the ambient binary matrix space would cost $2^{d^2}$, and is not part of the intended algorithm.
+
+The rank-one case makes the distinction between the hidden group and all lattice isometries transparent. Let $L=\mathbb Z e$, $b(e,e)=g\geq1$. Then $e=g e^*$, and a mixed integer $x$ acts by $1+2gx$. The automorphism $-1$ has the required congruence exactly when $x=-1/g$ is integral, namely when $g=1$. Therefore $O(L)=\{\pm1\}$ for every $g$, whereas $H_\kappa$ is nontrivial only for $g=1$. The hidden group selects the unimodular structure rather than arbitrary lattice symmetry.
+
+The next chapter has the following precise task. From the written integral Gram matrix and suitably short independent dual vectors, construct finite quantum states whose translates by $\mathcal G^{(\kappa)}$ agree on cosets of $H_\kappa$ and are orthogonal on distinct cosets; then acquire generators and their unique lifts through the central filtration, with explicit gate, register, approximation, and joint-failure bounds. The centered lifting in §4 converts correct generators to exact projections. Exact tests make every accepted projection valid, including on a failed quantum run. Completeness with high probability then implies complete atom extraction and, by §5, retention of every protected marked line. This chapter proves the classical implications and the group encoding only; the stated state construction, hidden-subgroup algorithm, and short-dual acquisition remain obligations of that next chapter.
+
+## Sources and review scope
+
+The classical lattice structure and finite two-group are an original exposition of the results in §2.1–§2.2 of [the primary manuscript](https://github.com/anthropics/formal-math/blob/487d55985d80f85f6b749248c513ec43eae38336/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf), especially Propositions 2.1–2.3 and Definition 2.4/Lemma 2.5. Both sections, including their examples, were read in full for this draft. The exact projection-lifting interface was refreshed against §5.2. The historical readable primary extraction used in review has SHA256 bf9ab4e627ab14acbbdc19a1b67fed12251549a4df33df71af1dbc09a6f23729; the accessible primary is linked above.
+
+The marked-line and open-product implications reorganize the fully reviewed notes [Product-small marked lines and direct original-word recovery](../../research-audits/global-unconditional-audit-2026-12-06/PRODUCT_SMALL_MARKED_LINES_AND_DIRECT_ORIGINAL_WORD_RECOVERY.md) and [Integral value metrics and Part One unimodular tensor sections](../../research-audits/global-unconditional-audit-2026-12-06/INTEGRAL_VALUE_METRICS_AND_PART_ONE_UNIMODULAR_TENSOR_SECTIONS.md). Their proofs are supplied here where used. This chapter neither claims those classical facts as new nor treats the quantum internals as already supplied by an interface citation. All computation described above is symbolic/exact; no numerical experiment, mathematical program, test, build, or publication operation was used to prepare this draft.

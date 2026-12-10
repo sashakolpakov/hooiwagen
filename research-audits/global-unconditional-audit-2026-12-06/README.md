@@ -5,6 +5,31 @@ promised-family algorithms and new equivalent oracle problems do not count as
 completion. This audit checks that boundary, tests proposed approaches and
 improves a concrete implementation without claiming a general solver.
 
+## Rational tag descent and the working Advent manuscript (10 December 2026)
+
+[Finite reading labels and one-sign integral shear metrics](FINITE_READING_LABELS_AND_ONE_SIGN_INTEGRAL_SHEAR_METRICS.md)
+proves that a field-product certificate below two on a rational actual tag,
+in a homogeneous rational metric family, descends to an ordinary rational
+integral metric giving that tag squared norm one. Positive rational PSD cones
+are preserved. Ordinary Part One processing then uses feature dimension P.
+The note also acquires a finite label portfolio and integral shear metrics on
+unimodular inputs; its measured residual condition does not assert new
+coverage beyond the stated original radius-one geometry.
+
+[Full-coordinate Veronese values](FULL_COORDINATE_VERONESE_VALUES_AND_PRIMITIVE_ORIGINAL_LINE_READOUT.md)
+have an acquired exact integer value lattice, preserve primitive original
+words and admit a complete projective reader.
+[Compressed odd-power tags](COMPRESSED_ODD_POWER_TAGS_PRIMITIVITY_AND_PROJECTIVE_READOUT.md)
+give an N-column alternative with a paid signed rational-root reader; their
+recognizable passing control is already classically solvable and has bounded
+normalized minimum. Neither tag construction proves universal metric coverage.
+
+The separate [working Advent 2026 manuscript](../../manuscript/advent-2026-working/README.md),
+by Alexander Kolpakov, contains the conditional theorem, classical structural
+proofs and Gaussian/class-state preparation. Subgroup recovery, integral
+decoding and short-dual acquisition are still unwritten. The manuscript is
+explicitly unfinished; the unrestricted exact-SVP target remains open.
+
 ## Finite integral metric banks and direct marked-line recovery (10 December 2026)
 
 [The two-weight integer-hull theorem](TWO_WEIGHT_INTEGER_HULLS_HIT_EVERY_PRODUCT_SMALL_TAG.md)
