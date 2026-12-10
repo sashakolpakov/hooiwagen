@@ -5,6 +5,29 @@ promised-family algorithms and new equivalent oracle problems do not count as
 completion. This audit checks that boundary, tests proposed approaches and
 improves a concrete implementation without claiming a general solver.
 
+## Exact higher-degree modules on large even shells (10 December 2026)
+
+[Harmonic cubes and exact higher-degree shell modules](HIGHER_DEGREE_HARMONIC_CUBES_AND_EXACT_LARGE_EVEN_SHELL_VALUE_MODULES.md)
+acquire the complete integer value module of all ordinary monomials through
+numerical degree d on every positive integral unimodular lattice with
+D>=max(16,2d+12), at every even grade above a computed threshold.
+The output includes actual same-grade word generators and exact rational
+identities; the value module itself is not saturated.
+
+Integral harmonic multipliers and actual cube witnesses give an explicit
+numerical annihilator m_d with log(m_d)=O(d^3 log(D+d)). The cube witnesses
+already show that every polynomial identity through degree d is a multiple
+of q-g, without the residue dynamic program. That program, at numerical
+modulus 8m_d^2 and feature width binomial(D+d,d), completes the integer module.
+
+Given an actual basis of lengths at most B0, the threshold and expected cost
+are (2D d B0)^O(d^2) m_d^O(1), with the displayed feature-width factor and a
+fixed polynomial in original input bits and log(2+g). For polynomial B0 and
+d=O(log D), this is general exp(O(log^4 D)) time, not strict log-squared time.
+The construction is classical given the basis; applicable marked short-basis
+preprocessing is separately paid. These are sufficiently large whole even
+shells. First-shell coverage and unrestricted exact SVP remain unproved.
+
 ## Exact quadratic modules on sufficiently large even shells (10 December 2026)
 
 [The exact quadratic shell module](EXACT_QUADRATIC_VALUE_MODULES_ON_SUFFICIENTLY_LARGE_EVEN_SHELLS.md)
@@ -23,9 +46,11 @@ subject to the energy identity. A prime-power residue dynamic program retains
 actual records, and the large-grade constructors lift polynomially many of
 them to original shell words. Their HNF span is the complete unsaturated
 integer value module; written output maps and coefficient duals follow.
-The higher-degree extension is only a finite-precision module theorem at its
-charged feature width and numerical modulus. No first-grade threshold,
-complete higher-degree integral module, or unrestricted exact-SVP theorem follows.
+The quadratic argument alone gives finite-precision higher-degree modules at
+its charged feature width and numerical modulus. The harmonic-cube extension
+above supplies the explicit integral annihilator and complete module under its
+dimension and cost conditions. Neither result supplies first-grade coverage
+or an unrestricted exact-SVP theorem.
 
 [One constant and one Galois product](CONSTANT_GALOIS_PRODUCT_ENERGY_IMAGE_AND_COMPLETE_READOUT.md)
 have a complete all-finite-lift energy image of index four on canonical unitary
