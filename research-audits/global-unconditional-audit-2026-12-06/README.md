@@ -5,6 +5,31 @@ promised-family algorithms and new equivalent oracle problems do not count as
 completion. This audit checks that boundary, tests proposed approaches and
 improves a concrete implementation without claiming a general solver.
 
+## Mixed readout, quantum preparation and universal sections (10 December 2026)
+
+[Working Chapter 33](../../manuscript/advent-2026-working/MIXED_FROBENIUS_READINGS_AND_COMPLETE_ORIGINAL_WORD_RECOVERY.md)
+proves a complete classical original-word reader from unknown mixed local
+Frobenius parameters. Elimination, exact global vanishing, all second-place
+roots, inverse maps and false trials have an original-input budget. Its
+integral frame is acquired, and the local-model promise is stated on that
+actual returned frame. A measured classical preparation alternative is
+included.
+
+[Chapter 35](../../manuscript/advent-2026-working/MODULE_GAUSSIAN_PREPARATION_AND_INDEPENDENT_SHORT_VECTORS.md)
+fully develops the quantum preparation used there: a canonical-filtration
+decoder, coherent finite Fourier Gaussian preparation, and independent short
+vectors with recognized failure. Width, precision, work registers, native
+rank and the fixed polynomial exponent in original height are explicit.
+This closes a proof dependency; it does not supply the local-model coverage.
+
+[Chapter 34](../../manuscript/advent-2026-working/PRIMITIVE_CUBIC_SECTIONS_AND_A_SINGLE_CYCLOTOMIC_EQUATION.md)
+classically compiles every fixed-rank marked input into a primitive cubic
+section with one additional track and one cyclotomic equation. Every section
+minimum decodes to an original minimum. Its exact padding alternative keeps
+all ties, while its subfield, frontier and totally unimodular algorithms
+state and price their additional structure. No universal optimizer for the
+compiled section is inferred.
+
 ## Coherent equations and complete finite readout (10 December 2026)
 
 [Working Chapter 32](../../manuscript/advent-2026-working/COHERENT_EQUATION_ACQUISITION_AND_FINITE_ORIGINAL_WORD_READOUT.md)
