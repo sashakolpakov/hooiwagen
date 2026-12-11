@@ -5,6 +5,14 @@ promised-family algorithms and new equivalent oracle problems do not count as
 completion. This audit checks that boundary, tests proposed approaches and
 improves a concrete implementation without claiming a general solver.
 
+## Bounded integer-gap certificates and finite-cap readout (11 December 2026)
+
+The [bounded certificate processor](BOUNDED_INTEGER_GAP_JOINT_TRACE_CERTIFICATES_AND_ORIGINAL_READOUT.md) permits arithmetic inequalities that hold on actual lattice words but fail on nonintegral points of the continuous cap. Explicit coefficient budgets replace continuous-node bounds, and a fixed incumbent-energy identity preserves feasibility at every smaller grade without enlarging those budgets. A positive radial baseline and rational equality-space cuts acquire a near-optimal compatible metric within the written class. Certificate order, expanded cut lists, budget height, coefficient-module acquisition and final quantum rank are charged separately.
+
+Predicates may instead protect a fixed retained target subset. Complete prefix contraction and original root checks then recover all protected words in a passing cap, without claiming to list every other cap word. Finite affine-move zero-preimages are pooled as verified original candidates before predicates are applied to the remaining firsts. The supplied singleton chamber bank provides its stated one-first coverage event; neither that event nor the integer-gap list proves that a low-degree budgeted certificate passes.
+
+The [degree-four calibration](DEGREE_FOUR_FINITE_CAP_CERTIFICATES_AND_CONTINUOUS_MEAN_COMPARISON.md) gives a strict bounded finite-cap witness on a canonical dyadic box whose sole lattice word is one. Its compatible coefficient determinant is 2^(-n), while every continuous degree-one mean metric on the same incumbent cap has determinant at least (9n/4)^n. The original first is not a tangent point. Direct coordinate rounding already solves this example; the proved distinction concerns the certificate classes, not a new high-minimum family or universal coverage.
+
 ## Higher-degree joint trace certificates (11 December 2026)
 
 The [higher-degree extension](HIGHER_DEGREE_JOINT_TRACE_CERTIFICATES_ON_ORIGINAL_CONVEX_CAPS.md) acquires a near-optimal compatible metric within a written finite sum-of-squares certificate class for a holomorphic feature of the original word. A positive radial Gram supplies a strict rational certificate, and actual unisolvent cap nodes bound the auxiliary Gram matrix. Rational equality-space coordinates, matrix cuts and bounded determinant search price the optimization while preserving the original objective and every source constraint. Supplied auxiliary polynomials need certified nonnegativity; written products of the original linear clauses provide one explicit family.
