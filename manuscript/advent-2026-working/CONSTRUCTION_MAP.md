@@ -8,6 +8,8 @@ The subsequent [classical simulation chapter](CLASSICAL_SIMULATION_OF_FOURIER_CA
 
 The [weighted paired chapter](WEIGHTED_FOURIER_PAIRS_AND_ORIGINAL_READOUT.md) subsequently lowers the sufficient acquisition scale to q^(1/n) > 2048 n^(5/2), using a direct vector-norm estimate and a rational balanced metric. It retains the original readout and charges both quantum and classical implementations, without asserting a proper-capture lower bound.
 
+The [compact-frame chapter](COMPACT_CYCLIC_FRAMES_FOR_MARKED_LATTICES.md) now acquires an O(n log n)-bit cyclic presentation on every fixed-rank input, preserving every original first and its exact objective. The [Gaussian seam control](../../research-audits/global-unconditional-audit-2026-12-06/PROPER_FOURIER_PAIR_CAPTURE_FROM_A_GAUSSIAN_CARRY_SEAM.md) proves actual proper capture on its stated family. Neither result supplies a universal minimizing-label selector.
+
 The subsequent [acquired-family addendum](ACQUIRED_METRIC_FAMILIES.md) now records the exact A2, one-direction, weighted-path and graph constructions, including verified graph perturbations. These input-derived positive classes and their classical readers do not discharge unrestricted minimum coverage. The historical report below is unchanged.
 
 The [primitive-suspension chapter](PRIMITIVE_SUSPENSION_TAGS.md) additionally proves uniform acquired anchor/tag coverage on ordinary positive integral unimodular inputs of rank at least five, exact actual value lattices and a complete elementary original rank-two reader. Its remaining condition is source-derived successful integral metric supply; the historical report below is unchanged.

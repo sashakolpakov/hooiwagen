@@ -5,6 +5,27 @@ promised-family algorithms and new equivalent oracle problems do not count as
 completion. This audit checks that boundary, tests proposed approaches and
 improves a concrete implementation without claiming a general solver.
 
+## Compact cyclic frames and an actual proper-capture example (11 December 2026)
+
+[Chapter 39](../../manuscript/advent-2026-working/COMPACT_CYCLIC_FRAMES_FOR_MARKED_LATTICES.md)
+constructs a nearly isometric cyclic frame on every fixed-rank marked input.
+Its primitive prefix retains every original first, its modulus has
+O(n log n) bits, and every track amplitude is a unit. The exact pulled-back
+objective remains available. The proof develops the local matrix estimates,
+large-prime discriminant and replacement-resultant bounds, finite-dimensional
+terminal, and every failed trial. No factoring or minimizing label is supplied.
+
+The [finite-abelian carry proof](FINITE_ABELIAN_FOURIER_CARRIES_AND_PAIRED_IDEALS.md)
+also permits arbitrary additive ideal quotients in unary paired acquisition,
+including nonunit first labels. The [Gaussian seam proof](PROPER_FOURIER_PAIR_CAPTURE_FROM_A_GAUSSIAN_CARRY_SEAM.md)
+gives a proper original ideal retaining a first under the actual zero-offset
+law on an explicit weighted family. For logarithmic packet degree and polynomial
+m, its probability and all repetitions have quasipolynomial cost. A conjugation sign
+was corrected in review; it changes the retained tag by a coefficient root
+and leaves its norm and properness unchanged. The family already has an
+elementary first-shell description. General proper capture and minimizing-label
+selection remain unproved.
+
 ## Weighted paired acquisition at a smaller scale (11 December 2026)
 
 [Chapter 38](../../manuscript/advent-2026-working/WEIGHTED_FOURIER_PAIRS_AND_ORIGINAL_READOUT.md)
