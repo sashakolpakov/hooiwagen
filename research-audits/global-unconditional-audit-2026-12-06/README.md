@@ -5,6 +5,16 @@ promised-family algorithms and new equivalent oracle problems do not count as
 completion. This audit checks that boundary, tests proposed approaches and
 improves a concrete implementation without claiming a general solver.
 
+## Complete improvement trials and canonical-form iteration (10 December 2026)
+
+[Working Chapter 27](../../manuscript/advent-2026-working/IMPROVEMENT_TRIALS_AND_CANONICAL_FORM_ITERATION.md)
+develops the full improvement step and its iteration from the stated Gaussian
+and correct rank-two contracts. It proves both probability cases, exact output
+checks, expected 16R trials, fixed-height resets and the original-bit cost of
+all rejected trials. The recursive rank-two oracle and complete Find/Approx
+assembly remain to be developed in the manuscript. This is progress on the
+self-contained quantum proof, separate from original-minimum patch coverage.
+
 ## Relative ratio centers and nonsplit first-shell patches (10 December 2026)
 
 [A relative-ratio center](RELATIVE_RATIO_CENTERS_AND_EXACT_MINIMUM_READOUT.md)
@@ -35,8 +45,9 @@ and bounds exceptional large-degree lines under the stated absence of an
 original positive-degree line. The Gaussian proof retains its normalizer;
 the algorithmic sampler is admitted at the stated fixed errors. This does not
 assert first-word probability or construct the recursive rank-two oracle.
-The improvement procedure of primary Sections 22.4–22.5 and the complete
-Find/Approx construction remain unfinished, as does unrestricted exact SVP.
+The improvement procedure of primary Sections 22.4–22.5 is now developed in
+Chapter 27. Recursive oracle construction and complete Find/Approx remain
+unfinished, as does unrestricted exact SVP.
 
 ## Canonical tensor maps, integral rounding and finite equation readout (10 December 2026)
 
@@ -49,8 +60,8 @@ constructs positive integral forms from written component majorants, with exact
 acceptance, expected sampling cost and simultaneous original-height control.
 [Chapter 24](../../manuscript/advent-2026-working/RANK_ONE_BOOTSTRAP_AND_SHAPE_SQUARE_ROOTS.md)
 constructs rank-one forms at determinant scale and transports supplied shape
-majorants through a general square-root operation. The improvement iteration
-and complete canonical Find/Approx construction remain unfinished.
+majorants through a general square-root operation. Chapter 27 now develops
+the improvement iteration; complete canonical Find/Approx remains unfinished.
 
 [Complete low-slope prefixes](COMPLETE_CANONICAL_PREFIXES_AND_FINITE_POLYNOMIAL_READOUT.md)
 give simultaneous vanishing equations; a measured codimension condition yields
