@@ -1,0 +1,43 @@
+# The radius cost of forcing Fourier zero windows in scalar ideal charts
+
+Let \(K=\mathbb Q(\zeta_{2n})\) have dyadic degree \(n\), with integer ring \(R\). Give a fractional ideal \(I\) the squared norm \(q_\alpha(x)=\operatorname{Tr}_{K/\mathbb Q}(\alpha x\bar x)/n\) for a totally positive weight. Write \(g(I)=\operatorname{covol}(I)^{2/n}\) and \(\mu(I)=\min_{0\ne x\in I}q_\alpha(x)\). Choose a proper standard CM subfield \(E=\mathbb Q(\zeta_{2n}^d)\) of degree \(m=n/d\ge2\), with ring \(O\). In a scalar chart \(z=tx\), \(t\in K^\times\), the original metric becomes \(q_{\tilde\alpha}\), \(\tilde\alpha=\alpha/(t\bar t)\). Use the ordinary relative power basis \(1,\zeta,\ldots,\zeta^{d-1}\). These choices can depend on the entire input and on the desired word.
+
+Two limitations apply to the direct decoding tests with an independent lower cost per nonzero packet. First, the sufficient all-target test \(8B\le w g_A\) for a run of \(w\ge1\) Fourier zeros satisfies
+\[
+             B/g(I)\le \frac{n}{16\mathrm e\log(2n+1)}.                 \tag{1}
+\]
+Second, for all but an \(e^{-\Omega(n)}\) fraction of canonical unitary classes, even the sum of the **exact** least costs of all \(d\) nonzero packets is \(O(n^{3/4})g(I)\), simultaneously over all these charts, subfields and dominated native packet metrics. On the same classes a canonical unimodular representative has \(\mu(I)\ge c n g(I)\). Thus charging one such cost per nonzero position cannot exclude a nonzero residue word at the first grade, even given its full support, for the initial homogeneous step of a sequence. The near-linear nonunimodular examples satisfy different class constraints. The comparison concerns separate charges that ignore the values of the nonzero symbols. [Actual-kernel decoder and its thresholds](DECODING_TO_THE_ACTUAL_IDEAL_KERNEL_AT_A_NEAR_LINEAR_NORMALIZED_MINIMUM.md) · [Canonical minimum and class count](../../IDEAL_CLASS_MINIMUM.md)
+
+## Determinant loss in a whole-source reading
+
+All coefficient projections of \(tI\) have the same fractional \(O\)-ideal \(A_0\). Indeed multiplication by \(\zeta\) cycles them with the unit wrap \(\zeta^d\). For any fractional \(O\)-ideal \(A\supseteq A_0\), set \(D=tI/(AR)\), an integral \(R\)-ideal. Suppose the full real inequality \(q_{\tilde\alpha}(z)\ge\sum_j q_\gamma(z_j)\) holds for a positive lower native weight \(\gamma\in E^+\). On the direct packet product \(AR\), the independent product has squared determinant scale \(g_A=\operatorname{covol}(A,q_\gamma)^{2/m}\). The original transported scale on that module is exactly \(g(I)/(ND)^{2/n}\), since its sublattice \(tI\) has index \(ND\). Monotonicity of determinant therefore gives
+\[
+                        g_A\le g(I)/(ND)^{2/n}.                      \tag{2}
+\]
+For a fixed chart the best common lower weight has at each lower site the least of the upper weights above it, if arbitrary positive real site weights are allowed. This follows by applying the relative Fourier change of variables, which is unitary with normalized trace. The bound (2) allows the full determinant even when that least weight incurs a further loss.
+
+Take a prime \(p\equiv1\pmod{2n}\), choose a lower prime over \(p\), and normalize \(A\) by the same local generator on all packets. If a zero at an upper root holds for every word of \(tI\), then its prime ideal divides \(D\), by local division by that generator. Thus \(w\) distinct zeros imply \(ND\ge p^w\), for arbitrary support. Combining (2) with \(8B\le w g_A\) gives \(B/g(I)\le w p^{-2w/n}/8\). The maximum of \(x\exp(-2x\log p/n)\) on positive reals is \(n/(2\mathrm e\log p)\), proving (1). The logarithmic-scale family of the cited decoder attains order \(n/\log n\) with fixed lower degree. This calculation charges the transported physical metric as well as the forced congruences. [Consecutive Galois windows in every canonical class](CONSECUTIVE_GALOIS_WINDOWS_FOR_EVERY_CANONICAL_UNARY_LATTICE.md)
+
+## Distance of an upper class from every extended lower ideal
+
+Write \(\mathcal H_K=(1-\mathrm{conj})\mathrm{Cl}(K)\), and likewise for \(E\). There is an absolute \(c_0>0\) such that, outside a fraction \(e^{-\Omega(n)}\) of \(\mathcal H_K\), one has simultaneously
+\[
+       (ND)^{2/n}\ \ge\ c_0\sqrt n\,m^{-m/(2n)}                     \tag{3}
+\]
+for every \(I\) representing that class, every proper standard \(E\), every scalar chart and every \(A\supseteq A_0\). To see this, each fixed integral \(D\) permits the upper class to lie only in \([D]\operatorname{ext}_{E}^{K}\mathrm{Cl}(E)\). Its intersection with \(\mathcal H_K\) has at most \(h^-_E\) elements. Indeed, if \(y=\operatorname{ext}(a)\in\mathcal H_K\), then \(y^2=\operatorname{ext}(a/\bar a)\). The ordinary upper class number is odd, so \(y\in\operatorname{ext}\mathcal H_E\). Also extension from \(E^+\) into \(E\) is injective by norm-back and oddness and has conjugation-fixed image. Thus \(|\mathcal H_E|\le h_E/h_{E^+}=h^-_E\). The dyadic relative class formula gives \(h^-_E\le m^{m/4}\exp(O(m))\) and \(|\mathcal H_K|\ge n^{n/4}\exp(-O(n))\), with absolute constants. [Extension, oddness and relative class formulas](../../SLOPE_IDEAL_DESCENT.md#a-lower-bound-on-the-asymmetric-cofactor) · [Class formula to exponential precision](../../IDEAL_CLASS_MINIMUM.md#relative-class-number-to-exponential-precision)
+
+At \(s=1+1/\log n\), Rankin's bound gives at most \(Y^s\zeta_K(s)\le Y\exp(O(n))\) integral ideals through \(1\le Y\le n^{n/2}\). For example the odd rational prime residue norms \(p^{f_p}\) are distinct and are \(1\bmod 2n\), with at most \(n\) sites per prime. Their contribution to \(\log\zeta_K(s)\) is \(O(n)(2n)^{-s}\zeta(s)=O(\log n)\). The unique dyadic Euler factor is bounded. Take \(Y=(c_0\sqrt n\,m^{-m/(2n)})^{n/2}\) and multiply by \(h^-_E\). Division by \(|\mathcal H_K|\) leaves \(c_0^{n/2}\exp(O(n))\), uniformly in \(m\). Empty numerical ranges contribute nothing. Choose \(c_0\) sufficiently small and sum over at most \(\log_2 n\) lower degrees. On the same classes the cited canonical theorem supplies a polynomial-height integral unimodular representative of minimum \(\Omega(n)\).
+
+The existing dual constraint for arbitrary integral linear readings is stronger on very small lower fields. Under a dominated sum of native packet metrics its Hilbert–Schmidt trace bound gives \(\sum_j\mu(A_j,q_{\gamma_j})\le n\max_j(\gamma_m^2/m)/\mu(I^\#)\), with \(\gamma_m\) the ordinary Hermite constant and \(I^\#\) the physical dual. For a self-dual representative of minimum \(\Omega(n)\) this is \(O(m)\), with no class count or scalar-chart assumption. The class argument below also gives a sublinear bound when \(m\) is a fixed fraction of \(n\). [Dual constraint at arbitrary arity, Eq. (4)](CAPS_FOR_INTEGRAL_LINEAR_READINGS.md#a-dual-constraint-at-arbitrary-arity)
+
+## Exact lower minima and unequal position weights
+
+Allow separate native lower weights \(\gamma_j\) and containing ideals \(A_j\supseteq A_0\), with \(q_{\tilde\alpha}(z)\ge\sum_j q_{\gamma_j}(z_j)\) on the full real space. Rotating the comparison and averaging over \(d\) shifts gives a valid comparison with the shared weight \(\gamma_{\rm av}=d^{-1}\sum_j\gamma_j\), since the wrap is a root of unity. Choose a shortest \(y\in A_0\setminus\{0\}\) for this averaged lower weight. Minkowski's cube bound for the lower lattice gives \(q_{\gamma_{\rm av}}(y)\le m g(A_0,q_{\gamma_{\rm av}})\). Therefore
+\[
+ \sum_{j<d}\mu(A_j,q_{\gamma_j})\le \sum_{j<d}q_{\gamma_j}(y)
+ \le n g(A_0,q_{\gamma_{\rm av}})
+ \le c_0^{-1}\sqrt n\,m^{m/(2n)}g(I).                              \tag{4}
+\]
+The last inequality uses (2) and (3) at the actual ideal \(A_0\). Since \(m\le n/2\), (4) is \(O(n^{3/4})g(I)\). For \(m\le(\log n)^{O(1)}\) it is \(O(\sqrt n)g(I)\). For a word of specified support, summing only over that support decreases the left hand side. The bound also holds after a common global conjugation of the reading, since the fields and canonical class inventory are Galois stable. Including all \(n\) upper automorphisms in the exceptional union preserves the bound. Any basis transformation preserving the cyclic packet comparison and the same enclosing ideal is covered by the corresponding determinant inequality. An arbitrary ordinary change of coordinates need not have this enclosing ideal.
+
+These estimates apply before the first certified restriction. They leave open joint costs of residue *values*, additional algebraic equations, or a starting subideal otherwise proved to retain a first. The proof supplies no assertion that subsets of affordable words having these separate costs are simultaneously realized.
