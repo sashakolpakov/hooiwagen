@@ -1311,7 +1311,7 @@ For a prescribed portfolio, total cost is the sum of the expanded classical opti
 
 ## 18. A scalar covariance supplies an affine-ball test
 
-The previous terminals inspect ordinary covariance rank or higher moment structure. There is also a test that uses one field-valued covariance while keeping the original moment query unchanged. Its metric and arithmetic image are always computable. A strict comparison with the actual ideal scale determines whether the complete affine-ball reader is affordable.
+The previous terminals inspect ordinary covariance rank or higher moment structure. There is also a test that uses one field-valued covariance while keeping the original moment query unchanged. Its metric and arithmetic image are always computable. A strict comparison with the actual ideal scale supplies an initial complete affine-ball test; an exact source value grid can strengthen it.
 
 Retain the actual affine source coordinates \(y\in\mathbb Z^d\), the original objective \(q\), the queried cap \(U\), and the specified forbidden original word. In this section an output may leave an auxiliary chamber, but must satisfy the original problem. As in Section 16, extra constraints belonging to that original problem require a separately paid constrained fiber solver. The default domain is the whole supplied affine lattice apart from the forbidden word.
 
@@ -1387,6 +1387,54 @@ If \(c=0\), take a saturated integer row basis \(T_0\) of the rational row space
  \tag{47.133}
 \]
 This includes forbidden singletons and allowed singletons above the cap. For \(L_1=0\), the fiber is the whole original source, so its full dimension is charged. No dimension reduction is claimed in that case.
+
+### An exact source grid extends the radius test
+
+There is an arithmetic strengthening of (47.128), including its closed endpoint. Keep \(c\ne0\), the same metric \(\omega=c^{-1}\), and the unchanged query. In the ACTUAL integral source coordinates write
+\[
+ \phi(y)=q_\omega(L_1(y-m))
+        =b+\lambda^{\mathsf T}y+y^{\mathsf T}Hy,
+ \qquad \ell(\phi)=1.
+\]
+Compute the positive rational gcd
+\[
+ h=\gcd_{\mathbb Q}\left(
+ \{\phi(e_i)-b\}_i,\ \{2H_{ii}\}_i,\
+ \{2H_{ij}:i<j\}\right).
+\]
+The identity
+\[
+ \phi(y)=b+\sum_i(\phi(e_i)-b)y_i+
+       \sum_i2H_{ii}\binom{y_i}{2}+
+       \sum_{i<j}2H_{ij}y_iy_j
+\]
+places every original value in \(b+h\mathbb Z\). Conversely its coefficients are first and second finite differences of actual source values, so this is the exact additive difference grid. Not every grid level need be attained. Here \(h>0\), since a nonzero \(L_1\) and the positive scalar metric give \(H\ne0\).
+
+Set
+\[
+ R_0=b+h\left\lfloor\frac{1-b}{h}\right\rfloor,
+ \qquad R_0\le1<R_0+h.
+\]
+If \(R_0<0\), nonnegativity of \(\phi\) immediately gives the globally source-valid cut \(\phi-(R_0+h)\), with OLD value \(1-(R_0+h)<0\). If \(R_0\ge0\) and \(R_0\le2g_\omega(J)\), list through squared radius \(R_0\) using the same center, actual-image filtering and original fibers as above. Complete NO implies \(\phi\ge R_0+h\) on the original cap, giving the same strictly negative cut. At \(R_0=0\), only the center label and its one original fiber need be tested.
+
+The radius comparison is exact:
+\[
+ R_0^N\operatorname{Norm}(c)
+     \le2^N|\operatorname{Norm}(J)|^2.
+\]
+Thus \(\operatorname{GM}(c)\le2g_0(J)\) suffices, including equality, and the source grid may also pass when \(1>2g_\omega(J)\). The continuous optimality statement (47.132) remains valid: the extra separation comes from the next integer-source value, rather than a radius above the OLD mean. A zero-content written quadratic is constant and is handled directly; the \(c=0\) branch above is unchanged.
+
+The grid uses \(O(d^2)\) rational coefficients, gcd and one floor, without a numerical grade or denominator scan. Positive-radius readout has the same cost (47.136), original-height exponent and list-completeness confidence. A NO cut retains the searched cap as its validity ceiling. Filtering cannot certify completeness of a probabilistic list, and a branch-restricted inverse gives only a branch-valid cut.
+
+For a calibrated example, take \(K=\mathbb Q(i)\), source \(\mathbb Z[i]\), identity reading, original squared norm, excluded zero and \(U=3\). The PSD query \(m=(1/2,0)\), \(\Sigma=(17/16)I_2\) has expected original energy \(19/8<3\). Its field covariance is \(c=17/8>2\), so (47.128) fails. Yet
+\[
+ \phi(y)=\frac8{17}\bigl((y_1-\tfrac12)^2+y_2^2\bigr),
+ \quad b=\frac2{17},\quad h=\frac8{17},\quad
+ R_0=\frac{10}{17}<\frac{16}{17}=2g_\omega(J),
+ \quad R_0+h=\frac{18}{17}>1.
+\]
+The new list contains the original word \(1\). This separates the two acquired tests on the same easy source and query; it supplies no general passing guarantee. The [standalone value-grid proof](../../research-audits/global-unconditional-audit-2026-12-06/ACTUAL_SOURCE_VALUE_GRIDS_AND_INVERSE_COVARIANCE_CAP_TESTS.md) records the full source, boundary and confidence contract.
+
 
 ### A Schur residual with few ordinary inverse coordinates
 
