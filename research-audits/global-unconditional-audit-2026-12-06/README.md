@@ -5,6 +5,14 @@ promised-family algorithms and new equivalent oracle problems do not count as
 completion. This audit checks that boundary, tests proposed approaches and
 improves a concrete implementation without claiming a general solver.
 
+## Acquiring rectangle metrics and processing endpoint groups (11 December 2026)
+
+The [fixed-degree rectangle-metric proof](ACQUIRING_OPTIMAL_FIXED_DEGREE_RECTANGLE_METRICS_AND_ORIGINAL_WORDS.md) acquires one compatible coefficient metric within a specified relative ordinary-determinant margin of the optimum over the full Hermitian class on the same written rectangles. Exact real-algebraic decisions and rational field interpolation preserve point factor one. A fixed conservative product test permits binary original-energy search and complete scalar-root recovery when its strict gate passes. The existing optimal-design predecessors remain credited; no passing rectangle is supplied for every input.
+
+The [degree-two specialization](DEGREE_TWO_RECTANGLE_METRICS_FROM_FOUR_TESTS.md) reduces local feasibility to four tests and gives the exact optimizer using one quadratic square root. It keeps the full supplier's rational product test and compatible-field construction, without a general quantifier-elimination call. An explicit positive-width Gaussian-integer example passes the acquired-metric test while every enclosing standard degree-two Chebyshev metric with evaluation factor three fails that same determinant test. This comparison is restricted to that factory; it neither separates the method from earlier optimal designs nor supplies a difficult minimum family.
+
+The [Cauchy–Binet endpoint processor](CAUCHY_BINET_PROCESSING_OF_THE_COMMON_ENDPOINT_ARRANGEMENT.md) computes an exact aggregate over all row groups, samples from an explicit determinant-weighted law, and selects a group by conditional expectation, all in classical polynomial time in the written bank. Its rational candidates still undergo the original nonzero, integrality and energy tests. The true-group probability is an exact determinant ratio; endpoint coverage alone does not supply an affordable lower bound for recovering an original first.
+
 ## A common endpoint bank and exact affine-fiber metrics (11 December 2026)
 
 At the stated polynomial numerical source scales, the [common endpoint-bank proof](A_COMMON_ENDPOINT_BANK_DETERMINES_EVERY_SHORT_WORD.md) acquires one polynomial bank from an actual uniform shell. With the declared confidence, it simultaneously contains an affine basis of the incidence hyperplane of every nonzero original word below the supplied cap. A matching group yields that word by exact rational linear algebra without a supplied minimum grade. Selecting a matching group at quasipolynomial cost remains unresolved; exhaustive grouping is not treated as a paid algorithm.
