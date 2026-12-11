@@ -8,7 +8,7 @@ Working Chapter 47, 11 December 2026.
 
 There are now two acquired outcomes. A passing metric has a complete original-word algorithm: a canonical prefix, a scalar affine-ball list, or a small physical-fiber search. In a specifically constructed scalar-menu class, every failed test instead supplies exact rational normalized positive moment data whose original mean energy is at most the queried grid grade plus one quarter of the grade spacing. This second outcome is obtained by an explicit classical convex computation, without assuming a representing measure or a hidden shortest shell.
 
-The moment data have further exact terminals. Small covariance rank leads to an original closest-vector problem; flat moments admit complete atom extraction; a negative polynomially weighted integer gap gives an original-valid cut. Two additional tests acquire a scalar inverse-covariance metric or an integral content-normalized statistic from the same query. When their measured gates pass, complete unary lists and actual original inverses return a competitor or a cap-valid cut negative at that unchanged query. We prove the formation, readout and bit costs, with every zero exclusion, false candidate and list-completeness error charged.
+The moment data have further exact terminals. Small covariance rank leads to an original closest-vector problem; flat moments admit complete atom extraction; a negative polynomially weighted integer gap gives an original-valid cut. Two additional tests acquire a scalar inverse-covariance metric or an integral content-normalized statistic from the same query. When their measured gates pass, complete unary lists and actual original inverses return a competitor or a cap-valid cut negative at that unchanged query. We prove the formation, readout and bit costs, with every zero exclusion, false candidate and list-completeness error charged. For the homogeneous marked-lattice task, a certified score frame also gives one orbit-constant quartic tag with a complete inverse on every written small affine tag plane. A controlled first covariance replacement retains one projector statistic at rank at most eight; cuts obtained from a later replacement are still tested at the unchanged original query.
 
 The ordinary physical certificate degree, the native coefficient rank and the original binary height remain separate. Metric and moment acquisition are classical after the stated source data are present. Their original-word algorithms use the quantum constructions already developed in [Chapter 31](EXACT_CANONICAL_FILTRATIONS_BY_ELEMENTARY_MODIFICATIONS.md), the complete unary decoder, and the charged ordinary CVP algorithms. No new quantum primitive is introduced.
 
@@ -80,7 +80,7 @@ the algorithm recovers an original minimum at the stated finite cost. For the sc
  \ell(1)=1,\qquad M_s(\ell)\succeq0,\qquad
  \ell(q)\le U+\frac1{4D_q}.
 \]
-Here \(M_s(\ell)\) records the values \(\ell(y^{\alpha+\beta})\) for monomials of degree at most \(s\), and \(D_q\) clears the objective in the actual integer source coordinates. Its positivity means that \(\ell(p^2)\ge0\) through degree \(2s\); it does not by itself give a probability measure on original words. Sections 13--15 prove acquisition; Sections 16--19 develop the original word-or-cut terminals, with each complete-list confidence and cap-validity scope stated separately. The budget is constructed for this theorem, rather than being an arbitrary previously chosen finite budget.
+Here \(M_s(\ell)\) records the values \(\ell(y^{\alpha+\beta})\) for monomials of degree at most \(s\), and \(D_q\) clears the objective in the actual integer source coordinates. Its positivity means that \(\ell(p^2)\ge0\) through degree \(2s\); it does not by itself give a probability measure on original words. Sections 13--15 prove acquisition; Sections 16--19A develop the original word-or-cut terminals, with each complete-list confidence and cap-validity scope stated separately. The budget is constructed for this theorem, rather than being an arbitrary previously chosen finite budget.
 
 ## 2. Acquiring arithmetic inequalities and retaining exceptions
 
@@ -1558,6 +1558,83 @@ The cuts (47.131), (47.133), (47.143), and (47.145) are valid through their quer
 
 Each cut has degree two in original coordinates. Its negative expectation is evaluated at the original \(\ell\); with \(\Lambda=w\ell\), the independent multiplier normalization (47.125) therefore applies to that same dual witness. The physical SOS order does not increase, although new coefficient heights and baseline bounds are charged. A word through \(U\) is a first only when \(U\) is the original first grade or an independent original-grade certificate proves optimality. Neither gate is asserted to pass uniformly, and repeated cap cuts have no asserted termination bound.
 
+## 19A. One homogeneous tag and a controlled first projector cut
+
+The next two results add a complete inverse for small affine tag planes and a way to retain one deliberately chosen projector statistic during covariance replacement. The replacement does not make the unchanged original query have small rank.
+
+### A bounded integral tag with a complete original inverse
+
+Here the all-input score construction concerns the original homogeneous marked-lattice shortest-vector problem, of native rank \(r\), field degree \(N\) and ordinary dimension \(d=rN\). Thus \(q(y)=y^{\mathsf T}Gy\) in the actual integer coordinates; this original norm and its ties are retained. The paid [orbit-score construction](../../TIGHT_ORBIT_READINGS.md) acquires a square integral nonsingular matrix \(S\), with its rows grouped into \(r\) signed root orbits, and an actual nonzero incumbent of grade \(U_0\). It supplies an explicit integer score bound \(Q=O_r(d^4)\) at fixed native rank. Check the orbit identities, the incumbent and, for every row \(s_i\),
+\[
+ U_0s_iG^{-1}s_i^{\mathsf T}\le Q^2.
+ \tag{47.147}
+\]
+Cauchy--Schwarz then certifies \(|s_i y|\le Q\) for EVERY original word with \(q(y)\le U_0\). Accepted cap coverage is exact; the source preparation retains its proved quantum clock and confidence. No recognition of the incumbent's approximation ratio to the unknown minimum is needed for this check. Use this construction only at queried grades \(U\le U_0\).
+
+Let \(e\) be the least dyadic integer at least \(r\), and put \(M=eN\), \(K'=\mathbb Q(\eta)\), \(R'=\mathbb Z[\eta]\), where \(\eta=\zeta_{2M}\) and \(\eta^e=\zeta_{2N}\). With \(\zeta=\zeta_{2N}\), put \(z_i(y)=\sum_{j<N}(Sy)_{ij}\zeta^j\), ordering each score orbit so that \(z_i(\zeta y)=\zeta z_i(y)\), and define
+\[
+ w(y)=\sum_{i<r}\eta^i z_i(y),\qquad
+ \sigma(\eta)=\eta^{-3},\qquad F(y)=w(y)^3\sigma(w(y)).
+ \tag{47.148}
+\]
+The score coefficients occupy distinct powers \(\eta^{i+ej}\); hence packing is injective, with ordinary coefficient extraction and \(S^{-1}\) as inverse. Unused power coordinates and actual integral source membership are checked. The packed source is additive and need not be an \(R'\)-ideal. The tag is integral, homogeneous of degree four and constant on every original signed root orbit.
+
+Signed convolution bounds every tag coefficient on the cap by \(H=M^3Q^4\). Choose
+\[
+ q_{\rm tag}=2^m>2H\text{ minimally},\qquad q_{\rm tag}\le4H.
+ \tag{47.149}
+\]
+A tag residue modulo \(q_{\rm tag}R'\) therefore specifies at most one possible exact bounded tag, obtained by centering the coefficients. The [complete quartic inverse](../../research-audits/dyadic-single-row/ONE_QUARTIC_INTEGER_READING_FOR_ORIGINAL_SHORTEST_ORBIT_FIBERS.md) lists every bounded \(w\) for that exact tag in deterministic polynomial written time, including false tags. It keeps the automorphism unit in its ramified normalization; it assumes neither a supplied valuation nor a unit tag. Exact unpacking, original membership, nonzeroness and the ORIGINAL norm filter the list. An exact tag has at most \(2M\) roots, possibly several original rotation orbits; all are checked.
+
+A written ordinary-rank-\(b\) affine plane \(\mathcal P\subset K'\) has either no integral point or an attained rank-\(b\) affine lattice \(\mathcal P\cap R'\). Reduce each integer basis coefficient modulo \(q_{\rm tag}\), giving at most \(q_{\rm tag}^b\) trials. Center each residue, test its EXACT tag against \(\mathcal P\), and run the preceding inverse. This reads every original cap word mapping to the plane, in
+\[
+ (MQ)^{O(b+1)}\operatorname{poly}(d,\beta)
+   =N^{O_r(b+1)}\operatorname{poly}(\beta)
+   \quad\text{at fixed }r,
+ \tag{47.150}
+\]
+after score preparation. The polynomial exponent on original binary height \(\beta\) is fixed. Binary-tall offsets do not create a numerical-height scan. Thus \(b=O(\log N)\) gives strict quasipolynomial readout; fixed \(b\) gives polynomial post-preparation time.
+
+Supply an exact rational normalized positive order-one TAG query, with mean \(v\) and covariance \(\Sigma_F\). It may be a separate block, or be computed from physical moments through degree eight with sufficient moment positivity; ordinary physical order-one data alone do not determine it. Take a saturated integer basis \(T\) of \(\ker\Sigma_F\). A nonintegral coordinate of \(Tv\) gives the adjacent-integer cut of Section 16. Otherwise \(Tv=a\) is attained over the integral tag coordinates. The plane \(Tz=a\) has dimension \(b=\operatorname{rank}\Sigma_F\), so (47.150) either returns an original cap word or proves the cap-valid OLD-query separator
+\[
+ h(z)=\|Tz-a\|^2-1\ge0,
+ \qquad \ell(h)=-1.
+ \tag{47.151}
+\]
+This is a complete original inverse, not an assumption of an occupied tag center. The pulled-back cut has physical degree at most eight, so using it in the physical certificate requires the corresponding order, at least \(s=4\). Its validity ceiling is the queried original cap. A true query on one original rotation orbit has tag covariance zero, but no algorithm supplying that true query is inferred.
+
+### Retaining one first projector price at rank eight
+
+There is a further operation for ANY supplied scalar tag query over a dyadic field. Write \(F^+=(K')^+\), choose a written totally positive \(\alpha\in F^+\), use \(\operatorname{av}_{K'}=M^{-1}\operatorname{Tr}_{K'/\mathbb Q}\), and put
+\[
+ c=\ell((F-v)\overline{(F-v)}),\qquad
+ E=\operatorname{av}_{K'}(\alpha c),\qquad
+ c=b_1^2+\cdots+b_4^2,\quad b_j\in F^+.
+ \tag{47.152}
+\]
+If \(c=0\), positivity implies \(\Sigma_F=0\), and the point inverse applies directly. Otherwise \(c\) is totally positive. The already proved [real-dyadic four-square compiler](../../research-audits/original-target-2026-12-05/continuation/FOUR_SQUARE_COMPILER_AUDIT.md) acquires the four \(b_j\) in classical Las Vegas expected polynomial bit time, with recognized bounded-clock amplification.
+
+Let \(V=\operatorname{span}_{\mathbb Q}\{b_1,\ldots,b_4\}\) and let \(\Sigma_R\) be their ordinary column-square covariance. Keep the same mean \(v\). Its range has dimension at most four and its native covariance is \(c\). Multiplication by \(i\) gives a second covariance \(\Sigma_I\) with range \(iV\) and the same native covariance. Since \(\alpha\) and the \(b_j\) are real at the CM involution, \(V\) and \(iV\) are orthogonal for \(q_\alpha(z)=\operatorname{av}_{K'}(\alpha z\bar z)\).
+
+Write \(G_\alpha\) for the ordinary power-basis Gram of \(q_\alpha\). Compute the rational \(q_\alpha\)-orthogonal projection \(P\) onto \(V\), its complementary quadratic matrix \(Q_\perp=(I-P)^{\mathsf T}G_\alpha(I-P)\), and the OLD price
+\[
+ \tau=\operatorname{tr}(Q_\perp\Sigma_F),\quad
+ 0\le\tau\le E,\qquad
+ \widehat\Sigma=(1-\tau/E)\Sigma_R+(\tau/E)\Sigma_I.
+ \tag{47.153}
+\]
+The two endpoints have projector prices zero and \(E\). Hence this exact rational mixture has rank at most eight and preserves the OLD mean, native covariance and this ONE projector price. All supplied \(\alpha\), source-chart and coset heights are included in the polynomial bit cost. It does not preserve arbitrary other tag quadratics or mixed physical/tag moments. Separate physical moment blocks can be left unchanged; an unchanged cross block in a joint covariance requires a separate proof of positivity.
+
+The first plane \(v+V\) has ordinary dimension at most four. For the integral tag \(F\), its complete inverse is (47.150). If that inverse returns NO, set \(\psi(z)=(z-v)^{\mathsf T}Q_\perp(z-v)\). Its values on \(R'\), or a tighter known actual tag coset, lie in a computed rational grid \(b_0+h\mathbb Z\). The finite-difference formula of Section 18 gives \(h\), without enumerating grid levels. Its least strictly positive grid value is
+\[
+ \eta_{\rm grid}=b_0+h\left(\left\lfloor-b_0/h\right\rfloor+1\right)>0,
+ \qquad \psi-\eta_{\rm grid}\ge0\text{ on the original cap}.
+ \tag{47.154}
+\]
+A zero-content constant restriction is handled directly. The cut's OLD expectation is \(\tau-\eta_{\rm grid}\). If negative, it already separates the unchanged query. Otherwise (47.153) retains that same, nonnegative old value at rank at most eight. The new covariance plane can again be read completely, now at dimension at most eight. Any new cut is negative at the replacement to which its plane belongs; it must be evaluated on the unchanged OLD tag moments before being called an old-query separator.
+
+Thus the first-plane and new-plane readouts are both paid polynomial post-preparation operations at fixed original native rank. There is no automatic two-step guarantee of an original word or an old-query cut. For a nontrivial mixture the new range is \(V+iV\), already invariant under \(i\), so the same rotation no longer gives opposite projector endpoints. No uniform rank bound, pin bound or number of later refinements follows. One scalar field tag makes these individual readouts affordable; it does not remove the original selection problem.
+
 ## 20. The acquired workflow and original minimum search
 
 The inputs specify a finite computation. The following version retains unresolved outcomes rather than treating them as original infeasibility.
@@ -1577,6 +1654,10 @@ For each paid branch and queried original grid grade U:
         else test the paid covariance-rank and exact flatness terminals;
         acquire covariance/content tests for the applicable source interfaces;
         on a passing gate, run the complete lists and actual original inverses;
+        if a bounded homogeneous tag and PSD tag moments are available:
+            read its measured covariance plane when affordable;
+            optionally read the controlled first and rank-eight replacement planes;
+            test every replacement-derived cut at the unchanged OLD query;
         return each verified original competitor or valid cut obtained;
         record every cap cut's validity ceiling and completeness confidence;
         if none applies, record an unresolved moment outcome.
@@ -1588,13 +1669,13 @@ A moment outcome or a failed covariance/content gate is not a NO certificate for
 
 For the scalar menu there is nevertheless the same robust metric search. The class and objective are fixed before \(U\); lowering \(U\) preserves every certificate. If the exact optimal \(\Phi(\mu)\) exceeds one by the declared additive optimization error at an occupied first-bearing branch, every query through \(\mu\) returns a passing menu. The sentinel invariant of Section 6 then gives a final stored grade at least \(\mu\). Its complete scalar lists and actual original fibers recover a first. The new dual alternatives are available at failed trials, but this proof does not need to reinterpret them as feasibility answers.
 
-Before inserting a NO-based cap cut from Sections 18--19, retain its exact validity ceiling. It may refine a search at that grade or below; it cannot be silently reused at a higher grade. These tests supply an old-query separator without a representing measure, but their conditional gates do not replace the first-bearing margin used by the metric-search proof.
+Before inserting a NO-based cap cut from Sections 18--19A, retain its exact validity ceiling. It may refine a search at that grade or below; it cannot be silently reused at a higher grade. These tests supply an old-query separator without a representing measure, but their conditional gates do not replace the first-bearing margin used by the metric-search proof.
 
 For a separately returned competitor of grade \(v\), a valid lower bound \(\gamma\le\mu\) with \(v-\gamma<\delta\) certifies \(v=\mu\), because original grades are \(\delta\)-spaced. A first returned at \(U=\mu\), a candidate accompanied by this gap certificate, or a passing menu on a protected first-bearing branch is therefore an exact original recovery. Merely having positive moments, a small mean energy or a measure supported on integer words is not an independent optimality certificate above the first grade.
 
-All new convex optimization, moment separation, rational normal forms, covariance/content formation and flat algebraic extraction are classical. Source preparation retains Chapters 31 and 35's proved quantum costs and declared confidence. A passing menu uses \(h\) complete unary lists and their actual ordinary fibers; no hidden native-\(h\) call is introduced. The inverse-covariance test adds the unary affine lists and ordinary inverse dimensions in (47.136); the content test adds the unary grade-ten lists and shared-budget tuples in (47.146), with a fully classical grade-one option. The original polynomial-prefix option retains its separate native-\(u\) canonical cost (47.33). “One terminal” never means one internal quantum invocation.
+All new convex optimization, moment separation, rational normal forms, covariance/content formation and flat algebraic extraction are classical. Source preparation retains Chapters 31 and 35's proved quantum costs and declared confidence. A passing menu uses \(h\) complete unary lists and their actual ordinary fibers; no hidden native-\(h\) call is introduced. The inverse-covariance test adds the unary affine lists and ordinary inverse dimensions in (47.136); the content test adds the unary grade-ten lists and shared-budget tuples in (47.146), with a fully classical grade-one option. The homogeneous-tag plane inverse adds (47.150) after its charged certified-score preparation; the controlled first-step mixture uses the existing classical expected-polynomial four-square compiler. Its first plane has dimension at most four and its replacement plane at most eight, but an additional old-query negativity test remains necessary. The original polynomial-prefix option retains its separate native-\(u\) canonical cost (47.33). “One terminal” never means one internal quantum invocation.
 
-For \(s=O(\log d)\), the physical monomial counts \(W\) and \(p\le W^2\) are strict quasipolynomial. With a quasipolynomial paid bank/cut count, appropriately bounded expanded bit lengths, \(h=O(\log^2d)\), and any additional ordinary inverse-fiber dimensions also bounded by \(O(\log^2(2N))\), the stated operations have quasipolynomial total cost with a fixed exponent on the separate original height. No numerical original-energy scan, large integer-gap scan or implicit uncharged atom table occurs. The number of adaptive refinements is an additional parameter, not a consequence of the objective penalty.
+For \(s=O(\log d)\), the physical monomial counts \(W\) and \(p\le W^2\) are strict quasipolynomial. With a quasipolynomial paid bank/cut count, appropriately bounded expanded bit lengths, \(h=O(\log^2d)\), and any additional ordinary inverse-fiber dimensions also bounded by \(O(\log^2(2N))\), the stated operations have quasipolynomial total cost with a fixed exponent on the separate original height. For the homogeneous-tag residue-plane inverse (47.150), impose the separate bound \(b=O(\log N)\) to retain the strict \(2^{O(\log^2 N)}\) clock; the controlled first and replacement dimensions four and eight satisfy this condition automatically. No numerical original-energy scan, large integer-gap scan or implicit uncharged atom table occurs. The number of adaptive refinements is an additional parameter, not a consequence of the objective penalty.
 
 The completed advance is that failure in the constructed scalar-menu class now yields exact, normalized, positive original-energy moments on every input satisfying its source interfaces. The exact word-or-cut operations use that data without assuming an occupied center or a shortest-shell value lattice. The new covariance and content statistics are acquired from these moments; their strict measured gates give further complete original word-or-old-query-cut operations. What remains is a uniformly affordable way to force a passing terminal or a first-bearing menu. Singleton occupancy alone does not force flatness; an exact covariance rank is not a numerical near-rank; a cut that raises one dual witness's cost does not bound the number of future witnesses.
 
@@ -1611,5 +1692,7 @@ The fixed-row union of unary lists and the rational whole-weight hypograph cuts 
 [Exact integer-gap separation and flat original-word readout](../../research-audits/global-unconditional-audit-2026-12-06/EXACT_INTEGER_GAP_SEPARATION_AND_FLAT_ORIGINAL_WORD_READOUT.md) proves the complete integer-index oracle and original-coordinate atom/cut accounting. Flat extension itself is the theorem of [Curto--Fialkow, Theorems 1.1--1.2](https://cs.newpaltz.edu/~fialkowl/files/kmoment.pdf); the multiplication-algebra approach is developed in [Laurent--Rostalski, Theorem 8 and Section 2.2](https://optimization-online.org/wp-content/uploads/2010/08/2705.pdf). The repository's earlier Hankel and exact-inertia constructions are credited in that analytical source. No novelty is claimed for flat extraction.
 
 The two new moment-cap mechanisms are proved in [Inverse-covariance affine cap oracles and Schur residual readout](../../research-audits/global-unconditional-audit-2026-12-06/INVERSE_COVARIANCE_AFFINE_CAP_ORACLES_AND_SCHUR_RESIDUAL_READOUT.md) and [Content-normalized native moment caps and original-word cuts](../../research-audits/global-unconditional-audit-2026-12-06/CONTENT_NORMALIZED_NATIVE_MOMENT_CAPS_AND_ORIGINAL_WORD_CUTS.md). Their operative list imports are the preceding affine-2g theorem and [the complete integral unary ball through ten](../../research-audits/dyadic-single-row/A_SKIPPED_FROBENIUS_STEP_AND_THE_COMPLETE_UNARY_BALL_THROUGH_TEN.md). The deterministic grade-one terminal uses the prescribed-generator theorem of Lenstra--Silverberg under the proved ideal equality; the [public Hermitian covariance audit](../../research-audits/dyadic-single-row/HERMITIAN_COVARIANCE_AUDIT.md) records its distinction from a general prescribed-norm or cofactor search. These imports supply complete lists and their confidence costs; the actual-image, content and old-query arguments are given above.
+
+The homogeneous-tag inverse and the controlled first projector operation are developed in [One homogeneous quartic tag and small-residue original fibers](../../research-audits/global-unconditional-audit-2026-12-06/ONE_HOMOGENEOUS_QUARTIC_TAG_AND_SMALL_RESIDUE_ORIGINAL_FIBERS.md) and [A controlled first projector cut at rational covariance rank eight](../../research-audits/global-unconditional-audit-2026-12-06/A_CONTROLLED_FIRST_PROJECTOR_CUT_AT_RATIONAL_COVARIANCE_RANK_EIGHT.md). These independently reviewed analytical results are locally committed at this revision. The complete quartic inverse, orbit-score preparation and real-dyadic four-square compiler remain their explicit operative predecessors.
 
 The quantitative field algorithms, canonical filtration, exact rational convex implementation, ordinary CVP and complete affine decoding retain their already proved contracts. This chapter develops the certificate and natural-moment alternatives together, including their exact original terminals. It supplies neither arbitrary thin SDP feasibility nor a universal termination theorem for repeated original cuts.
