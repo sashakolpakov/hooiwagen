@@ -5152,3 +5152,5 @@ total number of visited branches.
 
 The new arguments sharpen these tests. Neither substitutes for the missing
 algorithm. The research goal remains active and incomplete.
+
+[Low-rank dual moments and original fiber cuts](LOW_RANK_DUAL_MOMENTS_AND_ORIGINAL_FIBER_CUTS.md) acquires a near-optimal rational bounded-dual functional and, when exact positivity, energy and covariance-rank tests pass, returns an original competitor through the tested grade or a valid original-word cut with an explicit dual-budget price. [Exact integer-gap separation and flat original-word readout](EXACT_INTEGER_GAP_SEPARATION_AND_FLAT_ORIGINAL_WORD_READOUT.md) separates all adjacent-integer gap localizers in polynomial expanded size and extracts and checks every atom of an exact flat moment functional. These operations do not guarantee positive or flat moments, support on an original first, or a bounded number of useful refinements.
