@@ -18,6 +18,8 @@ A shared finite menu also makes the homogeneous rank-two cutoff tend to infinity
 
 Mixed bracket forms give a further fixed-radius extension. A supplied geometrically integral spanning curve admits complete line lists at every fixed determinant multiple. Without a supplied curve, the resulting homogeneous bounds are every fixed ratio below \(\exp(5/6)\) in rank three and below \(\exp(3/4)\) in every fixed native rank. An actual tag-one construction also gives complete affine balls through \(1.34\,s_1(L)\) in rank two and \(1.28\,s_1(L)\) in higher fixed ranks, at arbitrary rational targets. Section 19H removes these numerical radius restrictions for every fixed native rank, using a dichotomy on the acquired joint variety. That fixed-rank theorem does not supply a uniform growing affine cutoff or alter the approximation factors above.
 
+Section 19I then converts complete affine lists into Gaussian sampling on every canonical prefix, including unequal slopes. Pooling all quotient cuts gives approximation of arbitrary-target CVP and all ordinary successive minima. For unary inputs the explicit cutoff improves the length factor to \(O_\varepsilon(N/R_\varepsilon(N))\). A separate height reduction and budgeted uniform program give every fixed native rank an input-reported affine cutoff with a uniformly diverging worst-case lower bound, and an all-input \(o_r(N)\) length approximation, at \(2^{O_r(L^2w(N))}\operatorname{poly}_r(\beta)\), where \(L=\lceil\log_2(2N)\rceil\) and any efficiently computable \(1\le w(N)\le L\) tends to infinity. The reported cutoff is not asserted to equal \(w(N)\). These conclusions still leave unrestricted exact minima and practical running times open.
+
 The ordinary physical certificate degree, the native coefficient rank and the original binary height remain separate. Metric and moment acquisition are classical after the stated source data are present. Their original-word algorithms use the quantum constructions already developed in [Chapter 31](EXACT_CANONICAL_FILTRATIONS_BY_ELEMENTARY_MODIFICATIONS.md), the complete unary decoder, and the charged ordinary CVP algorithms. No new quantum primitive is introduced.
 
 The distinction between a competitor and a first is essential. A candidate through the unknown first grade is a first; a candidate through a larger trial grade need not be. The chapter gives robust grade search when a first-bearing metric margin is proved. It does not guarantee low rank, flatness, a passing covariance/content gate, a useful negative localizer or a bounded number of refinements on every failed test. These are the remaining requirements for turning the new acquired data into unrestricted exact minimum recovery.
@@ -2287,9 +2289,152 @@ Every original through-cap word maps into the section ball about \(Jz\) of squar
  \tag{47.213}
 \]
 
-If the complete homogeneous ball (47.205) in the original source contains a nonzero word, discard zero and select all words of least original grade; these are all global shortest words. If the complete affine ball in the original source is nonempty, selecting all points of least original distance gives all global closest points. Empty-list conclusions use the completeness event. Computing the least slope and using a rational outer cap with a doubled fixed constant also handles an algebraic endpoint \(Cs_1(P)\); then filter by the original endpoint. The theorem provides no uniform growing-\(C\) schedule or practical constants. Inputs whose minimum exceeds the fixed least-slope cutoff remain outside its exact-search guarantee, including high-minimum unary classes.
+If the complete homogeneous ball (47.205) in the original source contains a nonzero word, discard zero and select all words of least original grade; these are all global shortest words. If the complete affine ball in the original source is nonempty, selecting all points of least original distance gives all global closest points. Empty-list conclusions use the completeness event. Computing the least slope and using a rational outer cap with a doubled fixed constant also handles an algebraic endpoint \(Cs_1(P)\); then filter by the original endpoint. This fixed-parameter proof alone provides no uniform growing-\(C\) schedule or practical constants. Section 19I adds a separate height-reduction wrapper for a widening window. Inputs whose minimum exceeds the fixed least-slope cutoff remain outside its exact-search guarantee, including high-minimum unary classes.
 
 The full proof is [Complete affine balls in every fixed cyclotomic module rank](../../research-audits/dyadic-single-row/COMPLETE_AFFINE_BALLS_IN_EVERY_FIXED_CYCLOTOMIC_MODULE_RANK.md); the section representation is [Every marked input as a section of a cubic cyclotomic tensor](../../research-audits/dyadic-single-row/UNIVERSAL_CYCLOTOMIC_CUBE_SECTIONS_AND_THE_COST_OF_SHORTEST_WORD_SEARCH.md).
+
+
+## 19I. Uniform approximation through canonical quotients and height reduction
+
+Complete affine lists also improve approximation outside their exact radius. Two further steps are needed in higher rank: Gaussian sampling must tolerate unequal canonical slopes, and a growing search portfolio must keep its parameter-dependent work separate from the original binary height.
+
+Keep \(K=\mathbb Q(\zeta_{2N})\), fixed native rank \(r\), and the original metric. Write \(\lambda_k(P)\) for the ordinary length successive minima. Given a complete affine-list clock through \(Cs_1\), \(C\ge1\), one obtains CVP approximation at every rational target and one ordinary independent frame satisfying
+\[
+ \|v_k\|\le F_r(N,C)\lambda_k(P),\qquad
+ F_r(N,C)=O_r\!\left(1+\sqrt{N/C}\log(2N)+N/C\right).
+ \tag{47.214}
+\]
+For CVP the returned distance is at most this factor times the true closest distance; distance zero is attained exactly. For \(C\le N/\log^2(2N)\), it is \(O_r(N/C)\), in **length**, not squared length. The frame has \(rN\) vectors in nondecreasing length; it need not be an integral basis. At fixed \(C\), Section 19H supplies the lists and the strict quasipolynomial clock. No ratio bound between canonical slopes is assumed.
+
+### Gaussian sampling on an unstable prefix
+
+Let \(E\) be a nonzero native lattice of ordinary dimension \(d\le rN\), with largest squared canonical slope \(t\). Its ordinary metric dual \(\Lambda=E^\#\) has least slope \(1/t\), by dualizing orthogonal kernel–quotient pairs. Choose a dyadic rational \(d_0\) with \(1/(2t)<d_0\le1/t\). For accuracy \(0<\epsilon\le1/2\), set
+\[
+ \begin{split}
+ \ell&=\lceil\log_2(1/\epsilon)\rceil,\qquad
+ \tau=10(\lceil\log_2(2d)\rceil+2),\\
+ u&=\max\{4,\tau^2+8(\ell+r+8),\,8(d+\ell+r+8)/C\},\\
+ s^2&=u/d_0,\qquad R^2=Cd_0 .
+ \end{split}
+ \tag{47.215}
+\]
+The complete affine list on \(\Lambda\) through \(R^2\) is admissible. On each fine-grid coset, exact filtering and least-norm selection give the decoder used by the finite Fourier construction. Pointwise list failure is amplified to \(\epsilon^2/512\). The circuit defers measurements, retains work for reversal, and uses one uniform clock across its finite target range.
+
+The residual law in that construction is proportional to \(\exp(-4\pi s^2\|z\|^2)\). Its radius loss is at most \(2^{d/2}\exp(-2\pi s^2R^2)\). Competing representatives, including ties, cost at most the nonzero dual Gaussian mass \(\delta_\Lambda\). To bound it, rescale \(\Lambda\) by \(1/\sqrt{d_0}\). Every semistable graded block then has squared slope at least one. Reverse Minkowski bounds each block's total mass at exponent \(-\pi\tau^2\|\cdot\|^2\) by \(3/2\). Shifted kernel masses are no larger than centered masses, so orthogonal quotienting multiplies these bounds through at most \(r\) blocks. Every nonzero rescaled point has squared length at least one. Therefore
+\[
+ \delta_\Lambda\le(3/2)^r e^{-\pi(u-\tau^2)}
+       \le\epsilon^2/512,\qquad
+ 2^{d/2}e^{-2\pi uC}\le\epsilon^2/512.
+ \tag{47.216}
+\]
+The primary Fourier error theorem now prepares the displaced Gaussian \(D_{E,s,c}\), at any rational center \(c\), within vector error \(\epsilon\), including ancillas. It averages decoder errors under the actual residual law; it needs no union bound over all fine-grid cosets.
+
+Fix \(\epsilon=1/64\). Poisson summation and the Gaussian tail bound give constant success for an original point within \(2s\sqrt d\) of any center. Membership and this radius are checked exactly; bounded repetitions increase confidence without increasing the Gaussian width. For the canonical prefixes \(P_i\), whose largest slopes are \(s_i\), this gives rational squared additive bounds
+\[
+ A_i^2=O_r\!\left((N\log^2(2N)+N^2/C)s_i\right),
+ \qquad A_0=0.
+ \tag{47.217}
+\]
+
+### Pool every quotient cut, then build an ordinary frame
+
+Write the native canonical filtration as \(0=P_0\subset\cdots\subset P_m=P\), with \(m\le r\) and block slopes \(s_1<\cdots<s_m\). For every \(0\le i<m\), list the affine ball of squared radius \(Cs_{i+1}\) in the actual orthogonal quotient \(Q_i=P/P_i\). At \(i=m\), use the single label of the zero quotient. Lift each label by integer normal forms, then approximate the residual center in \(P_i\) to additive distance \(A_i\). Pythagoras gives
+\[
+ q(v+x-z)\le q_{Q_i}(y-\bar z)+A_i^2 .
+ \tag{47.218}
+\]
+All these are original words; no principal ideal generator or guessed closest vector enters the lifts.
+
+For true closest distance \(\Delta\), choose only in the proof the largest \(i\) with \(Cs_i<\Delta^2\), or \(i=0\) if none exists. A closest word's projected label lies in that cut's list, including the upper endpoint. At \(i=0\) the list is exact. Otherwise \(s_i<\Delta^2/C\), and (47.217)–(47.218) imply (47.214). The algorithm tried every cut without knowing \(\Delta\), and distance zero is covered.
+
+For all successive minima, run these lists and lifts at center zero. Also construct a full ordinary frame in every nonzero \(P_i\). Whenever its current span is proper, choose a rational orthogonal normal and scale it dyadically to a target at distance in \((2A_i,4A_i]\). A verified \(A_i\)-approximation lies outside that span and has length at most \(5A_i\). At most \(rN\) steps per prefix suffice.
+
+Fix an ordinary index \(k\) and make the same proof-only cut using \(\lambda_k(P)^2\). The images of \(k\) independent shortest-enough words span at least \(k-\dim P_i\) quotient dimensions and all occur in the list. Their selected lifts, together with the kernel frame, give rank at least \(k\) at length
+\[
+ \max\left\{5A_i,\sqrt{\lambda_k(P)^2+A_i^2}\right\}.
+ \tag{47.219}
+\]
+Pool and sort all original vectors, retaining those that increase rank. This proves (47.214) simultaneously for every \(k\). Within the original exact cutoff, the relevant minima and closest points are attained exactly.
+
+Rational projections, quotient sections and targets have polynomial written height. Recompute each normal from bounded original columns, rather than recursively propagating old coordinates. Algebraic slope endpoints are floored to the actual rational grade grid after clearing both quotient Gram and target denominators. Every list output and false trial is charged. The Gaussian sampling uses the full pointwise coherent decoder cost, not an assumed free sampling oracle.
+
+### The explicit unary cutoff gives a quantitative factor
+
+For a unary ideal, Section 19E supplies the explicit rational cutoff \(R_\varepsilon(N)=\Theta_\varepsilon(\sqrt{\log\log N}(\log\log\log N)^2)\). It is \(o(N/\log^2(2N))\). Substituting \(C=R_\varepsilon(N)\) in (47.214) gives the length factor
+\[
+ O_\varepsilon\!\left(\frac{N}{R_\varepsilon(N)}\right)
+ =O_\varepsilon\!\left(\frac{N}{\sqrt{\log\log N}(\log\log\log N)^2}\right)
+\]
+for SVP, CVP at every rational target, and all ordinary successive minima simultaneously. Indeed \(\sqrt{N/C}\log(2N)\le N/C\) in this range. The primal and dual lists are unary and use the same cutoff, so fixed-depth composition, output processing and amplification retain Section 19E's \(2^{O_\varepsilon((\log(2N))^{2+\varepsilon})}\operatorname{poly}(\beta)\) clock and fixed original-height exponent. Finite degrees use the general factor or fixed-parameter fallback; CVP at distance zero is exact. This improves the earlier factors (47.186) without using the all-rank height portfolio below. Exact original minimizer selection still requires the appropriate nonempty complete list, with zero discarded for SVP.
+
+### Remove original height before increasing the multiplier
+
+Fixed-\(C\) theorems alone do not supply a uniform growing clock. For an integer trial multiplier \(j\), the following reduction makes the original-height exponent independent of \(j\).
+
+Given \(B\le js_1(P)\), peel a largest canonical block whenever its slope \(t>4B\). Its through-\(B\) affine list uses only the fixed-multiple-one algorithm and contains at most one point: two would differ by length greater than \(2\sqrt B\). An empty complete list ends the branch. Otherwise lift its unique label, subtract the exact perpendicular squared cost and continue on the prefix. There are at most \(r\) peels. Handle zero residual or zero rank directly.
+
+The remaining slopes lie between \(B/j\) and \(4B\). In an ordinary LLL basis of dimension \(D\le rN\), the Gram-Schmidt squared lengths obey \(d_1\ge B/j\), \(d_i\ge2^{-(i-1)}d_1\), and \(\prod_i d_i\le(4B)^D\). Thus, for
+\[
+ H=16(D+1)^2(1+\lceil\log_2(2j)\rceil),\qquad
+ 2^{-H}I\preceq G/B\preceq2^HI ,
+ \tag{47.220}
+\]
+every power of the integral mark has entries bounded by \(2^H\). These bounds do not involve the original Gram height.
+
+Round \(G/B\) on a dyadic grid of step at most \(2^{-H}/(8D)\), symmetrically, then average over the marked rotations. This produces an invariant rational \(G'\) with relative bounds \(7/8\) and \(9/8\). Translate the target by its nearest integer coordinate vector and retain that vector exactly. Round the reduced target to \(z'\) with error at most \(1/8\) in the normalized original norm. Then
+\[
+ q(x-z)\le B\ \Longrightarrow\ \|x_{\rm red}-z'\|_{G'}^2<2,
+ \qquad s_1(G')\ge7/(8j),\qquad 2\le3j s_1(G').
+ \tag{47.221}
+\]
+The compressed instance has only \(\operatorname{poly}_r(N,\log(2j))\) bits. Apply Section 19H at multiplier \(3j\), undo the exact transformations, and filter in the original metric. Rounding may add points but cannot lose a boundary tie.
+
+All work depending on \(j\), including geometric elimination and its polynomial exponents, now sees only compressed data. The original preprocessing uses fixed-rank filtration, LLL and fixed-multiple-one calls. Enforce the compressed-size bound before every parameter-dependent call, even on erroneous paths; reject malformed bases or ranks, excess peeling steps and multiple verified labels in a supposedly unique quotient. Cap outputs and check reduced-basis certificates. Consequently one uniform program has clock
+\[
+                 2^{a_{r,j}L^2}(2+\beta)^{p_r},
+ \qquad L=\lceil\log_2(2N)\rceil ,
+ \tag{47.222}
+\]
+where \(p_r\) is independent of \(j\). The finite parameter searches themselves are part of that program and its clock.
+
+### A reported widening cutoff and all-input sublinear approximation
+
+Supply any efficiently computable integer schedule \(1\le w(N)\le L\) tending to infinity. For each \(1\le j\le w(N)\), give the uniform program a budget \(F(N)\operatorname{poly}_r(\beta)\), where \(F(N)=2^{L^2w(N)}\). For standalone exact lists, round \(js_1(P)\) down to the original target's grade grid and report the searched cap. Finish all prescribed amplification or discard the attempt. Timeout says nothing about emptiness. An incorrect completed claim is an error of the unmodified computation on that same path, even when completion and error are correlated.
+
+Every fixed \(j\) eventually fits uniformly over all original heights and centers, because \(w(N)\to\infty\). Thus the largest completed multiplier has a uniformly diverging worst-case lower bound, with the declared confidence. This is an input-reported cutoff; it is not an assertion that \(w(N)\) itself is affordable, nor an explicit rate of cutoff growth.
+
+The grade-grid convention preserves the exact statement: all original squared distances lie in the grid, so flooring \(js_1(P)\) changes no member of its closed ball. Clear the target's constant and linear coefficients as well as its Gram coefficients. The output record includes the rational searched endpoint; if a smaller requested cap was imposed, retain that restriction. A completed parameter search is not by itself a complete-list result.
+
+For the approximation portfolio, the list calls inside Fourier sampling use a reversible simulation padded to a common clock over the whole allowed target range. Retain time, halt, deferred-measurement and failure registers until reversal; a timed-out decoder path returns a designated failure symbol. This is an actual output distribution to which the Fourier error theorem applies. Every fixed affordable \(j\) has uniformly small pointwise decoder error. No fidelity claim is made for unaffordable \(j\); its verified original candidates can only improve the pool. Cap outer tasks as well, so nested calls cost \(F(N)^{O_r(1)}\operatorname{poly}_r(\beta)\).
+
+This common target range has a written bit bound from the finite Fourier compiler. Actual quotient labels lie within their specified radius, so reciprocal Gram bounds control their coordinates; fixed quotient sections control their lifts. Verified kernel-frame vectors satisfy the additive bounds above. Recomputing normals from these columns prevents height accumulation through the \(rN\) frame steps. Size checks and work caps remain active on failed paths, including discarded circuit construction. Thus neither an exponentially large coordinate magnitude nor an unverified intermediate output enters as an uncharged numeric loop.
+
+Always include the unmodified fixed-\(j=1\) approximation procedure, using its general factor at small degrees, and retain its verified candidates. Also retain the original basis and an actual lattice point as fallback candidates. For CVP choose the cheapest pooled word. For successive minima use the pooled greedy frame. Every fixed \(J\) is eventually affordable and supplies factor at most \(K_rN/J\), with \(K_r\) independent of \(J\) in the simplified range. Hence one algorithm achieves
+\[
+ \text{CVP and every ordinary successive minimum: }o_r(N)
+ \text{ in length},\qquad
+ \text{time }2^{O_r(L^2w(N))}\operatorname{poly}_r(\beta).
+ \tag{47.223}
+\]
+A summable allocation of list and trial error gives a joint bounded-error guarantee. Confidence amplification costs polynomially in \(\log(1/\delta)\); verified Gaussian repetitions leave the width unchanged. The exponent on the original height remains independent of every trial multiplier.
+
+There is also a stronger SVP conclusion on high-minimum sources. Put \(\gamma(P)=\lambda_1(P)^2/s_1(P)\). The first nonzero canonical prefix already supplies a nonzero frame word of length \(O_r(N\sqrt{s_1(P)/j})\) when \(j\le N/\log^2(2N)\), giving
+\[
+ \frac{\|v\|}{\lambda_1(P)}
+       =O_r\!\left(\frac{N}{\sqrt{j\gamma(P)}}\right).
+ \tag{47.224}
+\]
+This does not require the primal exact list to contain a nonzero word. Uniform eventual affordability of every fixed \(j\) yields, for each fixed \(b>0\),
+\[
+                  \gamma(P)\ge bN
+       \quad\Longrightarrow\quad o_{r,b}(\sqrt N)
+       \text{ length approximation for SVP}.
+ \tag{47.225}
+\]
+
+The exact and approximate conclusions remain distinct. A complete homogeneous ball containing a nonzero point permits exact SVP minimizer selection; a nonempty complete affine ball permits exact CVP minimizer selection; an empty complete ball may leave only the approximation. A failed or timed-out trial does not certify emptiness. Neither the reported widening window nor the improved high-minimum factor proves unrestricted exact recovery. The parameters are analytical and may be impractically large.
+
+The operative proofs are [Gaussian sampling from affine ideal lists](../../research-audits/dyadic-single-row/GAUSSIAN_SAMPLING_AND_LINEAR_RADIUS_GAIN_FROM_AFFINE_IDEAL_LISTS.md), [Gaussian lifts on canonical quotients](../../research-audits/dyadic-single-row/QUOTIENT_GAUSSIANS_AND_ALL_SUCCESSIVE_MINIMA_AT_FIXED_CYCLOTOMIC_RANK.md), and [Height reduction and uniform sublinear approximation](../../research-audits/dyadic-single-row/HEIGHT_REDUCTION_FOR_CYCLOTOMIC_BALLS_AND_UNIFORM_SUBLINEAR_APPROXIMATION.md). Their finite Fourier and reverse Minkowski imports retain the proved error and bit contracts.
 
 
 ## 20. The acquired workflow and original minimum search
@@ -2300,6 +2445,10 @@ The inputs specify a finite computation. The following version retains unresolve
 Acquire the actual affine source, original metric and permitted row bank.
 Pool first-only exceptions; fix valid predicates, physical order and budgets.
 Choose the structural comparison point and radial budget before energy search.
+On an original marked module of fixed native rank, independently run Section 19I:
+    record each completed exact-list cap and its completeness confidence;
+    retain the physical approximation vectors and their separate length guarantee;
+    never treat a timeout or a smaller completed cap as an empty requested cap.
 For each paid branch and queried original grid grade U:
     If the actual marked source and cap satisfy Section 19H for the chosen fixed r,C:
         run Section 19H's complete affine list with declared completeness confidence;
@@ -2346,6 +2495,8 @@ All new convex optimization, moment separation, rational normal forms, covarianc
 
 Section 19F adds its shared finite-menu clock (47.187), complete projective and unary branches, and the unchanged rank-two length factor (47.195). Section 19G adds fixed-degree coefficient acquisition, component elimination, canonical prefixes and tag-one unary lists; its parameters depend on the fixed native rank and strict radius constant. The source equations, targets and Gram matrices retain arbitrary written binary height with a fixed polynomial exponent. Section 19H adds the joint-image dichotomy, transported deficient chains and proper original-prefix recursion, giving every fixed least-slope multiple in every fixed native rank and at arbitrary rational centers. All these extensions charge false branches and complete-list confidence budgets. Their empty-list implications rely on those completeness events, and neither supplies an unrestricted exact minimum algorithm or a practical performance bound.
 
+Section 19I charges the entire affine decoder inside each finite Fourier preparation, all quotient cuts and their original lifts, and the independent prefix frames. Height compression, size guards on erroneous paths and padded coherent time limits make its parameter-dependent work independent of the original coefficient magnitudes. The clock and reported cutoff in (47.222)–(47.223) do not assert a numerical cutoff growth rate. Exact feasibility is certified only on a completed original cap with its completeness event; approximation candidates do not certify emptiness or exact optimality outside that cap.
+
 For \(s=O(\log d)\), the physical monomial counts \(W\) and \(p\le W^2\) are strict quasipolynomial. With a quasipolynomial paid bank/cut count, appropriately bounded expanded bit lengths, \(h=O(\log^2d)\), and any additional ordinary inverse-fiber dimensions also bounded by \(O(\log^2(2N))\), the stated operations have quasipolynomial total cost with a fixed exponent on the separate original height. For the homogeneous-tag residue-plane inverses (47.150) and (47.158), impose the separate bound \(b=O(\log N)\) to retain the strict \(2^{O(\log^2 N)}\) clock; the controlled first and replacement dimensions four and eight satisfy this condition automatically. For (47.166), impose \(D=O(\log^2N)\) on the positive odd numerical labels. No numerical original-energy scan, large integer-gap scan or implicit uncharged atom table occurs. The number of adaptive refinements is an additional parameter, not a consequence of the objective penalty.
 
 The completed advance is that failure in the constructed scalar-menu class now yields exact, normalized, positive original-energy moments on every input satisfying its source interfaces. The exact word-or-cut operations use that data without assuming an occupied center or a shortest-shell value lattice. The new covariance and content statistics are acquired from these moments; their strict measured gates give further complete original word-or-old-query-cut operations. Sections 19D and 19G supply the unary and geometric predecessors; Section 19H gives a complete affine terminal at every fixed least-slope multiple in every fixed native rank. Section 19E supplies the explicit growing unary cutoff and the all-input unary length-approximation factors (47.186), while preserving the distinction between exact and fallback branches. Outside such proved exact classes, what remains is a uniformly affordable way to force a passing terminal or a first-bearing menu. Singleton occupancy alone does not force flatness; an exact covariance rank is not a numerical near-rank; a cut that raises one dual witness's cost does not bound the number of future witnesses.
@@ -2375,5 +2526,7 @@ Section 19D develops [Quasipolynomial affine ideal balls at every fixed determin
 Section 19E develops [Weighted odd-Witt banks and complete growing-radius affine balls](../../research-audits/global-unconditional-audit-2026-12-06/WEIGHTED_ODD_WITT_BANKS_AND_COMPLETE_GROWING_RADIUS_AFFINE_BALLS.md) and [Unary SVP and CVP approximation from growing-radius lists](../../research-audits/global-unconditional-audit-2026-12-06/UNARY_SVP_CVP_APPROXIMATION_FROM_GROWING_RADIUS_LISTS.md). The actual coefficient module, Gaussian determinant, rational cutoff and partition estimates are the earlier [shared odd-Witt interpolation](../../research-audits/global-unconditional-audit-2026-12-06/SHARED_ODD_WITT_INTERPOLATION.md) theorem. The downward-closed Hasse count composes that acquired bank with the singular reader above. The length constants in (47.185) are the pinned primary [B(b) and B(c) statements](https://raw.githubusercontent.com/anthropics/formal-math/487d55985d80f85f6b749248c513ec43eae38336/lattices/PaperDefs/P01/PartTwo.lean), with their [rank-explicit clock and correct-or-reported-failure convention](https://raw.githubusercontent.com/anthropics/formal-math/487d55985d80f85f6b749248c513ec43eae38336/lattices/PaperDefs/P01/Notions.lean). The exact and approximate conclusions use the unchanged original metric.
 
 Section 19H develops [Complete affine balls in every fixed cyclotomic module rank](../../research-audits/dyadic-single-row/COMPLETE_AFFINE_BALLS_IN_EVERY_FIXED_CYCLOTOMIC_MODULE_RANK.md). Its independent representative argument and transported deficient chains extend the joint-image formation beyond curves, retaining the full-source coefficient module and singular reader above. The constant-accuracy section transfer uses [the compact cubic-section construction](../../research-audits/dyadic-single-row/UNIVERSAL_CYCLOTOMIC_CUBE_SECTIONS_AND_THE_COST_OF_SHORTEST_WORD_SEARCH.md). The fixed-rank, fixed-radius and bounded-error-completeness qualifications remain part of the theorem.
+
+Section 19I develops the [Gaussian affine-list decoder](../../research-audits/dyadic-single-row/GAUSSIAN_SAMPLING_AND_LINEAR_RADIUS_GAIN_FROM_AFFINE_IDEAL_LISTS.md), [canonical-quotient and successive-minimum extension](../../research-audits/dyadic-single-row/QUOTIENT_GAUSSIANS_AND_ALL_SUCCESSIVE_MINIMA_AT_FIXED_CYCLOTOMIC_RANK.md), and [height reduction with uniform sublinear approximation](../../research-audits/dyadic-single-row/HEIGHT_REDUCTION_FOR_CYCLOTOMIC_BALLS_AND_UNIFORM_SUBLINEAR_APPROXIMATION.md). The primary finite Fourier contract is Construction 28.3 and Appendix B of [the pinned lattice paper](https://github.com/anthropics/formal-math/blob/487d55985d80f85f6b749248c513ec43eae38336/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf); the Gaussian mass input is [Regev–Stephens-Davidowitz, reverse Minkowski theorem](https://annals.math.princeton.edu/2024/199-1/p01). The explicit unary factor above substitutes the already acquired Section 19E cutoff into (47.214); it does not require the later uniformization.
 
 The quantitative field algorithms, canonical filtration, exact rational convex implementation, ordinary CVP and complete affine decoding retain their already proved contracts. This chapter develops the certificate and natural-moment alternatives together, including their exact original terminals. It supplies neither arbitrary thin SDP feasibility nor a universal termination theorem for repeated original cuts. The algorithms developed here are analytical, not an implemented performance evaluation.
