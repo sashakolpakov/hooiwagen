@@ -5,6 +5,19 @@ promised-family algorithms and new equivalent oracle problems do not count as
 completion. This audit checks that boundary, tests proposed approaches and
 improves a concrete implementation without claiming a general solver.
 
+## Coherent equations and complete finite readout (10 December 2026)
+
+[Working Chapter 32](../../manuscript/advent-2026-working/COHERENT_EQUATION_ACQUISITION_AND_FINITE_ORIGINAL_WORD_READOUT.md)
+proves that canonical coefficient acquisition and a fully priced finite root
+or section reader can remain coherent in the same computation. Canonical
+basis encodings and complete candidate lists are copied and uncomputed;
+no coefficient measurement or extra root-hit probability is required.
+Compatible prefixes from different metrics can be accumulated by exact rank
+gain. The proof charges all circuit, output, failure and original-height
+costs, including the numerical inverse-progress factor. Its remaining
+hypotheses are a common minimum-containing protected set, a passing complete
+original reader, and sufficient progress mass in the acquired metric family.
+
 ## Hidden profile acquisition with growing metric distortion (10 December 2026)
 
 [The profile-acquisition corollary](NON_ENVELOPE_PROFILE_ACQUISITION_WITH_UNBOUNDED_WEIGHT_DISTORTION.md)
