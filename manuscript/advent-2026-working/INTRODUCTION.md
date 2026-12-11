@@ -26,6 +26,8 @@ The quantum part of this composition is the repeated ordinary unit/summand extra
 
 [Chapter 43](ORIGINAL_CARRY_CHAMBERS_AND_COMPATIBLE_POLYNOMIAL_METRICS.md) develops a cap-sensitive route: input-built singleton chambers at fixed native rank, compatible polynomial metrics, and complete recovery from a measured canonical prefix. Its scalar-packing extension also constructs the coefficient module and root terminal for arbitrary ordinary rational lattices. The original energy and all quantum/classical costs remain explicit; geometric isolation alone does not establish the required nonzero prefix, and the energy cap is supplied.
 
+[Chapter 44](ELLIPSE_METRICS_AND_EXACT_ENERGY_SEARCH.md) gives a sufficient ellipse determinant test for that cap route and an exact search over original energy grades. Its compatible field metric combines independently acquired local orientations without an exponential choice bank. Passing branches have complete original-word recovery; the argument does not assert that every input has a passing first-bearing branch.
+
 ## 1. Original words, actual values, and the coverage premise
 
 Let L have an actual basis b_1,...,b_N and positive rational Gram G. Its words are x=sum_i z_i b_i for z in Z^N, and q(x)=z^tGz. Exact SVP minimizes this ORIGINAL q over nonzero words. Taking the integer span of polynomial tags never changes the original word set: general elements of that span need not be individual tags.

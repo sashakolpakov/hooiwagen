@@ -5,6 +5,14 @@ promised-family algorithms and new equivalent oracle problems do not count as
 completion. This audit checks that boundary, tests proposed approaches and
 improves a concrete implementation without claiming a general solver.
 
+## Ellipse equations and exact original-energy search (11 December 2026)
+
+[Chapter 44](../../manuscript/advent-2026-working/ELLIPSE_METRICS_AND_EXACT_ENERGY_SEARCH.md) develops the [Chebyshev ellipse criterion](CHEBYSHEV_ELLIPSE_METRICS_ON_SOURCE_ACQUIRED_CAPS.md): one compatible coefficient metric, the exact global integer-valued module and a strict determinant inequality force an equation with complete original-word recovery. The unary q-ordering index is acquired exactly and is source-independent; it is not finite-shell information.
+
+The [monotone energy search](MONOTONE_ENERGY_SEARCH_FOR_CERTIFIED_ELLIPSE_CAPS.md) fixes support/radius grids before searching and finds the largest passing grade on the actual original grade lattice using polynomially many binary comparisons. The [scalar-packed adapter](SCALAR_PACKED_ELLIPSE_GATES_AND_MONOTONE_ORIGINAL_CAP_READOUT.md) applies the measured test to arbitrary ordinary rational sources without assuming their packed image is an ideal.
+
+The [local-orientation product construction](LOCAL_ELLIPSE_ORIENTATIONS_AND_PRODUCT_RADIUS_ORIGINAL_READOUT.md) acquires each local enclosure, then interpolates one field element with certified containment slack. Its conservative product-radius test stays monotone even when local orientations change. It charges all original bit heights and pays no exponential orientation menu. The quantified weighted regime and comparison with a specified common-radius factory do not assert a new high-minimum nonprincipal family or universal coverage. Singleton occupancy still does not supply a passing determinant.
+
 ## Original carry chambers and cap-sensitive polynomial metrics (11 December 2026)
 
 [Chapter 43](../../manuscript/advent-2026-working/ORIGINAL_CARRY_CHAMBERS_AND_COMPATIBLE_POLYNOMIAL_METRICS.md) develops the [unary singleton bank](BIASED_INTEGRAL_ISOLATION_AND_SINGLETON_FIRST_SHELL_CHAMBERS.md), then the [fixed-rank singleton extension](SINGLETON_CARRY_CHAMBERS_AT_EVERY_FIXED_NATIVE_RANK.md) by actual short dual rows and a rank-one integral matrix perturbation. One unrecognized chamber contains exactly one complete original first. The geometric-mean frame index and complete chamber bank are polynomial numerical at fixed rank.
