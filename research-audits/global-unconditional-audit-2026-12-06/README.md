@@ -5,6 +5,32 @@ promised-family algorithms and new equivalent oracle problems do not count as
 completion. This audit checks that boundary, tests proposed approaches and
 improves a concrete implementation without claiming a general solver.
 
+## Fourier acquisition of a nonzero minimum tag (11 December 2026)
+
+[Chapter 36](../../manuscript/advent-2026-working/FOURIER_CARRY_SAMPLING_AND_EQUATIONS_ON_AN_ORIGINAL_MINIMUM.md)
+proves an all-input forward operation after the explicitly charged cyclic
+compilation. Conditional Fourier samples produce a nonzero tag of a fixed
+unknown minimum inside an acquired proper field section with probability
+greater than one fifth. The proof pays the actual sampling law, nonzero
+probability, all false outcomes, precision and original bit height.
+
+The [forward proof](FOURIER_CARRY_SAMPLING_AND_A_PROPER_NATIVE_PREFIX.md)
+uses a fixed-rank canonical prefix. A separately stronger binary scale permits
+a [classical LLL section reader](CLASSICAL_SHORT_PREFIX_READER_FOR_FOURIER_SECTIONS.md).
+The [collective-primitivity refinement](FOURIER_CARRY_SAMPLING_WITH_JOINTLY_PRIMITIVE_COORDINATES.md)
+removes factoring from the compiler. With that stronger LLL scale, the
+forward operation has bounded polynomial quantum cost, with conditional
+Fourier sampling as its sole quantum operation.
+In unary rank the [paired-ideal reader](PAIRED_FOURIER_IDEALS_AND_MEASURED_ORIGINAL_DESCENT.md)
+returns an exact original subideal containing the minimum on the capture
+event, with its original metric and measured index. No probability bound for
+a **proper** first-retaining subideal has been proved. The
+[complete-basis linearization calculation](CAP_LINEARIZATION_AND_ORIGINAL_READOUT_OF_THE_FOURIER_CUTTER.md)
+shows why a further, separately stated height condition can make the unary
+section the whole original image. These scale conditions are not identified
+with one another. Formation of a nonzero equation is paid for this route;
+useful original-word progress remains a distinct requirement.
+
 ## Exact half-degree banks and coherent periodic transfers (11 December 2026)
 
 [The half-degree Frobenius bank](HALF_DEGREE_FROBENIUS_POWER_BANK_AND_ORIGINAL_WORD_READER.md)
