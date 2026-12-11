@@ -5,6 +5,12 @@ promised-family algorithms and new equivalent oracle problems do not count as
 completion. This audit checks that boundary, tests proposed approaches and
 improves a concrete implementation without claiming a general solver.
 
+## Bounded conjugate scalar menus (11 December 2026)
+
+The [bounded scalar-menu processor](BOUNDED_CONJUGATE_SCALAR_MENUS_AND_INPUT_AFFINE_MOVE_BANKS.md) fixes source-built conjugate rows and their actual value ideals, then acquires a metric by maximizing a rational Schur coverage objective within written finite-cap certificate budgets. Its strict baseline belongs to the class before the passing gate is imposed. A robust positive objective margin yields a union of complete unary lists and exact original closest-vector searches; no tuple matching or growing-native-rank quantum call is used.
+
+Exact scalar packing extends this bounded operation to ordinary rational affine inputs. With O(log²d) conjugate taps, every quantum list call remains unary and each original fiber has O(log²d) dimensions. A separate input-derived short primal/dual bank gives paid first-only mixed affine comparisons on unary marked inputs. Neither that bank nor singleton chamber occupancy proves that the required objective margin exists for every input.
+
 ## Finite-cap arithmetic chapter (11 December 2026)
 
 [Chapter 47](../../manuscript/advent-2026-working/FINITE_CAP_ARITHMETIC_CERTIFICATES_AND_ORIGINAL_WORD_RECOVERY.md) consolidates bounded lattice-valid mean certificates and complete original-word recovery. It proves the fixed-budget optimizer and energy search, keeps first-only affine-move exceptions, and separates physical certificate degree from native coefficient rank. Scalar affine-ball and conjugate-fiber terminals use the actual source modules and original metric. Its degree-four calibration improves on every continuous degree-one mean metric on the same cap; no universal first-bearing passing certificate is asserted.
