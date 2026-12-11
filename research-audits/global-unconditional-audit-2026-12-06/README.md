@@ -5,6 +5,12 @@ promised-family algorithms and new equivalent oracle problems do not count as
 completion. This audit checks that boundary, tests proposed approaches and
 improves a concrete implementation without claiming a general solver.
 
+## Compact canonical frames and joint equations (11 December 2026)
+
+[Chapter 42](../../manuscript/advent-2026-working/COMPACT_CANONICAL_FRAMES_AND_JOINT_FOURIER_EQUATIONS.md) constructs free frames across the complete canonical flag without paying its scale ratio. The [shifted-Gaussian proof](SHIFTED_GAUSSIANS_AND_LOW_SCALE_CANONICAL_FRAMES.md) gives geometric-mean index O_r(n sqrt(log n)/epsilon), with bounded verified trials and every original first retained in the exact original metric. The [quadratic-rounding proof](DETERMINISTIC_QUADRATIC_ROUNDING_AND_CANONICAL_ADAPTED_FRAMES.md) provides a simpler deterministic alternative after the charged short-vector preparation.
+
+The [sparse fractional-phase proof](SPARSE_FRACTIONAL_PHASES_AND_JOINT_FOURIER_RETENTION.md) and [joint-output proof](STACKED_SCALAR_FOURIER_OUTPUTS_AND_SHARED_WORD_NEUTRALITY.md) give the actual joint lattice, its balanced determinant gate and the scoped unary neutral-stack theorem. For fixed phase support and ranks, any fixed delta>0 permits a sufficient gate at O(n^(1+delta)); logarithmically many outputs give O(n log n) with the larger native-rank cost explicitly charged. A single-tap phase can be sampled classically. These are retained tag-section guarantees, with no asserted nonzero scalar tag or useful proper original projection.
+
 ## Single-output retention, calibrated filters and deterministic phase banks (11 December 2026)
 
 [Chapter 40](../../manuscript/advent-2026-working/CALIBRATED_FOURIER_SECTIONS_AND_ORIGINAL_RETENTION.md) proves tunable retention of a fixed original first from one actual Fourier output. A measured proper-output rate larger than the omission bound gives a priced coherent conditional filter. Its bounded chain preserves original coordinates and confidence budgets; an empty unit list supplies a cofactor lower bound only on its charged completeness event.
