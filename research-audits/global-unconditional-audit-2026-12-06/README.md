@@ -5,6 +5,21 @@ promised-family algorithms and new equivalent oracle problems do not count as
 completion. This audit checks that boundary, tests proposed approaches and
 improves a concrete implementation without claiming a general solver.
 
+## Complete Approx assembly and field-tower recursion (10 December 2026)
+
+[Working Chapter 28](../../manuscript/advent-2026-working/SHAPE_ERROR_POTENTIALS_AND_TWO_STAGE_CONTRACTION.md)
+proves the finite shape-contraction estimates.
+[Chapter 29](../../manuscript/advent-2026-working/TWO_STAGE_APPROXIMATION_AND_CANONICAL_POLYGON.md)
+implements both stages on actual integral forms, proves strict canonical-term
+recognition, and charges every restart and failed trial.
+[Chapter 30](../../manuscript/advent-2026-working/RANK_TWO_ORACLES_AND_FIELD_TOWER_INDUCTION.md)
+constructs the rank-two oracle through strictly smaller fields. The child-query
+height bound keeps the exponent of the original input length fixed. Together
+these chapters complete Approx with its quantum sampling implementation.
+Exact canonical Find/Verify is the next manuscript dependency; unrestricted
+original-minimum coverage remains a separate research task. Older progress
+entries below record the state before these three chapters.
+
 ## Common-field geometry and majority capture (10 December 2026)
 
 [One common field-valued approximate whitener](COMMON_FIELD_WHITENERS_AND_JOINT_PROJECTIVE_CELLS.md)
