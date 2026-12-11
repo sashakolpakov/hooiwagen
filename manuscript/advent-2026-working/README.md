@@ -35,6 +35,10 @@ Read the chapters in this order:
 
 18. [Reference-free completion from actual evaluations](SMALL_EVALUATION_EXCESS_AND_INTEGRAL_COMPLETION.md): complete positive-integral Gram acquisition and unit readout at measured small evaluation excess, with an elementary original-section alternative for quadratic and odd-row tags. The prescribed polynomial must still protect an original minimum.
 
+19. [Canonical filtration foundations and sampling](CANONICAL_FILTRATION_FOUNDATIONS_AND_SAMPLING.md): determinant geometry, vanishing equations, history-conditioned ordinary sampling and elementary classical interfaces. **The canonical Find/Approx algorithm is not yet developed.**
+
+20. [Actual flag lattices and integral certificates](ACTUAL_FLAG_LATTICES_AND_INTEGRAL_CERTIFICATES.md): saturated Weyl lattices, compact arithmetic, integral weak duality and the finite verifier. Two representation foundations are named explicitly; **small-form acquisition and the canonical algorithm remain unfinished.**
+
 The original unit-extraction construction uses the repeated ordinary unit/summand extraction subroutine, including its advice bootstrap and amplification. It is not a single gate/call or an unrestricted shortest-vector algorithm. Actual rational-tag acquisition, the two-form metric bank and projective original-word recovery are classical. Standard finite-gate compilation and exact integer linear algebra remain explicit foundations; Section 5 of the introduction gives the bank's rectangle-counting and witness algorithm without an integer-hull import. Chapter 11 additionally proves clean Gaussian preparation using classical counting and coherent rotations, with its stated rank, width and accuracy costs.
 
 The earlier chapters state obligations for their successors; Chapters 4--6 now discharge them. The [historical construction plan](CONSTRUCTION_MAP.md) preserves the original dependency report under a current-status preface. The [global audit](../../research-audits/global-unconditional-audit-2026-12-06/README.md) continues to state that unrestricted exact SVP remains open.

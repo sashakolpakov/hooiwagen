@@ -5,6 +5,30 @@ promised-family algorithms and new equivalent oracle problems do not count as
 completion. This audit checks that boundary, tests proposed approaches and
 improves a concrete implementation without claiming a general solver.
 
+## Forced blocks, cofactor division and Frobenius readout (10 December 2026)
+
+[Forced norm-two blocks](FORCED_ROOT_BLOCKS_AND_REFERENCE_FREE_INTEGRAL_GRAM_COMPLETION.md)
+give complete reference-free integral Gram acquisition at small tail budget.
+The [complete-identity rank test](COMPLETE_PURE_IDENTITIES_AND_FORCED_ROOT_BLOCK_SIZE.md)
+states its applicability limit, while the [short-frame dual reader](SHORT_ROOT_FRAMES_DUAL_ENUMERATION_AND_ORIGINAL_UNIT_FIBERS.md)
+removes the chart premise and prices complete original norm-two fibers.
+
+[Smooth-cofactor division](SMOOTH_COFACTOR_DIVISION_AND_ITERATED_GRADE_NINE_UNARY_DECODING.md)
+preserves the actual unary rank, Gram content and determinant scale while lowering
+the grade of retained words; its exact ideal-divisibility condition is explicit.
+[A third carry](THIRD_FROBENIUS_CARRY_AND_A_STRICT_PHASE_EXPONENT_GAIN.md)
+improves the fixed phase exponent. The [all-depth analysis](ALL_DEPTH_FROBENIUS_CARRY_CAPACITIES_AND_THE_CURRENT_SCHEME_CEILING.md)
+bounds only the declared ternary hierarchy; the [arbitrary-tap reader](ARBITRARY_FROBENIUS_TAPS_AND_JOINT_MONOMIAL_ADDRESS_READOUT.md)
+prices the acquired joint-address rank and every inverse fiber.
+
+[Working Chapter 19](../../manuscript/advent-2026-working/CANONICAL_FILTRATION_FOUNDATIONS_AND_SAMPLING.md)
+proves determinant geometry, the ordinary-sampler adapter and elementary
+Fourier/terminal interfaces. The canonical Find/Approx construction is unfinished.
+
+The reviewed [grade-nine](THE_COMPLETE_BALL_THROUGH_GRADE_NINE_ON_INTEGRAL_UNARY_LATTICES.md) and [skipped-step grade-ten](A_SKIPPED_FROBENIUS_STEP_AND_THE_COMPLETE_UNARY_BALL_THROUGH_TEN.md) research proofs are mirrored with exact provenance. The skipped allocation is outside the preceding greedy ceiling. Their use of the primary canonical algorithm is distinct from completion of its manuscript exposition.
+
+[Working Chapter 20](../../manuscript/advent-2026-working/ACTUAL_FLAG_LATTICES_AND_INTEGRAL_CERTIFICATES.md) proves actual flag-lattice acquisition and integral certificate verification; production of the small forms remains unfinished.
+
 ## Acquired mixed tensor metrics and reference-free completion (10 December 2026)
 
 [Rank-eight tensor metrics](RANK_EIGHT_SMALL_DETERMINANT_TENSOR_METRICS_WITHOUT_ROOT_SEARCH.md)
