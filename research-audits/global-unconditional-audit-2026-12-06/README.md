@@ -9,6 +9,8 @@ improves a concrete implementation without claiming a general solver.
 
 The [bounded scalar-menu processor](BOUNDED_CONJUGATE_SCALAR_MENUS_AND_INPUT_AFFINE_MOVE_BANKS.md) fixes source-built conjugate rows and their actual value ideals, then acquires a metric by maximizing a rational Schur coverage objective within written finite-cap certificate budgets. Its strict baseline belongs to the class before the passing gate is imposed. A robust positive objective margin yields a union of complete unary lists and exact original closest-vector searches; no tuple matching or growing-native-rank quantum call is used.
 
+Section 10 also optimizes each entire positive scalar weight and its center. Its ideal-norm constraints have exact rational separating cuts, preserving the bounded optimization and original-word recovery guarantees.
+
 Exact scalar packing extends this bounded operation to ordinary rational affine inputs. With O(log²d) conjugate taps, every quantum list call remains unary and each original fiber has O(log²d) dimensions. A separate input-derived short primal/dual bank gives paid first-only mixed affine comparisons on unary marked inputs. Neither that bank nor singleton chamber occupancy proves that the required objective margin exists for every input.
 
 ## Finite-cap arithmetic chapter (11 December 2026)

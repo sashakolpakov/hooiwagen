@@ -195,3 +195,79 @@ Before the positive-grade bisection, compute the unique real minimizer of the or
 For h=O(log^2(2d)) within its allowed field order, every quantum list call remains unary and every original CVP has dimension O(log²d). The same expanded-dimension, cut-count, budget-height and accuracy conditions give strict quasipolynomial cost in d with a fixed original-height exponent. This charges all false labels and all candidate menus. It is a bounded optimizer for supplied or source-built valid cuts and row banks, with the same robust objective-margin premise. No universal passing cap or finite-shell lattice oracle is obtained by packing.
 
 Section7's particular uniform primal/dual short-frame bound remains a unary-marked assertion. It is not silently extended to arbitrary ordinary lattices by this adapter. The [public general affine-move portfolio](../dyadic-single-row/LOW_RANK_AFFINE_MOVES_AND_NECESSARY_INEQUALITIES_ON_FIRST_WORDS.md) can still be used on arbitrary originals with its own measured operator norms, correction ranks and fully paid bank size.
+
+## 10. Acquiring the entire scalar shapes by rational convex cuts
+
+The base weights in Sections1--6 can be made variables without changing the actual row ideals or original fiber reader. Keep the source-built row matrix L fixed. Write N for the coefficient-field degree and d for the original physical dimension, so N=n in the unary setting and N is the field degree of Section9 in the ordinary adapter. The actual nonzero ideals J_i and all affine offsets are acquired exactly as before. This extension needs no additional nonlinear tag or inverse.
+
+Work in the row coordinates f=L T_h, including the actual attained offset in the affine case. The coefficient matrix in these coordinates is
+
+    Qhat=[[A,b*],[b,diag(d_1,...,d_h)]],
+    d_i in K^+ totally positive.                       (21)
+
+All d_i are now variables, rather than scalar multiples of fixed shapes. The original feature matrix is Qval=diag(1,L)* Qhat diag(1,L), so its physical mean evaluation is unchanged by this exact basis conversion. The budgets below are written in the row coordinates. Bounds in the previous coordinates convert using explicit squared operator-norm bounds for diag(1,L) and its inverse; their logarithmic heights are polynomial in the written L. No uncharged coordinate change or unchanged-budget assertion is used.
+
+Require Qhat-diag(S,0)>=0. Then completing squares gives
+
+    s=A-sum_i |b_i|^2/d_i >=S,   c_i=-b_i/d_i,
+    Psi_Q=av(s)+sum_i q_(d_i)(f_i-c_i).                (22)
+
+Put j_i=(N J_i)^(2/N), and introduce nonnegative rational variables rho_i with
+
+    rho_i<=g_i(d_i):=j_i GM(d_i),
+    Phi_new=av(S)+2 sum_i rho_i.                       (23)
+
+When Psi_Q<=1 and Phi_new>=1 on a retained word, at least one scalar value satisfies q_(d_i)(f_i-c_i)<=2rho_i<=2g_i(d_i). The same union of unary2g lists and original fiber CVPs therefore applies. For the affine adapter, subtract the actual row anchor from the list center and add it back to each label, exactly as in Section9. The direction block remains diagonal in the FIXED rows L; no inverse or favorable ideal is presumed for a new metric-dependent row.
+
+The hypographs in (23) are convex. The function g_i is a positive multiple of the geometric mean of the positive embeddings, hence concave and homogeneous. Its Nth power is the exact rational
+
+    g_i(d_i)^N=(N J_i)^2 N_(K/Q)(d_i).                (24)
+
+Here is a complete rational separation oracle, including points arbitrarily close to the boundary. At a rational field point d0>0 and a rational rho0>=0, compare rho0^N with the right side of (24). If the inequality holds, accept this constraint. Otherwise let
+
+    R0=(N J_i)^2 N(d0),  Delta=rho0^N-R0>0,
+    eta0=Delta/[N max(1,rho0)^(N-1)],
+    u=rho0-eta0/2.                                    (25)
+
+Writing g0=g_i(d0), the difference-of-powers identity gives
+
+    Delta=(rho0-g0) sum_(j=0)^(N-1) rho0^(N-1-j) g0^j
+             <=N max(1,rho0)^(N-1)(rho0-g0).
+
+Thus g0<u<rho0. Arithmetic-geometric mean gives the global tangent inequality g_i(d)<=g0 av(d/d0) on the positive cone. Consequently
+
+    rho_i<=u av(d_i/d0)                               (26)
+
+is a valid rational halfspace for the entire hypograph and separates the proposed point. Every coefficient is computed by field inversion and trace. Rational numerator and denominator lengths in (24)--(26) are polynomial in N, the actual ideal height and the current rational-point height. Equality in (24) is accepted. No root approximation, algebraic compositum or small-violation promise is needed inside this cutting loop. A nonpositive proposed d0 is first separated by the rational PSD floor test below.
+
+For the bounded class use the SAME fixed predicates, retained target subset, original energy, incumbent Umax and compensated identity (9), with Psi_Q evaluated through (21). Keep the physical SOS order r and W=binom(d+r,r). Let Qhat_D and S_D denote the ordinary rational compatible matrices. Add explicit rational floors and budgets
+
+    epsilon I<=Qhat_D<=M I,  epsilon I<=S_D<=M I,
+    Qhat_D-diag(S_D,0)>=epsilon I,
+    0<=nu,mu_j<=M,   -M I<=Z<=M I,
+    0<=rho_i<=M j_i^+,  rho_i<=g_i(d_i),               (27)
+
+where coarse positive rational bounds j_i^-<=j_i<=j_i^+<=2j_i^- are acquired once from j_i^N=(N J_i)^2. The resulting d_i have every embedding in [epsilon,M]. The upper bounds and floors describe this measured certificate class. Comparators outside them are not included in its completeness statement. The only energy-dependent condition remains the lower PSD condition (10) on Z_U; there is still no upper budget on Z_U.
+
+A strict point is obtained before imposing Phi_new>=1. Use the positive radial Gram C and lower bound c0 from Section4. Let H_F be a rational coefficient Gram for the mean evaluation of the identity matrix on (1,f), with a rational bound B_F>=||H_F||. Let H_j and B_j represent the fixed predicates as in Section4. Set
+
+    nu0=1/[4(1+Umax)^r],  t=nu0 c0/[8(1+B_F)],
+    Qhat0=t I, S0=t/2, d_i0=t, rho_i0=t j_i^-/4,
+    mu_j0=nu0 c0/[16m(1+B_j)]                         (28)
+
+when there are m>0 predicates, omitting that line when m=0. The coefficient identity gives
+
+    Z0=(3/4)e0e0^t+nu0 C-t H_F-sum_j mu_j0 H_j
+        >=(13/16)nu0 c0 I+(3/4)e0e0^t.               (29)
+
+Choose epsilon=t/16 and any written M>=M0, where M0 exceeds twice one plus rational upper bounds for these baseline matrix norms and scalar multiplier values, and t. Then every inequality in (27) has strict slack at this point; rho_i0<g_i(t)=t j_i. This statement does not assume that the passing objective has a feasible point.
+
+There is an explicit rational equality-coordinate inner ball uniform in U. Use the matrix and scalar margins in (27)--(29), the fixed operator bounds for the equality-coordinate map, and the maximal compensation (1+Umax)^r for (10). Additionally keep every embedding perturbation of each d_i below t/2 and each rho_i perturbation below t j_i^-/8. These inequalities give g_i(d_i)>=t j_i/2 while rho_i<=3t j_i^-/8, leaving a strict hypograph margin. The minimum of these finitely many rational radius bounds is positive and has polynomial logarithmic inverse in the expanded dimensions and written heights.
+
+The objective is rational linear and lies in [0,Pmax], with Pmax=M+2M sum_i j_i^+. All separation is rational: use (26) for the new cones and the existing linear/LDL witnesses for the other constraints. For tolerance delta, mix a real maximizer with the baseline with weight eta=delta/[64(1+Pmax)]. Convexity supplies a ball of radius eta times the preceding radius around the mixture, whose center loses at most delta/64 in objective. Shrink this ball by a rational norm bound for the objective coefficient vector, as in (16), so the entire smaller ball remains within delta/32 of the optimum. Its logarithmic inverse is polynomial in the input bounds and log(1/delta).
+
+The bounded rounded ellipsoid and objective bisection of Section5 therefore apply verbatim with this new oracle. Every YES is an exact rational feasible point, and a timed NO excludes an objective exceeding its tested level by the specified additive margin. A final rational mixture with the baseline preserves all cones and floors at a charged loss. The result is a verified point with Phi_new>=Phi_new* -delta, in polynomial time in N,h,W, cut count, written coefficient/ideal heights, log M, log(1/epsilon) and log(1/delta). This is not an exact decision procedure for an arbitrary thin feasible set. Root isolation is used only for the initial coarse rational j_i bounds; it has polynomial bit cost.
+
+Because the new cones, floors, budgets and equalities are independent of U, Phi_new*(U) is nonincreasing. The grade search of Sections6 and9 remains valid: a robust margin Phi_new*(mu)>1+delta at a retained first forces every query at or below that grade to return an actual passing menu. The final stored passing grade is at least mu. The original-zero and affine-CVP exceptions, actual scalar offsets, complete minimum ties and confidence budgets are exactly those already proved above. A positive-dimensional scalar fiber is minimized in the original objective; this does not enumerate all its higher-grade words.
+
+Thus the public conjugate-menu operation now acquires whole scalar shapes and centers within the written bounded class, rather than only multipliers of preset shapes. It uses the same h unary quantum calls and the same original fibers of dimension at most2(h-1). In particular h=O(log^2(2d)), the priced SOS order and portfolio sizes retain the earlier strict quasipolynomial regime with a fixed original-height exponent. There is no new high-native-rank quantum call or tuple matching. The actual first-only move bank supplies valid predicates as before; it does not by itself prove a positive optimum margin. For one channel this reformulation can coincide with a balanced determinant criterion and does not assert greater geometric coverage merely from being convex.
