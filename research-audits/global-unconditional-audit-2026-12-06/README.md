@@ -5,6 +5,22 @@ promised-family algorithms and new equivalent oracle problems do not count as
 completion. This audit checks that boundary, tests proposed approaches and
 improves a concrete implementation without claiming a general solver.
 
+## Common-field geometry and majority capture (10 December 2026)
+
+[One common field-valued approximate whitener](COMMON_FIELD_WHITENERS_AND_JOINT_PROJECTIVE_CELLS.md)
+is acquired from every fixed-rank Hermitian input. It permits exact joint
+projector-cell processing over one real coefficient field, including arbitrary
+input heights and all failed parameter trials. Logarithmically many real
+parameters and polynomial expanded degrees give strict quasipolynomial cost.
+
+[Strict-majority capture](STRICT_MAJORITY_PROJECTIVE_CAPTURE.md) weakens the
+geometric premise: proximity at any fixed fraction greater than one half of
+the complex places suffices, with arbitrary errors elsewhere. Product energies
+retain the original minimum while determinant separation forces one global
+line. The algorithm never searches for the favorable subset. These results
+price supplied families; acquiring a minimum-covering family from every input
+remains the research task.
+
 ## Compact Hopf centers and exact equation readout (10 December 2026)
 
 [Compact weighted projective centers](COMPACT_HOPF_CENTERS_AND_ORIGINAL_SHORTEST_WORDS.md)
