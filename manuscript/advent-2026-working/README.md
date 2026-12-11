@@ -37,8 +37,16 @@ Read the chapters in this order:
 
 19. [Canonical filtration foundations and sampling](CANONICAL_FILTRATION_FOUNDATIONS_AND_SAMPLING.md): determinant geometry, vanishing equations, history-conditioned ordinary sampling and elementary classical interfaces. **The canonical Find/Approx algorithm is not yet developed.**
 
-20. [Actual flag lattices and integral certificates](ACTUAL_FLAG_LATTICES_AND_INTEGRAL_CERTIFICATES.md): saturated Weyl lattices, compact arithmetic, integral weak duality and the finite verifier. Two representation foundations are named explicitly; **small-form acquisition and the canonical algorithm remain unfinished.**
+20. [Actual flag lattices and integral certificates](ACTUAL_FLAG_LATTICES_AND_INTEGRAL_CERTIFICATES.md): saturated Weyl lattices, compact arithmetic, integral weak duality and the finite verifier. Two representation foundations are named explicitly. This chapter supplies the verifier; Chapters 21–24 develop the subsequent form constructions.
+
+21. [Integral Pieri maps and equations for flag powers](INTEGRAL_PIERI_MAPS_AND_FLAG_POWER_EQUATIONS.md): actual integral comparison maps, weak Weyl filtrations, exact norm control, compact component matrices and quadratic flag-power recognition.
+
+22. [Quantitative flag-tensor norms](QUANTITATIVE_FLAG_TENSOR_NORMS.md): tensor rank and nuclear-norm estimates, finite orbit bounds, weighted component estimates and their exact arithmetic cost.
+
+23. [Gaussian rounding and integral forms](GAUSSIAN_ROUNDING_AND_INTEGRAL_FORMS.md): positive integral forms from written component majorants, exact acceptance, expected sampling cost and a simultaneous height bound for adaptive rounding.
+
+24. [Rank-one bootstrap and shape square roots](RANK_ONE_BOOTSTRAP_AND_SHAPE_SQUARE_ROOTS.md): rank-one integral forms at determinant scale and a general square-root operation using supplied shape majorants. **The improvement iteration and complete Find/Approx construction remain unfinished.**
 
 The original unit-extraction construction uses the repeated ordinary unit/summand extraction subroutine, including its advice bootstrap and amplification. It is not a single gate/call or an unrestricted shortest-vector algorithm. Actual rational-tag acquisition, the two-form metric bank and projective original-word recovery are classical. Standard finite-gate compilation and exact integer linear algebra remain explicit foundations; Section 5 of the introduction gives the bank's rectangle-counting and witness algorithm without an integer-hull import. Chapter 11 additionally proves clean Gaussian preparation using classical counting and coherent rotations, with its stated rank, width and accuracy costs.
 
-The earlier chapters state obligations for their successors; Chapters 4--6 now discharge them. The [historical construction plan](CONSTRUCTION_MAP.md) preserves the original dependency report under a current-status preface. The [global audit](../../research-audits/global-unconditional-audit-2026-12-06/README.md) continues to state that unrestricted exact SVP remains open.
+The earlier chapters state obligations for their successors. Chapters 4--6 discharge the ordinary quantum obligations, and Chapters 21–24 discharge the stated intermediate canonical-construction obligations. The improvement iteration and complete Find/Approx construction remain unfinished. The [historical construction plan](CONSTRUCTION_MAP.md) preserves the original dependency report under a current-status preface. The [global audit](../../research-audits/global-unconditional-audit-2026-12-06/README.md) continues to state that unrestricted exact SVP remains open.

@@ -5,6 +5,31 @@ promised-family algorithms and new equivalent oracle problems do not count as
 completion. This audit checks that boundary, tests proposed approaches and
 improves a concrete implementation without claiming a general solver.
 
+## Canonical tensor maps, integral rounding and finite equation readout (10 December 2026)
+
+[Working Chapter 21](../../manuscript/advent-2026-working/INTEGRAL_PIERI_MAPS_AND_FLAG_POWER_EQUATIONS.md)
+proves integral Pieri maps, weak Weyl filtrations and flag-power equations.
+[Chapter 22](../../manuscript/advent-2026-working/QUANTITATIVE_FLAG_TENSOR_NORMS.md)
+supplies quantitative tensor and finite-orbit bounds.
+[Chapter 23](../../manuscript/advent-2026-working/GAUSSIAN_ROUNDING_AND_INTEGRAL_FORMS.md)
+constructs positive integral forms from written component majorants, with exact
+acceptance, expected sampling cost and simultaneous original-height control.
+[Chapter 24](../../manuscript/advent-2026-working/RANK_ONE_BOOTSTRAP_AND_SHAPE_SQUARE_ROOTS.md)
+constructs rank-one forms at determinant scale and transports supplied shape
+majorants through a general square-root operation. The improvement iteration
+and complete canonical Find/Approx construction remain unfinished.
+
+[Complete low-slope prefixes](COMPLETE_CANONICAL_PREFIXES_AND_FINITE_POLYNOMIAL_READOUT.md)
+give simultaneous vanishing equations; a measured codimension condition yields
+univariate equations and an explicit finite quotient, including multiplicities.
+[The tensor-patch composition](TENSOR_PATCHES_AND_FINITE_ZARISKI_READOUT.md)
+obtains the required small section from product-width bounds on actual,
+denominator-scaled values. It charges the auxiliary native rank, recognized
+failures, all patch trials and original-word fibers. These research interfaces
+use the pinned primary canonical algorithm while its manuscript exposition
+remains incomplete. Neither supplies a uniformly passing, minimum-bearing bank
+or unrestricted exact SVP.
+
 ## Forced blocks, cofactor division and Frobenius readout (10 December 2026)
 
 [Forced norm-two blocks](FORCED_ROOT_BLOCKS_AND_REFERENCE_FREE_INTEGRAL_GRAM_COMPLETION.md)
