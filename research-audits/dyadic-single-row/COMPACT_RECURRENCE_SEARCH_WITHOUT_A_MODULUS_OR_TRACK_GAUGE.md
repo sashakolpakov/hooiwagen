@@ -1,0 +1,23 @@
+# Compact recurrence search without a modulus or a track gauge
+
+Let \(L\) be any written rational lattice in \(r\) tracks of \(n\) rational coordinates, \(r\) fixed, \(n\) dyadic, with a positive rational squared norm on its span. No stability of \(L\) or its metric under rotation is required. Suppose that for some original first word, after an unknown invertible constant mixing of its \(r\) tracks, each nonzero track can be rescaled to a centered integer sequence
+\[
+             |z_i|\le q_j/2,\qquad z_i\equiv a_j b_j^i\bmod q_j,
+             \qquad b_j\in(\mathbb Z/q_j)^\times,\quad b_j^n=-1\bmod q_j .
+\]
+Use an unknown odd signed stride, with the same stride on all the mixed tracks for the main bound. Each modulus may be different and is at most \(A^n\) for a fixed known bound \(A>1\). All moduli, track scalings, amplitudes, ratios and the mixing matrix can be hidden. Assume that these tracks admit unknown rational scalar recurrence filters of degrees at most \(D<n\), with at most \(k\) failed output starts summed across them. Then one can find an original first in
+\[
+        \exp\!\big(O_{A,r}(D^2+D(k+1)+(k+1)\log(2n))\big)
+                           \operatorname{poly}(\beta).
+\]
+The cost is for one unrestricted shortest word when the stated first exists. There is no need to recognize the hidden description or certify that every optimum has it.
+
+Use the [compact cyclic track theorem](LOGARITHMIC_ORDER_REDUCIBLE_FILTERS_ON_COMPACT_CYCLIC_TRACKS.md), frozen at SHA-256 `3aa49b90ef50b87fc6e93a63c388a470ebce46f066feccbc993292b389e67ad3`. If \(n\le8(D+1)(k+1)\), ordinary exact SVP on the actual input has dimension at most \(rn\) and costs \(2^{O_r(n)}\operatorname{poly}(\beta)\). In the remaining case use \(\lceil A\rceil^n\) in the upper bound for the coefficients of the first polynomial \(G\), and keep all trials without any modular test. In the proof on the protected word, \(a_jG(b_j)=0\bmod q_j\) still makes the residual track integral after dividing by its own \(q_j\). Every coefficient bound of the second filter uses only the preceding upper bound and \(D\). Thus the input-only portfolio contains filters \(P_j\) of degree at most \(D\) with \(P_j(E)z_j\) supported on \(B_j+[0,4D]\), where \(\sum_j|B_j|\le k\). A zero track uses \(P_j=1\). The unknown scalings are harmless in the same homogeneous vanishings.
+
+Write \(x_i\in\mathbb R^r\) for the physical column at site \(i\), \(y_i=Cx_i\) for the mixed one. Each scalar shift commutes with \(C\). Try the per-track filter lists and apply their product \(P=\prod_j P_j\) on every **original** track. On the correct trial \(P(E)y_j\) is supported in \(B_j+[-(r-1)D,4D]\): applying a polynomial in the forward shift translates an output support backwards by at most its degree. Thus \(P(E)x=C^{-1}P(E)y\) is supported at the same union of physical sites. This reasoning uses only invertibility over the reals; the algorithm never operates with \(C\). The whole product acts invertibly over \(\mathbb Q\) on a signed cycle, since each nonzero factor has degree \(<n\) and \(T^n+1\) is irreducible. The degree of the product itself need not be \(<n\).
+
+Try all trial strides and all center sets \(B=\bigcup_j B_j\) of size at most \(k\). On each of the actual tracks impose exact vanishing outside \(B+[-(r-1)D,4D]\). The total rational kernel dimension is at most \(r((r+3)D+1)k\). Integer normal forms intersect these equations with the original lattice, where exact low-dimensional SVP uses its given squared norm. Taking the best feasible output proves the bound. The construction also applies with no mixing and different strides per track, by imposing the separate conditions in the compact theorem directly on the original tracks.
+
+If hidden mixed tracks use different odd strides \(E_j\), all their signed cyclic shifts still commute. Use the shared operator \(\prod_j P_j(E_j)\) on physical tracks, and now keep each center's track label when enumerating. Each original interval \(B_j+[0,4D]\) in its own stride acquires at most \((D+1)^{r-1}\) translates from the other factors' monomials. The terminal dimension becomes at most \(r(4D+1)k(D+1)^{r-1}\), with the corresponding exact SVP cost. This is a separate measured bound.
+
+In particular a huge written modulus \(q\) in a cyclic model can have a protected track with small effective order \(q/\gcd(q,a)\). Dividing that centered track and its modulus by \(\gcd(q,a)\) gives the compact progression above, without changing any rational recurrence. The portfolio does not enumerate divisors of \(q\). The distinction is between a promised description of an actual first and the data used by the optimizer: no recovery of the class label, effective modulus or track gauge enters this search.

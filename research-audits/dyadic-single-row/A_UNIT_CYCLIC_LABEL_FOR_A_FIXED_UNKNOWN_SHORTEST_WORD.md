@@ -1,0 +1,50 @@
+# A unit cyclic label for a fixed unknown shortest word
+
+Fix an original shortest word \(x\) before drawing a random flat frame. With probability bounded below by an absolute positive constant at sufficiently large dyadic degree, the [unary pencil](A_COMPACT_CYCLIC_COFACTOR_FROM_A_FLAT_RANDOM_PENCIL.md) both passes its odd cyclic Smith test and represents \(x\) by a unit label. At fixed native rank the [matrix pencil](NEARLY_ISOMETRIC_CYCLIC_CUBE_FRAMES_AT_FIXED_NATIVE_RANK.md) has the same additional property, with its original near-isometry and tests for unit track amplitudes. A unit label means that the class of \(x\) generates the entire additive quotient, including all its prime powers. The assertion concerns each fixed first individually. The construction needs no coordinates or residues of that first.
+
+## Unary cofactor bound
+
+Use the unary notation \(I,\alpha,g,F,A=(F)I^{-1},Q=N A\), with \(\mu\le ng\) by Minkowski. The integral ideal \(C=(x)I^{-1}\) satisfies \(NC\le(\mu/g)^{n/2}\le n^{n/2}\) by AM–GM over the normalized physical embeddings of \(x\). On a successful pencil the only prime ideals in \(A\) have degree one at odd split primes \(p\ge2n+1\). There is at most one such site per \(p\). In \(I/F R\), the image of \(x\) generates the local additive cyclic group at \(P^e\mid A\) precisely when \(x\notin PI\). Indeed the group is a free rank-one module over \(R_P/P^e\simeq\mathbb Z/p^e\), with \(x\) a generator exactly when its reduction is nonzero. Thus the unit-label failure on accepted frames is equivalent to \(A+C\ne R\).
+
+At most \(n\log n/(2\log(2n+1))\) distinct split sites divide \(C\). At each, conditioned on \(v,t\), some coefficient of the true basis box for \(u\) acts nontrivially in \(I/PI\); the chance that \(F=u+tv\) vanishes is at most \(1/p+1/L\), for the box size \(L=n^{16}\). Summing gives at most \(1/4+o(1)\). The unary sieve gives probability at least \(1-1/2-\pi^2/48-o(1)\) of an accepted frame. Unconditionally subtracting the preceding site bound leaves at least \(1/4-\pi^2/48-o(1)>0.04-o(1)\) for the joint event. This bound is uniform in the chosen first and does not assume independence from acceptance.
+
+## Fixed native rank
+
+Write \(M\) for the primitive prefix containing all firsts in the matrix-pencil theorem, \(d\le r\) for its native rank, \(N_0=rn\), and \(a_0\) for the least length slope of the original lattice. Use its independent random columns \(U,V_1,W_j\) and its sampled rational integer \(t\), with \(\mathcal F=U+tV_1\). A successful presentation has cyclic group \(M/\mathcal F R^d\). At its unique supporting degree-one site over \(p\), the label of \(x\) is a multiple of \(p\) precisely when \(x\bmod PM\) lies in the column span of \(\mathcal F\bmod P\). This is reduction modulo \(p\) of the actual cyclic primary quotient, and applies to every exponent.
+
+Set \(N_x=M\cap Kx\). It is saturated, so \(N_x/PN_x\to M/PM\) is injective at every site by local freeness of \(M/N_x\). In particular \(x\in PM\) only if \(P\) divides the relative ideal of \(Rx\) inside the rank-one module \(N_x\). Its norm is the ordinary index \([N_x:Rx]\). The first canonical slope of the original lattice is at most the ordinary normalized determinant of \(N_x\). Hadamard on the \(n\) rotations of \(x\), and Minkowski on the original first canonical term, give
+\[
+ [N_x:Rx]\le(\|x\|/a_0)^n\le(\sqrt{N_0})^n .
+\]
+Thus at most \(n\log(rn)/(2\log(2n+1))\) odd degree-one sites have \(x=0\bmod PM\). This rank-one bound counts only those sites where the original point itself vanishes.
+
+For the small-prime accounting expose the parities of all box coefficients and \(t\). The dyadic invertibility event depends only on these parities and has probability greater than \(0.28-o(1)\). Given any such pattern, the coefficients remain independent uniform in their own parity intervals; the corresponding step two is invertible modulo every odd \(p\). In particular the original small-odd-prime sieve, conditional on any pattern, still loses at most \(\pi^2/48+o_r(1)\). The one-prime total variation error is at most \(O_r(N_0p/H)\) for box length \(H=N_0^{16}\), as in the frame proof, and is applied once to the union of bad events at each prime.
+
+At a split site where \(x=0\bmod PM\), the extra failure costs at most \(1/(p-1)\) in the uniform local matrix model. Summing over the preceding count of sites costs at most \(1/4+o_r(1)\). At a split site where \(x\ne0\bmod PM\), singularity together with \(x\) in the image requires all \(d\) independent columns to lie in one hyperplane containing \(x\). The uniform probability is at most
+\[
+             \frac{p^{d-1}-1}{p-1}\,p^{-d}\le\frac1{p(p-1)}
+\]
+(zero when \(d=1\)). Summing this over \(n\) sites and \(p=2nj+1\) costs \(O(1/n)\). At nonsplit sites the original sieve already excludes every singularity. Hence after a good dyadic pattern the total small-prime loss is at most \(\pi^2/48+1/4+o_r(1)\).
+
+There is an extra large-prime test in the proof. Take any written native chart \(M\subset K^d\), let \(J=\bigwedge_R^d M\) in its determinant coordinate, and use the native polynomials
+\[
+ D(Z)=\det_K(U+ZV_1),\qquad
+ E_x(Z)=\det_K((U+ZV_1)_{\text{first column replaced by }x}) .
+\]
+All coefficients belong to \(J\). A supporting site \(P\) at which \(x\) lies in the image makes both values at \(t\) vanish in \(J/PJ\): at that site the columns span a proper subspace containing the replacement column. Use the homogeneous Sylvester resultant with degree bounds \(d,d-1\). If it is nonzero, every such \(P\) divides the integral ideal
+\[
+              (\operatorname{Res}(D,E_x))\,J^{-(2d-1)}.
+\]
+This follows by dividing both polynomials by a local generator of \(J\) and then reducing modulo \(P\). It includes \(d=1\), when the resultant is the constant replacement column.
+
+Nonvanishing is provable for the fixed \(x\). Given any invertible \(U\), put \(w=U^{-1}x\ne0\). There exists \(S\in\operatorname{GL}_d(K)\) with every entry of its first row nonzero and every entry of \(S^{-1}w\) nonzero: each is a nonempty Zariski open condition and the field is infinite. For \(V_1=US\operatorname{diag}(1,\ldots,d)S^{-1}\), the roots of \(D\) are the distinct \(-1/i\). At the \(i\)-th root the value \(E_x\) is a nonzero scalar times \(S_{1i}(S^{-1}w)_i\), by the adjugate identity. Thus the resultant, a polynomial of bounded degree depending only on \(r\) in the ordinary sampling coordinates for \(V_1\), is not identically zero. The example over \(K\) lies in the rational span of the actual sampling basis. Independent interval choices have zero probability \(O_r(1/H)\) for this nonzero polynomial, including after any fixed parity pattern.
+
+The displayed ideal has logarithmic norm \(O_r(n\log n)\) (constants can also depend on the fixed approximation exponent of the frame). To see the normalization, let \(H_\sigma\) be the input Hermitian matrix at a site and \(s=\operatorname{covol}(M)^{1/(nd)}\). Physical native columns of \(U,V_1,x\) have normalized site lengths \(\|H_\sigma^{1/2}\sigma y\|/s\le n^{O_r(1)}\), by the ordinary length bounds and the factor \(\sqrt n\) for one embedding. Multiplying every determinant coefficient by \(c_\sigma=(\det H_\sigma)^{1/2}/s^d\) therefore gives polynomial site size. The determinant-covolume identity in the orthonormal dyadic power basis gives \(\prod_\sigma c_\sigma=(N J)^{-1}\). Sylvester expansion and homogeneity of degree \(2d-1\) now bound the relative ideal norm as asserted. In particular only \(O_r(n)\) prime ideals over \(p>K_0=N_0^5\) can divide it.
+
+Intersect with the original frame's large-prime conditions on \(U,V_1,W_j\), which also cost \(o_r(1)\) given a fixed parity pattern: the polynomial zero bounds and single-coefficient residue bounds for odd \(p\) change by at most a factor two. For each candidate \(p>K_0\), its ordinary determinant polynomial for \(\mathcal F\) is nonzero modulo \(p\) and has degree at most \(nd\). Thus a random \(t\), even with its parity fixed, supplies a singularity at that prime with probability at most \(nd(1/p+2/T_0)\), where \(T_0=N_0^8\). The extra large-prime loss is \(o_r(1)\). These estimates condition on the sampled matrices where required, and never condition their distribution on small-prime success.
+
+Combining the bounds gives a fixed positive probability of an accepted frame with unit label for the chosen shortest word (asymptotically at least \(0.28(3/4-\pi^2/48)-o_r(1)\)). At bounded degree exact original SVP is already available; if the presentation guarantee is desired there too, include all primes up to the above bound on \([N_x:Rx]\) in the finite CRT cutoff of the frame proof. Beyond that cutoff \(x\bmod PM\) never vanishes, and the added small-prime loss is summable as \(O_{n,r}(p^{-2})\). Neither modification uses \(x\) as input. For the unary construction the same fixed-degree argument uses \(n^{n/2}\).
+
+The returned label of \(x\) itself need not be known. Rejection sampling only on the verifiable frame tests preserves a positive lower bound on its chance of being a unit. Independent accepted frames amplify this coverage without a simultaneous claim about all firsts. An optimizer for the unit labels in each frame would then suffice by taking the least verified original answer. The formation bound alone does not perform that optimization.
+
+There is also simultaneous coverage by a **portfolio**. In ordinary dimension \(N_0\) there are at most \(3^{N_0}\) first words: the open balls of radius half the first length around them are disjoint and lie in the ball about zero of radius three halves that length. If \(\gamma>0\) is the uniform conditional coverage bound on one accepted frame, use \(\lceil(N_0\log 3+\log(1/\eta))/\gamma\rceil\) independent accepted frames after successful preprocessing. The union bound shows that, with probability at least \(1-\eta\), every original first has a unit label in at least one acquired frame. Each first may use a different frame. This adds polynomially many frame constructions at fixed \(\eta\) and does not call a label optimizer.
