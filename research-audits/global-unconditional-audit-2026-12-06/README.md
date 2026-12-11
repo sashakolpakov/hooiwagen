@@ -5,6 +5,12 @@ promised-family algorithms and new equivalent oracle problems do not count as
 completion. This audit checks that boundary, tests proposed approaches and
 improves a concrete implementation without claiming a general solver.
 
+## Higher-degree joint trace certificates (11 December 2026)
+
+The [higher-degree extension](HIGHER_DEGREE_JOINT_TRACE_CERTIFICATES_ON_ORIGINAL_CONVEX_CAPS.md) acquires a near-optimal compatible metric within a written finite sum-of-squares certificate class for a holomorphic feature of the original word. A positive radial Gram supplies a strict rational certificate, and actual unisolvent cap nodes bound the auxiliary Gram matrix. Rational equality-space coordinates, matrix cuts and bounded determinant search price the optimization while preserving the original objective and every source constraint. Supplied auxiliary polynomials need certified nonnegativity; written products of the original linear clauses provide one explicit family.
+
+The classical optimizer is polynomial in the actual physical monomial count W = binomial(d+DT,DT), with a fixed exponent on original written height. Full-source coefficient acquisition is separately charged. The final quantum native rank remains T+1, and a passing certificate yields a nonzero original equation of degree at most DT with complete root filtering. Robust original-grade search applies under the stated optimum margin. The finite certificate class is not asserted to exhaust all valid mean inequalities or to pass on every first-bearing cap.
+
 ## Joint trace metrics on original affine caps (11 December 2026)
 
 The [joint-trace proof](JOINT_TRACE_METRICS_ON_ORIGINAL_AFFINE_CAPS.md) optimizes a degree-one compatible metric using the quadratic mean of the local evaluation norms for the same original word. On a bare affine ellipsoid, the S-lemma gives the entire joint-mean certificate class. With added linear inequalities, explicit nonnegative multipliers and their quadratic clause products give polynomial-size sufficient classes; paired interval clauses retain their actual squared widths. Rational matrix cuts, a strict interior point and bounded determinant search price the acquisition without an exact SDP oracle.
