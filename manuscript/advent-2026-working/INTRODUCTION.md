@@ -10,7 +10,9 @@ A polynomial tag replaces an integer lattice word by a vector of polynomial valu
 
 A separate unconditional forward result is developed in [Chapter 36](FOURIER_CARRY_SAMPLING_AND_EQUATIONS_ON_AN_ORIGINAL_MINIMUM.md). After the charged cyclic compilation, actual Fourier samples produce a nonzero tag of an unknown shortest word in a proper target section with constant probability. Its original-ideal reader and the distinct stronger-height linearization regime are both proved. The probability of obtaining a useful proper original cut is not established, so this result does not remove Theorem B’s coverage premise.
 
-[Chapter 37](CLASSICAL_SIMULATION_OF_FOURIER_CARRY_SAMPLING.md) supplies a classical simulation of that measured Fourier law under a certified dual-separation bound. In unary rank the existing paired bound already suffices, leaving only canonical-section readout quantum at that scale; the stronger LLL implementation is fully classical. This implementation refinement also quantifies why increasing the scale can suppress proper actual-pair capture. It does not replace the missing original-minimum progress argument.
+[Chapter 37](CLASSICAL_SIMULATION_OF_FOURIER_CARRY_SAMPLING.md) supplies a classical simulation of that measured Fourier law under a certified dual-separation bound. In unary rank the earlier unweighted paired bound already suffices, leaving only canonical-section readout quantum at that scale; the stronger LLL implementation is fully classical. This implementation refinement also quantifies why increasing the scale can suppress proper actual-pair capture. It does not replace the missing original-minimum progress argument.
+
+[Chapter 38](WEIGHTED_FOURIER_PAIRS_AND_ORIGINAL_READOUT.md) improves the paired scale by bounding the full tag norm and balancing its metric against the source norm. Its explicit sufficient bound is q^(1/n) > 2048 n^(5/2), with the same paid constant capture probability and exact original-metric projection. This improves acquisition of an actual pair; a probability of useful proper original progress is still required.
 
 ## Two different theorem statements
 

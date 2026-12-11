@@ -5,6 +5,20 @@ promised-family algorithms and new equivalent oracle problems do not count as
 completion. This audit checks that boundary, tests proposed approaches and
 improves a concrete implementation without claiming a general solver.
 
+## Weighted paired acquisition at a smaller scale (11 December 2026)
+
+[Chapter 38](../../manuscript/advent-2026-working/WEIGHTED_FOURIER_PAIRS_AND_ORIGINAL_READOUT.md)
+and its [complete proof note](WEIGHTED_PAIRED_FOURIER_QUANTILES.md)
+bound the entire Fourier tag norm directly and balance its weight against
+the source coordinate. The sufficient scale becomes q^(1/n) > 2048 n^(5/2),
+with paid nonzero actual-pair capture greater than one fifth. The resulting
+candidate keeps the original metric and handles nonunit first labels.
+
+The canonical query remains native rank two. Classical measured-law sampling
+and classical LLL readout have their own exact gates. The argument does not
+place an old compiler in a prescribed short scale interval or prove a
+probability for a proper first-retaining original ideal.
+
 ## Classical simulation of the actual Fourier law (11 December 2026)
 
 [Chapter 37](../../manuscript/advent-2026-working/CLASSICAL_SIMULATION_OF_FOURIER_CARRY_SAMPLING.md)
@@ -13,7 +27,7 @@ give a classical sampler for the original zero-offset carry distribution,
 using finite Fejér approximation and a certified absence of frequency
 collisions. No random-offset mixture is substituted for that law. At fixed
 native rank the stronger compiler and LLL version of the forward operation
-is therefore entirely classical. In unary rank the existing paired gate
+is therefore entirely classical. In unary rank the earlier unweighted paired gate
 already permits classical samples, leaving the canonical reader quantum.
 
 The same exact comparison gives an upper bound on proper capture of any
