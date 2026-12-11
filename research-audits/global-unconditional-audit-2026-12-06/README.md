@@ -5,6 +5,12 @@ promised-family algorithms and new equivalent oracle problems do not count as
 completion. This audit checks that boundary, tests proposed approaches and
 improves a concrete implementation without claiming a general solver.
 
+## Convex-cap chapter and holomorphic feature metrics (11 December 2026)
+
+[Chapter 46](../../manuscript/advent-2026-working/CONVEX_ORIGINAL_CAPS_AND_ACQUIRED_EQUATIONS.md) develops the full support-polygon construction, conditioned polynomial-degree metric optimization, robust original-energy search and complete original-word reader. Every original linear inequality is retained. Its non-tangent Gaussian example passes at degree one while every enclosing rectangle fails at that same cap and degree. The general reader requires the stated first-bearing determinant margin.
+
+The [holomorphic-feature extension](HOLOMORPHIC_FEATURE_METRICS_ON_ORIGINAL_CONVEX_CAPS.md) permits a written nonconstant polynomial g of degree D in the packed original word. Support polygons are formed before applying g; no convex hull of its nonlinear image is assumed. Metric acquisition has polynomial numerical-degree DT cost, while the complete actual coefficient module and original polynomial root list retain their separate costs. The final quantum coefficient rank is T+1, and the original-word equation has degree at most DT. This extends the measured metric class without supplying a passing first-bearing chamber on every input.
+
 ## Full convex-cap metrics from support polygons (11 December 2026)
 
 The [support-polygon proof](FULL_CONVEX_CAP_METRICS_FROM_SUPPORT_POLYGONS.md) acquires compatible point-factor-one coefficient metrics on the actual complex projections of convex caps defined by rational linear inequalities and the original positive quadratic bound. Actual feasible support points give a conditioned planar chart; an outer polygon and a degree-uniform Chebyshev estimate give any prescribed relative ordinary-determinant margin. Metric formation retains every source inequality and no longer requires a small retained-reading certificate.

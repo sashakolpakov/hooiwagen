@@ -30,6 +30,8 @@ The quantum part of this composition is the repeated ordinary unit/summand extra
 
 [Chapter 45](ACQUIRING_RECTANGLE_METRICS_AND_RECOVERING_ORIGINAL_WORDS.md) acquires the best rectangle coefficient metric up to a specified ordinary-determinant margin, with an elementary degree-two specialization and exact original-energy search. The separate [projection certificate](../../research-audits/global-unconditional-audit-2026-12-06/CERTIFIED_SMALL_PROJECTIONS_AND_OPTIMAL_ORIGINAL_CAP_METRICS.md) permits the same measured optimization on an exact small projected cap when its minimum-energy lift meets every omitted inequality. These metric suppliers retain the original objective and complete passing-branch readout; a first-bearing passing domain is still required.
 
+[Chapter 46](CONVEX_ORIGINAL_CAPS_AND_ACQUIRED_EQUATIONS.md) replaces the enclosing rectangle by the actual projection of a convex original cap, retaining arbitrarily many written linear inequalities. Actual support points, conditioned outer polygons and a uniform polynomial bound yield a compatible metric within a prescribed relative ordinary-determinant margin. Robust original-energy search tolerates nonmonotone approximate certificates. Complete original-word recovery still requires a first-bearing cap with the stated optimum margin; the chapter does not establish that margin for every input.
+
 ## 1. Original words, actual values, and the coverage premise
 
 Let L have an actual basis b_1,...,b_N and positive rational Gram G. Its words are x=sum_i z_i b_i for z in Z^N, and q(x)=z^tGz. Exact SVP minimizes this ORIGINAL q over nonzero words. Taking the integer span of polynomial tags never changes the original word set: general elements of that span need not be individual tags.
