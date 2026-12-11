@@ -15,6 +15,8 @@ The [fine-accuracy comparison](FINE_ACCURACY_FEJER_CERTIFICATES_AND_CALIBRATED_P
 
 The [fixed-rank deterministic extension](DETERMINISTIC_FIXED_RANK_FRAMES_AND_SCALAR_FOURIER_EQUATIONS.md) now gives the same nonzero-tag acquisition on every marked input of fixed native rank, using an arbitrary finite abelian quotient. The scalar graph adds one track and has a proved determinant gate. Its projection is an exact original submodule, including all vertical cases; no useful rank-drop or proper-congruence probability is inferred from tag capture alone.
 
+[Chapter 41](../../manuscript/advent-2026-working/DETERMINISTIC_FRAMES_AND_SCALAR_FOURIER_EQUATIONS.md) gives the full fixed-rank exposition, including the trace-to-Hermitian reconstruction, deterministic rounding, exact finite-group law, even-grid carry calculation, scalar determinant gate and bounded coherent implementation. It keeps ordinary dimension, native rank, length scales and squared determinant scales distinct.
+
 ## Compact cyclic frames and an actual proper-capture example (11 December 2026)
 
 [Chapter 39](../../manuscript/advent-2026-working/COMPACT_CYCLIC_FRAMES_FOR_MARKED_LATTICES.md)
