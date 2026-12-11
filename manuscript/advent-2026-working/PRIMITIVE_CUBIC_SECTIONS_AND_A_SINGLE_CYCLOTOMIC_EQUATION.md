@@ -2,7 +2,7 @@
 
 **Alexander Kolpakov — Advent 2026**
 
-Working chapter, 10 December 2026. The compact construction develops the frozen local source *Every marked input as a section of a cubic cyclotomic tensor*, SHA256 720f2739aff2dfd7930501b24f42b134b94cd5125ec4928e8dd0af6f4de02996. The elementary exact construction develops *Exact primitive cubic padding directly from rational LDL*, SHA256 d4c7c284219e55b29b6b6dd968def535f59488e0aed8063ee5d8123aad9692d6. These are source pins, not claims that these versions have been published. The earlier exact six-track-per-source-track theorem is credited separately below.
+Working chapter, 10 December 2026. The compact construction develops the frozen source *Every marked input as a section of a cubic cyclotomic tensor*, SHA256 720f2739aff2dfd7930501b24f42b134b94cd5125ec4928e8dd0af6f4de02996, linked at its exact research checkpoint in the source record below. The elementary exact construction develops *Exact primitive cubic padding directly from rational LDL*, SHA256 d4c7c284219e55b29b6b6dd968def535f59488e0aed8063ee5d8123aad9692d6. That elementary proof is reproduced in Section 7. The earlier exact six-track-per-source-track theorem is credited separately below.
 
 ## 1. The representation and its algorithmic scope
 
@@ -492,7 +492,7 @@ The subfield, frontier, and TU-circuit solvers each require an explicit structur
 
 ### Source and dependency record
 
-The full compact source is the local dyadic-single-row file *UNIVERSAL_CYCLOTOMIC_CUBE_SECTIONS_AND_THE_COST_OF_SHORTEST_WORD_SEARCH.md*, SHA256 720f2739aff2dfd7930501b24f42b134b94cd5125ec4928e8dd0af6f4de02996. The elementary exact padding source has SHA256 d4c7c284219e55b29b6b6dd968def535f59488e0aed8063ee5d8123aad9692d6. Both were fully read; an immutable public pin for the compact source is pending.
+The full compact source is [UNIVERSAL_CYCLOTOMIC_CUBE_SECTIONS_AND_THE_COST_OF_SHORTEST_WORD_SEARCH.md](https://github.com/sashakolpakov/hooiwagen/blob/9039bae4f30846b963c3b53c574e8389e795246a/research-audits/dyadic-single-row/UNIVERSAL_CYCLOTOMIC_CUBE_SECTIONS_AND_THE_COST_OF_SHORTEST_WORD_SEARCH.md), SHA256 720f2739aff2dfd7930501b24f42b134b94cd5125ec4928e8dd0af6f4de02996. The linked research checkpoint contains the exact frozen source used in the review. The elementary exact padding source has SHA256 d4c7c284219e55b29b6b6dd968def535f59488e0aed8063ee5d8123aad9692d6. Both were fully read.
 
 The original-coordinate flag antecedent is *MARKED_PSEUDOBASES_AND_FIXED_RANK_PRIMITIVE_CHARACTER_BANKS.md*, SHA256 7402fdf7d864b58f8753904be881a1a28f43c4d6c31f4480ae7e09db5856b68f; its operative pseudobasis and height proof were read. The two-generator section is supplied explicitly in (34.11)–(34.13).
 
