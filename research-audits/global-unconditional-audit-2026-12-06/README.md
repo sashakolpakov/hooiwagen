@@ -5,6 +5,14 @@ promised-family algorithms and new equivalent oracle problems do not count as
 completion. This audit checks that boundary, tests proposed approaches and
 improves a concrete implementation without claiming a general solver.
 
+## Original-word readers from retained joint sections (11 December 2026)
+
+The [vertical-quotient proof](JOINT_FOURIER_SECTIONS_VERTICAL_QUOTIENTS_AND_MEASURED_READOUT.md) computes the exact original projected ideal and its least-lift metric, retaining the actual integral output quotient. A measured determinant gate then permits complete original-word recovery. The [affine unit-carry proof](AFFINE_UNIT_CARRY_FIBERS_OF_JOINT_FOURIER_SECTIONS.md) reduces every signed-root carry to one exact affine fiber, treats its direct-coordinate and residual-radius cases, and gives a recognizable one-division classical terminal with calibrated success accounting.
+
+The [adjacent-crossing proof](ADJACENT_FIRST_CROSSINGS_NEUTRAL_LINES_AND_AFFINE_CENTERS.md) prices a first crossing under the actual sine law while keeping its unobserved, possibly multi-coordinate carry explicit. It proves a precisely scoped diagonal neutral-line test and an affine distance improvement in the unchanged original metric.
+
+For unary marked inputs, the [randomized compact-frame construction](RANDOMIZED_COMPACT_FRAMES_WITH_UNIQUE_ROOT_CARRY_CHAMBERS.md) adds a finite classical perturbation: with probability at least three quarters for each fixed original first, a polynomial chamber bank contains its unique-root adjacent crossing. Bounded repetitions cover all original firsts with declared confidence. The exact original objective is preserved and the geometric-mean frame index remains polynomial, at a larger polynomial scale than the sharp Chapter 42 bound. The occupied chamber remains unobserved, and the affine reader still needs its own metric/radius gate. No universal lower bound is proved for the simultaneous retained-crossing and passing-reader event.
+
 ## Compact canonical frames and joint equations (11 December 2026)
 
 [Chapter 42](../../manuscript/advent-2026-working/COMPACT_CANONICAL_FRAMES_AND_JOINT_FOURIER_EQUATIONS.md) constructs free frames across the complete canonical flag without paying its scale ratio. The [shifted-Gaussian proof](SHIFTED_GAUSSIANS_AND_LOW_SCALE_CANONICAL_FRAMES.md) gives geometric-mean index O_r(n sqrt(log n)/epsilon), with bounded verified trials and every original first retained in the exact original metric. The [quadratic-rounding proof](DETERMINISTIC_QUADRATIC_ROUNDING_AND_CANONICAL_ADAPTED_FRAMES.md) provides a simpler deterministic alternative after the charged short-vector preparation.
