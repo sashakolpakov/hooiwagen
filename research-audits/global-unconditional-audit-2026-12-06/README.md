@@ -5,6 +5,33 @@ promised-family algorithms and new equivalent oracle problems do not count as
 completion. This audit checks that boundary, tests proposed approaches and
 improves a concrete implementation without claiming a general solver.
 
+## Compact Hopf centers and exact equation readout (10 December 2026)
+
+[Compact weighted projective centers](COMPACT_HOPF_CENTERS_AND_ORIGINAL_SHORTEST_WORDS.md)
+turn a sufficiently close original pair direction into an exact global line
+through the actual pair lattice and a native-rank-two canonical prefix.
+[One complex embedding](ONE_ARCHIMEDEAN_HOPF_CENTER_FOR_AN_ORIGINAL_FIRST.md)
+already suffices at O(n log n) angular bits, with all false trials priced.
+[Joint Hopf cells](JOINT_HOPF_CELLS_FROM_LOGARITHMIC_REAL_PARAMETERS.md)
+process a written logarithmic-real-parameter family by exact sign decisions,
+without expanding independent per-place choices or enlarging the coefficient
+field by all weight square roots. Coverage of an original minimum remains an
+explicit family requirement.
+
+The [fixed-rank extension](FIXED_RANK_PROJECTIVE_CENTERS_AND_ORIGINAL_MINIMUM_READOUT.md)
+uses the source's minimum determinant scale and controls every higher-rank
+submodule. It forces a single global line on arbitrary weighted, nonfree
+fixed-rank inputs, with a two-dimensional original section after extraction.
+Both all-place and single-place precision bounds are explicit; a protected
+center still has to be acquired.
+
+[One homogeneous binary relation](ONE_HOMOGENEOUS_RELATION_AND_EXACT_ORIGINAL_READOUT.md)
+has a complete classical factorization-and-Gaussian-section reader, polynomial
+in the numerical degree and original coefficient heights. An alternative
+certified complex-root construction supplies the preceding geometric centers.
+The quantum step is not needed after an exact equation of this form is given;
+obtaining a suitable equation or center family on every input remains separate.
+
 ## Complete improvement trials and canonical-form iteration (10 December 2026)
 
 [Working Chapter 27](../../manuscript/advent-2026-working/IMPROVEMENT_TRIALS_AND_CANONICAL_FORM_ITERATION.md)
