@@ -28,6 +28,8 @@ The quantum part of this composition is the repeated ordinary unit/summand extra
 
 [Chapter 44](ELLIPSE_METRICS_AND_EXACT_ENERGY_SEARCH.md) gives a sufficient ellipse determinant test for that cap route and an exact search over original energy grades. Its compatible field metric combines independently acquired local orientations without an exponential choice bank. Passing branches have complete original-word recovery; the argument does not assert that every input has a passing first-bearing branch.
 
+[Chapter 45](ACQUIRING_RECTANGLE_METRICS_AND_RECOVERING_ORIGINAL_WORDS.md) acquires the best rectangle coefficient metric up to a specified ordinary-determinant margin, with an elementary degree-two specialization and exact original-energy search. The separate [projection certificate](../../research-audits/global-unconditional-audit-2026-12-06/CERTIFIED_SMALL_PROJECTIONS_AND_OPTIMAL_ORIGINAL_CAP_METRICS.md) permits the same measured optimization on an exact small projected cap when its minimum-energy lift meets every omitted inequality. These metric suppliers retain the original objective and complete passing-branch readout; a first-bearing passing domain is still required.
+
 ## 1. Original words, actual values, and the coverage premise
 
 Let L have an actual basis b_1,...,b_N and positive rational Gram G. Its words are x=sum_i z_i b_i for z in Z^N, and q(x)=z^tGz. Exact SVP minimizes this ORIGINAL q over nonzero words. Taking the integer span of polynomial tags never changes the original word set: general elements of that span need not be individual tags.

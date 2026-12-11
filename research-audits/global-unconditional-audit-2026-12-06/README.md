@@ -5,6 +5,14 @@ promised-family algorithms and new equivalent oracle problems do not count as
 completion. This audit checks that boundary, tests proposed approaches and
 improves a concrete implementation without claiming a general solver.
 
+## Exact projected caps and the rectangle-metric chapter (11 December 2026)
+
+[Chapter 45](../../manuscript/advent-2026-working/ACQUIRING_RECTANGLE_METRICS_AND_RECOVERING_ORIGINAL_WORDS.md) develops the complete fixed-degree rectangle metric supplier, its ordinary-determinant margin, monotone original-energy search and complete scalar-root readout. At degree two the local optimizer is explicit. The final canonical prefix is the quantum step; matrix acquisition and original filtering are classical.
+
+The [exact-projection proof](CERTIFIED_SMALL_PROJECTIONS_AND_OPTIMAL_ORIGINAL_CAP_METRICS.md) acquires a small description by checking that the minimum-energy lift satisfies every omitted source inequality. This does not require those inequalities to be redundant on all lifts. Its matrix bounds are fixed before the energy search, and the resulting exact projected domain supports the same quantified metric comparison and original-word reader. An elementary rotated Gaussian box passes where its axis-aligned enclosure cannot; a separate disk control defeats every enclosing rectangle at degree one. These are calibrated geometric comparisons, not difficult minimum families or an all-input passing theorem.
+
+The separately reviewed [polynomial-degree processor](POLYNOMIAL_DEGREE_RECTANGLE_METRICS_BY_EXACT_EDGE_SEPARATION.md) replaces the general rectangle decision problem by exact univariate edge separation and a bounded rational ellipsoid method. Its metric-acquisition cost is polynomial in the numerical degree, written heights and binary accuracy. A robust original-grade search preserves the recovery guarantee under a uniform optimum margin without assuming monotone approximate answers. Growing-degree coefficient-module acquisition and the final canonical rank cost remain separately charged; Chapter 45 retains its earlier proof unchanged.
+
 ## Acquiring rectangle metrics and processing endpoint groups (11 December 2026)
 
 The [fixed-degree rectangle-metric proof](ACQUIRING_OPTIMAL_FIXED_DEGREE_RECTANGLE_METRICS_AND_ORIGINAL_WORDS.md) acquires one compatible coefficient metric within a specified relative ordinary-determinant margin of the optimum over the full Hermitian class on the same written rectangles. Exact real-algebraic decisions and rational field interpolation preserve point factor one. A fixed conservative product test permits binary original-energy search and complete scalar-root recovery when its strict gate passes. The existing optimal-design predecessors remain credited; no passing rectangle is supplied for every input.
