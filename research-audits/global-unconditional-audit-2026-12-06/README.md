@@ -5,6 +5,10 @@ promised-family algorithms and new equivalent oracle problems do not count as
 completion. This audit checks that boundary, tests proposed approaches and
 improves a concrete implementation without claiming a general solver.
 
+## Finite-cap arithmetic chapter (11 December 2026)
+
+[Chapter 47](../../manuscript/advent-2026-working/FINITE_CAP_ARITHMETIC_CERTIFICATES_AND_ORIGINAL_WORD_RECOVERY.md) consolidates bounded lattice-valid mean certificates and complete original-word recovery. It proves the fixed-budget optimizer and energy search, keeps first-only affine-move exceptions, and separates physical certificate degree from native coefficient rank. Scalar affine-ball and conjugate-fiber terminals use the actual source modules and original metric. Its degree-four calibration improves on every continuous degree-one mean metric on the same cap; no universal first-bearing passing certificate is asserted.
+
 ## Conjugate readings on the actual carry chambers (11 December 2026)
 
 The [conjugate-tag certificate](CONJUGATE_TAG_MODULES_AND_BOUNDED_CERTIFICATES_ON_ACTUAL_CARRY_CHAMBERS.md) computes the exact whole-source modules of two or three consecutive conjugate readings on every fractional unary ideal. Their dyadic indices are 16 and 65536. The bounded arithmetic certificate processor applies to these rational-linear features; an admitted last-quotient label leaves an original affine fiber of ordinary dimension at most two or four, with complete original-metric minimization paid explicitly.
