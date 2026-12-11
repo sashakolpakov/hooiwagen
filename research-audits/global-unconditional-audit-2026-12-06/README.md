@@ -5,6 +5,20 @@ promised-family algorithms and new equivalent oracle problems do not count as
 completion. This audit checks that boundary, tests proposed approaches and
 improves a concrete implementation without claiming a general solver.
 
+## Hidden profile acquisition with growing metric distortion (10 December 2026)
+
+[The profile-acquisition corollary](NON_ENVELOPE_PROFILE_ACQUISITION_WITH_UNBOUNDED_WEIGHT_DISTORTION.md)
+recovers the entire original first shell on a proved family of hidden cohort
+ideals from the marked Gram alone. A Galois intersection acquires the profile
+ideal without a supplied envelope or prime sites. The proof includes the
+fixed-cap probability estimate, all false profile trials, norm completion,
+and original-word enumeration. Its explicit weights have unbounded condition
+number and retain polynomially growing normalized minima; their profile
+stage uses native-rank-two canonical filtration. All quantum calls may use
+the canonical-filtration primitive, with classical arithmetic and readout.
+The family guarantee uses the stated clean-cap event and profile conditions;
+it does not assert that those conditions hold on every input.
+
 ## Circle tubes, actual equations and original-word recovery (10 December 2026)
 
 [The actual four-tag coefficient lattice](ACTUAL_FOUR_TAG_SECTIONS_AND_FINITE_HERMITIAN_CIRCLE_READOUT.md)
