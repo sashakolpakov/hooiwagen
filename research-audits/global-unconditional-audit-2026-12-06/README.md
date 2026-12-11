@@ -5,6 +5,12 @@ promised-family algorithms and new equivalent oracle problems do not count as
 completion. This audit checks that boundary, tests proposed approaches and
 improves a concrete implementation without claiming a general solver.
 
+## Conjugate readings on the actual carry chambers (11 December 2026)
+
+The [conjugate-tag certificate](CONJUGATE_TAG_MODULES_AND_BOUNDED_CERTIFICATES_ON_ACTUAL_CARRY_CHAMBERS.md) computes the exact whole-source modules of two or three consecutive conjugate readings on every fractional unary ideal. Their dyadic indices are 16 and 65536. The bounded arithmetic certificate processor applies to these rational-linear features; an admitted last-quotient label leaves an original affine fiber of ordinary dimension at most two or four, with complete original-metric minimization paid explicitly.
+
+The same calculation gives an exact covariance benchmark on the source-built continuous chamber box. It does not impose that benchmark on a clipped cap or on inequalities valid only at lattice words. Neither singleton formation nor the exact module index proves that a protecting metric passes; certificate acquisition, arithmetic scope and original-word recovery remain separately stated.
+
 ## Joint mean metrics, affine centers and original sections (11 December 2026)
 
 The [Schur reduction](SCHUR_REDUCTION_OF_JOINT_MEAN_METRICS_TO_ORIGINAL_AFFINE_READOUT.md) converts an acquired degree-one joint mean bound into an explicit affine ideal ball and invokes the existing complete unary decoder through squared radius 2g. The sufficient ordinary coefficient-determinant threshold becomes D <= 8^n; the sharper radius test is checked directly. In the stated certificate families, balancing also identifies determinant optimization with acquiring a near-optimal affine center and invariant metric. Original-source filtering, all returned words and robust original-energy search retain their full costs.
