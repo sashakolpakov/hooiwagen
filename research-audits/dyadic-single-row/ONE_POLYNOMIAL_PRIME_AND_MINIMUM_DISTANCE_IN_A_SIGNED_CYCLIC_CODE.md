@@ -1,0 +1,48 @@
+# One polynomial prime and minimum distance in a signed cyclic code
+
+Write \(n\) for the dyadic field degree, \(r\) for the fixed module rank, \(d=rn\), and \(\beta\) for the original bit length. From an integral unimodular input one can produce a polynomial-length linear code over a single prime field of polynomial cardinality. With bounded error **every** nonzero codeword of minimum Hamming weight gives a shortest word of the original lattice. The generator matrix is explicit. Applying the same signed cyclic shift to its length-\(n\) blocks preserves the code. For a unary input its messages form a free rank-one module over \(\mathbb F_p[X]/(X^n+1)\); every winning message generates that module. After quantum preprocessing the sampling, finite-field construction, and inverse on a winning codeword are classical. A procedure to find a minimum-weight nonzero word of these codes is still needed.
+
+For arbitrary positive rational inputs the same construction recovers a word of squared norm at most \((1+\eta)\mu\), where \(\mu\) is the original squared minimum and \(0<\eta\le1\), with \(\log(1/\eta)=O_r(\log^2(2n))\). Code length is \(\eta^{-2}\operatorname{poly}(d)\); the prime is independent of \(\eta\) and \(\beta\). A strictly larger gap to the next distinct squared length gives an exact shortest word. This entire reduction takes \(2^{O_r(\log^2(2n))}\operatorname{poly}(\beta)\), without the distance optimization. The construction below works also with any prime in the indicated interval if the two-field description is omitted.
+
+## Distinguishing the finite projective directions
+
+Use the [normalized original prefix](RELATIVE_SHORTEST_WORD_GAPS_AND_DUAL_HYPERPLANE_INCIDENCE.md) \(L\), with ordinary dimension \(D\le d\), containing all original firsts, and use its normalized metric. Its first canonical length scale lies in \([1/2,2]\), and \(1/4\le\mu'\le4d\) for its squared minimum. For integral unimodular input take \(L=P\) without scaling, so \(1\le\mu'\le d\) and squared norms are integers. Let \(s=\lceil C d^4\rceil\) for a sufficiently large fixed \(C\), and choose a prime \(s d^2\le p\le 2s d^2\), \(p\equiv5\bmod8\). The prime number theorem for the fixed modulus 8 gives such a prime for all sufficiently large \(d\). Scan this polynomial interval and test divisibility up to the square root. Any exceptional bounded degrees admit the fixed-dimensional original solver. [Prime number theorem for fixed progressions](https://www.math.tau.ac.il/~rudnick/courses/sieves2015/fixed%20progressions.pdf)
+
+Take a projective line \(\ell\) in the ordinary vector space \(L/pL\), and let \(A_\ell\subset L\) be its full preimage. Write \(\rho_w(S)=\sum_{x\in S}\exp(-\pi\|x\|^2/w^2)\). For \(U\) of law \(D_{L^\#,s}\) the zero-reading probability is
+
+\[
+ z(\ell)=\Pr(\langle U,\ell\rangle=0\bmod p)
+       =\frac{\rho_{p/s}(A_\ell)}{p\,\rho_{1/s}(L)} .
+\]
+
+Indeed the kernel in \(L^\#\) has index \(p\) and dual \(A_\ell/p\). This uses only the pairing with the actual integral dual. Packing at spacing at least \(1/2\) gives \(\rho_{1/s}(L)=1+e^{-\Omega(d)}\), where the notation denotes an error of at most that order.
+
+Put \(w=p/s\) and \(T=2w\sqrt d\). All vectors in \(A_\ell\) through length \(T\) lie on one real line if any are nonzero. To see this, take two independent such vectors in the saturated two-dimensional lattice \(B=L\cap\operatorname{span}_{\mathbb R}(v_1,v_2)\). Their area is a positive integer multiple of \(p\det B\), because \(B/pB\to L/pL\) is injective and the two residues are collinear. An open disk of radius \(\sqrt{\mu'}/2\) packs in \(B\), so \(\det B\ge\pi\mu'/4\ge\pi/16\). On the other hand \(T^2/p=4dp/s^2\le8d^3/s\), less than this constant at large \(d\). The short real line, if present, has a primitive generator \(v\in L\) that belongs to \(A_\ell\) and spans \(\ell\) modulo \(p\): all nonzero multiples through \(T\) have multiplier prime to \(p\), since \(T<p\sqrt{\mu'}\).
+
+For any lattice \(A\), the fraction of \(\rho_w(A)\) outside \(T\) is at most \(e^{-2\pi d}2^{D/2}\), by extracting half the exponential and using \(\rho_{\sqrt2 w}(A)\le2^{D/2}\rho_w(A)\) from Poisson summation. The complete mass is thus within relative \(e^{-\Omega(d)}\) of the zero contribution or of its one-dimensional mass, according as the ball contains no nonzero vector or contains \(v\). In the second case write \(R=\|v\|\). If \(R\le2\sqrt{\mu'}\), one-dimensional Poisson summation and \(w/R\gg d^{3/2}\) give
+
+\[
+ z(\ell)=\frac{1+O(e^{-c d})}{sR}.
+\]
+
+For larger \(R\), monotonicity on each half-line bounds the one-dimensional sum by \(1+w/R\). Hence \(z(\ell)\le(1+O(e^{-cd}))(1/p+1/(2s\sqrt{\mu'}))\). In the empty-ball case \(z(\ell)\le(1+O(e^{-cd}))/p\). These last cases cannot compete with the residue of a shortest word. Every such word is primitive and reduces to a nonzero residue. Consequently its incidence exceeds that of **every** modular direction outside the desired relative range by at least \(c'\eta/(s\sqrt d)\). At \(\eta=1\) the far-case constant still suffices. In the integral case use \(\eta=1/(2d)\); this excludes every strictly larger squared length.
+
+## The code and the word inverse
+
+Sample \(M=O(\eta^{-2}s^2 d(D\log p+\log(2/\delta)))\) independent dual rows at this width for fixed confidence \(1-\delta\). Store their residues in the actual dual basis, and for each row take all \(n\) rotations \(J^jU_i\), \(0\le j<n\). The message map has coordinates
+
+\[
+       E(x)_{ij}=\langle J^j U_i,x\rangle\bmod p,\qquad x\in L/pL.
+\]
+
+For a fixed \(x\ne0\) use the average over the \(n\) entries in each independent block as one observation in \([0,1]\). The Gaussian law is mark-invariant, so the expectation is \(z(\langle x\rangle_{\mathbb F_p})\). Hoeffding and a union bound over at most \(p^D\) projective directions give simultaneous accuracy smaller than one third of the preceding gap. One can truncate each physical row at \(2s\sqrt d\) and use the [classical sampler after short-frame acquisition](CLASSICAL_DUAL_SAMPLING_AFTER_SHORT_FRAME_PREPROCESSING.md), whose errors can be kept negligible. With the same bound, all observed zero fractions are strictly less than one, because the largest population fraction is \(O(1/(s\sqrt{\mu'}))\). Thus \(E\) is injective on success. The case of a rank failure can also be detected directly. Minimizing nonzero Hamming weight maximizes observed zeros, so *any* minimizing word gives the residue line of an actual primitive \(v\) in the stated range. The equivariance is \(E(Jx)_{ij}=E(x)_{i,j-1}\) with the negative wrap at \(j=0\).
+
+Given the output codeword, solve the finite linear system for its message \(x\). All scalar multiples of \(x\) form a list of \(p-1\) nonzero residues. For each choose its lift \(a\in L\) and compute a nearest-plane approximation in \(L\) to \(a/p\), returning \(a-pb\) for the approximating \(b\in L\). The [short dual flag basis](CLASSICAL_DUAL_SAMPLING_AFTER_SHORT_FRAME_PREPROCESSING.md) has maximum Gram–Schmidt length \(O(d)\); its reversed reciprocal basis in \(L\) has minimum Gram–Schmidt length \(\Omega(1/d)\). For the true scalar multiple the error from \((a-v)/p\) to the target has length at most \(2\sqrt{\mu'}/p\), less than half this minimum. Backward rounding therefore gives \(v\) exactly at that scalar. Compare all returned nonzero candidates using the original Gram. A supplied winning codeword requires only polynomial bit cost to invert after preprocessing.
+
+## Two residue fields
+
+For \(n\ge4\), \(p\equiv5\bmod8\) has order \(n/2\) modulo \(2n\). Indeed \(v_2(p-1)=2\) and each successive squaring increases that valuation by one. The Frobenius orbits on primitive \(2n\)-th roots give two residue fields of degree \(n/2\). More explicitly \(X^n+1=(X^{n/2}-i)(X^{n/2}+i)\) for \(i^2=-1\) in \(\mathbb F_p\), and the orbit size proves the two factors irreducible. The Gaussian integers are contained in the original cyclotomic ring. In \(\mathbb Z[i]\), \(p=\pi\bar\pi\) with \(|\pi|=\sqrt p\). A generator \(\pi=a+bi\) can be acquired by scanning the polynomial number of integer pairs through this norm; existence follows from the Euclidean algorithm in \(\mathbb Z[i]\) applied to \(p,i-i_0\) with a modular root \(i_0\) of \(-1\). These two Gaussian principal factors give the two field residues. On the actual metric, multiplication by either factor is a similarity of length \(\sqrt p\), since its absolute value is the same at every embedding.
+
+The retained \(L\) is projective over the cyclotomic integers. Modulo \(p\) it is therefore free of its native rank over the product of the two fields, by local freeness and a basis choice at each factor. Equivalently one computes the two projections on \(L/pL\) by CRT and ordinary finite-field linear algebra. Every \(v\ne0\) with \(\|v\|\le2\sqrt{\mu'}\) has nonzero residue modulo both factors: membership in either \(\pi L\) or \(\bar\pi L\) costs length at least \(\sqrt{p\mu'}\). For native rank one every winning message is thus a unit multiple of a generator. In higher rank it is nonzero in each field component.
+
+Even one specified local residue class of such a word suffices for the original readout. With lift \(a\), nearest-plane rounding of \(a/\pi\) in \(L\) recovers \((a-v)/\pi\), since the error is at most \(2\sqrt{\mu'}/\sqrt p=O(d^{-5/2})\); the conjugate choice is identical. If the residue is specified up to an \(\mathbb F_p^\times\)-scalar, try all \(p-1\) possibilities. Knowing merely that the local reading is nonzero still leaves a field of cardinality \(p^{n/2}\) in unary rank. The finite-field reduction and this inverse supply no rule for choosing its value on an arbitrary input.
