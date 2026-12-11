@@ -5,6 +5,29 @@ promised-family algorithms and new equivalent oracle problems do not count as
 completion. This audit checks that boundary, tests proposed approaches and
 improves a concrete implementation without claiming a general solver.
 
+## Exact half-degree banks and coherent periodic transfers (11 December 2026)
+
+[The half-degree Frobenius bank](HALF_DEGREE_FROBENIUS_POWER_BANK_AND_ORIGINAL_WORD_READER.md)
+identifies the actual same-word value module of `(x^(n/2), (sigma x)^(n/2))`
+by one dyadic congruence modulo four. Its index is `4^n`, but its acquisition
+uses polynomial-size HNF rather than syndrome enumeration. A whole root
+orbit now lies on one field line, and a first-bearing line has a complete
+classical original-word reader. Compact endpoint acquisition and that reader
+have earlier predecessors; the new results are the exact module formula and
+its saturated determinant test. On nonprincipal ideals, diagonal metrics
+cannot make a proper canonical prefix retain a tag. Off-diagonal metrics and
+actual finite-shell refinement remain distinct possibilities.
+
+[The coherent periodic-transfer calculation](COHERENT_PERIODIC_CARRY_TRANSFERS_AND_ORBIT_MIXING.md)
+gives polynomial-bit fast-forwarding, exact orbit diagonalization and explicit
+Fourier coupling blocks for the all-input cyclic objective. Fine phase
+precision is therefore affordable for this operator. It also prices a dense
+coherent trial and computes what phase averaging actually does. No favorable
+all-input overlap for repeated coherent Fourier/cost mixing is inferred;
+the proved small-gap example concerns only the specified rank-one path.
+Neither note imposes a coefficient/root uncertainty barrier or asserts a
+universal minimum selector.
+
 ## Mixed readout, quantum preparation and universal sections (10 December 2026)
 
 [Working Chapter 33](../../manuscript/advent-2026-working/MIXED_FROBENIUS_READINGS_AND_COMPLETE_ORIGINAL_WORD_RECOVERY.md)
