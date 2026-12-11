@@ -8,11 +8,11 @@ Working Chapter 47, 11 December 2026.
 
 There are now two acquired outcomes. A passing metric has a complete original-word algorithm: a canonical prefix, a scalar affine-ball list, or a small physical-fiber search. In a specifically constructed scalar-menu class, every failed test instead supplies exact rational normalized positive moment data whose original mean energy is at most the queried grid grade plus one quarter of the grade spacing. This second outcome is obtained by an explicit classical convex computation, without assuming a representing measure or a hidden shortest shell.
 
-The moment data have further exact terminals. Small covariance rank leads to an original closest-vector problem; a flat moment matrix admits complete algebraic atom extraction; a negative polynomially weighted integer gap gives an original-valid cut. Each applicable terminal returns a verified original competitor or a cut with an explicit effect on the current dual objective. We prove these operations and their bit costs, including zero exclusions and all false candidates.
+The moment data have further exact terminals. Small covariance rank leads to an original closest-vector problem; flat moments admit complete atom extraction; a negative polynomially weighted integer gap gives an original-valid cut. Two additional tests acquire a scalar inverse-covariance metric or an integral content-normalized statistic from the same query. When their measured gates pass, complete unary lists and actual original inverses return a competitor or a cap-valid cut negative at that unchanged query. We prove the formation, readout and bit costs, with every zero exclusion, false candidate and list-completeness error charged.
 
 The ordinary physical certificate degree, the native coefficient rank and the original binary height remain separate. Metric and moment acquisition are classical after the stated source data are present. Their original-word algorithms use the quantum constructions already developed in [Chapter 31](EXACT_CANONICAL_FILTRATIONS_BY_ELEMENTARY_MODIFICATIONS.md), the complete unary decoder, and the charged ordinary CVP algorithms. No new quantum primitive is introduced.
 
-The distinction between a competitor and a first is essential. A candidate through the unknown first grade is a first; a candidate through a larger trial grade need not be. The chapter gives robust grade search when a first-bearing metric margin is proved. It does not guarantee low rank, flatness, a useful negative localizer or a bounded number of refinements on every failed test. These are the remaining requirements for turning the new acquired data into unrestricted exact minimum recovery.
+The distinction between a competitor and a first is essential. A candidate through the unknown first grade is a first; a candidate through a larger trial grade need not be. The chapter gives robust grade search when a first-bearing metric margin is proved. It does not guarantee low rank, flatness, a passing covariance/content gate, a useful negative localizer or a bounded number of refinements on every failed test. These are the remaining requirements for turning the new acquired data into unrestricted exact minimum recovery.
 
 ## 1. Sources, targets, and three different dimensions
 
@@ -80,7 +80,7 @@ the algorithm recovers an original minimum at the stated finite cost. For the sc
  \ell(1)=1,\qquad M_s(\ell)\succeq0,\qquad
  \ell(q)\le U+\frac1{4D_q}.
 \]
-Here \(M_s(\ell)\) records the values \(\ell(y^{\alpha+\beta})\) for monomials of degree at most \(s\), and \(D_q\) clears the objective in the actual integer source coordinates. Its positivity means that \(\ell(p^2)\ge0\) through degree \(2s\); it does not by itself give a probability measure on original words. Sections 13--15 prove acquisition, and Sections 16--17 prove the exact word-or-cut terminals. The budget is constructed for this theorem, rather than being an arbitrary previously chosen finite budget.
+Here \(M_s(\ell)\) records the values \(\ell(y^{\alpha+\beta})\) for monomials of degree at most \(s\), and \(D_q\) clears the objective in the actual integer source coordinates. Its positivity means that \(\ell(p^2)\ge0\) through degree \(2s\); it does not by itself give a probability measure on original words. Sections 13--15 prove acquisition; Sections 16--19 develop the original word-or-cut terminals, with each complete-list confidence and cap-validity scope stated separately. The budget is constructed for this theorem, rather than being an arbitrary previously chosen finite budget.
 
 ## 2. Acquiring arithmetic inequalities and retaining exceptions
 
@@ -1309,7 +1309,208 @@ The cuts (47.110), (47.112), (47.116) are valid on all allowed original words an
 
 For a prescribed portfolio, total cost is the sum of the expanded classical optimization costs and the paid source preparation, scalar lists and original CVP calls. In particular \(s=O(\log d)\), quasipolynomially many written cuts and trials, and the stated polynomial-logarithmic budget heights give quasipolynomial expanded work with a fixed original-bit exponent. A potentially long adaptive sequence has no asserted bound. Confidence is allocated to all inherited randomized or quantum preparation/readout calls; the new rational convex and algebraic operations themselves are deterministic.
 
-## 18. The acquired workflow and original minimum search
+## 18. A scalar covariance supplies an affine-ball test
+
+The previous terminals inspect ordinary covariance rank or higher moment structure. There is also a test that uses one field-valued covariance while keeping the original moment query unchanged. Its metric and arithmetic image are always computable. A strict comparison with the actual ideal scale determines whether the complete affine-ball reader is affordable.
+
+Retain the actual affine source coordinates \(y\in\mathbb Z^d\), the original objective \(q\), the queried cap \(U\), and the specified forbidden original word. In this section an output may leave an auxiliary chamber, but must satisfy the original problem. As in Section 16, extra constraints belonging to that original problem require a separately paid constrained fiber solver. The default domain is the whole supplied affine lattice apart from the forbidden word.
+
+Let \(m=\ell(y)\) and \(\Sigma=\ell(yy^{\mathsf T})-mm^{\mathsf T}\succeq0\). Choose a written rational linear map
+\[
+ L_1:\mathbb Q^d\longrightarrow K,\qquad
+ A=L_1\mathbb Z^d,\qquad J=RA,\qquad
+ k_0=\dim_{\mathbb Q}\ker L_1.
+ \tag{47.126}
+\]
+The actual additive image \(A\) and its fractional ideal closure \(J\) are different objects. Compute the former from the image columns and the latter from all their scalar rotations by rational HNF. For \(L_1\ne0\), \(J\) is a full nonzero fractional ideal, even when the ordinary rank of \(A\) is less than \(N\). Ideal membership will supply a containing list; only membership in \(A\) gives an original inverse fiber. A known affine offset in the reading can be absorbed into its target.
+
+Put
+\[
+ c=\ell\bigl(|L_1(y-m)|^2\bigr)
+   =\sum_{a,b}\Sigma_{ab}L_1(e_a)\overline{L_1(e_b)}\in K^+,
+ \qquad g_0(J)=|\operatorname{Norm}(J)|^{2/N}.
+ \tag{47.127}
+\]
+Rational LDL writes \(c\) as a sum of positive rational multiples of squared absolute values of field elements. Consequently either \(c=0\), or \(c\) is positive at every embedding. No representing probability measure is used.
+
+**Inverse-covariance cap theorem.** If \(c\ne0\) and
+\[
+ \operatorname{GM}(c)<2g_0(J),\qquad\text{equivalently}\qquad
+ \operatorname{Norm}_{K/\mathbb Q}(c)
+       <2^N|\operatorname{Norm}(J)|^2,
+ \tag{47.128}
+\]
+a complete unary affine list followed by rank-\(k_0\) original fiber minimization returns either an allowed original word through \(U\), or a rational quadratic nonnegative on that original cap and strictly negative at the supplied \(\ell\). Completeness has the explicitly allocated confidence of the list algorithm. Failure of (47.128) leaves this test unresolved.
+
+Here is the metric and a rational radius with a paid strict margin:
+\[
+ \omega=c^{-1},\quad
+ A_*={2^N|\operatorname{Norm}(J)|^2\over\operatorname{Norm}(c)}>1,
+ \quad \eta=\min\left\{\tfrac12,{A_*-1\over N2^N}\right\},
+ \quad R_*=1+\eta.
+ \tag{47.129}
+\]
+For \(q_\omega(z)=\operatorname{av}(\omega z\bar z)\), the old expected energy is exactly one. Also
+\((1+\eta)^N\le1+N2^{N-1}\eta<A_*\), and hence
+\[
+ \ell\bigl(q_\omega(L_1(y-m))\bigr)=1,
+ \qquad 1<R_*<2g_\omega(J).
+ \tag{47.130}
+\]
+All these quantities are exact field or rational data of polynomial written height. A small strict margin costs its binary precision, without enumeration up to \(1/\eta\).
+
+Use the established complete closed-\(2g\) decoder on \(J\), with center \(L_1m\), metric \(\omega\), and squared radius \(R_*\). For every listed \(z\), decide whether \(z\in A\). If attained, integer normal forms acquire
+\(\{y\in\mathbb Z^d:L_1y=z\}\), an actual ordinary rank-\(k_0\) affine lattice. Minimize the original objective on this fiber, retaining the forbidden-point and all-tie conventions of Section 16. A singleton is tested directly. The cost is \(2^{O(k_0)}\) times polynomial written arithmetic per label; no fractional-ideal metric is assigned to this ordinary fiber.
+
+If one fiber has an allowed word through \(U\), return it. If every listed attained fiber has complete NO through \(U\), every original cap word has \(q_\omega(L_1(y-m))>R_*\). Thus
+\[
+ h(y)=q_\omega(L_1(y-m))-R_*\ge0
+       \quad\text{on the original cap},\qquad
+ \ell(h)=-\eta<0.
+ \tag{47.131}
+\]
+The negativity is at the query that supplied \(m,\Sigma\), rather than at a substitute covariance. Unattained ideal labels and false original fibers are explicitly included in the cost.
+
+This metric is optimal for the stated fixed-feature test. For any totally positive scalar weight \(e\), arithmetic--geometric mean gives
+\[
+ {\ell(q_e(L_1(y-m)))\over g_e(J)}
+  ={\operatorname{av}(ec)\over g_0(J)\operatorname{GM}(e)}
+  \ge {\operatorname{GM}(c)\over g_0(J)}.
+ \tag{47.132}
+\]
+Equality holds at \(e=c^{-1}\). Moving the center from \(L_1m\) adds a nonnegative squared distance. Therefore (47.128) is exactly the condition that this scalar invariant ball can have radius strictly above its old expected energy while staying within the imported \(2g\) bound. This is a comparison within this fixed-feature mechanism, not an assertion about other features or other complete readers.
+
+If \(c=0\), take a saturated integer row basis \(T_0\) of the rational row space of \(L_1\). Then \(T_0\Sigma T_0^{\mathsf T}=0\), \(\ker T_0=\ker L_1\), and saturation makes its integer target full. A nonintegral component of \(T_0m\) gives the negative integer gap (47.110). Otherwise the fiber \(T_0y=T_0m\) is attained. Its complete original minimization either returns a word through \(U\), or gives the cap-valid cut
+\[
+ \|T_0y-T_0m\|^2-1,\qquad
+ \ell\bigl(\|T_0y-T_0m\|^2-1\bigr)=-1.
+ \tag{47.133}
+\]
+This includes forbidden singletons and allowed singletons above the cap. For \(L_1=0\), the fiber is the whole original source, so its full dimension is charged. No dimension reduction is claimed in that case.
+
+### A Schur residual with few ordinary inverse coordinates
+
+There is an input-computable family of maps with a small inverse dimension. Suppose the source has a full unary chart \(x=a_0+By\), where \(B\) is an ordinary basis of a fractional ideal and \(y\in\mathbb Z^N\). From a written matrix \(f\) of \(k\) ordinary readings choose covariance-independent rows \(f_0\). Define
+\[
+ P=f_0\Sigma f_0^{\mathsf T}>0,\quad C=\Sigma f_0^{\mathsf T},
+ \quad \Pi=CP^{-1}f_0,\quad
+ \Sigma_0=\Sigma-CP^{-1}C^{\mathsf T}.
+ \tag{47.134}
+\]
+An empty independent bank means \(\Pi=0\) and \(\Sigma_0=\Sigma\). Since \(f_0C=P\), direct multiplication gives
+\[
+ \Pi^2=\Pi,\qquad
+ (I-\Pi)\Sigma(I-\Pi)^{\mathsf T}=\Sigma_0\succeq0.
+ \tag{47.135}
+\]
+Use \(L_1=B(I-\Pi)\). Its ordinary kernel is \(\operatorname{im}\Pi\), of dimension \(\operatorname{rank}(f\Sigma f^{\mathsf T})\le k\). The scalar covariance (47.127) is computed from \(\Sigma_0\), so the variance removed by the Schur complement does not enter its test. Recompute the actual image and ideal closure for this map. Its binary denominators and the enlargement from \(A\) to \(J\) affect the measured scale; projection is not assumed to improve (47.128). The map need not be \(K\)-linear, and a proper ordinary source must use its own written map rather than this full-span formula.
+
+For a paid bank of \(M\) maps, let \(k_{\max}\) bound their actual inverse dimensions. Complete affine lists, original fibers, and all failed labels cost
+\[
+ M\,2^{O(\log^2(2N))}\,2^{O(k_{\max})}
+       \operatorname{poly}(N,d,\beta,\log(1/\varepsilon)).
+ \tag{47.136}
+\]
+Here \(\beta\) includes the original source, query and acquired map heights. There is a fixed exponent on that binary height. The new formation is classical; the affine list is the existing unary quantum algorithm. The bound is quasipolynomial for a quasipolynomial bank and \(k_{\max}=O(\log^2(2N))\).
+
+## 19. Integral content supplies a second cap test
+
+The second construction uses uncentered native moments and integrality. It always forms a quadratic statistic integral on an actual source section. A measured expectation below eleven permits a complete finite list; an expectation below two has a deterministic variant.
+
+This section has a more specific source hypothesis than Section 18. Supply a full homogeneous \(R\)-module
+\[
+ \mathcal L=B\mathbb Z^{Nr}\subset K^r
+ \tag{47.137}
+\]
+with its actual ordinary basis and positive native Hermitian original objective. The module can be nonfree over \(R\). Original zero is excluded. This hypothesis must be checked in the current original chart: a general affine source or a packed additive source is not silently substituted for (47.137). The order-one restriction of the acquired \(\ell\) suffices; no higher moments or true first-shell distribution are needed.
+
+Form \(H=\ell(xx^*)\), including the contribution of the mean. It is PSD at every embedding. Acquire its field image \(W\), a basis \(E:K^k\to W\), a left inverse \(F\), and a \(K\)-linear annihilator \(P\) of \(W\). Then \(k=\operatorname{rank}_K H\) and \(FHF^*\) is positive definite at every embedding when \(k>0\). Rational elimination and HNF acquire the actual section \(\mathcal L_W=\mathcal L\cap W\) and its coordinate ideals
+\[
+ I_j=F_j(\mathcal L_W),\qquad h_j=(FHF^*)_{jj}\gg0.
+ \tag{47.138}
+\]
+Each \(I_j\) is a full fractional ideal. It is obtained from the actual section, not from the formal field support alone.
+
+On an ordinary integral basis \(b_{j,1},\ldots,b_{j,N}\) of \(I_j\), compute
+\[
+ (G_j)_{ab}=\operatorname{av}(b_{j,a}\overline{b_{j,b}}/h_j).
+ \tag{47.139}
+\]
+Let \(a_j>0\) generate the rational subgroup spanned by ALL entries of \(G_j\). A common denominator and one integer gcd compute this bilinear content. The Gram \(G_j/a_j\) is integral and primitive. Consequently
+\[
+ q_j(z)=\operatorname{av}(|z|^2/(a_jh_j)),\quad
+ T(x)=\sum_{j=1}^k q_j(F_jx),\quad
+ \rho=\ell(T)=\sum_{j=1}^k a_j^{-1}
+ \tag{47.140}
+\]
+are acquired exactly. On \(\mathcal L_W\), \(T\) is integer-valued and positive on nonzero words. It is nonnegative on the whole vector space. Changing the ordinary basis of an ideal leaves its content unchanged; multiplying a coordinate by a nonzero field scalar gives an isometric actual Gram and also leaves the content unchanged. Scaling a reading alone cannot improve \(\rho\).
+
+To cover cap words outside \(W\), choose an ordinary integer \(c>0\) with \(cP(\mathcal L)\subset R^{r-k}\), and put
+\[
+ B_W(x)=\sum_{i=1}^{r-k}\operatorname{av}|c(Px)_i|^2.
+ \tag{47.141}
+\]
+The dyadic power basis is orthonormal, so \(B_W\) is zero on \(W\) and a positive integer on every source word outside it. Also \(\ell(B_W)=0\), because \(PHP^*=0\). Denominator clearing has polynomial binary cost. For \(W=K^r\), use \(B_W=0\). For \(H=0\), take \(P=I\); then \(B_W-1\) already is a globally valid nonzero-word cut with expectation \(-1\).
+
+**Content cap theorem.** If \(k>0\) and \(\rho<11\), the algorithm below returns an actual nonzero original word through \(U\), or a native Hermitian quadratic plus a constant that is nonnegative on the entire original energy cap and negative at this same \(\ell\). Every complete-list error is charged. The statistic and the test are always acquired; the inequality \(\rho<11\) is a conditional gate.
+
+For each actual integral unary lattice \((I_j,q_j)\), invoke the public complete ball theorem through squared grade ten. It supplies every \(z_j\) with \(q_j(z_j)\le10\), including zero and all ties, in unary quantum cost \(2^{O(\log^2(2N))}\operatorname{poly}(\beta,\log(1/\varepsilon_j))\). No unimodularity or principal ideal hypothesis is imposed. Form only tuples satisfying \(\sum_jq_j(z_j)\le10\), and reconstruct \(x=Ez\). Check \(x\in\mathcal L\), \(x\ne0\), and its ORIGINAL energy \(q(x)\le U\). The product of coordinate ideals can strictly contain \(F(\mathcal L_W)\); the original membership test is essential.
+
+The shared grade bound keeps tuple processing polynomial even in written \(k\). In an integral lattice of ordinary dimension \(D\), a shell of integer squared grade \(s>0\) has at most \(\binom{D+2s}{2s}\) points. For each shell vector \(v\), the polynomial
+\(\prod_{a=-s}^{s-1}(\langle v,X\rangle-a)\)
+vanishes on every other shell vector and not on \(v\). These polynomials are linearly independent in degree at most \(2s\), proving the bound. Applied to successive direct sums, the number of partial tuples through grade ten is at most
+\[
+ 1+\sum_{s=1}^{10}\binom{jN+2s}{2s}
+ \tag{47.142}
+\]
+after \(j\) coordinates. Extending these lists under the common budget therefore costs \((Nk)^{O(10)}\) polynomial-bit operations, rather than a full Cartesian product of \(k\) lists.
+
+If no tuple gives an allowed original cap word, completeness and integrality force \(T\ge11\) on the nonzero original cap inside \(W\). Outside \(W\), use \(B_W\ge1\). Thus
+\[
+ h_{10}(x)=T(x)-11+11B_W(x)\ge0
+       \quad\text{on that original cap},\qquad
+ \ell(h_{10})=\rho-11<0.
+ \tag{47.143}
+\]
+All terms are native Hermitian plus a constant. In particular their expectation is determined by the uncentered \(H\). The proof did not assume that all cap words lie in its image, or that \(H\) came from actual words.
+
+### The deterministic grade-one option
+
+Set \(w_j=a_jh_j\). Integrality of every bilinear pairing and its scalar rotations gives
+\(w_j^{-1}I_j\bar I_j\subset R\): its power-basis coefficients are precisely these pairings. If \(q_j(z)=1\), the totally positive algebraic integer \(z\bar z/w_j\) has average one. Its positive integer norm and AM--GM force it to equal one. Hence
+\[
+ w_jR=(z\bar z)R\subset I_j\bar I_j\subset w_jR,
+ \qquad I_j=zR.
+ \tag{47.144}
+\]
+The last equality follows also by taking norms of the two fractional ideals \(zR\subset I_j\).
+
+First test \(I_j\bar I_j=w_jR\). If it fails, the nonzero grade-one list is empty. If it holds, the established prescribed-generator algorithm decides whether there is \(z\) with \(I_j=zR\) and \(z\bar z=w_j\), and constructs one on YES. Its exact input hypothesis is now met. Multiplication by the \(2N\) roots of unity gives every grade-one word: the quotient of any two is a unit of absolute square one, hence a root of unity. Include zero and test the single-coordinate unit tuples in the original source and energy. If \(\rho<2\), a complete NO gives the cut
+\[
+ \rho<2,\qquad h_1=T-2+2B_W,
+ \qquad \ell(h_1)=\rho-2<0.
+ \tag{47.145}
+\]
+This variant is deterministic classical. It makes no arbitrary prescribed-norm call and enumerates no unknown cofactor.
+
+The full grade-ten cost is
+\[
+ k\,2^{O(\log^2(2N))}
+   \operatorname{poly}(N,r,\beta,\log(k/\varepsilon))
+   +(Nk)^{O(10)}\operatorname{poly}(N,r,\beta).
+ \tag{47.146}
+\]
+Only the complete unary lists are new calls to a previously developed quantum algorithm. Ideal formation, contents, support penalties and tuple processing are classical. All written coordinate choices and their heights are charged. A source-computed bank of alternative field bases is processed at its full size; no favorable orientation is assumed.
+
+### Cap validity, confidence, and the original query
+
+The data from (47.109) have \(\ell(q)\le U+\delta/4\), but these readers test actual words against the exact original cap \(q\le U\). They neither round the mean energy down nor assume that the query is supported in that cap. Both sections obtain a cut from a COMPLETE NO of an original inverse. Exact output checks certify every returned word, but do not certify that a quantum list omitted none. For a bounded portfolio, allocate the total error over every unary list and every outer call before accepting NO-based cuts. A recognized failure returns a miss. A summable schedule such as \(\varepsilon/[j(j+1)]\) is also valid, with its logarithmic amplification cost, but supplies no bound on the number of calls.
+
+The cuts (47.131), (47.133), (47.143), and (47.145) are valid through their queried cap and every smaller cap, rather than automatically at all larger energies. They may be inserted into the bounded processor after fixing that validity ceiling as \(U_{\max}\), or into a later search entirely below it. One must not add them to a larger fixed-grade family without a new validity proof. On the joint list-completeness event, their validity holds on every original word in the stated domain, and hence on any retained first subset there.
+
+Each cut has degree two in original coordinates. Its negative expectation is evaluated at the original \(\ell\); with \(\Lambda=w\ell\), the independent multiplier normalization (47.125) therefore applies to that same dual witness. The physical SOS order does not increase, although new coefficient heights and baseline bounds are charged. A word through \(U\) is a first only when \(U\) is the original first grade or an independent original-grade certificate proves optimality. Neither gate is asserted to pass uniformly, and repeated cap cuts have no asserted termination bound.
+
+## 20. The acquired workflow and original minimum search
 
 The inputs specify a finite computation. The following version retains unresolved outcomes rather than treating them as original infeasibility.
 
@@ -1326,23 +1527,28 @@ For each paid branch and queried original grid grade U:
         run the all-integer-gap separator;
         if a negative localizer is found, return its valid cut;
         else test the paid covariance-rank and exact flatness terminals;
+        acquire covariance/content tests for the applicable source interfaces;
+        on a passing gate, run the complete lists and actual original inverses;
         return each verified original competitor or valid cut obtained;
+        record every cap cut's validity ceiling and completeness confidence;
         if none applies, record an unresolved moment outcome.
 Compare all verified words in the original objective.
 Count every repeated optimization, cut insertion and quantum readout.
 ~~~
 
-A moment outcome is not a NO certificate for the existence of original words through \(U\). It must not be treated as evidence that the original cap is empty in an exact-feasibility bisection. In particular the one-sided metric search of Section 6 stores a passing grade at least the unknown first grade; an arbitrary atom below that larger grade cannot replace the passing decoder's coverage proof.
+A moment outcome or a failed covariance/content gate is not a NO certificate for the existence of original words through \(U\). It must not be treated as evidence that the original cap is empty in an exact-feasibility bisection. In particular the one-sided metric search of Section 6 stores a passing grade at least the unknown first grade; an arbitrary atom below that larger grade cannot replace the passing decoder's coverage proof.
 
 For the scalar menu there is nevertheless the same robust metric search. The class and objective are fixed before \(U\); lowering \(U\) preserves every certificate. If the exact optimal \(\Phi(\mu)\) exceeds one by the declared additive optimization error at an occupied first-bearing branch, every query through \(\mu\) returns a passing menu. The sentinel invariant of Section 6 then gives a final stored grade at least \(\mu\). Its complete scalar lists and actual original fibers recover a first. The new dual alternatives are available at failed trials, but this proof does not need to reinterpret them as feasibility answers.
 
+Before inserting a NO-based cap cut from Sections 18--19, retain its exact validity ceiling. It may refine a search at that grade or below; it cannot be silently reused at a higher grade. These tests supply an old-query separator without a representing measure, but their conditional gates do not replace the first-bearing margin used by the metric-search proof.
+
 For a separately returned competitor of grade \(v\), a valid lower bound \(\gamma\le\mu\) with \(v-\gamma<\delta\) certifies \(v=\mu\), because original grades are \(\delta\)-spaced. A first returned at \(U=\mu\), a candidate accompanied by this gap certificate, or a passing menu on a protected first-bearing branch is therefore an exact original recovery. Merely having positive moments, a small mean energy or a measure supported on integer words is not an independent optimality certificate above the first grade.
 
-All new convex optimization, moment separation, rational normal forms and flat algebraic extraction are classical. Source preparation retains Chapters 31 and 35's proved quantum costs and declared confidence. A passing menu uses \(h\) complete unary lists and their actual ordinary fibers; no hidden native-\(h\) call is introduced. The original polynomial-prefix option retains its separate native-\(u\) canonical cost (47.33). “One terminal” never means one internal quantum invocation.
+All new convex optimization, moment separation, rational normal forms, covariance/content formation and flat algebraic extraction are classical. Source preparation retains Chapters 31 and 35's proved quantum costs and declared confidence. A passing menu uses \(h\) complete unary lists and their actual ordinary fibers; no hidden native-\(h\) call is introduced. The inverse-covariance test adds the unary affine lists and ordinary inverse dimensions in (47.136); the content test adds the unary grade-ten lists and shared-budget tuples in (47.146), with a fully classical grade-one option. The original polynomial-prefix option retains its separate native-\(u\) canonical cost (47.33). “One terminal” never means one internal quantum invocation.
 
-For \(s=O(\log d)\), the physical monomial counts \(W\) and \(p\le W^2\) are strict quasipolynomial. With a quasipolynomial paid bank/cut count, appropriately bounded expanded bit lengths, and \(h=O(\log^2d)\), all stated operations have quasipolynomial total cost with a fixed exponent on the separate original height. No numerical original-energy scan, large integer-gap scan or implicit uncharged atom table occurs. The number of adaptive refinements is an additional parameter, not a consequence of the objective penalty.
+For \(s=O(\log d)\), the physical monomial counts \(W\) and \(p\le W^2\) are strict quasipolynomial. With a quasipolynomial paid bank/cut count, appropriately bounded expanded bit lengths, \(h=O(\log^2d)\), and any additional ordinary inverse-fiber dimensions also bounded by \(O(\log^2(2N))\), the stated operations have quasipolynomial total cost with a fixed exponent on the separate original height. No numerical original-energy scan, large integer-gap scan or implicit uncharged atom table occurs. The number of adaptive refinements is an additional parameter, not a consequence of the objective penalty.
 
-The completed advance is that failure in the constructed scalar-menu class now yields exact, normalized, positive original-energy moments on every input satisfying its source interfaces. The exact word-or-cut operations use that data without assuming an occupied center or a shortest-shell value lattice. What remains is a uniformly affordable way to force a useful terminal or a first-bearing passing menu. Singleton occupancy alone does not force flatness; an exact covariance rank is not a numerical near-rank; a cut that raises one dual witness's cost does not bound the number of future witnesses.
+The completed advance is that failure in the constructed scalar-menu class now yields exact, normalized, positive original-energy moments on every input satisfying its source interfaces. The exact word-or-cut operations use that data without assuming an occupied center or a shortest-shell value lattice. The new covariance and content statistics are acquired from these moments; their strict measured gates give further complete original word-or-old-query-cut operations. What remains is a uniformly affordable way to force a passing terminal or a first-bearing menu. Singleton occupancy alone does not force flatness; an exact covariance rank is not a numerical near-rank; a cut that raises one dual witness's cost does not bound the number of future witnesses.
 
 ### Sources and attribution
 
@@ -1355,5 +1561,7 @@ The quotient list contract and small physical fibers are the public peer [polyno
 The fixed-row union of unary lists and the rational whole-weight hypograph cuts are developed in [Bounded conjugate scalar menus and input affine-move banks](../../research-audits/global-unconditional-audit-2026-12-06/BOUNDED_CONJUGATE_SCALAR_MENUS_AND_INPUT_AFFINE_MOVE_BANKS.md), including its entire-shape appendix. The natural-dual acquisition and quantitative normalization argument are proved in [Positive dual moments from an automatic SOS Gram bound](../../research-audits/global-unconditional-audit-2026-12-06/POSITIVE_DUAL_MOMENTS_FROM_AN_AUTOMATIC_SOS_GRAM_BOUND.md). The [low-rank dual proof](../../research-audits/global-unconditional-audit-2026-12-06/LOW_RANK_DUAL_MOMENTS_AND_ORIGINAL_FIBER_CUTS.md) supplies the exact fiber and priced-cut operation and robust support-function search.
 
 [Exact integer-gap separation and flat original-word readout](../../research-audits/global-unconditional-audit-2026-12-06/EXACT_INTEGER_GAP_SEPARATION_AND_FLAT_ORIGINAL_WORD_READOUT.md) proves the complete integer-index oracle and original-coordinate atom/cut accounting. Flat extension itself is the theorem of [Curto--Fialkow, Theorems 1.1--1.2](https://cs.newpaltz.edu/~fialkowl/files/kmoment.pdf); the multiplication-algebra approach is developed in [Laurent--Rostalski, Theorem 8 and Section 2.2](https://optimization-online.org/wp-content/uploads/2010/08/2705.pdf). The repository's earlier Hankel and exact-inertia constructions are credited in that analytical source. No novelty is claimed for flat extraction.
+
+The two new moment-cap mechanisms are proved in [Inverse-covariance affine cap oracles and Schur residual readout](../../research-audits/global-unconditional-audit-2026-12-06/INVERSE_COVARIANCE_AFFINE_CAP_ORACLES_AND_SCHUR_RESIDUAL_READOUT.md) and [Content-normalized native moment caps and original-word cuts](../../research-audits/global-unconditional-audit-2026-12-06/CONTENT_NORMALIZED_NATIVE_MOMENT_CAPS_AND_ORIGINAL_WORD_CUTS.md). Their operative list imports are the preceding affine-2g theorem and [the complete integral unary ball through ten](../../research-audits/dyadic-single-row/A_SKIPPED_FROBENIUS_STEP_AND_THE_COMPLETE_UNARY_BALL_THROUGH_TEN.md). The deterministic grade-one terminal uses the prescribed-generator theorem of Lenstra--Silverberg under the proved ideal equality; the [public Hermitian covariance audit](../../research-audits/dyadic-single-row/HERMITIAN_COVARIANCE_AUDIT.md) records its distinction from a general prescribed-norm or cofactor search. These imports supply complete lists and their confidence costs; the actual-image, content and old-query arguments are given above.
 
 The quantitative field algorithms, canonical filtration, exact rational convex implementation, ordinary CVP and complete affine decoding retain their already proved contracts. This chapter develops the certificate and natural-moment alternatives together, including their exact original terminals. It supplies neither arbitrary thin SDP feasibility nor a universal termination theorem for repeated original cuts.
