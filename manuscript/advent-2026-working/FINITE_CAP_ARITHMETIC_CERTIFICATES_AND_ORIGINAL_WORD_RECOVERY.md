@@ -4,13 +4,15 @@ Alexander Kolpakov — Advent 2026
 
 Working Chapter 47, 11 December 2026.
 
-[Chapter 46](CONVEX_ORIGINAL_CAPS_AND_ACQUIRED_EQUATIONS.md) acquired a metric whose evaluation bound holds throughout a continuous convex cap. Actual lattice words satisfy additional inequalities. An integer \(t\), for example, always satisfies \(t(t-1)\ge0\), although real points between zero and one do not. This chapter allows a protecting metric to use that arithmetic information.
+[Chapter 46](CONVEX_ORIGINAL_CAPS_AND_ACQUIRED_EQUATIONS.md) acquired a metric whose evaluation bound holds throughout a continuous convex cap. Actual lattice words satisfy additional arithmetic inequalities: an integer \(t\) always has \(t(t-1)\ge0\), although the real interval between zero and one does not. This chapter uses such information in a finite polynomial certificate and retains the exact original source and objective.
 
-The construction has three distinct parts. First, acquire integrality on the entire written affine source. Second, optimize a finite, explicitly bounded class of polynomial certificates. Third, apply a complete original-word algorithm to the acquired metric. None of these parts presupposes the unknown finite shortest shell.
+There are now two acquired outcomes. A passing metric has a complete original-word algorithm: a canonical prefix, a scalar affine-ball list, or a small physical-fiber search. In a specifically constructed scalar-menu class, every failed test instead supplies exact rational normalized positive moment data whose original mean energy is at most the queried grid grade plus one quarter of the grade spacing. This second outcome is obtained by an explicit classical convex computation, without assuming a representing measure or a hidden shortest shell.
 
-The new metric optimization is classical. Its final algorithm can be the canonical-prefix algorithm developed in [Chapter 31](EXACT_CANONICAL_FILTRATIONS_BY_ELEMENTARY_MODIFICATIONS.md), the established unary affine-ball decoder, or a last canonical quotient followed by low-dimensional original-metric search. Which algorithm applies depends on the feature being protected.
+The moment data have further exact terminals. Small covariance rank leads to an original closest-vector problem; a flat moment matrix admits complete algebraic atom extraction; a negative polynomially weighted integer gap gives an original-valid cut. Each applicable terminal returns a verified original competitor or a cut with an explicit effect on the current dual objective. We prove these operations and their bit costs, including zero exclusions and all false candidates.
 
-A certificate degree and a budget are part of the written input. The resulting optimization is complete within that bounded class. It does not prove that the class passes on a first-bearing branch of every lattice. We will give an exact finite-cap example that passes, explain how first-only affine-move predicates enter without losing their exceptional words, and keep this remaining coverage requirement explicit.
+The ordinary physical certificate degree, the native coefficient rank and the original binary height remain separate. Metric and moment acquisition are classical after the stated source data are present. Their original-word algorithms use the quantum constructions already developed in [Chapter 31](EXACT_CANONICAL_FILTRATIONS_BY_ELEMENTARY_MODIFICATIONS.md), the complete unary decoder, and the charged ordinary CVP algorithms. No new quantum primitive is introduced.
+
+The distinction between a competitor and a first is essential. A candidate through the unknown first grade is a first; a candidate through a larger trial grade need not be. The chapter gives robust grade search when a first-bearing metric margin is proved. It does not guarantee low rank, flatness, a useful negative localizer or a bounded number of refinements on every failed test. These are the remaining requirements for turning the new acquired data into unrestricted exact minimum recovery.
 
 ## 1. Sources, targets, and three different dimensions
 
@@ -73,6 +75,13 @@ Here is the main conditional guarantee. For the bounded class constructed below,
 \]
 the algorithm recovers an original minimum at the stated finite cost. For the scalar and conjugate-feature terminals, explicit larger thresholds replace one. The algorithm does not need \(\mu\), a named protected word, or a test recognizing an occupied branch.
 
+**Acquired alternative at every queried grade.** Under the actual source and scalar-fiber interfaces of Section 12, choose the structural floors, budgets and independent radial budget as in Section 13. At every original grid grade \(U\), a bounded classical computation returns either a passing scalar menu or an exact rational functional \(\ell\) satisfying
+\[
+ \ell(1)=1,\qquad M_s(\ell)\succeq0,\qquad
+ \ell(q)\le U+\frac1{4D_q}.
+\]
+Here \(M_s(\ell)\) records the values \(\ell(y^{\alpha+\beta})\) for monomials of degree at most \(s\), and \(D_q\) clears the objective in the actual integer source coordinates. Its positivity means that \(\ell(p^2)\ge0\) through degree \(2s\); it does not by itself give a probability measure on original words. Sections 13--15 prove acquisition, and Sections 16--17 prove the exact word-or-cut terminals. The budget is constructed for this theorem, rather than being an arbitrary previously chosen finite budget.
+
 ## 2. Acquiring arithmetic inequalities and retaining exceptions
 
 An affine reading \(\ell\) is integral on \(\mathcal L\) precisely when its value at the supplied offset and its values on the difference basis are integers. This is an exact rational test. For every written integer \(k\),
@@ -80,7 +89,7 @@ An affine reading \(\ell\) is integral on \(\mathcal L\) precisely when its valu
  (\ell-k)(\ell-k-1)\ge0
  \tag{47.8}
 \]
-on all source words. Products of these gaps, squares, and nonnegative branch clauses are permitted when their degree and expanded list size are charged. A complete gap list over a numerical range \([-B,B]\) costs \(O(B+1)\) per reading; binary length alone does not pay that enumeration.
+on all source words. Products of these gaps, squares, and nonnegative branch clauses are permitted when their degree and expanded list size are charged. A complete gap list over a numerical range \([-B,B]\) costs \(O(B+1)\) per reading; binary length alone does not pay that enumeration. Section 17 later gives a different operation: exact separation of all integer indices in a dual moment query, without writing that entire primal predicate bank.
 
 The published singleton-chamber construction supplies short integral readings with polynomial numerical first-word range on its declared successful preprocessing event. This is useful input to (47.8). It does not supply the actual values of those readings at the isolated word.
 
@@ -91,7 +100,7 @@ There is a second source of predicates that is valid only on firsts. Here “fir
 \]
 The zero image is an exception, not evidence for this inequality. Solve \(Ax=-w\) rationally, test original membership and nonzeroness, and save any solution through the incumbent. For a finite move bank, put all such solutions in a separate candidate pool. Define \(\mathcal A\) to be the original firsts in the branch excluding that pool. Then every predicate (47.9) is valid on \(\mathcal A\). If an excluded word is first, it is already available for original comparison. Otherwise every first remains protected. No polynomial disjunction is needed.
 
-The move bank itself must be acquired. One priced construction is the public [low-rank affine-move portfolio](../../research-audits/dyadic-single-row/LOW_RANK_AFFINE_MOVES_AND_NECESSARY_INEQUALITIES_ON_FIRST_WORDS.md). For completeness, let \(M_0\) be a written ordinary rank-\(k\) correction lattice, let \(m_0=\mu(M_0)\), and verify \(\|A\|_{q\to q}\le C\). Through an incumbent at most \(m_0\), every lowering correction satisfies
+The move bank itself must be acquired. One priced construction is the public [low-rank affine-move portfolio](../../research-audits/dyadic-single-row/LOW_RANK_AFFINE_MOVES_AND_NECESSARY_INEQUALITIES_ON_FIRST_WORDS.md). For completeness, let \(M_0\) be a nonzero written ordinary rank-\(k\) correction lattice with \(k\ge1\), let \(m_0=\mu(M_0)\), and verify \(\|A\|_{q\to q}\le C\). Through an incumbent at most \(m_0\), every lowering correction satisfies
 \[
  \|w\|\le(C+1)\sqrt{m_0}.
 \]
@@ -100,13 +109,13 @@ Choose \(t=1+\lfloor2(C+1)\rfloor\). A closed ball of that radius contains at mo
  (1+C)^{O(k)}2^{O(k)}\operatorname{poly}(\text{written height},d).
  \tag{47.10}
 \]
-The numerical \(C\), every selected sublattice, and every rejected trial are charged. This proves acquisition of the predicates; it does not prove local optimality implies global optimality.
+For the rank-zero correction lattice, test its sole correction zero directly, without defining or computing a nonzero minimum. The numerical \(C\), every selected sublattice, and every rejected trial are charged. This proves acquisition of the predicates; it does not prove local optimality implies global optimality.
 
 ## 3. The whole-source coefficient module and the metric convention
 
 For (47.4), acquire
 \[
- \Lambda_g=\{P_0\in K[S]:\deg P_0\le T,\ 
+ \Lambda_g^{\rm un}=\{P_0\in K[S]:\deg P_0\le T,
                            P_0(g(Y(\mathcal L)))\subseteq R\}.
  \tag{47.11}
 \]
@@ -115,7 +124,7 @@ This is integrality on the entire unbounded source. In actual integer coordinate
  \alpha\in\mathbb Z_{\ge0}^d,\qquad |\alpha|\le e
  \tag{47.12}
 \]
-determine all forward differences. Integral values there are equivalent to integral values at every integer point, because all multivariate binomial coefficients are integers even at negative arguments. Clearing denominators and taking an integral dual by HNF gives \(\Lambda_g\).
+determine all forward differences. Integral values there are equivalent to integral values at every integer point, because all multivariate binomial coefficients are integers even at negative arguments. Clearing denominators and taking an integral dual by HNF gives \(\Lambda_g^{\rm un}\).
 
 The module has full native rank \(u\). Indeed a nonzero coefficient polynomial cannot vanish identically on the infinite image of a nonconstant affine line under \(g\circ Y\). The generic acquisition price is
 \[
@@ -123,6 +132,18 @@ The module has full native rank \(u\). Indeed a nonzero coefficient polynomial c
  \tag{47.13}
 \]
 This is independent of the auxiliary order \(s\). Faster unary q-ordering methods may be used under their established input hypotheses; they are not needed for the bound here.
+
+The feature (47.4) uses the centered variable \(S=g(Y)-z\), so its operative coefficient module must be transported into that basis. Define
+\[
+ \tau_zP(S)=P(S+z),\qquad
+ \Lambda_g:=\tau_z\Lambda_g^{\rm un}
+   =\{P_c:\deg P_c\le T,\ P_c(g(Y(\mathcal L))-z)\subseteq R\}.
+\]
+Indeed \(P_c=\tau_zP_{\rm old}\) satisfies
+\(P_c(g(Y)-z)=P_{\rm old}(g(Y))\), and the inverse is
+\(P_{\rm old}(T)=P_c(T-z)\). Apply this exact field translation to every acquired basis vector BEFORE forming coefficient Grams or running a canonical algorithm. If \(C_z\) is its ordinary rational coefficient matrix and \(B_{\rm un}\) the acquired ordinary basis, the centered basis is \(B_c=C_zB_{\rm un}\); a centered coefficient metric \(H_{\rm ord}\) therefore gives the actual Gram \(B_c^{\mathsf T}H_{\rm ord}B_c\). Equivalently its unshifted-coordinate metric is \(C_z^{\mathsf T}H_{\rm ord}C_z\).
+
+The translation is triangular with diagonal one over \(K\), and hence has ordinary determinant one. Thus the raw coefficient determinant is unchanged, although the basis and metric coordinates must be changed. Its binomial coefficients and powers of the written center have polynomial bit cost in the numerical degree and written heights. From this point onward, \(\Lambda_g\) denotes this centered module.
 
 We use one convention throughout this chapter. A positive Hermitian value matrix \(Q\) gives
 \[
@@ -298,7 +319,7 @@ After evaluation kills a term, it descends to the orthogonal quotient. Minimum-n
 \]
 that prefix is nonzero: the determinant scale of the whole module is the dimension-weighted geometric mean of the constituent squared scales.
 
-Choose a nonzero \(P_0\) in the prefix. Then \(P_0(g(X))\) is a nonzero polynomial of degree at most \(e\). Classical exact factorization over the specified field lists all its roots in \(K\). Invert \(Y\), and test actual source membership, original clauses, original energy and nonzeroness. Constants, false field roots and empty inverse images are all charged. Every protected nonzero word through \(U\) is returned on the canonical algorithm's complete-success event.
+Choose a nonzero centered polynomial \(P_c\) in the prefix. Then \(P_c(g(X)-z)\) is a nonzero polynomial of degree at most \(e\). Equivalently, first translate back to \(P_{\rm old}(T)=P_c(T-z)\in\Lambda_g^{\rm un}\) and factor \(P_{\rm old}(g(X))\). Classical exact factorization over the specified field lists all its roots in \(K\). Invert \(Y\), and test actual source membership, original clauses, original energy and nonzeroness. Constants, false field roots and empty inverse images are all charged. Every protected nonzero word through \(U\) is returned on the canonical algorithm's complete-success event.
 
 If \(\mathcal A\) is the full actual cap, this lists that cap apart from zero. If \(\mathcal A\) consists only of retained firsts, it need not list every other cap word. It need not recognize membership in \(\mathcal A\): the least verified original candidate is enough once one original first is present. The degree bound constrains \(|\mathcal A\cap C_U|\), counting zero if it belongs to the protected set, rather than the size of an unprotected cap.
 
@@ -378,7 +399,7 @@ Take \(\delta=3/4\), \(T=1\), \(z=1\), and \(Q=\operatorname{diag}(1/2,4)\). The
 \]
 The feature degree is one, the native coefficient rank is two, and the certificate degree is four. Its physical Gram size is \(\binom{N+2}{2}\).
 
-The actual coefficient module is \(R^2\), and \(H=\operatorname{diag}(2,1/4)\) has ordinary determinant \(2^{-N}\). Its strict prefix is explicitly \(R(X-1)\), recovering the original word.
+The actual coefficient module is \(R^2\), and \(H=\operatorname{diag}(2,1/4)\) has ordinary determinant \(2^{-N}\). Its strict prefix is explicitly \(RS\) in the centered variable; translating back gives \(R(X-1)\), recovering the original word.
 
 This witness can be made strict in the entire degree-two monomial Gram cone. Let \(C>0\) represent \((1+q_0)^2\), and choose
 \[
@@ -564,7 +585,7 @@ For an actual additive difference lattice \(A\), acquire
  \Gamma_0=R\,T_h(A)
  \tag{47.50}
 \]
-by applying \(T_h\) to its ordinary basis and taking all scalar rotations and HNF. If its ordinary rank is already at most \(2(h-1)\), direct exact physical CVP/SVP is affordable. Otherwise \(\Gamma_0\) has full native rank \(h\).
+by applying \(T_h\) to an ordinary basis of \(A\) and taking all scalar rotations and HNF. If the original additive source rank \(\operatorname{rank}_{\mathbb Z}A\) is at most \(2(h-1)\), direct exact physical CVP/SVP is affordable. Otherwise \(\Gamma_0\) has full native rank \(h\). This threshold concerns the source rank, not the ordinary rank of its scalar closure \(\Gamma_0\).
 
 The algebra behind this statement is useful. A nonzero operator
 \[
@@ -669,19 +690,659 @@ The formula includes \(c=1/2\). It exhibits exactly the rank-one covariance subt
 
 This is a benchmark only for a metric valid on the whole continuous box and for the displayed determinant sufficient gate. An original-energy cap can remove its corners. Lattice-valid predicates may fail at those corners even when they protect every actual target. Neither case is covered by this lower bound. No restriction on every possible last-quotient terminal is inferred.
 
-## 12. The acquired workflow and the remaining requirement
+## 12. Optimizing complete scalar weights and their centers
 
-The input data now specify a finite computation:
+The last-quotient construction can be replaced by a union of unary lists when the direction metric is diagonal in a fixed family of rows. This choice also makes the coverage objective linear. It is the class used for the failed-test theorem below; that theorem is not asserted for an arbitrary old determinant budget.
 
-1. Acquire an attained source, exact original objective, scalar packing or conjugate feature, and its whole-source integral coefficient module.
-2. Fix the protected target interpretation, saved exceptions, polynomial predicates, SOS order and coefficient budget.
-3. Optimize the bounded compatible mean class with exact rational cuts.
-4. Search original grades by binary length with the appropriate strict optimum margin.
-5. Use the polynomial-prefix, scalar affine-ball, or conjugate-fiber terminal and compare actual original words.
+Continue with the exact ordinary source and packing of Section 1. Write its packed image as \(w_0+A\), and take \(N\ge4\), \(1\le h\le N/2\). If \(d\le2(h-1)\), exact ordinary CVP already has the required cost. Otherwise Section 10 proves that
+\[
+ \Gamma=R\,T_h(A)
+ \tag{47.58}
+\]
+has full native rank \(h\). Fix an input-computable \(L\in\operatorname{GL}_h(K)\), before the grade search. Its rows \(\ell_i\) give actual nonzero ideals \(J_i=\ell_i\Gamma\). Applying the rows to the attained offset gives the known scalar offsets \(a_i=\ell_iT_h(w_0)\). Every value
+\(f_i(y)=\ell_iT_h(Y(y))\) lies in \(a_i+J_i\). A different row bank is a separately charged trial; an advantageous row basis is not supplied by notation.
 
-The ordinary polynomial degree controls the classical certificate Gram size. The feature controls the arithmetic module and quantum native rank. Original source height, all branch sizes, numerical degree parameters and every false call remain separate in the cost. Source preparation can use the quantum algorithms developed in Chapter 31 and [Chapter 35](MODULE_GAUSSIAN_PREPARATION_AND_INDEPENDENT_SHORT_VECTORS.md); the new bounded optimization does not introduce another quantum primitive.
+Use row coordinates for the value metric:
+\[
+ \widehat Q=
+ \begin{pmatrix}A_0&b^*\\ b&\operatorname{diag}(d_1,\ldots,d_h)\end{pmatrix}>0,
+ \qquad d_i\in K^+\text{ totally positive}.
+ \tag{47.59}
+\]
+Thus \(Q_{\rm val}=\operatorname{diag}(1,L)^*
+\widehat Q\operatorname{diag}(1,L)\). The conversion is exact. Bounds on its rational ordinary matrices convert using explicit operator bounds for \(L\) and \(L^{-1}\); their binary heights are paid.
 
-The missing universal implication is precise: one must show that a source-computable paid bank contains a first-bearing member whose written bounded certificate class passes one of these gates. A singleton first-shell chamber gives occupancy but not that inequality. A complete root or fiber algorithm gives readout but not a protecting metric. The degree-four example proves that arithmetic predicates can improve the metric class; it does not establish universal passage on high-minimum nonprincipal inputs.
+Let \(S\in K^+\) satisfy \(\widehat Q-\operatorname{diag}(S,0)\succeq0\). Complete the square:
+\[
+ s_0=A_0-\sum_i|b_i|^2/d_i\ge S,\qquad c_i=-b_i/d_i,
+ \qquad
+ \Psi_{\widehat Q}=\operatorname{av}s_0+
+                  \sum_iq_{d_i}(f_i-c_i).
+ \tag{47.60}
+\]
+Here \(s_0\) is field-valued; its average is a real scalar. This convention follows (47.59), whose lower-left block is \(b\).
+
+Introduce rational variables \(\rho_i\ge0\) with
+\[
+ \rho_i\le g_i(d_i):=\operatorname{Norm}(J_i)^{2/N}
+                            \operatorname{GM}(d_i),
+ \qquad \Phi=\operatorname{av}S+2\sum_i\rho_i.
+ \tag{47.61}
+\]
+If a certificate proves \(\Psi_{\widehat Q}\le1\) on the protected set and \(\Phi\ge1\), every protected word satisfies at least one
+\[
+ q_{d_i}(f_i-c_i)\le2g_i(d_i).
+ \tag{47.62}
+\]
+Indeed failure of all these inequalities would make their sum strictly greater than \(2\sum_i\rho_i\), contradicting (47.60)--(47.61).
+
+Run the complete closed-\(2g\) decoder on each actual \(J_i\), at center \(c_i-a_i\), then add \(a_i\) to each label. This is a union of \(h\) lists, not a Cartesian product. For every label solve the original equation \(f_i(y)=a_i+j\). Its homogeneous physical dimension is at most \(2(h-1)\) by the difference-operator argument in Section 10. Exact original CVP, with the original offset and forbidden-zero rule, finds its minimum. A fiber containing an original first supplies an original minimum even when its minimizing word leaves the auxiliary chamber. This does not promise to list all higher-grade protected words in a positive-dimensional fiber.
+
+At \(h=O(\log^2(2d))\), all such original CVPs have cost \(2^{O(h)}\), and only unary quantum list algorithms are used after metric acquisition. The native rank \(h\) need not be passed to a canonical-filtration computation. All labels, false fibers and completeness probabilities are charged.
+
+### A rational separation oracle for the entire weight
+
+Each \(g_i\) is a positive multiple of a geometric mean, hence concave and homogeneous on its positive cone. Its hypograph is convex. Moreover
+\[
+ g_i(d_i)^N=\operatorname{Norm}(J_i)^2
+                  \operatorname{Norm}_{K/\mathbb Q}(d_i)\in\mathbb Q_{>0}.
+ \tag{47.63}
+\]
+This permits exact separation without isolating radicals in the cutting loop. At a rational field point \(d_0>0\) and rational \(\rho_0\ge0\), compare their \(N\)th powers. If \(\rho_0^N>R_0:=g_i(d_0)^N\), put
+\[
+ \Delta=\rho_0^N-R_0,\quad
+ \epsilon_0=\frac{\Delta}{N\max(1,\rho_0)^{N-1}},
+ \quad u_0=\rho_0-\epsilon_0/2.
+ \tag{47.64}
+\]
+The difference-of-powers formula gives
+\(\epsilon_0\le\rho_0-g_i(d_0)\), so
+\(g_i(d_0)<u_0<\rho_0\). For every positive \(d\), AM--GM gives
+\[
+ g_i(d)\le g_i(d_0)\operatorname{av}(d/d_0)
+             <u_0\operatorname{av}(d/d_0).
+ \tag{47.65}
+\]
+Consequently \(\rho_i\le u_0\operatorname{av}(d_i/d_0)\) is a valid rational separating halfspace. Field inversion and trace compute all its coefficients. Their lengths are polynomial in the query and ideal bit lengths, even for a very small rational violation. Equality in (47.63) is accepted. Nonpositive proposed weights are first separated by their rational matrix floors.
+
+Keep explicit floors and upper budgets on the ordinary compatible matrices:
+\[
+ \epsilon I\preceq\widehat Q_{\rm ord},S_{\rm ord}\preceq MI,\qquad
+ \widehat Q_{\rm ord}-\operatorname{diag}(S_{\rm ord},0)\succeq\epsilon I.
+ \tag{47.66}
+\]
+For \(j_i=\operatorname{Norm}(J_i)^{2/N}\), exact power comparisons acquire
+\(0<j_i^-\le j_i\le j_i^+\le2j_i^-\). Add
+\(0\le\rho_i\le Mj_i^+\), as well as (47.61). The bounds are written in the row coordinates and include the actual \(L\). The fixed rows, rather than their condition number or an assumed small image index, are the source data of this class.
+
+All these constraints have exact rational cuts and a strict rational baseline constructed in the next section. Maximizing \(\Phi\) is a linear convex optimization problem. For a compact class with known baseline ball, mixing an optimum with the baseline loses at most \(\eta P_{\max}\) and creates an \(\eta\)-multiple of that ball. A further shrink by the norm of the linear objective gives a known ball within any prescribed additive optimum error. The rounded rational algorithm of Section 5 therefore applies with additive objective accuracy and exact returned feasibility.
+
+We now choose the radial budget and SOS treatment more carefully. This is what makes a failed metric test supply normalized positive moments, rather than an arbitrary coefficient functional.
+
+## 13. An automatic bound for the SOS Gram
+
+The determinant class of Sections 4--11 remains valid with its stated budgets. We now construct a different class for the linear scalar-menu objective: keep the non-SOS budgets, but derive the SOS Gram bound from the identity. This change is responsible for the positive dual alternative.
+
+Continue with the actual integer coordinates \(y\in\mathbb Z^d\), the original objective (47.2), and the fixed protected subset from Section 1. Write \(y_{\rm forbid}\) for the known coordinate of an excluded original zero when it lies in this source.
+
+Let \(U_{\max}\ge0\) be a written incumbent. Choose an integer \(D_q\ge1\) clearing every coefficient of the original \(q\) in these actual coordinates and the incumbent. Put
+\[
+ \delta=D_q^{-1},\qquad U=j\delta,\qquad
+ 0\le j\le D_qU_{\max}.
+ \tag{47.67}
+\]
+The queried grade itself is on this grid. Thus two different original objective values differ by at least \(\delta\). A possible admissible zero objective is tested directly before positive-grade search, as in the ordinary-affine-source adapter.
+
+Fix physical SOS order \(s\ge1\), the full monomial column \(v_s\), and
+\[
+ W=\binom{d+s}{s},\quad p=\binom{d+2s}{2s},\quad
+ A(q)=(1+q)^s,\quad A_U=(1+U)^s.
+ \tag{47.68}
+\]
+These are ordinary physical polynomial dimensions. They are unrelated to the native module rank of the scalar decoder.
+
+The non-SOS variables \(b\) are those of the scalar-menu class of Section 12: a compatible Hermitian feature matrix, a Schur lower scalar \(S\), scalar shape variables and their geometric-mean hypograph variables, a radial multiplier \(\nu\), and independent predicate multipliers \(\mu_j\). Their rational objective is
+\[
+ \Phi(b)=\operatorname{av}S+2\sum_i\rho_i.
+ \tag{47.69}
+\]
+The exact rational mean feature polynomial is denoted \(\Psi_b(y)\). The fixed predicates \(h_j(y)\), of degree at most \(2s\), have proved signs on the protected target subset through \(U_{\max}\). First-only exceptions are pooled separately. Their signs on all real points are not required.
+
+Let \(\mathcal B\) retain all structural equalities, positive metric floors, upper metric and shape budgets, geometric-mean hypographs, and independent intervals
+\[
+ 0\le\nu\le B_\nu,\qquad 0\le\mu_j\le B_j.
+ \tag{47.70}
+\]
+It has no SOS variable. It is compact, convex, and supplied with the rational strict baseline and exact separation contracts of Section 12 and the baseline below. All its bounds are fixed before the grade search.
+
+Introduce a symmetric \(W\)-by-\(W\) matrix \(Z\), and impose
+\[
+ \Psi_b-\nu(A(q)-A_{U_{\max}})
+       +\sum_j\mu_jh_j+v_s^tZv_s=1,
+ \qquad
+ Z_U=Z+\nu(A_{U_{\max}}-A_U)e_0e_0^t\succeq0.
+ \tag{47.71}
+\]
+There is NO independent upper or lower norm budget on \(Z\). In the variables \(b,Z_U\), this is
+\[
+ E_U(b,Z_U):=\Psi_b+\nu(A_U-A(q))
+                  +\sum_j\mu_jh_j+v_s^tZ_Uv_s=1,
+ \qquad Z_U\succeq0.
+ \tag{47.72}
+\]
+On every protected word with \(q\le U\), these equations imply \(\Psi_b\le1\). A feasible \(\Phi\ge1\) therefore gives the already proved union of unary scalar lists and exact original fibers. Its coverage proof is Section 12, independently of any dual moments.
+
+### Choosing the structural point and radial budget
+
+The positive radial Gram construction gives a rational matrix
+\[
+ C\succ0,\qquad v_s^tCv_s=A(q),
+ \tag{47.73}
+\]
+with a rational positive lower eigenvalue bound of polynomial logarithmic height. An affine positive original quadratic causes no difficulty: \(1+q\) has a positive definite homogenized quadratic Gram, and its multinomial expansion gives (47.73).
+
+Construct the baseline before imposing any passing gate, as in Section 4. In row coordinates it has
+\[
+ \nu_0=\frac1{4A_{U_{\max}}},\quad
+ \widehat Q_0=t_0I,\quad S_0=t_0/2,\quad
+ \rho_{i,0}=t_0j_i^-/4,
+ \tag{47.74}
+\]
+where \(j_i^-\) is a positive rational lower bound for the actual ideal scale. Explicitly, take a rational \(c_0>0\) with \(C\succeq c_0I\), a coefficient Gram \(H_F\succeq0\) for the identity feature metric with norm bound \(B_F\), and coefficient Grams \(H_j\) for the predicates with norm bounds \(B'_j\). For \(m>0\) predicates one may take
+\[
+ t_0=\frac{\nu_0c_0}{8(1+B_F)},\qquad
+ \mu_{j,0}=\min\left\{\frac{B_j}{4},
+                  \frac{\nu_0c_0}{16m(1+B'_j)}\right\}.
+\]
+Omit zero-budget predicates and the multiplier formula when \(m=0\). Then
+\(Z_0=(3/4)e_0e_0^t+\nu_0C-t_0H_F-\sum_j\mu_{j,0}H_j\)
+has lower bound \((13\nu_0c_0/16)I+(3/4)e_0e_0^t\). In particular its fixed \(Z_0\) satisfies
+\[
+ Z_0\succeq\epsilon_0 I,\qquad
+ Z_{U,0}\succeq\epsilon_0 I\quad(0\le U\le U_{\max})
+ \tag{47.75}
+\]
+for a written rational \(\epsilon_0>0\). This baseline and \(\nu_0\) do not depend on the later choice of \(B_\nu\). Its objective \(\Phi_0\) is nonnegative.
+
+Choose the other budgets to contain both this baseline strictly and the following fixed structural point:
+\[
+ \widehat Q_*=tI,\quad S_*=t/2,\quad
+ d_{i,*}=t,\quad \rho_{i,*}=tj_i^-/4,\quad t\ge4.
+ \tag{47.76}
+\]
+The positive floors are chosen below the baseline margins. The Schur and hypograph constraints at (47.76) have slack, and
+\(\Phi_*:=\Phi(b_*)\ge t/2\ge2\).
+This point need not satisfy the polynomial identity. It is used only inside the structural support function.
+
+Let \(H_*\succeq0\) be the rational coefficient Gram for \(\Psi_*\) in \(v_s\). It exists because \(\Psi_*\) is a positive quadratic mean evaluation of actual affine features. Set
+\[
+ \kappa=2+\operatorname{tr}(C^{-1}H_*)\ge2.
+ \tag{47.77}
+\]
+The largest eigenvalue of \(C^{-1/2}H_*C^{-1/2}\) is at most its trace. Consequently
+\[
+ \kappa C-H_*\succeq2C,\qquad
+ \kappa A(q)-\Psi_*\ \hbox{is SOS of degree at most }2s.
+ \tag{47.78}
+\]
+All data in (47.76)--(47.78) are fixed before the radial budget. Define
+\[
+ w_{\min}=\frac1{4\kappa A_{U_{\max}}},\qquad
+ B_\nu\ge
+ \max\left\{\kappa+1,\ \nu_0+\frac8{\delta w_{\min}}\right\}.
+ \tag{47.79}
+\]
+This has polynomial logarithmic height in the expanded original data. Its numerical magnitude is not enumerated. The independence of the interval (47.70) for \(\nu\) is essential below.
+
+### A rational reference that bounds every feasible Gram
+
+An explicit rational positive definite reference moment matrix suffices. Let
+\[
+ \mathcal N_s=\{\alpha\in\mathbb Z_{\ge0}^d:|\alpha|\le s\}.
+ \tag{47.80}
+\]
+There are \(W\) nodes. The evaluation matrix
+\(V_{\alpha,\beta}=\alpha^\beta\), for \(\alpha,\beta\in\mathcal N_s\), is invertible. Indeed the multivariate Newton polynomials
+\(\prod_i\binom{y_i}{\beta_i}\), ordered by total degree and a compatible refinement, have triangular evaluation matrix with diagonal one on these nodes. Their change of basis from monomials is invertible over \(\mathbb Q\).
+
+Define the rational reference functional and its moment matrix by
+\[
+ L_{\rm ref}(f)=W^{-1}\sum_{\alpha\in\mathcal N_s}f(\alpha),
+ \qquad M_{\rm ref}=W^{-1}V^tV\succ0.
+ \tag{47.81}
+\]
+Put \(H=\max(1,s)^{2s}\). Every reference moment through degree \(2s\) has absolute value at most \(H\). Since \(V\) is an invertible integer matrix,
+\[
+ \det M_{\rm ref}\ge W^{-W},\quad
+ \operatorname{tr}M_{\rm ref}\le WH,\quad
+ \lambda_{\min}(M_{\rm ref})
+ \ge\lambda_{\rm ref}:=\frac{W^{-W}}{(WH)^{W-1}}>0.
+ \tag{47.82}
+\]
+The formula also covers \(W=1\). We only use this reference for finite-dimensional conditioning; its nodes need not be actual cap points.
+
+For a feasible identity, put
+\[
+ R_U=1-\Psi_b+\nu(A(q)-A_U)-\sum_j\mu_jh_j
+       =v_s^tZ_Uv_s.
+ \tag{47.83}
+\]
+The bounded variables \(b\), their fixed coefficient maps and \(0\le U\le U_{\max}\) supply a rational uniform bound
+\(\|\operatorname{coeff}R_U\|_1\le B_R\).
+It has polynomial logarithmic height. Thus
+\[
+ 0\le\operatorname{tr}(Z_UM_{\rm ref})
+       =L_{\rm ref}(R_U)\le B_RH,\qquad
+ \|Z_U\|_{\rm op}\le\operatorname{tr}Z_U
+       \le B_RH/\lambda_{\rm ref}.
+ \tag{47.84}
+\]
+Also \(\|Z\|_{\rm op}\le B_RH/\lambda_{\rm ref}
++B_\nu A_{U_{\max}}\).
+
+For primal numerical optimization one may therefore add the redundant fixed bound
+\[
+ -M_ZI\preceq Z\preceq M_ZI,\qquad
+ M_Z=2\left(1+B_RH/\lambda_{\rm ref}
+                         +B_\nu A_{U_{\max}}\right).
+ \tag{47.85}
+\]
+It excludes no feasible identity at any grade and leaves strict upper-budget room. The original compensated variable \(Z\), rather than \(Z_U\), is bounded, so nesting as \(U\) decreases is preserved.
+
+This is a bound for solving the primal. Its artificially bounded dual is NOT the dual used below. Replacing the natural SOS support by a finite matrix budget would destroy the automatic PSD conclusion.
+
+## 14. Acquiring the natural positive dual
+
+For a real functional \(\Lambda\) on polynomials through degree \(2s\), let \(w=\Lambda(1)\) and
+\[
+ M_s(\Lambda)_{\alpha,\beta}=\Lambda(y^{\alpha+\beta}).
+ \tag{47.86}
+\]
+Dualizing only the coefficient identity (47.72), with \(Z_U\succeq0\) unbounded, gives the natural dual
+\[
+ D_U(\Lambda)=
+ \begin{cases}
+ f_U(\Lambda),&M_s(\Lambda)\succeq0,\\
+ +\infty,&\text{otherwise},
+ \end{cases}
+ \tag{47.87}
+\]
+where the everywhere finite function is
+\[
+ f_U(\Lambda)=w+\sup_{b\in\mathcal B}
+ \left[\Phi(b)-\Lambda(\Psi_b)
+       +\nu\{\Lambda A(q)-A_Uw\}
+       -\sum_j\mu_j\Lambda h_j\right].
+ \tag{47.88}
+\]
+For PSD \(M_s\), the supremum of \(-\operatorname{tr}(Z_UM_s)\) over \(Z_U\succeq0\) is zero. For a negative quadratic-form direction it is infinite. This proves (47.87) exactly.
+
+The primal feasible set is compact after the redundant bound (47.85), and its strict baseline is in the relative interior before imposing the coefficient identity. More explicitly, every coefficient polynomial \(p\) has a symmetric rational Gram \(G_p\) with
+\[
+ v_s^tG_pv_s=p,\qquad
+ \|G_p\|_F\le\|\operatorname{coeff}p\|_2.
+ \tag{47.89}
+\]
+Choose one monomial split for each coefficient, with half entries off the diagonal; different monomial sums occupy different pairs. Perturbing only \(Z_{U,0}\) by \(G_p\) realizes an entire coefficient ball around \(E_U=1\), without leaving its PSD cone. This is the equality-constraint qualification for finite-dimensional convex strong duality. Equivalently, the concave primal value as a function of the coefficient right side is finite in a neighborhood of 1 and has a supporting hyperplane there. The uniform bound (47.84), also valid for bounded perturbations of that right side, supplies local compactness. It follows that
+\[
+ \max\{\Phi:E_U=1\}=\min_\Lambda D_U(\Lambda).
+ \tag{47.90}
+\]
+
+Write \(\rho=\epsilon_0/2\). Choosing the perturbation in (47.89) opposite \(\Lambda\) shows, on the finite cone,
+\[
+ D_U(\Lambda)\ge\Phi_0+\rho\|\Lambda\|_2.
+ \tag{47.91}
+\]
+Take a rational \(P_{\max}\ge\max_{\mathcal B}\Phi\). Since \(D_U(0)\le P_{\max}\), the minimum is attained, and every minimizer lies in
+\[
+ \|\Lambda_*\|<R,\qquad
+ R=(P_{\max}-\Phi_0+1)/\rho.
+ \tag{47.92}
+\]
+The cone extension \(D_U\) is lower semicontinuous and coercive. It is not claimed to be a finite Lipschitz function outside the PSD cone.
+
+### A paid rational near-minimizer, even at a singular optimum
+
+The non-SOS support function \(f_U\) IS globally Lipschitz. Its affine slopes are the coefficient vectors of
+\[
+ 1-\Psi_b+\nu(A(q)-A_U)-\sum_j\mu_jh_j.
+ \tag{47.93}
+\]
+The fixed budgets give a rational bound \(K\ge1\) for their Euclidean norms, uniformly over all grades. Its logarithmic height is polynomial in the expanded data.
+
+We give the interior needed by the bounded rounded-ellipsoid contract. Regard \(L_{\rm ref}\) in (47.81) as a coefficient vector \(y_{\rm ref}\in\mathbb Q^p\), and put
+\[
+ \alpha=\frac{R}{8(1+\|y_{\rm ref}\|_1)},\qquad
+ \Lambda_G=\alpha L_{\rm ref},\qquad
+ b_G=\min\left\{R/8,\frac{\alpha\lambda_{\rm ref}}{2W}\right\}.
+ \tag{47.94}
+\]
+Then \(\|\Lambda_G\|\le R/8\) and \(M_s(\Lambda_G)\succeq
+\alpha\lambda_{\rm ref}I\). A perturbation \(\Delta\Lambda\) changes the moment matrix by operator norm at most \(W\|\Delta\Lambda\|_2\). Therefore the ball of radius \(b_G\) around \(\Lambda_G\) is entirely in the PSD cone and in the norm ball of radius \(R/4\).
+
+For a desired level slack \(a>0\), take
+\[
+ H_0=1+P_{\max}+|\Phi_0|+KR,\quad
+ \eta=\min(1/4,a/(8H_0)),\quad
+ \Lambda_\eta=(1-\eta)\Lambda_*+\eta\Lambda_G.
+ \tag{47.95}
+\]
+Since \(f_U(\Lambda_G)\le P_{\max}+KR/8\) and the optimum is at least \(\Phi_0\), convexity gives
+\(f_U(\Lambda_\eta)\le D_*+a/8\).
+Convexity of the PSD cone and the ball in (47.94) give a ball of radius \(\eta b_G\) around \(\Lambda_\eta\) inside that cone. Consequently, for every threshold \(\tau\ge D_*+a\), the exact sublevel inside \(\|\Lambda\|\le2R\) contains a ball of radius
+\[
+ r_a=\min\{\eta b_G/2,\ a/(8K),\ R/4\}.
+ \tag{47.96}
+\]
+Its logarithmic reciprocal is polynomial in the expanded data and \(\log(1/a)\). No positive eigenvalue of an unknown optimal moment matrix is assumed.
+
+At a rational query, first separate the outer ball and the exact moment PSD constraint. A rational negative LDL witness gives a linear coefficient cut for the latter. At an accepted PSD point \(\Lambda\), maximize the linear expression in (47.88) over \(\mathcal B\) to additive error \(\epsilon\), returning an EXACTLY FEASIBLE rational \(b\). The inherited known-ball optimizer applies: \(\mathcal B\) has the structural strict point, and all objective coefficients have the written query height. Its geometric-mean cone separators are rational, and no exact optimum on a thin boundary is required.
+
+Let \(L\) be the value of (47.88) at this \(b\), and let \(g\) be the coefficient vector (47.93) for this \(b\). Then
+\[
+ L\le f_U(\Lambda)\le L+\epsilon.
+ \tag{47.97}
+\]
+If \(L>\tau\), the exact cut
+\[
+ g\cdot(\Lambda'-\Lambda)\le\tau-L<0
+ \tag{47.98}
+\]
+contains every natural-dual point with \(D_U(\Lambda')\le\tau\).
+For \(g=0\) the level is empty. Otherwise its weaker central cut suffices. If \(L\le\tau\), return an approximate YES with an exact rational PSD point satisfying \(D_U(\Lambda)\le\tau+\epsilon\).
+
+Using (47.96), a fixed rounded-ellipsoid clock with no YES implies \(D_*>\tau-a\). Run the robust threshold bisection with \(a=\epsilon=\varepsilon/16\), initial bounds \(\Phi_0,P_{\max}\), and stored witness \(\Lambda=0\). A YES replaces the upper bound by \(\min(\mathrm{UB},\tau+\epsilon)\); a timed NO replaces the lower bound by \(\max(\mathrm{LB},\tau-a)\). The interval width is at most half its previous width plus \(\varepsilon/16\). Stopping at width \(\varepsilon/2\) returns an exact rational PSD functional with
+\[
+ D_U(\Lambda)\le D_*+\varepsilon/2.
+ \tag{47.99}
+\]
+The stored upper bound is a sound certificate of this objective estimate; the support maximum need not be evaluated exactly.
+
+All inner and outer queries, cuts and endpoints are rational. Rounded ellipsoid arithmetic bounds the query heights; the inner objective and accuracy then have polynomial written heights. The complete cost is a fixed polynomial in \(p,W\), the structural dimensions, coefficient and budget bit lengths, and \(\log(1/\varepsilon)\). All false threshold calls use the same finite clocks. This is the bounded-dual acquisition engine applied to the natural PSD cone, with the interior (47.94)--(47.96) supplied explicitly.
+
+## 15. Positive mass and the original energy bound
+
+Suppose the acquired functional has a certified upper bound
+\[
+ D_U(\Lambda)\le5/4.
+ \tag{47.100}
+\]
+Its moment matrix is exactly PSD, so \(w\ge0\). Test (47.88) at the fixed point (47.76), with \(\nu=\kappa\) and all \(\mu_j=0\). Equations (47.78) and PSD positivity give
+\[
+ D_U(\Lambda)\ge
+ \Phi_*+(1-\kappa A_U)w.
+ \tag{47.101}
+\]
+Since \(\Phi_*\ge2\), \(\kappa\ge2\), and \(A_U\ge1\),
+\[
+ w\ge\frac{3}{4(\kappa A_U-1)}
+       \ge \frac1{4\kappa A_{U_{\max}}}=w_{\min}>0.
+ \tag{47.102}
+\]
+Thus \(\ell=\Lambda/w\) is an exactly normalized positive truncated moment functional. PSD alone would not imply \(w>0\); (47.101) is the needed additional argument.
+
+The full Lagrangian expression at the actual strict primal baseline equals \(\Phi_0\), because \(E_U=1\). Now hold its \(Z_{U,0}\) and all other variables fixed and vary only \(\nu\) upward in its independent interval. This is legal in the unbounded structural support; it does not require the perturbed coefficient identity. It gives
+\[
+ D_U(\Lambda)\ge
+ \Phi_0+(B_\nu-\nu_0)
+          [\,\Lambda A(q)-A_Uw\,]_+.
+ \tag{47.103}
+\]
+The fixed \(Z_{U,0}\) contributes a nonpositive term to the full support, which is allowed; equivalently one may use it as a lower test before eliminating the SOS supremum. With (47.100), \(\Phi_0\ge0\), (47.102), and (47.79),
+\[
+ \ell A(q)\le A_U+
+ \frac{5}{4(B_\nu-\nu_0)w_{\min}}
+ \le A_U+5\delta/32
+ < A_U+\delta/4.
+ \tag{47.104}
+\]
+There is no circular dependence: \(Q_*,\kappa,w_{\min},\nu_0\) are fixed before \(B_\nu\), and the baseline uses the same \(\nu_0\).
+
+### Jensen inside the available truncated degree
+
+The required Jensen inequality follows inside the available truncated degree. Since \(q\) is a globally nonnegative quadratic, it is SOS, and \(\ell(q)\ge0\). Put
+\[
+ T=1+q,\qquad a=1+\ell(q)\ge1.
+ \tag{47.105}
+\]
+For \(s\ge2\), the exact identity
+\[
+ T^s-a^s-sa^{s-1}(T-a)
+  =(T-a)^2\sum_{j=0}^{s-2}(j+1)a^jT^{s-2-j}
+ \tag{47.106}
+\]
+is SOS of degree at most \(2s\). Indeed \(T\) and every nonnegative integer power of \(T\) are SOS, and all scalar coefficients on the right are nonnegative. Applying \(\ell\), with \(\ell(T-a)=0\), gives
+\[
+ \ell((1+q)^s)\ge(1+\ell q)^s.
+ \tag{47.107}
+\]
+For \(s=1\) this is equality. No representing measure, moment extension or univariate integral representation is used.
+
+The derivative of \((1+x)^s\) is at least one for \(x\ge0\). Combining (47.104)--(47.107) therefore yields
+\[
+ \ell(q)\le U+\delta/4.
+ \tag{47.108}
+\]
+The weaker \(\delta/4\) margin is retained for later use. The functional and all its first/second moments are exact rationals.
+
+### The complete passing-menu or positive-moment algorithm
+
+The primal with the redundant bound (47.85) has exactly the natural primal optimum, and the same uniform strict baseline. Its known-ball optimizer returns a feasible rational certificate within any fixed additive accuracy. Take accuracy at most \(1/16\). If its exact \(\Phi\ge1\), run the established scalar-menu readout when that trial is selected for readout.
+
+Otherwise the primal optimum is less than \(1+1/16\). By (47.90), acquiring a natural dual within \(1/16\) produces a certified bound below \(9/8<5/4\). Equations (47.102) and (47.108) then apply. This gives, on every paid trial, either a passing actual menu or an exact rational functional satisfying
+\[
+ \ell(1)=1,\qquad M_s(\ell)\succeq0,\qquad
+ \ell(q)\le U+\delta/4.
+ \tag{47.109}
+\]
+No separate numerical rank reconstruction is part of this assertion. A rational matrix can have full rank even when it is close to a singular matrix.
+
+All source preparation, actual ideals, row data and any prior quantum calls retain their original costs. The two convex optimizations and moment tests added here are deterministic classical. The scalar decoder remains the established unary quantum operation; ordinary small-dimensional fiber CVP has its independently priced cost.
+
+## 16. Small covariance rank gives an original word or a cut
+
+Form the exact covariance
+\(\Sigma_{ij}=\ell(y_iy_j)-\ell(y_i)\ell(y_j)\succeq0\).
+When its rank is \(k\) within the paid ordinary-CVP dimension limit, the complete low-rank alternative applies with the following grid refinement.
+
+For this terminal the original optimization domain is the full supplied affine lattice, apart from its stated forbidden zero. Auxiliary branch clauses may be dropped when seeking an original competitor. If the original problem itself imposes further constraints, the fiber minimum needs a separately paid constrained solver; an unconstrained but inadmissible fiber word is not accepted as a solution of that original problem.
+
+Acquire the saturated integer row lattice of \(\ker_{\mathbb Q}\Sigma\), with basis \(T_0\), and put \(m=\ell(y)\). If any component \(a\) of \(T_0m\) is nonintegral, its zero-variance reading gives
+\[
+ \ell((t y-\lfloor a\rfloor)(t y-\lfloor a\rfloor-1))
+       =(a-\lfloor a\rfloor)(a-\lfloor a\rfloor-1)<0.
+ \tag{47.110}
+\]
+This is a valid original integer-word cut. Otherwise \(a=T_0m\) is integral. The integer row lattice of the rational kernel is saturated: an integer row with a nonzero multiple in it already belongs to it. Its Smith factors are therefore all one, so \(T_0\mathbb Z^d=\mathbb Z^{d-k}\). Rational elimination and saturation acquire these rows with polynomial written heights. This gives the actual nonempty affine fiber
+\[
+ C=\{y\in\mathbb Z^d:T_0y=a\}.
+ \tag{47.111}
+\]
+Minimize the ORIGINAL objective on it, excluding \(y_{\rm forbid}\) when necessary, using the exact ordinary rank-\(k\) CVP contract. For an excluded minimizer, nonzero parity-coset CVPs and exact tie checks keep cost \(2^{O(k)}\); homogeneous SVP is used only when the original objective is centered at that point.
+
+If its allowed minimum \(\mu_C\le U\), return the verified original minimizers. If \(\mu_C>U\), (47.67) gives \(\mu_C\ge U+\delta\). The globally valid polynomial
+\[
+ h_C=q-\mu_C+\max(1,\mu_C)\|T_0y-a\|^2
+ \tag{47.112}
+\]
+then satisfies
+\[
+ \ell(h_C)=\ell(q)-\mu_C\le-3\delta/4.
+ \tag{47.113}
+\]
+Validity holds inside \(C\) by its exact original minimum, and outside \(C\) because its integer residual has squared norm at least one and \(q\ge0\).
+
+A rank-zero fiber containing only the forbidden original zero instead uses
+\(\|T_0y-a\|^2-1\), with expectation \(-1\). All these are actual original-coordinate cuts. Their validity does not presume that (47.111) contains an unknown first. At \(U=\mu\), a returned original word is a first; at a larger grade it is an actual competitor.
+
+The one-step cost is \(2^{O(k)}\) times a fixed polynomial in the written source and moment bits. For \(k=O(\log^2(2d))\), this is strict quasipolynomial. Every false and forbidden-point case is included.
+
+## 17. All integer gaps and the exact flat-moment terminal
+
+Low covariance rank is not the only checkable structure. A negative polynomially weighted integer gap gives a valid cut without any representation by atoms. When an exact moment matrix is flat, rational multiplication algebra extracts every atom and either verifies an original word or supplies such a cut.
+
+### Separating every adjacent-integer gap
+
+Fix one ORIGINAL coordinate \(x=y_j\), and let \(v\) contain every monomial through degree \(s-1\), with \(m=\binom{d+s-1}{s-1}\) entries. From the available moments form
+\[
+ A_i=\ell(x^ivv^{\mathsf T})\quad(i=0,1,2),\qquad
+ H(a)=A_2-(2a+1)A_1+(a^2+a)A_0.
+ \tag{47.114}
+\]
+The assertion \(H(a)\succeq0\) means
+\(\ell(p^2(x-a)(x-a-1))\ge0\) for every polynomial \(p\) in this written space. We can separate these inequalities for ALL integers \(a\), without enumerating a numerical coordinate interval.
+
+Compute the exact bivariate polynomial
+\[
+ \det(I+uH(T))=\sum_{k=0}^m c_k(T)u^k,\qquad
+ r=\max\{k:c_k\not\equiv0\},\qquad f(T)=c_r(T).
+ \tag{47.115}
+\]
+There are \(O(m^2)\) coefficients because \(\deg c_k\le2k\). Fraction-free polynomial arithmetic, or bounded-degree exact interpolation, computes them in polynomial written cost and height.
+
+For every real \(T\), symmetry gives real eigenvalues and
+\(\det(I+uH(T))=\prod_i(1+u\lambda_i(T))\). Its degree in \(u\) equals the rank of \(H(T)\): the product of its nonzero eigenvalues cannot vanish. Therefore the rank is at most \(r\) everywhere and equals \(r\) whenever \(f(T)\ne0\).
+
+If \(r=0\), \(H\) is identically zero. Otherwise \(f\ne0\), \(\deg f\le2r\), and the inertia of \(H(T)\) is constant on each open interval between consecutive real roots of \(f\). A change in a nonzero eigenvalue's sign would force a rank decrease. Test one integer in each interval containing an integer, and separately every integer root of \(f\). There are at most \(4r+1\) tests.
+
+Exact real-root isolation and algebraic floor/ceiling tests find these integers, including in unbounded intervals. Root magnitude and separation bounds have polynomial binary height in the coefficients of \(f\). Exact rational LDL at a test point either confirms PSD or returns \(w\in\mathbb Q^m\) with \(w^{\mathsf T}H(a)w<0\). In the latter case
+\[
+ h(y)=(w^{\mathsf T}v(y))^2(y_j-a)(y_j-a-1)
+ \tag{47.116}
+\]
+is nonnegative on every original integer word, has degree at most \(2s\), and satisfies \(\ell(h)<0\). Its expanded coefficients have polynomial written height.
+
+Run this oracle for each original coordinate. It is exact separation in moment space for infinitely many integer indices and all square multipliers in a finite written space. It does not solve arbitrary thin SDP feasibility, force a low rank, or imply that nonflat moments have an underlying measure. The final subsection below explains its finite-budget insertion.
+
+This also resolves a common integrality pitfall. If \(b+Ty\) is a full-rank integral score map, integer scores alone do not imply \(y\in\mathbb Z^d\): \(T=(2)\), \(y=1/2\) is a counterexample. One must also impose the actual image \(T\mathbb Z^d\), or test original coordinates as above.
+
+### Flatness gives finitely many positive atoms
+
+Suppose the exact rational moments pass
+\[
+ M_s(\ell)\succeq0,\quad \ell(1)=1,\quad
+ R=\operatorname{rank}M_s(\ell)
+      =\operatorname{rank}M_{s-1}(\ell).
+ \tag{47.117}
+\]
+The Curto--Fialkow flat-extension theorem gives a unique representing measure for these truncated moments with exactly \(R\) distinct real atoms and positive masses. This is the named moment-theoretic import; flatness is an exact rank test, not a consequence of a true singleton target. The following finite extraction is the multiplication-algebra method developed by Laurent--Rostalski.
+
+Choose \(R\) monomials \(\mathcal B=(b_1,\ldots,b_R)\) of degree at most \(s-1\), including one, whose moment columns are independent. Put
+\[
+ G=(\ell(b_ib_j))_{i,j}>0,\quad
+ H_j=(\ell(b_i y_j b_k))_{i,k},\quad X_j=G^{-1}H_j.
+ \tag{47.118}
+\]
+For the representing measure \(\ell=\sum_\nu w_\nu\delta_{a_\nu}\), the evaluation matrix \(V_{\nu i}=b_i(a_\nu)\) is invertible, and
+\[
+ G=V^{\mathsf T}\operatorname{diag}(w_\nu)V,\qquad
+ X_j=V^{-1}\operatorname{diag}(a_{\nu j})V.
+\]
+Thus the rational \(X_j\) commute and are self-adjoint for the \(G\)-inner product.
+
+For an integer \(c\ge0\), form
+\[
+ X(c)=X_1+cX_2+\cdots+c^{d-1}X_d.
+ \tag{47.119}
+\]
+A pair of distinct atoms has equal value here at at most \(d-1\) values of \(c\). Testing \(c=0,\ldots,(d-1)\binom R2\) therefore finds a matrix whose characteristic polynomial \(\chi_c\) is squarefree. For \(d=1\), use \(X_1\). All its roots are real and distinct.
+
+Every \(X_j\) is a unique polynomial \(p_j(X(c))\) of degree less than \(R\), found by rational linear algebra. Isolate each root \(\theta_\nu\) of \(\chi_c\); the complete atom list is
+\[
+ a_\nu=(p_1(\theta_\nu),\ldots,p_d(\theta_\nu)).
+ \tag{47.120}
+\]
+Each atom is handled in one real algebraic field of degree at most \(R\), without forming a compositum of independent coordinate roots. If \(e\) represents the constant monomial, its mass is
+\[
+ w_\nu=e^{\mathsf T}G E_\nu e,\qquad
+ E_\nu=e_\nu(X(c)),\qquad
+ e_\nu(T)=\frac{\chi_c(T)}{(T-\theta_\nu)\chi_c'(\theta_\nu)}.
+ \tag{47.121}
+\]
+The division is polynomial division, not inversion of a singular matrix.
+
+Rational minor bounds control the matrices, characteristic polynomials and \(p_j\) by polynomial bit lengths in \(W,d\) and the written moment/source heights. Exact root isolation and algebraic signs have the same polynomial written cost. They pay close roots, small masses, large coordinate magnitudes and exact integer-boundary cases. No numerical gap or lower atom-mass promise is supplied.
+
+### Original words or rational localizer cuts
+
+For a rational quadratic \(h\) and the basis \(\mathcal B\), its localizer is
+\[
+ L_h=(\ell(b_i b_jh))_{i,j}
+    =V^{\mathsf T}\operatorname{diag}(w_\nu h(a_\nu))V.
+ \tag{47.122}
+\]
+If \(h\) is negative at an atom, this rational matrix is not positive semidefinite. An exact rational negative LDL vector gives \(p\in\operatorname{span}\mathcal B\) with \(\ell(p^2h)<0\). If \(h\ge0\) on the original target, so is \(p^2h\); its degree is at most \(2s\). No approximate interpolation selector or inverse atom weight is needed.
+
+A nonintegral original coordinate \(a_{\nu j}\) is separated by \(h=(y_j-\lfloor a_{\nu j}\rfloor)(y_j-\lfloor a_{\nu j}\rfloor-1)\). If all the integer-gap oracles pass, no positive atom can be nonintegral, by (47.122). The forbidden original zero at \(y_{\rm forbid}\in\mathbb Z^d\) is separated by
+\[
+ h_0(y)=\|y-y_{\rm forbid}\|^2-1,
+ \tag{47.123}
+\]
+which is nonnegative at every other integer point. This handles shifted objectives as well: a nonzero word of objective zero must not be discarded by an inappropriate \(q-\delta\) predicate.
+
+If neither defect occurs, every positive atom is an allowed original integer word. They cannot all have grade above \(U\), because then every grade would be at least \(U+\delta\), contradicting the acquired mean-energy bound \(U+\delta/4\). Hence at least one actual original word through \(U\) is extracted. This is a complete word-or-cut alternative for the full original affine source with at most the stated zero exclusion. It does not presume that the measure contains the unknown first.
+
+For a constrained original problem, include the actual admissibility tests. A violated proved quadratic gives the same cut. Higher-degree support requires sufficient truncation: for \(\deg h_j\le2a_j\), put \(a_{\max}=\max(1,a_j)\). The exact conditions
+\[
+ \operatorname{rank}M_s=\operatorname{rank}M_{s-a_{\max}},
+ \qquad M_{s-a_j}(h_j\ell)\succeq0
+ \tag{47.124}
+\]
+force every atom to satisfy every \(h_j\), by choosing a full evaluation basis in degree at most \(s-a_{\max}\) in (47.122). Scalar inequalities \(\ell(h_j)\ge0\) alone do not do this. For example the equally weighted atoms \(-1,1/2\) have positive mean \(y(y-1)\), although the second atom violates that gap.
+
+All extracted candidates are checked in the original source and objective. At \(U=\mu\), an admitted nonzero word is a first. At a larger grade it is a competitor. Complete extraction lists the atoms of this measure; it need not list every original minimum tie. A kernel polynomial of a flat moment matrix vanishes on those atoms, not automatically on every retained first.
+
+### The exact price of adding a valid cut
+
+For any returned valid cut \(h\) with \(\Lambda(h)<0\), normalize
+\(\widetilde h=h/(-\Lambda h)\). Add an independent multiplier in \([0,2]\). In the NATURAL dual (47.88) its exact contribution is
+\[
+ 2[-\Lambda\widetilde h]_+=2
+ \tag{47.125}
+\]
+at the old functional. Thus that particular witness can no longer certify an objective at most \(5/4\). This prices the removal of one functional; it does not prove that the next optimum has smaller covariance rank or is flat.
+
+Old primal certificates remain feasible at new multiplier zero. A strict baseline persists by choosing a small positive new multiplier and subtracting its coefficient Gram from \(Z_0\). The degree is at most \(2s\), so the physical monomial dimension does not grow. Updated cut heights, automatic \(M_Z\), coercivity margins and optimization clocks are all charged. The fixed comparison point uses zero cut multipliers, so \(\kappa,w_{\min}\) and the chosen radial budget need not depend on the new cuts. The baseline keeps the same \(\nu_0\).
+
+The cuts (47.110), (47.112), (47.116) are valid on all allowed original words and can be frozen across later grades. Predicates valid only on a retained first subset retain their separately recorded exceptions and target scope. All budgets and the compensation in (47.71) stay fixed during an original-grade search. Passing primal objectives are monotone in the exact nested class; approximate output metrics need not be.
+
+For a prescribed portfolio, total cost is the sum of the expanded classical optimization costs and the paid source preparation, scalar lists and original CVP calls. In particular \(s=O(\log d)\), quasipolynomially many written cuts and trials, and the stated polynomial-logarithmic budget heights give quasipolynomial expanded work with a fixed original-bit exponent. A potentially long adaptive sequence has no asserted bound. Confidence is allocated to all inherited randomized or quantum preparation/readout calls; the new rational convex and algebraic operations themselves are deterministic.
+
+## 18. The acquired workflow and original minimum search
+
+The inputs specify a finite computation. The following version retains unresolved outcomes rather than treating them as original infeasibility.
+
+~~~text
+Acquire the actual affine source, original metric and permitted row bank.
+Pool first-only exceptions; fix valid predicates, physical order and budgets.
+Choose the structural comparison point and radial budget before energy search.
+For each paid branch and queried original grid grade U:
+    Optimize the natural scalar-menu primal with its derived Gram bound.
+    If a verified menu passes:
+        store it for its complete scalar-list/original-fiber terminal.
+    Otherwise:
+        acquire exact rational PSD normalized moments, ell(q) <= U + delta/4;
+        run the all-integer-gap separator;
+        if a negative localizer is found, return its valid cut;
+        else test the paid covariance-rank and exact flatness terminals;
+        return each verified original competitor or valid cut obtained;
+        if none applies, record an unresolved moment outcome.
+Compare all verified words in the original objective.
+Count every repeated optimization, cut insertion and quantum readout.
+~~~
+
+A moment outcome is not a NO certificate for the existence of original words through \(U\). It must not be treated as evidence that the original cap is empty in an exact-feasibility bisection. In particular the one-sided metric search of Section 6 stores a passing grade at least the unknown first grade; an arbitrary atom below that larger grade cannot replace the passing decoder's coverage proof.
+
+For the scalar menu there is nevertheless the same robust metric search. The class and objective are fixed before \(U\); lowering \(U\) preserves every certificate. If the exact optimal \(\Phi(\mu)\) exceeds one by the declared additive optimization error at an occupied first-bearing branch, every query through \(\mu\) returns a passing menu. The sentinel invariant of Section 6 then gives a final stored grade at least \(\mu\). Its complete scalar lists and actual original fibers recover a first. The new dual alternatives are available at failed trials, but this proof does not need to reinterpret them as feasibility answers.
+
+For a separately returned competitor of grade \(v\), a valid lower bound \(\gamma\le\mu\) with \(v-\gamma<\delta\) certifies \(v=\mu\), because original grades are \(\delta\)-spaced. A first returned at \(U=\mu\), a candidate accompanied by this gap certificate, or a passing menu on a protected first-bearing branch is therefore an exact original recovery. Merely having positive moments, a small mean energy or a measure supported on integer words is not an independent optimality certificate above the first grade.
+
+All new convex optimization, moment separation, rational normal forms and flat algebraic extraction are classical. Source preparation retains Chapters 31 and 35's proved quantum costs and declared confidence. A passing menu uses \(h\) complete unary lists and their actual ordinary fibers; no hidden native-\(h\) call is introduced. The original polynomial-prefix option retains its separate native-\(u\) canonical cost (47.33). “One terminal” never means one internal quantum invocation.
+
+For \(s=O(\log d)\), the physical monomial counts \(W\) and \(p\le W^2\) are strict quasipolynomial. With a quasipolynomial paid bank/cut count, appropriately bounded expanded bit lengths, and \(h=O(\log^2d)\), all stated operations have quasipolynomial total cost with a fixed exponent on the separate original height. No numerical original-energy scan, large integer-gap scan or implicit uncharged atom table occurs. The number of adaptive refinements is an additional parameter, not a consequence of the objective penalty.
+
+The completed advance is that failure in the constructed scalar-menu class now yields exact, normalized, positive original-energy moments on every input satisfying its source interfaces. The exact word-or-cut operations use that data without assuming an occupied center or a shortest-shell value lattice. What remains is a uniformly affordable way to force a useful terminal or a first-bearing passing menu. Singleton occupancy alone does not force flatness; an exact covariance rank is not a numerical near-rank; a cut that raises one dual witness's cost does not bound the number of future witnesses.
 
 ### Sources and attribution
 
@@ -691,4 +1352,8 @@ The scalar completion and balanced-center formulas are in [Schur reduction](../.
 
 The quotient list contract and small physical fibers are the public peer [polynomial-tag last-quotient theorem](../../research-audits/dyadic-single-row/DECODING_A_POLYNOMIAL_TAG_ON_THE_LAST_CANONICAL_QUOTIENT.md) and [conjugate-reading fiber theorem](../../research-audits/dyadic-single-row/SMALL_PHYSICAL_FIBERS_OF_LAST_QUOTIENTS_OF_CONJUGATE_READINGS.md). The exact two-/three-reading module and chamber covariance above expand [Conjugate-tag modules and bounded certificates on actual carry chambers](../../research-audits/global-unconditional-audit-2026-12-06/CONJUGATE_TAG_MODULES_AND_BOUNDED_CERTIFICATES_ON_ACTUAL_CARRY_CHAMBERS.md). The chapter dependency record preserves its reviewed proof pin and the editorial-only publication transformation; its operative derivations are included here.
 
-The quantitative field algorithms, canonical filtration, rational ellipsoid implementation, exact CVP and complete affine decoding retain their already proved contracts. This chapter consolidates their stated interfaces and the bounded finite-cap construction. It does not claim a new general positivity oracle or a new unrestricted lattice-minimum theorem.
+The fixed-row union of unary lists and the rational whole-weight hypograph cuts are developed in [Bounded conjugate scalar menus and input affine-move banks](../../research-audits/global-unconditional-audit-2026-12-06/BOUNDED_CONJUGATE_SCALAR_MENUS_AND_INPUT_AFFINE_MOVE_BANKS.md), including its entire-shape appendix. The natural-dual acquisition and quantitative normalization argument are proved in [Positive dual moments from an automatic SOS Gram bound](../../research-audits/global-unconditional-audit-2026-12-06/POSITIVE_DUAL_MOMENTS_FROM_AN_AUTOMATIC_SOS_GRAM_BOUND.md). The [low-rank dual proof](../../research-audits/global-unconditional-audit-2026-12-06/LOW_RANK_DUAL_MOMENTS_AND_ORIGINAL_FIBER_CUTS.md) supplies the exact fiber and priced-cut operation and robust support-function search.
+
+[Exact integer-gap separation and flat original-word readout](../../research-audits/global-unconditional-audit-2026-12-06/EXACT_INTEGER_GAP_SEPARATION_AND_FLAT_ORIGINAL_WORD_READOUT.md) proves the complete integer-index oracle and original-coordinate atom/cut accounting. Flat extension itself is the theorem of [Curto--Fialkow, Theorems 1.1--1.2](https://cs.newpaltz.edu/~fialkowl/files/kmoment.pdf); the multiplication-algebra approach is developed in [Laurent--Rostalski, Theorem 8 and Section 2.2](https://optimization-online.org/wp-content/uploads/2010/08/2705.pdf). The repository's earlier Hankel and exact-inertia constructions are credited in that analytical source. No novelty is claimed for flat extraction.
+
+The quantitative field algorithms, canonical filtration, exact rational convex implementation, ordinary CVP and complete affine decoding retain their already proved contracts. This chapter develops the certificate and natural-moment alternatives together, including their exact original terminals. It supplies neither arbitrary thin SDP feasibility nor a universal termination theorem for repeated original cuts.

@@ -147,7 +147,7 @@ Ambiguous threshold answers need not be monotone. The witness invariant and the 
 
 Acquire the whole-source coefficient module
 
-    Lambda_g={P0 in K[S]:deg P0<=T,
+    Lambda_g_un={P0 in K[S]:deg P0<=T,
                          P0(g(Y(L))) subset R}.        (21)
 
 This is integrality on the actual unbounded affine source. Nonconstant composition is formally injective on an infinite actual lattice line. The total-degree-e Newton simplex in actual integer source coordinates, followed by its integral coefficient dual, gives a full native-rank-u module. Its generic classical cost is
@@ -156,7 +156,15 @@ This is integrality on the actual unbounded affine source. Nonconstant compositi
 
 The physical SOS order s does not enlarge this arithmetic bank. If the packed source is a supplied unary fractional ideal, the general q-ordering degree-e module and exact substitution preimage give the separately known polynomial numerical-degree acceleration.
 
-Let A_Lambda be an actual ordinary basis in the raw coefficient coordinates, and K_Lambda=(det A_Lambda)^2. For the acquired Q_D invert exactly to H_D. Its actual ordinary determinant is
+The feature (4) uses the centered variable S=g(Y)-z. Translate the acquired coefficient module before forming its Gram or calling the canonical algorithm:
+
+    tau_z P(S)=P(S+z),
+    Lambda_g=tau_z Lambda_g_un
+      ={Pc:deg Pc<=T, Pc(g(Y(L))-z) subset R}.
+
+The inverse transport is P_old(T)=Pc(T-z), so Pc(g(Y)-z)=P_old(g(Y)). If C_z is the ordinary rational matrix of this field translation and A_un is the acquired unshifted basis, use A_Lambda=C_z A_un. Its actual Gram is A_Lambda^t H_D A_Lambda; equivalently the unshifted metric is C_z^t H_D C_z. The translation has field and ordinary determinant one, so the raw determinant is unchanged, although the basis and metric coordinates must be transported. Its binomial coefficients and powers of the written center have polynomial numerical-degree and written-height cost. All later occurrences of Lambda_g refer to this centered module.
+
+Let K_Lambda=(det A_Lambda)^2. For the acquired Q_D invert exactly to H_D. Its actual ordinary determinant is
 
     D_M(U)=K_Lambda/det Q_D.                            (23)
 
@@ -164,9 +172,11 @@ For every actual word y in L intersect C_U, the lattice-valid certificate gives 
 
 If D_M(U)<1, the entire canonical prefix of squared slopes below one is nonzero and vanishes on all those actual words. For a nonzero evaluation on a semistable constituent, quotient by its saturated kernel. The rank-one quotient's squared scale is at most the constituent's slope, and its integral ideal image has squared scale at least one. The product operator bound contradicts slope below one. After a term is killed, evaluation descends to the orthogonal quotient without increasing any local operator norm; induction gives the entire prefix. This is the established product-height evaluation argument.
 
-A nonzero coefficient polynomial P0 from this prefix gives a nonzero P0(g(X)) of degree at most e. List all field roots, invert Y exactly, and check actual source membership, the original clauses and 0<q(y)<=U. Every nonzero actual word in the processed cap is recovered on the charged canonical-filtration success event. All false roots, constants and empty inverse fibers are paid. A passing cap contains at most e source words counting zero, whether or not its continuous body is large.
+A nonzero centered coefficient polynomial Pc from this prefix gives a nonzero Pc(g(X)-z) of degree at most e. Equivalently translate back to P_old(T)=Pc(T-z) in Lambda_g_un and factor P_old(g(X)). List all field roots, invert Y exactly, and check actual source membership, the original clauses and admissibility, the original-word nonzero condition, and q(y)<=U. Every nonzero actual word in the processed cap is recovered on the charged canonical-filtration success event. All false roots, constants and empty inverse fibers are paid. A passing cap contains at most e source words counting zero, whether or not its continuous body is large.
 
 ## 6. Original-grade search and total cost
+
+Handle objective zero directly before the positive-grade search. In (1) it is possible only when E=0, at the unique real point y=p. Test that point exactly for source membership, original admissibility and original-word nonzeroness. An admissible nonzero word there already minimizes the original objective. If no such word is admitted, all admissible grades are positive; ordinary homogeneous SVP excludes its sole zero word. The nonzero condition is kept separate from the objective value on an affine source.
 
 The fixed budget construction gives a truly monotone optimum: lowering U preserves every certificate with the same Q_D,Z,lambda,mu. Therefore
 
@@ -201,7 +211,7 @@ The same algorithm supports a fixed target subset A of the actual source L inter
 
 At a passing grade U, the complete prefix therefore vanishes on every word of A intersect C_U. The final root list contains every nonzero protected word and contains only original words passing the membership, clause and energy checks. It need not contain every other cap word. The cardinality conclusion is |A intersect C_U|<=e, counting zero if present, rather than a bound for the full cap. The listed roots are not required to be recognized members of A. If A contains one original first and (24) holds at its grade, the least verified candidate has the original minimum. All-tie output requires coverage and passage for each tie.
 
-This applies to finitely many quadratic first-word predicates. Let a be a written injective rational linear map preserving the original lattice and let u be an original lattice word. For every original first x with ax+u nonzero,
+This applies to finitely many quadratic first-word predicates. Here a first means a nonzero minimum of the original homogeneous lattice, even when the current branch has affine coordinates. For an affine or constrained original optimization problem, the move must preserve that original admissible domain before optimality gives the sign below; preservation of the ambient lattice alone is insufficient. Let a be a written injective rational linear map preserving the original lattice and let u be an original lattice word. For every original first x with ax+u nonzero,
 
     h_(a,u)(x)=q(ax+u)-q(x)>=0.                         (26)
 
