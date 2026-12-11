@@ -5,6 +5,23 @@ promised-family algorithms and new equivalent oracle problems do not count as
 completion. This audit checks that boundary, tests proposed approaches and
 improves a concrete implementation without claiming a general solver.
 
+## Flag-vanishing forms and rank-two Gaussian bounds (10 December 2026)
+
+[Working Chapter 25](../../manuscript/advent-2026-working/FLAG_VANISHING_FORMS_AND_LOW_RANK_COMPLETION.md)
+constructs an integral form vanishing on every flag power and an integral
+functional whose scaled square makes the completion positive. Written component
+majorants yield a small flag majorant, positive-degree flag-line recognition,
+and complete expected rounding, random-sign and original-height bounds.
+
+[Chapter 26](../../manuscript/advent-2026-working/RANK_TWO_PULLBACK_AND_GAUSSIAN_PROBABILITY.md)
+proves pullback of rank-two forms and line equations on the actual module,
+and bounds exceptional large-degree lines under the stated absence of an
+original positive-degree line. The Gaussian proof retains its normalizer;
+the algorithmic sampler is admitted at the stated fixed errors. This does not
+assert first-word probability or construct the recursive rank-two oracle.
+The improvement procedure of primary Sections 22.4–22.5 and the complete
+Find/Approx construction remain unfinished, as does unrestricted exact SVP.
+
 ## Canonical tensor maps, integral rounding and finite equation readout (10 December 2026)
 
 [Working Chapter 21](../../manuscript/advent-2026-working/INTEGRAL_PIERI_MAPS_AND_FLAG_POWER_EQUATIONS.md)
