@@ -5,6 +5,23 @@ promised-family algorithms and new equivalent oracle problems do not count as
 completion. This audit checks that boundary, tests proposed approaches and
 improves a concrete implementation without claiming a general solver.
 
+## Circle tubes, actual equations and original-word recovery (10 December 2026)
+
+[The actual four-tag coefficient lattice](ACTUAL_FOUR_TAG_SECTIONS_AND_FINITE_HERMITIAN_CIRCLE_READOUT.md)
+is acquired from a written affine source by quadratic finite differences. A
+certified canonical prefix gives equations on its protected original words.
+Conjugation can turn one non-self-adjoint equation into two independent
+Hermitian equations; their common ratios form a list of at most two. For
+zeta -> zeta^5, each ratio gives an exact ordinary two-dimensional original
+section, with classical recovery and all false candidates charged.
+
+The same note proves that a sufficiently narrow circle tube at just one
+complex embedding forces an exact equation through the actual value ideal.
+It requires no fine mesh along the circle and imposes no coefficient/root
+uncertainty tradeoff. Repeated-circle cases and the half-field section cost
+are explicit. The remaining acquisition requirement is a section or tube
+certified to retain a minimum on the original input.
+
 ## Exact canonical filtration and classical verification (10 December 2026)
 
 [Working Chapter 31](../../manuscript/advent-2026-working/EXACT_CANONICAL_FILTRATIONS_BY_ELEMENTARY_MODIFICATIONS.md)
