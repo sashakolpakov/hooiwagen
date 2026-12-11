@@ -5,6 +5,12 @@ promised-family algorithms and new equivalent oracle problems do not count as
 completion. This audit checks that boundary, tests proposed approaches and
 improves a concrete implementation without claiming a general solver.
 
+## Joint mean metrics, affine centers and original sections (11 December 2026)
+
+The [Schur reduction](SCHUR_REDUCTION_OF_JOINT_MEAN_METRICS_TO_ORIGINAL_AFFINE_READOUT.md) converts an acquired degree-one joint mean bound into an explicit affine ideal ball and invokes the existing complete unary decoder through squared radius 2g. The sufficient ordinary coefficient-determinant threshold becomes D <= 8^n; the sharper radius test is checked directly. In the stated certificate families, balancing also identifies determinant optimization with acquiring a near-optimal affine center and invariant metric. Original-source filtering, all returned words and robust original-energy search retain their full costs.
+
+The [simultaneous carry-box certificate](SIMULTANEOUS_CARRY_BOXES_AND_ORIGINAL_LINEAR_EQUATION_GATES.md) combines the original quadratic energy with the product of the lower and upper clause for each coordinate interval. Its exact source-module determinant gives an actual affine original-source section when the strict gate passes. The fixed-rank singleton bank supplies the written box data, while a passing determinant remains an additional condition. Scalar frame enlargement cancels from the exact gate; small coordinate widths alone do not establish original progress.
+
 ## Bounded integer-gap certificates and finite-cap readout (11 December 2026)
 
 The [bounded certificate processor](BOUNDED_INTEGER_GAP_JOINT_TRACE_CERTIFICATES_AND_ORIGINAL_READOUT.md) permits arithmetic inequalities that hold on actual lattice words but fail on nonintegral points of the continuous cap. Explicit coefficient budgets replace continuous-node bounds, and a fixed incumbent-energy identity preserves feasibility at every smaller grade without enlarging those budgets. A positive radial baseline and rational equality-space cuts acquire a near-optimal compatible metric within the written class. Certificate order, expanded cut lists, budget height, coefficient-module acquisition and final quantum rank are charged separately.
