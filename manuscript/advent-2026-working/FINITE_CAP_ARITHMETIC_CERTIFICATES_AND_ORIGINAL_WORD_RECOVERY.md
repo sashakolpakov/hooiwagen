@@ -10,13 +10,13 @@ There are now two acquired outcomes. A passing metric has a complete original-wo
 
 The moment data have further exact terminals. Small covariance rank leads to an original closest-vector problem; flat moments admit complete atom extraction; a negative polynomially weighted integer gap gives an original-valid cut. Two additional tests acquire a scalar inverse-covariance metric or an integral content-normalized statistic from the same query. When their measured gates pass, complete unary lists and actual original inverses return a competitor or a cap-valid cut negative at that unchanged query. We prove the formation, readout and bit costs, with every zero exclusion, false candidate and list-completeness error charged. For the homogeneous marked-lattice task, a certified score frame also gives one orbit-constant quartic tag with a complete inverse on every written small affine tag plane. A controlled first covariance replacement retains one projector statistic at rank at most eight; cuts obtained from a later replacement are still tested at the unchanged original query. A primitive-domain version reduces the tag modulus to a linear function of the certified score bound while retaining every first. Covariance objectives can be optimized before exact low-rank compression, and small positive conjugate labels give a separate complete linear-fiber reader.
 
-A separate complete-list theorem now handles every fixed determinant multiple on arbitrary unary ideals, at any rational target, and homogeneous native-rank-two balls at every fixed multiple of the least canonical slope. Its equation, dyadic residue cover and original affine lifts are acquired from the input. The constant is fixed before the degree varies; the parameter schedule can be extremely large and gives no practical efficiency or unrestricted high-minimum guarantee.
+A separate complete-list theorem now handles every fixed native rank and every fixed multiple of the least squared canonical slope, at arbitrary rational targets. It applies to nonfree modules and arbitrary positive rational invariant metrics. Its equations, dyadic residue covers and original affine lifts are acquired from the input. Section 19H proves this full fixed-rank result from the earlier unary, projective and curve constructions. The rank and radius multiple are fixed before the degree varies; the parameter constants can be extremely large and give no practical efficiency or unrestricted high-minimum guarantee.
 
 A weighted coefficient bank also gives a quantified growing unary cutoff, with a general quasipolynomial clock and an absolute exponent on the original input height. Combining its complete list with the primary independent-vector and closest-vector routines yields an approximation guarantee on every unary input. The SVP branch is exact if its complete cutoff list contains a nonzero point; the CVP branch is exact if its complete cutoff list contains any point. The fallback carries the explicit length factor, not an unrestricted exact-minimum claim.
 
 A shared finite menu also makes the homogeneous rank-two cutoff tend to infinity, with a uniform quasipolynomial clock and an absolute original-height exponent. Its full multihomogeneous value lattice protects saturated lines through their actual content ideals; both the binary equation and every resulting unary list are paid at the same cutoff. It gives an all-input rank-two SVP length factor tending to zero relative to the field degree. This is not a growing affine rank-two theorem or an unrestricted exact minimum algorithm.
 
-Mixed bracket forms give a further fixed-radius extension. A supplied geometrically integral spanning curve admits complete line lists at every fixed determinant multiple. Without a supplied curve, the resulting homogeneous bounds are every fixed ratio below \(\exp(5/6)\) in rank three and below \(\exp(3/4)\) in every fixed native rank. An actual tag-one construction also gives complete affine balls through \(1.34\,s_1(L)\) in rank two and \(1.28\,s_1(L)\) in higher fixed ranks, at arbitrary rational targets. These are separate fixed-radius statements; they do not enlarge the growing affine cutoff or the approximation factors above.
+Mixed bracket forms give a further fixed-radius extension. A supplied geometrically integral spanning curve admits complete line lists at every fixed determinant multiple. Without a supplied curve, the resulting homogeneous bounds are every fixed ratio below \(\exp(5/6)\) in rank three and below \(\exp(3/4)\) in every fixed native rank. An actual tag-one construction also gives complete affine balls through \(1.34\,s_1(L)\) in rank two and \(1.28\,s_1(L)\) in higher fixed ranks, at arbitrary rational targets. Section 19H removes these numerical radius restrictions for every fixed native rank, using a dichotomy on the acquired joint variety. That fixed-rank theorem does not supply a uniform growing affine cutoff or alter the approximation factors above.
 
 The ordinary physical certificate degree, the native coefficient rank and the original binary height remain separate. Metric and moment acquisition are classical after the stated source data are present. Their original-word algorithms use the quantum constructions already developed in [Chapter 31](EXACT_CANONICAL_FILTRATIONS_BY_ELEMENTARY_MODIFICATIONS.md), the complete unary decoder, and the charged ordinary CVP algorithms. No new quantum primitive is introduced.
 
@@ -2197,6 +2197,101 @@ The fixed-rank component depth and all degrees depend only on the strict constan
 
 This section uses the [mixed-bracket curve and unseeded ternary theorem](../../research-audits/dyadic-single-row/MIXED_BRACKET_READINGS_ON_PROJECTIVE_CURVES_AND_THE_UNSEEDED_TERNARY_BALL.md) and its [affine tag-one extension](../../research-audits/dyadic-single-row/AFFINE_SECTION_BALLS_FROM_TERNARY_PROJECTIVE_CURVE_CUTS.md), together with the ordinary bracket, tensor-slope and fixed-radius readers cited there.
 
+## 19H. Complete affine balls in every fixed native rank
+
+The preceding curve argument leaves a higher-dimensional obstruction: one equation need not give a proper scalar projection. A source-derived geometric dichotomy now removes that obstruction at every fixed radius multiple and every fixed native rank.
+
+Let \(K=\mathbb Q(\zeta_{2N})\), with \(N\) dyadic, and let \(P\) be a possibly nonfree marked \(R=O_K\)-lattice of native rank \(r\), with its original positive rational invariant metric \(q\). Write \(g(P)=\operatorname{covol}(P)^{2/(Nr)}\) and let \(s_1(P)\) be its least squared canonical slope.
+
+**Complete fixed-rank theorem.** Fix \(r\) and a positive rational \(C\) before the input. For every rational \(z\in KP\) and \(0\le B\le Cs_1(P)\), the entire closed list satisfies
+\[
+ \{x\in P:q(x-z)\le B\}
+ \quad\text{is computable in}\quad
+ 2^{O_{r,C}(\log^2(2N))}\operatorname{poly}(\beta).
+ \tag{47.205}
+\]
+The bounded-error quantum guarantee includes completeness, all ties and the full output; \(\beta\) includes the source, Gram, target and cap. An affine source \(a+P\) shifts the target by \(a\). No incumbent, flag, curve or occupied label is supplied. At \(B=0\), test exact target membership.
+
+### A dichotomy on the acquired joint image
+
+First consider the homogeneous ball and include zero separately. A nonzero word through \(B\) spans a saturated original line of height at most \(B\), by AM–GM on its local squared lengths. Every original saturated submodule has least slope at least \(s_1(P)\).
+
+Use Section 19G's fixed positive odd conjugate labels. A branch carries a geometrically integral original variety \(Y\) and a joint variety \(Z\subseteq\prod_u\sigma_uY\), retaining the tuples of the same original words. Proper slot images, transported back by \(\sigma_u^{-1}\), give a smaller original \(Y\). A proper linear span gives a smaller native source by original saturation. Zero-dimensional original varieties give finitely many field points and unary sections. Reduced \(K\)-components that are geometrically reducible send all their \(K\)-points into their proper \(K\)-defined singular locus. These operations preserve actual words without choosing geometric anchors.
+
+Suppose \(Y\) spans the current rank-\(r\) space, has dimension \(t\ge1\), and every slot projection dominates its conjugate. For nonempty label sets \(T\), acquire
+\[
+ D_T=\dim\overline{\operatorname{pr}_T Z}.
+ \quad\text{Either}\quad
+ D_T\ge |T|+t-1\ \text{for every }T,
+ \quad\text{or}\quad D_T\le |T|+t-2\ \text{for some }T.
+ \tag{47.206}
+\]
+
+In the first case the ordered bracket ratios are algebraically independent. Here is the geometric reason. Freeze \(r-1-t\) generic common anchors, projecting each slot generically finitely and separably to \(\mathbb P^t\); all joint dimensions \(D_T\) remain unchanged. At one generic smooth point, the pulled-back slot cotangent spaces \(W_u\) have dimension \(t\), and their subset spans have dimensions \(D_T\). For each fixed \(i\) separately, apply the linear transversal criterion to one representative from every \(W_u\) and \(t-1\) additional representatives from \(W_i\). Intersecting the finitely many nonempty open extendibility conditions gives a common codimension-\((t-1)\) subspace meeting the \(W_u\) in independent lines. Its annihilator supplies tangents for \(t-1\) formal arcs of common anchors. The leading exterior coefficients of the pencil differentials are precisely those independent lines. A nonzero limiting minor proves generic pencil dominance. Three further generic points turn pencil coordinates into cross-ratios by invertible fractional-linear maps. All anchors here prove dominance; the algorithm acquires none.
+
+Consequently (47.197)–(47.199) apply on this joint \(Z\), not only on a product of curves. Acquire the whole-source integer-valued module by its ordinary Newton simplex, then its actual image \(M_j\) modulo the reduced ideal of \(Z\), with the quotient metric. Independent word inputs still tensor before restriction; within each input the slots remain its conjugates. The content ideal and determinant-valued tensor therefore survive. Choose fixed primes and degree \(k\) with the strict inequality in (47.199). At \(j=k\) or \(2k\),
+\[
+                       s_1(M_j)B^{sj}<1.
+ \tag{47.207}
+\]
+The entire first canonical term vanishes on every protected original tuple. A nonzero lifted vector is nonzero on \(Z\), so its zero set gives a proper joint-image cut.
+
+### A deficient image becomes a complete original residue reading
+
+In the second case put \(a=|T|\), \(c=\min T\), \(b=\max T\). Here \(a\ge2\). Take \(t\) transported copies of \(Z_T\), using
+\[
+ e_j=c^{\,t-1-j}b^j,\qquad 0\le j<t.
+ \tag{47.208}
+\]
+Their label blocks \(e_jT\) meet only at adjacent endpoints. Identifying those endpoints forms a written incidence variety with \(L=t(a-1)+1\) distinct slots. Every protected original tuple extends to it by conjugating the same word.
+
+On each component, a proper shared-endpoint image gives another smaller original \(Y\). Otherwise every shared endpoint has transcendence degree \(t\). Successively adjoining block-coordinate fields costs at most \(D_T-t\) after the first block, even when full-block projections are proper. Hence
+\[
+ \dim(\text{component})\le tD_T-(t-1)t
+                   \le t(a-1)<L.
+ \tag{47.209}
+\]
+For \(t=1\) there is one block and no endpoint gluing.
+
+Choose one actual original dyadic chart from a local basis of \(P\), with rows \(l_i\), and carry it through every conjugate slot. Try every denominator \(l_i\) and any distinct numerator \(l_j\). Elimination on the denominator-open graph of \(y=l_j/l_i\) gives a nonzero scalar relation in its \(L\) conjugates. Empty charts are discarded. A protected saturated line has a unit denominator in some chart. Section 19D's complete singular reader therefore covers its integral ratio modulo \(2^h\), where \(h\ge1\) is fixed with \(2^{2h/r}>\max(1,C)\), so that
+\[
+ P_w=\{x\in P:l_j(x)-w\,l_i(x)\in2^hO\},\qquad
+ [P:P_w]=2^{hN},\qquad
+ g(P_w)=2^{2h/r}g(P)>B.
+ \tag{47.210}
+\]
+Here \(O=\mathbb Z_2[\zeta_{2N}]\). The whole matching saturated line remains in \(P_w\). Its projection to the last canonical block must vanish, since that block has slope above \(B\). The preceding prefix is proper. Saturate its field span in the original source and recurse, retaining the unchanged metric and cap.
+
+The progress measure is native rank, then original-image dimension, then joint-image dimension, in lexicographic order. Every degree, slot count and branch depth has a bound depending only on \(r,C\). Actual Newton acquisition, fixed-degree elimination, HNF and quotient Grams preserve polynomial original bit heights. All false residue branches and lower-rank calls are included. Small field degrees below the fixed label thresholds instead use exact CVP on finitely many cosets in bounded ordinary dimension. Amplification covers the full written call bound; exact output filtering alone does not certify completeness.
+
+### Arbitrary centers and a single tensor section
+
+For \(B>0\), form the homogeneous marked module
+\[
+ V=P\oplus R,\qquad q'(x,f)=q(x-fz)+Bq_0(f),\qquad
+ s_1(V,q')\ge\min(s_1(P),B).
+ \tag{47.211}
+\]
+Here \(q_0(f)=N^{-1}\operatorname{Tr}_{K/\mathbb Q}(f\bar f)\), so \(q_0(1)=1\). The slope bound follows from each submodule's tag kernel and actual tag ideal: their scales are at least \(s_1(P)\) and \(B\), respectively. The homogeneous theorem at rank \(r+1\) applies through \(2B\), at fixed multiple \(2\max(1,C)\). Keeping exactly \(f=1\) and checking the original cost proves (47.205).
+
+The compact cubic-section construction also realizes \(P\) as the full integral points of one field hyperplane in \(R^{r+1}\), with exact inverse \(J^{-1}\). Constant relative accuracy already suffices:
+\[
+ \tfrac34D^2q(v)\le q_S(Jv)\le\tfrac54D^2q(v).
+ \tag{47.212}
+\]
+Every original through-cap word maps into the section ball about \(Jz\) of squared radius \(B'=\tfrac54D^2B\), while \(s_1(S)\ge\tfrac34D^2s_1(P)\). Thus \(B'\le\tfrac53C s_1(S)\). List that entire ball, invert, and filter in the original metric; all original ties survive. For the squared minima,
+\[
+ \tfrac35\,\frac{\mu(P)}{s_1(P)}
+ \le\frac{\mu(S)}{s_1(S)}
+ \le\tfrac53\,\frac{\mu(P)}{s_1(P)}.
+ \tag{47.213}
+\]
+
+If the complete homogeneous ball (47.205) in the original source contains a nonzero word, discard zero and select all words of least original grade; these are all global shortest words. If the complete affine ball in the original source is nonempty, selecting all points of least original distance gives all global closest points. Empty-list conclusions use the completeness event. Computing the least slope and using a rational outer cap with a doubled fixed constant also handles an algebraic endpoint \(Cs_1(P)\); then filter by the original endpoint. The theorem provides no uniform growing-\(C\) schedule or practical constants. Inputs whose minimum exceeds the fixed least-slope cutoff remain outside its exact-search guarantee, including high-minimum unary classes.
+
+The full proof is [Complete affine balls in every fixed cyclotomic module rank](../../research-audits/dyadic-single-row/COMPLETE_AFFINE_BALLS_IN_EVERY_FIXED_CYCLOTOMIC_MODULE_RANK.md); the section representation is [Every marked input as a section of a cubic cyclotomic tensor](../../research-audits/dyadic-single-row/UNIVERSAL_CYCLOTOMIC_CUBE_SECTIONS_AND_THE_COST_OF_SHORTEST_WORD_SEARCH.md).
+
+
 ## 20. The acquired workflow and original minimum search
 
 The inputs specify a finite computation. The following version retains unresolved outcomes rather than treating them as original infeasibility.
@@ -2206,17 +2301,14 @@ Acquire the actual affine source, original metric and permitted row bank.
 Pool first-only exceptions; fix valid predicates, physical order and budgets.
 Choose the structural comparison point and radial budget before energy search.
 For each paid branch and queried original grid grade U:
-    If the actual source and cap satisfy a fixed-C theorem of Section 19D:
-        run its complete original list with the declared completeness confidence;
+    If the actual marked source and cap satisfy Section 19H for the chosen fixed r,C:
+        run Section 19H's complete affine list with declared completeness confidence;
         retain the verified words and that complete-list outcome.
     Else if the source is unary and U <= R_epsilon(N) times its original g:
         run Section 19E's complete growing-radius list with declared confidence;
         retain the verified words and that complete-list outcome.
     Else if the source is homogeneous rank two and U <= C_2(N) times s_1:
         run Section 19F's shared-menu complete list with declared confidence;
-        retain the verified words and that complete-list outcome.
-    Else if the original source and cap meet a homogeneous or affine bound in Section 19G:
-        run its complete fixed-radius list with declared confidence;
         retain the verified words and that complete-list outcome.
     Optimize the natural scalar-menu primal with its derived Gram bound.
     If a verified menu passes:
@@ -2252,11 +2344,11 @@ For a separately returned competitor of grade \(v\), a valid lower bound \(\gamm
 
 All new convex optimization, moment separation, rational normal forms, covariance/content formation and flat algebraic extraction are classical. Source preparation retains Chapters 31 and 35's proved quantum costs and declared confidence. A passing menu uses \(h\) complete unary lists and their actual ordinary fibers; no hidden native-\(h\) call is introduced. The inverse-covariance test adds the unary affine lists and ordinary inverse dimensions in (47.136); the content test adds the unary grade-ten lists and shared-budget tuples in (47.146), with a fully classical grade-one option. The homogeneous-tag plane inverse adds (47.150) after its charged certified-score preparation; the controlled first-step mixture uses the existing classical expected-polynomial four-square compiler. Its first plane has dimension at most four and its replacement plane at most eight, but an additional old-query negativity test remains necessary. The smaller primitive-tag inverse has the cost (47.158) on its retained domain. The objective suppliers in (47.160) have classical expected polynomial bit cost and exact output identities; original-plane readout remains additional. The linear-conjugate reader adds (47.166) for an acquired equation containing a first. Section 19D acquires its common equation and dyadic residue cover as well: its classical coefficient arithmetic and singular tree are followed by quasipolynomial canonical-filtration calls, with the entire list and every false leaf charged at fixed C. Section 19E instead charges the growing coefficient rank and support-aware residue tree in (47.179); its all-input approximation adds one smaller primary fallback call. The original polynomial-prefix option retains its separate native-\(u\) canonical cost (47.33). “One terminal” never means one internal quantum invocation.
 
-Section 19F adds its shared finite-menu clock (47.187), complete projective and unary branches, and the unchanged rank-two length factor (47.195). Section 19G adds fixed-degree coefficient acquisition, component elimination, canonical prefixes and tag-one unary lists; its parameters depend on the fixed native rank and strict radius constant. The source equations, targets and Gram matrices retain arbitrary written binary height with a fixed polynomial exponent. Both extensions charge all false branches and all complete-list confidence budgets. Their empty-list implications rely on those completeness events, and neither supplies an unrestricted exact minimum algorithm or a practical performance bound.
+Section 19F adds its shared finite-menu clock (47.187), complete projective and unary branches, and the unchanged rank-two length factor (47.195). Section 19G adds fixed-degree coefficient acquisition, component elimination, canonical prefixes and tag-one unary lists; its parameters depend on the fixed native rank and strict radius constant. The source equations, targets and Gram matrices retain arbitrary written binary height with a fixed polynomial exponent. Section 19H adds the joint-image dichotomy, transported deficient chains and proper original-prefix recursion, giving every fixed least-slope multiple in every fixed native rank and at arbitrary rational centers. All these extensions charge false branches and complete-list confidence budgets. Their empty-list implications rely on those completeness events, and neither supplies an unrestricted exact minimum algorithm or a practical performance bound.
 
 For \(s=O(\log d)\), the physical monomial counts \(W\) and \(p\le W^2\) are strict quasipolynomial. With a quasipolynomial paid bank/cut count, appropriately bounded expanded bit lengths, \(h=O(\log^2d)\), and any additional ordinary inverse-fiber dimensions also bounded by \(O(\log^2(2N))\), the stated operations have quasipolynomial total cost with a fixed exponent on the separate original height. For the homogeneous-tag residue-plane inverses (47.150) and (47.158), impose the separate bound \(b=O(\log N)\) to retain the strict \(2^{O(\log^2 N)}\) clock; the controlled first and replacement dimensions four and eight satisfy this condition automatically. For (47.166), impose \(D=O(\log^2N)\) on the positive odd numerical labels. No numerical original-energy scan, large integer-gap scan or implicit uncharged atom table occurs. The number of adaptive refinements is an additional parameter, not a consequence of the objective penalty.
 
-The completed advance is that failure in the constructed scalar-menu class now yields exact, normalized, positive original-energy moments on every input satisfying its source interfaces. The exact word-or-cut operations use that data without assuming an occupied center or a shortest-shell value lattice. The new covariance and content statistics are acquired from these moments; their strict measured gates give further complete original word-or-old-query-cut operations. Section 19D separately supplies a complete terminal at every fixed normalized unary radius and the stated rank-two scale. Section 19E supplies the explicit growing unary cutoff and the all-input unary length-approximation factors (47.186), while preserving the distinction between exact and fallback branches. Outside such proved exact classes, what remains is a uniformly affordable way to force a passing terminal or a first-bearing menu. Singleton occupancy alone does not force flatness; an exact covariance rank is not a numerical near-rank; a cut that raises one dual witness's cost does not bound the number of future witnesses.
+The completed advance is that failure in the constructed scalar-menu class now yields exact, normalized, positive original-energy moments on every input satisfying its source interfaces. The exact word-or-cut operations use that data without assuming an occupied center or a shortest-shell value lattice. The new covariance and content statistics are acquired from these moments; their strict measured gates give further complete original word-or-old-query-cut operations. Sections 19D and 19G supply the unary and geometric predecessors; Section 19H gives a complete affine terminal at every fixed least-slope multiple in every fixed native rank. Section 19E supplies the explicit growing unary cutoff and the all-input unary length-approximation factors (47.186), while preserving the distinction between exact and fallback branches. Outside such proved exact classes, what remains is a uniformly affordable way to force a passing terminal or a first-bearing menu. Singleton occupancy alone does not force flatness; an exact covariance rank is not a numerical near-rank; a cut that raises one dual witness's cost does not bound the number of future witnesses.
 
 ### Sources and attribution
 
@@ -2281,5 +2373,7 @@ The primitive-domain improvement is proved in [Primitive homogeneous quartic tag
 Section 19D develops [Quasipolynomial affine ideal balls at every fixed determinant multiple](../../research-audits/dyadic-single-row/QUASIPOLYNOMIAL_AFFINE_IDEAL_BALLS_AT_EVERY_FIXED_DETERMINANT_MULTIPLE.md). Its input-derived equation and projective coefficient module come from [multiprime affine-ball interpolation](../../research-audits/dyadic-single-row/MULTIPRIME_AFFINE_BALLS_AND_FROBENIUS_READOUT.md), using the [canonical evaluation lemma](../../TRACE_BOUND_EXACT_SVP.md#an-evaluation-lemma-for-the-canonical-filtration). The new complete residue cover is [the singular mixed-conjugate reader](../../research-audits/dyadic-single-row/SINGULAR_MIXED_CONJUGATE_EQUATIONS_AT_BOUNDED_ORIGINAL_SCORE_PRECISION.md), whose finite integral-linear backend is [the mixed-conjugate precision theorem](../../research-audits/dyadic-single-row/DOUBLING_PRECISION_ON_MIXED_CONJUGATE_EQUATIONS_WITH_A_UNIT_PARTIAL.md). The last affine lift remains the earlier degree-one Gaussian construction, with its exact original target and metric.
 
 Section 19E develops [Weighted odd-Witt banks and complete growing-radius affine balls](../../research-audits/global-unconditional-audit-2026-12-06/WEIGHTED_ODD_WITT_BANKS_AND_COMPLETE_GROWING_RADIUS_AFFINE_BALLS.md) and [Unary SVP and CVP approximation from growing-radius lists](../../research-audits/global-unconditional-audit-2026-12-06/UNARY_SVP_CVP_APPROXIMATION_FROM_GROWING_RADIUS_LISTS.md). The actual coefficient module, Gaussian determinant, rational cutoff and partition estimates are the earlier [shared odd-Witt interpolation](../../research-audits/global-unconditional-audit-2026-12-06/SHARED_ODD_WITT_INTERPOLATION.md) theorem. The downward-closed Hasse count composes that acquired bank with the singular reader above. The length constants in (47.185) are the pinned primary [B(b) and B(c) statements](https://raw.githubusercontent.com/anthropics/formal-math/487d55985d80f85f6b749248c513ec43eae38336/lattices/PaperDefs/P01/PartTwo.lean), with their [rank-explicit clock and correct-or-reported-failure convention](https://raw.githubusercontent.com/anthropics/formal-math/487d55985d80f85f6b749248c513ec43eae38336/lattices/PaperDefs/P01/Notions.lean). The exact and approximate conclusions use the unchanged original metric.
+
+Section 19H develops [Complete affine balls in every fixed cyclotomic module rank](../../research-audits/dyadic-single-row/COMPLETE_AFFINE_BALLS_IN_EVERY_FIXED_CYCLOTOMIC_MODULE_RANK.md). Its independent representative argument and transported deficient chains extend the joint-image formation beyond curves, retaining the full-source coefficient module and singular reader above. The constant-accuracy section transfer uses [the compact cubic-section construction](../../research-audits/dyadic-single-row/UNIVERSAL_CYCLOTOMIC_CUBE_SECTIONS_AND_THE_COST_OF_SHORTEST_WORD_SEARCH.md). The fixed-rank, fixed-radius and bounded-error-completeness qualifications remain part of the theorem.
 
 The quantitative field algorithms, canonical filtration, exact rational convex implementation, ordinary CVP and complete affine decoding retain their already proved contracts. This chapter develops the certificate and natural-moment alternatives together, including their exact original terminals. It supplies neither arbitrary thin SDP feasibility nor a universal termination theorem for repeated original cuts. The algorithms developed here are analytical, not an implemented performance evaluation.
