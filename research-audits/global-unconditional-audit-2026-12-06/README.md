@@ -5,6 +5,12 @@ promised-family algorithms and new equivalent oracle problems do not count as
 completion. This audit checks that boundary, tests proposed approaches and
 improves a concrete implementation without claiming a general solver.
 
+## Joint trace metrics on original affine caps (11 December 2026)
+
+The [joint-trace proof](JOINT_TRACE_METRICS_ON_ORIGINAL_AFFINE_CAPS.md) optimizes a degree-one compatible metric using the quadratic mean of the local evaluation norms for the same original word. On a bare affine ellipsoid, the S-lemma gives the entire joint-mean certificate class. With added linear inequalities, explicit nonnegative multipliers and their quadratic clause products give polynomial-size sufficient classes; paired interval clauses retain their actual squared widths. Rational matrix cuts, a strict interior point and bounded determinant search price the acquisition without an exact SDP oracle.
+
+A strict coefficient determinant gives complete original-word recovery by one native-rank-two canonical computation and exact field division, with robust original-energy search and all source tests retained. A non-tangent canonical unimodular control passes the joint certificate although every degree-one Hermitian metric bounded separately on the same full local projections fails. This does not supply a first-bearing passing affine cap on every input or optimize the unrestricted nonlinear product constraint.
+
 ## Convex-cap chapter and holomorphic feature metrics (11 December 2026)
 
 [Chapter 46](../../manuscript/advent-2026-working/CONVEX_ORIGINAL_CAPS_AND_ACQUIRED_EQUATIONS.md) develops the full support-polygon construction, conditioned polynomial-degree metric optimization, robust original-energy search and complete original-word reader. Every original linear inequality is retained. Its non-tangent Gaussian example passes at degree one while every enclosing rectangle fails at that same cap and degree. The general reader requires the stated first-bearing determinant margin.
