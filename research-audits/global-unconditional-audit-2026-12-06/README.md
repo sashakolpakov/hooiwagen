@@ -5,6 +5,14 @@ promised-family algorithms and new equivalent oracle problems do not count as
 completion. This audit checks that boundary, tests proposed approaches and
 improves a concrete implementation without claiming a general solver.
 
+## Single-output retention, calibrated filters and deterministic phase banks (11 December 2026)
+
+[Chapter 40](../../manuscript/advent-2026-working/CALIBRATED_FOURIER_SECTIONS_AND_ORIGINAL_RETENTION.md) proves tunable retention of a fixed original first from one actual Fourier output. A measured proper-output rate larger than the omission bound gives a priced coherent conditional filter. Its bounded chain preserves original coordinates and confidence budgets; an empty unit list supplies a cofactor lower bound only on its charged completeness event.
+
+The [arbitrary rational-phase proof](ARBITRARY_RATIONAL_PHASES_AND_ONE_OUTPUT_CARRY_GRAPHS.md) works on every integral ideal quotient. The [deterministic flat-frame and binary phase-bank proof](DETERMINISTIC_FLAT_FRAMES_AND_BINARY_PHASE_BANKS.md) then gives constant nonzero-tag acquisition on every weighted unary input, after the developed quantum short-vector preparation. Neither a cyclic quotient nor conjugate coprimality is needed. The [low-wrap reader](LOW_COEFFICIENT_WRAPS_AND_COMPLETE_ORIGINAL_WORD_READOUT.md) recovers an original word by one field division on an actual captured pair whose nonzero coefficient wrap has squared norm strictly below two.
+
+The [fine-accuracy comparison](FINE_ACCURACY_FEJER_CERTIFICATES_AND_CALIBRATED_PROPERNESS.md) separates the known classical Fejer certificate from the quantum calibration budget; it is not a classical lower bound. General useful proper mass and a universally acquired word terminal remain unproved.
+
 ## Compact cyclic frames and an actual proper-capture example (11 December 2026)
 
 [Chapter 39](../../manuscript/advent-2026-working/COMPACT_CYCLIC_FRAMES_FOR_MARKED_LATTICES.md)
