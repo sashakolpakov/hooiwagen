@@ -24,6 +24,8 @@ where beta is the original written input size and the polynomial exponent is abs
 
 The quantum part of this composition is the repeated ordinary unit/summand extraction subroutine, including its advice bootstrap and probability amplification. It is not one quantum gate or one call. Exact tag acquisition, the elementary two-form bank, projective inversion and original-energy comparison are classical. Separately stated marked preprocessing in other research notes is not silently imported here.
 
+[Chapter 43](ORIGINAL_CARRY_CHAMBERS_AND_COMPATIBLE_POLYNOMIAL_METRICS.md) develops a cap-sensitive route: input-built singleton chambers at fixed native rank, compatible polynomial metrics, and complete recovery from a measured canonical prefix. Its scalar-packing extension also constructs the coefficient module and root terminal for arbitrary ordinary rational lattices. The original energy and all quantum/classical costs remain explicit; geometric isolation alone does not establish the required nonzero prefix, and the energy cap is supplied.
+
 ## 1. Original words, actual values, and the coverage premise
 
 Let L have an actual basis b_1,...,b_N and positive rational Gram G. Its words are x=sum_i z_i b_i for z in Z^N, and q(x)=z^tGz. Exact SVP minimizes this ORIGINAL q over nonzero words. Taking the integer span of polynomial tags never changes the original word set: general elements of that span need not be individual tags.

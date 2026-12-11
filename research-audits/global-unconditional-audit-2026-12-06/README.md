@@ -5,6 +5,16 @@ promised-family algorithms and new equivalent oracle problems do not count as
 completion. This audit checks that boundary, tests proposed approaches and
 improves a concrete implementation without claiming a general solver.
 
+## Original carry chambers and cap-sensitive polynomial metrics (11 December 2026)
+
+[Chapter 43](../../manuscript/advent-2026-working/ORIGINAL_CARRY_CHAMBERS_AND_COMPATIBLE_POLYNOMIAL_METRICS.md) develops the [unary singleton bank](BIASED_INTEGRAL_ISOLATION_AND_SINGLETON_FIRST_SHELL_CHAMBERS.md), then the [fixed-rank singleton extension](SINGLETON_CARRY_CHAMBERS_AT_EVERY_FIXED_NATIVE_RANK.md) by actual short dual rows and a rank-one integral matrix perturbation. One unrecognized chamber contains exactly one complete original first. The geometric-mean frame index and complete chamber bank are polynomial numerical at fixed rank.
+
+The [rectangle proof](RECTANGULAR_CARRY_CHAMBERS_EXACT_METRICS_AND_INTEGRAL_POLYNOMIAL_PREFIXES.md) gives exact field moments. The [convex point-factor proof](CONVEX_BODY_POINT_FACTORS_AND_COMPATIBLE_HOMOGENEOUS_CAP_GRAMS.md) supplies explicit degree-sensitive evaluation bounds. The [finite-volume proof](FINITE_VOLUME_SAMPLING_AND_COMPATIBLE_POLYNOMIAL_GRAMS_ON_ORIGINAL_CAPS.md) acquires a compatible metric on the intersection with the unchanged original energy ball using bounded classical operations.
+
+The [scalar-packing proof](SCALAR_PACKING_ORIGINAL_CAP_GRAMS_AND_FIXED_RANK_WORD_READOUT.md) extends actual coefficient-module and cap-metric acquisition to every ordinary rational source, with complete classical field-root recovery when the strict prefix is nonzero. The additive source need not be an ideal; output integrality supplies the marked coefficient module. Physical dimension, field degree and coefficient native rank have separate explicit costs.
+
+The energy cap is a written input, and the metric comparison carries an allocated confidence budget. Singleton physical occupancy does not guarantee a nonzero prefix, and no finite-first-shell value lattice is assumed. The prescribed-grade sphere route retains its distinct measure, arithmetic quotient and parity conditions.
+
 ## Original-word readers from retained joint sections (11 December 2026)
 
 The [vertical-quotient proof](JOINT_FOURIER_SECTIONS_VERTICAL_QUOTIENTS_AND_MEASURED_READOUT.md) computes the exact original projected ideal and its least-lift metric, retaining the actual integral output quotient. A measured determinant gate then permits complete original-word recovery. The [affine unit-carry proof](AFFINE_UNIT_CARRY_FIBERS_OF_JOINT_FOURIER_SECTIONS.md) reduces every signed-root carry to one exact affine fiber, treats its direct-coordinate and residual-radius cases, and gives a recognizable one-division classical terminal with calibrated success accounting.
