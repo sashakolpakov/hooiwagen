@@ -1,0 +1,109 @@
+# Exact module SVP at the same rank with one Euclidean split-prime check
+
+Alexander Kolpakov
+
+Let \(n\ge2\) be dyadic, \(K=\mathbf Q(\zeta_{2n})\), \(R=O_K\), and fix the module rank \(r\ge1\). From a positive rational Gram matrix on a lattice of ordinary rank \(nr\) and an integral isometry acting as multiplication by \(\zeta_{2n}\), one can produce a rational prime \(p\equiv1\pmod{2n}\), a primitive \(2n\)-th root \(a\bmod p\), and coefficients \(c_1,\ldots,c_r\in\mathbf F_p^\times\), with \(c_r=1\). An exact shortest word of
+\[
+ \left\{z\in R^r:\ \sum_{i=1}^r c_i z_i(a)=0\pmod p\right\},
+ \qquad q_0(z)=\sum_{i=1}^r\sum_{h=0}^{n-1} z_{ih}^2,
+ \tag{1}
+\]
+decodes to an exact shortest word for the input. The reduction takes expected classical polynomial bit time at fixed \(r\). The prime and both coordinate maps have polynomial written height. The module map is a bijection onto (1). Its metric distortion is chosen using the gap between input grades, so different tied source words can acquire different output grades. Conversely (1) has an ordinary lattice basis and its signed cyclic mark computable by integer normal form. This gives an exact search equivalence under the stated reduction and leaves optimization at binary prime height as the remaining algorithmic problem.
+
+The [Steinitz conversion](ONE_SPLIT_PRIME_CHECK_AT_FIXED_MARKED_RANK.md) supplies a dense transported Gram at the same rank. The [narrow prime sampler](NARROW_ARCHIMEDEAN_SPLIT_PRIME_SAMPLING.md) selects the determinant in its required ideal class and archimedean shape. Earlier single-syndrome constructions give the Euclidean coefficient metric on twice the source rank. Here a prescribed-determinant matrix realizes the Euclidean check without adding tracks. The ordinary approximation of SVP by a one-congruence problem has a precedent in Paz and Schnorr. [Earlier Euclidean split-prime reduction](../../SINGLE_SPLIT_SYNDROME_REDUCTION.md) · [Paz and Schnorr, ICALP 1987](https://doi.org/10.1007/3-540-18088-5_33)
+
+## The source metric and the determinant
+
+Clear a common denominator of the source Gram. All grades are now integers. Compute an integer upper bound \(B\ge1\) by pricing any supplied nonzero basis vector, and set \(\varepsilon=1/(16(B+1))\). Use the Steinitz chart with the nonfree column first,
+\[
+                    L=J\oplus R^{r-1},\qquad
+ q(y)=\frac1n\sum_{\sigma:K\hookrightarrow\mathbf C} y_\sigma^* H_\sigma y_\sigma .
+\]
+Here \(J\) may be taken integral, the Hermitian matrix \(H\) is over \(K\), and every \(H_\sigma\) is positive definite. To recover its entries one solves the nonsingular trace-pairing systems for pairs of field-basis vectors. Mark invariance gives sesquilinearity and the original real bilinear form is their normalized trace. The chart, its inverse, \(J\), and \(H\) have polynomial bit length.
+
+Write \(H_\sigma=C_\sigma^*C_\sigma\), with \(C_\sigma\) **lower triangular** and strictly positive real diagonal. Using the reversed coordinate order in ordinary Cholesky gives this orientation. Conjugate places receive conjugate matrices. Set \(\alpha=\det H\), which is totally positive in the real subfield. The narrow sampler on \(J,\alpha\) gives \(x\in J^{-1}\) with
+\[
+        (x)J=P=(p,\zeta_{2n}-a),\qquad
+        \frac{\max_\sigma |\sigma x|^2/\sigma\alpha}
+             {\min_\sigma |\sigma x|^2/\sigma\alpha}\le 1+\delta.
+\]
+We can prescribe an additional lower bound for \(\log p\) of polynomial size by enlarging the norm annulus in that sampler. Put
+\[
+        Y=\left(\frac{|N x|}{\sqrt{N\alpha}}\right)^{1/(nr)} .
+\]
+Then \(|\sigma x|/\det C_\sigma\) differs multiplicatively from \(Y^r\) by at most \((1+\delta)^{1/2}\). For \(r=1\) take the map \(y\mapsto xy\) directly, with \(\delta\le\varepsilon\). For the remaining construction suppose \(r\ge2\).
+
+## A triangular target with separated diagonal ratios
+
+Choose totally real \(t_i\in K^+\) approximating the vectors \(((C_\sigma)_{ii})_\sigma\) with relative error at most \(\theta\) at every place. They may be chosen strictly positive. Interpolate the conjugation-compatible data in the power basis, round the rational coefficients with a common denominator, and apply \((1+\mathrm{conj})/2\). All precisions and height bounds are specified below. Put \(\eta=1/4\), choose distinct integers \(\gamma_i=i\), and set
+\[
+ f_i=1+\gamma_iY^{-\eta},\qquad
+ \lambda_\sigma^r=\frac{\sigma x}{\prod_i (\sigma t_i)f_i},\qquad
+ D_{i,\sigma}=\lambda_\sigma (\sigma t_i)f_i .
+\]
+Use matching conjugate choices of the complex \(r\)-th roots. At each place construct a lower triangular target with diagonal \(D_{i,\sigma}\) and strictly lower entries \(\lambda_\sigma (C_\sigma)_{ij}\). Its determinant is exactly \(\sigma x\). The ratio \(|\lambda_\sigma|/Y\) is \(1+O_r(\delta+\theta+Y^{-\eta})\). Up to the unit complex scalar \(\lambda_\sigma/|\lambda_\sigma|\), the target divided by \(Y\) approximates \(C_\sigma\) entrywise to relative operator accuracy specified below.
+
+Round entries on and below the diagonal to elements of \(J^{-1}\) in column one and to \(R\) in the other columns. Above the diagonal set the first superdiagonal to one and all higher entries to zero. Rounding any conjugation-compatible archimedean vector to a written fractional ideal has house error at most a computable bound from a power-basis embedding of an ordinary ideal basis, by rounding its real coefficient vector. Finite-precision rounding with one unit of slack in that basis suffices, including ties. Denote the resulting lower Hessenberg matrix by \(A\). Its determinant is in \(J^{-1}\). Its error \(x-\det A\) has house \(O_*(Y^{r-1})\): every change from the exact triangular target has bounded house and the determinant is multilinear. Throughout, \(O_*\) permits a computable factor with polynomial **logarithm** from the original rounded chart. These factors are independent of the eventual size of \(Y\). All placewise upper bounds are uniform in \(\sigma\).
+
+## Repairing the determinant
+
+The entry in row \(i+j-1\), column \(i\), corresponds to the interval \([i,i+j-1]\). Its determinant derivative is exactly
+\[
+ d_{i,j}=(-1)^{j-1}
+       \det A_{[1,i-1]}\det A_{[i+j,r]},                         \tag{2}
+\]
+where the subscript denotes a principal submatrix and the empty determinant is one. Expanding the cofactor forces the intervening superdiagonal entries. In either remaining principal determinant the diagonal product is the leading term. Every other nonzero permutation contains at least one superdiagonal factor one and has one fewer factor of size \(O_*(Y)\). Thus \(d_{i,j}\) is the signed product of the **current** diagonals outside its interval plus \(O_*(Y^{r-j-1})\) for \(j<r\). The final derivative at \((r,1)\) is exactly \((-1)^{r-1}\).
+
+Choose a positive integer \(m\) clearing the denominators of the \(t_i\), so \(m t_i\in R\). Since \(J\) is integral, \(R\subseteq J^{-1}\). For \(1\le j<r\), vary the first two length-\(j\) entries by \(+m t_1 z\) and \(-m t_{j+1} z\), respectively, with \(z\in R\). Both updates are legal. The linear derivative is \(D_j=m(t_1d_{1,j}-t_{j+1}d_{2,j})\). In each embedding its leading term, up to the sign in (2), is
+\[
+ m\!\prod_{l=j+2}^{r} D_{l,\sigma}\;
+ \lambda_\sigma(\sigma t_1)(\sigma t_{j+1})
+             (\gamma_{j+1}-\gamma_1)Y^{-\eta}.                  \tag{3}
+\]
+The error from replacing the current by target diagonals is \(O_*(Y^{r-j-1+\eta})\) as long as diagonal changes are \(O_*(Y^\eta)\). The other cofactor error is \(O_*(Y^{r-j-1})\). Since \(2\eta<1\), (3) gives upper and lower bounds for \(|\sigma D_j|\) of order \(Y^{r-j-\eta}\), up to computable factors. The individual derivative \(|\sigma d_{1,j}|\) has order \(Y^{r-j}\). All the divisions below are by nonzero field elements.
+
+At \(j=1\) put \(e=x-\det A\). Round \(e/D_1\) to \(z\in R\) and make the paired changes. Its house is \(O_*(Y^\eta)\). The linear remainder has house \(O_*(Y^{r-1-\eta})\). The mixed quadratic term is \(O_*(Y^{r-2+2\eta})\) by multilinearity, within the same bound because \(3\eta\le1\). This is the only stage which changes diagonal entries after their initial rounding.
+
+For each \(j=2,\ldots,r-1\), induction gives residual of house \(O_*(Y^{r-j+1-\eta})\). First change only entry \((j,1)\) by the rounding of \(e/d_{1,j}\) to \(R\). This correction has house \(O_*(Y^{1-\eta})\) and leaves residual \(O_*(Y^{r-j})\). Recompute the residual and apply the paired correction with \(z\) rounded from \(e/D_j\). Its house is \(O_*(Y^\eta)\). The two intervals overlap. By (2) neither derivative depends on the other updated entry, so the mixed term vanishes exactly. The residual after the pair is \(O_*(Y^{r-j-\eta})\). Earlier off-diagonal corrections are \(O_*(Y^{1-\eta})\) and keep all entries \(O_*(Y)\), as needed for (2) and (3).
+
+After \(j=r-1\), add \((-1)^{r-1}(x-\det A)\in J^{-1}\) to \(A_{r1}\). This last correction has house \(O_*(Y^{1-\eta})\) and makes \(\det A=x\) exactly. At \(r=2\) it follows directly after the diagonal step. Overall the matrix differs from the exact triangular target by \(O_*(Y^{1-\eta})\) at every place.
+
+## Binary height and the source grade gap
+
+Bound \(\|C_\sigma\|,\|C_\sigma^{-1}\|\), every diagonal and reciprocal diagonal by an integer \(K_0\ge2\). The written entries of \(H,H^{-1}\) give such a bound since the extreme singular values of \(C_\sigma\) are square roots of the extreme eigenvalues of \(H_\sigma\). The diagonal of the triangular inverse gives the reciprocal bound. Thus \(\log K_0\) is polynomial in the input size. Choose \(\theta,\delta\le\varepsilon/(10^4r^3 K_0^2)\). For \(Y^{-\eta}\) this small as well, the normalized triangular target, after removing its local scalar phase and composing on the right with \(C_\sigma^{-1}\), differs from the identity by at most \(\varepsilon/8\) in operator norm. Indeed its diagonal before normalization has relative change at most \(\theta+rY^{-\eta}+\theta rY^{-\eta}\), and the defining product for \(\lambda_\sigma\) controls the common scalar. Power-basis evaluation and its inverse are scaled Fourier transforms. Computing the \(t_i\) to the required relative precision uses polynomially many bits.
+
+All constants used to choose \(Y\) can be bounded before sampling. Begin with an integer \(H_0\ge2\) bounding \(n,r,K_0,m,1/\theta,1/\delta\), the house rounding errors for \(J^{-1}\) and \(R\), and \(NJ,(NJ)^{-1},(N\alpha)^{1/2},(N\alpha)^{-1/2}\). Taking \(\theta,\delta\) of the indicated order makes \(\log H_0\) polynomial in the input by ordinary ideal and field arithmetic. Bound each principal determinant error by the sum of at most \(r!\) products of at most \(r\) previous bounds. Bound the leading coefficient in (3) from below by the explicit bounds on \(|\lambda_\sigma|/Y\) and \(\sigma t_i\), using \(|\gamma_{j+1}-\gamma_1|\ge1\). Divide by half the resulting lower coefficient once the smaller powers of \(Y\) are absorbed. Rounding adds a fixed basis error. These rules propagate upper bounds and inverse lower bounds by a number of arithmetic steps bounded in terms of \(r\) alone, giving computable \(H_0^{O_r(1)}\) bounds. Choose \(Y\) large enough that each leading term dominates twice its error and the final relative matrix perturbation times \(K_0\) is at most \(\varepsilon/8\). The positive powers separating those terms include \(Y^{1-2\eta}\) and \(Y^\eta\). A polynomial lower bound on \(\log Y\) in the written input suffices. Since \(p=NJ\sqrt{N\alpha}\,Y^{nr}\), enlarge the sampler's lower norm cutoff accordingly, also allowing for the suffix norms below.
+
+Certified approximations for the initial triangular matrix and local \(r\)-th roots need polynomially many bits because \(\log p\) and the logarithms of the Gram and basis condition bounds are polynomial in the input. Round to within twice the stated basis error. All subsequent determinants, derivatives, field divisions and the final correction are exact. Rounded entries and corrections have polynomial bit size in their specified ideal bases by the house and basis bounds. There are \(O(r)\) stages.
+
+The normalized final matrix times \(C_\sigma^{-1}\) differs from a scalar unitary matrix by at most \(\varepsilon/4\) in operator norm. Squaring the singular-value bounds and averaging gives
+\[
+ (1-\varepsilon)Y^2q(y)\le q_0(Ay)\le(1+\varepsilon)Y^2q(y)
+                      \qquad(y\in K^r).                           \tag{4}
+\]
+One may also verify a rational Gram sandwich using an approximation to \(Y^2\) within the unused margin. If the first source grade is \(\mu\le B\), then \((1+\varepsilon)\mu<(1-\varepsilon)(\mu+1)\). Hence every shortest output pulls back under \(A^{-1}\) and the Steinitz chart to a source minimum. There is also an exact full-shell cutoff. Put \(D_\varepsilon=(1+\varepsilon)/(1-\varepsilon)\) and let \(\mu_0\) be the canonical output minimum. Since \(D_\varepsilon^2 B<B+1\), (4) gives
+\[
+       A\,\operatorname{Min}_q(L)=
+       \{z\in AL\setminus\{0\}:q_0(z)\le D_\varepsilon\mu_0\}.
+\]
+Using this equality requires a through-cap listing and its output cost.
+
+## The single check and its coefficients
+
+Define the field elements
+\[
+ s_i=(-1)^{r-i}\det A_{[i+1,r]},\qquad s_r=1 .
+\]
+All belong to \(R\) since the suffixes use only free columns. The adjugate identity gives
+\[
+                 (s_1,\ldots,s_r)A=((-1)^{r-1}x,0,\ldots,0).
+\]
+Consequently \(AL\) lies in the kernel of (1), with \(c_i=s_i(a)\). The congruence is onto since \(s_r=1\). The ordinary coefficient covolume of \(AL\) is \(|N(\det A)|\,NJ=p\), so equality follows. This argument uses exact multiplication by \(xJ\) even when a chart entry is fractional.
+
+Each proper nonempty suffix determinant is nonzero because its current diagonal product has order \(Y^{r-i}\) at every place and each other term is \(O_*(Y^{r-i-1})\). Each has \(|Ns_i|\le(H_0^{O_r(1)}Y^{r-i})^n<p\) after enlarging the same polynomial-bit lower cutoff. Thus none can lie in \(P\). Evaluation, the integer basis of the target kernel, and both coordinate maps are computable in polynomial bit time. The output objective in (1) uses only ordinary coefficient squares.
+
+## Prime height independent of the original presentation
+
+There is a version for which the entire written target in (1) has size polynomial in \(n\) at fixed \(r\), independently of the original input height. First apply deterministic [marked SVP height compression](../../MARKED_SVP_HEIGHT_COMPRESSION.md). It produces a marked lattice of rank \(s\le r\), a nonzero incumbent and an integral metric, together of size \(O((nr)^8)\), and an injection returning its winners to the input. If \(s<r\), add \(r-s\) orthogonal copies of \(R\) weighted by an integer strictly above the compressed incumbent. Each word with an occupied new component is more expensive than that incumbent, so all padded minima are exactly the old ones with zero new coordinates. Apply the reduction above to this rank-\(r\) input. The construction can still enforce any additional lower bound on \(p\) whose written bit length is polynomial in \(n\). The enlarged norm annulus has polynomial bit length in \(n\). The map back to the original presentation may depend on its input height. The compression guarantee concerns the order of grades through the original incumbent.
+
+For \(n=1\), \(R=\mathbf Z\), the same matrix argument uses the single real embedding and rational approximations to the Cholesky diagonal. Choose \(J=d\mathbf Z\) with \(d>0\) and \(x=p/d>0\) for a sufficiently large odd prime, sampled and tested in expected polynomial bit time. The angular step is unnecessary. In all degrees the numerical prime can be exponentially large or larger in \(n\). A table indexed by its \(p\) residues is not a binary-height quasipolynomial solver.

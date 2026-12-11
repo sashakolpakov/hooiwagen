@@ -1,0 +1,31 @@
+# Decoding either discriminant coordinate of the smaller prime dual
+
+Let \(R=\mathbb Z[\zeta_{2n}]\) have dyadic degree \(n\ge2\), let \(C=R^r\) be the ordinary coefficient cube of dimension \(N=rn\), and let \(L\) be the kernel in \(C\) of a nonzero row evaluated at \(a\) of order \(2n\) modulo an odd prime \(q\). Write \(Jx=\zeta_{2n}x\). Use ordinary coefficient squared length on \(L^\#\). Either discriminant coordinate of a short word can serve as its address. For the coordinate associated to the other unimodular lattice, an observed Gram–Schmidt bound or increased precision in the first prime compiler gives deterministic polynomial-bit decoding. The address itself still has to be found. [Smaller prime reconstruction](RECOVERING_THE_SMALLER_PRIME_CHECK_AND_ITS_METRIC.md) · [Two unimodular overlattices](SIGNED_RESIDUE_SYMMETRIES_OF_A_SINGLE_SPLIT_CHECK.md#the-other-unimodular-overlattice)
+
+## Coordinates and the gate for decoding
+
+Normalize a nonzero row coefficient to one. Let \(e\) be the corresponding constant coordinate unit, and let \(v\in C\) be the integer vector of row evaluations \(c_i a^j\bmod q\), taking \(v\cdot e=1\). Then \(L^\#=C+\mathbb Z v/q\). The order of \(a^2\) is \(n\), so \(v\cdot v\equiv0\bmod q\). Choose an integer \(t\equiv(v\cdot v/q)/2\bmod q\) and put \(b=v/q-t e\). Then \(b\cdot b\) is integral and \(q(e\cdot b)\equiv1\bmod q\). In the split discriminant plane \(L^\#/L\) the ordered isotropic basis \(e,b\) has pairing matrix with zero diagonal and off-diagonal ones, using \(q(x\cdot y)\bmod q\). The two unimodular overlattices are \(C=L+\mathbb Z e\) and \(C'=L+\mathbb Z b\).
+
+Write \(x\bmod L=\xi e+\eta b\). The coordinate \(\eta=q(x\cdot e)\bmod q\) determines \(x+C\). The coordinate \(\xi=q(x\cdot b)\bmod q\) determines \(x+C'\). If \(0<\|x\|^2<1\), both coordinates are nonzero, since both overlattices are integral. If \(\|x\|^2<1/4\), each coordinate separately identifies at most one word in that ball, since the difference of two distinct lifts in the same coset has norm at least one. At a named \(\eta\), ordinary coefficient centering in \(\eta b+C\) recovers the word. A zero word or a larger radius requires its own membership and cost check.
+
+For a named \(\xi\), construct a basis of \(C'\) by ordinary integer normal form on \(qL+\mathbb Z(qb)\) and divide by \(q\). Apply \(3/4\)-LLL. If the least squared Gram–Schmidt length divided by four exceeds the squared eligibility cap \(B\), subtract from \(\xi e\) the lattice point obtained by nearest-plane rounding in \(C'\). Every word through \(B\) in this coset is recovered, including when \(C'\) has too few unit vectors to be a cube. Check \(x\in L^\#\), its residue and its original objective on every trial. These steps have polynomial cost in \(N,\log q\) per named coordinate. Failing the measured bound alone gives no certificate that the coset is empty.
+
+An integral \(C'\) has minimum at least one, hence every squared Gram–Schmidt length of its LLL basis is at least \(2^{-(N-1)}\). Thus \(B<2^{-(N+1)}\) suffices for every row. In the two-stage reduction a valid squared cap is \(B=Nq^{-2/N}(1+e_0)/(1-e_0)\), with \(e_0=1/(100q)\). Requesting
+\[
+             \log_2 q>\frac N2\bigl(N+2+\log_2 N\bigr)
+\]
+from the first compiler guarantees the bound, with polynomial added bit length. Centering or nearest-plane rounding need only be done for the addresses actually tried. [Original nearest-plane and finite-precision bounds](RECOVERING_THE_SMALLER_PRIME_CHECK_AND_ITS_METRIC.md#the-chart-and-the-available-precision)
+
+## The grade numerator and its rotation tests
+
+For \(0<\|x\|^2<1\), the integer \(m=q\|x\|^2\) is the least positive representative of \(2\xi\eta\bmod q\). Given \(\xi\ne0\) and \(m\), compute \(\eta=m/(2\xi)\bmod q\). When \(B<1/4\), this also decodes via the cube without any additional precision condition on \(q\). A finite menu of possible positive grade numerators costs one centered trial per entry. A product by itself leaves \(q-1\) possible pairs on its nonzero hyperbola before other constraints.
+
+The mark acts diagonally by \(a,a^{-1}\) on the two isotropic lines. Consequently
+\[
+        q\langle J^j x,x\rangle\equiv (m/2)(a^j+a^{-j})\pmod q.
+\]
+If \(x\) is a shortest nonzero word, both \(x+J^jx\) and \(x-J^jx\) are nonzero for \(0<j<n\). Their squared lengths give \(2|q\langle J^jx,x\rangle|\le m<q\). Thus centering the residue recovers the exact correlation for each of these \(j\), including zero at \(j=n/2\). The other residues are nonzero. The \(n\) signed rotations \(x,\ldots,J^{n-1}x\) are rationally independent since any nonzero field lane realizes the power basis. Their positive definite scaled integer Gram matrix reduces to rank exactly two modulo \(q\) because the residues of \(x,Jx\) span the discriminant plane by \(\xi\eta(a-a^{-1})\ne0\). Therefore its determinant is a positive multiple of \(q^{n-2}\). Hadamard's bound gives \(m^n\ge q^{n-2}\). This determinant bound holds for every \(x\) with both coordinates nonzero. The sharper centering rule above uses the first-minimum hypothesis. Neither the product nor these rotation tests select an address for an unrestricted input.
+
+## An exact non-cubic neighbor
+
+The existing degree-four, rank-three reconstruction fixture recovers \(q=1714266900041\) from a 659-bit prime. The new replay constructs \(C'\) from that recovered row alone. Exact ordinary enumeration gives its minimum one and eight unit vectors in dimension twelve. FLINT's LLL basis gives a squared nearest-plane radius of \(1/8\), strictly above the full eligibility cap including the metric distortion. Independent ordinary enumeration of \(L^\#\) gives eight shortest words with \(m=17731173239\). Each of the two address sets has eight different nonzero entries. Coefficient centering and nearest-plane rounding both give the exact original word for each address. The program also checks all the rotation residues and their integer bounds. This example verifies decoding once addresses are named. Its exhaustive search for the eight reference words is in ordinary dimension twelve. [Two-coordinate replay](check_two_discriminant_coordinates.py) · [Original reconstruction and first-shell replay](check_smaller_prime_metric_recovery.py)

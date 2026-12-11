@@ -1,0 +1,60 @@
+# Recovering a physical polynomial from a binomial in its additive shifts
+
+Alexander Kolpakov
+
+Let an explicitly invertible rational chart encode a physical word by \(f\in\mathbb Q[T]_{<k}\), with \(k\ge1\). The physical input supplies an affine lattice, a rational positive quadratic distance, a closed cap and any exclusion of the physical zero. For distinct integer shifts \(j\) and signed integers \(b_j\), consider the identity of rational functions
+
+\[
+             \prod_j f(T+j)^{b_j}=R(T),\qquad R\in\mathbb Q(T)^\times .       \tag{1}
+\]
+
+A nonzero stencil determines at most one monic shape for every nonzero solution of degree below \(k\). This shape, admissible rational scalars, and a least qualifying physical word can be computed deterministically in polynomial bit time. The shifts and exponents are given in binary. The numerator and denominator of \(R\) are given by ordinary coefficient lists. The cost uses their actual sizes and the written physical input. There is no enumeration up to the sizes of integer coordinates of \(f\). Rational solutions of linear difference equations are classical. Here a triangular solve in the required number of Laurent coefficients suffices for the physical readout. [Abramov, *Rational solutions of linear differential and difference equations with polynomial coefficients*](https://doi.org/10.1016/S0041-5553(89)80002-3) · [Multiplicative Galois-binomial readout](BINOMIAL_READOUT_OF_CONJUGATE_WORDS.md) · [Artin–Schreier readout of an additive folded identity](ARTIN_SCHREIER_READOUT_FOR_PHYSICAL_WINDOWS.md)
+
+## Shape recovery at infinity
+
+Combine equal shifts and discard zero coefficients. For a nonzero \(f\), set \(G=f'/f\). The logarithmic derivative of (1) is
+
+\[
+ L G:=\sum_j b_j G(T+j)=V(T),\qquad V=R'/R.                                  \tag{2}
+\]
+
+The shape algorithm also accepts a directly supplied rational \(V\) in (2), without an \(R\). Let \(s\) be the number of remaining shifts, and define \(M_l=\sum_j b_jj^l\). By Vandermonde invertibility there is a first \(r<s\) with \(M_r\ne0\), including when \(\sum b_j=0\). For each \(a\ge1\), the coefficient of \(T^{-a-t}\) in \(L(T^{-a})\) is \((-1)^t\binom{a+t-1}{t}M_t\). In particular all terms before \(T^{-a-r}\) vanish and its coefficient is nonzero.
+
+Write \(G=\sum_{a\ge1}g_a T^{-a}\). Reject a polynomial part of \(V\) or a nonzero Laurent coefficient through order \(T^{-r}\). Expand \(V\) through order \(T^{-k-r}\). Solve successively for \(g_1,\ldots,g_k\) using the coefficients at orders \(T^{-1-r},\ldots,T^{-k-r}\). For a polynomial solution its degree is \(d=g_1\); reject unless \(d\in\{0,\ldots,k-1\}\). The powers of its roots, with multiplicity, have sums \(p_l=g_{l+1}\) for \(1\le l\le d\). Newton’s identities give the unique monic candidate \(f_0=T^d+c_1T^{d-1}+\cdots+c_d\), with \(c_0=1\) and \(i c_i=-\sum_{l=1}^i c_{i-l}p_l\). This gives \(f_0=1\) at \(d=0\).
+
+Check (2) over \(\mathbb Q(T)\) with \(G=f_0'/f_0\) by clearing denominators. The finite Laurent truncation alone is insufficient. Every accepted \(f=c f_0\), \(c\in\mathbb Q^\times\), solves (2), and there are no other nonzero solutions. For (1), the ratio of the two sides on \(f_0\) is constant by this exact logarithmic-derivative test. At infinity the monic shape contributes leading coefficient one. Put \(t=\sum b_j\) and let \(r_0\) be the leading coefficient of the rational function \(R\) (leading numerator coefficient divided by leading denominator coefficient). The remaining equation is \(c^t=r_0\). If \(t=0\), it allows every nonzero rational scalar exactly when \(r_0=1\). For \(t<0\) replace \(r_0\) by its inverse and \(t\) by \(-t\). For positive \(t\), check the sign and take exact integer \(t\)-th roots of the absolute reduced numerator and denominator. For an integer \(a>1\), if \(t>\log_2 a\) it cannot be a \(t\)-th power. Otherwise binary search and powering capped at \(a+1\) suffice. Try both rational signs when appropriate.
+
+For bit bounds, \(j^l\) requires \(O(1+l\log(2+|j|))\) bits and all required \(l\) are at most \(k+s\). Computing the needed series of a rational function uses a triangular coefficient system of this order. The moment solve has the same form. Clearing denominators and applying determinant bounds gives polynomial height in \(k,s\), the written polynomials and the binary shifts and exponents. In Newton’s identities one may clear all \(p_l\) by a common denominator \(H\); the first \(i\) output coefficients have denominators dividing \(i!H^i\) and polynomial bit heights by the recurrence. The exact check uses translated polynomials of degree below \(k\). Its common denominator has degree at most \(s(k-1)+\deg\operatorname{den}(V)\). Substitution uses binary \(j\) by binomial expansion. No polynomial is raised to the power \(|b_j|\).
+
+## The original affine lattice and degenerate equations
+
+For fixed scalars, invert the chart and test original lattice membership, cap and exclusions. For a free nonzero scalar, intersect the rational line \(\mathbb Q f_0\) with the physical affine lattice in chart coordinates by integer normal forms. For an affine chart its inverse is an affine line in the original coordinates. The intersection is empty, a singleton, or a translate of a rank-one lattice. Restrict the original quadratic, retain its constant perpendicular term, and check the two integers adjacent to the rational real minimizer. If a nearest integer is forbidden, include its immediate neighbors. The conditions \(f\ne0\) and physical word nonzero can exclude up to two distinct points under an affine chart; in that case test the two additional integers on either side of the adjacent pair. Exact original repricing gives every tied minimizing point or a certificate of absence through the cap. Returning the entire cap list on a free line is also possible by solving its one quadratic inequality, with its output size charged.
+
+When a polynomial binomial was supplied before division, combine like terms and test \(f\equiv0\) in that **original** identity separately, including any monomial factor previously canceled. The original two coefficient polynomials may themselves have a common factor; a nonzero common coefficient factor can be canceled in \(\mathbb Q[T]\). If just one nonzero monomial remains with a nonzero coefficient, no nonzero polynomial \(f\) satisfies it. If both sides cancel, the identity puts no restriction on the source. Likewise an empty combined stencil makes (1) simply \(1=R\) for nonzero \(f\), and makes (2) simply \(0=V\). A vacuous relation has no reduced optimization guarantee. A one-term relation in a derivative feature is tested using (2) after forming the actual coefficients. These rules distinguish a genuinely empty admissible set from an uninformative test.
+
+## An input-only test using evaluations and first derivatives
+
+A local supplier can search directly for (2). It need not tabulate powers of exponentially large degree or know \(V\) in advance. Fix a written nonzero stencil and distinct rational starts \(t_i\). At each start, apply the actual joint linear map to all \(2s\) readings \(f(t_i+j),f'(t_i+j)\), and any charged guard rows. From them compute two features
+
+\[
+ D_f(T)=\prod_j f(T+j),\qquad
+ N_f(T)=\sum_j b_j f'(T+j)\prod_{l\ne j}f(T+l).
+\]
+
+In the physical coordinates these have degree at most \(s\), irrespective of any \(|b_j|\). Their degrees in \(T\) are bounded by \(u=s(k-1)\) and \(u-1\), respectively, for \(k\ge2\). The case \(k=1\) already has a one-dimensional physical chart. Use positive local costs whose sum on the actual maps is at most the physical grade. For example choose any positive definite rational metric per nonzero joint image and divide all pullbacks by a common rational upper bound on their summed relative operator norm. Stronger choices still require an exact Gram-domination check.
+
+Compute the affine image lattice at each site by HNF. For its ordinary rank \(j_i\), one closest representative in each class modulo \(s+1\) times its direction lattice gives the full rational span of the two features through every local cutoff. If an annihilating functional failed at a cheapest point, its degree-\(s\) restriction to the segment from its class leader would have \(s+1\) distinct zeros before the endpoint. The leader supplies the first zero even at a cost tie. Sorting representatives in complete grade levels gives the next exit cost from each attained proper span; the full local span has infinite exit cost. A zero feature vector presents no difficulty. [Closest representatives for affordable polynomial values](PARITY_CVP_FOR_AFFORDABLE_AFFINE_HULLS.md)
+
+For any supplied catalogue, take one feature span \(U_i\subseteq\mathbb Q^2\) at every active site, with \(m\) active sites. Compute a guaranteed hit count \(H\) by the affordable independent miss costs, with local minimum costs deducted first. For instance, \(m-H+1\) smallest exit surcharges summing strictly above the residual cap suffice. Require
+
+\[
+                  2H-(2u-1)>\sum_{i\text{ active}}\dim U_i .                 \tag{3}
+\]
+
+The exact codimension and sorted-cost dynamic program in the additive folded supplier can optimize (3) over all the locally acquired spans and skips. The proof uses linear feature spans and works for a zero-dimensional feature span as well. Equivalently, with \(A=\sum_i(2-\dim U_i)>2u-1\), permitting at most \(\lceil(A-2u+1)/2\rceil-1\) misses suffices. Strictly positive margin is needed at an attained exit-cost boundary. [Exact rank and miss-cost selection](FOLDED_PHYSICAL_WINDOWS_FROM_PARITY_LEADERS.md) · [Nonlinear window selection](ARTIN_SCHREIER_READOUT_FOR_PHYSICAL_WINDOWS.md)
+
+Find a nonzero pair of coefficient polynomials \(C,A_1\) with \(\deg C<H-u\), \(\deg A_1<H-u+1\) such that \(C(t_i)D+A_1(t_i)N\) vanishes on \(U_i\) at every active site. A nonpositive coefficient count means zero available coefficients. Inequality (3) gives more unknowns than homogeneous linear conditions. For each word meeting the hit bound, \(CD_f+A_1N_f\) has degree below \(H\) and vanishes at \(H\) distinct starts. If \(A_1=0\), only \(f\equiv0\) can qualify. Otherwise every covered nonzero word obeys (2) with \(V=-C/A_1\), because its \(D_f\) is not the zero polynomial. This step permits any number of individual zero evaluations; division happens after a polynomial identity has been proved. The Laurent solver, followed by physical optimization on the line, completes the search.
+
+With \(j=\max_i j_i\), the selection and completion cost is \(N(s+1)^j2^{O(j)}\operatorname{poly}(N,k,s,\beta)\). Here \(\beta\) includes the chart, starts, shifts, binary stencil, metric, and affine lattice. Jet rows have polynomial bit height because \(k\) bounds their evaluation powers. Computing the two features multiplies at most \(s\) ordinary field values and uses the \(b_j\) only as linear coefficients. All nonpassing sites, catalogue optimization, source membership tests and false output candidates are included. Trying a written bank of stencils multiplies this cost by its size; finding an unspecified useful stencil has a separate cost. Alternatively, in a previously computed interpolation kernel one can test every pair of named monomial supports by linear intersection and apply (1) to each nonvacuous binomial found. This latter approach still pays the original feature acquisition costs.
+
+If (3) certifies the entire cap, emptiness or a least original word follows with all minimum ties. If a relation is independently certified to contain one first word, its least physically verified output suffices for the first grade. A nonzero constant-stencil relation cannot contain nonproportional nonzero shapes. In particular a homogeneous unary shell whose rotation orbit spans more than one ordinary dimension cannot be covered by a single such relation on an injective linear chart. A priced union or a physical branch can change that coverage question. The input-only test gives a success certificate and can also return inconclusive.

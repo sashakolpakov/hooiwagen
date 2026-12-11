@@ -1,0 +1,16 @@
+N=4 f=2 M=4 k=7 cap=18 3^k=2187 period=8748 index=1224440064
+ambient integer pairs through 18: 469457; second track in M R: 2001
+mask (0, 0) minima [16, 17, 17] signed counts [8, 8, 8] recovered (0, 0)
+mask (0, 1) minima [17, 18, 16] signed counts [8, 8, 8] recovered (0, 1)
+mask (1, 0) minima [17, 16, 18] signed counts [8, 8, 8] recovered (1, 0)
+mask (1, 1) minima [18, 17, 17] signed counts [8, 8, 8] recovered (1, 1)
+valuation 0: higher-digit=12, nonbinary=12, witness=12, wrong-witness=12
+valuation 1: higher-digit=12, nonbinary=12, witness=12, wrong-witness=12, x-valuation=12
+valuation 2: higher-digit=12, nonbinary=12, witness=12, wrong-witness=12, x-valuation=12
+valuation 3: higher-digit=12, nonbinary=12, witness=12, wrong-witness=12, x-valuation=12
+valuation 4: higher-digit=12, nonbinary=12, witness=12, wrong-witness=12, x-valuation=12
+valuation 5: higher-digit=12, nonbinary=12, witness=12, wrong-witness=12, x-valuation=12
+valuation 6: nonbinary=12, witness=12, wrong-witness=12, x-valuation=12
+valuation 7: constant=12, x-valuation=12
+valuation zero tag: constant=12, x-valuation=12
+compared 444 probes and 444 period shifts

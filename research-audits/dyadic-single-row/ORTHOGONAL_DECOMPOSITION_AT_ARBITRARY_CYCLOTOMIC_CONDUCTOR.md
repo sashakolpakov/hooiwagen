@@ -1,0 +1,32 @@
+# Computing ordinary orthogonal summands at every cyclotomic conductor
+
+Let \(K=\mathbf Q(\zeta_m)\), \(R=\mathbf Z[\zeta_m]\), and \(n=\varphi(m)\). Given a fractional \(R\)-ideal \(I\) with totally positive weight \(\alpha\in K^+\), use the inner product \(\operatorname{Tr}_{K/\mathbf Q}(\alpha x\bar y)/n\). Equivalently the input is a positive definite rational Gram matrix and an integral isometry \(J\) with characteristic polynomial \(\Phi_m\). A deterministic algorithm outputs bases in the input coordinates for all ordinary orthogonally indecomposable summands. It uses \(O(\log(2m))\) prescribed-generator calls and polynomial bit time in the original input length. The ranks of the summands and the polarization of the ideal are unrestricted.
+
+Lemire Paquin proved that the components are isometric lower-conductor ideal lattices and described their possible number, including indecomposability at squarefree conductor. The algorithm below recovers the actual integral summands from the mark and Gram. Its semilinear generator test extends the direct recognition of a prescribed dyadic subfield split. [Lemire Paquin, *Ideal Lattices in Cyclotomic Fields*, Lemma 4.2.4, Proposition 4.2.5, Remark 4.2.6 and Corollary 4.2.7](https://www.collectionscanada.gc.ca/obj/thesescanada/vol2/QMM/TC-QMM-123244.pdf#page=52) · [Dyadic orthogonal decomposition](DYADIC_SYMMETRIES_AND_ORTHOGONAL_IDEAL_DESCENT.md) · [Earlier prescribed subfield test](UNITARY_PRIME_TWISTS_OF_ORTHOGONAL_PACKETS.md#direct-recognition-and-complete-readout)
+
+## Which primes can split a component
+
+By uniqueness of the ordinary orthogonal decomposition, \(J\) permutes the \(N\) indecomposable components. It acts transitively since its rational representation is irreducible. Thus \(N\mid m\). Each component spans a rational space of dimension \(n/N\) stable under \(\mathbf Q(J^N)=E_N=\mathbf Q(\zeta_m^N)\), which acts faithfully there. Hence \(n/N\ge\varphi(m/N)\). On the other hand
+\[
+ \frac{\varphi(m)}{N\varphi(m/N)}
+ =\prod_{\substack{\ell\mid m\\ \ell\nmid m/N}}\left(1-\ell^{-1}\right)\le1 .
+\]
+Equality gives \(N\mid m/\operatorname{rad}(m)\). The spaces are the \(N\) lines \(\zeta_m^i u E_N\) for \(0\le i<N\) and any nonzero \(u\) in the first space. Their intersections with \(I\) give the actual components since the original sum is integral.
+
+## An exact test for a prime divisor of \(N\)
+
+For a prime \(p\) with \(p^2\mid m\), put \(E=\mathbf Q(\zeta_m^p)\) and \(\omega=\zeta_m^{m/p}\in E\). The automorphism \(\sigma(\zeta_m)=\omega\zeta_m\) generates \(\operatorname{Gal}(K/E)\) of order \(p\). Write \(C=I/(\sigma I)\) for the quotient of the fractional ideals and \(v=\sigma(\alpha)/\alpha\). Test \(C\bar C=vR\). If this holds, decide whether \(C=cR\) with \(c\bar c=v\) and obtain one solution when it exists. The two tests are deterministic and polynomial in the written data. Every solution is a root-of-unity multiple of the one returned, since their ratios are units of absolute value one at every embedding. Enumerate the powers of \(\zeta_m\) and their negatives, removing duplicates. [Lenstra–Silverberg, Theorem 1.3](https://arxiv.org/pdf/1706.07373#page=2)
+
+For each resulting \(c\), the map \(S(x)=c\,\sigma(x)\) is an integral isometry. Check \(S^p=1\). Interpret \(M_\omega\) as multiplication by \(\omega\) and form the rational operators
+\[
+  P_j=\frac1p\sum_{a=0}^{p-1}(M_{\omega}^{-j}S)^a,\qquad 0\le j<p.
+\]
+Since \(S\) commutes with \(M_\omega\), each \(P_j\) is the orthogonal projector onto \(\ker(S-M_\omega^j)\). The \(p\) projectors sum to the identity by the sum of powers of \(\omega\). They are mutually orthogonal, and \(J\) cycles their images by \(SJ=M_\omega JS\). They therefore all have rank \(n/p\). Accept the first trial with \(P_j I\subseteq I\) for every \(j\), tested by integer matrix entries in the current lattice basis. It gives \(I=\bigperp_{j=0}^{p-1}P_j I\).
+
+The test succeeds precisely when \(p\mid N\). A passing trial partitions the canonical components into \(p\) sets of equal size because \(J\) cycles the projected summands. Conversely, if \(p\mid N\), then \(E_N\subseteq E\) and the map \(S=(u/\sigma u)\sigma\) acts as multiplication by \(\omega^i\) on each true space \(\zeta_m^i uE_N\). Multiplication by \(\omega\) preserves each component since \(N\mid m/p\). Thus \(S\) preserves \(I\) and the metric, by the true integral orthogonal sum. This particular scalar solves the prescribed-generator equations. Its \(P_j\) sum exactly the original components with indices \(i\equiv j\bmod p\), so their integrality is guaranteed.
+
+## Returning original-coordinate bases
+
+Process the distinct primes dividing \(m\) in a fixed order. On a successful test keep \(P_0 I\), replace the mark by the restriction of \(J^p\), and replace the conductor parameter by \(m/p\). This child has \(N/p\) canonical components and carries the inherited rational Gram. Repeat at the same prime while its square divides the current parameter. A failed prime can be dropped permanently because later successes only divide the component count. On termination the child is indecomposable. If the product of all successful primes is \(D\), its \(D\) translates under the original mark give every summand and the bases requested. The rank-one cases \(m=1,2\) terminate immediately. There are at most \(\log_2 m\) successes and at most one failure per distinct prime. Trial division of \(m\) and enumeration of all roots of unity are polynomial since \(m\le2\varphi(m)^2\), as follows by multiplying the prime-power formulas.
+
+In a marked Gram chart, any nonzero rational vector and its successive rotations give a cyclic field basis. The trace pairing recovers the weight by rational linear algebra and the written lattice becomes a fractional ideal. At each recursion level the orthogonal projection onto the retained component is integral on the original lattice. Its images of the original basis generate the child, with lengths bounded by the respective original lengths. The smallest eigenvalue of the original positive rational Gram has an inverse of polynomial bit length by the determinant bound. Thus these images have polynomial-bit coordinates in the original basis. Compute their Hermite normal form and refresh the child chart from the restricted original power of \(J\) and the inherited Gram. The powers of the original mark are isometries and obey the same coordinate bound. This keeps each field computation, projector test and returned basis polynomial in the original input length.

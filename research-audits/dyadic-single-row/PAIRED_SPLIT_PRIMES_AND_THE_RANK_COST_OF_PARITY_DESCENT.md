@@ -1,0 +1,31 @@
+# Paired split-prime isolation and the rank cost of parity descent
+
+A paired prime probe can preserve every source word at the original conductor. Its fixed section then has the original ordinary source dimension. A smaller fixed section suffices when an actual shortest orbit is stabilized by an available half-field involution. The two statements concern the orbit-normalized odd count through the written cutoff. [Split-prime isolation](SEARCH_FROM_ONE_BIT_OF_ODD_ORBIT_COUNTS.md) · [Intrinsic half-field parity descent](EXACT_ODD_ORBIT_PARITY_BY_HALF_FIELD_INVOLUTIONS.md) · [Half-cut coefficient identity](HALF_JOIN_ORBIT_COEFFICIENTS.md)
+
+## A paired probe for any source
+
+Let \(K=\mathbb Q(\zeta_{2n}),\ n\ge4\) dyadic, \(E=\mathbb Q(\zeta_{2n}^2)\), and let \(R,S\) be their integer rings. A source \(L\) of \(R\)-rank \(r\) with mark \(J\) becomes an \(S\)-module of rank \(2r\) with mark \(J^2\) and its original physical norm \(q\). Fix an integer cap \(B\). Choose a completely split prime \(p\), an element \(a\) of order \(2n\) and a linear reading \(\alpha:L\to\mathbb F_p\) at the \(a^2\)-site for the lower mark. Thus \(\alpha(J^2x)=a^2\alpha(x)\). For \(b\ne0\) form the lower tagged kernel
+\[
+ M=\{(x,t)\in L\oplus S:\alpha(x)=b t(a^2)\},\qquad
+ Q(x,t)=2q(x)+(2B+1)q_0(t).
+\]
+Each odd \(J^2\)-orbit through \(4B+1\) has a unique representative with \(t=1\), and corresponds to one physical word \(x\) at the specified label with \(q(x)\le B\). The root tag belongs to the **lower** ring. This gives a count of literal words without doubling a previously normalized orbit count.
+
+Extend \(M\) to \(M\otimes_S R=M\oplus\zeta_{2n}M\) with the orthogonal sum of the two costs. Its mark in packet coordinates is \((u,v)\mapsto(J_Ev,u)\), where \(J_E\) is the simultaneous lower mark, and its half involution is \((u,v)\mapsto(u,-v)\). In the uncut ambient two-packet presentation, the actual pair of constraints at \(a,-a\) is
+\[
+ \alpha(x_0)\mathbin\pm a\alpha(x_1)
+   =b\big(t_0(a^2)\mathbin\pm a t_1(a^2)\big)\pmod p .
+\]
+Addition and subtraction give exactly one lower constraint in each packet. Any subsequent lower ramified-digit condition can be imposed separately on these same two packets, by extension of its lower kernel. Half-field descent gives equality of upper and lower odd-orbit parities at the identical cutoff. Each lower normalized record comes from the fixed first packet, with cost \(Q(x,t)\), and stays odd. This includes every literal original first whenever its hash selects it.
+
+In the random isolation proof the source rotations for the minor argument are now by \(J^2\), giving \(n/2\) independent columns on every nonzero word or difference. Restricting to \(p\equiv1\bmod 2n\) retains the previously established interval supply. The projected site need only be tested at roots that are squares of an order-\(2n\) root. Their reduction is still covered by the same minor. Uniform linear forms, scale search, bisection, and binary refinements in an \(S/2^hS\)-basis of rank \(2r\) therefore preserve the polynomial bit cost and bounded error of the cumulative-bit reduction. The upper target has original degree \(n\) and rank \(2r+1\), including its tag. Its computable involution has a fixed **source** part of ordinary dimension \(nr\). This yields a reduction even to inputs with such a paired split check and a visible half involution. Evaluating the lower bit remains a search-sized task.
+
+The dimension cost is sharp for a fixed injective linear source encoding that puts all relevant words in a single predetermined fixed section. On a source of \(r\) equal cubic lanes the first shell spans all \(nr\) dimensions. A degree-\(n\) half involution exchanges its two eigenspaces by the mark, so a target whose fixed source section contains these encoded firsts must have rank at least \(2r\) before attaching tags. The assertion is specific to common linear encodings. Different sections chosen from the Gram may capture a single winner.
+
+For a direct check take \(n=4,\ p=17,\ a=2,\ B=5,\ b=1\), \(L=R\) in the coefficient norm and \(\alpha(x)=x(2)\), which is linear at \(a^2=4\) for the restricted Gaussian mark. Enumerating \(x\in[-3,3]^4\), \(t\in[-1,1]^2\), subject to \(2q_0(x)+11q_0(t)\le21\) and \(x(2)=t(4)\bmod17\), gives 28 odd records or seven lower orbits. Squaring its ordinary theta prefix by convolution for the two packets gives 56 odd records or seven upper orbits. The seven normalized source words are unchanged.
+
+## A genuine half-dimensional supplier
+
+Suppose the original source already has an acquired isometry \(T\) with \(T^2=1\) and \(TJT^{-1}=-J\). On \(L\oplus R\) use the same squared tag cost as above and the involution \((T,\tau)\) with \(\tau\zeta=-\zeta\). Impose one nonzero reading at \(a\) and its transform at \(-a\), with the same target after the tag normalization. The fixed kernel has exactly the records in \(L^+=L\cap\ker(T-1)\) with lower tag in \(S\). The two equations there are identical. Conversely every linear form on the lower \(a^2\)-component of \(L^+\) can be used this way. At the odd prime, splitting into \(a,-a\) gives two exchanged components, and the fixed space projects isomorphically to either one. Reduction of the integral fixed lattice gives that whole space because averaging by \((1+T)/2\) is integral locally at \(p\). Thus no rank or probability loss occurs inside the fixed source.
+
+If *some* shortest scalar orbit is stabilized by \(T\), its \(T\)-fixed representatives have exactly the true minimum. Isolation on \(L^+\) then has the ordinary inverse-polynomial success bound at a tested scale, independent of how many other first orbits are exchanged by \(T\). With a recursively priced lower reader, binary refinements on the fixed lattice recover a true physical word. Equivalently one may simply solve SVP in that fixed lattice when that subproblem is already priced. At several degrees one may try all allowed involutions using the finite-trace and height bounds of the intrinsic descent. A chain that retains a true first at every step gives a verifiable candidate at the original Gram and a correct minimum on this promise, with all failed branches charged. Without the stabilized-first condition a paired bucket can vanish on every first, as the two-lane exchange example in the linked descent note shows.

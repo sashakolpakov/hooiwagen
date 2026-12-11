@@ -1,0 +1,74 @@
+# Opposite affine first-shell bits in one marked genus
+
+There are explicitly constructible integral, ordinarily indecomposable dyadic marked lattices of fixed ring rank with opposite answers to the following question at the same supplied first grade. Is \((1+f(x))/2\) integral on every shortest word? Each comes with a shortest word, its full scalar orbit and the row \(f\). At every finite prime the two lattices are isometric by a map preserving the mark, the supplied word and the **exact** linear row. Their real spaces with these data are also isometric. For a sufficiently large fixed ring rank their common minimum divided by their squared determinant scale grows faster than the square root of the field degree. Both complete shortest shells can be computed on these families.
+
+## The binary congruences
+
+Let \(n\ge4\) be dyadic, \(R=\mathbb Z[\zeta_{2n}]\), \(J=\zeta_{2n}\), \(\pi=1-J\), and \(i=J^{n/2}\). Use \(r\ge1\) unary marked lattices \(I_l\) with invariant positive rational costs \(q_l\). Each \(A_l=\pi^{-1}I_l\) has a canonical nonzero binary quotient \(\chi_l:A_l\to A_l/I_l\simeq\mathbb F_2\). Write \(t\in R\) in the coefficient basis and set
+\[
+ \begin{split}
+ M&=\{(x_1,\ldots,x_r,t)\in\textstyle\bigoplus_l A_l\oplus R:
+                  \chi_l(x_l)=\sum_a t_a\bmod2\quad \text{for every }l\},\\
+ Q_j&=8\sum_l q_l(x_l)+j\,t^t(5I+J+J^t)t,\qquad
+ f(x,t)=\sum_{a\ {\rm odd}}t_a .
+ \end{split}
+\]
+The congruences are invariant under the mark. For integral \(q_l\) with integral Grams, this formula gives an integral Gram on \(M\) since \(2A_l\subset I_l\). General rational inputs admit common scaling. HNF gives the marked lattice and the displayed row in an ordinary basis. Assume \(1\le j\le\min_l\mu(I_l)\).
+
+For nonzero \(x_l\in A_l\), the word \((1+i)x_l\in I_l\) has grade \(2q_l(x_l)\), so \(q_l(x_l)\ge j/2\). The tag Gram is strictly greater than \(3I\) and its monomials have grade five. A mixed word therefore costs at least \(9j\). A pure source word belongs to \(\bigoplus I_l\), and it can cost \(8j\) only on one arm with a first word of grade \(j\).
+
+On the pure tag the coefficient sum is even. At squared coefficient length two the least tag grade is eight, achieved exactly by the signed rotations of \(1-J\). Indeed, the two entries must be adjacent and have negative signed product on their edge of the negacyclic shift. All larger even coefficient lengths are at least four and have tag grade greater than twelve. Thus the **exact first grade is \(8j\)**. The known tag orbit reads \(f=\pm1\). Any further first is a pure source word and reads zero. In particular the actual \((1,f)\)-row span changes from the index-two parity lattice to the full \(\mathbb Z^2\) precisely when some \(\mu(I_l)=j\).
+
+## Ordinary indecomposability
+
+Use the uniqueness, as actual sublattices up to order, of the ordinary orthogonal indecomposable summands of a positive definite lattice. Clearing a rational Gram denominator does not change its orthogonal summands. [Eichler–Kneser theorem, Theorem 6.19](https://www.math.uni-sb.de/ag/schulze/rsp_lecturenotes_quadraticforms.pdf#page=87)
+
+A shortest word in an orthogonal direct sum lies in one summand. The entire tag first orbit lies in the same summand: consecutive rotations of \(1-J\) have pairing \(-3j\), including the signed wrap. Their rational span is the full tag space. Any complementary nonzero summand \(B\) would therefore be pure source, inside \(L_0=\bigoplus I_l=M\cap V_{\rm source}\). Its orthogonal projector sends \(L_0\) into \(L_0\), so \(B\) is an ordinary orthogonal summand of \(L_0\). It contains a complete ordinary indecomposable component \(C\) of some \(I_l\).
+
+For every such component the orthogonal projection of \(A_l\) to \(C_\mathbb Q\) has a point outside \(I_l\). Otherwise integrality of this projection into \(I_l\) would hold on all its \(J\)-translates. Those components exhaust \(I_l\), by uniqueness of the decomposition and irreducibility of the rational scalar representation on a unary arm. Summing the projections would give \(A_l\subseteq I_l\), contrary to index two. Lift a point violating integrality to \(M\), choosing the remaining coordinates with the same bit; projection from \(M\) onto every \(A_l\) is onto. Its \(C\)-projection equals the \(C\)-projection of its \(B\)-projection, which does lie in \(I_l\) since \(B\subseteq L_0\) and \(C\) is a full summand of \(L_0\). This contradiction proves ordinary indecomposability, including for repeated or isometric unary arms.
+
+## The pointed local isometries and determinant
+
+Now use canonical ideals \(I_l=S_l/\bar S_l\) with \(q_l=q_0=\operatorname{Tr}(x\bar x)/n\). At two all these ideals equal \(R_2\) because the sole dyadic prime is fixed by conjugation. Thus the binary congruences and forms are literally the same there. At each odd rational prime the congruences are vacuous. Between two choices of the \(l\)-th ideal, take a semilocal generator \(b\) of \(S'_l/S_l\). Multiplication by \(b/\bar b\) sends \(I_l\) to \(I'_l\) locally and preserves the norm; the same holds for their \(\pi^{-1}\)-multiples. Keep the tag unchanged. These are pointed marked isometries preserving \(f\). At infinity all the ideals fill the same normed space. This proves local equality for every choice of the canonical ideals at fixed \(n,r,j\), independently of their global classes.
+
+Each \(I_l\) has ordinary covolume one for \(q_0\). The \(r\) enlargements by index two and the \(r\) independent binary glue conditions cancel in the total covolume. Thus
+\[
+       \det\operatorname{Gram}(M,Q_j)
+             =8^{rn} j^n \det(5I+J+J^t),\qquad
+       \frac{\mu(M,Q_j)}{(\det\operatorname{Gram}(M,Q_j))^{1/((r+1)n)}}
+             =\Theta_r\big(j^{r/(r+1)}\big).
+\]
+The last determinant has eigenvalues between three and seven. It is the normalized minimum, not just the written grade, that grows in the following comparison.
+
+## Producing both signs and reading the words
+
+The two-window construction supplies canonical ideals \(I_d=S_d/\bar S_d\) at every sufficiently large dyadic degree \(d\), with known minima \(E_d=\Theta(d^\alpha)\), \(\alpha=1/2+\delta>1/2\) fixed, and a deterministic polynomial-time construction of their complete first shells. Fix the construction choices, for instance using the first prime and root that pass its stated checks. [Two-window construction, complete shells and input heights](SUPER_SQUARE_ROOT_MINIMA_ON_SPLIT_PRIME_WINDOWS.md)
+
+At degree \(n\), take \(I_{\rm high}=I_n\). In descending dyadic degrees \(m=n/2,n/4,\ldots\), choose the first constructed \(I_m\) with \(E_m<E_n\). For all sufficiently large \(n\) this occurs with \(m=\Theta(n)\): choosing a fixed number of halvings with upper growth constant times \(2^{-a\alpha}\) smaller than the lower constant suffices. The algorithm compares the computed grades directly. Extend \(I_m\) to \(I_{\rm low}=I_mR\). In the relative integral power basis the coefficient metric is an orthogonal sum of \(n/m\) copies of the old metric, so its firsts are the single packets of the known firsts and its minimum is \(j=E_m\). This extended ideal still has the required quotient form \(S/\bar S\).
+
+Take \(r\) high arms on one input and replace one by the low arm on the other. All high arms have minimum strictly greater than \(j\). On the first input the known tag orbit exhausts the first shell. On the second, adjoining all the computed low-arm firsts gives exactly the first shell. The equality of their pointed marked local data and all scale formulas apply. Their common normalized minimum is \(\Theta_r(n^{\alpha r/(r+1)})\). Any fixed \(r\) with \(r(2\alpha-1)>1\) makes this exponent greater than \(1/2\).
+
+The complete readout is classical polynomial time in the constructed chart. In an arbitrary integral marked presentation of either fixed model one can regenerate both models at that degree and use the bounded-error fixed-rank marked isometry algorithm to transport a verified isometry and its full shell. A successful comparison checks an integral bijection, Gram and mark; the complete word list can then be transferred independently of a choice of coordinates. With a separately supplied row or marked word in the hidden presentation, evaluate the given row on the returned words. Recognition costs \(2^{O_r(\log^2 n)}\operatorname{poly}(\beta)\), with the isometry stage accounting for the quantum call. These model searches need the explicitly constructed pair or another certified source-shell algorithm. [Marked isometry contract and verification](../global-unconditional-audit-2026-12-06/TWO_PARITY_FAMILIES_FOR_ORDINARY_MARKED_DECOMPOSITION.md)
+
+## Three tracks suffice above square-root scale
+
+The test arm and the tag can be coupled to one common integral unary arm of small determinant scale. Take the least split prime \(p\equiv1\bmod 2n\), choose a primitive \(2n\)-th root modulo \(p\), and put \(b=\lfloor n/\log_2 p\rfloor\), computed by comparing integer powers. The effective least-prime bound gives \(p=n^{O(1)}\), so \(b=\Theta(n/\log n)\). Use as a common arm the ideal \(C\) annihilated by evaluation at the first \(b\) consecutive odd powers of the root. It has index \(p^b\), determinant scale at most four, and minimum at least \(2b+1\) by the odd-syndrome distance theorem. The search for the prime and the construction of the arm have polynomial cost. [Split-prime size and construction](NEAR_DETERMINANT_DUAL_FRAMES.md) · [Odd-syndrome distance](../../NEGACYCLIC_LEE_GRAPH.md)
+
+Use \(r\ge2\) unary arms in the binary congruences. On the one varying canonical arm use the common integral weight \(\lambda=\lfloor b/E_m\rfloor\), with \(E_m\) the low minimum above, and set \(j=\lambda E_m\). Each of the other \(r-1\) arms is \(C\) in its coefficient metric. Since \(E_m=\Theta(n^\alpha)=o(b)\), \(j=\Theta(b)\) and \(j\le b\). The costs of the two test arms have minima \(j\) and strictly greater than \(j\), respectively. The fillers all exceed \(j\). The shell and ordinary indecomposability proofs still apply, and the local isometries fix the common arms and tag pointwise.
+
+The squared determinant scale of an orthogonal product of \(r+1\) degree-\(n\) arms is the geometric mean of their scales, and the index cancellations used above hold on fractional and integral arms alike. The test-arm scale is now \(\lambda\); each filler scale stays between one and four before the common factor eight. Consequently the normalized first grade of these inputs is
+\[
+    \Theta_r\big((j^r/\lambda)^{1/(r+1)}\big)
+       =\Theta_r\big(((n/\log n)^{r-1}n^\alpha)^{1/(r+1)}\big).
+\]
+With one test arm, one filler and the tag, the ring rank is three: the normalized grade grows as \(n^{1/2+\delta/3}/(\log n)^{1/3}\). All grades, both model shells and the distinguishing bit are acquired as above.
+
+In every comparison with at least one common arm, the row can be chosen **invariant modulo two**. Fix one such arm, with lattice \(A=\pi^{-1}I\). Identify \(A/2A\) with \(\mathbb F_2[X]/(X^n+1)\) by a local module generator. A generator is obtained by lifting a nonzero element of \(A/\pi A\) and using its rotations, followed by binary matrix inversion. Take the sum of the odd-index coordinates in this chart as a binary reading and lift it to an integral linear row \(g\) on an ordinary basis of \(A\). The identity \(g(Jx)+g(x)=\chi(x)\bmod2\) follows by cycling the coefficient positions. Similarly \(f(Jt)+f(t)=\sum t_a\bmod2\). The seam identifies the right sides, so the row \(f'=f+g\) on \(M\) is invariant modulo two. It still reads \(\pm1\) on the tag roots and zero on the extra low-arm firsts. It is nonzero modulo two. The local isometries preserve \(f'\) exactly because they fix the selected arm and the tag. Thus even a single invariant binary character has different physical first-shell behavior in these two pointed-isometric local models.
+
+For \(n\ge8\) there is also a common rational witness at two. Put every source coordinate equal to zero and set \(t=(2/3)(1-J+J^3+J^5)\). This tag belongs to \(2R_2\), so it satisfies all binary congruences. Its unscaled tag grade is \((4/9)(5\cdot4-2)=8\), and the half-reading takes the value \(5/6\). Thus both inputs contain a dyadically nonintegral value on the same local shell, including the input on which every global shortest vector gives an integer.
+
+On the rank-three family the supplied exact row and tag word also give a deterministic classical polynomial-time reader after an arbitrary marked change of basis. Write \(w\) for the supplied tag word, \(G\) for the actual Gram, and \(u=G^{-1}(f')^t\). Its component on the varying arm is zero, and its component on the common arm is nonzero by the identity for \(g\) and the nonzero quotient bit \(\chi\). The \(K\)-span of \(w,u\) is exactly the tag and common arm together. Its perpendicular meets the original lattice in the pure varying arm, with cost \(8\lambda q_0\). Compute this intersection by integral linear algebra. In the resulting unary ideal chart \((I',\alpha)\), compare each regenerated model \(B\) by asking for a generator of \(I'/B\) of prescribed squared norm \(8\lambda/\alpha\), after checking equality of the norm ideals. The two reference minima differ. A matching generator transports the entire relevant source shell, and the rotations of \(w\) give all tag firsts. The operations on the Gram, the mark powers and the unary basis have polynomial bit cost. [Lenstra–Silverberg, Theorem 1.3](https://arxiv.org/pdf/1706.07373#page=2)
+
+For a smaller example the previously computed canonical degree-64 ideals at \((p,a)=(1153,1096)\) and \((10369,4379)\) have first grades three and four. At \(r=1,j=3\) both gluings have grade 24. The first has 128 source words in addition to the 128 tag roots, the second just the tag roots. Adding one identical grade-four arm to both inputs keeps these counts and allows the invariant binary reading. These figures use the earlier exact source counts and the shell formula above. [Degree-64 source counts](A_PRESCRIBED_DYADIC_SHELL_ON_EVERY_CANONICAL_UNITARY_IDEAL.md)
+
+For arbitrary unary arms the same comparison still detects equality at the promised lower bound, and the squared-norm doubling by \(1+i\) also underlies earlier binary-glue results. Here the one shared bit forces ordinary indecomposability while the named grade and first-orbit reading distinguish two explicitly solved inputs of the same complete pointed genus. The unrestricted reduction with exactly cyclic full isometry group uses a different perturbation and does not assert local isometry between its positive and negative queries. [Earlier orthogonal binary glue](../global-unconditional-audit-2026-12-06/RAMIFIED_HEIGHT_TAGS_AND_ORTHOGONAL_BINARY_GLUE.md) · [Unrestricted half-reading reduction](ONE_AFFINE_HALF_READING_ON_AN_INDECOMPOSABLE_FIRST_SHELL.md)

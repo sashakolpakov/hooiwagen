@@ -1,0 +1,57 @@
+# Recovering a bounded integer error pattern with an unknown field multiplier
+
+Let n≥8 be dyadic, p≡1 mod 2n a prime, and a∈F_p of order 2n. Identify a length-n residue vector with its coefficient polynomial. Let A take its evaluations at a^j for odd 1≤j<n, and let H=ker A in F_p^n. Conjugation gives the same results for the other half. The decoder takes a received vector b, an integer U≥1 in binary and a bound h on exceptional sites. Both the field multiplier and the bounded integer pattern on the other sites can be unknown.
+
+## Transport of the original problem
+
+The established Jacobi identity gives an integral γ with γ bar γ=p whose ideal is the half of the spectral primes excluding P₀=(p,ζ−a). Lenstra–Silverberg prescribed generation finds γ from this ideal and p in polynomial written-bit time. Use the conjugated version of A for this half. [Jacobi half and the single-check case](../../JACOBI_HALF_SYNDROME_SVP.md)
+
+On each of r lanes, multiplication by γ maps z_i∈R bijectively to y_i in that ideal and multiplies squared lengths by p. The single check Σ_i c_i z_i(a)=s becomes A y_i=0 on every lane and Σ_i c_i y_i(a)=γ(a)s at the excluded site. The scalar γ(a) is nonzero. Exact division recovers the original word. This composes with every homogeneous query of the same-rank prime compiler and every strict-winning query of its fixed-pole variant. In coefficient coordinates each lane is generalized Reed–Solomon of dimension n/2 by inverse Fourier transformation. In the unary case the inner homogeneous code has distance n/2+2 because its zeros form a cyclic interval of length n/2+1. [Fixed-pole transfer and its promise](FIXED_AFFINE_SYNDROME_ON_ONE_SPLIT_PRIME.md)
+
+## A uniform rank test
+
+Write K=Q(ζ). Fix s≥1 with D_s=3^(s−1)<n, and let l be the number of odd positive integers v with v D_s<n. An integer n-by-t matrix of entry height at most V and t≤s has the same rank over Q as its half evaluations over F_p if
+
+    p^l > (√s n V)^(ns).                                      (1)
+
+Take t rationally independent columns e_i as elements of K, decreasing t if necessary. The automorphism τ(ζ)=ζ³ has order n/2 and quadratic fixed field E=Q(√−2), since it fixes ζ₈+ζ₈³. The automorphism ρ of exponent n−1 acts nontrivially on E since n≥8. In an E-basis let C be the coordinate matrix of the e_i and d its rank. The d rows (τ^j e_i)_i, 0≤j<d, span row(C) over K. On d E-independent elements their consecutive Moore determinant is nonzero. Indeed normalize a purported column relation to have final coefficient one. Applying τ to the first d−1 equations and subtracting the last d−1 shows by induction on d that the other coefficients are τ-fixed. This contradicts independence over E. The inclusion of row spaces follows from the coefficient expansion.
+
+Adjoin the ρ-images of the d rows, which span row(bar C). The stacked matrix C, bar C has full column rank over K because its row span contains both rational coefficient matrices relative to 1,√−2 in E. Select a nonzero t-row minor Δ. Its exponents are 3^j or n−3^j, with 3^j≤D_s. Every conjugate has absolute value at most (√t n V)^t by Hadamard.
+
+If the half evaluations lost rank, then for each of the l odd v in the statement, σ_v Δ would vanish modulo P₀. The exponents after multiplication are v3^j or n−v3^j modulo 2n, all in the half. Thus l distinct primes of norm p divide Δ, contradicting (1). The opposite half follows by negating the exponents. All larger minors of a dependent physical matrix vanish integrally, giving its upper rank bound. At fixed s, l/n stays bounded away from zero as n grows.
+
+## The decoder
+
+Suppose an outer codeword y satisfies b−y=c v+e mod p, for c∈F_p, an unknown integer vector v with |v_i|≤U, and an error e supported on at most h sites. Use s=h+2, D_s<n, and (1) at V=2ⁿ ceil(√n) U. In n^O(h+1) poly(log p,log(2+U)) bit work the algorithm returns every such y. For each guessed exceptional set at most one residue can qualify.
+
+For every set J of at most h exceptional sites put W=span_Fp(Ab,Ae_j for j∈J), where e_j denotes a unit axis. Compute the ordinary full-rank lattice Λ of integer columns v with Av mod p in W by linear algebra modulo p and HNF. Apply ordinary LLL in the physical coefficient norm and take its prefix ending at the last Gram–Schmidt length at most ceil(√n)U, with an empty prefix if none qualifies. The last-nonzero-coordinate argument places all lattice vectors through this cutoff in the integral span of the prefix. The adjacent-length and size-reduction inequalities bound every retained basis vector's length by V. Here and in (1) all decisions may use powered integer comparisons.
+
+The prefix has rank at most dim W≤h+1. Otherwise dim W+1 of its columns contradict (1). The same rank test makes A injective on their span after reduction modulo p. Solve Ax=Ab in that span over F_p. If it is insoluble, discard J. Otherwise the only candidate is b−x. For c≠0 the true Av belongs to W; the bounded v and all needed exceptional axes belong to the prefix. For c=0 the axes alone suffice. All failed sets and field eliminations are charged.
+
+To check the precise channel condition, project the integral prefix to the coordinates outside J. Its rank is at most one since it contains all |J| axes and has rank at most |J|+1. If x projects to zero modulo p, take c=0. Otherwise compute the primitive integer generator d of the rational projected line intersected with the ambient integer lattice. Test |d_i|≤U and proportionality of x outside J to d modulo p. These conditions suffice by setting v=d outside J and v=0 on J. They are necessary since any true v is in the prefix and its projection is an integer multiple of d. An empty outside projection cannot explain nonzero outside error.
+
+For r lanes of a transported source query, decode each supplied received panel, take the Cartesian product at fixed r, and impose the original extra check at a. A residue has a least-energy integral representative in each coordinate by centering. In a homogeneous nonzero query, only the all-zero joint residue requires a ±p lift on one coordinate. Zero lanes in a nonzero joint residue are centered at zero. Divide by γ and reprice in the source. This costs strict quasipolynomial time at h=O(log n) under the stated gates and includes every first word covered by a panel on each lane. A coverage guarantee for arbitrary inputs remains open.
+
+More generally, use several received columns with errors sharing t bounded integer templates and the same exceptional sites. Take W to be the joint span of their received syndromes and the exceptional axes' syndromes. If the template syndromes belong to W, all of their vectors survive the prefix. This holds when the error-amplitude matrix has row rank t after the exceptional part is removed (for example when it has t independent columns). With s≥dim W+1 and the same bounds, solve the linear system in the prefix for each column. This gives a candidate cover. A single received column with several unknown templates need not supply the syndrome span required here.
+
+## Why zero and other small-alphabet seeds do not suffice
+
+A nonzero outer residue cannot have a representation on at most s bounded integer templates of height satisfying (1), even if the scalars and templates depend on the actual prime. Apply the rank test to the physical template matrix: its composition with A has the same kernel modulo p as the original matrix. In particular there must be more than s nonzero classes of coefficient magnitudes modulo sign, since each magnitude uses one ternary indicator. The MDS distance gives at most n/2−1 zero residues.
+
+This also prices a limitation of single-coordinate soft scores on an exact known grade. Permute the coefficients of a true word and change their signs independently. This preserves its exact Euclidean grade. If a proposed lower score S is proved on all these assignments for nonnegative entries a_iz and W=Σ a_iz², then S²≤n W Σ ρ_z², where ρ is the common symbol distribution under these operations. This follows by expectation and Cauchy–Schwarz. Reducing modulo p can only increase the collision probability of the corresponding integer symbols. With z zero residues and at least s+1 nonzero magnitudes, concentration of the remaining multiplicities gives
+
+    n Σρ_v² ≤ [z² + ((n−z−s)²+s)/2]/n.
+
+For s≥5 with 3^(s−1)<n this is strictly less than n/2−2: the numerator is convex in z, and both z=0 and z=n/2−1 satisfy the strict bound (one may use s=5). Thus such a score cannot pass the usual squared-score threshold for the affine unary inner code, even at the exact first grade. This statement requires the score proof to cover the signed-permutation assignments. Joint half-code constraints can discard those assignments. The scaled-error algorithm uses those joint constraints explicitly. [Independent score comparison](SCALAR_REED_SOLOMON_SCORES_AT_A_LINEAR_MINIMUM.md) and [ordinary errors and Euclidean certification](SELECTING_AN_AFFINE_COSET_BY_REED_SOLOMON_DECODING.md)
+
+## Height of a short original word
+
+For fixed positive constants a₀,C and any η<1, take s with 3^(s−1)≤n^η and U≤n^C p^(a₀/n). Then l grows at least as fast as a constant times n^(1−η), and in particular l>a₀s for large n. Substituting V=2ⁿ ceil(√n)U in (1) shows it suffices that (l−a₀s) log p exceeds ns(n log 2+O_C(log n)). This is a polynomial lower bound on the number of bits to request in a tall-prime compiler. Even a pattern of the numerical size of an entire short word of the original single-check lattice can therefore be affordable. The decoder still needs an actual received vector with the required syndrome span.
+
+For example, an attempt to supply it on the entire original affine hyperplane via a small integral linear map is limited. Suppose v=Bz with B of entry height bounded as in (1) for two columns, and suppose A Bz lies in one fixed syndrome line on a nonzero affine hyperplane in F_p^N. That affine hyperplane spans the whole vector space, so A B has rank at most one. By (1), two rationally independent columns of B are impossible. For a homogeneous hyperplane one obtains rank at most two on the whole space using the three-column version. This observation concerns a requirement on every residue of the indicated hyperplane. A predictor required to reach only one actual shortest word may depend on its archimedean constraints.
+
+## Exact finite checks
+
+Two instances used p=k·2^d+1, with (n,h,U,k,d) equal to (8,0,3,133,336) and (16,1,3,7011,1664). The respective Proth witnesses 3 and 5 have (p−1)/2 power equal to −1 modulo p and k<2^d. Use each witness to the power (p−1)/(2n) as a. Set the Fourier coefficients to zero on the positive half and to 7,8,…,6+n/2 in order on the other half; inverse transform gives the test word. Add floor(p/7) times the pattern (−1)^i(1+(i mod 3)), and in the second test also add floor(p/11) at zero-based site 3. All n received symbols differ from the test word.
+
+Exact modular row reduction, integer LLL, Gram-determinant prefix selection, and the finite solve recovered precisely the reference word in each test. The n=16 run examined all 17 exceptional-site guesses, including the empty one. Both comparisons checked (1) with integer arithmetic. These are channel tests; neither used a supplied correct exceptional site or pattern inside the decoder. [Bounded templates with more arbitrary outliers](BOUNDED_TEMPLATES_WITH_OUTLIERS_IN_THE_JACOBI_HALF_CODE.md)
