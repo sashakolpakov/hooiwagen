@@ -10,6 +10,14 @@ There are now two acquired outcomes. A passing metric has a complete original-wo
 
 The moment data have further exact terminals. Small covariance rank leads to an original closest-vector problem; flat moments admit complete atom extraction; a negative polynomially weighted integer gap gives an original-valid cut. Two additional tests acquire a scalar inverse-covariance metric or an integral content-normalized statistic from the same query. When their measured gates pass, complete unary lists and actual original inverses return a competitor or a cap-valid cut negative at that unchanged query. We prove the formation, readout and bit costs, with every zero exclusion, false candidate and list-completeness error charged. For the homogeneous marked-lattice task, a certified score frame also gives one orbit-constant quartic tag with a complete inverse on every written small affine tag plane. A controlled first covariance replacement retains one projector statistic at rank at most eight; cuts obtained from a later replacement are still tested at the unchanged original query. A primitive-domain version reduces the tag modulus to a linear function of the certified score bound while retaining every first. Covariance objectives can be optimized before exact low-rank compression, and small positive conjugate labels give a separate complete linear-fiber reader.
 
+A separate complete-list theorem now handles every fixed determinant multiple on arbitrary unary ideals, at any rational target, and homogeneous native-rank-two balls at every fixed multiple of the least canonical slope. Its equation, dyadic residue cover and original affine lifts are acquired from the input. The constant is fixed before the degree varies; the parameter schedule can be extremely large and gives no practical efficiency or unrestricted high-minimum guarantee.
+
+A weighted coefficient bank also gives a quantified growing unary cutoff, with a general quasipolynomial clock and an absolute exponent on the original input height. Combining its complete list with the primary independent-vector and closest-vector routines yields an approximation guarantee on every unary input. The SVP branch is exact if its complete cutoff list contains a nonzero point; the CVP branch is exact if its complete cutoff list contains any point. The fallback carries the explicit length factor, not an unrestricted exact-minimum claim.
+
+A shared finite menu also makes the homogeneous rank-two cutoff tend to infinity, with a uniform quasipolynomial clock and an absolute original-height exponent. Its full multihomogeneous value lattice protects saturated lines through their actual content ideals; both the binary equation and every resulting unary list are paid at the same cutoff. It gives an all-input rank-two SVP length factor tending to zero relative to the field degree. This is not a growing affine rank-two theorem or an unrestricted exact minimum algorithm.
+
+Mixed bracket forms give a further fixed-radius extension. A supplied geometrically integral spanning curve admits complete line lists at every fixed determinant multiple. Without a supplied curve, the resulting homogeneous bounds are every fixed ratio below \(\exp(5/6)\) in rank three and below \(\exp(3/4)\) in every fixed native rank. An actual tag-one construction also gives complete affine balls through \(1.34\,s_1(L)\) in rank two and \(1.28\,s_1(L)\) in higher fixed ranks, at arbitrary rational targets. These are separate fixed-radius statements; they do not enlarge the growing affine cutoff or the approximation factors above.
+
 The ordinary physical certificate degree, the native coefficient rank and the original binary height remain separate. Metric and moment acquisition are classical after the stated source data are present. Their original-word algorithms use the quantum constructions already developed in [Chapter 31](EXACT_CANONICAL_FILTRATIONS_BY_ELEMENTARY_MODIFICATIONS.md), the complete unary decoder, and the charged ordinary CVP algorithms. No new quantum primitive is introduced.
 
 The distinction between a competitor and a first is essential. A candidate through the unknown first grade is a first; a candidate through a larger trial grade need not be. The chapter gives robust grade search when a first-bearing metric margin is proved. It does not guarantee low rank, flatness, a passing covariance/content gate, a useful negative localizer or a bounded number of refinements on every failed test. These are the remaining requirements for turning the new acquired data into unrestricted exact minimum recovery.
@@ -1773,6 +1781,422 @@ The algorithm computes no infinite series. Form the ordinary rational matrix of 
 \]
 Use the nonzero-aware affine CVP convention of Section 10; a singleton is tested directly. Degree two is a separate bounded-dimensional case. Thus an acquired equation containing an original first has complete first readout at this cost, and \(D=O(\log^2N)\) is a strict quasipolynomial regime. The theorem does not acquire that first-bearing equation, enumerate a binary-large cap, or invert a nonlinear equation from its Jacobian rank.
 
+## 19D. Complete affine balls at every fixed determinant multiple
+
+The small affine lists used above have a further extension. Its radius is measured against the determinant of the actual ideal and its original metric. The constant in that comparison is fixed before the field degree varies.
+
+Let \(K=\mathbb Q(\zeta_{2N})\), with \(N\ge2\) dyadic, and let \(I\ne0\) be a fractional ideal of \(R\). For a written totally positive \(\alpha\in K^+\), put
+\[
+ q_\alpha(x)=\operatorname{av}_K(\alpha x\bar x),\qquad
+ g_\alpha(I)=\operatorname{covol}_{q_\alpha}(I)^{2/N}
+          =(NI)^{2/N}\operatorname{GM}(\alpha).
+ \tag{47.167}
+\]
+Thus \(g_\alpha(I)\) is a squared length scale. The absolute norm \(NI\) is a positive rational number for a fractional ideal.
+
+**Fixed-radius theorem.** Fix a positive rational \(C\). For every such \(I,\alpha\), every rational target \(t\in K\), and every supplied cap \(0\le B\le Cg_\alpha(I)\), the complete closed list
+\[
+ \{x\in I:q_\alpha(x-t)\le B\}
+ \quad\text{is obtained in}\quad
+ 2^{O_C(\log^2(2N))}\operatorname{poly}(\beta)
+ \tag{47.168}
+\]
+bounded-error quantum time, including all ties and the full output. Here \(\beta\) includes the ideal, metric, target and cap. The ideal need not be principal, and the weight and target may be uneven across embeddings. A given affine source \(a+I\) is handled by replacing \(t\) with \(t-a\), then restoring the offset.
+
+There is also a homogeneous native-rank-two theorem. Let \(P\) be a projective \(R\)-module of rank two, with any positive invariant metric, and let \(s_1(P)\) be its least squared canonical slope. For every fixed \(C\), the complete ball
+\[
+                  \{x\in P:q(x)\le C s_1(P)\}
+ \tag{47.169}
+\]
+has the same form of quasipolynomial cost. Zero is included or excluded according to the original task. No free module basis is assumed. A nonempty list of nonzero words gives a global minimum by comparison in the original metric; the theorem does not assert that this list is nonempty.
+
+### Forming a common equation without a supplied word
+
+Choose a finite set \(\mathcal P\) of primes congruent to one modulo four. Use \(s=2^{|\mathcal P|}\) slots with positive odd labels \(u_A=\prod_{p\in A}p\), one for each subset \(A\subseteq\mathcal P\). The slot at \(A\) evaluates at \(\sigma_{u_A}x\). The multiprime construction chooses \(\mathcal P\) so that
+\[
+ G_{\mathcal P}=\prod_{p\in\mathcal P}p^{\,1/(2p)-1/(6p^2)},
+ \qquad C<\frac{\sqrt{\mathrm e}}2G_{\mathcal P}^2 .
+ \tag{47.170}
+\]
+The divergent sum of \((\log p)/p\) in this fixed progression makes such a finite choice possible. For fixed \(C\), the number of slots, the numerical labels and the degree \(k\) below are constants. Label collisions occur only in a fixed finite set of degrees, treated by fixed-dimensional complete lattice listing.
+
+For one slot use the actual integral-valued coefficient module
+\[
+ M_1=\bigoplus_{j=0}^k I^{-j}Z^j,\qquad
+ g(M_1)=
+ \left(\prod_{j=0}^k j!\right)^{1/(k+1)}
+                \left(\frac{\rho}{g_\alpha(I)}\right)^{k/2}.
+ \tag{47.171}
+\]
+The metric makes the shifted monomials \((Z-t)^j\) orthogonal, with squared lengths \(j!(\rho/\alpha)^j\) at each embedding. The module remains in the original, unshifted coefficient coordinates; the binomial change of basis computes its exact rational Gram. Evaluation at a word in the ball has geometric-mean squared operator norm at most \(\exp(B/\rho)\). This trace estimate uses the original cap, without replacing it by separate large embedding bounds.
+
+Tensor the \(s\) conjugated copies. At each \(p\), pair the slots differing by \(p\), normalize by local generators of their actual ideals, and insert divided Frobenius factors \((X^p-Y)/p\). These have integral values on every original word. The triangular local basis changes are glued by HNF in a finite quotient. This works at every prime above \(p\), including for fractional input ideals; the target is used only in the archimedean metric.
+
+With \(\rho=2B/k\), the strict inequality (47.170) and a sufficiently large fixed \(k\) give
+\[
+ g(M)\operatorname{GM}_\sigma
+       \|\operatorname{ev}_{(\sigma_{u_A}x)_A}\|_\sigma^2<1,
+ \qquad \operatorname{rank}_R M=(k+1)^s.
+ \tag{47.172}
+\]
+The complete determinant calculation is the multiprime interpolation theorem. Its first canonical term is acquired using Chapter 31. If evaluation were nonzero on that term, its rank-one quotient would map to a nonzero integral ideal of squared scale at least one, contradicting (47.172). Thus every form in the same term vanishes at every protected tuple. Choose a nonzero form \(F\). A nonzero constant certifies emptiness; otherwise this is a nonconstant equation obtained from the input. At \(B=0\), test \(t\in I\) directly.
+
+### Singular residue reading and the exact original lift
+
+The required local reader is stronger than ordinary nonsingular Hensel lifting. For fixed total degree \(d\), number of slots \(s\), and maximum positive label \(U_*\), it accepts a formally nonconstant mixed-conjugate polynomial, normalized so that some nonconstant coefficient is a dyadic unit. At target precision \(Na\), it returns a residue list containing every exact integral local root, with all false branches charged, in
+\[
+ 2^{O_{d,s,U_*}((a+\log(2Na))\log(2N))}
+           \operatorname{poly}(\text{written bits},N,a).
+ \tag{47.173}
+\]
+It imposes no unit-partial condition. It also covers roots known at normalized precision \(dNa+N\). It does not list every root of the congruence at precision \(Na\) itself; those can be exponentially numerous.
+
+For clarity, the mechanism is finite. Guess the bounded valuations of the Hasse coefficients grouped by degree. Their lower envelope selects blocks of digits away from finitely many breakpoints. On each such block a suitable Hasse derivative, chosen by binary-digit maximality, reduces to an affine sum of pure powers of two. The quotient has characteristic two at the selected precision, so the pure-power map reduces the step to an integral linear conjugate congruence. The small-positive-label kernel estimate bounds every affine solution list. Near breakpoints take single digits. There are \(O_{d,s}(a+\log(2Na))\) starts, and every valuation guess, derivative trial and failed child is counted. This is the complete singular-reader import; neither a Jacobian promise nor an Archimedean bound on the local unknown replaces it.
+
+Let \(\pi=1-\zeta_{2N}\) and \(O=\mathbb Z_2[\zeta_{2N}]\). Choose an element \(c\) of an ordinary basis of \(I\) with least dyadic valuation. Then \(IO=cO\) and \(cR\subset I\). Substitute \(X_A=\sigma_{u_A}(c)Y_A\) into \(F\), clear denominators, and divide its common nonconstant dyadic content. A nonintegral remaining constant excludes every integral local root. Otherwise any remaining odd denominators can be cleared by a dyadic unit. Formal nonconstancy is preserved.
+
+Choose \(a\ge1\), depending only on \(C\), with \(4^a>8C\). The singular reader lists the necessary residues of \(x/c\) modulo \(2^aO\). Multiplication by \(c\) induces an isomorphism modulo \(2^a\): the finite quotient \(I/cR\) has odd order. Thus each returned representative \(y\in R\) gives an actual attained coset
+\[
+ cy+2^aI,\qquad
+ g_\alpha(2^aI)=4^a g_\alpha(I),\qquad
+ \frac{B}{g_\alpha(2^aI)}<\frac18.
+ \tag{47.174}
+\]
+Keep the original weight, and change the target to \(t-cy\). Degree-one Gaussian interpolation on \(2^aI\), with \(\rho=2B\), has
+\[
+ g(M_{\mathrm{lin}})
+    \operatorname{GM}_\sigma\|\operatorname{ev}\|_\sigma^2
+       \le \sqrt{\frac{2\mathrm e B}{g_\alpha(2^aI)}}<1.
+ \tag{47.175}
+\]
+Its acquired first term therefore gives a nonzero linear polynomial vanishing at every true point of this coset. A constant rejects the coset; a nonconstant polynomial gives one field candidate. Test it in the actual coset, the original ideal and the closed original ball. This includes every tie and rejects every false leaf. No score bound on \(x/c\), supplied label or generator of the global ideal is needed.
+
+### The two projective charts and higher-rank scope
+
+For rank two the preceding multiprime construction instead uses multihomogeneous forms with the complex Bombieri metric. Choosing \(G_{\mathcal P}>C/\sqrt{\mathrm e}\) and a sufficiently large fixed degree makes the first canonical term vanish on every saturated line \(S\subset P\) with \(g(S)\le Cg(P)\). The evaluation ideal includes the point's actual algebraic content, so nonfree modules are included.
+
+Choose two global elements whose reductions form a basis of \(P/\pi P\); they form a basis of \(PO\). Use their conjugates at the other slots. In each of the two charts set one coordinate to one in every slot. Dehomogenization on a fixed multidegree is injective, and every primitive local vector has a unit coordinate in one chart. The same singular reader therefore covers all matching line residues.
+
+For \(2^a>C\), a returned chart residue defines a free line in \(P/2^aP\). Its inverse image \(P_v\) satisfies
+\[
+ [P:P_v]=2^{aN},\qquad g(P_v)=2^a g(P).
+ \tag{47.176}
+\]
+A matching saturated line stays in \(P_v\) in full and has scale strictly below \(g(P_v)\). The first canonical term is therefore a line of no greater scale. It is the matching line: two distinct contained lines of these scales would have product below \(g(P_v)^2\), contrary to exterior volume and integral index. Saturate in \(P\), check the original scale, and remove duplicates.
+
+Every nonzero word through \(Cs_1(P)\) spans such a line, with \(s_1(P)\le g(S)\le q(x)\). Apply the unary theorem on each retained line at the original cap. All projective false branches and all subsequent affine lists have the same fixed-\(C\) quasipolynomial budget.
+
+A supplied saturated unary flag gives the complete affine ball through \(C\) times its least quotient scale, by descending its actual orthogonal quotients and subtracting the exact perpendicular cost at each lift. In rank three, a supplied nonzero incumbent \(w\) with \(B=q(w)\le Cs_1(L)\), \(C\ge1\), also suffices. For \(S=L\cap Kw\) and \(T=L/S\), determinant multiplicativity gives
+\[
+ s_1(T)\ge s_1(L)/C,\qquad
+ B\le C^2s_1(T),\qquad B\le Cg(S).
+ \tag{47.177}
+\]
+Use the binary theorem on \(T\), then the affine unary theorem on each original residual fiber. These are conditional flag or incumbent extensions; no general higher-rank low-scale flag or incumbent is acquired here.
+
+### Parameters, confidence and the actual limitation
+
+All constants can be selected by finite certified tests. For example take successive primes \(p\equiv1\bmod4\) until \(G_{\mathcal P}>2(1+C)\), then increase \(k\) until the Gaussian and projective determinant tests both pass. Their relevant limiting roots are
+\[
+ \frac{\sqrt{6C}\,\mathrm e^{-3/4}}{G_{\mathcal P}}<1,
+ \qquad
+ \frac{C}{\sqrt{\mathrm e}\,G_{\mathcal P}}<1.
+ \tag{47.178}
+\]
+The factor \(6C\) uses the rational upper bound \(\mathrm e<3\). Clearing rational exponents makes the finite tests exact. The full tensor rank, numerical labels and derivative trials are charged, even when the returned form happens to be sparse.
+
+At fixed \(C\), (47.173) supplies a quasipolynomial ceiling on leaves and failed nodes. Each physical lift uses a fixed-rank canonical call, and each unary leaf supplies at most one point. The two charts and any fixed-depth flag multiply only fixed-\(C\) quasipolynomial bounds. Certified filtration output or recognized failure permits bounded retries and amplification over that entire work ceiling. Rational outer approximations with fixed slack suffice in formation, followed by exact comparisons at the original cap. All written heights enter polynomially, including arbitrary fractional ideals and large target denominators.
+
+These are asymptotic algorithms, with no practical efficiency claim. The displayed conservative common schedule is already enormous: for \(C\ge1\), it requires at least nine primes, hence at least \(512\) slots and auxiliary rank at least \(2^{512}\). Indeed \(G_{\mathcal P}\le5^{|\mathcal P|/10}\), while eight primes give at most \(5^{4/5}<4\). This concerns that schedule only; earlier small-radius constructions are much smaller.
+
+More generally, writing the tensor already costs at least \(2^{2^{|\mathcal P|}}\). A strict quasipolynomial budget for this explicit representation allows only \(O(\log\log N)\) primes. Its displayed sufficient threshold therefore does not reach \(C\) of order \(N\). This is a limit of the construction and its representation, not a lower bound for other algorithms.
+
+The theorem gives a complete original terminal whenever the relevant normalized radius is bounded by a fixed constant. It does not bound the normalized minimum of every unary ideal, force a moment query onto such a radius, or make an arbitrary replacement cut negative at the old query. Those distinctions remain necessary in the workflow below.
+
+
+## 19E. A quantitative growing radius and all-input unary approximation
+
+The fixed-\(C\) conclusion has a quantitative extension on every unary ideal, using a different coefficient bank. Fix a rational \(\varepsilon>0\), retain the original \(I,\alpha\) and squared scale \(g=g_\alpha(I)\) from Section 19D, and let \(v\in K\) be a written rational target. There is a computable nondecreasing rational cutoff with
+\[
+ R_\varepsilon(N)=\Theta_\varepsilon\!\left(
+       \sqrt{\log\log N}\,(\log\log\log N)^2\right),
+ \qquad
+ \mathcal T_\varepsilon(N,\beta)
+   =2^{O_\varepsilon((\log(2N))^{2+\varepsilon})}\operatorname{poly}(\beta),
+ \tag{47.179}
+\]
+such that the complete closed affine ball through \(R_\varepsilon(N)g\) is obtained in time \(\mathcal T_\varepsilon\). The asymptotic radius describes large \(N\); the following finite definition governs every algorithmic test. The exponent on the separate original height \(\beta\) is absolute. This is not a strict \(2^{O(\log^2N)}\) clock.
+
+For an integer \(1\le D<2N\), give \(X_u\) weight \(u\) for positive odd \(u\le D\), and use
+\[
+ \mathcal A_D=\{\gamma\in\mathbb Z_{\ge0}^{\{u\ {\rm odd}\le D\}}:
+                 \textstyle\sum_u u\gamma_u\le D\},
+ \qquad \nu=|\mathcal A_D|.
+ \tag{47.180}
+\]
+The shared odd-Witt construction acquires an actual projective coefficient module on precisely this bank and a rational Gaussian metric. Set \(A=\nu^{-1}\sum_{\gamma\in\mathcal A_D}|\gamma|\), \(t=D/(D+A)\), \(S_D(t)=\sum_{u\ {\rm odd}\le D}t^u\), \(P_0=\prod_{\gamma,u}u^{\gamma_u}\), and \(J_0=\prod_{\gamma,u}\gamma_u!\). Its exact rational cutoff is
+\[
+ H_0=(P_0^2t^{D\nu}/J_0)^{1/(\nu A)},\qquad
+ h_0=\max\{2^j:j\in\mathbb Z,\ 2^j\le H_0\},\qquad
+ c_D=\frac{A h_0}{4S_D(t)}.
+ \tag{47.181}
+\]
+Positive rational power comparisons compute \(h_0\) and \(c_D\) in time polynomial in \(\nu,D\). The predecessor proves \(c_D=\Theta(D^{1/4}(\log D)^2)\), and \(\nu\le e^{3m}\) when \(D=m^2\). At \(0<B\le c_Dg\), its squared determinant scale times the geometric mean of every protected squared evaluation norm is at most \((\mathrm e/4)^A<1\). Thus one acquired first-term equation vanishes throughout the original ball, with fixed strict slack. The target and uneven weight remain in the original Gaussian metric; no finite-shell value module is assumed.
+
+Here is the finite schedule. Put \(L=\lceil\log_2(2N)\rceil\), \(\ell=\lfloor\log_2L\rfloor\), and \(\varepsilon_0=\min(\varepsilon,1)\). Define
+\[
+ m=\max(1,\lfloor\varepsilon_0\ell/60\rfloor),\qquad
+ R_\varepsilon(N)=
+ \max\bigl(1,\{c_{j^2}:1\le j\le m,\ j^2<2N\}\bigr).
+ \tag{47.182}
+\]
+Every entry is a deterministic rational number. The candidate sets are nested as \(N\) grows, so the cutoff is nondecreasing. A maximum equal to one uses Section 19D's fixed-radius-one theorem; otherwise use a degree attaining the maximum. The asymptotic order in (47.179) follows from the stated \(c_D\) estimate and \(m=\Theta_\varepsilon(\log L)\).
+
+The growing bank must also be charged in the reader. It is downward closed, so translations, scalings and Hasse derivatives preserve its support. The successful Hasse index in Section 19D is obtained by removing one binary bit from an existing exponent and remains in this bank. The coefficient-band count is therefore \(\nu\), not the size of a dense total-degree simplex. With \(a=O(\log(2D))\), the uniform logarithmic costs are
+\[
+ \log\mathcal T_{\rm formation}
+    =O((\nu+1)^4L^2+(\nu+1)^8),\qquad
+ \log\mathcal T_{\rm residue}
+    =O((\nu+3)(D+1)^4L^2),
+ \tag{47.183}
+\]
+apart from polynomial written-height factors. The residue bound counts all degree-valuation profiles, derivative trials and false branches. Reusing the original equation at each prefix keeps the exponent on \(\beta\) fixed. Since \(\nu\le e^{3m}=O(L^{\varepsilon_0/10})\) and \(D\le m^2\), both costs fit (47.179); the growing native coefficient rank has not been treated as constant.
+
+Choose the actual local generator \(c\in I\) as in Section 19D, substitute \(x=cy\), and normalize the nonconstant dyadic content. The bank is unchanged. Taking the least \(a\ge1\) with \(4^a>8c_D\), the singular reader covers all protected residues of \(y\) modulo \(2^a\). Each gives the attained coset \(cy_0+2^aI\), whose original residual cap is below one eighth of its squared determinant scale. The complete small-radius reader and exact original filters recover all points, including ties. Empty and false cosets are charged; no original score bound or occupied label is supplied.
+
+For a possibly irrational endpoint, acquire a common denominator \(D_0\) for the entire affine quadratic \(q_\alpha(x-v)\) on an actual ordinary basis of \(I\), including its constant. Use
+\[
+ B_0=\frac{\lfloor D_0R_\varepsilon(N)g\rfloor}{D_0}.
+ \tag{47.184}
+\]
+Because \(g^N\) is rational, exact power comparisons compute this floor with polynomial written-bit cost. Every actual energy lies on that grid, so the closed list is unchanged. A negative cap is empty, and a zero cap is the exact membership test \(v\in I\).
+
+There is a separate consequence on **every** unary input, including an empty cutoff ball. Write \(\lambda_1=\min_{0\ne x\in I}\sqrt{q_\alpha(x)}\) and \(d(v,I)=\min_{x\in I}\sqrt{q_\alpha(x-v)}\). The primary independent-vector and approximate-CVP algorithms have the length constants
+\[
+ \Phi_N=\frac{(\sqrt N+7)^2}{2\pi},\qquad
+ \Psi_N=\sqrt{\tfrac14+\Phi_N^2}.
+ \tag{47.185}
+\]
+A marked unary lattice is canonically semistable: uniqueness makes each canonical term invariant under multiplication by \(\zeta_{2N}\), whereas a nonzero proper term would span a nonzero proper \(K\)-subspace of \(K\). Consequently all its successive normalized determinants equal \(\sqrt g\). The primary algorithms therefore return a nonzero original \(y_{\rm S}\) of length at most \(\Phi_N\sqrt g\), or an original \(y_{\rm C}\) at distance at most \(\Psi_N\sqrt g\) from any rational target. Their fixed-native-rank-two, correct-or-reported-failure clocks are \(2^{O(\log^2(2N))}\operatorname{poly}(\beta)\).
+
+For SVP, list the homogeneous cutoff ball and discard zero. If any word remains, its least-energy words are all global firsts. If the complete list contains only zero, then \(\lambda_1>\sqrt{R_\varepsilon(N)g}\); return \(y_{\rm S}\). For CVP, first return \(v\) if \(v\in I\). Otherwise a nonempty cutoff list contains every global closest point; minimize its original distance. On an empty complete list, \(d(v,I)>\sqrt{R_\varepsilon(N)g}\); return \(y_{\rm C}\). These two algorithms have length factors
+\[
+ \max\!\left(1,\frac{\Phi_N}{\sqrt{R_\varepsilon(N)}}\right)
+ \quad\hbox{and}\quad
+ \max\!\left(1,\frac{\Psi_N}{\sqrt{R_\varepsilon(N)}}\right),
+ \tag{47.186}
+\]
+respectively, in the same time (47.179). Zero is allowed in CVP; only SVP excludes it. If a displayed quotient is below one, the corresponding empty branch is impossible on success. For large \(N\), both factors are \(O_\varepsilon(N/((\log\log N)^{1/4}\log\log\log N))=o(N)\). Squared-energy factors are the squares of (47.186).
+
+For written \(0<\eta<1\) and overall confidence \(1-\eta\), allocate at most \(\eta/2\) to list completeness, over its explicit finite work bound, and at most \(\eta/2\) to the fallback's bounded repetitions. Exhausting a reported-failure budget remains failure, not an empty-ball certificate. Exact filtering certifies membership and energy but cannot certify that an apparently empty list omitted nothing. The exact branches and approximation bounds have the declared joint confidence; amplification costs polynomially in \(\log(1/\eta)\).
+
+The approximation statement is unconditional on unary ideal shape, original weight and rational target. Exact recovery remains the nonempty cutoff branch; the fallback is not an exact-minimum claim. No higher-native-rank extension, practical moderate-degree performance or unrestricted exact SVP/CVP theorem follows from this composition.
+
+
+## 19F. A uniform growing homogeneous ball in rank two
+
+The fixed-multiple binary theorem also has a uniform growing version. Its cutoff comes from a finite parameter menu, rather than the sharper weighted unary estimate in Section 19E. There is a computable nondecreasing integer \(C_2(N)\to\infty\) such that every marked projective module \(P\) of native rank two, with its original positive invariant metric, has the complete homogeneous list
+\[
+ \{w\in P:q(w)\le B\},\quad 0\le B\le C_2(N)s_1(P),
+ \qquad
+ 2^{O(L^2\log(2+L))}\operatorname{poly}(\beta),
+ \quad L=\lceil\log_2(2N)\rceil .
+ \tag{47.187}
+\]
+Here \(s_1(P)\) is the first squared canonical slope. The clock is bounded-error quantum time, includes every false candidate and boundary tie, and has an absolute exponent on the original height \(\beta\). The same cutoff is available for affine unary lists. No global free basis of \(P\) is needed.
+
+### One menu pays for both the line equation and its unary reader
+
+Take \(T\ge1\) largest with \(2^{T^4}\le2+L\), or one if necessary. For integers \(1\le C,k\le T\), try prefixes \(\mathcal P\) of the primes congruent to one modulo four, beginning at five. With \(U_*=\prod_{p\in\mathcal P}p\), require
+\[
+ \begin{gathered}
+ U_*\le T,\quad U_*<2N,\quad
+ s=2^{|\mathcal P|},\quad m=(k+1)^s,\quad d=sk,\\
+ A_*=\left(\binom{s+d}{d}+3\right)d,\qquad
+ m,d,A_*\le T,\qquad N\ge2A_* .
+ \end{gathered}
+ \tag{47.188}
+\]
+Put \(A_{p,k}=(k+1)^{-2}\sum_{i,j=0}^k\min(\lfloor i/p\rfloor,k-j)\), \(J_k=(\prod_{i=0}^k\binom{k}{i})^{1/(k+1)}\), and use \(G_{\mathcal P}\) from (47.170). Require
+\[
+ \begin{gathered}
+ G_{\mathcal P}>2(1+C),\\
+ \left(\prod_{j=0}^k j!\right)^{1/(k+1)}
+       (6C/k)^{k/2}\prod_p p^{-A_{p,k}}<1,\qquad
+ C^kJ_k^{-1}\prod_p p^{-A_{p,k}}<1 .
+ \end{gathered}
+ \tag{47.189}
+\]
+The two last inequalities are respectively the unary Gaussian and binary projective tests. They must hold at the SAME \(C\). Also require \(a\le T\), where \(a\ge1\) is least with \(2^a>2(1+C)\) and \(4^a>8C\). Rational powers decide all tests exactly; counts exceeding \(T\) can be stopped, while factorial tests have polynomial written bit length in \(T\).
+
+Choose the largest passing \(C\), with the established fixed-multiple-one algorithms as fallback. Once parameters pass they remain available at larger \(N\). For each fixed integer \(C\), a finite prime prefix and sufficiently large \(k\) pass (47.189), by the strict limiting inequalities (47.178). Thus this finite menu defines an unbounded \(C_2(N)\). It need not become appreciable at practical degrees.
+
+### Full-source acquisition preserves the content ideal
+
+For slots \(u_A=\prod_{p\in A}p\), let \(V\) consist of forms homogeneous of degree \(k\) in each conjugate pair of coordinates on \(KP\simeq K^2\). Its native dimension is \(m\) and its total physical degree is \(d\). Acquire the FULL actual value lattice
+\[
+ \Lambda_P=\{F\in V:
+     F((\sigma_{u_A}w)_A)\in R\text{ for all }w\in P\}.
+ \tag{47.190}
+\]
+In an ordinary basis \(b_1,\ldots,b_{2N}\) of \(P\), it is enough to impose the integral power-basis output conditions on \(w=\sum z_jb_j\), where \(z_j\ge0\) and \(\sum z_j\le d\). Forward differences and the multivariate binomial expansion prove sufficiency at every integer tuple, including negative coordinates. There are at most \((2N+d+1)^d\) such nodes.
+
+Artin independence makes the \(2s\) conjugate coordinate forms independent after scalar extension, separately on the two tracks. Substitution is therefore injective on \(V\), so the evaluation matrix has full ordinary rank \(Nm\). Rational HNF acquires a full lattice; coefficient multiplication by \(R\) preserves it, giving an actual projective \(R\)-module of rank \(m\).
+
+The enlargement to all integer-valued forms needs one extra argument. For \(0\ne w\in P\), let \(\mathfrak a=P^\vee(w)\subset R\) be its content ideal. Every acquired form satisfies
+\[
+ F((\sigma_{u_A}w)_A)\in\prod_A\sigma_{u_A}(\mathfrak a)^k.
+ \tag{47.191}
+\]
+To prove this, fix a rational prime \(p\), and choose \(\lambda\in K^\times\) with \(v_{\mathfrak q}(\lambda)=-v_{\mathfrak q}(\mathfrak a)\) simultaneously at all \(\mathfrak q\mid p\), by ideal CRT after clearing a denominator. Then \(\lambda w\) is in the completed module at every such place. Global \(P\) is dense in their product; continuity and closedness of integral outputs extend (47.190) to \(\lambda w\). Multihomogeneity gives
+\(F((\sigma_{u_A}(\lambda w))_A)=\prod_A\sigma_{u_A}(\lambda)^k F((\sigma_{u_A}w)_A)\).
+Taking valuations proves (47.191) at all places over \(p\), and varying \(p\) proves it globally. Simultaneous scaling is essential because conjugations permute those places. This is a proof of integral evaluation, not an algorithm requiring a content generator of an unknown word.
+
+Use the same tensor Bombieri metric as Section 19D. The earlier multiprime coefficient module lies inside \(\Lambda_P\), so its determinant bound is still an upper bound. For \(S=P\cap Kw=\mathfrak a^{-1}w\), content-normalized evaluation gives
+\[
+ \frac{g(\Lambda_P)\operatorname{GM}\|\operatorname{ev}_w\|^2}
+      {\bigl(\operatorname{N}(\prod_A\sigma_{u_A}(\mathfrak a)^k)\bigr)^{2/N}}
+ \le
+ \left(\frac{(g(S)/g(P))^k}{J_k}\right)^s
+                     \prod_p p^{-sA_{p,k}} .
+ \tag{47.192}
+\]
+The symbol \(N\mathfrak b\) in the denominator denotes the absolute ideal norm, as in (47.167). Thus (47.189) makes the first canonical term vanish on every saturated line with \(g(S)\le Cg(P)\). A nonzero equation is acquired from the input. The Bombieri Gram is computed rationally from symmetric powers of the inverse original Hermitian matrix and normalized trace; no algebraic orthonormal chart is acquired.
+
+### Complete projective lifts, original words and a fixed height exponent
+
+Choose two global elements giving an \(O\)-basis of \(PO\), by reduction modulo \(\pi\), and use their conjugates at the slots. Setting one coordinate to one in every pair gives two injective dehomogenizations on the fixed multidegree. Nonzero constants reject a chart. Otherwise the normalized singular reader covers every integral ratio of a protected line through precision \(Na\), including singular roots.
+
+Each returned ratio defines the actual free line in \(P/2^aP\), with preimage \(P_v\) as in (47.176). Since \(2^a>C\), its first canonical term recovers the matching line by the same exterior-volume argument. Saturate in the ORIGINAL \(P\), verify the scale, and deduplicate. Every nonzero word through the requested cap has
+\[
+          s_1(P)\le g(S)\le q(w)\le B\le C s_1(P),
+                   \qquad B\le Cg(S).
+ \tag{47.193}
+\]
+The last inequality holds for every retained line, including extra candidates. The unary half of the shared menu therefore lists its entire original ball at the same cap. Test original membership and energy, then add zero once. No supplied line, short word or finite-shell value module is used.
+
+Newton formation and its output length cost \(2^{O(TL)}\operatorname{poly}(\beta)\): all monomials have degree at most \(d\), and HNF and rational Gram arithmetic have fixed polynomial dependence on written dimensions and heights. The two larger costs satisfy
+\[
+ \log T_{\rm filtration}=O((m^2L+m^4)^2)=O(T^4L^2),
+ \qquad
+ \log T_{\rm residue}=O(T^4L^2).
+ \tag{47.194}
+\]
+For the latter, the capped degree-valuation profiles number at most \((dNa+N+2)^d\); each schedule has \(O(T^3L)\) starts and branching at most \(2^{O(TL)}\). Every failed derivative and affine solve is counted. Reusing the original equation at each prefix keeps the original-height exponent fixed. The two projective charts, their fixed-native-rank filtrations and the subsequent unary trees are a fixed number of algorithmic layers; their output heights and all false lines compose by fixed powers. With \(T^4=O(\log(2+L))\), this proves (47.187).
+
+Compute \(s_1(P)\) by the original canonical filtration. If its first term has native rank \(r_1\), then \(s_1(P)^{Nr_1}\) is a rational Gram determinant. Clearing an original grade denominator \(D_0\) and using \(\lfloor D_0C_2(N)s_1(P)\rfloor/D_0\) realizes the exact endpoint, including all ties, by rational power comparisons. The zero cap returns only zero. Allocate completeness confidence over the known total number of quantum calls, with bounded retries; positive membership checks do not certify that an empty list omitted nothing.
+
+Finally primary B(b) returns a nonzero vector of length at most \(\Phi_{2N}\sqrt{s_1(P)}\). This uses the first canonical slope and does not require \(P\) to be semistable. If the complete cutoff list contains a nonzero word, the least original grade is exact. Otherwise its nonzero minimum length exceeds \(\sqrt{C_2(N)s_1(P)}\), so the fallback gives the all-input LENGTH factor
+\[
+                   \max\!\left(1,\frac{\Phi_{2N}}{\sqrt{C_2(N)}}\right)
+                           =o(N)
+ \tag{47.195}
+\]
+at the same clock, with its own bounded reported-failure budget. The empty-list inference is conditional on the charged completeness event.
+
+This is a homogeneous rank-two theorem and approximation corollary. An arbitrary affine rank-two target is not covered: its translate does not preserve the content-normalized line condition. No practical efficiency, unrestricted exact minimum, or higher-native-rank guarantee follows. The full proof is [Uniform growing homogeneous balls in native rank two](../../research-audits/global-unconditional-audit-2026-12-06/UNIFORM_GROWING_RANK_TWO_BALLS_AND_MULTIHOMOGENEOUS_VALUE_LATTICES.md). Its full-source content lemma and uniform Newton acquisition extend the peer's finite-menu unary theorem; the fixed-multiple projective construction and original line recovery are those of Section 19D.
+
+
+
+## 19G. Mixed bracket curves and complete affine section balls
+
+There is also an unconditional improvement at fixed radius in every fixed native rank. Let \(K=\mathbb Q(\zeta_{2N})\), with \(N\) dyadic, and let \(P\) be a marked, possibly nonfree, \(R=O_K\)-lattice of native rank \(r\), in its original rational positive invariant metric. Write \(g(P)=\operatorname{covol}(P)^{2/(Nr)}\) and let \(s_1(P)\) be its least squared canonical slope. A \(K\)-line \(\ell\) has height \(g(P\cap\ell)\), using its saturated original lattice. For every fixed rational \(c>0\) in the indicated range, the complete closed homogeneous ball satisfies
+\[
+ \{x\in P:q(x)\le B\}\quad\text{is computable whenever}\quad
+ \begin{cases}
+ B\le c\,s_1(P),\quad c<\exp(5/6),&r=3,\\
+ B\le c\,s_1(P),\quad c<\exp(3/4),&r\text{ any fixed rank}.
+ \end{cases}
+ \tag{47.196}
+\]
+The cost is bounded-error quantum \(2^{O_{r,c}(\log^2(2N))}\operatorname{poly}(\beta)\), with an absolute exponent on the original written height \(\beta\). No seed, curve, incumbent or unary flag is supplied. Section 19D already admits every fixed multiple of \(g(P)\) in rank one and every fixed multiple of \(s_1(P)\) in rank two. The present argument supplies the higher-rank constants in (47.196).
+
+The new ingredient first solves a different, supplied-curve problem. If a geometrically integral curve \(Y\subset\mathbb P(KP)\) spans the ambient space, then for every fixed \(C>0\) all its \(K\)-lines of height at most \(B\le Cg(P)\) can be listed in \(2^{O_{r,C,\deg Y}(\log^2(2N))}\operatorname{poly}(\beta)\). Its equations and the original Gram may have arbitrary binary height; its degree is fixed. On those lines the complete physical ball through \(B\le C s_1(P)\) follows from the unary lists. The distinction between the determinant bound for lines and the least-slope bound for words is essential.
+
+Here is the formation and readout argument for this curve theorem. Choose fixed primes \(p\equiv1\pmod4\), index \(s=2^{|\mathcal P|}\) slots by their subsets, and give slot \(A\) the positive odd conjugate label \(u_A=\prod_{p\in A}p\). The divided binary forms of Section 19D give a rational coefficient lattice of dimension \((k+1)^s\), integral on every conjugate tuple of an integral pair. With the binary Bombieri metric, exact ordinary SVP in this fixed auxiliary dimension supplies a nonzero rational form \(E\) satisfying
+\[
+ \|E\|^2\le (k+1)^sJ_k^{-s}\prod_{p\in\mathcal P}p^{-sA_{p,k}},\qquad
+ J_k=\left(\prod_{i=0}^k\binom{k}{i}\right)^{1/(k+1)},\quad
+ A_{p,k}=\frac{\sum_{i,j=0}^k\min(\lfloor i/p\rfloor,k-j)}{(k+1)^2}.
+ \tag{47.197}
+\]
+This is one rational form, so the same norm bound holds at every embedding. We have \(J_k^{1/k}\to\sqrt{\mathrm e}\) and \(\prod_p p^{A_{p,k}/k}\to G_{\mathcal P}=\prod_p p^{1/(2p)-1/(6p^2)}\); the latter can exceed any fixed constant by enlarging the fixed prime set.
+
+Put \(Z=\prod_A\sigma_A Y\). In multidegree \(j\) per slot, acquire the full module \(\mathcal I_j\) of forms integral-valued on \((\sigma_A w)_A\) for every \(w\in P\), and then its image \(M_j\) on \(Z\), with the quotient Bombieri metric. This is an actual whole-source module. Independence of the distinct field automorphisms makes the ambient slot-coordinate linear forms independent over \(K\); a Newton simplex through ordinary degree \(sj\) on an actual integral basis of \(P\) acquires the evaluation span and its dual by HNF. At most \(\binom{rN+sj}{sj}\) nodes are needed. Taking the image modulo the vanishing ideal and projecting its rational Gram are fixed-degree linear algebra. In particular \(\operatorname{rank}_R M_j\le b_j^s\), where \(b_j=\binom{r-1+j}{r-1}\).
+
+The evaluation ideal is also retained. For \(w\ne0\), let \(\mathfrak a=P^\vee(w)\) be its algebraic content. At any finite place, choose a scalar in \(\mathfrak a^{-1}\) attaining the minimal valuation simultaneously at all inverse-image places under the chosen conjugates. CRT supplies this local normalization, and the rescaled word lies in \(P\). Undoing the separate homogeneities proves that every evaluation from \(\mathcal I_j\) belongs to \(\prod_A(\sigma_A\mathfrak a)^j\). Restriction to \(Z\) preserves this conclusion; no coefficient module of an unknown finite shell is used.
+
+Use \(r+2\) independently varying points of \(Y\), with \(r-2\) common anchors \(T\), and put \(F=[T,1,2][T,3,4]\), \(G=[T,1,3][T,2,4]\). Their degrees \(b(i)\) in a point are two on anchors and one on the remaining four, with \(\sum_i b(i)=2r\). Independent anchors project the spanning curve nonconstantly to \(\mathbb P^1\); the remaining cross-ratio \(F/G\) is dominant. Thus substitution into \(E\) stays nonzero on \(Z^{r+2}\) and gives an integral map
+\[
+ \mathcal D=\bigotimes_A(\det\sigma_A P)^{-2k}
+       \longrightarrow\bigotimes_{i=1}^{r+2}M_{b(i)k},
+ \qquad g(\mathcal D)=g(P)^{-2rsk}.
+ \tag{47.198}
+\]
+Integrality here is tested on independent tuples of actual source words. Their evaluation spans tensor, so duality over the Dedekind domain gives the tensor product of the individual integral-valued modules. Simultaneous local normalization of the determinant ideal supplies precisely the source line in (47.198). It does not assert independent integrality at unrelated conjugate slots of one word.
+
+On unit inputs \(|F|,|G|\le1\), so the squared supremum is at most \(2^{sk}\|E\|^2\). The sphere-integral comparison to the Bombieri coefficient norm costs \(\prod_i b_{b(i)k}^{s}\); the arithmetic tensor-slope inequality costs at most this product once more. Consequently
+\[
+ \prod_i\bigl[s_1(M_{b(i)k})B^{s b(i)k}\bigr]
+ \le \left(\prod_i b_{b(i)k}^{2s}\right)
+       \|E\|^2\,2^{sk}\,(B/g(P))^{2rsk}.
+ \tag{47.199}
+\]
+Choose the fixed primes so \(\sqrt{\mathrm e}\,G_{\mathcal P}>2C^{2r}\), then a fixed \(k\) making the right side strictly less than one. Integer-power comparisons select these parameters. At degree \(j=k\) or \(2k\), a nonzero first canonical term has \(s_1(M_j)B^{sj}<1\). The content-normalized geometric mean of squared evaluation norms on every protected line is at most \(B^{sj}\); a nonzero integral evaluation would contradict semistability of that term. A returned vector therefore lifts to a polynomial \(\Phi\) nonzero on \(Z\) and zero on every protected conjugate tuple.
+
+This equation is converted to an original subspace only because the source is a curve. Acquire global vectors giving a basis of \(P\) at two, with coordinate rows \(l_1,\ldots,l_r\). Try each denominator \(l_i\) and any different numerator \(l_j\). A primitive local generator of each line has a unit denominator in some chart. There \(y=l_j/l_i\) is integral at two. The open graph of the \(s\) conjugate ratios inside \(\Phi=0\) has dimension at most \(s-1\); elimination with the denominators inverted produces a nonzero scalar relation \(H((\sigma_A y)_A)=0\). A nonzero constant means the chart is empty. The singular mixed-conjugate reader of Section 19D returns all protected residues modulo \(2^a\), at a fixed precision chosen so that
+\[
+ 2^{2a/r}>C,\qquad
+ P_b=\{w\in P:l_j(w)-b\,l_i(w)\equiv0\pmod{2^aO}\},\qquad
+ [P:P_b]=2^{aN},\quad g(P_b)=2^{2a/r}g(P)>B.
+ \tag{47.200}
+\]
+Here \(O=\mathbb Z_2[\zeta_{2N}]\). Every matching saturated line remains in full. The last canonical block of \(P_b\) has squared slope greater than \(B\); orthogonal contraction and semistability therefore put every protected line into the preceding proper prefix. Uniqueness makes that prefix marked. A proper linear subspace meets the original spanning curve in finitely many points. Zero-dimensional elimination and number-field factorization recover its \(K\)-points, after which saturation, exact height and original membership tests remove false candidates. Unary lists through \(B\le Cs_1(P)\) recover all physical words on the retained lines.
+
+All slots, auxiliary degrees and elimination dimensions depend only on \(r,C,\deg Y\). Newton acquisition has polynomial original-height cost; fixed-degree factorization, saturation and rational metric projection do also. All dyadic residue branches, including wrong and empty ones, are charged within the stated quasipolynomial clock. The finitely many field degrees with conjugate-label collisions instead use all primitive projective residues at the same fixed precision in bounded ordinary dimension. A mixed equation on a product of higher-dimensional varieties need not have a proper one-ratio image; this curve argument does not establish arbitrary-fixed-\(C\) coverage on full projective space.
+
+To supply the curve at rank three, use the ordinary homogeneous module \(\operatorname{Sym}^k(P^\vee)\). Its original Bombieri metric gives
+\[
+ g(\operatorname{Sym}^k(P^\vee))=g(P)^{-k}/J_{3,k},\qquad
+ J_{3,k}=\left(\prod_{\alpha_1+\alpha_2+\alpha_3=k}
+       \binom{k}{\alpha_1,\alpha_2,\alpha_3}\right)^{1/\binom{k+2}{2}},
+ \qquad \lim_{k\to\infty}\frac{\log J_{3,k}}{k}=\frac56.
+ \tag{47.201}
+\]
+The determinant character proves the formula also for nonfree modules. Stirling's uniform error \(O(\log(2k)/k)\) reduces the limit to the simplex entropy integral \(-6\int_0^1x(1-x)\log x\,dx=5/6\). For fixed \(c<e^{5/6}\), choose fixed \(k\) with \(c^k<J_{3,k}\). The first-term evaluation test then gives one ordinary equation cutting the projective plane to a curve whenever \(B\le cg(P)\). Each nonlinear geometrically integral component spans the plane and uses the curve theorem. A line component is an actual saturated binary module; under \(B\le c s_1(P)\) its complete word list is priced by Section 19D. A \(K\)-irreducible but geometrically reducible plane component has all its \(K\)-points in the finite intersection of its conjugate components, hence in its singular locus, and is read there directly. These cases prove the ternary part of (47.196). The earlier determinant-product recursion cuts each higher-rank spanning component at every fixed ratio below \(e^{1-1/t}\) in rank \(t\). Every saturated span has squared scale at least the original \(s_1(P)\), so the same original cap remains covered. Stop at rank three with this stronger terminal and at ranks one and two with Section 19D. The least higher-rank threshold is \(e^{3/4}\), proving the remaining assertion. Restrictions to retained components and exact original filters persist at every stage.
+
+Arbitrary rational targets admit a separate affine conclusion. Let \(L\) have native rank \(r\), original metric \(q\), and \(s=s_1(L)\). For every written \(z\in KL\), the complete closed list \(\{x\in L:q(x-z)\le B\}\) is obtained in \(2^{O_{r,c}(\log^2(2N))}\operatorname{poly}(\beta)\) at
+\[
+ B\le cs,\qquad
+ \begin{cases}
+ 0<c<2e^{5/4}/(3\sqrt3),&r=2,\\
+ 0<c<3e/4^{4/3},&r\ge3.
+ \end{cases}
+ \quad\text{In particular, }c=1.34\text{ and }c=1.28\text{ respectively.}
+ \tag{47.202}
+\]
+For \(B>0\), form the actual tagged module and keep its metric fixed throughout the recursion:
+\[
+ V=L\oplus R,\qquad
+ \widetilde q(x,f)=q(x-fz)+\lambda\operatorname{av}_K(f\bar f),\qquad
+ \lambda=B/2\ (r=2),\quad \lambda=B/3\ (r\ge3).
+ \tag{47.203}
+\]
+Every sought word gives \([x:1]\), whose saturated line has height at most \(B+\lambda\). In any reached saturated span \(P\) of native rank \(t\ge2\) with nonzero tag, the kernel \(P_0\subset L\) has squared scale at least \(s\), and the actual tag image is an integral ideal of \(R\) with quotient metric at least \(\lambda q_0\). Covolume multiplicativity therefore gives
+\[
+ g(P)^t\ge s^{t-1}\lambda,\qquad
+ \frac{B+\lambda}{g(P)}\le
+       \frac{B+\lambda}{s^{1-1/t}\lambda^{1/t}}.
+ \tag{47.204}
+\]
+For original rank two, the only projective cut has \(t=3\), and the right side is \((3/2)2^{1/3}(B/s)^{2/3}<e^{5/6}\) under (47.202). For higher ranks it is \((4/3)3^{1/t}(B/s)^{1-1/t}\); among \(t\ge4\) it is largest at four because \(B/s<3\), and there is less than \(e^{3/4}\). At \(t=3\), even the limiting constant in (47.202) gives \(4^{1/9}e^{2/3}<e^{5/6}\). Thus ordinary higher-rank cuts and the new ternary curve terminal apply in every reached span with uniform strict slack.
+
+On a line component or rank-two span, impose the original tag \(f=1\) by HNF before any metric search. If attained, this is an affine unary lattice with difference lattice \(P_0\) in the original metric and \(g(P_0)\ge s\). Choose an integral lift, project the residual target onto its span and subtract the perpendicular squared cost. The remaining cap is at most \(B\le c g(P_0)\), so Section 19D's complete arbitrary-center unary list applies. This avoids enumerating irrelevant projective points with other tags on a low-determinant line. A rank-one span gives one projective point; a nonzero tag fixes its unique rational representative of tag one. Test original membership, all retained component equations and the original cost, then deduplicate. For a target outside a supplied section, the same initial orthogonal projection and subtraction apply. A negative residual cap is empty; at zero, exact target membership suffices.
+
+The fixed-rank component depth and all degrees depend only on the strict constant \(c\). Every attained affine source, rational target, quotient metric and original filter has polynomial original bit height. All false components, local residues and unary calls are included in the clock. For written \(0<\eta<1\), amplify over this explicit finite work bound with an additional factor polynomial in \(\log(1/\eta)\); reported failures are not empty-list certificates, and exact filtering alone does not certify completeness. The resulting lists include all boundary ties with confidence \(1-\eta\). The thresholds above supply complete original balls, not an unrestricted exact-minimum algorithm or a practical moderate-degree performance estimate.
+
+This section uses the [mixed-bracket curve and unseeded ternary theorem](../../research-audits/dyadic-single-row/MIXED_BRACKET_READINGS_ON_PROJECTIVE_CURVES_AND_THE_UNSEEDED_TERNARY_BALL.md) and its [affine tag-one extension](../../research-audits/dyadic-single-row/AFFINE_SECTION_BALLS_FROM_TERNARY_PROJECTIVE_CURVE_CUTS.md), together with the ordinary bracket, tensor-slope and fixed-radius readers cited there.
+
 ## 20. The acquired workflow and original minimum search
 
 The inputs specify a finite computation. The following version retains unresolved outcomes rather than treating them as original infeasibility.
@@ -1782,6 +2206,18 @@ Acquire the actual affine source, original metric and permitted row bank.
 Pool first-only exceptions; fix valid predicates, physical order and budgets.
 Choose the structural comparison point and radial budget before energy search.
 For each paid branch and queried original grid grade U:
+    If the actual source and cap satisfy a fixed-C theorem of Section 19D:
+        run its complete original list with the declared completeness confidence;
+        retain the verified words and that complete-list outcome.
+    Else if the source is unary and U <= R_epsilon(N) times its original g:
+        run Section 19E's complete growing-radius list with declared confidence;
+        retain the verified words and that complete-list outcome.
+    Else if the source is homogeneous rank two and U <= C_2(N) times s_1:
+        run Section 19F's shared-menu complete list with declared confidence;
+        retain the verified words and that complete-list outcome.
+    Else if the original source and cap meet a homogeneous or affine bound in Section 19G:
+        run its complete fixed-radius list with declared confidence;
+        retain the verified words and that complete-list outcome.
     Optimize the natural scalar-menu primal with its derived Gram bound.
     If a verified menu passes:
         store it for its complete scalar-list/original-fiber terminal.
@@ -1814,11 +2250,13 @@ Before inserting a NO-based cap cut from Sections 18--19B, retain its exact vali
 
 For a separately returned competitor of grade \(v\), a valid lower bound \(\gamma\le\mu\) with \(v-\gamma<\delta\) certifies \(v=\mu\), because original grades are \(\delta\)-spaced. A first returned at \(U=\mu\), a candidate accompanied by this gap certificate, or a passing menu on a protected first-bearing branch is therefore an exact original recovery. Merely having positive moments, a small mean energy or a measure supported on integer words is not an independent optimality certificate above the first grade.
 
-All new convex optimization, moment separation, rational normal forms, covariance/content formation and flat algebraic extraction are classical. Source preparation retains Chapters 31 and 35's proved quantum costs and declared confidence. A passing menu uses \(h\) complete unary lists and their actual ordinary fibers; no hidden native-\(h\) call is introduced. The inverse-covariance test adds the unary affine lists and ordinary inverse dimensions in (47.136); the content test adds the unary grade-ten lists and shared-budget tuples in (47.146), with a fully classical grade-one option. The homogeneous-tag plane inverse adds (47.150) after its charged certified-score preparation; the controlled first-step mixture uses the existing classical expected-polynomial four-square compiler. Its first plane has dimension at most four and its replacement plane at most eight, but an additional old-query negativity test remains necessary. The smaller primitive-tag inverse has the cost (47.158) on its retained domain. The objective suppliers in (47.160) have classical expected polynomial bit cost and exact output identities; original-plane readout remains additional. The linear-conjugate reader adds (47.166) for an acquired equation containing a first. The original polynomial-prefix option retains its separate native-\(u\) canonical cost (47.33). “One terminal” never means one internal quantum invocation.
+All new convex optimization, moment separation, rational normal forms, covariance/content formation and flat algebraic extraction are classical. Source preparation retains Chapters 31 and 35's proved quantum costs and declared confidence. A passing menu uses \(h\) complete unary lists and their actual ordinary fibers; no hidden native-\(h\) call is introduced. The inverse-covariance test adds the unary affine lists and ordinary inverse dimensions in (47.136); the content test adds the unary grade-ten lists and shared-budget tuples in (47.146), with a fully classical grade-one option. The homogeneous-tag plane inverse adds (47.150) after its charged certified-score preparation; the controlled first-step mixture uses the existing classical expected-polynomial four-square compiler. Its first plane has dimension at most four and its replacement plane at most eight, but an additional old-query negativity test remains necessary. The smaller primitive-tag inverse has the cost (47.158) on its retained domain. The objective suppliers in (47.160) have classical expected polynomial bit cost and exact output identities; original-plane readout remains additional. The linear-conjugate reader adds (47.166) for an acquired equation containing a first. Section 19D acquires its common equation and dyadic residue cover as well: its classical coefficient arithmetic and singular tree are followed by quasipolynomial canonical-filtration calls, with the entire list and every false leaf charged at fixed C. Section 19E instead charges the growing coefficient rank and support-aware residue tree in (47.179); its all-input approximation adds one smaller primary fallback call. The original polynomial-prefix option retains its separate native-\(u\) canonical cost (47.33). “One terminal” never means one internal quantum invocation.
+
+Section 19F adds its shared finite-menu clock (47.187), complete projective and unary branches, and the unchanged rank-two length factor (47.195). Section 19G adds fixed-degree coefficient acquisition, component elimination, canonical prefixes and tag-one unary lists; its parameters depend on the fixed native rank and strict radius constant. The source equations, targets and Gram matrices retain arbitrary written binary height with a fixed polynomial exponent. Both extensions charge all false branches and all complete-list confidence budgets. Their empty-list implications rely on those completeness events, and neither supplies an unrestricted exact minimum algorithm or a practical performance bound.
 
 For \(s=O(\log d)\), the physical monomial counts \(W\) and \(p\le W^2\) are strict quasipolynomial. With a quasipolynomial paid bank/cut count, appropriately bounded expanded bit lengths, \(h=O(\log^2d)\), and any additional ordinary inverse-fiber dimensions also bounded by \(O(\log^2(2N))\), the stated operations have quasipolynomial total cost with a fixed exponent on the separate original height. For the homogeneous-tag residue-plane inverses (47.150) and (47.158), impose the separate bound \(b=O(\log N)\) to retain the strict \(2^{O(\log^2 N)}\) clock; the controlled first and replacement dimensions four and eight satisfy this condition automatically. For (47.166), impose \(D=O(\log^2N)\) on the positive odd numerical labels. No numerical original-energy scan, large integer-gap scan or implicit uncharged atom table occurs. The number of adaptive refinements is an additional parameter, not a consequence of the objective penalty.
 
-The completed advance is that failure in the constructed scalar-menu class now yields exact, normalized, positive original-energy moments on every input satisfying its source interfaces. The exact word-or-cut operations use that data without assuming an occupied center or a shortest-shell value lattice. The new covariance and content statistics are acquired from these moments; their strict measured gates give further complete original word-or-old-query-cut operations. What remains is a uniformly affordable way to force a passing terminal or a first-bearing menu. Singleton occupancy alone does not force flatness; an exact covariance rank is not a numerical near-rank; a cut that raises one dual witness's cost does not bound the number of future witnesses.
+The completed advance is that failure in the constructed scalar-menu class now yields exact, normalized, positive original-energy moments on every input satisfying its source interfaces. The exact word-or-cut operations use that data without assuming an occupied center or a shortest-shell value lattice. The new covariance and content statistics are acquired from these moments; their strict measured gates give further complete original word-or-old-query-cut operations. Section 19D separately supplies a complete terminal at every fixed normalized unary radius and the stated rank-two scale. Section 19E supplies the explicit growing unary cutoff and the all-input unary length-approximation factors (47.186), while preserving the distinction between exact and fallback branches. Outside such proved exact classes, what remains is a uniformly affordable way to force a passing terminal or a first-bearing menu. Singleton occupancy alone does not force flatness; an exact covariance rank is not a numerical near-rank; a cut that raises one dual witness's cost does not bound the number of future witnesses.
 
 ### Sources and attribution
 
@@ -1839,5 +2277,9 @@ The homogeneous-tag inverse and the controlled first projector operation are dev
 The primitive-domain improvement is proved in [Primitive homogeneous quartic tags at a linear score modulus](../../research-audits/global-unconditional-audit-2026-12-06/PRIMITIVE_HOMOGENEOUS_QUARTIC_TAGS_AT_LINEAR_SCORE_MODULUS.md). Its local-frame and two-digit unit-loss antecedent is [Four binary digits for quartic rotation labels](../../research-audits/dyadic-single-row/FOUR_BINARY_DIGITS_FOR_QUARTIC_ROTATION_LABELS_AND_SEARCHING_SMALL_RESIDUE_SETS.md); the complete finite-unit inverse is the preceding quartic source.
 
 [Query-specific native refactorizations and projection optimization](../../research-audits/global-unconditional-audit-2026-12-06/QUERY_SPECIFIC_NATIVE_REFACTORIZATIONS_AND_PROJECTION_OPTIMIZATION.md) proves the sharp PSD-maximization rank and common-field rational approximation. [Signed low-rank objectives and priced compression](../../research-audits/global-unconditional-audit-2026-12-06/SIGNED_LOW_RANK_OBJECTIVES_ON_NATIVE_COVARIANCES_AND_PRICED_COMPRESSION.md) supplies the explicit full-class center, signed optimizer and minimization theorem. Its compression import is [the trace-constrained dyadic-tower theorem](../../research-audits/dyadic-single-row/TRACE_CONSTRAINED_RATIONAL_COVARIANCE_COMPRESSION_ALONG_THE_DYADIC_TOWER.md). The small-label theorem, including the complete skew-series lifting and conjugation descent, is [Uniform small-label conjugate kernels](../../research-audits/global-unconditional-audit-2026-12-06/UNIFORM_SMALL_LABEL_CONJUGATE_KERNELS_BY_SKEW_SERIES.md). None of these composition statements removes the old-query verification or the separate first-bearing hypothesis.
+
+Section 19D develops [Quasipolynomial affine ideal balls at every fixed determinant multiple](../../research-audits/dyadic-single-row/QUASIPOLYNOMIAL_AFFINE_IDEAL_BALLS_AT_EVERY_FIXED_DETERMINANT_MULTIPLE.md). Its input-derived equation and projective coefficient module come from [multiprime affine-ball interpolation](../../research-audits/dyadic-single-row/MULTIPRIME_AFFINE_BALLS_AND_FROBENIUS_READOUT.md), using the [canonical evaluation lemma](../../TRACE_BOUND_EXACT_SVP.md#an-evaluation-lemma-for-the-canonical-filtration). The new complete residue cover is [the singular mixed-conjugate reader](../../research-audits/dyadic-single-row/SINGULAR_MIXED_CONJUGATE_EQUATIONS_AT_BOUNDED_ORIGINAL_SCORE_PRECISION.md), whose finite integral-linear backend is [the mixed-conjugate precision theorem](../../research-audits/dyadic-single-row/DOUBLING_PRECISION_ON_MIXED_CONJUGATE_EQUATIONS_WITH_A_UNIT_PARTIAL.md). The last affine lift remains the earlier degree-one Gaussian construction, with its exact original target and metric.
+
+Section 19E develops [Weighted odd-Witt banks and complete growing-radius affine balls](../../research-audits/global-unconditional-audit-2026-12-06/WEIGHTED_ODD_WITT_BANKS_AND_COMPLETE_GROWING_RADIUS_AFFINE_BALLS.md) and [Unary SVP and CVP approximation from growing-radius lists](../../research-audits/global-unconditional-audit-2026-12-06/UNARY_SVP_CVP_APPROXIMATION_FROM_GROWING_RADIUS_LISTS.md). The actual coefficient module, Gaussian determinant, rational cutoff and partition estimates are the earlier [shared odd-Witt interpolation](../../research-audits/global-unconditional-audit-2026-12-06/SHARED_ODD_WITT_INTERPOLATION.md) theorem. The downward-closed Hasse count composes that acquired bank with the singular reader above. The length constants in (47.185) are the pinned primary [B(b) and B(c) statements](https://raw.githubusercontent.com/anthropics/formal-math/487d55985d80f85f6b749248c513ec43eae38336/lattices/PaperDefs/P01/PartTwo.lean), with their [rank-explicit clock and correct-or-reported-failure convention](https://raw.githubusercontent.com/anthropics/formal-math/487d55985d80f85f6b749248c513ec43eae38336/lattices/PaperDefs/P01/Notions.lean). The exact and approximate conclusions use the unchanged original metric.
 
 The quantitative field algorithms, canonical filtration, exact rational convex implementation, ordinary CVP and complete affine decoding retain their already proved contracts. This chapter develops the certificate and natural-moment alternatives together, including their exact original terminals. It supplies neither arbitrary thin SDP feasibility nor a universal termination theorem for repeated original cuts. The algorithms developed here are analytical, not an implemented performance evaluation.
