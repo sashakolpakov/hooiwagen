@@ -4,6 +4,8 @@
 
 The current [Fourier carry chapter](FOURIER_CARRY_SAMPLING_AND_EQUATIONS_ON_AN_ORIGINAL_MINIMUM.md) additionally proves a source-derived nonzero first-tag section with its actual constant success probability, a classical LLL alternative at a larger binary scale, and a measured unary subideal reader. It separately proves when whole-basis linearization makes that unary cut neutral. No useful proper-capture probability is inferred. The historical plan and earlier chapter bodies below are preserved.
 
+The subsequent [classical simulation chapter](CLASSICAL_SIMULATION_OF_FOURIER_CARRY_SAMPLING.md) classically samples the actual zero-offset law at a certified dual scale, already implied by the unary paired gate. It also gives a quantitative actual-pair comparison at larger scale. The unresolved target remains useful progress in the original lattice, rather than formation of a nonzero target equation.
+
 The subsequent [acquired-family addendum](ACQUIRED_METRIC_FAMILIES.md) now records the exact A2, one-direction, weighted-path and graph constructions, including verified graph perturbations. These input-derived positive classes and their classical readers do not discharge unrestricted minimum coverage. The historical report below is unchanged.
 
 The [primitive-suspension chapter](PRIMITIVE_SUSPENSION_TAGS.md) additionally proves uniform acquired anchor/tag coverage on ordinary positive integral unimodular inputs of rank at least five, exact actual value lattices and a complete elementary original rank-two reader. Its remaining condition is source-derived successful integral metric supply; the historical report below is unchanged.

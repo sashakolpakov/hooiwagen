@@ -10,6 +10,8 @@ The resulting equation is genuine as a linear equation on the tag coordinates. I
 
 The quantum operations used here are explicit finite circuits and the certified canonical algorithm of [Chapter 31](EXACT_CANONICAL_FILTRATIONS_BY_ELEMENTARY_MODIFICATIONS.md). We use the finite-precision and recognized-failure conventions developed in [Chapter 35](MODULE_GAUSSIAN_PREPARATION_AND_INDEPENDENT_SHORT_VECTORS.md). No cold Gaussian preparation or exact shortest-vector oracle is assumed.
 
+The subsequent [Chapter 37](CLASSICAL_SIMULATION_OF_FOURIER_CARRY_SAMPLING.md) shows that the measured Fourier law itself admits a classical simulation under a certified dual-separation bound. In unary rank the existing paired scale below already suffices. That result preserves the proofs in this chapter and provides an additional classical implementation; it does not simulate an arbitrary coherent continuation or supply useful original-word progress.
+
 ## 1. The cyclic input and the forward theorem
 
 Let \(n\ge2\) be a power of two, put \(K=\mathbb Q(\zeta)\), where \(\zeta\) has order \(2n\), and set \(R=\mathbb Z[\zeta]\). Its normalized trace norm is

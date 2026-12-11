@@ -5,6 +5,25 @@ promised-family algorithms and new equivalent oracle problems do not count as
 completion. This audit checks that boundary, tests proposed approaches and
 improves a concrete implementation without claiming a general solver.
 
+## Classical simulation of the actual Fourier law (11 December 2026)
+
+[Chapter 37](../../manuscript/advent-2026-working/CLASSICAL_SIMULATION_OF_FOURIER_CARRY_SAMPLING.md)
+and its [complete proof note](CLASSICAL_SIMULATION_OF_ZERO_OFFSET_FOURIER_CARRIES.md)
+give a classical sampler for the original zero-offset carry distribution,
+using finite Fejér approximation and a certified absence of frequency
+collisions. No random-offset mixture is substituted for that law. At fixed
+native rank the stronger compiler and LLL version of the forward operation
+is therefore entirely classical. In unary rank the existing paired gate
+already permits classical samples, leaving the canonical reader quantum.
+
+The same exact comparison gives an upper bound on proper capture of any
+first's actual paired tag, simultaneously over all ties. This bound becomes
+exponentially small at the sufficient LLL scale; at the original paired
+scale it remains compatible with possible inverse-polynomial useful capture.
+Accidental retention through another graph pair and different coherent
+operations are outside this comparison. No unrestricted shortest-vector
+algorithm is inferred.
+
 ## Fourier acquisition of a nonzero minimum tag (11 December 2026)
 
 [Chapter 36](../../manuscript/advent-2026-working/FOURIER_CARRY_SAMPLING_AND_EQUATIONS_ON_AN_ORIGINAL_MINIMUM.md)
