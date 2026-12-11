@@ -1,0 +1,56 @@
+# A universal local move, its branching and its depth on shortest words
+
+For every fixed-rank marked dyadic cyclotomic input, every nonzero local coordinate class of every original word at the required finite precision can be obtained from one by repeating the same inverse relation. One use of the relation has a polynomial-size, deterministically computable list. At precision \(a\asymp\log n\) there are inputs on which every shortest word in a specified chart needs \(\Omega(na)\) uses, even allowing a quasipolynomial list of starting classes fixed independently of the input. The universal representation and the quasipolynomial search at logarithmic depth have different quantifiers.
+
+Use \(K=\mathbb Q(\zeta_{2n})\) for \(n=2^k\ge4\), \(F=K\otimes\mathbb Q_2,\ O=\mathbb Z_2[\zeta]\), \(\pi=1-\zeta\), with \(v(\pi)=1\). At precision \(a\ge1\) put \(G_a=F^\times/(\mathbb Q_2^\times(1+2^aO))\). Every class is stored using \(e=v(z)\bmod n\) and a rational-unit-normalized record, as in the [product theorem](ARBITRARILY_LONG_PRODUCTS_OF_LOCAL_POLYNOMIAL_MOVES_AND_ORIGINAL_SHORTEST_WORDS.md). Let \(\sigma\zeta=\zeta^5\). Set
+\[
+                     \delta[z]=[\sigma z/z]\quad\text{on }G_a .
+\]
+An inverse move from \(c\) permits every \(b\) satisfying \(\delta b=c\), at the same binary precision. At \(n=2\), \(\sigma\) is the identity and one inverse move from the identity already lists the whole group.
+
+## Enumerating one inverse move
+
+A target with nonzero recorded valuation has empty inverse. For a target of valuation zero, enumerate all its actual unit lifts \(t\bmod2^aO\) by multiplying its canonical unit representative by each odd rational residue modulo \(2^a\). For every \(0\le e<n\) solve
+\[
+        \sigma u=t(\pi/\sigma\pi)^e u \pmod{2^aO},
+        \qquad u\equiv1\pmod{\pi O}.
+\]
+These are ordinary linear congruences, including the single affine binary condition for a unit. Normal forms give either emptiness or one initial solution and a parametrization of the complete finite solution set. Return the records of \(\pi^e u\), deduplicated. Indeed an arbitrary input class admits such a representative, and applying \(\delta\) gives exactly the tested congruence. The equation includes the actual target multiplier, the rational-unit lifts and the valuation correction.
+
+In any nonempty branch a fixed unit solution identifies all solutions with the units fixed by \(\sigma\) modulo \(2^aO\), by division. There are at most \(2^{2a}(n/2)^2\) such residues, even counting the full additive invariant space. In the signed permutation of powers \(1,\zeta,\ldots,\zeta^{n-1}\), two singleton cycles are positive, with axes \(1,i\). For each additive order \(2^s\) of an exponent modulo \(n\), \(2\le s\le k\), there are two cycles of length \(2^{s-2}\), each with negative total sign. Indeed \(v_2(5^{2^{s-2}}-1)=s\), by repeated squaring starting with \(5-1=4\). Each positive cycle allows \(2^a\) values, and a negative cycle allows two. It follows that one inverse move costs at most \(n^3 2^{3a}\operatorname{poly}(n,a)\) bit operations, with one fixed polynomial absorbing normal forms, enumeration and record handling. An empty unit fiber is detected before any enumeration of nonunit solutions. [Earlier signed-cycle residue methods](DYADIC_INVERSION_AND_SPARSE_GAUSSIAN_SYMMETRY_OF_A_ROTATION_INVARIANT_RATIO.md) · [Earlier multiplicative local ratio and fixed-field completion](LOWER_FIELD_SECTIONS_FROM_A_SHORT_DYADIC_QUOTIENT_OF_QUARTIC_LABELS.md)
+
+## Universal depth and original readout
+
+Write \(U_j=1+\pi^jO\). Since \(\sigma\pi-\pi=\zeta(1-\zeta^4)\) has valuation four, \(\sigma\pi/\pi\in U_3\), and \((\sigma-1)O\subseteq\pi^4 O\) by the integral power basis in \(\pi\). Thus \(\delta(F^\times)\subseteq U_3\), writing \(\delta z=\sigma z/z\) also on representatives. For \(j\ge1\),
+\[
+          \delta(U_j)\subseteq U_{j+3+\mathbf 1_{2\mid j}} .
+\]
+Indeed for \(1+\pi^j v\) the numerator of its difference from its conjugate has the two contributions \(\pi^j(\sigma v-v)\) and \(\pi^j((\sigma\pi/\pi)^j-1)\sigma v\), up to signs. In the second contribution an even \(j\) makes the linear binomial coefficient even and all higher terms gain at least six uniformizer digits. Division by a unit preserves the bounds. In particular \(\delta^2(F^\times)\subseteq U_6\) and \(\delta^d(F^\times)\subseteq U_{4d-2}\) for \(d\ge2\). At
+\[
+                           d=na/4+1
+\]
+every output is one modulo \(2^aO\). Reversing the actual iterates represents every class by this many allowed inverse moves from the identity.
+
+For the original marked input use the bounded-score and locally invertible chart construction, with \(2^a>2Q,\ a=O_r(\log n)\). At any class enumerate its at most \(2^a\) ordinary integral scalar lifts; include zero independently. A joint residue in \(r\) coordinates recovers at most one incumbent-ball word by bounded integral scores and exact inversion. Recheck original membership, nonzeroness, and energy. At every input, a search through the universal depth is complete by the preceding argument. At depth \(d'=O(\log n)\), it costs \(2^{O_r(\log^2 n)}\operatorname{poly}(\beta)\), including bounded-error fixed-rank quantum preprocessing, provided the starting lists also fit this clock. A first with each track reached at one of the searched depths suffices; to cover different depths take the union through \(d'\). For example the starting list can be a whole local polynomial product group of the preceding theorem, which allows unlimited product or quotient moves followed by logarithmically many inverse conjugate-quotient moves. An integral zero residue requires no group record. [Original score preparation and residue inverse](FOUR_BINARY_DIGITS_FOR_QUARTIC_ROTATION_LABELS_AND_SEARCHING_SMALL_RESIDUE_SETS.md)
+
+## Computing all levels without expanding their paths
+
+The full set of endpoints at a prescribed depth has a compact, computable description even when it has exponentially many members. The group \(O^\times/(1+2^aO)\) has digit generators \(g_j=1+\pi^j,\ 1\le j<na\). Compute the later digits of \(g_j^2\) by successive division. The resulting triangular relations, with diagonal two, present the group: each filtration layer has two elements and the determinant is its full order \(2^{na-1}\). Adjoin one generator for \(\pi\) with relation \(n[\pi]=[\pi^n/2]\), and impose that \(1+2^i\) is trivial for \(1\le i<a\). These latter elements generate the rational odd units modulo \(2^a\) by clearing one successive bit at a time. This presents \(G_a\) with polynomially many entries and polynomial bit sizes. [Unit digit presentation](DYADIC_INVERSION_AND_SPARSE_GAUSSIAN_SYMMETRY_OF_A_ROTATION_INVARIANT_RATIO.md)
+
+Compute \(\delta\) on the generators by modular arithmetic and digit stripping. In Smith coordinates, repeated squaring computes its \(d\)-fold composition in \(\operatorname{poly}(n,a,\log(2+d))\) time, reducing the entries in the finite group after each multiplication. At any proposed starting class \(c\), solve \(\delta^d b=c\) by normal forms. This gives emptiness or an affine coset of \(\ker\delta^d\), its exact size and a parametrization. It can be enumerated at polynomial cost per endpoint without generating the intermediate paths. Binary search up to \(na/4+1\) for the first zero endomorphism also gives the exact universal depth for any written \(n,a\). Thus long depth alone creates no lower bound for the cost of finding a representation or counting its possibilities. The expensive operation left on a large coset is minimizing the original Gram over its physical representatives.
+
+## An explicit first requiring long depth
+
+Let \(n\ge16,\ a\ge3,\ f=n/4,\ h=1+4\zeta\). The class of \(h\) has depth exactly \(f(a-2)\) from the identity. To see this, write \(\log(h)=4(\zeta+2v)\), \(v\in O\), using the convergent logarithm and exponential on \(1+4O\) and \(4O\). The signed orbit of the basis element \(\zeta\) spans a direct summand stable under \(\sigma\), identified with \(\mathbb Z_2[X]/(X^f+1)\) by \(\zeta\leftrightarrow1,\ \sigma\leftrightarrow X\). Projection of \(\log(h)/4\) to this summand is a unit since it equals \(1\bmod2\) in this identification. The ring is the integer ring of the dyadic field of degree \(f\) (also \(\mathbb Z_2\) for a negative singleton), with \(X-1\) of valuation one and \(2\) of valuation \(f\). This follows equally from the Eisenstein polynomial \((Y+1)^f+1\).
+
+The logarithm turns \(\delta\) into \(\sigma-1\). In the selected summand, \((\sigma-1)^j\log h\) is divisible by \(2^a\) precisely when \(j\ge f(a-2)\). A rational projective scalar in \(1+4O\) has constant logarithm and cannot cancel this projection; equality modulo \(1+2^aO\) adds only \(2^aO\) in the logarithm. For the upper bound all other negative cycles have length at most \(f\), their initial log coordinates are divisible by four, and the two positive singleton coordinates vanish after one difference. This proves the asserted exact depth.
+
+In the written ideal \(hR\) with weight \((h\bar h)^{-1}\), the ordinary field chart is locally invertible since \(h\) is a dyadic unit. Its complete first shell is \(h\epsilon\) over the signed powers \(\epsilon\) of \(\zeta\). Since \(\delta^j(\zeta^i)=\zeta^{4^j i}\), all rotations are trivial projectively already at \(j=f(a-2)-1\) for \(n\ge16\). Every original first therefore has the same exact depth. The input and these shortest words have simple descriptions. This is a lower bound for this specific decomposition from the identity in the specified chart.
+
+## A bound for arbitrary beginning lists in the same chart
+
+In the same length-\(f\) signed orbit summand \(B\), choose \(u\) uniformly modulo \(2^{a-2}B\). The projective unit classes of \(\exp(4u)\) form a subgroup of order \(2^S,\ S=f(a-2)\), by the log isomorphism and disjointness from the constant axis. On it the image of \(\delta^j\) has order \(2^{S-j}\) for \(0\le j\le S\), by multiplication by the uniformizer \(X-1\). For a fixed rotation \(\epsilon\) and fixed \(j\), \(\delta^j[\epsilon\exp(4u)]\) is uniform on a translate of that image. For a preselected menu of \(M\) records, the fraction of such units with some rotated first reached at any depth \(0\le j\le J<S\) is at most
+\[
+               2n M\sum_{j=0}^J 2^{j-S}<4nM\,2^{J-S}.
+\]
+Every local unit used here can be lifted to a global integral unit **at two** by lifting its ordinary power coefficients modulo \(2^a\). There is no global-unit requirement. Use such a lift \(h'\) in the preceding weighted ideal construction. Alternatively use the growing normalized minimum of the [binomial tower](BLIND_BINOMIAL_TOWERS_AND_SHORTEST_WORDS.md): with its known generator \(f_0\), take \(I'=h'f_0R\), weight \((h'\bar h')^{-1}\) and common local chart \(\pi^{-v(f_0)}x\). Choose \(h'\) to lift \(\exp(4u)(\pi^{-v(f_0)}f_0)^{-1}\). Then the first residues in that chart are exactly the chosen units up to rotation. At \(a\asymp\log n\) a strict quasipolynomial inventory fixed independently of the instance leaves some inputs requiring \(\Omega(n\log n)\) inverse moves. This argument neither bounds the choice of a chart from the Gram nor the cost of processing many branches without listing them.

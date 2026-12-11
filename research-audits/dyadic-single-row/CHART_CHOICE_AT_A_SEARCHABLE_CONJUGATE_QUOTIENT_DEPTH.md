@@ -1,0 +1,18 @@
+# Choosing a chart at a depth where one endpoint can be searched
+
+Fix a unary marked lattice over the dyadic cyclotomic ring of degree \(n\), its positive rational original Gram, and a local integral chart \(W:L_2\to O\). Let \(S\) be its original shortest words. At precision \(a\), change the chart to \(uW\) by a uniform unit \(u\in (O/2^aO)^\times\). A list of \(M\) tested endpoint values is chosen independently of this unit. It may depend on the lattice, original Gram and initial chart. Write \(\delta[z]=[\sigma z/z]\) with \(\sigma\zeta=\zeta^5\), and take the same parameters \(b,j,A=a-1-\log_2(n/2)-\lceil 2j/b\rceil\), \(A\ge1\), as in the lower-field search theorem. Then
+\[
+ \Pr\{\text{some tested endpoint contains the chart value of a word in }S\}
+ \ \le\ M\,3^n (n/b)\,2^{-(n-b)A}.
+\]
+[Lower-field directions and search in the original Gram](LOWER_FIELD_SEARCH_INSIDE_LARGE_INVERSE_CONJUGATE_QUOTIENT_ENDPOINTS.md)
+
+Indeed, let \(H\) be the image of the homomorphism \(u\mapsto\delta^j[u]\) on this finite unit group. Every value in \(H\) has the same number of preimages. A kernel unit reduces modulo \(2^A\) into one of at most \(n/b\) root multiples of \(O_{E,2}\), for the degree-\(b\) subfield \(E\). Each such multiple contains exactly \(2^{bA-1}\) unit residues. Reduction of \(O_{E,2}/2^A\) into \(O/2^A\) is injective by contraction of the principal ideal, and both residue fields at the uniformizer are \(\mathbb F_2\). The ambient ring has \(2^{nA-1}\) unit residues, all with equal numbers of lifts. Consequently
+\[
+              |H|\ \ge\ (b/n)2^{(n-b)A}.
+\]
+For every fixed nonzero \(x\), the endpoint of \(uW(x)\) is uniform on \(\delta^j[W(x)] H\), including when \(W(x)\) has positive valuation. The first words have distinct residues modulo \(3L\): their pairwise distances are at most twice their length, while nonzero vectors of \(3L\) have at least three times that length. Summing the single-word bounds gives the result. The same estimate applies to a random menu independent of \(u\), conditional on its realization.
+
+For \(b=\Theta(\log^2 n)\), \(j=ba/4+1\) and \(a=\lceil24\log_2(2n)\rceil\), one has \(A=\Theta(\log n)\). The original metric searches any one tested unary endpoint through the cap in expected quantum time \(2^{O(\log^2 n)}\operatorname{poly}(\beta)\). A menu of that size, independent of the chart twist, hits an original first with probability at most \(2^{-\Omega(n\log n)}\). The effect occurs in global ideal presentations too. For \(I\) with field chart \(W(x)=\pi^{-v_\pi(I)}x\), choose an ordinary integral lift \(h\) of the unit \(u\bmod 2^a\) in the power basis. In \(hI\), transport the form by \(q'(hx)=q(x)\). The chart using the valuation of \(hI\) sends \(hx\) to \(hW(x)\); its valuation normalization is unchanged because \(h\) is a unit at two. Such lifts have polynomial bit length. This construction concerns the stated choice of chart. An algorithm can use its input to change the chart or the menu.
+
+For a restricted set of chart changes there is a direct positive counterpart. Suppose their unit residues lie in a subgroup \(D\) with a given generator list, and the reference chart has a list \(P\) known to cover a first. The translated menu \(P\,\delta^j[D]\) covers a first for every such change. Computing the size and generators of the image uses Smith arithmetic in the finite group. Only the distinct image values need be listed. When \(|P|\,|\delta^j[D]|\le 2^{O(\log^2 n)}\), the original lower-field search retains this time bound, with the written data and construction of the reference list charged. This also allows a large group of chart changes which act trivially on the endpoint.
