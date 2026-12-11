@@ -5,6 +5,20 @@ promised-family algorithms and new equivalent oracle problems do not count as
 completion. This audit checks that boundary, tests proposed approaches and
 improves a concrete implementation without claiming a general solver.
 
+## Exact canonical filtration and classical verification (10 December 2026)
+
+[Working Chapter 31](../../manuscript/advent-2026-working/EXACT_CANONICAL_FILTRATIONS_BY_ELEMENTARY_MODIFICATIONS.md)
+completes the primary exact Find/Verify construction. It treats nonfree
+elementary modifications, amplifies arbitrary slope gaps, and recovers the
+canonical filtration through all finite residue subspaces. Its certificates
+are checked by deterministic polynomial-time arithmetic. The full quantum
+implementation includes preprocessing, conditional sampler costs, malformed
+inputs, execution clocks and a fixed polynomial exponent in original height.
+Together with Chapters 28–30 this closes the canonical-filtration dependency
+used by the tensor-section readers. It does not supply a minimum-containing
+section on unrestricted inputs. Older progress entries below retain their
+historical status.
+
 ## Complete Approx assembly and field-tower recursion (10 December 2026)
 
 [Working Chapter 28](../../manuscript/advent-2026-working/SHAPE_ERROR_POTENTIALS_AND_TWO_STAGE_CONTRACTION.md)
