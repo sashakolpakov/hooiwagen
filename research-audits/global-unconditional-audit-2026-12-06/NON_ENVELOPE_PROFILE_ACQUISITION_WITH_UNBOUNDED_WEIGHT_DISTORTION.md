@@ -6,13 +6,13 @@ Analytical corollary, 10 December 2026. This combines the source-computed ideal-
 
 ## 1. The inherited family and the additional profile conditions
 
-Use the hidden cohort setup of [HIDDEN_TOWER_ORIENTATION_SVP.md](../../HIDDEN_TOWER_ORIENTATION_SVP.md) at fixed parameters. Write K_l=Q(zeta_(2d_l)), d_l=n/2^l, and s=floor(a log_2 n). Explicitly choose fixed 0<b<1/2, c=2^b and theta=b/(1/2+b), with 0<a<1 and a(2b+theta)<1. For any desired fixed gamma<2/3 these parameters may additionally satisfy 2ab>gamma. The coefficients of all cohorts satisfy the uniform assumptions of that construction: distinct completely split rational primes n^4<p<=n^{L_p} for one fixed L_p, and cohort products
+Use the hidden cohort setup of [HIDDEN_TOWER_ORIENTATION_SVP.md](../../HIDDEN_TOWER_ORIENTATION_SVP.md) at fixed parameters. Write K_l=Q(zeta_(2d_l)), d_l=n/2^l, and s=floor(a log_2 n). Explicitly choose fixed rational 0<b<1/2, c=2^b and theta=b/(1/2+b), with rational 0<a<1 and a(2b+theta)<1. For any desired fixed gamma<2/3 these parameters may additionally satisfy 2ab>gamma. The coefficients of all cohorts satisfy the uniform assumptions of that construction: distinct completely split rational primes n^4<p<=n^{L_p} for one fixed L_p, and cohort products
 
     c_l=exp[(1/d_l) sum_(p in cohort l) log p]
 
 with c<=c_l<=c exp(O(log n/d_l)) and suffix logarithmic overshoot O(log n/d_s), hence uniformly below a fixed c_*<sqrt(2), for all sufficiently large n. A selected prime of K_l, or its conjugate, extends to K_0. Their product is A. The original source in its hidden chart is A^-1; M=(NA)^(1/n), so its unweighted squared scale is M^-2. No online operation below uses the prime list, its levels or sites, or D=A bar(A).
 
-Fix constants C>=1 and 0<delta<1. Allow an unknown totally positive weight
+Fix rational constants C>=1 and 0<delta<1. Allow an unknown totally positive weight
 
     h in K_s^+,
     Var(h)<=(1-delta) g^2,
