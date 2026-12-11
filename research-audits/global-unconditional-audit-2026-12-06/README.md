@@ -5,6 +5,22 @@ promised-family algorithms and new equivalent oracle problems do not count as
 completion. This audit checks that boundary, tests proposed approaches and
 improves a concrete implementation without claiming a general solver.
 
+## Relative ratio centers and nonsplit first-shell patches (10 December 2026)
+
+[A relative-ratio center](RELATIVE_RATIO_CENTERS_AND_EXACT_MINIMUM_READOUT.md)
+within relative error 1/(4n) of one actual first-word Galois ratio gives an exact
+linear equation through a rank-two canonical prefix at an input-known cutoff.
+For the automorphism zeta -> zeta^5, the original-word section is Gaussian and
+has rational dimension two. All false centers and original-height costs are
+charged; a universally hitting center bank is not supplied.
+
+[Nonintegral phase patches](NONINTEGRAL_PHASE_PATCHES_ON_ACQUIRED_FIRST_SHELLS.md)
+apply the product-metric mechanism to the existing acquired two-window family,
+whose super-square-root normalized minima and trivial class stabilizer coexist
+with nonintegral parity projectors. Exact quotient-ideal costs, finite gates and
+a fixed-bottom original-word reader are explicit. This extends the metric
+mechanism on an already solved family; it does not provide unrestricted exact SVP.
+
 ## Flag-vanishing forms and rank-two Gaussian bounds (10 December 2026)
 
 [Working Chapter 25](../../manuscript/advent-2026-working/FLAG_VANISHING_FORMS_AND_LOW_RANK_COMPLETION.md)
