@@ -490,6 +490,8 @@ The elementary exact padding preserves all grades and ties but may use polynomia
 
 The subfield, frontier, and TU-circuit solvers each require an explicit structural or measured condition. No theorem here makes arbitrary compiler outputs satisfy those conditions. A uniform forward optimizer for the single homogeneous cyclotomic equation in (34.4), within the original conductor and original-bit budget, remains the missing operation.
 
+[Chapter 47, Section 19J](FINITE_CAP_ARITHMETIC_CERTIFICATES_AND_ORIGINAL_WORD_RECOVERY.md#19j-tensor-search-with-a-checkable-original-metric-certificate) adds an original-coordinate search for dense score tensors of rank at most two across every split, and a separately proved extension for genuine fixed CP rank. Its joint Gram certificate can verify that completed searches cover every cheaper original word, including by combining charts that each miss a shortest word. These are measured search and certification results; they do not assert that every compiler output has a passing chart.
+
 ### Source and dependency record
 
 The full compact source is [UNIVERSAL_CYCLOTOMIC_CUBE_SECTIONS_AND_THE_COST_OF_SHORTEST_WORD_SEARCH.md](https://github.com/sashakolpakov/hooiwagen/blob/9039bae4f30846b963c3b53c574e8389e795246a/research-audits/dyadic-single-row/UNIVERSAL_CYCLOTOMIC_CUBE_SECTIONS_AND_THE_COST_OF_SHORTEST_WORD_SEARCH.md), SHA256 720f2739aff2dfd7930501b24f42b134b94cd5125ec4928e8dd0af6f4de02996. The linked research checkpoint contains the exact frozen source used in the review. The elementary exact padding source has SHA256 d4c7c284219e55b29b6b6dd968def535f59488e0aed8063ee5d8123aad9692d6. Both were fully read.
