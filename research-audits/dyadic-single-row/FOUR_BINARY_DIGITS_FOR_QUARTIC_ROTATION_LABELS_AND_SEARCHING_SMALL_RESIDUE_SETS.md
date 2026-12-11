@@ -1,0 +1,66 @@
+# Four binary digits for quartic rotation labels and searching small residue sets
+
+Let \(n=2^k\ge2,\ K=\mathbb Q(\zeta_{2n}),\ R=\mathbb Z[\zeta_{2n}]\), and \(O=R\otimes\mathbb Z_2\). Put \(\sigma(\zeta)=\zeta^{-3}\), \(D=3+\sigma\) as an additive operator, and \(\theta(u)=u^3\sigma u\). A binary digit below means one bit in **each** ordinary power coefficient. The complete local unit-image condition for \(\theta\) is determined modulo \(16O\). For an affine variant of the label, its entire local image has explicit linear congruences. These give inequalities on the first two moments of the field-label coefficients. A separate algorithm searches an unknown label in an acquired small set of residues, including arbitrary-height affine planes.
+
+## Computing the ordinary additive image at two
+
+In the power basis \(\sigma\) is a signed permutation. The fixed positive axes \(1,\zeta^{n/2}=i\) each contribute the matrix \((4)\) to \(D\). In the indices \(0\le b<n\), group the other indices by the additive order \(2^s\) of \(b\bmod n\), \(2\le s\le k\). The action \(b\mapsto-3b\bmod n\) on this set has cycles of length \(f_s=2^{s-2}\). In fact \(v_2((-3)^{f_s}-1)=s\), starting at \(s=2\) and increasing one at each further squaring. A full turn of the cycle thus multiplies the physical basis element by \(-1\) in \(R\). There are exactly two such cycles at each \(s\), since there are \(2^{s-1}\) indices of that order.
+
+On a negative cycle, the cokernel of \(3I+\sigma\) is cyclic over \(\mathbb Z\): successively eliminate generators with the unit coefficients of the signed shift. Its order is \(|3^{f_s}+(-1)^{f_s}|\). This is two at \(s=2\), and is two modulo eight for even \(f_s\). Consequently
+\[
+        O/DO\simeq(\mathbb Z/4)^2\ \oplus\
+                     (\mathbb Z/2)^{\,2k-2}.
+\]
+In particular \(4O\subset DO\) uniformly in \(n\). A power-coordinate vector \(Y\) lies in \(DO\) exactly when its constant and \(i\) coefficients are multiples of four and its coefficient sum on each remaining cycle is even. Necessity follows by applying the cycle-sum map modulo two. The displayed invariant factors give sufficiency. No odd denominator has to be scanned.
+
+## Complete local image and local inverse
+
+Logarithm and exponential on \(1+4O\) and \(4O\) intertwine \(\theta\) with \(D\). Since \(16O\subset4DO\), this gives \(1+16O\subset\theta(1+4O)\). Modulo \(16O\) direct expansion gives \(\theta(1+4z)\equiv1+4Dz\). The two sets coincide with their complete lifts modulo \(16O\), so
+\[
+                  \theta(1+4O)=1+4DO .
+\]
+In particular membership of any unit in \(\theta(O^\times)\) is determined modulo \(16O\). One can test this without enumerating \(16^n\) elements. Use the digit generators \(1+\pi^i,\ 1\le i<4n,\ \pi=1-\zeta\), their triangular square relations and the images under \(\theta\), or the bounded fiber inversion at successive \(\pi\)-digits. Both have polynomial bit cost. For a cylinder \(1+\pi^jO\), write \(b=\max(2,\lceil j/n\rceil)\). Its image contains \(1+2^{b+2}O\) by the same log argument, since \(2^bO\subset\pi^jO\). This replaces the earlier growing loss in the stabilization precision. [Cylinder and generator presentation](THE_EXACT_DIFFERENCE_IDEAL_OF_A_QUARTIC_ROTATION_LABEL_ON_DYADIC_RESIDUE_CLASSES.md) · [Finite unit inverse and index](ONE_QUARTIC_INTEGER_READING_FOR_ORIGINAL_SHORTEST_ORBIT_FIBERS.md)
+
+Define the integral quartic polynomial map
+\[
+                 F(z)=\frac{\theta(1+4z)-1}{4}.
+\]
+It includes lower-degree terms. Its image on \(O\) is precisely \(DO\). The translation changes the rotation symmetry of the homogeneous label. It ensures that every original \(z\) uses the same unit chart. The map is injective on \(O\) by the log isomorphism and nonsingularity of \(D\). Further, for \(a\ge1\), a supplied \(F(z)\bmod 2^{a+2}O\) determines at most one \(z\bmod 2^aO\). Two lifts give a quotient of \(1+4z\)'s in \(1+4O\) whose \(\theta\)-image is \(1\bmod 2^{a+4}O\). Applying \(\log\), then \(D^{-1}\), loses at most two binary digits. Exponentiation gives equality of the lifted units modulo \(2^{a+2}O\).
+
+For an explicit algorithm one can run the finite-unit fiber reader on \(1+4F\bmod 2^{a+4}O\), keep only roots congruent to \(1\bmod4O\), and divide their differences from one by four modulo \(2^aO\). Deduplicate and check any resulting physical word in its original coordinates. Each call costs a fixed polynomial in \(a,n\) and the written data. An empty fiber gives no point. A deeper false extension can create no incorrect accepted word.
+
+## Original moment inequalities
+
+For each of the two distinguished power coefficients let \(tY\) denote the coefficient and take \(d=4\). For every other signed cycle use its coefficient sum \(tY\) and \(d=2\). At every integral \(z\), \(tF(z)/d\) is an integer. Thus, for every \(h\in\mathbb Z\),
+\[
+       (tF(z)-dh)(tF(z)-d(h+1))\ge0 .
+\]
+Given the mean and full second moment of \(Y=F(z)\) at a trial point in that lifted space, evaluate each gap at \(h=\lfloor\mathbb E(tY)/d\rfloor\). This choice minimizes the gap expectation over integer \(h\), up to a tie at an integral mean. A negative value yields a strict separator at the actual query. Only \(2k\) rows are needed. Mean and variance of the raw input \(z\) alone would not give these label moments.
+
+For a quantitative example take the original coefficient lattice \(R\), \(n\ge4\), and a trial distribution of field labels \(Y=2+H\zeta\) and \(Y=2-H\zeta\) with equal weights, where \(H\) is a large multiple of four. Both labels have an integral coefficient vector, and the normalized field residual at the mean is the constant \(H^2\). The whole value ideal can be computed explicitly. At an odd prime the ideal is the unit ideal, since \(1+4z=0\) can be prescribed modulo that prime, giving \(F(z)=-1/4\) there. Over two, \(F(O)=DO\), and \(D(\pi)=4\pi+(\sigma\pi-\pi)\) has valuation four, whereas \(D(O)\subseteq\pi^4O\): \((\sigma-1)O\subseteq\pi^4O\) and \(4O\subseteq\pi^{2n}O\). Hence the whole value ideal is exactly \(\pi^4R\), using density of global inputs at two. Both proposed labels belong to this ideal, since \(v_\pi(2)=n\ge4\). Their constant coefficient is identically two, so the first gap with \(d=4,h=0\) has expectation \(-4\) for every \(H\). Thus the test separates even at arbitrarily large centered native residual scale and within the correct value ideal. This compares specific tests on a trial point and does not constrain the path of an outer algorithm.
+
+## Searching a small set of residues without a supplied label
+
+Take the original marked module \(L\) of rank \(r\), ordinary dimension \(N=rn\), with its original basis and positive rational invariant Gram. Acquire a nonzero incumbent and \(N\) independent integral score rows \(S\) with \(\|Sx\|_\infty\le Q=O_r(N^3)\) throughout that incumbent ball. The released independent-vector algorithm on the lattice and its dual, followed by transference, suffices. Its expected quantum cost at fixed \(r\) is \(2^{O_r(\log^2 n)}\operatorname{poly}(\beta)\). A written score chart with a certified bound can instead be used directly. [Score bounds and preprocessing](../../TIGHT_ORBIT_READINGS.md)
+
+Independently compute \(r\) rows \(W_i\in\operatorname{Hom}_R(L,R)\) whose reductions form a basis of the dual of \(L/\pi L\). The homomorphisms are obtained by ordinary integer equations for equivariance under the mark. Reduction of the homomorphism module surjects onto the dual over the residue field, since \(L\) is projective over the Dedekind ring \(R\). Ordinary HNF followed by binary elimination therefore supplies such rows. Their joint map \(W\) identifies \(L\otimes\mathbb Z_2\) with \(O^r\), by local freeness and the unit determinant test. In ordinary integral bases it is a square matrix of odd determinant, so its inverse modulo \(2^a\) is computed by standard integer linear algebra. No small real norm is needed for these rows.
+
+Fix \(2^a>2Q\) with \(a=O(\log N)\) and set \(m=a+2\). For a proposed joint label residue \((F(W_i x)\bmod 2^mO)_{1\le i\le r}\), the local inverse returns at most one joint input \(Wx\bmod2^a\). Transfer via \(W^{-1}\) to \(x\bmod2^aL\), evaluate \(Sx\bmod2^a\), center every score and invert the square rational score matrix \(S\). All words throughout the incumbent ball with that label residue appear among the resulting at most one candidate. Check integrality, physical cap, original objective, and proposed congruence exactly. This operates at every smaller cap, including an empty one.
+
+A supplied or input-computed finite description of eligible residue tuples can now be searched without knowing an actual tuple. For instance take an arbitrary rational affine plane in the ordinary label space of dimension \(b\) and allow arbitrary residues on at most \(h\) further unknown power coefficients. Enumerate the possible supports in \(N^{O(h)}\). For each, add its coordinate directions to the plane **before** intersecting with \(\mathbb Z_2^N\). Local Smith elimination either detects the empty intersection or produces a residue anchor and at most \(b+h\) generators modulo \(2^m\). This is polynomial in the binary plane data, even at dyadically singular written denominators: clear denominators in rational affine equations and use the ordinary Smith form; each diagonal equation fixes its \(\mathbb Z_2\) coordinate exactly or is insoluble, and odd denominators of fixed coordinates are invertible modulo \(2^m\). There are at most \(2^{m(b+h)}\) residue tuples to test for each support. The plane can also be given directly as a coset of a generated subgroup modulo \(2^m\), in which case Smith form gives its exact size. The same search applies to a paid list of such models. Containment at this finite precision suffices, including cases without exact characteristic-zero containment.
+
+For \(b+h=O(\log n)\) at fixed \(r\) this search takes \(2^{O_r(\log^2 n)}\operatorname{poly}(\beta,\text{model bits})\), including all candidates, all unsuccessful supports and the initial score calls. If the model covers the label of some original shortest word, selecting the least-energy verified candidate recovers an original shortest word. An exhaustive residual search with that promise omitted covers only the specified subset. Constructing an affordable model guaranteed to contain a minimum on every input remains open.
+
+## A dense shortest word with a two-coordinate label
+
+The sparse-residue search can apply even when every shortest word has many nonzero coordinates in the very same field chart. The following unary inputs illustrate this distinction. They are also directly solvable in their construction coordinates.
+
+Take \(n\ge8\), and fix the above integer \(m=a+2\) from the uniform score bound at rank one (or any larger precision). Since \(2\zeta\in DO\), choose an integral \(z\in R\) with \(F(z)\equiv2\zeta\bmod 2^mO\). The finite unit algorithm at precision \(2^{m+2}\) on \(1+8\zeta\) finds such a \(z\) by dividing a surviving unit in \(1+4O\) after subtracting one and then checking the residues. As \(F(z)\equiv Dz\bmod4O\), every coefficient of \(z\) on the signed cycle of \(\zeta\), of length \(n/4\), is odd. Indeed on this negative cycle \(2D^{-1}\) has an odd entry in every position of the column at \(\zeta\), by the signed geometric series of odd powers of three divided by an integer of 2-valuation one before the factor two. The remaining \(4O\) error maps to even coordinates on this cycle.
+
+If \(z\) is not a \(\pi\)-unit, replace it by \(1+5z\). This changes its reduction modulo \(\pi\) by one and preserves the \(n/4\) odd nonconstant sites. Its new label is \(156+625F(z)\), since \(1+4(1+5z)=5(1+4z)\). Thus in both cases the residue has at most two occupied power coefficients. Ensure the ordinary coefficients have gcd one by retaining an odd coefficient \(c\) and altering a different coefficient by a multiple of \(2^m\) to make it one modulo \(|c|\), using ordinary CRT. The label residue, the unit condition and the odd sites are preserved. Call the result \(z_0\).
+
+Take \(I=z_0R\) with original metric \(q(x)=q_0(x/z_0)\), where \(q_0\) is squared coefficient norm. All firsts are exactly \(z_0\) times the signed roots. The coefficient-zero reading on \(I\) is primitive since the coefficients of \(z_0\) have gcd one. Choose an integral basis of \(I\) in which this reading is the first coordinate, by ordinary Smith form, and supply only the marked Gram and mark in that basis. A deterministic trial for any unary input takes its first ordinary coordinate \(\ell\) and computes
+\[
+                 W(x)=\sum_{j=0}^{n-1}\ell(J^{-j}x)\,\zeta^j.
+\]
+This is \(R\)-linear; if its ordinary determinant is odd it is an admissible local chart. On the displayed inputs it is precisely the written field inclusion and has odd determinant since \(z_0\) is a \(\pi\)-unit. That trial and the bank of all supports of size at most two are obtained from the input without supplying a shortest word, its signs, a support, or a residue. Every first has at least \(n/4\) odd power coefficients in \(W\), and the bank captures \(z_0\). Enumerating it therefore recovers a shortest word. This statement compares two sparsity conditions on one acquired chart, and places no restriction on other charts of the same lattice.

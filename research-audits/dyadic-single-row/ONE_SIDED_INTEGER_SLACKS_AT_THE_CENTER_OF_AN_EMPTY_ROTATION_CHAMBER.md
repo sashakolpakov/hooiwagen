@@ -1,0 +1,30 @@
+# One-sided integer slacks at the center of an empty rotation chamber
+
+Consider a canonical selfdual unary input of ordinary rank \(n\) with squared minimum \(\mu\ge c n\), as supplied by the [class theorem](../../IDEAL_CLASS_MINIMUM.md). Write \(G\) for its Gram in an integral basis. We exhibit an empty grade and a rational trial mean at which every nearly full-rank collection of one-sided integer readings valid on a specified real rotation chamber has a large total price. This limits the [original-mean search](SEPARATING_AN_ORIENTED_CAP_BY_ITS_INTEGER_SLACKS_AT_THE_ORIGINAL_MEAN.md) on that chamber. Source cuts justified using integrality can shrink the chamber.
+
+Use the signed radix orienter \(b\) in the [orbit note](READING_PRICES_ON_THE_ACTUAL_SHORTEST_ORBIT_MOMENTS.md). The following geometric details also give the parameters needed here. Take \(U=\lfloor n/\lceil\log_2 n\rceil\rfloor\), which is below the minimum for large \(n\). For an incumbent of energy \(U_0\ge\mu\), choose an integer \(R\ge1\) at least \(\sqrt{U_0\max_i (G^{-1})_{ii}}\) and set \(b_j=(2R+1)^{j-1}\), \(1\le j\le n\). Write \(\sigma^2=bG^{-1}b^t\). Since \(\det G=1\), the last diagonal \(G_{nn}\) is a principal minor of \(G^{-1}\) and is at most \((R^2/U_0)^{n-1}\) by Hadamard's inequality. Thus \(\sigma^2\ge b_n^2/G_{nn}\ge(4U_0)^{n-1}\).
+
+Let \(J\) be the mark. For \(1\le j<2n\), the eigenvalues of \(J^j\) have arguments at distance at least \(\pi/n\) from \(0\) modulo \(2\pi\). This follows since the eigenvalues of \(J\) are primitive \(2n\)-th roots. Orthogonality in the \(G\) metric then gives
+\[
+                (b-bJ^j)G^{-1}b^t\ \ge\ (1-\cos(\pi/n))\sigma^2
+                          \ \ge\ 2\sigma^2/n^2 .
+\]
+Divide \(G^{-1}b^t\) by the minimum of the left hand sides to obtain a rational \(z\) satisfying all \((b-bJ^j)z\ge1\), with \(q(z)\le n^4/(4\sigma^2)\). Let \(K\) be \(z\) plus the intersection of the radius-\(\sqrt U/2\) physical ball with the homogeneous cone \((b-bJ^j)y\ge0\). The \(2n\) translated-in-angle copies of this cone partition the ball up to measure-zero ties, because signed rotation permutes the readings and no two agree identically. Thus \(K\) is convex, has fraction \(1/(2n)\) of the ball's volume, and lies inside the real oriented cap. Every point of \(K\) has physical norm at most \(3\sqrt U/5\) for sufficiently large \(n\).
+
+Let \(X\) be uniform on \(K\), with mean \(v_0\) and ordinary coordinate covariance \(C\). For a physical orthogonal projection onto any \(m\)-plane, the density of its projection is bounded by \(2n(C_1\sqrt{n/U})^m\) for an absolute \(C_1\). Indeed every section of the containing ball has volume at most its central \((n-m)\)-ball volume. Dividing by the sector volume gives this bound since \(\omega_{k-1}/\omega_k\le C_0\sqrt{k}\) for unit ball volumes, from the central slice integral. One elementary derivation restricts the last coordinate of the unit ball to \([-1/\sqrt{k},1/\sqrt{k}]\), with dimension one handled separately. Consequently the covariance \(C_P\) of the projection satisfies
+\[
+       (\det C_P)^{1/(2m)}\ \ge\ c_0\sqrt{U/n}(2n)^{-1/m}.
+\]
+For a direct proof the covariance ellipsoid of squared radius \(2m\) about its own mean has probability at least \(1/2\) by Markov. Its volume is \(\omega_m(2m)^{m/2}\sqrt{\det C_P}\), with \(\omega_m(2m)^{m/2}\le C_2^m\) by Gaussian integration. Apply the density bound. In particular \(C\succeq c_3(U/n^3)G^{-1}\) by the case \(m=1\).
+
+For any one-sided affine reading \(h(y)=t y-a\) nonnegative on all of \(K\), its standard deviation is at most \(h(v_0)\). To see this, the survival function \(S(u)=\Pr(h(X)\ge u)\) is log-concave by Brunn–Minkowski applied to the two truncations of \(K\). It has \(S(0)=1\). Concavity of \(\log S\) at \(s,t\) on the interval \([0,s+t]\) gives \(S(s+t)\le S(s)S(t)\), including the zero-tail case. Integration over \(s,t\ge0\) yields \(\mathbb E h^2/2\le(\mathbb E h)^2\), as required. [Brunn–Minkowski theorem](https://faculty.uml.edu/dklain/Klain-BMI.pdf#page=1)
+
+Choose a rational \(v\) with \(\|C^{-1/2}(v-v_0)\|\le1/4\) and \(\|v-v_0\|_G\le\sqrt U/20\). The uniform lower bound on \(C\) and the binary sizes of the input Gram and coordinate box show such a dyadic approximation exists with polynomial bit length. Constructing the barycenter is unnecessary for this example. For every affine \(h\) nonnegative on \(K\), Cauchy–Schwarz gives \(h(v)\ge(3/4)\sqrt{tCt^t}\), simultaneously, without a bound on the bit length of \(t\). Also \(U-q(v)\ge U/2\).
+
+Take any independent \(m\) such readings with integer rows forming a matrix \(T\). The row lattice in physical dual coordinates has squared minimum at least \(\mu\) by selfduality. A fundamental domain has volume at least the volume of the embedded \(m\)-ball of radius \(\sqrt\mu/2\), since translates have disjoint interiors. The ball contains a cube of side \(\sqrt{\mu/m}\), giving \(\det(TG^{-1}T^t)^{1/(2m)}\ge\sqrt{\mu/m}\). Project first onto the physical row space, then change coordinates by these rows. Hadamard and AM–GM yield
+\[
+ \sum_{i=1}^m h_i(v)\ \ge\
+ \tfrac34 m\det(TCT^t)^{1/(2m)}
+ \ \ge\ c_4\sqrt{m\mu U/n}\,(2n)^{-1/m}.
+\]
+The bound applies separately to every subset of the rows. Taking blocks of \(b=\lceil2\log_2(2n)\rceil\) gives total slack at least \(c_5\lfloor m/b\rfloor\sqrt{b\mu U/n}\) for \(m\ge b\). In particular \(m=n-O(\log^2 n)\) costs \(\Omega(n^{3/2}/\log n)\) at the stated grade. Any nonzero centered integer row in the mixed search requires \(\lambda\ge tG^{-1}t^t\ge\mu\), so the mixed price already contains \(\lambda(U-q(v))\ge\mu U/2\). These conclusions hold for any choice or number of the candidate real-valid inequalities on \(K\). They concern this specific enumeration budget and this possible exterior query. The rotation orientation, other conventions for choosing a chamber, integrated arithmetic cuts and the actual path of the outer algorithm are separate choices. [Sector sampling and the corresponding bounds on squared readings](CONTINUOUS_ORIENTED_CHAMBER_MOMENTS_AT_A_CANONICAL_EMPTY_GRADE.md)
