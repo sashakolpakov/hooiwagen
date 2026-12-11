@@ -6,6 +6,8 @@ The current results include deterministic polynomial-time exact decoding of fixe
 
 **The general fixed-rank dyadic SVP problem with arbitrary invariant metrics remains open.** Structured-family theorems and uniform-ensemble results have different hypotheses; the manuscripts state these explicitly.
 
+The [Advent 2026 working manuscript](manuscript/advent-2026-working/INTRODUCTION.md) now includes complete fixed-radius affine balls and sublinear approximation at every fixed cyclotomic module rank. Its new [Sections 19K–19M](manuscript/advent-2026-working/FINITE_CAP_ARITHMETIC_CERTIFICATES_AND_ORIGINAL_WORD_RECOVERY.md#19k-connected-supports-acquired-banks-and-an-original-grade-cutoff) give certified support-search cutoffs, exact physical compatibility methods, and logarithmic-radius lists under a stated hidden-embedding condition. Unrestricted exact recovery and practical performance remain open.
+
 The [independent results audit as of 7 December 2026, 19:37 Toronto](AS_OF_RESULTS_AUDIT_2026_12_07_1937_ET.md) reviews the published input theorem, constructive membership and projected-image certificates, exact support readout, fixed-energy results, saved computations, and the remaining global bound. It preserves the earlier snapshot and is a source and saved-evidence review, without rerunning experiments or formal builds.
 
 | Read | Purpose |
