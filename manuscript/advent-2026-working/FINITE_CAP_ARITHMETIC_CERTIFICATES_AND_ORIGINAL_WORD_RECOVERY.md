@@ -698,7 +698,7 @@ Thus meeting the sufficient gate (47.54) on that whole box requires
 \]
 The formula includes \(c=1/2\). It exhibits exactly the rank-one covariance subtraction due to the thin coordinate and the fixed dyadic module gain.
 
-This is a benchmark only for a metric valid on the whole continuous box and for the displayed determinant sufficient gate. An original-energy cap can remove its corners. Lattice-valid predicates may fail at those corners even when they protect every actual target. Neither case is covered by this lower bound. No restriction on every possible last-quotient terminal is inferred.
+This comparison bound applies only to a metric valid on the whole continuous box and to the displayed determinant sufficient gate. An original-energy cap can remove its corners. Lattice-valid predicates may fail at those corners even when they protect every actual target. Neither case is covered by this lower bound. No restriction on every possible last-quotient terminal is inferred.
 
 ## 12. Optimizing complete scalar weights and their centers
 
