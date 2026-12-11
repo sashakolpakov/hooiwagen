@@ -5,6 +5,12 @@ promised-family algorithms and new equivalent oracle problems do not count as
 completion. This audit checks that boundary, tests proposed approaches and
 improves a concrete implementation without claiming a general solver.
 
+## A common endpoint bank and exact affine-fiber metrics (11 December 2026)
+
+At the stated polynomial numerical source scales, the [common endpoint-bank proof](A_COMMON_ENDPOINT_BANK_DETERMINES_EVERY_SHORT_WORD.md) acquires one polynomial bank from an actual uniform shell. With the declared confidence, it simultaneously contains an affine basis of the incidence hyperplane of every nonzero original word below the supplied cap. A matching group yields that word by exact rational linear algebra without a supplied minimum grade. Selecting a matching group at quasipolynomial cost remains unresolved; exhaustive grouping is not treated as a paid algorithm.
+
+The [affine-fiber proof](AFFINE_FIBER_COEFFICIENT_GAINS_AND_EXACT_CONDITIONAL_CAP_MOMENTS.md) acquires integrality on the entire attained affine source, including its offset, and measures the exact coefficient-index gain. It also computes compatible conditional ellipsoid moments and an exact point-factor test. An explicit Gaussian-integer example passes the same metric only after this arithmetic enlargement. The result supplies a stronger measured criterion, not a guaranteed passing first-bearing fiber on arbitrary high-minimum inputs.
+
 ## Ellipse equations and exact original-energy search (11 December 2026)
 
 [Chapter 44](../../manuscript/advent-2026-working/ELLIPSE_METRICS_AND_EXACT_ENERGY_SEARCH.md) develops the [Chebyshev ellipse criterion](CHEBYSHEV_ELLIPSE_METRICS_ON_SOURCE_ACQUIRED_CAPS.md): one compatible coefficient metric, the exact global integer-valued module and a strict determinant inequality force an equation with complete original-word recovery. The unary q-ordering index is acquired exactly and is source-independent; it is not finite-shell information.
