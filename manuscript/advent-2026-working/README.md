@@ -12,6 +12,8 @@ Section 19G adds mixed bracket equations on supplied spanning curves and fixed-r
 
 Section 19I improves the explicit unary length factor to O_epsilon(N/R_epsilon(N)) at the Section 19E clock. It also gives every fixed native rank a single all-input o_r(N) length approximation for arbitrary-target CVP and all ordinary successive minima, using canonical quotient lists and Gaussian lifts. Height compression separates original bit length from the radius-dependent search; a budgeted uniform program reports a complete affine cutoff, measured in multiples of the least squared canonical slope, whose worst-case normalized lower bound diverges. Its clock is 2^O_r(L^2 w(N)) times polynomial original height, with L=ceil(log2(2N)) and any efficiently computable integer 1<=w(N)<=L tending to infinity. The achieved cutoff is not asserted to equal w(N). On normalized squared minimum at least bN, the same pool gives o_(r,b)(sqrt(N)) SVP approximation. Complete-list exact branches, approximation branches and timeouts remain distinct; no unrestricted exact or practical-performance claim is made.
 
+Section 19N also treats ordinary integral fibers of an integral marked parent, even when the fibers no longer carry the mark. Complete fixed-cap lists and Gaussian approximation retain explicit numerical index and determinant costs. An exact quotient calculation can close a larger cap when its remaining allowance is bounded. This extends the original-metric terminals without asserting that every high-cap fiber passes.
+
 Read the chapters in this order:
 
 1. [Introduction and the theorem statements](INTRODUCTION.md): the primary unconditional integral algorithm, conditional original recovery, exact tags, rational-unit descent and an elementary finite metric bank.
