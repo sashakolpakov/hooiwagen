@@ -2,6 +2,8 @@
 
 **Alexander Kolpakov — Advent 2026**
 
+The [six-title consolidation proposal](../notes/manuscript/CONSOLIDATION_PLAN.md) gives the proposed folders, proof dependencies and preservation checks. It is a plan; the current editions below remain in place.
+
 The [repository catalogue](../README.md) links each current PDF and its TeX source. The [Advent working manuscript](advent-2026-working/integral-metrics-and-exact-lattice-readout.pdf) is the current all-input research account; its editable chapter notes are in [notes/advent-2026-working](../notes/advent-2026-working/README.md). The [results ledger](../notes/advent-2026-working/RESULTS_AND_REMAINING_GAP.md) separates the proved unconditional statements from the unrestricted exact-search gap.
 
 The two short gadget/ideal papers are announcements. [Small Carries, Large Moduli](exact-decoding.pdf) and [Reference Theory](dyadic-decoding/dyadic-companion.pdf) carry their proofs and extensions. The [detailed guide](../notes/manuscript/GUIDE.md) maps those theorems to sources. Other papers retain their own distributional, structural or bounded-radius assumptions; they do not claim an arbitrary-input exact optimizer.
