@@ -22,7 +22,7 @@ For a uniform unit \(a\), \(af\) is uniform on the elements of exact \((1+X)\)-v
 
 ## The reciprocal Lee example
 
-For \(p\equiv-1\bmod 2n\) prime and the reciprocal odd-moment ideal with \(k\) checks, take \(h=4k\le n\) under the usual condition \(2k<p\). Every word in \(\mathcal B_h\) has even parity, so \(P=p^{2k}\) is a valid upper bound. These representatives have squared norm \(4k\), whereas every nonzero ideal word has squared norm at least \(4k+2\). The probability statement is conditional on the supplied arithmetic parameters and unconditional over the three specified random draws. [Reciprocal Lee checks, index and minimum](../../../manuscripts/dyadic-decoding/reciprocal-lee.tex)
+For \(p\equiv-1\bmod 2n\) prime and the reciprocal odd-moment ideal with \(k\) checks, take \(h=4k\le n\) under the usual condition \(2k<p\). Every word in \(\mathcal B_h\) has even parity, so \(P=p^{2k}\) is a valid upper bound. These representatives have squared norm \(4k\), whereas every nonzero ideal word has squared norm at least \(4k+2\). The probability statement is conditional on the supplied arithmetic parameters and unconditional over the three specified random draws. [Reciprocal Lee checks, index and minimum](../../manuscript/src/dyadic-decoding/reciprocal-lee.tex)
 
 At \(n=65\,536\), \(p=131\,071\) and \(k=22\), choose \(h=88\) and \(d=96\). Here \(96<n/176\), and exact integer arithmetic gives
 \[

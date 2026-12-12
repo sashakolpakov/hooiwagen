@@ -14,7 +14,7 @@ Write \(\Theta(c+I)=\sum_{z\in c+I}Z^{\|z\|^2}\), truncated modulo \(Z^{B+1}\), 
   =\Theta_h^2+\sum_{j=0}^{h-1}2^{j-h}(\Theta_j-\Theta_{j+1})\Theta_j .
  \tag{1}
 \]
-The constant term is one. Subtract it if only nonzero words are counted. The expressions \([Z^b]\mathbb E\Theta\) give exact expected multiplicities at the fixed grades \(b\). Finding the first occupied grade *for each multiplier*, and then averaging that grade or its multiplicity, involves a different statistic. [Uniform graph bounds and the pointwise multiplication probability](../../../manuscripts/dyadic-decoding/uniform-graph.tex)
+The constant term is one. Subtract it if only nonzero words are counted. The expressions \([Z^b]\mathbb E\Theta\) give exact expected multiplicities at the fixed grades \(b\). Finding the first occupied grade *for each multiplier*, and then averaging that grade or its multiplicity, involves a different statistic. [Uniform graph bounds and the pointwise multiplication probability](../../manuscript/src/dyadic-decoding/uniform-graph.tex)
 
 Now fix \(S_0\bmod\pi^\ell R\) with \(1\le\ell\le h\). At valuation \(j<h\), put \(k=\min\{h,j+\ell\}\). The conditional image of \(Sx\) is uniform on \(S_0x+\pi^kR\bmod qR\). We get the same endpoint \(\Theta_h^2\) and the following contribution for each \(j\):
 \[

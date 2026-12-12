@@ -6,7 +6,7 @@ squared scale. The inputs may undergo arbitrary basis changes subject to
 the stated bit bound. Randomness of the planted code is used only in
 the running-time average. Every returned matrix is verified and each
 promised input has finite expected running time.
-[Working paper, sections 3–4](../manuscripts/hidden-code-lattices/shortest-vectors-without-the-coordinates.tex)
+[Working paper, sections 3–4](../manuscripts/code-lattices/main.tex)
 
 ## Unknown scale, hull dimension, and the transported cube
 

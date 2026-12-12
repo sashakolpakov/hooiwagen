@@ -4,7 +4,7 @@ Let \(R=\mathbb Z[X]/(X^n+1)\) for dyadic \(n\), let \(\pi=1-X\), and fix a dyad
 
 **Theorem.** For every \(b,e\), the number of admissible words with \(x=b\bmod\pi^eR\), a witness if present, and the minimum of any sum of independently specified rational item costs can be computed deterministically in polynomial bit time. Signed lists may be asymmetric or empty. The input may give \(e\) in binary. For positive precision \(e\le n\), each surviving position in one class has a fixed initial string of low index bits; at most one further bit across the classes enters a binary linear constraint. For \(e>n\) the position in every active block is fixed by the syndrome.
 
-The counting and optimization statements charge the actual input lists. The result applies to arbitrary prescribed syndromes. It complements the earlier count for a *uniformly drawn* syndrome and uses the standard repeated-root recursion for a sum of local costs. [Uniform-target bound](DYADIC_UNIFORM_SYNDROME_BOUND.md) · [Repeated-root recursion](../../../manuscripts/dyadic-decoding/ramified.tex)
+The counting and optimization statements charge the actual input lists. The result applies to arbitrary prescribed syndromes. It complements the earlier count for a *uniformly drawn* syndrome and uses the standard repeated-root recursion for a sum of local costs. [Uniform-target bound](DYADIC_UNIFORM_SYNDROME_BOUND.md) · [Repeated-root recursion](../../manuscript/src/dyadic-decoding/ramified.tex)
 
 ## Reading position bits
 

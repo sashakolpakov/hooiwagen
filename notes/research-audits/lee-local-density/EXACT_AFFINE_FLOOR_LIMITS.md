@@ -1,6 +1,6 @@
 # Limits on simple exact affine floors in locally dense dyadic cosets
 
-The odd-syndrome constructions supply many points in a translated ball strictly below the homogeneous minimum. The proposed application wants many *closest* points at one known radius, and control of every unintended homogeneous or tag layer. We checked three ways of obtaining an exact floor. The results are obstructions to particular constructions. An arbitrary nonlinear subset of a syndrome fiber is outside the binary-code obstruction. [Odd-syndrome density and finite cosets](../../DENSE_ODD_SYNDROME_COSETS.md) · [Reciprocal Lee construction](../../../manuscripts/dyadic-decoding/reciprocal-lee.tex)
+The odd-syndrome constructions supply many points in a translated ball strictly below the homogeneous minimum. The proposed application wants many *closest* points at one known radius, and control of every unintended homogeneous or tag layer. We checked three ways of obtaining an exact floor. The results are obstructions to particular constructions. An arbitrary nonlinear subset of a syndrome fiber is outside the binary-code obstruction. [Odd-syndrome density and finite cosets](../../DENSE_ODD_SYNDROME_COSETS.md) · [Reciprocal Lee construction](../../manuscript/src/dyadic-decoding/reciprocal-lee.tex)
 
 ## An odd-index lattice admits at most three free binary-linear bits below its minimum
 

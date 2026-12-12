@@ -244,3 +244,11 @@ references/anthropic_lattices/
 *.toc
 /manuscripts/**/*.log
 /manuscripts/**/*.out
+
+# Current manuscript catalogue and build receipt are versioned; scratch builds
+# belong in temporary directories and must not return to publication folders.
+!/code/build/
+!/code/build/manuscripts.json
+!/notes/manuscript/build/
+/notes/manuscript/build/*
+!/notes/manuscript/build/current.json

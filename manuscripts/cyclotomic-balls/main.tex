@@ -1,0 +1,389 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,margin=1in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,microtype,xcolor}
+\definecolor{inkblue}{RGB}{27,65,96}
+\usepackage[colorlinks=true,allcolors=inkblue,pdfauthor={Alexander Kolpakov},pdftitle={Values and lines in short cyclotomic lattice balls}]{hyperref}
+\usepackage{bookmark}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\R}{\mathbb R}
+\newcommand{\C}{\mathbb C}
+\newcommand{\E}{\mathbb E}
+\newcommand{\cE}{\mathcal E}
+\newcommand{\Jfun}{\mathcal J}
+\newcommand{\norm}[1]{\left\lVert #1\right\rVert}
+\DeclareMathOperator{\nd}{nd}
+\DeclareMathOperator{\av}{av}
+\DeclareMathOperator{\GM}{GM}
+\DeclareMathOperator{\Tr}{Tr}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\numberwithin{equation}{section}
+\setlength{\emergencystretch}{1.5em}
+\title{\textbf{Values and lines in short cyclotomic lattice balls}}
+\newcommand{\paperbyline}{Alexander Kolpakov — Advent 2026}
+\author{\paperbyline}
+\date{}
+\begin{document}
+\maketitle
+\begin{abstract}
+For a rank-one lattice over \(\Z[\zeta_{2n}]\), with \(n\) a power of two, we give a quantum algorithm listing every nonzero vector of squared length at most \(1.733615\,(\det G)^{1/n}\). The input consists of the integral Gram matrix \(G\) and the matrix of the cyclotomic action. The running time is \(n^{O(\log n)}\) times a polynomial in the input bit length. One search recovers the Hermitian value of a word, and a second recovers its line over the half-degree field. Their sufficient conditions are complementary near the extremal measure for the ordinary Laguerre trace bound. An explicit stability estimate and an effective finite family of polynomial metrics allow the two searches to cover the entire ball, for every ideal class and every invariant metric.
+\end{abstract}
+
+\section{The short ball}
+
+When a lattice has enough symmetry, it can be easier to locate a shortest vector in stages. Suppose that multiplication by a primitive \(2n\)-th root of unity is given as an isometry of an \(n\)-dimensional lattice. A nonzero vector \(x\) then determines two objects of smaller complexity. Its squared length is the average of the conjugates of a totally positive number \(b\), called its Hermitian value. Its multiples by the half-degree subfield form a rational space of dimension \(n/2\). We give separate algorithms for finding these two objects and prove that at least one succeeds for every word in the following range.
+
+\begin{theorem}\label{thm:main}
+Let \(n\) be a power of two. In a \(\Z\)-basis of a rank-one \(\Z[\zeta_{2n}]\)-module let \(G\) be a positive definite integral Gram matrix, and let \(J\) be the integral isometry giving multiplication by \(\zeta_{2n}\). Write
+\[
+       g=(\det G)^{1/n},\qquad C=\frac{1733615}{1000000}.
+\]
+There is a bounded-error quantum algorithm that lists exactly the nonzero \(x\in\Z^n\) with \(x^{\mathsf T}Gx\le Cg\) in \(n^{O(\log n)}\operatorname{poly}(\beta)\) time, where \(\beta\) is the input bit length. In particular, if the squared minimum is at most \(Cg\), it returns every shortest vector. The construction also has a zero-error expected-time version with the same bound.
+\end{theorem}
+
+The module may be nonprincipal and the invariant metric may be arbitrary. A rank-one lattice in this setting can have squared minimum of order \(ng\). The theorem covers a fixed determinant range. Its immediate predecessor in this project is the ordinary scalar interpolation argument, whose optimized Laguerre parameter gives every fixed constant below \(1.7336105169846\ldots\). A shifted argument gives \(1.7342\) when the rational energy cap belongs to the real ideal of Hermitian values. Theorem~\ref{thm:main} imposes no cap-membership condition. The numerical increase over the ordinary bound is about \(4.48\cdot10^{-6}\). The mechanism is that the line search succeeds near the equality case of the scalar estimate. We use the quantum canonical-filtration algorithm of \cite{galactic}. The Laguerre equilibrium measure and its density are classical \cite{cmoss}. The earlier interpolation bounds are from the working notes \cite{trace,shift}.
+
+\subsection{Ideal coordinates and two tests}
+
+Put \(K=\Q(\zeta_{2n})\), \(R=O_K=\Z[\zeta_{2n}]\), and let the bar denote complex conjugation. In the power basis, the normalized trace metric \(\av(z\bar z)=n^{-1}\Tr_{K/\Q}(z\bar z)\) is the ordinary squared coefficient length. Taking the powers of the given isometry on any nonzero rational vector supplies a field chart with physical lattice a fractional ideal \(I\). Invariance of the rational pairing gives \((ax,y)=(x,\bar a y)\) first for powers of \(\zeta_{2n}\), then for all \(a\in K\). The nondegenerate trace pairing therefore gives, by rational linear algebra, a totally positive \(\alpha\in K^+\) with
+\[
+  q(x)=\av(\alpha x\bar x),\quad b=\alpha x\bar x,\quad
+  V=\alpha I\bar I,\quad g=(NV)^{1/n}.
+\]
+Here \(N\) on ideals means absolute ideal norm. The last equality follows by changing the power-basis covolume by \(NI\) and scaling each embedding metric by \(\sigma\alpha\). For \(A=(x)I^{-1}\) one has \((b)=VA\bar A\). The empirical law \(\mu\) of \(X=\sigma b/g\) over the \(n\) embeddings satisfies
+\begin{equation}
+             \E X\le C,\qquad \E\log X=\tfrac2n\log NA\ge0
+             \quad\text{if }0<q(x)\le Cg.                    \label{eq:moments}
+\end{equation}
+For independent draws \(X,X'\) from a probability law on the positive line define
+\[
+       \cE(\mu)=\E\log|X-X'|,\qquad
+       \Jfun(\mu)=\E\log\max(X,X').
+\]
+An atom makes \(\cE=-\infty\). Every finite list of conjugates is atomic, but the degrees in the theorem are unbounded. A uniform algorithm requires tests that also cover the possible limits of these empirical laws.
+
+Section~\ref{sec:scalar} constructs scalar tests covering a neighborhood of each law of negative energy. Section~\ref{sec:lines} lists half-degree lines when \(\Jfun<\log 2\) with fixed slack. Section~\ref{sec:measure} proves a quantitative alternative under \eqref{eq:moments}. The final section makes the cover effective and completes the lattice search.
+
+\subsection{A filtration bound for polynomial evaluations}
+
+For a Euclidean lattice \(M\) write \(\nd(M)=\operatorname{covol}(M)^{1/\operatorname{rank}_{\Z}M}\). The first nonzero term \(S\) of the canonical lattice filtration is saturated and semistable, with \(\nd(S)\le\nd(M)\). Semistability means that every nonzero sublattice of \(S\) has normalized determinant at least \(\nd(S)\). The filtration is invariant under all lattice isometries. On a marked dyadic module of fixed ring rank, Corollary~9.9 of \cite{galactic}, with Lemma~9.6(c) and Corollary~1.5 there, computes the filtration and a certificate or reports failure. Each call succeeds with probability at least \(1/2\) and costs \(n^{O(\log n)}\operatorname{poly}(\beta)\). Positive rational Grams can be cleared of denominators without changing the filtration.
+
+\begin{lemma}[Evaluation]\label{lem:eval}
+Let \(M\) have a Hermitian coefficient metric over \(K\), averaged over its embeddings. Suppose a \(K\)-linear functional \(e\) sends \(M\) into a fractional ideal \(H\), and its embeddingwise operator norms are at most \(u_\sigma\) with the usual absolute value on the image. If
+\[
+                \nd(M)\,\GM_\sigma u_\sigma <(NH)^{1/n},
+\]
+then \(e\) vanishes on the entire first canonical term of \(M\).
+\end{lemma}
+\begin{proof}
+The scalar rotation preserves \(S\), so \(S\) is an \(R\)-module. If \(e(S)\ne0\), take the quotient by its saturated kernel with the orthogonal quotient metric. The quotient has field rank one and normalized determinant at most \(\nd(S)\) by semistability and multiplicativity of covolumes. On each one-dimensional embedding space the map scales lengths by at most \(u_\sigma\). Thus \(\nd(e(S))\le\nd(M)\GM u_\sigma\). But \(e(S)\) is a nonzero subideal of \(H\), of normalized determinant at least \((NH)^{1/n}\) in coefficient metric.
+\end{proof}
+
+\section{Finding a Hermitian value by interpolation}\label{sec:scalar}
+
+Choose \(d=k+1\) distinct nonnegative rational nodes \(a_1,\ldots,a_d\). Write
+\[
+ P_i(t)=\prod_{j\ne i}(t-a_j),\qquad
+ \Delta=\prod_{i<j}|a_i-a_j|,\qquad
+ f(t)=\log\left(\sum_{i=1}^d P_i(t)^2\right)^{1/2}.
+\]
+The polynomials have no common zero. Thus \(f\) is continuous on \([0,\infty)\), is bounded below and grows as \(k\log t+O(1)\) at infinity. Our scalar test for this tuple is
+\begin{equation}
+                 H_{\mathbf a}(\mu):=-d^{-1}\log\Delta
+                                 +\int f\,d\mu <0 .               \label{eq:scalartest}
+\end{equation}
+
+\begin{lemma}\label{lem:scalaralgorithm}
+For each fixed tuple and fixed slack in \eqref{eq:scalartest}, a single canonical filtration gives a polynomial of degree at most \(k\) whose roots include every eligible scalar \(b\in V\).
+\end{lemma}
+\begin{proof}
+Use the module \(M=\bigoplus_{j=0}^k V^{-j}T^j\). Evaluation at \(b\in V\) lands in \(R\). Choose a positive rational approximation \(s\) to \(g\). At each embedding make the \(d\) polynomials \(P_i(T/s)\) orthonormal, then average the resulting squared norms. Evaluating the \(P_i\) at the nodes gives a diagonal matrix of absolute determinant \(\Delta^2\). The monomial evaluation matrix has absolute determinant \(\Delta\). Thus the coefficient determinant of the \(P_i\) has absolute value \(\Delta\). Including the powers of \(s\) and the ideal norms gives
+\[
+           \nd(M)=(s/g)^{k/2}\Delta^{-1/d},\qquad
+           \log u_\sigma=f(\sigma b/s).
+\]
+At \(s=g\) the logarithm in Lemma~\ref{lem:eval} is precisely \(H_{\mathbf a}(\mu)\). For the rational replacement, \(t f'(t)\) is bounded on \([0,\infty)\): it is a rational function with no pole there and limit \(k\). A bound can be computed by polynomial arithmetic. Consequently a fixed sufficiently small \(|\log(s/g)|\) preserves the slack uniformly in \(b\). Rational root comparisons give such an \(s\) with polynomially many bits. A nonzero polynomial from the first filtration term vanishes at every required \(b\). Factor over the given number field \cite{landau} and retain the totally positive linear roots in \(V\) satisfying the mean bound.
+\end{proof}
+
+\begin{proposition}\label{prop:negative}
+Every law \(\mu\) on \([0,\infty)\) of bounded first moment and negative logarithmic energy has a tuple of distinct nonnegative rational nodes satisfying \eqref{eq:scalartest}. Each tuple works on an open set of laws within a class of uniformly bounded mean.
+\end{proposition}
+\begin{proof}
+Smooth \(\mu\) by adding an independent uniform variable on \([0,\epsilon]\), and denote the new law by \(\nu\). Write \(\cE(\mu,\nu)=\iint\log|x-y|\,d\mu(x)d\nu(y)\). We first claim
+\begin{equation}
+          \limsup_{\epsilon\downarrow0}
+              \bigl(2\cE(\mu,\nu)-\cE(\nu)\bigr)\le\cE(\mu).
+                                                                   \label{eq:smooth}
+\end{equation}
+At a fixed difference \(t=x-x'\), the two smoothed kernels are the averages of \(\log|t-\epsilon U|\) and \(\log|t+\epsilon(U-U')|\) for independent uniforms on \([0,1]\). Each differs from \(\log\max(|t|,\epsilon)\) by a bounded absolute constant. For \(|t|\le2\epsilon\) this follows by scaling and integration of the logarithmic singularity against a bounded density. Outside that interval the arguments are within constant factors of \(|t|\). Twice the first average minus the second converges to \(\log|t|\), including the value \(-\infty\) at zero. For \(0<\epsilon\le1\) an integrable upper bound is a constant plus \(\log(1+x+x')\). Reverse Fatou proves \eqref{eq:smooth}. All smoothed energies are finite because \(\nu\) has density at most \(1/\epsilon\).
+
+Choose \(\epsilon\) for which the expression in parentheses is negative. Draw \(a_1,\ldots,a_d\) independently from \(\nu\). They are almost surely distinct. The expected determinant term in \eqref{eq:scalartest} is \(-(d-1)\cE(\nu)/2\). At \(t\) the largest product \(|P_i(t)|\) omits the nearest node. With \(D_t=\min_j|t-a_j|\),
+\[
+  f(t)\le\tfrac12\log d+\sum_j\log|t-a_j|+(-\log D_t)_+ .
+\]
+The exceptional event \(D_t=0\) has probability zero for fixed \(t\). The probability that \(D_t<r\) is at most \(\min(1,2dr/\epsilon)\), so integration bounds the last expectation by \(1+\log^+(2d/\epsilon)\). It follows that the expected objective is
+\[
+ \le d\bigl(\cE(\mu,\nu)-\tfrac12\cE(\nu)\bigr)
+                     +O_{\epsilon,\mu}(\log(d+1)).
+\]
+It is negative for some finite \(d\). A nearby rational tuple still works. On a small compact neighborhood of distinct nodes, \(f(t)\) is uniformly bounded below, locally continuous in all variables and uniformly \(O(1+\log(1+t))\). These estimates justify the perturbation by dominated convergence. For fixed nodes the same bounds make \(\int f\,d\mu\) continuous under weak convergence with uniformly bounded means: the logarithmic upper tail tends to zero uniformly.
+\end{proof}
+
+\section{Finding a line without its Hermitian value}\label{sec:lines}
+
+Suppose \(n\ge4\). Let \(\tau\zeta=-\zeta\) and \(F=K^\tau=\Q(\zeta^2)\). The relative quotient \(a=x/\tau x\) determines \(xF\). In particular \(z=a\tau z\) defines just that line. Both the odd part of its denominator and its size at the complex embeddings depend on the unknown \(x\). The following test pays for the denominator without guessing an ideal.
+
+For \(A=(x)I^{-1}\) set \(U=I/(\tau I)\), \(D=(\tau A)/(A+\tau A)\), and \(\delta=(ND)^{1/n}\). Ideal quotients here are products with the inverse. By taking valuations,
+\begin{equation}
+    NU=1,\qquad (a)=U\,\frac{\tau D}{D},\qquad D+\tau D=R .
+                                                                  \label{eq:ratioideal}
+\end{equation}
+In particular \(D\) is integral and prime to 2. For a uniform embedding \(\sigma\), put \(Z=\log\sigma(b/\tau b)\), and let \(Z'\) be an independent copy. Its mean is zero. The quantity
+\[
+                P(xF)=\delta^2\exp\bigl(\tfrac14\E|Z-Z'|\bigr)
+\]
+depends only on the line: multiplication of \(x\) by \(f\in F^\times\) scales \(A,\tau A\) by the same ideal and \(b,\tau b\) by the same number. The mean absolute pairwise difference in this formula is often called the Gini mean difference.
+
+\begin{proposition}\label{prop:line}
+For each fixed \(c<2\) the marked input produces a bounded list containing every \(F\)-line with \(P(xF)\le c\). Moreover,
+\begin{equation}
+                         \log P(xF)\le\Jfun(\mu).                 \label{eq:linebridge}
+\end{equation}
+The list is computed using finitely many fixed-rank filtrations in \(n^{O_c(\log n)}\operatorname{poly}(\beta)\) expected time.
+\end{proposition}
+\begin{proof}
+We first construct two possible residues for \(a\). At the unique prime \(\mathfrak p=(\pi)\) above 2, \(\pi=1-\zeta\), one has \(U_{\mathfrak p}=R_{\mathfrak p}\). The automorphism \(\tau\) acts identically modulo \(2R_{\mathfrak p}\) by the power basis and localization. Thus \(a\equiv(\pi/\tau\pi)^v\bmod2R_{\mathfrak p}\), where \(v=v_{\mathfrak p}(x)\). The global unit \(\pi/\tau\pi\) squares to one modulo 2, since \(\pi^2-(\tau\pi)^2=-4\zeta\). Try the two parities of \(v\). Take an odd integer \(b_0>0\) clearing denominators of \(U\). Since \(b_0U+2R=R\), solve \(s\in b_0U\), \(s\equiv b_0(\pi/\tau\pi)^v\bmod 2R\), by integer linear algebra, and put \(r=s/b_0\). At \(\mathfrak p\) we have the chosen residue. At every odd prime, \(2\) is a unit and \eqref{eq:ratioideal} shows \(a,r\in UD^{-1}\). Globally,
+\begin{equation}
+                          a-r\in2UD^{-1}                         \label{eq:affine}
+\end{equation}
+on one public trial.
+
+For \(k\ge1\) put \(d=k+1\) and \(M=\bigoplus_{j=0}^k(2U)^{-j}(T-r)^j\). Equation~\eqref{eq:affine} puts \(M(a)\) in \(D^{-k}\), and constructing \(M\) only requires \(U,r\). Let \(m\in K^+\) be totally positive of geometric mean one. Use positive rational weights \(w_j\) and give \(P=\sum c_jT^j\) squared norm \(\av_\sigma\sum_j|\sigma c_j|^2(\sigma m)^j/w_j\). This is a rational trace metric. Translation by \(r\) has triangular determinant one and \(N((2U)^{-j})=2^{-nj}\). Thus
+\[
+   \nd(M)^2=2^{-k}\Big(\prod_jw_j\Big)^{-1/d},
+   \qquad u_\sigma^2=\sum_jw_j e^{jL_\sigma},\qquad
+   L_\sigma=\log\bigl(|\sigma a|^2/\sigma m\bigr).
+\]
+Lemma~\ref{lem:eval} annihilates \(a\) when
+\begin{equation}
+  2\log\delta-\log2+
+     k^{-1}\left(\E\log\sum_{j=0}^k w_j e^{jL}
+                        -d^{-1}\sum_{j=0}^k\log w_j\right)<0.      \label{eq:lineeval}
+\end{equation}
+Choose \(m=(\tau\alpha)/\alpha\), so that \(L=Z\) at the unknown word.
+
+Let \(Q(u)\) be the increasing quantile function of \(Z\), \(0<u<1\). Ideal weights would have \(t_0=0\), \(t_j=\log w_j=-\sum_{i=1}^j Q(i/d)\). For each \(u\) the index \(j(u)=\lfloor du\rfloor\) maximizes \(t_j+jQ(u)\), since successive lines cross at the ordered quantiles. Ties cause no difficulty, and each index is used on a set of measure \(1/d\). Replacing the logarithm of the sum in \eqref{eq:lineeval} by its largest exponent plus \(\log d\) therefore bounds the normalized bracket by
+\begin{equation}
+ \frac{\log d}{k}+\int_0^1\frac{j(u)}{k}Q(u)\,du
+ \ \le\ \frac{\log d+\E|Z|}{k}+\tfrac14\E|Z-Z'|.                \label{eq:gini}
+\end{equation}
+Indeed \(|j(u)/k-u|\le1/k\). Integrating \(Q(u)-Q(v)\) over \(v<u\) and using \(\int Q=0\) gives \(\int uQ(u)\,du=\E|Z-Z'|/4\).
+
+The weights can be tried without a sample from \(Z\). On a qualifying line, Jensen gives \(\E|Z|\le\E|Z-Z'|\le4\log2\). Hence every interior quantile used above has absolute value at most \(4d\log2\) by Markov's inequality on either tail. Choose fixed \(k\) with \((\log d+4\log2)/k <\tfrac12\log(2/c)\), taking \(1<c<2\) without loss. We have \(|t_j|\le4kd\log2\). A fixed finite grid of positive dyadic rationals covers this range in logarithmic coordinates within \(k\log(2/c)/8\). Such perturbations change the normalized bracket by at most \(\log(2/c)/4\), so some tuple passes \eqref{eq:lineeval}. Factor one nonzero polynomial from each first term and retain roots \(a\ne0\) satisfying \(a\tau a=1\). The kernel is spanned by \(1+a\) over \(F\) when \(a\ne-1\), and by \(\zeta\) otherwise. There are at most \(k\) roots per trial. Saturating each line inside \(I\) gives its full lattice of words.
+
+Finally put \(T_\sigma=\log\sigma b\). Independent uniform \(\sigma,\rho\) give
+\[
+ \E|Z-Z'|\le\E|T_\sigma-T_\rho|+\E|T_{\sigma\tau}-T_{\rho\tau}|
+            =2\E|T_\sigma-T_\rho|.
+\]
+Since \(ND\le NA\) and \((NA)^{2/n}=\exp(\E T_\sigma)/g\), the identity \(\max(s,t)=(s+t+|s-t|)/2\) proves \eqref{eq:linebridge}. No independence of the two partners of one embedding is required.
+\end{proof}
+
+\begin{corollary}[Completing a prescribed value]\label{cor:complete}
+Let \(h\in K^+\) be totally positive. Set \(X_0=|N_{K/\Q}h|^{1/2}/NI\). If \(X_0^{2/n}\le c<2\) at a fixed \(c\), the same filtration procedure lists every \(x\in I\) satisfying \(x\bar x=h\) in expected \(n^{O_c(\log n)}\operatorname{poly}(\beta)\) quantum time.
+\end{corollary}
+\begin{proof}
+At any solution \(NA=X_0\). Now take \(m=h/(\tau h)\) and \(w_j=1\), which gives \(L=0\) at every embedding. The sufficient inequality becomes \(d(\delta^2/2)^k<1\); fixed \(k\) suffices since \(\delta^2\le X_0^{2/n}\). Retain only roots with \(a\bar a=m\). On a resulting line \(wF\) take \(I'=w^{-1}I\cap F\) and \(h'=h/(w\bar w)\), checking \(h'\in F^+\). For a solution \(x=wf\), the new cofactor \(A'=(f)(I')^{-1}\) satisfies \((A')^{-1}=A^{-1}\cap F\), so \(A'R\) divides \(A\). Consequently \((N_FA')^{2/[F:\Q]}\le(NA)^{2/n}\). Enforce the same computable normalized cap on the putative cofactor at every child, including branches without solutions. Continue to degree two, where the Gaussian ideal is principal and an ordinary Gaussian norm equation finishes. Its required integer norm is at most \(c\). The search has constant branching and logarithmic depth. Apply the bit-length argument of Section~\ref{sec:algorithm} with metric \(\av(z\bar z/h)\) and cap one.
+\end{proof}
+
+\section{The two tests cover every feasible distribution}\label{sec:measure}
+
+\begin{theorem}\label{thm:law}
+If a probability law \(\mu\) on \([0,\infty)\) has \(\int x\,d\mu\le C=1.733615\) and \(\mathcal L(\mu):=\int\log x\,d\mu\ge0\), then
+\[
+           \cE(\mu)<-10^{-8}\quad\text{or}\quad
+           \Jfun(\mu)<\log2-1/2500 .
+\]
+\end{theorem}
+
+The extremal law for the ordinary trace bound has energy zero, but its maximum-log statistic is strictly below \(\log 2\). We quantify how much this statistic can move when the mean cap increases. Finite mean controls all positive logarithmic tails, and the log constraint bounds the absolute logarithmic moment. We may assume \(\cE(\mu)>-\infty\) throughout the proof.
+
+\subsection{A weighted equilibrium estimate}
+
+Let
+\[
+ c(v)=\sqrt e\,(1+v)^{(1-v)/2}v^{v^2/(2(1+v))},\qquad
+ u=\arg\max_{v>0}c(v),\quad c_*=c(u).
+\]
+For \(\ell(v)=\log c(v)\) one has \(\ell''(v)=\log v/(1+v)^3\); the first derivative starts at \(1/2\), is negative at 1 and tends to zero from below. Thus the maximizer is unique. Set \(y=1/(1+u)\), \(s=\sqrt y\), \(\lambda=(1+u)/c_*\), and \(a=c_*(1-s)^2,\ b_+=c_*(1+s)^2\). Let \(\rho\) be the probability measure with density
+\[
+          \frac{\lambda}{2\pi x}\sqrt{(b_+-x)(x-a)}
+                       \quad (a<x<b_+).
+\]
+This is the Laguerre equilibrium density, or the law of \(c_*\) times a mean-one Marchenko--Pastur variable of aspect \(y\) \cite[Section 5.2]{cmoss}. It describes a deterministic extremal problem. The lattice input has no randomness assumption.
+
+Write \(U(x)=\int\log|x-t|\,d\rho(t)\), and let \(\Psi(x)=2U(x)-\lambda x+u\log x\). The Cauchy transform is
+\begin{equation}
+       \int\frac{d\rho(t)}{z-t}
+          =\frac{\lambda z-u-\lambda\sqrt{(z-a)(z-b_+)}}{2z},       \label{eq:cauchy}
+\end{equation}
+with the square root asymptotic to \(z\) at infinity. Its jump gives the displayed density, the apparent pole at zero is removable, and its expansion begins with \(z^{-1}+c_*z^{-2}\). This verifies normalization and mean. The real boundary value of \eqref{eq:cauchy} gives \(2U'(x)=\lambda-u/x\) in the support interior. Hence \(\Psi\) is constant there, say \(q_0\), and is continuous at the endpoints. Off the support its derivative is \(-\lambda\sqrt{(x-a)(x-b_+)}/x\) with the same branch. This is positive below \(a\) and negative above \(b_+\). Therefore
+\[
+             Q(x)=q_0-\Psi(x)\ge0,\qquad Q=0\quad\text{on }[a,b_+] .
+\]
+
+For the exact normalization of this estimate put \(x_\theta=c_*(1+y-2s\cos\theta)\) on \(0\le\theta\le\pi\). The measure becomes \(2\sin^2\theta\,d\theta/(\pi(1+y-2s\cos\theta))\). The Poisson kernel series gives its cosine moments
+\[
+ m_1=s/2,\qquad m_j=-(1-y)s^{j-2}/2\quad(j\ge2).
+\]
+Indeed its angular density is \((1-\cos2\theta)/[\pi(1-2s\cos\theta+s^2)]\). Expanding the logarithm of \(|x_\theta-x_\phi|\) by the Fourier series of \(\log|2\sin(t/2)|\) yields
+\[
+ U(x_\theta)=\log(c_*s)-2\sum_{j\ge1}m_j\cos(j\theta)/j,\quad
+ \log x_\theta=\log c_*-2\sum_{j\ge1}s^j\cos(j\theta)/j .
+\]
+Abel regularization justifies the kernel expansion at a logarithmic singularity. The angular density is bounded, and the integrated series converges absolutely. Integrating once more gives
+\begin{align*}
+  \mathcal L(\rho)&=\log c_*-1-u\log(1-y),\\
+  \cE(\rho)&=\log(c_*s)-y/2+(u^2/2)\bigl(\log(1-y)+y\bigr).
+\end{align*}
+Substitution of \(c(u)\) shows \(\cE(\rho)+u\mathcal L(\rho)=0\). In fact \(\mathcal L(\rho)=-(1+u)\ell'(u)=0\), so each term vanishes.
+
+For \(\sigma=\mu-\rho\) put \(D=-\cE(\sigma)\), using the signed logarithmic energy. The cross-energy is finite since \(\rho\) has bounded, compactly supported density. Expanding \(D\), then integrating \(Q\), now gives the identity
+\begin{equation}
+    D+\cE(\mu)+\int Q\,d\mu
+        =\lambda\left(\int x\,d\mu-c_*\right)-u\mathcal L(\mu).
+                                                                   \label{eq:variational}
+\end{equation}
+For \(x>b_+\), equation~\eqref{eq:cauchy} also gives \(Q'(x)=\lambda\sqrt{(x-a)(x-b_+)}/x\). The numerical bounds below give \(b_+<6.2,\ \lambda>0.75\). Thus at \(x\ge9\), \(Q'(x)\ge\lambda(x-b_+)/x>2/x\), and
+\begin{equation}
+                          2\log^+(x/9)\le Q(x).                   \label{eq:guard}
+\end{equation}
+
+\subsection{Controlling the larger of two embeddings}
+
+Set \(K_0(x,z)=\log\max(x,z)\). This is the logarithmic interaction of the two radii after independent uniform rotations in the complex plane. For signed measures of total mass zero and finite absolute logarithmic moment, define \(\langle\omega,\eta\rangle_0=-\iint K_0\,d\omega\,d\eta\). It is a positive semidefinite form. In log-radius coordinates, the linear terms of \(\max(v,w)=(v+w+|v-w|)/2\) cancel. The remaining form is \(\int F_\omega(t)F_\eta(t)\,dt\), where the two functions are the cumulative signed masses in log-radius coordinates. This follows by integrating the indicator that \(t\) lies between \(v\) and \(w\).
+
+Moreover \(D_0=\langle\sigma,\sigma\rangle_0\le D\). Indeed for \(v=\log x,w=\log z\),
+\[
+           K_0(x,z)-\log|x-z|
+              =\sum_{j\ge1} e^{-j|v-w|}/j .
+\]
+Each summand is positive semidefinite on signed measures, because the Fourier transform of \(e^{-j|v|}\) is \(2j/(j^2+\xi^2)\). The series is integrable against \((\mu+\rho)^{\otimes2}\) by the finite energies and absolute log moments. Integration against \(\sigma^{\otimes2}\) proves the claim, including \(D\ge0\).
+
+Take \(R_0=9>b_+\) and \(\eta=\rho-\delta_{R_0}\), where \(\delta_{R_0}\) is a point mass at that radius. Its squared norm is \(\log R_0-\Jfun(\rho)\). Expansion of \(\Jfun(\mu)\) at \(\rho\), followed by Cauchy--Schwarz, gives
+\begin{align*}
+ \Jfun(\mu)
+ &=\Jfun(\rho)-2\langle\sigma,\eta\rangle_0-D_0
+                        +2\int\log^+(x/R_0)\,d\mu(x)\\
+ &\le \Jfun(\rho)+2\sqrt{D(\log 9-\Jfun(\rho))}+\int Q\,d\mu .
+\end{align*}
+Here the positive tail is controlled by \eqref{eq:guard}. If \(\cE(\mu)\ge-10^{-8}\), equation~\eqref{eq:variational} gives \(D+\int Q\,d\mu\le S=\lambda(C-c_*)+10^{-8}\). Therefore
+\begin{equation}
+     \Jfun(\mu)\le \Jfun(\rho)+2\sqrt{S(\log9-\Jfun(\rho))}+S .   \label{eq:stable}
+\end{equation}
+
+\subsection{A reproducible enclosure}
+
+The following bounds suffice for \eqref{eq:stable}. The accompanying program \texttt{certificate.py} verifies them by outward-rounded ball arithmetic using Arb \cite{arb}.
+\[
+\begin{array}{c@{\qquad}c}
+1.73361051698<c_*<1.73361051699&
+ 0.75<\lambda<0.76\\
+1/50<a<b_+<6.2&
+ 0.6879719657<\Jfun(\rho)<0.6880398527 .
+\end{array}
+\]
+The derivative of \(\ell\) has opposite signs at \(0.31448086940763459\) and \(0.31448086940763460\). The program evaluates \(c(u)\) on that entire interval. To enclose \(\Jfun(\rho)\), divide \([0,\pi]\) into \(2^{19}\) equal cells. On each one enclose \(\log x_\theta\) and its mass \(p_i\) using the angular density above, evaluated with
+\(1+y-2s\cos\theta=(1-s)^2+4s\sin^2(\theta/2)\).
+The probability that the larger of two draws lies in cell \(i\) is \(p_i(p_i+2\sum_{j<i}p_j)\) since \(x_\theta\) is increasing. Summation of the interval products encloses the full double integral, including both draws in the same cell. The program uses 100-bit precision. In \eqref{eq:stable} it even suffices to use \(0.6879<\Jfun(\rho)<0.6881\), putting the larger endpoint in the leading term and the smaller under the square root. The verified upper endpoint is below \(\log2-1/2500\). This proves Theorem~\ref{thm:law}.
+
+\section{A uniform algorithm for the full ball}\label{sec:algorithm}
+
+\subsection{Computing a finite family of tests}
+
+Let \(\mathcal K_C\) be the laws on \([0,\infty)\) satisfying \eqref{eq:moments}. This set is compact in the weak topology. Bounded mean gives tightness and passes to weak limits by lower semicontinuity. The log moment is upper semicontinuous on this class: truncate the logarithm from below at the origin and use the mean to control its positive tail uniformly. In particular the constraint \(\mathcal L\ge0\) passes to limits and rules out an atom at zero. The same argument on product measures shows that \(\Jfun\) is upper semicontinuous. Each scalar objective \(H_{\mathbf a}\) in \eqref{eq:scalartest} is continuous there.
+
+By Theorem~\ref{thm:law} and Proposition~\ref{prop:negative}, the open sets
+\[
+  \bigl\{\Jfun<\log2-1/5000\bigr\},\qquad
+  \bigl\{ H_{\mathbf a}<0\bigr\}
+       \quad (\mathbf a\text{ a tuple of distinct nonnegative rationals})
+\]
+cover \(\mathcal K_C\). Compactness gives a finite subcover. It can be chosen with common positive slack. To see this, for the chosen finite tuple family the minimum of the scalar objectives and \(\Jfun-\log2+1/5000\) is upper semicontinuous and negative everywhere on the compact set. Its maximum is therefore strictly negative.
+
+\begin{proposition}\label{prop:effective}
+One can find such a family and certified positive margins by a finite computation independent of \(n\) and the input Gram matrix.
+\end{proposition}
+\begin{proof}
+Enumerate finite rational tuple families and dyadic margins \(\gamma>0\). For each proposal seek a certificate that no law in \(\mathcal K_C\) satisfies all the failure inequalities
+\begin{equation}
+       \Jfun(\mu)\ge\log2-1/5000-\gamma,\qquad
+               H_{\mathbf a}(\mu)\ge-\gamma
+                         \quad\text{for every proposed tuple}.     \label{eq:fail}
+\end{equation}
+The finite cover just obtained excludes all such laws for some family and some positive \(\gamma\).
+
+For a certificate, clip a variable with law \(\mu\) to \([\eta,R_1]\), where \(0<\eta<1<R_1\), then round to a rational grid of mesh at most \(h\) in that interval. The new mean is at most \(C+\eta+h\). Lower clipping only increases the log and max-log integrals. Upper clipping decreases the log integral by at most \(C/(eR_1)\), from \(\log^+(x/R_1)\le x/(eR_1)\). Twice this bound works for the max-log integral. Rounding on the interval changes either by at most \(h/\eta\). Thus every original counterexample induces an atomic law satisfying outward rational relaxations of the mean, log and max-log inequalities.
+
+The scalar tests have effective errors in both directions. For a fixed tuple \(f\) is smooth on \([0,\infty)\) with computable bounds on \(|f'|\) on compact intervals, since the polynomial \(\sum P_i^2\) has no common-root zero there. Lower clipping changes \(f\) by \(O_{\mathbf a}(\eta)\), and interior rounding can be made arbitrarily precise. For \(t\ge1\), effective constants give \(|f(t)|\le A+k\log(1+t)\). The mean bound controls both the removed tail integral and its replacement by \(f(R_1)\), by \(O_{\mathbf a,C}((1+\log(1+R_1))/R_1)\). Let \(\eta\downarrow0,\ R_1\uparrow\infty\), and choose \(h\) small enough that all rounding errors tend to zero. This is an effective sequence for any fixed finite tuple family.
+
+On a finite grid, masses form a real simplex. The mean, log and scalar objectives are linear in the masses and the max-log objective is quadratic. Approximate their computable coefficients outwards by rationals, including all clipping and rounding errors just given. Real quantifier elimination decides whether this relaxed simplex contains a counterexample. If it is empty, the proposed cover is sound. If there were relaxed counterexamples at arbitrarily fine precisions for a family with strict slack in \eqref{eq:fail}, the atomic laws themselves would have a weakly convergent subsequence of limiting mean at most \(C\). Upper semicontinuity preserves the lower bounds on the two log statistics, and continuity preserves the lower bounds on the scalar objectives. The limit would satisfy \eqref{eq:fail}, a contradiction. Taking \(\gamma\) smaller than the subcover slack and dovetailing the searches therefore terminates. The resulting fixed degrees and search cost may be very large. Their computability makes the algorithm uniform.
+\end{proof}
+
+\subsection{Restriction, verification and running time}
+
+Given \(G,J\), take the integer cap \(B=\lfloor Cg\rfloor\) by exact integer root comparisons. A smaller rational cap also works. At each node recompute the field chart, \(I,\alpha,V,g\) for the restriction of the original metric. Run every scalar test in the computed family and the line algorithm at a fixed rational \(c<2\) exceeding \(\exp(\log2-1/5000)\). The latter choice covers the line alternative in \eqref{eq:fail}. For a scalar linear root \(b\), check \(b\in V\cap K^+\), strict total positivity and \(\av b\le B\). Apply Corollary~\ref{cor:complete} to \(h=b/\alpha\). Indeed the cofactor scale there equals \(\GM(b)/g\le B/g\le C<2\). All completions of the scalar are recovered. For a line root with span \(wF\), take \(I'=w^{-1}I\cap F\) and use the restricted Hermitian weight \(\alpha'=(\alpha w\bar w+\tau(\alpha w\bar w))/2\). The squared energy of each child word is its original energy.
+
+The squared determinant scale of every such child satisfies \(g_{\rm child}\ge g_{\rm parent}\). To see this, the rank-one parent's first canonical term is invariant under multiplication by the primitive root, whose rational action is irreducible. The term therefore spans the parent, and saturation gives the entire parent. Semistability then applies to every integer sublattice. Thus \(B/g_{\rm child}\le C\) at the same physical cap. At degree two the field is Gaussian and every invariant metric is a scalar multiple of the coefficient metric in a principal chart. Euclidean ideal reduction and a disk search give the full cap there, with normalized squared radius \(B/g_{\rm child}\le C\). Degree one is immediate. By induction and Proposition~\ref{prop:effective}, each word under the cap is obtained by scalar completion or on a recursively searched line. Filter all outputs by exact original membership and energy and remove duplicates.
+
+It remains to bound bit lengths at successive levels. Discard any saturated child with \(g_{\rm child}>B\), which contains no nonzero word through \(B\) by semistability. In a scaled integral original Gram the retained integer rank-\(m\) child has Gram determinant at most \(B^m\). For an LLL-reduced basis each integral prefix Gram determinant is at least one. Writing \(s_i\) for the squared Gram--Schmidt lengths, the LLL inequalities give \(s_{i+j}\ge2^{-j}s_i\). Thus the full determinant is at least \(2^{-m^2}s_i^{m-i+1}\). Size reduction bounds the actual basis lengths in terms of these \(s_i\), and the inverse original Gram bounds their coordinates in the original input basis. Recompute the restricted chart and its action from this reduced, saturated lattice. All retained data therefore have bit length polynomial in the original input, with a fixed exponent independent of the depth. In a prescribed-norm subtree use the fixed metric \(\av(z\bar z/h)\) at its root and cap one, clearing denominators once; valid children inherit this metric. At a node obtained by \(a\bar a=h/\tau h\) the restricted reciprocal weight gives exactly \(1/h'\). Hence that subtree admits the same refresh from its own originating node. There is at most one transfer from the original tree to a prescribed-norm subtree along a path.
+
+The number of polynomial metrics, their ring ranks and degrees, and the branching at any vertex are absolute constants. Each edge halves the field degree, so the entire tree, including prescribed-norm subtrees, has polynomially many vertices. Construct each module by rational field arithmetic and ideal-basis operations (integer normal forms). At fixed degree of interpolation the required powers, basis changes and positive rational Grams have polynomial bit length. A returned filtration and its polynomial have length bounded by the source call's step bound, and number-field factorization costs a polynomial in that written size. The basis refresh prevents these costs from compounding down a path. Repeating each filtration call until it returns a certificate gives zero output error and expected \(n^{O(\log n)}\operatorname{poly}(\beta)\) total time. Alternatively allow \(O(\log(2n))\) independent attempts per vertex, with the constant chosen for the fixed polynomial node bound. Return failure if all attempts at some vertex fail. A union bound proves the bounded-error statement of Theorem~\ref{thm:main}.
+
+\subsection{What happens at cap two}
+
+In \(I=R\) with the coefficient metric, the words \(1+\zeta^j\) for odd \(1\le j<n\) all have squared length two. Their values \(2+\zeta^j+\zeta^{-j}\) are pairwise distinct, since the corresponding cosines are strictly decreasing. Their relative ratios \((1+\zeta^j)/(1-\zeta^j)\) are also distinct, so the words occupy pairwise distinct half-degree lines. Covering these words by their literal values and lines requires at least \(n/2\) entries in total. This locates a limit of the bounded-list first stage used here. The example itself has an elementary coefficient decoder.
+
+
+\appendix
+\section{The ordinary Laguerre cutoff}\label{sec:laguerre}
+
+The comparison constant \(c_*\) has a direct interpretation in the scalar search. Fix a rational positive cap \(B\), choose integers \(k\ge1,\ h\ge0\), and write \(d=k+1,\ s=k+h\). On the module \(\bigoplus_{j=0}^k V^{-j}T^j\) use the embedding metric in which the scaled associated Laguerre polynomials
+\[
+             \sqrt{j!/(j+h)!}\,L_j^{(h)}(sT/B),\qquad 0\le j\le k,
+\]
+are orthonormal. The Gram is rational since the square normalizations are rational. The leading coefficient of \(L_j^{(h)}(t)\) is \((-1)^j/j!\). Hence the squared normalized determinant is
+\[
+      \left(\frac{B}{s g}\right)^k
+                     \left(\prod_{j=0}^k j!(j+h)!\right)^{1/d}.
+\]
+For \(t\ge0\), the bound
+\[
+ e^{-t/2}t^{h/2}\sqrt{j!/(j+h)!}\,|L_j^{(h)}(t)|\le1
+\]
+follows from Cauchy--Schwarz. Indeed the monomials \(z^j/\sqrt{j!}\) are orthonormal in standard complex Gaussian measure. The map \(f(z)\mapsto e^{-|v|^2/2+\bar v z}f(z-v)\) is unitary there on the holomorphic subspace. Expanding its coefficient between monomials of degrees \(j\) and \(j+h\) gives the displayed expression in modulus with \(t=|v|^2\). At a positive scalar of mean at most \(B\), the argument \(t=s\,\sigma b/B\) has mean at most \(s\) and geometric mean at least \(sg/B\). The square of the left side of the evaluation criterion with image \(R\) is therefore at most
+\[
+       d e^s\left(\frac{B}{sg}\right)^{k+h}
+                      \left(\prod_{j=0}^k j!(j+h)!\right)^{1/d}.
+\]
+Let \(h/k\to v>0\) with \(B/g=c\). By Stirling's formula, the logarithm of this expression divided by \(k\) tends to
+\[
+  (1+v)\log\frac{c}{1+v}
+   +\int_0^1\!\big[t\log t+(t+v)\log(t+v)\big]\,dt
+         =(1+v)\log\frac{c}{c(v)} .
+\]
+Thus every fixed \(c<\max_v c(v)=c_*\) gives a scalar-only test of fixed degree. The comparison in the introduction concerns this unshifted one-parameter estimate. The new proof covers its equality case by the line test and quantifies the range beyond it.
+
+\begin{thebibliography}{9}
+\bibitem{galactic} Anthropic. \emph{Galactic quasi-polynomial quantum algorithms for integral and module lattices}, 2026. Corollaries 1.5 and 9.9, Lemma 9.6(c). \href{https://github.com/anthropics/formal-math/blob/487d55985d80f85f6b749248c513ec43eae38336/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf}{Pinned paper}.
+\bibitem{cmoss} F.~D. Cunden, F. Mezzadri, N. O'Connell and N. Simm. Moments of random matrices and hypergeometric orthogonal polynomials. \emph{Commun. Math. Phys.} 369 (2019), 1091--1145. Section 5.2. \href{https://doi.org/10.1007/s00220-019-03323-9}{DOI}.
+\bibitem{landau} S. Landau. Factoring polynomials over algebraic number fields. \emph{SIAM J. Comput.} 14 (1985), 184--195. \href{https://doi.org/10.1137/0214015}{DOI}.
+\bibitem{arb} F. Johansson. Arb: efficient arbitrary-precision midpoint-radius interval arithmetic. \emph{IEEE Trans. Comput.} 66 (2017), 1281--1292. \href{https://doi.org/10.1109/TC.2017.2690633}{DOI}.
+\bibitem{trace} \emph{Exact rank-one SVP at a fixed determinant ratio} and \emph{A small improvement by optimizing the existing trace parameter}. Project working notes, 2026.
+\bibitem{shift} \emph{A rational shift in the Hermitian value ideal}. Project working note, 2026.
+\end{thebibliography}
+\end{document}

@@ -8,4 +8,6 @@ The unconditional results include ordinary integral unit/summand recovery, exact
 
 The remaining notes include proofs, audits, experiments, counterexamples and abandoned approaches. Their presence is not a claim that every proposed algorithm is complete. Useful entry points are the [repository result index](REPOSITORY_RESULT_INDEX.md), [research overview](RESEARCH_OVERVIEW.md), [published scope](PUBLIC_RESULT_SCOPE.md), and [manuscript guide](manuscript/GUIDE.md).
 
+[Manuscript editing and builds](manuscript/README.md) owns the shared TeX sources and document build records. The clean [publication folders](../manuscripts/README.md) contain only standalone downloads.
+
 The [branch integration record](INTEGRATION_2026_12_12.md) identifies newly preserved peer notes and their review status. The [path manifest](REPOSITORY_LAYOUT.json) maps the previous mixed layout to this one. Immutable commit URLs and cited source hashes retain their historical meaning. Frozen source snapshots used by saved evidence live in [frozen-source](frozen-source/); they are not new working versions.

@@ -49,7 +49,7 @@ $$
        \le \tfrac32\exp(\pi t^2(NE)^{2/n})
        =\exp(O(M_{\rm tot}^2 L^2))=\exp(O(n/L^4))
 $$
-possible words. [Regev and Stephens-Davidowitz, *A reverse Minkowski theorem*](https://annals.math.princeton.edu/2024/199-1/p01) · [Ideal stability and the volume inequality](../manuscripts/dyadic-decoding/uniform-graph.tex)
+possible words. [Regev and Stephens-Davidowitz, *A reverse Minkowski theorem*](https://annals.math.princeton.edu/2024/199-1/p01) · [Ideal stability and the volume inequality](manuscript/src/dyadic-decoding/uniform-graph.tex)
 
 If a full mask is bad, select one prohibited word by a fixed ordering, before erasure. The number of its forced bits that are erased is binomial with at least $k_0$ trials. With probability at least $1-\exp(-\theta k_0/8)$ it has at least $\theta k_0/2$ erased forced bits. In the opposite order, condition just on the partial mask. For each typical-envelope word forcing that many erased bits, the remaining independent fair choices place it in the actual ideal with probability at most $2^{-\theta k_0/2}$; incompatible words have probability zero. A union bound over the above word list therefore gives
 $$

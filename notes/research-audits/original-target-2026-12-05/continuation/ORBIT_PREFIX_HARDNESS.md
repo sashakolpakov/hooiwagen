@@ -41,7 +41,7 @@ This is one bit query at rank `2r+1`. Alternatively two queries, at ranks `r+1` 
 
 ## A parsimonious hard family with an easy minimum
 
-Use the odd-binary family in the repository's [two-string CVP proof](../../../../manuscripts/power-gadget/two-strings.tex):
+Use the odd-binary family in the repository's [two-string CVP proof](../../../manuscript/src/power-gadget/two-strings.tex):
 
 \[
  L=\{(x,y)\in R^2:x(2)=C y(2)\bmod(2^n+1)\}.

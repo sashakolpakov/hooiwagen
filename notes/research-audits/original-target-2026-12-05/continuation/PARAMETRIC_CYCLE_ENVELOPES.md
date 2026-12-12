@@ -30,7 +30,7 @@ Conditioning the two tracks on the residue $r$ of $x$ gives $D(r)+D(-hr)$, with 
 $$
  D(r)=\frac{\operatorname{center}_Q(r)^2+\operatorname{center}_Q(tr)^2}{Q}.
 $$
-Indeed $(v_0+t v_1,t v_0-v_1)$ has residues $(r,tr)$ modulo $Q$, and any two independent lifts of these residues give integral $v_0,v_1$ by the inverse linear transformation. Centering minimizes their squared sum. In all degrees, the scalar gadget theorem is already affordable at each fixed residue when $Q=t^n+1$. In its equality-layer count, $(t+1)\sqrt{\sum_{j<n}t^{2j}}/Q\le\sqrt3$, so the six-carry method takes $O(n(1+\sqrt n))$ arithmetic operations. Separately pricing the two tracks still leaves the shared-residue minimization. [Scalar theorem and per-layer bound](../../../../manuscripts/power-gadget/scalar.tex) · [Joint digit-pair decoder with an acquired short slope relation](../../../../manuscripts/dyadic-decoding/digit-pair-decoder.tex)
+Indeed $(v_0+t v_1,t v_0-v_1)$ has residues $(r,tr)$ modulo $Q$, and any two independent lifts of these residues give integral $v_0,v_1$ by the inverse linear transformation. Centering minimizes their squared sum. In all degrees, the scalar gadget theorem is already affordable at each fixed residue when $Q=t^n+1$. In its equality-layer count, $(t+1)\sqrt{\sum_{j<n}t^{2j}}/Q\le\sqrt3$, so the six-carry method takes $O(n(1+\sqrt n))$ arithmetic operations. Separately pricing the two tracks still leaves the shared-residue minimization. [Scalar theorem and per-layer bound](../../../manuscript/src/power-gadget/scalar.tex) · [Joint digit-pair decoder with an acquired short slope relation](../../../manuscript/src/dyadic-decoding/digit-pair-decoder.tex)
 
 ## Consequence for an ordinary real parameter
 

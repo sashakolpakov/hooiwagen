@@ -44,7 +44,7 @@ Put \(r_0=P\sqrt S/(2\sqrt B)\) and \(T=\max(2,4B/(DP))\). The comparison \(r_0\
 \]
 Choose \(k\) ordinary coordinate positions on which projection of the plane is injective, by rational elimination. Enumerate the integers of absolute value at most \(\lfloor\sqrt{SB}/D\rfloor\) at those positions. Each tuple determines at most one possible \(u\). Recover it exactly and check integrality, the norm bound and attainability via \(f(w)=Du\) on \(L\).
 
-For an attainable value, normal form gives one physical lift \(w_0\). All other lifts are \(w_0+vJ\), and their \(z\)-coordinates comprise \(g(w_0)/S+J\). The unary dyadic ideal decoder finds the closest point of that translate to zero in polynomial bit time. Equation (1) returns the cheapest full lift. At \(u=0\) use the shortest nonzero element of \(vJ\), of grade \(S\,2^{\lceil2l/n\rceil}\). Keep the least eligible word through the cap. [Unary ramified CVP and SVP](../../../manuscripts/dyadic-decoding/ramified.tex)
+For an attainable value, normal form gives one physical lift \(w_0\). All other lifts are \(w_0+vJ\), and their \(z\)-coordinates comprise \(g(w_0)/S+J\). The unary dyadic ideal decoder finds the closest point of that translate to zero in polynomial bit time. Equation (1) returns the cheapest full lift. At \(u=0\) use the shortest nonzero element of \(vJ\), of grade \(S\,2^{\lceil2l/n\rceil}\). Keep the least eligible word through the cap. [Unary ramified CVP and SVP](../../manuscript/src/dyadic-decoding/ramified.tex)
 
 ## Acquiring small affine hulls from the original joint lattice
 

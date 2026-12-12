@@ -27,7 +27,7 @@ Here \(L_j\) denotes the ordinary Laguerre polynomial. In the Laurent monomial o
 \[
  C=\frac{2^k t^{k^2}}{k!\prod_{j=1}^{k-1}(j!)^2}.
 \]
-Indeed the two new leading rows at level \(j\) are proportional to \((1,1)\) and \((1,-1)\), with leading multipliers \((-t)^j/j!\) and \((-t)^{j-1}/(j-1)!\). The symmetric ideal and scale exponents sum to zero. With determinant in length units one gets \(\operatorname{nd}(M)^2=C^{-2/(2k+1)}\). [Laurent determinant precedent](../../../../manuscripts/dyadic-decoding/hidden-window.tex)
+Indeed the two new leading rows at level \(j\) are proportional to \((1,1)\) and \((1,-1)\), with leading multipliers \((-t)^j/j!\) and \((-t)^{j-1}/(j-1)!\). The symmetric ideal and scale exponents sum to zero. With determinant in length units one gets \(\operatorname{nd}(M)^2=C^{-2/(2k+1)}\). [Laurent determinant precedent](../../../manuscript/src/dyadic-decoding/hidden-window.tex)
 
 Let \(U\) denote the local evaluation norm. Since \(|L_j(x)|\le e^{x/2}\) on \(x\ge0\) and \(1+(z-z^{-1})^2=1+4Y+Y^2\le(1+2Y)^2\), the geometric mean obeys
 \[

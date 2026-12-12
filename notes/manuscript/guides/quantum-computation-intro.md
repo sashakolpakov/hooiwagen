@@ -8,13 +8,13 @@ The expanded examples track amplitudes, success probabilities, confidence repeti
 
 The opening distinguishes a candidate vector, its numerical squared length, the bit strings encoding its index and value, and the amplitudes on those records before introducing the first state equation. Later examples state their tie rules and padding conventions explicitly, and distinguish measuring an energy from reading out its minimizing index.
 
-- [Read the PDF](quantum-computation.pdf)
-- [Read the standalone LaTeX source](quantum-computation.tex)
+- [Read the PDF](../../../manuscripts/quantum-readout/main.pdf)
+- [Read the standalone LaTeX source](../../../manuscripts/quantum-readout/main.tex)
 
-From this directory, build with a current TeX Live installation and latexmk.
+From the repository root, build with a current TeX Live installation and latexmk.
 
 ```sh
-latexmk -pdf -interaction=nonstopmode -halt-on-error quantum-computation.tex
+python3 code/build_manuscripts.py --title quantum-readout --build
 ```
 
 The references are embedded in the source and link directly to the papers or authors' teaching materials. No external figures or bibliography files are needed.

@@ -14,7 +14,7 @@ Put \(z=(y-x)/S\). The exact fiber and energy are
 \]
 The diagonal word \((M,M)\) gives \(\|z\|^2\le4(M/S)^2\) at the minimum. For \(h=\lfloor4(M/S)^2\rfloor\), enumerate sums of at most \(h\) signed units, deduplicate, and check squared energy. An integral \(z\) has \(\|z\|_1\le\|z\|^2\). This charges even infeasible words within \((2n+1)^{O(h+1)}\).
 
-For any given \(z\), HNF solves the congruence or certifies it inconsistent. Its solutions are \(x_0+I\), with \(I=(MR:K)\). Total ramification gives \(I=(1-X)^aR,\ 0\le a\le tn\); its ordinary index is \(2^a\). The unary ideal decoder can price one best lift in polynomial time, including the nonzero restriction for \(z=0\). [Dyadic ideal decoder](../../../manuscripts/dyadic-decoding/ramified.tex)
+For any given \(z\), HNF solves the congruence or certifies it inconsistent. Its solutions are \(x_0+I\), with \(I=(MR:K)\). Total ramification gives \(I=(1-X)^aR,\ 0\le a\le tn\); its ordinary index is \(2^a\). The unary ideal decoder can price one best lift in polynomial time, including the nonzero restriction for \(z=0\). [Dyadic ideal decoder](../../manuscript/src/dyadic-decoding/ramified.tex)
 
 For **all ties**, put \(j=\lfloor a/n\rfloor\), so \(2^{j+1}R\subseteq I\subseteq2^jR\). Since \(M\in I\), use the sharper diagonal cutoff \(B=2\min(M,2^{j+1})^2\le8\cdot4^j\). Round \(-Sz/2\) coefficientwise to a nearest point \(c\) of the larger grid \(x_0+2^jR\). If the fiber has a lift through \(B\), both it and \(c\) lie within \(2\cdot2^j\) of the center. Every such lift is \(c+2^j w\) with \(\|w\|^2\le16\). Enumerate this polynomial-sized list, check congruence, exclude the zero pair, and recompute each cost. This charges empty branches as well.
 

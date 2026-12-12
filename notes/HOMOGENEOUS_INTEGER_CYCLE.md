@@ -13,7 +13,7 @@ Take a power of two \(n\ge2\) and an integer \(t\ge2\). For a string \(u\in\math
 
 ## Proof
 
-The power-digit graph already uses geometric progressions, and the associated decoder parametrizes a binomial evaluation kernel by signed carries. The single-place construction packs the rows into one evaluation. Here the native ideal itself is principal binomial, and elimination of the tracks leaves one scalar integer per site with an identical nonquadratic local cost. [Power-digit graph](../manuscripts/dyadic-decoding/digit-graph.tex) · [Earlier carry parametrization](../manuscripts/dyadic-decoding/digit-pair-decoder.tex) · [Single evaluation proof](SINGLE_SPLIT_SYNDROME_REDUCTION.md) · [Local prices and inverses](NATIVE_PRIME_PERIODIC_COST.md)
+The power-digit graph already uses geometric progressions, and the associated decoder parametrizes a binomial evaluation kernel by signed carries. The single-place construction packs the rows into one evaluation. Here the native ideal itself is principal binomial, and elimination of the tracks leaves one scalar integer per site with an identical nonquadratic local cost. [Power-digit graph](manuscript/src/dyadic-decoding/digit-graph.tex) · [Earlier carry parametrization](manuscript/src/dyadic-decoding/digit-pair-decoder.tex) · [Single evaluation proof](SINGLE_SPLIT_SYNDROME_REDUCTION.md) · [Local prices and inverses](NATIVE_PRIME_PERIODIC_COST.md)
 
 In the single-evaluation proof the source is a coefficient module \(L=\{x\in R^r:Ux\in R^r\}\), with \(R=\mathbb Z[\zeta_{2n}]\) and \(dU\) integral. From \(d,n,r\) and the source cutoff that proof computes a scale \(a_*\), a target cutoff \(T\) and a bound \(V\) on the coefficient length of its packed integral residual. All are chosen before the evaluation modulus.
 
@@ -61,7 +61,7 @@ A nonzero word with \(x+h y=0\) costs at least \(M=4k^2+1\). At a unit cycle sta
 \]
 The complete ordinary shortest shell of \(\Gamma\) consists of the \(2n\) signed shifts of \((1-X,k)\). Consecutive shifts have inner product \(-1\) when \(n\ge4\). Both \(k\) and the squared minimum can grow exponentially in \(n\), while producing a shortest vector takes polynomial bit time.
 
-The earlier two-stream decoder uses the smallest \(|a|+|b|\) for a primitive pair with \(b\equiv h t^j a\bmod Q\), trying all \(0\le j<n\) and allowing signs. That parameter lies between \(k\) and \(2k+1\) on this family. If \(|a|+|b|<k\), then \(|h t^j a-b|\le2k(k-1)t^{n-1}+k<Q\); literal equality \(b=h t^j a\) gives \(|b|\ge2k\) for \(a\ne0\), while \(a=0\) cannot give a primitive pair. The choice \((1,2k)\) at \(j=0\) gives the upper bound. Thus the state bound covers instances beyond that particular height guarantee. [Earlier slope parameter](../manuscripts/dyadic-decoding/digit-pair-decoder.tex)
+The earlier two-stream decoder uses the smallest \(|a|+|b|\) for a primitive pair with \(b\equiv h t^j a\bmod Q\), trying all \(0\le j<n\) and allowing signs. That parameter lies between \(k\) and \(2k+1\) on this family. If \(|a|+|b|<k\), then \(|h t^j a-b|\le2k(k-1)t^{n-1}+k<Q\); literal equality \(b=h t^j a\) gives \(|b|\ge2k\) for \(a\ne0\), while \(a=0\) cannot give a primitive pair. The choice \((1,2k)\) at \(j=0\) gives the upper bound. Thus the state bound covers instances beyond that particular height guarantee. [Earlier slope parameter](manuscript/src/dyadic-decoding/digit-pair-decoder.tex)
 
 ## Exact finite checks
 

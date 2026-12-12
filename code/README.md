@@ -19,8 +19,8 @@ The wrapper only dispatches a program when explicitly invoked. No mathematical r
 
 Current document tools:
 
-- [Main paper packager](manuscript/package.py): typesetting and source bundles, without mathematical replays.
-- [Additional manuscript builder](build_manuscripts.py): isolated LaTeX builds of a named driver.
+- [Manuscript builder](build_manuscripts.py): isolated builds of all ten standalone publication editions, selected with `--title` or built together.
+- [Four-paper compatibility command](manuscript/package.py): builds the gadget/ideal editions through the same builder, without regenerating historical archives.
 - [Repository link checker](check_repository.py): static checks of current entry-point links and migration preservation.
 
 Proof and audit prose is under [notes](../notes/README.md); TeX/PDF outputs are under [manuscripts](../manuscripts/README.md).

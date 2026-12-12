@@ -1,0 +1,85 @@
+{
+  "format": 1,
+  "editorial_root": "notes/manuscript/src",
+  "layout_manifest": "notes/manuscript/PUBLICATION_LAYOUT.json",
+  "metadata": "notes/manuscript/build/current.json",
+  "baseline_root": "references/manuscript-editions/2026-12-12-layout",
+  "repository_url": "https://github.com/sashakolpakov/hooiwagen/blob/main/",
+  "titles": [
+    {
+      "id": "reference",
+      "title": "Integral metrics, tensor tags, and exact lattice readout",
+      "engine": "xelatex",
+      "generator": {
+        "script": "code/build/build_advent.py",
+        "source": "notes/advent-2026-working",
+        "tex": "integral-metrics-and-exact-lattice-readout.tex"
+      },
+      "old_driver": "advent-2026-working/integral-metrics-and-exact-lattice-readout.tex",
+      "baseline_pdf": "advent-2026-working/integral-metrics-and-exact-lattice-readout.pdf"
+    },
+    {
+      "id": "small-carries",
+      "title": "Small Carries, Large Moduli",
+      "engine": "pdflatex",
+      "source": "exact-decoding.tex",
+      "baseline_pdf": "exact-decoding.pdf"
+    },
+    {
+      "id": "decoding-theory",
+      "title": "Reference Theory for Exact Lattice Decoding",
+      "engine": "pdflatex",
+      "source": "dyadic-decoding/dyadic-companion.tex",
+      "baseline_pdf": "dyadic-decoding/dyadic-companion.pdf"
+    },
+    {
+      "id": "power-gadgets",
+      "title": "Power Gadgets",
+      "engine": "pdflatex",
+      "source": "power-gadget/power-gadget.tex",
+      "baseline_pdf": "power-gadget/power-gadget.pdf"
+    },
+    {
+      "id": "dyadic-ideals",
+      "title": "Dyadic Cyclotomic Ideals",
+      "engine": "pdflatex",
+      "source": "dyadic-decoding/dyadic-decoding.tex",
+      "baseline_pdf": "dyadic-decoding/dyadic-decoding.pdf"
+    },
+    {
+      "id": "code-lattices",
+      "title": "Code Lattices Without Coordinates",
+      "engine": "pdflatex",
+      "source": "hidden-code-lattices/shortest-vectors-without-the-coordinates.tex",
+      "baseline_pdf": "hidden-code-lattices/shortest-vectors-without-the-coordinates.pdf"
+    },
+    {
+      "id": "quantum-readout",
+      "title": "What Can You Read from a Quantum Computation?",
+      "engine": "pdflatex",
+      "source": "quantum-computation-intro/quantum-computation.tex",
+      "baseline_pdf": "quantum-computation-intro/quantum-computation.pdf"
+    },
+    {
+      "id": "random-principal-ideals",
+      "title": "Inside a Random Principal Ideal",
+      "engine": "pdflatex",
+      "source": "random-principal-ideals/paper.tex",
+      "baseline_pdf": "random-principal-ideals/inside-a-random-principal-ideal.pdf"
+    },
+    {
+      "id": "cyclotomic-balls",
+      "title": "Values and Lines in Short Cyclotomic Lattice Balls",
+      "engine": "pdflatex",
+      "source": "hybrid-trace-line/paper.tex",
+      "baseline_pdf": "hybrid-trace-line/hybrid-trace-line.pdf"
+    },
+    {
+      "id": "cyclotomic-filters",
+      "title": "Reading a Cyclotomic Filter from Its Ideal",
+      "engine": "pdflatex",
+      "source": "hidden-trinomial-tower/reading-cyclotomic-filters.tex",
+      "baseline_pdf": "hidden-trinomial-tower/reading-cyclotomic-filters.pdf"
+    }
+  ]
+}

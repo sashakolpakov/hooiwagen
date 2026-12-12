@@ -2,17 +2,19 @@
 
 import hashlib
 import json
-import os
 from pathlib import Path
 import re
 import subprocess
 import tempfile
+from urllib.parse import quote
 
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[2]
 SOURCE = ROOT / "notes/UNKNOWN_HEIGHT_TRINOMIAL_TOWER.md"
-OUTPUT = ROOT / "manuscripts/hidden-trinomial-tower"
+# Editorial regeneration stays outside the reader-facing publication tree.
+# Publish the standalone edition with code/build_manuscripts.py afterwards.
+OUTPUT = ROOT / "notes/manuscript/src/hidden-trinomial-tower"
 STEM = "reading-cyclotomic-filters"
 BYLINE = "Alexander Kolpakov — Advent 2026"
 
@@ -38,8 +40,9 @@ def main():
         absolute = SOURCE.parent / path
         if not absolute.exists():
             raise RuntimeError(f"Broken local source link: {target}")
-        relative = Path(os.path.relpath(absolute, OUTPUT)).as_posix()
-        return f"]({relative}{separator}{anchor})"
+        relative = absolute.resolve().relative_to(ROOT).as_posix()
+        portable = "https://github.com/sashakolpakov/hooiwagen/blob/main/" + quote(relative)
+        return f"]({portable}{separator}{anchor})"
 
     body = re.sub(r"\]\(([^)\s]+)\)", relocate_link, body)
     with tempfile.TemporaryDirectory(prefix="cyclotomic-filter-reading-") as tmp:

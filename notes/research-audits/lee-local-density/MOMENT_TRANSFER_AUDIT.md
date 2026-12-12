@@ -46,7 +46,7 @@ Logarithmically many tracks give another exact scope check. Put \(r=\lceil\log_2
 \[
  L_2=\{y\in R^r:\ \sum_{i=0}^{r-1}2^i y_i\in qR\}.
 \]
-Both inclusions follow directly by placing source coefficients at zero and the powers of two, then expanding arbitrary R coefficients in the native basis. This is proper. Its coefficient metric is a direct sum of the repository's already solved [parity-check power gadgets](../../../manuscripts/power-gadget/power-gadget.tex); it is an escape from collapse, not a hardness construction. The rank dependence cannot be suppressed when discussing polylogarithmic module rank.
+Both inclusions follow directly by placing source coefficients at zero and the powers of two, then expanding arbitrary R coefficients in the native basis. This is proper. Its coefficient metric is a direct sum of the repository's already solved [parity-check power gadgets](../../../manuscripts/power-gadgets/main.tex); it is an escape from collapse, not a hardness construction. The rank dependence cannot be suppressed when discussing polylogarithmic module rank.
 
 ## Matrix progressions: poles and the endpoints
 

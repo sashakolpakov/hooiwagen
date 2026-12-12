@@ -122,7 +122,7 @@ is integral selfdual. We retain r in the general case below.
 
 This is the direct weighted-line test in
 [BOUNDED_PROFILE_DESCENT](../../BOUNDED_PROFILE_DESCENT.md)
-and [block descent](../../../manuscripts/dyadic-decoding/block-descent.tex).
+and [block descent](../../manuscript/src/dyadic-decoding/block-descent.tex).
 The same root-phase/Hilbert-90 and dyadic-valuation argument is already
 used in [phase-quotient descent](PHASE_QUOTIENT_SMALL_SUBFIELD_SUPPLIER.md).
 This is a specialization of those acquisition procedures, not a new

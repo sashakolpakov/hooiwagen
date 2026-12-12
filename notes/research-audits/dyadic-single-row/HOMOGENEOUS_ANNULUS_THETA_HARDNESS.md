@@ -17,7 +17,7 @@ Use Independent Set on an induced triangular-grid graph. Its grid representation
  \|T'\|_\infty\le18,\qquad 2G^{\mathsf T}T'=1027s+d,\qquad
  \|d\|_\infty\le1/(4096n^2).
 \]
-These rational operations have polynomial bit cost. [Bringmann, Cabello and Emmerich, Lemma 3.1](https://doi.org/10.4230/LIPIcs.SoCG.2017.22) · [Trinomial CVP proof](../../../manuscripts/dyadic-decoding/three-shifts.tex)
+These rational operations have polynomial bit cost. [Bringmann, Cabello and Emmerich, Lemma 3.1](https://doi.org/10.4230/LIPIcs.SoCG.2017.22) · [Trinomial CVP proof](../../manuscript/src/dyadic-decoding/three-shifts.tex)
 
 On YES take an independent subset \(U\subseteq S\) of size exactly \(k\); its cost is \(\|G\mathbf1_U-T'\|^2=\|T'\|^2-k-\langle d,\mathbf1_U\rangle\). On NO every \(x\in R\) has cost at least \(\|T'\|^2-k+7/8\). Indeed a closest \(x\) is the indicator of an independent subset by the coordinate and edge-deletion tests in the cited proof. On indicators the rounding error is below \(1/8\). Our finer rounding preserves both tests. For EVERY \(x\) with \(\|Gx-T'\|^2\le\|T'\|^2+3\), the least singular value gives \(\|x\|_1\le\sqrt n(\sqrt{324n+3}+18\sqrt n)/30\le2n\). Expanding the square and using the integrality of \(\|Gx\|^2-1027\langle s,x\rangle\) shows that all these costs satisfy
 \[

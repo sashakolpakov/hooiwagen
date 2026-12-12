@@ -50,7 +50,7 @@ This is exactly the existing hidden-subfield isometry test, applied to
 D with weight one, rather than to the original weighted ideal I. See
 [BOUNDED_PROFILE_DESCENT](../../BOUNDED_PROFILE_DESCENT.md)
 and the constructive proof in
-[block-descent.tex](../../../manuscripts/dyadic-decoding/block-descent.tex).
+[block-descent.tex](../../manuscript/src/dyadic-decoding/block-descent.tex).
 No class group or ideal factorization is computed by this recognition.
 
 The parameter is independent of the unary chart. If I'=aI, then

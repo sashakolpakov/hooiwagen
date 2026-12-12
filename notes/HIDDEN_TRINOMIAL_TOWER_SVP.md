@@ -1,6 +1,6 @@
 # Deterministic exact SVP on a hidden tower of trinomial metrics
 
-The more general coefficient theorem also recovers both unknown multipliers of each trinomial from the same marked input, and handles $A\ge3|B|$ including the mixed boundary ties. [Arbitrary-height proof](UNKNOWN_HEIGHT_TRINOMIAL_TOWER.md) · [Local reading copy](../manuscripts/hidden-trinomial-tower/reading-cyclotomic-filters.pdf)
+The more general coefficient theorem also recovers both unknown multipliers of each trinomial from the same marked input, and handles $A\ge3|B|$ including the mixed boundary ties. [Arbitrary-height proof](UNKNOWN_HEIGHT_TRINOMIAL_TOWER.md) · [Local reading copy](../manuscripts/cyclotomic-filters/main.pdf)
 
 Write $K_m=\mathbb Q(\xi_m)$, $R_m=\mathbb Z[\xi_m]$, where $m$ is a power of two, $\xi_m$ has order $2m$, and $\xi_m^2=\xi_{m/2}$. The input is a positive rational Gram matrix and the action of $\xi_n$ on a rank-one $R_n$-lattice. Choosing the scalar orbit of a nonzero input basis vector and using the trace pairing gives a fractional ideal $I\subset K_n$ and a totally positive $\alpha\in K_n^+$ with squared length $q(x)=\operatorname{Tr}_{K_n/\mathbb Q}(\alpha x\bar x)/n$. These computations are rational linear algebra.
 

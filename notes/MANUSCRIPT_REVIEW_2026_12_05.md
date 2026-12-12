@@ -6,7 +6,7 @@ The work supports a **strong specialist paper in lattice algorithms and computat
 
 The manuscripts changed during this review. Detailed inspection first covered the 23-page submission and 77-page reference, then the new 26-page submission and its matching standalone source. At final inventory the live submission had become **27 pages** and the reference **86 pages**. The later versions add a stronger trinomial proof and hidden-metric results. Those later additions are not all independently checked in this assessment. The novelty and proof-detail conclusions below refer to the preserved **26/77-page snapshots** unless expressly stated otherwise.
 
-The [reviewed submission](../manuscripts/review-2026-12-05/exact-decoding-26pp.pdf), [reviewed reference](../manuscripts/review-2026-12-05/reference-77pp.pdf), [matching standalone source](../manuscripts/review-2026-12-05/exact-decoding-26pp-source.zip), [hashes](../manuscripts/review-2026-12-05/snapshot.json), and [build/dependency audit](manuscript/review-2026-12-05/package-audit.md) are preserved. No manuscript text was edited by this review.
+The [reviewed submission](../references/manuscript-editions/2026-12-12-layout/review-2026-12-05/exact-decoding-26pp.pdf), [reviewed reference](../references/manuscript-editions/2026-12-12-layout/review-2026-12-05/reference-77pp.pdf), [matching standalone source](../references/manuscript-editions/2026-12-12-layout/review-2026-12-05/exact-decoding-26pp-source.zip), [hashes](../references/manuscript-editions/2026-12-12-layout/review-2026-12-05/snapshot.json), and [build/dependency audit](manuscript/review-2026-12-05/package-audit.md) are preserved. No manuscript text was edited by this review.
 
 ## Length, completeness and level of detail
 

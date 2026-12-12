@@ -1,6 +1,6 @@
 # Exact shortest vectors in a hidden random principal ideal
 
-[Eight-page working paper](../manuscripts/random-principal-ideals/inside-a-random-principal-ideal.pdf) · [LaTeX source and replays](../manuscripts/random-principal-ideals/inside-a-random-principal-ideal-source.zip)
+[Eight-page working paper](../manuscripts/random-principal-ideals/main.pdf) · [LaTeX source and replays](../references/manuscript-editions/2026-12-12-layout/random-principal-ideals/inside-a-random-principal-ideal-source.zip)
 
 Let R=Z[X]/(Xⁿ+1), with n a power of two. Draw a polynomial f with independent uniform sign coefficients, or with independent uniform coefficients in {−1,0,1}. Give the principal ideal fR its ordinary Euclidean coefficient norm. The ideal can be presented by an arbitrary basis. More generally the input can consist solely of its Gram matrix, up to an unknown common rational scale, and the matrix of multiplication by X in that basis.
 

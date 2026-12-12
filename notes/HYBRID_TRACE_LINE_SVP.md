@@ -1,6 +1,6 @@
 # Computing the whole short ball by searching for values and lines
 
-[Proof manuscript](../manuscripts/hybrid-trace-line/hybrid-trace-line.pdf) · [Source and certificate](../manuscripts/hybrid-trace-line/hybrid-trace-line-source.zip)
+[Proof manuscript](../manuscripts/cyclotomic-balls/main.pdf) · [Source and certificate](../references/manuscript-editions/2026-12-12-layout/hybrid-trace-line/hybrid-trace-line-source.zip)
 
 **Theorem.** Let \(n\) be a power of two. Let \(G\) be any positive integral Gram matrix of a rank-one lattice over \(R=\mathbb Z[\zeta_{2n}]\), supplied together with the matrix for multiplication by \(\zeta_{2n}\). Put \(g=(\det G)^{1/n}\) and fix the rational number
 \[

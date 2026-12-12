@@ -6,7 +6,7 @@ Let \(R=\mathbb Z[X]/(X^n+1)\), with \(n\) dyadic, and let \(L\subset R^r\) be a
 \[
        g\,2^{O(rd+r)}W^2\operatorname{poly}(\beta),\qquad g=n/d .
 \]
-Here \(\beta\) includes the basis and target. Index and width can both be computed before enumeration of the quotient elements. Taking the cheapest bound over dyadic \(d\) gives the requested time whenever \(rd+\log(2W)=O_r(\log^2 n)\). The construction incorporates every simultaneous subfield-linear change of tracks followed by separate ramified congruences in that chart. It also works when the local coefficient module has no free basis over the subfield ring. [Earlier fixed-row block transfer](../../RAMIFIED_BLOCK_TRANSFER.md) · [Finite quotient on a parity tree](ODD_INDEX_AFTER_GAUSSIAN_CONTENT.md) · [Unary parity recursion](../../../manuscripts/dyadic-decoding/ramified.tex)
+Here \(\beta\) includes the basis and target. Index and width can both be computed before enumeration of the quotient elements. Taking the cheapest bound over dyadic \(d\) gives the requested time whenever \(rd+\log(2W)=O_r(\log^2 n)\). The construction incorporates every simultaneous subfield-linear change of tracks followed by separate ramified congruences in that chart. It also works when the local coefficient module has no free basis over the subfield ring. [Earlier fixed-row block transfer](../../RAMIFIED_BLOCK_TRANSFER.md) · [Finite quotient on a parity tree](ODD_INDEX_AFTER_GAUSSIAN_CONTENT.md) · [Unary parity recursion](../../manuscript/src/dyadic-decoding/ramified.tex)
 
 ## Constructing the simultaneous tests
 

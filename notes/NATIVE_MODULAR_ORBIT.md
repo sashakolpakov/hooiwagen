@@ -38,7 +38,7 @@ There is a scalar consequence. Divide every $F$ by $\Theta_R$ to remove the weig
 
 ## Exponentially many channels below a linear cutoff
 
-Write $\mu(P)=\min_{0\ne x\in P}\|x\|^2$. Assume $64\mid n$, $p>80$, and $\mu(P)>n/32$. The truncated series $F_a$, retaining squared norms through $n/10$, span a space of dimension at least $\binom{n}{n/64}>2^{.11n}$ for all sufficiently large $n$. The minimum hypothesis holds for every prime above all but an exponentially small fraction of the split rational primes in $[2^{n/4},2^{1+n/4})$. [Native minimum bound](../manuscripts/dyadic-decoding/projection-enumeration.tex)
+Write $\mu(P)=\min_{0\ne x\in P}\|x\|^2$. Assume $64\mid n$, $p>80$, and $\mu(P)>n/32$. The truncated series $F_a$, retaining squared norms through $n/10$, span a space of dimension at least $\binom{n}{n/64}>2^{.11n}$ for all sufficiently large $n$. The minimum hypothesis holds for every prime above all but an exponentially small fraction of the split rational primes in $[2^{n/4},2^{1+n/4})$. [Native minimum bound](manuscript/src/dyadic-decoding/projection-enumeration.tex)
 
 For uniform $t\in\mathbb F_p^\times$, let $y$ be the coordinatewise centered representative of $tk/p+\mathbb Z^n$. Each coordinate has mean square $(p+1)/(12p)$, so some $t$ gives $\|y\|^2\le n(p+1)/(12p)$. For each $n/64$-subset $A$, change $y_j$ to $y_j-\operatorname{sgn}(y_j)$ on $A$, obtaining $y+z_A$. The increase per coordinate is at most one. Every resulting dual word has squared norm at most $n(p+1)/(12p)+n/64<n/10$. Its phase is
 \[

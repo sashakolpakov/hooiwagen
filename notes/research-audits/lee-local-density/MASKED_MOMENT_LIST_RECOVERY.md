@@ -8,7 +8,7 @@ Each block has a supplied list of signed positions. Both signs may be offered at
 \]
 The lists and syndrome may depend on the input graph. The algorithm reports all ties and empty fibers. A strict integer gap of one suffices.
 
-The two ingredients are the [odd-moment and reciprocal Lee formulas](../../../manuscripts/dyadic-decoding/reciprocal-lee.tex) and Wu's rational list interpolation. We specialize them to paired signed locators, incorporating the known weight at infinity to reach the integer threshold. [Berlekamp's negacyclic codes](https://repository.lib.ncsu.edu/bitstreams/985bf59c-bb87-477f-95f4-1cb9a8e787c9/download) · [Beelen, Høholdt, Nielsen and Wu, §III](https://arxiv.org/pdf/1211.0122#page=4)
+The two ingredients are the [odd-moment and reciprocal Lee formulas](../../manuscript/src/dyadic-decoding/reciprocal-lee.tex) and Wu's rational list interpolation. We specialize them to paired signed locators, incorporating the known weight at infinity to reach the integer threshold. [Berlekamp's negacyclic codes](https://repository.lib.ncsu.edu/bitstreams/985bf59c-bb87-477f-95f4-1cb9a8e787c9/download) · [Beelen, Høholdt, Nielsen and Wu, §III](https://arxiv.org/pdf/1211.0122#page=4)
 
 ## The rational function fixed by the moments
 

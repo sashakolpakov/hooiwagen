@@ -85,7 +85,7 @@ input representation.
 
 This is a small-ball/output-size corollary of the existing
 [ramified decoder](../../RAMIFIED_BLOCK_TRANSFER.md) and its
-[unary theorem](../../../manuscripts/dyadic-decoding/ramified.tex), not a new CVP
+[unary theorem](../../manuscript/src/dyadic-decoding/ramified.tex), not a new CVP
 algorithm. It rules out exponentially rich protected fibers even when the
 witness family is nonlinear and the center is chosen adaptively. Arbitrary
 coupled modules or a metric not preserved by these similarities are outside

@@ -6,7 +6,7 @@ Liu, Feng and Pan already proved exact Euclidean SIVP NP-complete on free rank-t
 
 ## The two successive minima
 
-Fix \(M\ge9\), let \(n=L^2\) for dyadic \(L\ge4\), and take \(g=M+X+X^{L+1}\). Write \(G\) for its coefficient multiplication matrix, \(D=M^2+2\), and \(Q=8n(M+2)\). Exact CVP on \(gR\) is NP-hard on targets \(T\in Q^{-1}R\) with \(\|T\|_\infty\le (D+1)/(2(M-2))+1\). Its shortest shell consists of the \(2n\) signed rotations of \(g\). The bound \(\|G\|_{\rm op}\le M+2\) and the lower bound \(\|Gv\|\ge(M-2)\|v\|\) follow by the triangle inequality. [Trinomial CVP theorem and proof](../../../manuscripts/dyadic-decoding/three-shifts.tex)
+Fix \(M\ge9\), let \(n=L^2\) for dyadic \(L\ge4\), and take \(g=M+X+X^{L+1}\). Write \(G\) for its coefficient multiplication matrix, \(D=M^2+2\), and \(Q=8n(M+2)\). Exact CVP on \(gR\) is NP-hard on targets \(T\in Q^{-1}R\) with \(\|T\|_\infty\le (D+1)/(2(M-2))+1\). Its shortest shell consists of the \(2n\) signed rotations of \(g\). The bound \(\|G\|_{\rm op}\le M+2\) and the lower bound \(\|Gv\|\ge(M-2)\|v\|\) follow by the triangle inequality. [Trinomial CVP theorem and proof](../../manuscript/src/dyadic-decoding/three-shifts.tex)
 
 Choose the integer \(C=(M+3)L\), independent of \(T\). In particular \(C^2>\max\{\|T\|^2,n(M+2)^2\}\). The coefficient vectors
 \[

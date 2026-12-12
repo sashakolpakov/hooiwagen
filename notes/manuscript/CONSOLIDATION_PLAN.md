@@ -2,7 +2,7 @@
 
 **Alexander Kolpakov — Advent 2026**
 
-**Status: proposal, not implemented.** The [current ten-title catalogue](../../manuscripts/README.md) remains in place. No manuscript is moved or retired by this plan.
+**Status: editorial consolidation proposed; publication-folder cleanup implemented.** The [current ten-title catalogue](../../manuscripts/README.md) now has one folder per title, each containing only a README, standalone TeX and PDF. Shared editorial sources, build records and historical packages are outside `manuscripts/`. The six-title proof merger below has not retired or replaced any current title.
 
 **Target: six current manuscripts, six standalone TeX files, six PDFs.** Use one volume for the repository's published theory and five papers for readers who need a particular problem, algorithm, or introduction. Each paper has its own folder. The source inventory below is for [the pre-consolidation edition](https://github.com/sashakolpakov/hooiwagen/tree/d4bea13bd56885030e5fe228c89a1f583159cade/manuscripts).
 

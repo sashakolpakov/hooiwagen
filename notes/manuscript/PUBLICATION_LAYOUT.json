@@ -1,0 +1,682 @@
+{
+  "baseline_commit": "b9d7bccf8a926e622e92b3caaf7275ec6196ed63",
+  "description": "Publication downloads separated from editable sources, historical packages and build metadata. Original paths remain recoverable from the baseline commit and this map.",
+  "previous_manifest": "notes/REPOSITORY_LAYOUT.json",
+  "files": [
+    {
+      "old": "manuscripts/README.md",
+      "new": "references/manuscript-editions/2026-12-12-layout/README.md",
+      "sha256": "9ba970f95b118fe219c419859e8d8743b8380179fb88f22f1a9d55b1021bb109",
+      "bytes": 2045
+    },
+    {
+      "old": "manuscripts/advent-2026-working/README.md",
+      "new": "references/manuscript-editions/2026-12-12-layout/advent-2026-working/README.md",
+      "sha256": "20b00e203718565d41738e26dd09d98a8a2e4908c9c0b7aecff882c3f84d9453",
+      "bytes": 1355
+    },
+    {
+      "old": "manuscripts/advent-2026-working/build-receipt.json",
+      "new": "references/manuscript-editions/2026-12-12-layout/advent-2026-working/build-receipt.json",
+      "sha256": "9c4a3beeba34696ccf3a7dd4ab08c118403cffc3d39105d390ad90c53179077c",
+      "bytes": 891
+    },
+    {
+      "old": "manuscripts/advent-2026-working/integral-metrics-and-exact-lattice-readout.pdf",
+      "new": "references/manuscript-editions/2026-12-12-layout/advent-2026-working/integral-metrics-and-exact-lattice-readout.pdf",
+      "sha256": "749cde52d86885e04dc9ed3aa2285b537c1d448f75b372cc1917a58e186cbb4f",
+      "bytes": 2109241
+    },
+    {
+      "old": "manuscripts/advent-2026-working/integral-metrics-and-exact-lattice-readout.tex",
+      "new": "references/manuscript-editions/2026-12-12-layout/advent-2026-working/integral-metrics-and-exact-lattice-readout.tex",
+      "sha256": "4f34b125f5b17c86892e9ab8f9709a19e1b9dce81bb9dc318eb7ac7f5ce9841c",
+      "bytes": 1695862
+    },
+    {
+      "old": "manuscripts/advent-2026-working/source-manifest.json",
+      "new": "references/manuscript-editions/2026-12-12-layout/advent-2026-working/source-manifest.json",
+      "sha256": "2fc9dbd6603548d510befcffe386333f221d5dad04cfa92efce6a840627e847f",
+      "bytes": 5925
+    },
+    {
+      "old": "manuscripts/dyadic-decoding/README.md",
+      "new": "notes/manuscript/guides/dyadic-decoding.md",
+      "sha256": "ca6efbf64012134eb8d555055da08d924f9a56f1187595d1d785a1b452ada576",
+      "bytes": 11368
+    },
+    {
+      "old": "manuscripts/dyadic-decoding/basis-trellis.tex",
+      "new": "notes/manuscript/src/dyadic-decoding/basis-trellis.tex",
+      "sha256": "fd7154b2cdc3b10158b8127ba2fff64c85136d28d351bd1a6428012d6648622b",
+      "bytes": 10195
+    },
+    {
+      "old": "manuscripts/dyadic-decoding/binomial-charts.tex",
+      "new": "notes/manuscript/src/dyadic-decoding/binomial-charts.tex",
+      "sha256": "b86be153799d5cc7ecac7bf6248e8269ab270d4ab09dae76f4e0f7b169a3415b",
+      "bytes": 4720
+    },
+    {
+      "old": "manuscripts/dyadic-decoding/block-descent.tex",
+      "new": "notes/manuscript/src/dyadic-decoding/block-descent.tex",
+      "sha256": "77403f8310144aec655a477c5adb6f19bf943a2d205da58655e1f99b41f997b0",
+      "bytes": 9543
+    },
+    {
+      "old": "manuscripts/dyadic-decoding/block-profile.tex",
+      "new": "notes/manuscript/src/dyadic-decoding/block-profile.tex",
+      "sha256": "149cc8e3a672d6bb7cf9e0f9fb2c48ae9256c3a0cc03b2890037bbf1ecba1b5b",
+      "bytes": 12420
+    },
+    {
+      "old": "manuscripts/dyadic-decoding/certificate.tex",
+      "new": "notes/manuscript/src/dyadic-decoding/certificate.tex",
+      "sha256": "54182e7469fe61f5913d476450fc8d2c869cd6599aee51aafce01a1c3e703cc8",
+      "bytes": 4516
+    },
+    {
+      "old": "manuscripts/dyadic-decoding/coordinates.tex",
+      "new": "notes/manuscript/src/dyadic-decoding/coordinates.tex",
+      "sha256": "75cc3585294a7cc18dd0a630b7185ccd54200e17f62448496c9705cf713c0964",
+      "bytes": 4620
+    },
+    {
+      "old": "manuscripts/dyadic-decoding/core-references.tex",
+      "new": "notes/manuscript/src/dyadic-decoding/core-references.tex",
+      "sha256": "11ea4c77ec93edc57295f2756cc3e5b330b8cb905bc36881e2362b6e38fff3d5",
+      "bytes": 2450
+    },
+    {
+      "old": "manuscripts/dyadic-decoding/decoder.tex",
+      "new": "notes/manuscript/src/dyadic-decoding/decoder.tex",
+      "sha256": "06006712cc13903044ec5ddb34facd97072ef10b55c202cb8a9cf305a5d1c27d",
+      "bytes": 14628
+    },
+    {
+      "old": "manuscripts/dyadic-decoding/degree32.tex",
+      "new": "notes/manuscript/src/dyadic-decoding/degree32.tex",
+      "sha256": "1b71f954f2e57540e90f6bf39ece7861cf3db13c9a5e5951a126444f22ea1260",
+      "bytes": 5169
+    },
+    {
+      "old": "manuscripts/dyadic-decoding/descent.tex",
+      "new": "notes/manuscript/src/dyadic-decoding/descent.tex",
+      "sha256": "2110cc19f1bb657341b2b78b26c50fb8daebddfbae2944449e7b20155a92c004",
+      "bytes": 4504
+    },
+    {
+      "old": "manuscripts/dyadic-decoding/digit-filtration.tex",
+      "new": "notes/manuscript/src/dyadic-decoding/digit-filtration.tex",
+      "sha256": "74fc536bc9bf70af6ebddcca6baa0e5c18def1c7d3cbb682ed46b16cce4711c0",
+      "bytes": 5568
+    },
+    {
+      "old": "manuscripts/dyadic-decoding/digit-graph.tex",
+      "new": "notes/manuscript/src/dyadic-decoding/digit-graph.tex",
+      "sha256": "457690becf0dbd7386a4797c157491224e55391c1d14d3f6b83adb4c474b5caa",
+      "bytes": 6171
+    },
+    {
+      "old": "manuscripts/dyadic-decoding/digit-pair-decoder.tex",
+      "new": "notes/manuscript/src/dyadic-decoding/digit-pair-decoder.tex",
+      "sha256": "b5ecdf2a7b046a112e70ccffdf8aa2ee4d76f5730d9ec49160cfa7088e03833c",
+      "bytes": 3578
+    },
+    {
+      "old": "manuscripts/dyadic-decoding/dominant-svp.tex",
+      "new": "notes/manuscript/src/dyadic-decoding/dominant-svp.tex",
+      "sha256": "8c486128514734787aeee3a31ad48698f80ab30a00493bcf6e811515f5137000",
+      "bytes": 2509
+    },
+    {
+      "old": "manuscripts/dyadic-decoding/dyadic-companion.pdf",
+      "new": "references/manuscript-editions/2026-12-12-layout/dyadic-decoding/dyadic-companion.pdf",
+      "sha256": "aa17f76e91ca9824642de9982ada7b77b01978e6111e984af1f5296aa34ff65d",
+      "bytes": 746866
+    },
+    {
+      "old": "manuscripts/dyadic-decoding/dyadic-companion.tex",
+      "new": "notes/manuscript/src/dyadic-decoding/dyadic-companion.tex",
+      "sha256": "5d4af15629ad2c535ea05919116052161d74611cc841fdc83df3972b5165677d",
+      "bytes": 15518
+    },
+    {
+      "old": "manuscripts/dyadic-decoding/dyadic-decoding.pdf",
+      "new": "references/manuscript-editions/2026-12-12-layout/dyadic-decoding/dyadic-decoding.pdf",
+      "sha256": "f8df09780fe6303686b4ec3da367d331fb22d9baaf8065aeb5d5c48689744872",
+      "bytes": 169718
+    },
+    {
+      "old": "manuscripts/dyadic-decoding/dyadic-decoding.tex",
+      "new": "notes/manuscript/src/dyadic-decoding/dyadic-decoding.tex",
+      "sha256": "722872e864b75c3b122ffd28ec89ff6b56276c5ce8c5b3a012138f07f523135d",
+      "bytes": 9613
+    },
+    {
+      "old": "manuscripts/dyadic-decoding/dyadic-decoding.zip",
+      "new": "references/manuscript-editions/2026-12-12-layout/dyadic-decoding/dyadic-decoding.zip",
+      "sha256": "1bf24cba094303dadd83bfb6f3c3a2a1f395a6bd164432e3d8e7e4ee6a9a9e5b",
+      "bytes": 4216134
+    },
+    {
+      "old": "manuscripts/dyadic-decoding/examples.tex",
+      "new": "notes/manuscript/src/dyadic-decoding/examples.tex",
+      "sha256": "6cb8cb0c23cd1e4fe38c70578f4c2c307f191fa5a2e86089087afd86be793b96",
+      "bytes": 11027
+    },
+    {
+      "old": "manuscripts/dyadic-decoding/fixed-rank.tex",
+      "new": "notes/manuscript/src/dyadic-decoding/fixed-rank.tex",
+      "sha256": "df9631af55e8df1ab8cd535f56c612cdb15d7eda4aa170a314e03a48a69168d1",
+      "bytes": 11447
+    },
+    {
+      "old": "manuscripts/dyadic-decoding/graphs.tex",
+      "new": "notes/manuscript/src/dyadic-decoding/graphs.tex",
+      "sha256": "488c38da58207f14544ea61be1b2d53fcf22ac74ba8b662da07af3a55a12ff6d",
+      "bytes": 4453
+    },
+    {
+      "old": "manuscripts/dyadic-decoding/hidden-filters.tex",
+      "new": "notes/manuscript/src/dyadic-decoding/hidden-filters.tex",
+      "sha256": "fb245d3adbd87e624db5f22b5a752ecd26041ca3a13c8d60196f44ff7eeda623",
+      "bytes": 4029
+    },
+    {
+      "old": "manuscripts/dyadic-decoding/hidden-window.tex",
+      "new": "notes/manuscript/src/dyadic-decoding/hidden-window.tex",
+      "sha256": "c836c641584183dd5e2b58b9462bd2e8a0f6558b284f7376016bdf13ee1f148a",
+      "bytes": 16969
+    },
+    {
+      "old": "manuscripts/dyadic-decoding/ideal-evidence.tex",
+      "new": "notes/manuscript/src/dyadic-decoding/ideal-evidence.tex",
+      "sha256": "8a99b981d4eec3eb008133f5177bb4da878bf92a87b785c0ee653a14b0471175",
+      "bytes": 6491
+    },
+    {
+      "old": "manuscripts/dyadic-decoding/ideal-introduction.tex",
+      "new": "notes/manuscript/src/dyadic-decoding/ideal-introduction.tex",
+      "sha256": "fc9cd8d4c30a94bf2419ecdaae62f6d2cb902992f16f1fb02d4830065fe1cc8b",
+      "bytes": 5134
+    },
+    {
+      "old": "manuscripts/dyadic-decoding/ideal-product.tex",
+      "new": "notes/manuscript/src/dyadic-decoding/ideal-product.tex",
+      "sha256": "a27c248ff6c4e915c7208c5a0713992c594a7cf722babf73df1a128a1a47483f",
+      "bytes": 590
+    },
+    {
+      "old": "manuscripts/dyadic-decoding/limits.tex",
+      "new": "notes/manuscript/src/dyadic-decoding/limits.tex",
+      "sha256": "01084daf8796f045898f6bddb65d5b5926ec5c5dc31e4b4136cd2a28a5bc67a1",
+      "bytes": 9648
+    },
+    {
+      "old": "manuscripts/dyadic-decoding/module-orbits.tex",
+      "new": "notes/manuscript/src/dyadic-decoding/module-orbits.tex",
+      "sha256": "b52adb0adab7343acc59671b00a3a862efdf2fdd798cc9c1bbc18e1cfd9d1430",
+      "bytes": 7328
+    },
+    {
+      "old": "manuscripts/dyadic-decoding/native-digit-slopes.tex",
+      "new": "notes/manuscript/src/dyadic-decoding/native-digit-slopes.tex",
+      "sha256": "d1cc2c99a59aaba5c1bba9a6d8b41cc8c4fd1c3912d8d1996c82962e12487701",
+      "bytes": 6122
+    },
+    {
+      "old": "manuscripts/dyadic-decoding/native-principal-index.tex",
+      "new": "notes/manuscript/src/dyadic-decoding/native-principal-index.tex",
+      "sha256": "f72081735f79a9a5c977b9ee8b63a37893124d115170299dbb4e883d5c4163df",
+      "bytes": 3801
+    },
+    {
+      "old": "manuscripts/dyadic-decoding/one-switch.tex",
+      "new": "notes/manuscript/src/dyadic-decoding/one-switch.tex",
+      "sha256": "9020249fe881f3636bacbe1285f711e8def0e0b00023dc0ee2331ca405d99abf",
+      "bytes": 4355
+    },
+    {
+      "old": "manuscripts/dyadic-decoding/primal-dual-products.tex",
+      "new": "notes/manuscript/src/dyadic-decoding/primal-dual-products.tex",
+      "sha256": "5cf344750cff32c6bee90df4e54d1d617f827394c8e1e4ac15271b18f7bcc0d1",
+      "bytes": 4247
+    },
+    {
+      "old": "manuscripts/dyadic-decoding/projection-enumeration.tex",
+      "new": "notes/manuscript/src/dyadic-decoding/projection-enumeration.tex",
+      "sha256": "c6223c1838ba9edddb86cda64defac9bea0cb977f9d241762fb8309eb7a3507b",
+      "bytes": 4215
+    },
+    {
+      "old": "manuscripts/dyadic-decoding/ramified.tex",
+      "new": "notes/manuscript/src/dyadic-decoding/ramified.tex",
+      "sha256": "621a371c46b09d53f3dbcd44845c550a8e85e78db5b351968ecd8e594ce59fae",
+      "bytes": 4185
+    },
+    {
+      "old": "manuscripts/dyadic-decoding/reciprocal-lee.tex",
+      "new": "notes/manuscript/src/dyadic-decoding/reciprocal-lee.tex",
+      "sha256": "fc2aa876aea96ecde4e39d2779afa53d588cb7259f39f567be11a39837e72b3e",
+      "bytes": 5555
+    },
+    {
+      "old": "manuscripts/dyadic-decoding/reference-gadgets.tex",
+      "new": "notes/manuscript/src/dyadic-decoding/reference-gadgets.tex",
+      "sha256": "b25b41b9a0d83f1d2f1e68964b92426ee882298c1a33718dcd02949569f7e5df",
+      "bytes": 2298
+    },
+    {
+      "old": "manuscripts/dyadic-decoding/references.tex",
+      "new": "notes/manuscript/src/dyadic-decoding/references.tex",
+      "sha256": "dc9961747470ebeb39619d6b9e4fb9309955b818378945fdf941ded4e4d4766a",
+      "bytes": 9925
+    },
+    {
+      "old": "manuscripts/dyadic-decoding/selfdual-primes.tex",
+      "new": "notes/manuscript/src/dyadic-decoding/selfdual-primes.tex",
+      "sha256": "2a559a10f9c9027c40d4b2f4c037634319c5ed4a2f499b3dfae847811a125630",
+      "bytes": 4018
+    },
+    {
+      "old": "manuscripts/dyadic-decoding/selfdual.tex",
+      "new": "notes/manuscript/src/dyadic-decoding/selfdual.tex",
+      "sha256": "52a6b098443e39900566f94b71ef55dd314ecec3fffad8c1ef46c3a911aaf5c5",
+      "bytes": 4593
+    },
+    {
+      "old": "manuscripts/dyadic-decoding/shells.tex",
+      "new": "notes/manuscript/src/dyadic-decoding/shells.tex",
+      "sha256": "37c8e6699b74e141ad27eaffb9a8b645eb3e66b06d124bd052cc02cf8c68fff3",
+      "bytes": 22850
+    },
+    {
+      "old": "manuscripts/dyadic-decoding/slope-graphs.tex",
+      "new": "notes/manuscript/src/dyadic-decoding/slope-graphs.tex",
+      "sha256": "e7d27aca2662757eadc193d7aa3dd9795e18403346782a43ae0f008fb33f5d29",
+      "bytes": 9314
+    },
+    {
+      "old": "manuscripts/dyadic-decoding/three-shifts.tex",
+      "new": "notes/manuscript/src/dyadic-decoding/three-shifts.tex",
+      "sha256": "70c0eb7430e7ebed87d3fe4e2253b0d4c6fbf322dc8a4862b1a8604ac786a646",
+      "bytes": 9644
+    },
+    {
+      "old": "manuscripts/dyadic-decoding/trinomial-placements.tex",
+      "new": "notes/manuscript/src/dyadic-decoding/trinomial-placements.tex",
+      "sha256": "830e0a9bc6894aa7e7df3552aa370d42ff2435e8ef9ff7a09a32e9a88aea2a55",
+      "bytes": 1761
+    },
+    {
+      "old": "manuscripts/dyadic-decoding/trinomial-resonance.tex",
+      "new": "notes/manuscript/src/dyadic-decoding/trinomial-resonance.tex",
+      "sha256": "222a68bcd0574846a793c4c671cd1449f78cc480b549c5b031f311ca83592eac",
+      "bytes": 3081
+    },
+    {
+      "old": "manuscripts/dyadic-decoding/trinomial-svp.tex",
+      "new": "notes/manuscript/src/dyadic-decoding/trinomial-svp.tex",
+      "sha256": "70e870adc2c6b4c5d09fc7fde63d77aae88d917eff38bc174a07ca4bfb6bf99c",
+      "bytes": 9163
+    },
+    {
+      "old": "manuscripts/dyadic-decoding/uniform-binary.tex",
+      "new": "notes/manuscript/src/dyadic-decoding/uniform-binary.tex",
+      "sha256": "92799084287ea107d55bdc9d26fd10593696a128344eec6a65974c740c2bbdbb",
+      "bytes": 1300
+    },
+    {
+      "old": "manuscripts/dyadic-decoding/uniform-graph.tex",
+      "new": "notes/manuscript/src/dyadic-decoding/uniform-graph.tex",
+      "sha256": "4687a690255954abf17eb85dc1fed66290d06a8cfd45ded745949249cf3c8bd6",
+      "bytes": 11369
+    },
+    {
+      "old": "manuscripts/dyadic-decoding/uniform-module-checks.tex",
+      "new": "notes/manuscript/src/dyadic-decoding/uniform-module-checks.tex",
+      "sha256": "50e91d9218787f8ecec17bb8edd1ae31c82d5f89abb3a153408317b0f3ce7de3",
+      "bytes": 3117
+    },
+    {
+      "old": "manuscripts/dyadic-decoding/uniform-references.tex",
+      "new": "notes/manuscript/src/dyadic-decoding/uniform-references.tex",
+      "sha256": "88f6c76715b1ed773f0c873bbbbcc80e53959f8a0e15a75b5b78a8e769743b64",
+      "bytes": 1905
+    },
+    {
+      "old": "manuscripts/dyadic-decoding/unimodular-cap.tex",
+      "new": "notes/manuscript/src/dyadic-decoding/unimodular-cap.tex",
+      "sha256": "9aa4e5bb01100af6f00d4f49e1fb59c3eb7741fe75e713560d8aa095fb593b2d",
+      "bytes": 3510
+    },
+    {
+      "old": "manuscripts/dyadic-decoding/unimodular-general.tex",
+      "new": "notes/manuscript/src/dyadic-decoding/unimodular-general.tex",
+      "sha256": "7735e770567c42acba4e41280d076478342014616b73842b6b018483caef37af",
+      "bytes": 7361
+    },
+    {
+      "old": "manuscripts/dyadic-decoding/unimodular-lift.tex",
+      "new": "notes/manuscript/src/dyadic-decoding/unimodular-lift.tex",
+      "sha256": "abd7da208486a24d7273d34481cc6dbac9690e32a1eaf7f36172c3ef072002dc",
+      "bytes": 6590
+    },
+    {
+      "old": "manuscripts/dyadic-decoding/voronoi-width.tex",
+      "new": "notes/manuscript/src/dyadic-decoding/voronoi-width.tex",
+      "sha256": "e3349839e23652ea8f053afd26005c9d853e4177584ad625968487e8f12f02a8",
+      "bytes": 6157
+    },
+    {
+      "old": "manuscripts/dyadic-decoding/width-one-reduction.tex",
+      "new": "notes/manuscript/src/dyadic-decoding/width-one-reduction.tex",
+      "sha256": "49e03e82766d6a16f5084bd5d574c330f37f322c3b56638fd0633441165b5f44",
+      "bytes": 4755
+    },
+    {
+      "old": "manuscripts/exact-decoding.pdf",
+      "new": "references/manuscript-editions/2026-12-12-layout/exact-decoding.pdf",
+      "sha256": "bf717645dc855e3ecb8aab53ada21b8e8fe2f7de4297053fe5adf71182040599",
+      "bytes": 348839
+    },
+    {
+      "old": "manuscripts/exact-decoding.tex",
+      "new": "notes/manuscript/src/exact-decoding.tex",
+      "sha256": "737d829d397186f84d5a11f0de3b8bc99b55e6edd393f0daeed82be306fd3e94",
+      "bytes": 11678
+    },
+    {
+      "old": "manuscripts/hexagon-source.zip",
+      "new": "references/manuscript-editions/2026-12-12-layout/hexagon-source.zip",
+      "sha256": "3f1edc90e6977c7dcae7b0174c5b5c12291eac18faeedb8c1b0088131121e4f3",
+      "bytes": 39394
+    },
+    {
+      "old": "manuscripts/hidden-code-lattices/announcement-package/README.md",
+      "new": "references/manuscript-editions/2026-12-12-layout/hidden-code-lattices/announcement-package/README.md",
+      "sha256": "65dbf20e89d71730a6b641cb83e0eee3e4617ebe4d61d59d1d45d1b42b6e1132",
+      "bytes": 6809
+    },
+    {
+      "old": "manuscripts/hidden-code-lattices/announcement-package/manuscript.pdf",
+      "new": "references/manuscript-editions/2026-12-12-layout/hidden-code-lattices/announcement-package/manuscript.pdf",
+      "sha256": "c8a3e95710015765d443e368d1f43ead246dc7823158e85948820e6349f41dff",
+      "bytes": 386362
+    },
+    {
+      "old": "manuscripts/hidden-code-lattices/announcement-package/manuscript.tex",
+      "new": "references/manuscript-editions/2026-12-12-layout/hidden-code-lattices/announcement-package/manuscript.tex",
+      "sha256": "ced47dbdc3e81c0eb7475a5840ef5aeab68f3ede1705fd71eae002386d3ca73b",
+      "bytes": 41697
+    },
+    {
+      "old": "manuscripts/hidden-code-lattices/announcement-package/references.bib",
+      "new": "references/manuscript-editions/2026-12-12-layout/hidden-code-lattices/announcement-package/references.bib",
+      "sha256": "d5665574f0b5496aa1420a70cb2c9cbf1d39650c5fe4e49bca36cafb54fbc015",
+      "bytes": 4165
+    },
+    {
+      "old": "manuscripts/hidden-code-lattices/shortest-vectors-without-the-coordinates.pdf",
+      "new": "references/manuscript-editions/2026-12-12-layout/hidden-code-lattices/shortest-vectors-without-the-coordinates.pdf",
+      "sha256": "54706ee1a243fc08e2abf351f305e327e311ea74fb5c70e3c0706e374ec91353",
+      "bytes": 386362
+    },
+    {
+      "old": "manuscripts/hidden-code-lattices/shortest-vectors-without-the-coordinates.tex",
+      "new": "notes/manuscript/src/hidden-code-lattices/shortest-vectors-without-the-coordinates.tex",
+      "sha256": "8c51b2a406eef6a771fe5d8306f69f20b0f05f585aa2dc8cdd3ff750b1447968",
+      "bytes": 41697
+    },
+    {
+      "old": "manuscripts/hidden-trinomial-tower/build-info.json",
+      "new": "references/manuscript-editions/2026-12-12-layout/hidden-trinomial-tower/build-info.json",
+      "sha256": "6e58f4f9896f956cca0a9fc25413ca09f9229e2c947a3de77ee9f61c307d2154",
+      "bytes": 447
+    },
+    {
+      "old": "manuscripts/hidden-trinomial-tower/reading-cyclotomic-filters.pdf",
+      "new": "references/manuscript-editions/2026-12-12-layout/hidden-trinomial-tower/reading-cyclotomic-filters.pdf",
+      "sha256": "08998c266b036697c18187ff1543367370913aa63c608ccf59cc95d5129878d1",
+      "bytes": 255014
+    },
+    {
+      "old": "manuscripts/hidden-trinomial-tower/reading-cyclotomic-filters.tex",
+      "new": "notes/manuscript/src/hidden-trinomial-tower/reading-cyclotomic-filters.tex",
+      "sha256": "7253c4f1e5a1151f127f252460bee5783c7811dd6498870de4626aa6db17706b",
+      "bytes": 16903
+    },
+    {
+      "old": "manuscripts/hybrid-trace-line/algorithm.tex",
+      "new": "notes/manuscript/src/hybrid-trace-line/algorithm.tex",
+      "sha256": "30b13c9dc4fefc30da0d0174ebdabbd9a7dbdc73f83db030810f82e34171eb50",
+      "bytes": 9385
+    },
+    {
+      "old": "manuscripts/hybrid-trace-line/equilibrium.tex",
+      "new": "notes/manuscript/src/hybrid-trace-line/equilibrium.tex",
+      "sha256": "12462b6119075cd139899e1488fd47797468190eb0a3089927147c85bb206d99",
+      "bytes": 7453
+    },
+    {
+      "old": "manuscripts/hybrid-trace-line/hybrid-trace-line-source.zip",
+      "new": "references/manuscript-editions/2026-12-12-layout/hybrid-trace-line/hybrid-trace-line-source.zip",
+      "sha256": "84e801ff8eea050065adf17d0a042daad9844523db7896600c38ee15659fa2b2",
+      "bytes": 20572
+    },
+    {
+      "old": "manuscripts/hybrid-trace-line/hybrid-trace-line.pdf",
+      "new": "references/manuscript-editions/2026-12-12-layout/hybrid-trace-line/hybrid-trace-line.pdf",
+      "sha256": "b391c248a1e64c7916593755f2070c1365ba1585f12729d8d100bad2b2bf42e2",
+      "bytes": 390808
+    },
+    {
+      "old": "manuscripts/hybrid-trace-line/lines.tex",
+      "new": "notes/manuscript/src/hybrid-trace-line/lines.tex",
+      "sha256": "803a48747e836b656d151bbd001b06f7b3799eb01566e1cfc6002d1e689786dd",
+      "bytes": 7055
+    },
+    {
+      "old": "manuscripts/hybrid-trace-line/paper.tex",
+      "new": "notes/manuscript/src/hybrid-trace-line/paper.tex",
+      "sha256": "3628f5a35bd6dffba38a5bb2938cf12581d7df967886b9cfcee6106fceb31df4",
+      "bytes": 11515
+    },
+    {
+      "old": "manuscripts/hybrid-trace-line/scalar.tex",
+      "new": "notes/manuscript/src/hybrid-trace-line/scalar.tex",
+      "sha256": "3c96d163b5b4e15e187d9f42c2d413e8b61369c7fab8bda81bbbeb394be24028",
+      "bytes": 4953
+    },
+    {
+      "old": "manuscripts/power-gadget/README.md",
+      "new": "notes/manuscript/guides/power-gadget.md",
+      "sha256": "91adf996a7a6a9fc71eb066029ead63c7e0b44d758ed382445611e641476fadb",
+      "bytes": 2546
+    },
+    {
+      "old": "manuscripts/power-gadget/checks.tex",
+      "new": "notes/manuscript/src/power-gadget/checks.tex",
+      "sha256": "ec30eb5e087ac5fc038b4f6972a2a35c137d762939e552addb08d43ce0b90cd5",
+      "bytes": 2896
+    },
+    {
+      "old": "manuscripts/power-gadget/coupling-references.tex",
+      "new": "notes/manuscript/src/power-gadget/coupling-references.tex",
+      "sha256": "9a9f363ba9c1474f99fe4731f95947b8b879a4f944454e2bb45de37b4eb4b557",
+      "bytes": 1017
+    },
+    {
+      "old": "manuscripts/power-gadget/gadget-references.tex",
+      "new": "notes/manuscript/src/power-gadget/gadget-references.tex",
+      "sha256": "e1feefb0df8db6583a0ad5362a267d79f8b84419acc360fee21657dd3cfa97cb",
+      "bytes": 790
+    },
+    {
+      "old": "manuscripts/power-gadget/power-gadget.pdf",
+      "new": "references/manuscript-editions/2026-12-12-layout/power-gadget/power-gadget.pdf",
+      "sha256": "ae2fbe53c978c3b1c53c1107bb58fb9339bee55ea12a38603035061cb4f22133",
+      "bytes": 174133
+    },
+    {
+      "old": "manuscripts/power-gadget/power-gadget.tex",
+      "new": "notes/manuscript/src/power-gadget/power-gadget.tex",
+      "sha256": "4a787b7168c4e8baafa355c9a7f6a3ea184a635a90eeb9db081d6f63062bcfc3",
+      "bytes": 5954
+    },
+    {
+      "old": "manuscripts/power-gadget/power-gadget.zip",
+      "new": "references/manuscript-editions/2026-12-12-layout/power-gadget/power-gadget.zip",
+      "sha256": "268f75081f16a06b4f2c9dee4c5a94b846605f6e3e056c3d9790d41132893162",
+      "bytes": 1456838
+    },
+    {
+      "old": "manuscripts/power-gadget/scalar.tex",
+      "new": "notes/manuscript/src/power-gadget/scalar.tex",
+      "sha256": "fdf658007477e03c9b8e835d001b525416d714208873b75fde3d00c04823a087",
+      "bytes": 6058
+    },
+    {
+      "old": "manuscripts/power-gadget/sparse-multiplier.tex",
+      "new": "notes/manuscript/src/power-gadget/sparse-multiplier.tex",
+      "sha256": "39527282b5accbca89ad1e59e64b9ac2c63f3bec6da01f1999c3977b7bbb3176",
+      "bytes": 4232
+    },
+    {
+      "old": "manuscripts/power-gadget/tensor.tex",
+      "new": "notes/manuscript/src/power-gadget/tensor.tex",
+      "sha256": "3a515b49b1556663f192a45b523e17577323c0acacdfdde23741ce13f7353cdd",
+      "bytes": 5598
+    },
+    {
+      "old": "manuscripts/power-gadget/two-strings.tex",
+      "new": "notes/manuscript/src/power-gadget/two-strings.tex",
+      "sha256": "3d143396a8969b2be2a134d3896dc983cc02125d1e0fe70ac61685a435c449c7",
+      "bytes": 8248
+    },
+    {
+      "old": "manuscripts/quantum-computation-intro/README.md",
+      "new": "notes/manuscript/guides/quantum-computation-intro.md",
+      "sha256": "148d0307bb12ddf5cf4318903b425e358efc0996cffddca0c4a2bfe26a49d35e",
+      "bytes": 1654
+    },
+    {
+      "old": "manuscripts/quantum-computation-intro/quantum-computation.pdf",
+      "new": "references/manuscript-editions/2026-12-12-layout/quantum-computation-intro/quantum-computation.pdf",
+      "sha256": "6f5ebe74b96bbb0042cc56ac344189fb04d75f3d9d881711da6107e91e9ca7b0",
+      "bytes": 354066
+    },
+    {
+      "old": "manuscripts/quantum-computation-intro/quantum-computation.tex",
+      "new": "notes/manuscript/src/quantum-computation-intro/quantum-computation.tex",
+      "sha256": "380b30ab17657dafcc542a6547468bf0e7b452b18795c12a539d04edbd41834e",
+      "bytes": 61283
+    },
+    {
+      "old": "manuscripts/random-principal-ideals/acquisition.tex",
+      "new": "notes/manuscript/src/random-principal-ideals/acquisition.tex",
+      "sha256": "363fe3f74797829a8724c65ebc2b2309734c7f4305c5c08aba02c2be4106d3a6",
+      "bytes": 7998
+    },
+    {
+      "old": "manuscripts/random-principal-ideals/extensions.tex",
+      "new": "notes/manuscript/src/random-principal-ideals/extensions.tex",
+      "sha256": "5a48bc0c745b857ec0abd6d8064b4a96a8a76665bbd52fc8e3a8a8479e190704",
+      "bytes": 4615
+    },
+    {
+      "old": "manuscripts/random-principal-ideals/inside-a-random-principal-ideal-source.zip",
+      "new": "references/manuscript-editions/2026-12-12-layout/random-principal-ideals/inside-a-random-principal-ideal-source.zip",
+      "sha256": "39794e48161bd3bb0c6605550ff3fccbf4594ba1b20dde8caf2bb2a027643fc2",
+      "bytes": 18452
+    },
+    {
+      "old": "manuscripts/random-principal-ideals/inside-a-random-principal-ideal.pdf",
+      "new": "references/manuscript-editions/2026-12-12-layout/random-principal-ideals/inside-a-random-principal-ideal.pdf",
+      "sha256": "0646097fa348940bb4bbf7e7e74b6ec62af760fae2fbada937d3c2d79845f5a7",
+      "bytes": 332284
+    },
+    {
+      "old": "manuscripts/random-principal-ideals/paper.tex",
+      "new": "notes/manuscript/src/random-principal-ideals/paper.tex",
+      "sha256": "5b4890e74ca1375339ad9e3970062fdc72612f0f9cfb945873493361f8d68ff6",
+      "bytes": 10725
+    },
+    {
+      "old": "manuscripts/random-principal-ideals/probability.tex",
+      "new": "notes/manuscript/src/random-principal-ideals/probability.tex",
+      "sha256": "8c9b2857fc291e5043802b3aa6968703dba4f0d2ecba1475f9f0d11b5c317472",
+      "bytes": 7823
+    },
+    {
+      "old": "manuscripts/release-manifest.json",
+      "new": "references/manuscript-editions/2026-12-12-layout/release-manifest.json",
+      "sha256": "861943c0cde3a84e8e3abde8950befe95ccead746fd96563078a3e91c071a94d",
+      "bytes": 1346
+    },
+    {
+      "old": "manuscripts/review-2026-12-05/exact-decoding-26pp-source.zip",
+      "new": "references/manuscript-editions/2026-12-12-layout/review-2026-12-05/exact-decoding-26pp-source.zip",
+      "sha256": "9a7cb346d72a098e0039537403ae09d776279ec182fc5fdb96de4aa890290b68",
+      "bytes": 38274
+    },
+    {
+      "old": "manuscripts/review-2026-12-05/exact-decoding-26pp.pdf",
+      "new": "references/manuscript-editions/2026-12-12-layout/review-2026-12-05/exact-decoding-26pp.pdf",
+      "sha256": "85ae6509aa49f3c3204778a9295a224fea8266a520aa3ec0e2a143d23720f68f",
+      "bytes": 344492
+    },
+    {
+      "old": "manuscripts/review-2026-12-05/reference-77pp.pdf",
+      "new": "references/manuscript-editions/2026-12-12-layout/review-2026-12-05/reference-77pp.pdf",
+      "sha256": "f7fee8255598f9670dfcd5dff862e14d74126066ebec206e01e8bfd30ad7b137",
+      "bytes": 659405
+    },
+    {
+      "old": "manuscripts/review-2026-12-05/snapshot.json",
+      "new": "references/manuscript-editions/2026-12-12-layout/review-2026-12-05/snapshot.json",
+      "sha256": "d6f758385c4f71249030471014f8f1182e239beb9d88cdec8c2496300f0b8866",
+      "bytes": 479
+    }
+  ],
+  "reader_links": {
+    "manuscripts/advent-2026-working/integral-metrics-and-exact-lattice-readout.pdf": "manuscripts/reference/main.pdf",
+    "manuscripts/advent-2026-working/integral-metrics-and-exact-lattice-readout.tex": "manuscripts/reference/main.tex",
+    "manuscripts/advent-2026-working": "manuscripts/reference",
+    "manuscripts/advent-2026-working/README.md": "manuscripts/reference/README.md",
+    "manuscripts/exact-decoding.pdf": "manuscripts/small-carries/main.pdf",
+    "manuscripts/exact-decoding.tex": "manuscripts/small-carries/main.tex",
+    "manuscripts/dyadic-decoding/dyadic-companion.pdf": "manuscripts/decoding-theory/main.pdf",
+    "manuscripts/dyadic-decoding/dyadic-companion.tex": "manuscripts/decoding-theory/main.tex",
+    "manuscripts/dyadic-decoding": "manuscripts/dyadic-ideals",
+    "manuscripts/dyadic-decoding/README.md": "manuscripts/dyadic-ideals/README.md",
+    "manuscripts/power-gadget/power-gadget.pdf": "manuscripts/power-gadgets/main.pdf",
+    "manuscripts/power-gadget/power-gadget.tex": "manuscripts/power-gadgets/main.tex",
+    "manuscripts/power-gadget": "manuscripts/power-gadgets",
+    "manuscripts/power-gadget/README.md": "manuscripts/power-gadgets/README.md",
+    "manuscripts/dyadic-decoding/dyadic-decoding.pdf": "manuscripts/dyadic-ideals/main.pdf",
+    "manuscripts/dyadic-decoding/dyadic-decoding.tex": "manuscripts/dyadic-ideals/main.tex",
+    "manuscripts/hidden-code-lattices/shortest-vectors-without-the-coordinates.pdf": "manuscripts/code-lattices/main.pdf",
+    "manuscripts/hidden-code-lattices/shortest-vectors-without-the-coordinates.tex": "manuscripts/code-lattices/main.tex",
+    "manuscripts/hidden-code-lattices": "manuscripts/code-lattices",
+    "manuscripts/hidden-code-lattices/README.md": "manuscripts/code-lattices/README.md",
+    "manuscripts/quantum-computation-intro/quantum-computation.pdf": "manuscripts/quantum-readout/main.pdf",
+    "manuscripts/quantum-computation-intro/quantum-computation.tex": "manuscripts/quantum-readout/main.tex",
+    "manuscripts/quantum-computation-intro": "manuscripts/quantum-readout",
+    "manuscripts/quantum-computation-intro/README.md": "manuscripts/quantum-readout/README.md",
+    "manuscripts/random-principal-ideals/inside-a-random-principal-ideal.pdf": "manuscripts/random-principal-ideals/main.pdf",
+    "manuscripts/random-principal-ideals/paper.tex": "manuscripts/random-principal-ideals/main.tex",
+    "manuscripts/random-principal-ideals": "manuscripts/random-principal-ideals",
+    "manuscripts/random-principal-ideals/README.md": "manuscripts/random-principal-ideals/README.md",
+    "manuscripts/hybrid-trace-line/hybrid-trace-line.pdf": "manuscripts/cyclotomic-balls/main.pdf",
+    "manuscripts/hybrid-trace-line/paper.tex": "manuscripts/cyclotomic-balls/main.tex",
+    "manuscripts/hybrid-trace-line": "manuscripts/cyclotomic-balls",
+    "manuscripts/hybrid-trace-line/README.md": "manuscripts/cyclotomic-balls/README.md",
+    "manuscripts/hidden-trinomial-tower/reading-cyclotomic-filters.pdf": "manuscripts/cyclotomic-filters/main.pdf",
+    "manuscripts/hidden-trinomial-tower/reading-cyclotomic-filters.tex": "manuscripts/cyclotomic-filters/main.tex",
+    "manuscripts/hidden-trinomial-tower": "manuscripts/cyclotomic-filters",
+    "manuscripts/hidden-trinomial-tower/README.md": "manuscripts/cyclotomic-filters/README.md",
+    "manuscripts/review-2026-12-05": "references/manuscript-editions/2026-12-12-layout/review-2026-12-05"
+  }
+}

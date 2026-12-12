@@ -1,0 +1,1512 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amsthm,mathtools,newpxtext,newpxmath,booktabs,array,microtype}
+\usepackage[dvipsnames]{xcolor}
+\usepackage[colorlinks=true,linkcolor=MidnightBlue,citecolor=MidnightBlue,urlcolor=MidnightBlue]{hyperref}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\R}{\mathbb R}
+\newcommand{\F}{\mathbb F}
+\newcommand{\N}{\mathrm N}
+\newcommand{\g}{\mathbf g}
+\newcommand{\V}{\mathcal V}
+\newcommand{\ip}[2]{\langle #1,#2\rangle}
+\DeclareMathOperator{\Tr}{Tr}
+\DeclareMathOperator{\poly}{poly}
+
+\newcommand{\UnifiedDecoding}{}
+\newcommand{\GadgetReferences}{\bibitem{gmp} N. Genise, D. Micciancio and Y. Polyakov. \emph{Building an efficient lattice gadget toolkit: subgaussian sampling and more}. EUROCRYPT 2019. \href{https://eprint.iacr.org/2018/946}{Paper}.
+\bibitem{kit} Y. Kitaoka. \emph{Arithmetic of quadratic forms}. Cambridge University Press, 1993, Theorem 7.1.1. See also G. Ivanyos, Á. Lelkes and L. Rónyai, \href{https://arxiv.org/abs/1211.1356}{Theorem 1}.
+\bibitem{mic} D. Micciancio. \emph{The closest vector problem on gadget lattices: efficient algorithms and Voronoi geometry}. November 2026. \href{https://eprint.iacr.org/2026/2833}{ePrint 2026/2833}.
+\bibitem{mp} D. Micciancio and C. Peikert. \emph{Trapdoors for lattices: simpler, tighter, faster, smaller}. EUROCRYPT 2012. \href{https://eprint.iacr.org/2011/501}{Paper}.
+
+\bibitem{karp} R. M. Karp.
+\emph{Reducibility among combinatorial problems}. In Complexity of Computer Computations (1972), 85--103.
+\href{https://doi.org/10.1007/978-1-4684-2001-2_9}{Chapter}.
+\bibitem{cvpp} D. Micciancio.
+\emph{The hardness of the closest vector problem with preprocessing}.
+IEEE Transactions on Information Theory 47 (2001), 1212--1215.
+\href{https://cseweb.ucsd.edu/~daniele/papers/CVPP.pdf}{Paper}.
+\bibitem{matsui} T. Matsui. \emph{NP-completeness of arithmetical restorations}.
+Journal of Information Processing 21 (2013), 402--404.
+\href{https://doi.org/10.2197/ipsjjip.21.402}{Paper}.
+\bibitem{valiant} L. G. Valiant. \emph{The complexity of computing the permanent}.
+Theoretical Computer Science 8 (1979), 189--201. \href{https://doi.org/10.1016/0304-3975(79)90044-6}{Paper}.
+
+\bibitem{triangular} K. Bringmann, S. Cabello and M. T. M. Emmerich.
+\emph{Maximum volume subset selection for anchored boxes}.
+SoCG 2017, 22:1--22:15. \href{https://doi.org/10.4230/LIPIcs.SoCG.2017.22}{Article}.
+
+\bibitem{bicheng} J. Bi and Q. Cheng. \emph{Lower bounds of shortest vector lengths in random NTRU lattices}. Theoretical Computer Science 560 (2014), 121--130. \href{https://eprint.iacr.org/2011/153}{Preprint}.
+\bibitem{gz} P. Gaborit and G. Zémor. \emph{On the construction of dense lattices with a given automorphisms group}. Annales de l'Institut Fourier 57 (2007), 1051--1062. \href{https://www.numdam.org/item/AIF_2007__57_4_1051_0/}{Article}.
+\bibitem{moustrou} P. Moustrou. \emph{On the density of cyclotomic lattices constructed from codes}. International Journal of Number Theory 13 (2017). \href{https://doi.org/10.1142/S1793042117500695}{Article}.
+\bibitem{rsd} O. Regev and N. Stephens-Davidowitz. \emph{A reverse Minkowski theorem}. Annals of Mathematics 199 (2024), 1--49. \href{https://annals.math.princeton.edu/2024/199-1/p01}{Article}.
+\bibitem{lprkit} V. Lyubashevsky, C. Peikert and O. Regev. \emph{A toolkit for Ring-LWE cryptography}. EUROCRYPT 2013. \href{https://web.eecs.umich.edu/~cpeikert/pubs/toolkit.pdf}{Paper}.
+\bibitem{pmsntru} A. Pellet-Mary and D. Stehlé. \emph{On the hardness of the NTRU problem}. ASIACRYPT 2021. \href{https://eprint.iacr.org/2021/821}{Full version}.
+\bibitem{ces} J. Conrad, J. Eisert and J.-P. Seifert. \emph{Good Gottesman--Kitaev--Preskill codes from the NTRU cryptosystem}. \href{https://arxiv.org/abs/2303.02432}{Paper}, 2024 version.
+
+\bibitem{bakerwustholz} A. Baker and G. W\"ustholz. \emph{Logarithmic forms and group varieties}. Journal f\"ur die reine und angewandte Mathematik 442 (1993), 19--62. \href{https://doi.org/10.1515/crll.1993.442.19}{Article}.
+
+\bibitem{ordroth} E. Ordentlich and R. M. Roth. \emph{Two-dimensional maximum-likelihood sequence detection is NP hard}. IEEE Transactions on Information Theory 57 (2011), 7661--7670. \href{https://ronny.cswp.cs.technion.ac.il/wp-content/uploads/sites/54/2016/05/isi.pdf}{Paper}.
+
+\bibitem{lll} A. K. Lenstra, H. W. Lenstra, Jr., and L. Lovász. \emph{Factoring polynomials with rational coefficients}. Math. Ann. 261 (1982), 515--534. \href{https://doi.org/10.1007/BF01457454}{Article}.}
+\newcommand{\paperauthor}{Alexander Kolpakov}
+\newcommand{\paperbyline}{Alexander Kolpakov — Advent 2026}
+\hypersetup{pdftitle={Small Carries, Large Moduli},pdfauthor={\paperauthor}}
+\begin{document}
+\begin{center}
+{\LARGE\bfseries Small Carries, Large Moduli\par}
+\vspace{5pt}
+{\large Exact decoding of power gadgets and dyadic cyclotomic lattices\par}
+\vspace{5pt}{\normalsize \paperbyline\par}
+\end{center}
+\begin{abstract}
+For every integer \(q\ge2\) we solve exact closest-vector search for
+the binary parity-check power gadget in \(O(n^{3/2})\) arithmetic
+operations at its usual digit length \(n=\lceil\log_2 q\rceil\).
+The target and residue are arbitrary. This answers the polynomial-time
+part of Micciancio's arbitrary-modulus question for parity-check
+gadgets at every fixed base. Once the represented integer is fixed,
+six possible values per carry suffice.
+For dyadic cyclotomic ideals, the input basis alone gives exact shortest
+and closest vectors in \(\exp(O(\log^2 n))\) time up to polynomial
+input arithmetic for \(O(\log n)\) signed prime ideal factors above
+polynomial-size primes. There is also a sharp boundary for principal
+ideals given by a generator. Two nonzero coefficients admit polynomial-time
+closest-vector search. With the three coefficients of
+\(9+X+X^{\sqrt n+1}\), decision-CVP is NP-complete as the degree grows,
+even though every supporting prime splits completely and the shortest
+vectors are precisely the signed generator rotations. For every three-term
+generator whose primitive coefficients have polylogarithmic bit length,
+we solve exact shortest-vector search in deterministic quasipolynomial
+time. With one dominant coefficient, polynomial time suffices at any
+height and support size. In the two-string binary gadget, three nonzero digits in
+an invertible multiplier likewise suffice for NP-complete decision-CVP.
+Finally, in the negacyclic graph \(y=Ax\bmod Q\), choose \(A\)
+uniformly from the full residue ring of degree \(n\). For every fixed
+\(\epsilon>0\) and \(2\le Q\le(1-\epsilon)n/(\pi\mathrm e)\),
+the \(4n\) signed coordinate multiples of \(Q\) are the entire
+shortest shell with exponentially high probability. At \(Q=2\)
+a linear-time test finds a shortest vector for every multiplier.
+\end{abstract}
+
+\noindent\textbf{Full paper.}
+This article gives the proofs of the main results announced in
+\emph{Exact closest vectors for power gadgets at arbitrary moduli} and
+\emph{Exact decoding of dyadic cyclotomic ideals beyond common subfield descent}.
+The accompanying \emph{Reference Theory for Exact Lattice Decoding}
+develops the module extensions, hidden metrics and further reductions.
+
+\section{What must one block tell the next?}
+Imagine choosing the integer coordinates of a point nearest to a target
+one at a time. A choice contributes a squared error immediately, but a
+congruence may be settled only at the last coordinate. Two partial
+answers can share one entry in a table if the same choices can follow
+either of them with the same additional cost. Only their smaller cost
+then matters. This observation underlies classical trellis decoding
+\cite{forney}. The work in the two problems below is to find the data
+that blocks must exchange and to prove a bound on their number.
+
+Here is the form of the calculation we will use. Divide an ordered word
+into adjacent intervals, starting from single blocks. A state at a cut
+records what must pass between the two sides. An interval may also have
+a label, for example a parity bit. Write \(D_I(a,b,h)\) for the least
+cost on interval \(I\) with left and right states \(a,b\) and label \(h\).
+An impossible entry has cost \(+\infty\). For adjacent intervals
+\(I,J\), suppose a pair of partial solutions can be joined exactly when
+their common state agrees and their labels obey a specified rule
+\(\mathcal A(h_I,h_J,h)\). The cost of a join is the sum of the costs.
+Then
+\[
+ D_{I\cup J}(a,b,h)=
+   \min_{\substack{c,h_I,h_J\\\mathcal A(h_I,h_J,h)}}
+       \bigl(D_I(a,c,h_I)+D_J(c,b,h_J)\bigr).
+\]
+Every feasible solution gives a pair on the right. Conversely an
+attaining pair joins to a solution on the left. Induction from the
+leaves proves the formula and stored choices recover a vector.
+A chain with one fixed starting state and at most \(W\) states at each
+cut costs \(O(NW^2)\) transitions for \(N\) blocks. A binary tree of
+intervals costs \(O(NW^3)\) when the label alphabet has bounded size.
+These counts are in addition to constructing the states and solving
+the single blocks. If every representation is unique, adding the
+products of child counts over tied choices also counts the minimizers.
+
+For the power gadget we first choose the exact integer value represented
+by all the digits. Within each such layer the state is an ordinary carry.
+For an ideal we read blocks in an order determined by the dyadic field
+tower. The state is a partial residue which the remaining blocks can
+cancel. A parity label handles the prime above two. In the first
+application the state bound comes from comparing a nearest point with
+its neighbors. In the second it comes from indices of explicitly
+computable sublattices. All stated bit bounds use rational inputs.
+
+The same congruences lead to a distributional question. Two coupled
+strings always admit the vectors coming from each string on its own.
+How often does their interaction create a shorter word?
+Section~\ref{sec:uniform-graph} counts such words by the ideal generated
+by an input and its modulus. This leads to an exact answer for almost
+every multiplier in a range where the modulus grows with the degree.
+
+\paragraph{The lattice calculations used below.}
+A lattice with rational basis matrix \(B\) consists of the vectors
+\(Bz\) with \(z\) integral. The closest vector problem (CVP) minimizes
+squared distance to a given point. The shortest vector problem (SVP)
+minimizes squared distance to zero over nonzero lattice points. We use
+two standard operations on integer matrices. Hermite normal form gives
+a basis for the integer span of a list of columns. Smith normal form
+diagonalizes an integer map by invertible integer changes of basis. It
+therefore solves simultaneous integer equations, gives generators of
+their kernel, and lists a finite quotient as a product of cyclic groups.
+For example, to intersect two lattices with bases \(B,C\), clear
+denominators and solve \(Bu=Cv\) in integers, then take the span of the
+vectors \(Bu\) so obtained. These operations have polynomial bit cost.
+
+Several blocks below are small Euclidean lattices in their own right.
+The precise running times use the deterministic \(2^{O(h)}\) exact
+lattice algorithm of Micciancio and Voulgaris in block dimension \(h\)
+\cite{mv}, times a polynomial in the bit length. There is also a short
+route to a quasipolynomial guarantee using ordinary basis reduction.
+In a basis reduced by the Lenstra--Lenstra--Lovász algorithm \cite{lll} with parameter \(3/4\), the perpendicular
+Gram--Schmidt vectors satisfy
+\(\|b_i^*\|^2\le 2^{j-i}\|b_j^*\|^2\) for \(i\le j\).
+In a prefix of length \(j\), project the target onto its span.
+Rounding its coefficients successively from the last perpendicular
+direction gives a point at squared distance at most
+\(\tfrac14\sum_{i\le j}\|b_i^*\|^2\). The last integer coefficient
+of any optimum must then be within \(2^{j/2}\) of its projected real
+coefficient. Try those integers and solve the remaining prefix for
+each shifted target, using a fresh rounding bound. For SVP at zero,
+use \(\|b_1\|\) as the incumbent and require a nonzero prefix when
+the suffix is zero. The same coefficient count applies. The product
+over the levels is \(2^{O(h^2)}\), with polynomial-sized rational
+arithmetic. This elementary substitute preserves quasipolynomial time
+for polylogarithmic block dimensions. The sharper exponents stated
+below use the cited bound.
+
+\section{The congruence as a family of hyperplanes}
+For an integer \(b\ge2\) set \(\g=(1,b,\ldots,b^{n-1})\). A power gadget represents residues modulo \(q\) by integer vectors. A residue usually has many representations. At \(t=0\) one may want the shortest representation. More generally, \(t\) specifies the point to which the representation should be as close as possible. Write
+\[
+   L_s=\{x\in\Z^n:\ip{\g}{x}\equiv s\pmod q\}.
+\]
+The zero residue gives the parity-check power-gadget lattice. The other residues give its translates. We use ordinary squared Euclidean distance. The arithmetic counts include exact comparisons and integer rounding. Targets are rational for bit-complexity statements.
+
+Power gadgets and their direct sums are standard in lattice cryptography \cite{mp,gmp}. Micciancio gives an \(O(n)\) exact nearest-point algorithm for the parity-check gadget when \(q=b^n\), and asks whether polynomial or linear time extends to arbitrary moduli \cite[Theorem 4.3 and Section 8]{mic}. Earlier arbitrary-modulus gadget methods include bounded-distance decoding and sampling \cite{gmp}. The result below answers the polynomial-time question for the parity-check lattice at every fixed base and its standard digit length. We also give the dependence on a variable base and on a freely chosen dimension. Computing a closest point in its dual, also called the generator gadget up to scaling, is a separate problem.
+
+\begin{theorem}\label{thm:scalar}
+Let \(q,b\ge2\) and \(n\ge1\). Put \(S=\|\g\|^2=(b^{2n}-1)/(b^2-1)\). An exact closest vector to \(t\) in \(L_s\), its squared distance and the number of ties can be found deterministically in
+\[
+ O\!\left(n\left[1+\frac{(b+1)\sqrt{nS}}{q}\right]\right)
+\]
+arithmetic operations. For \(q\ge b^{n-1}\) this is \(O(bn^{3/2})\). All intermediate numbers have polynomial bit length for rational input. An exact shortest nonzero vector of \(L_0\) and the number of shortest vectors take \(O(n[1+\sqrt{(b^2+1)S}/q])\) operations, hence \(O(bn)\) when \(q\ge b^{n-1}\).
+\end{theorem}
+
+The dependence on the numerical base matters if it is an input. At standard length the bound is polynomial for polynomial-size \(b\) and quasipolynomial for quasipolynomial-size \(b\). At \(q=b^n\) the earlier linear-time algorithm gives the better bound. For a much longer gadget at a fixed modulus, the layer count can grow. The algorithm permits even and composite moduli.
+
+\paragraph{Solving one equality.}
+Fix \(M\equiv s\bmod q\) and suppose \(n\ge2\). Let \(E\) have columns \(b e_j-e_{j+1}\) for \(0\le j<n-1\), where \(e_j\) denotes a coordinate vector. Then
+\[
+       \{x\in\Z^n:\ip{\g}{x}=M\}=M e_0+E\Z^{n-1}.
+\]
+The columns have zero evaluation and are independent. Starting at the last coordinate of a zero-evaluation word, subtract integer multiples of the columns to eliminate all but the first coordinate, which must then be zero. The continuous projection of \(t\) onto this hyperplane is
+\[
+              y=t+\frac{M-\ip{\g}{t}}{S}\,\g .
+\]
+Solve \(Ec=y-Me_0\) from the last coordinate backwards. This gives a center for the search in each integer coordinate.
+
+\begin{lemma}\label{lem:box}
+For every closest point \(M e_0+Ez\) in the layer,
+\[
+           |z_j-c_j|\le \frac{b^2+1}{2(b-1)^2}\le\frac52
+                     \qquad(0\le j<n-1).
+\]
+\end{lemma}
+\begin{proof}
+The term of the squared distance that varies with \(z\) is \((z-c)^{\mathsf T}G(z-c)\), where \(G=E^{\mathsf T}E\) has diagonal \(b^2+1\) and two neighboring diagonals \(-b\). Comparing \(z\) with \(z+e_j\) and \(z-e_j\) gives \(|(G(z-c))_j|\le(b^2+1)/2\). At a coordinate maximizing \(|z_j-c_j|\), the diagonal exceeds the sum of the absolute off-diagonal entries by at least \((b-1)^2\). This gives the bound.
+\end{proof}
+
+List the at most six integers in each interval. The first coordinate of a candidate word is \(M+bz_0\), its interior coordinates are \(bz_i-z_{i-1}\), and its last is \(-z_{n-2}\). For each value of \(z_i\), keep the least cost of a path ending there by trying the preceding values and adding the squared error in the new coordinate. Finally add the last coordinate's cost. A predecessor at every step returns a witness. Adding multiplicities when costs tie counts every nearest point, since each complete path is a distinct word and the lemma retained every optimum. An interior step has at most 36 transitions.
+
+\paragraph{How many equalities?}
+Choose \(M_0\equiv s\bmod q\) nearest to \(\ip{\g}{t}\), solve this first equality, and let \(B\) be its optimal squared cost. Discard any layer with \((M-\ip{\g}{t})^2>SB\) by orthogonal projection. Rounding the \(n-1\) entries of \(c\) in the first layer gives a bound on \(B\). The matrix \(E\) is the difference of two coordinate embeddings with coefficients \(b\) and \(1\), hence \(\|E\|_2\le b+1\). The normal and in-plane errors are orthogonal, so
+\begin{equation}\label{eq:cover}
+        B\le\frac{q^2}{4S}+\frac{(b+1)^2(n-1)}4 .
+\end{equation}
+Consequently there are at most \(1+\sqrt{1+(b+1)^2(n-1)S/q^2}\) candidate layers, including boundary ties. Price them and choose the best. For \(q\ge b^{n-1}\), \(\sqrt S/q\le b/\sqrt{b^2-1}\). For \(n=1\) ordinary rounding to \(s+q\Z\) suffices.
+
+For shortest vectors the zero layer needs its best nonzero word. With zeros appended to the two ends of \(z\),
+\[
+      \|Ez\|^2=(b-1)^2\|z\|^2+b\sum_{i=0}^{n-1}(z_i-z_{i-1})^2,
+             \qquad z_{-1}=z_{n-1}=0 .
+\]
+The differences of a nonzero word sum to zero and include at least two nonzero integers. Thus the zero-layer minimum is \(b^2+1\), with exactly the \(2(n-1)\) signed columns as minimizers. Use this value for \(B\) and price the other layers at \(t=0\). When \(n=1\) the shortest points are \(\pm q\). This proves the two operation bounds. With rational targets one common denominator suffices. Projection and backward substitution involve powers of \(b\) with \(O(n\log b)\) bits. Starting at \(M_0\), the search can stop in either direction using a comparison of integer squares. Costs and path counts have polynomial bit length.
+
+\section{When the coefficients belong to another lattice}
+
+One can replace each integer digit by a point of a Euclidean lattice \(D\). The target is now a sequence of vectors, and the objective is the sum of their squared errors. This gives the tensor-product problem discussed for nonorthogonal factors in \cite[Section 8]{mic}. A basis for \(D\) is supplied. If necessary, first project the targets onto its real span. The discarded squared distance is a known constant.
+
+\begin{theorem}\label{thm:tensor}
+Let \(D\) be any rank-\(m\) Euclidean lattice with a rational coordinate basis. For \(s\in D\), an exact closest point in
+\[
+       \{(x_0,\ldots,x_{n-1})\in D^n:\ \sum_i b^i x_i\in s+qD\}
+\]
+and an exact shortest nonzero vector at \(s=0\) take
+\[
+       2^{O(m)}\left(1+(b+1)\sqrt{nS}/q\right)^{O(m)}\poly(\beta)
+\]
+deterministic bit operations, where \(\beta\) is the full input length. At standard digit length the bound is \((nb)^{O(m)}\poly(\beta)\). Thus for fixed base the time is polynomial for fixed \(m\), and quasipolynomial for \(m\) polylogarithmic in \(\beta\). The zero-residue lattice is \(L_0\otimes D\), as is seen by expanding each \(x_i\) in a basis of \(D\).
+\end{theorem}
+
+\begin{proof}
+Write \(\V(D)\) for the points in the span of \(D\) at least as close to zero as to any other member of \(D\). This Voronoi cell is convex, symmetric about zero, and characterized by \(2|\ip{y}{u}|\le\|u\|^2\) for all \(u\in D\). We use a simple way to cover the lattice points in a translate \(c+k\V(D)\). Pick an integer \(T>k\). In each of the \(T^m\) cosets of \(TD\) in \(D\), compute one closest point to \(c\). Every point in the translate occurs in this list because its displacement is strictly inside \(T\V(D)\) and it is the unique closest member of its coset. The list may contain further points, all of which belong to \(D\). Constructing it takes \(T^m2^{O(m)}\poly(\beta,\log T)\) bit operations by exact CVP in dimension \(m\) \cite{mv}.
+
+Let \(x\) be an optimum and \(h_i=x_i-t_i\). For \(u\in D\setminus\{0\}\), the scalar vector with coordinates \(\ip{h_i}{u}/\|u\|^2\) belongs to \(\V(L_0)\). Indeed every \(v\in L_0\) gives two admissible moves \(x\pm v\otimes u\). Comparing costs gives the defining inequalities for \(\V(L_0)\). For a target in \(\V(L_0)\), zero is closest, so equation~\eqref{eq:cover} bounds the squared radius of the cell by \(R_0^2=q^2/(4S)+(b+1)^2(n-1)/4\). By Cauchy--Schwarz, for every \(u\in D\),
+\[
+  2\left|\left\langle\frac{\sum_i b^i h_i}{q},u\right\rangle\right|
+    \le K\|u\|^2,\qquad
+      K=\sqrt{1+(b+1)^2(n-1)S/q^2}.
+\]
+Here \(K=2\sqrt S\,R_0/q\). The layer label \((\sum_i b^i x_i-s)/q\) therefore lies in \(c_0+K\V(D)\), with \(c_0=(\sum_i b^i t_i-s)/q\). Taking \(T=\lfloor K\rfloor+1\) gives a list covering every optimal layer, regardless of the shape of \(D\).
+
+In a fixed layer \(\sum_i b^i x_i=M\), write \(x=M e_0+Ez\) with \(z\in D^{n-1}\), where \(M e_0\) means \((M,0,\ldots,0)\). Projection yields real vector centers \(c_j\) exactly as in the scalar problem. Put \(w=z-c\). Comparing a layer optimum with the moves \(z_j\mapsto z_j\pm u\) for all \(u\in D\) gives \((Gw)_j\in(b^2+1)\V(D)\). The largest absolute row sum of \(G^{-1}\) is at most \((b-1)^{-2}\). Indeed, choosing a coordinate of largest magnitude in any scalar vector \(a\) gives \(\|Ga\|_\infty\ge(b-1)^2\|a\|_\infty\). By convexity and symmetry of the cell this gives \(w_j\in5\V(D)\). Use \(T=6\) to obtain at most \(6^m\) candidates at each position. Apply the same path minimization with vector-valued transitions and Euclidean squared costs. Every candidate word is feasible and every optimum appears. There are at most \(T^m\) outer classes, and each uses at most \(n6^m\) local closest-point calls and \(n6^{2m}\) transitions. This proves the CVP assertion. The case \(n=1\) is a single call on \(qD\).
+
+For SVP first compute a shortest pure tensor, meaning \(v\otimes u\) with nonzero \(v\in L_0\) and \(u\in D\). This takes the scalar shortest-vector algorithm and one rank-\(m\) SVP call. Every nonzero tensor of matrix rank one is a pure tensor because in integral bases its columns are integer multiples of a single primitive integer column. For any shortest tensor of matrix rank at least two, none of the pure-tensor moves used above can send it to zero. All the same comparisons therefore hold. Run the layer and position searches at target zero, keeping a flag that requires at least one nonzero physical coordinate. Compare their best nonzero output, if any, with the pure-tensor incumbent. This covers both cases.
+\end{proof}
+
+There is a simpler shortest-vector result for small bases, valid for every dimension of \(D\). Write \(\mu\) for squared minimum. For \(2\le b\le6\), every shortest vector in \(L_0\otimes D\) is a pure tensor and \(\mu(L_0\otimes D)=\mu(L_0)\mu(D)\). This is a consequence of Kitaoka's theorem that a factor of rank at most 43 has only pure shortest tensors \cite{kit}. For \(n\ge2\), we have \(\mu(L_0)\le b^2+1\le37\). The product of two shortest vectors is an incumbent, so a shortest tensor has at most 37 nonzero physical rows, each costing at least \(\mu(D)\). Restrict \(L_0\) to the coordinates in their support by requiring zeros elsewhere. Expansion in a basis of \(D\) shows that the tensor belongs to the product with this restricted lattice. It is still shortest there, and the first factor now has rank at most 37. The case \(n=1\) is immediate. This identity reduces tensor SVP to the two separate minima. Finding a shortest vector of an arbitrary \(D\) retains its own complexity.
+
+\section{Two strings coupled by one multiplier}\label{sec:two-strings}
+
+Write \(X=x(b)=\sum_{i<n}x_i b^i\) and \(Y=y(b)\) for the evaluations
+of two integer strings. A unit \(A\bmod q\) defines the full lattice
+\[
+   \Lambda_{b,q,A}=\{(x,y)\in\Z^{2n}: X\equiv AY\pmod q\}.
+\]
+Both strings have ordinary Euclidean cost. Given a target \(t\) and
+a squared radius \(R\), decision-CVP asks whether
+\(\|w-t\|^2\le R\) for some \(w\in\Lambda_{b,q,A}\).
+With \(\phi(x,y)=X-AY\), an integer basis consists of \(qe_0\) and
+\(e_j-(\phi(e_j)\bmod q)e_0\) for \(1\le j<2n\), since the
+coefficient of the first coordinate is one.
+
+\begin{theorem}\label{thm:two-strings}\label{thm:digit-pair-hardness}
+Decision-CVP is NP-complete in each of the three families
+\[
+ (b,q)=(2,2^n),\qquad (2,2^n+1),\qquad (3,(3^n+1)/2),
+\]
+with \(n\) a power of two and \(A\) a unit. The targets use only
+\(0,1/2,1\). The reduction fixes the lattice and radius for each
+part size in the source matching problem. Only the target depends
+on the allowed triples.
+The first and third families have the standard length
+\(n=\lceil\log_b q\rceil\). In the second family that length is \(n+1\).
+\end{theorem}
+
+We reduce three-dimensional matching \cite{karp}. Micciancio studied
+the fixed-lattice question for general CVP \cite{cvpp}, and Matsui
+proved hardness for restoring missing digits in schoolbook
+multiplication at fixed bases of at least three \cite{matsui}.
+Liu, Feng and Pan used products to check incidences
+and a fixed list of triples to encode the instance in a target mask
+\cite[Sections 3.1 and 4]{liu}. Here three groups of digits in a
+single integer product check the three matching constraints.
+
+\begin{proof}
+Identify each of the three parts with \(D=\{0,\ldots,d-1\}\). The
+input specifies a subset of the \(v=d^3\) triples \(j\in D^3\).
+A perfect matching selects allowed triples so that each element of
+each part appears exactly once. Set \(c=2d+1\), \(w=(1,c,c^2)\),
+\(\alpha(j)=w\cdot j\), and \(F=(d-1)(1+c+c^2)\). Choose the least
+\(L\ge1\) with \(Z=b^L>d^2\). For a Boolean choice \(\epsilon_j\)
+of triples, form
+\[
+ Y=\sum_{j\in D^3}\epsilon_j Z^{\alpha(j)},\qquad
+ C_\ell=\prod_{t\ne\ell}\sum_{h=0}^{d-1} Z^{w_t h},\qquad
+ A_0=1+\sum_{\ell=1}^3 Z^{B_\ell} C_\ell,\quad B_\ell=\ell(2F+1).
+\]
+The low digits of \(A_0Y\) represent \(Y\). Band \(\ell\) occupies
+base-\(Z\) positions in \([B_\ell,B_\ell+2F]\), disjoint from the
+other bands and the low digits. Its offsets have the form
+\(\sum_t w_t k_t\), with \(k_\ell=j_\ell\) and
+\(k_t=j_t+h_t\le2d-2<c\) for \(t\ne\ell\). The offset therefore
+determines all three \(k_t\). Each selected \(j\) with the given
+\(j_\ell\) contributes at most once, because \(j\) then determines
+the two \(h_t\). Every coefficient is at most \(d^2<Z\), so there
+are no carries between these digits. In particular the digit at
+\[
+  B_\ell+w_\ell a+\sum_{t\ne\ell}w_t(d-1)
+  \qquad (a\in D)
+\]
+counts precisely the selected triples with \(j_\ell=a\), since each such
+triple contributes with \(h_t=d-1-j_t\). In a perfect matching every
+coefficient throughout each band is zero or one, since its prescribed
+\(j_\ell\) occurs in just one selected triple.
+
+Take the least power of two
+\(n\ge\max\{64,8v,32L(B_3+2F+2)\}\).
+For \(q=2^n\), take the odd multiplier \(A=A_0\). For either remaining
+modulus use \(A=A_0+b^e\) for the least \(n/2\le e<3n/4\) with
+\(\gcd(A,q)=1\). Such an exponent can be found by scanning gcds.
+Indeed \(q\) is odd, and each prime \(p\mid q\) gives \(b\) order
+\(2n\) modulo \(p\), because \(b^n=-1\bmod p\) and \(n\) is dyadic.
+Thus \(p\ge2n+1\) and excludes at most one candidate exponent.
+There are fewer than \(n/4\) distinct prime divisors, since
+\(q\le3^n\) and \(2n+1>3^4\). The extra term places isolated bits at
+\(e+L\alpha(j)\), above the original digits and below \(7n/8\).
+In all cases \(0\le AY<b^{7n/8}<q\) and its \(v\) highest digit
+positions are zero, since \(v\le n/8\).
+The dimension is \(O(d^3\log(2d))\), all integers have
+\(O(n)\) bits, and all parameters so far depend only on \(d\) and the
+chosen family.
+
+A target entry \(1/2\) allows either zero or one at its minimum
+squared cost \(1/4\). An entry zero or one pins that digit at cost zero.
+In \(y\), allow a bit at \(L\alpha(j)\) for each allowed triple and pin all
+other digits to zero. In \(x\), pin the \(L\) base-\(b\) digits of each
+of the \(3d\) displayed count positions to \((1,0,\ldots,0)\), least
+significant first. Assign the \(v\) highest positions bijectively to
+the triples in lexicographic order. Pin each to zero if its triple is
+allowed, and allow a bit otherwise. Allow a bit at all remaining positions of \(x\).
+There are exactly \(n-3dL\) half entries across the two strings,
+so set \(R=(n-3dL)/4\). A word within this squared radius must attain
+each coordinate minimum. Every resulting Boolean \(x\) satisfies
+\(0\le X<q\), since its maximum is \(2^n-1\) in binary and
+\((3^n-1)/2=q-1\) in ternary. Thus the congruence forces the integer
+equality \(X=AY\). Its pinned blocks demand precisely one selected
+triple through each element. Conversely a perfect matching gives Boolean
+digits at every position of \(AY\), satisfies all pins and attains \(R\).
+A candidate within the input radius has polynomial coordinate bit
+length and can be checked directly, giving NP membership.
+\end{proof}
+
+In the odd binary case these graphs even have a two-column basis
+over the dyadic cyclotomic ring \(R=\Z[\zeta]\), with \(\zeta\) a
+primitive \(2n\)-th root of unity. Setting \(\zeta=2\) gives
+\(R/(2-\zeta)R\simeq\Z/(2^n+1)\Z\). The columns
+\((A,1)\) and \((2-\zeta,0)\) therefore generate the graph freely.
+Only one column couples neighboring coefficient positions.
+
+A uniform deterministic classical quasipolynomial-time decoder for any one of the three
+families would put every problem in NP in quasipolynomial time.
+Polynomial-size lattice advice and polynomial-time online decoding
+would put NP in \(\mathsf P/\mathrm{poly}\), since the length of the
+allowed-triple mask determines \(d\).
+
+Counting all tied closest points is also \(\#\mathsf P\)-hard under
+polynomial-time Turing reductions. Given a bipartite graph on two
+parts of size \(d\), allow triple \((i,j,i)\) for each edge \((i,j)\).
+A bipartite matching algorithm first tests whether a perfect matching
+exists. If it does, the squared minimum distance is \(R\), and every
+perfect matching gives exactly one nearest point because the digits
+of \(AY\) are unique. Counting these points would compute the
+permanent of the bipartite adjacency matrix \cite{valiant}. If no
+perfect matching exists, its permanent is already known to be zero.
+
+For shortest vectors there is a simpler calculation. Suppose \(q\mid b^n\),
+and take the first nonzero digit pair \((x_j,y_j)\) of a feasible word.
+Multiply its congruence by \(b^{n-1-j}\). All later terms vanish, so
+this pair alone is feasible in the last position. Euclidean costs add
+across positions. It follows that every shortest word occupies one
+position, and the squared minimum is that of the planar lattice
+\[
+   \{(u,v)\in\Z^2:u\equiv Av\pmod{q/\gcd(q,b^{n-1})}\}.
+\]
+Gauss reduction solves this planar problem in polynomial bit time,
+even for a variable base. In particular \(b=2,\ q=2^n\) and odd \(A\)
+give squared minimum two, attained by the pair \((1,1)\) in the last
+position. There is also a polynomial algorithm at every fixed base, for any
+\(q,A\) and \(n\ge2\). The word with \((b,-1)\) in the first two
+positions of one stream and zeros elsewhere has evaluation zero and
+squared norm \(b^2+1\). Enumerate all vectors through that squared norm
+and test the congruence. Each uses at most \(b^2+1\) nonzero positions
+and each entry has absolute value at most \(b\), giving
+\(n^{O(b^2)}\) trials for fixed \(b\).
+
+For an exact finite check, at \(d=2\) the eight triples give 256
+selection masks. In each of the three modulus families, the four
+perfect matchings were precisely the selections giving admissible
+products. Of the 256 possible targets, 175 attained the threshold
+and 81 did not. In a separate 16-coordinate check with \(q=256\),
+\(A=15\) and the same squared threshold \(5/4\), direct distance
+enumeration gave \(5/4\) when the sole triple was allowed and \(9/4\)
+when it was forbidden.
+
+\section{Two and three nonzero generator coefficients}
+\label{sec:three-shifts}
+
+Write \(R_n=\Z[X]/(X^n+1)\) for dyadic \(n\), with the Euclidean norm
+of the coefficient vector. Multiplication by \(X\) is the signed cyclic
+shift \(P\). Liu, Feng and Pan proved NP-completeness of exact CVP on
+principal ideals of \(R_n\), including families fixed before the target
+is given \cite{liu}. Ordentlich and Roth earlier proved hardness of
+Euclidean detection for a fixed three-term filter on a two-dimensional
+binary array \cite[Theorem~1.3]{ordroth}. Our variables range over the
+full integer lattice in a single negacyclic ring. Here three nonzero
+coefficients with fixed values suffice. The number of coefficients is sharp for a supplied generator.
+
+\begin{proposition}\label{prop:two-shift-cvp}
+Exact CVP for a principal ideal with a supplied one- or two-term rational
+generator takes deterministic polynomial time.
+\end{proposition}
+
+\begin{proof}
+A monomial gives a scaled orthogonal basis. Otherwise rotate the generator
+to \(a-bX^j\), \(0<j<n\), and put \(B=aI-bP^j\).
+Each signed cycle of \(P^j\) has even length \(m=n/\gcd(n,j)\) and sign
+product \(-1\). Its eigenvalues are the roots of \(Z^m+1\), all at
+angular distance at least \(\pi/m\) from both \(1\) and \(-1\).
+Thus on each cycle the singular values of \(B\) lie between
+\((|a|+|b|)\sin(\pi/(2m))\ge (|a|+|b|)/m\) and \(|a|+|b|\).
+For target \(T\), rounding \(s=B^{-1}T\) on this cycle gives error of
+length at most \((|a|+|b|)\sqrt m/2\). Every optimum on the cycle
+therefore has \(|x_i-s_i|\le m\sqrt m/2\). Each coordinate has
+polynomially many integer choices, and each squared residual involves
+only adjacent choices. Fix the first choice, propagate minimum costs
+along the cycle, and charge the closing edge. The cycles are independent.
+Exact rational comparisons and predecessor pointers recover a closest
+vector in polynomial bit time.
+\end{proof}
+
+\begin{theorem}\label{thm:three-shift-cvp}
+Fix an integer \(M\ge9\) and \(\delta\in\{0,1\}\). For powers of two
+\(L\ge4\), put
+\[
+ n=L^2,\quad h=L+\delta,\quad g_L=M+X+X^h,\quad
+ I_L=g_LR_n,\quad Q=8n(M+2).
+\]
+Exact decision-CVP on this family is NP-complete even for targets in
+\(Q^{-1}\Z^n\) whose coordinates are bounded by a constant depending only
+on \(M\). Finding a closest vector is NP-hard. The only shortest vectors
+of \(I_L\) are the \(2n\) signed rotations of \(g_L\), of squared length
+\(M^2+2\), and its multiplication basis attains every successive minimum.
+If \(M\) is odd and \(h=L+1\), every rational prime dividing
+\([R_n:I_L]\) splits completely in \(\Q(\zeta_{2n})\).
+\end{theorem}
+
+\begin{proof}
+Bringmann, Cabello and Emmerich prove NP-completeness of independent set
+on induced subgraphs of the triangular grid, using a polynomial-size
+grid drawing \cite[Lemma~3.1]{triangular}. In integer coordinates the
+six neighbor differences are
+\(\pm(1,0),\pm(0,1),\pm(-1,1)\). On each axis shorten gaps between
+successive occupied coordinates to at most two, preserving all unit
+and zero differences. Translate the sites into \([0,b]^2\) with
+\(b\le2|S_0|\) for the input set \(S_0\), choose the least dyadic
+\(L\ge4(b+1)\), and encode
+\((i,j)\) by \(i+hj\). Let \(S\) be the resulting site set,
+\(s=\mathbf 1_S\), and \(\alpha(S)\) its independence number.
+The encoded sites lie in the first half of the coefficient vector.
+Two differ by one of the lags \(1,h,h-1\) in absolute value exactly
+when they are grid neighbors, since their first-coordinate difference
+has magnitude at most \(b\). The spacing also excludes wraparound
+interactions on \(S\).
+
+Put \(B=MI+P+P^h\) and \(H=B^{\mathsf T}B\).
+The diagonal of \(H\) is \(D=M^2+2\), and the absolute off-diagonal
+row sum is \(r=4M+2\). On \(S\), its three nonzero off-diagonal lags
+have positive entries \(M,M,1\), respectively. Define the rational
+target \(T\) by \(2B^{\mathsf T}T=(D+1)s\). The inverse exists since
+\(\|P+P^h\|_2\le2<M\). We first establish the exact identity
+\[
+       \operatorname{dist}(T,I_L)^2=\|T\|^2-\alpha(S).
+\]
+The same localization argument will handle rounding. Write
+\(2B^{\mathsf T}T'=(D+1)s+d\), with \(\|d\|_\infty\le1/8\).
+If \(Bx\) is closest to \(T'\), testing \(x\pm e_i\) gives
+\[
+       |2(Hx)_i-(D+1)s_i-d_i|\le D .
+\]
+At a coordinate of maximum \(|x_i|\) this implies
+\(\|x\|_\infty\le(2D+1+1/8)/(2(D-r))<2\) for \(M\ge9\).
+Thus all entries are \(0,\pm1\). Off \(S\), a nonzero entry would give
+\(|(Hx)_i|\ge D-r>(D+1/8)/2\). On \(S\), a negative entry would give
+\((Hx)_i\le-D+r<0\), whereas the coordinate test gives
+\((Hx)_i\ge(1-1/8)/2\).
+Hence \(x=\mathbf 1_U\) for some \(U\subseteq S\).
+Expanding the objective gives
+\[
+ \|Bx-T'\|^2-\|T'\|^2
+   =-|U|+2\sum_{\{i,j\}\subseteq U,\ H_{ij}>0}H_{ij}
+          -\sum_{i\in U}d_i .
+\]
+If \(U\) contains an edge, deleting either endpoint strictly decreases
+this expression, since an occupied edge costs at least two. For \(T'=T\)
+we have \(d=0\), proving the identity and identifying the closest
+vectors exactly with the maximum independent sets.
+
+Now round each coordinate of \(T\) to the nearest multiple of \(1/Q\)
+to obtain \(T'\). Then \(\|d\|_\infty\le(M+2)/Q=1/(8n)\), so the
+perturbation of every binary cost is at most \(1/8\). All closest
+vectors still give maximum independent sets. In particular
+\(\alpha(S)\ge k\) if and only if
+\(\operatorname{dist}(T',I_L)^2\le\|T'\|^2-k+1/2\).
+The inverse bound \(\|(B^{\mathsf T})^{-1}\|_\infty\le1/(M-2)\)
+gives \(\|T\|_\infty\le(D+1)/(2(M-2))\). Thus the rounded numerators
+are \(O_M(n)\), and rational linear solving and rounding take
+polynomial bit time. A negative squared decision bound is an immediate
+NO instance and may be replaced by any fixed NO instance. Membership
+in NP follows by certifying an integer preimage \(x\), whose bit length
+is polynomial since \(\|Bx\|\ge(M-2)\|x\|\).
+
+Finally, every signed coordinate word has image of squared length \(D\).
+Every other nonzero integer word has image of squared length at least
+\(2(M-2)^2>D\). The \(n\) rotations giving the multiplication basis
+are independent, proving the assertion about successive minima.
+
+For the splitting assertion, write \(\zeta=\zeta_{2n}\) and suppose
+that \(M\) and \(h=L+1\) are odd. At the unique prime over two,
+\(\zeta\) reduces to one and \(g_L\) reduces to one. Let \(P_0\mid I_L\)
+lie over an odd \(p\), and write \(\alpha=\zeta\bmod P_0\) and
+\(\beta=\alpha^h\). Then \(\alpha\) has order \(2n\), since
+\(\alpha^n=-1\) and \(2n\) is a power of two. Also \(p\nmid M\):
+otherwise \(\alpha+\beta=0\) would give
+\(\alpha^{h-1}=-1\), although \(0<h-1<n\).
+For the involution \(\sigma(\zeta)=-\zeta\) we have
+\(\sigma(g_L)=2M-g_L\). Thus \(I_L\) and \(\sigma(I_L)\) are coprime.
+
+The decomposition group at \(P_0\) is generated by
+\(\zeta\mapsto\zeta^p\). If \(p\bmod 2n\) had order greater than two,
+the involution in its cyclic subgroup would be an even power of \(p\),
+and hence \(1\bmod4\). The only nonidentity involution \(1\bmod4\) is
+\(1+n\bmod 2n\), as follows from factoring \(u^2-1\). This would place
+\(\sigma\) in the decomposition group, contrary to coprimality.
+The involution \(1+n\) itself is excluded for the same reason. The two
+remaining possibilities other than \(1\) are \(-1\) and \(n-1\).
+In these cases, respectively, put \(s_0=1\) and \(s_0=-1\).
+Then \(\alpha^p=s_0/\alpha\) and \(\beta^p=s_0/\beta\), since \(h\)
+is odd. Applying Frobenius to \(\alpha+\beta=-M\) gives
+\(s_0(\alpha+\beta)/(\alpha\beta)=-M\). As \(p\nmid M\), this forces
+\(\alpha^{h+1}=\alpha\beta=s_0\), impossible for \(0<h+1=L+2<n\).
+Consequently \(p\equiv1\bmod 2n\), which proves complete splitting.
+\end{proof}
+
+For arbitrary rational targets on this trinomial family, exact CVP also
+has a \(2^{O(\sqrt n)}\) algorithm up to polynomial bit cost. At an
+optimum the coordinate test gives
+\(\|x-B^{-1}T\|_\infty\le D/(2(D-r))<1\), so each coordinate has at
+most two possible integers. Every interaction spans at most \(h\)
+positions in cyclic order. Fix the first \(h\) labels, retain the last
+\(h\) in each subsequent dynamic-programming state, and charge closing
+interactions with their original signs.
+
+For \(h=L=4\) in degree 16, an exact enumeration checked all 512 masks in a
+three-by-three patch for \(g=9+X+X^4\). It recovered all 1,132 closest
+vectors across the exact targets. Rounding the target coordinates to
+denominator 705 kept the predicted independence number for every mask
+and broke nearest-point ties on 305 of them. The shortest shell had
+32 vectors of squared length 83. For the completely split choice
+\(h=5\) at the same degree, 15 further masks gave all 24 predicted
+closest points. The ideal norm is \(193\cdot276449\cdot34815041\);
+each factor is prime and congruent to one modulo 32. 
+
+For odd \(M\) and \(h=L+1\), one can also compute the minimum cost
+of removing the part extended from a proper standard subfield
+\(E=\Q(\zeta^{\,e})\), where \(e\mid n\) and \(e\ge2\).
+The involution \(\sigma\) fixes \(E\). Over each prime of \(E\),
+every \(P_0\) of positive valuation in \(I_L\) is paired with a
+distinct \(\sigma(P_0)\) of valuation zero. At least half of the
+valuations upstairs are therefore zero. Zero is a median, so subtracting
+a common integer valuation cannot decrease the sum of their absolute
+values. Writing \(p(P_0)\) for the rational prime below \(P_0\), the
+least residual product of rational primes, counted with absolute
+valuation multiplicity over all odd prime ideals, is consequently
+\[
+    \prod_{P_0\mid I_L} p(P_0)^{v_{P_0}(I_L)}
+      =[R_n:I_L]=|\det B|\ \ge (M-2)^n .
+\]
+The equality uses complete splitting; the bound follows from the
+least singular value of \(B\).
+
+\section{Exact shortest vectors for trinomials of bounded coefficient height}
+\label{sec:trinomial-svp}
+
+Let \(R=\Z[\zeta]\), where \(\zeta=\zeta_{2n}\) and \(n\) is a power
+of two. Write \(\|x\|\) for the Euclidean norm in the power basis.
+For three rational coefficients their \emph{primitive height} \(H\)
+is the largest absolute coefficient after clearing denominators and
+dividing by the common integer content. These operations scale all
+lengths equally. When the height is fixed independently of the degree,
+one can already enumerate integral ideal words through the squared
+length of the generator. The question here is how to handle growing
+height while allowing the three positions to be arbitrarily far apart.
+
+\begin{theorem}\label{thm:trinomial-svp}
+Given a generator \(g\) of three nonzero terms in distinct coefficient
+positions, an exact shortest vector of \(gR\) can be found
+deterministically in
+\[
+       \exp\!\bigl(O(\log^2(2H)\log^2(2n))\bigr)\operatorname{poly}(\beta)
+\]
+bit operations, where \(\beta\) is the input bit length. In particular
+the time is quasipolynomial for \(\log(2H)=(\log n)^{O(1)}\), without
+restrictions on the three positions. More precisely, if \(A\) is the
+largest coefficient magnitude after primitive normalization, put
+\[
+ k=\min\{j\ge0: \min_\sigma|\sigma(g)|\ge A\,2^{-j}\},
+\]
+using the normalized \(g\). The time is
+\(\exp(O((1+k)\log(2n)+(1+k)^2))\operatorname{poly}(\beta)\). If the largest magnitude
+is at least the sum of the other two, the time is polynomial regardless
+of \(H\).
+\end{theorem}
+
+\begin{proof}
+Multiplying by a signed monomial and absorbing coefficient signs into
+the remaining monomials gives \(g=A+B U+C V\), with \(A\ge B\ge C>0\).
+The signed monomials \(U,V\) act by isometries. The word \(g\) gives the
+squared incumbent \(D=A^2+B^2+C^2\). We search for a nonzero multiplier
+\(x\) with \(\|gx\|^2\le D\). For any \(F\in R\), the pointwise
+bound \(|\sigma(F)|\le b|\sigma(g)|/A\) at all embeddings implies
+\(\|Fx\|\le b\|gx\|/A\) by the Fourier expression for the coefficient
+norm. If \(F\ne0\), a bound \(\|Fx\|^2\le J\) thus gives a finite
+search. List nonzero integral \(y\) of squared norm at most \(J\),
+form \(x=y/F\) in the field, retain the integral \(x\), and compare
+\(\|gx\|^2\). There are at most \((2n+1)^{\lfloor J\rfloor}\)
+candidates, since \(\|y\|_1\le\|y\|^2\).
+
+When \(A\ge B+C\), take \(F=(1+U)^2\), which is nonzero since \(U\)
+is nonconstant. Write \(u=\sigma(U), v=\sigma(V)\). As \(|1+u|\le2\),
+\[
+ \operatorname{Re}\sigma(g)
+ =A-B-C+\tfrac B2|1+u|^2+\tfrac C2|1+v|^2
+ \ \ge\ \tfrac{A+B-C}{4}|1+u|^2
+ \ \ge\ \tfrac A4 |\sigma(F)|.
+\]
+Here \(D\le2A^2\), so \(J=32\) suffices, including the collinear
+boundary \(A=B+C\).
+
+Suppose henceforth \(A<B+C\). The rational number
+\(s=(C^2-A^2-B^2)/(AB)\) lies in \((-2,-1]\).
+The triangle and reverse triangle inequalities give
+\[
+ \left|u+u^{-1}-s\right|
+ =\frac{\big|\,|A+Bu|^2-C^2\big|}{AB}
+ \le \frac{A+B+C}{AB}\,|\sigma(g)|
+ \le 6\,|\sigma(g)|/A ,
+ \tag{*}
+\]
+since \(B>A/2\). To compute \(k\) exactly, use the integral multiplication
+matrix \(G\) of \(g\). Test whether \(4^jG^{\mathsf T}G-A^2I\) is
+positive semidefinite, for increasing \(j\) from zero. This rational
+test is polynomial, for example by the coefficients of the characteristic
+polynomial of the negative of this symmetric matrix. Its eigenvalues
+are real, so its characteristic polynomial has all coefficients
+nonnegative exactly when it has no positive root. Since
+\(|\det G|\ge1\) and every singular value is at most \(3H\),
+\(k=O(n\log(2H))\); computing it takes polynomial bit time.
+
+We construct a finite list of integer polynomials. For each minimizing
+\(x\), at least one polynomial in the list will send \(x\) to a word
+of squared length \(O(1+k)\). The choice may depend on \(x\).
+Put \(t=30(k+1)\) and \(\gamma=2^{-k}\). Starting at
+\(q_{-2}=q_{-1}=0\), build a binary tree of depth \(t\). At step \(j\)
+take the representative \(r\in[-1/2,1/2)\) of
+\(s q_{j-1}-q_{j-2}\) modulo one. Set \(q_j=r+1\) or \(r-1\), with
+respective probabilities \((1-r)/2\) and \((1+r)/2\). The algorithm
+visits both branches. These probabilities give conditional mean zero,
+a bound \(|q_j|\le3/2\), and probability at most \((3/4)^t\) for any
+one path. Form its two polynomials
+\[
+ Q(Z)=\sum_{j=0}^{t-1}q_j Z^j,\qquad
+ P(Z)=\sum_{j=0}^{t-1}(q_j-sq_{j-1}+q_{j-2})Z^j .
+\]
+The coefficients of \(P\) are integers. The product
+\((1-sZ+Z^2)Q\) differs from \(P\) only in the last two terms, with
+coefficients \(q_{t-2}-s q_{t-1}\) and \(q_{t-1}\).
+
+Fix a minimizing \(x\). Conditional mean zero gives
+\(\mathbb E(q_iq_j)=0\) for \(i<j\). Consequently
+\(\mathbb E|Q(u)|^2\le9t/4\) at every point of the unit circle.
+Averaging over embeddings and applying Markov's inequality shows that
+paths of total probability at least one half satisfy
+\(\|Q(U)gx\|^2\le (9t/2)\|gx\|^2\).
+Partition the square of terminal states \((q_{t-2},q_{t-1})\) into at
+most \(16\gamma^{-2}\) boxes of side at most \(\gamma\).
+There are at least \((4/3)^t/2>16\gamma^{-2}\) good paths, so two
+distinct good paths land in one box. Write \(\Delta\) for their
+difference. Their first different step has coefficient difference two
+in absolute value in \(\Delta P\). Thus if
+\([\Q(U):\Q]\ge t\), the integral element \(F=\Delta P(U)\) is nonzero.
+On the unit circle the last two terms of the difference have magnitude
+at most \(4\gamma\) in total. Also
+\(|1-su+u^2|=|u+u^{-1}-s|\). By \((*)\) and
+\(\gamma\|x\|\le\|gx\|/A\),
+\[
+ \|Fx\|\le \frac6A\|\Delta Q(U)gx\|+4\gamma\|x\|
+        \le \bigl(12\sqrt{9t/2}+4\bigr)\|gx\|/A .
+\]
+Since \(D\le3A^2\), the promised squared length follows. Try every
+pair of distinct paths ending in one box, then enumerate integral
+outputs through that bound and divide by \(F\). There are at most
+\(4^t\) pairs. All the rational states have bit length
+\(O(t\log(2H)+\log(2t))\), since their denominators divide successive
+powers of the denominator of \(s\). This branch costs
+\(n^{O(1+k)}\operatorname{poly}(\beta)\).
+
+It remains to handle \([\Q(U):\Q]<t\), where polynomial
+evaluation could give zero. Write \(U=\pm\zeta^a\), \(0<a<n\), and
+put \(m=n/\gcd(n,a)\). Then \(U\) has order \(2m\), its field
+has degree \(m\), and its underlying permutation partitions the
+coefficient positions into cycles of size \(m<t\). In this branch
+the polynomial construction can be skipped. Each coordinate of a multiplier
+through the incumbent has magnitude at most
+\(\sqrt D\,2^k/A\le\sqrt3\,2^k\). Enumerate the resulting integral
+labels on each \(m\)-site block, at most \(2^{O((k+1)m)}\) per block.
+Multiplication by \(V\) permutes the blocks. Within each cycle of
+blocks, a residual block of \(gx\) depends only on its own label and
+the preceding one, with the signs given by the original shifts.
+Fix the first label, minimize the squared residual along the cycle by
+dynamic programming, and include its closing contribution. A flag
+records whether a nonzero label has occurred. A one-block cycle can
+be priced directly. The cycles have additive costs, so the least of
+their nonzero optima is the full minimum. Storing predecessors gives
+a witness. This branch costs \(2^{O((1+k)^2)}\operatorname{poly}(n,\beta)\)
+and applies also when \(t\) exceeds the ambient degree.
+
+Finally we bound \(k\) by the primitive height in the strict triangle
+case. Let \(\eta,\eta^{-1}\) be the roots of \(Z^2-sZ+1\), both on the
+unit circle. They generate a quadratic field. Their absolute
+logarithmic Weil height is at most \(\log H\), since their primitive
+quadratic has leading coefficient at most \(AB\le H^2\).
+Take \(N=2n\). If \(\eta\) is a root of unity, its trace \(s\) is a
+rational integer, hence \(s=-1\). Its order is then three and
+\(|\eta^N-1|=\sqrt3\). Otherwise choose the principal logarithm of
+\(\eta\) and \(l\in\Z\) such that
+\(\Lambda=N\log\eta-2l\log(-1)\) has magnitude at most \(\pi\), with
+\(\log(-1)=i\pi\). This form is nonzero, and \(|2l|\le N+1\).
+The two-logarithm theorem of Baker and W\"ustholz \cite{bakerwustholz}
+gives the explicit weaker bound
+\[
+ \log|\Lambda|>
+  -C_{\rm BW}\,(\log H+\pi)\,\pi\,\log(2N+2),
+ \qquad C_{\rm BW}=18\cdot3!\cdot2^3\cdot64^4\log 8 .
+\]
+Indeed the degree is two, the two logarithmic height parameters may be
+bounded by \(\log H+\pi\) and \(\pi\), and the integer coefficients by
+\(2N+2\). Since \(|\eta^N-1|\ge2|\Lambda|/\pi\), both cases give
+\(|\eta^N-1|\ge\exp[-O(\log(2H)\log(2n))]\).
+For every \(N\)-th root \(u\), the difference of \(N\)-th powers yields
+\(|u-\eta^{\pm1}|\ge|\eta^N-1|/N\). Thus
+\[
+       |u+u^{-1}-s|
+       =|u-\eta|\,|u-\eta^{-1}|
+       \ge (|\eta^N-1|/N)^2 .
+\]
+Combining this with \((*)\) bounds \(k\) by
+\(O(\log(2H)\log(2n))\), as required.
+\end{proof}
+
+In degree eight, \(g=3+2X+2X^2\) has squared length 17. Independent
+exact sphere enumeration gives squared minimum nine, attained by a
+multiplier with five nonzero coefficients. For that word the recurrence
+at depth six gives 64 paths. Direct rational summation gives
+\(\mathbb E\|Q(X)gx\|^2=50571/1024\), and all 64 paths satisfy the
+two-term endpoint identity above. This finite check uses a shorter tree
+than the worst-case bound.
+
+\subsection{One dominant coefficient suffices in any support size}
+\label{sec:dominant-svp}
+
+Suppose a coefficient of \(g\) has magnitude \(A\) at least the sum of
+the magnitudes of all its other coefficients. There can be arbitrarily
+many of them, and equality is allowed. A signed rotation puts the
+dominant term at the constant coefficient, with positive sign. Write
+\[
+ g/A=1-\sum_i p_i U_i,\qquad p_i>0,\quad
+ \delta=1-\sum_i p_i\ge0,
+\]
+where the \(U_i\) are signed nonconstant powers of \(X\). Draw an
+element \(F\) from the list \(1-U_i\) with respective probabilities
+\(p_i\), taking \(F=1\) with the remaining probability \(\delta\).
+Every listed element is nonzero in the field \(\Q[X]/(X^n+1)\).
+
+\begin{proposition}\label{prop:dominant-svp}
+For a supplied nonzero rational generator with a dominant coefficient,
+a deterministic algorithm lists the entire shortest shell in polynomial
+bit time, uniformly in its coefficients, positions and degree.
+\end{proposition}
+
+\begin{proof}
+At each complex embedding, writing \(u_i\) for the value of \(U_i\),
+\[
+ \mathbb E|F|^2=\delta+\sum_i p_i|1-u_i|^2
+               =2\operatorname{Re}(g/A)-\delta\le 2|g|/A.
+\]
+Let \(F'\) be an independent draw. The coefficient norm squared is
+the average of squared absolute values over the embeddings, by
+orthogonality of the powers of \(X\). Consequently
+\[
+ \mathbb E\|FF'x\|^2\le 4\|gx\|^2/A^2.
+\]
+The incumbent \(g\) has squared norm at most \(2A^2\). For each
+shortest \(gx\) there is therefore a pair in the list for which
+the nonzero integral word \(y=FF'x\) has squared norm at most eight.
+Try all pairs and all such \(y\), form \(y/(FF')\) by rational linear
+algebra, and retain it if its coefficients are integers. Evaluate each
+retained word in the original metric and keep all minimizers.
+There are at most \(n^2\) pairs of positive-probability choices and
+\((2n+1)^8\) words, since an integer vector of squared norm at most
+eight is a sum of at most eight signed coordinate vectors. The
+probabilities serve only to prove coverage. The algorithm uses exact
+rational arithmetic of polynomial bit length.
+\end{proof}
+
+The supplied generator itself can miss the minimum. In degrees
+\(n\ge4\) take \(g=2-X-X^{-1}=(1-X)(1-X^{-1})\), of squared length
+six. Both \(1-X\) and \(1+X\) generate the same ideal: their quotients
+are given by the same evaluation map to \(\mathbb F_2\). Thus
+\(gR=(1-X^2)R\) has a vector of squared length two, and its
+properness excludes the signed monomials of squared length one.
+
+\subsection{Arbitrary coefficient heights at all but one orbit of placements}
+\label{sec:trinomial-placements}
+
+Even without a height bound, at most one orbit of placements can escape
+the quasipolynomial estimate for fixed coefficient magnitudes. Normalize
+as in Theorem~\ref{thm:trinomial-svp} and fix \(A\ge B\ge C>0\).
+A placement is the ordered pair of signed powers \((U,V)\), with
+\(1,U,V\) in distinct coefficient positions. The Galois group acts by
+simultaneously raising \(U,V\) to an odd power. For \(A\ge B+C\) all
+placements are already covered by Proposition~\ref{prop:dominant-svp}.
+In the strict triangle case, outside at most one orbit,
+\(\min_\sigma |\sigma(g)|\ge A/(4n^2)\).
+Theorem~\ref{thm:trinomial-svp} then gives deterministic classical time
+\(\exp(O(\log^2(2n)))\operatorname{poly}(\beta)\) for a supplied
+generator of arbitrary height.
+
+Write \(\epsilon=1/(4n^2)\). In a bad embedding put
+\(u=\sigma(U),v=\sigma(V)\), so \(|A+Bu+Cv|<\epsilon A\).
+Both \(u,v\) are nonreal \(2n\)-th roots. Hence
+\(B>A/2\) and \(|A+Bu|\ge B|\operatorname{Im}u|\ge A/n\), using
+\(\sin(\pi/n)\ge2/n\). In particular \(C>A/(2n)\).
+For any bad pair, inequality \((*)\) in the theorem gives
+\[
+ \left|u+u^{-1}-\frac{C^2-A^2-B^2}{AB}\right|<6\epsilon .
+\]
+Distinct values \(2\cos(j\pi/n)\), \(0\le j\le n\), differ by
+at least \(4\sin^2(\pi/(2n))\ge4/n^2>12\epsilon\).
+Thus the trace selects \(u\) up to complex conjugation. Conjugate a
+second bad pair if necessary to give it the same \(u\). Its other
+component \(v'\) then satisfies \(C|v-v'|<2\epsilon A\), so
+\(|v-v'|<4n\epsilon=1/n\). Distinct \(2n\)-th roots are separated
+by at least \(2\sin(\pi/(2n))\ge2/n\). Hence \(v=v'\). Pulling the
+pair back under all embeddings gives at most one Galois orbit.
+
+\subsection{Three digits suffice for hardness in the coupled strings}
+\label{sec:sparse-multiplier}
+
+The triangular grid also gives a sparse multiplier for the two strings in
+Theorem~\ref{thm:two-strings}. In each of its three modulus families,
+decision-CVP is NP-complete even when the unit multiplier has the form
+\[
+                         A=1+b^2+b^{2h}.
+\]
+We allow signed rational targets here. On these same graphs the word
+with one input bit and its three output bits has squared length four.
+Enumerating the integer vectors through that bound solves ordinary SVP
+in polynomial time, even for a variable base when the three positions
+are available.
+
+\begin{proof}
+Use a nonempty triangular grid mask \(S\subset[0,s]^2\) as above.
+Put \(V=\{(0,0),(1,0),(0,1)\}\). Two distinct translates of \(V\)
+by marked sites overlap exactly when those sites are neighbors.
+Take \(n\) to be the least power of two at least \(64(s+1)^2\)
+and set \(m=n/2\). For \(q=2^n\) take \(h=4(s+1)\) so that the
+expanded grid \([0,s+1]^2\) embeds by \(t(i,j)=i+hj\) in
+\([0,m)\). The multiplier is odd.
+
+For either odd modulus, choose \(2\le h<m\) so that \(A\) is a
+unit modulo \(q\) and \(t(i,j)\bmod m\) is injective on the same
+expanded grid. These are polynomial-time tests. A collision requires
+\(u+hv=0\bmod m\), with \(|u|,|v|\le s+1\) and \(v\ne0\).
+Negate the relation if necessary so \(1\le v\le s+1\).
+For fixed \(v\) put \(c=\gcd(v,m)\). Only multiples of \(c\)
+can occur as \(u\), and each rules out \(c\) slopes. Thus this
+\(v\) forbids at most \(2(s+1)+c\le3(s+1)\) choices. Summing
+gives at most \(3(s+1)^2\) bad slopes. Every prime dividing
+\(q\) gives \(b\) order \(2n\), as in Theorem~\ref{thm:two-strings};
+thus \(b^2\) has order \(n\), and each prime rules out at most one
+choice with \(A=0\) modulo that prime. There are fewer than \(n/4\)
+such primes, since each is at least \(2n+1\) and \(q\le3^n\).
+At least one permissible \(h\) remains. Use the first one so that
+the lattice depends only on the box size.
+
+Write \(t(z)=a(z)m+j(z)\) with \(0\le j(z)<m\), and put
+\(\sigma(z)=(-1)^{a(z)}\). In the nonwrapping case all signs
+are positive. For \(z\in S\) take input target
+\(\sigma(z)(1/2+\epsilon)\) at digit \(2j(z)\), where
+\(\epsilon=1/(16|S|)\). For \(z\in S+V\) take output target
+\(\sigma(z)/2\) at digit \(2j(z)\). Set every other target digit
+to zero.
+
+Let \(C_0\) be the squared distance of the zero word. Relative to this
+incumbent only a selected input bit can save anything, at most
+\(2\epsilon\) per site. A nonzero digit at an unmarked position or a
+digit outside \(\{0,\sigma(z)\}\) at a marked position costs at
+least one extra unit there. Thus every optimum uses only the
+indicated signed bits, since the total possible saving is at most
+\(1/8\).
+
+Each selected input bit has three translates under multiplication by
+\(A\). At an output site \(z\), each contribution has sign
+\(\sigma(z)\): for an odd modulus, crossing a period uses
+\(b^{2m}=-1\bmod q\). The grid embedding is injective, so no
+other sites are identified. Subtract the allowed output from the
+translated input. Its evaluation in radix \(b^2\) now has
+coefficients of absolute value at most three, including after a
+collision. For the odd moduli its absolute value is at most
+\(3(b^n-1)/(b^2-1)<q\). For \(q=2^n\) the same estimate gives
+\(2^n-1<q\). Hence the congruence makes this integer zero.
+Reduction successively modulo \(b^2\) forces every coefficient to
+vanish, since \(b^2\ge4\). Thus at most one selected bit covers
+each output site, which is precisely independence of the selected
+set \(U\). Conversely every independent set gives a feasible output.
+Its squared cost is \(C_0-2\epsilon|U|\). Comparing with
+\(C_0-2\epsilon k\) decides whether \(\alpha(S)\ge k\).
+All dimensions and bit lengths are polynomial.
+\end{proof}
+
+An exhaustive check of the 63 nonempty masks of a two-by-three grid
+found the predicted optimum for every mask in all three modulus
+families. The tests included sites with negative sign after wrapping
+and sites receiving three contributions. On a separate 32-coordinate
+example, direct enumeration of signed integer vectors gave squared
+distance \(897/512\) and two closest points in each modulus family.
+
+\section{Exact checks for power gadgets}
+
+The reference implementation takes \(n,b,q,t,s\). It returns a lattice point, its squared distance, the multiplicity of the optimum, and the numbers of layers and transitions priced. All comparisons use integers or rational numbers. For every \(1\le n\le5\), \(2\le b\le4\), and \(2\le q\le10\), a second solver maintained a table over all \(q\) residues, independently of the hyperplane construction. The two solvers agreed on 135 shortest-vector instances and 3,240 affine closest-vector instances, of which 729 had ties. Targets included half integers, unequal denominators, and translations by 79-digit integers.
+
+The nearest hyperplane need not contain a closest lattice point. The table gives two binary examples with \(t_i=((7i^2+5i+8)\bmod19-9)/11\), where the remainder is taken before subtracting nine. A layer number \(\ell\) denotes the equality \(M=s+\ell q\).
+\[
+\begin{array}{rrrrrr}
+\toprule
+ n&q&s&\text{nearest layer}&\text{winning layer}&\text{squared distance}\\
+\midrule
+12&3329&14&1&0&28/11\\
+14&12289&3679&0&-1&311/121\\
+\bottomrule
+\end{array}
+\]
+Enumerating every integer point at squared distance at most three from the target gave respectively 1,056 and 1,253 points before testing the congruence. Both searches confirmed a unique optimum in the indicated layer.
+
+At length 256 and odd modulus \(2^{256}-189\), a seeded rational target used 10 layers and 63,600 transitions. At length 512 and even modulus \(2^{512}-2^{128}-2\), another target used 14 layers and 178,640 transitions. We checked the returned words' congruences and squared distances directly. Exhaustive comparison was confined to the smaller cases.
+
+For the tensor calculation take \(D\) generated by \((2,0)\) and \((1,2)\). The implementation used all 36 classes modulo \(6D\) at each digit and an outer list bounded by a feasible squared cost. At \((n,q)=(2,5)\) there were two closest points at squared distance five in different layers. At \((3,11)\) two closest points at the same squared distance belonged to one layer. At \((3,7)\) the squared distance was \(240547/58800\), attained once. Enumeration of the original physical coordinates confirmed the distances, counts and winning layers.
+
+\ifdefined\UnifiedDecoding\else
+\paragraph{Connection with cyclotomic ideals.}
+When \(n\) is a power of two and \(b^n=-1\bmod q\), evaluation at \(b\) is a ring homomorphism from \(\Z[X]/(X^n+1)\) to \(\Z/q\Z\), and its kernel is exactly \(L_0\). For example \(q=b^n+1\) gives an ideal of exponential index at fixed \(b\) in every such degree. Most evaluation roots of an arbitrary split prime are supplied simply as residues modulo the prime. The bound of Theorem~\ref{thm:scalar} uses the integer size of the powers, and a general residue need not yield a short list of hyperplanes. Exact SVP for unrestricted cyclotomic ideals and modules remains open.
+\fi
+
+
+\section{One lattice seen both ways}
+Take a power of two \(n\ge2\), an integer \(b\ge2\), and \(q=b^n+1\).
+Put \(R=\Z[X]/(X^n+1)\) and let \(\zeta\) be the class of \(X\). Here we use \(n\) digits, one fewer than the standard length for this modulus.
+Evaluation at \(b\) induces an isomorphism
+\[
+                 R/(b-\zeta)R \ \simeq\ \Z/q\Z .
+\]
+Indeed, setting \(X=b\) in the presentation leaves the single integer
+relation \(b^n+1=0\). Thus the gadget with residue zero is exactly
+the ideal \((b-\zeta)R\) in the same Euclidean coefficient coordinates.
+
+In the original digits, every interior cut has all \(q\) partial
+residues. Each nonempty side contains a power of \(b\), a unit modulo
+\(q\), and can attain any prescribed residue. For the same target and
+ideal one can use at most six carry values per site. Let \(U\) be the
+signed shift given by multiplication by \(\zeta\), put \(B=bI-U\),
+and take \(u=s e_0\) for residue \(s\). A word is
+\(u+Bz\) for an integer vector \(z\). Its continuous center in these
+coordinates is \(c=B^{-1}(t-u)\). Comparing an optimum with \(z\pm e_i\)
+gives \(\|B^{\mathsf T}B(z-c)\|_\infty\le(b^2+1)/2\).
+The diagonal is \(b^2+1\), and the absolute off-diagonal row sum is
+at most \(2b\). The argument of Lemma~\ref{lem:box} gives
+\(\|z-c\|_\infty\le5/2\). Each squared digit error depends only on
+two consecutive carries, including the signed wrap at the end.
+Fixing the closing carry and running the chain therefore costs \(O(n)\)
+arithmetic operations. The center itself takes \(O(n)\) operations by
+solving the first-order cyclic recurrence. For \(b=2\) the original
+residue table grows as \(2^n+1\).
+
+For a general ideal such a binomial basis need not be available.
+The next construction starts with the basis the reader is given and
+computes the number of residue classes at every block boundary.
+
+\section{Which ideals can we decode?}
+Suppose an integer vector must satisfy a congruence modulo \(p\). To find the closest admissible vector to a target, one can read the coordinates in order and keep the cheapest partial answer for each of the \(p\) possible sums. A single prime ideal can impose many such congruences. The naive table then has one entry for every element of the whole residue field. Our starting question is how many of those entries can still matter halfway through the calculation.
+
+Let \(n\ge2\) be a power of two and put
+\[
+  \zeta=e^{\pi i/n},\qquad R=\Z[\zeta]=\Z[X]/(X^n+1),\qquad K=\Q(\zeta).
+\]
+An ideal is a lattice of coefficient vectors closed under the signed shift given by multiplication by \(X\). We allow any full fractional ideal, given by a rational basis in these coordinates. The squared length of \(x=\sum_{j<n}x_j\zeta^j\) is \(q(x)=\sum_{j<n}x_j^2\). It also equals \(\Tr_{K/\Q}(x\bar x)/n\) because \(\Tr(\zeta^{i-j})=0\) when \(0<|i-j|<n\). The shortest vector problem (SVP) asks for a shortest nonzero vector. The closest vector problem (CVP) asks for a point minimizing \(q(x-t)\) for the given rational target \(t\). Throughout, \(\beta\) is the bit length of the basis and target. Quasipolynomial means \(\exp((\log\beta)^{O(1)})\).
+
+Each fractional ideal has a unique product expansion in prime ideals, with signed integer exponents. The exponent \(v_P(I)\) records how many copies of \(P\) occur. A negative exponent means an inverse ideal. For an integral ideal its norm is its index in the ring. A prime over the ordinary prime \(p\) has norm \(p^f\), where \(f\) is its residue degree. To compare two fractional ideals it suffices to compare every prime exponent. Working locally at \(p\) means testing only the exponents over \(p\). An ideal \(J\) in a smaller field gives the ideal \(JR\) generated by its elements in \(R\); we say it \emph{extends} to \(JR\). Such an extension is easy to recognize geometrically in the standard subfields because its coefficient vectors are independent copies of \(J\). The next theorem allows additional congruences to link all the copies.
+\begin{theorem}\label{thm:ideal-product}
+Let \(d\mid n\), \(E=\Q(\zeta^{n/d})\), and \(\pi=1-\zeta\). Suppose the input ideal can be written as
+\[
+ I=\pi^a(JR)\prod_P P^{b_P},\qquad X=\prod_P p(P)^{|b_P|},
+\]
+where \(J\) is any fractional ideal of \(E\), \(a\in\Z\), and each \(P\) lies over an odd rational prime \(p(P)\). One shortest vector or one closest vector can be found deterministically in \(2^{O(d)}X^{O(1)}\poly(\beta)\) bit operations. The input basis suffices. A polynomial-time calculation gives a running-time parameter for every \(d\) before decoding begins.
+\end{theorem}
+
+
+A prime ideal over \(p\) and its inverse both take \(p^{O(1)}\poly(\beta)\) time, for every splitting type. A fixed number of factors over primes of size \(n^{O(1)}\) takes polynomial time. With \(O(\log n)\) such factors, counted with multiplicity, the time is \(\exp(O(\log^2 n))\poly(\beta)\). In the last statement one may also multiply by \emph{any} ideal extended from degree \(O(\log^2 n)\) and any signed power of \(\pi\). The factors may overlap at the same prime.
+
+One can describe a large class using rational primes alone. In degrees \(n\ge32\), allow arbitrary signed powers of every prime ideal above every odd \(p\) except
+\[
+                       p\equiv 1,31,63\pmod {64}.
+\]
+There is no bound on the number or sizes of the allowed primes. Add any power at two and further odd factors of cost \(X\). Decoding takes \(X^{O(1)}\poly(\beta)\). For example, at \(n=1024\) multiply any ideal built from those 29 classes by one prime over \(12289\). The additional prime is completely split, so it makes the stabilizer of the product trivial. Its contribution to \(X\) is just \(12289\). Section~\ref{sec:cost} proves the congruence criterion.
+
+\paragraph{What earlier algorithms give.}
+Pan, Xu, Wadleigh and Cheng descend a prime ideal to a smaller field and also treat ideals extended from one common subfield. Their statements include CVP \cite[Theorems 5 and 6, Remarks 4 and 6]{pan}. Porter, Mendelsohn and Ling develop common-subfield descent in more general cyclotomic fields \cite{porter}. The families above with no exceptional factors and no ramified remainder include the corresponding common standard-subfield cases in the dyadic tower. A single split check modulo \(p\) can also be decoded by the classical dynamic program on \(p\) partial sums \cite{forney}. The question here is what to do when one prime needs a large subfield, another needs a different grouping of coordinates, and the joint quotient is too large to list. One order of the coefficients makes all the local partitions contiguous. For each prime only the unfinished part of a single group of coefficients can contribute to the state. The binary condition at two admits an exact recursion in the same order.
+
+Prime ideals and their inverses occur in worst-case to average-case reductions for ideal SVP \cite{felderhoff}. Those distributions use \emph{absolute ideal norm}. Our guarantee uses rational prime sizes and the variation of valuations. The two parameters differ already for a prime ideal of residue degree \(f\), whose norm is \(p^f\). Occurrence in a particular cryptographic distribution requires a separate argument. Liu, Feng and Pan prove that unrestricted exact decision-CVP is NP-complete even for principal ideals in this coefficient metric \cite{liu}. The unrestricted exact-SVP problem for fixed-rank cyclotomic modules remains open. Even on a single completely split prime of size \(2^{\Theta(n)}\), the algorithm below gives only an exponential worst-case bound.
+
+\section{The algorithm from an ideal basis}\label{sec:profile}
+
+Fix the block dimension \(d\mid n\). Write \(e=n/d\), \(\xi=\zeta^e\), \(E=\Q(\xi)\), \(S=\Z[\xi]\) and \(\rho=1-\xi\). When \(d=1\) these conventions give \(S=\Z\), \(\rho=2\). Sorting the power basis by its exponent modulo \(e\) writes each element uniquely as
+\[
+          x=\sum_{j=0}^{e-1}\zeta^j x_j,\qquad x_j\in E,\qquad
+          q(x)=\sum_{j=0}^{e-1}q_E(x_j).
+\]
+Here \(q_E\) is the sum of the squares of the \(d\) coefficients in \(S\)'s power basis. These are orthogonal groups of coordinates, yet membership in \(I\) usually couples them.
+
+\paragraph{What to do with the prime above two.}
+The polynomials \(X^n+1\) and \(X^d+1\) become Eisenstein at two after the substitution \(X\mapsto X+1\). Thus two is totally ramified, \(\pi\) and \(\rho\) generate the respective primes, and \(\rho R=\pi^e R\). If \(B\) is the rational column basis of \(I\), the number
+\[
+        r=v_2(|\det B|)\bmod e,\qquad 0\le r<e,
+\]
+is the residue of its exponent at \(\pi\), since this prime has residue field \(\F_2\). Form \(V=\pi^{-r}I\). Project its columns onto the coefficient block \(j=0\), and let \(A\) be their integer span in \(E\). This is an \(S\)-ideal because projection commutes with \(S\). Multiplication by \(\zeta\) permutes the block projections of \(V\), with the \(S\)-unit \(\xi\) at the wrap. Hence every projection is \(A\), and \(V\subseteq AR=\bigoplus_j\zeta^j A\).
+
+\begin{lemma}\label{lem:binary-separation}
+The index of \(V\) in \(AR\) is odd, and \(I=V\cap\pi^r AR\).
+\end{lemma}
+\begin{proof}
+At two the exponent of \(V\) is \(e k\) for some integer \(k\). There \(V=\rho^kR\), and its block projection is \(\rho^k S\), with all three lattices understood locally. This follows also by expressing a basis of \(\rho^kR\) in the displayed direct sum. Localizing a projection commutes with taking its image. Thus \(V\) and \(AR\) coincide at two. At every odd prime \(\pi\) is a unit and \(V\subseteq AR\). The two sides of the claimed equality are equal after localization everywhere, which proves it.
+\end{proof}
+
+\paragraph{How much must pass through a cut?}
+Order the \(e\) blocks by reversing the \(\log_2 e\) binary digits of \(j\) and sorting the resulting integers. For \(e=8\) the order is \(0,4,2,6,1,5,3,7\). At any cut let \(U_-,U_+\) denote the spans of the blocks on its two sides. For a fractional lattice \(L\) define
+\[
+  C(L)=L/\big((L\cap U_-)\oplus(L\cap U_+)\big),\qquad
+  W_d(I)=\max_{\text{block cuts}} |C(V)|.
+\]
+Include the two endpoint cuts, of size one. All quantities in this formula come from the input basis. Hermite normal form computes sums, images and integer kernels of lattice maps after common denominators are cleared. Smith normal form computes the order of a finite lattice quotient from its invariant factors. These operations have polynomial bit cost. In particular one can compute every \(W_d(I)\) without generating any elements of a large quotient.
+
+\begin{theorem}\label{thm:profile}
+For every fractional \(R\)-ideal the deterministic cost at degree \(d\) is
+\[
+                   2^{O(d)}\, e W_d(I)^3\poly(\beta).
+\]
+It returns an exact SVP or CVP witness. In particular \(d,\log W_d(I)=O((\log\beta)^c)\) for any fixed \(c\) is a directly testable sufficient condition for quasipolynomial time. All \(1+\log_2 n\) choices of \(d\) may be run in parallel or interleaved to obtain the best bound.
+\end{theorem}
+
+\begin{proof}
+Take the finite additive quotient \(T=AR/V\) and let \(\varphi:AR\to T\) be the quotient map. A partial word to the left of a cut can be completed to a vector of \(V\) exactly when its image lies in
+\[
+             \mathcal S=\varphi(AR\cap U_-)\cap\varphi(AR\cap U_+).
+\]
+The sign of the completing suffix is immaterial for the subgroup. Sending a vector of \(V\) to the image of its prefix gives a surjection onto \(\mathcal S\) with kernel \((V\cap U_-)\oplus(V\cap U_+)\). Thus the group just computed is the set of states we need. Two prefixes in the same state admit identical suffixes. To construct the representatives, intersect the two lattices \((AR\cap U_\pm)+V\) and take the quotient by \(V\) using Smith form. Only this last quotient has to be enumerated.
+
+\emph{Price a single block.}
+A transition from state \(s\) to state \(s'\) in block \(j\) uses a coefficient \(z\in A\) satisfying \(\varphi(\zeta^j z)=s'-s\). Fix also the residue \(b\) of \(z\) in \(A/\rho A\simeq\F_2\). This quotient has order two because multiplication by \(\rho=1-\xi\) has determinant \(\mathrm N_{E/\Q}(1-\xi)=2\) on any rational basis, obtained by evaluating \(X^d+1\) at one. These are linear congruences on a basis of \(A\). Their solutions are empty or a translate of the full lattice \(\{z\in\rho A:\zeta^j z\in V\}\). In the latter case solve exact degree-\(d\) CVP for that translate and the projected target. Its rational coefficient basis and target suffice for the deterministic \(2^{O(d)}\poly(\beta)\) exact lattice algorithm of Micciancio and Voulgaris \cite{mv}. Retain one minimizing block and its cost. For SVP take target zero and keep separate entries for a zero and a nonzero block. When a translate contains zero it is the lattice itself, where the best nonzero choice is given by degree-\(d\) SVP.
+
+\emph{Enforce the remaining binary condition.}
+In \(AR/\rho AR\) the \(e\) residues just recorded form a word in \(\F_2[X]/(X^e+1)\). Indeed, multiplication by \(\zeta\) shifts them cyclically, with wrap factor \(\xi=1\bmod\rho\). The image of \(\pi^r AR\) is the ideal generated by \((1+X)^r\). Since \(\rho AR=\pi^e AR\subseteq\pi^r AR\), testing this binary word suffices.
+
+For length \(N=2h\), write a word as \(u+X^h v=(u+v)+(1+X)^h v\), with \(u,v\) of degree less than \(h\). If \(r\le h\), it suffices to apply the length-\(h\) divisibility test with exponent \(r\) to \(u+v\). If \(r>h\), first \(u=v\), then the exponent on \(v\) is \(r-h\). In bit-reversed order each pair of positions \(j,j+h\) is adjacent and the resulting positions are in bit-reversed order again. For fixed outer states and a proposed new bit, minimize the sum of the two child costs over their shared middle state and over their two bits subject to this rule. Concatenation preserves the transitions, so induction gives the least cost on each interval. At length one require zero if the remaining exponent is one and allow either bit otherwise. The outer states are zero. For SVP carry the logical OR of the nonzero flags and require it at the end. Following the stored choices returns the original coefficient vector, with no nonisometric rescaling of the target.
+
+There are \(O(eW_d^2)\) leaf pairs and \(O(eW_d^3)\) triples at the joins. Periods, targets and branch costs have polynomial bit length by integer determinant bounds and a common denominator for the rational input. The binary recursion is the classical recursion for repeated-root codes \cite{salagean,lauder}. Its two boundary states here enforce the odd-index lattice on the same vector.
+\end{proof}
+
+\section{An arithmetic bound for the measured width}\label{sec:cost}
+
+Let \(\mathfrak q\) run through the odd prime ideals of \(S\). For each one, take all exponents \(v_P(I)\) at primes of \(R\) over \(\mathfrak q\), including zeros. Let \(m_{\mathfrak q}\) be a median of this finite list. Define
+\[
+  \Delta_d(I)=
+    \sum_{\mathfrak q\ {\rm odd}}\log p(\mathfrak q)
+       \sum_{P\mid\mathfrak q}|v_P(I)-m_{\mathfrak q}|.
+\]
+Here and below logarithms inside exponential bounds are natural. If three primes over \(\mathfrak q\) have a common exponent \(k\) and a fourth has exponent \(k+1\), the entire group contributes \(\log p(\mathfrak q)\), for every integer \(k\). In general \(\Delta_d(I)\) is exactly the least \(\log X\) possible in Theorem~\ref{thm:ideal-product} at this \(d\). Indeed, extension from \(S\) adds a common exponent at every prime over an odd \(\mathfrak q\), and a median minimizes the sum of absolute differences. At two the free exponent \(a\) accounts for the remainder. These medians explain the running time; computing them is unnecessary.
+
+\begin{proposition}\label{prop:median}
+At every \(d\), \(\log W_d(I)\le 2\Delta_d(I)\). Consequently the deterministic cost is \(\exp(O(d+\Delta_d(I)))\poly(\beta)\).
+\end{proposition}
+
+\begin{proof}
+First recall the local subfields used in prime-ideal descent \cite{pan}. Write \(2n=2^\ell\). For an odd rational prime \(p\), put
+\[
+ t_p=\begin{cases}
+  \min(\ell,v_2(p-1)), &p=1\bmod 4,\\
+  \min(\ell,1+v_2(p+1)), &p=3\bmod 4,
+ \end{cases}
+ \quad h_p=2^{\ell-t_p},\quad S_p=\Z[\zeta^{h_p}].
+\]
+At conductor \(2^{t_p}\), \(p\) has residue degree \(f_p\le2\). Indeed the roots of the cyclotomic polynomial are the primitive roots of that order, and Frobenius acts by raising them to \(p\). Above this conductor the multiplicative order of \(p\) doubles at every step. For \(p=1\bmod4\), successive squaring increases \(v_2(p^{2^j}-1)\) by one each time. For \(p=3\bmod4\), start with \(v_2(p^2-1)=1+v_2(p+1)\) and apply the same argument. The total increase of residue degree equals the relative field degree \(h_p\). Thus each prime \(Q_P=P\cap S_p\) above \(p\) has just one extension \(P=Q_PR\), and \(|S_p/Q_P|=p^{f_p}\).
+
+Take an \(S\)-ideal \(B\) whose odd valuations are the chosen medians and whose valuation above two is \((v_\pi(I)-r)/e\). The ideal \(H=V/(BR)\) has trivial valuation at two and odd valuations \(c_P=v_P(I)-m_{P\cap S}\). For a block cut, \(C(V)\) and \(C(H)\) have the same order. To see this, work at a rational prime \(p\), allowing denominators prime to \(p\). The ideal \(B\) has a single generator over \(S\otimes\Z_p\), a product of discrete valuation rings. Multiplication by that generator identifies the localizations of \(H\) and \(V\) and preserves each block space \(\zeta^j E\otimes\Q_p\). Taking the intersection with a support space means taking the kernel of a coordinate projection, which commutes with localization. Therefore the \(p\)-parts of the cut groups agree for every \(p\). This argument also works when \(B\) and \(H\) share a prime.
+
+It remains to bound the \(p\)-part for \(H\). In \(S_p\) put
+\[
+     U=\prod_{P\mid p}Q_P^{\max(c_P,0)},\qquad
+     D=\prod_{P\mid p}Q_P^{\max(-c_P,0)},\qquad J=UD^{-1}.
+\]
+At \(p\), \(H\) agrees with \(JR\). This last ideal is a direct sum of the \(h_p\) lattices \(\zeta^i J\) supported on exponents congruent to \(i\bmod h_p\). Reverse all the bits of a full coefficient exponent. The low bits specifying any congruence class modulo a power of two now come first. Thus each of these \(h_p\) supports is an interval. The cut after any of our degree-\(d\) blocks is a cut in this same full order. At most one of the \(h_p\) intervals can meet both sides. For that interval,
+\[
+      |C(J)|\le[J:U]\,|C(U)|\le {\rm N}(D)\,{\rm N}(U)
+            =p^{\,f_p\sum_{P\mid p}|c_P|}.
+\]
+The first inequality follows by using the supported sublattices of \(U\subset J\) in the denominator. The second follows because the prefix of a word of the integral ideal \(U\), taken modulo \(U\), embeds its cut group into \(S_p/U\). Norms here are indices in \(S_p\). The other intervals contribute one. Multiplying over the odd primes proves the sharper inequality
+\[
+     \log W_d(I)\le \sum_{p\ {\rm odd}} f_p\log p\sum_{P\mid p}|c_P|.
+\]
+There is no contribution at two by Lemma~\ref{lem:binary-separation}. Since \(f_p\le2\), this proves the proposition. In the decomposition of Theorem~\ref{thm:ideal-product}, the exponents of the proposed subfield ideal \(J\) are possible trial medians. Their total deviation is \(\log X\), so the minimizing medians give \(\Delta_d(I)\le\log X\). Applying Theorem~\ref{thm:profile} gives the claimed bit bound.
+\end{proof}
+
+\paragraph{Reading the congruence criterion.}
+For \(2\le d<n\), the local ring \(S_p\) is contained in \(E\) whenever \(p\not\equiv1\bmod 4d\) and \(p\not\equiv-1\bmod 2d\), by the formula for \(t_p\). Each prime over such a \(p\) is extended from \(E\), so it contributes zero to \(\Delta_d\) whatever its exponent. There are \(2d-3\) allowed odd classes out of \(2d\) modulo \(4d\). Taking \(d=16\) proves the assertion in the introduction. Taking \(d\) of order \(\log n\) permits a fraction \(1-O(1/\log n)\) of rational congruence classes at polynomial cost for the descended part. At the exceptional primes the valuation formula still allows arbitrary shared exponents.
+
+\section{Where the gain occurs}
+
+\paragraph{An infinite family for which common descent stops.}
+For each \(b\ge2\), put \(n=2^{2b-1}\). Choose primes \(p\equiv1+2^b\bmod 2^{b+1}\) and \(q\equiv1\bmod 2n\), both polynomial in \(n\). Linnik's theorem supplies them \cite{linnik}. Take any one prime \(P\) above \(p\) and any one prime \(Q\) above \(q\). Here \(p\ne q\). The residue degree of \(P\) is \(2^b\), while its local subfield in the proof of Proposition~\ref{prop:median} has degree \(2^{b-1}\). Thus both grow on the order of \(\sqrt n\). The index of \(PQ\) is \(p^{2^b}q\). With \(d=1\) and \(X=pq\), Theorem~\ref{thm:ideal-product} gives polynomial time, for every target.
+
+The ideal \(PQ\) cannot even be similar as a Euclidean lattice to a coefficient-metric ideal extended from a proper subfield \(F\). If it were similar to \(JR\), its squared scale \(c\) would be rational, by evaluating on a pair of corresponding nonzero rational vectors. The Gram determinants would give
+\[
+             (p^{2^b}q)^2=c^n {\rm N}_{F/\Q}(J)^{2[K:F]}.
+\]
+The \(q\)-valuation on the left is two. On the right it is divisible by four since \(4\mid n\) and \([K:F]\) is even. This identifies a gain in the guaranteed algorithmic class without assuming a lower bound for other algorithms.
+
+\paragraph{Products formed from random rational primes.}
+Fix \(c>0\). Draw \(k=\lceil(\log n)^3\rceil\) independent rational primes uniformly from \([n^c,2n^c]\). Over each draw choose any one prime ideal with either sign. With probability \(1-n^{-\Omega_c(1)}\), their product admits deterministic decoding in \(\exp(O_c(\log^2 n))\poly(\beta)\) while failing to extend from the standard field of degree \(d\), where \(d\) is the first power of two at least \((\log n)^2\).
+
+The three exceptional classes modulo \(4d\) have total probability \(3/(2d)+O_{c,A}((\log n)^{-A})\) for any fixed \(A\), by the Siegel--Walfisz theorem on primes in progressions \cite{sw}. Its uniformity applies since \(4d=O_c((\log(n^c))^2)\). The binomial count of exceptional draws has mean \(\Theta(\log n)\). The Chernoff inequalities put it between positive constant multiples of \(\log n\) with the stated probability. The probability of a repeated prime is \(O_c(k^2\log n/n^c)\). Each exceptional draw costs at most \(O_c(\log n)\) in \(\Delta_d\). It also prevents extension from this field when the primes are distinct. Indeed the relative Galois group consists of residues \(1\bmod 2d\), whereas the subgroup fixing the prime is generated by \(p\) modulo \(2n\). In the class \(p=1\bmod4d\), its powers miss \(1+2d\bmod4d\). In the other two exceptional classes, odd powers are \(-1\bmod 2d\) and even powers are \(1\bmod4d\). Thus the selected prime has a distinct conjugate above its contraction, with exponent zero. The same obstruction applies to every smaller standard field.
+
+\paragraph{Sampling prime ideals by norm gives a different answer.}
+For comparison take \(B=n^{cn}\) and sample uniformly from the prime ideals of \(R\) of absolute norm at most \(B\). All but a proportion \(O_c(n\log B/\sqrt B)\) lie over completely split \(p>\sqrt B\). Every other prime ideal here lies over some \(p\le\sqrt B\), with at most \(n\) choices over each. The total count is \(\gg B/\log B\), already from the \(n\) primes above each rational prime \(p\le B\) congruent to one modulo \(2n\). Siegel--Walfisz applies since \(2n=O_c(\log B)\). For a split prime \(P=(p,\zeta-\omega)\), any power-basis coefficient maps onto \(\F_p\) by evaluation at \(\omega\). Both sides of every interior block cut therefore give the entire syndrome group, and \(W_d(P)=p\) for every \(d<n\). At \(d=n\) the local problem has dimension \(n\). Thus the width criterion gives no typical quasipolynomial guarantee in this absolute-norm window. The exact complexity of these inputs remains open.
+
+\section{Exact computations in ideals}\label{sec:checks}
+All runs used classical integer or rational arithmetic. We checked ties as well as squared distances and membership of the returned witnesses.
+
+For a direct test of Theorem~\ref{thm:profile}, take \(n=8\), \(d=2\), \(i=\zeta^4\), and \(P=(17,\zeta-3)\). From a changed integer basis the program extracted the two-dimensional projection, computed the cut widths, and decoded a shortest vector and a closest point. The CVP target for both ideals was \((9,-13,18,4,-17,11,7,-3)/11\). Independent enumeration in the original eight-dimensional metric agreed with the following squared lengths.
+\[
+\begin{array}{lrrrr}
+\toprule
+ I & r & W_d & \text{minimum (multiplicity)} & \text{target distance}\\
+\midrule
+ \pi(2+i)P & 1 & 17 &20\ (80)&838/121\\
+ \pi^{-5}(2+i)^{-1}P^{-1}&3&17&1/17\ (16)&302/10285\\
+\bottomrule
+\end{array}
+\]
+Both closest points were unique. Every interior cut had width 17. The small-block implementation uses certified finite enumeration for the local searches. The uniform dimension bound in the theorem uses \cite{mv}.
+
+A separate test measured the widths without decoding. At \(n=32,d=4\) we used exponent \(-11\) at two, the extended factor \((2+\zeta^{8})^{37}\), and three further prime exponents \(+1,+1,-1\) above \(17,193,257\), respectively. The first of these lies over the same rational prime as the extended factor. The basis gave \(r=5\) and successive interior widths
+\[
+     843217,\ 49601,\ 843217,\ 49601,\ 843217,\ 49601,\ 843217 .
+\]
+The local congruences give the same pattern. The checks at 193 and 257 cross every interior cut, while the check at 17 crosses every other one. The factor with exponent 37 makes no contribution to these widths.
+
+Two larger examples illustrate what the complexity bound measures. In degree 64 the all-odd product \((17,\zeta^8-3)(257,\zeta-9)\) had a unique closest point at squared distance \(9949/961\) with 4,369 states at the peak. An independent search enumerated candidates inside the eight smaller blocks and joined them at 257. It found the same answer and was faster on this target. In degree 1024 a prime of index \(97^{64}\) gave squared distance \(124484/961\) with 16 ties. Exact enumeration in the 64 local blocks agreed. The latter example already admits single-prime descent. It illustrates the distinction between the absolute norm and the local state count.
+
+The computations use integer or rational arithmetic and serve as finite checks on the proofs. The ideal theorem takes an ordinary power-basis ideal as input. Exact SVP for unrestricted fixed-rank modules over the same rings remains open.
+
+\section{Shortest vectors for a uniform ring multiplier}\label{sec:uniform-graph}
+
+Let \(R=\Z[\zeta]\), where \(\zeta\) has order \(2n\) and \(n\) is a
+power of two. Give \(R^2\) the ordinary Euclidean coefficient norm.
+For a nonzero integral ideal \(\mathfrak m\) and \(A\in R/\mathfrak m\), put
+\[
+ \Gamma_A(\mathfrak m)=\{(x,y)\in R^2:y\equiv Ax\pmod{\mathfrak m}\},
+ \qquad M=(\N\mathfrak m)^{1/n}.
+\]
+Call a word mixed if both \(x\) and \(y\) are nonzero as elements of
+\(R\). The probabilities below are over the public multiplier. Related
+packing results use double-circulant codes \cite{gz} and cyclotomic
+lattices constructed from codes \cite{moustrou}. Bi and Cheng give
+lower bounds relative to a planted key for random NTRU lattices
+\cite{bicheng}. Here we determine the entire shortest shell with high
+probability on the specified uniform multiplier ensembles.
+The probability calculation for a fixed word is already in
+Gaborit and Zémor's Lemma~3. Lyubashevsky, Peikert and Regev group
+a Gaussian sum for uniform ring equations by ideal divisors in
+the proof of their Theorem~7.4 \cite{lprkit}. Pellet-Mary and Stehlé
+use this principle for a lower bound on the Euclidean minimum with
+a uniform multiplier at unramified prime modulus
+\cite[Lemma~B.1]{pmsntru}. We use a reverse Minkowski estimate to
+bound the ideal-divisor sum at a radius that reaches the
+coordinate vectors.
+
+\begin{proposition}\label{prop:uniform-mixed}
+Fix \(C>0\) and \(0<\varepsilon<1\). Suppose \(M\le n^C\) and
+\[
+ T^2\le\min\{(2-\varepsilon)M^2,\,
+                     (1-\varepsilon)nM/(\pi\mathrm e)\}.
+\]
+For uniform \(A\in R/\mathfrak m\), the probability of a mixed word
+of length at most \(T\) is \(\exp(-\Omega_{C,\varepsilon}(n))\) or
+smaller. This estimate also holds conditional on \(A\) being a unit.
+\end{proposition}
+
+\begin{proof}
+For fixed \(x\), write \(D=xR+\mathfrak m\), \(E=\mathfrak m D^{-1}\),
+\(d=\N D\), and \(v=\N E\), so \(dv=M^n\). Multiplication by \(x\)
+sends the uniform residue to the uniform distribution on
+\(D/\mathfrak m\), of size \(v\). A fixed \(y\in D\) thus gives a
+graph word with probability \(1/v\); other \(y\) cannot occur.
+For this divisor \(D\), bound the number of possible pairs by all
+pairs in \(D\oplus D\) in the ball of radius \(T\).
+
+The determinant-one coefficient lattice \(L=d^{-1/n}D\) and its
+Euclidean dual are stable: every nonzero sublattice has determinant
+at least one in its span. Here are the details. In either lattice take
+a sublattice of maximal rank minimizing determinant to the reciprocal
+rank power. The minimum exists by discreteness of exterior powers.
+For sublattices \(S,V\) the volume inequality
+\(\det(S+V)\det(S\cap V)\le\det(S)\det(V)\) follows by projecting
+a basis extending one for the intersection (use primitive sublattices);
+the zero lattice has determinant one. Consequently the sum of two
+minimizers also minimizes, and maximal rank makes the minimizing
+span unique. Rotation by \(\zeta\) preserves this rational span.
+Its characteristic polynomial \(X^n+1\) is irreducible, so the span
+is full. The minimum is one. The dual has the same rotation symmetry
+and determinant.
+
+Write \(t=10(\log n+2)\), with logarithm base two, and
+\(\rho_s(L)=\sum_{z\in L}\exp(-\pi\|z\|^2/s^2)\).
+The reverse Minkowski theorem gives
+\(\rho_{1/t}(L),\rho_{1/t}(L^*)\le3/2\) \cite[Theorem 1.2]{rsd}.
+Poisson summation gives \(\rho_s(L)=s^n\rho_{1/s}(L^*)\).
+For \(u=T/d^{1/n}\), the number of pairs under consideration is
+therefore bounded by either of
+\[
+ \tfrac94\exp(\pi t^2u^2),\qquad
+ \tfrac94\exp(\pi u^2/s^2)s^{2n}\quad(s\ge t).
+\]
+A nonzero member of \(L\) has length at least one, so a contributing
+divisor must have \(u\ge\sqrt2\). Since \(v^{1/n}=Mu/T\), this implies
+\(v\ge(2/(2-\varepsilon))^{n/2}\).
+
+We will sum these bounds after dividing by \(v\). For any odd prime
+ideal \(P\) the image of \(\zeta\) in its residue field has order
+\(2n\), whence \(\N P\ge2n+1\). There is one dyadic prime of norm
+two, and \(\mathfrak m\) has \(O_C(n)\) distinct odd prime divisors
+by its norm bound. Bounding each local divisor sum by a geometric
+series yields
+\[
+ \sum_{E\mid\mathfrak m}(\N E)^{-1/2}\le\exp(O_C(\sqrt n)),
+ \qquad \sum_{E\mid\mathfrak m}(\N E)^{-1}=O_C(1).
+\]
+The same product bound at exponent one gives
+\(\Pr[A\text{ unit}]=\prod_{P\mid\mathfrak m}(1-1/\N P)=\Omega_C(1)\).
+
+For \(u\le n^{1/4}\) the first Gaussian bound is \(\exp(o(n))\).
+One factor \(v^{-1/2}\) saves \(\exp(-\Omega_\varepsilon(n))\); sum
+the other using the divisor bound. For
+\(n^{1/4}<u\le t\sqrt{n/\pi}\), the second bound with \(s=t\)
+is \(\exp(O(n\log\log n))\), whereas \(v\ge(u/\sqrt2)^n\).
+Again use half of \(v^{-1}\) to sum the divisors.
+For \(u>t\sqrt{n/\pi}\) take \(s=u\sqrt{\pi/n}\). The bound
+including the probability \(1/v\) becomes
+\[
+    \frac{9}{4d}\left(\frac{\pi\mathrm e T^2}{nM}\right)^n
+      \le\frac{9}{4d}(1-\varepsilon)^n .
+\]
+Summing \(1/d\) now costs \(O_C(1)\). The expected mixed count bounds
+the required probability, and conditioning on units changes it by
+at most a bounded factor.
+\end{proof}
+
+\begin{theorem}\label{thm:uniform-rational-graph}
+Fix \(0<\varepsilon<1\). For integers
+\(2\le Q\le(1-\varepsilon)n/(\pi\mathrm e)\), sample \(A\) uniformly
+in \(R/QR\), including nonunits. With probability
+\(1-\exp(-\Omega_\varepsilon(n))\), the squared minimum is \(Q^2\)
+and the shortest vectors are exactly the \(4n\) words
+\((\pm Q\zeta^j,0),(0,\pm Q\zeta^j)\), \(0\le j<n\).
+If \(Q\ge(2+\varepsilon)n/(\pi\mathrm e)\), every multiplier has a
+word of squared norm strictly below \(Q^2\) for sufficiently large \(n\).
+\end{theorem}
+
+\begin{proof}
+Take \(M=T=Q\) in Proposition~\ref{prop:uniform-mixed}. A pure word
+in the second row lies in \(QR\). In the first row it lies in
+\(QJ^{-1}\), where \(J=AR+QR\), by taking valuations in the condition
+\(Ax\in QR\). For each ideal \(E\mid QR\), the event \(E\mid J\) has
+probability \(1/\N E\). Thus
+\[
+ \Pr[\N J\ge2^{n/4}]
+ \le \sum_{\substack{E\mid QR\\\N E\ge2^{n/4}}}\frac1{\N E}
+ \le 2^{-n/8}\sum_{E\mid QR}(\N E)^{-1/2}
+ =\exp(-\Omega(n)).
+\]
+To see why this controls the pure words, take \(z\in J^{-1}\) of
+length at most one. Its denominator ideal
+\(B=\{a\in R:az\in R\}\) has norm at most \(\N J\).
+Separate the even and odd coefficients, writing \(z=u+\zeta v\)
+over \(\Q(\zeta^2)\); the squared norms add. If one component
+vanishes, remove the power of \(\zeta\) and descend. For an element
+of the smaller field its denominator extends to the larger field,
+as is seen on prime valuations. Its denominator norm is squared on
+extension, so the bound \((\N B)^{1/n}<2^{1/4}\) persists at each degree.
+At a first nontrivial split in degree \(d\), let \(H\) be the current
+denominator norm. Its contraction to the half-degree subring has
+index at most \(H\) by injection of the quotients. Multiplying either
+component by this contracted ideal gives an integral ideal. Each
+nonzero component thus has absolute field norm at least \(1/H\)
+and squared coefficient length at least \(H^{-4/d}\), by the
+arithmetic--geometric mean in its embeddings. Two nonzero components
+would have squared lengths summing to more than one. Descent must
+therefore end at a rational number with positive denominator less
+than \(2^{1/4}\), hence an integer. The only nonzero possibilities
+of length at most one are \(\pm1\) times the removed powers of
+\(\zeta\), proving the pure-shell assertion.
+
+For the upper bound, Blichfeldt's argument in dimension \(2n\)
+gives squared minimum
+\[
+        \lambda_1(\Lambda)^2
+         \le\frac{2}{\pi}((n+1)!)^{1/n}\det(\Lambda)^{1/n}.
+\]
+Indeed, scale the lattice to minimum length two. For the \(h\) points
+\(z_i\) of any translate in the ball of radius \(\sqrt2\), pairwise
+separation gives
+\(h\sum_i\|z_i\|^2\ge\sum_{i<j}\|z_i-z_j\|^2\ge2h(h-1)\).
+Consequently the sum of \((1-\|z\|^2/2)_+\) over the translate is
+at most one. Average over a fundamental domain. The integral of the
+weight is \((2\pi)^n/(n+1)!\); rescaling gives the inequality.
+Our graph has determinant \(Q^n\), since the syndrome map is onto.
+Stirling's formula now gives the strict upper bound in the theorem.
+\end{proof}
+
+\paragraph{Digit moduli.}
+Let \(b\ge2\), \(h=1\) or \(h=2\) with \(b\) odd in the second
+case, and \(q=(b^n+1)/h\). Evaluation at \(b\) gives the cyclic
+quotient \(R/\mathfrak m=\Z/q\Z\). For \(h=1\) its kernel is
+\((b-\zeta)R\). For \(h=2\) it is
+\((b-\zeta)(1-\zeta)^{-1}R\): the generator is integral, evaluates
+to \(q\), and has field norm \(q\). For a unit multiplier both pure
+rows have lattice \(\mathfrak m\). To compute its first shell, note
+\[
+ \|(b-\zeta)z\|^2=(b-1)^2\|z\|^2+b\|(1-\zeta)z\|^2.
+\]
+For nonzero integral \(z\), the last squared norm is at least two
+because the coefficient sum in \((1-\zeta)R\) is even. Thus the
+minimum \(b^2+1\) occurs exactly for \(z=\pm\zeta^j\). In the extra
+coset for \(h=2\) all coefficients of \(z\) are half integers, since
+\((1-\zeta)^{-1}=\tfrac12\sum_{j<n}\zeta^j\). There the lower bound
+is \(n(b-1)^2/4+b\), greater than \(b^2+1\) for \(n\ge16\).
+
+For \(b\le(1-\varepsilon)n/(\pi\mathrm e)\), take
+\(M=q^{1/n}\) and \(T^2=b^2+1\) in Proposition~\ref{prop:uniform-mixed}.
+Its two strict margins hold for all large \(n\), using a smaller fixed
+\(\varepsilon\), since \(M/b=1+O(1/n)\). More explicitly,
+\((b^2+1)/M^2\le5/4+O(1/n)\) and
+\((b^2+1)/M=(b+1/b)(1+O(1/n))\).
+For uniform units, with probability \(1-\exp(-\Omega_\varepsilon(n))\)
+the entire shell consists of the \(4n\) signed rotations of the carry
+\(b-\zeta\) in the two rows. For \(b\ge(2+\varepsilon)n/(\pi\mathrm e)\),
+Blichfeldt's bound with graph determinant \(q\) forces a word strictly
+shorter than the carry for every multiplier, asymptotically.
+
+These are distributional statements. Returning a coordinate or a carry
+succeeds with the stated probability and supplies no certificate of
+minimality for an individual multiplier. At \(n=16,Q=2\), exactly
+65,152 of 65,536 ring multipliers had squared minimum four; 57,664
+had only the 64 coordinate minimizers. At \(n=16,b=2,q=65537\), exactly
+11,136 of 65,536 units had only the 64 carry minimizers.
+
+\paragraph{Why the sign in the ring relation matters.}
+Conrad, Eisert and Seifert discuss the corresponding length scale
+for random cyclic lattices in their study of GKP codes \cite[Section~4.3]{ces}.
+Even the Euclidean probability changes when \(X^n+1\) is
+replaced by \(X^n-1\). Fix \(0<c<1/(\pi\mathrm e)\) and take primes
+\(Q\) with \(Q/n\to c\). Write \(S=1+X+\cdots+X^{n-1}\).
+If \(v\equiv A(1)u\bmod Q\), then \((uS,vS)\) belongs to the cyclic
+graph and has squared length \(n(u^2+v^2)\). For each primitive
+integer pair with \(uv\ne0\) and \(u^2+v^2<Q^2/n\), this gives a
+word shorter than \(Q\) for one residue \(A(1)\). Distinct pairs up
+to simultaneous sign give distinct residues because the absolute
+determinant is less than \(Q^2/n<Q\) for large \(n\); congruence
+therefore forces proportionality over the rationals. By counting
+primitive pairs in the disk, the number of residues obtained is
+\((3/\pi+o(1))Q^2/n\). Indeed Möbius inversion in the disk of radius
+\(r=Q/\sqrt n\) gives \(\pi r^2/\zeta(2)+O(r\log r)\) primitive
+pairs before dividing by two. Since \(A(1)\) is uniform, a proportion
+at least \(3c/\pi-o(1)\) of these cyclic graphs have a word shorter
+than \(Q\). This calculation concerns ordinary Euclidean minima.
+
+\paragraph{Every graph at modulus two.}
+A deterministic test takes \(O(n)\) bit operations for every
+\(A\in R/2R\). Represent \(A\) by its \(n\) binary coefficients and
+take the first applicable row.
+\[
+\begin{array}{lll}
+\toprule
+\text{condition}&\text{squared minimum}&(x,y)\\
+\midrule
+A=0&1&(1,0)\\
+A\text{ has weight one}&2&(1,A)\\
+\text{both halves of }A\text{ agree}&2&(1+\zeta^{n/2},0)\\
+A\text{ has weight two}&3&(1,A)\\
+\text{otherwise}&4&(2,0)\\
+\bottomrule
+\end{array}
+\]
+A word of squared norm below four has at most three nonzero entries,
+each \(1\) or \(-1\), so its support determines its reduction modulo
+two. If \(x\) is a monomial, multiplication rotates \(A\), and the
+least total weight for this \(x\) is \(1+\mathrm{wt}(A)\).
+An \(x\) of weight two cannot give a \(y\) of weight one, by parity
+at \(\zeta=1\bmod2\). To yield \(y=0\), it requires \(A\) to be
+fixed by a nontrivial cyclic shift. Since \(n\) is a power of two,
+this implies fixation by the half-shift, namely equality of the two
+halves. Conversely \(1+\zeta^{n/2}\) annihilates such an \(A\)
+modulo two. Weight-three \(x\) would require \(y=0\); its odd weight
+makes it a unit in \(\F_2[X]/((X+1)^n)\), forcing \(A=0\).
+Finally \(x=0\) gives only even \(y\). This proves the rule and
+the listed integral witnesses.
+
+\paragraph{Use of AI.} OpenAI Codex assisted with the mathematical arguments, literature comparisons, exact computation programs and preparation of the text.
+\begin{thebibliography}{99}\small
+\bibitem{felderhoff} J. Felderhoff, A. Pellet-Mary, D. Stehlé and B. Wesolowski.
+\emph{Ideal-SVP is hard for small-norm uniform prime ideals}. TCC 2023.
+\href{https://eprint.iacr.org/2023/1370}{Paper}.
+\bibitem{forney} G. D. Forney, Jr.
+\emph{Coset codes. I. Introduction and geometrical classification} and
+\emph{II. Binary lattices and related codes}.
+IEEE Transactions on Information Theory 34 (1988), 1123--1151 and 1152--1187.
+\href{https://www2.ensc.sfu.ca/people/faculty/cavers/ENSC805/readings/34it05-forney-a.pdf}{Part I} and
+\href{https://www2.ensc.sfu.ca/people/faculty/cavers/ENSC805/readings/34it05-forney-b.pdf}{Part II}.
+\bibitem{lauder} A. G. B. Lauder and K. G. Paterson. \emph{Computing the error linear complexity spectrum of a binary sequence of period \(2^n\)}. IEEE Transactions on Information Theory 49 (2003). See Section~V-B. \href{https://doi.org/10.1109/TIT.2002.806136}{Article}.
+\bibitem{linnik} T. Xylouris. \emph{On Linnik's constant}.
+\href{https://arxiv.org/abs/0906.2749}{arXiv:0906.2749}, 2009.
+\bibitem{liu} J. Liu, Y. Feng and Y. Pan.
+\emph{CVP is NP-complete for principal cyclotomic ideals}.
+\href{https://arxiv.org/abs/2608.23828v2}{arXiv:2608.23828v2}, 2026.
+\bibitem{mv} D. Micciancio and P. Voulgaris.
+\emph{A deterministic single exponential time algorithm for most lattice problems based on Voronoi cell computations}. STOC 2010.
+\href{https://cseweb.ucsd.edu/~daniele/papers/Voronoi.pdf}{Paper}.
+\bibitem{pan} Y. Pan, J. Xu, N. Wadleigh and Q. Cheng.
+\emph{On the ideal shortest vector problem over random rational primes}. EUROCRYPT 2021.
+\href{https://arxiv.org/abs/2004.10278}{Paper}.
+\bibitem{porter} C. Porter, A. Mendelsohn and C. Ling.
+\emph{Subfield algorithms for Ideal- and Module-SVP based on the decomposition group}.
+Cryptology ePrint Archive, 2021/600. \href{https://eprint.iacr.org/2021/600}{Paper}.
+\bibitem{salagean} A. S\u al\u agean. \emph{On the computation of the linear complexity and the \(k\)-error linear complexity of binary sequences with period a power of two}. IEEE Transactions on Information Theory 51 (2005), 1145--1150. \href{https://doi.org/10.1109/TIT.2004.842769}{Article}.
+\bibitem{sw} K. S. Kedlaya. \emph{Notes on analytic number theory}, chapter 11.
+\href{https://kskedlaya.org/ant/chap-errorbounds2.html}{Error bounds for primes in arithmetic progressions}.
+\ifdefined\GadgetReferences\GadgetReferences\fi
+\end{thebibliography}
+
+\end{document}

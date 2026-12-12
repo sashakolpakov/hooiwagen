@@ -1,0 +1,400 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,amsthm,booktabs,microtype}
+\usepackage[hidelinks]{hyperref}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\F}{\mathbb F}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\title{Code Lattices Without Coordinates\\[2pt]\large Finding isometries and shortest vectors from Gram matrices}
+\newcommand{\paperauthor}{Alexander Kolpakov}
+\newcommand{\paperbyline}{Alexander Kolpakov — Advent 2026}
+\author{\paperbyline}
+\hypersetup{pdfauthor={\paperauthor}}
+\date{}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+A linear code defines a lattice by prescribing the residues of its integer coordinates modulo a prime \(p\). Given two Gram matrices for the same lattice, we find an isometry between their bases even when the coordinates and the prime are hidden. For a uniformly random code of any specified dimension over any prime field, the quantum algorithm has zero error and expected quasipolynomial running time, with polynomial dependence on the input bit length. A deterministic classical algorithm for the same problem takes \(2^{O(N)}\) time on average over the code, up to polynomial bit factors. The two presentations share one random code in both bounds. Its hull determines a finite space of possible ambient cubes. We search jointly for a cube and a set of coordinates that reduces signed code equivalence to graph isomorphism. From one Gram matrix we find every shortest vector and vectors attaining all successive minima when \(p^2=O(\log N)\) in the same average time. At larger primes an explicit family of indecomposable half-rate lattices has polynomially growing normalized squared minimum and admits exact shortest-vector search from the Gram matrix alone.
+\end{abstract}
+
+\section{The two search problems}
+Let \(C\) be a \(k\)-dimensional linear subspace of \(\F_p^N\) with the standard dot product. Its Construction A lattice is
+\[
+  \Lambda(C)=\{x\in\Z^N:x\bmod p\in C\}.
+\]
+A presentation is a rational Gram matrix \(G=cB^{\mathsf T}B\), where the columns of the unknown \(B\) form an integral basis of \(\Lambda(C)\) and \(c>0\) is a rational squared scale. In the two-input search lattice isomorphism problem (Search-LIP), we seek an integral change of basis carrying one Gram matrix to the other. The code, its coordinate axes, and its hull \(H=C\cap C^\perp\) are hidden. Write \(h=\dim H\) and \(K_p(h)=\prod_{i=1}^h(1+p^i)\), with empty product one.
+
+\begin{theorem}\label{thm:code-isometry}
+Let \(p\) be a supplied prime. Suppose \(G_1,G_2\) present lattices
+isometric to the lift of the same code \(C\subseteq\F_p^N\), at a
+common positive rational squared scale. A Las Vegas quantum algorithm
+returns \(U\in\mathrm{GL}_N(\Z)\) with \(U^{\mathsf T}G_2U=G_1\).
+On each promised input of hull dimension \(h\) its expected time is at most
+\[
+ \sqrt{K_p(h)\binom Nh}\,
+       \exp((\log(2N))^{O(1)})\operatorname{poly}(S+\log p),
+\]
+where \(S\) is the bit length of the two Grams. For a uniform
+\(k\)-dimensional \(C\), the expectation over that one code and the
+algorithm is \(\exp((\log(2N))^{O(1)})\operatorname{poly}(S_{\max}+\log p)\),
+uniformly in \(k,p\), for any common bound \(S_{\max}\) on presentation
+size. Corollary~\ref{cor:omit-code-prime} also handles an omitted prime.
+\end{theorem}
+
+
+Biasse, Hostetler and Jaindungarwal give a \(2^{O(N)}\operatorname{poly}(\log p)\)-time Monte Carlo algorithm for this random-code problem with success probability tending to one. They ask whether one can obtain a Las Vegas average bound \cite[Corollary~4 and \S7]{bhj}. A Las Vegas algorithm always returns a correct answer and has random running time. Corollary~\ref{cor:classical-isom} gives their requested \(2^{O(N)}\) average bound with a deterministic classical algorithm. Theorem~\ref{thm:code-isometry} gives the quasipolynomial quantum bound. Every returned isometry satisfies the exact Gram identity, and the algorithm has finite expected running time on every promised input. No distribution on the two changes of basis is required. We use the construction of the lattice hull by Ducas and Gibbons \cite{dugas}, quantum cube recognition \cite{galactic}, and a signed code-equivalence test in Section~\ref{sec:code-isometry}.
+
+For codes with trivial hull, the earlier quantum quasipolynomial result already compares a Construction A lattice with an arbitrary target, even over a composite modulus \cite[Corollary~42.6(a)]{galactic}. Its part (b) also proves that the hull vanishes with high probability for a random half-rate code at sufficiently large primes. Our search theorem allows a nontrivial hull, treats fixed small primes and every rate, and bounds the cost of exceptional codes in the average. Its zero-error time bound is for inputs promised isometric.
+
+From one presentation we ask for every shortest nonzero integer column \(u\) in the written basis, with squared length \(u^{\mathsf T}Gu\), and for independent vectors attaining the successive minima. The \(i\)th successive minimum is the least radius containing \(i\) independent lattice vectors.
+\begin{corollary}\label{thm:main}
+For a supplied prime \(p\), a Las Vegas quantum algorithm gives both one-input outputs. For hull dimension \(h\) its expected running time is at most
+\[
+ \bigl(\sqrt{K_p(h)}\,N^{O(\log(2N))}+(2N+1)^{p^2}\bigr)
+       \operatorname{poly}(S+\log p).
+\]
+For a uniform \(k\)-dimensional code and \(p^2=O(\log(2N))\) the expected time is \(N^{O(\log(2N))}\operatorname{poly}(S_{\max}+\log p)\). This includes binary and ternary codes at every dimension and rate. For any fixed prime, \(h=O(\log(2N))\) gives a quasipolynomial bound on each presentation.
+\end{corollary}
+For growing primes, Section~\ref{sec:guarded-fibers} gives a different family. Congruences on whole fibers bound the number of occupied coefficient blocks, and a run of further checks forces every shortest vector into one block of fixed size. The normalized squared minimum is at least \((2N)^{1/16}\) on an infinite family. Normalization divides the squared minimum by \((\det G)^{1/N}\).
+
+
+\section{Using one recovered cube}
+
+Let \(L\) denote the input lattice. Its dual \(L^\#\) consists of vectors pairing integrally with every element of \(L\) in the input metric. Then \(L+cpL^\#\) is the native lift of \(C+C^\perp\). Indeed, the unscaled dual of \(\Lambda(C)\), multiplied by \(p\), consists of the integral vectors whose residues annihilate \(C\). For a code with complementary dual (an LCD code), \(C+C^\perp=\F_p^N\). We obtain the ambient cube \(\Z^N\) in the written rational vector space. At rate one half, \((\det G)^{1/N}=cp\), so the sum can be computed before finding \(p\) or \(c\). The rational content of a matrix is the positive generator of the additive group spanned by its entries. The cube Gram has content \(c\), since a basis Gram for the ordinary cube is integral unimodular.
+
+We use the quantum algorithm for finding a basis of a lattice isometric to \(\Z^N\) \cite[Theorem~1.1]{galactic}. Given an integral Gram of such a lattice, it returns an exactly verifiable orthonormal basis in expected \(N^{O(\log N)}\operatorname{poly}(S)\) time. Any such basis differs from the native axes by signs and a permutation.
+
+\begin{lemma}\label{lem:sparse}
+Suppose a compatible cube basis has been recovered and every shortest vector has at most \(t\) nonzero coordinates in it. The entire shortest shell can be returned in \(N^{O(t)}\operatorname{poly}(S)\) classical time. If one shortest vector satisfies this bound, the calculation returns a shortest vector.
+\end{lemma}
+\begin{proof}
+Intersect each coordinate \(t\)-space with \(L\) by integral linear algebra. Compute the minimum in each intersection and keep the smallest answer. For all ties, enumerate the shortest shell of every intersection attaining this minimum. One can use exact closest-vector search on each nonzero class modulo twice the intersection. Two shortest vectors in the same class must be antipodes. Otherwise their half-sum and half-difference are both nonzero lattice vectors whose squared lengths add to the minimum. Exact lattice algorithms in rank \(t\) cost \(2^{O(t)}\operatorname{poly}(S)\) \cite{mv}. Include both signs of every returned minimizer, take the union in the original basis and delete duplicates.
+\end{proof}
+
+For every \(p\), a compatible chart gives the following finite search. The independent vectors \(pe_i\) all belong to the lattice, so all successive minima occur by squared length \(cp^2\). Any integral word in this coefficient ball has \(\ell_1\) norm at most \(p^2\). Enumerate its signed unit coordinates with repetitions, test membership in \(L\), and retain only words inside the ball. At most \((2N+1)^{p^2}\) trials suffice. The first positive length gives the entire shortest shell, and selecting independent words in order of length realizes the successive minima.
+
+\section{Recovering a cube through the code hull}\label{sec:hull}
+
+A cube here means a lattice with an orthonormal integer basis in the scale under consideration. There can be several. Take the binary repetition code \(C=\{0000,1111\}\) at scale one. Its hull is \(C\), and \(M=L+2L^\vee\) is the lattice of integer vectors with even coordinate sum. Its dual modulo \(M\) has four elements. Adjoining \((1,0,0,0)\) to \(M\) gives the original integer cube. Adjoining \((1,1,1,1)/2\) gives another cube, whose four axes can be taken to be the rows of a Hadamard matrix of order four divided by two, with first row all ones. Changing the sign of the first coordinate gives the third cube. The problem is to find one compatible cube for one input, or two that correspond under an isometry for two inputs.
+
+\begin{theorem}\label{thm:hull-search}
+For any supplied prime \(p\), a Las Vegas quantum algorithm finds a compatible cube from the Gram matrix in expected time \(\sqrt{K_p(h)}\,N^{O(\log(2N))}\operatorname{poly}(S+\log p)\). It returns a verified Construction~A presentation, possibly at a different valid squared scale.
+\end{theorem}
+
+\begin{proof}
+For the correct squared scale \(c\), take duals in the metric \(G/c\)
+and put \(M=L+pL^\vee\). In cube coordinates \(pL^\vee\) is the integer
+lift of \(C^\perp\). Hence \(M\) lifts \(H^\perp\), has index \(p^h\)
+in the cube, and \(pM^\vee\) lifts \(H\subseteq H^\perp\). The group
+\(V=M^\vee/M\) is therefore a \(2h\)-dimensional \(\F_p\)-space with
+nondegenerate symmetric pairing
+\[
+                    B(\bar u,\bar v)=p\langle u,v\rangle\bmod p .
+\]
+The radical is zero because a vector pairing integrally with all of
+\(M^\vee\) belongs to \(M\). Smith and Hermite forms compute these data.
+An intermediate lattice \(M\subseteq A\subseteq M^\vee\) is integral
+precisely when \(A/M\) is totally isotropic. Its determinant is one
+precisely when \(\dim(A/M)=h\). The original cube is one such \(A\).
+
+Lemma~\ref{lem:hull-enumeration} supplies the candidate count and a reversible index for each \(A\). Choose an index uniformly from the smallest covering power of two, rejecting excess indices. Check \(pA\subseteq L\subseteq A\). Use search ZLIP on the integral Gram of \(A\), stopping after twice its uniform expected time bound on cube Grams of this bit length. Accept only a verified orthonormal basis related to the given basis of \(A\) by a unimodular matrix. The original cube is chosen with probability at least \(1/(2K_p(h))\), and on it the cutoff succeeds with probability at least one half. Smith and Hermite forms bound the bit lengths of lifted bases polynomially in \(S+\log p\). Storing random choices and deferring measurements makes the bounded trial and its inverse available to amplitude amplification with unknown success probability \cite{code-amplification}. It returns a verified cube in \(O(\sqrt{K_p(h)})\) expected trials.
+
+If \(s\) is the rational content of \(G\), dovetail the three possible squared scales \(s,s/p,s/p^2\). Indeed \(s/c\) is an integer dividing \(p^2\) by the norms of \(pe_i\). Discard branches failing integrality or \(pM^\vee\subseteq M\subseteq M^\vee\). Also discard an odd discriminant dimension or absence of a half-dimensional isotropic space. Only a checked cube and the lattice inclusions terminate the search. Dovetailing charges at most a constant times the cost of the true branch. The coefficient enumeration above gives the individual bound of Corollary~\ref{thm:main}.
+
+\end{proof}
+
+\begin{lemma}\label{lem:hull-enumeration}
+In a \(2h\)-dimensional nondegenerate symmetric space over \(\F_p\), there are at most \(K_p(h)\) totally isotropic \(h\)-spaces. After Las Vegas preprocessing of expected bit cost polynomial in \(h+\log p\), their exact number and deterministic random-access indexing are available, with polynomial bit cost per index.
+\end{lemma}
+
+\begin{proof}
+In odd characteristic split off a hyperbolic pair \(e,f\), with \(B(e,f)=1\) and both self-pairings zero. After diagonalization an isotropic vector in dimension at least three can be found on a conic \(ax^2+by^2=-d\), with \(abd\ne0\). This conic has \(p-1\) or \(p+1\) points because, up to scale, it is a nonzero norm fiber in a split or quadratic field algebra. A uniform \(x\) gives a solvable \(y^2=(-d-ax^2)/b\) with probability at least \((p-1)/(2p)\). Quadratic residuosity and verified finite-field square roots take expected polynomial bit time in \(\log p\), also giving the test in dimension two. A nonzero isotropic \(e\) extends to the pair by linear algebra. An anisotropic residual precludes an \(h\)-space. In the alternating case obtain the pair by row
+operations. Let \(V'=\langle e,f\rangle^\perp\).
+
+For each recursively produced maximal space \(W'\) in \(V'\), output
+\(\langle e\rangle+W'\). For spaces omitting \(e\), take each functional
+\(\ell\) on \(W'\) and extend \(\{u+\ell(u)e:u\in W'\}\) by the vector
+\(f+y+te\), where \(B(y,u)=-\ell(u)\) for \(u\in W'\). Fix a representative
+of the unique possible class of \(y\) modulo \(W'\). For odd \(p\) take
+\(t=-B(y,y)/2\). For an alternating form every \(t\) works. Conversely,
+a maximal space equals its perpendicular, so one omitting \(e\)
+contains a vector pairing to one with \(e\). Its intersection with
+\(e^\perp\) determines \(W'\) and \(\ell\), and fixing \(y\) then determines
+\(t\). This lists each space once. Each recursive output has
+\(1+p^{h-1}\) lifts in the odd symmetric case and \(1+p^h\) in the
+alternating case. There is one recursive instance per level. The base case \(h=0\) has one output. Lift counts depend only on dimension and type. Mixed-radix division recovers the lower-space index and the choice of lift. A fixed echelon basis enumerates the functionals and final coefficient, and Gaussian elimination fixes \(y\). All hyperbolic pairs are precomputed, so indexing has a deterministic polynomial-time circuit.
+
+For a nonalternating form over \(\F_2\), compute the nonzero vector \(a\)
+satisfying \(B(a,v)=B(v,v)\). Every sought space \(W=W^\perp\) contains
+\(a\), since \(W\subseteq a^\perp\). If \(a\notin a^\perp\) there are no
+outputs. Otherwise pass to the nondegenerate alternating space
+\(a^\perp/\langle a\rangle\) and lift its maximal spaces. The product
+bound and indexing follow in all cases.
+\end{proof}
+
+\begin{theorem}\label{thm:random-hull}
+For a uniform \(k\)-subspace of \(\F_p^N\) uniformly in
+\(k,N\) and the prime \(p\), one has
+\[
+ \Pr(h\ge t)=O(p^{-t(t+1)/2}), \qquad
+                  \mathbb E[K_p(h)]=O(N+1),\qquad \mathbb E[\sqrt{K_p(h)}]=O(1).
+\]
+In particular the average cube-search cost is \(N^{O(\log(2N))}\operatorname{poly}(S_{\max}+\log p)\).
+\end{theorem}
+
+\begin{proof}
+Sendrier gives exact hull counts \cite{sendrier}. For the uniform tail,
+the event requires a totally isotropic \(t\)-space \(U\) with
+\(U\subseteq C\subseteq U^\perp\). The event is empty if \(t>\min(k,N-k)\).
+For each fixed \(U\) the probability is
+\[
+ \frac{\genfrac{[}{]}{0pt}{}{N-2t}{k-t}_{p}}{\genfrac{[}{]}{0pt}{}{N}{k}_{p}}=O(p^{-tN+t^2})
+\]
+by the Gaussian binomial product, whose denominator factors have product at least \(\prod_{j\ge1}(1-2^{-j})>0\). We bound the number of eligible
+\(U\) by \(O(p^{tN-t^2-t(t+1)/2})\).
+
+For odd \(p\), after \(i\) independent isotropic basis vectors, their
+span \(U_i\) leaves a nondegenerate quotient \(U_i^\perp/U_i\) of
+dimension \(d=N-2i\). Its quadratic form has at most
+\(p^{d-1}(1+(p-1)p^{-d/2})\) zeros. Indeed, expand the zero indicator in
+additive characters and diagonalize. Each nontrivial character sum is
+a product of \(d\) quadratic Gauss sums of absolute value \(\sqrt p\).
+The last identity follows by squaring the absolute value and using the
+sum and difference of the two arguments. Each quotient vector has
+\(p^i\) lifts. The successive \(d\)'s decrease by two and stay at least two, so the correction product is at most \(\prod_{j\ge1}(1+(p-1)p^{-j})\le e\), uniformly in \(p\). Divide the ordered count by \(|\mathrm{GL}_t(\F_p)|\gg p^{t^2}\), using the same positive product bound.
+
+For \(p=2\), put \(a=(1,\ldots,1)\). Every isotropic vector belongs to
+\(a^\perp\). If \(a\notin U\), the \(i\)th span leaves at most
+\(2^{N-i-1}\) choices in \(U_i^\perp\cap a^\perp\). If \(a\in U\),
+then \(N\) is even and \(U/\langle a\rangle\) is a totally isotropic
+\((t-1)\)-space in the alternating space \(a^\perp/\langle a\rangle\)
+of dimension \(N-2\). Successive orthogonality and division by the
+ordered basis count give exponent at most
+\[
+ (t-1)(N-2)-(t-1)(t-2)/2-(t-1)^2
+       =tN-t^2-t(t+1)/2+2t-N .
+\]
+Since \(2t\le N\), both cases yield the stated count. A union bound
+proves the tail. Finally \(K_p(t)\le e\,p^{t(t+1)/2}\). Summing \(K_p(t)\Pr(h\ge t)\) through \(N/2\) bounds its expectation by \(O(N+1)\). For its square root the corresponding sum is \(O(\sum_{t\ge0}2^{-t(t+1)/4})=O(1)\). Combining this with the coefficient enumeration proves the average assertion of Corollary~\ref{thm:main}.
+\end{proof}
+
+\section{Finding an isometry between two presentations}\label{sec:code-isometry}
+
+
+\begin{lemma}\label{lem:signed-code-pivots}
+For two length-\(N\) codes over a supplied prime field, signed permutation equivalence can be decided, and an equivalence found, using at most \(\binom Nh\) colored graph isomorphism tests on graphs of size polynomial in \(N\), with polynomial overhead in \(N+\log p\) per test. Here \(h\) is the common hull dimension. Unequal hull dimensions rule out equivalence.
+\end{lemma}
+\begin{proof}
+Fix \(h\) coordinates \(S\) on which restriction from the first hull \(H=C\cap C^\perp\) is invertible. Such a set is called an information set for the hull. Append one copy of each coordinate of \(S\) to every word of \(C\), obtaining \(\widetilde C\) of length \(N+h\). This code is LCD. Indeed, \(C=H\oplus D\), where \(D=\{x\in C:x|_S=0\}\). The old form is nondegenerate on \(D\), since a vector in its radical lies also in \(H\). Appending the copies leaves that form unchanged, keeps the two summands orthogonal, and gives \(H\) the nondegenerate dot product on \(\F_p^S\).
+
+For a generator matrix \(U\) of \(\widetilde C\) in row convention, the symmetric projector \(P=U^{\mathsf T}(UU^{\mathsf T})^{-1}U\) determines the code. Use two vertices \((i,+),(i,-)\) for each position, marking originals and copies by vertex color and recording \(P_{ii}\). Distinguish the edge joining each antipodal pair. For distinct positions color the edge from \((i,\epsilon)\) to \((j,\eta)\) by \(\epsilon\eta P_{ij}\). Add a separate color tag to the two edges joining the equal orientations of each original position in \(S\) and its copy. An isomorphism of these colored graphs is exactly a signed permutation intertwining the two projectors, preserving originals and coupling each copy to its original with the same sign. The assertion follows directly from the edge colors, also in characteristic two where the formal orientations still specify integer signs.
+
+Try every \(h\)-subset of target coordinates on which its hull restricts invertibly, appending and coloring in the same way. Any equivalence carries \(S\) to one of these subsets and extends to a graph isomorphism. Conversely, projecting a graph isomorphism to the original positions gives the sought equivalence. At \(h=0\) this uses a single projector test. Relabel observed colors jointly across both graphs, so their number is polynomial in \(N\) even for large \(p\). Colored graph isomorphism and witness recovery reduce in polynomial time to ordinary graph isomorphism \cite{code-babai}. Bardet--Otmani--Saeed-Taha give the projector reduction and a shortening algorithm for permutation equivalence at nonzero hull dimension \cite{bardet}. Ducas--Gibbons treat signed equivalence by doubling at trivial hull \cite{dugas}. The signed projector graph is also used explicitly in the proof of Corollary~42.6(a) of \cite{galactic}.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:code-isometry}]
+On the correct prime and scale branch, form the two intrinsic lattices \(M_i\) of Section~\ref{sec:hull}. Obtain any verified cube \(A_1\) for \(G_1\) by the one-cube algorithm restricted to this scale. Fix a hull information set in those coordinates. On the
+second input choose jointly a candidate ambient lattice and an
+\(h\)-subset of its \(N\) coordinate positions. Use the smallest
+power-of-two range covering the product, rejecting excess indices.
+Binomial coefficients unrank the subset one position at a time.
+Check the lattice inclusions and run search ZLIP with a cutoff of twice
+its uniform expected time on cube Grams of the bit lengths here.
+Check the orthonormal basis exactly. In a verified cube \(A_2\), recover
+the two codes in their respective axes. Their hull dimensions agree on
+the correct branch. In each compatible cube \(A_i\) the lattice
+\(M_i\) lifts the perpendicular of its code hull, and
+\([A_i:M_i]=p^h\). Use the guessed subset for one graph test of
+Lemma~\ref{lem:signed-code-pivots}. A test and its witness recovery cost \(\exp((\log(2N))^{O(1)})\operatorname{poly}(\log p)\) \cite{code-babai}. Transport the result to the written bases and check its integrality,
+determinant \(\pm1\), and the Gram identity.
+
+A promised lattice isometry carries \(A_1\) to a candidate \(A_2\),
+since it carries \(M_1\) and its dual to \(M_2\) and its dual. For that
+index every returned cube basis yields signed-equivalent codes and
+at least one successful target subset. The cube computation is independent
+of that subset and its cutoff succeeds there with probability at least
+\(1/2\). The joint trial thus succeeds with probability at least
+\(1/(4K_p(h)\binom Nh)\). The entire trial has
+a fixed time bound. By storing random choices and deferring intermediate
+measurements it gives a circuit and its inverse, with a flag for an
+exactly verified isometry. Amplitude amplification for unknown success
+probability returns a witness in \(O(\sqrt{K_p(h)\binom Nh})\) expected trials
+\cite{code-amplification}. Interleave complete branches for the three common-scale guesses from
+the first Gram content. Only a checked isometry terminates the search.
+
+Using \(\binom Nt\le N^t\),
+Theorem~\ref{thm:random-hull} and completion of the square give
+\[
+ \mathbb E\sqrt{K_p(h)\binom Nh}
+ \ll\sum_{t=0}^{\lfloor N/2\rfloor}p^{-t(t+1)/4}N^{t/2}
+ \le (N+1)\exp\!\left(\frac{\log^2 N}{4\log p}\right).
+\]
+This proves the ensemble bound for arbitrary presentations within the
+stated size bound.
+\end{proof}
+\begin{corollary}\label{cor:classical-isom}
+For any supplied prime \(p\), Search-LIP under the promise of Theorem~\ref{thm:code-isometry} has a deterministic classical algorithm of cost \(K_p(h)\,2^{O(N)}\operatorname{poly}(S+\log p)\) on each input. For any uniform \(k\)-dimensional code its average is \(2^{O(N)}\operatorname{poly}(S_{\max}+\log p)\).
+\end{corollary}
+\begin{proof}
+Test each integral unimodular candidate \(A\) classically. Find a shortest point in each nonzero class modulo \(2A\) by exact closest-vector search. A class containing a squared-norm-one point has minimum one by integrality. Two such points in that class must be antipodes by the parallelogram identity. Keeping both signs gives the full unit shell in \(2^{O(N)}\operatorname{poly}(S+\log p)\) bit operations \cite{mv}. Distinct nonantipodal units are orthogonal. Thus \(N\) antipodal pairs yield an orthonormal basis, whose unimodular determinant can also be checked.
+
+Find one compatible cube on the first input. On the second, list all candidate ambient lattices and apply this unit test. For each compatible cube, try all \(\binom Nh\le2^N\) target information sets. Each graph test costs \(\exp((\log(2N))^{O(1)})\operatorname{poly}(\log p)=2^{O(N)}\operatorname{poly}(\log p)\). An isometry carries the chosen first cube to a candidate in the second list, so a verified answer is found. The two lists are processed successively, for at most \(2K_p(h)\) ambient tests on the true scale branch. Dovetail scale guesses as above. For \(h>0\), tabulate one square root of each quadratic residue by enumerating \(\F_p\). A scan then finds each required conic point deterministically. The total preprocessing cost \(p\,\operatorname{poly}(N+\log p)\) is absorbed by \(K_p(h)\ge p\). At \(h=0\) no hyperbolic pair or table is needed. Dovetail this preprocessing together with every other step on the scale branches. The uniform expectation \(\mathbb E K_p(h)=O(N+1)\) proves the average bound.
+\end{proof}
+
+\begin{corollary}\label{cor:omit-code-prime}
+The isometry and both time bounds of Theorem~\ref{thm:code-isometry}
+hold from the two Gram matrices alone, for an arbitrary omitted prime.
+The deterministic classical bound of Corollary~\ref{cor:classical-isom} holds as well. The polynomial bit factor uses only the Gram input size.
+\end{corollary}
+\begin{proof}
+Let \(s\) be the positive rational content of \(G_1\), also the content
+of \(G_2\) by unimodular congruence. Put \(W=\det(G_1/s)\in\Z_{>0}\).
+The native lift has index \(p^{N-k}\) in \(\Z^N\). Its Gram content
+\(s/c\) divides \(p^2\) because it contains every \(pe_i\). Hence
+\[
+             W=p^{\,2(N-k)-jN},\qquad s/c=p^j,\quad j\in\{0,1,2\}.
+\]
+If \(W>1\), the largest \(d\le 2N\) for which \(W\) is an integer
+\(d\)th power gives \(p=W^{1/d}\). Exact integer roots suffice, and
+\(\log W\) has polynomial size in the Gram input. Apply the theorem.
+
+If \(W=1\), \(j=0,2\) force respectively \(k=N,0\), and both
+normalized Grams \(G_i/s\) present cubes. In the remaining case
+\(j=1\), \(k=N/2\) and \(p\) divides every native pairing. Reduction
+modulo \(p\) gives \(C\subseteq C^\perp\), hence \(C=C^\perp\)
+and \(h=N/2\).
+Interleave search ZLIP on the two normalized Grams with the deterministic
+general isometry algorithm of Haviv--Regev
+\cite[Theorem~1.1]{code-haviv-regev}. The first procedure composes two
+verified cube identifications. The second finds all isometries in
+\(N^{O(N)}\operatorname{poly}(S)\) time. Its rational basis input
+model also handles rational Grams. A rational \(LDL^{\mathsf T}\) reduces
+their realization to positive diagonal entries \(a/b\). The binary
+expansion of \(ab\) writes \(a/b\) as polynomially many rational
+squares, since each power of two is one square or two equal squares.
+Use independent rows for the diagonal entries and clear a common
+denominator across both bases. The lattice rank remains \(N\).
+Return the first checked isometry in the written bases.
+On cubes the expected time is quasipolynomial. Otherwise
+\(\sqrt{K_p(N/2)}\ge 2^{N^2/16}\), which absorbs the general
+algorithm's \(N^{O(N)}\) for all sufficiently large \(N\).
+The per-input estimate of the theorem therefore applies in every case,
+and its ensemble estimate follows by the same averaging. For the classical version use the deterministic unit-vector test of Corollary~\ref{cor:classical-isom} in place of quantum cube recognition. This costs \(2^{O(N)}\) on cubes, and in the self-dual case \(K_p(N/2)\) absorbs the general isometry search.
+\end{proof}
+
+\section{Half-rate lattices with a growing minimum}
+\label{sec:guarded-fibers}
+
+A shortest vector can use very few coefficient positions even when its squared length grows faster than any polylogarithm. We construct half-rate negacyclic codes for which every shortest vector occupies one block of fixed size. The coefficients within that block can grow with the modulus.
+
+Let \(n\) be a power of two, \(p\equiv1\bmod 2n\) a prime, and \(R=\Z[X]/(X^n+1)\) with squared coefficient norm \(q\). Checking a root \(r\in\F_p\) means requiring \(f(r)=0\) modulo \(p\). Fix a power of two \(m\mid n\), put \(e=n/m\), and write \(Y=X^e\). Each root \(\beta\) of \(Y^m+1\) has \(e\) lifts under \(r\mapsto r^e\). Fix an even integer \(0<b<m/2\). Select \(k=m/2-b\) lower roots closed under inversion and check all their lifts. Select \(b\) further disjoint reciprocal pairs \(\{\beta,\beta^{-1}\}\). Above each such pair, choose exactly \(e/2\) of the \(e\) reciprocal pairs of lifts and check both members. All remaining roots are free. The resulting ideal \(pR\subset J\subset R\) has \(ke+be=n/2\) checks and index \(p^{n/2}\). Inversion preserves its zeros, so \(\bar J=J\) and its code is LCD \cite{zhu}.
+
+In \(R_m=\Z[Y]/(Y^m+1)\), let \(D_0\) impose the \(k\) full-fiber lower checks, and let \(D\) impose all \(k+2b\) chosen lower roots. Write \(\mu\) for squared minimum, \(\operatorname{Min}\) for its nonzero minimizers, and put
+\[
+       \mu_0=\mu(D_0),\qquad E=\mu(D),\qquad T=\lfloor E/\mu_0\rfloor .
+\]
+Order a fiber as \(r_i=r_0\theta^i\), \(0\le i<e\), where \(\theta\) has order \(e\).
+
+\begin{theorem}\label{thm:guarded-fibers}
+If each variable pair has \(T\) consecutive selected lifts on one side, then
+\[
+                 \operatorname{Min}(J)
+                    =\bigcup_{j=0}^{e-1} X^j\operatorname{Min}(D),
+              \qquad \frac{\mu(J)}{p}=\Theta_m(p^{2b/m}).
+\]
+Here a lower word is evaluated at \(Y=X^e\), and \(p\) is the squared determinant scale of \(J\). For fixed \(b,m,L\), \(p\le n^L\), and \(m>4bL\), the run prescription is feasible for all sufficiently large \(n\). It includes \(2^{\Theta(n)}\) ordinarily indecomposable lattices of pairwise distinct Euclidean similarity types. Every shortest vector can be found in deterministic polynomial time from the marked Gram matrix at unknown rational scale, and in expected quantum quasipolynomial time from the Gram matrix alone.
+\end{theorem}
+
+\begin{proof}
+A lower ideal defined by \(t\) distinct checks has index \(p^t\). The field norm of each nonzero element is divisible by \(p^t\), and the arithmetic--geometric mean inequality on its squared conjugates gives squared length at least \(p^{2t/m}\). Conversely, two distinct coefficient words over \(0,\ldots,\lceil p^{t/m}\rceil\) agree modulo the ideal, so the squared minimum is at most \(m\lceil p^{t/m}\rceil^2\). Thus \(E=\Theta_m(p^{1+2b/m})\) and \(T=O_m(p^{4b/m})=o(e)\) under the stated hypothesis.
+
+Write \(x=\sum_{j<e}X^jx_j(Y)\). The full fibers put each \(x_j\) in \(D_0\). Evaluation over the entire fiber gives an invertible length-\(e\) Fourier matrix on the \(x_j(\beta)\). The blocks are orthogonal, so \(q(x)\le E\) leaves at most \(T\) nonzero blocks. Within a variable fiber,
+\[
+                  x(r_i)=\sum_{j<e}r_0^j x_j(\beta)(\theta^j)^i .
+\]
+If \(s>0\) coefficients are nonzero, \(s\) consecutive zero evaluations would give an invertible Vandermonde system on their distinct \(\theta^j\). The prescribed run therefore forces \(x_j(\beta)=0\) for every \(j\). The inverse lifts form a reverse run and give the same conclusion at \(\beta^{-1}\). All blocks lie in \(D\). Conversely, any word built of \(D\)-blocks passes the checks, and a nonzero one through \(E\) has exactly one occupied block, attaining \(E\).
+
+For the marked algorithm take the orbit of a nonzero rational vector under \(X\) as a field basis. The lattice becomes a fractional ideal \(I=zJ\) in \(\Q[X]/(X^n+1)\), and the trace pairing determines its metric multiplier \(\alpha\), with \(\alpha z\bar z=c\) the unknown squared scale. The ideal \(V=\alpha I\bar I=cJ^2\) and \(g=(\det G)^{1/n}=cp\) are intrinsic. The valuations of \(V/g\) above \(p\) are \(+1\) at checked and \(-1\) at unchecked places, so \(J=R\cap(V/g)\), \(J\cap\Z=p\Z\), and \(c=g/p\). Lenstra--Silverberg recover a generator of \(IJ^{-1}\) with prescribed relative norm \(c/\alpha\), giving the isometry by division \cite{ls}. With \(p\le n^L\) one can read all checks by evaluation, and use the coefficient bound above to enumerate \(D_0,D\) through their first shells in fixed dimension \(m\). Transport the resulting words back to the written basis. With no mark, each minimizer uses at most \(m\) axes of the intrinsic Construction A cube, so the Gram-only sparse search applies.
+    
+For indecomposability, prescribe the first \(T\) lifts in each variable pair and also exclude the antipode of the first one in a single pair. The number of allowed masks is
+\[
+        \binom{e-T-1}{e/2-T}\binom{e-T}{e/2-T}^{\,b-1}
+             =2^{\Theta(n)} .
+\]
+The excluded antipode gives \(\sigma J\ne J\) for \(\sigma(X)=-X\). If \(J\) decomposed orthogonally, \(X\) would permute its unique indecomposable summands transitively by rational irreducibility \cite[Satz~2]{eichler} \cite{indecomp}. Their number would be an even divisor of \(2n\). Alternating signs around the cycle would give an isometry anticommuting with \(X\), hence of the form \(u\sigma\) with \(u\bar u=1\). Then \(J\bar J=\sigma(J\bar J)\). Since \(J=\bar J\), unique ideal factorization forces \(J=\sigma J\).
+
+Distinct masks give distinct marked similarities by the formula recovering \(J\). For fixed \(n,p\), equal covolumes make ordinary similarities isometries. The cube \(J+pJ^*=\Z^n\) is intrinsic because the code and its dual span \(\F_p^n\). The automorphism group acts faithfully on its \(2n\) signed axes, and each admissible marking acts there as a full cycle. In a degree-\(2n\) permutation group there are polynomially many conjugacy classes of regular cyclic subgroups \cite{bases}, each with at most \(2n\) generators. Conjugate markings give the same marked class. Dividing the mask count by this polynomial leaves \(2^{\Theta(n)}\) ordinary similarity types.
+\end{proof}
+
+If each variable pair instead chooses a uniform half of the sites, the same shell formula holds with probability at least
+\[
+          1-2b(1+ep)^T\,2^{-\lfloor e/T\rfloor}
+          \ \ge\ 1-\exp\{-\Omega_{m,b,L}(n^{1-4bL/m})\}
+          \qquad(m>8bL).
+\]
+Indeed, a nonzero fiber coefficient vector supported on at most \(T\) sites has a nonzero evaluation in each disjoint interval of \(T\) consecutive lifts. A uniformly chosen half misses \(s\) specified sites with probability at most \(2^{-s}\), by sampling without replacement. Union bound over padded lists of \(T\) position--value pairs and the \(2b\) fibers gives the first bound. For the second, \(T\log(ep)=o(e/T)\). This probability is over the choice of masks. Prescribed runs certify an individual input.
+
+Linnik's theorem gives such a prime \(p\le n^6\) for every sufficiently large dyadic \(n\) \cite{linnik}. Taking \(b=2,m=64\) in the deterministic construction gives \(\mu(J)/p\ge p^{1/16}>(2n)^{1/16}\). Taking \(m=128\) gives exponent \(1/32\) and also the random-mask guarantee.
+
+\section{Exact classical checks}
+For the two-input problem we tested a ternary code of length 16, dimension 6 and hull dimension 4. We independently changed the integer bases and gave the search only the two Gram matrices. At the original scale each input had exactly two compatible cubes. The first target cube failed a signed-permutation test. On one side a coordinate was absent from every word with exactly five or six nonzero coordinates. On the other every coordinate occurred in at least one such word. The second target cube gave an integral map \(U\) with \(\det U=-1\) and \(U^{\mathsf T}G_2U=G_1\) exactly. Thus comparing the first recovered cube on each side can miss a lattice isometry. Here exact length-one enumeration and exhaustive signed comparison stood in for the quantum subroutines and the graph test.
+
+The replay also recovered an isometry on a four-dimensional binary input with three compatible cubes at its original scale, and on an eight-dimensional ternary input with eight. A binary pair with equal Gram determinants \(64\) and different minima gave a negative control.
+
+In dimension eight a scrambled binary input with a two-dimensional hull gave a four-dimensional discriminant space over \(\F_2\). Of 35 planes, 15 were maximal isotropic. Nine corresponding integral unimodular neighbors were cubes. The other six had no unit vectors. The recovered charts gave precisely the 48 shortest vectors of squared length \(44/13\) found by independent enumeration in the original Gram. In the small tests, exhaustive unit-vector enumeration stood in for quantum cube recognition.
+
+For the two large examples the prime is 65,537 and \(b=2\). Exact rational enumeration gave the lower minima. Theorem~\ref{thm:guarded-fibers} then gave the entire parent shell for every completion of the guards.
+\begin{center}
+\begin{tabular}{rrrrrr}
+\toprule
+\(n\)& \(m\)& \(\mu_0\)& \(T\)& squared minimum \(E\)& shortest vectors\\
+\midrule
+8,192&32&42,170&16&678,721&16,384\\
+32,768&16&6,370&261&1,666,332&65,536\\
+\bottomrule
+\end{tabular}
+\end{center}
+The second row covers \(\binom{1787}{763}^2>2^{3507}\) balanced masks with the guards alone fixed. For one concrete mask in each row we also checked a lifted minimum at all 4,096 and 16,384 original roots respectively. These are coefficient-space certificates. A separate blind test in dimensions 16 and 32 recovered the marked coordinates and compared the complete transported shell with exact search in the supplied Gram. The degree-32 case recovered the omitted prime 193, squared scale \(17/15\), and all 128 minimizers of squared length \(51/5\). No experiment used a quantum computer.
+
+To reproduce the classical checks, run these commands from the repository root.
+\begin{verbatim}
+gp -q -f -s 256000000 experiments/hidden_hull_isometry.gp
+gp -q -f -s 256000000 experiments/small_hull_cube.gp
+gp -q -f -s 256000000 experiments/reversible_hidden_chart.gp
+gp -q -f -s 256000000 experiments/reversible_guarded_shell.gp
+\end{verbatim}
+
+A general concealed code may have a large hull, and for growing \(p\) its shortest vector may use many axes even after coordinates have been recovered. The finite bilinear-space search and the support bound address these distinct difficulties. A quasipolynomial algorithm for exact SVP on arbitrary fixed-ring-rank dyadic modules remains open.
+
+\begin{thebibliography}{10}
+\bibitem{galactic} Anthropic. \emph{Galactic quasi-polynomial quantum algorithms for integral and module lattices}. November 2026, Theorem 1.1. \href{https://github.com/anthropics/formal-math/blob/487d55985d80f85f6b749248c513ec43eae38336/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf}{Manuscript}.
+\bibitem{bhj} J.-F. Biasse, A. Hostetler and A. Jaindungarwal. \emph{On the hull attacks against Construction A lattices}. Selected Areas in Cryptography, 2026, Corollary 4. \href{https://sacworkshop.org/SAC26/preproceedings/SAC2026_1-final42.pdf}{Preproceedings}.
+\bibitem{dugas} L. Ducas and S. Gibbons. \emph{Hull attacks on the lattice isomorphism problem}. PKC, 2023, Lemma 4 and Section 5.1. \href{https://eprint.iacr.org/2023/194}{Preprint}.
+\bibitem{eichler} M. Eichler. \emph{Note zur Theorie der Kristallgitter}. Mathematische Annalen 125 (1952), 51--55, Satz~2. \href{https://doi.org/10.1007/BF01343106}{Article}.
+\bibitem{indecomp} M. Kneser. \emph{Zur Theorie der Kristallgitter}. Mathematische Annalen 127 (1954), 105--106. \href{https://doi.org/10.1007/BF01361112}{Article}.
+\bibitem{ls} H. W. Lenstra, Jr., and A. Silverberg. \emph{Testing isomorphism of lattices over CM-orders}. SIAM Journal on Computing, Theorem 1.3. \href{https://arxiv.org/abs/1706.07373}{Preprint}.
+\bibitem{mv} D. Micciancio and P. Voulgaris. \emph{A deterministic single exponential time algorithm for most lattice problems based on Voronoi cell computations}. STOC, 2010. \href{https://cseweb.ucsd.edu/~daniele/papers/Voronoi.pdf}{Paper}.
+\bibitem{bases} M. Muzychuk and I. Ponomarenko. \emph{Finding a cycle base of a permutation group}. Theorem 1.1. \href{https://arxiv.org/abs/1702.05292}{Preprint}.
+\bibitem{sendrier} N. Sendrier. \emph{On the dimension of the hull}. SIAM Journal on Discrete Mathematics, 1997. \href{https://doi.org/10.1137/S0895480195294027}{Article}.
+\bibitem{linnik} T. Xylouris. \emph{On Linnik's constant}. \href{https://arxiv.org/abs/0906.2749}{Preprint}, 2009.
+\bibitem{zhu} S. Zhu, B. Pang and Z. Sun. \emph{The reversible negacyclic codes over finite fields}. Theorem 3.2. \href{https://arxiv.org/abs/1610.08206}{Preprint}.
+\bibitem{bardet} M. Bardet, A. Otmani and M. Saeed-Taha.
+\emph{Permutation code equivalence is not harder than graph isomorphism when hulls are trivial}.
+IEEE International Symposium on Information Theory, 2019.
+\href{https://arxiv.org/abs/1905.00073}{Full version}.
+\bibitem{code-babai} L. Babai. \emph{Graph isomorphism in quasipolynomial time}.
+STOC, 2016. \href{https://arxiv.org/abs/1512.03547}{Full version}.
+\bibitem{code-amplification} G. Brassard, P. H{\o}yer, M. Mosca and A. Tapp.
+\emph{Quantum amplitude amplification and estimation}.
+Contemporary Mathematics 305 (2002), 53--74.
+\href{https://doi.org/10.1090/conm/305/05215}{Article}.
+\bibitem{code-haviv-regev} I. Haviv and O. Regev.
+\emph{On the lattice isomorphism problem}. SODA, 2014, Theorem~1.1.
+\href{https://arxiv.org/abs/1311.0366}{Full version}.
+\end{thebibliography}
+\end{document}

@@ -1,0 +1,125 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amsthm,newpxtext,newpxmath,microtype,xcolor}
+\usepackage[colorlinks=true,linkcolor=blue!40!black,citecolor=blue!40!black,urlcolor=blue!40!black]{hyperref}
+\newtheorem{theorem}{Theorem}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\Q}{\mathbb Q}
+\DeclareMathOperator{\poly}{poly}
+\newcommand{\paperauthor}{Alexander Kolpakov}
+\newcommand{\paperbyline}{Alexander Kolpakov — Advent 2026}
+\hypersetup{pdftitle={Exact closest vectors for power gadgets at arbitrary moduli},pdfauthor={\paperauthor},
+  pdfsubject={Research announcement}}
+\begin{document}
+\begin{center}
+{\LARGE\bfseries Exact closest vectors for power gadgets\\[3pt]at arbitrary moduli\par}
+\vspace{6pt}
+{\normalsize \paperbyline\par}
+\end{center}
+\begin{abstract}
+For every modulus \(q\ge2\), the binary parity-check power gadget at its
+usual digit length \(n=\lceil\log_2 q\rceil\) admits deterministic exact
+closest-vector search in \(O(n^{3/2})\) arithmetic operations. The decoder
+also counts all ties. The proof fixes the integer represented by the digits
+and bounds each carry to a list of six values. With digits in a supplied
+rank-\(m\) lattice, the same method gives polynomial time at fixed base and
+fixed \(m\), including for nonorthogonal lattices.
+\end{abstract}
+
+\section*{An arbitrary modulus at a fixed base}
+Power gadgets appear in lattice trapdoors and gadget sampling
+\cite{mp,gmp}. For modulus \(q=b^n\), Micciancio gives a linear-time
+exact decoder and asks whether polynomial or linear time extends to
+arbitrary moduli \cite[Theorem~4.3 and Section~8]{mic}. The following
+answers the polynomial-time question for the parity-check gadget at every
+fixed base and standard digit length.
+
+Let \(b,q\ge2\) and \(n\ge1\) be integers. Put
+\(g=(1,b,\ldots,b^{n-1})\), \(S=\|g\|^2\), and
+\(L_s=\{x\in\Z^n:\langle g,x\rangle\equiv s\pmod q\}\).
+All distances are Euclidean.
+\begin{theorem}
+Given \(t\in\Q^n\) and a residue \(s\), a deterministic algorithm returns
+a closest vector in \(L_s\), its squared distance and the number of closest
+vectors in
+\[
+ O\!\left(n\left[1+\frac{(b+1)\sqrt{nS}}q\right]\right)
+\]
+arithmetic operations. A shortest nonzero vector of \(L_0\) and its
+multiplicity take \(O\!\left(n[1+\sqrt{(b^2+1)S}/q]\right)\) operations.
+All operands have polynomial bit length. For \(q\ge b^{n-1}\), these
+bounds are \(O(bn^{3/2})\) and \(O(bn)\), respectively.
+\end{theorem}
+
+At standard length \(n=\lceil\log_b q\rceil\) the hypothesis holds for
+every modulus. The bound grows with the numerical value of \(b\) when
+the base is part of the input.
+
+\paragraph{Where the six carries come from.}
+In one layer \(\langle g,x\rangle=M\), write \(x=Me_0+Ez\), where
+\(E\) has columns \(be_j-e_{j+1}\). Projecting the target onto this
+hyperplane gives a real carry vector \(c\). At an integer optimum,
+testing the moves \(z\pm e_j\) and using diagonal dominance of
+\(E^{\mathsf T}E\) gives
+\[
+ |z_j-c_j|\le\frac{b^2+1}{2(b-1)^2}\le\frac52.
+\]
+Each digit cost depends on consecutive carries, so a path calculation with
+at most six choices per carry gives the minimum and its multiplicity.
+Rounding in the layer nearest the target gives a feasible distance bound.
+The perpendicular distance to each hyperplane then limits how many
+layers \(M\equiv s\pmod q\) can attain it.
+
+\section*{Digits in another lattice}
+Let \(D\) have a supplied rational basis of rank \(m\). A word now consists
+of \(n\) points \(x_i\in D\), with squared cost
+\(\sum_i\|x_i-t_i\|^2\) for rational target blocks \(t_i\).
+\begin{theorem}
+For \(s\in D\), a closest word satisfying
+\(\sum_{i=0}^{n-1} b^i x_i\in s+qD\) can be found deterministically in
+\[
+ 2^{O(m)}\!\left(1+\frac{(b+1)\sqrt{nS}}q\right)^{O(m)}\poly(\beta)
+\]
+bit operations, with \(\beta\) the input length. The same bound gives a
+shortest nonzero vector of the zero-residue lattice \(L_0\otimes D\).
+At standard length the bound is \((nb)^{O(m)}\poly(\beta)\).
+\end{theorem}
+The local carry now lies in a translate of five times the Voronoi cell
+of \(D\). One closest-point computation in each of the \(6^m\) cosets
+modulo \(6D\) covers every candidate in that translate. Exact
+low-dimensional lattice algorithms give the stated bit bound \cite{mv}.
+At fixed base, a factor of polylogarithmic rank in \(\beta\) therefore gives
+quasipolynomial time. For \(2\le b\le6\), the shortest-vector statement
+admits a further simplification in every rank. All shortest vectors are
+pure tensors, and the squared minimum is the product of the two squared
+minima. The support of a shortest tensor occupies at most \(37\) rows
+when \(n\ge2\), so Kitaoka's rank-\(43\) theorem applies \cite{kit}.
+
+\paragraph{Exact checks.}
+An independent residue-table solver agreed on all \(135\) scalar
+shortest-vector instances and \(3{,}240\) affine closest-vector instances
+tested, including \(729\) with tied optima. In three rank-two examples
+with a nonorthogonal factor, enumeration in the original coordinates
+confirmed the tensor distances and multiplicities.
+
+\paragraph{Full proofs.}
+The sections \emph{The congruence as a family of hyperplanes} and
+\emph{When the coefficients belong to another lattice} in
+\href{https://github.com/sashakolpakov/hooiwagen/blob/main/manuscripts/small-carries/main.pdf}{\emph{Small Carries, Large Moduli}}
+give both proofs and also appear in
+\href{https://github.com/sashakolpakov/hooiwagen/blob/main/manuscripts/decoding-theory/main.pdf}{\emph{Reference Theory for Exact Lattice Decoding}}.
+The \href{https://github.com/sashakolpakov/hooiwagen/blob/main/manuscripts/small-carries/main.tex}{main article source} and the
+\href{https://github.com/sashakolpakov/hooiwagen/blob/main/manuscripts/decoding-theory/main.tex}{reference volume source}
+include the shared theorem texts.
+
+\begin{thebibliography}{9}\small
+\bibitem{gmp} N. Genise, D. Micciancio and Y. Polyakov. \emph{Building an efficient lattice gadget toolkit: subgaussian sampling and more}. EUROCRYPT 2019. \href{https://eprint.iacr.org/2018/946}{Paper}.
+\bibitem{kit} Y. Kitaoka. \emph{Arithmetic of quadratic forms}. Cambridge University Press, 1993, Theorem 7.1.1. See also G. Ivanyos, Á. Lelkes and L. Rónyai, \href{https://arxiv.org/abs/1211.1356}{Theorem 1}.
+\bibitem{mic} D. Micciancio. \emph{The closest vector problem on gadget lattices: efficient algorithms and Voronoi geometry}. November 2026. \href{https://eprint.iacr.org/2026/2833}{ePrint 2026/2833}.
+\bibitem{mp} D. Micciancio and C. Peikert. \emph{Trapdoors for lattices: simpler, tighter, faster, smaller}. EUROCRYPT 2012. \href{https://eprint.iacr.org/2011/501}{Paper}.
+
+\bibitem{mv} D. Micciancio and P. Voulgaris. \emph{A deterministic single exponential time algorithm for most lattice problems based on Voronoi cell computations}. STOC 2010. \href{https://cseweb.ucsd.edu/~daniele/papers/Voronoi.pdf}{Paper}.
+\end{thebibliography}
+\end{document}

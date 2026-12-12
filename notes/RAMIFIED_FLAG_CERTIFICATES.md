@@ -32,7 +32,7 @@ For every nonzero word through B there is some i with squared reading length at 
 
 Starting from the visible diagonal bound 111, the second checker discovered 16 probes with caps between 11 and 14. Exact positive definiteness certified coverage. Enumeration in the preimage lattices visited 445,266,202 nodes and examined 459,712 nonzero word occurrences. Scoring in the original Gram gave 384 distinct nonzero words. Energies 100, 104, 108 and 109 had 64 representatives each, and 111 had 128. This computation used neither the flag witness nor the reference minimum. The two traversals used different search spaces and different incumbents. [Replay](../code/experiments/dual_probe_cover.py) · [Rational certificate](../code/experiments/dual_probe_cover.json)
 
-On almost every split prime between \(2^{n/7}\) and twice that value, every nonzero integral orbit reading of every nonzero ideal vector has squared length greater than \(n^{1/4}\). The proof counts the ideal classes represented by divisors of sparse integral elements. The obstruction concerns the radius of a reading. A larger ball can still have few feasible points. [Proof in the reference volume](../manuscripts/dyadic-decoding/primal-dual-products.tex)
+On almost every split prime between \(2^{n/7}\) and twice that value, every nonzero integral orbit reading of every nonzero ideal vector has squared length greater than \(n^{1/4}\). The proof counts the ideal classes represented by divisors of sparse integral elements. The obstruction concerns the radius of a reading. A larger ball can still have few feasible points. [Proof in the reference volume](manuscript/src/dyadic-decoding/primal-dual-products.tex)
 
 ## Reproduction
 
