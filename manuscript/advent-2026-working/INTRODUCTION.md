@@ -4,6 +4,8 @@
 
 [Current results, remaining exact-search gap, and practical resource limits](RESULTS_AND_REMAINING_GAP.md) gives a short guide to the theorem statements below.
 
+An [input-derived Euclidean prime-kernel approximation](RESULTS_AND_REMAINING_GAP.md#a-universal-approximation-family-and-its-exact-search-requirement) already preserves exact shortest-word recovery on every fixed-rank input. Its binary-prime optimizer remains unproved; the reduction does not supply that operation.
+
 **WORKING MANUSCRIPT — ordinary integral unit/summand extraction; complete bounded-radius balls and sublinear approximation at fixed cyclotomic module rank; conditional tensor recovery. No unrestricted exact-SVP claim.** The five foundational proof chapters give the classical structure, finite Gaussian and class states, subgroup recovery, strict half-radius decoding and short-dual bootstrap. Chapter 47 proves the unconditional bounded-radius and approximation results. The separate tensor-recovery theorem retains its explicit minimum-coverage premise.
 
 ## Abstract

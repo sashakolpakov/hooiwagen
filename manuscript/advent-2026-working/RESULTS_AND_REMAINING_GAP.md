@@ -20,6 +20,36 @@ There are further exact algorithms under acquired, testable budgets. These inclu
 
 [Section 19N](FINITE_CAP_ARITHMETIC_CERTIFICATES_AND_ORIGINAL_WORD_RECOVERY.md#19n-ordinary-readings-and-the-cost-of-their-integral-fibers) extends fixed-cap lists and approximation to integral fibers of ordinary linear readings on an integral marked parent, even when those fibers lose the cyclotomic action. Its cost includes their actual index and determinant. Subtracting an exact integral quotient cost can make a larger original cap affordable; a general bound on the residual is still missing.
 
+## A universal approximation family and its exact-search requirement
+
+Every positive rational marked lattice of fixed native rank \(r\) and dyadic degree \(n\ge2\) reduces to a Euclidean lattice of the same rank and degree with one split-prime congruence. An expected classical polynomial-bit construction supplies a prime \(p\equiv1\pmod{2n}\), an element \(a\) of order \(2n\) modulo \(p\), and an explicit module isomorphism \(A\) onto
+\[
+ P=\left\{z\in\mathbb Z[\zeta_{2n}]^r:
+          \sum_{i=1}^r c_i z_i(a)\equiv0\pmod p\right\}.
+\]
+The objective on \(P\) is the sum of the squares of its ordinary integer coefficients. After clearing a common denominator in the source Gram, write \(q\) for the resulting integral squared-length form, \(\mu\) for its minimum, and \(B\ge1\) for the grade of a known nonzero source word. With \(\epsilon=1/[16(B+1)]\), the construction gives a common scale \(s>0\) such that
+\[
+       (1-\epsilon)sq(x)\le\|Ax\|^2\le(1+\epsilon)sq(x).
+\]
+Since \(\mu\le B\) and the next distinct source grade is at least \(\mu+1\), every shortest target vector decodes to an original shortest vector. A target vector within the factor \(1+1/[2(B+1)]\) of the target minimum in **squared length** also suffices:
+\[
+ \left(1+\frac1{2(B+1)}\right)(1+\epsilon)\mu
+                    <(1-\epsilon)(\mu+1).
+\]
+The required precision has polynomial binary length. An algorithm polynomial in the numerical reciprocal accuracy \(2(B+1)\) would not, by that fact alone, meet the desired input-bit complexity. [Same-rank Euclidean reduction and grade-gap proof](../../research-audits/dyadic-single-row/SAME_RANK_EUCLIDEAN_SPLIT_PRIME_REDUCTION.md#binary-height-and-the-source-grade-gap)
+
+Thus a universal approximation family is already acquired. Its unresolved operation is homogeneous, zero-centered shortest-vector search on the actual congruence lattice at binary prime height. A separate winner-preserving height compression makes the written target polynomial in \(n\) at fixed \(r\), independently of the original input length \(\beta\). That compression preserves exact shortest-word recovery; a general approximation-ratio transfer uses the direct metric sandwich above. A table indexed by all \(p\) residues can exceed quasipolynomial time. [Prime-height bound and original inverse](../../research-audits/dyadic-single-row/SAME_RANK_EUCLIDEAN_SPLIT_PRIME_REDUCTION.md#prime-height-independent-of-the-original-presentation)
+
+The sandwich also preserves the difficulty measured by normalized minimum. If \(g(L)\) and \(g(P)\) are squared covolume roots in ordinary dimension \(nr\), restriction to the full determinant gives, with \(D_\epsilon=(1+\epsilon)/(1-\epsilon)\),
+\[
+ D_\epsilon^{-1}\frac{\mu(L)}{g(L)}
+ \le \frac{\mu(P)}{g(P)}
+ \le D_\epsilon\frac{\mu(L)}{g(L)}.
+\]
+A solver restricted to bounded normalized minima therefore cannot become universal merely through this near-isometry. A proposed tractable target family must cover the large normalized minima as well.
+
+A solver for a subset of the prime-kernel outputs would suffice if, **for each original input**, an independent capped trial produced and solved such an output with probability at least \(1/K\), and \(K\) times the trial cost fit the target bound. At failure tolerance \(\eta\), use \(\lceil K\log(1/\eta)\rceil\) trials, decode every candidate, verify membership and nonzeroness in the **original** lattice, and select its least original grade. One successful trial attains the original minimum. This route requires a per-input probability bound under the actual prescribed-class and metric-dependent sampler; abundance in a different distribution is insufficient. No such universal successful-output bound is established here.
+
 ## What remains to close exact search
 
 An unrestricted result must acquire, from every permitted original input, either an affordable exact terminal containing a shortest word or a sequence of original-lattice refinements proved to reach one. Its bound must include every unsuccessful branch, intermediate height, quantum call, and final integral lift. A representation as a tensor section, a finite root reader, a computable orbit, or a verified candidate does not by itself supply this coverage.
