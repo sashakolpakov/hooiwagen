@@ -1,5 +1,7 @@
 # Exact shortest vectors with hidden cyclotomic filters of arbitrary height
 
+**Alexander Kolpakov — Advent 2026**
+
 For a power of two $n$, let $K_n=\mathbb Q(\zeta_{2n})$, where $\zeta_{2n}$ has order $2n$. The marked input consists of a positive integral Gram matrix $G$ and the matrix for multiplication by $\zeta_{2n}$ on the same lattice. We seek every nonzero vector of least squared length $x^{t}Gx$. Write $\operatorname{av}$ for the average over the embeddings of the field. Choosing a rational field basis identifies the lattice with a fractional ideal $I$ and its squared length with $\operatorname{av}(\alpha x\bar x)$ for a totally positive $\alpha$. Multiplying the metric by a filter means multiplying this $\alpha$ by the indicated field element.
 
 At a binary step of degree $m$, a positive filter of the form

@@ -1,5 +1,7 @@
 # Exact decoding of dyadic cyclotomic ideals
 
+**Alexander Kolpakov — Advent 2026**
+
 The research announcement states the deterministic, factorization-free bounds for exact Euclidean SVP and CVP on dyadic cyclotomic ideals. It gives an infinite polynomial-time family with trivial Galois stabilizer, explains which prime-ideal distributions the bounds cover, and illustrates exact decoding with a fractional example. The input is a rational ideal basis in power-basis coordinates and, for CVP, a rational target. [Ideal announcement](dyadic-decoding.pdf) · [Announcement source](dyadic-decoding.tex)
 
 The main paper gives the complete ideal-basis algorithm and its proofs in *The algorithm from an ideal basis* and *An arithmetic bound for the measured width*. The infinite family and both sampling results are proved in *Where the gain occurs*. The reference volume develops the underlying prime descent, the ramified recursion, and the extensions to invariant metrics and higher-rank modules. [Main paper](../exact-decoding.pdf) · [Main source](../exact-decoding.tex) · [Reference volume](dyadic-companion.pdf) · [Reference source](dyadic-companion.tex)

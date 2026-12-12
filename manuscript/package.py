@@ -256,6 +256,7 @@ def artifacts(temp):
         focused[pdf_path] = result[pdf_path]
     focused[Path("README.md")] = (
         "# Power-gadget announcement\n\n"
+        "Alexander Kolpakov — Advent 2026\n\n"
         "The [announcement and reproduction guide](manuscript/power-gadget/README.md) "
         "includes decoder examples and exact verification commands.\n"
     ).encode()

@@ -1,5 +1,7 @@
 # Research announcement on exact closest vectors for power gadgets
 
+**Alexander Kolpakov — Advent 2026**
+
 For the binary parity-check power gadget at its usual digit length, the decoder finds an exact closest vector and counts all ties in \(O(n^{3/2})\) arithmetic operations for every modulus, rational target and residue. The announcement states the general bound for arbitrary bases and digit lengths, explains the six possible carries, and gives the corresponding theorem for digits in a supplied rank-\(m\) lattice. [Research announcement](power-gadget.pdf) · [Announcement source](power-gadget.tex)
 
 The main article gives the full scalar and tensor proofs in “The congruence as a family of hyperplanes” and “When the coefficients belong to another lattice.” The reference volume also includes these proofs and develops the connection to binomial cyclotomic ideals. [Main article](../exact-decoding.pdf) · [Main article source](../exact-decoding.tex) · [Reference volume](../dyadic-decoding/dyadic-companion.pdf) · [Reference volume source](../dyadic-decoding/dyadic-companion.tex)

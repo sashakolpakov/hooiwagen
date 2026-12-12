@@ -1,5 +1,7 @@
 # Finding the same lattice in two different coordinate systems
 
+**Alexander Kolpakov — Advent 2026**
+
 A Gram matrix records the lengths and angles of a lattice basis. Change the basis and every entry of the matrix can change, even though the underlying lattice is the same. A new working paper gives a quantum algorithm for recovering an exact change of basis when the lattice comes from a random linear code. It always returns a correct match, and its expected running time is quasipolynomial in the dimension, up to the cost of handling the input numbers. [*Code Lattices Without Coordinates*](manuscript.pdf)
 
 The random experiment has one draw. Choose a code uniformly among all codes of a fixed length and dimension over a prime field. Keep the integer vectors whose remainders belong to that code, then describe the resulting lattice in two different bases. The algorithm receives the two Gram matrices. Even the prime can be hidden. Its answer is a matrix the reader can verify by multiplication.

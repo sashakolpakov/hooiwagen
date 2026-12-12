@@ -1,6 +1,8 @@
 # Code Lattices Without Coordinates
 
-*Finding isometries and shortest vectors from Gram matrices*. Working manuscript, December 2026.
+**Alexander Kolpakov — Advent 2026**
+
+*Finding isometries and shortest vectors from Gram matrices*.
 
 [Manuscript, 11 pages](manuscript.pdf) · [Technical announcement](TECHNICAL_ANNOUNCEMENT.md) · [Accessible announcement](ACCESSIBLE_ANNOUNCEMENT.md) · [LaTeX source](manuscript.tex) · [Bibliography for citation managers](references.bib)
 

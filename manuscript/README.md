@@ -1,5 +1,7 @@
 # Manuscripts
 
+**Alexander Kolpakov — Advent 2026**
+
 The two short papers are **research announcements**. The longer paper and reference volume carry the proofs and theory.
 
 | Document | Role |

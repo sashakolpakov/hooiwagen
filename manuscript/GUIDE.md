@@ -1,5 +1,7 @@
 # Manuscript guide
 
+**Alexander Kolpakov — Advent 2026**
+
 The two short papers are research announcements: results, motivation, proof ideas and pointers. **Small Carries, Large Moduli** gives the main proofs. **Reference Theory for Exact Lattice Decoding** develops the broader theory and additional results. The announcements do not replace those proofs.
 
 ## Reading order

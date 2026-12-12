@@ -1,5 +1,7 @@
 # Average-case quantum search for isometries of Construction A lattices
 
+**Alexander Kolpakov — Advent 2026**
+
 *Code Lattices Without Coordinates* gives a zero-error quantum algorithm for Search-LIP on a random Construction A lattice. Given two rational Gram matrices \(G_1,G_2\) for the same lattice at the same squared scale, it returns an integer matrix \(U\) with \(\det U=\pm1\) and \(U^{\mathsf T}G_2U=G_1\). Its expected running time is quasipolynomial in the lattice dimension \(N\), up to a polynomial factor in the input bit length. Both the modulus and the common scale may be hidden. [Working paper, Theorem 1 and Corollary 9](manuscript.pdf#page=1)
 
 Fix any prime \(p\) and any dimension \(0\le k\le N\). Draw **one** \(k\)-dimensional code \(C\) uniformly in \(\mathbb F_p^N\) and present its lift \(\{x\in\mathbb Z^N:x\bmod p\in C\}\) in two arbitrary integer bases. The quantum expectation is over this shared code and the algorithm. An exact check verifies each returned isometry. Every promised input has finite expected running time. The average bound permits basis choices that depend on the code, with a common bound on their presentation bit lengths. [Ensemble and input model](manuscript.pdf#page=1)
