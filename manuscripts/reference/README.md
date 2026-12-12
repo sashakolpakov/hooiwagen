@@ -4,9 +4,9 @@
 
 [Read the PDF](main.pdf) · [Standalone TeX](main.tex)
 
-The 47-chapter working reference: integral metrics, exact readout, bounded-radius algorithms and approximation.
+The collected reference: 47 working chapters plus complete chapters on exact decoding, short cyclotomic balls, code lattices, random principal ideals and filter reconstruction.
 
-Edit the [authoritative source](../../notes/advent-2026-working/README.md); `main.tex` is generated from it. All required TeX is included in the downloadable file.
+Edit the [working chapters](../../notes/advent-2026-working/README.md) or the [TeX sources](../../notes/manuscript/src/); the [crosswalk](../../notes/manuscript/CONSOLIDATION_MAP.json) records their destinations. `main.tex` is generated from those sources. All required TeX is included in the downloadable file.
 
 Build this edition from the repository root:
 

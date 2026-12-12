@@ -15,6 +15,7 @@
 \author{\paperbyline}
 \hypersetup{pdfauthor={\paperauthor}}
 \date{}
+% Six-title focused-article destinations.
 \begin{document}
 \maketitle
 
@@ -23,6 +24,9 @@ A linear code defines a lattice by prescribing the residues of its integer coord
 \end{abstract}
 
 \section{The two search problems}
+\noindent\emph{Reference destination:} \href{https://github.com/sashakolpakov/hooiwagen/blob/main/manuscripts/reference/main.pdf#nameddest=ref:code-lattices}{Code Lattices Without Coordinates}.
+
+
 Let \(C\) be a \(k\)-dimensional linear subspace of \(\F_p^N\) with the standard dot product. Its Construction A lattice is
 \[
   \Lambda(C)=\{x\in\Z^N:x\bmod p\in C\}.
@@ -79,6 +83,9 @@ Intersect each coordinate \(t\)-space with \(L\) by integral linear algebra. Com
 For every \(p\), a compatible chart gives the following finite search. The independent vectors \(pe_i\) all belong to the lattice, so all successive minima occur by squared length \(cp^2\). Any integral word in this coefficient ball has \(\ell_1\) norm at most \(p^2\). Enumerate its signed unit coordinates with repetitions, test membership in \(L\), and retain only words inside the ball. At most \((2N+1)^{p^2}\) trials suffice. The first positive length gives the entire shortest shell, and selecting independent words in order of length realizes the successive minima.
 
 \section{Recovering a cube through the code hull}\label{sec:hull}
+\noindent\emph{Reference destination:} \href{https://github.com/sashakolpakov/hooiwagen/blob/main/manuscripts/reference/main.pdf#nameddest=ref:code-lattices:sec:hull}{Recovering a cube through the code hull}.
+
+
 
 A cube here means a lattice with an orthonormal integer basis in the scale under consideration. There can be several. Take the binary repetition code \(C=\{0000,1111\}\) at scale one. Its hull is \(C\), and \(M=L+2L^\vee\) is the lattice of integer vectors with even coordinate sum. Its dual modulo \(M\) has four elements. Adjoining \((1,0,0,0)\) to \(M\) gives the original integer cube. Adjoining \((1,1,1,1)/2\) gives another cube, whose four axes can be taken to be the rows of a Hadamard matrix of order four divided by two, with first row all ones. Changing the sign of the first coordinate gives the third cube. The problem is to find one compatible cube for one input, or two that correspond under an isometry for two inputs.
 
@@ -184,6 +191,9 @@ proves the tail. Finally \(K_p(t)\le e\,p^{t(t+1)/2}\). Summing \(K_p(t)\Pr(h\ge
 \end{proof}
 
 \section{Finding an isometry between two presentations}\label{sec:code-isometry}
+\noindent\emph{Reference destination:} \href{https://github.com/sashakolpakov/hooiwagen/blob/main/manuscripts/reference/main.pdf#nameddest=ref:code-lattices:sec:code-isometry}{Finding an isometry between two presentations}.
+
+
 
 
 \begin{lemma}\label{lem:signed-code-pivots}
@@ -289,6 +299,9 @@ and its ensemble estimate follows by the same averaging. For the classical versi
 
 \section{Half-rate lattices with a growing minimum}
 \label{sec:guarded-fibers}
+\noindent\emph{Reference destination:} \href{https://github.com/sashakolpakov/hooiwagen/blob/main/manuscripts/reference/main.pdf#nameddest=ref:code-lattices:sec:guarded-fibers}{Half-rate lattices with a growing minimum}.
+
+
 
 A shortest vector can use very few coefficient positions even when its squared length grows faster than any polylogarithm. We construct half-rate negacyclic codes for which every shortest vector occupies one block of fixed size. The coefficients within that block can grow with the modulus.
 

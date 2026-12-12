@@ -59,6 +59,7 @@ SoCG 2017, 22:1--22:15. \href{https://doi.org/10.4230/LIPIcs.SoCG.2017.22}{Artic
 \newcommand{\paperauthor}{Alexander Kolpakov}
 \newcommand{\paperbyline}{Alexander Kolpakov — Advent 2026}
 \hypersetup{pdftitle={Small Carries, Large Moduli},pdfauthor={\paperauthor}}
+% Six-title focused-article destinations.
 \begin{document}
 \begin{center}
 {\LARGE\bfseries Small Carries, Large Moduli\par}
@@ -96,12 +97,13 @@ shortest shell with exponentially high probability. At \(Q=2\)
 a linear-time test finds a shortest vector for every multiplier.
 \end{abstract}
 
-\noindent\textbf{Full paper.}
-This article gives the proofs of the main results announced in
-\emph{Exact closest vectors for power gadgets at arbitrary moduli} and
-\emph{Exact decoding of dyadic cyclotomic ideals beyond common subfield descent}.
-The accompanying \emph{Reference Theory for Exact Lattice Decoding}
-develops the module extensions, hidden metrics and further reductions.
+\noindent\textbf{Place in the collection.}
+This article develops the complete algorithmic narrative and proofs
+for power gadgets and ideal decoding. The same authoritative proof
+fragments are integrated once in \href{https://github.com/sashakolpakov/hooiwagen/blob/main/manuscripts/reference/main.pdf#nameddest=ref:decoding-theory}{\emph{Integral metrics, tensor tags, and exact lattice readout}}, alongside the module extensions, hidden metrics and further
+reductions. The links below identify their reference destinations;
+the former Power Gadgets and Dyadic Cyclotomic Ideals announcements
+are preserved as historical editions.
 
 \section{What must one block tell the next?}
 Imagine choosing the integer coordinates of a point nearest to a target
@@ -191,6 +193,9 @@ for polylogarithmic block dimensions. The sharper exponents stated
 below use the cited bound.
 
 \section{The congruence as a family of hyperplanes}
+\noindent\emph{Reference destination:} \href{https://github.com/sashakolpakov/hooiwagen/blob/main/manuscripts/reference/main.pdf#nameddest=ref:decoding-theory:thm:scalar}{The congruence as a family of hyperplanes}.
+
+
 For an integer \(b\ge2\) set \(\g=(1,b,\ldots,b^{n-1})\). A power gadget represents residues modulo \(q\) by integer vectors. A residue usually has many representations. At \(t=0\) one may want the shortest representation. More generally, \(t\) specifies the point to which the representation should be as close as possible. Write
 \[
    L_s=\{x\in\Z^n:\ip{\g}{x}\equiv s\pmod q\}.
@@ -248,6 +253,9 @@ For shortest vectors the zero layer needs its best nonzero word. With zeros appe
 The differences of a nonzero word sum to zero and include at least two nonzero integers. Thus the zero-layer minimum is \(b^2+1\), with exactly the \(2(n-1)\) signed columns as minimizers. Use this value for \(B\) and price the other layers at \(t=0\). When \(n=1\) the shortest points are \(\pm q\). This proves the two operation bounds. With rational targets one common denominator suffices. Projection and backward substitution involve powers of \(b\) with \(O(n\log b)\) bits. Starting at \(M_0\), the search can stop in either direction using a comparison of integer squares. Costs and path counts have polynomial bit length.
 
 \section{When the coefficients belong to another lattice}
+\noindent\emph{Reference destination:} \href{https://github.com/sashakolpakov/hooiwagen/blob/main/manuscripts/reference/main.pdf#nameddest=ref:decoding-theory:thm:tensor}{When the coefficients belong to another lattice}.
+
+
 
 One can replace each integer digit by a point of a Euclidean lattice \(D\). The target is now a sequence of vectors, and the objective is the sum of their squared errors. This gives the tensor-product problem discussed for nonorthogonal factors in \cite[Section 8]{mic}. A basis for \(D\) is supplied. If necessary, first project the targets onto its real span. The discarded squared distance is a known constant.
 
@@ -282,6 +290,9 @@ For SVP first compute a shortest pure tensor, meaning \(v\otimes u\) with nonzer
 There is a simpler shortest-vector result for small bases, valid for every dimension of \(D\). Write \(\mu\) for squared minimum. For \(2\le b\le6\), every shortest vector in \(L_0\otimes D\) is a pure tensor and \(\mu(L_0\otimes D)=\mu(L_0)\mu(D)\). This is a consequence of Kitaoka's theorem that a factor of rank at most 43 has only pure shortest tensors \cite{kit}. For \(n\ge2\), we have \(\mu(L_0)\le b^2+1\le37\). The product of two shortest vectors is an incumbent, so a shortest tensor has at most 37 nonzero physical rows, each costing at least \(\mu(D)\). Restrict \(L_0\) to the coordinates in their support by requiring zeros elsewhere. Expansion in a basis of \(D\) shows that the tensor belongs to the product with this restricted lattice. It is still shortest there, and the first factor now has rank at most 37. The case \(n=1\) is immediate. This identity reduces tensor SVP to the two separate minima. Finding a shortest vector of an arbitrary \(D\) retains its own complexity.
 
 \section{Two strings coupled by one multiplier}\label{sec:two-strings}
+\noindent\emph{Reference destination:} \href{https://github.com/sashakolpakov/hooiwagen/blob/main/manuscripts/reference/main.pdf#nameddest=ref:decoding-theory:sec:two-strings}{Two strings coupled by one multiplier}.
+
+
 
 Write \(X=x(b)=\sum_{i<n}x_i b^i\) and \(Y=y(b)\) for the evaluations
 of two integer strings. A unit \(A\bmod q\) defines the full lattice
@@ -439,6 +450,9 @@ when it was forbidden.
 
 \section{Two and three nonzero generator coefficients}
 \label{sec:three-shifts}
+\noindent\emph{Reference destination:} \href{https://github.com/sashakolpakov/hooiwagen/blob/main/manuscripts/reference/main.pdf#nameddest=ref:decoding-theory:sec:three-shifts}{Two and three nonzero generator coefficients}.
+
+
 
 Write \(R_n=\Z[X]/(X^n+1)\) for dyadic \(n\), with the Euclidean norm
 of the coefficient vector. Multiplication by \(X\) is the signed cyclic
@@ -625,6 +639,9 @@ least singular value of \(B\).
 
 \section{Exact shortest vectors for trinomials of bounded coefficient height}
 \label{sec:trinomial-svp}
+\noindent\emph{Reference destination:} \href{https://github.com/sashakolpakov/hooiwagen/blob/main/manuscripts/reference/main.pdf#nameddest=ref:decoding-theory:sec:trinomial-svp}{Exact shortest vectors for trinomials of bounded coefficient height}.
+
+
 
 Let \(R=\Z[\zeta]\), where \(\zeta=\zeta_{2n}\) and \(n\) is a power
 of two. Write \(\|x\|\) for the Euclidean norm in the power basis.
@@ -1008,6 +1025,9 @@ When \(n\) is a power of two and \(b^n=-1\bmod q\), evaluation at \(b\) is a rin
 
 
 \section{One lattice seen both ways}
+\noindent\emph{Reference destination:} \href{https://github.com/sashakolpakov/hooiwagen/blob/main/manuscripts/reference/main.pdf#nameddest=ref:small-carries}{Small Carries: algorithmic foundations and the gadget--ideal comparison}.
+
+
 Take a power of two \(n\ge2\), an integer \(b\ge2\), and \(q=b^n+1\).
 Put \(R=\Z[X]/(X^n+1)\) and let \(\zeta\) be the class of \(X\). Here we use \(n\) digits, one fewer than the standard length for this modulus.
 Evaluation at \(b\) induces an isomorphism
@@ -1041,6 +1061,9 @@ The next construction starts with the basis the reader is given and
 computes the number of residue classes at every block boundary.
 
 \section{Which ideals can we decode?}
+\noindent\emph{Reference destination:} \href{https://github.com/sashakolpakov/hooiwagen/blob/main/manuscripts/reference/main.pdf#nameddest=ref:decoding-theory:thm:ideal-product}{Exact decoding with signed prime factors}.
+
+
 Suppose an integer vector must satisfy a congruence modulo \(p\). To find the closest admissible vector to a target, one can read the coordinates in order and keep the cheapest partial answer for each of the \(p\) possible sums. A single prime ideal can impose many such congruences. The naive table then has one entry for every element of the whole residue field. Our starting question is how many of those entries can still matter halfway through the calculation.
 
 Let \(n\ge2\) be a power of two and put
@@ -1073,6 +1096,9 @@ Pan, Xu, Wadleigh and Cheng descend a prime ideal to a smaller field and also tr
 Prime ideals and their inverses occur in worst-case to average-case reductions for ideal SVP \cite{felderhoff}. Those distributions use \emph{absolute ideal norm}. Our guarantee uses rational prime sizes and the variation of valuations. The two parameters differ already for a prime ideal of residue degree \(f\), whose norm is \(p^f\). Occurrence in a particular cryptographic distribution requires a separate argument. Liu, Feng and Pan prove that unrestricted exact decision-CVP is NP-complete even for principal ideals in this coefficient metric \cite{liu}. The unrestricted exact-SVP problem for fixed-rank cyclotomic modules remains open. Even on a single completely split prime of size \(2^{\Theta(n)}\), the algorithm below gives only an exponential worst-case bound.
 
 \section{The algorithm from an ideal basis}\label{sec:profile}
+\noindent\emph{Reference destination:} \href{https://github.com/sashakolpakov/hooiwagen/blob/main/manuscripts/reference/main.pdf#nameddest=ref:decoding-theory:sec:profile}{The algorithm from an ideal basis}.
+
+
 
 Fix the block dimension \(d\mid n\). Write \(e=n/d\), \(\xi=\zeta^e\), \(E=\Q(\xi)\), \(S=\Z[\xi]\) and \(\rho=1-\xi\). When \(d=1\) these conventions give \(S=\Z\), \(\rho=2\). Sorting the power basis by its exponent modulo \(e\) writes each element uniquely as
 \[
@@ -1130,6 +1156,9 @@ There are \(O(eW_d^2)\) leaf pairs and \(O(eW_d^3)\) triples at the joins. Perio
 \end{proof}
 
 \section{An arithmetic bound for the measured width}\label{sec:cost}
+\noindent\emph{Reference destination:} \href{https://github.com/sashakolpakov/hooiwagen/blob/main/manuscripts/reference/main.pdf#nameddest=ref:decoding-theory:sec:cost}{An arithmetic bound for the measured width}.
+
+
 
 Let \(\mathfrak q\) run through the odd prime ideals of \(S\). For each one, take all exponents \(v_P(I)\) at primes of \(R\) over \(\mathfrak q\), including zeros. Let \(m_{\mathfrak q}\) be a median of this finite list. Define
 \[
@@ -1177,6 +1206,9 @@ There is no contribution at two by Lemma~\ref{lem:binary-separation}. Since \(f_
 For \(2\le d<n\), the local ring \(S_p\) is contained in \(E\) whenever \(p\not\equiv1\bmod 4d\) and \(p\not\equiv-1\bmod 2d\), by the formula for \(t_p\). Each prime over such a \(p\) is extended from \(E\), so it contributes zero to \(\Delta_d\) whatever its exponent. There are \(2d-3\) allowed odd classes out of \(2d\) modulo \(4d\). Taking \(d=16\) proves the assertion in the introduction. Taking \(d\) of order \(\log n\) permits a fraction \(1-O(1/\log n)\) of rational congruence classes at polynomial cost for the descended part. At the exceptional primes the valuation formula still allows arbitrary shared exponents.
 
 \section{Where the gain occurs}
+\noindent\emph{Reference destination:} \href{https://github.com/sashakolpakov/hooiwagen/blob/main/manuscripts/reference/main.pdf#nameddest=ref:decoding-theory}{Ideal-decoding examples and the two prime-sampling laws}.
+
+
 
 \paragraph{An infinite family for which common descent stops.}
 For each \(b\ge2\), put \(n=2^{2b-1}\). Choose primes \(p\equiv1+2^b\bmod 2^{b+1}\) and \(q\equiv1\bmod 2n\), both polynomial in \(n\). Linnik's theorem supplies them \cite{linnik}. Take any one prime \(P\) above \(p\) and any one prime \(Q\) above \(q\). Here \(p\ne q\). The residue degree of \(P\) is \(2^b\), while its local subfield in the proof of Proposition~\ref{prop:median} has degree \(2^{b-1}\). Thus both grow on the order of \(\sqrt n\). The index of \(PQ\) is \(p^{2^b}q\). With \(d=1\) and \(X=pq\), Theorem~\ref{thm:ideal-product} gives polynomial time, for every target.
@@ -1222,6 +1254,9 @@ Two larger examples illustrate what the complexity bound measures. In degree 64 
 The computations use integer or rational arithmetic and serve as finite checks on the proofs. The ideal theorem takes an ordinary power-basis ideal as input. Exact SVP for unrestricted fixed-rank modules over the same rings remains open.
 
 \section{Shortest vectors for a uniform ring multiplier}\label{sec:uniform-graph}
+\noindent\emph{Reference destination:} \href{https://github.com/sashakolpakov/hooiwagen/blob/main/manuscripts/reference/main.pdf#nameddest=ref:decoding-theory:sec:uniform-graph}{Shortest vectors for a uniform ring multiplier}.
+
+
 
 Let \(R=\Z[\zeta]\), where \(\zeta\) has order \(2n\) and \(n\) is a
 power of two. Give \(R^2\) the ordinary Euclidean coefficient norm.

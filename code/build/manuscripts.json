@@ -26,27 +26,6 @@
       "baseline_pdf": "exact-decoding.pdf"
     },
     {
-      "id": "decoding-theory",
-      "title": "Reference Theory for Exact Lattice Decoding",
-      "engine": "pdflatex",
-      "source": "dyadic-decoding/dyadic-companion.tex",
-      "baseline_pdf": "dyadic-decoding/dyadic-companion.pdf"
-    },
-    {
-      "id": "power-gadgets",
-      "title": "Power Gadgets",
-      "engine": "pdflatex",
-      "source": "power-gadget/power-gadget.tex",
-      "baseline_pdf": "power-gadget/power-gadget.pdf"
-    },
-    {
-      "id": "dyadic-ideals",
-      "title": "Dyadic Cyclotomic Ideals",
-      "engine": "pdflatex",
-      "source": "dyadic-decoding/dyadic-decoding.tex",
-      "baseline_pdf": "dyadic-decoding/dyadic-decoding.pdf"
-    },
-    {
       "id": "code-lattices",
       "title": "Code Lattices Without Coordinates",
       "engine": "pdflatex",
@@ -68,18 +47,47 @@
       "baseline_pdf": "random-principal-ideals/inside-a-random-principal-ideal.pdf"
     },
     {
-      "id": "cyclotomic-balls",
-      "title": "Values and Lines in Short Cyclotomic Lattice Balls",
-      "engine": "pdflatex",
-      "source": "hybrid-trace-line/paper.tex",
-      "baseline_pdf": "hybrid-trace-line/hybrid-trace-line.pdf"
-    },
-    {
       "id": "cyclotomic-filters",
       "title": "Reading a Cyclotomic Filter from Its Ideal",
       "engine": "pdflatex",
       "source": "hidden-trinomial-tower/reading-cyclotomic-filters.tex",
       "baseline_pdf": "hidden-trinomial-tower/reading-cyclotomic-filters.pdf"
     }
-  ]
+  ],
+  "retired_titles": [
+    {
+      "id": "decoding-theory",
+      "title": "Reference Theory for Exact Lattice Decoding",
+      "engine": "pdflatex",
+      "source": "dyadic-decoding/dyadic-companion.tex",
+      "baseline_pdf": "dyadic-decoding/dyadic-companion.pdf",
+      "destination": "reference"
+    },
+    {
+      "id": "power-gadgets",
+      "title": "Power Gadgets",
+      "engine": "pdflatex",
+      "source": "power-gadget/power-gadget.tex",
+      "baseline_pdf": "power-gadget/power-gadget.pdf",
+      "destination": "small-carries"
+    },
+    {
+      "id": "dyadic-ideals",
+      "title": "Dyadic Cyclotomic Ideals",
+      "engine": "pdflatex",
+      "source": "dyadic-decoding/dyadic-decoding.tex",
+      "baseline_pdf": "dyadic-decoding/dyadic-decoding.pdf",
+      "destination": "small-carries"
+    },
+    {
+      "id": "cyclotomic-balls",
+      "title": "Values and Lines in Short Cyclotomic Lattice Balls",
+      "engine": "pdflatex",
+      "source": "hybrid-trace-line/paper.tex",
+      "baseline_pdf": "hybrid-trace-line/hybrid-trace-line.pdf",
+      "destination": "reference"
+    }
+  ],
+  "consolidation_map": "notes/manuscript/CONSOLIDATION_MAP.json",
+  "baseline_commit": "fd21bd4d8becc184331d0fffb01c8f15d99cb305"
 }

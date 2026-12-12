@@ -2,9 +2,9 @@
 
 **Alexander Kolpakov — Advent 2026**
 
-For the binary parity-check power gadget at its usual digit length, the decoder finds an exact closest vector and counts all ties in \(O(n^{3/2})\) arithmetic operations for every modulus, rational target and residue. The announcement states the general bound for arbitrary bases and digit lengths, explains the six possible carries, and gives the corresponding theorem for digits in a supplied rank-\(m\) lattice. [Research announcement](../../../manuscripts/power-gadgets/main.pdf) · [Announcement source](../../../manuscripts/power-gadgets/main.tex)
+For the binary parity-check power gadget at its usual digit length, the decoder finds an exact closest vector and counts all ties in \(O(n^{3/2})\) arithmetic operations for every modulus, rational target and residue. The former announcement states the general bound for arbitrary bases and digit lengths, explains the six possible carries, and gives the corresponding theorem for digits in a supplied rank-\(m\) lattice. [Current paper](../../../manuscripts/small-carries/main.pdf) · [Standalone source](../../../manuscripts/small-carries/main.tex)
 
-The main article gives the full scalar and tensor proofs in “The congruence as a family of hyperplanes” and “When the coefficients belong to another lattice.” The reference volume also includes these proofs and develops the connection to binomial cyclotomic ideals. [Main article](../../../manuscripts/small-carries/main.pdf) · [Main article source](../../../manuscripts/small-carries/main.tex) · [Reference volume](../../../manuscripts/decoding-theory/main.pdf) · [Reference volume source](../../../manuscripts/decoding-theory/main.tex)
+The main article gives the full scalar and tensor proofs in “The congruence as a family of hyperplanes” and “When the coefficients belong to another lattice.” The reference volume also includes these proofs and develops the connection to binomial cyclotomic ideals. [Main article](../../../manuscripts/small-carries/main.pdf) · [Main article source](../../../manuscripts/small-carries/main.tex) · [Reference volume](../../../manuscripts/reference/main.pdf) · [Reference volume source](../../../manuscripts/reference/main.tex)
 
 ## Use the scalar decoder
 
@@ -30,7 +30,7 @@ The result includes one witness, its squared distance, the number of ties, and t
 ~~~sh
 python3 code/run.py manuscript/power-gadget/verify.py
 python3 code/run.py manuscript/power-gadget/tensor_check.py
-python3 code/build_manuscripts.py --title power-gadgets --build
+python3 code/build_manuscripts.py --title small-carries --build
 ~~~
 
 The scalar verifier uses an independent table over all residues at small moduli, then checks two larger cases by enumerating every physical point in a certified ball. The 256-bit and 512-bit runs verify the witness and distance by direct substitution. The tensor program verifies three instances with a skew rank-two factor using independent physical-coordinate enumeration. [Scalar verifier](../../../code/manuscript/power-gadget/verify.py) · [Tensor checks](../../../code/manuscript/power-gadget/tensor_check.py) · [Full numerical results](../src/power-gadget/checks.tex)

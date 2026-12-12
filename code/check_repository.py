@@ -73,14 +73,33 @@ def main():
             if path.name != "README.md": sprawl.append(str(path.relative_to(ROOT)))
         elif set(p.name for p in path.iterdir()) != {"README.md", "main.tex", "main.pdf"}:
             sprawl.append(str(path.relative_to(ROOT)))
+    consolidation_errors = []
+    crosswalk = json.loads((ROOT / configured["consolidation_map"]).read_text())
+    reference = (ROOT / "manuscripts/reference/main.tex").read_text()
+    destinations = set(re.findall(r"\\hypertarget\{([^}]+)\}", reference))
+    for item in crosswalk["source_inventory"]:
+        source = ROOT / item["source"]
+        if not source.is_file() or hashlib.sha256(source.read_bytes()).hexdigest() != item["sha256"]:
+            consolidation_errors.append({"source_changed": item["source"]})
+    for item in crosswalk["label_crosswalk"]:
+        if item["destination"] not in destinations:
+            consolidation_errors.append({"missing_destination": item["destination"]})
+    for title in configured["titles"]:
+        if title["id"] == "reference":
+            continue
+        text = (ROOT / "manuscripts" / title["id"] / "main.tex").read_text()
+        for target in re.findall(r"#nameddest=([^}]+)", text):
+            if target not in destinations:
+                consolidation_errors.append({"title": title["id"], "missing_destination": target})
     result = {"markdown_files": len(set(paths)), "local_links_checked": checked,
               "broken_links": broken, "artifact_mismatches": bad_artifacts,
               "missing_migrated_files": missing,
               "changed_preserved_files": changed_preserved,
+              "consolidation_errors": consolidation_errors,
               "publication_layout_errors": sprawl,
               "scope": "Static filesystem and byte checks only; no mathematical experiments or theorem verification."}
     print(json.dumps(result, indent=2))
-    raise SystemExit(bool(broken or bad_artifacts or missing or changed_preserved or sprawl))
+    raise SystemExit(bool(broken or bad_artifacts or missing or changed_preserved or sprawl or consolidation_errors))
 
 if __name__ == "__main__":
     main()

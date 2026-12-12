@@ -2,20 +2,9 @@
 
 **Alexander Kolpakov — Advent 2026**
 
-The two short papers are research announcements: results, motivation, proof ideas and pointers. **Small Carries, Large Moduli** gives the main proofs. **Reference Theory for Exact Lattice Decoding** develops the broader theory and additional results. The announcements do not replace those proofs.
+Use [Small Carries, Large Moduli](../../manuscripts/small-carries/main.pdf) for the gadget and ideal algorithms. The [collected reference](../../manuscripts/reference/main.pdf) includes those proofs, the module extensions, hidden metrics and specialist results. The former announcements and separate decoding reference have been retired from the current catalogue.
 
-## Reading order
-
-| Document | Role | Source |
-| --- | --- | --- |
-| [Power gadgets](../../manuscripts/power-gadgets/main.pdf) | Announcement: arbitrary-modulus decoding and tensor extension | [Driver](../../manuscripts/power-gadgets/main.tex) |
-| [Dyadic cyclotomic ideals](../../manuscripts/dyadic-ideals/main.pdf) | Announcement: ideal-basis decoder and arithmetic bounds | [Driver](../../manuscripts/dyadic-ideals/main.tex) |
-| [Small Carries, Large Moduli](../../manuscripts/small-carries/main.pdf) | Full paper: central algorithms, proofs and hardness boundaries | [Driver](../../manuscripts/small-carries/main.tex) |
-| [Reference Theory](../../manuscripts/decoding-theory/main.pdf) | Extended proofs, modules, hidden metrics, reductions and obstructions | [Driver](../../manuscripts/decoding-theory/main.tex) |
-
-Start with the relevant announcement, then its full-paper sections. Use the reference for extensions and limits. The [current build manifest](build/current.json) records the standalone editions and SHA-256 hashes.
-
-The full paper includes its local arguments and states the external results it invokes. The reference includes the main-family proofs and extensions; some general reductions also cite root-level research notes and established lattice algorithms. Neither document reproves every cited theorem. The announcements intentionally omit technical proofs.
+The [consolidation crosswalk](CONSOLIDATION_MAP.json) maps authoritative fragments to the reference. The [current build manifest](build/current.json) records source and output hashes. Both publication files are generated from shared editable sources.
 
 ## Proof map
 
@@ -72,13 +61,13 @@ The scalar and tensor checks use standard Python; ideal block programs use SymPy
 
 ## Build and package
 
-Shared TeX sections carry the mathematics. Changing an announcement does not alter the full-paper proofs. Builds require `latexmk`, `pdflatex`, packages named in the drivers, and Python with `pypdf`.
+Shared TeX sections carry the mathematics; the reference and focused paper use the same authoritative fragments. Builds require `latexmk`, `pdflatex`, packages named in the drivers, and Python with `pypdf`.
 
 ```sh
 # Temporary validation only
 python3 code/manuscript/package.py --check
 
-# Rebuild and publish the four standalone TeX/PDF editions locally
+# Rebuild the reference and focused decoding paper locally
 python3 code/manuscript/package.py --build
 ```
 

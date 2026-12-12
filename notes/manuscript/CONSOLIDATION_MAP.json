@@ -1,0 +1,3069 @@
+{
+  "announcement_crosswalk": [
+    {
+      "destination": "ref:decoding-theory",
+      "disposition": "historical announcement; complete statements and proofs retained in shared fragments",
+      "sha256": "4a787b7168c4e8baafa355c9a7f6a3ea184a635a90eeb9db081d6f63062bcfc3",
+      "source": "notes/manuscript/src/power-gadget/power-gadget.tex"
+    },
+    {
+      "destination": "ref:decoding-theory",
+      "disposition": "historical announcement; complete statements and proofs retained in shared fragments",
+      "sha256": "722872e864b75c3b122ffd28ec89ff6b56276c5ce8c5b3a012138f07f523135d",
+      "source": "notes/manuscript/src/dyadic-decoding/dyadic-decoding.tex"
+    }
+  ],
+  "byline": "Alexander Kolpakov — Advent 2026",
+  "chapters": [
+    {
+      "destination": "ref:decoding-theory",
+      "driver": "notes/manuscript/src/dyadic-decoding/dyadic-companion.tex",
+      "id": "decoding-theory",
+      "retained_proof_environments": 63,
+      "retained_sections": 37,
+      "title": "Reference theory for exact lattice decoding"
+    },
+    {
+      "destination": "ref:small-carries",
+      "driver": "notes/manuscript/src/exact-decoding.tex",
+      "id": "small-carries",
+      "retained_proof_environments": 0,
+      "retained_sections": 3,
+      "title": "Small Carries: algorithmic foundations and the gadget--ideal comparison"
+    },
+    {
+      "destination": "ref:cyclotomic-balls",
+      "driver": "notes/manuscript/src/hybrid-trace-line/paper.tex",
+      "id": "cyclotomic-balls",
+      "retained_proof_environments": 6,
+      "retained_sections": 7,
+      "title": "Values and lines in short cyclotomic lattice balls"
+    },
+    {
+      "destination": "ref:code-lattices",
+      "driver": "notes/manuscript/src/hidden-code-lattices/shortest-vectors-without-the-coordinates.tex",
+      "id": "code-lattices",
+      "retained_proof_environments": 9,
+      "retained_sections": 6,
+      "title": "Code lattices without coordinates"
+    },
+    {
+      "destination": "ref:random-principal-ideals",
+      "driver": "notes/manuscript/src/random-principal-ideals/paper.tex",
+      "id": "random-principal-ideals",
+      "retained_proof_environments": 5,
+      "retained_sections": 6,
+      "title": "Inside a random principal ideal"
+    },
+    {
+      "destination": "ref:cyclotomic-filters",
+      "driver": "notes/manuscript/src/hidden-trinomial-tower/reading-cyclotomic-filters.tex",
+      "id": "cyclotomic-filters",
+      "retained_proof_environments": 0,
+      "retained_sections": 4,
+      "title": "Reading a cyclotomic filter from its ideal"
+    }
+  ],
+  "citation_crosswalk": [
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:bicheng",
+      "original": "bicheng"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:gz",
+      "original": "gz"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:moustrou",
+      "original": "moustrou"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:rsd",
+      "original": "rsd"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:lprkit",
+      "original": "lprkit"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:pmsntru",
+      "original": "pmsntru"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:ces",
+      "original": "ces"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:bakerwustholz",
+      "original": "bakerwustholz"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:ordroth",
+      "original": "ordroth"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:erdosturan",
+      "original": "erdosturan"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:weiltheta",
+      "original": "weiltheta"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:pollackfour",
+      "original": "pollackfour"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:woestijne",
+      "original": "woestijne"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:galactic",
+      "original": "galactic"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:bakshi",
+      "original": "bakshi"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:bayer",
+      "original": "bayer"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:boxall",
+      "original": "boxall"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:cycloclass",
+      "original": "cycloclass"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:lauder",
+      "original": "lauder"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:masley",
+      "original": "masley"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:massey",
+      "original": "massey"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:mihailescu",
+      "original": "mihailescu"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:roots",
+      "original": "roots"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:salagean",
+      "original": "salagean"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:stickelberger",
+      "original": "stickelberger"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:thorner",
+      "original": "thorner"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:units",
+      "original": "units"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:weber",
+      "original": "weber"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:bernard",
+      "original": "bernard"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:blake",
+      "original": "blake"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:bgp",
+      "original": "bgp"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:buhler",
+      "original": "buhler"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:conrad",
+      "original": "conrad"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:fermat",
+      "original": "fermat"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:cui",
+      "original": "cui"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:distance",
+      "original": "distance"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:felderhoff",
+      "original": "felderhoff"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:forney",
+      "original": "forney"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:height",
+      "original": "height"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:sw",
+      "original": "sw"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:lenstra",
+      "original": "lenstra"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:liu",
+      "original": "liu"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:mv",
+      "original": "mv"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:pan",
+      "original": "pan"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:pqgraph",
+      "original": "pqgraph"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:porter",
+      "original": "porter"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:smyth",
+      "original": "smyth"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:tal",
+      "original": "tal"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:wolf",
+      "original": "wolf"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:linnik",
+      "original": "linnik"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:gmp",
+      "original": "gmp"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:kit",
+      "original": "kit"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:mic",
+      "original": "mic"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:mp",
+      "original": "mp"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:karp",
+      "original": "karp"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:cvpp",
+      "original": "cvpp"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:matsui",
+      "original": "matsui"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:valiant",
+      "original": "valiant"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:triangular",
+      "original": "triangular"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:berlekampLee",
+      "original": "berlekampLee"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:reversibleLee",
+      "original": "reversibleLee"
+    },
+    {
+      "chapter": "small-carries",
+      "destination": "ref:decoding-theory:felderhoff",
+      "original": "felderhoff"
+    },
+    {
+      "chapter": "small-carries",
+      "destination": "ref:decoding-theory:forney",
+      "original": "forney"
+    },
+    {
+      "chapter": "small-carries",
+      "destination": "ref:decoding-theory:lauder",
+      "original": "lauder"
+    },
+    {
+      "chapter": "small-carries",
+      "destination": "ref:decoding-theory:linnik",
+      "original": "linnik"
+    },
+    {
+      "chapter": "small-carries",
+      "destination": "ref:decoding-theory:liu",
+      "original": "liu"
+    },
+    {
+      "chapter": "small-carries",
+      "destination": "ref:decoding-theory:mv",
+      "original": "mv"
+    },
+    {
+      "chapter": "small-carries",
+      "destination": "ref:decoding-theory:pan",
+      "original": "pan"
+    },
+    {
+      "chapter": "small-carries",
+      "destination": "ref:decoding-theory:porter",
+      "original": "porter"
+    },
+    {
+      "chapter": "small-carries",
+      "destination": "ref:decoding-theory:salagean",
+      "original": "salagean"
+    },
+    {
+      "chapter": "small-carries",
+      "destination": "ref:small-carries:sw",
+      "original": "sw"
+    },
+    {
+      "chapter": "small-carries",
+      "destination": "ref:decoding-theory:gmp",
+      "original": "gmp"
+    },
+    {
+      "chapter": "small-carries",
+      "destination": "ref:decoding-theory:kit",
+      "original": "kit"
+    },
+    {
+      "chapter": "small-carries",
+      "destination": "ref:decoding-theory:mic",
+      "original": "mic"
+    },
+    {
+      "chapter": "small-carries",
+      "destination": "ref:decoding-theory:mp",
+      "original": "mp"
+    },
+    {
+      "chapter": "small-carries",
+      "destination": "ref:decoding-theory:karp",
+      "original": "karp"
+    },
+    {
+      "chapter": "small-carries",
+      "destination": "ref:decoding-theory:cvpp",
+      "original": "cvpp"
+    },
+    {
+      "chapter": "small-carries",
+      "destination": "ref:decoding-theory:matsui",
+      "original": "matsui"
+    },
+    {
+      "chapter": "small-carries",
+      "destination": "ref:decoding-theory:valiant",
+      "original": "valiant"
+    },
+    {
+      "chapter": "small-carries",
+      "destination": "ref:decoding-theory:triangular",
+      "original": "triangular"
+    },
+    {
+      "chapter": "small-carries",
+      "destination": "ref:decoding-theory:bicheng",
+      "original": "bicheng"
+    },
+    {
+      "chapter": "small-carries",
+      "destination": "ref:decoding-theory:gz",
+      "original": "gz"
+    },
+    {
+      "chapter": "small-carries",
+      "destination": "ref:decoding-theory:moustrou",
+      "original": "moustrou"
+    },
+    {
+      "chapter": "small-carries",
+      "destination": "ref:decoding-theory:rsd",
+      "original": "rsd"
+    },
+    {
+      "chapter": "small-carries",
+      "destination": "ref:decoding-theory:lprkit",
+      "original": "lprkit"
+    },
+    {
+      "chapter": "small-carries",
+      "destination": "ref:decoding-theory:pmsntru",
+      "original": "pmsntru"
+    },
+    {
+      "chapter": "small-carries",
+      "destination": "ref:decoding-theory:ces",
+      "original": "ces"
+    },
+    {
+      "chapter": "small-carries",
+      "destination": "ref:decoding-theory:bakerwustholz",
+      "original": "bakerwustholz"
+    },
+    {
+      "chapter": "small-carries",
+      "destination": "ref:decoding-theory:ordroth",
+      "original": "ordroth"
+    },
+    {
+      "chapter": "small-carries",
+      "destination": "ref:small-carries:lll",
+      "original": "lll"
+    },
+    {
+      "chapter": "cyclotomic-balls",
+      "destination": "ref:cyclotomic-balls:galactic",
+      "original": "galactic"
+    },
+    {
+      "chapter": "cyclotomic-balls",
+      "destination": "ref:cyclotomic-balls:cmoss",
+      "original": "cmoss"
+    },
+    {
+      "chapter": "cyclotomic-balls",
+      "destination": "ref:cyclotomic-balls:landau",
+      "original": "landau"
+    },
+    {
+      "chapter": "cyclotomic-balls",
+      "destination": "ref:cyclotomic-balls:arb",
+      "original": "arb"
+    },
+    {
+      "chapter": "cyclotomic-balls",
+      "destination": "ref:cyclotomic-balls:trace",
+      "original": "trace"
+    },
+    {
+      "chapter": "cyclotomic-balls",
+      "destination": "ref:cyclotomic-balls:shift",
+      "original": "shift"
+    },
+    {
+      "chapter": "code-lattices",
+      "destination": "ref:code-lattices:galactic",
+      "original": "galactic"
+    },
+    {
+      "chapter": "code-lattices",
+      "destination": "ref:code-lattices:bhj",
+      "original": "bhj"
+    },
+    {
+      "chapter": "code-lattices",
+      "destination": "ref:code-lattices:dugas",
+      "original": "dugas"
+    },
+    {
+      "chapter": "code-lattices",
+      "destination": "ref:code-lattices:eichler",
+      "original": "eichler"
+    },
+    {
+      "chapter": "code-lattices",
+      "destination": "ref:code-lattices:indecomp",
+      "original": "indecomp"
+    },
+    {
+      "chapter": "code-lattices",
+      "destination": "ref:code-lattices:ls",
+      "original": "ls"
+    },
+    {
+      "chapter": "code-lattices",
+      "destination": "ref:code-lattices:mv",
+      "original": "mv"
+    },
+    {
+      "chapter": "code-lattices",
+      "destination": "ref:code-lattices:bases",
+      "original": "bases"
+    },
+    {
+      "chapter": "code-lattices",
+      "destination": "ref:code-lattices:sendrier",
+      "original": "sendrier"
+    },
+    {
+      "chapter": "code-lattices",
+      "destination": "ref:code-lattices:linnik",
+      "original": "linnik"
+    },
+    {
+      "chapter": "code-lattices",
+      "destination": "ref:code-lattices:zhu",
+      "original": "zhu"
+    },
+    {
+      "chapter": "code-lattices",
+      "destination": "ref:code-lattices:bardet",
+      "original": "bardet"
+    },
+    {
+      "chapter": "code-lattices",
+      "destination": "ref:code-lattices:code-babai",
+      "original": "code-babai"
+    },
+    {
+      "chapter": "code-lattices",
+      "destination": "ref:code-lattices:code-amplification",
+      "original": "code-amplification"
+    },
+    {
+      "chapter": "code-lattices",
+      "destination": "ref:code-lattices:code-haviv-regev",
+      "original": "code-haviv-regev"
+    },
+    {
+      "chapter": "random-principal-ideals",
+      "destination": "ref:random-principal-ideals:galactic",
+      "original": "galactic"
+    },
+    {
+      "chapter": "random-principal-ideals",
+      "destination": "ref:random-principal-ideals:subfield",
+      "original": "subfield"
+    },
+    {
+      "chapter": "random-principal-ideals",
+      "destination": "ref:random-principal-ideals:cdpr",
+      "original": "cdpr"
+    },
+    {
+      "chapter": "random-principal-ideals",
+      "destination": "ref:random-principal-ideals:fp",
+      "original": "fp"
+    },
+    {
+      "chapter": "random-principal-ideals",
+      "destination": "ref:random-principal-ideals:lensil",
+      "original": "lensil"
+    }
+  ],
+  "editorial_bridges": [
+    "Companion and Small Carries proof-routing paragraphs updated without changing mathematical content",
+    "Boudgoust--Gachon--Pellet-Mary approximate Hermite-SVP attribution and Theorem 3.1 locator retained from the announcement"
+  ],
+  "generated_by": "code/build/consolidate_reference.py",
+  "generated_input_sha256": "74d4cb3635631efcc82521a1bb1f5e01ca97552c19042ccbaecaba8873290e39",
+  "generated_output_sha256": "02a4a1d2e86c9b8f848f1fcb732f95f79bcd5cfe4dd7f23152eddceb81d5c2fc",
+  "label_crosswalk": [
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:cor:basis-trellis-ideal",
+      "original": "cor:basis-trellis-ideal",
+      "source": "notes/manuscript/src/dyadic-decoding/basis-trellis.tex"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:eq:sparse-trellis-envelope",
+      "original": "eq:sparse-trellis-envelope",
+      "source": "notes/manuscript/src/dyadic-decoding/basis-trellis.tex"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:sec:basis-trellis",
+      "original": "sec:basis-trellis",
+      "source": "notes/manuscript/src/dyadic-decoding/basis-trellis.tex"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:thm:basis-trellis",
+      "original": "thm:basis-trellis",
+      "source": "notes/manuscript/src/dyadic-decoding/basis-trellis.tex"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:sec:binomial-charts",
+      "original": "sec:binomial-charts",
+      "source": "notes/manuscript/src/dyadic-decoding/binomial-charts.tex"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:thm:binomial-charts",
+      "original": "thm:binomial-charts",
+      "source": "notes/manuscript/src/dyadic-decoding/binomial-charts.tex"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:sec:block-descent",
+      "original": "sec:block-descent",
+      "source": "notes/manuscript/src/dyadic-decoding/block-descent.tex"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:thm:block-descent",
+      "original": "thm:block-descent",
+      "source": "notes/manuscript/src/dyadic-decoding/block-descent.tex"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:lem:binary-separation",
+      "original": "lem:binary-separation",
+      "source": "notes/manuscript/src/dyadic-decoding/block-profile.tex"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:prop:median",
+      "original": "prop:median",
+      "source": "notes/manuscript/src/dyadic-decoding/block-profile.tex"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:sec:cost",
+      "original": "sec:cost",
+      "source": "notes/manuscript/src/dyadic-decoding/block-profile.tex"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:sec:profile",
+      "original": "sec:profile",
+      "source": "notes/manuscript/src/dyadic-decoding/block-profile.tex"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:thm:profile",
+      "original": "thm:profile",
+      "source": "notes/manuscript/src/dyadic-decoding/block-profile.tex"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:app:certificate",
+      "original": "app:certificate",
+      "source": "notes/manuscript/src/dyadic-decoding/certificate.tex"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:prop:certified-shell",
+      "original": "prop:certified-shell",
+      "source": "notes/manuscript/src/dyadic-decoding/certificate.tex"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:lem:bounded-ideal-list",
+      "original": "lem:bounded-ideal-list",
+      "source": "notes/manuscript/src/dyadic-decoding/coordinates.tex"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:prop:hidden-chart",
+      "original": "prop:hidden-chart",
+      "source": "notes/manuscript/src/dyadic-decoding/coordinates.tex"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:sec:hidden",
+      "original": "sec:hidden",
+      "source": "notes/manuscript/src/dyadic-decoding/coordinates.tex"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:eq:decoder-moduli",
+      "original": "eq:decoder-moduli",
+      "source": "notes/manuscript/src/dyadic-decoding/decoder.tex"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:eq:decoder-syndrome",
+      "original": "eq:decoder-syndrome",
+      "source": "notes/manuscript/src/dyadic-decoding/decoder.tex"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:eq:decoder-width",
+      "original": "eq:decoder-width",
+      "source": "notes/manuscript/src/dyadic-decoding/decoder.tex"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:lem:decoder-membership",
+      "original": "lem:decoder-membership",
+      "source": "notes/manuscript/src/dyadic-decoding/decoder.tex"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:prop:decoder-recurrence",
+      "original": "prop:decoder-recurrence",
+      "source": "notes/manuscript/src/dyadic-decoding/decoder.tex"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:prop:decoder-transform",
+      "original": "prop:decoder-transform",
+      "source": "notes/manuscript/src/dyadic-decoding/decoder.tex"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:sec:decoder",
+      "original": "sec:decoder",
+      "source": "notes/manuscript/src/dyadic-decoding/decoder.tex"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:sec:degree32-models",
+      "original": "sec:degree32-models",
+      "source": "notes/manuscript/src/dyadic-decoding/degree32.tex"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:eq:decoder-blocks",
+      "original": "eq:decoder-blocks",
+      "source": "notes/manuscript/src/dyadic-decoding/descent.tex"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:lem:decoder-descent",
+      "original": "lem:decoder-descent",
+      "source": "notes/manuscript/src/dyadic-decoding/descent.tex"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:sec:descent",
+      "original": "sec:descent",
+      "source": "notes/manuscript/src/dyadic-decoding/descent.tex"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:sec:digit-filtration",
+      "original": "sec:digit-filtration",
+      "source": "notes/manuscript/src/dyadic-decoding/digit-filtration.tex"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:thm:digit-filtration",
+      "original": "thm:digit-filtration",
+      "source": "notes/manuscript/src/dyadic-decoding/digit-filtration.tex"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:sec:digit-graph",
+      "original": "sec:digit-graph",
+      "source": "notes/manuscript/src/dyadic-decoding/digit-graph.tex"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:thm:digit-graph",
+      "original": "thm:digit-graph",
+      "source": "notes/manuscript/src/dyadic-decoding/digit-graph.tex"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:prop:digit-pair-slope",
+      "original": "prop:digit-pair-slope",
+      "source": "notes/manuscript/src/dyadic-decoding/digit-pair-decoder.tex"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:sec:digit-pair",
+      "original": "sec:digit-pair",
+      "source": "notes/manuscript/src/dyadic-decoding/digit-pair-decoder.tex"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:prop:dominant-svp",
+      "original": "prop:dominant-svp",
+      "source": "notes/manuscript/src/dyadic-decoding/dominant-svp.tex"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:sec:dominant-svp",
+      "original": "sec:dominant-svp",
+      "source": "notes/manuscript/src/dyadic-decoding/dominant-svp.tex"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:sec:intro",
+      "original": "sec:intro",
+      "source": "notes/manuscript/src/dyadic-decoding/dyadic-companion.tex"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:thm:main",
+      "original": "thm:main",
+      "source": "notes/manuscript/src/dyadic-decoding/dyadic-companion.tex"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:sec:experiments",
+      "original": "sec:experiments",
+      "source": "notes/manuscript/src/dyadic-decoding/examples.tex"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:cor:fixed-rank-odd",
+      "original": "cor:fixed-rank-odd",
+      "source": "notes/manuscript/src/dyadic-decoding/fixed-rank.tex"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:prop:large-fixed-rank-index",
+      "original": "prop:large-fixed-rank-index",
+      "source": "notes/manuscript/src/dyadic-decoding/fixed-rank.tex"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:sec:fixed-rank",
+      "original": "sec:fixed-rank",
+      "source": "notes/manuscript/src/dyadic-decoding/fixed-rank.tex"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:thm:fixed-rank-blocks",
+      "original": "thm:fixed-rank-blocks",
+      "source": "notes/manuscript/src/dyadic-decoding/fixed-rank.tex"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:prop:graph-subfield",
+      "original": "prop:graph-subfield",
+      "source": "notes/manuscript/src/dyadic-decoding/graphs.tex"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:sec:graph",
+      "original": "sec:graph",
+      "source": "notes/manuscript/src/dyadic-decoding/graphs.tex"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:sec:hidden-filters",
+      "original": "sec:hidden-filters",
+      "source": "notes/manuscript/src/dyadic-decoding/hidden-filters.tex"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:cor:hidden-window-index",
+      "original": "cor:hidden-window-index",
+      "source": "notes/manuscript/src/dyadic-decoding/hidden-window.tex"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:cor:hidden-window-outliers",
+      "original": "cor:hidden-window-outliers",
+      "source": "notes/manuscript/src/dyadic-decoding/hidden-window.tex"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:lem:hidden-generator-window",
+      "original": "lem:hidden-generator-window",
+      "source": "notes/manuscript/src/dyadic-decoding/hidden-window.tex"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:sec:hidden-window",
+      "original": "sec:hidden-window",
+      "source": "notes/manuscript/src/dyadic-decoding/hidden-window.tex"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:thm:hidden-window",
+      "original": "thm:hidden-window",
+      "source": "notes/manuscript/src/dyadic-decoding/hidden-window.tex"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:sec:checks",
+      "original": "sec:checks",
+      "source": "notes/manuscript/src/dyadic-decoding/ideal-evidence.tex"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:thm:ideal-product",
+      "original": "thm:ideal-product",
+      "source": "notes/manuscript/src/dyadic-decoding/ideal-product.tex"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:prop:single-cut",
+      "original": "prop:single-cut",
+      "source": "notes/manuscript/src/dyadic-decoding/limits.tex"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:sec:limits",
+      "original": "sec:limits",
+      "source": "notes/manuscript/src/dyadic-decoding/limits.tex"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:prop:module-orbit-sharp",
+      "original": "prop:module-orbit-sharp",
+      "source": "notes/manuscript/src/dyadic-decoding/module-orbits.tex"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:sec:module-orbits",
+      "original": "sec:module-orbits",
+      "source": "notes/manuscript/src/dyadic-decoding/module-orbits.tex"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:thm:module-orbits",
+      "original": "thm:module-orbits",
+      "source": "notes/manuscript/src/dyadic-decoding/module-orbits.tex"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:prop:native-digit-slopes",
+      "original": "prop:native-digit-slopes",
+      "source": "notes/manuscript/src/dyadic-decoding/native-digit-slopes.tex"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:sec:native-digit-slopes",
+      "original": "sec:native-digit-slopes",
+      "source": "notes/manuscript/src/dyadic-decoding/native-digit-slopes.tex"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:prop:native-principal-index",
+      "original": "prop:native-principal-index",
+      "source": "notes/manuscript/src/dyadic-decoding/native-principal-index.tex"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:sec:native-principal-index",
+      "original": "sec:native-principal-index",
+      "source": "notes/manuscript/src/dyadic-decoding/native-principal-index.tex"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:sec:one-switch",
+      "original": "sec:one-switch",
+      "source": "notes/manuscript/src/dyadic-decoding/one-switch.tex"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:thm:one-switch",
+      "original": "thm:one-switch",
+      "source": "notes/manuscript/src/dyadic-decoding/one-switch.tex"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:prop:primal-dual-products",
+      "original": "prop:primal-dual-products",
+      "source": "notes/manuscript/src/dyadic-decoding/primal-dual-products.tex"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:sec:primal-dual-products",
+      "original": "sec:primal-dual-products",
+      "source": "notes/manuscript/src/dyadic-decoding/primal-dual-products.tex"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:prop:projection-enumeration",
+      "original": "prop:projection-enumeration",
+      "source": "notes/manuscript/src/dyadic-decoding/projection-enumeration.tex"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:sec:projection-enumeration",
+      "original": "sec:projection-enumeration",
+      "source": "notes/manuscript/src/dyadic-decoding/projection-enumeration.tex"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:sec:ramified",
+      "original": "sec:ramified",
+      "source": "notes/manuscript/src/dyadic-decoding/ramified.tex"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:thm:ramified",
+      "original": "thm:ramified",
+      "source": "notes/manuscript/src/dyadic-decoding/ramified.tex"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:cor:reciprocal-lee-graph",
+      "original": "cor:reciprocal-lee-graph",
+      "source": "notes/manuscript/src/dyadic-decoding/reciprocal-lee.tex"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:sec:reciprocal-lee",
+      "original": "sec:reciprocal-lee",
+      "source": "notes/manuscript/src/dyadic-decoding/reciprocal-lee.tex"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:thm:reciprocal-lee",
+      "original": "thm:reciprocal-lee",
+      "source": "notes/manuscript/src/dyadic-decoding/reciprocal-lee.tex"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:sec:reference-overlap",
+      "original": "sec:reference-overlap",
+      "source": "notes/manuscript/src/dyadic-decoding/reference-gadgets.tex"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:prop:all-selfdual-types",
+      "original": "prop:all-selfdual-types",
+      "source": "notes/manuscript/src/dyadic-decoding/selfdual-primes.tex"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:sec:selfdual-primes",
+      "original": "sec:selfdual-primes",
+      "source": "notes/manuscript/src/dyadic-decoding/selfdual-primes.tex"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:lem:selfdual-class",
+      "original": "lem:selfdual-class",
+      "source": "notes/manuscript/src/dyadic-decoding/selfdual.tex"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:sec:selfdual",
+      "original": "sec:selfdual",
+      "source": "notes/manuscript/src/dyadic-decoding/selfdual.tex"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:eq:component-denominator",
+      "original": "eq:component-denominator",
+      "source": "notes/manuscript/src/dyadic-decoding/shells.tex"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:eq:odd-shell-constant",
+      "original": "eq:odd-shell-constant",
+      "source": "notes/manuscript/src/dyadic-decoding/shells.tex"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:prop:half-windows",
+      "original": "prop:half-windows",
+      "source": "notes/manuscript/src/dyadic-decoding/shells.tex"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:sec:jacobi",
+      "original": "sec:jacobi",
+      "source": "notes/manuscript/src/dyadic-decoding/shells.tex"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:sec:shells",
+      "original": "sec:shells",
+      "source": "notes/manuscript/src/dyadic-decoding/shells.tex"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:thm:denominator-energy",
+      "original": "thm:denominator-energy",
+      "source": "notes/manuscript/src/dyadic-decoding/shells.tex"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:thm:denominator-shell",
+      "original": "thm:denominator-shell",
+      "source": "notes/manuscript/src/dyadic-decoding/shells.tex"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:thm:jacobi-half",
+      "original": "thm:jacobi-half",
+      "source": "notes/manuscript/src/dyadic-decoding/shells.tex"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:cor:orthogonal-slope-graph",
+      "original": "cor:orthogonal-slope-graph",
+      "source": "notes/manuscript/src/dyadic-decoding/slope-graphs.tex"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:prop:sparse-slope-graphs",
+      "original": "prop:sparse-slope-graphs",
+      "source": "notes/manuscript/src/dyadic-decoding/slope-graphs.tex"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:prop:two-slope-graph",
+      "original": "prop:two-slope-graph",
+      "source": "notes/manuscript/src/dyadic-decoding/slope-graphs.tex"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:sec:slope-graphs",
+      "original": "sec:slope-graphs",
+      "source": "notes/manuscript/src/dyadic-decoding/slope-graphs.tex"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:prop:two-shift-cvp",
+      "original": "prop:two-shift-cvp",
+      "source": "notes/manuscript/src/dyadic-decoding/three-shifts.tex"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:sec:three-shifts",
+      "original": "sec:three-shifts",
+      "source": "notes/manuscript/src/dyadic-decoding/three-shifts.tex"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:thm:three-shift-cvp",
+      "original": "thm:three-shift-cvp",
+      "source": "notes/manuscript/src/dyadic-decoding/three-shifts.tex"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:sec:trinomial-placements",
+      "original": "sec:trinomial-placements",
+      "source": "notes/manuscript/src/dyadic-decoding/trinomial-placements.tex"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:prop:trinomial-resonance",
+      "original": "prop:trinomial-resonance",
+      "source": "notes/manuscript/src/dyadic-decoding/trinomial-resonance.tex"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:sec:trinomial-resonance",
+      "original": "sec:trinomial-resonance",
+      "source": "notes/manuscript/src/dyadic-decoding/trinomial-resonance.tex"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:sec:trinomial-svp",
+      "original": "sec:trinomial-svp",
+      "source": "notes/manuscript/src/dyadic-decoding/trinomial-svp.tex"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:thm:trinomial-svp",
+      "original": "thm:trinomial-svp",
+      "source": "notes/manuscript/src/dyadic-decoding/trinomial-svp.tex"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:prop:uniform-mixed",
+      "original": "prop:uniform-mixed",
+      "source": "notes/manuscript/src/dyadic-decoding/uniform-graph.tex"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:sec:uniform-graph",
+      "original": "sec:uniform-graph",
+      "source": "notes/manuscript/src/dyadic-decoding/uniform-graph.tex"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:thm:uniform-rational-graph",
+      "original": "thm:uniform-rational-graph",
+      "source": "notes/manuscript/src/dyadic-decoding/uniform-graph.tex"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:cor:uniform-module-checks",
+      "original": "cor:uniform-module-checks",
+      "source": "notes/manuscript/src/dyadic-decoding/uniform-module-checks.tex"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:sec:uniform-module-checks",
+      "original": "sec:uniform-module-checks",
+      "source": "notes/manuscript/src/dyadic-decoding/uniform-module-checks.tex"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:cor:unimodular-cap",
+      "original": "cor:unimodular-cap",
+      "source": "notes/manuscript/src/dyadic-decoding/unimodular-cap.tex"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:sec:unimodular-cap",
+      "original": "sec:unimodular-cap",
+      "source": "notes/manuscript/src/dyadic-decoding/unimodular-cap.tex"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:sec:general-unimodular-lift",
+      "original": "sec:general-unimodular-lift",
+      "source": "notes/manuscript/src/dyadic-decoding/unimodular-general.tex"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:thm:general-unimodular-lift",
+      "original": "thm:general-unimodular-lift",
+      "source": "notes/manuscript/src/dyadic-decoding/unimodular-general.tex"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:sec:unimodular-lift",
+      "original": "sec:unimodular-lift",
+      "source": "notes/manuscript/src/dyadic-decoding/unimodular-lift.tex"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:thm:prime-unimodular-lift",
+      "original": "thm:prime-unimodular-lift",
+      "source": "notes/manuscript/src/dyadic-decoding/unimodular-lift.tex"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:sec:voronoi-width",
+      "original": "sec:voronoi-width",
+      "source": "notes/manuscript/src/dyadic-decoding/voronoi-width.tex"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:thm:voronoi-width",
+      "original": "thm:voronoi-width",
+      "source": "notes/manuscript/src/dyadic-decoding/voronoi-width.tex"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:sec:width-one-reduction",
+      "original": "sec:width-one-reduction",
+      "source": "notes/manuscript/src/dyadic-decoding/width-one-reduction.tex"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:thm:width-one-reduction",
+      "original": "thm:width-one-reduction",
+      "source": "notes/manuscript/src/dyadic-decoding/width-one-reduction.tex"
+    },
+    {
+      "chapter": "code-lattices",
+      "destination": "ref:code-lattices:cor:classical-isom",
+      "original": "cor:classical-isom",
+      "source": "notes/manuscript/src/hidden-code-lattices/shortest-vectors-without-the-coordinates.tex"
+    },
+    {
+      "chapter": "code-lattices",
+      "destination": "ref:code-lattices:cor:omit-code-prime",
+      "original": "cor:omit-code-prime",
+      "source": "notes/manuscript/src/hidden-code-lattices/shortest-vectors-without-the-coordinates.tex"
+    },
+    {
+      "chapter": "code-lattices",
+      "destination": "ref:code-lattices:lem:hull-enumeration",
+      "original": "lem:hull-enumeration",
+      "source": "notes/manuscript/src/hidden-code-lattices/shortest-vectors-without-the-coordinates.tex"
+    },
+    {
+      "chapter": "code-lattices",
+      "destination": "ref:code-lattices:lem:signed-code-pivots",
+      "original": "lem:signed-code-pivots",
+      "source": "notes/manuscript/src/hidden-code-lattices/shortest-vectors-without-the-coordinates.tex"
+    },
+    {
+      "chapter": "code-lattices",
+      "destination": "ref:code-lattices:lem:sparse",
+      "original": "lem:sparse",
+      "source": "notes/manuscript/src/hidden-code-lattices/shortest-vectors-without-the-coordinates.tex"
+    },
+    {
+      "chapter": "code-lattices",
+      "destination": "ref:code-lattices:sec:code-isometry",
+      "original": "sec:code-isometry",
+      "source": "notes/manuscript/src/hidden-code-lattices/shortest-vectors-without-the-coordinates.tex"
+    },
+    {
+      "chapter": "code-lattices",
+      "destination": "ref:code-lattices:sec:guarded-fibers",
+      "original": "sec:guarded-fibers",
+      "source": "notes/manuscript/src/hidden-code-lattices/shortest-vectors-without-the-coordinates.tex"
+    },
+    {
+      "chapter": "code-lattices",
+      "destination": "ref:code-lattices:sec:hull",
+      "original": "sec:hull",
+      "source": "notes/manuscript/src/hidden-code-lattices/shortest-vectors-without-the-coordinates.tex"
+    },
+    {
+      "chapter": "code-lattices",
+      "destination": "ref:code-lattices:thm:code-isometry",
+      "original": "thm:code-isometry",
+      "source": "notes/manuscript/src/hidden-code-lattices/shortest-vectors-without-the-coordinates.tex"
+    },
+    {
+      "chapter": "code-lattices",
+      "destination": "ref:code-lattices:thm:guarded-fibers",
+      "original": "thm:guarded-fibers",
+      "source": "notes/manuscript/src/hidden-code-lattices/shortest-vectors-without-the-coordinates.tex"
+    },
+    {
+      "chapter": "code-lattices",
+      "destination": "ref:code-lattices:thm:hull-search",
+      "original": "thm:hull-search",
+      "source": "notes/manuscript/src/hidden-code-lattices/shortest-vectors-without-the-coordinates.tex"
+    },
+    {
+      "chapter": "code-lattices",
+      "destination": "ref:code-lattices:thm:main",
+      "original": "thm:main",
+      "source": "notes/manuscript/src/hidden-code-lattices/shortest-vectors-without-the-coordinates.tex"
+    },
+    {
+      "chapter": "code-lattices",
+      "destination": "ref:code-lattices:thm:random-hull",
+      "original": "thm:random-hull",
+      "source": "notes/manuscript/src/hidden-code-lattices/shortest-vectors-without-the-coordinates.tex"
+    },
+    {
+      "chapter": "cyclotomic-filters",
+      "destination": "ref:cyclotomic-filters:an-integer-congruence-from-an-ideal",
+      "original": "an-integer-congruence-from-an-ideal",
+      "source": "notes/manuscript/src/hidden-trinomial-tower/reading-cyclotomic-filters.tex"
+    },
+    {
+      "chapter": "cyclotomic-filters",
+      "destination": "ref:cyclotomic-filters:from-the-recovered-factors-to-all-minimizers",
+      "original": "from-the-recovered-factors-to-all-minimizers",
+      "source": "notes/manuscript/src/hidden-trinomial-tower/reading-cyclotomic-filters.tex"
+    },
+    {
+      "chapter": "cyclotomic-filters",
+      "destination": "ref:cyclotomic-filters:reconstructing-and-distinguishing-the-filters",
+      "original": "reconstructing-and-distinguishing-the-filters",
+      "source": "notes/manuscript/src/hidden-trinomial-tower/reading-cyclotomic-filters.tex"
+    },
+    {
+      "chapter": "cyclotomic-filters",
+      "destination": "ref:cyclotomic-filters:scope-prior-work-and-checks",
+      "original": "scope-prior-work-and-checks",
+      "source": "notes/manuscript/src/hidden-trinomial-tower/reading-cyclotomic-filters.tex"
+    },
+    {
+      "chapter": "cyclotomic-balls",
+      "destination": "ref:cyclotomic-balls:eq:fail",
+      "original": "eq:fail",
+      "source": "notes/manuscript/src/hybrid-trace-line/algorithm.tex"
+    },
+    {
+      "chapter": "cyclotomic-balls",
+      "destination": "ref:cyclotomic-balls:prop:effective",
+      "original": "prop:effective",
+      "source": "notes/manuscript/src/hybrid-trace-line/algorithm.tex"
+    },
+    {
+      "chapter": "cyclotomic-balls",
+      "destination": "ref:cyclotomic-balls:sec:algorithm",
+      "original": "sec:algorithm",
+      "source": "notes/manuscript/src/hybrid-trace-line/algorithm.tex"
+    },
+    {
+      "chapter": "cyclotomic-balls",
+      "destination": "ref:cyclotomic-balls:eq:cauchy",
+      "original": "eq:cauchy",
+      "source": "notes/manuscript/src/hybrid-trace-line/equilibrium.tex"
+    },
+    {
+      "chapter": "cyclotomic-balls",
+      "destination": "ref:cyclotomic-balls:eq:guard",
+      "original": "eq:guard",
+      "source": "notes/manuscript/src/hybrid-trace-line/equilibrium.tex"
+    },
+    {
+      "chapter": "cyclotomic-balls",
+      "destination": "ref:cyclotomic-balls:eq:stable",
+      "original": "eq:stable",
+      "source": "notes/manuscript/src/hybrid-trace-line/equilibrium.tex"
+    },
+    {
+      "chapter": "cyclotomic-balls",
+      "destination": "ref:cyclotomic-balls:eq:variational",
+      "original": "eq:variational",
+      "source": "notes/manuscript/src/hybrid-trace-line/equilibrium.tex"
+    },
+    {
+      "chapter": "cyclotomic-balls",
+      "destination": "ref:cyclotomic-balls:sec:measure",
+      "original": "sec:measure",
+      "source": "notes/manuscript/src/hybrid-trace-line/equilibrium.tex"
+    },
+    {
+      "chapter": "cyclotomic-balls",
+      "destination": "ref:cyclotomic-balls:thm:law",
+      "original": "thm:law",
+      "source": "notes/manuscript/src/hybrid-trace-line/equilibrium.tex"
+    },
+    {
+      "chapter": "cyclotomic-balls",
+      "destination": "ref:cyclotomic-balls:cor:complete",
+      "original": "cor:complete",
+      "source": "notes/manuscript/src/hybrid-trace-line/lines.tex"
+    },
+    {
+      "chapter": "cyclotomic-balls",
+      "destination": "ref:cyclotomic-balls:eq:affine",
+      "original": "eq:affine",
+      "source": "notes/manuscript/src/hybrid-trace-line/lines.tex"
+    },
+    {
+      "chapter": "cyclotomic-balls",
+      "destination": "ref:cyclotomic-balls:eq:gini",
+      "original": "eq:gini",
+      "source": "notes/manuscript/src/hybrid-trace-line/lines.tex"
+    },
+    {
+      "chapter": "cyclotomic-balls",
+      "destination": "ref:cyclotomic-balls:eq:linebridge",
+      "original": "eq:linebridge",
+      "source": "notes/manuscript/src/hybrid-trace-line/lines.tex"
+    },
+    {
+      "chapter": "cyclotomic-balls",
+      "destination": "ref:cyclotomic-balls:eq:lineeval",
+      "original": "eq:lineeval",
+      "source": "notes/manuscript/src/hybrid-trace-line/lines.tex"
+    },
+    {
+      "chapter": "cyclotomic-balls",
+      "destination": "ref:cyclotomic-balls:eq:ratioideal",
+      "original": "eq:ratioideal",
+      "source": "notes/manuscript/src/hybrid-trace-line/lines.tex"
+    },
+    {
+      "chapter": "cyclotomic-balls",
+      "destination": "ref:cyclotomic-balls:prop:line",
+      "original": "prop:line",
+      "source": "notes/manuscript/src/hybrid-trace-line/lines.tex"
+    },
+    {
+      "chapter": "cyclotomic-balls",
+      "destination": "ref:cyclotomic-balls:sec:lines",
+      "original": "sec:lines",
+      "source": "notes/manuscript/src/hybrid-trace-line/lines.tex"
+    },
+    {
+      "chapter": "cyclotomic-balls",
+      "destination": "ref:cyclotomic-balls:eq:moments",
+      "original": "eq:moments",
+      "source": "notes/manuscript/src/hybrid-trace-line/paper.tex"
+    },
+    {
+      "chapter": "cyclotomic-balls",
+      "destination": "ref:cyclotomic-balls:lem:eval",
+      "original": "lem:eval",
+      "source": "notes/manuscript/src/hybrid-trace-line/paper.tex"
+    },
+    {
+      "chapter": "cyclotomic-balls",
+      "destination": "ref:cyclotomic-balls:sec:laguerre",
+      "original": "sec:laguerre",
+      "source": "notes/manuscript/src/hybrid-trace-line/paper.tex"
+    },
+    {
+      "chapter": "cyclotomic-balls",
+      "destination": "ref:cyclotomic-balls:thm:main",
+      "original": "thm:main",
+      "source": "notes/manuscript/src/hybrid-trace-line/paper.tex"
+    },
+    {
+      "chapter": "cyclotomic-balls",
+      "destination": "ref:cyclotomic-balls:eq:scalartest",
+      "original": "eq:scalartest",
+      "source": "notes/manuscript/src/hybrid-trace-line/scalar.tex"
+    },
+    {
+      "chapter": "cyclotomic-balls",
+      "destination": "ref:cyclotomic-balls:eq:smooth",
+      "original": "eq:smooth",
+      "source": "notes/manuscript/src/hybrid-trace-line/scalar.tex"
+    },
+    {
+      "chapter": "cyclotomic-balls",
+      "destination": "ref:cyclotomic-balls:lem:scalaralgorithm",
+      "original": "lem:scalaralgorithm",
+      "source": "notes/manuscript/src/hybrid-trace-line/scalar.tex"
+    },
+    {
+      "chapter": "cyclotomic-balls",
+      "destination": "ref:cyclotomic-balls:prop:negative",
+      "original": "prop:negative",
+      "source": "notes/manuscript/src/hybrid-trace-line/scalar.tex"
+    },
+    {
+      "chapter": "cyclotomic-balls",
+      "destination": "ref:cyclotomic-balls:sec:scalar",
+      "original": "sec:scalar",
+      "source": "notes/manuscript/src/hybrid-trace-line/scalar.tex"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:eq:cover",
+      "original": "eq:cover",
+      "source": "notes/manuscript/src/power-gadget/scalar.tex"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:lem:box",
+      "original": "lem:box",
+      "source": "notes/manuscript/src/power-gadget/scalar.tex"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:thm:scalar",
+      "original": "thm:scalar",
+      "source": "notes/manuscript/src/power-gadget/scalar.tex"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:sec:sparse-multiplier",
+      "original": "sec:sparse-multiplier",
+      "source": "notes/manuscript/src/power-gadget/sparse-multiplier.tex"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:thm:tensor",
+      "original": "thm:tensor",
+      "source": "notes/manuscript/src/power-gadget/tensor.tex"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:sec:two-strings",
+      "original": "sec:two-strings",
+      "source": "notes/manuscript/src/power-gadget/two-strings.tex"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:thm:digit-pair-hardness",
+      "original": "thm:digit-pair-hardness",
+      "source": "notes/manuscript/src/power-gadget/two-strings.tex"
+    },
+    {
+      "chapter": "decoding-theory",
+      "destination": "ref:decoding-theory:thm:two-strings",
+      "original": "thm:two-strings",
+      "source": "notes/manuscript/src/power-gadget/two-strings.tex"
+    },
+    {
+      "chapter": "random-principal-ideals",
+      "destination": "ref:random-principal-ideals:eq:acq-ratio-bound",
+      "original": "eq:acq-ratio-bound",
+      "source": "notes/manuscript/src/random-principal-ideals/acquisition.tex"
+    },
+    {
+      "chapter": "random-principal-ideals",
+      "destination": "ref:random-principal-ideals:lem:acq-evaluation",
+      "original": "lem:acq-evaluation",
+      "source": "notes/manuscript/src/random-principal-ideals/acquisition.tex"
+    },
+    {
+      "chapter": "random-principal-ideals",
+      "destination": "ref:random-principal-ideals:prop:acq-ratio",
+      "original": "prop:acq-ratio",
+      "source": "notes/manuscript/src/random-principal-ideals/acquisition.tex"
+    },
+    {
+      "chapter": "random-principal-ideals",
+      "destination": "ref:random-principal-ideals:prop:acq-sum",
+      "original": "prop:acq-sum",
+      "source": "notes/manuscript/src/random-principal-ideals/acquisition.tex"
+    },
+    {
+      "chapter": "random-principal-ideals",
+      "destination": "ref:random-principal-ideals:sec:acquisition",
+      "original": "sec:acquisition",
+      "source": "notes/manuscript/src/random-principal-ideals/acquisition.tex"
+    },
+    {
+      "chapter": "random-principal-ideals",
+      "destination": "ref:random-principal-ideals:sec:sparse-ternary",
+      "original": "sec:sparse-ternary",
+      "source": "notes/manuscript/src/random-principal-ideals/extensions.tex"
+    },
+    {
+      "chapter": "random-principal-ideals",
+      "destination": "ref:random-principal-ideals:thm:sparse-ternary",
+      "original": "thm:sparse-ternary",
+      "source": "notes/manuscript/src/random-principal-ideals/extensions.tex"
+    },
+    {
+      "chapter": "random-principal-ideals",
+      "destination": "ref:random-principal-ideals:thm:main",
+      "original": "thm:main",
+      "source": "notes/manuscript/src/random-principal-ideals/paper.tex"
+    },
+    {
+      "chapter": "random-principal-ideals",
+      "destination": "ref:random-principal-ideals:eq:filter-disk",
+      "original": "eq:filter-disk",
+      "source": "notes/manuscript/src/random-principal-ideals/probability.tex"
+    },
+    {
+      "chapter": "random-principal-ideals",
+      "destination": "ref:random-principal-ideals:eq:filter-spectrum",
+      "original": "eq:filter-spectrum",
+      "source": "notes/manuscript/src/random-principal-ideals/probability.tex"
+    },
+    {
+      "chapter": "random-principal-ideals",
+      "destination": "ref:random-principal-ideals:sec:random-principal-probability",
+      "original": "sec:random-principal-probability",
+      "source": "notes/manuscript/src/random-principal-ideals/probability.tex"
+    }
+  ],
+  "policy": {
+    "article_appendices": "Additional proofs divider; book counters not reset",
+    "bibliography": "exact repeated entries shared; differing entries and operative locators retained",
+    "editorial_sources_unchanged": true,
+    "shared_body_fragments": "first source occurrence, with all later labels routed to that owner",
+    "specialist_bodies": "complete; no proof-environment-only extraction",
+    "theorem_and_citation_namespaces": "ref:<chapter-id>:<original-key>",
+    "working_chapters": "original generated body preserved verbatim"
+  },
+  "schema_version": 1,
+  "shared_inputs_not_repeated": [
+    {
+      "chapter": "small-carries",
+      "retained_in": "decoding-theory",
+      "source": "notes/manuscript/src/power-gadget/scalar.tex"
+    },
+    {
+      "chapter": "small-carries",
+      "retained_in": "decoding-theory",
+      "source": "notes/manuscript/src/power-gadget/tensor.tex"
+    },
+    {
+      "chapter": "small-carries",
+      "retained_in": "decoding-theory",
+      "source": "notes/manuscript/src/power-gadget/two-strings.tex"
+    },
+    {
+      "chapter": "small-carries",
+      "retained_in": "decoding-theory",
+      "source": "notes/manuscript/src/dyadic-decoding/three-shifts.tex"
+    },
+    {
+      "chapter": "small-carries",
+      "retained_in": "decoding-theory",
+      "source": "notes/manuscript/src/dyadic-decoding/trinomial-svp.tex"
+    },
+    {
+      "chapter": "small-carries",
+      "retained_in": "decoding-theory",
+      "source": "notes/manuscript/src/dyadic-decoding/dominant-svp.tex"
+    },
+    {
+      "chapter": "small-carries",
+      "retained_in": "decoding-theory",
+      "source": "notes/manuscript/src/dyadic-decoding/trinomial-placements.tex"
+    },
+    {
+      "chapter": "small-carries",
+      "retained_in": "decoding-theory",
+      "source": "notes/manuscript/src/power-gadget/sparse-multiplier.tex"
+    },
+    {
+      "chapter": "small-carries",
+      "retained_in": "decoding-theory",
+      "source": "notes/manuscript/src/power-gadget/checks.tex"
+    },
+    {
+      "chapter": "small-carries",
+      "retained_in": "decoding-theory",
+      "source": "notes/manuscript/src/dyadic-decoding/ideal-product.tex"
+    },
+    {
+      "chapter": "small-carries",
+      "retained_in": "decoding-theory",
+      "source": "notes/manuscript/src/dyadic-decoding/block-profile.tex"
+    },
+    {
+      "chapter": "small-carries",
+      "retained_in": "decoding-theory",
+      "source": "notes/manuscript/src/dyadic-decoding/ideal-evidence.tex"
+    },
+    {
+      "chapter": "small-carries",
+      "retained_in": "decoding-theory",
+      "source": "notes/manuscript/src/dyadic-decoding/uniform-graph.tex"
+    },
+    {
+      "chapter": "small-carries",
+      "retained_in": "decoding-theory",
+      "source": "notes/manuscript/src/dyadic-decoding/uniform-binary.tex"
+    }
+  ],
+  "source_inventory": [
+    {
+      "bibliography_keys": [],
+      "body_owner": "decoding-theory",
+      "bytes": 10195,
+      "original_labels": [
+        "sec:basis-trellis",
+        "thm:basis-trellis",
+        "eq:sparse-trellis-envelope",
+        "cor:basis-trellis-ideal"
+      ],
+      "proof_environments": 2,
+      "sections": 1,
+      "sha256": "fd7154b2cdc3b10158b8127ba2fff64c85136d28d351bd1a6428012d6648622b",
+      "source": "notes/manuscript/src/dyadic-decoding/basis-trellis.tex",
+      "used_by": [
+        "decoding-theory"
+      ]
+    },
+    {
+      "bibliography_keys": [],
+      "body_owner": "decoding-theory",
+      "bytes": 4720,
+      "original_labels": [
+        "sec:binomial-charts",
+        "thm:binomial-charts"
+      ],
+      "proof_environments": 1,
+      "sections": 0,
+      "sha256": "b86be153799d5cc7ecac7bf6248e8269ab270d4ab09dae76f4e0f7b169a3415b",
+      "source": "notes/manuscript/src/dyadic-decoding/binomial-charts.tex",
+      "used_by": [
+        "decoding-theory"
+      ]
+    },
+    {
+      "bibliography_keys": [],
+      "body_owner": "decoding-theory",
+      "bytes": 9543,
+      "original_labels": [
+        "sec:block-descent",
+        "thm:block-descent"
+      ],
+      "proof_environments": 2,
+      "sections": 1,
+      "sha256": "77403f8310144aec655a477c5adb6f19bf943a2d205da58655e1f99b41f997b0",
+      "source": "notes/manuscript/src/dyadic-decoding/block-descent.tex",
+      "used_by": [
+        "decoding-theory"
+      ]
+    },
+    {
+      "bibliography_keys": [],
+      "body_owner": "decoding-theory",
+      "bytes": 12420,
+      "original_labels": [
+        "sec:profile",
+        "lem:binary-separation",
+        "thm:profile",
+        "sec:cost",
+        "prop:median"
+      ],
+      "proof_environments": 3,
+      "sections": 2,
+      "sha256": "149cc8e3a672d6bb7cf9e0f9fb2c48ae9256c3a0cc03b2890037bbf1ecba1b5b",
+      "source": "notes/manuscript/src/dyadic-decoding/block-profile.tex",
+      "used_by": [
+        "decoding-theory",
+        "small-carries"
+      ]
+    },
+    {
+      "bibliography_keys": [],
+      "body_owner": "decoding-theory",
+      "bytes": 4516,
+      "original_labels": [
+        "app:certificate",
+        "prop:certified-shell"
+      ],
+      "proof_environments": 1,
+      "sections": 1,
+      "sha256": "54182e7469fe61f5913d476450fc8d2c869cd6599aee51aafce01a1c3e703cc8",
+      "source": "notes/manuscript/src/dyadic-decoding/certificate.tex",
+      "used_by": [
+        "decoding-theory"
+      ]
+    },
+    {
+      "bibliography_keys": [],
+      "body_owner": "decoding-theory",
+      "bytes": 4620,
+      "original_labels": [
+        "sec:hidden",
+        "lem:bounded-ideal-list",
+        "prop:hidden-chart"
+      ],
+      "proof_environments": 2,
+      "sections": 1,
+      "sha256": "75cc3585294a7cc18dd0a630b7185ccd54200e17f62448496c9705cf713c0964",
+      "source": "notes/manuscript/src/dyadic-decoding/coordinates.tex",
+      "used_by": [
+        "decoding-theory"
+      ]
+    },
+    {
+      "bibliography_keys": [
+        "felderhoff",
+        "forney",
+        "lauder",
+        "linnik",
+        "liu",
+        "mv",
+        "pan",
+        "porter",
+        "salagean",
+        "sw"
+      ],
+      "body_owner": null,
+      "bytes": 2450,
+      "original_labels": [],
+      "proof_environments": 0,
+      "sections": 0,
+      "sha256": "11ea4c77ec93edc57295f2756cc3e5b330b8cb905bc36881e2362b6e38fff3d5",
+      "source": "notes/manuscript/src/dyadic-decoding/core-references.tex",
+      "used_by": [
+        "small-carries"
+      ]
+    },
+    {
+      "bibliography_keys": [],
+      "body_owner": "decoding-theory",
+      "bytes": 14628,
+      "original_labels": [
+        "sec:decoder",
+        "eq:decoder-moduli",
+        "lem:decoder-membership",
+        "eq:decoder-width",
+        "eq:decoder-syndrome",
+        "prop:decoder-recurrence",
+        "prop:decoder-transform"
+      ],
+      "proof_environments": 3,
+      "sections": 1,
+      "sha256": "06006712cc13903044ec5ddb34facd97072ef10b55c202cb8a9cf305a5d1c27d",
+      "source": "notes/manuscript/src/dyadic-decoding/decoder.tex",
+      "used_by": [
+        "decoding-theory"
+      ]
+    },
+    {
+      "bibliography_keys": [],
+      "body_owner": "decoding-theory",
+      "bytes": 5169,
+      "original_labels": [
+        "sec:degree32-models"
+      ],
+      "proof_environments": 0,
+      "sections": 0,
+      "sha256": "1b71f954f2e57540e90f6bf39ece7861cf3db13c9a5e5951a126444f22ea1260",
+      "source": "notes/manuscript/src/dyadic-decoding/degree32.tex",
+      "used_by": [
+        "decoding-theory"
+      ]
+    },
+    {
+      "bibliography_keys": [],
+      "body_owner": "decoding-theory",
+      "bytes": 4504,
+      "original_labels": [
+        "sec:descent",
+        "lem:decoder-descent",
+        "eq:decoder-blocks"
+      ],
+      "proof_environments": 1,
+      "sections": 1,
+      "sha256": "2110cc19f1bb657341b2b78b26c50fb8daebddfbae2944449e7b20155a92c004",
+      "source": "notes/manuscript/src/dyadic-decoding/descent.tex",
+      "used_by": [
+        "decoding-theory"
+      ]
+    },
+    {
+      "bibliography_keys": [],
+      "body_owner": "decoding-theory",
+      "bytes": 5568,
+      "original_labels": [
+        "sec:digit-filtration",
+        "thm:digit-filtration"
+      ],
+      "proof_environments": 1,
+      "sections": 1,
+      "sha256": "74fc536bc9bf70af6ebddcca6baa0e5c18def1c7d3cbb682ed46b16cce4711c0",
+      "source": "notes/manuscript/src/dyadic-decoding/digit-filtration.tex",
+      "used_by": [
+        "decoding-theory"
+      ]
+    },
+    {
+      "bibliography_keys": [],
+      "body_owner": "decoding-theory",
+      "bytes": 6171,
+      "original_labels": [
+        "sec:digit-graph",
+        "thm:digit-graph"
+      ],
+      "proof_environments": 1,
+      "sections": 1,
+      "sha256": "457690becf0dbd7386a4797c157491224e55391c1d14d3f6b83adb4c474b5caa",
+      "source": "notes/manuscript/src/dyadic-decoding/digit-graph.tex",
+      "used_by": [
+        "decoding-theory"
+      ]
+    },
+    {
+      "bibliography_keys": [],
+      "body_owner": "decoding-theory",
+      "bytes": 3578,
+      "original_labels": [
+        "sec:digit-pair",
+        "prop:digit-pair-slope"
+      ],
+      "proof_environments": 1,
+      "sections": 1,
+      "sha256": "b5ecdf2a7b046a112e70ccffdf8aa2ee4d76f5730d9ec49160cfa7088e03833c",
+      "source": "notes/manuscript/src/dyadic-decoding/digit-pair-decoder.tex",
+      "used_by": [
+        "decoding-theory"
+      ]
+    },
+    {
+      "bibliography_keys": [],
+      "body_owner": "decoding-theory",
+      "bytes": 2509,
+      "original_labels": [
+        "sec:dominant-svp",
+        "prop:dominant-svp"
+      ],
+      "proof_environments": 1,
+      "sections": 0,
+      "sha256": "8c486128514734787aeee3a31ad48698f80ab30a00493bcf6e811515f5137000",
+      "source": "notes/manuscript/src/dyadic-decoding/dominant-svp.tex",
+      "used_by": [
+        "decoding-theory",
+        "small-carries"
+      ]
+    },
+    {
+      "bibliography_keys": [],
+      "body_owner": "decoding-theory",
+      "bytes": 15518,
+      "original_labels": [
+        "sec:intro",
+        "thm:main"
+      ],
+      "proof_environments": 0,
+      "sections": 1,
+      "sha256": "5d4af15629ad2c535ea05919116052161d74611cc841fdc83df3972b5165677d",
+      "source": "notes/manuscript/src/dyadic-decoding/dyadic-companion.tex",
+      "used_by": [
+        "decoding-theory"
+      ]
+    },
+    {
+      "bibliography_keys": [],
+      "body_owner": "decoding-theory",
+      "bytes": 11027,
+      "original_labels": [
+        "sec:experiments"
+      ],
+      "proof_environments": 0,
+      "sections": 1,
+      "sha256": "6cb8cb0c23cd1e4fe38c70578f4c2c307f191fa5a2e86089087afd86be793b96",
+      "source": "notes/manuscript/src/dyadic-decoding/examples.tex",
+      "used_by": [
+        "decoding-theory"
+      ]
+    },
+    {
+      "bibliography_keys": [],
+      "body_owner": "decoding-theory",
+      "bytes": 11447,
+      "original_labels": [
+        "sec:fixed-rank",
+        "thm:fixed-rank-blocks",
+        "cor:fixed-rank-odd",
+        "prop:large-fixed-rank-index"
+      ],
+      "proof_environments": 3,
+      "sections": 1,
+      "sha256": "df9631af55e8df1ab8cd535f56c612cdb15d7eda4aa170a314e03a48a69168d1",
+      "source": "notes/manuscript/src/dyadic-decoding/fixed-rank.tex",
+      "used_by": [
+        "decoding-theory"
+      ]
+    },
+    {
+      "bibliography_keys": [],
+      "body_owner": "decoding-theory",
+      "bytes": 4453,
+      "original_labels": [
+        "sec:graph",
+        "prop:graph-subfield"
+      ],
+      "proof_environments": 1,
+      "sections": 1,
+      "sha256": "488c38da58207f14544ea61be1b2d53fcf22ac74ba8b662da07af3a55a12ff6d",
+      "source": "notes/manuscript/src/dyadic-decoding/graphs.tex",
+      "used_by": [
+        "decoding-theory"
+      ]
+    },
+    {
+      "bibliography_keys": [],
+      "body_owner": "decoding-theory",
+      "bytes": 4029,
+      "original_labels": [
+        "sec:hidden-filters"
+      ],
+      "proof_environments": 0,
+      "sections": 0,
+      "sha256": "fb245d3adbd87e624db5f22b5a752ecd26041ca3a13c8d60196f44ff7eeda623",
+      "source": "notes/manuscript/src/dyadic-decoding/hidden-filters.tex",
+      "used_by": [
+        "decoding-theory"
+      ]
+    },
+    {
+      "bibliography_keys": [],
+      "body_owner": "decoding-theory",
+      "bytes": 16969,
+      "original_labels": [
+        "sec:hidden-window",
+        "thm:hidden-window",
+        "lem:hidden-generator-window",
+        "cor:hidden-window-index",
+        "cor:hidden-window-outliers"
+      ],
+      "proof_environments": 4,
+      "sections": 1,
+      "sha256": "c836c641584183dd5e2b58b9462bd2e8a0f6558b284f7376016bdf13ee1f148a",
+      "source": "notes/manuscript/src/dyadic-decoding/hidden-window.tex",
+      "used_by": [
+        "decoding-theory"
+      ]
+    },
+    {
+      "bibliography_keys": [],
+      "body_owner": "decoding-theory",
+      "bytes": 6491,
+      "original_labels": [
+        "sec:checks"
+      ],
+      "proof_environments": 0,
+      "sections": 2,
+      "sha256": "8a99b981d4eec3eb008133f5177bb4da878bf92a87b785c0ee653a14b0471175",
+      "source": "notes/manuscript/src/dyadic-decoding/ideal-evidence.tex",
+      "used_by": [
+        "decoding-theory",
+        "small-carries"
+      ]
+    },
+    {
+      "bibliography_keys": [],
+      "body_owner": "small-carries",
+      "bytes": 5134,
+      "original_labels": [],
+      "proof_environments": 0,
+      "sections": 1,
+      "sha256": "fc9cd8d4c30a94bf2419ecdaae62f6d2cb902992f16f1fb02d4830065fe1cc8b",
+      "source": "notes/manuscript/src/dyadic-decoding/ideal-introduction.tex",
+      "used_by": [
+        "small-carries"
+      ]
+    },
+    {
+      "bibliography_keys": [],
+      "body_owner": "decoding-theory",
+      "bytes": 590,
+      "original_labels": [
+        "thm:ideal-product"
+      ],
+      "proof_environments": 0,
+      "sections": 0,
+      "sha256": "a27c248ff6c4e915c7208c5a0713992c594a7cf722babf73df1a128a1a47483f",
+      "source": "notes/manuscript/src/dyadic-decoding/ideal-product.tex",
+      "used_by": [
+        "decoding-theory",
+        "small-carries"
+      ]
+    },
+    {
+      "bibliography_keys": [],
+      "body_owner": "decoding-theory",
+      "bytes": 9648,
+      "original_labels": [
+        "sec:limits",
+        "prop:single-cut"
+      ],
+      "proof_environments": 1,
+      "sections": 1,
+      "sha256": "01084daf8796f045898f6bddb65d5b5926ec5c5dc31e4b4136cd2a28a5bc67a1",
+      "source": "notes/manuscript/src/dyadic-decoding/limits.tex",
+      "used_by": [
+        "decoding-theory"
+      ]
+    },
+    {
+      "bibliography_keys": [],
+      "body_owner": "decoding-theory",
+      "bytes": 7328,
+      "original_labels": [
+        "sec:module-orbits",
+        "thm:module-orbits",
+        "prop:module-orbit-sharp"
+      ],
+      "proof_environments": 2,
+      "sections": 1,
+      "sha256": "b52adb0adab7343acc59671b00a3a862efdf2fdd798cc9c1bbc18e1cfd9d1430",
+      "source": "notes/manuscript/src/dyadic-decoding/module-orbits.tex",
+      "used_by": [
+        "decoding-theory"
+      ]
+    },
+    {
+      "bibliography_keys": [],
+      "body_owner": "decoding-theory",
+      "bytes": 6122,
+      "original_labels": [
+        "sec:native-digit-slopes",
+        "prop:native-digit-slopes"
+      ],
+      "proof_environments": 1,
+      "sections": 1,
+      "sha256": "d1cc2c99a59aaba5c1bba9a6d8b41cc8c4fd1c3912d8d1996c82962e12487701",
+      "source": "notes/manuscript/src/dyadic-decoding/native-digit-slopes.tex",
+      "used_by": [
+        "decoding-theory"
+      ]
+    },
+    {
+      "bibliography_keys": [],
+      "body_owner": "decoding-theory",
+      "bytes": 3801,
+      "original_labels": [
+        "sec:native-principal-index",
+        "prop:native-principal-index"
+      ],
+      "proof_environments": 1,
+      "sections": 0,
+      "sha256": "f72081735f79a9a5c977b9ee8b63a37893124d115170299dbb4e883d5c4163df",
+      "source": "notes/manuscript/src/dyadic-decoding/native-principal-index.tex",
+      "used_by": [
+        "decoding-theory"
+      ]
+    },
+    {
+      "bibliography_keys": [],
+      "body_owner": "decoding-theory",
+      "bytes": 4355,
+      "original_labels": [
+        "sec:one-switch",
+        "thm:one-switch"
+      ],
+      "proof_environments": 1,
+      "sections": 0,
+      "sha256": "9020249fe881f3636bacbe1285f711e8def0e0b00023dc0ee2331ca405d99abf",
+      "source": "notes/manuscript/src/dyadic-decoding/one-switch.tex",
+      "used_by": [
+        "decoding-theory"
+      ]
+    },
+    {
+      "bibliography_keys": [],
+      "body_owner": "decoding-theory",
+      "bytes": 4247,
+      "original_labels": [
+        "sec:primal-dual-products",
+        "prop:primal-dual-products"
+      ],
+      "proof_environments": 1,
+      "sections": 0,
+      "sha256": "5cf344750cff32c6bee90df4e54d1d617f827394c8e1e4ac15271b18f7bcc0d1",
+      "source": "notes/manuscript/src/dyadic-decoding/primal-dual-products.tex",
+      "used_by": [
+        "decoding-theory"
+      ]
+    },
+    {
+      "bibliography_keys": [],
+      "body_owner": "decoding-theory",
+      "bytes": 4215,
+      "original_labels": [
+        "sec:projection-enumeration",
+        "prop:projection-enumeration"
+      ],
+      "proof_environments": 1,
+      "sections": 0,
+      "sha256": "c6223c1838ba9edddb86cda64defac9bea0cb977f9d241762fb8309eb7a3507b",
+      "source": "notes/manuscript/src/dyadic-decoding/projection-enumeration.tex",
+      "used_by": [
+        "decoding-theory"
+      ]
+    },
+    {
+      "bibliography_keys": [],
+      "body_owner": "decoding-theory",
+      "bytes": 4185,
+      "original_labels": [
+        "sec:ramified",
+        "thm:ramified"
+      ],
+      "proof_environments": 1,
+      "sections": 1,
+      "sha256": "621a371c46b09d53f3dbcd44845c550a8e85e78db5b351968ecd8e594ce59fae",
+      "source": "notes/manuscript/src/dyadic-decoding/ramified.tex",
+      "used_by": [
+        "decoding-theory"
+      ]
+    },
+    {
+      "bibliography_keys": [],
+      "body_owner": "decoding-theory",
+      "bytes": 5555,
+      "original_labels": [
+        "sec:reciprocal-lee",
+        "thm:reciprocal-lee",
+        "cor:reciprocal-lee-graph"
+      ],
+      "proof_environments": 2,
+      "sections": 1,
+      "sha256": "fc2aa876aea96ecde4e39d2779afa53d588cb7259f39f567be11a39837e72b3e",
+      "source": "notes/manuscript/src/dyadic-decoding/reciprocal-lee.tex",
+      "used_by": [
+        "decoding-theory"
+      ]
+    },
+    {
+      "bibliography_keys": [],
+      "body_owner": "decoding-theory",
+      "bytes": 2298,
+      "original_labels": [
+        "sec:reference-overlap"
+      ],
+      "proof_environments": 0,
+      "sections": 0,
+      "sha256": "b25b41b9a0d83f1d2f1e68964b92426ee882298c1a33718dcd02949569f7e5df",
+      "source": "notes/manuscript/src/dyadic-decoding/reference-gadgets.tex",
+      "used_by": [
+        "decoding-theory"
+      ]
+    },
+    {
+      "bibliography_keys": [
+        "erdosturan",
+        "weiltheta",
+        "pollackfour",
+        "woestijne",
+        "galactic",
+        "bakshi",
+        "bayer",
+        "boxall",
+        "cycloclass",
+        "lauder",
+        "masley",
+        "massey",
+        "mihailescu",
+        "roots",
+        "salagean",
+        "stickelberger",
+        "thorner",
+        "units",
+        "weber",
+        "bernard",
+        "blake",
+        "bgp",
+        "buhler",
+        "conrad",
+        "fermat",
+        "cui",
+        "distance",
+        "felderhoff",
+        "forney",
+        "height",
+        "sw",
+        "lenstra",
+        "liu",
+        "mv",
+        "pan",
+        "pqgraph",
+        "porter",
+        "smyth",
+        "tal",
+        "wolf",
+        "linnik",
+        "berlekampLee",
+        "reversibleLee"
+      ],
+      "body_owner": null,
+      "bytes": 9925,
+      "original_labels": [],
+      "proof_environments": 0,
+      "sections": 0,
+      "sha256": "dc9961747470ebeb39619d6b9e4fb9309955b818378945fdf941ded4e4d4766a",
+      "source": "notes/manuscript/src/dyadic-decoding/references.tex",
+      "used_by": [
+        "decoding-theory"
+      ]
+    },
+    {
+      "bibliography_keys": [],
+      "body_owner": "decoding-theory",
+      "bytes": 4018,
+      "original_labels": [
+        "sec:selfdual-primes",
+        "prop:all-selfdual-types"
+      ],
+      "proof_environments": 1,
+      "sections": 0,
+      "sha256": "2a559a10f9c9027c40d4b2f4c037634319c5ed4a2f499b3dfae847811a125630",
+      "source": "notes/manuscript/src/dyadic-decoding/selfdual-primes.tex",
+      "used_by": [
+        "decoding-theory"
+      ]
+    },
+    {
+      "bibliography_keys": [],
+      "body_owner": "decoding-theory",
+      "bytes": 4593,
+      "original_labels": [
+        "sec:selfdual",
+        "lem:selfdual-class"
+      ],
+      "proof_environments": 1,
+      "sections": 1,
+      "sha256": "52a6b098443e39900566f94b71ef55dd314ecec3fffad8c1ef46c3a911aaf5c5",
+      "source": "notes/manuscript/src/dyadic-decoding/selfdual.tex",
+      "used_by": [
+        "decoding-theory"
+      ]
+    },
+    {
+      "bibliography_keys": [],
+      "body_owner": "decoding-theory",
+      "bytes": 22850,
+      "original_labels": [
+        "sec:shells",
+        "thm:denominator-energy",
+        "eq:component-denominator",
+        "eq:odd-shell-constant",
+        "thm:denominator-shell",
+        "sec:jacobi",
+        "thm:jacobi-half",
+        "prop:half-windows"
+      ],
+      "proof_environments": 4,
+      "sections": 2,
+      "sha256": "37c8e6699b74e141ad27eaffb9a8b645eb3e66b06d124bd052cc02cf8c68fff3",
+      "source": "notes/manuscript/src/dyadic-decoding/shells.tex",
+      "used_by": [
+        "decoding-theory"
+      ]
+    },
+    {
+      "bibliography_keys": [],
+      "body_owner": "decoding-theory",
+      "bytes": 9314,
+      "original_labels": [
+        "sec:slope-graphs",
+        "prop:two-slope-graph",
+        "cor:orthogonal-slope-graph",
+        "prop:sparse-slope-graphs"
+      ],
+      "proof_environments": 3,
+      "sections": 0,
+      "sha256": "e7d27aca2662757eadc193d7aa3dd9795e18403346782a43ae0f008fb33f5d29",
+      "source": "notes/manuscript/src/dyadic-decoding/slope-graphs.tex",
+      "used_by": [
+        "decoding-theory"
+      ]
+    },
+    {
+      "bibliography_keys": [],
+      "body_owner": "decoding-theory",
+      "bytes": 9644,
+      "original_labels": [
+        "sec:three-shifts",
+        "prop:two-shift-cvp",
+        "thm:three-shift-cvp"
+      ],
+      "proof_environments": 2,
+      "sections": 1,
+      "sha256": "70c0eb7430e7ebed87d3fe4e2253b0d4c6fbf322dc8a4862b1a8604ac786a646",
+      "source": "notes/manuscript/src/dyadic-decoding/three-shifts.tex",
+      "used_by": [
+        "decoding-theory",
+        "small-carries"
+      ]
+    },
+    {
+      "bibliography_keys": [],
+      "body_owner": "decoding-theory",
+      "bytes": 1761,
+      "original_labels": [
+        "sec:trinomial-placements"
+      ],
+      "proof_environments": 0,
+      "sections": 0,
+      "sha256": "830e0a9bc6894aa7e7df3552aa370d42ff2435e8ef9ff7a09a32e9a88aea2a55",
+      "source": "notes/manuscript/src/dyadic-decoding/trinomial-placements.tex",
+      "used_by": [
+        "decoding-theory",
+        "small-carries"
+      ]
+    },
+    {
+      "bibliography_keys": [],
+      "body_owner": "decoding-theory",
+      "bytes": 3081,
+      "original_labels": [
+        "sec:trinomial-resonance",
+        "prop:trinomial-resonance"
+      ],
+      "proof_environments": 1,
+      "sections": 0,
+      "sha256": "222a68bcd0574846a793c4c671cd1449f78cc480b549c5b031f311ca83592eac",
+      "source": "notes/manuscript/src/dyadic-decoding/trinomial-resonance.tex",
+      "used_by": [
+        "decoding-theory"
+      ]
+    },
+    {
+      "bibliography_keys": [],
+      "body_owner": "decoding-theory",
+      "bytes": 9163,
+      "original_labels": [
+        "sec:trinomial-svp",
+        "thm:trinomial-svp"
+      ],
+      "proof_environments": 1,
+      "sections": 1,
+      "sha256": "70e870adc2c6b4c5d09fc7fde63d77aae88d917eff38bc174a07ca4bfb6bf99c",
+      "source": "notes/manuscript/src/dyadic-decoding/trinomial-svp.tex",
+      "used_by": [
+        "decoding-theory",
+        "small-carries"
+      ]
+    },
+    {
+      "bibliography_keys": [],
+      "body_owner": "decoding-theory",
+      "bytes": 1300,
+      "original_labels": [],
+      "proof_environments": 0,
+      "sections": 0,
+      "sha256": "92799084287ea107d55bdc9d26fd10593696a128344eec6a65974c740c2bbdbb",
+      "source": "notes/manuscript/src/dyadic-decoding/uniform-binary.tex",
+      "used_by": [
+        "decoding-theory",
+        "small-carries"
+      ]
+    },
+    {
+      "bibliography_keys": [],
+      "body_owner": "decoding-theory",
+      "bytes": 11369,
+      "original_labels": [
+        "sec:uniform-graph",
+        "prop:uniform-mixed",
+        "thm:uniform-rational-graph"
+      ],
+      "proof_environments": 2,
+      "sections": 1,
+      "sha256": "4687a690255954abf17eb85dc1fed66290d06a8cfd45ded745949249cf3c8bd6",
+      "source": "notes/manuscript/src/dyadic-decoding/uniform-graph.tex",
+      "used_by": [
+        "decoding-theory",
+        "small-carries"
+      ]
+    },
+    {
+      "bibliography_keys": [],
+      "body_owner": "decoding-theory",
+      "bytes": 3117,
+      "original_labels": [
+        "sec:uniform-module-checks",
+        "cor:uniform-module-checks"
+      ],
+      "proof_environments": 1,
+      "sections": 0,
+      "sha256": "50e91d9218787f8ecec17bb8edd1ae31c82d5f89abb3a153408317b0f3ce7de3",
+      "source": "notes/manuscript/src/dyadic-decoding/uniform-module-checks.tex",
+      "used_by": [
+        "decoding-theory"
+      ]
+    },
+    {
+      "bibliography_keys": [
+        "bicheng",
+        "gz",
+        "moustrou",
+        "rsd",
+        "lprkit",
+        "pmsntru",
+        "ces",
+        "bakerwustholz",
+        "ordroth"
+      ],
+      "body_owner": null,
+      "bytes": 1905,
+      "original_labels": [],
+      "proof_environments": 0,
+      "sections": 0,
+      "sha256": "88f6c76715b1ed773f0c873bbbbcc80e53959f8a0e15a75b5b78a8e769743b64",
+      "source": "notes/manuscript/src/dyadic-decoding/uniform-references.tex",
+      "used_by": [
+        "decoding-theory",
+        "small-carries"
+      ]
+    },
+    {
+      "bibliography_keys": [],
+      "body_owner": "decoding-theory",
+      "bytes": 3510,
+      "original_labels": [
+        "sec:unimodular-cap",
+        "cor:unimodular-cap"
+      ],
+      "proof_environments": 1,
+      "sections": 0,
+      "sha256": "9aa4e5bb01100af6f00d4f49e1fb59c3eb7741fe75e713560d8aa095fb593b2d",
+      "source": "notes/manuscript/src/dyadic-decoding/unimodular-cap.tex",
+      "used_by": [
+        "decoding-theory"
+      ]
+    },
+    {
+      "bibliography_keys": [],
+      "body_owner": "decoding-theory",
+      "bytes": 7361,
+      "original_labels": [
+        "sec:general-unimodular-lift",
+        "thm:general-unimodular-lift"
+      ],
+      "proof_environments": 1,
+      "sections": 0,
+      "sha256": "7735e770567c42acba4e41280d076478342014616b73842b6b018483caef37af",
+      "source": "notes/manuscript/src/dyadic-decoding/unimodular-general.tex",
+      "used_by": [
+        "decoding-theory"
+      ]
+    },
+    {
+      "bibliography_keys": [],
+      "body_owner": "decoding-theory",
+      "bytes": 6590,
+      "original_labels": [
+        "sec:unimodular-lift",
+        "thm:prime-unimodular-lift"
+      ],
+      "proof_environments": 1,
+      "sections": 1,
+      "sha256": "abd7da208486a24d7273d34481cc6dbac9690e32a1eaf7f36172c3ef072002dc",
+      "source": "notes/manuscript/src/dyadic-decoding/unimodular-lift.tex",
+      "used_by": [
+        "decoding-theory"
+      ]
+    },
+    {
+      "bibliography_keys": [],
+      "body_owner": "decoding-theory",
+      "bytes": 6157,
+      "original_labels": [
+        "sec:voronoi-width",
+        "thm:voronoi-width"
+      ],
+      "proof_environments": 1,
+      "sections": 1,
+      "sha256": "e3349839e23652ea8f053afd26005c9d853e4177584ad625968487e8f12f02a8",
+      "source": "notes/manuscript/src/dyadic-decoding/voronoi-width.tex",
+      "used_by": [
+        "decoding-theory"
+      ]
+    },
+    {
+      "bibliography_keys": [],
+      "body_owner": "decoding-theory",
+      "bytes": 4755,
+      "original_labels": [
+        "sec:width-one-reduction",
+        "thm:width-one-reduction"
+      ],
+      "proof_environments": 1,
+      "sections": 1,
+      "sha256": "49e03e82766d6a16f5084bd5d574c330f37f322c3b56638fd0633441165b5f44",
+      "source": "notes/manuscript/src/dyadic-decoding/width-one-reduction.tex",
+      "used_by": [
+        "decoding-theory"
+      ]
+    },
+    {
+      "bibliography_keys": [
+        "lll"
+      ],
+      "body_owner": "small-carries",
+      "bytes": 11678,
+      "original_labels": [],
+      "proof_environments": 0,
+      "sections": 2,
+      "sha256": "737d829d397186f84d5a11f0de3b8bc99b55e6edd393f0daeed82be306fd3e94",
+      "source": "notes/manuscript/src/exact-decoding.tex",
+      "used_by": [
+        "small-carries"
+      ]
+    },
+    {
+      "bibliography_keys": [
+        "galactic",
+        "bhj",
+        "dugas",
+        "eichler",
+        "indecomp",
+        "ls",
+        "mv",
+        "bases",
+        "sendrier",
+        "linnik",
+        "zhu",
+        "bardet",
+        "code-babai",
+        "code-amplification",
+        "code-haviv-regev"
+      ],
+      "body_owner": "code-lattices",
+      "bytes": 41697,
+      "original_labels": [
+        "thm:code-isometry",
+        "thm:main",
+        "lem:sparse",
+        "sec:hull",
+        "thm:hull-search",
+        "lem:hull-enumeration",
+        "thm:random-hull",
+        "sec:code-isometry",
+        "lem:signed-code-pivots",
+        "cor:classical-isom",
+        "cor:omit-code-prime",
+        "sec:guarded-fibers",
+        "thm:guarded-fibers"
+      ],
+      "proof_environments": 9,
+      "sections": 6,
+      "sha256": "8c51b2a406eef6a771fe5d8306f69f20b0f05f585aa2dc8cdd3ff750b1447968",
+      "source": "notes/manuscript/src/hidden-code-lattices/shortest-vectors-without-the-coordinates.tex",
+      "used_by": [
+        "code-lattices"
+      ]
+    },
+    {
+      "bibliography_keys": [],
+      "body_owner": "cyclotomic-filters",
+      "bytes": 16903,
+      "original_labels": [
+        "an-integer-congruence-from-an-ideal",
+        "reconstructing-and-distinguishing-the-filters",
+        "from-the-recovered-factors-to-all-minimizers",
+        "scope-prior-work-and-checks"
+      ],
+      "proof_environments": 0,
+      "sections": 4,
+      "sha256": "7253c4f1e5a1151f127f252460bee5783c7811dd6498870de4626aa6db17706b",
+      "source": "notes/manuscript/src/hidden-trinomial-tower/reading-cyclotomic-filters.tex",
+      "used_by": [
+        "cyclotomic-filters"
+      ]
+    },
+    {
+      "bibliography_keys": [],
+      "body_owner": "cyclotomic-balls",
+      "bytes": 9385,
+      "original_labels": [
+        "sec:algorithm",
+        "prop:effective",
+        "eq:fail"
+      ],
+      "proof_environments": 1,
+      "sections": 1,
+      "sha256": "30b13c9dc4fefc30da0d0174ebdabbd9a7dbdc73f83db030810f82e34171eb50",
+      "source": "notes/manuscript/src/hybrid-trace-line/algorithm.tex",
+      "used_by": [
+        "cyclotomic-balls"
+      ]
+    },
+    {
+      "bibliography_keys": [],
+      "body_owner": "cyclotomic-balls",
+      "bytes": 7453,
+      "original_labels": [
+        "sec:measure",
+        "thm:law",
+        "eq:cauchy",
+        "eq:variational",
+        "eq:guard",
+        "eq:stable"
+      ],
+      "proof_environments": 0,
+      "sections": 1,
+      "sha256": "12462b6119075cd139899e1488fd47797468190eb0a3089927147c85bb206d99",
+      "source": "notes/manuscript/src/hybrid-trace-line/equilibrium.tex",
+      "used_by": [
+        "cyclotomic-balls"
+      ]
+    },
+    {
+      "bibliography_keys": [],
+      "body_owner": "cyclotomic-balls",
+      "bytes": 7055,
+      "original_labels": [
+        "sec:lines",
+        "eq:ratioideal",
+        "prop:line",
+        "eq:linebridge",
+        "eq:affine",
+        "eq:lineeval",
+        "eq:gini",
+        "cor:complete"
+      ],
+      "proof_environments": 2,
+      "sections": 1,
+      "sha256": "803a48747e836b656d151bbd001b06f7b3799eb01566e1cfc6002d1e689786dd",
+      "source": "notes/manuscript/src/hybrid-trace-line/lines.tex",
+      "used_by": [
+        "cyclotomic-balls"
+      ]
+    },
+    {
+      "bibliography_keys": [
+        "galactic",
+        "cmoss",
+        "landau",
+        "arb",
+        "trace",
+        "shift"
+      ],
+      "body_owner": "cyclotomic-balls",
+      "bytes": 11515,
+      "original_labels": [
+        "thm:main",
+        "eq:moments",
+        "lem:eval",
+        "sec:laguerre"
+      ],
+      "proof_environments": 1,
+      "sections": 2,
+      "sha256": "3628f5a35bd6dffba38a5bb2938cf12581d7df967886b9cfcee6106fceb31df4",
+      "source": "notes/manuscript/src/hybrid-trace-line/paper.tex",
+      "used_by": [
+        "cyclotomic-balls"
+      ]
+    },
+    {
+      "bibliography_keys": [],
+      "body_owner": "cyclotomic-balls",
+      "bytes": 4953,
+      "original_labels": [
+        "sec:scalar",
+        "eq:scalartest",
+        "lem:scalaralgorithm",
+        "prop:negative",
+        "eq:smooth"
+      ],
+      "proof_environments": 2,
+      "sections": 1,
+      "sha256": "3c96d163b5b4e15e187d9f42c2d413e8b61369c7fab8bda81bbbeb394be24028",
+      "source": "notes/manuscript/src/hybrid-trace-line/scalar.tex",
+      "used_by": [
+        "cyclotomic-balls"
+      ]
+    },
+    {
+      "bibliography_keys": [],
+      "body_owner": "decoding-theory",
+      "bytes": 2896,
+      "original_labels": [],
+      "proof_environments": 0,
+      "sections": 1,
+      "sha256": "ec30eb5e087ac5fc038b4f6972a2a35c137d762939e552addb08d43ce0b90cd5",
+      "source": "notes/manuscript/src/power-gadget/checks.tex",
+      "used_by": [
+        "decoding-theory",
+        "small-carries"
+      ]
+    },
+    {
+      "bibliography_keys": [
+        "karp",
+        "cvpp",
+        "matsui",
+        "valiant",
+        "triangular"
+      ],
+      "body_owner": null,
+      "bytes": 1017,
+      "original_labels": [],
+      "proof_environments": 0,
+      "sections": 0,
+      "sha256": "9a9f363ba9c1474f99fe4731f95947b8b879a4f944454e2bb45de37b4eb4b557",
+      "source": "notes/manuscript/src/power-gadget/coupling-references.tex",
+      "used_by": [
+        "decoding-theory",
+        "small-carries"
+      ]
+    },
+    {
+      "bibliography_keys": [
+        "gmp",
+        "kit",
+        "mic",
+        "mp"
+      ],
+      "body_owner": null,
+      "bytes": 790,
+      "original_labels": [],
+      "proof_environments": 0,
+      "sections": 0,
+      "sha256": "e1feefb0df8db6583a0ad5362a267d79f8b84419acc360fee21657dd3cfa97cb",
+      "source": "notes/manuscript/src/power-gadget/gadget-references.tex",
+      "used_by": [
+        "decoding-theory",
+        "small-carries"
+      ]
+    },
+    {
+      "bibliography_keys": [],
+      "body_owner": "decoding-theory",
+      "bytes": 6058,
+      "original_labels": [
+        "thm:scalar",
+        "lem:box",
+        "eq:cover"
+      ],
+      "proof_environments": 1,
+      "sections": 1,
+      "sha256": "fdf658007477e03c9b8e835d001b525416d714208873b75fde3d00c04823a087",
+      "source": "notes/manuscript/src/power-gadget/scalar.tex",
+      "used_by": [
+        "decoding-theory",
+        "small-carries"
+      ]
+    },
+    {
+      "bibliography_keys": [],
+      "body_owner": "decoding-theory",
+      "bytes": 4232,
+      "original_labels": [
+        "sec:sparse-multiplier"
+      ],
+      "proof_environments": 1,
+      "sections": 0,
+      "sha256": "39527282b5accbca89ad1e59e64b9ac2c63f3bec6da01f1999c3977b7bbb3176",
+      "source": "notes/manuscript/src/power-gadget/sparse-multiplier.tex",
+      "used_by": [
+        "decoding-theory",
+        "small-carries"
+      ]
+    },
+    {
+      "bibliography_keys": [],
+      "body_owner": "decoding-theory",
+      "bytes": 5598,
+      "original_labels": [
+        "thm:tensor"
+      ],
+      "proof_environments": 1,
+      "sections": 1,
+      "sha256": "3a515b49b1556663f192a45b523e17577323c0acacdfdde23741ce13f7353cdd",
+      "source": "notes/manuscript/src/power-gadget/tensor.tex",
+      "used_by": [
+        "decoding-theory",
+        "small-carries"
+      ]
+    },
+    {
+      "bibliography_keys": [],
+      "body_owner": "decoding-theory",
+      "bytes": 8248,
+      "original_labels": [
+        "sec:two-strings",
+        "thm:two-strings",
+        "thm:digit-pair-hardness"
+      ],
+      "proof_environments": 1,
+      "sections": 1,
+      "sha256": "3d143396a8969b2be2a134d3896dc983cc02125d1e0fe70ac61685a435c449c7",
+      "source": "notes/manuscript/src/power-gadget/two-strings.tex",
+      "used_by": [
+        "decoding-theory",
+        "small-carries"
+      ]
+    },
+    {
+      "bibliography_keys": [],
+      "body_owner": "random-principal-ideals",
+      "bytes": 7998,
+      "original_labels": [
+        "sec:acquisition",
+        "lem:acq-evaluation",
+        "prop:acq-ratio",
+        "eq:acq-ratio-bound",
+        "prop:acq-sum"
+      ],
+      "proof_environments": 3,
+      "sections": 1,
+      "sha256": "363fe3f74797829a8724c65ebc2b2309734c7f4305c5c08aba02c2be4106d3a6",
+      "source": "notes/manuscript/src/random-principal-ideals/acquisition.tex",
+      "used_by": [
+        "random-principal-ideals"
+      ]
+    },
+    {
+      "bibliography_keys": [],
+      "body_owner": "random-principal-ideals",
+      "bytes": 4615,
+      "original_labels": [
+        "sec:sparse-ternary",
+        "thm:sparse-ternary"
+      ],
+      "proof_environments": 1,
+      "sections": 1,
+      "sha256": "5a48bc0c745b857ec0abd6d8064b4a96a8a76665bbd52fc8e3a8a8479e190704",
+      "source": "notes/manuscript/src/random-principal-ideals/extensions.tex",
+      "used_by": [
+        "random-principal-ideals"
+      ]
+    },
+    {
+      "bibliography_keys": [
+        "galactic",
+        "subfield",
+        "cdpr",
+        "fp",
+        "lensil"
+      ],
+      "body_owner": "random-principal-ideals",
+      "bytes": 10725,
+      "original_labels": [
+        "thm:main"
+      ],
+      "proof_environments": 1,
+      "sections": 3,
+      "sha256": "5b4890e74ca1375339ad9e3970062fdc72612f0f9cfb945873493361f8d68ff6",
+      "source": "notes/manuscript/src/random-principal-ideals/paper.tex",
+      "used_by": [
+        "random-principal-ideals"
+      ]
+    },
+    {
+      "bibliography_keys": [],
+      "body_owner": "random-principal-ideals",
+      "bytes": 7823,
+      "original_labels": [
+        "sec:random-principal-probability",
+        "eq:filter-spectrum",
+        "eq:filter-disk"
+      ],
+      "proof_environments": 0,
+      "sections": 1,
+      "sha256": "8c9b2857fc291e5043802b3aa6968703dba4f0d2ecba1475f9f0d11b5c317472",
+      "source": "notes/manuscript/src/random-principal-ideals/probability.tex",
+      "used_by": [
+        "random-principal-ideals"
+      ]
+    }
+  ]
+}

@@ -2,22 +2,17 @@
 
 **Alexander Kolpakov — Advent 2026**
 
-Start with the working reference; use the shorter papers for the subjects below. Each folder contains exactly `README.md`, `main.tex` and `main.pdf`. Every `main.tex` is standalone.
+Read the reference for the complete collection; choose a focused paper for a particular topic. There are six current editions, each with one standalone TeX file and one PDF.
 
-| Manuscript | PDF | TeX | Content |
+| Manuscript | PDF | TeX | Scope |
 | --- | --- | --- | --- |
-| [Integral metrics, tensor tags, and exact lattice readout](reference/README.md) | [PDF](reference/main.pdf) | [TeX](reference/main.tex) | The 47-chapter working reference: integral metrics, exact readout, bounded-radius algorithms and approximation. |
-| [Small Carries, Large Moduli](small-carries/README.md) | [PDF](small-carries/main.pdf) | [TeX](small-carries/main.tex) | Structured gadget and ideal decoding, with complete proofs and hardness boundaries. |
-| [Reference Theory for Exact Lattice Decoding](decoding-theory/README.md) | [PDF](decoding-theory/main.pdf) | [TeX](decoding-theory/main.tex) | Extended subfield, ideal, module and code theory underlying the structured decoders. |
-| [Power Gadgets](power-gadgets/README.md) | [PDF](power-gadgets/main.pdf) | [TeX](power-gadgets/main.tex) | Short announcement of arbitrary-modulus gadgets and tensor extensions. |
-| [Dyadic Cyclotomic Ideals](dyadic-ideals/README.md) | [PDF](dyadic-ideals/main.pdf) | [TeX](dyadic-ideals/main.tex) | Short announcement of exact ideal decoding under measured width conditions. |
-| [Code Lattices Without Coordinates](code-lattices/README.md) | [PDF](code-lattices/main.pdf) | [TeX](code-lattices/main.tex) | Recovery of hidden code-lattice structure from Gram data under the stated hypotheses. |
-| [What Can You Read from a Quantum Computation?](quantum-readout/README.md) | [PDF](quantum-readout/main.pdf) | [TeX](quantum-readout/main.tex) | A standalone introduction to quantum computation and readout. |
-| [Inside a Random Principal Ideal](random-principal-ideals/README.md) | [PDF](random-principal-ideals/main.pdf) | [TeX](random-principal-ideals/main.tex) | Distribution-specific recovery of complete shortest shells in principal ideals. |
-| [Values and Lines in Short Cyclotomic Lattice Balls](cyclotomic-balls/README.md) | [PDF](cyclotomic-balls/main.pdf) | [TeX](cyclotomic-balls/main.tex) | Bounded unary balls, Hermitian values and half-field line readout. |
-| [Reading a Cyclotomic Filter from Its Ideal](cyclotomic-filters/README.md) | [PDF](cyclotomic-filters/main.pdf) | [TeX](cyclotomic-filters/main.tex) | Reconstruction of a promised cyclotomic tower and its decoding bounds. |
+| **Integral metrics, tensor tags, and exact lattice readout** | [PDF](reference/main.pdf) | [TeX](reference/main.tex) | Working theory and collected proofs, including exact decoding and the specialist results below. |
+| **Small Carries, Large Moduli** | [PDF](small-carries/main.pdf) | [TeX](small-carries/main.tex) | Gadget and ideal decoders, their algorithms and hardness boundaries. |
+| **Code Lattices Without Coordinates** | [PDF](code-lattices/main.pdf) | [TeX](code-lattices/main.tex) | Recovery from Gram data under the stated hypotheses. |
+| **Inside a Random Principal Ideal** | [PDF](random-principal-ideals/main.pdf) | [TeX](random-principal-ideals/main.tex) | Distribution-specific recovery of complete shortest shells. |
+| **Reading a Cyclotomic Filter from Its Ideal** | [PDF](cyclotomic-filters/main.pdf) | [TeX](cyclotomic-filters/main.tex) | Reconstruction of a promised tower and its decoding bounds. |
+| **What Can You Read from a Quantum Computation?** | [PDF](quantum-readout/main.pdf) | [TeX](quantum-readout/main.tex) | A standalone introduction to quantum computation and readout. |
 
+The former decoding reference and cyclotomic-ball paper are incorporated into the reference. The two gadget/ideal announcements are incorporated into the decoding material. [Historical editions](../references/manuscript-editions/README.md) remain available.
 
-The two announcements point to *Small Carries* and *Reference Theory* for full proofs. The specialist papers retain their own hypotheses and external references. The [six-title editorial plan](../notes/manuscript/CONSOLIDATION_PLAN.md) describes the later proof-level merger; all ten current editions are retained here.
-
-[Editable sources and build instructions](../notes/manuscript/README.md) · [Historical editions and packages](../references/manuscript-editions/README.md) · [Current results](../notes/advent-2026-working/RESULTS_AND_REMAINING_GAP.md)
+[Current results and open problem](../notes/advent-2026-working/RESULTS_AND_REMAINING_GAP.md) · [Editing and builds](../notes/manuscript/README.md) · [Consolidation record](../notes/manuscript/CONSOLIDATION_PLAN.md)

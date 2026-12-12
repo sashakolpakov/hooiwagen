@@ -2,19 +2,19 @@
 
 **Alexander Kolpakov — Advent 2026**
 
-The [publication catalogue](../../manuscripts/README.md) contains only reader-facing downloads. Each title has a README, one standalone TeX file and one PDF.
+The [six current editions](../../manuscripts/README.md) each provide a standalone TeX file and PDF. The reference collects the theory; focused articles reuse the same authoritative proof fragments and cite the corresponding reference chapters.
 
-- [TeX editorial sources](src/): one authoritative copy of each shared fragment. The gadget and ideal papers share these files; their publication TeX is generated.
-- [Working reference chapters](../advent-2026-working/README.md): authoritative Markdown for the 47-chapter volume.
-- [Detailed guides](guides/): APIs, reproduction instructions and editorial context formerly mixed with publications.
-- [Historical editions and source packages](../../references/manuscript-editions/README.md): preserved PDFs, ZIPs, duplicate release packages and old build receipts.
-- [Publication path map](PUBLICATION_LAYOUT.json): every file from the previous manuscript tree, its preserved destination and original SHA-256.
-- [Six-title editorial consolidation plan](CONSOLIDATION_PLAN.md): the separate proof-merging plan. The folder cleanup preserves all ten existing titles.
+- [Working chapters](../advent-2026-working/README.md) and [TeX sources](src/) own the text. Publication files are generated; preserved source fragments retain their bytes.
+- [Consolidation map](CONSOLIDATION_MAP.json) records imported sources, destinations and labels. The [consolidation record](CONSOLIDATION_PLAN.md) explains the retired titles.
+- [Implementation guides](guides/) describe the code. [Historical editions](../../references/manuscript-editions/README.md) retain old PDFs and packages.
+- [Current build record](build/current.json) contains source and output hashes. The original [publication path map](PUBLICATION_LAYOUT.json) remains unchanged.
 
 ```sh
 python3 code/build_manuscripts.py --check
-python3 code/build_manuscripts.py --title small-carries --build
+python3 code/build_manuscripts.py --title reference --build
 python3 code/check_repository.py
 ```
 
-Builds require Python with `pypdf` and `fonttools`, Pandoc, and a TeX installation providing `latexmk`, pdfLaTeX and XeLaTeX. They use temporary directories, typeset documents and check references; they do not run mathematical experiments. Current build hashes are recorded in `build/current.json`. Add `--verify-baseline` to require agreement with the preserved pre-cleanup PDFs: exact page text, or the identical complete symbol sequence after removing only verified page-number footers and whitespace when pagination changes.
+Builds require Python with `pypdf` and `fonttools`, Pandoc, and a TeX installation providing `latexmk`, pdfLaTeX and XeLaTeX. Every publication compiles in an isolated directory. These commands typeset documents and check their references; they do not run mathematical experiments.
+
+`--verify-baseline` compares visible text with the pre-consolidation editions. The merged reference and articles with new reference links intentionally differ; source preservation is checked separately by the crosswalk and archive hashes.

@@ -30,6 +30,7 @@
 \newcommand{\paperbyline}{Alexander Kolpakov — Advent 2026}
 \author{\paperbyline}
 \date{}
+% Six-title focused-article destinations.
 \begin{document}
 \maketitle
 \begin{abstract}\noindent
@@ -448,6 +449,9 @@ The distinction from unstructured search lies in a specific identity. Alternativ
 
 \sectiongap
 \section{How do we know the table covers a shortest vector?}
+For structured lattice algorithms with proved coverage and explicit
+costs, see the reference volume's \href{https://github.com/sashakolpakov/hooiwagen/blob/main/manuscripts/reference/main.pdf#nameddest=ref:decoding-theory}{chapter on exact lattice decoding}. The elementary examples here are self-contained.
+
 Let $a_1,\ldots,a_d$ be a lattice basis and let $G_{ij}=\langle a_i,a_j\rangle$ be its positive-definite integral \emph{Gram matrix}. The integer tuple $z\in\mathbb Z^d$ specifies the physical vector $v(z)=\sum_i z_i a_i$, with squared length $q(z)=\|v(z)\|^2=z^{\mathsf T}Gz$. A search index will encode $z$; it is another layer of labelling, not the physical vector itself. The smallest diagonal entry $B=\min_iG_{ii}$ is an upper bound on the nonzero minimum because each basis vector is available. With $\langle u,z\rangle_G=u^{\mathsf T}Gz$, Cauchy--Schwarz gives
 \[
    |z_j|=|\langle G^{-1}e_j,z\rangle_G|

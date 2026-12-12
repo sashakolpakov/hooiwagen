@@ -2,9 +2,9 @@
 
 **Alexander Kolpakov — Advent 2026**
 
-The research announcement states the deterministic, factorization-free bounds for exact Euclidean SVP and CVP on dyadic cyclotomic ideals. It gives an infinite polynomial-time family with trivial Galois stabilizer, explains which prime-ideal distributions the bounds cover, and illustrates exact decoding with a fractional example. The input is a rational ideal basis in power-basis coordinates and, for CVP, a rational target. [Ideal announcement](../../../manuscripts/dyadic-ideals/main.pdf) · [Announcement source](../../../manuscripts/dyadic-ideals/main.tex)
+The former research announcement states the deterministic, factorization-free bounds for exact Euclidean SVP and CVP on dyadic cyclotomic ideals. It gives an infinite polynomial-time family with trivial Galois stabilizer, explains which prime-ideal distributions the bounds cover, and illustrates exact decoding with a fractional example. The input is a rational ideal basis in power-basis coordinates and, for CVP, a rational target. [Current paper](../../../manuscripts/small-carries/main.pdf) · [Standalone source](../../../manuscripts/small-carries/main.tex)
 
-The main paper gives the complete ideal-basis algorithm and its proofs in *The algorithm from an ideal basis* and *An arithmetic bound for the measured width*. The infinite family and both sampling results are proved in *Where the gain occurs*. The reference volume develops the underlying prime descent, the ramified recursion, and the extensions to invariant metrics and higher-rank modules. [Main paper](../../../manuscripts/small-carries/main.pdf) · [Main source](../../../manuscripts/small-carries/main.tex) · [Reference volume](../../../manuscripts/decoding-theory/main.pdf) · [Reference source](../../../manuscripts/decoding-theory/main.tex)
+The main paper gives the complete ideal-basis algorithm and its proofs in *The algorithm from an ideal basis* and *An arithmetic bound for the measured width*. The infinite family and both sampling results are proved in *Where the gain occurs*. The reference volume develops the underlying prime descent, the ramified recursion, and the extensions to invariant metrics and higher-rank modules. [Main paper](../../../manuscripts/small-carries/main.pdf) · [Main source](../../../manuscripts/small-carries/main.tex) · [Reference volume](../../../manuscripts/reference/main.pdf) · [Reference source](../../../manuscripts/reference/main.tex)
 
 For a block degree $d$ dividing $n$, remove the residual ramified exponent $r=v_\pi(I)\bmod(n/d)$, where $\pi=1-\zeta$. The largest cut index $W_d$ of the resulting ideal in the bit-reversed block order gives a running time of $2^{O(d)}W_d^3\operatorname{poly}(\beta)$, with $\beta$ the binary input length. The arithmetic bound charges only differences from the median odd-prime valuation above each subfield prime. In particular, an arbitrary ideal extended from degree $O(\log^2 n)$, any signed power of $\pi$, and $O(\log n)$ signed prime factors above polynomial-size rational primes can be decoded in $\exp(O(\log^2 n))\operatorname{poly}(\beta)$ time. [Block-profile proof](../src/dyadic-decoding/block-profile.tex)
 
@@ -57,7 +57,7 @@ assert binary_shortest((1, 1, 1, 1)) == ((1, 0, 1, 0), (0, 0, 0, 0))
 
 ## Companion results and experiments
 
-The reference volume includes the proofs for arbitrary-modulus power gadgets, tensor factors and the measured block-width algorithm. It also develops hidden subfield metrics, congruences in modules of higher rank, self-dual negacyclic codes, and NTRU-form graphs. It gives a denominator bound for shortest vectors after removing checks and proves a lower bound on the cut width for a single split check. Its fixed-rank algorithm uses a bounded-error quantum isometry search and has a separate cost depending on the submodule index. The numerical programs below run classically. [Companion paper](../../../manuscripts/decoding-theory/main.pdf) · [TeX source](../../../manuscripts/decoding-theory/main.tex)
+The reference volume includes the proofs for arbitrary-modulus power gadgets, tensor factors and the measured block-width algorithm. It also develops hidden subfield metrics, congruences in modules of higher rank, self-dual negacyclic codes, and NTRU-form graphs. It gives a denominator bound for shortest vectors after removing checks and proves a lower bound on the cut width for a single split check. Its fixed-rank algorithm uses a bounded-error quantum isometry search and has a separate cost depending on the submodule index. The numerical programs below run classically. [Collected reference](../../../manuscripts/reference/main.pdf) · [TeX source](../../../manuscripts/reference/main.tex)
 
 Run the Python files from the archive root with `python3`. Use `gp -q -f` for the GP file. The combined reproducer, the semilinear decoder checks, and the self-dual classification call PARI/GP from the executable search path. The Cartesian-width check also uses SymPy.
 
@@ -89,6 +89,6 @@ The optional quantum cap comparison uses a separate [shifted trace bound](../../
 From the repository root, use TeX Live and latexmk. Historical source archives retain their own internal paths and build instructions.
 
 ```sh
-python3 code/build_manuscripts.py --title dyadic-ideals --build
-python3 code/build_manuscripts.py --title decoding-theory --build
+python3 code/build_manuscripts.py --title small-carries --build
+python3 code/build_manuscripts.py --title reference --build
 ```

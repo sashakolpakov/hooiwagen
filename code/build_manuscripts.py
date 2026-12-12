@@ -22,6 +22,9 @@ import sys
 import tempfile
 from urllib.parse import quote, unquote, urlsplit
 
+sys.path.insert(0, str(Path(__file__).resolve().parent / "build"))
+from consolidate_articles import focused_article
+
 ROOT = Path(__file__).resolve().parents[1]
 CONFIG = ROOT / "code/build/manuscripts.json"
 INPUT = re.compile(r"\\input\s*\{([^}]+)\}")
@@ -75,6 +78,19 @@ def link_map(config):
         old_driver = title.get("old_driver", title.get("source"))
         result["manuscripts/" + old_driver] = f"manuscripts/{title['id']}/main.tex"
         result["manuscripts/" + title["baseline_pdf"]] = f"manuscripts/{title['id']}/main.pdf"
+    for title in config.get("retired_titles", []):
+        target = title["destination"]
+        result["manuscripts/" + title["source"]] = f"manuscripts/{target}/main.tex"
+        result["manuscripts/" + title["baseline_pdf"]] = f"manuscripts/{target}/main.pdf"
+        for suffix in ("main.tex", "main.pdf", "README.md"):
+            result[f"manuscripts/{title['id']}/{suffix}"] = f"manuscripts/{target}/{suffix}"
+        result[f"manuscripts/{title['id']}"] = f"manuscripts/{target}"
+    for old, target in list(result.items()):
+        seen = {old}
+        while target in result and target not in seen:
+            seen.add(target)
+            target = result[target]
+        result[old] = target
     return result
 
 
@@ -85,7 +101,19 @@ def portable_links(text, original_path, config, changed):
     def replace(match):
         raw = match[1]
         parsed = urlsplit(raw.replace(r"\_", "_").replace(r"\%", "%"))
-        if parsed.scheme or not parsed.path or raw.startswith("#"):
+        if parsed.scheme:
+            base = config["repository_url"]
+            if raw.startswith(base):
+                suffix = urlsplit(raw[len(base):])
+                target = mapping.get(unquote(suffix.path))
+                if target:
+                    url = base + quote(target, safe="/")
+                    if suffix.fragment:
+                        url += "#" + suffix.fragment
+                    changed.append({"source": original_path.as_posix(), "old": raw, "new": url})
+                    return r"\href{" + url.replace("%", r"\%") + "}"
+            return match[0]
+        if not parsed.path or raw.startswith("#"):
             return match[0]
         if raw.startswith("/") or "\\" in parsed.path:
             raise ValueError(f"Unresolved local TeX URL in {original_path}: {raw}")
@@ -110,7 +138,7 @@ def portable_links(text, original_path, config, changed):
     return HREF.sub(replace, text)
 
 
-def flatten(source, config, sources, changed, parents=()):
+def flatten(source, config, sources, changed, parents=(), *, expand=True):
     editorial = repo_path(config["editorial_root"])
     source = source.resolve()
     if not source.is_relative_to(editorial):
@@ -121,6 +149,8 @@ def flatten(source, config, sources, changed, parents=()):
     sources[source.relative_to(ROOT).as_posix()] = digest(data)
     original = Path("manuscripts") / source.relative_to(editorial)
     text = portable_links(data.decode(), original, config, changed)
+    if not expand:
+        return text.replace(INPUT_PATH, "")
 
     def expand(match):
         name = match[1]
@@ -177,6 +207,16 @@ def prepare(title, config, work):
     else:
         source = repo_path(config["editorial_root"]) / title["source"]
         text = flatten(source, config, sources, changed)
+    if title["id"] == "reference":
+        from consolidate_reference import consolidate
+        text = consolidate(text, config, flatten, sources, changed)
+    else:
+        text = focused_article(text, title["id"], config)
+    for name in ("code/build/consolidate_reference.py", "code/build/consolidate_articles.py",
+                 "notes/manuscript/CONSOLIDATION_MAP.json"):
+        path = repo_path(name)
+        if path.exists():
+            sources[name] = digest(path.read_bytes())
     if EXTERNAL_INPUT.search(text):
         raise ValueError(f"{title['id']}: flattened TeX still requires a local input")
     if BYLINE not in text or DATE not in text:
@@ -343,9 +383,11 @@ def main():
         metadata_path = Path(config["metadata"])
         existing = repo_path(metadata_path)
         previous = json.loads(existing.read_text()) if existing.exists() else {}
-        entries = previous.get("titles", {})
+        entries = {key: value for key, value in previous.get("titles", {}).items()
+                   if key in choices}
         entries.update(records)
-        artifact_records = previous.get("artifacts", {})
+        artifact_records = {key: value for key, value in previous.get("artifacts", {}).items()
+                            if Path(key).parts[1] in choices}
         for relative, data in result.items():
             artifact_records[relative.as_posix()] = {
                 "sha256": digest(data), "bytes": len(data)
