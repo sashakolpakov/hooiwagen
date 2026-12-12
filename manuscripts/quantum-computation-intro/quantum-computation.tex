@@ -1,0 +1,583 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[letterpaper,left=1.17in,right=1.17in,top=0.94in,bottom=0.99in]{geometry}
+\usepackage{amsmath,amssymb,mathtools,booktabs,tabularx,longtable,array,microtype}
+\usepackage{xcolor}
+\definecolor{ink}{HTML}{17465D}
+\usepackage[colorlinks=true,linkcolor=ink,citecolor=ink,urlcolor=ink]{hyperref}
+\hypersetup{pdftitle={What can you read from a quantum computation?},pdfauthor={Alexander Kolpakov},pdfsubject={An introduction for lattice researchers},bookmarksnumbered}
+\usepackage{fancyhdr}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\textit{What can you read from a quantum computation?}}
+\fancyhead[R]{\small Alexander Kolpakov}\fancyfoot[C]{\thepage}
+\renewcommand{\headrulewidth}{0.2pt}
+\setlength{\headheight}{15pt}
+\setlength{\parindent}{1.1em}
+\setlength{\parskip}{0.27em}
+\setlength{\emergencystretch}{1em}
+\newcommand{\ket}[1]{\lvert #1\rangle}
+\newcommand{\bra}[1]{\langle #1\rvert}
+\newcommand{\NP}{\mathsf{NP}}
+\newcommand{\BQP}{\mathsf{BQP}}
+\newcommand{\BPP}{\mathsf{BPP}}
+\newcommand{\PP}{\mathsf{P}}
+\newcommand{\hl}[1]{\textbf{#1}}
+\newcommand{\sectiongap}{\par\addvspace{0.65\baselineskip}}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+\title{\bfseries What can you read from a quantum computation?}
+\newcommand{\paperauthor}{Alexander Kolpakov}
+\newcommand{\paperbyline}{Alexander Kolpakov — Advent 2026}
+\author{\paperbyline}
+\date{}
+\begin{document}
+\maketitle
+\begin{abstract}\noindent
+Suppose a quantum register associates each of a trillion candidate vectors with its squared length. What operation returns the shortest one? This question separates six ideas that often run together. How much of an encoded table can be read? How do possible paths combine? What does an entangled register record? What survives measurement or uncomputation? How likely is a useful observation after repeated trials? Finally, what certifies that an observed vector is shortest? Worked examples follow the amplitudes, the measured probabilities and the finite operation counts. Only elementary probability and linear algebra are assumed.
+\end{abstract}
+
+\section{The shortest vector is in the state. How do we get it?}
+Fix $M$ candidate vectors $v_0,\ldots,v_{M-1}$ and write $q_j=\|v_j\|^2$. Our task is to return an index with the least $q_j$. These are squared lengths throughout; minimizing them also minimizes lengths. When we speak of the \emph{energy} of a candidate, we mean this same number. Assume initially that the $q_j$ are nonnegative integers and that an index lets us compute its vector. Rational values can be encoded exactly too, for example after multiplying them all by a known common denominator. Arbitrary real numbers would require a separate approximation and comparison rule.
+
+\paragraph{Numbers, their encodings, and quantum states.}
+A classical bit has values $0$ and $1$. For a qubit, use the two column vectors
+\[
+       \ket0=\begin{pmatrix}1\\0\end{pmatrix},\qquad
+       \ket1=\begin{pmatrix}0\\1\end{pmatrix}
+\]
+as a basis. The brackets, called \emph{kets}, denote vectors. In particular, $\ket0$ is a unit basis vector, not the zero vector. A pure qubit state is a unit vector $\alpha\ket0+\beta\ket1$, where the complex numbers $\alpha,\beta$ are its \emph{amplitudes} and $|\alpha|^2+|\beta|^2=1$. Measuring in this basis returns the classical bit $0$ with probability $|\alpha|^2$ and $1$ with probability $|\beta|^2$. This is the Born rule. The amplitudes themselves are not the measurement output.
+
+A \emph{register} is a group of qubits used together. A register of $m$ qubits has $2^m$ basis vectors, labelled by the $m$-bit strings. We write $\ket j$ for the basis vector labelled by the binary encoding of $j$, with leading zeros to fill the register. The width is part of the encoding. For example, in a four-qubit value register,
+\[
+                    q_j=9,\qquad \ket{q_j}=\ket{1001}.
+\]
+The number $9$ labels a basis vector; it is not an amplitude of size $9$. Putting two registers together takes the tensor product of their spaces. Juxtaposed kets abbreviate that product.
+
+If candidate $v_2=(0,3)$ has squared length $q_2=9$, two index qubits and four value qubits encode its record as
+\[
+       \ket2\ket{q_2}=\ket{10}\otimes\ket{1001}.
+\]
+This is one of the $4\cdot16=64$ basis vectors of the six-qubit joint register, labelled by the pair $(2,9)$. The index identifies $v_2$ through our candidate list; the coordinates $(0,3)$ are not stored in these registers. Writing $9\ket2$ instead would multiply a vector by a scalar and change its amplitude, without adding a value register. More generally, a normalized sum of joint basis vectors is a possible state. Measurement returns one label pair with probability equal to the squared modulus of its amplitude. If distinct pairs have the same measured value, their probabilities add when only that value is read.
+
+With these conventions, the state we would like to prepare is
+\begin{equation}
+         \ket{\Psi_q}=\frac1{\sqrt M}\sum_{j=0}^{M-1}\ket{j}\ket{q_j}.
+         \label{eq:table}
+\end{equation}
+The name $\Psi_q$ identifies the state belonging to the whole value table $q=(q_0,\ldots,q_{M-1})$; it is not a further stored label. There are $M$ mutually orthogonal terms, each with amplitude $1/\sqrt M$, so their probabilities sum to $M(1/M)=1$. The numbers inside the kets label the possible records; the coefficients outside them determine the probabilities. If exactly $K$ candidates attain the minimum, measuring both registers reads a minimum index with probability $K/M$. Writing this formula specifies a desired state. It does not yet give an efficient preparation circuit.
+
+For four vectors $(3,0),(0,2),(0,3),(1,0)$ the squared lengths are $(9,4,9,1)$. Measuring just the value register gives $9$ with probability $1/2$, and $4$ or $1$ with probability $1/4$ each. The numerical order on the labels plays no role in this experiment. It must enter through further operations or through a classical comparison of the outputs.
+
+Take $M=6\times10^{23}$, comparable to the number of particles in a mole. The index fits in 79 qubits, since $2^{78}<M<2^{79}$. Measuring $M$ independently prepared copies produces $M$ samples, potentially with repetitions. Writing a sorted table already requires $M$ output records. Getting just one minimizing index is a different request, and it has a better algorithm. Its cost depends on whether we are given a single copy of~\eqref{eq:table}, a circuit that can be run repeatedly, or a formula for the values.
+
+\paragraph{What has actually been prepared?}
+For our four candidates, two index qubits and four value qubits suffice. The four-term state is
+\[
+ \tfrac12\bigl(\ket{00}\ket{1001}+\ket{01}\ket{0100}
+              +\ket{10}\ket{1001}+\ket{11}\ket{0001}\bigr).
+\]
+Later we abbreviate these bit strings by their integer labels, writing $\ket0\ket9$, for example. Each record has amplitude $1/2$ and probability $1/4$. A measurement returns one of them, such as the bits $10,1001$, decoded as $(2,9)$. It does not return the expression written above. The expression is our mathematical description of the experiment. If we prepare the state again, we obtain another sample. Measuring the already measured registers again, without changing them, returns the same record.
+
+There are three separate accomplishments to keep track of. A construction proves that the correct answer occurs among its labels. A search or sampling argument bounds the work needed to obtain such a label. A verification argument establishes what the returned label certifies. Our four vectors form a candidate list; until a coverage proof is supplied, a minimum in this list need not be shortest in any larger lattice.
+
+\sectiongap
+\section{Can one successful branch give the answer?}
+A deterministic finite automaton (DFA) reads a symbol and follows its unique next state. A nondeterministic finite automaton (NFA) permits several next states. It accepts if \emph{some} path finishes in an accepting state. A DFA can simulate an NFA by keeping the set of reachable states and taking the union of their successors at each letter. They recognize the same regular languages. With $s$ NFA states the simulating DFA can need exponentially many states. \cite{rabin}
+
+For example, ask whether the $k$th bit from the right is $1$. An NFA can loop until it sees a $1$, guess that position, then consume exactly $k-1$ more bits in a chain. This uses $k+1$ states. A DFA must distinguish all $2^k$ prefixes of length $k$. If two such prefixes differ at coordinate $i$ from the left, appending $i-1$ zeros makes that coordinate decisive. The NFA's definition puts no probability on guessing correctly. A deterministic program can simulate any given NFA on one word, using $s$ state flags and polynomial time in the written automaton and word lengths.
+
+\paragraph{Following all reachable states on one word.}
+For $k=3$, name the looping state $s_0$, the state just after a guess $s_1$, and the next two states $s_2,s_3$. Only $s_3$ accepts at the end of the input. On the word $1101$ the reachable sets are
+\[
+\begin{array}{c|ccccc}
+\text{prefix read}&\text{empty}&1&11&110&1101\\ \hline
+\text{reachable states}
+&\{s_0\}&\{s_0,s_1\}&\{s_0,s_1,s_2\}
+&\{s_0,s_2,s_3\}&\{s_0,s_1,s_3\}.
+\end{array}
+\]
+An accepting path guessed the second bit. Paths that reach $s_3$ before the end die when there is still another symbol to read, because $s_3$ has no outgoing transition. The deterministic simulation only records which states are reachable; it need not remember every path.
+
+Adding a read/write tape gives a Turing machine. A configuration records its control, tape and head position. A deterministic step selects one successor. A nondeterministic machine accepts when some legal sequence of steps accepts. With at most $b$ successors and $t$ steps, direct deterministic traversal visits at most $1+\cdots+b^t$ nodes. Polynomial nondeterministic time has an equivalent description. A yes input has a polynomial-length witness that a deterministic polynomial-time verifier accepts. On a no input, every proposed witness is rejected. The branch choices form a witness, and conversely a nondeterministic machine can guess and verify a witness. This defines the decision class $\NP$. \cite{barak}
+
+The tape makes an important difference to the reachable-set simulation. An NFA has the fixed finite set of $s$ control states. A Turing machine using $m$ binary work cells can have $2^m$ different tape contents even before its control state and head position are included. Storing the set of reachable configurations can therefore take exponential space. The inexpensive NFA simulation does not give an inexpensive simulation of polynomial-time nondeterministic Turing machines.
+
+For the finite table, such a machine guesses an index $j$ and checks $q_j\le T$ for a given threshold $T$. One good index suffices. A probabilistic machine choosing a uniform index succeeds with probability $K_T/M$, where $K_T$ is the number passing the test. A quantum circuit can compute the test into an extra qubit initially in $\ket0$, called a \emph{flag}, while retaining the index and value. Doing this \emph{coherently} means applying the reversible operation by linearity without observing the registers. Measuring the flag immediately gives $1$ with the same probability $K_T/M$. A quantum algorithm must change that probability or measure a different quantity to obtain an advantage here.
+
+\begin{center}
+\begin{tabularx}{\linewidth}{@{}lY@{}}
+\toprule
+Paths & How alternatives combine\\
+\midrule
+Nondeterministic & Boolean OR of accepting possibilities.\\
+Probabilistic & Sum of probabilities of mutually exclusive paths.\\
+Quantum & Sum amplitudes reaching the same complete basis label, take the squared modulus, and sum probabilities across distinct measured alternatives.\\
+\bottomrule
+\end{tabularx}
+\end{center}
+\sectiongap
+\section{How can two paths cancel?}
+In the state $\alpha\ket0+\beta\ket1$, the amplitudes are complex numbers, not probabilities. The \emph{phase} of a nonzero amplitude is its angle in the complex plane. Multiplying the entire state by a complex number of absolute value one changes only its global phase and has no observable effect. Changing one amplitude's phase relative to the other can change what a later measurement reveals. A minus sign is a phase change of $\pi$ radians.
+
+An NFA may merge two predecessor states by Boolean OR and forget how it got there. A quantum gate cannot send both $\ket0$ and $\ket1$ to one common output vector. Such a map would change their inner product from zero to one. Between measurements a closed register evolves by a unitary matrix $U$, meaning $U^*U=I$, where $*$ denotes conjugate transpose. Unitarity preserves the sum of squared absolute values, and $U^*$ reverses the step. Take the Hadamard and phase gates
+\[
+       H=\frac{1}{\sqrt2}\begin{pmatrix}1&1\\1&-1\end{pmatrix},
+       \qquad Z=\begin{pmatrix}1&0\\0&-1\end{pmatrix}.
+\]
+Apply $H$, then $Z$, then $H$ to a register starting in $\ket0$. The successive states are
+\[
+ \ket0 \ \xrightarrow{H}\ \tfrac{\ket0+\ket1}{\sqrt2}       \ \xrightarrow{Z}\ \tfrac{\ket0-\ket1}{\sqrt2}       \ \xrightarrow{H}\ \ket1 .
+\]
+To see exactly where the answer comes from, expand the matrix product through its two possible intermediate basis labels. A path's contribution is the product of its transition amplitudes. Add contributions to the \emph{same final label} before taking a squared absolute value. These paths are terms in the calculation; the circuit does not produce a separately readable record of every path.
+\begin{center}
+\begin{tabular}{lrrc}
+\toprule
+Final label & Via intermediate $0$ & Via intermediate $1$ & Probability \\
+\midrule
+$0$ & $+1/2$ & $-1/2$ & $|1/2-1/2|^2=0$\\
+$1$ & $+1/2$ & $+1/2$ & $|1/2+1/2|^2=1$\\
+\bottomrule
+\end{tabular}
+\end{center}
+Omitting $Z$ leaves the intermediate measurement probabilities unchanged at $1/2,1/2$, but the final answer is now $0$ with certainty, since $H^2=I$. Inserting an actual basis measurement in the middle gives a third experiment. The measured register is then in $\ket0$ or $\ket1$, and the final $H$ yields a fair bit in either case. The two intermediate labels contribute to both outputs with different signs. This recombination preserves orthogonality globally. \cite{watrousintro}
+
+\paragraph{What question did the interference answer?}
+Suppose two possible witnesses have verifier bits $f(0)$ and $f(1)$.
+Start in $(\ket0+\ket1)/\sqrt2$, multiply the amplitude on $\ket j$ by
+$(-1)^{f(j)}$, and apply $H$. The amplitude on $\ket1$ is
+\[
+             \frac{(-1)^{f(0)}-(-1)^{f(1)}}2 .
+\]
+If exactly one witness passes, the final measurement gives $1$ with
+certainty. If both fail, it gives $0$. What if both pass? The state before
+the last gate is now $-(\ket0+\ket1)/\sqrt2$, so it again gives $0$.
+In a nondeterministic computation, two passing witnesses suffice for a yes.
+The circuit determines whether the two bits differ. Counting the paths
+that reach a label leaves out the signs that determine what it measures.
+
+\sectiongap
+\section{Does separating the value register expose the table?}
+For $m$ qubits the basis labels are bit strings in the space $(\mathbb C^2)^{\otimes m}$. An $H$ on each of $m$ zero qubits prepares the uniform sum of $2^m$ labels using $m$ gates. Let $\operatorname{enc}_w(q_j)$ be the chosen $w$-bit encoding of the value, and let $y$ be the current $w$-bit answer string. Keeping $j$ lets us evaluate a many-to-one value function reversibly:
+\[
+         U_q\ket j\ket y=\ket j\ket{y\mathbin\oplus\operatorname{enc}_w(q_j)},
+\]
+where $\oplus$ denotes bitwise exclusive OR: equal bits give $0$, different bits give $1$. This is an operation on encodings, not ordinary addition of the values. With $j=2$ and $q_2=9$, for example,
+\[
+ \ket{10}\ket{0110}\ \xrightarrow{U_q}\ \ket{10}\ket{1111}
+       \ \xrightarrow{U_q}\ \ket{10}\ket{0110}.
+\]
+Each XOR lookup is its own inverse. On the all-zero answer string $0^w$, it writes the value encoding. We may abbreviate $\ket{0^w}$ to $\ket0$ when the register width is clear.
+
+A \emph{clean} register starts in this known all-zero state. A classical calculation can be made reversible by retaining its intermediate values, copying the answer bits to a clean register, and reversing the work. To \emph{uncompute} is to apply inverse gates in reverse order, restoring the temporary registers to their initial states. Generating $v_j$, computing its squared length and clearing the temporary registers all cost operations. A named lookup or test called as one operation is an \emph{oracle}; a use of it is a \emph{query}. Query counts must say which interface is granted, while a gate count must include its implementation.
+
+\paragraph{Linearity explains the simultaneous evaluation.}
+Suppose a circuit has already been constructed that implements $U_q$ on every basis input. Linearity gives
+\[
+ U_q\left(\sum_j\alpha_j\ket j\ket{0^w}\right)
+       =\sum_j\alpha_j U_q\ket j\ket{0^w}
+       =\sum_j\alpha_j\ket j\ket{q_j}.
+\]
+The same circuit is run once. We do not loop classically over the sum. The circuit must nevertheless implement the specified map on each possible input, and constructing that circuit is part of the algorithm. A short formula for $q_j$, such as an integer quadratic form with a computed coordinate decoder, can supply a small reversible circuit. An arbitrary list of $M$ unrelated values has $M$ records to read or load. A coherent-memory interface must include its loading, storage and query costs; declaring a lookup to be one oracle call only changes which costs the query model is counting.
+
+The answer register in this example needs four bits, since all values lie below $16$. Suppose its bits are $b_3b_2b_1b_0$. To mark values below $4$, a reversible comparator checks $b_3=b_2=0$ and flips a separate flag. A phase gate on the flag, followed by reversing the comparator and the value computation, leaves a clean phase change on the index. With a value-oracle interface this uses a value computation and its inverse. With a phase-oracle interface the composed operation can be counted as one call. The two counts describe different interfaces to the same work.
+
+Group~\eqref{eq:table} by squared length $t$. Write $c_t=\#\{j:q_j=t\}$ for its multiplicity and $\ket{J_t}=c_t^{-1/2}\sum_{q_j=t}\ket j$ whenever $c_t>0$. Here $J_t$ names a superposition of indices, rather than a single bit-string label. Then
+\[
+         \ket{\Psi_q}=\sum_{t:\,c_t>0}\sqrt{c_t/M}\,\ket{J_t}\ket t .
+\]
+The vectors $\ket{J_t}$ are orthogonal for distinct $t$. Observing squared length $t$ has probability $c_t/M$ and leaves the index in $\ket{J_t}$. In our example, observing $9$ leaves $\ket{J_9}=(\ket{00}+\ket{10})/\sqrt2$. A subsequent index measurement returns $0$ or $2$, each with conditional probability $1/2$. Ignoring the value register gives a probabilistic mixture of the states $\ket{J_t}$ with weights $c_t/M$. Coherence within each equal-value group survives. Paths carrying different value records cannot interfere on the index register alone.
+
+A pure joint state is \emph{entangled} if it cannot be written as a product of states of the two registers. Arrange its amplitudes in a matrix whose rows are index labels and columns are value labels. A product state has matrix rank one; an entangled pure state has higher rank. For~\eqref{eq:table}, this matrix has rank equal to the number of distinct values.
+
+The simplest example is $(\ket{00}+\ket{11})/\sqrt2$, where $\ket{ab}$ abbreviates $\ket a\otimes\ket b$. Direct measurement gives the same equal-bit pairs as randomly choosing the basis state $\ket{00}$ or $\ket{11}$. To distinguish the preparations, start afresh and apply gates \emph{before measuring}. Controlled-NOT sends $(a,b)$ to $(a,b\oplus a)$ on basis states. Apply it and then $H$ on the first bit. The entangled state yields $00$ with certainty, whereas the classical mixture yields $00$ and $10$ equally often. Measuring the pair first would destroy the distinction used by this experiment.
+
+\paragraph{Copying labels and copying a state are different operations.}
+Controlled-NOT copies a basis bit into a clean second bit:
+$\ket{0}\ket0\mapsto\ket{00}$ and $\ket{1}\ket0\mapsto\ket{11}$.
+On an unknown superposition its action is fixed by linearity:
+\[
+       (\alpha\ket0+\beta\ket1)\ket0
+              \longmapsto\alpha\ket{00}+\beta\ket{11}.
+\]
+Two separate copies would instead have state
+\[
+       (\alpha\ket0+\beta\ket1)(\alpha\ket0+\beta\ket1)
+       =\alpha^2\ket{00}+\alpha\beta\ket{01}
+          +\alpha\beta\ket{10}+\beta^2\ket{11}.
+\]
+For $\alpha=\beta=1/\sqrt2$, these are the entangled two-term state and a product with four equally likely basis outcomes. This is why copying computed answer \emph{bits} reversibly is legitimate but does not create another independent copy of an unknown quantum state. The correlation must still be removed coherently if the next step needs interference between different answers.
+
+Run $U_q$ backward on~\eqref{eq:table} and the registers separate. The result is $M^{-1/2}\sum_j\ket j\ket{0^w}$, the same for \emph{every} table. The values have been uncomputed, including the minimum's value. To keep a useful effect, first change the phase on indices satisfying a threshold, then uncompute the values. The resulting coefficient of $\ket j$ remembers whether $q_j\le T$ through its sign. Section~\ref{sec:grover} shows how this becomes observable. \cite{watrousintro}
+
+\sectiongap
+\section{What could any readout do with one prepared copy?}
+Perhaps a more ingenious final gate could extract the minimum from~\eqref{eq:table}. For this question, suppose the procedure receives just one copy of the state, not the table or its evaluation circuit. Its readout must be the same procedure for every hidden table.
+
+We will use the \emph{bra} $\bra\psi$, the conjugate-transpose row of the column $\ket\psi$. Thus $\langle\psi\mid\phi\rangle$ is the ordinary complex inner product, also called the overlap. Consider two tables. Table $A$ has value $1$ at position $0$ and $2$ everywhere else. Table $B$ is obtained by changing just position $j\ne0$ to $0$. The minimum index changes from $0$ to $j$. Only the terms carrying $j$ differ, so the two encoded states obey
+\[
+      \langle\Psi_A\mid\Psi_B\rangle=1-1/M,\qquad
+      \|\ket{\Psi_A}-\ket{\Psi_B}\|=\sqrt{2/M}.
+\]
+Every common unitary $U$ preserves this distance, including one acting on additional clean qubits. Let $P$ be the orthogonal projection that keeps exactly the output coordinates reporting index $0$ and sets all others to zero. The probabilities $p_A,p_B$ of this event satisfy
+\[
+ |p_A-p_B|
+ =\big|\|PU\ket{\Psi_A}\|^2-\|PU\ket{\Psi_B}\|^2\big|
+ \le 2\|\ket{\Psi_A}-\ket{\Psi_B}\|=2\sqrt{2/M}.
+\]
+Projection cannot increase distance, and both projected norms are at most one. A procedure correct with probability $2/3$ on both tables would need $p_A-p_B\ge1/3$. For $M>72$ that is impossible with one copy and a common readout. The same argument allows adaptive measurements. Their outcomes can be retained as extra register labels and used as coherent controls until final measurement. \cite{watrousintro}
+
+This calculation specifies the access under discussion. The procedure receives one prepared state and can choose any fixed readout independent of the hidden table. Repeated coherent access to $U_q$ is a stronger resource. An algorithm given an explicit formula for $q_j$ may exploit still more structure. These distinctions apply even when a single preparation is cheap.
+
+There is a separate output bound. A sorting algorithm accepts an array of $M$ records. If the records are stored in $M$ separate quantum registers in a basis state, reversible comparisons can reorder them, retaining enough information to reverse the operations. Equation~\eqref{eq:table} contains one index register and one value register. It has no array of $M$ registers on which to run those comparisons. To extract a minimum with fresh queries, the algorithm below uses a threshold and interference.
+
+\paragraph{A rare event is not an immediately readable decimal.}
+Suppose the proposed readout flag has probability zero on a no input and $1/M$ on a yes input. Observing a $1$ verifies success, but a run of zeros need not identify which input we have. After $s$ independent trials the yes input has produced a $1$ with probability
+$1-(1-1/M)^s\le s/M$. Even if the exact probability is described by a short formula, estimating it by these flag measurements can take order $M$ trials. A device that returned the probability itself to sufficient precision would be a different resource from this measurement experiment.
+
+There is always some permutation of the index labels that sends a particular minimizing index to $0$. To use that observation as an algorithm, we must generate the required permutation from the given input within the claimed bound. Describing it as the permutation that moves the answer does not supply its construction. The following search algorithm instead starts from an implementable threshold test and prices each use.
+\sectiongap
+\section{How much can amplification increase the chance?}\label{sec:grover}
+Let $f$ mark $K$ labels among $M=2^m$ possibilities, with $0<K<M$. Given a circuit for $f$, reversible evaluation sends $\ket{x,b}$ to $\ket{x,b\oplus f(x)}$. Prepare the last qubit in $(\ket0-\ket1)/\sqrt2$. Flipping it then multiplies this state by $-1$, so the operation applies the phase $(-1)^{f(x)}$ to $\ket x$. Any workspace needed to compute the bit can be cleared by reversing the computation after copying its answer. This phase oracle makes no measurement.
+
+Let $\ket g$ and $\ket u$ be the uniform normalized sums over marked and unmarked labels. These are names for vectors used in the analysis; we do not assume that we know the marked indices or can prepare $\ket g$ directly. The easily prepared uniform state and its initial marked probability are
+\[
+        \ket s=\sin\theta\,\ket g+\cos\theta\,\ket u,
+        \qquad \sin^2\theta=K/M.
+\]
+The phase oracle negates the $\ket g$ component. The outer product $\ket s\bra s$ is the projector onto the line spanned by $\ket s$: on a vector $\ket\psi$ it gives $\langle s\mid\psi\rangle\ket s$. Consequently $D=2\ket s\bra s-I$ preserves the component parallel to $\ket s$ and negates the perpendicular component. It is a reflection.
+
+Implement $D$ by reversing the preparation of $\ket s$, applying the reflection that fixes $\ket{0^m}$ and negates its orthogonal complement, and preparing $\ket s$ again. Together the phase oracle and $D$ rotate the state by $2\theta$ in the plane spanned by $\ket g,\ket u$. After $j$ iterations the marked probability is $\sin^2((2j+1)\theta)$. If $K/M$ is small and known, choosing $j$ near $\pi/(4\theta)-1/2$ gives high success in $O(\sqrt{M/K})$ oracle calls. Variants choose iteration counts without knowing $K$. \cite{grover,bhmt}
+
+For $M=4$ with a single marked label, the four amplitudes are initially $1/2$. The phase oracle leaves three at $1/2$ and sets the marked one to $-1/2$. Reflection about the uniform state replaces each amplitude $a$ by $2a_{\rm av}-a$, where $a_{\rm av}$ is the arithmetic mean of all four amplitudes. Here $a_{\rm av}=1/4$. The marked amplitude becomes $1$ and the other three become $0$. For a single witness among $2^m$ labels, the corresponding query count grows as $2^{m/2}$. A bounded-error algorithm given only an unstructured predicate needs order $\sqrt M$ queries in the one-marked-item case. Additional access to the formula, lattice or group defining a predicate can change the problem. \cite{bbbv}
+
+\paragraph{What if we leave the values attached?}
+Return to the table $(9,4,9,1)$ and mark values below $4$. Only index
+$3$ passes. Compute the values, change the marked sign, and apply the same
+four-index reflection while keeping the value register. The reflection
+$D=2\ket s\bra s-I$ has diagonal entries $-1/2$ and off-diagonal
+entries $1/2$. Immediately afterwards the terms whose index is $3$ are
+\[
+ \ket3\left(\tfrac12\ket9+\tfrac14\ket4+\tfrac14\ket1\right).
+\]
+The two paths carrying $9$ contribute $1/4$ each to the same pair
+$(3,9)$. The two other value labels are distinct. Reading index $3$
+therefore has probability $(1/2)^2+(1/4)^2+(1/4)^2=3/8$.
+Physically discarding the value register before this reflection gives
+the same probability. If instead we reverse the value computation
+\emph{before} applying $D$, every path carries the value label $0$.
+The amplitudes then arrive on the same final pair, and the success probability is
+$(1/2+1/4+1/4)^2=1$. The two procedures use the same value table, sign
+change and index reflection. Erasing a readable record reversibly is the
+step that changes which amplitudes add.
+
+The same geometry applies to an efficiently prepared superposition with initial success probability $p$. Amplitude amplification uses its preparation, its inverse and a success test on the order of $1/\sqrt p$ times to obtain constant success. The preparation and test must both be charged on each use. For a verifier with one witness among $2^m$ equiprobable guesses, this is the precise point where the analogy with a nondeterministic machine ceases to predict the cost. \cite{bhmt}
+
+\paragraph{Running too long can undo the improvement.}
+For one marked label among four, $\theta=\pi/6$. The marked probabilities at zero, one, two and three iterations are respectively
+\[
+             1/4,\qquad 1,\qquad 1/4,\qquad 1/4.
+\]
+Two iterations do not improve on one. With three marked labels among four, $\theta=\pi/3$, and one iteration has marked probability $\sin^2\pi=0$. The two reflections continue to rotate instead of settling at the answer. This is why the iteration count, or an algorithm handling an unknown marked fraction, belongs in the proof.
+
+\paragraph{A filter and the cost of keeping its successes.}
+Suppose one unknown index has cost $0$ and the other $M-1$ have cost $1$,
+where $M\ge2$. Start with a uniform index and add a flag. Conditional on cost
+$0$, set the flag to \textsf{keep} with certainty. Conditional on cost $1$, rotate
+it to have keep amplitude $1/\sqrt{M-1}$ and discard amplitude
+$\sqrt{1-1/(M-1)}$. These two real amplitudes have squared sum one, so this
+is a valid controlled rotation. There is now probability $1/M$ of seeing
+\textsf{keep} with the minimum, and total probability
+$(M-1)(1/M)(1/(M-1))=1/M$ of seeing \textsf{keep} with some other index.
+Consequently half of the kept indices are minima. Keeping only trials with a specified measurement outcome is called \emph{postselection}. The fraction of all
+trials kept here is $2/M$. An experiment that repeats until it keeps one index
+therefore needs $M/2$ preparations on average, even granting the rotation
+at unit cost. Quoting the conditional one-half success alone would lose
+that factor. Coherent amplification can reduce the cost of reaching the
+kept branch to order $\sqrt M$ when the preparation and its inverse are
+available.
+
+\paragraph{What is inside one small oracle experiment?}
+Take two qubits and a worked marker for the index $11$. We need two more gate definitions. The bit-flip gate $X$ exchanges $\ket0$ and $\ket1$. Controlled-$Z$, written $\mathrm{CZ}$, acts by
+\[
+       \mathrm{CZ}\ket{b,c}=(-1)^{bc}\ket{b,c},
+                     \qquad b,c\in\{0,1\}.
+\]
+It changes only the sign of $\ket{11}$. In general, a controlled operation applies a gate when its control bit is $1$ and does nothing when it is $0$, with linearity defining its action on superpositions. The circuit
+prepares the uniform state with $H\otimes H$ and uses a controlled-$Z$
+as its marker. Its diffusion step, up to an irrelevant global sign, is
+\[
+(H\otimes H)(X\otimes X)\,\mathrm{CZ}\,(X\otimes X)(H\otimes H).
+\]
+With this logical gate library, the complete run uses six Hadamards,
+four $X$ gates, two controlled-$Z$ gates and two final bit
+measurements. The gates take seven successive layers if single-qubit
+gates on different wires can run together. In that schedule the gate
+time is $3t_H+2t_X+2t_{\rm CZ}$, where $t_G$ denotes the duration of one gate of type $G$, followed by readout. Preparation of
+the initial $00$, reset between runs, and any assessment of noise need
+their own costs. The marker is hard-wired in this example to display its gate count. Its construction does not discover the unknown answer. For an indexed lattice table, coherent coordinate decoding, energy arithmetic and uncomputation would be part of the marker.
+
+\sectiongap
+\section{How many evaluations buy a minimum?}
+The minimum value is precisely the threshold that we do not know. Choose the initial index $i$ uniformly at random and keep it as the current best candidate, or \emph{incumbent}. A reversible comparison can mark every $j$ for which $(q_j,j)<(q_i,i)$ in lexicographic order: compare squared lengths first, and compare indices only when those values tie. This gives a total order and a uniquely ranked minimum. Search for a marked $j$, measure and verify that it improves $i$, and update the incumbent when it does. The next search can start with fresh qubits. The incumbent index is stored classically.
+
+D\"urr and H\o yer analyze this procedure with a search subroutine that handles an unknown number of improvements. Their uncapped process has expected hitting time $O(\sqrt M)$ probes until a minimum is first reached. Reaching a minimum produces no stop signal, because no better index then exists. Their implementable Theorem~1 sets a budget of order $\sqrt M$ in its query model and returns the current index, which is a minimum with probability at least $1/2$. Run it independently $c$ times and keep the best returned value. Its failure probability is at most $2^{-c}$ using $O(c\sqrt M)$ probes. Keeping the best works whenever \emph{one} run finds the minimum, even though the single-run guarantee is only one half. \cite{dh}
+
+Why does the square root survive a sequence of updates? Order the entries by rank starting at one. At rank $r>1$ there are $r-1$ improvements. Search samples one uniformly at expected cost $O(\sqrt{M/(r-1)})$. These ranks follow the law of the record lows in a uniform random permutation: after rank $r$ the next record is uniform among the smaller ranks. Rank $r$ is visited if it appears before every smaller rank, which has probability $1/r$. Thus the expected search work to \emph{first reach} rank one is at most a constant times
+\[
+       \sqrt M\sum_{r=2}^{M}\frac{1}{r\sqrt{r-1}}=O(\sqrt M).
+\]
+Markov's inequality says that a nonnegative random running time exceeds twice its expectation with probability at most one half. Thus the minimum is reached within that budget with probability at least one half. Improvements cannot subsequently spoil the answer. This explains why a fixed budget suffices even though there is no stopping test for optimality. \cite{dh}
+
+\paragraph{A finite budget one can calculate exactly.}
+Return to the four table entries. Choose the incumbent index uniformly,
+apply exactly one Grover iteration marking strict improvements in the
+lexicographic order on $(q_j,j)$, and measure. Keep the measured index
+only if a direct comparison confirms the improvement. Then stop.
+If the incumbent has rank $r$, there are $r-1$ marked indices. The four
+conditional probabilities of ending at rank one are
+\[
+\begin{array}{c|rrrr}
+r&1&2&3&4\\ \hline
+\Pr(\text{return rank one}\mid r)&1&1&1/4&0 .
+\end{array}
+\]
+For rank one the incumbent is already optimal. From rank two there
+is just one marked index, and one iteration finds it with certainty.
+From rank three the two marked indices each have probability $1/4$.
+From rank four the iteration sends all probability to the one unmarked
+index. Averaging over the four starting ranks gives $9/16$.
+With $c$ independent runs, keeping the best answer gives failure
+probability $(7/16)^c$. One run uses a single coherent comparison.
+If the primitive oracle returns a value, computing and erasing that
+value takes two coherent oracle calls. The initial incumbent read and
+the comparison after measurement also use the table. The stated
+success probability follows from the calculation even on runs with
+no observed improvement. The general minimum-finding theorem chooses
+its search lengths to handle tables of arbitrary size. \cite{dh}
+
+\paragraph{Two threshold updates by hand.}
+Let the eight table entries, in index order, be
+$(15,8,21,13,5,4,12,7)$. To follow one experiment, condition on the
+initially chosen value being $7$. Use one amplification iteration, then
+two in the next round, checking each measured value and retaining the
+smaller of it and the current value. With threshold $7$ there are two
+improvements, $5$ and $4$. The angle satisfies $\sin^2\theta=2/8$,
+so $\theta=\pi/6$ and one iteration hits an improvement with probability
+$\sin^2(3\theta)=1$. Each is equally likely. If the threshold becomes
+$4$, the verification rule retains it whatever the next search returns.
+If it becomes $5$, only the index of $4$ improves it. Now
+$\sin\phi=1/\sqrt8$. Two iterations hit that index with probability
+\[
+  \sin^2(5\phi)
+   = \left[\sin\phi\left(5-20\sin^2\phi+16\sin^4\phi\right)\right]^2
+   =121/128 .
+\]
+The final value in this experiment is $4$ with probability
+$1/2+(1/2)(121/128)=249/256$ after three marking calls and the checks
+on the measured answers. The calculation is conditional on one starting
+value and uses a fixed two-round schedule. The general minimum-finding
+theorem supplies a schedule that works without advance knowledge of the
+table or its successive numbers of improvements.
+
+For $M=2^m$ this costs order $2^{m/2}$ probes at constant confidence. For $M\approx6\times10^{23}$ its square root is roughly $7.7\times10^{11}$. These figures give scales for calls, without specifying the cost of any call. With repeated uniform measurements, a unique minimum is observed with probability $1-(1-1/M)^s$ after $s$ trials. Constant success then requires order $M$ trials. A deterministic classical scan also takes order $M$ comparisons and needs no sorting. The quantum minimum finder saves a square root. A table with a single zero entry encodes unstructured search, so the corresponding square-root quantum query lower bound applies. \cite{dh,bbbv}
+
+\paragraph{Confidence is another finite multiplier.}
+Suppose a budgeted run succeeds with probability at least $1/2$ on every input. Ten independent runs, keeping the least verified value, fail with probability at most $2^{-10}<0.001$. Twenty runs give a bound below $10^{-6}$, and forty below $10^{-12}$. These are bounds on the final answer, not certificates saying which individual run succeeded. The total budget is multiplied by the number of runs. A failed improvement test within a run does not authorize early termination with a proof of optimality.
+
+For scale, charging $7.7\times10^{11}$ complete iterations at one microsecond each would already take about nine days; at one millisecond each it would take about $24.4$ years. These are arithmetic illustrations, not estimates for a quantum device. They omit the algorithm's constant factors and confidence repetitions, and the duration of a complete iteration must include its reversible oracle work. A count of qubits or oracle symbols alone does not determine elapsed time.
+
+\begin{center}
+\begin{tabularx}{\linewidth}{@{}p{0.25\linewidth}Y@{}}
+\toprule
+Resource & Cost in an end-to-end lattice algorithm\\
+\midrule
+Access & Generate $v_j$ or implement a coherent lookup. Include the preprocessing time and storage required for that access.\\
+One comparison & Compute $q_j$, compare with the threshold, use the flag, and reverse temporary computations.\\
+Search & Charge for index preparation, reflections, repeated comparisons, measurements and threshold updates.\\
+Output & Decode the index and check the vector. State the success bound and prove the table contains a global minimum.\\
+\bottomrule
+\end{tabularx}
+\end{center}
+For $M$ other than a power of two, pad to the next power of two with a flag that ranks invalid entries last. This increases the search space by a factor less than two.
+\sectiongap
+\section{Shor's different use of a superposition}
+Let $N$ be an odd composite integer and $a$ an integer coprime to $N$. The order $r$ of $a$ modulo $N$ is the least positive integer with $a^r\equiv 1\pmod N$. The function $f(x)=a^x\bmod N$ satisfies $f(x)=f(x')$ exactly when $x\equiv x'\pmod r$. Modular exponentiation by repeated squaring costs polynomially many bit operations in $\log N$ and $\log(1+x)$ and has a reversible circuit of polynomial size.
+
+To see how the period becomes measurable, take $N=15$, $a=2$, $r=4$, and an exponent register with $L=16$ labels. Thus the register needs four qubits. The values of $f$ repeat as $1,2,4,8$. Prepare the uniform sum of exponents and evaluate $f$ in a second register. Measuring that register selects a residue class $x_0$ modulo $4$ and leaves the first in one of the four states
+\[
+            \tfrac12\sum_{j=0}^3\ket{x_0+4j},\qquad 0\le x_0<4.
+\]
+The quantum Fourier transform is the unitary change of basis
+\[
+        \ket x\ \longmapsto\ \frac1{\sqrt L}
+                       \sum_{y=0}^{L-1}e^{2\pi ixy/L}\ket y.
+\]
+The integers $y$ are called frequency labels. A measurement reads one such label; it does not return a list of Fourier coefficients. On the displayed state the amplitude at $y$ is
+\[
+        \frac{e^{2\pi i x_0y/16}}8\sum_{j=0}^3 e^{2\pi i j y/4}.
+\]
+The sum vanishes unless $4\mid y$. Each of $0,4,8,12$ therefore occurs with probability $1/4$, independently of $x_0$. Half the time $y/16$ reduces to a fraction with denominator $4$. Check $2^4\equiv 1\pmod {15}$, and check smaller candidate divisors if needed. The factor step succeeds since $2^{4/2}=4$ and $\gcd(4-1,15)=3$, $\gcd(4+1,15)=5$, where $\gcd$ denotes greatest common divisor.
+
+For general $N$, $r$ is unknown. Shor takes a power of two $L$ with $N^2\le L<2N^2$. The same geometric sum concentrates near integer frequencies $y$ for which $y/L$ is close to a multiple of $1/r$. Continued fractions, modular checks and repetitions recover the order with polynomial expected effort. Classical reductions handle exceptional choices of $a$, prime powers and even inputs. The Fourier circuit, modular evaluation and classical postprocessing all have cost polynomial in the binary input length. \cite{shor}
+
+\paragraph{When the period does not divide the register length.}
+Take $N=21$, $a=2$, and $L=512$. The order is $6$, which does not divide $512$. Conditional on measuring function value $1$, the exponent register has the $86$ equally weighted labels
+\[
+                         0,6,12,\ldots,510.
+\]
+At output frequency $85$ the Fourier amplitude is
+\[
+       \frac{1}{\sqrt{86\cdot512}}
+                  \sum_{j=0}^{85}e^{-2\pi i j/256}.
+\]
+Its squared modulus is
+\[
+ \frac{\sin^2(86\pi/256)}
+      {86\cdot512\,\sin^2(\pi/256)}
+             \ \approx\ 0.1142.
+\]
+The peak has spread; the Fourier output is not restricted to exact multiples of $512/6$. If we read $85$, repeated integer division gives $512=6\cdot85+2$ and $85=42\cdot2+1$. Thus
+\[
+             \frac{85}{512}=\frac{1}{6+\dfrac{1}{42+1/2}},
+\]
+the continued fraction abbreviated $[0;6,42,2]$. A \emph{convergent} is obtained by truncating this expansion. The first nonzero convergent is $1/6$, whose distance from $85/512$ is $1/1536$. Testing its denominator gives $2^6\equiv1\pmod{21}$, while the smaller divisors $1,2,3$ do not give an order. Then
+$\gcd(2^3-1,21)=7$ and $\gcd(2^3+1,21)=3$.
+The classical checks operate on a few short integers. They do not inspect all $512$ possible frequencies or all exponents in the prepared state.
+
+The distinction from unstructured search lies in a specific identity. Alternative exponents with the same modular value are spaced regularly. Their phases reinforce near frequencies determined by that spacing; destructive interference suppresses frequencies farther from those peaks. Observing even one such frequency can convey something about the common period. For lattice problems admitting a group action, one still needs to exhibit what is periodic, implement the corresponding coherent query, and prove what a sample reveals about the desired vector.
+
+\sectiongap
+\section{How do we know the table covers a shortest vector?}
+Let $a_1,\ldots,a_d$ be a lattice basis and let $G_{ij}=\langle a_i,a_j\rangle$ be its positive-definite integral \emph{Gram matrix}. The integer tuple $z\in\mathbb Z^d$ specifies the physical vector $v(z)=\sum_i z_i a_i$, with squared length $q(z)=\|v(z)\|^2=z^{\mathsf T}Gz$. A search index will encode $z$; it is another layer of labelling, not the physical vector itself. The smallest diagonal entry $B=\min_iG_{ii}$ is an upper bound on the nonzero minimum because each basis vector is available. With $\langle u,z\rangle_G=u^{\mathsf T}Gz$, Cauchy--Schwarz gives
+\[
+   |z_j|=|\langle G^{-1}e_j,z\rangle_G|
+     \le\sqrt{(G^{-1})_{jj}\,q(z)} .
+\]
+Thus every shortest vector belongs to the integer box with radii $b_j=\lfloor\sqrt{B(G^{-1})_{jj}}\rfloor$. Compute these bounds exactly using rational arithmetic and integer square roots. The box has $M=\prod_j(2b_j+1)$ entries and proved coverage even when it is an extravagant overestimate.
+
+Encode the box by a single index: repeated division by the side lengths $2b_j+1$ recovers the coordinate offsets, just as base-ten division recovers decimal digits. Pad the number of labels to the next power of two. Give zero and padding a flag that ranks them after all valid nonzero vectors. Reversible integer arithmetic computes $q(z)$ exactly. The bounds and values have polynomial bit length by determinant bounds on $G$ and its minors. Each query therefore costs polynomially many gates in the written input length. D\"urr--H\o yer gives a bounded-error algorithm for exact SVP, the shortest-vector problem, with $O(\sqrt M\log(1/\delta))$ queries for failure probability $0<\delta\le1/2$. It checks the returned vector and its squared length exactly. Its claim of optimality still uses the success proof for the search.
+
+\paragraph{A lattice with a complete nine-point table.}
+Take $G=\left(\begin{smallmatrix}5&4\\4&5\end{smallmatrix}\right)$.
+The coefficient tuple $e_1=(1,0)$ specifies a known candidate of squared length $5$, and both diagonal entries
+of $G^{-1}$ equal $5/9$. The coefficient bound therefore places every
+shortest vector in $\{-1,0,1\}^2$. The two vectors $\pm(1,-1)$ have
+squared length $2$, the four signed axes have squared length $5$, and
+$\pm(1,1)$ have squared length $18$. One explicit index convention is $z_1=(j\bmod3)-1$ and $z_2=\lfloor j/3\rfloor-1$ for $0\le j<9$. On padding the nine labels to
+sixteen, the origin and seven padding labels receive the invalid flag.
+For this calculation mark only valid vectors with strictly smaller squared length, $q(z)<5$; ties are left unmarked. The initial marked probability is
+$2/16$. After one and two Grover iterations it is
+$25/32$ and $121/128$. An index decoded to the coefficient tuple $(1,-1)$ supplies an upper bound
+of $2$. An independent lower bound follows from the identity
+\[
+        2q(x,y)=9(x+y)^2+(x-y)^2.
+\]
+When $x+y\ne0$, integrality gives $q\ge5$. When $x+y=0$, every
+nonzero pair has $q=2x^2\ge2$. A reader can therefore certify this
+particular answer without knowing how the candidate was found.
+
+How large is $M$? Already in two dimensions take
+\[
+     G=\begin{pmatrix}1&C\\ C&C^2+1\end{pmatrix},
+     \qquad q(z)=(z_1+Cz_2)^2+z_2^2,\qquad C=2^k .
+\]
+Here $B=1$ and $G^{-1}$ has diagonal entries $C^2+1$ and $1$. The box has radii $C$ and $1$, hence $M=3(2C+1)$. Its cardinality is exponential in the bit length of this fixed-size matrix. Yet the displayed sum of integer squares proves a nonzero minimum of $1$, attained by $e_1$. Reducing the basis or exploiting its structure can change the cost completely.
+
+In fact the integer coordinate change $u=z_1+Cz_2$, $v=z_2$ has integer inverse $z_1=u-Cv$, $z_2=v$. It turns the form into $u^2+v^2$. Its entries have $O(k)$ bits, so this change is inexpensive even when the original box has order $2^k$ entries. The box bound was correct; exhaustive use of that particular box was inefficient.
+
+\paragraph{Thirty-nine index bits and forty-eight shortest vectors.}
+For $G=I_d$, the certified box is $\{-1,0,1\}^d$ and its $M=3^d$
+labels include zero. Give zero the invalid flag used above. A vector with
+exactly $t\ge1$ nonzero coordinates has squared length $t$. There are
+$\binom dt2^t$ such vectors, since their occupied coordinates and signs
+determine them. At $d=24$, the box has $282{,}429{,}536{,}481$ labels,
+which fit in $39$ index bits. Its $48$ signed coordinate vectors are the
+entire minimum shell, meaning the set of all shortest nonzero vectors. If the state is uniform over exactly the box labels, measurement reaches that
+shell with probability $48/3^{24}$, about $1.70\times10^{-10}$. A uniform state on all $2^{39}$ bit strings, with padding flagged as invalid, instead succeeds with probability $48/2^{39}$. Conditioning the latter experiment on a box label gives the former distribution; the probability of that conditioning event is $3^{24}/2^{39}>1/2$.
+This tiny probability describes the chosen experiment. The displayed
+sum of squares proves at once that a nonzero vector costs at least one,
+and even gives the whole shell without a search. Thus a large menu, a
+short index and an easy mathematical problem can all occur together.
+
+For a dimension-$d$ quasipolynomial algorithm one seeks, for example, $\exp((\log(2+d))^{O(1)})\,\ell^{O(1)}$ gates, where $\ell$ is the total bit length of the written input. The second factor charges polynomially for the bit lengths of the matrix entries, even when their numerical sizes are large. A typical quasipolynomial factor is $\exp((\log d)^2)=d^{\log d}$. Finiteness of the box proves termination. To obtain the stronger runtime one needs a bound on the number of candidates, a better state with a proved extraction probability, or an observable with a proved decoding rule. Shor's measured frequency illustrates the last possibility for a problem where the proof is known.
+
+\sectiongap
+\section{Energy resolution and the chance of seeing a minimum}
+Even a perfectly accurate measurement of the energy need not favor the minimum. Define the diagonal operator $\mathcal E$ by $\mathcal E\ket j=q_j\ket j$. In quantum terminology a Hermitian operator specifies an \emph{observable}: its eigenvalues are the possible measured values. An ideal measurement of $\mathcal E$ on a uniform index state gives squared length $t$ with probability $c_t/M$, where $c_t=\#\{j:q_j=t\}$. Increasing the resolution separates close eigenvalues but does not increase their probability mass. Writing down $\mathcal E$ does not by itself supply a circuit measuring it.
+
+One implementation uses \emph{phase estimation}. Suppose a unitary $U$ satisfies $U\ket\psi=e^{2\pi i\varphi}\ket\psi$. The phase $\varphi$ is measured in turns and is defined modulo one. An extra register controls powers $U,U^2,U^4,\ldots$; an inverse Fourier transform converts their relative phases into an approximate binary encoding of $\varphi$. For a superposition of eigenvectors, this correlates the phase register with the corresponding eigenspaces. The algorithm must supply those controlled powers and choose a scale that distinguishes the energies modulo one. Merely stating that an energy can be resolved does not price this work.
+
+\paragraph{A resolving instrument and an unlikely outcome.}
+Consider $1024$ basis labels. One has energy $1$, the other $1023$
+have energy $1+2^{-12}$, and the prepared index state is uniform.
+Suppose controlled applications of $U=\exp(2\pi i(\mathcal E-I))$ are
+available, with $\mathcal E$ diagonal as just defined. Equivalently, $U\ket j=e^{2\pi i(q_j-1)}\ket j$. The two
+eigenphases, in turns, are $0$ and $1/4096$. An ideal phase-estimation
+circuit with twelve phase qubits reads either phase exactly because
+each has a twelve-bit binary representation. The minimum-energy phase $0$ still
+occurs with probability $1/1024$. On obtaining it, measuring the separate ten-qubit index register returns the minimizing label $j$. Reading the phase alone gives its energy, not its index. With $s$ independent preparations
+the chance of seeing it at least once is $1-(1023/1024)^s$, which first
+reaches one half at $s=710$. If the only primitive evolution is
+controlled-$U$, implementing the twelve powers by repetition uses
+$1+2+\cdots+2048=4095$ primitive applications per trial. A circuit
+that computes each power from a formula has a different cost. An
+accurate phase readout, the cost of those powers, and the probability
+weight initially present on the minimum-energy eigenspace are separate entries
+in the resource estimate.
+
+\sectiongap
+\section*{What the resource bound guarantees}
+\addcontentsline{toc}{section}{What the resource bound guarantees}
+A \emph{uniform} family of quantum circuits has a classical algorithm generating the circuit for each input length within the allowed construction time. In the class $\BQP$ these circuits have polynomial size, are generated in polynomial time, and answer a yes/no question correctly with probability at least $2/3$ on every input. A fixed set of efficiently described elementary operations keeps hidden computation out of the choice of gates. Independent repetitions and majority vote reduce the error exponentially in the number of runs. For a promise problem the guarantee applies to its stated yes and no sets. \cite{bv,watrouscomplex}
+
+The classes $\mathsf P$ and $\mathsf{BPP}$ use deterministic and bounded-error probabilistic polynomial time, respectively. Reversible classical computation and a measured $H\ket0$ implement deterministic logic and a fair coin. Hence $\mathsf P\subseteq\mathsf{BPP}\subseteq\BQP$. Neither inclusion between $\NP$ and $\BQP$ is known. For the lattice table, verifying $0<q(z)\le T$ witnesses an upper bound. The assertion that no shorter nonzero vector exists needs a coverage and search argument, an independent lower bound, or another certificate particular to the input. \cite{watrouscomplex,barak}
+
+The word \emph{exact} in exact SVP describes the optimization target: a shortest vector rather than an approximation to one. It does not alone say that an algorithm never errs. A bounded-error exact-SVP algorithm returns an actual shortest vector with a stated probability and may fail on the remaining runs. A zero-error algorithm must always return a correct answer; if its running time is random, a bound on its expectation is a separate guarantee. Checking a vector's squared length does not by itself turn the bounded-error search above into a zero-error method.
+
+A logical circuit also has an accuracy budget. Operator-norm error at most $\eta$ means that replacing a gate changes its output vector by at most $\eta$ on every unit input vector. If each of $s$ unitary gates is approximated this way, inserting the replacements one at a time and using the triangle inequality bounds the total state error by $s\eta$. Physical runtime further depends on qubit encoding, noise and error correction. A small classical simulation can check a predicted distribution or an arithmetic identity. An asymptotic extraction claim needs circuit size, input and output interfaces, precision and probability bounds even when every small simulation succeeds.
+
+\paragraph{Precision, output probability, and simulation memory.}
+For unitary gate approximations, the same projection inequality used in the one-copy argument bounds the change in an event probability by $2s\eta$. To keep that change at most $0.01$, it suffices to use $\eta\le1/(200s)$. With $s=10^{12}$ this bound asks for operator-norm approximation error at most $5\times10^{-15}$ per logical gate. It is a statement about approximating a mathematical circuit. Physical fault rates and error-correction overhead require a separate model.
+
+A direct classical state-vector simulation stores $2^m$ complex amplitudes for $m$ qubits. At sixteen bytes per complex number, the amplitude array alone uses $16$ MiB at $m=20$, $16$ GiB at $m=30$, and $16$ TiB at $m=40$. Special circuits can have more compact representations; these figures describe the full-array method. A small simulation is valuable for checking the worked probabilities in this article. The exponential size of that simulator's array does not prove that its quantum circuit solves a difficult task, nor that a useful output can be extracted efficiently.
+
+\clearpage
+\section*{Notation and glossary}
+\addcontentsline{toc}{section}{Notation and glossary}
+\begin{longtable}{@{}p{0.25\linewidth}p{0.71\linewidth}@{}}
+\toprule
+Term or symbol & Meaning in this article\\
+\midrule\endhead
+Configuration & Everything needed to specify a current classical state, including memory and head position for a Turing machine.\\
+Witness & A finite string allowing a verifier to certify a yes instance.\\
+$q_j$, $\ket{q_j}$ & A numerical squared length, and the basis vector labelled by its fixed-width encoding. The number is a label, not an amplitude.\\
+$\ket\psi$, $\bra\psi$ & A column vector and its conjugate transpose. A bit string in a ket specifies a basis vector; $\psi$ may name a general superposition. For unit $s$, $\ket s\bra s$ projects onto its span.\\
+Amplitude and phase & A complex coefficient and its angle. Its squared modulus gives a basis measurement probability. Relative phases affect interference.\\
+Unitary gate & A linear map $U$ with $U^*U=I$. Its inverse is $U^*$.\\
+Tensor product & State space of a composite register. A pure state is entangled if it cannot be expressed as a product across the indicated split.\\
+Clean register; uncompute & A register initially in its all-zero basis state; reverse a computation using its inverse gates.\\
+Flag; controlled operation & An extra bit recording a test; an operation applied when a control bit is $1$, extended to superpositions by linearity.\\
+Measurement & A procedure yielding a classical outcome with Born-rule probability and leaving the corresponding conditional state.\\
+Oracle query & One permitted interface call. The cost to implement that interface belongs to any end-to-end gate bound.\\
+Uniform circuit family & Circuits generated by a single algorithm within the specified construction time bound.\\
+$\PP,\NP,\BPP,\BQP$ & Polynomial-time decision classes for deterministic, nondeterministic, bounded-error probabilistic and bounded-error quantum computation.\\
+\bottomrule
+\end{longtable}
+
+\subsection*{Further reading}
+Rabin and Scott give the original deterministic simulation of nondeterministic automata \cite{rabin}. Watrous develops quantum circuits and bounded-error computation with particular care about measurement and circuit generation \cite{watrousintro,watrouscomplex}. Grover and Shor make good companion readings. In Grover's search the marking operation distinguishes an unknown subset, while in Shor's order finding the modular computation supplies a function constant on arithmetic progressions \cite{grover,shor}.
+
+\clearpage
+\begin{thebibliography}{10}\small\setlength{\itemsep}{3pt}
+\bibitem{rabin} M. O. Rabin and D. Scott. \href{https://doi.org/10.1147/rd.32.0114}{Finite Automata and Their Decision Problems}. \emph{IBM Journal of Research and Development} 3 (1959), 114--125.
+\bibitem{barak} B. Barak. \href{https://introtcs.org/public/index.html}{Introduction to Theoretical Computer Science}. Open textbook, chapters on nondeterministic computation and quantum computing.
+\bibitem{watrousintro} J. Watrous. \href{https://cs.uwaterloo.ca/~watrous/Papers/IntroductionQuantumCircuits.pdf}{An Introduction to Quantum Information and Quantum Circuits}. Lecture notes (2011).
+\bibitem{bv} E. Bernstein and U. Vazirani. \href{https://doi.org/10.1137/S0097539796300921}{Quantum Complexity Theory}. \emph{SIAM Journal on Computing} 26 (1997), 1411--1473.
+\bibitem{watrouscomplex} J. Watrous. \href{https://cs.uwaterloo.ca/~watrous/Papers/QuantumComputationalComplexity.pdf}{Quantum Computational Complexity}. In \emph{Encyclopedia of Complexity and Systems Science}, Springer (2009), 7174--7201.
+\bibitem{grover} L. K. Grover. \href{https://arxiv.org/abs/quant-ph/9605043}{A Fast Quantum Mechanical Algorithm for Database Search}. \emph{STOC} (1996), 212--219.
+\bibitem{bhmt} G. Brassard, P. H\o yer, M. Mosca and A. Tapp. \href{https://arxiv.org/abs/quant-ph/0005055}{Quantum Amplitude Amplification and Estimation}. \emph{Contemporary Mathematics} 305 (2002), 53--74.
+\bibitem{bbbv} C. H. Bennett, E. Bernstein, G. Brassard and U. Vazirani. \href{https://arxiv.org/abs/quant-ph/9701001}{Strengths and Weaknesses of Quantum Computing}. \emph{SIAM Journal on Computing} 26 (1997), 1510--1523.
+\bibitem{dh} C. D\"urr and P. H\o yer. \href{https://arxiv.org/abs/quant-ph/9607014}{A Quantum Algorithm for Finding the Minimum}. Preprint (1996, revised 1999), Theorem~1.
+\bibitem{shor} P. W. Shor. \href{https://arxiv.org/abs/quant-ph/9508027}{Polynomial-Time Algorithms for Prime Factorization and Discrete Logarithms on a Quantum Computer}. \emph{SIAM Journal on Computing} 26 (1997), 1484--1509.
+\end{thebibliography}
+\end{document}

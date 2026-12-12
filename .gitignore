@@ -224,17 +224,17 @@ __marimo__/
 
 # Local lattice research dependencies and Lean products
 __pycache__/
-lean/build/
+formalization/build/
 *.olean
 *.ilean
 *.olean.private
 *.olean.server
 .lake/
-research_sources/formal-math/
-research_sources/anthropic_lattices/
+references/formal-math/
+references/anthropic_lattices/
 .DS_Store
 
-!research_sources/published_axioms.log
+!references/published_axioms.log
 
 # Manuscript builds and local research dependencies
 *.aux
@@ -242,5 +242,5 @@ research_sources/anthropic_lattices/
 *.fls
 *.synctex.gz
 *.toc
-/manuscript/**/*.log
-/manuscript/**/*.out
+/manuscripts/**/*.log
+/manuscripts/**/*.out

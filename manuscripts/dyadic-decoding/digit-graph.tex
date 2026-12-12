@@ -1,0 +1,115 @@
+\section{Shortest vectors in two strings of power digits}
+\label{sec:digit-graph}
+
+For a string \(x=(x_0,\ldots,x_{n-1})\in\Z^n\), write
+\(x(m)=\sum_{j<n}x_jm^j\). The digits are unrestricted integers and
+their squared cost is \(\sum_jx_j^2\). Coupling two such strings by a
+public multiplier changes the scope of exact shortest-vector search.
+
+\begin{theorem}\label{thm:digit-graph}
+Fix the ring rank \(r\). An integral invariant exact-SVP instance of
+rank \(r\) over \(R=\Z[\zeta]\), with \(\zeta=\zeta_{2n}\) and
+dyadic \(n\ge2\), reduces in deterministic polynomial time to
+\[
+ \min_{(x,e)\ne0}\ \sum_{i=1}^r(\|x_i\|^2+\|e_i\|^2),
+ \qquad e(m)\equiv A x(m)\pmod N .
+\]
+Here \(x_i,e_i\in\Z^n\), evaluation is componentwise, and
+\(A\in\operatorname{GL}_r(\Z/N\Z)\). The base \(m=3^k\) has
+\(k\) a power of two, \(N=(m^n+1)/2\), and each string has the
+standard length \(n=\lceil\log_m N\rceil\). Every shortest output
+decodes to a shortest input. At rank one there are exactly two strings
+and one invertible integer multiplier.
+\end{theorem}
+
+\begin{proof}
+Use the coefficient-metric reduction to obtain a full submodule
+\(L\subseteq R^r\) of index \(D\). The systematic-graph construction
+computes \(U\in\operatorname{Mat}_r(\Q(\zeta))\) such that
+\(L=\{x\in R^r:Ux\in R^r\}\). Its rows are obtained from
+\(r\) generators of the finite dual quotient \(L^*/R^r\).
+Each row image \(F_i=R+\sum_j U_{ij}R\) has \([F_i:R]\mid D\), since
+\(R^r/L\) surjects onto \(F_i/R\). Any nonzero \(y\in F_i\) then has
+\(\|y\|\ge D^{-1/n}\), by \(yR\subseteq F_i\) and the
+arithmetic--geometric mean inequality on \(|\tau(y)|^2\).
+\href{../../notes/COEFFICIENT_REDUCTION.md}{Coefficient reduction.}
+\href{../../notes/DYADIC_GRAPH_LIFT.md}{Factor-free construction of the dual checks.}
+
+Put \(g=(m-\zeta)/(1-\zeta)=1+\frac{m-1}{2}\sum_{j<n}\zeta^j\).
+It evaluates to \(N\) at \(m\) and has field norm \(N\), so \(gR\)
+is precisely the kernel of the surjection \(R\to\Z/N\Z\) given by
+evaluation. Furthermore \(\|g^{-1}\|_{\rm op}\le2/(m-1)\) by the
+embedding formula for the coefficient norm. Dividing the modulus by
+two gives \(m^{n-1}<N\le m^n\). At modulus \(m^n+1\) the standard
+length would be \(n+1\), and the string for \(1+X^n\) would give
+a universal vector of squared length two.
+
+Let \(B\ge1\) be an integral upper bound for the squared minimum of
+\(L\), for instance a basis vector's squared norm. Round \(gU\)
+coefficientwise to an integral matrix \(P\), and put \(E=P-gU\).
+Then \(\|E\|_{\rm op}\le C=rn\), by the absolute coefficient sums
+of its convolution blocks. For an integer \(a\ge16C(B+2)\), let
+\(H=aI_r+P\), \(K_a=1+a^2\), and \(T_a=K_a(B+1/2)\).
+The desired digit congruence with \(A=H(m)\bmod N\) is exactly
+\(e=Hx-gz\) for some \(z\in R^r\). An \(x\in L\) has the lift
+\(z=Ux\), \(e=(aI_r+E)x\), whose squared cost differs from
+\(K_a\|x\|^2\) by at most \(\Delta\|x\|^2\), where
+\(\Delta=2aC+C^2\) and \(\Delta(B+2)<K_a/4\).
+Conversely, on every word of cost below \(T_a\),
+\[
+ \|Ux-z\|\le\frac{2(1+a+C)\sqrt{T_a}}{m-1}<D^{-1/n},
+\]
+where we choose \(m\) for the strict inequality. The row separation
+forces \(z=Ux\). Every input word through \(B\) lifts below \(T_a\),
+and \((K_a-\Delta)(B+1)>T_a\) puts every word below \(T_a\) in
+one of these lifts. Their integral squared lengths are ordered by
+disjoint intervals of radius \(K_a/4\) around successive multiples
+of \(K_a\). Projection recovers a shortest vector of \(L\).
+
+It remains to choose \(a,m\) while making \(A\) invertible.
+Try the \(2kn\) consecutive values of \(a\) starting at \(16C(B+2)\).
+Every prime \(p\mid N\) is odd, and \(3\) has order exactly \(2kn\)
+modulo \(p\), since \(kn\) is a power of two and \(3^{kn}=-1\bmod p\).
+Thus \(p\ge2kn+1\). The monic polynomial \(\det(aI_r+P(m))\)
+rules out at most \(r\) candidates per prime. Their total is less
+than \(2kn\) as soon as \(2\log(2kn+1)>r\log3\), because
+\(\log N<kn\log3\). A gcd test finds an admissible value without
+factoring \(N\). Double \(k\) from one until this size condition and
+the strict separation above hold for the largest candidate \(a\).
+The required lower bound on \(3^k-1\) is polynomial in
+\(k,n,B,D^{1/n}\), so \(k=O_r(1+\log n+\log(B+2)+(\log D)/n)\).
+All tests can use integer powers. The starting construction gives
+\(B,D,U\) of polynomial bit length. Here \(\log N=O(nk)\) and
+evaluation at \(m\) adds \(O(nk+\log n)\) bits to the coefficient
+lengths, so the evaluations and gcd tests have polynomial bit cost.
+\end{proof}
+
+For a coefficient ideal of index \(p=2^{O(n)}\), including a native
+split prime, the reduction even has \(m=n^{O(1)}\). Indeed, for
+\(u=\lceil p^{1/n}\rceil\), the \((u+1)^n>p\) words in
+\(\{0,\ldots,u\}^n\) give a nonzero difference in the ideal of
+squared length at most \(nu^2=O(n)\). This supplies \(B\) without
+finding the collision. At fixed base every two-string instance already
+contains the carry \((m,-1,0,\ldots,0)\) in either string, so
+enumerating through squared radius \(m^2+1\) takes
+\((2rn)^{O(m^2)}\poly(\beta)\) time for input bit length \(\beta\).
+
+Conversely, because \(N\mid m^n+1\), the coupled digit constraint is
+an \(R\)-submodule of \(R^{2r}\) in its coefficient metric.
+Consequently a uniform quasipolynomial algorithm for these variable-base
+systems at every fixed \(r\) is equivalent to such an algorithm for
+unrestricted fixed-ring-rank SVP. The fixed-base CVP hardness in
+Theorem~\ref{thm:two-strings} concerns a different optimization problem.
+For the output here \(\gcd(m,N)=1\), so the residual modulus in
+Theorem~\ref{thm:digit-filtration} is all of \(N\). The reduction
+also gives no uniform bound on the slope height in
+Proposition~\ref{prop:digit-pair-slope}. A quasipolynomial algorithm
+for these general outputs remains open.
+
+In a degree-eight check at the split prime \(113\), the construction
+used \(m=3^{32}\), \(a=2304\). The coupled minimum was
+\(26{,}546{,}694\). Dividing by \(1+a^2\) and rounding gave the
+native squared minimum five. Exact enumeration found 16 coupled
+minimizers and 32 native ones. The projection retains a shortest
+witness even when some ties separate.
+\href{../../code/experiments/coupled_digits.py}{Exact replay.}

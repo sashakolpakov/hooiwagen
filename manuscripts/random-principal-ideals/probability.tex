@@ -1,0 +1,146 @@
+\section{The typical spectrum and the cost of exact enumeration}
+\label{sec:random-principal-probability}
+
+Write $f=\sum_{a=0}^{n-1}\xi_a X^a$, where $n$ is a power of two and
+the $\xi_a$ are independent copies of a bounded, centered integer
+variable with variance $v>0$. At each root $\omega$ of $X^n+1$ put
+$Z_\omega=f(\omega)/\sqrt{nv}$, $w_\omega=|Z_\omega|^2$ and
+$s_\omega=w_\omega+w_{-\omega}$. Averages below run over all $n$ roots.
+With natural logarithms, the empirical moments satisfy
+\begin{equation}
+\label{eq:filter-spectrum}
+\begin{gathered}
+ \av\log w\longrightarrow-\gamma,\qquad
+ \av\log s\longrightarrow1-\gamma,\qquad
+ \av s\longrightarrow2,\qquad \av s^2\longrightarrow6,\\
+ \av w\longrightarrow1,\qquad
+ (\av w^{-1})/\log n\longrightarrow1 .
+\end{gathered}
+\end{equation}
+in probability, where $\gamma$ is Euler's constant. The exceptional event $f=0$ is
+included in the failure probability.
+
+\paragraph{Small values of a Fourier coefficient.}
+Uniformly in $\omega$ and $n^{-1}\le u\le1$,
+\begin{equation}
+ \Pr(|Z_\omega|\le u)\le C u^2.                         \label{eq:filter-disk}
+\end{equation}
+All unspecified constants depend only on the coefficient law.
+For $Y=\xi_0/\sqrt v$ choose two atoms a distance $b>0$ apart.
+Expanding $|\mathbf E e^{itY}|^2$ using an independent copy gives
+\[
+ |\mathbf E e^{itY}|\le\exp[-c\,\operatorname{dist}(bt,2\pi\mathbf Z)^2].
+\]
+For the planar characteristic function $\phi$ of $Z_\omega$ the
+arguments of these factors are $q\cos\theta_a$, where
+$q=|\eta|/\sqrt n$ and the $\theta_a$ form an equally spaced grid
+modulo $\pi$. Indeed every odd exponent of a $2n$th root is coprime to
+$n$. For $q\le q_0$ with $bq_0<1$, the identity
+$\sum_a\cos^2\theta_a=n/2$ gives $|\phi(\eta)|\le e^{-c|\eta|^2}$.
+For $q_0\le q\le3\sqrt n$, an interval next to a perpendicular
+direction has $q|\cos\theta|\in[q_0/4,q_0/2]$. Its length is at least
+$q_0/(4q)$, so it contains at least $c n/q$ grid points for large $n$.
+Their factors give $|\phi(\eta)|\le e^{-c\sqrt n}$.
+The product of $(\sin t/t)^2$ in the two real coordinates majorizes a
+positive constant on the unit disk and has bounded Fourier transform
+supported in $[-2,2]^2$. Scaling and Fourier inversion bound the
+probability in \eqref{eq:filter-disk} by
+$C u^2\int_{|\eta|\le3/u}|\phi(\eta)|\,d\eta$. The integral is
+bounded by the preceding estimates.
+
+\paragraph{The sum at two embeddings.}
+For any fixed number of distinct frequencies modulo complex
+conjugation, the corresponding real and imaginary coordinates converge
+jointly to independent normals of variance $1/2$. Their covariance
+matrix is exactly $I/2$ by Fourier orthogonality, and the independent
+summands have size $O(n^{-1/2})$, so the triangular-array central limit
+theorem applies along every sequence of such frequencies. For $n\ge4$,
+$\omega$ and $-\omega$ are distinct modulo conjugation. For a bounded
+continuous function of $(w_\omega,w_{-\omega})$, its empirical average
+therefore converges in probability to its expectation on two
+independent mean-one exponentials. Indeed, in the variance sum all
+but $O(n)$ of the $n^2$ pairs of summands use disjoint conjugacy classes
+and have covariance $o(1)$ uniformly.
+
+The normalized real and imaginary sums have uniform Gaussian tail
+bounds by boundedness and independence. This controls all fixed
+positive moments. For the lower logarithmic tail, \eqref{eq:filter-disk}
+gives $\Pr(\min_\omega w_\omega<n^{-2})=O(n^{-1})$.
+Above this cutoff, the expected contribution of the negative logarithm
+in excess of $L$ is bounded by $\int_L^{2\log n}Ce^{-u}\,du$.
+The same bound applies to $s\ge w$. Truncation now permits the
+logarithms and second moments in \eqref{eq:filter-spectrum}. The sum of
+two mean-one exponentials has density $xe^{-x}$ on $x>0$. Integration
+against this density and against $e^{-x}$ gives the four limits in
+the first line. Parseval gives $\av w=\sum_a\xi_a^2/(nv)\to1$.
+In particular $\av\log(1+w_\omega/w_{-\omega})\to1$.
+The empirical law of $w_\omega/s_\omega$ tends weakly in probability
+to the uniform law on $[0,1]$, by the ratio of one exponential to
+the sum of the two. The only discontinuity is at the origin, a set of
+limiting probability zero. For $z=h+\tau h$
+with $h=c f\bar f$ and $g=\GM(z)$ this gives
+$g/(cnv)\to g_*=e^{1-\gamma}$ and $\av z/g\to2/g_*<1.32$.
+The squared distance from $z$ to the rationally approximable center
+$4g/3$, divided by $g^2$, converges to
+$2/g_*^2+(2/g_*-4/3)^2<(20/21)^2$.
+
+\paragraph{The reciprocal moment.}
+Let $S_t=\av e^{-t w_\omega}$ and $T=n/(\log n)^2$.
+To control its integral, collect either one Fourier value or two
+distinct nonconjugate values in a real vector of dimension $m=2$ or
+$4$. For $|\eta|\le c_0\sqrt n$ its characteristic function differs
+from $e^{-|\eta|^2/4}$ by at most
+$C n^{-1/2}|\eta|^3e^{-c|\eta|^2}$. Indeed the sum of the cubic
+remainders in the logarithms of the individual factors is at most
+$C|\eta|^3/\sqrt n$. For small fixed $c_0$ the real parts of both
+logarithms are at most $-c|\eta|^2$ by orthogonality. Integrating the
+exponential along the segment between the logarithms gives the bound.
+The Fourier transform of $e^{-t|x|^2}$ is a constant times
+$t^{-m/2}e^{-|\eta|^2/(4t)}$. Its mass outside this disk is
+$O(e^{-c n/t})$ for $1\le t\le T$. Inside, the preceding error is
+integrable. Thus
+\[
+ \mathbf E S_t=(1+t)^{-1}+O(n^{-1/2}/t+e^{-cn/t}),\qquad
+ \operatorname{Var}S_t=O\bigl((nt)^{-1}+n^{-1/2}t^{-2}+e^{-cn/t}\bigr).
+\]
+For the variance, the four-dimensional Gaussian has independent
+blocks, so a nonconjugate pair contributes error
+$O(n^{-1/2}t^{-2}+e^{-cn/t})$. The at most $2n$ remaining pairs each
+contribute $O(1/t)$. The $L^2$ triangle inequality bounds the standard
+deviation of $\int_1^T S_t\,dt$ by
+$O(\sqrt{T/n}+n^{-1/4}\log T+T e^{-cn/(2T)})=o(1)$. Its mean is
+$\log T+O(1)$.
+
+Set $b_n=1/(n\log n)$. With probability $1-O(1/\log n)$ every
+$w_\omega\ge b_n$ by \eqref{eq:filter-disk}. To recover
+$1/w=\int_0^\infty e^{-tw}\,dt$, the range $[0,1]$ costs at most one.
+The expected remaining tail $e^{-Tw}/w$ on $w\ge b_n$ is
+$O(1+\log(1/(Tb_n)))=O(\log\log n)$ per frequency. To see this, use
+\eqref{eq:filter-disk} on successive doubling intervals starting at
+$b_n$ up to $1/T$. Above $1/T$ the interval contributions up to $1$
+decay as $O(e^{-2^j})$, and $w\ge1$ costs at most one. Markov's
+inequality at $\epsilon\log n$ for each fixed $\epsilon>0$ proves the
+last limit in \eqref{eq:filter-spectrum}.
+
+\paragraph{Counting the exact search.}
+In the recovered rotation basis let $H$ be the rational Gram matrix.
+Its diagonal is constant $a$, and that of $H^{-1}$ is constant $b$.
+The spectral formula gives $ab=(\av w)(\av w^{-1})$, independent of
+the common scale. The dual coordinate covector has norm $\sqrt b$,
+vanishes on the preceding basis vectors and takes value one on the
+current vector. Thus each squared Gram--Schmidt length is at least $1/b$.
+In exact Fincke--Pohst enumeration through squared radius $a$, moving
+$j\ne0$ integers away from the nearest choice at a coordinate costs
+at least $(|j|-1/2)^2/b\ge |j|/(4b)$. Fix a tie convention.
+Every feasible prefix is specified by its level and at most
+$\lfloor4ab\rfloor$ signed unit displacements at named coordinates.
+Padding with a null symbol bounds their number by
+$(n+1)(2n+1)^{\lfloor4ab\rfloor}$. Rational square completion and
+integer interval endpoints cost polynomially many bit operations per
+prefix in the written input size. The cap contains a full basis.
+Sorting the output by squared length gives the whole first shell and
+independent witnesses for all successive minima. By
+\eqref{eq:filter-spectrum}, $ab\le3\lceil\log_2(2n)\rceil$ with
+probability tending to one. On each input passing this computable
+test the enumeration costs $\exp(O(\log^2(2n)))$ times a polynomial
+in the input length.

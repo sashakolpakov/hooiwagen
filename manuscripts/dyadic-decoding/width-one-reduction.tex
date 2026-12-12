@@ -1,0 +1,102 @@
+\section{One coefficient lag suffices for unrestricted fixed-rank SVP}
+\label{sec:width-one-reduction}
+
+The running time in Theorem~\ref{thm:voronoi-width} depends on both
+the range of the interactions and the size of the coordinate lists.
+The following reduction explains the role of the latter parameter.
+Write \(R=\Z[\zeta]\), where \(\zeta=\zeta_{2n}\) and \(n\ge2\) is a
+power of two, and use the ordinary coefficient norm. A systematic
+graph for \(H\in R^{r\times r}\) and an integer \(Q\ge1\) is
+\[
+   \Gamma_H(Q)=\{(x,e)\in R^{2r}:e=H(\zeta)x+Qz,\ z\in R^r\}.
+\]
+Write each entry of \(H\) as its polynomial of degree less than \(n\).
+Thus \(H(m)\) at an integer \(m\) is an ordinary integer matrix.
+
+\begin{theorem}\label{thm:width-one-reduction}
+From \(\Gamma_H(Q)\) one can construct, in deterministic polynomial
+time, a free module of the same ring rank \(2r\) with an integral
+Gram matrix coupling only equal or cyclically adjacent coefficient
+positions. Every shortest vector of the output gives a shortest
+vector of the input. Its squared minimum determines the input squared
+minimum by one rounding operation.
+\end{theorem}
+
+\begin{proof}
+Let \(B\) be an integral upper bound on the source squared minimum
+\(\mu\). One can always take \(B=Q^2\), using \(x=0\) and a unit
+coordinate of \(z\). Compute an integer \(C\ge\|H(\zeta)\|_{\rm op}\)
+in the coefficient metric. For example, the square root of the
+product of the maximum absolute row sum and column sum of the
+coefficient matrix is such a bound after rounding up. Take the least
+multiple \(m\) of \(Q\) at least \(16(1+C)(B+1)\). Use the ordinary
+coefficient metric on the image of the matrix
+\[
+    V_m=\begin{pmatrix}
+        m I_r&0\\ m H(m)& Q(m-\zeta)I_r
+    \end{pmatrix}.
+\]
+Its nonzero block triangular determinant gives an \(R\)-basis of
+rank \(2r\). The entries have only exponents \(0,1\).
+Consequently the Hermitian Gram matrix \(V_m^*V_m\) has only exponents
+\(-1,0,1\), which is the stated bandwidth.
+
+The polynomial matrix \(L(X)=(H(m)-H(X))/(m-X)\) is integral.
+The substitution \(z=y+(m/Q)L(\zeta)x\) is an invertible integral
+change of coordinates. With \(e=H(\zeta)x+Qz\), direct multiplication gives
+\[
+       V_m(x,y)=\bigl(mx,\ me-\zeta(e-H(\zeta)x)\bigr).
+\]
+This bijects the source and output lattices. After division by \(m\)
+the displayed map differs from the identity by an operator of norm at
+most \(\delta=(1+C)/m\), since multiplication by \(\zeta\) preserves
+length. Thus an original squared length \(a\) is carried into
+\([m^2(1-\delta)^2a,m^2(1+\delta)^2a]\).
+The next possible original value after \(\mu\) is at least \(\mu+1\).
+The two bounds separate because
+\[
+ (1-\delta)^2(\mu+1)-(1+\delta)^2\mu
+             =1-(4\mu+2)\delta+\delta^2>0 .
+\]
+For the output squared minimum \(\nu\) the error
+\(\lvert \nu/m^2-\mu\rvert\) is at most
+\((2\delta+\delta^2)B<1/2\), proving the rounding claim. A witness in
+output basis coordinates \((x,y)\) gives \(z\) and \(e\) by the
+displayed substitution. For a witness in physical coordinates
+\((u,v)\), recover \(x=u/m\) and solve
+\((m-\zeta)e=v-\zeta H(\zeta)x\).
+
+The bit lengths of \(B,C,m\) are polynomial in the graph input
+length \(\beta\) using \(B=Q^2\). Evaluating a degree-\((n-1)\)
+polynomial at \(m\) adds at most \(O(n\log m+\log n)\) bits to
+the maximum coefficient length. The divided differences and the
+Gram matrix have polynomial bit length as well.
+\end{proof}
+
+The supporting systematic-graph reduction sends an arbitrary integral
+invariant input of fixed ring rank \(r\), including a projective
+module given by its Gram matrix and scalar action, to one such graph
+of rank \(2r\) at the same conductor. A bandwidth-one solver with a
+uniform \(n^{O_r(\log n)}\poly_r(\beta)\) bound would therefore give
+that bound for unrestricted fixed-rank exact SVP. The reverse
+implication follows because the bandwidth-one inputs are themselves
+invariant metric instances.
+\href{../../notes/DYADIC_GRAPH_LIFT.md}{Proof of the systematic-graph reduction.}
+
+\paragraph{Exact checks.}
+At \(Q=3\), independent enumeration on the two sides gives the
+following results. The last two columns count shortest vectors.
+\[
+\begin{array}{rrrcrrrr}
+ n&r&m&\text{bandwidth change}&\mu&\nu&
+        \text{source}&\text{output}\\ \hline
+ 8&1&1920&4\ \text{to}\ 1&3&11{,}059{,}227&16&16\\
+ 4&2&1761&2\ \text{to}\ 1&3&9{,}303{,}372&16&8
+\end{array}
+\]
+All output minima decode to squared length three. The second example
+shows that the reduction can separate tied source vectors. With
+\(n=4\), \(H(X)=4(3-X)\) and \(Q=m=3\), the bound on \(m\) fails.
+The source minimum is two, but the output minima decode to squared
+length 17.
+\href{../../code/experiments/width_one_graph_replay.py}{Exact enumeration and input data.}

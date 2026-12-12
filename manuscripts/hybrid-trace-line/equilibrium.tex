@@ -1,0 +1,100 @@
+\section{The two tests cover every feasible distribution}\label{sec:measure}
+
+\begin{theorem}\label{thm:law}
+If a probability law \(\mu\) on \([0,\infty)\) has \(\int x\,d\mu\le C=1.733615\) and \(\mathcal L(\mu):=\int\log x\,d\mu\ge0\), then
+\[
+           \cE(\mu)<-10^{-8}\quad\text{or}\quad
+           \Jfun(\mu)<\log2-1/2500 .
+\]
+\end{theorem}
+
+The extremal law for the ordinary trace bound has energy zero, but its maximum-log statistic is strictly below \(\log 2\). We quantify how much this statistic can move when the mean cap increases. Finite mean controls all positive logarithmic tails, and the log constraint bounds the absolute logarithmic moment. We may assume \(\cE(\mu)>-\infty\) throughout the proof.
+
+\subsection{A weighted equilibrium estimate}
+
+Let
+\[
+ c(v)=\sqrt e\,(1+v)^{(1-v)/2}v^{v^2/(2(1+v))},\qquad
+ u=\arg\max_{v>0}c(v),\quad c_*=c(u).
+\]
+For \(\ell(v)=\log c(v)\) one has \(\ell''(v)=\log v/(1+v)^3\); the first derivative starts at \(1/2\), is negative at 1 and tends to zero from below. Thus the maximizer is unique. Set \(y=1/(1+u)\), \(s=\sqrt y\), \(\lambda=(1+u)/c_*\), and \(a=c_*(1-s)^2,\ b_+=c_*(1+s)^2\). Let \(\rho\) be the probability measure with density
+\[
+          \frac{\lambda}{2\pi x}\sqrt{(b_+-x)(x-a)}
+                       \quad (a<x<b_+).
+\]
+This is the Laguerre equilibrium density, or the law of \(c_*\) times a mean-one Marchenko--Pastur variable of aspect \(y\) \cite[Section 5.2]{cmoss}. It describes a deterministic extremal problem. The lattice input has no randomness assumption.
+
+Write \(U(x)=\int\log|x-t|\,d\rho(t)\), and let \(\Psi(x)=2U(x)-\lambda x+u\log x\). The Cauchy transform is
+\begin{equation}
+       \int\frac{d\rho(t)}{z-t}
+          =\frac{\lambda z-u-\lambda\sqrt{(z-a)(z-b_+)}}{2z},       \label{eq:cauchy}
+\end{equation}
+with the square root asymptotic to \(z\) at infinity. Its jump gives the displayed density, the apparent pole at zero is removable, and its expansion begins with \(z^{-1}+c_*z^{-2}\). This verifies normalization and mean. The real boundary value of \eqref{eq:cauchy} gives \(2U'(x)=\lambda-u/x\) in the support interior. Hence \(\Psi\) is constant there, say \(q_0\), and is continuous at the endpoints. Off the support its derivative is \(-\lambda\sqrt{(x-a)(x-b_+)}/x\) with the same branch. This is positive below \(a\) and negative above \(b_+\). Therefore
+\[
+             Q(x)=q_0-\Psi(x)\ge0,\qquad Q=0\quad\text{on }[a,b_+] .
+\]
+
+For the exact normalization of this estimate put \(x_\theta=c_*(1+y-2s\cos\theta)\) on \(0\le\theta\le\pi\). The measure becomes \(2\sin^2\theta\,d\theta/(\pi(1+y-2s\cos\theta))\). The Poisson kernel series gives its cosine moments
+\[
+ m_1=s/2,\qquad m_j=-(1-y)s^{j-2}/2\quad(j\ge2).
+\]
+Indeed its angular density is \((1-\cos2\theta)/[\pi(1-2s\cos\theta+s^2)]\). Expanding the logarithm of \(|x_\theta-x_\phi|\) by the Fourier series of \(\log|2\sin(t/2)|\) yields
+\[
+ U(x_\theta)=\log(c_*s)-2\sum_{j\ge1}m_j\cos(j\theta)/j,\quad
+ \log x_\theta=\log c_*-2\sum_{j\ge1}s^j\cos(j\theta)/j .
+\]
+Abel regularization justifies the kernel expansion at a logarithmic singularity. The angular density is bounded, and the integrated series converges absolutely. Integrating once more gives
+\begin{align*}
+  \mathcal L(\rho)&=\log c_*-1-u\log(1-y),\\
+  \cE(\rho)&=\log(c_*s)-y/2+(u^2/2)\bigl(\log(1-y)+y\bigr).
+\end{align*}
+Substitution of \(c(u)\) shows \(\cE(\rho)+u\mathcal L(\rho)=0\). In fact \(\mathcal L(\rho)=-(1+u)\ell'(u)=0\), so each term vanishes.
+
+For \(\sigma=\mu-\rho\) put \(D=-\cE(\sigma)\), using the signed logarithmic energy. The cross-energy is finite since \(\rho\) has bounded, compactly supported density. Expanding \(D\), then integrating \(Q\), now gives the identity
+\begin{equation}
+    D+\cE(\mu)+\int Q\,d\mu
+        =\lambda\left(\int x\,d\mu-c_*\right)-u\mathcal L(\mu).
+                                                                   \label{eq:variational}
+\end{equation}
+For \(x>b_+\), equation~\eqref{eq:cauchy} also gives \(Q'(x)=\lambda\sqrt{(x-a)(x-b_+)}/x\). The numerical bounds below give \(b_+<6.2,\ \lambda>0.75\). Thus at \(x\ge9\), \(Q'(x)\ge\lambda(x-b_+)/x>2/x\), and
+\begin{equation}
+                          2\log^+(x/9)\le Q(x).                   \label{eq:guard}
+\end{equation}
+
+\subsection{Controlling the larger of two embeddings}
+
+Set \(K_0(x,z)=\log\max(x,z)\). This is the logarithmic interaction of the two radii after independent uniform rotations in the complex plane. For signed measures of total mass zero and finite absolute logarithmic moment, define \(\langle\omega,\eta\rangle_0=-\iint K_0\,d\omega\,d\eta\). It is a positive semidefinite form. In log-radius coordinates, the linear terms of \(\max(v,w)=(v+w+|v-w|)/2\) cancel. The remaining form is \(\int F_\omega(t)F_\eta(t)\,dt\), where the two functions are the cumulative signed masses in log-radius coordinates. This follows by integrating the indicator that \(t\) lies between \(v\) and \(w\).
+
+Moreover \(D_0=\langle\sigma,\sigma\rangle_0\le D\). Indeed for \(v=\log x,w=\log z\),
+\[
+           K_0(x,z)-\log|x-z|
+              =\sum_{j\ge1} e^{-j|v-w|}/j .
+\]
+Each summand is positive semidefinite on signed measures, because the Fourier transform of \(e^{-j|v|}\) is \(2j/(j^2+\xi^2)\). The series is integrable against \((\mu+\rho)^{\otimes2}\) by the finite energies and absolute log moments. Integration against \(\sigma^{\otimes2}\) proves the claim, including \(D\ge0\).
+
+Take \(R_0=9>b_+\) and \(\eta=\rho-\delta_{R_0}\), where \(\delta_{R_0}\) is a point mass at that radius. Its squared norm is \(\log R_0-\Jfun(\rho)\). Expansion of \(\Jfun(\mu)\) at \(\rho\), followed by Cauchy--Schwarz, gives
+\begin{align*}
+ \Jfun(\mu)
+ &=\Jfun(\rho)-2\langle\sigma,\eta\rangle_0-D_0
+                        +2\int\log^+(x/R_0)\,d\mu(x)\\
+ &\le \Jfun(\rho)+2\sqrt{D(\log 9-\Jfun(\rho))}+\int Q\,d\mu .
+\end{align*}
+Here the positive tail is controlled by \eqref{eq:guard}. If \(\cE(\mu)\ge-10^{-8}\), equation~\eqref{eq:variational} gives \(D+\int Q\,d\mu\le S=\lambda(C-c_*)+10^{-8}\). Therefore
+\begin{equation}
+     \Jfun(\mu)\le \Jfun(\rho)+2\sqrt{S(\log9-\Jfun(\rho))}+S .   \label{eq:stable}
+\end{equation}
+
+\subsection{A reproducible enclosure}
+
+The following bounds suffice for \eqref{eq:stable}. The accompanying program \texttt{certificate.py} verifies them by outward-rounded ball arithmetic using Arb \cite{arb}.
+\[
+\begin{array}{c@{\qquad}c}
+1.73361051698<c_*<1.73361051699&
+ 0.75<\lambda<0.76\\
+1/50<a<b_+<6.2&
+ 0.6879719657<\Jfun(\rho)<0.6880398527 .
+\end{array}
+\]
+The derivative of \(\ell\) has opposite signs at \(0.31448086940763459\) and \(0.31448086940763460\). The program evaluates \(c(u)\) on that entire interval. To enclose \(\Jfun(\rho)\), divide \([0,\pi]\) into \(2^{19}\) equal cells. On each one enclose \(\log x_\theta\) and its mass \(p_i\) using the angular density above, evaluated with
+\(1+y-2s\cos\theta=(1-s)^2+4s\sin^2(\theta/2)\).
+The probability that the larger of two draws lies in cell \(i\) is \(p_i(p_i+2\sum_{j<i}p_j)\) since \(x_\theta\) is increasing. Summation of the interval products encloses the full double integral, including both draws in the same cell. The program uses 100-bit precision. In \eqref{eq:stable} it even suffices to use \(0.6879<\Jfun(\rho)<0.6881\), putting the larger endpoint in the leading term and the smaller under the square root. The verified upper endpoint is below \(\log2-1/2500\). This proves Theorem~\ref{thm:law}.

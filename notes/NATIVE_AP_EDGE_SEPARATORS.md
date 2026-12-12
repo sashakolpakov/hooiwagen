@@ -1,0 +1,53 @@
+# Arithmetic-progression separators on native digit graphs
+
+Let a finite layered graph emit physical integer digits \(f_i\) and retain the actual energy and other physical guards. A path has native key \(\sigma(f)=\sum_i f_i\omega^i\bmod p\). The goal is to retain all paths at a specified key \(g\) while shrinking the graph before preparing a state or allocating an original-residue table. The initial graph can have exponentially many paths. The cost below uses its written vertices and transitions, including its numerical grade counters.
+
+## Learn exact arithmetic hulls from the two marginals
+
+For any nonempty finite integer score set \(S\), let \(l=\min S,\ u=\max S\), and \(d=\gcd\{s-l:s\in S\}\), taking \(d=0\) at a singleton. Its hull is \([l,u]\cap(l+d\mathbb Z)\), using the singleton convention. Translation adds to the endpoints. Uniting summaries \((l_i,u_i,d_i)\) takes the least lower endpoint, largest upper endpoint, and \(\gcd(d_1,d_2,l_1-l_2)\). This follows by generating all differences from the within-set differences and one difference of references. It computes the exact endpoints and difference gcd of the actual union even when the sets were never listed.
+
+Choose an input scale \(t\ne0\bmod p\) and centered raw coefficients \(w_i=\operatorname{ctr}_p(t\omega^i)\). Each edge has integer raw score \(w_i f_i\). Choose an auxiliary modulus \(A\ge1\). In a forward pass, keep one arithmetic summary at each vertex and residue modulo \(A\), over all prefixes reaching that state and residue. In a reverse pass, compute the corresponding summaries of suffixes to the accepting layer. The suffix residue represents the suffix alone. The two passes use no counter modulo \(p\), and at most \(A\) entries per written vertex. They represent actual attained extrema and actual generated integer difference lattices.
+
+At an edge of score \(b\), choose a raw target \(T=\operatorname{ctr}_p(tg)+hp\). The physical difference cap \(B\) bounds the number of carries \(h\) by \(O(1+B)\), using \(\|f\|_1\le q(f)\) and \(|w_i|\le p/2\). For each attained prefix residue \(r\bmod A\), query just the suffix cell of residue \(T-b-r\bmod A\). A pair of summaries can meet only if the left hull intersects \(T-b\) minus the right hull. Compute the shared interval and the two integer congruences. Generalized CRT either proves inconsistency or finds the first point of their combined progression at or above the lower endpoint. Singleton hulls are tested directly.
+
+Delete the edge if no permitted carry passes any such test. Any true path supplies its own prefix and suffix scores witnessing every edge test, so all its edges remain. The retained graph can still admit foreign paths. In particular the arithmetic hull can fill holes in the score set and successive projected edges can use different modular states. Both effects are safe enlargements. The pass costs \(O(A(1+B)|E|)\) hull updates or feasibility tests with polynomial bit work per operation, where \(E\) is the written edge set. It also pays reachability trimming and the exact count of the remaining physical paths. One may use the native modular hull count below instead of scanning the target carries.
+
+This adds an arithmetically stronger test to interval-only liveness. A prefix or suffix graph can have a nontrivial gcd condition even when all its important raw intervals are wide. Different scales and auxiliary moduli can be used on the reshrunk graph. No joint auxiliary-modulus product is needed. [Interval-only predecessor](PAIRED_RESIDUE_INTERVAL_FILTERS.md) · [Convex conditional-edge cuts](CONDITIONAL_CARRY_FACES.md)
+
+## Charge the selection and every strict improvement
+
+Fix a written menu of affordable scales and moduli. On the current graph evaluate candidates in the prescribed order. Accept a filter only when the complete resulting physical-path count is at least a factor two smaller. After \(\lceil\log_2 N\rceil+1\) accepted filters a graph starting with \(N\) paths is empty or already below any positive literal cap. The logarithm has bit length bounded by path length times the log of the local alphabet. One sweep pays each tested candidate once. A renewed sweep after every accepted cut pays at most \(O((1+\log N)\lvert\text{menu}\rvert)\) candidates, including those that fail the count test. If the menu does not yield a useful cut, report the measured remaining graph.
+
+If the surviving count is within the literal cap, list the remaining physical paths and verify the original native test. This gives an exact answer because no true path was discarded. Likewise, with an injective physical path encoding, ordinary suffix counts prepare a uniform state on the new source. A factor-two accepted shrink at least doubles the probability of the true portion, which has unchanged cardinality. The selection rule uses measured counts even on unoccupied grades.
+
+A higher-dimensional variant stores the coordinate box and the exact affine lattice generated by all attained raw score vectors from \(k\) written scales. Replace gcd by the HNF of the difference lattice. Translation and union add the difference from one reference to another, just as in dimension one. In a test for edge score \(b\) require \(x,y\) in their respective affine lattices and boxes and \(x+y+b\equiv(t_1g,\ldots,t_kg)\pmod p\). This is an affine lattice feasibility problem in \(2k\) coordinates. HNF and fixed-dimensional integer programming price it with \(2^{\operatorname{poly}(k)}\) times polynomial bit cost per pair of auxiliary cells. Each scale must be nonzero. This uses the original prime directly and avoids a numerical scan of any raw carry vectors. A coordinatewise box with separate gcds supplies a weaker variant. Uniform progress of either test on dense inputs remains open.
+
+## Count and name the remaining shared keys
+
+The image modulo a prime of \(l+d[0,L-1]\) is a singleton if \(d\equiv0\bmod p\). Otherwise its first \(\min(L,p)\) indices give every residue in the image exactly once. Consider two such projected hulls at a compatible grade split, with lengths \(U,V\le p\), and require their residues to sum to \(tg\bmod p\). In the nonsingleton right case the equation expresses its index as \(j\equiv ai+b\bmod p\). Consequently the **exact number of distinct common candidate keys** for that hull pair is
+\[
+       \sum_{i=0}^{U-1}\left(
+           \left\lfloor\frac{V-1-ai-b}{p}\right\rfloor
+          -\left\lfloor\frac{-1-ai-b}{p}\right\rfloor
+       \right).
+\]
+The singleton cases solve one congruence. Euclidean floor sums compute this in polynomial bit work. Replacing \(U\) by an initial prefix length gives rank and unrank by integer binary search. Equal residues may still recur across different cell pairs, so a capped union lists and deduplicates them. The sum of the individual counts gives a cheap upper certificate on total join proposals. There is no enumeration of \(p\) or of wrap witnesses.
+
+This census can select a scale and auxiliary modulus before either exact residue table: compute the candidate count from their two marginals and choose a budget-compatible join. It also supplies a root-edge feasibility test by checking for a positive projected hull intersection after adding the edge's raw offset. For any edge the raw AP ranges lie within its actual attained extrema, so this agrees with the CRT test across all allowable total carries. A width test at a split can combine the candidate score and actual grade for each child. Their original shared key is obtained by dividing out \(t\). Once one names a few shared keys, exact named child counts and marks give the actual dot product; values not attained in both children contribute zero. A conductor-lane child can stop at the complete named decoding threshold of the earlier approach. [Named child decoding and joined marks](PAIRED_RESIDUE_INTERVAL_FILTERS.md)
+
+## Native checks
+
+In degree eight, \(p=3217,\omega=279\), take the positive-constant orientation, total grade eleven, and cap both four-site halves at six. The source has 2,880 records and two actual native words. At input scale two, one sweep over moduli \(1,3,5,7,11\) accepts only cuts that halve the actual graph count. The results are \(2880\to1352\to372\to29\). The two failed banks are paid. The five banks cost 2,811 hull updates, 6,563 CRT queries, and an additional bound of 1,712 edge operations for graph trimming and counts. Direct verification of the 29 records returns both true words. With the same interval-only banks, no proposed cut passes the factor-two rule. An exact sparse original-residue transfer needs 5,964 additions on this small chart. The arithmetic pass is a certified reduction of preparation support, with no timing advantage claimed over that sparse transfer.
+
+At the fresh midpoint, scale two and modulus eleven give a total of 135 candidate grade-and-key entries using acquired strides, compared with 2,124 entries from the same intervals and the auxiliary stride alone. After the three accepted banks, the arithmetic census gives exactly two candidate entries, and its floor-sum ranker returns both true shared keys. The file also verifies exact overlap counts on progression lengths \(2^{50}\) and \(2^{49}\) at the 61-bit prime \(2^{61}-1\).
+
+The same one-sweep rule can certify the complete native minimum on two degree-eight inputs. Scan original grades from below, use the exact input LLL incumbent as a cap, require a positive constant coefficient, and inspect at most 32 remaining paths at each grade. Every nonzero signed rotation orbit meets this orientation, so empty lower grades certify global optimality. The menu is scales \(1,2,\omega,\ldots,\omega^7\) and moduli \(1,3,5,7,11,17\) in that order. There are no half caps at this stage.
+
+| Prime | Minimum | Oriented native minima | Bank calls | Hull updates | CRT tests | Literal checks | Direct p-table updates |
+|---:|---:|---:|---:|---:|---:|---:|---:|
+| 3,217 | 11 | 5 | 54 | 58,664 | 154,440 | 35 | 49,128 |
+| 337 | 6 | 3 | 16 | 5,875 | 9,593 | 11 | 4,549 |
+
+The replay independently checks every grade against the original prime. The tests establish preservation and full readout at these parameters. They leave the availability of sufficiently many cuts and a total-cost advantage on larger inputs unresolved. [Replay](../code/experiments/native_ap_edge_separator.py)
+
+When short weighted progressions describe the exact residual, count and unrank directly rather than listing the attained keys. [Weighted progression closure](NATIVE_WEIGHTED_PROGRESSION_CLOSURE.md)

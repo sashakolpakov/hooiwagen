@@ -1,30 +1,28 @@
-# hooiwagen
+# Lattice algorithms — Advent 2026
 
-Exact shortest- and closest-vector algorithms for power gadgets and lattices over power-of-two cyclotomic fields. This repository contains proofs, implementations, exact numerical checks, and the research record toward a general quasipolynomial algorithm.
+**Alexander Kolpakov — Advent 2026**
 
-The current results include deterministic polynomial-time exact decoding of fixed-base power gadgets at every modulus; quasipolynomial exact SVP for trinomial-generated ideals of quasipolynomial primitive height; polynomial-time recovery of every shortest vector for coefficient-dominant generators; and an ideal-basis decoder whose measured block widths give unconditional quasipolynomial families. The papers also prove sharp CVP hardness boundaries and shortest-shell results for uniform ring graphs.
+Proofs and research toward exact shortest- and closest-vector algorithms for integral lattices and fixed-rank modules over power-of-two cyclotomic fields.
 
-**The general fixed-rank dyadic SVP problem with arbitrary invariant metrics remains open.** Structured-family theorems and uniform-ensemble results have different hypotheses; the manuscripts state these explicitly.
+The current working manuscript proves ordinary integral unit/summand recovery, complete affine balls at every fixed multiple of the least canonical slope in every fixed native rank, and an all-input \(o_r(n)\) length approximation. Every fixed-rank input also has a same-rank Euclidean reduction with one split-prime check. **The required exact optimizer at binary prime height, and unrestricted exact SVP, remain open.** The asymptotic results are not practical-performance benchmarks. See the [current results and remaining gap](notes/advent-2026-working/RESULTS_AND_REMAINING_GAP.md).
 
-The [Advent 2026 working manuscript](manuscript/advent-2026-working/INTRODUCTION.md) now includes complete fixed-radius affine balls and sublinear approximation at every fixed cyclotomic module rank. Its new [Sections 19K–19M](manuscript/advent-2026-working/FINITE_CAP_ARITHMETIC_CERTIFICATES_AND_ORIGINAL_WORD_RECOVERY.md#19k-connected-supports-acquired-banks-and-an-original-grade-cutoff) give certified support-search cutoffs, exact physical compatibility methods, and logarithmic-radius lists under a stated hidden-embedding condition. Unrestricted exact recovery and practical performance remain open.
+| Manuscript | PDF | TeX | Scope |
+| --- | --- | --- | --- |
+| Integral Metrics and Exact Lattice Readout | [PDF](manuscripts/advent-2026-working/integral-metrics-and-exact-lattice-readout.pdf) | [TeX](manuscripts/advent-2026-working/integral-metrics-and-exact-lattice-readout.tex) | Advent working manuscript: 47 chapters, unconditional bounded-radius and approximation theorems, and conditional exact-search routes |
+| Small Carries, Large Moduli | [PDF](manuscripts/exact-decoding.pdf) | [TeX](manuscripts/exact-decoding.tex) | Main structured-decoding proofs and hardness boundaries |
+| Reference Theory for Exact Lattice Decoding | [PDF](manuscripts/dyadic-decoding/dyadic-companion.pdf) | [TeX](manuscripts/dyadic-decoding/dyadic-companion.tex) | Extended ideal/module theory, reductions and limitations |
+| Power gadgets | [PDF](manuscripts/power-gadget/power-gadget.pdf) | [TeX](manuscripts/power-gadget/power-gadget.tex) | Short announcement: arbitrary-modulus gadgets and tensor extension |
+| Dyadic cyclotomic ideals | [PDF](manuscripts/dyadic-decoding/dyadic-decoding.pdf) | [TeX](manuscripts/dyadic-decoding/dyadic-decoding.tex) | Short announcement: ideal decoding under measured width conditions |
+| Code Lattices Without Coordinates | [PDF](manuscripts/hidden-code-lattices/shortest-vectors-without-the-coordinates.pdf) | [TeX](manuscripts/hidden-code-lattices/shortest-vectors-without-the-coordinates.tex) | Hidden code lattices under the stated code and prime hypotheses |
+| Quantum computation | [PDF](manuscripts/quantum-computation-intro/quantum-computation.pdf) | [TeX](manuscripts/quantum-computation-intro/quantum-computation.tex) | Expository introduction |
+| Inside a Random Principal Ideal | [PDF](manuscripts/random-principal-ideals/inside-a-random-principal-ideal.pdf) | [TeX](manuscripts/random-principal-ideals/paper.tex) | Distribution-specific shortest-shell recovery |
+| Values and Lines in Short Cyclotomic Lattice Balls | [PDF](manuscripts/hybrid-trace-line/hybrid-trace-line.pdf) | [TeX](manuscripts/hybrid-trace-line/paper.tex) | Bounded unary balls and their exact readout |
+| Reading a Cyclotomic Filter from Its Ideal | [PDF](manuscripts/hidden-trinomial-tower/reading-cyclotomic-filters.pdf) | [TeX](manuscripts/hidden-trinomial-tower/reading-cyclotomic-filters.tex) | Structured tower theorem and its resource limits |
 
-The manuscript's [current results and remaining gap](manuscript/advent-2026-working/RESULTS_AND_REMAINING_GAP.md) separates unconditional bounded-radius and approximation guarantees from exact-search coverage and practical validation. The [independent results audit as of 7 December 2026, 19:37 Toronto](AS_OF_RESULTS_AUDIT_2026_12_07_1937_ET.md) reviews the earlier published input theorem, constructive membership and projected-image certificates, exact support readout, fixed-energy results, saved computations, and the then-remaining global bound. It preserves that earlier snapshot and is a source and saved-evidence review, without rerunning experiments or formal builds.
+- [Manuscripts](manuscripts/README.md): source/build instructions, releases and historical editions.
+- [Notes](notes/README.md): working chapter sources, proof notes, audits and unresolved approaches.
+- [Code and saved evidence](code/README.md): implementations and frozen experiments, separately scoped from proofs.
+- [Formalization](formalization/README.md): Lean developments and verification records.
+- [References](references/README.md): external-source metadata and verification wrappers.
 
-| Read | Purpose |
-| --- | --- |
-| [Power-gadget announcement](manuscript/power-gadget/power-gadget.pdf) | Results, motivation, proof ideas and pointers |
-| [Cyclotomic-ideal announcement](manuscript/dyadic-decoding/dyadic-decoding.pdf) | Results, scope and proof pointers |
-| [Small Carries, Large Moduli](manuscript/exact-decoding.pdf) | Full paper with proofs of the main results |
-| [Reference Theory for Exact Lattice Decoding](manuscript/dyadic-decoding/dyadic-companion.pdf) | Extended proofs, reductions and theory |
-
-The [manuscript guide](manuscript/GUIDE.md) maps results to proofs and experiments, explains input assumptions, and gives build commands. Start the executable checks with:
-
-```sh
-python3 -B manuscript/power-gadget/verify.py
-python3 -B manuscript/power-gadget/tensor_check.py
-python3 -B manuscript/dyadic-decoding/block_decode.py
-```
-
-The first two use standard Python; the ideal decoder also needs SymPy. Further dependencies and replay commands are in the guide and the two manuscript directories.
-
-Earlier work remains indexed in the [repository audit](REPOSITORY_AUDIT.md), [result index](REPOSITORY_RESULT_INDEX.md), and [detailed research overview](RESEARCH_OVERVIEW.md). The [acquisition handoff](ACQUISITION_RESEARCH_HANDOFF.md) records the unresolved minimum-containing selection problem, including frozen failures and work counts.
+The [path manifest](notes/REPOSITORY_LAYOUT.json) records the old and new locations and original hashes. Git history preserves all integrated branch commits. The branch consolidation and directory migration did not run mathematical experiments.

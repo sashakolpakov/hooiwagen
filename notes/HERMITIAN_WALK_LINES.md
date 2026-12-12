@@ -1,0 +1,36 @@
+# Recovering conductor lines from one equation on a path set
+
+Let \(K=\mathbb Q(X)\) have dyadic degree \(n\ge8\), let \(F=\mathbb Q(Y)\), \(Y=X^2\), and let \(E=\mathbb Q(Y^2)\). Write \(\tau Y=-Y\) for the nonidentity automorphism of \(F/E\). For \(f=a+Xb\), rotation by \(X\) acts on the column \(x=(a,b)^t\) as \(Jx=(Yb,a)^t\). Suppose an input computation describes a set of physical coordinate pairs, possibly including fractional or high-energy pairs. If it contains both \(x\) and \(Jx\) from a minimum, a single nonzero binary \(F/E\)-Hermitian form vanishing on the set gives at most two explicit \(F\)-lines, one containing that minimum.
+
+For a directed acyclic graph with additive edge labels in \(K\), the form can be found before selecting any path. A known affine offset may be included in the initial record. Over \(E\), keep a basis of evaluations of the following nine coordinates on actual paths to each state: one, the four linear coordinates of \(a,b\), and the four Hermitian coordinates
+\[
+      a\tau a,\quad \operatorname{even}(a\tau b),\quad
+      \operatorname{odd}(a\tau b),\quad b\tau b .
+\]
+Here \(\operatorname{even}(z),\operatorname{odd}(z)\in E\) are defined by \(z=\operatorname{even}(z)+Y\operatorname{odd}(z)\). Translation on an edge acts linearly on the nine-coordinate lift by expansion. Consequently extending only the retained actual paths and reducing their span computes the exact span at the next state. Use the last four entries at the accepting states and solve for its annihilator. This costs polynomially many field operations in the supplied graph size. Keeping actual paths bounds record bit lengths by those of the sums of the written labels and their degree-two products. Pricing or constructing the initial graph, and proving that it covers both needed rotations, are separate costs.
+
+## Why one equation determines at most two lines
+
+Let \(H\ne0\) be a learned Hermitian matrix over \(F/E\). Both \(H\) and \(H'=(\tau J)^t HJ\) vanish on the true projective point. They are linearly independent over \(E\). Applying the pullback twice multiplies \(H\) by \(N_{F/E}(Y)=-Y^2\). Its square roots in \(F\) are \(\pm iY\), neither in \(E\), since \(i\in E\) and \(Y\notin E\).
+
+In the chart \(b=1\) each form is \(A z\tau z + \ell(z)+C\), where \(z=a/b\), \(A,C\in E\), and \(\ell:F\to E\) is linear. Eliminate the norm term. If at least one leading coefficient is nonzero, the result is either inconsistent or a nontrivial affine equation on the two \(E\)-coordinates of \(z\). Parametrize its affine line by \(z_0+t z_1\) with \(t\in E,\ z_1\ne0\). Substitution in a form with \(A\ne0\) gives a quadratic with leading coefficient \(A z_1\tau z_1\ne0\). Factor over \(E\) and verify each root. Infinity is excluded by the chosen leading coefficient. If both leading coefficients vanish, infinity is a solution and the two independent affine rows have at most one common finite point. The common zero set is stable under \(J\), which has no fixed projective point since \(Y\) is not a square in \(F\). Any nonempty common zero set therefore consists of two exchanged lines. Saturate these in the original lattice. For a scalar-invariant original objective the two homogeneous children have the same minimum.
+
+For two separately supplied sets covering \(x\) and \(Jx\), use a learned form from the first and the \(J\)-pullback of a form from the second. The same calculation works if the two forms are independent. Proportional forms give only one constraint. For a single set containing strictly more than half the signed rotations of a minimum, both parities occur. Even rotations are \(F\)-scalings and leave the zero condition unchanged, so this suffices without knowing which rotations were covered. For example, on the coefficient ball a slice requiring \(k\) specified physical sites to be zero misses at most \(kB/n\) of an orbit through squared energy \(B\). The test can use such a slice whenever this bound is less than one half and its span computation is affordable.
+
+A useful distinction arises on a rotation-invariant graph. Its Hermitian span has even dimension. If the span is deficient, every nonzero accepted walk already belongs to one of the two lines, and any one of those walks and its rotation supply both. A graph or slice that is not rotation-invariant can have many other lines and a single Hermitian equation. In that case an arbitrary accepted word can miss the sought pair of lines.
+
+When the rational span is full, a finite-index coefficient module can still select the two physical lines. Taking a determinant on \(x\) and \(Jx\) gives simultaneous linear congruences on the components of \(f^2\), with a single multiplier sufficient across all places. An index test determines whether those congruences force a line before local slopes are assigned. [Finite-precision theorem and replay](HERMITIAN_WALK_CONGRUENCES.md)
+
+## Exact examples
+
+On \(P=(2-X)R\), take the reading \(2/[(1-Y)(2-X)]\) and the signed adjacent-symbol window allowing \(0,\pm1\) with precisely one zero in each adjacent pair. This input window contains the readings of all minima. Its \(2^{n/2+1}\) signed walks invert to \((2-X)(1-Y)h/2\). The division is integral because the two signs on the active parity differ by an even number, including at the seam. At \(n=64\) the program computes the dimension-two Hermitian span from 1,426 transferred records for 8,589,934,592 accepted paths. One equation gives \(a/b=-2,-Y/2\). At \(n=16,p=65537\), independent enumeration checks that the 512 paths consist of 32 minima and 480 higher-energy words. This structured example also has the simpler single-walk readout above. [Path-span replay](../code/experiments/hermitian_walk_lines.py)
+
+For a genuinely noninvariant source, take an \(E\)-pencil \(Ev+Ew\) with \(F\)-independent generators. Its projective \(F\)-lines form an \(E\)-subline. Incidence of \(x\) is expressed by
+\[
+ [v,x]\tau[w,x]-[w,x]\tau[v,x]=0,\qquad [v,x]=v_0x_1-v_1x_0 .
+\]
+Division by \(Y\) gives an \(E\)-valued Hermitian form. This supplies an equation on the entire subline with no cost dependence on \([E:\mathbb Q]\) in the number of candidate lines. Intersect it with its \(J\)-pullback as above, then price the outputs in the original lattice.
+
+At \(n=16,p=577\), the input menu pairs strictly longer LLL rows under relative rotations. There were 60 trials, 58 independent charts, 14 field roots and 11 distinct lines priced including seed lines. The chart from row 11 and \(X^3\) times row 15 has source-line minima five and five. The new line attains four and differs from every rotated nonminimum source line. At \(p=4993\) the corresponding source minima are six and seven, and the new line also attains four. Both original LLL bases already contained a shortest vector. The tests exercise selection from the longer rows; independent original pricing follows the line search. [Two noninvariant replays](../code/experiments/rotated_subline_lll.py)
+
+A single known rational curve over the lower field can also supply both orientations. Its intersections with its rotated image give at most twice the square of the parametrization degree in candidate lines. [Conductor lines from a rational curve](RATIONAL_CONDUCTOR_CURVES.md)

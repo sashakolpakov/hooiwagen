@@ -1,0 +1,13 @@
+{
+  "pages": 456,
+  "chapters": 47,
+  "byline": "Alexander Kolpakov \u2014 Advent 2026",
+  "pdf_sha256": "749cde52d86885e04dc9ed3aa2285b537c1d448f75b372cc1917a58e186cbb4f",
+  "tex_sha256": "4f34b125f5b17c86892e9ab8f9709a19e1b9dce81bb9dc318eb7ac7f5ce9841c",
+  "pdf_relative_links": [],
+  "source_count": 48,
+  "source_manifest": "source-manifest.json",
+  "validation": "Full XeLaTeX/latexmk build; no errors, missing glyphs, undefined references or citations. All 48 source hashes match migrated notes. Title and theorem page visually checked on initial complete build; all 47 chapters present in TOC. Document generation only; no mathematical experiments.",
+  "post_build_edit": "One TeX control-space line ends with an explicit comment marker, preserving the same typeset tokens and PDF bytes.",
+  "compiled_tex_sha256": "8ac7972921b2d2d765a2c5c6f053aa1c1d307db0c46ae7c06ff206a1a0b2103f"
+}

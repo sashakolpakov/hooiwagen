@@ -1,0 +1,66 @@
+\section{Finding a line without its Hermitian value}\label{sec:lines}
+
+Suppose \(n\ge4\). Let \(\tau\zeta=-\zeta\) and \(F=K^\tau=\Q(\zeta^2)\). The relative quotient \(a=x/\tau x\) determines \(xF\). In particular \(z=a\tau z\) defines just that line. Both the odd part of its denominator and its size at the complex embeddings depend on the unknown \(x\). The following test pays for the denominator without guessing an ideal.
+
+For \(A=(x)I^{-1}\) set \(U=I/(\tau I)\), \(D=(\tau A)/(A+\tau A)\), and \(\delta=(ND)^{1/n}\). Ideal quotients here are products with the inverse. By taking valuations,
+\begin{equation}
+    NU=1,\qquad (a)=U\,\frac{\tau D}{D},\qquad D+\tau D=R .
+                                                                  \label{eq:ratioideal}
+\end{equation}
+In particular \(D\) is integral and prime to 2. For a uniform embedding \(\sigma\), put \(Z=\log\sigma(b/\tau b)\), and let \(Z'\) be an independent copy. Its mean is zero. The quantity
+\[
+                P(xF)=\delta^2\exp\bigl(\tfrac14\E|Z-Z'|\bigr)
+\]
+depends only on the line: multiplication of \(x\) by \(f\in F^\times\) scales \(A,\tau A\) by the same ideal and \(b,\tau b\) by the same number. The mean absolute pairwise difference in this formula is often called the Gini mean difference.
+
+\begin{proposition}\label{prop:line}
+For each fixed \(c<2\) the marked input produces a bounded list containing every \(F\)-line with \(P(xF)\le c\). Moreover,
+\begin{equation}
+                         \log P(xF)\le\Jfun(\mu).                 \label{eq:linebridge}
+\end{equation}
+The list is computed using finitely many fixed-rank filtrations in \(n^{O_c(\log n)}\operatorname{poly}(\beta)\) expected time.
+\end{proposition}
+\begin{proof}
+We first construct two possible residues for \(a\). At the unique prime \(\mathfrak p=(\pi)\) above 2, \(\pi=1-\zeta\), one has \(U_{\mathfrak p}=R_{\mathfrak p}\). The automorphism \(\tau\) acts identically modulo \(2R_{\mathfrak p}\) by the power basis and localization. Thus \(a\equiv(\pi/\tau\pi)^v\bmod2R_{\mathfrak p}\), where \(v=v_{\mathfrak p}(x)\). The global unit \(\pi/\tau\pi\) squares to one modulo 2, since \(\pi^2-(\tau\pi)^2=-4\zeta\). Try the two parities of \(v\). Take an odd integer \(b_0>0\) clearing denominators of \(U\). Since \(b_0U+2R=R\), solve \(s\in b_0U\), \(s\equiv b_0(\pi/\tau\pi)^v\bmod 2R\), by integer linear algebra, and put \(r=s/b_0\). At \(\mathfrak p\) we have the chosen residue. At every odd prime, \(2\) is a unit and \eqref{eq:ratioideal} shows \(a,r\in UD^{-1}\). Globally,
+\begin{equation}
+                          a-r\in2UD^{-1}                         \label{eq:affine}
+\end{equation}
+on one public trial.
+
+For \(k\ge1\) put \(d=k+1\) and \(M=\bigoplus_{j=0}^k(2U)^{-j}(T-r)^j\). Equation~\eqref{eq:affine} puts \(M(a)\) in \(D^{-k}\), and constructing \(M\) only requires \(U,r\). Let \(m\in K^+\) be totally positive of geometric mean one. Use positive rational weights \(w_j\) and give \(P=\sum c_jT^j\) squared norm \(\av_\sigma\sum_j|\sigma c_j|^2(\sigma m)^j/w_j\). This is a rational trace metric. Translation by \(r\) has triangular determinant one and \(N((2U)^{-j})=2^{-nj}\). Thus
+\[
+   \nd(M)^2=2^{-k}\Big(\prod_jw_j\Big)^{-1/d},
+   \qquad u_\sigma^2=\sum_jw_j e^{jL_\sigma},\qquad
+   L_\sigma=\log\bigl(|\sigma a|^2/\sigma m\bigr).
+\]
+Lemma~\ref{lem:eval} annihilates \(a\) when
+\begin{equation}
+  2\log\delta-\log2+
+     k^{-1}\left(\E\log\sum_{j=0}^k w_j e^{jL}
+                        -d^{-1}\sum_{j=0}^k\log w_j\right)<0.      \label{eq:lineeval}
+\end{equation}
+Choose \(m=(\tau\alpha)/\alpha\), so that \(L=Z\) at the unknown word.
+
+Let \(Q(u)\) be the increasing quantile function of \(Z\), \(0<u<1\). Ideal weights would have \(t_0=0\), \(t_j=\log w_j=-\sum_{i=1}^j Q(i/d)\). For each \(u\) the index \(j(u)=\lfloor du\rfloor\) maximizes \(t_j+jQ(u)\), since successive lines cross at the ordered quantiles. Ties cause no difficulty, and each index is used on a set of measure \(1/d\). Replacing the logarithm of the sum in \eqref{eq:lineeval} by its largest exponent plus \(\log d\) therefore bounds the normalized bracket by
+\begin{equation}
+ \frac{\log d}{k}+\int_0^1\frac{j(u)}{k}Q(u)\,du
+ \ \le\ \frac{\log d+\E|Z|}{k}+\tfrac14\E|Z-Z'|.                \label{eq:gini}
+\end{equation}
+Indeed \(|j(u)/k-u|\le1/k\). Integrating \(Q(u)-Q(v)\) over \(v<u\) and using \(\int Q=0\) gives \(\int uQ(u)\,du=\E|Z-Z'|/4\).
+
+The weights can be tried without a sample from \(Z\). On a qualifying line, Jensen gives \(\E|Z|\le\E|Z-Z'|\le4\log2\). Hence every interior quantile used above has absolute value at most \(4d\log2\) by Markov's inequality on either tail. Choose fixed \(k\) with \((\log d+4\log2)/k <\tfrac12\log(2/c)\), taking \(1<c<2\) without loss. We have \(|t_j|\le4kd\log2\). A fixed finite grid of positive dyadic rationals covers this range in logarithmic coordinates within \(k\log(2/c)/8\). Such perturbations change the normalized bracket by at most \(\log(2/c)/4\), so some tuple passes \eqref{eq:lineeval}. Factor one nonzero polynomial from each first term and retain roots \(a\ne0\) satisfying \(a\tau a=1\). The kernel is spanned by \(1+a\) over \(F\) when \(a\ne-1\), and by \(\zeta\) otherwise. There are at most \(k\) roots per trial. Saturating each line inside \(I\) gives its full lattice of words.
+
+Finally put \(T_\sigma=\log\sigma b\). Independent uniform \(\sigma,\rho\) give
+\[
+ \E|Z-Z'|\le\E|T_\sigma-T_\rho|+\E|T_{\sigma\tau}-T_{\rho\tau}|
+            =2\E|T_\sigma-T_\rho|.
+\]
+Since \(ND\le NA\) and \((NA)^{2/n}=\exp(\E T_\sigma)/g\), the identity \(\max(s,t)=(s+t+|s-t|)/2\) proves \eqref{eq:linebridge}. No independence of the two partners of one embedding is required.
+\end{proof}
+
+\begin{corollary}[Completing a prescribed value]\label{cor:complete}
+Let \(h\in K^+\) be totally positive. Set \(X_0=|N_{K/\Q}h|^{1/2}/NI\). If \(X_0^{2/n}\le c<2\) at a fixed \(c\), the same filtration procedure lists every \(x\in I\) satisfying \(x\bar x=h\) in expected \(n^{O_c(\log n)}\operatorname{poly}(\beta)\) quantum time.
+\end{corollary}
+\begin{proof}
+At any solution \(NA=X_0\). Now take \(m=h/(\tau h)\) and \(w_j=1\), which gives \(L=0\) at every embedding. The sufficient inequality becomes \(d(\delta^2/2)^k<1\); fixed \(k\) suffices since \(\delta^2\le X_0^{2/n}\). Retain only roots with \(a\bar a=m\). On a resulting line \(wF\) take \(I'=w^{-1}I\cap F\) and \(h'=h/(w\bar w)\), checking \(h'\in F^+\). For a solution \(x=wf\), the new cofactor \(A'=(f)(I')^{-1}\) satisfies \((A')^{-1}=A^{-1}\cap F\), so \(A'R\) divides \(A\). Consequently \((N_FA')^{2/[F:\Q]}\le(NA)^{2/n}\). Enforce the same computable normalized cap on the putative cofactor at every child, including branches without solutions. Continue to degree two, where the Gaussian ideal is principal and an ordinary Gaussian norm equation finishes. Its required integer norm is at most \(c\). The search has constant branching and logarithmic depth. Apply the bit-length argument of Section~\ref{sec:algorithm} with metric \(\av(z\bar z/h)\) and cap one.
+\end{proof}

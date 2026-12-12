@@ -1,0 +1,53 @@
+# Searching signed-root polynomials
+
+On a native input \((n,p,\omega)\), represent a nonzero physical word \(f\) by the monic polynomial over \(\mathbb F_p\)
+
+\[
+       U_f(T)=\prod_{i:f_i\ne0}(T-\operatorname{sgn}(f_i)\omega^i)^{|f_i|}.
+\]
+
+Its degree \(h\) is \(\|f\|_1\le q(f)\). The coefficient of \(T^{h-1}\) is \(-f(\omega)\). Factoring a candidate against the \(2n\) known roots recovers the original signed coefficients and their energy. Reject an unsplit factor or a pair of opposite roots. Repeated roots encode digit magnitudes. For \(q(f)\le B\), \(U_f\) divides \((T^{2n}-1)^M\) with \(M=\lfloor\sqrt B\rfloor\).
+
+## A direct search in an affine family
+
+Let an input rule give a degree-\(h\) monic polynomial plus a \(k\)-dimensional space of directions of degree less than \(h\). Every split member provides \(h\) homogeneous vanishing conditions, one for each root and each Hasse derivative order below its multiplicity. Applied to the direction space these conditions have rank \(k\), since a nonzero direction has degree less than \(h\). Enumerate \(k\) rows from the \(2nh\) possible root and derivative pairs, solve their affine system when independent, and verify the candidate. This prices the whole family in \((2nh)^{O(k+1)}\operatorname{poly}(\log p)\) bit time. All choices of its unknown field coefficients are included.
+
+One input-generated family chooses \(c\) among the \(2n\) roots, and coefficients on a small subset of the powers \((T-c)^j\), \(1\le j\le h-2\). Add them to
+
+\[
+             (T-c)^h+hc(T-c)^{h-1}.
+\]
+
+This keeps the polynomial monic, its original trace coefficient zero, and \(c\) a root for \(h\ge2\). Enumerating centers, exponent windows and Hasse rows supplies an actual original word without any true signs or sites. At \((8,337,191)\), one unknown shifted coefficient found all 16 words of energy 6. Exhaustive physical enumeration certified the minimum. The search tried 6,926 interpolation bases and 6,224 distinct polynomials through the first hit energy. The corresponding monomial search missed all these words even with two free monomials besides the leading term. [Reproducible affine search](../code/experiments/signed_root_locator.py)
+
+## A free low-degree part with unknown high coefficients
+
+The following bound permits many more free coefficients. Work in the native numerical regime \(B=\operatorname{poly}(n)\). Let the input give a monic degree-\(h\) head \(\psi_a(T)=\psi_0(T)+\sum_{j=1}^k a_j\psi_j(T)\), with directions of degree less than \(h\) independent modulo polynomials of degree at most \(d\), where \(1\le d<h\). All \(a_j\) are unknown field elements. Allow also an arbitrary polynomial \(Q\) of degree at most \(d\). Search \(U=\psi_a-Q\). A candidate with multiplicities \(m_x\) at the \(2n\) evaluation roots has truncated multiplicity sum \(L_t=\sum_x\min(t,m_x)\).
+
+For any given integer \(1\le t\le M\) and threshold \(L\le h\) with \(L^2>2ntd\), all affordable candidates with \(L_t\ge L\) are recoverable in expected \((nB)^{O((k+2)^3)}\operatorname{poly}(\log p)\) bit time. The algorithm can try all these numerical thresholds. It finally checks the actual trace, splitting, signs, energy and multiplicity sum. In particular a linear number of low coefficients can be free when \(L=\Theta(n)\) and \(t\) is constant. The finite replay above exercises the direct affine algorithm. The following is a proof of the larger-family bound.
+
+**Interpolation.** Put \(G=T^{2n}-1\), choose a positive integer \(w\), and use monomials \(T^iY^j\) of weight \(i+dj<wL\). Impose the homogeneous linear conditions
+
+\[
+  G^{t(w-j)}\mid [Z^j]A(T,\psi_a(T)+Z),\qquad 0\le j<w.
+\]
+
+There are at most \(2nt\,w(w+1)/2\) scalar conditions. The number of monomials is at least \((wL)^2/(2d)\), by comparison with the integral of \(\max(0,wL-dx)\) on the positive real axis. Taking \(w>2ntd/(L^2-2ntd)\) suffices. At a true root of multiplicity \(m_x\), substituting \(Y=Q\) gives order at least \(w\min(t,m_x)\). For \(j<w\) use \(t(w-j)+jm_x\), and for \(j\ge w\) use \(jm_x\). The degree of \(A(T,Q)\) is less than \(wL\). Hence \(A(T,Q)=0\). This uses multiplicity interpolation in the sense of Guruswami and Sudan. [Original decoding construction](https://eccc.weizmann.ac.il/eccc-reports/1998/TR98-043/index.html)
+
+Carry out the linear algebra over \(\mathbb F_p(a_1,\ldots,a_k)\). A nonzero polynomial kernel vector follows by clearing determinants of an independent square minor. Its degrees in \(a\) are polynomial in \(n,B\) since the matrix dimensions and entry degrees are polynomial. Symbolic determinants and polynomial identities at these degree bounds cost \((nB)^{O(k+1)}\) field operations, for example by dense interpolation over a sufficiently large extension. At a particular \(a_0\) select a Hasse derivative of least total parameter order at which the vector evaluates nontrivially. In the derivative of the matrix identity, every term differentiating the matrix has a lower-order vector factor that vanishes at \(a_0\). The selected vector still satisfies the interpolation equations there. Enumerating all parameter derivatives up to the determinant degree covers every specialization.
+
+**Reading the whole tail from one value.** For such a specialized interpolant, \(Y-Q(T)\) divides it. If the multiplicity is \(e\), take the order-\((e-1)\) Hasse derivative in \(Y\), obtaining a polynomial \(C\) in which this root is simple when \(p>\deg_Y A\). Try every such order. There is an \(x_0\) with \(\Delta=C_Y(a,x_0,Q(x_0))\ne0\) among \(1+\deg_T C+d\deg_Y C\) distinct field points. If \(p\) is below either required polynomial size, use the ordinary length-\(p\) syndrome dynamic program to solve the native minimum within polynomial cost instead. For listing this restricted family in small characteristic one may instead enumerate \(a\in\mathbb F_p^k\) and use ordinary polynomial root extraction in \(Y\) for each fixed head, including repeated and inseparable factors, and verify the resulting candidates.
+
+Leave \(a\) and \(y=Q(x_0)\) as variables, require \(C(a,x_0,y)=0\) and invert \(\Delta=C_Y(a,x_0,y)\). The formal implicit equation \(C(a,x_0+v,y+\sum_{s\ge1}q_sv^s)=0\) gives each \(q_s=N_s/\Delta^{2s-1}\). If \(D_0\) bounds degrees in \((a,y)\) of the coefficients of \(C(a,x_0+v,y+z)\), then \(\deg N_s\le(2s-1)D_0\). Indeed a recurrence term with coefficient \([v^iz^j]C(a,x_0+v,y+z)\) and factors \(N_{s_1}\cdots N_{s_j}\), \(\sum s_l=s-i\), takes the additional factor \(\Delta^{2i+j-2}\). Apart from the isolated linear term, \(2i+j\ge2\) in terms that contribute. This proves the degree bound inductively. Truncated power-series multiplication computes the coefficients through \(s=d\) in polynomially many operations on these polynomials.
+
+**Eliminating the unknown window parameters.** Reconstruct \(Q=y+\sum_{s=1}^d q_s(T-x_0)^s\). Require the monic \(\psi_a-Q\) to divide \(G^M\) by setting every remainder coefficient to zero. Polynomial division by the monic candidate adds at most \(\deg G^M\) factors of its coefficients to any term, so clearing denominators keeps degrees polynomial in \(n,B\). Include a variable with equation \(z\Delta=1\). Over the algebraic closure the resulting system has finitely many solutions. Each monic divisor belongs to a finite set, its high coefficients fix \(a\), its remaining coefficients fix \(Q\), and then \(y\) and \(z\) are fixed.
+
+For an explicit coarse elimination bound, work over \(\mathbb F_p(W)\) and add an equation setting one of the \(v=k+2\) coordinates to the transcendental \(W\). The system has no common zero. For input degree bound \(D_1\ge3\), the effective weak Nullstellensatz bounds the degrees in a certificate for 1 by \(D_1^{O(v)}\). Linear algebra on its coefficients has size \(D_1^{O(v^2)}\) times the number of equations. Clearing a nonzero square minor gives a nonzero polynomial in \(W\) vanishing on every possible value of that coordinate. Its degree is bounded by the matrix size times the entry degree. Factor in one variable, keep ground-field roots, take Cartesian products across coordinates and check the original equations. True candidates have ground-field parameters by independence of the head directions and splitting of \(G\). This gives the stated coarse bound and only needs randomized univariate factorization. [Kollár, Sharp Effective Nullstellensatz](https://www.math.ucdavis.edu/~deloera/MISC/LA-BIBLIO/trunk/Kollar/kollarnullstellen.pdf)
+
+## A coverage test for sparse coefficients
+
+Fix \(B\le C_0n\) and a genuine nonzero native locator with at most \(s\) monomials, including its leading term and omitting \(T^{h-1}\). Lift the \(2n\) evaluation roots to complex \(2n\)-th roots in \(K\). The matrix of the true Hasse zero rows on those monomials has rank below \(s\) modulo the selected prime above \(p\), and rank exactly \(s\) over \(K\). Indeed a degree-\(\le h\) polynomial satisfying all \(h\) rows is proportional to the full characteristic-zero product. Its trace coefficient is nonzero since the original word is nonzero in the cyclotomic power basis. Thus there is a nonzero integral \(s\)-minor whose norm is divisible by \(p\).
+
+There are at most \(\binom{B+1}{s}\) choices of exponents. For the \(s\) selected rows, the multiset of root sites has at most \(\binom{2n+s}{s}\) possibilities. In a fixed order of their sites the positive weights \(\ell+1\) of their derivative orders have total at most \(B\), since \(\sum_{\ell<m}(\ell+1)\le m^2\). This gives at most \(\binom Bs\) choices of weights. Each entry is an algebraic integer with all conjugates bounded by \(2^B\), so each nonzero determinant norm has polynomial bit length. The count of possible native-scale primes is consequently at most a polynomial factor times the product of the three binomials, summed over the support budget. For \(s\le\delta n\) this has exponent strictly less than \(n/4\) for sufficiently small \(\delta>0\) depending on \(C_0\). Compared with the split-prime count in the native interval, almost every such prime requires \(\Omega(n)\) monomials in every affordable nonzero locator. The same proof applies to the root-centered family above by using its fixed trace-free base as one column, the chosen shifted monomials as the other columns, and enumerating \(h,c\). The entries retain polynomial bit length.
+
+This rules out a uniform sparse shifted-coefficient argument. It leaves the joint high-coefficient search with genuinely prime-dependent families. A separate input-only reduction can price low-rank windows of the odd Newton sums relative to a dense reference. [Odd-moment window search](ODD_MOMENT_WINDOW_SEARCH.md)

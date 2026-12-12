@@ -1,0 +1,58 @@
+[
+  {
+    "old": "experiments/acquisition_evaluation.py",
+    "current": "code/experiments/acquisition_evaluation.py",
+    "frozen_copy": "code/frozen-source/experiments/acquisition_evaluation.py",
+    "sha256_original": "f7bc67f2f56d685ce6feaa6fb34f557853a4e507642843be7afb39b1e56c7a45",
+    "sha256_current": "60b8a5541282479f2022941976962479c16669607daae3e42b29efc7dbc095dd",
+    "scope": "Live packaging or migration-path resolver only; no mathematical algorithm change."
+  },
+  {
+    "old": "experiments/run_acquisition_experiment.py",
+    "current": "code/experiments/run_acquisition_experiment.py",
+    "frozen_copy": "code/frozen-source/experiments/run_acquisition_experiment.py",
+    "sha256_original": "cb3e368127e8d312b31ca091df8a7f050b3a840db5703bf217546a6f8c15db36",
+    "sha256_current": "a38c75c895b3b0b49c31d6305eeb9f666ed72ed5e7249aa712e13f4a55eb916a",
+    "scope": "Live packaging or migration-path resolver only; no mathematical algorithm change."
+  },
+  {
+    "old": "experiments/run_ramified_flag_holdout.py",
+    "current": "code/experiments/run_ramified_flag_holdout.py",
+    "frozen_copy": "code/frozen-source/experiments/run_ramified_flag_holdout.py",
+    "sha256_original": "ea8112d5ceee1bb6bd27382254d62a7a953c4b7b93fe7e8c565ffb7e7072f753",
+    "sha256_current": "b6c27f0496c11a8002254cc3abebffe5035046b24275c99938d3403ac7477b4e",
+    "scope": "Live packaging or migration-path resolver only; no mathematical algorithm change."
+  },
+  {
+    "old": "lean/check.py",
+    "current": "formalization/check.py",
+    "frozen_copy": "code/frozen-source/lean/check.py",
+    "sha256_original": "78d2f296bf02dd8308c766ee8eb9b12e623dd020d6586dc61e19a0468cbcc111",
+    "sha256_current": "eaa58c1aa15dcb4e1b2dbc108e448ea5b161c3628a53338973e8aae39b5a74cd",
+    "scope": "Live packaging or migration-path resolver only; no mathematical algorithm change."
+  },
+  {
+    "old": "manuscript/package.py",
+    "current": "code/manuscript/package.py",
+    "frozen_copy": "code/frozen-source/manuscript/package.py",
+    "sha256_original": "5bcc172bfd336c6048ec18bcf0ca0c9794a0089987c1f0d776fa04635f1e68a0",
+    "sha256_current": "6e548a7dbd78f98fded10ffda504d1e48db53888eb4510665ff63f8fd7491eb3",
+    "scope": "Live packaging or migration-path resolver only; no mathematical algorithm change."
+  },
+  {
+    "old": "research-audits/hidden-trinomial-tower/build_reading.py",
+    "current": "code/research-audits/hidden-trinomial-tower/build_reading.py",
+    "frozen_copy": "code/frozen-source/research-audits/hidden-trinomial-tower/build_reading.py",
+    "sha256_original": "f12ad37628781d46126ac0f703d3f0aadc42da09de5c801c82a965000dde47c1",
+    "sha256_current": "c1bee72bcda9f29fe122f9be62db001cd7b033035f57e7e1cfa3ea151f86e90d",
+    "scope": "Live packaging or migration-path resolver only; no mathematical algorithm change."
+  },
+  {
+    "old": "research_sources/check_ramified_gap.py",
+    "current": "references/check_ramified_gap.py",
+    "frozen_copy": "code/frozen-source/research_sources/check_ramified_gap.py",
+    "sha256_original": "3d4f9be7d5df12853b7407f3148bb88de8b07f160b110b0a9722d6972337458a",
+    "sha256_current": "e61940244e0ca1bc293883d64620d189ace0dba6a73d977fa4105afe3fc830fa",
+    "scope": "Live packaging or migration-path resolver only; no mathematical algorithm change."
+  }
+]

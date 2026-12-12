@@ -1,0 +1,128 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,margin=1in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,microtype,xcolor}
+\definecolor{inkblue}{RGB}{27,65,96}
+\usepackage[colorlinks=true,allcolors=inkblue,pdfauthor={Alexander Kolpakov},pdftitle={Values and lines in short cyclotomic lattice balls}]{hyperref}
+\usepackage{bookmark}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\R}{\mathbb R}
+\newcommand{\C}{\mathbb C}
+\newcommand{\E}{\mathbb E}
+\newcommand{\cE}{\mathcal E}
+\newcommand{\Jfun}{\mathcal J}
+\newcommand{\norm}[1]{\left\lVert #1\right\rVert}
+\DeclareMathOperator{\nd}{nd}
+\DeclareMathOperator{\av}{av}
+\DeclareMathOperator{\GM}{GM}
+\DeclareMathOperator{\Tr}{Tr}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\numberwithin{equation}{section}
+\setlength{\emergencystretch}{1.5em}
+\title{\textbf{Values and lines in short cyclotomic lattice balls}}
+\newcommand{\paperbyline}{Alexander Kolpakov — Advent 2026}
+\author{\paperbyline}
+\date{}
+\begin{document}
+\maketitle
+\begin{abstract}
+For a rank-one lattice over \(\Z[\zeta_{2n}]\), with \(n\) a power of two, we give a quantum algorithm listing every nonzero vector of squared length at most \(1.733615\,(\det G)^{1/n}\). The input consists of the integral Gram matrix \(G\) and the matrix of the cyclotomic action. The running time is \(n^{O(\log n)}\) times a polynomial in the input bit length. One search recovers the Hermitian value of a word, and a second recovers its line over the half-degree field. Their sufficient conditions are complementary near the extremal measure for the ordinary Laguerre trace bound. An explicit stability estimate and an effective finite family of polynomial metrics allow the two searches to cover the entire ball, for every ideal class and every invariant metric.
+\end{abstract}
+
+\section{The short ball}
+
+When a lattice has enough symmetry, it can be easier to locate a shortest vector in stages. Suppose that multiplication by a primitive \(2n\)-th root of unity is given as an isometry of an \(n\)-dimensional lattice. A nonzero vector \(x\) then determines two objects of smaller complexity. Its squared length is the average of the conjugates of a totally positive number \(b\), called its Hermitian value. Its multiples by the half-degree subfield form a rational space of dimension \(n/2\). We give separate algorithms for finding these two objects and prove that at least one succeeds for every word in the following range.
+
+\begin{theorem}\label{thm:main}
+Let \(n\) be a power of two. In a \(\Z\)-basis of a rank-one \(\Z[\zeta_{2n}]\)-module let \(G\) be a positive definite integral Gram matrix, and let \(J\) be the integral isometry giving multiplication by \(\zeta_{2n}\). Write
+\[
+       g=(\det G)^{1/n},\qquad C=\frac{1733615}{1000000}.
+\]
+There is a bounded-error quantum algorithm that lists exactly the nonzero \(x\in\Z^n\) with \(x^{\mathsf T}Gx\le Cg\) in \(n^{O(\log n)}\operatorname{poly}(\beta)\) time, where \(\beta\) is the input bit length. In particular, if the squared minimum is at most \(Cg\), it returns every shortest vector. The construction also has a zero-error expected-time version with the same bound.
+\end{theorem}
+
+The module may be nonprincipal and the invariant metric may be arbitrary. A rank-one lattice in this setting can have squared minimum of order \(ng\). The theorem covers a fixed determinant range. Its immediate predecessor in this project is the ordinary scalar interpolation argument, whose optimized Laguerre parameter gives every fixed constant below \(1.7336105169846\ldots\). A shifted argument gives \(1.7342\) when the rational energy cap belongs to the real ideal of Hermitian values. Theorem~\ref{thm:main} imposes no cap-membership condition. The numerical increase over the ordinary bound is about \(4.48\cdot10^{-6}\). The mechanism is that the line search succeeds near the equality case of the scalar estimate. We use the quantum canonical-filtration algorithm of \cite{galactic}. The Laguerre equilibrium measure and its density are classical \cite{cmoss}. The earlier interpolation bounds are from the working notes \cite{trace,shift}.
+
+\subsection{Ideal coordinates and two tests}
+
+Put \(K=\Q(\zeta_{2n})\), \(R=O_K=\Z[\zeta_{2n}]\), and let the bar denote complex conjugation. In the power basis, the normalized trace metric \(\av(z\bar z)=n^{-1}\Tr_{K/\Q}(z\bar z)\) is the ordinary squared coefficient length. Taking the powers of the given isometry on any nonzero rational vector supplies a field chart with physical lattice a fractional ideal \(I\). Invariance of the rational pairing gives \((ax,y)=(x,\bar a y)\) first for powers of \(\zeta_{2n}\), then for all \(a\in K\). The nondegenerate trace pairing therefore gives, by rational linear algebra, a totally positive \(\alpha\in K^+\) with
+\[
+  q(x)=\av(\alpha x\bar x),\quad b=\alpha x\bar x,\quad
+  V=\alpha I\bar I,\quad g=(NV)^{1/n}.
+\]
+Here \(N\) on ideals means absolute ideal norm. The last equality follows by changing the power-basis covolume by \(NI\) and scaling each embedding metric by \(\sigma\alpha\). For \(A=(x)I^{-1}\) one has \((b)=VA\bar A\). The empirical law \(\mu\) of \(X=\sigma b/g\) over the \(n\) embeddings satisfies
+\begin{equation}
+             \E X\le C,\qquad \E\log X=\tfrac2n\log NA\ge0
+             \quad\text{if }0<q(x)\le Cg.                    \label{eq:moments}
+\end{equation}
+For independent draws \(X,X'\) from a probability law on the positive line define
+\[
+       \cE(\mu)=\E\log|X-X'|,\qquad
+       \Jfun(\mu)=\E\log\max(X,X').
+\]
+An atom makes \(\cE=-\infty\). Every finite list of conjugates is atomic, but the degrees in the theorem are unbounded. A uniform algorithm requires tests that also cover the possible limits of these empirical laws.
+
+Section~\ref{sec:scalar} constructs scalar tests covering a neighborhood of each law of negative energy. Section~\ref{sec:lines} lists half-degree lines when \(\Jfun<\log 2\) with fixed slack. Section~\ref{sec:measure} proves a quantitative alternative under \eqref{eq:moments}. The final section makes the cover effective and completes the lattice search.
+
+\subsection{A filtration bound for polynomial evaluations}
+
+For a Euclidean lattice \(M\) write \(\nd(M)=\operatorname{covol}(M)^{1/\operatorname{rank}_{\Z}M}\). The first nonzero term \(S\) of the canonical lattice filtration is saturated and semistable, with \(\nd(S)\le\nd(M)\). Semistability means that every nonzero sublattice of \(S\) has normalized determinant at least \(\nd(S)\). The filtration is invariant under all lattice isometries. On a marked dyadic module of fixed ring rank, Corollary~9.9 of \cite{galactic}, with Lemma~9.6(c) and Corollary~1.5 there, computes the filtration and a certificate or reports failure. Each call succeeds with probability at least \(1/2\) and costs \(n^{O(\log n)}\operatorname{poly}(\beta)\). Positive rational Grams can be cleared of denominators without changing the filtration.
+
+\begin{lemma}[Evaluation]\label{lem:eval}
+Let \(M\) have a Hermitian coefficient metric over \(K\), averaged over its embeddings. Suppose a \(K\)-linear functional \(e\) sends \(M\) into a fractional ideal \(H\), and its embeddingwise operator norms are at most \(u_\sigma\) with the usual absolute value on the image. If
+\[
+                \nd(M)\,\GM_\sigma u_\sigma <(NH)^{1/n},
+\]
+then \(e\) vanishes on the entire first canonical term of \(M\).
+\end{lemma}
+\begin{proof}
+The scalar rotation preserves \(S\), so \(S\) is an \(R\)-module. If \(e(S)\ne0\), take the quotient by its saturated kernel with the orthogonal quotient metric. The quotient has field rank one and normalized determinant at most \(\nd(S)\) by semistability and multiplicativity of covolumes. On each one-dimensional embedding space the map scales lengths by at most \(u_\sigma\). Thus \(\nd(e(S))\le\nd(M)\GM u_\sigma\). But \(e(S)\) is a nonzero subideal of \(H\), of normalized determinant at least \((NH)^{1/n}\) in coefficient metric.
+\end{proof}
+
+\input{scalar}
+\input{lines}
+\input{equilibrium}
+\input{algorithm}
+
+\appendix
+\section{The ordinary Laguerre cutoff}\label{sec:laguerre}
+
+The comparison constant \(c_*\) has a direct interpretation in the scalar search. Fix a rational positive cap \(B\), choose integers \(k\ge1,\ h\ge0\), and write \(d=k+1,\ s=k+h\). On the module \(\bigoplus_{j=0}^k V^{-j}T^j\) use the embedding metric in which the scaled associated Laguerre polynomials
+\[
+             \sqrt{j!/(j+h)!}\,L_j^{(h)}(sT/B),\qquad 0\le j\le k,
+\]
+are orthonormal. The Gram is rational since the square normalizations are rational. The leading coefficient of \(L_j^{(h)}(t)\) is \((-1)^j/j!\). Hence the squared normalized determinant is
+\[
+      \left(\frac{B}{s g}\right)^k
+                     \left(\prod_{j=0}^k j!(j+h)!\right)^{1/d}.
+\]
+For \(t\ge0\), the bound
+\[
+ e^{-t/2}t^{h/2}\sqrt{j!/(j+h)!}\,|L_j^{(h)}(t)|\le1
+\]
+follows from Cauchy--Schwarz. Indeed the monomials \(z^j/\sqrt{j!}\) are orthonormal in standard complex Gaussian measure. The map \(f(z)\mapsto e^{-|v|^2/2+\bar v z}f(z-v)\) is unitary there on the holomorphic subspace. Expanding its coefficient between monomials of degrees \(j\) and \(j+h\) gives the displayed expression in modulus with \(t=|v|^2\). At a positive scalar of mean at most \(B\), the argument \(t=s\,\sigma b/B\) has mean at most \(s\) and geometric mean at least \(sg/B\). The square of the left side of the evaluation criterion with image \(R\) is therefore at most
+\[
+       d e^s\left(\frac{B}{sg}\right)^{k+h}
+                      \left(\prod_{j=0}^k j!(j+h)!\right)^{1/d}.
+\]
+Let \(h/k\to v>0\) with \(B/g=c\). By Stirling's formula, the logarithm of this expression divided by \(k\) tends to
+\[
+  (1+v)\log\frac{c}{1+v}
+   +\int_0^1\!\big[t\log t+(t+v)\log(t+v)\big]\,dt
+         =(1+v)\log\frac{c}{c(v)} .
+\]
+Thus every fixed \(c<\max_v c(v)=c_*\) gives a scalar-only test of fixed degree. The comparison in the introduction concerns this unshifted one-parameter estimate. The new proof covers its equality case by the line test and quantifies the range beyond it.
+
+\begin{thebibliography}{9}
+\bibitem{galactic} Anthropic. \emph{Galactic quasi-polynomial quantum algorithms for integral and module lattices}, 2026. Corollaries 1.5 and 9.9, Lemma 9.6(c). \href{https://github.com/anthropics/formal-math/blob/487d55985d80f85f6b749248c513ec43eae38336/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf}{Pinned paper}.
+\bibitem{cmoss} F.~D. Cunden, F. Mezzadri, N. O'Connell and N. Simm. Moments of random matrices and hypergeometric orthogonal polynomials. \emph{Commun. Math. Phys.} 369 (2019), 1091--1145. Section 5.2. \href{https://doi.org/10.1007/s00220-019-03323-9}{DOI}.
+\bibitem{landau} S. Landau. Factoring polynomials over algebraic number fields. \emph{SIAM J. Comput.} 14 (1985), 184--195. \href{https://doi.org/10.1137/0214015}{DOI}.
+\bibitem{arb} F. Johansson. Arb: efficient arbitrary-precision midpoint-radius interval arithmetic. \emph{IEEE Trans. Comput.} 66 (2017), 1281--1292. \href{https://doi.org/10.1109/TC.2017.2690633}{DOI}.
+\bibitem{trace} \emph{Exact rank-one SVP at a fixed determinant ratio} and \emph{A small improvement by optimizing the existing trace parameter}. Project working notes, 2026.
+\bibitem{shift} \emph{A rational shift in the Hermitian value ideal}. Project working note, 2026.
+\end{thebibliography}
+\end{document}

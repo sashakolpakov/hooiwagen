@@ -1,0 +1,43 @@
+# Native witness descent using one priced digit mark
+
+Let a fixed layered source emit words \(x=(x_0,\ldots,x_{n-1})\) with one bounded physical digit per layer. Write \(\mathcal A_i\) for its possible digit values, with size at most \(K\). A complete path has nonnegative weight, and the source can have repeated paths for one word. Every native path must decode to an original feasible word in the tested sublevel. Suppose a written filter \(F(x)\) is one on native paths and lies in \([0,\epsilon]\) on other paths, with \(0\le\epsilon<1\). The algorithm prices raw and filtered root sums with a bounded additive digit mark. It can find a native word whenever the root filtered density is certified above \(\epsilon\). The physical distribution may be diffuse and the algorithm does not need its exact native count. [Positive filters and root transfers](SINGLE_MARK_NATIVE_RECOVERY.md)
+
+## One scalar realizes an accumulated digit gate
+
+For a written set of pins \(x_i=b_i\), \(i\in J\), mark a path by
+\[
+                 D_{J,b}(x)=\sum_{i\in J}(x_i-b_i)^2 .
+\]
+This is additive **by digit**, allowing an arbitrary local function of the emitted digit. A backend restricted to marks linear in \(x\) is a different oracle. At coefficient cap \(q(x)\le B\), discard a pin set of energy above \(B\). On every other pin set the mark is in \([0,4B]\) because \(D_{J,b}\le2q(x)+2q(b)\). A general bounded integer alphabet gives the range \(4nD^2\) when all digit magnitudes are at most \(D\). Its zero bin is precisely the pinned event. The source and its weight transfer remain fixed. Only the scalar mark changes as the pins accumulate.
+
+Denote the raw and filtered root sums at that bin by \(U_b=\sum_{x_J=b}w(x)\) and \(C_b=\sum_{x_J=b}w(x)F(x)\), summing over paths. A cost model allowing additive characters can recover the bin using the inverse DFT over a modulus larger than the mark range. Each phase factors across the local score on the edges. A rational filter already given as a sum of small counter tests can instead be evaluated exactly, one term at a time. Its other counters are part of the filter's written price.
+
+## Use a positive signed sum
+
+Set \(T_b=C_b-\epsilon U_b\). A positive \(T_b\) implies a positive-weight native path in the gate. Splitting according to the next digit gives \(\sum_a T_{ba}=T_b\). From a positive root, take the first child with positive signed sum and continue. A completed word that has positive signed sum is native and can be checked against the original lattice and cap. There are at most \(nK\) child tests. Repeated paths are valid since all summands at a foreign completed word are nonpositive. The resulting witness need not have an individual weight that is noticeable at the root.
+
+With exact measurements one can also skip \(U_b=0\) and maximize \(C_{ba}/U_{ba}\) over the children. The parent's ratio is a raw-weighted average of the child ratios. Consequently the chosen ratio never decreases, even when the successive raw masses become very small. In particular a certified bound \(C_\emptyset/U_\emptyset>\epsilon\) suffices, with no loss of \(n\) in the required filter accuracy. A lower bound \(\delta>\epsilon\) on the root true native fraction suffices, but the directly tested filtered excess is the algorithm's certificate.
+
+## Finite precision and a second small mark
+
+For numerical filtered sums, suppose the certified root ratio lower bound is \(L>\epsilon\). Use additive error \(\eta\le(L-\epsilon)/(4n+4)\) in **each ratio**. Choose a child maximizing its point estimate among those with positive raw mass. The true filtered ratio can fall by at most \(2\eta\) at one step, and therefore remains above \(\epsilon\) through completion. This requires absolute error at most \(\eta U_{ba}\) in the filtered sum when the raw norm is exact. The precision is relative to the new gate, not to the original total weight.
+
+For a rational local weight transfer, the raw sums can be computed exactly, with polynomial bit length in its written size, depth, and log branching. For example, a common denominator of the written local weights, raised to the depth and multiplied by the endpoint denominators, clears all path weights. Bounds on numerator size multiply with depth and a sum only adds the logarithm of the number of terms. The same denominator argument applies to sums of products from a rational linear weight transfer. Thus each positive raw norm is at least \(2^{-H}\) for a computable polynomial bit bound \(H\). Computing a filtered sum through the known rational bounds or with \(O(H+\log(1/\eta))\) bits of required absolute precision avoids an inverse-prefix-mass penalty. Approximate black-box histograms with fixed total variation at the original root, without access to sufficiently precise weighted sums, do not supply these child ratios.
+
+If the total root fails, try a written list of gates on one further small additive mark. For a nonnegative mark \(M(x)\le M_{\max}\), pack the two as \((M_{\max}+1)D_{J,b}(x)+M(x)\), then read just the desired bin or bins among \(0,\ldots,M_{\max}\). Affine shifts handle a bounded signed mark, and a bounded representative of an additive modular mark can be retained and reduced at the terminal. Each tested gate is charged. A positive root certificate on one gate pays the same descent within it. These are witness certificates on a given sublevel. Certifying emptiness, or producing a good source or gate on every input, needs a separate argument.
+
+## Finite exact-grade check
+
+At the previously studied \(n=8,p=881,\omega=767\) instance, the replay computes raw and filtered sums by a small root transfer on energy, the one packed mark and a native-score residue. The filter has certified positive interval values. The solver gives one shortest word in 22 root tests with a fixed sequence of digit layers. A second source adds a predetermined large-weight foreign path so the total root ratio fails. Trying the first digit as the further mark gives a positive gate and recovers a shortest word in 24 tests. A separate run checks the same no-gate source under certified perturbations of every child ratio and finds a shortest word in 41 root tests. Independent enumeration confirms all three outputs lie among the 16 shortest words. The finite check charges the full small native residue table. The general certificate above applies when the written filtered-sum backend can be priced, without assuming that this full residue table is affordable. [Replay](../code/experiments/root_mark_native_descent.py)
+
+## Binary interval descent for large written digit bounds
+
+The accumulator can price a Cartesian box rather than just exact pins. For written allowed sets \(A_i\) use the local score \({\bf1}_{x_i\notin A_i}\), and sum these scores. Its zero bin is the whole gate, while its range is only \([0,n]\), independent of digit magnitudes or of the number of constraints. In particular use integer intervals \(A_i=[l_i,r_i]\), bisect a nonsingleton interval, and retain a child with positive signed mass. The signed masses of the two children add to the parent's, so one exact test of the lower child suffices per division. When arithmetic is approximate, measure both ratios and use the previous tolerance bound with the number of binary divisions in place of \(n\). A first positive box therefore gives a witness in
+\[
+                       O\!\left(1+\sum_i\log(1+r_i-l_i)\right)
+\]
+root tests, with one \(n+1\)-state accumulator plus the written filter counters. The factor from enumerating every candidate digit can be avoided.
+
+The range reduction uses an oracle that prices local interval comparisons in its written digit transfer. For an implicit alphabet with large endpoints, this means that its weighted edge sums on subintervals must themselves be affordable. A modular character multiplies the local weights in the same manner as before. The rational-normalizer argument also applies to implicit sums when a polynomial bit bound on their denominators and path weight heights is available. The input must still provide a positive filtered root certificate. The finite replay tests binary splits starting with the written bound \(2^{20}\) on the same grade-seven source, keeping each original physical digit behind its chosen interval. This validates the logarithmic number of gate queries. [Binary interval replay](../code/experiments/root_mark_native_descent.py)
+
+An exact reciprocal permits root recovery by a different route. Its learning cost depends on actual completion ranks, which can be exponential even for a compact defect. [Reciprocal learner](NATIVE_INVERSE_COMPLETIONS.md) · [Exact rank bounds](EXACT_NATIVE_RECIPROCAL_RANK.md)

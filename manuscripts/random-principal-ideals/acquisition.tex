@@ -1,0 +1,76 @@
+\section{Recovering a generator from its conjugate ratio and sum}
+\label{sec:acquisition}
+
+Take \(n\ge4\), let \(\tau(\zeta)=-\zeta\), and retain \(I,\alpha,V=hR\) from the previous section. The ratio \(y=h/\tau h\) need not belong to the ring of integers. Its ideal and a congruence class in that ideal can nevertheless be computed.
+
+\subsection{A congruence for the ratio}
+
+The known ideal \(A=V(\tau V)^{-1}\) equals \(yR\) and has absolute norm one. Let \(\mathfrak p=(\pi)\), \(\pi=1-\zeta\), be the unique prime over two, with \(v_{\mathfrak p}(2)=n\). On \(R\) the automorphism \(\tau\) is the identity modulo \(2R\), as one sees on the power basis. This congruence extends to the localization \(R_{\mathfrak p}\). Write \(h=\pi^m u\) there with \(u\) a local unit. Since \(K/K^+\) is totally ramified at two and \(h\in K^+\), the integer \(m\) is even, including for fractional \(V\). The global unit \(\pi/\tau\pi\) differs from one by an element of \(\mathfrak p^{n-1}\), because \(\pi-\tau\pi=-2\zeta\). Its square is one modulo \(2R\). It follows that
+\[
+    y=(\pi/\tau\pi)^m u/(\tau u)\equiv1\pmod{2R_{\mathfrak p}} .
+\]
+
+We can therefore compute \(r\in A\) such that \(y\in r+2A\). Indeed \(A_{\mathfrak p}=R_{\mathfrak p}\), so an odd integer \(D>0\) clears the denominators of \(A\). The integral ideal \(DA\) is coprime to \(2R\). Solve \(s\in DA,\ s-D\in2R\) by integer linear algebra and take \(r=s/D\). Then \(y-r\) belongs to \(2A\) at \(\mathfrak p\), and at every other prime this follows from \(y,r\in A\). The same \(r\) works for every totally positive generator of \(V\).
+
+\subsection{A polynomial that vanishes at the ratio}
+
+For a Euclidean lattice \(L\), write \(\nd(L)=\det(L)^{1/\operatorname{rank}L}\), where \(\det(L)\) is its covolume. The first nonzero term \(S\) of the canonical lattice filtration is semistable, with \(\nd(S)\le\nd(L)\). Semistability means that every nonzero sublattice of \(S\) has normalized determinant at least \(\nd(S)\). The filtration is invariant under isometries. For a marked dyadic module of fixed ring rank, Corollary~9.9 of \cite{galactic} computes it with a verifiable certificate in expected \(2^{O(\log^2(2n))}\) times a polynomial in the input bit length. We use these facts as follows.
+
+\begin{lemma}\label{lem:acq-evaluation}
+Let \(M\) be a marked \(R\)-lattice with a Hermitian metric at each embedding. Suppose a \(K\)-linear functional on its span maps \(M\) into \(R\) and has operator norm at most \(U_\sigma\) at \(\sigma\), using the coefficient norm on the target. If \(\nd(M)\GM_\sigma U_\sigma<1\), the functional vanishes on the first nonzero filtration term of \(M\).
+\end{lemma}
+\begin{proof}
+The term \(S\) is preserved by the isometry \(\zeta\), so its rational span is a \(K\)-space. If the restriction were nonzero, divide \(S\) by its saturated kernel and use the orthogonal quotient metric. Covolumes multiply across this quotient. Semistability of \(S\) thus gives \(\nd(S/\ker)\le\nd(S)\), also when the kernel is zero. The quotient has field rank one. Its map to \(K\) scales the normalized determinant by at most \(\GM_\sigma U_\sigma\), since the volume multiplier on each complex line is the square of its length multiplier. The image is a nonzero integral ideal and has normalized determinant at least one in the coefficient norm. This contradicts the hypothesis.
+\end{proof}
+
+\begin{proposition}\label{prop:acq-ratio}
+Fix an integer \(d\ge2\). A single filtration computation at ring rank \(d\) yields a polynomial of degree at most \(d-1\) vanishing at all ratios \(y=h/\tau h\) that satisfy
+\begin{equation}\label{eq:acq-ratio-bound}
+       \sqrt d\left(\frac{\GM_\sigma(1+\sigma y)}
+                          {2^{3/2-1/d}}\right)^{d-1}<1 .
+\end{equation}
+\end{proposition}
+\begin{proof}
+Use the lattice of polynomials
+\[
+        M=\bigoplus_{j=0}^{d-1}(2A)^{-j}(T-r)^j .
+\]
+At \(T=y\) every term takes an integral value. To choose a metric, let \(C_j\) be the Chebyshev polynomial \(C_j(\cos t)=\cos(jt)\). Make the following rational polynomials orthonormal at every embedding:
+\[
+   Q_j(T)=(1+T)^{d-1}C_j\!\left(\frac{2T}{1+T}-1\right),
+       \qquad 0\le j<d .
+\]
+The substitution \(P(U)\mapsto(1+T)^{d-1}P(T/(1+T))\) is triangular of determinant one in monomial coordinates. The leading coefficient of \(C_j(2U-1)\) is \(2^{2j-1}\) for \(j\ge1\), and \(C_0=1\). The coefficient determinant of the \(Q_j\) is consequently \(2^{(d-1)^2}\) in absolute value. On the lattice side translation by \(r\) has determinant one, and \(N(2A)=2^n\). Taking the \(nd\)-th root of the covolume in the chosen metric gives
+\[
+              \nd(M)=2^{-(d-1)/2}\,2^{-(d-1)^2/d}.
+\]
+For every \(t>0\) the Chebyshev argument lies in \([-1,1]\). Hence the evaluation norm \((\sum_j |Q_j(t)|^2)^{1/2}\) is at most \(\sqrt d(1+t)^{d-1}\). Lemma~\ref{lem:acq-evaluation} gives the claim for any nonzero polynomial of the first filtration term.
+\end{proof}
+
+Factor the returned polynomial over \(K\) and retain its totally positive real roots \(y\) satisfying \(y\tau y=1\), \(yR=A\) and \(y-r\in2A\). We take \(d=128\). When \(\log\GM_\sigma(1+\sigma y)\) tends to one, the logarithm of the left side of \eqref{eq:acq-ratio-bound} tends to
+\(\tfrac12\log128+127[1-(3/2-1/128)\log2]<-1.93\).
+
+\subsection{Decoding the sum in the smaller field}
+
+Put \(K_0=\mathbf Q(\zeta^2)=K^\tau\), \(R_0=\mathcal O_{K_0}\). For each candidate ratio form the fractional ideals
+\[
+             W=(1+1/y)V,\qquad W_0=W\cap K_0 .
+\]
+Contraction is an intersection of rational lattices. On the true branch \(z=h+\tau h\) belongs to \(K_0\), and \(W=zR\). It follows that \(W_0=zR_0\). In particular \(g=N_{K_0/\mathbf Q}(W_0)^{\,2/n}\) equals \(\GM_\sigma\sigma z\), whether the average is taken in \(K_0\) or \(K\). This equality preserves the scale of the actual sum throughout the degree reduction.
+
+\begin{proposition}\label{prop:acq-sum}
+Choose a rational \(b\) with \(|b-4g/3|\le g/n\) by rational root approximation. A rank-one list-decoding call over \(R_0\) includes the true \(z\) whenever
+\[
+                   \bigl(\av_\sigma|\sigma z-b|^2\bigr)^{1/2}
+                            \le 20g/21 .
+\]
+\end{proposition}
+\begin{proof}
+Multiplication by \(\zeta^2\) is an isometry of \(W_0\) in coefficient norm and acts irreducibly over \(\mathbf Q\). Its first canonical filtration term must therefore have full rank and, being saturated, equals \(W_0\). The least normalized determinant among its nonzero sublattices is \(\nd(W_0)=g\). The arbitrary-center decoder of \cite[Theorem~B(a)]{galactic}, with parameter \(21/20\) and target \(b\), has guaranteed radius at least \(20g/21\) and a constant list bound.
+\end{proof}
+
+For our filter distribution, \eqref{eq:filter-spectrum} gives the conjugates of \(z\), divided by a common positive number, limiting mean \(2\), variance \(2\), and geometric mean \(g_*=\exp(1-\gamma)\), where \(\gamma\) is Euler's constant. It also gives \(\log\GM_\sigma(1+\sigma y)\to 1\), since \(1+y=z/(\tau h)\). The limiting distance from the chosen center divided by \(g\) is then
+\[
+             \sqrt{2/g_*^2+(2/g_*-4/3)^2}<0.927<20/21 .
+\]
+For every returned sum require total positivity and \(zR_0=W_0\), then set \(h'=z/(1+1/y)\). Test \(h'R=V\) and use \cite[Theorem~1.3]{lensil} on \(I\) to find \(v'\) with \(v'R=I\) and \(v'\bar v'=h'/\alpha\), when one exists. Both identities are checked in the original ideal. The rotations of a verified \(v'\) give an integral basis for the physical enumeration of Section~\ref{sec:random-principal-probability} \cite{fp}. All ideal operations, factorizations and Gram constructions cost polynomial time in their written data at fixed \(d\). There are at most 127 ratio roots and one fixed-parameter decoding call per root. The quantum routines may report failure and can be repeated. The successful lists and the subsequent basis checks thus give the stated fixed-rank time bound without assuming that a candidate generator itself is shortest.

@@ -1,0 +1,79 @@
+\section{Sparse ternary filters}\label{sec:sparse-ternary}
+
+\begin{theorem}\label{thm:sparse-ternary}
+Suppose the coefficients of \(f\in\Rring\) independently take the values
+\(1,-1,0\) with probabilities \(\theta/2,\theta/2,1-\theta\).
+Uniformly over \(0<\theta\le1\), conditional on \(f\ne0\), a fraction
+\(1-o(1)\) of these filters admit recovery of the full shortest shell and
+witnesses for all successive minima from the marked Gram matrix, even when
+the planted metric is multiplied by an unknown common positive rational scale. On each such input the
+algorithm has zero output error and expected quantum bit complexity
+\(\exp(O(\log^3(2n)))\operatorname{poly}(\text{input bits})\).
+It does not require \(\theta\).
+\end{theorem}
+
+\begin{proof}
+Put \(k=n\theta\) and first suppose \(k\ge\log^2 n\).
+For every primitive root \(\omega=e^{a\pi i/n}\), the normalized sum
+\(Z=f(\omega)/\sqrt{k}\) satisfies
+\[
+  \Pr(|Z-z|\le s)\le Cs^2
+       \qquad(z\in\mathbb C,\quad n^{-1}\le s\le1)
+\]
+with an absolute constant. To prove this, write \(u=|\xi|/\sqrt{k}\) and
+\(F_j=u\cos(aj\pi/n-\phi)\) in the Fourier direction \(\phi\).
+Each characteristic-function factor \(1-\theta+\theta\cos F_j\)
+has modulus at most \(\exp(-c\theta\,\operatorname{dist}
+(F_j,\pi\mathbb Z)^2)\). For \(u\le1\), summing squared cosines bounds
+the product by \(e^{-c|\xi|^2}\).
+For \(1\le u\le n/(8\pi)\), choose a shift \(h\) so the amplitude of
+\(F_{j+h}-F_j\) lies in \([1/8,1/4]\). The available amplitudes include
+\(2u\sin(\pi l/(2n))\) for \(0\le l\le n\), since \(a\) is odd, and successive
+values differ by at most \(1/8\).
+The mean square of this difference is half its squared amplitude. By the
+triangle inequality modulo \(\pi\), it is at most four times the mean
+squared distance of \(F_j\) to \(\pi\mathbb Z\), averaging over \(2n\)
+sites. The latter average agrees over \(n\) sites by sign symmetry.
+Hence the product is at most \(e^{-c'k}\). Smoothing the disk indicator by
+two scaled squared sinc factors bounds its probability by \(Cs^2\) times
+the integral of the absolute characteristic function over
+\(|\xi|\le3/s\). The Gaussian part contributes \(O(1)\) and the rest
+\(O(n^2e^{-c'k})\).
+
+Put \(H=|Z|^2\) and let \(\tau\) flip the root sign. At two sign-flipped roots the Fourier sums converge
+jointly to independent standard circular Gaussians. Distinct pairs
+disjoint up to conjugation also have independent joint limits. Fourier
+orthogonality gives real covariance \(I/2\), and the fixed-dimensional
+Lindeberg condition follows from the \(O(k^{-1/2})\) summand bound.
+These limits hold along any admissible sequence of roots. Only \(O(n)\)
+ordered pairs of pairs overlap up to conjugation, so empirical averages
+of bounded continuous pair tests converge in probability by their
+variances. With probability \(1-O(1/n)\) every \(H\ge n^{-2}\).
+After clipping there, the preceding small-ball bound gives expected
+negative-log tail \(O((1+L)e^{-L})\) above cutoff \(L\), also for the
+paired sum. Bounded first moments control upper log tails. Thus
+\(\av\log H\to-\gamma\) and \(\av\log(H+\tau H)\to1-\gamma\) in
+probability, while \(\av H=\#\operatorname{supp}(f)/k\to1\).
+The ratio-to-sum acquisition therefore applies. Integrating the same bound
+gives \(\mathbb E\min(n^2,H^{-1})=O(\log n)\). Markov's inequality and the
+simultaneous clipping event bound the measured trace product by
+\(O(\log^2 n)\) with probability \(1-o(1)\). Enumeration in a verified
+chart through the common axis energy then has the stated cost \cite{fp}.
+
+For \(k<\log^2 n\), set \(s=\lceil 10\log^2(2n)\rceil\).
+The binomial upper tail is at most \((ek/s)^s\). Conditioning on \(f\ne0\)
+divides this bound by at least \(1-e^{-1}\) if \(k\ge1\) and by at least
+\(k/2\) otherwise, so support at most \(s\) suffices uniformly.
+Try every nonzero ternary \(g\) on at most \(s\) sites. From its model
+Gram \(G_g\) and the input Gram \(G\), test the required rational scale
+\(c=(\det G/\det G_g)^{1/n}\). In the input ideal chart \((I,q_\alpha)\)
+test \(I\bar I=w\Rring\) for \(w=cg\bar g/\alpha\), then compute a
+generator \(v\) with \(v\bar v=w\) by \cite[Theorem~1.3]{lensil}.
+Any verified match suffices. Enumerate ordinary integer coefficient words
+of squared norm at most \(\|g\|^2\), test membership in \(g\Rring\),
+and transport the answers through the isometry. This ball contains
+\(n\) independent rotations of \(g\). Both the template list and the
+ambient ball cost \(n^{O(s)}\), since every word in the ball uses at most
+\(s\) signed unit-coordinate increments. Dovetail this deterministic
+search with the spectral algorithm.
+\end{proof}

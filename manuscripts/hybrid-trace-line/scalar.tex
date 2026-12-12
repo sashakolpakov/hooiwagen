@@ -1,0 +1,49 @@
+\section{Finding a Hermitian value by interpolation}\label{sec:scalar}
+
+Choose \(d=k+1\) distinct nonnegative rational nodes \(a_1,\ldots,a_d\). Write
+\[
+ P_i(t)=\prod_{j\ne i}(t-a_j),\qquad
+ \Delta=\prod_{i<j}|a_i-a_j|,\qquad
+ f(t)=\log\left(\sum_{i=1}^d P_i(t)^2\right)^{1/2}.
+\]
+The polynomials have no common zero. Thus \(f\) is continuous on \([0,\infty)\), is bounded below and grows as \(k\log t+O(1)\) at infinity. Our scalar test for this tuple is
+\begin{equation}
+                 H_{\mathbf a}(\mu):=-d^{-1}\log\Delta
+                                 +\int f\,d\mu <0 .               \label{eq:scalartest}
+\end{equation}
+
+\begin{lemma}\label{lem:scalaralgorithm}
+For each fixed tuple and fixed slack in \eqref{eq:scalartest}, a single canonical filtration gives a polynomial of degree at most \(k\) whose roots include every eligible scalar \(b\in V\).
+\end{lemma}
+\begin{proof}
+Use the module \(M=\bigoplus_{j=0}^k V^{-j}T^j\). Evaluation at \(b\in V\) lands in \(R\). Choose a positive rational approximation \(s\) to \(g\). At each embedding make the \(d\) polynomials \(P_i(T/s)\) orthonormal, then average the resulting squared norms. Evaluating the \(P_i\) at the nodes gives a diagonal matrix of absolute determinant \(\Delta^2\). The monomial evaluation matrix has absolute determinant \(\Delta\). Thus the coefficient determinant of the \(P_i\) has absolute value \(\Delta\). Including the powers of \(s\) and the ideal norms gives
+\[
+           \nd(M)=(s/g)^{k/2}\Delta^{-1/d},\qquad
+           \log u_\sigma=f(\sigma b/s).
+\]
+At \(s=g\) the logarithm in Lemma~\ref{lem:eval} is precisely \(H_{\mathbf a}(\mu)\). For the rational replacement, \(t f'(t)\) is bounded on \([0,\infty)\): it is a rational function with no pole there and limit \(k\). A bound can be computed by polynomial arithmetic. Consequently a fixed sufficiently small \(|\log(s/g)|\) preserves the slack uniformly in \(b\). Rational root comparisons give such an \(s\) with polynomially many bits. A nonzero polynomial from the first filtration term vanishes at every required \(b\). Factor over the given number field \cite{landau} and retain the totally positive linear roots in \(V\) satisfying the mean bound.
+\end{proof}
+
+\begin{proposition}\label{prop:negative}
+Every law \(\mu\) on \([0,\infty)\) of bounded first moment and negative logarithmic energy has a tuple of distinct nonnegative rational nodes satisfying \eqref{eq:scalartest}. Each tuple works on an open set of laws within a class of uniformly bounded mean.
+\end{proposition}
+\begin{proof}
+Smooth \(\mu\) by adding an independent uniform variable on \([0,\epsilon]\), and denote the new law by \(\nu\). Write \(\cE(\mu,\nu)=\iint\log|x-y|\,d\mu(x)d\nu(y)\). We first claim
+\begin{equation}
+          \limsup_{\epsilon\downarrow0}
+              \bigl(2\cE(\mu,\nu)-\cE(\nu)\bigr)\le\cE(\mu).
+                                                                   \label{eq:smooth}
+\end{equation}
+At a fixed difference \(t=x-x'\), the two smoothed kernels are the averages of \(\log|t-\epsilon U|\) and \(\log|t+\epsilon(U-U')|\) for independent uniforms on \([0,1]\). Each differs from \(\log\max(|t|,\epsilon)\) by a bounded absolute constant. For \(|t|\le2\epsilon\) this follows by scaling and integration of the logarithmic singularity against a bounded density. Outside that interval the arguments are within constant factors of \(|t|\). Twice the first average minus the second converges to \(\log|t|\), including the value \(-\infty\) at zero. For \(0<\epsilon\le1\) an integrable upper bound is a constant plus \(\log(1+x+x')\). Reverse Fatou proves \eqref{eq:smooth}. All smoothed energies are finite because \(\nu\) has density at most \(1/\epsilon\).
+
+Choose \(\epsilon\) for which the expression in parentheses is negative. Draw \(a_1,\ldots,a_d\) independently from \(\nu\). They are almost surely distinct. The expected determinant term in \eqref{eq:scalartest} is \(-(d-1)\cE(\nu)/2\). At \(t\) the largest product \(|P_i(t)|\) omits the nearest node. With \(D_t=\min_j|t-a_j|\),
+\[
+  f(t)\le\tfrac12\log d+\sum_j\log|t-a_j|+(-\log D_t)_+ .
+\]
+The exceptional event \(D_t=0\) has probability zero for fixed \(t\). The probability that \(D_t<r\) is at most \(\min(1,2dr/\epsilon)\), so integration bounds the last expectation by \(1+\log^+(2d/\epsilon)\). It follows that the expected objective is
+\[
+ \le d\bigl(\cE(\mu,\nu)-\tfrac12\cE(\nu)\bigr)
+                     +O_{\epsilon,\mu}(\log(d+1)).
+\]
+It is negative for some finite \(d\). A nearby rational tuple still works. On a small compact neighborhood of distinct nodes, \(f(t)\) is uniformly bounded below, locally continuous in all variables and uniformly \(O(1+\log(1+t))\). These estimates justify the perturbation by dominated convergence. For fixed nodes the same bounds make \(\int f\,d\mu\) continuous under weak convergence with uniformly bounded means: the logarithmic upper tail tends to zero uniformly.
+\end{proof}

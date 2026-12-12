@@ -1,0 +1,55 @@
+# An affine representative of every signed root orbit
+
+Let $n\ge 2$ be a power of two, $R=\mathbb Z[X]/(X^n+1)$, and $L$ a torsion-free $R$-module of rank $r$, given in an additive integer basis with root action $J$. Write $D=rn$, $\pi=1-X$, and $\Pi=\mathrm{Id}-J$. Suppose the positive definite metric is invariant under $J$. One can construct at most $rn/2$ affine lattice cosets such that each signed root orbit of shortest vectors meets their union **exactly once**. Inside each specified primitive stratum the cut saves a factor of $2n$, with no probability loss. The cosets and a basis of each of their underlying lattices have polynomial bit complexity. Finding a shortest point inside them is a further task.
+
+## The valuation and the local coordinates
+
+Set $I=J^{n/2}$, so $I^2=-\mathrm{Id}$ and $I$ is an isometry. Then $y$ is orthogonal to $Iy$, and $q((1+I)y)=2q(y)$. Thus a shortest nonzero $f$ cannot belong to $(1+I)L$. The unique prime of $R$ above two is $(\pi)$, $(2)=(\pi)^n$, and $1+X^{n/2}=1+i$ has absolute norm $2^{n/2}$. Hence $(1+i)=(\pi)^{n/2}$. For some unique $0\le v<n/2$ we can write $f=\Pi^v u$, $u\in L\setminus\Pi L$. The same computation below applies to every vector of those valuations. In branch $v$ the energy to use on $u$ is $q(\Pi^v u)$. All powers of $J$ commute with this transport.
+
+Choose $e_1,\ldots,e_r\in L$ whose reductions give a basis of $L/\Pi L$ over $\mathbb F_2$. For an input specified by integer matrices, row reduction modulo two gives these lifts by extending a basis of the image of $\Pi\bmod 2$ with additive basis columns. Indeed $2L\subseteq\Pi L$, and the quotient has dimension $r$ since $\lvert\det(\Pi)\rvert=2^r$. The characteristic polynomial of $J$ is $(T^n+1)^r$.
+
+Put $S=R/4R$. The chosen elements give an $S$-basis of $L/4L$. To see surjectivity, express any element in their span modulo $\pi$, divide the remainder by $\pi$, and repeat for $2n$ digits. Now use $|S^r|=|L/4L|=4^{rn}$. This argument does not require a global free module basis. The powers $1,\pi,\ldots,\pi^{n-1}$ form an integral power basis of $R$, as the substitution $\pi=1-X$ is unit triangular up to diagonal signs. For each $e_j$ take the $n$ columns $e_j,\Pi e_j,\ldots,\Pi^{n-1}e_j$. The resulting $D\times D$ integer matrix has odd determinant. Invert it modulo four to read the desired coordinates of $u$.
+
+## The affine cuts
+
+In those local coordinates let $j$ be the first module coordinate with odd constant term, and write that coordinate as $\sum_{i<n}u_i\pi^i\bmod4$. Earlier module coordinates must have even constant term. For each $a=1,2,4,\ldots,n/2$, choose arbitrary bits $e_a,c_{a,i}$ for $i<a$. Impose
+
+$$
+u_0\equiv1\pmod4,\qquad
+u_a+\sum_{i<a}c_{a,i}u_i\equiv e_a\pmod2.
+$$
+
+Each choice specifies one affine coset in $u$ and hence one in $f=\Pi^v u$. Integer normal forms compute the coset and its full-rank lattice. For a fixed branch the index in $L$ for $f$ is $2^{rv}\,2^{j-1}\,4n$, with $j$ numbered from one. The index counts the valuation transport and the pivot restrictions as well as the orientation. Relative to the same valuation and primitive-pivot stratum, the fraction is $1/(2n)$.
+
+To prove uniqueness of the representative, work first modulo two where $R/2R=\mathbb F_2[\pi]/(\pi^n)$. Multiplication by $X^a=(1-\pi)^a=1+\pi^a$ for a dyadic $a<n$ toggles coefficient $u_a$, since $u_0$ is odd. It preserves all lower coefficients and the index $j$. Process the powers of two in increasing order, multiplying by $X^a$ exactly when the corresponding row needs to be toggled. The resulting bits determine the rotation exponent modulo $n$ uniquely, since the least differing exponent bit toggles its row. The remaining sign changes $u_0\bmod4$ from 1 to 3 or conversely and preserves every binary equation. Exactly one signed power therefore works. This also proves the saving when the original binary word before division had a shorter period.
+
+For the unconditioned primitive unit in one module coordinate, any transversal covering all $2n$-element orbits must contain at least this fraction of the residual set. The new affine lattice can fail to be $J$-stable. A successive search that keeps its preceding cuts needs to account for the rotations already consumed.
+
+## Choosing a cut from a failed binary panel
+
+Fix a valuation and pivot. Suppose a failed panel projects to an affine set $w+W$ of binary coefficient vectors in the pivot coordinate. Echelonize $W$ by its *lowest* nonzero index. There exists a row $\ell_a=[\pi^a]+\sum_{i<a}c_i[\pi^i]$ annihilating $W$ exactly when $a$ is absent from the echelon pivots. If a vector first appears at $a$, its value under that row must be one. If $a$ is absent, set the coefficient at $a$ to one, all higher coefficients to zero, and solve the lower pivot equations in decreasing pivot order. Now request $1-\ell_a(w)$. The whole projected panel is excluded, and the orientation proof above still retains one representative of every orbit. An empty projected intersection suffices even for a panel with further conditions in other coordinates.
+
+Distinct failed panels can be assigned distinct eligible dyadic depths by bipartite matching. The rows at the matched depths can be chosen independently. Conversely, if $W$ has leading pivots at **all** the dyadic depths, its image under any such tuple of binary rows has full rank. The restriction to vectors with those pivots is triangular with diagonal one. Every tuple of desired values is attained in $w+W$. This last statement concerns the binary orientation tests. A separately supplied constraint modulo four can carry extra information.
+
+## Replay
+
+Run the linked script with python-flint. It exhausts the full quotients modulo four in degrees two and four, including a rank-two module in a mixed integer basis, and reconstructs the local frame from the action alone. A separate degree-eight native example computes a shortest word before testing the valuation and the recovered representative. A binary test selects a nonstandard orientation row from a failed panel and checks all unit words. The free test modules exercise the local computation. The argument above covers nonfree inputs. [Exact replay](../code/experiments/signed_root_transversal.py)
+
+## Iterating zero coordinates with one common rotation at the native prime
+
+Consider the coefficient metric on $P=(p,X-\omega)\subset\mathbb Z[X]/(X^n+1)$, with $n\ge16$ a power of two and $\omega$ of order $2n$. Put $N=n/2$ and group the real coefficients at $i,i+N$ into one Gaussian slot. A word of squared length at most $B$ has at most $B$ occupied Gaussian slots. For the middle coordinate of the explicit index-two subfield chart, the full key is $Ty_e-y_0\bmod D$. It reads the Gaussian slots $0,\ldots,5$. For its translate by $a$, apply the same key to $X^{-a}f$. The row is supported on slots $a,\ldots,a+5$ modulo $N$. The closest-point and prime tests on the physical word remain the original ones. [Exact subfield chart and support calculation](NATIVE_SOURCE_LIFTING.md#selecting-full-coordinates-of-a-winning-parameter)
+
+Let $\alpha=1-6B/N>0$. For each fixed word through $B$, there is **one rotation** such that for every $1\le m\le\lfloor N/6\rfloor$, at least $\lceil\alpha m\rceil$ of its first $m$ six-slot blocks are completely zero. Indeed, let $R$ be the set of starts of empty six-slot windows on the original cyclic Gaussian support. At most six starts are spoiled per occupied slot. Some parity class thus has $R$-density $\delta\ge\alpha$. Addition by six traverses the whole class, since $\gcd(6,N)=2$. Read the binary indicator of $R$ on this cycle and start immediately after a minimum of the partial sums of the indicator minus $\delta$. Every following prefix has nonnegative sum of deviations, even across the seam, since the full sum is zero. Rotate the word by this chosen start. The first $\lfloor N/6\rfloor$ blocks are physically disjoint and the signed wrap preserves their zero status.
+
+Use indices starting at zero. If $j_k$ is the index of the $k$-th empty block in this orientation, then $j_1=0$ and
+$$
+ j_k\le \left\lfloor (k-1)/\alpha\right\rfloor
+ \qquad (1\le k\le \lceil\alpha\lfloor N/6\rfloor\rceil).
+$$
+To generate the charts from the input, start with block zero. After $j_{k-1}$, offer each larger index up to the displayed deadline or the last disjoint block, whichever comes first. Impose all earlier zeros when adding the new one. A single minimum follows a surviving path through all these depths. A specific child still needs its original arithmetic test. At depth $k$ the total number of charts is at most $\binom{\lfloor(k-1)/\alpha\rfloor+1}{k}$. For $\alpha$ bounded below, this is $\exp(O(k))$; summing the preceding levels preserves that bound up to a polynomial factor.
+
+Each such physical shortening removes $6k$ Gaussian coordinates, hence $12k$ real dimensions. The exact linear check on all remaining coefficients is their usual evaluation at $\omega\bmod p$. Whenever at least one real coefficient remains free, this check still has index $p$ on the remaining integer cube. One can instead keep just the $k$ translated full-key congruences. Their reduction modulo two has disjoint supports and an odd coefficient in each row: $T$ is even, $U=X^{-1}\bmod2$, and $y_0\bmod2$ reads the distinct physical coefficients at $0,2$. Since the native prime has odd index, $P$ surjects onto the full physical coefficient module modulo $D$. Consequently the $k$ congruences together have **exact index $D^k$** on $P$. These are rows of translated encoders and each is computed on the same original word. The rotation is selected by the prefix-density proof; imposing the earlier mod-four transversal as well would require a common-representative proof.
+
+There is a finite cap uniform in the hard native range $p\le2^{n/4+1}$. Set $u=\lfloor n/29\rfloor$, $M=\lceil 2^u\binom n u/p\rceil$. Whenever $M>1$, a bucket of at least $M$ signed ternary words of weight $u$ has a pair at squared distance at most $2uM/(M-1)$. This follows by expanding the mean pair distance and subtracting the nonnegative squared norm of the bucket mean. Their nonzero difference belongs to $P$, so take $B=\lfloor2uM/(M-1)\rfloor$. Since $H_2(1/29)+1/29=0.25087969\ldots>1/4$, $M$ grows exponentially and $\alpha\ge5/29-o(1)>1/6$. For sufficiently large degree, one of just **five next blocks** following block zero is guaranteed to work on the same rotation. In small degrees the finite cap and deadline can be checked directly. Polylogarithmically many shortening steps have quasipolynomial acquisition cost; the price of the remaining native search and the explicit chart count at linear depth preclude an unrestricted complexity conclusion from this argument.
+
+The replay checks the prefix inequalities on 7,025 normalized small supports and five controls with 256 Gaussian slots. For the evenly spaced 35-slot control the computed rotation has its next empty block at index five. [Support and deadline replay](../code/experiments/signed_root_transversal.py)
