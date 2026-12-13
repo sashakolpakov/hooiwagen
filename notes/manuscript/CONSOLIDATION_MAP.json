@@ -651,8 +651,8 @@
     "Boudgoust--Gachon--Pellet-Mary approximate Hermite-SVP attribution and Theorem 3.1 locator retained from the announcement"
   ],
   "generated_by": "code/build/consolidate_reference.py",
-  "generated_input_sha256": "c843d8499e4d528ea655e334ad2fd5aba1f8e54971166f0314c1830f82b1468f",
-  "generated_output_sha256": "7e8a363709e6d488844c58b7d1e28deb1200a33a2f2fdedb6abeb907d40c9408",
+  "generated_input_sha256": "85fbf2c7ef7a6ece90288729e99ffe2bc2a665e66ab26dbd35447b888e25ca8f",
+  "generated_output_sha256": "c783af0dc67fe6ada4961be849d7a10487b15d9f8f1a8d506f049846af96dae4",
   "label_crosswalk": [
     {
       "chapter": "decoding-theory",
@@ -2141,13 +2141,13 @@
     {
       "bibliography_keys": [],
       "body_owner": "decoding-theory",
-      "bytes": 6491,
+      "bytes": 6533,
       "original_labels": [
         "sec:checks"
       ],
       "proof_environments": 0,
       "sections": 2,
-      "sha256": "8a99b981d4eec3eb008133f5177bb4da878bf92a87b785c0ee653a14b0471175",
+      "sha256": "185a09b111a74d19d3903b54a60e10f4abb2363cfd4a3759a21308a3755c333c",
       "source": "notes/manuscript/src/dyadic-decoding/ideal-evidence.tex",
       "used_by": [
         "decoding-theory",
@@ -2157,11 +2157,11 @@
     {
       "bibliography_keys": [],
       "body_owner": "small-carries",
-      "bytes": 5134,
+      "bytes": 5164,
       "original_labels": [],
       "proof_environments": 0,
       "sections": 1,
-      "sha256": "fc9cd8d4c30a94bf2419ecdaae62f6d2cb902992f16f1fb02d4830065fe1cc8b",
+      "sha256": "f0b07e4122a81ac04def3454ea246b99538a12da93d2976d337dc8ac3558fc84",
       "source": "notes/manuscript/src/dyadic-decoding/ideal-introduction.tex",
       "used_by": [
         "small-carries"
@@ -2874,11 +2874,11 @@
     {
       "bibliography_keys": [],
       "body_owner": "decoding-theory",
-      "bytes": 2896,
+      "bytes": 2938,
       "original_labels": [],
       "proof_environments": 0,
       "sections": 1,
-      "sha256": "ec30eb5e087ac5fc038b4f6972a2a35c137d762939e552addb08d43ce0b90cd5",
+      "sha256": "9d2ddfcdadce4c5b485738122642c960f34a4be7575f77f78a4efddb0e3b56be",
       "source": "notes/manuscript/src/power-gadget/checks.tex",
       "used_by": [
         "decoding-theory",

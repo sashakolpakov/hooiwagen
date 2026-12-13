@@ -37,22 +37,22 @@
       "sha256": "2d2db3a1b3dc985fbd940cce0c46dd259c420afa71050ac856ac6c4f8ebb51c4"
     },
     "manuscripts/reference/main.pdf": {
-      "bytes": 2905062,
-      "pages": 578,
-      "sha256": "59405ff5be0a1c894d3f198088fa2cd4b483f362908768d39cf2eae90d08c60d"
+      "bytes": 2924815,
+      "pages": 581,
+      "sha256": "d2847e4f222b0a5b9772c898c92493a953f2d927418b7ab9946137354f341ae4"
     },
     "manuscripts/reference/main.tex": {
-      "bytes": 2308118,
-      "sha256": "7e8a363709e6d488844c58b7d1e28deb1200a33a2f2fdedb6abeb907d40c9408"
+      "bytes": 2323235,
+      "sha256": "c783af0dc67fe6ada4961be849d7a10487b15d9f8f1a8d506f049846af96dae4"
     },
     "manuscripts/small-carries/main.pdf": {
-      "bytes": 350231,
+      "bytes": 350223,
       "pages": 27,
-      "sha256": "27564ead23c0c1c1ab6374f428acc28122f005de9411bc0065be31a7cc1e380c"
+      "sha256": "7d592bf9b3b88167126cce454f660bf4ef7d0da8e21d67418fc94841b1ba686b"
     },
     "manuscripts/small-carries/main.tex": {
-      "bytes": 107256,
-      "sha256": "a513d15c36c4a45476e27d5d6c0f6dbfb587c3a1d0289acb361f140018c97eb8"
+      "bytes": 107370,
+      "sha256": "13a66eb882e53b24d9c62d441b47ead32abcbc61c47eb667ce6bbdbe7940d6a7"
     }
   },
   "byline": "Alexander Kolpakov \u2014 Advent 2026",
@@ -350,9 +350,9 @@
           "source": "manuscripts/dyadic-decoding/dyadic-decoding.tex"
         }
       ],
-      "pages": 578,
+      "pages": 581,
       "pdf": "manuscripts/reference/main.pdf",
-      "pdf_sha256": "59405ff5be0a1c894d3f198088fa2cd4b483f362908768d39cf2eae90d08c60d",
+      "pdf_sha256": "d2847e4f222b0a5b9772c898c92493a953f2d927418b7ab9946137354f341ae4",
       "scope": "Document generation and static/text preservation checks only; no mathematical replays.",
       "source_sha256": {
         "code/build/build_advent.py": "46de7054130487d08217c7e2f2906a5e146850d86efead1f262b669d08401dc1",
@@ -380,9 +380,9 @@
         "notes/advent-2026-working/DUAL_GAUSSIAN_BOOTSTRAP.md": "46fa7ba3482be671128827f32d7525e044eba3ea6324162502c52e866badb63a",
         "notes/advent-2026-working/ELLIPSE_METRICS_AND_EXACT_ENERGY_SEARCH.md": "85f6617ae30c7ced9118d92216fdee244e34a4d5f4ad16ae62b363b9741121ca",
         "notes/advent-2026-working/EXACT_CANONICAL_FILTRATIONS_BY_ELEMENTARY_MODIFICATIONS.md": "13487e9a698871b4e7e47af377b7a24eae8bb9b007a8d76e2f2b9be55c579d7d",
-        "notes/advent-2026-working/FINITE_CAP_ARITHMETIC_CERTIFICATES_AND_ORIGINAL_WORD_RECOVERY.md": "cc1c7ca49e2c0ae0de4d00a9db85426e1107c558c88c9666237b700f4e9ab5fb",
+        "notes/advent-2026-working/FINITE_CAP_ARITHMETIC_CERTIFICATES_AND_ORIGINAL_WORD_RECOVERY.md": "c2bd8e7b9ca28abe895697962afc8b02a7d611cb6ccab95392d69215d487d819",
         "notes/advent-2026-working/FLAG_VANISHING_FORMS_AND_LOW_RANK_COMPLETION.md": "3306ee0c75e6890c869ab764cd967806aa123be97209e96a2aff050c494c9d49",
-        "notes/advent-2026-working/FOURIER_CARRY_SAMPLING_AND_EQUATIONS_ON_AN_ORIGINAL_MINIMUM.md": "a7dbba233c9dee1c5d68b2316f0c2010a9fb091ed1ed0b0b2979d1ba2bc28290",
+        "notes/advent-2026-working/FOURIER_CARRY_SAMPLING_AND_EQUATIONS_ON_AN_ORIGINAL_MINIMUM.md": "bed9e8efb25078e65bd1a84ca393721e9fc50af0bd6e77d6ddf01bdb0ba96ba8",
         "notes/advent-2026-working/GAUSSIAN_CLASS_STATE.md": "f8b536304273aac77aa72a2893e0b81249a316bbd402d4eafc29c208b9d53d31",
         "notes/advent-2026-working/GAUSSIAN_ROUNDING_AND_INTEGRAL_FORMS.md": "ed395cb108a13ddfc5f78d5c2bb0eb6cd34899c0e85b0982628eef8626bcdec9",
         "notes/advent-2026-working/IMPROVEMENT_TRIALS_AND_CANONICAL_FORM_ITERATION.md": "cef46d42aabef5c03c8550389759ba5f1b65d88f0d1aed1acf733439e2e00ab5",
@@ -401,16 +401,16 @@
         "notes/advent-2026-working/RANK_ONE_BOOTSTRAP_AND_SHAPE_SQUARE_ROOTS.md": "9878604a1646ef6b082372862b6ed3e9f5ece91773862162bd1b584593f935bd",
         "notes/advent-2026-working/RANK_TWO_ORACLES_AND_FIELD_TOWER_INDUCTION.md": "762c35d4f22d10621223b59ba691015296b22aaf7e84e61b49eb7c6d90c7b820",
         "notes/advent-2026-working/RANK_TWO_PULLBACK_AND_GAUSSIAN_PROBABILITY.md": "9183a67d2bd982cbb1bf714c182f4210b3cf5ed0bf14e682fbdf091745b86506",
-        "notes/advent-2026-working/README.md": "ffba4555d322b03f72f8970a975d4d7c29604c0d5122efaaf490c5b815f45b0c",
+        "notes/advent-2026-working/README.md": "23f9ae9ba91c7cc48065ce85e0813564fe7abfebe25e33b8b30d9373a60fa169",
         "notes/advent-2026-working/RECOGNIZED_TENSOR_METRIC_SUPPLY.md": "580d1836ef6d2790f82aa182090c6e66c694ed3ab1ae01f4452f337ed01c8af3",
-        "notes/advent-2026-working/RESULTS_AND_REMAINING_GAP.md": "49e83c01707a9d8d0d557de7055e9fb0f46867d0de1649d54faceaae1beb8829",
+        "notes/advent-2026-working/RESULTS_AND_REMAINING_GAP.md": "eb984c9a27f08bfff024192070521806bb61e9a67d975cbb2f2eaaed73df42b5",
         "notes/advent-2026-working/SHAPE_ERROR_POTENTIALS_AND_TWO_STAGE_CONTRACTION.md": "6cd9b2f69433f4504a03da6ca3482d0d568a5e7a363e7349d32d10f11591e891",
         "notes/advent-2026-working/SMALL_EVALUATION_EXCESS_AND_INTEGRAL_COMPLETION.md": "f332270ba41b9b149dc2cfbe642d10d76b462d7f72b2773f7f74837f7d780ab9",
         "notes/advent-2026-working/SQUARE_NORM_NEIGHBORS_AND_ORIGINAL_COSET_SEARCH.md": "7982e82b51c0ac2299bd3f7a3544ef995dff70e7373bcb73b38ffd83ea47e8dc",
         "notes/advent-2026-working/SUBGROUP_RECOVERY.md": "347d96b0acdf1e0592159ed1a018ff1ca8cb6fa93ea0608db0384135cd33e1a5",
         "notes/advent-2026-working/TWO_STAGE_APPROXIMATION_AND_CANONICAL_POLYGON.md": "17d1c6689ecfa069b0346035779e3f7905e21cb4928db15be4f7652868086b4a",
         "notes/advent-2026-working/WEIGHTED_FOURIER_PAIRS_AND_ORIGINAL_READOUT.md": "a9e8ad0cb1b0412d68a45d0a5de5a4c318f1df6398b0fe7364eda6ed176467fe",
-        "notes/manuscript/CONSOLIDATION_MAP.json": "f2154488946cb5f31c8c71e3972dd37d81447cf72c5313d46523c714e6f0f673",
+        "notes/manuscript/CONSOLIDATION_MAP.json": "3e835f0b1af60fa0740525209626c45c5672ad1f52b8df829b37cfa2e1aa029e",
         "notes/manuscript/PUBLICATION_LAYOUT.json": "20fa857da00d3e7cf19e2de97f027bc452a9c5012898ac73ac57baf6d8f77f16",
         "notes/manuscript/src/dyadic-decoding/basis-trellis.tex": "fd7154b2cdc3b10158b8127ba2fff64c85136d28d351bd1a6428012d6648622b",
         "notes/manuscript/src/dyadic-decoding/binomial-charts.tex": "b86be153799d5cc7ecac7bf6248e8269ab270d4ab09dae76f4e0f7b169a3415b",
@@ -433,8 +433,8 @@
         "notes/manuscript/src/dyadic-decoding/graphs.tex": "488c38da58207f14544ea61be1b2d53fcf22ac74ba8b662da07af3a55a12ff6d",
         "notes/manuscript/src/dyadic-decoding/hidden-filters.tex": "fb245d3adbd87e624db5f22b5a752ecd26041ca3a13c8d60196f44ff7eeda623",
         "notes/manuscript/src/dyadic-decoding/hidden-window.tex": "c836c641584183dd5e2b58b9462bd2e8a0f6558b284f7376016bdf13ee1f148a",
-        "notes/manuscript/src/dyadic-decoding/ideal-evidence.tex": "8a99b981d4eec3eb008133f5177bb4da878bf92a87b785c0ee653a14b0471175",
-        "notes/manuscript/src/dyadic-decoding/ideal-introduction.tex": "fc9cd8d4c30a94bf2419ecdaae62f6d2cb902992f16f1fb02d4830065fe1cc8b",
+        "notes/manuscript/src/dyadic-decoding/ideal-evidence.tex": "185a09b111a74d19d3903b54a60e10f4abb2363cfd4a3759a21308a3755c333c",
+        "notes/manuscript/src/dyadic-decoding/ideal-introduction.tex": "f0b07e4122a81ac04def3454ea246b99538a12da93d2976d337dc8ac3558fc84",
         "notes/manuscript/src/dyadic-decoding/ideal-product.tex": "a27c248ff6c4e915c7208c5a0713992c594a7cf722babf73df1a128a1a47483f",
         "notes/manuscript/src/dyadic-decoding/limits.tex": "01084daf8796f045898f6bddb65d5b5926ec5c5dc31e4b4136cd2a28a5bc67a1",
         "notes/manuscript/src/dyadic-decoding/module-orbits.tex": "b52adb0adab7343acc59671b00a3a862efdf2fdd798cc9c1bbc18e1cfd9d1430",
@@ -472,7 +472,7 @@
         "notes/manuscript/src/hybrid-trace-line/lines.tex": "803a48747e836b656d151bbd001b06f7b3799eb01566e1cfc6002d1e689786dd",
         "notes/manuscript/src/hybrid-trace-line/paper.tex": "3628f5a35bd6dffba38a5bb2938cf12581d7df967886b9cfcee6106fceb31df4",
         "notes/manuscript/src/hybrid-trace-line/scalar.tex": "3c96d163b5b4e15e187d9f42c2d413e8b61369c7fab8bda81bbbeb394be24028",
-        "notes/manuscript/src/power-gadget/checks.tex": "ec30eb5e087ac5fc038b4f6972a2a35c137d762939e552addb08d43ce0b90cd5",
+        "notes/manuscript/src/power-gadget/checks.tex": "9d2ddfcdadce4c5b485738122642c960f34a4be7575f77f78a4efddb0e3b56be",
         "notes/manuscript/src/power-gadget/coupling-references.tex": "9a9f363ba9c1474f99fe4731f95947b8b879a4f944454e2bb45de37b4eb4b557",
         "notes/manuscript/src/power-gadget/gadget-references.tex": "e1feefb0df8db6583a0ad5362a267d79f8b84419acc360fee21657dd3cfa97cb",
         "notes/manuscript/src/power-gadget/power-gadget.tex": "4a787b7168c4e8baafa355c9a7f6a3ea184a635a90eeb9db081d6f63062bcfc3",
@@ -486,7 +486,7 @@
         "notes/manuscript/src/random-principal-ideals/probability.tex": "8c9b2857fc291e5043802b3aa6968703dba4f0d2ecba1475f9f0d11b5c317472"
       },
       "tex": "manuscripts/reference/main.tex",
-      "tex_sha256": "7e8a363709e6d488844c58b7d1e28deb1200a33a2f2fdedb6abeb907d40c9408",
+      "tex_sha256": "c783af0dc67fe6ada4961be849d7a10487b15d9f8f1a8d506f049846af96dae4",
       "title": "Integral metrics, tensor tags, and exact lattice readout",
       "unresolved_tex_diagnostics": [],
       "visible_content_sequence_matches_baseline": false,
@@ -506,20 +506,20 @@
       "local_hyperlinks_made_portable": [],
       "pages": 27,
       "pdf": "manuscripts/small-carries/main.pdf",
-      "pdf_sha256": "27564ead23c0c1c1ab6374f428acc28122f005de9411bc0065be31a7cc1e380c",
+      "pdf_sha256": "7d592bf9b3b88167126cce454f660bf4ef7d0da8e21d67418fc94841b1ba686b",
       "scope": "Document generation and static/text preservation checks only; no mathematical replays.",
       "source_sha256": {
         "code/build/consolidate_articles.py": "25f98a359ef465391d6be5e9cd2f03b121c51b95eed135e543b9af49597640aa",
         "code/build/consolidate_reference.py": "b478948ddcb0c72c1e5337814b7406833fcc70b7c34890fafbabe8f588bfa702",
         "code/build/manuscripts.json": "503a1e33f6a7adc04d8b598f915962643abff341df9b30b3b0e4dc5c52df7666",
         "code/build_manuscripts.py": "69854d0c14852823c688acdd21b6757b21452868e57c121dccc6a498105c5127",
-        "notes/manuscript/CONSOLIDATION_MAP.json": "f2154488946cb5f31c8c71e3972dd37d81447cf72c5313d46523c714e6f0f673",
+        "notes/manuscript/CONSOLIDATION_MAP.json": "3e835f0b1af60fa0740525209626c45c5672ad1f52b8df829b37cfa2e1aa029e",
         "notes/manuscript/PUBLICATION_LAYOUT.json": "20fa857da00d3e7cf19e2de97f027bc452a9c5012898ac73ac57baf6d8f77f16",
         "notes/manuscript/src/dyadic-decoding/block-profile.tex": "149cc8e3a672d6bb7cf9e0f9fb2c48ae9256c3a0cc03b2890037bbf1ecba1b5b",
         "notes/manuscript/src/dyadic-decoding/core-references.tex": "11ea4c77ec93edc57295f2756cc3e5b330b8cb905bc36881e2362b6e38fff3d5",
         "notes/manuscript/src/dyadic-decoding/dominant-svp.tex": "8c486128514734787aeee3a31ad48698f80ab30a00493bcf6e811515f5137000",
-        "notes/manuscript/src/dyadic-decoding/ideal-evidence.tex": "8a99b981d4eec3eb008133f5177bb4da878bf92a87b785c0ee653a14b0471175",
-        "notes/manuscript/src/dyadic-decoding/ideal-introduction.tex": "fc9cd8d4c30a94bf2419ecdaae62f6d2cb902992f16f1fb02d4830065fe1cc8b",
+        "notes/manuscript/src/dyadic-decoding/ideal-evidence.tex": "185a09b111a74d19d3903b54a60e10f4abb2363cfd4a3759a21308a3755c333c",
+        "notes/manuscript/src/dyadic-decoding/ideal-introduction.tex": "f0b07e4122a81ac04def3454ea246b99538a12da93d2976d337dc8ac3558fc84",
         "notes/manuscript/src/dyadic-decoding/ideal-product.tex": "a27c248ff6c4e915c7208c5a0713992c594a7cf722babf73df1a128a1a47483f",
         "notes/manuscript/src/dyadic-decoding/three-shifts.tex": "70c0eb7430e7ebed87d3fe4e2253b0d4c6fbf322dc8a4862b1a8604ac786a646",
         "notes/manuscript/src/dyadic-decoding/trinomial-placements.tex": "830e0a9bc6894aa7e7df3552aa370d42ff2435e8ef9ff7a09a32e9a88aea2a55",
@@ -528,7 +528,7 @@
         "notes/manuscript/src/dyadic-decoding/uniform-graph.tex": "4687a690255954abf17eb85dc1fed66290d06a8cfd45ded745949249cf3c8bd6",
         "notes/manuscript/src/dyadic-decoding/uniform-references.tex": "88f6c76715b1ed773f0c873bbbbcc80e53959f8a0e15a75b5b78a8e769743b64",
         "notes/manuscript/src/exact-decoding.tex": "737d829d397186f84d5a11f0de3b8bc99b55e6edd393f0daeed82be306fd3e94",
-        "notes/manuscript/src/power-gadget/checks.tex": "ec30eb5e087ac5fc038b4f6972a2a35c137d762939e552addb08d43ce0b90cd5",
+        "notes/manuscript/src/power-gadget/checks.tex": "9d2ddfcdadce4c5b485738122642c960f34a4be7575f77f78a4efddb0e3b56be",
         "notes/manuscript/src/power-gadget/coupling-references.tex": "9a9f363ba9c1474f99fe4731f95947b8b879a4f944454e2bb45de37b4eb4b557",
         "notes/manuscript/src/power-gadget/gadget-references.tex": "e1feefb0df8db6583a0ad5362a267d79f8b84419acc360fee21657dd3cfa97cb",
         "notes/manuscript/src/power-gadget/scalar.tex": "fdf658007477e03c9b8e835d001b525416d714208873b75fde3d00c04823a087",
@@ -537,7 +537,7 @@
         "notes/manuscript/src/power-gadget/two-strings.tex": "3d143396a8969b2be2a134d3896dc983cc02125d1e0fe70ac61685a435c449c7"
       },
       "tex": "manuscripts/small-carries/main.tex",
-      "tex_sha256": "a513d15c36c4a45476e27d5d6c0f6dbfb587c3a1d0289acb361f140018c97eb8",
+      "tex_sha256": "13a66eb882e53b24d9c62d441b47ead32abcbc61c47eb667ce6bbdbe7940d6a7",
       "title": "Small Carries, Large Moduli",
       "unresolved_tex_diagnostics": [],
       "visible_content_sequence_matches_baseline": false,

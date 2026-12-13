@@ -18,6 +18,6 @@ The current catalogue has **six editions**, reduced from ten. Each has one `READ
 
 The [source and label crosswalk](CONSOLIDATION_MAP.json) records the actual imports. Labels and bibliography keys are namespaced inside the reference. The shorter articles link to their reference chapters. Shared text has one editable source; its appearance in a focused article does not create another source to maintain.
 
-All old TeX fragments, archive PDFs, ZIPs and review editions retain their bytes. The [ten-title catalogue at fd21bd4](https://github.com/sashakolpakov/hooiwagen/tree/fd21bd4d8becc184331d0fffb01c8f15d99cb305/manuscripts) preserves the exact pre-merger publication files. The older [archived PDFs, packages and metadata](../../references/manuscript-editions/README.md), and the original path/hash maps, retain their bytes.
+The [ten-title catalogue at fd21bd4](https://github.com/sashakolpakov/hooiwagen/tree/fd21bd4d8becc184331d0fffb01c8f15d99cb305/manuscripts) preserves the pre-merger publication files. For a revised shared fragment, the checker verifies its current bytes against the crosswalk and its original bytes against the path/hash map using the [archived packages](../../references/manuscript-editions/README.md).
 
 The build checks all six standalone files, TeX references and citations, output hashes, source preservation, archive hashes and local entry-point links. It performs no mathematical experiments. The merger changes presentation and navigation; it does not turn conditional or distributional results into unrestricted exact algorithms.

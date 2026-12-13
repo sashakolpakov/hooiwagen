@@ -251,11 +251,15 @@ size conditions in Section 19O, let \(W(\mu_H)\) count compatible closed
 walks on one cycle at the working minimum. For sufficiently large
 degrees, quantum search over short segments and their affine balls gives
 an alternative factor \(1+W(\mu_H)^{1/(2\lfloor\log_2(2N)\rfloor)}\)
-over the fixed-rank quasipolynomial cost. A graph with additive original
-outputs can instead learn the least continuation cost or recover a word
-from separately certified modular address lists. These bounds charge the
-actual state counts and unresolved residues. With \(N=rn\), the general
-deterministic bound after frame setup is
+over the fixed-rank quasipolynomial cost. On a graph of additive
+original outputs, a cut can use whichever of its prefix and suffix cost
+tables has fewer distinct rows up to an additive constant. On an
+acquired product containing every shortest word, a signed scalar moment
+test decides a grade threshold and traces it back to an original word.
+Its degree is \(O(1+\min(C,\sqrt{C\log(2CW)}))\) for maximum integral
+grade \(C\) and tape count \(W\). The moment cost also depends on the
+Gram cross rank of the product. With \(N=rn\), the general deterministic
+bound after frame setup is
 \(2^{O_r(\log^2(2N))}\operatorname{poly}(\beta)[1+T(\mu_H)]\); quantum
 backtracking square-roots the bracket. Here \(\mu_H\) is the working
 minimum, \(T\) a computable tree bound, and every working minimum lifts
@@ -273,9 +277,14 @@ quotient circuit prepares its conditional states from the input. Its
 first-character probability is at least \(m_1e^{-2\pi\sigma^2\mu}/64\)
 for the specified dual-basis width and first multiplicity \(m_1\). On
 the high-minimum unimodular family its entire nonzero-character
-probability is \(e^{-\Omega(N^2\log N)}\). On integral unimodular
-lattices, a supplied high-component representative also admits a
-polynomial-time bounded-lift test.
+probability is \(e^{-\Omega(N^2\log N)}\). A centered digital source
+contains every shortest word. Its inverse prepares a normalized
+low-degree physical tensor mean with a proved normalization floor. A
+sampled optimization on the centered source returns an original word
+within a chosen additive tolerance of its least feature-space Rayleigh
+quotient. At ordinary rank comparable to \(N\), even the best
+logarithmic-degree feature program on this source can have only
+\(e^{-\Omega(N\log N)}\) probability of a literal first.
 \href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/advent-2026-working/FINITE_CAP_ARITHMETIC_CERTIFICATES_AND_ORIGINAL_WORD_RECOVERY.md\#a-shortest-vector-tag-below-the-tensor-determinant-scale}{Tensor
 containment, measurement and readout}
 
@@ -351,10 +360,15 @@ search}\label{what-remains-to-close-exact-search}
 Two estimates would each suffice for uniform quasipolynomial exact
 search: a bound on \(T(\mu_H)\), or an affordable operation on every
 unresolved sublattice that returns a first or yields a proper child and
-prices all exceptions. The tensor approach instead needs an affordable
-preparation with enough weight on the first-shell span, or an integral
-representative in a first-bearing fiber. None of these input-wide
-guarantees is established.
+prices all exceptions. The tensor reader at large degree still needs
+sufficient first-shell weight. Another acquired family places every
+coefficient-metric unary ideal minimum \(w\) in a one-parameter factor
+search \(tI\subseteq wR\subseteq I\). In almost every class the least
+parameter for every first grows as \(\exp(\Omega(n\log\log n))\).
+Selecting a factor using the binary representation of the parameter
+remains open.
+\href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/advent-2026-working/FOURIER_CARRY_SAMPLING_AND_EQUATIONS_ON_AN_ORIGINAL_MINIMUM.md\#an-affine-correction-containing-every-unary-shortest-word}{Affine
+corrections on a unary ideal}
 
 \section{Practical evidence}\label{practical-evidence}
 
@@ -22202,6 +22216,74 @@ accidental first retention with a different second coordinate. It does
 not exclude useful behavior at an intermediate height or for a different
 observable.
 
+\subsection{An affine correction containing every unary shortest
+word}\label{an-affine-correction-containing-every-unary-shortest-word}
+
+For an integral ideal \(I\subset R=\mathbb Z[\zeta_{2n}]\) with the
+coefficient metric, there is an input-derived family of corrections
+containing \textbf{every} first. The unknown integral map in the return
+is essential. In the unary cyclic presentation let \(F\) be
+multiplication by the compiling field element. From an ordinary basis
+\(b_1,\ldots,b_n\) of \(I\), form the integral matrix \(S\) with rows
+\(z\mapsto \operatorname{ct}(b_i z)\), where \(\operatorname{ct}\) takes
+the constant coefficient in the power basis. For a positive integer
+\(t\) set \(c(t)=-tS F^{-1}1\). For each \(0\ne w\in I\) the map
+\(T=tS m_{1/w}\), with \(m_a\) denoting multiplication by \(a\),
+satisfies \(TF^{-1}w+c(t)=0\). Testing its rows on the power-basis
+monomials shows that \(T\) is integral exactly when \(tI\subseteq wR\).
+Thus the least positive parameter for this factorization is the exponent
+of the finite group \(I/wR\).
+
+At a first \(w\), Parseval and AM--GM give
+\(|N_{K/\mathbb Q}(w)|\le \mu^{n/2}\). Minkowski's cube bound gives
+\(\mu\le n\operatorname{covol}(I)^{2/n}\). Consequently \[
+ \exp(I/wR)\mid [I:wR]=|N_{K/\mathbb Q}(w)|/\operatorname{covol}(I)
+             \le n^{n/2}.
+\] The family has a parameter bound of polynomial binary length. At a
+named \(t\), the remaining problem is to find a shortest factor with
+\(tI\subseteq wR\subseteq I\). The product \(T m_w=tS\) is already known
+and has full rank. For readout it suffices that the primitive integral
+direction of some \(b_i/w\) at a first has squared coefficient norm at
+most \(H\). Try the indices and nonzero integral vectors \(a\) through
+\(H\), at most \(n(2n+1)^{\lfloor H\rfloor}\) trials. Saturate each
+rational line \(\mathbb Q(b_i/a)\) in \(I\) and retain the least
+original grade. On the successful line a primitive generator is a first.
+Removing scalar content matters. By AM--GM the actual row satisfies
+\(q_0(t b_i/w)\ge t^2([I:b_iR]/[I:wR])^{2/n}\ge t^2/n\).
+
+The parameter required by a numerical scan grows as
+\(\exp(\Omega(n\log\log n))\) for every first in almost every ideal
+class. More precisely, the following count works with any fixed
+\(0<c<1/8\) and \(Y=\exp(cn\log\log n)\). Outside a fraction
+\(\exp(-\Omega_c(n\log\log n))\) of classes as the dyadic degree grows,
+every integral representative and every coefficient-metric first have
+\(\operatorname{rad}([I:wR])>Y\), where \(\operatorname{rad}\) is the
+product of distinct rational prime divisors. A finite abelian group has
+the same prime divisors in its order and its exponent. Indeed
+\(J=wR I^{-1}\) is integral of norm at most \(X=n^{n/2}\), and all its
+prime factors lie over divisors of \(t=\operatorname{rad}([I:wR])\). For
+fixed \(t\le Y\) its \(s\) odd prime divisors satisfy \(s!\le t\), hence
+\(s=O_c(n\log\log n/\log n)\). Each has residue degree \(f\), and the
+distinct norms \(p^f\) are \(1\bmod 2n\). For \(2c<a<1/4\) put
+\(\sigma=1/2-a\log\log n/\log n\). The number of eligible ideals for
+this \(t\) is at most \[
+ X^\sigma(1-2^{-\sigma})^{-1}\prod_{p\mid t,\ p\text{ odd}}
+                  (1-p^{-f\sigma})^{-n/f}.
+\] The \(i\)-th smallest odd norm is at least \(1+2ni\), so the
+logarithm of the odd product is \(O(n^{1-\sigma}s^{1-\sigma})=o(n)\).
+Sum over \(t\le Y\) and divide by the lower bound \(n^{n/4}\exp(-O(n))\)
+on the number of classes. This also proves the fraction estimate within
+the subgroup represented by \(V/\bar V\), using its class count. The
+estimate applies to a numerical scan. Some large valid parameters can be
+computed directly. If \(d\) generates \(I\cap\mathbb Z\) positively and
+\([I:dR]<(123/100)^n\), the inverse-ideal shell theorem applied to
+\(I/d=(dI^{-1})^{-1}\) makes \(d\) a shortest word. Smith form of
+\(I/dR\) gives its least parameter.
+\href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/IDEAL_CLASS_MINIMUM.md}{Relative
+class count} ·
+\href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/DENOMINATOR_SHELL_REFINEMENT.md}{Inverse-ideal
+shell theorem}
+
 \section{12. Dependencies, scope and
 outcome}\label{dependencies-scope-and-outcome}
 
@@ -34766,10 +34848,88 @@ size, degree and actual evaluation bit heights. For a written bank of
 \emph{any} polynomial in the bank in
 \(\operatorname{span}_{\mathbb Q}\{B_je_0,B_je_i\}\). Solving SVP on its
 sum with its \(U\)-image costs \(N2^{O(s)}\operatorname{poly}(\beta)\)
-for all these sections, also when none contains a first. These readers
-make the remaining acquisition question precise: which original inputs
-yield an affordable representative or bank meeting the first-tag
-condition?
+for all these sections, also when none contains a first. This gradient
+decoder requires the displayed polynomial identity.
+
+\textbf{From original words to physical tensor states.} There is a
+digital source containing every first. In a lattice \(L_0\) of rank
+\(d\) containing all original firsts, take an acquired independent frame
+of lengths at most \(T\), with \(\sqrt{\mu}\le T\le\Phi\sqrt{\mu}\) and
+\(\Phi=\operatorname{poly}_r(N)\). Rounding orthogonal targets of
+lengths in \([4dT,8dT)\) by nearest plane gives an integral frame \(B\)
+with singular values in \([3.5dT,8.5dT]\). The column errors have norm
+at most \(\sqrt d\,T/2\). For \(A=2HB\) and integer \(H\ge1\), each
+nonzero Smith class in \(L_0/A\mathbb Z^d\) gives one centered
+representative \(x\). Centering fixes every first, while reducing the
+output modulo \(A\mathbb Z^d\) erases the input label. This prepares the
+clean uniform word law with exact first probability \(m_1/(I-1)\), where
+\(I=[L_0:A\mathbb Z^d]\) and \(m_1\) counts first words.
+\href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/RELEVANT_AGREEMENT_CLOSURE.md\#a-quantitative-derivation-bound-independent-of-metric-height}{Frame
+acquisition} ·
+\href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/TIGHT_ORBIT_READINGS.md}{Nearest-plane
+rounding}
+
+More generally let a clean source and its inverse prepare any finite law
+\(p_x\) on nonzero original words. Put \(v_x=x/\|x\|\),
+\(z_x=(v_x-iUv_x)/\sqrt2\) in physical coordinates. At \(h\ge2\) a
+normalized tag \(\Phi_h(x)\) symmetrizes \(h\) copies of \(z_x\) and
+\(h-2\) copies of \(\bar z_x\), then appends two copies of \(\bar z_x\).
+The two chiralities are orthogonal. A coherent uniform shuffle prepares
+this symmetric component. Its slot pattern can be erased by reading the
+orthogonal chiralities, and the first \(2h-2\) registers have negative
+quarter-turn eigenvalue. The complete tags have pair inner products
+\(|\langle z_x,z_y\rangle|^{2h}\). Append the tag and undo the word
+source. On the zero flag its mean has squared norm
+\(Z=\operatorname{tr}(M_h^2)\), with
+\(M_h=\sum_x p_x|z_x^{\otimes h}\rangle\langle z_x^{\otimes h}|\). Since
+\(M_h\) has trace one on a space of dimension
+\(D_h=\binom{N/2+h-1}{h}\), \(Z\ge1/D_h\). Fixed-point amplification
+prepares the normalized mean to error \(\epsilon\) with
+\(O(\sqrt{D_h}\log(2/\epsilon))\) source and inverse calls. At
+logarithmic \(h\) this is quasipolynomial. For a unit first \(u\), the
+squared overlap with its tag is
+\((\mathbb E\|\operatorname{proj}_{\operatorname{span}(u,Uu)}v_x\|^{2h})^2/Z\).
+The large-degree word reader above has a separate degree and overlap
+requirement.
+\href{https://doi.org/10.1103/PhysRevLett.113.210501}{Fixed-point
+amplification}
+
+The same centered word source supports a sampled low-degree optimization
+that returns an original word. On the real symmetric degree-\(h\) space
+of \(L_0\) put \(t_x=v_x^{\otimes h}\), \(M=\mathbb E\,t_xt_x^*\). For
+\(1\le h\le H\), \[
+ M\succeq \gamma_h I,\qquad \gamma_h=\frac{(h!)^2}{2(6Hd)^{2h}}.
+\] Indeed a unit symmetric tensor has an entry of magnitude at least
+\((3.5dT)^h/d^{h/2}\) on the columns of \(B\). The \(h\)-fold finite
+difference of its diagonal polynomial in those column directions is
+\(h!\) times that entry. Translation permutes the Smith classes. In
+centered coordinates the translations wrap with probability at most
+\(h/(2H)\), including repeated directions. Cauchy--Schwarz on the
+\(2^h\) vertices and division by the radius bound \(R=8.5Hd^{3/2}T\)
+give the displayed floor. Zero contributes nothing before normalization.
+
+For each sampled word let \(D(x)\) be a verified nonzero original word
+of no greater grade, for instance a shortest word on its saturated
+Gaussian line. Put \(C_D=\mathbb E[q(D(x))t_xt_x^*]\) and
+\(\ell=T^2/\Phi^2\). Bounded sample entries estimate \(M\) and
+\(C_D/R^2\) in operator norm to \(O(\epsilon\ell\gamma_h/R^2)\).
+Generalized eigenvalue minimization then estimates the least Rayleigh
+quotient \(\lambda_D\) to \(O(\epsilon\ell)\). For its computed unit
+vector \(a\), accept fresh samples with probability \(|a^*t_x|^2\). The
+acceptance is at least \(\gamma_h\), and the conditional mean grade
+gives a verified word of grade \(\le\lambda_D+2\epsilon\ell\) with
+bounded error by choosing the estimation constants and repeating
+\(O(R^2/(\epsilon\ell\gamma_h))\) trials. For \(H=O(\log N)\) and
+inverse-quasipolynomial \(\epsilon\), sample counts, matrix dimension
+and original plane solves fit quasipolynomial time after frame setup. A
+shortest word follows when this upper bound lies below the next original
+grade. For \(d\asymp N\) the small feature space can still give an
+exponentially small first probability: for any unit program, an event of
+uniform mass \(p\) has conditional mass at most \(p/\gamma_h\), while
+\(I\ge(7Hd)^d\) and \(m_1\le3^d\). This last estimate concerns the
+literal first-word event in this source.
+\href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/research-audits/dyadic-single-row/PHYSICAL_POLYNOMIAL_RITZ_SEARCH.md}{Polynomial
+Rayleigh search on original words}
 
 \section{19K. Connected supports, acquired banks and an original-grade
 cutoff}\label{k.-connected-supports-acquired-banks-and-an-original-grade-cutoff}
@@ -35544,6 +35704,26 @@ all \((u,v)\), and the input.
 \href{https://lmcs.episciences.org/16670}{Learning deterministic
 transducers}
 
+A second deterministic rule can change direction at each cut. Let
+\(r_v,c_v\) count the rows and columns of \((d(p+s))_{p,s}\) modulo
+additive constants, for the actual prefixes and suffixes at \(v\). The
+minimum and a realizing path take polynomial work in the graph, bit
+heights and \(\max_v\min(r_v,c_v)\). To see this, try a doubled budget
+\(t\) and propagate at most \(t\) literal prefixes per vertex. Merge
+equal rows, retaining the cheapest at a fixed attainable suffix. Row
+keys are pairings with a basis of suffix differences, acquired by
+backward affine-span propagation. If the resulting bank still exceeds
+\(t\), propagate keys backwards on the suffix graph, now pairing with a
+basis of differences \emph{among the incoming prefixes}. If more than
+\(t\) keys occur, abandon the trial. A fixed connecting path preserves
+all distinct partial keys by translation, so overflow can be tested
+early. Otherwise choose a cheapest incoming prefix at each
+representative suffix. Every suffix with the same key permits the same
+replacement. Thus even if neighboring cuts retain opposite sides, an
+optimum still has a representative with each fixed continuation. At the
+displayed budget every cut succeeds. This uses the eligible graph above,
+whose nonzero condition is already enforced.
+
 \textbf{Recovering a word from lower bounds on its address residues.} On
 one covering graph at raw cutoff \(t\), use independent integral
 readings \(f_i\) with \(|f_i x|\le K\) through the incumbent. The
@@ -35909,6 +36089,64 @@ quantitative question is how large this computable tree bound can be at
 the actual minimum. \href{https://arxiv.org/abs/1509.02374}{Montanaro,
 \emph{Quantum walk speedup of backtracking algorithms}}
 
+\subsection{A first word from scalar moments on a product of original
+words}\label{a-first-word-from-scalar-moments-on-a-product-of-original-words}
+
+There is also an input-derived domain in which every tape emits an
+original lattice vector. Take the first-containing lattice \(L_0\) of
+ordinary rank \(d\), short independent frame of lengths at most
+\(T\le(16N)^r\sqrt\mu\), and integral frame \(A\) with singular values
+in \([R/2,3R]\), \(R=4d^2T\), from the fixed-rank frame construction.
+For each binary digit of each Smith generator of \(L_0/A\mathbb Z^d\),
+center its multiple modulo \(A\mathbb Z^d\). The resulting
+\(m=O_r(N\log(2N))\) columns satisfy \(\|A^{-1}u_j\|_{\infty}\le1/2\).
+Independently choose \(\epsilon_j\in\{0,1\}\) and integers
+\(|t_i|\le\lceil m/2\rceil+2\). The output \(At+\sum_j\epsilon_j u_j\)
+covers every first. Indeed the Smith digits match its class, and the
+remaining integral translation has coordinates of magnitude at most
+\(1+m/2\). Repeated outputs have positive tape multiplicities.
+\href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/RELEVANT_AGREEMENT_CLOSURE.md\#a-quantitative-derivation-bound-independent-of-metric-height}{Acquisition
+of the original frames}
+
+Clear a common grade denominator and let \(C\) bound the resulting
+integral grades, \(W\) the number of tapes. For \(1\le g<C\), set
+\(M=C-g\). On the public grid \(0,\ldots,M\), choose the
+degree-at-most-\(h\) polynomial \(P\) of least squared norm with
+\(P(0)=1\). The endpoint kernel of the Hahn polynomials gives
+\(\sum_{j=1}^M P(j)^2=\rho/(1-\rho)\), where
+\(\rho=\prod_{j=0}^h(M-j)/(M+j+1)\). Indeed the inverse squared norms of
+the orthogonal polynomials normalized at zero telescope to \(1-\rho\).
+For \(h<M\), stationarity makes \(P\) orthogonal to lower degrees under
+the positive weights \(j\) at \(1,\ldots,M\). Its roots are positive, so
+\(|P(t)|\ge1\) for \(t\le0\). At \(h=M\) use \(\prod_{j=1}^M(1-t/j)\).
+Taking \(h=\min(M,\lceil\sqrt{2M\log_2(16C^2W)}\rceil)\) makes the
+positive-grid squared sum less than \(1/(4C^2W)\).
+\href{https://dlmf.nist.gov/18.19\#T1}{Hahn polynomials and their norms}
+
+For an emitted grade \(q\) use \(F_g(q)=q(g+1/2-q)P(q-g)^2\). Every tape
+with \(0<q\le g\) contributes at least \(1/2\), zero contributes
+nothing, and the total absolute contribution above \(g\) is less than
+\(1/4\). Thus the sign of the sum decides the threshold. At \(g=C\) use
+\(F_C(q)=q\). Bisect the grade range, then bisect tape intervals, always
+retaining a child with positive sum. The last tape gives a shortest
+word, including when several words tie. This uses scalar moments through
+\(D=O(1+\min(C,\sqrt{C\log(2CW)}))\), without finding all occupied
+grades. The public polynomial comes from rational elimination and grid
+power sums through \(2h\).
+
+On a binary tree of the sites let \(w\) be the largest cross rank of the
+rational Gram of \([A,u_1,\ldots,u_m]\) across a tree edge. At each node
+retain moments of the internal grade and a basis of its boundary
+readings, assigning weights two and one respectively. The parent grade
+adds the two child grades and the cross bilinear term. Independence
+factors each resulting moment, including after an interval is
+restricted. Leaf power sums and these substitutions give
+\((2+D)^{O(w+1)}\operatorname{poly}(\beta,N,\log W,\log C)\) work after
+frame and tree setup, including traceback. The rank and the numerical
+grade range both enter the clock.
+\href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/GRAM_LAYER_TREE_ACQUISITION.md}{Acquisition
+of a Gram decomposition tree}
+
 \section{20. The acquired workflow and original minimum
 search}\label{the-acquired-workflow-and-original-minimum-search}
 
@@ -35943,13 +36181,13 @@ complete affine decoders, original lifts and height resets; (47.223)
 gives the all-target length approximation. Sections 19J--19N give
 separate tests with their own support, score or integral-fiber budgets.
 
-Section 19O can minimize learned continuation costs, decode original
-word addresses from certified residue floors, or use the split-prime and
-prefix searches. Its general tree bound includes failed children. A
-uniform quasipolynomial bound at the first grade remains open. Section
-19J prices a Gaussian quotient source and its first-character
-probability separately from the weight needed by the tensor reflector.
-The
+Section 19O prices the smaller response count at each path cut and gives
+an exact threshold-and-traceback test from scalar moments of genuine
+words. The relevant costs are the measured graph width, or the moment
+degree and Gram cross rank on the product source. Section 19J acquires a
+normalized physical tensor mean at logarithmic degree and separately
+bounds the first signal of its low-degree feature space. A uniform
+quasipolynomial exact-search bound at the first grade remains open. The
 \href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/advent-2026-working/RESULTS_AND_REMAINING_GAP.md}{current
 results summary} gives the explicit resource limits of the proved
 algorithms.
@@ -36921,7 +37159,7 @@ The local congruences give the same pattern. The checks at 193 and 257 cross eve
 
 Two larger examples illustrate what the complexity bound measures. In degree 64 the all-odd product \((17,\zeta^8-3)(257,\zeta-9)\) had a unique closest point at squared distance \(9949/961\) with 4,369 states at the peak. An independent search enumerated candidates inside the eight smaller blocks and joined them at 257. It found the same answer and was faster on this target. In degree 1024 a prime of index \(97^{64}\) gave squared distance \(124484/961\) with 16 ties. Exact enumeration in the 64 local blocks agreed. The latter example already admits single-prime descent. It illustrates the distinction between the absolute norm and the local state count.
 
-The computations use integer or rational arithmetic and serve as finite checks on the proofs. The ideal theorem takes an ordinary power-basis ideal as input. Exact SVP for unrestricted fixed-rank modules over the same rings remains open.
+The computations use integer or rational arithmetic and serve as finite checks on the proofs. The ideal theorem takes an ordinary power-basis ideal as input. The uniform quasipolynomial complexity of exact SVP for unrestricted fixed-rank modules over the same rings remains open.
 
 \section{Recovering coefficient coordinates}\hypertarget{ref:decoding-theory:sec:hidden}{}\label{ref:decoding-theory:sec:hidden}
 
@@ -39726,7 +39964,7 @@ For the tensor calculation take \(D\) generated by \((2,0)\) and \((1,2)\). The 
 
 \ifdefined\UnifiedDecoding\else
 \paragraph{Connection with cyclotomic ideals.}
-When \(n\) is a power of two and \(b^n=-1\bmod q\), evaluation at \(b\) is a ring homomorphism from \(\Z[X]/(X^n+1)\) to \(\Z/q\Z\), and its kernel is exactly \(L_0\). For example \(q=b^n+1\) gives an ideal of exponential index at fixed \(b\) in every such degree. Most evaluation roots of an arbitrary split prime are supplied simply as residues modulo the prime. The bound of Theorem~\ref{ref:decoding-theory:thm:scalar} uses the integer size of the powers, and a general residue need not yield a short list of hyperplanes. Exact SVP for unrestricted cyclotomic ideals and modules remains open.
+When \(n\) is a power of two and \(b^n=-1\bmod q\), evaluation at \(b\) is a ring homomorphism from \(\Z[X]/(X^n+1)\) to \(\Z/q\Z\), and its kernel is exactly \(L_0\). For example \(q=b^n+1\) gives an ideal of exponential index at fixed \(b\) in every such degree. Most evaluation roots of an arbitrary split prime are supplied simply as residues modulo the prime. The bound of Theorem~\ref{ref:decoding-theory:thm:scalar} uses the integer size of the powers, and a general residue need not yield a short list of hyperplanes. A uniform quasipolynomial bound for exact SVP on unrestricted fixed-rank dyadic cyclotomic modules remains open.
 \fi
 
 \endgroup
@@ -42703,7 +42941,7 @@ There is no bound on the number or sizes of the allowed primes. Add any power at
 \paragraph{What earlier algorithms give.}
 Pan, Xu, Wadleigh and Cheng descend a prime ideal to a smaller field and also treat ideals extended from one common subfield. Their statements include CVP \cite[Theorems 5 and 6, Remarks 4 and 6]{ref:decoding-theory:pan}. Porter, Mendelsohn and Ling develop common-subfield descent in more general cyclotomic fields \cite{ref:decoding-theory:porter}. The families above with no exceptional factors and no ramified remainder include the corresponding common standard-subfield cases in the dyadic tower. A single split check modulo \(p\) can also be decoded by the classical dynamic program on \(p\) partial sums \cite{ref:decoding-theory:forney}. The question here is what to do when one prime needs a large subfield, another needs a different grouping of coordinates, and the joint quotient is too large to list. One order of the coefficients makes all the local partitions contiguous. For each prime only the unfinished part of a single group of coefficients can contribute to the state. The binary condition at two admits an exact recursion in the same order.
 
-Prime ideals and their inverses occur in worst-case to average-case reductions for ideal SVP \cite{ref:decoding-theory:felderhoff}. Those distributions use \emph{absolute ideal norm}. Our guarantee uses rational prime sizes and the variation of valuations. The two parameters differ already for a prime ideal of residue degree \(f\), whose norm is \(p^f\). Occurrence in a particular cryptographic distribution requires a separate argument. Liu, Feng and Pan prove that unrestricted exact decision-CVP is NP-complete even for principal ideals in this coefficient metric \cite{ref:decoding-theory:liu}. The unrestricted exact-SVP problem for fixed-rank cyclotomic modules remains open. Even on a single completely split prime of size \(2^{\Theta(n)}\), the algorithm below gives only an exponential worst-case bound.
+Prime ideals and their inverses occur in worst-case to average-case reductions for ideal SVP \cite{ref:decoding-theory:felderhoff}. Those distributions use \emph{absolute ideal norm}. Our guarantee uses rational prime sizes and the variation of valuations. The two parameters differ already for a prime ideal of residue degree \(f\), whose norm is \(p^f\). Occurrence in a particular cryptographic distribution requires a separate argument. Liu, Feng and Pan prove that unrestricted exact decision-CVP is NP-complete even for principal ideals in this coefficient metric \cite{ref:decoding-theory:liu}. A uniform quasipolynomial bound for exact SVP on unrestricted fixed-rank dyadic cyclotomic modules remains open. Even on a single completely split prime of size \(2^{\Theta(n)}\), the algorithm below gives only an exponential worst-case bound.
 
 % Shared source retained in ref:decoding-theory: block-profile.tex
 

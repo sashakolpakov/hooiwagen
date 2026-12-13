@@ -6,9 +6,18 @@ import json
 from pathlib import Path
 import re
 import urllib.parse
+from zipfile import ZipFile
 
 ROOT = Path(__file__).resolve().parents[1]
 LINK = re.compile(r"!?\[[^\]\n]*\]\((<[^>\n]+>|[^\s)]+)[^)\n]*\)")
+
+def archived_source_matches(item, archives):
+    for path in archives:
+        with ZipFile(path) as archive:
+            if item["old"] in archive.namelist():
+                if hashlib.sha256(archive.read(item["old"])).hexdigest() == item["sha256"]:
+                    return True
+    return False
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
@@ -54,15 +63,24 @@ def main():
     missing += [item["new"] for item in publication["files"]
                 if not (ROOT / item["new"]).is_file()]
     changed_preserved = []
+    configured = json.loads((ROOT / "code/build/manuscripts.json").read_text())
+    crosswalk = json.loads((ROOT / configured["consolidation_map"]).read_text())
+    live_sources = {item["source"]: item["sha256"] for item in crosswalk["source_inventory"]}
+    archives = [ROOT / item["new"] for item in publication["files"]
+                if item["new"].startswith("references/manuscript-editions/")
+                and item["new"].endswith(".zip") and (ROOT / item["new"]).is_file()]
     for item in publication["files"]:
         path = ROOT / item["new"]
-        # Current guides have relocated links. All source TeX and historical
-        # artifacts, including their metadata and bylines, are byte-preserved.
+        # For a revised shared fragment, verify both the live source and the
+        # original member of a preserved publication package.
         if path.is_file() and not item["new"].startswith("notes/manuscript/guides/"):
-            if hashlib.sha256(path.read_bytes()).hexdigest() != item["sha256"]:
-                changed_preserved.append(item["new"])
+            digest = hashlib.sha256(path.read_bytes()).hexdigest()
+            if digest == item["sha256"]:
+                continue
+            if live_sources.get(item["new"]) == digest and archived_source_matches(item, archives):
+                continue
+            changed_preserved.append(item["new"])
     sprawl = []
-    configured = json.loads((ROOT / "code/build/manuscripts.json").read_text())
     expected_titles = {item["id"] for item in configured["titles"]}
     actual_titles = {path.name for path in (ROOT / "manuscripts").iterdir() if path.is_dir()}
     if actual_titles != expected_titles:
@@ -74,7 +92,6 @@ def main():
         elif set(p.name for p in path.iterdir()) != {"README.md", "main.tex", "main.pdf"}:
             sprawl.append(str(path.relative_to(ROOT)))
     consolidation_errors = []
-    crosswalk = json.loads((ROOT / configured["consolidation_map"]).read_text())
     reference = (ROOT / "manuscripts/reference/main.tex").read_text()
     destinations = set(re.findall(r"\\hypertarget\{([^}]+)\}", reference))
     for item in crosswalk["source_inventory"]:
