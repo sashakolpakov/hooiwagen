@@ -12,10 +12,16 @@ ROOT = Path(__file__).resolve().parents[1]
 LINK = re.compile(r"!?\[[^\]\n]*\]\((<[^>\n]+>|[^\s)]+)[^)\n]*\)")
 
 def archived_source_matches(item, archives):
+    old_path = Path(item["old"])
     for path in archives:
+        members = [item["old"]]
+        # Standalone source packages store paths relative to their own title.
+        title_root = Path("manuscripts") / path.parent.name
+        if old_path.is_relative_to(title_root):
+            members.append(old_path.relative_to(title_root).as_posix())
         with ZipFile(path) as archive:
-            if item["old"] in archive.namelist():
-                if hashlib.sha256(archive.read(item["old"])).hexdigest() == item["sha256"]:
+            for member in members:
+                if member in archive.namelist() and hashlib.sha256(archive.read(member)).hexdigest() == item["sha256"]:
                     return True
     return False
 

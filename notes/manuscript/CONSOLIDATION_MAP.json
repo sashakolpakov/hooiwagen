@@ -651,8 +651,8 @@
     "Boudgoust--Gachon--Pellet-Mary approximate Hermite-SVP attribution and Theorem 3.1 locator retained from the announcement"
   ],
   "generated_by": "code/build/consolidate_reference.py",
-  "generated_input_sha256": "85fbf2c7ef7a6ece90288729e99ffe2bc2a665e66ab26dbd35447b888e25ca8f",
-  "generated_output_sha256": "c783af0dc67fe6ada4961be849d7a10487b15d9f8f1a8d506f049846af96dae4",
+  "generated_input_sha256": "a794853fbd3ee158928950189cf249593be19af6e5244018a3889dd3f688c71c",
+  "generated_output_sha256": "2c215aef3b5653d6a3a14e3f4982d4cba3254afa3b86a9d7b0360c9b844d81eb",
   "label_crosswalk": [
     {
       "chapter": "decoding-theory",
@@ -3036,13 +3036,13 @@
         "lensil"
       ],
       "body_owner": "random-principal-ideals",
-      "bytes": 10725,
+      "bytes": 10961,
       "original_labels": [
         "thm:main"
       ],
       "proof_environments": 1,
       "sections": 3,
-      "sha256": "5b4890e74ca1375339ad9e3970062fdc72612f0f9cfb945873493361f8d68ff6",
+      "sha256": "dbea71a21c9e83ed192e0b80b15b82fe356e3f5a9f6f7581d1f809a39e901a8b",
       "source": "notes/manuscript/src/random-principal-ideals/paper.tex",
       "used_by": [
         "random-principal-ideals"

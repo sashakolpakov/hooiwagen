@@ -241,50 +241,37 @@ whose worst-case normalized lower bound tends to infinity. No numerical
 growth rate for that cutoff is proved, and it is not shown to reach
 every input's minimum. A timeout gives no empty-ball conclusion.
 
-\textbf{Exact homogeneous search at a computed cost.} Every accepted
-digit path gives a nonzero lattice word. Agreement of genuine readings
-at several split primes can certify ordinary rank-two sections
-containing a shortest word. A partial success can also identify a proper
-sublattice of known index that, together with the decoded candidates,
-retains a shortest word. For a split prime meeting the screening and
-size conditions in Section 19O, let \(W(\mu_H)\) count compatible closed
-walks on one cycle at the working minimum. For sufficiently large
-degrees, quantum search over short segments and their affine balls gives
-an alternative factor \(1+W(\mu_H)^{1/(2\lfloor\log_2(2N)\rfloor)}\)
-over the fixed-rank quasipolynomial cost. On a graph of additive
-original outputs, a cut can use whichever of its prefix and suffix cost
-tables has fewer distinct rows up to an additive constant. On an
-acquired product containing every shortest word, a signed scalar moment
-test decides a grade threshold and traces it back to an original word.
-Its degree is \(O(1+\min(C,\sqrt{C\log(2CW)}))\) for maximum integral
-grade \(C\) and tape count \(W\). The moment cost also depends on the
-Gram cross rank of the product. With \(N=rn\), the general deterministic
-bound after frame setup is
-\(2^{O_r(\log^2(2N))}\operatorname{poly}(\beta)[1+T(\mu_H)]\); quantum
-backtracking square-roots the bracket. Here \(\mu_H\) is the working
-minimum, \(T\) a computable tree bound, and every working minimum lifts
-to an original one.
+\textbf{Exact homogeneous search at a computed cost.} After frame setup,
+the prefix tree takes
+\(2^{O_r(\log^2(2N))}\operatorname{poly}(\beta)[1+T(\mu_H)]\), \(N=rn\),
+at the working minimum \(\mu_H\). Quantum backtracking square-roots the
+bracket. Screened split-prime cycle segments give a separate bound from
+compatible walks. On a product of genuine words, scalar moments decide
+the original grade and recover a shortest word at a cost set by the
+maximum grade and Gram cross rank. Joint moments of integral scores and
+grade-weighted features instead enclose each candidate grade in a tube
+around a computed plane. After moment acquisition, exact original search
+takes \(2^{O(h_*+1)}\) times polynomial work in the data and numerical
+score resolution. The dimension \(h_*\) includes earlier cells for empty
+grades. A single residue counter can isolate one earliest word, while
+other grades still contribute to \(h_*\).
 \href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/advent-2026-working/FINITE_CAP_ARITHMETIC_CERTIFICATES_AND_ORIGINAL_WORD_RECOVERY.md\#19o-exact-shortest-word-search-on-a-calibrated-score-graph}{Chapter
 47, Section 19O}
 
 \textbf{Tensor sections and readout.} At degree \(16N\), a proper
-canonical section contains every shortest-word tag on any rational
+canonical section contains every shortest-word tag on a rational
 quarter-turn lattice of rank \(N\ge128\). At a sufficiently large
-polynomial degree, a circuit reflects about the span of the tags at any
-specified original grade and returns a verified word on acceptance. Its
-success depends on the input state's weight there. A separate Gaussian
-quotient circuit prepares its conditional states from the input. Its
-first-character probability is at least \(m_1e^{-2\pi\sigma^2\mu}/64\)
-for the specified dual-basis width and first multiplicity \(m_1\). On
-the high-minimum unimodular family its entire nonzero-character
-probability is \(e^{-\Omega(N^2\log N)}\). A centered digital source
-contains every shortest word. Its inverse prepares a normalized
-low-degree physical tensor mean with a proved normalization floor. A
-sampled optimization on the centered source returns an original word
-within a chosen additive tolerance of its least feature-space Rayleigh
-quotient. At ordinary rank comparable to \(N\), even the best
-logarithmic-degree feature program on this source can have only
-\(e^{-\Omega(N\log N)}\) probability of a literal first.
+polynomial degree, a circuit tests the span at a specified original
+grade and reads a verified word on acceptance. A centered source on a
+rank-\(d\) lattice has exact first probability \(m_1/(I-1)\), where
+\(I\) is its period index and \(m_1\) its number of shortest words.
+Certified stochastic rounding reduces the frame scale from \(O(dT)\) to
+\(O(\sqrt d\,T)\) for the same bound \(T\) on input frame lengths. Joint
+Voronoi tests can restrict the quotient further while preserving a first
+in the quotient or among saved words. Both the subgroup tests and the
+final quotient search are paid. The unconditioned low-degree feature law
+can still have first probability \(e^{-\Omega(N\log N)}\) for
+\(d\asymp N\).
 \href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/advent-2026-working/FINITE_CAP_ARITHMETIC_CERTIFICATES_AND_ORIGINAL_WORD_RECOVERY.md\#a-shortest-vector-tag-below-the-tensor-determinant-scale}{Tensor
 containment, measurement and readout}
 
@@ -360,15 +347,18 @@ search}\label{what-remains-to-close-exact-search}
 Two estimates would each suffice for uniform quasipolynomial exact
 search: a bound on \(T(\mu_H)\), or an affordable operation on every
 unresolved sublattice that returns a first or yields a proper child and
-prices all exceptions. The tensor reader at large degree still needs
-sufficient first-shell weight. Another acquired family places every
-coefficient-metric unary ideal minimum \(w\) in a one-parameter factor
-search \(tI\subseteq wR\subseteq I\). In almost every class the least
-parameter for every first grows as \(\exp(\Omega(n\log\log n))\).
-Selecting a factor using the binary representation of the parameter
-remains open.
-\href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/advent-2026-working/FOURIER_CARRY_SAMPLING_AND_EQUATIONS_ON_AN_ORIGINAL_MINIMUM.md\#an-affine-correction-containing-every-unary-shortest-word}{Affine
-corrections on a unary ideal}
+prices all exceptions. The tensor reader needs sufficient first-shell
+weight. For an unshifted unary value \(b=\alpha x\bar x\) with
+\(0<q(x)<2\mu\), the primitive positive generator of its rational ray in
+\(\alpha I\bar I\) fixes \(b\). Search by this route still requires a
+first-bearing ray and a word representing its value. The alternative
+correction \(tI\subseteq wR\subseteq I\) has parameters of polynomial
+bit length, although in almost every ideal class even the least
+parameter for a first exceeds \(\exp(\Omega(n\log\log n))\).
+\href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/advent-2026-working/FINITE_CAP_ARITHMETIC_CERTIFICATES_AND_ORIGINAL_WORD_RECOVERY.md\#19-integral-content-supplies-a-second-cap-test}{Hermitian
+content} ·
+\href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/advent-2026-working/FOURIER_CARRY_SAMPLING_AND_EQUATIONS_ON_AN_ORIGINAL_MINIMUM.md\#an-affine-correction-containing-every-unary-shortest-word}{Unary
+corrections}
 
 \section{Practical evidence}\label{practical-evidence}
 
@@ -444,19 +434,18 @@ minimum yields exact recovery. Simultaneous equations and their complete
 finite root lists can be processed coherently, with every candidate
 checked in the original metric.
 
-For these marked inputs of fixed module rank, we also construct compact
-free frames that preserve every original minimum and its exact
-objective, even when the canonical scales differ greatly. Actual Fourier
-samples then produce retained scalar or joint tag sections with explicit
-probability and determinant bounds; several of these sampling steps
-admit classical sampling algorithms. Growing ranks and numerical
-parameters are charged separately. In Chapter 47 a linear-degree tensor
-section contains every shortest-word tag; a supplied representative can
-be decoded under explicit arithmetic conditions. A second construction
-turns all paths of a finite graph into genuine words and bounds the
-remaining search by the number of prefixes that certified residue tests
-cannot settle. These results give analytical costs; their practical
-performance has not been measured.
+For marked inputs of fixed module rank, compact free frames preserve
+every original minimum and its grade. Fourier samples give scalar or
+joint tag sections with explicit probability and determinant bounds, and
+several sampling steps admit classical algorithms. Chapter 47 gives a
+circuit that tests the span of tensor tags at a specified original grade
+and reads a word on acceptance. It also constructs a centered source
+containing every shortest word. Restricting its quotient by Voronoi
+tests preserves a shortest word among the surviving classes or the saved
+candidates. Another search fits subspaces to original grade and score
+data, then solves integer sections at their measured dimensions. These
+costs include setup and readout. End-to-end performance remains
+unmeasured.
 
 \section{Unconditional results and the separate coverage
 premise}\label{unconditional-results-and-the-separate-coverage-premise}
@@ -32372,10 +32361,50 @@ algorithm. The bound is quasipolynomial for a quasipolynomial bank and
 \section{19. Integral content supplies a second cap
 test}\label{integral-content-supplies-a-second-cap-test}
 
-The second construction uses uncentered native moments and integrality.
-It always forms a quadratic statistic integral on an actual source
-section. A measured expectation below eleven permits a complete finite
-list; an expectation below two has a deterministic variant.
+\textbf{Primitive Hermitian values below twice the minimum.} Let
+\(L=\bigoplus_i I_i e_i\) be a projective \(R\)-module with positive
+invariant metric, squared minimum \(\mu\), and \(C=\sum_i(x_i)I_i^{-1}\)
+for \(0\ne x\in L\). In the ordinary lattice underlying
+\(L\otimes_R\bar L\), the tensor \(x\otimes\bar x\) is divisible by a
+rational prime \(p\) exactly when \(C\bar C\subseteq pR\), by its
+coordinates in the tensor pseudo-basis. Such divisibility gives a
+nonzero original word of grade at most \(q(x)/2\).
+
+Indeed, at \(2\) the unique prime valuation forces \(x/(1+i)\in L\). For
+odd \(p\) the entire \(p\)-part of \(C\) descends to an ideal \(D\) of
+the standard subfield of degree \(d=\min(N,2^{v_2(p-1)-1})\) for
+\(p\equiv1\bmod4\), or \(d=\min(N,2^{v_2(p+1)})\) otherwise. When
+\(d<N\), the order of \(p\) modulo \(2N\) is \(N/d\) times its order
+modulo \(2d\), so each lower place has one unramified extension. Then
+\(D\bar D\subseteq(p)\) gives \((\operatorname{N}D)^{2/d}\ge p\). The
+original lattice contains \(D^{-1}x\). Its squared determinant scale is
+at most \(q(x)/p\), since the normalized trace metric of the lower power
+basis is the identity and the geometric mean of the induced weights is
+at most their mean \(q(x)\). The Euclidean ball bound gives
+\(\gamma_d\le(d+2)/\pi<p/2\) for \(p\ge7\), as \(d\le p+1\). It suffices
+also for \(p=5\), where \(d\le2\). Over \(3\), divide by an occurring
+\(1\pm\sqrt{-2}\), of constant squared modulus three, or by \(3\) in
+degree two.
+\href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/SMALL_FIELD_COFACTOR_CUTS.md}{Subfield
+cofactor descent} ·
+\href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/research-audits/dyadic-single-row/NO_ODD_PRIME_OF_RESIDUE_DEGREE_AT_LEAST_ONE_EIGHTH_ON_NEAR_FIRST_WORDS.md}{Odd
+prime descent}
+
+Thus every \(q(x)<2\mu\) has primitive Hermitian tensor. The endpoint is
+sharp at \((1+i)x\) for a first \(x\). In unary coordinates
+\(q(x)=\operatorname{av}(\alpha x\bar x)\), a specified totally positive
+rational ray contains at most one such value \(\alpha x\bar x\). Take
+its primitive positive generator in the fractional ideal
+\(\alpha I\bar I\) by HNF. Finding a word representing that value is a
+separate norm equation.
+\href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/research-audits/dyadic-single-row/FLAT_PROFILE_GRADE_AND_SPREAD.md\#primitive-hermitian-profiles-on-the-first-shell}{Earlier
+first-shell result on canonical ideal classes} ·
+\href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/research-audits/dyadic-single-row/GLOBAL_PROFILE_RAY_SEARCH.md}{Profile-ray
+search}
+
+For an arbitrary cap, an integral statistic from uncentered moments
+gives a complete list below expectation eleven and a deterministic
+variant below two.
 
 This section has a more specific source hypothesis than Section 18.
 Supply a full homogeneous \(R\)-module \[
@@ -34851,23 +34880,34 @@ sum with its \(U\)-image costs \(N2^{O(s)}\operatorname{poly}(\beta)\)
 for all these sections, also when none contains a first. This gradient
 decoder requires the displayed polynomial identity.
 
-\textbf{From original words to physical tensor states.} There is a
-digital source containing every first. In a lattice \(L_0\) of rank
-\(d\) containing all original firsts, take an acquired independent frame
-of lengths at most \(T\), with \(\sqrt{\mu}\le T\le\Phi\sqrt{\mu}\) and
-\(\Phi=\operatorname{poly}_r(N)\). Rounding orthogonal targets of
-lengths in \([4dT,8dT)\) by nearest plane gives an integral frame \(B\)
-with singular values in \([3.5dT,8.5dT]\). The column errors have norm
-at most \(\sqrt d\,T/2\). For \(A=2HB\) and integer \(H\ge1\), each
-nonzero Smith class in \(L_0/A\mathbb Z^d\) gives one centered
-representative \(x\). Centering fixes every first, while reducing the
-output modulo \(A\mathbb Z^d\) erases the input label. This prepares the
-clean uniform word law with exact first probability \(m_1/(I-1)\), where
-\(I=[L_0:A\mathbb Z^d]\) and \(m_1\) counts first words.
+\textbf{From original words to physical tensor states.} In a lattice
+\(L_0\) of rank \(d\) containing every original first, take independent
+words of lengths at most \(T\), with \(\sqrt\mu\le T\le\Phi\sqrt\mu\)
+and \(\Phi=\operatorname{poly}_r(N)\). Scale their orthogonal
+Gram--Schmidt vectors to rational multiples of lengths in
+\([24,25]\sqrt d\,T\). Round each target independently by nearest plane,
+rounding each coefficient up or down with its original mean. For the
+error matrix \(E\) and unit \(u,v\), the conditional mean-zero errors in
+\(u^{\mathsf T}Ev\) have squared coefficient sum at most \(T^2\) by
+orthogonality. The subgaussian tail at \(4\sqrt d\,T\) is at most
+\(2e^{-8d}\). Two \(1/4\)-nets of size \(9^d\) then give
+\(\|E\|\le8\sqrt d\,T\) with probability above \(0.94\). Retry until the
+original column Gram verifies singular values of \(B\) in
+\([16,34]\sqrt d\,T\). Rational coins and the certificate take expected
+polynomial bit time after frame acquisition. Gaussian-subfield rounding
+gives the same order on a quarter-turn-stable \(L_0\).
 \href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/RELEVANT_AGREEMENT_CLOSURE.md\#a-quantitative-derivation-bound-independent-of-metric-height}{Frame
 acquisition} ·
-\href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/TIGHT_ORBIT_READINGS.md}{Nearest-plane
-rounding}
+\href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/TIGHT_ORBIT_READINGS.md\#optional-stochastic-nearest-plane-refinement}{Stochastic
+frame rounding}
+
+For \(H\ge1\) integral set \(\Lambda=2HB\mathbb Z^d\),
+\(I=[L_0:\Lambda]\). Centering one representative per nonzero Smith
+class fixes every first, and reduction modulo \(\Lambda\) erases the
+label. The clean uniform source therefore has first probability
+\(m_1/(I-1)\) for \(m_1\) first words. Determinants give
+\(I/I_{\rm old}\le[68/(7\sqrt d)]^d\) against the previous nearest-plane
+frame with least singular value \(3.5dT\), at the same \(H,T,L_0\).
 
 More generally let a clean source and its inverse prepare any finite law
 \(p_x\) on nonzero original words. Put \(v_x=x/\|x\|\),
@@ -34900,13 +34940,12 @@ of \(L_0\) put \(t_x=v_x^{\otimes h}\), \(M=\mathbb E\,t_xt_x^*\). For
 \(1\le h\le H\), \[
  M\succeq \gamma_h I,\qquad \gamma_h=\frac{(h!)^2}{2(6Hd)^{2h}}.
 \] Indeed a unit symmetric tensor has an entry of magnitude at least
-\((3.5dT)^h/d^{h/2}\) on the columns of \(B\). The \(h\)-fold finite
-difference of its diagonal polynomial in those column directions is
-\(h!\) times that entry. Translation permutes the Smith classes. In
-centered coordinates the translations wrap with probability at most
-\(h/(2H)\), including repeated directions. Cauchy--Schwarz on the
-\(2^h\) vertices and division by the radius bound \(R=8.5Hd^{3/2}T\)
-give the displayed floor. Zero contributes nothing before normalization.
+\((16\sqrt d\,T)^h/d^{h/2}\) on the columns of \(B\). Its \(h\)-fold
+finite difference is \(h!\) times this entry. Column translations
+permute the Smith classes and wrap with probability at most \(h/(2H)\),
+including repeated directions. Cauchy--Schwarz on the \(2^h\) vertices
+and the source radius \(R=34HdT\) give the stated floor. Zero
+contributes nothing before normalization.
 
 For each sampled word let \(D(x)\) be a verified nonzero original word
 of no greater grade, for instance a shortest word on its saturated
@@ -34926,10 +34965,31 @@ shortest word follows when this upper bound lies below the next original
 grade. For \(d\asymp N\) the small feature space can still give an
 exponentially small first probability: for any unit program, an event of
 uniform mass \(p\) has conditional mass at most \(p/\gamma_h\), while
-\(I\ge(7Hd)^d\) and \(m_1\le3^d\). This last estimate concerns the
-literal first-word event in this source.
+\(I\ge(32H\sqrt d)^d\) and \(m_1\le3^d\). This last estimate concerns
+the literal first-word event in this source.
 \href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/research-audits/dyadic-single-row/PHYSICAL_POLYNOMIAL_RITZ_SEARCH.md}{Polynomial
 Rayleigh search on original words}
+
+The same period permits arithmetic conditioning before minimum-finding.
+For each supplied bank, let \(P\) collect orthogonal projections after
+original isometries onto correction lattices' spans, and \(V\) be the
+product of their closed Voronoi cells. Cache an inverse image of one
+shortest word of each correction lattice. Unless a cached word is first,
+every first \(f\) satisfies \(Pf\in V\) by comparison with its nonzero
+translates. Starting at \(K=L_0\), replace \(K\) by
+\((K\cap P^{-1}\operatorname{span}_{\mathbb Z}(PK\cap V))+\Lambda\).
+Each strict change at least halves \([K:\Lambda]\). Restart the bank
+scan after each change. For a bank of image and correction ranks at most
+\(k\), its test costs \((k+1)^{O(k+1)}\) times polynomial input size, in
+at most \(1+\lfloor\log_2 I\rfloor\) scans. Smith form prepares the
+final nonzero classes directly. Comparing their original minimum with
+the cache takes \(O(\sqrt{[K:\Lambda]})\) minimum-finding queries at
+constant confidence, including the cache alone when \(K=\Lambda\). The
+covariance floor above applies to the unconditioned source.
+\href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/research-audits/dyadic-single-row/ACQUIRING_THE_SUBGROUP_OF_JOINT_VORONOI_PROJECTIONS_OF_SHORTEST_WORDS.md}{Joint
+Voronoi subgroups} ·
+\href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/research-audits/dyadic-single-row/ITERATED_LOW_RANK_READING_HULLS_AT_BINARY_HEIGHT.md}{Iterating
+integer reading hulls}
 
 \section{19K. Connected supports, acquired banks and an original-grade
 cutoff}\label{k.-connected-supports-acquired-banks-and-an-original-grade-cutoff}
@@ -36092,21 +36152,19 @@ the actual minimum. \href{https://arxiv.org/abs/1509.02374}{Montanaro,
 \subsection{A first word from scalar moments on a product of original
 words}\label{a-first-word-from-scalar-moments-on-a-product-of-original-words}
 
-There is also an input-derived domain in which every tape emits an
-original lattice vector. Take the first-containing lattice \(L_0\) of
-ordinary rank \(d\), short independent frame of lengths at most
-\(T\le(16N)^r\sqrt\mu\), and integral frame \(A\) with singular values
-in \([R/2,3R]\), \(R=4d^2T\), from the fixed-rank frame construction.
-For each binary digit of each Smith generator of \(L_0/A\mathbb Z^d\),
-center its multiple modulo \(A\mathbb Z^d\). The resulting
-\(m=O_r(N\log(2N))\) columns satisfy \(\|A^{-1}u_j\|_{\infty}\le1/2\).
-Independently choose \(\epsilon_j\in\{0,1\}\) and integers
-\(|t_i|\le\lceil m/2\rceil+2\). The output \(At+\sum_j\epsilon_j u_j\)
-covers every first. Indeed the Smith digits match its class, and the
-remaining integral translation has coordinates of magnitude at most
-\(1+m/2\). Repeated outputs have positive tape multiplicities.
-\href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/RELEVANT_AGREEMENT_CLOSURE.md\#a-quantitative-derivation-bound-independent-of-metric-height}{Acquisition
-of the original frames}
+Two moment tests recover an original first. For the scalar test take the
+first-containing lattice \(L_0\) and an integral frame \(A\) with
+singular values in \([2d^2T,12d^2T]\), \(d=\operatorname{rank}L_0\),
+\(T\le(16N)^r\sqrt\mu\). Center each binary digit multiple of each Smith
+generator of \(L_0/A\mathbb Z^d\), giving \(m=O_r(N\log(2N))\) columns
+with \(\|A^{-1}u_j\|_{\infty}\le1/2\). The product
+\(At+\sum_j\epsilon_j u_j\), \(\epsilon_j\in\{0,1\}\),
+\(|t_i|\le\lceil m/2\rceil+2\), covers every first. Its Smith digits
+match the class and its remaining integral translation has coordinates
+of magnitude at most \(1+m/2\). Count repeated words with their positive
+tape multiplicities.
+\href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/RELEVANT_AGREEMENT_CLOSURE.md\#a-quantitative-derivation-bound-independent-of-metric-height}{Original
+frame construction}
 
 Clear a common grade denominator and let \(C\) bound the resulting
 integral grades, \(W\) the number of tapes. For \(1\le g<C\), set
@@ -36147,6 +36205,81 @@ grade range both enter the clock.
 \href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/GRAM_LAYER_TREE_ACQUISITION.md}{Acquisition
 of a Gram decomposition tree}
 
+\textbf{Search by the dimension of the fitted space.} On any finite
+source containing an original first, take \(m\) integral linear scores
+\(v=Fx\) with a rational left inverse and a bound \(R\ge1\) on \(\|v\|\)
+through the incumbent. On a fixed-native-rank input, use the short frame
+with its own acquired incumbent or a cheaper one. The certified bounds
+\(U f_iG^{-1}f_i^{\mathsf T}\le K^2\) give \(R=\sqrt m\,K\) (round up),
+polynomial numerically. For integer original grade \(q\), supply the
+joint second moments of \(v,b,qb\) for written features \(b(x)\), with
+positive total weight at least one per emitted word. In the full
+coefficient box \(|x_i|\le\lceil\sqrt{U(G^{-1})_{ii}}\rceil\), product
+power sums supply these moments for polynomial features at their
+expanded monomial cost. Regress \(v\) on \((q-g)b\) and let \(C(g)\) be
+the unnormalized residual Gram. At grade \(g\) the regressor vanishes,
+so \(vv^{\mathsf T}\preceq C(g)\) for each such word.
+\href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/TIGHT_ORBIT_READINGS.md}{Original
+short scores} ·
+\href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/research-audits/dyadic-single-row/PHYSICAL_POLYNOMIAL_RITZ_SEARCH.md}{Positive
+feature Grams}
+
+Set \(S=\max(4R,1)\), \(\tau=1/(100S)\), \(\lambda=(\tau/16)^2\) and
+\(P=C(C+\lambda I)^{-1}\). Since
+\(\lambda^2t/(t+\lambda)^2\le\lambda/4\) for \(t\ge0\),
+\(\|(I-P)v\|\le\sqrt\lambda/2\). Round entries symmetrically with grid
+step \(\tau/(100mS)\). The rounded matrix's eigenspace for eigenvalues
+at least \(1/2\) lies within projector error \(\tau/(4S)\) of a
+computable rational \(h\)-plane \(E\), by rational symmetric eigenvalue
+isolation. Every protected \(v\) of grade \(g\) has distance at most
+\(\tau\) from \(E\). One computes all required planes without scanning
+grades. After dependent nuisance columns are removed, the regression
+Gram is generically invertible (at \(g=-1\)). Off its determinant roots,
+entries of \(P\) are rational functions of \(g\). Isolate their
+crossings of the grid thresholds in \([-1,1]\), processing equality
+points and singular grades separately at their actual ranks. The number
+of cells and the bit cost are polynomial in the moment data, \(m\) and
+numerical \(S/\tau\).
+\href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/research-audits/dyadic-single-row/REAL_PARAMETER_FAMILIES_NEAR_AN_ORIGINAL_SHORTEST_WORD.md}{One-parameter
+sign cells}
+
+For each integer-containing cell, sweep the coordinate projections of
+\(FL\). Intersect each projected lattice with the preceding integer
+affine hull times one free coordinate. Keep the hull through the
+ellipsoid
+\(\|z\|^2/R^2+\operatorname{dist}(z,\operatorname{pr} E)^2/\tau^2\le2\),
+using one closest point per parity class. Every protected prefix passes.
+Differences between feasible prefixes have norm at most \(S\) and
+distance below \(4\tau\) from a space of dimension at most \(h\). In any
+\(s\)-minor with \(s>2h\), expansion along that space bounds the
+absolute determinant by \(2^s S^h(4\tau)^{s-h}<1\). Integrality forces
+the minor to vanish. The parity calls have rank at most \(2h+1\). Reset
+each hull from its bounded witnesses. At the last coordinate invert
+\(F\) on the hull and solve for its least nonzero original word, if
+present. Process cells in grade order until all grades below the best
+verified word are covered. At the true minimum its cell must recover a
+first. After moment acquisition the cost is \(2^{O(h_*+1)}\) times the
+preceding polynomial, where \(h_*\) includes all processed cells through
+the minimum, including cells for empty grades.
+\href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/research-audits/dyadic-single-row/PARITY_CVP_FOR_AFFORDABLE_AFFINE_HULLS.md}{Parity-CVP
+hulls and prefix search}
+
+First multiplicity can be removed from this last test on the full box.
+With \(N\) independent scores \(|v_i|\le K\) through the incumbent, draw
+\(w_i\) independently and uniformly from \(1,\ldots,A=8NK+1\). Set
+\(c=NAK\), choose an integer \(p>2c\) of polynomial numerical size, and
+refine the grade to \(p q+[c+w^{\mathsf T}v]_p\), omitting zero. At a
+first the residue is unwrapped. Fix all but one weight. The least value
+on each score slice is a line in that weight, and their lower envelope
+has at most \(2K\) breakpoints. A union bound gives a unique earliest
+word with probability above \(3/4\). One residue counter modulo \(p\)
+suffices for the joint moments by summing coordinate powers on
+arithmetic progressions and convolving. On every draw, cover refined
+grades below \(p\) times the current original incumbent. Even after
+isolation, off-grade residuals can give large fitted dimension.
+\href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/research-audits/global-unconditional-audit-2026-12-06/BIASED_INTEGRAL_ISOLATION_AND_SINGLETON_FIRST_SHELL_CHAMBERS.md}{Bounded
+integral isolation}
+
 \section{20. The acquired workflow and original minimum
 search}\label{the-acquired-workflow-and-original-minimum-search}
 
@@ -36181,13 +36314,12 @@ complete affine decoders, original lifts and height resets; (47.223)
 gives the all-target length approximation. Sections 19J--19N give
 separate tests with their own support, score or integral-fiber budgets.
 
-Section 19O prices the smaller response count at each path cut and gives
-an exact threshold-and-traceback test from scalar moments of genuine
-words. The relevant costs are the measured graph width, or the moment
-degree and Gram cross rank on the product source. Section 19J acquires a
-normalized physical tensor mean at logarithmic degree and separately
-bounds the first signal of its low-degree feature space. A uniform
-quasipolynomial exact-search bound at the first grade remains open. The
+Section 19O prices the smaller response count at each path cut. Its
+moment tests pay either the scalar degree and Gram cross rank, or the
+largest fitted dimension through the first grade. Section 19J prices the
+centered source after subgroup restriction and bounds the first signal
+of the unconditioned low-degree feature space. A uniform quasipolynomial
+exact-search bound at the first grade remains open. The
 \href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/advent-2026-working/RESULTS_AND_REMAINING_GAP.md}{current
 results summary} gives the explicit resource limits of the proved
 algorithms.
@@ -44070,11 +44202,7 @@ Total & 48 & 28 & 22\\\bottomrule
 \end{center}
 The congruence and the reconstructed sum ideal held in all 48 cases. On the 32 inputs of degrees eight and sixteen a separate classical experiment took short polynomials from LLL-reduced bases in ranks two and three. Their roots included the planted ratio in 16 cases. These experiments measure finite-dimensional coverage and provide checks on the ideal arithmetic. They used ordinary classical arithmetic. The running-time assertion uses the quantum theorems cited above.
 
-For a general ideal \(I\) and a minimum \(x\), its Hermitian value \(b=\alpha x\bar x\) satisfies \((b)=VB\) for an integral ideal \(B\). Forming \(V/\tau V\) supplies only one factor of the ratio ideal
-\[
-                  (b/\tau b)=(V/\tau V)(B/\tau B).
-\]
-The factor \(B/\tau B\) need not be known. Even for a free module, an arbitrary invariant metric can fail the two geometric inequalities used in the proof. These are concrete obstacles to extending Theorem~\ref{ref:random-principal-ideals:thm:main} to a worst-case result.
+For any ideal \(I\) of squared minimum \(\mu\), each word with \(0<q(x)<2\mu\) has a Hermitian value \(b=\alpha x\bar x\) primitive in the ordinary lattice \(V=\alpha I\bar I\). Thus its positive rational ray determines its scale by integer normal form (\href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/advent-2026-working/FINITE_CAP_ARITHMETIC_CERTIFICATES_AND_ORIGINAL_WORD_RECOVERY.md#19-integral-content-supplies-a-second-cap-test}{reference, Chapter~47, Section~19}). Writing \((b)=VB\) gives \((b/\tau b)=(V/\tau V)(B/\tau B)\). Finding the ray or the unknown ratio \(B/\tau B\) remains a separate problem. The two geometric inequalities used in Theorem~\ref{ref:random-principal-ideals:thm:main} still require the stated distributional analysis.
 
 
 
