@@ -651,8 +651,8 @@
     "Boudgoust--Gachon--Pellet-Mary approximate Hermite-SVP attribution and Theorem 3.1 locator retained from the announcement"
   ],
   "generated_by": "code/build/consolidate_reference.py",
-  "generated_input_sha256": "a3eb30eae2ca04ddb01b817635d23e1d11feec7985d1f4fc682f22017ca01c7c",
-  "generated_output_sha256": "309ea42d5e2c00b7940d1d1113a3afbb6e8281bd54611a4d3ac46119d45cc426",
+  "generated_input_sha256": "98ba00b6c93450edc6708030356036361f12af19ea204bf23add485f8e715bae",
+  "generated_output_sha256": "ff58969aa64e766660ed373589e4ef2bc4336323690306e1ad46597cf95c798c",
   "label_crosswalk": [
     {
       "chapter": "decoding-theory",
