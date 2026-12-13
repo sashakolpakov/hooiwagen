@@ -2,7 +2,7 @@
 
 **Alexander Kolpakov — Advent 2026**
 
-**WORKING CHAPTER 23 — 10 December 2026.** This chapter proves an algorithm that turns majorized forms on the components of a tensor filtration into a positive integral form on the original module. The quantum operation is the previously constructed ordinary dual-Gaussian sampler. Every accepted output is checked by exact arithmetic. The chapter proves both the expected number of sampling calls and a simultaneous bit bound for the entire adaptive rounding history. It does not yet give the initial majorants, the improvement iteration, or the complete canonical-filtration algorithm.
+**WORKING CHAPTER 23 — 10 December 2026.** This chapter proves an algorithm that turns majorized forms on the components of a tensor filtration into a positive integral form on the original module. The quantum operation is the previously constructed ordinary dual-Gaussian sampler. Every accepted output is checked by exact arithmetic. The chapter proves both the expected number of sampling calls and a simultaneous bit bound for the entire adaptive rounding history. [Chapter 24](RANK_ONE_BOOTSTRAP_AND_SHAPE_SQUARE_ROOTS.md) constructs the rank-one initial forms and proves the shape square-root step.
 
 The preceding algebraic unit constructs the integral comparison maps and the actual lattices on which we round. The quantitative tensor unit supplies their norm estimates. Here those maps and bounds are written inputs. This separation will let us identify exactly where the later construction uses quantum computation.
 
@@ -263,7 +263,7 @@ The exponent on the original input height is fixed. Caching can only reduce repe
 
 Given the written component majorants and the actual integral comparison maps, the positive form (20) is now produced by an algorithm with a proved success and height budget. The norming points are used only to prove the acceptance probability; no enumeration of a sphere, flags, or tensor coordinates is hidden in the algorithm. No postselection with an unknown normalizer is used. The sampler handles the normalized law in (2) at the admitted width, and acceptance has probability at least one half.
 
-The subsequent canonical-filtration construction must still provide the component majorants, prove the tensor norm bounds used in (17), perform the shape/improvement iteration, and recover the exact polygon and sections. Those obligations are not consequences of the existence of (20). Once they are met, this chapter identifies the repeated Gaussian-sampling primitive as the quantum part of this rounding construction.
+[Chapter 22](QUANTITATIVE_FLAG_TENSOR_NORMS.md) supplies the tensor norm bounds for (17). Chapters 24–29 construct the majorants and iterate their improvement. [Chapter 31](EXACT_CANONICAL_FILTRATIONS_BY_ELEMENTARY_MODIFICATIONS.md) recovers the exact canonical polygon and its sections. Repeated ordinary Gaussian sampling is the quantum step in the rounding algorithm proved here.
 
 ## Sources and exact scope
 

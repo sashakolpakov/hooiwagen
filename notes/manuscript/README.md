@@ -17,4 +17,6 @@ python3 code/check_repository.py
 
 Builds require Python with `pypdf` and `fonttools`, Pandoc, and a TeX installation providing `latexmk`, pdfLaTeX and XeLaTeX. Every publication compiles in an isolated directory. These commands typeset documents and check their references; they do not run mathematical experiments.
 
+A reference `--check` compares the generated consolidation map with the published copy. After editing the reference, run `--title reference --build` to publish the updated map, TeX, PDF and build record together once all selected titles pass.
+
 `--verify-baseline` compares visible text with the pre-consolidation editions. The merged reference and articles with new reference links intentionally differ; source preservation is checked separately by the crosswalk and archive hashes.

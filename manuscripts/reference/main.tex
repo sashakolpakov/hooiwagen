@@ -241,25 +241,36 @@ whose worst-case normalized lower bound tends to infinity. No numerical
 growth rate for that cutoff is proved, and it is not shown to reach
 every input's minimum. A timeout gives no empty-ball conclusion.
 
-There are further exact algorithms under acquired, testable budgets.
-These include logarithmic-radius affine lists under the hidden
-integral-embedding condition, tensor-chart certificates,
-connected-support searches, and compatible physical splits. Their proofs
-charge acquisition, rejected branches, and original-coordinate recovery.
-Their respective conditions are not established for every input, so
-these results do not complete the unrestricted goal.
-\href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/advent-2026-working/INTRODUCTION.md\#unconditional-results-and-the-separate-coverage-premise}{Theorem
-E} ·
-\href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/advent-2026-working/FINITE_CAP_ARITHMETIC_CERTIFICATES_AND_ORIGINAL_WORD_RECOVERY.md\#19j-tensor-search-with-a-checkable-original-metric-certificate}{Chapter
-47, Sections 19J--19M}
+\textbf{Exact homogeneous search at a computed cost.} A square score
+frame turns every accepted digit path into a genuine nonzero lattice
+word. Separate residue searches and a joint linear program either return
+a verified minimum or bound the number of prefixes to examine. Write
+\(T(t)\) for the computable tree bound at threshold \(t\), \(N=rn\), and
+\(\mu_H\) for the least working grade. The deterministic search after
+setup costs
+\(2^{O_r(\log^2(2N))}\operatorname{poly}(\beta)[1+T(\mu_H)]\);
+bounded-error quantum backtracking replaces the last factor by its
+square root. All working minima lift to original minima. The open
+estimate is the worst-case growth of \(T(\mu_H)\).
+\href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/advent-2026-working/FINITE_CAP_ARITHMETIC_CERTIFICATES_AND_ORIGINAL_WORD_RECOVERY.md\#19o-exact-shortest-word-search-on-a-calibrated-score-graph}{Chapter
+47, Section 19O}
 
-\href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/advent-2026-working/FINITE_CAP_ARITHMETIC_CERTIFICATES_AND_ORIGINAL_WORD_RECOVERY.md\#19n-ordinary-readings-and-the-cost-of-their-integral-fibers}{Section
-19N} extends fixed-cap lists and approximation to integral fibers of
-ordinary linear readings on an integral marked parent, even when those
-fibers lose the cyclotomic action. Its cost includes their actual index
-and determinant. Subtracting an exact integral quotient cost can make a
-larger original cap affordable; a general bound on the residual is still
-missing.
+\textbf{Tensor representations and their readout.} At symmetric degree
+\(16N\) a proper canonical section contains the tag of every shortest
+word on every rational quarter-turn lattice of even rank \(N\ge128\).
+The surrounding negative symmetric tensor lattice has exponential rank.
+On integral unimodular inputs one can compute the quadratic radial
+lattice in polynomial time and, for each supplied high-component fiber,
+return its unique bounded lift or certify emptiness. Suitable polynomial
+circuits also give actual original planes by differentiation. Acquiring
+such a first-bearing fiber or circuit at uniformly low cost remains
+open. The same chapter gives separate, priced algorithms for connected
+supports, compatible physical splits, hidden integral embeddings and
+ordinary integral fibers.
+\href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/advent-2026-working/FINITE_CAP_ARITHMETIC_CERTIFICATES_AND_ORIGINAL_WORD_RECOVERY.md\#a-shortest-vector-tag-below-the-tensor-determinant-scale}{Tensor
+section and readout} ·
+\href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/advent-2026-working/FINITE_CAP_ARITHMETIC_CERTIFICATES_AND_ORIGINAL_WORD_RECOVERY.md\#19l-exact-compatibility-across-physical-sections}{Physical
+sections and fibers}
 
 \section{A universal approximation family and its exact-search
 requirement}\label{a-universal-approximation-family-and-its-exact-search-requirement}
@@ -291,15 +302,16 @@ that fact alone, meet the desired input-bit complexity.
 \href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/research-audits/dyadic-single-row/SAME_RANK_EUCLIDEAN_SPLIT_PRIME_REDUCTION.md\#binary-height-and-the-source-grade-gap}{Same-rank
 Euclidean reduction and grade-gap proof}
 
-Thus a universal approximation family is already acquired. Its
-unresolved operation is homogeneous, zero-centered shortest-vector
-search on the actual congruence lattice at binary prime height. A
-separate winner-preserving height compression makes the written target
-polynomial in \(n\) at fixed \(r\), independently of the original input
-length \(\beta\). That compression preserves exact shortest-word
-recovery; a general approximation-ratio transfer uses the direct metric
-sandwich above. A table indexed by all \(p\) residues can exceed
-quasipolynomial time.
+Thus a universal approximation family is already acquired. The open
+complexity question is whether homogeneous, zero-centered
+shortest-vector search on these actual congruence lattices has uniformly
+quasipolynomial cost at binary prime height. A separate
+winner-preserving height compression makes the written target polynomial
+in \(n\) at fixed \(r\), independently of the original input length
+\(\beta\). That compression preserves exact shortest-word recovery; a
+general approximation-ratio transfer uses the direct metric sandwich
+above. A table indexed by all \(p\) residues can exceed quasipolynomial
+time.
 \href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/research-audits/dyadic-single-row/SAME_RANK_EUCLIDEAN_SPLIT_PRIME_REDUCTION.md\#prime-height-independent-of-the-original-presentation}{Prime-height
 bound and original inverse}
 
@@ -329,21 +341,14 @@ universal successful-output bound is established here.
 \section{What remains to close exact
 search}\label{what-remains-to-close-exact-search}
 
-An unrestricted result must acquire, from every permitted original
-input, either an affordable exact terminal containing a shortest word or
-a sequence of original-lattice refinements proved to reach one. Its
-bound must include every unsuccessful branch, intermediate height,
-quantum call, and final integral lift. A representation as a tensor
-section, a finite root reader, a computable orbit, or a verified
-candidate does not by itself supply this coverage.
-
-The gap persists already for unary ideals whose squared minimum grows
-relative to their determinant scale. The fixed-radius theorem applies to
-those inputs, but its searched ball can contain only zero. The
-approximation theorem remains valid there without determining the exact
-minimum. The current manuscript does not prove a universal passing
-metric, a universal first-bearing chart, or a uniformly affordable
-refinement path.
+A uniform quasipolynomial exact algorithm would follow from an
+input-wide bound on the unresolved prefix count in Section 19O, or from
+an affordable way to select and decode a first-bearing tensor section.
+Any such bound must include unsuccessful branches and original lattice
+recovery. Unary ideals whose minimum grows relative to their determinant
+scale already test the distinction: the fixed-radius homogeneous list
+can contain only zero, while the calibrated search still returns a
+shortest word at its input-dependent cost.
 
 \section{Practical evidence}\label{practical-evidence}
 
@@ -365,9 +370,9 @@ complete original-word algorithm.
 
 A practical claim therefore still requires explicit feasible parameters,
 acquisition and readout costs, memory and quantum resource estimates,
-and reproducible original-metric results. No such claim is made here.
-The unrestricted exact theorem and practical validation remain separate
-outstanding objectives.
+and reproducible original-metric results. No such claim is made here. A
+uniform quasipolynomial exact-search bound and practical validation
+remain separate outstanding objectives.
 
 \chapter{1. Introduction and theorem
 statements}\label{introduction-and-theorem-statements}
@@ -376,22 +381,12 @@ statements}\label{introduction-and-theorem-statements}
 results, remaining exact-search gap, and practical resource limits}
 gives a short guide to the theorem statements below.
 
-An
-\href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/advent-2026-working/RESULTS_AND_REMAINING_GAP.md\#a-universal-approximation-family-and-its-exact-search-requirement}{input-derived
-Euclidean prime-kernel approximation} already preserves exact
-shortest-word recovery on every fixed-rank input. Its binary-prime
-optimizer remains unproved; the reduction does not supply that
-operation.
-
-\textbf{WORKING MANUSCRIPT --- ordinary integral unit/summand
-extraction; complete bounded-radius balls and sublinear approximation at
-fixed cyclotomic module rank; conditional tensor recovery. No
-unrestricted exact-SVP claim.} The five foundational proof chapters give
-the classical structure, finite Gaussian and class states, subgroup
-recovery, strict half-radius decoding and short-dual bootstrap. Chapter
-47 proves the unconditional bounded-radius and approximation results.
-The separate tensor-recovery theorem retains its explicit
-minimum-coverage premise.
+The
+\href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/advent-2026-working/RESULTS_AND_REMAINING_GAP.md\#a-universal-approximation-family-and-its-exact-search-requirement}{Euclidean
+prime-kernel reduction} transfers every target minimum to an original
+shortest word. Chapter 47 gives exact homogeneous search at a
+computable, input-dependent cost. A uniform quasipolynomial bound for
+that search remains open.
 
 \section{Abstract}\label{abstract}
 
@@ -435,12 +430,13 @@ objective, even when the canonical scales differ greatly. Actual Fourier
 samples then produce retained scalar or joint tag sections with explicit
 probability and determinant bounds; several of these sampling steps
 admit classical sampling algorithms. Growing ranks and numerical
-parameters are charged separately. Outside the proved exact windows, no
-general procedure is established to supply a protecting tensor metric or
-force useful original-word progress from a retained tag section. The
-manuscript therefore does not establish unrestricted exact SVP. These
-are analytical complexity bounds, not an implementation or a practical
-performance evaluation.
+parameters are charged separately. In Chapter 47 a linear-degree tensor
+section contains every shortest-word tag; a supplied representative can
+be decoded under explicit arithmetic conditions. A second construction
+turns all paths of a finite graph into genuine words and bounds the
+remaining search by the number of prefixes that certified residue tests
+cannot settle. These results give analytical costs; their practical
+performance has not been measured.
 
 \section{Unconditional results and the separate coverage
 premise}\label{unconditional-results-and-the-separate-coverage-premise}
@@ -8512,14 +8508,12 @@ arguments above give the complete coverage comparison.
 sampling
 interface}\label{canonical-filtration-vanishing-equations-and-the-quantum-sampling-interface}
 
-\textbf{WORKING CHAPTER 19 --- CANONICAL ALGORITHM UNFINISHED.} Sections
-1--6 below prove the elementary geometric, sampling and classical
-interfaces needed by the grade-nine unary construction. They reuse the
-completed ordinary quantum decoder chapters. They do not yet construct
-the canonical filtration in quasipolynomial time: the integral-form
-improvement, tensor algorithms and real-field tower needed for that
-construction are explicitly outstanding in Section 7. No unrestricted
-shortest-vector recovery is claimed.
+Sections 1--6 give the determinant geometry, ordinary quantum sampling
+interface and bounded-degree terminal used by the grade-nine unary
+construction. Section 5 shows how to supply samples to the verified
+canonical-filtration algorithm of
+\href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/advent-2026-working/EXACT_CANONICAL_FILTRATIONS_BY_ELEMENTARY_MODIFICATIONS.md}{Chapter
+31}.
 
 \section{1. Determinants belong to actual
 lattices}\label{determinants-belong-to-actual-lattices}
@@ -8745,15 +8739,14 @@ isolated sample, is what permits adaptive randomized rounding later.
 \section{5. Composing the sampler with a certified classical
 construction}\label{composing-the-sampler-with-a-certified-classical-construction}
 
-This section is a conditional composition lemma, not the missing proof
-of Find. Suppose a classical algorithm Find always returns only a
-deterministically verified canonical filtration, even for arbitrary
-sampling answers. Suppose that with the conditional Gaussian samples
-above it has expected at most A oracle calls and A other bit operations,
-and each call has ordinary rank at most R and input height at most B.
-For now count a cache access as one operation, and exclude its
-implementation from the counted cost. These are the properties that must
-be established for the actual construction.
+This section gives the sampling cost for a classical Find procedure with
+the following guarantees. Suppose a classical algorithm Find always
+returns only a deterministically verified canonical filtration, even for
+arbitrary sampling answers. Suppose that with the conditional Gaussian
+samples above it has expected at most A oracle calls and A other bit
+operations, and each call has ordinary rank at most R and input height
+at most B. For now count a cache access as one operation, and exclude
+its implementation from the counted cost.
 
 If C=2\textsuperscript{\{O(log}2(2R))\} poly(B) bounds the conditional
 expected counted cost of a call, including any fresh advice acquisition,
@@ -8775,9 +8768,9 @@ actual work under the hard cutoff. This argument does not infer a bound
 on the untruncated expected lookup time from a first-moment bound. A
 rigorous implementation must also bound deterministic work between
 coarsely clocked events and interrupt an unfinished advice computation.
-The actual Find construction supplies this in its every-initial-segment
-bound, primary Lemma D.5; that bound still needs exposition alongside
-Find. Polynomial overhead preserves the quasipolynomial form of the
+\href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/advent-2026-working/EXACT_CANONICAL_FILTRATIONS_BY_ELEMENTARY_MODIFICATIONS.md}{Chapter
+31} proves this bound for every initial segment of Find (primary Lemma
+D.5). Polynomial overhead preserves the quasipolynomial form of the
 final bound below.
 
 Only classical data need survive between completed sampling calls.
@@ -8893,22 +8886,23 @@ input height. Thus no general ideal-principalization or
 prescribed-generator theorem is needed for this terminal; neither a root
 nor a short unit was supplied.
 
-\section{7. The unfinished algorithmic
-obligation}\label{the-unfinished-algorithmic-obligation}
+\section{7. From the sampling interface to the canonical
+filtration}\label{from-the-sampling-interface-to-the-canonical-filtration}
 
-The completed proofs above explain what a first term does, how the
-existing quantum circuit answers the actual sampling requests, and how
-to acquire the bounded value list and finish the bounded-degree
-terminal. They do not yet establish the primary construction's
-hypotheses in Section 5. That requires the actual lattices of flag
-tensors, totally positive integral-form certificates, randomized
-rounding and integral-form improvement, the quantitative shape
-bootstrap, the real-field rank-two recursion, exact elementary
-modifications at the prime above two, and all
-original-height/every-execution bounds. Those are substantive proofs in
-primary Sections 15--24 and Appendices C--D. They cannot be replaced by
-a generic HSP, a cold Gaussian, a tensor-section oracle or the existence
-of the canonical filtration.
+The hypotheses of Section 5 are established in stages. Chapters 20--27
+construct the flag tensors and integral forms, then prove randomized
+rounding and form improvement.
+\href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/advent-2026-working/SHAPE_ERROR_POTENTIALS_AND_TWO_STAGE_CONTRACTION.md}{Chapter
+28} bounds the shape errors.
+\href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/advent-2026-working/TWO_STAGE_APPROXIMATION_AND_CANONICAL_POLYGON.md}{Chapter
+29} constructs Approx, and
+\href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/advent-2026-working/RANK_TWO_ORACLES_AND_FIELD_TOWER_INDUCTION.md}{Chapter
+30} supplies its recursive rank-two oracle over the real-field tower.
+\href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/advent-2026-working/EXACT_CANONICAL_FILTRATIONS_BY_ELEMENTARY_MODIFICATIONS.md}{Chapter
+31} uses elementary modifications at the prime above two to recover and
+verify the exact filtration, with bounds on heights and on the work in
+every initial segment. These proofs develop primary Sections 15--24 and
+Appendices C--D.
 
 The
 \href{https://github.com/anthropics/formal-math/blob/487d55985d80f85f6b749248c513ec43eae38336/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf}{primary
@@ -8920,7 +8914,7 @@ follows Definitions 9.5--9.7 and Lemma 9.6, using the
 bootstrap chapter}, SHA256
 46fa7ba3\allowbreak{}482be671\allowbreak{}128827f3\allowbreak{}2d7525e0\allowbreak{}44eba3ea\allowbreak{}63241625\allowbreak{}02c52e86\allowbreak{}6badb63a. The
 conditional complexity calculation is the content of Corollaries
-9.9--9.11. This chapter does not yet develop all Part 3 internals.
+9.9--9.11.
 
 Section 6's explicit Fourier enumeration is the earlier elementary
 supplier in
@@ -8937,16 +8931,14 @@ quantum-filtration theorem.
 canonical
 polygon}\label{actual-flag-lattices-and-integral-certificates-for-the-canonical-polygon}
 
-\textbf{WORKING CHAPTER 20 --- SMALL-FORM ACQUISITION UNFINISHED.} This
-chapter constructs the actual lattices of flag tensors, their compact
-bases and metrics, the linear maps needed to use those coordinates, and
-a sound finite verifier for integral-form certificates. It proves the
-geometric bounds certified by those forms. It does not yet acquire
-suitably small forms: the randomized improvement, shape bootstrap and
-real-field tower remain the next algorithmic obligation. The
+This chapter constructs the flag-tensor lattices, their compact bases
+and metrics, and a finite verifier for integral-form certificates. It
+proves the geometric bounds certified by those forms. The
 \href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/advent-2026-working/CANONICAL_FILTRATION_FOUNDATIONS_AND_SAMPLING.md}{preceding
-chapter} supplies the determinant geometry and the exact quantum
-sampling interface; no canonical-filtration oracle is assumed here.
+chapter} supplies the determinant geometry and quantum sampling
+interface.
+\href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/advent-2026-working/TWO_STAGE_APPROXIMATION_AND_CANONICAL_POLYGON.md}{Chapter
+29} uses the verifier after constructing the forms.
 
 \section{1. The real coefficient ring and its written
 arithmetic}\label{the-real-coefficient-ring-and-its-written-arithmetic}
@@ -9549,13 +9541,13 @@ is majorized with bound ss'. Conversely, from an integral form
 phi\textless=xT, any rational s\textgreater=x d\_nu makes (phi,sT,s)
 majorized. All associated compact matrices are constructed by Section 6.
 
-These identities are the initial algebraic properties needed for the
-improvement algorithm. They do not prove that a small majorized form
-exists at the desired scale, or that randomized rounding finds one.
-Those are separate forthcoming theorems.
+\href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/advent-2026-working/GAUSSIAN_ROUNDING_AND_INTEGRAL_FORMS.md}{Chapter
+23} uses these identities to round component majorants to an integral
+form.
+\href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/advent-2026-working/IMPROVEMENT_TRIALS_AND_CANONICAL_FORM_ITERATION.md}{Chapter
+27} proves the improvement step.
 
-\section{10. Original-height bounds and the remaining proof
-boundary}\label{original-height-bounds-and-the-remaining-proof-boundary}
+\section{10. Original-height bounds}\label{original-height-bounds}
 
 The arithmetic above has absolute polynomial bit overhead in its actual
 matrix dimensions and numerical l. Here are useful uniform height facts.
@@ -9584,17 +9576,14 @@ at most (((1+m)\textsuperscript{(delta}2)) beta)\^{}C for an absolute C.
 These facts also justify the logarithm/exponential precision and the
 finite verification bounds in Section 8.
 
-We have acquired the exact flag lattices, their metrics and compact
-maps, proved integral weak duality and certificate soundness, and given
-a verifier with an explicit slack and bit budget. What is not yet proved
-is the production of the small forms in (13): the specific weak Weyl
-filtrations and their sharp map norms, tensor-square flag-ideal
-identities, sampled rounding, form improvement, quantitative shape
-iteration and rank-two real-field recursion remain. None is replaced by
-the map-solving routine or by the existence of a positive integral form.
+\href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/advent-2026-working/INTEGRAL_PIERI_MAPS_AND_FLAG_POWER_EQUATIONS.md}{Chapter
+21} constructs the weak Weyl filtrations and proves their map norms.
+Chapters 22--28 use those maps for the tensor-square estimates, sampled
+rounding, form improvement and shape iteration. Chapters 29--30 combine
+those operations with the rank-two recursion to produce the small forms
+in (13).
 
-\section{Sources and scope of this
-draft}\label{sources-and-scope-of-this-draft}
+\section{Sources}\label{sources}
 
 The
 \href{https://github.com/anthropics/formal-math/blob/487d55985d80f85f6b749248c513ec43eae38336/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf}{primary
@@ -9603,9 +9592,7 @@ source} is pinned at anthropics/formal-math commit
 15, Sections 20.1--20.3, Appendix C.1--C.4, Proposition 24.1 and the
 operative compact-map constructions in D.1. Section 9 develops the
 stated elementary parts of 17.1. The two representation foundations in
-Section 3 remain explicitly named. The specific map-norm theorems and
-the full canonical algorithm remain under construction; the arithmetic
-and verifier do not substitute for acquiring small forms.
+Section 3 remain explicitly named.
 
 \chapter{21. Integral Pieri maps, weak Weyl filtrations and equations
 for flag
@@ -9615,11 +9602,9 @@ powers}\label{integral-pieri-maps-weak-weyl-filtrations-and-equations-for-flag-p
 the next algebraic part of the canonical-filtration construction. It
 constructs integral comparison maps, proves their exact norm bounds,
 acquires their rational matrices in compact coordinates, and proves the
-quadratic equations that recognize powers of exterior products. It does
-not yet construct the small integral forms needed by the
-canonical-filtration algorithm. In particular, the quantitative
-tensor-square error estimates, randomized form improvement and the
-\texttt{Find} algorithm remain subsequent work.
+quadratic equations that recognize powers of exterior products.
+\href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/advent-2026-working/QUANTITATIVE_FLAG_TENSOR_NORMS.md}{Chapter
+22} uses these maps to bound tensor-square errors.
 
 The two preceding chapters prove determinant geometry and the sampling
 interface, and then construct actual flag lattices and
@@ -10166,11 +10151,11 @@ omega\_g), which consists of symmetric tensors. Its composition with
 projection onto that space is therefore ordinary projection. This proves
 the Cartan assertion without changing its normalization.
 
-These statements supply exact component maps and integral comparison
-maps. They deliberately do not yet supply the sharper trace-norm and
-weighted-error constants needed when a bilinear form is rounded along
-this filtration. A positive scalar Pi\_alpha alone is not a substitute
-for those estimates.
+These statements supply the exact component maps and integral comparison
+maps.
+\href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/advent-2026-working/QUANTITATIVE_FLAG_TENSOR_NORMS.md}{Chapter
+22} proves the trace-norm and weighted-error estimates needed for
+rounding along the filtration.
 
 \section{9. Quadratic equations for a flag power, with a proof of the
 converse}\label{quadratic-equations-for-a-flag-power-with-a-proof-of-the-converse}
@@ -10341,8 +10326,8 @@ lattice changes. No bound on the number of bits of a later sampled or
 improved form has been assumed here; such a bound must be proved by the
 later algorithm that produces it.
 
-\section{11. A small example and the remaining
-construction}\label{a-small-example-and-the-remaining-construction}
+\section{11. A small example and the use of the comparison
+maps}\label{a-small-example-and-the-use-of-the-comparison-maps}
 
 Take delta=2, g=1 and m=1. The square U\_E tensor U\_E has two labels.
 The empty label is the symmetric square; alpha=(1) has nu(alpha)=(1,1),
@@ -10359,21 +10344,12 @@ nonzero symmetric quadratic tensor whose square lies in the fourth
 symmetric power is a scalar times a square of a vector; the ratio reader
 recovers the line without taking a square root in the coefficient field.
 
-The completed constructions are integral comparison maps, weak Weyl
-filtrations, their exact Pieri norm control, compact rational component
-matrices, and the equations and reader for the flag-power cone. They are
-useful inputs to the canonical-filtration algorithm, but they do not yet
-produce its small integral-form certificates. The following distinct
-obligations remain: the tensor-square trace-norm estimates and weighted
-error bounds of the primary Sections 21.2--21.6, including the
-quantitative square-root step; randomized rounding along the actual
-filtration; form improvement and its sampling analysis; the initial
-shape and precision bootstrap; and the real-field tower, exactification
-and history-dependent complexity estimates used by \texttt{Find} and the
-final canonical-filtration theorem. The already proved quantum
-Gaussian/advice construction supplies sampling when those algorithms
-request it. Neither a conditional certificate verifier nor the flag
-equations in this chapter is being treated as an acquisition oracle.
+Chapters 22--24 use the integral comparison maps and their Pieri norms
+for the tensor-square estimates of primary Sections 21.2--21.6,
+randomized rounding and the square-root step. Chapters 25--28 prove form
+improvement and control its sampling and shape errors. Chapters 29--31
+combine these bounds with the real-field tower and exactification to
+construct Find.
 
 \section{12. Provenance and exact
 scope}\label{provenance-and-exact-scope}
@@ -10396,9 +10372,9 @@ audit has SHA-256
 \texttt{bf9ab4e6\allowbreak{}27ab14ac\allowbreak{}bbdc19a1\allowbreak{}b67fed12\allowbreak{}251549a4\allowbreak{}df33df71\allowbreak{}af1dbc09\allowbreak{}a6f23729}.
 The published predecessor is
 \href{https://github.com/sashakolpakov/hooiwagen/blob/05ec3a79475ecc9af5f45c294a538b2261968019/manuscript/advent-2026-working/ACTUAL_FLAG_LATTICES_AND_INTEGRAL_CERTIFICATES.md}{Actual
-flag lattices and integral certificates}. This chapter is not a claim
-that the remaining \texttt{Find} development, or a general exact
-shortest-vector algorithm, has been completed.
+flag lattices and integral certificates}.
+\href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/advent-2026-working/EXACT_CANONICAL_FILTRATIONS_BY_ELEMENTARY_MODIFICATIONS.md}{Chapter
+31} gives the completed Find construction.
 
 \chapter{22. Quantitative flag-tensor norms and finite orbit
 bounds}\label{quantitative-flag-tensor-norms-and-finite-orbit-bounds}
@@ -10416,9 +10392,11 @@ The constructions remain attached to the actual lattices and metrics.
 The finite sets of orbit points below are existence statements used in
 estimates; no algorithm enumerating those sets is asserted or needed
 here. We acquire the rational component maps and explicit numerical
-bounds using the preceding chapter. We do not yet round a form, produce
-a small integral-form certificate, or prove the square-root step or the
-full canonical-filtration algorithm.
+bounds using the preceding chapter.
+\href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/advent-2026-working/GAUSSIAN_ROUNDING_AND_INTEGRAL_FORMS.md}{Chapter
+23} uses these estimates in rounding, and
+\href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/advent-2026-working/RANK_ONE_BOOTSTRAP_AND_SHAPE_SQUARE_ROOTS.md}{Chapter
+24} proves the square-root step.
 
 \section{1. The objects and the estimates to be
 proved}\label{the-objects-and-the-estimates-to-be-proved}
@@ -11222,8 +11200,8 @@ tensor of exponential size is part of the construction. No bit bound for
 a future sampled or improved form is inferred from these bounds; that
 must be supplied by the algorithm producing it.
 
-\section{11. What has been completed, and what
-remains}\label{what-has-been-completed-and-what-remains}
+\section{11. Tensor estimates used in
+rounding}\label{tensor-estimates-used-in-rounding}
 
 The exact chart kernel now has its hook-content coefficients. It yields
 the tensor rank and nuclear estimates (4), which yield finite common
@@ -11233,13 +11211,9 @@ O-valued correction maps. The explicit weights satisfy (20) under
 m\textgreater=2\textsuperscript{(delta}2), and the low-component and
 even-column maps satisfy (24), (26) and (28).
 
-This proves the quantitative flag-tensor part of the construction. The
-finite sets are used only through their uniform cardinality and norm
-bounds. The next unit must still prove the relevant rounding procedure,
-use these estimates to construct and improve small integral forms, and
-charge its success probabilities and original-height costs. The general
-square-root step of the primary Section 21.6 and the full Approx/Find
-development are not asserted here.
+The uniform cardinality and norm bounds on the finite sets enter the
+rounding procedure in Chapter 23. That chapter accounts for its success
+probability and the heights of all sampled forms.
 
 \section{12. Provenance}\label{provenance}
 
@@ -11277,9 +11251,10 @@ filtration into a positive integral form on the original module. The
 quantum operation is the previously constructed ordinary dual-Gaussian
 sampler. Every accepted output is checked by exact arithmetic. The
 chapter proves both the expected number of sampling calls and a
-simultaneous bit bound for the entire adaptive rounding history. It does
-not yet give the initial majorants, the improvement iteration, or the
-complete canonical-filtration algorithm.
+simultaneous bit bound for the entire adaptive rounding history.
+\href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/advent-2026-working/RANK_ONE_BOOTSTRAP_AND_SHAPE_SQUARE_ROOTS.md}{Chapter
+24} constructs the rank-one initial forms and proves the shape
+square-root step.
 
 The preceding algebraic unit constructs the integral comparison maps and
 the actual lattices on which we round. The quantitative tensor unit
@@ -11844,13 +11819,13 @@ unknown normalizer is used. The sampler handles the normalized law in
 (2) at the admitted width, and acceptance has probability at least one
 half.
 
-The subsequent canonical-filtration construction must still provide the
-component majorants, prove the tensor norm bounds used in (17), perform
-the shape/improvement iteration, and recover the exact polygon and
-sections. Those obligations are not consequences of the existence of
-(20). Once they are met, this chapter identifies the repeated
-Gaussian-sampling primitive as the quantum part of this rounding
-construction.
+\href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/advent-2026-working/QUANTITATIVE_FLAG_TENSOR_NORMS.md}{Chapter
+22} supplies the tensor norm bounds for (17). Chapters 24--29 construct
+the majorants and iterate their improvement.
+\href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/advent-2026-working/EXACT_CANONICAL_FILTRATIONS_BY_ELEMENTARY_MODIFICATIONS.md}{Chapter
+31} recovers the exact canonical polygon and its sections. Repeated
+ordinary Gaussian sampling is the quantum step in the rounding algorithm
+proved here.
 
 \section{Sources and exact scope}\label{sources-and-exact-scope-4}
 
@@ -11877,9 +11852,9 @@ forms}\label{powering-rounded-square-roots-and-initial-integral-forms}
 the preceding integral rounding algorithm with the acquired tensor maps.
 It gives an unconditional construction of a small integral form on every
 rank-one real cyclotomic lattice, and the general square-root operation
-on actual flag lattices. These are building blocks of the
-canonical-filtration algorithm; the improvement iteration and exact
-section acquisition remain to be developed.
+on actual flag lattices.
+\href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/advent-2026-working/IMPROVEMENT_TRIALS_AND_CANONICAL_FORM_ITERATION.md}{Chapter
+27} uses these operations in the improvement iteration.
 
 Throughout, E is the totally real dyadic field of degree N, O its ring
 of integers, and metrics use the normalized trace tr=Tr\_(E/Q)/N. All
@@ -12199,14 +12174,13 @@ theorem transports available majorants from shapes at most 2nu back to
 nu while approximately halving their logarithmic size. Both operations
 have an actual algorithm and an original-height bound.
 
-What remains is to coordinate these operations with the rectangular
-tensor equations. The later improvement step must either lower a
-majorant further or return a saturated original section with a proved
-degree. It must also choose initial shapes, bound the total number of
-calls, and reconstruct the exact canonical polygon. Those are additional
-proofs, not consequences of the square-root recurrence alone. No claim
-about a minimum-bearing equation bank for unrestricted exact SVP is made
-here.
+\href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/advent-2026-working/IMPROVEMENT_TRIALS_AND_CANONICAL_FORM_ITERATION.md}{Chapter
+27} coordinates these operations with the rectangular tensor equations:
+each successful improvement lowers a majorant or returns a saturated
+section of proved degree. Chapters 28--30 choose the shapes and bound
+the number and cost of calls.
+\href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/advent-2026-working/EXACT_CANONICAL_FILTRATIONS_BY_ELEMENTARY_MODIFICATIONS.md}{Chapter
+31} recovers the exact canonical polygon.
 
 \section{Sources and scope}\label{sources-and-scope-1}
 
@@ -13659,11 +13633,13 @@ hypothesis in a probabilistic lemma, not a promised input condition for
 the final algorithm. The improvement procedure uses its contrapositive
 together with independently verified outputs: it either obtains a
 positive integral form, or accumulates linear equations retaining the
-relevant high-degree flag line. The probability of actual progress and
-the recursive construction of the rank-two oracle remain to be developed
-in the subsequent chapters. None of the arguments above asserts that an
-arbitrary original shortest vector receives appreciable probability
-under D.
+relevant high-degree flag line.
+\href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/advent-2026-working/IMPROVEMENT_TRIALS_AND_CANONICAL_FORM_ITERATION.md}{Chapter
+27} bounds the probability of progress, and
+\href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/advent-2026-working/RANK_TWO_ORACLES_AND_FIELD_TOWER_INDUCTION.md}{Chapter
+30} constructs the rank-two oracle. None of the arguments above asserts
+that an arbitrary original shortest vector receives appreciable
+probability under D.
 
 \section{7. Source correspondence}\label{source-correspondence}
 
@@ -14517,9 +14493,9 @@ case of zero improvement steps.
 For fixed delta and quasi-polynomial D, the preparation and
 outside-oracle factors are quasi-polynomial in N with a fixed polynomial
 dependence on the original beta. For growing rank the displayed factors
-must be retained. The separate tower induction is needed to substitute
-an actual T\_2. No statement about the complete canonical or
-shortest-vector algorithm is imported from that unfinished dependency.
+must be retained.
+\href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/advent-2026-working/RANK_TWO_ORACLES_AND_FIELD_TOWER_INDUCTION.md}{Chapter
+30} supplies the tower induction and the actual cost T\_2.
 
 A deterministic clock at a fixed multiple of the bound in (33), when
 that bound is available, returns a recognized failure on timeout with
@@ -14530,8 +14506,8 @@ with fresh internal randomness is justified by the same conditional
 contracts. There is no uncharged successful-branch probability or
 Gaussian normalizer in this argument.
 
-\section{12. Source correspondence and remaining
-obligations}\label{source-correspondence-and-remaining-obligations}
+\section{12. Source correspondence and use in
+Approx}\label{source-correspondence-and-use-in-approx}
 
 The primary source is
 \href{https://github.com/anthropics/formal-math/blob/487d55985d80f85f6b749248c513ec43eae38336/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf}{Quasi-polynomial
@@ -14553,14 +14529,15 @@ anti-concentration facts come from the earlier
 \href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/advent-2026-working/GAUSSIAN_ROUNDING_AND_INTEGRAL_FORMS.md}{Gaussian
 rounding chapter}.
 
-The remaining algorithmic dependency is primary Section 23: the rank-two
-oracle over E is to be constructed through the lower field, with its own
-conditional cost and height proof. The assembly of these improvements
-into Approx/Find and the complete canonical-filtration exposition is
-also outside this unit. The present theorem is the conditional
-improvement mechanism, with sound outputs and fully charged trials; it
-is not an all-input first-word selection claim for a separate
-coefficient bank.
+\href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/advent-2026-working/RANK_TWO_ORACLES_AND_FIELD_TOWER_INDUCTION.md}{Chapter
+30} constructs the rank-two oracle over E by induction through the lower
+field and proves its conditional cost and height bounds (primary Section
+23).
+\href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/advent-2026-working/TWO_STAGE_APPROXIMATION_AND_CANONICAL_POLYGON.md}{Chapter
+29} uses the improvement procedure in Approx, and
+\href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/advent-2026-working/EXACT_CANONICAL_FILTRATIONS_BY_ELEMENTARY_MODIFICATIONS.md}{Chapter
+31} uses Approx in Find. Selecting a shortest word from a separate
+coefficient bank requires its own coverage argument.
 
 This manuscript was prepared by full static source reads and analytical
 proof checking. No mathematical program, numerical experiment, test,
@@ -34459,11 +34436,187 @@ affine solve is assumed affordable.
 \href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/research-audits/global-unconditional-audit-2026-12-06/ACTUAL_PROJECTION_FIBERS_VALUE_GRIDS_AND_NATIVE_AGGREGATION.md}{Exact
 fibers, value grids and native aggregation}
 
-The remaining all-input question is whether the marked Gram supplies an
-affordable chart or family of charts covering at least one minimum, or
-another section optimizer with comparable cost. The compact
-representation applies at every normalized minimum. The coverage test
-establishes exactness on the runs where it passes.
+\subsection{A shortest-vector tag below the tensor determinant
+scale}\label{a-shortest-vector-tag-below-the-tensor-determinant-scale}
+
+There is an input-defined tensor section that contains every first,
+including at large normalized minimum. Let \(L\) have ordinary rank
+\(N\ge128\), rational metric \(G\), and an integral isometry \(U^2=-I\);
+take \(U=J^{n/2}\) for a dyadic module. Put \(k=16N\),
+\(g(L)=(\det G)^{1/N}\), and take the \textbf{integral intersection}
+\(S_-=L^{\otimes k}\cap\operatorname{Sym}^k(L_{\mathbb R})\cap\ker(U^{\otimes k}+I)\).
+If \(x\) is shortest, its tag \(z_x=x^{\otimes k}-(Ux)^{\otimes k}\) has
+squared norm \(2\mu^k\), since \(x\perp Ux\). Every such tag lies below
+the computable cap \[
+        T=2(5N/18)^k(\det G)^{16}<g(S_-).
+\] The canonical prefix of \(S_-\) through \(T\) is therefore nonzero
+and proper. Its complementary quotient has least squared slope greater
+than \(T\), so no through-cap tag can project nontrivially there.
+
+Here is the determinant calculation. In the cubic lattice the primitive
+basis of the integral symmetric intersection sums the distinct orderings
+of each multiplicity \(\alpha\), \(|\alpha|=k\); its squared length is
+\(w_\alpha=k!/\prod_i\alpha_i!\). Put \(D=\binom{N+k-1}{k}\) and
+\(J=(\prod_\alpha w_\alpha)^{1/D}\). For a uniform weak composition,
+\(a=\alpha_i\) has mean \(c=k/N\) and \(\mathbb E[a(a-1)]\le2c^2\). The
+bound \(\log(a!)\le(a+1)\log(a+1)-a\) and Jensen's inequality weighted
+by \(a+1\) give \(J^{1/k}\ge k/(2c+1)^{1+1/c}\ge4N/11\). Choose a
+Gaussian integer basis of \(L\); \(U\) exchanges each real pair up to
+sign. Its \(F=\binom{N/2+k/2-1}{k/2}\) fixed multiplicities have
+positive sign. Each remaining pair gives a primitive negative difference
+with squared length \(2w_\alpha\). Since \(D\ge F^2\) and
+\(w_\alpha\le N^k\), the cubic negative squared determinant scale to the
+power \(1/k\) is at least \((4N/11)(4/11)^{1/(F-1)}\ge10N/33\). A
+Hermitian change of metric multiplies that scale by \(g(L)^k\):
+permutation of the Gaussian axes gives every singular scale the same
+determinant exponent. Finally Minkowski's Euclidean ball bound gives
+\(\mu/g(L)\le4((N/2)!)^{2/N}/\pi<5N/18\). This proves both cap
+inequalities. The sector has rank \((D-F)/2\), exponential in \(N\); an
+expanded basis for the sector already exceeds the desired clock. Smaller
+ordinary dimensions can be solved by fixed-dimensional SVP.
+
+\textbf{A physical test and its preparation cost.} In degree two the
+actual negative section consists of integral symmetric \(A\) with
+\(UAU^\mathsf{T}=-A\). Write \(T_A=G^{1/2}AG^{1/2}\) and
+\(E=\|T_A\|_{\rm HS}^2\). A rank-two support saturates to a Gaussian
+line with basis \(w,Uw\); in that basis \(A\) has entries \(a,b,b,-a\).
+Thus \(E=2(a^2+b^2)q(w)^2\). The least rank-two energy is \(2\mu^2\),
+and saturating an exact support followed by binary SVP reads its
+shortest word.
+
+Higher ranks can be tested without expanding a tensor power. Suppose
+\(0<E\le2B^2\), \(\mu\le B\le F_0\mu\). Eigenvalues of \(T_A\) occur in
+pairs \(\pm\lambda_i\); put \(p_i=2\lambda_i^2/E\). In rank \(2s\) the
+product of the absolute nonzero eigenvalues is at least
+\((\mu/(2s))^{2s}\): in a primitive support basis it is the support Gram
+determinant times a nonzero integer, and the Hermite bound applies
+there. Hence for \(s\ge2\), AM--GM on all but the largest \(p_i\) gives
+\(1-\max p_i\ge(F_0N)^{-4}\). On three copies of the normalized
+vectorization of this same tensor, project the three left registers to
+their exterior cube. The probability is the third elementary symmetric
+polynomial of the left spectrum \(p_i/2,p_i/2\). It is zero for rank two
+and at least \(1/[16(F_0N)^4]\) in higher rank: if the largest
+\(p_i\ge1/2\), use the terms containing both copies; otherwise three
+independent spectral samples are distinct with probability at least
+\(3/8\). Each test uses six signed permutations. Repetition on disjoint
+triples gives exponential suppression for each higher-rank label.
+Preparing the copies, or selecting a rank-two plane carrying an original
+first, has a separate cost.
+\href{https://arxiv.org/abs/1501.05028}{O'Donnell and Wright,
+\emph{Quantum spectrum testing}, §6}
+
+On the physical symmetric \(k=16N\) registers one can instead measure
+harmonic order using the sum over register pairs of projections onto
+\(N^{-1/2}\sum_i|ii\rangle\), in physical orthonormal coordinates. On
+radial order \(j\) its eigenvalue is \(2j(k-j+N/2-1)/N\), by tracing one
+pair in a radial power times a harmonic polynomial. A uniform
+superposition of pairs and the individual pair reflections block-encode
+the sum divided by \(\binom{k}{2}\). Adjacent eigenvalues have
+inverse-polynomial separation, so phase estimation and uncomputation
+resolve the order to error \(\epsilon\) with
+\(\operatorname{poly}(N,\log(1/\epsilon))\) gates. For even \(l\) the
+pure-power weight in harmonic order \(l\) is at most its dimension times
+\(w_0=\prod_{a=0}^{k/2-1}(2a+1)/(N+2a)\), by the sphere moment formula.
+Splitting the product into lengths \(N/2,N/2,N,2N,4N\) gives
+\(w_0<(33/100)^N\). The top harmonic weight is
+\((N-2)_k/[2^k((N-2)/2)_k]\le(2/3)^{15N+2}\), with \((a)_k\) the rising
+factorial. There are at most \(3^N\) firsts by reduction modulo \(3L\).
+After identifying quarter-turn orbits, distinct normalized tags have
+inner product at most \(2^{-k}\) in absolute value, since the absolute
+correlations of distinct firsts up to sign are at most \(\mu/2\). Their
+Gram is at least \(I/2\). Thus keeping only orders \(l_0<l<k\) loses
+exponentially small squared norm uniformly on their span for
+\(l_0=o(N/\log N)\). This is a Hilbert-space projection. An integral
+representative and a first-bearing input state require separate
+constructions.
+
+\textbf{Reading a supplied integral fiber.} There is a classical
+polynomial-time decoder at this same degree for an integral unimodular
+\(G\). Let \(Q=G^{-1}\), \(j=(k-2)/2\), and let \(W_j(H)\) put a
+negative harmonic quadratic \(H\) into two slots and pair the remaining
+slots with \(Q\), summing all choices and pairings. Define \(K\) by
+intersecting the \emph{rational image} of \(W_j\) with the integral
+tensor lattice. Its Gram multiplier is \(c_2=k!(N/2+2)_j/(2j!)\), by
+repeated application of the Laplacian to \(\|y\|^{2j}H(y)\). One must
+allow denominators in the quadratic parameter of \(K\).
+
+For clarity, a denominator that works at every input is
+\(D_2=17N(16!)^{N/2}\). To see this, take a primitive integral \(H\) and
+compute the content of \(W_j(H)\) locally. Over an unramified quadratic
+extension, group \(Q\) into hyperbolic planes at odd primes and into
+unit lines and hyperbolic planes at two. At two an even unimodular
+binary block acquires an isotropic vector by lifting a simple quadratic
+root over \(\mathbb F_4\); adjusting its dual partner by half the
+partner's even norm gives a hyperbolic pair. At the balanced
+multiplicity sixteen per coordinate the full pairing coefficient is, up
+to a unit, \(B_0=(15!!)^{s}(16!)^r\) for \(s\) lines and \(r\) planes.
+Its derivative in direction \(H\) vanishes by trace zero. Changing two
+multiplicities to seventeen and fifteen singles out off-block entries
+with factor \(17B_0\) and within-plane diagonal entries with
+\(17B_0/2\), up to units. Transferring two copies between lines, or one
+pair between blocks, gives the differences of their normalized block
+scalars with factors \(17B_0/15\) or \(17B_0/16\). These factors follow
+by choosing which two slots receive \(H\) and pairing the remaining
+slots. Trace zero is the sum of the normalized scalars weighted by their
+block dimensions. Primitivity therefore bounds the content valuation by
+\(v_p(17NB_0)\le v_p(D_2)\). This proves \(D_2H'\) integral for every
+parameter \(H'\) of \(K\).
+
+One can actually compute \(K\) on this denominator. For each prime power
+in \(D_2\), congruence-reduce \(Q\) to unit lines and determinant-unit
+pairs. Inside a pair the pairing numbers satisfy
+\(M_{u,v}=(u-1)Q_{11}M_{u-2,v}+vQ_{12}M_{u-1,v-1}\), with the analogous
+recurrence when \(u=0\) and \(M_{0,0}=1\). For a local multiplicity
+\(\alpha\) use coefficients \(\binom{\alpha}{\beta}M_{\alpha-\beta}\) of
+the feature variables of degrees \(|\beta|\le2\); \(\beta\) records the
+slots reserved for \(H\). Multiply across blocks, truncate above degree
+two, and retain module generators of the resulting coefficient rows at
+each total multiplicity up to \(k\). These updates are linear, hence
+preserve every coefficient test on \(H\) modulo the prime power. The
+number of features is \(O(N^2)\); CRT and Hermite normal form give
+exactly the parameters with integral image. The factors of \(D_2\) are
+found by trial division through \(\max(17,N)\).
+
+Supply a representative \(T_0\) with exact norm and radial quadratic
+projection, for example a written sum of tags, whose contractions and
+pairings are powers of original inner products. In \(T_0+K\) the low
+parameters have fixed component residues in any integral dual frame
+after multiplication by \(D_2\). Ordinary LLL on the unimodular dual
+gives a basis of squared lengths at most \(\tau^2=2^{N-1}\): the last
+squared Gram--Schmidt length is at most one by the integral prefix
+determinant, and preceding squared lengths grow by at most two per step.
+The dual norm squared of each scaled quadratic reading is at most
+\(D_2^2\tau^4/c_2\). At the cap above, \(4TD_2^2\tau^4<c_2\); using
+\(k!\ge(k/e)^k\) and \(16!\le16^{16}\), it suffices that
+\((6/5)^{16N}>16(17N)^2\tau^4\), which holds for \(N\ge128\). Each
+reading is therefore determined by its centered residue. Reject
+half-integers, solve for the unique quadratic parameter, then test the
+exact difference lattice and the norm, whose high component is
+unchanged. This decides every supplied fiber through the cap. For a
+first tag its degree-two projection is proportional to
+\(xx^\mathsf{T}-(Ux)(Ux)^\mathsf{T}\); binary reduction on its saturated
+support returns a first. The clock includes the length and exact
+arithmetic costs of the supplied representation.
+
+There is a shorter reader when the high representative is an arithmetic
+circuit for a homogeneous polynomial
+\(P(y)=a[(x^\mathsf{T}y)^k-((Ux)^\mathsf{T}y)^k]+(y^\mathsf{T}Qy)^2R(y)\),
+\(a\ne0\). It applies to rational positive \(G\). At the two roots of
+\(Q_{00}+2Q_{0i}t+Q_{ii}t^2\), the gradient at \(e_0+te_i\) belongs to
+the complex span of \(x,Ux\). These conjugate points over all \(i>0\)
+span the ambient space, so some gradient is nonzero. Its rational field
+components give a nonzero vector of the desired plane; adjoining its
+\(U\)-image and saturating recovers the plane. Automatic differentiation
+in the separate quadratic fields costs polynomial work in the circuit
+size, degree and actual evaluation bit heights. For a written bank of
+\(s\) quadratic forms \(B_j\), the chain rule puts those components for
+\emph{any} polynomial in the bank in
+\(\operatorname{span}_{\mathbb Q}\{B_je_0,B_je_i\}\). Solving SVP on its
+sum with its \(U\)-image costs \(N2^{O(s)}\operatorname{poly}(\beta)\)
+for all these sections, also when none contains a first. These readers
+make the remaining acquisition question precise: which original inputs
+yield an affordable representative or bank meeting the first-tag
+condition?
 
 \section{19K. Connected supports, acquired banks and an original-grade
 cutoff}\label{k.-connected-supports-acquired-banks-and-an-original-grade-cutoff}
@@ -34992,62 +35145,227 @@ open.
 \href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/research-audits/dyadic-single-row/ALL_SCORE_FIBERS_OF_ONE_SHORT_ORDINARY_ROW_AT_A_LINEAR_MINIMUM.md}{All
 scores of one ordinary row}
 
+\section{19O. Exact shortest-word search on a calibrated score
+graph}\label{o.-exact-shortest-word-search-on-a-calibrated-score-graph}
+
+Two different paths can give the same squared length. A count modulo a
+prime can then cancel both paths. We use finite-field linear algebra to
+select a \emph{witness} in each residue class, and ordinary rational
+flows to bound what any competing witness could cost.
+
+\textbf{The search bound.} Write \(n\) for the field degree, \(r\) for
+the fixed native rank, \(N=rn\), and \(\beta\) for the original bit
+length. Let \(H\) be the positive integral working Gram,
+\(d(x)=x^\mathsf{T}Hx\), and \(\mu_H\) its nonzero minimum. One can use
+the original integral form when a suitable small prime is available. On
+arbitrary rational inputs first use
+\href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/MARKED_SVP_HEIGHT_COMPRESSION.md}{marked
+SVP height compression}, whose minimizing words lift to original
+minimizers. The construction below computes from the input a
+nondecreasing bound \(T(t)\) on the number of nodes tested at integer
+threshold \(t\). After the fixed-rank frame acquisition the
+deterministic search costs \[
+  2^{O_r(\log^2(2N))}\operatorname{poly}(\beta)\,[1+T(\mu_H)] .
+\] Bounded-error quantum search replaces the bracket by its square root.
+The exponent on \(\beta\) is fixed. The bound includes unsuccessful
+queries, and \(T(\mu_H)\) can be large.
+
+\textbf{A graph whose every path gives a lattice word.} For field degree
+one, ordinary fixed-dimensional SVP directly solves the problem. Assume
+henceforth that the dyadic degree is at least two. Take an odd prime
+\(p\equiv-1\bmod 2n\) at which \(H\) is nonsingular, larger than
+\(K_0=\max(2,\lfloor c\log(2N)\rfloor)\) for a fixed \(c\). After
+compression \(\log|\det H|\) is polynomial in the initial dimension.
+Refine the prime progression modulo a larger power of two with more than
+\(K_0+\log_2|\det H|\) reduced lifts. Linnik's theorem gives a prime of
+polynomial size in each lift, so scanning the original progression finds
+a suitable prime in polynomial work. Modulo \(p\) the cyclotomic ring is
+a product of quadratic fields with conjugation equal to Frobenius.
+Relative to the coefficient dot product, the invariant Gram on each
+factor is a nonsingular Hermitian matrix. Orthogonalization and
+surjectivity of the quadratic-field norm give its factorization
+\(C^*C\); finite-field scans and CRT recover all the factors. In the
+\href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/TIGHT_ORBIT_READINGS.md}{tight
+integral orbit frame}, round each row in its prescribed coset modulo
+\(p\) times the short dual sublattice. Increasing the frame scale by
+\(p\) preserves its relative rounding bound. This produces a square
+reading \(A\) with \(A^\mathsf{T}A\equiv H\bmod p\) in original integral
+coordinates, and a known polynomial bound \(K\) on the absolute readings
+of every word through the incumbent.
+
+A layered graph may simply read all tapes
+\(y\in[-K,K]^N\cap\mathbb Z^N\), keeping one counter for
+\(\|y\|^2\bmod p\). It may instead enforce specified rotation windows or
+correlation sums, provided every uncached first still occurs on at least
+one graph and their construction costs are included. Keep one branch for
+each final residue \(j\). Discard tapes zero modulo \(p\): a shortest
+word is primitive and \(A\) is invertible modulo \(p\).
+
+In the row coordinates of \(A\) the full integral dual contains
+\(\mathbb Z^N\). Clearing denominators and taking reduced triangular
+Hermite normal form gives a full dual basis \(F\) with
+\(|(FA^{-1})_{ij}|\le1\). For a dyadic \(b>4NK\) of this order set
+\(P=\operatorname{nint}(bFA^{-1})\) entrywise, and \(C=FA^{-1}\bmod p\).
+With a fixed nearest-integer tie rule and centered residues
+\([\,\cdot\,]_p\), compute \[
+ z_0=\operatorname{nint}(Py/b),\qquad z=z_0+[Cy-z_0]_p,\qquad W(y)=F^{-1}z .
+\] Every output is integral in the original lattice basis. On \(y=Ax\)
+the rounding error before the first nearest-integer operation is at most
+\(NK/(2b)<1/8\), so \(W(Ax)=x\) throughout the box. On all tapes
+\(AW(y)\equiv y\bmod p\). Thus every retained path produces a nonzero
+word of grade \(d(W(y))\equiv j\bmod p\). Minimizing over all branches
+and the cache recovers a first. A repaired word can have different
+rotation correlations from its tape.
+
+\textbf{Individual residue witnesses.} Write
+\(d(W(y))=\sum_\alpha D_\alpha\) by expanding the integral quadratic
+form in \(z\). Each term is an endpoint lookup on at most four additive
+counters: for each of two coordinates, an integer entry of \(Py\) and an
+entry of \(Cy\bmod p\). Their numerical ranges are polynomial in \(N\),
+including at intermediate steps. For each prime \(\ell\le K_0\), take
+its largest power \(m\le K_0\). Over \(\mathbb F_\ell[X]/(X^m)\), the
+indicator of grade \(a\bmod m\) on a \emph{single} path is \[
+ [X^{m-1}]\,(1+X)^{m-1-a}\prod_\alpha(1+X)^{[D_\alpha]_m},
+ \qquad 0\le a<m .
+\] Indeed \((1+X)^m=1\), and just the canonical exponent \(m-1\)
+contributes. Writing each factor as one plus a multiple of \(X\), at
+most \(m-1\) nonconstant factors survive in any summand. Their counter
+graphs give a direct-sum linear representation of size \(N^{O_r(m)}\)
+times the base graph size. For any signed rational additive edge price
+\(L\), at each vertex extend the incoming rows of this representation
+and retain a basis greedily in order of actual prefix price, with path
+pointers. Below every price cutoff these rows span all incoming rows
+below that cutoff. A common next edge preserves the span property. Hence
+the cheapest retained terminal row on which the indicator is nonzero
+gives the actual least-\(L\) path in the bin; an empty bin is detected
+exactly. The proof also applies after fixing a prefix or tracking one
+additional pair of coordinates.
+
+There is already a stopping test using these individual witnesses. Let
+\(Q=\prod m\) and suppose the width of \(d-L\) on this branch is at most
+\(w\). If the returned paths have \(s\) distinct grades and
+\(Q>\max(1,w/p)^s\), their least grade is exact. Indeed, for a missed
+minimum \(\gamma\), the witness in its bin at each \(m\) would have
+grade \(d_m>\gamma\) with \(m\mid(d_m-\gamma)/p\le w/p\). Each pairwise
+coprime \(m\) divides one of at most \(s\) positive integers, forcing
+their product to be at least \(Q\).
+
+\textbf{Joint lower bounds and exact readout.} Let
+\(Q=\operatorname{lcm}(1,\dots,K_0)=\prod m\). Here \(Q\le 2^{4K_0}\),
+by iterating
+\(\operatorname{lcm}(1,\dots,2u)\mid\operatorname{lcm}(1,\dots,u)\binom{2u}{u}\)
+to the next power of two. For each \(R\bmod Q\), each term \(\alpha\),
+and each \(m\), take the convex hull of the lifted path-edge vectors
+whose \emph{whole grade} is \(j+pR\bmod m\). Give all lifts a common
+terminal and record the endpoint term on the last arc. The individual
+selector optimizes every lifted-edge price on its hull, including a
+zero-price emptiness test. Use one unit marginal \(u_\alpha\) in the
+intersection of these hulls over \(m\); synchronize all their
+projections to a single base-edge flow \(f\). Minimize the sum of the
+terminal term costs, denoted \(\mathcal D(u)\). Each actual joint path
+is feasible. Set \(b_R=+\infty\) on infeasibility; otherwise round the
+optimum \(\lambda_R\) upward to the first positive member of
+\(j+pR+pQ\mathbb Z\) at least \(\lambda_R\). Exact rational optimization
+and separation apply also in the relative affine hull: all constituent
+vertices are zero-one vectors of the written edge dimension, giving
+polynomial facet bit bounds by minors. All sectors and failed solves fit
+the stated prefactor.
+\href{https://link.springer.com/book/10.1007/978-3-642-78240-4}{Grötschel,
+Lovász and Schrijver, §6.4}
+
+An optimum can itself give a word. Write \(t_v\) for the common
+through-flow at a vertex of its positive support. Find a
+source-to-terminal path \(P_*\) maximizing \[
+       \theta(P)=\sum_{e\in P}f_e-\sum_{v\ {\rm internal\ to}\ P}t_v
+\] by the acyclic longest-path recurrence. The least mass of \(P\) in
+any decomposition of \(f\) is \(\max(0,\theta(P))\). At each internal
+vertex, at most \(t_v-f_e\) of the designated prefix can leave by
+another edge. Routing that prefix to all available alternative capacity
+first, then routing the remaining flow, attains each lower bound in
+topological order. If \(\theta(P_*)>0\), every eligible decomposition
+thus contains this \emph{same} path. The lifts are deterministic. Its
+unit tuple is feasible, and subtracting the forced mass of that tuple
+and renormalizing preserves membership in every hull and every common
+marginal. For mass one the tuple already equals the path. Optimality in
+either case gives \(d(W(P_*))=\lambda_R\). This argument covers positive
+simplex supports and can also decide nonsimplex supports. Always verify
+the word. Alternatively, when the complement selectors certify that
+every supported path meets every bin, route by the outgoing-flow
+probabilities. Compute its mean grade \(Y\) on the pair graphs and
+descend by conditional means. If \(Y<b_R+pQ\), the resulting path
+attains \(b_R\).
+
+\textbf{Paying for the unresolved prefixes.} Form the set
+\(\mathcal U=\bigcup_{b_R<\infty}(b_R+pQ\mathbb Z_{\ge0})\) at each
+root. If it misses \([1,t]\), reject the graph. For each surviving
+progression let \(g_R\) be its largest term through \(t\). For each
+\(m\) find the first \(u\in\mathcal U\) strictly greater than \(g_R\)
+with \(u\equiv g_R\bmod pm\). Let \(c(t)\) be the minimum over these
+\(R\) of the maximum over \(m\) of \(u-g_R\). A full period always
+suffices. Integer division on the \(Q\) progressions computes all gaps.
+Increasing \(t\) can only decrease \(c(t)\), since
+\(\mathcal U+pQ\subseteq\mathcal U\). For a descendant minimum
+\(\gamma\le t\), shifting any larger attainable grade in its bin by
+\(g_R-\gamma\), a nonnegative multiple of \(pQ\), proves that one bin
+separates \(\gamma\) from every higher grade there by at least \(c(t)\).
+
+At a literal prefix let \(X\) range over synchronized unit suffix flows
+on the four-counter graphs, starting at its actual counters; write
+\(f(X)\) for the common base flow. Reject if
+\(\min\mathcal D(X)>\tau=j+p\lfloor(t-j)/p\rfloor\). The best width of
+the residual \(\mathcal D-L\) over all additive prices is \[
+     w=\max_{f(X)=f(Y)}(\mathcal D(X)-\mathcal D(Y))
+\] by linear-programming duality. If \(w<c(t)\), run the individual
+selectors with the width-minimizing additive price returned by the dual
+program and reprice their witnesses: one attains any branch minimum
+through \(t\). Using the least-squares price instead also succeeds if
+its unnormalized squared error is below \(c(t)^2/2\), by the two-path
+Cauchy inequality. Exact moments for this fit use pairwise products of
+the endpoint lookups. A literal terminal is checked directly.
+
+At each vertex \(v\) count the initial counter tuples over all prefixes
+separately for each pair graph by forward transfer. In a rational
+program take three suffix-flow families \(X,Y,Z\) of mass \(h\), with
+the same initial supplies, bounded in each pair and tuple by these
+counts. Each family has synchronized base flow, and \(f(X)=f(Y)\).
+Maximize \(h\) subject to \[
+       \mathcal D(X)-\mathcal D(Y)\ge c(t)h,\qquad \mathcal D(Z)\le\tau h .
+\] Each split prefix contributes three unit witnesses, so their sum is
+feasible and the optimum \(h_v(t)\) bounds their number at \(v\). Also
+let \(S_v\) be the squared error of the root fit summed over complete
+paths visiting \(v\). Distinct prefixes there have disjoint completions
+and refitting can only reduce error. Consequently one may take \[
+ T(t)=1+\#\{\text{root branches}\}
+  +\sum_{\text{live branches}}\sum_v\deg^+(v)
+      \min\{\lfloor h_v(t)\rfloor,\lfloor 2S_v/c(t)^2\rfloor\}.
+\] The floors bound integer split counts; the outdegree pays for
+unsuccessful children. This bound increases weakly with \(t\). Double a
+budget, bisect for its largest affordable threshold up to the incumbent,
+and test that threshold. Upon success, search below it with the same
+budget and recover a verified word at the least successful grade. The
+first budget covering \(T(\mu_H)\) suffices. For the quantum version use
+bounded-depth backtracking, charge binary expansion of the outgoing
+choices, and recompute each node's rational tests reversibly. Allocate
+joint confidence to setup, threshold tests and witness recovery. The
+polynomial in depth is absorbed in the prefactor. The remaining
+quantitative question is how large this computable tree bound can be at
+the actual minimum. \href{https://arxiv.org/abs/1509.02374}{Montanaro,
+\emph{Quantum walk speedup of backtracking algorithms}}
+
 \section{20. The acquired workflow and original minimum
 search}\label{the-acquired-workflow-and-original-minimum-search}
 
-The inputs specify a finite computation. The following version retains
-unresolved outcomes rather than treating them as original infeasibility.
-
-\begin{verbatim}
-Acquire the actual affine source, original metric and permitted row bank.
-Pool first-only exceptions; fix valid predicates, physical order and budgets.
-Choose the structural comparison point and radial budget before energy search.
-On an original marked module of fixed native rank, independently run Section 19I:
-    record each completed exact-list cap and its completeness confidence;
-    retain the physical approximation vectors and their separate length guarantee;
-    never treat a timeout or a smaller completed cap as an empty requested cap.
-On a paid packet envelope, run Section 19K's monotone budget test and final search:
-    retain an exact minimum or an empty nonzero ball only through its acquired cutoff.
-On a verified Section 19M score-menu certificate, list the actual affine cap:
-    charge row acquisition, tuple count and the full squared score budget.
-Use Section 19L's compatible-label or difference-map terminal only at its measured cost.
-After ordinary readings, use Section 19N on the actual integral fiber:
-    charge its determinant and incoming index;
-    return a complete exact list when the real and integral quotient costs
-    leave the stated fixed residual cap; otherwise retain only its approximation.
-For each paid branch and queried original grid grade U:
-    If the actual marked source and cap satisfy Section 19H for the chosen fixed r,C:
-        run Section 19H's complete affine list with declared completeness confidence;
-        retain the verified words and that complete-list outcome.
-    Else if the source is unary and U <= R_epsilon(N) times its original g:
-        run Section 19E's complete growing-radius list with declared confidence;
-        retain the verified words and that complete-list outcome.
-    Else if the source is homogeneous rank two and U <= C_2(N) times s_1:
-        run Section 19F's shared-menu complete list with declared confidence;
-        retain the verified words and that complete-list outcome.
-    Optimize the natural scalar-menu primal with its derived Gram bound.
-    If a verified menu passes:
-        store it for its complete scalar-list/original-fiber terminal.
-    Otherwise:
-        acquire exact rational PSD normalized moments, ell(q) <= U + delta/4;
-        run the all-integer-gap separator;
-        if a negative localizer is found, return its valid cut;
-        else test the paid covariance-rank and exact flatness terminals;
-        acquire covariance/content tests for the applicable source interfaces;
-        on a passing gate, run the complete lists and actual original inverses;
-        if a bounded homogeneous tag and PSD tag moments are available:
-            read its measured covariance plane when affordable;
-            optionally read the controlled first and rank-eight replacement planes;
-            on the primitive domain, use the smaller modulus and retain that restriction;
-            optionally optimize a written covariance objective before compression;
-            test every replacement-derived cut at the unchanged OLD query;
-        read an acquired small-label linear equation at its separate fiber cost;
-        return each verified original competitor or valid cut obtained;
-        record every cap cut's validity ceiling and completeness confidence;
-        if none applies, record an unresolved moment outcome.
-Compare all verified words in the original objective.
-Count every repeated optimization, cut insertion and quantum readout.
-\end{verbatim}
+Fix the incumbent, predicates, exceptions, physical order and resource
+budget before searching. Record each cutoff together with its
+completeness confidence. The complete lists of Sections 19D--19I and
+19M--19N settle their stated caps, including boundary ties. On a passing
+tensor, metric or compatibility test in Sections 19A--19C and 19J--19L,
+reprice the candidate in the original lattice and charge its fiber or
+support search. When a moment or covariance test is inconclusive, keep
+the branch and any cuts valid through its certified ceiling. Section 19O
+can search the remaining branches once its graph bank and verified
+exceptions cover a shortest word. Its bound counts failed children as
+well as successful decodings.
 
 A moment outcome or a failed covariance/content gate is not a NO
 certificate for the existence of original words through \(U\). It must
@@ -35175,16 +35493,11 @@ completed list is nonempty, with zero excluded for SVP. Sections
 19J--19M add exact searches and certificates under their checked
 structural budgets.
 
-The remaining global step is to acquire an affordable branch containing
-an original minimum, or to force affordable original-word progress on
-every unresolved input. Compact tensor representations, positive
-moments, algebraic membership tests and failed certificate searches do
-not supply that step. Completeness and optimality are asserted only on
-the proved exact windows or passing certified branches; timeout and an
-unresolved moment query are not emptiness certificates. Singleton
-occupancy alone does not force flatness; an exact covariance rank is not
-a numerical near-rank; a cut that raises one dual witness's cost does
-not bound the number of future witnesses.
+Section 19O gives an exact homogeneous shortest-word search across the
+full input class at the computed tree cost. A uniform quasipolynomial
+bound on that cost remains open. A timeout or an unresolved moment query
+leaves its cap undecided. Flatness, covariance rank and cap validity
+still require their respective exact tests.
 
 The concrete evidence here consists of exact constructions, proofs and
 certificate-cost comparisons, including the six-state Smith-width

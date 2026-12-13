@@ -2,9 +2,9 @@
 
 **Alexander Kolpakov — Advent 2026**
 
-Start with the [Advent results ledger](advent-2026-working/RESULTS_AND_REMAINING_GAP.md), [introduction](advent-2026-working/INTRODUCTION.md), and [chapter index](advent-2026-working/README.md). The working manuscript has 47 ordered proof chapters. Its current focus is an all-input exact optimizer, or a proved approximation family that covers every input.
+The 47 working chapters cover ordinary integral unit and summand recovery, canonical filtration, and complete fixed-radius affine balls and sublinear length approximation at fixed native rank. [Results](advent-2026-working/RESULTS_AND_REMAINING_GAP.md) · [Introduction](advent-2026-working/INTRODUCTION.md) · [Chapter index](advent-2026-working/README.md)
 
-The unconditional results include ordinary integral unit/summand recovery, exact canonical filtration, complete arbitrary-center balls at fixed multiples of the least slope in each fixed native rank, and all-input sublinear length approximation. A universal one-prime Euclidean reduction preserves exact shortest-word recovery; optimization of that target remains unresolved. Conditional readers and structured examples are not substitutes for that missing step.
+Every minimizer of the single-prime Euclidean reduction decodes to an original shortest vector. A complementary algorithm searches paths that decode to genuine lattice vectors and bounds the number of branches at each candidate squared length. The size of that bound at the minimum determines its search cost. [Exact search and original-word recovery](advent-2026-working/FINITE_CAP_ARITHMETIC_CERTIFICATES_AND_ORIGINAL_WORD_RECOVERY.md)
 
 The remaining notes include proofs, audits, experiments, counterexamples and abandoned approaches. Their presence is not a claim that every proposed algorithm is complete. Useful entry points are the [repository result index](REPOSITORY_RESULT_INDEX.md), [research overview](RESEARCH_OVERVIEW.md), [published scope](PUBLIC_RESULT_SCOPE.md), and [manuscript guide](manuscript/GUIDE.md).
 

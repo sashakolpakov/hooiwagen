@@ -361,7 +361,7 @@ class _Assembly:
         output.append(r"\end{thebibliography}")
         return "\n".join(output) + "\n"
 
-    def write_map(self, original_text, final_text):
+    def crosswalk_bytes(self, original_text, final_text):
         inventory = []
         for source, record in sorted(self.inventory.items(), key=lambda pair: pair[1]["source"]):
             item = dict(record)
@@ -404,16 +404,11 @@ class _Assembly:
             "editorial_bridges": ["Companion and Small Carries proof-routing paragraphs updated without changing mathematical content",
                                   "Boudgoust--Gachon--Pellet-Mary approximate Hermite-SVP attribution and Theorem 3.1 locator retained from the announcement"],
         }
-        path = ROOT / "notes/manuscript/CONSOLIDATION_MAP.json"
-        serialized = json.dumps(record, indent=2, ensure_ascii=False, sort_keys=True) + "\n"
-        if self.config.get("_update_consolidation_map", False):
-            path.write_text(serialized)
-        elif not path.is_file() or path.read_text() != serialized:
-            raise ValueError("CONSOLIDATION_MAP.json is missing or stale; regenerate it explicitly with _update_consolidation_map=True")
+        return (json.dumps(record, indent=2, ensure_ascii=False, sort_keys=True) + "\n").encode()
 
 
 def consolidate(text, config, flatten_callback, sources, changed):
-    """Return one standalone book and regenerate its source/label crosswalk.
+    """Return the standalone book and its serialized source/label crosswalk.
 
     ``flatten_callback(..., expand=False)`` records source hashes and rewrites
     local links using their original locations; this module owns input dedup.
@@ -442,5 +437,4 @@ def consolidate(text, config, flatten_callback, sources, changed):
     if len(labels) != len(set(labels)):
         duplicates = sorted(label for label in set(labels) if labels.count(label) > 1)
         raise ValueError(f"Duplicate consolidated labels: {duplicates}")
-    assembly.write_map(text, result)
-    return result
+    return result, assembly.crosswalk_bytes(text, result)

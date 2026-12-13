@@ -2,7 +2,7 @@
 
 **Alexander Kolpakov — Advent 2026**
 
-**WORKING CHAPTER 24 — 10 December 2026.** This chapter composes the preceding integral rounding algorithm with the acquired tensor maps. It gives an unconditional construction of a small integral form on every rank-one real cyclotomic lattice, and the general square-root operation on actual flag lattices. These are building blocks of the canonical-filtration algorithm; the improvement iteration and exact section acquisition remain to be developed.
+**WORKING CHAPTER 24 — 10 December 2026.** This chapter composes the preceding integral rounding algorithm with the acquired tensor maps. It gives an unconditional construction of a small integral form on every rank-one real cyclotomic lattice, and the general square-root operation on actual flag lattices. [Chapter 27](IMPROVEMENT_TRIALS_AND_CANONICAL_FORM_ITERATION.md) uses these operations in the improvement iteration.
 
 Throughout, E is the totally real dyadic field of degree N, O its ring of integers, and metrics use the normalized trace tr=Tr_(E/Q)/N. All lattices and fractional ideals are written. A shape nu has at most delta rows, l columns and flag lattice L_nu(U), with natural tensor metric T_nu. The actual lattices, their compact bases, and the normalized maps R_alpha and integral comparison maps were constructed in the preceding algebraic chapter.
 
@@ -150,7 +150,7 @@ The stronger lower constant 3/5 in (14) is valid for the exact construction here
 
 The rank-one theorem handles powers of the determinant line: applying it to (wedge^delta U) tensor^k gives a majorized form with logarithmic bound at most 2k deg U+c_phi. The general square-root theorem transports available majorants from shapes at most 2nu back to nu while approximately halving their logarithmic size. Both operations have an actual algorithm and an original-height bound.
 
-What remains is to coordinate these operations with the rectangular tensor equations. The later improvement step must either lower a majorant further or return a saturated original section with a proved degree. It must also choose initial shapes, bound the total number of calls, and reconstruct the exact canonical polygon. Those are additional proofs, not consequences of the square-root recurrence alone. No claim about a minimum-bearing equation bank for unrestricted exact SVP is made here.
+[Chapter 27](IMPROVEMENT_TRIALS_AND_CANONICAL_FORM_ITERATION.md) coordinates these operations with the rectangular tensor equations: each successful improvement lowers a majorant or returns a saturated section of proved degree. Chapters 28–30 choose the shapes and bound the number and cost of calls. [Chapter 31](EXACT_CANONICAL_FILTRATIONS_BY_ELEMENTARY_MODIFICATIONS.md) recovers the exact canonical polygon.
 
 ## Sources and scope
 

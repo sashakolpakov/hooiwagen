@@ -4,9 +4,7 @@
 
 [Current results, remaining exact-search gap, and practical resource limits](RESULTS_AND_REMAINING_GAP.md) gives a short guide to the theorem statements below.
 
-An [input-derived Euclidean prime-kernel approximation](RESULTS_AND_REMAINING_GAP.md#a-universal-approximation-family-and-its-exact-search-requirement) already preserves exact shortest-word recovery on every fixed-rank input. Its binary-prime optimizer remains unproved; the reduction does not supply that operation.
-
-**WORKING MANUSCRIPT — ordinary integral unit/summand extraction; complete bounded-radius balls and sublinear approximation at fixed cyclotomic module rank; conditional tensor recovery. No unrestricted exact-SVP claim.** The five foundational proof chapters give the classical structure, finite Gaussian and class states, subgroup recovery, strict half-radius decoding and short-dual bootstrap. Chapter 47 proves the unconditional bounded-radius and approximation results. The separate tensor-recovery theorem retains its explicit minimum-coverage premise.
+The [Euclidean prime-kernel reduction](RESULTS_AND_REMAINING_GAP.md#a-universal-approximation-family-and-its-exact-search-requirement) transfers every target minimum to an original shortest word. Chapter 47 gives exact homogeneous search at a computable, input-dependent cost. A uniform quasipolynomial bound for that search remains open.
 
 ## Abstract
 
@@ -16,7 +14,7 @@ For every fixed cyclotomic module rank and every fixed constant, we list the com
 
 Polynomial maps connect these structural algorithms to the original shortest-vector problem. We construct their actual integer value lattices, search finite families of integral metrics, and give complete recovery algorithms from accepted polynomial values or equations back to original lattice words. A metric family that protects one original minimum yields exact recovery. Simultaneous equations and their complete finite root lists can be processed coherently, with every candidate checked in the original metric.
 
-For these marked inputs of fixed module rank, we also construct compact free frames that preserve every original minimum and its exact objective, even when the canonical scales differ greatly. Actual Fourier samples then produce retained scalar or joint tag sections with explicit probability and determinant bounds; several of these sampling steps admit classical sampling algorithms. Growing ranks and numerical parameters are charged separately. Outside the proved exact windows, no general procedure is established to supply a protecting tensor metric or force useful original-word progress from a retained tag section. The manuscript therefore does not establish unrestricted exact SVP. These are analytical complexity bounds, not an implementation or a practical performance evaluation.
+For these marked inputs of fixed module rank, we also construct compact free frames that preserve every original minimum and its exact objective, even when the canonical scales differ greatly. Actual Fourier samples then produce retained scalar or joint tag sections with explicit probability and determinant bounds; several of these sampling steps admit classical sampling algorithms. Growing ranks and numerical parameters are charged separately. In Chapter 47 a linear-degree tensor section contains every shortest-word tag; a supplied representative can be decoded under explicit arithmetic conditions. A second construction turns all paths of a finite graph into genuine words and bounds the remaining search by the number of prefixes that certified residue tests cannot settle. These results give analytical costs; their practical performance has not been measured.
 
 ## Unconditional results and the separate coverage premise
 

@@ -4,7 +4,7 @@
 
 **WORKING CHAPTER 22 — 10 December 2026.** The preceding chapter constructed the integral comparison maps and the rational decomposition of a tensor square of flag representations. This chapter proves the estimates that make that decomposition useful for controlling bilinear forms: the ranks and singular-value norms of its highest-weight tensors, finite sets of orbit points that control an entire component, and uniform bounds for the small-degree components and for a weighted family of all components.
 
-The constructions remain attached to the actual lattices and metrics. The finite sets of orbit points below are existence statements used in estimates; no algorithm enumerating those sets is asserted or needed here. We acquire the rational component maps and explicit numerical bounds using the preceding chapter. We do not yet round a form, produce a small integral-form certificate, or prove the square-root step or the full canonical-filtration algorithm.
+The constructions remain attached to the actual lattices and metrics. The finite sets of orbit points below are existence statements used in estimates; no algorithm enumerating those sets is asserted or needed here. We acquire the rational component maps and explicit numerical bounds using the preceding chapter. [Chapter 23](GAUSSIAN_ROUNDING_AND_INTEGRAL_FORMS.md) uses these estimates in rounding, and [Chapter 24](RANK_ONE_BOOTSTRAP_AND_SHAPE_SQUARE_ROOTS.md) proves the square-root step.
 
 ## 1. The objects and the estimates to be proved
 
@@ -397,11 +397,11 @@ The numerical constants in (19)–(29) are equally effective within this budget.
 
 The hook-content spaces, singular value decompositions, Haar averages and Caratheodory points were used to prove inequalities. None is an unpriced algorithmic output. In particular there is no claim that numerical quadrature, sampling a unitary orbit, or expanding an ambient tensor of exponential size is part of the construction. No bit bound for a future sampled or improved form is inferred from these bounds; that must be supplied by the algorithm producing it.
 
-## 11. What has been completed, and what remains
+## 11. Tensor estimates used in rounding
 
 The exact chart kernel now has its hook-content coefficients. It yields the tensor rank and nuclear estimates (4), which yield finite common norming sets for each component. The elementary integral comparison maps turn those estimates into a filtered space of forms with genuine O-valued correction maps. The explicit weights satisfy (20) under m>=2^(delta^2), and the low-component and even-column maps satisfy (24), (26) and (28).
 
-This proves the quantitative flag-tensor part of the construction. The finite sets are used only through their uniform cardinality and norm bounds. The next unit must still prove the relevant rounding procedure, use these estimates to construct and improve small integral forms, and charge its success probabilities and original-height costs. The general square-root step of the primary Section 21.6 and the full Approx/Find development are not asserted here.
+The uniform cardinality and norm bounds on the finite sets enter the rounding procedure in Chapter 23. That chapter accounts for its success probability and the heights of all sampled forms.
 
 ## 12. Provenance
 

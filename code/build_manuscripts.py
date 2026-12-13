@@ -2,7 +2,8 @@
 """Build clean standalone manuscripts; never run mathematical replay programs.
 
 Default/--check: generate and compile selected titles only in temporary folders.
---build: publish verified main.tex/main.pdf and the central build receipt.
+--build: publish verified main.tex/main.pdf, the reference crosswalk when
+selected, and the central build receipt.
 --verify-baseline: require archived visible content, allowing only verified
 page-footer and whitespace differences when standalone layout reflows.
 
@@ -22,6 +23,7 @@ import sys
 import tempfile
 from urllib.parse import quote, unquote, urlsplit
 
+sys.dont_write_bytecode = True  # Keep check-mode imports out of the source tree.
 sys.path.insert(0, str(Path(__file__).resolve().parent / "build"))
 from consolidate_articles import focused_article
 
@@ -185,7 +187,7 @@ def run(command, cwd):
     return completed.stdout
 
 
-def prepare(title, config, work):
+def prepare(title, config, work, staged_crosswalk=None):
     sources = {CONFIG.relative_to(ROOT).as_posix(): digest(CONFIG.read_bytes())}
     for path in (Path(__file__).resolve(), repo_path(config["layout_manifest"])):
         sources[path.relative_to(ROOT).as_posix()] = digest(path.read_bytes())
@@ -207,13 +209,21 @@ def prepare(title, config, work):
     else:
         source = repo_path(config["editorial_root"]) / title["source"]
         text = flatten(source, config, sources, changed)
+    map_name = config["consolidation_map"]
+    map_path = repo_path(map_name)
     if title["id"] == "reference":
         from consolidate_reference import consolidate
-        text = consolidate(text, config, flatten, sources, changed)
+        text, map_bytes = consolidate(text, config, flatten, sources, changed)
+        sources[map_name] = digest(map_bytes)
+        if staged_crosswalk is not None:
+            staged_crosswalk[Path(map_name)] = map_bytes
+        elif not map_path.is_file() or map_path.read_bytes() != map_bytes:
+            raise ValueError(f"{map_name} is missing or stale; run --title reference --build")
     else:
         text = focused_article(text, title["id"], config)
-    for name in ("code/build/consolidate_reference.py", "code/build/consolidate_articles.py",
-                 "notes/manuscript/CONSOLIDATION_MAP.json"):
+        if map_path.is_file():
+            sources[map_name] = digest(map_path.read_bytes())
+    for name in ("code/build/consolidate_reference.py", "code/build/consolidate_articles.py"):
         path = repo_path(name)
         if path.exists():
             sources[name] = digest(path.read_bytes())
@@ -255,10 +265,10 @@ def compare_page_text(old_pages, new_pages):
             "verified_footers_removed": (len(old_pages) + len(new_pages) if equal else 0)}
 
 
-def build_one(title, config, workspace, verify_baseline):
+def build_one(title, config, workspace, verify_baseline, staged_crosswalk=None):
     work = workspace / title["id"]
     work.mkdir()
-    text, sources, changed = prepare(title, config, work)
+    text, sources, changed = prepare(title, config, work, staged_crosswalk)
     isolated = work / "standalone"
     isolated.mkdir()
     tex = isolated / "main.tex"
@@ -344,7 +354,7 @@ def main():
     mode.add_argument("--check", action="store_true",
                       help="Build and compare in temporary directories only (default)")
     mode.add_argument("--build", action="store_true",
-                      help="Publish verified main.tex/main.pdf and central metadata")
+                      help="Publish verified main.tex/main.pdf, the selected reference crosswalk and central metadata")
     parser.add_argument("--list", action="store_true", help="List title ids and exit")
     parser.add_argument("--verify-baseline", action="store_true",
                         help="Require archived visible content (only verified footers/whitespace may differ)")
@@ -365,12 +375,13 @@ def main():
         parser.error("pypdf is required for PDF page-text preservation checks")
     selected = list(dict.fromkeys(requested)) or list(choices)
     result, records = {}, {}
+    staged_crosswalk = {} if args.build else None
     with tempfile.TemporaryDirectory(prefix="hooiwagen-manuscripts-") as temporary:
         workspace = Path(temporary)
         for key in selected:
             print(f"Building {key}...", file=sys.stderr, flush=True)
             outputs, record = build_one(choices[key], config, workspace,
-                                        args.verify_baseline)
+                                        args.verify_baseline, staged_crosswalk)
             result.update(outputs)
             records[key] = record
             print(f"PASS {key}: {record['pages']} pages; baseline text "
@@ -380,6 +391,11 @@ def main():
                      else "changed (comparison not required)"),
                   file=sys.stderr, flush=True)
     if args.build:
+        # Titles may have been built before the reference in this same batch.
+        for relative, data in staged_crosswalk.items():
+            map_hash = digest(data)
+            for record in records.values():
+                record["source_sha256"][relative.as_posix()] = map_hash
         metadata_path = Path(config["metadata"])
         existing = repo_path(metadata_path)
         previous = json.loads(existing.read_text()) if existing.exists() else {}
@@ -398,6 +414,7 @@ def main():
                     "catalogue": CONFIG.relative_to(ROOT).as_posix(),
                     "catalogue_sha256": digest(CONFIG.read_bytes()),
                     "artifacts": artifact_records, "titles": entries}
+        result.update(staged_crosswalk)
         result[metadata_path] = (json.dumps(metadata, indent=2, sort_keys=True) + "\n").encode()
         publish(result)
     print(json.dumps({"published": args.build, "titles": records}, indent=2, sort_keys=True))

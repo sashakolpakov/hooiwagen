@@ -2,10 +2,8 @@
 
 **Alexander Kolpakov — Advent 2026**
 
-Start with **Integral metrics, tensor tags, and exact lattice readout**: [PDF](manuscripts/reference/main.pdf) · [standalone TeX](manuscripts/reference/main.tex).
+**Integral metrics, tensor tags, and exact lattice readout** collects the theory and proofs. [Reference PDF](manuscripts/reference/main.pdf) · [Standalone TeX](manuscripts/reference/main.tex) · [Five focused papers](manuscripts/README.md)
 
-The reference brings together the working theory, exact decoding, cyclotomic balls, code lattices, random principal ideals and filter reconstruction. Five focused papers are listed in the [manuscript catalogue](manuscripts/README.md).
-
-Unrestricted exact SVP remains open. The proved fixed-radius algorithms and approximation results do not establish the requested general quasipolynomial exact algorithm or practical performance. See [current results and the remaining gap](notes/advent-2026-working/RESULTS_AND_REMAINING_GAP.md).
+For fixed-rank dyadic cyclotomic modules, exact search now has a bound on the remaining search tree that can be computed at each proposed squared length. A uniform quasipolynomial bound on that tree and a practical performance evaluation remain outstanding. [Results and complexity bounds](notes/advent-2026-working/RESULTS_AND_REMAINING_GAP.md)
 
 [Research notes](notes/README.md) · [Code and saved evidence](code/README.md) · [Formalization](formalization/README.md) · [References](references/README.md) · [Historical editions](references/manuscript-editions/README.md)

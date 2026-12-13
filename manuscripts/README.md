@@ -2,7 +2,7 @@
 
 **Alexander Kolpakov — Advent 2026**
 
-Read the reference for the complete collection; choose a focused paper for a particular topic. There are six current editions, each with one standalone TeX file and one PDF.
+The reference collects the lattice proofs. Five focused papers cover individual topics, including a separate introduction to quantum readout. Each edition has a standalone TeX file and a PDF.
 
 | Manuscript | PDF | TeX | Scope |
 | --- | --- | --- | --- |
