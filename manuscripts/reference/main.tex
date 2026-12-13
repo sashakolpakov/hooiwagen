@@ -246,9 +246,14 @@ digit path gives a nonzero lattice word. Agreement of genuine readings
 at several split primes can certify ordinary rank-two sections
 containing a shortest word. A partial success can also identify a proper
 sublattice of known index that, together with the decoded candidates,
-retains a shortest word. Other inputs can be settled by fitting exact
-path prices or by searching the residual tree. With \(N=rn\), the
-general deterministic bound after frame setup is
+retains a shortest word. For a split prime meeting the screening and
+size conditions in Section 19O, let \(W(\mu_H)\) count compatible closed
+walks on one cycle at the working minimum. For sufficiently large
+degrees, quantum search over short segments and their affine balls gives
+an alternative factor \(1+W(\mu_H)^{1/(2\lfloor\log_2(2N)\rfloor)}\)
+over the fixed-rank quasipolynomial cost. Exact path prices and the
+residual tree give further alternatives. With \(N=rn\), the general
+deterministic bound after frame setup is
 \(2^{O_r(\log^2(2N))}\operatorname{poly}(\beta)[1+T(\mu_H)]\); quantum
 backtracking square-roots the bracket. Here \(\mu_H\) is the working
 minimum, \(T\) a computable tree bound, and every working minimum lifts
@@ -34602,6 +34607,25 @@ parity argument} ·
 \href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/research-audits/global-unconditional-audit-2026-12-06/FIXED_WIDTH_GAUSSIAN_CORRECTION_AND_ELEMENTARY_POSITIVE_POLAR_PREPARATION.md}{Fixed-width
 positive Gaussian preparation}
 
+On a dyadic cyclotomic module of fixed native rank \(r\), take
+independent centered \(X,Y\sim D_{L,s}\). Let \(J\) be multiplication by
+\(\zeta_{2n}\), put \(\Pi=1-J\) and retain \(Z=\Pi^{-1}(X-Y)\) when
+\(X,Y\) agree modulo \(\Pi L\). The collision probability is at least
+\(2^{-r}\) by Cauchy--Schwarz on the \(2^r\) classes. Write
+\(P_{\rm in},P_{\rm out}\) for the first-shell probabilities before and
+after this conditioning, including zero in both laws. Completing the
+square gives the unnormalized weight of \(z\) as
+\(e^{-\pi q(\Pi z)/(2s^2)}\rho_{s/\sqrt2}(L-\Pi z/2)\). Poisson
+summation bounds the shifted mass by \(\rho_{s/\sqrt2}(L)\), and
+\(q(\Pi z)\ge\mu\) on the first shell. If
+\(\sum_{v\in L^\#}e^{-\pi s^2\|v\|^2/2}\le1+\eta\), centered Poisson
+summation therefore yields
+\(P_{\rm out}/P_{\rm in}\le 2^{r-N/2}(1+\eta)e^{\pi\mu/(2s^2)}\). At
+bounded \(\eta,\mu/s^2\) the merge exponentially reduces first-shell
+probability. Removing zero costs its actual success probability.
+\href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/RAMIFIED_GAUSSIAN_COMBINATION_LIMIT.md}{Ramified
+Gaussian combinations}
+
 \textbf{Reading a supplied integral fiber.} There is a classical
 polynomial-time decoder at this same degree for an integral unimodular
 \(G\). Let \(Q=G^{-1}\), \(j=(k-2)/2\), and let \(W_j(H)\) put a
@@ -35570,6 +35594,70 @@ its fallback.
 \href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/research-audits/dyadic-single-row/POLYNOMIAL_DEPTH_FOR_ADAPTIVE_PROPER_ORIGINAL_SUBLATTICE_MOVES.md}{Adaptive
 proper sublattice moves}
 
+\textbf{Completing one segment of a split-prime cycle.} There is also an
+exact search whose cost depends on a count of compatible readings. Keep
+the calibrated banks and their modulus fixed. For evaluation choose a
+separate completely split prime \(p_c\) satisfying the denominator and
+index screens above. For each primitive root \(\rho\), tabulate the
+least price of every literal pair \((y(\rho),y(\rho^5))\) with
+\(p_c^{2r}\) counter states per bank. Minimize over simultaneous
+rotations of the pair in each bank and take the maximum over banks. At
+cutoff \(u\), retain pairs of price at most \(u\) as edges. The
+permutation \(\rho\mapsto\rho^5\) has two cycles of length \(M=n/2\). On
+either cycle count walks \(W(u)\) from a fixed layer back to their exact
+starting value by matrix multiplication. Each protected rotation
+supplies a walk. Distinct tapes with the same pair give one edge, and
+edges from different tapes can form a walk.
+
+Put \(g=s_1(L)\) and use a rational cap \(Ng\le B\le2Ng\), which
+contains a first by Minkowski on the least canonical term. Prescribing
+all \(r\) readings at \(j\) distinct sites gives an original affine
+coset of \(IL\), where \(I\) is the product of their prime ideals. The
+coprime index screen above makes the frame an isomorphism at these
+sites. For each native rational subspace \(V\), localization gives
+\(IL\cap V=I(L\cap V)\). In native rank \(s\) this increases the
+covolume by \(p_c^{js}\), so \(s_1(IL)=p_c^{2j/n}g\). Once this is at
+least \(B\), HNF gives the coset offset and Section 19H lists its entire
+ball through \(u\le B\) in the working metric.
+
+Partition the cycle into \(k\ge2\) arcs of at least \(j\) edges each.
+Let \(N_i(a,b)\) count paths on arc \(i\) with endpoint values \(a,b\).
+For fixed cyclic boundary values the interiors concatenate
+independently, giving exactly \(\prod_iN_i(a_i,a_{i+1})\le W(u)\) walks.
+Every walk therefore has an arc with positive count at most
+\(W(u)^{1/k}\). Scan the \(kp_c^{2r}\) endpoint choices, enumerate paths
+only in those cells, and price the coset fixed by their first \(j\) tail
+sites. Compare all nonzero outputs and cached exceptions. This includes
+false paths and empty lists; \(W(u)=0\) excludes the uncached protected
+case.
+
+Choose \(k=\lfloor\log_2(2N)\rfloor\), \(j=\lfloor n/(2k)\rfloor\) and
+\(p_c\ge(2N)^{2\lceil\log_2(2N)\rceil}\). For \(n\ge4k\) these choices
+give \(p_c^{2j/n}\ge2N\); bounded smaller degrees use ordinary SVP at
+fixed \(r\). The progression search above supplies such a prime of
+quasipolynomial numerical size times a fixed polynomial in the input
+length. For this prime \(W(u)\) increases weakly with \(u\). Index the
+\(kp_c^{2r}\lfloor W(u)^{1/k}\rfloor\) possible calls by arc, endpoints
+and path number. Reject padding and cells over budget. Suffix counts
+unrank the specified path, even if all tables are recomputed on each
+query. Classical traversal makes that many calls to the bounded-error
+quantum list algorithm. Quantum search takes the square root of the call
+bound, even on an empty search. Amplify each list call, verify
+membership, nonzero status and grade, copy its decision and uncompute
+its history. Failure probability \(\epsilon\) per index gives coherent
+oracle error \(O(\sqrt\epsilon)\); the maximum total query and work
+bounds have polynomial logarithms. Set per-trial error inversely
+polynomial in those bounds to control accumulated error and the expected
+cost of an overrun. Rerun a measured hit to recover a word. Doubling the
+budget and bisecting first for its largest affordable cutoff, then for
+the minimum on the working grade grid, gives cost after bank setup at
+most \[
+  2^{O_r(\log^2(2N))}\operatorname{poly}(\beta)\left[1+W(\mu_H)^{1/(2k)}\right].
+\] In particular \(\log(1+W(\mu_H))=O_r(\log^3(2N))\) suffices. The
+count includes every compatible walk for the prime actually chosen.
+\href{https://arxiv.org/abs/quant-ph/9605034}{Quantum search with an
+unknown number of solutions}
+
 \textbf{Paying for the unresolved prefixes.} Form the set
 \(\mathcal U=\bigcup_{b_R<\infty}(b_R+pQ\mathbb Z_{\ge0})\) at each
 root. If it misses \([1,t]\), reject the graph. For each surviving
@@ -35661,13 +35749,13 @@ complete affine decoders, original lifts and height resets; (47.223)
 gives the all-target length approximation. Sections 19J--19N give
 separate tests with their own support, score or integral-fiber budgets.
 
-For homogeneous search Section 19O first checks exact prices, common
-square spans or modular agreement when their budgets permit. Its general
-tree bound includes every unresolved branch and failed child. Uniform
-quasipolynomial exact search would follow from controlling that cost at
-the first grade or from another uniformly affordable first-bearing
-section. The tensor reflector requires a preparation with sufficient
-first-shell weight. The
+For homogeneous search Section 19O can use exact prices, common square
+spans, modular agreement or the count of walks on a split-prime cycle.
+Its general tree bound includes every unresolved branch and failed
+child. Uniform quasipolynomial exact search would follow from
+controlling that cost at the first grade or from another uniformly
+affordable first-bearing section. The tensor reflector requires a
+preparation with sufficient first-shell weight. The
 \href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/advent-2026-working/RESULTS_AND_REMAINING_GAP.md}{current
 results summary} gives the explicit resource limits of the proved
 algorithms.
