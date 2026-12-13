@@ -251,8 +251,10 @@ size conditions in Section 19O, let \(W(\mu_H)\) count compatible closed
 walks on one cycle at the working minimum. For sufficiently large
 degrees, quantum search over short segments and their affine balls gives
 an alternative factor \(1+W(\mu_H)^{1/(2\lfloor\log_2(2N)\rfloor)}\)
-over the fixed-rank quasipolynomial cost. Exact path prices and the
-residual tree give further alternatives. With \(N=rn\), the general
+over the fixed-rank quasipolynomial cost. A graph with additive original
+outputs can instead learn the least continuation cost or recover a word
+from separately certified modular address lists. These bounds charge the
+actual state counts and unresolved residues. With \(N=rn\), the general
 deterministic bound after frame setup is
 \(2^{O_r(\log^2(2N))}\operatorname{poly}(\beta)[1+T(\mu_H)]\); quantum
 backtracking square-roots the bracket. Here \(\mu_H\) is the working
@@ -266,11 +268,14 @@ canonical section contains every shortest-word tag on any rational
 quarter-turn lattice of rank \(N\ge128\). At a sufficiently large
 polynomial degree, a circuit reflects about the span of the tags at any
 specified original grade and returns a verified word on acceptance. Its
-success depends on the input state's weight there. Replacing Gaussian
-samples by exact coset minima provably increases the relative first
-probability at a specified width, but the absolute probability can
-remain small. On integral unimodular lattices, a supplied high-component
-representative also admits a polynomial-time bounded-lift test.
+success depends on the input state's weight there. A separate Gaussian
+quotient circuit prepares its conditional states from the input. Its
+first-character probability is at least \(m_1e^{-2\pi\sigma^2\mu}/64\)
+for the specified dual-basis width and first multiplicity \(m_1\). On
+the high-minimum unimodular family its entire nonzero-character
+probability is \(e^{-\Omega(N^2\log N)}\). On integral unimodular
+lattices, a supplied high-component representative also admits a
+polynomial-time bounded-lift test.
 \href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/advent-2026-working/FINITE_CAP_ARITHMETIC_CERTIFICATES_AND_ORIGINAL_WORD_RECOVERY.md\#a-shortest-vector-tag-below-the-tensor-determinant-scale}{Tensor
 containment, measurement and readout}
 
@@ -34626,6 +34631,58 @@ probability. Removing zero costs its actual success probability.
 \href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/RAMIFIED_GAUSSIAN_COMBINATION_LIMIT.md}{Ramified
 Gaussian combinations}
 
+\textbf{A Gaussian source prepared from the input.} Let \(U^2=-I\) be
+the integral quarter-turn isometry, \(\Lambda=L^\#\), \(\alpha=1+U\),
+and \(\bar\alpha=1-U\). For a basis of \(\Lambda\) let \(\beta_0^2\) be
+its largest squared Gram--Schmidt length. Put
+\(a=\lceil\log_2(1000N)\rceil\), \(s_0^2=a\beta_0^2\) and
+\(\sigma^2=(2a+2)\beta_0^2\). For an incumbent of grade \(B\) and Gram
+\(G\) in an integral basis of \(L\), choose
+\(P=2^h>\max(4,4B\operatorname{Tr}(G^{-1}))\). Prepare a positive
+Gaussian on \(\Lambda\) with squared width \(P\sigma^2\), compute its
+class modulo \(\alpha^h\Lambda\), and invert the Gaussian preparation
+for that class. The fiber basis has Gram--Schmidt squares \(P\) times
+those of the original dual basis, so the same width works for every
+class. The resulting amplitudes are square roots of the class
+probabilities. The preparation, inverse and finite Fourier transform
+cost polynomial work in \(N,h\), the input bits and the requested log
+precision. A character multiplied by \(\bar\alpha^h\) names an original
+coset modulo \(\bar\alpha^h L\). Its least squared determinant scale is
+at least \(P/\operatorname{Tr}(G^{-1})>4B\). On dyadic cyclotomic
+modules of fixed native rank, Section 19H therefore lists its
+through-\(B\) words at the stated quasipolynomial cost.
+\href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/research-audits/global-unconditional-audit-2026-12-06/FIXED_WIDTH_GAUSSIAN_CORRECTION_AND_ELEMENTARY_POSITIVE_POLAR_PREPARATION.md}{Fixed-width
+positive Gaussian preparation} ·
+\href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/research-audits/global-unconditional-audit-2026-12-06/SQUARE_LINE_DISCRIMINANT_THETA_VECTORS_AND_COHERENT_POISSON_CONVERSION.md}{Coherent
+extraction of square-root class masses}
+
+Let \(\mu\) be the squared minimum and \(m_1\) its multiplicity. After
+rescaling, Poisson summation writes the class probabilities as
+\((1+u_c)/|\Lambda/\alpha^h\Lambda|\). The nonconstant Fourier
+coefficients of \(u\) are nonnegative coset theta masses divided by the
+zero-class theta mass. The dual Gram--Schmidt bounds give
+\(\sum_{x\in L}\exp(-\pi s_0^2 q(x))\le2\) and \(\mu\ge1/\beta_0^2\).
+Hence the sum of nonconstant coefficients is at most
+\(r_0=\exp[-\pi(\sigma^2-s_0^2)\mu]\). In the Fourier series of
+\(\sqrt{1+u}\), each coefficient differs from that of \(1+u/2\) by at
+most \(r_0^2\), by the binomial series. Each first character thus has
+amplitude at least \(e^{-\pi\sigma^2\mu}/8\). Distinct firsts give
+distinct characters since \(P\mu>4\mu\). Their total probability is at
+least \(m_1 e^{-2\pi\sigma^2\mu}/64\). At stage \(i\), budget \(O(2^i)\)
+amplified calls per threshold and take the greatest grade through \(B\)
+whose lower probability bound, with \(m_1=1\), supports that budget with
+constant confidence. After a verified hit, bisect below it with the same
+state. On these fixed-rank inputs, summable errors for decisions and
+preparations give a bounded-error search with expected list cost times
+\(2^{O(1+\sigma^2\mu)}\), up to polynomial bit and confidence factors.
+On the integral unimodular family with \(\mu\ge cN\), every dual basis
+has \(\beta_0^2\ge\mu\). Parseval and
+\(|\sqrt{1+u}-1|\le |u|/(1+\sqrt{1-r_0})\) bound the total
+nonzero-character probability by \(r_0^2=\exp[-\Omega(N^2\log N)]\) for
+this preparation. Its zero character has no nonzero word through \(B\).
+\href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/SINGLE_OMITTED_NORM_CLASS.md}{The
+high-minimum unimodular family}
+
 \textbf{Reading a supplied integral fiber.} There is a classical
 polynomial-time decoder at this same degree for an integral unimodular
 \(G\). Let \(Q=G^{-1}\), \(j=(k-2)/2\), and let \(W_j(H)\) put a
@@ -35441,6 +35498,143 @@ path features} ·
 \href{https://link.springer.com/book/10.1007/978-3-642-78240-4}{Exact
 rational optimization}
 
+There is also a square reading whose \textbf{physical output is
+additive} on a graph that emits each complete digit once. Acquire two
+bounded equivariant readings \(F_1,F_2\) whose rows jointly generate the
+integral dual and an integral left inverse \(V\) to their stack. Choose
+an odd polynomial radix \(b\) exceeding twice their protected digit
+bound and coprime to \(p\). In the same tight-frame rounding prescribe
+\(A\equiv F_1+bF_2\bmod b^2\) as well as its original residue modulo
+\(p\). Scaling the target frame by \(pb^2\) leaves
+\(A^{\mathsf T}A\le uH\) with \(uB\) polynomial in \(N\). For every raw
+digit extract its two centered base-\(b\) digits modulo \(b^2\), forming
+\(Z(y)\). Lift \(A^{-1}\bmod p\) to an integral map \(C\) into the
+lattice. Then \(W(y)=Cy+(I-CA)VZ(y)\) is a sum of original word
+increments, \(AW(y)\equiv y\bmod p\), and \(W(Ax)=x\) on the protected
+ball. Enforce the nonzero residue as above. The verified paired-frame
+search has polynomial expected overhead at fixed rank.
+\href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/PRIMITIVE_PAIRED_FRAMES.md}{Primitive
+paired frames} ·
+\href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/ORDINAL_FRAME_RETRACTIONS.md}{Integral
+frame retractions}
+
+On this graph the \textbf{minimum cost of a continuation} can be cheaper
+to learn than the prices of all continuations. For a prefix with emitted
+word \(x\) ending at \(v\), write \(G_v(P)=\min_s d(x+s)-d(x)\), where
+\(s\) runs over suffix words. At the sink this is zero. A child reached
+by increment \(z\) gives the proposal \(L_e(P)=d(x+z)-d(x)+G_w(Pe)\).
+Process vertices backwards. For a fixed \(v\), merge histories at \(u\)
+whose functions \(t\mapsto G_v(Pt)\) on paths \(u\to v\) differ by a
+constant. To learn the resulting additive-output machine, start with one
+reference suffix at each \(u\) and retain a history for each score row
+distinguished after subtracting its reference value. Extend the
+representatives by one edge. Pay the difference of reference values on
+that edge, then use the destination representative with the same tested
+row. Literal prefix values come from the already verified child
+machines. To verify a trial \(H_v\), test \(H_v\le L_e\) by shortest
+paths on each machine product. With binary branching, sum
+\((L_0-H_v)(L_1-H_v)\) over attained prefixes by degree-two additive
+moments. A positive sum yields a prefix on which neither child is tight.
+On any discrepancy telescope along that prefix: at some edge the
+extended row and its chosen representative disagree on the remaining
+suffix. Adding that suffix distinguishes two histories permanently. Thus
+the computation and minimizing-path recovery take polynomial bit work in
+the expanded graph, its actual number of distinct normalized rows over
+all \((u,v)\), and the input.
+\href{https://lmcs.episciences.org/16670}{Learning deterministic
+transducers}
+
+\textbf{Recovering a word from lower bounds on its address residues.} On
+one covering graph at raw cutoff \(t\), use independent integral
+readings \(f_i\) with \(|f_i x|\le K\) through the incumbent. The
+address \(z(x)=\sum_{i=0}^{N-1}(f_ix+K)(2K+1)^i\) lies in \([0,X]\),
+\(X=(2K+1)^N-1\), there. Its digits recover the unique possible word by
+rational inversion. For each ordinary prime \(\ell\), add one counter
+for \(z(W)\bmod\ell\) to the same graph. Let \(l_{\ell c}\) be a
+certified lower bound on \textbf{all} path grades in cell \(c\), with
+\(+\infty\) for a proved empty cell. This includes every repaired word
+that aliases a protected address.
+
+Here is one way to acquire the bounds. Given rational path functions
+\(a_j\) evaluable on queried paths, fit rational linear machines \(h_j\)
+using actual prefix rows and suffix tests. For provisional machines
+propagate a basis of literal paths for \((1,d,h_1^2,\ldots,h_s^2)\) by
+linear updates and tensor products. Maximizing a capped intercept
+\(\gamma\) subject to \(d=\gamma+\sum_j\lambda_jh_j^2,\ \lambda_j\ge0\)
+on that basis certifies the floor \(\gamma\) on the entire cell. Use a
+cap greater than the initial incumbent. Reprice every queried word.
+Compare the basis paths with the literal feature values when the floor
+is weak. A mismatch yields, by telescoping the row interpolation along
+that path, a suffix test that increases an observed cut rank. For each
+grade \(g\) observed in this stream, also fit \((d-g)a_j\), assigning
+zero at \(g\), with identity \((d-g)^2(d-\gamma)=\sum_j\lambda_jh_j^2\).
+Its floor is \(\min(g,\gamma)\). If away from one unknown grade the
+literal features admit low rational cut ranks and
+\(d=\alpha+\sum_j\lambda_ja_j^2\) with \(\alpha>\mu_H\), the unmasked
+comparisons either reach that grade or make the bulk identity hold on
+the entire attained basis. In the former case the masked features have
+low ranks everywhere. This earns a floor above \(\mu_H\) or exposes a
+first, and eventually gives a floor at least \(\mu_H\) in either case. A
+round of \(T_0\) steps for each discovered branch costs \(O(T_0^2)\)
+times polynomial graph and bit costs. The rank bound prices actual tests
+and feature evaluations.
+\href{https://doi.org/10.1137/S009753979326091X}{Learning rational path
+functions from queries}
+
+Sweep the distinct lists \(R_\ell(v)=\{c:l_{\ell c}\le v\}\) at their
+observed breakpoints. This includes the pattern at the unknown
+\(\mu_H\). For any chosen primes of product \(M\) with list sizes at
+most \(s\ge1\), put \(j=2s-1\). Find an integer polynomial of degree at
+most \(j\) vanishing modulo each prime on its listed residues. After
+scaling coefficient \(i\) by \(X^i\), the coefficient lattice has
+determinant at most \(X^{j(j+1)/2}M^s\). If \(M>(j+1)2^{j/2}X^j\), LLL
+gives a nonzero polynomial of absolute value below \(M\) throughout the
+integer interval. Every compatible address is a root by divisibility. An
+empty list excludes every address. Factor over the rationals, verify the
+roots, invert the readings and retain only genuine nonzero
+working-lattice words, repriced in the working metric. This costs
+polynomial work in \(s,\log X\) and the written primes and lists. Try
+\(s\) through the largest menu prime, taking all primes with list size
+at most \(s\). A sieve of polynomial numerical size in the required
+\(s,\log X\) suffices.
+\href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/NATIVE_AFFINE_PATH_SEARCH.md}{Coefficient-lattice
+list recovery}
+
+If all but \(s\) cells at each of enough primes have earned the stated
+floors, the inclusive lists recover a first unless one was already seen.
+For a verified incumbent \(B'\), use the strict lists \(l_{\ell c}<B'\)
+to exclude every cheaper address or price its word. A verified off-graph
+word can improve the incumbent. Certify the least resulting grade
+\(B''\) only when \(\lfloor uB''\rfloor\le t\) on the required covering
+graph or portfolio. Every cheaper first would then have supplied the
+same protected word address at all the primes. Race the polynomial raw
+cutoffs and budget all product graphs, feature tests, failed list tests
+and inversions. The bound depends on unresolved \emph{word residues}:
+many words can share one exceptional grade. After height compression,
+lift a working minimum and verify it in the original metric.
+
+An additive native label can also yield one original affine list, even
+at large prime-power precision. Choose a cheapest prefix at each vertex
+and compute the cheapest suffix costs. For each edge on an affordable
+path, subtract the chosen prefix label at its head from the extended
+prefix label at its tail. Appending the same cheapest suffix realizes
+this difference on two affordable words. Conversely the differences
+telescope on every affordable path. Hermite normal form with the modulus
+relations, followed by translation by the cheapest complete label,
+therefore gives the exact integral affine hull of the labels in time
+polynomial in their bit lengths and the written graph. An empty graph
+returns no labels. At a degree-one split place \(P^e\), each subgroup of
+\((\mathbb Z/p^e)^r\) is native because the ring acts by scalars. For
+banks covering rotations of the same first, at most \(r\) of their
+direction annihilators generate the full sum: choose generators from
+their union modulo \(p\) and apply Nakayama. Fix one phase by a common
+rotation and try at most \((2n)^{r-1}\) phase tuples on the chosen
+banks. Each nonempty intersection is one coset of the common direction.
+Test its representative against every remaining bank up to rotation.
+Pull the surviving cosets back by the true source map and list at the
+fixed-rank cost when their least squared slopes put the cap in Section
+19H.
+
 \textbf{A common subspace from affordable word squares.} For each
 complete bank acquire in price order a basis of the rational span
 \(S_a(u)\) of the repaired physical squares \(ww^{\mathsf T}\) through
@@ -35749,13 +35943,13 @@ complete affine decoders, original lifts and height resets; (47.223)
 gives the all-target length approximation. Sections 19J--19N give
 separate tests with their own support, score or integral-fiber budgets.
 
-For homogeneous search Section 19O can use exact prices, common square
-spans, modular agreement or the count of walks on a split-prime cycle.
-Its general tree bound includes every unresolved branch and failed
-child. Uniform quasipolynomial exact search would follow from
-controlling that cost at the first grade or from another uniformly
-affordable first-bearing section. The tensor reflector requires a
-preparation with sufficient first-shell weight. The
+Section 19O can minimize learned continuation costs, decode original
+word addresses from certified residue floors, or use the split-prime and
+prefix searches. Its general tree bound includes failed children. A
+uniform quasipolynomial bound at the first grade remains open. Section
+19J prices a Gaussian quotient source and its first-character
+probability separately from the weight needed by the tensor reflector.
+The
 \href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/advent-2026-working/RESULTS_AND_REMAINING_GAP.md}{current
 results summary} gives the explicit resource limits of the proved
 algorithms.

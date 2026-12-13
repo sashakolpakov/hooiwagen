@@ -4,7 +4,7 @@
 
 The 47 working chapters cover ordinary integral unit and summand recovery, canonical filtration, and complete fixed-radius affine balls and sublinear length approximation at fixed native rank. [Results](advent-2026-working/RESULTS_AND_REMAINING_GAP.md) · [Introduction](advent-2026-working/INTRODUCTION.md) · [Chapter index](advent-2026-working/README.md)
 
-Every minimizer of the single-prime Euclidean reduction decodes to an original shortest vector. A complementary algorithm searches paths that decode to genuine lattice vectors and bounds the number of branches at each candidate squared length. The size of that bound at the minimum determines its search cost. [Exact search and original-word recovery](advent-2026-working/FINITE_CAP_ARITHMETIC_CERTIFICATES_AND_ORIGINAL_WORD_RECOVERY.md)
+Every minimizer of the single-prime Euclidean reduction decodes to an original shortest vector. A complementary algorithm searches paths that decode to genuine lattice vectors. Its input-dependent cost can be bounded by a prefix count, the number of continuation states, or the cost of certifying modular word addresses. [Exact search and original-word recovery](advent-2026-working/FINITE_CAP_ARITHMETIC_CERTIFICATES_AND_ORIGINAL_WORD_RECOVERY.md)
 
 The remaining notes include proofs, audits, experiments, counterexamples and abandoned approaches. Their presence is not a claim that every proposed algorithm is complete. Useful entry points are the [repository result index](REPOSITORY_RESULT_INDEX.md), [research overview](RESEARCH_OVERVIEW.md), [published scope](PUBLIC_RESULT_SCOPE.md), and [manuscript guide](manuscript/GUIDE.md).
 
