@@ -329,17 +329,20 @@ dimension \(nr\), restriction to the full determinant gives, with
 become universal merely through this near-isometry. A proposed tractable
 target family must cover the large normalized minima as well.
 
-A solver for a subset of the prime-kernel outputs would suffice if,
-\textbf{for each original input}, an independent capped trial produced
-and solved such an output with probability at least \(1/K\), and \(K\)
-times the trial cost fit the target bound. At failure tolerance
-\(\eta\), use \(\lceil K\log(1/\eta)\rceil\) trials, decode every
-candidate, verify membership and nonzeroness in the \textbf{original}
-lattice, and select its least original grade. One successful trial
-attains the original minimum. This route requires a per-input
-probability bound under the actual prescribed-class and metric-dependent
-sampler; abundance in a different distribution is insufficient. No such
-universal successful-output bound is established here.
+On \textbf{each original input}, fix an accepted split-prime
+determinant. Among \(S=n^{O_r(\log n)}\) phase and ordering seeds, at
+most \(\eta S\) miss a fixed original shortest word under the balanced
+coordinate and prefix-energy tests, for
+\(\eta=2^{-\lceil A(\log_2 n)^2\rceil}\) and any fixed \(A>0\). Thus one
+verified original word settles a positive cap test, and
+\(\lfloor\eta S\rfloor+1\) distinct certified negative seeds settle a
+negative test on that determinant. A timeout supplies no certificate.
+The remaining expected-time question is how often enough searches finish
+within budget, at every cap through the minimum on the given input.
+\href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/research-audits/dyadic-single-row/SAME_RANK_EUCLIDEAN_SPLIT_PRIME_REDUCTION.md}{Chart
+construction} ·
+\href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/advent-2026-working/FINITE_CAP_ARITHMETIC_CERTIFICATES_AND_ORIGINAL_WORD_RECOVERY.md\#19o-exact-shortest-word-search-on-a-calibrated-score-graph}{Coverage
+and search costs}
 
 \section{What remains to close exact
 search}\label{what-remains-to-close-exact-search}
@@ -34934,10 +34937,43 @@ requirement.
 \href{https://doi.org/10.1103/PhysRevLett.113.210501}{Fixed-point
 amplification}
 
-The same centered word source supports a sampled low-degree optimization
-that returns an original word. On the real symmetric degree-\(h\) space
-of \(L_0\) put \(t_x=v_x^{\otimes h}\), \(M=\mathbb E\,t_xt_x^*\). For
-\(1\le h\le H\), \[
+A short full Gaussian dual basis gives another original source. Restrict
+its coordinates to a box of polynomial side length \(K\) covering the
+firsts, and keep Gaussian-primitive coordinates. For
+\(T=\sum_x p(q(x))x^{\otimes k}\), Möbius inversion over associate
+classes of Gaussian divisors of norm at most \(2K^2\) and univariate
+coefficient extraction evaluate \(F(z)=\sum_x p(q(x))(z\cdot x)^k\) in
+\(N^{O(\deg p)}\operatorname{poly}(N,k,K,\beta)\) work at the required
+precision. For standard complex Gaussian \(z\), the second moment is
+\(Z=k!\|T\|^2\), and the fourth is at most \(C_k Z^2\),
+\(C_k=\binom{2k}{k}\), by symmetrizing \(T\otimes T\). A product
+Gauss--Hermite rule with \(2k+1\) nodes per real axis integrates both
+moments exactly. For nonzero \(T\), \(O(C_k\log(1/\delta))\) samples
+estimate \(Z\) within a factor two with confidence \(1-\delta\). Freeze
+this estimate, clip squared amplitudes at
+\(256 C_k\widehat Z/\epsilon^2\), amplify the loading flag and invert
+the local Hermite isometries with one joint occupation check. The
+resulting circuit and its inverse each cost
+\(\widetilde O(\sqrt{C_k}/\epsilon)\) loading calls at vector error
+\(\epsilon\). At \(\deg p=O(\log N)\) this permits \(k=O(\log^2 N)\) and
+inverse-quasipolynomial error. For a bank of \(b\) evaluators at the
+same degree, the fourth-moment bound holds on every linear combination.
+Groups of \(O(C_k b^2)\) samples estimate the Gram to constant relative
+accuracy. Whitening and jointly loading the evaluators prepares a
+density between \(P/(9a)\) and \(9P/a\) to the chosen accuracy, for span
+projector \(P\) of rank \(a>0\). With a supplied bounded original-word
+reader, reference-register tomography estimates its best acceptance on
+that span to additive accuracy at polynomial overhead in the bank size
+and inverse accuracy. A useful first-bearing bank and reader still have
+to be acquired. \href{https://dlmf.nist.gov/3.5\#v}{Gaussian quadrature}
+·
+\href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/TIGHT_ORBIT_READINGS.md}{Short
+integral readings}
+
+The centered Smith-class source supports a sampled low-degree
+optimization that returns an original word. On the real symmetric
+degree-\(h\) space of \(L_0\) put \(t_x=v_x^{\otimes h}\),
+\(M=\mathbb E\,t_xt_x^*\). For \(1\le h\le H\), \[
  M\succeq \gamma_h I,\qquad \gamma_h=\frac{(h!)^2}{2(6Hd)^{2h}}.
 \] Indeed a unit symmetric tensor has an entry of magnitude at least
 \((16\sqrt d\,T)^h/d^{h/2}\) on the columns of \(B\). Its \(h\)-fold
@@ -36149,16 +36185,58 @@ quantitative question is how large this computable tree bound can be at
 the actual minimum. \href{https://arxiv.org/abs/1509.02374}{Montanaro,
 \emph{Quantum walk speedup of backtracking algorithms}}
 
+For a split-prime chart one can stop after a certified fraction of the
+searches. Pad unary inputs by an orthogonal track above the incumbent.
+Conditional on an accepted determinant, use \(2h\)-wise independent root
+phases at the complex places and independently sort the padded
+\(D=2^{\lceil\log_2(rn)\rceil}\) coordinates by \(2h\)-wise independent
+field keys, breaking ties by address. Here
+\(h=\lceil C_A\log_2(2rn)\rceil\). Polynomial evaluation enumerates
+\(S=n^{O_r(h)}\) seeds. For a fixed first, matching the independent
+\(2h\)-th coefficient moments and repairing with relative vector error
+at most \(1/(100\sqrt n)\) bounds the exceptional fraction for peak
+energy \(K/n\) by \(2rn(16h/K)^h\), with \(K=\lceil n^{1/4}\rceil\). At
+each key threshold apply the same moment bound to normalized energies
+and to coordinate counts. With \(\Delta\) between \(n^{-1/8}\) and
+\(2n^{-1/8}\), the additional exceptional fraction is at most
+\(4(D+1)(4hK/(n\Delta^2))^h\). Prefixes splitting a tied key lie between
+its two adjacent thresholds, giving discrepancy at most \(2\Delta+1/D\).
+Choose \(C_A\) so the total is at most
+\(\eta=2^{-\lceil A(\log_2 n)^2\rceil}\), treating bounded \(n\)
+directly. Use outward-rounded prefix windows and price the actual
+squares. At an original cap any verified hit suffices. Otherwise
+\(\lfloor\eta S\rfloor+1\) distinct completed negative seed certificates
+settle the cap even when cost and coverage are correlated. If this many
+searches finish within \(t\), time slicing costs \(O(St)\) after shared
+setup. Write \(P_0\) for expected determinant setup and \(\Theta_g(t)\)
+for the probability of this completion event at cap \(g\). Doubling the
+total budget, trying dyadic cutoffs and retrying with fresh determinants
+gives an expected clock polynomial in input bit length and logarithmic
+factors times \(\max_{1\le g\le\mu}\inf_{t\ge1}(P_0+St)/\Theta_g(t)\). A
+timeout can lower a temporary search cap. Only a certificate or a
+verified hit moves a certified endpoint.
+\href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/research-audits/dyadic-single-row/SAME_RANK_EUCLIDEAN_SPLIT_PRIME_REDUCTION.md}{Split-prime
+matrix repair and original grade gap}
+
+A successful three-term equation on four cyclic conjugates of the unary
+half-field phase \(x/\tau x\) supplies at most four original half-field
+lines without a prescribed norm profile. The relative norm gives a
+quadratic for a ratio of two terms. Inverting the resulting character
+leaves at most two phases per root. Each recursive call still needs a
+verified cover of its protected words.
+\href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/research-audits/dyadic-single-row/PRESCRIBED_PROFILES_AND_THREE_TERM_EQUATIONS_FOR_THE_HALF_FIELD_PHASE.md}{Phase
+equations and original section recovery}
+
 \subsection{A first word from scalar moments on a product of original
 words}\label{a-first-word-from-scalar-moments-on-a-product-of-original-words}
 
 Two moment tests recover an original first. For the scalar test take the
-first-containing lattice \(L_0\) and an integral frame \(A\) with
-singular values in \([2d^2T,12d^2T]\), \(d=\operatorname{rank}L_0\),
-\(T\le(16N)^r\sqrt\mu\). Center each binary digit multiple of each Smith
-generator of \(L_0/A\mathbb Z^d\), giving \(m=O_r(N\log(2N))\) columns
-with \(\|A^{-1}u_j\|_{\infty}\le1/2\). The product
-\(At+\sum_j\epsilon_j u_j\), \(\epsilon_j\in\{0,1\}\),
+first-containing lattice \(L_0\) and the verified original frame \(A=B\)
+from §19J with singular values in \([16,34]\sqrt d\,T\),
+\(d=\operatorname{rank}L_0\), \(T\le(16N)^r\sqrt\mu\). Center each
+binary digit multiple of each Smith generator of \(L_0/A\mathbb Z^d\),
+giving \(m=O_r(N\log(2N))\) columns with \(\|A^{-1}u_j\|_{\infty}\le1/2\).
+The product \(At+\sum_j\epsilon_j u_j\), \(\epsilon_j\in\{0,1\}\),
 \(|t_i|\le\lceil m/2\rceil+2\), covers every first. Its Smith digits
 match the class and its remaining integral translation has coordinates
 of magnitude at most \(1+m/2\). Count repeated words with their positive
@@ -36205,6 +36283,35 @@ grade range both enter the clock.
 \href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/GRAM_LAYER_TREE_ACQUISITION.md}{Acquisition
 of a Gram decomposition tree}
 
+There is also a free prime-field source with literal original sublevels
+through the incumbent \(U\). Retain \(L_0\) containing every word
+through \(U\) by growing a native span with short quotient words until
+short integral dual rows exclude all nonzero projections. On \(L_0\)
+acquire nearly orthogonal integral readings \(y=Ax\) and companion
+readings \(z=C y\) whose joint rows generate the dual. After subtracting
+a sufficiently small positive multiple of \(C^{\mathsf T}C\), the metric
+on \(y\) is strictly diagonally dominant. It is a positive sum of
+coordinate squares and signed pair squares. Restore the subtracted term
+with the corresponding squares of \(z\). The paired-frame equations for
+\((y,z)\) have polynomial numerical row norms at fixed native rank.
+Choose a numerical prime \(p=\operatorname{poly}_r(N)\) larger than
+twice their absolute bounds on the low-energy reading box and large
+enough that its pair sums cannot wrap. On \textbf{all}
+\(t\in L_0/pL_0\), evaluate the positive sum \(E(t)\) on centered
+residues. If \(E(t)\le U\), its reading bounds lift the frame equations
+to integer equalities, and the joint integral left inverse gives a
+unique \(x\) of grade \(E(t)\). Conversely every original word through
+\(U\) has unwrapped readings. This preserves ties and zero after
+verified expected quasipolynomial setup. On any prescribed affine
+subspace the first \(h\) moments cost
+\((dp)^{O(h)}\operatorname{poly}(\beta,h)\) by expanding the sum and
+enumerating the joint image of at most \(h\) scalar readings per term.
+The degree needed for the endpoint test above is still charged.
+\href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/PRIMITIVE_PAIRED_FRAMES.md}{Primitive
+paired frames} ·
+\href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/research-audits/dyadic-single-row/A_POLYNOMIAL_MODULUS_AND_ONE_CUBIC_OUTPUT_AT_THE_ORIGINAL_MINIMUM.md}{Polynomial
+modulus and original words}
+
 \textbf{Search by the dimension of the fitted space.} On any finite
 source containing an original first, take \(m\) integral linear scores
 \(v=Fx\) with a rational left inverse and a bound \(R\ge1\) on \(\|v\|\)
@@ -36223,6 +36330,27 @@ so \(vv^{\mathsf T}\preceq C(g)\) for each such word.
 short scores} ·
 \href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/research-audits/dyadic-single-row/PHYSICAL_POLYNOMIAL_RITZ_SEARCH.md}{Positive
 feature Grams}
+
+A priced path graph with linear feature updates can supply a comparison
+form even with highly unequal path multiplicities. For each scalar
+query, propagate suffix covector spans backwards and quotient the prefix
+rows by their annihilators. At a fixed cutoff retain actual rows in
+price order whenever they lie outside \(1+1/L\) times the symmetric
+convex hull of earlier rows, with \(L\) the path length. Common linear
+transfers give a factor \((1+1/L)^L<3\) for directional support. An
+exchange at returned basis coordinate of absolute value above two more
+than doubles the absolute determinant. At termination the \(a\) actual
+basis rows \(b_i\) give \(H=36a\sum_i b_i b_i^{\mathsf T}\), between the
+maximum squared directional reading and \(36a^2\) times that maximum in
+every direction. Use \(H\) in the same Schur fit. The volume increase
+per retained row in dimension \(w\) is at least a factor
+\(1+(2L+1)^{-w}\), so acquisition costs \((2L+1)^{O(w_*)}\) times
+polynomial graph and bit work, with \(w_*\) the largest rank encountered
+in any directional query, including failed exchanges.
+\href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/WEIGHTED_FEATURE_WINDOWS.md}{Feature
+windows} ·
+\href{https://www.cs.cornell.edu/~rdk/papers/OLSP.pdf}{Awerbuch and
+Kleinberg, §2.3}
 
 Set \(S=\max(4R,1)\), \(\tau=1/(100S)\), \(\lambda=(\tau/16)^2\) and
 \(P=C(C+\lambda I)^{-1}\). Since
