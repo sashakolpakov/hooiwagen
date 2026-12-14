@@ -31,6 +31,8 @@ Fix \(1<c_*<2\). Suppose one literal reference ideal \(F\) covers a collection o
 
 ## Questions for a stronger theorem
 
+For coefficient ideals with a logarithmically growing lower degree and a fixed number of independently sampled partial fibers, an [all-draw algorithm](VANDERMONDE_SWITCH_SHELLS.md#complete-affine-lists-on-independent-partial-fibers) now has polynomial mean cost. The questions below concern the fixed lower degree and the paired switches defined above.
+
 1. Can one efficiently certify that neither selected evaluation matrix has a nonzero kernel vector of support at most \(E\) on typical masks? This condition suffices for the second Vandermonde step. For instance, an arithmetic progression of \(E\) selected indices with odd step already suffices: raising \(\theta^j\) to that step preserves distinctness. A sharper test could use only residue coefficients attained by actual low-energy words.
 2. Can one recover the common minimum shell from the hidden basis without identifying the full ideal? The shell is the span by rotations of shortest words in a fixed-dimensional lower ideal. The literal-template obstruction quantifies the cost of one route to locating it.
 3. How many marked root actions can one ordinary lattice in this family carry up to its full automorphism group? The explicit Galois pairing shows that counting distinct marked classes does not settle this question.

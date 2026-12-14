@@ -91,3 +91,31 @@ binomial here has a signed closing edge at each cycle and allows a
 finite-index overideal.
 \href{https://eprint.iacr.org/2026/2833}{\emph{The Closest Vector
 Problem on Gadget Lattices}, Theorem~4.3 (2026).}
+
+\paragraph{A sparse multiplier certifying the whole first shell.}
+Write \(q\) for the squared coefficient norm. Given \(0\ne f\in I\),
+compute \(M=[I:fR]\) and test \(q(f)\le C\min_\sigma|\sigma f|^2\)
+for fixed rational \(C=u/v\ge1\) in lowest terms.
+If \(M^{4u}<2^{nv}\), every \(x\in I\) through \(q(f)\) has
+\(z=x/f\in R\). Indeed \(q(z)\le C\), and the denominator norm
+\([R+Rz:R]\) divides \(M\) by inclusion in \(f^{-1}I/R\) after
+quotienting by \(R\). A nonintegral \(z\) of this grade has
+denominator norm at least \(2^{n/(4C)}\).
+Enumerate the integral \(z\) through \(C\) and compare \(q(fz)\).
+\href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/SHARP_DENOMINATOR_ENERGY_GAP.md}{Dyadic denominator bound.}
+
+A passing \(f\) satisfies \(q(f)\le C\mu(I)\), since a shortest
+word is \(fz\) with \(q(fz)\ge\min_\sigma|\sigma f|^2q(z)\) and \(q(z)\ge1\). To acquire one on at most \(k\)
+coordinates, intersect \(I\) with each proposed support and compute
+its squared minimum \(\mu_U\) in positive rank. List through \(C\mu_U\)
+by one CVP per class modulo \(j\) times that lattice, \(j>2\sqrt C\)
+integral. Each class contains at most one hit. Testing all candidates
+costs \(n^{O(k+C)}2^{O_C(k)}\poly(\beta)\), allowing arbitrary
+coefficient heights.
+
+In degree 32, a 207-bit split prime gives
+\(f=103+\zeta+\zeta^3\), \(M=193\) and \(C=21/20\).
+Only signed monomials can occur in the quotient through \(q(f)\):
+all 64 rotations attain the squared minimum \(10{,}611\).
+The smallest binomial index on this same ideal has 3,043 bits.
+\href{https://github.com/sashakolpakov/hooiwagen/blob/main/code/experiments/coefficient-prime-panels/sparse-subideal-first-shell.py}{Exact certificate and binomial comparison.}

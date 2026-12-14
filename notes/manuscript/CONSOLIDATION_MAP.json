@@ -652,7 +652,7 @@
   ],
   "generated_by": "code/build/consolidate_reference.py",
   "generated_input_sha256": "038c0dbc8fe2e72da685956e77bf07126c19ca6a5988ad487147f3b8e64ce84d",
-  "generated_output_sha256": "1996714edf1a9c1eb34d76f72b697796eb33e889fce0a0285a7c7fba0b118d94",
+  "generated_output_sha256": "af05fc5db3b556954cd5c635db2ff8db7d20fd26ce3caf236c343e64253f379b",
   "label_crosswalk": [
     {
       "chapter": "decoding-theory",
@@ -1815,14 +1815,14 @@
     {
       "bibliography_keys": [],
       "body_owner": "decoding-theory",
-      "bytes": 4720,
+      "bytes": 6449,
       "original_labels": [
         "sec:binomial-charts",
         "thm:binomial-charts"
       ],
       "proof_environments": 1,
       "sections": 0,
-      "sha256": "b86be153799d5cc7ecac7bf6248e8269ab270d4ab09dae76f4e0f7b169a3415b",
+      "sha256": "54aee9badb8a805a74998a13cb2377f1ab367b41e088c7c2ebd3b318d5657ede",
       "source": "notes/manuscript/src/dyadic-decoding/binomial-charts.tex",
       "used_by": [
         "decoding-theory"
@@ -2697,11 +2697,11 @@
         "lll"
       ],
       "body_owner": "small-carries",
-      "bytes": 13439,
+      "bytes": 13669,
       "original_labels": [],
       "proof_environments": 0,
       "sections": 2,
-      "sha256": "06cd53b7964e89701df711ac5f124a4888cb743a2564fdf1a92b6d7601808365",
+      "sha256": "00ca243bb00a9d7f671e4d5bc47c9586665edce155cbb6bcb7cdb955fb8d882f",
       "source": "notes/manuscript/src/exact-decoding.tex",
       "used_by": [
         "small-carries"
@@ -2726,7 +2726,7 @@
         "code-haviv-regev"
       ],
       "body_owner": "code-lattices",
-      "bytes": 48718,
+      "bytes": 50032,
       "original_labels": [
         "thm:code-isometry",
         "thm:main",
@@ -2744,7 +2744,7 @@
       ],
       "proof_environments": 9,
       "sections": 6,
-      "sha256": "908f5d350bd8866660efa321a7d67c3f1a0d363063b9ced11452145e9c1c0745",
+      "sha256": "980b77348d996903bece7fb4086eb57534580860d847a093e66c2e33f87dad5a",
       "source": "notes/manuscript/src/hidden-code-lattices/shortest-vectors-without-the-coordinates.tex",
       "used_by": [
         "code-lattices"
