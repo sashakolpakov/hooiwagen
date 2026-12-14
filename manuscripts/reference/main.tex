@@ -244,16 +244,18 @@ every input's minimum. A timeout gives no empty-ball conclusion.
 \textbf{Exact homogeneous search at a computed cost.} In ordinary
 dimension \(N=rn\), the calibrated prefix tree costs
 \(2^{O_r(\log^2(2N))}\operatorname{poly}(\beta)[1+T(\mu_H)]\) at the
-working minimum. Quantum backtracking square-roots the bracket. A
-separate exact search assigns a unique integer address to each original
-word through the incumbent after minimizing over orthogonal tail
-coordinates. It tests polynomial relations between the address rank and
-an integer reading that encodes the word. On the specified finite-state
-source, the first successful relation gives a shortest word in time
-polynomial in its degree and the source data. On high-minimum self-dual
-inputs with polynomially many cells and states, every disjoint pairing
-of Voronoi windows under the standard quadratic budgets still requires
-exponential degree.
+working minimum. Quantum backtracking square-roots the bracket. On a
+polynomial-size additive graph of genuine nonzero words, there is a
+different bound. Each allowed price must cover a first through its
+squared length \(\mu\), or a first must be cached. If some price in a
+polynomial-dimensional rational polytope admits only \(O(\log n)\)
+distinct squared lengths above \(\mu\) through price \(\mu\), the search
+recovers a first in quasipolynomial time. At fixed native rank it can
+also handle polynomially many additional Galois orbits of Hermitian
+energies. The exceptional lengths, orbits and price are learned during
+search. A separate polynomial-relation test on original addresses
+charges the attained degree; that degree stays exponential for the
+stated disjoint Voronoi windows on high-minimum self-dual inputs.
 \href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/advent-2026-working/FINITE_CAP_ARITHMETIC_CERTIFICATES_AND_ORIGINAL_WORD_RECOVERY.md\#19o-exact-shortest-word-search-on-a-calibrated-score-graph}{Original-word
 source and search costs}
 
@@ -318,8 +320,13 @@ expected-quasipolynomial setup gives a radius
 \(\Delta=\Omega(p^{1/n}/n^3)\). At each threshold through the target
 incumbent, one polynomial-bit call tests the interval of radius
 \(\Delta\) about any specified normalized residue at the sibling root
-\(-a\). The cost of locating an occupied interval can still exceed
-quasipolynomial time.
+\(-a\). Rotated anchors give a search costing
+\(p^{1/2-1/n}\operatorname{poly}(n,\log p)\) after setup for
+sufficiently large \(p^{1/n}\). A rank-\(k\) projection gives an
+alternative with an explicitly counted address box. On inputs with
+\(\mu(P)\ge c n p^{2/n}\) and sufficiently large \(p^{1/n}\ge\sqrt n\)
+satisfying its decoding conditions, every such box has
+\(\exp(\Omega(n\log n))\) addresses even at the minimum.
 \href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/research-audits/dyadic-single-row/SAME_RANK_EUCLIDEAN_SPLIT_PRIME_REDUCTION.md\#intervals-at-the-sibling-root}{Sibling-root
 interval test} ·
 \href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/research-audits/dyadic-single-row/SAME_RANK_EUCLIDEAN_SPLIT_PRIME_REDUCTION.md\#prime-height-independent-of-the-original-presentation}{Prime-height
@@ -34056,7 +34063,14 @@ For \(B>0\), form the homogeneous marked module \[
 and actual tag ideal: their scales are at least \(s_1(P)\) and \(B\),
 respectively. The homogeneous theorem at rank \(r+1\) applies through
 \(2B\), at fixed multiple \(2\max(1,C)\). Keeping exactly \(f=1\) and
-checking the original cost proves (47.205).
+checking the original cost proves (47.205). The same affine theorem at
+the leaves of a quadratic tower lists all integral \(E\)-linear maps
+between two fixed-native-rank modules around any written rational
+center, through a fixed multiple of the least squared determinant slope
+of their map lattice in its physical Hilbert--Schmidt metric. The tower
+proof pays for each compatible integral lift.
+\href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/research-audits/dyadic-single-row/SPARSE_GALOIS_ENDOMORPHISMS_AND_RANK_ONE_READOUT.md\#affine-balls-of-integral-subfield-maps}{Affine
+balls of integral subfield maps}
 
 The compact cubic-section construction also realizes \(P\) as the full
 integral points of one field hyperplane in \(R^{r+1}\), with exact
@@ -35017,8 +35031,12 @@ precision cost. With an isometric dyadic marking, reserving \(t\ge r\)
 rational dimensions before choosing the tail retains at least
 \(\eta/(2-\eta)\) of every capped word's rotations at tail budget
 \((1-\eta/2)B\), where \(\eta=t/(4N)\). On integral unimodular inputs
-the tail can still have rank \(\max(0,\lfloor(N-t-2)/2\rfloor)\).
-Section 19O uses direct original coordinates for scalar queries.
+the tail can still have rank \(\max(0,\lfloor(N-t-2)/2\rfloor)\). For
+product geometric weights on this aligned chart, two raw moment counters
+and unary floor sums price the original squared length after the
+correction. A certified mean below an integer threshold yields a shorter
+original word by prefix bisection. Section 19O uses direct original
+coordinates for scalar queries.
 \href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/research-audits/dyadic-single-row/DIAGONAL_LOW_RANK_MINIMIZATION.md}{Physical
 preparation and the grade gap} ·
 \href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/research-audits/global-unconditional-audit-2026-12-06/GRID_IMAGE_AND_MOMENT_CONTRACTION.md}{Grid
@@ -35972,11 +35990,17 @@ factor meets at most as many points as there are positions on one grid
 edge. Each convex block cell leaves at most \((D+1)^4\) singleton
 residues modulo \(D+1\) outside the handled lines. The residual bound
 above therefore forces \(\log D=\Omega(N\log N)\) for polynomially many
-cells and states. On a star of overlapping scalar windows, a fixed
-number of distinct fractional endpoint slopes gives polynomial counting
-cost in the written cells and numerical budget. With unrestricted slopes
-the same count can encode the number of independent sets even on an
-input with known shortest words.
+cells and states. For overlapping windows, exact counts and marked sums
+remain polynomial on stars with a fixed number of fractional endpoint
+slopes, and on forests of signed coordinate differences with a fixed
+number of widths. On the latter, summing a child over its edge interval
+shifts breakpoints by the edge width and an integer endpoint correction.
+The resulting circuit, with disjoint child variables and a unique parse,
+leaves at most \(2ED^4+FD\) records outside the affine factors for \(E\)
+joins and choice edges and \(F\) roots after restricting the letter
+sets. Both the cell costs and the attained degree are charged. With
+unrestricted endpoint slopes the count can encode the number of
+independent sets even on an input with known shortest words.
 \href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/research-audits/dyadic-single-row/ACQUIRING_THE_SUBGROUP_OF_JOINT_VORONOI_PROJECTIONS_OF_SHORTEST_WORDS.md\#counting-disjoint-and-overlapping-coordinate-windows}{Window
 counts and degree bounds}
 
@@ -36045,31 +36069,89 @@ word can improve the incumbent. Certify the least resulting grade
 graph or portfolio. Every cheaper first would then have supplied the
 same protected word address at all the primes. Race the polynomial raw
 cutoffs and budget all product graphs, feature tests, failed list tests
-and inversions. The bound depends on unresolved \emph{word residues}:
-many words can share one exceptional grade. After height compression,
-lift a working minimum and verify it in the original metric.
+and inversions. This address search pays for unresolved word residues.
+On a graph emitting genuine nonzero original words, a second search can
+discard a whole squared length after verifying one witness at that
+length. After height compression, lift a working minimum and verify it
+in the original metric.
 
-An additive native label can also yield one original affine list, even
-at large prime-power precision. Choose a cheapest prefix at each vertex
-and compute the cheapest suffix costs. For each edge on an affordable
-path, subtract the chosen prefix label at its head from the extended
-prefix label at its tail. Appending the same cheapest suffix realizes
-this difference on two affordable words. Conversely the differences
-telescope on every affordable path. Hermite normal form with the modulus
-relations, followed by translation by the cheapest complete label,
-therefore gives the exact integral affine hull of the labels in time
-polynomial in their bit lengths and the written graph. An empty graph
-returns no labels. At a degree-one split place \(P^e\), each subgroup of
-\((\mathbb Z/p^e)^r\) is native because the ring acts by scalars. For
-banks covering rotations of the same first, at most \(r\) of their
-direction annihilators generate the full sum: choose generators from
-their union modulo \(p\) and apply Nakayama. Fix one phase by a common
-rotation and try at most \((2n)^{r-1}\) phase tuples on the chosen
-banks. Each nonempty intersection is one coset of the common direction.
-Test its representative against every remaining bank up to rotation.
-Pull the surviving cosets back by the true source map and list at the
-fixed-rank cost when their least squared slopes put the cap in Section
-19H.
+\textbf{Searching by the number of affordable squared lengths.} Write
+\(q(x)\) for the integral original squared length and \(\mu\) for its
+minimum. Let \(\ell_\theta\) be an additive path price, affine in a
+parameter from a bounded rational polytope of dimension \(d\). For each
+allowed price a first must be cached or have a path of price at most
+\(\mu\). Suppose that for some price the paths costing at most \(\mu\)
+have at most \(s\) distinct squared lengths above \(\mu\). The price and
+those lengths need not be given.
+
+At trial \(g\), keep a set \(A\) of witnessed grades above \(g\). To
+find a cheapest path outside them, retain at each vertex a basis of
+actual monomial rows in increasing price order, through degree \(2|A|\)
+in the original coordinates. For a fixed continuation \(c\), the test
+\(\prod_{a\in A}(q(x+c)-a)\) is linear on those rows. If it is nonzero
+on a discarded row, it is nonzero on some retained row of no greater
+price. Maximize the minimum outside price by rational linear
+programming, separating with these paths. An empty complement or an
+optimum strictly above \(g\) settles the trial after checking the cache.
+Otherwise a dual support of at most \(d+1\) outside paths includes an
+affordable one for every allowed price. Reprice them all. Return any
+original word through \(g\), or branch on adding one of their grades to
+\(A\). At \(g\le\mu\) one branch charges a fresh exceptional grade at
+each failure, with one possible extra grade \(\mu\) on a lower trial.
+Budgeted bisection as above therefore costs
+\((d+2)^{O(s+1)}(N+s+2)^{O(s+1)}\) times polynomial graph and bit work
+in ordinary dimension \(N\). This pays for ties, failed branches and
+every path sharing a deleted grade.
+
+In fixed native rank \(r\), the same search allows \(b\) additional
+Galois orbits of the metric-weighted energy \(e(x)=x^*Hx\). Its
+normalized trace gives \(q(x)\) up to the fixed grade scale. Within one
+trial exclude the observed orbits by multiplying their conjugate linear
+factors in \(e(x)\); every conjugate has the same wrong grade. Also
+exclude the current incumbent grade \(B>g\) by one factor \(q(x)-B\).
+For each continuation, \(e(x+c)\) is affine over the real subfield in
+\(e(x)\) and \(2r\) field coordinates of \(x\). Thus the native factor
+of degree \(k\) costs \(\binom{k+2r+1}{2r+1}\) features. After each
+failure retain all the witnessed orbits. Below \(\mu\), a witness of
+grade \(\mu\) sets \(B=\mu\) and excludes the entire first shell from
+later tests. After \(b+2\) failures some witness belongs to a fresh
+exceptional scalar grade. Try each such witnessed grade in \(A\) and
+restart the orbit tests. At most \(s\) such choices along one branch
+suffice. Charging all choices and doubling work budgets gives
+quasipolynomial search for \(s=O(\log n)\) and polynomial \(b,d\) on a
+polynomial-size graph at fixed rank. A uniform bound on the required
+grades or orbits remains open.
+
+Affordable words on a fixed-price additive graph can occupy several
+rotation orbits modulo an unknown native submodule. At fixed orbit
+count, native rank and list multiplier, one can recover a first if the
+cap at the minimum fits the complete affine list on that submodule. The
+proof learns characters on actual affordable differences and pays for
+branching over the unknown classes.
+\href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/research-audits/dyadic-single-row/UNKNOWN_MODULUS_AFFINE_HINTS.md\#learning-rotation-classes-from-affordable-original-words}{Learning
+rotation classes}
+
+At a named split site, an additive native label can yield one original
+affine list even at large prime-power precision. Choose a cheapest
+prefix at each vertex and compute the cheapest suffix costs. For each
+edge on an affordable path, subtract the chosen prefix label at its head
+from the extended prefix label at its tail. Appending the same cheapest
+suffix realizes this difference on two affordable words. Conversely the
+differences telescope on every affordable path. Hermite normal form with
+the modulus relations, followed by translation by the cheapest complete
+label, therefore gives the exact integral affine hull of the labels in
+time polynomial in their bit lengths and the written graph. An empty
+graph returns no labels. At a degree-one split place \(P^e\), each
+subgroup of \((\mathbb Z/p^e)^r\) is native because the ring acts by
+scalars. For banks covering rotations of the same first, at most \(r\)
+of their direction annihilators generate the full sum: choose generators
+from their union modulo \(p\) and apply Nakayama. Fix one phase by a
+common rotation and try at most \((2n)^{r-1}\) phase tuples on the
+chosen banks. Each nonempty intersection is one coset of the common
+direction. Test its representative against every remaining bank up to
+rotation. Pull the surviving cosets back by the true source map and list
+at the fixed-rank cost when their least squared slopes put the cap in
+Section 19H.
 
 \textbf{A common subspace from affordable word squares.} For each
 complete bank acquire in price order a basis of the rational span

@@ -31,6 +31,16 @@ In fact an outside root contributes a nonzero constant modulo \(p\) after its co
 
 On the hard interval \(p\ge2^{n/4}\) choose \(h=O(1+\log B)\) at that inequality. Then \(s\le2\log_2 B\) and the number of prescribed scalar probes is \(O((1+\log B)^3)\) over the sweep in \(s\), or \(O((1+\log B)^2)\) for the correct \(s\). In particular quasipolynomial lists at quasipolynomial acquisition cost suffice at polynomial \(B\). Include the root slot \(1,\ldots,s\) in the trial index and use a verified fallback at unused slots. Uniform choice over this entire indexed menu gives inverse quasipolynomial mass to any successful completion. One can equally scan the complete trial list. The multiplicative tensor is the exact norm over the \(n\) embeddings. The short parameter list and small root tree follow from native membership alone. Producing the sample lists with the required common-word coverage is an additional step. Evaluating the norm on a word already in hand does not supply such lists.
 
+## Recovering the word from one large shift
+
+A different choice of shift recovers the entire word from one approximate **absolute** norm. Let \(Y=\sum_{i=0}^{n-1}y_i\zeta^i\) be an integral reading invertible on the original cap, with \(\sum_i|y_i|\le H\) there. The [compact radix frame](research-audits/dyadic-single-row/ONE_SHORT_RADIX_READING_IN_A_SAME_RANK_COMPACT_FRAME.md) gives such a reading at fixed native rank. Choose the least powers of five \(A>2(H+1)\) and \(P>8(H+1+A)^n\), and put \(v=1+A\zeta\). One candidate for \(N_{K/\mathbb Q}(Y+Pv)\) modulo \(P^{n-1}A^n\) suffices if its circular error is at most \(P^{n-1}/4\).
+
+Subtract \(P^nN(v)\). The coefficient of \(P^{n-1}\) is \(L=N(v)\operatorname{Tr}(Y/v)\). The sum of the absolute values of the lower terms is less than \(P^{n-1}/8\), by expanding the conjugate product with \(\|Y\|_1\le H\). Divide by \(P^{n-1}\) and round to recover \(L\bmod A^n\), including across the wrap. Since \(N(v)=1+A^n\), the power-basis trace gives
+\[
+ L/n=y_0-\sum_{j=1}^{n-1}(-A)^j y_{n-j}.
+\]
+Division by \(n\) is valid modulo \(A^n\). Centered radix digits give every coefficient of \(Y\); invert the reading and check the original word and its grade. On the compact frame the observed modulus has \(O_r(n^2\log n)\) bits. On an additive word graph \(L\) is itself additive, so a search can enumerate its distinct affordable residues in price order. The inventory includes above-cap paths. The single-observation theorem prices decoding; acquiring a candidate for a first remains part of the search.
+
 ## A graph price that removes the unit factors before interpolation
 
 One can work directly with the roots of the distinguished monic factor on a disk. The following method tries only additive marks and polynomial operations of degree proportional to the number of zero sites. It gives a sufficient, input-testable readout even when the original norm values take many unrelated values.

@@ -6,7 +6,7 @@ Let \(K=\mathbb Q(\zeta_{2n})\) have dyadic degree \(n\), \(R=O_K\), and let a m
 \]
 Write \(\|T\|_{\rm HS}\) for its ordinary Hilbert–Schmidt norm in the input metric. Fix rational \(A\ge1\). We can list all such maps with \(\|T\|_{\rm HS}^2\le A e\) in bounded-error quantum time \(2^{O_A(n/\log(2n)+\log^2(2n))}\operatorname{poly}(\beta)\). For every fixed \(A<8\), the complete listing instead takes \(2^{O_A(\log^2(2n))}\operatorname{poly}(\beta)\). At larger fixed \(A\) the same strict quasipolynomial cost applies to maps passing either of two tests on the identity coefficient.
 
-The joint-profile refinement gives the larger range \(A<59\) for standard subfields and for all subfields of ordinary degree \(O(\log^2(2n))\). [Polarized intervals from trace profiles](POLARIZED_IDEAL_INTERVALS_FROM_TRACE_PROFILES.md)
+Direct coefficient lists and the same majority reconstruction give strict quasipolynomial time for every fixed \(A\), every subfield and every positive invariant unary metric. [Polarized intervals from trace profiles](POLARIZED_IDEAL_INTERVALS_FROM_TRACE_PROFILES.md)
 
 For an unknown map passing the strict exterior area test at a standard quadratic cut, the original Gram gives an exact existence test and a polynomial-size bank of candidate lines even with noninvariant polarized content. [Acquiring the quadratic exterior cut](ACQUIRING_THE_QUADRATIC_EXTERIOR_CUT.md)
 
