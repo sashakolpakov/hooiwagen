@@ -241,23 +241,23 @@ whose worst-case normalized lower bound tends to infinity. No numerical
 growth rate for that cutoff is proved, and it is not shown to reach
 every input's minimum. A timeout gives no empty-ball conclusion.
 
-\textbf{Exact homogeneous search at a computed cost.} In ordinary
-dimension \(N=rn\), the calibrated prefix tree costs
+\textbf{Exact search on a priced source.} The calibrated prefix tree in
+ordinary dimension \(N=rn\) costs
 \(2^{O_r(\log^2(2N))}\operatorname{poly}(\beta)[1+T(\mu_H)]\) at the
-working minimum. Quantum backtracking square-roots the bracket. On a
-polynomial-size additive graph of genuine nonzero words, there is a
-different bound. Each allowed price must cover a first through its
-squared length \(\mu\), or a first must be cached. If some price in a
-polynomial-dimensional rational polytope admits only \(O(\log n)\)
-distinct squared lengths above \(\mu\) through price \(\mu\), the search
-recovers a first in quasipolynomial time. At fixed native rank it can
-also handle polynomially many additional Galois orbits of Hermitian
-energies. The exceptional lengths, orbits and price are learned during
-search. A separate polynomial-relation test on original addresses
-charges the attained degree; that degree stays exponential for the
-stated disjoint Voronoi windows on high-minimum self-dual inputs.
+working minimum; quantum backtracking square-roots the bracket. On a
+polynomial-size graph of original words, assume every allowed price
+covers a shortest word through its grade or one is cached.
+Quasipolynomial search also suffices if one admissible price admits only
+\(O(\log n)\) distinct squared lengths above the minimum through the
+minimum price cutoff, with polynomially many additional Galois orbits of
+Hermitian energies. Another search learns a residue reading along a
+shortest word's own digit path. When the competing next digits satisfy
+low-degree equations excluding its digit at each visited rank, every
+named affine fiber is either discarded or loses native rank. The cost
+includes false branches and the price search. Existence of such a source
+on every input remains open.
 \href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/advent-2026-working/FINITE_CAP_ARITHMETIC_CERTIFICATES_AND_ORIGINAL_WORD_RECOVERY.md\#19o-exact-shortest-word-search-on-a-calibrated-score-graph}{Original-word
-source and search costs}
+search bounds}
 
 \textbf{Tensor sections and readout.} At degree \(16N\), a proper
 canonical section contains every shortest-word tag on a rational
@@ -368,10 +368,13 @@ prices all exceptions. The tensor reader needs sufficient first-shell
 weight. For an unshifted unary value \(b=\alpha x\bar x\) with
 \(0<q(x)<2\mu\), the primitive positive generator of its rational ray in
 \(\alpha I\bar I\) fixes \(b\). Search by this route still requires a
-first-bearing ray and a word representing its value. The alternative
-correction \(tI\subseteq wR\subseteq I\) has parameters of polynomial
-bit length, although in almost every ideal class even the least
-parameter for a first exceeds \(\exp(\Omega(n\log\log n))\).
+first-bearing ray and a word representing its value. Several shifted
+readings can instead specify a low-dimensional original affine section.
+\href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/research-audits/dyadic-single-row/AFFINE_HERMITIAN_PROFILE_SEARCH.md\#original-sections-from-shifted-projective-values}{Shifted
+projective readings} The alternative correction
+\(tI\subseteq wR\subseteq I\) has parameters of polynomial bit length,
+although in almost every ideal class even the least parameter for a
+first exceeds \(\exp(\Omega(n\log\log n))\).
 \href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/advent-2026-working/FINITE_CAP_ARITHMETIC_CERTIFICATES_AND_ORIGINAL_WORD_RECOVERY.md\#19-integral-content-supplies-a-second-cap-test}{Hermitian
 content} ·
 \href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/advent-2026-working/FOURIER_CARRY_SAMPLING_AND_EQUATIONS_ON_AN_ORIGINAL_MINIMUM.md\#an-affine-correction-containing-every-unary-shortest-word}{Unary
@@ -35035,8 +35038,12 @@ the tail can still have rank \(\max(0,\lfloor(N-t-2)/2\rfloor)\). For
 product geometric weights on this aligned chart, two raw moment counters
 and unary floor sums price the original squared length after the
 correction. A certified mean below an integer threshold yields a shorter
-original word by prefix bisection. Section 19O uses direct original
-coordinates for scalar queries.
+original word by prefix bisection. For successive corrections, exact
+moments pay for the attained period table. A digital trial can instead
+sample the degree-\(h\) bank's leverage weights and evaluate the
+corrections on the sampled word. It finds a verified improvement in
+expected \(O((h+1)/\eta)\) trials when some polynomial-square law in
+that bank succeeds with probability \(\eta\).
 \href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/research-audits/dyadic-single-row/DIAGONAL_LOW_RANK_MINIMIZATION.md}{Physical
 preparation and the grade gap} ·
 \href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/research-audits/global-unconditional-audit-2026-12-06/GRID_IMAGE_AND_MOMENT_CONTRACTION.md}{Grid
@@ -35909,6 +35916,18 @@ optimum still has a representative with each fixed continuation. At the
 displayed budget every cut succeeds. This uses the eligible graph above,
 whose nonzero condition is already enforced.
 
+For an arbitrary original Gram with integral grades, a finite Fourier
+box covering the incumbent ball also gives a direct test. Assign the
+zero address the incumbent word of grade \(B\) and clip every other
+grade at \(B+1\). Write \(H\) for this diagonal cost in the Fourier
+basis. If a real, reversibly evaluable direction \(|h|\le A\) has
+\(\langle h,(H-BI)h\rangle\le-\gamma<0\) under uniform normalization,
+loading \(h/A\) and Fourier sampling returns a verified improvement with
+joint probability at least \(\gamma/(BA^2)\). Finding a direction with
+this margin remains a separate cost.
+\href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/QUOTIENT_PHASE_FOURIER_STATE.md\#original-grade-from-a-bounded-fourier-direction}{Original
+grade in the Fourier box}
+
 \textbf{Reading shortest words from a relation on original coordinates.}
 An integral Gram can also be used directly. In an original basis with
 orthogonal tail Gram \(H=\operatorname{diag}(B_i)\), let \(C\) be the
@@ -35929,6 +35948,16 @@ four local coordinate factors even for dense \(S\). Charge the numerical
 budgets and the local integer interval or quotient-and-remainder cells.
 \href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/research-audits/dyadic-single-row/PHYSICAL_POLYNOMIAL_RITZ_SEARCH.md}{Physical
 polynomial Ritz search}
+
+One can instead sample original coefficients against the remaining
+Gram--Schmidt cap volume. A two-coordinate Schur test can discard a
+letter with no feasible integer partner while preserving every capped
+word. The transition probabilities include the normalization at each
+prefix. Even after pair consistency, a fixed admissible head order on
+some high-minimum unimodular inputs gives at most
+\(3^N(C/\sqrt N)^{N/4}\) shortest-word probability per scalar attempt.
+\href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/DUAL_TRIANGULAR_SHELL_COST.md\#normalized-sampling-in-an-original-cap}{Cap
+sampling and the order-dependent bound}
 
 Freeze the source with its zero record, its unmodified ordinal
 \(0\le t<M\), and a coordinate bound \(|z_i|\le X\). Pack the whole word
@@ -36122,36 +36151,69 @@ quasipolynomial search for \(s=O(\log n)\) and polynomial \(b,d\) on a
 polynomial-size graph at fixed rank. A uniform bound on the required
 grades or orbits remains open.
 
-Affordable words on a fixed-price additive graph can occupy several
-rotation orbits modulo an unknown native submodule. At fixed orbit
-count, native rank and list multiplier, one can recover a first if the
-cap at the minimum fits the complete affine list on that submodule. The
-proof learns characters on actual affordable differences and pays for
-branching over the unknown classes.
+A tuple of projective Hermitian energies, observed at zero and an
+\(F\)-basis of shifts, puts the word in an original affine section of
+dimension at most \((2r+1)[E:\mathbb Q]\) for projective scalars in
+\(E\subseteq F\). An alternative on bounded integral scores learns a
+polynomial equation in the score polynomial and its derivative at one
+admissible comparison price. Finite-field lifting then lists candidates
+for original verification.
+\href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/research-audits/dyadic-single-row/AFFINE_HERMITIAN_PROFILE_SEARCH.md\#original-sections-from-shifted-projective-values}{Sections
+from shifted projective values} ·
+\href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/research-audits/dyadic-single-row/LOGARITHMIC_DERIVATIVES_OF_SHIFTED_PHYSICAL_WORDS.md\#learning-one-differential-equation-from-original-word-prices}{Differential
+recovery from path prices}
+
+Affordable labels can occupy several rotation classes modulo an unknown
+native submodule. At fixed orbit count and native rank, a search learns
+characters on affordable differences and tries the resulting classes at
+the complete affine-list cost. At a named degree-one split prime,
+cheapest prefixes and suffixes give the exact affine hull at any
+affordable cutoff: subtract the cheapest destination prefix from every
+affordable edge extension of a cheapest source prefix. Each difference
+is realized by two paths with a common suffix, and the differences
+telescope along every affordable path. Hermite normal form gives the
+lattice of differences at full precision. At most \(r\) banks generate
+the common annihilator after choosing phases, by Nakayama's lemma.
 \href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/research-audits/dyadic-single-row/UNKNOWN_MODULUS_AFFINE_HINTS.md\#learning-rotation-classes-from-affordable-original-words}{Learning
 rotation classes}
 
-At a named split site, an additive native label can yield one original
-affine list even at large prime-power precision. Choose a cheapest
-prefix at each vertex and compute the cheapest suffix costs. For each
-edge on an affordable path, subtract the chosen prefix label at its head
-from the extended prefix label at its tail. Appending the same cheapest
-suffix realizes this difference on two affordable words. Conversely the
-differences telescope on every affordable path. Hermite normal form with
-the modulus relations, followed by translation by the cheapest complete
-label, therefore gives the exact integral affine hull of the labels in
-time polynomial in their bit lengths and the written graph. An empty
-graph returns no labels. At a degree-one split place \(P^e\), each
-subgroup of \((\mathbb Z/p^e)^r\) is native because the ring acts by
-scalars. For banks covering rotations of the same first, at most \(r\)
-of their direction annihilators generate the full sum: choose generators
-from their union modulo \(p\) and apply Nakayama. Fix one phase by a
-common rotation and try at most \((2n)^{r-1}\) phase tuples on the
-chosen banks. Each nonempty intersection is one coset of the common
-direction. Test its representative against every remaining bank up to
-rotation. Pull the surviving cosets back by the true source map and list
-at the fixed-rank cost when their least squared slopes put the cap in
-Section 19H.
+\textbf{One reading per affine rank.} At a place \(\pi\) above three, a
+search can learn the reading as well as its values. Work on a graph of
+original words with an additive price covering a shortest word. In its
+sequence of digits, suppose the competing next digits of affordable
+nonfirst records at each matching prefix satisfy an equation of bounded
+degree that misses the true digit. Only prefixes on the shortest word's
+path require this property. A bank of actual paths generates their
+monomial evaluations modulo a sufficiently high power of \(\pi\).
+Products of lifted digit equations separate any missing path from that
+bank. Scaled differences of bank records identify the possible readings
+over the local ring. For polynomial degree bounds and logarithmically
+many digits, the bank and the search take quasipolynomial work at fixed
+native rank on a polynomial-size graph. Unknown prices additionally pay
+for their parameter search. For a numerical polynomial incumbent,
+modular grade suppression preserves the affordable field spans on the
+same source.
+\href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/PROJECTIVE_WINDOW_DESCENT.md\#one-unknown-reading-per-affine-rank}{Learning
+a reading and its digits} ·
+\href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/research-audits/dyadic-single-row/UNKNOWN_MODULUS_AFFINE_HINTS.md}{Grade
+suppression on original words}
+
+On an affine cell of native difference rank \(b\), one primitive scalar
+reading to precision \(a\) gives each named fiber index \(3^{na/2}\).
+Its squared normalized determinant increases by \(3^{a/b}\). With a
+polynomial-factor incumbent \(B\), logarithmic precision suffices to put
+the last canonical quotient above squared slope \(16B\). The affine
+decoder then leaves at most one projected point through \(B\), so every
+surviving fiber has smaller difference rank. The search pays for every
+attempted cell and requires a productive reading on a first-bearing
+branch at each of at most \(r\) stages. At conjugate places, readings on
+a word and its scalar rotation separate their two components when the
+same priced source covers both addressed paths. A full paired residue
+can also suffice at one digit. If an actual representative \(u\) of a
+shortest word modulo \(3L\) has squared length below \(7\mu\), testing
+\(u\) and \(-u/2\) for original membership recovers a first.
+\href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/TERNARY_MINIMUM_ISOLATION.md}{Paired
+representatives}
 
 \textbf{A common subspace from affordable word squares.} For each
 complete bank acquire in price order a basis of the rational span

@@ -14,6 +14,12 @@ At \(B=\mu\) each occupied first residue contains exactly one or exactly three m
 
 Write \(d=D/2\). The additive group \(L/\pi^2 L\) is \((\mathbb Z/9)^d\), reducing modulo three to \(L/\pi L\). Locally \(O_F\) is unramified at three and the module is free. Compatible additive coordinates are available by integer normal form. Smaller conductor degrees admit direct fixed-rank lattice searches.
 
+A representative at **both conjugate sites** gives a stronger conclusion about one first class. Equal residues to depth \(j\) at both places mean equality modulo \(m_0 L\), with \(m_0=3^j\), by the Chinese remainder theorem. Suppose an actual bank word is \(u=x+m_0v\) for a first \(x\). Then
+\[
+ q(u)=m_0 q(x+v)+m_0(m_0-1)q(v)-(m_0-1)\mu .
+\]
+If \(q(u)<(m_0^2-m_0+1)\mu\), one of \(v,x+v\) must be zero. Test \(u\) and \(-u/(m_0-1)\) for original membership and grade on every bank entry. The depth-one threshold \(7\mu\) is sharp: the marked rank-two form \(q(a,b)=\|a\|^2+\|b\|^2-\langle a,b\rangle\) in coefficient coordinates has \(\mu=1\) and \(u=(1,3)\equiv(1,0)\bmod 3L\) of grade seven. This readout requires one representative with the full joint residue. [Recovering separate scalar readings at two sites](PROJECTIVE_WINDOW_DESCENT.md#one-unknown-reading-per-affine-rank)
+
 ## Blind sampling
 
 Choose \(b\) uniformly in \(\{0,\ldots,d+1\}\). On the first residue use a uniform \(b\)-by-\(d\) ternary matrix and uniform target. Independently choose one uniform mod-nine row and target on the second residue. All registers have polynomial length. Normal form gives the affine lattice of each trial or proves the congruences inconsistent.

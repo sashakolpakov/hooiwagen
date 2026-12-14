@@ -25,6 +25,16 @@ A bound $G$ on the scaled sum of squared differences at **each** $k$ allows an a
 
 For example, on a written support $S$, compute $p^{-1}\operatorname{dist}(k_S,p\mathbb Z^S+\mathbb Z h_S)$ by an exact closest-vector computation of rank $|S|$. Its distance changes by at most $1/p$ on each unit coordinate step. Other invariant features follow by any written function of $k-k_0h$, using $h_0=1$. Individual phases supported on disjoint sets enforce a native check separately on each set. Overlap allows their Fourier frequencies to add across the common coordinates.
 
+## Original grade from a bounded Fourier direction
+
+For any positive integral Gram \(G\) and nonzero original incumbent \(x\) of grade \(B\), take an odd power of three \(Q>2\max_i\lceil\sqrt{B(G^{-1})_{ii}}\rceil\). On \((\mathbb Z/Q)^N\) decode a nonzero address to its centered integral word and decode zero to \(x\). Retain the address register. Every original word strictly below \(B\) has its own address. The even Fourier symbol \(c\) is the decoded grade clipped at \(B+1\), with \(c(0)=B\). Reversible evaluation and the Fourier transform cost polynomially in the written bits and synthesis precision. The period can be kept after an incumbent improvement.
+
+Let \(\mathcal H\) be Fourier conjugation of the diagonal symbol. The constant phase has energy \(B\). For a real reversible \(|h|\le M\), a certificate \(\langle h,(\mathcal H-BI)h\rangle\le-\gamma<0\), with uniform-input normalization, gives
+\[
+    \gamma\le B\sum_{z:c(z)<B}|\widehat h(z)|^2 .
+\]
+Load \(h/M\) into a heralded amplitude, Fourier transform, then test the decoded original grade. The joint probability of the herald and a strict improvement is at least \(\gamma/(BM^2)\). A measured certificate can be tested with a finite \(O(BM^2/\gamma)\) trial budget at constant confidence after allocating synthesis and estimation errors. A shorter address gives a negative real Fourier direction by evenness. Finding an affordable direction with a certified margin remains a separate search. [Physical variational readout](research-audits/dyadic-single-row/PHYSICAL_POLYNOMIAL_RITZ_SEARCH.md)
+
 ## Learning a projected character before selecting a word
 
 Let $H:A\longrightarrow\mathbb F_p^r$ be a written invariant function. Consider the phases $F_\theta=e_p(\theta\cdot H)$ for an unknown $\theta\in\mathbb F_p^r$. For each uniform base point, compute all field rows
