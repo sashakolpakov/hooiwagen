@@ -250,8 +250,10 @@ word through the incumbent after minimizing over orthogonal tail
 coordinates. It tests polynomial relations between the address rank and
 an integer reading that encodes the word. On the specified finite-state
 source, the first successful relation gives a shortest word in time
-polynomial in its degree and the source data. That degree can be
-exponential when the squared minimum grows linearly with dimension.
+polynomial in its degree and the source data. On high-minimum self-dual
+inputs with polynomially many cells and states, every disjoint pairing
+of Voronoi windows under the standard quadratic budgets still requires
+exponential degree.
 \href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/advent-2026-working/FINITE_CAP_ARITHMETIC_CERTIFICATES_AND_ORIGINAL_WORD_RECOVERY.md\#19o-exact-shortest-word-search-on-a-calibrated-score-graph}{Original-word
 source and search costs}
 
@@ -311,8 +313,15 @@ winner-preserving height compression makes the written target polynomial
 in \(n\) at fixed \(r\), independently of the original input length
 \(\beta\). That compression preserves exact shortest-word recovery; a
 general approximation-ratio transfer uses the direct metric sandwich
-above. A table indexed by all \(p\) residues can exceed quasipolynomial
-time.
+above. For unary targets and sufficiently large \(p\), verified
+expected-quasipolynomial setup gives a radius
+\(\Delta=\Omega(p^{1/n}/n^3)\). At each threshold through the target
+incumbent, one polynomial-bit call tests the interval of radius
+\(\Delta\) about any specified normalized residue at the sibling root
+\(-a\). The cost of locating an occupied interval can still exceed
+quasipolynomial time.
+\href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/research-audits/dyadic-single-row/SAME_RANK_EUCLIDEAN_SPLIT_PRIME_REDUCTION.md\#intervals-at-the-sibling-root}{Sibling-root
+interval test} ·
 \href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/research-audits/dyadic-single-row/SAME_RANK_EUCLIDEAN_SPLIT_PRIME_REDUCTION.md\#prime-height-independent-of-the-original-presentation}{Prime-height
 bound and original inverse}
 
@@ -35004,8 +35013,12 @@ nearest-integer corrections retain every nonzero capped word and remove
 the entire tail alphabet. Uniform shortest-word probability gains its
 exact size relative to that transfer's own full box. One-coordinate
 floor moments prepare the folded physical tensor at the same degree and
-precision cost. Section 19O uses direct original coordinates for scalar
-and record queries.
+precision cost. With an isometric dyadic marking, reserving \(t\ge r\)
+rational dimensions before choosing the tail retains at least
+\(\eta/(2-\eta)\) of every capped word's rotations at tail budget
+\((1-\eta/2)B\), where \(\eta=t/(4N)\). On integral unimodular inputs
+the tail can still have rank \(\max(0,\lfloor(N-t-2)/2\rfloor)\).
+Section 19O uses direct original coordinates for scalar queries.
 \href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/research-audits/dyadic-single-row/DIAGONAL_LOW_RANK_MINIMIZATION.md}{Physical
 preparation and the grade gap} ·
 \href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/research-audits/global-unconditional-audit-2026-12-06/GRID_IMAGE_AND_MOMENT_CONTRACTION.md}{Grid
@@ -35269,8 +35282,14 @@ least \(n^{n/16-o(n)}\) common nonzero integer readings that pass every
 one of \(\exp(O(\log^2 n))\) positive semidefinite price tests at
 \(\mu\), when each price has rotation-averaged pullback bounded by the
 original form. At most \(3^n\) readings can come from original words
-through \(\mu\). A search using two projections can test whether their
-readings lift to the same original word.
+through \(\mu\). Two independent multiplier readings in affine flats of
+dimension \(t\) locate the same word in an original section of rank at
+most \(2t+1\). For a polynomial-size multiplier bank, infeasible
+diagonal price tests can learn a passing union of \(k\) unknown flats in
+quasipolynomial time when \(k(t+1)=O(\log n)\). Each failed test
+supplies at most \(n/2+1\) tuples to branch on. On the high-minimum
+inputs above, at least \(2^{n/2}-k2^t-1\) nonzero Boolean labels outside
+the flats still pass every such diagonal price at the minimum.
 \href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/research-audits/dyadic-single-row/ORTHOGONAL_LINE_LABEL_RANK.md}{Line
 covolumes and simultaneous projected prices}
 
@@ -35936,12 +35955,30 @@ contribute at most \(D^2\) more. Charging the first edge that crosses
 of the squared product of the affine factors on ordinal intervals locate
 those records for exact original repricing. The least candidate is a
 shortest word. The cost is polynomial in the first successful bidegree,
-paid cells, budgets and written bits. On the unrestricted source with
-polynomially many cells and states, an integral self-dual lattice with
-minimum \(\Omega(N)\) and \(\Omega(N)\) unpaired heads contains a cube
-of side \(\Omega(\sqrt N)\). A line meets a cube of side cardinality
-\(s\) in at most \(s\) points. The cell and residual counts then force
-\(\log D=\Omega(N\log N)\) for this packing.
+paid cells, budgets and written bits. Disjoint Voronoi windows can prune
+pairs of letters before this fit. For each pair compute the Voronoi
+window and a shortest word in the original section spanned by its dual
+coordinates, including paired tails. Either a cached section supplies
+the minimum or every represented first passes the windows. Count the
+retained blocks with the same budget recurrence. After regrouping use
+the fixed mixed-radix head address in place of its ordinal, and choose
+the packing base using the full address range. On an integral self-dual
+input with squared minimum \(\mu\ge cN\), every matching and every
+allowed tail rank retain at least \((\mu^2/(64N))^{N/2}\) records
+including zero, for the stated diagonal budgets and any extra quadratic
+tail budget at least \(dB/N\). They contain a grid of side
+\(\Omega(\sqrt N)\) in all \(N\) original coordinates. Each affine
+factor meets at most as many points as there are positions on one grid
+edge. Each convex block cell leaves at most \((D+1)^4\) singleton
+residues modulo \(D+1\) outside the handled lines. The residual bound
+above therefore forces \(\log D=\Omega(N\log N)\) for polynomially many
+cells and states. On a star of overlapping scalar windows, a fixed
+number of distinct fractional endpoint slopes gives polynomial counting
+cost in the written cells and numerical budget. With unrestricted slopes
+the same count can encode the number of independent sets even on an
+input with known shortest words.
+\href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/research-audits/dyadic-single-row/ACQUIRING_THE_SUBGROUP_OF_JOINT_VORONOI_PROJECTIONS_OF_SHORTEST_WORDS.md\#counting-disjoint-and-overlapping-coordinate-windows}{Window
+counts and degree bounds}
 
 \textbf{Recovering a word from lower bounds on its address residues.} On
 one covering graph at raw cutoff \(t\), use independent integral
