@@ -241,40 +241,31 @@ whose worst-case normalized lower bound tends to infinity. No numerical
 growth rate for that cutoff is proved, and it is not shown to reach
 every input's minimum. A timeout gives no empty-ball conclusion.
 
-\textbf{Exact homogeneous search at a computed cost.} After frame setup,
-the prefix tree takes
-\(2^{O_r(\log^2(2N))}\operatorname{poly}(\beta)[1+T(\mu_H)]\), \(N=rn\),
-at the working minimum \(\mu_H\). Quantum backtracking square-roots the
-bracket. Screened split-prime cycle segments give a separate bound from
-compatible walks. On a product of genuine words, scalar moments decide
-the original grade and recover a shortest word at a cost set by the
-maximum grade and Gram cross rank. Joint moments of integral scores and
-grade-weighted features instead enclose each candidate grade in a tube
-around a computed plane. After moment acquisition, exact original search
-takes \(2^{O(h_*+1)}\) times polynomial work in the data and numerical
-score resolution. The dimension \(h_*\) includes earlier cells for empty
-grades. A half-field reading test instead recovers a shortest word when
-both rotations exclude a specified pattern of disjoint nonparallel
-pairs. Passing through the minimum requires \(\mu/s_1=O_r(\log^2 n)\)
-for logarithmically many pairs, even when the metric determines the
-readings.
-\href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/advent-2026-working/FINITE_CAP_ARITHMETIC_CERTIFICATES_AND_ORIGINAL_WORD_RECOVERY.md\#19o-exact-shortest-word-search-on-a-calibrated-score-graph}{Chapter
-47, Section 19O}
+\textbf{Exact homogeneous search at a computed cost.} In ordinary
+dimension \(N=rn\), the calibrated prefix tree costs
+\(2^{O_r(\log^2(2N))}\operatorname{poly}(\beta)[1+T(\mu_H)]\) at the
+working minimum. Quantum backtracking square-roots the bracket. A
+separate exact search assigns a unique integer address to each original
+word through the incumbent after minimizing over orthogonal tail
+coordinates. It tests polynomial relations between the address rank and
+an integer reading that encodes the word. On the specified finite-state
+source, the first successful relation gives a shortest word in time
+polynomial in its degree and the source data. That degree can be
+exponential when the squared minimum grows linearly with dimension.
+\href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/advent-2026-working/FINITE_CAP_ARITHMETIC_CERTIFICATES_AND_ORIGINAL_WORD_RECOVERY.md\#19o-exact-shortest-word-search-on-a-calibrated-score-graph}{Original-word
+source and search costs}
 
 \textbf{Tensor sections and readout.} At degree \(16N\), a proper
 canonical section contains every shortest-word tag on a rational
 quarter-turn lattice of rank \(N\ge128\). At sufficiently large
 polynomial degree, a circuit tests the span at a specified original
-grade and reads a verified word on acceptance. Every positive rational
-Gram also gives a product box of distinct original words covering the
-firsts on which raw physical tensor powers with polynomial
-auxiliary-grade weights can be prepared at polynomial cost in their
-numerical degrees. A uniform expected-time algorithm still needs a
-source and reader with sufficient first-shell acceptance on every input.
-For the separate centered quotient source the exact first probability is
-\(m_1/(I-1)\), with \(m_1\) shortest words and period index \(I>1\)
-under the stated retention guard. Joint Voronoi tests can reduce that
-index, preserving a first in the quotient or among the saved words.
+grade and reads a verified word on acceptance. On every positive
+rational Gram, an aligned orthogonal section gives an explicit source
+covering the shortest words. Nearest-integer corrections remove its tail
+coordinates while retaining polynomial-cost preparation of raw tensor
+powers with the specified polynomial weights. The cost includes their
+numerical degrees. The expected time to read a shortest word still
+depends on its acceptance probability.
 \href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/advent-2026-working/FINITE_CAP_ARITHMETIC_CERTIFICATES_AND_ORIGINAL_WORD_RECOVERY.md\#a-shortest-vector-tag-below-the-tensor-determinant-scale}{Physical
 tensor preparation and original readout}
 
@@ -302,9 +293,13 @@ vector. A target vector within the factor \(1+1/[2(B+1)]\) of the target
 minimum in \textbf{squared length} also suffices: \[
  \left(1+\frac1{2(B+1)}\right)(1+\epsilon)\mu
                     <(1-\epsilon)(\mu+1).
-\] The required precision has polynomial binary length. An algorithm
-polynomial in the numerical reciprocal accuracy \(2(B+1)\) would not, by
-that fact alone, meet the desired input-bit complexity.
+\] The required precision has polynomial binary length. The prime can
+also be chosen so that any one coefficient magnitude of a shortest
+target word recovers an original shortest word up to signed rotation,
+even when the track and position are unknown. Obtaining one such
+magnitude remains part of the search.
+\href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/research-audits/dyadic-single-row/SAME_RANK_EUCLIDEAN_SPLIT_PRIME_REDUCTION.md\#recovering-a-word-from-one-physical-coefficient}{Single-coefficient
+decoder}
 \href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/research-audits/dyadic-single-row/SAME_RANK_EUCLIDEAN_SPLIT_PRIME_REDUCTION.md\#binary-height-and-the-source-grade-gap}{Same-rank
 Euclidean reduction and grade-gap proof}
 
@@ -35001,8 +34996,16 @@ original grades on either side by a constant gap. A Chebyshev filter and
 signed prefix sums recover a shortest word at degree
 \(O(\sqrt{C_0}\log(C_0|\mathcal X|))\), where \(C_0\) bounds the whole
 box grade and exceeds the incumbent by at least one. This is a numerical
-parameter. At degree \(16N\), even an unweighted tensor on a cubic input
-can give all shortest-word planes together weight at most \(2^{2-16N}\).
+parameter. At degree \(16N\) the unmodified box on a cubic input can
+give all shortest-word planes together weight at most \(2^{2-16N}\). A
+newly aligned transfer folds \(d=\lfloor(N-1)/3\rfloor\) long orthogonal
+coordinates in expected polynomial bit setup. Independent
+nearest-integer corrections retain every nonzero capped word and remove
+the entire tail alphabet. Uniform shortest-word probability gains its
+exact size relative to that transfer's own full box. One-coordinate
+floor moments prepare the folded physical tensor at the same degree and
+precision cost. Section 19O uses direct original coordinates for scalar
+and record queries.
 \href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/research-audits/dyadic-single-row/DIAGONAL_LOW_RANK_MINIMIZATION.md}{Physical
 preparation and the grade gap} ·
 \href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/research-audits/global-unconditional-audit-2026-12-06/GRID_IMAGE_AND_MOMENT_CONTRACTION.md}{Grid
@@ -35259,6 +35262,17 @@ a path product of at least \(2^{\mu/4}\) before its ordinary dimension
 falls to \(\mu/2\).
 \href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/research-audits/dyadic-single-row/LEAST_RELATIVE_GLUE_IN_ALL_FRAMES_AND_EXACT_SEARCH_ON_BALANCED_SPLITS.md}{Balanced
 tree search and its original-word decoder}
+
+On canonical self-dual unary ideals of squared minimum \(\mu\ge cn\) in
+the large relative classes, a single half-field projection admits at
+least \(n^{n/16-o(n)}\) common nonzero integer readings that pass every
+one of \(\exp(O(\log^2 n))\) positive semidefinite price tests at
+\(\mu\), when each price has rotation-averaged pullback bounded by the
+original form. At most \(3^n\) readings can come from original words
+through \(\mu\). A search using two projections can test whether their
+readings lift to the same original word.
+\href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/research-audits/dyadic-single-row/ORTHOGONAL_LINE_LABEL_RANK.md}{Line
+covolumes and simultaneous projected prices}
 
 \subsection{When different residue classes have the same physical
 cost}\label{when-different-residue-classes-have-the-same-physical-cost}
@@ -35595,11 +35609,11 @@ scores of one ordinary row}
 \section{19O. Exact shortest-word search on a calibrated score
 graph}\label{o.-exact-shortest-word-search-on-a-calibrated-score-graph}
 
-Each accepted path below returns a nonzero lattice word. The search can
-end by pricing complete paths, by solving sections of the original
-lattice, or by certifying that a proper sublattice and saved candidates
-together contain a first. In the general case an explicit bound counts
-the prefixes still requiring a search.
+Each accepted path of the calibrated graph returns a nonzero lattice
+word. The search can end by pricing complete paths, by solving sections
+of the original lattice, or by certifying that a proper sublattice and
+saved candidates together contain a first. In the general case an
+explicit bound counts the prefixes still requiring a search.
 
 \textbf{The search bound.} Write \(n\) for the field degree, \(r\) for
 the fixed native rank, \(N=rn\), and \(\beta\) for the original bit
@@ -35857,6 +35871,77 @@ replacement. Thus even if neighboring cuts retain opposite sides, an
 optimum still has a representative with each fixed continuation. At the
 displayed budget every cut succeeds. This uses the eligible graph above,
 whose nonzero condition is already enforced.
+
+\textbf{Reading shortest words from a relation on original coordinates.}
+An integral Gram can also be used directly. In an original basis with
+orthogonal tail Gram \(H=\operatorname{diag}(B_i)\), let \(C\) be the
+tail--head cross block and \(S\) the head Schur complement. Require
+\(B_i>4B\) at the incumbent \(B\) and \(C_i=c_i e_{j_i}^{\mathsf T}\) at
+distinct head coordinates with positive \(c_i\mid B_i\). Section 19J
+supplies such a basis. An empty tail gives the ordinary coordinate box.
+Use the integer box \(|u_j|\le\lfloor\sqrt{B(S^{-1})_{jj}}\rfloor\) and
+the original word \[
+ z(u)=(u,-\lfloor H^{-1}Cu+1/2\rfloor).
+\] Every word through \(B\) occurs exactly once since each tail residual
+has magnitude below \(1/2\). A verified diagonal lower bound for \(S\)
+and the squared tail residuals give additive lower bounds. For a
+numerical budget \(D_0\), charge each term \(v\) by
+\(\lfloor D_0v/B\rfloor\) and retain total charge at most \(D_0\). On
+the resulting source, interval sums of \(1,q(z),q(z)^2\) use at most
+four local coordinate factors even for dense \(S\). Charge the numerical
+budgets and the local integer interval or quotient-and-remainder cells.
+\href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/research-audits/dyadic-single-row/PHYSICAL_POLYNOMIAL_RITZ_SEARCH.md}{Physical
+polynomial Ritz search}
+
+Freeze the source with its zero record, its unmodified ordinal
+\(0\le t<M\), and a coordinate bound \(|z_i|\le X\). Pack the whole word
+as \(Y=\sum_{i=0}^{N-1}A^i z_i\) with \(A>2M(2XM+X)\). Suffix counts
+give each letter's ordinal increment by counting completions of earlier
+choices at the same prefix. This increment and the contribution to \(Y\)
+are affine on each fixed-charge cell after splitting at cumulative-count
+boundaries. Two binomial expansions accumulate their mixed powers using
+integer interval sums or two-dimensional quotient-and-remainder sums.
+Compute the resulting Gram of the monomials \(t^iY^j\) in increasing
+bidegree until its kernel supplies a nonzero relation \(H_*(t,Y)=0\) of
+total degree \(D\). On a rational affine factor \(Y=at+b\), two records
+determine an original affine line. Clear their ordinal difference, at
+most \(M\), and uniqueness of the balanced radix gives the coordinate
+identities. To find the records, divide \(H_*\) by the factor's full
+power. The square of the quotient is a nonnegative weight supported on
+the graph. Check the integer ordinal roots of the quotient restricted to
+the graph, then use positive interval sums to find up to two further
+records, subtracting the known zero atom. Reprice the explicit records
+and solve the saturated original span of a line in rank at most two
+whenever two graph records are found. These candidates dominate all
+nonzero records on the factors.
+
+A univariate restriction of \(H_*\) with more than \(D\) roots vanishes
+identically. Thus a longer affine fiber is already covered. An unpaired
+interval leaves at most \(D\) letters. In a paired cell the quotient
+counts for different residues differ by at most one. A surviving short
+fiber therefore leaves at most \(D+2\) quotient rows, each with at most
+\(D\) unresolved residues. Write \(E\) for the resulting live edge count
+and \(F\) for the number of accepting states. At a state with more than
+\(D\) prefixes, combine each suffix with \(D+1\) prefixes of distinct
+ordinals. Any common irreducible factor of the translated polynomials
+that contains a rational suffix point is affine. All \(D+1\) translates
+of that factor divide \(H_*\), so two coincide up to scale. It is
+therefore invariant along a rational direction with nonzero ordinal
+increment. An irreducible polynomial in the remaining linear coordinate
+can have a rational zero only in degree one. Bézout leaves at most
+\(D^2\) suffixes off those lines. Lines containing more than \(D\)
+suffixes were covered for every prefix, and the remaining lines
+contribute at most \(D^2\) more. Charging the first edge that crosses
+\(D\) prefixes bounds the unresolved record count by \(2ED^3+DF\). Sums
+of the squared product of the affine factors on ordinal intervals locate
+those records for exact original repricing. The least candidate is a
+shortest word. The cost is polynomial in the first successful bidegree,
+paid cells, budgets and written bits. On the unrestricted source with
+polynomially many cells and states, an integral self-dual lattice with
+minimum \(\Omega(N)\) and \(\Omega(N)\) unpaired heads contains a cube
+of side \(\Omega(\sqrt N)\). A line meets a cube of side cardinality
+\(s\) in at most \(s\) points. The cell and residual counts then force
+\(\log D=\Omega(N\log N)\) for this packing.
 
 \textbf{Recovering a word from lower bounds on its address residues.} On
 one covering graph at raw cutoff \(t\), use independent integral
@@ -36492,12 +36577,15 @@ complete affine decoders, original lifts and height resets; (47.223)
 gives the all-target length approximation. Sections 19J--19N give
 separate tests with their own support, score or integral-fiber budgets.
 
-Section 19O prices the smaller response count at each path cut. Its
-moment tests pay either the scalar degree and Gram cross rank, or the
-largest fitted dimension through the first grade. Section 19J prices the
-centered source after subgroup restriction and bounds the first signal
-of the unconditioned low-degree feature space. A uniform quasipolynomial
-exact-search bound at the first grade remains open. The
+Section 19O prices the smaller response count at each path cut. On the
+direct original-coordinate source it instead prices the first bidegree
+giving a relation on the packed word and ordinal, together with the
+actual budget states and cells. Other moment tests pay the scalar degree
+and Gram cross rank or the largest fitted dimension through the first
+grade. Section 19J prices the centered source after subgroup restriction
+and bounds the first signal of the unconditioned low-degree feature
+space. A uniform quasipolynomial exact-search bound at the first grade
+remains open. The
 \href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/advent-2026-working/RESULTS_AND_REMAINING_GAP.md}{current
 results summary} gives the explicit resource limits of the proved
 algorithms.
