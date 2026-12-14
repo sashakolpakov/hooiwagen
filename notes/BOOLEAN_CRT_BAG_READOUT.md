@@ -33,6 +33,43 @@ These tests compose on the **same physical signs**. Suppose a sequence of bag de
 
 There are two exact terminal prices. First compute the minimum and maximum raw scores on the live Boolean tree. If both equal \(T\), obtain a word by following attainable states. In particular this happens if for every surviving word the combined bag congruences force \(D=T\bmod M\) with \(M>2W\), even when no individual congruence suffices. Second, if the unpinned score lattice has rational rank at most \(k\), the live score set has at most \(k\) distinct integers by Vandermonde. Test \(v_k(T)\) against its rational span to decide presence exactly; one extra distinct Vandermonde row would be independent. Repeating on prefixes recovers a true word, since the number of attained scores can only decrease. One can also condition on all subsets of at most \(h\) initially pinned sites and their values at cost at most \((1+2s)^h\). Every successful candidate is checked at its original score and prime.
 
+## Recovering an original word from two prime panels
+
+Encode a bounded integral word injectively by a positional integer \(I\in[0,U]\). A proposed integer can be decoded and checked for original membership, nonzero value and the trial grade. Use disjoint panels of primes \(p\) and \(q\). A complete query gives rational nonnegative tables \(V_{pq}(a,b)\) for the two residues of this same address, with shared unary marginals. Every original cap word supplies point-mass tables. Write \(k_p,k_q\) for the respective support sizes. The bipartite support graph at \((p,q)\), with \(e_{pq}\) edges and \(c_{pq}\) connected components, has cycle dimension \(e_{pq}-k_p-k_q+c_{pq}\). Let \(b\) be the sum of these dimensions.
+
+The list calculation uses only one polynomial in the address. For prime lists \(S_q\), put \(Q=\prod q\), \(W=\max(2,U)\). The lattice of degree-at-most-\(d\) integer polynomials vanishing on the lists modulo their respective primes has index at most \(\prod q^{|S_q|}\). Scale coefficient \(i\) by \(W^i\). LLL gives a nonzero polynomial whose absolute value on \([0,U]\) is at most
+
+\[
+ \sqrt{d+1}\,2^{d/4}W^{d/2}\left(\prod q^{|S_q|}\right)^{1/(d+1)} .
+\]
+
+If this bound is below \(Q\), every address meeting all lists is an integer root. Test the at most \(d\) roots. This is the scalar instance of the [coefficient-lattice list calculation](HERMITIAN_SCALAR_PROFILE_READOUT.md#list-recovery-of-a-field-ratio-below-majority). For a positive anchor \(I\bmod p=a\), use the neighboring \(q\)-symbols as lists. If all compatible roots fail verification, the valid inequality
+\(\sum_q {\bf1}_{I\bmod p=a,\, I\bmod q\notin S_q}\ge {\bf1}_{I\bmod p=a}\)
+strictly separates this query. The same test with unconditional first-panel lists gives a cut requiring at least one first-panel miss.
+
+Here is a sufficient rank budget. Use \(m\) first primes and \(\ell\) second primes, with the largest log prime at most twice the smallest in each panel. Put \(B_0=\sum_q(k_q-1)\). The total excess \(E_{pa}=\sum_q(\deg_{pq}(a)-1)\), summed over all positive anchors, is at most \(mB_0+b\), by the cycle formula. Suppose
+\[
+ b\le C_0+mC_1+h\sum_p k_p
+\]
+for nonnegative budgets and integral \(h\). If some \(E_{pa}\le h\), its list product is at most \(Q^{1+2h/\ell}\). Otherwise subtraction gives \(\sum_p k_p\le m(B_0+C_1)+C_0\), bounding the unconditional list product by \((\prod p)^{2(B_0+C_1+C_0/m)}\). In each alternative, round the exponent up to a positive integer \(K\), take \(d=2K\), and provision the panel product above \((2K+1)2^K W^{2K}\). Choose the second panel first, then use \(B_0\le\sum_q(q-1)\) to size the first. Sieving comparable primes, writing all tables, reducing the coefficient lattices and verifying their integer roots cost polynomial time in the numerical budgets, \(\log W\) and the original verification cost.
+
+The rank budget can include the dense original grade. On a genuine binary sign deck, decorate each cell with its mass-scaled singleton and pair moments. For each sign pair, a flow on the original grammar carries the two signs and one residue modulo \(pq\) to the specified endpoint. The true quadratic grade is linear in these moments and is bounded by \(g V_{pq}(a,b)\) in the cell. Glue common endpoint moments by summation. A cycle changing a positive mass \(V\) by \(\xi\) changes every local auxiliary \(z\) by \(\xi z/V\), preserving homogeneous cell constraints in both directions. Thus \(b\) is at most the restricted rank of the shared and other active linear conditions plus the available face dimension. In particular \(t\) shared quantities per endpoint cost at most \(t(\ell\sum_p k_p+m\sum_q k_q)\) in rank. All cell flows still count in the construction time. From a written rational completion one can freeze normalized cell data and shared summaries, then take a vertex of the resulting rational mass LP. A cut at this vertex separates the supplied query directly when it depends only on the fixed summaries.
+
+Agreement of the untagged edge, running residue and final residue across all pair flows can still miss an original sign constraint. For example, take centered binary spins with pair moments given by the Gram of \(e_1,\ldots,e_5,u\), where \(u\) is a rational unit vector with positive entries summing to more than two. Each pair has a genuine binary law. Every joint signing satisfies \((2\sigma_6-\sum_{i=1}^5\sigma_i)^2\ge1\) by parity, while the specified pair moments give \(9-4\sum_i u_i<1\). On an ordered source with independent uniform residue blocks before, between and after the coupled signs, each tagged flow can use its own two-sign law and the common independent baseline elsewhere. A uniform intervening block makes the untagged running residue independent of the earlier coupled sign, and an unused uniform block masks the endpoint. The quadratic parity row detects exactly the disagreement that these shared flows can miss.
+
+### Separating an originally supplied partial query
+
+Let \(F(y)\) be the complete fiber over the supplied coordinates of a bounded rational outer LP. The following test can project a valid cut back to \(y\). For one anchor of mass \(u\), write \(V_q(b)\) for its joint entries, \(w_q=\lceil\log_2 q\rceil\), \(\tau=\lfloor\log_2 Q\rfloor\), and \(C_d=\frac12\lceil\log_2(d+1)\rceil+d/4+(d/2)\lceil\log_2 W\rceil\). For a choice of lists form the affine gain
+\[
+ \left(\tau-C_d-\sum_q w_q |S_q|/(d+1)\right)u
+ -\sum_q w_q\left(u-\sum_{b\in S_q}V_q(b)\right).
+\]
+At a genuine point mass a positive gain makes the product of its *agreeing* primes exceed the polynomial bound above. Thus a failed root list gives a globally valid upper bound of zero on its gain.
+
+Minimize the maximum gain over \(F(y)\) for the written anchors and degree menu. At each query the maximizing list includes precisely the symbols with \(V_q(b)>u/(d+1)\), with ties omitted. The sum of the positive parts gives a polynomial-size LP. A positive optimum supplies a dual mixture with positive gain throughout the fiber. Thresholding its symbol weights at a common level per anchor and degree yields at most one more list than the number of entries for that choice. Verify the roots of these lists. If all fail, add their valid mixed inequality and use a Farkas certificate to separate \(y\). A nonpositive optimum returns a completion passing every tested upper bound.
+
+One can also normalize one positive-attainable anchor to mass one by homogenizing the bounded fiber. A positive normalized margin makes the failed mixed inequality force that anchor to zero throughout the surviving fiber. At most one such deletion per anchor is needed. Recompute each local LP from the initial formulation and the deleted-anchor equations to bound the bit cost. Only the globally valid mixed inequalities enter the final projection. Even a genuine uniform law on a long interval can have all conditional symbol probabilities at most \(1/(d+1)\) for sufficiently large primes, so empty lists maximize the gain. Conditional sign moments offer a separate direct test of the physical grade. [Rounding from conditional separators](AFFINE_READING_PREPARATION.md#decoding-an-original-sign-word-from-conditional-moments)
+
 ## Primitive residues on every switch
 
 Here is an integer-score family illustrating why separate small moduli can help when every switch is primitive at every selected prime. It is an arithmetic example for the contraction; it does not assert a native minimum has these weights.
@@ -45,7 +82,7 @@ Choose \(s\) distinct odd primes \(q_i>8s\), put \(M=\prod_iq_i\), and let \(w_i
 
 The degree-one test therefore imposes every one of the \(s\) congruences with polynomial work and no prime input. For each surviving word CRT gives \(D=T\bmod M\), whence equality. Empty targets are also decided. This works when the written weights have polynomial bit height, even though the subgroup generated by **every single switch** modulo \(M\) has order \(M\).
 
-For the full native problem the sufficient conditions concern a priced bag tree, manageable partial statistics, and either enough modular deletions or a small terminal score set. The procedure both tests these conditions and recovers words when they hold. A guarantee for an arbitrary input, including how to obtain a covering sign cube, remains open.
+For the full native problem the sufficient conditions concern a priced bag tree, manageable partial statistics, and either enough modular deletions or a small terminal score set. The procedure both tests these conditions and recovers words when they hold. The [odd-pivot sign cubes](research-audits/dyadic-single-row/JOINT_COORDINATE_GRAPH_CUT.md#an-odd-pivot-gives-a-sign-representation-of-every-first) cover every first. A guarantee of affordable bag trees with sufficient deletions or small terminal score sets on those cubes remains open.
 
 ### Singleton-bag replay
 

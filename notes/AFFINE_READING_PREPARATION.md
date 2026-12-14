@@ -60,6 +60,21 @@ over \(N\) steps of size \(\eta\). With \(\eta=\sqrt{D'}/(C\sqrt N)\), average r
 
 This uses an outer polytope in place of the true marginals used by the [shell-trained preparation](ENTROPY_TOWER_PREPARATION.md). A lower bound on the number of distinct preserving keys multiplies their total probability. A fractional table with a large tree entropy can weaken the guarantee even when the true ground state is simple.
 
+## Decoding an original sign word from conditional moments
+
+On a full binary deck on which every signing gives a nonzero original word, write the integer grade as \(c+\sum_i a_i\sigma_i+\sum_{i<j} A_{ij}\sigma_i\sigma_j\). Given \(m\ge2\) free signs, let \(L=\lceil\log_2 m\rceil\). Suppose the query gives consistent nonnegative marginals through order \(\min(m,kL+2)\) and the grade computed from its pairs is at most the integer \(g\). One can recover a word of grade at most \(g\) whenever the following conditional splits succeed. The graph and its separators need not be supplied.
+
+Start with all signs as the target \(V\). At a positive history, try every set \(S\) of at most \(k\) unconditioned indices, including indices outside \(V\). For each positive extension \(z\) by the signs on \(S\), let \(p=\Pr(z)\), \(m_i=\mathbb E[{\bf1}_z\sigma_i]\) and \(m_{ij}=\mathbb E[{\bf1}_z\sigma_i\sigma_j]\). In \(V\setminus S\), join \(i,j\) when
+\[
+ A_{ij}\big(m_i m_j/p-m_{ij}\big)>
+ \eta,\qquad \eta=\big[2{\textstyle\binom m2}2^{kL}\big]^{-1}.
+\]
+Accept \(S\) if in every positive extension all components have size at most \(\lceil|V|/2\rceil\). Draw the extension from its measured conditional law, emit \(V\cap S\), and generate the components independently with this extended history. Only target signs are emitted. A singleton uses its measured conditional sign.
+
+Marginal consistency preserves each emitted sign's conditional mean. For a pair first separated at \(z\), the left side of the test is exactly its mass-weighted excess grade. At most \(2^{kL}\) such histories separate a given pair, and each contributes at most \(\eta\). The resulting law has expected physical grade at most \(g+1/2\). Conditional expectation selects an actual signing of integer grade at most \(g\), using \((2m+1)^{O(kL+1)}\operatorname{poly}(\mathrm{bits})\) bit operations including the tables.
+
+A common law factoring on a graph of treewidth at most \(k-1\) guarantees these splits. A centroid bag for the current target separates balanced pieces, and conditioning on it makes their cross covariances zero. The guarantee persists when every queried \(p,m_i,m_j,m_{ij}\) differs from the corresponding unnormalized quantity of that law by at most \(\delta\), provided \(4\delta\max|A_{ij}|\le\eta\). Indeed \(ab/p\), extended by zero at \(p=0\), is Lipschitz with constant one in the sum norm on \(|a|,|b|\le p\). On other queries a stalled search identifies a positive history and failed separator tests. The CRT tables can supply conditional pair grades at their own endpoints. Applying this decoder also requires the indicated higher-order marginals. [Word-address tests on two prime panels](BOOLEAN_CRT_BAG_READOUT.md#recovering-an-original-word-from-two-prime-panels)
+
 ## Native pair-table preparation
 
 At \(n=16,\ p=1153,\ \omega=194\), the first absolute reading has four scalar coordinates. The replay computes its singleton and pair support masks separately from the rounded physical transfer at each energy split. A transfer projects to at most two coordinates. The preparation chooses a rooted tree minimizing the product of its root alphabet size and its maximum child branching factors. It then samples uniformly at the root and among each parent's permitted child values. The original prime test and the full affine child computations follow tree selection. This implementation uses the explicit branching bound, a sufficient special case of the joint-information criterion above.

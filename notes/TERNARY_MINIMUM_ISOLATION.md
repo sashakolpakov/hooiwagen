@@ -14,11 +14,11 @@ At \(B=\mu\) each occupied first residue contains exactly one or exactly three m
 
 Write \(d=D/2\). The additive group \(L/\pi^2 L\) is \((\mathbb Z/9)^d\), reducing modulo three to \(L/\pi L\). Locally \(O_F\) is unramified at three and the module is free. Compatible additive coordinates are available by integer normal form. Smaller conductor degrees admit direct fixed-rank lattice searches.
 
-A representative at **both conjugate sites** gives a stronger conclusion about one first class. Equal residues to depth \(j\) at both places mean equality modulo \(m_0 L\), with \(m_0=3^j\), by the Chinese remainder theorem. Suppose an actual bank word is \(u=x+m_0v\) for a first \(x\). Then
+At **both conjugate sites**, agreement to depth \(j\) means congruence modulo \(M L\), \(M=3^j\), by the Chinese remainder theorem. Suppose an actual nonzero bank word satisfies \(u=\sum_i a_iJ^ix+Mv\) for a first \(x\) and \(v\in L\). Among the \(m\) power-basis residues \(r_i=a_i\bmod M\) in \([0,M-1]\), let at most \(s\) be nonzero and put \(W=\sum_i r_i(M-r_i)\). Round each \(a_i/M\) independently to an adjacent integer \(C_i\) with its mean preserved. Rotation invariance and independence give
 \[
- q(u)=m_0 q(x+v)+m_0(m_0-1)q(v)-(m_0-1)\mu .
+ M^2\,\mathbb E\,q\!\left(v+\sum_i C_iJ^ix\right)=q(u)+W\mu .
 \]
-If \(q(u)<(m_0^2-m_0+1)\mu\), one of \(v,x+v\) must be zero. Test \(u\) and \(-u/(m_0-1)\) for original membership and grade on every bank entry. The depth-one threshold \(7\mu\) is sharp: the marked rank-two form \(q(a,b)=\|a\|^2+\|b\|^2-\langle a,b\rangle\) in coefficient coordinates has \(\mu=1\) and \(u=(1,3)\equiv(1,0)\bmod 3L\) of grade seven. This readout requires one representative with the full joint residue. [Recovering separate scalar readings at two sites](PROJECTIVE_WINDOW_DESCENT.md#one-unknown-reading-per-affine-rank)
+If \(q(u)<(M^2-W)\mu\), some rounding gives the zero word. Thus \(u=cx\) for a nonzero field scalar with at most \(s\) nonzero coefficients, each of absolute value \(<M\). Try all such scalars on each bank entry and verify the original membership and grade of \(u/c\). This costs at most \([m(2M-1)]^s\) divisions per entry, including unknown supports and rotations. Bank acquisition is charged separately. For \(u\equiv x\bmod ML\) the only candidates are \(u\) and \(-u/(M-1)\). At \(M=3\) the strict thresholds for one, two and three nonzero coefficients are respectively \(7\mu,5\mu,3\mu\). Already at the one-term endpoint, the coefficient metric \(q(a,b)=\|a\|^2+\|b\|^2-\langle a,b\rangle\) has \(\mu=1\) and \(u=(1,3)\equiv(1,0)\bmod 3L\) of grade seven. [Independent coefficient rounding](DYADIC_SQUARE_READOUT.md) · [Recovering separate scalar readings at two sites](PROJECTIVE_WINDOW_DESCENT.md#one-unknown-reading-per-affine-rank)
 
 ## Blind sampling
 

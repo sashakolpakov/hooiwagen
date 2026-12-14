@@ -31928,7 +31928,17 @@ first; at a larger grade it is an actual competitor.
 
 The one-step cost is \(2^{O(k)}\) times a fixed polynomial in the
 written source and moment bits. For \(k=O(\log^2(2d))\), this is strict
-quasipolynomial. Every false and forbidden-point case is included.
+quasipolynomial. Every false and forbidden-point case is included. On a
+zero-free sign source \(x=A\sigma/2\), a positive unit-diagonal query
+\(\Gamma\succeq0\) also gives a section test when its measured grade is
+at most the cap. Clear the columns \(A\Gamma e_i\) needed to span
+\(\operatorname{im}(A\Gamma A^{\mathsf T})\) into the original lattice
+with denominators at most \(D\). Either a scanned difference gives a cap
+word or ellipsoid packing bounds the section rank by \(2^{53D^2}\). If
+\(2\Gamma\) is integral, a root factor gives rank at most 15 after
+testing its rows. A complete section miss separates the original query.
+\href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/research-audits/global-unconditional-audit-2026-12-06/LOW_RANK_DUAL_MOMENTS_AND_ORIGINAL_FIBER_CUTS.md}{Bounded
+denominators and original sections}
 
 \section{17. All integer gaps and the exact flat-moment
 terminal}\label{all-integer-gaps-and-the-exact-flat-moment-terminal}
@@ -32132,12 +32142,15 @@ are all charged. The fixed comparison point uses zero cut multipliers,
 so \(\kappa,w_{\min}\) and the chosen radial budget need not depend on
 the new cuts. The baseline keeps the same \(\nu_0\).
 
-The cuts (47.110), (47.112), (47.116) are valid on all allowed original
-words and can be frozen across later grades. Predicates valid only on a
-retained first subset retain their separately recorded exceptions and
-target scope. All budgets and the compensation in (47.71) stay fixed
-during an original-grade search. Passing primal objectives are monotone
-in the exact nested class; approximate output metrics need not be.
+The cuts (47.110), (47.112), (47.116) remain valid on later original
+caps. On bounded integral atom features, a certified rational row is a
+positive combination of small integral valid rows, one of which is
+strict at the same query. Their bit heights depend on the feature
+dimension and coordinate bounds. Each row retains the validity domain
+and exceptions of the original cut. All budgets in (47.71) stay fixed
+during the search.
+\href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/MARKED_SVP_HEIGHT_COMPRESSION.md}{Compression
+at a rational query}
 
 For a prescribed portfolio, total cost is the sum of the expanded
 classical optimization costs and the paid source preparation, scalar
@@ -32152,12 +32165,10 @@ and algebraic operations themselves are deterministic.
 \section{18. A scalar covariance supplies an affine-ball
 test}\label{a-scalar-covariance-supplies-an-affine-ball-test}
 
-The previous terminals inspect ordinary covariance rank or higher moment
-structure. There is also a test that uses one field-valued covariance
-while keeping the original moment query unchanged. Its metric and
-arithmetic image are always computable. A strict comparison with the
-actual ideal scale supplies an initial complete affine-ball test; an
-exact source value grid can strengthen it.
+A scalar projection gives a complete affine list and an original fiber
+test. For the whole marked module of any fixed native rank, the
+canonical filtration also determines the optimal normalized price of one
+centered affine list.
 
 Retain the actual affine source coordinates \(y\in\mathbb Z^d\), the
 original objective \(q\), the queried cap \(U\), and the specified
@@ -32249,12 +32260,20 @@ totally positive scalar weight \(e\), arithmetic--geometric mean gives
   ={\operatorname{av}(ec)\over g_0(J)\operatorname{GM}(e)}
   \ge {\operatorname{GM}(c)\over g_0(J)}.
  \tag{47.132}
-\] Equality holds at \(e=c^{-1}\). Moving the center from \(L_1m\) adds
-a nonnegative squared distance. Therefore (47.128) is exactly the
-condition that this scalar invariant ball can have radius strictly above
-its old expected energy while staying within the imported \(2g\) bound.
-This is a comparison within this fixed-feature mechanism, not an
-assertion about other features or other complete readers.
+\] Equality holds at \(e=c^{-1}\) and center \(L_1m\). Thus (47.128) is
+exact for this scalar test. On the full module average the centered
+covariance over the mark, retaining the original mean \(m\). When this
+average is positive, let \(d_i,s_i\) be the ordinary dimensions and
+squared slopes of its inverse metric in the canonical filtration. The
+optimal centered price divided by the least squared slope is
+\(\sum_i d_i/s_i\). Rescaling the graded blocks gives a rational metric
+within a factor two. At a fixed price budget the complete affine list
+returns a cap word or a cut violated at this query. For a singular
+average, first solve the integral affine slice of its range. Even the
+uniform rotations of a unary first can have optimal price of order
+\(n\).
+\href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/research-audits/global-unconditional-audit-2026-12-06/INVERSE_COVARIANCE_AFFINE_CAP_ORACLES_AND_SCHUR_RESIDUAL_READOUT.md}{Fixed-rank
+optimum and affine slices}
 
 If \(c=0\), take a saturated integer row basis \(T_0\) of the rational
 row space of \(L_1\). Then \(T_0\Sigma T_0^{\mathsf T}=0\),
@@ -35650,6 +35669,20 @@ open.
 \href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/research-audits/dyadic-single-row/ALL_SCORE_FIBERS_OF_ONE_SHORT_ORDINARY_ROW_AT_A_LINEAR_MINIMUM.md}{All
 scores of one ordinary row}
 
+A coefficient section gives a different test. For an integral evaluation
+into the original lattice, acquire the first semistable coefficient
+section and check its common zeros. At a first \(z\) with positive image
+rank, the Hermite bound on the image and semistability on the kernel
+bound the trace of the evaluation Gram below. If the measured trace is
+too small this separates the first-word hull. A whole-cap cut uses a
+certified original lower bound. On high-minimum unary ideals a real law
+at the false grade \(\mu-1\) can pass the holomorphic coefficient tests
+at every degree. The linear and quadratic Grams already expose a
+nonintegral mean norm profile of zero trace variance, which violates an
+original quartic integer gap.
+\href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/research-audits/global-unconditional-audit-2026-12-06/SCALAR_PACKING_ORIGINAL_CAP_GRAMS_AND_FIXED_RANK_WORD_READOUT.md}{Evaluation
+rank and the mixed norm test}
+
 \section{19O. Exact shortest-word search on a calibrated score
 graph}\label{o.-exact-shortest-word-search-on-a-calibrated-score-graph}
 
@@ -35658,6 +35691,25 @@ word. The search can end by pricing complete paths, by solving sections
 of the original lattice, or by certifying that a proper sublattice and
 saved candidates together contain a first. In the general case an
 explicit bound counts the prefixes still requiring a search.
+
+An alternative source represents words as \(A\sigma/2\). Dyadic columns
+and one odd pivot make every output an original nonzero word and cover
+every first across the pivots. Every nonempty signed partial sum is
+nonzero, which guarantees a fractional packing of four-component forests
+of weight at least \(\mu/2\) on a pivot attaining the minimum. The work
+to find the signing still depends on the number of violated edges. On
+the same source, consistent conditional moments can supply a rounding
+whose error in the dense original grade is less than one. Two-bank
+residue tests instead search lists over all completions of a partial
+query. A uniformly positive gain yields a cut at that query; a broad
+union of supports can stall. Even agreement of all untagged intermediate
+flows admits a rank-seven example below the true minimum.
+\href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/research-audits/dyadic-single-row/JOINT_COORDINATE_GRAPH_CUT.md}{Sign
+representation and forest search} ·
+\href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/AFFINE_READING_PREPARATION.md}{Conditional
+grade rounding} ·
+\href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/BOOLEAN_CRT_BAG_READOUT.md}{Partial-query
+residue tests}
 
 \textbf{The search bound.} Write \(n\) for the field degree, \(r\) for
 the fixed native rank, \(N=rn\), and \(\beta\) for the original bit
@@ -36186,11 +36238,13 @@ certify that actual path witnesses represent the protected reading.
 Scaled differences of witnesses identify candidate readings. At fixed
 native rank, polynomial degrees and logarithmically many digits give
 quasipolynomial work on a polynomial-size graph, plus the price search.
-Ordinary ternary feature spans admit modular grade suppression for a
-polynomial numerical incumbent. For a fixed number of additive native
-readings, exact integer grade exclusion preserves the affordable
-local-ring modules at cost polynomial in grade bit length, degrees and
-precision.
+On an explicit additive graph, mixed-characteristic representatives give
+affordable ternary feature spans with exact integer grade exclusion at
+fixed degree and polynomial grade bit cost. A fixed number of additive
+native readings also supports local-ring modules at cost polynomial in
+grade bit length, degrees and precision.
+\href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/research-audits/dyadic-single-row/MIXED_CHARACTERISTIC_PRODUCT_BLOCK_SUPPORTS.md}{Mixed-characteristic
+representatives}
 \href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/PROJECTIVE_WINDOW_DESCENT.md\#one-unknown-reading-per-affine-rank}{Learning
 a reading and its digits} ·
 \href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/research-audits/dyadic-single-row/UNKNOWN_MODULUS_AFFINE_HINTS.md}{Grade
@@ -36209,9 +36263,11 @@ a word and its scalar rotation separate their two components when the
 same priced source covers both addressed paths. A full paired residue
 can also suffice at one digit. If an actual representative \(u\) of a
 shortest word modulo \(3L\) has squared length below \(7\mu\), testing
-\(u\) and \(-u/2\) for original membership recovers a first.
+\(u\) and \(-u/2\) for original membership recovers a first. More
+generally, a sparse multiplier at both places can be tried by integral
+division at its strict squared-length threshold.
 \href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/TERNARY_MINIMUM_ISOLATION.md}{Paired
-representatives}
+representatives and sparse multiples}
 
 \textbf{A common subspace from affordable word squares.} For each
 complete bank acquire in price order a basis of the rational span
