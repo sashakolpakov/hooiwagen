@@ -253,27 +253,30 @@ grade-weighted features instead enclose each candidate grade in a tube
 around a computed plane. After moment acquisition, exact original search
 takes \(2^{O(h_*+1)}\) times polynomial work in the data and numerical
 score resolution. The dimension \(h_*\) includes earlier cells for empty
-grades. A single residue counter can isolate one earliest word, while
-other grades still contribute to \(h_*\).
+grades. A half-field reading test instead recovers a shortest word when
+both rotations exclude a specified pattern of disjoint nonparallel
+pairs. Passing through the minimum requires \(\mu/s_1=O_r(\log^2 n)\)
+for logarithmically many pairs, even when the metric determines the
+readings.
 \href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/advent-2026-working/FINITE_CAP_ARITHMETIC_CERTIFICATES_AND_ORIGINAL_WORD_RECOVERY.md\#19o-exact-shortest-word-search-on-a-calibrated-score-graph}{Chapter
 47, Section 19O}
 
 \textbf{Tensor sections and readout.} At degree \(16N\), a proper
 canonical section contains every shortest-word tag on a rational
-quarter-turn lattice of rank \(N\ge128\). At a sufficiently large
+quarter-turn lattice of rank \(N\ge128\). At sufficiently large
 polynomial degree, a circuit tests the span at a specified original
-grade and reads a verified word on acceptance. A centered source on a
-rank-\(d\) lattice has exact first probability \(m_1/(I-1)\), where
-\(I\) is its period index and \(m_1\) its number of shortest words.
-Certified stochastic rounding reduces the frame scale from \(O(dT)\) to
-\(O(\sqrt d\,T)\) for the same bound \(T\) on input frame lengths. Joint
-Voronoi tests can restrict the quotient further while preserving a first
-in the quotient or among saved words. Both the subgroup tests and the
-final quotient search are paid. The unconditioned low-degree feature law
-can still have first probability \(e^{-\Omega(N\log N)}\) for
-\(d\asymp N\).
-\href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/advent-2026-working/FINITE_CAP_ARITHMETIC_CERTIFICATES_AND_ORIGINAL_WORD_RECOVERY.md\#a-shortest-vector-tag-below-the-tensor-determinant-scale}{Tensor
-containment, measurement and readout}
+grade and reads a verified word on acceptance. Every positive rational
+Gram also gives a product box of distinct original words covering the
+firsts on which raw physical tensor powers with polynomial
+auxiliary-grade weights can be prepared at polynomial cost in their
+numerical degrees. A uniform expected-time algorithm still needs a
+source and reader with sufficient first-shell acceptance on every input.
+For the separate centered quotient source the exact first probability is
+\(m_1/(I-1)\), with \(m_1\) shortest words and period index \(I>1\)
+under the stated retention guard. Joint Voronoi tests can reduce that
+index, preserving a first in the quotient or among the saved words.
+\href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/advent-2026-working/FINITE_CAP_ARITHMETIC_CERTIFICATES_AND_ORIGINAL_WORD_RECOVERY.md\#a-shortest-vector-tag-below-the-tensor-determinant-scale}{Physical
+tensor preparation and original readout}
 
 \section{A universal approximation family and its exact-search
 requirement}\label{a-universal-approximation-family-and-its-exact-search-requirement}
@@ -33908,6 +33911,23 @@ cap. An affine source \(a+P\) shifts the target by \(a\). No incumbent,
 flag, curve or occupied label is supplied. At \(B=0\), test exact target
 membership.
 
+The same lists give a cover by proper original field subspaces at larger
+homogeneous caps when \(r\ge2\). Write \(a\) for the last squared slope.
+If its block has native rank at least two and \(B\le Ca\), list that
+quotient through \(B\). Pull back each nonzero label's field line and
+take the kernel for zero. If the last block is a line, let \(b\) be the
+preceding slope. At \(B\le a+Cb\) list the last quotient through
+\((1+C)a\). Each nonzero label costs at least \(a\) and leaves at most
+\(Cb\) for an affine list in the preceding block. In the quotient by the
+prefix below those two blocks, pull back the field line of each
+resulting pair. This covers all nonzero words through \(B\), with the
+same bounded-error clock for constructing the cover. Solving its proper
+sections carries a separate cost. The full-value-ideal comparison
+explains when this cover already supplies the rank reduction certified
+by a homogeneous form on the whole continuous ball.
+\href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/research-audits/global-unconditional-audit-2026-12-06/BINARY_HOMOGENEOUS_POLYNOMIAL_VALUE_DIVISORS.md\#certificate-and-readout-scope}{Value-ideal
+comparison}
+
 \subsection{A dichotomy on the acquired joint
 image}\label{a-dichotomy-on-the-acquired-joint-image}
 
@@ -34937,38 +34957,56 @@ requirement.
 \href{https://doi.org/10.1103/PhysRevLett.113.210501}{Fixed-point
 amplification}
 
-A short full Gaussian dual basis gives another original source. Restrict
-its coordinates to a box of polynomial side length \(K\) covering the
-firsts, and keep Gaussian-primitive coordinates. For
-\(T=\sum_x p(q(x))x^{\otimes k}\), Möbius inversion over associate
-classes of Gaussian divisors of norm at most \(2K^2\) and univariate
-coefficient extraction evaluate \(F(z)=\sum_x p(q(x))(z\cdot x)^k\) in
+A short full Gaussian dual basis gives a polynomial-side box covering
+the firsts. On its Gaussian-primitive words, Möbius inversion and
+interval power sums evaluate the polynomial of
+\(T=\sum_x p(q(x))x^{\otimes k}\) in
 \(N^{O(\deg p)}\operatorname{poly}(N,k,K,\beta)\) work at the required
-precision. For standard complex Gaussian \(z\), the second moment is
-\(Z=k!\|T\|^2\), and the fourth is at most \(C_k Z^2\),
-\(C_k=\binom{2k}{k}\), by symmetrizing \(T\otimes T\). A product
-Gauss--Hermite rule with \(2k+1\) nodes per real axis integrates both
-moments exactly. For nonzero \(T\), \(O(C_k\log(1/\delta))\) samples
-estimate \(Z\) within a factor two with confidence \(1-\delta\). Freeze
-this estimate, clip squared amplitudes at
-\(256 C_k\widehat Z/\epsilon^2\), amplify the loading flag and invert
-the local Hermite isometries with one joint occupation check. The
-resulting circuit and its inverse each cost
-\(\widetilde O(\sqrt{C_k}/\epsilon)\) loading calls at vector error
-\(\epsilon\). At \(\deg p=O(\log N)\) this permits \(k=O(\log^2 N)\) and
-inverse-quasipolynomial error. For a bank of \(b\) evaluators at the
-same degree, the fourth-moment bound holds on every linear combination.
-Groups of \(O(C_k b^2)\) samples estimate the Gram to constant relative
-accuracy. Whitening and jointly loading the evaluators prepares a
-density between \(P/(9a)\) and \(9P/a\) to the chosen accuracy, for span
-projector \(P\) of rank \(a>0\). With a supplied bounded original-word
-reader, reference-register tomography estimates its best acceptance on
-that span to additive accuracy at polynomial overhead in the bank size
-and inverse accuracy. A useful first-bearing bank and reader still have
-to be acquired. \href{https://dlmf.nist.gov/3.5\#v}{Gaussian quadrature}
-·
+precision, with box radius \(K\). In physical complex dimension \(d\),
+write \(D_j=\binom{d+j-1}{j}\). On the complex unit sphere the second
+and fourth moments are \(\|T\|^2/D_k\) and
+\(\|\operatorname{Sym}(T\otimes T)\|^2/D_{2k}\). Uniform coordinate
+phases of order greater than \(2k\) and Jacobi quadrature on the
+successive squared coordinate fractions integrate these moments exactly.
+These identities bound the relative second moment of the squared
+evaluator by \(C=D_k^2/D_{2k}\le\min(D_k,\binom{2k}{k})\). For nonzero
+\(T\), estimate its normalization with \(O(C\log(1/\delta))\) probes,
+clip the evaluator and reverse the quadrature isometry in
+\(\widetilde O(\sqrt C/\epsilon)\) loading calls at vector error
+\(\epsilon\). The same bound on every bank combination lets \(O(Cb^2)\)
+probes per confidence group estimate the Gram of \(b\) evaluators to
+constant relative accuracy. Whitening gives a density between \(P/(9a)\)
+and \(9P/a\) to the chosen accuracy, for span projector \(P\) of rank
+\(a>0\). Reference-register tomography estimates the best acceptance of
+a supplied bounded original-word reader on this span.
+\href{https://dlmf.nist.gov/3.5\#v}{Gaussian quadrature} ·
 \href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/TIGHT_ORBIT_READINGS.md}{Short
 integral readings}
+
+Every positive rational Gram \(G\) also admits a product box of
+\textbf{distinct original words} covering every word through the
+incumbent. After clearing grade denominators, the one-extra-coordinate
+reduction has integer kernel generator \(v=(1,w)\) and a unitriangular
+integer section \(x\mapsto Ux\). On the section use
+\(h(x)=T^2(\|x\|^2-(w\cdot x)^2/\|v\|^2)\). For each rational polynomial
+\(p\), exact two-address moments prepare the perpendicular powers and
+detect zero. A map with singular values in \([1-\delta,1+\delta]\),
+\(\delta\le1/(100k_{\max})\), transfers them to the original metric with
+constant joint success. Thus the nonzero tensor
+\(\sum_x p(h(x))(G^{1/2}Ux)^{\otimes k}\) can be normalized and
+prepared, with its inverse, in polynomial work in the numerical
+\(k\le k_{\max},\deg p\), the written bits and \(\log(1/\epsilon)\). For
+each integer threshold through the incumbent, \(h\) separates the
+original grades on either side by a constant gap. A Chebyshev filter and
+signed prefix sums recover a shortest word at degree
+\(O(\sqrt{C_0}\log(C_0|\mathcal X|))\), where \(C_0\) bounds the whole
+box grade and exceeds the incumbent by at least one. This is a numerical
+parameter. At degree \(16N\), even an unweighted tensor on a cubic input
+can give all shortest-word planes together weight at most \(2^{2-16N}\).
+\href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/research-audits/dyadic-single-row/DIAGONAL_LOW_RANK_MINIMIZATION.md}{Physical
+preparation and the grade gap} ·
+\href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/research-audits/global-unconditional-audit-2026-12-06/GRID_IMAGE_AND_MOMENT_CONTRACTION.md}{Grid
+moment contraction}
 
 The centered Smith-class source supports a sampled low-degree
 optimization that returns an original word. On the real symmetric
@@ -36218,14 +36256,26 @@ verified hit moves a certified endpoint.
 \href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/research-audits/dyadic-single-row/SAME_RANK_EUCLIDEAN_SPLIT_PRIME_REDUCTION.md}{Split-prime
 matrix repair and original grade gap}
 
-A successful three-term equation on four cyclic conjugates of the unary
-half-field phase \(x/\tau x\) supplies at most four original half-field
-lines without a prescribed norm profile. The relative norm gives a
-quadratic for a ratio of two terms. Inverting the resulting character
-leaves at most two phases per root. Each recursive call still needs a
-verified cover of its protected words.
+A three-term equation on four cyclic conjugates of the unary phase
+\(x/\tau x\) gives at most four original half-field lines. A different
+test uses paired Gaussian coefficients in a chosen half-field chart on
+each of \(r\) independent field readings. Inspect a joint projected
+tuple for \(t\) disjoint nonparallel pairs and \(t-1\) additional
+occupied sites. If the physical windows exclude every such tuple through
+the original minimum, both rotated views have small support or at most
+\(t-1\) exceptions to one direction. A fixed shear makes their two
+direction equations independent. Enumerating error masks and recovering
+integral readings from \(O_r(t)\) real parameters gives an exact
+original shortest word in
+\(2^{O_r(\log^2 n)}\operatorname{poly}(\beta)\) for \(t=O(\log n)\),
+including the window tests and cached anchor exceptions. Passing these
+tests requires \(\mu/s_1=O_r((t+1)\log n)\) even for readings chosen
+from the metric. Inputs with linear normalized minimum need another
+selection criterion.
 \href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/research-audits/dyadic-single-row/PRESCRIBED_PROFILES_AND_THREE_TERM_EQUATIONS_FOR_THE_HALF_FIELD_PHASE.md}{Phase
-equations and original section recovery}
+equations} ·
+\href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/research-audits/dyadic-single-row/ACQUIRING_THE_SUBGROUP_OF_JOINT_VORONOI_PROJECTIONS_OF_SHORTEST_WORDS.md\#a-two-rotation-test-on-attained-readings}{Joint
+windows and rotated reading test}
 
 \subsection{A first word from scalar moments on a product of original
 words}\label{a-first-word-from-scalar-moments-on-a-product-of-original-words}

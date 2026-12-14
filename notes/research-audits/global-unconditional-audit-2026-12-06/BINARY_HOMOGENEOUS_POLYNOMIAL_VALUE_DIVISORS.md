@@ -265,30 +265,45 @@ circuit can encode very large constants.
 
 ## Certificate and readout scope
 
-The theorem acquires the FULL value normalization of a single written
-binary homogeneous E-polynomial and hence of its relative norm. It
-allows sums before taking that norm, rather than only products of
-supplied linear forms. It does not automatically normalize a sum of
-several relative norms, or a polynomial on three or more E-source
-coordinates. Nor does it produce the universal multiplicity catalog of
-the product theorem: changing the polynomial can change the tree.
+The algorithm computes the full value ideal of a written binary
+homogeneous form and its relative ideal norm. If the strict cap test passes,
+factor \(f(T,1)\) over \(E\) and check \(f(1,0)\). The resulting at most
+\(\deg f\) field lines cover the nonzero through-cap words. Intersect each line with
+the original module and price its minimum search. [Binary divisor audit](BINARY_POLYNOMIAL_VALUE_DIVISOR_INDEPENDENT_AUDIT.md)
 
-If the normalized relative norm passes a separately acquired strict
-energy-cap bound, every actual candidate word satisfies f(v)=0. A
-nonzero degree-K binary homogeneous polynomial has at most K E-linear
-projective zeros. They are acquired by factoring f(T,1) over E and
-retaining its E-roots, together with the separately checked infinity
-direction f(1,0)=0. Saturated intersection with the original module
-then gives the existing finite line readout. Metric acquisition,
-uniform successful polynomial selection, and solving those children
-remain separate obligations.
+In fixed native rank \(r\ge2\) over the dyadic field \(E\) of degree \(n\), let
+\(F\) be a nonzero homogeneous form of positive degree on \(M\) and
+\(I=(F(x):x\in M)\). Write \(a\) for the last squared canonical slope.
+The strict whole-ball test
+\(\sup_{q(x)\le B}\prod_\sigma |F^\sigma(x_\sigma)|^{2/n}<(NI)^{2/n}\),
+with \(x\) ranging over the continuous physical space, requires
+\[
+B<a\exp(2H_{r-1}+\Delta(P))
+\]
+when the last block has rank at least two. For a last line with preceding
+slope \(b\), the bound is \(B<a+b\exp(2H_{r-2}+\Delta(P))\).
+Here \(H_j\) is the harmonic number, \(H_0=0\), and
+\(\Delta(P)=(2/n)\sum_{N\mathfrak p\le P}\log(N\mathfrak p)/(N\mathfrak p-1)\).
+Set \(Q=F\), removing from it the full power of the equation of the
+preceding prefix in the last-line case. Take \(P=\deg\operatorname{rad}(Q)\).
+A pure power of the prefix equation requires \(B<a\).
 
-The root independently full-read this note and approved the local
-multiplicity/content inequalities, node budgets, sharp bounds and
-attainment, nonfree coefficient ideal, and norm-CRT composition. The
-global field scope and explicit two-coordinate denominator clearing
-were clarified as requested. The proof auditor's independent full-text
-review also passes; see the [independent audit](BINARY_POLYNOMIAL_VALUE_DIVISOR_INDEPENDENT_AUDIT.md),
-including the explicit circuit-output-height qualification. This changes no frozen file;
-no arithmetic run occurred.
+Ballaÿ's essential-minimum bound supplies an algebraic line outside the zero
+locus and gives the archimedean factor \(\exp(2H_{r-1})\). For a last line,
+apply it on the preceding prefix, keeping the top coordinate fixed at
+squared cost \(a\). Cauchy's coefficient inequality retains the leading
+prefix term. At a residue field of size \(u\), averaging Taylor multiplicities
+bounds the valuation above coefficient content by \(\deg(Q)/(u-1)\).
+For \(u>P\) the normalized distinct factors have a common nonroot. [Ballaÿ, Theorem 1.8 and §9.1](https://fballay.perso.math.cnrs.fr/EssminNF_final.pdf#page=8)
+
+The dyadic prime sum is \(O((\log^2(2n)+\log(2+P))/n)\). Above \((2n)^4\),
+Brun–Titchmarsh and partial summation bound the degree-one primes
+\(p\equiv1\bmod 2n\), and the higher-degree tail converges. Thus
+\(P\le2^{O(\log^2 n)}\operatorname{poly}(\beta)\) gives bounded \(\Delta(P)\)
+when the input bit length satisfies \(\log\beta\le n\). The canonical affine
+lists then construct a proper-section cover directly from \(M\) at a fixed
+multiple of \(a\), or at \(a+Cb\) for fixed \(C\) in the last-line case.
+This bounded-error quasipolynomial reduction requires neither the form nor
+its multivariate value ideal. For \(\log\beta>n\), ordinary exact SVP costs
+polynomial time in \(\beta\) at fixed rank. [Canonical affine lists](../dyadic-single-row/COMPLETE_AFFINE_BALLS_IN_EVERY_FIXED_CYCLOTOMIC_MODULE_RANK.md)
 
