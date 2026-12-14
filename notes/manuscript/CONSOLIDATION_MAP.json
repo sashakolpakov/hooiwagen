@@ -651,8 +651,8 @@
     "Boudgoust--Gachon--Pellet-Mary approximate Hermite-SVP attribution and Theorem 3.1 locator retained from the announcement"
   ],
   "generated_by": "code/build/consolidate_reference.py",
-  "generated_input_sha256": "04753f9a45ad9264f7083a107624451d484b24333f1f9ee26d37a83b6b0611b5",
-  "generated_output_sha256": "1bc4cb2efe5dca984495edcffdb7d8feb12be4b6a121b7ac8e0435d4dd4ddcef",
+  "generated_input_sha256": "038c0dbc8fe2e72da685956e77bf07126c19ca6a5988ad487147f3b8e64ce84d",
+  "generated_output_sha256": "1996714edf1a9c1eb34d76f72b697796eb33e889fce0a0285a7c7fba0b118d94",
   "label_crosswalk": [
     {
       "chapter": "decoding-theory",
@@ -2697,11 +2697,11 @@
         "lll"
       ],
       "body_owner": "small-carries",
-      "bytes": 11678,
+      "bytes": 13439,
       "original_labels": [],
       "proof_environments": 0,
       "sections": 2,
-      "sha256": "737d829d397186f84d5a11f0de3b8bc99b55e6edd393f0daeed82be306fd3e94",
+      "sha256": "06cd53b7964e89701df711ac5f124a4888cb743a2564fdf1a92b6d7601808365",
       "source": "notes/manuscript/src/exact-decoding.tex",
       "used_by": [
         "small-carries"
@@ -2726,7 +2726,7 @@
         "code-haviv-regev"
       ],
       "body_owner": "code-lattices",
-      "bytes": 41697,
+      "bytes": 48718,
       "original_labels": [
         "thm:code-isometry",
         "thm:main",
@@ -2744,7 +2744,7 @@
       ],
       "proof_environments": 9,
       "sections": 6,
-      "sha256": "8c51b2a406eef6a771fe5d8306f69f20b0f05f585aa2dc8cdd3ff750b1447968",
+      "sha256": "908f5d350bd8866660efa321a7d67c3f1a0d363063b9ced11452145e9c1c0745",
       "source": "notes/manuscript/src/hidden-code-lattices/shortest-vectors-without-the-coordinates.tex",
       "used_by": [
         "code-lattices"

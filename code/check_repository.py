@@ -13,6 +13,12 @@ LINK = re.compile(r"!?\[[^\]\n]*\]\((<[^>\n]+>|[^\s)]+)[^)\n]*\)")
 
 def archived_source_matches(item, archives):
     old_path = Path(item["old"])
+    # An edition originally published as standalone TeX can be archived when revised.
+    if old_path.is_relative_to("manuscripts"):
+        saved = ROOT / "references/manuscript-editions/2026-12-12-layout" / old_path.relative_to("manuscripts")
+        package = saved.with_name(saved.stem + "-source.zip")
+        if package.is_file() and package not in archives:
+            archives = [*archives, package]
     for path in archives:
         members = [item["old"]]
         # Standalone source packages store paths relative to their own title.

@@ -1,0 +1,1332 @@
+{
+  "rank": 1024,
+  "threshold": 170141183460469231731687303715884105728,
+  "modulus": 64,
+  "ldl_rank_cutoff": 16,
+  "prime_choice": "least prime in each odd class at or above threshold, testing successive candidates with PARI isprime",
+  "metric": "ordinary squared coefficient norm",
+  "rational_classes": 32,
+  "certified_classes": 29,
+  "all_places": 192,
+  "certified_places": 112,
+  "unrun_classes": [
+    1,
+    31,
+    63
+  ],
+  "primality_tests": 1293,
+  "python": "3.14.6",
+  "python_flint": "0.9.0",
+  "pari_gp": [
+    2,
+    17,
+    4
+  ],
+  "platform": [
+    "Darwin",
+    "25.4.0",
+    "arm64"
+  ],
+  "solver_sha256": "5d09a7d700ac781a3cdd593c8b115d5e420246c840f2850f15bdb8b287542b08",
+  "program_sha256": "cad3ec06e482b57b66cd0c05d1330be466369e8a011a7929494fd2b3d5bb8e75",
+  "prime_selection_wall_seconds": 0.083187,
+  "selection_and_search_wall_seconds": 0.253055,
+  "total_including_transport_checks_wall_seconds": 0.489416,
+  "records": [
+    {
+      "p": 170141183460469231731687303715884105793,
+      "reduced_rank": 32,
+      "lane_stride": 32,
+      "residue_degree": 32,
+      "prime_ideals": 32,
+      "status": "unrun_rank_cutoff",
+      "residue_mod_64": 1,
+      "candidate_primes_tested": 2
+    },
+    {
+      "p": 170141183460469231731687303715884107587,
+      "reduced_rank": 4,
+      "lane_stride": 256,
+      "reduced_factor": [
+        170141183460469231731687303715884107586,
+        46376128720378020170370053798632897338,
+        1
+      ],
+      "residue_degree": 512,
+      "prime_ideals": 2,
+      "certificate": {
+        "method": "exact_rational_LDL",
+        "nodes": 5,
+        "initial_squared_cap": 170141183460469231731687303715884107587
+      },
+      "status": "certified",
+      "squared_minimum": 170141183460469231731687303715884107587,
+      "original_word": [
+        [
+          0,
+          3758527798676086923
+        ],
+        [
+          256,
+          -11911680025656641527
+        ],
+        [
+          512,
+          -3758527798676086923
+        ]
+      ],
+      "wall_seconds": 0.005284,
+      "residue_mod_64": 3,
+      "candidate_primes_tested": 30
+    },
+    {
+      "p": 170141183460469231731687303715884106309,
+      "reduced_rank": 2,
+      "lane_stride": 512,
+      "reduced_factor": [
+        148947612638659150633826762244651555399,
+        1
+      ],
+      "residue_degree": 512,
+      "prime_ideals": 2,
+      "certificate": {
+        "method": "exact_rational_LDL",
+        "nodes": 3,
+        "initial_squared_cap": 170141183460469231731687303715884106309
+      },
+      "status": "certified",
+      "squared_minimum": 170141183460469231731687303715884106309,
+      "original_word": [
+        [
+          0,
+          -8415694740748725153
+        ],
+        [
+          512,
+          9965804808995783230
+        ]
+      ],
+      "wall_seconds": 0.000179,
+      "residue_mod_64": 5,
+      "candidate_primes_tested": 10
+    },
+    {
+      "p": 170141183460469231731687303715884106439,
+      "reduced_rank": 8,
+      "lane_stride": 128,
+      "reduced_factor": [
+        170141183460469231731687303715884106438,
+        44956353136336105752348157107181735522,
+        1
+      ],
+      "residue_degree": 256,
+      "prime_ideals": 4,
+      "certificate": {
+        "method": "exact_rational_LDL",
+        "nodes": 37,
+        "initial_squared_cap": 15342833925119361779
+      },
+      "status": "certified",
+      "squared_minimum": 15342833925119361779,
+      "original_word": [
+        [
+          0,
+          1181606341
+        ],
+        [
+          128,
+          -463975260
+        ],
+        [
+          256,
+          995592052
+        ],
+        [
+          384,
+          -3183943103
+        ],
+        [
+          512,
+          -995592052
+        ],
+        [
+          640,
+          -463975260
+        ],
+        [
+          768,
+          -1181606341
+        ]
+      ],
+      "wall_seconds": 0.004204,
+      "residue_mod_64": 7,
+      "candidate_primes_tested": 12
+    },
+    {
+      "p": 170141183460469231731687303715884108553,
+      "reduced_rank": 4,
+      "lane_stride": 256,
+      "reduced_factor": [
+        116789966598387225153195435394141862516,
+        1
+      ],
+      "residue_degree": 256,
+      "prime_ideals": 4,
+      "certificate": {
+        "method": "exact_rational_LDL",
+        "nodes": 15,
+        "initial_squared_cap": 15165589833057157325
+      },
+      "status": "certified",
+      "squared_minimum": 15165589833057157325,
+      "original_word": [
+        [
+          0,
+          -2025995104
+        ],
+        [
+          256,
+          -1381504821
+        ],
+        [
+          512,
+          2898683492
+        ],
+        [
+          768,
+          -866032398
+        ]
+      ],
+      "wall_seconds": 0.000761,
+      "residue_mod_64": 9,
+      "candidate_primes_tested": 45
+    },
+    {
+      "p": 170141183460469231731687303715884106123,
+      "reduced_rank": 4,
+      "lane_stride": 256,
+      "reduced_factor": [
+        170141183460469231731687303715884106122,
+        109381552843771499999688592470751940804,
+        1
+      ],
+      "residue_degree": 512,
+      "prime_ideals": 2,
+      "certificate": {
+        "method": "exact_rational_LDL",
+        "nodes": 5,
+        "initial_squared_cap": 170141183460469231731687303715884106123
+      },
+      "status": "certified",
+      "squared_minimum": 170141183460469231731687303715884106123,
+      "original_word": [
+        [
+          0,
+          -8558757978897579051
+        ],
+        [
+          256,
+          -4861739110419571589
+        ],
+        [
+          512,
+          8558757978897579051
+        ]
+      ],
+      "wall_seconds": 0.000569,
+      "residue_mod_64": 11,
+      "candidate_primes_tested": 7
+    },
+    {
+      "p": 170141183460469231731687303715884107149,
+      "reduced_rank": 2,
+      "lane_stride": 512,
+      "reduced_factor": [
+        26440857817532642755981967221918997880,
+        1
+      ],
+      "residue_degree": 512,
+      "prime_ideals": 2,
+      "certificate": {
+        "method": "exact_rational_LDL",
+        "nodes": 3,
+        "initial_squared_cap": 170141183460469231731687303715884107149
+      },
+      "status": "certified",
+      "squared_minimum": 170141183460469231731687303715884107149,
+      "original_word": [
+        [
+          0,
+          8451268553785615390
+        ],
+        [
+          512,
+          9935655151637642493
+        ]
+      ],
+      "wall_seconds": 0.000132,
+      "residue_mod_64": 13,
+      "candidate_primes_tested": 23
+    },
+    {
+      "p": 170141183460469231731687303715884106319,
+      "reduced_rank": 16,
+      "lane_stride": 64,
+      "reduced_factor": [
+        170141183460469231731687303715884106318,
+        107821967161705507495182371644449706415,
+        1
+      ],
+      "residue_degree": 128,
+      "prime_ideals": 8,
+      "certificate": {
+        "method": "exact_rational_LDL",
+        "nodes": 173,
+        "initial_squared_cap": 4673449023
+      },
+      "status": "certified",
+      "squared_minimum": 4673449023,
+      "original_word": [
+        [
+          0,
+          -6115
+        ],
+        [
+          64,
+          -10356
+        ],
+        [
+          128,
+          -27869
+        ],
+        [
+          192,
+          6972
+        ],
+        [
+          256,
+          -16086
+        ],
+        [
+          320,
+          12146
+        ],
+        [
+          384,
+          29327
+        ],
+        [
+          448,
+          14173
+        ],
+        [
+          512,
+          -29327
+        ],
+        [
+          576,
+          12146
+        ],
+        [
+          640,
+          16086
+        ],
+        [
+          704,
+          6972
+        ],
+        [
+          768,
+          27869
+        ],
+        [
+          832,
+          -10356
+        ],
+        [
+          896,
+          6115
+        ]
+      ],
+      "wall_seconds": 0.019876,
+      "residue_mod_64": 15,
+      "candidate_primes_tested": 10
+    },
+    {
+      "p": 170141183460469231731687303715884106001,
+      "reduced_rank": 8,
+      "lane_stride": 128,
+      "reduced_factor": [
+        107917577754456252159324946554432292528,
+        1
+      ],
+      "residue_degree": 128,
+      "prime_ideals": 8,
+      "certificate": {
+        "method": "exact_rational_LDL",
+        "nodes": 65,
+        "initial_squared_cap": 4436092461
+      },
+      "status": "certified",
+      "squared_minimum": 4436092461,
+      "original_word": [
+        [
+          0,
+          10148
+        ],
+        [
+          128,
+          51724
+        ],
+        [
+          256,
+          -2109
+        ],
+        [
+          384,
+          -3981
+        ],
+        [
+          512,
+          -2797
+        ],
+        [
+          640,
+          35992
+        ],
+        [
+          768,
+          18185
+        ],
+        [
+          896,
+          1871
+        ]
+      ],
+      "wall_seconds": 0.003758,
+      "residue_mod_64": 17,
+      "candidate_primes_tested": 5
+    },
+    {
+      "p": 170141183460469231731687303715884107923,
+      "reduced_rank": 4,
+      "lane_stride": 256,
+      "reduced_factor": [
+        170141183460469231731687303715884107922,
+        140329619307953717719916012592880102312,
+        1
+      ],
+      "residue_degree": 512,
+      "prime_ideals": 2,
+      "certificate": {
+        "method": "exact_rational_LDL",
+        "nodes": 5,
+        "initial_squared_cap": 170141183460469231731687303715884107923
+      },
+      "status": "certified",
+      "squared_minimum": 170141183460469231731687303715884107923,
+      "original_word": [
+        [
+          0,
+          8781646969045200741
+        ],
+        [
+          256,
+          -3988299948924066319
+        ],
+        [
+          512,
+          -8781646969045200741
+        ]
+      ],
+      "wall_seconds": 0.000588,
+      "residue_mod_64": 19,
+      "candidate_primes_tested": 35
+    },
+    {
+      "p": 170141183460469231731687303715884107029,
+      "reduced_rank": 2,
+      "lane_stride": 512,
+      "reduced_factor": [
+        115230715753153787869731793379335104779,
+        1
+      ],
+      "residue_degree": 512,
+      "prime_ideals": 2,
+      "certificate": {
+        "method": "exact_rational_LDL",
+        "nodes": 3,
+        "initial_squared_cap": 170141183460469231731687303715884107029
+      },
+      "status": "certified",
+      "squared_minimum": 170141183460469231731687303715884107029,
+      "original_word": [
+        [
+          0,
+          -7243624895292294215
+        ],
+        [
+          512,
+          -10847630240599599798
+        ]
+      ],
+      "wall_seconds": 0.000133,
+      "residue_mod_64": 21,
+      "candidate_primes_tested": 21
+    },
+    {
+      "p": 170141183460469231731687303715884111383,
+      "reduced_rank": 8,
+      "lane_stride": 128,
+      "reduced_factor": [
+        170141183460469231731687303715884111382,
+        79806263519897696672152902364840849677,
+        1
+      ],
+      "residue_degree": 256,
+      "prime_ideals": 4,
+      "certificate": {
+        "method": "exact_rational_LDL",
+        "nodes": 29,
+        "initial_squared_cap": 13699026746034443411
+      },
+      "status": "certified",
+      "squared_minimum": 13699026746034443411,
+      "original_word": [
+        [
+          0,
+          2481321944
+        ],
+        [
+          128,
+          564040330
+        ],
+        [
+          256,
+          -603436863
+        ],
+        [
+          384,
+          143368349
+        ],
+        [
+          512,
+          603436863
+        ],
+        [
+          640,
+          564040330
+        ],
+        [
+          768,
+          -2481321944
+        ]
+      ],
+      "wall_seconds": 0.002868,
+      "residue_mod_64": 23,
+      "candidate_primes_tested": 89
+    },
+    {
+      "p": 170141183460469231731687303715884109081,
+      "reduced_rank": 4,
+      "lane_stride": 256,
+      "reduced_factor": [
+        166309052113042902631925201534465027021,
+        1
+      ],
+      "residue_degree": 256,
+      "prime_ideals": 4,
+      "certificate": {
+        "method": "exact_rational_LDL",
+        "nodes": 21,
+        "initial_squared_cap": 18307033111417863109
+      },
+      "status": "certified",
+      "squared_minimum": 18307033111417863109,
+      "original_word": [
+        [
+          0,
+          559906833
+        ],
+        [
+          256,
+          -3070101764
+        ],
+        [
+          512,
+          -2868708318
+        ],
+        [
+          768,
+          -581829180
+        ]
+      ],
+      "wall_seconds": 0.00222,
+      "residue_mod_64": 25,
+      "candidate_primes_tested": 53
+    },
+    {
+      "p": 170141183460469231731687303715884108763,
+      "reduced_rank": 4,
+      "lane_stride": 256,
+      "reduced_factor": [
+        170141183460469231731687303715884108762,
+        87064618442242681877245842240128424866,
+        1
+      ],
+      "residue_degree": 512,
+      "prime_ideals": 2,
+      "certificate": {
+        "method": "exact_rational_LDL",
+        "nodes": 5,
+        "initial_squared_cap": 170141183460469231731687303715884108763
+      },
+      "status": "certified",
+      "squared_minimum": 170141183460469231731687303715884108763,
+      "original_word": [
+        [
+          0,
+          -6900943595793903489
+        ],
+        [
+          256,
+          8654197734961424539
+        ],
+        [
+          512,
+          6900943595793903489
+        ]
+      ],
+      "wall_seconds": 0.000543,
+      "residue_mod_64": 27,
+      "candidate_primes_tested": 48
+    },
+    {
+      "p": 170141183460469231731687303715884105757,
+      "reduced_rank": 2,
+      "lane_stride": 512,
+      "reduced_factor": [
+        70132397335041220679553555900003183873,
+        1
+      ],
+      "residue_degree": 512,
+      "prime_ideals": 2,
+      "certificate": {
+        "method": "exact_rational_LDL",
+        "nodes": 3,
+        "initial_squared_cap": 170141183460469231731687303715884105757
+      },
+      "status": "certified",
+      "squared_minimum": 170141183460469231731687303715884105757,
+      "original_word": [
+        [
+          0,
+          -8657664991242725014
+        ],
+        [
+          512,
+          -9756332321107114581
+        ]
+      ],
+      "wall_seconds": 0.000129,
+      "residue_mod_64": 29,
+      "candidate_primes_tested": 1
+    },
+    {
+      "p": 170141183460469231731687303715884106207,
+      "reduced_rank": 32,
+      "lane_stride": 32,
+      "residue_degree": 64,
+      "prime_ideals": 16,
+      "status": "unrun_rank_cutoff",
+      "residue_mod_64": 31,
+      "candidate_primes_tested": 8
+    },
+    {
+      "p": 170141183460469231731687303715884106273,
+      "reduced_rank": 16,
+      "lane_stride": 64,
+      "reduced_factor": [
+        3395385868197041298575804052108265398,
+        1
+      ],
+      "residue_degree": 64,
+      "prime_ideals": 16,
+      "certificate": {
+        "method": "exact_rational_LDL",
+        "nodes": 1981,
+        "initial_squared_cap": 114641
+      },
+      "status": "certified",
+      "squared_minimum": 114641,
+      "original_word": [
+        [
+          0,
+          -61
+        ],
+        [
+          64,
+          -109
+        ],
+        [
+          128,
+          -141
+        ],
+        [
+          192,
+          -28
+        ],
+        [
+          256,
+          -70
+        ],
+        [
+          320,
+          -44
+        ],
+        [
+          384,
+          -115
+        ],
+        [
+          448,
+          -80
+        ],
+        [
+          512,
+          -24
+        ],
+        [
+          576,
+          -75
+        ],
+        [
+          640,
+          110
+        ],
+        [
+          704,
+          41
+        ],
+        [
+          768,
+          132
+        ],
+        [
+          832,
+          17
+        ],
+        [
+          896,
+          -117
+        ],
+        [
+          960,
+          23
+        ]
+      ],
+      "wall_seconds": 0.091343,
+      "residue_mod_64": 33,
+      "candidate_primes_tested": 9
+    },
+    {
+      "p": 170141183460469231731687303715884106723,
+      "reduced_rank": 4,
+      "lane_stride": 256,
+      "reduced_factor": [
+        170141183460469231731687303715884106722,
+        134039751328448317970038535165308178591,
+        1
+      ],
+      "residue_degree": 512,
+      "prime_ideals": 2,
+      "certificate": {
+        "method": "exact_rational_LDL",
+        "nodes": 5,
+        "initial_squared_cap": 170141183460469231731687303715884106723
+      },
+      "status": "certified",
+      "squared_minimum": 170141183460469231731687303715884106723,
+      "original_word": [
+        [
+          0,
+          517315610943103293
+        ],
+        [
+          256,
+          -13023285014842390345
+        ],
+        [
+          512,
+          -517315610943103293
+        ]
+      ],
+      "wall_seconds": 0.000629,
+      "residue_mod_64": 35,
+      "candidate_primes_tested": 16
+    },
+    {
+      "p": 170141183460469231731687303715884105829,
+      "reduced_rank": 2,
+      "lane_stride": 512,
+      "reduced_factor": [
+        155258753807215281187333697065502274021,
+        1
+      ],
+      "residue_degree": 512,
+      "prime_ideals": 2,
+      "certificate": {
+        "method": "exact_rational_LDL",
+        "nodes": 3,
+        "initial_squared_cap": 170141183460469231731687303715884105829
+      },
+      "status": "certified",
+      "squared_minimum": 170141183460469231731687303715884105829,
+      "original_word": [
+        [
+          0,
+          9199336695150709798
+        ],
+        [
+          512,
+          9247344907038065505
+        ]
+      ],
+      "wall_seconds": 0.000136,
+      "residue_mod_64": 37,
+      "candidate_primes_tested": 2
+    },
+    {
+      "p": 170141183460469231731687303715884116903,
+      "reduced_rank": 8,
+      "lane_stride": 128,
+      "reduced_factor": [
+        170141183460469231731687303715884116902,
+        147205344074030117376618837311447947940,
+        1
+      ],
+      "residue_degree": 256,
+      "prime_ideals": 4,
+      "certificate": {
+        "method": "exact_rational_LDL",
+        "nodes": 29,
+        "initial_squared_cap": 13388236177991113061
+      },
+      "status": "certified",
+      "squared_minimum": 13388236177991113061,
+      "original_word": [
+        [
+          0,
+          -1203061306
+        ],
+        [
+          128,
+          103561931
+        ],
+        [
+          256,
+          -1788968403
+        ],
+        [
+          384,
+          -2017735643
+        ],
+        [
+          512,
+          1788968403
+        ],
+        [
+          640,
+          103561931
+        ],
+        [
+          768,
+          1203061306
+        ]
+      ],
+      "wall_seconds": 0.002856,
+      "residue_mod_64": 39,
+      "candidate_primes_tested": 175
+    },
+    {
+      "p": 170141183460469231731687303715884106409,
+      "reduced_rank": 4,
+      "lane_stride": 256,
+      "reduced_factor": [
+        48322010713739918168436780698224413245,
+        1
+      ],
+      "residue_degree": 256,
+      "prime_ideals": 4,
+      "certificate": {
+        "method": "exact_rational_LDL",
+        "nodes": 15,
+        "initial_squared_cap": 14325183975628929101
+      },
+      "status": "certified",
+      "squared_minimum": 14325183975628929101,
+      "original_word": [
+        [
+          0,
+          1301451282
+        ],
+        [
+          256,
+          -2164532609
+        ],
+        [
+          512,
+          -2208058210
+        ],
+        [
+          768,
+          1752337314
+        ]
+      ],
+      "wall_seconds": 0.000629,
+      "residue_mod_64": 41,
+      "candidate_primes_tested": 11
+    },
+    {
+      "p": 170141183460469231731687303715884112619,
+      "reduced_rank": 4,
+      "lane_stride": 256,
+      "reduced_factor": [
+        170141183460469231731687303715884112618,
+        98115641173828071440677088678161597009,
+        1
+      ],
+      "residue_degree": 512,
+      "prime_ideals": 2,
+      "certificate": {
+        "method": "exact_rational_LDL",
+        "nodes": 5,
+        "initial_squared_cap": 170141183460469231731687303715884112619
+      },
+      "status": "certified",
+      "squared_minimum": 170141183460469231731687303715884112619,
+      "original_word": [
+        [
+          0,
+          9015634926491521183
+        ],
+        [
+          256,
+          -2752787170291535379
+        ],
+        [
+          512,
+          -9015634926491521183
+        ]
+      ],
+      "wall_seconds": 0.000622,
+      "residue_mod_64": 43,
+      "candidate_primes_tested": 108
+    },
+    {
+      "p": 170141183460469231731687303715884105773,
+      "reduced_rank": 2,
+      "lane_stride": 512,
+      "reduced_factor": [
+        135140247349489180505321651412567764191,
+        1
+      ],
+      "residue_degree": 512,
+      "prime_ideals": 2,
+      "certificate": {
+        "method": "exact_rational_LDL",
+        "nodes": 3,
+        "initial_squared_cap": 170141183460469231731687303715884105773
+      },
+      "status": "certified",
+      "squared_minimum": 170141183460469231731687303715884105773,
+      "original_word": [
+        [
+          0,
+          12769674765731352482
+        ],
+        [
+          512,
+          2660186053251381107
+        ]
+      ],
+      "wall_seconds": 0.000155,
+      "residue_mod_64": 45,
+      "candidate_primes_tested": 1
+    },
+    {
+      "p": 170141183460469231731687303715884106031,
+      "reduced_rank": 16,
+      "lane_stride": 64,
+      "reduced_factor": [
+        170141183460469231731687303715884106030,
+        134186998803535718745290422294730736911,
+        1
+      ],
+      "residue_degree": 128,
+      "prime_ideals": 8,
+      "certificate": {
+        "method": "exact_rational_LDL",
+        "nodes": 205,
+        "initial_squared_cap": 3669979807
+      },
+      "status": "certified",
+      "squared_minimum": 3669979807,
+      "original_word": [
+        [
+          0,
+          -19541
+        ],
+        [
+          64,
+          -27988
+        ],
+        [
+          128,
+          -5122
+        ],
+        [
+          192,
+          13514
+        ],
+        [
+          256,
+          -11165
+        ],
+        [
+          320,
+          318
+        ],
+        [
+          384,
+          -5627
+        ],
+        [
+          448,
+          24679
+        ],
+        [
+          512,
+          5627
+        ],
+        [
+          576,
+          318
+        ],
+        [
+          640,
+          11165
+        ],
+        [
+          704,
+          13514
+        ],
+        [
+          768,
+          5122
+        ],
+        [
+          832,
+          -27988
+        ],
+        [
+          896,
+          19541
+        ]
+      ],
+      "wall_seconds": 0.021341,
+      "residue_mod_64": 47,
+      "candidate_primes_tested": 5
+    },
+    {
+      "p": 170141183460469231731687303715884117169,
+      "reduced_rank": 8,
+      "lane_stride": 128,
+      "reduced_factor": [
+        71226833852234665518294197261482509820,
+        1
+      ],
+      "residue_degree": 128,
+      "prime_ideals": 8,
+      "certificate": {
+        "method": "exact_rational_LDL",
+        "nodes": 73,
+        "initial_squared_cap": 4635222619
+      },
+      "status": "certified",
+      "squared_minimum": 4635222619,
+      "original_word": [
+        [
+          0,
+          -48562
+        ],
+        [
+          128,
+          9853
+        ],
+        [
+          256,
+          -9373
+        ],
+        [
+          384,
+          6933
+        ],
+        [
+          512,
+          12549
+        ],
+        [
+          640,
+          -41187
+        ],
+        [
+          768,
+          -13383
+        ],
+        [
+          896,
+          -3317
+        ]
+      ],
+      "wall_seconds": 0.004305,
+      "residue_mod_64": 49,
+      "candidate_primes_tested": 179
+    },
+    {
+      "p": 170141183460469231731687303715884111283,
+      "reduced_rank": 4,
+      "lane_stride": 256,
+      "reduced_factor": [
+        170141183460469231731687303715884111282,
+        104388673128244259875428294830620250983,
+        1
+      ],
+      "residue_degree": 512,
+      "prime_ideals": 2,
+      "certificate": {
+        "method": "exact_rational_LDL",
+        "nodes": 5,
+        "initial_squared_cap": 170141183460469231731687303715884111283
+      },
+      "status": "certified",
+      "squared_minimum": 170141183460469231731687303715884111283,
+      "original_word": [
+        [
+          0,
+          8293116699271217727
+        ],
+        [
+          256,
+          5708731407677800135
+        ],
+        [
+          512,
+          -8293116699271217727
+        ]
+      ],
+      "wall_seconds": 0.000594,
+      "residue_mod_64": 51,
+      "candidate_primes_tested": 87
+    },
+    {
+      "p": 170141183460469231731687303715884108277,
+      "reduced_rank": 2,
+      "lane_stride": 512,
+      "reduced_factor": [
+        149113237197014353499149084540100565666,
+        1
+      ],
+      "residue_degree": 512,
+      "prime_ideals": 2,
+      "certificate": {
+        "method": "exact_rational_LDL",
+        "nodes": 3,
+        "initial_squared_cap": 170141183460469231731687303715884108277
+      },
+      "status": "certified",
+      "squared_minimum": 170141183460469231731687303715884108277,
+      "original_word": [
+        [
+          0,
+          -11031927358330032846
+        ],
+        [
+          512,
+          -6959724292024690169
+        ]
+      ],
+      "wall_seconds": 0.000137,
+      "residue_mod_64": 53,
+      "candidate_primes_tested": 40
+    },
+    {
+      "p": 170141183460469231731687303715884106231,
+      "reduced_rank": 8,
+      "lane_stride": 128,
+      "reduced_factor": [
+        170141183460469231731687303715884106230,
+        37965702746328368171552711722856450941,
+        1
+      ],
+      "residue_degree": 256,
+      "prime_ideals": 4,
+      "certificate": {
+        "method": "exact_rational_LDL",
+        "nodes": 49,
+        "initial_squared_cap": 15669443990741071437
+      },
+      "status": "certified",
+      "squared_minimum": 15669443990741071437,
+      "original_word": [
+        [
+          0,
+          -527864838
+        ],
+        [
+          128,
+          2632036695
+        ],
+        [
+          256,
+          32761243
+        ],
+        [
+          384,
+          1120169849
+        ],
+        [
+          512,
+          -32761243
+        ],
+        [
+          640,
+          2632036695
+        ],
+        [
+          768,
+          527864838
+        ]
+      ],
+      "wall_seconds": 0.004059,
+      "residue_mod_64": 55,
+      "candidate_primes_tested": 8
+    },
+    {
+      "p": 170141183460469231731687303715884113593,
+      "reduced_rank": 4,
+      "lane_stride": 256,
+      "reduced_factor": [
+        54685691030858992507314371091677915492,
+        1
+      ],
+      "residue_degree": 256,
+      "prime_ideals": 4,
+      "certificate": {
+        "method": "exact_rational_LDL",
+        "nodes": 21,
+        "initial_squared_cap": 17106363800473493665
+      },
+      "status": "certified",
+      "squared_minimum": 17106363800473493665,
+      "original_word": [
+        [
+          0,
+          -1359178676
+        ],
+        [
+          256,
+          -2045780259
+        ],
+        [
+          512,
+          -3222461562
+        ],
+        [
+          768,
+          830374458
+        ]
+      ],
+      "wall_seconds": 0.000833,
+      "residue_mod_64": 57,
+      "candidate_primes_tested": 123
+    },
+    {
+      "p": 170141183460469231731687303715884105851,
+      "reduced_rank": 4,
+      "lane_stride": 256,
+      "reduced_factor": [
+        170141183460469231731687303715884105850,
+        137471507697015054306948787860102288834,
+        1
+      ],
+      "residue_degree": 512,
+      "prime_ideals": 2,
+      "certificate": {
+        "method": "exact_rational_LDL",
+        "nodes": 5,
+        "initial_squared_cap": 170141183460469231731687303715884105851
+      },
+      "status": "certified",
+      "squared_minimum": 170141183460469231731687303715884105851,
+      "original_word": [
+        [
+          0,
+          8938983870162350449
+        ],
+        [
+          256,
+          3214081237060427157
+        ],
+        [
+          512,
+          -8938983870162350449
+        ]
+      ],
+      "wall_seconds": 0.00054,
+      "residue_mod_64": 59,
+      "candidate_primes_tested": 2
+    },
+    {
+      "p": 170141183460469231731687303715884113341,
+      "reduced_rank": 2,
+      "lane_stride": 512,
+      "reduced_factor": [
+        15363522668615916722182400253448374544,
+        1
+      ],
+      "residue_degree": 512,
+      "prime_ideals": 2,
+      "certificate": {
+        "method": "exact_rational_LDL",
+        "nodes": 3,
+        "initial_squared_cap": 170141183460469231731687303715884113341
+      },
+      "status": "certified",
+      "squared_minimum": 170141183460469231731687303715884113341,
+      "original_word": [
+        [
+          0,
+          8098280589169937890
+        ],
+        [
+          512,
+          10225411236695697579
+        ]
+      ],
+      "wall_seconds": 0.000136,
+      "residue_mod_64": 61,
+      "candidate_primes_tested": 119
+    },
+    {
+      "p": 170141183460469231731687303715884106303,
+      "reduced_rank": 64,
+      "lane_stride": 16,
+      "residue_degree": 32,
+      "prime_ideals": 32,
+      "status": "unrun_rank_cutoff",
+      "residue_mod_64": 63,
+      "candidate_primes_tested": 9
+    }
+  ]
+}

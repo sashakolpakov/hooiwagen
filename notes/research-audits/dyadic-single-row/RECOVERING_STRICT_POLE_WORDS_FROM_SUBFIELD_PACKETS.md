@@ -27,6 +27,8 @@ Under the displayed sufficient condition, \(\rho=\theta/\tau\theta\) generates \
 
 In fact squared distortion \(C\le(5+\sqrt{21})/2\) on each fiber suffices with \(\lambda=1/5\). On each \(\tau\)-cycle the numbers \(\log|\sigma\rho|^2\) lie in \([-\log C,\log C]\) and sum to zero. The secant bound for the exponential on that interval gives \(q_0(\rho)\le(C+C^{-1})/2\le5/2\), with the constant case immediate. Also \(\theta\bar\theta\ge\alpha/C\).
 
+In the coefficient metric, an exponentially narrow quotient profile permits a deterministic classical replacement for the unary list in this step. With \(J=D/\tau D\), nearest plane at \(1\) in \((J\bar J)\cap K^+\) recovers \(\rho\bar\rho\) if its coefficient-norm distance to \(1\) is below \(2^{-(n/2+1)/2}\). Prescribed generation tests \(J\) at that value before the Hilbert–90 and extension checks above. [Deterministic narrow-profile descent](STOPPING_THE_SCALAR_SEARCH_ON_AN_INVERSE_SPLIT_PRIME.md#all-masks-above-one-prepared-prime)
+
 ## The physical cap and the integral affine class
 
 On \(E\) use \(q_\alpha(b)=\operatorname{Tr}_{E/\mathbf Q}(\alpha b\bar b)/e\). Compute its positive squared minimum \(\mu_A\) on \(A\) by ordinary exact SVP in dimension \(e\). For a minimizing \(b\), \(\pi\theta b\in P\). Since \(|\sigma\pi|\le2\) and \(q_0(\theta b)=q_\alpha(b)\),

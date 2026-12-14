@@ -1,0 +1,577 @@
+{
+  "study": "Exploratory follow-up to the three excluded 128-bit prime classes. The frozen 29/32 result and its timings are separate.",
+  "parent_sha256": "73863e88bf5490c2b1e9dfd9be5f73ea92d7a8d819c725981ee4c3944db13328",
+  "ordinary_rank": 1024,
+  "software": {
+    "fplll": "5.5.0",
+    "python_flint": "0.9.0",
+    "python": "3.14.6"
+  },
+  "method": "Construct the original evaluation-kernel block HNF/LLL basis, verify its determinant and syndrome, and lift through orthogonal coefficient strides. Complete fplll SVP uses SVPM_PROVED. The degree-32 verifier also exhausts a conservative integer Gram-Schmidt ellipsoid at the strict better-word cap. In degree 64 the norm-power lower bound, a proved-SVP lower bound on an orthogonal sum with one known axis, and a repriced original BKZ word certify an interval. A timeout gives no lower bound.",
+  "followup_exact_classes": 2,
+  "followup_exact_places": 48,
+  "remaining_classes": 1,
+  "remaining_places": 32,
+  "records": [
+    {
+      "residue_mod_64": 1,
+      "p": 170141183460469231731687303715884105793,
+      "block_rank": 32,
+      "block_stride": 32,
+      "reduced_factor": [
+        169066002488282286659497944400920198141,
+        1
+      ],
+      "full_places": 32,
+      "status": "certified_exact",
+      "lower_squared": 709,
+      "upper_squared": 709,
+      "proved_fplll_wall_s": 0.252775,
+      "other_attempt": "A Fraction-per-node exact LDL replay timed out at 30 seconds; the included verifier uses rigorous integer lower bounds.",
+      "original_word": [
+        [
+          0,
+          1
+        ],
+        [
+          32,
+          -2
+        ],
+        [
+          64,
+          -1
+        ],
+        [
+          96,
+          -5
+        ],
+        [
+          128,
+          -4
+        ],
+        [
+          160,
+          -9
+        ],
+        [
+          192,
+          3
+        ],
+        [
+          224,
+          -1
+        ],
+        [
+          256,
+          11
+        ],
+        [
+          288,
+          1
+        ],
+        [
+          320,
+          -3
+        ],
+        [
+          352,
+          -1
+        ],
+        [
+          384,
+          -1
+        ],
+        [
+          416,
+          -6
+        ],
+        [
+          448,
+          -3
+        ],
+        [
+          480,
+          2
+        ],
+        [
+          512,
+          -5
+        ],
+        [
+          544,
+          -5
+        ],
+        [
+          576,
+          3
+        ],
+        [
+          608,
+          -9
+        ],
+        [
+          640,
+          5
+        ],
+        [
+          672,
+          1
+        ],
+        [
+          704,
+          -2
+        ],
+        [
+          736,
+          -7
+        ],
+        [
+          768,
+          -2
+        ],
+        [
+          800,
+          -5
+        ],
+        [
+          832,
+          -5
+        ],
+        [
+          896,
+          3
+        ],
+        [
+          928,
+          5
+        ],
+        [
+          960,
+          9
+        ],
+        [
+          992,
+          -1
+        ]
+      ],
+      "integer_lower_proof": {
+        "nodes": 1336641,
+        "leaves_repriced": 129
+      }
+    },
+    {
+      "residue_mod_64": 31,
+      "p": 170141183460469231731687303715884106207,
+      "block_rank": 32,
+      "block_stride": 32,
+      "reduced_factor": [
+        170141183460469231731687303715884106206,
+        58956841894268688459053441661062120243,
+        1
+      ],
+      "full_places": 16,
+      "status": "certified_exact",
+      "lower_squared": 157192,
+      "upper_squared": 157192,
+      "proved_fplll_wall_s": 0.239215,
+      "other_attempt": "A Fraction-per-node exact LDL replay timed out at 30 seconds; the included verifier uses rigorous integer lower bounds.",
+      "original_word": [
+        [
+          0,
+          -56
+        ],
+        [
+          32,
+          56
+        ],
+        [
+          64,
+          -2
+        ],
+        [
+          96,
+          16
+        ],
+        [
+          128,
+          -23
+        ],
+        [
+          160,
+          10
+        ],
+        [
+          192,
+          -6
+        ],
+        [
+          224,
+          30
+        ],
+        [
+          256,
+          -49
+        ],
+        [
+          288,
+          42
+        ],
+        [
+          320,
+          -16
+        ],
+        [
+          352,
+          -88
+        ],
+        [
+          384,
+          12
+        ],
+        [
+          416,
+          -153
+        ],
+        [
+          448,
+          -68
+        ],
+        [
+          480,
+          23
+        ],
+        [
+          512,
+          -30
+        ],
+        [
+          544,
+          47
+        ],
+        [
+          576,
+          -20
+        ],
+        [
+          608,
+          146
+        ],
+        [
+          640,
+          56
+        ],
+        [
+          672,
+          -91
+        ],
+        [
+          704,
+          105
+        ],
+        [
+          736,
+          35
+        ],
+        [
+          768,
+          126
+        ],
+        [
+          800,
+          22
+        ],
+        [
+          832,
+          -108
+        ],
+        [
+          864,
+          -25
+        ],
+        [
+          896,
+          -89
+        ],
+        [
+          928,
+          -16
+        ],
+        [
+          960,
+          105
+        ],
+        [
+          992,
+          109
+        ]
+      ],
+      "integer_lower_proof": {
+        "nodes": 545503,
+        "leaves_repriced": 129
+      }
+    },
+    {
+      "residue_mod_64": 63,
+      "p": 170141183460469231731687303715884106303,
+      "block_rank": 64,
+      "block_stride": 16,
+      "reduced_factor": [
+        170141183460469231731687303715884106302,
+        167599766354974301845549945662481566986,
+        1
+      ],
+      "full_places": 32,
+      "status": "certified_interval_only",
+      "lower_squared": 576,
+      "upper_squared": 1068,
+      "certified_anchor": 24,
+      "norm_bound_squared": 246,
+      "full_search_timeouts_s": [
+        45,
+        10
+      ],
+      "bkz_upper_search_s": 0.533,
+      "orthogonal_sum_extra_budget_s": 5.7,
+      "threshold_probes": [
+        {
+          "anchor": 24,
+          "elapsed_s": 4.699,
+          "returned_squared": 576
+        },
+        {
+          "anchor": 27,
+          "elapsed_s": 1.005,
+          "returned_squared": null
+        }
+      ],
+      "original_word": [
+        [
+          0,
+          8
+        ],
+        [
+          16,
+          1
+        ],
+        [
+          32,
+          -2
+        ],
+        [
+          48,
+          -1
+        ],
+        [
+          64,
+          1
+        ],
+        [
+          80,
+          -3
+        ],
+        [
+          96,
+          -7
+        ],
+        [
+          112,
+          -4
+        ],
+        [
+          128,
+          -1
+        ],
+        [
+          144,
+          2
+        ],
+        [
+          160,
+          7
+        ],
+        [
+          176,
+          -1
+        ],
+        [
+          192,
+          -5
+        ],
+        [
+          224,
+          -2
+        ],
+        [
+          240,
+          -3
+        ],
+        [
+          272,
+          -5
+        ],
+        [
+          288,
+          -3
+        ],
+        [
+          304,
+          9
+        ],
+        [
+          320,
+          -2
+        ],
+        [
+          352,
+          -4
+        ],
+        [
+          368,
+          6
+        ],
+        [
+          384,
+          2
+        ],
+        [
+          400,
+          -2
+        ],
+        [
+          416,
+          -1
+        ],
+        [
+          432,
+          1
+        ],
+        [
+          496,
+          -1
+        ],
+        [
+          512,
+          -1
+        ],
+        [
+          528,
+          2
+        ],
+        [
+          544,
+          2
+        ],
+        [
+          560,
+          -6
+        ],
+        [
+          576,
+          -4
+        ],
+        [
+          608,
+          -2
+        ],
+        [
+          624,
+          -9
+        ],
+        [
+          640,
+          -3
+        ],
+        [
+          656,
+          5
+        ],
+        [
+          688,
+          3
+        ],
+        [
+          704,
+          -2
+        ],
+        [
+          736,
+          -5
+        ],
+        [
+          752,
+          1
+        ],
+        [
+          768,
+          7
+        ],
+        [
+          784,
+          -2
+        ],
+        [
+          800,
+          -1
+        ],
+        [
+          816,
+          4
+        ],
+        [
+          832,
+          -7
+        ],
+        [
+          848,
+          3
+        ],
+        [
+          864,
+          1
+        ],
+        [
+          880,
+          1
+        ],
+        [
+          896,
+          -2
+        ],
+        [
+          912,
+          -1
+        ],
+        [
+          928,
+          8
+        ],
+        [
+          944,
+          8
+        ],
+        [
+          960,
+          -7
+        ],
+        [
+          976,
+          2
+        ],
+        [
+          992,
+          7
+        ],
+        [
+          1008,
+          8
+        ]
+      ]
+    }
+  ],
+  "replay": {
+    "all_original_places_checked": 80,
+    "wall_seconds": 11.436,
+    "includes": "Independent integer exhaustive lower bounds and fplll for the two exact ranks, original transports, and the degree-64 orthogonal-sum floor."
+  },
+  "fplll_implementation": "https://github.com/fplll/fplll/blob/5.5.0/fplll/svpcvp.h"
+}

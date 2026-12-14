@@ -1205,6 +1205,33 @@ There is no contribution at two by Lemma~\ref{lem:binary-separation}. Since \(f_
 \paragraph{Reading the congruence criterion.}
 For \(2\le d<n\), the local ring \(S_p\) is contained in \(E\) whenever \(p\not\equiv1\bmod 4d\) and \(p\not\equiv-1\bmod 2d\), by the formula for \(t_p\). Each prime over such a \(p\) is extended from \(E\), so it contributes zero to \(\Delta_d\) whatever its exponent. There are \(2d-3\) allowed odd classes out of \(2d\) modulo \(4d\). Taking \(d=16\) proves the assertion in the introduction. Taking \(d\) of order \(\log n\) permits a fraction \(1-O(1/\log n)\) of rational congruence classes at polynomial cost for the descended part. At the exceptional primes the valuation formula still allows arbitrary shared exponents.
 
+
+\paragraph{All subsets of primes above one split prime.}
+Write \(R=O_K\), let \(E\) be the standard subfield of degree \(2\le d<n\),
+and fix \(P\) above a completely split rational prime \(p\).
+Suppose \((f)=PJR\) for a fractional ideal \(J\) of \(E\), with
+\(\big||\sigma f|^2/|N_{K/\mathbb Q} f|^{2/n}-1\big|\le 2^{-n-6}\)
+at every embedding.
+For every subset \(S\) of the Galois group, the coefficient basis of
+\(I=\prod_{\sigma\in S}\sigma P\) suffices to recover all shortest words
+and the complete ball about any rational target through squared radius
+\(\eta\mu(I)\), for fixed \(\eta\ge0\), in deterministic
+\(2^{O_\eta(d)}\poly(\beta)\) time per ideal.
+Indeed \(I=cAR\) with \(c=\prod_{\sigma\in S}\sigma f\) and
+\(A=\prod_{\sigma\in S}(\sigma J)^{-1}\).
+For a generator \(\tau\) of \(\operatorname{Gal}(K/E)\), put \(D=I/\tau I\).
+The generator \(c/\tau c\) of \(D\) has absolute square within
+\(4n2^{-n-6}\) of one at every embedding.
+Nearest plane in the real part of \(D\bar D\) recovers this square:
+the lattice has rank \(n/2\) and minimum length at least one by ideal norm.
+Prescribed generation and Hilbert~90 then recover \(cE\) by testing all
+\(2n\) associates of the returned generator. In these coordinates the relative
+trace metric separates the \(n/d\) lower packets. Its bounded distortion
+allows only \(O_\eta(1)\) packets to differ from their respective nearest
+points. Exact lower-dimensional CVP lists their alternatives.
+The construction of suitable split primes permits arbitrarily large
+\(p\). \href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/research-audits/dyadic-single-row/STOPPING_THE_SCALAR_SEARCH_ON_AN_INVERSE_SPLIT_PRIME.md#all-masks-above-one-prepared-prime}{Multiplier construction and exact descent}.
+
 \section{Where the gain occurs}
 \noindent\emph{Reference destination:} \href{https://github.com/sashakolpakov/hooiwagen/blob/main/manuscripts/reference/main.pdf#nameddest=ref:decoding-theory}{Ideal-decoding examples and the two prime-sampling laws}.
 

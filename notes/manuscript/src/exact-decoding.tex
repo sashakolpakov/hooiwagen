@@ -204,6 +204,33 @@ computes the number of residue classes at every block boundary.
 
 \input{dyadic-decoding/ideal-introduction}
 \input{dyadic-decoding/block-profile}
+
+\paragraph{All subsets of primes above one split prime.}
+Write \(R=O_K\), let \(E\) be the standard subfield of degree \(2\le d<n\),
+and fix \(P\) above a completely split rational prime \(p\).
+Suppose \((f)=PJR\) for a fractional ideal \(J\) of \(E\), with
+\(\big||\sigma f|^2/|N_{K/\mathbb Q} f|^{2/n}-1\big|\le 2^{-n-6}\)
+at every embedding.
+For every subset \(S\) of the Galois group, the coefficient basis of
+\(I=\prod_{\sigma\in S}\sigma P\) suffices to recover all shortest words
+and the complete ball about any rational target through squared radius
+\(\eta\mu(I)\), for fixed \(\eta\ge0\), in deterministic
+\(2^{O_\eta(d)}\poly(\beta)\) time per ideal.
+Indeed \(I=cAR\) with \(c=\prod_{\sigma\in S}\sigma f\) and
+\(A=\prod_{\sigma\in S}(\sigma J)^{-1}\).
+For a generator \(\tau\) of \(\operatorname{Gal}(K/E)\), put \(D=I/\tau I\).
+The generator \(c/\tau c\) of \(D\) has absolute square within
+\(4n2^{-n-6}\) of one at every embedding.
+Nearest plane in the real part of \(D\bar D\) recovers this square:
+the lattice has rank \(n/2\) and minimum length at least one by ideal norm.
+Prescribed generation and Hilbert~90 then recover \(cE\) by testing all
+\(2n\) associates of the returned generator. In these coordinates the relative
+trace metric separates the \(n/d\) lower packets. Its bounded distortion
+allows only \(O_\eta(1)\) packets to differ from their respective nearest
+points. Exact lower-dimensional CVP lists their alternatives.
+The construction of suitable split primes permits arbitrarily large
+\(p\). \href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/research-audits/dyadic-single-row/STOPPING_THE_SCALAR_SEARCH_ON_AN_INVERSE_SPLIT_PRIME.md#all-masks-above-one-prepared-prime}{Multiplier construction and exact descent}.
+
 \input{dyadic-decoding/ideal-evidence}
 \input{dyadic-decoding/uniform-graph}
 \input{dyadic-decoding/uniform-binary}

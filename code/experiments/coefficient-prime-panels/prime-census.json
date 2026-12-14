@@ -1,0 +1,5124 @@
+{
+  "rank": 1024,
+  "rational_prime_interval": [
+    1024,
+    2048
+  ],
+  "ldl_rank_limit": 16,
+  "sparse_grade_cap": 8,
+  "representative": "P=(p, F(X^stride)), where reduced_factor lists coefficients of F in ascending powers",
+  "transport": "For each odd j mod 2048, X -> X^j is a signed isometric permutation. Apply the same substitution to P and original_word.",
+  "python": "3.14.6",
+  "python_flint": "0.9.0",
+  "platform": [
+    "Darwin",
+    "25.4.0",
+    "arm64"
+  ],
+  "program_sha256": "5d09a7d700ac781a3cdd593c8b115d5e420246c840f2850f15bdb8b287542b08",
+  "rational_primes": 137,
+  "certified_rational_primes": 137,
+  "prime_ideals": 1056,
+  "certified_prime_ideals": 1056,
+  "wall_seconds": 1.189161,
+  "records": [
+    {
+      "p": 1031,
+      "reduced_rank": 8,
+      "lane_stride": 128,
+      "reduced_factor": [
+        1030,
+        573,
+        1
+      ],
+      "residue_degree": 256,
+      "prime_ideals": 4,
+      "certificate": {
+        "method": "exact_rational_LDL",
+        "nodes": 29,
+        "initial_squared_cap": 37
+      },
+      "status": "certified",
+      "squared_minimum": 37,
+      "original_word": [
+        [
+          0,
+          2
+        ],
+        [
+          128,
+          1
+        ],
+        [
+          256,
+          3
+        ],
+        [
+          384,
+          3
+        ],
+        [
+          512,
+          -3
+        ],
+        [
+          640,
+          1
+        ],
+        [
+          768,
+          -2
+        ]
+      ],
+      "wall_seconds": 0.008894
+    },
+    {
+      "p": 1033,
+      "reduced_rank": 4,
+      "lane_stride": 256,
+      "reduced_factor": [
+        231,
+        1
+      ],
+      "residue_degree": 256,
+      "prime_ideals": 4,
+      "certificate": {
+        "method": "exact_rational_LDL",
+        "nodes": 21,
+        "initial_squared_cap": 41
+      },
+      "status": "certified",
+      "squared_minimum": 41,
+      "original_word": [
+        [
+          0,
+          2
+        ],
+        [
+          256,
+          -6
+        ],
+        [
+          512,
+          1
+        ]
+      ],
+      "wall_seconds": 0.000596
+    },
+    {
+      "p": 1039,
+      "reduced_rank": 16,
+      "lane_stride": 64,
+      "reduced_factor": [
+        1038,
+        60,
+        1
+      ],
+      "residue_degree": 128,
+      "prime_ideals": 8,
+      "certificate": {
+        "method": "exact_rational_LDL",
+        "nodes": 101,
+        "initial_squared_cap": 7
+      },
+      "status": "certified",
+      "squared_minimum": 7,
+      "original_word": [
+        [
+          0,
+          1
+        ],
+        [
+          128,
+          -1
+        ],
+        [
+          320,
+          -1
+        ],
+        [
+          384,
+          -1
+        ],
+        [
+          448,
+          1
+        ],
+        [
+          640,
+          -1
+        ],
+        [
+          768,
+          1
+        ]
+      ],
+      "wall_seconds": 0.010316
+    },
+    {
+      "p": 1049,
+      "reduced_rank": 4,
+      "lane_stride": 256,
+      "reduced_factor": [
+        588,
+        1
+      ],
+      "residue_degree": 256,
+      "prime_ideals": 4,
+      "certificate": {
+        "method": "exact_rational_LDL",
+        "nodes": 21,
+        "initial_squared_cap": 43
+      },
+      "status": "certified",
+      "squared_minimum": 43,
+      "original_word": [
+        [
+          0,
+          4
+        ],
+        [
+          256,
+          -5
+        ],
+        [
+          512,
+          -1
+        ],
+        [
+          768,
+          1
+        ]
+      ],
+      "wall_seconds": 0.000576
+    },
+    {
+      "p": 1051,
+      "reduced_rank": 4,
+      "lane_stride": 256,
+      "reduced_factor": [
+        1050,
+        650,
+        1
+      ],
+      "residue_degree": 512,
+      "prime_ideals": 2,
+      "certificate": {
+        "method": "exact_rational_LDL",
+        "nodes": 5,
+        "initial_squared_cap": 1051
+      },
+      "status": "certified",
+      "squared_minimum": 1051,
+      "original_word": [
+        [
+          0,
+          21
+        ],
+        [
+          256,
+          13
+        ],
+        [
+          512,
+          -21
+        ]
+      ],
+      "wall_seconds": 0.00027
+    },
+    {
+      "p": 1061,
+      "reduced_rank": 2,
+      "lane_stride": 512,
+      "reduced_factor": [
+        103,
+        1
+      ],
+      "residue_degree": 512,
+      "prime_ideals": 2,
+      "certificate": {
+        "method": "exact_rational_LDL",
+        "nodes": 3,
+        "initial_squared_cap": 1061
+      },
+      "status": "certified",
+      "squared_minimum": 1061,
+      "original_word": [
+        [
+          0,
+          31
+        ],
+        [
+          512,
+          -10
+        ]
+      ],
+      "wall_seconds": 8e-05
+    },
+    {
+      "p": 1063,
+      "reduced_rank": 8,
+      "lane_stride": 128,
+      "reduced_factor": [
+        1062,
+        373,
+        1
+      ],
+      "residue_degree": 256,
+      "prime_ideals": 4,
+      "certificate": {
+        "method": "exact_rational_LDL",
+        "nodes": 45,
+        "initial_squared_cap": 35
+      },
+      "status": "certified",
+      "squared_minimum": 35,
+      "original_word": [
+        [
+          0,
+          -1
+        ],
+        [
+          128,
+          4
+        ],
+        [
+          384,
+          1
+        ],
+        [
+          640,
+          4
+        ],
+        [
+          768,
+          1
+        ]
+      ],
+      "wall_seconds": 0.002413
+    },
+    {
+      "p": 1069,
+      "reduced_rank": 2,
+      "lane_stride": 512,
+      "reduced_factor": [
+        249,
+        1
+      ],
+      "residue_degree": 512,
+      "prime_ideals": 2,
+      "certificate": {
+        "method": "exact_rational_LDL",
+        "nodes": 3,
+        "initial_squared_cap": 1069
+      },
+      "status": "certified",
+      "squared_minimum": 1069,
+      "original_word": [
+        [
+          0,
+          30
+        ],
+        [
+          512,
+          13
+        ]
+      ],
+      "wall_seconds": 8.7e-05
+    },
+    {
+      "p": 1087,
+      "reduced_rank": 64,
+      "lane_stride": 16,
+      "reduced_factor": [
+        1086,
+        562,
+        1
+      ],
+      "residue_degree": 32,
+      "prime_ideals": 32,
+      "certificate": {
+        "method": "rotation_pinned_exact_grade",
+        "left_generated": 10,
+        "right_probes": 136,
+        "exhausted_through": 2
+      },
+      "status": "certified",
+      "squared_minimum": 3,
+      "original_word": [
+        [
+          0,
+          1
+        ],
+        [
+          48,
+          -1
+        ],
+        [
+          96,
+          -1
+        ]
+      ],
+      "wall_seconds": 0.000534
+    },
+    {
+      "p": 1091,
+      "reduced_rank": 4,
+      "lane_stride": 256,
+      "reduced_factor": [
+        1090,
+        33,
+        1
+      ],
+      "residue_degree": 512,
+      "prime_ideals": 2,
+      "certificate": {
+        "method": "exact_rational_LDL",
+        "nodes": 5,
+        "initial_squared_cap": 1091
+      },
+      "status": "certified",
+      "squared_minimum": 1091,
+      "original_word": [
+        [
+          0,
+          -1
+        ],
+        [
+          256,
+          33
+        ],
+        [
+          512,
+          1
+        ]
+      ],
+      "wall_seconds": 0.000264
+    },
+    {
+      "p": 1093,
+      "reduced_rank": 2,
+      "lane_stride": 512,
+      "reduced_factor": [
+        563,
+        1
+      ],
+      "residue_degree": 512,
+      "prime_ideals": 2,
+      "certificate": {
+        "method": "exact_rational_LDL",
+        "nodes": 3,
+        "initial_squared_cap": 1093
+      },
+      "status": "certified",
+      "squared_minimum": 1093,
+      "original_word": [
+        [
+          0,
+          33
+        ],
+        [
+          512,
+          2
+        ]
+      ],
+      "wall_seconds": 7.6e-05
+    },
+    {
+      "p": 1097,
+      "reduced_rank": 4,
+      "lane_stride": 256,
+      "reduced_factor": [
+        611,
+        1
+      ],
+      "residue_degree": 256,
+      "prime_ideals": 4,
+      "certificate": {
+        "method": "exact_rational_LDL",
+        "nodes": 15,
+        "initial_squared_cap": 35
+      },
+      "status": "certified",
+      "squared_minimum": 35,
+      "original_word": [
+        [
+          0,
+          -3
+        ],
+        [
+          256,
+          -1
+        ],
+        [
+          512,
+          -5
+        ]
+      ],
+      "wall_seconds": 0.000402
+    },
+    {
+      "p": 1103,
+      "reduced_rank": 16,
+      "lane_stride": 64,
+      "reduced_factor": [
+        1102,
+        1027,
+        1
+      ],
+      "residue_degree": 128,
+      "prime_ideals": 8,
+      "certificate": {
+        "method": "exact_rational_LDL",
+        "nodes": 169,
+        "initial_squared_cap": 8
+      },
+      "status": "certified",
+      "squared_minimum": 8,
+      "original_word": [
+        [
+          0,
+          1
+        ],
+        [
+          128,
+          -2
+        ],
+        [
+          256,
+          1
+        ],
+        [
+          576,
+          1
+        ],
+        [
+          704,
+          1
+        ]
+      ],
+      "wall_seconds": 0.012722
+    },
+    {
+      "p": 1109,
+      "reduced_rank": 2,
+      "lane_stride": 512,
+      "reduced_factor": [
+        755,
+        1
+      ],
+      "residue_degree": 512,
+      "prime_ideals": 2,
+      "certificate": {
+        "method": "exact_rational_LDL",
+        "nodes": 3,
+        "initial_squared_cap": 1109
+      },
+      "status": "certified",
+      "squared_minimum": 1109,
+      "original_word": [
+        [
+          0,
+          22
+        ],
+        [
+          512,
+          25
+        ]
+      ],
+      "wall_seconds": 0.000123
+    },
+    {
+      "p": 1117,
+      "reduced_rank": 2,
+      "lane_stride": 512,
+      "reduced_factor": [
+        903,
+        1
+      ],
+      "residue_degree": 512,
+      "prime_ideals": 2,
+      "certificate": {
+        "method": "exact_rational_LDL",
+        "nodes": 3,
+        "initial_squared_cap": 1117
+      },
+      "status": "certified",
+      "squared_minimum": 1117,
+      "original_word": [
+        [
+          0,
+          21
+        ],
+        [
+          512,
+          26
+        ]
+      ],
+      "wall_seconds": 7.8e-05
+    },
+    {
+      "p": 1123,
+      "reduced_rank": 4,
+      "lane_stride": 256,
+      "reduced_factor": [
+        1122,
+        870,
+        1
+      ],
+      "residue_degree": 512,
+      "prime_ideals": 2,
+      "certificate": {
+        "method": "exact_rational_LDL",
+        "nodes": 5,
+        "initial_squared_cap": 1123
+      },
+      "status": "certified",
+      "squared_minimum": 1123,
+      "original_word": [
+        [
+          0,
+          -9
+        ],
+        [
+          256,
+          -31
+        ],
+        [
+          512,
+          9
+        ]
+      ],
+      "wall_seconds": 0.000267
+    },
+    {
+      "p": 1129,
+      "reduced_rank": 4,
+      "lane_stride": 256,
+      "reduced_factor": [
+        437,
+        1
+      ],
+      "residue_degree": 256,
+      "prime_ideals": 4,
+      "certificate": {
+        "method": "exact_rational_LDL",
+        "nodes": 15,
+        "initial_squared_cap": 39
+      },
+      "status": "certified",
+      "squared_minimum": 39,
+      "original_word": [
+        [
+          0,
+          -3
+        ],
+        [
+          256,
+          -2
+        ],
+        [
+          512,
+          -5
+        ],
+        [
+          768,
+          1
+        ]
+      ],
+      "wall_seconds": 0.000467
+    },
+    {
+      "p": 1151,
+      "reduced_rank": 128,
+      "lane_stride": 8,
+      "reduced_factor": [
+        1150,
+        651,
+        1
+      ],
+      "residue_degree": 16,
+      "prime_ideals": 64,
+      "certificate": {
+        "method": "rotation_pinned_exact_grade",
+        "left_generated": 376,
+        "right_probes": 23731,
+        "exhausted_through": 3
+      },
+      "status": "certified",
+      "squared_minimum": 4,
+      "original_word": [
+        [
+          0,
+          1
+        ],
+        [
+          80,
+          1
+        ],
+        [
+          504,
+          1
+        ],
+        [
+          600,
+          1
+        ]
+      ],
+      "wall_seconds": 0.066619
+    },
+    {
+      "p": 1153,
+      "reduced_rank": 64,
+      "lane_stride": 16,
+      "reduced_factor": [
+        57,
+        1
+      ],
+      "residue_degree": 16,
+      "prime_ideals": 64,
+      "certificate": {
+        "method": "rotation_pinned_exact_grade",
+        "left_generated": 22,
+        "right_probes": 147,
+        "exhausted_through": 2
+      },
+      "status": "certified",
+      "squared_minimum": 3,
+      "original_word": [
+        [
+          0,
+          1
+        ],
+        [
+          48,
+          -1
+        ],
+        [
+          192,
+          1
+        ]
+      ],
+      "wall_seconds": 0.000509
+    },
+    {
+      "p": 1163,
+      "reduced_rank": 4,
+      "lane_stride": 256,
+      "reduced_factor": [
+        1162,
+        611,
+        1
+      ],
+      "residue_degree": 512,
+      "prime_ideals": 2,
+      "certificate": {
+        "method": "exact_rational_LDL",
+        "nodes": 5,
+        "initial_squared_cap": 1163
+      },
+      "status": "certified",
+      "squared_minimum": 1163,
+      "original_word": [
+        [
+          0,
+          -19
+        ],
+        [
+          256,
+          -21
+        ],
+        [
+          512,
+          19
+        ]
+      ],
+      "wall_seconds": 0.000331
+    },
+    {
+      "p": 1171,
+      "reduced_rank": 4,
+      "lane_stride": 256,
+      "reduced_factor": [
+        1170,
+        278,
+        1
+      ],
+      "residue_degree": 512,
+      "prime_ideals": 2,
+      "certificate": {
+        "method": "exact_rational_LDL",
+        "nodes": 5,
+        "initial_squared_cap": 1171
+      },
+      "status": "certified",
+      "squared_minimum": 1171,
+      "original_word": [
+        [
+          0,
+          -21
+        ],
+        [
+          256,
+          -17
+        ],
+        [
+          512,
+          21
+        ]
+      ],
+      "wall_seconds": 0.000255
+    },
+    {
+      "p": 1181,
+      "reduced_rank": 2,
+      "lane_stride": 512,
+      "reduced_factor": [
+        938,
+        1
+      ],
+      "residue_degree": 512,
+      "prime_ideals": 2,
+      "certificate": {
+        "method": "exact_rational_LDL",
+        "nodes": 3,
+        "initial_squared_cap": 1181
+      },
+      "status": "certified",
+      "squared_minimum": 1181,
+      "original_word": [
+        [
+          0,
+          -34
+        ],
+        [
+          512,
+          5
+        ]
+      ],
+      "wall_seconds": 7.9e-05
+    },
+    {
+      "p": 1187,
+      "reduced_rank": 4,
+      "lane_stride": 256,
+      "reduced_factor": [
+        1186,
+        504,
+        1
+      ],
+      "residue_degree": 512,
+      "prime_ideals": 2,
+      "certificate": {
+        "method": "exact_rational_LDL",
+        "nodes": 5,
+        "initial_squared_cap": 1187
+      },
+      "status": "certified",
+      "squared_minimum": 1187,
+      "original_word": [
+        [
+          0,
+          -7
+        ],
+        [
+          256,
+          -33
+        ],
+        [
+          512,
+          7
+        ]
+      ],
+      "wall_seconds": 0.000249
+    },
+    {
+      "p": 1193,
+      "reduced_rank": 4,
+      "lane_stride": 256,
+      "reduced_factor": [
+        669,
+        1
+      ],
+      "residue_degree": 256,
+      "prime_ideals": 4,
+      "certificate": {
+        "method": "exact_rational_LDL",
+        "nodes": 5,
+        "initial_squared_cap": 35
+      },
+      "status": "certified",
+      "squared_minimum": 35,
+      "original_word": [
+        [
+          0,
+          -3
+        ],
+        [
+          256,
+          -3
+        ],
+        [
+          512,
+          4
+        ],
+        [
+          768,
+          1
+        ]
+      ],
+      "wall_seconds": 0.000244
+    },
+    {
+      "p": 1201,
+      "reduced_rank": 8,
+      "lane_stride": 128,
+      "reduced_factor": [
+        728,
+        1
+      ],
+      "residue_degree": 128,
+      "prime_ideals": 8,
+      "certificate": {
+        "method": "exact_rational_LDL",
+        "nodes": 27,
+        "initial_squared_cap": 7
+      },
+      "status": "certified",
+      "squared_minimum": 7,
+      "original_word": [
+        [
+          0,
+          -1
+        ],
+        [
+          128,
+          -2
+        ],
+        [
+          384,
+          1
+        ],
+        [
+          640,
+          1
+        ]
+      ],
+      "wall_seconds": 0.001718
+    },
+    {
+      "p": 1213,
+      "reduced_rank": 2,
+      "lane_stride": 512,
+      "reduced_factor": [
+        718,
+        1
+      ],
+      "residue_degree": 512,
+      "prime_ideals": 2,
+      "certificate": {
+        "method": "exact_rational_LDL",
+        "nodes": 3,
+        "initial_squared_cap": 1213
+      },
+      "status": "certified",
+      "squared_minimum": 1213,
+      "original_word": [
+        [
+          0,
+          -22
+        ],
+        [
+          512,
+          27
+        ]
+      ],
+      "wall_seconds": 0.0001
+    },
+    {
+      "p": 1217,
+      "reduced_rank": 32,
+      "lane_stride": 32,
+      "reduced_factor": [
+        307,
+        1
+      ],
+      "residue_degree": 32,
+      "prime_ideals": 32,
+      "certificate": {
+        "method": "rotation_pinned_exact_grade",
+        "left_generated": 64,
+        "right_probes": 270,
+        "exhausted_through": 3
+      },
+      "status": "certified",
+      "squared_minimum": 4,
+      "original_word": [
+        [
+          0,
+          1
+        ],
+        [
+          64,
+          -1
+        ],
+        [
+          96,
+          -1
+        ],
+        [
+          352,
+          -1
+        ]
+      ],
+      "wall_seconds": 0.001117
+    },
+    {
+      "p": 1223,
+      "reduced_rank": 8,
+      "lane_stride": 128,
+      "reduced_factor": [
+        1222,
+        224,
+        1
+      ],
+      "residue_degree": 256,
+      "prime_ideals": 4,
+      "certificate": {
+        "method": "exact_rational_LDL",
+        "nodes": 9,
+        "initial_squared_cap": 35
+      },
+      "status": "certified",
+      "squared_minimum": 35,
+      "original_word": [
+        [
+          0,
+          2
+        ],
+        [
+          256,
+          2
+        ],
+        [
+          512,
+          -1
+        ],
+        [
+          640,
+          -5
+        ],
+        [
+          768,
+          1
+        ]
+      ],
+      "wall_seconds": 0.001278
+    },
+    {
+      "p": 1229,
+      "reduced_rank": 2,
+      "lane_stride": 512,
+      "reduced_factor": [
+        597,
+        1
+      ],
+      "residue_degree": 512,
+      "prime_ideals": 2,
+      "certificate": {
+        "method": "exact_rational_LDL",
+        "nodes": 3,
+        "initial_squared_cap": 1229
+      },
+      "status": "certified",
+      "squared_minimum": 1229,
+      "original_word": [
+        [
+          0,
+          35
+        ],
+        [
+          512,
+          -2
+        ]
+      ],
+      "wall_seconds": 9.1e-05
+    },
+    {
+      "p": 1231,
+      "reduced_rank": 16,
+      "lane_stride": 64,
+      "reduced_factor": [
+        1230,
+        892,
+        1
+      ],
+      "residue_degree": 128,
+      "prime_ideals": 8,
+      "certificate": {
+        "method": "exact_rational_LDL",
+        "nodes": 51,
+        "initial_squared_cap": 7
+      },
+      "status": "certified",
+      "squared_minimum": 7,
+      "original_word": [
+        [
+          0,
+          -1
+        ],
+        [
+          128,
+          -1
+        ],
+        [
+          256,
+          1
+        ],
+        [
+          384,
+          -1
+        ],
+        [
+          512,
+          -1
+        ],
+        [
+          704,
+          1
+        ],
+        [
+          832,
+          1
+        ]
+      ],
+      "wall_seconds": 0.00886
+    },
+    {
+      "p": 1237,
+      "reduced_rank": 2,
+      "lane_stride": 512,
+      "reduced_factor": [
+        546,
+        1
+      ],
+      "residue_degree": 512,
+      "prime_ideals": 2,
+      "certificate": {
+        "method": "exact_rational_LDL",
+        "nodes": 3,
+        "initial_squared_cap": 1237
+      },
+      "status": "certified",
+      "squared_minimum": 1237,
+      "original_word": [
+        [
+          0,
+          -34
+        ],
+        [
+          512,
+          9
+        ]
+      ],
+      "wall_seconds": 0.000102
+    },
+    {
+      "p": 1249,
+      "reduced_rank": 16,
+      "lane_stride": 64,
+      "reduced_factor": [
+        577,
+        1
+      ],
+      "residue_degree": 64,
+      "prime_ideals": 16,
+      "certificate": {
+        "method": "exact_rational_LDL",
+        "nodes": 251,
+        "initial_squared_cap": 4
+      },
+      "status": "certified",
+      "squared_minimum": 4,
+      "original_word": [
+        [
+          0,
+          1
+        ],
+        [
+          64,
+          -1
+        ],
+        [
+          192,
+          -1
+        ],
+        [
+          512,
+          1
+        ]
+      ],
+      "wall_seconds": 0.013865
+    },
+    {
+      "p": 1259,
+      "reduced_rank": 4,
+      "lane_stride": 256,
+      "reduced_factor": [
+        1258,
+        856,
+        1
+      ],
+      "residue_degree": 512,
+      "prime_ideals": 2,
+      "certificate": {
+        "method": "exact_rational_LDL",
+        "nodes": 5,
+        "initial_squared_cap": 1259
+      },
+      "status": "certified",
+      "squared_minimum": 1259,
+      "original_word": [
+        [
+          0,
+          -25
+        ],
+        [
+          256,
+          -3
+        ],
+        [
+          512,
+          25
+        ]
+      ],
+      "wall_seconds": 0.000311
+    },
+    {
+      "p": 1277,
+      "reduced_rank": 2,
+      "lane_stride": 512,
+      "reduced_factor": [
+        1164,
+        1
+      ],
+      "residue_degree": 512,
+      "prime_ideals": 2,
+      "certificate": {
+        "method": "exact_rational_LDL",
+        "nodes": 3,
+        "initial_squared_cap": 1277
+      },
+      "status": "certified",
+      "squared_minimum": 1277,
+      "original_word": [
+        [
+          0,
+          34
+        ],
+        [
+          512,
+          11
+        ]
+      ],
+      "wall_seconds": 8.8e-05
+    },
+    {
+      "p": 1279,
+      "reduced_rank": 256,
+      "lane_stride": 4,
+      "reduced_factor": [
+        1278,
+        620,
+        1
+      ],
+      "residue_degree": 8,
+      "prime_ideals": 128,
+      "certificate": {
+        "method": "rotation_pinned_exact_grade",
+        "left_generated": 608,
+        "right_probes": 46025,
+        "exhausted_through": 3
+      },
+      "status": "certified",
+      "squared_minimum": 4,
+      "original_word": [
+        [
+          0,
+          1
+        ],
+        [
+          124,
+          1
+        ],
+        [
+          204,
+          -1
+        ],
+        [
+          328,
+          1
+        ]
+      ],
+      "wall_seconds": 0.125337
+    },
+    {
+      "p": 1283,
+      "reduced_rank": 4,
+      "lane_stride": 256,
+      "reduced_factor": [
+        1282,
+        168,
+        1
+      ],
+      "residue_degree": 512,
+      "prime_ideals": 2,
+      "certificate": {
+        "method": "exact_rational_LDL",
+        "nodes": 5,
+        "initial_squared_cap": 1283
+      },
+      "status": "certified",
+      "squared_minimum": 1283,
+      "original_word": [
+        [
+          0,
+          23
+        ],
+        [
+          256,
+          -15
+        ],
+        [
+          512,
+          -23
+        ]
+      ],
+      "wall_seconds": 0.000636
+    },
+    {
+      "p": 1289,
+      "reduced_rank": 4,
+      "lane_stride": 256,
+      "reduced_factor": [
+        497,
+        1
+      ],
+      "residue_degree": 256,
+      "prime_ideals": 4,
+      "certificate": {
+        "method": "exact_rational_LDL",
+        "nodes": 15,
+        "initial_squared_cap": 41
+      },
+      "status": "certified",
+      "squared_minimum": 41,
+      "original_word": [
+        [
+          0,
+          1
+        ],
+        [
+          256,
+          2
+        ],
+        [
+          512,
+          6
+        ]
+      ],
+      "wall_seconds": 0.000431
+    },
+    {
+      "p": 1291,
+      "reduced_rank": 4,
+      "lane_stride": 256,
+      "reduced_factor": [
+        1290,
+        1203,
+        1
+      ],
+      "residue_degree": 512,
+      "prime_ideals": 2,
+      "certificate": {
+        "method": "exact_rational_LDL",
+        "nodes": 5,
+        "initial_squared_cap": 1291
+      },
+      "status": "certified",
+      "squared_minimum": 1291,
+      "original_word": [
+        [
+          0,
+          -15
+        ],
+        [
+          256,
+          -29
+        ],
+        [
+          512,
+          15
+        ]
+      ],
+      "wall_seconds": 0.000274
+    },
+    {
+      "p": 1297,
+      "reduced_rank": 8,
+      "lane_stride": 128,
+      "reduced_factor": [
+        1140,
+        1
+      ],
+      "residue_degree": 128,
+      "prime_ideals": 8,
+      "certificate": {
+        "method": "exact_rational_LDL",
+        "nodes": 43,
+        "initial_squared_cap": 8
+      },
+      "status": "certified",
+      "squared_minimum": 8,
+      "original_word": [
+        [
+          0,
+          -1
+        ],
+        [
+          128,
+          2
+        ],
+        [
+          256,
+          1
+        ],
+        [
+          384,
+          1
+        ],
+        [
+          512,
+          1
+        ]
+      ],
+      "wall_seconds": 0.001774
+    },
+    {
+      "p": 1301,
+      "reduced_rank": 2,
+      "lane_stride": 512,
+      "reduced_factor": [
+        51,
+        1
+      ],
+      "residue_degree": 512,
+      "prime_ideals": 2,
+      "certificate": {
+        "method": "exact_rational_LDL",
+        "nodes": 3,
+        "initial_squared_cap": 1301
+      },
+      "status": "certified",
+      "squared_minimum": 1301,
+      "original_word": [
+        [
+          0,
+          -25
+        ],
+        [
+          512,
+          -26
+        ]
+      ],
+      "wall_seconds": 8.3e-05
+    },
+    {
+      "p": 1303,
+      "reduced_rank": 8,
+      "lane_stride": 128,
+      "reduced_factor": [
+        1302,
+        182,
+        1
+      ],
+      "residue_degree": 256,
+      "prime_ideals": 4,
+      "certificate": {
+        "method": "exact_rational_LDL",
+        "nodes": 41,
+        "initial_squared_cap": 45
+      },
+      "status": "certified",
+      "squared_minimum": 45,
+      "original_word": [
+        [
+          0,
+          1
+        ],
+        [
+          128,
+          -3
+        ],
+        [
+          256,
+          -5
+        ],
+        [
+          384,
+          3
+        ],
+        [
+          512,
+          1
+        ]
+      ],
+      "wall_seconds": 0.001815
+    },
+    {
+      "p": 1307,
+      "reduced_rank": 4,
+      "lane_stride": 256,
+      "reduced_factor": [
+        1306,
+        386,
+        1
+      ],
+      "residue_degree": 512,
+      "prime_ideals": 2,
+      "certificate": {
+        "method": "exact_rational_LDL",
+        "nodes": 5,
+        "initial_squared_cap": 1307
+      },
+      "status": "certified",
+      "squared_minimum": 1307,
+      "original_word": [
+        [
+          0,
+          -17
+        ],
+        [
+          256,
+          27
+        ],
+        [
+          512,
+          17
+        ]
+      ],
+      "wall_seconds": 0.000258
+    },
+    {
+      "p": 1319,
+      "reduced_rank": 8,
+      "lane_stride": 128,
+      "reduced_factor": [
+        1318,
+        595,
+        1
+      ],
+      "residue_degree": 256,
+      "prime_ideals": 4,
+      "certificate": {
+        "method": "exact_rational_LDL",
+        "nodes": 13,
+        "initial_squared_cap": 37
+      },
+      "status": "certified",
+      "squared_minimum": 37,
+      "original_word": [
+        [
+          0,
+          -1
+        ],
+        [
+          128,
+          -1
+        ],
+        [
+          256,
+          -4
+        ],
+        [
+          384,
+          -1
+        ],
+        [
+          512,
+          4
+        ],
+        [
+          640,
+          -1
+        ],
+        [
+          768,
+          1
+        ]
+      ],
+      "wall_seconds": 0.001306
+    },
+    {
+      "p": 1321,
+      "reduced_rank": 4,
+      "lane_stride": 256,
+      "reduced_factor": [
+        371,
+        1
+      ],
+      "residue_degree": 256,
+      "prime_ideals": 4,
+      "certificate": {
+        "method": "exact_rational_LDL",
+        "nodes": 15,
+        "initial_squared_cap": 39
+      },
+      "status": "certified",
+      "squared_minimum": 39,
+      "original_word": [
+        [
+          0,
+          -2
+        ],
+        [
+          256,
+          5
+        ],
+        [
+          512,
+          3
+        ],
+        [
+          768,
+          1
+        ]
+      ],
+      "wall_seconds": 0.000393
+    },
+    {
+      "p": 1327,
+      "reduced_rank": 16,
+      "lane_stride": 64,
+      "reduced_factor": [
+        1326,
+        588,
+        1
+      ],
+      "residue_degree": 128,
+      "prime_ideals": 8,
+      "certificate": {
+        "method": "exact_rational_LDL",
+        "nodes": 93,
+        "initial_squared_cap": 7
+      },
+      "status": "certified",
+      "squared_minimum": 7,
+      "original_word": [
+        [
+          0,
+          1
+        ],
+        [
+          128,
+          -1
+        ],
+        [
+          256,
+          1
+        ],
+        [
+          512,
+          -1
+        ],
+        [
+          576,
+          -1
+        ],
+        [
+          704,
+          -1
+        ],
+        [
+          768,
+          1
+        ]
+      ],
+      "wall_seconds": 0.011915
+    },
+    {
+      "p": 1361,
+      "reduced_rank": 8,
+      "lane_stride": 128,
+      "reduced_factor": [
+        787,
+        1
+      ],
+      "residue_degree": 128,
+      "prime_ideals": 8,
+      "certificate": {
+        "method": "exact_rational_LDL",
+        "nodes": 45,
+        "initial_squared_cap": 8
+      },
+      "status": "certified",
+      "squared_minimum": 8,
+      "original_word": [
+        [
+          0,
+          2
+        ],
+        [
+          128,
+          1
+        ],
+        [
+          384,
+          1
+        ],
+        [
+          512,
+          -1
+        ],
+        [
+          640,
+          1
+        ]
+      ],
+      "wall_seconds": 0.001843
+    },
+    {
+      "p": 1367,
+      "reduced_rank": 8,
+      "lane_stride": 128,
+      "reduced_factor": [
+        1366,
+        98,
+        1
+      ],
+      "residue_degree": 256,
+      "prime_ideals": 4,
+      "certificate": {
+        "method": "exact_rational_LDL",
+        "nodes": 9,
+        "initial_squared_cap": 37
+      },
+      "status": "certified",
+      "squared_minimum": 37,
+      "original_word": [
+        [
+          0,
+          3
+        ],
+        [
+          128,
+          -1
+        ],
+        [
+          256,
+          -2
+        ],
+        [
+          384,
+          -3
+        ],
+        [
+          512,
+          2
+        ],
+        [
+          640,
+          -1
+        ],
+        [
+          768,
+          -3
+        ]
+      ],
+      "wall_seconds": 0.0015
+    },
+    {
+      "p": 1373,
+      "reduced_rank": 2,
+      "lane_stride": 512,
+      "reduced_factor": [
+        705,
+        1
+      ],
+      "residue_degree": 512,
+      "prime_ideals": 2,
+      "certificate": {
+        "method": "exact_rational_LDL",
+        "nodes": 3,
+        "initial_squared_cap": 1373
+      },
+      "status": "certified",
+      "squared_minimum": 1373,
+      "original_word": [
+        [
+          0,
+          37
+        ],
+        [
+          512,
+          2
+        ]
+      ],
+      "wall_seconds": 0.000109
+    },
+    {
+      "p": 1381,
+      "reduced_rank": 2,
+      "lane_stride": 512,
+      "reduced_factor": [
+        1015,
+        1
+      ],
+      "residue_degree": 512,
+      "prime_ideals": 2,
+      "certificate": {
+        "method": "exact_rational_LDL",
+        "nodes": 3,
+        "initial_squared_cap": 1381
+      },
+      "status": "certified",
+      "squared_minimum": 1381,
+      "original_word": [
+        [
+          0,
+          -34
+        ],
+        [
+          512,
+          -15
+        ]
+      ],
+      "wall_seconds": 8e-05
+    },
+    {
+      "p": 1399,
+      "reduced_rank": 8,
+      "lane_stride": 128,
+      "reduced_factor": [
+        1398,
+        891,
+        1
+      ],
+      "residue_degree": 256,
+      "prime_ideals": 4,
+      "certificate": {
+        "method": "exact_rational_LDL",
+        "nodes": 45,
+        "initial_squared_cap": 43
+      },
+      "status": "certified",
+      "squared_minimum": 43,
+      "original_word": [
+        [
+          0,
+          -2
+        ],
+        [
+          128,
+          4
+        ],
+        [
+          256,
+          -1
+        ],
+        [
+          384,
+          1
+        ],
+        [
+          512,
+          1
+        ],
+        [
+          640,
+          4
+        ],
+        [
+          768,
+          2
+        ]
+      ],
+      "wall_seconds": 0.002459
+    },
+    {
+      "p": 1409,
+      "reduced_rank": 64,
+      "lane_stride": 16,
+      "reduced_factor": [
+        387,
+        1
+      ],
+      "residue_degree": 16,
+      "prime_ideals": 64,
+      "certificate": {
+        "method": "rotation_pinned_exact_grade",
+        "left_generated": 128,
+        "right_probes": 523,
+        "exhausted_through": 3
+      },
+      "status": "certified",
+      "squared_minimum": 4,
+      "original_word": [
+        [
+          0,
+          1
+        ],
+        [
+          32,
+          1
+        ],
+        [
+          48,
+          1
+        ],
+        [
+          176,
+          1
+        ]
+      ],
+      "wall_seconds": 0.001814
+    },
+    {
+      "p": 1423,
+      "reduced_rank": 16,
+      "lane_stride": 64,
+      "reduced_factor": [
+        1422,
+        84,
+        1
+      ],
+      "residue_degree": 128,
+      "prime_ideals": 8,
+      "certificate": {
+        "method": "exact_rational_LDL",
+        "nodes": 29,
+        "initial_squared_cap": 7
+      },
+      "status": "certified",
+      "squared_minimum": 7,
+      "original_word": [
+        [
+          0,
+          -1
+        ],
+        [
+          128,
+          -1
+        ],
+        [
+          256,
+          1
+        ],
+        [
+          320,
+          1
+        ],
+        [
+          384,
+          -1
+        ],
+        [
+          512,
+          1
+        ],
+        [
+          640,
+          1
+        ]
+      ],
+      "wall_seconds": 0.008646
+    },
+    {
+      "p": 1427,
+      "reduced_rank": 4,
+      "lane_stride": 256,
+      "reduced_factor": [
+        1426,
+        217,
+        1
+      ],
+      "residue_degree": 512,
+      "prime_ideals": 2,
+      "certificate": {
+        "method": "exact_rational_LDL",
+        "nodes": 5,
+        "initial_squared_cap": 1427
+      },
+      "status": "certified",
+      "squared_minimum": 1427,
+      "original_word": [
+        [
+          0,
+          13
+        ],
+        [
+          256,
+          33
+        ],
+        [
+          512,
+          -13
+        ]
+      ],
+      "wall_seconds": 0.000313
+    },
+    {
+      "p": 1429,
+      "reduced_rank": 2,
+      "lane_stride": 512,
+      "reduced_factor": [
+        620,
+        1
+      ],
+      "residue_degree": 512,
+      "prime_ideals": 2,
+      "certificate": {
+        "method": "exact_rational_LDL",
+        "nodes": 3,
+        "initial_squared_cap": 1429
+      },
+      "status": "certified",
+      "squared_minimum": 1429,
+      "original_word": [
+        [
+          0,
+          -23
+        ],
+        [
+          512,
+          -30
+        ]
+      ],
+      "wall_seconds": 8.6e-05
+    },
+    {
+      "p": 1433,
+      "reduced_rank": 4,
+      "lane_stride": 256,
+      "reduced_factor": [
+        342,
+        1
+      ],
+      "residue_degree": 256,
+      "prime_ideals": 4,
+      "certificate": {
+        "method": "exact_rational_LDL",
+        "nodes": 21,
+        "initial_squared_cap": 49
+      },
+      "status": "certified",
+      "squared_minimum": 49,
+      "original_word": [
+        [
+          0,
+          5
+        ],
+        [
+          256,
+          4
+        ],
+        [
+          512,
+          2
+        ],
+        [
+          768,
+          2
+        ]
+      ],
+      "wall_seconds": 0.000486
+    },
+    {
+      "p": 1439,
+      "reduced_rank": 32,
+      "lane_stride": 32,
+      "reduced_factor": [
+        1438,
+        1241,
+        1
+      ],
+      "residue_degree": 64,
+      "prime_ideals": 16,
+      "certificate": {
+        "method": "rotation_pinned_exact_grade",
+        "left_generated": 2022,
+        "right_probes": 24481,
+        "exhausted_through": 5
+      },
+      "status": "certified",
+      "squared_minimum": 6,
+      "original_word": [
+        [
+          0,
+          1
+        ],
+        [
+          96,
+          -1
+        ],
+        [
+          320,
+          1
+        ],
+        [
+          384,
+          1
+        ],
+        [
+          608,
+          1
+        ],
+        [
+          704,
+          1
+        ]
+      ],
+      "wall_seconds": 0.072119
+    },
+    {
+      "p": 1447,
+      "reduced_rank": 8,
+      "lane_stride": 128,
+      "reduced_factor": [
+        1446,
+        197,
+        1
+      ],
+      "residue_degree": 256,
+      "prime_ideals": 4,
+      "certificate": {
+        "method": "exact_rational_LDL",
+        "nodes": 37,
+        "initial_squared_cap": 45
+      },
+      "status": "certified",
+      "squared_minimum": 45,
+      "original_word": [
+        [
+          0,
+          4
+        ],
+        [
+          128,
+          1
+        ],
+        [
+          256,
+          1
+        ],
+        [
+          384,
+          -3
+        ],
+        [
+          512,
+          -1
+        ],
+        [
+          640,
+          1
+        ],
+        [
+          768,
+          -4
+        ]
+      ],
+      "wall_seconds": 0.001815
+    },
+    {
+      "p": 1451,
+      "reduced_rank": 4,
+      "lane_stride": 256,
+      "reduced_factor": [
+        1450,
+        536,
+        1
+      ],
+      "residue_degree": 512,
+      "prime_ideals": 2,
+      "certificate": {
+        "method": "exact_rational_LDL",
+        "nodes": 5,
+        "initial_squared_cap": 1451
+      },
+      "status": "certified",
+      "squared_minimum": 1451,
+      "original_word": [
+        [
+          0,
+          19
+        ],
+        [
+          256,
+          -27
+        ],
+        [
+          512,
+          -19
+        ]
+      ],
+      "wall_seconds": 0.000279
+    },
+    {
+      "p": 1453,
+      "reduced_rank": 2,
+      "lane_stride": 512,
+      "reduced_factor": [
+        956,
+        1
+      ],
+      "residue_degree": 512,
+      "prime_ideals": 2,
+      "certificate": {
+        "method": "exact_rational_LDL",
+        "nodes": 3,
+        "initial_squared_cap": 1453
+      },
+      "status": "certified",
+      "squared_minimum": 1453,
+      "original_word": [
+        [
+          0,
+          -38
+        ],
+        [
+          512,
+          3
+        ]
+      ],
+      "wall_seconds": 8.5e-05
+    },
+    {
+      "p": 1459,
+      "reduced_rank": 4,
+      "lane_stride": 256,
+      "reduced_factor": [
+        1458,
+        1405,
+        1
+      ],
+      "residue_degree": 512,
+      "prime_ideals": 2,
+      "certificate": {
+        "method": "exact_rational_LDL",
+        "nodes": 5,
+        "initial_squared_cap": 1459
+      },
+      "status": "certified",
+      "squared_minimum": 1459,
+      "original_word": [
+        [
+          0,
+          -27
+        ],
+        [
+          256,
+          1
+        ],
+        [
+          512,
+          27
+        ]
+      ],
+      "wall_seconds": 0.000249
+    },
+    {
+      "p": 1471,
+      "reduced_rank": 64,
+      "lane_stride": 16,
+      "reduced_factor": [
+        1470,
+        396,
+        1
+      ],
+      "residue_degree": 32,
+      "prime_ideals": 32,
+      "certificate": {
+        "method": "rotation_pinned_exact_grade",
+        "left_generated": 1258,
+        "right_probes": 12219,
+        "exhausted_through": 4
+      },
+      "status": "certified",
+      "squared_minimum": 5,
+      "original_word": [
+        [
+          0,
+          1
+        ],
+        [
+          48,
+          -1
+        ],
+        [
+          336,
+          -1
+        ],
+        [
+          384,
+          -1
+        ],
+        [
+          704,
+          1
+        ]
+      ],
+      "wall_seconds": 0.034166
+    },
+    {
+      "p": 1481,
+      "reduced_rank": 4,
+      "lane_stride": 256,
+      "reduced_factor": [
+        655,
+        1
+      ],
+      "residue_degree": 256,
+      "prime_ideals": 4,
+      "certificate": {
+        "method": "exact_rational_LDL",
+        "nodes": 15,
+        "initial_squared_cap": 41
+      },
+      "status": "certified",
+      "squared_minimum": 41,
+      "original_word": [
+        [
+          0,
+          -1
+        ],
+        [
+          256,
+          -2
+        ],
+        [
+          512,
+          6
+        ]
+      ],
+      "wall_seconds": 0.000467
+    },
+    {
+      "p": 1483,
+      "reduced_rank": 4,
+      "lane_stride": 256,
+      "reduced_factor": [
+        1482,
+        604,
+        1
+      ],
+      "residue_degree": 512,
+      "prime_ideals": 2,
+      "certificate": {
+        "method": "exact_rational_LDL",
+        "nodes": 5,
+        "initial_squared_cap": 1483
+      },
+      "status": "certified",
+      "squared_minimum": 1483,
+      "original_word": [
+        [
+          0,
+          27
+        ],
+        [
+          256,
+          5
+        ],
+        [
+          512,
+          -27
+        ]
+      ],
+      "wall_seconds": 0.000329
+    },
+    {
+      "p": 1487,
+      "reduced_rank": 16,
+      "lane_stride": 64,
+      "reduced_factor": [
+        1486,
+        209,
+        1
+      ],
+      "residue_degree": 128,
+      "prime_ideals": 8,
+      "certificate": {
+        "method": "exact_rational_LDL",
+        "nodes": 77,
+        "initial_squared_cap": 8
+      },
+      "status": "certified",
+      "squared_minimum": 8,
+      "original_word": [
+        [
+          0,
+          1
+        ],
+        [
+          128,
+          -1
+        ],
+        [
+          192,
+          -1
+        ],
+        [
+          256,
+          -1
+        ],
+        [
+          384,
+          -1
+        ],
+        [
+          448,
+          1
+        ],
+        [
+          512,
+          -1
+        ],
+        [
+          640,
+          1
+        ]
+      ],
+      "wall_seconds": 0.010267
+    },
+    {
+      "p": 1489,
+      "reduced_rank": 8,
+      "lane_stride": 128,
+      "reduced_factor": [
+        1346,
+        1
+      ],
+      "residue_degree": 128,
+      "prime_ideals": 8,
+      "certificate": {
+        "method": "exact_rational_LDL",
+        "nodes": 33,
+        "initial_squared_cap": 8
+      },
+      "status": "certified",
+      "squared_minimum": 8,
+      "original_word": [
+        [
+          0,
+          -2
+        ],
+        [
+          256,
+          1
+        ],
+        [
+          384,
+          -1
+        ],
+        [
+          512,
+          -1
+        ],
+        [
+          768,
+          1
+        ]
+      ],
+      "wall_seconds": 0.003512
+    },
+    {
+      "p": 1493,
+      "reduced_rank": 2,
+      "lane_stride": 512,
+      "reduced_factor": [
+        1061,
+        1
+      ],
+      "residue_degree": 512,
+      "prime_ideals": 2,
+      "certificate": {
+        "method": "exact_rational_LDL",
+        "nodes": 3,
+        "initial_squared_cap": 1493
+      },
+      "status": "certified",
+      "squared_minimum": 1493,
+      "original_word": [
+        [
+          0,
+          -38
+        ],
+        [
+          512,
+          7
+        ]
+      ],
+      "wall_seconds": 0.000116
+    },
+    {
+      "p": 1499,
+      "reduced_rank": 4,
+      "lane_stride": 256,
+      "reduced_factor": [
+        1498,
+        783,
+        1
+      ],
+      "residue_degree": 512,
+      "prime_ideals": 2,
+      "certificate": {
+        "method": "exact_rational_LDL",
+        "nodes": 5,
+        "initial_squared_cap": 1499
+      },
+      "status": "certified",
+      "squared_minimum": 1499,
+      "original_word": [
+        [
+          0,
+          -23
+        ],
+        [
+          256,
+          21
+        ],
+        [
+          512,
+          23
+        ]
+      ],
+      "wall_seconds": 0.000271
+    },
+    {
+      "p": 1511,
+      "reduced_rank": 8,
+      "lane_stride": 128,
+      "reduced_factor": [
+        1510,
+        944,
+        1
+      ],
+      "residue_degree": 256,
+      "prime_ideals": 4,
+      "certificate": {
+        "method": "exact_rational_LDL",
+        "nodes": 49,
+        "initial_squared_cap": 43
+      },
+      "status": "certified",
+      "squared_minimum": 43,
+      "original_word": [
+        [
+          0,
+          -1
+        ],
+        [
+          128,
+          -2
+        ],
+        [
+          256,
+          2
+        ],
+        [
+          384,
+          -5
+        ],
+        [
+          512,
+          -2
+        ],
+        [
+          640,
+          -2
+        ],
+        [
+          768,
+          1
+        ]
+      ],
+      "wall_seconds": 0.002146
+    },
+    {
+      "p": 1523,
+      "reduced_rank": 4,
+      "lane_stride": 256,
+      "reduced_factor": [
+        1522,
+        39,
+        1
+      ],
+      "residue_degree": 512,
+      "prime_ideals": 2,
+      "certificate": {
+        "method": "exact_rational_LDL",
+        "nodes": 5,
+        "initial_squared_cap": 1523
+      },
+      "status": "certified",
+      "squared_minimum": 1523,
+      "original_word": [
+        [
+          0,
+          -1
+        ],
+        [
+          256,
+          39
+        ],
+        [
+          512,
+          1
+        ]
+      ],
+      "wall_seconds": 0.000265
+    },
+    {
+      "p": 1531,
+      "reduced_rank": 4,
+      "lane_stride": 256,
+      "reduced_factor": [
+        1530,
+        166,
+        1
+      ],
+      "residue_degree": 512,
+      "prime_ideals": 2,
+      "certificate": {
+        "method": "exact_rational_LDL",
+        "nodes": 5,
+        "initial_squared_cap": 1531
+      },
+      "status": "certified",
+      "squared_minimum": 1531,
+      "original_word": [
+        [
+          0,
+          9
+        ],
+        [
+          256,
+          37
+        ],
+        [
+          512,
+          -9
+        ]
+      ],
+      "wall_seconds": 0.000253
+    },
+    {
+      "p": 1543,
+      "reduced_rank": 8,
+      "lane_stride": 128,
+      "reduced_factor": [
+        1542,
+        1053,
+        1
+      ],
+      "residue_degree": 256,
+      "prime_ideals": 4,
+      "certificate": {
+        "method": "exact_rational_LDL",
+        "nodes": 41,
+        "initial_squared_cap": 51
+      },
+      "status": "certified",
+      "squared_minimum": 51,
+      "original_word": [
+        [
+          0,
+          2
+        ],
+        [
+          128,
+          4
+        ],
+        [
+          256,
+          -1
+        ],
+        [
+          384,
+          3
+        ],
+        [
+          512,
+          1
+        ],
+        [
+          640,
+          4
+        ],
+        [
+          768,
+          -2
+        ]
+      ],
+      "wall_seconds": 0.002626
+    },
+    {
+      "p": 1549,
+      "reduced_rank": 2,
+      "lane_stride": 512,
+      "reduced_factor": [
+        1461,
+        1
+      ],
+      "residue_degree": 512,
+      "prime_ideals": 2,
+      "certificate": {
+        "method": "exact_rational_LDL",
+        "nodes": 3,
+        "initial_squared_cap": 1549
+      },
+      "status": "certified",
+      "squared_minimum": 1549,
+      "original_word": [
+        [
+          0,
+          -35
+        ],
+        [
+          512,
+          18
+        ]
+      ],
+      "wall_seconds": 0.000103
+    },
+    {
+      "p": 1553,
+      "reduced_rank": 8,
+      "lane_stride": 128,
+      "reduced_factor": [
+        1302,
+        1
+      ],
+      "residue_degree": 128,
+      "prime_ideals": 8,
+      "certificate": {
+        "method": "exact_rational_LDL",
+        "nodes": 71,
+        "initial_squared_cap": 9
+      },
+      "status": "certified",
+      "squared_minimum": 9,
+      "original_word": [
+        [
+          0,
+          1
+        ],
+        [
+          256,
+          1
+        ],
+        [
+          384,
+          1
+        ],
+        [
+          512,
+          2
+        ],
+        [
+          640,
+          -1
+        ],
+        [
+          768,
+          1
+        ]
+      ],
+      "wall_seconds": 0.002583
+    },
+    {
+      "p": 1559,
+      "reduced_rank": 8,
+      "lane_stride": 128,
+      "reduced_factor": [
+        1558,
+        1390,
+        1
+      ],
+      "residue_degree": 256,
+      "prime_ideals": 4,
+      "certificate": {
+        "method": "exact_rational_LDL",
+        "nodes": 41,
+        "initial_squared_cap": 53
+      },
+      "status": "certified",
+      "squared_minimum": 53,
+      "original_word": [
+        [
+          0,
+          3
+        ],
+        [
+          128,
+          -3
+        ],
+        [
+          256,
+          -2
+        ],
+        [
+          384,
+          3
+        ],
+        [
+          512,
+          2
+        ],
+        [
+          640,
+          -3
+        ],
+        [
+          768,
+          -3
+        ]
+      ],
+      "wall_seconds": 0.001872
+    },
+    {
+      "p": 1567,
+      "reduced_rank": 32,
+      "lane_stride": 32,
+      "reduced_factor": [
+        1566,
+        324,
+        1
+      ],
+      "residue_degree": 64,
+      "prime_ideals": 16,
+      "certificate": {
+        "method": "rotation_pinned_exact_grade",
+        "left_generated": 3820,
+        "right_probes": 47253,
+        "exhausted_through": 6
+      },
+      "status": "certified",
+      "squared_minimum": 7,
+      "original_word": [
+        [
+          0,
+          1
+        ],
+        [
+          64,
+          1
+        ],
+        [
+          224,
+          -1
+        ],
+        [
+          256,
+          -1
+        ],
+        [
+          288,
+          1
+        ],
+        [
+          448,
+          1
+        ],
+        [
+          512,
+          1
+        ]
+      ],
+      "wall_seconds": 0.133539
+    },
+    {
+      "p": 1571,
+      "reduced_rank": 4,
+      "lane_stride": 256,
+      "reduced_factor": [
+        1570,
+        1249,
+        1
+      ],
+      "residue_degree": 512,
+      "prime_ideals": 2,
+      "certificate": {
+        "method": "exact_rational_LDL",
+        "nodes": 5,
+        "initial_squared_cap": 1571
+      },
+      "status": "certified",
+      "squared_minimum": 1571,
+      "original_word": [
+        [
+          0,
+          -5
+        ],
+        [
+          256,
+          -39
+        ],
+        [
+          512,
+          5
+        ]
+      ],
+      "wall_seconds": 0.00033
+    },
+    {
+      "p": 1579,
+      "reduced_rank": 4,
+      "lane_stride": 256,
+      "reduced_factor": [
+        1578,
+        1287,
+        1
+      ],
+      "residue_degree": 512,
+      "prime_ideals": 2,
+      "certificate": {
+        "method": "exact_rational_LDL",
+        "nodes": 5,
+        "initial_squared_cap": 1579
+      },
+      "status": "certified",
+      "squared_minimum": 1579,
+      "original_word": [
+        [
+          0,
+          -27
+        ],
+        [
+          256,
+          11
+        ],
+        [
+          512,
+          27
+        ]
+      ],
+      "wall_seconds": 0.000263
+    },
+    {
+      "p": 1583,
+      "reduced_rank": 16,
+      "lane_stride": 64,
+      "reduced_factor": [
+        1582,
+        366,
+        1
+      ],
+      "residue_degree": 128,
+      "prime_ideals": 8,
+      "certificate": {
+        "method": "exact_rational_LDL",
+        "nodes": 29,
+        "initial_squared_cap": 7
+      },
+      "status": "certified",
+      "squared_minimum": 7,
+      "original_word": [
+        [
+          0,
+          1
+        ],
+        [
+          128,
+          1
+        ],
+        [
+          192,
+          1
+        ],
+        [
+          256,
+          -1
+        ],
+        [
+          320,
+          -1
+        ],
+        [
+          384,
+          1
+        ],
+        [
+          512,
+          1
+        ]
+      ],
+      "wall_seconds": 0.008814
+    },
+    {
+      "p": 1597,
+      "reduced_rank": 2,
+      "lane_stride": 512,
+      "reduced_factor": [
+        987,
+        1
+      ],
+      "residue_degree": 512,
+      "prime_ideals": 2,
+      "certificate": {
+        "method": "exact_rational_LDL",
+        "nodes": 3,
+        "initial_squared_cap": 1597
+      },
+      "status": "certified",
+      "squared_minimum": 1597,
+      "original_word": [
+        [
+          0,
+          34
+        ],
+        [
+          512,
+          -21
+        ]
+      ],
+      "wall_seconds": 0.000126
+    },
+    {
+      "p": 1601,
+      "reduced_rank": 32,
+      "lane_stride": 32,
+      "reduced_factor": [
+        773,
+        1
+      ],
+      "residue_degree": 32,
+      "prime_ideals": 32,
+      "certificate": {
+        "method": "rotation_pinned_exact_grade",
+        "left_generated": 64,
+        "right_probes": 302,
+        "exhausted_through": 3
+      },
+      "status": "certified",
+      "squared_minimum": 4,
+      "original_word": [
+        [
+          0,
+          1
+        ],
+        [
+          32,
+          1
+        ],
+        [
+          96,
+          -1
+        ],
+        [
+          608,
+          -1
+        ]
+      ],
+      "wall_seconds": 0.000935
+    },
+    {
+      "p": 1607,
+      "reduced_rank": 8,
+      "lane_stride": 128,
+      "reduced_factor": [
+        1606,
+        196,
+        1
+      ],
+      "residue_degree": 256,
+      "prime_ideals": 4,
+      "certificate": {
+        "method": "exact_rational_LDL",
+        "nodes": 49,
+        "initial_squared_cap": 43
+      },
+      "status": "certified",
+      "squared_minimum": 43,
+      "original_word": [
+        [
+          0,
+          -4
+        ],
+        [
+          128,
+          -2
+        ],
+        [
+          256,
+          1
+        ],
+        [
+          384,
+          -1
+        ],
+        [
+          512,
+          -1
+        ],
+        [
+          640,
+          -2
+        ],
+        [
+          768,
+          4
+        ]
+      ],
+      "wall_seconds": 0.001944
+    },
+    {
+      "p": 1609,
+      "reduced_rank": 4,
+      "lane_stride": 256,
+      "reduced_factor": [
+        630,
+        1
+      ],
+      "residue_degree": 256,
+      "prime_ideals": 4,
+      "certificate": {
+        "method": "exact_rational_LDL",
+        "nodes": 7,
+        "initial_squared_cap": 41
+      },
+      "status": "certified",
+      "squared_minimum": 41,
+      "original_word": [
+        [
+          0,
+          1
+        ],
+        [
+          256,
+          -6
+        ],
+        [
+          512,
+          -2
+        ]
+      ],
+      "wall_seconds": 0.000273
+    },
+    {
+      "p": 1613,
+      "reduced_rank": 2,
+      "lane_stride": 512,
+      "reduced_factor": [
+        127,
+        1
+      ],
+      "residue_degree": 512,
+      "prime_ideals": 2,
+      "certificate": {
+        "method": "exact_rational_LDL",
+        "nodes": 3,
+        "initial_squared_cap": 1613
+      },
+      "status": "certified",
+      "squared_minimum": 1613,
+      "original_word": [
+        [
+          0,
+          -38
+        ],
+        [
+          512,
+          -13
+        ]
+      ],
+      "wall_seconds": 8.1e-05
+    },
+    {
+      "p": 1619,
+      "reduced_rank": 4,
+      "lane_stride": 256,
+      "reduced_factor": [
+        1618,
+        457,
+        1
+      ],
+      "residue_degree": 512,
+      "prime_ideals": 2,
+      "certificate": {
+        "method": "exact_rational_LDL",
+        "nodes": 5,
+        "initial_squared_cap": 1619
+      },
+      "status": "certified",
+      "squared_minimum": 1619,
+      "original_word": [
+        [
+          0,
+          7
+        ],
+        [
+          256,
+          39
+        ],
+        [
+          512,
+          -7
+        ]
+      ],
+      "wall_seconds": 0.000267
+    },
+    {
+      "p": 1621,
+      "reduced_rank": 2,
+      "lane_stride": 512,
+      "reduced_factor": [
+        1455,
+        1
+      ],
+      "residue_degree": 512,
+      "prime_ideals": 2,
+      "certificate": {
+        "method": "exact_rational_LDL",
+        "nodes": 3,
+        "initial_squared_cap": 1621
+      },
+      "status": "certified",
+      "squared_minimum": 1621,
+      "original_word": [
+        [
+          0,
+          -39
+        ],
+        [
+          512,
+          10
+        ]
+      ],
+      "wall_seconds": 7.8e-05
+    },
+    {
+      "p": 1627,
+      "reduced_rank": 4,
+      "lane_stride": 256,
+      "reduced_factor": [
+        1626,
+        121,
+        1
+      ],
+      "residue_degree": 512,
+      "prime_ideals": 2,
+      "certificate": {
+        "method": "exact_rational_LDL",
+        "nodes": 5,
+        "initial_squared_cap": 1627
+      },
+      "status": "certified",
+      "squared_minimum": 1627,
+      "original_word": [
+        [
+          0,
+          -27
+        ],
+        [
+          256,
+          13
+        ],
+        [
+          512,
+          27
+        ]
+      ],
+      "wall_seconds": 0.000246
+    },
+    {
+      "p": 1637,
+      "reduced_rank": 2,
+      "lane_stride": 512,
+      "reduced_factor": [
+        1321,
+        1
+      ],
+      "residue_degree": 512,
+      "prime_ideals": 2,
+      "certificate": {
+        "method": "exact_rational_LDL",
+        "nodes": 3,
+        "initial_squared_cap": 1637
+      },
+      "status": "certified",
+      "squared_minimum": 1637,
+      "original_word": [
+        [
+          0,
+          26
+        ],
+        [
+          512,
+          31
+        ]
+      ],
+      "wall_seconds": 7.1e-05
+    },
+    {
+      "p": 1657,
+      "reduced_rank": 4,
+      "lane_stride": 256,
+      "reduced_factor": [
+        1418,
+        1
+      ],
+      "residue_degree": 256,
+      "prime_ideals": 4,
+      "certificate": {
+        "method": "exact_rational_LDL",
+        "nodes": 21,
+        "initial_squared_cap": 53
+      },
+      "status": "certified",
+      "squared_minimum": 53,
+      "original_word": [
+        [
+          0,
+          -6
+        ],
+        [
+          256,
+          -2
+        ],
+        [
+          512,
+          3
+        ],
+        [
+          768,
+          2
+        ]
+      ],
+      "wall_seconds": 0.000483
+    },
+    {
+      "p": 1663,
+      "reduced_rank": 128,
+      "lane_stride": 8,
+      "reduced_factor": [
+        1662,
+        1431,
+        1
+      ],
+      "residue_degree": 16,
+      "prime_ideals": 64,
+      "certificate": {
+        "method": "rotation_pinned_exact_grade",
+        "left_generated": 1342,
+        "right_probes": 41078,
+        "exhausted_through": 4
+      },
+      "status": "certified",
+      "squared_minimum": 5,
+      "original_word": [
+        [
+          0,
+          1
+        ],
+        [
+          160,
+          -1
+        ],
+        [
+          168,
+          1
+        ],
+        [
+          176,
+          1
+        ],
+        [
+          336,
+          -1
+        ]
+      ],
+      "wall_seconds": 0.11005
+    },
+    {
+      "p": 1667,
+      "reduced_rank": 4,
+      "lane_stride": 256,
+      "reduced_factor": [
+        1666,
+        100,
+        1
+      ],
+      "residue_degree": 512,
+      "prime_ideals": 2,
+      "certificate": {
+        "method": "exact_rational_LDL",
+        "nodes": 5,
+        "initial_squared_cap": 1667
+      },
+      "status": "certified",
+      "squared_minimum": 1667,
+      "original_word": [
+        [
+          0,
+          17
+        ],
+        [
+          256,
+          -33
+        ],
+        [
+          512,
+          -17
+        ]
+      ],
+      "wall_seconds": 0.000389
+    },
+    {
+      "p": 1669,
+      "reduced_rank": 2,
+      "lane_stride": 512,
+      "reduced_factor": [
+        220,
+        1
+      ],
+      "residue_degree": 512,
+      "prime_ideals": 2,
+      "certificate": {
+        "method": "exact_rational_LDL",
+        "nodes": 3,
+        "initial_squared_cap": 1669
+      },
+      "status": "certified",
+      "squared_minimum": 1669,
+      "original_word": [
+        [
+          0,
+          38
+        ],
+        [
+          512,
+          -15
+        ]
+      ],
+      "wall_seconds": 9.1e-05
+    },
+    {
+      "p": 1693,
+      "reduced_rank": 2,
+      "lane_stride": 512,
+      "reduced_factor": [
+        1601,
+        1
+      ],
+      "residue_degree": 512,
+      "prime_ideals": 2,
+      "certificate": {
+        "method": "exact_rational_LDL",
+        "nodes": 3,
+        "initial_squared_cap": 1693
+      },
+      "status": "certified",
+      "squared_minimum": 1693,
+      "original_word": [
+        [
+          0,
+          37
+        ],
+        [
+          512,
+          18
+        ]
+      ],
+      "wall_seconds": 0.000117
+    },
+    {
+      "p": 1697,
+      "reduced_rank": 16,
+      "lane_stride": 64,
+      "reduced_factor": [
+        1628,
+        1
+      ],
+      "residue_degree": 64,
+      "prime_ideals": 16,
+      "certificate": {
+        "method": "exact_rational_LDL",
+        "nodes": 659,
+        "initial_squared_cap": 5
+      },
+      "status": "certified",
+      "squared_minimum": 5,
+      "original_word": [
+        [
+          0,
+          1
+        ],
+        [
+          64,
+          1
+        ],
+        [
+          256,
+          -1
+        ],
+        [
+          320,
+          -1
+        ],
+        [
+          448,
+          1
+        ]
+      ],
+      "wall_seconds": 0.024756
+    },
+    {
+      "p": 1699,
+      "reduced_rank": 4,
+      "lane_stride": 256,
+      "reduced_factor": [
+        1698,
+        1119,
+        1
+      ],
+      "residue_degree": 512,
+      "prime_ideals": 2,
+      "certificate": {
+        "method": "exact_rational_LDL",
+        "nodes": 5,
+        "initial_squared_cap": 1699
+      },
+      "status": "certified",
+      "squared_minimum": 1699,
+      "original_word": [
+        [
+          0,
+          -3
+        ],
+        [
+          256,
+          -41
+        ],
+        [
+          512,
+          3
+        ]
+      ],
+      "wall_seconds": 0.000316
+    },
+    {
+      "p": 1709,
+      "reduced_rank": 2,
+      "lane_stride": 512,
+      "reduced_factor": [
+        390,
+        1
+      ],
+      "residue_degree": 512,
+      "prime_ideals": 2,
+      "certificate": {
+        "method": "exact_rational_LDL",
+        "nodes": 3,
+        "initial_squared_cap": 1709
+      },
+      "status": "certified",
+      "squared_minimum": 1709,
+      "original_word": [
+        [
+          0,
+          -22
+        ],
+        [
+          512,
+          35
+        ]
+      ],
+      "wall_seconds": 9e-05
+    },
+    {
+      "p": 1721,
+      "reduced_rank": 4,
+      "lane_stride": 256,
+      "reduced_factor": [
+        1489,
+        1
+      ],
+      "residue_degree": 256,
+      "prime_ideals": 4,
+      "certificate": {
+        "method": "exact_rational_LDL",
+        "nodes": 15,
+        "initial_squared_cap": 43
+      },
+      "status": "certified",
+      "squared_minimum": 43,
+      "original_word": [
+        [
+          0,
+          -4
+        ],
+        [
+          256,
+          -1
+        ],
+        [
+          512,
+          5
+        ],
+        [
+          768,
+          1
+        ]
+      ],
+      "wall_seconds": 0.000396
+    },
+    {
+      "p": 1723,
+      "reduced_rank": 4,
+      "lane_stride": 256,
+      "reduced_factor": [
+        1722,
+        655,
+        1
+      ],
+      "residue_degree": 512,
+      "prime_ideals": 2,
+      "certificate": {
+        "method": "exact_rational_LDL",
+        "nodes": 5,
+        "initial_squared_cap": 1723
+      },
+      "status": "certified",
+      "squared_minimum": 1723,
+      "original_word": [
+        [
+          0,
+          -21
+        ],
+        [
+          256,
+          -29
+        ],
+        [
+          512,
+          21
+        ]
+      ],
+      "wall_seconds": 0.000263
+    },
+    {
+      "p": 1733,
+      "reduced_rank": 2,
+      "lane_stride": 512,
+      "reduced_factor": [
+        410,
+        1
+      ],
+      "residue_degree": 512,
+      "prime_ideals": 2,
+      "certificate": {
+        "method": "exact_rational_LDL",
+        "nodes": 3,
+        "initial_squared_cap": 1733
+      },
+      "status": "certified",
+      "squared_minimum": 1733,
+      "original_word": [
+        [
+          0,
+          38
+        ],
+        [
+          512,
+          17
+        ]
+      ],
+      "wall_seconds": 7.5e-05
+    },
+    {
+      "p": 1741,
+      "reduced_rank": 2,
+      "lane_stride": 512,
+      "reduced_factor": [
+        1682,
+        1
+      ],
+      "residue_degree": 512,
+      "prime_ideals": 2,
+      "certificate": {
+        "method": "exact_rational_LDL",
+        "nodes": 3,
+        "initial_squared_cap": 1741
+      },
+      "status": "certified",
+      "squared_minimum": 1741,
+      "original_word": [
+        [
+          0,
+          -29
+        ],
+        [
+          512,
+          30
+        ]
+      ],
+      "wall_seconds": 7.2e-05
+    },
+    {
+      "p": 1747,
+      "reduced_rank": 4,
+      "lane_stride": 256,
+      "reduced_factor": [
+        1746,
+        1230,
+        1
+      ],
+      "residue_degree": 512,
+      "prime_ideals": 2,
+      "certificate": {
+        "method": "exact_rational_LDL",
+        "nodes": 5,
+        "initial_squared_cap": 1747
+      },
+      "status": "certified",
+      "squared_minimum": 1747,
+      "original_word": [
+        [
+          0,
+          27
+        ],
+        [
+          256,
+          -17
+        ],
+        [
+          512,
+          -27
+        ]
+      ],
+      "wall_seconds": 0.000274
+    },
+    {
+      "p": 1753,
+      "reduced_rank": 4,
+      "lane_stride": 256,
+      "reduced_factor": [
+        1563,
+        1
+      ],
+      "residue_degree": 256,
+      "prime_ideals": 4,
+      "certificate": {
+        "method": "exact_rational_LDL",
+        "nodes": 15,
+        "initial_squared_cap": 49
+      },
+      "status": "certified",
+      "squared_minimum": 49,
+      "original_word": [
+        [
+          0,
+          -6
+        ],
+        [
+          256,
+          -2
+        ],
+        [
+          512,
+          -3
+        ]
+      ],
+      "wall_seconds": 0.000391
+    },
+    {
+      "p": 1759,
+      "reduced_rank": 32,
+      "lane_stride": 32,
+      "reduced_factor": [
+        1758,
+        1090,
+        1
+      ],
+      "residue_degree": 64,
+      "prime_ideals": 16,
+      "certificate": {
+        "method": "rotation_pinned_exact_grade",
+        "left_generated": 3532,
+        "right_probes": 42834,
+        "exhausted_through": 6
+      },
+      "status": "certified",
+      "squared_minimum": 7,
+      "original_word": [
+        [
+          0,
+          1
+        ],
+        [
+          96,
+          1
+        ],
+        [
+          128,
+          -1
+        ],
+        [
+          192,
+          -1
+        ],
+        [
+          224,
+          -1
+        ],
+        [
+          320,
+          1
+        ],
+        [
+          672,
+          -1
+        ]
+      ],
+      "wall_seconds": 0.124329
+    },
+    {
+      "p": 1777,
+      "reduced_rank": 8,
+      "lane_stride": 128,
+      "reduced_factor": [
+        865,
+        1
+      ],
+      "residue_degree": 128,
+      "prime_ideals": 8,
+      "certificate": {
+        "method": "exact_rational_LDL",
+        "nodes": 49,
+        "initial_squared_cap": 9
+      },
+      "status": "certified",
+      "squared_minimum": 9,
+      "original_word": [
+        [
+          0,
+          -1
+        ],
+        [
+          256,
+          1
+        ],
+        [
+          384,
+          2
+        ],
+        [
+          512,
+          -1
+        ],
+        [
+          640,
+          -1
+        ],
+        [
+          768,
+          1
+        ]
+      ],
+      "wall_seconds": 0.002341
+    },
+    {
+      "p": 1783,
+      "reduced_rank": 8,
+      "lane_stride": 128,
+      "reduced_factor": [
+        1782,
+        403,
+        1
+      ],
+      "residue_degree": 256,
+      "prime_ideals": 4,
+      "certificate": {
+        "method": "exact_rational_LDL",
+        "nodes": 29,
+        "initial_squared_cap": 45
+      },
+      "status": "certified",
+      "squared_minimum": 45,
+      "original_word": [
+        [
+          0,
+          3
+        ],
+        [
+          128,
+          -3
+        ],
+        [
+          256,
+          2
+        ],
+        [
+          384,
+          1
+        ],
+        [
+          512,
+          -2
+        ],
+        [
+          640,
+          -3
+        ],
+        [
+          768,
+          -3
+        ]
+      ],
+      "wall_seconds": 0.002144
+    },
+    {
+      "p": 1787,
+      "reduced_rank": 4,
+      "lane_stride": 256,
+      "reduced_factor": [
+        1786,
+        465,
+        1
+      ],
+      "residue_degree": 512,
+      "prime_ideals": 2,
+      "certificate": {
+        "method": "exact_rational_LDL",
+        "nodes": 5,
+        "initial_squared_cap": 1787
+      },
+      "status": "certified",
+      "squared_minimum": 1787,
+      "original_word": [
+        [
+          0,
+          23
+        ],
+        [
+          256,
+          27
+        ],
+        [
+          512,
+          -23
+        ]
+      ],
+      "wall_seconds": 0.000304
+    },
+    {
+      "p": 1789,
+      "reduced_rank": 2,
+      "lane_stride": 512,
+      "reduced_factor": [
+        1065,
+        1
+      ],
+      "residue_degree": 512,
+      "prime_ideals": 2,
+      "certificate": {
+        "method": "exact_rational_LDL",
+        "nodes": 3,
+        "initial_squared_cap": 1789
+      },
+      "status": "certified",
+      "squared_minimum": 1789,
+      "original_word": [
+        [
+          0,
+          -42
+        ],
+        [
+          512,
+          5
+        ]
+      ],
+      "wall_seconds": 8.3e-05
+    },
+    {
+      "p": 1801,
+      "reduced_rank": 4,
+      "lane_stride": 256,
+      "reduced_factor": [
+        1277,
+        1
+      ],
+      "residue_degree": 256,
+      "prime_ideals": 4,
+      "certificate": {
+        "method": "exact_rational_LDL",
+        "nodes": 15,
+        "initial_squared_cap": 51
+      },
+      "status": "certified",
+      "squared_minimum": 51,
+      "original_word": [
+        [
+          0,
+          -5
+        ],
+        [
+          256,
+          -5
+        ],
+        [
+          512,
+          1
+        ]
+      ],
+      "wall_seconds": 0.000385
+    },
+    {
+      "p": 1811,
+      "reduced_rank": 4,
+      "lane_stride": 256,
+      "reduced_factor": [
+        1810,
+        383,
+        1
+      ],
+      "residue_degree": 512,
+      "prime_ideals": 2,
+      "certificate": {
+        "method": "exact_rational_LDL",
+        "nodes": 5,
+        "initial_squared_cap": 1811
+      },
+      "status": "certified",
+      "squared_minimum": 1811,
+      "original_word": [
+        [
+          0,
+          19
+        ],
+        [
+          256,
+          -33
+        ],
+        [
+          512,
+          -19
+        ]
+      ],
+      "wall_seconds": 0.00026
+    },
+    {
+      "p": 1823,
+      "reduced_rank": 32,
+      "lane_stride": 32,
+      "reduced_factor": [
+        1822,
+        1178,
+        1
+      ],
+      "residue_degree": 64,
+      "prime_ideals": 16,
+      "certificate": {
+        "method": "rotation_pinned_exact_grade",
+        "left_generated": 3380,
+        "right_probes": 36096,
+        "exhausted_through": 6
+      },
+      "status": "certified",
+      "squared_minimum": 7,
+      "original_word": [
+        [
+          0,
+          1
+        ],
+        [
+          32,
+          1
+        ],
+        [
+          64,
+          1
+        ],
+        [
+          96,
+          -1
+        ],
+        [
+          128,
+          1
+        ],
+        [
+          416,
+          -1
+        ],
+        [
+          736,
+          -1
+        ]
+      ],
+      "wall_seconds": 0.108232
+    },
+    {
+      "p": 1831,
+      "reduced_rank": 8,
+      "lane_stride": 128,
+      "reduced_factor": [
+        1830,
+        697,
+        1
+      ],
+      "residue_degree": 256,
+      "prime_ideals": 4,
+      "certificate": {
+        "method": "exact_rational_LDL",
+        "nodes": 9,
+        "initial_squared_cap": 43
+      },
+      "status": "certified",
+      "squared_minimum": 43,
+      "original_word": [
+        [
+          0,
+          -4
+        ],
+        [
+          128,
+          2
+        ],
+        [
+          256,
+          1
+        ],
+        [
+          384,
+          -1
+        ],
+        [
+          512,
+          -1
+        ],
+        [
+          640,
+          2
+        ],
+        [
+          768,
+          4
+        ]
+      ],
+      "wall_seconds": 0.001297
+    },
+    {
+      "p": 1847,
+      "reduced_rank": 8,
+      "lane_stride": 128,
+      "reduced_factor": [
+        1846,
+        1641,
+        1
+      ],
+      "residue_degree": 256,
+      "prime_ideals": 4,
+      "certificate": {
+        "method": "exact_rational_LDL",
+        "nodes": 9,
+        "initial_squared_cap": 43
+      },
+      "status": "certified",
+      "squared_minimum": 43,
+      "original_word": [
+        [
+          0,
+          -1
+        ],
+        [
+          128,
+          4
+        ],
+        [
+          256,
+          2
+        ],
+        [
+          384,
+          1
+        ],
+        [
+          512,
+          -2
+        ],
+        [
+          640,
+          4
+        ],
+        [
+          768,
+          1
+        ]
+      ],
+      "wall_seconds": 0.001463
+    },
+    {
+      "p": 1861,
+      "reduced_rank": 2,
+      "lane_stride": 512,
+      "reduced_factor": [
+        1800,
+        1
+      ],
+      "residue_degree": 512,
+      "prime_ideals": 2,
+      "certificate": {
+        "method": "exact_rational_LDL",
+        "nodes": 3,
+        "initial_squared_cap": 1861
+      },
+      "status": "certified",
+      "squared_minimum": 1861,
+      "original_word": [
+        [
+          0,
+          -30
+        ],
+        [
+          512,
+          31
+        ]
+      ],
+      "wall_seconds": 9.1e-05
+    },
+    {
+      "p": 1867,
+      "reduced_rank": 4,
+      "lane_stride": 256,
+      "reduced_factor": [
+        1866,
+        1259,
+        1
+      ],
+      "residue_degree": 512,
+      "prime_ideals": 2,
+      "certificate": {
+        "method": "exact_rational_LDL",
+        "nodes": 5,
+        "initial_squared_cap": 1867
+      },
+      "status": "certified",
+      "squared_minimum": 1867,
+      "original_word": [
+        [
+          0,
+          -3
+        ],
+        [
+          256,
+          43
+        ],
+        [
+          512,
+          3
+        ]
+      ],
+      "wall_seconds": 0.000227
+    },
+    {
+      "p": 1871,
+      "reduced_rank": 16,
+      "lane_stride": 64,
+      "reduced_factor": [
+        1870,
+        1834,
+        1
+      ],
+      "residue_degree": 128,
+      "prime_ideals": 8,
+      "certificate": {
+        "method": "exact_rational_LDL",
+        "nodes": 129,
+        "initial_squared_cap": 9
+      },
+      "status": "certified",
+      "squared_minimum": 9,
+      "original_word": [
+        [
+          0,
+          1
+        ],
+        [
+          64,
+          -1
+        ],
+        [
+          192,
+          -1
+        ],
+        [
+          256,
+          -1
+        ],
+        [
+          448,
+          -1
+        ],
+        [
+          576,
+          1
+        ],
+        [
+          640,
+          -1
+        ],
+        [
+          704,
+          -1
+        ],
+        [
+          832,
+          1
+        ]
+      ],
+      "wall_seconds": 0.010183
+    },
+    {
+      "p": 1873,
+      "reduced_rank": 8,
+      "lane_stride": 128,
+      "reduced_factor": [
+        377,
+        1
+      ],
+      "residue_degree": 128,
+      "prime_ideals": 8,
+      "certificate": {
+        "method": "exact_rational_LDL",
+        "nodes": 57,
+        "initial_squared_cap": 9
+      },
+      "status": "certified",
+      "squared_minimum": 9,
+      "original_word": [
+        [
+          0,
+          -1
+        ],
+        [
+          128,
+          1
+        ],
+        [
+          256,
+          -1
+        ],
+        [
+          512,
+          -1
+        ],
+        [
+          640,
+          1
+        ],
+        [
+          768,
+          2
+        ]
+      ],
+      "wall_seconds": 0.002246
+    },
+    {
+      "p": 1877,
+      "reduced_rank": 2,
+      "lane_stride": 512,
+      "reduced_factor": [
+        1740,
+        1
+      ],
+      "residue_degree": 512,
+      "prime_ideals": 2,
+      "certificate": {
+        "method": "exact_rational_LDL",
+        "nodes": 3,
+        "initial_squared_cap": 1877
+      },
+      "status": "certified",
+      "squared_minimum": 1877,
+      "original_word": [
+        [
+          0,
+          -41
+        ],
+        [
+          512,
+          14
+        ]
+      ],
+      "wall_seconds": 0.0001
+    },
+    {
+      "p": 1879,
+      "reduced_rank": 8,
+      "lane_stride": 128,
+      "reduced_factor": [
+        1878,
+        1802,
+        1
+      ],
+      "residue_degree": 256,
+      "prime_ideals": 4,
+      "certificate": {
+        "method": "exact_rational_LDL",
+        "nodes": 29,
+        "initial_squared_cap": 51
+      },
+      "status": "certified",
+      "squared_minimum": 51,
+      "original_word": [
+        [
+          0,
+          4
+        ],
+        [
+          128,
+          2
+        ],
+        [
+          256,
+          -1
+        ],
+        [
+          384,
+          3
+        ],
+        [
+          512,
+          1
+        ],
+        [
+          640,
+          2
+        ],
+        [
+          768,
+          -4
+        ]
+      ],
+      "wall_seconds": 0.003191
+    },
+    {
+      "p": 1889,
+      "reduced_rank": 16,
+      "lane_stride": 64,
+      "reduced_factor": [
+        433,
+        1
+      ],
+      "residue_degree": 64,
+      "prime_ideals": 16,
+      "certificate": {
+        "method": "exact_rational_LDL",
+        "nodes": 749,
+        "initial_squared_cap": 5
+      },
+      "status": "certified",
+      "squared_minimum": 5,
+      "original_word": [
+        [
+          0,
+          -1
+        ],
+        [
+          64,
+          -1
+        ],
+        [
+          256,
+          -1
+        ],
+        [
+          320,
+          1
+        ],
+        [
+          640,
+          1
+        ]
+      ],
+      "wall_seconds": 0.030527
+    },
+    {
+      "p": 1901,
+      "reduced_rank": 2,
+      "lane_stride": 512,
+      "reduced_factor": [
+        218,
+        1
+      ],
+      "residue_degree": 512,
+      "prime_ideals": 2,
+      "certificate": {
+        "method": "exact_rational_LDL",
+        "nodes": 3,
+        "initial_squared_cap": 1901
+      },
+      "status": "certified",
+      "squared_minimum": 1901,
+      "original_word": [
+        [
+          0,
+          -26
+        ],
+        [
+          512,
+          -35
+        ]
+      ],
+      "wall_seconds": 0.000134
+    },
+    {
+      "p": 1907,
+      "reduced_rank": 4,
+      "lane_stride": 256,
+      "reduced_factor": [
+        1906,
+        1776,
+        1
+      ],
+      "residue_degree": 512,
+      "prime_ideals": 2,
+      "certificate": {
+        "method": "exact_rational_LDL",
+        "nodes": 5,
+        "initial_squared_cap": 1907
+      },
+      "status": "certified",
+      "squared_minimum": 1907,
+      "original_word": [
+        [
+          0,
+          29
+        ],
+        [
+          256,
+          -15
+        ],
+        [
+          512,
+          -29
+        ]
+      ],
+      "wall_seconds": 0.000277
+    },
+    {
+      "p": 1913,
+      "reduced_rank": 4,
+      "lane_stride": 256,
+      "reduced_factor": [
+        991,
+        1
+      ],
+      "residue_degree": 256,
+      "prime_ideals": 4,
+      "certificate": {
+        "method": "exact_rational_LDL",
+        "nodes": 21,
+        "initial_squared_cap": 59
+      },
+      "status": "certified",
+      "squared_minimum": 59,
+      "original_word": [
+        [
+          0,
+          3
+        ],
+        [
+          256,
+          -7
+        ],
+        [
+          512,
+          1
+        ]
+      ],
+      "wall_seconds": 0.000569
+    },
+    {
+      "p": 1931,
+      "reduced_rank": 4,
+      "lane_stride": 256,
+      "reduced_factor": [
+        1930,
+        623,
+        1
+      ],
+      "residue_degree": 512,
+      "prime_ideals": 2,
+      "certificate": {
+        "method": "exact_rational_LDL",
+        "nodes": 5,
+        "initial_squared_cap": 1931
+      },
+      "status": "certified",
+      "squared_minimum": 1931,
+      "original_word": [
+        [
+          0,
+          -31
+        ],
+        [
+          256,
+          3
+        ],
+        [
+          512,
+          31
+        ]
+      ],
+      "wall_seconds": 0.000285
+    },
+    {
+      "p": 1933,
+      "reduced_rank": 2,
+      "lane_stride": 512,
+      "reduced_factor": [
+        1335,
+        1
+      ],
+      "residue_degree": 512,
+      "prime_ideals": 2,
+      "certificate": {
+        "method": "exact_rational_LDL",
+        "nodes": 3,
+        "initial_squared_cap": 1933
+      },
+      "status": "certified",
+      "squared_minimum": 1933,
+      "original_word": [
+        [
+          0,
+          -42
+        ],
+        [
+          512,
+          13
+        ]
+      ],
+      "wall_seconds": 8.1e-05
+    },
+    {
+      "p": 1949,
+      "reduced_rank": 2,
+      "lane_stride": 512,
+      "reduced_factor": [
+        1360,
+        1
+      ],
+      "residue_degree": 512,
+      "prime_ideals": 2,
+      "certificate": {
+        "method": "exact_rational_LDL",
+        "nodes": 3,
+        "initial_squared_cap": 1949
+      },
+      "status": "certified",
+      "squared_minimum": 1949,
+      "original_word": [
+        [
+          0,
+          -43
+        ],
+        [
+          512,
+          10
+        ]
+      ],
+      "wall_seconds": 7.2e-05
+    },
+    {
+      "p": 1951,
+      "reduced_rank": 32,
+      "lane_stride": 32,
+      "reduced_factor": [
+        1950,
+        682,
+        1
+      ],
+      "residue_degree": 64,
+      "prime_ideals": 16,
+      "certificate": {
+        "method": "rotation_pinned_exact_grade",
+        "left_generated": 4044,
+        "right_probes": 48509,
+        "exhausted_through": 6
+      },
+      "status": "certified",
+      "squared_minimum": 7,
+      "original_word": [
+        [
+          0,
+          1
+        ],
+        [
+          32,
+          -1
+        ],
+        [
+          192,
+          -1
+        ],
+        [
+          256,
+          -1
+        ],
+        [
+          320,
+          1
+        ],
+        [
+          352,
+          1
+        ],
+        [
+          544,
+          1
+        ]
+      ],
+      "wall_seconds": 0.139217
+    },
+    {
+      "p": 1973,
+      "reduced_rank": 2,
+      "lane_stride": 512,
+      "reduced_factor": [
+        1714,
+        1
+      ],
+      "residue_degree": 512,
+      "prime_ideals": 2,
+      "certificate": {
+        "method": "exact_rational_LDL",
+        "nodes": 3,
+        "initial_squared_cap": 1973
+      },
+      "status": "certified",
+      "squared_minimum": 1973,
+      "original_word": [
+        [
+          0,
+          38
+        ],
+        [
+          512,
+          -23
+        ]
+      ],
+      "wall_seconds": 0.000157
+    },
+    {
+      "p": 1979,
+      "reduced_rank": 4,
+      "lane_stride": 256,
+      "reduced_factor": [
+        1978,
+        951,
+        1
+      ],
+      "residue_degree": 512,
+      "prime_ideals": 2,
+      "certificate": {
+        "method": "exact_rational_LDL",
+        "nodes": 5,
+        "initial_squared_cap": 1979
+      },
+      "status": "certified",
+      "squared_minimum": 1979,
+      "original_word": [
+        [
+          0,
+          -25
+        ],
+        [
+          256,
+          27
+        ],
+        [
+          512,
+          25
+        ]
+      ],
+      "wall_seconds": 0.000278
+    },
+    {
+      "p": 1987,
+      "reduced_rank": 4,
+      "lane_stride": 256,
+      "reduced_factor": [
+        1986,
+        516,
+        1
+      ],
+      "residue_degree": 512,
+      "prime_ideals": 2,
+      "certificate": {
+        "method": "exact_rational_LDL",
+        "nodes": 5,
+        "initial_squared_cap": 1987
+      },
+      "status": "certified",
+      "squared_minimum": 1987,
+      "original_word": [
+        [
+          0,
+          27
+        ],
+        [
+          256,
+          -23
+        ],
+        [
+          512,
+          -27
+        ]
+      ],
+      "wall_seconds": 0.00033
+    },
+    {
+      "p": 1993,
+      "reduced_rank": 4,
+      "lane_stride": 256,
+      "reduced_factor": [
+        1033,
+        1
+      ],
+      "residue_degree": 256,
+      "prime_ideals": 4,
+      "certificate": {
+        "method": "exact_rational_LDL",
+        "nodes": 5,
+        "initial_squared_cap": 45
+      },
+      "status": "certified",
+      "squared_minimum": 45,
+      "original_word": [
+        [
+          0,
+          2
+        ],
+        [
+          256,
+          -6
+        ],
+        [
+          512,
+          -2
+        ],
+        [
+          768,
+          1
+        ]
+      ],
+      "wall_seconds": 0.000268
+    },
+    {
+      "p": 1997,
+      "reduced_rank": 2,
+      "lane_stride": 512,
+      "reduced_factor": [
+        412,
+        1
+      ],
+      "residue_degree": 512,
+      "prime_ideals": 2,
+      "certificate": {
+        "method": "exact_rational_LDL",
+        "nodes": 3,
+        "initial_squared_cap": 1997
+      },
+      "status": "certified",
+      "squared_minimum": 1997,
+      "original_word": [
+        [
+          0,
+          -29
+        ],
+        [
+          512,
+          -34
+        ]
+      ],
+      "wall_seconds": 0.000157
+    },
+    {
+      "p": 1999,
+      "reduced_rank": 16,
+      "lane_stride": 64,
+      "reduced_factor": [
+        1998,
+        883,
+        1
+      ],
+      "residue_degree": 128,
+      "prime_ideals": 8,
+      "certificate": {
+        "method": "exact_rational_LDL",
+        "nodes": 121,
+        "initial_squared_cap": 9
+      },
+      "status": "certified",
+      "squared_minimum": 9,
+      "original_word": [
+        [
+          0,
+          1
+        ],
+        [
+          64,
+          1
+        ],
+        [
+          128,
+          1
+        ],
+        [
+          256,
+          1
+        ],
+        [
+          320,
+          -1
+        ],
+        [
+          384,
+          1
+        ],
+        [
+          640,
+          -1
+        ],
+        [
+          704,
+          -1
+        ],
+        [
+          768,
+          1
+        ]
+      ],
+      "wall_seconds": 0.011622
+    },
+    {
+      "p": 2003,
+      "reduced_rank": 4,
+      "lane_stride": 256,
+      "reduced_factor": [
+        2002,
+        1551,
+        1
+      ],
+      "residue_degree": 512,
+      "prime_ideals": 2,
+      "certificate": {
+        "method": "exact_rational_LDL",
+        "nodes": 5,
+        "initial_squared_cap": 2003
+      },
+      "status": "certified",
+      "squared_minimum": 2003,
+      "original_word": [
+        [
+          0,
+          -31
+        ],
+        [
+          256,
+          9
+        ],
+        [
+          512,
+          31
+        ]
+      ],
+      "wall_seconds": 0.000307
+    },
+    {
+      "p": 2011,
+      "reduced_rank": 4,
+      "lane_stride": 256,
+      "reduced_factor": [
+        2010,
+        1122,
+        1
+      ],
+      "residue_degree": 512,
+      "prime_ideals": 2,
+      "certificate": {
+        "method": "exact_rational_LDL",
+        "nodes": 5,
+        "initial_squared_cap": 2011
+      },
+      "status": "certified",
+      "squared_minimum": 2011,
+      "original_word": [
+        [
+          0,
+          -9
+        ],
+        [
+          256,
+          43
+        ],
+        [
+          512,
+          9
+        ]
+      ],
+      "wall_seconds": 0.000478
+    },
+    {
+      "p": 2017,
+      "reduced_rank": 16,
+      "lane_stride": 64,
+      "reduced_factor": [
+        1517,
+        1
+      ],
+      "residue_degree": 64,
+      "prime_ideals": 16,
+      "certificate": {
+        "method": "exact_rational_LDL",
+        "nodes": 737,
+        "initial_squared_cap": 5
+      },
+      "status": "certified",
+      "squared_minimum": 5,
+      "original_word": [
+        [
+          0,
+          1
+        ],
+        [
+          128,
+          1
+        ],
+        [
+          384,
+          -1
+        ],
+        [
+          576,
+          1
+        ],
+        [
+          640,
+          1
+        ]
+      ],
+      "wall_seconds": 0.02865
+    },
+    {
+      "p": 2027,
+      "reduced_rank": 4,
+      "lane_stride": 256,
+      "reduced_factor": [
+        2026,
+        45,
+        1
+      ],
+      "residue_degree": 512,
+      "prime_ideals": 2,
+      "certificate": {
+        "method": "exact_rational_LDL",
+        "nodes": 5,
+        "initial_squared_cap": 2027
+      },
+      "status": "certified",
+      "squared_minimum": 2027,
+      "original_word": [
+        [
+          0,
+          -1
+        ],
+        [
+          256,
+          45
+        ],
+        [
+          512,
+          1
+        ]
+      ],
+      "wall_seconds": 0.000323
+    },
+    {
+      "p": 2029,
+      "reduced_rank": 2,
+      "lane_stride": 512,
+      "reduced_factor": [
+        1037,
+        1
+      ],
+      "residue_degree": 512,
+      "prime_ideals": 2,
+      "certificate": {
+        "method": "exact_rational_LDL",
+        "nodes": 3,
+        "initial_squared_cap": 2029
+      },
+      "status": "certified",
+      "squared_minimum": 2029,
+      "original_word": [
+        [
+          0,
+          45
+        ],
+        [
+          512,
+          2
+        ]
+      ],
+      "wall_seconds": 8.6e-05
+    },
+    {
+      "p": 2039,
+      "reduced_rank": 8,
+      "lane_stride": 128,
+      "reduced_factor": [
+        2038,
+        1469,
+        1
+      ],
+      "residue_degree": 256,
+      "prime_ideals": 4,
+      "certificate": {
+        "method": "exact_rational_LDL",
+        "nodes": 41,
+        "initial_squared_cap": 61
+      },
+      "status": "certified",
+      "squared_minimum": 61,
+      "original_word": [
+        [
+          0,
+          5
+        ],
+        [
+          128,
+          -1
+        ],
+        [
+          256,
+          3
+        ],
+        [
+          384,
+          1
+        ],
+        [
+          512,
+          5
+        ]
+      ],
+      "wall_seconds": 0.002371
+    }
+  ]
+}

@@ -182,7 +182,8 @@ quasipolynomial exact shortest-vector recovery. Here \(n\) is the
 power-of-two field degree, \(r\) the native module rank, and \(\beta\)
 the original binary input length. The module results concern marked
 lattices over power-of-two cyclotomic rings, with rational invariant
-metrics; their algorithms are bounded-error quantum algorithms.
+metrics; the quantum guarantees below specify when completeness can be
+certified.
 
 \section{What is established}\label{what-is-established}
 
@@ -211,10 +212,12 @@ shortest-vector recovery.
 A} \\
 Every fixed-rank cyclotomic module, arbitrary rational invariant metric
 and rational target & Complete closed affine ball at squared radius
-\(C s_1\), including every boundary tie & For every fixed \(r,C\), time
-\(2^{O_{r,C}(\log^2(2n))}\operatorname{poly}_r(\beta)\). The least
-canonical squared slope is \(s_1\). No favorable ideal class, free
-basis, or supplied shortest word is assumed.
+\(C s_1\), including every boundary tie and certified empty lists &
+Zero-error expected quantum time at fixed rank and radius multiplier.
+The bounded-time version has declared confidence. For every fixed
+\(r,C\), time \(2^{O_{r,C}(\log^2(2n))}\operatorname{poly}_r(\beta)\).
+The least canonical squared slope is \(s_1\). No favorable ideal class,
+free basis, or supplied shortest word is assumed.
 \href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/advent-2026-working/INTRODUCTION.md\#unconditional-results-and-the-separate-coverage-premise}{Theorem
 C} \\
 Every fixed-rank cyclotomic module & Length approximation \(o_r(n)\) for
@@ -229,10 +232,19 @@ D} \\
 \end{longtable}
 }
 
-All returned words are checked in the original lattice and metric.
-Completeness of the quantum lists has the stated bounded error; exact
-filtering does not turn a possibly incomplete list into a certificate of
-absence.
+For the zero-error version of Theorem C the original-height factor is
+\(\beta^{O_{r,C}(1)}\). The algorithm certifies its intermediate
+filtrations and replays all branches, including those returning no word.
+The height-uniform bounded-time version retains the displayed
+\(\operatorname{poly}_r(\beta)\) factor.
+
+At fixed rank it gives the full first shell on every marked input with
+an integral native frame of Gram--Schmidt squared lengths at most a
+fixed multiple of the squared determinant scale. This includes the
+dyadic Falcon and fixed-rank ModFalcon lattices meeting their exact
+quality tests.
+\href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/advent-2026-working/FINITE_CAP_ARITHMETIC_CERTIFICATES_AND_ORIGINAL_WORD_RECOVERY.md\#19h-complete-affine-balls-in-every-fixed-native-rank}{Frame
+proof and parameter contracts}
 
 The complete-ball theorem yields exact SVP whenever its homogeneous list
 contains a nonzero word, and exact CVP whenever its affine list is
@@ -382,27 +394,30 @@ corrections}
 
 \section{Practical evidence}\label{practical-evidence}
 
-The general algorithms currently have analytical complexity bounds, not
-an end-to-end implementation or performance evaluation. The conservative
-common schedule in
+The conservative general quantum schedule in
 \href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/advent-2026-working/FINITE_CAP_ARITHMETIC_CERTIFICATES_AND_ORIGINAL_WORD_RECOVERY.md\#parameters-confidence-and-the-actual-limitation}{Section
-19D} requires at least nine primes, 512 slots, and auxiliary rank at
-least \(2^{512}\), even for \(C\ge1\). This is a cost of that explicit
-schedule, not a lower bound for other algorithms; earlier small-radius
-constructions are smaller.
+19D} uses at least nine primes, 512 slots and auxiliary rank at least
+\(2^{512}\) for \(C\ge1\). Its end-to-end resource cost is still open.
 
-Exact worked examples and certificate-size improvements provide useful
-checks. For example,
-\href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/advent-2026-working/FINITE_CAP_ARITHMETIC_CERTIFICATES_AND_ORIGINAL_WORD_RECOVERY.md\#19l-exact-compatibility-across-physical-sections}{Section
-19L} gives a six-state certificate in place of a specified
-\(2^{50}\)-state residue recurrence. It does not measure the cost of the
-complete original-word algorithm.
+Classical coefficient-ideal searches have been checked at ordinary rank
+1,024. They certified the squared minimum at all 1,056 places above the
+137 primes in \([1024,2048]\). A separate panel took the first prime at
+or above \(2^{127}\) in each odd residue class modulo 64. The
+rank-at-most-16 search settled 29 of the 32 primes. Separate searches
+for the three exceptions completed all 192 places, with squared minimum
+1,068 in the last case. The archive gives original words, exact
+lower-bound methods and replay commands. These counts describe the two
+specified panels.
+\href{https://github.com/sashakolpakov/hooiwagen/blob/main/code/experiments/coefficient-prime-panels/README.md}{Prime-ideal
+certificates}
 
-A practical claim therefore still requires explicit feasible parameters,
-acquisition and readout costs, memory and quantum resource estimates,
-and reproducible original-metric results. No such claim is made here. A
-uniform quasipolynomial exact-search bound and practical validation
-remain separate outstanding objectives.
+On the public Darmstadt rank-256, conductor-512, seed-zero instance, the
+squared minimum remains undetermined here. The coefficient-norm lower
+bound from the index is 1,048,113. An implementation claim for
+unrestricted exact search would also require a first-covering algorithm,
+feasible parameters, and measured acquisition and readout costs.
+\href{https://www.latticechallenge.org/ideallattice-challenge/}{Darmstadt
+challenge data}
 
 \chapter{1. Introduction and theorem
 statements}\label{introduction-and-theorem-statements}
@@ -527,13 +542,16 @@ every \(x\in P\) with \(q(x-z)\le B\), including all ties, in
 
 time at fixed success probability. Here \(\beta\) is the original
 written input length; Section 19I's height reduction makes its
-polynomial exponent independent of \(C\). Every returned word and its
-original cost are checked exactly; completeness has the declared
-confidence and can be amplified. A nonzero word in the complete
-homogeneous ball gives exact SVP by minimizer selection; a nonempty
-complete affine ball gives exact CVP. The theorem does not assert that
-either ball is nonempty. The proof, including all false branches and
-nonfree modules, is
+polynomial exponent independent of \(C\). At fixed \(r,C\), a second
+implementation certifies the complete closed list, including an empty
+list, in zero-error expected time
+\(2^{O_{r,C}(\log^2(2n))}\beta^{O_{r,C}(1)}\). It verifies the
+filtration answers and replays every deterministic branch. A recognized
+failure triggers a retry. A nonzero word in the complete homogeneous
+ball gives exact SVP by minimizer selection; a nonempty complete affine
+ball gives exact CVP. The theorem does not assert that either ball is
+nonempty. The proof, including all false branches and nonfree modules,
+is
 \href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/advent-2026-working/FINITE_CAP_ARITHMETIC_CERTIFICATES_AND_ORIGINAL_WORD_RECOVERY.md\#19h-complete-affine-balls-in-every-fixed-native-rank}{Chapter
 47, Section 19H}.
 
@@ -33089,11 +33107,12 @@ cap \(0\le B\le Cg_\alpha(I)\), the complete closed list \[
  \quad\text{is obtained in}\quad
  2^{O_C(\log^2(2N))}\operatorname{poly}(\beta)
  \tag{47.168}
-\] bounded-error quantum time, including all ties and the full output.
-Here \(\beta\) includes the ideal, metric, target and cap. The ideal
-need not be principal, and the weight and target may be uneven across
-embeddings. A given affine source \(a+I\) is handled by replacing \(t\)
-with \(t-a\), then restoring the offset.
+\] expected quantum time with zero error, including ties and certified
+empty lists, by the filtration argument in Section 19H. Here \(\beta\)
+includes the ideal, metric, target and cap. The ideal need not be
+principal, and the weight and target may be uneven across embeddings. A
+given affine source \(a+I\) is handled by replacing \(t\) with \(t-a\),
+then restoring the offset.
 
 There is also a homogeneous native-rank-two theorem. Let \(P\) be a
 projective \(R\)-module of rank two, with any positive invariant metric,
@@ -33201,14 +33220,14 @@ excludes every integral local root. Otherwise any remaining odd
 denominators can be cleared by a dyadic unit. Formal nonconstancy is
 preserved.
 
-Choose \(a\ge1\), depending only on \(C\), with \(4^a>8C\). The singular
+Choose \(a\ge1\), depending only on \(C\), with \(4^a>9C\). The singular
 reader lists the necessary residues of \(x/c\) modulo \(2^aO\).
 Multiplication by \(c\) induces an isomorphism modulo \(2^a\): the
 finite quotient \(I/cR\) has odd order. Thus each returned
 representative \(y\in R\) gives an actual attained coset \[
  cy+2^aI,\qquad
  g_\alpha(2^aI)=4^a g_\alpha(I),\qquad
- \frac{B}{g_\alpha(2^aI)}<\frac18.
+ \frac{B}{g_\alpha(2^aI)}<\frac19.
  \tag{47.174}
 \] Keep the original weight, and change the target to \(t-cy\).
 Degree-one Gaussian interpolation on \(2^aI\), with \(\rho=2B\), has \[
@@ -33932,17 +33951,19 @@ original positive rational invariant metric \(q\). Write
 least squared canonical slope.
 
 \textbf{Complete fixed-rank theorem.} Fix \(r\) and a positive rational
-\(C\) before the input. For every rational \(z\in KP\) and
-\(0\le B\le Cs_1(P)\), the entire closed list satisfies \[
+\(C\) before the input. For every rational \(z\in KP\) and rational
+squared cap \(0\le B\le Cs_1(P)\), the entire closed list satisfies \[
  \{x\in P:q(x-z)\le B\}
  \quad\text{is computable in}\quad
- 2^{O_{r,C}(\log^2(2N))}\operatorname{poly}(\beta).
+ 2^{O_{r,C}(\log^2(2N))}\beta^{O_{r,C}(1)}.
  \tag{47.205}
-\] The bounded-error quantum guarantee includes completeness, all ties
-and the full output; \(\beta\) includes the source, Gram, target and
-cap. An affine source \(a+P\) shifts the target by \(a\). No incumbent,
-flag, curve or occupied label is supplied. At \(B=0\), test exact target
-membership.
+\] The quantum bound is expected time with zero error. A run with a
+fixed time limit of the same order returns the full list, including
+boundary ties, or reports failure with probability at most \(1/2\). An
+empty list certifies that the closed ball contains no lattice point. The
+input length \(\beta\) includes the source, Gram, target and cap. An
+affine source \(a+P\) shifts the target by \(a\). At \(B=0\), test exact
+target membership.
 
 The same lists give a cover by proper original field subspaces at larger
 homogeneous caps when \(r\ge2\). Write \(a\) for the last squared slope.
@@ -33954,7 +33975,7 @@ preceding slope. At \(B\le a+Cb\) list the last quotient through
 \(Cb\) for an affine list in the preceding block. In the quotient by the
 prefix below those two blocks, pull back the field line of each
 resulting pair. This covers all nonzero words through \(B\), with the
-same bounded-error clock for constructing the cover. Solving its proper
+same expected clock for constructing the cover. Solving its proper
 sections carries a separate cost. The full-value-ideal comparison
 explains when this cover already supplies the rank reduction certified
 by a homogeneous form on the whole continuous ball.
@@ -34065,13 +34086,34 @@ retaining the unchanged metric and cap.
 
 The progress measure is native rank, then original-image dimension, then
 joint-image dimension, in lexicographic order. Every degree, slot count
-and branch depth has a bound depending only on \(r,C\). Actual Newton
-acquisition, fixed-degree elimination, HNF and quotient Grams preserve
-polynomial original bit heights. All false residue branches and
-lower-rank calls are included. Small field degrees below the fixed label
-thresholds instead use exact CVP on finitely many cosets in bounded
-ordinary dimension. Amplification covers the full written call bound;
-exact output filtering alone does not certify completeness.
+and branch depth has a bound depending only on \(r,C\). Newton
+interpolation, exact elimination and factorization, HNF, and quotient
+Grams preserve polynomial original bit heights. The singular residue
+search exhausts its prescribed schedules, including false branches.
+Small field degrees use exact CVP on finitely many cosets.
+
+\textbf{Certification.} At a unary leaf of local squared cap
+\(B'\le C'g(I)\), enlarge the fixed residue precision \(a\) until
+\(4^a>9C'\). Each coset of \(2^aI\) then has \(B'<s_1(2^aI)/9\). Theorem
+B(a) with \(\gamma=3\) returns a certified list through at least that
+cap. Filter at \(B'\). Its proof, like the higher-rank descent above, is
+a deterministic reduction to canonical filtrations. Corollary 9.9
+supplies each filtration with a sound, classically checkable certificate
+or an explicit failure. Corollary 1.5 supplies its sampler.
+\href{https://github.com/anthropics/formal-math/blob/487d55985d80f85f6b749248c513ec43eae38336/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf}{Quantum
+lattice algorithms, pp.~45--46 and 68}
+
+Let \(Q\ge1\) bound all filtration queries in the recursion, including
+the unary reductions. The branch and bit bounds above put \(Q\) and each
+query cost within (47.205). Try a query independently up to
+\(\lceil\log_2(2Q)\rceil\) times and report failure if all attempts
+fail. The conditional failure probability is at most \(1/(2Q)\), so the
+whole run succeeds with probability at least \(1/2\). On success,
+checking the certificates and replaying every deterministic branch
+verifies the entire output, including an empty list. Repeating failed
+runs takes at most two runs in expectation.
+\href{https://github.com/anthropics/formal-math/blob/487d55985d80f85f6b749248c513ec43eae38336/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf\#page=47}{Corollary
+9.11, classical replay}
 
 \subsection{Arbitrary centers and a single tensor
 section}\label{arbitrary-centers-and-a-single-tensor-section}
@@ -34110,19 +34152,15 @@ original ties survive. For the squared minima, \[
  \tag{47.213}
 \]
 
-If the complete homogeneous ball (47.205) in the original source
-contains a nonzero word, discard zero and select all words of least
-original grade; these are all global shortest words. If the complete
-affine ball in the original source is nonempty, selecting all points of
-least original distance gives all global closest points. Empty-list
-conclusions use the completeness event. Computing the least slope and
-using a rational outer cap with a doubled fixed constant also handles an
-algebraic endpoint \(Cs_1(P)\); then filter by the original endpoint.
-This fixed-parameter proof alone provides no uniform growing-\(C\)
-schedule or practical constants. Section 19I adds a separate
-height-reduction wrapper for a widening window. Inputs whose minimum
-exceeds the fixed least-slope cutoff remain outside its exact-search
-guarantee, including high-minimum unary classes.
+If the homogeneous ball (47.205) contains a nonzero word, discarding
+zero and minimizing the original grade returns every global shortest
+word. In a nonempty affine ball the points of least original distance
+are all the global closest points. The certified first slope gives a
+rational outer cap between \(Cs_1(P)\) and \(2Cs_1(P)\), after which
+exact comparison handles the algebraic endpoint. This proves exact
+shortest-word search when \(\mu(P)\le Cs_1(P)\). On high-minimum inputs
+the first word can lie above that cap. Section 19I separately treats a
+widening window by height reduction.
 
 The full proof is
 \href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/research-audits/dyadic-single-row/COMPLETE_AFFINE_BALLS_IN_EVERY_FIXED_CYCLOTOMIC_MODULE_RANK.md}{Complete
@@ -34130,6 +34168,34 @@ affine balls in every fixed cyclotomic module rank}; the section
 representation is
 \href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/research-audits/dyadic-single-row/UNIVERSAL_CYCLOTOMIC_CUBE_SECTIONS_AND_THE_COST_OF_SHORTEST_WORD_SEARCH.md}{Every
 marked input as a section of a cubic cyclotomic tensor}.
+
+\textbf{A hidden short frame suffices for the complete first shell.} Put
+\(\Delta=(\det G)^{1/(rn)}\). Suppose \(r\) independent integral native
+vectors have Gram--Schmidt projections of squared norm at most
+\(A\Delta\), for fixed \(A\). Their successive saturated spans in \(P\)
+have unary quotients with squared determinant scales \(d_i\). Each
+quotient is semistable since its unique first canonical term is native.
+Thus \(d_i\) is at most the norm squared of the projected frame word.
+The saturated determinant identity \(\prod_i d_i=\Delta^r\) gives
+\(d_i\ge\Delta/A^{r-1}\) for every \(i\). Intersect any sublattice with
+this flag and project its successive pieces. Projection into each flag
+quotient contracts volume, so determinant multiplicativity gives
+\(s_1(P)\ge\min_i d_i\). The first frame word gives
+\(\mu(P)\le A\Delta\). A rational cap between \(A\Delta\) and
+\(2A\Delta\) therefore returns the complete first shell at fixed
+multiplier \(2A^r\), with zero error in expected quasipolynomial time.
+The frame can have arbitrary index and need not be supplied.
+
+For example, the dyadic ModFalcon lattice has \(\Delta=q^{2/r}\). A
+completed basis meeting its exact Gram--Schmidt acceptance threshold
+\(s q^{1/r}\) supplies this frame with \(A=s^2\) at fixed rank and
+slack. In rank two the exact Falcon norm tests bound the squared lengths
+of the two native Gram--Schmidt projections by \((117/100)^2q\), using
+the NTRU basis of determinant \(q\). The shortest-shell bound applies to
+each such public lattice.
+\href{https://tprest.github.io/pdf/pub/modfalcon.pdf}{ModFalcon, Lemma
+2.2 and Section 3.1} · \href{https://falcon-sign.info/falcon.pdf}{Falcon
+specification, Equation 3.28 and Algorithm 5}
 
 \section{19I. Uniform approximation through canonical quotients and
 height
@@ -36778,6 +36844,30 @@ isolation, off-grade residuals can give large fitted dimension.
 \href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/research-audits/global-unconditional-audit-2026-12-06/BIASED_INTEGRAL_ISOLATION_AND_SINGLETON_FIRST_SHELL_CHAMBERS.md}{Bounded
 integral isolation}
 
+A primitive polynomial equation in the quartic rotation reading and the
+real Hermitian profile gives a complete original-word list at the
+universal unary first cap, with polynomially many possible rotation
+orbits. On a first-preserving priced graph the equation can come from
+the last canonical quotient of the integral feature module. At one
+unknown prime, determinants of actual affordable differences identify
+the places to try, and testing a saturated enlargement limits the number
+of precision steps to logarithmic depth under the bounded chart. A named
+profile by itself still leaves a realization problem.
+\href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/research-audits/dyadic-single-row/ONE_QUARTIC_INTEGER_READING_FOR_ORIGINAL_SHORTEST_ORBIT_FIBERS.md\#reading-a-curve-in-the-quartic-and-the-real-profile}{Curve
+and prime acquisition} ·
+\href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/research-audits/dyadic-single-row/SHORTEST_PROFILE_ALLOCATION_AUDIT.md\#realized-families-at-one-first-profile}{Realized
+first-profile families}
+
+A measured covariance gives another original decision operation. A small
+transverse residual can be priced after acquiring both a low-dimensional
+plane and a native metric. With literal finite coordinate tables, one
+complete physical list per occupied label suffices when its total
+prediction error is below the certified threshold. In either case a
+complete miss supplies a strict cut at the same query; a failed residual
+test leaves the cap open.
+\href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/research-audits/global-unconditional-audit-2026-12-06/LOW_RANK_DUAL_MOMENTS_AND_ORIGINAL_FIBER_CUTS.md\#physical-residuals-at-the-same-query}{Physical
+residuals at the same query}
+
 \section{20. The acquired workflow and original minimum
 search}\label{the-acquired-workflow-and-original-minimum-search}
 
@@ -36948,9 +37038,9 @@ evaluation lemma}. The new complete residue cover is
 singular mixed-conjugate reader}, whose finite integral-linear backend
 is
 \href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/research-audits/dyadic-single-row/DOUBLING_PRECISION_ON_MIXED_CONJUGATE_EQUATIONS_WITH_A_UNIT_PARTIAL.md}{the
-mixed-conjugate precision theorem}. The last affine lift remains the
-earlier degree-one Gaussian construction, with its exact original target
-and metric.
+mixed-conjugate precision theorem}. The last affine lift uses the
+original target and metric. The certified implementation uses Theorem
+B(a) on the narrower residue cosets in Section 19H.
 
 Section 19E develops
 \href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/research-audits/global-unconditional-audit-2026-12-06/WEIGHTED_ODD_WITT_BANKS_AND_COMPLETE_GROWING_RADIUS_AFFINE_BALLS.md}{Weighted
@@ -36977,8 +37067,9 @@ joint-image formation beyond curves, retaining the full-source
 coefficient module and singular reader above. The constant-accuracy
 section transfer uses
 \href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/research-audits/dyadic-single-row/UNIVERSAL_CYCLOTOMIC_CUBE_SECTIONS_AND_THE_COST_OF_SHORTEST_WORD_SEARCH.md}{the
-compact cubic-section construction}. The fixed-rank, fixed-radius and
-bounded-error-completeness qualifications remain part of the theorem.
+compact cubic-section construction}. At fixed rank and fixed radius
+multiple, a successful run certifies the entire list by classical replay
+of its filtration answers.
 
 Section 19I develops the
 \href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/research-audits/dyadic-single-row/GAUSSIAN_SAMPLING_AND_LINEAR_RADIUS_GAIN_FROM_AFFINE_IDEAL_LISTS.md}{Gaussian
@@ -43578,6 +43669,33 @@ Prime ideals and their inverses occur in worst-case to average-case reductions f
 
 % Shared source retained in ref:decoding-theory: block-profile.tex
 
+
+\paragraph{All subsets of primes above one split prime.}
+Write \(R=O_K\), let \(E\) be the standard subfield of degree \(2\le d<n\),
+and fix \(P\) above a completely split rational prime \(p\).
+Suppose \((f)=PJR\) for a fractional ideal \(J\) of \(E\), with
+\(\big||\sigma f|^2/|N_{K/\mathbb Q} f|^{2/n}-1\big|\le 2^{-n-6}\)
+at every embedding.
+For every subset \(S\) of the Galois group, the coefficient basis of
+\(I=\prod_{\sigma\in S}\sigma P\) suffices to recover all shortest words
+and the complete ball about any rational target through squared radius
+\(\eta\mu(I)\), for fixed \(\eta\ge0\), in deterministic
+\(2^{O_\eta(d)}\poly(\beta)\) time per ideal.
+Indeed \(I=cAR\) with \(c=\prod_{\sigma\in S}\sigma f\) and
+\(A=\prod_{\sigma\in S}(\sigma J)^{-1}\).
+For a generator \(\tau\) of \(\operatorname{Gal}(K/E)\), put \(D=I/\tau I\).
+The generator \(c/\tau c\) of \(D\) has absolute square within
+\(4n2^{-n-6}\) of one at every embedding.
+Nearest plane in the real part of \(D\bar D\) recovers this square:
+the lattice has rank \(n/2\) and minimum length at least one by ideal norm.
+Prescribed generation and Hilbert~90 then recover \(cE\) by testing all
+\(2n\) associates of the returned generator. In these coordinates the relative
+trace metric separates the \(n/d\) lower packets. Its bounded distortion
+allows only \(O_\eta(1)\) packets to differ from their respective nearest
+points. Exact lower-dimensional CVP lists their alternatives.
+The construction of suitable split primes permits arbitrarily large
+\(p\). \href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/research-audits/dyadic-single-row/STOPPING_THE_SCALAR_SEARCH_ON_AN_INVERSE_SPLIT_PRIME.md#all-masks-above-one-prepared-prime}{Multiplier construction and exact descent}.
+
 % Shared source retained in ref:decoding-theory: ideal-evidence.tex
 
 % Shared source retained in ref:decoding-theory: uniform-graph.tex
@@ -44031,6 +44149,22 @@ For a uniform \(k\)-dimensional code and \(p^2=O(\log(2N))\) the expected time i
 For growing primes, Section~\ref{ref:code-lattices:sec:guarded-fibers} gives a different family. Congruences on whole fibers bound the number of occupied coefficient blocks, and a run of further checks forces every shortest vector into one block of fixed size. The normalized squared minimum is at least \((2N)^{1/16}\) on an infinite family. Normalization divides the squared minimum by \((\det G)^{1/N}\).
 
 
+Two hypotheses give per-input shortest-vector bounds without a hull restriction. First suppose the input carries an isometric dyadic mark of fixed native rank and, for a fixed integer \(q\), lies between an unknown scaled cube and its multiple by \(q\). Let \(\gamma\) be the squared length of a cube axis. Every sublattice of the cube has squared determinant slope at least \(\gamma\), by integrality of its unscaled Gram determinant. The lattice contains all \(q\)-axes, so its minimum is at most \(q^2\gamma\le q^2s_1\), where \(s_1\) is the first canonical squared slope. The certified fixed-radius list therefore returns the complete first shell in zero-error expected quantum time \(2^{O_q(\log^2(2N))}\operatorname{poly}(S)\) at fixed native rank. The center is zero and a rational upper approximation to \(q^2s_1\) within a factor two suffices. This covers marked Construction~A at bounded composite moduli as well.
+
+Second, in the supplied evaluation coordinates of a prime-field Reed--Muller code of length \(N=p^m\), every order admits deterministic classical exact SVP in \(p^{O(p^2)}\operatorname{poly}(N)\) time. For order \(j\), membership requires the integer word to annihilate every monomial of degree below \(m(p-1)-j\) modulo \(p\). A shortest word has squared length at most \(p^2\) by the modulus axes, hence at most \(p^2\) nonzero coordinates. For \(m>4\), some linear map to \(\mathbb F_p^4\) separates that support, since the expected number of collisions is at most \(\binom{p^2}{2}/p^4<1\). Summing over its fibers preserves the norm of this word and all the required moments by polynomial pullback. Conversely, extension by zero on a fixed four-flat preserves the same tests. The algorithm consequently solves just the model on \(\min(m,4)\) variables with the original degree threshold, and embeds its answer. Enumerating at most \(p^2\) signed unit steps there covers every candidate. The affine projection argument also appears in \href{https://arxiv.org/abs/2612.06746}{Lou, Li and Wang, Lemma~3.1}.
+
+\paragraph{Small-index Barnes--Wall sublattices.}
+Let \(L\) have index \(I\le N^K\) in a supplied, rationally scaled Barnes--Wall model \(B\) of real rank \(N=2D\), where \(D=2^s\) and \(K\) is fixed. The complete first shell of \(L\) can be found deterministically in \(2^{O_K(\log^2(2N))}\operatorname{poly}(S)\) classical time. Normalize \(\mu(B)=D\). For fixed \(t>K\), the vectors
+\((1+i)^t{\bf1}_{\operatorname{graph}(A)}\), for binary linear maps \(A:\mathbb F_2^{s-t}\to\mathbb F_2^t\), are Barnes--Wall minima by the Reed--Muller inclusion in \href{https://arxiv.org/pdf/1112.1994\#page=10}{Grigorescu--Peikert, Facts~2.7--2.8}. Two graphs meet over \(\ker(A-A')\), of size \(2^{s-t-\operatorname{rank}(A-A')}\ge 2^{s-2t}\), so their words differ by squared length at most \(2(1-2^{-t})D\). In growing dimension there are \(2^{t(s-t)}>I\) graphs. Computing \(I+1\) labels modulo \(L\) gives a nonzero collision difference in this ball. Bounded dimensions use exact SVP directly.
+
+To list the whole origin ball through \(2(1-\delta)D\) for fixed \(\delta=2^{-t}\), try all \(D^2-1\) Pauli splittings. Their mean squared imbalance for a word of squared length \(q\) is \(q^2/(D+1)\). One split gives halves of squared lengths at most \((1-\delta)D\) and \((1-\delta)D+\sqrt D\), respectively. Recursively list the lighter half once in dimension \(D/2\). Given it, the partner lies in its coset modulo \((1+i)B_{s-1}\), of squared minimum \(D\) for the difference lattice. At sufficiently large \(D\), the partner's cap is at most \((1-\delta/2)D\), where all-center decoding is polynomial. Trying both orders and the polynomially many splittings costs a polynomial factor per level. Undo each split and filter by exact membership in \(L\). See \href{https://arxiv.org/html/2610.15288v1}{Cao--Hu--Huang--Yang, Sections~3--4}, and \href{https://arxiv.org/abs/1112.1994}{Grigorescu--Peikert, Theorems~1.2 and~1.4}.
+
+For a hidden ambient model and odd \(I\le N^K\), try all odd indices through \(N^K\) and test the only possible rational squared scale from the Gram determinant. In the resulting integral normalization the odd part of \(L^\#/L\) has order \(I^2\), since the standard model has power-of-two discriminant. Test subgroups of order \(I\) by enumerating at most \(\lfloor\log_2 I\rfloor\) generators. This costs \(\exp(O(\log^2(2I)))\operatorname{poly}(S)\) and includes \(B/L\). Run bounded isometry trials on the integral overlattices and repeat complete passes until an integral unimodular basis change gives exact Gram equality. This gives zero-error expected quantum time of the same order in \(N\) on the promised inputs. Rank \(4^j\) needs only the Gram. Rank \(2\cdot4^j\) also requires the transported standard complex structure and verification that the isometry preserves it \cite[Theorem~31.7(c) and Remark~41.7]{ref:code-lattices:galactic}.
+
+The supplied \href{https://arxiv.org/abs/1805.01196}{Hu--Nebe models} also give the complete first shell, even at large index. In either sandwich \(2B^\#\subseteq\Gamma\subseteq B\) or \(B\subseteq\Lambda\subseteq B^\#\), 2-modularity makes the inner minimum twice the outer minimum. List the outer lattice through this closed endpoint and filter. For the worst all-center list size \(L_s(C)\) at squared radius \(CD\), orient the closer half first. Its normalized cost \(a\le C\) and the partner's coset cost \(b\) satisfy \(a/2+b\le C\). Splitting at \(a=2C/3\) gives \(L_s(C)\le4L_{s-1}(C)L_{s-1}(2C/3)\). Two iterations in the radius argument take \(2\) to \(8/9\), where the list is polynomial. The recurrence and the output-sensitive decoder give \(2^{O(\log^3(2N))}\operatorname{poly}(S)\) classical time. See also the \href{https://arxiv.org/abs/2001.05907}{two-thirds split of Corlay--Boutros--Ciblat--Brunel}.
+
+There is a separate polynomial bound for sections of unbounded index. In a supplied standard Barnes--Wall frame, suppose the rational section is the direct sum of local spaces of rank at most \(u\) on parallel blocks (cosets of a binary subspace). A shortest word exists on at most three blocks. Indeed, four occupied block labels can be sent bijectively to \(\mathbb F_2^2\) by an affine map: prescribe it on an affine basis of the four points, respecting the parallelogram relation if there is one. Each cell indicator is quadratic on the binary coordinates, so its sign change preserves the Barnes--Wall lattice. Subtracting the sign-changed word puts twice its projection in the original section. If all four cells are occupied these four nonzero words have total squared norm four times the shortest grade, hence all four are shortest. Each has fewer occupied blocks. Enumerating triples of blocks and solving exact SVP on their saturated sections therefore finds one shortest word in \(2^{O(u)}\operatorname{poly}(S)\) time. This applies to the displayed parallel partition and includes the case of three occupied blocks.
+
 \section{Using one recovered cube}
 
 Let \(L\) denote the input lattice. Its dual \(L^\#\) consists of vectors pairing integrally with every element of \(L\) in the input metric. Then \(L+cpL^\#\) is the native lift of \(C+C^\perp\). Indeed, the unscaled dual of \(\Lambda(C)\), multiplied by \(p\), consists of the integral vectors whose residues annihilate \(C\). For a code with complementary dual (an LCD code), \(C+C^\perp=\F_p^N\). We obtain the ambient cube \(\Z^N\) in the written rational vector space. At rate one half, \((\det G)^{1/N}=cp\), so the sum can be computed before finding \(p\) or \(c\). The rational content of a matrix is the positive generator of the additive group spanned by its entries. The cube Gram has content \(c\), since a basis Gram for the ordinary cube is integral unimodular.
@@ -44331,13 +44465,13 @@ The second row covers \(\binom{1787}{763}^2>2^{3507}\) balanced masks with the g
 
 To reproduce the classical checks, run these commands from the repository root.
 \begin{verbatim}
-gp -q -f -s 256000000 experiments/hidden_hull_isometry.gp
-gp -q -f -s 256000000 experiments/small_hull_cube.gp
-gp -q -f -s 256000000 experiments/reversible_hidden_chart.gp
-gp -q -f -s 256000000 experiments/reversible_guarded_shell.gp
+gp -q -f -s 256000000 code/experiments/hidden_hull_isometry.gp
+gp -q -f -s 256000000 code/working-papers/hidden-code-lattices/announcement-package/experiments/small_hull_cube.gp
+gp -q -f -s 256000000 code/experiments/reversible_hidden_chart.gp
+gp -q -f -s 256000000 code/experiments/reversible_guarded_shell.gp
 \end{verbatim}
 
-A general concealed code may have a large hull, and for growing \(p\) its shortest vector may use many axes even after coordinates have been recovered. The finite bilinear-space search and the support bound address these distinct difficulties. A quasipolynomial algorithm for exact SVP on arbitrary fixed-ring-rank dyadic modules remains open.
+A general concealed code may have a large hull, and for growing \(p\) its shortest vector may use many axes even after coordinates have been recovered. The finite bilinear-space search and the support bound address these distinct difficulties. A uniform quasipolynomial algorithm for exact SVP on arbitrary fixed-ring-rank dyadic modules remains open.
 
 
 
