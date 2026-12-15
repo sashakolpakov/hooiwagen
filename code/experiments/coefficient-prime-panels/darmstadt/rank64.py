@@ -22,9 +22,10 @@ def positive_definite(matrix):
     return matrix == matrix.transpose() and all(c > 0 for c in (-matrix).charpoly().coeffs())
 
 
-def replay(instance, executable):
+def replay(instance, executable, cert=None):
     n = 64
-    cert = json.loads((HERE / "rank64.json").read_text())
+    if cert is None:
+        cert = json.loads((HERE / "rank64.json").read_text())
     data = instance.read_bytes()
     assert hashlib.sha256(data).hexdigest() == cert["input_sha256"]
     rows = [list(map(int, re.findall(rb"-?\d+", line))) for line in data.splitlines()[:n]]

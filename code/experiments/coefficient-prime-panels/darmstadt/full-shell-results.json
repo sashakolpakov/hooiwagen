@@ -1,0 +1,1287 @@
+{
+  "host": "Apple M5, macOS 26.4.1 arm64",
+  "compiler": "Apple clang 21.0.0, -O3 -std=c++17",
+  "library": "fplll 5.5.0",
+  "environment": {
+    "python": "3.14.6",
+    "python_flint": "0.9.0",
+    "numpy": "2.4.4",
+    "scipy": "1.17.1",
+    "gmp": "6.3.0",
+    "mpfr": "4.2.2"
+  },
+  "protocol": "One benchmark solver at a time on a shared host with other programs active. The small paired closed-ball tests start both workers from the original integer basis and include fresh Python process, common BKZ (20 or rank if smaller), original membership and signed-set checks. The squared cap is supplied to both. Both signs count; zero is excluded. No expected population is supplied to the traversal. Elapsed times are seconds.",
+  "downloadable_vector_archive_sha256": "458299fa428605bc3344dfd684f2a9ea925f5d23dac12ce82fa962a3cb1baec8",
+  "small_provenance": {
+    "backend": "default",
+    "sources": {
+      "count_panel.py": "31176fd4fdc606d1fec11ace68e639ae538152a16e340b971ddbf2c4603db7c9",
+      "public_forms.py": "e8f91a19a83da3d673e9b95ad119e86bae7bad5ce2c6e101230496691e92c0a2",
+      "fplll_ball.cpp": "55c010668c3060f3457b5c3e6730c0eb54c10613f4962c55175892753e495e77",
+      "closed_ball.cpp": "258950fa0e482d2d4213b93d4666781b1bf349b5f3aa822eb77affdd9c9412b0"
+    },
+    "binaries": {
+      "fplll_cli": "bf2989f727377cba26b4644efc1a0bd41eaec6a189c9a7a7584fb1f853ba6003",
+      "fplll_ball": "aae445f08184769e3baf44016e4166c0598ae0ef016486b025067df98cfc1b99",
+      "project_ball": "9d4c68a2ee20809e3197c69b292d8ef2e60d4fe2c0ddac53de0052aa609dcebe"
+    }
+  },
+  "small_paired_closed_balls": {
+    "official16": {
+      "rank": 16,
+      "cap": 1711513,
+      "input_sha256": "c1b428171dacd7306a2ae19e99d574fc89e30707ad439eab5032e7db2c3c03ea",
+      "basis_sha256": "6dee796faeaf1cee3baa1404d40a72615a2f38bb3fa847ad04317f7605edae33",
+      "grade_counts": {
+        "1711513": 32
+      },
+      "ball_sha256": "a56c81cccb78da7c111534937d8fecbe2e11a7d687a01b43ebf2010fa5c7f88a",
+      "signed_shortest": 32,
+      "population": 32,
+      "antipodal_pairs": 16,
+      "rotation_orbits": 1,
+      "squared_minimum": 1711513,
+      "shell_sha256": "a56c81cccb78da7c111534937d8fecbe2e11a7d687a01b43ebf2010fa5c7f88a",
+      "common_scale": 1,
+      "timing": {
+        "fplll": {
+          "wall_seconds": [
+            0.4350984999909997,
+            0.33691966626793146,
+            0.32188679184764624
+          ],
+          "median_seconds": 0.33691966626793146,
+          "enumerator_seconds": [
+            0.18611604208126664,
+            0.07788320817053318,
+            0.08184887515380979
+          ],
+          "checked_basis_seconds": [
+            0.09224462462589145,
+            0.09339729184284806,
+            0.0816297922283411
+          ],
+          "nodes": [
+            476,
+            476,
+            476
+          ],
+          "enumerator_input_sha256": "6dee796faeaf1cee3baa1404d40a72615a2f38bb3fa847ad04317f7605edae33"
+        },
+        "project": {
+          "wall_seconds": [
+            0.818643375299871,
+            0.255046833306551,
+            0.2760215406306088
+          ],
+          "median_seconds": 0.2760215406306088,
+          "enumerator_seconds": [
+            0.5688187079504132,
+            0.006813582964241505,
+            0.007026500068604946
+          ],
+          "checked_basis_seconds": [
+            0.08770875027403235,
+            0.08368249982595444,
+            0.09564520884305239
+          ],
+          "nodes": [
+            493,
+            493,
+            493
+          ],
+          "enumerator_input_sha256": "30e0875d192017775b9a4e4acc62c0f5bc856bc398f8817db333fde908dee3e2"
+        }
+      },
+      "fplll_proved_svp": [
+        {
+          "status": "complete",
+          "engine": "fplll-svp",
+          "repeat": 1,
+          "wall_seconds": 0.3228638325817883,
+          "checked_basis_seconds": 0.08501083310693502,
+          "task": "one_proved_shortest_vector",
+          "enumerator_input_sha256": "6dee796faeaf1cee3baa1404d40a72615a2f38bb3fa847ad04317f7605edae33",
+          "enumerator_seconds": 0.08357225032523274,
+          "squared_minimum": 1711513,
+          "optimality": "fplll proved SVP",
+          "explicit_words_returned": 1,
+          "returned_word": [
+            -379,
+            290,
+            243,
+            298,
+            293,
+            -108,
+            642,
+            -187,
+            -450,
+            71,
+            398,
+            -427,
+            195,
+            409,
+            -107,
+            162
+          ],
+          "returned_word_sha256": "6cc6c770f5401f97d24d027e8c2942a6b475223f650f9d06a8a3a41c28287a4d",
+          "symmetry": "signed cyclic rotations",
+          "distinct_symmetry_candidates": 32,
+          "symmetry_words_sha256": "a56c81cccb78da7c111534937d8fecbe2e11a7d687a01b43ebf2010fa5c7f88a",
+          "shell_completeness": "untested by this task"
+        },
+        {
+          "status": "complete",
+          "engine": "fplll-svp",
+          "repeat": 2,
+          "wall_seconds": 0.32720791595056653,
+          "checked_basis_seconds": 0.08709566714242101,
+          "task": "one_proved_shortest_vector",
+          "enumerator_input_sha256": "6dee796faeaf1cee3baa1404d40a72615a2f38bb3fa847ad04317f7605edae33",
+          "enumerator_seconds": 0.08031512517482042,
+          "squared_minimum": 1711513,
+          "optimality": "fplll proved SVP",
+          "explicit_words_returned": 1,
+          "returned_word": [
+            -379,
+            290,
+            243,
+            298,
+            293,
+            -108,
+            642,
+            -187,
+            -450,
+            71,
+            398,
+            -427,
+            195,
+            409,
+            -107,
+            162
+          ],
+          "returned_word_sha256": "6cc6c770f5401f97d24d027e8c2942a6b475223f650f9d06a8a3a41c28287a4d",
+          "symmetry": "signed cyclic rotations",
+          "distinct_symmetry_candidates": 32,
+          "symmetry_words_sha256": "a56c81cccb78da7c111534937d8fecbe2e11a7d687a01b43ebf2010fa5c7f88a",
+          "shell_completeness": "untested by this task"
+        },
+        {
+          "status": "complete",
+          "engine": "fplll-svp",
+          "repeat": 3,
+          "wall_seconds": 0.3191069168969989,
+          "checked_basis_seconds": 0.08157579135149717,
+          "task": "one_proved_shortest_vector",
+          "enumerator_input_sha256": "6dee796faeaf1cee3baa1404d40a72615a2f38bb3fa847ad04317f7605edae33",
+          "enumerator_seconds": 0.08285729214549065,
+          "squared_minimum": 1711513,
+          "optimality": "fplll proved SVP",
+          "explicit_words_returned": 1,
+          "returned_word": [
+            -379,
+            290,
+            243,
+            298,
+            293,
+            -108,
+            642,
+            -187,
+            -450,
+            71,
+            398,
+            -427,
+            195,
+            409,
+            -107,
+            162
+          ],
+          "returned_word_sha256": "6cc6c770f5401f97d24d027e8c2942a6b475223f650f9d06a8a3a41c28287a4d",
+          "symmetry": "signed cyclic rotations",
+          "distinct_symmetry_candidates": 32,
+          "symmetry_words_sha256": "a56c81cccb78da7c111534937d8fecbe2e11a7d687a01b43ebf2010fa5c7f88a",
+          "shell_completeness": "untested by this task"
+        }
+      ]
+    },
+    "official32": {
+      "rank": 32,
+      "cap": 2854632,
+      "input_sha256": "cdeefd5e6ddbc612781d11dbb9b49a2e0eacbf6acbfb3de46902be687dcffc06",
+      "basis_sha256": "1e6262faaec7cd9177da33e8ea1b37824b31c1cf801e7f8be5e7413a57d62f24",
+      "grade_counts": {
+        "2854632": 64
+      },
+      "ball_sha256": "f929b454a45087ce3dc63f1030d2c00221fd689751d1b84c61445cd44ec1f151",
+      "signed_shortest": 64,
+      "population": 64,
+      "antipodal_pairs": 32,
+      "rotation_orbits": 1,
+      "squared_minimum": 2854632,
+      "shell_sha256": "f929b454a45087ce3dc63f1030d2c00221fd689751d1b84c61445cd44ec1f151",
+      "common_scale": 1,
+      "timing": {
+        "fplll": {
+          "wall_seconds": [
+            0.450117208994925,
+            0.4283278752118349,
+            0.41638445807620883
+          ],
+          "median_seconds": 0.4283278752118349,
+          "enumerator_seconds": [
+            0.13860504096373916,
+            0.13323516678065062,
+            0.14104025019332767
+          ],
+          "checked_basis_seconds": [
+            0.12542533269152045,
+            0.11546583333984017,
+            0.11615816596895456
+          ],
+          "nodes": [
+            195960,
+            195960,
+            195960
+          ],
+          "enumerator_input_sha256": "1e6262faaec7cd9177da33e8ea1b37824b31c1cf801e7f8be5e7413a57d62f24"
+        },
+        "project": {
+          "wall_seconds": [
+            0.3295487081632018,
+            0.3416434586979449,
+            0.3137638750486076
+          ],
+          "median_seconds": 0.3295487081632018,
+          "enumerator_seconds": [
+            0.013746041804552078,
+            0.014106957707554102,
+            0.013781041838228703
+          ],
+          "checked_basis_seconds": [
+            0.11537412460893393,
+            0.1199409170076251,
+            0.11636724974960089
+          ],
+          "nodes": [
+            197621,
+            197621,
+            197621
+          ],
+          "enumerator_input_sha256": "e8fbc753f9b5cceb2b6391d0a12c9cc202b70c70be5b9a6edf9e6a8d689e504d"
+        }
+      },
+      "fplll_proved_svp": [
+        {
+          "status": "complete",
+          "engine": "fplll-svp",
+          "repeat": 1,
+          "wall_seconds": 0.39880941715091467,
+          "checked_basis_seconds": 0.12294612498953938,
+          "task": "one_proved_shortest_vector",
+          "enumerator_input_sha256": "1e6262faaec7cd9177da33e8ea1b37824b31c1cf801e7f8be5e7413a57d62f24",
+          "enumerator_seconds": 0.10991975013166666,
+          "squared_minimum": 2854632,
+          "optimality": "fplll proved SVP",
+          "explicit_words_returned": 1,
+          "returned_word": [
+            372,
+            -160,
+            -178,
+            -157,
+            91,
+            -24,
+            -195,
+            168,
+            -258,
+            60,
+            456,
+            136,
+            -577,
+            -668,
+            -132,
+            -261,
+            -201,
+            -505,
+            251,
+            89,
+            -161,
+            185,
+            -116,
+            -263,
+            -267,
+            441,
+            184,
+            26,
+            51,
+            593,
+            62,
+            480
+          ],
+          "returned_word_sha256": "e90b40ab6ae6c762cadea68a9ef931affacae8b9586ef225fa8ea4a410014764",
+          "symmetry": "signed cyclic rotations",
+          "distinct_symmetry_candidates": 64,
+          "symmetry_words_sha256": "f929b454a45087ce3dc63f1030d2c00221fd689751d1b84c61445cd44ec1f151",
+          "shell_completeness": "untested by this task"
+        },
+        {
+          "status": "complete",
+          "engine": "fplll-svp",
+          "repeat": 2,
+          "wall_seconds": 0.40902358293533325,
+          "checked_basis_seconds": 0.1197442077100277,
+          "task": "one_proved_shortest_vector",
+          "enumerator_input_sha256": "1e6262faaec7cd9177da33e8ea1b37824b31c1cf801e7f8be5e7413a57d62f24",
+          "enumerator_seconds": 0.10511199990287423,
+          "squared_minimum": 2854632,
+          "optimality": "fplll proved SVP",
+          "explicit_words_returned": 1,
+          "returned_word": [
+            372,
+            -160,
+            -178,
+            -157,
+            91,
+            -24,
+            -195,
+            168,
+            -258,
+            60,
+            456,
+            136,
+            -577,
+            -668,
+            -132,
+            -261,
+            -201,
+            -505,
+            251,
+            89,
+            -161,
+            185,
+            -116,
+            -263,
+            -267,
+            441,
+            184,
+            26,
+            51,
+            593,
+            62,
+            480
+          ],
+          "returned_word_sha256": "e90b40ab6ae6c762cadea68a9ef931affacae8b9586ef225fa8ea4a410014764",
+          "symmetry": "signed cyclic rotations",
+          "distinct_symmetry_candidates": 64,
+          "symmetry_words_sha256": "f929b454a45087ce3dc63f1030d2c00221fd689751d1b84c61445cd44ec1f151",
+          "shell_completeness": "untested by this task"
+        },
+        {
+          "status": "complete",
+          "engine": "fplll-svp",
+          "repeat": 3,
+          "wall_seconds": 0.37676270911470056,
+          "checked_basis_seconds": 0.12014237511903048,
+          "task": "one_proved_shortest_vector",
+          "enumerator_input_sha256": "1e6262faaec7cd9177da33e8ea1b37824b31c1cf801e7f8be5e7413a57d62f24",
+          "enumerator_seconds": 0.09744225023314357,
+          "squared_minimum": 2854632,
+          "optimality": "fplll proved SVP",
+          "explicit_words_returned": 1,
+          "returned_word": [
+            372,
+            -160,
+            -178,
+            -157,
+            91,
+            -24,
+            -195,
+            168,
+            -258,
+            60,
+            456,
+            136,
+            -577,
+            -668,
+            -132,
+            -261,
+            -201,
+            -505,
+            251,
+            89,
+            -161,
+            185,
+            -116,
+            -263,
+            -267,
+            441,
+            184,
+            26,
+            51,
+            593,
+            62,
+            480
+          ],
+          "returned_word_sha256": "e90b40ab6ae6c762cadea68a9ef931affacae8b9586ef225fa8ea4a410014764",
+          "symmetry": "signed cyclic rotations",
+          "distinct_symmetry_candidates": 64,
+          "symmetry_words_sha256": "f929b454a45087ce3dc63f1030d2c00221fd689751d1b84c61445cd44ec1f151",
+          "shell_completeness": "untested by this task"
+        }
+      ]
+    },
+    "d8-empty": {
+      "rank": 8,
+      "cap": 1,
+      "input_sha256": "74972d6cc2f70ce5d03ef9c399dd38c1a2e361dcc860759e0bc100e5dd1ca8b5",
+      "basis_sha256": "be1d3b4745916bd99adfc6f89d953b7c51c363a4b9b0ea4b3d118767df01ce0e",
+      "grade_counts": {},
+      "ball_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "signed_shortest": 0,
+      "population": 0,
+      "antipodal_pairs": 0,
+      "rotation_orbits": 0,
+      "squared_minimum": null,
+      "shell_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "common_scale": 8,
+      "timing": {
+        "fplll": {
+          "wall_seconds": [
+            0.3046571668237448,
+            0.32247620774433017,
+            0.3421483328565955
+          ],
+          "median_seconds": 0.32247620774433017,
+          "enumerator_seconds": [
+            0.07315645879134536,
+            0.07784337503835559,
+            0.06918962532654405
+          ],
+          "checked_basis_seconds": [
+            0.07623866619542241,
+            0.08555187471210957,
+            0.08325899997726083
+          ],
+          "nodes": [
+            16,
+            16,
+            16
+          ],
+          "enumerator_input_sha256": "8f80a0d9fa92f951de5be951f1ccfc97eac9ede5bffbe7e3530e591b56f1747d"
+        },
+        "project": {
+          "wall_seconds": [
+            0.24501012498512864,
+            0.24478366691619158,
+            0.24273637495934963
+          ],
+          "median_seconds": 0.24478366691619158,
+          "enumerator_seconds": [
+            0.005078417249023914,
+            0.008229415863752365,
+            0.007420000154525042
+          ],
+          "checked_basis_seconds": [
+            0.08014483330771327,
+            0.08195329084992409,
+            0.08042704220861197
+          ],
+          "nodes": [
+            24,
+            24,
+            24
+          ],
+          "enumerator_input_sha256": "425855248e7550393d4ab998b6fd35d3e1d988ef54eb2bf457c18172dba8cc7c"
+        }
+      }
+    },
+    "d8-first": {
+      "rank": 8,
+      "cap": 2,
+      "input_sha256": "74972d6cc2f70ce5d03ef9c399dd38c1a2e361dcc860759e0bc100e5dd1ca8b5",
+      "basis_sha256": "be1d3b4745916bd99adfc6f89d953b7c51c363a4b9b0ea4b3d118767df01ce0e",
+      "grade_counts": {
+        "2": 112
+      },
+      "ball_sha256": "711919a15b756c762903c5d9551a5b87318f0c75727b49e40188ba6b999a7fb3",
+      "signed_shortest": 112,
+      "population": 112,
+      "antipodal_pairs": 56,
+      "rotation_orbits": 7,
+      "squared_minimum": 2,
+      "shell_sha256": "711919a15b756c762903c5d9551a5b87318f0c75727b49e40188ba6b999a7fb3",
+      "common_scale": 8,
+      "timing": {
+        "fplll": {
+          "wall_seconds": [
+            0.31014658277854323,
+            0.30617070803418756,
+            0.3198096249252558
+          ],
+          "median_seconds": 0.31014658277854323,
+          "enumerator_seconds": [
+            0.07283591711893678,
+            0.07355875009670854,
+            0.0726925409398973
+          ],
+          "checked_basis_seconds": [
+            0.08465287508442998,
+            0.08089545788243413,
+            0.08781524980440736
+          ],
+          "nodes": [
+            186,
+            186,
+            186
+          ],
+          "enumerator_input_sha256": "8f80a0d9fa92f951de5be951f1ccfc97eac9ede5bffbe7e3530e591b56f1747d"
+        },
+        "project": {
+          "wall_seconds": [
+            0.23246433259919286,
+            0.2466546669602394,
+            0.2452067923732102
+          ],
+          "median_seconds": 0.2452067923732102,
+          "enumerator_seconds": [
+            0.00591266667470336,
+            0.0058295829221606255,
+            0.006205165758728981
+          ],
+          "checked_basis_seconds": [
+            0.07585212541744113,
+            0.08556129178032279,
+            0.08178787492215633
+          ],
+          "nodes": [
+            194,
+            194,
+            194
+          ],
+          "enumerator_input_sha256": "f3faa6988611adaff079e3251ae0cc644900959f1142f7237dd844458c10c77c"
+        }
+      },
+      "fplll_proved_svp": [
+        {
+          "status": "complete",
+          "engine": "fplll-svp",
+          "repeat": 1,
+          "wall_seconds": 0.3010231670923531,
+          "checked_basis_seconds": 0.07914558378979564,
+          "task": "one_proved_shortest_vector",
+          "enumerator_input_sha256": "be1d3b4745916bd99adfc6f89d953b7c51c363a4b9b0ea4b3d118767df01ce0e",
+          "enumerator_seconds": 0.07289341697469354,
+          "squared_minimum": 2,
+          "optimality": "fplll proved SVP",
+          "explicit_words_returned": 1,
+          "returned_word": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1
+          ],
+          "returned_word_sha256": "000907261715efdf1a03f28739228374b39bcadf89ea57b511c4c7604f733ad4",
+          "symmetry": "signed cyclic rotations",
+          "distinct_symmetry_candidates": 16,
+          "symmetry_words_sha256": "813316375c98f49dccaa6d22af701b2bacb19415b0f1ee26980f641241d73759",
+          "shell_completeness": "untested by this task"
+        },
+        {
+          "status": "complete",
+          "engine": "fplll-svp",
+          "repeat": 2,
+          "wall_seconds": 0.3196958745829761,
+          "checked_basis_seconds": 0.0830540843307972,
+          "task": "one_proved_shortest_vector",
+          "enumerator_input_sha256": "be1d3b4745916bd99adfc6f89d953b7c51c363a4b9b0ea4b3d118767df01ce0e",
+          "enumerator_seconds": 0.08324733283370733,
+          "squared_minimum": 2,
+          "optimality": "fplll proved SVP",
+          "explicit_words_returned": 1,
+          "returned_word": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1
+          ],
+          "returned_word_sha256": "000907261715efdf1a03f28739228374b39bcadf89ea57b511c4c7604f733ad4",
+          "symmetry": "signed cyclic rotations",
+          "distinct_symmetry_candidates": 16,
+          "symmetry_words_sha256": "813316375c98f49dccaa6d22af701b2bacb19415b0f1ee26980f641241d73759",
+          "shell_completeness": "untested by this task"
+        },
+        {
+          "status": "complete",
+          "engine": "fplll-svp",
+          "repeat": 3,
+          "wall_seconds": 0.324521167203784,
+          "checked_basis_seconds": 0.0916550001129508,
+          "task": "one_proved_shortest_vector",
+          "enumerator_input_sha256": "be1d3b4745916bd99adfc6f89d953b7c51c363a4b9b0ea4b3d118767df01ce0e",
+          "enumerator_seconds": 0.082889209035784,
+          "squared_minimum": 2,
+          "optimality": "fplll proved SVP",
+          "explicit_words_returned": 1,
+          "returned_word": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1
+          ],
+          "returned_word_sha256": "000907261715efdf1a03f28739228374b39bcadf89ea57b511c4c7604f733ad4",
+          "symmetry": "signed cyclic rotations",
+          "distinct_symmetry_candidates": 16,
+          "symmetry_words_sha256": "813316375c98f49dccaa6d22af701b2bacb19415b0f1ee26980f641241d73759",
+          "shell_completeness": "untested by this task"
+        }
+      ]
+    },
+    "d8-boundary": {
+      "rank": 8,
+      "cap": 4,
+      "input_sha256": "74972d6cc2f70ce5d03ef9c399dd38c1a2e361dcc860759e0bc100e5dd1ca8b5",
+      "basis_sha256": "be1d3b4745916bd99adfc6f89d953b7c51c363a4b9b0ea4b3d118767df01ce0e",
+      "grade_counts": {
+        "4": 1136,
+        "2": 112
+      },
+      "ball_sha256": "8c7828a50a05b634553176e237562cc96583a7fc22c5d56b771621f828d08300",
+      "signed_shortest": 112,
+      "population": 1248,
+      "antipodal_pairs": 56,
+      "rotation_orbits": 7,
+      "squared_minimum": 2,
+      "shell_sha256": "711919a15b756c762903c5d9551a5b87318f0c75727b49e40188ba6b999a7fb3",
+      "common_scale": 8,
+      "timing": {
+        "fplll": {
+          "wall_seconds": [
+            0.3643467081710696,
+            0.33958820812404156,
+            0.32623437512665987
+          ],
+          "median_seconds": 0.33958820812404156,
+          "enumerator_seconds": [
+            0.08308333298191428,
+            0.08347524981945753,
+            0.08221795782446861
+          ],
+          "checked_basis_seconds": [
+            0.08748841611668468,
+            0.08618262503296137,
+            0.08118641609326005
+          ],
+          "nodes": [
+            1398,
+            1398,
+            1398
+          ],
+          "enumerator_input_sha256": "8f80a0d9fa92f951de5be951f1ccfc97eac9ede5bffbe7e3530e591b56f1747d"
+        },
+        "project": {
+          "wall_seconds": [
+            0.26124704210087657,
+            0.2645435002632439,
+            0.2637218339368701
+          ],
+          "median_seconds": 0.2637218339368701,
+          "enumerator_seconds": [
+            0.006900124717503786,
+            0.0066177500411868095,
+            0.0055963750928640366
+          ],
+          "checked_basis_seconds": [
+            0.08707299968227744,
+            0.08655954105779529,
+            0.08755700010806322
+          ],
+          "nodes": [
+            1406,
+            1406,
+            1406
+          ],
+          "enumerator_input_sha256": "6ac926cd34fe19f308a7dd9e3a3e0a46a509688cf09bde142c71c292c53deb2c"
+        }
+      }
+    },
+    "official16-seed1": {
+      "rank": 16,
+      "cap": 1810804,
+      "input_sha256": "2a6f21a43fac3659ddc75a0d0c629e6b34dd0576c6be8de409c599801e88dc93",
+      "basis_sha256": "a02f3f5db0fc1113f4b18a56b7b08f21f5f96e94fcffe63b30338af806c82d82",
+      "grade_counts": {
+        "1810804": 32
+      },
+      "ball_sha256": "5863327f047b83344e8f8ab12b2943538c99702733640b5d36a7bb643831a14e",
+      "signed_shortest": 32,
+      "population": 32,
+      "antipodal_pairs": 16,
+      "rotation_orbits": 1,
+      "squared_minimum": 1810804,
+      "shell_sha256": "5863327f047b83344e8f8ab12b2943538c99702733640b5d36a7bb643831a14e",
+      "common_scale": 1,
+      "timing": {
+        "fplll": {
+          "wall_seconds": [
+            0.32666291715577245
+          ],
+          "median_seconds": 0.32666291715577245,
+          "enumerator_seconds": [
+            0.07756299991160631
+          ],
+          "checked_basis_seconds": [
+            0.09127445798367262
+          ],
+          "nodes": [
+            552
+          ],
+          "enumerator_input_sha256": "a02f3f5db0fc1113f4b18a56b7b08f21f5f96e94fcffe63b30338af806c82d82"
+        },
+        "project": {
+          "wall_seconds": [
+            0.265966041944921
+          ],
+          "median_seconds": 0.265966041944921,
+          "enumerator_seconds": [
+            0.007971666753292084
+          ],
+          "checked_basis_seconds": [
+            0.089028290938586
+          ],
+          "nodes": [
+            569
+          ],
+          "enumerator_input_sha256": "572b19a3de144d6d5a318ecf40dde6e0320b3cf8ad0cfcd591f445f2bb884f71"
+        }
+      }
+    },
+    "official16-seed2": {
+      "rank": 16,
+      "cap": 1676248,
+      "input_sha256": "0b5f0288a1a516a6d5cce47e40b589fd9e037094f8d478cdebd3c0f4befb5177",
+      "basis_sha256": "2a12b8d91805f4e8ef8d4cf9b979031b3f108b66ec6a18dfaab1cd807e1c6eed",
+      "grade_counts": {
+        "1676248": 32
+      },
+      "ball_sha256": "dec04d9a3b504ae475ef7a2262cf1c642f525824341b7cbb820bc9ef3645959c",
+      "signed_shortest": 32,
+      "population": 32,
+      "antipodal_pairs": 16,
+      "rotation_orbits": 1,
+      "squared_minimum": 1676248,
+      "shell_sha256": "dec04d9a3b504ae475ef7a2262cf1c642f525824341b7cbb820bc9ef3645959c",
+      "common_scale": 1,
+      "timing": {
+        "fplll": {
+          "wall_seconds": [
+            0.32119070878252387
+          ],
+          "median_seconds": 0.32119070878252387,
+          "enumerator_seconds": [
+            0.08518187515437603
+          ],
+          "checked_basis_seconds": [
+            0.08143241703510284
+          ],
+          "nodes": [
+            369
+          ],
+          "enumerator_input_sha256": "2a12b8d91805f4e8ef8d4cf9b979031b3f108b66ec6a18dfaab1cd807e1c6eed"
+        },
+        "project": {
+          "wall_seconds": [
+            0.28334362525492907
+          ],
+          "median_seconds": 0.28334362525492907,
+          "enumerator_seconds": [
+            0.007063374854624271
+          ],
+          "checked_basis_seconds": [
+            0.0987248751334846
+          ],
+          "nodes": [
+            388
+          ],
+          "enumerator_input_sha256": "c762d94afc8c017be4a1cbdd02231643d665325afe29ecaa311b15de5a6f914b"
+        }
+      }
+    },
+    "official16-seed3": {
+      "rank": 16,
+      "cap": 1732211,
+      "input_sha256": "4f444fa4952c954b59bdb0cc6f4a33bfb778bba229beb718780d307757657ff1",
+      "basis_sha256": "2f0e084601b1ac532184d3629657bd2f6d7579f7fd8e67fda12899e310723c59",
+      "grade_counts": {
+        "1732211": 32
+      },
+      "ball_sha256": "ba68247ba18a3e4da0894576eff0d92b7807278f8e66dd17d1dccaaea86e5acf",
+      "signed_shortest": 32,
+      "population": 32,
+      "antipodal_pairs": 16,
+      "rotation_orbits": 1,
+      "squared_minimum": 1732211,
+      "shell_sha256": "ba68247ba18a3e4da0894576eff0d92b7807278f8e66dd17d1dccaaea86e5acf",
+      "common_scale": 1,
+      "timing": {
+        "fplll": {
+          "wall_seconds": [
+            0.4767394158989191
+          ],
+          "median_seconds": 0.4767394158989191,
+          "enumerator_seconds": [
+            0.0729789580218494
+          ],
+          "checked_basis_seconds": [
+            0.07928358390927315
+          ],
+          "nodes": [
+            596
+          ],
+          "enumerator_input_sha256": "2f0e084601b1ac532184d3629657bd2f6d7579f7fd8e67fda12899e310723c59"
+        },
+        "project": {
+          "wall_seconds": [
+            0.2409832919947803
+          ],
+          "median_seconds": 0.2409832919947803,
+          "enumerator_seconds": [
+            0.005833915900439024
+          ],
+          "checked_basis_seconds": [
+            0.08408208284527063
+          ],
+          "nodes": [
+            619
+          ],
+          "enumerator_input_sha256": "bc03c9a636a192a3ba31169a10c7b0130cb4d50a23e00ed003d5ae30fc47a270"
+        }
+      }
+    },
+    "official32-seed1": {
+      "rank": 32,
+      "cap": 2799709,
+      "input_sha256": "857f77f21be325a8fb7863a98fa07b9a2e93f2667bfbffaf3e3bb0164a12114b",
+      "basis_sha256": "25abbf416c83eebf759aace93c85bc075bab7ee2399cd79b2a2a3f48d13706cf",
+      "grade_counts": {
+        "2799709": 64
+      },
+      "ball_sha256": "66a516a250a8dd842848d4b65a569d3e81bb04c8dbf86faaeeb1bd042d375527",
+      "signed_shortest": 64,
+      "population": 64,
+      "antipodal_pairs": 32,
+      "rotation_orbits": 1,
+      "squared_minimum": 2799709,
+      "shell_sha256": "66a516a250a8dd842848d4b65a569d3e81bb04c8dbf86faaeeb1bd042d375527",
+      "common_scale": 1,
+      "timing": {
+        "fplll": {
+          "wall_seconds": [
+            0.4192232908681035
+          ],
+          "median_seconds": 0.4192232908681035,
+          "enumerator_seconds": [
+            0.12926662527024746
+          ],
+          "checked_basis_seconds": [
+            0.12009366601705551
+          ],
+          "nodes": [
+            159110
+          ],
+          "enumerator_input_sha256": "25abbf416c83eebf759aace93c85bc075bab7ee2399cd79b2a2a3f48d13706cf"
+        },
+        "project": {
+          "wall_seconds": [
+            0.3105615000240505
+          ],
+          "median_seconds": 0.3105615000240505,
+          "enumerator_seconds": [
+            0.01430945796892047
+          ],
+          "checked_basis_seconds": [
+            0.11380504071712494
+          ],
+          "nodes": [
+            160365
+          ],
+          "enumerator_input_sha256": "9183b13e9cfca6243c6d5f16f3f76b54391ada215274472c293eaac435a48b01"
+        }
+      }
+    },
+    "official32-seed2": {
+      "rank": 32,
+      "cap": 2862166,
+      "input_sha256": "0ed7ddc5f5a3afd8ba0a01fb421e5339dc2491b6c6220bead52b923fdde7b40c",
+      "basis_sha256": "6d0cc482f95426d11d73529ececf3bb3d113684803d10b327b80929af4645f2a",
+      "grade_counts": {
+        "2862166": 64
+      },
+      "ball_sha256": "f6ad505785631b12540d774d61b2c5bd9a8a1ab1cbdcb88dc837bcb039d6574f",
+      "signed_shortest": 64,
+      "population": 64,
+      "antipodal_pairs": 32,
+      "rotation_orbits": 1,
+      "squared_minimum": 2862166,
+      "shell_sha256": "f6ad505785631b12540d774d61b2c5bd9a8a1ab1cbdcb88dc837bcb039d6574f",
+      "common_scale": 1,
+      "timing": {
+        "fplll": {
+          "wall_seconds": [
+            0.408460458740592
+          ],
+          "median_seconds": 0.408460458740592,
+          "enumerator_seconds": [
+            0.1286579999141395
+          ],
+          "checked_basis_seconds": [
+            0.12212816718965769
+          ],
+          "nodes": [
+            189850
+          ],
+          "enumerator_input_sha256": "6d0cc482f95426d11d73529ececf3bb3d113684803d10b327b80929af4645f2a"
+        },
+        "project": {
+          "wall_seconds": [
+            0.3073907089419663
+          ],
+          "median_seconds": 0.3073907089419663,
+          "enumerator_seconds": [
+            0.014372791163623333
+          ],
+          "checked_basis_seconds": [
+            0.11161220911890268
+          ],
+          "nodes": [
+            191480
+          ],
+          "enumerator_input_sha256": "acd55225d1d681400666c0e409309d80da60e0d675a94f7c08bce1eedb66a6dd"
+        }
+      }
+    },
+    "official32-seed3": {
+      "rank": 32,
+      "cap": 2690107,
+      "input_sha256": "1b4d38f392fd697423d2facb76af4d18e128dc64c70ef5a0b7f69d62923e727a",
+      "basis_sha256": "dca80fb9176209f9763903672565337b78bb47d186709f20d1843ed648fe0912",
+      "grade_counts": {
+        "2690107": 64
+      },
+      "ball_sha256": "e86c37748640b7ad98d5732a0003c188dd537ee3e4b1e50463bd6e198a6840df",
+      "signed_shortest": 64,
+      "population": 64,
+      "antipodal_pairs": 32,
+      "rotation_orbits": 1,
+      "squared_minimum": 2690107,
+      "shell_sha256": "e86c37748640b7ad98d5732a0003c188dd537ee3e4b1e50463bd6e198a6840df",
+      "common_scale": 1,
+      "timing": {
+        "fplll": {
+          "wall_seconds": [
+            0.3925928343087435
+          ],
+          "median_seconds": 0.3925928343087435,
+          "enumerator_seconds": [
+            0.12231829203665257
+          ],
+          "checked_basis_seconds": [
+            0.1148086660541594
+          ],
+          "nodes": [
+            125539
+          ],
+          "enumerator_input_sha256": "dca80fb9176209f9763903672565337b78bb47d186709f20d1843ed648fe0912"
+        },
+        "project": {
+          "wall_seconds": [
+            0.29905075021088123
+          ],
+          "median_seconds": 0.29905075021088123,
+          "enumerator_seconds": [
+            0.011026917025446892
+          ],
+          "checked_basis_seconds": [
+            0.11046575009822845
+          ],
+          "nodes": [
+            126567
+          ],
+          "enumerator_input_sha256": "7449046b4afceaaf043ab2fdce5d343d0ba9617575f422f9eed6c70f7124674f"
+        }
+      }
+    }
+  },
+  "small_cold_one_vector_and_shell": {
+    "protocol": "Separate fresh portable public_compare.py replay, without supplied minimum, three alternating workers per method. Compare within each row; archive public-svp-results.json records an earlier driver and timings.",
+    "ranks": {
+      "16": {
+        "fplll": {
+          "seconds": [
+            0.38780191680416465,
+            0.3418029579333961,
+            0.3545787092298269
+          ],
+          "explicit_signed_per_trial": [
+            1,
+            1,
+            1
+          ],
+          "orbit_candidates_per_trial": 32,
+          "squared_minimum": 1711513,
+          "complete_shell": false,
+          "rotated_candidates_sha256": "a56c81cccb78da7c111534937d8fecbe2e11a7d687a01b43ebf2010fa5c7f88a"
+        },
+        "project": {
+          "seconds": [
+            0.5406122077256441,
+            0.26432349998503923,
+            0.2956045838072896
+          ],
+          "explicit_signed_per_trial": [
+            32,
+            32,
+            32
+          ],
+          "orbit_candidates_per_trial": 32,
+          "squared_minimum": 1711513,
+          "complete_shell": true,
+          "rotated_candidates_sha256": "a56c81cccb78da7c111534937d8fecbe2e11a7d687a01b43ebf2010fa5c7f88a"
+        }
+      },
+      "32": {
+        "fplll": {
+          "seconds": [
+            0.39448029082268476,
+            0.40060108294710517,
+            0.3980889171361923
+          ],
+          "explicit_signed_per_trial": [
+            1,
+            1,
+            1
+          ],
+          "orbit_candidates_per_trial": 64,
+          "squared_minimum": 2854632,
+          "complete_shell": false,
+          "rotated_candidates_sha256": "f929b454a45087ce3dc63f1030d2c00221fd689751d1b84c61445cd44ec1f151"
+        },
+        "project": {
+          "seconds": [
+            0.5613558748736978,
+            0.36023866618052125,
+            0.3599308328703046
+          ],
+          "explicit_signed_per_trial": [
+            64,
+            64,
+            64
+          ],
+          "orbit_candidates_per_trial": 64,
+          "squared_minimum": 2854632,
+          "complete_shell": true,
+          "rotated_candidates_sha256": "f929b454a45087ce3dc63f1030d2c00221fd689751d1b84c61445cd44ec1f151"
+        }
+      }
+    }
+  },
+  "rank64": {
+    "input_sha256": "d21f6ff96cfcc14326d50c2d468d2998f74b81620ed4b181b80a261c2ed33826",
+    "public_shell_sha256": "fb031fd68efc460f5a5057095f09ffc50a9bb5f6f533676f235f07492f0ee75b",
+    "current_project": {
+      "status": "complete",
+      "returncode": 0,
+      "wall_seconds": 179.1615673750639,
+      "limit_seconds": 600,
+      "compile_flags": [
+        "-O3",
+        "-mcpu=native",
+        "-std=c++17"
+      ],
+      "executable_sha256": "a9f086b65ea52cb9fb323c132c342e3fc14d91240fd3232d2cb16c448c2fc952",
+      "input_sha256": "d21f6ff96cfcc14326d50c2d468d2998f74b81620ed4b181b80a261c2ed33826",
+      "sources": {
+        "orbit.cpp": "535cce0a64f4c0048b0fdbbca067e5835e7cdd874b9c11c7a85f0dccec57377a",
+        "rank64.py": "8cdd3068d89cc6f3cc649258e25051485e818c0d7fe1dc3ac1a7b53d29e52dd4",
+        "public_compare.py": "d7ec584d5ac601ad0eb2a94c34d8f666ad301c81f919a470dc473199bee769a0",
+        "public_forms.py": "e8f91a19a83da3d673e9b95ad119e86bae7bad5ce2c6e101230496691e92c0a2",
+        "rank64.json": "dea54743429b118f0d3099448cbc5e4cdf63322790a725bc734f0229280febbb"
+      },
+      "squared_minimum": 4906283,
+      "shell_size": 128,
+      "shell_sha256": "fb031fd68efc460f5a5057095f09ffc50a9bb5f6f533676f235f07492f0ee75b",
+      "nodes": 3247613667,
+      "leaves": 96,
+      "fit_width": 40,
+      "cpu_seconds": 123.37626699999998
+    },
+    "input": "Official seed zero, conductor 128; public vector and verified original reduced basis. Excludes original basis generation, download and compilation. Rank 64 is one signed rotation orbit.",
+    "preprocessing": {
+      "seconds": 2.3097886671312153,
+      "selection": "Minimum suffix-volume score on public reduced basis, unimodular orbit insertions and progressive BKZ-32/40/45/50. All seven candidate bases checked against HNF.",
+      "selected_file_sha256": "d83ed033c7b80ba6e48c8a7335196fbebef6eeaac61b8fc45e2eca4b202a4113",
+      "archive_record_sha256": "9e658c59195f4190b375e8d31de3738200e9b5eafcc4957c7a33a73f876bbf9e"
+    },
+    "raw_fplll": {
+      "protocol": "One worker, installed default backend, complete unpruned closed ball. Clocks start after separately timed basis selection. First binary had no progress callback. A timeout provides no count from that run.",
+      "source_sha256": "56c87b2aefca1ad04fe6e91c1d33b96ef16f99d52eed1038c21279e8af642fcd",
+      "executable_sha256": "a3384d4a5acb989d3311479d19aabbb3b4e5f0dc0e88f36d5ed7a77fdfee99b0",
+      "trials": [
+        {
+          "task": "empty",
+          "cap": 2800000,
+          "limit_seconds": 120,
+          "status": "complete",
+          "wall_seconds": 16.008181625045836,
+          "nodes": 518620314,
+          "half_count": 0,
+          "signed_count": 0,
+          "leaf_callbacks": 0,
+          "error_bound": 152.067,
+          "vector_digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "histogram": {}
+        },
+        {
+          "task": "shell",
+          "cap": 4906283,
+          "limit_seconds": 600,
+          "status": "timeout",
+          "wall_seconds": 600.0056294156238
+        }
+      ]
+    },
+    "raw_separate_progress_trial": {
+      "status": "timeout",
+      "engine": "fplll",
+      "repeat": 1,
+      "wall_seconds": 60.00718487519771,
+      "input_sha256": "d21f6ff96cfcc14326d50c2d468d2998f74b81620ed4b181b80a261c2ed33826",
+      "basis_sha256": "d83ed033c7b80ba6e48c8a7335196fbebef6eeaac61b8fc45e2eca4b202a4113",
+      "rank": 64,
+      "common_scale": 1,
+      "cap": 4906283,
+      "checked_basis_seconds": 0.006411083973944187,
+      "verified_pairs_observed": 3,
+      "verified_signed_words_observed": 6,
+      "observed_words_sha256": "f243a5c1e104ac66252013c46991b5190592ce1e87bc3feab04bd4622a2b5d05",
+      "signed_words_observed_by_adapter_seconds": {
+        "1": 2,
+        "10": 4,
+        "30": 4
+      },
+      "observations": [
+        {
+          "elapsed_ms": 875,
+          "sha256_of_vector": "3cef403ea8aec18adb7802164bbe5f0c29ce75d15c146ca5f9d9acc9a6615f6a"
+        },
+        {
+          "elapsed_ms": 7643,
+          "sha256_of_vector": "a2772e050fa0029b5b4f0c8b76277cf7714fa75c3d8a54dd7134f4da9a1e726d"
+        },
+        {
+          "elapsed_ms": 40521,
+          "sha256_of_vector": "62b9f0db7c4d7de7b0fb8559186d8b5628f4cf3a8c247635d56aff73ce788509"
+        }
+      ],
+      "words_after_signed_rotations": 128
+    },
+    "structure_assisted_fplll": {
+      "status": "timeout",
+      "exit_code": -9,
+      "limit_seconds": 300,
+      "wall_seconds": 300.01634937524796,
+      "backend": "native",
+      "compiler": "C++17 -O3",
+      "binary_sha256": "aae445f08184769e3baf44016e4166c0598ae0ef016486b025067df98cfc1b99",
+      "fplll_ball.cpp_sha256": "55c010668c3060f3457b5c3e6730c0eb54c10613f4962c55175892753e495e77",
+      "orbit_fplll_ball.py_sha256": "a83d707940e01550fcfa3fa7c5acdcc565013ab90b7772c59708fba2347cb027",
+      "public_forms.py_sha256": "e8f91a19a83da3d673e9b95ad119e86bae7bad5ce2c6e101230496691e92c0a2",
+      "diagnostics_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "fit": {
+        "mixture": [
+          1,
+          2
+        ],
+        "mixture_menu": [
+          {
+            "a": 1,
+            "b": 1,
+            "log_volume_sum": 25.212637566493527
+          },
+          {
+            "a": 1,
+            "b": 2,
+            "log_volume_sum": 23.939835921577085
+          },
+          {
+            "a": 1,
+            "b": 3,
+            "log_volume_sum": 27.013397420496883
+          },
+          {
+            "a": 1,
+            "b": 4,
+            "log_volume_sum": 31.422603725667084
+          },
+          {
+            "a": 2,
+            "b": 1,
+            "log_volume_sum": 27.301959280047285
+          },
+          {
+            "a": 3,
+            "b": 1,
+            "log_volume_sum": 28.119724399810153
+          }
+        ],
+        "lifted_bkz": {
+          "returncode": 0,
+          "original_log_volume_sum": 23.939835921577085,
+          "reduced_log_volume_sum": 23.895250795652487,
+          "selected": "bkz40",
+          "transform_sha256": "b9c80149b9f58e263d731eb60c7a287b552906a9424f503c1d9d1894e5ff87ec",
+          "strategies_sha256": "f516b0a6f0c580cff72e1e2c3562c44dc6f17e8f99613e9e4020e35481b27a18",
+          "seconds": 0.30693058436736465
+        },
+        "original_cap": 4906283,
+        "ellipsoid_cap": 26340406287400960,
+        "prepared_input_sha256": "806d90893d84a7e04a11164aceac0f2118f8a8ee6ffaf0e6b9939ba5a8dda268",
+        "fit_cap": 4906283,
+        "fitted_width": 40,
+        "weight_source": "recomputed from the supplied basis and public word",
+        "weight_sha256": "29eef245146a199f73ae3936158f245ffb02703a71106c28edf4da5be8d646d9",
+        "saved_weights_match": true,
+        "fit_seconds": 1.4601448751054704,
+        "setup_seconds": 3.047027749940753
+      },
+      "verified_projected_signed_observed": 0,
+      "verified_projected_words_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "words_after_signed_rotations": 0
+    }
+  },
+  "source_record_sha256": {
+    "public-svp-smoke": "1cb886d4a8231f26018149bb92b857ef633cc4c677611b1cf6f403f3a84eb89b",
+    "official16": "50a600471a55eba4f6776ad632bc3c43939409cc08d6dd7919ecc3bf12787f62",
+    "official32": "2939aa2d86b27f47e71b901ecbd28e205096fc276e90bf436fdd789a8d07eab8",
+    "d8-empty": "3fb0459972f9f923e5d953cd0fb59a81d1ebee07bb0e4714575d36dfc6c1f067",
+    "d8-first": "b00e43114bc559b262c614df79df75e02c7fcaad16e0c62f29e908f7e25491df",
+    "d8-boundary": "92bdca28a66cc7fab41f2a633b4559ed131f541bbf4a30919e103c74a6813cbd",
+    "official16-seed1": "8c495a57da893d392cfa94a30649b1afec55a2b6d971836c9fbb2ad5d5226081",
+    "official16-seed2": "95f701220d8e1cb2c2c0c016ddfd673f5968cfcca00d383a914b89f4c8f2a974",
+    "official16-seed3": "e81989d3071e02b00eee4437ce5cfb667a0dba988af2cd685d5549381f023643",
+    "official32-seed1": "913488d997cf03dc538467d8e754ade60315470e2e4e8db9767e9075ff260371",
+    "official32-seed2": "0d5251e4bcf6fd542daa2220c1ab59de21949afa85fdf38ecb22ede56caa4923",
+    "official32-seed3": "d3eb3d0438adf9c00abc430199de3e658340b65ab617b717882a4fba334eec28",
+    "rank64-progress": "ff28234a075f2a0ec30b4d0827d120df765fd4f9464c8a96adf4ca773079653b"
+  }
+}

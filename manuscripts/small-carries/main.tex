@@ -1402,16 +1402,48 @@ These times cover search alone. At such small squared lengths the
 direct support search has few coefficients to assign.
 \href{https://github.com/sashakolpakov/hooiwagen/blob/main/code/experiments/coefficient-prime-panels/prime-low-controls.json}{Four low-height controls.}
 
-On the official Darmstadt rank-64, conductor-128 ideal (seed zero),
-all 128 signed rotations of the public word of squared length
-\(4{,}906{,}283\) comprise the shortest shell. A second triangular form
-whose rotation average lies below the true Gram prunes the search while
-retaining a representative of every orbit. At rank 256 the coefficient
+\paragraph{Official Darmstadt ideals.}
+For seed zero and cyclotomic index twice the rank, each complete-shell
+count includes both signs. Wall times are in seconds on an Apple M5.
+The two counters used the same squared cap. The one-vector
+\texttt{fplll} 5.5.0 call proves optimality without a supplied cap.
+\begin{center}
+\begin{tabular}{r r r r r r}
+Rank & Squared minimum & Signed count & \texttt{fplll} one & \texttt{fplll} all & Our search, all \\
+\hline
+16 & 1,711,513 & 32 & 0.323 & 0.337 & 0.276 \\
+32 & 2,854,632 & 64 & 0.399 & 0.428 & 0.330 \\
+64 & 4,906,283 & 128 & timeout 240 & timeout 600 & 179.16
+\end{tabular}
+\end{center}
+At ranks 16 and 32 the entries are three-run medians from the official
+bases. At rank 64 all searches started with the public candidate and a
+verified reduced basis. The Euclidean \texttt{fplll} counter spent a
+further 2.31 seconds selecting a basis before its single timed search.
+A separate 60-second \texttt{fplll} run logged three antipodal pairs, the first
+0.875 seconds after launching the counter. Rotating one member gives 128
+candidates.
+The orbit average of our second triangular form is bounded by the
+original Gram, so at least one representative of every orbit through
+the cap survives. Fitting the form, exhausting the traversal, checking
+the original norms and expanding signed rotations certified all 128
+shortest vectors in the public orbit. A companion \texttt{fplll} search
+using the same orbit inequality reached a 300-second limit, including
+3.05 seconds to fit the form and select and reduce its ellipsoid.
+Both counters also agreed on all shortest vectors at ranks 16 and 32
+for seeds 1, 2 and 3. On \(D_8\), rotating one proved shortest vector
+gives 16 of the 112. The complete searches recovered all seven signed
+orbits in 0.310 seconds with \texttt{fplll} and 0.245 seconds with
+the integer traversal.
+\href{https://github.com/sashakolpakov/hooiwagen/blob/main/code/experiments/coefficient-prime-panels/darmstadt/README.md}{Inputs, run records and reproduction instructions.}
+\href{https://github.com/sashakolpakov/hooiwagen/blob/main/code/experiments/coefficient-prime-panels/darmstadt/shortest-vectors.json.gz}{Complete signed vector lists.}
+
+At rank 256 the coefficient
 norm and two compatible ideal-class tests give a floor of
 \(1{,}193{,}729\). The packing upper bound is \(33{,}499{,}932\).
 \href{https://github.com/sashakolpakov/hooiwagen/blob/main/code/experiments/coefficient-prime-panels/README.md#darmstadt-challenge-ideals}{Original inputs, certificates and replay instructions.}
 
-The computations use integer or rational arithmetic and serve as finite checks on the proofs. The ideal theorem takes an ordinary power-basis ideal as input. The uniform quasipolynomial complexity of exact SVP for unrestricted fixed-rank modules over the same rings remains open.
+The original norms and the orbit inequalities are checked in integer or rational arithmetic. The ideal theorem takes an ordinary power-basis ideal as input. The uniform quasipolynomial complexity of exact SVP for unrestricted fixed-rank modules over the same rings remains open.
 
 \section{Shortest vectors for a uniform ring multiplier}\label{sec:uniform-graph}
 \noindent\emph{Reference destination:} \href{https://github.com/sashakolpakov/hooiwagen/blob/main/manuscripts/reference/main.pdf#nameddest=ref:decoding-theory:sec:uniform-graph}{Shortest vectors for a uniform ring multiplier}.

@@ -1,0 +1,328 @@
+{
+  "scope": "Measured on the official seed-zero coefficient instances, with one public fplll proved-SVP output and a complete signed-shell certificate as separate tasks. Each trial is a fresh process. Original measurements used the recorded implementation digests. The public driver replays the same algorithms.",
+  "cpu": "Apple M5",
+  "platform": "macOS-26.4.1-arm64-arm-64bit-Mach-O",
+  "fplll": "fplll 5.5.0",
+  "compiler": "Apple clang version 21.0.0 (clang-2100.1.1.101)",
+  "flags": "-O3 -mcpu=native -std=c++17",
+  "excluded": [
+    "network download",
+    "one-time compiler invocation"
+  ],
+  "inputs": {
+    "16": {
+      "input_sha256": "c1b428171dacd7306a2ae19e99d574fc89e30707ad439eab5032e7db2c3c03ea",
+      "conductor": 32,
+      "seed": 0,
+      "source": "https://www.latticechallenge.org/ideallattice-challenge/generator.php",
+      "source_form": {
+        "dimension": 32,
+        "seed": 0,
+        "sent": "true"
+      },
+      "squared_minimum": 1711513,
+      "shell_size": 32,
+      "shell_sha256": "a56c81cccb78da7c111534937d8fecbe2e11a7d687a01b43ebf2010fa5c7f88a",
+      "timeout_seconds": 60,
+      "starting_data": "Original HNF only; each timed process reruns BKZ."
+    },
+    "32": {
+      "input_sha256": "cdeefd5e6ddbc612781d11dbb9b49a2e0eacbf6acbfb3de46902be687dcffc06",
+      "conductor": 64,
+      "seed": 0,
+      "source": "https://www.latticechallenge.org/ideallattice-challenge/generator.php",
+      "source_form": {
+        "dimension": 64,
+        "seed": 0,
+        "sent": "true"
+      },
+      "squared_minimum": 2854632,
+      "shell_size": 64,
+      "shell_sha256": "f929b454a45087ce3dc63f1030d2c00221fd689751d1b84c61445cd44ec1f151",
+      "timeout_seconds": 60,
+      "starting_data": "Original HNF only; each timed process reruns BKZ."
+    },
+    "64": {
+      "input_sha256": "d21f6ff96cfcc14326d50c2d468d2998f74b81620ed4b181b80a261c2ed33826",
+      "conductor": 128,
+      "seed": 0,
+      "source": "https://www.latticechallenge.org/ideallattice-challenge/download/ideallatticedim64.zip",
+      "candidate_source": "https://www.latticechallenge.org/ideallattice-challenge/solution.php?id=249&filename=alphasvphalloffame.txt",
+      "squared_minimum": 4906283,
+      "shell_size": 128,
+      "shell_sha256": "fb031fd68efc460f5a5057095f09ffc50a9bb5f6f533676f235f07492f0ee75b",
+      "timeout_seconds": 240,
+      "starting_data": "Original HNF plus a verified stored reduced basis and the public candidate. Initial reduction is excluded. Profile fitting, exact checks and method-specific processing are included."
+    }
+  },
+  "source_digests": {
+    "64": {
+      "orbit.cpp": "535cce0a64f4c0048b0fdbbca067e5835e7cdd874b9c11c7a85f0dccec57377a",
+      "rank64.py": "44573176872c5520f43c8a5f67b06b685f84a076ca210c7b23b2a7d264aa7a2d",
+      "fit.py": "1ebd38170c670eaa942927d1cb772c453ddb4b88f678474429c0626e5f8a05b1",
+      "verify.py": "c8e1fa86daad3aa8db747bdf1f9e8b621e51f687c0fa909fa09661ae8d6d7969",
+      "comparison_driver": "1a6902655365c86c1a061864f7a806e10a8273ad8f3766a2fc751a83749f85dd"
+    },
+    "16_32": {
+      "raw_controls.py": "a7378c52c8f780f284ad134d33a3d5e64230ebae3ebede87658c6b7e12693e4a",
+      "verify.py": "c8e1fa86daad3aa8db747bdf1f9e8b621e51f687c0fa909fa09661ae8d6d7969",
+      "enumerate.cpp": "258950fa0e482d2d4213b93d4666781b1bf349b5f3aa822eb77affdd9c9412b0"
+    }
+  },
+  "trial_record_sha256": {
+    "64": "a42144074eea93a916752db489047b5f8f32f8b577b5694b44731a92ade833f3",
+    "16_32": "88f189d518fbe5176b0a582a1ea7e855e20e66d4f217d06954df587638ca3ae4"
+  },
+  "trials": [
+    {
+      "dimension": 16,
+      "arm": "fplll",
+      "repeat": 1,
+      "total_seconds": 0.4020905001088977,
+      "bkz_seconds": 0.13542666705325246,
+      "bkz_exit_code": 0,
+      "initial_row_squared": 1711513,
+      "bkz_sha256": "3470757c1ca8fde971ca575f641b114844202b082000918a6c703dddf4ce2661",
+      "squared_minimum": 1711513,
+      "shell_size": null,
+      "shell_sha256": null,
+      "nodes": null
+    },
+    {
+      "dimension": 16,
+      "arm": "project",
+      "repeat": 1,
+      "total_seconds": 0.5407271659933031,
+      "bkz_seconds": 0.08110687509179115,
+      "bkz_exit_code": 0,
+      "initial_row_squared": 1711513,
+      "bkz_sha256": "3470757c1ca8fde971ca575f641b114844202b082000918a6c703dddf4ce2661",
+      "squared_minimum": 1711513,
+      "shell_size": 32,
+      "shell_sha256": "a56c81cccb78da7c111534937d8fecbe2e11a7d687a01b43ebf2010fa5c7f88a",
+      "nodes": 493
+    },
+    {
+      "dimension": 16,
+      "arm": "project",
+      "repeat": 2,
+      "total_seconds": 0.25884929206222296,
+      "bkz_seconds": 0.08093395875766873,
+      "bkz_exit_code": 0,
+      "initial_row_squared": 1711513,
+      "bkz_sha256": "3470757c1ca8fde971ca575f641b114844202b082000918a6c703dddf4ce2661",
+      "squared_minimum": 1711513,
+      "shell_size": 32,
+      "shell_sha256": "a56c81cccb78da7c111534937d8fecbe2e11a7d687a01b43ebf2010fa5c7f88a",
+      "nodes": 493
+    },
+    {
+      "dimension": 16,
+      "arm": "fplll",
+      "repeat": 2,
+      "total_seconds": 0.3163715419359505,
+      "bkz_seconds": 0.0806859158910811,
+      "bkz_exit_code": 0,
+      "initial_row_squared": 1711513,
+      "bkz_sha256": "3470757c1ca8fde971ca575f641b114844202b082000918a6c703dddf4ce2661",
+      "squared_minimum": 1711513,
+      "shell_size": null,
+      "shell_sha256": null,
+      "nodes": null
+    },
+    {
+      "dimension": 16,
+      "arm": "fplll",
+      "repeat": 3,
+      "total_seconds": 0.3670207089744508,
+      "bkz_seconds": 0.07685029180720448,
+      "bkz_exit_code": 0,
+      "initial_row_squared": 1711513,
+      "bkz_sha256": "3470757c1ca8fde971ca575f641b114844202b082000918a6c703dddf4ce2661",
+      "squared_minimum": 1711513,
+      "shell_size": null,
+      "shell_sha256": null,
+      "nodes": null
+    },
+    {
+      "dimension": 16,
+      "arm": "project",
+      "repeat": 3,
+      "total_seconds": 0.25188408279791474,
+      "bkz_seconds": 0.07200179202482104,
+      "bkz_exit_code": 0,
+      "initial_row_squared": 1711513,
+      "bkz_sha256": "3470757c1ca8fde971ca575f641b114844202b082000918a6c703dddf4ce2661",
+      "squared_minimum": 1711513,
+      "shell_size": 32,
+      "shell_sha256": "a56c81cccb78da7c111534937d8fecbe2e11a7d687a01b43ebf2010fa5c7f88a",
+      "nodes": 493
+    },
+    {
+      "dimension": 32,
+      "arm": "fplll",
+      "repeat": 1,
+      "total_seconds": 0.364522916264832,
+      "bkz_seconds": 0.11127416603267193,
+      "bkz_exit_code": 8,
+      "initial_row_squared": 2854632,
+      "bkz_sha256": "2a6cd860452f0f4c4fa6f726bb2ef04993eef3daf745e76624c6169a49206b71",
+      "squared_minimum": 2854632,
+      "shell_size": null,
+      "shell_sha256": null,
+      "nodes": null
+    },
+    {
+      "dimension": 32,
+      "arm": "project",
+      "repeat": 1,
+      "total_seconds": 0.3385202079080045,
+      "bkz_seconds": 0.11109316674992442,
+      "bkz_exit_code": 8,
+      "initial_row_squared": 2854632,
+      "bkz_sha256": "2a6cd860452f0f4c4fa6f726bb2ef04993eef3daf745e76624c6169a49206b71",
+      "squared_minimum": 2854632,
+      "shell_size": 64,
+      "shell_sha256": "f929b454a45087ce3dc63f1030d2c00221fd689751d1b84c61445cd44ec1f151",
+      "nodes": 197621
+    },
+    {
+      "dimension": 32,
+      "arm": "project",
+      "repeat": 2,
+      "total_seconds": 0.33681391598656774,
+      "bkz_seconds": 0.113711416721344,
+      "bkz_exit_code": 8,
+      "initial_row_squared": 2854632,
+      "bkz_sha256": "2a6cd860452f0f4c4fa6f726bb2ef04993eef3daf745e76624c6169a49206b71",
+      "squared_minimum": 2854632,
+      "shell_size": 64,
+      "shell_sha256": "f929b454a45087ce3dc63f1030d2c00221fd689751d1b84c61445cd44ec1f151",
+      "nodes": 197621
+    },
+    {
+      "dimension": 32,
+      "arm": "fplll",
+      "repeat": 2,
+      "total_seconds": 0.3551789168268442,
+      "bkz_seconds": 0.10776570858433843,
+      "bkz_exit_code": 8,
+      "initial_row_squared": 2854632,
+      "bkz_sha256": "2a6cd860452f0f4c4fa6f726bb2ef04993eef3daf745e76624c6169a49206b71",
+      "squared_minimum": 2854632,
+      "shell_size": null,
+      "shell_sha256": null,
+      "nodes": null
+    },
+    {
+      "dimension": 32,
+      "arm": "fplll",
+      "repeat": 3,
+      "total_seconds": 0.35707512497901917,
+      "bkz_seconds": 0.11232679197564721,
+      "bkz_exit_code": 8,
+      "initial_row_squared": 2854632,
+      "bkz_sha256": "2a6cd860452f0f4c4fa6f726bb2ef04993eef3daf745e76624c6169a49206b71",
+      "squared_minimum": 2854632,
+      "shell_size": null,
+      "shell_sha256": null,
+      "nodes": null
+    },
+    {
+      "dimension": 32,
+      "arm": "project",
+      "repeat": 3,
+      "total_seconds": 0.31321291718631983,
+      "bkz_seconds": 0.10741804214194417,
+      "bkz_exit_code": 8,
+      "initial_row_squared": 2854632,
+      "bkz_sha256": "2a6cd860452f0f4c4fa6f726bb2ef04993eef3daf745e76624c6169a49206b71",
+      "squared_minimum": 2854632,
+      "shell_size": 64,
+      "shell_sha256": "f929b454a45087ce3dc63f1030d2c00221fd689751d1b84c61445cd44ec1f151",
+      "nodes": 197621
+    },
+    {
+      "dimension": 64,
+      "arm": "fplll",
+      "status": "timeout",
+      "wall_seconds": 240.00575141608715,
+      "exit_code": -9,
+      "log": [
+        {
+          "step": "common",
+          "public_cap": 4906283,
+          "official_sha256": "d21f6ff96cfcc14326d50c2d468d2998f74b81620ed4b181b80a261c2ed33826",
+          "prepared_basis_sha256": "6ad7335d7df929dad9364828337d4c3ddd8cd75c244b184eb6cd8d20db43c491"
+        },
+        {
+          "step": "bkz",
+          "command": [
+            "fplll",
+            "-a",
+            "bkz",
+            "-b",
+            "32",
+            "-bkzmaxloops",
+            "4",
+            "-of",
+            "b"
+          ],
+          "seconds": 0.47113287495449185,
+          "bkz_return": 8,
+          "bkz_stderr": "Failure: loops limit exceeded in BKZ\n",
+          "index_replaced": 62,
+          "post_bkz_shortest_row_squared": 4906283,
+          "bkz_basis_sha256": "a778cae1a0d9d86e8e4932c1847d779b7455a382449fe6ea84b8a460cbca6721"
+        },
+        {
+          "step": "exact-search",
+          "command": [
+            "fplll",
+            "-a",
+            "svp",
+            "-m",
+            "proved",
+            "-of",
+            "s"
+          ]
+        }
+      ],
+      "stderr": ""
+    },
+    {
+      "dimension": 64,
+      "arm": "orbit",
+      "status": "completed",
+      "wall_seconds": 187.28846154129133,
+      "exit_code": 0,
+      "log": [
+        {
+          "step": "common",
+          "public_cap": 4906283,
+          "official_sha256": "d21f6ff96cfcc14326d50c2d468d2998f74b81620ed4b181b80a261c2ed33826",
+          "prepared_basis_sha256": "6ad7335d7df929dad9364828337d4c3ddd8cd75c244b184eb6cd8d20db43c491"
+        },
+        {
+          "step": "fitted",
+          "seconds": 6.224446666892618,
+          "profile_reproduced": true,
+          "selected_width": 40
+        },
+        {
+          "step": "verified",
+          "squared_minimum": 4906283,
+          "shell_size": 128,
+          "shell_sha256": "fb031fd68efc460f5a5057095f09ffc50a9bb5f6f533676f235f07492f0ee75b",
+          "nodes": 3247613667,
+          "leaves": 96
+        }
+      ],
+      "stderr": ""
+    }
+  ],
+  "compilation_seconds": {
+    "small": 0.7658287920057774,
+    "64": 1.151242250110954
+  }
+}
