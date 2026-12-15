@@ -1,0 +1,80 @@
+\section{Reading a marked Gram in coordinates}
+\label{filter-reader-coordinates}
+
+\paragraph{How to form the first ideal.}
+Write \(X=\zeta_{2n}\), let \(S\) be its supplied matrix and put
+\(\langle b,c\rangle=b^tGc\). Each pair of input basis vectors gives
+an element of \(R_n=\mathbb Z[X]/(X^n+1)\) by the formula
+\[
+ h_{ij}=\sum_{k=0}^{n-1}\langle e_i,S^ke_j\rangle X^k.
+\]
+To see what the calculation measures, choose any nonzero rational
+vector \(b\) and identify \(S^k b\) with \(X^k\) for \(0\le k<n\).
+These vectors are a rational basis because \(X^n+1\) is irreducible.
+Writing the input lattice in this basis gives the fractional ideal \(I\),
+a full integer lattice in \(K_n\) stable under multiplication by \(X\).
+If \(e_i\) maps to \(x_i\), then \(h_{ij}=\alpha x_i\bar x_j\).
+Indeed the average of \(X^j\) vanishes for \(0<|j|<n\), so
+\(\operatorname{av}(tX^{-k})\) extracts the coefficient of \(X^k\)
+in \(t\). Applying this to \(t=\alpha x_i\bar x_j\) gives precisely
+the displayed inner product. The integer span of all these products
+is \(V=\alpha I\bar I\), since the \(x_i\) form an integer basis of
+\(I\). Thus the coefficient columns of the \(h_{ij}\) give a basis for
+\(V\) by Hermite normal form, even when a generator of \(I\) is unknown.
+The ideal quotient \(U/W\) consists of those field elements \(t\)
+for which \(tW\subseteq U\). At a promised outer level \(V=(f)W\)
+with \(\tau W=W\), since the remaining value ideal extends from the
+field fixed by \(\tau\). Thus \(W\) cancels in \(V/\tau V\).
+
+\paragraph{A degree-sixteen input.}
+Number the input vectors \(e_0,\ldots,e_{15}\). The scalar action is
+\[
+ S e_0=e_1+e_2,\qquad S e_i=e_{i+1}\ (1\le i<15),\qquad
+ S e_{15}=-e_0+e_1.
+\]
+On indices \(1,\ldots,15\), the Gram matrix is tridiagonal with
+diagonal \(7\) and adjacent entries \(2\). The nonzero entries of its
+first row are \(G_{00}=18\), \(G_{01}=9\), \(G_{02}=2\) and
+\(G_{0,15}=-2\), with the first column given by symmetry.
+Take \(b=e_0\). From \(S e_0=(1+S)e_1\) we read
+\(e_i\leftrightarrow X^i/(1+X)\) for \(1\le i\le15\) and
+\(e_0-e_1\leftrightarrow 1/(1+X)\). Hence \(I=(1+X)^{-1}R_{16}\).
+Writing \(\theta=X+X^{-1}\), the Gram correlations of \(e_0\) give
+\[
+ \alpha=h_{00}=18+11\theta+2(X^2+X^{-2})
+              =(2+\theta)(7+2\theta).
+\]
+As \((1+X)(1+X^{-1})=2+\theta\), the value ideal is
+\((7+2\theta)R_{16}\). Both real factors of \(\alpha\) are positive
+at every embedding.
+
+Here \(\tau X=-X\) and the integral numerator \(P\) equals
+\((7+2\theta)R_{16}\). The minimal polynomial of \(\theta\) is
+\(F(t)=\bigl((t^2-2)^2-2\bigr)^2-2\), by three successive doublings of the
+angle. The real quotient has cardinality
+\(D=2^8 F(-7/2)=2{,}718{,}689\), and \(-\theta\) has integer
+residue \(r=1{,}359{,}348\) in this quotient. The reconstruction bound is \(H=13\).
+Since \(2r-D=7\), winding one recovers \((A,B)=(7,2)\).
+For the other odd windings one can use \(t_0=2,\ t_1=-r\) and
+\(t_{j+1}=t_1t_j-t_{j-1}\pmod D\) to compute
+\(t_j=X^j+X^{-j}\pmod P\).
+Testing \(A\equiv -t_jB\pmod D\) in the same box for
+\(j=3,5,7,9,11,13,15\) leaves only \((j,A,B)=(15,7,-2)\).
+It gives the same field element, since \(X^{15}+X^{-15}=-\theta\).
+
+After division by the recovered filter the form on \(I\) is
+\(q_0(x)=\operatorname{av}(|(1+X)x|^2)\). Put \(c=(1+X)^{-1}\).
+For the half-field \(E=\mathbb Q(X^2)\), the generator
+\(u=c/\tau c=(1-X)/(1+X)\) acts by \(u\tau(cz)=c\tau z\).
+The fixed lattice is therefore \(c\mathbb Z[X^2]\), and its rotation
+by \(X\) supplies the odd powers. In these two blocks \(q_0\) is just
+the sum of squared integer coefficients. The child has minimum one
+attained by the sixteen signed even monomials \(\pm cX^{2j}\)
+for \(0\le j<8\). With the filter restored, a pure child minimum
+costs \(7\), and the mixed-block lower bound is \(2\cdot7-3\cdot2=8\).
+Thus the complete shell, written in the original input basis, is
+\[
+       \{\pm(e_0-e_1)\}\ \cup\ \{\pm e_i:1\le i\le15\}.
+\]
+For instance \(q(e_0-e_1)=18-2\cdot9+7=7\). All 32 vectors are
+accounted for by the two block positions.

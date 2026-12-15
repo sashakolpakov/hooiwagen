@@ -122,6 +122,133 @@ For our filter distribution, \eqref{eq:filter-spectrum} gives the conjugates of 
 \]
 For every returned sum require total positivity and \(zR_0=W_0\), then set \(h'=z/(1+1/y)\). Test \(h'R=V\) and use \cite[Theorem~1.3]{lensil} on \(I\) to find \(v'\) with \(v'R=I\) and \(v'\bar v'=h'/\alpha\), when one exists. Both identities are checked in the original ideal. The rotations of a verified \(v'\) give an integral basis for the physical enumeration of Section~\ref{sec:random-principal-probability} \cite{fp}. All ideal operations, factorizations and Gram constructions cost polynomial time in their written data at fixed \(d\). There are at most 127 ratio roots and one fixed-parameter decoding call per root. The quantum routines may report failure and can be repeated. The successful lists and the subsequent basis checks thus give the stated fixed-rank time bound without assuming that a candidate generator itself is shortest.
 
+\subsection{From the given basis back to the given lattice}
+
+Here is the change of coordinates implicit in the marked input.
+Write the input lattice as \(\mathbb Z^n\) with squared length
+\(q(x)=x^{\mathsf T}Gx\). Choose any nonzero integral column \(e\) and set
+\[
+ T=(e,Je,\ldots,J^{n-1}e).
+\]
+Its columns are independent since the minimal polynomial of \(J\) is
+\(X^n+1\), irreducible over \(\mathbb Q\). Identify a power-basis column
+\(u\) with the field element it represents. The map \(u\mapsto Tu\)
+now sends multiplication by \(\zeta\) to \(J\). The exact domain of the
+integral words is \(I=T^{-1}\mathbb Z^n\). Computing the pairing on
+\(e,J^ke\) gives the coefficients of \(\alpha\) in this chart. The
+choice of \(e\) requires no information about the sampled polynomial.
+
+An ideal has many generators. Replacing a generator \(v\) by
+\(v\varepsilon\), for a unit \(\varepsilon\in R^\times\), changes
+its squared length from \(\av h\) to
+\(\av(h\varepsilon\bar\varepsilon)\), and leaves its ideal and its
+shortest shell fixed. Section~\ref{sec:acquisition} finds candidates
+for the value \(h\) as follows. The certified filtration computation
+on a polynomial lattice gives a polynomial over \(K\) having the true
+ratio \(y=h/\tau h\) as a root whenever
+\eqref{eq:acq-ratio-bound} holds. For each retained root, the
+smaller-field decoder receives an ideal and a rational center. A
+successful call returns every ideal element in its guaranteed ball,
+including the true sum \(z=h+\tau h\) under the distance bound in
+Proposition~\ref{prop:acq-sum}. Both quantum operations can signal
+failure and be retried \cite[Definition~9.8, Corollary~9.9 and
+Theorem~B(a)]{galactic}. The sampler these results use is supplied by
+\cite[Corollary~1.5 and Lemma~9.6(c)]{galactic}.
+
+Each pair \((y,z)\) proposes \(w=z/((1+1/y)\alpha)\).
+After checking total positivity and \(I\bar I=wR\), the deterministic
+algorithm of \cite[Theorem~1.3]{lensil} decides in polynomial time
+whether some \(v\) generates \(I\) and has \(v\bar v=w\), and produces
+one when it exists. With \(c=Tv\), form the integral matrix
+\(F=(c,Jc,\ldots,J^{n-1}c)\). The identity \(I=vR\) gives
+\(\lvert\det F\rvert=1\). Consequently integer columns enumerated in
+\(H=F^{\mathsf T}GF\) return to the original basis simply by
+\(u\mapsto Fu\). The axis cap \(q(c)\) contains a nonzero word.
+Enumerating all words through that cap, discarding zero and keeping
+all ties at the smallest grade certifies the answer. Any verified
+generator for which the cost test in
+Section~\ref{sec:random-principal-probability} passes suffices.
+
+This distinction matters for the time bound. The distribution of
+the hidden generator is used to prove that a fast basis will be found
+on a fraction \(1-o(1)\) of draws. The solver checks its enumeration
+cost from the diagonals of \(H\) and \(H^{-1}\) on the basis it
+actually finds. One may interleave the repeated quantum passes with
+ordinary exact enumeration in the given basis through
+\(\min_i G_{ii}\), alternating equal numbers of computation steps.
+This also terminates on exceptional nonzero inputs and costs at most
+a constant factor on the good ones. A bound on the mean over the draw
+itself requires control of the exceptional costs. The sparse ternary
+argument in Section~\ref{sec:sparse-ternary} obtains such control by
+charging the search to the actual support size.
+
+\subsection{An ideal specified by one congruence}
+
+Take \(R=\mathbb Z[X]/(X^4+1)\) with the coefficient norm, and give
+the solver the lattice
+\[
+ I=\{u\in R:u(-2)\equiv0\pmod {17}\}.
+\]
+Evaluation is well-defined since \((-2)^4+1=17\), and maps onto
+\(\mathbb Z/17\mathbb Z\). For the calculation on paper, take
+\(f=2+\zeta\). Its field norm is \(17\), so the inclusion \(fR\subset I\)
+and equality of indices give \(I=fR\). With \(s=\zeta+\zeta^{-1}\) we
+have \(s^2=2\) and \(\tau s=-s\). In the given coefficient metric,
+\[
+ h=5+2s,\qquad y=\frac{5+2s}{5-2s}=\frac{33+20s}{17},
+ \qquad z=10 .
+\]
+The denominator illustrates why the first stage works in the
+fractional ideal \(A=V/(\tau V)\). Here \(17\in A=yR\) since
+\(17/y=(5-2s)^2\in R\), and \((y-17)/y=-32+20s\in2R\).
+Thus \(17+2A\) is the required residue class. The geometric mean
+\(\GM(1+y)=10/\sqrt{17}\) makes the logarithm of the left side of
+\eqref{eq:acq-ratio-bound} less than \(-16\) at \(d=128\).
+On this branch \((1+1/y)V=10R\). Its contraction to \(\mathbb Z[i]\)
+is \(10\mathbb Z[i]\). Taking the center \(40/3\) puts the sum at
+distance \(10/3\) from the center, inside the guaranteed radius
+\(200/21\). The list also contains \(20\); the check that the sum
+generates \(10\mathbb Z[i]\) discards it. The recovered value
+\(z/(1+1/y)=5+2s\) therefore admits
+the generator \(2+\zeta\).
+
+The original congruence gives a short independent check of the
+entire output. A word with coefficients in \(\{0,\pm1\}\) evaluates
+at \(-2\) to an integer of absolute value at most \(15\). If the word
+is nonzero, its largest power of two outweighs the sum of the
+smaller powers, so it misses the congruence. Through squared length
+five, every other word has a single coefficient \(\pm2\) and at most
+one further coefficient \(\pm1\). A lone \(\pm2\) misses. For two
+coefficients the cancellation must match twice one of
+\(1,-2,4,-8\) to another entry up to sign modulo \(17\).
+These four entries lie in distinct sign classes, and \((-2)^4=-1\)
+modulo \(17\). The resulting words are precisely
+\(\{\pm\zeta^j(2+\zeta):0\le j<4\}\), all of squared length five.
+Multiplying \(2+\zeta\) by the unit \(1+s\) gives another generator of this ideal, with
+squared length \(\av((5+2s)(1+s)^2)=23\).
+
+\paragraph{Why the smaller-field radius uses a second moment.}
+In the example the conjugates of \(z\) coincide. In the sparse argument
+of Section~\ref{sec:sparse-ternary}, their dispersion also enters:
+the average squared distance to a scalar \(b\) is
+\(\av z^2-2b\av z+b^2\). Here is the moment estimate for that calculation.
+Write \(k=n\theta\), \(H_\omega=|f(\omega)/\sqrt{k}|^2\), and
+\(D_\omega=H_\omega+H_{-\omega}\). Suppose \(k\ge\log^2 n\).
+In the expansion of \(\mathbb E|f(\omega)/\sqrt{k}|^6\), an index
+occurring only once gives zero. Terms with \(j\) distinct indices, for
+\(1\le j\le3\), contribute in absolute value at most
+\(O(n^j\theta^j/k^3)\), since the factors have bounded modulus and each
+distinct coefficient must be nonzero. Hence
+\(\sup_\omega\mathbb E D_\omega^3=O(1)\).
+The joint Gaussian limit proved in that section applies to the bounded
+test \(\min(D_\omega^2,M^2)\). The expected tail lost from its empirical
+average is at most \(\mathbb E\av D_\omega^3/M=O(1/M)\).
+Letting \(M\) increase gives \(\av D_\omega^2\to6\) in probability,
+the second moment of the sum of two independent mean-one exponentials.
+Together with \(\av D_\omega\to2\), this justifies the variance used
+in the radius test. At these densities conditioning on a nonzero
+sample preserves the limit because \(\Pr(f=0)\le e^{-k}\).
+
 \section{The typical spectrum and the cost of exact enumeration}
 \label{sec:random-principal-probability}
 \noindent\emph{Reference destination:} \href{https://github.com/sashakolpakov/hooiwagen/blob/main/manuscripts/reference/main.pdf#nameddest=ref:random-principal-ideals:sec:random-principal-probability}{The typical spectrum and the cost of exact enumeration}.

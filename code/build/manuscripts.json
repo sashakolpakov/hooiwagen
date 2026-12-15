@@ -23,6 +23,10 @@
       "title": "Small Carries, Large Moduli",
       "engine": "pdflatex",
       "source": "exact-decoding.tex",
+      "reader_section": {
+        "source": "power-gadget/standalone-reader.tex",
+        "before": "\\section{The congruence as a family of hyperplanes}"
+      },
       "baseline_pdf": "exact-decoding.pdf"
     },
     {
@@ -30,6 +34,10 @@
       "title": "Code Lattices Without Coordinates",
       "engine": "pdflatex",
       "source": "hidden-code-lattices/shortest-vectors-without-the-coordinates.tex",
+      "reader_section": {
+        "source": "hidden-code-lattices/standalone-reader.tex",
+        "before": "\\begin{theorem}\\label{thm:code-isometry}"
+      },
       "baseline_pdf": "hidden-code-lattices/shortest-vectors-without-the-coordinates.pdf"
     },
     {
@@ -44,6 +52,10 @@
       "title": "Inside a Random Principal Ideal",
       "engine": "pdflatex",
       "source": "random-principal-ideals/paper.tex",
+      "reader_section": {
+        "source": "random-principal-ideals/standalone-reader.tex",
+        "before": "\\section{The typical spectrum and the cost of exact enumeration}"
+      },
       "baseline_pdf": "random-principal-ideals/inside-a-random-principal-ideal.pdf"
     },
     {
@@ -51,6 +63,10 @@
       "title": "Reading a Cyclotomic Filter from Its Ideal",
       "engine": "pdflatex",
       "source": "hidden-trinomial-tower/reading-cyclotomic-filters.tex",
+      "reader_section": {
+        "source": "hidden-trinomial-tower/standalone-reader.tex",
+        "before": "\\section{Scope, prior work and"
+      },
       "baseline_pdf": "hidden-trinomial-tower/reading-cyclotomic-filters.pdf"
     }
   ],

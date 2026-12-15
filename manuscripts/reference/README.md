@@ -4,7 +4,7 @@
 
 [Read the PDF](main.pdf) · [Standalone TeX](main.tex)
 
-The collected reference: 47 working chapters plus complete chapters on exact decoding, short cyclotomic balls, code lattices, random principal ideals and filter reconstruction.
+The reference collects 47 working chapters and six specialist chapters. For a first reading, printed pages 1–4 give the results, the open exact-search question and the benchmark summary. Section 48.8 (printed pages 484–486 in the repository PDF) gives the detailed comparisons, including the official Darmstadt ideals. For a single topic, start with its [focused article](../README.md).
 
 Edit the [working chapters](../../notes/advent-2026-working/README.md) or the [TeX sources](../../notes/manuscript/src/); the [crosswalk](../../notes/manuscript/CONSOLIDATION_MAP.json) records their destinations. `main.tex` is generated from those sources. All required TeX is included in the downloadable file.
 

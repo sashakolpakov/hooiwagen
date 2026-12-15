@@ -33,6 +33,78 @@ Let \(C\) be a \(k\)-dimensional linear subspace of \(\F_p^N\) with the standard
 \]
 A presentation is a rational Gram matrix \(G=cB^{\mathsf T}B\), where the columns of the unknown \(B\) form an integral basis of \(\Lambda(C)\) and \(c>0\) is a rational squared scale. In the two-input search lattice isomorphism problem (Search-LIP), we seek an integral change of basis carrying one Gram matrix to the other. The code, its coordinate axes, and its hull \(H=C\cap C^\perp\) are hidden. Write \(h=\dim H\) and \(K_p(h)=\prod_{i=1}^h(1+p^i)\), with empty product one.
 
+\paragraph{From a Gram matrix to a codeword and back.}
+In the written basis the lattice is \(L=\Z^N\) with pairing
+\(u^{\mathsf T}Gv\). Its dual in this metric is \(L^\#=G^{-1}\Z^N\):
+a rational vector pairs integrally with every input column precisely
+when multiplying it by \(G\) gives an integer column. The unknown
+ambient coordinate axes can therefore have rational entries in the
+written basis. If their columns form \(E\), the checks for a compatible
+cube at squared scale \(c\) are
+\[
+ E^{\mathsf T}GE=cI,\qquad pE\Z^N\subseteq L\subseteq E\Z^N .
+\]
+In these axes the recovered code is \((E^{-1}L)\bmod p\).
+An integer coordinate word \(x\) belongs to its lift exactly when
+\(u=Ex\) is integral; this \(u\) is the vector returned to the caller.
+
+For example, take \(p=5\), \(c=1\) and input
+\(G=\left(\begin{smallmatrix}5&5\\5&10\end{smallmatrix}\right)\).
+Here \(5G^{-1}=\left(\begin{smallmatrix}2&-1\\-1&1\end{smallmatrix}\right)\)
+is unimodular, so \(L+5L^\#=L\). To find possible cube axes inside
+\(L^\#=\frac15\Z^2\), write an axis as \((a,b)^{\mathsf T}/5\).
+Unit length requires \((a+b)^2+b^2=5\). Two orthogonal solutions give
+\[
+ E=\frac15\begin{pmatrix}-1&3\\2&-1\end{pmatrix},\qquad
+ E^{-1}=\begin{pmatrix}1&3\\2&1\end{pmatrix}.
+\]
+Both inclusions above follow from integrality of \(5E\) and \(E^{-1}\).
+The columns of \(E^{-1}\) reduce to the line spanned by \((1,2)\);
+membership is \(x_1+2x_2=0\bmod 5\). The dual code consists of vectors
+whose dot product with every codeword vanishes modulo five. Since
+\(1^2+2^2=0\bmod 5\), this line is its own dual and its hull has
+dimension one.
+
+For a written column \(u=(s,t)^{\mathsf T}\), the squared length is
+\(5((s+t)^2+t^2)\). Thus the entire shortest shell in written
+coordinates is \(\pm(1,0),\ \pm(-1,1)\), of squared length five.
+In the recovered axes these are \(\pm(1,2),\ \pm(2,-1)\).
+For the two-input problem the same identity gives an isometry to the
+presentation \(G_2=5I\): the unimodular matrix
+\(U=\left(\begin{smallmatrix}1&1\\0&1\end{smallmatrix}\right)\)
+satisfies \(U^{\mathsf T}G_2U=G\).
+
+A \emph{dyadic mark} supplies an additional integral matrix for
+multiplication by \(X\) in \(\Z[X]/(X^d+1)\), with \(d\) a power of
+two. It preserves the input pairing and its \(d\)-th power is \(-I\).
+In this example take \(d=2\). The coordinate action
+\(R(x_1,x_2)=(-x_2,x_1)\) sends \((1,2)\) to \(3(1,2)\) modulo five and is represented
+in the input basis by
+\(ERE^{-1}=\left(\begin{smallmatrix}1&2\\-1&-1\end{smallmatrix}\right)\).
+The marked algorithms receive this matrix along with \(G\); the
+Gram-only search above found the cube and shell directly from \(G\)
+on the displayed prime and scale branch.
+
+One result used below takes a marked lattice as input. To state it,
+let \(B\) range over integer matrices with \(k\geq1\) independent
+columns in the input basis. The first squared slope is
+\[
+       s_1(L)=\min_{k,B}\det(B^{\mathsf T}GB)^{1/k}.
+\]
+It measures the smallest squared determinant scale among sublattices
+of any positive rank. The
+\href{https://github.com/sashakolpakov/hooiwagen/blob/d13b9cc7b77756fad3a4669641f3067b5208b95f/notes/research-audits/dyadic-single-row/COMPLETE_AFFINE_BALLS_IN_EVERY_FIXED_CYCLOTOMIC_MODULE_RANK.md}{fixed-radius list theorem}
+applies to a lattice of fixed rank \(r\) over \(\mathbb Z[X]/(X^d+1)\)
+with this mark and invariant metric. For a rational center \(z\) and
+rational \(0\leq T\leq C s_1(L)\), it returns every \(u\in L\) with
+\((u-z)^{\mathsf T}G(u-z)\leq T\), including all boundary ties.
+For fixed \(C>0\), its zero-error expected quantum time is
+\(2^{O_{r,C}(\log^2(2d))}\operatorname{poly}_{r,C}(S)\), where
+\(S\) is the input bit length. To use this result to find a shortest
+vector, one still has to show that the permitted ball contains a
+nonzero word. The bounded-modulus application below does this using
+the lengths of the cube axes.
+
 \begin{theorem}\label{thm:code-isometry}
 Let \(p\) be a supplied prime. Suppose \(G_1,G_2\) present lattices
 isometric to the lift of the same code \(C\subseteq\F_p^N\), at a

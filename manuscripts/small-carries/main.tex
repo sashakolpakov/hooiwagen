@@ -192,6 +192,55 @@ arithmetic. This elementary substitute preserves quasipolynomial time
 for polylogarithmic block dimensions. The sharper exponents stated
 below use the cited bound.
 
+\subsection*{Two decoding problems by hand}
+Take three integer digits with weights \(1,2,4\). A receiver knows that
+\(x_0+2x_1+4x_2\equiv1\pmod 5\) and observes
+\(t=(1/2,1/2,1/2)\). Which transmitted digits minimize squared distance
+to \(t\)? Every integer is at least \(1/2\) from \(1/2\), so the answer
+costs at least \(3/4\). Equality requires three binary digits. The eight
+binary words represent the integers \(0,\ldots,7\) once each, and just
+\(1\) and \(6\) satisfy the congruence. The complete answer is therefore
+\((1,0,0)\) and \((0,1,1)\), each at squared distance \(3/4\).
+
+Here is how the algorithm counts both answers even though the
+input permits arbitrary signed digits. Write \(M=x_0+2x_1+4x_2\) for
+the exact integer represented. With \(g=(1,2,4)\) we have
+\(\langle g,t\rangle=7/2\) and \(\|g\|^2=21\). Cauchy--Schwarz gives
+\[
+     (M-7/2)^2\leq21\|x-t\|^2 .
+\]
+The feasible word \((1,0,0)\) gives the cost bound \(3/4\). Testing
+integers \(M\equiv1\pmod 5\) in this inequality leaves just \(M=1,6\).
+Inside either layer the pair of integer carries is unique in the expression
+\[
+      x=(M+2z_0,\;2z_1-z_0,\;-z_1).
+\]
+Indeed the last digit fixes \(z_1\), the middle digit fixes \(z_0\),
+and the first digit then follows from the equality defining \(M\).
+The winning carry pairs are \((0,0)\) at \(M=1\) and \((-3,-1)\)
+at \(M=6\). A tie count of two here means two distinct nearest points,
+one in each layer. The scalar theorem below bounds the number of carries
+an algorithm has to try even when the target is far from the origin.
+
+An ideal gives a different reason that a small search can suffice.
+Take the ring \(R=\mathbb Z[X]/(X^4+1)\), give its four coefficients
+ordinary Euclidean length, and take \(I=(2+X^2)R\). Multiplying the even
+part \(a+bX^2\) of a word by \(2+X^2\) sends its two coefficients to
+\((2a-b,a+2b)\), since \(X^4=-1\). The odd part \(X(c+dX^2)\) obeys
+the same rule independently. Thus every point of \(I\) has the form
+\[
+      (2a-b,\ 2c-d,\ a+2b,\ c+2d), \qquad
+      \|x\|^2=5(a^2+b^2+c^2+d^2).
+\]
+The minimum nonzero squared length is \(5\); exactly one of \(a,b,c,d\)
+must be \(1\) or \(-1\) to attain it. This proves both the minimum and
+the count of eight signed shortest vectors. Each two-coordinate map has
+determinant \(5\), so the ideal has index \(25\) in \(R\). Yet across the
+cut separating the even and odd blocks there is only one state, because
+every admissible even block can be joined to every admissible odd block.
+The general ideal algorithm computes the number of states from an input
+basis, including when different blocks impose conditions on one another.
+
 \section{The congruence as a family of hyperplanes}
 \noindent\emph{Reference destination:} \href{https://github.com/sashakolpakov/hooiwagen/blob/main/manuscripts/reference/main.pdf#nameddest=ref:decoding-theory:thm:scalar}{The congruence as a family of hyperplanes}.
 

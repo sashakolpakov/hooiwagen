@@ -5,6 +5,7 @@
 The [six current editions](../../manuscripts/README.md) each provide a standalone TeX file and PDF. The reference collects the theory; focused articles reuse the same authoritative proof fragments and cite the corresponding reference chapters.
 
 - [Working chapters](../advent-2026-working/README.md) and [TeX sources](src/) own the text. Publication files are generated; preserved source fragments retain their bytes.
+- Each research article's worked example lives in its editorial source directory in a file named `standalone-reader.tex`. The [build catalogue](../../code/build/manuscripts.json) places that material in the focused edition and records the source in its build receipt.
 - [Consolidation map](CONSOLIDATION_MAP.json) records imported sources, destinations and labels. The [consolidation record](CONSOLIDATION_PLAN.md) explains the retired titles.
 - [Implementation guides](guides/) describe the code. [Historical editions](../../references/manuscript-editions/README.md) retain old PDFs and packages.
 - [Current build record](build/current.json) contains source and output hashes. The original [publication path map](PUBLICATION_LAYOUT.json) remains unchanged.

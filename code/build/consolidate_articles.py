@@ -108,6 +108,10 @@ def focused_article(text, title_id, config):
              "ref:random-principal-ideals:sec:sparse-ternary", "Sparse ternary filters"),
         ]
     elif title_id == "cyclotomic-filters":
+        text = _insert_after(
+            text, "multiplying this \\(\\alpha\\) by the indicated field element.",
+            r"For a numerical example, Section~\ref{filter-reader-coordinates} "
+            "starts with a Gram matrix and works back to all its shortest vectors.")
         routes = [
             (r"\label{an-integer-congruence-from-an-ideal}",
              "ref:cyclotomic-filters:an-integer-congruence-from-an-ideal", "An integer congruence from an ideal"),
