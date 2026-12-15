@@ -16,7 +16,14 @@ One can describe a large class using rational primes alone. In degrees \(n\ge32\
 \[
                        p\equiv 1,31,63\pmod {64}.
 \]
-There is no bound on the number or sizes of the allowed primes. Add any power at two and further odd factors of cost \(X\). Decoding takes \(X^{O(1)}\poly(\beta)\). For example, at \(n=1024\) multiply any ideal built from those 29 classes by one prime over \(12289\). The additional prime is completely split, so it makes the stabilizer of the product trivial. Its contribution to \(X\) is just \(12289\). Section~\ref{sec:cost} proves the congruence criterion.
+This is the degree-16 parent test. A degree-32 parent also covers the entire
+class \(31\bmod64\). The degree-64 test covers 125 of the 128 odd classes
+modulo 256. In each case the permitted primes have unrestricted size and
+multiplicity. Add any power at two and further odd factors of cost \(X\).
+Decoding takes \(X^{O(1)}\poly(\beta)\) at these fixed parent degrees.
+For example, at \(n=1024\) one additional prime over \(12289\) breaks
+the stabilizer of a product from the 29 classes and costs only \(12289\)
+in \(X\). Section~\ref{sec:cost} proves the congruence criterion.
 
 \paragraph{What earlier algorithms give.}
 Pan, Xu, Wadleigh and Cheng descend a prime ideal to a smaller field and also treat ideals extended from one common subfield. Their statements include CVP \cite[Theorems 5 and 6, Remarks 4 and 6]{pan}. Porter, Mendelsohn and Ling develop common-subfield descent in more general cyclotomic fields \cite{porter}. The families above with no exceptional factors and no ramified remainder include the corresponding common standard-subfield cases in the dyadic tower. A single split check modulo \(p\) can also be decoded by the classical dynamic program on \(p\) partial sums \cite{forney}. The question here is what to do when one prime needs a large subfield, another needs a different grouping of coordinates, and the joint quotient is too large to list. One order of the coefficients makes all the local partitions contiguous. For each prime only the unfinished part of a single group of coefficients can contribute to the state. The binary condition at two admits an exact recursion in the same order.

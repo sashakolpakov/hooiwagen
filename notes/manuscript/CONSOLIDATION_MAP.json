@@ -651,8 +651,8 @@
     "Boudgoust--Gachon--Pellet-Mary approximate Hermite-SVP attribution and Theorem 3.1 locator retained from the announcement"
   ],
   "generated_by": "code/build/consolidate_reference.py",
-  "generated_input_sha256": "d27fbfa035996f25394038df124bded0e409fcec737ac6d2b6dc029958ad9711",
-  "generated_output_sha256": "ef5f063827f186c23cb45ac5c852eda8b6d0b0c959ab9b59271da07f8d5cb4b1",
+  "generated_input_sha256": "45e30e1f0953560d3acd8ed56de72bafd5a37db2c265c35a9e041b89f9230993",
+  "generated_output_sha256": "89717949b9691ed51740477b3b64fabe83491783c1f498a38fe85ad2c8443d9d",
   "label_crosswalk": [
     {
       "chapter": "decoding-theory",
@@ -2141,13 +2141,13 @@
     {
       "bibliography_keys": [],
       "body_owner": "decoding-theory",
-      "bytes": 7198,
+      "bytes": 14335,
       "original_labels": [
         "sec:checks"
       ],
       "proof_environments": 0,
       "sections": 2,
-      "sha256": "a59d040d7198262a03830440797d3bbc1da553d019e751b3bf693c06b48d4ab8",
+      "sha256": "ab79f8e0569e5f5e59463fc9c9997f9f4235e48f92e40e6cdf87570400f10d53",
       "source": "notes/manuscript/src/dyadic-decoding/ideal-evidence.tex",
       "used_by": [
         "decoding-theory",
@@ -2157,11 +2157,11 @@
     {
       "bibliography_keys": [],
       "body_owner": "small-carries",
-      "bytes": 5164,
+      "bytes": 5280,
       "original_labels": [],
       "proof_environments": 0,
       "sections": 1,
-      "sha256": "f0b07e4122a81ac04def3454ea246b99538a12da93d2976d337dc8ac3558fc84",
+      "sha256": "6803bf1f3128111ad2cb3b1fb86c24380477c7a6d7f5ceaff3a67783945ef393",
       "source": "notes/manuscript/src/dyadic-decoding/ideal-introduction.tex",
       "used_by": [
         "small-carries"
@@ -2726,7 +2726,7 @@
         "code-haviv-regev"
       ],
       "body_owner": "code-lattices",
-      "bytes": 51550,
+      "bytes": 56232,
       "original_labels": [
         "thm:code-isometry",
         "thm:main",
@@ -2744,7 +2744,7 @@
       ],
       "proof_environments": 9,
       "sections": 6,
-      "sha256": "99d57a74a3293151cdac7131615bcfb0dead460ebd22bab5004b7d563b10589e",
+      "sha256": "65038f2342e23ea85bd859129d73e8fe02830c33a256361d81a7af3b525adb46",
       "source": "notes/manuscript/src/hidden-code-lattices/shortest-vectors-without-the-coordinates.tex",
       "used_by": [
         "code-lattices"

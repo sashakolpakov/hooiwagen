@@ -1,0 +1,116 @@
+{
+  "compiler": "Apple clang 21.0.0 (clang-2100.1.1.101)",
+  "compile_flags": "-O3 -std=c++17 -Wall -Wextra",
+  "cpu": "Apple M5",
+  "os": "Darwin 25.4.0 arm64",
+  "source_sha256": "0574fefa96f2b680d1b67d574bcea0d41586cc78cdf675eb27cfd72d32763b75",
+  "protocol": "Six serial paired rounds at each prime, recurrence first in odd rounds and doubling first in even rounds. All trials retained. Both arms evaluate every field coordinate with the same least nonsquare and choose the first two full fibers in ascending field-value order.",
+  "timing": "Construction includes Dickson evaluation, grouping fibers and writing the signed word. Verification independently checks integer sum, squared norm and each field moment from degree 0 through s-1. Total is the sum within each trial. Excludes shared parameter selection, compilation, process startup, cross-arm table equality and output.",
+  "compile_s": 1.103842374868691,
+  "whole_process_s": 2.6666824580170214,
+  "replay": "Compile craig_dickson_compare.cpp using the flags above, then run the executable with --words. Standard output contains all timings in CSV and standard error contains both signed words encoded as digits (entry plus one).",
+  "cases": [
+    {
+      "p": 1009,
+      "s": 202,
+      "ordinary_rank": 1008,
+      "a": 11,
+      "fibers": 2,
+      "first_label": 171,
+      "second_label": 930,
+      "squared_minimum": 404,
+      "word_sha256_entries_offset_by_one": "7d48795cada237dd3c6349efa5ecc1c3e5335b3bf26cc92b90b698a914531e8f",
+      "operation_counts_each_run": {
+        "sites_evaluated": 1009,
+        "recurrence_rounds": 202809,
+        "doubling_rounds": 7063,
+        "checked_field_moments": 202,
+        "nonzero_signed_terms_across_field_moments": 81608
+      },
+      "median_seconds": {
+        "recurrence": {
+          "construction_s": 0.001654687,
+          "verify_s": 9.4875e-05,
+          "total_s": 0.001747583
+        },
+        "doubling": {
+          "construction_s": 6.7251e-05,
+          "verify_s": 9.0854e-05,
+          "total_s": 0.000158105
+        }
+      },
+      "timing_columns": [
+        "round",
+        "method",
+        "construction_s",
+        "verify_s",
+        "total_s"
+      ],
+      "trials": [
+        [1, "recurrence", 0.001376834, 0.000291291, 0.001668125],
+        [1, "doubling", 0.000154, 0.000290584, 0.000444584],
+        [2, "doubling", 0.00015075, 0.000286125, 0.000436875],
+        [2, "recurrence", 0.001885458, 0.000115667, 0.002001125],
+        [3, "recurrence", 0.001726625, 9.4459e-05, 0.001821084],
+        [3, "doubling", 6.7459e-05, 9.1083e-05, 0.000158542],
+        [4, "doubling", 6.7e-05, 9.0417e-05, 0.000157417],
+        [4, "recurrence", 0.00165375, 9.0417e-05, 0.001744167],
+        [5, "recurrence", 0.0016555, 9.5292e-05, 0.001750792],
+        [5, "doubling", 6.7042e-05, 9.0625e-05, 0.000157667],
+        [6, "doubling", 6.6917e-05, 9.0333e-05, 0.00015725],
+        [6, "recurrence", 0.001653875, 9.05e-05, 0.001744375]
+      ]
+    },
+    {
+      "p": 10009,
+      "s": 2002,
+      "ordinary_rank": 10008,
+      "a": 7,
+      "fibers": 2,
+      "first_label": 1530,
+      "second_label": 6963,
+      "squared_minimum": 4004,
+      "word_sha256_entries_offset_by_one": "e5d4cc03b8eae9e66691d958b92e34b0cbf1c824bf6c3015469cff5c6f4dcc79",
+      "operation_counts_each_run": {
+        "sites_evaluated": 10009,
+        "recurrence_rounds": 20028009,
+        "doubling_rounds": 100090,
+        "checked_field_moments": 2002,
+        "nonzero_signed_terms_across_field_moments": 8016008
+      },
+      "median_seconds": {
+        "recurrence": {
+          "construction_s": 0.254356541,
+          "verify_s": 0.016135646,
+          "total_s": 0.272463042
+        },
+        "doubling": {
+          "construction_s": 0.001851896,
+          "verify_s": 0.024648938,
+          "total_s": 0.026457542
+        }
+      },
+      "timing_columns": [
+        "round",
+        "method",
+        "construction_s",
+        "verify_s",
+        "total_s"
+      ],
+      "trials": [
+        [1, "recurrence", 0.175096875, 0.008954167, 0.184051042],
+        [1, "doubling", 0.001234833, 0.010706625, 0.011941458],
+        [2, "doubling", 0.00222475, 0.030036792, 0.032261542],
+        [2, "recurrence", 0.4884345, 0.015613834, 0.504048334],
+        [3, "recurrence", 0.260796209, 0.035333791, 0.29613],
+        [3, "doubling", 0.00228925, 0.029841625, 0.032130875],
+        [4, "doubling", 0.001327959, 0.01945625, 0.020784209],
+        [4, "recurrence", 0.250725333, 0.015107333, 0.265832666],
+        [5, "recurrence", 0.25798775, 0.02018925, 0.278177],
+        [5, "doubling", 0.002281875, 0.058767334, 0.061049209],
+        [6, "doubling", 0.001479041, 0.009833209, 0.01131225],
+        [6, "recurrence", 0.250091625, 0.016657458, 0.266749083]
+      ]
+    }
+  ]
+}

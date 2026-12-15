@@ -238,13 +238,16 @@ filtrations and replays all branches, including those returning no word.
 The height-uniform bounded-time version retains the displayed
 \(\operatorname{poly}_r(\beta)\) factor.
 
-At fixed rank it gives the full first shell on every marked input with
-an integral native frame of Gram--Schmidt squared lengths at most a
-fixed multiple of the squared determinant scale. This includes the
-dyadic Falcon and fixed-rank ModFalcon lattices meeting their exact
-quality tests.
+At fixed rank the zero-error list gives the full first shell when an
+integral native frame has Gram--Schmidt squared lengths at most a fixed
+multiple of the squared determinant scale. This includes fixed-rank
+dyadic ModFalcon lattices meeting the exact quality test. For a rank-two
+public NTRU graph, a primitive pair of squared coefficient length \(a\)
+suffices when both \(a/q\) and \(a\,\operatorname{av}(1/H)\) are
+bounded, where \(H=f\bar f+g\bar g\). The pair may be unknown. The exact
+Falcon tests put its squared-length cutoff below \(2s_1\).
 \href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/advent-2026-working/FINITE_CAP_ARITHMETIC_CERTIFICATES_AND_ORIGINAL_WORD_RECOVERY.md\#19h-complete-affine-balls-in-every-fixed-native-rank}{Frame
-proof and parameter contracts}
+and primitive-pair proofs}
 
 The complete-ball theorem yields exact SVP whenever its homogeneous list
 contains a nonzero word, and exact CVP whenever its affine list is
@@ -394,6 +397,39 @@ corrections}
 
 \section{Practical evidence}\label{practical-evidence}
 
+In supplied coordinates, algebraic descriptions can give exact classical
+answers at growing rank. In the Craig lattice at prime \(p\) and depth
+\(s\mid p+1\), two split polynomial fibers give an explicit shortest
+word of squared length \(2s\) when \((p+1)/s\ge4\). At rank 10,008 and
+depth 2,002, binary evaluation and independent moment checks took a
+median 26.46 ms in C++, compared with 272.46 ms using the defining
+recurrence. Both counted every field moment. The timed region begins
+after parameter selection.
+\href{https://github.com/sashakolpakov/hooiwagen/blob/main/code/experiments/craig_dickson_compare.json}{All
+24 timing records} On a signed Newton evaluation grid with the stated
+divisibility-chain scales, scanning the scaled basis gives a shortest
+word in polynomial time. Listing its entire first shell takes
+\(2^{O(\log^4(2N))}\) times a polynomial in the input length, or
+\(2^{O(\log^2(2N))}\) for Boolean grids with power-of-two scales.
+\href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/CRAIG_LATTICE_MINIMA.md}{Craig
+construction} ·
+\href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/research-audits/dyadic-single-row/HIDDEN_RATIONAL_TENSOR_FACTORS.md\#signed-newton-grids-and-tensor-purity}{Signed
+Newton formula and equality cases}
+
+The known Hermitian divisor lattice illustrates how the input
+coordinates can determine a whole shell. On \(y^q+y=x^{q+1}\), with all
+\(q^3+1\) rational places over \(\mathbb F_{q^2}\) in valuation
+coordinates, its squared minimum is \(2q\). Each ordered pair of
+distinct secants through a rational point gives a shortest divisor by
+cancellation of that point. The classification by ratios of lines makes
+this an exhaustive list of \((q^3+1)q^2(q^2-1)\) words. The two supports
+determine their lines and hence their common point, so every word occurs
+once.
+\href{https://www1.cmc.edu/pages/faculty/lenny/papers/lattices_hermitian.pdf\#page=7}{Minimum
+theorem} ·
+\href{https://www1.cmc.edu/pages/faculty/lenny/talks/oberwolfach_2016.pdf\#page=21}{Classification
+of the minimal vectors}
+
 The
 \href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/advent-2026-working/FINITE_CAP_ARITHMETIC_CERTIFICATES_AND_ORIGINAL_WORD_RECOVERY.md\#parameters-confidence-and-the-actual-limitation}{general
 quantum construction} has two branches. Its interpolation schedule uses
@@ -412,8 +448,13 @@ or above \(2^{127}\) in each odd residue class modulo 64. The
 rank-at-most-16 search settled 29 of the 32 primes. Separate searches
 for the three exceptions completed all 192 places, with squared minimum
 1,068 in the last case. The archive gives original words, exact
-lower-bound methods and replay commands. These counts describe the two
-specified panels.
+lower-bound methods and replay commands. On a separate 41-bit rank-64
+ideal with three checks in one split fiber, packet search returned all
+128 shortest vectors of squared length 52 in a median 5.34 s, including
+discovery of the cap. Full-rank enumeration and fplll reached their 15 s
+search limits on that input.
+\href{https://github.com/sashakolpakov/hooiwagen/blob/main/code/experiments/coefficient-prime-panels/punctured-compare.json}{Matched
+C++ benchmarks} ·
 \href{https://github.com/sashakolpakov/hooiwagen/blob/main/code/experiments/coefficient-prime-panels/README.md}{Prime-ideal
 certificates}
 
@@ -34200,13 +34241,39 @@ The frame can have arbitrary index and need not be supplied.
 For example, the dyadic ModFalcon lattice has \(\Delta=q^{2/r}\). A
 completed basis meeting its exact Gram--Schmidt acceptance threshold
 \(s q^{1/r}\) supplies this frame with \(A=s^2\) at fixed rank and
-slack. In rank two the exact Falcon norm tests bound the squared lengths
-of the two native Gram--Schmidt projections by \((117/100)^2q\), using
-the NTRU basis of determinant \(q\). The shortest-shell bound applies to
-each such public lattice.
-\href{https://tprest.github.io/pdf/pub/modfalcon.pdf}{ModFalcon, Lemma
-2.2 and Section 3.1} · \href{https://falcon-sign.info/falcon.pdf}{Falcon
-specification, Equation 3.28 and Algorithm 5}
+slack. \href{https://tprest.github.io/pdf/pub/modfalcon.pdf}{ModFalcon,
+Lemma 2.2 and Section 3.1}
+
+\textbf{A primitive pair suffices in a rank-two graph lattice.} Give
+\(L_h=\{(x,y)\in R^2:y\equiv hx\bmod qR\}\) its coefficient metric, with
+\(h\in R/qR\) and integer \(q\ge2\). Suppose \(L_h\) contains
+\(v=(f,g)\) with \(Rf+Rg=R\). Write \(H=f\bar f+g\bar g\),
+\(a=\operatorname{av}(H)\), and \(d=\operatorname{GM}(H)\), using the
+arithmetic and geometric means over the \(N\) embeddings. For fixed
+positive rational \(A,B\), assume \[
+                     a\le Aq,\qquad a\,\operatorname{av}(1/H)\le B .
+\] Then the public graph determines its complete shortest shell in
+zero-error expected quantum time
+\(2^{O_{A,B}(\log^2(2N))}\operatorname{poly}_{A,B}(\beta)\).
+
+Primitivity gives \(L_h\cap Kv=Rv\), whose squared determinant scale is
+\(d\) by the trace metric with weight \(H\). The graph has index \(q^N\)
+in \(R^2\), so the orthogonal quotient by \(Rv\) has squared scale
+\(q^2/d\). The preceding semistable flag argument gives
+\(s_1(L_h)\ge\min(d,q^2/d)\). The mean inequalities give
+\(a/d\le a\,\operatorname{av}(1/H)\) and \(ad/q^2\le a^2/q^2\). Hence
+\(\mu(L_h)\le a\le C s_1(L_h)\) for \(C=\max(B,A^2)\). The certified
+slope supplies a rational cap between \(Cs_1(L_h)\) and \(2Cs_1(L_h)\).
+Minimizing over the nonzero words in (47.205) at this cap gives all ties
+using only \(h,q\).
+
+For the exact Falcon acceptance tests, \(a\) and
+\(q^2\operatorname{av}(1/H)\) are both at most \((117/100)^2q\), giving
+\(C=(117/100)^4<2\). Invertibility of \(f\) modulo \(qR\) gives
+\(Rf+Rq=R\), and the NTRU equation gives \(q\in Rf+Rg\), proving the
+required primitivity.
+\href{https://falcon-sign.info/falcon.pdf\#page=34}{Falcon
+specification, Equation 3.28 and Algorithms 4--5}
 
 \section{19I. Uniform approximation through canonical quotients and
 height
@@ -37871,7 +37938,102 @@ The three exceptional classes modulo \(4d\) have total probability \(3/(2d)+O_{c
 For comparison take \(B=n^{cn}\) and sample uniformly from the prime ideals of \(R\) of absolute norm at most \(B\). All but a proportion \(O_c(n\log B/\sqrt B)\) lie over completely split \(p>\sqrt B\). Every other prime ideal here lies over some \(p\le\sqrt B\), with at most \(n\) choices over each. The total count is \(\gg B/\log B\), already from the \(n\) primes above each rational prime \(p\le B\) congruent to one modulo \(2n\). Siegel--Walfisz applies since \(2n=O_c(\log B)\). For a split prime \(P=(p,\zeta-\omega)\), any power-basis coefficient maps onto \(\F_p\) by evaluation at \(\omega\). Both sides of every interior block cut therefore give the entire syndrome group, and \(W_d(P)=p\) for every \(d<n\). At \(d=n\) the local problem has dimension \(n\). Thus the width criterion gives no typical quasipolynomial guarantee in this absolute-norm window. The exact complexity of these inputs remains open.
 
 \section{Exact computations in ideals}\hypertarget{ref:decoding-theory:sec:checks}{}\label{ref:decoding-theory:sec:checks}
-All runs used classical integer or rational arithmetic. We checked ties as well as squared distances and membership of the returned witnesses.
+
+\paragraph{One missing evaluation in a split fiber.}
+Let \(n=kd\) be a power of two, \(k\ge2\), and let \(p\equiv1\bmod 2n\) be prime.
+In the supplied coefficient basis impose the checks at all but one of the
+\(k\) lifts of a root \(\alpha\) of order \(2d\). Write \(r\) for the omitted
+root, \(r^k=\alpha\), and \(H=\{z\in\Z^d:z(\alpha)=0\bmod p\}\).
+If its squared minimum \(\eta\) satisfies \(\eta<2k-1\), the entire shortest
+shell is obtained by placing each shortest vector of \(H\) in each of the
+\(k\) packets. This takes \(2^{O(d)}\poly(n,\beta)\) classical time, including
+the original-coordinate output.
+
+Indeed, write \(f(X)=\sum_{i<k}X^iz_i(X^k)\). Fourier inversion on the
+fiber gives \(z_i(\alpha)=tr^{-i}\), where \(t=f(r)/k\bmod p\). For
+\(t=0\) the packets form the orthogonal sum of \(k\) copies of \(H\).
+For \(t\ne0\) all packets are nonzero. Their evaluations occupy distinct
+cosets of \(\langle\alpha\rangle\), whereas every signed coordinate unit
+evaluates into that subgroup. Thus at most one packet costs one and the
+total squared length is at least \(2k-1\). To list the child shell, solve
+one closest-vector problem in each nonzero class of \(H/2H\) in rank
+\(d\) \cite{ref:decoding-theory:mv}, retaining both signs at the least squared length.
+Two nonantipodal minima in the same class would have nonzero half-sum and
+half-difference in \(H\) whose squared lengths add to \(\eta\).
+
+This gives a complexity comparison with the syndrome table of
+Theorem~\ref{ref:decoding-theory:thm:profile}. At any interior cut in packet order its
+width for these \(k-1\) checks is exactly \(p\). The evaluation matrix has a one-dimensional
+kernel generated by \((r^{-i})_{i<k}\), with every entry nonzero. Thus
+the columns on either side of the cut are independent and their two
+spans intersect in a line. Every value on that line is attainable since
+each packet evaluation is surjective. For an infinite family, take
+\(k=2^{2^j}\), \(d=\log_2 k\) and a fixed admissible integer Linnik exponent \(L\).
+With \(M=2^{\lfloor d\log_2 k/(4L)\rfloor}\), the least prime
+\(p\equiv1\bmod M\) satisfies \(M<p\ll M^L\) \cite{ref:decoding-theory:linnik}, and
+\(2n\mid M\) for large \(j\). Two distinct vectors in
+\(\{0,\ldots,\lceil p^{1/d}\rceil\}^d\) have the same child evaluation,
+so \(\eta\le d\lceil p^{1/d}\rceil^2=O(d\sqrt{k})<2k-1\).
+The shell algorithm therefore takes polynomial time on these supplied
+inputs, given \(p\) and \(r\). A decoder that materializes every attainable
+syndrome at a packet cut stores \(p=2^{\Theta((\log n)^2)}\) entries.
+Here even \(\eta<k\) eventually, so the earlier
+\href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/PAIRED_SWITCH_PLACEMENT.md#successive-child-ideals-through-a-fixed-search-radius}{support test on child ideals}
+also recovers the shell. The signed-unit bound adds the interval
+\(k\le\eta<2k-1\).
+
+When \(k=4\) and \(\eta\ge7\), one can test mixed packets through any
+cap \(B\le\eta\) without scanning \(p\) residues. At least one of the
+pairs \((z_0,z_1),(z_2,z_3)\) costs at most \(\lfloor B/2\rfloor\).
+Multiplication by \(X^2\) moves the second pair into the first position,
+with a common signed rotation. In rank \(2d\) enumerate the first pairs
+\((u,v)\) through this cap with \(v(\alpha)=r^{-1}u(\alpha)\).
+For each orbit of \(t=u(\alpha)\ne0\) under multiplication by \(\alpha\),
+retain a cheapest pair and its actual \(t\). Two rank-\(d\) closest-vector
+queries price the other packets at \(r^{-2}t,r^{-3}t\). Every choice in
+those cosets completes the pair and the four costs add. If the least sum
+on every such orbit exceeds \(\eta\), taking \(B=\eta\) certifies the
+entire shell, including possible ties at the endpoint.
+
+\paragraph{Finite computations.}
+
+For \(k=4,d=16\), the test at \(p=65{,}537\) gives \(\eta=5<7\).
+Here the child evaluation coordinates are the powers of two up to a
+signed permutation. A relation of cost five represents twice one power
+by another; no sum of distinct signed powers in this range vanishes
+modulo \(65{,}537\). At the least prime above \(2^{40}\) congruent to
+one modulo 128, \(p=1{,}099{,}511{,}628{,}161\), the child minimum is
+52. The rank-32 search through 26 found 227,328 nonzero pairs. Its
+7,104 residue orbits required 7,104 third-packet queries and 416
+fourth-packet queries. None completes a mixed word through 52.
+In both examples the 32 shortest child words lift to exactly 128
+shortest original vectors.
+
+\begin{center}
+\begin{tabular}{lrr}
+\toprule
+Rank-64 method & \(p=65{,}537\) & \(p=1{,}099{,}511{,}628{,}161\)\\
+\midrule
+Packet shell, supplied cap & 0.178 s & 5.916 s\\
+Packet shell, cap from child & 0.263 s & 5.341 s\\
+Full-rank enumeration, complete shell & 0.340 s & timeout\\
+\texttt{fplll}, one shortest vector & 0.316 s & timeout\\
+\bottomrule
+\end{tabular}
+\end{center}
+The first and third rows received the same closed cap and used the
+same C++17 integer enumeration code. The second row first solved
+rank-16 SVP to obtain its own cap. The full-rank search used sign
+symmetry and an LLL-reduced basis. The last row is an independent
+\href{https://github.com/fplll/fplll/blob/5.5.0/fplll/main.cpp#L255-L258}{proved-mode SVP search}.
+Times are medians of three serial runs on an Apple M5 from process
+launch through original-coordinate verification. The separate
+cap-discovery series ranged from 4.57 to 10.87 seconds on the larger
+prime. One-time compilation is excluded. A timeout ended that method's
+trials after 15 seconds of search. With additional BKZ-20 preprocessing
+(up to four tours), both full-rank methods again reached the cutoff on
+the larger prime.
+\href{https://github.com/sashakolpakov/hooiwagen/blob/main/code/experiments/coefficient-prime-panels/punctured-compare.json}{Inputs, preprocessing, node counts and individual runs.}
 
 For a direct test of Theorem~\ref{ref:decoding-theory:thm:profile}, take \(n=8\), \(d=2\), \(i=\zeta^4\), and \(P=(17,\zeta-3)\). From a changed integer basis the program extracted the two-dimensional projection, computed the cut widths, and decoded a shortest vector and a closest point. The CVP target for both ideals was \((9,-13,18,4,-17,11,7,-3)/11\). Independent enumeration in the original eight-dimensional metric agreed with the following squared lengths.
 \[
@@ -37893,6 +38055,28 @@ A separate test measured the widths without decoding. At \(n=32,d=4\) we used ex
 The local congruences give the same pattern. The checks at 193 and 257 cross every interior cut, while the check at 17 crosses every other one. The factor with exponent 37 makes no contribution to these widths.
 
 Two larger examples illustrate what the complexity bound measures. In degree 64 the all-odd product \((17,\zeta^8-3)(257,\zeta-9)\) had a unique closest point at squared distance \(9949/961\) with 4,369 states at the peak. An independent search enumerated candidates inside the eight smaller blocks and joined them at 257. It found the same answer and was faster on this target. In degree 1024 a prime of index \(97^{64}\) gave squared distance \(124484/961\) with 16 ties. Exact enumeration in the 64 local blocks agreed. The latter example already admits single-prime descent. It illustrates the distinction between the absolute norm and the local state count.
+
+At rank 1024 a second comparison used primes congruent to \(63\bmod128\).
+After descent to degree 64, a fixed involution reduces a possible
+improvement to two rank-32 words with matching parity. One method
+enumerates the entire partner ball. The other searches only parity
+classes requested by actual light words, using their costs to tighten
+the partner radius. At the first 160-bit prime in this progression the
+two C++ searches visited 502,146,464 and 13,617,107 partner nodes
+respectively. Enumeration took 44.05 and 1.00 seconds. Including
+basis preparation and verification at all 32 original places, the runs
+took 46.90 and 3.47 seconds and certified squared minimum 4,095.
+The corresponding 128-bit runs certified 1,068 in 60.61 and 8.27 seconds
+overall. These totals exclude prime selection and compilation.
+\href{https://github.com/sashakolpakov/hooiwagen/blob/main/code/experiments/coefficient-prime-panels/prime-parity-controls.json}{Matched inputs, node counts and timing boundaries.}
+
+At smaller prime height, direct enumeration of sparse coefficient
+vectors won on all four 16-bit rank-2048 controls. At \(p=36{,}607\)
+it took 0.069 seconds against 2.778 seconds for selective parity
+search, with squared minimum six verified at all 128 conjugate places.
+These times cover search alone. At such small squared lengths the
+direct support search has few coefficients to assign.
+\href{https://github.com/sashakolpakov/hooiwagen/blob/main/code/experiments/coefficient-prime-panels/prime-low-controls.json}{Four low-height controls.}
 
 On the official Darmstadt rank-64, conductor-128 ideal (seed zero),
 all 128 signed rotations of the public word of squared length
@@ -43708,7 +43892,14 @@ One can describe a large class using rational primes alone. In degrees \(n\ge32\
 \[
                        p\equiv 1,31,63\pmod {64}.
 \]
-There is no bound on the number or sizes of the allowed primes. Add any power at two and further odd factors of cost \(X\). Decoding takes \(X^{O(1)}\poly(\beta)\). For example, at \(n=1024\) multiply any ideal built from those 29 classes by one prime over \(12289\). The additional prime is completely split, so it makes the stabilizer of the product trivial. Its contribution to \(X\) is just \(12289\). Section~\ref{ref:decoding-theory:sec:cost} proves the congruence criterion.
+This is the degree-16 parent test. A degree-32 parent also covers the entire
+class \(31\bmod64\). The degree-64 test covers 125 of the 128 odd classes
+modulo 256. In each case the permitted primes have unrestricted size and
+multiplicity. Add any power at two and further odd factors of cost \(X\).
+Decoding takes \(X^{O(1)}\poly(\beta)\) at these fixed parent degrees.
+For example, at \(n=1024\) one additional prime over \(12289\) breaks
+the stabilizer of a product from the 29 classes and costs only \(12289\)
+in \(X\). Section~\ref{ref:decoding-theory:sec:cost} proves the congruence criterion.
 
 \paragraph{What earlier algorithms give.}
 Pan, Xu, Wadleigh and Cheng descend a prime ideal to a smaller field and also treat ideals extended from one common subfield. Their statements include CVP \cite[Theorems 5 and 6, Remarks 4 and 6]{ref:decoding-theory:pan}. Porter, Mendelsohn and Ling develop common-subfield descent in more general cyclotomic fields \cite{ref:decoding-theory:porter}. The families above with no exceptional factors and no ramified remainder include the corresponding common standard-subfield cases in the dyadic tower. A single split check modulo \(p\) can also be decoded by the classical dynamic program on \(p\) partial sums \cite{ref:decoding-theory:forney}. The question here is what to do when one prime needs a large subfield, another needs a different grouping of coordinates, and the joint quotient is too large to list. One order of the coefficients makes all the local partitions contiguous. For each prime only the unfinished part of a single group of coefficients can contribute to the state. The binary condition at two admits an exact recursion in the same order.
@@ -44201,6 +44392,50 @@ Two hypotheses give per-input shortest-vector bounds without a hull restriction.
 
 Second, in the supplied evaluation coordinates of a prime-field Reed--Muller code of length \(N=p^m\), every order admits deterministic classical exact SVP in \(p^{O(p^2)}\operatorname{poly}(N)\) time. For order \(j\), membership requires the integer word to annihilate every monomial of degree below \(m(p-1)-j\) modulo \(p\). A shortest word has squared length at most \(p^2\) by the modulus axes, hence at most \(p^2\) nonzero coordinates. For \(m>4\), some linear map to \(\mathbb F_p^4\) separates that support, since the expected number of collisions is at most \(\binom{p^2}{2}/p^4<1\). Summing over its fibers preserves the norm of this word and all the required moments by polynomial pullback. Conversely, extension by zero on a fixed four-flat preserves the same tests. The algorithm consequently solves just the model on \(\min(m,4)\) variables with the original degree threshold, and embeds its answer. Enumerating at most \(p^2\) signed unit steps there covers every candidate. The affine projection argument also appears in \href{https://arxiv.org/abs/2612.06746}{Lou, Li and Wang, Lemma~3.1}.
 
+\paragraph{Moment checks in Craig's lattices.}
+In the standard coordinates indexed by \(\F_p\), Craig's lattice
+\(A_{p-1}^{(s)}\) consists of integer words of sum zero whose moments
+of degrees \(1,\ldots,s-1\) vanish modulo the odd prime \(p\).
+If \(s\mid p+1\) and \(h=(p+1)/s\ge4\), a shortest word of squared
+length \(2s\) can be constructed in polynomial time. Indeed, a shorter
+nonzero word would give disjoint positive and negative multisets of the
+same size \(t=\|v\|_1/2<s\). Their first \(t\) power sums agree.
+Since \(t<p\), Newton's identities give identical root polynomials,
+contradicting disjointness. To attain the bound, scan the fibers of the
+monic Dickson polynomial \(D_s(X,a)\) for a nonsquare \(a\in\F_p\).
+The norm-one subgroup construction gives at least \(\lfloor h/2\rfloor\)
+fibers of size \(s\). The root polynomials of two such fibers differ
+only in their constant terms, so subtracting their indicators satisfies
+every moment check.\footnote{\href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/CRAIG_LATTICE_MINIMA.md}{Full fiber proof} and
+\href{https://github.com/sashakolpakov/hooiwagen/blob/main/code/experiments/craig_coset_collision.py}{construction and verifier}.}
+
+Binary evaluation uses \(D_{2j}=D_j^2-2a^j\) and
+\(D_{2j+1}=D_jD_{j+1}-a^jX\), taking \(O(p\log s)\) field operations
+for the scan. We compared it with the defining two-term recurrence at
+all \(p\) sites, using the same least nonsquare and the same two fibers.
+Both methods returned identical value tables and words. Each checked
+the integer sum, squared norm and all \(s\) field moments. The entries
+below give the median construction, verification and total times in
+milliseconds over six interleaved runs per method on an Apple M5.
+Compilation, startup and common parameter selection are excluded.
+\[
+\begin{array}{rrr@{\qquad}rrr@{\qquad}rrr}
+\toprule
+ p&s&\mu&\multicolumn{3}{c}{\text{Recurrence}}&
+             \multicolumn{3}{c}{\text{Binary evaluation}}\\
+ &&&\text{Build}&\text{Check}&\text{Total}&\text{Build}&\text{Check}&\text{Total}\\
+\midrule
+1{,}009&202&404&1.655&0.095&1.748&0.067&0.091&0.158\\
+10{,}009&2{,}002&4{,}004&254.36&16.14&272.46&1.852&24.65&26.46\\
+\bottomrule
+\end{array}
+\]
+At \(p=10{,}009\) the verified word also lies in the depth-\(2{,}001\)
+lattice. The lower bound and the even squared length of every zero-sum
+word then leave two values, \(4{,}002\) and \(4{,}004\).
+\href{https://github.com/sashakolpakov/hooiwagen/blob/main/code/experiments/craig_dickson_compare.cpp}{Matched C++ construction and checks}
+and \href{https://github.com/sashakolpakov/hooiwagen/blob/main/code/experiments/craig_dickson_compare.json}{individual timings and operation counts}.
+
 \paragraph{Small-index Barnes--Wall sublattices.}
 Let \(L\) have index \(I\le N^K\) in a supplied, rationally scaled Barnes--Wall model \(B\) of real rank \(N=2D\), where \(D=2^s\) and \(K\) is fixed. The complete first shell of \(L\) can be found deterministically in \(2^{O_K(\log^2(2N))}\operatorname{poly}(S)\) classical time. Normalize \(\mu(B)=D\). For fixed \(t>K\), the vectors
 \((1+i)^t{\bf1}_{\operatorname{graph}(A)}\), for binary linear maps \(A:\mathbb F_2^{s-t}\to\mathbb F_2^t\), are Barnes--Wall minima by the Reed--Muller inclusion in \href{https://arxiv.org/pdf/1112.1994\#page=10}{Grigorescu--Peikert, Facts~2.7--2.8}. Two graphs meet over \(\ker(A-A')\), of size \(2^{s-t-\operatorname{rank}(A-A')}\ge 2^{s-2t}\), so their words differ by squared length at most \(2(1-2^{-t})D\). In growing dimension there are \(2^{t(s-t)}>I\) graphs. Computing \(I+1\) labels modulo \(L\) gives a nonzero collision difference in this ball. Bounded dimensions use exact SVP directly.
@@ -44222,6 +44457,38 @@ has residual rank at most \(b\) after removing such factors, the complete
 shortest shell costs \(2^{O(\log^2(2N)+b)}\operatorname{poly}(S)\). The argument uses
 purity of minima in these tensor products.
 \href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/research-audits/dyadic-single-row/HIDDEN_RATIONAL_TENSOR_FACTORS.md#a-barneswall-factor-from-the-ordinary-gram}{Factor recovery, cancellation and shell proof.}
+
+\paragraph{A shortest generator on a supplied evaluation grid.}
+Let the \(i\)th coordinate range over \(n_i=2\) or \(3\) points, starting
+at zero, and let \(N=\prod_i n_i\). Use \(1,x\) on two points and
+\(1,x-1,\binom{x}{2}\) on three. Their products \(b_u\), indexed by
+\(0\le u_i<n_i\), form a unimodular integer basis of the evaluation
+vectors. Assign each product a positive integer scale \(s(u)\) from one
+divisibility chain. Assume successive ratios are odd whenever the grid
+has a three-point coordinate. For \(M=\sum_u\Z s(u)b_u\),
+\[
+      \mu(M)=\min_u s(u)^2\prod_i(n_i-u_i).
+\]
+Each displayed cost is attained since the nonzero entries of \(b_u\)
+are signed units. For the lower bound divide a nonzero word by the
+largest chain value \(s\) dividing all its coefficients in this basis.
+If \(s\) is the last value, integrality alone gives squared length
+at least \(s^2\), and the basis contains a single-site word of cost
+at most \(s^2\). Otherwise choose a prime in the next ratio at
+which the divided coefficients have insufficient common valuation.
+Remove that common prime power and reduce. This leaves a nonzero
+polynomial using only indices with \(s(u)\le s\). Successive univariate
+root bounds give at least \(\prod_i(n_i-u_i)\) occupied sites for its
+lexicographically leading index \(u\). Each occupied site cost at least
+\(s^2\) in the original word.
+
+Scanning the generators thus finds a shortest vector in classical
+polynomial time. Enumerating all equality cases costs
+\(2^{O(\log^4(2N))}\operatorname{poly}(S)\). On a binary grid with
+power-of-two scales, a Barnes--Wall lattice containing \(M\) has the
+same minimum, so listing its first shell and filtering reduces this to
+\(2^{O(\log^2(2N))}\operatorname{poly}(S)\).
+\href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/research-audits/dyadic-single-row/HIDDEN_RATIONAL_TENSOR_FACTORS.md#signed-newton-grids-and-tensor-purity}{Equality cases, shell enumeration and tensor products.}
 
 \section{Using one recovered cube}
 
