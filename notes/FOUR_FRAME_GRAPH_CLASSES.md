@@ -37,7 +37,7 @@ The construction also controls the integral-coordinate part of any fixed energy 
 \[
                    L(f)\cap R^2=\{(u,v)\in R^2:v=gu\bmod2\},
 \]
-independent of \(a\). Thus even complete bounded shell data in the displayed common chart can agree on exponentially many different marked isometry classes.
+independent of \(a\). Thus even complete bounded shell data in the displayed common chart can agree on exponentially many different marked isometry classes. In native rank two, an ordinary class contains at most \(O(n^2)\) inequivalent marks, so the same \(2^{n/2}/n^{O(1)}\) lower bound holds for ordinary Euclidean isometry classes. [Fixed-rank conjugacy count](VANDERMONDE_SWITCH_LIMITS.md#distinct-marked-classes-can-be-ordinarily-isometric)
 
 ## Exact finite checks
 

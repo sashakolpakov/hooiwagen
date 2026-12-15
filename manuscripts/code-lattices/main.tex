@@ -83,6 +83,16 @@ The supplied \href{https://arxiv.org/abs/1805.01196}{Hu--Nebe models} also give 
 
 There is a separate polynomial bound for sections of unbounded index. In a supplied standard Barnes--Wall frame, suppose the rational section is the direct sum of local spaces of rank at most \(u\) on parallel blocks (cosets of a binary subspace). A shortest word exists on at most three blocks. Indeed, four occupied block labels can be sent bijectively to \(\mathbb F_2^2\) by an affine map: prescribe it on an affine basis of the four points, respecting the parallelogram relation if there is one. Each cell indicator is quadratic on the binary coordinates, so its sign change preserves the Barnes--Wall lattice. Subtracting the sign-changed word puts twice its projection in the original section. If all four cells are occupied these four nonzero words have total squared norm four times the shortest grade, hence all four are shortest. Each has fewer occupied blocks. Enumerating triples of blocks and solving exact SVP on their saturated sections therefore finds one shortest word in \(2^{O(u)}\operatorname{poly}(S)\) time. This applies to the displayed parallel partition and includes the case of three occupied blocks.
 
+From an ordinary rational Gram alone, a designated standard integral
+Barnes--Wall tensor factor of rank \(4^j\ge4\) can also be recovered in
+zero-error expected quantum time \(2^{O(\log^2(2N))}\operatorname{poly}(S)\), for
+arbitrary cofactor rank and discriminant. The recovered chart is checked
+by a Gram identity and unimodularity. If every indecomposable component
+has residual rank at most \(b\) after removing such factors, the complete
+shortest shell costs \(2^{O(\log^2(2N)+b)}\operatorname{poly}(S)\). The argument uses
+purity of minima in these tensor products.
+\href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/research-audits/dyadic-single-row/HIDDEN_RATIONAL_TENSOR_FACTORS.md#a-barneswall-factor-from-the-ordinary-gram}{Factor recovery, cancellation and shell proof.}
+
 \section{Using one recovered cube}
 
 Let \(L\) denote the input lattice. Its dual \(L^\#\) consists of vectors pairing integrally with every element of \(L\) in the input metric. Then \(L+cpL^\#\) is the native lift of \(C+C^\perp\). Indeed, the unscaled dual of \(\Lambda(C)\), multiplied by \(p\), consists of the integral vectors whose residues annihilate \(C\). For a code with complementary dual (an LCD code), \(C+C^\perp=\F_p^N\). We obtain the ambient cube \(\Z^N\) in the written rational vector space. At rate one half, \((\det G)^{1/N}=cp\), so the sum can be computed before finding \(p\) or \(c\). The rational content of a matrix is the positive generator of the additive group spanned by its entries. The cube Gram has content \(c\), since a basis Gram for the ordinary cube is integral unimodular.
@@ -370,7 +380,29 @@ Indeed, a nonzero fiber coefficient vector supported on at most \(T\) sites has 
 
 Linnik's theorem gives such a prime \(p\le n^6\) for every sufficiently large dyadic \(n\) \cite{linnik}. Taking \(b=2,m=64\) in the deterministic construction gives \(\mu(J)/p\ge p^{1/16}>(2n)^{1/16}\). Taking \(m=128\) gives exponent \(1/32\) and also the random-mask guarantee.
 
-A different law gives an expected running time for the complete search. At any split prime \(p\le n^L\), take a dyadic lower degree \(m=\Theta(\log n)\), with a sufficiently large constant. Prescribe any lower fibers as full or empty. In a fixed number of further fibers select each lift independently with fixed probability \(0<\theta<1\). From the coefficient ideal, a deterministic algorithm returns the first shell and the complete list at any rational center through squared radius \(\eta\mu(J)\), for fixed \(\eta>0\). Its expected time over the masks is polynomial, and every mask costs at most \(2^{O(\log^2 n)}\operatorname{poly}(S)\). Rotations bound the ratio of the inner and outer lower minima. Long progressions then recover the residues of nearby packets; when the test fails, exact searches on the possible packets price that draw. With \(m=\Theta(\log^2 n)\), testing the restricted Fourier matrices gives expected quasipolynomial time even when the number \(t\) of variable fibers grows, provided \(t\log p=O(\log n\log\log n)\). The fixed-\(m\) half-rate result above retains its stated probability guarantee.
+Full-law bounds depend on the mask distribution and on the target.
+In supplied coefficient coordinates, let \(p\le n^L\) split completely.
+At lower degree \(m=\Theta(\log n)\) with sufficiently large constant,
+a fixed number of independent partial fibers gives polynomial mean time
+for the entire first shell and each closed rational-target list through
+\(\eta\mu\), with fixed \(\eta>0\). Every draw costs at most
+\(2^{O(\log^2 n)}\operatorname{poly}(S)\). The same bounds hold for independent fair
+signed switches with protected checks: first decode the integral
+translates, then use their shifted syndromes to decode the added checks.
+At fixed \(m>8bL\) for \(b\) lower pairs, the iid fair model gives polynomial mean time for affine
+lists under the proved pre-mask cap and constant target-excess tests.
+A polynomial or quasipolynomial mean for the unrestricted fair fixed-degree first-shell search remains open.
+Without protected checks a fixed-rank signed module still admits the
+polynomial mean at logarithmic lower degree when the integrality and
+positive rows each have fixed positive marginal probability and are
+independent across sites within each fiber. The two stages use all
+integrality rows and then all positive rows. The
+\href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/VANDERMONDE_SWITCH_SHELLS.md#signed-switches-and-affine-targets}{signed-mask proof}
+gives the biased, limited-independence and affine excess hypotheses, and the
+\href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/PAIRED_SWITCH_PLACEMENT.md#successive-child-ideals-through-a-fixed-search-radius}{successive child-ideal test}
+certifies prescribed runs for every completion. At \(m=\Theta(\log^2 n)\)
+the independent partial-fiber model with growing \(t\) retains the
+expected quasipolynomial bound when \(t\log p=O(\log n\log\log n)\).
 \href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/VANDERMONDE_SWITCH_SHELLS.md#complete-affine-lists-on-independent-partial-fibers}{Proof, including exceptional draws}.
 
 \section{Exact classical checks}

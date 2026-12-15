@@ -394,10 +394,16 @@ corrections}
 
 \section{Practical evidence}\label{practical-evidence}
 
-The conservative general quantum schedule in
-\href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/advent-2026-working/FINITE_CAP_ARITHMETIC_CERTIFICATES_AND_ORIGINAL_WORD_RECOVERY.md\#parameters-confidence-and-the-actual-limitation}{Section
-19D} uses at least nine primes, 512 slots and auxiliary rank at least
-\(2^{512}\) for \(C\ge1\). Its end-to-end resource cost is still open.
+The
+\href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/advent-2026-working/FINITE_CAP_ARITHMETIC_CERTIFICATES_AND_ORIGINAL_WORD_RECOVERY.md\#parameters-confidence-and-the-actual-limitation}{general
+quantum construction} has two branches. Its interpolation schedule uses
+at least nine primes and 512 slots. At finite degrees below its label
+threshold the specified fallback enumerates residue classes by ordinary
+closest-vector calls. On the public Darmstadt rank-256 instance the
+packing radius satisfies \(B<32s_1\). With the proved floor
+\(L=1{,}193{,}729\), the inequality \(11^2 L>4B\) permits one
+closest-vector call in each coset modulo 11. That still costs
+\(11^{256}\) calls in this implementation.
 
 Classical coefficient-ideal searches have been checked at ordinary rank
 1,024. They certified the squared minimum at all 1,056 places above the
@@ -411,13 +417,18 @@ specified panels.
 \href{https://github.com/sashakolpakov/hooiwagen/blob/main/code/experiments/coefficient-prime-panels/README.md}{Prime-ideal
 certificates}
 
-On the public Darmstadt rank-256, conductor-512, seed-zero instance, the
-squared minimum remains undetermined here. The coefficient-norm lower
-bound from the index is 1,048,113. An implementation claim for
-unrestricted exact search would also require a first-covering algorithm,
-feasible parameters, and measured acquisition and readout costs.
-\href{https://www.latticechallenge.org/ideallattice-challenge/}{Darmstadt
-challenge data}
+On the official Darmstadt ideal at rank 64, conductor 128, seed zero,
+the squared minimum is \textbf{4,906,283}. All 128 shortest vectors are
+signed rotations of the public vector submitted under the name Walter
+White. Two complete integer traversals took 151 and 183 seconds on a
+shared arm64 host, starting from a stored reduced basis and the public
+radius. At rank 256, conductor 512, seed zero, the certified interval is
+\textbf{1,193,729 to 33,499,932}. The lower endpoint combines ideal
+classes in two subfields. The upper endpoint is a packing guarantee. The
+public Huiwen Jia vector has squared length 731,054,363. Exact search on
+this instance remains open.
+\href{https://github.com/sashakolpakov/hooiwagen/blob/main/code/experiments/coefficient-prime-panels/README.md\#darmstadt-challenge-ideals}{Certificates,
+timing boundaries and official inputs}
 
 \chapter{1. Introduction and theorem
 statements}\label{introduction-and-theorem-statements}
@@ -37883,6 +37894,15 @@ The local congruences give the same pattern. The checks at 193 and 257 cross eve
 
 Two larger examples illustrate what the complexity bound measures. In degree 64 the all-odd product \((17,\zeta^8-3)(257,\zeta-9)\) had a unique closest point at squared distance \(9949/961\) with 4,369 states at the peak. An independent search enumerated candidates inside the eight smaller blocks and joined them at 257. It found the same answer and was faster on this target. In degree 1024 a prime of index \(97^{64}\) gave squared distance \(124484/961\) with 16 ties. Exact enumeration in the 64 local blocks agreed. The latter example already admits single-prime descent. It illustrates the distinction between the absolute norm and the local state count.
 
+On the official Darmstadt rank-64, conductor-128 ideal (seed zero),
+all 128 signed rotations of the public word of squared length
+\(4{,}906{,}283\) comprise the shortest shell. A second triangular form
+whose rotation average lies below the true Gram prunes the search while
+retaining a representative of every orbit. At rank 256 the coefficient
+norm and two compatible ideal-class tests give a floor of
+\(1{,}193{,}729\). The packing upper bound is \(33{,}499{,}932\).
+\href{https://github.com/sashakolpakov/hooiwagen/blob/main/code/experiments/coefficient-prime-panels/README.md#darmstadt-challenge-ideals}{Original inputs, certificates and replay instructions.}
+
 The computations use integer or rational arithmetic and serve as finite checks on the proofs. The ideal theorem takes an ordinary power-basis ideal as input. The uniform quasipolynomial complexity of exact SVP for unrestricted fixed-rank modules over the same rings remains open.
 
 \section{Recovering coefficient coordinates}\hypertarget{ref:decoding-theory:sec:hidden}{}\label{ref:decoding-theory:sec:hidden}
@@ -38155,7 +38175,10 @@ parent. Its ideal is Galois invariant. This applies to the ordinary
 coefficient metric, and more generally to a weight in \(E^+\).
 
 In particular \(d=16\) allows 29 of the 32 odd residue classes modulo
-64. Further odd factors of total cost \(X\) can occur anywhere. A
+64. Increasing the parent degree to 32 covers all primes congruent to
+31 modulo 64, and degree 64 covers 125 of the 128 odd classes modulo
+256 by the same valuation test. The uniform issue is a growing parent
+degree at arbitrary binary prime height. Further odd factors of total cost \(X\) can occur anywhere. A
 single factor over a completely split prime outside the parent's support
 already makes the valuation pattern of the whole ideal fail literal
 descent to any proper subfield. Theorem~\ref{ref:decoding-theory:thm:block-descent} still
@@ -38915,21 +38938,18 @@ Theorem~\ref{ref:decoding-theory:thm:denominator-shell} identifies its shortest 
 conclusion to \(p^v<1.23^n\). Multiplication by \(a\) gives the claim.
 \end{proof}
 
-\paragraph{Comparison with a quantum shell bound.}
-A separate working result, stated in the companion note
-\emph{A rational shift in the Hermitian value ideal}, lists all
-vectors up to a cap \(B\) in bounded-error quantum
-\(n^{O(\log n)}\poly(\beta)\) time when \(B\) lies in the real ideal
-generated by the Hermitian values and
-\(B/(\det G)^{1/n}\le1.7342\). Its proof and hypotheses are separate
-from the classical decoder above. For an overideal \(D^{-1}\supset R\)
-take \(B=1\). The word \(1\) has Hermitian value one and the determinant
-scale is \(\N(D)^{-2/n}\). A common integer scaling of the Gram matrix
-and cap restores integrality and preserves the ratio. Thus the
-shifted-cap result computes the actual shortest shell after \(v\)
-deletions throughout \(p^v\le1.7342^{n/2}\), including equality.
-The classical \(1.23^n\) criterion determines the shell in advance.
-The numerical computations in this paper use classical arithmetic.
+\paragraph{Recovering the shell after deletions.}
+For the divided overideal \(D^{-1}\supset R\), the word \(1\) gives an
+incumbent of squared length one. Its least squared slope equals its
+rank-one determinant scale \(\N(D)^{-2/n}=p^{-2v/n}\).
+If \(p^v\le C^{n/2}\) for any fixed \(C\), the closed ball through one
+therefore contains the full shortest shell and lies within the
+\href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/advent-2026-working/FINITE_CAP_ARITHMETIC_CERTIFICATES_AND_ORIGINAL_WORD_RECOVERY.md#19h-complete-affine-balls-in-every-fixed-native-rank}{certified fixed-multiple quantum list bound}. Repricing this list and
+multiplying back by \(a\) gives every original minimum in zero-error
+expected \(n^{O_C(\log n)}\poly(\beta)\) time.
+The classical \(1.23^n\) criterion above identifies the shell in advance.
+The earlier rational-shift construction gives the explicit ratio \(1.7342\)
+using membership in the Hermitian value ideal.
 
 One extra check has a different consequence. The preceding identity gives
 \[
@@ -44193,6 +44213,16 @@ The supplied \href{https://arxiv.org/abs/1805.01196}{Hu--Nebe models} also give 
 
 There is a separate polynomial bound for sections of unbounded index. In a supplied standard Barnes--Wall frame, suppose the rational section is the direct sum of local spaces of rank at most \(u\) on parallel blocks (cosets of a binary subspace). A shortest word exists on at most three blocks. Indeed, four occupied block labels can be sent bijectively to \(\mathbb F_2^2\) by an affine map: prescribe it on an affine basis of the four points, respecting the parallelogram relation if there is one. Each cell indicator is quadratic on the binary coordinates, so its sign change preserves the Barnes--Wall lattice. Subtracting the sign-changed word puts twice its projection in the original section. If all four cells are occupied these four nonzero words have total squared norm four times the shortest grade, hence all four are shortest. Each has fewer occupied blocks. Enumerating triples of blocks and solving exact SVP on their saturated sections therefore finds one shortest word in \(2^{O(u)}\operatorname{poly}(S)\) time. This applies to the displayed parallel partition and includes the case of three occupied blocks.
 
+From an ordinary rational Gram alone, a designated standard integral
+Barnes--Wall tensor factor of rank \(4^j\ge4\) can also be recovered in
+zero-error expected quantum time \(2^{O(\log^2(2N))}\operatorname{poly}(S)\), for
+arbitrary cofactor rank and discriminant. The recovered chart is checked
+by a Gram identity and unimodularity. If every indecomposable component
+has residual rank at most \(b\) after removing such factors, the complete
+shortest shell costs \(2^{O(\log^2(2N)+b)}\operatorname{poly}(S)\). The argument uses
+purity of minima in these tensor products.
+\href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/research-audits/dyadic-single-row/HIDDEN_RATIONAL_TENSOR_FACTORS.md#a-barneswall-factor-from-the-ordinary-gram}{Factor recovery, cancellation and shell proof.}
+
 \section{Using one recovered cube}
 
 Let \(L\) denote the input lattice. Its dual \(L^\#\) consists of vectors pairing integrally with every element of \(L\) in the input metric. Then \(L+cpL^\#\) is the native lift of \(C+C^\perp\). Indeed, the unscaled dual of \(\Lambda(C)\), multiplied by \(p\), consists of the integral vectors whose residues annihilate \(C\). For a code with complementary dual (an LCD code), \(C+C^\perp=\F_p^N\). We obtain the ambient cube \(\Z^N\) in the written rational vector space. At rate one half, \((\det G)^{1/N}=cp\), so the sum can be computed before finding \(p\) or \(c\). The rational content of a matrix is the positive generator of the additive group spanned by its entries. The cube Gram has content \(c\), since a basis Gram for the ordinary cube is integral unimodular.
@@ -44471,7 +44501,29 @@ Indeed, a nonzero fiber coefficient vector supported on at most \(T\) sites has 
 
 Linnik's theorem gives such a prime \(p\le n^6\) for every sufficiently large dyadic \(n\) \cite{ref:code-lattices:linnik}. Taking \(b=2,m=64\) in the deterministic construction gives \(\mu(J)/p\ge p^{1/16}>(2n)^{1/16}\). Taking \(m=128\) gives exponent \(1/32\) and also the random-mask guarantee.
 
-A different law gives an expected running time for the complete search. At any split prime \(p\le n^L\), take a dyadic lower degree \(m=\Theta(\log n)\), with a sufficiently large constant. Prescribe any lower fibers as full or empty. In a fixed number of further fibers select each lift independently with fixed probability \(0<\theta<1\). From the coefficient ideal, a deterministic algorithm returns the first shell and the complete list at any rational center through squared radius \(\eta\mu(J)\), for fixed \(\eta>0\). Its expected time over the masks is polynomial, and every mask costs at most \(2^{O(\log^2 n)}\operatorname{poly}(S)\). Rotations bound the ratio of the inner and outer lower minima. Long progressions then recover the residues of nearby packets; when the test fails, exact searches on the possible packets price that draw. With \(m=\Theta(\log^2 n)\), testing the restricted Fourier matrices gives expected quasipolynomial time even when the number \(t\) of variable fibers grows, provided \(t\log p=O(\log n\log\log n)\). The fixed-\(m\) half-rate result above retains its stated probability guarantee.
+Full-law bounds depend on the mask distribution and on the target.
+In supplied coefficient coordinates, let \(p\le n^L\) split completely.
+At lower degree \(m=\Theta(\log n)\) with sufficiently large constant,
+a fixed number of independent partial fibers gives polynomial mean time
+for the entire first shell and each closed rational-target list through
+\(\eta\mu\), with fixed \(\eta>0\). Every draw costs at most
+\(2^{O(\log^2 n)}\operatorname{poly}(S)\). The same bounds hold for independent fair
+signed switches with protected checks: first decode the integral
+translates, then use their shifted syndromes to decode the added checks.
+At fixed \(m>8bL\) for \(b\) lower pairs, the iid fair model gives polynomial mean time for affine
+lists under the proved pre-mask cap and constant target-excess tests.
+A polynomial or quasipolynomial mean for the unrestricted fair fixed-degree first-shell search remains open.
+Without protected checks a fixed-rank signed module still admits the
+polynomial mean at logarithmic lower degree when the integrality and
+positive rows each have fixed positive marginal probability and are
+independent across sites within each fiber. The two stages use all
+integrality rows and then all positive rows. The
+\href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/VANDERMONDE_SWITCH_SHELLS.md#signed-switches-and-affine-targets}{signed-mask proof}
+gives the biased, limited-independence and affine excess hypotheses, and the
+\href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/PAIRED_SWITCH_PLACEMENT.md#successive-child-ideals-through-a-fixed-search-radius}{successive child-ideal test}
+certifies prescribed runs for every completion. At \(m=\Theta(\log^2 n)\)
+the independent partial-fiber model with growing \(t\) retains the
+expected quasipolynomial bound when \(t\log p=O(\log n\log\log n)\).
 \href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/VANDERMONDE_SWITCH_SHELLS.md#complete-affine-lists-on-independent-partial-fibers}{Proof, including exceptional draws}.
 
 \section{Exact classical checks}
@@ -44523,7 +44575,7 @@ A general concealed code may have a large hull, and for growing \(p\) its shorte
 
 
 \begin{quote}\small\noindent\textbf{Overview.}
-Let \(R=\mathbb Z[X]/(X^n+1)\), where \(n\) is a power of two, and draw \(f\in R\) with independent centered bounded integer coefficients of a fixed nonconstant law. From an arbitrary basis of \(fR\), a quantum algorithm finds every shortest vector with zero output error in expected \(n^{O(\log n)}\operatorname{poly}(\beta)\) time on a fraction \(1-o(1)\) of draws, where \(\beta\) is the written input length. It also works from the Gram matrix and the action of \(X\) alone. The ideal of Hermitian pairings conceals a positive generator \(h\). The involution \(X\mapsto-X\) gives a computable residue class for \(h/\tau h\). Recovering this ratio reveals the ideal of \(h+\tau h\), where a rank-one decoder applies. A verified coefficient enumeration then determines the shortest shell.
+Let \(R=\mathbb Z[X]/(X^n+1)\), where \(n\) is a power of two, and draw \(f\in R\) with independent centered bounded integer coefficients of a fixed nonconstant law. From an arbitrary basis of \(fR\), a quantum algorithm finds every shortest vector with zero output error in expected \(n^{O(\log n)}\operatorname{poly}(\beta)\) time on a fraction \(1-o(1)\) of draws, where \(\beta\) is the written input length. It also works from the Gram matrix and the action of \(X\) alone. The ideal of Hermitian pairings conceals a positive generator \(h\). The involution \(X\mapsto-X\) gives a computable residue class for \(h/\tau h\). Recovering this ratio reveals the ideal of \(h+\tau h\), where a rank-one decoder applies. A verified coefficient enumeration then determines the shortest shell. For sparse ternary coefficients of density \(\theta\), a separate template search bounds the mean over every nonzero draw by polynomial overhead times \(\exp(O(n\sqrt\theta))\) for the classical whole-shell algorithm, and \(\exp(O(n\theta^{2/3}))\) for a bounded-error quantum algorithm finding one shortest vector.
 \end{quote}
 
 \section{The problem}
@@ -44533,7 +44585,7 @@ Write \(\zeta=\exp(\pi i/n)\), \(K=\mathbb Q(\zeta)\) and \(R=\Rring\). For \(u=
 \begin{refRandomPrincipalIdealstheorem}\hypertarget{ref:random-principal-ideals:thm:main}{}\label{ref:random-principal-ideals:thm:main}
 Let \(n\) grow through powers of two. Draw \(f_j\) independently from the same fixed centered bounded integer distribution of positive variance. Present \(fR\) in its coefficient metric, up to an arbitrary positive rational scale, by an ideal basis, or by a Gram matrix \(G\) and the matrix \(J\) of multiplication by \(\zeta\) in an arbitrary integral basis. On a fraction tending to one of the draws, the algorithm finds the complete shortest shell and witnesses for all successive minima in zero-output-error expected quantum time \(n^{O(\log n)}\operatorname{poly}(\beta)\), where \(\beta\) is the written input length.
 \end{refRandomPrincipalIdealstheorem}
-The probability concerns the draw of \(f\). For each good draw, the expected time concerns the algorithm's randomness and is uniform over changes of basis. The exceptional draws are excluded from the time claim. Fair signs and uniform draws from \(\{-1,0,1\}\) are two examples. The solver never needs the sampled coefficients or their variance. An ideal basis gives \(G,J\) by rational linear algebra. Any nonzero vector and its first \(n-1\) rotations are independent, so a shortest vector yields witnesses at all successive minima.
+The probability concerns the draw of \(f\). For each good draw, the expected time concerns the algorithm's randomness and is uniform over changes of basis. Fair signs and uniform ternary coefficients are examples of the fixed-law theorem. Its time bound applies to the good draws. Section~\ref{ref:random-principal-ideals:sec:sparse-ternary} separately bounds the mean over every nonzero draw from the sparse ternary law. The solver never needs the sampled coefficients or their variance. An ideal basis gives \(G,J\) by rational linear algebra. Any nonzero vector and its first \(n-1\) rotations are independent, so a shortest vector yields witnesses at all successive minima.
 
 The short-generator problem provides a comparison. Cramer, Ducas, Peikert and Regev recover a short generator from another generator differing by a cyclotomic unit under a logarithmic concentration hypothesis \cite[Theorem 4.1]{ref:random-principal-ideals:cdpr}. Conjugate quotients and subfield reduction also appear in earlier principal-ideal algorithms \cite[Section 3]{ref:random-principal-ideals:subfield}. Here we start from the marked Gram and verify shortestness among all vectors. We use the canonical-filtration and ball-listing theorems of \cite{ref:random-principal-ideals:galactic}, prescribed-generator recognition of Lenstra and Silverberg \cite{ref:random-principal-ideals:lensil}, and classical enumeration \cite{ref:random-principal-ideals:fp}. The new step is the use of a dyadic residue and the statistics of two conjugates to recover the missing Hermitian value.
 
@@ -44853,6 +44905,38 @@ ambient ball cost \(n^{O(s)}\), since every word in the ball uses at most
 \(s\) signed unit-coordinate increments. Dovetail this deterministic
 search with the spectral algorithm.
 \end{proof}
+
+\paragraph{Expectation over every nonzero draw.}
+Let \(K=|\operatorname{supp} f|\) and
+\(B_n(j)=\#\{z\in\mathbb Z^n:\|z\|^2\le j\}\).
+Continuing the verified classical template search by increasing support
+returns the full first shell by level \(K\), in polynomial bit overhead
+times \(B_n(K)\). Every tried template is in that ball, and each feasible
+enumeration prefix extends by zeros. For one first and its independent
+rotations, \href{https://arxiv.org/abs/quant-ph/9607014}{Dürr--Høyer
+minimum finding} costs polynomial overhead times \(\sqrt{B_n(K)}\) in
+expectation, with success at least \(2/3\) on each input. Index templates
+by subsets and signs, amplify each finite search to miss probability
+\(2^{-100n}\), and verify matches. After all misses use the classical
+search. The true level contains a match, so the probability of paying
+any later costs is at most \(2^{-100n}\), and their worst size is
+polynomial overhead times \(B_n(n)+3^n<2\cdot12^n\). Rank the final
+ball by the integer recurrence
+\(B_s(j)=\sum_{a^2\le j}B_{s-1}(j-a^2)\), then minimize over its actual
+nonzero ideal members, retaining the template as an incumbent.
+
+For \(\alpha=1,1/2\), use
+\(B_n(j)\le2^j\binom{n+j}{j}\le(4n)^j/j!\) and
+\(\Pr(K=j)\le(n\theta)^j/j!\).
+Writing \(x=n\theta(4n)^\alpha\), the positive-index sum for
+\(\mathbb E[B_n(K)^\alpha\mathbf1_{K>0}]\) is at most
+\(x\exp((1+\alpha)x^{1/(1+\alpha)})\) by the exponential series.
+Division by \(\Pr(K>0)\ge\min(1,n\theta)/2\) gives full conditional
+means of \(\exp(O(n\sqrt\theta))\) classically and
+\(\exp(O(n\theta^{2/3}))\) quantumly, times a fixed polynomial in \(n\)
+and the maximum written input length. Thus the respective strict
+quasipolynomial ranges are \(\theta=O(\log^4(2n)/n^2)\) and
+\(\theta=O(\log^3(2n)/n^{3/2})\).
 
 
 \section{Finite checks and the boundary of the argument}

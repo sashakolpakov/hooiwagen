@@ -21,7 +21,7 @@
 \begin{document}
 \maketitle
 \begin{abstract}
-Let \(R=\mathbb Z[X]/(X^n+1)\), where \(n\) is a power of two, and draw \(f\in R\) with independent centered bounded integer coefficients of a fixed nonconstant law. From an arbitrary basis of \(fR\), a quantum algorithm finds every shortest vector with zero output error in expected \(n^{O(\log n)}\operatorname{poly}(\beta)\) time on a fraction \(1-o(1)\) of draws, where \(\beta\) is the written input length. It also works from the Gram matrix and the action of \(X\) alone. The ideal of Hermitian pairings conceals a positive generator \(h\). The involution \(X\mapsto-X\) gives a computable residue class for \(h/\tau h\). Recovering this ratio reveals the ideal of \(h+\tau h\), where a rank-one decoder applies. A verified coefficient enumeration then determines the shortest shell.
+Let \(R=\mathbb Z[X]/(X^n+1)\), where \(n\) is a power of two, and draw \(f\in R\) with independent centered bounded integer coefficients of a fixed nonconstant law. From an arbitrary basis of \(fR\), a quantum algorithm finds every shortest vector with zero output error in expected \(n^{O(\log n)}\operatorname{poly}(\beta)\) time on a fraction \(1-o(1)\) of draws, where \(\beta\) is the written input length. It also works from the Gram matrix and the action of \(X\) alone. The ideal of Hermitian pairings conceals a positive generator \(h\). The involution \(X\mapsto-X\) gives a computable residue class for \(h/\tau h\). Recovering this ratio reveals the ideal of \(h+\tau h\), where a rank-one decoder applies. A verified coefficient enumeration then determines the shortest shell. For sparse ternary coefficients of density \(\theta\), a separate template search bounds the mean over every nonzero draw by polynomial overhead times \(\exp(O(n\sqrt\theta))\) for the classical whole-shell algorithm, and \(\exp(O(n\theta^{2/3}))\) for a bounded-error quantum algorithm finding one shortest vector.
 \end{abstract}
 
 \section{The problem}
@@ -34,7 +34,7 @@ Write \(\zeta=\exp(\pi i/n)\), \(K=\mathbb Q(\zeta)\) and \(R=\Rring\). For \(u=
 \begin{theorem}\label{thm:main}
 Let \(n\) grow through powers of two. Draw \(f_j\) independently from the same fixed centered bounded integer distribution of positive variance. Present \(fR\) in its coefficient metric, up to an arbitrary positive rational scale, by an ideal basis, or by a Gram matrix \(G\) and the matrix \(J\) of multiplication by \(\zeta\) in an arbitrary integral basis. On a fraction tending to one of the draws, the algorithm finds the complete shortest shell and witnesses for all successive minima in zero-output-error expected quantum time \(n^{O(\log n)}\operatorname{poly}(\beta)\), where \(\beta\) is the written input length.
 \end{theorem}
-The probability concerns the draw of \(f\). For each good draw, the expected time concerns the algorithm's randomness and is uniform over changes of basis. The exceptional draws are excluded from the time claim. Fair signs and uniform draws from \(\{-1,0,1\}\) are two examples. The solver never needs the sampled coefficients or their variance. An ideal basis gives \(G,J\) by rational linear algebra. Any nonzero vector and its first \(n-1\) rotations are independent, so a shortest vector yields witnesses at all successive minima.
+The probability concerns the draw of \(f\). For each good draw, the expected time concerns the algorithm's randomness and is uniform over changes of basis. Fair signs and uniform ternary coefficients are examples of the fixed-law theorem. Its time bound applies to the good draws. Section~\ref{sec:sparse-ternary} separately bounds the mean over every nonzero draw from the sparse ternary law. The solver never needs the sampled coefficients or their variance. An ideal basis gives \(G,J\) by rational linear algebra. Any nonzero vector and its first \(n-1\) rotations are independent, so a shortest vector yields witnesses at all successive minima.
 
 The short-generator problem provides a comparison. Cramer, Ducas, Peikert and Regev recover a short generator from another generator differing by a cyclotomic unit under a logarithmic concentration hypothesis \cite[Theorem 4.1]{cdpr}. Conjugate quotients and subfield reduction also appear in earlier principal-ideal algorithms \cite[Section 3]{subfield}. Here we start from the marked Gram and verify shortestness among all vectors. We use the canonical-filtration and ball-listing theorems of \cite{galactic}, prescribed-generator recognition of Lenstra and Silverberg \cite{lensil}, and classical enumeration \cite{fp}. The new step is the use of a dyadic residue and the statistics of two conjugates to recover the missing Hermitian value.
 
@@ -363,6 +363,38 @@ ambient ball cost \(n^{O(s)}\), since every word in the ball uses at most
 \(s\) signed unit-coordinate increments. Dovetail this deterministic
 search with the spectral algorithm.
 \end{proof}
+
+\paragraph{Expectation over every nonzero draw.}
+Let \(K=|\operatorname{supp} f|\) and
+\(B_n(j)=\#\{z\in\mathbb Z^n:\|z\|^2\le j\}\).
+Continuing the verified classical template search by increasing support
+returns the full first shell by level \(K\), in polynomial bit overhead
+times \(B_n(K)\). Every tried template is in that ball, and each feasible
+enumeration prefix extends by zeros. For one first and its independent
+rotations, \href{https://arxiv.org/abs/quant-ph/9607014}{Dürr--Høyer
+minimum finding} costs polynomial overhead times \(\sqrt{B_n(K)}\) in
+expectation, with success at least \(2/3\) on each input. Index templates
+by subsets and signs, amplify each finite search to miss probability
+\(2^{-100n}\), and verify matches. After all misses use the classical
+search. The true level contains a match, so the probability of paying
+any later costs is at most \(2^{-100n}\), and their worst size is
+polynomial overhead times \(B_n(n)+3^n<2\cdot12^n\). Rank the final
+ball by the integer recurrence
+\(B_s(j)=\sum_{a^2\le j}B_{s-1}(j-a^2)\), then minimize over its actual
+nonzero ideal members, retaining the template as an incumbent.
+
+For \(\alpha=1,1/2\), use
+\(B_n(j)\le2^j\binom{n+j}{j}\le(4n)^j/j!\) and
+\(\Pr(K=j)\le(n\theta)^j/j!\).
+Writing \(x=n\theta(4n)^\alpha\), the positive-index sum for
+\(\mathbb E[B_n(K)^\alpha\mathbf1_{K>0}]\) is at most
+\(x\exp((1+\alpha)x^{1/(1+\alpha)})\) by the exponential series.
+Division by \(\Pr(K>0)\ge\min(1,n\theta)/2\) gives full conditional
+means of \(\exp(O(n\sqrt\theta))\) classically and
+\(\exp(O(n\theta^{2/3}))\) quantumly, times a fixed polynomial in \(n\)
+and the maximum written input length. Thus the respective strict
+quasipolynomial ranges are \(\theta=O(\log^4(2n)/n^2)\) and
+\(\theta=O(\log^3(2n)/n^{3/2})\).
 
 
 \section{Finite checks and the boundary of the argument}

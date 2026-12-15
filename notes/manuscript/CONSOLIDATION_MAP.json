@@ -651,8 +651,8 @@
     "Boudgoust--Gachon--Pellet-Mary approximate Hermite-SVP attribution and Theorem 3.1 locator retained from the announcement"
   ],
   "generated_by": "code/build/consolidate_reference.py",
-  "generated_input_sha256": "038c0dbc8fe2e72da685956e77bf07126c19ca6a5988ad487147f3b8e64ce84d",
-  "generated_output_sha256": "af05fc5db3b556954cd5c635db2ff8db7d20fd26ce3caf236c343e64253f379b",
+  "generated_input_sha256": "d27fbfa035996f25394038df124bded0e409fcec737ac6d2b6dc029958ad9711",
+  "generated_output_sha256": "ef5f063827f186c23cb45ac5c852eda8b6d0b0c959ab9b59271da07f8d5cb4b1",
   "label_crosswalk": [
     {
       "chapter": "decoding-theory",
@@ -1831,14 +1831,14 @@
     {
       "bibliography_keys": [],
       "body_owner": "decoding-theory",
-      "bytes": 9543,
+      "bytes": 9789,
       "original_labels": [
         "sec:block-descent",
         "thm:block-descent"
       ],
       "proof_environments": 2,
       "sections": 1,
-      "sha256": "77403f8310144aec655a477c5adb6f19bf943a2d205da58655e1f99b41f997b0",
+      "sha256": "db9f552776d9167ce88b8c2e54fa5854b09ffce5f3b5a933d2c2cfec65f624e8",
       "source": "notes/manuscript/src/dyadic-decoding/block-descent.tex",
       "used_by": [
         "decoding-theory"
@@ -2141,13 +2141,13 @@
     {
       "bibliography_keys": [],
       "body_owner": "decoding-theory",
-      "bytes": 6533,
+      "bytes": 7198,
       "original_labels": [
         "sec:checks"
       ],
       "proof_environments": 0,
       "sections": 2,
-      "sha256": "185a09b111a74d19d3903b54a60e10f4abb2363cfd4a3759a21308a3755c333c",
+      "sha256": "a59d040d7198262a03830440797d3bbc1da553d019e751b3bf693c06b48d4ab8",
       "source": "notes/manuscript/src/dyadic-decoding/ideal-evidence.tex",
       "used_by": [
         "decoding-theory",
@@ -2436,7 +2436,7 @@
     {
       "bibliography_keys": [],
       "body_owner": "decoding-theory",
-      "bytes": 22850,
+      "bytes": 22873,
       "original_labels": [
         "sec:shells",
         "thm:denominator-energy",
@@ -2449,7 +2449,7 @@
       ],
       "proof_environments": 4,
       "sections": 2,
-      "sha256": "37c8e6699b74e141ad27eaffb9a8b645eb3e66b06d124bd052cc02cf8c68fff3",
+      "sha256": "455be447fef2a6e1892b29ccb9f53c1205f1e19b8c168508838d657501ea9bb7",
       "source": "notes/manuscript/src/dyadic-decoding/shells.tex",
       "used_by": [
         "decoding-theory"
@@ -2726,7 +2726,7 @@
         "code-haviv-regev"
       ],
       "body_owner": "code-lattices",
-      "bytes": 50032,
+      "bytes": 51550,
       "original_labels": [
         "thm:code-isometry",
         "thm:main",
@@ -2744,7 +2744,7 @@
       ],
       "proof_environments": 9,
       "sections": 6,
-      "sha256": "980b77348d996903bece7fb4086eb57534580860d847a093e66c2e33f87dad5a",
+      "sha256": "99d57a74a3293151cdac7131615bcfb0dead460ebd22bab5004b7d563b10589e",
       "source": "notes/manuscript/src/hidden-code-lattices/shortest-vectors-without-the-coordinates.tex",
       "used_by": [
         "code-lattices"
@@ -3014,14 +3014,14 @@
     {
       "bibliography_keys": [],
       "body_owner": "random-principal-ideals",
-      "bytes": 4615,
+      "bytes": 6398,
       "original_labels": [
         "sec:sparse-ternary",
         "thm:sparse-ternary"
       ],
       "proof_environments": 1,
       "sections": 1,
-      "sha256": "5a48bc0c745b857ec0abd6d8064b4a96a8a76665bbd52fc8e3a8a8479e190704",
+      "sha256": "1603fdc632f884ce16620adbac6fc629b50e93374f87545d74456ce75cca5eb6",
       "source": "notes/manuscript/src/random-principal-ideals/extensions.tex",
       "used_by": [
         "random-principal-ideals"
@@ -3036,13 +3036,13 @@
         "lensil"
       ],
       "body_owner": "random-principal-ideals",
-      "bytes": 10961,
+      "bytes": 11392,
       "original_labels": [
         "thm:main"
       ],
       "proof_environments": 1,
       "sections": 3,
-      "sha256": "dbea71a21c9e83ed192e0b80b15b82fe356e3f5a9f6f7581d1f809a39e901a8b",
+      "sha256": "dfa13f16afc2bc94c49061c78fdf265446539f57a962fecd8c2708ccbdc8cce4",
       "source": "notes/manuscript/src/random-principal-ideals/paper.tex",
       "used_by": [
         "random-principal-ideals"

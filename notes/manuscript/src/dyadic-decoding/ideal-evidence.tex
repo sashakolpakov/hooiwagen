@@ -41,4 +41,13 @@ The local congruences give the same pattern. The checks at 193 and 257 cross eve
 
 Two larger examples illustrate what the complexity bound measures. In degree 64 the all-odd product \((17,\zeta^8-3)(257,\zeta-9)\) had a unique closest point at squared distance \(9949/961\) with 4,369 states at the peak. An independent search enumerated candidates inside the eight smaller blocks and joined them at 257. It found the same answer and was faster on this target. In degree 1024 a prime of index \(97^{64}\) gave squared distance \(124484/961\) with 16 ties. Exact enumeration in the 64 local blocks agreed. The latter example already admits single-prime descent. It illustrates the distinction between the absolute norm and the local state count.
 
+On the official Darmstadt rank-64, conductor-128 ideal (seed zero),
+all 128 signed rotations of the public word of squared length
+\(4{,}906{,}283\) comprise the shortest shell. A second triangular form
+whose rotation average lies below the true Gram prunes the search while
+retaining a representative of every orbit. At rank 256 the coefficient
+norm and two compatible ideal-class tests give a floor of
+\(1{,}193{,}729\). The packing upper bound is \(33{,}499{,}932\).
+\href{https://github.com/sashakolpakov/hooiwagen/blob/main/code/experiments/coefficient-prime-panels/README.md#darmstadt-challenge-ideals}{Original inputs, certificates and replay instructions.}
+
 The computations use integer or rational arithmetic and serve as finite checks on the proofs. The ideal theorem takes an ordinary power-basis ideal as input. The uniform quasipolynomial complexity of exact SVP for unrestricted fixed-rank modules over the same rings remains open.

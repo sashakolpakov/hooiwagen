@@ -1,0 +1,24 @@
+{
+  "official_sha256": "c33b9817dc9763cab77f6bd3f778c2558da25ea335d428f44eb6766363814f71",
+  "candidate_norm_ceiling": 20000000,
+  "initial_only_degree32_survivor": 2767361,
+  "checked_prime_power_norms": 4294,
+  "joint_orientation_tests": [
+    "JOIN 2767361 1 8 16 0 []",
+    "JOIN 4979713 5 8 16 0 []",
+    "JOIN 7459841 9 8 16 0 []",
+    "JOIN 7485953 2 8 16 0 []",
+    "JOIN 9023489 8 8 16 0 []",
+    "JOIN 16410113 13 8 16 0 []",
+    "JOIN 17049089 9 8 16 4 [99, 227, 355, 483]"
+  ],
+  "first_remaining_cofactor_norm_within_ceiling": 17049089,
+  "cofactor_norm_lower": 17049089,
+  "squared_minimum_lower": 1193729,
+  "candidates_sha256": "0b8a141f0c526724075dfa0b6a6c3e11451ab8d39b37ec2be4e1ee37ea997552",
+  "elapsed_seconds": 285.243,
+  "platform": "macOS-26.4.1-arm64-arm-64bit-Mach-O",
+  "gp_sha256": "588e14b568cb2a76414b90a2e262405999fbfd1e40ce4ee16ce99b3387e27277",
+  "certified_generator_order": 21121,
+  "auxiliary_nonpower_residue": 3871224
+}
