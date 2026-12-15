@@ -1,32 +1,5 @@
-\section{Reading a marked Gram in coordinates}
-\label{filter-reader-coordinates}
-
-\paragraph{How to form the first ideal.}
-Write \(X=\zeta_{2n}\), let \(S\) be its supplied matrix and put
-\(\langle b,c\rangle=b^tGc\). Each pair of input basis vectors gives
-an element of \(R_n=\mathbb Z[X]/(X^n+1)\) by the formula
-\[
- h_{ij}=\sum_{k=0}^{n-1}\langle e_i,S^ke_j\rangle X^k.
-\]
-To see what the calculation measures, choose any nonzero rational
-vector \(b\) and identify \(S^k b\) with \(X^k\) for \(0\le k<n\).
-These vectors are a rational basis because \(X^n+1\) is irreducible.
-Writing the input lattice in this basis gives the fractional ideal \(I\),
-a full integer lattice in \(K_n\) stable under multiplication by \(X\).
-If \(e_i\) maps to \(x_i\), then \(h_{ij}=\alpha x_i\bar x_j\).
-Indeed the average of \(X^j\) vanishes for \(0<|j|<n\), so
-\(\operatorname{av}(tX^{-k})\) extracts the coefficient of \(X^k\)
-in \(t\). Applying this to \(t=\alpha x_i\bar x_j\) gives precisely
-the displayed inner product. The integer span of all these products
-is \(V=\alpha I\bar I\), since the \(x_i\) form an integer basis of
-\(I\). Thus the coefficient columns of the \(h_{ij}\) give a basis for
-\(V\) by Hermite normal form, even when a generator of \(I\) is unknown.
-The ideal quotient \(U/W\) consists of those field elements \(t\)
-for which \(tW\subseteq U\). At a promised outer level \(V=(f)W\)
-with \(\tau W=W\), since the remaining value ideal extends from the
-field fixed by \(\tau\). Thus \(W\) cancels in \(V/\tau V\).
-
-\paragraph{A degree-sixteen input.}
+\section{A degree-sixteen reconstruction}\label{filter-reader-coordinates}
+\hypertarget{filter-worked-example}{}
 Number the input vectors \(e_0,\ldots,e_{15}\). The scalar action is
 \[
  S e_0=e_1+e_2,\qquad S e_i=e_{i+1}\ (1\le i<15),\qquad

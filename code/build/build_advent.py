@@ -44,7 +44,7 @@ def prepare(name,number=None):
 
 front='''---
 title: "Integral metrics, tensor tags, and exact lattice readout"
-subtitle: "Working manuscript · 47 chapters"
+subtitle: "Quantum and classical algorithms for shortest vectors in structured lattices"
 author: "Alexander Kolpakov — Advent 2026"
 date: ""
 lang: en

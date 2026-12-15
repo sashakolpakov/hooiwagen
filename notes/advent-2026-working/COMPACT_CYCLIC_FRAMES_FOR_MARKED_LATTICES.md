@@ -483,5 +483,3 @@ The constructive source is the peer proof [Nearly isometric cyclic cube frames a
 The minimum-preserving prefix antecedent is Section 5 of the reviewed [fixed-rank filtration-reset note](../research-audits/global-unconditional-audit-2026-12-06/FIXED_RANK_BALANCED_DYADIC_BASES_BY_CANONICAL_FILTRATION_RESET.md). Chapters 31 and 35 provide its operative algorithms and all quantum/failure costs. The earlier same-rank cyclic compiler and the unary random-pencil construction are credited in the peer source; no novelty claim about cyclic reduction or local generator selection is needed here.
 
 The output is an input-acquired compact finite quotient, with all track amplitudes units, an exact objective and complete original first-shell coverage. The remaining question is how to select a minimizing label or a minimum-preserving useful section within that quotient. Neither compactness of its binary description nor the near-isometry supplies that selection.
-
-No mathematical program, numerical experiment, test or build was used in this derivation.

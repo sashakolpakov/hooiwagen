@@ -265,9 +265,4 @@ The remaining input-height and advice bounds must come from that next constructi
 
 ## Sources and exact scope
 
-This is an original exposition of the complete primary §4: its central-character projection, coherent subgroup conversion, recursive circuits, binary Fourier sampling, unique lifting and generator-recovery budget. The proof above uses the concrete group and class-state chapters, not a generic hidden-subgroup interface. The standard choice of a deterministic nonzero kernel vector replaces the primary's least-binary-vector convention; its existence, reversible polynomial computation and the cancellation proof are given explicitly.
-
-The primary is publicly pinned at [primary manuscript](https://github.com/anthropics/formal-math/blob/487d55985d80f85f6b749248c513ec43eae38336/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf). Its entire §4 was freshly read for this draft in the readable extraction SHA256 bf9ab4e627ab14acbbdc19a1b67fed12251549a4df33df71af1dbc09a6f23729, including the conversion example and all proofs. The operative §5.2--§5.3 extraction interface was also refreshed. Historical reviewed private [classical predecessor](CLASSICAL_FOUNDATIONS.md) SHA256 acea8d5fc7ad30fb91fa6b6b1597bbbc381332e3136e422962e3ba3b31692e36 and [Gaussian predecessor](GAUSSIAN_CLASS_STATE.md) SHA256 e88134cd27787e01cc828d4094298b12ad30a3747e6e527c5a57b3c42b3a1fb1 remain frozen.
-
-This is a working proof chapter. No mathematical program, numerical experiment, test or build was used.
-
+Section 4 of the [primary paper](https://github.com/anthropics/formal-math/blob/487d55985d80f85f6b749248c513ec43eae38336/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf) derives subgroup recovery from its central-character projection. Here the [group construction](CLASSICAL_FOUNDATIONS.md) and the [Gaussian class state](GAUSSIAN_CLASS_STATE.md) give the input to that projection. When the recursive circuit needs a nonzero kernel vector, any deterministic choice suffices. The cancellation argument above explains why. Sections 5.2–5.3 of the primary paper use the recovered generators to lift a lattice vector.

@@ -36,33 +36,27 @@
 \vspace{5pt}{\normalsize \paperbyline\par}
 \end{center}
 \begin{abstract}
-For every integer \(q\ge2\) we solve exact closest-vector search for
-the binary parity-check power gadget in \(O(n^{3/2})\) arithmetic
-operations at its usual digit length \(n=\lceil\log_2 q\rceil\).
-The target and residue are arbitrary. This answers the polynomial-time
-part of Micciancio's arbitrary-modulus question for parity-check
-gadgets at every fixed base. Once the represented integer is fixed,
-six possible values per carry suffice.
-For dyadic cyclotomic ideals, the input basis alone gives exact shortest
-and closest vectors in \(\exp(O(\log^2 n))\) time up to polynomial
-input arithmetic for \(O(\log n)\) signed prime ideal factors above
-polynomial-size primes. There is also a sharp boundary for principal
-ideals given by a generator. Two nonzero coefficients admit polynomial-time
-closest-vector search. With the three coefficients of
-\(9+X+X^{\sqrt n+1}\), decision-CVP is NP-complete as the degree grows,
-even though every supporting prime splits completely and the shortest
-vectors are precisely the signed generator rotations. For every three-term
-generator whose primitive coefficients have polylogarithmic bit length,
-we solve exact shortest-vector search in deterministic quasipolynomial
-time. With one dominant coefficient, polynomial time suffices at any
-height and support size. In the two-string binary gadget, three nonzero digits in
-an invertible multiplier likewise suffice for NP-complete decision-CVP.
-Finally, in the negacyclic graph \(y=Ax\bmod Q\), choose \(A\)
-uniformly from the full residue ring of degree \(n\). For every fixed
-\(\epsilon>0\) and \(2\le Q\le(1-\epsilon)n/(\pi\mathrm e)\),
-the \(4n\) signed coordinate multiples of \(Q\) are the entire
-shortest shell with exponentially high probability. At \(Q=2\)
-a linear-time test finds a shortest vector for every multiplier.
+An integer can have many representations modulo \(q\). Given a noisy
+observation of its digits, how do we find a nearest representation
+and count the ties? For binary weights \(1,2,\ldots,2^{n-1}\), with
+\(n=\lceil\log_2 q\rceil\), we give an exact algorithm using
+\(O(n^{3/2})\) arithmetic operations for every \(q\ge2\). Its running
+time comes from a geometric fact. Once the represented integer is
+fixed, each carry in a nearest word has at most six possible values.
+The argument extends to any fixed base.
+
+For an ideal in a dyadic cyclotomic ring the same question takes a
+different form. We compute, from a basis, which partial congruences
+the remaining coordinates can satisfy. This gives exact shortest and
+closest vectors in \(\exp(O(\log^2 n))\) time, up to polynomial bit
+cost, for products of \(O(\log n)\) signed prime ideal factors over
+polynomial-size primes. The two search problems can behave quite
+differently on the same ideal. We give a family with three-term
+generators for which the closest-vector decision problem is NP-complete,
+yet the signed rotations of the generator are precisely its shortest
+vectors. The final sections compare the predicted search sizes with
+exact computations and examine which vectors minimize for a uniformly
+random ring multiplier.
 \end{abstract}
 
 \noindent\textbf{Full paper.}
@@ -214,22 +208,73 @@ at every embedding.
 For every subset \(S\) of the Galois group, the coefficient basis of
 \(I=\prod_{\sigma\in S}\sigma P\) suffices to recover all shortest words
 and the complete ball about any rational target through squared radius
-\(\eta\mu(I)\), for fixed \(\eta\ge0\), in deterministic
-\(2^{O_\eta(d)}\poly(\beta)\) time per ideal.
+\(\eta\mu(I)\), for every fixed rational \(\eta\ge0\), in deterministic
+\(n^{O_\eta(1)}2^{O_\eta(d)}\poly(\beta)\) time per ideal.
 Indeed \(I=cAR\) with \(c=\prod_{\sigma\in S}\sigma f\) and
 \(A=\prod_{\sigma\in S}(\sigma J)^{-1}\).
 For a generator \(\tau\) of \(\operatorname{Gal}(K/E)\), put \(D=I/\tau I\).
-The generator \(c/\tau c\) has absolute square within \(4n2^{-n-6}\) of
-one at every embedding. Nearest plane recovers this square in the real part of
-\(D\bar D\) (rank \(n/2\), minimum length at least one by ideal norm).
-Prescribed generation, testing the \(2n\) associates, and Hilbert~90 recover
-\(cE\). The relative trace makes the packets orthogonal. Bounded distortion
-leaves \(O_\eta(1)\) exceptions to nearest-packet choices; lower-dimensional
-CVP lists their alternatives. \href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/research-audits/dyadic-single-row/STOPPING_THE_SCALAR_SEARCH_ON_AN_INVERSE_SPLIT_PRIME.md#all-masks-above-one-prepared-prime}{Proof and construction for arbitrarily large \(p\).}
-Among split primes, the fraction admitting \((f)=PJR\) with within-fiber
-distortion at most \(C>1\) for every subproduct is
-\(n^{-n}\exp(O_C(n))\) when \(d=O(\log^2 n)\), taking the prime-height
-limit at each fixed field first. \href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/research-audits/dyadic-single-row/NARROW_ARCHIMEDEAN_SPLIT_PRIME_SAMPLING.md#density-of-one-chart-for-every-mask}{Density proof.}
+Let \(t=c/\tau c\), so \(D=tR\). The hypothesis forces each
+conjugate of \(t\bar t\) within \(4n2^{-n-6}\) of one. Each is a
+product of at most \(n\) ratios of two numbers in
+\([1-2^{-n-6},1+2^{-n-6}]\). In the real lattice
+\(U=(D\bar D)\cap K^+\) every nonzero element has length at least
+one. Indeed \(N(D\bar D)=1\); if \(b\in U\) is nonzero, then
+\((b)\subseteq D\bar D\) gives \(|N(b)|\ge1\). The arithmetic and
+geometric mean inequality gives the length bound in coefficient norm.
+In a \(3/4\)-LLL-reduced basis of this rank-\(n/2\) lattice, every
+Gram--Schmidt length is at least \(2^{-(n/2-1)/2}\) times the shortest
+length. This follows by iterating the LLL inequality between adjacent
+squared Gram--Schmidt lengths, starting at the first basis vector.
+The above error is less than half this lower bound, so successive
+nearest-integer rounding at target \(1\) returns \(t\bar t\).
+
+For its return \(b\), check total positivity and \(bR=D\bar D\).
+\href{https://arxiv.org/pdf/1706.07373\#page=2}{Lenstra and Silverberg,
+Theorem~1.3} then decides in deterministic polynomial time whether
+\(D=uR\) with \(u\bar u=b\), and supplies one such \(u\) if it exists.
+Its associates with this absolute square differ by the \(2n\) roots
+of unity. For each of those choices solve \(w=u\tau w\) by rational
+linear algebra. For the true choice \(w=c\) is a solution, and the
+ratio of any two nonzero solutions lies in \(E\). Check from the
+basis that \(I=w A'R\), with \(A'=(I/w)\cap E\), and verify that
+the ratios between the largest and smallest conjugates of \(w\bar w\)
+above each embedding of \(E\) are bounded by \(C=2\).
+The true choice passes because changing \(w\) by a scalar of \(E\)
+rescales each fiber by a constant, and the original \(c\) is a
+product of at most \(n\) factors with the displayed distortion.
+
+Here is why the recovered coordinates give a complete list at an
+arbitrary target. Average \(w\bar w\) over the embeddings above each
+embedding of \(E\). The resulting metric on \(A'R\) is an orthogonal sum
+of \(n/d\) copies of a rank-\(d\) lattice because the relative trace kills
+the products between different powers of \(\zeta\). Call its squared
+minimum \(\mu_0\). The measured bound on each fiber places the
+original squared length, after multiplying back by \(w\), between
+\(1/C\) and \(C\) times this reference length. A reference ball of
+squared radius \(T\mu_0\), \(T=\eta C^2\), therefore contains the
+entire requested physical ball after dividing the target by \(w\).
+Use \(\eta=1\) at the origin first to compute the physical minimum.
+Given a target, fix one nearest point in each reference block.
+In any block where a candidate differs from that point, the triangle
+inequality forces the candidate's squared distance from the target
+block to be at least \(\mu_0/4\). At most \(\lfloor4T\rfloor\) blocks
+can differ. Try their positions. In each, solve closest-vector problems
+in the classes modulo \(1+\lfloor2\sqrt T\rfloor\) times the block
+lattice. The distance between two distinct members of one class exceeds
+the ball diameter. Thus the list includes every boundary point.
+Multiply back by \(w\), compute the actual squared distances, and keep
+precisely the points within the requested radius. For fixed \(T\) the
+choices of positions cost a polynomial in \(n\), and the block
+searches cost \(2^{O_T(d)}\poly(\beta)\).
+\href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/research-audits/dyadic-single-row/STOPPING_THE_SCALAR_SEARCH_ON_AN_INVERSE_SPLIT_PRIME.md#all-masks-above-one-prepared-prime}{Construction at arbitrarily large primes.}
+
+A separate density calculation concerns the frequency of shared
+coordinates. Fix constants \(a>0\) and \(C,K_0>1\). It counts split
+primes for which the lower ideal is integral with \(N_EJ\le e^{ad}\),
+\(q(f)\le K_0p^{2/n}\), and the within-fiber distortion is at most
+\(C\) for every subset product. For \(d=O(\log^2 n)\) the relative density among split primes in \([X,2X]\) is \(n^{-n}\exp(O_C(n))\), as \(X\to\infty\) at each fixed field before taking the limit in \(n\). The decoding
+argument above is per ideal and uses no density estimate.
+\href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/research-audits/dyadic-single-row/NARROW_ARCHIMEDEAN_SPLIT_PRIME_SAMPLING.md#density-of-one-chart-for-every-mask}{Prime distribution and density calculation.}
 
 \input{dyadic-decoding/ideal-evidence}
 \input{dyadic-decoding/uniform-graph}

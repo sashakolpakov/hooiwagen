@@ -254,9 +254,4 @@ Uniformity follows because dimensions, sample counts and repetition counts are f
 
 ## Sources and exact scope
 
-This chapter supplies a fresh exposition of complete primary §5.1--§5.3 and §6.1--§6.2, read in full for this draft. The parameter proof uses elementary bounds slightly different from the primary's numerical presentation, with the same constants and final interface. The integral embedding, transported advice, rational target rounding and complete coset list are proved above. The subgroup and Gaussian chapters remain separate frozen dependencies.
-
-The primary is pinned at [primary manuscript](https://github.com/anthropics/formal-math/blob/487d55985d80f85f6b749248c513ec43eae38336/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf); readable extraction SHA256 bf9ab4e627ab14acbbdc19a1b67fed12251549a4df33df71af1dbc09a6f23729. Historical reviewed private predecessor hashes are acea8d5fc7ad30fb91fa6b6b1597bbbc381332e3136e422962e3ba3b31692e36 ([classical](CLASSICAL_FOUNDATIONS.md)), e88134cd27787e01cc828d4094298b12ad30a3747e6e527c5a57b3c42b3a1fb1 ([Gaussian](GAUSSIAN_CLASS_STATE.md)) and 5175b98c2f739d6821896d3d1c7ddf14b8ec23636ab76dfbbba7f2d0229cc82e ([subgroup](SUBGROUP_RECOVERY.md)).
-
-This is a working proof chapter. No mathematical program, experiment, test or build was used.
-
+The integral embedding and the decoder follow [§§5.1–5.3 and 6.1–6.2 of the primary paper](https://github.com/anthropics/formal-math/blob/487d55985d80f85f6b749248c513ec43eae38336/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf). The [lattice decomposition](CLASSICAL_FOUNDATIONS.md), [Gaussian class state](GAUSSIAN_CLASS_STATE.md) and [subgroup algorithm](SUBGROUP_RECOVERY.md) supply their inputs. The parameter estimates above justify rational target rounding and show that every required coset occurs on the list. The next chapter constructs the short vectors the decoder takes as advice.

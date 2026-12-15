@@ -34,7 +34,17 @@
 \begin{document}
 \maketitle
 \begin{abstract}\noindent
-Suppose a quantum register associates each of a trillion candidate vectors with its squared length. What operation returns the shortest one? This question separates six ideas that often run together. How much of an encoded table can be read? How do possible paths combine? What does an entangled register record? What survives measurement or uncomputation? How likely is a useful observation after repeated trials? Finally, what certifies that an observed vector is shortest? Worked examples follow the amplitudes, the measured probabilities and the finite operation counts. Only elementary probability and linear algebra are assumed.
+A quantum circuit records four squared lengths, \(9,4,9,1\), at four
+equally weighted indices. Measuring the two registers gives the shortest entry
+with probability \(1/4\). We calculate how a reversible comparison with the
+threshold \(4\), followed by interference, raises that probability to one.
+When the threshold is unknown, the minimum-finding algorithm of D\"urr and
+H{\o}yer uses \(O(\sqrt M)\) evaluations of a table of \(M\) entries to
+return a least entry with probability at least one half. Sections 5--7
+explain the access to the table that this bound requires. Section 9
+constructs a finite table for a lattice and proves that it contains a
+globally shortest vector. The examples assume elementary linear algebra
+and probability.
 \end{abstract}
 
 \section{The shortest vector is in the state. How do we get it?}
@@ -449,9 +459,6 @@ The distinction from unstructured search lies in a specific identity. Alternativ
 
 \sectiongap
 \section{How do we know the table covers a shortest vector?}
-For structured lattice algorithms with proved coverage and explicit
-costs, see the reference volume's \href{https://github.com/sashakolpakov/hooiwagen/blob/main/manuscripts/reference/main.pdf#nameddest=ref:decoding-theory}{chapter on exact lattice decoding}. The elementary examples here are self-contained.
-
 Let $a_1,\ldots,a_d$ be a lattice basis and let $G_{ij}=\langle a_i,a_j\rangle$ be its positive-definite integral \emph{Gram matrix}. The integer tuple $z\in\mathbb Z^d$ specifies the physical vector $v(z)=\sum_i z_i a_i$, with squared length $q(z)=\|v(z)\|^2=z^{\mathsf T}Gz$. A search index will encode $z$; it is another layer of labelling, not the physical vector itself. The smallest diagonal entry $B=\min_iG_{ii}$ is an upper bound on the nonzero minimum because each basis vector is available. With $\langle u,z\rangle_G=u^{\mathsf T}Gz$, Cauchy--Schwarz gives
 \[
    |z_j|=|\langle G^{-1}e_j,z\rangle_G|
@@ -584,4 +591,6 @@ Rabin and Scott give the original deterministic simulation of nondeterministic a
 \bibitem{dh} C. D\"urr and P. H\o yer. \href{https://arxiv.org/abs/quant-ph/9607014}{A Quantum Algorithm for Finding the Minimum}. Preprint (1996, revised 1999), Theorem~1.
 \bibitem{shor} P. W. Shor. \href{https://arxiv.org/abs/quant-ph/9508027}{Polynomial-Time Algorithms for Prime Factorization and Discrete Logarithms on a Quantum Computer}. \emph{SIAM Journal on Computing} 26 (1997), 1484--1509.
 \end{thebibliography}
+\par\smallskip\noindent OpenAI Codex assisted with the exposition and the checks of the worked examples.
+\par\smallskip\noindent Related material appears in \href{https://github.com/sashakolpakov/hooiwagen/blob/main/manuscripts/reference/main.pdf#nameddest=ref:decoding-theory}{Integral metrics, tensor tags, and exact lattice readout}.
 \end{document}

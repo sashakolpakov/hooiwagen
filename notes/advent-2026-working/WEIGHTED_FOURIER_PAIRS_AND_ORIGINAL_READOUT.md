@@ -382,5 +382,3 @@ The coefficient equation and the original ideal can both be computed. The unreso
 This chapter adapts the fully reviewed analytical note [Weighted paired Fourier quantiles at an intermediate scale](../research-audits/global-unconditional-audit-2026-12-06/WEIGHTED_PAIRED_FOURIER_QUANTILES.md), source SHA256 453606f9912f29fe8355c5d076457beea5426a190b288390c1d36525ba30d4bb.
 
 Chapter 36 supplies the exact conditional law, wrap and collision estimates, actual paired module, original projection and measured-index facts. Chapter 37 supplies the finite Fejér sampler and actual-pair neutrality theorem. Chapter 31 supplies the certified canonical algorithm; it is not an unproved shortest-vector oracle. The new estimates developed here are the direct difference tail, its whole-vector integration, the balanced metric and their resulting scale comparisons.
-
-No mathematical program, numerical experiment, test or build was used in this derivation.

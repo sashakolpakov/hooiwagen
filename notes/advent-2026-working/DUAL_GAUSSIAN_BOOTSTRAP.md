@@ -365,9 +365,4 @@ Standard finite-gate compilation and polynomial-time exact integer linear algebr
 
 ## Sources and exact scope
 
-This is a fresh exposition of the complete primary Appendix B and §7.1--§7.3, using the already proved Gaussian-mass, quadratic-tail and proper-subspace lemmas. Lemmas A.5--A.6 in Appendix A were freshly read with their proofs. The choices (1), (20) and (22) deliberately simplify finite-grid and sampling constants; their stronger bounds and the unchanged output guarantees are proved explicitly above. The primary's numerical experiments and timing comparisons are not used.
-
-The primary is pinned at [primary manuscript](https://github.com/anthropics/formal-math/blob/487d55985d80f85f6b749248c513ec43eae38336/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf); readable extraction SHA256 bf9ab4e627ab14acbbdc19a1b67fed12251549a4df33df71af1dbc09a6f23729. The [preceding decoder chapter](INTEGRAL_DECODER.md) was reviewed at historical private precursor SHA256 ab46135e2a029dbfa299822e14ed0af5af4b405a9f773cd108e6e55a21d0787f.
-
-This is a working proof chapter. No mathematical program, experiment, test or build was used.
-
+The [integral decoder](INTEGRAL_DECODER.md) takes short dual vectors as advice. Appendix B and §§7.1–7.3 of the [primary paper](https://github.com/anthropics/formal-math/blob/487d55985d80f85f6b749248c513ec43eae38336/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf) construct that advice. The estimates above use the Gaussian mass and tail bounds from Appendix A, including Lemmas A.5–A.6. Equations (1), (20) and (22) give the grid and sampling constants used here.

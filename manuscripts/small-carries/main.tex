@@ -68,42 +68,30 @@ SoCG 2017, 22:1--22:15. \href{https://doi.org/10.4230/LIPIcs.SoCG.2017.22}{Artic
 \vspace{5pt}{\normalsize \paperbyline\par}
 \end{center}
 \begin{abstract}
-For every integer \(q\ge2\) we solve exact closest-vector search for
-the binary parity-check power gadget in \(O(n^{3/2})\) arithmetic
-operations at its usual digit length \(n=\lceil\log_2 q\rceil\).
-The target and residue are arbitrary. This answers the polynomial-time
-part of Micciancio's arbitrary-modulus question for parity-check
-gadgets at every fixed base. Once the represented integer is fixed,
-six possible values per carry suffice.
-For dyadic cyclotomic ideals, the input basis alone gives exact shortest
-and closest vectors in \(\exp(O(\log^2 n))\) time up to polynomial
-input arithmetic for \(O(\log n)\) signed prime ideal factors above
-polynomial-size primes. There is also a sharp boundary for principal
-ideals given by a generator. Two nonzero coefficients admit polynomial-time
-closest-vector search. With the three coefficients of
-\(9+X+X^{\sqrt n+1}\), decision-CVP is NP-complete as the degree grows,
-even though every supporting prime splits completely and the shortest
-vectors are precisely the signed generator rotations. For every three-term
-generator whose primitive coefficients have polylogarithmic bit length,
-we solve exact shortest-vector search in deterministic quasipolynomial
-time. With one dominant coefficient, polynomial time suffices at any
-height and support size. In the two-string binary gadget, three nonzero digits in
-an invertible multiplier likewise suffice for NP-complete decision-CVP.
-Finally, in the negacyclic graph \(y=Ax\bmod Q\), choose \(A\)
-uniformly from the full residue ring of degree \(n\). For every fixed
-\(\epsilon>0\) and \(2\le Q\le(1-\epsilon)n/(\pi\mathrm e)\),
-the \(4n\) signed coordinate multiples of \(Q\) are the entire
-shortest shell with exponentially high probability. At \(Q=2\)
-a linear-time test finds a shortest vector for every multiplier.
+An integer can have many representations modulo \(q\). Given a noisy
+observation of its digits, how do we find a nearest representation
+and count the ties? For binary weights \(1,2,\ldots,2^{n-1}\), with
+\(n=\lceil\log_2 q\rceil\), we give an exact algorithm using
+\(O(n^{3/2})\) arithmetic operations for every \(q\ge2\). Its running
+time comes from a geometric fact. Once the represented integer is
+fixed, each carry in a nearest word has at most six possible values.
+The argument extends to any fixed base.
+
+For an ideal in a dyadic cyclotomic ring the same question takes a
+different form. We compute, from a basis, which partial congruences
+the remaining coordinates can satisfy. This gives exact shortest and
+closest vectors in \(\exp(O(\log^2 n))\) time, up to polynomial bit
+cost, for products of \(O(\log n)\) signed prime ideal factors over
+polynomial-size primes. The two search problems can behave quite
+differently on the same ideal. We give a family with three-term
+generators for which the closest-vector decision problem is NP-complete,
+yet the signed rotations of the generator are precisely its shortest
+vectors. The final sections compare the predicted search sizes with
+exact computations and examine which vectors minimize for a uniformly
+random ring multiplier.
 \end{abstract}
 
-\noindent\textbf{Place in the collection.}
-This article develops the complete algorithmic narrative and proofs
-for power gadgets and ideal decoding. The same authoritative proof
-fragments are integrated once in \href{https://github.com/sashakolpakov/hooiwagen/blob/main/manuscripts/reference/main.pdf#nameddest=ref:decoding-theory}{\emph{Integral metrics, tensor tags, and exact lattice readout}}, alongside the module extensions, hidden metrics and further
-reductions. The links below identify their reference destinations;
-the former Power Gadgets and Dyadic Cyclotomic Ideals announcements
-are preserved as historical editions.
+
 
 \section{What must one block tell the next?}
 Imagine choosing the integer coordinates of a point nearest to a target
@@ -242,9 +230,6 @@ The general ideal algorithm computes the number of states from an input
 basis, including when different blocks impose conditions on one another.
 
 \section{The congruence as a family of hyperplanes}
-\noindent\emph{Reference destination:} \href{https://github.com/sashakolpakov/hooiwagen/blob/main/manuscripts/reference/main.pdf#nameddest=ref:decoding-theory:thm:scalar}{The congruence as a family of hyperplanes}.
-
-
 For an integer \(b\ge2\) set \(\g=(1,b,\ldots,b^{n-1})\). A power gadget represents residues modulo \(q\) by integer vectors. A residue usually has many representations. At \(t=0\) one may want the shortest representation. More generally, \(t\) specifies the point to which the representation should be as close as possible. Write
 \[
    L_s=\{x\in\Z^n:\ip{\g}{x}\equiv s\pmod q\}.
@@ -302,9 +287,6 @@ For shortest vectors the zero layer needs its best nonzero word. With zeros appe
 The differences of a nonzero word sum to zero and include at least two nonzero integers. Thus the zero-layer minimum is \(b^2+1\), with exactly the \(2(n-1)\) signed columns as minimizers. Use this value for \(B\) and price the other layers at \(t=0\). When \(n=1\) the shortest points are \(\pm q\). This proves the two operation bounds. With rational targets one common denominator suffices. Projection and backward substitution involve powers of \(b\) with \(O(n\log b)\) bits. Starting at \(M_0\), the search can stop in either direction using a comparison of integer squares. Costs and path counts have polynomial bit length.
 
 \section{When the coefficients belong to another lattice}
-\noindent\emph{Reference destination:} \href{https://github.com/sashakolpakov/hooiwagen/blob/main/manuscripts/reference/main.pdf#nameddest=ref:decoding-theory:thm:tensor}{When the coefficients belong to another lattice}.
-
-
 
 One can replace each integer digit by a point of a Euclidean lattice \(D\). The target is now a sequence of vectors, and the objective is the sum of their squared errors. This gives the tensor-product problem discussed for nonorthogonal factors in \cite[Section 8]{mic}. A basis for \(D\) is supplied. If necessary, first project the targets onto its real span. The discarded squared distance is a known constant.
 
@@ -339,9 +321,6 @@ For SVP first compute a shortest pure tensor, meaning \(v\otimes u\) with nonzer
 There is a simpler shortest-vector result for small bases, valid for every dimension of \(D\). Write \(\mu\) for squared minimum. For \(2\le b\le6\), every shortest vector in \(L_0\otimes D\) is a pure tensor and \(\mu(L_0\otimes D)=\mu(L_0)\mu(D)\). This is a consequence of Kitaoka's theorem that a factor of rank at most 43 has only pure shortest tensors \cite{kit}. For \(n\ge2\), we have \(\mu(L_0)\le b^2+1\le37\). The product of two shortest vectors is an incumbent, so a shortest tensor has at most 37 nonzero physical rows, each costing at least \(\mu(D)\). Restrict \(L_0\) to the coordinates in their support by requiring zeros elsewhere. Expansion in a basis of \(D\) shows that the tensor belongs to the product with this restricted lattice. It is still shortest there, and the first factor now has rank at most 37. The case \(n=1\) is immediate. This identity reduces tensor SVP to the two separate minima. Finding a shortest vector of an arbitrary \(D\) retains its own complexity.
 
 \section{Two strings coupled by one multiplier}\label{sec:two-strings}
-\noindent\emph{Reference destination:} \href{https://github.com/sashakolpakov/hooiwagen/blob/main/manuscripts/reference/main.pdf#nameddest=ref:decoding-theory:sec:two-strings}{Two strings coupled by one multiplier}.
-
-
 
 Write \(X=x(b)=\sum_{i<n}x_i b^i\) and \(Y=y(b)\) for the evaluations
 of two integer strings. A unit \(A\bmod q\) defines the full lattice
@@ -499,9 +478,6 @@ when it was forbidden.
 
 \section{Two and three nonzero generator coefficients}
 \label{sec:three-shifts}
-\noindent\emph{Reference destination:} \href{https://github.com/sashakolpakov/hooiwagen/blob/main/manuscripts/reference/main.pdf#nameddest=ref:decoding-theory:sec:three-shifts}{Two and three nonzero generator coefficients}.
-
-
 
 Write \(R_n=\Z[X]/(X^n+1)\) for dyadic \(n\), with the Euclidean norm
 of the coefficient vector. Multiplication by \(X\) is the signed cyclic
@@ -688,9 +664,6 @@ least singular value of \(B\).
 
 \section{Exact shortest vectors for trinomials of bounded coefficient height}
 \label{sec:trinomial-svp}
-\noindent\emph{Reference destination:} \href{https://github.com/sashakolpakov/hooiwagen/blob/main/manuscripts/reference/main.pdf#nameddest=ref:decoding-theory:sec:trinomial-svp}{Exact shortest vectors for trinomials of bounded coefficient height}.
-
-
 
 Let \(R=\Z[\zeta]\), where \(\zeta=\zeta_{2n}\) and \(n\) is a power
 of two. Write \(\|x\|\) for the Euclidean norm in the power basis.
@@ -1074,9 +1047,6 @@ When \(n\) is a power of two and \(b^n=-1\bmod q\), evaluation at \(b\) is a rin
 
 
 \section{One lattice seen both ways}
-\noindent\emph{Reference destination:} \href{https://github.com/sashakolpakov/hooiwagen/blob/main/manuscripts/reference/main.pdf#nameddest=ref:small-carries}{Small Carries: algorithmic foundations and the gadget--ideal comparison}.
-
-
 Take a power of two \(n\ge2\), an integer \(b\ge2\), and \(q=b^n+1\).
 Put \(R=\Z[X]/(X^n+1)\) and let \(\zeta\) be the class of \(X\). Here we use \(n\) digits, one fewer than the standard length for this modulus.
 Evaluation at \(b\) induces an isomorphism
@@ -1110,9 +1080,6 @@ The next construction starts with the basis the reader is given and
 computes the number of residue classes at every block boundary.
 
 \section{Which ideals can we decode?}
-\noindent\emph{Reference destination:} \href{https://github.com/sashakolpakov/hooiwagen/blob/main/manuscripts/reference/main.pdf#nameddest=ref:decoding-theory:thm:ideal-product}{Exact decoding with signed prime factors}.
-
-
 Suppose an integer vector must satisfy a congruence modulo \(p\). To find the closest admissible vector to a target, one can read the coordinates in order and keep the cheapest partial answer for each of the \(p\) possible sums. A single prime ideal can impose many such congruences. The naive table then has one entry for every element of the whole residue field. Our starting question is how many of those entries can still matter halfway through the calculation.
 
 Let \(n\ge2\) be a power of two and put
@@ -1152,9 +1119,6 @@ Pan, Xu, Wadleigh and Cheng descend a prime ideal to a smaller field and also tr
 Prime ideals and their inverses occur in worst-case to average-case reductions for ideal SVP \cite{felderhoff}. Those distributions use \emph{absolute ideal norm}. Our guarantee uses rational prime sizes and the variation of valuations. The two parameters differ already for a prime ideal of residue degree \(f\), whose norm is \(p^f\). Occurrence in a particular cryptographic distribution requires a separate argument. Liu, Feng and Pan prove that unrestricted exact decision-CVP is NP-complete even for principal ideals in this coefficient metric \cite{liu}. A uniform quasipolynomial bound for exact SVP on unrestricted fixed-rank dyadic cyclotomic modules remains open. Even on a single completely split prime of size \(2^{\Theta(n)}\), the algorithm below gives only an exponential worst-case bound.
 
 \section{The algorithm from an ideal basis}\label{sec:profile}
-\noindent\emph{Reference destination:} \href{https://github.com/sashakolpakov/hooiwagen/blob/main/manuscripts/reference/main.pdf#nameddest=ref:decoding-theory:sec:profile}{The algorithm from an ideal basis}.
-
-
 
 Fix the block dimension \(d\mid n\). Write \(e=n/d\), \(\xi=\zeta^e\), \(E=\Q(\xi)\), \(S=\Z[\xi]\) and \(\rho=1-\xi\). When \(d=1\) these conventions give \(S=\Z\), \(\rho=2\). Sorting the power basis by its exponent modulo \(e\) writes each element uniquely as
 \[
@@ -1212,9 +1176,6 @@ There are \(O(eW_d^2)\) leaf pairs and \(O(eW_d^3)\) triples at the joins. Perio
 \end{proof}
 
 \section{An arithmetic bound for the measured width}\label{sec:cost}
-\noindent\emph{Reference destination:} \href{https://github.com/sashakolpakov/hooiwagen/blob/main/manuscripts/reference/main.pdf#nameddest=ref:decoding-theory:sec:cost}{An arithmetic bound for the measured width}.
-
-
 
 Let \(\mathfrak q\) run through the odd prime ideals of \(S\). For each one, take all exponents \(v_P(I)\) at primes of \(R\) over \(\mathfrak q\), including zeros. Let \(m_{\mathfrak q}\) be a median of this finite list. Define
 \[
@@ -1271,27 +1232,75 @@ at every embedding.
 For every subset \(S\) of the Galois group, the coefficient basis of
 \(I=\prod_{\sigma\in S}\sigma P\) suffices to recover all shortest words
 and the complete ball about any rational target through squared radius
-\(\eta\mu(I)\), for fixed \(\eta\ge0\), in deterministic
-\(2^{O_\eta(d)}\poly(\beta)\) time per ideal.
+\(\eta\mu(I)\), for every fixed rational \(\eta\ge0\), in deterministic
+\(n^{O_\eta(1)}2^{O_\eta(d)}\poly(\beta)\) time per ideal.
 Indeed \(I=cAR\) with \(c=\prod_{\sigma\in S}\sigma f\) and
 \(A=\prod_{\sigma\in S}(\sigma J)^{-1}\).
 For a generator \(\tau\) of \(\operatorname{Gal}(K/E)\), put \(D=I/\tau I\).
-The generator \(c/\tau c\) has absolute square within \(4n2^{-n-6}\) of
-one at every embedding. Nearest plane recovers this square in the real part of
-\(D\bar D\) (rank \(n/2\), minimum length at least one by ideal norm).
-Prescribed generation, testing the \(2n\) associates, and Hilbert~90 recover
-\(cE\). The relative trace makes the packets orthogonal. Bounded distortion
-leaves \(O_\eta(1)\) exceptions to nearest-packet choices; lower-dimensional
-CVP lists their alternatives. \href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/research-audits/dyadic-single-row/STOPPING_THE_SCALAR_SEARCH_ON_AN_INVERSE_SPLIT_PRIME.md#all-masks-above-one-prepared-prime}{Proof and construction for arbitrarily large \(p\).}
-Among split primes, the fraction admitting \((f)=PJR\) with within-fiber
-distortion at most \(C>1\) for every subproduct is
-\(n^{-n}\exp(O_C(n))\) when \(d=O(\log^2 n)\), taking the prime-height
-limit at each fixed field first. \href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/research-audits/dyadic-single-row/NARROW_ARCHIMEDEAN_SPLIT_PRIME_SAMPLING.md#density-of-one-chart-for-every-mask}{Density proof.}
+Let \(t=c/\tau c\), so \(D=tR\). The hypothesis forces each
+conjugate of \(t\bar t\) within \(4n2^{-n-6}\) of one. Each is a
+product of at most \(n\) ratios of two numbers in
+\([1-2^{-n-6},1+2^{-n-6}]\). In the real lattice
+\(U=(D\bar D)\cap K^+\) every nonzero element has length at least
+one. Indeed \(N(D\bar D)=1\); if \(b\in U\) is nonzero, then
+\((b)\subseteq D\bar D\) gives \(|N(b)|\ge1\). The arithmetic and
+geometric mean inequality gives the length bound in coefficient norm.
+In a \(3/4\)-LLL-reduced basis of this rank-\(n/2\) lattice, every
+Gram--Schmidt length is at least \(2^{-(n/2-1)/2}\) times the shortest
+length. This follows by iterating the LLL inequality between adjacent
+squared Gram--Schmidt lengths, starting at the first basis vector.
+The above error is less than half this lower bound, so successive
+nearest-integer rounding at target \(1\) returns \(t\bar t\).
+
+For its return \(b\), check total positivity and \(bR=D\bar D\).
+\href{https://arxiv.org/pdf/1706.07373\#page=2}{Lenstra and Silverberg,
+Theorem~1.3} then decides in deterministic polynomial time whether
+\(D=uR\) with \(u\bar u=b\), and supplies one such \(u\) if it exists.
+Its associates with this absolute square differ by the \(2n\) roots
+of unity. For each of those choices solve \(w=u\tau w\) by rational
+linear algebra. For the true choice \(w=c\) is a solution, and the
+ratio of any two nonzero solutions lies in \(E\). Check from the
+basis that \(I=w A'R\), with \(A'=(I/w)\cap E\), and verify that
+the ratios between the largest and smallest conjugates of \(w\bar w\)
+above each embedding of \(E\) are bounded by \(C=2\).
+The true choice passes because changing \(w\) by a scalar of \(E\)
+rescales each fiber by a constant, and the original \(c\) is a
+product of at most \(n\) factors with the displayed distortion.
+
+Here is why the recovered coordinates give a complete list at an
+arbitrary target. Average \(w\bar w\) over the embeddings above each
+embedding of \(E\). The resulting metric on \(A'R\) is an orthogonal sum
+of \(n/d\) copies of a rank-\(d\) lattice because the relative trace kills
+the products between different powers of \(\zeta\). Call its squared
+minimum \(\mu_0\). The measured bound on each fiber places the
+original squared length, after multiplying back by \(w\), between
+\(1/C\) and \(C\) times this reference length. A reference ball of
+squared radius \(T\mu_0\), \(T=\eta C^2\), therefore contains the
+entire requested physical ball after dividing the target by \(w\).
+Use \(\eta=1\) at the origin first to compute the physical minimum.
+Given a target, fix one nearest point in each reference block.
+In any block where a candidate differs from that point, the triangle
+inequality forces the candidate's squared distance from the target
+block to be at least \(\mu_0/4\). At most \(\lfloor4T\rfloor\) blocks
+can differ. Try their positions. In each, solve closest-vector problems
+in the classes modulo \(1+\lfloor2\sqrt T\rfloor\) times the block
+lattice. The distance between two distinct members of one class exceeds
+the ball diameter. Thus the list includes every boundary point.
+Multiply back by \(w\), compute the actual squared distances, and keep
+precisely the points within the requested radius. For fixed \(T\) the
+choices of positions cost a polynomial in \(n\), and the block
+searches cost \(2^{O_T(d)}\poly(\beta)\).
+\href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/research-audits/dyadic-single-row/STOPPING_THE_SCALAR_SEARCH_ON_AN_INVERSE_SPLIT_PRIME.md#all-masks-above-one-prepared-prime}{Construction at arbitrarily large primes.}
+
+A separate density calculation concerns the frequency of shared
+coordinates. Fix constants \(a>0\) and \(C,K_0>1\). It counts split
+primes for which the lower ideal is integral with \(N_EJ\le e^{ad}\),
+\(q(f)\le K_0p^{2/n}\), and the within-fiber distortion is at most
+\(C\) for every subset product. For \(d=O(\log^2 n)\) the relative density among split primes in \([X,2X]\) is \(n^{-n}\exp(O_C(n))\), as \(X\to\infty\) at each fixed field before taking the limit in \(n\). The decoding
+argument above is per ideal and uses no density estimate.
+\href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/research-audits/dyadic-single-row/NARROW_ARCHIMEDEAN_SPLIT_PRIME_SAMPLING.md#density-of-one-chart-for-every-mask}{Prime distribution and density calculation.}
 
 \section{Where the gain occurs}
-\noindent\emph{Reference destination:} \href{https://github.com/sashakolpakov/hooiwagen/blob/main/manuscripts/reference/main.pdf#nameddest=ref:decoding-theory}{Ideal-decoding examples and the two prime-sampling laws}.
-
-
 
 \paragraph{An infinite family for which common descent stops.}
 For each \(b\ge2\), put \(n=2^{2b-1}\). Choose primes \(p\equiv1+2^b\bmod 2^{b+1}\) and \(q\equiv1\bmod 2n\), both polynomial in \(n\). Linnik's theorem supplies them \cite{linnik}. Take any one prime \(P\) above \(p\) and any one prime \(Q\) above \(q\). Here \(p\ne q\). The residue degree of \(P\) is \(2^b\), while its local subfield in the proof of Proposition~\ref{prop:median} has degree \(2^{b-1}\). Thus both grow on the order of \(\sqrt n\). The index of \(PQ\) is \(p^{2^b}q\). With \(d=1\) and \(X=pq\), Theorem~\ref{thm:ideal-product} gives polynomial time, for every target.
@@ -1495,9 +1504,6 @@ norm and two compatible ideal-class tests give a floor of
 The original norms and the orbit inequalities are checked in integer or rational arithmetic. The ideal theorem takes an ordinary power-basis ideal as input. The uniform quasipolynomial complexity of exact SVP for unrestricted fixed-rank modules over the same rings remains open.
 
 \section{Shortest vectors for a uniform ring multiplier}\label{sec:uniform-graph}
-\noindent\emph{Reference destination:} \href{https://github.com/sashakolpakov/hooiwagen/blob/main/manuscripts/reference/main.pdf#nameddest=ref:decoding-theory:sec:uniform-graph}{Shortest vectors for a uniform ring multiplier}.
-
-
 
 Let \(R=\Z[\zeta]\), where \(\zeta\) has order \(2n\) and \(n\) is a
 power of two. Give \(R^2\) the ordinary Euclidean coefficient norm.
@@ -1785,4 +1791,5 @@ Cryptology ePrint Archive, 2021/600. \href{https://eprint.iacr.org/2021/600}{Pap
 \ifdefined\GadgetReferences\GadgetReferences\fi
 \end{thebibliography}
 
+\par\smallskip\noindent Related material appears in \href{https://github.com/sashakolpakov/hooiwagen/blob/main/manuscripts/reference/main.pdf#nameddest=ref:decoding-theory}{Integral metrics, tensor tags, and exact lattice readout}.
 \end{document}

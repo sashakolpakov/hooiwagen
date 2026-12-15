@@ -1,71 +1,105 @@
-\paragraph{From a Gram matrix to a codeword and back.}
-In the written basis the lattice is \(L=\Z^N\) with pairing
-\(u^{\mathsf T}Gv\). Its dual in this metric is \(L^\#=G^{-1}\Z^N\):
-a rational vector pairs integrally with every input column precisely
-when multiplying it by \(G\) gives an integer column. The unknown
-ambient coordinate axes can therefore have rational entries in the
-written basis. If their columns form \(E\), the checks for a compatible
-cube at squared scale \(c\) are
-\[
- E^{\mathsf T}GE=cI,\qquad pE\Z^N\subseteq L\subseteq E\Z^N .
-\]
-In these axes the recovered code is \((E^{-1}L)\bmod p\).
-An integer coordinate word \(x\) belongs to its lift exactly when
-\(u=Ex\) is integral; this \(u\) is the vector returned to the caller.
+\paragraph{What the hidden axes would tell us.}
+Think of a parity check on the coordinates of an integer point. In the
+coordinates where the check was written, one can test it by reducing
+each entry modulo \(p\). Suppose someone instead gives us a basis of
+points that pass the check and reports only their mutual inner products.
+We can still measure every integer combination of those points. What
+we have lost are the coordinate directions in which the test was made.
 
-For example, take \(p=5\), \(c=1\) and input
-\(G=\left(\begin{smallmatrix}5&5\\5&10\end{smallmatrix}\right)\).
-Here \(5G^{-1}=\left(\begin{smallmatrix}2&-1\\-1&1\end{smallmatrix}\right)\)
-is unimodular, so \(L+5L^\#=L\). To find possible cube axes inside
-\(L^\#=\frac15\Z^2\), write an axis as \((a,b)^{\mathsf T}/5\).
-Unit length requires \((a+b)^2+b^2=5\). Two orthogonal solutions give
+In the input basis a point is an integer column \(u\), with squared length
+\(u^{\mathsf T}Gu\). A candidate set of coordinate axes consists of the
+columns of a rational matrix \(E\). Calling the input lattice
+\(L=\mathbb Z^N\), we can test those axes by checking
 \[
- E=\frac15\begin{pmatrix}-1&3\\2&-1\end{pmatrix},\qquad
- E^{-1}=\begin{pmatrix}1&3\\2&1\end{pmatrix}.
+       E^{\mathsf T}GE=cI,\qquad pE\mathbb Z^N\subseteq L
+                  \subseteq E\mathbb Z^N .
 \]
-Both inclusions above follow from integrality of \(5E\) and \(E^{-1}\).
-The columns of \(E^{-1}\) reduce to the line spanned by \((1,2)\);
-membership is \(x_1+2x_2=0\bmod 5\). The dual code consists of vectors
-whose dot product with every codeword vanishes modulo five. Since
-\(1^2+2^2=0\bmod 5\), this line is its own dual and its hull has
-dimension one.
+The first test says the axes are perpendicular and all have squared
+length \(c\). The second says that every input word has integer
+coordinates on those axes and that adding \(p\) along any axis keeps a
+word in the lattice. Consequently membership depends only on those
+coordinates modulo \(p\). The recovered code is the reduction of \(E^{-1}L\)
+modulo \(p\). Equivalently, it is spanned over \(\mathbb F_p\) by the
+columns of \(E^{-1}\). A word \(x\) found in the recovered coordinates returns
+to the input basis as \(u=Ex\).
 
-For a written column \(u=(s,t)^{\mathsf T}\), the squared length is
-\(5((s+t)^2+t^2)\). Thus the entire shortest shell in written
-coordinates is \(\pm(1,0),\ \pm(-1,1)\), of squared length five.
-In the recovered axes these are \(\pm(1,2),\ \pm(2,-1)\).
-For the two-input problem the same identity gives an isometry to the
-presentation \(G_2=5I\): the unimodular matrix
+\paragraph{One Gram matrix, two sets of axes.}
+Suppose the input is
+\[
+     G=\begin{pmatrix}5&5\\5&10\end{pmatrix}.
+\]
+The integer point \(u=(s,t)^{\mathsf T}\) has squared length
+\(5((s+t)^2+t^2)\). The two integers \(s+t,t\) can take arbitrary
+values, so the four shortest words are \(\pm(1,0)\) and \(\pm(-1,1)\).
+This same computation solves a two-input example. If the other Gram
+is \(G_2=5I\), then
 \(U=\left(\begin{smallmatrix}1&1\\0&1\end{smallmatrix}\right)\)
-satisfies \(U^{\mathsf T}G_2U=G\).
+is unimodular and satisfies \(U^{\mathsf T}G_2U=G\).
+Both answers are checkable in the coordinates we received.
 
-A \emph{dyadic mark} supplies an additional integral matrix for
-multiplication by \(X\) in \(\Z[X]/(X^d+1)\), with \(d\) a power of
-two. It preserves the input pairing and its \(d\)-th power is \(-I\).
-In this example take \(d=2\). The coordinate action
-\(R(x_1,x_2)=(-x_2,x_1)\) sends \((1,2)\) to \(3(1,2)\) modulo five and is represented
-in the input basis by
-\(ERE^{-1}=\left(\begin{smallmatrix}1&2\\-1&-1\end{smallmatrix}\right)\).
-The marked algorithms receive this matrix along with \(G\); the
-Gram-only search above found the cube and shell directly from \(G\)
-on the displayed prime and scale branch.
-
-One result used below takes a marked lattice as input. To state it,
-let \(B\) range over integer matrices with \(k\geq1\) independent
-columns in the input basis. The first squared slope is
+How could this matrix have come from a code? Try \(p=5\) and \(c=1\).
+Every candidate axis pairs integrally with the input words. Such a
+vector belongs to the dual lattice \(L^\#=G^{-1}\mathbb Z^2\), since
+\(Gv\) gives its pairings with the two input basis vectors. Here
+\(5G^{-1}=\left(\begin{smallmatrix}2&-1\\-1&1\end{smallmatrix}\right)\)
+is unimodular, so an axis has the form \((a,b)^{\mathsf T}/5\).
+Unit length requires \((a+b)^2+b^2=5\). Choose the orthogonal
+solutions \((a,b)=(-1,2),(3,-1)\). They give
 \[
-       s_1(L)=\min_{k,B}\det(B^{\mathsf T}GB)^{1/k}.
+    E=\tfrac15\begin{pmatrix}-1&3\\2&-1\end{pmatrix},\qquad
+    E^{-1}=\begin{pmatrix}1&3\\2&1\end{pmatrix}.
 \]
-It measures the smallest squared determinant scale among sublattices
-of any positive rank. The
-\href{https://github.com/sashakolpakov/hooiwagen/blob/d13b9cc7b77756fad3a4669641f3067b5208b95f/notes/research-audits/dyadic-single-row/COMPLETE_AFFINE_BALLS_IN_EVERY_FIXED_CYCLOTOMIC_MODULE_RANK.md}{fixed-radius list theorem}
-applies to a lattice of fixed rank \(r\) over \(\mathbb Z[X]/(X^d+1)\)
-with this mark and invariant metric. For a rational center \(z\) and
-rational \(0\leq T\leq C s_1(L)\), it returns every \(u\in L\) with
-\((u-z)^{\mathsf T}G(u-z)\leq T\), including all boundary ties.
-For fixed \(C>0\), its zero-error expected quantum time is
-\(2^{O_{r,C}(\log^2(2d))}\operatorname{poly}_{r,C}(S)\), where
-\(S\) is the input bit length. To use this result to find a shortest
-vector, one still has to show that the permitted ball contains a
-nonzero word. The bounded-modulus application below does this using
-the lengths of the cube axes.
+Both \(5E\) and \(E^{-1}\) are integral, as required by the two
+inclusions. Reducing the columns of \(E^{-1}\) modulo five gives the
+line spanned by \((1,2)\). Its parity check is
+\(x_1+2x_2=0\bmod 5\). In these coordinates our four shortest words
+read \(\pm(1,2)\) and \(\pm(2,-1)\). A different pair of solutions
+\((-3,2),(1,1)\) gives another compatible cube. Its axes have different
+directions, even after signs and order are ignored. The input Gram
+therefore need not distinguish the original choice of axes.
+
+\paragraph{Why the hull controls the search.}
+Here the recovered line is perpendicular to itself, because
+\(1^2+2^2=0\bmod 5\). Its hull has dimension one. To see the geometric
+meaning of that number, work temporarily on the correct scale, dividing
+the input pairing by \(c\), and write \(L^\vee\) for the dual in this
+pairing. In the hidden axes, \(L\) reduces to \(C\), and \(pL^\vee\)
+reduces to \(C^\perp\). Indeed, the vectors \(pe_i\in L\) force the
+coordinates of any dual vector into \(\tfrac1p\mathbb Z\), and pairing
+with the other words of \(L\) imposes precisely the orthogonality
+conditions modulo \(p\). Thus the computable sum \(M=L+pL^\vee\)
+reduces to \(C+C^\perp=(C\cap C^\perp)^\perp\).
+If the hull vanishes, this sum is already the whole coordinate cube.
+A hull of dimension \(h\) instead leaves \(M\) of index \(p^h\)
+in that cube. In the example \(M=L\), of index five in either cube.
+
+Section~\ref{sec:hull} finds the possible missing directions by
+working in the finite group \(M^\vee/M\). For one input, any verified
+cube gives coordinates in which to enumerate short words. For two
+inputs, we fix one such cube on the first side and search for a cube
+on the second side whose code agrees up to signed permutation.
+An isometry between the original lattices carries the chosen cube
+to a candidate on the other side. An arbitrary pair of recovered
+cubes can miss that match. The dimension of the hull governs the
+number of candidates, which is why the time for a specified code and
+the average time for a random code are stated separately below.
+
+For the cyclotomic code family considered later, a \emph{marked} input
+also gives the integer matrix for multiplication by \(X\) in the same
+basis as the Gram matrix. On an unmarked input we are given only the
+Gram matrix.
+
+The quantum part of the main algorithm enters at two points. Given an
+integral Gram matrix that represents an ordinary integer cube, a
+published recognition algorithm finds its perpendicular unit axes
+\cite[Theorem~1.1]{galactic}. We give it a time limit on each candidate
+and check the returned axes by matrix multiplication and a determinant.
+A second quantum algorithm, amplitude amplification, searches the
+candidate list for a trial that passes these exact checks. If a trial
+succeeds with probability \(\delta>0\), the expected number of such
+trials and their reversals is \(O(1/\sqrt{\delta})\)
+\cite{code-amplification}. The proof counts the candidates and bounds
+\(\delta\). On one input the subsequent enumeration of short vectors
+is classical. On two inputs the final certificate is the integer matrix
+\(U\), whose determinant and Gram identity the reader can check without
+a quantum computation.

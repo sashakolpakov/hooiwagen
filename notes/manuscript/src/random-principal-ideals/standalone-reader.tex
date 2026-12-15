@@ -1,18 +1,4 @@
-\subsection{From the given basis back to the given lattice}
-
-Here is the change of coordinates implicit in the marked input.
-Write the input lattice as \(\mathbb Z^n\) with squared length
-\(q(x)=x^{\mathsf T}Gx\). Choose any nonzero integral column \(e\) and set
-\[
- T=(e,Je,\ldots,J^{n-1}e).
-\]
-Its columns are independent since the minimal polynomial of \(J\) is
-\(X^n+1\), irreducible over \(\mathbb Q\). Identify a power-basis column
-\(u\) with the field element it represents. The map \(u\mapsto Tu\)
-now sends multiplication by \(\zeta\) to \(J\). The exact domain of the
-integral words is \(I=T^{-1}\mathbb Z^n\). Computing the pairing on
-\(e,J^ke\) gives the coefficients of \(\alpha\) in this chart. The
-choice of \(e\) requires no information about the sampled polynomial.
+\subsection{Checking a generator and returning lattice vectors}
 
 An ideal has many generators. Replacing a generator \(v\) by
 \(v\varepsilon\), for a unit \(\varepsilon\in R^\times\), changes
@@ -59,6 +45,7 @@ argument in Section~\ref{sec:sparse-ternary} obtains such control by
 charging the search to the actual support size.
 
 \subsection{An ideal specified by one congruence}
+\label{sec:random-congruence-example}
 
 Take \(R=\mathbb Z[X]/(X^4+1)\) with the coefficient norm, and give
 the solver the lattice

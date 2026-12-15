@@ -2,7 +2,9 @@
 
 **Alexander Kolpakov — Advent 2026**
 
-Start with the article closest to your question. The four research articles each follow a worked input through to its answer. The reference collects the full proofs and related results. Each edition has a standalone TeX file and a PDF.
+Readers who know linear algebra and probability can start with *What Can You Read from a Quantum Computation?* It works through four table entries before turning to a lattice. For an exact classical algorithm, *Small Carries, Large Moduli* starts with the two nearest representations of a residue modulo five. Readers familiar with finite fields may prefer *Code Lattices Without Coordinates*. The two ideal papers use elementary algebraic number theory; both explain how to pass from the given matrices to ideal coordinates.
+
+Each research article follows a worked input to its answer. The reference opens with a six-vector example and reading routes to the proofs of its main theorems. Each edition has a PDF and a standalone TeX file.
 
 | Manuscript | PDF | TeX | Scope |
 | --- | --- | --- | --- |

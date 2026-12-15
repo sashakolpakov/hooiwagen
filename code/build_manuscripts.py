@@ -220,15 +220,16 @@ def prepare(title, config, work, staged_crosswalk=None):
         elif not map_path.is_file() or map_path.read_bytes() != map_bytes:
             raise ValueError(f"{map_name} is missing or stale; run --title reference --build")
     else:
-        reader_section = title.get("reader_section")
-        if reader_section:
-            anchor = reader_section["before"]
-            if text.count(anchor) != 1:
-                raise ValueError(f"{title['id']}: missing or ambiguous reader section insertion point")
-            fragment = repo_path(config["editorial_root"]) / reader_section["source"]
-            addition = flatten(fragment, config, sources, changed)
-            text = text.replace(anchor, addition.rstrip() + "\n\n" + anchor, 1)
         text = focused_article(text, title["id"], config)
+        for reader_section in title.get("reader_sections", []):
+            anchor = reader_section.get("before") or reader_section["replace_paragraph"]
+            if text.count(anchor) != 1:
+                raise ValueError(f"{title['id']}: missing or ambiguous reader section placement: {anchor}")
+            fragment = repo_path(config["editorial_root"]) / reader_section["source"]
+            addition = flatten(fragment, config, sources, changed).rstrip()
+            start = text.index(anchor)
+            end = text.index("\n\n", start) if "replace_paragraph" in reader_section else start
+            text = text[:start] + addition + "\n\n" + text[end:].lstrip("\n")
         if map_path.is_file():
             sources[map_name] = digest(map_path.read_bytes())
     for name in ("code/build/consolidate_reference.py", "code/build/consolidate_articles.py"):

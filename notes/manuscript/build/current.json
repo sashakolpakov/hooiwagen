@@ -1,63 +1,63 @@
 {
   "artifacts": {
     "manuscripts/code-lattices/main.pdf": {
-      "bytes": 482590,
+      "bytes": 481775,
       "pages": 15,
-      "sha256": "b800be009d4904595720d8ac8baf5485e215215f3e151d2367891b853a846667"
+      "sha256": "3611def40edfbdb3dedb4a24918c6039d4126ca9b9af4b01322110abe09fcbf3"
     },
     "manuscripts/code-lattices/main.tex": {
-      "bytes": 61014,
-      "sha256": "ba2b61aca0a95ba560026295cf9572e1780b5f63746904ffb3e7c32c35e3a107"
+      "bytes": 59828,
+      "sha256": "ff38d939799e12bf9d974fae267883784eec394f675904091c9a247715a02706"
     },
     "manuscripts/cyclotomic-filters/main.pdf": {
-      "bytes": 286082,
-      "pages": 5,
-      "sha256": "e3fa8b6631d57734e59d28debd7024b123a5d4c9fc6cb11a9f7592a320426e81"
+      "bytes": 277218,
+      "pages": 6,
+      "sha256": "cdcf6358f095351f03dea7c6034f999210aade260e19b7ca1e0327f0d758705b"
     },
     "manuscripts/cyclotomic-filters/main.tex": {
-      "bytes": 22265,
-      "sha256": "fa358eba3ed2857d0bbc3b96a5bd6a6b0db625a41dc00e3bbea8246f204b58e9"
+      "bytes": 26119,
+      "sha256": "8e44d6020c0c2818212a950558a02f9527cf8a3f48b0dc609491b1998e0e5836"
     },
     "manuscripts/quantum-readout/main.pdf": {
-      "bytes": 354270,
+      "bytes": 354503,
       "pages": 18,
-      "sha256": "28070333561972d42f5c7f3f158e3e2a1c5f392475c97bbbcdc595c02aa39158"
+      "sha256": "e6f2ccc73843610123cf41b34f235e635cb419374158ba1942e94513dee581e2"
     },
     "manuscripts/quantum-readout/main.tex": {
-      "bytes": 61634,
-      "sha256": "6e5efb48eae78c81853f26f40a74a72c1ecd0bc78456f7e08c40ef90ec402b75"
+      "bytes": 61771,
+      "sha256": "91876dd34213e99048829374dd35a3333b8200bebd2c3f69ca823222e1f8d34b"
     },
     "manuscripts/random-principal-ideals/main.pdf": {
-      "bytes": 362505,
-      "pages": 10,
-      "sha256": "21ad4e1ff1c52fceaa920a3442bbf817e59497241a22166168e8cf210a419bc9"
+      "bytes": 366968,
+      "pages": 11,
+      "sha256": "7dee2335b0e19687516f0bac3be697c375a5dc872dc1ca1df94f0c6c574f6bfa"
     },
     "manuscripts/random-principal-ideals/main.tex": {
-      "bytes": 41464,
-      "sha256": "f09fed3ab99559fbf2f3a8064fcb64ce59854ecc94f3a0b7ce22f739ef91dc26"
+      "bytes": 44401,
+      "sha256": "ca83bd5fd0d6453431dfada53318e9f045d95517ae5de395a6dd8245a0a3a8a2"
     },
     "manuscripts/reference/main.pdf": {
-      "bytes": 3025001,
-      "pages": 594,
-      "sha256": "e93e71286e03c2ca81531f8b61ee181f1a79bdc752e561c3bc02e113e91f1435"
+      "bytes": 3096265,
+      "pages": 598,
+      "sha256": "6f48dd6bf220ff9272dc670c6c247b8abb297238fc197b19d49593fa6e8c9e3b"
     },
     "manuscripts/reference/main.tex": {
-      "bytes": 2407671,
-      "sha256": "b8f3fb6a32180cd91d6012e50e437d9537d34256f40d753dffb9127c4f4e8de7"
+      "bytes": 2423576,
+      "sha256": "0b9a78b0df87799f69e6865dde75a9cae67d385e7a7b8701c6d3e53d8f9f5c86"
     },
     "manuscripts/small-carries/main.pdf": {
-      "bytes": 371894,
+      "bytes": 373386,
       "pages": 30,
-      "sha256": "7424beb60b89306a19ea79789f5f4b72eba2dd6c63e9c63c47c43283ede48092"
+      "sha256": "ef8fa8b338365db796f0e1aa1c2e829a6ca80900a22816666eb133dd3e710572"
     },
     "manuscripts/small-carries/main.tex": {
-      "bytes": 121799,
-      "sha256": "f540777bf6426625a80f283ea6de7ea74f30d6dbd4ee398c538f3d8da4d02a29"
+      "bytes": 121641,
+      "sha256": "2bf4bc6cca3df3d94becc9f513e7d8d5d0bc5338d5851651032d1fe128b78a99"
     }
   },
   "byline": "Alexander Kolpakov \u2014 Advent 2026",
   "catalogue": "code/build/manuscripts.json",
-  "catalogue_sha256": "456f1060cc3b409a35b7088e2d3c9dac2fa88c9847f0e2fa0653d07a5ca6d589",
+  "catalogue_sha256": "a28d2a28e02bf9a97595ead73e04c13c94eb0867359d39dbb76185bc4f1877e0",
   "format": 1,
   "titles": {
     "code-lattices": {
@@ -74,20 +74,20 @@
       "local_hyperlinks_made_portable": [],
       "pages": 15,
       "pdf": "manuscripts/code-lattices/main.pdf",
-      "pdf_sha256": "b800be009d4904595720d8ac8baf5485e215215f3e151d2367891b853a846667",
+      "pdf_sha256": "3611def40edfbdb3dedb4a24918c6039d4126ca9b9af4b01322110abe09fcbf3",
       "scope": "Document generation and static/text preservation checks only; no mathematical replays.",
       "source_sha256": {
-        "code/build/consolidate_articles.py": "57033c0f57282e52b0ec397ed3e8c99d90285daec4f60267ff1c09df3e9fcc55",
+        "code/build/consolidate_articles.py": "ed9388e0a87b83ace63833e619517229aa2be89966e8fe1b2b92740d345537bb",
         "code/build/consolidate_reference.py": "b478948ddcb0c72c1e5337814b7406833fcc70b7c34890fafbabe8f588bfa702",
-        "code/build/manuscripts.json": "456f1060cc3b409a35b7088e2d3c9dac2fa88c9847f0e2fa0653d07a5ca6d589",
-        "code/build_manuscripts.py": "07b98ba0c79b8bb3b92cd86522d1b15afa7c3a51f402effc381205006e562058",
-        "notes/manuscript/CONSOLIDATION_MAP.json": "09c315524d9e2013fdab5976260c24d05ca0037078432e9c887b4a5f8012cbc7",
+        "code/build/manuscripts.json": "a28d2a28e02bf9a97595ead73e04c13c94eb0867359d39dbb76185bc4f1877e0",
+        "code/build_manuscripts.py": "9ea8ab2228a1f3908e1babeecc240f4d1b33b6e63e06fb1912f7999c444f6c3c",
+        "notes/manuscript/CONSOLIDATION_MAP.json": "4d11014b53e99cc1ff443fe827e0cc45708e2a3a178c2b8f2d425583ace9ad5a",
         "notes/manuscript/PUBLICATION_LAYOUT.json": "20fa857da00d3e7cf19e2de97f027bc452a9c5012898ac73ac57baf6d8f77f16",
-        "notes/manuscript/src/hidden-code-lattices/shortest-vectors-without-the-coordinates.tex": "65038f2342e23ea85bd859129d73e8fe02830c33a256361d81a7af3b525adb46",
-        "notes/manuscript/src/hidden-code-lattices/standalone-reader.tex": "fbc980bcef018d2511d47d4e6ec789ea48ce4ec776b540469f515e001b096d9b"
+        "notes/manuscript/src/hidden-code-lattices/shortest-vectors-without-the-coordinates.tex": "fee997a4ce0f27c38d40d126abc5cbb49e924b25ae6f7f9e3cf947befafbb169",
+        "notes/manuscript/src/hidden-code-lattices/standalone-reader.tex": "3d9bc11a76aaa6f4986dda32beb9e0e83bd2182cd419056cc16062895f276c65"
       },
       "tex": "manuscripts/code-lattices/main.tex",
-      "tex_sha256": "ba2b61aca0a95ba560026295cf9572e1780b5f63746904ffb3e7c32c35e3a107",
+      "tex_sha256": "ff38d939799e12bf9d974fae267883784eec394f675904091c9a247715a02706",
       "title": "Code Lattices Without Coordinates",
       "unresolved_tex_diagnostics": [],
       "visible_content_sequence_matches_baseline": false,
@@ -104,64 +104,23 @@
       "baseline_pdf": "references/manuscript-editions/2026-12-12-layout/hidden-trinomial-tower/reading-cyclotomic-filters.pdf",
       "baseline_pdf_sha256": "08998c266b036697c18187ff1543367370913aa63c608ccf59cc95d5129878d1",
       "engine": "pdflatex",
-      "local_hyperlinks_made_portable": [
-        {
-          "new": "https://github.com/sashakolpakov/hooiwagen/blob/main/notes/HIDDEN_TRINOMIAL_TOWER_SVP.md",
-          "old": "../../notes/HIDDEN_TRINOMIAL_TOWER_SVP.md",
-          "source": "manuscripts/hidden-trinomial-tower/reading-cyclotomic-filters.tex"
-        },
-        {
-          "new": "https://github.com/sashakolpakov/hooiwagen/blob/main/notes/RECURSIVE_NEAR_ISOMETRY.md",
-          "old": "../../notes/RECURSIVE_NEAR_ISOMETRY.md",
-          "source": "manuscripts/hidden-trinomial-tower/reading-cyclotomic-filters.tex"
-        },
-        {
-          "new": "https://github.com/sashakolpakov/hooiwagen/blob/main/notes/RECURSIVE_NEAR_ISOMETRY.md",
-          "old": "../../notes/RECURSIVE_NEAR_ISOMETRY.md",
-          "source": "manuscripts/hidden-trinomial-tower/reading-cyclotomic-filters.tex"
-        },
-        {
-          "new": "https://github.com/sashakolpakov/hooiwagen/blob/main/notes/HIDDEN_TRINOMIAL_TOWER_SVP.md",
-          "old": "../../notes/HIDDEN_TRINOMIAL_TOWER_SVP.md",
-          "source": "manuscripts/hidden-trinomial-tower/reading-cyclotomic-filters.tex"
-        },
-        {
-          "new": "https://github.com/sashakolpakov/hooiwagen/blob/main/notes/HIDDEN_BAND_METRIC_RECOVERY.md",
-          "old": "../../notes/HIDDEN_BAND_METRIC_RECOVERY.md",
-          "source": "manuscripts/hidden-trinomial-tower/reading-cyclotomic-filters.tex"
-        },
-        {
-          "new": "https://github.com/sashakolpakov/hooiwagen/blob/main/code/experiments/dyadic_winding_reconstruction.gp",
-          "old": "../../code/experiments/dyadic_winding_reconstruction.gp",
-          "source": "manuscripts/hidden-trinomial-tower/reading-cyclotomic-filters.tex"
-        },
-        {
-          "new": "https://github.com/sashakolpakov/hooiwagen/blob/main/code/experiments/dyadic_metric_cascade.gp",
-          "old": "../../code/experiments/dyadic_metric_cascade.gp",
-          "source": "manuscripts/hidden-trinomial-tower/reading-cyclotomic-filters.tex"
-        },
-        {
-          "new": "https://github.com/sashakolpakov/hooiwagen/blob/main/notes/research-audits/hidden-trinomial-tower/three-boundary/README.md",
-          "old": "../../notes/research-audits/hidden-trinomial-tower/three-boundary/README.md",
-          "source": "manuscripts/hidden-trinomial-tower/reading-cyclotomic-filters.tex"
-        }
-      ],
-      "pages": 5,
+      "local_hyperlinks_made_portable": [],
+      "pages": 6,
       "pdf": "manuscripts/cyclotomic-filters/main.pdf",
-      "pdf_sha256": "e3fa8b6631d57734e59d28debd7024b123a5d4c9fc6cb11a9f7592a320426e81",
+      "pdf_sha256": "cdcf6358f095351f03dea7c6034f999210aade260e19b7ca1e0327f0d758705b",
       "scope": "Document generation and static/text preservation checks only; no mathematical replays.",
       "source_sha256": {
-        "code/build/consolidate_articles.py": "57033c0f57282e52b0ec397ed3e8c99d90285daec4f60267ff1c09df3e9fcc55",
+        "code/build/consolidate_articles.py": "ed9388e0a87b83ace63833e619517229aa2be89966e8fe1b2b92740d345537bb",
         "code/build/consolidate_reference.py": "b478948ddcb0c72c1e5337814b7406833fcc70b7c34890fafbabe8f588bfa702",
-        "code/build/manuscripts.json": "456f1060cc3b409a35b7088e2d3c9dac2fa88c9847f0e2fa0653d07a5ca6d589",
-        "code/build_manuscripts.py": "07b98ba0c79b8bb3b92cd86522d1b15afa7c3a51f402effc381205006e562058",
-        "notes/manuscript/CONSOLIDATION_MAP.json": "09c315524d9e2013fdab5976260c24d05ca0037078432e9c887b4a5f8012cbc7",
+        "code/build/manuscripts.json": "a28d2a28e02bf9a97595ead73e04c13c94eb0867359d39dbb76185bc4f1877e0",
+        "code/build_manuscripts.py": "9ea8ab2228a1f3908e1babeecc240f4d1b33b6e63e06fb1912f7999c444f6c3c",
+        "notes/manuscript/CONSOLIDATION_MAP.json": "4d11014b53e99cc1ff443fe827e0cc45708e2a3a178c2b8f2d425583ace9ad5a",
         "notes/manuscript/PUBLICATION_LAYOUT.json": "20fa857da00d3e7cf19e2de97f027bc452a9c5012898ac73ac57baf6d8f77f16",
-        "notes/manuscript/src/hidden-trinomial-tower/reading-cyclotomic-filters.tex": "7253c4f1e5a1151f127f252460bee5783c7811dd6498870de4626aa6db17706b",
-        "notes/manuscript/src/hidden-trinomial-tower/standalone-reader.tex": "8b8761451507582e65b02c2c828af62caa01f725f510f844bac75f1c5251d1da"
+        "notes/manuscript/src/hidden-trinomial-tower/reading-cyclotomic-filters.tex": "0eeeb801570015a3de3b0ab97dc769bb6a5392426372f8414118e85a232169a0",
+        "notes/manuscript/src/hidden-trinomial-tower/standalone-reader.tex": "189b9b869d4e37fa28c662a2bff372fd54aa761d298722570ce721890fb8d2ca"
       },
       "tex": "manuscripts/cyclotomic-filters/main.tex",
-      "tex_sha256": "fa358eba3ed2857d0bbc3b96a5bd6a6b0db625a41dc00e3bbea8246f204b58e9",
+      "tex_sha256": "8e44d6020c0c2818212a950558a02f9527cf8a3f48b0dc609491b1998e0e5836",
       "title": "Reading a Cyclotomic Filter from Its Ideal",
       "unresolved_tex_diagnostics": [],
       "visible_content_sequence_matches_baseline": false,
@@ -181,19 +140,20 @@
       "local_hyperlinks_made_portable": [],
       "pages": 18,
       "pdf": "manuscripts/quantum-readout/main.pdf",
-      "pdf_sha256": "28070333561972d42f5c7f3f158e3e2a1c5f392475c97bbbcdc595c02aa39158",
+      "pdf_sha256": "e6f2ccc73843610123cf41b34f235e635cb419374158ba1942e94513dee581e2",
       "scope": "Document generation and static/text preservation checks only; no mathematical replays.",
       "source_sha256": {
-        "code/build/consolidate_articles.py": "25f98a359ef465391d6be5e9cd2f03b121c51b95eed135e543b9af49597640aa",
+        "code/build/consolidate_articles.py": "ed9388e0a87b83ace63833e619517229aa2be89966e8fe1b2b92740d345537bb",
         "code/build/consolidate_reference.py": "b478948ddcb0c72c1e5337814b7406833fcc70b7c34890fafbabe8f588bfa702",
-        "code/build/manuscripts.json": "503a1e33f6a7adc04d8b598f915962643abff341df9b30b3b0e4dc5c52df7666",
-        "code/build_manuscripts.py": "69854d0c14852823c688acdd21b6757b21452868e57c121dccc6a498105c5127",
-        "notes/manuscript/CONSOLIDATION_MAP.json": "09c315524d9e2013fdab5976260c24d05ca0037078432e9c887b4a5f8012cbc7",
+        "code/build/manuscripts.json": "a28d2a28e02bf9a97595ead73e04c13c94eb0867359d39dbb76185bc4f1877e0",
+        "code/build_manuscripts.py": "9ea8ab2228a1f3908e1babeecc240f4d1b33b6e63e06fb1912f7999c444f6c3c",
+        "notes/manuscript/CONSOLIDATION_MAP.json": "4d11014b53e99cc1ff443fe827e0cc45708e2a3a178c2b8f2d425583ace9ad5a",
         "notes/manuscript/PUBLICATION_LAYOUT.json": "20fa857da00d3e7cf19e2de97f027bc452a9c5012898ac73ac57baf6d8f77f16",
-        "notes/manuscript/src/quantum-computation-intro/quantum-computation.tex": "380b30ab17657dafcc542a6547468bf0e7b452b18795c12a539d04edbd41834e"
+        "notes/manuscript/src/quantum-computation-intro/quantum-computation.tex": "380b30ab17657dafcc542a6547468bf0e7b452b18795c12a539d04edbd41834e",
+        "notes/manuscript/src/quantum-computation-intro/standalone-abstract.tex": "f24313345392787ad455a570a77bdd2f4d13d5fbf9da552749e9accad7d3df7f"
       },
       "tex": "manuscripts/quantum-readout/main.tex",
-      "tex_sha256": "6e5efb48eae78c81853f26f40a74a72c1ecd0bc78456f7e08c40ef90ec402b75",
+      "tex_sha256": "91876dd34213e99048829374dd35a3333b8200bebd2c3f69ca823222e1f8d34b",
       "title": "What Can You Read from a Quantum Computation?",
       "unresolved_tex_diagnostics": [],
       "visible_content_sequence_matches_baseline": false,
@@ -211,25 +171,25 @@
       "baseline_pdf_sha256": "0646097fa348940bb4bbf7e7e74b6ec62af760fae2fbada937d3c2d79845f5a7",
       "engine": "pdflatex",
       "local_hyperlinks_made_portable": [],
-      "pages": 10,
+      "pages": 11,
       "pdf": "manuscripts/random-principal-ideals/main.pdf",
-      "pdf_sha256": "21ad4e1ff1c52fceaa920a3442bbf817e59497241a22166168e8cf210a419bc9",
+      "pdf_sha256": "7dee2335b0e19687516f0bac3be697c375a5dc872dc1ca1df94f0c6c574f6bfa",
       "scope": "Document generation and static/text preservation checks only; no mathematical replays.",
       "source_sha256": {
-        "code/build/consolidate_articles.py": "57033c0f57282e52b0ec397ed3e8c99d90285daec4f60267ff1c09df3e9fcc55",
+        "code/build/consolidate_articles.py": "ed9388e0a87b83ace63833e619517229aa2be89966e8fe1b2b92740d345537bb",
         "code/build/consolidate_reference.py": "b478948ddcb0c72c1e5337814b7406833fcc70b7c34890fafbabe8f588bfa702",
-        "code/build/manuscripts.json": "456f1060cc3b409a35b7088e2d3c9dac2fa88c9847f0e2fa0653d07a5ca6d589",
-        "code/build_manuscripts.py": "07b98ba0c79b8bb3b92cd86522d1b15afa7c3a51f402effc381205006e562058",
-        "notes/manuscript/CONSOLIDATION_MAP.json": "09c315524d9e2013fdab5976260c24d05ca0037078432e9c887b4a5f8012cbc7",
+        "code/build/manuscripts.json": "a28d2a28e02bf9a97595ead73e04c13c94eb0867359d39dbb76185bc4f1877e0",
+        "code/build_manuscripts.py": "9ea8ab2228a1f3908e1babeecc240f4d1b33b6e63e06fb1912f7999c444f6c3c",
+        "notes/manuscript/CONSOLIDATION_MAP.json": "4d11014b53e99cc1ff443fe827e0cc45708e2a3a178c2b8f2d425583ace9ad5a",
         "notes/manuscript/PUBLICATION_LAYOUT.json": "20fa857da00d3e7cf19e2de97f027bc452a9c5012898ac73ac57baf6d8f77f16",
         "notes/manuscript/src/random-principal-ideals/acquisition.tex": "363fe3f74797829a8724c65ebc2b2309734c7f4305c5c08aba02c2be4106d3a6",
         "notes/manuscript/src/random-principal-ideals/extensions.tex": "1603fdc632f884ce16620adbac6fc629b50e93374f87545d74456ce75cca5eb6",
-        "notes/manuscript/src/random-principal-ideals/paper.tex": "dfa13f16afc2bc94c49061c78fdf265446539f57a962fecd8c2708ccbdc8cce4",
+        "notes/manuscript/src/random-principal-ideals/paper.tex": "36d11d9e033d6ae12a87a98e0c5c29933c6af8f94e985ca44b4b9127662312a9",
         "notes/manuscript/src/random-principal-ideals/probability.tex": "8c9b2857fc291e5043802b3aa6968703dba4f0d2ecba1475f9f0d11b5c317472",
-        "notes/manuscript/src/random-principal-ideals/standalone-reader.tex": "2b999dd831eff31c96ff51951f3ab660eea804830c36dd345e30fdc211ae8c24"
+        "notes/manuscript/src/random-principal-ideals/standalone-reader.tex": "3709081e72f0495dffd8e9bbd7368fcdcc829072a90f7957ff7d34e800185995"
       },
       "tex": "manuscripts/random-principal-ideals/main.tex",
-      "tex_sha256": "f09fed3ab99559fbf2f3a8064fcb64ce59854ecc94f3a0b7ce22f739ef91dc26",
+      "tex_sha256": "ca83bd5fd0d6453431dfada53318e9f045d95517ae5de395a6dd8245a0a3a8a2",
       "title": "Inside a Random Principal Ideal",
       "unresolved_tex_diagnostics": [],
       "visible_content_sequence_matches_baseline": false,
@@ -283,46 +243,6 @@
           "source": "manuscripts/dyadic-decoding/uniform-module-checks.tex"
         },
         {
-          "new": "https://github.com/sashakolpakov/hooiwagen/blob/main/notes/HIDDEN_TRINOMIAL_TOWER_SVP.md",
-          "old": "../../notes/HIDDEN_TRINOMIAL_TOWER_SVP.md",
-          "source": "manuscripts/hidden-trinomial-tower/reading-cyclotomic-filters.tex"
-        },
-        {
-          "new": "https://github.com/sashakolpakov/hooiwagen/blob/main/notes/RECURSIVE_NEAR_ISOMETRY.md",
-          "old": "../../notes/RECURSIVE_NEAR_ISOMETRY.md",
-          "source": "manuscripts/hidden-trinomial-tower/reading-cyclotomic-filters.tex"
-        },
-        {
-          "new": "https://github.com/sashakolpakov/hooiwagen/blob/main/notes/RECURSIVE_NEAR_ISOMETRY.md",
-          "old": "../../notes/RECURSIVE_NEAR_ISOMETRY.md",
-          "source": "manuscripts/hidden-trinomial-tower/reading-cyclotomic-filters.tex"
-        },
-        {
-          "new": "https://github.com/sashakolpakov/hooiwagen/blob/main/notes/HIDDEN_TRINOMIAL_TOWER_SVP.md",
-          "old": "../../notes/HIDDEN_TRINOMIAL_TOWER_SVP.md",
-          "source": "manuscripts/hidden-trinomial-tower/reading-cyclotomic-filters.tex"
-        },
-        {
-          "new": "https://github.com/sashakolpakov/hooiwagen/blob/main/notes/HIDDEN_BAND_METRIC_RECOVERY.md",
-          "old": "../../notes/HIDDEN_BAND_METRIC_RECOVERY.md",
-          "source": "manuscripts/hidden-trinomial-tower/reading-cyclotomic-filters.tex"
-        },
-        {
-          "new": "https://github.com/sashakolpakov/hooiwagen/blob/main/code/experiments/dyadic_winding_reconstruction.gp",
-          "old": "../../code/experiments/dyadic_winding_reconstruction.gp",
-          "source": "manuscripts/hidden-trinomial-tower/reading-cyclotomic-filters.tex"
-        },
-        {
-          "new": "https://github.com/sashakolpakov/hooiwagen/blob/main/code/experiments/dyadic_metric_cascade.gp",
-          "old": "../../code/experiments/dyadic_metric_cascade.gp",
-          "source": "manuscripts/hidden-trinomial-tower/reading-cyclotomic-filters.tex"
-        },
-        {
-          "new": "https://github.com/sashakolpakov/hooiwagen/blob/main/notes/research-audits/hidden-trinomial-tower/three-boundary/README.md",
-          "old": "../../notes/research-audits/hidden-trinomial-tower/three-boundary/README.md",
-          "source": "manuscripts/hidden-trinomial-tower/reading-cyclotomic-filters.tex"
-        },
-        {
           "new": "https://github.com/sashakolpakov/hooiwagen/blob/main/manuscripts/small-carries/main.pdf",
           "old": "../exact-decoding.pdf",
           "source": "manuscripts/power-gadget/power-gadget.tex"
@@ -353,67 +273,67 @@
           "source": "manuscripts/dyadic-decoding/dyadic-decoding.tex"
         }
       ],
-      "pages": 594,
+      "pages": 598,
       "pdf": "manuscripts/reference/main.pdf",
-      "pdf_sha256": "e93e71286e03c2ca81531f8b61ee181f1a79bdc752e561c3bc02e113e91f1435",
+      "pdf_sha256": "6f48dd6bf220ff9272dc670c6c247b8abb297238fc197b19d49593fa6e8c9e3b",
       "scope": "Document generation and static/text preservation checks only; no mathematical replays.",
       "source_sha256": {
-        "code/build/build_advent.py": "46de7054130487d08217c7e2f2906a5e146850d86efead1f262b669d08401dc1",
-        "code/build/consolidate_articles.py": "25f98a359ef465391d6be5e9cd2f03b121c51b95eed135e543b9af49597640aa",
+        "code/build/build_advent.py": "8b3468bdcbd950baa766574a0a5ca6232f21a178930ad9253c16b481668613c4",
+        "code/build/consolidate_articles.py": "ed9388e0a87b83ace63833e619517229aa2be89966e8fe1b2b92740d345537bb",
         "code/build/consolidate_reference.py": "b478948ddcb0c72c1e5337814b7406833fcc70b7c34890fafbabe8f588bfa702",
         "code/build/format_tex.py": "64cec2bde8d988d87be52c6ddd6297f1f94f2b8da8d2e573f0399483d8c09fa3",
-        "code/build/manuscripts.json": "503a1e33f6a7adc04d8b598f915962643abff341df9b30b3b0e4dc5c52df7666",
-        "code/build_manuscripts.py": "69854d0c14852823c688acdd21b6757b21452868e57c121dccc6a498105c5127",
+        "code/build/manuscripts.json": "a28d2a28e02bf9a97595ead73e04c13c94eb0867359d39dbb76185bc4f1877e0",
+        "code/build_manuscripts.py": "9ea8ab2228a1f3908e1babeecc240f4d1b33b6e63e06fb1912f7999c444f6c3c",
         "notes/advent-2026-working/ACQUIRED_METRIC_FAMILIES.md": "3acb3750e48e3ec9ca807cb987eb700337f100e3356a9752824e781cec21c62f",
         "notes/advent-2026-working/ACQUIRING_RECTANGLE_METRICS_AND_RECOVERING_ORIGINAL_WORDS.md": "1c19523089cef43a0805d17c52956f6378ab1508eeb24cd1f1e953d8faa038ef",
         "notes/advent-2026-working/ACTUAL_FLAG_LATTICES_AND_INTEGRAL_CERTIFICATES.md": "fd4a00c38f907ea40a2d9ac9b44f4a9632d1ad9142088529ab4631b1585d3e90",
         "notes/advent-2026-working/AFFINE_HARMONIC_CAPS.md": "756f0ad704bb8e3240b22031404bef389f15d79da3714a2e8c1e73691c9d52fa",
-        "notes/advent-2026-working/CALIBRATED_FOURIER_SECTIONS_AND_ORIGINAL_RETENTION.md": "55e16783ee077fa807dc5e000ef575f34217980fda445fc302c82429c9a0588d",
+        "notes/advent-2026-working/CALIBRATED_FOURIER_SECTIONS_AND_ORIGINAL_RETENTION.md": "6b1b28a905b2d86698dc0755bb5c3487ea4acc4276788458e88681ddd170ede3",
         "notes/advent-2026-working/CANONICAL_FILTRATION_FOUNDATIONS_AND_SAMPLING.md": "c2d5e67c6539a52c71d9b5333434b4353d70d8c757861ff448815b35c85996e4",
-        "notes/advent-2026-working/CLASSICAL_FOUNDATIONS.md": "6b20ccbadf8f57b20a8638191076d8156c4569002617b42f7bdf3359d8c514f5",
+        "notes/advent-2026-working/CLASSICAL_FOUNDATIONS.md": "bd35d46289651a2c519f5af56dbc23d49fe2130000b652389585c544deb5b5e9",
         "notes/advent-2026-working/CLASSICAL_GRAM_CORRECTION_LISTS.md": "2187f313a6b78e299df0cc53f8060bfaccba9bf8ad4cd0a7183196e0538734fb",
-        "notes/advent-2026-working/CLASSICAL_SIMULATION_OF_FOURIER_CARRY_SAMPLING.md": "7a35e8cef051a1eaba21457f79e1b1d9a49300828f24d66204d981b420080081",
-        "notes/advent-2026-working/CLOSED_RADIUS_ONE_LIST_DECODING.md": "655d4a55e670e2c739b4b739bfcef7d26f37a35792a4bdc0cf848eedfd2e5679",
+        "notes/advent-2026-working/CLASSICAL_SIMULATION_OF_FOURIER_CARRY_SAMPLING.md": "a909adb5efb5b295395d8e81d2fdbad30ac9aad089c8724c9ddd0e5e9670624c",
+        "notes/advent-2026-working/CLOSED_RADIUS_ONE_LIST_DECODING.md": "8c53e15c0e1e32e35b2a894e607eb412ab08ae6c8ee774b3625a096235c96251",
         "notes/advent-2026-working/COHERENT_EQUATION_ACQUISITION_AND_FINITE_ORIGINAL_WORD_READOUT.md": "9a8bab3c3b539381b6a903cd87ced2d342369bc8cbcc7f0a37bc2d46a951b6df",
         "notes/advent-2026-working/COHERENT_GAUSSIANS_ON_ATTAINED_PROJECTIONS.md": "a2f985d42955994fc386ac83ad1b47e038e024f062fa3c7b4577c75c9f5851ac",
         "notes/advent-2026-working/COMPACT_CANONICAL_FRAMES_AND_JOINT_FOURIER_EQUATIONS.md": "b05de24905cf3ccf20c1bd384f1f8b67cb1c54ff8c7c20fc4d57ad1644c1d528",
-        "notes/advent-2026-working/COMPACT_CYCLIC_FRAMES_FOR_MARKED_LATTICES.md": "44c347aa573591300be28cfbb87471a3ce429546fd54ef53e84f7d61529c1f1d",
+        "notes/advent-2026-working/COMPACT_CYCLIC_FRAMES_FOR_MARKED_LATTICES.md": "a1b7d32c629bea8f751e5614c15fed571d4ef636a0fa0dd6afc8ae73981221fd",
         "notes/advent-2026-working/CONVEX_ORIGINAL_CAPS_AND_ACQUIRED_EQUATIONS.md": "d047675315b1cf02e5fd26cc9eac6cf66fe7c98c341908d25662c4367589deac",
-        "notes/advent-2026-working/DETERMINISTIC_FRAMES_AND_SCALAR_FOURIER_EQUATIONS.md": "647d35c0677c5d176bb71ed305082f6960ce639595ec395a83c66db7505611cc",
-        "notes/advent-2026-working/DUAL_GAUSSIAN_BOOTSTRAP.md": "46fa7ba3482be671128827f32d7525e044eba3ea6324162502c52e866badb63a",
+        "notes/advent-2026-working/DETERMINISTIC_FRAMES_AND_SCALAR_FOURIER_EQUATIONS.md": "56512d6accf593b3622c727322f79bac32d4ca4ce058722aa428e14787ba0de0",
+        "notes/advent-2026-working/DUAL_GAUSSIAN_BOOTSTRAP.md": "b962de8d5de9e6c3eb01750780e7c2c0093812edcb3f786512b6f1bc0a04473e",
         "notes/advent-2026-working/ELLIPSE_METRICS_AND_EXACT_ENERGY_SEARCH.md": "85f6617ae30c7ced9118d92216fdee244e34a4d5f4ad16ae62b363b9741121ca",
-        "notes/advent-2026-working/EXACT_CANONICAL_FILTRATIONS_BY_ELEMENTARY_MODIFICATIONS.md": "13487e9a698871b4e7e47af377b7a24eae8bb9b007a8d76e2f2b9be55c579d7d",
-        "notes/advent-2026-working/FINITE_CAP_ARITHMETIC_CERTIFICATES_AND_ORIGINAL_WORD_RECOVERY.md": "a7b49e5f1d5203e13a36c742661fc199f1a419cbde607efa2fb54d5ebfea2e2c",
-        "notes/advent-2026-working/FLAG_VANISHING_FORMS_AND_LOW_RANK_COMPLETION.md": "3306ee0c75e6890c869ab764cd967806aa123be97209e96a2aff050c494c9d49",
+        "notes/advent-2026-working/EXACT_CANONICAL_FILTRATIONS_BY_ELEMENTARY_MODIFICATIONS.md": "340aca519fad351dc9c2f79d3ec2ac2cd09e1150c9560007fa7f9a2c91c2d3f7",
+        "notes/advent-2026-working/FINITE_CAP_ARITHMETIC_CERTIFICATES_AND_ORIGINAL_WORD_RECOVERY.md": "383b0b4633acea061dab399d47a40d420137409ed448587add60a852180167cd",
+        "notes/advent-2026-working/FLAG_VANISHING_FORMS_AND_LOW_RANK_COMPLETION.md": "434938c444a4e227fb0cd10f3dbda2a76ca3a17f7fd95a4a5125b91bbd16fc16",
         "notes/advent-2026-working/FOURIER_CARRY_SAMPLING_AND_EQUATIONS_ON_AN_ORIGINAL_MINIMUM.md": "bed9e8efb25078e65bd1a84ca393721e9fc50af0bd6e77d6ddf01bdb0ba96ba8",
-        "notes/advent-2026-working/GAUSSIAN_CLASS_STATE.md": "f8b536304273aac77aa72a2893e0b81249a316bbd402d4eafc29c208b9d53d31",
+        "notes/advent-2026-working/GAUSSIAN_CLASS_STATE.md": "40d9c8e2532b812be8ab41667304be50dccc0b296ce16b4e3290a3ab412fc4d9",
         "notes/advent-2026-working/GAUSSIAN_ROUNDING_AND_INTEGRAL_FORMS.md": "ed395cb108a13ddfc5f78d5c2bb0eb6cd34899c0e85b0982628eef8626bcdec9",
         "notes/advent-2026-working/IMPROVEMENT_TRIALS_AND_CANONICAL_FORM_ITERATION.md": "cef46d42aabef5c03c8550389759ba5f1b65d88f0d1aed1acf733439e2e00ab5",
-        "notes/advent-2026-working/INTEGRAL_DECODER.md": "9b32395dc4144a0a305aee9a4ae3234757f2545ab402de0eec4b1bcd33146ee2",
+        "notes/advent-2026-working/INTEGRAL_DECODER.md": "864f35b56beb220e160286c0fef72c66a195c67e7e6d788a884a372b3161efe1",
         "notes/advent-2026-working/INTEGRAL_GRAM_COMPLETION_AND_ORIGINAL_READOUT.md": "7346596d5e10dfb2c2b9cc6a41d89c21e599c246af00f58a2c5af520051eda88",
         "notes/advent-2026-working/INTEGRAL_NEIGHBORS_AND_FINITE_ISOMETRY_FIBERS.md": "361e28f42b7430f22211ccda5fdd4468020fcaaa0e2f8d62fa01b3cb40396b70",
         "notes/advent-2026-working/INTEGRAL_PIERI_MAPS_AND_FLAG_POWER_EQUATIONS.md": "12f912fe44dfbafa2a84df3d5082180b2b51d6a5c5fa3b81f5a8715345c9917c",
         "notes/advent-2026-working/INTEGRAL_TENSOR_METRICS_AND_ACQUIRED_MIXED_MINIMA.md": "34bc99e26095d9ab8c46bfce4055dd736cc6d46be8f940a5bcbb85ad01fef7af",
-        "notes/advent-2026-working/INTRODUCTION.md": "a4c2d2d8ad97b3cf3f71e4c10fed5e96004f6e23aac87cdf1589aec095086831",
+        "notes/advent-2026-working/INTRODUCTION.md": "ac29126b97a25ea9803a2453b20db7dbabe529995aeccfa026847a6e6fe44326",
         "notes/advent-2026-working/MIXED_FROBENIUS_READINGS_AND_COMPLETE_ORIGINAL_WORD_RECOVERY.md": "7e6d85213e553ba728877e43288a15cfc61ddee79d764d432beca3d04fb13bf7",
         "notes/advent-2026-working/MODULE_GAUSSIAN_PREPARATION_AND_INDEPENDENT_SHORT_VECTORS.md": "ef08d7179d647489de1e4bb411c7dc9ec4f16083e9d2b90fa604744f6f726594",
         "notes/advent-2026-working/ORIGINAL_CARRY_CHAMBERS_AND_COMPATIBLE_POLYNOMIAL_METRICS.md": "6aec15d36cd433f67611684f55c311fbcbd8dab8e42267aa277bb2056608ec9e",
         "notes/advent-2026-working/PRIMITIVE_CUBIC_SECTIONS_AND_A_SINGLE_CYCLOTOMIC_EQUATION.md": "33709c06634ea768dfaba547d6a4d2edf434dba212f5a0c08545800b90270112",
         "notes/advent-2026-working/PRIMITIVE_SUSPENSION_TAGS.md": "cc32360a4fc5fbf7a07b8e0b5fb28cecc34782d226e0ee4d16fb6d69139f939b",
-        "notes/advent-2026-working/QUANTITATIVE_FLAG_TENSOR_NORMS.md": "4d5a0a66f952b9ef717d7e62fd6816132ac31cca2f5f68f3f2b474cfa5258a9f",
+        "notes/advent-2026-working/QUANTITATIVE_FLAG_TENSOR_NORMS.md": "469794b98ca127334506c7921ab9a6b488eb74a250e5f0a820cf2ae983804a93",
         "notes/advent-2026-working/RANK_ONE_BOOTSTRAP_AND_SHAPE_SQUARE_ROOTS.md": "9878604a1646ef6b082372862b6ed3e9f5ece91773862162bd1b584593f935bd",
-        "notes/advent-2026-working/RANK_TWO_ORACLES_AND_FIELD_TOWER_INDUCTION.md": "762c35d4f22d10621223b59ba691015296b22aaf7e84e61b49eb7c6d90c7b820",
+        "notes/advent-2026-working/RANK_TWO_ORACLES_AND_FIELD_TOWER_INDUCTION.md": "38906461e86a28f052ad495c012c0363b9c2c7995924d8c0cf2e5e4c0df18eb1",
         "notes/advent-2026-working/RANK_TWO_PULLBACK_AND_GAUSSIAN_PROBABILITY.md": "9183a67d2bd982cbb1bf714c182f4210b3cf5ed0bf14e682fbdf091745b86506",
         "notes/advent-2026-working/README.md": "cd381b5e741e6e895172376704d4a4d80e9e6ea21844541f1a1bddd0a671bac7",
         "notes/advent-2026-working/RECOGNIZED_TENSOR_METRIC_SUPPLY.md": "580d1836ef6d2790f82aa182090c6e66c694ed3ab1ae01f4452f337ed01c8af3",
-        "notes/advent-2026-working/RESULTS_AND_REMAINING_GAP.md": "22db425c1665ea231737b64bdaeea4f25c24f655dbcf5285ead1ed88d276590e",
-        "notes/advent-2026-working/SHAPE_ERROR_POTENTIALS_AND_TWO_STAGE_CONTRACTION.md": "6cd9b2f69433f4504a03da6ca3482d0d568a5e7a363e7349d32d10f11591e891",
+        "notes/advent-2026-working/RESULTS_AND_REMAINING_GAP.md": "9f1c74ff621d97ed2fa9689b12eb0067eabdd996c7757052350ac54bbb67c9c4",
+        "notes/advent-2026-working/SHAPE_ERROR_POTENTIALS_AND_TWO_STAGE_CONTRACTION.md": "8087924dfbf91ea1177d5c8426522439ac081b25ec69f8986949823f1a878f2d",
         "notes/advent-2026-working/SMALL_EVALUATION_EXCESS_AND_INTEGRAL_COMPLETION.md": "f332270ba41b9b149dc2cfbe642d10d76b462d7f72b2773f7f74837f7d780ab9",
         "notes/advent-2026-working/SQUARE_NORM_NEIGHBORS_AND_ORIGINAL_COSET_SEARCH.md": "7982e82b51c0ac2299bd3f7a3544ef995dff70e7373bcb73b38ffd83ea47e8dc",
-        "notes/advent-2026-working/SUBGROUP_RECOVERY.md": "347d96b0acdf1e0592159ed1a018ff1ca8cb6fa93ea0608db0384135cd33e1a5",
-        "notes/advent-2026-working/TWO_STAGE_APPROXIMATION_AND_CANONICAL_POLYGON.md": "17d1c6689ecfa069b0346035779e3f7905e21cb4928db15be4f7652868086b4a",
-        "notes/advent-2026-working/WEIGHTED_FOURIER_PAIRS_AND_ORIGINAL_READOUT.md": "a9e8ad0cb1b0412d68a45d0a5de5a4c318f1df6398b0fe7364eda6ed176467fe",
-        "notes/manuscript/CONSOLIDATION_MAP.json": "09c315524d9e2013fdab5976260c24d05ca0037078432e9c887b4a5f8012cbc7",
+        "notes/advent-2026-working/SUBGROUP_RECOVERY.md": "e432a2fe8d44435edc1f3d3c228fd15a793f7eafeb8c4327083b4e418e0f0e81",
+        "notes/advent-2026-working/TWO_STAGE_APPROXIMATION_AND_CANONICAL_POLYGON.md": "c9bd6a5e8436733013dab13521585281993ecaee09110508d9dd4a077be638ae",
+        "notes/advent-2026-working/WEIGHTED_FOURIER_PAIRS_AND_ORIGINAL_READOUT.md": "15798b571c2c38c80fc7067dec8e48dbc8be07eec2089d996aa4231610e70b20",
+        "notes/manuscript/CONSOLIDATION_MAP.json": "4d11014b53e99cc1ff443fe827e0cc45708e2a3a178c2b8f2d425583ace9ad5a",
         "notes/manuscript/PUBLICATION_LAYOUT.json": "20fa857da00d3e7cf19e2de97f027bc452a9c5012898ac73ac57baf6d8f77f16",
         "notes/manuscript/src/dyadic-decoding/basis-trellis.tex": "fd7154b2cdc3b10158b8127ba2fff64c85136d28d351bd1a6428012d6648622b",
         "notes/manuscript/src/dyadic-decoding/binomial-charts.tex": "54aee9badb8a805a74998a13cb2377f1ab367b41e088c7c2ebd3b318d5657ede",
@@ -467,9 +387,9 @@
         "notes/manuscript/src/dyadic-decoding/unimodular-lift.tex": "abd7da208486a24d7273d34481cc6dbac9690e32a1eaf7f36172c3ef072002dc",
         "notes/manuscript/src/dyadic-decoding/voronoi-width.tex": "e3349839e23652ea8f053afd26005c9d853e4177584ad625968487e8f12f02a8",
         "notes/manuscript/src/dyadic-decoding/width-one-reduction.tex": "49e03e82766d6a16f5084bd5d574c330f37f322c3b56638fd0633441165b5f44",
-        "notes/manuscript/src/exact-decoding.tex": "00ca243bb00a9d7f671e4d5bc47c9586665edce155cbb6bcb7cdb955fb8d882f",
-        "notes/manuscript/src/hidden-code-lattices/shortest-vectors-without-the-coordinates.tex": "65038f2342e23ea85bd859129d73e8fe02830c33a256361d81a7af3b525adb46",
-        "notes/manuscript/src/hidden-trinomial-tower/reading-cyclotomic-filters.tex": "7253c4f1e5a1151f127f252460bee5783c7811dd6498870de4626aa6db17706b",
+        "notes/manuscript/src/exact-decoding.tex": "8ed6943faad76cd1648a6c1c122a40796f5cd98b5f08f646661bd72d61093c57",
+        "notes/manuscript/src/hidden-code-lattices/shortest-vectors-without-the-coordinates.tex": "fee997a4ce0f27c38d40d126abc5cbb49e924b25ae6f7f9e3cf947befafbb169",
+        "notes/manuscript/src/hidden-trinomial-tower/reading-cyclotomic-filters.tex": "0eeeb801570015a3de3b0ab97dc769bb6a5392426372f8414118e85a232169a0",
         "notes/manuscript/src/hybrid-trace-line/algorithm.tex": "30b13c9dc4fefc30da0d0174ebdabbd9a7dbdc73f83db030810f82e34171eb50",
         "notes/manuscript/src/hybrid-trace-line/equilibrium.tex": "12462b6119075cd139899e1488fd47797468190eb0a3089927147c85bb206d99",
         "notes/manuscript/src/hybrid-trace-line/lines.tex": "803a48747e836b656d151bbd001b06f7b3799eb01566e1cfc6002d1e689786dd",
@@ -485,11 +405,11 @@
         "notes/manuscript/src/power-gadget/two-strings.tex": "3d143396a8969b2be2a134d3896dc983cc02125d1e0fe70ac61685a435c449c7",
         "notes/manuscript/src/random-principal-ideals/acquisition.tex": "363fe3f74797829a8724c65ebc2b2309734c7f4305c5c08aba02c2be4106d3a6",
         "notes/manuscript/src/random-principal-ideals/extensions.tex": "1603fdc632f884ce16620adbac6fc629b50e93374f87545d74456ce75cca5eb6",
-        "notes/manuscript/src/random-principal-ideals/paper.tex": "dfa13f16afc2bc94c49061c78fdf265446539f57a962fecd8c2708ccbdc8cce4",
+        "notes/manuscript/src/random-principal-ideals/paper.tex": "36d11d9e033d6ae12a87a98e0c5c29933c6af8f94e985ca44b4b9127662312a9",
         "notes/manuscript/src/random-principal-ideals/probability.tex": "8c9b2857fc291e5043802b3aa6968703dba4f0d2ecba1475f9f0d11b5c317472"
       },
       "tex": "manuscripts/reference/main.tex",
-      "tex_sha256": "b8f3fb6a32180cd91d6012e50e437d9537d34256f40d753dffb9127c4f4e8de7",
+      "tex_sha256": "0b9a78b0df87799f69e6865dde75a9cae67d385e7a7b8701c6d3e53d8f9f5c86",
       "title": "Integral metrics, tensor tags, and exact lattice readout",
       "unresolved_tex_diagnostics": [],
       "visible_content_sequence_matches_baseline": false,
@@ -509,14 +429,14 @@
       "local_hyperlinks_made_portable": [],
       "pages": 30,
       "pdf": "manuscripts/small-carries/main.pdf",
-      "pdf_sha256": "7424beb60b89306a19ea79789f5f4b72eba2dd6c63e9c63c47c43283ede48092",
+      "pdf_sha256": "ef8fa8b338365db796f0e1aa1c2e829a6ca80900a22816666eb133dd3e710572",
       "scope": "Document generation and static/text preservation checks only; no mathematical replays.",
       "source_sha256": {
-        "code/build/consolidate_articles.py": "57033c0f57282e52b0ec397ed3e8c99d90285daec4f60267ff1c09df3e9fcc55",
+        "code/build/consolidate_articles.py": "ed9388e0a87b83ace63833e619517229aa2be89966e8fe1b2b92740d345537bb",
         "code/build/consolidate_reference.py": "b478948ddcb0c72c1e5337814b7406833fcc70b7c34890fafbabe8f588bfa702",
-        "code/build/manuscripts.json": "456f1060cc3b409a35b7088e2d3c9dac2fa88c9847f0e2fa0653d07a5ca6d589",
-        "code/build_manuscripts.py": "07b98ba0c79b8bb3b92cd86522d1b15afa7c3a51f402effc381205006e562058",
-        "notes/manuscript/CONSOLIDATION_MAP.json": "09c315524d9e2013fdab5976260c24d05ca0037078432e9c887b4a5f8012cbc7",
+        "code/build/manuscripts.json": "a28d2a28e02bf9a97595ead73e04c13c94eb0867359d39dbb76185bc4f1877e0",
+        "code/build_manuscripts.py": "9ea8ab2228a1f3908e1babeecc240f4d1b33b6e63e06fb1912f7999c444f6c3c",
+        "notes/manuscript/CONSOLIDATION_MAP.json": "4d11014b53e99cc1ff443fe827e0cc45708e2a3a178c2b8f2d425583ace9ad5a",
         "notes/manuscript/PUBLICATION_LAYOUT.json": "20fa857da00d3e7cf19e2de97f027bc452a9c5012898ac73ac57baf6d8f77f16",
         "notes/manuscript/src/dyadic-decoding/block-profile.tex": "149cc8e3a672d6bb7cf9e0f9fb2c48ae9256c3a0cc03b2890037bbf1ecba1b5b",
         "notes/manuscript/src/dyadic-decoding/core-references.tex": "11ea4c77ec93edc57295f2756cc3e5b330b8cb905bc36881e2362b6e38fff3d5",
@@ -530,7 +450,7 @@
         "notes/manuscript/src/dyadic-decoding/uniform-binary.tex": "92799084287ea107d55bdc9d26fd10593696a128344eec6a65974c740c2bbdbb",
         "notes/manuscript/src/dyadic-decoding/uniform-graph.tex": "4687a690255954abf17eb85dc1fed66290d06a8cfd45ded745949249cf3c8bd6",
         "notes/manuscript/src/dyadic-decoding/uniform-references.tex": "88f6c76715b1ed773f0c873bbbbcc80e53959f8a0e15a75b5b78a8e769743b64",
-        "notes/manuscript/src/exact-decoding.tex": "00ca243bb00a9d7f671e4d5bc47c9586665edce155cbb6bcb7cdb955fb8d882f",
+        "notes/manuscript/src/exact-decoding.tex": "8ed6943faad76cd1648a6c1c122a40796f5cd98b5f08f646661bd72d61093c57",
         "notes/manuscript/src/power-gadget/checks.tex": "9d2ddfcdadce4c5b485738122642c960f34a4be7575f77f78a4efddb0e3b56be",
         "notes/manuscript/src/power-gadget/coupling-references.tex": "9a9f363ba9c1474f99fe4731f95947b8b879a4f944454e2bb45de37b4eb4b557",
         "notes/manuscript/src/power-gadget/gadget-references.tex": "e1feefb0df8db6583a0ad5362a267d79f8b84419acc360fee21657dd3cfa97cb",
@@ -541,7 +461,7 @@
         "notes/manuscript/src/power-gadget/two-strings.tex": "3d143396a8969b2be2a134d3896dc983cc02125d1e0fe70ac61685a435c449c7"
       },
       "tex": "manuscripts/small-carries/main.tex",
-      "tex_sha256": "f540777bf6426625a80f283ea6de7ea74f30d6dbd4ee398c538f3d8da4d02a29",
+      "tex_sha256": "2bf4bc6cca3df3d94becc9f513e7d8d5d0bc5338d5851651032d1fe128b78a99",
       "title": "Small Carries, Large Moduli",
       "unresolved_tex_diagnostics": [],
       "visible_content_sequence_matches_baseline": false,

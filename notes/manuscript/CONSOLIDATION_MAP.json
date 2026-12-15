@@ -44,7 +44,7 @@
       "driver": "notes/manuscript/src/hidden-code-lattices/shortest-vectors-without-the-coordinates.tex",
       "id": "code-lattices",
       "retained_proof_environments": 9,
-      "retained_sections": 6,
+      "retained_sections": 7,
       "title": "Code lattices without coordinates"
     },
     {
@@ -651,8 +651,8 @@
     "Boudgoust--Gachon--Pellet-Mary approximate Hermite-SVP attribution and Theorem 3.1 locator retained from the announcement"
   ],
   "generated_by": "code/build/consolidate_reference.py",
-  "generated_input_sha256": "aaa7aa19badc2ac3bec159bf022823c8b28d089d1d9a91b1f56e0b175a294540",
-  "generated_output_sha256": "b8f3fb6a32180cd91d6012e50e437d9537d34256f40d753dffb9127c4f4e8de7",
+  "generated_input_sha256": "ad4d730d6f5d9cd0924c89ccbac78e19afb4f7450da84d4ed4fb698cbe78cdfb",
+  "generated_output_sha256": "0b9a78b0df87799f69e6865dde75a9cae67d385e7a7b8701c6d3e53d8f9f5c86",
   "label_crosswalk": [
     {
       "chapter": "decoding-theory",
@@ -2697,11 +2697,11 @@
         "lll"
       ],
       "body_owner": "small-carries",
-      "bytes": 13669,
+      "bytes": 16375,
       "original_labels": [],
       "proof_environments": 0,
       "sections": 2,
-      "sha256": "00ca243bb00a9d7f671e4d5bc47c9586665edce155cbb6bcb7cdb955fb8d882f",
+      "sha256": "8ed6943faad76cd1648a6c1c122a40796f5cd98b5f08f646661bd72d61093c57",
       "source": "notes/manuscript/src/exact-decoding.tex",
       "used_by": [
         "small-carries"
@@ -2726,7 +2726,7 @@
         "code-haviv-regev"
       ],
       "body_owner": "code-lattices",
-      "bytes": 56232,
+      "bytes": 60014,
       "original_labels": [
         "thm:code-isometry",
         "thm:main",
@@ -2743,8 +2743,8 @@
         "thm:guarded-fibers"
       ],
       "proof_environments": 9,
-      "sections": 6,
-      "sha256": "65038f2342e23ea85bd859129d73e8fe02830c33a256361d81a7af3b525adb46",
+      "sections": 7,
+      "sha256": "fee997a4ce0f27c38d40d126abc5cbb49e924b25ae6f7f9e3cf947befafbb169",
       "source": "notes/manuscript/src/hidden-code-lattices/shortest-vectors-without-the-coordinates.tex",
       "used_by": [
         "code-lattices"
@@ -2753,7 +2753,7 @@
     {
       "bibliography_keys": [],
       "body_owner": "cyclotomic-filters",
-      "bytes": 16903,
+      "bytes": 22971,
       "original_labels": [
         "an-integer-congruence-from-an-ideal",
         "reconstructing-and-distinguishing-the-filters",
@@ -2762,7 +2762,7 @@
       ],
       "proof_environments": 0,
       "sections": 4,
-      "sha256": "7253c4f1e5a1151f127f252460bee5783c7811dd6498870de4626aa6db17706b",
+      "sha256": "0eeeb801570015a3de3b0ab97dc769bb6a5392426372f8414118e85a232169a0",
       "source": "notes/manuscript/src/hidden-trinomial-tower/reading-cyclotomic-filters.tex",
       "used_by": [
         "cyclotomic-filters"
@@ -3036,13 +3036,13 @@
         "lensil"
       ],
       "body_owner": "random-principal-ideals",
-      "bytes": 11392,
+      "bytes": 15578,
       "original_labels": [
         "thm:main"
       ],
       "proof_environments": 1,
       "sections": 3,
-      "sha256": "dfa13f16afc2bc94c49061c78fdf265446539f57a962fecd8c2708ccbdc8cce4",
+      "sha256": "36d11d9e033d6ae12a87a98e0c5c29933c6af8f94e985ca44b4b9127662312a9",
       "source": "notes/manuscript/src/random-principal-ideals/paper.tex",
       "used_by": [
         "random-principal-ideals"

@@ -23,51 +23,65 @@
       "title": "Small Carries, Large Moduli",
       "engine": "pdflatex",
       "source": "exact-decoding.tex",
-      "reader_section": {
-        "source": "power-gadget/standalone-reader.tex",
-        "before": "\\section{The congruence as a family of hyperplanes}"
-      },
-      "baseline_pdf": "exact-decoding.pdf"
+      "baseline_pdf": "exact-decoding.pdf",
+      "reader_sections": [
+        {
+          "source": "power-gadget/standalone-reader.tex",
+          "before": "\\section{The congruence as a family of hyperplanes}"
+        }
+      ]
     },
     {
       "id": "code-lattices",
       "title": "Code Lattices Without Coordinates",
       "engine": "pdflatex",
       "source": "hidden-code-lattices/shortest-vectors-without-the-coordinates.tex",
-      "reader_section": {
-        "source": "hidden-code-lattices/standalone-reader.tex",
-        "before": "\\begin{theorem}\\label{thm:code-isometry}"
-      },
-      "baseline_pdf": "hidden-code-lattices/shortest-vectors-without-the-coordinates.pdf"
+      "baseline_pdf": "hidden-code-lattices/shortest-vectors-without-the-coordinates.pdf",
+      "reader_sections": [
+        {
+          "source": "hidden-code-lattices/standalone-reader.tex",
+          "before": "\\begin{theorem}\\label{thm:code-isometry}"
+        }
+      ]
     },
     {
       "id": "quantum-readout",
       "title": "What Can You Read from a Quantum Computation?",
       "engine": "pdflatex",
       "source": "quantum-computation-intro/quantum-computation.tex",
-      "baseline_pdf": "quantum-computation-intro/quantum-computation.pdf"
+      "baseline_pdf": "quantum-computation-intro/quantum-computation.pdf",
+      "reader_sections": [
+        {
+          "source": "quantum-computation-intro/standalone-abstract.tex",
+          "replace_paragraph": "\\begin{abstract}\\noindent"
+        }
+      ]
     },
     {
       "id": "random-principal-ideals",
       "title": "Inside a Random Principal Ideal",
       "engine": "pdflatex",
       "source": "random-principal-ideals/paper.tex",
-      "reader_section": {
-        "source": "random-principal-ideals/standalone-reader.tex",
-        "before": "\\section{The typical spectrum and the cost of exact enumeration}"
-      },
-      "baseline_pdf": "random-principal-ideals/inside-a-random-principal-ideal.pdf"
+      "baseline_pdf": "random-principal-ideals/inside-a-random-principal-ideal.pdf",
+      "reader_sections": [
+        {
+          "source": "random-principal-ideals/standalone-reader.tex",
+          "before": "\\section{The typical spectrum and the cost of exact enumeration}"
+        }
+      ]
     },
     {
       "id": "cyclotomic-filters",
       "title": "Reading a Cyclotomic Filter from Its Ideal",
       "engine": "pdflatex",
       "source": "hidden-trinomial-tower/reading-cyclotomic-filters.tex",
-      "reader_section": {
-        "source": "hidden-trinomial-tower/standalone-reader.tex",
-        "before": "\\section{Scope, prior work and"
-      },
-      "baseline_pdf": "hidden-trinomial-tower/reading-cyclotomic-filters.pdf"
+      "baseline_pdf": "hidden-trinomial-tower/reading-cyclotomic-filters.pdf",
+      "reader_sections": [
+        {
+          "source": "hidden-trinomial-tower/standalone-reader.tex",
+          "before": "\\section{Scope, prior work and"
+        }
+      ]
     }
   ],
   "retired_titles": [

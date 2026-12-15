@@ -492,5 +492,3 @@ The source of the cyclic presentation and its adjustable deterministic scale is 
 The complete analytical source is [Classical simulation of zero-offset Fourier carries](../research-audits/global-unconditional-audit-2026-12-06/CLASSICAL_SIMULATION_OF_ZERO_OFFSET_FOURIER_CARRIES.md). The manuscript review records the exact source version and the finite-clock clarification; publication metadata does not change the proof.
 
 Classical replacement of the Fourier stage strengthens the implementation theorem but does not supply the missing useful original step. At a sufficient scale, one can sample a candidate target section, or a paired ideal, at bounded classical polynomial cost. One still needs a proved original minimum-preserving progress event with adequate probability, or another complete original-word reader. A quantum circuit can also retain coherence that a classical measured-law sampler does not reproduce; no claim about such a continuation follows from this chapter.
-
-No mathematical program, numerical experiment, test or build was used in this derivation.

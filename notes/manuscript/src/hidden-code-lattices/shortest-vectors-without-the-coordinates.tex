@@ -63,108 +63,6 @@ For a uniform \(k\)-dimensional code and \(p^2=O(\log(2N))\) the expected time i
 For growing primes, Section~\ref{sec:guarded-fibers} gives a different family. Congruences on whole fibers bound the number of occupied coefficient blocks, and a run of further checks forces every shortest vector into one block of fixed size. The normalized squared minimum is at least \((2N)^{1/16}\) on an infinite family. Normalization divides the squared minimum by \((\det G)^{1/N}\).
 
 
-Two hypotheses give per-input shortest-vector bounds without a hull restriction. First suppose the input carries an isometric dyadic mark of fixed native rank and, for a fixed integer \(q\), lies between an unknown scaled cube and its multiple by \(q\). Let \(\gamma\) be the squared length of a cube axis. Every sublattice of the cube has squared determinant slope at least \(\gamma\), by integrality of its unscaled Gram determinant. The lattice contains all \(q\)-axes, so its minimum is at most \(q^2\gamma\le q^2s_1\), where \(s_1\) is the first canonical squared slope. The certified fixed-radius list therefore returns the complete first shell in zero-error expected quantum time \(2^{O_q(\log^2(2N))}\operatorname{poly}(S)\) at fixed native rank. The center is zero and a rational upper approximation to \(q^2s_1\) within a factor two suffices. This covers marked Construction~A at bounded composite moduli as well.
-
-Second, in the supplied evaluation coordinates of a prime-field Reed--Muller code of length \(N=p^m\), every order admits deterministic classical exact SVP in \(p^{O(p^2)}\operatorname{poly}(N)\) time. For order \(j\), membership requires the integer word to annihilate every monomial of degree below \(m(p-1)-j\) modulo \(p\). A shortest word has squared length at most \(p^2\) by the modulus axes, hence at most \(p^2\) nonzero coordinates. For \(m>4\), some linear map to \(\mathbb F_p^4\) separates that support, since the expected number of collisions is at most \(\binom{p^2}{2}/p^4<1\). Summing over its fibers preserves the norm of this word and all the required moments by polynomial pullback. Conversely, extension by zero on a fixed four-flat preserves the same tests. The algorithm consequently solves just the model on \(\min(m,4)\) variables with the original degree threshold, and embeds its answer. Enumerating at most \(p^2\) signed unit steps there covers every candidate. The affine projection argument also appears in \href{https://arxiv.org/abs/2612.06746}{Lou, Li and Wang, Lemma~3.1}.
-
-\paragraph{Moment checks in Craig's lattices.}
-In the standard coordinates indexed by \(\F_p\), Craig's lattice
-\(A_{p-1}^{(s)}\) consists of integer words of sum zero whose moments
-of degrees \(1,\ldots,s-1\) vanish modulo the odd prime \(p\).
-If \(s\mid p+1\) and \(h=(p+1)/s\ge4\), a shortest word of squared
-length \(2s\) can be constructed in polynomial time. Indeed, a shorter
-nonzero word would give disjoint positive and negative multisets of the
-same size \(t=\|v\|_1/2<s\). Their first \(t\) power sums agree.
-Since \(t<p\), Newton's identities give identical root polynomials,
-contradicting disjointness. To attain the bound, scan the fibers of the
-monic Dickson polynomial \(D_s(X,a)\) for a nonsquare \(a\in\F_p\).
-The norm-one subgroup construction gives at least \(\lfloor h/2\rfloor\)
-fibers of size \(s\). The root polynomials of two such fibers differ
-only in their constant terms, so subtracting their indicators satisfies
-every moment check.\footnote{\href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/CRAIG_LATTICE_MINIMA.md}{Full fiber proof} and
-\href{https://github.com/sashakolpakov/hooiwagen/blob/main/code/experiments/craig_coset_collision.py}{construction and verifier}.}
-
-Binary evaluation uses \(D_{2j}=D_j^2-2a^j\) and
-\(D_{2j+1}=D_jD_{j+1}-a^jX\), taking \(O(p\log s)\) field operations
-for the scan. We compared it with the defining two-term recurrence at
-all \(p\) sites, using the same least nonsquare and the same two fibers.
-Both methods returned identical value tables and words. Each checked
-the integer sum, squared norm and all \(s\) field moments. The entries
-below give the median construction, verification and total times in
-milliseconds over six interleaved runs per method on an Apple M5.
-Compilation, startup and common parameter selection are excluded.
-\[
-\begin{array}{rrr@{\qquad}rrr@{\qquad}rrr}
-\toprule
- p&s&\mu&\multicolumn{3}{c}{\text{Recurrence}}&
-             \multicolumn{3}{c}{\text{Binary evaluation}}\\
- &&&\text{Build}&\text{Check}&\text{Total}&\text{Build}&\text{Check}&\text{Total}\\
-\midrule
-1{,}009&202&404&1.655&0.095&1.748&0.067&0.091&0.158\\
-10{,}009&2{,}002&4{,}004&254.36&16.14&272.46&1.852&24.65&26.46\\
-\bottomrule
-\end{array}
-\]
-At \(p=10{,}009\) the verified word also lies in the depth-\(2{,}001\)
-lattice. The lower bound and the even squared length of every zero-sum
-word then leave two values, \(4{,}002\) and \(4{,}004\).
-\href{https://github.com/sashakolpakov/hooiwagen/blob/main/code/experiments/craig_dickson_compare.cpp}{Matched C++ construction and checks}
-and \href{https://github.com/sashakolpakov/hooiwagen/blob/main/code/experiments/craig_dickson_compare.json}{individual timings and operation counts}.
-
-\paragraph{Small-index Barnes--Wall sublattices.}
-Let \(L\) have index \(I\le N^K\) in a supplied, rationally scaled Barnes--Wall model \(B\) of real rank \(N=2D\), where \(D=2^s\) and \(K\) is fixed. The complete first shell of \(L\) can be found deterministically in \(2^{O_K(\log^2(2N))}\operatorname{poly}(S)\) classical time. Normalize \(\mu(B)=D\). For fixed \(t>K\), the vectors
-\((1+i)^t{\bf1}_{\operatorname{graph}(A)}\), for binary linear maps \(A:\mathbb F_2^{s-t}\to\mathbb F_2^t\), are Barnes--Wall minima by the Reed--Muller inclusion in \href{https://arxiv.org/pdf/1112.1994\#page=10}{Grigorescu--Peikert, Facts~2.7--2.8}. Two graphs meet over \(\ker(A-A')\), of size \(2^{s-t-\operatorname{rank}(A-A')}\ge 2^{s-2t}\), so their words differ by squared length at most \(2(1-2^{-t})D\). In growing dimension there are \(2^{t(s-t)}>I\) graphs. Computing \(I+1\) labels modulo \(L\) gives a nonzero collision difference in this ball. Bounded dimensions use exact SVP directly.
-
-To list the whole origin ball through \(2(1-\delta)D\) for fixed \(\delta=2^{-t}\), try all \(D^2-1\) Pauli splittings. Their mean squared imbalance for a word of squared length \(q\) is \(q^2/(D+1)\). One split gives halves of squared lengths at most \((1-\delta)D\) and \((1-\delta)D+\sqrt D\), respectively. Recursively list the lighter half once in dimension \(D/2\). Given it, the partner lies in its coset modulo \((1+i)B_{s-1}\), of squared minimum \(D\) for the difference lattice. At sufficiently large \(D\), the partner's cap is at most \((1-\delta/2)D\), where all-center decoding is polynomial. Trying both orders and the polynomially many splittings costs a polynomial factor per level. Undo each split and filter by exact membership in \(L\). See \href{https://arxiv.org/html/2610.15288v1}{Cao--Hu--Huang--Yang, Sections~3--4}, and \href{https://arxiv.org/abs/1112.1994}{Grigorescu--Peikert, Theorems~1.2 and~1.4}.
-
-For a hidden ambient model and odd \(I\le N^K\), try all odd indices through \(N^K\) and test the only possible rational squared scale from the Gram determinant. In the resulting integral normalization the odd part of \(L^\#/L\) has order \(I^2\), since the standard model has power-of-two discriminant. Test subgroups of order \(I\) by enumerating at most \(\lfloor\log_2 I\rfloor\) generators. This costs \(\exp(O(\log^2(2I)))\operatorname{poly}(S)\) and includes \(B/L\). Run bounded isometry trials on the integral overlattices and repeat complete passes until an integral unimodular basis change gives exact Gram equality. This gives zero-error expected quantum time of the same order in \(N\) on the promised inputs. Rank \(4^j\) needs only the Gram. Rank \(2\cdot4^j\) also requires the transported standard complex structure and verification that the isometry preserves it \cite[Theorem~31.7(c) and Remark~41.7]{galactic}.
-
-The supplied \href{https://arxiv.org/abs/1805.01196}{Hu--Nebe models} also give the complete first shell, even at large index. In either sandwich \(2B^\#\subseteq\Gamma\subseteq B\) or \(B\subseteq\Lambda\subseteq B^\#\), 2-modularity makes the inner minimum twice the outer minimum. List the outer lattice through this closed endpoint and filter. For the worst all-center list size \(L_s(C)\) at squared radius \(CD\), orient the closer half first. Its normalized cost \(a\le C\) and the partner's coset cost \(b\) satisfy \(a/2+b\le C\). Splitting at \(a=2C/3\) gives \(L_s(C)\le4L_{s-1}(C)L_{s-1}(2C/3)\). Two iterations in the radius argument take \(2\) to \(8/9\), where the list is polynomial. The recurrence and the output-sensitive decoder give \(2^{O(\log^3(2N))}\operatorname{poly}(S)\) classical time. See also the \href{https://arxiv.org/abs/2001.05907}{two-thirds split of Corlay--Boutros--Ciblat--Brunel}.
-
-There is a separate polynomial bound for sections of unbounded index. In a supplied standard Barnes--Wall frame, suppose the rational section is the direct sum of local spaces of rank at most \(u\) on parallel blocks (cosets of a binary subspace). A shortest word exists on at most three blocks. Indeed, four occupied block labels can be sent bijectively to \(\mathbb F_2^2\) by an affine map: prescribe it on an affine basis of the four points, respecting the parallelogram relation if there is one. Each cell indicator is quadratic on the binary coordinates, so its sign change preserves the Barnes--Wall lattice. Subtracting the sign-changed word puts twice its projection in the original section. If all four cells are occupied these four nonzero words have total squared norm four times the shortest grade, hence all four are shortest. Each has fewer occupied blocks. Enumerating triples of blocks and solving exact SVP on their saturated sections therefore finds one shortest word in \(2^{O(u)}\operatorname{poly}(S)\) time. This applies to the displayed parallel partition and includes the case of three occupied blocks.
-
-From an ordinary rational Gram alone, a designated standard integral
-Barnes--Wall tensor factor of rank \(4^j\ge4\) can also be recovered in
-zero-error expected quantum time \(2^{O(\log^2(2N))}\operatorname{poly}(S)\), for
-arbitrary cofactor rank and discriminant. The recovered chart is checked
-by a Gram identity and unimodularity. If every indecomposable component
-has residual rank at most \(b\) after removing such factors, the complete
-shortest shell costs \(2^{O(\log^2(2N)+b)}\operatorname{poly}(S)\). The argument uses
-purity of minima in these tensor products.
-\href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/research-audits/dyadic-single-row/HIDDEN_RATIONAL_TENSOR_FACTORS.md#a-barneswall-factor-from-the-ordinary-gram}{Factor recovery, cancellation and shell proof.}
-
-\paragraph{A shortest generator on a supplied evaluation grid.}
-Let the \(i\)th coordinate range over \(n_i=2\) or \(3\) points, starting
-at zero, and let \(N=\prod_i n_i\). Use \(1,x\) on two points and
-\(1,x-1,\binom{x}{2}\) on three. Their products \(b_u\), indexed by
-\(0\le u_i<n_i\), form a unimodular integer basis of the evaluation
-vectors. Assign each product a positive integer scale \(s(u)\) from one
-divisibility chain. Assume successive ratios are odd whenever the grid
-has a three-point coordinate. For \(M=\sum_u\Z s(u)b_u\),
-\[
-      \mu(M)=\min_u s(u)^2\prod_i(n_i-u_i).
-\]
-Each displayed cost is attained since the nonzero entries of \(b_u\)
-are signed units. For the lower bound divide a nonzero word by the
-largest chain value \(s\) dividing all its coefficients in this basis.
-If \(s\) is the last value, integrality alone gives squared length
-at least \(s^2\), and the basis contains a single-site word of cost
-at most \(s^2\). Otherwise choose a prime in the next ratio at
-which the divided coefficients have insufficient common valuation.
-Remove that common prime power and reduce. This leaves a nonzero
-polynomial using only indices with \(s(u)\le s\). Successive univariate
-root bounds give at least \(\prod_i(n_i-u_i)\) occupied sites for its
-lexicographically leading index \(u\). Each occupied site cost at least
-\(s^2\) in the original word.
-
-Scanning the generators thus finds a shortest vector in classical
-polynomial time. Enumerating all equality cases costs
-\(2^{O(\log^4(2N))}\operatorname{poly}(S)\). On a binary grid with
-power-of-two scales, a Barnes--Wall lattice containing \(M\) has the
-same minimum, so listing its first shell and filtering reduces this to
-\(2^{O(\log^2(2N))}\operatorname{poly}(S)\).
-\href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/research-audits/dyadic-single-row/HIDDEN_RATIONAL_TENSOR_FACTORS.md#signed-newton-grids-and-tensor-purity}{Equality cases, shell enumeration and tensor products.}
-
 \section{Using one recovered cube}
 
 Let \(L\) denote the input lattice. Its dual \(L^\#\) consists of vectors pairing integrally with every element of \(L\) in the input metric. Then \(L+cpL^\#\) is the native lift of \(C+C^\perp\). Indeed, the unscaled dual of \(\Lambda(C)\), multiplied by \(p\), consists of the integral vectors whose residues annihilate \(C\). For a code with complementary dual (an LCD code), \(C+C^\perp=\F_p^N\). We obtain the ambient cube \(\Z^N\) in the written rational vector space. At rate one half, \((\det G)^{1/N}=cp\), so the sum can be computed before finding \(p\) or \(c\). The rational content of a matrix is the positive generator of the additive group spanned by its entries. The cube Gram has content \(c\), since a basis Gram for the ordinary cube is integral unimodular.
@@ -443,6 +341,7 @@ Indeed, a nonzero fiber coefficient vector supported on at most \(T\) sites has 
 
 Linnik's theorem gives such a prime \(p\le n^6\) for every sufficiently large dyadic \(n\) \cite{linnik}. Taking \(b=2,m=64\) in the deterministic construction gives \(\mu(J)/p\ge p^{1/16}>(2n)^{1/16}\). Taking \(m=128\) gives exponent \(1/32\) and also the random-mask guarantee.
 
+% Begin collected edition supplement
 Full-law bounds depend on the mask distribution and on the target.
 In supplied coefficient coordinates, let \(p\le n^L\) split completely.
 At lower degree \(m=\Theta(\log n)\) with sufficiently large constant,
@@ -467,6 +366,174 @@ certifies prescribed runs for every completion. At \(m=\Theta(\log^2 n)\)
 the independent partial-fiber model with growing \(t\) retains the
 expected quasipolynomial bound when \(t\log p=O(\log n\log\log n)\).
 \href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/VANDERMONDE_SWITCH_SHELLS.md#complete-affine-lists-on-independent-partial-fibers}{Proof, including exceptional draws}.
+% End collected edition supplement
+
+\section{Other structured lattices}
+The proof above starts from ordinary Gram matrices. Some other code
+families admit a different route to their shortest words when the
+input supplies a symmetry or the coordinates used to build the code.
+We start with two examples in given coordinates: a Reed--Muller code,
+where a linear projection preserves a shortest word, and Craig's
+lattice, where a pair of polynomial fibers constructs one.
+
+% Begin collected edition supplement
+A \emph{dyadic mark} gives the integral matrix for multiplication by
+\(X\) in \(R=\mathbb Z[X]/(X^d+1)\), where \(d\) is a power of two.
+The action preserves the input pairing. For example,
+\((x_1,x_2)\mapsto(-x_2,x_1)\) preserves the code line
+\(\langle(1,2)\rangle\) over \(\mathbb F_5\). With the first choice of
+axes in our five-symbol example its matrix in the input basis is
+\(\left(\begin{smallmatrix}1&2\\-1&-1\end{smallmatrix}\right)\).
+Its square is \(-I\). In a marked input that matrix is given along with
+the Gram matrix. Write \(r=N/d\) for the rank over the cyclotomic field.
+
+The first application uses a separate result about marked lattices.
+For a rank-\(k\) sublattice, \(\det(B^{\mathsf T}GB)\) is the square
+of its covolume, where the columns of \(B\) are an integer basis in
+the input coordinates. Define
+\[
+       s_1(L)=\min_{k,B}\det(B^{\mathsf T}GB)^{1/k},
+\]
+taking all \(k\ge1\) and integer matrices with \(k\) independent
+columns. The \href{https://github.com/sashakolpakov/hooiwagen/blob/d13b9cc7b77756fad3a4669641f3067b5208b95f/notes/research-audits/dyadic-single-row/COMPLETE_AFFINE_BALLS_IN_EVERY_FIXED_CYCLOTOMIC_MODULE_RANK.md}{fixed-radius list theorem}
+states that for fixed \(r\) and fixed positive rational \(C\), given a
+marked lattice, a rational center \(z\), and a rational squared radius
+\(0\le T\le C s_1(L)\), one can list every word at squared distance at
+most \(T\) from \(z\). Boundary points and empty lists are included.
+The algorithm has zero error and expected quantum running time
+\(2^{O_{r,C}(\log^2(2d))}\operatorname{poly}_{r,C}(S)\), where \(S\)
+is the input bit length. Its homogeneous corollary, at center zero,
+computes the required radius from the mark and Gram. Applying it to
+shortest-vector search therefore requires a geometric proof that the
+ball contains a nonzero word. The next paragraph gives that proof
+for bounded moduli.
+
+Suppose the input carries an isometric dyadic mark of fixed native rank and, for a fixed integer \(q\), lies between an unknown scaled cube and its multiple by \(q\). Let \(\gamma\) be the squared length of a cube axis. Every sublattice of the cube has squared determinant slope at least \(\gamma\), by integrality of its unscaled Gram determinant. The lattice contains all \(q\)-axes, so its minimum is at most \(q^2\gamma\le q^2s_1\), where \(s_1\) is the first canonical squared slope. The certified fixed-radius list therefore returns the complete first shell in zero-error expected quantum time \(2^{O_q(\log^2(2N))}\operatorname{poly}(S)\) at fixed native rank. The center is zero and a rational upper approximation to \(q^2s_1\) within a factor two suffices. This covers marked Construction~A at bounded composite moduli as well.
+% End collected edition supplement
+
+In the supplied evaluation coordinates of a prime-field Reed--Muller code of length \(N=p^m\), every order admits deterministic classical exact SVP in \(p^{O(p^2)}\operatorname{poly}(N)\) time. For order \(j\), membership requires the integer word to annihilate every monomial of degree below \(m(p-1)-j\) modulo \(p\). A shortest word has squared length at most \(p^2\) by the modulus axes, hence at most \(p^2\) nonzero coordinates. For \(m>4\), some linear map to \(\mathbb F_p^4\) separates that support, since the expected number of collisions is at most \(\binom{p^2}{2}/p^4<1\). Summing over its fibers preserves the norm of this word and all the required moments by polynomial pullback. Conversely, extension by zero on a fixed four-flat preserves the same tests. The algorithm consequently solves just the model on \(\min(m,4)\) variables with the original degree threshold, and embeds its answer. Enumerating at most \(p^2\) signed unit steps there covers every candidate. The affine projection argument also appears in \href{https://arxiv.org/abs/2612.06746}{Lou, Li and Wang, Lemma~3.1}.
+
+\paragraph{Moment checks in Craig's lattices.}
+In the standard coordinates indexed by \(\F_p\), Craig's lattice
+\(A_{p-1}^{(s)}\) consists of integer words of sum zero whose moments
+of degrees \(1,\ldots,s-1\) vanish modulo the odd prime \(p\).
+If \(s\mid p+1\) and \(h=(p+1)/s\ge4\), a shortest word of squared
+length \(2s\) can be constructed in polynomial time. Indeed, a shorter
+nonzero word would give disjoint positive and negative multisets of the
+same size \(t=\|v\|_1/2<s\). Their first \(t\) power sums agree.
+Since \(t<p\), Newton's identities give identical root polynomials,
+contradicting disjointness. To attain the bound, scan the fibers of the
+monic Dickson polynomial \(D_s(X,a)\) for a nonsquare \(a\in\F_p\).
+The norm-one subgroup construction gives at least \(\lfloor h/2\rfloor\)
+fibers of size \(s\). The root polynomials of two such fibers differ
+only in their constant terms, so subtracting their indicators satisfies
+every moment check.\footnote{\href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/CRAIG_LATTICE_MINIMA.md}{Full fiber proof} and
+\href{https://github.com/sashakolpakov/hooiwagen/blob/main/code/experiments/craig_coset_collision.py}{construction and verifier}.}
+
+Here is why the scan finds two full fibers. The recurrence
+\(D_0=2,\ D_1=X,\ D_j=XD_{j-1}-aD_{j-2}\) gives
+\(D_s(z+a/z,a)=z^s+(a/z)^s\). In \(\mathbb F_{p^2}^\times\), choose
+a generator \(g\) and put \(v=g^{p-1}\), of order \(p+1\). Write
+\(a=(g^{p+1})^e\), with \(e\) odd because \(a\) is a nonsquare.
+Every \(z_i=g^e v^i\) has norm \(a\), so
+\(a/z_i=z_i^p=z_{e-i}\) and \(z_i+a/z_i\) belongs to \(\mathbb F_p\).
+The powers \(z_i^s\) take \(h=(p+1)/s\) values indexed by
+\(i\bmod h\), each with \(s\) preimages. Conjugation pairs the indices
+\(i,e-i\). Since \(e\) is odd, \(2i=e\bmod h\) has no solution if \(h\) is even and one if \(h\) is odd. This leaves \(\lfloor h/2\rfloor\) pairs of distinct indices.
+Each pair gives \(2s\) values of \(z_i\) and hence \(s\) distinct traces
+\(z_i+a/z_i\), since a trace \(x\) determines the two conjugate roots of \(Z^2-xZ+a\).
+All these traces map to the same Dickson value. Different pairs give
+different values because the two powers in a pair have product \(a^s\)
+and their sum determines them as an unordered pair. Being monic of degree \(s\),
+\(D_s\) has no other roots in such a fiber. The extension field is used
+only for this count. The computation scans the \(p\) elements of \(\mathbb F_p\).
+
+Binary evaluation uses \(D_{2j}=D_j^2-2a^j\) and
+\(D_{2j+1}=D_jD_{j+1}-a^jX\), taking \(O(p\log s)\) field operations
+for the scan. We compared it with the defining two-term recurrence at
+all \(p\) sites, using the same least nonsquare and the same two fibers.
+Both methods returned identical value tables and words. Each checked
+the integer sum, squared norm and all \(s\) field moments. The entries
+below give the median construction, verification and total times in
+milliseconds over six interleaved runs per method on an Apple M5.
+Compilation, startup and common parameter selection are excluded.
+\[
+\begin{array}{rrr@{\qquad}rrr@{\qquad}rrr}
+\toprule
+ p&s&\mu&\multicolumn{3}{c}{\text{Recurrence}}&
+             \multicolumn{3}{c}{\text{Binary evaluation}}\\
+ &&&\text{Build}&\text{Check}&\text{Total}&\text{Build}&\text{Check}&\text{Total}\\
+\midrule
+1{,}009&202&404&1.655&0.095&1.748&0.067&0.091&0.158\\
+10{,}009&2{,}002&4{,}004&254.36&16.14&272.46&1.852&24.65&26.46\\
+\bottomrule
+\end{array}
+\]
+At \(p=10{,}009\) the verified word also lies in the depth-\(2{,}001\)
+lattice. The lower bound and the even squared length of every zero-sum
+word then leave two values, \(4{,}002\) and \(4{,}004\).
+\href{https://github.com/sashakolpakov/hooiwagen/blob/main/code/experiments/craig_dickson_compare.cpp}{Matched C++ construction and checks}
+and \href{https://github.com/sashakolpakov/hooiwagen/blob/main/code/experiments/craig_dickson_compare.json}{individual timings and operation counts}.
+
+\paragraph{Small-index Barnes--Wall sublattices.}
+Let \(L\) have index \(I\le N^K\) in a supplied, rationally scaled Barnes--Wall model \(B\) of real rank \(N=2D\), where \(D=2^s\) and \(K\) is fixed. The complete first shell of \(L\) can be found deterministically in \(2^{O_K(\log^2(2N))}\operatorname{poly}(S)\) classical time. Normalize \(\mu(B)=D\). For fixed \(t>K\), the vectors
+\((1+i)^t{\bf1}_{\operatorname{graph}(A)}\), for binary linear maps \(A:\mathbb F_2^{s-t}\to\mathbb F_2^t\), are Barnes--Wall minima by the Reed--Muller inclusion in \href{https://arxiv.org/pdf/1112.1994\#page=10}{Grigorescu--Peikert, Facts~2.7--2.8}. Two graphs meet over \(\ker(A-A')\), of size \(2^{s-t-\operatorname{rank}(A-A')}\ge 2^{s-2t}\), so their words differ by squared length at most \(2(1-2^{-t})D\). In growing dimension there are \(2^{t(s-t)}>I\) graphs. Computing \(I+1\) labels modulo \(L\) gives a nonzero collision difference in this ball. Bounded dimensions use exact SVP directly.
+
+To list the whole origin ball through \(2(1-\delta)D\) for fixed \(\delta=2^{-t}\), try all \(D^2-1\) Pauli splittings. Their mean squared imbalance for a word of squared length \(q\) is \(q^2/(D+1)\). One split gives halves of squared lengths at most \((1-\delta)D\) and \((1-\delta)D+\sqrt D\), respectively. Recursively list the lighter half once in dimension \(D/2\). Given it, the partner lies in its coset modulo \((1+i)B_{s-1}\), of squared minimum \(D\) for the difference lattice. At sufficiently large \(D\), the partner's cap is at most \((1-\delta/2)D\), where all-center decoding is polynomial. Trying both orders and the polynomially many splittings costs a polynomial factor per level. Undo each split and filter by exact membership in \(L\). See \href{https://arxiv.org/html/2610.15288v1}{Cao--Hu--Huang--Yang, Sections~3--4}, and \href{https://arxiv.org/abs/1112.1994}{Grigorescu--Peikert, Theorems~1.2 and~1.4}.
+
+For a hidden ambient model and odd \(I\le N^K\), try all odd indices through \(N^K\) and test the only possible rational squared scale from the Gram determinant. In the resulting integral normalization the odd part of \(L^\#/L\) has order \(I^2\), since the standard model has power-of-two discriminant. Test subgroups of order \(I\) by enumerating at most \(\lfloor\log_2 I\rfloor\) generators. This costs \(\exp(O(\log^2(2I)))\operatorname{poly}(S)\) and includes \(B/L\). Run bounded isometry trials on the integral overlattices and repeat complete passes until an integral unimodular basis change gives exact Gram equality. This gives zero-error expected quantum time of the same order in \(N\) on the promised inputs. Rank \(4^j\) needs only the Gram. Rank \(2\cdot4^j\) also requires the transported standard complex structure and verification that the isometry preserves it \cite[Theorem~31.7(c) and Remark~41.7]{galactic}.
+
+The supplied \href{https://arxiv.org/abs/1805.01196}{Hu--Nebe models} also give the complete first shell, even at large index. In either sandwich \(2B^\#\subseteq\Gamma\subseteq B\) or \(B\subseteq\Lambda\subseteq B^\#\), 2-modularity makes the inner minimum twice the outer minimum. List the outer lattice through this closed endpoint and filter. For the worst all-center list size \(L_s(C)\) at squared radius \(CD\), orient the closer half first. Its normalized cost \(a\le C\) and the partner's coset cost \(b\) satisfy \(a/2+b\le C\). Splitting at \(a=2C/3\) gives \(L_s(C)\le4L_{s-1}(C)L_{s-1}(2C/3)\). Two iterations in the radius argument take \(2\) to \(8/9\), where the list is polynomial. The recurrence and the output-sensitive decoder give \(2^{O(\log^3(2N))}\operatorname{poly}(S)\) classical time. See also the \href{https://arxiv.org/abs/2001.05907}{two-thirds split of Corlay--Boutros--Ciblat--Brunel}.
+
+There is a separate polynomial bound for sections of unbounded index. In a supplied standard Barnes--Wall frame, suppose the rational section is the direct sum of local spaces of rank at most \(u\) on parallel blocks (cosets of a binary subspace). A shortest word exists on at most three blocks. Indeed, four occupied block labels can be sent bijectively to \(\mathbb F_2^2\) by an affine map: prescribe it on an affine basis of the four points, respecting the parallelogram relation if there is one. Each cell indicator is quadratic on the binary coordinates, so its sign change preserves the Barnes--Wall lattice. Subtracting the sign-changed word puts twice its projection in the original section. If all four cells are occupied these four nonzero words have total squared norm four times the shortest grade, hence all four are shortest. Each has fewer occupied blocks. Enumerating triples of blocks and solving exact SVP on their saturated sections therefore finds one shortest word in \(2^{O(u)}\operatorname{poly}(S)\) time. This applies to the displayed parallel partition and includes the case of three occupied blocks.
+
+% Begin collected edition supplement
+From an ordinary rational Gram alone, a designated standard integral
+Barnes--Wall tensor factor of rank \(4^j\ge4\) can also be recovered in
+zero-error expected quantum time \(2^{O(\log^2(2N))}\operatorname{poly}(S)\), for
+arbitrary cofactor rank and discriminant. The recovered chart is checked
+by a Gram identity and unimodularity. If every indecomposable component
+has residual rank at most \(b\) after removing such factors, the complete
+shortest shell costs \(2^{O(\log^2(2N)+b)}\operatorname{poly}(S)\). The argument uses
+purity of minima in these tensor products.
+\href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/research-audits/dyadic-single-row/HIDDEN_RATIONAL_TENSOR_FACTORS.md#a-barneswall-factor-from-the-ordinary-gram}{Factor recovery, cancellation and shell proof.}
+% End collected edition supplement
+
+\paragraph{A shortest generator on a supplied evaluation grid.}
+Let the \(i\)th coordinate range over \(n_i=2\) or \(3\) points, starting
+at zero, and let \(N=\prod_i n_i\). Use \(1,x\) on two points and
+\(1,x-1,\binom{x}{2}\) on three. Their products \(b_u\), indexed by
+\(0\le u_i<n_i\), form a unimodular integer basis of the evaluation
+vectors. Assign each product a positive integer scale \(s(u)\) from one
+divisibility chain. Assume successive ratios are odd whenever the grid
+has a three-point coordinate. For \(M=\sum_u\Z s(u)b_u\),
+\[
+      \mu(M)=\min_u s(u)^2\prod_i(n_i-u_i).
+\]
+Each displayed cost is attained since the nonzero entries of \(b_u\)
+are signed units. For the lower bound divide a nonzero word by the
+largest chain value \(s\) dividing all its coefficients in this basis.
+If \(s\) is the last value, integrality alone gives squared length
+at least \(s^2\), and the basis contains a single-site word of cost
+at most \(s^2\). Otherwise choose a prime in the next ratio at
+which the divided coefficients have insufficient common valuation.
+Remove that common prime power and reduce. This leaves a nonzero
+polynomial using only indices with \(s(u)\le s\). Successive univariate
+root bounds give at least \(\prod_i(n_i-u_i)\) occupied sites for its
+lexicographically leading index \(u\). Each occupied site cost at least
+\(s^2\) in the original word.
+
+Scanning the generators thus finds a shortest vector in classical
+polynomial time.
+
+% Begin collected edition supplement
+Enumerating all equality cases costs
+\(2^{O(\log^4(2N))}\operatorname{poly}(S)\). On a binary grid with
+power-of-two scales, a Barnes--Wall lattice containing \(M\) has the
+same minimum, so listing its first shell and filtering reduces this to
+\(2^{O(\log^2(2N))}\operatorname{poly}(S)\).
+\href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/research-audits/dyadic-single-row/HIDDEN_RATIONAL_TENSOR_FACTORS.md#signed-newton-grids-and-tensor-purity}{Equality cases, shell enumeration and tensor products.}
+% End collected edition supplement
 
 \section{Exact classical checks}
 For the two-input problem we tested a ternary code of length 16, dimension 6 and hull dimension 4. We independently changed the integer bases and gave the search only the two Gram matrices. At the original scale each input had exactly two compatible cubes. The first target cube failed a signed-permutation test. On one side a coordinate was absent from every word with exactly five or six nonzero coordinates. On the other every coordinate occurred in at least one such word. The second target cube gave an integral map \(U\) with \(\det U=-1\) and \(U^{\mathsf T}G_2U=G_1\) exactly. Thus comparing the first recovered cube on each side can miss a lattice isometry. Here exact length-one enumeration and exhaustive signed comparison stood in for the quantum subroutines and the graph test.
@@ -491,7 +558,8 @@ The second row covers \(\binom{1787}{763}^2>2^{3507}\) balanced masks with the g
 To reproduce the classical checks, run these commands from the repository root.
 \begin{verbatim}
 gp -q -f -s 256000000 code/experiments/hidden_hull_isometry.gp
-gp -q -f -s 256000000 code/working-papers/hidden-code-lattices/announcement-package/experiments/small_hull_cube.gp
+pkg=code/working-papers/hidden-code-lattices/announcement-package
+gp -q -f -s 256000000 "$pkg/experiments/small_hull_cube.gp"
 gp -q -f -s 256000000 code/experiments/reversible_hidden_chart.gp
 gp -q -f -s 256000000 code/experiments/reversible_guarded_shell.gp
 \end{verbatim}
