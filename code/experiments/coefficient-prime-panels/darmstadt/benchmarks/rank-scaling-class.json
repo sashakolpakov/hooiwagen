@@ -1,0 +1,18 @@
+[
+  {
+    "rank": 512,
+    "hnf_sha256": "3dc8cd4c6e4c68869c96ca8bb7b9e17f1088a70e979860abeae92b4facab12cf",
+    "degree16_class": 6,
+    "least_odd_prime_ideal_norm": 12289,
+    "squared_lower": 1087447,
+    "class_and_bound_wall_seconds": 14.686450041364878
+  },
+  {
+    "rank": 1024,
+    "hnf_sha256": "f9d90473ab874961eb5c6c9160c055373044f018f6365485892df66bca380440",
+    "degree16_class": 14,
+    "least_odd_prime_ideal_norm": 12289,
+    "squared_lower": 1067157,
+    "class_and_bound_wall_seconds": 25.93856008257717
+  }
+]

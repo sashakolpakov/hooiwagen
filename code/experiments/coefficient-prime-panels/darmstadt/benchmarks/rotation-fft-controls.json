@@ -1,0 +1,184 @@
+{
+  "replay": [
+    "python3 rotation_fft_control.py FORM KERNEL --synthetic 512",
+    "python3 rotation_fft_control.py FORM KERNEL --synthetic 1024",
+    "python3 rotation_fft_control.py FORM KERNEL --official-256 OFFICIAL_256_INPUT",
+    "python3 bounded_tree.py OFFICIAL_16_INPUT FORM KERNEL --cap 1711513 --seconds 45 --orbit-suffix --fourier-backend fft",
+    "python3 rotation_fft_control.py --visited-support OFFICIAL_1024_INPUT replay-1024/full-basis.fplll.gz rotation-large.json"
+  ],
+  "timing_scope": "One fresh process per control on the same shared host. Wall and CPU include Python startup, verification, and interval setup; exclude compilation and download. Rank 256 includes both mass implementations on the same descriptor. The synthetic timings include input construction, the analytic check for every reported frequency, and a cap-one kernel walk. The system CPU field is operating-system CPU time, separate from user CPU time. The 3-dimensional signed-unit-tail regression was added after the timed controls and was replayed separately.",
+  "host": "Apple M5",
+  "os": "macOS-26.4.1-arm64-arm-64bit-Mach-O",
+  "python": "3.14.6",
+  "python_flint": "0.9.0",
+  "flint": "3.6.0",
+  "compiler": "Apple clang version 21.0.0 (clang-2100.1.1.101)",
+  "compiler_flags": {
+    "form": "-O2 -std=c11",
+    "kernel": "-O3 -std=c++17 -fsanitize=undefined -fno-sanitize-recover=undefined"
+  },
+  "squared_cap_rank16": 1711513,
+  "rank16_control": {
+    "plain": {
+      "status": "complete",
+      "nodes": 491,
+      "leaves": 17,
+      "signed_count": 32,
+      "signed_set_sha256": "a56c81cccb78da7c111534937d8fecbe2e11a7d687a01b43ebf2010fa5c7f88a"
+    },
+    "grid": {
+      "status": "complete",
+      "nodes": 387,
+      "leaves": 14,
+      "signed_count": 32,
+      "signed_set_sha256": "a56c81cccb78da7c111534937d8fecbe2e11a7d687a01b43ebf2010fa5c7f88a",
+      "suffix_dimension": 11,
+      "mass_upper_numerator": 1010865598,
+      "suffix_squared_cap": 1611291
+    },
+    "fft": {
+      "status": "complete",
+      "nodes": 387,
+      "leaves": 14,
+      "signed_count": 32,
+      "signed_set_sha256": "a56c81cccb78da7c111534937d8fecbe2e11a7d687a01b43ebf2010fa5c7f88a",
+      "suffix_dimension": 11,
+      "mass_upper_numerator": 1010865596,
+      "suffix_squared_cap": 1611291
+    },
+    "weighted": {
+      "status": "complete",
+      "nodes": 21379,
+      "leaves": 2874,
+      "signed_count": 32,
+      "signed_set_sha256": "a56c81cccb78da7c111534937d8fecbe2e11a7d687a01b43ebf2010fa5c7f88a",
+      "maximum_weighted_mass_numerator": 549755819008
+    }
+  },
+  "rank16_weighted_numerators": "All 512, scale 1024. This exercises the signed weighted path.",
+  "trials": [
+    {
+      "rank": 256,
+      "input_sha256": "c33b9817dc9763cab77f6bd3f778c2558da25ea335d428f44eb6766363814f71",
+      "basis_sha256": "b8275be7fff34a23a1e50f74314e938a8ab54c5a4ef275b28b310d9cea91d612",
+      "tested_masses": 32768,
+      "suffix_dimension": 148,
+      "squared_cap": 31360003,
+      "modes": {
+        "grid": {
+          "suffix_mass_upper_numerator": 693499563,
+          "suffix_squared_cap": 20254542,
+          "maximum_weighted_mass_numerator": 1099028528525,
+          "mass_seconds": 0.5634611248970032
+        },
+        "fft": {
+          "suffix_mass_upper_numerator": 693499556,
+          "suffix_squared_cap": 20254542,
+          "maximum_weighted_mass_numerator": 1099028521380,
+          "mass_seconds": 1.7911400413140655
+        }
+      },
+      "cold_process_wall_seconds": 11.81,
+      "cold_user_seconds": 1.74,
+      "max_rss_bytes": 53526528,
+      "cold_system_seconds": 0.09
+    },
+    {
+      "rank": 512,
+      "input": "synthetic orthogonal pairs",
+      "gram_diagonal": 2417851639229258349412352,
+      "checked_masses": 131072,
+      "squared_cap": 1,
+      "nodes": 513,
+      "leaves": 1,
+      "fft_seconds": 4.692095292266458,
+      "cold_process_wall_seconds": 11.3,
+      "cold_user_seconds": 1.72,
+      "max_rss_bytes": 65617920,
+      "cold_system_seconds": 0.16
+    },
+    {
+      "rank": 1024,
+      "input": "synthetic orthogonal pairs",
+      "gram_diagonal": 2417851639229258349412352,
+      "checked_masses": 524288,
+      "squared_cap": 1,
+      "nodes": 1025,
+      "leaves": 1,
+      "fft_seconds": 21.033669666852802,
+      "cold_process_wall_seconds": 57.38,
+      "cold_user_seconds": 8.2,
+      "max_rss_bytes": 254263296,
+      "cold_system_seconds": 0.43
+    }
+  ],
+  "source_sha256": {
+    "bounded_tree.cpp": "2bb12793f3893f09b9cb8eb55ba17536c52bb52152cdc869dc0e873708633a60",
+    "bounded_form.c": "a5c874ccfee71e60ccd866e3f732202b995077a43716dde54e0e143af41f279b",
+    "bounded_tree.py": "22f8bf9588070408532d9a6c61740ae1b6c9e0c24790cb3f6415b47d75320921",
+    "rotation_suffix.py": "fa6f4b352489ebb9dd1b5b46b73553d6a74d457247a7110d936818b87def61aa",
+    "rotation_fft_control.py": "fbf7970154c492add12bfde072d803e61339a60d28c46bece63059eb30a8eaef"
+  },
+  "kernel_regression": "Fresh builds of the previous and current integer kernel and form produced identical descriptors and all non-timing fields on the ordinary and fixed-grid orbit control. Both signed 32-word sets also match the archived rank-16 enumeration.",
+  "triangular_suffix_control": {
+    "rank": 4,
+    "verified_trailing_unit_triangular_dimension": 2,
+    "literal_singleton_dimension": 1,
+    "squared_cap": 16,
+    "physical_coordinate_bound": 2,
+    "signed_pairs_including_zero": 13,
+    "physical_suffix_matrix": [
+      [
+        -1,
+        0
+      ],
+      [
+        5,
+        1
+      ]
+    ],
+    "complete_absolute_determinant": 6,
+    "complementary_absolute_determinant": 6
+  },
+  "signed_unit_tail_control": {
+    "rank": 3,
+    "physical_rows": [
+      [
+        2,
+        2,
+        0
+      ],
+      [
+        2,
+        -2,
+        0
+      ],
+      [
+        7,
+        5,
+        -1
+      ]
+    ],
+    "projected_gram_schmidt_squared_length": 1,
+    "descriptor_diagonal_and_scaled_shifts": [
+      [
+        7,
+        0,
+        98304
+      ],
+      [
+        7,
+        16384
+      ],
+      [
+        1
+      ]
+    ],
+    "normalized_last_row_times_2pow46": [
+      0,
+      0,
+      -70368744177664
+    ],
+    "outcome": "Exact signed coordinate pivot recovered and checked. The generic Arb enclosure crossed the integer endpoint in FLINT 3.6.0."
+  }
+}

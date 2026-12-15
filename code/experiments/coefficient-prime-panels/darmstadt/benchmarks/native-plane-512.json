@@ -1,0 +1,35 @@
+{
+  "rank": 512,
+  "input_sha256": "3dc8cd4c6e4c68869c96ca8bb7b9e17f1088a70e979860abeae92b4facab12cf",
+  "coefficient_packet_degree": 128,
+  "source_grade": 52272422012241706,
+  "approx_squared_cap": 274772303847,
+  "content_norm_upper": 1,
+  "line_grade_lower": 39069299505311179,
+  "cases": [
+    {
+      "head": 0,
+      "transverse_grade_lower": 412014915463068843757714,
+      "plane_grade_lower": 39069299505311179,
+      "through_board_excluded": true
+    },
+    {
+      "head": 1,
+      "transverse_grade_lower": 918372808031542249894448,
+      "plane_grade_lower": 39069299505311179,
+      "through_board_excluded": true
+    },
+    {
+      "head": 2,
+      "transverse_grade_lower": 1207060165994353249685861,
+      "plane_grade_lower": 39069299505311179,
+      "through_board_excluded": true
+    },
+    {
+      "head": 3,
+      "transverse_grade_lower": 926738220259156231243596,
+      "plane_grade_lower": 39069299505311179,
+      "through_board_excluded": true
+    }
+  ]
+}

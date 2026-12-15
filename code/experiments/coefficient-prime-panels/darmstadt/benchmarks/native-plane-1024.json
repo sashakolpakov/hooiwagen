@@ -1,0 +1,59 @@
+{
+  "rank": 1024,
+  "input_sha256": "f9d90473ab874961eb5c6c9160c055373044f018f6365485892df66bca380440",
+  "coefficient_packet_degree": 128,
+  "source_grade": 3278799947792976718842232859661816012,
+  "approx_squared_cap": 1098602858018,
+  "content_norm_upper": 1,
+  "line_grade_lower": 2033060044842564527663159527360744393,
+  "cases": [
+    {
+      "head": 0,
+      "transverse_grade_lower": 1428256733102,
+      "plane_grade_lower": 1428256733102,
+      "through_board_excluded": true
+    },
+    {
+      "head": 1,
+      "transverse_grade_lower": 1451865848923033699828544934101109365077145921436,
+      "plane_grade_lower": 2033060044842564527663159527360744393,
+      "through_board_excluded": true
+    },
+    {
+      "head": 2,
+      "transverse_grade_lower": 1265322357139403219116070245063729744320092304548,
+      "plane_grade_lower": 2033060044842564527663159527360744393,
+      "through_board_excluded": true
+    },
+    {
+      "head": 3,
+      "transverse_grade_lower": 1265322357139403219116070245063729744320092304548,
+      "plane_grade_lower": 2033060044842564527663159527360744393,
+      "through_board_excluded": true
+    },
+    {
+      "head": 4,
+      "transverse_grade_lower": 1451865848923033699828544934101109365077145921436,
+      "plane_grade_lower": 2033060044842564527663159527360744393,
+      "through_board_excluded": true
+    },
+    {
+      "head": 5,
+      "transverse_grade_lower": 1451865848923033699828544934101109365077145921436,
+      "plane_grade_lower": 2033060044842564527663159527360744393,
+      "through_board_excluded": true
+    },
+    {
+      "head": 6,
+      "transverse_grade_lower": 1451865848923033699828544934101109365077145921436,
+      "plane_grade_lower": 2033060044842564527663159527360744393,
+      "through_board_excluded": true
+    },
+    {
+      "head": 7,
+      "transverse_grade_lower": 1451865848923033699828544934101109365077145921436,
+      "plane_grade_lower": 2033060044842564527663159527360744393,
+      "through_board_excluded": true
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "arithmetic": [
+    "ORDER 21121 5406977 3871224",
+    "ACTION 16884",
+    "TARGET 512 8046",
+    "TARGET 1024 20020",
+    "LABEL 12289 1286",
+    "LABEL 13313 2977",
+    "LABEL 15361 16180",
+    "LABEL 18433 13538",
+    "LABEL 19457 6913",
+    "LABEL 25601 3014",
+    "LABEL 37889 15539",
+    "LABEL 39937 18311",
+    "LABEL 40961 20392",
+    "LABEL 50177 17611",
+    "LABEL 58369 9354",
+    "LABEL 59393 2555",
+    "LABEL 61441 19181",
+    "LABEL 64513 419",
+    "LABEL 65537 15099",
+    "LABEL 70657 15420",
+    "LABEL 76801 6486",
+    "LABEL 79873 5342",
+    "LABEL 80897 2600",
+    "LABEL 83969 1418",
+    "LABEL 86017 2534",
+    "LABEL 87041 21118",
+    "LABEL 95233 2887",
+    "LABEL 101377 6241",
+    "LABEL 114689 3968",
+    "LABEL 119809 455",
+    "LABEL 120833 3657",
+    "LABEL 133121 18731",
+    "LABEL 136193 14307",
+    "LABEL 138241 15951",
+    "LABEL 147457 4997",
+    "LABEL 151553 10063",
+    "LABEL 163841 15161",
+    "LABEL 176129 17716",
+    "LABEL 184321 206",
+    "LABEL 187393 8201",
+    "LABEL 188417 851",
+    "DONE"
+  ],
+  "results": [
+    {
+      "rank": 512,
+      "hnf_sha256": "3dc8cd4c6e4c68869c96ca8bb7b9e17f1088a70e979860abeae92b4facab12cf",
+      "excluded_norms": 37,
+      "lower_squared": 1099361
+    },
+    {
+      "rank": 1024,
+      "hnf_sha256": "f9d90473ab874961eb5c6c9160c055373044f018f6365485892df66bca380440",
+      "excluded_norms": 18,
+      "lower_squared": 1072987
+    }
+  ],
+  "original_GP_wall_seconds": 97.80339316604659
+}

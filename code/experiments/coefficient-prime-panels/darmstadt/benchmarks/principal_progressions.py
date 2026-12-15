@@ -1,0 +1,184 @@
+"""Certify entire arithmetic progressions of scalar cosets outside the official squared cap."""
+import argparse
+import json
+import math
+from fractions import Fraction
+from pathlib import Path
+
+from flint import fmpz_mat
+
+from compare_external import input_basis
+
+HERE = Path(__file__).resolve().parent
+CAP = 31_360_003
+
+
+def denominator_vector(matrix):
+    denominator = math.lcm(*(int(c.denominator) for c in matrix))
+    return denominator, [int(c*denominator) for c in matrix]
+
+
+def centered(value, modulus):
+    return (value + modulus//2) % modulus - modulus//2
+
+
+def check_progression(rows, target, ambient_order, cap, certificate):
+    """Each coset is k*target + Z^n*rows; row length is measured in original coordinates."""
+    matrix = fmpz_mat(rows)
+    n = len(rows)
+    rhs = fmpz_mat([target]).transpose()
+    order, readings = denominator_vector(matrix.transpose().solve(rhs))
+    assert fmpz_mat([readings])*matrix == order*rhs.transpose()
+    assert math.gcd(order, *readings) == 1 and ambient_order % order == 0
+
+    indices = certificate["coordinates"]
+    assert 1 <= len(indices) <= n and sorted(set(indices)) == indices
+    assert all(0 <= i < n for i in indices)
+    select = fmpz_mat([[int(i == j) for j in indices] for i in range(n)])
+    solved = matrix.solve(select)
+    scale = math.lcm(*(int(c.denominator) for c in solved))
+    dual = fmpz_mat(n, len(indices), [int(c*scale) for c in solved])
+    assert matrix*dual == scale*select
+    # For a word v of squared norm <=cap, these dual readings have squared
+    # length <= cap * lambda_max(dual^T dual)/scale^2. Positive definiteness
+    # of the exact rational difference certifies the advertised upper bound.
+    gram = (dual.transpose()*dual).tolist()
+    tn, td = certificate["theta_numerator"], certificate["theta_denominator"]
+    assert tn > 0 and td > 0
+    diff = [[tn*scale**2*int(i == j) - cap*td*int(g) for j,g in enumerate(row)]
+            for i,row in enumerate(gram)]
+    assert all(fmpz_mat([row[:s] for row in diff[:s]]).det() > 0
+               for s in range(1, len(indices)+1))
+
+    k0, h, radius = (certificate[k] for k in ("k0", "h", "T"))
+    assert h and radius >= 0
+    center = [abs(centered(k0*readings[i], order)) for i in indices]
+    step = [abs(centered(h*readings[i], order)) for i in indices]
+    # Distance to Z on the circle changes by at most distance(step,Z) per move.
+    lower = sum(max(0, a-radius*b)**2 for a,b in zip(center,step))
+    assert td*lower > tn*order**2
+    period = order // math.gcd(h, order)
+    count = min(2*radius+1, period)
+    return dict(family_order=order, subgroup_index=ambient_order//order, step_order=period,
+                distinct_labels=count, strict_power_bound=count.bit_length()-1)
+
+
+def farey_neighbor(value, limit, side):
+    """Adjacent fraction to value among reduced fractions of denominator <= limit."""
+    a, b = value.as_integer_ratio()
+    assert 0 <= a <= b <= limit and side in (-1, 1)
+    if b == 1:
+        return value + Fraction(side, limit)
+    # bc-ad = side, with d as large as permitted. Thus b+d>limit:
+    # a fraction strictly between them would need denominator at least b+d.
+    residue = (-side*pow(a, -1, b)) % b
+    d = limit - (limit-residue) % b
+    c, rem = divmod(a*d+side, b)
+    assert rem == 0 and d+b > limit
+    return Fraction(c, d)
+
+
+def exact_small_orders(order, k0, h, radius, threshold):
+    """Find every j in this interval with additive order < threshold."""
+    limit = threshold-1
+    r = (-k0*pow(h, -1, order)) % order
+    assert 0 < r-radius <= r+radius < order
+    lo, hi = Fraction(r-radius, order), Fraction(r+radius, order)
+    # The reduced denominator of (r-j)/order is the additive order of k0+j*h.
+    # Neighboring admissible fractions differ by >= 1/limit^2.
+    budget = 1+(2*radius*limit**2)//order
+    assert budget <= 100
+    value = lo.limit_denominator(limit)
+    if value < lo:
+        value = farey_neighbor(value, limit, 1)
+    assert farey_neighbor(value, limit, -1) < lo <= value
+    exceptions = []
+    examined = 0
+    while value <= hi:
+        examined += 1
+        assert examined <= budget
+        if order % value.denominator == 0:
+            j = r-int(value*order)
+            assert abs(j) <= radius and order//math.gcd(k0+j*h, order) == value.denominator
+            exceptions.append(j)
+        value = farey_neighbor(value, limit, 1)
+    return dict(radius=radius, labels=2*radius+1, fractions_examined=examined,
+                fraction_inventory_bound=budget, exceptional_j=sorted(exceptions))
+
+
+def compare_index_filter(modulus, ambient_order, scalar_order, dimension, cap, certificate):
+    """Certify which progression exclusions go beyond the ideal-index AM–GM cut."""
+    k0, h, radius = (certificate[k] for k in ("k0", "h", "T"))
+    assert math.gcd(h, scalar_order) == 1 and 2*radius+1 < scalar_order
+    # For a nonzero word z of grade <= cap, the submodule generated by
+    # its residue satisfies |R(z+J)| >= ceil([R:I] |I/J| / cap^(n/2)).
+    # Every residue of additive order >= that threshold already passes this test.
+    assert dimension%2 == 0
+    denominator = cap**(dimension//2)
+    threshold = (modulus*ambient_order+denominator-1)//denominator
+    assert threshold > 1
+    # A smaller order implies d=gcd(k0+j*h,scalar_order)>=ceil(M/(threshold-1)).
+    # The interval is shorter than d and h is invertible, so each divisor d
+    # accounts for at most one index j, including d with a nontrivial 2-part.
+    lowest_gcd = (scalar_order+threshold-2)//(threshold-1)
+    assert lowest_gcd > 2*radius
+    v2 = (scalar_order & -scalar_order).bit_length()-1
+    odd = scalar_order >> v2
+    assert all(odd%v for v in range(3, 2**16, 2))
+    # Odd prime factors exceed 2^16. Counting with multiplicity, Omega is
+    # at most floor(log2(odd)/16). For each prime power p^a, a+1 <= 2^a.
+    omega_bound = (odd.bit_length()-1)//16
+    divisor_bound = (v2+1)*2**omega_bound
+    # An exact Farey inventory is cheap across the entire y progression.
+    # For x perform it only in a shorter central interval of the same progression.
+    exact_radius = min(radius, 8*scalar_order//(threshold-1)**2) if ambient_order != scalar_order else radius
+    exact = exact_small_orders(scalar_order, k0, h, exact_radius, threshold)
+    exceptions = len(exact["exceptional_j"])
+    low_order_upper = exceptions if exact_radius == radius else divisor_bound
+    lower = 2*radius+1-low_order_upper
+    return dict(required_submodule_size=threshold, minimum_gcd_for_small_order=lowest_gcd,
+                scalar_order_two_adic_valuation=v2, odd_prime_multiplicity_upper=omega_bound,
+                all_divisor_count_upper=divisor_bound, smaller_order_count_upper=low_order_upper,
+                labels_passing_index_test_lower=lower, strict_power_bound=lower.bit_length()-1,
+                exact_smaller_order_check=exact)
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("instance", type=Path)
+    parser.add_argument("words", type=Path, help="directory of authenticated words saved by public_words.py")
+    args = parser.parse_args()
+    if not __debug__:
+        raise RuntimeError("Enable assertions")
+    # In Z²/(20 Z²), k(1,1) has minimum 2*dist(k,20 Z)^2.
+    small = dict(coordinates=[0,1], theta_numerator=1, theta_denominator=32, k0=10,h=1,T=6)
+    v = check_progression([[20,0],[0,20]], [1,1], 400, 8, small)
+    assert v["distinct_labels"] == 13 and all(2*centered(k,20)**2 > 8 for k in range(4,17))
+    # Check endpoints, powers of two, and recovered exceptions against direct enumeration.
+    for modulus in (35, 96):
+        for k0 in (modulus//2-1, modulus//2):
+            h, radius, threshold = 1, 4, 8
+            exact = exact_small_orders(modulus, k0, h, radius, threshold)
+            assert exact["exceptional_j"] == [j for j in range(-radius,radius+1)
+                    if modulus//math.gcd(k0+j*h,modulus) < threshold]
+    report = json.loads((HERE / "principal-progressions.json").read_text())
+    assert report["squared_cap"] == CAP
+    models = {q:input_basis(args.instance, args.words/f"word-{q}.json") for q in (601161490,655135883)}
+    for cert in report["progressions"]:
+        q = cert["base_squared_norm"]
+        t = cert["other_squared_norm"]
+        assert {q,t} == set(models)
+        rows, modulus, _, _, _, ambient_order = models[q]
+        target = models[t][0][0]
+        result = check_progression(rows, target, ambient_order, CAP, cert)
+        overlap = compare_index_filter(modulus, ambient_order, result["family_order"], len(rows), CAP, cert)
+        assert cert["ideal_index_comparison"] == overlap
+        assert overlap["labels_passing_index_test_lower"] > 2**overlap["strict_power_bound"]
+        assert all(cert[k] == value for k,value in result.items())
+        assert result["distinct_labels"] > 2**result["strict_power_bound"]
+        print(f"Generator of squared norm {q:,}: over 2^{result['strict_power_bound']} distinct "
+              f"scalar cosets excluded; scalar subgroup index {result['subgroup_index']}. Over 2^{overlap['strict_power_bound']} of them pass the ideal-index size test.")
+
+
+if __name__ == "__main__":
+    main()

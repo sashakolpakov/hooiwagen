@@ -1,0 +1,152 @@
+{
+  "official_sha256": "c33b9817dc9763cab77f6bd3f778c2558da25ea335d428f44eb6766363814f71",
+  "section_index": "60668306602755227376250906808021632214137097437314984340558475861963302149978260840429530603317276169124288829098328058202212309642861208188416649446493191424889920406316209384913049104512291159384691558072001017314086161776207583875605666512995152573382865593042282855382999728088966652551546914865300559",
+  "declared_count": 164608,
+  "label_counts": [
+    {
+      "tested": 9562,
+      "nonzero_distinct": 9562,
+      "overlap_with_negatives": 0,
+      "including_negatives": 19124
+    },
+    {
+      "tested": 164608,
+      "nonzero_distinct": 164608,
+      "overlap_with_negatives": 0,
+      "including_negatives": 329216
+    }
+  ],
+  "descriptor_sha256": "fc2e7b2c9433c0b7c05bb826ded62c2f7e3b84c1a5202e25c446bcbc7d559f9d",
+  "depth": 48,
+  "occupancy_at_31360003": {
+    "gs_squared_sum_upper": 4206689574,
+    "bins_per_coordinate": 12,
+    "minimum_distinct_projected_classes": "9599797291952024313646133838651428442303583954667305995707591783621043226542023522555533373688297370563797355282885108249124506304987687750965878661808528592455971427552537937790161613186916739069590832840884037814342989460837912420278310984591159325336"
+  },
+  "exact_cyclic_quotient": {
+    "individual_generators_among_first_128_unused": 122,
+    "individual_generators_among_second_128_unused": 119,
+    "additional_row_generating_full_ideal": "both first unused rotations, separately"
+  },
+  "earlier_cap": {
+    "cap": 33499932,
+    "original_256_dimensional_run": {
+      "case": "hard",
+      "target_count": 164608,
+      "status": "timeout",
+      "complete_coset_searches": 9562,
+      "partial_searches": 1,
+      "unstarted": 155045,
+      "certified_distinct_lower_in_completed": 9562,
+      "zero_tag_in_bank": null,
+      "completed_empty": 9562,
+      "accepted": {},
+      "raw_leaf_count": 0,
+      "nodes": 18505728,
+      "kernel_seconds": 900.008,
+      "solver_wall": 913.9283,
+      "verified_driver_wall": 919.7113,
+      "independent_control_verified": false
+    },
+    "original_seconds_at_8193_complete": 773.925,
+    "original_completed_target_nodes": 18504221,
+    "partial_next_target_nodes": 1507,
+    "first_projected_kernel_seconds": 78.5772,
+    "public_projected_replay": {
+      "status": "complete",
+      "depth": 48,
+      "cap": 33499932,
+      "checked": 9562,
+      "excluded": 9562,
+      "unresolved_projected_candidates": [],
+      "untested": 0,
+      "excluded_including_negatives": 19124,
+      "section_index": "60668306602755227376250906808021632214137097437314984340558475861963302149978260840429530603317276169124288829098328058202212309642861208188416649446493191424889920406316209384913049104512291159384691558072001017314086161776207583875605666512995152573382865593042282855382999728088966652551546914865300559",
+      "last_48_sum_gs_upper": 4206689574,
+      "last_48_projected_coset_lower_at_packing_cap": "9599797291952024313646133838651428442303583954667305995707591783621043226542023522555533373688297370563797355282885108249124506304987687750965878661808528592455971427552537937790161613186916739069590832840884037814342989460837912420278310984591159325336",
+      "nodes": 18504221,
+      "kernel_wall_seconds": 71.8753,
+      "setup_wall_seconds": 48.67549887532368,
+      "total_wall_seconds": 130.64705500006676,
+      "descriptor_sha256": "fc2e7b2c9433c0b7c05bb826ded62c2f7e3b84c1a5202e25c446bcbc7d559f9d"
+    },
+    "matched_full_depth_same_public_kernel": {
+      "depth": 256,
+      "cap": 33499932,
+      "targets": 9562,
+      "excluded": 9562,
+      "nodes": 18504221,
+      "kernel_wall_seconds": 414.404,
+      "process_wall_seconds": 424.04,
+      "process_user_seconds": 12.35,
+      "process_system_seconds": 0.39
+    }
+  },
+  "smaller_cap": {
+    "cap": 31360003,
+    "excluded": 164608,
+    "including_negative_cosets": 329216,
+    "survivors": 0,
+    "visited_nodes": 245682729,
+    "kernel_wall_seconds": 941.401,
+    "process_wall_seconds": 953.6,
+    "process_user_seconds": 33.96,
+    "process_system_seconds": 1.07,
+    "source_sha256": "ce29740b70747721092532901fe3cad2a239ba6929c38e9caa4e09c44ea93a96",
+    "process_includes_projection_preparation": false,
+    "public_replay": {
+      "status": "complete",
+      "depth": 48,
+      "cap": 31360003,
+      "checked": 164608,
+      "excluded": 164608,
+      "unresolved_projected_candidates": [],
+      "untested": 0,
+      "excluded_including_negatives": 329216,
+      "section_index": "60668306602755227376250906808021632214137097437314984340558475861963302149978260840429530603317276169124288829098328058202212309642861208188416649446493191424889920406316209384913049104512291159384691558072001017314086161776207583875605666512995152573382865593042282855382999728088966652551546914865300559",
+      "last_48_sum_gs_upper": 4206689574,
+      "last_48_projected_coset_lower_at_packing_cap": "9599797291952024313646133838651428442303583954667305995707591783621043226542023522555533373688297370563797355282885108249124506304987687750965878661808528592455971427552537937790161613186916739069590832840884037814342989460837912420278310984591159325336",
+      "nodes": 245682729,
+      "kernel_wall_seconds": 935.126,
+      "setup_wall_seconds": 51.168777875136584,
+      "total_wall_seconds": 996.652390290983,
+      "descriptor_sha256": "fc2e7b2c9433c0b7c05bb826ded62c2f7e3b84c1a5202e25c446bcbc7d559f9d"
+    }
+  },
+  "two_dimensional_control": {
+    "rows": [
+      [
+        2,
+        0
+      ],
+      [
+        0,
+        2
+      ]
+    ],
+    "targets": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        -1,
+        -1
+      ]
+    ],
+    "cap": 1,
+    "passing_indices": [
+      0,
+      1
+    ],
+    "nodes": 12
+  }
+}

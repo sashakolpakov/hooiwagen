@@ -1,0 +1,44 @@
+[
+  {
+    "rank": 256,
+    "official_sha256": "c33b9817dc9763cab77f6bd3f778c2558da25ea335d428f44eb6766363814f71",
+    "cases": [
+      {
+        "squared_cap": 62720006,
+        "nonzero_orbits_at_least_power_of_two": 53
+      },
+      {
+        "squared_cap": 68689108089,
+        "nonzero_orbits_at_least_power_of_two": 1345
+      }
+    ]
+  },
+  {
+    "rank": 512,
+    "official_sha256": "3dc8cd4c6e4c68869c96ca8bb7b9e17f1088a70e979860abeae92b4facab12cf",
+    "cases": [
+      {
+        "squared_cap": 119387312,
+        "nonzero_orbits_at_least_power_of_two": 104
+      },
+      {
+        "squared_cap": 274772303847,
+        "nonzero_orbits_at_least_power_of_two": 2963
+      }
+    ]
+  },
+  {
+    "rank": 1024,
+    "official_sha256": "f9d90473ab874961eb5c6c9160c055373044f018f6365485892df66bca380440",
+    "cases": [
+      {
+        "squared_cap": 231258750,
+        "nonzero_orbits_at_least_power_of_two": 202
+      },
+      {
+        "squared_cap": 1098602858018,
+        "nonzero_orbits_at_least_power_of_two": 6456
+      }
+    ]
+  }
+]

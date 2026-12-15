@@ -1,0 +1,115 @@
+{
+  "scope": "Official seed-zero ideals. Setup starts with two supplied original words. The reducer gets that entire basis with a 600 s wall limit on a shared host. Signed-word recovery is timed independently and includes recomputing its quotient data.",
+  "runs": [
+    {
+      "setup": {
+        "rank": 512,
+        "input_sha256": "3dc8cd4c6e4c68869c96ca8bb7b9e17f1088a70e979860abeae92b4facab12cf",
+        "grades": [
+          73707275040473891,
+          76220927355913631
+        ],
+        "cofactor_gcd": 1,
+        "quotient_order_bits": 9033,
+        "scalar_generators": 1,
+        "pivot": 0,
+        "omitted_rotation_replacement_grade": 2881809653519726941,
+        "full_basis_max_grade": 2881809653519726941,
+        "squared_decoding_radius": 4636336100499626,
+        "approx_squared_cap": 274772303847,
+        "basis_sha256": "89c5c05d2855d7303fda3000eaf28db77bd38b0ad9842fdda16f71d2e5d7d7b5",
+        "wall_seconds": 14.394731957931072
+      },
+      "flatter": {
+        "status": "timeout",
+        "returncode": -9,
+        "wall_seconds": 600.0146153341047,
+        "cpu_seconds": 66.39845799999999,
+        "peak_rss_bytes": 188071936,
+        "stdout_bytes": 0,
+        "stderr_tail": "",
+        "rank": 512,
+        "input_sha256": "3dc8cd4c6e4c68869c96ca8bb7b9e17f1088a70e979860abeae92b4facab12cf",
+        "basis_sha256": "89c5c05d2855d7303fda3000eaf28db77bd38b0ad9842fdda16f71d2e5d7d7b5",
+        "limit_seconds": 600,
+        "reducer_sha256": "82a14df11817f18c00d1b6fdb4b9e5f1db6cd615327209a666547e90a07fa515"
+      },
+      "signed_word_replay": {
+        "rank": 512,
+        "input_sha256": "3dc8cd4c6e4c68869c96ca8bb7b9e17f1088a70e979860abeae92b4facab12cf",
+        "grades": [
+          73707275040473891,
+          76220927355913631
+        ],
+        "cofactor_gcd": 1,
+        "quotient_order_bits": 9033,
+        "scalar_generators": 1,
+        "pivot": 0,
+        "omitted_rotation_replacement_grade": 2881809653519726941,
+        "full_basis_max_grade": 2881809653519726941,
+        "squared_decoding_radius": 4636336100499626,
+        "approx_squared_cap": 274772303847,
+        "source_grade": 52272422012241706,
+        "address_bits": 9030,
+        "representative_grade": 52272422012241706,
+        "recovers_input": true,
+        "wall_seconds": 15.267648083157837
+      }
+    },
+    {
+      "setup": {
+        "rank": 1024,
+        "input_sha256": "f9d90473ab874961eb5c6c9160c055373044f018f6365485892df66bca380440",
+        "grades": [
+          179048010972684995162270685711296852723182355914,
+          186953794223456162931425416504235413870134988425
+        ],
+        "cofactor_gcd": 1,
+        "quotient_order_bits": 69656,
+        "scalar_generators": 1,
+        "pivot": 0,
+        "omitted_rotation_replacement_grade": 16282821372547294286939454789520088336750204004447,
+        "full_basis_max_grade": 16282821372547294286939454789520088336750204004447,
+        "squared_decoding_radius": 162235435123047791802533177323847572948912927,
+        "approx_squared_cap": 1098602858018,
+        "basis_sha256": "eff754298734667e92381c2901a164da72a71a14750d09bf71804a41919729b6",
+        "wall_seconds": 374.57818991690874
+      },
+      "flatter": {
+        "status": "timeout",
+        "returncode": -9,
+        "wall_seconds": 600.0747686247341,
+        "cpu_seconds": 78.638493,
+        "peak_rss_bytes": 462372864,
+        "stdout_bytes": 0,
+        "stderr_tail": "",
+        "rank": 1024,
+        "input_sha256": "f9d90473ab874961eb5c6c9160c055373044f018f6365485892df66bca380440",
+        "basis_sha256": "eff754298734667e92381c2901a164da72a71a14750d09bf71804a41919729b6",
+        "limit_seconds": 600,
+        "reducer_sha256": "82a14df11817f18c00d1b6fdb4b9e5f1db6cd615327209a666547e90a07fa515"
+      },
+      "signed_word_replay": {
+        "rank": 1024,
+        "input_sha256": "f9d90473ab874961eb5c6c9160c055373044f018f6365485892df66bca380440",
+        "grades": [
+          179048010972684995162270685711296852723182355914,
+          186953794223456162931425416504235413870134988425
+        ],
+        "cofactor_gcd": 1,
+        "quotient_order_bits": 69656,
+        "scalar_generators": 1,
+        "pivot": 0,
+        "omitted_rotation_replacement_grade": 16282821372547294286939454789520088336750204004447,
+        "full_basis_max_grade": 16282821372547294286939454789520088336750204004447,
+        "squared_decoding_radius": 162235435123047791802533177323847572948912927,
+        "approx_squared_cap": 1098602858018,
+        "source_grade": 3278799947792976718842232859661816012,
+        "address_bits": 69655,
+        "representative_grade": 3278799947792976718842232859661816012,
+        "recovers_input": true,
+        "wall_seconds": 526.8640542081557
+      }
+    }
+  ]
+}

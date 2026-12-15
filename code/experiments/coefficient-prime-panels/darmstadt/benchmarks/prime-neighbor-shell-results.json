@@ -1,0 +1,45 @@
+{
+  "instance_sha256": "c33b9817dc9763cab77f6bd3f778c2558da25ea335d428f44eb6766363814f71",
+  "base_squared_norm": 601161490,
+  "second_generator_squared_norm": 655135883,
+  "prime_index": 23525401537537,
+  "width": 64,
+  "cap": 601161490,
+  "wall_limit": 1200,
+  "measured_run": {
+    "p": 23525401537537,
+    "subset": 64,
+    "cap": 601161490,
+    "limit": 1200,
+    "setup_wall": 5.214764041360468,
+    "status": "timeout",
+    "nodes": 1973149696,
+    "leaves": 222,
+    "kernel_seconds": 1200.0,
+    "total_wall": 1287.894008083269,
+    "cpu_search_seconds": 178.795164,
+    "nonzero_signed": 442,
+    "word_grades": [
+      601161490
+    ],
+    "descriptor_hash": "fc2f1d965d3ded07410a1b372cb3746c0c886ca35d2b60841473234e2e02dab0"
+  },
+  "measurement_sha256": "3a01ba6fc87eb714a5b1f2865d33b89f5eb1629efd9dfaa21ae957749087548c",
+  "descriptor_verification": "The public replay recreated the complete measured tree input before running any tree. A new timed traversal can finish at a different node count, depending on available CPU.",
+  "public_descriptor_only_replay": {
+    "descriptor_sha256": "fc2f1d965d3ded07410a1b372cb3746c0c886ca35d2b60841473234e2e02dab0",
+    "width": 64,
+    "cap": 601161490,
+    "limit": 1200,
+    "input_sha256": "c33b9817dc9763cab77f6bd3f778c2558da25ea335d428f44eb6766363814f71",
+    "prime_index": 23525401537537
+  },
+  "source_sha256": {
+    "bounded_form.c": "be3abed9a5b30cd2d04aa3a1bf670fb8ebddb92dd9cc7bbfdc3f3290d4b2ce63",
+    "bounded_tree.cpp": "2bb12793f3893f09b9cb8eb55ba17536c52bb52152cdc869dc0e873708633a60",
+    "prime_neighbor.py": "e23fed1188a310cb513221071c5bfeb02292d6b3682199bb3d8c95ce4cbd65ac"
+  },
+  "measurement_driver_sha256": "ed25329603223151331076b8bf2487daeebe7ea5a2fc6e7b935c22c0a0b4a189",
+  "timing_scope": "Shared host. Setup and total wall cover basis construction, determinant and congruence checks, interval form, search, and original-coordinate verification as applicable. CPU is for the tree subprocess.",
+  "verified_word_scope": "Each saved count is after reconstructing original words, verifying congruences, repricing, identifying duplicates, and including both signs. Only a complete traversal determines the entire closed ball."
+}

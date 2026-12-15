@@ -1,0 +1,36 @@
+[
+  {
+    "rank": 512,
+    "official_sha256": "3dc8cd4c6e4c68869c96ca8bb7b9e17f1088a70e979860abeae92b4facab12cf",
+    "prime_ideal_norms": 2164,
+    "first_survivors": [
+      4816897,
+      7745537
+    ],
+    "joint_checks": [
+      {
+        "prime": 4816897,
+        "matches32": 16,
+        "matches16": 0,
+        "joint": 0
+      },
+      {
+        "prime": 7745537,
+        "matches32": 16,
+        "matches16": 32,
+        "joint": 0
+      }
+    ],
+    "cofactor_lower": 17049090,
+    "squared_norm_lower": 1118619
+  },
+  {
+    "rank": 1024,
+    "official_sha256": "f9d90473ab874961eb5c6c9160c055373044f018f6365485892df66bca380440",
+    "prime_ideal_norms": 1061,
+    "first_survivors": [],
+    "joint_checks": [],
+    "cofactor_lower": 17049090,
+    "squared_norm_lower": 1082344
+  }
+]

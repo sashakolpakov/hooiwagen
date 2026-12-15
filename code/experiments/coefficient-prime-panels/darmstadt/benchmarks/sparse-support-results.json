@@ -1,0 +1,101 @@
+{
+  "classification": "Exclusion for sparse integer representations in the two submitted generators",
+  "instance": "Darmstadt 256 / 512 / 0",
+  "contributors": "Niharika Gauraha, both official submitted words",
+  "coefficient_order": "ascending powers, X^256=-1",
+  "word_files_compact_json_sha256": {
+    "601161490": "bc7a2961fb3cf5a6d227ded350616f27a03ce3087e3953d20d6c013f1feacdee",
+    "655135883": "bad50b8aaef8c5bc453ddfbb0a4d2e18610ead9885dc206584510d99061bfb60"
+  },
+  "official_hnf_sha256": "c33b9817dc9763cab77f6bd3f778c2558da25ea335d428f44eb6766363814f71",
+  "checker_sha256": "d2ea9bdfdd988dd445a6f9c032568336e642663ddb01e965d5a02a3f9c876088",
+  "improvement_threshold_inclusive_lower": 601161490,
+  "packing_threshold_inclusive_lower": 31360004,
+  "host": "Apple M5 arm64, shared load",
+  "compiler": "Apple clang 21.0.0",
+  "timing": "Kernel from Gram construction through subset certificate. Process wall and CPU include reading two previously authenticated word files; authentication and compilation precede the clocks.",
+  "final_optimized_text_and_initial_optimized_text_same_sha256": "e5f4a44f906dd8f06006d65327f7e684e8b50fe5fa887680be368243f01a84f5",
+  "text_hash_procedure": "otool -t executable | tail -n +2 | shasum -a 256. The final source added proof comments and explicit standard header includes after the first builds.",
+  "level_order": [
+    3,
+    4,
+    5
+  ],
+  "runs": [
+    {
+      "certified": true,
+      "improvement_support": 11,
+      "packing_support": 12,
+      "visited_then_expanded": [
+        [
+          650760,
+          590
+        ],
+        [
+          600620,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "wall_seconds": 17.3418,
+      "executable_sha256": "d02d3b273a9fda3df4bbf9fe0789f3b65d51fbde184eb3cd4751d6787739a751",
+      "compiler_flags": "-O3 -std=c++17",
+      "process_wall_seconds": 17.83,
+      "user_cpu_seconds": 1.98,
+      "system_cpu_seconds": 0.03
+    },
+    {
+      "certified": true,
+      "improvement_support": 11,
+      "packing_support": 12,
+      "visited_then_expanded": [
+        [
+          650760,
+          590
+        ],
+        [
+          600620,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "wall_seconds": 49.373,
+      "executable_sha256": "2686a5051991dc0b9e9480f204c6ab84cdfe9fcfd33111888c90b3326ed27dc6",
+      "compiler_flags": "-O3 -std=c++17 -fsanitize=undefined -fno-sanitize-recover=all",
+      "process_wall_seconds": 50.53,
+      "user_cpu_seconds": 4.67,
+      "system_cpu_seconds": 0.18
+    },
+    {
+      "certified": true,
+      "improvement_support": 12,
+      "packing_support": 13,
+      "visited_then_expanded": [
+        [
+          650760,
+          25046
+        ],
+        [
+          25496828,
+          87
+        ],
+        [
+          88392,
+          0
+        ]
+      ],
+      "wall_seconds": 379.982,
+      "executable_sha256": "79c5b86db75b7414fa5a04c87ec9bc1093ad745bb8ffc81d25b51a64285df550",
+      "compiler_flags": "-O3 -std=c++17",
+      "process_wall_seconds": 380.48,
+      "user_cpu_seconds": 42.28,
+      "system_cpu_seconds": 0.73
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "cases": {
+    "512": {
+      "certificate": {
+        "rank": 512,
+        "board_cap": 274772303847,
+        "source_hnf_sha256": "3dc8cd4c6e4c68869c96ca8bb7b9e17f1088a70e979860abeae92b4facab12cf",
+        "child_archive_sha256": "c55d0fdeebc1a07490f7a8a4e234cb527690ab26e80016352b1d3ea0c8a63fc8",
+        "child_matrix_sha256": "861de68b3da21d9a3e1eefe8facc642fc77b77037dc0610b8530b87cbf5d535a",
+        "dual_column_sha256": "62ff1b70e3940a635c7466bb9ca6e8a91080f650484fda04ca1ff7f0c388ef05",
+        "ordered_orbit_inventory_sha256": "9d951c1aa663d6a3f5348a671cedb9b0fbf51d2568878383f58312bf8629d0b6",
+        "raw_tail_sites": 384,
+        "raw_unordered_tail_pairs": 73536,
+        "single_orbits": 3,
+        "pair_orbits": 576,
+        "checked": 579,
+        "excluded": 579,
+        "complete": true,
+        "worst_ratio_millionths": 1001232,
+        "channels_used": {
+          "6": 475,
+          "8": 104
+        },
+        "exact_row_sha256": "26ae954e7305d6e98361b989e50828ec379b7533a45100e9ef8f1e5bb07fc60e"
+      },
+      "measured_wall_seconds": 7.879652957897633,
+      "measured_cpu_seconds": 0.9140659999999999,
+      "full_hnf_replay_wall_seconds": 15.482580457814038,
+      "full_hnf_replay_cpu_seconds": 1.8009650000000001
+    },
+    "1024": {
+      "certificate": {
+        "rank": 1024,
+        "board_cap": 1098602858018,
+        "source_hnf_sha256": "f9d90473ab874961eb5c6c9160c055373044f018f6365485892df66bca380440",
+        "child_archive_sha256": "1daafba8ab5d31eead85768842b4ce87fbd58579499c9abb9df2441eeb54ca00",
+        "child_matrix_sha256": "dbfc8795229c9ca4b776890c7f4a2bf7f63a779b7098b9ef7ac1fac5f803d792",
+        "dual_column_sha256": "0b4d440fdc1f1286678f415ab6ae5d478af7776a834f3783853f9b448f6e69b1",
+        "ordered_orbit_inventory_sha256": "2d027d0967adc0f27b9257b6535d6afbd8c5ce9dc274164b6473eec78e919b69",
+        "raw_tail_sites": 896,
+        "raw_unordered_tail_pairs": 400960,
+        "single_orbits": 7,
+        "pair_orbits": 3136,
+        "checked": 3143,
+        "excluded": 3143,
+        "complete": true,
+        "worst_ratio_millionths": 361573479645459242962426,
+        "channels_used": {
+          "6": 3143
+        },
+        "exact_row_sha256": "d71300b33909562233f0b104d913e71d53f94cbc4fd28f9548b46470d961ad93"
+      },
+      "measured_wall_seconds": 37.4373848750256,
+      "measured_cpu_seconds": 4.196231,
+      "full_hnf_replay_wall_seconds": 76.15973912505433,
+      "full_hnf_replay_cpu_seconds": 10.177881
+    }
+  }
+}

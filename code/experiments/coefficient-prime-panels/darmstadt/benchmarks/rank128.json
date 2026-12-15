@@ -1,0 +1,234 @@
+{
+  "instance": {
+    "rank": 128,
+    "conductor": 256,
+    "seed": 0,
+    "submitter": "Xixuan Deng",
+    "date": "2023-04-11",
+    "displayed_norm": 3782,
+    "squared_norm": 14303762,
+    "P_bits": 1280,
+    "official_archive": "https://www.latticechallenge.org/ideallattice-challenge/download/ideallatticedim128.zip",
+    "archive_sha256": "dc0791179a1addff9aa7a7f9db7f8618bfe8591b5a74b128882e12bdacb5f0b5",
+    "member": "ideallatticedim128index256seed0.txt",
+    "official_member_sha256": "3eb868c277a23481ab377022b66f3773ac9e61b143230db5eabeabc5e25e62ff",
+    "table_source": "https://www.latticechallenge.org/ideallattice-challenge/alphasvphalloffame.php",
+    "signed_word_json_sha256": "f5ef183cc39decad4bba0f2acb8c4eb728bccbaa6dc9b782592aabf2d957658c"
+  },
+  "squared_cap": 14303762,
+  "run_platform": "macOS arm64",
+  "index_factors": [
+    "2057190885373462273",
+    "433064673311017836565606624753859329"
+  ],
+  "signed_orbit_sha256": "f0696b1f50068d10c67650f625309931ea6144ebf290f27271163a35a4d45399",
+  "proper_sublattices": {
+    "principal": {
+      "residual_index": "3563586794850647922823683240506354975581802142122379268",
+      "signed_count": 256,
+      "signed_set_sha256": "f0696b1f50068d10c67650f625309931ea6144ebf290f27271163a35a4d45399",
+      "leaves_including_zero": 129,
+      "nodes": 595134,
+      "status": "complete",
+      "archive_timing": {
+        "wall_budget_seconds": 1200,
+        "setup_seconds": 2.2668,
+        "kernel_seconds": 1.56495,
+        "total_seconds": 4.677
+      },
+      "public_replay": {
+        "setup_seconds": 1.9058802081272006,
+        "kernel_seconds": 0.941551,
+        "process_seconds": 1.593005333095789,
+        "cpu_seconds": 0.11047600000000002,
+        "total_seconds": 3.5314899999648333,
+        "descriptor_sha256": "181fcf1c06d5bd338ea10b771e74bda162c293dd5a0c99897f528cf27e4773ce"
+      }
+    },
+    "dyadic": {
+      "residual_index": "890896698712661980705920810126588743895450535530594817",
+      "signed_count": 256,
+      "signed_set_sha256": "f0696b1f50068d10c67650f625309931ea6144ebf290f27271163a35a4d45399",
+      "leaves_including_zero": 129,
+      "nodes": 1621183,
+      "status": "complete",
+      "archive_timing": {
+        "wall_budget_seconds": 300,
+        "setup_seconds": 1.66,
+        "kernel_seconds": 3.27626,
+        "total_seconds": 5.404
+      },
+      "public_replay": {
+        "setup_seconds": 2.5791897079907358,
+        "kernel_seconds": 3.38556,
+        "process_seconds": 3.515381207689643,
+        "cpu_seconds": 0.124411,
+        "total_seconds": 6.2355398326180875,
+        "descriptor_sha256": "ff306e296fb9b60cfe549ef94ee83eae6340eaead49c0766de22b5ca7bbadb72"
+      }
+    }
+  },
+  "full_ideal_trials": {
+    "full": {
+      "archive": "rank128.bkz32.gz",
+      "archive_sha256": "5c029cd5950b975e4edb2cc588cb45afd6d5af0bfb13ec4f608de166c24df8dd",
+      "serialized_basis_sha256": "3a027d48ab17ef6b69e21ed703483c0f552863c450f209b09b1fdce1f75dd774",
+      "exact_descriptor_sha256": "30811d20bb7ce29ca2cb788fed5e7206f824186c3bf4328159613337a022e273",
+      "index_in_official_ideal": 1,
+      "shortest_input_row_grade": 80863695,
+      "wall_budget_seconds": 1200,
+      "original_setup": {
+        "arb_precision": "precision 256",
+        "total_setup_seconds": 196.1966,
+        "lll_seconds": 166.1077,
+        "bkz_wall_seconds": 26.8704,
+        "bkz_returncode": 8,
+        "bkz_command": [
+          "fplll",
+          "-a",
+          "bkz",
+          "-b",
+          "32",
+          "-bkzmaxloops",
+          "2",
+          "-bkzmaxtime",
+          "180"
+        ]
+      },
+      "measured_result": {
+        "status": "timeout",
+        "nodes": 212156416,
+        "candidate_sign_pair_leaves": 1,
+        "verified_nonzero_signed": 0,
+        "signed_grade_counts": {},
+        "attained_signed_rotations": 0,
+        "signed_vectors_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "kernel_reported_seconds": 1200.22,
+        "process_wall_seconds": 1201.174,
+        "total_seconds": 1397.382
+      }
+    },
+    "aware-full": {
+      "archive": "rank128.rotation-lll.gz",
+      "archive_sha256": "32b212bb79d49647e95e73122221c467e5edefc95eb69cf3bd92a306dc3943d9",
+      "serialized_basis_sha256": "0cf76358dd17e59c45a04c45ecd8621f2aa0aeaa26fbbb38dcf15d0796423053",
+      "exact_descriptor_sha256": "cdcabd28e47c0ba97fcf6c81563fb8dbc712a83d88a380d7e47b5f0f4012a169",
+      "index_in_official_ideal": 1,
+      "shortest_input_row_grade": 14303762,
+      "wall_budget_seconds": 1200,
+      "original_setup": {
+        "arb_precision": "precision 256",
+        "total_setup_seconds": 1.8177
+      },
+      "rotation_basis_acquisition": {
+        "lll_wall_seconds": 20.44,
+        "count": 128,
+        "row_grade_min": 14303762,
+        "first_row_grade": 14303762,
+        "original_index": 1
+      },
+      "measured_result": {
+        "status": "timeout",
+        "nodes": 229142528,
+        "candidate_sign_pair_leaves": 50,
+        "verified_nonzero_signed": 98,
+        "signed_grade_counts": {
+          "14303762": 98
+        },
+        "attained_signed_rotations": 98,
+        "signed_vectors_sha256": "bcbb364a5f62ce0808a62d0d587c8fd26c16f8b9c7397428bb5b1efe531a3b2b",
+        "kernel_reported_seconds": 1200.07,
+        "process_wall_seconds": 1200.745,
+        "total_seconds": 1202.772
+      }
+    },
+    "svp_rotation_aware": {
+      "cap": 8757825,
+      "status": "timeout",
+      "rank": 128,
+      "ambient_rank": 128,
+      "full_rank_section_index": 1,
+      "nodes": 1791864832,
+      "leaves": 57,
+      "squared_norms": [
+        8757825
+      ],
+      "signed_set_sha256": "456e418b03f548dc2fca1b32120be0bceecd0e5c8d8fd1c8bfd27d50f355c50f",
+      "descriptor_sha256": "23a10f8b0bcbfee63f9219dee21aac681a7bb887041834bbe3ae1a591fce33a2",
+      "setup_seconds": 1.2393112499266863,
+      "kernel_seconds": 1800.01,
+      "process_seconds": 1800.3927992922254,
+      "cpu_seconds": 266.837607,
+      "total_seconds": 1801.7299753753468,
+      "suffix_dimension": 61,
+      "mass_upper_numerator": 978823057,
+      "mass_upper_denominator": 1073741824,
+      "suffix_squared_cap": 7983634,
+      "verified_nonzero_signed": 256,
+      "counts_before_rotation_expansion": 112,
+      "number_of_disjoint_orbits": 1,
+      "signed_members_of_2013_orbit": 256,
+      "signed_words_in_other_orbits": 0,
+      "strictly_shorter_orbits": 0,
+      "all_orbits": [
+        {
+          "squared_norm": 8757825,
+          "signed_count": 256,
+          "known_2013_orbit": true
+        }
+      ],
+      "wall_budget_seconds": 1800,
+      "basis_acquisition": {
+        "method": "rotation-aware LLL",
+        "lll_return_status": 0,
+        "lll_and_first_validation_seconds": 3.960286125075072,
+        "setup_seconds": 4.756373582873493,
+        "compact_word_sha256": "3f9d52ca0eebf3281454a2f8de6352710b3b6f117c237e7096b8b81d3ebf370c",
+        "serialized_basis_sha256": "646a5cfc29ce476b253fd30fe4221ece4ba3febd995e0bbc732a4adfe48c4410",
+        "rotations_in_retained_basis": 55,
+        "verified_full_ideal_index": 1,
+        "shortest_basis_grade": 8757825
+      },
+      "basis_archive": "rank128.svp-lll.gz",
+      "basis_archive_sha256": "ed6c9c7780bd93abf9f009fac36fc3a08ffc97c1b8d8993fab2510680dfc1c61",
+      "measured_source_sha256": {
+        "bounded_tree.py": "49001b4d9789aa02c205e03e1f71d8587f9f49c0059a745e4991463ae4020d14",
+        "bounded_form.c": "358bb7668614a6e24670c5d39ab567a5059d6ab9607f555449ae6fdd26a167ba",
+        "bounded_tree.cpp": "96148f39eb46d6796d4d3ac547acf207535cfe0093389c0b3899e70f5c71e583",
+        "rotation_suffix.py": "d289fb5bcb74d5914031100e9a5caf8624ccbdd8c89614b08657b6d2a22cdf05"
+      },
+      "wall_timing_scope": "After the separately measured basis acquisition; includes full determinant/membership checks, interval form, Fourier suffix setup, tree, rotation expansion and integer checks; excludes binary compilation."
+    }
+  },
+  "squared_cap_scope": "Deng 2023 Approx-SVP record; the two proper-sublattice certificates and first pair of timed original-ideal trials use this cap.",
+  "verified_full_ideal_squared_bounds": {
+    "lower": 1237532,
+    "upper": 8757825,
+    "lower_receipt": "rank128-class.json"
+  },
+  "svp_hall_entry": {
+    "submitters": [
+      "Tsukasa Ishiguro",
+      "Shinsaku Kiyomoto",
+      "Yutaka Miyake",
+      "Tsuyoshi Takagi"
+    ],
+    "date": "2013-04-11",
+    "table_source": "https://www.latticechallenge.org/ideallattice-challenge/svphalloffame.php",
+    "displayed_norm": 2959,
+    "squared_norm": 8757825,
+    "signed_word_json_sha256": "afaf3f8bdc2b7ff4f42612603b5014cefa1370b3f479e6f66adf3b902cac16a1",
+    "principal_index_in_official_ideal": "4149102077642219938140102685775071368797441"
+  },
+  "two_hall_generator_span": {
+    "rotation_count_per_word": 128,
+    "signed_duplicates_omitted": true,
+    "principal_indices": [
+      "3563586794850647922823683240506354975581802142122379268",
+      "4149102077642219938140102685775071368797441"
+    ],
+    "gcd_of_indices": 1,
+    "index_of_joint_span_in_full_ideal": 1,
+    "largest_generator_squared_norm": 14303762
+  }
+}

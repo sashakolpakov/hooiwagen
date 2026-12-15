@@ -1,0 +1,23 @@
+{
+  "scope": "Determinants of the actual recorded Gaussian checkpoints, in independent physical coordinates. The rank-1024 checkpoint has real rank 256. Separate wider sections are accounted for in target-budgets.json.",
+  "runs": [
+    {
+      "rank": 512,
+      "dimension": 384,
+      "checkpoint_sha256": "89197d131d6fe058536336f9f06c5b99977a9fa262306b0aa31e2fe02acb5133",
+      "input_sha256": "3dc8cd4c6e4c68869c96ca8bb7b9e17f1088a70e979860abeae92b4facab12cf",
+      "section_index": 25247279375410073272128834202735215291882449906310541574936361060767144,
+      "squared_blichfeldt_upper": 14692038687,
+      "independent_checker_wall_seconds": 56.47537362528965
+    },
+    {
+      "rank": 1024,
+      "dimension": 256,
+      "checkpoint_sha256": "39e82cd62583d125672b0b2c14102b1079b4a6317e7c8944505e7bf7494e2a95",
+      "input_sha256": "f9d90473ab874961eb5c6c9160c055373044f018f6365485892df66bca380440",
+      "section_index": 582253387759939333734173883493023309094315107643754929191434808166057,
+      "squared_blichfeldt_upper": 187647015424407291057211098,
+      "independent_checker_wall_seconds": 135.6398559170775
+    }
+  ]
+}

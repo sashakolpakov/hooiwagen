@@ -1,0 +1,120 @@
+[
+  {
+    "conductor": 771,
+    "rank": 512,
+    "dyadic_ring_degree": 1,
+    "native_rank": 512,
+    "mean_diagonal": "796/257",
+    "qualifies_for_squared_approx_threshold": true,
+    "grade_factor_upper_millionths": 230598
+  },
+  {
+    "conductor": 1024,
+    "rank": 512,
+    "dyadic_ring_degree": 512,
+    "native_rank": 1,
+    "mean_diagonal": "1",
+    "qualifies_for_squared_approx_threshold": true,
+    "grade_factor_upper_millionths": 74452
+  },
+  {
+    "conductor": 1028,
+    "rank": 512,
+    "dyadic_ring_degree": 2,
+    "native_rank": 256,
+    "mean_diagonal": "512/257",
+    "qualifies_for_squared_approx_threshold": true,
+    "grade_factor_upper_millionths": 148325
+  },
+  {
+    "conductor": 1088,
+    "rank": 512,
+    "dyadic_ring_degree": 32,
+    "native_rank": 16,
+    "mean_diagonal": "32/17",
+    "qualifies_for_squared_approx_threshold": true,
+    "grade_factor_upper_millionths": 140145
+  },
+  {
+    "conductor": 1280,
+    "rank": 512,
+    "dyadic_ring_degree": 128,
+    "native_rank": 4,
+    "mean_diagonal": "8/5",
+    "qualifies_for_squared_approx_threshold": true,
+    "grade_factor_upper_millionths": 119123
+  },
+  {
+    "conductor": 1360,
+    "rank": 512,
+    "dyadic_ring_degree": 8,
+    "native_rank": 64,
+    "mean_diagonal": "76/17",
+    "qualifies_for_squared_approx_threshold": true,
+    "grade_factor_upper_millionths": 332844
+  },
+  {
+    "conductor": 1536,
+    "rank": 512,
+    "dyadic_ring_degree": 256,
+    "native_rank": 2,
+    "mean_diagonal": "4/3",
+    "qualifies_for_squared_approx_threshold": true,
+    "grade_factor_upper_millionths": 99270
+  },
+  {
+    "conductor": 1542,
+    "rank": 512,
+    "dyadic_ring_degree": 1,
+    "native_rank": 512,
+    "mean_diagonal": "796/257",
+    "qualifies_for_squared_approx_threshold": true,
+    "grade_factor_upper_millionths": 230598
+  },
+  {
+    "conductor": 1632,
+    "rank": 512,
+    "dyadic_ring_degree": 16,
+    "native_rank": 32,
+    "mean_diagonal": "148/51",
+    "qualifies_for_squared_approx_threshold": true,
+    "grade_factor_upper_millionths": 216057
+  },
+  {
+    "conductor": 1920,
+    "rank": 512,
+    "dyadic_ring_degree": 64,
+    "native_rank": 8,
+    "mean_diagonal": "12/5",
+    "qualifies_for_squared_approx_threshold": true,
+    "grade_factor_upper_millionths": 178685
+  },
+  {
+    "conductor": 2040,
+    "rank": 512,
+    "dyadic_ring_degree": 4,
+    "native_rank": 128,
+    "mean_diagonal": "1168/85",
+    "averaged_block_determinant": "7371115400908358255291459471396678306113086937787565349147798882436263635598777308343877192802196716115269568282506702765613416736754423169725099311255510260174042727538523194211187000126751652957719444005995926268233650064923412651595925645101120843532677346622806979956991615351638320310759432705608002880999990089554542016331776/195322054470948033101769400713124955381283794037748469198544699623862885706465794557220763084207326725496586219245193400619356308778305369691895259256061049401379122479311811708312790757253388214967904632814177379174225279712118208408355712890625",
+    "qualifies_for_squared_approx_threshold": true,
+    "grade_factor_upper_millionths": 347092
+  },
+  {
+    "conductor": 1285,
+    "rank": 1024,
+    "dyadic_ring_degree": 1,
+    "native_rank": 1024,
+    "mean_diagonal": "1228/257",
+    "qualifies_for_squared_approx_threshold": true,
+    "grade_factor_upper_millionths": 267033
+  },
+  {
+    "conductor": 2048,
+    "rank": 1024,
+    "dyadic_ring_degree": 1024,
+    "native_rank": 1,
+    "mean_diagonal": "1",
+    "qualifies_for_squared_approx_threshold": true,
+    "grade_factor_upper_millionths": 55886
+  }
+]

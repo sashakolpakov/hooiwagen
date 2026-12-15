@@ -1,0 +1,132 @@
+[
+  {
+    "rank": 512,
+    "conductor": 771,
+    "seed": 0,
+    "hnf_sha256": "9187c415a14129b375ebe57fa6b19ccd6b2d2e905bbfe44357d0c7e91f6c60e7",
+    "proper_subfield_fourier_lower": 729594664365,
+    "packing_existence_upper": 59693656,
+    "excludes_proper_subfields_at_packing_cap": true,
+    "excludes_proper_subfields_at_approx_threshold": true
+  },
+  {
+    "rank": 512,
+    "conductor": 1024,
+    "seed": 0,
+    "hnf_sha256": "3dc8cd4c6e4c68869c96ca8bb7b9e17f1088a70e979860abeae92b4facab12cf",
+    "proper_subfield_fourier_lower": 549333482642,
+    "packing_existence_upper": 59693656,
+    "excludes_proper_subfields_at_packing_cap": true,
+    "excludes_proper_subfields_at_approx_threshold": true
+  },
+  {
+    "rank": 512,
+    "conductor": 1028,
+    "seed": 0,
+    "hnf_sha256": "36fea6741519249e85e6278a8b3c80392d359ca0254696ee7bc204312d84937b",
+    "proper_subfield_fourier_lower": 547195998274,
+    "packing_existence_upper": 59693656,
+    "excludes_proper_subfields_at_packing_cap": true,
+    "excludes_proper_subfields_at_approx_threshold": true
+  },
+  {
+    "rank": 512,
+    "conductor": 1088,
+    "seed": 0,
+    "hnf_sha256": "6312a8045ef9ee3aa090820f284422c8ecab8514ec7dd9791e6ca33c57602bd8",
+    "proper_subfield_fourier_lower": 517019748369,
+    "packing_existence_upper": 59693656,
+    "excludes_proper_subfields_at_packing_cap": true,
+    "excludes_proper_subfields_at_approx_threshold": true
+  },
+  {
+    "rank": 512,
+    "conductor": 1280,
+    "seed": 0,
+    "hnf_sha256": "510d3abbbf7a135d8e0ca65acd999917cf657fe91edf8e697b4223a19d617522",
+    "proper_subfield_fourier_lower": 439466786114,
+    "packing_existence_upper": 59693656,
+    "excludes_proper_subfields_at_packing_cap": true,
+    "excludes_proper_subfields_at_approx_threshold": true
+  },
+  {
+    "rank": 512,
+    "conductor": 1360,
+    "seed": 0,
+    "hnf_sha256": "f39af6ebfe7da0f4e48896979ec8830bdaf48d0bccdad05cd7632fdeb55b9edd",
+    "proper_subfield_fourier_lower": 413615798696,
+    "packing_existence_upper": 59693656,
+    "excludes_proper_subfields_at_packing_cap": true,
+    "excludes_proper_subfields_at_approx_threshold": true
+  },
+  {
+    "rank": 512,
+    "conductor": 1536,
+    "seed": 0,
+    "hnf_sha256": "4b831f966b96b37fa55dedd4820a6b834ae968e2150d49b19ed8192754a473a6",
+    "proper_subfield_fourier_lower": 366222321762,
+    "packing_existence_upper": 59693656,
+    "excludes_proper_subfields_at_packing_cap": true,
+    "excludes_proper_subfields_at_approx_threshold": true
+  },
+  {
+    "rank": 512,
+    "conductor": 1542,
+    "seed": 0,
+    "hnf_sha256": "57dc38f1a6a50bb93c2dc39bd09a03892acd15e098d87aeb9de52cefb3615422",
+    "proper_subfield_fourier_lower": 364797332183,
+    "packing_existence_upper": 59693656,
+    "excludes_proper_subfields_at_packing_cap": true,
+    "excludes_proper_subfields_at_approx_threshold": true
+  },
+  {
+    "rank": 512,
+    "conductor": 1632,
+    "seed": 0,
+    "hnf_sha256": "d0f37dd36be07d233bf874297c05824607d9d9ff208f4e945689fe48b7242d63",
+    "proper_subfield_fourier_lower": 344679832246,
+    "packing_existence_upper": 59693656,
+    "excludes_proper_subfields_at_packing_cap": true,
+    "excludes_proper_subfields_at_approx_threshold": true
+  },
+  {
+    "rank": 512,
+    "conductor": 1920,
+    "seed": 0,
+    "hnf_sha256": "0cf77e31a962c07f6ae15f2c6a23172e2bfd4fed9f863fc1c3094d8e379239f0",
+    "proper_subfield_fourier_lower": 292977857409,
+    "packing_existence_upper": 59693656,
+    "excludes_proper_subfields_at_packing_cap": true,
+    "excludes_proper_subfields_at_approx_threshold": true
+  },
+  {
+    "rank": 512,
+    "conductor": 2040,
+    "seed": 0,
+    "hnf_sha256": "6238756eb65018c497c4d2ac015d26e422123bc4f6583f406cb405796fb14e34",
+    "proper_subfield_fourier_lower": 275743865797,
+    "packing_existence_upper": 59693656,
+    "excludes_proper_subfields_at_packing_cap": true,
+    "excludes_proper_subfields_at_approx_threshold": true
+  },
+  {
+    "rank": 1024,
+    "conductor": 1285,
+    "seed": 0,
+    "hnf_sha256": "e1c3b90bf01e1e06b7e70b5e08dab552c111045595bed5d99d38b489e613669f",
+    "proper_subfield_fourier_lower": 874738922587,
+    "packing_existence_upper": 115629375,
+    "excludes_proper_subfields_at_packing_cap": true,
+    "excludes_proper_subfields_at_approx_threshold": false
+  },
+  {
+    "rank": 1024,
+    "conductor": 2048,
+    "seed": 0,
+    "hnf_sha256": "f9d90473ab874961eb5c6c9160c055373044f018f6365485892df66bca380440",
+    "proper_subfield_fourier_lower": 548847419690,
+    "packing_existence_upper": 115629375,
+    "excludes_proper_subfields_at_packing_cap": true,
+    "excludes_proper_subfields_at_approx_threshold": false
+  }
+]

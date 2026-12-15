@@ -1,0 +1,42 @@
+{
+  "scope": "Exact arithmetic for publicly displayed thresholds only; no submission or lattice search",
+  "formulas": {
+    "SVP_squared": "(441/(400*pi))*((n/2)!*P)^(2/n)",
+    "Approx_SVP_squared": "n^2*P^(2/n)"
+  },
+  "source": "https://www.latticechallenge.org/ideallattice-challenge/",
+  "images": {
+    "style_gauss-heuristic.jpg": "f5bc9d1593e34f943d179ce1b1ed100ee3bf43929e598256af4f7f8ecf4397f8",
+    "style_alpha-svp.png": "aba8fe33ab8978ed21340edcf3744c35a28d47a8ba8c20e8b60c3944d061642d"
+  },
+  "rows": [
+    {
+      "rank": 512,
+      "input_sha256": "3dc8cd4c6e4c68869c96ca8bb7b9e17f1088a70e979860abeae92b4facab12cf",
+      "SVP_squared_threshold_strictly_between": [
+        35145549,
+        35145550
+      ],
+      "Approx_SVP_squared_threshold_strictly_between": [
+        274772303847,
+        274772303848
+      ],
+      "integer_coefficient_grade_accepted_by_displayed_SVP_threshold_at_most": 35145549,
+      "integer_coefficient_grade_accepted_by_displayed_Approx_SVP_threshold_at_most": 274772303847
+    },
+    {
+      "rank": 1024,
+      "input_sha256": "f9d90473ab874961eb5c6c9160c055373044f018f6365485892df66bca380440",
+      "SVP_squared_threshold_strictly_between": [
+        69802406,
+        69802407
+      ],
+      "Approx_SVP_squared_threshold_strictly_between": [
+        1098602858018,
+        1098602858019
+      ],
+      "integer_coefficient_grade_accepted_by_displayed_SVP_threshold_at_most": 69802406,
+      "integer_coefficient_grade_accepted_by_displayed_Approx_SVP_threshold_at_most": 1098602858018
+    }
+  ]
+}

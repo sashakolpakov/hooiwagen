@@ -1,0 +1,148 @@
+{
+  "scope": "Theorem budgets for returning a nonzero original word qualifying for the Approx-SVP length criterion. This replay performs only exact integer and interval arithmetic.",
+  "quantum_source": "https://github.com/anthropics/formal-math/blob/487d55985d80f85f6b749248c513ec43eae38336/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf#page=63",
+  "quantum_contract": "Definition 11.7, Theorem B(b), Lemmas 11.5 and 9.6(c), Corollary 1.5 and Definition 9.8. Zero-error expected quantum 2^O(log^2 n) poly(input bits) by repeating flagged failures.",
+  "classical_source": "https://eprint.iacr.org/2023/140.pdf#page=20",
+  "spherical_packing_source": "https://arxiv.org/abs/1212.5966",
+  "classical_contract": "Li\u2013Walter Theorem 7 and Algorithm 4 for Micciancio\u2013Walter DBKZ, with exact block-SVP, polynomial bit work and a 3/4-LLL-reduced starting basis. Each query solves a projected block or its reversed dual. Each coordinate-section bound uses one exact SVP call and the stated packing inequality. Block and section dimensions are sufficient.",
+  "cases": [
+    {
+      "rank": 512,
+      "conductor": 1024,
+      "seed": 0,
+      "source": "https://www.latticechallenge.org/ideallattice-challenge/download/ideallatticedim512.zip",
+      "member": "ideallatticedim512index1024seed0.txt",
+      "official_hnf_sha256": "3dc8cd4c6e4c68869c96ca8bb7b9e17f1088a70e979860abeae92b4facab12cf",
+      "squared_approx_board_cap": 274772303847,
+      "quantum_theorem_b_squared_grade_upper": 20457306730,
+      "classical_dbkz": [
+        {
+          "block_rank": 112,
+          "hermite_bound": "Blichfeldt",
+          "slack": "1/64",
+          "forward_primal_calls_per_tour": 400,
+          "reverse_dual_calls_per_tour": 401,
+          "final_primal_calls": 1,
+          "tours": 29,
+          "exact_block_svp_calls": 23230,
+          "original_squared_grade_upper": 268380079466
+        },
+        {
+          "block_rank": 110,
+          "hermite_bound": "spherical code",
+          "slack": "1/64",
+          "forward_primal_calls_per_tour": 402,
+          "reverse_dual_calls_per_tour": 403,
+          "final_primal_calls": 1,
+          "tours": 30,
+          "exact_block_svp_calls": 24151,
+          "original_squared_grade_upper": 272492958984,
+          "packing_certificate": {
+            "polynomial_degree": 6,
+            "cosine": "13/40",
+            "spherical_code_upper": "27575990935"
+          }
+        }
+      ],
+      "diagonal_child_section": {
+        "real_dimension": 384,
+        "child_degree": 128,
+        "doubled_blocks": 1,
+        "determinant": "P*2^64",
+        "squared_grade_upper": 6315443618
+      },
+      "one_exact_coordinate_section_svp": {
+        "section_dimension": 314,
+        "determinant": "P",
+        "original_squared_grade_upper": 254555965894
+      },
+      "smaller_coordinate_section_svp": {
+        "section_dimension": 312,
+        "determinant": "P",
+        "original_squared_grade_upper": 271907233082,
+        "packing_certificate": {
+          "polynomial_degree": 19,
+          "cosine": "397/1000",
+          "spherical_code_upper": "33931251587609071450936059292636"
+        }
+      }
+    },
+    {
+      "rank": 1024,
+      "conductor": 2048,
+      "seed": 0,
+      "source": "https://www.latticechallenge.org/ideallattice-challenge/download/ideallatticedim1024.zip",
+      "member": "ideallatticedim1024index2048seed0.txt",
+      "official_hnf_sha256": "f9d90473ab874961eb5c6c9160c055373044f018f6365485892df66bca380440",
+      "squared_approx_board_cap": 1098602858018,
+      "quantum_theorem_b_squared_grade_upper": 61395918740,
+      "classical_dbkz": [
+        {
+          "block_rank": 256,
+          "hermite_bound": "spherical code",
+          "slack": "1/64",
+          "forward_primal_calls_per_tour": 768,
+          "reverse_dual_calls_per_tour": 769,
+          "final_primal_calls": 1,
+          "tours": 25,
+          "exact_block_svp_calls": 38426,
+          "original_squared_grade_upper": 901455956953,
+          "packing_certificate": {
+            "polynomial_degree": 15,
+            "cosine": "1192617/3125000",
+            "spherical_code_upper": "14520436246816290359246515"
+          }
+        },
+        {
+          "block_rank": 258,
+          "hermite_bound": "Blichfeldt",
+          "slack": "1/64",
+          "forward_primal_calls_per_tour": 766,
+          "reverse_dual_calls_per_tour": 767,
+          "final_primal_calls": 1,
+          "tours": 25,
+          "exact_block_svp_calls": 38326,
+          "original_squared_grade_upper": 1085745720665
+        },
+        {
+          "block_rank": 251,
+          "hermite_bound": "spherical code",
+          "slack": "1/128",
+          "forward_primal_calls_per_tour": 773,
+          "reverse_dual_calls_per_tour": 774,
+          "final_primal_calls": 1,
+          "tours": 27,
+          "exact_block_svp_calls": 41770,
+          "original_squared_grade_upper": 1083242145031,
+          "packing_certificate": {
+            "polynomial_degree": 15,
+            "cosine": "77/200",
+            "spherical_code_upper": "10944931957137775467601479"
+          }
+        }
+      ],
+      "diagonal_child_section": {
+        "real_dimension": 640,
+        "child_degree": 128,
+        "doubled_blocks": 1,
+        "determinant": "P*2^64",
+        "squared_grade_upper": 380470992246
+      },
+      "one_exact_coordinate_section_svp": {
+        "section_dimension": 606,
+        "determinant": "P",
+        "original_squared_grade_upper": 1090061599342
+      },
+      "smaller_coordinate_section_svp": {
+        "section_dimension": 604,
+        "determinant": "P",
+        "original_squared_grade_upper": 1071307344691,
+        "packing_certificate": {
+          "polynomial_degree": 37,
+          "cosine": "417/1000",
+          "spherical_code_upper": "16698611899665156112661770974690936956852578371284982857257043"
+        }
+      }
+    }
+  ]
+}

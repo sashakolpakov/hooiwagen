@@ -1,0 +1,56 @@
+{
+  "scope": "One sequential recertification per input on the shared host, starting with the official HNF, supplied original word and compiled GMP executable. Includes both process startups, official-input checks, all exterior norm bounds, full multiplier enumeration and physical-word hashing. Excludes finding the original word and compiling the kernel.",
+  "replay": [
+    "python3 native_plane.py HNF WORD",
+    "python3 native_line_shell.py HNF WORD GMP_KERNEL"
+  ],
+  "kernel_sha256": "6dcc4bf756646df650526ac86280e51c4907ed8f34324d449958af2336520530",
+  "source_sha256": {
+    "native_plane.py": "2a33f4a36b7cb2782bec5184e553b337e984ab25d21a2fd621249475d2bb8b78",
+    "native_line_shell.py": "e87562cacd86a7114e5403b04859f8d0aece163381841ff2e5b7dbf40c39c56b",
+    "principal_packet_exact.cpp": "827c0f7d3518778be3676a7af3e7c5be56008934d2269f000520af6b9151766d"
+  },
+  "runs": [
+    {
+      "rank": 512,
+      "input_sha256": "3dc8cd4c6e4c68869c96ca8bb7b9e17f1088a70e979860abeae92b4facab12cf",
+      "word_sha256": "3b8672856e1dd9daa95da03031e1ea25d5a25fa859f86e84a426f71eed0cf722",
+      "squared_cap": 52272422012241706,
+      "solved_packet_indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "axes_excluded_through_board": 4,
+      "signed_words_per_solved_section": 256,
+      "physical_shell_sha256": "fe98e5dd966813f5fb34aeb7edf7eabb4225126402228c4588a1ab5cdbb69252",
+      "exterior_wall_seconds": 5.490229458082467,
+      "line_wall_seconds": 3.1137630003504455,
+      "total_wall_seconds": 8.604008167050779,
+      "total_cpu_seconds": 1.5438109999999998
+    },
+    {
+      "rank": 1024,
+      "input_sha256": "f9d90473ab874961eb5c6c9160c055373044f018f6365485892df66bca380440",
+      "word_sha256": "490577ee7ab72d3d4ad865f1f1dbfe569d3cb3f9dda7230bfb2074ccb6cda306",
+      "squared_cap": 3278799947792976718842232859661816012,
+      "solved_packet_indices": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "axes_excluded_through_board": 8,
+      "signed_words_per_solved_section": 256,
+      "physical_shell_sha256": "48aabc8eab195fbf7b8146b82b81cc28978ecc373ab92af6973b7c13ca431df6",
+      "exterior_wall_seconds": 27.351227040868253,
+      "line_wall_seconds": 5.973442333750427,
+      "total_wall_seconds": 33.32469237502664,
+      "total_cpu_seconds": 7.0490759999999995
+    }
+  ]
+}

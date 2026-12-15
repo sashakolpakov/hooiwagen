@@ -1,0 +1,75 @@
+{
+  "squared_cap": 31360003,
+  "instance_sha256": "c33b9817dc9763cab77f6bd3f778c2558da25ea335d428f44eb6766363814f71",
+  "coordinates": "The first r coordinates of the rotated-generator basis, starting at zero.",
+  "scope": "Fraction of all original quotient labels passing the selected-coordinate ellipsoid test.",
+  "scope_of_bits": "A positive value k certifies a fraction strictly smaller than 2^(-k).",
+  "control": {
+    "total": 10201,
+    "occupied": 13,
+    "max_occupied_per_translate": 1,
+    "strict_fraction_bits": 5
+  },
+  "results": [
+    {
+      "base_squared_norm": 601161490,
+      "dimension": 8,
+      "scalar_index": 4,
+      "projected_preimages_in_scalar_subgroup": 1,
+      "strict_fraction_bits": 6,
+      "negative_log2_fraction_lower_millionths": 6413872,
+      "cell_radius_upper_billionths": 1,
+      "strict_count_power_of_two": 1076
+    },
+    {
+      "base_squared_norm": 601161490,
+      "dimension": 16,
+      "scalar_index": 4,
+      "projected_preimages_in_scalar_subgroup": 1,
+      "strict_fraction_bits": 20,
+      "negative_log2_fraction_lower_millionths": 20670491,
+      "cell_radius_upper_billionths": 1,
+      "strict_count_power_of_two": 1062
+    },
+    {
+      "base_squared_norm": 601161490,
+      "dimension": 32,
+      "scalar_index": 4,
+      "projected_preimages_in_scalar_subgroup": 1,
+      "strict_fraction_bits": 59,
+      "negative_log2_fraction_lower_millionths": 59347369,
+      "cell_radius_upper_billionths": 23,
+      "strict_count_power_of_two": 1023
+    },
+    {
+      "base_squared_norm": 655135883,
+      "dimension": 8,
+      "scalar_index": 1,
+      "projected_preimages_in_scalar_subgroup": 1,
+      "strict_fraction_bits": 4,
+      "negative_log2_fraction_lower_millionths": 4367757,
+      "cell_radius_upper_billionths": 1,
+      "strict_count_power_of_two": 1081
+    },
+    {
+      "base_squared_norm": 655135883,
+      "dimension": 16,
+      "scalar_index": 1,
+      "projected_preimages_in_scalar_subgroup": 1,
+      "strict_fraction_bits": 18,
+      "negative_log2_fraction_lower_millionths": 18185712,
+      "cell_radius_upper_billionths": 1,
+      "strict_count_power_of_two": 1067
+    },
+    {
+      "base_squared_norm": 655135883,
+      "dimension": 32,
+      "scalar_index": 1,
+      "projected_preimages_in_scalar_subgroup": 1,
+      "strict_fraction_bits": 55,
+      "negative_log2_fraction_lower_millionths": 55539866,
+      "cell_radius_upper_billionths": 19,
+      "strict_count_power_of_two": 1030
+    }
+  ]
+}
