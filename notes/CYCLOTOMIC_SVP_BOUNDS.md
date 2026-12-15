@@ -90,7 +90,7 @@ The small-index, bounded-distortion coordinates cannot cover every dyadic rank-o
 \[
     \kappa\ \ge\ \frac{c_1 n H^{2/n}}{4k}.
 \]
-For \(H\le2^{C\log^2(2n)}\) this is \(\Omega_C(n/\log(2n))\). A uniform proof needs an algorithm that also handles this regime. The repo's rank-one quantum theorem gives a different sufficient condition, \(\mu_q(L)\le c(\det G)^{1/n}\) for any fixed \(c<1.73345844\ldots\). On these unimodular examples the determinant scale is one. [Ideal-class lower bound](IDEAL_CLASS_MINIMUM.md) · [Determinant-ratio algorithm](TRACE_BOUND_EXACT_SVP.md) · [Higher-rank value-ideal bounds](PROJECTOR_NORM_RECOVERY.md)
+For \(H\le2^{C\log^2(2n)}\) this is \(\Omega_C(n/\log(2n))\). A uniform proof needs an algorithm that also handles this regime. For marked dyadic rank one, the certified quantum list returns all shortest vectors in zero-error expected quasipolynomial time whenever \(\mu_q(L)\le c(\det G)^{1/n}\) for any fixed rational \(c>0\). On these unimodular examples the determinant scale is one. [Ideal-class lower bound](IDEAL_CLASS_MINIMUM.md) · [Certified complete list](advent-2026-working/FINITE_CAP_ARITHMETIC_CERTIFICATES_AND_ORIGINAL_WORD_RECOVERY.md#19h-complete-affine-balls-in-every-fixed-native-rank) · [Higher-rank value-ideal bounds](PROJECTOR_NORM_RECOVERY.md)
 
 For the repo's split-prime ideal the native coordinates have \(\kappa=1\) and \(H=p\), with \(2^{n/4}\le p<2^{1+n/4}\). Let \(\omega\) be the residue of \(\zeta_{2n}\) at that prime. Splitting a vector as \(u(\zeta_{2n}^2)+\zeta_{2n}v(\zeta_{2n}^2)\) imposes the exact condition
 \[

@@ -32,7 +32,7 @@ In a separate published one-vector experiment, Narisada et al. report 17 s for t
 
 ## Rank-256 cofactor lower bound
 
-On the official seed-zero rank-256 HNF, the certified squared minimum lies between **1,195,219 and 33,499,932**. The upper endpoint follows from Blichfeldt's bound. For the lower endpoint, let \(I\) be the challenge ideal of prime index \(P\). Every nonzero word \(x\in I\) gives an integral cofactor ideal \(A=(x)/I\) with \(q(x)^{128}\ge P N(A)\). The dyadic prime is principal, and the smallest odd prime-ideal norm is 7,681. Below \(7{,}681^2\), the odd part of any cofactor has at most one prime factor counted with multiplicity. Norming the principal product \(IA\) to the degree-32 and degree-16 subfields gives two necessary class equations. The first 4,294 norms leave four root exponents over \(p=17{,}049{,}089\), namely 99, 227, 355 and 483. The replay obtains the exponents and primitive root from the class computation. [Class equations and order certificates](verify.gp) · [Original 285.24 s screen](rank256.json)
+On the official seed-zero rank-256 HNF, the certified squared minimum lies between **1,197,304 and 33,499,932**. The upper endpoint follows from Blichfeldt's bound. For the lower endpoint, let \(I\) be the challenge ideal of prime index \(P\). Every nonzero word \(x\in I\) gives an integral cofactor ideal \(A=(x)/I\) with \(q(x)^{128}\ge P N(A)\). The dyadic prime is principal, and the smallest odd prime-ideal norm is 7,681. Below \(7{,}681^2\), the odd part of any cofactor has at most one prime factor counted with multiplicity. Norming the principal product \(IA\) to the degree-32 and degree-16 subfields gives two necessary class equations. The first 4,294 norms leave four root exponents over \(p=17{,}049{,}089\), namely 99, 227, 355 and 483. The replay obtains the exponents and primitive root from the class computation. [Class equations and order certificates](verify.gp) · [Original 285.24 s screen](rank256.json)
 
 Put \(z=\zeta_{512}^2\) and work in the degree-64 subfield of \(\mathbb Q(z)\) fixed by \(z\mapsto-z^{-1}\). Exponents differing by 256 induce the same place there. Let \(J\) be the product of the challenge and candidate places in this field. If \(J=(g)\), the fractional ideal \(U=J/\overline J\) contains \(g/\overline g\) of normalized trace squared length one. For the two distinct contractions the verifier checks the full basis of \(U\) and enumerates its closed unit ball by rational LDL decomposition. The two trees visited 20,021 and 26,323 prefixes and returned only zero. All four orientations are therefore excluded, including after multiplication by a power of the dyadic prime. A further class scan rejects all 691 candidate norms in \((17{,}049{,}089,20{,}000{,}000]\). An independent sieve checks the candidate inventory of each scan. [Full replay and counts](rank256-extension.json) · [Exact ball verifier](cofactor_unit_ball.py)
 
@@ -42,6 +42,14 @@ The original flatter basis proposals took 13.33 and 14.49 s, respectively. The o
 
 ```sh
 python3 cofactor_extension.py /path/to/ideallatticedim256index512seed0.txt --rows /tmp/rank256-class-rows.txt
+```
+
+The default command above reproduces the certificate through cofactor norm 20,000,000. Starting from that certificate, the adjacent interval \((20{,}000{,}000,25{,}000{,}000]\) contains 1,147 possible odd prime-ideal norms, all split primes. The degree-32 class test excluded 1,144. For each of the remaining primes (20,144,129, 21,225,473 and 22,547,969), eight top orientations passed in degree 32 and sixteen passed in degree 16. The two sets were disjoint at each prime. No degree-64 search was needed. Since \(25{,}000{,}000<7{,}681^2\), the earlier exclusion of purely dyadic cofactors and the complete odd-prime inventory give \(N(A)\ge25{,}000{,}001\). The resulting squared minimum bound is \(\lceil(25{,}000{,}001P)^{1/128}\rceil=1{,}197{,}304\). The next viable cofactor above the cutoff remains unknown. [Incremental result and orientation counts](rank256-window-25m.json)
+
+To verify just this additional interval, use the official file, Python 3 and PARI/GP. The original incremental run took 198.65 s for the class scan and 199.08 s through verification on the shared arm64 host. The public replay took 270.73 s for the class scan and 271.39 s through verification, and matched the original transcript byte for byte. Both timings exclude the earlier certificate. The command checks the prime-power inventory by sieving and recomputes the orientation intersections from the certified class labels.
+
+```sh
+python3 cofactor_extension.py /path/to/ideallatticedim256index512seed0.txt --from-20m --rows /tmp/rank256-class-20m-25m.txt
 ```
 
 ## Reproduce the comparisons

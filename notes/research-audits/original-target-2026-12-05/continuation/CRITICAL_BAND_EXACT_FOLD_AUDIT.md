@@ -94,4 +94,4 @@ At the harder constant-gap rail `B=2^n`, `g_H→1/4`, so `R_m→2·4^m/m` for fi
 \]
 Already `R_1=2/g_H>4>c₀`, so no positive dyadic index passes this particular trace test. This is an obstruction to repeatedly applying the same relative-norm lower bound, not to exact SVP or to a solver using additional relations among the blocks.
 
-The next missing operation is therefore concrete: price the special Chebyshev child using more than its determinant, or enforce compatibility among several projected blocks before writing their full lists. The [subexponential algorithm](CRITICAL_BAND_SUBEXPONENTIAL_SVP.md) already prices the hard rail in `2^{O(n/log n)}` time. A quasipolynomial algorithm remains open.
+The [certified parent list](CRITICAL_BAND_QUANTUM_RANGE.md) prices the constant-gap family directly: its original cap is a bounded multiple of the unary slope. The folding obstruction above still applies to the particular trace test. The [classical enumeration](CRITICAL_BAND_SUBEXPONENTIAL_SVP.md) takes \(2^{O(n/\log n)}\) times a polynomial in the input length on this family.

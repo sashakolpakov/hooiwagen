@@ -478,7 +478,7 @@ at least nine primes and 512 slots. At finite degrees below its label
 threshold the specified fallback enumerates residue classes by ordinary
 closest-vector calls. On the public Darmstadt rank-256 instance the
 packing radius satisfies \(B<32s_1\). With the proved floor
-\(L=1{,}195{,}219\), the inequality \(11^2 L>4B\) permits one
+\(L=1{,}197{,}304\), the inequality \(11^2 L>4B\) permits one
 closest-vector call in each coset modulo 11. That still costs
 \(11^{256}\) calls in this implementation.
 
@@ -507,9 +507,9 @@ White. In the
 M5 comparison}, the orbit search certified all 128 in 179.16 seconds,
 and the Euclidean fplll counter reached a 600-second search limit after
 a separate 2.31-second basis selection. At rank 256, conductor 512, seed
-zero, the certified interval is \textbf{1,195,219 to 33,499,932}. Two
+zero, the certified interval is \textbf{1,197,304 to 33,499,932}. Two
 ideal-class tests and a unit-ball test in a third subfield exclude every
-cofactor norm through 20,000,000. The upper endpoint is a packing
+cofactor norm through 25,000,000. The upper endpoint is a packing
 guarantee. The public Huiwen Jia vector has squared length 731,054,363.
 Exact search on this instance remains open.
 \href{https://github.com/sashakolpakov/hooiwagen/blob/main/code/experiments/coefficient-prime-panels/README.md\#darmstadt-challenge-ideals}{Certificates,
@@ -33858,6 +33858,42 @@ representation is
 \href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/research-audits/dyadic-single-row/UNIVERSAL_CYCLOTOMIC_CUBE_SECTIONS_AND_THE_COST_OF_SHORTEST_WORD_SEARCH.md}{Every
 marked input as a section of a cubic cyclotomic tensor}.
 
+Two applications illustrate the choice of metric in (47.205). First
+consider a marked unary lattice with generating Gram matrix
+\(G=A I-B(J+J^{\mathsf T})\), where \(J\) is the signed shift in degree
+\(N\ge4\), \(B>0\), and \(2B\cos(\pi/N)<A<2B\). Write
+\(K=B/(A-2B\cos(\pi/N))\). For \(K\le e^{CN}\) with fixed \(C\), the
+determinant estimate \(g(G)\ge B(N/(2K))^{2/N}\) gives
+\(2B/g(G)\le 2e^{2C}\). A unary lattice has \(s_1=g(G)\). Thus the
+certified list through \(2B\) takes expected quasipolynomial quantum
+time and contains the whole shortest shell, since a generator has
+squared length \(A\). For hidden generating coordinates, the bounded
+ratio \(A/g(G)\) permits recovery and verification of a chart. Its value
+of \(B\) specifies the ball. This includes \(B=2^N\) when the spectral
+gap stays between two fixed positive constants.
+\href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/research-audits/original-target-2026-12-05/continuation/CRITICAL_BAND_INTERVAL_AUDIT.md\#full-shell-and-hidden-chart}{Determinant
+estimate and chart recovery}
+
+Second, consider a coefficient lattice on \(s\) degree-\(N\) tracks
+defined by one public parity equation at a quadratic place over a prime
+\(p\equiv-1\pmod{2N}\). Suppose a projective lift of the row to a
+standard dyadic subfield of degree \(d\ge2\) gives a rank-one image of
+squared determinant scale \(g_I\) in the quotient metric. If
+\(\mu\le c g_I\) for fixed rational \(c>1\), listing through
+\(\lfloor c g_I\rfloor\) covers the images of all shortest words. In a
+fiber with nonzero image, a block with tied closest lifts contributes at
+least \(\mu/4\) to the residual squared norm because the difference of
+the lifts is a nonzero lattice word. The image consumes at least
+\(g_I\), so at most three blocks can tie at the minimum. Exact
+closest-vector searches in dimension \((s-1)d\) recover all lifts at
+that minimum. When \(d\le N/4\) and \(p>(c^2d)^{d/2}\), a
+shortest-vector search recovers the projective row from the public
+equation. The other branches solve the public lattice directly. Together
+these give zero-error expected quasipolynomial time for fixed \(s\) and
+polylogarithmic \(d\).
+\href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/research-audits/original-target-2026-12-05/continuation/ONE_PLACE_SUBFIELD_AUDIT.md\#affine-extension}{Row
+recovery, zero image and complete time bound}
+
 \textbf{A hidden short frame suffices for the complete first shell.} Put
 \(\Delta=(\det G)^{1/(rn)}\). Suppose \(r\) independent integral native
 vectors have Gram--Schmidt projections of squared norm at most
@@ -37793,19 +37829,19 @@ the integer traversal.
 At rank 256 let \(I\) denote the challenge ideal of index \(P\). For a
 nonzero \(x\in I\), the integral ideal \(A=(x)I^{-1}\) satisfies
 \(q(x)^{128}\ge P N(A)\) by the arithmetic--geometric mean inequality.
-Up to norm \(20{,}000{,}000\) a cofactor has at most one odd prime
+Up to norm \(25{,}000{,}000\) a cofactor has at most one odd prime
 factor, since the smallest odd prime-ideal norm is \(7{,}681\).
 The dyadic prime is principal, whereas the class of \(I\) has nontrivial
 image under the relative norm to the degree-32 subfield. Class tests
 in degrees 16 and 32 leave
-four choices for the odd factor, all of norm \(17{,}049{,}089\).
+four places for the odd factor, all of norm \(17{,}049{,}089\).
 Taking the relative norm of its product with \(I\) to the degree-64 field
 \(\mathbb Q(z-z^{-1})\), where \(z=\zeta_{512}^2\), gives just two
 ideals \(J\). If \(J=(g)\), the fractional
 ideal \(J/\bar J\) contains \(g/\bar g\), whose squared conjugate
 magnitudes average to one. Exact enumeration of both closed unit balls
-found only zero. Thus \(N(A)\ge20{,}000{,}001\) and
-\(q(x)\ge1{,}195{,}219\). Packing gives the upper bound \(33{,}499{,}932\).
+found only zero. Thus \(N(A)\ge25{,}000{,}001\) and
+\(q(x)\ge1{,}197{,}304\). Packing gives the upper bound \(33{,}499{,}932\).
 
 Every nonzero word \(x\) through this upper bound generates
 \(K=\mathbb Q(\zeta_{512})\), and \(x\bar x\) generates its real subfield.

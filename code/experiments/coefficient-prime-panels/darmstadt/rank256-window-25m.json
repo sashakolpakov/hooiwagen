@@ -1,0 +1,42 @@
+{
+  "official_sha256": "c33b9817dc9763cab77f6bd3f778c2558da25ea335d428f44eb6766363814f71",
+  "class_script_sha256": "92acd5d362d3bdb44ee75859ef70aba3aff5f4fd65cde06f4fcf463be3f35230",
+  "prior_certified_through": 20000000,
+  "new_interval_end_inclusive": 25000000,
+  "candidate_count": 1147,
+  "degree32_rejections": 1144,
+  "orientation_joins": [
+    {
+      "norm": 20144129,
+      "degree32_label": 13301,
+      "degree16_label": 16,
+      "degree32_count": 8,
+      "degree16_count": 16,
+      "joint_count": 0
+    },
+    {
+      "norm": 21225473,
+      "degree32_label": 13212,
+      "degree16_label": 11,
+      "degree32_count": 8,
+      "degree16_count": 16,
+      "joint_count": 0
+    },
+    {
+      "norm": 22547969,
+      "degree32_label": 8213,
+      "degree16_label": 2,
+      "degree32_count": 8,
+      "degree16_count": 16,
+      "joint_count": 0
+    }
+  ],
+  "degree64_calls": 0,
+  "first_unexcluded_in_interval": null,
+  "cofactor_norm_lower": 25000001,
+  "squared_minimum_lower": 1197304,
+  "transcript_sha256": "a753ae8fe86a1a37a2fa8fad089d76eb7eccb35974f3028f800c9e7e4f7021f0",
+  "class_scan_seconds": 270.732,
+  "incremental_seconds": 271.386,
+  "platform": "macOS-26.4.1-arm64-arm-64bit-Mach-O"
+}
