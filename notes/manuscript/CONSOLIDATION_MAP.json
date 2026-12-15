@@ -652,7 +652,7 @@
   ],
   "generated_by": "code/build/consolidate_reference.py",
   "generated_input_sha256": "a9fa2052ecd5f6582d50ccbe26fb84f1ddc55ed07f0e4a359a2d9cbbd6776546",
-  "generated_output_sha256": "9b9d21dc3590660a7f08bcdbf4e3dff1c6e2d7a24383247f3aa0582a78b1d296",
+  "generated_output_sha256": "1d3b858fb7e958c08fe9a3c5b1f238228c469eca18f08924d69940e8226b32bb",
   "label_crosswalk": [
     {
       "chapter": "decoding-theory",
@@ -2147,14 +2147,14 @@
     {
       "bibliography_keys": [],
       "body_owner": "decoding-theory",
-      "bytes": 46302,
+      "bytes": 47035,
       "original_labels": [
         "sec:checks",
         "bench:darmstadt"
       ],
       "proof_environments": 0,
       "sections": 2,
-      "sha256": "1d49438bc2ddb2db85bdc2ff4defccf78a26fc345d6808182eded2743039c011",
+      "sha256": "89d7dab8eb49661b6d308877c70e4f413087705bbe03c49884b64f70e3340ae7",
       "source": "notes/manuscript/src/dyadic-decoding/ideal-evidence.tex",
       "used_by": [
         "decoding-theory",
@@ -2733,7 +2733,7 @@
         "code-haviv-regev"
       ],
       "body_owner": "code-lattices",
-      "bytes": 60014,
+      "bytes": 60333,
       "original_labels": [
         "thm:code-isometry",
         "thm:main",
@@ -2751,7 +2751,7 @@
       ],
       "proof_environments": 9,
       "sections": 7,
-      "sha256": "fee997a4ce0f27c38d40d126abc5cbb49e924b25ae6f7f9e3cf947befafbb169",
+      "sha256": "9a404c1340996695d19eeaf64a0ede89f4de97fca9dc0caba18a4cbefda33144",
       "source": "notes/manuscript/src/hidden-code-lattices/shortest-vectors-without-the-coordinates.tex",
       "used_by": [
         "code-lattices"

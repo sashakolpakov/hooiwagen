@@ -1,0 +1,51 @@
+{
+  "joint_rows": [
+    "ORDER 21121 5406977 3871224",
+    "ACTIONS 16884 14",
+    "BASE 23525401537537 512 17507170818042 1157 14 8160 1",
+    "BASE 95233 512 48842 2887 0 11325 0",
+    "BASE 1253377 512 1183539 12961 12 11198 13",
+    "BASE 1340929 512 559640 3304 7 2382 9",
+    "BASE 7534081 512 4224392 2382 7 1794 9",
+    "BASE 14126081 512 12375753 13593 4 19069 10",
+    "BASE 14545409 512 11920260 1794 8 3160 3",
+    "DONE"
+  ],
+  "scope": "Nonzero original words in the unique order-23525401537537 enlargement of Gauraha\u2019s shorter principal ideal in the rank-256 seed-zero challenge.",
+  "archive_sha256": "2fe04158a01f3ae7aab9941568aca81aa60396c28301a9b39545915f82594fc1",
+  "result": {
+    "official_sha256": "c33b9817dc9763cab77f6bd3f778c2558da25ea335d428f44eb6766363814f71",
+    "word_sha256": "bc7a2961fb3cf5a6d227ded350616f27a03ce3087e3953d20d6c013f1feacdee",
+    "prime_index": 23525401537537,
+    "root_at_prime": 5854607419493,
+    "candidate_norms": 4294,
+    "paired_cases": [
+      {
+        "prime": 95233,
+        "joint_orientations": 0
+      },
+      {
+        "prime": 1253377,
+        "joint_orientations": 0
+      },
+      {
+        "prime": 1340929,
+        "joint_orientations": 0
+      },
+      {
+        "prime": 7534081,
+        "joint_orientations": 0
+      },
+      {
+        "prime": 14126081,
+        "joint_orientations": 0
+      },
+      {
+        "prime": 14545409,
+        "joint_orientations": 0
+      }
+    ],
+    "cofactor_lower": 17049090,
+    "neighbor_squared_lower": 328385308
+  }
+}

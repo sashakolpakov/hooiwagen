@@ -410,11 +410,22 @@ lies in this ideal, then \((z)\subset J_t\) and
 is cyclic. A word through 31,360,003 therefore has order greater
 than \(2^{457}\) modulo \(yR\). For \(xR\) the odd part is cyclic
 and the 2-part is \((\mathbb Z/2)^3\), giving order greater than
-\(2^{452}\). For example, enlarging \(xR\) by its subgroup of
-order 23,525,401,537,537 gives a squared minimum of at least
-288,327,491 by the index alone. Enumeration at the packing cap
-independently returned only zero after 4,666 nodes.
-\href{https://github.com/sashakolpakov/hooiwagen/blob/main/code/experiments/coefficient-prime-panels/darmstadt/benchmarks/prime_neighbor.py}{Index certificate and complete enumeration.}
+\(2^{452}\). For the enlargement of \(xR\) by its subgroup of order
+\(p=23{,}525{,}401{,}537{,}537\), the index alone gives 288,327,491.
+The prime \(p\) divides \(|N(x)|\) exactly once and does not divide
+\([R:I]\). Thus a unique degree-one prime \(Q\) over \(p\) divides
+\((x)\), and the enlargement is \(J=(x)Q^{-1}\).
+For \(0\ne z\in J\), write \((z)=JA\). The cofactor ideal \(A\)
+must have the class of \(Q\) in both norm projections.
+Up to norm 17,049,089 there is room for at most one odd prime factor,
+since the smallest possible odd prime-ideal norm is 7,681.
+The dyadic prime is principal, whereas the degree-32 class of \(Q\)
+is nonzero (label 1,157 up to conjugacy). Of 4,294 possible odd prime-ideal
+norms, six pass the degree-32 test. None has an orientation giving
+the required class in both degrees 32 and 16. Hence
+\(q(z)^{128}\ge 17{,}049{,}090\,|N(x)|/p\), giving a squared
+minimum of at least \textbf{328,385,308} in this intermediate ideal.
+\href{https://github.com/sashakolpakov/hooiwagen/blob/main/code/experiments/coefficient-prime-panels/darmstadt/benchmarks/rank_scaling_transfer.py}{Class certificates and exact endpoint replay.}
 
 A second classical comparison counts exact rank-256 closest-vector calls.
 Odd index identifies \(I/2I\) with binary coefficient strings. A Voronoi

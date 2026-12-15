@@ -87,3 +87,15 @@ if __name__ == "__main__":
             for plus, minus in words:
                 check_witness(p, k, plus, minus)
             print(f"p={p} distinct_signed_affine_words={len(words)}")
+
+    # Delete 4 from a full fibre of D_4(X,1) over F_19.
+    p = 19
+    values = [(x**3 + 4*x*x + 12*x + 10) % p for x in range(p)]
+    for x, value in enumerate(values):
+        assert ((x - 4) * value - (x**4 - 4*x*x - 2)) % p == 0
+    assert values[4] == (4 * 4**3 - 8 * 4) % p
+    first = [x for x, value in enumerate(values) if value == 0]
+    second = [x for x, value in enumerate(values) if value == 10]
+    assert first == [8, 11, 15] and second == [0, 5, 10]
+    check_witness(p, 3, first, second)
+    print("secant p=19 k=3 center=4 norm2=6")
