@@ -77,6 +77,31 @@ def collect(lines, prime, bound):
     }
 
 
+def class_scan(prime, root, bound, after=0, timeout=600):
+    body = (HERE/"verify.gp").read_text()
+    header = f"""default(parisizemax,1200000000);
+default(parisize,200000000);
+pp={prime}; aa={root}; bound={bound}; after_norm={after};
+if(!isprime(pp), error("original index must be prime"));
+print("PRIME verified");
+"""
+    run = subprocess.run(["gp", "-fq"], input=header + body, text=True,
+                         capture_output=True, timeout=timeout, check=True)
+    errors = [s for s in run.stderr.splitlines() if s.strip() and "Warning:" not in s]
+    if errors:
+        raise RuntimeError("\n".join(errors))
+    lines = run.stdout.strip().splitlines()
+    assert "PRIME verified" in lines
+    order_rows = [s.split()[1:] for s in lines if s.startswith("ORDER ")]
+    assert len(order_rows) == 1
+    h, auxiliary, residue = map(int, order_rows[0])
+    assert (h, auxiliary) == (21121, 5406977) and 1 < residue < auxiliary
+    assert any(s.startswith("TARGET ") for s in lines)
+    if not any(s.startswith("SECOND ") for s in lines):
+        raise RuntimeError("Missing second field")
+    return lines, h, residue
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("instance", type=Path)
@@ -90,34 +115,14 @@ def main():
         raise ValueError("This benchmark handles at most one odd prime factor")
     start = time.monotonic()
     prime, root = original_prime(args.instance)
-    body = (HERE/"verify.gp").read_text()
-    header = f"""default(parisizemax,1200000000);
-default(parisize,200000000);
-pp={prime}; aa={root}; bound={args.bound};
-if(!isprime(pp), error("original index must be prime"));
-print("PRIME verified");
-"""
-    run = subprocess.run(["gp", "-fq"], input=header + body, text=True,
-                         capture_output=True, timeout=args.timeout, check=True)
-    errors = [s for s in run.stderr.splitlines() if s.strip() and "Warning:" not in s]
-    if errors:
-        raise RuntimeError("\n".join(errors))
-    lines = run.stdout.strip().splitlines()
-    assert "PRIME verified" in lines
-    order_rows = [s.split()[1:] for s in lines if s.startswith("ORDER ")]
-    assert len(order_rows) == 1
-    h, auxiliary, residue = map(int, order_rows[0])
-    assert (h, auxiliary) == (21121, 5406977) and 1 < residue < auxiliary
-    assert any(s.startswith("TARGET ") for s in lines)
-    if not any(s.startswith("SECOND ") for s in lines):
-        raise RuntimeError("Missing second field")
+    lines, h, residue = class_scan(prime, root, args.bound, timeout=args.timeout)
     result = collect(lines, prime, args.bound)
     result.update(certified_generator_order=h, auxiliary_nonpower_residue=residue,
                   elapsed_seconds=round(time.monotonic()-start, 3),
                   platform=platform.platform(),
-                  gp_sha256=hashlib.sha256(body.encode()).hexdigest())
+                  gp_sha256=hashlib.sha256((HERE/"verify.gp").read_bytes()).hexdigest())
     if args.rows:
-        args.rows.write_text(run.stdout)
+        args.rows.write_text("\n".join(lines) + "\n")
     print(json.dumps(result, indent=2))
 
 

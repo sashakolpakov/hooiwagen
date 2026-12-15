@@ -1,0 +1,63 @@
+{
+  "official_sha256": "c33b9817dc9763cab77f6bd3f778c2558da25ea335d428f44eb6766363814f71",
+  "class_script_sha256": "92acd5d362d3bdb44ee75859ef70aba3aff5f4fd65cde06f4fcf463be3f35230",
+  "first_screen": {
+    "official_sha256": "c33b9817dc9763cab77f6bd3f778c2558da25ea335d428f44eb6766363814f71",
+    "candidate_norm_ceiling": 20000000,
+    "initial_only_degree32_survivor": 2767361,
+    "checked_prime_power_norms": 4294,
+    "joint_orientation_tests": [
+      "JOIN 2767361 1 8 16 0 []",
+      "JOIN 4979713 5 8 16 0 []",
+      "JOIN 7459841 9 8 16 0 []",
+      "JOIN 7485953 2 8 16 0 []",
+      "JOIN 9023489 8 8 16 0 []",
+      "JOIN 16410113 13 8 16 0 []",
+      "JOIN 17049089 9 8 16 4 [99, 227, 355, 483]"
+    ],
+    "first_remaining_cofactor_norm_within_ceiling": 17049089,
+    "cofactor_norm_lower": 17049089,
+    "squared_minimum_lower": 1193729,
+    "candidates_sha256": "0b8a141f0c526724075dfa0b6a6c3e11451ab8d39b37ec2be4e1ee37ea997552"
+  },
+  "primitive_512th_root": 10657815,
+  "surviving_exponents": [
+    99,
+    227,
+    355,
+    483
+  ],
+  "contractions": [
+    {
+      "exponent_mod_256": 99,
+      "field_degree": 64,
+      "decompressed_basis_sha256": "fc7e332a978318b298d4002a9401080b0aefd6004e7fd69f739aaed8d3040fc1",
+      "gram_determinant": 9223372036854775808,
+      "nodes": 20021,
+      "nonzero_count": 0,
+      "wall_basis_check_seconds": 4.455,
+      "wall_unit_ball_seconds": 1.16
+    },
+    {
+      "exponent_mod_256": 227,
+      "field_degree": 64,
+      "decompressed_basis_sha256": "fc16ce244c20d465c7b0301fc90fcd78d930dac9fd209fc9c202f3debd221d6b",
+      "gram_determinant": 9223372036854775808,
+      "nodes": 26323,
+      "nonzero_count": 0,
+      "wall_basis_check_seconds": 4.783,
+      "wall_unit_ball_seconds": 1.631
+    }
+  ],
+  "continuation_start_exclusive": 17049089,
+  "continuation_end_inclusive": 20000000,
+  "continuation_rows": 691,
+  "continuation_rows_sha256": "de738bd8e948eb9bf95f5cebc5601e6a0231dabc8b162f283b92272138dbbaa9",
+  "cofactor_norm_lower": 20000001,
+  "squared_minimum_lower": 1195219,
+  "first_screen_seconds": 432.613,
+  "replay_contractions_seconds": 12.031,
+  "continuation_seconds": 98.116,
+  "end_to_end_seconds": 542.759,
+  "platform": "macOS-26.4.1-arm64-arm-64bit-Mach-O"
+}

@@ -1460,7 +1460,7 @@ These times cover search alone. At such small squared lengths the
 direct support search has few coefficients to assign.
 \href{https://github.com/sashakolpakov/hooiwagen/blob/main/code/experiments/coefficient-prime-panels/prime-low-controls.json}{Four low-height controls.}
 
-\paragraph{Official Darmstadt ideals.}
+\paragraph{Official Darmstadt ideals.}\phantomsection\label{bench:darmstadt}
 For seed zero and cyclotomic index twice the rank, each complete-shell
 count includes both signs. Wall times are in seconds on an Apple M5.
 The two counters used the same squared cap. The one-vector
@@ -1496,9 +1496,35 @@ the integer traversal.
 \href{https://github.com/sashakolpakov/hooiwagen/blob/main/code/experiments/coefficient-prime-panels/darmstadt/README.md}{Inputs, run records and reproduction instructions.}
 \href{https://github.com/sashakolpakov/hooiwagen/blob/main/code/experiments/coefficient-prime-panels/darmstadt/shortest-vectors.json.gz}{Complete signed vector lists.}
 
-At rank 256 the coefficient
-norm and two compatible ideal-class tests give a floor of
-\(1{,}193{,}729\). The packing upper bound is \(33{,}499{,}932\).
+At rank 256 let \(I\) denote the challenge ideal of index \(P\). For a
+nonzero \(x\in I\), the integral ideal \(A=(x)I^{-1}\) satisfies
+\(q(x)^{128}\ge P N(A)\) by the arithmetic--geometric mean inequality.
+Up to norm \(20{,}000{,}000\) a cofactor has at most one odd prime
+factor, since the smallest odd prime-ideal norm is \(7{,}681\).
+The dyadic prime is principal, whereas the class of \(I\) has nontrivial
+image under the relative norm to the degree-32 subfield. Class tests
+in degrees 16 and 32 leave
+four choices for the odd factor, all of norm \(17{,}049{,}089\).
+Taking the relative norm of its product with \(I\) to the degree-64 field
+\(\mathbb Q(z-z^{-1})\), where \(z=\zeta_{512}^2\), gives just two
+ideals \(J\). If \(J=(g)\), the fractional
+ideal \(J/\bar J\) contains \(g/\bar g\), whose squared conjugate
+magnitudes average to one. Exact enumeration of both closed unit balls
+found only zero. Thus \(N(A)\ge20{,}000{,}001\) and
+\(q(x)\ge1{,}195{,}219\). Packing gives the upper bound \(33{,}499{,}932\).
+
+Every nonzero word \(x\) through this upper bound generates
+\(K=\mathbb Q(\zeta_{512})\), and \(x\bar x\) generates its real subfield.
+Indeed, the ideal is the kernel of evaluation modulo
+\(P\ge 2^{2559}\). Evaluation remains onto on the integers of any
+subfield \(F\), since integer constants represent every residue.
+For a nonzero element of that kernel, \(P\) therefore divides its
+absolute field norm from \(F\). If \(x\) lies in a proper subfield of
+degree \(d\le128\), the arithmetic--geometric mean inequality on its
+squared conjugates gives \(q(x)\ge P^{2/d}\). If \(x\bar x\) lies in
+a proper subfield of the real field, its degree is at most 64 and its
+conjugates are positive, so their average \(q(x)\) is at least
+\(P^{1/64}\). Both lower bounds exceed \(10^{12}\).
 \href{https://github.com/sashakolpakov/hooiwagen/blob/main/code/experiments/coefficient-prime-panels/README.md#darmstadt-challenge-ideals}{Original inputs, certificates and replay instructions.}
 
 The original norms and the orbit inequalities are checked in integer or rational arithmetic. The ideal theorem takes an ordinary power-basis ideal as input. The uniform quasipolynomial complexity of exact SVP for unrestricted fixed-rank modules over the same rings remains open.

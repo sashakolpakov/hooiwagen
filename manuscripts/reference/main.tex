@@ -211,7 +211,7 @@ shell lies farther out is the open question.
 
 \textbf{Where to begin.}
 \hyperref[introduction-and-theorem-statements]{Chapter 1} states
-Theorems A--D. For the ordinary integral algorithm, read
+Theorems A--E. For the ordinary integral algorithm, read
 \hyperref[integral-lattices-boolean-projections-and-the-finite-group-behind-the-decoder]{Chapters
 2--6}. For decoding with a cyclotomic mark,
 \hyperref[canonical-filtration-vanishing-equations-and-the-quantum-sampling-interface]{Chapter
@@ -224,10 +224,10 @@ theorem in Section 19H} and the
 bound in Section 19I}.
 \hyperref[o.-exact-shortest-word-search-on-a-calibrated-score-graph]{Section
 19O} specifies the additional hypothesis for exact search. For
-measurements go directly to \hyperref[practical-evidence]{Practical
-evidence} below or to the
-\hyperref[ref:decoding-theory:sec:experiments]{benchmark comparisons in
-Section 48.8}.
+measurements, see \hyperref[practical-evidence]{Practical evidence}, the
+\hyperref[ref:decoding-theory:bench:darmstadt]{Darmstadt comparison} and
+the \hyperref[ref:decoding-theory:sec:experiments]{decoding experiments
+in Section 48.8}.
 
 \section{What is established}\label{what-is-established}
 
@@ -254,14 +254,13 @@ Unconditional quasipolynomial quantum algorithm; this is not arbitrary
 shortest-vector recovery.
 \href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/advent-2026-working/INTRODUCTION.md\#unconditional-results-and-the-separate-coverage-premise}{Theorem
 A} \\
-Every fixed-rank cyclotomic module, arbitrary rational invariant metric
-and rational target & Complete closed affine ball at squared radius
-\(C s_1\), including every boundary tie and certified empty lists &
-Zero-error expected quantum time at fixed rank and radius multiplier.
-The bounded-time version has declared confidence. For every fixed
-\(r,C\), time \(2^{O_{r,C}(\log^2(2n))}\operatorname{poly}_r(\beta)\).
-The least canonical squared slope is \(s_1\). No favorable ideal class,
-free basis, or supplied shortest word is assumed.
+Fixed native rank \(r\), rational invariant metric and rational center &
+Complete affine list through any rational squared radius \(B\le C s_1\),
+including boundary ties and empty lists & For fixed \(C\), the certified
+algorithm takes expected time
+\(2^{O_{r,C}(\log^2(2n))}\beta^{O_{r,C}(1)}\). With bounded error the
+time is \(2^{O_{r,C}(\log^2(2n))}\operatorname{poly}_r(\beta)\), with
+the polynomial exponent independent of \(C\).
 \href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/advent-2026-working/INTRODUCTION.md\#unconditional-results-and-the-separate-coverage-premise}{Theorem
 C} \\
 Every fixed-rank cyclotomic module & Length approximation \(o_r(n)\) for
@@ -275,12 +274,6 @@ guarantee.
 D} \\
 \end{longtable}
 }
-
-For the zero-error version of Theorem C the original-height factor is
-\(\beta^{O_{r,C}(1)}\). The algorithm certifies its intermediate
-filtrations and replays all branches, including those returning no word.
-The height-uniform bounded-time version retains the displayed
-\(\operatorname{poly}_r(\beta)\) factor.
 
 At fixed rank the zero-error list gives the full first shell when an
 integral native frame has Gram--Schmidt squared lengths at most a fixed
@@ -468,7 +461,11 @@ distinct secants through a rational point gives a shortest divisor by
 cancellation of that point. The classification by ratios of lines makes
 this an exhaustive list of \((q^3+1)q^2(q^2-1)\) words. The two supports
 determine their lines and hence their common point, so every word occurs
-once.
+once. For norm--trace curves of extension degree at least three,
+supplying at least two complete finite fibers suffices. The ordered
+differences of those fiber indicators give the entire shell.
+\href{https://github.com/sashakolpakov/hooiwagen/blob/main/notes/REPOSITORY_AUDIT.md\#complete-fibers-of-algebraic-curves}{Norm--trace
+count and proof} ·
 \href{https://www1.cmc.edu/pages/faculty/lenny/papers/lattices_hermitian.pdf\#page=7}{Minimum
 theorem} ·
 \href{https://www1.cmc.edu/pages/faculty/lenny/talks/oberwolfach_2016.pdf\#page=21}{Classification
@@ -481,7 +478,7 @@ at least nine primes and 512 slots. At finite degrees below its label
 threshold the specified fallback enumerates residue classes by ordinary
 closest-vector calls. On the public Darmstadt rank-256 instance the
 packing radius satisfies \(B<32s_1\). With the proved floor
-\(L=1{,}193{,}729\), the inequality \(11^2 L>4B\) permits one
+\(L=1{,}195{,}219\), the inequality \(11^2 L>4B\) permits one
 closest-vector call in each coset modulo 11. That still costs
 \(11^{256}\) calls in this implementation.
 
@@ -510,10 +507,11 @@ White. In the
 M5 comparison}, the orbit search certified all 128 in 179.16 seconds,
 and the Euclidean fplll counter reached a 600-second search limit after
 a separate 2.31-second basis selection. At rank 256, conductor 512, seed
-zero, the certified interval is \textbf{1,193,729 to 33,499,932}. The
-lower endpoint combines ideal classes in two subfields. The upper
-endpoint is a packing guarantee. The public Huiwen Jia vector has
-squared length 731,054,363. Exact search on this instance remains open.
+zero, the certified interval is \textbf{1,195,219 to 33,499,932}. Two
+ideal-class tests and a unit-ball test in a third subfield exclude every
+cofactor norm through 20,000,000. The upper endpoint is a packing
+guarantee. The public Huiwen Jia vector has squared length 731,054,363.
+Exact search on this instance remains open.
 \href{https://github.com/sashakolpakov/hooiwagen/blob/main/code/experiments/coefficient-prime-panels/README.md\#darmstadt-challenge-ideals}{Certificates,
 timing boundaries and official inputs}
 
@@ -37756,7 +37754,7 @@ These times cover search alone. At such small squared lengths the
 direct support search has few coefficients to assign.
 \href{https://github.com/sashakolpakov/hooiwagen/blob/main/code/experiments/coefficient-prime-panels/prime-low-controls.json}{Four low-height controls.}
 
-\paragraph{Official Darmstadt ideals.}
+\paragraph{Official Darmstadt ideals.}\phantomsection\hypertarget{ref:decoding-theory:bench:darmstadt}{}\label{ref:decoding-theory:bench:darmstadt}
 For seed zero and cyclotomic index twice the rank, each complete-shell
 count includes both signs. Wall times are in seconds on an Apple M5.
 The two counters used the same squared cap. The one-vector
@@ -37792,9 +37790,35 @@ the integer traversal.
 \href{https://github.com/sashakolpakov/hooiwagen/blob/main/code/experiments/coefficient-prime-panels/darmstadt/README.md}{Inputs, run records and reproduction instructions.}
 \href{https://github.com/sashakolpakov/hooiwagen/blob/main/code/experiments/coefficient-prime-panels/darmstadt/shortest-vectors.json.gz}{Complete signed vector lists.}
 
-At rank 256 the coefficient
-norm and two compatible ideal-class tests give a floor of
-\(1{,}193{,}729\). The packing upper bound is \(33{,}499{,}932\).
+At rank 256 let \(I\) denote the challenge ideal of index \(P\). For a
+nonzero \(x\in I\), the integral ideal \(A=(x)I^{-1}\) satisfies
+\(q(x)^{128}\ge P N(A)\) by the arithmetic--geometric mean inequality.
+Up to norm \(20{,}000{,}000\) a cofactor has at most one odd prime
+factor, since the smallest odd prime-ideal norm is \(7{,}681\).
+The dyadic prime is principal, whereas the class of \(I\) has nontrivial
+image under the relative norm to the degree-32 subfield. Class tests
+in degrees 16 and 32 leave
+four choices for the odd factor, all of norm \(17{,}049{,}089\).
+Taking the relative norm of its product with \(I\) to the degree-64 field
+\(\mathbb Q(z-z^{-1})\), where \(z=\zeta_{512}^2\), gives just two
+ideals \(J\). If \(J=(g)\), the fractional
+ideal \(J/\bar J\) contains \(g/\bar g\), whose squared conjugate
+magnitudes average to one. Exact enumeration of both closed unit balls
+found only zero. Thus \(N(A)\ge20{,}000{,}001\) and
+\(q(x)\ge1{,}195{,}219\). Packing gives the upper bound \(33{,}499{,}932\).
+
+Every nonzero word \(x\) through this upper bound generates
+\(K=\mathbb Q(\zeta_{512})\), and \(x\bar x\) generates its real subfield.
+Indeed, the ideal is the kernel of evaluation modulo
+\(P\ge 2^{2559}\). Evaluation remains onto on the integers of any
+subfield \(F\), since integer constants represent every residue.
+For a nonzero element of that kernel, \(P\) therefore divides its
+absolute field norm from \(F\). If \(x\) lies in a proper subfield of
+degree \(d\le128\), the arithmetic--geometric mean inequality on its
+squared conjugates gives \(q(x)\ge P^{2/d}\). If \(x\bar x\) lies in
+a proper subfield of the real field, its degree is at most 64 and its
+conjugates are positive, so their average \(q(x)\) is at least
+\(P^{1/64}\). Both lower bounds exceed \(10^{12}\).
 \href{https://github.com/sashakolpakov/hooiwagen/blob/main/code/experiments/coefficient-prime-panels/README.md#darmstadt-challenge-ideals}{Original inputs, certificates and replay instructions.}
 
 The original norms and the orbit inequalities are checked in integer or rational arithmetic. The ideal theorem takes an ordinary power-basis ideal as input. The uniform quasipolynomial complexity of exact SVP for unrestricted fixed-rank modules over the same rings remains open.

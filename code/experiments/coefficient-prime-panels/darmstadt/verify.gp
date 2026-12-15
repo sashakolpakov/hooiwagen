@@ -1,5 +1,6 @@
 \\ Caller supplies pp, aa, the official prime and residue root, and bound.
 \\ All ideal operations below refer to the full ring of integers of F.
+if(type(after_norm)!="t_INT",after_norm=0);
 setrand(1);
 f=minpoly(Mod('y-1/'y,polcyclo(128,'y)),'x);
 b=bnfinit(f,1);
@@ -59,6 +60,7 @@ forprime(p=3,sqrtint(bound),fk=znorder(Mod(p,512));if(fk>1&&p^fk<=bound,listput(
 cases=vecsort(Vec(ls),1);cnt=0;firstpass=0;
 {for(i=1,#cases,
   Q=cases[i][1]; fk=cases[i][2]; p=cases[i][3];
+  if(Q<=after_norm,next);
   if(fk==1,
     rt=znprimroot(p)^((p-1)/128); M=idealhnf(b,p,Mod(x-lift(rt-1/rt),b.pol));fd=1,
     M=idealprimedec(b,p)[1];fd=M.f;M=idealhnf(b,M));
@@ -73,6 +75,8 @@ cases=vecsort(Vec(ls),1);cnt=0;firstpass=0;
       n32+=hit32;n16+=hit16;nboth+=hit32&&hit16;
       if(hit32&&hit16,listput(winner,lift(Mod((-1)^j,512)*Mod(5,512)^e)))));
     print("JOIN ",Q," ",c16," ",n32," ",n16," ",nboth," ",Vec(winner));
+    if(nboth,toproot=znprimroot(p)^((p-1)/512);
+      if(toproot^4!=rt,error("inconsistent top root"));print("ROOT ",Q," ",lift(toproot)));
     yes=nboth>0);
   print("ROW ",Q," ",p," ",fk," ",fd," ",c," ",yes);
   if(yes,firstpass=Q;break);
