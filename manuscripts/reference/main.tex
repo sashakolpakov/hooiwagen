@@ -477,7 +477,7 @@ the
 quantum construction} uses at least nine primes and 512 slots. The
 official rank-256 Darmstadt ideal \(I\) falls in its ordinary
 closest-vector fallback. The Blichfeldt cap \(33{,}499{,}932\) lies
-below \(32s_1\). At the radial packing cap \(B=31{,}224{,}415\), the
+below \(32s_1\). At the radial packing cap \(B=31{,}197{,}725\), the
 identity \(s_1=P^{1/128}\) gives \(29s_1<B<30s_1\). The squared minimum
 is at least \(L=1{,}440{,}001\), and \(86L\le4B<87L\). Multiplication by
 \((1+\sqrt{-2})(5+2i)\) has squared scale 87 at every embedding. Two
@@ -509,26 +509,28 @@ C++ benchmarks} ·
 \href{https://github.com/sashakolpakov/hooiwagen/blob/main/code/experiments/coefficient-prime-panels/README.md}{Prime-ideal
 certificates}
 
-On the official seed-zero rank-64 ideal the squared minimum is
-\textbf{4,906,283}. The complete first shell consists of the 128 signed
-rotations of Walter White's public word. On seed two the same orbit
-count occurs at \textbf{4,832,793}. At ranks 128, 256, 512 and 1,024 the
-respective seed-zero intervals for the squared minimum are
-\textbf{{[}2,090,001, 8,757,825{]}}, \textbf{{[}1,440,001,
-31,224,415{]}}, \textbf{{[}1,148,293, 59,563,979{]}} and
-\textbf{{[}1,091,593, 115,503,388{]}}. The 2013 submission attains the
-first upper endpoint, and its 256 signed rotations form the complete
-shell in a four-factor enlargement of its principal ideal. At the
-separately tested squared radii 31,238,506, 59,577,660 and 115,516,807,
-integrated packing proves at least 129, 87,382 and 18,280,805,147 signed
-rotation orbits, respectively. At rank 256, Niharika Gauraha's verified
-word has squared length 601,161,490. The original twelve rank-256
-sections across ranks 512 and 1,024 have eleven certified first shells
-and one open minimum. On the two rank-512 inputs, eight further
-saturated rank-256 sections and 128 saturated rank-192 sections have
-complete first shells. All four ambient minima remain open.
-\href{https://github.com/sashakolpakov/hooiwagen/blob/main/code/experiments/coefficient-prime-panels/darmstadt/README.md\#official-ranks-512-and-1024}{Original
-inputs, timings and proof records}
+On the official rank-64 ideals the complete first shells have 128 signed
+vectors at squared lengths \textbf{4,906,283} on seed zero and
+\textbf{4,832,793} on seed two. On the prime-conductor inputs at ranks
+58 and 60 each shortest shell is a single antipodal pair. At rank 60 the
+HNF-only search certified the optimum \textbf{4,363,319} in 23.65 CPU
+seconds, also attained by rotating Christopher Smith's listed word. At
+ranks 128, 256, 512 and 1,024 the seed-zero squared-minimum intervals
+are \textbf{{[}2,165,001, 8,757,825{]}}, \textbf{{[}1,440,001,
+31,197,725{]}}, \textbf{{[}1,149,445, 59,538,486{]}} and
+\textbf{{[}1,091,849, 115,478,643{]}}. The 2013 rank-128 submission
+attains its upper endpoint. At rank 256 the shortest exhibited word is
+\textbf{467,271,775}, improving Gauraha's public \textbf{601,161,490}.
+The other three upper endpoints follow from packing. At the larger
+squared radii 31,238,506, 59,577,660 and 115,516,807 the respective
+ideals contain at least 129, 87,382 and 18,280,805,147 signed rotation
+orbits.
+\href{https://github.com/sashakolpakov/hooiwagen/blob/main/code/experiments/coefficient-prime-panels/darmstadt/benchmarks/non-dyadic/README.md}{Exact
+small shells} ·
+\href{https://github.com/sashakolpakov/hooiwagen/blob/main/code/experiments/coefficient-prime-panels/darmstadt/benchmarks/attained-words-dec16/README.md}{Original
+signed words and credits} ·
+\href{https://github.com/sashakolpakov/hooiwagen/blob/main/code/experiments/coefficient-prime-panels/darmstadt/benchmarks/whole-ideal-current.json}{Whole-input
+certificates}
 
 OpenAI Codex assisted with the mathematical arguments, drafting and
 computational checks in this volume.
@@ -37815,6 +37817,18 @@ exact rank-16 search.
 \href{https://github.com/sashakolpakov/hooiwagen/blob/main/code/experiments/coefficient-prime-panels/darmstadt/benchmarks/multi-evaluation/README.md}{Defining equations, full HNFs and shell replay.}
 
 \paragraph{Official Darmstadt ideals.}\phantomsection\hypertarget{ref:decoding-theory:bench:darmstadt}{}\label{ref:decoding-theory:bench:darmstadt}
+On the rank-256, conductor-512, seed-zero input, our vector has squared
+length \(467{,}271{,}775\). The shortest vector listed for this input
+on 16 December 2026 was Niharika Gauraha's \(601{,}161{,}490\).
+This saves 22.27\% in squared length and 11.84\% in Euclidean length.
+Signed rotations preserve length here, so the new vector lies in a
+different orbit. Reduction and sieving emitted it in about 253 CPU seconds
+on a prepared 134-row section. The listing gives no comparable time.
+Its global optimality is open. At rank 60, conductor 61, a search from
+the organizer basis took 23.65 CPU seconds to prove the exact minimum \(4{,}363{,}319\).
+A rotation of Christopher Smith's listed \(4{,}434{,}614\) also attains it.
+\href{https://github.com/sashakolpakov/hooiwagen/blob/main/code/experiments/coefficient-prime-panels/darmstadt/benchmarks/standings/README.md}{Dated standings and original-coordinate comparison.}
+
 For seed zero and cyclotomic index twice the rank, each complete-shell
 count includes both signs. Wall times are in seconds on an Apple M5.
 The two counters used the same squared cap. The one-vector
@@ -37878,12 +37892,12 @@ reached only zero. A second basis retaining 41 of the public rotations
 produced 98 verified signed rotations in 229,142,528 nodes. Both trees
 were unfinished. The 2013 SVP submission by Ishiguro, Kiyomoto,
 Miyake and Takagi gives a word \(x\) of squared length 8,757,825 on
-the same input. A complete profile search through 2,155,000 puts the full
-seed-zero minimum in \([2{,}155{,}001,8{,}757{,}825]\). An independent
-replay checked 10,856,829 proposed extensions. On seed one, a
-38-stage exclusion and a verified signed vector give the interval
-\([1{,}760{,}001,15{,}030{,}063]\).
-\href{https://github.com/sashakolpakov/hooiwagen/blob/main/code/experiments/coefficient-prime-panels/darmstadt/benchmarks/whole-ideal-dec16-1724.json}{Terminal records and input hashes.}
+the same input. The full squared-minimum intervals on seeds zero and one
+are \([2{,}165{,}001,8{,}757{,}825]\) and \([1{,}765{,}001,15{,}030{,}063]\).
+On seed zero two integral quadratic bounds on the same 96 coordinates
+exhausted 1,812,787,409 branches without a nonzero leaf. On seed one a
+relative-norm search excluded the last grade in 2,518,097 extensions.
+\href{https://github.com/sashakolpakov/hooiwagen/blob/main/code/experiments/coefficient-prime-panels/darmstadt/benchmarks/rank128-window/README.md}{Original-input replay and terminal records.}
 \href{https://github.com/sashakolpakov/hooiwagen/blob/main/code/experiments/coefficient-prime-panels/darmstadt/benchmarks/attained-words-dec16/README.md}{Signed upper bounds.}
 A 30-minute traversal on seed zero at
 the public upper endpoint returned 112 signed words before rotation
@@ -37967,19 +37981,13 @@ Summing these bounds over depths and adding the root includes prefixes
 with no feasible child. At \(B=31{,}360{,}003\) this gives fewer than
 \(2^{490}\) nodes on the block-40 basis derived from the official Hermite
 normal form, and fewer than \(2^{561}\) on the block-24 basis derived
-from Huiwen Jia's word. At the earlier Blichfeldt cap of \(33{,}499{,}932\),
-the bounds were \(2^{497}\) and \(2^{567}\). In a 20-minute trial on the
-first basis at that earlier cap, our integer search visited 90,894,336
-nodes and reached only zero. PARI's \texttt{qfminim} on the same basis
-and cap also used its 20-minute allowance without returning a count.
-The same happened when PARI received each integer Gram entry exactly
-in 256-bit binary-real form; that run reached enumeration. The machine
-was shared. The observed CPU times were 26.30 seconds for our kernel
-at its last sample and 64.32 and 58.59 seconds for the two PARI runs. The independent one-word
-searches on this basis returned squared lengths 1,086,260,965 with
-NTL BKZ-32 in 15 minutes and 1,641,452,310 with GaussSieve in
-14 minutes. The latter was already the shortest input row.
-\href{https://github.com/sashakolpakov/hooiwagen/blob/main/code/experiments/coefficient-prime-panels/darmstadt/README.md#rank-256-enumeration-bounds}{Bases, certified Gram--Schmidt lengths and replay.}
+from Huiwen Jia's word. At the earlier cap of \(33{,}499{,}932\) the respective bounds were
+\(2^{497}\) and \(2^{567}\). In 20 minutes on the first basis our
+integer search visited 90,894,336 nodes and reached only zero.
+Two PARI enumerations on that basis also reached the time limit.
+The published comparison records the Gram precision, CPU times
+and one-vector trials on the shared machine.
+\href{https://github.com/sashakolpakov/hooiwagen/blob/main/code/experiments/coefficient-prime-panels/darmstadt/README.md#rank-256-enumeration-bounds}{Bases, time limits and observed returns.}
 
 Rotation reduces the cost bound on the same full ideal. Let
 \(v_j\) be the orthonormal Gram--Schmidt directions of the block-40
@@ -38019,15 +38027,27 @@ and fitted weights give more than \(2^{337}\) surviving sign classes.
 This counts partial assignments, including ones with no short completion.
 \href{https://github.com/sashakolpakov/hooiwagen/blob/main/code/experiments/coefficient-prime-panels/darmstadt/benchmarks/enumeration_floor.py}{Exact determinant and state-count verification.}
 
+This comparison also yields a strict separation on the full rank-1,024
+inputs. At the seed-zero existence cap 115,478,643, an ordinary
+enumeration admits at least \(2^{8235}\) partial assignments at depth
+576 alone. Summing the weighted upper bounds over \emph{all} depths
+gives fewer than \(2^{8131}\) nodes. On seed one the respective bounds
+at 115,469,799 are \(2^{8321}\) at depth 560 and \(2^{8212}\) for the
+complete tree. The lower bounds price a Gaussian annulus on the same
+basis as the upper bounds. Both comparisons count nodes analytically.
+\href{https://github.com/sashakolpakov/hooiwagen/blob/main/code/experiments/coefficient-prime-panels/darmstadt/benchmarks/tree-cost/README.md}{Input geometry, annulus inequalities and independent prices.}
+
 Two public words give smaller rank-256 problems that we could finish.
 On December 15, Niharika Gauraha submitted \(x,y\in I\) of squared
 lengths \(601{,}161{,}490\) and \(655{,}135{,}883\), respectively.
 In the basis of the 256 rotations of \(x\), enumeration through \(q(x)\)
 found precisely its 512 signed rotations. The same test on \(y\) gave
-the same count. The two runs took 16.69 and 21.17 seconds through
-verification. PARI, given the same Gram matrices in 256-bit binary-real
-form with every entry checked against the integer input, returned the
-same 512 signed vectors in 125.31 and 262.66 seconds through verification.
+the same count. In a serial repeat from each generator and organizer basis,
+our search took 1.09 and 1.20 total CPU seconds through verification.
+PARI returned the identical sets in 4.94 and 10.91 CPU seconds.
+Wall times were 3.26 and 2.35 seconds for our search, and 15.52 and 30.56
+seconds for PARI. Our two executables took 1.84 CPU seconds to compile once.
+\href{https://github.com/sashakolpakov/hooiwagen/blob/main/code/experiments/coefficient-prime-panels/darmstadt/benchmarks/principal-timing.json}{Matched timing records.}
 Thus each word is shortest among \emph{all} its nonzero
 multiples in \(R=\mathbb Z[\zeta_{512}]\).
 The indices of \(xR\) and \(yR\) in \(I\) are their absolute norms
@@ -38049,8 +38069,8 @@ orbits of residues. Ten integral filters excluded 116 and four
 full-dimensional affine searches excluded the rest.
 \href{https://github.com/sashakolpakov/hooiwagen/blob/main/code/experiments/coefficient-prime-panels/darmstadt/benchmarks/rank256-enlargement/README.md}{Scalar residues and complete shell replay.}
 
-A later rank-256 search returned an original vector of squared length
-\(467{,}271{,}775\), improving Gauraha's \(601{,}161{,}490\) by 22.27\%.
+The full basis inherited Gauraha's two public words and two earlier
+project words of squared lengths 718,523,375 and 723,087,829.
 The first 134 rows of a verified full basis had a Blichfeldt upper bound
 of \(542{,}253{,}163\), below the incoming word of squared length
 \(546{,}724{,}354\). A pump-and-jump reduction of that section took
@@ -38131,22 +38151,10 @@ lies in this ideal, then \((z)\subset J_t\) and
 is cyclic. A word through 31,360,003 therefore has order greater
 than \(2^{457}\) modulo \(yR\). For \(xR\) the odd part is cyclic
 and the 2-part is \((\mathbb Z/2)^3\), giving order greater than
-\(2^{452}\). For the enlargement of \(xR\) by its subgroup of order
-\(p=23{,}525{,}401{,}537{,}537\), the index alone gives 288,327,491.
-The prime \(p\) divides \(|N(x)|\) exactly once and does not divide
-\([R:I]\). Thus a unique degree-one prime \(Q\) over \(p\) divides
-\((x)\), and the enlargement is \(J=(x)Q^{-1}\).
-For \(0\ne z\in J\), write \((z)=JA\). The cofactor ideal \(A\)
-must have the class of \(Q\) in both norm projections.
-Up to norm 17,049,089 there is room for at most one odd prime factor,
-since the smallest possible odd prime-ideal norm is 7,681.
-The dyadic prime is principal, whereas the degree-32 class of \(Q\)
-is nonzero (label 1,157 up to conjugacy). Of 4,294 possible odd prime-ideal
-norms, six pass the degree-32 test. None has an orientation giving
-the required class in both degrees 32 and 16. Hence
-\(q(z)^{128}\ge 17{,}049{,}090\,|N(x)|/p\), giving a squared
-minimum of at least \textbf{328,385,308} in this intermediate ideal.
-\href{https://github.com/sashakolpakov/hooiwagen/blob/main/code/experiments/coefficient-prime-panels/darmstadt/benchmarks/rank_scaling_transfer.py}{Class certificates and exact endpoint replay.}
+\(2^{452}\). For the order-\(23{,}525{,}401{,}537{,}537\) enlargement of \(xR\),
+the class test alone gave a squared floor of \(328{,}385{,}308\).
+The complete coset enumeration above gives its exact minimum \(601{,}161{,}490\).
+\href{https://github.com/sashakolpakov/hooiwagen/blob/main/code/experiments/coefficient-prime-panels/darmstadt/benchmarks/rank_scaling_transfer.py}{Class calculation.}
 
 A second classical comparison counts exact rank-256 closest-vector calls.
 Odd index identifies \(I/2I\) with binary coefficient strings. A Voronoi
@@ -38232,13 +38240,11 @@ $17{,}049{,}090P$. At fixed $q(x)\le B$ these two constraints put $H$
 in a ball about the constant $B^g$. Complete searches of the
 degree-64 real evaluation ideals give whole-input squared floors
 1,120,604 and 1,082,809 from this published cofactor alone.
-Stronger cofactor and signed profile tests raised the respective floors
-to 1,148,805 and 1,091,785. The corresponding seed-one floors are
-1,135,798 and 1,089,409. At rank 1,024 on seed zero, an initial search
-left 22,655 addresses. A continuation exhausted them in 13.47 further
-search CPU seconds, followed by 14.82 CPU seconds for independent verification.
-\href{https://github.com/sashakolpakov/hooiwagen/blob/main/code/experiments/coefficient-prime-panels/darmstadt/benchmarks/whole-ideal-dec16-1724.json}{Terminal records for the higher exclusions.}
-\href{https://github.com/sashakolpakov/hooiwagen/blob/main/code/experiments/coefficient-prime-panels/darmstadt/benchmarks/relative-profile/README.md}{Moment bound and compact degree-64 replay.}
+With the stronger cofactor bounds, signed inequalities on the child
+coordinates raise the floors at ranks 512 and 1,024 to 1,149,445 and
+1,091,849 on seed zero, and to 1,136,438 and 1,089,473 on seed one.
+\href{https://github.com/sashakolpakov/hooiwagen/blob/main/code/experiments/coefficient-prime-panels/darmstadt/benchmarks/whole-ideal-current.json}{Higher exclusions and verification records.}
+\href{https://github.com/sashakolpakov/hooiwagen/blob/main/code/experiments/coefficient-prime-panels/darmstadt/benchmarks/relative-profile/README.md}{Compact replay of the degree-64 bounds.}
 
 The original coefficient metric also rules out a simple way of
 entering the approximation leaderboard. For conductor \(m\), padding
@@ -38266,10 +38272,16 @@ one exact shortest-vector call on a coordinate section of rank 312
 or 604, respectively. The selected coordinates include the constant
 one, so the section also has covolume \(P\); the same certified
 spherical-code inequality in that dimension places a nonzero
-section word below the threshold. Our classical experiments instead
-certified that no qualifying word occupies just two residue classes
-of coefficient positions modulo 16 or 32, respectively. These checks
-exhausted all 120 and 496 pairs. The full-ideal shortest lengths remain open.
+section word below the threshold. A randomized classical
+search samples a finite quotient of the full ideal and forms signed
+differences in successive equal-hash buckets. Choosing one pairing
+across all buckets at each stage controls total squared length.
+At rank 512 the expected source draws for one Approx-SVP word are
+below \(2^{100}\) and \(2^{104}\) in seed order. At rank 1,024
+they are below \(2^{605}\) and \(2^{612}\).
+These are finite resource bounds. Samples of 1,024 inputs on each
+ideal produced no qualifying word. The full-ideal minima remain open.
+\href{https://github.com/sashakolpakov/hooiwagen/blob/main/code/experiments/coefficient-prime-panels/darmstadt/benchmarks/board-search/README.md}{Pairing proof, resource prices and physical controls.}
 \href{https://github.com/anthropics/formal-math/blob/487d55985d80f85f6b749248c513ec43eae38336/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf}{Quantum theorem, Definition~11.7 and Theorem~B(b).}
 \href{https://github.com/sashakolpakov/hooiwagen/blob/main/code/experiments/coefficient-prime-panels/darmstadt/README.md#official-ranks-512-and-1024}{Classical bounds, section certificates and measurements.}
 
@@ -38371,11 +38383,11 @@ the last-coordinate check, enumeration and readout took 20.30 and
 The field-norm proof lets a single multiplier enumeration certify
 several sections on the same input.
 \href{https://github.com/sashakolpakov/hooiwagen/blob/main/code/experiments/coefficient-prime-panels/darmstadt/benchmarks/native-plane-fplll.json}{Matched counts and timing boundaries.}
-The twelfth section remains open. Its certified squared interval is
-$[22{,}401{,}689{,}984{,}336{,}219{,}972{,}869,\,
-50{,}985{,}466{,}116{,}475{,}870{,}756{,}674{,}886]$.
-A block exterior-volume bound gives the lower endpoint and sphere
-packing gives the upper endpoint.
+The twelfth section remains open. Conditioning on integral rows gives
+a squared lower bound of \(73{,}784{,}842{,}315{,}991{,}567{,}604{,}765\).
+Applying the rank-256 radial packing bound to the section covolume gives
+an upper bound of \(50{,}721{,}632{,}956{,}131{,}817{,}640{,}127{,}386\).
+\href{https://github.com/sashakolpakov/hooiwagen/blob/main/code/experiments/coefficient-prime-panels/darmstadt/benchmarks/section-cost/README.md}{Section determinant and bounds.}
 
 A second family uses the first four rotations of each of two anchors
 $x,y$ over $E=\mathbb Q(X^4)$. Intersecting each pair’s field span with the ideal gives a section of
@@ -38415,19 +38427,26 @@ ideals and one larger rank-1,024 ideal, up to relative indices
 3,502,084 and 40,961 over the respective principal ideals.
 \href{https://github.com/sashakolpakov/hooiwagen/blob/main/code/experiments/coefficient-prime-panels/darmstadt/benchmarks/ideal-enlargements/README.md}{Coset inequalities and replay.}
 \href{https://github.com/sashakolpakov/hooiwagen/blob/main/code/experiments/coefficient-prime-panels/darmstadt/benchmarks/physical-orbits/checked.json}{Full-rank principal shells and original coordinates.}
-A later computation certified the full first shells in four more
-full-dimensional subideals. Their indices over the respective
-principal ideals were 51,202 and 59,393 at rank 512 and 659,458 and
-4 at rank 1,024, in seed order. For the new fractional residues, the
-bound combines integral coefficient distances with the field norm of a
-remaining totally positive form. Three of the four cases close by this
-bound alone. The rank-512 seed-one case also uses the lower affine
-bounds for the square on shifted integer coordinates.
-\href{https://github.com/sashakolpakov/hooiwagen/blob/main/code/experiments/coefficient-prime-panels/darmstadt/benchmarks/high-rank-shells/README.md}{Four exact shells and independent replay.}
-The shortest words exhibited here in the two original seed-zero ideals
-have squared lengths \(505{,}776{,}281{,}426\) at rank 512 and
-\(3{,}329{,}214{,}499{,}915{,}031{,}246{,}554\) at rank 1,024.
-\href{https://github.com/sashakolpakov/hooiwagen/blob/main/code/experiments/coefficient-prime-panels/darmstadt/benchmarks/attained-words-dec16/README.md}{Signed words on both seeds and original-coordinate verification.}
+Four further full-rank subideals preserve the first shells of their
+respective generators. Their indices over the principal ideals are
+51,202 and 59,393 at rank 512 and 659,458 and 4 at rank 1,024, in seed
+order. Integral coefficient distances and the norm of a totally positive
+form exclude the additional residues.
+\href{https://github.com/sashakolpakov/hooiwagen/blob/main/code/experiments/coefficient-prime-panels/darmstadt/benchmarks/high-rank-shells/README.md}{Exact shells and independent replay.}
+
+For a dyadic word \(z=a+Xb\), put \(Y=X^2\).
+The two forms \(q_\pm(z)=q(z)\pm\frac23\langle a,(1-Y)b\rangle\)
+average to \(q(z)\), and multiplication by \(X\) interchanges them.
+Thus at a fixed cap the two tests together cover every word in a
+section, and either test retains an orientation of every full rotation orbit.
+On the same 112 physical rows the negative form gave squared lengths
+\(489{,}983{,}142{,}723\) at rank 512 and
+\(3{,}128{,}618{,}261{,}026{,}091{,}563{,}594\) at rank 1,024 on seed zero.
+At rank 1,024 the signed schedule improved the best ordinary squared
+length by 5.62\% at the common 124.20 CPU-second cutoff.
+On seed one an ordinary run won, at
+\(3{,}202{,}581{,}355{,}953{,}633{,}221{,}191\).
+\href{https://github.com/sashakolpakov/hooiwagen/blob/main/code/experiments/coefficient-prime-panels/darmstadt/benchmarks/attained-words-dec16/README.md}{Signed coordinates, both controls and timing boundaries.}
 
 A rotation can shorten a word in the ordinary coefficient metric
 at a non-dyadic conductor. For prime conductor \(p\), pad the coefficients
@@ -38447,8 +38466,27 @@ at conductors of the form \(4p\), the rank-500 word improved and the
 rank-452 word already minimized its orbit. These experiments used
 the submitted words and verified the output against each official basis.
 At rank 560 the median time fell from 3.725 ms for direct polynomial
-rotations to 0.0511 ms for the block formula over six in-process
-runs in balanced order. Both computations returned the same minimizing word.
+rotations and 0.3863 ms for general polynomial correlation to 0.0511 ms
+for the block formula over six in-process runs in balanced order. Both computations returned the same minimizing word.
+
+Centering the padded coefficients gives an invariant form bounded
+above by the original squared length. If a second form has cyclic
+average at most the original form, every through-cap word has an
+orientation passing both tests. Expanding every surviving rotation
+and repricing in the original metric recovers the full shell.
+At rank 58 the seed-zero ideals of conductors 59 and 118 have squared
+minimum 4,335,848. These shells and the two at rank 60 (conductors
+61 and 122) each consist of two signs. A signed
+coordinate permutation identifies the two inputs within each rank.
+The conductor-61 search found its vector from the organizer basis and
+certified it in 23.65 CPU seconds. Starting from the same reduced basis
+and cap, our two search forms and complete enumeration cost 20.42 CPU seconds.
+The ordinary fixed-radius counter in \texttt{fplll} 5.5.0 and both
+PARI/GP 2.17.4 \texttt{qfminim} modes each reached 120 CPU seconds
+before completion. At squared cap 2,000,000 the second test cut visits from 22,177,556 to 179,000.
+At rank 54 the two conductors 81 and 162 have different squared minima,
+3,750,700 and 3,765,423, each again attained by just two signs.
+\href{https://github.com/sashakolpakov/hooiwagen/blob/main/code/experiments/coefficient-prime-panels/darmstadt/benchmarks/non-dyadic/README.md}{Six organizer files, signed words and complete replay.}
 
 For a general conductor, the same orbit can be priced using polynomial
 multiplication. Write $C(z)=z^n\Phi_m(1/z)=\sum_{j=0}^n c_jz^j$,

@@ -1,0 +1,49 @@
+{
+  "input": {
+    "rank": 60,
+    "conductor": 61,
+    "seed": 0,
+    "inclusive_cap": 4363319,
+    "source_form_generation_cpu": 1.019453,
+    "source_integer_tree_cpu": 19.402817,
+    "source_integer_tree_nodes": 543427769,
+    "signed_output_count": 2,
+    "basis_compact_sha256": "daf19d8e163d6b3ab7d1a7211f535cf65ca2620572e9ff6c15a5317d96d67bb5"
+  },
+  "direct": {
+    "pari-0": {
+      "child_process_cpu": 120.15156,
+      "precheck_cpu": 0.008283000000000013,
+      "gram_wire_cpu": 0.0012620000000000131,
+      "compile_cpu": null,
+      "returncode": -24,
+      "completed": false,
+      "receipt_sha256": "775e3387e952a789a4d7c97e9464d940a93956b90a510b503b27764505c7f5fd"
+    },
+    "pari-2": {
+      "child_process_cpu": 120.16642599999999,
+      "precheck_cpu": 0.008346999999999993,
+      "gram_wire_cpu": 0.001606000000000024,
+      "compile_cpu": null,
+      "returncode": -24,
+      "completed": false,
+      "receipt_sha256": "ac2413125669618dbb780d8a238d180951fc6b4a5eee5eda00c0b4cb30784b0f"
+    },
+    "fplll": {
+      "child_process_cpu": 120.154128,
+      "precheck_cpu": 0.169649,
+      "gram_wire_cpu": null,
+      "compile_cpu": 1.370039,
+      "returncode": -24,
+      "completed": false,
+      "receipt_sha256": "99b03cd396e469ea1f97ffcda88c1b2870fce18f0a8f7cf79f14653c1f0e844c"
+    }
+  },
+  "checks": {
+    "inclusive_boundary_signed_vectors": {
+      "pari-0": 8,
+      "pari-2": 8,
+      "fplll": 8
+    }
+  }
+}

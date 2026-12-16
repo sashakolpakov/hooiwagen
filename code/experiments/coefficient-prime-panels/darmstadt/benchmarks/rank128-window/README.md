@@ -1,0 +1,7 @@
+# Original rank-128 exclusion through squared length 2,165,000
+
+The official conductor-256 seed-zero ideal has no nonzero word of squared length at most **2,165,000**. The 2013 word of Ishiguro, Kiyomoto, Miyake and Takagi gives the upper endpoint **8,757,825**. [Signed word and original membership](../attained-words-dec16/README.md)
+
+Run `python3 -B verify_physical.py` in this directory with Python, python-flint and a C++17 compiler. The reader checks every organizer HNF row and its digest. It reconstructs the quotient by the public word’s principal ideal and proves that 96 coefficient readings distinguish its classes. The zero class is excluded through the search cap by the principal norm bound. Two integral triangular forms bound the remaining coefficient vectors. One bounds a Fourier-weighted energy and the other comes from the original Gram matrix after minimizing over the missing coordinates. Integer matrix inequalities certify the forms before the program intersects their closed intervals and enumerates every branch.
+
+The run recorded **1,812,787,409 visits**, zero nonzero leaves and no unresolved class. It used 201.34 kernel CPU seconds after 0.75 seconds of geometry setup. The organizer input and fixed certificate are bundled. The independent result for seed one uses the relative-norm traversal identified in the terminal record. [Run counts](result.json) · [Whole-input endpoints](../whole-ideal-current.json)

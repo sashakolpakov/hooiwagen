@@ -25,7 +25,7 @@ At the 2013 submission’s smaller squared cap of 8,757,825, the third full-idea
 
 The class calculation on the original ideal gives a squared-minimum lower bound of **1,237,532**. A complete [real-profile exclusion](profiles/README.md) raises the lower bound to **2,000,001**. Repricing the original degree-64 geometry and two earlier archives through cap 2,090,000 gave 7,726,839 proposals, including 1,236,272 fresh strict exclusions. The independent traversal closed empty, giving **2,090,001** on the full ideal. [Terminal audit record](whole-ideal-dec16-1324.json) The verified 2013 SVP word gives the upper bound **8,757,825**. [Arithmetic verifier](rank128_class.py) · [Class transcript](rank128-class.json)
 
-A later signed-profile traversal exhausted 10,856,829 proposals through 2,155,000 on seed zero. On seed one a 38-stage traversal excluded all grades through 1,760,000. The resulting full-input squared intervals are **[2,155,001, 8,757,825]** and **[1,760,001, 15,030,063]**. [Terminal records](whole-ideal-dec16-1724.json) · [Signed original words](attained-words-dec16/README.md)
+On seed zero, the intersection of two certified 96-coordinate search regions excluded every original word through 2,165,000 in 1,812,787,409 visits. On seed one the assembled relative-norm tree excluded every word through 1,765,000. The full-input squared-minimum intervals are **[2,165,001, 8,757,825]** and **[1,765,001, 15,030,063]**. [Seed-zero offline replay](rank128-window/README.md) · [Input hashes and terminal records](whole-ideal-current.json) · [Signed original vectors](attained-words-dec16/README.md)
 
 ## Replay
 

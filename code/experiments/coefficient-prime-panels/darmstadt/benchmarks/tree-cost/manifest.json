@@ -1,0 +1,82 @@
+{
+  "files": {
+    "README.md": "fc30d89741acc10186cdaffcfa3a125b9be165d525f0e8909a0c81fe7ed6bf7c",
+    "verify.py": "dbf52986f59ab816c0d2631f5b7ca50a9861e034abaca30905147d6f65066dc2",
+    "geometry-0.json.gz": "19af1d3af3d6d397012a57eeac34c1393bd3640faaf84fbdfc2a0ca545ab5f08",
+    "geometry-1.json.gz": "b0671d7714683dc05fb0d57519e36f5113b061c0c8488e92fdb8066bc16e6c6f"
+  },
+  "geometry": [
+    {
+      "seed": 0,
+      "input_geometry": "geometry-0.json.gz",
+      "provenance": {
+        "input": {
+          "source": "ideallatticedim1024index2048seed0.txt",
+          "sha256": "f9d90473ab874961eb5c6c9160c055373044f018f6365485892df66bca380440",
+          "bytes": 5256735
+        },
+        "basis": {
+          "source": "global-first/next-primary/class-atlas/followup/entropy-slices/next/advance20/panels/panel-1024-0.npy.gz",
+          "sha256": "79842c31af8558452fac335ff2b0a33f3faa2fddbaf21f6485261acaf09176b1",
+          "bytes": 4036719
+        },
+        "geometry": {
+          "source": "global-first/next-primary/class-atlas/followup/entropy-slices/next/advance20/panels/audit-panel/frame-1024-0.json",
+          "sha256": "9261725ecec355d52891f0efa8c7d35d67e4edd2b24067a11de6f374a5a968d6",
+          "bytes": 121692
+        },
+        "upstream_cost": {
+          "source": "global-first/next-primary/class-atlas/followup/entropy-slices/next/advance20/panels/audit-panel/price-1024-0.json",
+          "sha256": "c26d9317237acab81d4589c415f833406f77138338ab35e20a53f04167e468aa",
+          "bytes": 91403
+        },
+        "geometry_replay": {
+          "source": "global-first/next-primary/class-atlas/followup/entropy-slices/next/advance20/checks/panels/verified-1024-0.json",
+          "sha256": "25f447295c9af0b51d5ab14709491db2ab80e08d50ae2819d2298f582009c898",
+          "bytes": 1361
+        },
+        "packing_input": {
+          "source": "global-first/next-primary/class-atlas/followup/entropy-slices/next/advance18/numerators/1024-0.json",
+          "sha256": "b5c27029a0b46f78b222affa25dbdb1a611f230525e612d5bcf3430d05415457",
+          "bytes": 54532
+        }
+      }
+    },
+    {
+      "seed": 1,
+      "input_geometry": "geometry-1.json.gz",
+      "provenance": {
+        "input": {
+          "source": "held-out/completed-1024.hnf",
+          "sha256": "fa1ad152b522f044a9c20d772bfda7853cf2878fe7acf2548a6271dab7cbaf93",
+          "bytes": 5256737
+        },
+        "basis": {
+          "source": "global-first/next-primary/class-atlas/followup/entropy-slices/next/advance20/panels/panel-1024-1.npy.gz",
+          "sha256": "48d8b42676a903b78a7e47349812691279a07494696ff4cfe8a601f193f62cb4",
+          "bytes": 4005852
+        },
+        "geometry": {
+          "source": "global-first/next-primary/class-atlas/followup/entropy-slices/next/advance20/panels/audit-panel/frame-1024-1.json",
+          "sha256": "a76db131478a1a0773ea8f1a1a26e4c2e90b704d73c6de48631ce03a4dcf8584",
+          "bytes": 121709
+        },
+        "upstream_cost": {
+          "source": "global-first/next-primary/class-atlas/followup/entropy-slices/next/advance20/panels/audit-panel/price-1024-1.json",
+          "sha256": "993c2962924a9aca99361c57f82a2b8c3b4269f0b157bcedcca98d78213d3a2d",
+          "bytes": 91391
+        },
+        "geometry_replay": {
+          "source": "global-first/next-primary/class-atlas/followup/entropy-slices/next/advance20/checks/panels/verified-1024-1.json",
+          "sha256": "07c6ce2ce753197109f2635c5ddc19e3769414755c74b20556ac78771085bc29",
+          "bytes": 1363
+        },
+        "packing_input": {
+          "source": "global-first/next-primary/class-atlas/followup/entropy-slices/next/advance18/numerators/1024-1.json",
+          "sha256": "07b31aa62df98c8ff28697eca491e9571206ba3e8e497d90e44d1e284bfd3491",
+          "bytes": 54405
+        }
+      }
+    }
+  ]
+}

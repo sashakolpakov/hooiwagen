@@ -1,0 +1,68 @@
+{
+  "inputs_verified": 6,
+  "isometry_classes": 4,
+  "full_search": [
+    {
+      "conductor": 81,
+      "squared_minimum": 3750700,
+      "signed_firsts": 2,
+      "nonzero_through_cap": 2,
+      "visits": 988524932,
+      "cpu_seconds": 43.9934
+    },
+    {
+      "conductor": 162,
+      "squared_minimum": 3765423,
+      "signed_firsts": 2,
+      "nonzero_through_cap": 2,
+      "visits": 1323644973,
+      "cpu_seconds": 67.132
+    },
+    {
+      "conductor": 59,
+      "squared_minimum": 4335848,
+      "signed_firsts": 2,
+      "nonzero_through_cap": 22,
+      "visits": 182768828,
+      "cpu_seconds": 9.90247
+    },
+    {
+      "conductor": 118,
+      "squared_minimum": 4335848,
+      "signed_firsts": 2,
+      "nonzero_through_cap": 2,
+      "visits": 310627885,
+      "cpu_seconds": 17.7891
+    },
+    {
+      "conductor": 61,
+      "squared_minimum": 4363319,
+      "signed_firsts": 2,
+      "nonzero_through_cap": 2,
+      "visits": 543427769,
+      "cpu_seconds": 31.6397
+    }
+  ],
+  "signed_permutations": [
+    [
+      59,
+      118
+    ],
+    [
+      61,
+      122
+    ]
+  ],
+  "hashes": {
+    "cases.json.gz": "d9ec5fee4cc4e8181357707a1baafa1e93322d424664765e1483819604f41a17",
+    "tree.cpp": "46ab1d864b683660a2430b6b0853384efb9b16ca0a3d49ef780a1176862932d5",
+    "verify.py": "b455b5ec59f2d9007429a8a23ffabd11cfd0e9614b9c5e5c4854b6bf21da19b4"
+  },
+  "original_rank60_archive": {
+    "sha256": "1db5c01a4c9351c6a889f5452b50940be7bc0fd4765b895888977f46787edf1a",
+    "visits": 543427769,
+    "tree_cpu": 24.6,
+    "half_leaves": 92,
+    "replay_grade": 4363319
+  }
+}

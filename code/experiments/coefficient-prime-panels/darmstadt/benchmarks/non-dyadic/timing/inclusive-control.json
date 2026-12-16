@@ -1,0 +1,69 @@
+{
+  "pari-0": {
+    "signed": 8,
+    "representatives": [
+      [
+        1,
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        -1
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "worker_cpu": 0.024505
+  },
+  "pari-2": {
+    "signed": 8,
+    "representatives": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        -1
+      ]
+    ],
+    "worker_cpu": 0.025801000000000004
+  },
+  "fplll": {
+    "signed": 8,
+    "representatives": [
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        -1,
+        1
+      ]
+    ],
+    "worker_cpu": 0.07514200000000004,
+    "kernel": "prec 53 inflate 5.8197623330821934e-14\nnodes 6 enumeration_cpu 0.00020100000000000001\n"
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "benchmark": "Complete closed balls in two proper full-rank principal ideals of the official rank-256, conductor-512, seed-zero input",
+  "date": "2026-12-16",
+  "original_sha256": "c33b9817dc9763cab77f6bd3f778c2558da25ea335d428f44eb6766363814f71",
+  "host": {
+    "machine": "arm64",
+    "system": "Darwin",
+    "release": "26.4.1",
+    "cpu": "Apple M5",
+    "python": "3.14.6",
+    "gp": "2.17.4",
+    "compiler": "Apple clang version 21.0.0 (clang-2100.1.1.101)"
+  },
+  "protocol": "One complete run per method per input. In serial order: Hooiwagen then PARI at 601161490, PARI then Hooiwagen at 655135883. Other programs shared the host.",
+  "total_clock": "Outer monotonic elapsed and wait4 user+system CPU for the whole driver and terminated children, from Python launch through full readout and process exit. Both receive the same official HNF and signed generator. Includes HNF/rotation checks, determinant and Gram or triangular-form preparation, enumeration and verification in original coordinates. Excludes installation, input downloads, compilation and later cross-arm digest comparison. PARI uses the complete Gram in exact-round-tripped 256-bit real representation and stock 513 sign pairs.",
+  "build": {
+    "form": {
+      "wall": 1.1045243749395013,
+      "cpu": 0.7230639999999999,
+      "user": 0.181579,
+      "system": 0.541485
+    },
+    "tree": {
+      "wall": 2.775552709121257,
+      "cpu": 1.11953,
+      "user": 0.93235,
+      "system": 0.18717999999999999
+    },
+    "total_cpu_seconds": 1.8425939999999998,
+    "total_wall_seconds": 3.8800770840607584
+  },
+  "results": [
+    {
+      "squared_cap": 601161490,
+      "generator_sha256": "bc7a2961fb3cf5a6d227ded350616f27a03ce3087e3953d20d6c013f1feacdee",
+      "complete_signed_count": 512,
+      "signed_set_sha256": "9f278625535d9398623afbb90a48c32bf309c24058054cbe37e8d40312564ddd",
+      "original_coordinates_checked": 512,
+      "project": {
+        "total_wall_seconds": 3.2576714158058167,
+        "total_cpu_seconds": 1.084847,
+        "total_user_cpu_seconds": 1.001344,
+        "total_system_cpu_seconds": 0.083503,
+        "internal_setup_wall_seconds": 2.0417527919635177,
+        "internal_solver_process_wall_seconds": 0.4580919579602778,
+        "internal_solver_process_cpu_seconds": 0.11430799999999997
+      },
+      "pari": {
+        "total_wall_seconds": 15.51938350033015,
+        "total_cpu_seconds": 4.94313,
+        "total_user_cpu_seconds": 4.784405,
+        "total_system_cpu_seconds": 0.158725,
+        "internal_setup_wall_seconds": 1.6483823331072927,
+        "internal_solver_process_wall_seconds": 13.258284708019346,
+        "internal_solver_process_cpu_seconds": 4.19
+      },
+      "project_tree_nodes": 192504,
+      "pari_over_project_cpu": 4.5565227170283,
+      "pari_over_project_wall": 4.7639499260214
+    },
+    {
+      "squared_cap": 655135883,
+      "generator_sha256": "bad50b8aaef8c5bc453ddfbb0a4d2e18610ead9885dc206584510d99061bfb60",
+      "complete_signed_count": 512,
+      "signed_set_sha256": "d4dbf82956c45492cd239ad381a3edc9ab65feb793212d2ae62fdd3c9b95c594",
+      "original_coordinates_checked": 512,
+      "project": {
+        "total_wall_seconds": 2.351208417210728,
+        "total_cpu_seconds": 1.201599,
+        "total_user_cpu_seconds": 1.136937,
+        "total_system_cpu_seconds": 0.064662,
+        "internal_setup_wall_seconds": 1.3703395002521574,
+        "internal_solver_process_wall_seconds": 0.4800924169830978,
+        "internal_solver_process_cpu_seconds": 0.24726899999999996
+      },
+      "pari": {
+        "total_wall_seconds": 30.560235749930143,
+        "total_cpu_seconds": 10.910497,
+        "total_user_cpu_seconds": 10.73223,
+        "total_system_cpu_seconds": 0.17826699999999998,
+        "internal_setup_wall_seconds": 1.120689291972667,
+        "internal_solver_process_wall_seconds": 28.968501083087176,
+        "internal_solver_process_cpu_seconds": 10.19
+      },
+      "project_tree_nodes": 1404874,
+      "pari_over_project_cpu": 9.079981757641276,
+      "pari_over_project_wall": 12.997671974220042
+    }
+  ],
+  "relative_public_sources": {
+    "bounded_tree.py": "22f8bf9588070408532d9a6c61740ae1b6c9e0c24790cb3f6415b47d75320921",
+    "bounded_form.c": "a5c874ccfee71e60ccd866e3f732202b995077a43716dde54e0e143af41f279b",
+    "bounded_tree.cpp": "2bb12793f3893f09b9cb8eb55ba17536c52bb52152cdc869dc0e873708633a60",
+    "compare_external.py": "9c531e33e0b8edcffd0feb73e01a8b8b8b3462edb77ac5d4dc8e243187889469",
+    "public_words.py": "f73bc78c2a495cf8afe9df379aec906c042e8b8bed61efd9d1a39a2cd8b9a730"
+  },
+  "commands": {
+    "inputs": "python3 public_words.py INSTANCE --save-dir WORDS --trial-factor-limit 10000000",
+    "form": "cc -O2 -std=c11 bounded_form.c $(pkg-config --cflags --libs flint) -o FORM",
+    "tree": "c++ -O3 -std=c++17 -fsanitize=undefined -fno-sanitize-recover=undefined bounded_tree.cpp -o TREE",
+    "project": "python3 bounded_tree.py INSTANCE FORM TREE --words WORDS --grades Q --window 256 --cap Q --seconds 1200",
+    "pari": "python3 compare_external.py pari INSTANCE --principal-word WORDS/word-Q.json --real-gram --seconds 1200 --output-dir NEW_DIR"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "flag": 0,
+  "cap": 4363319,
+  "original_hnf": "0b052d5d2d2f7d6bac6ea86999b5f27fec4ba7b092aff76018f0246b000ed3de",
+  "basis_sha256": "daf19d8e163d6b3ab7d1a7211f535cf65ca2620572e9ff6c15a5317d96d67bb5",
+  "fixture_sha256": "d9ec5fee4cc4e8181357707a1baafa1e93322d424664765e1483819604f41a17",
+  "gram_sha256": "765188e15f3f2890cef4d38c8cec13ae8aec2e60309402d0e2fdc1c023c8c2b0",
+  "max_abs_gram": 10562885,
+  "valid_input_cpu": 0.008283000000000013,
+  "gram_and_wire_cpu": 0.0012620000000000131,
+  "external": "                  GP/PARI CALCULATOR Version 2.17.4 (released)\n         arm64 running darwin (aarch64/GMP-6.3.0 kernel) 64-bit version\n    compiled: Jun 20 2026, Apple clang version 21.0.0 (clang-2100.0.123.102)\n                           threading engine: pthread\n                (readline v8.3 disabled, extended help enabled)\n",
+  "child_cpu": 120.15156,
+  "wall": 337.2837003339082,
+  "returncode": -24,
+  "stdout": "",
+  "stderr": "",
+  "completed": false,
+  "agrees_with_proved_shell": false,
+  "physical_replay_cpu": 0.0009330000000000171,
+  "physical_signed_grades": [],
+  "signed_word": null
+}

@@ -1,0 +1,178 @@
+{
+  "metric": "Ordinary squared Euclidean length on the official coefficient HNF, conductor twice the dimension.",
+  "scope": "Terminal records of original-input exclusions. The rank-128 seed-zero directory supplies a standalone replay. The signed relative-profile records at the other endpoints identify completed independent traversals whose full search banks are separate.",
+  "cases": [
+    {
+      "rank": 128,
+      "seed": 0,
+      "lower": 2165001,
+      "upper": 8757825,
+      "upper_type": "attained",
+      "terminal": {
+        "original": "3eb868c277a23481ab377022b66f3773ac9e61b143230db5eabeabc5e25e62ff",
+        "physical_triangle": "5a4ca7cfdf0caa510d219c3ae02a18a360202e5ada3a65ea86373d130d148497",
+        "visits": 1812787409,
+        "nonzero_half_leaves": 0,
+        "nonprincipal_labels": 0,
+        "class_keys": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "unresolved": 0,
+        "smallest_label_bound": null,
+        "formation_cpu": 0.7497170000000001,
+        "kernel_cpu": 201.34027600000002,
+        "wall": 999.2855720827356,
+        "full_original_squared_floor": 2165001
+      },
+      "receipt": "ec76af0e2039a0455c9aa18dad2ec77e1ff33158225770ea341f97dc53085801"
+    },
+    {
+      "rank": 128,
+      "seed": 1,
+      "lower": 1765001,
+      "upper": 15030063,
+      "upper_type": "attained",
+      "terminal": {
+        "official": "e1dd605346bb8350960605c15aeb706bf1f1b098ecced3e4e6d4f2f4437ad7c5",
+        "seed": 1,
+        "B": 1765000,
+        "C": 67108865,
+        "producer": "5ccea1d4b31a00d8668c67276580e3eb5afb70c2a0d841468f2a66c3e61fb522",
+        "source": "09b129b5411807c7246eefcbe643303fa05fae19bb0789ca0d1059d552a0585a",
+        "geometry": "495419ef8b9cbdb5eedc7ad822b8d7dfceed55d35854cb4173dce3bf7a64601c",
+        "condition_reader": "7494e54203cb5e6791079edea30d7f7934d5c236344db492117f9515b1fc9ae6",
+        "binary": "0d231806b9ad2647d6bfa837ca5070aa87e9ea60838c49970aa03dcf4805a7eb",
+        "visit": 2518097,
+        "cuts": 1235843,
+        "live": 0,
+        "stages": 38,
+        "setup_and_hash_cpu": 1.5548499999999876,
+        "cpp_cpu": 12.755081,
+        "original_lower": 1765001
+      },
+      "receipt": "155c858c1543ebe73c95f2dac15bd6d4fd970c6ae8497f5d077d33eb3124aea7"
+    },
+    {
+      "rank": 512,
+      "seed": 0,
+      "original": "3dc8cd4c6e4c68869c96ca8bb7b9e17f1088a70e979860abeae92b4facab12cf",
+      "lower": 1149445,
+      "upper": 59538486,
+      "upper_type": "packing",
+      "stages": [
+        {
+          "sha256": "6651b2f24e338d2d044eb9f7eac6171cd0af9ffe2a3e8a31e3ac0dcc1d42b639",
+          "B": 1149444,
+          "prior_floor": 1149317,
+          "C": 165000193,
+          "whole": 1149445,
+          "status": "empty",
+          "remaining": 0,
+          "front": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "total": 351473,
+          "strict": 314184,
+          "producer_cpu": 4.979327,
+          "reverse_cpu": 9.3518,
+          "source": "18057c74df4736b9ec8f677e8572dedf64aca2a17eabbfdd928ba23342f46e28",
+          "reader": "0f7d3e1a061cf1122202d256239dcdd1b9343742c427082a1b81236248b28c71"
+        }
+      ],
+      "summary_sha256": "b22de678d51e106903c09a4968264ebcbf7efb3b6ce9879cc56ce0c9a3c4904c"
+    },
+    {
+      "rank": 512,
+      "seed": 1,
+      "original": "19d52d8f7dfd33519108f26020af59fdb73d4430901798b3f018216c4881ff6d",
+      "lower": 1136438,
+      "upper": 59497492,
+      "upper_type": "packing",
+      "stages": [
+        {
+          "sha256": "de78fca424d96ce15588780c1e80b1424d60cfc7de9ed6351531a1559229b238",
+          "B": 1136437,
+          "prior_floor": 1136310,
+          "C": 165000193,
+          "whole": 1136438,
+          "status": "empty",
+          "remaining": 0,
+          "front": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "total": 11101293,
+          "strict": 10325902,
+          "producer_cpu": 81.174194,
+          "reverse_cpu": 79.295973,
+          "source": "86574b81a9025f600aeba3d47b11b86e11d4c362f48099892a49230a4d0802a0",
+          "reader": "0f7d3e1a061cf1122202d256239dcdd1b9343742c427082a1b81236248b28c71"
+        }
+      ],
+      "summary_sha256": "b22de678d51e106903c09a4968264ebcbf7efb3b6ce9879cc56ce0c9a3c4904c"
+    },
+    {
+      "rank": 1024,
+      "seed": 0,
+      "original": "f9d90473ab874961eb5c6c9160c055373044f018f6365485892df66bca380440",
+      "lower": 1091849,
+      "upper": 115478643,
+      "upper_type": "packing",
+      "stages": [
+        {
+          "sha256": "a9f1a87c3d6d8d6f7effd7e32ef1a1acdf4caad38182b9e5cb7d889dec88973c",
+          "B": 1091848,
+          "prior_floor": 1091785,
+          "C": 165001217,
+          "whole": null,
+          "status": "CPU",
+          "remaining": 50146,
+          "front": "344cebc162fc4fcc7d81861c250afc8ef5d408f8ebb7f21483fea0049085e925",
+          "total": 7650763,
+          "strict": 6970001,
+          "producer_cpu": 145.289564,
+          "reverse_cpu": 156.168856,
+          "source": "eb098b28184625d20a5765acae9250c53b4510e09b9f388ccff2d51c82a1265c",
+          "reader": "eaa0270f8f814dcfb3f6a986a1d69f9f0084d2f8aac9f9239f50881e8ecafd9e"
+        },
+        {
+          "sha256": "88670ca6ece1d26164f7e119b7802b26f5cc61467a3772640a24aff099376e7a",
+          "B": 1091848,
+          "prior_floor": 1091785,
+          "C": 165001217,
+          "whole": 1091849,
+          "status": "empty",
+          "remaining": 0,
+          "front": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "total": 1131738,
+          "strict": 1063765,
+          "producer_cpu": 22.317657999999998,
+          "reverse_cpu": 24.461534,
+          "source": "d17b6020c814e70634fe957cc6a4d2a455bccaf6e1879e4d07d82abf010bdc34",
+          "reader": "e805c6396fefd2ac2a9430c475612d82e1475f8f64b3c996da9f03e59198081a"
+        }
+      ],
+      "summary_sha256": "f1797fbed30467a7f399cca09da00b1f09ac51f81044eb6bf4d384c8da5dac93"
+    },
+    {
+      "rank": 1024,
+      "seed": 1,
+      "original": "fa1ad152b522f044a9c20d772bfda7853cf2878fe7acf2548a6271dab7cbaf93",
+      "lower": 1089473,
+      "upper": 115469799,
+      "upper_type": "packing",
+      "stages": [
+        {
+          "sha256": "583d887e43e2fa2718ce965cc2d93d7b314d21bde98533acb5933f190a03acd7",
+          "B": 1089472,
+          "prior_floor": 1089409,
+          "C": 165001217,
+          "whole": 1089473,
+          "status": "empty",
+          "remaining": 0,
+          "front": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "total": 8887469,
+          "strict": 8157682,
+          "producer_cpu": 140.12785399999999,
+          "reverse_cpu": 164.971606,
+          "source": "d17c85a194e6411d4c6dfb5bd151eb6371cfc034d1b54f9b0db7c5767de805e0",
+          "reader": "eaa0270f8f814dcfb3f6a986a1d69f9f0084d2f8aac9f9239f50881e8ecafd9e"
+        }
+      ],
+      "summary_sha256": "f1797fbed30467a7f399cca09da00b1f09ac51f81044eb6bf4d384c8da5dac93"
+    }
+  ]
+}

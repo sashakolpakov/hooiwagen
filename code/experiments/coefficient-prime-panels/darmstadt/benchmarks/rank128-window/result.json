@@ -1,0 +1,14 @@
+{
+  "original": "3eb868c277a23481ab377022b66f3773ac9e61b143230db5eabeabc5e25e62ff",
+  "physical_triangle": "5a4ca7cfdf0caa510d219c3ae02a18a360202e5ada3a65ea86373d130d148497",
+  "visits": 1812787409,
+  "nonzero_half_leaves": 0,
+  "nonprincipal_labels": 0,
+  "class_keys": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "unresolved": 0,
+  "smallest_label_bound": null,
+  "formation_cpu": 0.7497170000000001,
+  "kernel_cpu": 201.34027600000002,
+  "wall": 999.2855720827356,
+  "full_original_squared_floor": 2165001
+}
