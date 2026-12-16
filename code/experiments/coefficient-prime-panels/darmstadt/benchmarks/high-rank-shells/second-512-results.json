@@ -1,0 +1,96 @@
+{
+  "rank": 512,
+  "seed": 1,
+  "grade_kind": "squared coefficient norm",
+  "first": 575923014045,
+  "second": 993699708404,
+  "signed_counts": {
+    "993699708404": 1024,
+    "575923014045": 1024
+  },
+  "signed_set_sha256": {
+    "993699708404": "c706b4d32a4d4e5261e2c81f74f3a9f2d70f00bfe12b4e5ba290f0aa5eba9ea3",
+    "575923014045": "bbb7f311fa09c5dd46702fe0122e961598f6d625bfe0ee011410cbf559a5c27d"
+  },
+  "relative_principal_index": "0x12f4cac3803e63a088c6dc184b46be2f58fc47e0ffdf78cf4c7b078f9595dd45bd5dc55348895653c9570788edad689d643510e5d187d1b4ecf9e44d0fa71fdadc6768d6978c70af846b2d5484e243b9ea2ba6acebcdfc970c2a9e814756482022d6261989442538b1c3fac6166c1ede3fb586a56b4900d3c406209a8a475927bd31435c81af5d934f169a78e243be88a706f8787f24dd6473b440df17c9b1746ad014a16c37bcc3e79ffa7ac8dd20c9fab34aa829a3c1098a9e063098c7d24e3cb5eca0f7270d75c94dfb229e9cbddb832945b5efd14a269de555bceb47d9d758672672230b973e4a989aef6b64209ee733842ce3358566b7738d9b87247b3b93b20b52a9ad3cc946b56133ca35d2626b599a25aa5ddf3bfa1b6affb576856887e78cc7a1a3bb9ce5950ed54b1aaa4c5d52360c3f27ddfa7e004f501d27aede11e70a9c0a44c0d59448b113f20ebe02988a700680c2a772a046859682ed26cd61d18c0607a37abd826ea6843a6bced7700e873dfdc9ac8595df1a4e5c4481fc4ecf4fd778f3b2fa2e5d0e3fe269dd5b761deedb73a863e55ce7e4b37701ec5d1d1415223b6f1d8f0b740545c2491440e7deae95f352e3095ee143a02d3546d220b7702f1a7d98e9c8cf4ed3fbce9b3fb70c45d6d16ab0e055919cf7419bb03681fe6bb79403558dff995f3b719524df0004ca3409aee1db13a751da636677c41e763e623d66db7e45d1624fbd3fea61da6dae6b7984f0b370b4916503ed6729d35ee659c16225d73d4b7c5d584ff998e90193d108e5b6daf32008bf4b1382d1030b9884e058a50001",
+  "second_index_in_principal": 256,
+  "even_index_in_principal": 2,
+  "intermediate_additive_lattices": 29212,
+  "intermediate_ring_ideals": 8,
+  "independent": {
+    "nodes": 354375648,
+    "lower_leaves": 3,
+    "solver_cpu": 11.048427,
+    "solver_wall": 19.681235500145704,
+    "total_cpu": 14.670503,
+    "total_wall": 25.201959416735917,
+    "build": {
+      "cpu": 0.8622479999999999,
+      "wall": 1.2070029582828283
+    }
+  },
+  "producer": {
+    "bounded_primary_plain": {
+      "official": "3dc8cd4c6e4c68869c96ca8bb7b9e17f1088a70e979860abeae92b4facab12cf",
+      "grade_cap": 838002566576,
+      "original_first": 489983142723,
+      "exit": 4,
+      "kernel_cpu": 2.2144090000000003,
+      "kernel_wall": 2.8337889998219907,
+      "formation_cpu": 1.852754,
+      "verified_at_cap": {},
+      "search_status": "guard",
+      "visited_nodes": 20000000,
+      "minorant_leaves": 0,
+      "lexicographic_rejections": 0
+    },
+    "bounded_primary_lex": {
+      "official": "3dc8cd4c6e4c68869c96ca8bb7b9e17f1088a70e979860abeae92b4facab12cf",
+      "grade_cap": 838002566576,
+      "original_first": 489983142723,
+      "exit": 4,
+      "kernel_cpu": 2.308607,
+      "kernel_wall": 2.9008020842447877,
+      "formation_cpu": 1.852754,
+      "verified_at_cap": {},
+      "search_status": "guard",
+      "visited_nodes": 20000000,
+      "minorant_leaves": 0,
+      "lexicographic_rejections": 8019
+    },
+    "complete_plain": {
+      "official": "19d52d8f7dfd33519108f26020af59fdb73d4430901798b3f018216c4881ff6d",
+      "grade_cap": 993699708404,
+      "original_first": 575923014045,
+      "exit": 0,
+      "kernel_cpu": 19.340118,
+      "kernel_wall": 42.33600979112089,
+      "formation_cpu": 1.700987,
+      "verified_at_cap": {
+        "993699708404": 1024,
+        "575923014045": 1024
+      },
+      "search_status": "complete",
+      "visited_nodes": 351245565,
+      "minorant_leaves": 3,
+      "lexicographic_rejections": 0
+    },
+    "complete_lex": {
+      "official": "19d52d8f7dfd33519108f26020af59fdb73d4430901798b3f018216c4881ff6d",
+      "grade_cap": 993699708404,
+      "original_first": 575923014045,
+      "exit": 0,
+      "kernel_cpu": 11.855764000000008,
+      "kernel_wall": 18.03967700013891,
+      "formation_cpu": 1.6188089999999997,
+      "verified_at_cap": {
+        "993699708404": 1024,
+        "575923014045": 1024
+      },
+      "search_status": "complete",
+      "visited_nodes": 147406622,
+      "minorant_leaves": 2,
+      "lexicographic_rejections": 2614225
+    }
+  }
+}

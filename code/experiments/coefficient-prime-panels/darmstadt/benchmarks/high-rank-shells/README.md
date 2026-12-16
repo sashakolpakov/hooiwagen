@@ -9,6 +9,8 @@ The four signed donors below are vectors in the official coefficient-norm challe
 | 1,024 | 0 | 659,458 | 8,704,197,734,506,610,783,604 | 2,048 | 26,652 |
 | 1,024 | 1 | 4 | 3,263,110,470,628,964,678,670 | 2,048 | 25,866 |
 
+For a second rank-512 seed-one donor x, the first two shells of its principal ideal each contain 1,024 signed vectors. Their squared lengths are 575,923,014,045 and 993,699,708,404. The second shell consists of the rotations and negatives of x − X¹³⁶x. The second orbit spans an index-256 sublattice, and is the full first shell in all 29,212 additive lattices between this span and the even-multiplier subideal of index two. The two matched traversals took 11.86 and 19.34 kernel CPU seconds with lexicographic and maximum-only pruning, respectively. The independent maximum-only kernel took 11.05 seconds. At the corresponding seed-zero cap of 838,002,566,576, both 20-million-node searches reached their guards. Run `python3 verify-second.py` to reproduce the complete seed-one census. [Verifier](verify-second.py) · [Signed fixture](second-512.json) · [Counts and costs](second-512-results.json)
+
 ## Replay
 
 Python 3 with NumPy, python-flint and threadpoolctl, plus a C++17 compiler supporting a 128-bit integer type, is sufficient. Run from any working directory.

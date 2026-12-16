@@ -181,12 +181,18 @@ def run(case, summary, record):
         q=dot(v,[dot(r0,v)for r0 in G])
         require(0<q<=stock["q"],"Saved corrected grade exceeds stock cap")
         grades.append(q)
-    require(found and min(grades)==corrected["q"] and len(set(grades))==corrected["distinct_grades"],
+    distinct = set(grades)
+    require(found and min(grades)==corrected["q"] and len(distinct)==corrected["distinct_grades"],
             "Corrected winner or distinct-grade count differs")
+    below_stock = sum(q < repeat_q for q in distinct)
+    below_direct = sum(q < direct["q"] for q in distinct)
+    require((below_stock, below_direct) == {4: (52, 17), 5: (263, 13)}[case["seed"]],
+            "Distinct corrected grades below a matched cutoff differ")
     require(corrected["q"]<direct["q"]<stock["q"],"Comparison ordering differs")
     return dict(seed=case["seed"],stock=stock["q"],stock_90s_q=repeat_q,direct=direct["q"],corrected=corrected["q"],
                 direct_recipes_checked=len(direct_grades),corrected_representatives_checked=len(grades),
-                distinct_corrected_grades=len(set(grades)),head_l1=corrected["correction_l1"],
+                distinct_corrected_grades=len(distinct),distinct_below_stock_90s=below_stock,
+                distinct_below_best_uncorrected_pair=below_direct,head_l1=corrected["correction_l1"],
                 hnf=case["hnf_sha"],verify_cpu=round(time.process_time()-start,4))
 
 

@@ -37,22 +37,22 @@
       "sha256": "ca83bd5fd0d6453431dfada53318e9f045d95517ae5de395a6dd8245a0a3a8a2"
     },
     "manuscripts/reference/main.pdf": {
-      "bytes": 3152869,
-      "pages": 606,
-      "sha256": "941df538fe2cc8dea9301ade88dbe0c27b1237ced9edd5139373a673311cccc5"
+      "bytes": 3154665,
+      "pages": 607,
+      "sha256": "a2af2668810ff92487a58c7e6073e6b023dca2c6db0b7a1f91fc59af1ce5ebee"
     },
     "manuscripts/reference/main.tex": {
-      "bytes": 2474435,
-      "sha256": "65efa8095ad5a149db9b0ae0a58b77a14881122073a93e9a7d153f5a45b3c1ae"
+      "bytes": 2475420,
+      "sha256": "970d81981c2864c3bafc0a8cab11101e2ee717aebf17cb687336857d3c78d3fd"
     },
     "manuscripts/small-carries/main.pdf": {
-      "bytes": 428070,
+      "bytes": 428768,
       "pages": 39,
-      "sha256": "fe6c8a2ccb1266e497894332f792287b858114a0d0305e31afc5e809c4e46901"
+      "sha256": "6f588c3847e61a4f7193884ac5330899439368719b8a5785ae4261d95e13e480"
     },
     "manuscripts/small-carries/main.tex": {
-      "bytes": 168424,
-      "sha256": "902135df205a6ddb8d316bfb91d39d0c389fe8e2090ee055c294a53e243eccdc"
+      "bytes": 169409,
+      "sha256": "17fac72468410fd46f5a676c263b15ad4744e6f3f4c33702d9782b9ce4c8f5d2"
     }
   },
   "byline": "Alexander Kolpakov \u2014 Advent 2026",
@@ -273,9 +273,9 @@
           "source": "manuscripts/dyadic-decoding/dyadic-decoding.tex"
         }
       ],
-      "pages": 606,
+      "pages": 607,
       "pdf": "manuscripts/reference/main.pdf",
-      "pdf_sha256": "941df538fe2cc8dea9301ade88dbe0c27b1237ced9edd5139373a673311cccc5",
+      "pdf_sha256": "a2af2668810ff92487a58c7e6073e6b023dca2c6db0b7a1f91fc59af1ce5ebee",
       "scope": "Document generation and static/text preservation checks only; no mathematical replays.",
       "source_sha256": {
         "code/build/build_advent.py": "8b3468bdcbd950baa766574a0a5ca6232f21a178930ad9253c16b481668613c4",
@@ -333,7 +333,7 @@
         "notes/advent-2026-working/SUBGROUP_RECOVERY.md": "e432a2fe8d44435edc1f3d3c228fd15a793f7eafeb8c4327083b4e418e0f0e81",
         "notes/advent-2026-working/TWO_STAGE_APPROXIMATION_AND_CANONICAL_POLYGON.md": "c9bd6a5e8436733013dab13521585281993ecaee09110508d9dd4a077be638ae",
         "notes/advent-2026-working/WEIGHTED_FOURIER_PAIRS_AND_ORIGINAL_READOUT.md": "15798b571c2c38c80fc7067dec8e48dbc8be07eec2089d996aa4231610e70b20",
-        "notes/manuscript/CONSOLIDATION_MAP.json": "1bcbbb105387141fdcba52a8b5728f11d06dc3e7bf1526f772c41c83c61a596e",
+        "notes/manuscript/CONSOLIDATION_MAP.json": "0df9f3504251253741675405c76b95e73633f85f11cb8803943c5af38d86abe1",
         "notes/manuscript/PUBLICATION_LAYOUT.json": "20fa857da00d3e7cf19e2de97f027bc452a9c5012898ac73ac57baf6d8f77f16",
         "notes/manuscript/src/dyadic-decoding/basis-trellis.tex": "fd7154b2cdc3b10158b8127ba2fff64c85136d28d351bd1a6428012d6648622b",
         "notes/manuscript/src/dyadic-decoding/binomial-charts.tex": "54aee9badb8a805a74998a13cb2377f1ab367b41e088c7c2ebd3b318d5657ede",
@@ -356,7 +356,7 @@
         "notes/manuscript/src/dyadic-decoding/graphs.tex": "488c38da58207f14544ea61be1b2d53fcf22ac74ba8b662da07af3a55a12ff6d",
         "notes/manuscript/src/dyadic-decoding/hidden-filters.tex": "fb245d3adbd87e624db5f22b5a752ecd26041ca3a13c8d60196f44ff7eeda623",
         "notes/manuscript/src/dyadic-decoding/hidden-window.tex": "c836c641584183dd5e2b58b9462bd2e8a0f6558b284f7376016bdf13ee1f148a",
-        "notes/manuscript/src/dyadic-decoding/ideal-evidence.tex": "93153a3423a380a0646d0f0c573cbc86d755c94329b844ad3e4eedb490839797",
+        "notes/manuscript/src/dyadic-decoding/ideal-evidence.tex": "8e0ed206f495d123d832d7beb078295a4e6ada9bf4835d58a2439b364e367a1d",
         "notes/manuscript/src/dyadic-decoding/ideal-introduction.tex": "6803bf1f3128111ad2cb3b1fb86c24380477c7a6d7f5ceaff3a67783945ef393",
         "notes/manuscript/src/dyadic-decoding/ideal-product.tex": "a27c248ff6c4e915c7208c5a0713992c594a7cf722babf73df1a128a1a47483f",
         "notes/manuscript/src/dyadic-decoding/limits.tex": "01084daf8796f045898f6bddb65d5b5926ec5c5dc31e4b4136cd2a28a5bc67a1",
@@ -409,7 +409,7 @@
         "notes/manuscript/src/random-principal-ideals/probability.tex": "8c9b2857fc291e5043802b3aa6968703dba4f0d2ecba1475f9f0d11b5c317472"
       },
       "tex": "manuscripts/reference/main.tex",
-      "tex_sha256": "65efa8095ad5a149db9b0ae0a58b77a14881122073a93e9a7d153f5a45b3c1ae",
+      "tex_sha256": "970d81981c2864c3bafc0a8cab11101e2ee717aebf17cb687336857d3c78d3fd",
       "title": "Integral metrics, tensor tags, and exact lattice readout",
       "unresolved_tex_diagnostics": [],
       "visible_content_sequence_matches_baseline": false,
@@ -429,19 +429,19 @@
       "local_hyperlinks_made_portable": [],
       "pages": 39,
       "pdf": "manuscripts/small-carries/main.pdf",
-      "pdf_sha256": "fe6c8a2ccb1266e497894332f792287b858114a0d0305e31afc5e809c4e46901",
+      "pdf_sha256": "6f588c3847e61a4f7193884ac5330899439368719b8a5785ae4261d95e13e480",
       "scope": "Document generation and static/text preservation checks only; no mathematical replays.",
       "source_sha256": {
         "code/build/consolidate_articles.py": "ed9388e0a87b83ace63833e619517229aa2be89966e8fe1b2b92740d345537bb",
         "code/build/consolidate_reference.py": "b478948ddcb0c72c1e5337814b7406833fcc70b7c34890fafbabe8f588bfa702",
         "code/build/manuscripts.json": "a28d2a28e02bf9a97595ead73e04c13c94eb0867359d39dbb76185bc4f1877e0",
         "code/build_manuscripts.py": "9ea8ab2228a1f3908e1babeecc240f4d1b33b6e63e06fb1912f7999c444f6c3c",
-        "notes/manuscript/CONSOLIDATION_MAP.json": "1bcbbb105387141fdcba52a8b5728f11d06dc3e7bf1526f772c41c83c61a596e",
+        "notes/manuscript/CONSOLIDATION_MAP.json": "0df9f3504251253741675405c76b95e73633f85f11cb8803943c5af38d86abe1",
         "notes/manuscript/PUBLICATION_LAYOUT.json": "20fa857da00d3e7cf19e2de97f027bc452a9c5012898ac73ac57baf6d8f77f16",
         "notes/manuscript/src/dyadic-decoding/block-profile.tex": "149cc8e3a672d6bb7cf9e0f9fb2c48ae9256c3a0cc03b2890037bbf1ecba1b5b",
         "notes/manuscript/src/dyadic-decoding/core-references.tex": "11ea4c77ec93edc57295f2756cc3e5b330b8cb905bc36881e2362b6e38fff3d5",
         "notes/manuscript/src/dyadic-decoding/dominant-svp.tex": "8c486128514734787aeee3a31ad48698f80ab30a00493bcf6e811515f5137000",
-        "notes/manuscript/src/dyadic-decoding/ideal-evidence.tex": "93153a3423a380a0646d0f0c573cbc86d755c94329b844ad3e4eedb490839797",
+        "notes/manuscript/src/dyadic-decoding/ideal-evidence.tex": "8e0ed206f495d123d832d7beb078295a4e6ada9bf4835d58a2439b364e367a1d",
         "notes/manuscript/src/dyadic-decoding/ideal-introduction.tex": "6803bf1f3128111ad2cb3b1fb86c24380477c7a6d7f5ceaff3a67783945ef393",
         "notes/manuscript/src/dyadic-decoding/ideal-product.tex": "a27c248ff6c4e915c7208c5a0713992c594a7cf722babf73df1a128a1a47483f",
         "notes/manuscript/src/dyadic-decoding/three-shifts.tex": "70c0eb7430e7ebed87d3fe4e2253b0d4c6fbf322dc8a4862b1a8604ac786a646",
@@ -461,7 +461,7 @@
         "notes/manuscript/src/power-gadget/two-strings.tex": "3d143396a8969b2be2a134d3896dc983cc02125d1e0fe70ac61685a435c449c7"
       },
       "tex": "manuscripts/small-carries/main.tex",
-      "tex_sha256": "902135df205a6ddb8d316bfb91d39d0c389fe8e2090ee055c294a53e243eccdc",
+      "tex_sha256": "17fac72468410fd46f5a676c263b15ad4744e6f3f4c33702d9782b9ce4c8f5d2",
       "title": "Small Carries, Large Moduli",
       "unresolved_tex_diagnostics": [],
       "visible_content_sequence_matches_baseline": false,

@@ -129,7 +129,7 @@ A serial repeat charged CPU from process startup through signed output verificat
 | 601,161,490 | 512/512 | 1.085 / 3.258 | 4.943 / 15.519 | 4.56× |
 | 655,135,883 | 512/512 | 1.202 / 2.351 | 10.910 / 30.560 | 9.08× |
 
-Compiling both Hooiwagen tools took 1.843 CPU seconds once. [All-process timing, commands and output hashes](benchmarks/principal-timing.json)
+Compiling both Hooiwagen tools took 1.843 CPU seconds once. [All-process timing, commands and output hashes](benchmarks/principal-timing.json) The two project words at 467,271,775 and 531,445,611 also give complete second shells in their respective principal ideals. In serial runs from the supplied words, Hooiwagen certified all 1,024 signed vectors per input in 1.52 and 3.33 CPU seconds. Stock fplll recovered the same vectors in 5.46 and 5.75 CPU seconds. [Two-shell verification and timing scope](benchmarks/rank256-record-shell/README.md)
 
 In the earlier wall-time series the second PARI run received a 1,200-second allowance after a separate 180-second pilot expired. Passing these same two matrices to PARI as literal integers used the 1,200-second limit on each without returning a count (66.83 and 70.28 CPU seconds). Both representations describe exactly the same supplied form. PARI uses different numerical routines depending on representation. Its returned words pass exact verification; the complete integer enumeration establishes the two shell sizes. [PARI procedure](https://pari.math.u-bordeaux.fr/dochtml/html-stable/Linear_algebra__Vectors__matrices_and_sets.html#qfminim) · [Timing and signed-set hashes](benchmarks/external-results.json)
 

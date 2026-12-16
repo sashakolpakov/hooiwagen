@@ -1,0 +1,185 @@
+{
+  "fplll_version": "5.5.0",
+  "platform": "macOS-26.4.1-arm64-arm-64bit-Mach-O",
+  "python": "3.14.6",
+  "imports": {
+    "wall_s": 0.24325300008058548,
+    "cpu_s": 0.19927199999999998
+  },
+  "stock_compilation": {
+    "wall_s": 4.062422332819551,
+    "cpu_s": 2.0421899999999997
+  },
+  "exact_compilation": {
+    "wall_s": 2.2797395000234246,
+    "cpu_s": 0.9654820000000002
+  },
+  "cpu_definition": "Driver plus child user and system time. Imports are timed after loading time/resource.",
+  "stock_cpu_guard_seconds": 45,
+  "runs": [
+    {
+      "arm": "stock",
+      "generator": 531445611,
+      "inclusive_cap": 810032458,
+      "input_basis_sha256": "88fba8a0d7550f4b5ab32d6d1083c7beddf1018dff14cbe5c9272f3d501c344b",
+      "formation": {
+        "wall_s": 0.1440075421705842,
+        "cpu_s": 0.12623100000000065
+      },
+      "lll": null,
+      "solver": {
+        "wall_s": 14.5560213746503,
+        "cpu_s": 5.4333029999999995
+      },
+      "readout_and_hnf": {
+        "wall_s": 0.32133575016632676,
+        "cpu_s": 0.19391700000000078
+      },
+      "total": {
+        "wall_s": 15.021387333981693,
+        "cpu_s": 5.753469000000001
+      },
+      "signed_shell_hashes": {
+        "810032458": "392a9c5d7d8168be9850926795bf30aed45f2752131f9e7f1a0cf83ee559676d",
+        "531445611": "88480b41852d052fe7ff2255bc5963d6e6377e78c8cb9cc8ce89cadb0368f7e2"
+      },
+      "nodes": 121859088,
+      "signed_count": 1024,
+      "callbacks": 514,
+      "slices": 3
+    },
+    {
+      "arm": "stock-proved-lll",
+      "generator": 531445611,
+      "inclusive_cap": 810032458,
+      "input_basis_sha256": "4199fa25a1d0330d18cbd4a05a24813fb2aadad5f408bbb8959384c5b91bbee4",
+      "formation": {
+        "wall_s": 0.4031077092513442,
+        "cpu_s": 0.1261499999999991
+      },
+      "lll": {
+        "wall_s": 2.2318482911214232,
+        "cpu_s": 0.8591689999999996
+      },
+      "solver": {
+        "wall_s": 16.506298625376076,
+        "cpu_s": 5.398503
+      },
+      "readout_and_hnf": {
+        "wall_s": 0.3814681670628488,
+        "cpu_s": 0.19362299999999877
+      },
+      "total": {
+        "wall_s": 19.522750209085643,
+        "cpu_s": 6.577472
+      },
+      "signed_shell_hashes": {
+        "810032458": "392a9c5d7d8168be9850926795bf30aed45f2752131f9e7f1a0cf83ee559676d",
+        "531445611": "88480b41852d052fe7ff2255bc5963d6e6377e78c8cb9cc8ce89cadb0368f7e2"
+      },
+      "nodes": 121464202,
+      "signed_count": 1024,
+      "callbacks": 514,
+      "slices": 3
+    },
+    {
+      "arm": "exact-both-orders",
+      "generator": 531445611,
+      "inclusive_cap": 810032458,
+      "orders_nodes": [
+        5814004,
+        18072619
+      ],
+      "signed_shell_hashes": {
+        "531445611": "88480b41852d052fe7ff2255bc5963d6e6377e78c8cb9cc8ce89cadb0368f7e2",
+        "810032458": "392a9c5d7d8168be9850926795bf30aed45f2752131f9e7f1a0cf83ee559676d"
+      },
+      "total": {
+        "wall_s": 9.583252165932208,
+        "cpu_s": 3.331176000000001
+      }
+    },
+    {
+      "arm": "stock",
+      "generator": 467271775,
+      "inclusive_cap": 767981458,
+      "input_basis_sha256": "036dd712cf72da26b3b45e8e2c8db663c151b7f7338196f3fd80ddcc0cb69b5f",
+      "formation": {
+        "wall_s": 0.2875376669690013,
+        "cpu_s": 0.12697399999999703
+      },
+      "lll": null,
+      "solver": {
+        "wall_s": 16.437446791213006,
+        "cpu_s": 5.136133999999998
+      },
+      "readout_and_hnf": {
+        "wall_s": 0.3541479157283902,
+        "cpu_s": 0.19657399999999825
+      },
+      "total": {
+        "wall_s": 17.0791522921063,
+        "cpu_s": 5.4597009999999955
+      },
+      "signed_shell_hashes": {
+        "767981458": "75eb4671988c26a252700da283759f87f81b135cddf1d071f8624e549eb8792a",
+        "467271775": "c28802cbbd40c1ce72e98d136a41a455c31fd6bd7d0c499bb9d2daee9fd837b4"
+      },
+      "nodes": 95043205,
+      "signed_count": 1024,
+      "callbacks": 514,
+      "slices": 3
+    },
+    {
+      "arm": "stock-proved-lll",
+      "generator": 467271775,
+      "inclusive_cap": 767981458,
+      "input_basis_sha256": "0ef45965e628d5da8e052d3429789776e27b858f7dca6f132d770831d4194014",
+      "formation": {
+        "wall_s": 0.33189516700804234,
+        "cpu_s": 0.12698799999999721
+      },
+      "lll": {
+        "wall_s": 2.6531597920693457,
+        "cpu_s": 0.8933480000000031
+      },
+      "solver": {
+        "wall_s": 17.64001900004223,
+        "cpu_s": 5.0863939999999985
+      },
+      "readout_and_hnf": {
+        "wall_s": 0.41925391694530845,
+        "cpu_s": 0.19413000000000125
+      },
+      "total": {
+        "wall_s": 21.044360917061567,
+        "cpu_s": 6.300888999999998
+      },
+      "signed_shell_hashes": {
+        "767981458": "75eb4671988c26a252700da283759f87f81b135cddf1d071f8624e549eb8792a",
+        "467271775": "c28802cbbd40c1ce72e98d136a41a455c31fd6bd7d0c499bb9d2daee9fd837b4"
+      },
+      "nodes": 92830787,
+      "signed_count": 1024,
+      "callbacks": 514,
+      "slices": 3
+    },
+    {
+      "arm": "exact-both-orders",
+      "generator": 467271775,
+      "inclusive_cap": 767981458,
+      "orders_nodes": [
+        3540637,
+        3570597
+      ],
+      "signed_shell_hashes": {
+        "467271775": "c28802cbbd40c1ce72e98d136a41a455c31fd6bd7d0c499bb9d2daee9fd837b4",
+        "767981458": "75eb4671988c26a252700da283759f87f81b135cddf1d071f8624e549eb8792a"
+      },
+      "total": {
+        "wall_s": 4.490505416877568,
+        "cpu_s": 1.5154070000000033
+      }
+    }
+  ]
+}

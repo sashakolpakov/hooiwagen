@@ -1475,7 +1475,7 @@ length \(467{,}271{,}775\). The shortest vector listed for this input
 on 16 December 2026 was Niharika Gauraha's \(601{,}161{,}490\).
 This saves 22.27\% in squared length and 11.84\% in Euclidean length.
 Signed rotations preserve length here, so the new vector lies in a
-different orbit. From its reduced basis the sieve beat the listing
+different orbit. The record-producing sieve beat the listing
 in 37.33 seconds wall and reached our vector in 129.77 seconds wall.
 The listing gives no comparable time.
 Its global optimality is open. At rank 60, conductor 61, a search from
@@ -1728,34 +1728,43 @@ orbits of residues. Ten integral filters excluded 116 and four
 full-dimensional affine searches excluded the rest.
 \href{https://github.com/sashakolpakov/hooiwagen/blob/main/code/experiments/coefficient-prime-panels/darmstadt/benchmarks/rank256-enlargement/README.md}{Scalar residues and complete shell replay.}
 
-The full basis inherited Gauraha's two words and two project words.
-Its first 134 rows guaranteed a squared length at most \(542{,}253{,}163\),
-below the incoming \(546{,}724{,}354\). Pump-and-jump reduction took
-190.04 CPU seconds (649.26 seconds wall). A replay of stock BGJ1 on
-the first 112 resulting rows used 16.29 CPU seconds to beat the public
-word and 66.58 to emit our record. Its final database gave \(571{,}210{,}900\).
-The old and new 112-dimensional spans intersect in dimension 90.
-Each excludes every signed rotation of the other window's best word.
-Thus the reduction changed which of these orbits the sieve could reach.
-The same determinant rule selected rank 146 on both rank-512 inputs.
-It guaranteed squared lengths at most 496,827,065,488 and
-559,996,328,596, respectively. On the two selected prefixes the same
-pump and stock sieve missed both incoming words.
+The first 134 rows of a basis built with four known words guaranteed a
+squared length at most \(542{,}253{,}163\), below the incoming \(546{,}724{,}354\).
+Pumping took 190.04 CPU seconds (649.26 seconds wall). On the first
+112 reduced rows, stock BGJ1 beat the listing in 16.29 CPU seconds
+and reached \(467{,}271{,}775\) in 66.58. Its terminal database gave
+\(571{,}210{,}900\). The old and new 112-row spans meet in dimension 90.
+Each excludes every rotation of the other's winner. A one-row exchange
+took 1.74 CPU seconds to select. The ensuing sieve beat the listing in
+6.66 CPU seconds and ultimately reached \(531{,}445{,}611\).
+At rank 512 the determinant rule selected 146 rows on both inputs and
+guaranteed squared lengths at most 496,827,065,488 and 559,996,328,596.
+Both pump-and-sieve attempts missed their incoming words.
 \href{https://github.com/sashakolpakov/hooiwagen/blob/main/code/experiments/coefficient-prime-panels/darmstadt/benchmarks/attained-words-dec16/README.md}{Signed vector and organizer check.}
 
-For this new word \(z\), the shortest vectors of \(zR\) are precisely
-its 512 signed rotations. The same first shell persists in an enlargement
-of index \(22{,}916{,}609\) over \(zR\). For each through-cap word, rotation
-puts one representative in a 48-coordinate ellipsoid of its fractional
-multiplier. The complete projected search at \(q(z)\) excluded every
-nonzero residue. A separate integral search in \(zR\) exhausted the
-zero residue. Together the two offline traversals took 1.13 process CPU
-seconds after compilation. The enlargement still has 1,004-bit index
-in the organizer ideal.
-\href{https://github.com/sashakolpakov/hooiwagen/blob/main/code/experiments/coefficient-prime-panels/darmstadt/benchmarks/rank256-record-shell/README.md}{Rank-256 shell certificate and replay.}
+Write \(z,w\) for the rank-256 returns of squared lengths
+\(467{,}271{,}775\) and \(531{,}445{,}611\). In each proper principal ideal
+\(zR,wR\), the first two shells each comprise 512 signed rotations.
+Their second squared lengths are \(767{,}981{,}458\) and \(810{,}032{,}458\),
+attained by \((1+X^{29})z\) and \((1+X^3)w\).
+Enumeration retains a rotation with lexicographically maximal absolute
+multiplier coefficients and verifies the leaves in the original metric.
+Both second multipliers have even coefficient sum and norm two, so their
+multiples exhaust the even-sum multipliers. The 256 rotations of each
+second-shell word therefore form a shortest basis of an index-two subideal.
+The additive order of each generator modulo the other's ideal equals the
+index of that ideal in \(I\), giving \(I=zR+\mathbb Z w=wR+\mathbb Z z\).
+Both shells of \(zR\) persist in its \(22{,}916{,}609\)-fold enlargement.
+Averaging 48-coordinate lower bounds over signed rotations puts every
+additional coset at squared length at least \(779{,}078{,}696\).
+The enlargement still has 1,004-bit index in \(I\).
+From the two supplied generators, the complete principal-shell checks took
+1.52 and 3.33 CPU seconds. Stock fplll recovered the same 1,024 signed
+words per input in 5.46 and 5.75 CPU seconds.
+\href{https://github.com/sashakolpakov/hooiwagen/blob/main/code/experiments/coefficient-prime-panels/darmstadt/benchmarks/rank256-record-shell/README.md}{Signed shell certificates, timings and enlargement.}
 
 For a mixed search let \(J\) be generated by the first 128 rotations
-of each word, in alternating order. Its index \(M=[I:J]\) has 1,013
+of each public word \(x,y\), in alternating order. Its index \(M=[I:J]\) has 1,013
 bits. Project orthogonally away from the first 208 rows of this basis.
 A ball search in the remaining 48 dimensions gives a necessary test
 for an original coset to meet the ball. For 9,562 specified nonzero
@@ -2088,6 +2097,10 @@ respective generators. Their indices over the principal ideals are
 51,202 and 59,393 at rank 512 and 659,458 and 4 at rank 1,024, in seed
 order. Integral coefficient distances and the norm of a totally positive
 form exclude the additional residues.
+For the rank-512 seed-one word of squared length \(575{,}923{,}014{,}045\),
+the first two shells of its principal ideal each have 1,024 signed words.
+The seconds have squared length \(993{,}699{,}708{,}404\) and span an
+index-256 subideal.
 \href{https://github.com/sashakolpakov/hooiwagen/blob/main/code/experiments/coefficient-prime-panels/darmstadt/benchmarks/high-rank-shells/README.md}{Exact shells and independent replay.}
 
 For a dyadic word \(z=a+Xb\), put \(Y=X^2\).
@@ -2106,7 +2119,8 @@ On held-out rank-512 seeds four and five, correcting signed pairs from
 a 65,536-entry sieve database on the first 32 of 104 basis rows improved
 on the best uncorrected pair by 21.03\% and 15.23\% in squared length.
 The corrected words also beat 90-CPU-second stock sieve runs on the same
-rows by 25.85\% and 26.88\%. Database acquisition took 52.26 and 48.40
+rows by 25.85\% and 26.88\%. In total, 52 and 263 distinct corrected squared lengths
+beat those controls. Database acquisition took 52.26 and 48.40
 CPU seconds, followed by 24.22 and 25.21 GPU seconds for the corrections.
 \href{https://github.com/sashakolpakov/hooiwagen/blob/main/code/experiments/coefficient-prime-panels/darmstadt/benchmarks/attained-words-dec16/README.md}{Signed words, matched comparisons and stage timings.}
 
