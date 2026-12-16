@@ -218,11 +218,11 @@ The input at each rank is the organizer’s seed-zero coefficient ideal of condu
 | Rank | Whole-ideal lower bound | Packing existence upper | SVP board threshold | Approx-SVP board threshold |
 |---:|---:|---:|---:|---:|
 | 512 | 1,149,445 | 59,538,486 | 35,145,549 | 274,772,303,847 |
-| 1,024 | 1,091,849 | 115,478,643 | 69,802,406 | 1,098,602,858,018 |
+| 1,024 | 1,091,881 | 115,478,643 | 69,802,406 | 1,098,602,858,018 |
 
 The original degree-32 and degree-16 class test alone gives 1,118,619 and 1,082,344. Reusing its cofactor bound in the real subfield of degree 64 raises these to **1,120,604** and **1,082,809**. Complete enumeration visits 5,112 and 3,927 nodes. The larger floors in the table also use a higher cofactor exclusion and signed constraints on the relative norm. The terminal run records give the input hashes, traversal counts and verifier hashes. The compact degree-64 replay certifies the intermediate bounds. [Current whole-ideal terminal records](benchmarks/whole-ideal-current.json) · [Earlier profile searches](benchmarks/whole-ideal-dec16-1324.json) · [Earlier terminal records](benchmarks/whole-ideal-runs.json) · [Compact two-input proof and replay](benchmarks/relative-profile/README.md)
 
-On seed one the whole-ideal floors are 1,136,438 and 1,089,473. The radial existence ceilings are 59,497,492 and 115,469,799. A separate population calculation guarantees 87,382 and 18,280,805,147 signed rotation orbits at the seed-zero squared radii 59,577,660 and 115,516,807. At the seed-one radii 59,536,639 and 115,507,961 the corresponding counts are at least 176,412 and 18,280,805,147. [Radial weighting and certified ceilings](benchmarks/cumulative-packing/volume_radial.md) [Proof, exact polynomial checks and original determinant replay](benchmarks/cumulative-packing/README.md)
+On seed one the whole-ideal floors are 1,136,438 and 1,089,505. The radial existence ceilings are 59,497,492 and 115,469,799. A separate population calculation guarantees 87,382 and 18,280,805,147 signed rotation orbits at the seed-zero squared radii 59,577,660 and 115,516,807. At the seed-one radii 59,536,639 and 115,507,961 the corresponding counts are at least 176,412 and 18,280,805,147. [Radial weighting and certified ceilings](benchmarks/cumulative-packing/volume_radial.md) [Proof, exact polynomial checks and original determinant replay](benchmarks/cumulative-packing/README.md)
 
 | Rank | Shortest exhibited on seed zero | Shortest exhibited on seed one |
 |---:|---:|---:|

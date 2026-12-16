@@ -1475,8 +1475,9 @@ length \(467{,}271{,}775\). The shortest vector listed for this input
 on 16 December 2026 was Niharika Gauraha's \(601{,}161{,}490\).
 This saves 22.27\% in squared length and 11.84\% in Euclidean length.
 Signed rotations preserve length here, so the new vector lies in a
-different orbit. Reduction and sieving emitted it in about 253 CPU seconds
-on a prepared 134-row section. The listing gives no comparable time.
+different orbit. From its reduced basis the sieve beat the listing
+in 37.33 seconds wall and reached our vector in 129.77 seconds wall.
+The listing gives no comparable time.
 Its global optimality is open. At rank 60, conductor 61, a search from
 the organizer basis took 23.65 CPU seconds to prove the exact minimum \(4{,}363{,}319\).
 A rotation of Christopher Smith's listed \(4{,}434{,}614\) also attains it.
@@ -1680,14 +1681,19 @@ and fitted weights give more than \(2^{337}\) surviving sign classes.
 This counts partial assignments, including ones with no short completion.
 \href{https://github.com/sashakolpakov/hooiwagen/blob/main/code/experiments/coefficient-prime-panels/darmstadt/benchmarks/enumeration_floor.py}{Exact determinant and state-count verification.}
 
-This comparison also yields a strict separation on the full rank-1,024
-inputs. At the seed-zero existence cap 115,478,643, an ordinary
-enumeration admits at least \(2^{8235}\) partial assignments at depth
-576 alone. Summing the weighted upper bounds over \emph{all} depths
-gives fewer than \(2^{8131}\) nodes. On seed one the respective bounds
-at 115,469,799 are \(2^{8321}\) at depth 560 and \(2^{8212}\) for the
-complete tree. The lower bounds price a Gaussian annulus on the same
-basis as the upper bounds. Both comparisons count nodes analytically.
+On the full rank-1,024 seed-zero input, an ordinary search through the
+existence cap 115,478,643 admits at least \(2^{8235}\) assignments at depth
+576 alone. The weighted search covering the entire ball admits fewer
+than \(2^{8131}\) across all depths. On seed one the corresponding counts
+at cap 115,469,799 are at least \(2^{8321}\) at depth 560 and fewer
+than \(2^{8212}\) overall. These bounds count nodes on the same bases.
+
+For \(1\le k\le n/2\) and a shortest word \(x\), every nonzero \((1\pm X^k)x\) has squared norm
+at least \(q(x)\). Adding nonnegative multiples of
+\(q((1\pm X^k)x)-q(x)\) to the rotation-averaged energy therefore gives an
+upper bound on that energy at \(x\). Bounding it Fourier mode by mode
+tightens the two tree sizes to fewer than \(2^{8127}\) and \(2^{8207}\)
+nodes while preserving a rotation of every shortest word.
 \href{https://github.com/sashakolpakov/hooiwagen/blob/main/code/experiments/coefficient-prime-panels/darmstadt/benchmarks/tree-cost/README.md}{Input geometry, annulus inequalities and independent prices.}
 
 Two public words give smaller rank-256 problems that we could finish.
@@ -1722,22 +1728,19 @@ orbits of residues. Ten integral filters excluded 116 and four
 full-dimensional affine searches excluded the rest.
 \href{https://github.com/sashakolpakov/hooiwagen/blob/main/code/experiments/coefficient-prime-panels/darmstadt/benchmarks/rank256-enlargement/README.md}{Scalar residues and complete shell replay.}
 
-The full basis inherited Gauraha's two public words and two earlier
-project words of squared lengths 718,523,375 and 723,087,829.
-The first 134 rows of a verified full basis had a Blichfeldt upper bound
-of \(542{,}253{,}163\), below the incoming word of squared length
-\(546{,}724{,}354\). A pump-and-jump reduction of that section took
-190.04 process CPU seconds. A stock BGJ1 sieve on its first 112 rows
-emitted the new vector during the final local stage, by 62.77 further
-sieve CPU seconds. The final database gave \(571{,}210{,}900\).
-Inserting the incoming word as the first basis row before the same
-reduction and sieve gave \(605{,}520{,}099\) in the front window.
+The full basis inherited Gauraha's two words and two project words.
+Its first 134 rows guaranteed a squared length at most \(542{,}253{,}163\),
+below the incoming \(546{,}724{,}354\). Pump-and-jump reduction took
+190.04 CPU seconds (649.26 seconds wall). A replay of stock BGJ1 on
+the first 112 resulting rows used 16.29 CPU seconds to beat the public
+word and 66.58 to emit our record. Its final database gave \(571{,}210{,}900\).
+The old and new 112-dimensional spans intersect in dimension 90.
+Each excludes every signed rotation of the other window's best word.
+Thus the reduction changed which of these orbits the sieve could reach.
 The same determinant rule selected rank 146 on both rank-512 inputs.
 It guaranteed squared lengths at most 496,827,065,488 and
 559,996,328,596, respectively. On the two selected prefixes the same
 pump and stock sieve missed both incoming words.
-All 256 signed coordinates of the rank-256 word are nonzero. Their
-HNF expansion has first coefficient 4,983.
 \href{https://github.com/sashakolpakov/hooiwagen/blob/main/code/experiments/coefficient-prime-panels/darmstadt/benchmarks/attained-words-dec16/README.md}{Signed vector and organizer check.}
 
 For this new word \(z\), the shortest vectors of \(zR\) are precisely
@@ -1895,7 +1898,7 @@ degree-64 real evaluation ideals give whole-input squared floors
 1,120,604 and 1,082,809 from this published cofactor alone.
 With the stronger cofactor bounds, signed inequalities on the child
 coordinates raise the floors at ranks 512 and 1,024 to 1,149,445 and
-1,091,849 on seed zero, and to 1,136,438 and 1,089,473 on seed one.
+1,091,881 on seed zero, and to 1,136,438 and 1,089,505 on seed one.
 \href{https://github.com/sashakolpakov/hooiwagen/blob/main/code/experiments/coefficient-prime-panels/darmstadt/benchmarks/whole-ideal-current.json}{Higher exclusions and verification records.}
 \href{https://github.com/sashakolpakov/hooiwagen/blob/main/code/experiments/coefficient-prime-panels/darmstadt/benchmarks/relative-profile/README.md}{Compact replay of the degree-64 bounds.}
 
@@ -2099,7 +2102,13 @@ At rank 1,024 the signed schedule improved the best ordinary squared
 length by 5.62\% at the common 124.20 CPU-second cutoff.
 On seed one an ordinary run won, at
 \(3{,}202{,}581{,}355{,}953{,}633{,}221{,}191\).
-\href{https://github.com/sashakolpakov/hooiwagen/blob/main/code/experiments/coefficient-prime-panels/darmstadt/benchmarks/attained-words-dec16/README.md}{Signed coordinates, both controls and timing boundaries.}
+On held-out rank-512 seeds four and five, correcting signed pairs from
+a 65,536-entry sieve database on the first 32 of 104 basis rows improved
+on the best uncorrected pair by 21.03\% and 15.23\% in squared length.
+The corrected words also beat 90-CPU-second stock sieve runs on the same
+rows by 25.85\% and 26.88\%. Database acquisition took 52.26 and 48.40
+CPU seconds, followed by 24.22 and 25.21 GPU seconds for the corrections.
+\href{https://github.com/sashakolpakov/hooiwagen/blob/main/code/experiments/coefficient-prime-panels/darmstadt/benchmarks/attained-words-dec16/README.md}{Signed words, matched comparisons and stage timings.}
 
 A rotation can shorten a word in the ordinary coefficient metric
 at a non-dyadic conductor. For prime conductor \(p\), pad the coefficients

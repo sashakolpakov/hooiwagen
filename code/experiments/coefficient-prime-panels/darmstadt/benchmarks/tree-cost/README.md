@@ -9,9 +9,13 @@ These are the official Darmstadt conductor-2,048, rank-1,024, seed-zero and seed
 
 The ratios compare admitted nodes. Setup costs, candidate proposals that fail a partial test, per-node costs and time to a first hit require separate measurements. Running these two high-rank trees through completion and obtaining the ambient shortest vectors remain open.
 
+When the required output is the **complete shortest shell**, the fitted form has sharper full-tree bounds of \(2^{8127}\) and \(2^{8207}\) (strict upper bounds). With the same ordinary lower counts this gives ratios exceeding \(2^{108}\) and \(2^{114}\). To see where the improvement comes from, let \(z\) be a global shortest vector. The ideal contains each nonzero product \((1\pm X^k)z\), so \(q((1\pm X^k)z)-q(z)\ge0\). In Fourier mode \(j\) the corresponding multiplier is \(1\pm2\cos(k(2j+1)\pi/1024)\). The verifier adds a nonnegative rational combination of these multipliers to the rotation-averaged form and bounds the result in every Fourier mode. Its maximum bounds the mean rotation energy of \(z\) in units of \(q(z)\). Some rotation of every shortest vector therefore survives the tighter cutoff. The table above uses the cutoff that retains a rotation of **every** word through the stated radius.
+
 ## Reproduce the arithmetic
 
 With Python 3 and python-flint (tested with 0.9.0), run `python verify.py` beside the two compressed geometry files. The reader uses 192-bit Arb balls and exact rational determinant arithmetic. It verifies both table rows and an additional intermediate choice of weights. For a single named fixture use `python verify.py --seed 1 --hnf PATH`; this also compares the literal input-file digest. On the reference host the two pricing replays together took 0.56 seconds wall time and 0.24 seconds user CPU. This excludes basis acquisition and geometry certification.
+
+Run `python verify-first.py` alongside the same two geometry files to check the shortest-shell prices. It reads [the rational multiplier certificates](first-only.json.gz), checks both sets of Fourier inequalities with 224-bit Arb arithmetic, and recomputes the suffix bounds. It also prices a separate search using the final 512 Gram–Schmidt directions and the ordinary sphere, giving shortest-shell upper bounds below \(2^{8207}\) and \(2^{8288}\). Each search has its own surviving rotation. Both scripts accept `--seed` and `--hnf`.
 
 ## Why the search keeps the shortest vectors
 

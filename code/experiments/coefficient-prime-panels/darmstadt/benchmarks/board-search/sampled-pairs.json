@@ -1,0 +1,156 @@
+{
+  "scope": "Observed finite calibration, 1024 sampled representatives per input, both signs of each distinct pair and arbitrary real corrections in the first 112 basis rows. Each independent reader regenerated its bank. These records identify the private geometry by digest.",
+  "cases": [
+    {
+      "n": 512,
+      "s": 0,
+      "board": 274772303847,
+      "source": "2483c1f892703771dcf93cecd5b58537dc1d9668e5655beaf7018178b0e3a418",
+      "bank": {
+        "python_cpu": 5.151432,
+        "child_cpu": 7.483785,
+        "wall": 17.494841457810253
+      },
+      "feasible": {
+        "all_recipes": 1047552,
+        "max_integer_grade": 27061704557,
+        "uniform_rational_grade_upper": 27077031601,
+        "cost": {
+          "python_cpu": 0.690817,
+          "child_cpu": 0.0,
+          "wall": 1.178178166039288
+        }
+      }
+    },
+    {
+      "n": 512,
+      "s": 1,
+      "board": 274583112094,
+      "source": "438bbfb5af5e77f3ff69b5b8ecaaaa02ffa884056abc341ae0ba682cf244cff5",
+      "bank": {
+        "python_cpu": 5.195117,
+        "child_cpu": 7.374748,
+        "wall": 17.4598508332856
+      },
+      "feasible": {
+        "all_recipes": 1047552,
+        "max_integer_grade": 32954166391,
+        "uniform_rational_grade_upper": 32970933241,
+        "cost": {
+          "python_cpu": 0.6800869999999994,
+          "child_cpu": 0.0,
+          "wall": 1.1836041253991425
+        }
+      }
+    },
+    {
+      "n": 1024,
+      "s": 0,
+      "board": 1098602858018,
+      "source": "d0005ba9a1d74a68519a50bc4a5e67107941d0b72e944438e3a9d80a3242169e",
+      "bank": {
+        "python_cpu": 15.43731,
+        "child_cpu": 21.618072,
+        "wall": 57.67419399973005
+      },
+      "dual_exact": {
+        "python_cpu": 2.415007000000001,
+        "child_cpu": 0.0,
+        "wall": 3.3321012500673532
+      },
+      "board_test": {
+        "B": 1098602858018,
+        "remaining": [
+          1686,
+          4,
+          0
+        ],
+        "cost": {
+          "python_cpu": 0.005095000000000738,
+          "child_cpu": 0.0,
+          "wall": 0.005102124996483326
+        }
+      },
+      "floor_test": {
+        "B": 50744943210028726,
+        "remaining": [
+          353846,
+          147219,
+          56817,
+          22910,
+          9244,
+          3797,
+          1701,
+          714,
+          296,
+          139,
+          44,
+          26,
+          8,
+          2,
+          0
+        ],
+        "cost": {
+          "python_cpu": 0.43647600000000253,
+          "child_cpu": 0.0,
+          "wall": 1.0093856253661215
+        }
+      }
+    },
+    {
+      "n": 1024,
+      "s": 1,
+      "board": 1098518724127,
+      "source": "2f740779f92df4e24a3aba0aa24d7e86db2f44a87c48e3ee013585473d218605",
+      "bank": {
+        "python_cpu": 15.293404,
+        "child_cpu": 21.808278,
+        "wall": 57.65328137530014
+      },
+      "dual_exact": {
+        "python_cpu": 2.4008660000000006,
+        "child_cpu": 0.0,
+        "wall": 3.310295125003904
+      },
+      "board_test": {
+        "B": 1098518724127,
+        "remaining": [
+          2114,
+          7,
+          0
+        ],
+        "cost": {
+          "python_cpu": 0.005794000000001631,
+          "child_cpu": 0.0,
+          "wall": 0.005794791970402002
+        }
+      },
+      "floor_test": {
+        "B": 26494822306644984,
+        "remaining": [
+          318285,
+          85534,
+          26230,
+          8628,
+          2592,
+          1194,
+          488,
+          146,
+          80,
+          24,
+          19,
+          7,
+          1,
+          1,
+          1,
+          0
+        ],
+        "cost": {
+          "python_cpu": 0.3472350000000013,
+          "child_cpu": 0.0,
+          "wall": 0.6825353330932558
+        }
+      }
+    }
+  ]
+}
