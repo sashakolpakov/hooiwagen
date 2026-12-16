@@ -1,0 +1,72 @@
+{
+ "cases": [
+  {
+   "seed": 0,
+   "board": 274772303847,
+   "named_board_list": {
+    "label": 1,
+    "target_sha256": "21c1d3906c5c6e522305f11d0e104847bc86d76cbfc91f2695c7bc86c013b997",
+    "signed_sha256": [
+     "cbbb6d5bd803edf22d9eb5e721449776c479436b23224634f4be05d9df65a87b",
+     "8fdf78fdd00d7cf092704774832910883b7af9f77df620c9a4b5e7d2ef750859",
+     "f43e6138e7a8455c16846b6b9f34dc0e78365585e77592e3ed0a166a72ffc986",
+     "97fc455c8c421deae6cd2d48366723d76f02fcfe57018adaf0c1becfd2b9f49a"
+    ],
+    "distances": [
+     244991225423,
+     244991566764,
+     244991576072,
+     244991917413
+    ]
+   },
+   "complete_affine_visits": 13146956
+  },
+  {
+   "seed": 1,
+   "board": 274583112094,
+   "max_board_list": 3,
+   "real": [
+    "331687318106677267262025/1309992347776",
+    "575923014045/2"
+   ],
+   "integral": [
+    253197905108,
+    287961507080
+   ],
+   "board_triangle": {
+    "label": 1,
+    "target_sha256": "1fe2fbf24227074a8171f9b0b97986097add85b7c555ebe857afc45d85b1729b",
+    "signed_sha256": [
+     "a47e760aa3bb0ca1c864a92c2f48e568570ed2ffe1cc021e23e35f198fc23057",
+     "a02b3ef7b5a30dcb1f0b9e7d96e1c67ea75448b2f80d5187cc7ab2f7c8584bb2",
+     "d62aafa4d6b642ce6bda3817236457e3d0fa55b68927f21b70bd4b37b1fe6cec"
+    ],
+    "distances": [
+     253197905107,
+     253197905108,
+     253197905108
+    ]
+   },
+   "four_at_its_threshold": {
+    "label": 1,
+    "target_sha256": "6e021bf4dcc60754652b0e0fe3de410136aa1d86ceed7c79de7f2f6a956a6dd4",
+    "signed_sha256": [
+     "a47e760aa3bb0ca1c864a92c2f48e568570ed2ffe1cc021e23e35f198fc23057",
+     "a02b3ef7b5a30dcb1f0b9e7d96e1c67ea75448b2f80d5187cc7ab2f7c8584bb2",
+     "d4bbf47ca871fadce7547b5278cf6be80df4be19cd9416b98015e97e22a52953",
+     "7469f2253e96c1a4dd02606d62050e4f359dbea80d1e870ed22d0e0389f8eee3"
+    ],
+    "distances": [
+     287961507080,
+     287961507079,
+     287961507079,
+     287961507078
+    ]
+   }
+  }
+ ],
+ "cpu_seconds": 8.185612,
+ "wall_seconds": 12.258922041859478,
+ "scope": "From copied package and public inputs; two-shell enumeration separately replayed.",
+ "external_wall_s": 12.532763416878879
+}

@@ -1696,36 +1696,25 @@ tightens the two tree sizes to fewer than \(2^{8127}\) and \(2^{8207}\)
 nodes while preserving a rotation of every shortest word.
 \href{https://github.com/sashakolpakov/hooiwagen/blob/main/code/experiments/coefficient-prime-panels/darmstadt/benchmarks/tree-cost/README.md}{Input geometry, annulus inequalities and independent prices.}
 
-Two public words give smaller rank-256 problems that we could finish.
-On December 15, Niharika Gauraha submitted \(x,y\in I\) of squared
-lengths \(601{,}161{,}490\) and \(655{,}135{,}883\), respectively.
-In the basis of the 256 rotations of \(x\), enumeration through \(q(x)\)
-found precisely its 512 signed rotations. The same test on \(y\) gave
-the same count. In a serial repeat from each generator and organizer basis,
-our search took 1.09 and 1.20 total CPU seconds through verification.
-PARI returned the identical sets in 4.94 and 10.91 CPU seconds.
-Wall times were 3.26 and 2.35 seconds for our search, and 15.52 and 30.56
-seconds for PARI. Our two executables took 1.84 CPU seconds to compile once.
+For Niharika Gauraha's December 15 rank-256 words \(x,y\) of squared
+lengths \(601{,}161{,}490\) and \(655{,}135{,}883\), the first shells
+of \(xR,yR\) consist of the 512 signed rotations of each generator.
+From each generator and organizer basis, our serial enumeration and
+verification took 1.09 and 1.20 CPU seconds (3.26 and 2.35 wall).
+PARI returned the same sets in 4.94 and 10.91 CPU seconds (15.52 and
+30.56 wall). Compiling both of our executables took 1.84 CPU seconds.
 \href{https://github.com/sashakolpakov/hooiwagen/blob/main/code/experiments/coefficient-prime-panels/darmstadt/benchmarks/principal-timing.json}{Matched timing records.}
-Thus each word is shortest among \emph{all} its nonzero
-multiples in \(R=\mathbb Z[\zeta_{512}]\).
-The indices of \(xR\) and \(yR\) in \(I\) are their absolute norms
-divided by \(P\). Computing these norms by resultants gives coprime
-indices, of bit lengths 1,082 and 1,086. The index of their sum
-divides both, so \(I=xR+yR\). Every nonzero word through the packing
-cap must use both generators. Adjoining all elements of the
-challenge ideal whose power-of-two multiples lie in \(xR\) enlarges
-\(xR\) by a factor of eight. A second complete enumeration found the
-same 512 shortest vectors in this larger lattice.
+In \(R=\mathbb Z[\zeta_{512}]\) the resultant indices
+\(|N(x)|/P,|N(y)|/P\) have 1,082 and 1,086 bits and are coprime.
+Their sum ideal therefore equals \(I\). Every nonzero word through the
+packing cap needs both generators. The eightfold dyadic saturation
+of \(xR\) retains the complete first shell.
 \href{https://www.latticechallenge.org/ideallattice-challenge/alphasvphalloffame.php}{Darmstadt submissions.}
 
-For the earlier word \(x\) at squared length \(601{,}161{,}490\),
-one split-prime enlargement and its eightfold dyadic extension
-also preserve the 512 signed firsts. The latter contains
-\(188{,}203{,}212{,}300{,}296\) cosets of \(xR\).
-A complete 48-coordinate projection gave 120 nonzero rotation
-orbits of residues. Ten integral filters excluded 116 and four
-full-dimensional affine searches excluded the rest.
+A split-prime enlargement of \(xR\) and its eightfold dyadic extension
+also retain that shell. The latter contains \(188{,}203{,}212{,}300{,}296\)
+cosets of \(xR\). Of 120 nonzero residue orbits in a 48-coordinate
+projection, integral filters excluded 116 and affine searches the other four.
 \href{https://github.com/sashakolpakov/hooiwagen/blob/main/code/experiments/coefficient-prime-panels/darmstadt/benchmarks/rank256-enlargement/README.md}{Scalar residues and complete shell replay.}
 
 The first 134 rows of a basis built with four known words guaranteed a
@@ -1737,13 +1726,22 @@ and reached \(467{,}271{,}775\) in 66.58. Its terminal database gave
 Each excludes every rotation of the other's winner. A one-row exchange
 took 1.74 CPU seconds to select. The ensuing sieve beat the listing in
 6.66 CPU seconds and ultimately reached \(531{,}445{,}611\).
-At rank 512 an earlier determinant test selected 146 rows on both
-inputs; both pump-and-sieve runs missed their incoming words.
-On later 160-row bases the signed packing integral guarantees squared
-lengths at most 378,596,398,191 and 431,378,032,295. In their original
-orders the first prefixes certified to improve the incoming records
-have 147 and 145 rows. Full-prefix fplll searches on 149 and 148 rows
-each reached 12 solver CPU seconds without a complete leaf.
+At rank 512 both 146-row pump-and-sieve runs missed their incoming records.
+On later 160-row bases signed packing guarantees squared lengths at most
+378,596,398,191 and 431,378,032,295. In the original orders the first
+prefixes to certify improvement have 147 and 145 rows. On 149 and 148
+rows fplll reached 12 solver CPU seconds per seed without a complete leaf.
+
+On the 160-row bases we tested 64 fixed tails per seed, allowing all
+integer corrections on the first 48 rows. Reducing the dual basis and
+reversing the primal order cut visits from 5,968,688 to 138,875 and
+26,401,890 to 179,163. Both orders certified every tail empty through
+the incoming record. Elapsed times fell from 1.605 to 1.513 and 2.274
+to 1.427 seconds, including setup and verification on the supplied
+bases and tails. On the same panels stock fplll proved CVP finished
+18 and 20 of 64 targets in 35 CPU seconds per seed (44.04 and 40.47
+seconds wall). Each completed call also gave the exact distance above
+the cutoff.
 \href{https://github.com/sashakolpakov/hooiwagen/blob/main/code/experiments/coefficient-prime-panels/darmstadt/benchmarks/attained-words-dec16/README.md}{Signed vectors, prefix determinants and search timings.}
 
 Write \(z,w\) for the rank-256 words of squared lengths
@@ -2002,20 +2000,22 @@ Centering recovers the only possible word through the board at a
 specified label in these 9,033- and 69,656-bit quotients.
 \href{https://github.com/sashakolpakov/hooiwagen/blob/main/code/experiments/coefficient-prime-panels/darmstadt/README.md#official-ranks-512-and-1024}{Signed words and section bounds.}
 
-On the two rank-512 inputs, take the shorter periods $x$ of squared
-lengths 489,983,142,723 and 575,923,014,045. At the respective packing
-bounds, any ball contains at most one word from a specified interval
-of $2^{257}+1$ scalar labels in $I/xR$. At the larger organizer radius,
-an integral midpoint already admits both $0$ and $x$ at label zero.
-Replacing $x$ by $(16-X)x$ and $(8-X)x$, respectively, and choosing
-a unit scalar stride restores uniqueness over $2^{65}+1$ consecutive
-labels at that radius. Two words in one ball of squared radius $B$
-have squared separation at most $4B$. A search on the doubled interval
-excludes every nonzero difference. The quotient orders grow by
-2,048 and 1,536 bits. At the origin, supplied rounded labels recovered
-eight and five archived words through $4B$ in 15.18 and 10.99 CPU
-seconds, including setup and two empty controls per seed. Finding
-an occupied interval for a new board word remains open.
+For rank-512 periods \(x\) of squared lengths 489,983,142,723 and
+575,923,014,045, every ball at the packing bound contains at most one
+word from a specified interval of \(2^{257}+1\) labels in \(I/xR\).
+At the organizer squared radius \(B\), one label gives exactly four
+words at a specified integral target on seed zero. On seed one the
+maximum over all targets for one label is three, by the two shells of
+\(xR\). Replacing \(x\) by \((16-X)x\) and \((8-X)x\), respectively,
+costs 2,048 and 1,536 quotient bits and restores uniqueness over
+\(2^{65}+1\) labels in specified strides. At the origin, supplied
+rounded labels recovered eight and five archived words through \(4B\)
+in 15.18 and 10.99 CPU seconds including setup and two empty controls
+per seed. Separate split-prime checks give two 5,121-bit quotients.
+On each, with probability greater than \(1-2^{-128}\) over a uniform
+unit stride, every interval of half-width \(2^{1069}\) contains at most
+one word per ball at \(B\). Certifying a chosen stride at that width
+and locating a new board word remain open.
 \href{https://github.com/sashakolpakov/hooiwagen/blob/main/code/experiments/coefficient-prime-panels/darmstadt/benchmarks/scalar512/README.md}{Cyclic presentations, interval proofs and recovery timings.}
 
 The earlier mixed-packet words also give exact solutions in larger sections.
