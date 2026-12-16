@@ -23,7 +23,7 @@ On the original ideal the first traversal visited 212,156,416 nodes in 1,201.174
 
 At the 2013 submission’s smaller squared cap of 8,757,825, the third full-ideal search used an index-one basis containing 55 of that word’s rotations. Preparing and checking the basis took 4.756 s. A certified Fourier bound let the tree restrict the last 61 Gram–Schmidt directions to squared radius 7,983,634 while preserving a representative of every qualifying rotation orbit. The tree visited **1,791,864,832 nodes** and reached 57 leaves including zero. It recovered 112 signed words directly. Expanding their rotations produced **256 distinct words, exactly one orbit**, the 2013 submission’s. Each coordinate vector passed a separate original HNF and squared-norm check. The search stopped at its 1,800 s limit (1,800.393 s process wall, 266.838 s CPU, 1,801.730 s including the tree driver). The shortest length in the full ideal remains open. [Full basis](rank128.svp-lll.gz) · [Measured counts](rank128.json)
 
-The class calculation on the original ideal gives a squared-minimum lower bound of **1,237,532**. A complete [real-profile exclusion](profiles/README.md) raises the lower bound to **2,000,001**. The verified 2013 SVP word gives the upper bound **8,757,825**. [Arithmetic verifier](rank128_class.py) · [Class transcript](rank128-class.json)
+The class calculation on the original ideal gives a squared-minimum lower bound of **1,237,532**. A complete [real-profile exclusion](profiles/README.md) raises the lower bound to **2,000,001**. Repricing the original degree-64 geometry and two earlier archives through cap 2,090,000 gave 7,726,839 proposals, including 1,236,272 fresh strict exclusions. The independent traversal closed empty, giving **2,090,001** on the full ideal. [Terminal audit record](whole-ideal-dec16-1324.json) The verified 2013 SVP word gives the upper bound **8,757,825**. [Arithmetic verifier](rank128_class.py) · [Class transcript](rank128-class.json)
 
 ## Replay
 
@@ -48,3 +48,10 @@ python3 bounded_tree.py "$I" /tmp/bounded-form /tmp/bounded-tree --cap 8757825 -
 ```
 
 The last three commands begin with archived full bases. The driver checks each against the HNF and rebuilds the exact descriptor used in the measured trial. A completed tree certifies the entire closed ball. For a timed-out traversal, `verified_words` contains the validated hits and their opposites. In orbit mode it also includes every negacyclic rotation of those hits. The number found before the time limit can differ across machines. [Shared integer-tree driver](bounded_tree.py)
+
+
+### The four-factor enlargement of the 2013 word’s ideal
+
+Let $x$ be the 2013 word of squared length 8,757,825. Enlarging $xR$ by its selected factors above 257 (two distinct roots), 149,249 and 8,784,641 gives a full-rank ideal $J$ of residual prime index 47,912,896,366,045,769,656,633,601 in the challenge ideal. The entire shell of $J$ consists of the 256 signed rotations of $x$. Every intermediate additive lattice between $xR$ and $J$ inherits that minimum and shell. There are 1,040 such lattices including the endpoints, of which 16 are ideals.
+
+The completed calculation covered 170 triples. The last 16 required 316 disjoint searches, 67,602,990,587 nodes and 2,415.63 kernel CPU seconds. A separate portable reader verifies the original HNF, the two indices and both search bounds. Its measured replays cover a 4,530,791-node partition and a planted nonzero partition. The complete independent traversal is available as a separate command. [Certificate, proof and reproduction](four-factor-shell/README.md)

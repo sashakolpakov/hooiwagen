@@ -1,0 +1,229 @@
+{
+  "cutoff_utc": "2026-12-16T13:24:00+00:00",
+  "scope": "Terminal provenance for whole original-ideal lower bounds. Direction banks, original Fourier readouts, upstream class calculations and full lower-tree replays are additional archive inputs.",
+  "consolidated_later": {
+    "path": "advance6/cycle.json",
+    "sha256": "45b9d0e7ee4b7cba2cfa1c83b37017ec2dda3098bba1704b45983cca74dc6c30",
+    "saved_utc": "2026-12-16T13:26:24+00:00"
+  },
+  "precutoff_original_summary": {
+    "path": "advance6/global/summary.json",
+    "sha256": "bb22d30eb34d1cb88dd84983a372f7f908cd4cca5aae0b3821232b434c945067",
+    "saved_utc": "2026-12-16T13:12:37+00:00"
+  },
+  "whole_ideal": [
+    {
+      "rank": 512,
+      "seed": 0,
+      "squared_lower": 1148293,
+      "original": "3dc8cd4c6e4c68869c96ca8bb7b9e17f1088a70e979860abeae92b4facab12cf",
+      "advance6_attempted_cap": 1148292,
+      "remaining_partial_addresses": 0,
+      "status": "empty",
+      "terminal": {
+        "path": "advance6/global/checks/final-512-0.json",
+        "sha256": "a941eba0081fe9a1597156128eae6573b4a1118d73a23e457062cec615324a2f",
+        "saved_utc": "2026-12-16T13:10:01+00:00"
+      },
+      "checked_sources": [
+        {
+          "path": "advance6/global/projected/512-0/result.json",
+          "sha256": "9a75b78625480d419130995e96a35fc295449001fe82977292bf7b6cae980be3",
+          "saved_utc": "2026-12-16T13:08:12+00:00"
+        },
+        {
+          "path": "advance6/global/checks/base-512-0.json",
+          "sha256": "0f5d4066261678b2f7cb2745b6f462f95776071ed543c0c3ed02ef35cf26313c",
+          "saved_utc": "2026-12-16T13:09:08+00:00"
+        },
+        {
+          "path": "advance6/global/checks/projected.py",
+          "sha256": "bc2b219e51bca16f1f1d6a36d077da159aa25d8a4d4f302c7024ad4875e32ec5",
+          "saved_utc": "2026-12-16T13:09:43+00:00"
+        },
+        {
+          "path": "advance6/global/projected/protocol.md",
+          "sha256": "89d00fc3005796db3f040d2c2bca5e4e4fa31caeb3f7a22005e3fd9fd5624708",
+          "saved_utc": "2026-12-16T13:07:48+00:00"
+        },
+        {
+          "path": "advance6/global/512-0/result.json",
+          "sha256": "0afdddb1c46a9f91f081deef55ee60f0cdc23ffa12168238846b0ac4165b036c",
+          "saved_utc": "2026-12-16T13:04:15+00:00"
+        },
+        {
+          "path": "advance6/global/checks/audit.py",
+          "sha256": "686366efb04faf7333178c2ff245569e7eb46898622bbefefece67a522964bdd",
+          "saved_utc": "2026-12-16T13:08:39+00:00"
+        }
+      ]
+    },
+    {
+      "rank": 512,
+      "seed": 1,
+      "squared_lower": 1135286,
+      "original": "19d52d8f7dfd33519108f26020af59fdb73d4430901798b3f018216c4881ff6d",
+      "advance6_attempted_cap": 1135285,
+      "remaining_partial_addresses": 0,
+      "status": "empty",
+      "terminal": {
+        "path": "advance6/global/checks/final-512-1.json",
+        "sha256": "597b15d68d2c6412eda316e9bae5cb40fd71a8acd52c3ffd1c86abf05585e120",
+        "saved_utc": "2026-12-16T13:09:56+00:00"
+      },
+      "checked_sources": [
+        {
+          "path": "advance6/global/projected/512-1/result.json",
+          "sha256": "54fd8d34e8ff2b4c3614ef5348e7f23bc690cf2ddaf5862452da0a7ab4f011ee",
+          "saved_utc": "2026-12-16T13:08:08+00:00"
+        },
+        {
+          "path": "advance6/global/checks/base-512-1.json",
+          "sha256": "fe3d7c4f7ba7f1a867992bee3de5d92041d409a5d35457938d5f8b0ad07df0a6",
+          "saved_utc": "2026-12-16T13:09:14+00:00"
+        },
+        {
+          "path": "advance6/global/checks/projected.py",
+          "sha256": "bc2b219e51bca16f1f1d6a36d077da159aa25d8a4d4f302c7024ad4875e32ec5",
+          "saved_utc": "2026-12-16T13:09:43+00:00"
+        },
+        {
+          "path": "advance6/global/projected/protocol.md",
+          "sha256": "89d00fc3005796db3f040d2c2bca5e4e4fa31caeb3f7a22005e3fd9fd5624708",
+          "saved_utc": "2026-12-16T13:07:48+00:00"
+        },
+        {
+          "path": "advance6/global/512-1/result.json",
+          "sha256": "8e4aabd71d0367852b12bf42ed87af368df9f17bf6219424e62197e2c76e92ea",
+          "saved_utc": "2026-12-16T13:04:14+00:00"
+        },
+        {
+          "path": "advance6/global/checks/audit.py",
+          "sha256": "686366efb04faf7333178c2ff245569e7eb46898622bbefefece67a522964bdd",
+          "saved_utc": "2026-12-16T13:08:39+00:00"
+        }
+      ]
+    },
+    {
+      "rank": 1024,
+      "seed": 0,
+      "squared_lower": 1091593,
+      "original": "f9d90473ab874961eb5c6c9160c055373044f018f6365485892df66bca380440",
+      "advance6_attempted_cap": 1091656,
+      "remaining_partial_addresses": 123203,
+      "status": "CPU",
+      "terminal": {
+        "path": "advance6/global/checks/final-1024-0.json",
+        "sha256": "d71793d75207460c32f247f61723245fe665a2f5e67ecedbd6e3b41d4c4871ce",
+        "saved_utc": "2026-12-16T13:12:27+00:00"
+      },
+      "checked_sources": [
+        {
+          "path": "advance6/global/projected/1024-0/result.json",
+          "sha256": "c619e5d7c87b2897ad782eca674562ebcac237bede530e5b8634fb1591a6308b",
+          "saved_utc": "2026-12-16T13:11:59+00:00"
+        },
+        {
+          "path": "advance6/global/checks/base-1024-0.json",
+          "sha256": "48242a773e691a091f83d009ab041a130037bb6621267875adc9f3ffd1e11b4a",
+          "saved_utc": "2026-12-16T13:09:51+00:00"
+        },
+        {
+          "path": "advance6/global/checks/projected.py",
+          "sha256": "bc2b219e51bca16f1f1d6a36d077da159aa25d8a4d4f302c7024ad4875e32ec5",
+          "saved_utc": "2026-12-16T13:09:43+00:00"
+        },
+        {
+          "path": "advance6/global/projected/protocol.md",
+          "sha256": "89d00fc3005796db3f040d2c2bca5e4e4fa31caeb3f7a22005e3fd9fd5624708",
+          "saved_utc": "2026-12-16T13:07:48+00:00"
+        },
+        {
+          "path": "advance6/global/1024-0/result.json",
+          "sha256": "c2bb1b55d66df25005360a286d5b89416e7395c4d69117e32b0557f9cfbc3337",
+          "saved_utc": "2026-12-16T13:05:48+00:00"
+        },
+        {
+          "path": "advance6/global/checks/audit.py",
+          "sha256": "686366efb04faf7333178c2ff245569e7eb46898622bbefefece67a522964bdd",
+          "saved_utc": "2026-12-16T13:08:39+00:00"
+        }
+      ],
+      "establishing_midpoint": [
+        {
+          "path": "advance5/whole-proof/checks/prefix1024.json",
+          "sha256": "d217e4665c3b13a1d077fd79bdcff18f10e323512c4f6b1b8d9f0a5a71c489c1",
+          "saved_utc": "2026-12-16T12:50:18+00:00"
+        },
+        {
+          "path": "advance5/whole-proof/checks/1024-0-8.json",
+          "sha256": "d4d39c35fb11939f353faecda5d9b45a6dcb2028fd95f902c82a7532a4af342a",
+          "saved_utc": "2026-12-16T12:50:00+00:00"
+        },
+        {
+          "path": "advance5/whole-proof/1024-0-8/result.json",
+          "sha256": "50f788eb93c28a3964619fdfa8aa1a806e214996b619f850fc93a30a2b2fd56c",
+          "saved_utc": "2026-12-16T12:49:21+00:00"
+        },
+        {
+          "path": "advance5/whole-proof/checks/prefix_check.py",
+          "sha256": "66867ea9b8efde6087fdf4a1480bfbac91a18a5a4d0ccb1cc4dc5ceb133b6225",
+          "saved_utc": "2026-12-16T12:50:01+00:00"
+        },
+        {
+          "path": "advance5/whole-proof/checks/warm_check.py",
+          "sha256": "aee760f27f10442e6ad7b655036c09789cb37b79bc99b6bd16b018dd78b25ad7",
+          "saved_utc": "2026-12-16T12:49:21+00:00"
+        }
+      ],
+      "joined_midpoint_frontier": 18242,
+      "joined_sha256": "62b84571a1857b18c5cc44ac52458a7312d96328bde94717f5400b7be7df0191"
+    },
+    {
+      "rank": 1024,
+      "seed": 1,
+      "squared_lower": 1088737,
+      "original": "fa1ad152b522f044a9c20d772bfda7853cf2878fe7acf2548a6271dab7cbaf93",
+      "advance6_attempted_cap": 1088736,
+      "remaining_partial_addresses": 0,
+      "status": "empty",
+      "terminal": {
+        "path": "advance6/global/checks/final-1024-1.json",
+        "sha256": "c6576e951eee5ce22e414a49a4563b3be2d1bbd829ee133529e6d2f6bfa00ee7",
+        "saved_utc": "2026-12-16T13:09:56+00:00"
+      },
+      "checked_sources": [
+        {
+          "path": "advance6/global/projected/1024-1/result.json",
+          "sha256": "84f80baeca2b25e32ca30497d2ea99a658d6ce2c975e43d96fbf90b6288e180f",
+          "saved_utc": "2026-12-16T13:08:04+00:00"
+        },
+        {
+          "path": "advance6/global/checks/base-1024-1.json",
+          "sha256": "1271266f452efacaf6247c40088e41202c4076de22eb9770222e21b7d56ace50",
+          "saved_utc": "2026-12-16T13:09:37+00:00"
+        },
+        {
+          "path": "advance6/global/checks/projected.py",
+          "sha256": "bc2b219e51bca16f1f1d6a36d077da159aa25d8a4d4f302c7024ad4875e32ec5",
+          "saved_utc": "2026-12-16T13:09:43+00:00"
+        },
+        {
+          "path": "advance6/global/projected/protocol.md",
+          "sha256": "89d00fc3005796db3f040d2c2bca5e4e4fa31caeb3f7a22005e3fd9fd5624708",
+          "saved_utc": "2026-12-16T13:07:48+00:00"
+        },
+        {
+          "path": "advance6/global/1024-1/result.json",
+          "sha256": "f8b57a4f9544b5f2ced549d4244e3e358a6186b31f63c8ffb445b527c61bdbe4",
+          "saved_utc": "2026-12-16T13:05:59+00:00"
+        },
+        {
+          "path": "advance6/global/checks/audit.py",
+          "sha256": "686366efb04faf7333178c2ff245569e7eb46898622bbefefece67a522964bdd",
+          "saved_utc": "2026-12-16T13:08:39+00:00"
+        }
+      ]
+    }
+  ]
+}

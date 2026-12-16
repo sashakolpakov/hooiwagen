@@ -651,8 +651,8 @@
     "Boudgoust--Gachon--Pellet-Mary approximate Hermite-SVP attribution and Theorem 3.1 locator retained from the announcement"
   ],
   "generated_by": "code/build/consolidate_reference.py",
-  "generated_input_sha256": "445b3fb70a49eb87a746cbfb3c06ca6814a81c83a81e59fcb4c4f6eae8920b21",
-  "generated_output_sha256": "985a3a75f759188a3ec51e9107ef33ca1759e288dc88d074bcde71572dacf89d",
+  "generated_input_sha256": "28f71fe52dad885994283b133d2c7cf7fe528e19cf84714a09b1a667e9e1fd00",
+  "generated_output_sha256": "85e4bb46979981dc3470bb239ad121b30241b0614556a0a381e4662316be83b7",
   "label_crosswalk": [
     {
       "chapter": "decoding-theory",
@@ -2147,14 +2147,14 @@
     {
       "bibliography_keys": [],
       "body_owner": "decoding-theory",
-      "bytes": 51109,
+      "bytes": 55198,
       "original_labels": [
         "sec:checks",
         "bench:darmstadt"
       ],
       "proof_environments": 0,
       "sections": 2,
-      "sha256": "9a911cf214a0df200ad1c6bed96eca210bc8fe78e4993a18dad4610a92d9592f",
+      "sha256": "a5adf8b31cd5b412f470003ffb6165cbada7d8bcec119c8d79b7aede47d2a031",
       "source": "notes/manuscript/src/dyadic-decoding/ideal-evidence.tex",
       "used_by": [
         "decoding-theory",
