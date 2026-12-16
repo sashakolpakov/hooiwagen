@@ -1,0 +1,141 @@
+{
+  "cutoff": "2026-12-16T17:24:00Z",
+  "metric": "Squared Euclidean norm of the original integer coefficient vector",
+  "scope": "Terminal records for independently checked whole-input exclusions. The compact public relative-profile program recomputes the earlier degree-64 floors. Replaying these higher terminals also requires the original cofactor and signed-direction archives.",
+  "rank128": [
+    {
+      "rank": 128,
+      "seed": 0,
+      "original": "3eb868c277a23481ab377022b66f3773ac9e61b143230db5eabeabc5e25e62ff",
+      "floor": 2155001,
+      "receipt_sha256": "f2da2684c8d04143fb99d8ba0f30f29c342dc673254eb4f22278f1095bce9211",
+      "terminal": {
+        "whole_squared_lower": 2155001,
+        "complete": true,
+        "cap": 2155000,
+        "cofactor": 67108865,
+        "original": "3eb868c277a23481ab377022b66f3773ac9e61b143230db5eabeabc5e25e62ff",
+        "levels": 40,
+        "terminal_coordinate": 24,
+        "proposed": 10856829,
+        "old": 6766858,
+        "fresh": 1794364,
+        "internal": 2295607,
+        "geometry": "4ebc132eaab1f53600884ac9a671012421e2a3d5db5de8c29356a90cb873f5d4",
+        "old2000000": "b094cbc4131b8196d95606833bdd51a88c62d5f27e1fec786b7283385ca67896",
+        "archives": {
+          "2060000": {
+            "checked": 1799246,
+            "retained": 1267715,
+            "cpu": 29.791206,
+            "audit": "541c2376b93ee1321012180b31f2f6912bb3f85401941d48a3d45115a5ffbfe0"
+          },
+          "2090000": {
+            "checked": 1236272,
+            "retained": 828278,
+            "cpu": 20.098424,
+            "audit": "e671fd0b0748008bb5f268f7c8cc52ca78ef867e13594f8d7f1ac6992dab1a53"
+          },
+          "2105000": {
+            "checked": 1234298,
+            "retained": 1071880,
+            "cpu": 19.763369,
+            "audit": "b652b275dc8e8b91483f0a081ac95488bb71f314599cd289a277f43cfd67943b"
+          },
+          "2120000": {
+            "checked": 769482,
+            "retained": 539494,
+            "cpu": 12.558059,
+            "audit": "662557ec3948ad64bcf1e001ce42a0633a9a2d27c244e6501710c9698715a566"
+          },
+          "2132000": {
+            "checked": 183129,
+            "retained": 105508,
+            "cpu": 3.28469,
+            "audit": "69985066de711b8d54740fb5e7d8b33bd8a245150446a52f25cbb5bd33934956"
+          }
+        },
+        "new_replay": "e3ae70224db982571c68304f6650015edf128b7a2566acbbeb00785ece0281eb",
+        "cofactor_receipt": "e0e6471f0c89f8a30ef737a77ed25e3bbb3eb2a9bf917def1082c13fdc482885",
+        "new_replay_cpu": 28.589460000000003,
+        "producer": "65414618424cc8811a8c2846da4872ea40c9e229aaaa276add2e4b501b0738f3",
+        "verifier": "d330cfb2f5e424e3457ac5807a8eb7e8bca472a283bb6b9025a6881fb7d872d6"
+      }
+    },
+    {
+      "rank": 128,
+      "seed": 1,
+      "original": "e1dd605346bb8350960605c15aeb706bf1f1b098ecced3e4e6d4f2f4437ad7c5",
+      "floor": 1760001,
+      "receipt_sha256": "933db7b00a5d7fe97d694c5ac3487c822af81d8b950b0c3628c95b8fd238e87b",
+      "terminal": {
+        "official": "e1dd605346bb8350960605c15aeb706bf1f1b098ecced3e4e6d4f2f4437ad7c5",
+        "seed": 1,
+        "B": 1760000,
+        "C": 67108865,
+        "producer": "7bcbac9589a7c8ecec92b583ff67470ccaac74db5f406828331ad65364bb91a9",
+        "source": "09b129b5411807c7246eefcbe643303fa05fae19bb0789ca0d1059d552a0585a",
+        "geometry": "6f5f758f025f25b6b2928422b2716e671e12959af28de639f11167c9af281526",
+        "condition_reader": "7494e54203cb5e6791079edea30d7f7934d5c236344db492117f9515b1fc9ae6",
+        "binary": "0d231806b9ad2647d6bfa837ca5070aa87e9ea60838c49970aa03dcf4805a7eb",
+        "visit": 2156368,
+        "cuts": 1066329,
+        "live": 0,
+        "stages": 38,
+        "setup_and_hash_cpu": 1.445492,
+        "cpp_cpu": 9.583317,
+        "original_lower": 1760001
+      }
+    }
+  ],
+  "high_ranks": [
+    {
+      "rank": 512,
+      "seed": 0,
+      "floor": 1148805,
+      "cofactor": 165000193,
+      "official": "3dc8cd4c6e4c68869c96ca8bb7b9e17f1088a70e979860abeae92b4facab12cf",
+      "saved_check": "0b35a38f402584205a7c172f45b9c1e2d742344741160f88b2d7d787901f4bf2",
+      "checked_utc": "2026-12-16T16:32:40.168553+00:00",
+      "summary_sha256": "adf246fe50abe66084619d3ba0786cfe30a7700536d6b13294ba348214fd8c00",
+      "old": null,
+      "visited_last": 234543
+    },
+    {
+      "rank": 512,
+      "seed": 1,
+      "floor": 1135798,
+      "cofactor": 165000193,
+      "official": "19d52d8f7dfd33519108f26020af59fdb73d4430901798b3f018216c4881ff6d",
+      "saved_check": "40cad7558605696a584110362c9bc696516fd22ef5ae1965d6bf64aba0268eda",
+      "checked_utc": "2026-12-16T16:35:30.423554+00:00",
+      "summary_sha256": "adf246fe50abe66084619d3ba0786cfe30a7700536d6b13294ba348214fd8c00",
+      "old": null,
+      "visited_last": 2267642
+    },
+    {
+      "rank": 1024,
+      "seed": 0,
+      "floor": 1091785,
+      "cofactor": 165001217,
+      "official": "f9d90473ab874961eb5c6c9160c055373044f018f6365485892df66bca380440",
+      "saved_check": "b83910946cd20f801bd9b3100997032dfca8c6ff2eb0e21050ff6b7a004eed91",
+      "checked_utc": "2026-12-16T17:08:53.921667+00:00",
+      "summary_sha256": "9755f5f8d909ac078105b34914f6cc0debb7e21a823d1c610663000632ac634b",
+      "old": "aee1e0fafac7d3f9b7693b7c96e891d5b161365bd7c77206bb3c7136df786fc6",
+      "visited_last": 753042
+    },
+    {
+      "rank": 1024,
+      "seed": 1,
+      "floor": 1089409,
+      "cofactor": 165001217,
+      "official": "fa1ad152b522f044a9c20d772bfda7853cf2878fe7acf2548a6271dab7cbaf93",
+      "saved_check": "05f0a3917185378f97d2482f2a18456a1fc5cc25f5c448034d1fdcba661f4930",
+      "checked_utc": "2026-12-16T17:08:50.967235+00:00",
+      "summary_sha256": "9755f5f8d909ac078105b34914f6cc0debb7e21a823d1c610663000632ac634b",
+      "old": null,
+      "visited_last": 6564821
+    }
+  ]
+}

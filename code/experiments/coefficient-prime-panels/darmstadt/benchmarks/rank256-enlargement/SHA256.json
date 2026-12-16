@@ -1,0 +1,10 @@
+{
+  "README.txt": "41f993d0f65e6dd8135262e853acff3e826c4b11245471115c960c9dce5f3751",
+  "dyadic/affine.cpp": "c3fecbef0bb85aec6a8c36d6fb46ec4829cf90bb22dda826a34e2e6423372e85",
+  "dyadic/basis.json.gz": "3577f6caa4c509cc1f5c3993ebc32281a7398950d0d8bf99b209eaa81e8874cc",
+  "dyadic/result.json": "cf21635b36eea6d67748c0dd2579e045257d1645e9599ac194bb204e05a757c2",
+  "dyadic/verify_mixed.py": "93b71a44595d93dbcfae47d9db445a2ac9feea6ba92ab4f4410c815786ea8c91",
+  "proof-data.json.gz": "584a5038779528093d204fe504c9ee1b2f7e46a20a88060b907e9afb72469f85",
+  "replay.cpp": "ea5715157b67537ae02cd5b9ce596c52afc4fe7a424b50ca09784a4f758e30b8",
+  "verify.py": "d3b2e9e5400250aac6f825133c3ea90974532e70c1a374a4d71c6da0763e95b5"
+}

@@ -1,0 +1,5 @@
+# Exact first shell in a 22,916,609-fold enlargement
+
+The signed word \(z\) of squared length **467,271,775** belongs to the official rank-256, conductor-512 seed-zero ideal. Its principal ideal \(zR\) has exactly 512 shortest vectors. Adjoining the split prime of norm 22,916,609 at residue 1,170,009 gives a larger full-dimensional integral subideal with the same complete signed shell. Its remaining index in the original ideal has 1,004 bits.
+
+Build and run the two commands in [README.txt](README.txt). The verifier reconstructs the original HNF and the integral enlargement basis, checks its determinant, and exhausts a 48-coordinate projected ellipsoid. The independently ordered traversal used 4,281,807 visits and returned only zero. In the integral residue, the full-dimensional signed traversal used 789,137 visits and found exactly the 512 rotations and negatives of \(z\) on the boundary. The clean replay took 1.13 process CPU seconds after compilation. [Original data and certified form](data.json.gz) · [Offline checker](verify.py)

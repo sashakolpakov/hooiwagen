@@ -1,0 +1,1 @@
+From this directory run c++ -std=c++17 -O3 replay.cpp -o replay and OPENBLAS_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 python3 verify.py. Requires Python with python-flint and NumPy. Checks the exact complete first shell in the rank-256 record-467271775 rotation ideal and its 22916609-fold enlargement. Output: verified.json
