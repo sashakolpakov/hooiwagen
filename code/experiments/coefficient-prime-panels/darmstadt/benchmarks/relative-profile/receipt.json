@@ -1,0 +1,22 @@
+[
+  {
+    "rank": 512,
+    "official": "3dc8cd4c6e4c68869c96ca8bb7b9e17f1088a70e979860abeae92b4facab12cf",
+    "public_cofactor": 17049090,
+    "scalar_floor": 1118809,
+    "whole_floor": 1120604,
+    "nodes": 5112,
+    "leaves": 0,
+    "cpu": 1.123278
+  },
+  {
+    "rank": 1024,
+    "official": "f9d90473ab874961eb5c6c9160c055373044f018f6365485892df66bca380440",
+    "public_cofactor": 17049090,
+    "scalar_floor": 1082398,
+    "whole_floor": 1082809,
+    "nodes": 3927,
+    "leaves": 0,
+    "cpu": 3.4076390000000005
+  }
+]

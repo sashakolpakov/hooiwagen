@@ -23,7 +23,7 @@ On the original ideal the first traversal visited 212,156,416 nodes in 1,201.174
 
 At the 2013 submission’s smaller squared cap of 8,757,825, the third full-ideal search used an index-one basis containing 55 of that word’s rotations. Preparing and checking the basis took 4.756 s. A certified Fourier bound let the tree restrict the last 61 Gram–Schmidt directions to squared radius 7,983,634 while preserving a representative of every qualifying rotation orbit. The tree visited **1,791,864,832 nodes** and reached 57 leaves including zero. It recovered 112 signed words directly. Expanding their rotations produced **256 distinct words, exactly one orbit**, the 2013 submission’s. Each coordinate vector passed a separate original HNF and squared-norm check. The search stopped at its 1,800 s limit (1,800.393 s process wall, 266.838 s CPU, 1,801.730 s including the tree driver). The shortest length in the full ideal remains open. [Full basis](rank128.svp-lll.gz) · [Measured counts](rank128.json)
 
-The class calculation on the original ideal gives a squared-minimum lower bound of **1,237,532**. The verified 2013 SVP word gives the upper bound **8,757,825**. [Arithmetic verifier](rank128_class.py) · [Class transcript](rank128-class.json)
+The class calculation on the original ideal gives a squared-minimum lower bound of **1,237,532**. A complete [real-profile exclusion](profiles/README.md) raises the lower bound to **2,000,001**. The verified 2013 SVP word gives the upper bound **8,757,825**. [Arithmetic verifier](rank128_class.py) · [Class transcript](rank128-class.json)
 
 ## Replay
 

@@ -1,0 +1,13 @@
+# Coverage in the original ideal
+
+Put d=n/2 and let r be the displayed dyadic evaluation root modulo the organizer index P. For a nonzero coefficient word x of squared length q, write h=x times its complex conjugate. The d real conjugates h_i are strictly positive. Their mean is q. In the real basis 1 and the elements Xʲ+X⁻ʲ for 1≤j<d, h has coordinates (q,c₁,…,c_{d−1}). Fourier orthogonality gives av(h_i−q)²=2Σc_j². These coordinates satisfy the real evaluation congruence at r, whose coefficient of the constant coordinate is one. The verified full basis C spans its entire index-P kernel. The earlier cofactor bounds give ∏h_i≥N.
+
+Suppose q≤B. Choose a rational a≤N^(1/d). If t_i=h_i/q, their mean is one, and each t_i is at most the outward contact T obtained from N≤Bᵈ T((d−T)/(d−1))^(d−1) on T≥1. For every positive t≤T, (t−1)²≤ψ(T)(t−1−log t), with ψ(T)=(T−1)²/(T−1−log T). This follows since (t−1−log t)/(t−1)² is the decreasing integral ∫₀¹ s/(1+s(t−1)) ds. Consequently Σc_j²≤B²ψ(T)log(B/a)/2. The verifier adds the constant-coordinate deviation from its integer center, rounds the bound outward for integral squared lengths, and checks the coordinate box and integer quadratic minorant used for enumeration.
+
+Let v be a dual linear form and put f_i=v₀+Σvⱼ cos(j(2i+1)π/n). Its label on h is av(f_i h_i). For any m>max f_i, arithmetic–geometric mean applied to (m−f_i)h_i bounds that label by m q−(N∏(m−f_i))^(1/d). Applying this to both signs gives coordinate and linear bounds. Every stored direction is checked against a 90-bit trigonometric enclosure in original coordinates.
+
+For the uniform suffix bound let L denote the relevant rows of diag(√w) A C⁻ᵀ/S, with S the triangular denominator. The Gram inequality makes L a contraction. For a unit suffix vector v, the nonconstant Fourier part f_i=vᵀL(0,cos θ_i,…,cos((d−1)θ_i)) has mean zero, mean square at most one half and absolute value at most a computable m. For u=λm<1, the power series gives log(1−λf)≥−λf−f²(−log(1−u)−u)/m². Applying arithmetic–geometric mean to (1−λf_i)h_i and using exp(−t)≥1−t gives
+
+    av(f_i h_i) ≤ (B−a)/λ + a(−log(1−u)−u)/(2λm²).
+
+Taking the supremum over v bounds the projected suffix. Add the maximum deviation of q from its integer center times the norm of the projected constant coordinate. The verifier checks the rational trigonometric, logarithmic and target-rounding bounds at every level. Each dynamic pruning inequality uses the positive weighted product from the README. Exhaustion of this enlarged profile region implies the claimed lower bound for all original words. The proof makes no assumption that an arbitrary integral point in the enlarged region is realizable as x times its conjugate.

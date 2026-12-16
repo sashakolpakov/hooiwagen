@@ -1,0 +1,54 @@
+{
+  "official": "d21f6ff96cfcc14326d50c2d468d2998f74b81620ed4b181b80a261c2ed33826",
+  "signed_by_grade": {
+    "4906283": 128,
+    "4927443": 128
+  },
+  "signed_physical_sha": "8d36d575f82eadd758cd6eaa4fa2afca5d7cdd224ea6e3554f60af6dd9d527e8",
+  "primary": {
+    "setup_and_kernel_cpu": 92.787889,
+    "setup_and_kernel_wall": 482.72916124993935,
+    "nodes": 3476696062,
+    "complete": true
+  },
+  "second": {
+    "kernel_cpu": 72.369834,
+    "kernel_wall": 367.6111314999871,
+    "nodes": 2078068733,
+    "complete": true,
+    "basis": "neutral-bkz"
+  },
+  "original_to_attained_optimal_basis_cpu": 5.737526,
+  "original_to_attained_optimal_basis_wall": 31.90116820903495,
+  "fplll": {
+    "neutral": {
+      "first": 4,
+      "second": 4,
+      "signed_emitted": 8,
+      "orbit_expanded": 256,
+      "complete": false,
+      "cpu": 96.236065,
+      "wall": 367.59570808382705,
+      "returncode": -24,
+      "node_count": null
+    },
+    "bkz40": {
+      "first": 8,
+      "second": 2,
+      "signed_emitted": 10,
+      "orbit_expanded": 256,
+      "complete": false,
+      "cpu": 96.235583,
+      "wall": 364.85235887533054,
+      "returncode": -24,
+      "node_count": null
+    }
+  },
+  "ordinary_basis_max_q": 4927443,
+  "shortest_orbit_index": 233368087553,
+  "projected_stage_pair_cpu": 0.210577,
+  "positive_repeat": {
+    "squared_minimum": 67,
+    "original_determinant": "10633824051711697032545568371636389121"
+  }
+}

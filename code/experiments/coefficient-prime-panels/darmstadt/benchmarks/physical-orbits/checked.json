@@ -1,0 +1,42 @@
+[
+  {
+    "rank": 512,
+    "seed": 0,
+    "hnf_sha256": "3dc8cd4c6e4c68869c96ca8bb7b9e17f1088a70e979860abeae92b4facab12cf",
+    "squared_minimum": 2251919840742,
+    "signed_firsts": 1024,
+    "principal_index_bits": 5168,
+    "nodes": 1438436,
+    "minorant_leaves": 1
+  },
+  {
+    "rank": 512,
+    "seed": 1,
+    "hnf_sha256": "19d52d8f7dfd33519108f26020af59fdb73d4430901798b3f018216c4881ff6d",
+    "squared_minimum": 3207469868967,
+    "signed_firsts": 1024,
+    "principal_index_bits": 5286,
+    "nodes": 801109,
+    "minorant_leaves": 1
+  },
+  {
+    "rank": 1024,
+    "seed": 0,
+    "hnf_sha256": "f9d90473ab874961eb5c6c9160c055373044f018f6365485892df66bca380440",
+    "squared_minimum": 30451683901498891801671,
+    "signed_firsts": 2048,
+    "principal_index_bits": 27622,
+    "nodes": 2195124,
+    "minorant_leaves": 1
+  },
+  {
+    "rank": 1024,
+    "seed": 1,
+    "hnf_sha256": "fa1ad152b522f044a9c20d772bfda7853cf2878fe7acf2548a6271dab7cbaf93",
+    "squared_minimum": 24609026696411560134241,
+    "signed_firsts": 2048,
+    "principal_index_bits": 27422,
+    "nodes": 5296880,
+    "minorant_leaves": 1
+  }
+]

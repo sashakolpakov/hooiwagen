@@ -1,0 +1,20 @@
+{
+  "128": {
+    "floor": 2000001,
+    "producer_body": "7dafa63f1e329a3d6fd37c78ce15c2a2ddd06b9d9478322822080ed823a3fbb5",
+    "independent_body": "c53f30e3c15b962c812edc121471774ba67c4cbc1747d60762db668b2dd4fe55",
+    "independent_input": "3eb868c277a23481ab377022b66f3773ac9e61b143230db5eabeabc5e25e62ff",
+    "visited": 4921500,
+    "checks": 3864436,
+    "replay_cpu": 6.91299
+  },
+  "256": {
+    "floor": 1440001,
+    "producer_body": "6db48be74fcbf55b2466eedb9570c3ad0e2efb1f7034ec828e42ceff32d0a223",
+    "independent_body": "51bf22af8b5c450177568d125e24d8f6d2154b19422050bfb57c0c99f8cec47c",
+    "independent_input": "c33b9817dc9763cab77f6bd3f778c2558da25ea335d428f44eb6766363814f71",
+    "visited": 10331619,
+    "checks": 7699423,
+    "replay_cpu": 13.0303
+  }
+}
