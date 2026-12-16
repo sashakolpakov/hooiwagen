@@ -1,0 +1,111 @@
+{
+  "positive_labels": 16777216,
+  "cap": 31197725,
+  "compiler": "Apple clang version 21.0.0 (clang-2100.1.1.101)",
+  "compiler_flags": [
+    "-std=c++17",
+    "-O3"
+  ],
+  "machine": "arm64",
+  "python": "3.14.6",
+  "build": {
+    "grouped": {
+      "cpu_s": 0.791402,
+      "wall_s": 1.2955623334273696,
+      "source_sha256": "609f3052ab7da6929026ac892461354df23c8ad146a4bc6221b9418401af5dc4"
+    },
+    "stream": {
+      "cpu_s": 0.7055739999999999,
+      "wall_s": 1.2916045421734452,
+      "source_sha256": "74bc28d0e3fa7c1b058170a147b267b5809c255d9bb396deb979dd5aa1fcdb2c"
+    }
+  },
+  "runs": [
+    {
+      "positive_labels": 16777216,
+      "unexcluded": 0,
+      "signed_half_nodes": 127,
+      "native_process": {
+        "cpu_s": 0.004515,
+        "wall_s": 0.28050487488508224
+      },
+      "period": 531445611,
+      "method": "grouped",
+      "worker_formation_and_checks_cpu_s": 0.55819,
+      "worker_wall_excluding_native_s": 1.1994534591212869,
+      "cold_full_process_tree": {
+        "cpu_s": 0.6608369999999999,
+        "wall_s": 1.5858490420505404
+      }
+    },
+    {
+      "positive_labels": 16777216,
+      "unexcluded": 0,
+      "coordinate_visits": [
+        672715038,
+        240
+      ],
+      "excluded_by_filter": [
+        16777215,
+        1
+      ],
+      "kernel_cpu_s": 2.058154,
+      "kernel_wall_s": 4.626354875,
+      "native_process": {
+        "cpu_s": 2.0628670000000002,
+        "wall_s": 4.916440166998655
+      },
+      "period": 531445611,
+      "method": "stream",
+      "worker_formation_and_checks_cpu_s": 0.41126999999999997,
+      "worker_wall_excluding_native_s": 0.8560874168761075,
+      "cold_full_process_tree": {
+        "cpu_s": 2.5761600000000007,
+        "wall_s": 5.883694082964212
+      }
+    },
+    {
+      "positive_labels": 16777216,
+      "unexcluded": 0,
+      "signed_half_nodes": 142,
+      "native_process": {
+        "cpu_s": 0.004306,
+        "wall_s": 0.009216417092829943
+      },
+      "period": 467271775,
+      "method": "grouped",
+      "worker_formation_and_checks_cpu_s": 0.522374,
+      "worker_wall_excluding_native_s": 0.9902684581466019,
+      "cold_full_process_tree": {
+        "cpu_s": 0.6296179999999998,
+        "wall_s": 1.1349107497371733
+      }
+    },
+    {
+      "positive_labels": 16777216,
+      "unexcluded": 0,
+      "coordinate_visits": [
+        1006220803,
+        244
+      ],
+      "excluded_by_filter": [
+        16777215,
+        1
+      ],
+      "kernel_cpu_s": 2.933967,
+      "kernel_wall_s": 6.615382291,
+      "native_process": {
+        "cpu_s": 2.938513,
+        "wall_s": 6.625162499956787
+      },
+      "period": 467271775,
+      "method": "stream",
+      "worker_formation_and_checks_cpu_s": 0.405444,
+      "worker_wall_excluding_native_s": 0.7710683341138065,
+      "cold_full_process_tree": {
+        "cpu_s": 3.4474719999999994,
+        "wall_s": 7.508088666945696
+      }
+    }
+  ]
+}

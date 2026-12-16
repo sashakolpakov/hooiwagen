@@ -15,6 +15,14 @@ For odd $j$, $1+X^j$ has even coefficient sum and absolute norm two. It therefor
 
 Run `python3 -B verify-two-shells.py` with Python, NumPy, python-flint, threadpoolctl and a C++17 compiler. Checking the two scalar orders took another 0.104 CPU seconds together. The acquisition clocks are reported with the signed words. [Input vectors and node counts](two-shells.json) · [Verifier](verify-two-shells.py) · [Integer traversal](two-shells.cpp) · [Acquisition](../attained-words-dec16/README.md)
 
+## Scalar intervals in the full ideal
+
+Write $u$ for either generator and $v$ for the other. Since $I=uR+\mathbb Z v$, every word has a scalar label $k$ modulo $[I:uR]$. At the full-ideal squared packing ceiling **31,197,725**, every coset with $0<|k|\le 2^{64}$ is empty in the ball. The zero coset contributes only the origin. Signed rotations of the positive keys give **$2^{73}$ distinct nonzero classes in each quotient**. The counts apply separately to the two quotients.
+
+The verifier projects 68 rotation rows and $v$ off the other 188 rows using the exact rational Gram matrix. Appending a scaled coordinate for $k$ encloses every candidate from the interval in one 69-dimensional ellipsoid. In the two charts, signed enumeration returned only zero in 1,832,728 and 720,092 visits, respectively, taking the 531,445,611 period first. A separate two-dimensional lattice test for each relative rotation excludes overlaps between keys. Both proofs took 12.35 CPU seconds together, including compilation. Run `python3 -B verify-scalar-window.py` from this directory. [Portable proof](verify-scalar-window.py) · [Input digests and timing receipts](scalar-window-measurements.json)
+
+For a matched timing test on $2^{24}$ positive labels in the same order, the grouped calculation took **0.68 and 0.66 CPU seconds**. A native loop screening each label at the same squared cutoff took **2.41 and 3.23 CPU seconds**. All four clocks include process startup, original-input checks, formation and readout with precompiled executables. The grouped test uses 40 physical coordinates for this smaller interval. A fresh serial comparison using the portable driver took 0.66 and 0.63 CPU seconds grouped, versus 2.58 and 3.45 sequentially. Run `python3 -B compare-scalar-window.py` to repeat it. [Comparison driver](compare-scalar-window.py) · [Sequential kernel](scalar-stream.cpp) · [Serial CPU and wall clocks](scalar-window-comparison.json)
+
 ## Both shells in the 22,916,609-fold enlargement
 
 Adjoining the split prime of norm 22,916,609 at residue 1,170,009 enlarges the pumped word's principal ideal to a full-dimensional integral subideal $J$. Its remaining index in the official ideal has 1,004 bits. Every word added by the enlargement has squared length at least **779,078,696**. Thus the complete signed shells at **467,271,775** and **767,981,458** survive in $J$.

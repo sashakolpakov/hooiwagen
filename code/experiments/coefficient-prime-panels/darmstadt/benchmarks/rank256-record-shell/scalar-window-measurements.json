@@ -1,0 +1,89 @@
+{
+  "cap": 31197725,
+  "limit": 18446744073709551616,
+  "nonzero_classes_per_chart": 9444732965739290427392,
+  "source_sha256": "8e8f16dc10ace21aacf5908e6717b547bf26cb32f05f88fa2c65d96f50cd9db5",
+  "existing_dependencies_sha256": {
+    "two-shells.json": "7a97b8540cd568d2085f43a115373675df6d5699e7db8e85c7ba66ef7949865a",
+    "verify-two-shells.py": "41e128b7724d1af40e8d9045cf92bce3be4949dbebf72b3e4370a553b28d4a56",
+    "replay.cpp": "609f3052ab7da6929026ac892461354df23c8ad146a4bc6221b9418401af5dc4"
+  },
+  "exact_schur_portable_replay": {
+    "suffix": 68,
+    "signed_walk": true,
+    "cases": [
+      {
+        "period": 531445611,
+        "addresses": 9444732965739290427392,
+        "nodes": 1832728,
+        "setup_cpu_s": 5.476,
+        "tree_cpu_s": 0.22
+      },
+      {
+        "period": 467271775,
+        "addresses": 9444732965739290427392,
+        "nodes": 720092,
+        "setup_cpu_s": 5.299,
+        "tree_cpu_s": 0.086
+      }
+    ],
+    "all_processes_including_compile_cpu_s": 12.35,
+    "wall_s": 28.24
+  },
+  "rounded_group_source": {
+    "scope": "Original 64-readings warm grouped formation and sign-reduced traversal. Formation omits shared initial HNF and full physical-triangle setup.",
+    "cases": [
+      {
+        "period": 531445611,
+        "K": 18446744073709551616,
+        "m": 64,
+        "nodes": 215675,
+        "tree_cpu": 0.035179,
+        "formation_read_cpu": 0.989865
+      },
+      {
+        "period": 467271775,
+        "K": 18446744073709551616,
+        "m": 64,
+        "nodes": 525723,
+        "tree_cpu": 0.069774,
+        "formation_read_cpu": 0.9363429999999999
+      }
+    ]
+  },
+  "matched_source": {
+    "scope": "Separately timed K=2^24, same original inputs and cap. Grouped lattice and fixed-point two-filter scalar stream. Cold process CPU includes fresh chart setup, excludes one-time binary compilation in both arms.",
+    "cases": [
+      {
+        "period": 531445611,
+        "positive_scalar_limit": 16777216,
+        "grouped_cold_cpu_s": 0.680889,
+        "grouped_wall_s": 1.5030583343468606,
+        "stream_cold_cpu_s": 2.412839,
+        "stream_wall_s": 9.183654167223722,
+        "stream_coordinate_visits": [
+          672715038,
+          240
+        ]
+      },
+      {
+        "period": 467271775,
+        "positive_scalar_limit": 16777216,
+        "grouped_cold_cpu_s": 0.6610139999999999,
+        "grouped_wall_s": 1.799673959147185,
+        "stream_cold_cpu_s": 3.23315,
+        "stream_wall_s": 10.954888375010341,
+        "stream_coordinate_visits": [
+          1006220803,
+          244
+        ]
+      }
+    ]
+  },
+  "clock_receipt_sha256": {
+    "grouped-window.json": "5b8a1e0e673d2dd08e572507e939373df363448836a6b0ff20c2d939a1a724e9",
+    "cold-group.json": "fe4c67d67f6781819786871fb623d3e5631782a9a292537ef6c6cc51731f8b4d",
+    "matched-stream/cold.json": "abc05ae38dd139e4741a90cf200ba0c44b815b63be6559f2840452d0228644b3",
+    "matched-stream/comparison.json": "ea1e9177b3cdaaed276e431a1cbb1f6021ce997e62ffb4931f8cdd7e737128fe"
+  }
+}
