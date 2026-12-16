@@ -1,0 +1,99 @@
+{
+ "runtime_files": {
+  "fixtures.json": {
+   "bytes": 18197,
+   "sha256": "c9bebd10b25202e08c4928272d1685ecd213fef954515c126fcac35aeca3f813"
+  },
+  "frame-0.gz": {
+   "bytes": 277548,
+   "sha256": "76cca0bd92fb3b736b5862ae7d1b7daf2f6a934fd6461fe5500fb3540a825cb0"
+  },
+  "frame-1.gz": {
+   "bytes": 282222,
+   "sha256": "1152118b94fc0de5bc4ac14ccece26e575253b940b1e4289c8e243a9ee29edd1"
+  },
+  "tables.json.gz": {
+   "bytes": 211912,
+   "sha256": "776ae5a19aa4ad891bc0f417967b82d8f01c8546a6ac7cd6493e1765ba19b7bf"
+  },
+  "verify.py": {
+   "bytes": 8744,
+   "sha256": "24728e811b3842a88e3821c1115c4462e6906d782d7c9e07f94fd2b12f09df31"
+  }
+ },
+ "full_file_bytes": 798623,
+ "two_file_bytes": 220656,
+ "runtime_dependencies": "Python3 and python-flint 0.9.0",
+ "signed_assertions": [
+  "seed 0, unchanged: rank 147, squared bound 486447961125, record 489983142723",
+  "seed 0, ascending: rank 148, squared bound 484887137992, record 489983142723",
+  "seed 0, boundary: rank 149, squared bound 486005806019, record 489983142723",
+  "seed 1, unchanged: rank 145, squared bound 575266996084, record 575923014045",
+  "seed 1, ascending: rank 148, squared bound 570171064782, record 575923014045",
+  "seed 1, boundary: rank 148, squared bound 565302062304, record 575923014045",
+  "PASS (signed original rows), CPU 17.185 s"
+ ],
+ "standalone_two_files_assertions": [
+  "seed 0, unchanged: rank 147, squared bound 486447961125, record 489983142723",
+  "seed 0, ascending: rank 148, squared bound 484887137992, record 489983142723",
+  "seed 0, boundary: rank 149, squared bound 486005806019, record 489983142723",
+  "seed 1, unchanged: rank 145, squared bound 575266996084, record 575923014045",
+  "seed 1, ascending: rank 148, squared bound 570171064782, record 575923014045",
+  "seed 1, boundary: rank 148, squared bound 565302062304, record 575923014045",
+  "PASS (supplied determinants), CPU 1.256 s"
+ ],
+ "historical_full_npy_and_160_row_prefix": true,
+ "source_geometric_audit": "970786f4a104cbefe35bf2086058b880650750e1254eb754575e4b03102deac7",
+ "source_physical_audit": "c9d4b64ef96ef1cd4e3cffe3ac179ebebf33042e2daf1afe8278196b479701cc",
+ "ordinary_receipt_sha_before_signed_addition": "c9cf0d5d1f0712632df356937451e801196a7edc735c34a82df753258acff54c",
+ "signed": {
+  "additional_files": {
+   "signed_rays.py": {
+    "bytes": 5939,
+    "sha256": "9b75d83721ab66fbb0b8dd245f14219a9ab1fb698e6383bc4e6e262c9ebca57c"
+   },
+   "ray-checked.json.gz": {
+    "bytes": 1311,
+    "sha256": "59124ed45aa582c571a5126b6cacb1edf477df861ad6f3c684f0b28cc578ea84"
+   },
+   "rays.json.gz": {
+    "bytes": 20706,
+    "sha256": "e9a5ddc1dce813d0901effa96ff1bebc25cacbdb75f09cee235444a646641831"
+   }
+  },
+  "minimal_bytes": 248612,
+  "full_bytes": 826579,
+  "minimal_clean_folder_executed": [
+   "seed 0, unchanged: rank 147, squared bound 486447961125, record 489983142723",
+   "seed 0, ascending: rank 148, squared bound 484887137992, record 489983142723",
+   "seed 0, boundary: rank 149, squared bound 486005806019, record 489983142723",
+   "seed 1, unchanged: rank 145, squared bound 575266996084, record 575923014045",
+   "seed 1, ascending: rank 148, squared bound 570171064782, record 575923014045",
+   "seed 1, boundary: rank 148, squared bound 565302062304, record 575923014045",
+   "seed 0, unchanged: signed first rank 147, squared upper 483198366138, all 160 rows 378596398191",
+   "seed 0, ascending: signed first rank 148, squared upper 481669587223, all 160 rows 378596398191",
+   "seed 0, boundary: signed first rank 149, squared upper 482802141877, all 160 rows 378596398191",
+   "seed 1, unchanged: signed first rank 145, squared upper 571371890072, all 160 rows 431378032295",
+   "seed 1, ascending: signed first rank 148, squared upper 566387598065, all 160 rows 431378032295",
+   "seed 1, boundary: signed first rank 147, squared upper 574503020125, all 160 rows 431378032295",
+   "PASS 196 signed integral endpoints, 588 signed bounds, supplied determinants, signed arithmetic CPU 2.857 s, total CPU 2.857 s"
+  ],
+  "full_clean_folder_executed": [
+   "seed 0, unchanged: rank 147, squared bound 486447961125, record 489983142723",
+   "seed 0, ascending: rank 148, squared bound 484887137992, record 489983142723",
+   "seed 0, boundary: rank 149, squared bound 486005806019, record 489983142723",
+   "seed 1, unchanged: rank 145, squared bound 575266996084, record 575923014045",
+   "seed 1, ascending: rank 148, squared bound 570171064782, record 575923014045",
+   "seed 1, boundary: rank 148, squared bound 565302062304, record 575923014045",
+   "seed 0, unchanged: signed first rank 147, squared upper 483198366138, all 160 rows 378596398191",
+   "seed 0, ascending: signed first rank 148, squared upper 481669587223, all 160 rows 378596398191",
+   "seed 0, boundary: signed first rank 149, squared upper 482802141877, all 160 rows 378596398191",
+   "seed 1, unchanged: signed first rank 145, squared upper 571371890072, all 160 rows 431378032295",
+   "seed 1, ascending: signed first rank 148, squared upper 566387598065, all 160 rows 431378032295",
+   "seed 1, boundary: signed first rank 147, squared upper 574503020125, all 160 rows 431378032295",
+   "PASS 196 signed integral endpoints, 588 signed bounds, authenticated signed original rows, signed arithmetic CPU 2.760 s, total CPU 18.609 s"
+  ],
+  "source_rays_sha256": "04a08ac3c38e396af56f2c003333148908f96240f401fc922e9ab5ee5299e9d6",
+  "source_ray_checked_sha256": "4242f26acbb67046c14f39735cf2bba34bfe82e6cec3621ead5be17ae558ef54"
+ }
+}

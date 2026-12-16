@@ -38084,10 +38084,14 @@ and reached \(467{,}271{,}775\) in 66.58. Its terminal database gave
 Each excludes every rotation of the other's winner. A one-row exchange
 took 1.74 CPU seconds to select. The ensuing sieve beat the listing in
 6.66 CPU seconds and ultimately reached \(531{,}445{,}611\).
-At rank 512 the determinant rule selected 146 rows on both inputs and
-guaranteed squared lengths at most 496,827,065,488 and 559,996,328,596.
-Both pump-and-sieve attempts missed their incoming words.
-\href{https://github.com/sashakolpakov/hooiwagen/blob/main/code/experiments/coefficient-prime-panels/darmstadt/benchmarks/attained-words-dec16/README.md}{Signed vector and organizer check.}
+At rank 512 an earlier determinant test selected 146 rows on both
+inputs; both pump-and-sieve runs missed their incoming words.
+On later 160-row bases the signed packing integral guarantees squared
+lengths at most 378,596,398,191 and 431,378,032,295. In their original
+orders the first prefixes certified to improve the incoming records
+have 147 and 145 rows. Full-prefix fplll searches on 149 and 148 rows
+each reached 12 solver CPU seconds without a complete leaf.
+\href{https://github.com/sashakolpakov/hooiwagen/blob/main/code/experiments/coefficient-prime-panels/darmstadt/benchmarks/attained-words-dec16/README.md}{Signed vectors, prefix determinants and search timings.}
 
 Write \(z,w\) for the rank-256 words of squared lengths
 \(467{,}271{,}775\) and \(531{,}445{,}611\). In each proper principal
@@ -38329,32 +38333,37 @@ the principal minimum above. The price of checking a single coset
 therefore leaves a substantial search over cosets.
 \href{https://github.com/sashakolpakov/hooiwagen/blob/main/code/experiments/coefficient-prime-panels/darmstadt/benchmarks/mixed_address.py}{Exact coset and coefficient-bound verifier.}
 
-The tower calculation also suggests a way to find much shorter original
-words. Begin with a tail $t$ consisting of two signed monomials in
-distinct coefficient packets and choose a head $a$ with $a+t\in I$.
-In the field plane spanned by $1$ and $t$ over the degree-128 subfield,
-the integral section is exactly $H+R_{128}(a+t)$, where $H$ is the
-contracted ideal. Indeed, a unit monomial coefficient of $t$ recovers
-the integral multiplier, and subtracting its multiple leaves a word
-in $H$. Pairing coordinates by the action of $X^{n/2}$ permits
-Gaussian integer basis reduction in this section. We gradually removed
-an extra weight on the tails and verified the resulting words in the
-original coefficient metric. The rank-two searches returned squared
+A tail $t$ of two signed monomials in distinct packets, completed by
+a head $a$ with $a+t\in I$, gives the saturated plane section
+$H+R_{128}(a+t)$ over the degree-128 child. A unit tail coefficient
+recovers the integral multiplier, leaving a word in the contracted ideal $H$.
+Gaussian reduction with decreasing tail weights gave original squared
 lengths below $1.53\cdot10^{18}$ and $3.29\cdot10^{40}$ at ranks 512
-and 1,024. In both cases they beat every pure child word:
-$q(u)^{64}\ge P$ for $0\ne u\in H$, by the field norm and AM--GM.
-One diagonal pair contributes $2^{64}$ to the covolume. With three
-or five child dimensions in total, the covolume of the saturated
-evaluation section is $2^{64}P$, and Blichfeldt's bound puts a word
-inside the approximation cap on both inputs.
-At each rank two short Gaussian rows $x,y$ gave a cyclic
-quotient $I/xR$. Put $D_x=N(x)$ and $h=D_xy/x$. One coefficient of
-$h$ has greatest common divisor $P$ with $D_x$. Its additive order
-modulo $D_x$ is therefore $D_x/P=[I:xR]$, proving that $y$ generates
-the quotient. Centering the coefficients of $kh$ recovers the only
-possible word through the board cap for a specified scalar $k$.
-The two measured cyclic quotients have orders of 9,033 and 69,656 bits, respectively.
-\href{https://github.com/sashakolpakov/hooiwagen/blob/main/code/experiments/coefficient-prime-panels/darmstadt/README.md#official-ranks-512-and-1024}{Original signed words, search costs and section bounds.}
+and 1,024. Every nonzero pure child word satisfies $q(u)^{64}\ge P$.
+One diagonal pair contributes $2^{64}$ to the covolume. With three or
+five child dimensions the section covolume is $2^{64}P$, and
+Blichfeldt's bound reaches both approximation thresholds.
+For two Gaussian rows $x,y$, a coefficient of $N(x)y/x$ has gcd $P$
+with $N(x)$. Hence $y$ generates $I/xR$, of order $N(x)/P$.
+Centering recovers the only possible word through the board at a
+specified label in these 9,033- and 69,656-bit quotients.
+\href{https://github.com/sashakolpakov/hooiwagen/blob/main/code/experiments/coefficient-prime-panels/darmstadt/README.md#official-ranks-512-and-1024}{Signed words and section bounds.}
+
+On the two rank-512 inputs, take the shorter periods $x$ of squared
+lengths 489,983,142,723 and 575,923,014,045. At the respective packing
+bounds, any ball contains at most one word from a specified interval
+of $2^{257}+1$ scalar labels in $I/xR$. At the larger organizer radius,
+an integral midpoint already admits both $0$ and $x$ at label zero.
+Replacing $x$ by $(16-X)x$ and $(8-X)x$, respectively, and choosing
+a unit scalar stride restores uniqueness over $2^{65}+1$ consecutive
+labels at that radius. Two words in one ball of squared radius $B$
+have squared separation at most $4B$. A search on the doubled interval
+excludes every nonzero difference. The quotient orders grow by
+2,048 and 1,536 bits. At the origin, supplied rounded labels recovered
+eight and five archived words through $4B$ in 15.18 and 10.99 CPU
+seconds, including setup and two empty controls per seed. Finding
+an occupied interval for a new board word remains open.
+\href{https://github.com/sashakolpakov/hooiwagen/blob/main/code/experiments/coefficient-prime-panels/darmstadt/benchmarks/scalar512/README.md}{Cyclic presentations, interval proofs and recovery timings.}
 
 The earlier mixed-packet words also give exact solutions in larger sections.
 Let $E$ be the degree-128 child field, and write the final word $p$

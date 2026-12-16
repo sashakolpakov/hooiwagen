@@ -1,0 +1,89 @@
+{
+ "scope": "Two independent clean-directory runs. Reported clock starts after interpreter imports and includes both original input checks, a fresh C++17 -O3 compilation, conditioning, all origin searches and output validation. Both runs used one BLAS thread.",
+ "default_replay_cpu_s": 43.470797999999995,
+ "default_replay_wall_s": 64.56710379198194,
+ "signed_replay_cpu_s": 40.872828999999996,
+ "signed_replay_wall_s": 46.05610904190689,
+ "case_times_from": "signed replay",
+ "cases": [
+  {
+   "seed": 0,
+   "B": 274772303847,
+   "source_and_dilated_index_bits": [
+    4568,
+    6616
+   ],
+   "midpoint_distances": [
+    122495676241,
+    122495895240
+   ],
+   "difference_nodes": 568,
+   "origin_nodes": [
+    518,
+    512,
+    509,
+    517,
+    513,
+    503,
+    519,
+    505,
+    477,
+    431
+   ],
+   "signed_grades": [
+    610245417179,
+    537471919105,
+    664689087511,
+    671685451603,
+    674315565033,
+    557812227291,
+    557172732147,
+    559173978399
+   ],
+   "empty_intervals": 2,
+   "formation_cpu_s": 11.422729999999998,
+   "difference_formation_search_cpu_s": 1.6712089999999993,
+   "origin_formation_all_reads_cpu_s": 7.764496000000001
+  },
+  {
+   "seed": 1,
+   "B": 274583112094,
+   "source_and_dilated_index_bits": [
+    4677,
+    6213
+   ],
+   "midpoint_distances": [
+    143980491964,
+    143981015171
+   ],
+   "difference_nodes": 39356,
+   "origin_nodes": [
+    25047,
+    25190,
+    25240,
+    25143,
+    25244,
+    25171,
+    25138
+   ],
+   "signed_grades": [
+    796362466268,
+    767888374303,
+    711777445708,
+    760413772080,
+    575923014045
+   ],
+   "empty_intervals": 2,
+   "formation_cpu_s": 10.674266000000003,
+   "difference_formation_search_cpu_s": 1.7123180000000033,
+   "origin_formation_all_reads_cpu_s": 5.5846719999999905
+  }
+ ],
+ "original_reader": {
+  "origin_batch_cpu_s": [
+   15.177035,
+   10.991675999999998
+  ],
+  "clock": "One shared setup and all origin reads per seed. Earlier acquisitions, request creation, compilation and interpreter startup excluded."
+ }
+}

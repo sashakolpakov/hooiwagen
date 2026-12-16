@@ -1,0 +1,19 @@
+{
+ "files": {
+  "README.md": "fd38ab0a979d8509e8eac84a39818b5b61b43c847af09178c22695a8d173314c",
+  "board-results.json": "6c9a99d1b811edfc9d1331098eaa6fd2912b6042747df2b9e66b2ed6e85d2fd4",
+  "fixture.json.gz": "6e1019657b932aa57b4c59e32a2d98758d372f7a2a916c7851f53cfeddcdea19",
+  "inputs.py": "40a80ade439e814844f668c2934550ef2990a8602533b1b394b2150f4f8b35e3",
+  "packing/README.md": "bf90f165e4de7cc30d346452c3fc5aa211e46a0b2cfd1622d74821c36814667f",
+  "packing/receipts.json": "bf863d6c4b95a4f56ec9fd92285a9edb7a2a6bf99f01c2501ca5cecd1fa5f5a9",
+  "packing/verify.py": "c7719ace71a9589bd65f30046c3f2a54b54f9c9e48222e8e150305e9347de673",
+  "verify-board.py": "d3030278df61bb96f0e64f47a832c775846fc36fcee61fbb61a971163d7c59c1"
+ },
+ "existing_benchmark_files": {
+  "cumulative-packing/certificate-512.json": "96ff831255139fc66865480823cf65e10db299c67c923a318dadf5faa3ca2d59",
+  "cumulative-packing/volume_radial.json": "ab57f0935e6762b47a310284fc1350367e69bf849960b2cbde29e1f304c5dafd",
+  "attained-words-dec16/words.json": "4fff51d822a6e1235c8cc427839cc444f6617ff8e68705bb790e9eb520b76349",
+  "high-rank-shells/inputs.json": "124d04abea82c729b4f782160cde0a99aec5f1c7b87d433cf084071af94c5e56",
+  "rank256-enlargement/dyadic/affine.cpp": "c3fecbef0bb85aec6a8c36d6fb46ec4829cf90bb22dda826a34e2e6423372e85"
+ }
+}
