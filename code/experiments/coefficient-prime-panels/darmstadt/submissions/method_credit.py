@@ -22,6 +22,11 @@ PRIORITY = (NATIVE, STOCK, PROOF, UNKNOWN, 'public_derived', 'public_reference')
 ORBIT_FORMAT = 'hooiwagen.coefficient-orbit.result.v1'
 RANK16_FORMAT = 'hooiwagen.archived-rank16-replay.v1'
 RANK16_EVIDENCE = 'e78b7caa169a723e1489b21b4d0fc1655c91f1830aa5cd3955041413e467a5e2'
+REVIEWED_CLOSED_BALL_RECEIPTS = {
+    '7ce418ecd98a674e77061a999d0fb6edd623e097872d345ca5c1b38101a4daf6',
+    '6d1ac6bb1860d8aabe1db412870ecce5b639b9bddd19b954cdb2da26ee0e854d',
+    '46c5ff2f28083e862194f9c1652ca9d6e04d4466ba6092ba0de5841bc78691a5',
+}
 ARCHIVED_PHASE_RECEIPTS = {
     'd2cfdc9b84095f5c6120e980adf986b5bea756ff26e702cb425ee64687ed07b7',
     '125087fc74d214da4a3371647ea9233751f8a4e454dfcce1d6f7445efc0648a6',
@@ -107,6 +112,20 @@ def acquisition(home, row, obs, evidence, word, records):
 
     def matches(item):
         return isinstance(item, dict) and item.get('word') == word
+
+    if isinstance(receipt,dict) and receipt.get('format') == 'hooiwagen.archived-closed-ball.v1':
+        if obs['source_sha'] not in REVIEWED_CLOSED_BALL_RECEIPTS:
+            return UNKNOWN, 'Closed-ball output is archived pending review of its acquisition evidence.'
+        run = receipt['archived_result']
+        words = receipt['words']
+        ball_hash = digest(json.dumps(words,separators=(',',':')).encode())
+        if (any(receipt[k] != row[k] for k in ('rank','index','seed','hnf_sha'))
+                or receipt['complete'] is not True or receipt['supplied_word'] is not False
+                or run['task'] != 'complete_closed_ball' or run['input_sha256'] != row['hnf_sha']
+                or run['ball_sha256'] != ball_hash or run['population'] != len(words)
+                or word not in words or q != sum(x*x for x in word) or q > run['cap']):
+            raise ValueError('Signed result does not match the reviewed closed-ball return')
+        return NATIVE, f"Released Hooiwagen enumerator returned this signed vector on the original HNF; {len(words)} words through squared length {run['cap']}."
 
     if isinstance(receipt,dict) and receipt.get('format') == 'hooiwagen.archived-phase-return.v1':
         if obs['source_sha'] not in ARCHIVED_PHASE_RECEIPTS:

@@ -7,6 +7,21 @@ from verification import digest, parse_vector, vector_text, wire_bytes
 
 
 class MethodCreditTest(unittest.TestCase):
+    def test_released_ball_method_requires_the_recorded_signed_coordinates(self):
+        sha = '6d1ac6bb1860d8aabe1db412870ecce5b639b9bddd19b954cdb2da26ee0e854d'
+        data = wire_bytes(HOME/'evidence'/(sha+'.gz'))
+        self.assertEqual(digest(data),sha)
+        receipt = json.loads(data)
+        word = receipt['words'][0]
+        row = {k:receipt[k] for k in ('rank','index','seed','hnf_sha')}
+        row['q'] = str(sum(x*x for x in word))
+        obs = dict(disposition='research',source_group='project',source='archived',source_sha=sha)
+        self.assertEqual(acquisition(HOME,row,obs,lambda _:receipt,word,{})[0],NATIVE)
+        altered = word[::-1]
+        self.assertNotIn(altered,receipt['words'])
+        with self.assertRaisesRegex(ValueError,'closed-ball return'):
+            acquisition(HOME,row,obs,lambda _:receipt,altered,{})
+
     def test_rank16_credit_requires_membership_in_actual_shell(self):
         raw = wire_bytes(HOME/'evidence'/(RANK16_EVIDENCE+'.gz'))
         self.assertEqual(digest(raw), RANK16_EVIDENCE)

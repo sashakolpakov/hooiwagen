@@ -1,17 +1,17 @@
 # Whole-list assessment
 
-The database covers **375 public postings** in 97 dimensions. The [Hooiwagen entry list](HOOIWAGEN-ENTRIES.csv) covers **46 distinct slots**. A strict win requires a lower squared length and a lower displayed score.
+The database covers **375 public postings** in 97 dimensions. The [Hooiwagen entry list](HOOIWAGEN-ENTRIES.csv) covers **48 distinct slots**. A strict win requires a lower squared length and a lower displayed score.
 
 [Local standings, highest rank first](LOCAL-STANDINGS.csv) · [Every public posting](ALL-POSTINGS.csv) · [Every dimension and hall](HALL-DIMENSIONS.csv) · [SQLite database](entries.sqlite3) · [All-run project archive](Darmstadt-Review.zip)
 
 | Hall | Postings | Occupied dimensions | Leaders beaten using project inputs | Leaders beaten using credited public inputs | Vacancies | Vacancies filled by Hooiwagen |
 |---|---:|---:|---:|---:|---:|---:|
 | Approx-SVP | 275 | 95 | 3 | 33 | 182 | 4 |
-| SVP | 100 | 40 | 3 | 2 | 237 | 1 |
+| SVP | 100 | 40 | 4 | 2 | 237 | 2 |
 
-The local standings improve **41** published leaders and fill **5** vacancies. Each row identifies the official entrant and the credit for the local result. [Public-vector source credits and review files](Darmstadt-Credited-Review.zip) · [Alternate inputs for existing slots](ALTERNATE-INPUTS.csv)
+The local standings improve **42** published leaders and fill **6** vacancies. Each row identifies the official entrant and the credit for the local result. [Public-vector source credits and review files](Darmstadt-Credited-Review.zip) · [Alternate inputs for existing slots](ALTERNATE-INPUTS.csv)
 
-Project entrants already lead **3** slots on the official halls. The pending list improves **1** of those existing leads. Together, posted leads and pending results cover **48 of 554 slots**. The dimension sheet identifies each published project lead.
+Project entrants already lead **3** slots on the official halls. The pending list improves **1** of those existing leads. Together, posted leads and pending results cover **50 of 554 slots**. The dimension sheet identifies each published project lead.
 
 Credited public-vector results also have smaller exact norms with tied displayed scores at Approx-SVP rank 178, Approx-SVP rank 250, SVP rank 102. The strict-win columns exclude these cases. [Signed evidence for the display ties](EXACT-LENGTH-TIES.csv)
 
