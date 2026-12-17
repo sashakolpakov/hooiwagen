@@ -1,11 +1,11 @@
 # Hooiwagen hall campaign
 
-**0 pending Hooiwagen-only entries across 554 dimension-and-hall slots.** A counted entry requires a reviewed acquisition from the organizer input through basis preparation and final vector search. Each hall uses its own entry cutoff and dimension leader.
+**2 pending Hooiwagen-only entries across 554 dimension-and-hall slots.** A counted entry requires a reviewed acquisition from the organizer input through basis preparation and final vector search. Each hall uses its own entry cutoff and dimension leader.
 
 | Hall | Occupied dimensions | Vacant dimensions | Replacements ready | Fills ready |
 |---|---:|---:|---:|---:|
 | SVP | 40 | 237 | 0 | 0 |
-| Approx-SVP | 95 | 182 | 0 | 0 |
+| Approx-SVP | 95 | 182 | 0 | 2 |
 
 [Ready entries](STRICT-CAMPAIGN.csv) · [Every dimension and hall](HALL-DIMENSIONS.csv) · [Hall database](entries.sqlite3)
 

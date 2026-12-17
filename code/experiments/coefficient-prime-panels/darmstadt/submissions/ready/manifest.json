@@ -1,7 +1,48 @@
 {
-  "entries": [],
+  "entries": [
+    {
+      "attribution": "Hooiwagen project",
+      "comparison": "vacant",
+      "cutoff": "3263800939",
+      "entry_sha256": "46e3db133e22766d25d8c8238cf77977db5f15811f7e239b725ec77581abbab2",
+      "file": "rank-56_index-87_seed-12.txt",
+      "hnf_sha": "16f2d7390af6971b67d7fc5c119050d043f7e66d098117a97687f61001b275db",
+      "id": "46e3db133e22766d25d8c8238cf77977db5f15811f7e239b725ec77581abbab2",
+      "ideal_use": "yes",
+      "index": 87,
+      "link": "https://github.com/sashakolpakov/hooiwagen",
+      "method": "Hooiwagen exact integral Gram preparation followed by coefficient-phase search",
+      "note": "Hooiwagen exact integral Gram preparation followed by coefficient-phase search Hooiwagen project Squared norm 5999887.",
+      "q": "5999887",
+      "rank": 56,
+      "seed": 12,
+      "source_sha": "80f1ca79b2bedc63da7607aa3965c434df6db0553244bf7e821fcb1ffb4992ad",
+      "vector_sha256": "9810d1e9601a4930343e007c723303cd27ee34d80b991cfaa4b673c589b24686"
+    },
+    {
+      "attribution": "Hooiwagen project",
+      "comparison": "vacant",
+      "cutoff": "2989639548",
+      "entry_sha256": "9b07cb5bf58cf994c3fb8ba5e902fdc930b86bfc29fbef723b617db40c81ded5",
+      "file": "rank-54_index-81_seed-14.txt",
+      "hnf_sha": "9752ff68881057ad2ebe4da53cbe4304011d4c506b53caeaca81dc4c630ef73b",
+      "id": "9b07cb5bf58cf994c3fb8ba5e902fdc930b86bfc29fbef723b617db40c81ded5",
+      "ideal_use": "yes",
+      "index": 81,
+      "link": "https://github.com/sashakolpakov/hooiwagen",
+      "method": "Hooiwagen exact integral Gram preparation followed by coefficient-phase search",
+      "note": "Hooiwagen exact integral Gram preparation followed by coefficient-phase search Hooiwagen project Squared norm 6079370.",
+      "q": "6079370",
+      "rank": 54,
+      "seed": 14,
+      "source_sha": "1256d1fc5197ce18158d3dcbc1b49a639480a806888b4a4f60954ec23f9782b8",
+      "vector_sha256": "6f37c3c37ef069bfeeb526546571dc1cd3ac64be2aa7184d6879a24c731fe844"
+    }
+  ],
   "files": {
-    "START-HERE.txt": "f48626f16e7ff17d25ac424336dd0354fa3a099ed5a2abd91bb39742fb1df438"
+    "START-HERE.txt": "a31b2a3a424164a5078d53a43509213ecfcde4935e0e0396a7049c3a249895b0",
+    "rank-54_index-81_seed-14.txt": "6f37c3c37ef069bfeeb526546571dc1cd3ac64be2aa7184d6879a24c731fe844",
+    "rank-56_index-87_seed-12.txt": "9810d1e9601a4930343e007c723303cd27ee34d80b991cfaa4b673c589b24686"
   },
   "format": "hooiwagen.darmstadt.submission-kit.v1"
 }
