@@ -81,6 +81,14 @@ stopped at its guard. Its parameters were selected after the diagnostic
 experiment. The separate certified-minimum record predates this run.
 [Signed replay and guarded scope](81-8-native-b38-outer0-60m.json)
 
+The unchanged published-basis control was also allowed 20 billion
+visits. It stopped at its node guard after 938.61 worker CPU seconds
+and 2,215.01 elapsed seconds, with only the zero coefficient leaf.
+This comparison isolates a practical change of search method while
+the target HNF and squared cutoff stay fixed. The published control
+starts on an already prepared frame. The measured 3.561-second
+acquisition includes its own preparation.
+
 An exact suffix split preserves the search. Fix the suffix coefficients,
 subtract their integer triangular costs from the remaining budget,
 and retain the sign state of their deepest nonzero coefficient. The
