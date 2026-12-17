@@ -96,6 +96,8 @@ witnesses under the entry cutoffs.
 | 226 / 227 / 0 | Approx-SVP | 33,659,219,141 | cutoff 53,332,566,099 | Vacancy fill |
 | 228 / 229 / 0 | Approx-SVP | 49,801,007,907 | cutoff 54,222,364,292 | Vacancy fill |
 | 238 / 239 / 0 | Approx-SVP | 52,127,962,567 | cutoff 59,331,734,725 | Vacancy fill |
+| 262 / 263 / 0 | Approx-SVP | 2,228,433,126 | public leader 2,357,348,308 | Leader replacement |
+| 268 / 269 / 0 | Approx-SVP | 1,849,135,512 | public leader 1,981,299,589 | Leader replacement |
 | 282 / 283 / 0 | Approx-SVP | 41,727,061,423 | cutoff 83,357,596,414 | Vacancy fill |
 | 288 / 323 / 0 | Approx-SVP | 43,063,206,018 | cutoff 86,682,102,051 | Vacancy fill |
 | 292 / 293 / 0 | Approx-SVP | 56,769,079,872 | cutoff 89,337,420,263 | Vacancy fill |
@@ -174,6 +176,18 @@ length by 3.16%, with displayed scores 10,704 and 10,877. The
 selected chain took 353.29 CPU seconds including preparation and
 phase readout.
 [Independent signed replay](rank190-191-0-leader/independent-signed.json)
+
+The original rank-262 and rank-268 HNFs each returned a
+same-input leader improvement during width 56. At rank 262
+the first checked checkpoint was 2,304,561,594. The worker
+saved a second, stronger checkpoint at 2,228,433,126 before
+it stopped. Both signed words and both exact bases replay.
+The best checkpoints appeared after 82.96 and 105.76 CPU
+seconds along the respective cold acquisition chains. Their
+displayed scores are 47,206 and 43,002, compared with the
+posted 48,553 and 44,512.
+[Rank-262 replay](rank262-263-0-observed/verified.json) ·
+[Rank-268 replay](rank268-269-0-observed/verified.json)
 
 ```sh
 c++ -O3 -std=c++17 gram_fast.cpp -o /tmp/hooiwagen-gram-fast

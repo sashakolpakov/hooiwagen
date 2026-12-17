@@ -3,7 +3,7 @@ import argparse
 import gzip
 import hashlib
 import json
-from math import factorial
+from math import factorial, isqrt
 from pathlib import Path
 
 from flint import fmpz_mat
@@ -69,10 +69,11 @@ def main():
     assert 1 < site < p and pow(site, index, p) == 1 and horner(poly, site, p) == 0
     assert all(row[0] == -pow(site, i, p) % p for i, row in enumerate(hnf[1:], 1))
 
-    d, delta_n, delta_d, metric, width, tours, nodes, small, large = plan["parameters"]
+    d, delta_n, delta_d, metric, width, tours, nodes, small, target = plan["parameters"]
     assert leaf["basis_rank"] == d and leaf["delta"] == [delta_n, delta_d]
     assert (leaf["block"], leaf["tours"], leaf["nodes_per_block"]) == (width, tours, nodes)
-    assert (small, large) == (leaf["svp_q_max"], leaf["approx_q_max"])
+    large = leaf["approx_q_max"]
+    assert small == leaf["svp_q_max"] and small < target <= large
     assert large**n < n**(2*n)*p**2 <= (large+1)**n
     exponent = n // 2
     threshold = (441*PI_DEN)**exponent * factorial(exponent) * p
@@ -86,7 +87,11 @@ def main():
     q, word, row_index = answer["q"], answer["word"], answer["row"]
     assert word == rows[row_index] + [0]*(n-d) and answer["recipe"] == ["rotate", 0]
     assert q == answer["donor_q"] == sum(x*x for x in word)
-    assert small < q <= large and answer["qualifies"] and answer["leader_q"] is None
+    assert small < q <= target and answer["qualifies"]
+    if answer["leader_q"] is not None:
+        leader = int(answer["leader_q"])
+        display = (isqrt(4 * leader) + 1) // 2
+        assert target <= min(leader - 1, display * (display - 1))
     assert horner(word, site, p) == 0
     t0, remainder = divmod(word[0] - sum(a*row[0] for a, row in zip(word[1:], hnf[1:])), p)
     assert remainder == 0 and t0 == answer["t0"]
@@ -105,7 +110,7 @@ def main():
             score = int(score)
             assert len(values) == d and horner(values, site, p) == 0
             assert score == sum(x*x for x in values) > 0
-            assert int(band) == (0 if score <= small else 1 if score <= large else 2)
+            assert int(band) == (0 if score <= small else 1 if score <= target else 2)
             events.append((score, int(cycle), int(window), activity, int(band), int(row),
                            float(cpu), float(elapsed), values))
         elif parts[0] == "tour":
@@ -161,6 +166,29 @@ def main():
                     final_checked_stage=dict(cpu=leaf["full_cpu"],wall=leaf["full_wall"]),
                     selected_dependency_chain=dict(cpu=prior_cpu+leaf["full_cpu"],summed_elapsed=prior_wall+leaf["full_wall"]),
                     ancestry_clock_scope="recorded predecessor clocks; their receipt and basis hashes are listed in provenance")
+    if target < large:
+        verified["strict_replacement_target"] = target
+    if "later_snapshot_basis_sha256" in provenance:
+        assert stopped_on_snapshot
+        later = min(eligible, key=lambda event: event[0])
+        assert later[0] < winner[0] and later[6] >= winner[6]
+        later_frame = gzip.decompress((case / "later-snapshot.basis.gz").read_bytes())
+        assert digest(later_frame) == provenance["later_snapshot_basis_sha256"]
+        later_rows = [list(map(int, line.split())) for line in later_frame.splitlines()]
+        assert len(later_rows) == d and all(len(row) == d for row in later_rows)
+        assert abs(fmpz_mat(later_rows).det()) == p
+        assert all(horner(row, site, p) == 0 for row in later_rows)
+        assert later_rows[later[5]] == later[8]
+        later_word = later[8] + [0] * (n-d)
+        later_t0, remainder = divmod(
+            later_word[0] - sum(value * row[0] for value, row in zip(later_word[1:], hnf[1:])), p,
+        )
+        assert remainder == 0
+        verified["later_verified_snapshot"] = dict(
+            q=later[0], word=later_word, row=later[5], hnf_coefficient0=later_t0,
+            basis_sha=digest(later_frame), native_cpu=later[6], observer_elapsed=later[7],
+            selected_chain_cpu_to_event=prior_cpu+later[6], selected_chain_summed_elapsed=prior_wall+later[7],
+        )
     if stopped_on_snapshot:
         worker = verified.pop("complete_observed_worker")
         worker.update(status=leaf["native_status"], reason=leaf["observer_stop"])
