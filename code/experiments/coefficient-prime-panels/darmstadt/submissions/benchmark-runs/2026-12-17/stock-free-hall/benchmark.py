@@ -27,9 +27,10 @@ def digest(data):
     return sha256(data).hexdigest()
 
 
-def sources():
+def sources(wide_rows=False):
     native = HERE / "rank320-425-0-certified-head"
-    programs = {"prepare": HERE / "gram_fast.cpp", "observe": native / "observed_rect.cpp"}
+    preparer = "gram_fast_wide_rows.cpp" if wide_rows else "gram_fast.cpp"
+    programs = {"prepare": HERE / preparer, "observe": native / "observed_rect.cpp"}
     paths = [*programs.values(), native / "gram_rect.cpp"]
     return programs, {path.name: digest(path.read_bytes()) for path in paths}
 
@@ -75,7 +76,7 @@ def lift(rows, old, new):
     return lifted
 
 
-def prepare(basis, support, worker, deadline, metric=0, progress=False):
+def prepare(basis, support, worker, deadline, metric=0, progress=False, resume=None):
     """Keep integral HNF addresses while revealing more modulus bits."""
     n, bits = support, basis.column[0].bit_length()
     original = basis.column[:n]
@@ -85,6 +86,12 @@ def prepare(basis, support, worker, deadline, metric=0, progress=False):
     header = f"{n} 3 4 {metric} 0 500000\n".encode()
     accepted, trials = None, []
     step, consecutive = 25, 0
+    if resume is not None:
+        accepted, step = resume
+        previous_shift, previous_column, previous_rows = accepted
+        shift = max(0, previous_shift-step)
+        column = [x >> shift for x in original]
+        rows = lift(previous_rows, previous_column, column)
     while True:
         status, stdout, stderr, cpu, wall = execute([str(worker)], deadline, header + frame_text(rows))
         trials.append(dict(bits=bits-shift, status=status, cpu=cpu, wall=wall,
@@ -127,6 +134,29 @@ def save_auxiliary_checkpoint(output, accepted):
     frame = frame_text(rows)
     (output/"precision-checkpoint.basis").write_bytes(frame)
     return dict(shift=shift, modulus_bits=column[0].bit_length(), sha256=digest(frame))
+
+
+def load_auxiliary_checkpoint(result_path, basis, support, metric):
+    wire = result_path.read_bytes()
+    receipt = json.loads(wire)
+    checkpoint = receipt["auxiliary_checkpoint"]
+    if (receipt["input_sha256"], receipt["support"], receipt["metric"]) != (basis.sha, support, metric):
+        raise ValueError("Precision checkpoint came from a different input, support or metric")
+    shift = checkpoint["shift"]
+    if type(shift) is not int or not 0 < shift < basis.column[0].bit_length():
+        raise ValueError("Invalid precision checkpoint shift")
+    frame = (result_path.parent/"precision-checkpoint.basis").read_bytes()
+    if digest(frame) != checkpoint["sha256"]:
+        raise ValueError("Precision checkpoint SHA mismatch")
+    rows = [list(map(int, line.split())) for line in frame.splitlines()]
+    if len(rows) != support or any(len(row) != support for row in rows):
+        raise ValueError("Invalid precision checkpoint dimensions")
+    column = [x >> shift for x in basis.column[:support]]
+    if column[0].bit_length() != checkpoint["modulus_bits"] or abs(fmpz_mat(rows).det()) != column[0]:
+        raise ValueError("Precision checkpoint has the wrong determinant or precision")
+    lift(rows, column, column)
+    missing = receipt["preparation"][-1]["bits"] - column[0].bit_length()
+    return ((shift, column, rows), min(25, max(1, missing))), digest(wire)
 
 
 def native_events(trace, basis):
@@ -308,7 +338,8 @@ def benchmark(args):
                      band_existence_certified=first is not None and 4*low <= cap,
                      cpu=cpu_time()-price_cpu, wall=time.monotonic()-price_wall)
     if args.support is None:
-        args.support = basis.rank
+        args.support = (json.loads(args.resume_precision.read_bytes())["support"]
+                        if args.resume_precision else basis.rank)
     if not 2 <= args.support <= basis.rank:
         raise ValueError("The prefix support must be between two and the original rank")
     polynomial = parse_vector(wire.strip().splitlines()[-1].decode())
@@ -330,9 +361,15 @@ def benchmark(args):
                   tours=args.tours, nodes_per_window=args.nodes, basis_source="provided" if args.basis else "cold HNF",
                   compiler=[], preparation=[], stages=[], qualifier=None)
     report["targets"] = {label: targets[label] for label in labels}
+    report["preparation_row_bits"] = 128 if args.wide_rows else 64
     if price is not None:
         report["prefix_price"] = price
-    programs, report["source_sha256"] = sources()
+    resume = None
+    if args.resume_precision:
+        resume, report["resumed_preparation_sha256"] = load_auxiliary_checkpoint(
+            args.resume_precision, basis, args.support, args.metric)
+        report["basis_source"] = "resumed precision"
+    programs, report["source_sha256"] = sources(args.wide_rows)
     with TemporaryDirectory(prefix="hooiwagen-benchmark-") as tmp:
         workers = {}
         build = None
@@ -364,7 +401,7 @@ def benchmark(args):
         prep_cpu, prep_wall = cpu_time(), time.monotonic()
         if args.basis is None:
             frame, stages, why, accepted = prepare(basis, args.support, workers["prepare"], deadline,
-                                                   args.native_metric, args.progress)
+                                                   args.native_metric, args.progress, resume)
             report["preparation"] = stages
             if accepted is not None:
                 report["auxiliary_checkpoint"] = save_auxiliary_checkpoint(args.output, accepted)
@@ -418,7 +455,9 @@ def main():
     parser.add_argument("--svp-q-max", type=int, help="Tighten the squared SVP cutoff")
     parser.add_argument("--approx-q-max", type=int, help="Tighten the squared Approx-SVP cutoff")
     parser.add_argument("--expect-sha256", help="Require this SHA-256 of the uncompressed organizer HNF")
-    parser.add_argument("--basis", type=Path, help="Use a verified full basis paid for before this run")
+    source = parser.add_mutually_exclusive_group()
+    source.add_argument("--basis", type=Path, help="Use a verified full basis paid for before this run")
+    source.add_argument("--resume-precision", type=Path, help="Continue from the checked checkpoint in this receipt")
     parser.add_argument("--metric", choices=("physical", "centered"), default="physical")
     prefix = parser.add_mutually_exclusive_group()
     prefix.add_argument("--support", type=int, help="Use an initial coordinate prefix of this rank")
@@ -429,6 +468,7 @@ def main():
     parser.add_argument("--seconds", type=float, default=600)
     parser.add_argument("--compiler", default="c++")
     parser.add_argument("--workers", type=Path, help="Reuse workers with a verified shared build receipt")
+    parser.add_argument("--wide-rows", action="store_true", help="Use checked 128-bit integers in preparation")
     parser.add_argument("--progress", action="store_true", help="Write completed stage reports to stderr")
     args = parser.parse_args()
     if min(args.widths) < 2 or args.tours < 1 or args.nodes < 1 or args.seconds <= 0:
