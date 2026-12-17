@@ -1,6 +1,6 @@
 # Darmstadt submission registry
 
-[Open the entry index](INDEX.md) · [Open the manual submission instructions](ready/START-HERE.txt) · [Download the form files](Darmstadt-Approx-SVP.zip)
+[Open the entry index](INDEX.md) · [Compare entries with the archived standings](STANDINGS.md) · [Open the manual submission instructions](ready/START-HERE.txt) · [Download the form files](Darmstadt-Approx-SVP.zip)
 
 Every archived result has its own signed coefficient file. A shorter vector adds an entry to the history. The repository also keeps the full organizer input, the exact squared norm, the first HNF expansion coefficient, method, attribution, a byte-for-byte source receipt and recorded organizer status. The catalog and signed files are portable between checkouts. Python 3.10 or later on macOS or Linux is sufficient.
 

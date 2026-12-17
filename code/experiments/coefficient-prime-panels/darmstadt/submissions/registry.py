@@ -1,10 +1,13 @@
 #!/usr/bin/env python3
 """Repository-backed registry of signed Darmstadt benchmark results."""
 import argparse
+from collections import Counter
 from contextlib import contextmanager
+from datetime import datetime
 import fcntl
 import gzip
 import json
+from math import isqrt
 import os
 from pathlib import Path
 import sqlite3
@@ -253,6 +256,21 @@ def selections(rows,policy):
     return sorted(out.values(),key=lambda r:-r['rank'])
 
 
+def queue_choices(rows, selected):
+    chosen = {(r['rank'], 'Approx-SVP'): r for r in selected}
+    for r in rows:
+        for obs in r['observations']:
+            if obs['disposition'] != 'candidate' or not obs.get('review_hall'):
+                continue
+            hall = 'Approx-SVP' if obs['review_hall'] == 'Approx' else obs['review_hall']
+            if hall == 'Approx-SVP' and int(r['q']) > int(r['cutoff']):
+                continue
+            key = r['rank'], hall
+            if key not in chosen or (int(r['q']), r['id']) < (int(chosen[key]['q']), chosen[key]['id']):
+                chosen[key] = r
+    return chosen
+
+
 SCHEMA = """
 CREATE TABLE inputs(hnf_sha TEXT PRIMARY KEY, idx INTEGER, seed INTEGER, rank INTEGER,
                     cutoff TEXT, fixture TEXT, UNIQUE(idx,seed));
@@ -375,8 +393,89 @@ def report(home,rows,selected,events,postings):
         item = min(qualified,key=lambda r:(int(r['q']),r['id'])) if qualified else None
         link = lambda r:f"[{int(r['q']):,}]({vecfile(r)})"
         lines.append(f'| {rank} | {index} | {seed} | {len(bank)} | {link(best)} | {link(item) if item else "—"} |')
-    lines.extend(['','[All signed entries and source observations](catalog.jsonl) · [SQLite database](entries.sqlite3) · [Usage and verification](README.md)',''])
+    lines.extend(['','[Comparison with archived standings](STANDINGS.md) · [All signed entries and source observations](catalog.jsonl) · [SQLite database](entries.sqlite3) · [Usage and verification](README.md)',''])
     atomic(home/'INDEX.md','\n'.join(lines).encode())
+
+
+def standings_report(home, rows, selected, captures, postings):
+    def comparison(pool, q, score):
+        if not pool:
+            return 'Vacant'
+        shortest = min(pool, key=lambda p: (int(p['q']), p['score'], p['position']))
+        best_score = min(pool, key=lambda p: (p['score'], int(p['q']), p['position']))
+        def result(value, baseline):
+            if value == baseline:
+                return 'equal'
+            return 'lower' if value < baseline else 'higher'
+        public_q = int(shortest['q'])
+        return (f"[{public_q:,}]({shortest['url']}) / [{best_score['score']:,}]({best_score['url']}) "
+                f"({result(q, public_q)} q, {result(score, best_score['score'])} score)")
+
+    latest = {}
+    lines = ['# Darmstadt standings comparison', '',
+             'Each public comparison uses the lowest exact squared length (q) and lowest displayed '
+             'score in the indicated hall at its latest archived capture. A local score is the Euclidean '
+             'length rounded to the nearest integer. Lower, equal and higher describe the local result. '
+             'A signed match requires the same index, seed and coefficient sequence.', '']
+    for hall in ('SVP', 'Approx-SVP'):
+        if hall in captures:
+            _, sha, observed = captures[hall]
+            latest[hall] = [p for p in postings if p['hall'] == hall and p['snapshot_sha'] == sha]
+            lines.append(f"- {hall} · [{observed}](snapshots/{sha}.json.gz) · {len(latest[hall])} postings")
+        else:
+            lines.append(f"- {hall} · No hall capture")
+
+    choices = queue_choices(rows, selected)
+    candidates = [(hall, r, '') for (rank, hall), r in choices.items()]
+    research = {}
+    for r in rows:
+        for obs in r['observations']:
+            if obs['disposition'] == 'research' and obs.get('review_hall'):
+                hall = 'Approx-SVP' if obs['review_hall'] == 'Approx' else obs['review_hall']
+                credit = obs['attribution'].replace('|', r'\|').replace('\n', ' ')
+                if obs['link']:
+                    credit = f"[{credit}]({obs['link']})"
+                research.setdefault((hall, r['id']), (r, set()))[1].add(credit)
+    credited = [(hall, r, ' · '.join(sorted(credits))) for (hall, _), (r, credits) in research.items()]
+    details = []
+    counts = Counter()
+    for title, items, with_credit in (('Selected project entries', candidates, False),
+                                     ('Credited research with a designated hall', credited, True)):
+        details.extend(['', f'## {title}', '',
+                      '| Hall | Rank | Index / seed | Local q / score | Best in dimension | Best on fixture | Exact signed match |'
+                      + (' Attribution |' if with_credit else ''),
+                      '|---|---:|---|---|---|---|---|' + ('---|' if with_credit else '')])
+        for hall, r, credit in sorted(items, key=lambda x: (x[0], x[1]['rank'], int(x[1]['q']), x[1]['id'])):
+            q = int(r['q'])
+            score = (isqrt(4*q) + 1) // 2
+            dimension = fixture_best = 'No hall capture'
+            status = 'Unknown'
+            outcome = 'other'
+            if hall in latest:
+                rank_pool = [p for p in latest[hall] if p['rank'] == r['rank']]
+                fixture_pool = [p for p in rank_pool if (p['idx'], p['seed']) == (r['index'], r['seed'])]
+                dimension = comparison(rank_pool, q, score)
+                fixture_best = comparison(fixture_pool, q, score)
+                matched = next((p for p in fixture_pool if p['vector_sha'] == r['vector_sha']), None)
+                status = f"[Listed #{matched['position']}]({matched['url']})" if matched else 'No signed match'
+                if matched:
+                    outcome = 'listed'
+                elif not rank_pool:
+                    outcome = 'vacant'
+                elif all(q < int(p['q']) and score < p['score'] for p in rank_pool):
+                    outcome = 'strict'
+            if not with_credit:
+                counts[hall,outcome] += 1
+            details.append(f"| {hall} | {r['rank']} | {r['index']} / {r['seed']} | [{q:,}]({vecfile(r)}) / "
+                         f"{score:,} | {dimension} | {fixture_best} | {status} |" + (f' {credit} |' if with_credit else ''))
+    lines.extend(['', '## Designated project entries by hall', '',
+                  '| Hall | Improves both dimension scores | No listing in dimension | Already listed | Other or no capture |',
+                  '|---|---:|---:|---:|---:|'])
+    for hall in ('SVP','Approx-SVP'):
+        lines.append(f"| {hall} | {counts[hall,'strict']} | {counts[hall,'vacant']} | "
+                     f"{counts[hall,'listed']} | {counts[hall,'other']} |")
+    lines.extend(details)
+    atomic(home/'STANDINGS.md', ('\n'.join(lines) + '\n').encode())
 
 
 def refresh(home):
@@ -385,6 +484,7 @@ def refresh(home):
     from campaign import posting_events
     events = load_rows(home/EVENTS)
     postings = []
+    captures = {}
     ids = {(r['index'],r['seed'],r['vector_sha']):r['id'] for r in rows}
     for path in sorted((home/'snapshots').glob('*.json.gz')):
         raw = wire_bytes(path)
@@ -392,6 +492,12 @@ def refresh(home):
         if snapshot_sha != path.name.split('.')[0]:
             raise ValueError('archived organizer snapshot checksum mismatch')
         snapshot = json.loads(raw)
+        for track, source in snapshot['halls'].items():
+            hall = {'Approx':'Approx-SVP', 'SVP':'SVP'}[track]
+            observed = source['saved_utc']
+            capture = datetime.fromisoformat(observed.replace('Z', '+00:00')), snapshot_sha, observed
+            if hall not in captures or capture > captures[hall]:
+                captures[hall] = capture
         for pub in snapshot['postings']:
             track = pub['track']
             hall = {'Approx':'Approx-SVP', 'SVP':'SVP'}[track]
@@ -425,6 +531,7 @@ def refresh(home):
     export_kit(data,home/'ready',home/'Darmstadt-Approx-SVP.zip')
     make_database(home,rows,events,postings)
     report(home,rows,selected,events,postings)
+    standings_report(home, rows, selected, captures, postings)
     return rows,selected
 
 
@@ -545,17 +652,7 @@ def main():
                 refresh(home)
             print(f'Verified {len(rows)} distinct signed vectors against {n} complete organizer HNFs.')
         elif args.cmd == 'queue':
-            chosen = {(r['rank'],'Approx-SVP'):r for r in selections(rows,json.loads((home/POLICY).read_text()))}
-            for r in rows:
-                for obs in r['observations']:
-                    if obs['disposition']!='candidate' or not obs.get('review_hall'):
-                        continue
-                    hall = 'Approx-SVP' if obs['review_hall']=='Approx' else obs['review_hall']
-                    if hall=='Approx-SVP' and int(r['q'])>int(r['cutoff']):
-                        continue
-                    key = r['rank'],hall
-                    if key not in chosen or (int(r['q']),r['id']) < (int(chosen[key]['q']),chosen[key]['id']):
-                        chosen[key] = r
+            chosen = queue_choices(rows, selections(rows,json.loads((home/POLICY).read_text())))
             events = load_rows(home/EVENTS)
             print('hall\trank\tindex\tseed\tsquared_length\trecorded_status\tvector')
             for (rank,hall),r in sorted(chosen.items()):

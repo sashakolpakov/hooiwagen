@@ -89,6 +89,43 @@ class ArchiveTest(unittest.TestCase):
         with self.assertRaises(ValueError):
             self.sync(dict(self.doc,word=[2,1]))
 
+    def test_standings_use_latest_hall_capture_and_literal_signed_match(self):
+        self.sync(dict(self.doc, review_hall='SVP'),
+                  dict(self.doc, word=[2,-1], disposition='research', review_hall='Approx'))
+
+        def capture(date, entries):
+            postings = []
+            for position, word, seed, score in entries:
+                payload = registry.vector_text(word)
+                postings.append(dict(track='Approx', position=position, rank=2, conductor=4, seed=seed,
+                                     payload=payload, payload_sha256=digest(payload.encode()),
+                                     raw_q=sum(x*x for x in word), score=score, contestant='Test', structure='no',
+                                     solution=f'https://example.com/{position}', submitted='2026-01-01'))
+            halls = {'Approx': dict(saved_utc=date, sha256='1'*64, url='https://example.com/hall')}
+            data = json.dumps(dict(halls=halls, postings=postings)).encode()
+            registry.atomic(self.home/'snapshots'/(digest(data)+'.json.gz'), gzip.compress(data,mtime=0))
+
+        capture('2026-01-02T00:00:00Z', [(1, [2,-1], 1, 2)])
+        capture('2026-01-03T00:00:00Z', [(2, [-2,1], 1, 2), (1, [0,2], 7, 2)])
+        registry.refresh(self.home)
+        text = (self.home/'STANDINGS.md').read_text()
+        project, research = text.split('## Credited research with a designated hall')
+        self.assertIn('(higher q, equal score)', project)
+        self.assertIn('(equal q, equal score)', project)
+        self.assertIn('Listed #2', project)
+        self.assertIn('| Approx-SVP | 0 | 0 | 1 | 0 |', project)
+        self.assertIn('| SVP | 0 | 0 | 0 | 1 |', project)
+        self.assertIn('No hall capture | No hall capture | Unknown', project)
+        self.assertIn('No signed match', research)
+        self.assertNotIn('Listed #1', research)
+        capture('2026-01-04T00:00:00Z', [])
+        registry.refresh(self.home)
+        empty = (self.home/'STANDINGS.md').read_text()
+        self.assertIn('Vacant | Vacant | No signed match', empty)
+        self.assertIn('No hall capture | No hall capture | Unknown', empty)
+        self.assertNotIn('Listed #', empty)
+        self.assertIn('| Approx-SVP | 0 | 1 | 0 | 0 |', empty)
+
 
 if __name__=='__main__':
     unittest.main()
