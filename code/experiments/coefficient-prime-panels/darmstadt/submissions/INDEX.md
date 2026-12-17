@@ -2,7 +2,7 @@
 
 [End-to-end Hooiwagen queue](STRICT-CAMPAIGN.csv) · [Historical method comparisons](HOOIWAGEN-ENTRIES.csv) · [Whole-list assessment](WHOLE-LIST.md) · [Every posting](ALL-POSTINGS.csv) · [Vacancies and replacements](HALL-DIMENSIONS.csv)
 
-6372 distinct signed vectors on 349 organizer inputs. 749 public organizer posting observations across 2 archived snapshots. 0 manual submission status events recorded.
+6373 distinct signed vectors on 349 organizer inputs. 749 public organizer posting observations across 2 archived snapshots. 0 manual submission status events recorded.
 
 ## End-to-end Hooiwagen Approx-SVP package
 
@@ -33,6 +33,7 @@
 | 58 | 118 | 1 | 4,239,607 | 3,458,425,184 | No exact signed match in archived Approx-SVP postings | [Form text](vectors/118-1/4239607-54132268dcb13cf5.txt) |
 | 56 | 87 | 12 | 4,882,372 | 3,263,800,939 | No exact signed match in archived Approx-SVP postings | [Form text](vectors/87-12/4882372-f1de3567a6aa542c.txt) |
 | 54 | 81 | 14 | 4,785,856 | 2,989,639,548 | No exact signed match in archived Approx-SVP postings | [Form text](vectors/81-14/4785856-2c471c974744f3ca.txt) |
+| 52 | 53 | 5 | 3,847,578 | 2,791,392,897 | No exact signed match in archived Approx-SVP postings | [Form text](vectors/53-5/3847578-73c896a6ac237a3f.txt) |
 
 ## Historical entries with designated halls
 
@@ -119,7 +120,7 @@ The shortest archived vector can be a credited reference or an above-cutoff rese
 | 52 | 53 | 2 | 1 | [3,861,379](vectors/53-2/3861379-5a3265f8a378104f.txt) | [3,861,379](vectors/53-2/3861379-5a3265f8a378104f.txt) |
 | 52 | 53 | 3 | 1 | [3,268,970](vectors/53-3/3268970-fee1ea797e1aa42a.txt) | — |
 | 52 | 53 | 4 | 1 | [3,911,659](vectors/53-4/3911659-f8c06cdd6aa36a73.txt) | — |
-| 52 | 53 | 5 | 54 | [3,154,590](vectors/53-5/3154590-176be15be7bf74da.txt) | [3,154,590](vectors/53-5/3154590-176be15be7bf74da.txt) |
+| 52 | 53 | 5 | 55 | [3,154,590](vectors/53-5/3154590-176be15be7bf74da.txt) | [3,154,590](vectors/53-5/3154590-176be15be7bf74da.txt) |
 | 52 | 53 | 6 | 1 | [3,969,014](vectors/53-6/3969014-df7061969c097216.txt) | — |
 | 52 | 53 | 7 | 1 | [3,944,023](vectors/53-7/3944023-68796761da182c0f.txt) | — |
 | 52 | 53 | 8 | 1 | [3,375,722](vectors/53-8/3375722-f0ee774a6deff429.txt) | — |

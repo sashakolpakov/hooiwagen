@@ -128,8 +128,9 @@ vacancies. At rank 54, preserving partial results after a basis change
 independently recovered an already certified minimum and improved the
 posted leader. The held-out rank-330 continuation crossed its
 cutoff after a near miss at width 48. The checked snapshot contains
-34 slots, 24 vacancy fills and ten leader replacements, including a band-specific
-phase readout at rank 60. [Campaign export](../../../STRICT-CAMPAIGN.csv) ·
+35 slots, 24 vacancy fills and eleven leader replacements, including
+band-specific phase readouts at ranks 52 and 60.
+[Campaign export](../../../STRICT-CAMPAIGN.csv) ·
 [Guard and continuation evidence](NO-RETURN.md)
 
 ## Exact improvements to the pipeline

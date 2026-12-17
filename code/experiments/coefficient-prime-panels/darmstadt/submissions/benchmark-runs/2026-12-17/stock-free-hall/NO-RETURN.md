@@ -45,7 +45,25 @@ visits or reorder and checkpoint the admitted fibers. These are
 claims about the tested witnesses. Other words can have different
 paths. [Exact suffix-price audit](pruned-witness-paths.json)
 
+An exact rotation scan of archived words resolved one of the 15 open
+runs. On rank 52, index 53, seed 5, the original Approx band was occupied.
+The four archived pruning profiles all excluded the identified
+3,847,578 witness. Its unpruned integer lower-form cost was admissible.
+[Follow-up rotation and exact pruning audit](open-bands-rotation-audit.json)
+
 ## A result can be lost at hall routing
+
+On rank 52, index 53, seed 5, a new stock-free width-45 tour recovered
+the certified SVP minimum 3,154,590, improving the previously ready
+3,205,022 from this input. The width-52 continuation and a band-aware
+phase scan recovered 3,847,578 for Approx, below the listed 3,899,875.
+The acquisition started from the original HNF with only the target
+band. The respective selected chains took 3.103 and 3.260 CPU seconds.
+The latter excludes the separate 0.085 CPU width-45 band scan, which
+returned no candidate.
+[SVP acquisition](53-5-99-100-refined-995-1000-0-b45-t5-n500000.json) ·
+[Approx acquisition](53-5-native-b45-b52-band.json) ·
+[Independent single-phase replay](53-5-band-singles-replay.json)
 
 Rank 60, index 93, seed 23 had four completed pruned profiles that
 excluded the tested witness. A fresh stock-free width-45/55 basis
@@ -66,12 +84,33 @@ signed pairs per bank. The shortest positive length squared in each
 bank was 5,125,325. Width 64 replaced 68 of 70 row orbits and added
 8.669 CPU seconds for conditioning and readout. Joining the two banks
 priced all 46,619,168 previously untested signed pairs in 0.500 CPU
-seconds, with the same finite minimum across the union. A further run
-needs a different candidate set to make progress on this fixture.
+seconds, with the same finite minimum across the union. Adding one
+nearest-plane head correction per projected candidate also missed.
+An exact calculation in full lattice coordinates proved that the
+three in-band rotations of the archived witness cannot be written
+as a signed pair with any correction in the first 51 rows of the
+width-64 frame. With 52 free rows, one of the three becomes reachable
+by a signed pair and an integral correction. The pair passed the
+frozen half-cap projection filter, yet its nearest-plane correction
+returned squared length 12,313,909. The true correction differs in
+41 of 52 integer coefficients. More visits to the same rounding
+rule would still miss this candidate. The exact price identifies
+where an integral head search can help.
 [Width 55](rank70-71-4-band-transfer/verified.json) ·
 [Width 64](rank70-71-4-band-transfer/verified64.json) ·
 [Cross-bank replay](rank70-71-4-band-transfer/cross-verified.json) ·
-[Orbit comparison](rank70-71-4-band-transfer/bank-overlap.json)
+[Orbit comparison](rank70-71-4-band-transfer/bank-overlap.json) ·
+[Exact receipt for head width](rank70-71-4-band-transfer/witness-head-reach.json) ·
+[Projection audit](rank70-71-4-band-transfer/witness-head52-projection.json) ·
+[Nearest-plane replay](rank70-71-4-band-transfer/witness-head52-babai.json)
+
+At rank 78, index 79, seed 21, two new centered Hooiwagen frames
+also missed the narrower Approx interval [5,642,069, 5,655,712].
+The exact scans covered 6,162 singles and 37,964,082 signed pairs
+per frame. The weaker-to-stronger continuation improved the finite
+minimum from 6,131,518 to 6,052,113, still 7.01% above the cap.
+It leaves the original band unresolved.
+[Frozen recipe and independent replay](rank78-79-21-band-trial/verified.json)
 
 ## A controlled change of basis
 

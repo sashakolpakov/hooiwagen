@@ -80,6 +80,8 @@ witnesses under the entry cutoffs.
 
 | Rank / index / seed | Hall | Squared length | Reference squared length | Result |
 |---|---|---:|---:|---|
+| 52 / 53 / 5 | SVP | 3,154,590 | cutoff 3,822,399 | Vacancy fill |
+| 52 / 53 / 5 | Approx-SVP | 3,847,578 | public leader 3,899,875 | Leader replacement |
 | 64 / 160 / 24 | Approx-SVP | 4,716,917 | public leader 4,788,776 | Leader replacement |
 | 66 / 67 / 2 | SVP | 4,579,457 | public leader 4,801,639 | Leader replacement |
 | 66 / 67 / 24 | Approx-SVP | 4,821,396 | public leader 4,831,396 | Leader replacement |

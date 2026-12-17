@@ -474,10 +474,29 @@
       "seed": 14,
       "source_sha": "f8878f6e17ce40736992410698016f89d8d8d896e9a9935ef1605ba5188403b8",
       "vector_sha256": "2c471c974744f3ca529e6c31a5ddcdf92b2d77be83ab6f6724f7d733b16f761e"
+    },
+    {
+      "attribution": "Hooiwagen project",
+      "comparison": "strict",
+      "cutoff": "2791392897",
+      "entry_sha256": "06fdad5569146830e3af7f54b86a79879ea66865385ec667dfeb16f7e02eea09",
+      "file": "rank-52_index-53_seed-5.txt",
+      "hnf_sha": "70dc3480de21c3f12755c2f2f974be20b0a1bb5c9515b13b2b3685f5158208af",
+      "id": "06fdad5569146830e3af7f54b86a79879ea66865385ec667dfeb16f7e02eea09",
+      "ideal_use": "yes",
+      "index": 53,
+      "link": "https://github.com/sashakolpakov/hooiwagen",
+      "method": "Hooiwagen integral gram preparation, projected block reduction by integral row insertion, and coefficient-phase search",
+      "note": "Hooiwagen project. Integral Gram preparation, projected block reduction by integral row insertion, and coefficient-phase search from the original organizer HNF. Final search stage 0.073 CPU seconds. Squared norm 3847578. This vector meets the organizer cutoff.",
+      "q": "3847578",
+      "rank": 52,
+      "seed": 5,
+      "source_sha": "4f44b5e8b0e01654c171fd99fb217e128e614908eefb8822a0e7c0e7b0019aba",
+      "vector_sha256": "73c896a6ac237a3ff5b3183b56db51d04ed0eb3f3752bf783f9e21e9109cc338"
     }
   ],
   "files": {
-    "START-HERE.txt": "e56ced3a85cd44b35e7fd75385dc38f07507aeb0530851ed51264066350ca25a",
+    "START-HERE.txt": "c54adb8c87f6b2492a38d0128816f6278366799fe3c13ee87bb3e217ac1463ef",
     "rank-196_index-394_seed-0.txt": "1e6000d7361c95f148c629e7ee5881f107c933f3dc738f8e752fcd41044f4969",
     "rank-198_index-398_seed-0.txt": "9f71b344f3a0faaba92043d30d7990492438f5ecf94537e85758113fcd9132a3",
     "rank-220_index-363_seed-0.txt": "9d4da152961a8d28a5b91f76ce16808035ce44f15b0dda359cf6f03bff1c8f14",
@@ -497,6 +516,7 @@
     "rank-316_index-317_seed-0.txt": "cb9d95c853f320dcf51628ecc32dbc74ac8ee123cf8bf2c00a0914aba885d5b7",
     "rank-324_index-489_seed-0.txt": "3255fbdddb38704ae9efda970d04ac1dce1dd09e65fca34408611dd681fb3c2f",
     "rank-330_index-331_seed-0.txt": "05ff4a2e1f5d198e974f28b8e140547599e6d069a1dcaa108a0b829652983ffd",
+    "rank-52_index-53_seed-5.txt": "73c896a6ac237a3ff5b3183b56db51d04ed0eb3f3752bf783f9e21e9109cc338",
     "rank-54_index-81_seed-14.txt": "2c471c974744f3ca529e6c31a5ddcdf92b2d77be83ab6f6724f7d733b16f761e",
     "rank-56_index-87_seed-12.txt": "f1de3567a6aa542c676c43b83648365de1b7ac852cfddd3c9fa1fcc1827bb750",
     "rank-58_index-118_seed-1.txt": "54132268dcb13cf56b0bd696af74176de369a5f5c3f6534710ed7aa1bc6d024f",

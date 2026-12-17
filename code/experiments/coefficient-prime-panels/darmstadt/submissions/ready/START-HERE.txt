@@ -294,3 +294,14 @@ Method: Hooiwagen exact integral Gram preparation and pruned integer triangular 
 Attribution: Hooiwagen project
 Organizer note: Hooiwagen produced a vector of squared length 4,785,856 within the Approx-SVP cutoff. Preparation and initial readout took 3.373 CPU seconds (8.984 elapsed). After input and basis checks, the search run took 0.380 CPU seconds (1.916 elapsed).
 Reference: https://github.com/sashakolpakov/hooiwagen
+
+Rank 52 — rank-52_index-53_seed-5.txt
+Organizer status: No matched posting recorded
+Action: Check the live table before using this file.
+Index: 53    Random Seed: 5
+Squared norm: 3847578    Squared Approx cutoff: 2791392897    Length: 1961.524
+Uses the structure of ideal lattices: yes
+Method: Hooiwagen integral gram preparation, projected block reduction by integral row insertion, and coefficient-phase search
+Attribution: Hooiwagen project
+Organizer note: Hooiwagen project. Integral Gram preparation, projected block reduction by integral row insertion, and coefficient-phase search from the original organizer HNF. Final search stage 0.073 CPU seconds. Squared norm 3847578. This vector meets the organizer cutoff.
+Reference: https://github.com/sashakolpakov/hooiwagen
