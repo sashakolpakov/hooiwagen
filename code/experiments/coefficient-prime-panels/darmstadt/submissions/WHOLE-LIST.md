@@ -1,17 +1,17 @@
 # Whole-list assessment
 
-The database covers **375 public postings** in 97 dimensions. The [Hooiwagen entry list](HOOIWAGEN-ENTRIES.csv) covers **50 distinct slots**. A strict win requires a lower squared length and a lower displayed score.
+The database covers **375 public postings** in 97 dimensions. The [Hooiwagen entry list](HOOIWAGEN-ENTRIES.csv) covers **56 distinct slots**. A strict win requires a lower squared length and a lower displayed score.
 
 [Local standings, highest rank first](LOCAL-STANDINGS.csv) · [Every public posting](ALL-POSTINGS.csv) · [Every dimension and hall](HALL-DIMENSIONS.csv) · [SQLite database](entries.sqlite3) · [All-run project archive](Darmstadt-Review.zip)
 
 | Hall | Postings | Occupied dimensions | Leaders beaten using project inputs | Leaders beaten using credited public inputs | Vacancies | Vacancies filled by Hooiwagen |
 |---|---:|---:|---:|---:|---:|---:|
-| Approx-SVP | 275 | 95 | 4 | 33 | 182 | 4 |
+| Approx-SVP | 275 | 95 | 4 | 33 | 182 | 10 |
 | SVP | 100 | 40 | 5 | 2 | 237 | 2 |
 
-The local standings improve **44** published leaders and fill **6** vacancies. Each row identifies the official entrant and the credit for the local result. [Public-vector source credits and review files](Darmstadt-Credited-Review.zip) · [Alternate inputs for existing slots](ALTERNATE-INPUTS.csv)
+The local standings improve **44** published leaders and fill **12** vacancies. Each row identifies the official entrant and the credit for the local result. [Public-vector source credits and review files](Darmstadt-Credited-Review.zip) · [Alternate inputs for existing slots](ALTERNATE-INPUTS.csv)
 
-Project entrants already lead **3** slots on the official halls. The pending list improves **1** of those existing leads. Together, posted leads and pending results cover **52 of 554 slots**. The dimension sheet identifies each published project lead.
+Project entrants already lead **3** slots on the official halls. The pending list improves **1** of those existing leads. Together, posted leads and pending results cover **58 of 554 slots**. The dimension sheet identifies each published project lead.
 
 The database contains 4 distinct signed vectors with shorter exact length and the same displayed score as the published leader at Approx-SVP rank 178, Approx-SVP rank 250, SVP rank 102. The organizer describes the comparison in terms of vector length. Acceptance with an unchanged display is unconfirmed. [Organizer rules](https://www.latticechallenge.org/ideallattice-challenge/index.php) · [One verified vector per tied-score slot](EXACT-LENGTH-TIES.csv)
 
@@ -49,6 +49,12 @@ The organizer tests the SVP length cutoff first and the Approx cutoff second. A 
 | Approx-SVP | 128 | 256 / 1 | 3652 | 3,646 | [13,293,838](vectors/256-1/13293838-c5d190043d36e896.txt) | improve leader |
 | Approx-SVP | 196 | 197 / 0 | Vacant | 30,396 | [923,913,871](vectors/197-0/923913871-794119b09041c612.txt) | fill vacancy |
 | Approx-SVP | 198 | 199 / 0 | Vacant | 31,409 | [986,526,596](vectors/199-0/986526596-1ad8649a170aa032.txt) | fill vacancy |
+| Approx-SVP | 220 | 253 / 0 | Vacant | 89,758 | [8,056,569,317](vectors/253-0/8056569317-391f187b04d0e21b.txt) | fill vacancy |
+| Approx-SVP | 222 | 223 / 0 | Vacant | 84,578 | [7,153,409,349](vectors/223-0/7153409349-1127689c0d31a500.txt) | fill vacancy |
+| Approx-SVP | 224 | 339 / 0 | Vacant | 86,508 | [7,483,642,691](vectors/339-0/7483642691-d31c14498f56393b.txt) | fill vacancy |
+| Approx-SVP | 226 | 227 / 0 | Vacant | 89,020 | [7,924,599,136](vectors/227-0/7924599136-165781148802455e.txt) | fill vacancy |
+| Approx-SVP | 228 | 229 / 0 | Vacant | 87,792 | [7,707,466,106](vectors/229-0/7707466106-57e26cb3685f4024.txt) | fill vacancy |
+| Approx-SVP | 238 | 239 / 0 | Vacant | 94,234 | [8,880,062,508](vectors/239-0/8880062508-818306adcaae8d26.txt) | fill vacancy |
 | SVP | 52 | 53 / 5 | Vacant | 1,776 | [3,154,590](vectors/53-5/3154590-176be15be7bf74da.txt) | fill vacancy |
 | SVP | 54 | 81 / 8 | 1937 | 1,901 | [3,612,681](vectors/81-8/3612681-9785510ce449ca04.txt) | improve leader |
 | SVP | 56 | 87 / 1 | 1941 | 1,881 | [3,539,441](vectors/87-1/3539441-a833a3f4025f5faf.txt) | improve leader |

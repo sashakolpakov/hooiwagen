@@ -1,0 +1,10 @@
+{
+  "complete": false,
+  "returncode": 1,
+  "stderr": "node budget exhausted\n",
+  "published_final_words": false,
+  "worker_cpu": 497.03209599999997,
+  "worker_wall": 909.7076659998856,
+  "total_cpu": 498.08097,
+  "total_wall": 911.2125385417603
+}

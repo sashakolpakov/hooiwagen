@@ -22,6 +22,10 @@ PRIORITY = (NATIVE, STOCK, PROOF, UNKNOWN, 'public_derived', 'public_reference')
 ORBIT_FORMAT = 'hooiwagen.coefficient-orbit.result.v1'
 RANK16_FORMAT = 'hooiwagen.archived-rank16-replay.v1'
 RANK16_EVIDENCE = 'e78b7caa169a723e1489b21b4d0fc1655c91f1830aa5cd3955041413e467a5e2'
+RANK220_RECEIPT = '0343c263e386e245ef7f81d9e15e43a836d88d1ead972ff3d4a4a10ccb710cb4'
+RANK220_BASIS = 'caed27b9de2eec14752f99222c4acf8168288545dbfc9de0afe35077157bf0b0'
+RANK220_HNF = 'ff9013348b0fc9d97f8d60a686d15fe77f3a3ef60795ed8f072de3398952f072'
+RANK220_READER = '498d9d2b385da84f6cfca4564f63e00e452cc8d8de7e5a7aee7727807e2c8d26'
 REVIEWED_GUARDED_RETURNS = {
     '51a12d0fdcc1dfe461f469405cface6725bfc5b75590cbc13e87390614e2f3c1',
 }
@@ -117,6 +121,17 @@ def check_orbit_receipt(home, row, receipt, word, records):
     return UNKNOWN, 'Identity or non-improving replay supplies no method credit.'
 
 
+def rank220_basis(home, raw):
+    original = Basis.read(wire_bytes(home/fixture(RANK220_HNF)))
+    if original.sha != RANK220_HNF or (original.rank, original.index, original.seed) != (220,253,0) or digest(raw)!=RANK220_BASIS:
+        raise ValueError('Changed rank-220 input or prepared basis')
+    rows = [parse_vector(line) for line in raw.decode('ascii').strip()[1:-1].strip().splitlines()]
+    if len(rows)!=original.rank:
+        raise ValueError('Incomplete rank-220 prepared basis')
+    grades = [original.verify(w)[0] for w in rows]
+    return original, rows, grades, {tuple(w) for w in rows}
+
+
 def acquisition(home, row, obs, evidence, word, records):
     group = provenance(obs)
     if group == 'public_derived':
@@ -130,6 +145,27 @@ def acquisition(home, row, obs, evidence, word, records):
     def matches(item):
         return isinstance(item, dict) and item.get('word') == word
 
+    if obs['source_sha']==RANK220_RECEIPT or source.endswith('/hooiwagen-returned-220/returned.json'):
+        if (obs['source_sha'] != RANK220_RECEIPT or receipt['basis_sha256'] != RANK220_BASIS
+                or receipt['fixture'] != [220,253,0] or receipt['hnf_sha256'] != RANK220_HNF
+                or receipt['routine_sha256'] != RANK220_READER or row['hnf_sha'] != RANK220_HNF
+                or (row['rank'],row['index'],row['seed']) != (220,253,0)):
+            raise ValueError('Changed rank-220 return receipt or fixture')
+        original, donors, grades, stock = evidence(RANK220_BASIS)
+        item = next((r for r in receipt['strict_eligible_returns'] if matches(r)),None)
+        if item is None or type(item['row']) is not int or not 0<=item['row']<len(donors):
+            raise ValueError('Missing signed rank-220 return or invalid source row')
+        i = item['row']
+        if (item['q'] != q or original.verify(word) != (q,item['t0']) or grades[i] != item['donor_q']
+                or not q < grades[i] or item['recipe'][0]!='rotate' or len(item['recipe'])!=2):
+            raise ValueError('Rank-220 donor, grade or recorded operation disagrees')
+        exponent = item['recipe'][1]
+        check_signed_shift(253,exponent,donors[i],word)
+        stock_match = tuple(word) in stock or tuple(-v for v in word) in stock
+        if item['incoming_up_to_sign'] != stock_match:
+            raise ValueError('Rank-220 stock attribution disagrees with the actual prepared rows')
+        credit = METHOD_AND_STOCK if stock_match else NATIVE
+        return credit, f'Prepared flatter row {i}, signed rotation {exponent}, q {grades[i]} to {q}; best literal q {min(grades)}.'
     if isinstance(receipt, dict) and receipt.get('format') == 'hooiwagen.archived-guarded-leaves.v1':
         if obs['source_sha'] not in REVIEWED_GUARDED_RETURNS:
             return UNKNOWN, 'The signed return awaits review of its recorded output.'
@@ -339,6 +375,8 @@ def classify_entries(home, db=None, rows=None, only_ids=None):
         raw = wire_bytes(home/'evidence'/(sha+'.gz'))
         if digest(raw) != sha:
             raise ValueError(f'Changed evidence {sha}')
+        if sha == RANK220_BASIS:
+            return rank220_basis(home,raw)
         if raw.startswith(b'\x1f\x8b'):
             raw = gzip.decompress(raw)
         if not raw.lstrip().startswith((b'{',b'[')):

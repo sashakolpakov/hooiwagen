@@ -12,7 +12,7 @@ Each public comparison uses the lowest exact squared length (q) and lowest displ
 | Hall | Improves both dimension scores | No listing in dimension | Already listed | Other or no capture |
 |---|---:|---:|---:|---:|
 | SVP | 5 | 3 | 0 | 0 |
-| Approx-SVP | 7 | 4 | 2 | 0 |
+| Approx-SVP | 7 | 10 | 2 | 0 |
 
 ## Selected project entries
 
@@ -29,6 +29,12 @@ Each public comparison uses the lowest exact squared length (q) and lowest displ
 | Approx-SVP | 128 | 256 / 1 | [13,293,838](vectors/256-1/13293838-c5d190043d36e896.txt) / 3,646 | [13,336,302](https://www.latticechallenge.org/ideallattice-challenge/solution.php?id=183&filename=alphasvphalloffame.txt) / [3,652](https://www.latticechallenge.org/ideallattice-challenge/solution.php?id=183&filename=alphasvphalloffame.txt) (lower q, lower score) | [13,336,302](https://www.latticechallenge.org/ideallattice-challenge/solution.php?id=183&filename=alphasvphalloffame.txt) / [3,652](https://www.latticechallenge.org/ideallattice-challenge/solution.php?id=183&filename=alphasvphalloffame.txt) (lower q, lower score) | No signed match |
 | Approx-SVP | 196 | 197 / 0 | [923,913,871](vectors/197-0/923913871-794119b09041c612.txt) / 30,396 | Vacant | Vacant | No signed match |
 | Approx-SVP | 198 | 199 / 0 | [986,526,596](vectors/199-0/986526596-1ad8649a170aa032.txt) / 31,409 | Vacant | Vacant | No signed match |
+| Approx-SVP | 220 | 253 / 0 | [8,056,569,317](vectors/253-0/8056569317-391f187b04d0e21b.txt) / 89,758 | Vacant | Vacant | No signed match |
+| Approx-SVP | 222 | 223 / 0 | [7,153,409,349](vectors/223-0/7153409349-1127689c0d31a500.txt) / 84,578 | Vacant | Vacant | No signed match |
+| Approx-SVP | 224 | 339 / 0 | [7,483,642,691](vectors/339-0/7483642691-d31c14498f56393b.txt) / 86,508 | Vacant | Vacant | No signed match |
+| Approx-SVP | 226 | 227 / 0 | [7,924,599,136](vectors/227-0/7924599136-165781148802455e.txt) / 89,020 | Vacant | Vacant | No signed match |
+| Approx-SVP | 228 | 229 / 0 | [7,707,466,106](vectors/229-0/7707466106-57e26cb3685f4024.txt) / 87,792 | Vacant | Vacant | No signed match |
+| Approx-SVP | 238 | 239 / 0 | [8,880,062,508](vectors/239-0/8880062508-818306adcaae8d26.txt) / 94,234 | Vacant | Vacant | No signed match |
 | Approx-SVP | 256 | 512 / 1 | [284,528,569](vectors/512-1/284528569-ab157b5d3267ab5a.txt) / 16,868 | [284,528,569](https://www.latticechallenge.org/ideallattice-challenge/solution.php?id=87&filename=alphasvphalloffame.txt) / [16,868](https://www.latticechallenge.org/ideallattice-challenge/solution.php?id=87&filename=alphasvphalloffame.txt) (equal q, equal score) | [284,528,569](https://www.latticechallenge.org/ideallattice-challenge/solution.php?id=87&filename=alphasvphalloffame.txt) / [16,868](https://www.latticechallenge.org/ideallattice-challenge/solution.php?id=87&filename=alphasvphalloffame.txt) (equal q, equal score) | [Listed #87](https://www.latticechallenge.org/ideallattice-challenge/solution.php?id=87&filename=alphasvphalloffame.txt) |
 | Approx-SVP | 512 | 1024 / 1 | [227,078,884,453](vectors/1024-1/227078884453-59c182821294393c.txt) / 476,528 | [227,078,884,453](https://www.latticechallenge.org/ideallattice-challenge/solution.php?id=25&filename=alphasvphalloffame.txt) / [476,528](https://www.latticechallenge.org/ideallattice-challenge/solution.php?id=25&filename=alphasvphalloffame.txt) (equal q, equal score) | [227,078,884,453](https://www.latticechallenge.org/ideallattice-challenge/solution.php?id=25&filename=alphasvphalloffame.txt) / [476,528](https://www.latticechallenge.org/ideallattice-challenge/solution.php?id=25&filename=alphasvphalloffame.txt) (equal q, equal score) | [Listed #25](https://www.latticechallenge.org/ideallattice-challenge/solution.php?id=25&filename=alphasvphalloffame.txt) |
 | SVP | 52 | 53 / 5 | [3,154,590](vectors/53-5/3154590-176be15be7bf74da.txt) / 1,776 | Vacant | Vacant | No signed match |

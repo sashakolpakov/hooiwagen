@@ -2,11 +2,37 @@ import json
 import unittest
 
 from method_credit import METHOD_AND_STOCK, NATIVE, STOCK, RANK16_EVIDENCE, acquisition, classify_entries
+from method_credit import RANK220_BASIS, RANK220_HNF, RANK220_RECEIPT, rank220_basis
 from registry import HOME, entry_id, load_rows, vecfile
 from verification import digest, parse_vector, vector_text, wire_bytes
 
 
 class MethodCreditTest(unittest.TestCase):
+    def test_rank220_returns_bind_donor_rotation_and_stock_comparison(self):
+        receipt = json.loads(wire_bytes(HOME/'evidence'/(RANK220_RECEIPT+'.gz')))
+        matrix = rank220_basis(HOME,wire_bytes(HOME/'evidence'/(RANK220_BASIS+'.gz')))
+        raw = {RANK220_RECEIPT: receipt, RANK220_BASIS: matrix}
+        obs = dict(source='archived',source_group='project',disposition='research',source_sha=RANK220_RECEIPT)
+        input_row = dict(rank=220,index=253,seed=0,hnf_sha=RANK220_HNF)
+        entries = receipt['strict_eligible_returns']
+        self.assertEqual(len(entries),68)
+        for item in entries:
+            r = dict(input_row,q=item['q'])
+            credit,_ = acquisition(HOME,r,obs,raw.__getitem__,item['word'],{})
+            self.assertEqual(credit,NATIVE)
+        self.assertEqual((min(matrix[2]),min(i['q'] for i in entries)),(7394869175,8056569317))
+
+        item = entries[0]
+        r = dict(input_row,q=item['q'])
+        for changed in (dict(item,row=-1),dict(item,recipe=['rotate',0]),
+                        dict(item,incoming_up_to_sign=True),dict(item,donor_q=item['donor_q']+1)):
+            raw[RANK220_RECEIPT] = dict(receipt,strict_eligible_returns=[changed])
+            with self.subTest(field=next(k for k in item if item[k]!=changed[k])), self.assertRaises(ValueError):
+                acquisition(HOME,r,obs,raw.__getitem__,item['word'],{})
+        raw[RANK220_RECEIPT] = dict(receipt,routine_sha256='0'*64)
+        with self.assertRaisesRegex(ValueError,'fixture'):
+            acquisition(HOME,r,obs,raw.__getitem__,item['word'],{})
+
     def test_incomplete_run_credits_only_the_emitted_sign(self):
         sha = '51a12d0fdcc1dfe461f469405cface6725bfc5b75590cbc13e87390614e2f3c1'
         raw = wire_bytes(HOME/'evidence'/(sha+'.gz'))

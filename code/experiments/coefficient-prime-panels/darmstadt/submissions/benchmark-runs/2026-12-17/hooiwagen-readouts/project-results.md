@@ -1,6 +1,6 @@
 # Results produced by Hooiwagen on original project inputs
 
-**Across all public postings**, results obtained by Hooiwagen on project inputs beat **19 of 275 Approx-SVP rows** and **6 of 100 SVP rows**. On the identical organizer index and seed, they beat 9 Approx rows and 0 SVP rows. Multiple entrants can post in the same dimension. The comparison requires both a shorter exact squared length and a lower displayed score. [All 375 comparisons, including the signed result behind each](hooiwagen-postings.csv) · [Current dimension leaders and vacancies](../../../WHOLE-LIST.md)
+**Across all public postings**, results obtained by Hooiwagen on project inputs beat **22 of 275 Approx-SVP rows** and **6 of 100 SVP rows**. On the identical organizer index and seed, they beat 9 Approx rows and 0 SVP rows. Multiple entrants can post in the same dimension. The comparison requires both a shorter exact squared length and a lower displayed score. [All 375 comparisons, including the signed result behind each](hooiwagen-postings.csv) · [Current dimension leaders and vacancies](../../../WHOLE-LIST.md)
 
 The CSV also records the credited public-vector comparisons. A blank comparison means the archive has no eligible method result for that source and scope. Run `python3 compare_postings.py` in this directory for fresh totals from the local SQLite registry, or add `--rows` to regenerate the CSV. [Read-only comparison script](compare_postings.py)
 
@@ -18,6 +18,21 @@ The eight results in this table improved the specified incoming score. Each beat
 | Approx | 198 | 199 / 0 | 988,581,080 | [986,526,596](../../../vectors/199-0/986526596-1ad8649a170aa032.txt) | 31,409 | Vacant |
 
 At rank 128, signed-pair correction crossed the public score on the same bank. At the other ranks the project selected a shorter coefficient representative under a cyclotomic rotation. The incoming grades at ranks 56 and 58 compare like scoring bands. For 196 and 198, the incoming bases already met the Approx cutoff. [Signed rows and measured timings](README.md) · [Rank 52 source](../../../evidence/3ccea09f09589e49a4a4f01eaae1e888d52f2c693aebb257fdfd7fb904879aed.gz) · [Vector provenance by input and squared length](../../../method-credit.csv)
+
+## Six vacant Approx-SVP dimensions filled
+
+The project read each prepared organizer basis and retained the best qualifying vector that shortened its own source row. All six bases already contained an Approx-SVP vector. Hooiwagen beat the shortest row in four of them. The other two entries shortened their own source rows. All 978 eligible changes have exact original-basis membership checks. [Timing receipts](../hooiwagen-phase.csv) · [Slot-by-slot status](../../../HOOIWAGEN-ENTRIES.csv)
+
+| Rank | Index / seed | Shortest prepared row, squared | Source row, squared | Hooiwagen vector, squared | Eligible changes |
+|---:|---|---:|---:|---:|---:|
+| 220 | 253 / 0 | 7,394,869,175 | 8,059,415,901 | [8,056,569,317](../../../vectors/253-0/8056569317-391f187b04d0e21b.txt) | 68 |
+| 222 | 223 / 0 | 7,153,470,445 | 7,153,470,445 | [7,153,409,349](../../../vectors/223-0/7153409349-1127689c0d31a500.txt) | 202 |
+| 224 | 339 / 0 | 7,121,159,314 | 7,540,391,159 | [7,483,642,691](../../../vectors/339-0/7483642691-d31c14498f56393b.txt) | 59 |
+| 226 | 227 / 0 | 8,210,522,811 | 8,210,522,811 | [7,924,599,136](../../../vectors/227-0/7924599136-165781148802455e.txt) | 209 |
+| 228 | 229 / 0 | 7,716,843,962 | 7,716,843,962 | [7,707,466,106](../../../vectors/229-0/7707466106-57e26cb3685f4024.txt) | 216 |
+| 238 | 239 / 0 | 8,924,671,260 | 8,924,671,260 | [8,880,062,508](../../../vectors/239-0/8880062508-818306adcaae8d26.txt) | 224 |
+
+At the 15:22 UTC evidence cutoff, the inventory documented Hooiwagen activity on **191 distinct organizer inputs across 28 of 277 dimensions**. For **249 dimensions**, the available receipts leave coverage unverified. An earlier stock-only survey allowed two CPU seconds per published input and returned a full basis on 25 of 164 inputs. Those 139 incomplete preparations do not measure Hooiwagen’s performance. The catalog lists 1,396 index samples. The two halls award places by dimension, so multiple indices and seeds can compete for the same place. [All 277 dimensions](dimension-coverage.csv) · [Inventory source hashes](dimension-coverage-sources.json) · [Organizer rules](https://www.latticechallenge.org/ideallattice-challenge/index.php)
 
 ## What Hooiwagen contributed to the posted rank-256 and rank-512 entries
 
