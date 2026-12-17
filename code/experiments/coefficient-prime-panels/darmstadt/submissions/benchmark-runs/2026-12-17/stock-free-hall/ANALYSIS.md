@@ -470,7 +470,8 @@ even (k), Blichfeldt's Hermite bound gives a nonzero vector below
 The checker uses a rational lower bound on (pi) and exact Gram
 determinants. If a short vector has squared norm (q) at most the
 SVP cutoff (S), multiplication by
-(lfloorsqrt{S/q}floor+1) puts its squared norm in
+(lfloorsqrt{S/q}
+floor+1) puts its squared norm in
 ((S,4S]). This proves existence in the Approx band when (4S)
 also fits the target, without changing the integer span.
 [Blichfeldt bound in Silverman's lattice notes](https://www.ias.edu/sites/default/files/Silverman_PCMI_Note_DistributionVersion_220705.pdf#page=8)
@@ -528,7 +529,7 @@ word and the eventual squared norm separately.
 
 The conductor-425 phase reader uses
 (Phi_{425}(X)=Phi_{85}(X^5)). A shift (5j+s) routes
-output residue class (u) from input class ((u-s)mod5),
+output residue class (u) from input class $((u-s)\bmod 5)$,
 and applies the child shift (j+mathbf{1}_{u<s}). This
 reconstructs the exact phase Gram matrix from fifteen child
 products. On eight measured width-30 donors the implementation
@@ -551,6 +552,13 @@ were quicker with the existing recurrence. The runner uses circular
 updates when at most half the recurrence coefficients are nonzero.
 [Matched phase timings](phase-update-88-96.json)
 
+The rank-990, index-991 carry exposed a genuine storage limit. A recorded
+size-reduction product fit in signed 128 bits, and its exact subtraction
+required 129. The GMP row variant reached the next checked modulus bit,
+9,140, with a peak intermediate magnitude of 171 bits. This isolates a
+preparation cost and roundoff-sensitive row order on a 604-site section.
+[Exact guard, checked frames and replay](rank990-991-0-precision.md)
+
 ## Follow-up tests
 
 The matched width-92 trials on rank 166, index 167, seed zero used the same
@@ -562,6 +570,26 @@ first word as its best. Both finished four tours above the SVP cutoff
 1,487,514,308. The native clocks came from different hosts and builds.
 This comparison measures signed output quality and visit counts.
 
+At rank 100, index 125, seed zero, the physical and block-centered
+arms shared the original preparation and the width-64 and width-72
+schedules. Block centering reduced the final donor's centered grade.
+Exact scoring over all 125 phases gave 11,394,868 for the physical arm
+and 13,423,894 for the centered arm. Both exceed the strict SVP target
+6,550,095. Native CPU was 151.41 and 149.72 seconds, respectively.
+[Physical arm](../../../evidence/9250232674a217d453ff4e4c452329fdf677cf3feb8dc5a507ba64b9ec93f19b.gz) ·
+[Centered arm](../../../evidence/c1e11455564eebcda7487bf8c7a3004cdc51a7107f2311a4c00913830f6dad7e.gz)
+
+At rank 456, index 457, seed zero, the full-frame width-54 control returned
+919,274,528,597,621 in 594.32 native CPU seconds. Interleaving its three
+contiguous row groups at the same settings gave 2,086,168,529,000,959 in
+717.84 seconds. Continuing the original order through completed width 66
+and a bounded width-78 stage reduced the best signed grade to
+26,741,849,275,647. The full continuation used 2,248.63 process CPU
+seconds including its initial-frame readback. The organizer Approx-SVP
+cutoff is 218,031,828,501.
+[Original order and continuation](../../../evidence/dd7fcc6acd943d2c0c3e3bac63798e7ff237ddd7afea79ad027efa1dcf4f46d1.gz) ·
+[Interleaved order](../../../evidence/6d2c8cd6eba55b3e5e224a3f37550e824fa464b656e336ff1c9e8fc260767db3.gz)
+
 On rank 418, index 419, seed zero, the checked extension from 192 to 224
 rows gave a Blichfeldt squared bound of 18,854,199,314. The bounded
 width-96 Hooiwagen search improved the best verified phase from
@@ -571,6 +599,20 @@ closed tours. The Ubuntu arm used 897.57 process CPU seconds, with
 1,543.12 CPU seconds of prior conditioning reported separately.
 [Timing and scope](../../../evidence/9b16f57494995d5644c7f50492b5648bc84715564e44da24a7cca3838a443f5d.gz) ·
 [Independent signed and frame checks](../../../evidence/0a13499211e0b24302cd96d7347006d9d6db8b1e137ee2de87a6638d5eecb5c9.gz)
+
+The same rank-418 frame also permits a complete two-row phase test.
+For the prime conductor $p=419$, pad a combined row to length $p$.
+If its raw squared norm and coefficient sum are $A$ and $S$, omitting
+coordinate $x$ at an arbitrary common phase produces the exact physical
+grade $A-2Sx+px^2$. Completing the square bounds every such grade
+below by $A-S^2/p$. Exact cyclic convolution prices $A$ for each signed
+relative rotation of two distinct rows. On the retained 224-row frame,
+all 20,929,888 signed offsets exceeded 259,124,591,150 under this lower
+bound. The test cost 8.80 CPU seconds including original-HNF checks.
+The single-row phase still attains 259,124,591,151. New basis directions
+or combinations of more than two of these rows remain available for search.
+[Exact phase-pair receipt](../../../evidence/afb932ab21a023c23ec02ae664b28ce9d0b4fd928e42a34a6145e5ebbf52b35e.gz) ·
+[Replay source](../../../evidence/75fce5d860ebf7b3e18486418b0bbfcb19d4e4177884bf8b0054b417f3187a92.gz)
 
 1. **Choose the support against the target.** Compare smaller and
    larger supports at a fixed budget on the same HNF. Use a full frame

@@ -438,23 +438,23 @@
       "vector_sha256": "4745402a0b81c0c4e04c4b45651db5d13a7669351602a5bbd50ce86e86e2dd08"
     },
     {
-      "attribution": "Hooiwagen project",
+      "attribution": "Hooiwagen",
       "comparison": "vacant",
       "cutoff": "97847551284",
-      "entry_sha256": "a4a46a9c15e15919334cb8adad4e45739b5fedf787f4e60b42c9cbcfb778f9d1",
-      "file": "rank-306_index-307_seed-0.txt",
-      "hnf_sha": "daa9784954862c68929a75ddbd8b7900630d5239d24320eb826526dfa06a58c6",
-      "id": "a4a46a9c15e15919334cb8adad4e45739b5fedf787f4e60b42c9cbcfb778f9d1",
+      "entry_sha256": "39bbcdf77378956082d42722f380a62ef51975b3f3a61f79d2e17e223e52f4af",
+      "file": "rank-306_index-614_seed-0.txt",
+      "hnf_sha": "246702871af746c0de33278f087668e8ca752e01db1f8f720076a5e486250ed1",
+      "id": "39bbcdf77378956082d42722f380a62ef51975b3f3a61f79d2e17e223e52f4af",
       "ideal_use": "yes",
-      "index": 307,
-      "link": "https://github.com/sashakolpakov/hooiwagen",
-      "method": "Hooiwagen integral gram preparation, projected block reduction by integral row insertion, and coefficient-phase search",
-      "note": "Hooiwagen project. Integral Gram preparation, projected block reduction by integral row insertion, and coefficient-phase search from the original organizer HNF. Final search stage 20.276 CPU seconds. Squared norm 62914520276. This vector meets the organizer cutoff.",
-      "q": "62914520276",
+      "index": 614,
+      "link": "https://www.latticechallenge.org/ideallattice-challenge/download/ideallatticedim306.zip",
+      "method": "Hooiwagen exact HNF carry, projected tours and signed physical readout",
+      "note": "Hooiwagen original-HNF preparation and projected search. 544.47 CPU s and 546.83 wall s. Squared norm 47964660814.",
+      "q": "47964660814",
       "rank": 306,
       "seed": 0,
-      "source_sha": "72cdad1b685c14e394e3b1919c03900aa567a823530ba1abaafad86a0ed9432b",
-      "vector_sha256": "3033469fbefe29204243a0f2c04b2a61f5995589dc50779dc82859de3ef3c994"
+      "source_sha": "fb42898e6764bdaaebc62eeb5ae2d75aa67c08464ecf910f5799ab2522630866",
+      "vector_sha256": "612ee8650bd424123ef97525042654efd52963ce5bd6f38fe2818b837ec628b4"
     },
     {
       "attribution": "Hooiwagen project",
@@ -1066,7 +1066,7 @@
     }
   ],
   "files": {
-    "START-HERE.txt": "d5b259b6971c055aa50f7f6421900533f8187038a7811a7420a1b468bb120ab7",
+    "START-HERE.txt": "3c1436d3264ac05a013c0139837f1aca4b78f24cc3f9add3d15039e4366c7ee9",
     "rank-190_index-191_seed-0.txt": "1b0ae42fef037089dfe9a7c7c1e4d0794207b5fddc756cc3b5b8c9f254161105",
     "rank-196_index-394_seed-0.txt": "1e6000d7361c95f148c629e7ee5881f107c933f3dc738f8e752fcd41044f4969",
     "rank-198_index-398_seed-0.txt": "9f71b344f3a0faaba92043d30d7990492438f5ecf94537e85758113fcd9132a3",
@@ -1089,7 +1089,7 @@
     "rank-292_index-586_seed-0.txt": "11f013d2b28fbd15fe497428efd32c47ec0ea311bab2028ee3fff139aac75834",
     "rank-294_index-343_seed-0.txt": "59ceda3607d0711d8c98fc5d72694075793bf0a343e52fa88f3b9f435d64980f",
     "rank-296_index-447_seed-0.txt": "3b1f694242c91a63bc15be9863001222bf627fc2fb0aaa88baf882786087a497",
-    "rank-306_index-307_seed-0.txt": "3033469fbefe29204243a0f2c04b2a61f5995589dc50779dc82859de3ef3c994",
+    "rank-306_index-614_seed-0.txt": "612ee8650bd424123ef97525042654efd52963ce5bd6f38fe2818b837ec628b4",
     "rank-310_index-311_seed-0.txt": "4745402a0b81c0c4e04c4b45651db5d13a7669351602a5bbd50ce86e86e2dd08",
     "rank-312_index-313_seed-0.txt": "3ba0a40fd38d7f355b2f15788ba95c61ee04f1e20c8de22b6ff106b9b5b2e3c6",
     "rank-316_index-317_seed-0.txt": "cb9d95c853f320dcf51628ecc32dbc74ac8ee123cf8bf2c00a0914aba885d5b7",
