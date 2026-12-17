@@ -12,6 +12,7 @@ The database covers **375 public postings** in 97 dimensions. The manual review 
 Credited public-vector results also have smaller exact norms with tied displayed scores at Approx-SVP rank 178, Approx-SVP rank 250, SVP rank 102. The strict-win columns exclude these cases.
 
 The [organizer catalog](organizer-catalog/dimensions.csv) advertises 243 dimensions. The union of its clickable downloads and the posted dimensions contains 277 ranks. 180 catalog ranks have no posting in either hall.
+The archived ZIP directories identify [1,396 sample inputs](organizer-catalog/indices.csv) by rank, index and seed.
 
 The archive also holds eligible-length local results at ranks 4, 16, 32, 40, 42. These dimensions have neither an advertised download nor a posting in the snapshot. Organizer acceptance is unconfirmed. They are recorded in the SQLite view `unlisted_local_results` and excluded from the vacancy count.
 

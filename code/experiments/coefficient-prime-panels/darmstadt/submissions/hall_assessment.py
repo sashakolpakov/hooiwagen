@@ -259,9 +259,12 @@ def summary_report(db, captures):
                       f'displayed scores at {labels}. The strict-win columns exclude these cases.'])
     offered = count('offered_dimensions')
     if offered:
+        sample_count = count('download_samples')
         lines.extend(['', f'The [organizer catalog](organizer-catalog/dimensions.csv) advertises {offered} dimensions. '
                       f'The union of its clickable downloads and the posted dimensions contains {dimensions} ranks. '
                       f'{dimensions-posted} catalog ranks have no posting in either hall.'])
+        if sample_count:
+            lines.append(f'The archived ZIP directories identify [{sample_count:,} sample inputs](organizer-catalog/indices.csv) by rank, index and seed.')
         outside = db.execute('SELECT DISTINCT rank FROM unlisted_local_results ORDER BY rank').fetchall()
         if outside:
             labels = ', '.join(str(n) for n, in outside)
