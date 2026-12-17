@@ -259,14 +259,23 @@ def phase_grades(word, coefficients, order):
         raise ValueError("Organizer cyclotomic phase did not close")
 
 
-def read_phases(donor, polynomial, basis, low, cap):
-    best = None
+def read_phases(donor, polynomial, basis, bands):
+    caps = {name: (low, cap) for name, (low, cap) in bands.items() if low < cap}
+    best = {}
+    if not caps:
+        return best
     for turn, (q, origin, physical) in enumerate(phase_grades(donor["word"], polynomial[:-1], basis.index)):
-        if low < q <= cap and (best is None or q < best["q"]):
-            current = physical[origin:]+physical[:origin]
-            _, t0 = basis.verify(current, q)
-            best = dict(q=q, t0=t0, word=current, rotation=turn, kind="exact phase",
-                        donor_q=donor["q"], donor_row=donor["row"])
+        improved = [name for name, (low, cap) in caps.items() if low < q <= cap]
+        if not improved:
+            continue
+        current = physical[origin:]+physical[:origin]
+        _, t0 = basis.verify(current, q)
+        word = dict(q=q, t0=t0, word=current, rotation=turn, kind="exact phase",
+                    donor_q=donor["q"], donor_row=donor["row"],
+                    tour=donor["tour"], window=donor["window"])
+        for name in improved:
+            best[name] = word
+            caps[name] = (caps[name][0], q-1)
     return best
 
 
@@ -306,18 +315,34 @@ def search(args, original, polynomial, frame, worker, deadline, report, other_ta
         chosen = min((event for event in events if low < event["q"] <= cap),
                      key=lambda event: event["q"], default=None)
         if events:
-            donor = min(events, key=lambda e: e["q"])
-            if best is None or donor["q"] < best["q"]:
-                best = donor
-            if chosen is None and cycle == 0:
-                chosen = read_phases(donor, polynomial, original, low, cap)
+            observed = min(events, key=lambda event: event["q"])
+            if best is None or observed["q"] < best["q"]:
+                best = observed
+            donor = min((event for event in events if event["kind"] == "physical"),
+                        key=lambda event: event["q"], default=observed)
+            bands = {"target": (low, chosen["q"]-1 if chosen else cap)}
+            previous_phase = report.get("best_phase", best)
+            bands["best"] = (0, min(best["q"], previous_phase["q"])-1)
+            cross = None
             if other_target is not None:
                 lower, upper = other_target
-                cross = min((event for event in events if lower < event["q"] <= upper),
-                            key=lambda event: event["q"], default=None)
-                previous = report.get("cross_qualifier")
-                if cross is not None and (previous is None or cross["q"] < previous["q"]):
-                    report["cross_qualifier"] = dict(cross, width=width)
+                cross = report.get("cross_qualifier")
+                if cross is not None:
+                    upper = min(upper, cross["q"]-1)
+                improved_cross = min((event for event in events if lower < event["q"] <= upper),
+                                     key=lambda event: event["q"], default=None)
+                if improved_cross is not None:
+                    cross = dict(improved_cross, width=width)
+                    upper = cross["q"]-1
+                bands["cross"] = (lower, upper)
+            priced = read_phases(donor, polynomial, original, bands)
+            chosen = priced.get("target", chosen)
+            if "best" in priced:
+                report["best_phase"] = dict(priced["best"], width=width)
+            if "cross" in priced:
+                cross = dict(priced["cross"], width=width)
+            if cross is not None:
+                report["cross_qualifier"] = cross
         item = dict(width=width, status=code, cpu=cpu, wall=wall, parameters=parameters,
                     input_sha256=digest(payload), trace_sha256=digest(trace), events=len(events))
         if chosen is None and code == 0:
@@ -423,6 +448,7 @@ def benchmark(args):
                   tours=args.tours, nodes_per_window=args.nodes, basis_source="provided" if args.basis else "cold HNF",
                   compiler=[], preparation=[], stages=[], qualifier=None)
     report["targets"] = {label: targets[label] for label in labels}
+    report["runner_sha256"] = digest(Path(__file__).read_bytes())
     if args.centered_cycle is not None:
         report["ambient_centered_cycle"] = args.centered_cycle
     report["preparation_row_bits"] = 128 if args.wide_rows else 64

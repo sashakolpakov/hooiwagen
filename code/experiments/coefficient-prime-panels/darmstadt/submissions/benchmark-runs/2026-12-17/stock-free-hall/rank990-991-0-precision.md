@@ -33,6 +33,11 @@ remains available for a continuation with higher projection precision.
 [Continuation and timings](../../../evidence/631a5b06316cecd57c5098d90fd0060ee3994a0576c9a15bf85ccee89d140568.gz) ·
 [Checked 9,143-bit frame](../../../evidence/69499c0316bd755d8e88cbca4001afcff6aa457f5da944ee29a6ae5555009d1a.gz)
 
+A second 9,144-bit attempt recomputed 511-bit projections every 512
+swaps. All 17 refreshes reported a maximum row magnitude of 383 bits.
+The 720-second wall guard stopped it before it returned a new checked
+frame. [Higher-precision timing](../../../evidence/86a94b3ec93f6428f0cf94397774b64fccefdd43062225ba50adbe776ab1d22a.gz)
+
 ## Replay
 
 Use the original index-991 seed-zero text from the [organizer's rank-990
@@ -62,3 +67,47 @@ The expected result is a checked 9,140-bit auxiliary checkpoint. Row order
 and elapsed time can vary with floating-point precision and processor.
 The [archived resulting frame](../../../evidence/972b091d523cadc0ea12f3562bf13ad7c0e6aa5f57a9fd1654eddd50eda91cdd.gz)
 has the exact hash recorded in the timing receipt.
+
+## Updating an exact Gram factorization
+
+An HNF carry replaces the first physical column $x$ by $x'$ with the
+row order and the other columns fixed. Its Gram matrix changes from
+$G$ to $G+x'x'^T-xx^T$. Adding the new column first gives a positive
+definite intermediate. The verified full row rank of the final frame
+ensures that the downdate is also positive definite.
+
+Let $\Delta_i$ be the old leading Gram determinants and let
+$B_{ji}=\Delta_i L_{ji}$ for the unit-lower factor $L$. For a signed
+rank-one update with sign $\alpha\in\{-1,1\}$, let $R_j$ denote the
+forward-substitution residual after eliminating the preceding columns,
+scaled by $\Delta_{i-1}$. In column $i$, with new leading determinants
+$E_i$ and $E_0=\Delta_0=1$, the recurrences are
+
+$$
+E_i=\frac{E_{i-1}\Delta_i+\alpha R_i^2}{\Delta_{i-1}},\qquad
+R'_j=\frac{\Delta_iR_j-B_{ji}R_i}{\Delta_{i-1}},\qquad
+B'_{ji}=\frac{E_iB_{ji}+\alpha R_iR'_j}{\Delta_i}.
+$$
+
+The Schur complement of each leading block gives the new pivot
+$E_i/E_{i-1}$. Its update coefficient is $\alpha R_i/E_i$. This gives
+the last recurrence after substituting $R'_j/\Delta_i$ for the remaining
+old residual. The residual numerators are bordered minors, and the new
+scaled entries and leading determinants are minors of the new integer
+Gram matrix, so the divisions are exact. Two sweeps use quadratic
+integer operation counts once the old factors have been retained.
+
+The rank-990 9,143-to-9,144 one-bit lift gave entry-for-entry agreement
+between a fresh fraction-free factorization and these two cached
+updates on three prefixes of the verified frame.
+
+| Rows | Recompute Gram and factors, CPU seconds | Update cached factors, CPU seconds |
+|---:|---:|---:|
+| 64 | 0.16134 | 0.04081 |
+| 128 | 3.40333 | 0.34476 |
+| 256 | 71.40335 | 3.25185 |
+
+The table measures fixed-row Gram work. The updates require the cached
+factorization in the same row order and do not include lattice reduction.
+[Exact comparisons](../../../evidence/e8df8a7daf28f08d083a8822549cba0c369276ce21cf8adfc9f365d7831804cb.gz) ·
+[Replay source](../../../evidence/85c9a9c3551614c189e4dea49ecf273aab4efb2fbaf9858b4c43eed9921cc78e.gz)

@@ -552,6 +552,19 @@ were quicker with the existing recurrence. The runner uses circular
 updates when at most half the recurrence coefficients are nonzero.
 [Matched phase timings](phase-update-88-96.json)
 
+A second audit priced both organizer bands on eight saved first-pass
+fixtures and the rank-456 full control. Four existing Approx-SVP scores
+improved by 0.027–1.042%. All four wins came from raw SVP-arm events
+previously copied without rotating into the Approx-SVP band. Checking
+one raw donor per stage reproduced all four gains in 0.223 CPU seconds
+of phase work. Checking every retained event took 3.233 seconds. The
+runner now prices both bands on that stage donor, even when it already
+holds a qualifying raw row. Replaying the recorded tapes reproduced all
+four signed words through each of the two band paths.
+[Saved-event audit](../../../evidence/39a2c92f8fd746a1f672f174719cd5225e43106a89cb52eedfb6d444a0cb5be4.gz) ·
+[Phase policy comparisons](../../../evidence/fd12aa59638e0a7e31455bd4f87ae7388ec312e7a7a02a2b8a6e9cb4f82d3331.gz) ·
+[Signed source tapes](../../../evidence/ca15a7a8550e32129fb66cef271c627e6b85558277924d68a65382bdca8f1e7e.gz)
+
 The rank-990, index-991 carry exposed a genuine storage limit. A recorded
 size-reduction product fit in signed 128 bits, and its exact subtraction
 required 129. The GMP row variant reached the next checked modulus bit,
@@ -613,6 +626,15 @@ The single-row phase still attains 259,124,591,151. New basis directions
 or combinations of more than two of these rows remain available for search.
 [Exact phase-pair receipt](../../../evidence/afb932ab21a023c23ec02ae664b28ce9d0b4fd928e42a34a6145e5ebbf52b35e.gz) ·
 [Replay source](../../../evidence/75fce5d860ebf7b3e18486418b0bbfcb19d4e4177884bf8b0054b417f3187a92.gz)
+
+The subsequent rank-418 width-104 run appended 16 original HNF rows.
+The exact determinant price of the 240-row head gives a squared bound
+of 11,695,673,749. All three scheduled tours completed and found a signed
+word of squared length 241,111,230,414. This is a 6.95% reduction from
+the earlier 224-row result. The run took 535.75 process CPU seconds,
+with 2,440.69 CPU seconds of prior project conditioning paid separately.
+The signed result remains above the Approx cutoff of 182,949,107,659.
+[Timing and verified source](../../../evidence/2086e1c3a254d201a818a95921602501551b6caeb8242c42a52fc3837aa59549.gz)
 
 1. **Choose the support against the target.** Compare smaller and
    larger supports at a fixed budget on the same HNF. Use a full frame
