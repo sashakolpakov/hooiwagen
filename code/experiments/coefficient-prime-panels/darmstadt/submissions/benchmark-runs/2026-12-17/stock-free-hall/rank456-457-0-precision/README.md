@@ -32,6 +32,10 @@ python3 benchmark.py /path/to/organizer-456-457-0.hnf.gz /tmp/hooiwagen-456-wide
 
 The two narrow search arms subsequently hit a coefficient overflow during
 width-42 tours. Each had verified a best squared norm of 1,187,082,605,122,093
-before the guard. The Approx-SVP cutoff is 218,031,828,501. A separate wider
-search is using the checked intermediate frame with the original organizer
-cutoff. [Full-precision preparation and search receipts](../../../../evidence/731c366a809c1162503a21672157ba7994f67ddbf89ea847ebd09897ee059519.gz)
+before the guard. [Full-precision preparation and search receipts](../../../../evidence/731c366a809c1162503a21672157ba7994f67ddbf89ea847ebd09897ee059519.gz)
+
+The wider search from that checked intermediate frame finished width 54 and
+then reached its wall limit during width 66. Its best verified squared norm
+was 78,650,697,625,491, above the Approx-SVP cutoff of 218,031,828,501.
+This continuation used 720.03 process CPU seconds, with all prerequisite
+preparation reported separately. [Wider search receipt](../../../../evidence/495fe242432df85a596ecbc49767a78d0d0ae185cf2470ef8625098022df6e56.gz)
