@@ -263,7 +263,10 @@ def search(args, original, polynomial, frame, worker, deadline, report, other_ta
             padded = [list(map(int, line.split())) + [0]*(n-support) for line in frame.splitlines()]
             physical = frame_text(padded)
         payload = (" ".join(map(str, parameters)) + "\n").encode() + physical
-        code, terminal, trace, cpu, wall = execute([str(worker), str(stage.resolve())], deadline,
+        command = [str(worker), str(stage.resolve())]
+        if args.centered_cycle is not None:
+            command.append(str(args.centered_cycle))
+        code, terminal, trace, cpu, wall = execute(command, deadline,
                                                   payload, stage/"trace.log")
 
         check_cpu, check_wall = cpu_time(), time.monotonic()
@@ -368,9 +371,12 @@ def benchmark(args):
         raise ValueError("The prefix support must be between two and the original rank")
     polynomial = parse_vector(wire.strip().splitlines()[-1].decode())
     args.native_metric = 0
+    args.centered_cycle = None
     if args.metric == "centered":
         if args.support != basis.rank:
-            raise ValueError("The centered metric requires the complete physical frame")
+            if not args.wide_search or args.basis is None:
+                raise ValueError("Centered prefix search requires a verified frame and the wide observer")
+            args.centered_cycle = basis.rank+1
         if all(c == 1 for c in polynomial):
             args.native_metric = 1
         elif all(c == (-1)**i for i, c in enumerate(polynomial)):
@@ -385,6 +391,8 @@ def benchmark(args):
                   tours=args.tours, nodes_per_window=args.nodes, basis_source="provided" if args.basis else "cold HNF",
                   compiler=[], preparation=[], stages=[], qualifier=None)
     report["targets"] = {label: targets[label] for label in labels}
+    if args.centered_cycle is not None:
+        report["ambient_centered_cycle"] = args.centered_cycle
     report["preparation_row_bits"] = 128 if args.wide_rows else 64
     if price is not None:
         report["prefix_price"] = price

@@ -104,6 +104,9 @@ at a wall limit.
 For a full frame at prime or twice-prime conductor, `--metric centered`
 conditions the search in the redundant cyclic representation. Every returned
 word still passes the original coefficient-norm and membership checks.
+For a verified coefficient prefix, combine `--metric centered` with
+`--wide-search` and `--basis`. The projection still uses the ambient cyclic
+form. [Matched rank-456 check](rank456-457-0-precision/README.md#matched-ambient-centering-check)
 
 `--prefix-margin 16` prices the literal even-coordinate prefixes with the
 exact Blichfeldt test and adds 16 coordinates to the first sufficient rank.
@@ -163,6 +166,18 @@ uses the centered metric. Each fixture has the same bounded search schedule.
 python3 sweep.py leader-targets-88-96.json /tmp/hooiwagen-88-96 \
   --jobs 1 --seconds 270 --widths 34 46 58 66 --tours 3 --nodes 1400000 --progress
 ```
+
+On the three rank-88 terminal frames, a Hooiwagen readout priced 19,872
+signed cross-row phase pairs per input. The 16- and 32-row head
+corrections returned the same respective minima. It improved the saved
+best squared norms from 8,378,165 to 8,375,260 at index 89, seed one,
+and from 8,767,719 to 8,212,384 at index 184, seed zero. The native
+7,474,554 return remained the shortest observed at index 115, seed zero.
+All three grades were above the 6,398,370 Approx leader target. Readout
+took 0.33–0.41 CPU seconds per paid frame.
+[Index 89](../../../evidence/e3f3d0f01b421f570b92db61c0cef83380bb5511fd793a9d2fc0b0d71f3abfa2.gz) ·
+[Index 115](../../../evidence/cd42d2f50841a25b8eb88875b94261e0cb5ef58e3408a78f89bc989f58b496af.gz) ·
+[Index 184](../../../evidence/fb3d986745e16475b89b270e43d66513395b85714a97c17e2db6f28908bc3d3c.gz)
 
 | Rank / index / seed | Hall | Squared length | Reference squared length | Result |
 |---|---|---:|---:|---|

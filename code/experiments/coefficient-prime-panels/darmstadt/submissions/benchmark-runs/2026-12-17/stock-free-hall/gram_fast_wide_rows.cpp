@@ -56,6 +56,7 @@ struct Reducer {
     F delta;
     std::vector<F> square;
     std::vector<std::vector<F>> mu;
+    int centered_cycle=0;
 
     void project() {
         const int d=n+(metric!=0);
@@ -68,7 +69,12 @@ struct Reducer {
                 if (metric==2 && j%2) v[j]=-v[j];
                 sum+=v[j];
             }
-            if (metric) for (F &x:v) x-=sum/d;
+            if (metric && centered_cycle) {
+                const F mean=sum/centered_cycle;
+                for (int j=0;j<n;++j) v[j]-=mean;
+                // The padded entries all equal -mean after centering.
+                v[n]=-mean*std::sqrt(F(centered_cycle-n));
+            } else if (metric) for (F &x:v) x-=sum/d;
             std::fill(mu[i].begin(),mu[i].end(),0);
             for (int pass=0;pass<2;++pass) for (int j=0;j<i;++j) {
                 const auto &w=ortho[j];

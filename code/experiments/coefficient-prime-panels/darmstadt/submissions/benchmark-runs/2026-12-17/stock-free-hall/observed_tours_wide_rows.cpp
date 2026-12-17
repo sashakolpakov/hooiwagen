@@ -153,15 +153,18 @@ int main(int argc,char **argv) {
         int n,a,b,metric,width,tours;
         long nodes;
         std::uint64_t small,large;
-        if (argc!=2 || !(std::cin>>n>>a>>b>>metric>>width>>tours>>nodes>>small>>large) || n<2 || b<=0 ||
+        const int centered_cycle=argc==3?std::stoi(argv[2]):0;
+        if ((argc!=2 && argc!=3) || !(std::cin>>n>>a>>b>>metric>>width>>tours>>nodes>>small>>large) || n<2 || b<=0 ||
             4LL*a<=b || a>=b || metric<0 || metric>2 || width<2 || tours<1 || nodes<1)
             return 2;
+        if (centered_cycle && (metric==0 || centered_cycle<=n || centered_cycle>4096)) return 2;
         Rows rows(n,std::vector<Z>(n));
         for (auto &row:rows) for (Z &x:row) if (!(std::cin>>x)) return 2;
         PhysicalObserver observer{small,large,argv[1]};
         for (int i=0;i<n;++i) observer.grade(rows,i,0,i,"input");
         Reducer r{std::move(rows),n,metric,false,500000,0,0,F(a)/b,
                   std::vector<F>(n),std::vector<std::vector<F>>(n,std::vector<F>(n))};
+        r.centered_cycle=centered_cycle;
         r.run();
         for (int i=0;i<n;++i) observer.grade(r.rows,i,0,i,"initial_relax");
         for (int tour=0;tour<tours;++tour) {

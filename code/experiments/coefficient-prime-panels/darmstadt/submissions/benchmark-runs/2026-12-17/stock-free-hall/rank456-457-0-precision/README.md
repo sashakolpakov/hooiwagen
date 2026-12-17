@@ -54,3 +54,32 @@ The exact squared upper bounds on existence in the literal
 frame's bound and the cutoff motivates a separate full-support
 control with the same native stage schedule. Each preparation
 and search has its own receipt.
+
+## Matched ambient-centering check
+
+On the already paid 336-coordinate frame, the physical and centered
+metrics used the same width 54, two tours and per-window budget.
+The conductor is 457. The centered projection uses 337 columns by
+combining the 121 equal centered padding entries into the coordinate
+`-11 sum(x)/457`. This gives the full cyclic centered Gram form while
+the final word is checked in the original physical norm.
+
+| Projection metric | Projected visits | Native CPU seconds | Best physical squared norm |
+|---|---:|---:|---:|
+| Physical | 452,925,426 | 533.98 | 919,274,528,597,621 |
+| Ambient centered | 462,196,088 | 632.70 | 925,421,875,895,067 |
+
+Both finite schedules finished on the same remote host. The physical
+arm had the shorter word, with both grades above the Approx cutoff.
+[Centered receipt](../../../../evidence/614959b586a2dd42310a97ccf540e83264b7b6102fc1cabdc690bfcdd3488abf.gz)
+
+From the parent directory, unpack the [paid basis](paid-336.basis.gz)
+and choose either metric for a separate output directory.
+
+```sh
+gzip -dc rank456-457-0-precision/paid-336.basis.gz > /tmp/hooiwagen-456-paid.basis
+python3 benchmark.py /path/to/organizer-456-457-0.hnf.gz /tmp/hooiwagen-456-centered \
+  --expect-sha256 26e83046764d9f283b49afa8214a6d560f56cd509819506284073069058772df \
+  --basis /tmp/hooiwagen-456-paid.basis --support 336 --wide-search --metric centered \
+  --hall approx --widths 54 --tours 2 --nodes 800000 --seconds 900
+```
