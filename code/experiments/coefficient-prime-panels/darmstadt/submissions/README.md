@@ -21,7 +21,7 @@ python3 registry.py harvest /path/to/plan-followthrough
 python3 registry.py sync-campaign /path/to/leaderboard-campaign
 ```
 
-For continuous intake, run `python3 registry.py watch` in this directory. It checks the inbox every ten seconds and refreshes the archive on changes. A producer can publish a finished manifest by renaming it from a temporary filename into the inbox. Stop the watcher with Ctrl-C.
+For continuous intake, run `python3 registry.py watch` in this directory. It checks the inbox every ten seconds. Each manifest is imported in full. A malformed manifest or a missing source file stays pending while other producers’ valid manifests enter the database and submission packages. The watcher retries pending files and rebuilds the packages from the ledger after an interrupted refresh. A producer can publish a finished manifest by renaming it from a temporary filename into the inbox. Stop the watcher with Ctrl-C.
 
 A producer can write a JSON object per line and invoke `sync` as its last step. `sync` with no arguments reads JSON and JSONL files in [inbox](inbox/). Relative file paths resolve against the incoming manifest. For a single file, the add command accepts bracketed form text or a JSON object with a word array. Supply either the integer array `word` or a `vector_file` containing one bracketed line. Supply `hnf` on first use of an index and seed. Later imports can give its `hnf_sha` or reuse the registered fixture. Use `source` to identify the local evidence file that produced the observation.
 

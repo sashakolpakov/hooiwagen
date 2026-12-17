@@ -5,6 +5,7 @@ import gzip
 import hashlib
 import re
 import sys
+import zlib
 
 if hasattr(sys, 'set_int_max_str_digits'):
     sys.set_int_max_str_digits(0)
@@ -16,7 +17,12 @@ def digest(data):
 
 def wire_bytes(path):
     data = path.read_bytes()
-    return gzip.decompress(data) if data.startswith(b'\x1f\x8b') else data
+    if not data.startswith(b'\x1f\x8b'):
+        return data
+    try:
+        return gzip.decompress(data)
+    except (EOFError, gzip.BadGzipFile, zlib.error) as exc:
+        raise ValueError(f'incomplete or invalid gzip file: {path}') from exc
 
 
 def integers(line):
@@ -78,6 +84,8 @@ class Basis:
     @classmethod
     def read(cls, raw):
         lines = raw.strip().splitlines()
+        if len(lines) < 4:
+            raise ValueError('incomplete organizer matrix or footer')
         n, index, seed = integers(lines[-2])
         if n < 1 or len(lines) != n+3 or lines[-3].strip() != b']':
             raise ValueError('incomplete organizer matrix or footer')

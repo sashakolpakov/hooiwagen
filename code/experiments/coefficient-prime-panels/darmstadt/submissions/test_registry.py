@@ -3,6 +3,7 @@ import json
 import sqlite3
 import tempfile
 import unittest
+from contextlib import closing
 from pathlib import Path
 from zipfile import ZipFile
 
@@ -56,7 +57,7 @@ class ArchiveTest(unittest.TestCase):
         registry.refresh(self.home)
         self.assertEqual((self.home/'Darmstadt-Approx-SVP.zip').read_bytes(),zip_before)
         self.assertEqual((self.home/registry.DATABASE).read_bytes(),db_before)
-        with sqlite3.connect(self.home/registry.DATABASE) as db:
+        with closing(sqlite3.connect(self.home/registry.DATABASE)) as db:
             self.assertEqual(db.execute('SELECT q FROM leaderboard').fetchall(),[('5',),('5',),(str(q),)])
         (self.home/registry.vecfile(before[0])).write_text('[0 0]\n')
         with self.assertRaises(ValueError):
@@ -75,7 +76,7 @@ class ArchiveTest(unittest.TestCase):
         path = self.home/'snapshots'/(digest(data)+'.json.gz')
         registry.atomic(path,gzip.compress(data,mtime=0))
         registry.refresh(self.home)
-        with sqlite3.connect(self.home/registry.DATABASE) as db:
+        with closing(sqlite3.connect(self.home/registry.DATABASE)) as db:
             listed = db.execute('SELECT e.vector_sha FROM organizer_postings p JOIN entries e ON e.id=p.matched_entry_id').fetchall()
         self.assertEqual(listed,[(digest(raw.encode()),)])
         self.assertEqual(len(registry.load_rows(self.home/registry.EVENTS)),1)
