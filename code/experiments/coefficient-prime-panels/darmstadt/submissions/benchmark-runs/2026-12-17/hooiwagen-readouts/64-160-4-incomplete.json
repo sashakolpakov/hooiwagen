@@ -1,0 +1,18 @@
+{
+  "key": [
+    64,
+    160,
+    4
+  ],
+  "hnf_sha": "a7646537a95636b1a7cae1007bb8658f280d897a1689390fc4241310402002d0",
+  "squared_cap": 4151406,
+  "outcome": {
+    "complete": false,
+    "error": "Command '['/Users/sasha/morerumor/research-audits/plan-cycle-20261215/plan-followthrough/leaderboard-campaign/hooiwagen-original-54/closed_ball']' returned non-zero exit status 1.",
+    "cpu": 455.00119,
+    "wall": 813.4625787497498,
+    "returncode": 1,
+    "stderr": "node budget exhausted\n"
+  },
+  "outcome_sha256": "b282c07e15f6803d20cef12f439949e85848ace080b36f32c2eed492745376a9"
+}
