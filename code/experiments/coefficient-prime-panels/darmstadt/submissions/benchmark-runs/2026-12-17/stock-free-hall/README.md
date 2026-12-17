@@ -78,6 +78,51 @@ permutation preserve the exact determinant. The final check reconstructs
 each signed word in the full organizer HNF. These runs return verified
 witnesses under the entry cutoffs.
 
+### Portable benchmark runner
+
+From this directory, use Python with `python-flint` and a C++17 compiler.
+`benchmark.py` accepts a literal organizer HNF or its gzip file. Supply the
+SHA-256 of the uncompressed HNF to pin the input.
+
+```sh
+python3 benchmark.py /path/to/organizer.hnf.gz /tmp/hooiwagen-one \
+  --expect-sha256 ORGANIZER_HNF_SHA256 --hall both --seconds 720
+```
+
+The runner reveals organizer coefficient bits in steps, retaining the exact
+integer HNF addresses between preparation stages. It checks the determinant
+and the membership of every row before using the resulting frame. The projected
+tours use that same Hooiwagen frame for both hall searches. The SVP search receives
+half the remaining wall budget after preparation. The Approx-SVP search receives
+what remains. The budget controls subprocess execution. Exact verification and
+writing the receipt can add elapsed time. With `--basis`, report the separately
+paid source of the supplied frame.
+
+The output records the input and source hashes, budgets, setup, each hall's
+status, worker CPU and elapsed seconds, and any signed vector that passes the
+integer cutoff. A vector observed during the other hall's search keeps that
+search's provenance. Comparison with a current dimension leader is a separate
+registry step. A finite miss, arithmetic guard or wall limit gives no minimum
+certificate. The rank-180 public report lists 4.3 days of reduction and 20.1 days
+of sieving on its own hardware. A speed comparison requires the same input,
+grade target and accounting for preparation. [SVP hall](https://www.latticechallenge.org/ideallattice-challenge/svphalloffame.php)
+
+The [December 17 manifest](downloaded-30-manifest.json) pins the 161 previously
+unseen members of the 30 supplied archives. The other 20 of 181 members matched
+the registry by uncompressed HNF SHA-256. Use the organizer ZIPs directly for
+the sweep.
+
+```sh
+python3 sweep.py downloaded-30-manifest.json /tmp/hooiwagen-sweep \
+  --archive-dir /path/to/organizer-zips --jobs 4 --seconds 720
+```
+
+The sweep builds each worker once and checks the ZIP and HNF hashes before
+searching. Its first pass uses the full frame through rank 320 and a fixed
+initial coordinate prefix above rank 320. The reported support makes that
+restriction explicit. Reuse the same output directory and parameters to resume
+from saved receipts. `summary.json` updates after each fixture.
+
 | Rank / index / seed | Hall | Squared length | Reference squared length | Result |
 |---|---|---:|---:|---|
 | 52 / 53 / 5 | SVP | 3,154,590 | cutoff 3,822,399 | Vacancy fill |

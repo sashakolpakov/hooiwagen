@@ -1,0 +1,364 @@
+"""Produce a signed Hooiwagen benchmark receipt from a literal organizer HNF."""
+import argparse
+from hashlib import sha256
+import json
+from pathlib import Path
+import resource
+import subprocess
+import sys
+from tempfile import TemporaryDirectory
+import time
+
+from flint import fmpz_mat
+
+HERE = Path(__file__).resolve().parent
+sys.path.insert(0, str(HERE.parents[2]))
+from hall_assessment import svp_limit
+from verification import Basis, cyclotomic, parse_vector, vector_text, wire_bytes
+
+
+def cpu_time():
+    children = resource.getrusage(resource.RUSAGE_CHILDREN)
+    return time.process_time() + children.ru_utime + children.ru_stime
+
+
+def digest(data):
+    return sha256(data).hexdigest()
+
+
+def sources():
+    native = HERE / "rank320-425-0-certified-head"
+    programs = {"prepare": HERE / "gram_fast.cpp", "observe": native / "observed_rect.cpp"}
+    paths = [*programs.values(), native / "gram_rect.cpp"]
+    return programs, {path.name: digest(path.read_bytes()) for path in paths}
+
+
+def frame_text(rows):
+    return ("".join(" ".join(map(str, row)) + "\n" for row in rows)).encode()
+
+
+def verified_frame(raw, basis, support):
+    rows = [list(map(int, line.split())) for line in raw.splitlines()]
+    if len(rows) != support or any(len(row) != support for row in rows):
+        raise ValueError("Worker returned an incomplete physical basis")
+    if abs(fmpz_mat(rows).det()) != basis.column[0]:
+        raise ValueError("Returned basis has the wrong determinant")
+    for row in rows:
+        basis.verify(row + [0]*(basis.rank-support))
+    return rows
+
+
+def execute(command, deadline, payload=None):
+    start, wall = cpu_time(), time.monotonic()
+    remaining = deadline - wall
+    if remaining <= 0:
+        return None, b"", b"", 0.0, 0.0
+    try:
+        proc = subprocess.run(command, input=payload, capture_output=True, timeout=remaining)
+        status, stdout, stderr = proc.returncode, proc.stdout, proc.stderr
+    except subprocess.TimeoutExpired as error:
+        status, stdout, stderr = None, error.stdout or b"", error.stderr or b""
+    except OSError as error:
+        status, stdout, stderr = 127, b"", str(error).encode()
+    return status, stdout, stderr, cpu_time() - start, time.monotonic() - wall
+
+
+def lift(rows, old, new):
+    lifted = []
+    for head, *tail in rows:
+        scalar, remainder = divmod(head - sum(a*x for a, x in zip(old[1:], tail)), old[0])
+        if remainder:
+            raise ValueError("Saved precision stage failed auxiliary HNF membership")
+        first = scalar * new[0] + sum(a*x for a, x in zip(new[1:], tail))
+        lifted.append([first, *tail])
+    return lifted
+
+
+def prepare(basis, support, worker, deadline):
+    """Keep integral HNF addresses while revealing more modulus bits."""
+    n, bits = support, basis.column[0].bit_length()
+    original = basis.column[:n]
+    shift = max(bits - 25, 0)
+    column = [x >> shift for x in original]
+    rows = [[value, *(int(j == i) for j in range(1, n))] for i, value in enumerate(column)]
+    header = f"{n} 3 4 0 0 500000\n".encode()
+    accepted, trials = None, []
+    step, consecutive = 25, 0
+    while True:
+        status, stdout, stderr, cpu, wall = execute([str(worker)], deadline, header + frame_text(rows))
+        trials.append(dict(bits=bits-shift, status=status, cpu=cpu, wall=wall,
+                           diagnostic=stderr.decode(errors="replace").strip()))
+        if status is None:
+            return None, trials, "wall limit during basis preparation"
+        if status != 0:
+            if accepted is None or accepted[0] - shift <= 1:
+                return None, trials, "arithmetic guard during basis preparation"
+            previous_shift, previous_column, previous_rows = accepted
+            step = max(1, (previous_shift - shift) // 2)
+            consecutive = 0
+            shift = previous_shift - step
+            column = [x >> shift for x in original]
+            rows = lift(previous_rows, previous_column, column)
+            continue
+        rows = [list(map(int, line.split())) for line in stdout.splitlines()]
+        if len(rows) != n or any(len(row) != n for row in rows):
+            raise ValueError("Precision worker returned malformed rows")
+        if shift == 0:
+            return stdout, trials, None
+        accepted = shift, column, rows
+        consecutive += 1
+        if consecutive == 8:
+            step, consecutive = min(25, step + max(1, step // 4)), 0
+        shift = max(0, shift - step)
+        new = [x >> shift for x in original]
+        rows = lift(rows, column, new)
+        column = new
+
+
+def native_events(trace, basis):
+    events = []
+    for raw in trace.splitlines(keepends=True):
+        if not raw.endswith(b"\n"):
+            continue
+        parts = raw.split()
+        if not parts:
+            continue
+        if parts[0] == b"phase":
+            q, cpu, wall = int(parts[4]), float(parts[5]), float(parts[6])
+            row, turn, coordinates = int(parts[7]), int(parts[8]), parts[11:]
+        elif parts[0] == b"physical":
+            q, cpu, wall = int(parts[5]), float(parts[6]), float(parts[7])
+            row, turn, coordinates = int(parts[8]), 0, parts[9:]
+        else:
+            continue
+        word = list(map(int, coordinates))
+        q, t0 = basis.verify(word, q)
+        events.append(dict(q=q, t0=t0, word=word, cpu=cpu, wall=wall, row=row,
+                           rotation=turn, tour=int(parts[1]), window=int(parts[2]),
+                           kind=parts[0].decode()))
+    return events
+
+
+def read_phases(donor, polynomial, basis, low, cap):
+    start = current = donor["word"]
+    best = None
+    for turn in range(basis.index):
+        q = sum(x*x for x in current)
+        if low < q <= cap and (best is None or q < best["q"]):
+            _, t0 = basis.verify(current, q)
+            best = dict(q=q, t0=t0, word=current, rotation=turn, kind="exact phase",
+                        donor_q=donor["q"], donor_row=donor["row"])
+        top = current[-1]
+        current = [x - top*c for x, c in zip([0, *current[:-1]], polynomial[:-1])]
+    if current != start:
+        raise ValueError("Organizer cyclotomic phase did not close")
+    return best
+
+
+def search(args, original, polynomial, frame, worker, deadline, report, other_target=None):
+    n = original.rank
+    support = args.support
+    low, cap = report["target"]
+    cycle = original.index if cyclotomic(original.index) == (1,)*original.index else 0
+    best = None
+    for width in dict.fromkeys(min(w, support) for w in args.widths):
+        if time.monotonic() >= deadline:
+            return "wall limit before next search stage"
+        stage = args.output/f"width-{width}"
+        stage.mkdir()
+        parameters = [support, n, 995, 1000, 0, width, args.tours, args.nodes, low, cap, cycle]
+        padded = [list(map(int, line.split())) + [0]*(n-support) for line in frame.splitlines()]
+        payload = (" ".join(map(str, parameters)) + "\n").encode() + frame_text(padded)
+        code, terminal, trace, cpu, wall = execute([str(worker), str(stage.resolve())], deadline, payload)
+        (stage/"trace.log").write_bytes(trace)
+
+        check_cpu, check_wall = cpu_time(), time.monotonic()
+        events = native_events(trace, original)
+        chosen = min((event for event in events if low < event["q"] <= cap),
+                     key=lambda event: event["q"], default=None)
+        if events:
+            donor = min(events, key=lambda e: e["q"])
+            if best is None or donor["q"] < best["q"]:
+                best = donor
+            if chosen is None and cycle == 0:
+                chosen = read_phases(donor, polynomial, original, low, cap)
+            if other_target is not None:
+                lower, upper = other_target
+                cross = min((event for event in events if lower < event["q"] <= upper),
+                            key=lambda event: event["q"], default=None)
+                previous = report.get("cross_qualifier")
+                if cross is not None and (previous is None or cross["q"] < previous["q"]):
+                    report["cross_qualifier"] = dict(cross, width=width)
+        item = dict(width=width, status=code, cpu=cpu, wall=wall, parameters=parameters,
+                    input_sha256=digest(payload), trace_sha256=digest(trace), events=len(events))
+        if chosen is None and code == 0:
+            rows = [list(map(int, line.split())) for line in terminal.splitlines()]
+            if len(rows) != support or any(len(row) != n or any(row[support:]) for row in rows):
+                raise ValueError("Returned basis left the chosen physical prefix")
+            frame = frame_text([row[:support] for row in rows])
+            verified_frame(frame, original, support)
+            (stage/"terminal.basis").write_bytes(frame)
+            item["terminal_basis_sha256"] = digest(frame)
+        item["verification_and_phase_cpu"] = cpu_time()-check_cpu
+        item["verification_and_phase_wall"] = time.monotonic()-check_wall
+        report["stages"].append(item)
+        report["best_native"] = best
+        if chosen is not None:
+            report["qualifier"] = dict(chosen, width=width)
+            return "verified qualifier"
+        if code is None:
+            return "wall limit during search"
+        if code != 0:
+            return "native arithmetic guard during search"
+    return "completed finite schedule"
+
+
+def finish(out, report, started, wall):
+    report.update(total_cpu=cpu_time()-started, total_wall=time.monotonic()-wall)
+    qualifiers = {}
+    if report.get("qualifier") is not None:
+        qualifiers[report["hall"]] = report["qualifier"]["q"]
+        (out/"vector.txt").write_text(vector_text(report["qualifier"]["word"]))
+    for label, subreport in report.get("halls", {}).items():
+        word = subreport["qualifier"]
+        if word is not None:
+            qualifiers[label] = word["q"]
+            (out/label/"vector.txt").write_text(vector_text(word["word"]))
+    staged = out/"result.tmp"
+    staged.write_text(json.dumps(report, indent=2) + "\n")
+    staged.replace(out/"result.json")
+    print(json.dumps(dict(outcome=report["outcome"], rank=report["rank"],
+                          squared_norms=qualifiers, cpu=report["total_cpu"], wall=report["total_wall"])))
+    return 0 if qualifiers else 1
+
+
+def benchmark(args):
+    from platform import machine, system
+    started, wall = cpu_time(), time.monotonic()
+    deadline = wall + args.seconds
+    wire = wire_bytes(args.fixture)
+    basis = Basis.read(wire)
+    if args.expect_sha256 and basis.sha != args.expect_sha256:
+        raise ValueError("The literal HNF differs from the requested SHA-256")
+    small = svp_limit(basis.rank, basis.column[0])
+    if small is None:
+        raise ValueError("Could not isolate the organizer's SVP cutoff")
+    if args.support is None:
+        args.support = basis.rank
+    if not 2 <= args.support <= basis.rank:
+        raise ValueError("The prefix support must be between two and the original rank")
+    targets = {"svp": (0, small), "approx": (small, basis.cutoff)}
+    labels = tuple(targets) if args.hall == "both" else (args.hall,)
+    if args.q_max is not None:
+        if args.hall == "both":
+            raise ValueError("A tightened cutoff requires one named hall")
+        low, cap = targets[args.hall]
+        targets[args.hall] = low, min(cap, args.q_max)
+    if any(not low < cap < 2**62 for low, cap in (targets[label] for label in labels)):
+        raise ValueError("The cutoff must leave a nonempty band within the worker range")
+    args.output.mkdir(parents=True)
+    report = dict(rank=basis.rank, index=basis.index, seed=basis.seed, input_sha256=basis.sha,
+                  platform=dict(system=system(), machine=machine()), hall=args.hall,
+                  organizer_svp_q_max=small, organizer_approx_q_max=basis.cutoff,
+                  support=args.support, budget_seconds=args.seconds, widths=args.widths,
+                  tours=args.tours, nodes_per_window=args.nodes, basis_source="provided" if args.basis else "cold HNF",
+                  compiler=[], preparation=[], stages=[], qualifier=None)
+    report["targets"] = {label: targets[label] for label in labels}
+    programs, report["source_sha256"] = sources()
+    with TemporaryDirectory(prefix="hooiwagen-benchmark-") as tmp:
+        workers = {}
+        build = None
+        if args.workers is not None:
+            build_wire = (args.workers/"build.json").read_bytes()
+            build = json.loads(build_wire)
+            if build["source_sha256"] != report["source_sha256"]:
+                raise ValueError("Precompiled worker receipt does not match the Hooiwagen sources")
+            report["shared_build_sha256"] = digest(build_wire)
+        for key, path in programs.items():
+            if key == "prepare" and args.basis is not None:
+                continue
+            if build is not None:
+                binary = (args.workers/key).resolve()
+                if digest(binary.read_bytes()) != build["binary_sha256"][key]:
+                    raise ValueError("Precompiled worker differs from its build receipt")
+                workers[key] = binary
+                continue
+            binary = Path(tmp)/key
+            command = [args.compiler, "-O3", "-std=c++17", str(path), "-o", str(binary)]
+            code, _, info, cpu, elapsed = execute(command, deadline)
+            report["compiler"].append(dict(worker=key, status=code, cpu=cpu, wall=elapsed,
+                                           diagnostic=info.decode(errors="replace")))
+            if code != 0:
+                report["outcome"] = "compiler wall limit" if code is None else "compiler error"
+                return finish(args.output, report, started, wall)
+            workers[key] = binary
+
+        prep_cpu, prep_wall = cpu_time(), time.monotonic()
+        if args.basis is None:
+            frame, stages, why = prepare(basis, args.support, workers["prepare"], deadline)
+            report["preparation"] = stages
+        else:
+            frame, why = wire_bytes(args.basis), None
+        if frame is not None:
+            verified_frame(frame, basis, args.support)
+        report["preparation_cpu"] = cpu_time()-prep_cpu
+        report["preparation_wall"] = time.monotonic()-prep_wall
+        if frame is None:
+            report["outcome"] = why
+        else:
+            report["initial_basis_sha256"] = digest(frame)
+            (args.output/"initial.basis").write_bytes(frame)
+            polynomial = parse_vector(wire.strip().splitlines()[-1].decode())
+            if len(labels) == 1:
+                report["target"] = targets[labels[0]]
+                report["outcome"] = search(args, basis, polynomial, frame, workers["observe"], deadline, report)
+            else:
+                root = args.output
+                report["halls"] = {}
+                for position, label in enumerate(labels):
+                    other = labels[1-position]
+                    sub = dict(target=targets[label], stages=[], qualifier=None)
+                    sub_start, sub_wall = cpu_time(), time.monotonic()
+                    remaining = max(0, deadline - sub_wall)
+                    args.output = root/label
+                    args.output.mkdir()
+                    sub_deadline = sub_wall + remaining/(len(labels)-position)
+                    sub["outcome"] = search(args, basis, polynomial, frame, workers["observe"], sub_deadline,
+                                            sub, other_target=targets[other])
+                    sub.update(total_cpu=cpu_time()-sub_start, total_wall=time.monotonic()-sub_wall)
+                    report["halls"][label] = sub
+                args.output = root
+                for position, label in enumerate(labels):
+                    own, other = report["halls"][label], labels[1-position]
+                    cross = report["halls"][other].get("cross_qualifier")
+                    if own["qualifier"] is not None:
+                        own["qualifier"]["observed_during"] = label
+                    if cross is not None and (own["qualifier"] is None or cross["q"] < own["qualifier"]["q"]):
+                        own["qualifier"] = dict(cross, observed_during=other)
+                report["outcome"] = "see individual hall outcomes"
+    return finish(args.output, report, started, wall)
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("fixture", type=Path)
+    parser.add_argument("output", type=Path)
+    parser.add_argument("--hall", choices=("svp", "approx", "both"), default="svp")
+    parser.add_argument("--q-max", type=int, help="Tighten the organizer squared cutoff")
+    parser.add_argument("--expect-sha256", help="Require this SHA-256 of the uncompressed organizer HNF")
+    parser.add_argument("--basis", type=Path, help="Use a verified full basis paid for before this run")
+    parser.add_argument("--support", type=int, help="Use an initial coordinate prefix of this rank")
+    parser.add_argument("--widths", type=int, nargs="+", default=[30, 42, 52, 64, 80, 92])
+    parser.add_argument("--tours", type=int, default=3)
+    parser.add_argument("--nodes", type=int, default=2500000)
+    parser.add_argument("--seconds", type=float, default=600)
+    parser.add_argument("--compiler", default="c++")
+    parser.add_argument("--workers", type=Path, help="Reuse workers with a verified shared build receipt")
+    args = parser.parse_args()
+    if min(args.widths) < 2 or args.tours < 1 or args.nodes < 1 or args.seconds <= 0:
+        parser.error("Use positive budgets and projected widths of at least two")
+    return benchmark(args)
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
