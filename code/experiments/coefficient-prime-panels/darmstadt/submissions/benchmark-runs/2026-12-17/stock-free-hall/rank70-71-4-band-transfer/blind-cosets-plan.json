@@ -1,0 +1,18 @@
+{
+  "head": 52,
+  "tiers": [
+    0.0,
+    0.3,
+    0.55,
+    0.8
+  ],
+  "neighbors": 10,
+  "exact_per_tier": 20,
+  "worker_nodes": 12000000,
+  "band": [
+    5029204,
+    5096280
+  ],
+  "hnf": "febc52156efc554c54d199f27a84472c2c0217ab15c575211f53b664501a9956",
+  "code_sha": "1f57c4092e6568b2d354935e561dfe02e59e02fc617943708ac9e8d47cdb6f82"
+}

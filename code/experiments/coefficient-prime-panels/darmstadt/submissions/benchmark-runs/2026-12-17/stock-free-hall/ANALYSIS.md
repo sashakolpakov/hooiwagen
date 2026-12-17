@@ -128,10 +128,26 @@ vacancies. At rank 54, preserving partial results after a basis change
 independently recovered an already certified minimum and improved the
 posted leader. The held-out rank-330 continuation crossed its
 cutoff after a near miss at width 48. The checked snapshot contains
-35 slots, 24 vacancy fills and eleven leader replacements, including
+36 slots, 25 vacancy fills and eleven leader replacements, including
 band-specific phase readouts at ranks 52 and 60.
 [Campaign export](../../../STRICT-CAMPAIGN.csv) ·
 [Guard and continuation evidence](NO-RETURN.md)
+
+Rank 328 qualified from an adaptively lifted 260-coordinate frame on
+the literal conductor-664 input. At each truncation write the ordered
+reduced rows as $UH$, with integral unimodular $U$. Re-evaluating
+the same $U$ on the next HNF column keeps the rows an exact basis of
+the lattice at that precision. The lift backs off the bit increment when the
+native coefficient guard fires. The final determinant and every
+original HNF coefficient were checked.
+
+The width-30, width-42 and width-48 stages returned squared lengths
+934,050,383,314, 269,422,651,742 and 77,240,909,209. The last is a raw
+row under the 112,771,586,355 cutoff. The measured chain consumed
+161.605 CPU seconds including a 39.637-second final phase scan, which
+left the winning row unchanged. The raw qualifier was already
+verified after 121.968 CPU seconds on that chain. Early phase scans
+were deferred. [Five-stage acquisition and verification](rank328-664-0-prefix/verified.json)
 
 ## Exact improvements to the pipeline
 

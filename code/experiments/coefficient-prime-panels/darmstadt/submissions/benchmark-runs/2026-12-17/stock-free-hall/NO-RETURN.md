@@ -104,6 +104,38 @@ where an integral head search can help.
 [Projection audit](rank70-71-4-band-transfer/witness-head52-projection.json) ·
 [Nearest-plane replay](rank70-71-4-band-transfer/witness-head52-babai.json)
 
+The exact fixed-suffix worker recovered that orientation at squared
+length 5,090,573 after 5,874,320 visits and 0.330 CPU seconds.
+This pilot supplied the archived witness's suffix. The separate
+blind selector ranked new suffixes using only the two prepared
+phase banks. It searched 60 suffixes, with 59 complete and one at
+the 12-million-visit guard, in 14.680 CPU seconds including selection.
+The guarded suffix finished empty at 13,011,354 visits after increasing
+its limit. The exact worker can recover the word when given its
+suffix. Finding an occupied suffix without that information remains
+the limiting step on this input.
+[Known-suffix replay](rank70-71-4-band-transfer/pilot-coset-20000000.json) ·
+[Blind trial](rank70-71-4-band-transfer/blind-cosets-result.json) ·
+[Guarded suffix retry](rank70-71-4-band-transfer/blind-cosets-guard-rerun.json) ·
+[Replay driver](rank70-71-4-band-transfer/replay_fixed_suffix.py)
+
+Two full-width continuations of the same width-64 frame used the
+ordinary and centered cyclic metrics. Their independently checked
+finite minima were 5,125,325 and 5,122,969, still above 5,096,280,
+after 4,899 singleton and 23,995,302 signed-pair checks per metric.
+[Full-width matched trial](rank70-71-4-band-transfer/broaden70-verified.json)
+
+From this directory, the fixed-suffix replay is
+
+```sh
+cd rank70-71-4-band-transfer
+c++ -std=c++17 -O3 -I ../../../../.. fixed-suffix.cpp -o /tmp/hooiwagen-fixed-suffix
+python3 replay_fixed_suffix.py /tmp/hooiwagen-fixed-suffix --blind
+```
+
+The Python replay uses python-flint, the literal HNF and the saved
+basis. It rechecks the selected suffixes and their tree outcomes.
+
 At rank 78, index 79, seed 21, two new centered Hooiwagen frames
 also missed the narrower Approx interval [5,642,069, 5,655,712].
 The exact scans covered 6,162 singles and 37,964,082 signed pairs

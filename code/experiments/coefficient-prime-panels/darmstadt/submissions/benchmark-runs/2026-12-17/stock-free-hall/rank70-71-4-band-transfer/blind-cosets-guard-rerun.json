@@ -1,0 +1,40 @@
+{
+  "hnf": "febc52156efc554c54d199f27a84472c2c0217ab15c575211f53b664501a9956",
+  "basis_sha": "d9c02a6453913a1ca5f747992197694f2eb2fab058b2778f8fe2477d6761c864",
+  "band": [
+    5029204,
+    5096280
+  ],
+  "parent_sha": "640c1d5057daf22d33fa529c3eccc507ead214120330f7e3a9fd8b803350fe69",
+  "tail": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "stats": {
+    "desc": "2c6311b53be18153e68db1b6dcd9b193ba2bef7759a37d7a33ba983a2d3e4f4d",
+    "limit": 96000000,
+    "nodes": 13011354,
+    "leaves": 0,
+    "reason": "complete",
+    "cpu": 0.6918509999999998,
+    "wall": 1.5155424172990024
+  },
+  "verified_in_band": [],
+  "disposition": "continued only the original frozen guarded coset"
+}
