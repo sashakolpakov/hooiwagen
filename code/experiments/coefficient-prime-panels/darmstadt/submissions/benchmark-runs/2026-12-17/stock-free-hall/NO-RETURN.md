@@ -24,6 +24,13 @@ stage and stays outside the end-to-end Hooiwagen queue.
 [Published enumeration driver](../../../../count_panel.py) ·
 [Measured guard and trial records](../hooiwagen-closed-ball.csv)
 
+The rank-56, index-87, seed-one repeat searched through its independently
+certified squared minimum, 3,539,441. The native worker reached its
+40-billion-visit guard after 1,782.10 CPU seconds and 4,610.94 seconds
+elapsed on the prepared basis. Its only recorded leaf was zero. This
+run measures the cost of the selected traversal before the guard.
+[Verified timing receipt](../../../evidence/27792a03671690ab1995d744ce2aada47faa7219159a44bcc5953706d6ee257f.gz)
+
 ## Audit of the pruned-search misses
 
 The hall database recorded 36 stock-free runs without a signed return.

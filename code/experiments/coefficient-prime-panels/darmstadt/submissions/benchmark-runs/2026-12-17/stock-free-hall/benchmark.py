@@ -2,6 +2,7 @@
 import argparse
 from hashlib import sha256
 import json
+from math import factorial
 from pathlib import Path
 import resource
 import subprocess
@@ -13,7 +14,7 @@ from flint import fmpz_mat
 
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE.parents[2]))
-from hall_assessment import svp_limit
+from hall_assessment import PI_DIGITS, svp_limit
 from verification import Basis, cyclotomic, parse_vector, vector_text, wire_bytes
 
 
@@ -89,10 +90,10 @@ def prepare(basis, support, worker, deadline, metric=0):
         trials.append(dict(bits=bits-shift, status=status, cpu=cpu, wall=wall,
                            diagnostic=stderr.decode(errors="replace").strip()))
         if status is None:
-            return None, trials, "wall limit during basis preparation"
+            return None, trials, "wall limit during basis preparation", accepted
         if status != 0:
             if accepted is None or accepted[0] - shift <= 1:
-                return None, trials, "arithmetic guard during basis preparation"
+                return None, trials, "arithmetic guard during basis preparation", accepted
             previous_shift, previous_column, previous_rows = accepted
             step = max(1, (previous_shift - shift) // 2)
             consecutive = 0
@@ -104,7 +105,7 @@ def prepare(basis, support, worker, deadline, metric=0):
         if len(rows) != n or any(len(row) != n for row in rows):
             raise ValueError("Precision worker returned malformed rows")
         if shift == 0:
-            return stdout, trials, None
+            return stdout, trials, None, None
         accepted = shift, column, rows
         consecutive += 1
         if consecutive == 8:
@@ -113,6 +114,17 @@ def prepare(basis, support, worker, deadline, metric=0):
         new = [x >> shift for x in original]
         rows = lift(rows, column, new)
         column = new
+
+
+def save_auxiliary_checkpoint(output, accepted):
+    shift, column, rows = accepted
+    det = abs(fmpz_mat(rows).det())
+    if det != column[0]:
+        raise ValueError("Precision checkpoint has the wrong determinant")
+    lift(rows, column, column)
+    frame = frame_text(rows)
+    (output/"precision-checkpoint.basis").write_bytes(frame)
+    return dict(shift=shift, modulus_bits=column[0].bit_length(), sha256=digest(frame))
 
 
 def native_events(trace, basis):
@@ -137,6 +149,31 @@ def native_events(trace, basis):
                            rotation=turn, tour=int(parts[1]), window=int(parts[2]),
                            kind=parts[0].decode()))
     return events
+
+
+def priced_prefix(basis, cap, margin):
+    """Use Blichfeldt's Hermite bound on the literal even-coordinate prefixes."""
+    pi, scale = int(PI_DIGITS), 10**(len(PI_DIGITS)-1)
+    top = basis.rank//2
+    square = basis.column[0]**2
+
+    def sufficient(half_rank):
+        even_rank = 2*half_rank
+        return (pi*cap)**even_rank > (2*scale)**even_rank * factorial(half_rank+1)**2 * square
+
+    # The ratio between consecutive tests increases the left-to-right quotient
+    # by (pi*cap/(2*scale*(half_rank+2)))**2.
+    if pi*cap <= 2*scale*(top+2) or not sufficient(top):
+        return basis.rank, None
+    left, right = 1, top
+    while left < right:
+        middle = (left+right)//2
+        if sufficient(middle):
+            right = middle
+        else:
+            left = middle+1
+    first = 2*left
+    return min(basis.rank, first+margin), first
 
 
 def read_phases(donor, polynomial, basis, low, cap):
@@ -245,6 +282,27 @@ def benchmark(args):
     small = svp_limit(basis.rank, basis.column[0])
     if small is None:
         raise ValueError("Could not isolate the organizer's SVP cutoff")
+    targets = {"svp": (0, small), "approx": (small, basis.cutoff)}
+    labels = tuple(targets) if args.hall == "both" else (args.hall,)
+    for label, limit in (("svp", args.svp_q_max), ("approx", args.approx_q_max)):
+        if limit is not None:
+            low, cap = targets[label]
+            targets[label] = low, min(cap, limit)
+    if args.q_max is not None:
+        if args.hall == "both":
+            raise ValueError("A tightened cutoff requires one named hall")
+        low, cap = targets[args.hall]
+        targets[args.hall] = low, min(cap, args.q_max)
+    if any(not 0 <= cap < 2**62 for _, cap in (targets[label] for label in labels)):
+        raise ValueError("Cutoff outside the worker's integer range")
+    price = None
+    if args.prefix_margin is not None:
+        low, cap = targets[labels[-1]]
+        price_cpu, price_wall = cpu_time(), time.monotonic()
+        args.support, first = priced_prefix(basis, cap, args.prefix_margin)
+        price = dict(hall=labels[-1], cap=cap, first_sufficient_even_rank=first,
+                     band_existence_certified=first is not None and 4*low <= cap,
+                     cpu=cpu_time()-price_cpu, wall=time.monotonic()-price_wall)
     if args.support is None:
         args.support = basis.rank
     if not 2 <= args.support <= basis.rank:
@@ -260,19 +318,6 @@ def benchmark(args):
             args.native_metric = 2
         else:
             raise ValueError("The centered metric requires a prime or twice-prime conductor")
-    targets = {"svp": (0, small), "approx": (small, basis.cutoff)}
-    labels = tuple(targets) if args.hall == "both" else (args.hall,)
-    for label, limit in (("svp", args.svp_q_max), ("approx", args.approx_q_max)):
-        if limit is not None:
-            low, cap = targets[label]
-            targets[label] = low, min(cap, limit)
-    if args.q_max is not None:
-        if args.hall == "both":
-            raise ValueError("A tightened cutoff requires one named hall")
-        low, cap = targets[args.hall]
-        targets[args.hall] = low, min(cap, args.q_max)
-    if any(not 0 <= cap < 2**62 for _, cap in (targets[label] for label in labels)):
-        raise ValueError("Cutoff outside the worker's integer range")
     args.output.mkdir(parents=True)
     report = dict(rank=basis.rank, index=basis.index, seed=basis.seed, input_sha256=basis.sha,
                   platform=dict(system=system(), machine=machine()), hall=args.hall,
@@ -281,6 +326,8 @@ def benchmark(args):
                   tours=args.tours, nodes_per_window=args.nodes, basis_source="provided" if args.basis else "cold HNF",
                   compiler=[], preparation=[], stages=[], qualifier=None)
     report["targets"] = {label: targets[label] for label in labels}
+    if price is not None:
+        report["prefix_price"] = price
     programs, report["source_sha256"] = sources()
     with TemporaryDirectory(prefix="hooiwagen-benchmark-") as tmp:
         workers = {}
@@ -312,8 +359,11 @@ def benchmark(args):
 
         prep_cpu, prep_wall = cpu_time(), time.monotonic()
         if args.basis is None:
-            frame, stages, why = prepare(basis, args.support, workers["prepare"], deadline, args.native_metric)
+            frame, stages, why, accepted = prepare(basis, args.support, workers["prepare"], deadline,
+                                                   args.native_metric)
             report["preparation"] = stages
+            if accepted is not None:
+                report["auxiliary_checkpoint"] = save_auxiliary_checkpoint(args.output, accepted)
         else:
             frame, why = wire_bytes(args.basis), None
         if frame is not None:
@@ -366,7 +416,9 @@ def main():
     parser.add_argument("--expect-sha256", help="Require this SHA-256 of the uncompressed organizer HNF")
     parser.add_argument("--basis", type=Path, help="Use a verified full basis paid for before this run")
     parser.add_argument("--metric", choices=("physical", "centered"), default="physical")
-    parser.add_argument("--support", type=int, help="Use an initial coordinate prefix of this rank")
+    prefix = parser.add_mutually_exclusive_group()
+    prefix.add_argument("--support", type=int, help="Use an initial coordinate prefix of this rank")
+    prefix.add_argument("--prefix-margin", type=int, help="Add coordinates to an exact sufficient even prefix")
     parser.add_argument("--widths", type=int, nargs="+", default=[30, 42, 52, 64, 80, 92])
     parser.add_argument("--tours", type=int, default=3)
     parser.add_argument("--nodes", type=int, default=2500000)
@@ -376,6 +428,8 @@ def main():
     args = parser.parse_args()
     if min(args.widths) < 2 or args.tours < 1 or args.nodes < 1 or args.seconds <= 0:
         parser.error("Use positive budgets and projected widths of at least two")
+    if args.prefix_margin is not None and args.prefix_margin < 0:
+        parser.error("Prefix margin must be nonnegative")
     return benchmark(args)
 
 

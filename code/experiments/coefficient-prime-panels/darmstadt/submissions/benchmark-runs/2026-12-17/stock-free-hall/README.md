@@ -102,6 +102,11 @@ For a full frame at prime or twice-prime conductor, `--metric centered`
 conditions the search in the redundant cyclic representation. Every returned
 word still passes the original coefficient-norm and membership checks.
 
+`--prefix-margin 16` prices the literal even-coordinate prefixes with the
+exact Blichfeldt test and adds 16 coordinates to the first sufficient rank.
+In a two-hall run the price uses the Approx-SVP cutoff. The receipt separates
+existence in that prefix from the outcome of the finite search.
+
 The output records the input and source hashes, budgets, setup, each hall's
 status, worker CPU and elapsed seconds, and any signed vector that passes the
 integer cutoff. A vector observed during the other hall's search keeps that
@@ -111,6 +116,10 @@ standings in the registry. A finite miss, arithmetic guard or wall limit gives n
 certificate. The rank-180 public report lists 4.3 days of reduction and 20.1 days
 of sieving on its own hardware. A speed comparison requires the same input,
 grade target and accounting for preparation. [SVP hall](https://www.latticechallenge.org/ideallattice-challenge/svphalloffame.php)
+
+If cold preparation stops partway, the runner saves its last checked auxiliary
+basis when available. Its modulus precision and digest are in the receipt. It
+belongs to the truncated HNF at that precision.
 
 The [December 17 manifest](downloaded-30-manifest.json) pins the 161 previously
 unseen members of the 30 supplied archives. The other 20 of 181 members matched

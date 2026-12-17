@@ -2,7 +2,7 @@
 
 [End-to-end Hooiwagen queue](STRICT-CAMPAIGN.csv) · [Historical method comparisons](HOOIWAGEN-ENTRIES.csv) · [Whole-list assessment](WHOLE-LIST.md) · [Every posting](ALL-POSTINGS.csv) · [Vacancies and replacements](HALL-DIMENSIONS.csv)
 
-6427 distinct signed vectors on 370 organizer inputs. 1125 public organizer posting observations across 3 archived snapshots. 0 manual submission status events recorded.
+6435 distinct signed vectors on 378 organizer inputs. 1125 public organizer posting observations across 3 archived snapshots. 0 manual submission status events recorded.
 
 ## End-to-end Hooiwagen Approx-SVP package
 
@@ -64,7 +64,7 @@
 
 ## Historical entries with designated halls
 
-57 signed entries with a target hall and source attribution.
+65 signed entries with a target hall and source attribution.
 
 | Target hall | Rank | Index | Seed | Squared length | Attribution | Signed vector |
 |---|---:|---:|---:|---:|---|---|
@@ -83,6 +83,14 @@
 | Approx-SVP | 156 | 316 | 0 | 51,453,237 | Hooiwagen [Source](https://www.latticechallenge.org/ideallattice-challenge/download/ideallatticedim156.zip) | [Vector](vectors/316-0/51453237-dc5507776f887c92.txt) |
 | Approx-SVP | 156 | 338 | 0 | 59,456,492 | Hooiwagen [Source](https://www.latticechallenge.org/ideallattice-challenge/download/ideallatticedim156.zip) | [Vector](vectors/338-0/59456492-bb0e72fe564e573d.txt) |
 | Approx-SVP | 156 | 474 | 0 | 49,609,643 | Hooiwagen [Source](https://www.latticechallenge.org/ideallattice-challenge/download/ideallatticedim156.zip) | [Vector](vectors/474-0/49609643-0729e637f0730c7e.txt) |
+| Approx-SVP | 160 | 205 | 0 | 63,393,841 | Hooiwagen [Source](https://www.latticechallenge.org/ideallattice-challenge/download/ideallatticedim160.zip) | [Vector](vectors/205-0/63393841-9f2f8604ffb87bd8.txt) |
+| Approx-SVP | 160 | 328 | 0 | 63,392,109 | Hooiwagen [Source](https://www.latticechallenge.org/ideallattice-challenge/download/ideallatticedim160.zip) | [Vector](vectors/328-0/63392109-684e7165229824dd.txt) |
+| Approx-SVP | 160 | 352 | 0 | 61,349,384 | Hooiwagen [Source](https://www.latticechallenge.org/ideallattice-challenge/download/ideallatticedim160.zip) | [Vector](vectors/352-0/61349384-62c3ba17b23f3d60.txt) |
+| Approx-SVP | 160 | 400 | 0 | 62,312,646 | Hooiwagen [Source](https://www.latticechallenge.org/ideallattice-challenge/download/ideallatticedim160.zip) | [Vector](vectors/400-0/62312646-ce9c4907b6f360a8.txt) |
+| Approx-SVP | 160 | 410 | 0 | 55,089,934 | Hooiwagen [Source](https://www.latticechallenge.org/ideallattice-challenge/download/ideallatticedim160.zip) | [Vector](vectors/410-0/55089934-ab0bf1f55147676d.txt) |
+| Approx-SVP | 160 | 492 | 0 | 57,031,961 | Hooiwagen [Source](https://www.latticechallenge.org/ideallattice-challenge/download/ideallatticedim160.zip) | [Vector](vectors/492-0/57031961-f2c452fdb5f38b27.txt) |
+| Approx-SVP | 160 | 528 | 0 | 49,707,654 | Hooiwagen [Source](https://www.latticechallenge.org/ideallattice-challenge/download/ideallatticedim160.zip) | [Vector](vectors/528-0/49707654-a93676adbc421d49.txt) |
+| Approx-SVP | 160 | 660 | 0 | 62,430,749 | Hooiwagen [Source](https://www.latticechallenge.org/ideallattice-challenge/download/ideallatticedim160.zip) | [Vector](vectors/660-0/62430749-a187c635601ee749.txt) |
 | Approx-SVP | 184 | 470 | 0 | 52,364,416 | Public source: Jean-Christophe Deneuville. Transformation: Hooiwagen. [Source](https://www.latticechallenge.org/ideallattice-challenge/solution.php?id=137&filename=alphasvphalloffame.txt) | [Vector](vectors/470-0/52364416-82bf37dd3d5ad41f.txt) |
 | Approx-SVP | 196 | 197 | 0 | 923,913,871 | Hooiwagen project. Stock reduction supplied input rows. Hooiwagen selected a shorter cyclotomic representative. [Source](https://www.latticechallenge.org/ideallattice-challenge/download/ideallatticedim196.zip) | [Vector](vectors/197-0/923913871-794119b09041c612.txt) |
 | Approx-SVP | 198 | 199 | 0 | 986,526,596 | Hooiwagen project. Stock reduction supplied input rows. Hooiwagen selected a shorter cyclotomic representative. [Source](https://www.latticechallenge.org/ideallattice-challenge/download/ideallatticedim198.zip) | [Vector](vectors/199-0/986526596-1ad8649a170aa032.txt) |
@@ -381,9 +389,17 @@ The shortest archived vector can be a credited reference or an above-cutoff rese
 | 156 | 338 | 0 | 1 | [59,456,492](vectors/338-0/59456492-bb0e72fe564e573d.txt) | — |
 | 156 | 474 | 0 | 1 | [49,609,643](vectors/474-0/49609643-0729e637f0730c7e.txt) | — |
 | 160 | 187 | 0 | 3 | [10,565,533](vectors/187-0/10565533-ac99a518c9c53021.txt) | — |
+| 160 | 205 | 0 | 1 | [63,393,841](vectors/205-0/63393841-9f2f8604ffb87bd8.txt) | — |
+| 160 | 328 | 0 | 1 | [63,392,109](vectors/328-0/63392109-684e7165229824dd.txt) | — |
+| 160 | 352 | 0 | 1 | [61,349,384](vectors/352-0/61349384-62c3ba17b23f3d60.txt) | — |
 | 160 | 374 | 0 | 2 | [23,703,566](vectors/374-0/23703566-c07d0d2530f3f627.txt) | — |
+| 160 | 400 | 0 | 1 | [62,312,646](vectors/400-0/62312646-ce9c4907b6f360a8.txt) | — |
+| 160 | 410 | 0 | 1 | [55,089,934](vectors/410-0/55089934-ab0bf1f55147676d.txt) | — |
 | 160 | 440 | 0 | 1 | [32,271,177](vectors/440-0/32271177-b70683d874313398.txt) | — |
+| 160 | 492 | 0 | 1 | [57,031,961](vectors/492-0/57031961-f2c452fdb5f38b27.txt) | — |
+| 160 | 528 | 0 | 1 | [49,707,654](vectors/528-0/49707654-a93676adbc421d49.txt) | — |
 | 160 | 600 | 0 | 2 | [26,887,570](vectors/600-0/26887570-d2a7513838c2b71d.txt) | — |
+| 160 | 660 | 0 | 1 | [62,430,749](vectors/660-0/62430749-a187c635601ee749.txt) | — |
 | 162 | 163 | 0 | 3 | [10,056,849](vectors/163-0/10056849-5fb5c57daea06188.txt) | — |
 | 164 | 249 | 0 | 2 | [10,991,243](vectors/249-0/10991243-ad9d28b56e0ae6c4.txt) | — |
 | 164 | 332 | 0 | 1 | [32,528,960](vectors/332-0/32528960-c5830bb567efbfd9.txt) | — |

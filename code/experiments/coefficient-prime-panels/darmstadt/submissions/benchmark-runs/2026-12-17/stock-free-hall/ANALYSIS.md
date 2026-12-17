@@ -475,6 +475,24 @@ SVP cutoff (S), multiplication by
 also fits the target, without changing the integer span.
 [Blichfeldt bound in Silverman's lattice notes](https://www.ias.edu/sites/default/files/Silverman_PCMI_Note_DistributionVersion_220705.pdf#page=8)
 
+The literal organizer HNF gives a way to choose coordinates before paying for
+a reduction. On any coordinate set of size $k$ that contains coordinate zero,
+the restricted HNF keeps its first diagonal entry $P$, with unit diagonal
+entries elsewhere. Its Gram determinant is $P^2$ for every such set. The same
+inequality therefore gives a support size independent of which coordinates
+are retained. The sufficient size can be found by an integer binary search.
+Writing $c$ for the ratio of the bound's left side to its right side at even
+size $k$, the ratio at $k+2$ is $c,(pi C/(k+4))^2$. For the large
+Approx-SVP cutoffs this factor stays above one throughout the search.
+
+For the original rank-456, index-457 input, the first sufficient even
+size is 282. For rank 990, index 991, it is 588. In each case four times
+the SVP cutoff fits within the Approx-SVP cutoff, so the same calculation
+guarantees an Approx-band vector in the selected coordinates. The remote
+probes add 16 coordinates before running Hooiwagen. This gives an exact
+existence check and a smaller space to condition. Recovering the actual
+short vector remains the timed benchmark.
+
 For the saved rank-396 width-86 frame, the first sufficient even
 dimension was 114. The 128-row head selected for search had a
 certified squared-norm upper bound of 115,617,294,869. A further
