@@ -2,6 +2,25 @@
   "entries": [
     {
       "attribution": "Hooiwagen project",
+      "comparison": "strict",
+      "cutoff": "3458425184",
+      "entry_sha256": "72ac653cb1601fa0d2d2ce78316f679df3bc58f2a0f51e461b6258b859abe84a",
+      "file": "rank-58_index-118_seed-1.txt",
+      "hnf_sha": "e7803acf9611f2c3e2ea2df37cbb09ea95fcae3e94574c65ad3ec175bf775bcf",
+      "id": "72ac653cb1601fa0d2d2ce78316f679df3bc58f2a0f51e461b6258b859abe84a",
+      "ideal_use": "no",
+      "index": 118,
+      "link": "https://github.com/sashakolpakov/hooiwagen",
+      "method": "Hooiwagen exact integral Gram preparation and pruned integer triangular search",
+      "note": "Hooiwagen exact integral Gram preparation and pruned integer triangular search Hooiwagen project Squared norm 4239607.",
+      "q": "4239607",
+      "rank": 58,
+      "seed": 1,
+      "source_sha": "74dd48873ce83c8ee9e0bd55c574db1de67a5048632d2762714fbdb686644eb5",
+      "vector_sha256": "54132268dcb13cf56b0bd696af74176de369a5f5c3f6534710ed7aa1bc6d024f"
+    },
+    {
+      "attribution": "Hooiwagen project",
       "comparison": "vacant",
       "cutoff": "3263800939",
       "entry_sha256": "5bf59cd9f0bbc6b13b94b5c9dee4e987c59036e02ca90c925e977f7fc048cc79",
@@ -40,9 +59,10 @@
     }
   ],
   "files": {
-    "START-HERE.txt": "e4f48467ebeef383b4698d9f7d2c9337c7d7ed122c9fc5bbc004159db00f0d00",
+    "START-HERE.txt": "b811601feedeb764ceccacfe0275d3deeeff02d5d00ad1646b6bb41cb0e2093f",
     "rank-54_index-81_seed-14.txt": "2c471c974744f3ca529e6c31a5ddcdf92b2d77be83ab6f6724f7d733b16f761e",
-    "rank-56_index-87_seed-12.txt": "f1de3567a6aa542c676c43b83648365de1b7ac852cfddd3c9fa1fcc1827bb750"
+    "rank-56_index-87_seed-12.txt": "f1de3567a6aa542c676c43b83648365de1b7ac852cfddd3c9fa1fcc1827bb750",
+    "rank-58_index-118_seed-1.txt": "54132268dcb13cf56b0bd696af74176de369a5f5c3f6534710ed7aa1bc6d024f"
   },
   "format": "hooiwagen.darmstadt.submission-kit.v1"
 }

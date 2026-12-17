@@ -2,12 +2,13 @@
 
 [End-to-end Hooiwagen queue](STRICT-CAMPAIGN.csv) · [Historical method comparisons](HOOIWAGEN-ENTRIES.csv) · [Whole-list assessment](WHOLE-LIST.md) · [Every posting](ALL-POSTINGS.csv) · [Vacancies and replacements](HALL-DIMENSIONS.csv)
 
-6335 distinct signed vectors on 335 organizer inputs. 749 public organizer posting observations across 2 archived snapshots. 0 manual submission status events recorded.
+6336 distinct signed vectors on 335 organizer inputs. 749 public organizer posting observations across 2 archived snapshots. 0 manual submission status events recorded.
 
 ## End-to-end Hooiwagen Approx-SVP package
 
 | Rank | Index | Seed | Squared length | Largest eligible integer | Matched Approx-SVP listing | Signed vector |
 |---:|---:|---:|---:|---:|---|---|
+| 58 | 118 | 1 | 4,239,607 | 3,458,425,184 | No exact signed match in archived Approx-SVP postings | [Form text](vectors/118-1/4239607-54132268dcb13cf5.txt) |
 | 56 | 87 | 12 | 4,882,372 | 3,263,800,939 | No exact signed match in archived Approx-SVP postings | [Form text](vectors/87-12/4882372-f1de3567a6aa542c.txt) |
 | 54 | 81 | 14 | 4,785,856 | 2,989,639,548 | No exact signed match in archived Approx-SVP postings | [Form text](vectors/81-14/4785856-2c471c974744f3ca.txt) |
 
@@ -143,7 +144,7 @@ The shortest archived vector can be a credited reference or an above-cutoff rese
 | 56 | 87 | 20 | 2 | [4,370,292](vectors/87-20/4370292-ecd0e18f94606751.txt) | — |
 | 58 | 59 | 0 | 1 | [4,335,848](vectors/59-0/4335848-3bdf20a25a31821c.txt) | — |
 | 58 | 118 | 0 | 112 | [4,335,848](vectors/118-0/4335848-9f9e729487df4133.txt) | — |
-| 58 | 118 | 1 | 2 | [4,218,775](vectors/118-1/4218775-0f9764f917dcc766.txt) | [4,218,775](vectors/118-1/4218775-0f9764f917dcc766.txt) |
+| 58 | 118 | 1 | 3 | [4,218,775](vectors/118-1/4218775-0f9764f917dcc766.txt) | [4,218,775](vectors/118-1/4218775-0f9764f917dcc766.txt) |
 | 58 | 118 | 2 | 6 | [4,128,205](vectors/118-2/4128205-93068d2f4ac643ed.txt) | — |
 | 58 | 118 | 3 | 5 | [3,986,716](vectors/118-3/3986716-c798811402036c7f.txt) | [3,986,716](vectors/118-3/3986716-c798811402036c7f.txt) |
 | 58 | 118 | 4 | 6 | [4,184,342](vectors/118-4/4184342-c5572e5983229d77.txt) | — |

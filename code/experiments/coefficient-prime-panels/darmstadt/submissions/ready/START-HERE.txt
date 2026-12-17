@@ -20,6 +20,17 @@ The squared cutoff is the largest qualifying integer for the named input.
 The organizer determines admission. All lengths below use the original
 coefficient order. Decimal lengths are rounded to three decimal places.
 
+Rank 58 — rank-58_index-118_seed-1.txt
+Organizer status: No matched posting recorded
+Action: Check the live table before using this file.
+Index: 118    Random Seed: 1
+Squared norm: 4239607    Squared Approx cutoff: 3458425184    Length: 2059.031
+Uses the structure of ideal lattices: no
+Method: Hooiwagen exact integral Gram preparation and pruned integer triangular search
+Attribution: Hooiwagen project
+Organizer note: Hooiwagen exact integral Gram preparation and pruned integer triangular search Hooiwagen project Squared norm 4239607.
+Reference: https://github.com/sashakolpakov/hooiwagen
+
 Rank 56 — rank-56_index-87_seed-12.txt
 Organizer status: No matched posting recorded
 Action: Check the live table before using this file.
