@@ -20,6 +20,39 @@ The squared cutoff is the largest qualifying integer for the named input.
 The organizer determines admission. All lengths below use the original
 coefficient order. Decimal lengths are rounded to three decimal places.
 
+Rank 382 — rank-382_index-383_seed-0.txt
+Organizer status: No matched posting recorded
+Action: Check the live table before using this file.
+Index: 383    Random Seed: 0
+Squared norm: 152539995473    Squared Approx cutoff: 152919286782    Length: 390563.689
+Uses the structure of ideal lattices: yes
+Method: Hooiwagen exact original-hnf prefix preparation, projected block tours, and retained intermediate physical output
+Attribution: Hooiwagen project
+Organizer note: Hooiwagen project. Exact original-HNF prefix preparation, projected block tours, and retained intermediate physical output from the original organizer HNF. Final search stage 40.220 CPU seconds. Squared norm 152539995473. This vector meets the organizer cutoff.
+Reference: https://github.com/sashakolpakov/hooiwagen
+
+Rank 380 — rank-380_index-573_seed-0.txt
+Organizer status: No matched posting recorded
+Action: Check the live table before using this file.
+Index: 573    Random Seed: 0
+Squared norm: 141492654430    Squared Approx cutoff: 151242873387    Length: 376155.094
+Uses the structure of ideal lattices: yes
+Method: Hooiwagen exact original-hnf prefix preparation, projected block tours, and retained intermediate physical output
+Attribution: Hooiwagen project
+Organizer note: Hooiwagen project. Exact original-HNF prefix preparation, projected block tours, and retained intermediate physical output from the original organizer HNF. Final search stage 54.348 CPU seconds. Squared norm 141492654430. This vector meets the organizer cutoff.
+Reference: https://github.com/sashakolpakov/hooiwagen
+
+Rank 368 — rank-368_index-705_seed-0.txt
+Organizer status: No matched posting recorded
+Action: Check the live table before using this file.
+Index: 705    Random Seed: 0
+Squared norm: 130014504433    Squared Approx cutoff: 141981101313    Length: 360575.241
+Uses the structure of ideal lattices: yes
+Method: Hooiwagen exact hnf prefix extension, projected block tours, and retained intermediate physical output
+Attribution: Hooiwagen project
+Organizer note: Hooiwagen project. Exact HNF prefix extension, projected block tours, and retained intermediate physical output from the original organizer HNF. Final search stage 88.599 CPU seconds. Squared norm 130014504433. This vector meets the organizer cutoff.
+Reference: https://github.com/sashakolpakov/hooiwagen
+
 Rank 366 — rank-366_index-367_seed-0.txt
 Organizer status: No matched posting recorded
 Action: Check the live table before using this file.

@@ -115,6 +115,24 @@ witnesses under the entry cutoffs.
 | 356 / 537 / 0 | Approx-SVP | 127,983,758,168 | cutoff 132,708,302,918 | Vacancy fill |
 | 358 / 359 / 0 | Approx-SVP | 90,734,089,261 | cutoff 134,261,002,445 | Vacancy fill |
 | 366 / 367 / 0 | Approx-SVP | 131,094,452,048 | cutoff 140,460,566,361 | Vacancy fill |
+| 368 / 705 / 0 | Approx-SVP | 130,014,504,433 | cutoff 141,981,101,313 | Vacancy fill |
+| 380 / 573 / 0 | Approx-SVP | 141,492,654,430 | cutoff 151,242,873,387 | Vacancy fill |
+| 382 / 383 / 0 | Approx-SVP | 152,539,995,473 | cutoff 152,919,286,782 | Vacancy fill |
+
+The rank-368, rank-380 and rank-382 runs retained a qualifying physical
+snapshot and stopped their workers after checking the complete snapshot
+bases against the original HNF. On rank 368, exact preconditioning
+recovered a usable 294-row frame after a numerical failure. The
+successful chain later extended it to 328 coordinates. On ranks 380
+and 382, the runs extended 282-row frames to 318 and 302 rows. Both
+width-76 continuations started from the basis that produced the best
+above-cutoff word in their selected width-68 run. The qualifiers
+appeared at 519.10, 476.90 and 518.28 CPU seconds on their respective acquisition
+chains, excluding unsuccessful alternative branches and independent
+replay.
+[Rank-368 replay](rank368-705-0-observed/verified.json) ·
+[Rank-380 replay](rank380-573-0-observed/verified.json) ·
+[Rank-382 replay](rank382-383-0-observed/verified.json)
 
 The best returns at ranks 196, 198 and 220 use complete bases. An earlier
 rank-220 qualifier and the rank-222 qualifier came from the first 160

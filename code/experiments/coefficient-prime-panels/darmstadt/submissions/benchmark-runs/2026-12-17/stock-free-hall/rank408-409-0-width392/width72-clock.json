@@ -1,0 +1,11 @@
+{
+  "outer_cpu": 207.893451,
+  "outer_wall": 529.5221180832013,
+  "native_cpu": 204.436409,
+  "native_wall": 520.3129195417278,
+  "startup_and_wrapping_cpu": 3.450517000000019,
+  "startup_and_wrapping_wall": 9.202677416149527,
+  "result_sha": "d7d1f19a36f085bf1525a0c2d3ea2fc031663b0243787a4279684c9867581637",
+  "plan_sha": "1180ee79837888405f2fbc341094c282f845ab604bcb7293c59fb9c8d7310339",
+  "native_plan_sha": "17adcaa40f87d72606c98887aa26f73a41f723782770837c824b8bbac0041f18"
+}

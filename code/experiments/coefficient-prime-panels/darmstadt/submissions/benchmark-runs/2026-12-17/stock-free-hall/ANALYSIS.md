@@ -245,6 +245,40 @@ tours, with heuristic pruning in each projected window.
 [Native plan](rank408-409-0-width392/full408-native-plan.json) ·
 [Native trace](rank408-409-0-width392/full408-trace.log.gz)
 
+Another three tours at width 72 on the width-64 terminal frame reduced
+the best observed squared length to 361,836,681,602 in 207.89 additional
+CPU seconds including wrapping. The best terminal row was
+432,477,166,691. Scanning all single rotations of the saved improvements
+and terminal rows lowered the best grade to 359,674,687,623, still 2.06
+times the cutoff. The selected steps through width 72 took 985.36 CPU
+seconds, with independent validation measured separately.
+[Width-72 signed replay and clocks](rank408-409-0-width392/verified-width72.json) ·
+[Native trace](rank408-409-0-width392/width72-trace.log.gz)
+
+An integral half of two signed phases requires the phases to agree
+modulo two. At rank 408, a prime-conductor binary word can be normalized
+by choosing the even-weight representative of its complementary
+pair. The archived width-56, width-64 and width-72 banks supplied 1,266
+rows and checkpoints, giving 1,257 signed rotation orbits and 1,257
+binary rotation orbits. All parity matches were duplicate lifts of the
+same signed donor. The resulting halves were zero or already in a
+retained orbit. A wider parity-join test on this input needs additional
+donors or a correction that changes the parity class.
+[Exact parity-join coverage and timing](rank408-409-0-width392/parity-join-408.json) ·
+[Independent partition replay](rank408-409-0-width392/verified-parity-join-408.json)
+
+**Retain both the best observed frame and the terminal frame.**
+At rank 380, the two width-60 frames had starting squared grades
+242,863,172,592 and 281,300,710,167, respectively. Under the same
+three-tour width-68 schedule, they reached 194,696,394,913 and
+178,626,225,583. Each arm took about 97 CPU seconds. The frame from
+the latter observation then qualified at 141,492,654,430 in width
+76. On rank 382 the preserved width-68 frame also gave a qualifying
+width-76 return. The rank-380 comparison supports using both starting
+frames when the acquisition budget permits it.
+[Matched rank-380 receipts](rank380-573-0-observed/matched-restart.json) ·
+[Signed qualification](rank380-573-0-observed/verified.json)
+
 The rank-344 literal input qualified after increasing the support
 from 260 to 272. The original width-56 terminal frame returned
 130,651,738,699, 5.48% above the Approx cutoff. A complete phase

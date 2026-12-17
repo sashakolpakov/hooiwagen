@@ -53,6 +53,28 @@ The four archived pruning profiles all excluded the identified
 
 ## A result can be lost at hall routing
 
+For an Approx replacement on a fixture with SVP cutoff \(L\), the
+first eligible squared norm is \(L+1\). If the published leader has
+displayed score \(s\), a strict displayed improvement requires squared
+length at most \(s(s-1)\). Intersect that bound with the organizer
+Approx limit and the strict squared-norm comparison before spending
+any search time.
+
+The check covered 3,254 hall windows on 1,627 distinct organizer
+inputs. Ten extra inputs in the local register have empty Approx
+replacement bands. They occur at ranks 66, 72 and 80. Each of those
+dimensions still has another checked input with a nonempty band.
+A nonempty band identifies squared scores worth searching.
+[Frozen counts](fixture-windows-summary.json) ·
+[Per-input windows](fixture-windows.csv.gz) ·
+[Replay driver](fixture_windows.py)
+
+Run `python3 fixture_windows.py ARCHIVE_DIR OUTPUT_DIR` with the
+captured organizer archives named by rank, for example `408.zip`.
+The driver checks each original member against its archived hash and
+reads the published scores from the hall database. The saved CSV uses
+the hall database at registry revision `22c8facd`.
+
 On rank 52, index 53, seed 5, a new stock-free width-45 tour recovered
 the certified SVP minimum 3,154,590, improving the previously ready
 3,205,022 from this input. The width-52 continuation and a band-aware
@@ -145,6 +167,19 @@ It leaves the original band unresolved.
 [Frozen recipe and independent replay](rank78-79-21-band-trial/verified.json)
 
 ## A controlled change of basis
+
+At rank 384, index 485, seed zero, a width-30 run on the
+286-coordinate prefix reached its 500,000-swap guard and then failed
+with coefficient overflow. Applying the fraction-free Gram reduction
+at \(\delta=3/4\) to the same parent cost 68.236 CPU seconds. With the
+same width, reduction parameter, tour count and node allowance, the
+next width-30 run also reached its swap guard and then completed all
+five tours. Its signed row of squared norm 17,910,076,090,488 is an
+exact member of the original ideal, above the organizer cutoff
+154,172,951,052. The extra exact pass changed the initial frame and
+restored a usable endpoint. The original failure has no measured
+worker time.
+[Independent signed and exact-basis receipt](rank384-485-0-cold-native/independent-b30-signed.json)
 
 I isolated last coefficients 0, 1 and 2 in both published bases.
 Every slice hit 50 million visits without a physical return. In

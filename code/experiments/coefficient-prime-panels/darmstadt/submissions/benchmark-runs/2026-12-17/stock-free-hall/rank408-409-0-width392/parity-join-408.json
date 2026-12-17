@@ -1,0 +1,68 @@
+{
+  "source_sha": "16bc6c176dcb0a4fe41eea9c5826e1ee7600df99cce332944e8e15d16fe0e7ed",
+  "hnf_sha": "88b9996a411f30ee5c3f5e06f93c2750fbf3c51d496fe368087867b1e3ff2a7c",
+  "fixture": [
+    408,
+    409,
+    0
+  ],
+  "approx_cap": 174252958096,
+  "svp_cap": 28057068,
+  "banks": {
+    "p392-b56": {
+      "terminal": 392,
+      "logged": 25,
+      "proof_sha": "66edbb38c2d97b39c3bda8cdbca1a82a5e9fe96cb966540f09402e7f644604ea",
+      "hnf_sha": "88b9996a411f30ee5c3f5e06f93c2750fbf3c51d496fe368087867b1e3ff2a7c",
+      "terminal_sha": "8a16d43b7efd260acefaa0e90e54d3765709457effbc179c602e274575c97c18",
+      "trace_sha": "ee50d754cdb81075213a0d992bb6f49d38939235b1c44c256f383862799da3db"
+    },
+    "p408-b64": {
+      "terminal": 408,
+      "logged": 18,
+      "proof_sha": "41a3c698215ed6378bacea81562efee4f5c770c30d0a45e86404aa7f59ddd64d",
+      "hnf_sha": "88b9996a411f30ee5c3f5e06f93c2750fbf3c51d496fe368087867b1e3ff2a7c",
+      "terminal_sha": "7d83e93958922831c5e53f29f3d1c8c3f1b0123667c5763af980de5fcddf4d1a",
+      "trace_sha": "10772ef3422fbfdd443dc444abf6a91e30c2b43b596b67f30f2fb0d281430bc0"
+    },
+    "p408-b72": {
+      "terminal": 408,
+      "logged": 15,
+      "proof_sha": "21c5a53833ecdf5a28b00e4994d6be8298325fe3e90b6c7dfa2ca737b9c8a8dd",
+      "hnf_sha": "88b9996a411f30ee5c3f5e06f93c2750fbf3c51d496fe368087867b1e3ff2a7c",
+      "terminal_sha": "779304c1f83fb0e5dd1cf1c3b49ff04127094fb4c4de36c5a83359332105eb8a",
+      "trace_sha": "d139e3e0ed769d5af7ec690978d37df38e9d9d02e7348066a0551b92cdb0b6c2"
+    }
+  },
+  "counts": {
+    "retained_donor_occurrences": 1266,
+    "signed_rotation_donor_orbits": 1257,
+    "parity_orbits": 1257,
+    "zero_parities": 0,
+    "parity_orbits_by_distinct_donor_orbit_count": {
+      "1": 1257
+    },
+    "parity_fibers_with_distinct_donor_orbits": 0,
+    "matching_pairs_of_distinct_occurrences_mod_common_rotation": 12,
+    "pairs_from_same_exact_signed_orbit": 12,
+    "nontrivial_occurrence_pairs_mod_common_rotation": 0,
+    "nontrivial_distinct_donor_orbit_pairs_mod_common_rotation": 0,
+    "nontrivial_phase_pairs_before_dedup": 0,
+    "nontrivial_signed_phase_pairs_before_dedup": 0,
+    "graded_half_phases_mod_global_sign": 0,
+    "signed_half_phases": 0,
+    "svp_half_phases": 0,
+    "approx_half_phases": 0,
+    "outside_half_phases": 0,
+    "distinct_half_orbits": 0,
+    "new_half_orbits": 0,
+    "weighted_nontrivial_occurrence_pairs_by_bank": {}
+  },
+  "pairs": [],
+  "lowest_donor_rotation_q": 359674687623,
+  "best_half": null,
+  "best_new_half": null,
+  "prep_cpu": 34.751934000000006,
+  "elapsed_cpu": 34.75403,
+  "elapsed_wall": 86.04827370913699
+}

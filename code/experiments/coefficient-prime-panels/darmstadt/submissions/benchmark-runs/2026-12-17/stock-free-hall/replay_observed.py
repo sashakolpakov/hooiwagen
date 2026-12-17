@@ -34,7 +34,10 @@ def main():
     plan = json.loads(plan_wire)
     provenance = json.loads((case / "provenance.json").read_bytes())
     dimension, _, _, _, block, *_ = plan["parameters"]
-    leaf_path = ROOT / f"{plan['index']}-{plan['seed']}-b{block}-observed-d{dimension}.json"
+    default_name = f"{plan['index']}-{plan['seed']}-b{block}-observed-d{dimension}.json"
+    receipt_name = provenance.get("receipt_file", default_name)
+    assert receipt_name == Path(receipt_name).name
+    leaf_path = ROOT / receipt_name
     leaf_wire = leaf_path.read_bytes()
     leaf = json.loads(leaf_wire)
     raw = gzip.decompress((ROOT.parents[2] / "inputs" / (leaf["hnf_sha"] + ".hnf.gz")).read_bytes())
@@ -44,7 +47,12 @@ def main():
     assert digest(raw) == leaf["hnf_sha"] == plan["hnf"] == provenance["catalog_HNF_sha256"]
     assert digest(frame) == leaf["basis_sha"] and digest(trace) == leaf["trace_sha"]
     assert leaf["native_code_sha"] == plan["source_sha"]
-    assert leaf["native_binary_sha"] == plan["worker_sha"] and leaf["native_status"] == 0
+    assert leaf["native_binary_sha"] == plan["worker_sha"]
+    stopped_on_snapshot = leaf.get("observer_stop") == "exact qualifying snapshot"
+    if stopped_on_snapshot:
+        assert leaf["selected_snapshot"] == "physical_incumbent" and leaf["native_status"] in (0, -15)
+    else:
+        assert leaf["native_status"] == 0
 
     lines = raw.strip().splitlines()
     n, index, seed = map(int, lines[-2].split())
@@ -84,8 +92,10 @@ def main():
     assert remainder == 0 and t0 == answer["t0"]
 
     events, node_counts = [], []
-    observations = 0
-    for line in trace.decode().splitlines():
+    observations = None
+    complete_trace = trace if trace.endswith(b"\n") else trace.rsplit(b"\n", 1)[0]
+    assert complete_trace == trace or stopped_on_snapshot
+    for line in complete_trace.decode().splitlines():
         parts = line.split()
         if not parts:
             continue
@@ -103,12 +113,21 @@ def main():
             node_counts.append((int(parts[1]), int(parts[3]), int(parts[5])))
         elif parts[0] == "physical_observations":
             observations = int(parts[1])
-    assert [record[0] for record in node_counts] == list(range(1,tours+1))
-    assert observations > 0
+    completed_tours = [record[0] for record in node_counts]
+    if stopped_on_snapshot:
+        assert completed_tours == list(range(1, len(completed_tours)+1)) and len(completed_tours) <= tours
+    else:
+        assert completed_tours == list(range(1, tours+1))
+        assert observations is not None and observations > 0
     eligible = [event for event in events if event[4] == 1]
-    winner = min(eligible, key=lambda event:event[0])
-    assert winner == (q, answer["tour"], answer["window"], answer["event"], 1, row_index,
-                      answer["at_cpu"], answer["at_elapsed"], word[:d])
+    selected = (q, answer["tour"], answer["window"], answer["event"], 1, row_index,
+                answer["at_cpu"], answer["at_elapsed"], word[:d])
+    if stopped_on_snapshot:
+        assert selected in eligible
+        winner = selected
+    else:
+        winner = min(eligible, key=lambda event:event[0])
+        assert winner == selected
     assert 0 < answer["at_cpu"] < leaf["native_cpu"] <= leaf["full_cpu"]
     assert 0 < answer["at_elapsed"] < leaf["native_wall"] <= leaf["full_wall"]
 
@@ -119,6 +138,18 @@ def main():
         assert child["input_basis_sha"] == parent["basis_sha"] and child["parent_sha"] == parent["receipt_sha"]
     prior_cpu = sum(e["CPU"] for e in ancestry)
     prior_wall = sum(e["elapsed"] for e in ancestry)
+    handoff_cpu, handoff_wall = 0, 0
+    for entry in ancestry:
+        if "terminal_handoff" in entry:
+            frame_receipt = (ROOT / f"{entry['key']}.json").read_bytes()
+            assert digest(frame_receipt) == entry["receipt_sha"]
+            saved_handoff = json.loads(frame_receipt)
+            cpu, wall = entry["terminal_handoff"]
+            assert (cpu, wall) == (saved_handoff["terminal_handoff_cpu"], saved_handoff["terminal_handoff_wall"])
+            handoff_cpu += cpu
+            handoff_wall += wall
+    prior_cpu += handoff_cpu
+    prior_wall += handoff_wall
     first = eligible[0]
     verified = dict(rank=n,index=index,seed=seed,q=q,approx_q_max=large,svp_q_max=small,hnf_coefficient0=t0,
                     literal_hnf_sha=digest(raw),basis_sha=digest(frame),trace_sha=digest(trace),source_receipt_sha=digest(leaf_wire),
@@ -130,6 +161,15 @@ def main():
                     final_checked_stage=dict(cpu=leaf["full_cpu"],wall=leaf["full_wall"]),
                     selected_dependency_chain=dict(cpu=prior_cpu+leaf["full_cpu"],summed_elapsed=prior_wall+leaf["full_wall"]),
                     ancestry_clock_scope="recorded predecessor clocks; their receipt and basis hashes are listed in provenance")
+    if stopped_on_snapshot:
+        worker = verified.pop("complete_observed_worker")
+        worker.update(status=leaf["native_status"], reason=leaf["observer_stop"])
+        verified["observed_worker_before_stop"] = worker
+        verified["selected_observation_with_ancestry"] = dict(
+            cpu=prior_cpu+winner[6], summed_elapsed=prior_wall+winner[7],
+        )
+        if handoff_cpu or handoff_wall:
+            verified["separate_terminal_handoff"] = dict(cpu=handoff_cpu, wall=handoff_wall)
     print(json.dumps(verified, indent=2))
 
 
