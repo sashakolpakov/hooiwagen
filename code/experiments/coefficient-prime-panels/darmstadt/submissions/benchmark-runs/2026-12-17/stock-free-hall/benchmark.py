@@ -74,14 +74,14 @@ def lift(rows, old, new):
     return lifted
 
 
-def prepare(basis, support, worker, deadline):
+def prepare(basis, support, worker, deadline, metric=0):
     """Keep integral HNF addresses while revealing more modulus bits."""
     n, bits = support, basis.column[0].bit_length()
     original = basis.column[:n]
     shift = max(bits - 25, 0)
     column = [x >> shift for x in original]
     rows = [[value, *(int(j == i) for j in range(1, n))] for i, value in enumerate(column)]
-    header = f"{n} 3 4 0 0 500000\n".encode()
+    header = f"{n} 3 4 {metric} 0 500000\n".encode()
     accepted, trials = None, []
     step, consecutive = 25, 0
     while True:
@@ -159,6 +159,8 @@ def search(args, original, polynomial, frame, worker, deadline, report, other_ta
     n = original.rank
     support = args.support
     low, cap = report["target"]
+    if cap <= low:
+        return "empty requested norm band"
     cycle = original.index if cyclotomic(original.index) == (1,)*original.index else 0
     best = None
     for width in dict.fromkeys(min(w, support) for w in args.widths):
@@ -166,7 +168,7 @@ def search(args, original, polynomial, frame, worker, deadline, report, other_ta
             return "wall limit before next search stage"
         stage = args.output/f"width-{width}"
         stage.mkdir()
-        parameters = [support, n, 995, 1000, 0, width, args.tours, args.nodes, low, cap, cycle]
+        parameters = [support, n, 995, 1000, args.native_metric, width, args.tours, args.nodes, low, cap, cycle]
         padded = [list(map(int, line.split())) + [0]*(n-support) for line in frame.splitlines()]
         payload = (" ".join(map(str, parameters)) + "\n").encode() + frame_text(padded)
         code, terminal, trace, cpu, wall = execute([str(worker), str(stage.resolve())], deadline, payload)
@@ -247,20 +249,35 @@ def benchmark(args):
         args.support = basis.rank
     if not 2 <= args.support <= basis.rank:
         raise ValueError("The prefix support must be between two and the original rank")
+    polynomial = parse_vector(wire.strip().splitlines()[-1].decode())
+    args.native_metric = 0
+    if args.metric == "centered":
+        if args.support != basis.rank:
+            raise ValueError("The centered metric requires the complete physical frame")
+        if all(c == 1 for c in polynomial):
+            args.native_metric = 1
+        elif all(c == (-1)**i for i, c in enumerate(polynomial)):
+            args.native_metric = 2
+        else:
+            raise ValueError("The centered metric requires a prime or twice-prime conductor")
     targets = {"svp": (0, small), "approx": (small, basis.cutoff)}
     labels = tuple(targets) if args.hall == "both" else (args.hall,)
+    for label, limit in (("svp", args.svp_q_max), ("approx", args.approx_q_max)):
+        if limit is not None:
+            low, cap = targets[label]
+            targets[label] = low, min(cap, limit)
     if args.q_max is not None:
         if args.hall == "both":
             raise ValueError("A tightened cutoff requires one named hall")
         low, cap = targets[args.hall]
         targets[args.hall] = low, min(cap, args.q_max)
-    if any(not low < cap < 2**62 for low, cap in (targets[label] for label in labels)):
-        raise ValueError("The cutoff must leave a nonempty band within the worker range")
+    if any(not 0 <= cap < 2**62 for _, cap in (targets[label] for label in labels)):
+        raise ValueError("Cutoff outside the worker's integer range")
     args.output.mkdir(parents=True)
     report = dict(rank=basis.rank, index=basis.index, seed=basis.seed, input_sha256=basis.sha,
                   platform=dict(system=system(), machine=machine()), hall=args.hall,
                   organizer_svp_q_max=small, organizer_approx_q_max=basis.cutoff,
-                  support=args.support, budget_seconds=args.seconds, widths=args.widths,
+                  support=args.support, metric=args.metric, budget_seconds=args.seconds, widths=args.widths,
                   tours=args.tours, nodes_per_window=args.nodes, basis_source="provided" if args.basis else "cold HNF",
                   compiler=[], preparation=[], stages=[], qualifier=None)
     report["targets"] = {label: targets[label] for label in labels}
@@ -295,7 +312,7 @@ def benchmark(args):
 
         prep_cpu, prep_wall = cpu_time(), time.monotonic()
         if args.basis is None:
-            frame, stages, why = prepare(basis, args.support, workers["prepare"], deadline)
+            frame, stages, why = prepare(basis, args.support, workers["prepare"], deadline, args.native_metric)
             report["preparation"] = stages
         else:
             frame, why = wire_bytes(args.basis), None
@@ -308,7 +325,6 @@ def benchmark(args):
         else:
             report["initial_basis_sha256"] = digest(frame)
             (args.output/"initial.basis").write_bytes(frame)
-            polynomial = parse_vector(wire.strip().splitlines()[-1].decode())
             if len(labels) == 1:
                 report["target"] = targets[labels[0]]
                 report["outcome"] = search(args, basis, polynomial, frame, workers["observe"], deadline, report)
@@ -345,8 +361,11 @@ def main():
     parser.add_argument("output", type=Path)
     parser.add_argument("--hall", choices=("svp", "approx", "both"), default="svp")
     parser.add_argument("--q-max", type=int, help="Tighten the organizer squared cutoff")
+    parser.add_argument("--svp-q-max", type=int, help="Tighten the squared SVP cutoff")
+    parser.add_argument("--approx-q-max", type=int, help="Tighten the squared Approx-SVP cutoff")
     parser.add_argument("--expect-sha256", help="Require this SHA-256 of the uncompressed organizer HNF")
     parser.add_argument("--basis", type=Path, help="Use a verified full basis paid for before this run")
+    parser.add_argument("--metric", choices=("physical", "centered"), default="physical")
     parser.add_argument("--support", type=int, help="Use an initial coordinate prefix of this rank")
     parser.add_argument("--widths", type=int, nargs="+", default=[30, 42, 52, 64, 80, 92])
     parser.add_argument("--tours", type=int, default=3)

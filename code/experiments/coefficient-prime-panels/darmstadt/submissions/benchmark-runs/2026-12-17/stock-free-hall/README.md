@@ -98,11 +98,16 @@ what remains. The budget controls subprocess execution. Exact verification and
 writing the receipt can add elapsed time. With `--basis`, report the separately
 paid source of the supplied frame.
 
+For a full frame at prime or twice-prime conductor, `--metric centered`
+conditions the search in the redundant cyclic representation. Every returned
+word still passes the original coefficient-norm and membership checks.
+
 The output records the input and source hashes, budgets, setup, each hall's
 status, worker CPU and elapsed seconds, and any signed vector that passes the
 integer cutoff. A vector observed during the other hall's search keeps that
-search's provenance. Comparison with a current dimension leader is a separate
-registry step. A finite miss, arithmetic guard or wall limit gives no minimum
+search's provenance. The `--svp-q-max` and `--approx-q-max` options let you
+target a pinned leader directly. Compare verified words with the current
+standings in the registry. A finite miss, arithmetic guard or wall limit gives no minimum
 certificate. The rank-180 public report lists 4.3 days of reduction and 20.1 days
 of sieving on its own hardware. A speed comparison requires the same input,
 grade target and accounting for preparation. [SVP hall](https://www.latticechallenge.org/ideallattice-challenge/svphalloffame.php)
@@ -121,7 +126,9 @@ The sweep builds each worker once and checks the ZIP and HNF hashes before
 searching. Its first pass uses the full frame through rank 320 and a fixed
 initial coordinate prefix above rank 320. The reported support makes that
 restriction explicit. Reuse the same output directory and parameters to resume
-from saved receipts. `summary.json` updates after each fixture.
+from saved receipts. `summary.json` updates after each fixture. The [Linux run
+configuration](downloaded-30-run.json) pins the deployed wrappers, sources and
+worker build separately from the case receipts.
 
 | Rank / index / seed | Hall | Squared length | Reference squared length | Result |
 |---|---|---:|---:|---|
