@@ -24,20 +24,20 @@ Rank 56 — rank-56_index-87_seed-12.txt
 Organizer status: No matched posting recorded
 Action: Check the live table before using this file.
 Index: 87    Random Seed: 12
-Squared norm: 5999887    Squared Approx cutoff: 3263800939    Length: 2449.467
-Uses the structure of ideal lattices: yes
-Method: Hooiwagen exact integral Gram preparation followed by coefficient-phase search
+Squared norm: 4882372    Squared Approx cutoff: 3263800939    Length: 2209.609
+Uses the structure of ideal lattices: no
+Method: Hooiwagen exact integral Gram preparation and pruned integer triangular search
 Attribution: Hooiwagen project
-Organizer note: Hooiwagen exact integral Gram preparation followed by coefficient-phase search Hooiwagen project Squared norm 5999887.
+Organizer note: Hooiwagen exact integral Gram preparation and pruned integer triangular search Hooiwagen project Squared norm 4882372.
 Reference: https://github.com/sashakolpakov/hooiwagen
 
 Rank 54 — rank-54_index-81_seed-14.txt
 Organizer status: No matched posting recorded
 Action: Check the live table before using this file.
 Index: 81    Random Seed: 14
-Squared norm: 6079370    Squared Approx cutoff: 2989639548    Length: 2465.638
-Uses the structure of ideal lattices: yes
-Method: Hooiwagen exact integral Gram preparation followed by coefficient-phase search
+Squared norm: 4785856    Squared Approx cutoff: 2989639548    Length: 2187.660
+Uses the structure of ideal lattices: no
+Method: Hooiwagen exact integral Gram preparation and pruned integer triangular search
 Attribution: Hooiwagen project
-Organizer note: Hooiwagen exact integral Gram preparation followed by coefficient-phase search Hooiwagen project Squared norm 6079370.
+Organizer note: Hooiwagen exact integral Gram preparation and pruned integer triangular search Hooiwagen project Squared norm 4785856.
 Reference: https://github.com/sashakolpakov/hooiwagen

@@ -2,14 +2,14 @@
 
 [End-to-end Hooiwagen queue](STRICT-CAMPAIGN.csv) · [Historical method comparisons](HOOIWAGEN-ENTRIES.csv) · [Whole-list assessment](WHOLE-LIST.md) · [Every posting](ALL-POSTINGS.csv) · [Vacancies and replacements](HALL-DIMENSIONS.csv)
 
-6330 distinct signed vectors on 335 organizer inputs. 749 public organizer posting observations across 2 archived snapshots. 0 manual submission status events recorded.
+6335 distinct signed vectors on 335 organizer inputs. 749 public organizer posting observations across 2 archived snapshots. 0 manual submission status events recorded.
 
 ## End-to-end Hooiwagen Approx-SVP package
 
 | Rank | Index | Seed | Squared length | Largest eligible integer | Matched Approx-SVP listing | Signed vector |
 |---:|---:|---:|---:|---:|---|---|
-| 56 | 87 | 12 | 5,999,887 | 3,263,800,939 | No exact signed match in archived Approx-SVP postings | [Form text](vectors/87-12/5999887-9810d1e9601a4930.txt) |
-| 54 | 81 | 14 | 6,079,370 | 2,989,639,548 | No exact signed match in archived Approx-SVP postings | [Form text](vectors/81-14/6079370-6f37c3c37ef069bf.txt) |
+| 56 | 87 | 12 | 4,882,372 | 3,263,800,939 | No exact signed match in archived Approx-SVP postings | [Form text](vectors/87-12/4882372-f1de3567a6aa542c.txt) |
+| 54 | 81 | 14 | 4,785,856 | 2,989,639,548 | No exact signed match in archived Approx-SVP postings | [Form text](vectors/81-14/4785856-2c471c974744f3ca.txt) |
 
 ## Historical entries with designated halls
 
@@ -116,7 +116,7 @@ The shortest archived vector can be a credited reference or an above-cutoff rese
 | 54 | 81 | 11 | 2 | [4,036,896](vectors/81-11/4036896-1a75e73adad7cb3f.txt) | — |
 | 54 | 81 | 12 | 1 | [3,990,176](vectors/81-12/3990176-3efb90e182e78136.txt) | — |
 | 54 | 81 | 13 | 2 | [4,072,711](vectors/81-13/4072711-f8bd11686789bb27.txt) | — |
-| 54 | 81 | 14 | 4 | [3,955,005](vectors/81-14/3955005-dd81d946d7edd69d.txt) | [3,955,005](vectors/81-14/3955005-dd81d946d7edd69d.txt) |
+| 54 | 81 | 14 | 6 | [3,955,005](vectors/81-14/3955005-dd81d946d7edd69d.txt) | [3,955,005](vectors/81-14/3955005-dd81d946d7edd69d.txt) |
 | 54 | 81 | 15 | 1 | [3,766,478](vectors/81-15/3766478-caeacc7171a55bac.txt) | — |
 | 54 | 81 | 16 | 1 | [3,715,649](vectors/81-16/3715649-f87ca3d559971d53.txt) | — |
 | 54 | 162 | 0 | 1 | [3,765,423](vectors/162-0/3765423-2f9c442ac1e32fb3.txt) | — |
@@ -132,7 +132,7 @@ The shortest archived vector can be a credited reference or an above-cutoff rese
 | 56 | 87 | 9 | 2 | [4,234,601](vectors/87-9/4234601-f801ce9190da321c.txt) | — |
 | 56 | 87 | 10 | 39 | [4,219,594](vectors/87-10/4219594-f19c66e0fc2b4bbb.txt) | — |
 | 56 | 87 | 11 | 3 | [4,552,772](vectors/87-11/4552772-2f4ba45bd5df0c7f.txt) | — |
-| 56 | 87 | 12 | 6 | [3,998,714](vectors/87-12/3998714-d5887f50e3a0547e.txt) | [4,140,681](vectors/87-12/4140681-cee06f34d938bc64.txt) |
+| 56 | 87 | 12 | 8 | [3,998,714](vectors/87-12/3998714-d5887f50e3a0547e.txt) | [4,140,681](vectors/87-12/4140681-cee06f34d938bc64.txt) |
 | 56 | 87 | 13 | 3 | [3,618,324](vectors/87-13/3618324-2f77558374deda95.txt) | — |
 | 56 | 87 | 14 | 2 | [4,402,953](vectors/87-14/4402953-d4900ed41b8549fe.txt) | — |
 | 56 | 87 | 15 | 2 | [4,204,006](vectors/87-15/4204006-fc6d7abd7c64051e.txt) | — |
@@ -157,7 +157,7 @@ The shortest archived vector can be a credited reference or an above-cutoff rese
 | 58 | 118 | 12 | 3 | [4,028,988](vectors/118-12/4028988-ed9e081121683987.txt) | — |
 | 60 | 61 | 0 | 116 | [4,363,319](vectors/61-0/4363319-6e212b299a5ec071.txt) | — |
 | 60 | 93 | 0 | 88 | [4,060,916](vectors/93-0/4060916-e52ef80432d96d41.txt) | — |
-| 60 | 93 | 1 | 1 | [3,455,647](vectors/93-1/3455647-d9dc794ead066e46.txt) | [3,455,647](vectors/93-1/3455647-d9dc794ead066e46.txt) |
+| 60 | 93 | 1 | 2 | [3,455,647](vectors/93-1/3455647-d9dc794ead066e46.txt) | [3,455,647](vectors/93-1/3455647-d9dc794ead066e46.txt) |
 | 60 | 93 | 2 | 1 | [3,813,056](vectors/93-2/3813056-29e8aeeb667a6d97.txt) | — |
 | 60 | 93 | 3 | 1 | [4,256,262](vectors/93-3/4256262-afc9daeab258fc3e.txt) | — |
 | 60 | 93 | 4 | 1 | [4,234,369](vectors/93-4/4234369-8c7fb26d3f7c1536.txt) | — |

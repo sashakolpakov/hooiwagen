@@ -1,0 +1,16 @@
+{
+  "measured_source_and_binary_sha256": {
+    "proposal_ball.cpp": "3cc58a258a9da84df6909100ff73e64ee532faab3dcb7de491783af8293e28e8",
+    "proposal_ball": "7ff836717e6168f7d7a32dc459b12c8c96bd597af5388c1703b30b7935948f18",
+    "pruned_search.py": "321641bcff9933562340d5c0ba8377ca7c4de0476686084b8bf38a78d1058dda",
+    "gram_hnf.cpp": "3ba2294e9779a1874d72272398c4f5441af1276913e405ac3fd1565985822bbd",
+    "gram_hnf": "f966308484cc5da4b1755edba1b852d9f02c66a27b554b7e201f5c945a588331",
+    "search.py": "6a36befbbb94da2690813a653768b3f450f4c83198e10f55361c8504375ec0f9"
+  },
+  "replay_source_sha256": {
+    "proposal_ball.cpp": "91ae2c04c91a4b6bab012255c4f54dd25c0632176ed87d4072a00be13e243b95",
+    "propose.py": "b6de17e630605fdc322bdfadd6758ce590b3cd1f13620f53814bb48d2002d61b",
+    "gram_hnf.cpp": "3ba2294e9779a1874d72272398c4f5441af1276913e405ac3fd1565985822bbd",
+    "run.py": "5b1f605f401b667955b36eaae78e4fee1f9db57f79002c995ef8edc63279ccc5"
+  }
+}

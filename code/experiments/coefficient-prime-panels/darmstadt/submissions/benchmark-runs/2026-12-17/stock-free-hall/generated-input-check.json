@@ -1,0 +1,71 @@
+{
+  "generator": "Published organizer generator rebuilt with historical NTL",
+  "generator_sha256": "7db4981905dd25dc3e3508b449efeb3eca533ac869a870b07ee205d4662874a4",
+  "fixtures": [
+    {
+      "rank": 52,
+      "index": 53,
+      "seed": 5,
+      "hnf_sha256": "70dc3480de21c3f12755c2f2f974be20b0a1bb5c9515b13b2b3685f5158208af",
+      "argv": [
+        "--index",
+        "53",
+        "--seed",
+        "5"
+      ],
+      "wall_seconds": 0.03282012511044741
+    },
+    {
+      "rank": 54,
+      "index": 81,
+      "seed": 14,
+      "hnf_sha256": "9752ff68881057ad2ebe4da53cbe4304011d4c506b53caeaca81dc4c630ef73b",
+      "argv": [
+        "--index",
+        "81",
+        "--seed",
+        "14"
+      ],
+      "wall_seconds": 0.01959612499922514
+    },
+    {
+      "rank": 56,
+      "index": 87,
+      "seed": 12,
+      "hnf_sha256": "16f2d7390af6971b67d7fc5c119050d043f7e66d098117a97687f61001b275db",
+      "argv": [
+        "--index",
+        "87",
+        "--seed",
+        "12"
+      ],
+      "wall_seconds": 0.01053887465968728
+    },
+    {
+      "rank": 56,
+      "index": 87,
+      "seed": 1,
+      "hnf_sha256": "1d3b613d69680ba94615b693d5b07276cc33bb69ebb44cca2e2bd055569ac12a",
+      "argv": [
+        "--index",
+        "87",
+        "--seed",
+        "1"
+      ],
+      "wall_seconds": 0.01808579219505191
+    },
+    {
+      "rank": 60,
+      "index": 93,
+      "seed": 1,
+      "hnf_sha256": "cd78668ad8ee359fed295a131226939eeec3526f7349fdfc6c841c8a0c85a645",
+      "argv": [
+        "--index",
+        "93",
+        "--seed",
+        "1"
+      ],
+      "wall_seconds": 0.023039708379656076
+    }
+  ]
+}
