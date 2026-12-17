@@ -4,6 +4,8 @@
 
 Every archived result has its own signed coefficient file. A shorter vector adds an entry to the history. The repository also keeps the full organizer input, the exact squared norm, the first HNF expansion coefficient, method, attribution, a byte-for-byte source receipt and recorded organizer status. The catalog and signed files are portable between checkouts. Python 3.10 or later on macOS or Linux is sufficient.
 
+The `benchmark_trials` table includes completed Hooiwagen searches from their original inputs, including runs that returned zero qualifying vectors. Filter on `batch = 'hooiwagen-closed-ball'` for the measured CPU and elapsed time, signed return count and receipt for each case. For this batch, receipt paths are relative to the dated CSV and hashes cover the uncompressed bytes. [Per-input timing records](benchmark-runs/2026-12-17/hooiwagen-closed-ball.csv) · [Signed results and scoring scope](benchmark-runs/2026-12-17/hooiwagen-readouts/project-results.md)
+
 ## Every public entry and every dimension
 
 [Local standings, highest rank first](LOCAL-STANDINGS.csv) · [Credited results](Darmstadt-Credited-Review.zip) · [Alternate inputs](ALTERNATE-INPUTS.csv)

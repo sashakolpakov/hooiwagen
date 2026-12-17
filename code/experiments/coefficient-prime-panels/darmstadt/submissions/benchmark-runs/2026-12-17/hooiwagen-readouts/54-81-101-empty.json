@@ -1,0 +1,33 @@
+{
+  "key": [
+    54,
+    81,
+    101
+  ],
+  "hnf_sha": "c7aa8dea47f56ca1566a6ebec1083ca167af2044e3a168d8c39ab034bc28d020",
+  "public_display": 1937,
+  "squared_cap": 3750032,
+  "squared_minimum": null,
+  "signed_minima": [],
+  "all_returned": [],
+  "all_hnf_coefficients": [],
+  "cpu": 163.833711,
+  "wall": 260.70581800024956,
+  "generation": {
+    "cpu": 0.010991000000000029,
+    "wall": 0.014733124990016222,
+    "executable_sha": "7db4981905dd25dc3e3508b449efeb3eca533ac869a870b07ee205d4662874a4"
+  },
+  "kernel_nodes": 4219863254,
+  "source_sha": {
+    "closed_ball.cpp": "258950fa0e482d2d4213b93d4666781b1bf349b5f3aa822eb77affdd9c9412b0",
+    "count_panel.py": "31176fd4fdc606d1fec11ace68e639ae538152a16e340b971ddbf2c4603db7c9",
+    "public_forms.py": "e8f91a19a83da3d673e9b95ad119e86bae7bad5ce2c6e101230496691e92c0a2"
+  },
+  "binary_sha": "21106419f97148a25c8aa1bc272a6d2525ea49cef432097115e4de5d58a22965",
+  "receipt_sha": "72b467d5b5a90271e5cf75702e90862aaf3473d18c5b93c2ad7724db01a44031",
+  "basis_sha": "e42984b6f58da096748a754cc83af78e125e302a93f14150bd73f3b5c488d106",
+  "enumerator_input_sha": "57fc60311b370130e389ecc5cd44deb636da9208f14b503912c33ba15986bdd5",
+  "supplied_word": false,
+  "acquisition": "Hooiwagen published closed_ball.cpp with count_panel.py project worker"
+}

@@ -1,0 +1,40 @@
+{
+  "key": [
+    56,
+    87,
+    1
+  ],
+  "source_commit": "41ded2de6d6f9f44e180ed75c17cc561037bbda6",
+  "source_sha": {
+    "closed_ball.cpp": "258950fa0e482d2d4213b93d4666781b1bf349b5f3aa822eb77affdd9c9412b0",
+    "count_panel.py": "31176fd4fdc606d1fec11ace68e639ae538152a16e340b971ddbf2c4603db7c9",
+    "public_forms.py": "e8f91a19a83da3d673e9b95ad119e86bae7bad5ce2c6e101230496691e92c0a2"
+  },
+  "binary_sha": "21106419f97148a25c8aa1bc272a6d2525ea49cef432097115e4de5d58a22965",
+  "shared_compile_cpu": 0.645241,
+  "node_limit": 10000000000,
+  "hnf_sha": "1d3b613d69680ba94615b693d5b07276cc33bb69ebb44cca2e2bd055569ac12a",
+  "svp_cutoff": 4065116,
+  "cap": 3765540,
+  "public_leader": {
+    "rank": 56,
+    "conductor": 87,
+    "seed": 0,
+    "raw_q": 3767794,
+    "score": 1941,
+    "contestant": "Jean-Christophe Deneuville",
+    "solution": "https://www.latticechallenge.org/ideallattice-challenge/solution.php?id=99&filename=svphalloffame.txt"
+  },
+  "public_hall_rows": 1,
+  "retrospective_fixture": true,
+  "fixture_generation": null,
+  "organizer_online_receipt": null,
+  "outcome_sha": "876b36bc24492820e19544546e6d838b069534ad1c3c6d84274dc633d2a5252e",
+  "complete": false,
+  "recorded_cpu": 396.024458,
+  "recorded_wall": 670.0187537502497,
+  "error": "Command '['/Users/sasha/morerumor/research-audits/plan-cycle-20261215/plan-followthrough/leaderboard-campaign/hooiwagen-original-54/closed_ball']' returned non-zero exit status 1.",
+  "node_guard_explicit": false,
+  "retained_words_file": false,
+  "audit_cpu": 0.016683000000000003
+}

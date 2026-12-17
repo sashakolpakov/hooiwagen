@@ -111,7 +111,7 @@ def add_assessment(db, home, rows, captures, postings, review=()):
                 db.execute('INSERT INTO generator_samples VALUES(?,?,?)',
                            (r['hnf_sha256'],r['source_url'],r['observed_utc']))
     for measurement in sorted((home/'benchmark-runs').glob('*/*.csv')):
-        if measurement.name not in ('listed-164.csv', 'fresh-60.csv'):
+        if measurement.name not in ('listed-164.csv', 'fresh-60.csv', 'hooiwagen-closed-ball.csv', 'hooiwagen-phase.csv'):
             continue
         with measurement.open(encoding='utf-8', newline='') as stream:
             for r in csv.DictReader(stream):
@@ -121,7 +121,7 @@ def add_assessment(db, home, rows, captures, postings, review=()):
                     measurement.parent.name, r.get('batch','listed-164'),n,index,seed,r['status'],
                     int(r.get('scored_rows',r.get('returned_rows'))),
                     float(r['case_cpu_s'] if case_clock else r['solver_cpu_s']),
-                    'full case' if case_clock else 'solver',float(r['case_wall_s']),
+                    r.get('clock_scope', 'full case' if case_clock else 'solver'),float(r['case_wall_s']),
                     r['best_svp_band_q'] or None,r['best_approx_band_q'] or None,
                     r['hnf_sha256'],r['timing_member'],r['timing_sha256']))
     db.executemany('INSERT INTO active_captures VALUES(?,?,?)',

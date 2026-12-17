@@ -25,7 +25,7 @@ The official generator returned the archived input bytes for **5 additional hall
 
 | Hall | Posted entries beaten with a project vector in the same dimension | Of all postings, beaten on the identical index and seed |
 |---|---:|---:|
-| Approx-SVP | 29 | 9 |
+| Approx-SVP | 33 | 9 |
 | SVP | 11 | 2 |
 
 Both columns require that the project vector qualifies for the same hall as the posting. A dimension result can use another index or seed. Multiple postings may share a dimension. Each posting has one CSV row with its signed vector path, entrant, date, score and comparison results.
