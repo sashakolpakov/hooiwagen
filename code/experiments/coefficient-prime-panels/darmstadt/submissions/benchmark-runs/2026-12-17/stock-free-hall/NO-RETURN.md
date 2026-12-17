@@ -120,6 +120,16 @@ producing a frame. The exact adaptive lift later finished a verified
 the squared cutoff. That case separates the preparation problem from
 the remaining search problem.
 
+The rank-300 leader test illustrates a tighter selection target. The
+full-basis procedure returned 3,978,662,825 after 727.186 CPU seconds
+on its winning chain. The organizer Approx cap was 94,214,381,729,
+and the listed leader was 1,120,973,393. Validity in the Approx band
+therefore left a 3.55-fold squared-length gap to the record. The
+leader was already about 14.9 times the full-support volume ceiling.
+A tenfold geometric margin is a way to choose a next experiment.
+This fixture gives an observed miss despite having that margin.
+[Signed occupied-slot control](rank300-leader-control.json)
+
 In the held-out 316 and 324 chains, the initial phase scans consumed
 25.542 and 30.703 CPU seconds after the exact frame checks. They
 supplied no row operation to the next reducer. At 296, omitting the

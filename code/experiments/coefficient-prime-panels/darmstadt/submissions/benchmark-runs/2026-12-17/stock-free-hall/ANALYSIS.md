@@ -123,12 +123,12 @@ The same wider continuation also qualified at rank 294, conductor
 343. Its 221-coordinate frame returned 53,141,989,085 against a
 90,415,920,619 cutoff. The rank-294 run retains the initial
 432,843,721,902 and intermediate 133,691,590,545 grades. The rank-296,
-rank-306 and cached-preparation rank-316/324 repeats fill four further
+306, 310 and cached-preparation 316/324 repeats fill five further
 vacancies. At rank 54, preserving partial results after a basis change
 independently recovered an already certified minimum and improved the
 posted leader. The held-out rank-330 continuation crossed its
 cutoff after a near miss at width 48. The checked snapshot contains
-31 slots, 22 vacancy
+32 slots, 23 vacancy
 fills and nine leader replacements. [Campaign export](../../../STRICT-CAMPAIGN.csv) ·
 [Guard and continuation evidence](NO-RETURN.md)
 
