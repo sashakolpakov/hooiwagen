@@ -649,6 +649,25 @@
     {
       "attribution": "Hooiwagen project",
       "comparison": "strict",
+      "cutoff": "37661817178",
+      "entry_sha256": "7ef6ececdd7bf690f8699a3c297d9f49ccdad737b212690018350572d3b87646",
+      "file": "rank-190_index-191_seed-0.txt",
+      "hnf_sha": "289bba66500a20461f2a08a0058f179ecef24c0f0d200f1f33d19fda4b1b4bd0",
+      "id": "7ef6ececdd7bf690f8699a3c297d9f49ccdad737b212690018350572d3b87646",
+      "ideal_use": "yes",
+      "index": 191,
+      "link": "https://github.com/sashakolpakov/hooiwagen",
+      "method": "Hooiwagen integral gram preparation, projected block reduction by integral row insertion, and coefficient-phase search",
+      "note": "Hooiwagen project. Integral Gram preparation, projected block reduction by integral row insertion, and coefficient-phase search from the original organizer HNF. Final search stage 126.746 CPU seconds. Squared norm 114566261. This vector meets the organizer cutoff.",
+      "q": "114566261",
+      "rank": 190,
+      "seed": 0,
+      "source_sha": "466fa1e7657106a420d25ed7618823930a4751867661cb8d5ed9bd023c0e205e",
+      "vector_sha256": "1b0ae42fef037089dfe9a7c7c1e4d0794207b5fddc756cc3b5b8c9f254161105"
+    },
+    {
+      "attribution": "Hooiwagen project",
+      "comparison": "strict",
       "cutoff": "4515014139",
       "entry_sha256": "0f9bb3a2869f81b0fed76ab1a1d301bbef2c04ef427233a8f38f1d4811a1a072",
       "file": "rank-66_index-67_seed-24.txt",
@@ -781,7 +800,8 @@
     }
   ],
   "files": {
-    "START-HERE.txt": "d496b0ef9844e9efd4298b77198fa3efa999991217406f50f2777f3e000ff6ec",
+    "START-HERE.txt": "e31de4c0d155a02db4bd8c4d51575cdada8bcc26c5e40bc822dde45de4dc008e",
+    "rank-190_index-191_seed-0.txt": "1b0ae42fef037089dfe9a7c7c1e4d0794207b5fddc756cc3b5b8c9f254161105",
     "rank-196_index-394_seed-0.txt": "1e6000d7361c95f148c629e7ee5881f107c933f3dc738f8e752fcd41044f4969",
     "rank-198_index-398_seed-0.txt": "9f71b344f3a0faaba92043d30d7990492438f5ecf94537e85758113fcd9132a3",
     "rank-220_index-363_seed-0.txt": "9d4da152961a8d28a5b91f76ce16808035ce44f15b0dda359cf6f03bff1c8f14",

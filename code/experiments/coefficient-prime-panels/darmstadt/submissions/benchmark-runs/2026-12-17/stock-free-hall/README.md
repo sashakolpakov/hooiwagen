@@ -87,6 +87,7 @@ witnesses under the entry cutoffs.
 | 66 / 67 / 24 | Approx-SVP | 4,821,396 | public leader 4,831,396 | Leader replacement |
 | 70 / 71 / 2 | SVP | 5,029,780 | cutoff 5,038,280 | Vacancy fill |
 | 78 / 79 / 21 | SVP | 5,174,482 | public leader 5,386,912 | Leader replacement |
+| 190 / 191 / 0 | Approx-SVP | 114,566,261 | public leader 118,302,679 | Leader replacement |
 | 196 / 394 / 0 | Approx-SVP | 1,558,486,234 | cutoff 40,171,614,575 | Vacancy fill |
 | 198 / 398 / 0 | Approx-SVP | 1,928,781,085 | cutoff 40,878,499,038 | Vacancy fill |
 | 220 / 363 / 0 | Approx-SVP | 2,146,854,187 | cutoff 50,436,164,803 | Vacancy fill |
@@ -162,6 +163,17 @@ prefixes of lengths 168, 170, 171 and 179. Each signed vector is checked
 against the full original HNF. The stored hashes link each refinement to
 its input basis. The rank-70 and rank-78 reports include the final cyclic
 reconstruction.
+
+The rank-190 acquisition started from the original organizer HNF
+and a full exact Gram basis. Five successive projected stages
+increased the width from 34 to 90. Width 78 returned 122,275,000,
+above the replacement target. The width-90 endpoint gave 114,756,530
+in the ordinary coordinates, and rotating by \(X^{10}\) gave
+114,566,261. The signed result improves the published squared
+length by 3.16%, with displayed scores 10,704 and 10,877. The
+selected chain took 353.29 CPU seconds including preparation and
+phase readout.
+[Independent signed replay](rank190-191-0-leader/independent-signed.json)
 
 ```sh
 c++ -O3 -std=c++17 gram_fast.cpp -o /tmp/hooiwagen-gram-fast

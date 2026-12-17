@@ -397,6 +397,14 @@ The bounds leave shorter vectors possible.
 
 [All 36 checked stages and their clock scope](leader-repeat-100-140/verified.json)
 
+At rank 190, width 78 returned 122,275,000 and width 90
+reduced the best basis-row square to 114,756,530, below the
+posted leader of 118,302,679. The final rotation lowered it
+by a further 0.17% to 114,566,261. This run crossed the target
+during basis conditioning, with a smaller gain from the exact
+ideal-specific readout.
+[Rank-190 acquisition trace](rank190-191-0-leader/independent-signed.json)
+
 ## Follow-up tests
 
 1. **Choose the support against the target.** Compare smaller and
