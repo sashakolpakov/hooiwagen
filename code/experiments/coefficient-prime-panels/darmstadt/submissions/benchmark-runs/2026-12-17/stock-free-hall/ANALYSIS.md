@@ -122,9 +122,13 @@ other donor banks remain open.
 The same wider continuation also qualified at rank 294, conductor
 343. Its 221-coordinate frame returned 53,141,989,085 against a
 90,415,920,619 cutoff. The rank-294 run retains the initial
-432,843,721,902 and intermediate 133,691,590,545 grades. Together the
-four entries bring the checked snapshot to 25 slots, with 17 vacancy
-fills and eight leader replacements. [Campaign export](../../../STRICT-CAMPAIGN.csv)
+432,843,721,902 and intermediate 133,691,590,545 grades. The rank-296,
+rank-306 and cached-preparation rank-316/324 repeats fill four further
+vacancies. At rank 54, preserving partial results after a basis change
+independently recovered an already certified minimum and improved the
+posted leader. The checked snapshot contains 30 slots, 21 vacancy
+fills and nine leader replacements. [Campaign export](../../../STRICT-CAMPAIGN.csv) ·
+[Guard and continuation evidence](NO-RETURN.md)
 
 ## Exact improvements to the pipeline
 
@@ -172,6 +176,17 @@ every word and recipe. Phase-only CPU fell from 1.533 to 0.009 s at rank
 rank 292. Construction of the three bases is outside these clocks.
 [Exact readout](phase_forms.py) · [Frame comparison](phase-comparison.json) ·
 [Comparison command](phase_comparison.py)
+
+For conductor \(p^k\), put \(b=p^{k-1}\). Each of the \(b\) residue
+classes modulo \(b\) carries an all-ones relation. A common phase
+chooses a consecutive omitted block of length \(b\). For omitted
+entry \(t\) in a class of sum \(S_j\), add \(pt^2-2S_jt\) to the raw
+squared sum. A sliding sum over that block evaluates every common
+phase in linear work per relative phase. On the rank-294 \(7^3\)
+fixture, all 221 words and recipes agreed with the general reader.
+Phase CPU fell from 8.023 to 5.130 seconds.
+[Prime-power readout](prime_power_phase.py) ·
+[Original-frame comparison](prime-power-frame-comparison.json)
 
 **Size the next section for a measured quality margin.** For the two
 original rank-512/1,024 seed-zero inputs, the elementary volume test

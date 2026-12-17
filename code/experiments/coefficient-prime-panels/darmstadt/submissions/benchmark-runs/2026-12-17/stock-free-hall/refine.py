@@ -40,22 +40,27 @@ def run(args):
     reduced=[list(map(int,s.split())) for s in process.stdout.splitlines()]
     assert len(reduced)==m and abs(fmpz_mat(reduced).det())==original.column[0]
     base=[row+[0]*(n-m) for row in reduced]
-    for row in base:original.verify(row)
+    checked=[original.verify(row) for row in base]
     prep=elapsed_cpu()-started
     best={}
     for j,row in enumerate(base):
-        word,recipe=phase(row,polynomial,index)
-        q,t0=original.verify(word)
+        if args.prepare_only:
+            word,recipe=row,['rotate',0]
+            q,t0=checked[j]
+        else:
+            word,recipe=phase(row,polynomial,index)
+            q,t0=original.verify(word)
         hall=('SVP' if q<=parent['svp_q_max'] else 'Approx-SVP') if q<=parent['approx_q_max'] else 'outside'
         if hall not in best or q<best[hall]['q']:
             best[hall]=dict(q=q,word=word,t0=t0,recipe=recipe,row=j,
-                            donor_q=sum(x*x for x in row))
+                            donor_q=checked[j][0])
     args.output.with_suffix('.basis').write_bytes(process.stdout)
     report=dict(rank=n,index=index,seed=seed,hnf_sha=original.sha,metric=metric,basis_rank=m,
         approx_q_max=parent['approx_q_max'],svp_q_max=parent['svp_q_max'],basis_absdet=int(original.column[0]),
         basis_sha=digest(process.stdout),basis_stats=process.stderr.decode().strip(),parent_sha=digest(p.read_bytes()),
         input_basis_sha=digest(wire),delta=args.delta,prep_cpu=prep,full_cpu=elapsed_cpu()-started,
-        full_wall=time.monotonic()-wall,best=best,native_code_sha=digest((HERE/(program+'.cpp')).read_bytes()),
+        full_wall=time.monotonic()-wall,best=best,phase_scanned=not args.prepare_only,
+        native_code_sha=digest((HERE/(program+'.cpp')).read_bytes()),
         native_binary_sha=digest(args.worker.read_bytes()),block=args.block,tours=args.tours if args.block else None,
         nodes_per_block=args.nodes if args.block else None,deep=args.deep if args.fast else None,
         gram_fast_sha=digest((HERE/'gram_fast.cpp').read_bytes()) if args.block else None)
@@ -78,6 +83,8 @@ if __name__=='__main__':
     p.add_argument('--block',type=int)
     p.add_argument('--tours',type=int,default=2)
     p.add_argument('--nodes',type=int,default=100000)
+    p.add_argument('--prepare-only',action='store_true',
+                   help='save the checked frame and raw-row grades without reading phases')
     a=p.parse_args()
     if not a.fast and not a.block:
         p.error('Select --fast or --block')

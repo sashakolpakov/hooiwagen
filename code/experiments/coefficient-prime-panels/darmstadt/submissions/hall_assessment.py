@@ -284,6 +284,8 @@ def add_stock_free_trials(db, home):
                     'Approx-SVP': min((q for q in words if prep['svp_q_max'] < q <= prep['approx_q_max']), default=None),
                 }
                 cpu, wall, scope = data['CPU'], data['wall'], 'pruned search only'
+                if 'outer_suffix' in data:
+                    scope = 'guarded exact suffix fiber and signed-return checks'
                 status = 'signed return' if words else 'no signed return in bounded search'
                 scored = len(words)
             else:
@@ -299,6 +301,10 @@ def add_stock_free_trials(db, home):
                         raise ValueError(f'Missing or wrong refinement parent for {path}')
                     scope = 'basis refinement and phase search'
                 status = 'completed phase search'
+                if data.get('phase_scanned') is False:
+                    scope = ('basis refinement and raw-row checks' if 'parent_sha' in data
+                             else 'HNF preparation and raw-row checks')
+                    status = 'checked frame with phase readout deferred'
 
             db.execute('INSERT INTO benchmark_trials VALUES(?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)', (
                 root.parent.name, 'hooiwagen-stock-free/'+path.stem,rank,index,seed,status,scored,

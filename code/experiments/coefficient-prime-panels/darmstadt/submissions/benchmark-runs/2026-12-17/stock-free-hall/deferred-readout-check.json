@@ -1,0 +1,20 @@
+{
+  "comparison": {
+    "rank": 296,
+    "index": 447,
+    "seed": 0,
+    "hnf_sha": "603fae0d4f7fa842fb7ff6de744de2c5042c92f834e1fd7869ba34f24c2c6286",
+    "input_basis_sha": "0216d7b7d68ff950738357347e1c90aa9e7504d34b436c055033e95ce43ea065",
+    "basis_sha": "26b099c1caacb7ec0c5a573886d762db4c0319eebd6fa0f9103d9a61124e0422",
+    "native_binary_sha": "4810cae40695574971e8675753fba4b48d0e8305dbf53af7a98a8dd987015e20",
+    "block": 32,
+    "tours": 1,
+    "nodes_per_block": 140000,
+    "output_q": {
+      "outside": 425031354739
+    },
+    "with_readout_cpu": 15.970416000000004,
+    "without_readout_cpu": 15.905231,
+    "scope": "Two identical paid refinement inputs. The parent phase evidence was omitted in the second copy. Both refinements ran their own final phase scans."
+  }
+}

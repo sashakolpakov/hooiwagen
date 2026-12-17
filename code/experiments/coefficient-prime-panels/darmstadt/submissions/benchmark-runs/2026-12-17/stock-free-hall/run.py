@@ -13,6 +13,7 @@ import time
 from flint import fmpz_mat
 import numpy as np
 from phase_forms import negacyclic_phase, omitted_coordinate_phase
+from prime_power_phase import block_phase
 
 HERE = Path(__file__).resolve().parent
 for directory in HERE.parents:
@@ -38,6 +39,16 @@ def phase(row, polynomial, order):
         return omitted_coordinate_phase(row)
     if order == 2*(degree+1) and coefficients == [(-1)**j for j in range(degree+1)]:
         return omitted_coordinate_phase(row, twice=True)
+    for twice, base_order in ((False, order), (True, order//2)):
+        if twice and order % 2:
+            continue
+        stride = base_order - degree
+        if not 1 < stride <= degree or degree % stride:
+            continue
+        expected = [((-1)**j if twice else 1) if j % stride == 0 else 0
+                    for j in range(degree+1)]
+        if coefficients == expected:
+            return block_phase(row, stride, twice)
     return phase_general(row, polynomial, order)
 
 
@@ -117,22 +128,26 @@ def run(args):
     if abs(int(fmpz_mat(rows).det())) != original.column[0]:
         raise ValueError('Reducer did not preserve the determinant')
     rows = [row+[0]*(n-dimension) for row in rows]
-    scores = [original.verify(row)[0] for row in rows]
+    checked = [original.verify(row) for row in rows]
     prep_cpu = cpu()-started
     short = svp_limit(n,original.column[0])
     answers = {}
     for i,row in enumerate(rows):
-        word,recipe = phase(row,polynomial,original.index)
-        q,t0 = original.verify(word)
+        if args.prepare_only:
+            word,recipe = row,['rotate',0]
+            q,t0 = checked[i]
+        else:
+            word,recipe = phase(row,polynomial,original.index)
+            q,t0 = original.verify(word)
         hall = 'SVP' if q <= short else 'Approx-SVP' if q <= original.cutoff else 'outside'
         if hall not in answers or q < answers[hall]['q']:
-            answers[hall] = dict(q=q,word=word,t0=t0,row=i,donor_q=scores[i],recipe=recipe)
+            answers[hall] = dict(q=q,word=word,t0=t0,row=i,donor_q=checked[i][0],recipe=recipe)
     args.output.with_suffix('.basis').write_bytes(process.stdout)
     result = dict(index=original.index,seed=original.seed,rank=n,hnf_sha=original.sha,delta=args.delta,
                   approx_q_max=original.cutoff,svp_q_max=short,basis_absdet=original.column[0],
-                  basis_sha=digest(process.stdout),basis_min_q=min(scores),basis_cpu=prep_cpu,
+                  basis_sha=digest(process.stdout),basis_min_q=min(q for q,_ in checked),basis_cpu=prep_cpu,
                   basis_stats=process.stderr.decode().strip(),full_cpu=cpu()-started,
-                  full_wall=time.monotonic()-wall,best=answers,
+                  full_wall=time.monotonic()-wall,best=answers,phase_scanned=not args.prepare_only,
                   native_code_sha=digest((HERE/args.source).read_bytes()),
                   native_binary_sha=digest(args.reducer.read_bytes()),replay_source_sha=digest(Path(__file__).read_bytes()))
     args.output.write_text(json.dumps(result,indent=2)+'\n')
@@ -147,6 +162,8 @@ def main():
     parser.add_argument('--timeout',type=float,default=420)
     parser.add_argument('--centered',action='store_true')
     parser.add_argument('--prefix',type=int)
+    parser.add_argument('--prepare-only',action='store_true',
+                        help='save the checked frame and raw-row grades without reading phases')
     parser.add_argument('--source',choices=['gram_hnf.cpp','gram_lazy.cpp','gram_centered.cpp'])
     args=parser.parse_args()
     if args.source is None:

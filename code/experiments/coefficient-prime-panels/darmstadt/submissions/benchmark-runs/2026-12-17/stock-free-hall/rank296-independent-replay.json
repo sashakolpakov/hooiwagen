@@ -1,0 +1,16 @@
+{
+  "fixture_sha256": "603fae0d4f7fa842fb7ff6de744de2c5042c92f834e1fd7869ba34f24c2c6286",
+  "basis_sha256": "1cd1bc3188fbb961986064f2334ba595d472e58de1dca2acea991f0f94c9c886",
+  "receipt_sha256": "691b4626030bd18d28b48ce3825e294365f28b9bb780d1bc74b3dfc0bb5893c2",
+  "original_hnf_coefficient": -107018,
+  "svp_cutoff": 20500782,
+  "approx_cutoff": 91860274411,
+  "q": 66628498659,
+  "support_rank": 222,
+  "support_volume_upper_q": 5706407354,
+  "recipe": [
+    "rotate",
+    0
+  ],
+  "catalog_member": "ideallatticedim296index447seed0.txt"
+}
