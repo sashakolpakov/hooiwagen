@@ -256,13 +256,18 @@ def selections(rows,policy):
     return sorted(out.values(),key=lambda r:-r['rank'])
 
 
+def observed_hall(obs):
+    hall = obs.get('review_hall')
+    return 'Approx-SVP' if hall == 'Approx' else hall
+
+
 def queue_choices(rows, selected):
     chosen = {(r['rank'], 'Approx-SVP'): r for r in selected}
     for r in rows:
         for obs in r['observations']:
             if obs['disposition'] != 'candidate' or not obs.get('review_hall'):
                 continue
-            hall = 'Approx-SVP' if obs['review_hall'] == 'Approx' else obs['review_hall']
+            hall = observed_hall(obs)
             if hall == 'Approx-SVP' and int(r['q']) > int(r['cutoff']):
                 continue
             key = r['rank'], hall
@@ -393,8 +398,67 @@ def report(home,rows,selected,events,postings):
         item = min(qualified,key=lambda r:(int(r['q']),r['id'])) if qualified else None
         link = lambda r:f"[{int(r['q']):,}]({vecfile(r)})"
         lines.append(f'| {rank} | {index} | {seed} | {len(bank)} | {link(best)} | {link(item) if item else "—"} |')
-    lines.extend(['','[Comparison with archived standings](STANDINGS.md) · [All signed entries and source observations](catalog.jsonl) · [SQLite database](entries.sqlite3) · [Usage and verification](README.md)',''])
+    lines.extend(['','[Pending manual review package for both halls](Darmstadt-Review.zip) · [Comparison with archived standings](STANDINGS.md) · [All signed entries and source observations](catalog.jsonl) · [SQLite database](entries.sqlite3) · [Usage and verification](README.md)',''])
     atomic(home/'INDEX.md','\n'.join(lines).encode())
+
+
+def latest_postings(captures, postings):
+    return {hall: [p for p in postings if p['hall'] == hall and p['snapshot_sha'] == capture[1]]
+            for hall, capture in captures.items()}
+
+
+def compare_in_hall(row, hall, latest):
+    score = (isqrt(4 * int(row['q'])) + 1) // 2
+    dimension = [p for p in latest.get(hall, []) if p['rank'] == row['rank']]
+    fixture = [p for p in dimension if (p['idx'], p['seed']) == (row['index'], row['seed'])]
+    matched = next((p for p in fixture if p['vector_sha'] == row['vector_sha']), None)
+    if matched:
+        outcome = 'listed'
+    elif hall not in latest:
+        outcome = 'unknown'
+    elif not dimension:
+        outcome = 'vacant'
+    elif all(int(row['q']) < int(p['q']) and score < p['score'] for p in dimension):
+        outcome = 'strict'
+    else:
+        outcome = 'other'
+    return outcome, score, dimension, fixture, matched
+
+
+def pending_review(home, rows, selected, captures, postings, events):
+    latest = latest_postings(captures, postings)
+    history = {e['id'] for e in events}
+    published = {(p['idx'], p['seed'], p['vector_sha']) for p in postings}
+    manual_ids = {r['id'] for r in selected}
+    pending = {}
+    for (_, hall), r in queue_choices(rows, selected).items():
+        outcome, _, dimension, _, _ = compare_in_hall(r, hall, latest)
+        if outcome not in ('vacant', 'strict'):
+            continue
+        observations = [o for o in r['observations']
+                        if (observed_hall(o) == hall
+                            or (not o.get('review_hall') and r['id'] in manual_ids and hall == 'Approx-SVP'))]
+        obs = candidate(dict(r, observations=observations))
+        if not obs:
+            continue
+        text = (home / vecfile(r)).read_text()
+        opposite_sha = digest(vector_text([-x for x in parse_vector(text)]).encode())
+        signs = (r['vector_sha'], opposite_sha)
+        if any((r['index'], r['seed'], sha) in published or entry_id(r['hnf_sha'], sha) in history for sha in signs):
+            continue
+        # The organizer accepts one physical vector through a single form for both halls.
+        key = r['index'], r['seed'], min(signs)
+        if key in pending and pending[key]['hall'] == 'SVP':
+            continue
+        form_note = obs.get('form_note') or f"{obs['method']} {obs['attribution']} Squared norm {r['q']}."
+        _, snapshot_sha, observed = captures[hall]
+        entry = {**r, **obs}
+        entry.update(note=form_note, evidence_note=obs['note'], source_observed=obs.get('observed'),
+                     vector_text=text, hall=hall, observed=observed, snapshot_sha=snapshot_sha,
+                     comparison=outcome, best_q=str(min(int(p['q']) for p in dimension)) if dimension else None,
+                     best_score=min((p['score'] for p in dimension), default=None))
+        pending[key] = entry
+    return list(pending.values())
 
 
 def standings_report(home, rows, selected, captures, postings):
@@ -411,8 +475,8 @@ def standings_report(home, rows, selected, captures, postings):
         return (f"[{public_q:,}]({shortest['url']}) / [{best_score['score']:,}]({best_score['url']}) "
                 f"({result(q, public_q)} q, {result(score, best_score['score'])} score)")
 
-    latest = {}
-    lines = ['# Darmstadt standings comparison', '',
+    latest = latest_postings(captures, postings)
+    lines = ['# Darmstadt standings comparison', '', '[Download the pending two-hall review package](Darmstadt-Review.zip)', '',
              'Each public comparison uses the lowest exact squared length (q) and lowest displayed '
              'score in the indicated hall at its latest archived capture. A local score is the Euclidean '
              'length rounded to the nearest integer. Lower, equal and higher describe the local result. '
@@ -420,7 +484,6 @@ def standings_report(home, rows, selected, captures, postings):
     for hall in ('SVP', 'Approx-SVP'):
         if hall in captures:
             _, sha, observed = captures[hall]
-            latest[hall] = [p for p in postings if p['hall'] == hall and p['snapshot_sha'] == sha]
             lines.append(f"- {hall} · [{observed}](snapshots/{sha}.json.gz) · {len(latest[hall])} postings")
         else:
             lines.append(f"- {hall} · No hall capture")
@@ -431,7 +494,7 @@ def standings_report(home, rows, selected, captures, postings):
     for r in rows:
         for obs in r['observations']:
             if obs['disposition'] == 'research' and obs.get('review_hall'):
-                hall = 'Approx-SVP' if obs['review_hall'] == 'Approx' else obs['review_hall']
+                hall = observed_hall(obs)
                 credit = obs['attribution'].replace('|', r'\|').replace('\n', ' ')
                 if obs['link']:
                     credit = f"[{credit}]({obs['link']})"
@@ -447,23 +510,13 @@ def standings_report(home, rows, selected, captures, postings):
                       '|---|---:|---|---|---|---|---|' + ('---|' if with_credit else '')])
         for hall, r, credit in sorted(items, key=lambda x: (x[0], x[1]['rank'], int(x[1]['q']), x[1]['id'])):
             q = int(r['q'])
-            score = (isqrt(4*q) + 1) // 2
+            outcome, score, rank_pool, fixture_pool, matched = compare_in_hall(r, hall, latest)
             dimension = fixture_best = 'No hall capture'
             status = 'Unknown'
-            outcome = 'other'
             if hall in latest:
-                rank_pool = [p for p in latest[hall] if p['rank'] == r['rank']]
-                fixture_pool = [p for p in rank_pool if (p['idx'], p['seed']) == (r['index'], r['seed'])]
                 dimension = comparison(rank_pool, q, score)
                 fixture_best = comparison(fixture_pool, q, score)
-                matched = next((p for p in fixture_pool if p['vector_sha'] == r['vector_sha']), None)
                 status = f"[Listed #{matched['position']}]({matched['url']})" if matched else 'No signed match'
-                if matched:
-                    outcome = 'listed'
-                elif not rank_pool:
-                    outcome = 'vacant'
-                elif all(q < int(p['q']) and score < p['score'] for p in rank_pool):
-                    outcome = 'strict'
             if not with_credit:
                 counts[hall,outcome] += 1
             details.append(f"| {hall} | {r['rank']} | {r['index']} / {r['seed']} | [{q:,}]({vecfile(r)}) / "
@@ -473,13 +526,13 @@ def standings_report(home, rows, selected, captures, postings):
                   '|---|---:|---:|---:|---:|'])
     for hall in ('SVP','Approx-SVP'):
         lines.append(f"| {hall} | {counts[hall,'strict']} | {counts[hall,'vacant']} | "
-                     f"{counts[hall,'listed']} | {counts[hall,'other']} |")
+                     f"{counts[hall,'listed']} | {counts[hall,'other'] + counts[hall,'unknown']} |")
     lines.extend(details)
     atomic(home/'STANDINGS.md', ('\n'.join(lines) + '\n').encode())
 
 
 def refresh(home):
-    from exporter import export_kit
+    from exporter import export_kit, export_review_kit
     rows = load_rows(home/LEDGER)
     from campaign import posting_events
     events = load_rows(home/EVENTS)
@@ -529,6 +582,7 @@ def refresh(home):
         data.append(dict(r,**{**chosen,'note':chosen.get('form_note') or chosen['note']},
                          organizer_status=status,vector_text=(home/vecfile(r)).read_text()))
     export_kit(data,home/'ready',home/'Darmstadt-Approx-SVP.zip')
+    export_review_kit(pending_review(home, rows, selected, captures, postings, events), home/'Darmstadt-Review.zip')
     make_database(home,rows,events,postings)
     report(home,rows,selected,events,postings)
     standings_report(home, rows, selected, captures, postings)

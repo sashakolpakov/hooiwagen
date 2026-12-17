@@ -197,4 +197,4 @@ The shortest archived vector can be a credited reference or an above-cutoff rese
 | 1024 | 2048 | 0 | 142 | [33,715,925,071,433,049,071](vectors/2048-0/33715925071433049071-a6f336c94ed9fa05.txt) | — |
 | 1024 | 2048 | 1 | 130 | [33,272,215,304,152,020,619](vectors/2048-1/33272215304152020619-078639fa6345a0d7.txt) | — |
 
-[Comparison with archived standings](STANDINGS.md) · [All signed entries and source observations](catalog.jsonl) · [SQLite database](entries.sqlite3) · [Usage and verification](README.md)
+[Pending manual review package for both halls](Darmstadt-Review.zip) · [Comparison with archived standings](STANDINGS.md) · [All signed entries and source observations](catalog.jsonl) · [SQLite database](entries.sqlite3) · [Usage and verification](README.md)

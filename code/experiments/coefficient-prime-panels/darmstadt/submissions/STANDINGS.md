@@ -1,5 +1,7 @@
 # Darmstadt standings comparison
 
+[Download the pending two-hall review package](Darmstadt-Review.zip)
+
 Each public comparison uses the lowest exact squared length (q) and lowest displayed score in the indicated hall at its latest archived capture. A local score is the Euclidean length rounded to the nearest integer. Lower, equal and higher describe the local result. A signed match requires the same index, seed and coefficient sequence.
 
 - SVP · [2026-12-17T04:33:39.447255+00:00](snapshots/b66e0927ad4516e2b1a80fcd1d77e29afd37e47e5baf00bb024596c98f6d320f.json.gz) · 100 postings

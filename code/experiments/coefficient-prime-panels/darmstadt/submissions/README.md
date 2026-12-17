@@ -1,12 +1,18 @@
 # Darmstadt submission registry
 
-[Open the entry index](INDEX.md) · [Compare entries with the archived standings](STANDINGS.md) · [Open the manual submission instructions](ready/START-HERE.txt) · [Download the form files](Darmstadt-Approx-SVP.zip)
+[Download the pending two-hall review package](Darmstadt-Review.zip) · [Open the entry index](INDEX.md) · [Compare entries with the archived standings](STANDINGS.md) · [Open the manual submission instructions](ready/START-HERE.txt) · [Download the three selected seed-one files](Darmstadt-Approx-SVP.zip)
 
 Every archived result has its own signed coefficient file. A shorter vector adds an entry to the history. The repository also keeps the full organizer input, the exact squared norm, the first HNF expansion coefficient, method, attribution, a byte-for-byte source receipt and recorded organizer status. The catalog and signed files are portable between checkouts. Python 3.10 or later on macOS or Linux is sufficient.
 
+## Manual review across both halls
+
+[Darmstadt-Review.zip](Darmstadt-Review.zip) contains a signed form vector and an individual instruction sheet for each pending designated result. Open START-HERE.txt inside the ZIP. The target hall is a review label. Use the exact organizer index and seed on each sheet. Some ranks have two different seeds for the two halls.
+
+The package requires a saved capture of the target hall and a documented ideal-use declaration. It includes a designated entry if its dimension was vacant or if both its squared length and rounded display score beat every listing in that dimension. The exporter checks the signed vector and its negative against all archived postings and recorded submission events on the same input. An earlier recorded action keeps that vector out of automatic repackaging. Source attribution, the capture timestamp and source hashes accompany each result. The separate three-file seed-one package includes already-listed archive copies.
+
 ## Update after a run
 
-From this directory, run one of these commands. Each import updates the SQLite database, the index and the manual ZIP in this directory.
+From this directory, run one of these commands. Each import updates the SQLite database, the index and both manual ZIP files in this directory.
 
 ```sh
 python3 registry.py add /path/to/signed-word.json --index 256 --seed 1 --method "Description of the run" --attribution Hooiwagen --ideal-use yes --disposition candidate

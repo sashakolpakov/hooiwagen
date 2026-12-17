@@ -4,6 +4,7 @@ import sqlite3
 import tempfile
 import unittest
 from pathlib import Path
+from zipfile import ZipFile
 
 import registry
 from verification import Basis, digest, integer_root
@@ -125,6 +126,65 @@ class ArchiveTest(unittest.TestCase):
         self.assertIn('No hall capture | No hall capture | Unknown', empty)
         self.assertNotIn('Listed #', empty)
         self.assertIn('| Approx-SVP | 0 | 1 | 0 | 0 |', empty)
+
+    def test_pending_export_uses_hall_evidence_and_submission_history(self):
+        (self.home/'other.hnf').write_bytes(self.raw.replace(b'2 4 1', b'2 4 2'))
+        self.sync(self.doc, dict(self.doc, seed=2, hnf='other.hnf', review_hall='SVP'))
+        rows = registry.load_rows(self.home/registry.LEDGER)
+        selected = registry.selections(rows, {'manual_approx': [[4,1]]})
+        by_seed = {r['seed']:r for r in rows}
+        captures = {hall:(None,'a'*64,'2026-01-02T00:00:00Z') for hall in ('SVP','Approx-SVP')}
+        def pending(caps=captures, postings=(), events=()):
+            return registry.pending_review(self.home,rows,selected,caps,postings,events)
+        self.assertEqual({r['hall'] for r in pending()}, {'SVP','Approx-SVP'})
+        self.assertEqual(pending({}), [])
+        other_seed = dict(hall='Approx-SVP',rank=2,idx=4,seed=3,q='6',score=2,
+                          snapshot_sha='a'*64,vector_sha='b'*64)
+        self.assertEqual([r['hall'] for r in pending(postings=[other_seed])], ['SVP'])
+        historical = dict(other_seed,seed=1,hall='SVP',snapshot_sha='0'*64,
+                          vector_sha=digest(registry.vector_text([2,-1]).encode()))
+        self.assertEqual([r['seed'] for r in pending(postings=[historical])], [2])
+        for status in ('submitted','listed','accepted','declined','withdrawn'):
+            event = dict(id=by_seed[2]['id'],hall='SVP',status=status)
+            self.assertEqual([r['seed'] for r in pending(events=[event])], [1])
+        self.sync(dict(self.doc,review_hall='SVP'))
+        only = [r for r in registry.load_rows(self.home/registry.LEDGER) if r['seed']==1]
+        self.assertEqual([r['hall'] for r in registry.pending_review(self.home,only,only,captures,[],[])],['SVP'])
+
+    def test_two_hall_archive_rebuild_and_status_update(self):
+        (self.home / 'other.hnf').write_bytes(self.raw.replace(b'2 4 1', b'2 4 2'))
+        self.sync(self.doc, dict(self.doc, seed=2, hnf='other.hnf', review_hall='SVP'))
+        archive = self.home / 'Darmstadt-Review.zip'
+        registry.refresh(self.home)
+        with ZipFile(archive) as kit:
+            self.assertEqual(json.loads(kit.read('manifest.json'))['entries'], [])
+
+        halls = {hall: dict(saved_utc='2026-01-02T00:00:00Z', sha256='a'*64,
+                            url='https://example.com/' + hall) for hall in ('SVP', 'Approx')}
+        raw = json.dumps(dict(halls=halls, postings=[])).encode()
+        registry.atomic(self.home / 'snapshots' / (digest(raw) + '.json.gz'), gzip.compress(raw, mtime=0))
+        registry.refresh(self.home)
+        with ZipFile(archive) as kit:
+            manifest = json.loads(kit.read('manifest.json'))
+            entries = manifest['entries']
+            self.assertEqual([(e['hall'], e['seed']) for e in entries], [('SVP', 2), ('Approx-SVP', 1)])
+            for entry in entries:
+                self.assertEqual(kit.read(entry['file']), b'[-2 1]\n')
+                form = kit.read(entry['form_file']).decode()
+                self.assertIn(entry['standings_url'], form)
+                self.assertIn(f"Random Seed: {entry['seed']}\n", form)
+            for path, sha in manifest['files'].items():
+                self.assertEqual(digest(kit.read(path)), sha)
+        original = archive.read_bytes()
+        registry.refresh(self.home)
+        self.assertEqual(archive.read_bytes(), original)
+        event = dict(id=entries[0]['id'], hall='SVP', status='submitted',
+                     recorded='2026-01-03', receipt='Local test receipt')
+        registry.atomic(self.home / registry.EVENTS, registry.row_bytes([event]))
+        registry.refresh(self.home)
+        with ZipFile(archive) as kit:
+            self.assertEqual([e['seed'] for e in json.loads(kit.read('manifest.json'))['entries']], [1])
+            self.assertNotIn(entries[0]['file'], kit.namelist())
 
 
 if __name__=='__main__':
