@@ -481,12 +481,36 @@ certified squared-norm upper bound of 115,617,294,869. A further
 full-rank width-92 attempt stopped at its wall limit after
 311.16 CPU seconds with its original incumbent. The 128-row
 sequence was a separate continuation from the width-86 frame.
-The first rectangular stage took 53.69 checked CPU seconds.
+The head-determinant scan took 6.81 CPU seconds. The first
+rectangular stage took 53.69 checked CPU seconds.
 The next stage observed an eligible raw vector at 0.389 native
 CPU seconds and the exact cyclic phase lowered its grade further.
 The verifier reconstructs the two retained bases by unimodular
 changes of coordinates inside the selected head. The signed
 phase lies in the original ideal. [Gram certificates and replay](rank396-397-0-certified-head/replay.py)
+
+On rank 320 at conductor 425, the same determinant test gave
+6,835,861,107 as a sufficient squared bound on the selected
+128-row head. Its projected width-64 run reached a qualifying
+physical row after 18.71 worker CPU seconds. The head scan itself
+cost 37.29 CPU seconds. The matched full-width continuation
+qualified after 62.16 worker CPU seconds and returned the
+shorter word after exact phase readout. The two runs share the
+same paid basis. This repeat measures time to a qualifying
+word and the eventual squared norm separately.
+[Rectangular basis and native event](rank320-425-0-certified-head/independent-signed.json) ·
+[Phase and full-frame comparison](rank320-425-0-certified-head/independent-phase.json)
+
+The conductor-425 phase reader uses
+(Phi_{425}(X)=Phi_{85}(X^5)). A shift (5j+s) routes
+output residue class (u) from input class ((u-s)mod5),
+and applies the child shift (j+mathbf{1}_{u<s}). This
+reconstructs the exact phase Gram matrix from fifteen child
+products. On eight measured width-30 donors the implementation
+recovered the same signed minima as the full-orbit reader
+while using 0.123 versus 0.518 CPU seconds.
+[Decimation code](rank320-425-0-certified-head/decimated-phase.py) ·
+[Measured phase controls](rank320-425-0-certified-head/b30-decimation-controls.json)
 
 ## Follow-up tests
 

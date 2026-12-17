@@ -113,6 +113,7 @@ witnesses under the entry cutoffs.
 | 310 / 311 / 0 | Approx-SVP | 86,560,791,624 | cutoff 100,680,870,148 | Vacancy fill |
 | 312 / 313 / 0 | Approx-SVP | 88,900,120,303 | cutoff 101,984,363,473 | Vacancy fill |
 | 316 / 317 / 0 | Approx-SVP | 80,107,060,301 | cutoff 104,630,305,405 | Vacancy fill |
+| 320 / 425 / 0 | Approx-SVP | 10,013,650,501 | public leader 11,113,224,920 | Leader replacement |
 | 324 / 489 / 0 | Approx-SVP | 105,361,105,377 | cutoff 109,905,486,275 | Vacancy fill |
 | 328 / 664 / 0 | Approx-SVP | 77,240,909,209 | cutoff 112,771,586,355 | Vacancy fill |
 | 330 / 331 / 0 | Approx-SVP | 47,586,912,942 | cutoff 114,013,652,071 | Vacancy fill |
@@ -172,8 +173,9 @@ span a lattice guaranteed to contain an eligible word. Four width-64
 tours on that span completed above the cutoff. The width-80 restart
 qualified in its first window with raw squared norm 158,532,793,185.
 Rotating the raw row lowered it to 158,255,672,928. The checked
-128-row stages took 54.65 CPU seconds, and the selected original-input
-chain including their preparation took 1,440.23 CPU seconds.
+128-row stages took 54.65 CPU seconds. The selected original-input
+chain took 1,440.23 CPU seconds, plus 6.81 CPU seconds for the
+exact determinant scan that selected the head.
 [Exact replay](rank396-397-0-certified-head/replay.py) ·
 [Signed verification](rank396-397-0-certified-head/independent-signed.json)
 
@@ -258,6 +260,19 @@ The original observer reached an unrotated qualifier in window
 210. The shortest phase displays 60,208 against 60,659 on the
 same organizer input. [Live phase verification](rank280-281-0-observed/live-phase/replay.py) ·
 [Independent signed phase](rank280-281-0-observed/phase-independent.json)
+
+Rank 320 repeated the retained-head search at composite conductor 425.
+The 128-row width-64 run qualified at 10,371,018,379 after 18.71
+worker CPU seconds, and exact phase selection lowered it to
+10,097,902,303. The full width-68 continuation from the same paid
+basis qualified at 10,055,902,165 after 62.16 worker CPU seconds.
+Its exact phase at 10,013,650,501 is the preferred signed entry,
+9.89% below the posted squared norm on the same organizer input.
+The selected full acquisition and phase scan took 376.46 CPU
+seconds from the original organizer HNF.
+[Full-frame replay](rank320-425-0-observed/verified.json) ·
+[Rectangular replay](rank320-425-0-certified-head/replay.py) ·
+[Both signed phases and original HNF](rank320-425-0-certified-head/independent-phase.json)
 
 ```sh
 c++ -O3 -std=c++17 gram_fast.cpp -o /tmp/hooiwagen-gram-fast

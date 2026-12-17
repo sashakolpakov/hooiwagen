@@ -1,0 +1,19 @@
+{
+  "position": 65,
+  "rank": 320,
+  "idx": 425,
+  "seed": 0,
+  "entrant": "Christopher Smith",
+  "submitted": "2026-09-8",
+  "public_q": "11113224920",
+  "public_score": 105419,
+  "public_url": "https://www.latticechallenge.org/ideallattice-challenge/solution.php?id=65&filename=alphasvphalloffame.txt",
+  "payload_sha": "f72cfd5070e526869634a3d9f3a1fdfc5891ddcf54debc83b1b629dce5a509d8",
+  "snapshot_sha": "6e2000a29e239c3202c6d7fa055500cf2819f81da14d638e5d0e54ae5eb5187d",
+  "observed": "2026-12-17T20:47:44.350275+00:00",
+  "public_membership": "verified",
+  "hnf_sha": "ed497839be25c38fc6974f8269c036b9891703edb43c69306e54abf9f2ba7acd",
+  "verified_leader_first_hnf_coefficient": 75468,
+  "leader_q": 11113224920,
+  "verification_scope": "read after independent Hooiwagen acquisition only"
+}
