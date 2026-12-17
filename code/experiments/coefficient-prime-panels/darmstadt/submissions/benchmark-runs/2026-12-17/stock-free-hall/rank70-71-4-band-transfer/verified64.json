@@ -1,0 +1,52 @@
+{
+  "rank": 70,
+  "index": 71,
+  "seed": 4,
+  "band": [
+    5029204,
+    5096280
+  ],
+  "hnf": "febc52156efc554c54d199f27a84472c2c0217ab15c575211f53b664501a9956",
+  "plan_sha": "7dd780d69c32a923cea7e530698c5d62909948a049ef4a876af9058d5946eb9c",
+  "last_basis_sha": "d9c02a6453913a1ca5f747992197694f2eb2fab058b2778f8fe2477d6761c864",
+  "parent_receipt_sha": "9764ee28fbf800261a8d8f6324635435fac3989e8f9e8fae78c8039a0a2b1e1a",
+  "phase_receipt_sha": "16e26dde83b4a7d522fee5d928948807853c0222fbe7343d4ff1897df5a5f551",
+  "word": null,
+  "verified_singles": 4970,
+  "verified_signed_pairs": 24695930,
+  "nearest_positive_below": 0,
+  "nearest_above": 5125325,
+  "stage_cpu": 13.510312,
+  "readout_cpu": 0.25746600000000003,
+  "cold_cpu": 13.767778000000002,
+  "cold_elapsed": 23.395578125026077,
+  "stages": [
+    [
+      "eta75",
+      1.3188079999999998,
+      1.9325220421887934,
+      114600886
+    ],
+    [
+      "tour45",
+      0.22510800000000009,
+      0.22670049965381622,
+      6066030
+    ],
+    [
+      "tour55",
+      3.555224,
+      5.860752208158374,
+      5215238
+    ],
+    [
+      "tour64",
+      8.411172,
+      14.890247541945428,
+      5215238
+    ]
+  ],
+  "verifier_cpu": 2.247083,
+  "verifier_elapsed": 4.167201625183225,
+  "scope": "exactly the finite set of distinct row phases and signed sums from the selected full basis"
+}

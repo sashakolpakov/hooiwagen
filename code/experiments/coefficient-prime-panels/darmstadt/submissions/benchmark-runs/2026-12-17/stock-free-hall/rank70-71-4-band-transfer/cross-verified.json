@@ -1,0 +1,21 @@
+{
+  "plan_sha": "5e17a5eeec96ec408f7477c9945ea7bb4b07ac643d45a2439664fbd27844486e",
+  "report_sha": "daa25f286516f88496ebd6a1bc8e28a794a3dd1371020637626df1065c2d071a",
+  "root_hnf_sha": "febc52156efc554c54d199f27a84472c2c0217ab15c575211f53b664501a9956",
+  "rank": 70,
+  "index": 71,
+  "seed": 4,
+  "exclusive_label_lengths": [
+    4828,
+    4828
+  ],
+  "verified_new_signed_pairs": 46619168,
+  "verified_new_band_hits": 0,
+  "shortest_new_positive_q": 7335809,
+  "all_union_label_count": 9798,
+  "all_union_signed_pair_count": 95991006,
+  "method_cpu": 0.49966,
+  "method_elapsed": 0.9886863753199577,
+  "independent_cpu": 3.8854659999999996,
+  "independent_elapsed": 8.24946012487635
+}

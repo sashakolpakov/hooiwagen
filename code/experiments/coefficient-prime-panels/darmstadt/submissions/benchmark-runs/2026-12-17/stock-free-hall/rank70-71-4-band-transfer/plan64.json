@@ -1,0 +1,22 @@
+{
+  "frozen_utc": "2026-12-17T18:14:04.419119+00:00",
+  "scope": "independent bounded continuation after the baseline miss",
+  "band": [
+    5029204,
+    5096280
+  ],
+  "mother_plan": "a012e2f9ece36a84b6c68f6b1dc3be4e92f4bb6bceaba719805c6a194a0d797e",
+  "baseline_verify": "4b151b2462add0ecad00f31a58c6231d836148695615cc39a666986fce192e00",
+  "parent_receipt": "343df5e535fc87fc6d5bc34965d85ebeeb55790dd1f48b023d46ed92c326a623",
+  "parameters": [
+    "gram_wide",
+    995,
+    1000,
+    64,
+    4,
+    1400000
+  ],
+  "timeout_elapsed": 120,
+  "source_sha": "4834e7df37f315f0e6b70df8e97bd7cf9f2cf25aca802ba32b72512759d7a1a0",
+  "readout_sha": "7739f79eb554f671f487680eb9997f779d125220bda3cfb9746bcc9367f4d5af"
+}

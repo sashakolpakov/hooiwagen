@@ -1,0 +1,18 @@
+{
+  "frozen_utc": "2026-12-17T18:15:45.949127+00:00",
+  "hnf_sha": "febc52156efc554c54d199f27a84472c2c0217ab15c575211f53b664501a9956",
+  "band": [
+    5029204,
+    5096280
+  ],
+  "source_sha": "8cb95a842f1dd4cae06ac61ddb18ef4c8c63158360071b8e7277c47f1ab1eec9",
+  "verified_sha": {
+    "verified.json": "4b151b2462add0ecad00f31a58c6231d836148695615cc39a666986fce192e00",
+    "verified64.json": "cde972e0d8bd73188950de6b3e130c002af67d7b23d882793e1d5cfe5b4d5c19"
+  },
+  "basis_sha": {
+    "tour55": "877dc7be6b36a35402874b808acdb3f85e22c3eb8b48ff18e32c009b31b74ca3",
+    "tour64": "d9c02a6453913a1ca5f747992197694f2eb2fab058b2778f8fe2477d6761c864"
+  },
+  "pairs": "both signs from exclusive B55 phase to exclusive B64 phase, global sign identified"
+}

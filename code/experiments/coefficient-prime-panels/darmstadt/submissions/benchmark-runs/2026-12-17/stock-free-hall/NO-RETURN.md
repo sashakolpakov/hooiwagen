@@ -58,6 +58,21 @@ Checking all 5,580 single rotations against the requested band
 replayed it. Keep a separate incumbent for each hall band.
 [Signed acquisition and fixed-frame control](rank60-93-23-theory/README.md)
 
+The same band-aware readout had a finite miss on the held-out rank-70
+input at index 71, seed 4. Both the width-55 bank and its width-64
+continuation contained zero words in the target squared interval
+[5,029,204, 5,096,280] among 4,970 single phases and 24,695,930
+signed pairs per bank. The shortest positive length squared in each
+bank was 5,125,325. Width 64 replaced 68 of 70 row orbits and added
+8.669 CPU seconds for conditioning and readout. Joining the two banks
+priced all 46,619,168 previously untested signed pairs in 0.500 CPU
+seconds, with the same finite minimum across the union. A further run
+needs a different candidate set to make progress on this fixture.
+[Width 55](rank70-71-4-band-transfer/verified.json) ·
+[Width 64](rank70-71-4-band-transfer/verified64.json) ·
+[Cross-bank replay](rank70-71-4-band-transfer/cross-verified.json) ·
+[Orbit comparison](rank70-71-4-band-transfer/bank-overlap.json)
+
 ## A controlled change of basis
 
 I isolated last coefficients 0, 1 and 2 in both published bases.
@@ -114,6 +129,12 @@ leading scale. These counts measure projected prefixes.
 [Conditioned frame counts](lower-precision-54-conditioned.json)
 
 ## High-rank acquisition misses
+
+At rank 312, width 42 reached 177,667,279,695 on the 234-coordinate
+frame. The width-48 continuation brought the best basis row to
+89,190,028,978 and its best rotation to 88,900,120,303, under the
+101,984,363,473 Approx cutoff. The five recorded stages total
+412.930 CPU seconds including preparation.
 
 The early projected tours at ranks 316 and 324 returned signed words
 above their entry cutoffs. Both final frames span the same
