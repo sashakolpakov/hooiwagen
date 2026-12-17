@@ -456,6 +456,38 @@ ball remains open.
 [Matched input and replay](rank280-281-0-observed/live-phase/replay.py) ·
 [Measured phase event](rank280-281-0-observed/live-phase/result.json)
 
+### Choose a search span using exact Gram determinants
+
+Let (G_k) be the Gram matrix of the first (k) rows of a saved
+physical basis, and let (C) be the allowable squared norm. For
+even (k), Blichfeldt's Hermite bound gives a nonzero vector below
+(C) whenever
+
+[
+  C^k > (2/pi)^k ((k/2+1)!)^2 det G_k .
+]
+
+The checker uses a rational lower bound on (pi) and exact Gram
+determinants. If a short vector has squared norm (q) at most the
+SVP cutoff (S), multiplication by
+(lfloorsqrt{S/q}floor+1) puts its squared norm in
+((S,4S]). This proves existence in the Approx band when (4S)
+also fits the target, without changing the integer span.
+[Blichfeldt bound in Silverman's lattice notes](https://www.ias.edu/sites/default/files/Silverman_PCMI_Note_DistributionVersion_220705.pdf#page=8)
+
+For the saved rank-396 width-86 frame, the first sufficient even
+dimension was 114. The 128-row head selected for search had a
+certified squared-norm upper bound of 115,617,294,869. A further
+full-rank width-92 attempt stopped at its wall limit after
+311.16 CPU seconds with its original incumbent. The 128-row
+sequence was a separate continuation from the width-86 frame.
+The first rectangular stage took 53.69 checked CPU seconds.
+The next stage observed an eligible raw vector at 0.389 native
+CPU seconds and the exact cyclic phase lowered its grade further.
+The verifier reconstructs the two retained bases by unimodular
+changes of coordinates inside the selected head. The signed
+phase lies in the original ideal. [Gram certificates and replay](rank396-397-0-certified-head/replay.py)
+
 ## Follow-up tests
 
 1. **Choose the support against the target.** Compare smaller and

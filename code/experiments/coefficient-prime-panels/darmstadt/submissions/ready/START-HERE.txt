@@ -31,6 +31,17 @@ Attribution: Hooiwagen project
 Organizer note: Hooiwagen project. Exact original-HNF basis preparation and projected tours through width 88, followed by exact cyclic phase selection on the retained signed word. Raw squared norm 166077318759 and final squared norm 165826467447. The phase scan took 0.000170 CPU seconds, separately from acquisition.
 Reference: https://github.com/sashakolpakov/hooiwagen
 
+Rank 396 — rank-396_index-397_seed-0.txt
+Organizer status: No matched posting recorded
+Action: Check the live table before using this file.
+Index: 397    Random Seed: 0
+Squared norm: 158255672928    Squared Approx cutoff: 163991127822    Length: 397813.616
+Uses the structure of ideal lattices: yes
+Method: Hooiwagen exact original-hnf preparation, 128-row section chosen by its certified gram determinant, and hooiwagen projected tours with exact cyclic phase selection
+Attribution: Hooiwagen project
+Organizer note: Hooiwagen project. Exact original-HNF preparation, 128-row section chosen by its certified Gram determinant, and Hooiwagen projected tours with exact cyclic phase selection from the original organizer HNF. Final search stage 0.959 CPU seconds. Squared norm 158255672928. This vector meets the organizer cutoff.
+Reference: https://github.com/sashakolpakov/hooiwagen
+
 Rank 384 — rank-384_index-485_seed-0.txt
 Organizer status: No matched posting recorded
 Action: Check the live table before using this file.

@@ -1,0 +1,16 @@
+{
+  "native_status": 0,
+  "worker_cpu": 53.281236,
+  "worker_elapsed": 148.9195627924055,
+  "trace_sha": "9820bf74664b5fd5b0eaa4d07b6cacc734a6e39b68a1fc14e52dfb290ecc8be6",
+  "best-outside.basis": {
+    "sha": "d9977fc4f385cef700b4cec6d1c1963e7f01383124972edc14f2c672c59780f4",
+    "minimum_row_q": 170885083991
+  },
+  "terminal.raw": {
+    "sha": "06c853aa87cdf18dbbb31f3b4e8a63a952c912ce07439cce1f2107ea2e585f31",
+    "minimum_row_q": 170885083991
+  },
+  "checked_total_cpu": 53.694202000000004,
+  "checked_total_wall": 150.36589691694826
+}

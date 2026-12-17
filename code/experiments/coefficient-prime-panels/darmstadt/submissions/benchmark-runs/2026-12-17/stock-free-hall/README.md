@@ -130,6 +130,7 @@ witnesses under the entry cutoffs.
 | 380 / 573 / 0 | Approx-SVP | 141,492,654,430 | cutoff 151,242,873,387 | Vacancy fill |
 | 382 / 383 / 0 | Approx-SVP | 152,539,995,473 | cutoff 152,919,286,782 | Vacancy fill |
 | 384 / 485 / 0 | Approx-SVP | 148,223,604,100 | cutoff 154,172,951,052 | Vacancy fill |
+| 396 / 397 / 0 | Approx-SVP | 158,255,672,928 | cutoff 163,991,127,822 | Vacancy fill |
 | 408 / 409 / 0 | Approx-SVP | 165,826,467,447 | cutoff 174,252,958,096 | Vacancy fill |
 
 Rank 346 qualified on the original 282-coordinate frame during the
@@ -164,6 +165,17 @@ and 350 coordinates supported the later tours. A width-78 restart
 from a retained intermediate frame qualified at the start of its
 fourth tour, 932.23 CPU seconds into the recorded acquisition chain.
 [Rank-384 replay](rank384-485-0-observed/verified.json)
+
+Rank 396 used the exact leading Gram determinants of a retained
+width-86 basis to select a shorter search. The first 128 rows already
+span a lattice guaranteed to contain an eligible word. Four width-64
+tours on that span completed above the cutoff. The width-80 restart
+qualified in its first window with raw squared norm 158,532,793,185.
+Rotating the raw row lowered it to 158,255,672,928. The checked
+128-row stages took 54.65 CPU seconds, and the selected original-input
+chain including their preparation took 1,440.23 CPU seconds.
+[Exact replay](rank396-397-0-certified-head/replay.py) ·
+[Signed verification](rank396-397-0-certified-head/independent-signed.json)
 
 Rank 408 extended the original-HNF prefix to all 408 physical
 coordinates. Width 80 finished above the organizer cutoff. A width-88
