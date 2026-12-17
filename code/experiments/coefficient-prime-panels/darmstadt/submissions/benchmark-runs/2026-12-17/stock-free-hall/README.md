@@ -117,6 +117,7 @@ witnesses under the entry cutoffs.
 | 358 / 359 / 0 | Approx-SVP | 90,734,089,261 | cutoff 134,261,002,445 | Vacancy fill |
 | 366 / 367 / 0 | Approx-SVP | 131,094,452,048 | cutoff 140,460,566,361 | Vacancy fill |
 | 368 / 705 / 0 | Approx-SVP | 130,014,504,433 | cutoff 141,981,101,313 | Vacancy fill |
+| 378 / 379 / 0 | Approx-SVP | 147,877,203,918 | cutoff 149,510,185,068 | Vacancy fill |
 | 380 / 573 / 0 | Approx-SVP | 141,492,654,430 | cutoff 151,242,873,387 | Vacancy fill |
 | 382 / 383 / 0 | Approx-SVP | 152,539,995,473 | cutoff 152,919,286,782 | Vacancy fill |
 | 384 / 485 / 0 | Approx-SVP | 148,223,604,100 | cutoff 154,172,951,052 | Vacancy fill |
@@ -140,6 +141,12 @@ replay.
 [Rank-368 replay](rank368-705-0-observed/verified.json) ·
 [Rank-380 replay](rank380-573-0-observed/verified.json) ·
 [Rank-382 replay](rank382-383-0-observed/verified.json)
+
+Rank 378 retained a verified intermediate basis when its width-72
+run reached the elapsed-time guard. A width-80 restart on the same
+350 coordinates qualified during tour three. The selected chain took
+905.16 CPU seconds through that event, including the guarded run and
+its checkpoint handoff. [Rank-378 replay](rank378-379-0-observed/verified.json)
 
 On rank 384, exact preconditioning recovered a usable 286-row
 prefix after the original width-30 failure. Exact extensions to 324

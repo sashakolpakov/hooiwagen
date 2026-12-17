@@ -370,6 +370,13 @@ measurements put the stopping rule on the same footing as the
 metric when comparing returned grades.
 [Metric identity, clocks and holdout](ambient-centered-support/README.md)
 
+The saved ordinary frame from that rank-378 time guard then
+qualified in width 80. Its exact original member at squared norm
+147,877,203,918 came from the same 350-coordinate sublattice.
+Keeping a verified checkpoint made continued acquisition possible
+after the projected schedule hit its wall budget.
+[Guarded restart and signed replay](rank378-379-0-observed/verified.json)
+
 ## Attempts on occupied Approx-SVP slots
 
 The six routes below began with their original organizer HNFs
