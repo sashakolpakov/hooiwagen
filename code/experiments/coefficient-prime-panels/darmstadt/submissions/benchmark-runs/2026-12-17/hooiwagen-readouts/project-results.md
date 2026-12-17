@@ -1,5 +1,9 @@
 # Results produced by Hooiwagen on original project inputs
 
+**Across all public postings**, results obtained by Hooiwagen on project inputs beat **19 of 275 Approx-SVP rows** and **6 of 100 SVP rows**. On the identical organizer index and seed, they beat 9 Approx rows and 0 SVP rows. Multiple entrants can post in the same dimension. The comparison requires both a shorter exact squared length and a lower displayed score. [All 375 comparisons, including the signed result behind each](hooiwagen-postings.csv) · [Current dimension leaders and vacancies](../../../WHOLE-LIST.md)
+
+The CSV also records the credited public-vector comparisons. A blank comparison means the archive has no eligible method result for that source and scope. Run `python3 compare_postings.py` in this directory for fresh totals from the local SQLite registry, or add `--rows` to regenerate the CSV. [Read-only comparison script](compare_postings.py)
+
 The eight results in this table improved the specified incoming score. Each beats the published dimension score or fills a vacancy in the 17 December capture. The project acquired the inputs independently of the published vectors. [Organizer comparison](../../../HALL-DIMENSIONS.csv)
 
 | Hall | Rank | Index / seed | Best incoming squared length | Hooiwagen squared length | Display | Posted leader |
