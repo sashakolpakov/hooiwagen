@@ -1,5 +1,7 @@
 import gzip
 import json
+import sqlite3
+from contextlib import closing
 import unittest
 
 from method_credit import METHOD_AND_STOCK, NATIVE, STOCK, RANK16_EVIDENCE, acquisition, classify_entries
@@ -10,6 +12,24 @@ from verification import digest, parse_vector, vector_text, wire_bytes
 
 
 class MethodCreditTest(unittest.TestCase):
+    def test_empty_slot_tracks_method_trials_separately_from_stock_and_qualification(self):
+        with closing(sqlite3.connect((HOME / 'entries.sqlite3').as_uri() + '?mode=ro', uri=True)) as src:
+            with closing(sqlite3.connect(':memory:')) as db:
+                src.backup(db)
+                rank = db.execute('SELECT max(rank)+2 FROM hall_dimensions').fetchone()[0]
+                for hall in ('SVP', 'Approx-SVP'):
+                    for group in ('project', 'public_derived'):
+                        db.execute("""INSERT INTO hall_dimensions(hall,rank,source_group,posting_count)
+                                      VALUES(?,?,?,0)""", (hall, rank, group))
+                fields = """SELECT rank_trial_documented,native_entry_id,native_also_stock FROM dimension_standings
+                            WHERE rank=? ORDER BY hall"""
+                trial = """INSERT INTO benchmark_trials(run,batch,rank,idx,seed,outcome)
+                           VALUES('test',?,?,1,0,'cpu_guard')"""
+                db.execute(trial, ('listed-164', rank))
+                self.assertEqual(db.execute(fields, (rank,)).fetchall(), [(0, None, None)] * 2)
+                db.execute(trial, ('hooiwagen-closed-ball', rank))
+                self.assertEqual(db.execute(fields, (rank,)).fetchall(), [(1, None, None)] * 2)
+
     def test_generator_controls_credit_the_emitted_word_and_preserve_stock_cap(self):
         ids = {
             'c78ece39bb1721436e31c5bc1920097de520edcab236d50f5b5edc24098dc4a4': (2636046, 2636046),

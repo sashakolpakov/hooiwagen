@@ -92,11 +92,25 @@ def add_local_standings(db, project, credited, classifications, native, project_
         JOIN method_credit c ON c.entry_id=p.public_entry_id
         WHERE p.is_dimension_leader=1 AND c.classification='hooiwagen_method'""")
     db.execute("""CREATE VIEW dimension_standings AS
+        WITH tested AS (
+            SELECT rank FROM archived_method_ranks
+            UNION SELECT rank FROM benchmark_trials WHERE batch GLOB 'hooiwagen-*'
+            UNION SELECT i.rank FROM method_credit m JOIN entries e ON e.id=m.entry_id
+                  JOIN inputs i USING(hnf_sha) WHERE m.classification='hooiwagen_method'
+        )
         SELECT d.*, h.local_entry_id AS hooiwagen_entry_id, h.local_q AS hooiwagen_q,
                h.local_source AS hooiwagen_source, h.vector_file AS hooiwagen_vector_file,
                EXISTS (SELECT 1 FROM posted_hooiwagen_leaders p
-                       WHERE p.hall=d.hall AND p.rank=d.rank) AS hooiwagen_leads_on_public_hall
-        FROM dimension_opportunities d LEFT JOIN hooiwagen_entries h USING(hall,rank)""")
+                       WHERE p.hall=d.hall AND p.rank=d.rank) AS hooiwagen_leads_on_public_hall,
+               (t.rank IS NOT NULL) AS rank_trial_documented,
+               n.entry_id AS native_entry_id, i.idx AS native_index, i.seed AS native_seed,
+               e.q AS native_q, n.score AS native_score, e.vector_file AS native_vector_file,
+               m.also_stock AS native_also_stock, m.source_sha AS native_receipt_sha
+        FROM dimension_opportunities d LEFT JOIN hooiwagen_entries h USING(hall,rank)
+        LEFT JOIN tested t USING(rank)
+        LEFT JOIN native_candidates n USING(hall,rank)
+        LEFT JOIN entries e ON e.id=n.entry_id LEFT JOIN inputs i ON i.hnf_sha=e.hnf_sha
+        LEFT JOIN method_credit m ON m.entry_id=n.entry_id""")
     db.execute("""CREATE VIEW generator_standings AS
         WITH verified AS (
             SELECT u.*, row_number() OVER (

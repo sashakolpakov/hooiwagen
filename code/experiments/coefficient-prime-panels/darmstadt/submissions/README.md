@@ -1,6 +1,8 @@
 # Darmstadt submission registry
 
-[Hall of Fame database](entries.sqlite3) · [Certified minima database](certified-minima.sqlite3) · [Hooiwagen entries, highest rank first](HOOIWAGEN-ENTRIES.csv) · [Whole-list assessment](WHOLE-LIST.md) · [All-run project archive](Darmstadt-Review.zip)
+[Hall of Fame database](entries.sqlite3) · [Certified minima database](certified-minima.sqlite3) · [Hooiwagen campaign on project inputs](WHOLE-LIST.md) · [Coverage of every dimension and hall](HALL-DIMENSIONS.csv) · [All-run project archive](Darmstadt-Review.zip)
+
+In the dimension sheet, `rank_trial_documented` covers both halls at that dimension. `native_entry_id` identifies a pending result on a project input for that particular hall. `native_index`, `native_seed`, and `native_score` identify its fixture and display score. `native_also_stock` records a matching stock return up to sign, and `native_receipt_sha` identifies the method evidence in the archive. The [credited list](HOOIWAGEN-ENTRIES.csv) also includes transformations of published vectors.
 
 The hall database tracks eligibility, attribution and standings. The certified minima database records the exact shortest squared length for a particular organizer input. Its `minima` table has one row per original HNF and stores a signed witness. The `certificates` table records the producing method, and `certificate_sources` identifies the reviewed evidence. A proved minimum can have an unknown number of shortest vectors. In that case `signed_shell_count` is NULL. A complete first shell lists all signed shortest vectors in `shell_words`.
 
@@ -18,7 +20,7 @@ Running `python3 registry.py rebuild` regenerates both databases from their loca
 
 Every archived result has its own signed coefficient file. A shorter vector adds an entry to the history. The repository also keeps the full organizer input, the exact squared norm, the first HNF expansion coefficient, method, attribution, a byte-for-byte source receipt and recorded organizer status. The catalog and signed files are portable between checkouts. Python 3.10 or later on macOS or Linux is sufficient.
 
-The `benchmark_trials` table records Hooiwagen searches from original inputs and from verified prepared bases, including incomplete runs and completed searches with zero qualifying vectors. Filter on `batch LIKE 'hooiwagen-closed-ball%'` for measured CPU and elapsed time, signed return counts and receipt paths. Paths are relative to the dated CSV and hashes cover the uncompressed bytes. [Per-input timing records](benchmark-runs/2026-12-17/hooiwagen-closed-ball.csv) · [Signed results and scoring scope](benchmark-runs/2026-12-17/hooiwagen-readouts/project-results.md)
+The `benchmark_trials` table records Hooiwagen searches from original inputs and from verified prepared bases, including incomplete runs and completed searches with zero qualifying vectors. Filter on `batch LIKE 'hooiwagen-closed-ball%' OR batch = 'hooiwagen-full-minimum-prepared'` for measured CPU and elapsed time, signed return counts and receipt paths. Paths are relative to the dated CSV and hashes cover the uncompressed bytes. [Per-input timing records](benchmark-runs/2026-12-17/hooiwagen-closed-ball.csv) · [Signed results and scoring scope](benchmark-runs/2026-12-17/hooiwagen-readouts/project-results.md)
 
 ## Every public entry and every dimension
 

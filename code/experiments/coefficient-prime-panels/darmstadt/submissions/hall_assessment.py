@@ -1,11 +1,12 @@
 """Compare signed archive results with public entries and catalogued dimensions."""
 import csv
+import json
 import gzip
 import io
 from collections import defaultdict
 from math import factorial, isqrt
 
-from verification import integer_root
+from verification import digest, integer_root
 
 
 HALLS = ('SVP', 'Approx-SVP')
@@ -80,6 +81,7 @@ def add_assessment(db, home, rows, captures, postings, review=()):
         CREATE TABLE offered_dimensions(rank INTEGER PRIMARY KEY, archive_url TEXT NOT NULL);
         CREATE TABLE download_samples(rank INTEGER REFERENCES offered_dimensions,idx INTEGER,seed INTEGER,
             member TEXT, PRIMARY KEY(rank,idx,seed));
+        CREATE TABLE archived_method_ranks(rank INTEGER PRIMARY KEY);
         CREATE TABLE generator_samples(hnf_sha TEXT PRIMARY KEY REFERENCES inputs,source_url TEXT,observed_utc TEXT);
         CREATE TABLE benchmark_trials(run TEXT,batch TEXT,rank INTEGER,idx INTEGER,seed INTEGER,
             outcome TEXT,scored_rows INTEGER,measured_cpu_s REAL,clock_scope TEXT,case_wall_s REAL,
@@ -110,6 +112,14 @@ def add_assessment(db, home, rows, captures, postings, review=()):
                     raise ValueError(f"Generator receipt disagrees with stored HNF {r['hnf_sha256']}")
                 db.execute('INSERT INTO generator_samples VALUES(?,?,?)',
                            (r['hnf_sha256'],r['source_url'],r['observed_utc']))
+    for inventory in sorted((home / 'benchmark-runs').glob('*/hooiwagen-readouts/dimension-coverage.csv')):
+        raw = inventory.read_bytes()
+        metadata = json.loads(inventory.with_name('dimension-coverage-sources.json').read_bytes())
+        if digest(raw) != metadata['comparison_sha256']:
+            raise ValueError(f'Changed archived method coverage inventory: {inventory}')
+        for row in csv.DictReader(io.StringIO(raw.decode('utf-8'))):
+            if row['method_attempt_evidence'] == 'present' and int(row['all_evidenced_inputs']) > 0:
+                db.execute('INSERT OR IGNORE INTO archived_method_ranks VALUES(?)', (int(row['rank']),))
     for measurement in sorted((home/'benchmark-runs').glob('*/*.csv')):
         if measurement.name not in ('listed-164.csv', 'fresh-60.csv', 'hooiwagen-closed-ball.csv', 'hooiwagen-phase.csv'):
             continue
@@ -257,38 +267,51 @@ def summary_report(db, captures):
 
     posted = count('current_public_entries', 'DISTINCT rank')
     dimensions = count('hall_dimensions', 'DISTINCT rank')
+    pending, matched = db.execute("""
+        SELECT count(*), coalesce(sum(native_also_stock),0) FROM dimension_standings
+        WHERE native_entry_id IS NOT NULL""").fetchone()
+    tested = db.execute("SELECT count(DISTINCT rank) FROM dimension_standings WHERE rank_trial_documented").fetchone()[0]
     lines = [
-        '# Whole-list assessment', '',
-        f"The database covers **{count('current_public_entries')} public postings** in {posted} dimensions. "
-        f"The [Hooiwagen entry list](HOOIWAGEN-ENTRIES.csv) covers **{count('hooiwagen_entries')} distinct slots**. "
-        'A strict win requires a lower squared length and a lower displayed score.', '',
-        '[Local standings, highest rank first](LOCAL-STANDINGS.csv) · '
-        '[Every public posting](ALL-POSTINGS.csv) · [Every dimension and hall](HALL-DIMENSIONS.csv) · '
-        '[SQLite database](entries.sqlite3) · [All-run project archive](Darmstadt-Review.zip)', '',
-        '| Hall | Postings | Occupied dimensions | Leaders beaten using project inputs | Leaders beaten using credited public inputs | Vacancies | Vacancies filled by Hooiwagen |',
-        '|---|---:|---:|---:|---:|---:|---:|',
+        '# Hooiwagen benchmark campaign', '',
+        f'**{pending} pending results on independently acquired inputs.** '
+        f'Archive receipts document Hooiwagen trials in **{tested} of {dimensions} dimensions**. '
+        f'The remaining **{dimensions-tested}** have no documented project-method trial in this inventory.', '',
+        '[Every dimension and hall](HALL-DIMENSIONS.csv) · [Signed results and acquisition evidence]'
+        '(benchmark-runs/2026-12-17/hooiwagen-readouts/project-results.md) · [Hall database](entries.sqlite3)', '',
+        '| Hall | Current leaders beaten | Vacancies filled | Of these, also returned by stock |',
+        '|---|---:|---:|---:|',
     ]
-    for row in db.execute("""
-        SELECT hall,sum(posting_count),sum(posting_count>0),sum(local_source='project' AND result='beats leader'),
-               sum(local_source='public_derived' AND result='beats leader'),sum(posting_count=0),sum(result='fills vacancy')
-        FROM local_standings GROUP BY hall ORDER BY hall"""):
-        lines.append('| ' + ' | '.join(map(str,row)) + ' |')
-    wins, fills = db.execute("""SELECT count(*) FILTER (WHERE result='beats leader'),
-        count(*) FILTER (WHERE result='fills vacancy') FROM local_standings""").fetchone()
-    lines.extend(['', f'The local standings improve **{wins}** published leaders and fill **{fills}** vacancies. '
-                  'Each row identifies the official entrant and the credit for the local result. '
-                  '[Public-vector source credits and review files](Darmstadt-Credited-Review.zip) · '
-                  '[Alternate inputs for existing slots](ALTERNATE-INPUTS.csv)'])
-    published, overlap, covered, slot_count = db.execute("""
-        SELECT sum(hooiwagen_leads_on_public_hall),
-               sum(hooiwagen_leads_on_public_hall AND hooiwagen_entry_id IS NOT NULL),
-               sum(hooiwagen_leads_on_public_hall OR hooiwagen_entry_id IS NOT NULL), count(*)
-        FROM dimension_standings""").fetchone()
-    if published:
-        lines.extend(['', f'Project entrants already lead **{published}** slots on the official halls. '
-                      f'The pending list improves **{overlap}** of those existing leads. '
-                      f'Together, posted leads and pending results cover **{covered} of {slot_count} slots**. '
-                      'The dimension sheet identifies each published project lead.'])
+    for hall, wins, fills, stock in db.execute("""
+        SELECT hall,count(native_entry_id) FILTER (WHERE posting_count>0),
+               count(native_entry_id) FILTER (WHERE posting_count=0),coalesce(sum(native_also_stock),0)
+          FROM dimension_standings GROUP BY hall ORDER BY hall"""):
+        lines.append(f'| {hall} | {wins} | {fills} | {stock} |')
+    published, distinct_slots = db.execute("""
+        SELECT coalesce(sum(hooiwagen_leads_on_public_hall),0),
+               count(*) FILTER (WHERE hooiwagen_leads_on_public_hall OR native_entry_id IS NOT NULL)
+          FROM dimension_standings""").fetchone()
+    lines.extend(['', f'Project entries already lead **{published}** slots. Together with the pending entries, '
+                  f'this covers **{distinct_slots} of {dimensions*2}** dimension-and-hall slots. '
+                  f'Of the {pending} pending words, {matched} have a recorded stock return up to sign. '
+                  'A result without a recorded stock match still needs a matched comparison to establish an advantage.', '',
+                  '| Hall | Rank | Index / seed | Public score | Hooiwagen score | Signed squared length | Also returned by stock |',
+                  '|---|---:|---|---:|---:|---:|---|'])
+    for r in db.execute("""
+        SELECT d.hall,d.rank,i.idx,i.seed,d.public_score,n.score,e.q,e.vector_file,d.native_also_stock
+          FROM dimension_standings d JOIN native_candidates n USING(hall,rank)
+          JOIN entries e ON e.id=n.entry_id JOIN inputs i USING(hnf_sha)
+         ORDER BY d.rank DESC,d.hall"""):
+        hall,n,idx,seed,old,score,q,path,stock = r
+        previous = f'{old:,}' if old is not None else 'Vacant'
+        lines.append(f"| {hall} | {n} | {idx} / {seed} | {previous} | {score:,} | "
+                     f"[{int(q):,}]({path}) | {'Yes' if stock else 'No recorded match'} |")
+    derived = count('hooiwagen_entries', "CASE WHEN local_source='public_derived' THEN 1 END")
+    lines.extend(['', '## Public comparisons and source credit', '',
+                  f'The capture contains **{count("current_public_entries")} public postings** in {posted} dimensions. '
+                  'A strict improvement requires a lower squared length and a lower displayed score. '
+                  f'There are **{derived} additional selected comparisons** using transformations of published vectors. '
+                  'Each carries the original entrant’s credit. [Full credited standings](HOOIWAGEN-ENTRIES.csv) · '
+                  '[Every posting](ALL-POSTINGS.csv) · [All-run comparisons including stock](STANDINGS.md)'])
     ties = list(db.execute("""
         SELECT DISTINCT hall,rank FROM exact_length_witnesses ORDER BY hall,rank"""))
     if ties:
@@ -321,34 +344,12 @@ def summary_report(db, captures):
                      f'**{generator_count} additional hall/dimension candidates** outside the coverage above. '
                      'Admission at these dimensions has no precedent in the captured standings. '
                      '[Generator-authenticated candidates](GENERATOR-ONLY.csv)')
-    lines.extend(['', '## All-run project comparisons with individual public entries', '',
-                  '| Hall | Posted entries beaten with a project vector in the same dimension | Of all postings, beaten on the identical index and seed |',
-                  '|---|---:|---:|'])
-    for hall, general, same in db.execute("""
-        SELECT hall,sum(dimension_verdict='strict improvement'),sum(same_input_verdict='strict improvement')
-        FROM hall_comparisons WHERE source_group='project' GROUP BY hall ORDER BY hall"""):
-        lines.append(f'| {hall} | {general} | {same} |')
-    lines.extend(['', 'Both columns require that the project vector qualifies for the same hall as the posting. '
-                  'A dimension result can use another index or seed. Multiple postings may share a dimension. '
-                  'Each posting has one CSV row with its signed vector path, entrant, date, score and comparison results.', '',
-                  'Project entries have documented runs. Some use previously prepared inputs. The credited public-vector '
-                  'group includes rotations and transfers between conductors. A transfer can beat a target hall score '
-                  'while being longer than the published donor. The database preserves the source and attribution.', '',
-                  'The organizer tests the SVP length cutoff first and the Approx cutoff second. A shortest-vector '
-                  'proof settles that particular lattice. Another seed can still improve the dimension. '
-                  '[Organizer rules](https://www.latticechallenge.org/ideallattice-challenge/)', '',
-                  '## All-run project archive, including stock-only outputs', '',
-                  '| Hall | Rank | Index / seed | Public display | Project display | Squared length | Action |',
-                  '|---|---:|---|---:|---:|---:|---|'])
-    for hall,n,idx,seed,old,score,q,reason,path in db.execute("""
-        SELECT hall,rank,review_index,review_seed,public_score,review_score,review_q,review_reason,review_vector_file
-        FROM dimension_opportunities WHERE review_entry_id IS NOT NULL ORDER BY hall,rank"""):
-        action = 'fill vacancy' if reason == 'vacant' else 'improve leader'
-        lines.append(f"| {hall} | {n} | {idx} / {seed} | {old if old is not None else 'Vacant'} | {score:,} | "
-                     f"[{int(q):,}]({path}) | {action} |")
-    lines.extend(['', 'The dimension CSV also gives the shortest archived project result that routes to each hall. '
-                  'A shorter research observation can differ from the designated manual entry.', '',
-                  '## Capture dates', ''])
+    lines.extend(['', 'The dimension sheet gives a separate method receipt and signed vector for each pending '
+                  'project result. Trial coverage is measured by dimension across both halls. '
+                  'An empty result can include a guarded or unsuccessful trial. '
+                  '[Original trial inventory](benchmark-runs/2026-12-17/hooiwagen-readouts/dimension-coverage.csv) · '
+                  '[Stock and other archived runs](Darmstadt-Review.zip) · [Organizer rules]'
+                  '(https://www.latticechallenge.org/ideallattice-challenge/)', '', '## Capture dates', ''])
     for hall in HALLS:
         if hall in captures:
             _,sha,observed=captures[hall]
