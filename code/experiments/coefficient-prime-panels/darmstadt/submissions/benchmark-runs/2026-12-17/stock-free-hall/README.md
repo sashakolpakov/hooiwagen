@@ -98,6 +98,7 @@ witnesses under the entry cutoffs.
 | 232 / 233 / 0 | Approx-SVP | 502,569,917 | public leader 519,396,032 | Leader replacement |
 | 238 / 239 / 0 | Approx-SVP | 52,127,962,567 | cutoff 59,331,734,725 | Vacancy fill |
 | 252 / 301 / 0 | Approx-SVP | 1,257,993,347 | public leader 1,318,848,554 | Leader replacement |
+| 260 / 393 / 0 | Approx-SVP | 1,572,579,571 | public leader 1,614,467,727 | Leader replacement |
 | 262 / 263 / 0 | Approx-SVP | 2,228,433,126 | public leader 2,357,348,308 | Leader replacement |
 | 268 / 269 / 0 | Approx-SVP | 1,849,135,512 | public leader 1,981,299,589 | Leader replacement |
 | 282 / 283 / 0 | Approx-SVP | 41,727,061,423 | cutoff 83,357,596,414 | Vacancy fill |
@@ -126,6 +127,7 @@ witnesses under the entry cutoffs.
 | 380 / 573 / 0 | Approx-SVP | 141,492,654,430 | cutoff 151,242,873,387 | Vacancy fill |
 | 382 / 383 / 0 | Approx-SVP | 152,539,995,473 | cutoff 152,919,286,782 | Vacancy fill |
 | 384 / 485 / 0 | Approx-SVP | 148,223,604,100 | cutoff 154,172,951,052 | Vacancy fill |
+| 408 / 409 / 0 | Approx-SVP | 165,826,467,447 | cutoff 174,252,958,096 | Vacancy fill |
 
 Rank 346 qualified on the original 282-coordinate frame during the
 first width-56 tour, 135.83 CPU seconds into the selected acquisition
@@ -160,6 +162,17 @@ from a retained intermediate frame qualified at the start of its
 fourth tour, 932.23 CPU seconds into the recorded acquisition chain.
 [Rank-384 replay](rank384-485-0-observed/verified.json)
 
+Rank 408 extended the original-HNF prefix to all 408 physical
+coordinates. Width 80 finished above the organizer cutoff. A width-88
+continuation from that exact terminal basis qualified during tour
+three at 166,077,318,759. An exact cyclic phase scan lowered it to
+165,826,467,447, 4.84% below the cutoff. The original projected
+run returned a word using all 408 coordinates. The signed
+original-input acquisition took 1,663.98 CPU seconds through the
+qualifying event, including the preceding preparation and searches.
+[Rank-408 replay](rank408-409-0-observed/verified.json) ·
+[Exact cyclic phase](rank408-409-0-observed/phase-signed.json)
+
 The best returns at ranks 196, 198 and 220 use complete bases. An earlier
 rank-220 qualifier and the rank-222 qualifier came from the first 160
 physical coordinates. The rank-224, 226, 228 and 238 searches used
@@ -189,6 +202,13 @@ and 36,316. The independent replay verified every distinct saved basis
 and excluded the signed rotation orbits of both public words on each
 fixture. [Rank-232 replay](rank232-233-0-observed/independent-signed.json) ·
 [Rank-252 replay](rank252-301-0-observed/independent-signed.json)
+
+Rank 260 used the same full-frame sequence and crossed its same-input
+leader on the first width-56 tour. The verified word appeared at
+86.07 selected CPU seconds from the original HNF. It improves the
+listed squared length by 2.59%, with display 39,656 against 40,180.
+Its signed rotation orbit differs from all four posted words on this
+fixture. [Rank-260 replay](rank260-393-0-observed/independent-signed.json)
 
 The original rank-262 and rank-268 HNFs each returned a
 same-input leader improvement during width 56. At rank 262

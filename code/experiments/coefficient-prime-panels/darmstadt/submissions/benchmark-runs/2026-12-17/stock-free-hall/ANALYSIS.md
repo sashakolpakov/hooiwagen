@@ -405,18 +405,31 @@ during basis conditioning, with a smaller gain from the exact
 ideal-specific readout.
 [Rank-190 acquisition trace](rank190-191-0-leader/independent-signed.json)
 
-At ranks 232, 252, 262 and 268, the complete original-input basis
+At ranks 232, 252, 260, 262 and 268, the complete original-input basis
 reached the respective Approx leader target during width 56. In each
 case the target was enforced on both squared norm and displayed
 score. At ranks 232 and 262 a second atomic physical checkpoint
 improved on the first qualifying word before shutdown. Retaining
 each strictly better physical basis row preserves this gain without
-requiring the remainder of a tour. These four acquisitions establish
+requiring the remainder of a tour. These five acquisitions establish
 the result on their named inputs. Further widths and fixture choices
 still require measured trials. [Rank 232](rank232-233-0-observed/independent-signed.json) ·
 [Rank 252](rank252-301-0-observed/independent-signed.json) ·
+[Rank 260](rank260-393-0-observed/independent-signed.json) ·
 [Rank 262](rank262-263-0-observed/verified.json) ·
 [Rank 268](rank268-269-0-observed/verified.json)
+
+Rank 408 reached 204,497,737,303 at width 80, 17.36% above the
+cutoff. Its resumed width-88 tour returned 166,077,318,759 on the
+same full-rank lattice. Every coordinate of that word is nonzero.
+Scanning the 409 exact cyclic phases of that one row reduced the
+grade to 165,826,467,447. The independent scan of all 166,872
+row-and-phase combinations in the chosen basis found the same word.
+The width-88 acquisition crossed the cutoff before the phase scan.
+The receipt reports the first observation separately from the full
+worker and validation clocks.
+[Rank-408 acquisition chain](rank408-409-0-observed/verified.json) ·
+[All selected basis phases](rank408-409-0-observed/all-selected-basis-phase.json)
 
 ## Follow-up tests
 

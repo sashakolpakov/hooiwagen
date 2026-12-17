@@ -20,6 +20,17 @@ The squared cutoff is the largest qualifying integer for the named input.
 The organizer determines admission. All lengths below use the original
 coefficient order. Decimal lengths are rounded to three decimal places.
 
+Rank 408 — rank-408_index-409_seed-0.txt
+Organizer status: No matched posting recorded
+Action: Check the live table before using this file.
+Index: 409    Random Seed: 0
+Squared norm: 165826467447    Squared Approx cutoff: 174252958096    Length: 407217.961
+Uses the structure of ideal lattices: yes
+Method: Hooiwagen projected tours with exact cyclic phase selection
+Attribution: Hooiwagen project
+Organizer note: Hooiwagen project. Exact original-HNF basis preparation and projected tours through width 88, followed by exact cyclic phase selection on the retained signed word. Raw squared norm 166077318759 and final squared norm 165826467447. The phase scan took 0.000170 CPU seconds, separately from acquisition.
+Reference: https://github.com/sashakolpakov/hooiwagen
+
 Rank 384 — rank-384_index-485_seed-0.txt
 Organizer status: No matched posting recorded
 Action: Check the live table before using this file.
@@ -326,6 +337,17 @@ Uses the structure of ideal lattices: yes
 Method: Hooiwagen projected tours with a second independently verified physical checkpoint
 Attribution: Hooiwagen project
 Organizer note: Hooiwagen project. Original organizer HNF, adaptive integer basis preparation and projected block tours. A second retained physical checkpoint before the observer stopped gave squared norm 2228433126 after 0.207201 native CPU seconds in the final stage and 82.955023 CPU seconds along the selected original-input chain.
+Reference: https://github.com/sashakolpakov/hooiwagen
+
+Rank 260 — rank-260_index-393_seed-0.txt
+Organizer status: No matched posting recorded
+Action: Check the live table before using this file.
+Index: 393    Random Seed: 0
+Squared norm: 1572579571    Squared Approx cutoff: 70882831879    Length: 39655.763
+Uses the structure of ideal lattices: yes
+Method: Hooiwagen exact original-hnf prefix preparation, projected block tours, and retained intermediate physical output
+Attribution: Hooiwagen project
+Organizer note: Hooiwagen project. Exact original-HNF prefix preparation, projected block tours, and retained intermediate physical output from the original organizer HNF. Final search stage 6.742 CPU seconds. Squared norm 1572579571. This vector meets the organizer cutoff.
 Reference: https://github.com/sashakolpakov/hooiwagen
 
 Rank 252 — rank-252_index-301_seed-0.txt
