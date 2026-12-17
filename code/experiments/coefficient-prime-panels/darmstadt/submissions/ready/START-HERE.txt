@@ -328,6 +328,17 @@ Attribution: Hooiwagen project
 Organizer note: Hooiwagen project. Original organizer HNF, adaptive integer basis preparation and projected block tours. A second retained physical checkpoint before the observer stopped gave squared norm 2228433126 after 0.207201 native CPU seconds in the final stage and 82.955023 CPU seconds along the selected original-input chain.
 Reference: https://github.com/sashakolpakov/hooiwagen
 
+Rank 252 — rank-252_index-301_seed-0.txt
+Organizer status: No matched posting recorded
+Action: Check the live table before using this file.
+Index: 301    Random Seed: 0
+Squared norm: 1257993347    Squared Approx cutoff: 66502385131    Length: 35468.202
+Uses the structure of ideal lattices: yes
+Method: Hooiwagen exact original-hnf prefix preparation, projected block tours, and retained intermediate physical output
+Attribution: Hooiwagen project
+Organizer note: Hooiwagen project. Exact original-HNF prefix preparation, projected block tours, and retained intermediate physical output from the original organizer HNF. Final search stage 18.883 CPU seconds. Squared norm 1257993347. This vector meets the organizer cutoff.
+Reference: https://github.com/sashakolpakov/hooiwagen
+
 Rank 238 — rank-238_index-239_seed-0.txt
 Organizer status: No matched posting recorded
 Action: Check the live table before using this file.
@@ -337,6 +348,17 @@ Uses the structure of ideal lattices: yes
 Method: Hooiwagen integral gram preparation, projected block reduction by integral row insertion, and coefficient-phase search
 Attribution: Hooiwagen project
 Organizer note: Hooiwagen project. Integral Gram preparation, projected block reduction by integral row insertion, and coefficient-phase search from the original organizer HNF. Final search stage 5.973 CPU seconds. Squared norm 52127962567. This vector meets the organizer cutoff.
+Reference: https://github.com/sashakolpakov/hooiwagen
+
+Rank 232 — rank-232_index-233_seed-0.txt
+Organizer status: No matched posting recorded
+Action: Check the live table before using this file.
+Index: 233    Random Seed: 0
+Squared norm: 502569917    Squared Approx cutoff: 56124258851    Length: 22418.071
+Uses the structure of ideal lattices: yes
+Method: Hooiwagen projected tours with a second independently verified physical checkpoint
+Attribution: Hooiwagen project
+Organizer note: Hooiwagen project. Original organizer HNF, adaptive integer basis preparation and projected block tours. A second retained physical checkpoint before the observer stopped gave squared norm 502569917 after 35.253900 native CPU seconds in the final stage and 89.252597 CPU seconds along the selected original-input chain.
 Reference: https://github.com/sashakolpakov/hooiwagen
 
 Rank 228 — rank-228_index-229_seed-0.txt

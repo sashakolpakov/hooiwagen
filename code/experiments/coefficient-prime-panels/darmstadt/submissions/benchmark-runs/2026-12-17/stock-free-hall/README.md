@@ -95,7 +95,9 @@ witnesses under the entry cutoffs.
 | 224 / 339 / 0 | Approx-SVP | 35,912,669,261 | cutoff 52,333,685,688 | Vacancy fill |
 | 226 / 227 / 0 | Approx-SVP | 33,659,219,141 | cutoff 53,332,566,099 | Vacancy fill |
 | 228 / 229 / 0 | Approx-SVP | 49,801,007,907 | cutoff 54,222,364,292 | Vacancy fill |
+| 232 / 233 / 0 | Approx-SVP | 502,569,917 | public leader 519,396,032 | Leader replacement |
 | 238 / 239 / 0 | Approx-SVP | 52,127,962,567 | cutoff 59,331,734,725 | Vacancy fill |
+| 252 / 301 / 0 | Approx-SVP | 1,257,993,347 | public leader 1,318,848,554 | Leader replacement |
 | 262 / 263 / 0 | Approx-SVP | 2,228,433,126 | public leader 2,357,348,308 | Leader replacement |
 | 268 / 269 / 0 | Approx-SVP | 1,849,135,512 | public leader 1,981,299,589 | Leader replacement |
 | 282 / 283 / 0 | Approx-SVP | 41,727,061,423 | cutoff 83,357,596,414 | Vacancy fill |
@@ -176,6 +178,17 @@ length by 3.16%, with displayed scores 10,704 and 10,877. The
 selected chain took 353.29 CPU seconds including preparation and
 phase readout.
 [Independent signed replay](rank190-191-0-leader/independent-signed.json)
+
+The rank-232 and rank-252 runs started from their full original organizer
+HNF and crossed the respective same-input leader during width 56. At
+rank 232, the first qualifying checkpoint contained 509,281,066.
+The worker saved a stronger word at 502,569,917 before it stopped.
+The best verified words appeared after 89.25 and 88.17 selected CPU
+seconds. Their displayed scores are 22,418 and 35,468 against 22,790
+and 36,316. The independent replay verified every distinct saved basis
+and excluded the signed rotation orbits of both public words on each
+fixture. [Rank-232 replay](rank232-233-0-observed/independent-signed.json) ·
+[Rank-252 replay](rank252-301-0-observed/independent-signed.json)
 
 The original rank-262 and rank-268 HNFs each returned a
 same-input leader improvement during width 56. At rank 262

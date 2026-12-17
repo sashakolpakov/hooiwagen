@@ -405,6 +405,19 @@ during basis conditioning, with a smaller gain from the exact
 ideal-specific readout.
 [Rank-190 acquisition trace](rank190-191-0-leader/independent-signed.json)
 
+At ranks 232, 252, 262 and 268, the complete original-input basis
+reached the respective Approx leader target during width 56. In each
+case the target was enforced on both squared norm and displayed
+score. At ranks 232 and 262 a second atomic physical checkpoint
+improved on the first qualifying word before shutdown. Retaining
+each strictly better physical basis row preserves this gain without
+requiring the remainder of a tour. These four acquisitions establish
+the result on their named inputs. Further widths and fixture choices
+still require measured trials. [Rank 232](rank232-233-0-observed/independent-signed.json) ·
+[Rank 252](rank252-301-0-observed/independent-signed.json) ·
+[Rank 262](rank262-263-0-observed/verified.json) ·
+[Rank 268](rank268-269-0-observed/verified.json)
+
 ## Follow-up tests
 
 1. **Choose the support against the target.** Compare smaller and
