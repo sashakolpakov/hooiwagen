@@ -1,5 +1,7 @@
 # Darmstadt ideal challenge comparisons
 
+The [submission registry](submissions/INDEX.md) tracks signed entries by input, seed and method. Its [import and verification commands](submissions/README.md) rebuild the database and manual form package.
+
 The official inputs use the coefficient norm. A signed count includes each vector and its negative. The original comparison used fplll 5.5.0 and ran the trials serially on an Apple M5 shared with other programs. Small wall-time differences are sensitive to system load.
 
 Read the signed coefficient vectors with `gzip -dc shortest-vectors.json.gz`. The download contains 624 signed words across eight small official instances, the official rank-64 instance and D8. For a fresh complete-ball run, `count_panel.py --vectors FILE` saves the sorted vectors through the requested radius. [Download the verified shortest-vector coordinates](shortest-vectors.json.gz)

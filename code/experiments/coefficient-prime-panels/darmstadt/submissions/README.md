@@ -1,0 +1,59 @@
+# Darmstadt submission registry
+
+[Open the entry index](INDEX.md) · [Open the manual submission instructions](ready/START-HERE.txt) · [Download the form files](Darmstadt-Approx-SVP.zip)
+
+Every archived result has its own signed coefficient file. A shorter vector adds an entry to the history. The repository also keeps the full organizer input, the exact squared norm, the first HNF expansion coefficient, method, attribution, a byte-for-byte source receipt and recorded organizer status. The catalog and signed files are portable between checkouts. Python 3.10 or later on macOS or Linux is sufficient.
+
+## Update after a run
+
+From this directory, run one of these commands. Each import updates the SQLite database, the index and the manual ZIP in this directory.
+
+```sh
+python3 registry.py add /path/to/signed-word.json --index 256 --seed 1 --method "Description of the run" --attribution Hooiwagen --ideal-use yes --disposition candidate
+python3 registry.py sync /path/to/new-entries.jsonl
+python3 registry.py harvest /path/to/plan-followthrough
+python3 registry.py sync-campaign /path/to/leaderboard-campaign
+```
+
+For continuous intake, run `python3 registry.py watch` in this directory. It checks the inbox every ten seconds and refreshes the archive on changes. A producer can publish a finished manifest by renaming it from a temporary filename into the inbox. Stop the watcher with Ctrl-C.
+
+A producer can write a JSON object per line and invoke `sync` as its last step. `sync` with no arguments reads JSON and JSONL files in [inbox](inbox/). Relative file paths resolve against the incoming manifest. For a single file, the add command accepts bracketed form text or a JSON object with a word array. Supply either the integer array `word` or a `vector_file` containing one bracketed line. Supply `hnf` on first use of an index and seed. Later imports can give its `hnf_sha` or reuse the registered fixture. Use `source` to identify the local evidence file that produced the observation.
+
+For example, a manifest beside an existing signed rank-128 export can use this shape. Set the paths to the actual files.
+
+```json
+{"index":256,"seed":1,"q":13293838,"vector_file":"rank-128_index-256_seed-1.txt","source":"word-13293838.json","method":"Hooiwagen signed-pair correction with a 40-coordinate head after G6K BGJ1","ideal_use":"yes","disposition":"candidate","attribution":"Hooiwagen"}
+```
+
+Use `candidate` for a project entry approved for manual consideration, `research` for a measured result or public-derived transformation retained for review, and `reference` for someone else's signed result. Set `ideal_use` to `yes`, `no`, `mixed` or `unknown`. Supply `note` for the form and `link` for the method citation. A source SHA-256 or HNF SHA-256 supplied in the manifest must match the bytes read. Reimporting an unchanged observation is idempotent. The writer lock serializes overlapping imports, and a failed vector check rejects the batch before publishing its catalog.
+
+[Producer rules](sources.json) let `harvest` read signed output files directly. The included rules cover the rank-128 seed-one corrected-pair outputs, the rank-256 deep-panel outputs and the rank-512 224-row outputs. Each producer file must identify a previously registered HNF by hash. Add a rule for a new producer format or emit the common manifest. The campaign importer reads the team's two organizer hall snapshots and the credited review queue. It matches posted entries by exact signed coefficients, index and seed.
+
+## Inspect the archive
+
+```sh
+python3 registry.py list --rank 128 --seed 1
+python3 registry.py list --rank 512 --qualified
+python3 registry.py verify
+python3 registry.py rebuild
+python3 -m unittest -v test_registry.py
+sqlite3 entries.sqlite3 'SELECT rank,idx,seed,q,vector_file FROM leaderboard WHERE rank=128 AND seed=1;'
+```
+
+[The ledger](catalog.jsonl) has one row per distinct organizer input and signed vector, including all supporting observations. Distinct vectors tied at the same length retain separate IDs. Signed form files live in [vectors](vectors/), [evidence](evidence/) holds the source bytes keyed by SHA-256, and [inputs](inputs/) contains the original HNF bytes compressed with gzip. The ID hashes the concatenated binary SHA-256 digests of the pinned HNF and canonical signed vector. Large squared lengths are stored as decimal strings in SQLite. The `leaderboard` view sorts them numerically using digit count and then digits. The organizer_postings table retains signed public payloads and attribution from each dated snapshot. The credited_queue view exposes the target hall for the separate review queue.
+
+The [selection file](selection.json) identifies the inputs to consider for the manual Approx-SVP package as pairs of organizer index and seed. For each selected dimension, the shortest verified eligible candidate with a documented ideal-use declaration wins. The default selects seed one at ranks 128, 256 and 512. Credited public-derived entries in the review queue remain separate from this package. A dated match in a hall is recorded for the corresponding signed vector. Absence of a match only describes the snapshots in the archive.
+
+Record an actual organizer action against the exact entry ID. The receipt can be the public entry URL or a response reference. Use the actual date and omit private contact details.
+
+```sh
+python3 registry.py record-status ENTRY_ID Approx-SVP submitted --date YYYY-MM-DD --receipt 'Organizer response reference'
+```
+
+[Submission events](submission-events.jsonl) preserve the status of older vectors when a replacement is found. All commands operate locally. Commit the new ledger, fixtures, vector files and regenerated views together to preserve an update in Git.
+
+## What verification establishes
+
+The verifier reads every row of the official evaluation-ideal HNF, checks the identity tail, the first column and the cyclotomic footer for the given index and seed. For a word with coordinates $w_i$, rows after the first have coefficients $w_1,\ldots,w_{n-1}$. The remaining coefficient must be an integer and reconstruct the first coordinate exactly. It recomputes the squared length $q=\sum w_i^2$ and verifies the strict Approx-SVP condition $q^n<n^{2n}P^2$, with $P$ the HNF determinant. Every calculation uses integers.
+
+A membership and Approx-SVP receipt establishes an attained vector. A claim of a global minimum requires its own proof of exclusion at all shorter lengths. The SVP hall labels in the campaign queue are the producer's classifications. The registry independently verifies the signed word, input and Approx threshold.

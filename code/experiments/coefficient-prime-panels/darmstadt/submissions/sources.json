@@ -1,0 +1,44 @@
+[
+  {
+    "pattern": "official-128-seed0/whole-physical/strong128/prefix-distance/joint/pump-return/ordinary-final/pairs/1/word-*.json",
+    "index": 256,
+    "q_key": "q",
+    "hnf_key": "hnf",
+    "metadata": {
+      "method": "Hooiwagen corrected signed pairs with a 40-coordinate head on an ordinary G6K bank prepared using ideal rotations.",
+      "ideal_use": "yes",
+      "disposition": "candidate",
+      "attribution": "Hooiwagen",
+      "link": "https://github.com/sashakolpakov/hooiwagen/tree/6a7279cd70aae0531757c716e647e10ddb38c997/code/experiments/coefficient-prime-panels/darmstadt/benchmarks/attained-words-dec16",
+      "note": "Hooiwagen corrected signed pairs with a 40-coordinate head on an ordinary G6K bank prepared using ideal rotations."
+    }
+  },
+  {
+    "pattern": "full256-cold/deep-256-*/stock/word.json",
+    "index": 512,
+    "q_key": "squared",
+    "hnf_key": "hnf",
+    "metadata": {
+      "method": "Direct flatter reduction, projected BKZ panels of 128, 160 and 192 rows, then stock G6K BGJ1 on 112 rows. Ideal structure used to reconstruct and check the organizer input.",
+      "ideal_use": "no",
+      "disposition": "candidate",
+      "attribution": "Hooiwagen",
+      "link": "https://github.com/sashakolpakov/hooiwagen/tree/6a7279cd70aae0531757c716e647e10ddb38c997/code/experiments/coefficient-prime-panels/darmstadt/benchmarks/rank256-cold",
+      "note": "Direct flatter reduction, projected BKZ panels of 128, 160 and 192 rows, then stock G6K BGJ1 on 112 rows. Ideal structure used to reconstruct and check the organizer input."
+    }
+  },
+  {
+    "pattern": "full512-wave/focus224/*/endpoint/word.json",
+    "index": 1024,
+    "q_key": "q",
+    "hnf_key": "hnf",
+    "metadata": {
+      "method": "Ideal-rotation preparation, overlapping projected reduction, then a 224-row reduction and stock G6K BGJ1 on the first 112 rows.",
+      "ideal_use": "yes",
+      "disposition": "candidate",
+      "attribution": "Hooiwagen",
+      "link": "https://github.com/sashakolpakov/hooiwagen/tree/6a7279cd70aae0531757c716e647e10ddb38c997/code/experiments/coefficient-prime-panels/darmstadt/benchmarks/qualifying-generators",
+      "note": "Ideal-rotation preparation, overlapping projected reduction, then a 224-row reduction and stock G6K BGJ1 on the first 112 rows."
+    }
+  }
+]

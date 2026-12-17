@@ -1,0 +1,54 @@
+Darmstadt Ideal Lattice Challenge — manual Approx-SVP submission kit
+
+The files are ordered from largest dimension to smallest. A file marked
+'Archive copy' is already listed. Skip it when submitting.
+For each remaining file you choose to submit:
+1. Review the dimension-wide Approx-SVP listings before uploading:
+   https://www.latticechallenge.org/ideallattice-challenge/alphasvphalloffame.php
+2. Open the organizer's submission form: https://www.latticechallenge.org/ideallattice-challenge/submission.php
+3. Enter the Index and Random Seed shown for that file. Paste its entire
+   bracketed line, including both brackets, in the Vector field.
+4. Supply your participant name and contact email. Review the ideal-structure
+   declaration for the full acquisition pipeline, and the method attribution
+   and contribution described in the organizer note. In the optional notes
+   field, paste only that entry's Organizer note and Reference.
+   For mixed use, distinguish structural preparation from the later solver.
+   Confirm an unknown declaration with the participant before choosing a box.
+5. Submit the form yourself if you choose to enter that dimension.
+
+The squared cutoff is the largest qualifying integer for the named input.
+The organizer determines admission. All lengths below use the original
+coefficient order. Decimal lengths are rounded to three decimal places.
+
+Rank 512 — rank-512_index-1024_seed-1.txt
+Organizer status: listed | 2026-12-17
+Action: Archive copy. Skip upload for this listed vector.
+Index: 1024    Random Seed: 1
+Squared norm: 227078884453    Squared Approx cutoff: 274583112094    Length: 476527.947
+Uses the structure of ideal lattices: yes
+Method: Hooiwagen ideal-rotation basis preparation and projected panels, followed by stock G6K
+Attribution: Hooiwagen
+Organizer note: Basis prepared using ideal rotations, then reduced using overlapping panels. A 224-row reduction followed by G6K BGJ1 on its first 112 rows produced squared norm 227,078,884,453.
+Reference: https://github.com/sashakolpakov/hooiwagen/blob/6a7279cd70aae0531757c716e647e10ddb38c997/code/experiments/coefficient-prime-panels/darmstadt/benchmarks/qualifying-generators/README.md
+
+Rank 256 — rank-256_index-512_seed-1.txt
+Organizer status: listed | 2026-12-17
+Action: Archive copy. Skip upload for this listed vector.
+Index: 512    Random Seed: 1
+Squared norm: 284528569    Squared Approx cutoff: 68618694035    Length: 16867.975
+Uses the structure of ideal lattices: no
+Method: Hooiwagen projected-panel schedule on the organizer basis, followed by stock G6K
+Attribution: Hooiwagen
+Organizer note: Direct flatter reduction of the organizer basis, overlapping 128-, 160- and 192-row projected BKZ panels, then G6K BGJ1 on the first 112 rows. The search used ordinary lattice arithmetic. Ideal structure was used for input reconstruction and verification. Squared norm 284,528,569.
+Reference: https://github.com/sashakolpakov/hooiwagen/blob/6a7279cd70aae0531757c716e647e10ddb38c997/code/experiments/coefficient-prime-panels/darmstadt/benchmarks/rank256-cold/README.md
+
+Rank 128 — rank-128_index-256_seed-1.txt
+Organizer status: no matched posting recorded
+Action: Check the live table before using this file.
+Index: 256    Random Seed: 1
+Squared norm: 13293838    Squared Approx cutoff: 17003922681    Length: 3646.072
+Uses the structure of ideal lattices: yes
+Method: Hooiwagen signed-pair correction with a 40-coordinate head
+Attribution: Hooiwagen
+Organizer note: The full basis was prepared using ideal rotations. Stock G6K BGJ1 produced a bank of 65,536 vectors. Hooiwagen combined two signed bank vectors and corrected 40 head coordinates to obtain squared norm 13,293,838. Direct pairing reached 14,878,266.
+Reference: https://github.com/sashakolpakov/hooiwagen/blob/6a7279cd70aae0531757c716e647e10ddb38c997/code/experiments/coefficient-prime-panels/darmstadt/benchmarks/attained-words-dec16/README.md#held-out-rank-512-pair-search

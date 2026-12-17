@@ -1,0 +1,215 @@
+"""Export the selected Approx-SVP entries for manual submission."""
+
+from contextlib import ExitStack
+from decimal import Decimal, localcontext
+import fcntl
+from hashlib import sha256
+import json
+import os
+from pathlib import Path
+import re
+import shutil
+import tempfile
+from zipfile import BadZipFile, ZIP_STORED, ZipFile, ZipInfo
+
+
+FORMAT = "hooiwagen.darmstadt.submission-kit.v1"
+VECTOR_NAME = re.compile(r"rank-[1-9]\d*_index-[1-9]\d*_seed-(?:0|[1-9]\d*)\.txt")
+FORM = "https://www.latticechallenge.org/ideallattice-challenge/submission.php"
+STANDINGS = "https://www.latticechallenge.org/ideallattice-challenge/alphasvphalloffame.php"
+
+
+def _json_bytes(value):
+    return (json.dumps(value, ensure_ascii=False, indent=2, sort_keys=True) + "\n").encode()
+
+
+def _make_kit(rows):
+    contents = {}
+    entries = []
+    ranks = set()
+    guide = [
+        "Darmstadt Ideal Lattice Challenge — manual Approx-SVP submission kit",
+        "",
+        "The files are ordered from largest dimension to smallest. A file marked",
+        "'Archive copy' is already listed. Skip it when submitting.",
+        "For each remaining file you choose to submit:",
+        "1. Review the dimension-wide Approx-SVP listings before uploading:",
+        "   " + STANDINGS,
+        "2. Open the organizer's submission form: " + FORM,
+        "3. Enter the Index and Random Seed shown for that file. Paste its entire",
+        "   bracketed line, including both brackets, in the Vector field.",
+        "4. Supply your participant name and contact email. Review the ideal-structure",
+        "   declaration for the full acquisition pipeline, and the method attribution",
+        "   and contribution described in the organizer note. In the optional notes",
+        "   field, paste only that entry's Organizer note and Reference.",
+        "   For mixed use, distinguish structural preparation from the later solver.",
+        "   Confirm an unknown declaration with the participant before choosing a box.",
+        "5. Submit the form yourself if you choose to enter that dimension.",
+        "",
+        "The squared cutoff is the largest qualifying integer for the named input.",
+        "The organizer determines admission. All lengths below use the original",
+        "coefficient order. Decimal lengths are rounded to three decimal places.",
+    ]
+    for row in sorted(rows, key=lambda item: int(item["rank"]), reverse=True):
+        rank, index, seed = (int(row[key]) for key in ("rank", "index", "seed"))
+        if rank < 1 or index < 1 or seed < 0 or rank in ranks:
+            raise ValueError(f"Unexpected or duplicate index/seed at rank {rank}")
+        ranks.add(rank)
+        filename = f"rank-{rank}_index-{index}_seed-{seed}.txt"
+        vector_text = row["vector_text"]
+        vector = [int(x) for x in vector_text.strip()[1:-1].split()]
+        canonical = "[" + " ".join(map(str, vector)) + "]\n"
+        q, cutoff = int(row["q"]), int(row["cutoff"])
+        if (len(vector) != rank or vector_text != canonical or not 0 < q <= cutoff
+                or sum(x * x for x in vector) != q):
+            raise ValueError(f"Vector, norm, or Approx cutoff mismatch for {filename}")
+        if not re.fullmatch(r"[0-9a-f]{64}", row["hnf_sha"]):
+            raise ValueError(f"Invalid HNF digest for {filename}")
+        if row["ideal_use"] not in {"yes", "no", "mixed", "unknown"}:
+            raise ValueError(f"Invalid ideal-use declaration for {filename}")
+        contents[filename] = vector_text.encode("ascii")
+        entry = {key: row[key] for key in ("id", "hnf_sha", "method", "ideal_use",
+                                             "note", "link", "attribution")}
+        for key in ("novelty", "source_sha", "organizer_status"):
+            if row.get(key):
+                entry[key] = row[key]
+        vector_hash = sha256(contents[filename]).digest()
+        entry.update(rank=rank, index=index, seed=seed, q=str(q), cutoff=str(cutoff),
+                     file=filename, vector_sha256=vector_hash.hex())
+        # Match the registry's content identity independently of editable observations.
+        entry["entry_sha256"] = sha256(bytes.fromhex(row["hnf_sha"]) + vector_hash).hexdigest()
+        if re.fullmatch(r"[0-9a-f]{64}", row["id"]) and row["id"] != entry["entry_sha256"]:
+            raise ValueError(f"Entry ID disagrees with its HNF and vector for {filename}")
+        entries.append(entry)
+        with localcontext() as context:
+            context.prec = max(32, len(str(cutoff)) + 8)
+            length = format(Decimal(q).sqrt(), ".3f")
+        status = str(entry.get("organizer_status", "")).strip() or "No matched posting recorded"
+        archive_only = status.lower().startswith("listed")
+        guide.extend([
+            "", f"Rank {rank} — {filename}",
+            f"Organizer status: {status}",
+            ("Action: Archive copy. Skip upload for this listed vector." if archive_only
+             else "Action: Check the live table before using this file."),
+            f"Index: {index}    Random Seed: {seed}",
+            f"Squared norm: {q}    Squared Approx cutoff: {cutoff}    Length: {length}",
+            f"Uses the structure of ideal lattices: {entry['ideal_use']}",
+            f"Method: {entry['method']}", f"Attribution: {entry['attribution']}",
+            f"Organizer note: {entry['note']}", f"Reference: {entry['link']}",
+        ])
+        if "novelty" in entry:
+            guide.append(f"Method novelty: {entry['novelty']}")
+    if not entries:
+        guide.append("No verified eligible entries match the current selection.")
+    contents["START-HERE.txt"] = ("\n".join(guide) + "\n").encode()
+    manifest = {"format": FORMAT, "entries": entries,
+                "files": {name: sha256(body).hexdigest() for name, body in contents.items()}}
+    contents["manifest.json"] = _json_bytes(manifest)
+    return contents, manifest
+
+
+def _owned_files(body):
+    manifest = json.loads(body)
+    if manifest.get("format") != FORMAT or not isinstance(manifest.get("files"), dict):
+        raise ValueError("The destination manifest belongs to another export")
+    names = manifest["files"]
+    if "START-HERE.txt" not in names or any(
+        (name != "START-HERE.txt" and not VECTOR_NAME.fullmatch(name))
+        or not re.fullmatch(r"[0-9a-f]{64}", digest) for name, digest in names.items()
+    ):
+        raise ValueError("Invalid generated-file inventory in destination manifest")
+    return names
+
+
+def _check_archive(path):
+    if path.is_symlink() or not path.is_file():
+        raise FileExistsError(f"Archive destination is not a regular file: {path}")
+    try:
+        with ZipFile(path) as archive:
+            names = _owned_files(archive.read("manifest.json"))
+            if sorted(archive.namelist()) != sorted([*names, "manifest.json"]):
+                raise ValueError("modified member list")
+            if any(sha256(archive.read(name)).hexdigest() != digest
+                   for name, digest in names.items()):
+                raise ValueError("modified archive contents")
+    except (BadZipFile, KeyError, ValueError, TypeError, AttributeError) as exc:
+        raise FileExistsError(f"Preserving unrelated or modified archive: {path}") from exc
+
+
+def export_kit(rows, output_dir, archive_path):
+    """Create a repeatable directory and flat ZIP, returning the manifest dictionary.
+
+    The core selects and verifies the records. This adapter also validates their
+    dimensions, serialization, grades and cutoff before replacing any generated file.
+    The caller chooses one entry per eligible dimension.
+    """
+    contents, manifest = _make_kit(rows)
+    out = Path(output_dir)
+    archive = Path(archive_path)
+    if out.is_symlink() or archive.is_symlink():
+        raise ValueError("Use a real kit directory and archive destination")
+    out = out.resolve()
+    archive = archive.resolve()
+    if archive == out or archive in [out / name for name in contents] or (
+        archive.parent == out and VECTOR_NAME.fullmatch(archive.name)
+    ):
+        raise ValueError("Archive path conflicts with the kit")
+    out.mkdir(parents=True, exist_ok=True)
+    archive.parent.mkdir(parents=True, exist_ok=True)
+    with ExitStack() as stack:
+        # Exports sharing a directory or archive serialize without persistent lock files.
+        for directory in sorted({out, archive.parent}):
+            fd = os.open(directory, os.O_RDONLY)
+            stack.callback(os.close, fd)
+            fcntl.flock(fd, fcntl.LOCK_EX)
+        previous = out / "manifest.json"
+        if previous.is_symlink() or (previous.exists() and not previous.is_file()):
+            raise FileExistsError(f"Preserving unrelated manifest: {previous}")
+        old = _owned_files(previous.read_bytes()) if previous.exists() else {}
+        if archive.exists():
+            _check_archive(archive)
+        for name in (set(old) | set(contents)) - {"manifest.json"}:
+            target = out / name
+            if target.is_symlink() or (target.exists() and (
+                name not in old or not target.is_file()
+                or sha256(target.read_bytes()).hexdigest() != old[name]
+            )):
+                raise FileExistsError(f"Preserving unrelated or modified file: {target}")
+
+        stage = Path(stack.enter_context(tempfile.TemporaryDirectory(dir=out)))
+        zip_stage = Path(stack.enter_context(tempfile.TemporaryDirectory(dir=archive.parent)))
+        for name, body in contents.items():
+            (stage / name).write_bytes(body)
+        packed = zip_stage / "export.zip"
+        with ZipFile(packed, "w", compression=ZIP_STORED) as zip_file:
+            for name, body in contents.items():
+                info = ZipInfo(name, (1980, 1, 1, 0, 0, 0))
+                info.create_system = 3
+                info.external_attr = 0o100644 << 16
+                zip_file.writestr(info, body)
+
+        # Each rename is atomic. Write the directory manifest last and undo all
+        # completed changes on a filesystem error, including a separate archive.
+        updates = [(out / name, stage / name) for name in contents if name != "manifest.json"]
+        updates.extend((out / name, None) for name in sorted(set(old) - set(contents)))
+        updates.extend([(archive, packed), (previous, stage / "manifest.json")])
+        changed = []
+        try:
+            for pos, (target, new_file) in enumerate(updates):
+                backup = None
+                if target.exists():
+                    backup = (zip_stage if target == archive else stage) / f"backup-{pos}"
+                    shutil.copy2(target, backup)
+                if new_file is None:
+                    target.unlink(missing_ok=True)
+                else:
+                    os.replace(new_file, target)
+                changed.append((target, backup))
+        except OSError:
+            for target, backup in reversed(changed):
+                if backup is None:
+                    target.unlink(missing_ok=True)
+                else:
+                    os.replace(backup, target)
+            raise
+    return manifest
