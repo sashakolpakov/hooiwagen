@@ -10,6 +10,28 @@ from verification import digest, parse_vector, vector_text, wire_bytes
 
 
 class MethodCreditTest(unittest.TestCase):
+    def test_generator_controls_credit_the_emitted_word_and_preserve_stock_cap(self):
+        ids = {
+            'c78ece39bb1721436e31c5bc1920097de520edcab236d50f5b5edc24098dc4a4': (2636046, 2636046),
+            '9b54b6c08619f805b334a8822a3f9bc06b171828e3d1135ccdbd4182859d741e': (3163357, 3134930),
+        }
+        credits = classify_entries(HOME, only_ids=ids)
+        for ident, (stock, minimum) in ids.items():
+            with self.subTest(minimum=minimum):
+                c = credits[ident]
+                self.assertEqual(c['classification'], NATIVE)
+                self.assertFalse(c['also_stock'])
+                self.assertIn(f'cap {stock}.', c['reason'])
+                receipt = json.loads(wire_bytes(HOME / 'evidence' / (c['source_sha'] + '.gz')))
+                obs = dict(source_group='project', disposition='research', source=c['source'], source_sha=c['source_sha'])
+                row = dict(rank=c['rank'], index=c['idx'], seed=c['seed'], q=minimum, hnf_sha=receipt['original'])
+                word = parse_vector((HOME / c['vector_file']).read_text())
+                self.assertEqual(word, receipt['one'])
+                opposite = [-x for x in word]
+                other_id = entry_id(row['hnf_sha'], digest(vector_text(opposite).encode()))
+                with self.assertRaisesRegex(ValueError, 'signed archived output'):
+                    acquisition(HOME, dict(row, id=other_id), obs, lambda _: receipt, opposite, {})
+
     def test_archived_phase_rows_bind_matrix_sign_operation_and_identity(self):
         path = HOME / PHASE_ARCHIVE.parent / 'fixture-results/54-81-0.json.gz'
         raw = path.read_bytes()

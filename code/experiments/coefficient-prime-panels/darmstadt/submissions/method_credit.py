@@ -28,6 +28,10 @@ RANK220_RECEIPT = '0343c263e386e245ef7f81d9e15e43a836d88d1ead972ff3d4a4a10ccb710
 RANK220_BASIS = 'caed27b9de2eec14752f99222c4acf8168288545dbfc9de0afe35077157bf0b0'
 RANK220_HNF = 'ff9013348b0fc9d97f8d60a686d15fe77f3a3ef60795ed8f072de3398952f072'
 RANK220_READER = '498d9d2b385da84f6cfca4564f63e00e452cc8d8de7e5a7aee7727807e2c8d26'
+GENERATOR_CONTROL_RECEIPTS = {
+    '0fb0091634cb5be9904a81435024855fc9ab20b16b846f6d78e78ee2bcf219b5',
+    'c1bb309f9c83a7bd4fd1ad61ede5867c80a87e03e4f4250f295bc1cf96b0e29c',
+}
 REVIEWED_GUARDED_RETURNS = {
     '51a12d0fdcc1dfe461f469405cface6725bfc5b75590cbc13e87390614e2f3c1',
 }
@@ -231,6 +235,26 @@ def acquisition(home, row, obs, evidence, word, records, archived_phases=None):
             raise ValueError('Phase observation does not match its signed output and original input')
         return item[:2]
     receipt = evidence(obs['source_sha'])
+    if obs['source_sha'] in GENERATOR_CONTROL_RECEIPTS:
+        original = Basis.read(wire_bytes(home / fixture(row['hnf_sha'])))
+        original.verify(word, q)
+        if (receipt['one'] != word or receipt['minimum'] != q or original.sha != receipt['original']
+                or original.sha != row['hnf_sha']
+                or (receipt['rank'], receipt['conductor'], receipt['seed']) != (original.rank, original.index, original.seed)
+                or (row['rank'], row['index'], row['seed']) != (original.rank, original.index, original.seed)
+                or row['id'] != entry_id(original.sha, digest(vector_text(word).encode()))):
+            raise ValueError('Generator control does not match its signed archived output and input')
+        matrix_sha = receipt['reduced_basis_sha256']
+        data = (home / 'certified-minima' / 'assets' / (matrix_sha + '.txt')).read_bytes()
+        if digest(data) != matrix_sha:
+            raise ValueError('Generator control has a changed stock basis')
+        rows = [parse_vector(line) for line in data.decode('ascii').strip()[1:-1].strip().splitlines()]
+        if len(rows) != original.rank or min(original.verify(r)[0] for r in rows) != receipt['cap']:
+            raise ValueError('Generator control disagrees with its archived stock cap')
+        overlap = word in rows or [-x for x in word] in rows
+        credit = METHOD_AND_STOCK if overlap else NATIVE
+        return credit, (f"Stock flatter and BKZ supplied the full basis and cap {receipt['cap']}. "
+                        f"Hooiwagen's closed-ball enumeration returned this signed minimum at {q}.")
 
     def matches(item):
         return isinstance(item, dict) and item.get('word') == word
