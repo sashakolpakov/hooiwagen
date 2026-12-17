@@ -1,0 +1,68 @@
+{
+  "cases": [
+    {
+      "seed": 0,
+      "organizer_sha256": "f9d90473ab874961eb5c6c9160c055373044f018f6365485892df66bca380440",
+      "source_rows": 224,
+      "minor_mod_65537": 32544,
+      "incoming": 9187538056369808334020,
+      "arms": [
+        {
+          "arm": "projected",
+          "squared": 4797478836503266154833,
+          "signed_emissions": 14,
+          "first_hnf_coefficient": -5353097727,
+          "original_rows_used": 223,
+          "last_original_row": 224,
+          "signed_sha256": "f867a9279fd0d698325596200553e807b84d4422fb6a91f54c55c92d19c255f0"
+        },
+        {
+          "arm": "ordinary",
+          "squared": 5485998868008400082834,
+          "signed_emissions": 14,
+          "first_hnf_coefficient": -41228435342,
+          "original_rows_used": 95,
+          "last_original_row": 115,
+          "signed_sha256": "3131768498a697f1263410464ac1f83197f26f9491b55664612b831efab74369"
+        }
+      ],
+      "wide_squared": 2409862333312803108757,
+      "wide_first_hnf_coefficient": -40038506517,
+      "verification_cpu": 2.050344
+    },
+    {
+      "seed": 1,
+      "organizer_sha256": "fa1ad152b522f044a9c20d772bfda7853cf2878fe7acf2548a6271dab7cbaf93",
+      "source_rows": 224,
+      "minor_mod_65537": 63288,
+      "incoming": 7466216435025368345675,
+      "arms": [
+        {
+          "arm": "projected",
+          "squared": 3560609266987020300138,
+          "signed_emissions": 14,
+          "first_hnf_coefficient": -41961806025,
+          "original_rows_used": 223,
+          "last_original_row": 224,
+          "signed_sha256": "de33a466f613ef448e202dd6b34428583f3a5426a15cfe6ed23fe230e80d4755"
+        },
+        {
+          "arm": "ordinary",
+          "squared": 3849048820609032953830,
+          "signed_emissions": 14,
+          "first_hnf_coefficient": -17020776496,
+          "original_rows_used": 94,
+          "last_original_row": 111,
+          "signed_sha256": "2249be498c0dddd2cf2a79d307acc3021c5e6cc24ec3b756fea68edb7eef96bf"
+        }
+      ],
+      "wide_squared": 2233569536686907384536,
+      "wide_first_hnf_coefficient": -30494339364,
+      "verification_cpu": 2.026944
+    }
+  ],
+  "certificate_sha256": "7374bab54d19e9a241a4245560e7d059517d57c5fe6287138bdac66370ac396f",
+  "total_cpu": 4.199675,
+  "total_wall": 7.085157542023808,
+  "python": "3.14.6"
+}

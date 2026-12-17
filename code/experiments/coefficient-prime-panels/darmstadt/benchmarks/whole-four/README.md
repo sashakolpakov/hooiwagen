@@ -1,0 +1,14 @@
+# Repricing four full Darmstadt minimum intervals
+
+| Original rank | Seed zero squared minimum interval | Seed one squared minimum interval |
+|---|---:|---:|
+| 512 | 1,149,457 to 59,525,669 | 1,136,449 to 59,484,683 |
+| 1,024 | 1,091,887 to 115,466,117 | 1,089,511 to 115,457,274 |
+
+Run `python3 -B verify.py /path/to/cumulative-packing` with python-flint and assertions enabled. The four public files and their exact hashes are listed in [inputs.json](inputs.json), relative to the manuscript repository at commit `2b5e27d3ebf321dac7090329a1e250a82375568c`. If this directory is installed next to `cumulative-packing`, the argument is optional. The script prints one JSON record per rank. [Signed numerical output and CPU scopes](checked.json)
+
+**Upper endpoints.** The executable uses the published angular polynomials, weights, root boxes, harmonic coefficient signs, original modulus and root for both seeds. It reconstructs each literal organizer HNF hash, rechecks angular positivity and the old cumulative signs, proves the required integral sign at the new endpoint by outward-rounded 352-bit quadrature, and isolates the final integer. Its radial parameter is 2, with degree parameter rank/4. This is the full-slope case of the published radial argument. The two upper-endpoint checks took 1.06 and 6.36 CPU seconds for the two ranks, respectively, on the archived run, covering both seeds at each rank. These are existence ceilings; the proof supplies no original vector.
+
+**Lower endpoints.** This package replays the final transfer inequalities conditional on three earlier certificates. The required inputs are (i) the audited roots and empty profile trees at the anchor caps with the specified energy budgets and rank bins, (ii) the odd norm-cofactor floors 165,512,193 at rank 512 and 165,513,217 at rank 1,024, and (iii) the enclosing coefficients of the four physical inverse matrices supplied in this package. The underlying files and original HNF identities are pinned, and the checker regenerates each one-coordinate and two-coordinate interval from those matrices. Directed power comparisons, rational logarithm brackets and enumeration of the integer pairs certify the surviving order and energy tests, separately for the odd and even norm cases. It took 0.37 and 0.36 CPU seconds for the two lower transfers at each rank. The historical trees had 351,473 / 11,101,293 visits at rank 512 and 10,315,195 / 11,157,448 at rank 1,024.
+
+The archived tree and class inputs have independent prior checks. This compact reader does **not** regenerate those trees, prove the inverse enclosures from first principles, or rerun the class-group computations. The lower transfer uses their certified budgets. The four upper endpoints can be reproduced using the published angular and radial files with no lower-certificate dependency. The manifest records the additional lower-certificate provenance. [Dependencies](upstream.json) · [Repricing code](verify.py)

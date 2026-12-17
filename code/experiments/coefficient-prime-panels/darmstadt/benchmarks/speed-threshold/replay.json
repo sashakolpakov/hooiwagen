@@ -1,0 +1,36 @@
+{
+  "results": [
+    {
+      "seed": 0,
+      "setup": "field",
+      "first": 573723371,
+      "best": 573723371,
+      "signed_emissions": 15
+    },
+    {
+      "seed": 0,
+      "setup": "ordinary",
+      "first": null,
+      "best": 637161264,
+      "signed_emissions": 15
+    },
+    {
+      "seed": 1,
+      "setup": "field",
+      "first": 568974923,
+      "best": 518793451,
+      "signed_emissions": 15
+    },
+    {
+      "seed": 1,
+      "setup": "ordinary",
+      "first": null,
+      "best": 628290230,
+      "signed_emissions": 11
+    }
+  ],
+  "cpu_seconds": 4.270392,
+  "wall_seconds": 16.75928216567263,
+  "clean_whole_process_cpu": 4.342065000000001,
+  "clean_whole_process_wall": 16.863235333003104
+}

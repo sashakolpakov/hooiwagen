@@ -1470,17 +1470,64 @@ exact rank-16 search.
 \href{https://github.com/sashakolpakov/hooiwagen/blob/main/code/experiments/coefficient-prime-panels/darmstadt/benchmarks/multi-evaluation/README.md}{Defining equations, full HNFs and shell replay.}
 
 \paragraph{Official Darmstadt ideals.}\phantomsection\label{bench:darmstadt}
-On the rank-256, conductor-512, seed-zero input, our vector has squared
-length \(467{,}271{,}775\). The shortest vector listed for this input
-on 16 December 2026 was Niharika Gauraha's \(601{,}161{,}490\).
-This saves 22.27\% in squared length and 11.84\% in Euclidean length.
-Signed rotations preserve length here, so the new vector lies in a
-different orbit. The record-producing sieve beat the listing
-in 37.33 seconds wall and reached our vector in 129.77 seconds wall.
-The listing gives no comparable time.
-Its global optimality is open. At rank 60, conductor 61, a search from
-the organizer basis took 23.65 CPU seconds to prove the exact minimum \(4{,}363{,}319\).
-A rotation of Christopher Smith's listed \(4{,}434{,}614\) also attains it.
+On the rank-256, conductor-512, seed-zero input, the shortest vector listed
+on 16 December 2026 was Niharika Gauraha's, of squared length 601,161,490.
+Our vector has squared length 299,135,891, a reduction of 50.24\%
+in squared length and 29.46\% in length. A search from the organizer
+basis took 739.31 CPU seconds through its 192-row reduction and stock
+sieve readout. Correcting pairs from its terminal database took a further
+30.94 GPU seconds. Re-emitting that database for the experiment cost
+60.52 native CPU seconds. The seed-one sieve alone reached 284,528,569
+in 749.17 CPU seconds. Global optimality remains open.
+
+A shorter schedule starting from the two organizer bases first beat
+601,161,490 in 160.01 and 147.92 CPU seconds (586.86 and 497.42 seconds
+elapsed on the shared Apple M5). The matched ordinary runs remained
+above it, even with five intermediate diagnostic sieves, after 243.62 and
+236.64 CPU seconds. With those same diagnostics the new runs cost 171.53
+and 175.04 CPU seconds. Gauraha's
+listing gives no comparable time. In a separate three-seed comparison,
+both reductions began with the same full basis, used a 120-CPU-second
+allowance and ended with the same stock sieve on 112 rows.
+\begin{center}
+\begin{tabular}{r rr rr}
+\toprule
+& \multicolumn{2}{c}{Whole-basis BKZ} & \multicolumn{2}{c}{Projected panels}\\
+Seed & Squared length & CPU s & Squared length & CPU s\\
+\midrule
+0 & 850,491,994 & 425.94 & 375,234,485 & 416.93\\
+1 & 943,881,438 & 419.08 & 402,325,414 & 408.21\\
+2 & 899,518,258 & 415.26 & 446,036,082 & 421.63\\
+\bottomrule
+\end{tabular}
+\end{center}
+These totals include basis preparation and signed readout. The first
+112 rows of each final basis also explain a geometric advantage. For each
+input a fixed packing bound scales as \(\det(BB^{\mathsf T})^{1/112}\)
+for the supplied 112-row matrix \(B\). On the three panel heads the
+guaranteed squared lengths fall to 582,769,799, 583,431,192 and
+570,265,077. All three whole-basis control heads gave ceilings above
+one billion. This retrospective determinant test uses no emitted vector.
+\href{https://github.com/sashakolpakov/hooiwagen/blob/main/code/experiments/coefficient-prime-panels/darmstadt/benchmarks/rank256-head-volume/README.md}{Six exact Gram determinants and bounds.}
+The reduction
+in squared length repeated on the designated third seed, whose whole-basis
+control was added after the panel run. On two rank-1,024 inputs the
+same comparison on prepared 224-row sections reduced squared length by
+12.55\% and 7.49\% at 36 reduction and 12 sieve CPU seconds per arm.
+With wider windows the same sections subsequently returned original words of squared length 2,409,862,333,312,803,108,757 and 2,233,569,536,686,907,384,536. They appeared by 49.55 and 19.95 sieve CPU seconds after 119.22 and 118.78 CPU seconds of further conditioning.
+\href{https://github.com/sashakolpakov/hooiwagen/blob/main/code/experiments/coefficient-prime-panels/darmstadt/benchmarks/projected-224/README.md}{Rank-1,024 signed comparisons and setup costs.}
+\href{https://github.com/sashakolpakov/hooiwagen/blob/main/code/experiments/coefficient-prime-panels/darmstadt/benchmarks/rank256-cold/README.md}{Signed comparisons and reproducible checks.}
+\href{https://github.com/sashakolpakov/hooiwagen/blob/main/code/experiments/coefficient-prime-panels/darmstadt/benchmarks/speed-threshold/README.md}{Time to the first verified crossing.}
+
+On the distinct rank-256, conductor-257 input, the coefficient norm varies
+with the choice of cyclic origin. The centered search returned 340,041,388
+as emitted and 338,906,332 at its best origin, in 581.46 CPU seconds from
+the organizer basis. Christopher Smith's listed word scores 553,118,577
+as submitted and 552,357,480 at its best origin. The origin-matched
+decrease is 38.64\% in squared length. Smith reported eight seconds.
+At rank 60, conductor 61, our 23.65-CPU-second search from the organizer
+basis proved the exact squared minimum 4,363,319. A rotation of Smith's
+listed 4,434,614 attains that minimum.
 \href{https://github.com/sashakolpakov/hooiwagen/blob/main/code/experiments/coefficient-prime-panels/darmstadt/benchmarks/standings/README.md}{Dated standings and original-coordinate comparison.}
 
 For seed zero and cyclotomic index twice the rank, each complete-shell
@@ -1547,12 +1594,13 @@ produced 98 verified signed rotations in 229,142,528 nodes. Both trees
 were unfinished. The 2013 SVP submission by Ishiguro, Kiyomoto,
 Miyake and Takagi gives a word \(x\) of squared length 8,757,825 on
 the same input. The full squared-minimum intervals on seeds zero and one
-are \([2{,}165{,}001,8{,}757{,}825]\) and \([1{,}765{,}001,15{,}030{,}063]\).
-On seed zero two integral quadratic bounds on the same 96 coordinates
-exhausted 1,812,787,409 branches without a nonzero leaf. On seed one a
-relative-norm search excluded the last grade in 2,518,097 extensions.
-\href{https://github.com/sashakolpakov/hooiwagen/blob/main/code/experiments/coefficient-prime-panels/darmstadt/benchmarks/rank128-window/README.md}{Original-input replay and terminal records.}
-\href{https://github.com/sashakolpakov/hooiwagen/blob/main/code/experiments/coefficient-prime-panels/darmstadt/benchmarks/attained-words-dec16/README.md}{Signed upper bounds.}
+are \([2{,}200{,}001,8{,}757{,}825]\) and \([2{,}000{,}001,14{,}426{,}709]\).
+Intersecting an original-norm bound with a rotation-averaged quadratic bound
+on a full basis preserves at least one representative of every short orbit.
+The two complete integer trees had 1,029,888,980 and 2,383,035,516 visits.
+Only zero survived. A verified stock sieve emission supplies the seed-one
+upper endpoint.
+\href{https://github.com/sashakolpakov/hooiwagen/blob/main/code/experiments/coefficient-prime-panels/darmstadt/benchmarks/rank128-window/README.md}{Both full-input replays and signed endpoints.}
 A 30-minute traversal on seed zero at
 the public upper endpoint returned 112 signed words before rotation
 and recovered its 256-word orbit. The full traversal remained unfinished.
@@ -1693,7 +1741,13 @@ at least \(q(x)\). Adding nonnegative multiples of
 \(q((1\pm X^k)x)-q(x)\) to the rotation-averaged energy therefore gives an
 upper bound on that energy at \(x\). Bounding it Fourier mode by mode
 tightens the two tree sizes to fewer than \(2^{8127}\) and \(2^{8207}\)
-nodes while preserving a rotation of every shortest word.
+nodes. The same argument retains every orbit locally minimal under the
+positive-weight multipliers. Every nonlocal word descends to one of
+these orbits by strictly decreasing positive integral grade. Reversing
+the steps by exact division in the ideal recovers the entire ball.
+With 15 and 19 multipliers, the disjoint balls of radius
+\(\sqrt{\mu_{\rm lower}}/2\) around the output words bound the extra
+division trials by \(2^{4542}\) and \(2^{4543}\), respectively.
 \href{https://github.com/sashakolpakov/hooiwagen/blob/main/code/experiments/coefficient-prime-panels/darmstadt/benchmarks/tree-cost/README.md}{Input geometry, annulus inequalities and independent prices.}
 
 For Niharika Gauraha's December 15 rank-256 words \(x,y\) of squared
@@ -1856,9 +1910,9 @@ integer squared radius the excess over this bound must come from
 shorter differences. Bounding the contribution per difference, or
 counting signed sums of rotations when the minimum is small, gives
 the following counts in the original ideals. For the existence bound, weight a point at radius \(r\) in the unit
-ball by \(W(r)=\exp((4/3)(1-\sqrt{r^n}))\).
+ball by \(W(r)=\exp(\lambda(1-\sqrt{r^n}))\), with \(\lambda=4/3\) at rank 256 and \(\lambda=2\) at ranks 512 and 1,024.
 Under uniform volume, \(r^n\) is uniform on \([0,1]\).
-The diagonal penalty is \(M(8/3)/M(4/3)^2\), where
+The diagonal penalty is \(M(2\lambda)/M(\lambda)^2\), where
 \(M(t)=2(e^t-1-t)/t^2\). A certified weighted angular integral permits
 the larger endpoint used for the existence column. The counting column
 uses the earlier unweighted calculation.
@@ -1868,10 +1922,10 @@ uses the earlier unweighted calculation.
 Rank & Seed & Existence cap & Counting radius & Orbits, at least\\
 \midrule
 256 & 0 & 31,197,725 & 31,238,506 & 129\\
-512 & 0 & 59,538,486 & 59,577,660 & 87,382\\
-512 & 1 & 59,497,492 & 59,536,639 & 176,412\\
-1,024 & 0 & 115,478,643 & 115,516,807 & 18,280,805,147\\
-1,024 & 1 & 115,469,799 & 115,507,961 & 18,280,805,147\\
+512 & 0 & 59,525,669 & 59,577,660 & 87,382\\
+512 & 1 & 59,484,683 & 59,536,639 & 176,412\\
+1,024 & 0 & 115,466,117 & 115,516,807 & 18,280,805,147\\
+1,024 & 1 & 115,457,274 & 115,507,961 & 18,280,805,147\\
 \bottomrule
 \end{tabular}
 \end{center}
@@ -1879,7 +1933,19 @@ Both radii are squared. Every counted orbit lies within the counting
 radius and contains \(2n\) distinct nonzero words. These proofs
 give existence and population bounds without constructing coordinates.
 \href{https://github.com/sashakolpakov/hooiwagen/blob/main/code/experiments/coefficient-prime-panels/darmstadt/benchmarks/cumulative-packing/README.md}{Orbit counts and arithmetic replay.}
-\href{https://github.com/sashakolpakov/hooiwagen/blob/main/code/experiments/coefficient-prime-panels/darmstadt/benchmarks/cumulative-packing/volume_radial.md}{Radial moments and existence bounds.}
+\href{https://github.com/sashakolpakov/hooiwagen/blob/main/code/experiments/coefficient-prime-panels/darmstadt/benchmarks/whole-four/README.md}{Radial integral and verification of the four higher-rank bounds.}
+
+If the squared minimum in either dyadic ideal is at most \(U\), the
+\(n\) independent rotations of a first have squared lengths at most \(U\).
+Saturate the span of each successive prefix inside the full ideal.
+At each step the new quotient is infinite cyclic. If the incoming
+vector generates it, keep that vector. Otherwise a primitive lift has
+perpendicular squared length at most \(U/4\). Rounding its earlier
+coordinates costs at most \((i-1)U/4\) at step \(i\), since each
+preceding squared Gram--Schmidt length is at most \(U\). Thus some
+integral basis has maximum squared row length at most \(nU/4\).
+On all four higher-rank inputs this is below the Approx-SVP cutoff.
+\href{https://github.com/sashakolpakov/hooiwagen/blob/main/code/experiments/coefficient-prime-panels/darmstadt/benchmarks/short-bases/README.md}{Basis argument, antecedents and four numerical bounds.}
 
 For the seed-zero inputs of ranks 512 and 1,024, lower bounds come
 from the degree-32 field used above. The relative norm of each input ideal is its
@@ -1903,8 +1969,8 @@ in a ball about the constant $B^g$. Complete searches of the
 degree-64 real evaluation ideals give whole-input squared floors
 1,120,604 and 1,082,809 from this published cofactor alone.
 With the stronger cofactor bounds, signed inequalities on the child
-coordinates raise the floors at ranks 512 and 1,024 to 1,149,445 and
-1,091,881 on seed zero, and to 1,136,438 and 1,089,505 on seed one.
+coordinates raise the floors at ranks 512 and 1,024 to 1,149,457 and
+1,091,887 on seed zero, and to 1,136,449 and 1,089,511 on seed one.
 \href{https://github.com/sashakolpakov/hooiwagen/blob/main/code/experiments/coefficient-prime-panels/darmstadt/benchmarks/whole-ideal-current.json}{Higher exclusions and verification records.}
 \href{https://github.com/sashakolpakov/hooiwagen/blob/main/code/experiments/coefficient-prime-panels/darmstadt/benchmarks/relative-profile/README.md}{Compact replay of the degree-64 bounds.}
 
@@ -2107,18 +2173,31 @@ The seconds have squared length \(993{,}699{,}708{,}404\) and span an
 index-256 subideal.
 \href{https://github.com/sashakolpakov/hooiwagen/blob/main/code/experiments/coefficient-prime-panels/darmstadt/benchmarks/high-rank-shells/README.md}{Exact shells and independent replay.}
 
+At rank 512, seed zero, two words of squared lengths
+241,891,857,396 and 250,153,616,007 both beat the Approx-SVP cutoff
+274,772,303,847. On seed one the lengths are 227,078,884,453 and
+254,565,809,333 at cutoff 274,583,112,094. In each pair the indices
+\(|N(x)|/P\) and \(|N(y)|/P\) are coprime. The index of \(xR+yR\)
+in the organizer ideal divides both, so the 1,024 rotations generate
+the entire ideal over the integers. The seed-zero winner appeared by
+78.26 native CPU seconds after 960 plus 988.75 CPU seconds of full-basis
+preparation. The seed-one winner appeared by 52.67 native CPU seconds
+after 960 plus 825.53 seconds of full-basis preparation and 48.57 CPU
+seconds for its 224-row section.
+\href{https://github.com/sashakolpakov/hooiwagen/blob/main/code/experiments/coefficient-prime-panels/darmstadt/benchmarks/qualifying-generators/README.md}{Signed generators, index checks and stage timings.}
+
 For a dyadic word \(z=a+Xb\), put \(Y=X^2\).
 The two forms \(q_\pm(z)=q(z)\pm\frac23\langle a,(1-Y)b\rangle\)
 average to \(q(z)\), and multiplication by \(X\) interchanges them.
 Thus at a fixed cap the two tests together cover every word in a
 section, and either test retains an orientation of every full rotation orbit.
-On the same 112 physical rows the negative form gave squared lengths
+In an earlier matched 112-row test the negative form gave squared lengths
 \(489{,}983{,}142{,}723\) at rank 512 and
 \(3{,}128{,}618{,}261{,}026{,}091{,}563{,}594\) at rank 1,024 on seed zero.
 At rank 1,024 the signed schedule improved the best ordinary squared
 length by 5.62\% at the common 124.20 CPU-second cutoff.
 On seed one an ordinary run won, at
-\(3{,}202{,}581{,}355{,}953{,}633{,}221{,}191\).
+\(3{,}202{,}581{,}355{,}953{,}633{,}221{,}191\). The later 224-row results above improve both original witnesses. The rank-1,024 Approx targets remain open.
 On held-out rank-512 seeds four and five, correcting signed pairs from
 a 65,536-entry sieve database on the first 32 of 104 basis rows improved
 on the best uncorrected pair by 21.03\% and 15.23\% in squared length.

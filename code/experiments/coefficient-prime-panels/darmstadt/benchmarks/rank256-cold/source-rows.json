@@ -1,0 +1,32 @@
+[
+  {
+    "seed": 0,
+    "bank_bytes": 10485760,
+    "bank_sha256": "1741dcd5dd4d36fa9b59116d1077542a56400c9aa68c6c3013a432c291eadc10",
+    "indices_checked": {
+      "direct": [
+        20903,
+        64605
+      ],
+      "greedy": [
+        19808,
+        26996
+      ]
+    }
+  },
+  {
+    "seed": 1,
+    "bank_bytes": 10485760,
+    "bank_sha256": "7d5d3468f7b8d756db785e2ba98d4ef5dd6c0d8fff177abffd1ed41b37f751b8",
+    "indices_checked": {
+      "direct": [
+        31969,
+        60009
+      ],
+      "greedy": [
+        8111,
+        35110
+      ]
+    }
+  }
+]

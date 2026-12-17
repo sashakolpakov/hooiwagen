@@ -1,0 +1,56 @@
+{
+  "scope": "Prior certified inputs to the lower transfer. The original external witness banks are not bundled.",
+  "records": {
+    "advance21/global/summary.json": "b22de678d51e106903c09a4968264ebcbf7efb3b6ce9879cc56ce0c9a3c4904c",
+    "advance22/global/final.json": "0b9165a216a88bca19f0b27b31369c0aa73d7ebb86a113c8f29f373be6fce470",
+    "advance28/global-lower/arithmetic.json": "cf0a2289bf387199ed5ecfa3fcd12a563e31f7220b0f45a763cebd162154765f",
+    "advance28/global-lower/verification/d32-checked.json": "759cdc08c5a2e4db130decc903be24f605b78034f195f6711237f36b14aa0c5b",
+    "advance28/global-lower/verification/d16-checked.json": "f9bfbaabbba1b89d3271bef7d0770807d6bd7dc1a2d17de8c74595e6267bcd7d",
+    "advance28/global-lower/transfer.json": "031e9506155379b214431b9e81772b079db42a603319c155013491ef8e9ee7c6",
+    "advance28/global-lower/checked.json": "8016102f4c95bcf11fd29be64452713fed4fe6934d4452511de5a5a2502e271a",
+    "advance29/global-first/result.json": "30fb67a89960d24070e5a56d537f7e69435f4b62ea4ff64fdf132a5adbe61d89",
+    "advance29/global-first/checked.json": "d07c53860fe87c62529711d520469e9f84b0e95092013417cd8bed94abbeffe9"
+  },
+  "roots": [
+    {
+      "n": 512,
+      "s": 0,
+      "old": 1149445,
+      "source": "6651b2f24e338d2d044eb9f7eac6171cd0af9ffe2a3e8a31e3ac0dcc1d42b639",
+      "inverse": "21b1cdb4606ff5eb79682fd11d00b269c3fae1e2656f175876957db970d36cf7",
+      "prefixes": 351473,
+      "forest": "d2b880c5b941968f26c135dbe7dcfbb550118e0a7780e9eb3b3aeb4d92dc797d",
+      "older_hidden": "1c032d34f77c4b3a527708f33228299687d3be583488fbcd47da36a21a5be14b",
+      "older_max": 1149444
+    },
+    {
+      "n": 512,
+      "s": 1,
+      "old": 1136438,
+      "source": "de78fca424d96ce15588780c1e80b1424d60cfc7de9ed6351531a1559229b238",
+      "inverse": "87e074a3af43d67a1f0c2a1e620bca240034a48bc76fcc4dc800164350c0c539",
+      "prefixes": 11101293,
+      "forest": "327b9932c9593f094b0f058fa7597a448f261727afed7c911636bd3af42a7d83",
+      "older_hidden": "a69079b7c43629126d186404474694b16d4f4f6f99e2c717b1869b01bb2f52ba",
+      "older_max": 1136437
+    },
+    {
+      "n": 1024,
+      "s": 0,
+      "old": 1091881,
+      "source": "a4d43eb9ca25dfcc4f7603d3ba07752e309cbb293c5161ad7fda02f4856468f3",
+      "inverse": "0a9d49d650683a5c1f55772d32d8327ff799e982a86554268fd4c30d058b8e3c",
+      "prefixes": 10315195,
+      "continued": "78af18c3c41c67d0399e9b9a88ca92a2620418ef8fc904f094d1785a0fbce855"
+    },
+    {
+      "n": 1024,
+      "s": 1,
+      "old": 1089505,
+      "source": "ec1f93b770d7d78a39e0ed23699711bc01e21da4c2e238ea257c79ffa3fa5e36",
+      "inverse": "b1201ca7392561cc6064fed296dd8a9db27a4a9a023dd2af3aeaff85f399df07",
+      "prefixes": 11157448,
+      "continued": "5997860923af195fd9370fce767e621da67f5d90ff34675077fbcd91b312f09c"
+    }
+  ]
+}

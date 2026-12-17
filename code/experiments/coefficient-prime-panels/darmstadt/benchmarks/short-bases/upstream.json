@@ -1,0 +1,29 @@
+{
+  "source_package": "../whole-four",
+  "upper_receipt": "whole-four-checked.json",
+  "upper_receipt_sha256": "ef4c643d0d5c67a4ad0a0717afdfb84385889085f3958c8fbd3a70395b55b55b",
+  "upper_inputs_sha256": "10a59aecb0a6a6e3ab4d8faed16b0a925cfbf8f36419408bb594048205497e47",
+  "upper_verifier_sha256": "c8e13523ecf2036bc1f4712709e198150a3af996948d41723a0b0438bc35b435",
+  "upper_README_sha256": "4c8d2aa25e4ae2bf889d45cbf69a7ea8d9a4b9953ae00696c86f9315130bf62a",
+  "upper_manifest_sha256": "2f89d0ae372347551e4f9ff32698c76bb9470073f01ce993b063c629daea4308",
+  "public_base_commit": "2b5e27d3ebf321dac7090329a1e250a82375568c",
+  "public_path": "code/experiments/coefficient-prime-panels/darmstadt/benchmarks/cumulative-packing",
+  "public_sha256": {
+    "verify.py": "d5ecda2e489846e27c01547080c800dff6ea1d8f8ca49cbd2e2d40066d3d5730",
+    "volume_radial.py": "7689e8808ee8610460cb6fde8de161250808b34380ffbee984a8475ff2e9cb86",
+    "certificate-512.json": "96ff831255139fc66865480823cf65e10db299c67c923a318dadf5faa3ca2d59",
+    "certificate-1024.json": "7374bab54d19e9a241a4245560e7d059517d57c5fe6287138bdac66370ac396f"
+  },
+  "prior_instance_application": "NX/advance30/basis/README.md",
+  "prior_instance_application_sha256": "3faf941e21c198395f62ffc3f7ba260edd34c759f013fabd1b819f89579534c9",
+  "prior_instance_numbers_sha256": "98e095b16b2ff61aba279d0cc7f0a28bb69a6d5714af92d1f450d0f484d9bf46",
+  "predecessor": {
+    "title": "How to Use a Short Basis: Trapdoors for Hard Lattices and New Cryptographic Constructions",
+    "authors": "Gentry, Peikert, Vaikuntanathan",
+    "version": "August 25, 2008",
+    "locator": "Lemma 2.1, PDF page 9; cites Micciancio\u2013Goldwasser Lemma 7.1, p. 129",
+    "url": "https://web.eecs.umich.edu/~cpeikert/pubs/trap_lattice.pdf",
+    "scope": "Known conversion to a full basis preserving Gram\u2013Schmidt upper bounds. The ordinary-row bound is proved separately in proof.md."
+  },
+  "dependency_scope": "The bundled stdlib checker imports the proved whole-four upper ceilings. It does not rerun angular polynomial positivity or radial quadrature. No lower-bound tree, inverse matrix or class-group dependency is used."
+}

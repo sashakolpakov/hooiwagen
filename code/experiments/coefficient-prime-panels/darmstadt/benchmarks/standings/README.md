@@ -2,7 +2,9 @@
 
 On 16 December 2026 at 20:28 UTC we checked both organizer tables, comprising 100 SVP entries and 271 Approx-SVP entries. We selected every entry with the same dimension, conductor and seed as each of the two project words below. For each matching entry we downloaded the signed coefficients, reconstructed the original HNF coordinates and computed the squared norm directly. The organizer displays rounded Euclidean lengths. [SVP Hall of Fame](https://www.latticechallenge.org/ideallattice-challenge/svphalloffame.php) · [Approx-SVP Hall of Fame](https://www.latticechallenge.org/ideallattice-challenge/alphasvphalloffame.php)
 
-| Rank / conductor / seed | Shortest listed squared norm | Project squared norm | Reduction in squared norm | Reduction in Euclidean length |
+The historical project column identifies the two vectors bundled with this checker. Subsequent searches produced 299,135,891 on the same conductor-512 input and 338,906,332 on Smith’s separate conductor-257 input. [Later words and origin-matched comparison](../rank256-cold/README.md)
+
+| Rank / conductor / seed | Shortest listed squared norm | Historical project squared norm | Reduction in squared norm | Reduction in Euclidean length |
 |---|---:|---:|---:|---:|
 | 60 / 61 / 0 | 4,434,614 | 4,363,319 | 1.61% | 0.81% |
 | 256 / 512 / 0 | 601,161,490 | 467,271,775 | 22.27% | 11.84% |

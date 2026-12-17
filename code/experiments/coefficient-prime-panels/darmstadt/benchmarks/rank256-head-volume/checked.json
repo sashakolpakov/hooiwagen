@@ -1,0 +1,64 @@
+{
+  "sphere_code": 29879666350,
+  "dimension": 112,
+  "cases": [
+    {
+      "seed": 0,
+      "original_hnf": "c33b9817dc9763cab77f6bd3f778c2558da25ea335d428f44eb6766363814f71",
+      "arms": [
+        {
+          "arm": "direct-whole",
+          "frame": "7c563794357e823e2149fad5757ffdbbead05431a3eed9cb2896213324a5db50",
+          "gram_sha256": "9a2a2f3e9536af5a2f10985cea21448b32c87e7ef26d6b5a1af117b67af437fe",
+          "maximum_squared_minimum": 1098505176
+        },
+        {
+          "arm": "direct-slab",
+          "frame": "7ef96bd96fce3368ee97d2d6d85d4eb7aae7315b94b5580e6267f7e450b2814d",
+          "gram_sha256": "b8349f335988230fa48a9476f0701e451a4a8f0ef54853c12fe047f2e91f5d10",
+          "maximum_squared_minimum": 582769799
+        }
+      ],
+      "improvement_basis_points_floor": 4694
+    },
+    {
+      "seed": 1,
+      "original_hnf": "a25d1ded44a9242ff7ea16f059241a57b20b254ac750ea260df986d4df5cecc0",
+      "arms": [
+        {
+          "arm": "direct-whole",
+          "frame": "792ee3dbfc2a011c6ca962ab8fe67d53422969d9d9ba291a933aa9e20446882b",
+          "gram_sha256": "7e0ab06d4360eae7a032f433a99db419dce63505787d13968f217b2dace7e7b2",
+          "maximum_squared_minimum": 1107536442
+        },
+        {
+          "arm": "direct-slab",
+          "frame": "e58bb61967b18159495a73acb92116f8f4ba580259912155071903ab4997321d",
+          "gram_sha256": "d0a9fe23de4a096b7669f1f23bf53e13ccd480763bed6d94037d04d781880b03",
+          "maximum_squared_minimum": 583431192
+        }
+      ],
+      "improvement_basis_points_floor": 4732
+    },
+    {
+      "seed": 2,
+      "original_hnf": "799c7b9097d6cd9d4068b465d6eacf0470f4b93daf0a1816d51c9ca88467ff5c",
+      "arms": [
+        {
+          "arm": "direct-whole",
+          "frame": "70b9b6896bb30ba58ae902a0c920836f8d6e9d482bc6898cf2c15690cfaf1823",
+          "gram_sha256": "ee71800f2acaff17c1a885f1470f5e948a63a299ce82ff09e31599cd98c5310b",
+          "maximum_squared_minimum": 1110731190
+        },
+        {
+          "arm": "direct-slab",
+          "frame": "dacb054cfa294717802f722d8987ba25cd39161cb4af460db918d728d7d25857",
+          "gram_sha256": "acbd5c3904dcce6b4bde27335cd4f329810fdbf97a457ac67c3682e844a4465d",
+          "maximum_squared_minimum": 570265077
+        }
+      ],
+      "improvement_basis_points_floor": 4865
+    }
+  ],
+  "cpu": 0.542302
+}

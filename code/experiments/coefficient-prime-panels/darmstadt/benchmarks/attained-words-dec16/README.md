@@ -2,10 +2,12 @@
 
 The coefficient of X^j is entry j of each vector, starting at zero. All squared lengths use the ordinary Euclidean metric on those integer coefficients.
 
-| Rank | Seed | Verified squared length |
+This table identifies the signed inputs for the section and timing experiments below. The rank-128 seed-one row includes the later signed upper bound. Subsequent searches also improved the attained lengths at ranks 256, 512 and 1,024. [Rank-128 intervals](../rank128-window/README.md) · [Rank-256 runs](../rank256-cold/README.md) · [Qualifying rank-512 words](../qualifying-generators/README.md) · [Rank-1,024 continuation](../projected-224/README.md)
+
+| Rank | Seed | Verified squared length in this fixture |
 |---:|---:|---:|
 | 128 | 0 | 8,757,825 |
-| 128 | 1 | 15,030,063 |
+| 128 | 1 | 14,426,709 |
 | 256 | 0 | 467,271,775 |
 | 512 | 0 | 489,983,142,723 |
 | 512 | 1 | 575,923,014,045 |

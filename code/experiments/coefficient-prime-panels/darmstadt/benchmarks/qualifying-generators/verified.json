@@ -1,0 +1,62 @@
+{
+  "results": [
+    {
+      "seed": 0,
+      "board": 274772303847,
+      "qualifiers": 7,
+      "coprime_pairs": 20,
+      "lowest_pair": [
+        241891857396,
+        250153616007
+      ],
+      "arms": [
+        {
+          "arm": "ordinary",
+          "q": 258753225801,
+          "emissions": 11,
+          "native_cpu_interval": [
+            47.0091,
+            64.1244
+          ],
+          "full_native_cpu": 79.49589999999999,
+          "terminal_q_recorded": 292958987363
+        },
+        {
+          "arm": "minus",
+          "q": 241891857396,
+          "emissions": 15,
+          "native_cpu_interval": [
+            64.3504,
+            78.2562
+          ],
+          "full_native_cpu": 78.288057,
+          "terminal_q_recorded": 292958987363
+        }
+      ]
+    },
+    {
+      "seed": 1,
+      "board": 274583112094,
+      "qualifiers": 5,
+      "coprime_pairs": 9,
+      "lowest_pair": [
+        227078884453,
+        254565809333
+      ],
+      "arms": [
+        {
+          "arm": "endpoint",
+          "q": 227078884453,
+          "emissions": 15,
+          "native_cpu_interval": [
+            39.7454,
+            52.6681
+          ],
+          "full_native_cpu": 66.582282,
+          "terminal_q_recorded": 227078884453
+        }
+      ]
+    }
+  ],
+  "verification_cpu": 1.907738
+}

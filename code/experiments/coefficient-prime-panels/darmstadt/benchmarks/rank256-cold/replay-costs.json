@@ -1,0 +1,20 @@
+{
+  "standard_library": {
+    "real": 168.57,
+    "user": 48.73,
+    "sys": 0.65
+  },
+  "with_full_determinants": {
+    "real": 183.44,
+    "user": 52.76,
+    "sys": 0.74
+  },
+  "full_replay_sha256": "f716f8ccc2a969f3a1d99e9a2c1803ea0880090d20860aadff9d75e051c9e764",
+  "standard_library_replay_sha256": "25bf8b02cd6df54ef14780a9c029b1eda0411ca94ecfd31902e5c92edd29047c",
+  "equal_except_cpu_and_det_flag": true,
+  "unpacked_only_fixture_and_verifier": true,
+  "authenticated_frames": 17,
+  "organizer_files": 4,
+  "cases": 19,
+  "nonterminal_emissions": 348
+}

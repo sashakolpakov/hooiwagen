@@ -12,6 +12,8 @@ The weight \(W(r)=\exp((4/3)(1-\sqrt{r^n}))\) gives the following squared-length
 
 Run `python3 -B volume_radial.py` with python-flint and assertions enabled. This rebuilds all five organizer HNFs, verifies the positive harmonic expansions and checks the cumulative integrals at all old critical points. The new endpoint integral is enclosed by Gauss–Legendre integration with a complex-disk Taylor remainder on each subinterval. The calculation uses the elementary ball moments to separate each final bound from both neighboring integers. [Parameters](volume_radial.json) · [Offline verifier](volume_radial.py)
 
+The full admissible slope \(\lambda=2\) lowers the four higher-rank ceilings to 59,525,669 and 59,484,683 at rank 512, and 115,466,117 and 115,457,274 at rank 1,024. [Higher-rank quadrature and replay](../whole-four/README.md)
+
 ## Moment and angular endpoint
 
 Write \(p=n/4\), \(\lambda=4/3\), so \(W(r)=\exp(\lambda(1-r^{2p}))\). Uniform ball volume makes \(r^n\) uniform on the unit interval. Thus the first moment at parameter \(t\) is \(M(t)=2(e^t-1-t)/t^2\). Write \(H\) for the new angular endpoint, \(P\) for the original covolume and \(F=f(1)/f_0\) for the harmonic ratio. The averaged packing inequality gives the upper bound

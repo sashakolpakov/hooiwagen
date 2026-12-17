@@ -1,0 +1,67 @@
+{
+  "scope": "Four literal HNF identities and exact basis-cap arithmetic; U is imported from the proved whole-four packing receipt. No short word, saturated flag or basis is acquired.",
+  "results": [
+    {
+      "n": 512,
+      "seed": 0,
+      "first_squared_upper": 59525669,
+      "basis_squared_upper": 7619285632,
+      "board_squared": 274772303847,
+      "strict_margin": 267153018215,
+      "original_hnf_sha256": "3dc8cd4c6e4c68869c96ca8bb7b9e17f1088a70e979860abeae92b4facab12cf",
+      "basis_to_U_factor": 128,
+      "identity_and_arithmetic_cpu": 0.10410799999999999
+    },
+    {
+      "n": 512,
+      "seed": 1,
+      "first_squared_upper": 59484683,
+      "basis_squared_upper": 7614039424,
+      "board_squared": 274583112094,
+      "strict_margin": 266969072670,
+      "original_hnf_sha256": "19d52d8f7dfd33519108f26020af59fdb73d4430901798b3f018216c4881ff6d",
+      "basis_to_U_factor": 128,
+      "identity_and_arithmetic_cpu": 0.10850500000000002
+    },
+    {
+      "n": 1024,
+      "seed": 0,
+      "first_squared_upper": 115466117,
+      "basis_squared_upper": 29559325952,
+      "board_squared": 1098602858018,
+      "strict_margin": 1069043532066,
+      "original_hnf_sha256": "f9d90473ab874961eb5c6c9160c055373044f018f6365485892df66bca380440",
+      "basis_to_U_factor": 256,
+      "identity_and_arithmetic_cpu": 0.7112350000000001
+    },
+    {
+      "n": 1024,
+      "seed": 1,
+      "first_squared_upper": 115457274,
+      "basis_squared_upper": 29557062144,
+      "board_squared": 1098518724127,
+      "strict_margin": 1068961661983,
+      "original_hnf_sha256": "fa1ad152b522f044a9c20d772bfda7853cf2878fe7acf2548a6271dab7cbaf93",
+      "basis_to_U_factor": 256,
+      "identity_and_arithmetic_cpu": 0.694204
+    }
+  ],
+  "controls": {
+    "unit_branch": "PASS",
+    "index_two_half_coset": "PASS",
+    "scope": "Finite exact arithmetic controls, not formal proof or search"
+  },
+  "optional_source_package_checked": false,
+  "input_sha256": "d39262a1e9eb169dd39b46be43efe71f7b9d8e60e7d84b862cf42eca7fcda9ea",
+  "upper_receipt_sha256": "ef4c643d0d5c67a4ad0a0717afdfb84385889085f3958c8fbd3a70395b55b55b",
+  "verifier_sha256": "51adec484a66c258a73d7e195eefb5a7e919c804453a230332d76aa65f181fd2",
+  "python": "3.14.6",
+  "cpu_seconds": 1.618973,
+  "wall_seconds": 7.194898041896522,
+  "portable_copy_test": {
+    "files": 4,
+    "external_paths_or_optional_sibling_supplied": false,
+    "invocation_wall_including_interpreter": 7.286631582770497,
+    "stderr": ""
+  }
+}

@@ -1,0 +1,687 @@
+{
+  "archive": "2eb2331efe0f4f8355eaa9bed072c57f2d9fb2241a008e291613ed5fed11ab88",
+  "full_frames": 17,
+  "organizers": 4,
+  "determinants": true,
+  "cpu": 53.394422000000006,
+  "cases": [
+    {
+      "fixture": "512-0",
+      "arm": "direct",
+      "mode": "stock",
+      "native_exit": 0,
+      "terminal_count": 65536,
+      "channels": {
+        "intermediate": {
+          "raw": 1075275239
+        },
+        "terminal": {
+          "raw": 1075275239
+        }
+      },
+      "intermediates_checked": 17,
+      "best": 1075275239,
+      "preparation_cpu": 221.500333,
+      "packet_cpu": 0.015204999999999969,
+      "native_cpu": 79.674824,
+      "readout_cpu": 0.3828710000000001,
+      "observer_parent_cpu": null,
+      "required_cpu": 301.573233,
+      "first_best_native_interval": [
+        47.8999,
+        67.1555
+      ]
+    },
+    {
+      "fixture": "512-0",
+      "arm": "direct-whole",
+      "mode": "stock",
+      "native_exit": 0,
+      "terminal_count": 65536,
+      "channels": {
+        "intermediate": {
+          "raw": 850491994
+        },
+        "terminal": {
+          "raw": 1114996559
+        }
+      },
+      "intermediates_checked": 21,
+      "best": 850491994,
+      "preparation_cpu": 340.93278000000004,
+      "packet_cpu": 0.014635000000000009,
+      "native_cpu": 84.592213,
+      "readout_cpu": 0.398229,
+      "observer_parent_cpu": null,
+      "required_cpu": 425.93785700000006,
+      "first_best_native_interval": [
+        57.1765,
+        71.0724
+      ]
+    },
+    {
+      "fixture": "512-0",
+      "arm": "direct-slab",
+      "mode": "stock",
+      "native_exit": 0,
+      "terminal_count": 65536,
+      "channels": {
+        "intermediate": {
+          "raw": 375234485
+        },
+        "terminal": {
+          "raw": 423078603
+        }
+      },
+      "intermediates_checked": 21,
+      "best": 375234485,
+      "preparation_cpu": 342.112572,
+      "packet_cpu": 0.015237999999999974,
+      "native_cpu": 74.424613,
+      "readout_cpu": 0.38123100000000004,
+      "observer_parent_cpu": null,
+      "required_cpu": 416.93365400000005,
+      "first_best_native_interval": [
+        16.7633,
+        43.9734
+      ]
+    },
+    {
+      "fixture": "512-0",
+      "arm": "wide",
+      "mode": "stock",
+      "native_exit": 0,
+      "terminal_count": 65536,
+      "channels": {
+        "intermediate": {
+          "raw": 307135829
+        },
+        "terminal": {
+          "raw": 362776240
+        }
+      },
+      "intermediates_checked": 11,
+      "best": 307135829,
+      "preparation_cpu": 492.739023,
+      "packet_cpu": 0.01767200000000002,
+      "native_cpu": 79.92786199999999,
+      "readout_cpu": 0.429709,
+      "observer_parent_cpu": null,
+      "required_cpu": 573.1142659999999,
+      "first_best_native_interval": [
+        17.421,
+        44.5061
+      ]
+    },
+    {
+      "fixture": "512-0",
+      "arm": "deep",
+      "mode": "stock",
+      "native_exit": 0,
+      "terminal_count": 65536,
+      "channels": {
+        "intermediate": {
+          "raw": 301185348
+        },
+        "terminal": {
+          "raw": 325734088
+        }
+      },
+      "intermediates_checked": 15,
+      "best": 301185348,
+      "preparation_cpu": 673.577275,
+      "packet_cpu": 0.01635599999999998,
+      "native_cpu": 65.341,
+      "readout_cpu": 0.37695599999999996,
+      "observer_parent_cpu": null,
+      "required_cpu": 739.311587,
+      "first_best_native_interval": [
+        16.8019,
+        39.1141
+      ]
+    },
+    {
+      "fixture": "512-1",
+      "arm": "direct",
+      "mode": "stock",
+      "native_exit": 0,
+      "terminal_count": 65536,
+      "channels": {
+        "intermediate": {
+          "raw": 1062417841
+        },
+        "terminal": {
+          "raw": 1291646416
+        }
+      },
+      "intermediates_checked": 17,
+      "best": 1062417841,
+      "preparation_cpu": 220.7573,
+      "packet_cpu": 0.01502199999999998,
+      "native_cpu": 67.045307,
+      "readout_cpu": 0.375048,
+      "observer_parent_cpu": null,
+      "required_cpu": 288.19267699999995,
+      "first_best_native_interval": [
+        44.4122,
+        58.1094
+      ]
+    },
+    {
+      "fixture": "512-1",
+      "arm": "direct-whole",
+      "mode": "stock",
+      "native_exit": 0,
+      "terminal_count": 65536,
+      "channels": {
+        "intermediate": {
+          "raw": 943881438
+        },
+        "terminal": {
+          "raw": 1082229168
+        }
+      },
+      "intermediates_checked": 21,
+      "best": 943881438,
+      "preparation_cpu": 340.017384,
+      "packet_cpu": 0.014217000000000035,
+      "native_cpu": 78.618268,
+      "readout_cpu": 0.431478,
+      "observer_parent_cpu": null,
+      "required_cpu": 419.081347,
+      "first_best_native_interval": [
+        22.4215,
+        49.7611
+      ]
+    },
+    {
+      "fixture": "512-1",
+      "arm": "direct-slab",
+      "mode": "stock",
+      "native_exit": 0,
+      "terminal_count": 65536,
+      "channels": {
+        "intermediate": {
+          "raw": 402325414
+        },
+        "terminal": {
+          "raw": 425360220
+        }
+      },
+      "intermediates_checked": 21,
+      "best": 402325414,
+      "preparation_cpu": 341.376482,
+      "packet_cpu": 0.013459999999999972,
+      "native_cpu": 66.43713000000001,
+      "readout_cpu": 0.38595599999999997,
+      "observer_parent_cpu": null,
+      "required_cpu": 408.213028,
+      "first_best_native_interval": [
+        16.0744,
+        40.1181
+      ]
+    },
+    {
+      "fixture": "512-1",
+      "arm": "wide",
+      "mode": "stock",
+      "native_exit": -24,
+      "terminal_count": 0,
+      "channels": {
+        "intermediate": {
+          "raw": 331924296
+        }
+      },
+      "intermediates_checked": 18,
+      "best": 331924296,
+      "preparation_cpu": 492.000157,
+      "packet_cpu": 0.016242000000000034,
+      "native_cpu": 85.197299,
+      "readout_cpu": 0.034650000000000014,
+      "observer_parent_cpu": null,
+      "required_cpu": 577.248348,
+      "first_best_native_interval": [
+        19.5954,
+        56.9486
+      ]
+    },
+    {
+      "fixture": "512-1",
+      "arm": "deep",
+      "mode": "stock",
+      "native_exit": 0,
+      "terminal_count": 65536,
+      "channels": {
+        "intermediate": {
+          "raw": 284528569
+        },
+        "terminal": {
+          "raw": 345199149
+        }
+      },
+      "intermediates_checked": 9,
+      "best": 284528569,
+      "preparation_cpu": 672.833196,
+      "packet_cpu": 0.015305999999999986,
+      "native_cpu": 75.904856,
+      "readout_cpu": 0.414466,
+      "observer_parent_cpu": null,
+      "required_cpu": 749.167824,
+      "first_best_native_interval": [
+        45.4706,
+        63.1997
+      ]
+    },
+    {
+      "fixture": "512-2",
+      "arm": "direct",
+      "mode": "stock",
+      "native_exit": 0,
+      "terminal_count": 65536,
+      "channels": {
+        "intermediate": {
+          "raw": 1011763562
+        },
+        "terminal": {
+          "raw": 1212087890
+        }
+      },
+      "intermediates_checked": 21,
+      "best": 1011763562,
+      "preparation_cpu": 223.860726,
+      "packet_cpu": 0.01588600000000001,
+      "native_cpu": 80.797135,
+      "readout_cpu": 0.5275270000000001,
+      "observer_parent_cpu": null,
+      "required_cpu": 305.201274,
+      "first_best_native_interval": [
+        67.2277,
+        80.7496
+      ]
+    },
+    {
+      "fixture": "512-2",
+      "arm": "direct-whole",
+      "mode": "stock",
+      "native_exit": 0,
+      "terminal_count": 65536,
+      "channels": {
+        "intermediate": {
+          "raw": 899518258
+        },
+        "terminal": {
+          "raw": 1037688829
+        }
+      },
+      "intermediates_checked": 21,
+      "best": 899518258,
+      "preparation_cpu": 343.68854200000004,
+      "packet_cpu": 0.01649999999999996,
+      "native_cpu": 71.210735,
+      "readout_cpu": 0.34360699999999994,
+      "observer_parent_cpu": null,
+      "required_cpu": 415.25938400000007,
+      "first_best_native_interval": [
+        1.96257,
+        4.07269
+      ]
+    },
+    {
+      "fixture": "512-2",
+      "arm": "direct-slab",
+      "mode": "stock",
+      "native_exit": 0,
+      "terminal_count": 65536,
+      "channels": {
+        "intermediate": {
+          "raw": 446036082
+        },
+        "terminal": {
+          "raw": 479998792
+        }
+      },
+      "intermediates_checked": 15,
+      "best": 446036082,
+      "preparation_cpu": 344.781594,
+      "packet_cpu": 0.015492000000000006,
+      "native_cpu": 76.415805,
+      "readout_cpu": 0.42197599999999996,
+      "observer_parent_cpu": null,
+      "required_cpu": 421.63486700000004,
+      "first_best_native_interval": [
+        20.0323,
+        50.7729
+      ]
+    },
+    {
+      "fixture": "257-0",
+      "arm": "direct",
+      "mode": "stock",
+      "native_exit": 0,
+      "terminal_count": 65536,
+      "channels": {
+        "intermediate": {
+          "raw": 1111203427,
+          "orbit_min": 1110929658,
+          "raw_of_orbit_winner": 1111203427,
+          "origin": 164
+        },
+        "terminal": {
+          "raw": 1184640104,
+          "orbit_min": 1179912584,
+          "raw_of_orbit_winner": 1184640104,
+          "origin": 154
+        }
+      },
+      "intermediates_checked": 21,
+      "best": 1110929658,
+      "preparation_cpu": 237.460103,
+      "packet_cpu": 0.016562000000000077,
+      "native_cpu": 78.50838399999999,
+      "readout_cpu": 0.574591,
+      "observer_parent_cpu": 0.674771,
+      "required_cpu": 316.643258,
+      "first_best_native_interval": [
+        9.57418,
+        21.0872
+      ]
+    },
+    {
+      "fixture": "257-0",
+      "arm": "direct-whole",
+      "mode": "stock",
+      "native_exit": 0,
+      "terminal_count": 65536,
+      "channels": {
+        "intermediate": {
+          "raw": 872292073,
+          "orbit_min": 862855048,
+          "raw_of_orbit_winner": 872292073,
+          "origin": 190
+        },
+        "terminal": {
+          "raw": 872292073,
+          "orbit_min": 862855048,
+          "raw_of_orbit_winner": 872292073,
+          "origin": 190
+        }
+      },
+      "intermediates_checked": 21,
+      "best": 862855048,
+      "preparation_cpu": 356.617732,
+      "packet_cpu": 0.01347799999999999,
+      "native_cpu": 78.813015,
+      "readout_cpu": 0.533431,
+      "observer_parent_cpu": 0.623893,
+      "required_cpu": 436.05464,
+      "first_best_native_interval": [
+        66.0524,
+        78.7897
+      ]
+    },
+    {
+      "fixture": "257-0",
+      "arm": "direct-slab",
+      "mode": "stock",
+      "native_exit": 0,
+      "terminal_count": 65536,
+      "channels": {
+        "intermediate": {
+          "raw": 395797097,
+          "orbit_min": 384972892,
+          "raw_of_orbit_winner": 395797097,
+          "origin": 148
+        },
+        "terminal": {
+          "raw": 486377416,
+          "orbit_min": 480567601,
+          "raw_of_orbit_winner": 486377416,
+          "origin": 205
+        }
+      },
+      "intermediates_checked": 21,
+      "best": 384972892,
+      "preparation_cpu": 358.196146,
+      "packet_cpu": 0.012415000000000065,
+      "native_cpu": 70.491894,
+      "readout_cpu": 0.529716,
+      "observer_parent_cpu": 0.6167510000000002,
+      "required_cpu": 429.304791,
+      "first_best_native_interval": [
+        61.4383,
+        70.4677
+      ]
+    },
+    {
+      "fixture": "257-0",
+      "arm": "direct-slab",
+      "mode": "centered",
+      "native_exit": 0,
+      "terminal_count": 65536,
+      "channels": {
+        "intermediate": {
+          "raw": 396923362,
+          "orbit_min": 381504574,
+          "raw_of_orbit_winner": 396923362,
+          "origin": 77
+        },
+        "intermediate-ordinary-head": {
+          "raw": 396923362,
+          "orbit_min": 381504574,
+          "raw_of_orbit_winner": 396923362,
+          "origin": 77
+        },
+        "terminal": {
+          "raw": 486221686,
+          "orbit_min": 484957974,
+          "raw_of_orbit_winner": 486221686,
+          "origin": 131
+        },
+        "terminal-ordinary-head": {
+          "raw": 486221686,
+          "orbit_min": 484957974,
+          "raw_of_orbit_winner": 486221686,
+          "origin": 131
+        }
+      },
+      "intermediates_checked": 19,
+      "best": 381504574,
+      "preparation_cpu": 358.196146,
+      "packet_cpu": 0.014274000000000009,
+      "native_cpu": 63.228587,
+      "readout_cpu": 0.846054,
+      "observer_parent_cpu": 0.937563,
+      "required_cpu": 422.362296,
+      "first_best_native_interval": [
+        2.9254,
+        6.34136
+      ]
+    },
+    {
+      "fixture": "257-0",
+      "arm": "wide",
+      "mode": "stock",
+      "native_exit": 0,
+      "terminal_count": 65536,
+      "channels": {
+        "intermediate": {
+          "raw": 365715244,
+          "orbit_min": 365352496,
+          "raw_of_orbit_winner": 365715244,
+          "origin": 118
+        },
+        "terminal": {
+          "raw": 391841218,
+          "orbit_min": 391698623,
+          "raw_of_orbit_winner": 391841218,
+          "origin": 233
+        }
+      },
+      "intermediates_checked": 21,
+      "best": 365352496,
+      "preparation_cpu": 508.866363,
+      "packet_cpu": 0.017441999999999958,
+      "native_cpu": 76.288254,
+      "readout_cpu": 0.4700319999999999,
+      "observer_parent_cpu": 0.5764000000000001,
+      "required_cpu": 585.731017,
+      "first_best_native_interval": [
+        20.6049,
+        46.9059
+      ]
+    },
+    {
+      "fixture": "257-0",
+      "arm": "wide",
+      "mode": "centered",
+      "native_exit": 0,
+      "terminal_count": 65536,
+      "channels": {
+        "intermediate": {
+          "raw": 340041388,
+          "orbit_min": 338906332,
+          "raw_of_orbit_winner": 340041388,
+          "origin": 15
+        },
+        "intermediate-ordinary-head": {
+          "raw": 340041388,
+          "orbit_min": 338906332,
+          "raw_of_orbit_winner": 340041388,
+          "origin": 15
+        },
+        "terminal": {
+          "raw": 395799200,
+          "orbit_min": 392098373,
+          "raw_of_orbit_winner": 395799200,
+          "origin": 190
+        },
+        "terminal-ordinary-head": {
+          "raw": 395799200,
+          "orbit_min": 392098373,
+          "raw_of_orbit_winner": 395799200,
+          "origin": 190
+        }
+      },
+      "intermediates_checked": 17,
+      "best": 338906332,
+      "preparation_cpu": 508.866363,
+      "packet_cpu": 0.026614000000000138,
+      "native_cpu": 71.471593,
+      "readout_cpu": 0.958048,
+      "observer_parent_cpu": 1.120405,
+      "required_cpu": 581.458361,
+      "first_best_native_interval": [
+        61.0402,
+        71.4469
+      ]
+    }
+  ],
+  "pairs": [
+    {
+      "fixture": "512-0",
+      "reemit": {
+        "arm": "deep",
+        "basis": "dfc25046f708042b7f379ca4f9eb37c91c5455c2aa663f8b08e941edc39f2153",
+        "db": "1741dcd5dd4d36fa9b59116d1077542a56400c9aa68c6c3013a432c291eadc10",
+        "packet": "d0354396914d1b4fd23d2587c07ed60ef33a1ef81abd654b856d67a0e40bf583",
+        "reemission_cpu": 60.51743,
+        "seed": 0,
+        "setup_cpu": 0.009773000000000004,
+        "wall": 182.14230691595003
+      },
+      "methods": {
+        "direct": {
+          "source_positions": [
+            20903,
+            64605
+          ],
+          "sign": 1,
+          "uncorrected": 356538037,
+          "q": 356538037,
+          "correction_l1": 0,
+          "producer_recipes": 4294901760,
+          "producer_screened": 2,
+          "producer_hits": 1,
+          "gpu_seconds": 0.900915,
+          "host_parent_cpu": 0.8013909999999999,
+          "host_dispatch_cpu": 0.485499,
+          "dispatch_wall": 3.5237242090515792
+        },
+        "greedy": {
+          "source_positions": [
+            19808,
+            26996
+          ],
+          "sign": -1,
+          "uncorrected": 1785024371,
+          "q": 299135891,
+          "correction_l1": 18,
+          "producer_recipes": 4294901760,
+          "producer_screened": 374,
+          "producer_hits": 194,
+          "gpu_seconds": 30.938,
+          "host_parent_cpu": 0.8308599999999999,
+          "host_dispatch_cpu": 1.162018,
+          "dispatch_wall": 34.766302708070725
+        }
+      }
+    },
+    {
+      "fixture": "512-1",
+      "reemit": {
+        "arm": "deep",
+        "basis": "843ee4adaa49a73e5f4561e37793566cbf9120a8cad98520b8dea4301ba2a76c",
+        "db": "7d5d3468f7b8d756db785e2ba98d4ef5dd6c0d8fff177abffd1ed41b37f751b8",
+        "packet": "8c1745d64ff2c37b08e72fbeb51c9b6731c45c54d62858d7f4866171abba9705",
+        "reemission_cpu": 72.88632700000001,
+        "seed": 1,
+        "setup_cpu": 0.010438000000000003,
+        "wall": 237.39102554088458
+      },
+      "methods": {
+        "direct": {
+          "source_positions": [
+            31969,
+            60009
+          ],
+          "sign": -1,
+          "uncorrected": 329495859,
+          "q": 329495859,
+          "correction_l1": 0,
+          "producer_recipes": 4294901760,
+          "producer_screened": 2,
+          "producer_hits": 2,
+          "gpu_seconds": 0.834477,
+          "host_parent_cpu": 0.896689,
+          "host_dispatch_cpu": 0.515268,
+          "dispatch_wall": 3.372437374666333
+        },
+        "greedy": {
+          "source_positions": [
+            8111,
+            35110
+          ],
+          "sign": -1,
+          "uncorrected": 1640311268,
+          "q": 293526103,
+          "correction_l1": 11,
+          "producer_recipes": 4294901760,
+          "producer_screened": 189,
+          "producer_hits": 32,
+          "gpu_seconds": 32.0451,
+          "host_parent_cpu": 0.9189719999999999,
+          "host_dispatch_cpu": 1.5011169999999998,
+          "dispatch_wall": 35.72633120883256
+        }
+      }
+    }
+  ],
+  "smith": {
+    "raw": 553118577,
+    "best_oriented": 552357480,
+    "organizer_seconds": 8
+  },
+  "gauraha": {
+    "raw": 601161490
+  }
+}

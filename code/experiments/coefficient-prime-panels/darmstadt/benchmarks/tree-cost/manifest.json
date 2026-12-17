@@ -1,11 +1,12 @@
 {
   "files": {
-    "README.md": "3de22fd7c7f9d95cd1b60d26b17abfe281f16f84db2422f4eb718c6dd4cb2cb6",
+    "README.md": "c01aaf27405dc9040378a753425698eff6a0654c51d9bf6e9a441b4e3c6eb96e",
     "verify.py": "dbf52986f59ab816c0d2631f5b7ca50a9861e034abaca30905147d6f65066dc2",
     "geometry-0.json.gz": "19af1d3af3d6d397012a57eeac34c1393bd3640faaf84fbdfc2a0ca545ab5f08",
     "geometry-1.json.gz": "b0671d7714683dc05fb0d57519e36f5113b061c0c8488e92fdb8066bc16e6c6f",
     "first-only.json.gz": "d20735064d06635dec7d99ffec353cf006d25c022c0ce8c45e97be97c7bb6206",
-    "verify-first.py": "900c55649d100628ef53e64e5121c99fc0a86151c2912654685903caed11bbce"
+    "verify-first.py": "900c55649d100628ef53e64e5121c99fc0a86151c2912654685903caed11bbce",
+    "inverse_cost.py": "fc63d83bddc0b6dcc0c8883b7db9106e80ce692d46e379c5de7b82ced02f2593"
   },
   "geometry": [
     {

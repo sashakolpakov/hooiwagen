@@ -1,0 +1,279 @@
+{
+  "host": "Apple M5, darwin arm64, shared host",
+  "threshold": 601161490,
+  "upstream": "G6K c71e084dd003e1ffbfe8c91a7211b0ce9da22245",
+  "one_time_build": {
+    "binary": "79eeff828e8d029e36090723ec6fb185778d00307cee8329fd8996d8fc0b09e3",
+    "source": "054e3c5ad889a72f9172ce4f1eac3c04dcb3473ef17fd2f5636b88a246d00f9c",
+    "predecessor": "19cd16c8b6b741aef9e07de575a593141aa5360b9131d2aa08749bec00ae9776",
+    "kernel": {
+      "control.cpp": "4cf95ba91a47ebca82acb0b22cd1b56883d6891dda66eaf1ab961d116af93e41",
+      "sieving.cpp": "4a3608e7a22c8df06a3f5c450ab733bf3800dff5bfbb246dd7bea785498fd811",
+      "bgj1_sieve.cpp": "3c4a0c1725616b013272017fda075206e227ee849aac9158776658463aa98039",
+      "params.cpp": "23845e2612541bf104b6ae0a8b14b962e27a426da096676daeaebbbb34c5dd52",
+      "cpuperf.cpp": "1389f6acaccd045b13b5dc404b55405ac67a8177188c5c54240793464a04e82e"
+    },
+    "cpu": 11.648913,
+    "wall": 42.453667958732694
+  },
+  "runs": [
+    {
+      "seed": 0,
+      "arm": "field",
+      "staged_cpu": 171.52976800000005,
+      "staged_wall": 485.103179707732,
+      "first_emission_upper": 171.17349400000006,
+      "terminal_cpu": 20.53,
+      "terminal_wall": 58.87,
+      "cold": {
+        "official": "c33b9817dc9763cab77f6bd3f778c2558da25ea335d428f44eb6766363814f71",
+        "source_basis": "f89169137d1a4550d592708be457c4e74c63214801a12aeb1e78548911731b79",
+        "stock_packet": "6f613ebe0a89a224a68d343ffb1f346d8d5d06cdbfa92ef08654f8293ec07c83",
+        "q": 573723371,
+        "all_signed": 15,
+        "CPU_at_emission_plus_parent_reprice": 160.009758,
+        "whole_process_cpu": 160.43,
+        "early_verified_wall_upper": 586.8504463331401,
+        "whole_process_wall": 588.26,
+        "native_emission": "stock-14",
+        "full_det_bit_length": 2560,
+        "matched_signed": true
+      },
+      "checkpoints": [
+        {
+          "phase": "E16",
+          "cpu": 2.788114,
+          "wall": 4.6124181668274105
+        },
+        {
+          "phase": "refine-fields",
+          "cpu": 21.871893,
+          "wall": 55.81089183408767
+        },
+        {
+          "phase": "width128-at96-bkz48",
+          "cpu": 24.520412999999998,
+          "wall": 62.476899249944836
+        },
+        {
+          "phase": "width128-at128-bkz48",
+          "cpu": 27.010333,
+          "wall": 68.87961762491614
+        },
+        {
+          "phase": "width128-at64-bkz48",
+          "cpu": 29.537245,
+          "wall": 75.92078950023279
+        },
+        {
+          "phase": "width128-at0-bkz48",
+          "cpu": 32.179873,
+          "wall": 83.04335604188964
+        },
+        {
+          "phase": "width128-at128-bkz54",
+          "cpu": 37.121792,
+          "wall": 98.18696329183877
+        },
+        {
+          "phase": "width128-at96-bkz54",
+          "cpu": 41.912887999999995,
+          "wall": 113.16860829200596
+        },
+        {
+          "phase": "width128-at32-bkz54",
+          "cpu": 46.941604999999996,
+          "wall": 129.87655937485397
+        },
+        {
+          "phase": "width128-at0-bkz54",
+          "cpu": 51.640721,
+          "wall": 144.80211499985307
+        },
+        {
+          "phase": "width128-at96-bkz56",
+          "cpu": 58.813018,
+          "wall": 167.09478616714478
+        },
+        {
+          "phase": "width128-at128-bkz56",
+          "cpu": 65.27893399999999,
+          "wall": 187.60648600012064
+        },
+        {
+          "phase": "width128-at64-bkz56",
+          "cpu": 72.000177,
+          "wall": 206.85287099983543
+        },
+        {
+          "phase": "width128-at0-bkz56",
+          "cpu": 79.374989,
+          "wall": 232.64788833400235
+        },
+        {
+          "phase": "width128-at128-bkz58",
+          "cpu": 90.66262,
+          "wall": 283.2009398750961
+        },
+        {
+          "phase": "width128-at96-bkz58",
+          "cpu": 102.37505,
+          "wall": 337.61828741710633
+        },
+        {
+          "phase": "width128-at32-bkz58",
+          "cpu": 112.667174,
+          "wall": 373.39478337485343
+        },
+        {
+          "phase": "width128-at0-bkz58",
+          "cpu": 124.753711,
+          "wall": 431.8456467501819
+        },
+        {
+          "phase": "width160-at0-bkz58",
+          "cpu": 139.984864,
+          "wall": 495.7264317921363
+        }
+      ]
+    },
+    {
+      "seed": 0,
+      "arm": "ordinary",
+      "staged_cpu": 243.62135499999997,
+      "staged_wall": 707.6934258751013,
+      "first_emission_upper": null,
+      "terminal_cpu": 19.63,
+      "terminal_wall": 88.71
+    },
+    {
+      "seed": 1,
+      "arm": "field",
+      "staged_cpu": 175.03896500000002,
+      "staged_wall": 583.3488548749499,
+      "first_emission_upper": 163.42648900000006,
+      "terminal_cpu": 22.07,
+      "terminal_wall": 98.72,
+      "cold": {
+        "official": "a25d1ded44a9242ff7ea16f059241a57b20b254ac750ea260df986d4df5cecc0",
+        "source_basis": "f9dd46cb26c3ecb08e998af736d0af4d8ae6876123f1e543b7bad30cf38439b3",
+        "stock_packet": "bb1781282531fe4763bd6ac1bb65462535ec9db302647f98796aa24b639d33ba",
+        "q": 568974923,
+        "all_signed": 16,
+        "CPU_at_emission_plus_parent_reprice": 147.91796799999997,
+        "whole_process_cpu": 159.92,
+        "early_verified_wall_upper": 497.4104600829445,
+        "whole_process_wall": 541.58,
+        "native_emission": "stock-12",
+        "full_det_bit_length": 2560,
+        "matched_signed": true
+      },
+      "checkpoints": [
+        {
+          "phase": "E16",
+          "cpu": 2.9793719999999997,
+          "wall": 9.750617791898549
+        },
+        {
+          "phase": "refine-fields",
+          "cpu": 24.041748,
+          "wall": 101.43479174980894
+        },
+        {
+          "phase": "width128-at96-bkz48",
+          "cpu": 26.718608,
+          "wall": 112.1646922500804
+        },
+        {
+          "phase": "width128-at128-bkz48",
+          "cpu": 29.275395,
+          "wall": 121.94313295884058
+        },
+        {
+          "phase": "width128-at64-bkz48",
+          "cpu": 31.839971,
+          "wall": 131.79196220869198
+        },
+        {
+          "phase": "width128-at0-bkz48",
+          "cpu": 34.437914,
+          "wall": 141.56049804203212
+        },
+        {
+          "phase": "width128-at128-bkz54",
+          "cpu": 39.346601,
+          "wall": 156.47633124981076
+        },
+        {
+          "phase": "width128-at96-bkz54",
+          "cpu": 44.510693,
+          "wall": 171.9242152920924
+        },
+        {
+          "phase": "width128-at32-bkz54",
+          "cpu": 49.802842,
+          "wall": 186.93819895898923
+        },
+        {
+          "phase": "width128-at0-bkz54",
+          "cpu": 55.091994,
+          "wall": 201.51669141696766
+        },
+        {
+          "phase": "width128-at96-bkz56",
+          "cpu": 62.044336,
+          "wall": 219.30283020902425
+        },
+        {
+          "phase": "width128-at128-bkz56",
+          "cpu": 68.759287,
+          "wall": 238.31114654196426
+        },
+        {
+          "phase": "width128-at64-bkz56",
+          "cpu": 75.815713,
+          "wall": 258.9187406669371
+        },
+        {
+          "phase": "width128-at0-bkz56",
+          "cpu": 82.766914,
+          "wall": 276.5817647087388
+        },
+        {
+          "phase": "width128-at128-bkz58",
+          "cpu": 93.527722,
+          "wall": 324.79658195888624
+        },
+        {
+          "phase": "width128-at96-bkz58",
+          "cpu": 103.81204,
+          "wall": 357.29372312501073
+        },
+        {
+          "phase": "width128-at32-bkz58",
+          "cpu": 113.988698,
+          "wall": 387.36190620902926
+        },
+        {
+          "phase": "width128-at0-bkz58",
+          "cpu": 123.872705,
+          "wall": 420.0955463750288
+        },
+        {
+          "phase": "width160-at0-bkz58",
+          "cpu": 139.86687999999998,
+          "wall": 470.76024345867336
+        }
+      ]
+    },
+    {
+      "seed": 1,
+      "arm": "ordinary",
+      "staged_cpu": 236.64129500000004,
+      "staged_wall": 634.3912486671097,
+      "first_emission_upper": null,
+      "terminal_cpu": 20.03,
+      "terminal_wall": 59.48
+    }
+  ]
+}
