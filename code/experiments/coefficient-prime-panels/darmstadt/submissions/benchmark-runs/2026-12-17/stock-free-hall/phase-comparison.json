@@ -1,0 +1,51 @@
+{
+  "source_sha256": "278f2e98e35035ded646edc5dfd4ddf931a6de4844c9d67f68cf4029563a5448",
+  "stage": "readout only after exact frame verification",
+  "fixtures": [
+    {
+      "rank": 128,
+      "index": 256,
+      "seed": 1,
+      "fixture_sha256": "e1dd605346bb8350960605c15aeb706bf1f1b098ecced3e4e6d4f2f4437ad7c5",
+      "basis_sha256": "f5eea0db527c3bc81030086abce1c3ed729be603049c53121ae5053bd575797d",
+      "basis_file": "256-1-3-4-lazy.basis.gz",
+      "rows": 128,
+      "paired_words_and_recipes": 128,
+      "general_cpu": 1.5333400000000001,
+      "structured_cpu": 0.009344999999999937,
+      "general_best_q": 9845760058,
+      "structured_best_q": 9845760058,
+      "signatures_sha256": "a4f7e76b0d9e3a3a6f6e8bf39a3fa087a1a05fada4696d4f09fac12b07691a4a"
+    },
+    {
+      "rank": 282,
+      "index": 283,
+      "seed": 0,
+      "fixture_sha256": "f04ef33779b75a9bf07971c4c731903dd436a70dd3a6940dcedde153a69d0045",
+      "basis_sha256": "00b66e3dadab2219ef5cdb3a311e758f2d3a2eab81322d9301b5ec67fa2ca9d5",
+      "basis_file": "283-0-3-4-p212-lazy-refined-999-1000-0-fast1-refined-99-100-0-b30-t5-n140000-refined-995-1000-0-b42-t5-n650000-refined-995-1000-0-b48-t5-n950000.basis.gz",
+      "rows": 212,
+      "paired_words_and_recipes": 212,
+      "general_cpu": 6.147369,
+      "structured_cpu": 0.9344739999999998,
+      "general_best_q": 41727061423,
+      "structured_best_q": 41727061423,
+      "signatures_sha256": "8ce0a8f45244c903f5492280cea2fab4ed9f7d588334c5f57f2c9015005ed201"
+    },
+    {
+      "rank": 292,
+      "index": 293,
+      "seed": 0,
+      "fixture_sha256": "2066da35f75c828fa1723e94dc5a4f640a183ed7a7aa0dc62d078a5eaa4bc84f",
+      "basis_sha256": "31728aa7881c09233664bdbe51acd5d03464bb713d0cd499f9646a8ac4138fc5",
+      "basis_file": "293-0-3-4-p219-lazy-refined-999-1000-0-fast1-refined-99-100-0-b30-t5-n140000-refined-995-1000-0-b42-t5-n650000-refined-995-1000-0-b48-t5-n950000.basis.gz",
+      "rows": 219,
+      "paired_words_and_recipes": 219,
+      "general_cpu": 7.041861000000001,
+      "structured_cpu": 1.0178879999999992,
+      "general_best_q": 56769079872,
+      "structured_best_q": 56769079872,
+      "signatures_sha256": "095800aec5d7e68b27bc3e87341c9a76e7518365e6fb5856145a13765eab4de5"
+    }
+  ]
+}

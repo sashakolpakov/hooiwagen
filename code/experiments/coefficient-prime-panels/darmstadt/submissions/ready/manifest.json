@@ -3,6 +3,25 @@
     {
       "attribution": "Hooiwagen project",
       "comparison": "vacant",
+      "cutoff": "90415920619",
+      "entry_sha256": "b9bc8da9b245c3d42a29b1b673fd83484fc461620f1c0ea46a29808e1e735ff0",
+      "file": "rank-294_index-343_seed-0.txt",
+      "hnf_sha": "0ec7080c09f43f4d5cb77198f119edc89effe5d42f74d7a3a22dc371ba0ae815",
+      "id": "b9bc8da9b245c3d42a29b1b673fd83484fc461620f1c0ea46a29808e1e735ff0",
+      "ideal_use": "yes",
+      "index": 343,
+      "link": "https://github.com/sashakolpakov/hooiwagen",
+      "method": "Hooiwagen integral gram preparation, projected block reduction by integral row insertion, and coefficient-phase search",
+      "note": "Hooiwagen project. Integral Gram preparation, projected block reduction by integral row insertion, and coefficient-phase search from the original organizer HNF. Final search stage 21.557 CPU seconds. Squared norm 53141989085. This vector meets the organizer cutoff.",
+      "q": "53141989085",
+      "rank": 294,
+      "seed": 0,
+      "source_sha": "0288a2b998d9f7df579bd8399be046dabb95d56a373c6ce82d27636930c7639f",
+      "vector_sha256": "59ceda3607d0711d8c98fc5d72694075793bf0a343e52fa88f3b9f435d64980f"
+    },
+    {
+      "attribution": "Hooiwagen project",
+      "comparison": "vacant",
       "cutoff": "89337420263",
       "entry_sha256": "6295ff47d0d8b28a46c399969236115f8af923cf4af1c17ffa37d11e989aeb7c",
       "file": "rank-292_index-293_seed-0.txt",
@@ -306,7 +325,7 @@
     }
   ],
   "files": {
-    "START-HERE.txt": "03f48b62a838de776744e9fdfb05f3091a8d0a8b97a9e1d79dfe733a58e00bea",
+    "START-HERE.txt": "576d2198f64cda48d0f74858ac92659062ee2ae1a847bd29827e6c50bc1ccb6d",
     "rank-196_index-394_seed-0.txt": "1e6000d7361c95f148c629e7ee5881f107c933f3dc738f8e752fcd41044f4969",
     "rank-198_index-398_seed-0.txt": "9f71b344f3a0faaba92043d30d7990492438f5ecf94537e85758113fcd9132a3",
     "rank-220_index-363_seed-0.txt": "9d4da152961a8d28a5b91f76ce16808035ce44f15b0dda359cf6f03bff1c8f14",
@@ -318,6 +337,7 @@
     "rank-282_index-283_seed-0.txt": "8cb7f7556dbf15b7f6605fa09c8d7a79c47d8833e4cda9dd7b3cfbf830c4b2b8",
     "rank-288_index-323_seed-0.txt": "e245c1be23cadae471edb3fbd8297d4904e77d9c58516f7719233e4c9c17c3ea",
     "rank-292_index-293_seed-0.txt": "7d8e312903f26977bb0348dab8e28113bb78e678a2214821dde25e4eaa248e3d",
+    "rank-294_index-343_seed-0.txt": "59ceda3607d0711d8c98fc5d72694075793bf0a343e52fa88f3b9f435d64980f",
     "rank-54_index-81_seed-14.txt": "2c471c974744f3ca529e6c31a5ddcdf92b2d77be83ab6f6724f7d733b16f761e",
     "rank-56_index-87_seed-12.txt": "f1de3567a6aa542c676c43b83648365de1b7ac852cfddd3c9fa1fcc1827bb750",
     "rank-58_index-118_seed-1.txt": "54132268dcb13cf56b0bd696af74176de369a5f5c3f6534710ed7aa1bc6d024f",

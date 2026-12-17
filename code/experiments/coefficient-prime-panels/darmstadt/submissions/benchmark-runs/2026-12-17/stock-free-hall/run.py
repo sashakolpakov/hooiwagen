@@ -12,6 +12,7 @@ import time
 
 from flint import fmpz_mat
 import numpy as np
+from phase_forms import negacyclic_phase, omitted_coordinate_phase
 
 HERE = Path(__file__).resolve().parent
 for directory in HERE.parents:
@@ -29,6 +30,18 @@ def squared(word):
 
 
 def phase(row, polynomial, order):
+    degree = len(row)
+    coefficients = list(polynomial)
+    if order == 2*degree and coefficients == [1, *([0]*(degree-1)), 1]:
+        return negacyclic_phase(row)
+    if order == degree+1 and coefficients == [1]*(degree+1):
+        return omitted_coordinate_phase(row)
+    if order == 2*(degree+1) and coefficients == [(-1)**j for j in range(degree+1)]:
+        return omitted_coordinate_phase(row, twice=True)
+    return phase_general(row, polynomial, order)
+
+
+def phase_general(row, polynomial, order):
     """Retain every single rotation and bound pairs when the orbit is wide."""
     tail = polynomial[:-1]
     first = list(map(int, row))

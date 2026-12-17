@@ -339,6 +339,19 @@
         "0"
       ],
       "wall_seconds": 3.388483500108123
+    },
+    {
+      "rank": 294,
+      "index": 343,
+      "seed": 0,
+      "hnf_sha256": "0ec7080c09f43f4d5cb77198f119edc89effe5d42f74d7a3a22dc371ba0ae815",
+      "argv": [
+        "--index",
+        "343",
+        "--seed",
+        "0"
+      ],
+      "wall_seconds": 1.079633291810751
     }
   ]
 }

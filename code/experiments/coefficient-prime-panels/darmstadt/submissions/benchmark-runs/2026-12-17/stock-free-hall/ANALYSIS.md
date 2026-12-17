@@ -8,8 +8,8 @@ The eight leader gains are 0.21–5.78% in squared norm, equivalent to
 0.10–2.93% in length. Five SVP and three Approx-SVP leaders are beaten.
 The other three SVP and ten Approx-SVP results fill vacancies. The
 registry uses the exact squared length, the cutoffs for the submitted
-index and seed, and the frozen leader for the dimension and hall. An
-SVP-hall qualifier need not be a certified minimum. [Strict campaign
+index and seed, and the frozen leader for the dimension and hall.
+Certified minima require a separate proof. [Strict campaign
 ledger](../../../STRICT-CAMPAIGN.csv) · [Whole-list
 coverage](../../../WHOLE-LIST.md)
 
@@ -119,10 +119,69 @@ found on those frames. The test supports spending the next increment
 on new basis reductions for these inputs. Wider head readouts or
 other donor banks remain open.
 
-The three entries bring the checked snapshot to 24 slots, with 16
-vacancy fills and eight leader replacements. The stock-free archive
-now has 161 measured stages in 22 dimensions. [Current campaign
-export](../../../STRICT-CAMPAIGN.csv)
+The same wider continuation also qualified at rank 294, conductor
+343. Its 221-coordinate frame returned 53,141,989,085 against a
+90,415,920,619 cutoff. The rank-294 run retains the initial
+432,843,721,902 and intermediate 133,691,590,545 grades. Together the
+four entries bring the checked snapshot to 25 slots, with 17 vacancy
+fills and eight leader replacements. [Campaign export](../../../STRICT-CAMPAIGN.csv)
+
+## Exact improvements to the pipeline
+
+**Read the physical word at insertion time.** On fixed width-58
+trajectories at ranks 204 and 212, the best retained intermediate word
+was 12.07% and 9.68% shorter squared than the best final-basis phase
+return. Both remained above their public leaders. An output stream
+preserves this gain without changing the row operations.
+[Same-trajectory signed results](adaptive-followup/README.md#physical-outputs-during-projected-tours)
+
+**Cache the first-coordinate Gram functional.** A raw HNF row
+\(c_i e_0+e_i\) first enters when the earlier rows span coordinates below
+\(i\). If \(D_{j-1}\) is the leading Gram determinant before row \(j\),
+cache \(D_{j-1}\langle e_0,b_j^*\rangle\). The new row then needs one
+multiplication per earlier column. Adjacent swaps update the cache by
+the same exact formulas as a deferred Gram row. On rank 204 this
+removes 1,394,204 exact divisions and adds 413,080. The ordered basis
+and native diagnostics reproduced byte for byte. The recorded old
+and new preparation clocks are 73.281 and 66.334 CPU seconds, with
+different starting points, so these figures leave the matched time
+improvement open. The new native worker took 65.454 CPU seconds.
+[Recurrence, signed checks and replay](adaptive-followup/README.md#exact-first-coordinate-functional)
+
+**Replace the orbit Gram matrix with a correlation.** In
+\(\mathbf Z[X]/(X^n+1)\), multiplying by \(X\) permutes coordinates with
+signs. If \(q=\|a\|^2\) and \(C_k=\langle a,X^k a\rangle\), the least
+nonzero squared length of two signed phases is obtained from
+\(2(q-|C_k|)\) for relative shifts \(k\) below \(n\). One exact
+polynomial product of the coefficient array and its reversal gives
+every \(C_k\), by subtracting the wrapped convolution contribution.
+This retains the original signed phase and tie rule, with no dense
+orbit Gram matrix.
+
+For prime conductor \(p\), represent a word by a cyclic array of
+length \(p\) modulo the all-ones relation. Subtract the omitted entry
+\(t\) to recover physical coordinates. If the array has sum \(S\)
+and sum of squares \(R\), the squared norm is \(R-2St+pt^2\).
+For a signed pair, one cyclic correlation computes its \(R\) for each
+relative phase, after which the formula scans the possible omitted
+entries. This gives a quadratic scan with linear temporary storage.
+The twice-prime case uses the sign change \(X\mapsto -X\). On the
+checked 128-row, 212-row and 219-row frames the new reader reproduced
+every word and recipe. Phase-only CPU fell from 1.533 to 0.009 s at rank
+128, from 6.147 to 0.934 s at rank 282 and from 7.042 to 1.018 s at
+rank 292. Construction of the three bases is outside these clocks.
+[Exact readout](phase_forms.py) · [Frame comparison](phase-comparison.json) ·
+[Comparison command](phase_comparison.py)
+
+**Size the next section for a measured quality margin.** For the two
+original rank-512/1,024 seed-zero inputs, the elementary volume test
+first certifies the Approx upper cutoff at 323/625 coordinates. The
+width-48 words at 282, 288 and 292 were about 8–10 times their sections'
+certified ceilings. Testing a volume ceiling of one tenth the entry
+target gives support sizes 293, 363 and 699 at ranks 408, 512 and 1,024
+on the pinned inputs. This is a prospective sizing rule. Its factor
+comes from three moderate-rank fixtures, and the higher-rank
+acquisition experiments remain open.
 
 ## Follow-up tests
 
