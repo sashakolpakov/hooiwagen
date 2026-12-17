@@ -1,10 +1,10 @@
 # Hooiwagen hall campaign
 
-**7 pending Hooiwagen-only entries across 554 dimension-and-hall slots.** A counted entry requires a reviewed acquisition from the organizer input through basis preparation and final vector search. Each hall uses its own entry cutoff and dimension leader.
+**8 pending Hooiwagen-only entries across 554 dimension-and-hall slots.** A counted entry requires a reviewed acquisition from the organizer input through basis preparation and final vector search. Each hall uses its own entry cutoff and dimension leader.
 
 | Hall | Occupied dimensions | Vacant dimensions | Replacements ready | Fills ready |
 |---|---:|---:|---:|---:|
-| SVP | 40 | 237 | 2 | 2 |
+| SVP | 40 | 237 | 3 | 2 |
 | Approx-SVP | 95 | 182 | 1 | 2 |
 
 [Ready entries](STRICT-CAMPAIGN.csv) · [Every dimension and hall](HALL-DIMENSIONS.csv) · [Hall database](entries.sqlite3)
@@ -23,7 +23,7 @@ The unchanged phase reader has input receipts for 1,639 fixtures, including thos
 
 The download audit covers 1,396 seed-zero fixtures in 243 advertised dimensions. It made 1,303 additional calls and checked the input range of 713,477 other rows without invoking the reader on them. Previously exercised rows retain their original measurements. [Download audit](benchmark-runs/2026-12-17/literal-hnf-reader/catalog-summary.json)
 
-The stock-free acquisition archive records 69 measured trials across 12 dimensions. These are separate from the original raw-reader failures. See the signed outputs, capped searches and preparation receipts in the [stock-free runs](benchmark-runs/2026-12-17/stock-free-hall/README.md).
+The stock-free acquisition archive records 74 measured trials across 13 dimensions. These are separate from the original raw-reader failures. See the signed outputs, capped searches and preparation receipts in the [stock-free runs](benchmark-runs/2026-12-17/stock-free-hall/README.md).
 
 The separate closed-ball worker also stopped during preparation on rank/index/seed 52/53/0, 60/93/22. [Worker results](benchmark-runs/2026-12-17/literal-hnf-reader/closed-ball-check.json)
 

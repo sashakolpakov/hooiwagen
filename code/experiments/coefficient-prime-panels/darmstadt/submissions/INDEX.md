@@ -2,7 +2,7 @@
 
 [End-to-end Hooiwagen queue](STRICT-CAMPAIGN.csv) · [Historical method comparisons](HOOIWAGEN-ENTRIES.csv) · [Whole-list assessment](WHOLE-LIST.md) · [Every posting](ALL-POSTINGS.csv) · [Vacancies and replacements](HALL-DIMENSIONS.csv)
 
-6344 distinct signed vectors on 338 organizer inputs. 749 public organizer posting observations across 2 archived snapshots. 0 manual submission status events recorded.
+6345 distinct signed vectors on 338 organizer inputs. 749 public organizer posting observations across 2 archived snapshots. 0 manual submission status events recorded.
 
 ## End-to-end Hooiwagen Approx-SVP package
 
@@ -192,7 +192,7 @@ The shortest archived vector can be a credited reference or an above-cutoff rese
 | 64 | 160 | 1 | 103 | [4,509,358](vectors/160-1/4509358-3af250d2203c38aa.txt) | — |
 | 64 | 160 | 2 | 4 | [4,261,325](vectors/160-2/4261325-5c1e39c868295bad.txt) | — |
 | 64 | 160 | 3 | 4 | [4,439,005](vectors/160-3/4439005-e30af019ff7ce44f.txt) | — |
-| 64 | 160 | 4 | 4 | [3,899,973](vectors/160-4/3899973-d07f03859ba30ae1.txt) | [3,899,973](vectors/160-4/3899973-d07f03859ba30ae1.txt) |
+| 64 | 160 | 4 | 5 | [3,899,973](vectors/160-4/3899973-d07f03859ba30ae1.txt) | [3,899,973](vectors/160-4/3899973-d07f03859ba30ae1.txt) |
 | 64 | 160 | 9 | 3 | [5,539,047](vectors/160-9/5539047-86f5fc9b9492bba9.txt) | — |
 | 64 | 160 | 10 | 74 | [5,089,536](vectors/160-10/5089536-4621fdc107e6733a.txt) | — |
 | 64 | 160 | 11 | 3 | [5,307,357](vectors/160-11/5307357-d969b48e16d2ed17.txt) | — |
