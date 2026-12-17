@@ -250,6 +250,14 @@ A tenfold geometric margin is a way to choose a next experiment.
 This fixture gives an observed miss despite having that margin.
 [Signed occupied-slot control](rank300-leader-control.json)
 
+On rank 128, conductor 256, seed 1, the paid width-72 Hooiwagen
+frame gave 21,980,734. All three finite pair readouts with head
+correction missed the same-input Approx leader of 13,336,302. A
+width-84 observer then retained an exact signed row at 21,500,296
+after 56.932 native CPU seconds. That row meets the organizer
+Approx cutoff. The tighter leader interval remains unfilled.
+[Exact signed row and pair-readout scope](rank128-paid-readouts.json)
+
 In the held-out 316 and 324 chains, the initial phase scans consumed
 25.542 and 30.703 CPU seconds after the exact frame checks. They
 supplied no row operation to the next reducer. At 296, omitting the

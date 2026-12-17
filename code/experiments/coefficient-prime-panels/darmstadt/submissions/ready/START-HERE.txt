@@ -20,6 +20,39 @@ The squared cutoff is the largest qualifying integer for the named input.
 The organizer determines admission. All lengths below use the original
 coefficient order. Decimal lengths are rounded to three decimal places.
 
+Rank 366 — rank-366_index-367_seed-0.txt
+Organizer status: No matched posting recorded
+Action: Check the live table before using this file.
+Index: 367    Random Seed: 0
+Squared norm: 131094452048    Squared Approx cutoff: 140460566361    Length: 362069.678
+Uses the structure of ideal lattices: yes
+Method: Hooiwagen exact original-hnf prefix preparation, projected block tours, and retained intermediate physical output
+Attribution: Hooiwagen project
+Organizer note: Hooiwagen project. Exact original-HNF prefix preparation, projected block tours, and retained intermediate physical output from the original organizer HNF. Final search stage 59.253 CPU seconds. Squared norm 131094452048. This vector meets the organizer cutoff.
+Reference: https://github.com/sashakolpakov/hooiwagen
+
+Rank 358 — rank-358_index-359_seed-0.txt
+Organizer status: No matched posting recorded
+Action: Check the live table before using this file.
+Index: 359    Random Seed: 0
+Squared norm: 90734089261    Squared Approx cutoff: 134261002445    Length: 301220.997
+Uses the structure of ideal lattices: yes
+Method: Hooiwagen exact original-hnf prefix preparation, projected block tours, and retained intermediate physical output
+Attribution: Hooiwagen project
+Organizer note: Hooiwagen project. Exact original-HNF prefix preparation, projected block tours, and retained intermediate physical output from the original organizer HNF. Final search stage 58.877 CPU seconds. Squared norm 90734089261. This vector meets the organizer cutoff.
+Reference: https://github.com/sashakolpakov/hooiwagen
+
+Rank 356 — rank-356_index-537_seed-0.txt
+Organizer status: No matched posting recorded
+Action: Check the live table before using this file.
+Index: 537    Random Seed: 0
+Squared norm: 127983758168    Squared Approx cutoff: 132708302918    Length: 357748.177
+Uses the structure of ideal lattices: yes
+Method: Hooiwagen integral gram preparation, projected block reduction by integral row insertion, and exact physical row grading
+Attribution: Hooiwagen project
+Organizer note: Hooiwagen project. Integral Gram preparation, projected block reduction by integral row insertion, and exact physical row grading from the original organizer HNF. Final search stage 66.617 CPU seconds. Squared norm 127983758168. This vector meets the organizer cutoff.
+Reference: https://github.com/sashakolpakov/hooiwagen
+
 Rank 352 — rank-352_index-353_seed-0.txt
 Organizer status: No matched posting recorded
 Action: Check the live table before using this file.

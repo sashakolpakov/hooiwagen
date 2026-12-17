@@ -112,6 +112,9 @@ witnesses under the entry cutoffs.
 | 344 / 519 / 0 | Approx-SVP | 73,738,582,107 | cutoff 123,866,644,974 | Vacancy fill |
 | 348 / 349 / 0 | Approx-SVP | 94,082,007,191 | cutoff 126,563,606,025 | Vacancy fill |
 | 352 / 353 / 0 | Approx-SVP | 91,162,723,313 | cutoff 129,796,705,046 | Vacancy fill |
+| 356 / 537 / 0 | Approx-SVP | 127,983,758,168 | cutoff 132,708,302,918 | Vacancy fill |
+| 358 / 359 / 0 | Approx-SVP | 90,734,089,261 | cutoff 134,261,002,445 | Vacancy fill |
+| 366 / 367 / 0 | Approx-SVP | 131,094,452,048 | cutoff 140,460,566,361 | Vacancy fill |
 
 The best returns at ranks 196, 198 and 220 use complete bases. An earlier
 rank-220 qualifier and the rank-222 qualifier came from the first 160

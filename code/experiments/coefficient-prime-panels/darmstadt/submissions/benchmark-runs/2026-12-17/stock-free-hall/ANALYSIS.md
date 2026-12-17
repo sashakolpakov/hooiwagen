@@ -128,7 +128,7 @@ vacancies. At rank 54, preserving partial results after a basis change
 independently recovered an already certified minimum and improved the
 posted leader. The held-out rank-330 continuation crossed its
 cutoff after a near miss at width 48. The checked snapshot contains
-41 slots, 30 vacancy fills and eleven leader replacements, including
+44 slots, 33 vacancy fills and eleven leader replacements, including
 band-specific phase readouts at ranks 52 and 60.
 [Campaign export](../../../STRICT-CAMPAIGN.csv) ·
 [Guard and continuation evidence](NO-RETURN.md)
@@ -168,6 +168,24 @@ after 51.221 native CPU seconds on the prepared frame.
 [Rank 348 chain](rank348-349-0-cold-native/result.json) ·
 [Rank 352 replay](rank352-353-0-observed/verified.json)
 
+Rank 356 produced exactly one qualifying raw row in the six saved
+frames, at the last width-56 stage. The selection took 195.309 CPU
+seconds from the original HNF. On rank 358, the corresponding
+width-56 frame missed. A width-60 continuation produced a first
+qualifying row after 0.310 native CPU seconds and a better row
+at 58.312 seconds. The complete selected chain took 256.569 CPU
+seconds. The two observations quantify how much work can follow a
+first qualifier on the same tour.
+[Rank 356 exact readout](rank356-537-0-cold-native/verified.json) ·
+[Rank 358 trace replay](rank358-359-0-observed/verified.json)
+
+Rank 366 crossed the cutoff in the third width-60 tour. It needed
+56.668 native CPU seconds on its paid 290-coordinate frame to return
+134,070,574,170. The best saved row, 131,094,452,048, followed at
+58.132 native CPU seconds. Early stopping has a smaller time
+opportunity on this fixture than on rank 358.
+[Rank 366 observed replay](rank366-367-0-observed/verified.json)
+
 ## Exact improvements to the pipeline
 
 **Read the physical word at insertion time.** On fixed width-58
@@ -199,6 +217,17 @@ coefficient guard during width 36. The frames and parameters differ.
 [Exact extension driver](extend_prefix.py) ·
 [Paired replay and wider-search outcomes](prefix-extension-checked.json) ·
 [Rank 342 signed receipt](361-0-b62-observed-d280.json)
+
+Increasing rank 408 from 316 to 392 supported coordinates preserved
+the paid block and its exact determinant. The completed wider search
+improved the shortest terminal row from 3,131,639,781,196 to
+1,008,501,277,243. Its best observed row was 932,651,818,196 and
+used 75 of the 76 added coordinates. This score is still 5.35 times
+the organizer cutoff. The simple scheduling estimate obtained by
+carrying the old ratio of squared length to the Minkowski ceiling
+predicted about 120 billion. The measured terminal squared length
+shows why that ratio needs recalibration after extending support.
+[Rank 408 independent replay](rank408-409-0-width392/verified-392.json)
 
 The rank-344 literal input qualified after increasing the support
 from 260 to 272. The original width-56 terminal frame returned
