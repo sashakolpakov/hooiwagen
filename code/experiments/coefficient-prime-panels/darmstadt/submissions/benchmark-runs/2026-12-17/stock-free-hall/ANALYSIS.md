@@ -229,6 +229,22 @@ predicted about 120 billion. The measured terminal squared length
 shows why that ratio needs recalibration after extending support.
 [Rank 408 independent replay](rank408-409-0-width392/verified-392.json)
 
+The next extension completed all 408 coordinates, giving a basis of
+the full original ideal. Three width-64 tours visited 1,606,462,872
+projected nodes and made 76,640 physical observations. The best
+observed word was 522,939,470,494 at 118.842 native CPU seconds,
+3.001 times the Approx cutoff of 174,252,958,096. The shortest terminal
+row was 675,216,675,910. The 392-to-408 extension and observed search
+took 188.91 CPU seconds after the paid frame. Both returned words
+have zero coefficients on the 16 appended coordinates. This run
+shows improved search within the previous coordinate support after
+extension and wider tours. Completion applies to the scheduled
+tours, with heuristic pruning in each projected window.
+[Exact full-rank extension](rank408-409-0-width392/verified-extension-full408.json) ·
+[Independent physical and timing receipt](rank408-409-0-width392/verified-full408.json) ·
+[Native plan](rank408-409-0-width392/full408-native-plan.json) ·
+[Native trace](rank408-409-0-width392/full408-trace.log.gz)
+
 The rank-344 literal input qualified after increasing the support
 from 260 to 272. The original width-56 terminal frame returned
 130,651,738,699, 5.48% above the Approx cutoff. A complete phase
