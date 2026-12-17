@@ -28,7 +28,7 @@ Squared norm: 4239607    Squared Approx cutoff: 3458425184    Length: 2059.031
 Uses the structure of ideal lattices: no
 Method: Hooiwagen exact integral Gram preparation and pruned integer triangular search
 Attribution: Hooiwagen project
-Organizer note: Hooiwagen exact integral Gram preparation and pruned integer triangular search Hooiwagen project Squared norm 4239607.
+Organizer note: Hooiwagen produced a vector of squared length 4,239,607 within the Approx-SVP cutoff. Preparation and initial readout took 5.103 CPU seconds (12.862 elapsed). After input and basis checks, the search run took 8.631 CPU seconds (19.466 elapsed).
 Reference: https://github.com/sashakolpakov/hooiwagen
 
 Rank 56 — rank-56_index-87_seed-12.txt
@@ -39,7 +39,7 @@ Squared norm: 4882372    Squared Approx cutoff: 3263800939    Length: 2209.609
 Uses the structure of ideal lattices: no
 Method: Hooiwagen exact integral Gram preparation and pruned integer triangular search
 Attribution: Hooiwagen project
-Organizer note: Hooiwagen exact integral Gram preparation and pruned integer triangular search Hooiwagen project Squared norm 4882372.
+Organizer note: Hooiwagen produced a vector of squared length 4,882,372 within the Approx-SVP cutoff. Preparation and initial readout took 4.031 CPU seconds (10.939 elapsed). After input and basis checks, the search run took 0.445 CPU seconds (2.339 elapsed).
 Reference: https://github.com/sashakolpakov/hooiwagen
 
 Rank 54 — rank-54_index-81_seed-14.txt
@@ -50,5 +50,5 @@ Squared norm: 4785856    Squared Approx cutoff: 2989639548    Length: 2187.660
 Uses the structure of ideal lattices: no
 Method: Hooiwagen exact integral Gram preparation and pruned integer triangular search
 Attribution: Hooiwagen project
-Organizer note: Hooiwagen exact integral Gram preparation and pruned integer triangular search Hooiwagen project Squared norm 4785856.
+Organizer note: Hooiwagen produced a vector of squared length 4,785,856 within the Approx-SVP cutoff. Preparation and initial readout took 3.373 CPU seconds (8.984 elapsed). After input and basis checks, the search run took 0.380 CPU seconds (1.916 elapsed).
 Reference: https://github.com/sashakolpakov/hooiwagen

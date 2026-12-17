@@ -12,7 +12,7 @@
       "index": 118,
       "link": "https://github.com/sashakolpakov/hooiwagen",
       "method": "Hooiwagen exact integral Gram preparation and pruned integer triangular search",
-      "note": "Hooiwagen exact integral Gram preparation and pruned integer triangular search Hooiwagen project Squared norm 4239607.",
+      "note": "Hooiwagen produced a vector of squared length 4,239,607 within the Approx-SVP cutoff. Preparation and initial readout took 5.103 CPU seconds (12.862 elapsed). After input and basis checks, the search run took 8.631 CPU seconds (19.466 elapsed).",
       "q": "4239607",
       "rank": 58,
       "seed": 1,
@@ -31,7 +31,7 @@
       "index": 87,
       "link": "https://github.com/sashakolpakov/hooiwagen",
       "method": "Hooiwagen exact integral Gram preparation and pruned integer triangular search",
-      "note": "Hooiwagen exact integral Gram preparation and pruned integer triangular search Hooiwagen project Squared norm 4882372.",
+      "note": "Hooiwagen produced a vector of squared length 4,882,372 within the Approx-SVP cutoff. Preparation and initial readout took 4.031 CPU seconds (10.939 elapsed). After input and basis checks, the search run took 0.445 CPU seconds (2.339 elapsed).",
       "q": "4882372",
       "rank": 56,
       "seed": 12,
@@ -50,7 +50,7 @@
       "index": 81,
       "link": "https://github.com/sashakolpakov/hooiwagen",
       "method": "Hooiwagen exact integral Gram preparation and pruned integer triangular search",
-      "note": "Hooiwagen exact integral Gram preparation and pruned integer triangular search Hooiwagen project Squared norm 4785856.",
+      "note": "Hooiwagen produced a vector of squared length 4,785,856 within the Approx-SVP cutoff. Preparation and initial readout took 3.373 CPU seconds (8.984 elapsed). After input and basis checks, the search run took 0.380 CPU seconds (1.916 elapsed).",
       "q": "4785856",
       "rank": 54,
       "seed": 14,
@@ -59,7 +59,7 @@
     }
   ],
   "files": {
-    "START-HERE.txt": "b811601feedeb764ceccacfe0275d3deeeff02d5d00ad1646b6bb41cb0e2093f",
+    "START-HERE.txt": "dfe4c522a88e802b2d6fd6cc1099b70b1aa525ca5de757738f36d3a4240fca91",
     "rank-54_index-81_seed-14.txt": "2c471c974744f3ca529e6c31a5ddcdf92b2d77be83ab6f6724f7d733b16f761e",
     "rank-56_index-87_seed-12.txt": "f1de3567a6aa542c676c43b83648365de1b7ac852cfddd3c9fa1fcc1827bb750",
     "rank-58_index-118_seed-1.txt": "54132268dcb13cf56b0bd696af74176de369a5f5c3f6534710ed7aa1bc6d024f"
