@@ -6,6 +6,18 @@ Every archived result has its own signed coefficient file. A shorter vector adds
 
 ## Every public entry and every dimension
 
+[Local standings, highest rank first](LOCAL-STANDINGS.csv) · [Credited results](Darmstadt-Credited-Review.zip) · [Alternate inputs](ALTERNATE-INPUTS.csv)
+
+The SQLite view `local_standings` selects one result per hall and dimension, incorporating verified entries from the two review packages. Each row retains the official leader and exact squared length for comparison. For a result derived from a published vector, `candidate_donors` identifies the original entrant, signed source, input via its entry ID, and archived posting. The alternate-input CSV lists other results for slots already represented in the project package. A shorter public vector on the same input in the other hall is flagged there.
+
+This query lists improved and newly filled slots in descending rank.
+
+```sql
+SELECT hall, rank, official_score, local_score, local_source, attribution
+FROM local_standings WHERE result IN ('beats leader', 'fills vacancy')
+ORDER BY rank DESC, hall;
+```
+
 [Whole-list assessment](WHOLE-LIST.md) · [One row per public posting](ALL-POSTINGS.csv) · [Vacancies, leaders and candidates by dimension](HALL-DIMENSIONS.csv) · [SQLite database](entries.sqlite3)
 
 The posting sheet includes the original signed vector path, exact squared length, displayed score, entrant, index, seed and dated source. It compares each posting with our best eligible result from the identical input and with our best across that dimension. The dimension sheet covers the union of the [advertised download ranks](organizer-catalog/dimensions.csv) and both captured halls. Filter `review_reason` to `strict` for replaceable dimension leaders or `vacant` for open slots with a designated vector. Filter `posting_count` to zero to include vacancies with no candidate. The `project_` columns use recorded project runs. The `derived_` columns report signed transformations of credited public vectors. New manifests can declare that provenance using `source_group` equal to `project` or `public_derived`.
@@ -42,6 +54,8 @@ python3 registry.py sync-campaign /path/to/leaderboard-campaign
 ```
 
 For continuous intake, run `python3 registry.py watch` in this directory. It checks the inbox every ten seconds. Each manifest is imported in full. A malformed manifest or a missing source file stays pending while other producers’ valid manifests enter the database and submission packages. The watcher retries pending files and rebuilds the packages from the ledger after an interrupted refresh. A producer can publish a finished manifest by renaming it from a temporary filename into the inbox. Stop the watcher with Ctrl-C.
+
+Run `python3 refresh_halls.py --watch-interval 14400` to check the official standings every four hours. It downloads the two hall pages, compares them with the latest capture, and fetches signed postings when either table changes. Both watchers write to the local registry.
 
 A producer can write a JSON object per line and invoke `sync` as its last step. `sync` with no arguments reads JSON and JSONL files in [inbox](inbox/). Relative file paths resolve against the incoming manifest. For a single file, the add command accepts bracketed form text or a JSON object with a word array. Supply either the integer array `word` or a `vector_file` containing one bracketed line. Supply `hnf` on first use of an index and seed. Later imports can give its `hnf_sha` or reuse the registered fixture. Use `source` to identify the local evidence file that produced the observation.
 

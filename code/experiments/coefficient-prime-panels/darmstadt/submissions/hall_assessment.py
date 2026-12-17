@@ -240,6 +240,7 @@ def summary_report(db, captures):
         f"The database covers **{count('current_public_entries')} public postings** in {posted} dimensions. "
         f"The manual review ZIP contains **{count('review_candidates')} candidate entries**. "
         'A strict win requires a lower squared length and a lower displayed score.', '',
+        '[Local standings, highest rank first](LOCAL-STANDINGS.csv) · '
         '[Every public posting](ALL-POSTINGS.csv) · [Every dimension and hall](HALL-DIMENSIONS.csv) · '
         '[SQLite database](entries.sqlite3) · [Manual review ZIP](Darmstadt-Review.zip)', '',
         '| Hall | Postings | Occupied dimensions | Leaders beaten by project runs | Leaders beaten using credited public vectors | Vacancies | Vacancies with a project vector |',
@@ -250,6 +251,12 @@ def summary_report(db, captures):
                sum(derived_verdict='strict improvement'),sum(posting_count=0),sum(project_verdict='vacant with local result')
         FROM dimension_opportunities GROUP BY hall ORDER BY hall"""):
         lines.append('| ' + ' | '.join(map(str,row)) + ' |')
+    wins, fills = db.execute("""SELECT count(*) FILTER (WHERE result='beats leader'),
+        count(*) FILTER (WHERE result='fills vacancy') FROM local_standings""").fetchone()
+    lines.extend(['', f'The local standings improve **{wins}** published leaders and fill **{fills}** vacancies. '
+                  'Each row identifies the official entrant and the credit for the local result. '
+                  '[Public-vector source credits and review files](Darmstadt-Credited-Review.zip) · '
+                  '[Alternate inputs for existing slots](ALTERNATE-INPUTS.csv)'])
     ties = list(db.execute("""
         SELECT hall,rank FROM hall_dimensions WHERE source_group='public_derived'
         AND verdict='shorter, display tied' ORDER BY hall,rank"""))

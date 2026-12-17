@@ -298,7 +298,9 @@ PRAGMA user_version = 1;
 
 
 def make_database(home,rows,events,postings,captures,review):
+    from credited_review import build, write_credited_archive
     from hall_assessment import add_assessment, csv_report, summary_report
+    from local_standings import add_local_standings
     fd,name = tempfile.mkstemp(dir=home,suffix='.sqlite.tmp')
     os.close(fd)
     try:
@@ -345,6 +347,11 @@ def make_database(home,rows,events,postings,captures,review):
                 :payload,:payload_sha,:vector_sha,:score,:structure,:url,:hall_url,:hall_sha,
                 :observed,:matched_entry_id)''', postings)
             add_assessment(db, home, rows, captures, postings, review)
+            db.row_factory = sqlite3.Row
+            credited_files, credited_manifest = build(home, db)
+            db.row_factory = None
+            add_local_standings(db, review, credited_manifest['entries'])
+            local = csv_report(db, 'local_standings', 'rank DESC,hall')
             dimensions = csv_report(db, 'dimension_opportunities', 'hall,rank')
             comparisons = csv_report(db, 'current_public_entries', 'hall,position')
             assessment = summary_report(db, captures)
@@ -352,6 +359,8 @@ def make_database(home,rows,events,postings,captures,review):
         finally:
             db.close()
         atomic(home/DATABASE,Path(name).read_bytes())
+        atomic(home/'LOCAL-STANDINGS.csv', local)
+        write_credited_archive(home, credited_files)
         atomic(home/'HALL-DIMENSIONS.csv', dimensions)
         atomic(home/'ALL-POSTINGS.csv', comparisons)
         atomic(home/'WHOLE-LIST.md', assessment)
@@ -546,6 +555,7 @@ def standings_report(home, rows, selected, captures, postings):
 
 
 def refresh(home):
+    from alternate_inputs import write_alternates
     from exporter import export_kit, export_review_kit
     rows = load_rows(home/LEDGER)
     from campaign import posting_events
@@ -599,6 +609,7 @@ def refresh(home):
     pending = pending_review(home, rows, selected, captures, postings, events)
     export_review_kit(pending, home/'Darmstadt-Review.zip')
     make_database(home,rows,events,postings,captures,pending)
+    write_alternates(home)
     report(home,rows,selected,events,postings)
     standings_report(home, rows, selected, captures, postings)
     return rows,selected

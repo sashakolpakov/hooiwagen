@@ -2,12 +2,14 @@
 
 The database covers **375 public postings** in 97 dimensions. The manual review ZIP contains **17 candidate entries**. A strict win requires a lower squared length and a lower displayed score.
 
-[Every public posting](ALL-POSTINGS.csv) · [Every dimension and hall](HALL-DIMENSIONS.csv) · [SQLite database](entries.sqlite3) · [Manual review ZIP](Darmstadt-Review.zip)
+[Local standings, highest rank first](LOCAL-STANDINGS.csv) · [Every public posting](ALL-POSTINGS.csv) · [Every dimension and hall](HALL-DIMENSIONS.csv) · [SQLite database](entries.sqlite3) · [Manual review ZIP](Darmstadt-Review.zip)
 
 | Hall | Postings | Occupied dimensions | Leaders beaten by project runs | Leaders beaten using credited public vectors | Vacancies | Vacancies with a project vector |
 |---|---:|---:|---:|---:|---:|---:|
 | Approx-SVP | 275 | 95 | 7 | 33 | 182 | 2 |
 | SVP | 100 | 40 | 5 | 2 | 237 | 3 |
+
+The local standings improve **47** published leaders and fill **5** vacancies. Each row identifies the official entrant and the credit for the local result. [Public-vector source credits and review files](Darmstadt-Credited-Review.zip) · [Alternate inputs for existing slots](ALTERNATE-INPUTS.csv)
 
 Credited public-vector results also have smaller exact norms with tied displayed scores at Approx-SVP rank 178, Approx-SVP rank 250, SVP rank 102. The strict-win columns exclude these cases.
 

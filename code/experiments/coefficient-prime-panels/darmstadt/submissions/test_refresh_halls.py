@@ -38,6 +38,14 @@ class RefreshTests(unittest.TestCase):
                     return list(db.execute('SELECT public_membership FROM current_public_entries'))
             subprocess.run(command, check=True, capture_output=True)
             self.assertEqual(statuses(), [('awaiting HNF',)] * 2)
+            self.assertTrue(halls.pages_unchanged(store, lambda url: (tables[url], None)))
+            approx_url = halls.BASE + 'alphasvphalloffame.php'
+            self.assertFalse(halls.pages_unchanged(
+                store, lambda url: (tables[url] + (b' ' if url == approx_url else b''), None)))
+            with closing(sqlite3.connect(store / 'entries.sqlite3')) as db:
+                self.assertEqual(db.execute('SELECT DISTINCT local_source,local_score,result '
+                                            'FROM local_standings').fetchall(),
+                                 [('public', 2, 'published leader')])
             (folder / 'ideallatticedim2index4seed0.txt').write_bytes(
                 b'[[5 0]\n[3 1]\n]\n2 4 0\n[1 0 1]\n')
             subprocess.run(command + ['--fixture-dir', str(folder)], check=True, capture_output=True)

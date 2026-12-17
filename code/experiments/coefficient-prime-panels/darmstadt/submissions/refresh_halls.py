@@ -11,6 +11,10 @@ from pathlib import Path
 import re
 import subprocess
 import sys
+import sqlite3
+import time
+from contextlib import closing
+from http.client import HTTPException
 from tempfile import TemporaryDirectory
 from urllib.request import Request, urlopen
 
@@ -155,13 +159,21 @@ def capture(folder, fetch=get):
     return len(priced)
 
 
-def main():
-    parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--store', type=Path, default=ROOT, help='local registry directory')
-    parser.add_argument('--fixture-dir', type=Path, help='official HNFs for inputs new to the archive')
-    parser.add_argument('--check-only', action='store_true',
-                        help='verify a fresh public capture without importing it')
-    args = parser.parse_args()
+def pages_unchanged(store, fetch=get):
+    database = store / 'entries.sqlite3'
+    if not database.is_file():
+        return False
+    with closing(sqlite3.connect(database.resolve().as_uri() + '?mode=ro', uri=True)) as db:
+        saved = dict(db.execute("""SELECT DISTINCT p.hall_url, p.hall_sha
+            FROM organizer_postings p JOIN active_captures USING(hall,snapshot_sha)"""))
+    for _, basename, _ in HALLS:
+        url = BASE + basename + '.php'
+        if url not in saved or digest(fetch(url)[0]) != saved[url]:
+            return False
+    return True
+
+
+def refresh(args):
     with TemporaryDirectory(prefix='hooiwagen-halls-') as tmp:
         folder = Path(tmp)
         count = capture(folder)
@@ -172,6 +184,30 @@ def main():
             if args.fixture_dir:
                 command.extend(['--fixture-dir', str(args.fixture_dir.resolve())])
             subprocess.run(command, check=True)
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--store', type=Path, default=ROOT, help='local registry directory')
+    parser.add_argument('--fixture-dir', type=Path, help='official HNFs for inputs new to the archive')
+    mode = parser.add_mutually_exclusive_group()
+    mode.add_argument('--check-only', action='store_true',
+                      help='verify a fresh public capture without importing it')
+    mode.add_argument('--watch-interval', type=int, metavar='SECONDS',
+                      help='check the two public tables periodically and import changed standings')
+    args = parser.parse_args()
+    if args.watch_interval is None:
+        refresh(args)
+        return
+    if args.watch_interval <= 0:
+        parser.error('--watch-interval must be positive')
+    while True:
+        try:
+            if not pages_unchanged(args.store):
+                refresh(args)
+        except (HTTPException, OSError, ValueError, sqlite3.Error, subprocess.CalledProcessError) as exc:
+            print(f'Standings update pending: {exc}', file=sys.stderr, flush=True)
+        time.sleep(args.watch_interval)
 
 
 if __name__ == '__main__':
