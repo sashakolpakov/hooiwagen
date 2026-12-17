@@ -1,5 +1,7 @@
 # Stock-free Hooiwagen hall runs
 
+[Results and theoretical consequences](ANALYSIS.md)
+
 The exact Gram preparation starts with the literal organizer HNF. The C++ implementation evaluates the size reductions and swaps from [the project’s rational Gram-LLL implementation](../../../../../../deterministic_gram_lll.py) using fraction-free integer recurrences. This is ordinary LLL, implemented in the project. GMP performs integer arithmetic. FLINT computes the determinant for verification. NumPy prices coefficient rotations and signed sums of two rotations of a single basis row. No external basis reducer or vector search tool takes part in the run.
 
 | Dimension / index / seed | Hall | Squared length | Display score | Pruned search CPU seconds |
@@ -91,6 +93,9 @@ witnesses under the entry cutoffs.
 | 226 / 227 / 0 | Approx-SVP | 33,659,219,141 | cutoff 53,332,566,099 | Vacancy fill |
 | 228 / 229 / 0 | Approx-SVP | 49,801,007,907 | cutoff 54,222,364,292 | Vacancy fill |
 | 238 / 239 / 0 | Approx-SVP | 52,127,962,567 | cutoff 59,331,734,725 | Vacancy fill |
+| 282 / 283 / 0 | Approx-SVP | 41,727,061,423 | cutoff 83,357,596,414 | Vacancy fill |
+| 288 / 323 / 0 | Approx-SVP | 43,063,206,018 | cutoff 86,682,102,051 | Vacancy fill |
+| 292 / 293 / 0 | Approx-SVP | 56,769,079,872 | cutoff 89,337,420,263 | Vacancy fill |
 
 The best returns at ranks 196, 198 and 220 use complete bases. An earlier
 rank-220 qualifier and the rank-222 qualifier came from the first 160

@@ -29,20 +29,34 @@ def squared(word):
 
 
 def phase(row, polynomial, order):
-    """Integer rotation and signed two-rotation search from trial.phase."""
-    tail = np.array(polynomial[:-1], dtype=np.int64)
-    first = np.array(row, dtype=np.int64)
+    """Retain every single rotation and bound pairs when the orbit is wide."""
+    tail = polynomial[:-1]
+    first = list(map(int, row))
     current = first
     orbit = []
     limit = isqrt((2**63-1)//(5*len(row)))
+    widest = 0
     for _ in range(order):
-        assert all(abs(int(x)) < limit for x in current)
         orbit.append(current)
-        following = [0,*map(int,current[:-1])]
-        top = int(current[-1])
-        current = np.array([a-top*int(b) for a,b in zip(following,tail)],dtype=np.int64)
-    assert np.array_equal(current,first)
-    a = np.stack(orbit)
+        widest = max(widest, max(map(abs, current)))
+        top = current[-1]
+        current = [a-top*b for a,b in zip([0,*current[:-1]],tail)]
+    if current != first:
+        raise ValueError('Organizer polynomial did not close the rotation')
+    if widest >= limit:
+        scores = [squared(v) for v in orbit]
+        shortest = sorted(range(order),key=scores.__getitem__)[:32]
+        index = shortest[0]
+        best, grade, recipe = orbit[index], scores[index], ['rotate',index]
+        for i in sorted(shortest):
+            for j in sorted(shortest):
+                for sign in (-1,1):
+                    word = [x+sign*y for x,y in zip(orbit[i],orbit[j])]
+                    score = squared(word)
+                    if 0 < score < grade:
+                        best, grade, recipe = word, score, ['two rotations',i,sign,j]
+        return best,recipe
+    a = np.asarray(orbit,dtype=np.int64)
     gram = a@a.T
     diagonal = gram.diagonal()
     index = int(diagonal.argmin())

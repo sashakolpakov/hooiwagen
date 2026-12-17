@@ -291,6 +291,8 @@ def add_stock_free_trials(db, home):
                 scored = data.get('basis_rank', rank)
                 cpu, wall = data['full_cpu'], data['full_wall']
                 scope = 'HNF preparation and phase search'
+                if data.get('resumed_frame'):
+                    scope = 'phase search resumed on precomputed HNF frame'
                 if 'parent_sha' in data:
                     parent = receipts.get(data['parent_sha'])
                     if parent is None or parent[1]['hnf_sha'] != ident or parent[1]['basis_sha'] != data['input_basis_sha']:
