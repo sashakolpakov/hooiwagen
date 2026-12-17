@@ -405,19 +405,20 @@ during basis conditioning, with a smaller gain from the exact
 ideal-specific readout.
 [Rank-190 acquisition trace](rank190-191-0-leader/independent-signed.json)
 
-At ranks 232, 252, 260, 262 and 268, the complete original-input basis
+At ranks 232, 252, 260, 262, 268 and 272, the complete original-input basis
 reached the respective Approx leader target during width 56. In each
 case the target was enforced on both squared norm and displayed
 score. At ranks 232 and 262 a second atomic physical checkpoint
 improved on the first qualifying word before shutdown. Retaining
 each strictly better physical basis row preserves this gain without
-requiring the remainder of a tour. These five acquisitions establish
+requiring the remainder of a tour. These six acquisitions establish
 the result on their named inputs. Further widths and fixture choices
 still require measured trials. [Rank 232](rank232-233-0-observed/independent-signed.json) ·
 [Rank 252](rank252-301-0-observed/independent-signed.json) ·
 [Rank 260](rank260-393-0-observed/independent-signed.json) ·
 [Rank 262](rank262-263-0-observed/verified.json) ·
-[Rank 268](rank268-269-0-observed/verified.json)
+[Rank 268](rank268-269-0-observed/verified.json) ·
+[Rank 272](rank272-289-0-observed/verified.json)
 
 Rank 408 reached 204,497,737,303 at width 80, 17.36% above the
 cutoff. Its resumed width-88 tour returned 166,077,318,759 on the
@@ -430,6 +431,30 @@ The receipt reports the first observation separately from the full
 worker and validation clocks.
 [Rank-408 acquisition chain](rank408-409-0-observed/verified.json) ·
 [All selected basis phases](rank408-409-0-observed/all-selected-basis-phase.json)
+
+### Phase selection during a projected tour
+
+For prime conductor (p), pad a physical row to (p) symbols with
+zero. Write (Q) for their squared sum and (S) for their signed
+sum. Deleting a symbol (c) and subtracting it from every remaining
+symbol gives the squared norm (Q-2cS+pc^2) of the corresponding
+cyclic phase. The exact lower bound (pQ-S^2le p,q) screens the
+row at squared cutoff (q). The square of the span of the symbols
+also cannot exceed (2q) if a phase qualifies. The verifier uses
+integers for both checks.
+
+On the frozen rank-280 frame, the live observer screened 10,398
+physical rows and priced just one row's phase grades. The qualifying
+phase came from the same saved basis row as the independent offline
+readout. It appeared at 11.62 native CPU seconds in window 162.
+The original unrotated run hit at 13.76 native CPU seconds in
+window 210. Both started from the same paid basis with the same
+projected schedule. The comparison uses the worker clocks and the
+observed stopping windows. The phase observer has a complete exact
+decision for each observed row's rotations. The containing lattice
+ball remains open.
+[Matched input and replay](rank280-281-0-observed/live-phase/replay.py) ·
+[Measured phase event](rank280-281-0-observed/live-phase/result.json)
 
 ## Follow-up tests
 

@@ -1,0 +1,22 @@
+{
+  "frozen_observer_plan": "e70d02832e262b6808d05633b726017a26302952e072f438eb23168d0dcf20f5",
+  "hnf_sha": "8cdb93e6863ca29d10e1c7e701a23e25543b062090afbe46a58b56a40f358f7e",
+  "repeated_wire_sha": "1716398ddbc676bd76b6e2fc943398ebe39c813186ad5e1c2719244839fe6d8c",
+  "native_input_sha": "0cb232707b9cc78cbf9660c89b52771a614a684b3b2526bfdf1dc32664cc7e20",
+  "worker_code_sha": "1c5fb6e2de2349e202468213f84e42dc2c0b1cede427aad25391bed458063522",
+  "worker_sha": "6a37791b833dda6d074ebbbeaa6ddc8c76a0349edb84f8da9b49b0a88642de55",
+  "projector_sha": "98e3075bb99c1c182ec529c27cf5ed00b15d565f425403915fcb6082efe9e341",
+  "parameters": [
+    280,
+    995,
+    1000,
+    0,
+    56,
+    4,
+    1100000,
+    19371871,
+    3679453622,
+    281
+  ],
+  "allowed_wall": 360
+}

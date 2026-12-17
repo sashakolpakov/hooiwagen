@@ -97,10 +97,13 @@ witnesses under the entry cutoffs.
 | 228 / 229 / 0 | Approx-SVP | 49,801,007,907 | cutoff 54,222,364,292 | Vacancy fill |
 | 232 / 233 / 0 | Approx-SVP | 502,569,917 | public leader 519,396,032 | Leader replacement |
 | 238 / 239 / 0 | Approx-SVP | 52,127,962,567 | cutoff 59,331,734,725 | Vacancy fill |
+| 240 / 241 / 0 | Approx-SVP | 454,240,029 | public leader 454,668,939 | Leader replacement |
 | 252 / 301 / 0 | Approx-SVP | 1,257,993,347 | public leader 1,318,848,554 | Leader replacement |
 | 260 / 393 / 0 | Approx-SVP | 1,572,579,571 | public leader 1,614,467,727 | Leader replacement |
 | 262 / 263 / 0 | Approx-SVP | 2,228,433,126 | public leader 2,357,348,308 | Leader replacement |
 | 268 / 269 / 0 | Approx-SVP | 1,849,135,512 | public leader 1,981,299,589 | Leader replacement |
+| 272 / 289 / 0 | Approx-SVP | 2,552,463,683 | public leader 2,792,830,493 | Leader replacement |
+| 280 / 281 / 0 | Approx-SVP | 3,625,029,663 | public leader 3,679,498,288 | Leader replacement |
 | 282 / 283 / 0 | Approx-SVP | 41,727,061,423 | cutoff 83,357,596,414 | Vacancy fill |
 | 288 / 323 / 0 | Approx-SVP | 43,063,206,018 | cutoff 86,682,102,051 | Vacancy fill |
 | 292 / 293 / 0 | Approx-SVP | 56,769,079,872 | cutoff 89,337,420,263 | Vacancy fill |
@@ -203,6 +206,13 @@ and excluded the signed rotation orbits of both public words on each
 fixture. [Rank-232 replay](rank232-233-0-observed/independent-signed.json) ·
 [Rank-252 replay](rank252-301-0-observed/independent-signed.json)
 
+Rank 240 completed widths 56 and 64 above its replacement target.
+Width 72 returned a qualifying row at 454,468,964 after 262.05
+selected CPU seconds. The exact phase readout lowered it to
+454,240,029, displaying 21,313 against the same-input leader's
+21,323. [Observed return](rank240-241-0-observed/verified.json) ·
+[Exact phase readout](rank240-241-0-observed/phase-signed.json)
+
 Rank 260 used the same full-frame sequence and crossed its same-input
 leader on the first width-56 tour. The verified word appeared at
 86.07 selected CPU seconds from the original HNF. It improves the
@@ -221,6 +231,21 @@ displayed scores are 47,206 and 43,002, compared with the
 posted 48,553 and 44,512.
 [Rank-262 replay](rank262-263-0-observed/verified.json) ·
 [Rank-268 replay](rank268-269-0-observed/verified.json)
+
+Rank 272 crossed its same-input target at width 56, window 59.
+The winning basis row appeared at 109.82 selected CPU seconds from
+the original organizer HNF. Its displayed score is 50,522 against
+52,847. Both the winning row and the previously observed physical
+row are present in the same exact full basis.
+[Rank-272 replay](rank272-289-0-observed/verified.json)
+
+At rank 280, an earlier width-56 basis row at 3,694,923,162
+already had a qualifying cyclic phase at 3,625,029,663.
+The live phase-aware replay returned this word in window 162.
+The original observer reached an unrotated qualifier in window
+210. The shortest phase displays 60,208 against 60,659 on the
+same organizer input. [Live phase verification](rank280-281-0-observed/live-phase/replay.py) ·
+[Independent signed phase](rank280-281-0-observed/phase-independent.json)
 
 ```sh
 c++ -O3 -std=c++17 gram_fast.cpp -o /tmp/hooiwagen-gram-fast
