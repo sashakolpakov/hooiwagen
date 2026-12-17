@@ -97,6 +97,7 @@ half the remaining wall budget after preparation. The Approx-SVP search receives
 what remains. The budget controls subprocess execution. Exact verification and
 writing the receipt can add elapsed time. With `--basis`, report the separately
 paid source of the supplied frame.
+`--progress` prints completed preparation steps and search stages as they finish.
 
 For a full frame at prime or twice-prime conductor, `--metric centered`
 conditions the search in the redundant cyclic representation. Every returned

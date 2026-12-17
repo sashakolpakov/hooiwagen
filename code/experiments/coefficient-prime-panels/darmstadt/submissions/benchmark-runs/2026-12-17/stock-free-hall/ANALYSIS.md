@@ -532,6 +532,15 @@ while using 0.123 versus 0.518 CPU seconds.
 
 ## Follow-up tests
 
+The matched width-92 trials on rank 166, index 167, seed zero used the same
+paid physical basis and changed only the projection metric. Both observed
+the same signed word of squared length 58,706,550 at the first insertion.
+The physical metric later reached 55,056,977. The centered arm kept its
+first word as its best. Both finished four tours above the SVP cutoff
+11,648,514. Their actual projected-visit counts were 1,474,245,494 and
+1,487,514,308. The native clocks came from different hosts and builds.
+This comparison measures signed output quality and visit counts.
+
 1. **Choose the support against the target.** Compare smaller and
    larger supports at a fixed budget on the same HNF. Use a full frame
    as one arm for tight leaders. Compare a vacancy by its organizer

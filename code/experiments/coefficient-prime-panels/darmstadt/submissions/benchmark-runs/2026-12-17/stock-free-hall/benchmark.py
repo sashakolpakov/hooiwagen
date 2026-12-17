@@ -75,7 +75,7 @@ def lift(rows, old, new):
     return lifted
 
 
-def prepare(basis, support, worker, deadline, metric=0):
+def prepare(basis, support, worker, deadline, metric=0, progress=False):
     """Keep integral HNF addresses while revealing more modulus bits."""
     n, bits = support, basis.column[0].bit_length()
     original = basis.column[:n]
@@ -89,6 +89,8 @@ def prepare(basis, support, worker, deadline, metric=0):
         status, stdout, stderr, cpu, wall = execute([str(worker)], deadline, header + frame_text(rows))
         trials.append(dict(bits=bits-shift, status=status, cpu=cpu, wall=wall,
                            diagnostic=stderr.decode(errors="replace").strip()))
+        if progress:
+            print(json.dumps(dict(stage="preparation", **trials[-1])), file=sys.stderr, flush=True)
         if status is None:
             return None, trials, "wall limit during basis preparation", accepted
         if status != 0:
@@ -241,6 +243,8 @@ def search(args, original, polynomial, frame, worker, deadline, report, other_ta
         item["verification_and_phase_cpu"] = cpu_time()-check_cpu
         item["verification_and_phase_wall"] = time.monotonic()-check_wall
         report["stages"].append(item)
+        if args.progress:
+            print(json.dumps(dict(stage="search", target=report["target"], **item)), file=sys.stderr, flush=True)
         report["best_native"] = best
         if chosen is not None:
             report["qualifier"] = dict(chosen, width=width)
@@ -360,7 +364,7 @@ def benchmark(args):
         prep_cpu, prep_wall = cpu_time(), time.monotonic()
         if args.basis is None:
             frame, stages, why, accepted = prepare(basis, args.support, workers["prepare"], deadline,
-                                                   args.native_metric)
+                                                   args.native_metric, args.progress)
             report["preparation"] = stages
             if accepted is not None:
                 report["auxiliary_checkpoint"] = save_auxiliary_checkpoint(args.output, accepted)
@@ -425,6 +429,7 @@ def main():
     parser.add_argument("--seconds", type=float, default=600)
     parser.add_argument("--compiler", default="c++")
     parser.add_argument("--workers", type=Path, help="Reuse workers with a verified shared build receipt")
+    parser.add_argument("--progress", action="store_true", help="Write completed stage reports to stderr")
     args = parser.parse_args()
     if min(args.widths) < 2 or args.tours < 1 or args.nodes < 1 or args.seconds <= 0:
         parser.error("Use positive budgets and projected widths of at least two")
