@@ -8,6 +8,8 @@ Every archived result has its own signed coefficient file. A shorter vector adds
 
 [Local standings, highest rank first](LOCAL-STANDINGS.csv) · [Credited results](Darmstadt-Credited-Review.zip) · [Alternate inputs](ALTERNATE-INPUTS.csv)
 
+[Exact improvements with tied display](EXACT-LENGTH-TIES.csv) records smaller squared lengths that produce the same published integer score. [Generator-only candidates](GENERATOR-ONLY.csv) lists the strongest archived project result for each hall and dimension where the official generator returned the original input but neither the download menu nor the captured halls list that dimension. Both reports are separate from the strict two-hall standings.
+
 The SQLite view `local_standings` selects one result per hall and dimension, incorporating verified entries from the two review packages. Each row retains the official leader and exact squared length for comparison. For a result derived from a published vector, `candidate_donors` identifies the original entrant, signed source, input via its entry ID, and archived posting. The alternate-input CSV lists other results for slots already represented in the project package. A shorter public vector on the same input in the other hall is flagged there.
 
 This query lists improved and newly filled slots in descending rank.

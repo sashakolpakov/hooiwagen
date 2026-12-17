@@ -354,6 +354,7 @@ def make_database(home,rows,events,postings,captures,review):
             local = csv_report(db, 'local_standings', 'rank DESC,hall')
             dimensions = csv_report(db, 'dimension_opportunities', 'hall,rank')
             comparisons = csv_report(db, 'current_public_entries', 'hall,position')
+            generated = csv_report(db, 'generator_only_results', 'rank DESC,hall')
             assessment = summary_report(db, captures)
             db.commit()
         finally:
@@ -363,6 +364,7 @@ def make_database(home,rows,events,postings,captures,review):
         write_credited_archive(home, credited_files)
         atomic(home/'HALL-DIMENSIONS.csv', dimensions)
         atomic(home/'ALL-POSTINGS.csv', comparisons)
+        atomic(home/'GENERATOR-ONLY.csv', generated)
         atomic(home/'WHOLE-LIST.md', assessment)
     finally:
         Path(name).unlink(missing_ok=True)
@@ -556,6 +558,7 @@ def standings_report(home, rows, selected, captures, postings):
 
 def refresh(home):
     from alternate_inputs import write_alternates
+    from exact_length_ties import write_ties
     from exporter import export_kit, export_review_kit
     rows = load_rows(home/LEDGER)
     from campaign import posting_events
@@ -610,6 +613,7 @@ def refresh(home):
     export_review_kit(pending, home/'Darmstadt-Review.zip')
     make_database(home,rows,events,postings,captures,pending)
     write_alternates(home)
+    write_ties(home)
     report(home,rows,selected,events,postings)
     standings_report(home, rows, selected, captures, postings)
     return rows,selected

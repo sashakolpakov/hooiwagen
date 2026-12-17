@@ -80,6 +80,7 @@ def add_assessment(db, home, rows, captures, postings, review=()):
         CREATE TABLE offered_dimensions(rank INTEGER PRIMARY KEY, archive_url TEXT NOT NULL);
         CREATE TABLE download_samples(rank INTEGER REFERENCES offered_dimensions,idx INTEGER,seed INTEGER,
             member TEXT, PRIMARY KEY(rank,idx,seed));
+        CREATE TABLE generator_samples(hnf_sha TEXT PRIMARY KEY REFERENCES inputs,source_url TEXT,observed_utc TEXT);
         CREATE TABLE benchmark_trials(run TEXT,batch TEXT,rank INTEGER,idx INTEGER,seed INTEGER,
             outcome TEXT,scored_rows INTEGER,measured_cpu_s REAL,clock_scope TEXT,case_wall_s REAL,
             best_svp_q TEXT,best_approx_q TEXT,hnf_sha TEXT,timing_member TEXT,timing_sha TEXT,
@@ -99,6 +100,16 @@ def add_assessment(db, home, rows, captures, postings, review=()):
         with samples.open(encoding='utf-8', newline='') as stream:
             db.executemany('INSERT INTO download_samples VALUES(?,?,?,?)',
                            ((int(r['rank']),int(r['idx']),int(r['seed']),r['member']) for r in csv.DictReader(stream)))
+    generated = catalog.with_name('generated-inputs.csv')
+    if generated.is_file():
+        with generated.open(encoding='utf-8', newline='') as stream:
+            for r in csv.DictReader(stream):
+                ident = db.execute('SELECT rank,idx,seed FROM inputs WHERE hnf_sha=?',
+                                   (r['hnf_sha256'],)).fetchone()
+                if ident != tuple(int(r[k]) for k in ('rank','idx','seed')):
+                    raise ValueError(f"Generator receipt disagrees with stored HNF {r['hnf_sha256']}")
+                db.execute('INSERT INTO generator_samples VALUES(?,?,?)',
+                           (r['hnf_sha256'],r['source_url'],r['observed_utc']))
     for measurement in sorted((home/'benchmark-runs').glob('*/*.csv')):
         if measurement.name not in ('listed-164.csv', 'fresh-60.csv'):
             continue
@@ -216,6 +227,17 @@ def add_assessment(db, home, rows, captures, postings, review=()):
             FROM routed_entries r JOIN entries e ON e.id=r.entry_id JOIN inputs i USING(hnf_sha)
            WHERE r.source_group='project' AND r.hall IN ('SVP','Approx-SVP')
              AND NOT EXISTS (SELECT 1 FROM hall_dimensions d WHERE d.rank=i.rank);
+        CREATE VIEW generator_only_results AS
+          WITH ranked AS (
+              SELECT u.*,g.hnf_sha,g.source_url,g.observed_utc,
+                     row_number() OVER (PARTITION BY u.hall,u.rank
+                         ORDER BY length(u.q),u.q,u.id) AS choice
+              FROM unlisted_local_results u JOIN entries e ON e.id=u.id
+              JOIN generator_samples g ON g.hnf_sha=e.hnf_sha
+              WHERE NOT EXISTS (SELECT 1 FROM submission_events s WHERE s.entry_id=u.id)
+          )
+          SELECT r.hall,r.rank,r.idx,r.seed,r.q,r.id,r.vector_file,r.hnf_sha,r.source_url,r.observed_utc
+          FROM ranked r WHERE r.choice=1;
         PRAGMA user_version=3;
     """)
 
@@ -263,7 +285,8 @@ def summary_report(db, captures):
     if ties:
         labels = ', '.join(f'{hall} rank {n}' for hall,n in ties)
         lines.extend(['', f'Credited public-vector results also have smaller exact norms with tied '
-                      f'displayed scores at {labels}. The strict-win columns exclude these cases.'])
+                      f'displayed scores at {labels}. The strict-win columns exclude these cases. '
+                      '[Signed evidence for the display ties](EXACT-LENGTH-TIES.csv)'])
     offered = count('offered_dimensions')
     if offered:
         sample_count = count('download_samples')
@@ -279,6 +302,12 @@ def summary_report(db, captures):
                           'These dimensions have neither an advertised download nor a posting in the snapshot. '
                           'Organizer acceptance is unconfirmed. They are recorded in the SQLite view '
                           '`unlisted_local_results` and excluded from the vacancy count.'])
+    generator_count = count('generator_only_results')
+    if generator_count:
+        lines.append(f'The official generator returned the archived input bytes for '
+                     f'**{generator_count} additional hall/dimension candidates** outside the coverage above. '
+                     'Admission at these dimensions has no precedent in the captured standings. '
+                     '[Generator-authenticated candidates](GENERATOR-ONLY.csv)')
     lines.extend(['', '## Comparisons with individual public entries', '',
                   '| Hall | Posted entries beaten with a project vector in the same dimension | Of all postings, beaten on the identical index and seed |',
                   '|---|---:|---:|'])
