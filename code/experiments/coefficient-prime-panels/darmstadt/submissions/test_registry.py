@@ -235,8 +235,10 @@ class ArchiveTest(unittest.TestCase):
 
         # Use a saved signed row and a separate observation of the identical row.
         (self.home / 'method-receipt').write_text('Synthetic original-input acquisition.')
-        self.sync(self.doc, dict(self.doc, method='End-to-end test method', attribution='Hooiwagen',
-                                 source='method-receipt', ideal_use='yes'))
+        method = dict(self.doc, method='End-to-end test method', attribution='Hooiwagen',
+                      source='method-receipt', ideal_use='yes')
+        form_note = 'This signed result meets the Approx-SVP threshold.'
+        self.sync(self.doc, method, dict(method, form_note=form_note))
         halls = {h: dict(saved_utc='2026-01-02T00:00:00Z') for h in ('Approx','SVP')}
         raw = json.dumps(dict(halls=halls, postings=[])).encode()
         registry.atomic(self.home / 'snapshots' / (digest(raw) + '.json.gz'), gzip.compress(raw,mtime=0))
@@ -261,9 +263,11 @@ class ArchiveTest(unittest.TestCase):
                     for e in m['entries']:
                         self.assertEqual(e['source_sha'], receipt)
                         self.assertEqual(e['method'], 'End-to-end test method')
+                        self.assertEqual(e['note'], form_note)
                         self.assertEqual(kit.read(e['file']), b'[-2 1]\n')
                         if name=='Darmstadt-Review.zip':
                             self.assertIn(receipt, kit.read(e['form_file']).decode())
+                            self.assertIn(form_note, kit.read(e['form_file']).decode())
                     for path, sha in m['files'].items():
                         self.assertEqual(digest(kit.read(path)), sha)
             ready = json.loads((self.home/'ready'/'manifest.json').read_text())
@@ -297,6 +301,32 @@ class ArchiveTest(unittest.TestCase):
         registry.refresh(self.home)
         check_exports([])
         self.assertFalse(list((self.home/'ready').glob('rank-*.txt')))
+
+    def test_generator_credit_uses_review_of_the_signed_acquisition(self):
+        from strict_campaign import HEADER
+
+        form_note = 'Generator-only input, exact minimum verified.'
+        self.sync(dict(self.doc, form_note=form_note))
+        entry, = registry.load_rows(self.home / registry.LEDGER)
+        receipt = entry['observations'][0]['source_sha']
+        registry.atomic(self.home / 'organizer-catalog' / 'generated-inputs.csv', (
+            'rank,idx,seed,hnf_sha256,source_url,observed_utc\n'
+            f'2,4,1,{entry["hnf_sha"]},https://example.com/generator,2026-01-02T00:00:00Z\n'
+        ).encode())
+        for status, expected in [('stock_in_chain', ''), ('hooiwagen_only', entry['id'])]:
+            with self.subTest(status=status):
+                with (self.home / 'acquisition-reviews.tsv').open('w', newline='') as handle:
+                    writer = csv.writer(handle, delimiter='\t')
+                    writer.writerow(HEADER)
+                    writer.writerow([entry['id'], receipt, status, 'Synthetic acquisition review', receipt])
+                _, pending = registry.refresh(self.home)
+                self.assertEqual(pending, [])
+                with (self.home / 'GENERATOR-ONLY.csv').open(newline='') as handle:
+                    record, = csv.DictReader(handle)
+                self.assertEqual(record['id'], entry['id'])
+                self.assertEqual(record['hooiwagen_entry_id'], expected)
+                self.assertEqual(record['hooiwagen_end_to_end_reviewed'], '1' if expected else '')
+                self.assertEqual(record['hooiwagen_reviewed_form_note'], form_note if expected else '')
 
     def test_exact_improvement_with_tied_display_in_both_manual_kits(self):
         from exporter import export_kit, export_review_kit

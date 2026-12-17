@@ -301,7 +301,8 @@ CREATE TABLE inputs(hnf_sha TEXT PRIMARY KEY, idx INTEGER, seed INTEGER, rank IN
 CREATE TABLE entries(id TEXT PRIMARY KEY, hnf_sha TEXT REFERENCES inputs, q TEXT,
                     vector_sha TEXT, vector_file TEXT, first_hnf_coefficient TEXT, meets_approx INTEGER);
 CREATE TABLE observations(entry_id TEXT REFERENCES entries, disposition TEXT, method TEXT, ideal_use TEXT,
-                    attribution TEXT, source TEXT, source_sha TEXT, link TEXT, note TEXT, observed TEXT, review_hall TEXT);
+                    attribution TEXT, source TEXT, source_sha TEXT, link TEXT, note TEXT, observed TEXT, review_hall TEXT,
+                    form_note TEXT NOT NULL DEFAULT '');
 CREATE TABLE submission_events(entry_id TEXT REFERENCES entries, hall TEXT, status TEXT, recorded TEXT, receipt TEXT);
 CREATE INDEX entry_input ON entries(hnf_sha,length(q),q);
 CREATE INDEX provenance_entry ON observations(entry_id);
@@ -334,9 +335,10 @@ def make_database(home,rows,events,postings,captures,review,project_entrants):
                 db.execute('INSERT INTO entries VALUES(?,?,?,?,?,?,?)',
                            (r['id'],sha,r['q'],r['vector_sha'],vecfile(r),r['first_coefficient'],int(r['q'])<=int(r['cutoff'])))
                 for o in r['observations']:
-                    db.execute('INSERT INTO observations VALUES(?,?,?,?,?,?,?,?,?,?,?)',
+                    db.execute('INSERT INTO observations VALUES(?,?,?,?,?,?,?,?,?,?,?,?)',
                                [r['id']]+[o[k] for k in ('disposition','method','ideal_use','attribution',
-                                                         'source','source_sha','link','note','observed','review_hall')])
+                                                         'source','source_sha','link','note','observed','review_hall')]
+                               + [o.get('form_note', '')])
             for e in events:
                 db.execute('INSERT INTO submission_events VALUES(?,?,?,?,?)',
                            [e[k] for k in ('id','hall','status','recorded','receipt')])
@@ -370,11 +372,11 @@ def make_database(home,rows,events,postings,captures,review,project_entrants):
             credited_files, credited_manifest = build(home, db)
             credits = classify_entries(home, rows=rows, db=db)
             native = method_candidates(home, credits, db=db)
+            add_strict_campaign(db, home, rows)
             db.row_factory = None
             add_local_standings(db, review, credited_manifest['entries'], credits, native, project_entrants)
             db.row_factory = sqlite3.Row
             add_witnesses(home, db, rows)
-            add_strict_campaign(db, home, rows)
             add_reader_intake(db, home)
             db.row_factory = None
             ties, _ = slot_csv(db.execute('SELECT * FROM exact_length_witnesses'))

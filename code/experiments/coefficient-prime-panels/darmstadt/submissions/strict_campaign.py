@@ -25,7 +25,7 @@ def strict_observation(row, source_sha):
         raise ValueError(f"{row['id']}: no project acquisition with receipt {source_sha}")
     if len({(o['method'], o['attribution'], o['ideal_use']) for o in matches}) != 1:
         raise ValueError(f"{row['id']}: ambiguous acquisition declarations for {source_sha}")
-    return matches[0]
+    return next((o for o in matches if o.get('form_note')), matches[0])
 
 
 def read_reviews(home, project_sources):
@@ -71,10 +71,14 @@ def add_strict_campaign(db, home, rows):
     db.execute("""CREATE TABLE acquisition_reviews(
         entry_id TEXT REFERENCES entries(id), source_sha TEXT NOT NULL,
         status TEXT NOT NULL CHECK (status IN ('unreviewed','stock_in_chain','hooiwagen_only')),
-        reason TEXT, supporting_sha TEXT, PRIMARY KEY(entry_id,source_sha))""")
-    db.executemany('INSERT INTO acquisition_reviews VALUES(?,?,?,?,?)',
-                   ((ident, sha, *reviews.get((ident,sha), ('unreviewed', None, None)))
-                    for ident, sha in sorted(project_sources)))
+        reason TEXT, supporting_sha TEXT, form_note TEXT, PRIMARY KEY(entry_id,source_sha))""")
+    for ident, sha in sorted(project_sources):
+        status, reason, supporting = reviews.get((ident, sha), ('unreviewed', None, None))
+        form_note = None
+        if status == 'hooiwagen_only':
+            form_note = strict_observation(records[ident], sha).get('form_note') or None
+        db.execute('INSERT INTO acquisition_reviews VALUES(?,?,?,?,?,?)',
+                   (ident, sha, status, reason, supporting, form_note))
     db.execute("""CREATE TABLE strict_qualified(
         hall TEXT NOT NULL, rank INTEGER NOT NULL, idx INTEGER NOT NULL, seed INTEGER NOT NULL,
         entry_id TEXT NOT NULL, q TEXT NOT NULL, score INTEGER NOT NULL, vector_file TEXT NOT NULL,

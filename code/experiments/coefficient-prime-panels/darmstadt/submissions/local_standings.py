@@ -112,18 +112,23 @@ def add_local_standings(db, project, credited, classifications, native, project_
         LEFT JOIN entries e ON e.id=n.entry_id LEFT JOIN inputs i ON i.hnf_sha=e.hnf_sha
         LEFT JOIN method_credit m ON m.entry_id=n.entry_id""")
     db.execute("""CREATE VIEW generator_standings AS
-        WITH verified AS (
-            SELECT u.*, row_number() OVER (
+        WITH reviewed AS (
+            SELECT entry_id, min(form_note) AS form_note FROM acquisition_reviews
+            WHERE status='hooiwagen_only' GROUP BY entry_id
+        ), verified AS (
+            SELECT u.*, (a.entry_id IS NOT NULL) AS end_to_end_reviewed, a.form_note, row_number() OVER (
                 PARTITION BY u.hall,u.rank ORDER BY length(u.q),u.q,u.id
             ) AS choice
             FROM unlisted_local_results u JOIN entries e ON e.id=u.id
             JOIN generator_samples g ON g.hnf_sha=e.hnf_sha
-            JOIN method_credit c ON c.entry_id=u.id
-            WHERE c.classification='hooiwagen_method'
+            LEFT JOIN method_credit c ON c.entry_id=u.id
+            LEFT JOIN reviewed a ON a.entry_id=u.id
+            WHERE (c.classification='hooiwagen_method' OR a.entry_id IS NOT NULL)
               AND NOT EXISTS (SELECT 1 FROM submission_events s WHERE s.entry_id=u.id)
         )
         SELECT g.*,v.id AS hooiwagen_entry_id,v.q AS hooiwagen_q,
-               v.idx AS hooiwagen_index,v.seed AS hooiwagen_seed,v.vector_file AS hooiwagen_vector_file
+               v.idx AS hooiwagen_index,v.seed AS hooiwagen_seed,v.vector_file AS hooiwagen_vector_file,
+               v.end_to_end_reviewed AS hooiwagen_end_to_end_reviewed,v.form_note AS hooiwagen_reviewed_form_note
         FROM generator_only_results g LEFT JOIN verified v ON v.hall=g.hall AND v.rank=g.rank AND v.choice=1""")
     for local_q, score, old_q, old_score in db.execute("""
             SELECT local_q,local_score,official_q,official_score FROM local_standings
