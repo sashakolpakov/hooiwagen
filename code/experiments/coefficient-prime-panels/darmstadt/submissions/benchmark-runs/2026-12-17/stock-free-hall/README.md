@@ -119,6 +119,7 @@ witnesses under the entry cutoffs.
 | 368 / 705 / 0 | Approx-SVP | 130,014,504,433 | cutoff 141,981,101,313 | Vacancy fill |
 | 380 / 573 / 0 | Approx-SVP | 141,492,654,430 | cutoff 151,242,873,387 | Vacancy fill |
 | 382 / 383 / 0 | Approx-SVP | 152,539,995,473 | cutoff 152,919,286,782 | Vacancy fill |
+| 384 / 485 / 0 | Approx-SVP | 148,223,604,100 | cutoff 154,172,951,052 | Vacancy fill |
 
 Rank 346 qualified on the original 282-coordinate frame during the
 first width-56 tour, 135.83 CPU seconds into the selected acquisition
@@ -139,6 +140,13 @@ replay.
 [Rank-368 replay](rank368-705-0-observed/verified.json) ·
 [Rank-380 replay](rank380-573-0-observed/verified.json) ·
 [Rank-382 replay](rank382-383-0-observed/verified.json)
+
+On rank 384, exact preconditioning recovered a usable 286-row
+prefix after the original width-30 failure. Exact extensions to 324
+and 350 coordinates supported the later tours. A width-78 restart
+from a retained intermediate frame qualified at the start of its
+fourth tour, 932.23 CPU seconds into the recorded acquisition chain.
+[Rank-384 replay](rank384-485-0-observed/verified.json)
 
 The best returns at ranks 196, 198 and 220 use complete bases. An earlier
 rank-220 qualifier and the rank-222 qualifier came from the first 160

@@ -2,12 +2,13 @@
 
 [End-to-end Hooiwagen queue](STRICT-CAMPAIGN.csv) · [Historical method comparisons](HOOIWAGEN-ENTRIES.csv) · [Whole-list assessment](WHOLE-LIST.md) · [Every posting](ALL-POSTINGS.csv) · [Vacancies and replacements](HALL-DIMENSIONS.csv)
 
-6386 distinct signed vectors on 362 organizer inputs. 749 public organizer posting observations across 2 archived snapshots. 0 manual submission status events recorded.
+6387 distinct signed vectors on 363 organizer inputs. 749 public organizer posting observations across 2 archived snapshots. 0 manual submission status events recorded.
 
 ## End-to-end Hooiwagen Approx-SVP package
 
 | Rank | Index | Seed | Squared length | Largest eligible integer | Matched Approx-SVP listing | Signed vector |
 |---:|---:|---:|---:|---:|---|---|
+| 384 | 485 | 0 | 148,223,604,100 | 154,172,951,052 | No exact signed match in archived Approx-SVP postings | [Form text](vectors/485-0/148223604100-e3e5ceaa486bf134.txt) |
 | 382 | 383 | 0 | 152,539,995,473 | 152,919,286,782 | No exact signed match in archived Approx-SVP postings | [Form text](vectors/383-0/152539995473-e496410809d02e5f.txt) |
 | 380 | 573 | 0 | 141,492,654,430 | 151,242,873,387 | No exact signed match in archived Approx-SVP postings | [Form text](vectors/573-0/141492654430-c10bfe7842a4b183.txt) |
 | 368 | 705 | 0 | 130,014,504,433 | 141,981,101,313 | No exact signed match in archived Approx-SVP postings | [Form text](vectors/705-0/130014504433-9906b0468832fa84.txt) |
@@ -444,6 +445,7 @@ The shortest archived vector can be a credited reference or an above-cutoff rese
 | 372 | 373 | 0 | 2 | [45,624,563,638](vectors/373-0/45624563638-fc3ad236d77ba35c.txt) | — |
 | 380 | 573 | 0 | 1 | [141,492,654,430](vectors/573-0/141492654430-c10bfe7842a4b183.txt) | [141,492,654,430](vectors/573-0/141492654430-c10bfe7842a4b183.txt) |
 | 382 | 383 | 0 | 1 | [152,539,995,473](vectors/383-0/152539995473-e496410809d02e5f.txt) | [152,539,995,473](vectors/383-0/152539995473-e496410809d02e5f.txt) |
+| 384 | 485 | 0 | 1 | [148,223,604,100](vectors/485-0/148223604100-e3e5ceaa486bf134.txt) | [148,223,604,100](vectors/485-0/148223604100-e3e5ceaa486bf134.txt) |
 | 388 | 389 | 0 | 1 | [92,247,423,875](vectors/389-0/92247423875-98fb851c275d9254.txt) | — |
 | 392 | 591 | 0 | 6 | [78,390,946,397](vectors/591-0/78390946397-7320bc031d7469bb.txt) | — |
 | 400 | 1212 | 0 | 2 | [64,951,782,216](vectors/1212-0/64951782216-63987fbfcceac51e.txt) | — |
