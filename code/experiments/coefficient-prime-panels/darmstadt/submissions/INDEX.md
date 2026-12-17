@@ -2,7 +2,7 @@
 
 [Hooiwagen entries](HOOIWAGEN-ENTRIES.csv) · [Whole-list assessment](WHOLE-LIST.md) · [Every posting](ALL-POSTINGS.csv) · [Vacancies and replacements](HALL-DIMENSIONS.csv)
 
-3442 distinct signed vectors on 327 organizer inputs. 749 public organizer posting observations across 2 archived snapshots. 0 manual submission status events recorded.
+3447 distinct signed vectors on 327 organizer inputs. 749 public organizer posting observations across 2 archived snapshots. 0 manual submission status events recorded.
 
 ## Manual Approx-SVP package
 
@@ -14,7 +14,7 @@
 
 ## Credited organizer review queue
 
-46 signed entries with a target hall and source attribution.
+47 signed entries with a target hall and source attribution.
 
 | Target hall | Rank | Index | Seed | Squared length | Attribution | Signed vector |
 |---|---:|---:|---:|---:|---|---|
@@ -54,6 +54,7 @@
 | SVP | 52 | 53 | 101 | 3,793,494 | Hooiwagen. fplll BKZ20 prepared the full basis. The project integer enumerator returned the signed words. | [Vector](vectors/53-101/3793494-4fa392e0e5c24b63.txt) |
 | SVP | 54 | 81 | 8 | 3,612,681 | Hooiwagen complete enumeration. Stock fplll prepared the basis; previously recorded stock solvers had returned the same word. / Organizer generator and upstream flatter, fplll and G6K. Hooiwagen ran the fixed schedule and verified physical words. [Source](https://www.latticechallenge.org/ideallattice-challenge/svphalloffame.php) | [Vector](vectors/81-8/3612681-9785510ce449ca04.txt) |
 | SVP | 56 | 87 | 1 | 3,539,441 | Organizer generator and upstream flatter, fplll and G6K. Hooiwagen ran the fixed schedule and verified physical words. [Source](https://www.latticechallenge.org/ideallattice-challenge/svphalloffame.php) | [Vector](vectors/87-1/3539441-a833a3f4025f5faf.txt) |
+| SVP | 56 | 87 | 1 | 3,539,441 | Hooiwagen. Conventional lattice reduction prepared the full basis. The project integer enumerator returned the signed words. | [Vector](vectors/87-1/3539441-3376181956445089.txt) |
 | SVP | 58 | 118 | 3 | 3,986,716 | Hooiwagen orbit postprocessing. Input acquisition: Organizer HNF, upstream fplll 5.5.0 for reduction, Hooiwagen for acquisition, row selection and verification. [Source](https://www.latticechallenge.org/ideallattice-challenge/) / Organizer HNF, upstream fplll 5.5.0 for reduction, Hooiwagen for acquisition, row selection and verification. [Source](https://www.latticechallenge.org/ideallattice-challenge/svphalloffame.php) | [Vector](vectors/118-3/3986716-c798811402036c7f.txt) |
 | SVP | 60 | 93 | 1 | 3,455,647 | Organizer generator and upstream flatter, fplll and G6K. Hooiwagen ran the fixed schedule and verified physical words. [Source](https://www.latticechallenge.org/ideallattice-challenge/svphalloffame.php) | [Vector](vectors/93-1/3455647-d9dc794ead066e46.txt) |
 | SVP | 60 | 93 | 22 | 3,947,297 | Hooiwagen orbit postprocessing. Input acquisition: Hooiwagen project ran upstream flatter, fplll and G6K on organizer HNFs. [Source](https://www.latticechallenge.org/ideallattice-challenge/) / Hooiwagen orbit postprocessing; input acquired by the credited stock BGJ1 run. | [Vector](vectors/93-22/3947297-37951bb91f424d1a.txt) |
@@ -113,7 +114,7 @@ The shortest archived vector can be a credited reference or an above-cutoff rese
 | 54 | 81 | 16 | 1 | [3,715,649](vectors/81-16/3715649-f87ca3d559971d53.txt) | — |
 | 54 | 162 | 0 | 1 | [3,765,423](vectors/162-0/3765423-2f9c442ac1e32fb3.txt) | — |
 | 56 | 87 | 0 | 62 | [3,767,794](vectors/87-0/3767794-edd5c9676636ec3d.txt) | — |
-| 56 | 87 | 1 | 1 | [3,539,441](vectors/87-1/3539441-a833a3f4025f5faf.txt) | [3,539,441](vectors/87-1/3539441-a833a3f4025f5faf.txt) |
+| 56 | 87 | 1 | 6 | [3,539,441](vectors/87-1/3539441-a833a3f4025f5faf.txt) | [3,539,441](vectors/87-1/3539441-a833a3f4025f5faf.txt) |
 | 56 | 87 | 2 | 1 | [3,872,393](vectors/87-2/3872393-9c7a974fc379f02c.txt) | — |
 | 56 | 87 | 3 | 1 | [3,726,529](vectors/87-3/3726529-3158cac2ca06f920.txt) | — |
 | 56 | 87 | 4 | 1 | [3,787,099](vectors/87-4/3787099-523741d69f3afed4.txt) | — |

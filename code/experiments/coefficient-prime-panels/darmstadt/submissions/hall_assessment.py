@@ -290,13 +290,16 @@ def summary_report(db, captures):
                       f'Together, posted leads and pending results cover **{covered} of {slot_count} slots**. '
                       'The dimension sheet identifies each published project lead.'])
     ties = list(db.execute("""
-        SELECT hall,rank FROM hall_dimensions WHERE source_group='public_derived'
-        AND verdict='shorter, display tied' ORDER BY hall,rank"""))
+        SELECT DISTINCT hall,rank FROM exact_length_witnesses ORDER BY hall,rank"""))
     if ties:
         labels = ', '.join(f'{hall} rank {n}' for hall,n in ties)
-        lines.extend(['', f'Credited public-vector results also have smaller exact norms with tied '
-                      f'displayed scores at {labels}. The strict-win columns exclude these cases. '
-                      '[Signed evidence for the display ties](EXACT-LENGTH-TIES.csv)'])
+        signed = count('exact_length_witnesses', 'DISTINCT entry_id')
+        lines.extend(['', f'The database contains {signed} distinct signed vectors with shorter exact '
+                      f'length and the same displayed score as the published leader at {labels}. '
+                      'The organizer describes the comparison in terms of vector length. '
+                      'Acceptance with an unchanged display is unconfirmed. '
+                      '[Organizer rules](https://www.latticechallenge.org/ideallattice-challenge/index.php) · '
+                      '[One verified vector per tied-score slot](EXACT-LENGTH-TIES.csv)'])
     offered = count('offered_dimensions')
     if offered:
         sample_count = count('download_samples')

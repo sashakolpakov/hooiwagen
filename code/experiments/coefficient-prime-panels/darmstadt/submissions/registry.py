@@ -314,6 +314,7 @@ PRAGMA user_version = 1;
 
 def make_database(home,rows,events,postings,captures,review,project_entrants):
     from credited_review import build, write_credited_archive
+    from exact_length_ties import add_witnesses, slot_csv
     from hall_assessment import add_assessment, csv_report, summary_report
     from local_standings import add_local_standings
     from method_credit import classify_entries, method_candidates, write_method_credit
@@ -369,6 +370,10 @@ def make_database(home,rows,events,postings,captures,review,project_entrants):
             native = method_candidates(home, credits, db=db)
             db.row_factory = None
             add_local_standings(db, review, credited_manifest['entries'], credits, native, project_entrants)
+            db.row_factory = sqlite3.Row
+            add_witnesses(home, db, rows)
+            db.row_factory = None
+            ties, _ = slot_csv(db.execute('SELECT * FROM exact_length_witnesses'))
             local = csv_report(db, 'local_standings', 'rank DESC,hall')
             method_entries = csv_report(db, 'hooiwagen_entries', 'rank DESC,hall')
             dimensions = csv_report(db, 'dimension_standings', 'hall,rank')
@@ -386,6 +391,7 @@ def make_database(home,rows,events,postings,captures,review,project_entrants):
         atomic(home/'HALL-DIMENSIONS.csv', dimensions)
         atomic(home/'ALL-POSTINGS.csv', comparisons)
         atomic(home/'GENERATOR-ONLY.csv', generated)
+        atomic(home/'EXACT-LENGTH-TIES.csv', ties)
         atomic(home/'WHOLE-LIST.md', assessment)
     finally:
         Path(name).unlink(missing_ok=True)
@@ -579,7 +585,6 @@ def standings_report(home, rows, selected, captures, postings):
 
 def refresh(home):
     from alternate_inputs import write_alternates
-    from exact_length_ties import write_ties
     from exporter import export_kit, export_review_kit
     rows = load_rows(home/LEDGER)
     from campaign import posting_events
@@ -635,7 +640,6 @@ def refresh(home):
     export_review_kit(pending, home/'Darmstadt-Review.zip')
     make_database(home,rows,events,postings,captures,pending,policy.get('project_entrants', []))
     write_alternates(home)
-    write_ties(home)
     report(home,rows,selected,events,postings)
     standings_report(home, rows, selected, captures, postings)
     return rows,selected

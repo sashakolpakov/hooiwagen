@@ -26,6 +26,7 @@ REVIEWED_CLOSED_BALL_RECEIPTS = {
     '7ce418ecd98a674e77061a999d0fb6edd623e097872d345ca5c1b38101a4daf6',
     '6d1ac6bb1860d8aabe1db412870ecce5b639b9bddd19b954cdb2da26ee0e854d',
     '46c5ff2f28083e862194f9c1652ca9d6e04d4466ba6092ba0de5841bc78691a5',
+    '4a368e892c9962be9d9e4c2739a3824047f275c2063d78e331fda8948d39fa00',
 }
 ARCHIVED_PHASE_RECEIPTS = {
     'd2cfdc9b84095f5c6120e980adf986b5bea756ff26e702cb425ee64687ed07b7',
@@ -138,6 +139,8 @@ def acquisition(home, row, obs, evidence, word, records):
                 or run['ball_sha256'] != ball_hash or run['population'] != len(words)
                 or word not in words or q != sum(x*x for x in word) or q > run['cap']):
             raise ValueError('Signed result does not match the reviewed closed-ball return')
+        if receipt.get('prepared_frame_file_sha256'):
+            return NATIVE, f"Released Hooiwagen enumerator returned this vector on a verified full basis of the organizer lattice ({len(words)} signed returns through squared length {run['cap']})."
         return NATIVE, f"Released Hooiwagen enumerator returned this signed vector on the original HNF; {len(words)} words through squared length {run['cap']}."
 
     if isinstance(receipt,dict) and receipt.get('format') == 'hooiwagen.archived-phase-return.v1':
