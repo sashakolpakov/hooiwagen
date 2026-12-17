@@ -1,0 +1,619 @@
+{
+  "counts": {
+    "Approx-SVP": 1903,
+    "archive_rows": 3312,
+    "cached_full_result": 19,
+    "known_at_original_scan": 33,
+    "literal_bank_overlap": 0,
+    "previous_registry_stock_overlap": 0,
+    "research_observations": 1903,
+    "unchanged": 1409
+  },
+  "date": "2026-12-17",
+  "distinct_signed": 1903,
+  "fixture_archive_sha256": {
+    "fixture-results/52-53-0.json.gz": "c85a839dc7c252a02be8720c13b0db0ffa83617f5e9e22be2e1c29e3e3c73f9a",
+    "fixture-results/54-81-0.json.gz": "6313fe21eb0083d2c2d164c335e69f7965dc9a5132daea51cb273ba577219331",
+    "fixture-results/56-87-0.json.gz": "40e4f114b53a0cb455055d4f934eb9c756e9331e6d86f9888840f5b9d375c962",
+    "fixture-results/56-87-10.json.gz": "d1698fb7e80b0773c8bf87fa0d9bc8cb470a14ef767c1a5a1d54d7ab219c5f8f",
+    "fixture-results/58-118-0.json.gz": "41b35bcdb541cb2aea5c453318da8121ba956527733b821bd8b63f222cafd04b",
+    "fixture-results/60-186-0.json.gz": "e7040baaeb54fe5e3f2744c7d35bd8518fa73155ba94eda5a50546f8e7de8f04",
+    "fixture-results/60-61-0.json.gz": "d6d62631c43d747d329374905da5e63b75456fd1aa7132d59aa1cb7630de03ad",
+    "fixture-results/60-93-0.json.gz": "95c2a5c92c169501c591c443ae0cdb4662208180a5e46a979a744277db35b45e",
+    "fixture-results/60-93-10.json.gz": "e7cb218f9294f08a30a1d15696889e914dad6d2154d820b11fa6f9fc60edc6a1",
+    "fixture-results/64-128-0.json.gz": "700ada8f025340f1b18e520d1c6b5a800586d94776cd5f98db2a268699ce9d15",
+    "fixture-results/64-128-88.json.gz": "02de21f23093a18f1a23f24e306ee73583fa4ae78dd4a41db9c9432d83c47fd8",
+    "fixture-results/64-136-0.json.gz": "56fc85cac40d7319e7ed3b902bb4645fcfe34b4329d2278e510b3063fb2a9c5d",
+    "fixture-results/64-160-0.json.gz": "a06b9a3d3d75184b59f20dfe1d9740eaa037a19113c7137ac42f95eff66665c6",
+    "fixture-results/64-160-1.json.gz": "76bf395a7cf97be05840718cda8ab718217cf6bd1877bfd12598fa2e47106d54",
+    "fixture-results/64-160-10.json.gz": "de336f81023b293edf152eceaab8b411051101b1e4195e05c41092437ae38e9c",
+    "fixture-results/66-67-0.json.gz": "f66d453b59e6189a3edfb35d79ff2fe40537de74493015d947dbdbe213fc398c",
+    "fixture-results/66-67-10.json.gz": "509f4bec2255a82a5cc65d03257ce03ac517619531db4e8a7373932f0773012a",
+    "fixture-results/70-71-0.json.gz": "a0a73c36858e231527d76f3264617706e052e344b50cd9e774518208f6cf0b5c",
+    "fixture-results/72-182-0.json.gz": "99e9f20e4aa4b8cb21c3bd25e1b8264e58971c93a7a433ebed44091e6583e9ad",
+    "fixture-results/72-222-0.json.gz": "fe1434a1e0a92088b0f3bc959e5cf0def98cffd2a2aec836d348c594a0089725",
+    "fixture-results/72-73-0.json.gz": "5b74034f71ed1db6752bb779d0b9aa2934b96129b9f1e9963d69389947aef127",
+    "fixture-results/78-79-0.json.gz": "036b7aa86e0e11cac7fccb3d0629833997e9c46fab4f4fa34e8fc6f7187f6453",
+    "fixture-results/80-165-0.json.gz": "aca2fa74672b29cfc6da7a86dbbc27f1982342772ba5fde05453b5479e8027c9",
+    "fixture-results/80-200-0.json.gz": "0567d50287ad88c8ddd30d9dc64a5021b107bc1b488a7336350db070d423e3cb",
+    "fixture-results/80-220-0.json.gz": "afaebd0483a2af9e9b13cbdb531261d5bc029c93b16d88d7590f70147d878399",
+    "fixture-results/80-246-0.json.gz": "2c3b58aed27b8f00523fdb5456010e485936d25774322481cba0149db798f9f9",
+    "fixture-results/80-300-0.json.gz": "c91ab8b9da754d65154a3e2ee1ac3255ea435186360cceea61468b63cdf71958",
+    "fixture-results/82-83-0.json.gz": "8aab833a7f195cdcc3f0a529d7649a00650cf2b26303bbea6f930a125f7ce4d2",
+    "fixture-results/84-129-0.json.gz": "d290da158b178f220d83eec0a5bcefbd66fdbe0485ca3037c2b8ab719a74e6b8",
+    "fixture-results/88-89-1.json.gz": "02fb7283af7904c050824fdfdc712eff4c027dcc846e95a61587f33fa393d584",
+    "fixture-results/92-188-1.json.gz": "12f1468c276ecc741f35ca440278c5f43bbc9ebd03cc5c49a135a4311618dbd8",
+    "fixture-results/96-119-1.json.gz": "ffa29537a11c89c3536f64b6ab1fd8fd1d3c23c3fd96dd7ca845327eb49d7c1d"
+  },
+  "fixture_scope": "32 archived low-rank inputs; row numbering is zero-based",
+  "fixtures": [
+    {
+      "fixture": [
+        52,
+        53,
+        0
+      ],
+      "rows": {
+        "Approx-SVP": 46,
+        "archive_rows": 52,
+        "cached_full_result": 0,
+        "known_at_original_scan": 1,
+        "literal_bank_overlap": 0,
+        "previous_registry_stock_overlap": 0,
+        "research_observations": 46,
+        "unchanged": 6
+      },
+      "sha256": "c85a839dc7c252a02be8720c13b0db0ffa83617f5e9e22be2e1c29e3e3c73f9a"
+    },
+    {
+      "fixture": [
+        54,
+        81,
+        0
+      ],
+      "rows": {
+        "Approx-SVP": 44,
+        "archive_rows": 54,
+        "cached_full_result": 0,
+        "known_at_original_scan": 1,
+        "literal_bank_overlap": 0,
+        "previous_registry_stock_overlap": 0,
+        "research_observations": 44,
+        "unchanged": 10
+      },
+      "sha256": "6313fe21eb0083d2c2d164c335e69f7965dc9a5132daea51cb273ba577219331"
+    },
+    {
+      "fixture": [
+        56,
+        87,
+        0
+      ],
+      "rows": {
+        "Approx-SVP": 23,
+        "archive_rows": 56,
+        "cached_full_result": 0,
+        "known_at_original_scan": 1,
+        "literal_bank_overlap": 0,
+        "previous_registry_stock_overlap": 0,
+        "research_observations": 23,
+        "unchanged": 33
+      },
+      "sha256": "40e4f114b53a0cb455055d4f934eb9c756e9331e6d86f9888840f5b9d375c962"
+    },
+    {
+      "fixture": [
+        56,
+        87,
+        10
+      ],
+      "rows": {
+        "Approx-SVP": 37,
+        "archive_rows": 112,
+        "cached_full_result": 0,
+        "known_at_original_scan": 1,
+        "literal_bank_overlap": 0,
+        "previous_registry_stock_overlap": 0,
+        "research_observations": 37,
+        "unchanged": 75
+      },
+      "sha256": "d1698fb7e80b0773c8bf87fa0d9bc8cb470a14ef767c1a5a1d54d7ab219c5f8f"
+    },
+    {
+      "fixture": [
+        58,
+        118,
+        0
+      ],
+      "rows": {
+        "Approx-SVP": 52,
+        "archive_rows": 58,
+        "cached_full_result": 0,
+        "known_at_original_scan": 1,
+        "literal_bank_overlap": 0,
+        "previous_registry_stock_overlap": 0,
+        "research_observations": 52,
+        "unchanged": 6
+      },
+      "sha256": "41b35bcdb541cb2aea5c453318da8121ba956527733b821bd8b63f222cafd04b"
+    },
+    {
+      "fixture": [
+        60,
+        186,
+        0
+      ],
+      "rows": {
+        "Approx-SVP": 19,
+        "archive_rows": 60,
+        "cached_full_result": 0,
+        "known_at_original_scan": 1,
+        "literal_bank_overlap": 0,
+        "previous_registry_stock_overlap": 0,
+        "research_observations": 19,
+        "unchanged": 41
+      },
+      "sha256": "e7040baaeb54fe5e3f2744c7d35bd8518fa73155ba94eda5a50546f8e7de8f04"
+    },
+    {
+      "fixture": [
+        60,
+        61,
+        0
+      ],
+      "rows": {
+        "Approx-SVP": 51,
+        "archive_rows": 60,
+        "cached_full_result": 0,
+        "known_at_original_scan": 1,
+        "literal_bank_overlap": 0,
+        "previous_registry_stock_overlap": 0,
+        "research_observations": 51,
+        "unchanged": 9
+      },
+      "sha256": "d6d62631c43d747d329374905da5e63b75456fd1aa7132d59aa1cb7630de03ad"
+    },
+    {
+      "fixture": [
+        60,
+        93,
+        0
+      ],
+      "rows": {
+        "Approx-SVP": 24,
+        "archive_rows": 60,
+        "cached_full_result": 0,
+        "known_at_original_scan": 1,
+        "literal_bank_overlap": 0,
+        "previous_registry_stock_overlap": 0,
+        "research_observations": 24,
+        "unchanged": 36
+      },
+      "sha256": "95c2a5c92c169501c591c443ae0cdb4662208180a5e46a979a744277db35b45e"
+    },
+    {
+      "fixture": [
+        60,
+        93,
+        10
+      ],
+      "rows": {
+        "Approx-SVP": 42,
+        "archive_rows": 120,
+        "cached_full_result": 0,
+        "known_at_original_scan": 1,
+        "literal_bank_overlap": 0,
+        "previous_registry_stock_overlap": 0,
+        "research_observations": 42,
+        "unchanged": 78
+      },
+      "sha256": "e7cb218f9294f08a30a1d15696889e914dad6d2154d820b11fa6f9fc60edc6a1"
+    },
+    {
+      "fixture": [
+        64,
+        128,
+        0
+      ],
+      "rows": {
+        "archive_rows": 64,
+        "unchanged": 64
+      },
+      "sha256": "700ada8f025340f1b18e520d1c6b5a800586d94776cd5f98db2a268699ce9d15"
+    },
+    {
+      "fixture": [
+        64,
+        128,
+        88
+      ],
+      "rows": {
+        "archive_rows": 64,
+        "unchanged": 64
+      },
+      "sha256": "02de21f23093a18f1a23f24e306ee73583fa4ae78dd4a41db9c9432d83c47fd8"
+    },
+    {
+      "fixture": [
+        64,
+        136,
+        0
+      ],
+      "rows": {
+        "Approx-SVP": 26,
+        "archive_rows": 64,
+        "cached_full_result": 0,
+        "known_at_original_scan": 1,
+        "literal_bank_overlap": 0,
+        "previous_registry_stock_overlap": 0,
+        "research_observations": 26,
+        "unchanged": 38
+      },
+      "sha256": "56fc85cac40d7319e7ed3b902bb4645fcfe34b4329d2278e510b3063fb2a9c5d"
+    },
+    {
+      "fixture": [
+        64,
+        160,
+        0
+      ],
+      "rows": {
+        "Approx-SVP": 37,
+        "archive_rows": 64,
+        "cached_full_result": 0,
+        "known_at_original_scan": 0,
+        "literal_bank_overlap": 0,
+        "previous_registry_stock_overlap": 0,
+        "research_observations": 37,
+        "unchanged": 27
+      },
+      "sha256": "a06b9a3d3d75184b59f20dfe1d9740eaa037a19113c7137ac42f95eff66665c6"
+    },
+    {
+      "fixture": [
+        64,
+        160,
+        1
+      ],
+      "rows": {
+        "Approx-SVP": 34,
+        "archive_rows": 64,
+        "cached_full_result": 0,
+        "known_at_original_scan": 0,
+        "literal_bank_overlap": 0,
+        "previous_registry_stock_overlap": 0,
+        "research_observations": 34,
+        "unchanged": 30
+      },
+      "sha256": "76bf395a7cf97be05840718cda8ab718217cf6bd1877bfd12598fa2e47106d54"
+    },
+    {
+      "fixture": [
+        64,
+        160,
+        10
+      ],
+      "rows": {
+        "Approx-SVP": 72,
+        "archive_rows": 128,
+        "cached_full_result": 0,
+        "known_at_original_scan": 1,
+        "literal_bank_overlap": 0,
+        "previous_registry_stock_overlap": 0,
+        "research_observations": 72,
+        "unchanged": 56
+      },
+      "sha256": "de336f81023b293edf152eceaab8b411051101b1e4195e05c41092437ae38e9c"
+    },
+    {
+      "fixture": [
+        66,
+        67,
+        0
+      ],
+      "rows": {
+        "Approx-SVP": 63,
+        "archive_rows": 66,
+        "cached_full_result": 0,
+        "known_at_original_scan": 1,
+        "literal_bank_overlap": 0,
+        "previous_registry_stock_overlap": 0,
+        "research_observations": 63,
+        "unchanged": 3
+      },
+      "sha256": "f66d453b59e6189a3edfb35d79ff2fe40537de74493015d947dbdbe213fc398c"
+    },
+    {
+      "fixture": [
+        66,
+        67,
+        10
+      ],
+      "rows": {
+        "Approx-SVP": 113,
+        "archive_rows": 132,
+        "cached_full_result": 0,
+        "known_at_original_scan": 1,
+        "literal_bank_overlap": 0,
+        "previous_registry_stock_overlap": 0,
+        "research_observations": 113,
+        "unchanged": 19
+      },
+      "sha256": "509f4bec2255a82a5cc65d03257ce03ac517619531db4e8a7373932f0773012a"
+    },
+    {
+      "fixture": [
+        70,
+        71,
+        0
+      ],
+      "rows": {
+        "Approx-SVP": 64,
+        "archive_rows": 70,
+        "cached_full_result": 0,
+        "known_at_original_scan": 1,
+        "literal_bank_overlap": 0,
+        "previous_registry_stock_overlap": 0,
+        "research_observations": 64,
+        "unchanged": 6
+      },
+      "sha256": "a0a73c36858e231527d76f3264617706e052e344b50cd9e774518208f6cf0b5c"
+    },
+    {
+      "fixture": [
+        72,
+        182,
+        0
+      ],
+      "rows": {
+        "Approx-SVP": 30,
+        "archive_rows": 72,
+        "cached_full_result": 0,
+        "known_at_original_scan": 0,
+        "literal_bank_overlap": 0,
+        "previous_registry_stock_overlap": 0,
+        "research_observations": 30,
+        "unchanged": 42
+      },
+      "sha256": "99e9f20e4aa4b8cb21c3bd25e1b8264e58971c93a7a433ebed44091e6583e9ad"
+    },
+    {
+      "fixture": [
+        72,
+        222,
+        0
+      ],
+      "rows": {
+        "Approx-SVP": 32,
+        "archive_rows": 72,
+        "cached_full_result": 0,
+        "known_at_original_scan": 0,
+        "literal_bank_overlap": 0,
+        "previous_registry_stock_overlap": 0,
+        "research_observations": 32,
+        "unchanged": 40
+      },
+      "sha256": "fe1434a1e0a92088b0f3bc959e5cf0def98cffd2a2aec836d348c594a0089725"
+    },
+    {
+      "fixture": [
+        72,
+        73,
+        0
+      ],
+      "rows": {
+        "Approx-SVP": 67,
+        "archive_rows": 72,
+        "cached_full_result": 0,
+        "known_at_original_scan": 0,
+        "literal_bank_overlap": 0,
+        "previous_registry_stock_overlap": 0,
+        "research_observations": 67,
+        "unchanged": 5
+      },
+      "sha256": "5b74034f71ed1db6752bb779d0b9aa2934b96129b9f1e9963d69389947aef127"
+    },
+    {
+      "fixture": [
+        78,
+        79,
+        0
+      ],
+      "rows": {
+        "Approx-SVP": 63,
+        "archive_rows": 78,
+        "cached_full_result": 0,
+        "known_at_original_scan": 0,
+        "literal_bank_overlap": 0,
+        "previous_registry_stock_overlap": 0,
+        "research_observations": 63,
+        "unchanged": 15
+      },
+      "sha256": "036b7aa86e0e11cac7fccb3d0629833997e9c46fab4f4fa34e8fc6f7187f6453"
+    },
+    {
+      "fixture": [
+        80,
+        165,
+        0
+      ],
+      "rows": {
+        "Approx-SVP": 16,
+        "archive_rows": 80,
+        "cached_full_result": 0,
+        "known_at_original_scan": 0,
+        "literal_bank_overlap": 0,
+        "previous_registry_stock_overlap": 0,
+        "research_observations": 16,
+        "unchanged": 64
+      },
+      "sha256": "aca2fa74672b29cfc6da7a86dbbc27f1982342772ba5fde05453b5479e8027c9"
+    },
+    {
+      "fixture": [
+        80,
+        200,
+        0
+      ],
+      "rows": {
+        "Approx-SVP": 45,
+        "archive_rows": 80,
+        "cached_full_result": 0,
+        "known_at_original_scan": 0,
+        "literal_bank_overlap": 0,
+        "previous_registry_stock_overlap": 0,
+        "research_observations": 45,
+        "unchanged": 35
+      },
+      "sha256": "0567d50287ad88c8ddd30d9dc64a5021b107bc1b488a7336350db070d423e3cb"
+    },
+    {
+      "fixture": [
+        80,
+        220,
+        0
+      ],
+      "rows": {
+        "Approx-SVP": 28,
+        "archive_rows": 80,
+        "cached_full_result": 0,
+        "known_at_original_scan": 0,
+        "literal_bank_overlap": 0,
+        "previous_registry_stock_overlap": 0,
+        "research_observations": 28,
+        "unchanged": 52
+      },
+      "sha256": "afaebd0483a2af9e9b13cbdb531261d5bc029c93b16d88d7590f70147d878399"
+    },
+    {
+      "fixture": [
+        80,
+        246,
+        0
+      ],
+      "rows": {
+        "Approx-SVP": 25,
+        "archive_rows": 80,
+        "cached_full_result": 0,
+        "known_at_original_scan": 0,
+        "literal_bank_overlap": 0,
+        "previous_registry_stock_overlap": 0,
+        "research_observations": 25,
+        "unchanged": 55
+      },
+      "sha256": "2c3b58aed27b8f00523fdb5456010e485936d25774322481cba0149db798f9f9"
+    },
+    {
+      "fixture": [
+        80,
+        300,
+        0
+      ],
+      "rows": {
+        "Approx-SVP": 42,
+        "archive_rows": 80,
+        "cached_full_result": 0,
+        "known_at_original_scan": 0,
+        "literal_bank_overlap": 0,
+        "previous_registry_stock_overlap": 0,
+        "research_observations": 42,
+        "unchanged": 38
+      },
+      "sha256": "c91ab8b9da754d65154a3e2ee1ac3255ea435186360cceea61468b63cdf71958"
+    },
+    {
+      "fixture": [
+        82,
+        83,
+        0
+      ],
+      "rows": {
+        "Approx-SVP": 70,
+        "archive_rows": 82,
+        "cached_full_result": 0,
+        "known_at_original_scan": 0,
+        "literal_bank_overlap": 0,
+        "previous_registry_stock_overlap": 0,
+        "research_observations": 70,
+        "unchanged": 12
+      },
+      "sha256": "8aab833a7f195cdcc3f0a529d7649a00650cf2b26303bbea6f930a125f7ce4d2"
+    },
+    {
+      "fixture": [
+        84,
+        129,
+        0
+      ],
+      "rows": {
+        "Approx-SVP": 17,
+        "archive_rows": 84,
+        "cached_full_result": 17,
+        "known_at_original_scan": 17,
+        "literal_bank_overlap": 0,
+        "previous_registry_stock_overlap": 0,
+        "research_observations": 17,
+        "unchanged": 67
+      },
+      "sha256": "d290da158b178f220d83eec0a5bcefbd66fdbe0485ca3037c2b8ab719a74e6b8"
+    },
+    {
+      "fixture": [
+        88,
+        89,
+        1
+      ],
+      "rows": {
+        "Approx-SVP": 321,
+        "archive_rows": 352,
+        "cached_full_result": 1,
+        "known_at_original_scan": 1,
+        "literal_bank_overlap": 0,
+        "previous_registry_stock_overlap": 0,
+        "research_observations": 321,
+        "unchanged": 31
+      },
+      "sha256": "02fb7283af7904c050824fdfdc712eff4c027dcc846e95a61587f33fa393d584"
+    },
+    {
+      "fixture": [
+        92,
+        188,
+        1
+      ],
+      "rows": {
+        "Approx-SVP": 273,
+        "archive_rows": 368,
+        "cached_full_result": 1,
+        "known_at_original_scan": 1,
+        "literal_bank_overlap": 0,
+        "previous_registry_stock_overlap": 0,
+        "research_observations": 273,
+        "unchanged": 95
+      },
+      "sha256": "12f1468c276ecc741f35ca440278c5f43bbc9ebd03cc5c49a135a4311618dbd8"
+    },
+    {
+      "fixture": [
+        96,
+        119,
+        1
+      ],
+      "rows": {
+        "Approx-SVP": 127,
+        "archive_rows": 384,
+        "cached_full_result": 0,
+        "known_at_original_scan": 0,
+        "literal_bank_overlap": 0,
+        "previous_registry_stock_overlap": 0,
+        "research_observations": 127,
+        "unchanged": 257
+      },
+      "sha256": "ffa29537a11c89c3536f64b6ab1fd8fd1d3c23c3fd96dd7ca845327eb49d7c1d"
+    }
+  ],
+  "format": "archived-row-phase-research.v1",
+  "local_manifest_sha256": "bc3c2a16f174763c95d6252eeeb00e0569ca2eaec49f09aa921bc91afe7c90ef",
+  "portable_jsonlines_sha256": "d20adf56363070aa7e0cf038b168bae3ec1019fb0d278297a9304cd4535f109c",
+  "portable_manifest_sha256": "67cadc7747e23400080808c1639b969491bd00ccde2b0d8a91834b9ada6c6f91"
+}

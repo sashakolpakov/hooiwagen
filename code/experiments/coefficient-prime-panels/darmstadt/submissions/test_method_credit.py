@@ -1,13 +1,41 @@
+import gzip
 import json
 import unittest
 
 from method_credit import METHOD_AND_STOCK, NATIVE, STOCK, RANK16_EVIDENCE, acquisition, classify_entries
+from method_credit import PHASE_ARCHIVE, archive_phase_returns
 from method_credit import RANK220_BASIS, RANK220_HNF, RANK220_RECEIPT, rank220_basis
 from registry import HOME, entry_id, load_rows, vecfile
 from verification import digest, parse_vector, vector_text, wire_bytes
 
 
 class MethodCreditTest(unittest.TestCase):
+    def test_archived_phase_rows_bind_matrix_sign_operation_and_identity(self):
+        path = HOME / PHASE_ARCHIVE.parent / 'fixture-results/54-81-0.json.gz'
+        raw = path.read_bytes()
+        sha = digest(raw)
+        receipt = json.loads(gzip.decompress(raw))
+        basis, checked = archive_phase_returns(HOME, sha, receipt)
+        item = next(r for r in receipt['results'] if r['recipe'][0] == 'two rotations')
+        word = item['word']
+        row = dict(rank=basis.rank, index=basis.index, seed=basis.seed, hnf_sha=basis.sha,
+                   q=str(item['out_q']), id=entry_id(basis.sha, digest(vector_text(word).encode())))
+        obs = dict(source_group='project', disposition='research', source_sha=sha,
+                   source='/archive-row-phase/fixture-results/54-81-0.json.gz')
+        self.assertEqual(checked[tuple(word)][0], NATIVE)
+        self.assertEqual(acquisition(HOME, row, obs, lambda _: receipt, word, {})[0], NATIVE)
+        stock = next(r for r in receipt['results'] if r['out_q'] == r['q'])
+        self.assertEqual(checked[tuple(stock['word'])][0], STOCK)
+        with self.assertRaisesRegex(ValueError, 'signed output'):
+            acquisition(HOME, dict(row, id='0'*64), obs, lambda _: receipt, word, {})
+        item['recipe'][2] *= -1
+        with self.assertRaisesRegex(ValueError, 'two-rotation identity'):
+            archive_phase_returns(HOME, sha, receipt)
+        item['recipe'][2] *= -1
+        item['sources'][0]['row_sign'] *= -1
+        with self.assertRaisesRegex(ValueError, 'donor matrix digest mismatch'):
+            archive_phase_returns(HOME, sha, receipt)
+
     def test_rank220_returns_bind_donor_rotation_and_stock_comparison(self):
         receipt = json.loads(wire_bytes(HOME/'evidence'/(RANK220_RECEIPT+'.gz')))
         matrix = rank220_basis(HOME,wire_bytes(HOME/'evidence'/(RANK220_BASIS+'.gz')))

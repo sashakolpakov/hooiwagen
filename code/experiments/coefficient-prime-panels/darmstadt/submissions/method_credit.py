@@ -22,6 +22,8 @@ PRIORITY = (NATIVE, STOCK, PROOF, UNKNOWN, 'public_derived', 'public_reference')
 ORBIT_FORMAT = 'hooiwagen.coefficient-orbit.result.v1'
 RANK16_FORMAT = 'hooiwagen.archived-rank16-replay.v1'
 RANK16_EVIDENCE = 'e78b7caa169a723e1489b21b4d0fc1655c91f1830aa5cd3955041413e467a5e2'
+PHASE_ARCHIVE = Path('benchmark-runs/2026-12-17/hooiwagen-readouts/archive-row-phase/retention.json')
+PHASE_RETENTION = '9ae213b27911f6243fa9f945f3cd5c37fb559e5b99edfda6f9dfc3ce8a155253'
 RANK220_RECEIPT = '0343c263e386e245ef7f81d9e15e43a836d88d1ead972ff3d4a4a10ccb710cb4'
 RANK220_BASIS = 'caed27b9de2eec14752f99222c4acf8168288545dbfc9de0afe35077157bf0b0'
 RANK220_HNF = 'ff9013348b0fc9d97f8d60a686d15fe77f3a3ef60795ed8f072de3398952f072'
@@ -60,12 +62,12 @@ ORBIT_BUILDS = {
 }
 
 
-def check_signed_shift(index, exponent, parent, returned):
+def recorded_shift(index, exponent, parent):
     """Verify the supplied identity only, with the signed organizer coordinates."""
     if type(exponent) is not int or not 0 <= exponent < index:
         raise ValueError('Orbit receipt has an invalid exponent')
     poly = cyclotomic(index)
-    if len(parent)+1 != len(poly) or len(returned)!=len(parent):
+    if len(parent)+1 != len(poly):
         raise ValueError('Orbit receipt has the wrong dimension')
     product = [0]*exponent + parent
     for i in range(len(product)-1,len(parent)-1,-1):
@@ -74,7 +76,11 @@ def check_signed_shift(index, exponent, parent, returned):
             offset = i - len(parent)
             for j, coefficient in enumerate(poly):
                 product[offset+j] -= factor * coefficient
-    if product[:len(parent)] != returned:
+    return product[:len(parent)]
+
+
+def check_signed_shift(index, exponent, parent, returned):
+    if recorded_shift(index, exponent, parent) != returned:
         raise ValueError('Signed output disagrees with its recorded exponent')
 
 
@@ -132,7 +138,79 @@ def rank220_basis(home, raw):
     return original, rows, grades, {tuple(w) for w in rows}
 
 
-def acquisition(home, row, obs, evidence, word, records):
+def archive_phase_returns(home, sha, receipt):
+    manifest = home / PHASE_ARCHIVE
+    if not manifest.exists():
+        return None
+    raw = manifest.read_bytes()
+    if digest(raw) != PHASE_RETENTION:
+        raise ValueError('Changed archived phase inventory')
+    pinned = json.loads(raw)['fixture_archive_sha256']
+    key = receipt['fixture']
+    name = '/'.join(('fixture-results', '-'.join(map(str, key)) + '.json.gz'))
+    if pinned.get(name) != sha:
+        return None
+    basis = Basis.read(wire_bytes(home / fixture(receipt['hnf_sha'])))
+    if (basis.sha != receipt['hnf_sha'] or list((basis.rank, basis.index, basis.seed)) != key
+            or receipt['routine_sha'] != RANK220_READER):
+        raise ValueError('Changed archived phase input or routine')
+
+    matrices = {m['path']: [None] * basis.rank for m in receipt['matrices']}
+    stock = set()
+    for item in receipt['results']:
+        parent = item['row']
+        basis.verify(parent, item['q'])
+        stock.add(tuple(parent))
+        stock.add(tuple(-v for v in parent))
+        if not item['sources']:
+            raise ValueError('Archived phase donor has no stock row')
+        for address in item['sources']:
+            matrix, i, sign = address['matrix'], address['row'], address['row_sign']
+            if (matrix not in matrices or type(i) != int or not 0 <= i < basis.rank
+                    or type(sign) != int or sign not in (-1, 1) or matrices[matrix][i] is not None):
+                raise ValueError('Invalid archived phase donor address')
+            matrices[matrix][i] = [sign * x for x in parent]
+    for m in receipt['matrices']:
+        rows = matrices[m['path']]
+        if m['rows'] != len(rows) or None in rows:
+            raise ValueError('Incomplete archived phase donor matrix')
+        # The original producers differ in whether they include a space before the closing bracket.
+        lines = [vector_text(row) for row in rows]
+        encoded = '[' + ''.join(lines) + ']\n'
+        spaced = '[' + ''.join(line[:-2] + ' ]\n' for line in lines) + ']\n'
+        if m['matrix_sha'] not in (digest(encoded.encode()), digest(spaced.encode())):
+            raise ValueError('Archived phase donor matrix digest mismatch')
+    evidence = {}
+    for item in receipt['results']:
+        word, parent, recipe = item['word'], item['row'], item['recipe']
+        q, first = basis.verify(word, item['out_q'])
+        if first != item['first_hnf_coefficient']:
+            raise ValueError('Archived phase return has the wrong HNF coefficient')
+        if len(recipe) == 2 and recipe[0] == 'rotate':
+            check_signed_shift(basis.index, recipe[1], parent, word)
+        elif len(recipe) == 4 and recipe[0] == 'two rotations' and type(recipe[2]) == int and recipe[2] in (-1, 1):
+            a = recorded_shift(basis.index, recipe[1], parent)
+            b = recorded_shift(basis.index, recipe[3], parent)
+            if [x + recipe[2] * y for x, y in zip(a, b)] != word:
+                raise ValueError('Archived signed two-rotation identity differs')
+        else:
+            raise ValueError('Unreviewed archived phase operation')
+        overlap = tuple(word) in stock
+        if (q < item['q'] or 'in_literal_banks' in item) and item.get('in_literal_banks') != overlap:
+            raise ValueError('Archived phase stock overlap disagrees with the authenticated matrices')
+        if q < item['q']:
+            address = item['sources'][0]
+            credit = METHOD_AND_STOCK if overlap else NATIVE
+            reason = (f"Hooiwagen {recipe} on stock {address['matrix']} row {address['row']} "
+                      f"(donor sign {address['row_sign']:+d}), q {item['q']} to {q}.")
+        else:
+            credit = STOCK if overlap else UNKNOWN
+            reason = 'The recorded operation did not improve its stock donor.'
+        evidence[tuple(word)] = credit, reason, q
+    return basis, evidence
+
+
+def acquisition(home, row, obs, evidence, word, records, archived_phases=None):
     group = provenance(obs)
     if group == 'public_derived':
         return 'public_derived', 'Uses a credited public donor.'
@@ -140,6 +218,18 @@ def acquisition(home, row, obs, evidence, word, records):
         return 'public_reference', 'Archived public posting.'
     source = obs['source']
     q = int(row['q'])
+    if '/archive-row-phase/fixture-results/' in '/' + source:
+        sha = obs['source_sha']
+        checked = archived_phases(sha) if archived_phases else archive_phase_returns(home, sha, evidence(sha))
+        if checked is None:
+            return UNKNOWN, 'This fixture is absent from the reviewed phase inventory.'
+        basis, outputs = checked
+        item = outputs.get(tuple(word))
+        if (item is None or item[2] != q or row['hnf_sha'] != basis.sha
+                or (row['rank'], row['index'], row['seed']) != (basis.rank, basis.index, basis.seed)
+                or row['id'] != entry_id(basis.sha, digest(vector_text(word).encode()))):
+            raise ValueError('Phase observation does not match its signed output and original input')
+        return item[:2]
     receipt = evidence(obs['source_sha'])
 
     def matches(item):
@@ -387,12 +477,16 @@ def classify_entries(home, db=None, rows=None, only_ids=None):
             return None  # Includes literal signed output matrices.
 
     @lru_cache(maxsize=None)
+    def archived_phases(sha):
+        return archive_phase_returns(home, sha, evidence(sha))
+
+    @lru_cache(maxsize=None)
     def signed_credit(ident):
         r = records[ident]
         word = parse_vector((home/vecfile(r)).read_text())
         audits = []
         for o in r['observations']:
-            label, reason = acquisition(home,r,o,evidence,word,records)
+            label, reason = acquisition(home,r,o,evidence,word,records,archived_phases)
             stock = label in (STOCK,METHOD_AND_STOCK)
             if label == METHOD_AND_STOCK:
                 label = NATIVE
