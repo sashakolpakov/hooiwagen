@@ -1,5 +1,6 @@
 """Produce a signed Hooiwagen benchmark receipt from a literal organizer HNF."""
 import argparse
+from contextlib import nullcontext
 from hashlib import sha256
 import json
 from math import factorial
@@ -52,18 +53,26 @@ def verified_frame(raw, basis, support):
     return rows
 
 
-def execute(command, deadline, payload=None):
+def execute(command, deadline, payload=None, trace_path=None):
     start, wall = cpu_time(), time.monotonic()
     remaining = deadline - wall
     if remaining <= 0:
+        if trace_path is not None:
+            trace_path.touch()
         return None, b"", b"", 0.0, 0.0
+    trace = trace_path.open("wb") if trace_path is not None else nullcontext(subprocess.PIPE)
     try:
-        proc = subprocess.run(command, input=payload, capture_output=True, timeout=remaining)
-        status, stdout, stderr = proc.returncode, proc.stdout, proc.stderr
+        with trace as sink:
+            proc = subprocess.run(command, input=payload, stdout=subprocess.PIPE, stderr=sink, timeout=remaining)
+            status, stdout, stderr = proc.returncode, proc.stdout, proc.stderr
     except subprocess.TimeoutExpired as error:
         status, stdout, stderr = None, error.stdout or b"", error.stderr or b""
     except OSError as error:
         status, stdout, stderr = 127, b"", str(error).encode()
+        if trace_path is not None:
+            trace_path.write_bytes(stderr)
+    if trace_path is not None:
+        stderr = trace_path.read_bytes()
     return status, stdout, stderr, cpu_time() - start, time.monotonic() - wall
 
 
@@ -254,8 +263,8 @@ def search(args, original, polynomial, frame, worker, deadline, report, other_ta
             padded = [list(map(int, line.split())) + [0]*(n-support) for line in frame.splitlines()]
             physical = frame_text(padded)
         payload = (" ".join(map(str, parameters)) + "\n").encode() + physical
-        code, terminal, trace, cpu, wall = execute([str(worker), str(stage.resolve())], deadline, payload)
-        (stage/"trace.log").write_bytes(trace)
+        code, terminal, trace, cpu, wall = execute([str(worker), str(stage.resolve())], deadline,
+                                                  payload, stage/"trace.log")
 
         check_cpu, check_wall = cpu_time(), time.monotonic()
         events = native_events(trace, original, columns)
@@ -347,8 +356,9 @@ def benchmark(args):
     if args.prefix_margin is not None:
         low, cap = targets[labels[-1]]
         price_cpu, price_wall = cpu_time(), time.monotonic()
-        args.support, first = priced_prefix(basis, cap, args.prefix_margin)
-        price = dict(hall=labels[-1], cap=cap, first_sufficient_even_rank=first,
+        priced_cap = cap // args.prefix_headroom
+        args.support, first = priced_prefix(basis, priced_cap, args.prefix_margin)
+        price = dict(hall=labels[-1], cap=cap, priced_cap=priced_cap, first_sufficient_even_rank=first,
                      band_existence_certified=first is not None and 4*low <= cap,
                      cpu=cpu_time()-price_cpu, wall=time.monotonic()-price_wall)
     if args.support is None:
@@ -477,6 +487,8 @@ def main():
     prefix = parser.add_mutually_exclusive_group()
     prefix.add_argument("--support", type=int, help="Use an initial coordinate prefix of this rank")
     prefix.add_argument("--prefix-margin", type=int, help="Add coordinates to an exact sufficient even prefix")
+    parser.add_argument("--prefix-headroom", type=int, default=1,
+                        help="Price the prefix at the hall cutoff divided by this factor")
     parser.add_argument("--widths", type=int, nargs="+", default=[30, 42, 52, 64, 80, 92])
     parser.add_argument("--tours", type=int, default=3)
     parser.add_argument("--nodes", type=int, default=2500000)
@@ -491,6 +503,8 @@ def main():
         parser.error("Use positive budgets and projected widths of at least two")
     if args.prefix_margin is not None and args.prefix_margin < 0:
         parser.error("Prefix margin must be nonnegative")
+    if args.prefix_headroom < 1 or (args.prefix_headroom != 1 and args.prefix_margin is None):
+        parser.error("Prefix headroom requires --prefix-margin and a factor of at least one")
     return benchmark(args)
 
 

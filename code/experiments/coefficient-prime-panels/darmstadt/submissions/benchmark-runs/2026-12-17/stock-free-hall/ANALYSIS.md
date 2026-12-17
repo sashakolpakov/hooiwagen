@@ -493,6 +493,13 @@ probes add 16 coordinates before running Hooiwagen. This gives an exact
 existence check and a smaller space to condition. Recovering the actual
 short vector remains the timed benchmark.
 
+Pricing against one thirty-second of the organizer cutoff raises the first
+sufficient even support from 282 to 336 at rank 456 and from 588 to 696 at
+rank 990. This choice gives the search more room above the certified bound
+at the cost of a larger frame. The support price can be fixed before running
+either arm, so the comparison can measure whether the extra conditioning
+cost pays for itself in signed output quality.
+
 For the saved rank-396 width-86 frame, the first sufficient even
 dimension was 114. The 128-row head selected for search had a
 certified squared-norm upper bound of 115,617,294,869. A further

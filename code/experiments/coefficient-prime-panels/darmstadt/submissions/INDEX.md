@@ -2,7 +2,7 @@
 
 [End-to-end Hooiwagen queue](STRICT-CAMPAIGN.csv) · [Historical method comparisons](HOOIWAGEN-ENTRIES.csv) · [Whole-list assessment](WHOLE-LIST.md) · [Every posting](ALL-POSTINGS.csv) · [Vacancies and replacements](HALL-DIMENSIONS.csv)
 
-6528 distinct signed vectors on 391 organizer inputs. 1125 public organizer posting observations across 3 archived snapshots. 0 manual submission status events recorded.
+6529 distinct signed vectors on 391 organizer inputs. 1125 public organizer posting observations across 3 archived snapshots. 0 manual submission status events recorded.
 
 ## End-to-end Hooiwagen Approx-SVP package
 
@@ -65,7 +65,7 @@
 
 ## Historical entries with designated halls
 
-158 signed entries with a target hall and source attribution.
+159 signed entries with a target hall and source attribution.
 
 | Target hall | Rank | Index | Seed | Squared length | Attribution | Signed vector |
 |---|---:|---:|---:|---:|---|---|
@@ -178,6 +178,7 @@
 | SVP | 52 | 53 | 1 | 3,647,876 | Hooiwagen [Source](https://www.latticechallenge.org/ideallattice-challenge/generator.php) | [Vector](vectors/53-1/3647876-daabefb332f372f2.txt) |
 | SVP | 52 | 53 | 3 | 3,286,127 | Hooiwagen [Source](https://www.latticechallenge.org/ideallattice-challenge/generator.php) | [Vector](vectors/53-3/3286127-c51fa96b7fcf817e.txt) |
 | SVP | 52 | 53 | 3 | 3,274,239 | Hooiwagen [Source](https://www.latticechallenge.org/ideallattice-challenge/generator.php) | [Vector](vectors/53-3/3274239-6b6b52cc179de2c9.txt) |
+| SVP | 52 | 53 | 3 | 3,268,970 | Hooiwagen [Source](https://www.latticechallenge.org/ideallattice-challenge/generator.php) | [Vector](vectors/53-3/3268970-56bff2a5491be458.txt) |
 | SVP | 52 | 53 | 5 | 3,154,590 | Hooiwagen. fplll BKZ20 prepared the full basis. The project integer enumerator returned the signed words. / Organizer generator and upstream flatter, fplll and G6K. Hooiwagen ran the fixed schedule and verified physical words. [Source](https://www.latticechallenge.org/ideallattice-challenge/svphalloffame.php) | [Vector](vectors/53-5/3154590-176be15be7bf74da.txt) |
 | SVP | 52 | 53 | 8 | 3,467,699 | Hooiwagen [Source](https://www.latticechallenge.org/ideallattice-challenge/generator.php) | [Vector](vectors/53-8/3467699-7bf1e191263e5363.txt) |
 | SVP | 52 | 53 | 101 | 3,793,494 | Hooiwagen. fplll BKZ20 prepared the full basis. The project integer enumerator returned the signed words. | [Vector](vectors/53-101/3793494-4fa392e0e5c24b63.txt) |
@@ -251,7 +252,7 @@ The shortest archived vector can be a credited reference or an above-cutoff rese
 | 52 | 53 | 0 | 102 | [3,899,875](vectors/53-0/3899875-c0b6da96354e98ad.txt) | — |
 | 52 | 53 | 1 | 3 | [3,587,693](vectors/53-1/3587693-d673169f37151d48.txt) | [3,647,876](vectors/53-1/3647876-daabefb332f372f2.txt) |
 | 52 | 53 | 2 | 2 | [3,861,379](vectors/53-2/3861379-5a3265f8a378104f.txt) | [3,861,379](vectors/53-2/3861379-5a3265f8a378104f.txt) |
-| 52 | 53 | 3 | 3 | [3,268,970](vectors/53-3/3268970-fee1ea797e1aa42a.txt) | [3,274,239](vectors/53-3/3274239-6b6b52cc179de2c9.txt) |
+| 52 | 53 | 3 | 4 | [3,268,970](vectors/53-3/3268970-fee1ea797e1aa42a.txt) | [3,268,970](vectors/53-3/3268970-56bff2a5491be458.txt) |
 | 52 | 53 | 4 | 2 | [3,911,659](vectors/53-4/3911659-f8c06cdd6aa36a73.txt) | — |
 | 52 | 53 | 5 | 55 | [3,154,590](vectors/53-5/3154590-176be15be7bf74da.txt) | [3,154,590](vectors/53-5/3154590-176be15be7bf74da.txt) |
 | 52 | 53 | 6 | 2 | [3,969,014](vectors/53-6/3969014-df7061969c097216.txt) | — |

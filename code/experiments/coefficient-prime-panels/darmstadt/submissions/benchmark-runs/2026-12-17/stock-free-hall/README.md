@@ -98,6 +98,8 @@ what remains. The budget controls subprocess execution. Exact verification and
 writing the receipt can add elapsed time. With `--basis`, report the separately
 paid source of the supplied frame.
 `--progress` prints completed preparation steps and search stages as they finish.
+The per-stage `trace.log` is written live and retains completed native events
+at a wall limit.
 
 For a full frame at prime or twice-prime conductor, `--metric centered`
 conditions the search in the redundant cyclic representation. Every returned
@@ -107,6 +109,8 @@ word still passes the original coefficient-norm and membership checks.
 exact Blichfeldt test and adds 16 coordinates to the first sufficient rank.
 In a two-hall run the price uses the Approx-SVP cutoff. The receipt separates
 existence in that prefix from the outcome of the finite search.
+`--prefix-headroom 32` prices against one thirty-second of the hall cutoff.
+This can select a larger support with a smaller certified bound.
 
 The output records the input and source hashes, budgets, setup, each hall's
 status, worker CPU and elapsed seconds, and any signed vector that passes the
