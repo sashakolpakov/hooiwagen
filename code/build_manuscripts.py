@@ -236,6 +236,9 @@ def prepare(title, config, work, staged_crosswalk=None):
         path = repo_path(name)
         if path.exists():
             sources[name] = digest(path.read_bytes())
+    style = repo_path("code/build/publication-style.tex")
+    sources[style.relative_to(ROOT).as_posix()] = digest(style.read_bytes())
+    text = text.replace(r"\begin{document}", style.read_text() + r"\begin{document}", 1)
     if EXTERNAL_INPUT.search(text):
         raise ValueError(f"{title['id']}: flattened TeX still requires a local input")
     if BYLINE not in text or DATE not in text:
@@ -247,6 +250,18 @@ def page_text(data):
     import io
     from pypdf import PdfReader
     return [page.extract_text() or "" for page in PdfReader(io.BytesIO(data)).pages]
+
+
+def check_title_credit(title, pages):
+    credit = re.compile(r"Alexander\s*Kolpakov\s*[—–-]\s*Advent\s*2026")
+    if len(credit.findall(pages[0])) != 1:
+        raise ValueError(f"{title['id']}: expected one dated byline on the title page")
+    running_credit = "".join((title["title"] + BYLINE).split()).casefold()
+    for number, page in enumerate(pages[1:], 2):
+        lines = page.lstrip().splitlines()
+        heading = "".join(lines[0].split()).casefold() if lines else ""
+        if credit.search(page) or heading == running_credit:
+            raise ValueError(f"{title['id']}: repeated author credit on page {number}")
 
 
 def compare_page_text(old_pages, new_pages):
@@ -295,6 +310,7 @@ def build_one(title, config, workspace, verify_baseline, staged_crosswalk=None):
     baseline = repo_path(config["baseline_root"]) / title["baseline_pdf"]
     old_pdf = baseline.read_bytes()
     old_pages, new_pages = page_text(old_pdf), page_text(pdf)
+    check_title_credit(title, new_pages)
     comparison = compare_page_text(old_pages, new_pages)
     if verify_baseline and not comparison["content_sequence_equal"]:
         different = [i + 1 for i, (old, new) in enumerate(zip(old_pages, new_pages))

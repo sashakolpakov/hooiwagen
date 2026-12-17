@@ -2755,7 +2755,11 @@ At each step choose a primitive dual vector \(v\) of squared norm less than \(1/
 \[
  O\!\left(1+\sqrt{m/C}\,[\log(2m)+\sqrt{\log(2D)}]+m/C\right).
 \]
-On the joint completeness event the list includes all ties through \(C\), and each distance or successive minimum of square at most \(C\) is attained exactly. The bounded-error quantum calculation costs \((2bD)^{O(1)}2^{O_{r,C}(\log^2(2n))}\operatorname{poly}_r(\beta)\). [Gaussian approximation on ordinary integral sections](../research-audits/dyadic-single-row/GAUSSIAN_APPROXIMATION_ON_UNMARKED_INTEGRAL_SECTIONS_AND_ORDINARY_SCORE_FIBERS.md)
+On the joint completeness event the list includes all ties through \(C\), and each distance or successive minimum of square at most \(C\) is attained exactly. The bounded-error quantum calculation costs
+\[
+ (2bD)^{O(1)}\,2^{O_{r,C}(\log^2(2n))}\operatorname{poly}_r(\beta).
+\]
+[Gaussian approximation on ordinary integral sections](../research-audits/dyadic-single-row/GAUSSIAN_APPROXIMATION_ON_UNMARKED_INTEGRAL_SECTIONS_AND_ORDINARY_SCORE_FIBERS.md)
 
 There is a second exact test at a larger original cost. Subtract the minimum real squared cost \(m_0\) of the affine space and compute the exact closest squared cost \(\delta_Q^2\) in the removed quotient at the projected target. If \(B-m_0-\delta_Q^2\le C\), the whole original through-\(B\) list can be recovered. Every nonzero quotient vector has squared length greater than two. For any integer \(e>\sqrt{C/2}\), two quotient occupants in the same \(2eQ\) class would have a midpoint in \(Q\) and a half-difference of square greater than \(C\), contradicting the slack bound. One exact closest representative per class therefore suffices. Its residual in \(K\) has a complete affordable list. The quotient has at most \((2e)^{\operatorname{rank}Q}\) classes, so this exact high-cap extension costs \((2bD)^{O_C(1)}2^{O_{r,C}(\log^2(2n))}\operatorname{poly}_r(\beta)\). A negative residual certifies emptiness; other empty-list conclusions retain the amplified completeness confidence. For instance the single constraint \(T x_1+x_2=T/2\) on the cube, with \(T\) positive even, has real floor below \(1/4\) and integral minimum \(T^2/4\). The test lists the fiber through \(T^2/4+C\) with determinant parameter \(T^2+1\) and a polynomial dependence on its numerical value. A general fiber whose remaining allowance exceeds \(C\) still requires a shortest-word argument. [Exact affine sections at a large original cost](../research-audits/dyadic-single-row/EXACT_AFFINE_SECTIONS_AT_A_LARGE_ORIGINAL_COST.md)
 

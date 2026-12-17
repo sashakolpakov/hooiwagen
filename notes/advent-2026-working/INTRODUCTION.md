@@ -18,11 +18,13 @@ For marked inputs of fixed module rank, compact free frames preserve every origi
 
 ## Unconditional results and the separate coverage premise
 
-**Theorem A (the primary ordinary integral unit/summand algorithm).** The algorithm of the [primary manuscript](https://github.com/anthropics/formal-math/blob/487d55985d80f85f6b749248c513ec43eae38336/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf), whose proof is developed in full in the following chapters, has this unconditional guarantee. Given a positive-definite integral Gram matrix of rank P and rational 0<epsilon<=1/2, it always returns valid pairwise orthogonal unimodular summands, and with probability at least 1-epsilon returns all indecomposable unimodular summands. Selecting the rank-one summands gives a sound list of unit vectors; on the same completeness event this is the complete list, of size at most 2P. Short dual advice is acquired from the original Gram by a Las Vegas procedure, not supplied by an oracle. The expected total cost is
+**Theorem A (the primary ordinary integral unit/summand algorithm).** The algorithm of the [primary manuscript](https://github.com/anthropics/formal-math/blob/487d55985d80f85f6b749248c513ec43eae38336/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf), whose proof is developed in full in the following chapters, has this unconditional guarantee. Given a positive-definite integral Gram matrix of rank \(P\) and rational \(0<\epsilon\le 1/2\), it always returns valid pairwise orthogonal unimodular summands, and with probability at least \(1-\epsilon\) returns all indecomposable unimodular summands. Selecting the rank-one summands gives a sound list of unit vectors; on the same completeness event this is the complete list, of size at most \(2P\). Short dual advice is acquired from the original Gram by a Las Vegas procedure, not supplied by an oracle. The expected total cost is
 
-    max(2,P)^(O(log(2P)+log log(4P))) poly(beta,log(1/epsilon)),
+\[
+\max(2,P)^{O(\log(2P)+\log\log(4P))}\operatorname{poly}(\beta,\log(1/\epsilon)),
+\]
 
-where beta is the original written input size and the polynomial exponent is absolute. The [Fourier/bootstrap chapter, Section 7](DUAL_GAUSSIAN_BOOTSTRAP.md#7-what-the-complete-pipeline-now-establishes) gives the explicit sum of the two copy budgets and closes the proof. Every returned summand and unit is valid even on an incomplete run; failure of completeness is not a certificate of absence.
+where \(\beta\) is the original written input size and the polynomial exponent is absolute. The [Fourier/bootstrap chapter, Section 7](DUAL_GAUSSIAN_BOOTSTRAP.md#7-what-the-complete-pipeline-now-establishes) gives the explicit sum of the two copy budgets and closes the proof. Every returned summand and unit is valid even on an incomplete run; failure of completeness is not a certificate of absence.
 
 **Theorem B (conditional original shortest-word recovery).** The theorem in Section 1 applies Theorem A to an acquired finite bank of ordinary integral metrics on an actual tag lattice. It recovers an original shortest word if one of the written source-derived or supplied cones protects one original minimum. The original lattice may have any written positive rational Gram; its tag, portfolio, generated metrics and all heights must satisfy the charged input assumptions below. No cyclotomic mark or marked preprocessing is needed in this rational-tag composition.
 
@@ -60,72 +62,82 @@ On an integral marked parent, [Section 19N](FINITE_CAP_ARITHMETIC_CERTIFICATES_A
 
 ## 1. Original words, actual values, and the coverage premise
 
-Let L have an actual basis b_1,...,b_N and positive rational Gram G. Its words are x=sum_i z_i b_i for z in Z^N, and q(x)=z^tGz. Exact SVP minimizes this ORIGINAL q over nonzero words. Taking the integer span of polynomial tags never changes the original word set: general elements of that span need not be individual tags.
+Let \(L\) have an actual basis \(b_1,\ldots,b_N\) and positive rational Gram \(G\). Its words are \(x=\sum_i z_i b_i\) for \(z\in\mathbb Z^N\), and \(q(x)=z^{t}Gz\). Exact SVP minimizes this ORIGINAL \(q\) over nonzero words. Taking the integer span of polynomial tags never changes the original word set: general elements of that span need not be individual tags.
 
 Use one of the following rational-coordinate tags.
 
-* Full degree h>=1: Phi(z)=(z^alpha)_(|alpha|=h), P=binom(N+h-1,h), and Lambda=span_Z{Phi(z):z in Z^N} subset Z^P.
-* Compressed odd degree h>=1: Phi(z)=(z_1^h,...,z_N^h), P=N, and Lambda=Z^N exactly.
+* Full degree \(h\ge 1\): \(\Phi(z)=(z^\alpha)_{\lvert\alpha\rvert=h}\), \(P=\binom{N+h-1}{h}\), and \(\Lambda=\operatorname{span}_{\mathbb Z}\{\Phi(z):z\in\mathbb Z^N\}\subset\mathbb Z^P\).
+* Compressed odd degree \(h\ge 1\): \(\Phi(z)=(z_1^h,\ldots,z_N^h)\), \(P=N\), and \(\Lambda=\mathbb Z^N\) exactly.
 
-The actual Lambda is acquired, not replaced by a saturation. Both maps are nonzero on every nonzero word. Every primitive word has a primitive tag in Lambda. A supplied rational line can be tested for a nonzero tag and, if it passes, decoded to one primitive original integer direction. The full tag permits both degree parities and all mixed monomials. The compressed tag retains P=N while allowing a much larger numerical degree.
+The actual \(\Lambda\) is acquired, not replaced by a saturation. Both maps are nonzero on every nonzero word. Every primitive word has a primitive tag in \(\Lambda\). A supplied rational line can be tested for a nonzero tag and, if it passes, decoded to one primitive original integer direction. The full tag permits both degree parities and all mixed monomials. The compressed tag retains \(P=N\) while allowing a much larger numerical degree.
 
-A form Q on Lambda is integral when its entire bilinear Gram in an actual basis of Lambda has integer entries. Its positivity is positive definiteness on the full rational feature space.
+A form \(Q\) on \(\Lambda\) is integral when its entire bilinear Gram in an actual basis of \(\Lambda\) has integer entries. Its positivity is positive definiteness on the full rational feature space.
 
-**Coverage premise.** A fully charged source-derived or supplied portfolio consists of pairs of rational positive-semidefinite forms (A_j,B_j) on Lambda, with A_j+B_j positive definite. For one pair, positive rational weights u,v give a form Q=uA_j+vB_j that is integral on Lambda and satisfies Q(Phi(z_*),Phi(z_*))=1 for at least one original shortest nonzero word z_*.
+**Coverage premise.** A fully charged source-derived or supplied portfolio consists of pairs of rational positive-semidefinite forms \((A_j,B_j)\) on \(\Lambda\), with \(A_j+B_j\) positive definite. For one pair, positive rational weights \(u,v\) give a form \(Q=uA_j+vB_j\) that is integral on \(\Lambda\) and satisfies \(Q(\Phi(z_*),\Phi(z_*))=1\) for at least one original shortest nonzero word \(z_*\).
 
 Neither that word nor the successful weights are supplied. The premise is a property of the portfolio, not a promise that an unsuccessful quantum run can test. Section 3 proves that the premise is unchanged if one instead permits totally positive weights in a dyadic real field, requires integrality on the actual scalar extension, and asks for a local product below two. This equivalence applies to the stated homogeneous rational family. It does not apply automatically to affine parameter slices, nonrational matrix dictionaries, or arbitrary cap-dependent value modules.
 
-**Theorem B (exact recovery under cone coverage).** Given the original lattice, either tag, the written portfolio and rational 0<epsilon<=1/2, a quantum-classical algorithm returns verified original lattice words or reports failure. Under the coverage premise, it returns an original shortest word with probability at least 1-epsilon. It requires no determinant gap, proper tensor section, first-shell list, successful-weight oracle or evaluation of the unknown target.
+**Theorem B (exact recovery under cone coverage).** Given the original lattice, either tag, the written portfolio and rational \(0<\epsilon\le 1/2\), a quantum-classical algorithm returns verified original lattice words or reports failure. Under the coverage premise, it returns an original shortest word with probability at least \(1-\epsilon\). It requires no determinant gap, proper tensor section, first-shell list, successful-weight oracle or evaluation of the unknown target.
 
-Tag arithmetic and original readers are classical. Each cone supplies a finite integral metric bank of polynomial written-bit size. Every bank metric is processed as an ordinary integral lattice in dimension P. On the completeness event all its unit vectors are listed; there are at most 2P. The full bank, every rejected unit vector and the original-coordinate tests are paid.
+Tag arithmetic and original readers are classical. Each cone supplies a finite integral metric bank of polynomial written-bit size. Every bank metric is processed as an ordinary integral lattice in dimension \(P\). On the completeness event all its unit vectors are listed; there are at most \(2P\). The full bank, every rejected unit vector and the original-coordinate tests are paid.
 
-Writing T(P,beta)=P^(4 log_2 P+4 log_2 log_2(4P)) beta^C for the primary bound, the cost is the sum of the ordinary T-costs, including expected short-dual advice and completeness amplification, plus polynomial numerical acquisition/readout work. All generated metric heights and error parameters enter beta. Full degree h=log^{O(1)}(2N) has general quasipolynomial coordinate and node counts. The compressed odd tag has quantum dimension N independently of h and permits general quasipolynomial numerical h, charging power heights and all reader work. A fully charged quasipolynomial portfolio preserves general quasipolynomial dimension dependence and a fixed polynomial exponent on original written height. These are asymptotic bounds, not claims of practical quantum efficiency.
+Writing \(T(P,\beta)=P^{4\log_2 P+4\log_2\log_2(4P)}\beta^C\) for the primary bound, the cost is the sum of the ordinary \(T\)-costs, including expected short-dual advice and completeness amplification, plus polynomial numerical acquisition/readout work. All generated metric heights and error parameters enter \(\beta\). Full degree \(h=\log^{O(1)}(2N)\) has general quasipolynomial coordinate and node counts. The compressed odd tag has quantum dimension \(N\) independently of \(h\) and permits general quasipolynomial numerical \(h\), charging power heights and all reader work. A fully charged quasipolynomial portfolio preserves general quasipolynomial dimension dependence and a fixed polynomial exponent on original written height. These are asymptotic bounds, not claims of practical quantum efficiency.
 
 ## 2. Exact tag arithmetic and original-line readers
 
-For the full tag, evaluate at the Q=binom(N+h,h) integer simplex nodes a>=0, sum a_i<=h. The vector Newton identity is
+For the full tag, evaluate at the \(Q=\binom{N+h}{h}\) integer simplex nodes \(a\ge 0\), \(\sum a_i\le h\). The vector Newton identity is
 
-    Phi(z)=sum_(|a|<=h) binom(z,a) Delta^a Phi(0).
+\[
+\Phi(z)=\sum_{\lvert a\rvert\le h}\binom{z}{a}\Delta^a\Phi(0).
+\]
 
-Every difference is an integer combination of these actual node values. Every binom(z,a) is integral, also for negative coordinates. Thus the node lattice equals Lambda. Its rational rank is P: a homogeneous polynomial zero at all nodes has all its Newton coefficients zero. Column HNF acquires an actual basis without saturation. Node entries have O(1+h log(h+1)) bits; HNF, inverses and transport have polynomial cost in N,h,P,Q and the charged heights. For the compressed tag, Phi(e_i)=e_i gives Lambda=Z^N directly.
+Every difference is an integer combination of these actual node values. Every \(\binom{z}{a}\) is integral, also for negative coordinates. Thus the node lattice equals \(\Lambda\). Its rational rank is \(P\): a homogeneous polynomial zero at all nodes has all its Newton coefficients zero. Column HNF acquires an actual basis without saturation. Node entries have \(O(1+h\log(h+1))\) bits; HNF, inverses and transport have polynomial cost in \(N,h,P,Q\) and the charged heights. For the compressed tag, \(\Phi(e_i)=e_i\) gives \(\Lambda=\mathbb Z^N\) directly.
 
-A shortest original word is primitive. If z is primitive, choose integers a_i with sum a_i z_i=1. The monomial coefficients of (sum a_i X_i)^h define an integer linear functional on Lambda taking Phi(z) to one. Thus Lambda intersect Q Phi(z)=Z Phi(z). For compressed powers use gcd(z_1^h,...,z_N^h)=1. These Bezout functionals prove primitivity; the acquisition algorithm does not require the unknown word or its functional.
+A shortest original word is primitive. If \(z\) is primitive, choose integers \(a_i\) with \(\sum a_i z_i=1\). The monomial coefficients of \((\sum a_i X_i)^h\) define an integer linear functional on \(\Lambda\) taking \(\Phi(z)\) to one. Thus \(\Lambda\cap\mathbb Q\Phi(z)=\mathbb Z\Phi(z)\). For compressed powers use \(\gcd(z_1^h,\ldots,z_N^h)=1\). These Bezout functionals prove primitivity; the acquisition algorithm does not require the unknown word or its functional.
 
-For a full-tag line represented by w, find a nonzero pure-power coordinate w_(h e_i), put r_j=w_((h-1)e_i+e_j)/w_(h e_i), and test every identity
+For a full-tag line represented by \(w\), find a nonzero pure-power coordinate \(w_{h e_i}\), put \(r_j=w_{(h-1)e_i+e_j}/w_{h e_i}\), and test every identity
 
-    w_alpha=w_(h e_i) product_j r_j^(alpha_j).
+\[
+w_\alpha=w_{h e_i}\prod_j r_j^{\alpha_j}.
+\]
 
-If they hold, clearing denominators and the integer coordinate gcd gives a primitive direction z_0. These tests are necessary and sufficient for a nonzero tag on the line, and the original integer fiber is exactly Z z_0. They work for even h and for h=1. For compressed odd powers require each rational ratio w_j/w_i to be a perfect h-th power in Q, and take its unique signed rational root. Oddness removes independent sign choices. Clear denominators and gcd in the same way. No h^N root enumeration is needed.
+If they hold, clearing denominators and the integer coordinate gcd gives a primitive direction \(z_0\). These tests are necessary and sufficient for a nonzero tag on the line, and the original integer fiber is exactly \(\mathbb Z z_0\). They work for even \(h\) and for \(h=1\). For compressed odd powers require each rational ratio \(w_j/w_i\) to be a perfect \(h\)-th power in \(\mathbb Q\), and take its unique signed rational root. Oddness removes independent sign choices. Clear denominators and gcd in the same way. No \(h^N\) root enumeration is needed.
 
-Vectors returned in an acquired arithmetic basis are first transported to the raw tag coordinates. Every accepted primitive direction is lifted through the original actual basis and evaluated in G. Its two signs minimize original q along that direction. The finite tests include all coordinates and their actual heights; no transformed tensor norm chooses the final original word.
+Vectors returned in an acquired arithmetic basis are first transported to the raw tag coordinates. Every accepted primitive direction is lifted through the original actual basis and evaluated in \(G\). Its two signs minimize original \(q\) along that direction. The finite tests include all coordinates and their actual heights; no transformed tensor norm chooses the final original word.
 
 ## 3. Field-product certificates descend to ordinary unit metrics
 
-This section proves why the artificial number-field dimension is unnecessary for the rational-family algorithm. Fix a dyadic n>=4, K=Q(zeta_(2n)), R=Z[zeta_(2n)], F=K^+, and tau=Tr_(K/Q)/n. The actual scalar extension is Gamma=R tensor_Z Lambda. It is not a saturation of the value image.
+This section proves why the artificial number-field dimension is unnecessary for the rational-family algorithm. Fix a dyadic \(n\ge 4\), \(K=\mathbb Q(\zeta_{2n})\), \(R=\mathbb Z[\zeta_{2n}]\), \(F=K^+\), and \(\tau=\operatorname{Tr}_{K/\mathbb Q}/n\). The actual scalar extension is \(\Gamma=R\otimes_{\mathbb Z}\Lambda\). It is not a saturation of the value image.
 
-Let h be a positive K-Hermitian form with integral ordinary form tau(h) on Gamma. For a nonzero rational tag w in Lambda suppose
+Let \(h\) be a positive \(K\)-Hermitian form with integral ordinary form \(\tau(h)\) on \(\Gamma\). For a nonzero rational tag \(w\in\Lambda\) suppose
 
-    product_(real embeddings sigma of F) h_sigma(w,w)<2.
+\[
+\prod_{\text{real embeddings }\sigma\text{ of }F}h_\sigma(w,w)<2.
+\]
 
-In an actual Z-basis of Lambda, all h_ij lie in R. Indeed integrality of all pairings after multiplying a basis vector by each r in R gives tau(r h_ij) integral; the normalized-trace dual of R is R, because its power basis is orthonormal. Put a=h(w,w). It lies in O_F and is totally positive. Its norm is the displayed product, a positive integer strictly below two, hence one. Therefore a is a unit. The form h/a remains positive and integral over R. Now define
+In an actual \(\mathbb Z\)-basis of \(\Lambda\), all \(h_{ij}\) lie in \(R\). Indeed integrality of all pairings after multiplying a basis vector by each \(r\in R\) gives \(\tau(rh_{ij})\) integral; the normalized-trace dual of \(R\) is \(R\), because its power basis is orthonormal. Put \(a=h(w,w)\). It lies in \(\mathcal O_F\) and is totally positive. Its norm is the displayed product, a positive integer strictly below two, hence one. Therefore \(a\) is a unit. The form \(h/a\) remains positive and integral over \(R\). Now define
 
-    Q(x,y)=tau(h(x,y)/a),  x,y in Lambda tensor Q.
+\[
+Q(x,y)=\tau(h(x,y)/a),\qquad x,y\in\Lambda\otimes\mathbb Q.
+\]
 
-This is rational, symmetric, positive definite and integral on Lambda, with Q(w,w)=1. The trace removes any imaginary skew part. Conversely any rational integral Q giving w unit norm extends by scalar multiplication to an integral marked metric on Gamma with local product one.
+This is rational, symmetric, positive definite and integral on \(\Lambda\), with \(Q(w,w)=1\). The trace removes any imaginary skew part. Conversely any rational integral \(Q\) giving \(w\) unit norm extends by scalar multiplication to an integral marked metric on \(\Gamma\) with local product one.
 
-If h=sum_i alpha_i M_i for a fixed rational symmetric dictionary M_i, then
+If \(h=\sum_i\alpha_i M_i\) for a fixed rational symmetric dictionary \(M_i\), then
 
-    Q=sum_i tau(alpha_i/a) M_i.
+\[
+Q=\sum_i\tau(\alpha_i/a)M_i.
+\]
 
-Thus descent preserves the homogeneous rational linear family. When the M_i are PSD and the alpha_i totally positive, the descended weights are positive rational. No bound on the unknown unit or its coordinates is required: descent proves an existence implication, while the separate rational metric search supplies and prices its own witness. It is not a trace estimate on the original h.
+Thus descent preserves the homogeneous rational linear family. When the \(M_i\) are PSD and the \(\alpha_i\) totally positive, the descended weights are positive rational. No bound on the unknown unit or its coordinates is required: descent proves an existence implication, while the separate rational metric search supplies and prices its own witness. It is not a trace estimate on the original \(h\).
 
 For the two-form coverage premise, this proves the exact equivalence between ordinary unit existence and field-product existence in its homogeneous cone. More general field-valued dictionaries can still require the marked-line machinery in the classical-foundations chapter. The simplification here must not be transferred beyond its stated rational-family hypotheses.
 
 ## 4. Why an ordinary unit is returned, even with sound incomplete outputs
 
-For a positive integral Gram on Lambda of rank P, each unit vector w spans a rank-one unimodular orthogonal summand: projection x->Q(x,w)w preserves Lambda, since all pairings are integral. Conversely every rank-one unimodular summand has exactly two unit generators.
+For a positive integral Gram on \(\Lambda\) of rank \(P\), each unit vector \(w\) spans a rank-one unimodular orthogonal summand: projection \(x\mapsto Q(x,w)w\) preserves \(\Lambda\), since all pairings are integral. Conversely every rank-one unimodular summand has exactly two unit generators.
 
-The primary integral-lattice algorithm has two relevant outputs. First, a Las Vegas quantum stage acquires P independent dual vectors of lengths at most 12P, at expected cost T(P,beta). Second, using that advice and epsilon, a uniform quantum stage returns pairwise orthogonal valid unimodular summands; with probability at least 1-epsilon these are all indecomposable unimodular summands. Select rank-one outputs and their two unit generators. There are at most 2P; every returned unit is valid even on an incomplete run. An omitted unit need not be detectable.
+The primary integral-lattice algorithm has two relevant outputs. First, a Las Vegas quantum stage acquires \(P\) independent dual vectors of lengths at most \(12P\), at expected cost \(T(P,\beta)\). Second, using that advice and \(\epsilon\), a uniform quantum stage returns pairwise orthogonal valid unimodular summands; with probability at least \(1-\epsilon\) these are all indecomposable unimodular summands. Select rank-one outputs and their two unit generators. There are at most \(2P\); every returned unit is valid even on an incomplete run. An omitted unit need not be detectable.
 
 The [classical chapter](CLASSICAL_FOUNDATIONS.md) proves the projection algebra, exact extraction, incomplete-list soundness and amplification. The [Gaussian chapter](GAUSSIAN_CLASS_STATE.md) supplies the actual finite class state and its preparation error. The [subgroup chapter](SUBGROUP_RECOVERY.md) constructs coherent conversion and generator recovery with explicit copy and error counts; the [integral decoder](INTEGRAL_DECODER.md) fixes their simultaneous parameters and proves strict half-radius decoding. The [Fourier/bootstrap chapter](DUAL_GAUSSIAN_BOOTSTRAP.md) proves the finite Fourier step and acquires short dual advice from the original Gram. These give a complete proof of Theorem A, including its quantum subroutine, rather than an HSP or Gaussian oracle substitution.
 
@@ -133,47 +145,59 @@ Allocate error across the finite metric bank and use fresh circuits. Unit tests,
 
 ## 5. An elementary finite bank hits every unit success in a two-form cone
 
-Let A and B be independent rational PSD forms on the actual lattice Lambda, with A+B positive definite. Generate the rational row lattice C from all pairs (A_ij,B_ij) in an actual basis of Lambda. A weight vector w=(u,v) gives an integral form exactly when w belongs to W=C^#, because integrality requires every bilinear Gram entry to be an integer. Rational normal forms acquire a basis of this full rank-two lattice.
+Let \(A\) and \(B\) be independent rational PSD forms on the actual lattice \(\Lambda\), with \(A+B\) positive definite. Generate the rational row lattice \(C\) from all pairs \((A_{ij},B_{ij})\) in an actual basis of \(\Lambda\). A weight vector \(w=(u,v)\) gives an integral form exactly when \(w\) belongs to \(W=C^\#\), because integrality requires every bilinear Gram entry to be an integer. Rational normal forms acquire a basis of this full rank-two lattice.
 
-Choose a positive integer D0 clearing the denominators of that basis, and put M=D0 W subset Z^2. This is the actual scaled weight lattice, not a saturation. Let Delta=[Z^2:M]. Its binary length is polynomial in the input size, although Delta itself need not be small. The adjugate identity gives Delta e_1,Delta e_2 in M.
+Choose a positive integer \(D_0\) clearing the denominators of that basis, and put \(M=D_0 W\subset\mathbb Z^2\). This is the actual scaled weight lattice, not a saturation. Let \(\Delta=[\mathbb Z^2:M]\). Its binary length is polynomial in the input size, although \(\Delta\) itself need not be small. The adjugate identity gives \(\Delta e_1,\Delta e_2\in M\).
 
-We construct a finite bank without knowing any successful weight or target. Partition the integer interval [1,Delta] into
+We construct a finite bank without knowing any successful weight or target. Partition the integer interval \([1,\Delta]\) into
 
-    I_j=[2^j,min(2^(j+1)-1,Delta)],  0<=j<=floor(log_2 Delta).
+\[
+I_j=[2^j,\min(2^{j+1}-1,\Delta)],\qquad 0\le j\le\lfloor\log_2\Delta\rfloor.
+\]
 
-For every rectangle I_i times I_j meeting M, acquire one actual point p in that intersection and include the metric Q_p=(p_1/D0)A+(p_2/D0)B. There are at most (1+floor(log_2 Delta))^2 metrics. They are positive definite and integral; their weight heights are polynomial in the written input.
+For every rectangle \(I_i\times I_j\) meeting \(M\), acquire one actual point \(p\) in that intersection and include the metric \(Q_p=(p_1/D_0)A+(p_2/D_0)B\). There are at most \((1+\lfloor\log_2\Delta\rfloor)^2\) metrics. They are positive definite and integral; their weight heights are polynomial in the written input.
 
-**Why the bank preserves every unit success simultaneously.** Suppose some positive w in W gives a nonzero v in Lambda squared norm one. Set z=D0 w in M. Reducing each z_i to the representative z_i' in {1,...,Delta} modulo Delta gives z' in M with 0<z_i'<=z_i. Since A(v,v),B(v,v)>=0, the corresponding metric has norm at most one on v. It is positive integral, so that norm is exactly one.
+**Why the bank preserves every unit success simultaneously.** Suppose some positive \(w\in W\) gives a nonzero \(v\in\Lambda\) squared norm one. Set \(z=D_0 w\in M\). Reducing each \(z_i\) to the representative \(z_i'\in\{1,\ldots,\Delta\}\) modulo \(\Delta\) gives \(z'\in M\) with \(0<z_i'\le z_i\). Since \(A(v,v),B(v,v)\ge 0\), the corresponding metric has norm at most one on \(v\). It is positive integral, so that norm is exactly one.
 
-Let p be the bank point in the dyadic rectangle containing z'. Each p_i<2z_i'. At least one of A(v,v),B(v,v) is positive because A+B is positive definite. Therefore
+Let \(p\) be the bank point in the dyadic rectangle containing \(z'\). Each \(p_i<2z_i'\). At least one of \(A(v,v),B(v,v)\) is positive because \(A+B\) is positive definite. Therefore
 
-    0<Q_p(v,v)<2 Q_(z'/D0)(v,v)=2.
+\[
+0<Q_p(v,v)<2Q_{z'/D_0}(v,v)=2.
+\]
 
-The left side is a positive integer, hence one. This proves simultaneous preservation for every successful nonzero lattice vector, including every tag. Neither the reductions of z nor the evaluations on v are performed by the algorithm; they prove that its target-independent bank works.
+The left side is a positive integer, hence one. This proves simultaneous preservation for every successful nonzero lattice vector, including every tag. Neither the reductions of \(z\) nor the evaluations on \(v\) are performed by the algorithm; they prove that its target-independent bank works.
 
-Here is an elementary exact construction of the points p. Write the integer column HNF of M as the basis (a,0),(b,c), with a,c>0 and 0<=b<a. Thus Delta=ac, and its points are (a s+b t,c t). For an integer rectangle [L1,U1] times [L2,U2], put
+Here is an elementary exact construction of the points \(p\). Write the integer column HNF of \(M\) as the basis \((a,0),(b,c)\), with \(a,c>0\) and \(0\le b<a\). Thus \(\Delta=ac\), and its points are \((a s+b t,c t)\). For an integer rectangle \([L_1,U_1]\times[L_2,U_2]\), put
 
-    t0=ceil(L2/c),  t1=floor(U2/c),  n=t1-t0+1.
+\[
+t_0=\lceil L_2/c\rceil,\qquad t_1=\lfloor U_2/c\rfloor,\qquad n=t_1-t_0+1.
+\]
 
-If n<=0 the rectangle is empty. Otherwise the number of its M-points is
+If \(n\le 0\) the rectangle is empty. Otherwise the number of its \(M\)-points is
 
-    F(n,a,-b,U1-b t0)-F(n,a,-b,L1-1-b t0),             (5.1)
+\[
+F(n,a,-b,U_1-b t_0)-F(n,a,-b,L_1-1-b t_0),\tag{5.1}
+\]
 
-where F(n,m,A,B)=sum_(i=0)^(n-1) floor((Ai+B)/m). This expression counts the allowed integers s separately for each t=t0+i. It is an exact integer count, not a lattice-volume approximation.
+where \(F(n,m,A,B)=\sum_{i=0}^{n-1}\lfloor(Ai+B)/m\rfloor\). This expression counts the allowed integers \(s\) separately for each \(t=t_0+i\). It is an exact integer count, not a lattice-volume approximation.
 
-For completeness, F is computed by a Euclidean recursion. For n=0 return zero. Write A=q_A m+A0 and B=q_B m+B0 with 0<=A0,B0<m, using mathematical floor division even when A or B is negative. Then
+For completeness, \(F\) is computed by a Euclidean recursion. For \(n=0\) return zero. Write \(A=q_A m+A_0\) and \(B=q_B m+B_0\) with \(0\le A_0,B_0<m\), using mathematical floor division even when \(A\) or \(B\) is negative. Then
 
-    F(n,m,A,B)=q_A n(n-1)/2+q_B n+F(n,m,A0,B0).
+\[
+F(n,m,A,B)=q_A n(n-1)/2+q_B n+F(n,m,A_0,B_0).
+\]
 
-The last term is zero if A0=0. Otherwise let Y=floor((A0(n-1)+B0)/m). Counting the integer levels y=1,...,Y under each column gives
+The last term is zero if \(A_0=0\). Otherwise let \(Y=\lfloor(A_0(n-1)+B_0)/m\rfloor\). Counting the integer levels \(y=1,\ldots,Y\) under each column gives
 
-    F(n,m,A0,B0)=nY-F(Y,A0,m,m-B0+A0-1).              (5.2)
+\[
+F(n,m,A_0,B_0)=nY-F(Y,A_0,m,m-B_0+A_0-1).\tag{5.2}
+\]
 
-Indeed the contribution of a fixed level y is n-ceil((my-B0)/A0). Summing these contributions is (5.2), with the new summation index y-1. The modulus has decreased from m to A0; after the next division the moduli follow the Euclidean algorithm. This proves termination in O(log(2m)) divisions. All counts and intermediate integers here have polynomial binary length; no loop runs over the numerical Delta or over all t.
+Indeed the contribution of a fixed level \(y\) is \(n-\lceil(my-B_0)/A_0\rceil\). Summing these contributions is (5.2), with the new summation index \(y-1\). The modulus has decreased from \(m\) to \(A_0\); after the next division the moduli follow the Euclidean algorithm. This proves termination in \(O(\log(2m))\) divisions. All counts and intermediate integers here have polynomial binary length; no loop runs over the numerical \(\Delta\) or over all \(t\).
 
-A positive count in (5.1) yields a witness by binary search on the integer t interval, retaining a half whose exact count is positive. After O(log(2Delta)) count calls, one t remains. The least integer x>=L1 satisfying x=b t mod a is then x=L1+((b t-L1) mod a), and positivity of the count ensures x<=U1. Return p=(x,c t). The HNF, all dyadic cells, each count recursion and every witness thus have polynomial written-bit cost. This replaces an integer-hull oracle by an explicit algorithm.
+A positive count in (5.1) yields a witness by binary search on the integer \(t\) interval, retaining a half whose exact count is positive. After \(O(\log(2\Delta))\) count calls, one \(t\) remains. The least integer \(x\ge L_1\) satisfying \(x\equiv b t\pmod a\) is then \(x=L_1+((b t-L_1)\bmod a)\), and positivity of the count ensures \(x\le U_1\). Return \(p=(x,c t)\). The HNF, all dyadic cells, each count recursion and every witness thus have polynomial written-bit cost. This replaces an integer-hull oracle by an explicit algorithm.
 
-If A and B are dependent, their positive combinations lie on the ray through Q0=A+B. If Q0 is positive definite, divide it by the rational gcd of all its bilinear Gram entries to obtain the primitive integral form on that ray. Every other positive integral form on the ray is a positive integer multiple of this one, so it alone preserves all unit successes. If A+B is singular, no positive combination is positive definite.
+If \(A\) and \(B\) are dependent, their positive combinations lie on the ray through \(Q_0=A+B\). If \(Q_0\) is positive definite, divide it by the rational gcd of all its bilinear Gram entries to obtain the primitive integral form on that ray. Every other positive integral form on the ray is a positive integer multiple of this one, so it alone preserves all unit successes. If \(A+B\) is singular, no positive combination is positive definite.
 
 Apply ordinary unit listing and the exact original-line reader to every bank metric. Under the coverage premise one original minimum has a unit tag for a cone, and hence for a bank metric. The completeness event supplies that tag, and the reader returns its original direction. Every accepted output is checked in the original lattice and metric; selecting the least original energy gives an original minimum. This proves the conditional recovery theorem without an integer-hull import. It does not prove that some source-derived cone succeeds on every input.
 

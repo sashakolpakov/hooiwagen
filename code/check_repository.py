@@ -113,10 +113,18 @@ def main():
     for item in crosswalk["label_crosswalk"]:
         if item["destination"] not in destinations:
             consolidation_errors.append({"missing_destination": item["destination"]})
+    # A Markdown equation indented as code survives Pandoc as a verbatim block.
+    # Numbered formulas have both mathematical notation and a right-hand label.
+    numbered_formula = re.compile(r"[=<>^_].*[ \t]{2,}\(\d+(?:\.\d+)*\)[ \t]*$", re.M)
     for title in configured["titles"]:
+        text = (ROOT / "manuscripts" / title["id"] / "main.tex").read_text()
+        for block in re.finditer(r"\\begin\{verbatim\}(.*?)\\end\{verbatim\}", text, re.S):
+            match = numbered_formula.search(block[1])
+            if match:
+                line = text.count("\n", 0, block.start(1) + match.start()) + 1
+                sprawl.append({"title": title["id"], "numbered_formula_in_verbatim": line})
         if title["id"] == "reference":
             continue
-        text = (ROOT / "manuscripts" / title["id"] / "main.tex").read_text()
         for target in re.findall(r"#nameddest=([^}]+)", text):
             if target not in destinations:
                 consolidation_errors.append({"title": title["id"], "missing_destination": target})

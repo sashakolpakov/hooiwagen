@@ -3,6 +3,9 @@ import re
 
 def format_tex(s):
  s=re.sub(r'([_^])(\\(?:mathbb|mathcal|mathsf|mathfrak|mathrm)\s+[A-Za-z])',r'\1{\2}',s)
+ # Use the font's bold italic Unicode letters for single bold vector symbols.
+ s=re.sub(r'\\boldsymbol\s*(?:\{([A-Za-z])\}|([A-Za-z])(?![A-Za-z]))',
+          lambda m:r'\symbfit{'+(m[1] or m[2])+'}',s)
  # Group argument-free math symbols used as scripts for unicode-math.
  symbols='triangle|star|bullet|circ|perp|top|bot|infty|ast|diamond|square|flat|sharp|times|pm|mp|oplus|otimes|dagger|ddagger'
  s=re.sub(r'([_^])(\\(?:'+symbols+r'))(?![A-Za-z])',r'\1{\2}',s)

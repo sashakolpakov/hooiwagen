@@ -33,7 +33,9 @@ def target(url):
 
 def prepare(name,number=None):
     text=(src/name).read_text()
-    text=text.replace('**Alexander Kolpakov — Advent 2026**','')
+    # The individual notes carry bylines. The collected volume credits its title page.
+    text=re.sub(r'\A(# [^\n]+\n)\n(?:\*\*)?Alexander Kolpakov — Advent 2026(?:\*\*)?\n',
+                r'\1',text,count=1)
     title=re.search(r'^# (.+)$',text,re.M).group(1)
     title=re.sub(r'^Chapter 34\.\s*','',title)
     if name=='INTRODUCTION.md': title='Introduction and theorem statements'
@@ -74,6 +76,8 @@ header.write_text(r'''
 \newunicodechar{□}{\ensuremath{\square}}
 \emergencystretch=4em
 \allowdisplaybreaks
+% This open-any digital edition starts the body directly after the contents.
+\let\cleardoublepage\clearpage
 \AtBeginDocument{\hypersetup{breaklinks=true}}
 ''')
 tex=out/'integral-metrics-and-exact-lattice-readout.tex'

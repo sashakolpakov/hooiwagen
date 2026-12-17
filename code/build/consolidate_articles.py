@@ -59,6 +59,8 @@ def focused_article(text, title_id, config):
             "the two input matrices and ends with the complete list of shortest vectors.")
         destination = "ref:cyclotomic-filters"
     else:
+        # The preserved Quantum source also printed its author in the running head.
+        text = text.replace(r"\fancyhead[R]{\small Alexander Kolpakov}", "", 1)
         destination = "ref:decoding-theory"
 
     note = (r"\par\smallskip\noindent Related material appears in "

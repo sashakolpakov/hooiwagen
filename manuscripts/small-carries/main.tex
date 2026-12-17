@@ -60,6 +60,51 @@ SoCG 2017, 22:1--22:15. \href{https://doi.org/10.4230/LIPIcs.SoCG.2017.22}{Artic
 \newcommand{\paperbyline}{Alexander Kolpakov — Advent 2026}
 \hypersetup{pdftitle={Small Carries, Large Moduli},pdfauthor={\paperauthor}}
 % Six-title focused-article destinations.
+% Shared typography for the six standalone editions.
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage{newpxtext,newpxmath}
+\else
+  \setmathfont{texgyrepagella-math.otf}
+\fi
+\usepackage{xcolor}
+\definecolor{PublicationLink}{HTML}{154B64}
+\hypersetup{colorlinks=true,allcolors=PublicationLink}
+\geometry{textwidth=6.25in,top=0.95in,bottom=1in}
+\usepackage{titlesec}
+\titleformat{\section}{\normalfont\Large\bfseries\raggedright}{\thesection}{.65em}{}
+\titleformat{\subsection}{\normalfont\large\bfseries\raggedright}{\thesubsection}{.65em}{}
+\titlespacing*{\section}{0pt}{2.6ex plus .6ex minus .3ex}{.9ex plus .2ex}
+\titlespacing*{\subsection}{0pt}{1.9ex plus .4ex minus .2ex}{.6ex plus .2ex}
+\makeatletter
+\@ifclassloaded{book}{%
+  \usepackage{fancyhdr}%
+  \pagestyle{fancy}\fancyhf{}%
+  \fancyhead[LE,RO]{\small\thepage}%
+  \fancyhead[RE]{\small\itshape\nouppercase{\leftmark}}%
+  \fancyhead[LO]{\small\itshape\nouppercase{\rightmark}}%
+  \renewcommand{\chaptermark}[1]{\markboth{#1}{}}%
+  \renewcommand{\sectionmark}[1]{\markright{#1}}%
+  \renewcommand{\headrulewidth}{0pt}%
+  \setlength{\headheight}{14pt}%
+  \titleformat{\chapter}[hang]{\normalfont\huge\bfseries\raggedright}{\thechapter}{.65em}{}%
+  \titlespacing*{\chapter}{0pt}{1.25\baselineskip}{1.15\baselineskip}%
+}{}
+\makeatother
+\linespread{1.035}
+\renewcommand{\arraystretch}{1.08}
+\raggedbottom
+\emergencystretch=4em
+\widowpenalty=8000
+\clubpenalty=8000
+\AtBeginDocument{%
+  \setlength{\parindent}{1.15em}%
+  \setlength{\parskip}{0pt plus .4pt}%
+  \setlength{\abovedisplayskip}{8pt plus 3pt minus 3pt}%
+  \setlength{\belowdisplayskip}{8pt plus 3pt minus 3pt}%
+  \setlength{\abovedisplayshortskip}{3pt plus 2pt}%
+  \setlength{\belowdisplayshortskip}{5pt plus 2pt minus 2pt}%
+}
 \begin{document}
 \begin{center}
 {\LARGE\bfseries Small Carries, Large Moduli\par}
@@ -1477,8 +1522,9 @@ in squared length and 29.46\% in length. A search from the organizer
 basis took 739.31 CPU seconds through its 192-row reduction and stock
 sieve readout. Correcting pairs from its terminal database took a further
 30.94 GPU seconds. Re-emitting that database for the experiment cost
-60.52 native CPU seconds. The seed-one sieve alone reached 284,528,569
-in 749.17 CPU seconds. Global optimality remains open.
+60.52 native CPU seconds. On seed one the final sieve returned 284,528,569
+between 45.47 and 63.20 native CPU seconds. The required stages took
+749.17 CPU seconds, or 968.69 including three earlier diagnostic runs. Global optimality remains open.
 
 A shorter schedule starting from the two organizer bases first beat
 601,161,490 in 160.01 and 147.92 CPU seconds (586.86 and 497.42 seconds
@@ -2161,8 +2207,12 @@ the field span with the organizer ideal.
 
 A progressive sieve on a rank-107 prefix at rank 512, and weighted
 reduction in an overlapping packet section at rank 1,024, returned
-original words of squared lengths $2{,}251{,}919{,}840{,}742$ and
-$30{,}451{,}683{,}901{,}498{,}891{,}801{,}671$.
+original words of squared lengths
+\[
+  2{,}251{,}919{,}840{,}742
+  \qquad\text{and}\qquad
+  30{,}451{,}683{,}901{,}498{,}891{,}801{,}671.
+\]
 For each word $x$, the full-rank principal ideal $xR$ has exactly
 its $2n$ signed rotations at the minimum. To check this, rotate a
 largest coefficient of a multiplier to the last position and make it
@@ -2265,6 +2315,9 @@ and cap, our two search forms and complete enumeration cost 20.42 CPU seconds.
 The ordinary fixed-radius counter in \texttt{fplll} 5.5.0 and both
 PARI/GP 2.17.4 \texttt{qfminim} modes each reached 120 CPU seconds
 before completion. At squared cap 2,000,000 the second test cut visits from 22,177,556 to 179,000.
+At rank 60, conductor 93, seed 22, a complete search from a stock-prepared
+basis and supplied cap certified a squared minimum of 3,878,118 in
+990.65 worker CPU seconds. Only a vector and its negative attained it.
 At rank 54 on seed zero the conductors 81 and 162 have different squared minima,
 3,750,700 and 3,765,423, each again attained by just two signs.
 \href{https://github.com/sashakolpakov/hooiwagen/blob/main/code/experiments/coefficient-prime-panels/darmstadt/benchmarks/non-dyadic/README.md}{Six organizer files, signed words and complete replay.}
@@ -2274,14 +2327,18 @@ was 3,612,681 (rounded length 1,901, below the listed rank-54 SVP score
 of 1,937 on 17 December). Including input generation, the stock sieve
 found that witness in 1.19 CPU seconds and a separate run proved it minimal
 in 50.87 CPU seconds. Including the seven preceding seeds, the respective
-costs were 12.06 and 349.92 CPU seconds.
+costs were 12.06 and 349.92 CPU seconds. A Hooiwagen run selected after
+earlier trials recovered the same squared length in 3.56 CPU seconds,
+including preparation, before reaching its visit limit.
 
-The 16:33 UTC review on 17 December 2026 recorded eight unsubmitted vectors
-obtained from organizer bases with Hooiwagen alone. Five met the SVP cutoff
-and three the Approx-SVP cutoff. Four would fill vacant dimensions in their respective
-halls and four were shorter than the listed leaders in their dimensions.
-On two of the five SVP inputs, the certified minimum was strictly below
-the candidate's squared length.
+Against the organizer standings captured at 20:47 UTC on 17 December 2026,
+the registry held 60 unsubmitted entries obtained from organizer bases
+using Hooiwagen alone. In SVP, six would replace dimension leaders and
+three would fill vacancies. In Approx-SVP, 14 would replace leaders and
+37 would fill vacancies. The selected SVP entries at ranks 52 and 54
+attained independently certified minima. The rank-56 SVP and rank-52
+Approx-SVP entries exceeded the certified minima on their inputs.
+\href{https://github.com/sashakolpakov/hooiwagen/blob/14d352f08cb0f4390c14c51ddeebee3a3bac2c3b/code/experiments/coefficient-prime-panels/darmstadt/submissions/WHOLE-LIST.md}{Dated hall registry and signed entries.}
 
 For a general conductor, the same orbit can be priced using polynomial
 multiplication. Write $C(z)=z^n\Phi_m(1/z)=\sum_{j=0}^n c_jz^j$,
