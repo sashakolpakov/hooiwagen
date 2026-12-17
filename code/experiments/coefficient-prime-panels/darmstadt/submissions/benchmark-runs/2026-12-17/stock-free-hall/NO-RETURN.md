@@ -205,10 +205,15 @@ experiment. The separate certified-minimum record predates this run.
 The unchanged published-basis control was also allowed 20 billion
 visits. It stopped at its node guard after 938.61 worker CPU seconds
 and 2,215.01 elapsed seconds, with only the zero coefficient leaf.
+An 80-billion-visit repeat on the same prepared basis and squared
+cutoff also stopped at its node guard and returned only zero. That
+worker took 4,189.51 CPU seconds. The certified word remains inside
+the radius of both searches.
 This comparison isolates a practical change of search method while
 the target HNF and squared cutoff stay fixed. The published control
 starts on an already prepared frame. The measured 3.561-second
 acquisition includes its own preparation.
+[Measured trial records](../hooiwagen-closed-ball.csv)
 
 An exact suffix split preserves the search. Fix the suffix coefficients,
 subtract their integer triangular costs from the remaining budget,

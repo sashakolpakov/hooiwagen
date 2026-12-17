@@ -110,6 +110,7 @@ witnesses under the entry cutoffs.
 | 332 / 501 / 0 | Approx-SVP | 84,959,992,689 | cutoff 115,561,447,123 | Vacancy fill |
 | 342 / 361 / 0 | Approx-SVP | 76,324,354,398 | cutoff 122,570,902,094 | Vacancy fill |
 | 344 / 519 / 0 | Approx-SVP | 73,738,582,107 | cutoff 123,866,644,974 | Vacancy fill |
+| 346 / 347 / 0 | Approx-SVP | 118,148,795,770 | cutoff 125,321,425,997 | Vacancy fill |
 | 348 / 349 / 0 | Approx-SVP | 94,082,007,191 | cutoff 126,563,606,025 | Vacancy fill |
 | 352 / 353 / 0 | Approx-SVP | 91,162,723,313 | cutoff 129,796,705,046 | Vacancy fill |
 | 356 / 537 / 0 | Approx-SVP | 127,983,758,168 | cutoff 132,708,302,918 | Vacancy fill |
@@ -118,6 +119,11 @@ witnesses under the entry cutoffs.
 | 368 / 705 / 0 | Approx-SVP | 130,014,504,433 | cutoff 141,981,101,313 | Vacancy fill |
 | 380 / 573 / 0 | Approx-SVP | 141,492,654,430 | cutoff 151,242,873,387 | Vacancy fill |
 | 382 / 383 / 0 | Approx-SVP | 152,539,995,473 | cutoff 152,919,286,782 | Vacancy fill |
+
+Rank 346 qualified on the original 282-coordinate frame during the
+first width-56 tour, 135.83 CPU seconds into the selected acquisition
+chain. The observed worker recorded the qualifier 3.18 CPU seconds
+into that tour schedule. [Rank-346 replay](rank346-347-0-observed/verified.json)
 
 The rank-368, rank-380 and rank-382 runs retained a qualifying physical
 snapshot and stopped their workers after checking the complete snapshot
