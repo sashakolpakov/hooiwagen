@@ -1,6 +1,8 @@
 rank,idx,seed,hnf_sha256,source_url,observed_utc
 4,8,0,86e949155acba53661f58da1f040ef905b39ec1dedbe1ba3ec0a0e69c7c03216,https://www.latticechallenge.org/ideallattice-challenge/generator.php,2026-12-17T14:17:24+00:00
 4,8,1,60cb77fd80ab9368f73efa9179f4ee78d492961c95037e51535ea94f84ec10d0,https://www.latticechallenge.org/ideallattice-challenge/generator.php,2026-12-17T14:17:24+00:00
+4,8,2,eb99145f2d6ecb386aead52b5f85fc26f60ea4971c6bd07f0377f1c4cb192320,https://www.latticechallenge.org/ideallattice-challenge/generator.php,2026-12-17T15:53:51.558001+00:00
+4,8,3,02e25e934585d44448314507ff6a3d016a0c23d86457d80b9564b0988c140999,https://www.latticechallenge.org/ideallattice-challenge/generator.php,2026-12-17T15:53:51.943755+00:00
 16,32,0,c1b428171dacd7306a2ae19e99d574fc89e30707ad439eab5032e7db2c3c03ea,https://www.latticechallenge.org/ideallattice-challenge/generator.php,2026-12-17T14:17:25+00:00
 16,32,1,2a6f21a43fac3659ddc75a0d0c629e6b34dd0576c6be8de409c599801e88dc93,https://www.latticechallenge.org/ideallattice-challenge/generator.php,2026-12-17T14:17:25+00:00
 16,32,2,0b5f0288a1a516a6d5cce47e40b589fd9e037094f8d478cdebd3c0f4befb5177,https://www.latticechallenge.org/ideallattice-challenge/generator.php,2026-12-17T14:17:26+00:00

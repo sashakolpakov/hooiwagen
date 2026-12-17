@@ -1,18 +1,15 @@
 # Darmstadt entry index
 
-[Hooiwagen entries](HOOIWAGEN-ENTRIES.csv) · [Whole-list assessment](WHOLE-LIST.md) · [Every posting](ALL-POSTINGS.csv) · [Vacancies and replacements](HALL-DIMENSIONS.csv)
+[End-to-end Hooiwagen queue](STRICT-CAMPAIGN.csv) · [Historical method comparisons](HOOIWAGEN-ENTRIES.csv) · [Whole-list assessment](WHOLE-LIST.md) · [Every posting](ALL-POSTINGS.csv) · [Vacancies and replacements](HALL-DIMENSIONS.csv)
 
-6300 distinct signed vectors on 333 organizer inputs. 749 public organizer posting observations across 2 archived snapshots. 0 manual submission status events recorded.
+6323 distinct signed vectors on 335 organizer inputs. 749 public organizer posting observations across 2 archived snapshots. 0 manual submission status events recorded.
 
-## Manual Approx-SVP package
+## End-to-end Hooiwagen Approx-SVP package
 
 | Rank | Index | Seed | Squared length | Largest eligible integer | Matched Approx-SVP listing | Signed vector |
 |---:|---:|---:|---:|---:|---|---|
-| 512 | 1024 | 1 | 227,078,884,453 | 274,583,112,094 | [Listed](https://www.latticechallenge.org/ideallattice-challenge/solution.php?id=25&filename=alphasvphalloffame.txt) · Alexander Kolpakov · 2026-12-17 | [Form text](vectors/1024-1/227078884453-59c182821294393c.txt) |
-| 256 | 512 | 1 | 284,528,569 | 68,618,694,035 | [Listed](https://www.latticechallenge.org/ideallattice-challenge/solution.php?id=87&filename=alphasvphalloffame.txt) · Alexander Kolpakov · 2026-12-17 | [Form text](vectors/512-1/284528569-ab157b5d3267ab5a.txt) |
-| 128 | 256 | 1 | 13,293,838 | 17,003,922,681 | No exact signed match in archived Approx-SVP postings | [Form text](vectors/256-1/13293838-c5d190043d36e896.txt) |
 
-## Credited organizer review queue
+## Historical entries with designated halls
 
 53 signed entries with a target hall and source attribution.
 
@@ -72,14 +69,16 @@
 | SVP | 128 | 510 | 0 | 8,203,641 | Public source: Renya Hashimoto, Yuntao Wang. Transformation: Hooiwagen. [Source](https://www.latticechallenge.org/ideallattice-challenge/solution.php?id=39&filename=svphalloffame.txt) | [Vector](vectors/510-0/8203641-41b5db182fe48e93.txt) |
 | SVP | 160 | 187 | 0 | 10,565,533 | Public source: Leizhang Wang, Yuntao Wang, Baocang Wang. Transformation: Hooiwagen. [Source](https://www.latticechallenge.org/ideallattice-challenge/solution.php?id=9&filename=svphalloffame.txt) | [Vector](vectors/187-0/10565533-ac99a518c9c53021.txt) |
 
-## Inventory by organizer input
+## Historical inventory by organizer input
 
-The shortest archived vector can be a credited reference or an above-cutoff research result. The project candidate column requires verified membership, an eligible squared length and documented attribution.
+The shortest archived vector can be a credited reference or an above-cutoff research result. The designated result column applies the historical producer labels and input cutoff. The end-to-end queue has its own acquisition review.
 
-| Rank | Index | Seed | Signed vectors | Shortest archived | Best eligible project candidate |
+| Rank | Index | Seed | Signed vectors | Shortest archived | Best historically designated result |
 |---:|---:|---:|---:|---:|---:|
-| 4 | 8 | 0 | 1 | [1,284,641](vectors/8-0/1284641-cb02fb1abec64df8.txt) | — |
+| 4 | 8 | 0 | 8 | [1,284,641](vectors/8-0/1284641-5c79218ca10cecf6.txt) | — |
 | 4 | 8 | 1 | 1 | [1,363,547](vectors/8-1/1363547-a32b0946e175bbfd.txt) | — |
+| 4 | 8 | 2 | 8 | [827,621](vectors/8-2/827621-2053dd4b1070370e.txt) | — |
+| 4 | 8 | 3 | 8 | [778,933](vectors/8-3/778933-529567582b2d0a74.txt) | — |
 | 16 | 32 | 0 | 32 | [1,711,513](vectors/32-0/1711513-9c71a77c2dfb7ae0.txt) | — |
 | 16 | 32 | 1 | 1 | [1,810,804](vectors/32-1/1810804-29388e2d51395523.txt) | — |
 | 16 | 32 | 2 | 1 | [1,676,248](vectors/32-2/1676248-0d529a8c3b907470.txt) | — |
@@ -412,4 +411,4 @@ The shortest archived vector can be a credited reference or an above-cutoff rese
 | 1024 | 2048 | 0 | 142 | [33,715,925,071,433,049,071](vectors/2048-0/33715925071433049071-a6f336c94ed9fa05.txt) | — |
 | 1024 | 2048 | 1 | 130 | [33,272,215,304,152,020,619](vectors/2048-1/33272215304152020619-078639fa6345a0d7.txt) | — |
 
-[All-run project review package](Darmstadt-Review.zip) · [Comparison with archived standings](STANDINGS.md) · [All signed entries and source observations](catalog.jsonl) · [SQLite database](entries.sqlite3) · [Usage and verification](README.md)
+[End-to-end Hooiwagen review package](Darmstadt-Review.zip) · [Comparison with archived standings](STANDINGS.md) · [All signed entries and source observations](catalog.jsonl) · [SQLite database](entries.sqlite3) · [Usage and verification](README.md)

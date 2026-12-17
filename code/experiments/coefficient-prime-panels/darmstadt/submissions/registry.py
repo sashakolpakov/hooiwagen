@@ -2,7 +2,7 @@
 """Repository-backed registry of signed Darmstadt benchmark results."""
 import argparse
 from collections import Counter
-from contextlib import contextmanager
+from contextlib import closing, contextmanager
 from datetime import datetime
 import fcntl
 import gzip
@@ -316,6 +316,8 @@ def make_database(home,rows,events,postings,captures,review,project_entrants):
     from credited_review import build, write_credited_archive
     from exact_length_ties import add_witnesses, slot_csv
     from hall_assessment import add_assessment, csv_report, summary_report
+    from strict_campaign import add_strict_campaign
+    from reader_intake import add_reader_intake
     from local_standings import add_local_standings
     from method_credit import classify_entries, method_candidates, write_method_credit
     fd,name = tempfile.mkstemp(dir=home,suffix='.sqlite.tmp')
@@ -372,12 +374,28 @@ def make_database(home,rows,events,postings,captures,review,project_entrants):
             add_local_standings(db, review, credited_manifest['entries'], credits, native, project_entrants)
             db.row_factory = sqlite3.Row
             add_witnesses(home, db, rows)
+            add_strict_campaign(db, home, rows)
+            add_reader_intake(db, home)
             db.row_factory = None
             ties, _ = slot_csv(db.execute('SELECT * FROM exact_length_witnesses'))
             local = csv_report(db, 'local_standings', 'rank DESC,hall')
             method_entries = csv_report(db, 'hooiwagen_entries', 'rank DESC,hall')
-            dimensions = csv_report(db, 'dimension_standings', 'hall,rank')
-            comparisons = csv_report(db, 'posting_standings', 'hall,position')
+            strict_entries = csv_report(db, 'strict_pending', 'rank DESC,hall')
+            db.execute("""CREATE VIEW dimension_campaign_standings AS
+                SELECT d.*, s.reviewed_qualifiers AS strict_reviewed_qualifiers,
+                       s.pending_entry_id AS strict_pending_entry_id, s.pending_q AS strict_pending_q,
+                       s.pending_score AS strict_pending_score, s.pending_comparison AS strict_pending_comparison,
+                       r.fixtures AS reader_inputs, r.row_calls AS reader_actual_calls,
+                       r.preflight_rows AS reader_preflight_only_rows,
+                       r.completed_row_calls AS reader_completed_calls, r.output_count AS reader_signed_outputs
+                FROM dimension_standings d JOIN strict_slot_status s USING(hall,rank)
+                JOIN reader_slot_coverage r USING(hall,rank)""")
+            dimensions = csv_report(db, 'dimension_campaign_standings', 'hall,rank')
+            db.execute("""CREATE VIEW posting_campaign_standings AS
+                SELECT p.*, r.status AS reader_input_status, r.row_calls AS reader_actual_calls,
+                       r.completed_row_calls AS reader_completed_calls, r.output_count AS reader_signed_outputs
+                FROM posting_standings p JOIN reader_posting_coverage r USING(hall,position)""")
+            comparisons = csv_report(db, 'posting_campaign_standings', 'hall,position')
             generated = csv_report(db, 'generator_standings', 'rank DESC,hall')
             assessment = summary_report(db, captures)
             db.commit()
@@ -386,6 +404,7 @@ def make_database(home,rows,events,postings,captures,review,project_entrants):
         atomic(home/DATABASE,Path(name).read_bytes())
         atomic(home/'LOCAL-STANDINGS.csv', local)
         atomic(home/'HOOIWAGEN-ENTRIES.csv', method_entries)
+        atomic(home/'STRICT-CAMPAIGN.csv', strict_entries)
         write_method_credit(home, credits)
         write_credited_archive(home, credited_files)
         atomic(home/'HALL-DIMENSIONS.csv', dimensions)
@@ -417,12 +436,12 @@ def report(home,rows,selected,events,postings):
     manual = sum(e['status']!='listed' for e in events)
     captures = len({p['snapshot_sha'] for p in postings})
     lines = ['# Darmstadt entry index','',
-             '[Hooiwagen entries](HOOIWAGEN-ENTRIES.csv) · [Whole-list assessment](WHOLE-LIST.md) · [Every posting](ALL-POSTINGS.csv) · '
+             '[End-to-end Hooiwagen queue](STRICT-CAMPAIGN.csv) · [Historical method comparisons](HOOIWAGEN-ENTRIES.csv) · [Whole-list assessment](WHOLE-LIST.md) · [Every posting](ALL-POSTINGS.csv) · '
              '[Vacancies and replacements](HALL-DIMENSIONS.csv)','',
              f'{len(rows)} distinct signed vectors on {len(groups)} organizer inputs. '
              f"{len(postings)} public organizer posting observations across {captures} archived snapshot{'s' if captures!=1 else ''}. "
              f'{manual} manual submission status events recorded.','',
-             '## Manual Approx-SVP package','',
+             '## End-to-end Hooiwagen Approx-SVP package','',
              '| Rank | Index | Seed | Squared length | Largest eligible integer | Matched Approx-SVP listing | Signed vector |',
              '|---:|---:|---:|---:|---:|---|---|']
     for r in selected:
@@ -433,16 +452,16 @@ def report(home,rows,selected,events,postings):
         else:
             status = 'No exact signed match in archived Approx-SVP postings'
         lines.append(f"| {r['rank']} | {r['index']} | {r['seed']} | {int(r['q']):,} | {int(r['cutoff']):,} | {status} | [Form text]({vecfile(r)}) |")
-    lines.extend(['','## Credited organizer review queue','',
+    lines.extend(['','## Historical entries with designated halls','',
                   f'{len(queue)} signed entries with a target hall and source attribution.','',
                   '| Target hall | Rank | Index | Seed | Squared length | Attribution | Signed vector |',
                   '|---|---:|---:|---:|---:|---|---|'])
     for (hall,rank,index,seed,_), (r,credits) in sorted(queue.items()):
         lines.append(f"| {cell(hall)} | {rank} | {index} | {seed} | {int(r['q']):,} | {' / '.join(sorted(credits))} | [Vector]({vecfile(r)}) |")
-    lines.extend(['','## Inventory by organizer input','',
+    lines.extend(['','## Historical inventory by organizer input','',
                   'The shortest archived vector can be a credited reference or an above-cutoff research result. '
-                  'The project candidate column requires verified membership, an eligible squared length and documented attribution.','',
-                  '| Rank | Index | Seed | Signed vectors | Shortest archived | Best eligible project candidate |',
+                  'The designated result column applies the historical producer labels and input cutoff. The end-to-end queue has its own acquisition review.','',
+                  '| Rank | Index | Seed | Signed vectors | Shortest archived | Best historically designated result |',
                   '|---:|---:|---:|---:|---:|---:|'])
     for (rank,index,seed),bank in sorted(groups.items()):
         best = min(bank,key=lambda r:(int(r['q']),r['id']))
@@ -450,7 +469,7 @@ def report(home,rows,selected,events,postings):
         item = min(qualified,key=lambda r:(int(r['q']),r['id'])) if qualified else None
         link = lambda r:f"[{int(r['q']):,}]({vecfile(r)})"
         lines.append(f'| {rank} | {index} | {seed} | {len(bank)} | {link(best)} | {link(item) if item else "—"} |')
-    lines.extend(['','[All-run project review package](Darmstadt-Review.zip) · [Comparison with archived standings](STANDINGS.md) · [All signed entries and source observations](catalog.jsonl) · [SQLite database](entries.sqlite3) · [Usage and verification](README.md)',''])
+    lines.extend(['','[End-to-end Hooiwagen review package](Darmstadt-Review.zip) · [Comparison with archived standings](STANDINGS.md) · [All signed entries and source observations](catalog.jsonl) · [SQLite database](entries.sqlite3) · [Usage and verification](README.md)',''])
     atomic(home/'INDEX.md','\n'.join(lines).encode())
 
 
@@ -513,6 +532,29 @@ def pending_review(home, rows, selected, captures, postings, events):
     return list(pending.values())
 
 
+def strict_review_rows(home, rows):
+    """Build each pending form from the observation whose full acquisition was reviewed."""
+    from strict_campaign import strict_observation
+    by_id = {r['id']: r for r in rows}
+    with closing(sqlite3.connect((home/DATABASE).resolve().as_uri()+'?mode=ro', uri=True)) as db:
+        db.row_factory = sqlite3.Row
+        selected = db.execute("""SELECT s.*, d.public_q, d.public_score, c.snapshot_sha, c.observed
+            FROM strict_pending s JOIN dimension_opportunities d USING(hall,rank)
+            JOIN active_captures c USING(hall) ORDER BY s.rank DESC,s.hall""")
+        result = []
+        for slot in selected:
+            r = by_id[slot['entry_id']]
+            obs = strict_observation(r, slot['source_sha'])
+            note = obs.get('form_note') or f"{obs['method']} {obs['attribution']} Squared norm {r['q']}."
+            result.append({**r, **obs, 'note': note, 'observed': slot['observed'],
+                           'hall': slot['hall'], 'snapshot_sha': slot['snapshot_sha'],
+                           'best_q': slot['public_q'], 'best_score': slot['public_score'],
+                           'comparison': slot['comparison'], 'vector_text': (home/vecfile(r)).read_text(),
+                           'evidence_note': f"{obs['note']}\nAcquisition review: {slot['reason']}\n"
+                                            f"Supporting SHA-256: {slot['supporting_sha']}"})
+        return result
+
+
 def standings_report(home, rows, selected, captures, postings):
     def comparison(pool, q, score):
         if not pool:
@@ -528,7 +570,7 @@ def standings_report(home, rows, selected, captures, postings):
                 f"({result(q, public_q)} q, {result(score, best_score['score'])} score)")
 
     latest = latest_postings(captures, postings)
-    lines = ['# Darmstadt standings comparison', '', '[Verified Hooiwagen entries](HOOIWAGEN-ENTRIES.csv) · [All-run project review package](Darmstadt-Review.zip)', '',
+    lines = ['# Historical Darmstadt standings comparison', '', '[Historical method comparisons](HOOIWAGEN-ENTRIES.csv) · [End-to-end Hooiwagen review package](Darmstadt-Review.zip)', '',
              'Each public comparison uses the lowest exact squared length (q) and lowest displayed '
              'score in the indicated hall at its latest archived capture. A local score is the Euclidean '
              'length rounded to the nearest integer. Lower, equal and higher describe the local result. '
@@ -585,7 +627,6 @@ def standings_report(home, rows, selected, captures, postings):
 
 def refresh(home):
     from alternate_inputs import write_alternates
-    from certified_minima import export_certified_minima
     from exporter import export_kit, export_review_kit
     rows = load_rows(home/LEDGER)
     from campaign import posting_events
@@ -629,22 +670,16 @@ def refresh(home):
     atomic(home/EVENTS,row_bytes(events))
     policy = json.loads((home/POLICY).read_text())
     selected = selections(rows,policy)
-    data = []
-    for r in selected:
-        history = [e for e in events if e['id']==r['id'] and e['hall']=='Approx-SVP']
-        status = (history[-1]['status']+' | '+history[-1]['recorded']) if history else 'no matched posting recorded'
-        chosen = candidate(r)
-        data.append(dict(r,**{**chosen,'note':chosen.get('form_note') or chosen['note']},
-                         organizer_status=status,vector_text=(home/vecfile(r)).read_text()))
-    export_kit(data,home/'ready',home/'Darmstadt-Approx-SVP.zip')
-    pending = pending_review(home, rows, selected, captures, postings, events)
+    historical = pending_review(home, rows, selected, captures, postings, events)
+    make_database(home,rows,events,postings,captures,historical,policy.get('project_entrants', []))
+    pending = strict_review_rows(home, rows)
+    approx = [r for r in pending if r['hall']=='Approx-SVP']
+    export_kit(approx,home/'ready',home/'Darmstadt-Approx-SVP.zip')
     export_review_kit(pending, home/'Darmstadt-Review.zip')
-    make_database(home,rows,events,postings,captures,pending,policy.get('project_entrants', []))
-    export_certified_minima(home)
     write_alternates(home)
-    report(home,rows,selected,events,postings)
+    report(home,rows,approx,events,postings)
     standings_report(home, rows, selected, captures, postings)
-    return rows,selected
+    return rows,pending
 
 
 def documents(paths):
@@ -690,9 +725,11 @@ def main():
     standings = cmds.add_parser('sync-standings',help='import dated public listings and check their signed vectors against registered inputs')
     standings.add_argument('folder',type=Path)
     standings.add_argument('--fixture-dir',type=Path,help='directory of organizer ideallatticedim{rank}index{index}seed{seed}.txt files')
-    cmds.add_parser('rebuild',help='verify the archive and regenerate all derived views')
+    cmds.add_parser('rebuild',help='verify the hall archive and regenerate its standings and review kits')
+    cmds.add_parser('rebuild-minima',help='rebuild the separate certified-minima database from its proof archive')
+    cmds.add_parser('verify-minima',help='verify the separate certified-minima database and its proof archive')
     cmds.add_parser('verify',help='replay all exact HNF, norm, cutoff and file checks')
-    cmds.add_parser('queue',help='show the shortest designated candidate by hall and dimension')
+    cmds.add_parser('queue',help='show pending end-to-end Hooiwagen entries by hall and dimension')
     show = cmds.add_parser('list',help='list signed vector history')
     for key in ('rank','index','seed'):
         show.add_argument('--'+key,type=int)
@@ -713,6 +750,15 @@ def main():
             pass
         return
     with exclusive(home):
+        if args.cmd in ('rebuild-minima', 'verify-minima'):
+            from certified_minima import export_certified_minima, verify_certified_minima
+            if args.cmd == 'rebuild-minima':
+                counts = export_certified_minima(home)
+                print(f"Rebuilt the certified-minima database for {counts['inputs']} fixtures.")
+            else:
+                counts = verify_certified_minima(home)
+                print(f"Verified full-input minimum certificates on {counts['inputs']} fixtures.")
+            return
         if args.cmd == 'add':
             source = args.file.resolve()
             doc = dict(index=args.index,seed=args.seed,method=args.method,attribution=args.attribution,
@@ -804,17 +850,10 @@ def main():
             if args.cmd == 'rebuild':
                 refresh(home)
             print(f'Verified {len(rows)} distinct signed vectors against {n} complete organizer HNFs.')
-            if args.cmd == 'verify' and ((home/'certified-minima').exists() or (home/'certified-minima.sqlite3').exists()):
-                from certified_minima import verify_certified_minima
-                counts = verify_certified_minima(home)
-                print(f"Verified full-input minimum certificates on {counts['inputs']} fixtures.")
         elif args.cmd == 'queue':
-            chosen = queue_choices(rows, selections(rows,json.loads((home/POLICY).read_text())))
-            events = load_rows(home/EVENTS)
-            print('hall\trank\tindex\tseed\tsquared_length\trecorded_status\tvector')
-            for (rank,hall),r in sorted(chosen.items()):
-                history = [e['status'] for e in events if e['id']==r['id'] and e['hall']==hall]
-                print(hall,rank,r['index'],r['seed'],r['q'],history[-1] if history else 'unrecorded',vecfile(r),sep='\t')
+            print('hall\trank\tindex\tseed\tsquared_length\tacquisition_source_sha256\tvector')
+            for r in strict_review_rows(home, rows):
+                print(r['hall'],r['rank'],r['index'],r['seed'],r['q'],r['source_sha'],vecfile(r),sep='\t')
         elif args.cmd == 'list':
             print('rank\tindex\tseed\tsquared_length\tmeets_approx\tdisposition\tentry_id')
             for r in rows:

@@ -1,6 +1,6 @@
-# Darmstadt standings comparison
+# Historical Darmstadt standings comparison
 
-[Verified Hooiwagen entries](HOOIWAGEN-ENTRIES.csv) · [All-run project review package](Darmstadt-Review.zip)
+[Historical method comparisons](HOOIWAGEN-ENTRIES.csv) · [End-to-end Hooiwagen review package](Darmstadt-Review.zip)
 
 Each public comparison uses the lowest exact squared length (q) and lowest displayed score in the indicated hall at its latest archived capture. A local score is the Euclidean length rounded to the nearest integer. Lower, equal and higher describe the local result. A signed match requires the same index, seed and coefficient sequence.
 

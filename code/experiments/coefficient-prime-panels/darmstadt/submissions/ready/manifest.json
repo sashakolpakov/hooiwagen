@@ -1,68 +1,7 @@
 {
-  "entries": [
-    {
-      "attribution": "Hooiwagen",
-      "cutoff": "274583112094",
-      "entry_sha256": "e938f3a9265ee9142e23968afb2587a46a9013bbf84a7ffe0f34637c43c15c4c",
-      "file": "rank-512_index-1024_seed-1.txt",
-      "hnf_sha": "19d52d8f7dfd33519108f26020af59fdb73d4430901798b3f018216c4881ff6d",
-      "id": "e938f3a9265ee9142e23968afb2587a46a9013bbf84a7ffe0f34637c43c15c4c",
-      "ideal_use": "yes",
-      "index": 1024,
-      "link": "https://github.com/sashakolpakov/hooiwagen/blob/6a7279cd70aae0531757c716e647e10ddb38c997/code/experiments/coefficient-prime-panels/darmstadt/benchmarks/qualifying-generators/README.md",
-      "method": "Hooiwagen ideal-rotation basis preparation and projected panels, followed by stock G6K",
-      "note": "Basis prepared using ideal rotations, then reduced using overlapping panels. A 224-row reduction followed by G6K BGJ1 on its first 112 rows produced squared norm 227,078,884,453.",
-      "organizer_status": "listed | 2026-12-17",
-      "q": "227078884453",
-      "rank": 512,
-      "seed": 1,
-      "source_sha": "a6185973d84e3ecccb03ed6b299c1978ea6aa9edad0bf8b64c5fce29f5cd8ee2",
-      "vector_sha256": "59c182821294393caf52a05ea8e0c1165cc56ff69ab70c3d0f90f5a56732f37f"
-    },
-    {
-      "attribution": "Hooiwagen",
-      "cutoff": "68618694035",
-      "entry_sha256": "9c5655861008891e204fdd0e64d1b4e94fb21174c1e84d09e7c23f013d7ae04a",
-      "file": "rank-256_index-512_seed-1.txt",
-      "hnf_sha": "a25d1ded44a9242ff7ea16f059241a57b20b254ac750ea260df986d4df5cecc0",
-      "id": "9c5655861008891e204fdd0e64d1b4e94fb21174c1e84d09e7c23f013d7ae04a",
-      "ideal_use": "no",
-      "index": 512,
-      "link": "https://github.com/sashakolpakov/hooiwagen/blob/6a7279cd70aae0531757c716e647e10ddb38c997/code/experiments/coefficient-prime-panels/darmstadt/benchmarks/rank256-cold/README.md",
-      "method": "Hooiwagen projected-panel schedule on the organizer basis, followed by stock G6K",
-      "note": "Direct flatter reduction of the organizer basis, overlapping 128-, 160- and 192-row projected BKZ panels, then G6K BGJ1 on the first 112 rows. The search used ordinary lattice arithmetic. Ideal structure was used for input reconstruction and verification. Squared norm 284,528,569.",
-      "organizer_status": "listed | 2026-12-17",
-      "q": "284528569",
-      "rank": 256,
-      "seed": 1,
-      "source_sha": "8a2315b56d652181963533d6cfdabf866cbddbb47018ea04c58c0d03e72e5384",
-      "vector_sha256": "ab157b5d3267ab5a97a10f4a8c53ccc2f3f733df6d9687ab7aa10f34d8f6794f"
-    },
-    {
-      "attribution": "Hooiwagen",
-      "cutoff": "17003922681",
-      "entry_sha256": "d34c259dc3103f5b2b7754d2fa00d3f05f7feac36d8b196895ac17de7881e4dc",
-      "file": "rank-128_index-256_seed-1.txt",
-      "hnf_sha": "e1dd605346bb8350960605c15aeb706bf1f1b098ecced3e4e6d4f2f4437ad7c5",
-      "id": "d34c259dc3103f5b2b7754d2fa00d3f05f7feac36d8b196895ac17de7881e4dc",
-      "ideal_use": "yes",
-      "index": 256,
-      "link": "https://github.com/sashakolpakov/hooiwagen/blob/6a7279cd70aae0531757c716e647e10ddb38c997/code/experiments/coefficient-prime-panels/darmstadt/benchmarks/attained-words-dec16/README.md#held-out-rank-512-pair-search",
-      "method": "Hooiwagen signed-pair correction with a 40-coordinate head",
-      "note": "The full basis was prepared using ideal rotations. Stock G6K BGJ1 produced a bank of 65,536 vectors. Hooiwagen combined two signed bank vectors and corrected 40 head coordinates to obtain squared norm 13,293,838. Direct pairing reached 14,878,266.",
-      "organizer_status": "no matched posting recorded",
-      "q": "13293838",
-      "rank": 128,
-      "seed": 1,
-      "source_sha": "e24d35c960ad532aef10c201f875fd5f9e33c0b305946937e19bfecc81d6a37e",
-      "vector_sha256": "c5d190043d36e8964348d5096e0d6437df02aabd691e916c2355727cc80817e8"
-    }
-  ],
+  "entries": [],
   "files": {
-    "START-HERE.txt": "4fc91488f75e8738c5c9f839699cb5cf1b618394c50c9fd777e4af7958a77554",
-    "rank-128_index-256_seed-1.txt": "c5d190043d36e8964348d5096e0d6437df02aabd691e916c2355727cc80817e8",
-    "rank-256_index-512_seed-1.txt": "ab157b5d3267ab5a97a10f4a8c53ccc2f3f733df6d9687ab7aa10f34d8f6794f",
-    "rank-512_index-1024_seed-1.txt": "59c182821294393caf52a05ea8e0c1165cc56ff69ab70c3d0f90f5a56732f37f"
+    "START-HERE.txt": "f48626f16e7ff17d25ac424336dd0354fa3a099ed5a2abd91bb39742fb1df438"
   },
   "format": "hooiwagen.darmstadt.submission-kit.v1"
 }

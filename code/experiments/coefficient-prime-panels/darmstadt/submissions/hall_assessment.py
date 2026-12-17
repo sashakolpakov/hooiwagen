@@ -153,7 +153,7 @@ def add_assessment(db, home, rows, captures, postings, review=()):
     for p in current:
         by_dimension[p['hall'],p['rank']].append(p)
     offered = {n for n, in db.execute('SELECT rank FROM offered_dimensions')}
-    dimensions = sorted(offered | {p['rank'] for p in current})
+    dimensions = sorted(offered | {p['rank'] for p in postings})
     best_input, best_dimension, unrestricted = {}, {}, {}
     # The first occurrence in increasing exact length is a minimizer in each group.
     for r in sorted(rows, key=lambda r: (int(r['q']),r['id'])):
@@ -267,48 +267,68 @@ def summary_report(db, captures):
 
     posted = count('current_public_entries', 'DISTINCT rank')
     dimensions = count('hall_dimensions', 'DISTINCT rank')
-    pending, matched = db.execute("""
-        SELECT count(*), coalesce(sum(native_also_stock),0) FROM dimension_standings
-        WHERE native_entry_id IS NOT NULL""").fetchone()
+    pending = count('strict_pending')
+    previous = count('native_candidates')
+    excluded_previous = db.execute("""
+        SELECT count(*) FROM native_candidates n
+        JOIN method_credit m USING(entry_id)
+        JOIN acquisition_reviews a ON (a.entry_id,a.source_sha)=(n.entry_id,m.source_sha)
+        WHERE a.status='stock_in_chain'""").fetchone()[0]
     tested = db.execute("SELECT count(DISTINCT rank) FROM dimension_standings WHERE rank_trial_documented").fetchone()[0]
     lines = [
-        '# Hooiwagen benchmark campaign', '',
-        f'**{pending} pending results on independently acquired inputs.** '
-        f'Archive receipts document Hooiwagen trials in **{tested} of {dimensions} dimensions**. '
-        f'The remaining **{dimensions-tested}** have no documented project-method trial in this inventory.', '',
-        '[Every dimension and hall](HALL-DIMENSIONS.csv) · [Signed results and acquisition evidence]'
-        '(benchmark-runs/2026-12-17/hooiwagen-readouts/project-results.md) · [Hall database](entries.sqlite3)', '',
-        '| Hall | Current leaders beaten | Vacancies filled | Of these, also returned by stock |',
-        '|---|---:|---:|---:|',
+        '# Hooiwagen hall campaign', '',
+        f'**{pending} pending Hooiwagen-only entries across {dimensions*2} dimension-and-hall slots.** '
+        'A counted entry requires a reviewed acquisition from the organizer input through basis preparation '
+        'and final vector search. Each hall uses its own entry cutoff and dimension leader.', '',
+        '| Hall | Occupied dimensions | Vacant dimensions | Replacements ready | Fills ready |',
+        '|---|---:|---:|---:|---:|',
     ]
-    for hall, wins, fills, stock in db.execute("""
-        SELECT hall,count(native_entry_id) FILTER (WHERE posting_count>0),
-               count(native_entry_id) FILTER (WHERE posting_count=0),coalesce(sum(native_also_stock),0)
-          FROM dimension_standings GROUP BY hall ORDER BY hall"""):
-        lines.append(f'| {hall} | {wins} | {fills} | {stock} |')
-    published, distinct_slots = db.execute("""
-        SELECT coalesce(sum(hooiwagen_leads_on_public_hall),0),
-               count(*) FILTER (WHERE hooiwagen_leads_on_public_hall OR native_entry_id IS NOT NULL)
-          FROM dimension_standings""").fetchone()
-    lines.extend(['', f'Project entries already lead **{published}** slots. Together with the pending entries, '
-                  f'this covers **{distinct_slots} of {dimensions*2}** dimension-and-hall slots. '
-                  f'Of the {pending} pending words, {matched} have a recorded stock return up to sign. '
-                  'A result without a recorded stock match still needs a matched comparison to establish an advantage.', '',
-                  '| Hall | Rank | Index / seed | Public score | Hooiwagen score | Signed squared length | Also returned by stock |',
-                  '|---|---:|---|---:|---:|---:|---|'])
-    for r in db.execute("""
-        SELECT d.hall,d.rank,i.idx,i.seed,d.public_score,n.score,e.q,e.vector_file,d.native_also_stock
-          FROM dimension_standings d JOIN native_candidates n USING(hall,rank)
-          JOIN entries e ON e.id=n.entry_id JOIN inputs i USING(hnf_sha)
-         ORDER BY d.rank DESC,d.hall"""):
-        hall,n,idx,seed,old,score,q,path,stock = r
-        previous = f'{old:,}' if old is not None else 'Vacant'
-        lines.append(f"| {hall} | {n} | {idx} / {seed} | {previous} | {score:,} | "
-                     f"[{int(q):,}]({path}) | {'Yes' if stock else 'No recorded match'} |")
+    for hall in HALLS:
+        occupied, vacant = db.execute('''SELECT count(*) FILTER (WHERE posting_count>0), count(*) FILTER (WHERE posting_count=0)
+               FROM strict_slot_status WHERE hall=?''', (hall,)).fetchone()
+        wins, fills = db.execute("""
+            SELECT count(*) FILTER (WHERE comparison IN ('strict','shorter_exact_display_tied')),count(*) FILTER (WHERE comparison='vacant')
+            FROM strict_pending WHERE hall=?""", (hall,)).fetchone()
+        lines.append(f'| {hall} | {occupied} | {vacant} | {wins} | {fills} |')
+    lines.extend(['', '[Ready entries](STRICT-CAMPAIGN.csv) · [Every dimension and hall](HALL-DIMENSIONS.csv) · '
+                  '[Hall database](entries.sqlite3)', '',
+                  '## Archived acquisitions', '',
+                  f'The earlier tally selected {previous} candidates with a documented Hooiwagen stage. '
+                  f'For {excluded_previous} of those selections the producing run used stock in its acquisition chain. '
+                  'A different independently documented acquisition of the same vector can qualify on its own evidence. '
+                  '[Acquisition reviews](acquisition-reviews.tsv) · [Historical candidates and signed receipts](HOOIWAGEN-ENTRIES.csv)', '',
+                  f'The earlier run inventory documented at least one Hooiwagen stage in {tested} of {dimensions} dimensions. '
+                  f'It contained no project-method trial for the other {dimensions-tested}. '
+                  'That coverage figure includes runs on prepared bases.', ''])
+    checked, calls, finished, outputs = db.execute("""
+        SELECT count(*), coalesce(sum(row_calls),0), coalesce(sum(completed_row_calls),0),
+               coalesce(sum(output_count),0) FROM reader_intake_fixtures""").fetchone()
+    if checked:
+        postings = count('reader_posting_coverage', 'hnf_sha')
+        lines.extend(['## Direct runs on the organizer input', '',
+                      f'The unchanged phase reader has input receipts for {checked:,} fixtures, '
+                      f'including those behind {postings} public postings. The records report {calls:,} actual row calls, '
+                      f'{finished:,} completed row calls and {outputs:,} signed outputs. '
+                      'Each fixture is counted once even if entrants used it more than once. '
+                      'The reader accepts signed 64-bit coefficients. A conversion failure ends the call before the search.', '',
+                      '[Per-posting outcomes](ALL-POSTINGS.csv) · [Reader receipts](benchmark-runs/2026-12-17/literal-hnf-reader/summary.json)', ''])
+    samples, archives, new_calls, preflight = db.execute("""
+        SELECT count(*),count(DISTINCT rank),coalesce(sum(new_invocations),0),
+               coalesce(sum(preflight_only_rows),0) FROM reader_catalog_members""").fetchone()
+    if samples:
+        lines.extend([f'The download audit covers {samples:,} seed-zero fixtures in {archives} advertised dimensions. '
+                      f'It made {new_calls:,} additional calls and checked the input range of {preflight:,} other rows '
+                      'without invoking the reader on them. Previously exercised rows retain their original measurements. '
+                      '[Download audit](benchmark-runs/2026-12-17/literal-hnf-reader/catalog-summary.json)', ''])
+    diagnostics = list(db.execute('SELECT rank,idx,seed FROM reader_setup_diagnostics ORDER BY rank,idx,seed'))
+    if diagnostics:
+        cases = ', '.join(f'{rank}/{idx}/{seed}' for rank,idx,seed in diagnostics)
+        lines.extend([f'The separate closed-ball worker also stopped during preparation on rank/index/seed {cases}. '
+                      '[Worker results](benchmark-runs/2026-12-17/literal-hnf-reader/closed-ball-check.json)', ''])
     derived = count('hooiwagen_entries', "CASE WHEN local_source='public_derived' THEN 1 END")
     lines.extend(['', '## Public comparisons and source credit', '',
                   f'The capture contains **{count("current_public_entries")} public postings** in {posted} dimensions. '
-                  'A strict improvement requires a lower squared length and a lower displayed score. '
+                  'The historical displayed-score comparisons require improvement in both length and display. '
                   f'There are **{derived} additional selected comparisons** using transformations of published vectors. '
                   'Each carries the original entrant’s credit. [Full credited standings](HOOIWAGEN-ENTRIES.csv) · '
                   '[Every posting](ALL-POSTINGS.csv) · [All-run comparisons including stock](STANDINGS.md)'])
@@ -320,7 +340,7 @@ def summary_report(db, captures):
         lines.extend(['', f'The database contains {signed} distinct signed vectors with shorter exact '
                       f'length and the same displayed score as the published leader at {labels}. '
                       'The organizer describes the comparison in terms of vector length. '
-                      'Acceptance with an unchanged display is unconfirmed. '
+                      'The active queue uses exact lengths and labels a display tie when the acquisition qualifies. '
                       '[Organizer rules](https://www.latticechallenge.org/ideallattice-challenge/index.php) · '
                       '[One verified vector per tied-score slot](EXACT-LENGTH-TIES.csv)'])
     offered = count('offered_dimensions')
@@ -344,12 +364,9 @@ def summary_report(db, captures):
                      f'**{generator_count} additional hall/dimension candidates** outside the coverage above. '
                      'Admission at these dimensions has no precedent in the captured standings. '
                      '[Generator-authenticated candidates](GENERATOR-ONLY.csv)')
-    lines.extend(['', 'The dimension sheet gives a separate method receipt and signed vector for each pending '
-                  'project result. Trial coverage is measured by dimension across both halls. '
-                  'An empty result can include a guarded or unsuccessful trial. '
-                  '[Original trial inventory](benchmark-runs/2026-12-17/hooiwagen-readouts/dimension-coverage.csv) · '
-                  '[Stock and other archived runs](Darmstadt-Review.zip) · [Organizer rules]'
-                  '(https://www.latticechallenge.org/ideallattice-challenge/)', '', '## Capture dates', ''])
+    lines.extend(['', '[Original trial inventory](benchmark-runs/2026-12-17/hooiwagen-readouts/dimension-coverage.csv) · '
+                  '[Organizer rules](https://www.latticechallenge.org/ideallattice-challenge/) · '
+                  '[Separate certified-minima database](certified-minima.sqlite3)', '', '## Capture dates', ''])
     for hall in HALLS:
         if hall in captures:
             _,sha,observed=captures[hall]

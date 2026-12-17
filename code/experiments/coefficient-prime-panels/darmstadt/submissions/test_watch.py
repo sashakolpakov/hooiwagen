@@ -52,12 +52,13 @@ class WatchTest(unittest.TestCase):
     def ledger(self):
         return registry.load_rows(self.home / registry.LEDGER)
 
-    def assert_packaged(self, word):
+    def assert_archived_without_review(self, word):
+        paths = [self.home / registry.vecfile(row) for row in self.ledger()]
+        self.assertIn(word, [path.read_bytes() for path in paths])
         for name in ('Darmstadt-Approx-SVP.zip', 'Darmstadt-Review.zip'):
             with self.subTest(archive=name), ZipFile(self.home / name) as kit:
                 entries = json.loads(kit.read('manifest.json'))['entries']
-                self.assertEqual(len(entries), 1)
-                self.assertEqual(kit.read(entries[0]['file']), word)
+                self.assertEqual(entries, [])
 
     def test_malformed_neighbor_allows_independent_manifests_and_unchanged_polls(self):
         (self.inbox / 'broken.json').write_text('{')
@@ -65,13 +66,13 @@ class WatchTest(unittest.TestCase):
 
         def add_second():
             self.assertEqual([r['q'] for r in self.ledger()], ['10'])
-            self.assert_packaged(b'[3 1]\n')
+            self.assert_archived_without_review(b'[3 1]\n')
             (self.inbox / 'second.json').write_text(json.dumps(self.entry))
 
         def check_both():
             self.assertEqual([(r['q'], len(r['observations'])) for r in self.ledger()],
                              [('5', 1), ('10', 1)])
-            self.assert_packaged(b'[-2 1]\n')
+            self.assert_archived_without_review(b'[-2 1]\n')
 
         self.poll(add_second, check_both)
         check_both()
@@ -84,7 +85,7 @@ class WatchTest(unittest.TestCase):
         (self.inbox / 'valid.json').write_text(json.dumps(dict(self.entry, word=[3, 1], q=10)))
         self.poll()
         self.assertEqual([r['q'] for r in self.ledger()], ['10'])
-        self.assert_packaged(b'[3 1]\n')
+        self.assert_archived_without_review(b'[3 1]\n')
 
     def test_missing_evidence_retries_without_touching_manifest(self):
         (self.inbox / 'candidate.json').write_text(json.dumps(dict(self.entry, source='../delayed')))
@@ -95,7 +96,7 @@ class WatchTest(unittest.TestCase):
 
         self.poll(supply_evidence)
         self.assertEqual([len(r['observations']) for r in self.ledger()], [1])
-        self.assert_packaged(b'[-2 1]\n')
+        self.assert_archived_without_review(b'[-2 1]\n')
 
     def test_partial_input_file_can_arrive_after_a_neighbor_is_published(self):
         fixture = self.home / 'other-basis'
@@ -129,13 +130,13 @@ class WatchTest(unittest.TestCase):
 
         self.poll(restore_policy)
         self.assertEqual([len(r['observations']) for r in self.ledger()], [1])
-        self.assert_packaged(b'[-2 1]\n')
+        self.assert_archived_without_review(b'[-2 1]\n')
 
     def test_restart_repairs_derived_files_after_consumed_manifest_is_removed(self):
         registry.ingest(self.home, [(self.entry, self.inbox, 'fixture')])
         self.assertFalse((self.home / 'Darmstadt-Review.zip').exists())
         self.poll()
-        self.assert_packaged(b'[-2 1]\n')
+        self.assert_archived_without_review(b'[-2 1]\n')
 
 
 if __name__ == '__main__':

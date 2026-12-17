@@ -1,0 +1,142 @@
+"""Index reviewed acquisition chains and select unpublished Hooiwagen-only results.
+
+acquisition-reviews.tsv is keyed by signed entry and producing source, with one
+archived supporting receipt for each human decision. An absent review makes no
+claim about the origin of that acquisition.
+"""
+import csv
+from pathlib import Path
+import re
+
+from hall_assessment import display, provenance
+from registry import entry_id
+from verification import digest, parse_vector, vector_text, wire_bytes
+
+
+HEADER = ['entry_id', 'source_sha', 'status', 'reason', 'supporting_sha']
+DIGEST = re.compile('[a-f0-9]{64}')
+
+
+def strict_observation(row, source_sha):
+    """Resolve the reviewed source to the project observation for form attribution."""
+    matches = [o for o in row['observations']
+               if o['source_sha'] == source_sha and provenance(o) == 'project']
+    if not matches:
+        raise ValueError(f"{row['id']}: no project acquisition with receipt {source_sha}")
+    if len({(o['method'], o['attribution'], o['ideal_use']) for o in matches}) != 1:
+        raise ValueError(f"{row['id']}: ambiguous acquisition declarations for {source_sha}")
+    return matches[0]
+
+
+def read_reviews(home, project_sources):
+    path = home/'acquisition-reviews.tsv'
+    reviews = {}
+    if not path.is_file():
+        return reviews
+    checked = set()
+    with path.open(encoding='utf-8', newline='') as source:
+        reader = csv.DictReader(source, delimiter='\t', strict=True)
+        if reader.fieldnames != HEADER:
+            raise ValueError(f'{path}: expected tab-separated header {HEADER}')
+        for data in reader:
+            context = f'{path.name} line {reader.line_num}'
+            if None in data or any(not data[key] or not data[key].strip() for key in HEADER):
+                raise ValueError(f'{context}: expected five nonempty columns')
+            ident, sha, status, reason, supporting = (data[key] for key in HEADER)
+            if (ident, sha) not in project_sources:
+                raise ValueError(f'{context}: receipt {sha} is not a project source for entry {ident}')
+            if (ident, sha) in reviews:
+                raise ValueError(f'{context}: duplicate acquisition review for {ident} {sha}')
+            if status not in ('hooiwagen_only', 'stock_in_chain'):
+                raise ValueError(f'{context}: unknown acquisition status {status!r}')
+            for key in (sha, supporting):
+                if not DIGEST.fullmatch(key):
+                    raise ValueError(f'{context}: invalid receipt SHA-256 {key!r}')
+                if key not in checked:
+                    receipt = home/'evidence'/f'{key}.gz'
+                    if not receipt.is_file() or digest(wire_bytes(receipt)) != key:
+                        raise ValueError(f'{context}: missing or damaged archived receipt {key}')
+                    checked.add(key)
+            reviews[ident, sha] = (status, reason, supporting)
+    return reviews
+
+
+def add_strict_campaign(db, home, rows):
+    """Install after add_assessment in the same registry rebuild transaction."""
+    home = Path(home)
+    records = {row['id']: row for row in rows}
+    project_sources = {(r['id'], o['source_sha']) for r in records.values()
+                       for o in r['observations'] if provenance(o) == 'project'}
+    reviews = read_reviews(home, project_sources)
+    db.execute("""CREATE TABLE acquisition_reviews(
+        entry_id TEXT REFERENCES entries(id), source_sha TEXT NOT NULL,
+        status TEXT NOT NULL CHECK (status IN ('unreviewed','stock_in_chain','hooiwagen_only')),
+        reason TEXT, supporting_sha TEXT, PRIMARY KEY(entry_id,source_sha))""")
+    db.executemany('INSERT INTO acquisition_reviews VALUES(?,?,?,?,?)',
+                   ((ident, sha, *reviews.get((ident,sha), ('unreviewed', None, None)))
+                    for ident, sha in sorted(project_sources)))
+    db.execute("""CREATE TABLE strict_qualified(
+        hall TEXT NOT NULL, rank INTEGER NOT NULL, idx INTEGER NOT NULL, seed INTEGER NOT NULL,
+        entry_id TEXT NOT NULL, q TEXT NOT NULL, score INTEGER NOT NULL, vector_file TEXT NOT NULL,
+        source_sha TEXT NOT NULL, supporting_sha TEXT NOT NULL, reason TEXT NOT NULL,
+        comparison TEXT NOT NULL, eligibility TEXT NOT NULL, PRIMARY KEY(entry_id,source_sha),
+        FOREIGN KEY(entry_id,source_sha) REFERENCES acquisition_reviews(entry_id,source_sha))""")
+    published = set(map(tuple, db.execute('SELECT DISTINCT idx,seed,vector_sha FROM organizer_postings')))
+    acted = {r[0] for r in db.execute('SELECT DISTINCT entry_id FROM submission_events')}
+    eligible = db.execute("""SELECT r.entry_id,r.hall,i.rank,i.idx,i.seed,e.q,e.vector_file,
+                    d.public_q,d.public_score,a.source_sha,a.supporting_sha,a.reason
+            FROM acquisition_reviews a JOIN routed_entries r USING(entry_id)
+            JOIN entries e ON e.id=r.entry_id JOIN inputs i USING(hnf_sha)
+            JOIN hall_dimensions d ON (d.hall,d.rank,d.source_group)=(r.hall,i.rank,'project')
+            JOIN active_captures c ON c.hall=r.hall
+            WHERE a.status='hooiwagen_only' AND r.source_group='project'
+              AND r.hall IN ('SVP','Approx-SVP')
+            ORDER BY r.entry_id,a.source_sha""")
+    for ident, hall, rank, idx, seed, q, path, leader, score, sha, support, reason in eligible:
+        row = records[ident]
+        observation = strict_observation(row, sha)
+        whole_q = int(q)
+        # hall_dimensions computes the minimum exact q over every current posting
+        # in this hall and dimension, including other seeds and conductors.
+        leader_q = int(leader) if leader is not None else None
+        if leader_q is None:
+            comparison = 'vacant'
+        elif whole_q < leader_q:
+            comparison = 'shorter_exact_display_tied' if display(whole_q) == score else 'strict'
+        elif whole_q == leader_q:
+            comparison = 'equal squared length'
+        else:
+            comparison = 'longer'
+        word = parse_vector((home/path).read_text(encoding='ascii'))
+        opposite_sha = digest(vector_text([-x for x in word]).encode())
+        prior = any((idx, seed, sign) in published or entry_id(row['hnf_sha'], sign) in acted
+                    for sign in (row['vector_sha'], opposite_sha))
+        if observation['ideal_use'] == 'unknown':
+            status = 'ideal use undeclared'
+        elif prior:
+            status = 'submitted or published'
+        elif leader_q is not None and whole_q >= leader_q:
+            status = 'dimension exact length not improved'
+        else:
+            status = 'eligible'
+        db.execute('INSERT INTO strict_qualified VALUES(?,?,?,?,?,?,?,?,?,?,?,?,?)',
+                   (hall,rank,idx,seed,ident,q,display(whole_q),path,sha,support,reason,comparison,status))
+
+    db.execute("""CREATE VIEW strict_pending AS
+        WITH choices AS (
+          SELECT *,row_number() OVER (
+              PARTITION BY hall,rank ORDER BY length(q),q,entry_id,source_sha
+          ) AS choice FROM strict_qualified WHERE eligibility='eligible'
+        )
+        SELECT hall,rank,idx,seed,entry_id,q,score,vector_file,source_sha,supporting_sha,reason,comparison
+        FROM choices WHERE choice=1""")
+    db.execute("""CREATE VIEW strict_slot_status AS
+        WITH counts AS (
+            SELECT hall,rank,count(DISTINCT entry_id) AS qualifiers
+            FROM strict_qualified GROUP BY hall,rank
+        )
+        SELECT d.hall,d.rank,d.posting_count,d.public_q,d.public_score,
+               coalesce(c.qualifiers,0) AS reviewed_qualifiers,p.entry_id AS pending_entry_id,
+               p.q AS pending_q,p.score AS pending_score,p.comparison AS pending_comparison
+        FROM hall_dimensions d LEFT JOIN counts c USING(hall,rank)
+        LEFT JOIN strict_pending p USING(hall,rank) WHERE d.source_group='project'""")

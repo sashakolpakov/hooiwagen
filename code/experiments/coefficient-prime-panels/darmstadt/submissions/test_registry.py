@@ -1,10 +1,13 @@
+import csv
 import gzip
+import io
 import json
 import sqlite3
 import tempfile
 import unittest
-from contextlib import closing
+from contextlib import closing, redirect_stdout
 from pathlib import Path
+from unittest.mock import patch
 from zipfile import ZipFile
 
 import registry
@@ -50,7 +53,7 @@ class ArchiveTest(unittest.TestCase):
         self.sync(dict(self.doc,word=[10**200,0],q=q,disposition='research'))
         before,selected=registry.refresh(self.home)
         self.assertEqual(len(before),3)
-        self.assertEqual(len(selected),1)
+        self.assertEqual(selected,[])
         registry.audit(self.home,before)
         zip_before=(self.home/'Darmstadt-Approx-SVP.zip').read_bytes()
         db_before=(self.home/registry.DATABASE).read_bytes()
@@ -186,7 +189,19 @@ class ArchiveTest(unittest.TestCase):
                                         "WHERE rank=2 AND hall='Approx-SVP'").fetchone(), ('public','10'))
             self.assertEqual(db.execute('SELECT count(*) FROM hooiwagen_entries').fetchone(), (0,))
 
-    def test_pending_export_uses_hall_evidence_and_submission_history(self):
+        # Removing the only posting at an unadvertised rank leaves two vacant hall slots.
+        for hall in halls.values():
+            hall.update(saved_utc='2026-01-03T00:00:00Z', sha256='b'*64)
+        data = json.dumps(dict(halls=halls, postings=[])).encode()
+        registry.atomic(self.home/'snapshots'/(digest(data)+'.json.gz'), gzip.compress(data,mtime=0))
+        registry.refresh(self.home)
+        with closing(sqlite3.connect(self.home / registry.DATABASE)) as db:
+            slots = db.execute('''SELECT hall,posting_count,public_q,public_score
+                FROM strict_slot_status WHERE rank=2 ORDER BY hall''').fetchall()
+            self.assertEqual(slots, [('Approx-SVP',0,None,None), ('SVP',0,None,None)])
+            self.assertEqual(db.execute('SELECT count(*) FROM current_public_entries').fetchone(), (0,))
+
+    def test_historical_review_uses_hall_evidence_and_submission_history(self):
         (self.home/'other.hnf').write_bytes(self.raw.replace(b'2 4 1', b'2 4 2'))
         self.sync(self.doc, dict(self.doc, seed=2, hnf='other.hnf', review_hall='SVP'))
         rows = registry.load_rows(self.home/registry.LEDGER)
@@ -210,40 +225,118 @@ class ArchiveTest(unittest.TestCase):
         only = [r for r in registry.load_rows(self.home/registry.LEDGER) if r['seed']==1]
         self.assertEqual([r['hall'] for r in registry.pending_review(self.home,only,only,captures,[],[])],['SVP'])
 
-    def test_two_hall_archive_rebuild_and_status_update(self):
-        (self.home / 'other.hnf').write_bytes(self.raw.replace(b'2 4 1', b'2 4 2'))
-        self.sync(self.doc, dict(self.doc, seed=2, hnf='other.hnf', review_hall='SVP'))
-        archive = self.home / 'Darmstadt-Review.zip'
-        registry.refresh(self.home)
-        with ZipFile(archive) as kit:
-            self.assertEqual(json.loads(kit.read('manifest.json'))['entries'], [])
+    def run_command(self, command):
+        with patch('sys.argv', ['registry.py', '--store', str(self.home), command]), redirect_stdout(io.StringIO()) as out:
+            registry.main()
+        return out.getvalue()
 
-        halls = {hall: dict(saved_utc='2026-01-02T00:00:00Z', sha256='a'*64,
-                            url='https://example.com/' + hall) for hall in ('SVP', 'Approx')}
+    def test_active_queues_require_the_reviewed_acquisition_and_exclude_prior_signs(self):
+        from strict_campaign import HEADER
+
+        # Use a saved signed row and a separate observation of the identical row.
+        (self.home / 'method-receipt').write_text('Synthetic original-input acquisition.')
+        self.sync(self.doc, dict(self.doc, method='End-to-end test method', attribution='Hooiwagen',
+                                 source='method-receipt', ideal_use='yes'))
+        halls = {h: dict(saved_utc='2026-01-02T00:00:00Z') for h in ('Approx','SVP')}
         raw = json.dumps(dict(halls=halls, postings=[])).encode()
-        registry.atomic(self.home / 'snapshots' / (digest(raw) + '.json.gz'), gzip.compress(raw, mtime=0))
+        registry.atomic(self.home / 'snapshots' / (digest(raw) + '.json.gz'), gzip.compress(raw,mtime=0))
+        registry.atomic(self.home / 'organizer-catalog' / 'dimensions.csv',
+                        b'rank,archive_url\n2,https://example.com/catalog/2.zip\n')
+        rows, pending = registry.refresh(self.home)
+        self.assertEqual(pending, [])
+        self.assertEqual(len(self.run_command('queue').splitlines()), 1)
+        entry = rows[0]
+        receipt = digest((self.home/'method-receipt').read_bytes())
+        def review(status):
+            with (self.home/'acquisition-reviews.tsv').open('w', newline='') as handle:
+                w = csv.writer(handle, delimiter='\t')
+                w.writerow(HEADER)
+                w.writerow([entry['id'], receipt, status, 'Synthetic acquisition review', receipt])
+
+        def check_exports(expected):
+            for name in ('Darmstadt-Approx-SVP.zip','Darmstadt-Review.zip'):
+                with self.subTest(archive=name), ZipFile(self.home/name) as kit:
+                    m = json.loads(kit.read('manifest.json'))
+                    self.assertEqual([e['id'] for e in m['entries']], expected)
+                    for e in m['entries']:
+                        self.assertEqual(e['source_sha'], receipt)
+                        self.assertEqual(e['method'], 'End-to-end test method')
+                        self.assertEqual(kit.read(e['file']), b'[-2 1]\n')
+                        if name=='Darmstadt-Review.zip':
+                            self.assertIn(receipt, kit.read(e['form_file']).decode())
+                    for path, sha in m['files'].items():
+                        self.assertEqual(digest(kit.read(path)), sha)
+            ready = json.loads((self.home/'ready'/'manifest.json').read_text())
+            self.assertEqual([e['id'] for e in ready['entries']], expected)
+            with (self.home/'STRICT-CAMPAIGN.csv').open(newline='') as f:
+                self.assertEqual([r['entry_id'] for r in csv.DictReader(f)], expected)
+            with (self.home/'HALL-DIMENSIONS.csv').open(newline='') as f:
+                slots = list(csv.DictReader(f))
+            self.assertEqual([(s['hall'],s['rank']) for s in slots], [('Approx-SVP','2'),('SVP','2')])
+            self.assertEqual([s['strict_pending_entry_id'] for s in slots if s['strict_pending_entry_id']], expected)
+            self.assertEqual([(s['strict_pending_score'],s['strict_pending_comparison'])
+                              for s in slots if s['strict_pending_entry_id']], [('2','vacant')] * len(expected))
+            self.assertEqual(self.run_command('queue').count(receipt), len(expected))
+
+        check_exports([])
+        review('stock_in_chain')
         registry.refresh(self.home)
-        with ZipFile(archive) as kit:
-            manifest = json.loads(kit.read('manifest.json'))
-            entries = manifest['entries']
-            self.assertEqual([(e['hall'], e['seed']) for e in entries], [('SVP', 2), ('Approx-SVP', 1)])
-            for entry in entries:
-                self.assertEqual(kit.read(entry['file']), b'[-2 1]\n')
-                form = kit.read(entry['form_file']).decode()
-                self.assertIn(entry['standings_url'], form)
-                self.assertIn(f"Random Seed: {entry['seed']}\n", form)
-            for path, sha in manifest['files'].items():
-                self.assertEqual(digest(kit.read(path)), sha)
-        original = archive.read_bytes()
+        check_exports([])
+        review('hooiwagen_only')
         registry.refresh(self.home)
-        self.assertEqual(archive.read_bytes(), original)
-        event = dict(id=entries[0]['id'], hall='SVP', status='submitted',
+        check_exports([entry['id']])
+        original = (self.home / 'Darmstadt-Review.zip').read_bytes()
+        registry.refresh(self.home)
+        self.assertEqual((self.home / 'Darmstadt-Review.zip').read_bytes(), original)
+
+        self.sync(dict(self.doc, word=[2,-1]))
+        opposite = next(r for r in registry.load_rows(self.home/registry.LEDGER) if r['id'] != entry['id'])
+        event = dict(id=opposite['id'], hall='Approx-SVP', status='submitted',
                      recorded='2026-01-03', receipt='Local test receipt')
-        registry.atomic(self.home / registry.EVENTS, registry.row_bytes([event]))
+        registry.atomic(self.home/registry.EVENTS, registry.row_bytes([event]))
         registry.refresh(self.home)
-        with ZipFile(archive) as kit:
-            self.assertEqual([e['seed'] for e in json.loads(kit.read('manifest.json'))['entries']], [1])
-            self.assertNotIn(entries[0]['file'], kit.namelist())
+        check_exports([])
+        self.assertFalse(list((self.home/'ready').glob('rank-*.txt')))
+
+    def test_exact_improvement_with_tied_display_in_both_manual_kits(self):
+        from exporter import export_kit, export_review_kit
+        # The two-square lengths 9 and 10 both display as 3.
+        signed = '[0 3]\n'
+        hnf_sha = digest(b'form fixture')
+        row = dict(hall='Approx-SVP', rank=2, index=4, seed=1, q='9', cutoff='19',
+                   id=registry.entry_id(hnf_sha, digest(signed.encode())), hnf_sha=hnf_sha,
+                   vector_text=signed, method='Fixture', ideal_use='yes', note='Fixture note',
+                   link='', attribution='Hooiwagen', evidence_note='Fixture review',
+                   observed='2026-01-02', snapshot_sha='a'*64, best_q='10', best_score=3,
+                   comparison='shorter_exact_display_tied')
+        review = self.home/'forms.zip'
+        flat = self.home/'flat.zip'
+        export_review_kit([row], review)
+        export_kit([row], self.home/'ready', flat)
+        for path in (review, flat):
+            with ZipFile(path) as kit:
+                entry, = json.loads(kit.read('manifest.json'))['entries']
+                self.assertEqual(entry['comparison'], 'shorter_exact_display_tied')
+                self.assertEqual(kit.read(entry['file']).decode(), signed)
+                guide = kit.read(entry.get('form_file', 'START-HERE.txt')).decode()
+                self.assertIn('rounded score stays tied', guide)
+        for wrong in (dict(row, best_q='9'), dict(row, best_score=4), dict(row, comparison='strict')):
+            with self.assertRaises(ValueError):
+                export_review_kit([wrong], review)
+
+    def test_hall_and_minimum_rebuilds_are_independent(self):
+        self.sync(self.doc)
+        self.run_command('rebuild')
+        self.run_command('verify')
+        minimum_db = self.home/'certified-minima.sqlite3'
+        self.assertFalse(minimum_db.exists())
+        self.run_command('rebuild-minima')
+        self.run_command('verify-minima')
+        self.assertTrue(minimum_db.is_file())
+        # An unreadable proof archive belongs exclusively to the minima commands.
+        (self.home/'certified-minima').mkdir()
+        self.run_command('rebuild')
+        self.run_command('verify')
 
     def test_campaign_references_and_research_do_not_enter_review(self):
         from campaign import reference_and_result_documents

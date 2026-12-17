@@ -1,4 +1,4 @@
-"""Verify the five low-rank inputs and their seeds; --refresh also queries the public generator."""
+"""Verify the five low-rank dimensions and their archived seeds; --refresh also queries the public generator."""
 import argparse
 import csv
 from datetime import datetime, timezone
@@ -17,7 +17,7 @@ from registry import atomic, entry_id
 from verification import Basis, digest, parse_vector, wire_bytes
 
 GENERATOR = 'https://www.latticechallenge.org/ideallattice-challenge/generator.php'
-INPUTS = {4: (8, range(2)), 16: (32, range(4)), 32: (64, range(4)),
+INPUTS = {4: (8, range(4)), 16: (32, range(4)), 32: (64, range(4)),
           40: (41, range(1)), 42: (43, range(1))}
 FIELDS = ('rank', 'idx', 'seed', 'hnf_sha256', 'source_url', 'observed_utc')
 RECEIPT = HERE / 'generated-inputs.csv'

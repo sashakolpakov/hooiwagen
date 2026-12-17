@@ -48,7 +48,7 @@ def _validated_entry(row, rank, index, seed, filename):
     vector_bytes = vector_text.encode("ascii")
     entry = {key: row[key] for key in ("id", "hnf_sha", "method", "ideal_use",
                                          "note", "link", "attribution")}
-    for key in ("novelty", "source_sha", "organizer_status"):
+    for key in ("novelty", "source_sha", "organizer_status", "comparison"):
         if row.get(key):
             entry[key] = row[key]
     vector_hash = sha256(vector_bytes).digest()
@@ -68,10 +68,9 @@ def _make_kit(rows):
     guide = [
         "Darmstadt Ideal Lattice Challenge — manual Approx-SVP submission kit",
         "",
-        "The files are ordered from largest dimension to smallest. A file marked",
-        "'Archive copy' is already listed or accepted. Skip it when submitting.",
-        "An entry marked pending has a recorded submission awaiting a response.",
-        "For each remaining file you choose to submit:",
+        "Each signed vector comes from a reviewed end-to-end Hooiwagen",
+        "acquisition. Entries are listed from largest dimension to smallest.",
+        "For each pending entry you choose to review:",
         "1. Review the dimension-wide Approx-SVP listings before uploading:",
         "   " + STANDINGS,
         "2. Open the organizer's submission form: " + FORM,
@@ -116,10 +115,12 @@ def _make_kit(rows):
             f"Method: {entry['method']}", f"Attribution: {entry['attribution']}",
             f"Organizer note: {entry['note']}", f"Reference: {entry['link']}",
         ])
+        if entry.get("comparison") == "shorter_exact_display_tied":
+            guide.append("The squared length improves the hall leader and the rounded score stays tied.")
         if "novelty" in entry:
             guide.append(f"Method novelty: {entry['novelty']}")
     if not entries:
-        guide.append("No verified eligible entries match the current selection.")
+        guide.append("No end-to-end Hooiwagen entry is pending for Approx-SVP in the current hall capture.")
     contents["START-HERE.txt"] = ("\n".join(guide) + "\n").encode()
     manifest = {"format": FORMAT, "entries": entries,
                 "files": {name: sha256(body).hexdigest() for name, body in contents.items()}}
@@ -245,6 +246,8 @@ def _review_form(entry):
     else:
         comparison = (f"Lowest listed squared norm: {entry['best_q']}. "
                       f"Lowest displayed score: {entry['best_score']}.")
+        if entry["comparison"] == "shorter_exact_display_tied":
+            comparison += " The exact squared length improves the leader and the rounded score stays tied."
     if entry["link"] in HALL_LINKS.values():
         reference_label = "Organizer standings reference"
     elif entry["link"].startswith("https://www.latticechallenge.org/ideallattice-challenge/solution.php"):
@@ -288,7 +291,8 @@ def export_review_kit(rows, archive_path):
     guide = [
         "Darmstadt Ideal Lattice Challenge — manual review by hall and dimension",
         "",
-        "Open the form.txt in the desired hall/rank/index/seed folder. Check the live",
+        "Each entry uses a reviewed end-to-end Hooiwagen acquisition. Open form.txt in",
+        "the desired hall/rank/index/seed folder. Check the live",
         "standings for that hall and dimension, and check the recorded entry status.",
         "Skip entries already listed, accepted or awaiting an organizer response.",
         "The organizer's form has no hall selector. It requests the index, random seed,",
@@ -325,10 +329,11 @@ def export_review_kit(rows, archive_path):
         if comparison == "vacant":
             if best_q is not None or best_score is not None:
                 raise ValueError(f"A vacant hall slot cannot have a listed score: {prefix}")
-        elif comparison == "strict" and best_q is not None and best_score is not None:
+        elif comparison in ("strict", "shorter_exact_display_tied") and best_q is not None and best_score is not None:
             best_q, best_score = int(best_q), int(best_score)
-            if q >= best_q or score >= best_score:
-                raise ValueError(f"Candidate does not strictly improve both recorded scores: {prefix}")
+            display_agrees = score < best_score if comparison == "strict" else score == best_score
+            if q >= best_q or not display_agrees:
+                raise ValueError(f"Candidate disagrees with the exact norm or displayed-score comparison: {prefix}")
         else:
             raise ValueError(f"Invalid or incomplete standings comparison: {prefix}")
         entry.update(hall=hall, score=score, observed=row["observed"], snapshot_sha=row["snapshot_sha"],
@@ -339,9 +344,11 @@ def export_review_kit(rows, archive_path):
         contents[entry["form_file"]] = _review_form(entry)
     entries.sort(key=lambda item: (item["hall"] != "SVP", -item["rank"]))
     for entry in entries:
-        guide.append(f"{entry['form_file']} — squared norm {entry['q']}, {entry['comparison']} comparison")
+        label = {"strict": "lower exact length and score", "shorter_exact_display_tied": "lower exact length, tied score",
+                 "vacant": "vacant slot"}[entry["comparison"]]
+        guide.append(f"{entry['form_file']} — squared norm {entry['q']}, {label}")
     if not entries:
-        guide.append("No verified candidates meet the current review conditions.")
+        guide.append("No end-to-end Hooiwagen entry is pending in the current hall captures.")
     contents["START-HERE.txt"] = ("\n".join(guide) + "\n").encode()
     manifest = {"format": REVIEW_FORMAT, "entries": entries,
                 "files": {name: sha256(body).hexdigest() for name, body in sorted(contents.items())}}
