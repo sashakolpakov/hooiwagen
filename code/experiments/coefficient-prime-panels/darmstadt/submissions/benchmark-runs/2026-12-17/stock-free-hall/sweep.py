@@ -80,6 +80,12 @@ def run_fixture(row, args):
                    "--workers", str(args.output / "workers"), "--support", str(support),
                    "--seconds", str(args.seconds), "--nodes", str(args.nodes), "--tours", str(args.tours),
                    "--widths", *map(str, args.widths)]
+        flags = {"svp_cap": "--svp-q-max", "approx_cap": "--approx-q-max", "metric": "--metric"}
+        for field, flag in flags.items():
+            if field in row:
+                command.extend((flag, str(row[field])))
+        if args.progress:
+            command.append("--progress")
         with (args.output / f"{key}.log").open("a") as log:
             process = subprocess.run(command, stdout=log, stderr=subprocess.STDOUT)
         if not result.exists():
@@ -110,6 +116,7 @@ def main():
     parser.add_argument("--tours", type=int, default=2)
     parser.add_argument("--widths", type=int, nargs="+", default=[30, 42, 54, 66, 78])
     parser.add_argument("--compiler", default="c++")
+    parser.add_argument("--progress", action="store_true", help="Report completed stages in each fixture log")
     args = parser.parse_args()
     if min(args.jobs, args.nodes, args.tours, args.seconds, min(args.widths)-1) <= 0:
         parser.error("Use positive limits and widths of at least two")

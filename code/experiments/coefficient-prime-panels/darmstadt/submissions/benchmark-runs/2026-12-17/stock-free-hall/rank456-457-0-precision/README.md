@@ -47,3 +47,10 @@ reached the wall limit with an overall best checked squared norm of
 34,488,574,135,619. The full capped run used 1,499.14 process CPU seconds.
 The supported frames and total search budgets differ between the two runs.
 [Larger-support receipt](../../../../evidence/821976d9ffb0d7513a2e4f153356cd00939e22b45bd78fc5fab1fef4241d9648.gz)
+
+The exact squared upper bounds on existence in the literal
+298-, 336- and 456-coordinate lattices are 60,264,898,501,
+6,137,011,211 and 58,261,661. The extra room between the full
+frame's bound and the cutoff motivates a separate full-support
+control with the same native stage schedule. Each preparation
+and search has its own receipt.

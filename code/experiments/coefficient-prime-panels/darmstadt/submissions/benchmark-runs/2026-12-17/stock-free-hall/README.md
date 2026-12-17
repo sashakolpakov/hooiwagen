@@ -153,6 +153,17 @@ from saved receipts. `summary.json` updates after each fixture. The [Linux run
 configuration](downloaded-30-run.json) pins the deployed wrappers, sources and
 worker build separately from the case receipts.
 
+The [rank 88–96 leader targets](leader-targets-88-96.json) use the original
+HNF hashes and integer targets from the saved standings. Both halls are
+occupied at these three dimensions. The batch runs the twelve inputs without
+a previous stock-free trial in the pinned intake. One prime-conductor case
+uses the centered metric. Each fixture has the same bounded search schedule.
+
+```sh
+python3 sweep.py leader-targets-88-96.json /tmp/hooiwagen-88-96 \
+  --jobs 1 --seconds 270 --widths 34 46 58 66 --tours 3 --nodes 1400000 --progress
+```
+
 | Rank / index / seed | Hall | Squared length | Reference squared length | Result |
 |---|---|---:|---:|---|
 | 52 / 53 / 5 | SVP | 3,154,590 | cutoff 3,822,399 | Vacancy fill |
