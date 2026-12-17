@@ -1514,7 +1514,10 @@ in squared length repeated on the designated third seed, whose whole-basis
 control was added after the panel run. On two rank-1,024 inputs the
 same comparison on prepared 224-row sections reduced squared length by
 12.55\% and 7.49\% at 36 reduction and 12 sieve CPU seconds per arm.
-With wider windows the same sections subsequently returned original words of squared length 2,409,862,333,312,803,108,757 and 2,233,569,536,686,907,384,536. They appeared by 49.55 and 19.95 sieve CPU seconds after 119.22 and 118.78 CPU seconds of further conditioning.
+In a longer comparison from the same checkpoints, conditioning and readout
+cost 177.68 and 178.23 CPU seconds. These runs gave 41.62\% and 28.44\%
+smaller squared lengths than unchanged stock given 180.95 and 180.58
+kernel CPU seconds.
 \href{https://github.com/sashakolpakov/hooiwagen/blob/main/code/experiments/coefficient-prime-panels/darmstadt/benchmarks/projected-224/README.md}{Rank-1,024 signed comparisons and setup costs.}
 \href{https://github.com/sashakolpakov/hooiwagen/blob/main/code/experiments/coefficient-prime-panels/darmstadt/benchmarks/rank256-cold/README.md}{Signed comparisons and reproducible checks.}
 \href{https://github.com/sashakolpakov/hooiwagen/blob/main/code/experiments/coefficient-prime-panels/darmstadt/benchmarks/speed-threshold/README.md}{Time to the first verified crossing.}
@@ -1593,14 +1596,13 @@ reached only zero. A second basis retaining 41 of the public rotations
 produced 98 verified signed rotations in 229,142,528 nodes. Both trees
 were unfinished. The 2013 SVP submission by Ishiguro, Kiyomoto,
 Miyake and Takagi gives a word \(x\) of squared length 8,757,825 on
-the same input. The full squared-minimum intervals on seeds zero and one
-are \([2{,}200{,}001,8{,}757{,}825]\) and \([2{,}000{,}001,14{,}426{,}709]\).
-Intersecting an original-norm bound with a rotation-averaged quadratic bound
-on a full basis preserves at least one representative of every short orbit.
-The two complete integer trees had 1,029,888,980 and 2,383,035,516 visits.
-Only zero survived. A verified stock sieve emission supplies the seed-one
-upper endpoint.
-\href{https://github.com/sashakolpakov/hooiwagen/blob/main/code/experiments/coefficient-prime-panels/darmstadt/benchmarks/rank128-window/README.md}{Both full-input replays and signed endpoints.}
+the same input. Earlier complete searches through 2,200,000 and 2,000,000
+on seeds zero and one visited 1,029,888,980 and 2,383,035,516 nodes.
+Both found only zero. The verified intervals for the two full ideals are
+now \([2{,}304{,}501,8{,}757{,}825]\) and
+\([2{,}129{,}501,13{,}293{,}838]\). On seed one the 17 December
+Approx-SVP standings list the earlier word of squared length 13,336,302.
+\href{https://github.com/sashakolpakov/hooiwagen/blob/main/code/experiments/coefficient-prime-panels/darmstadt/benchmarks/rank128.md}{Current intervals and scope of the earlier public replays.}
 A 30-minute traversal on seed zero at
 the public upper endpoint returned 112 signed words before rotation
 and recovered its 256-word orbit. The full traversal remained unfinished.
@@ -1968,9 +1970,9 @@ $17{,}049{,}090P$. At fixed $q(x)\le B$ these two constraints put $H$
 in a ball about the constant $B^g$. Complete searches of the
 degree-64 real evaluation ideals give whole-input squared floors
 1,120,604 and 1,082,809 from this published cofactor alone.
-With the stronger cofactor bounds, signed inequalities on the child
-coordinates raise the floors at ranks 512 and 1,024 to 1,149,457 and
-1,091,887 on seed zero, and to 1,136,449 and 1,089,511 on seed one.
+The latest verified squared lower bounds on the full ideals, in seed
+order, are 1,149,899 and 1,136,849 at rank 512, and 1,092,159 and
+1,089,805 at rank 1,024.
 \href{https://github.com/sashakolpakov/hooiwagen/blob/main/code/experiments/coefficient-prime-panels/darmstadt/benchmarks/whole-ideal-current.json}{Higher exclusions and verification records.}
 \href{https://github.com/sashakolpakov/hooiwagen/blob/main/code/experiments/coefficient-prime-panels/darmstadt/benchmarks/relative-profile/README.md}{Compact replay of the degree-64 bounds.}
 
@@ -2183,7 +2185,8 @@ the entire ideal over the integers. The seed-zero winner appeared by
 78.26 native CPU seconds after 960 plus 988.75 CPU seconds of full-basis
 preparation. The seed-one winner appeared by 52.67 native CPU seconds
 after 960 plus 825.53 seconds of full-basis preparation and 48.57 CPU
-seconds for its 224-row section.
+seconds for its 224-row section. The 17 December Approx-SVP standings
+contain the seed-one words reported here at ranks 256 and 512.
 \href{https://github.com/sashakolpakov/hooiwagen/blob/main/code/experiments/coefficient-prime-panels/darmstadt/benchmarks/qualifying-generators/README.md}{Signed generators, index checks and stage timings.}
 
 For a dyadic word \(z=a+Xb\), put \(Y=X^2\).
@@ -2197,7 +2200,15 @@ In an earlier matched 112-row test the negative form gave squared lengths
 At rank 1,024 the signed schedule improved the best ordinary squared
 length by 5.62\% at the common 124.20 CPU-second cutoff.
 On seed one an ordinary run won, at
-\(3{,}202{,}581{,}355{,}953{,}633{,}221{,}191\). The later 224-row results above improve both original witnesses. The rank-1,024 Approx targets remain open.
+\(3{,}202{,}581{,}355{,}953{,}633{,}221{,}191\).
+On later prepared rank-1,024 sections the best verified original words
+had squared lengths 33,715,925,071,433,049,071 and 33,272,215,304,152,020,619.
+They remain above the Approx-SVP cutoffs. From the supplied sections,
+preparation took 19.56 and 19.64 CPU seconds, sieving took 24.06 and
+24.05 native CPU seconds, and the pair corrections took 32.18 and
+33.32 GPU seconds. Against a 60-CPU-second stock sieve on each identical
+prepared basis, the squared lengths fell by 20.10\% and 11.76\%.
+\href{https://github.com/sashakolpakov/hooiwagen/blob/main/code/experiments/coefficient-prime-panels/darmstadt/README.md#official-ranks-512-and-1024}{Original words and comparison budgets.}
 On held-out rank-512 seeds four and five, correcting signed pairs from
 a 65,536-entry sieve database on the first 32 of 104 basis rows improved
 on the best uncorrected pair by 21.03\% and 15.23\% in squared length.
@@ -2243,9 +2254,18 @@ and cap, our two search forms and complete enumeration cost 20.42 CPU seconds.
 The ordinary fixed-radius counter in \texttt{fplll} 5.5.0 and both
 PARI/GP 2.17.4 \texttt{qfminim} modes each reached 120 CPU seconds
 before completion. At squared cap 2,000,000 the second test cut visits from 22,177,556 to 179,000.
-At rank 54 the two conductors 81 and 162 have different squared minima,
+At rank 54 on seed zero the conductors 81 and 162 have different squared minima,
 3,750,700 and 3,765,423, each again attained by just two signs.
 \href{https://github.com/sashakolpakov/hooiwagen/blob/main/code/experiments/coefficient-prime-panels/darmstadt/benchmarks/non-dyadic/README.md}{Six organizer files, signed words and complete replay.}
+On 16 fresh conductor-81 seeds, stock \texttt{fplll} proved 13 minima
+and reached its 65-CPU-second limit on three. Seed eight gave
+3,612,681, a rounded length of 1,901 against the listed rank-54 SVP
+score of 1,937 on 17 December. From that seed's organizer basis, the
+stock sieve attained that squared length by 1.19 CPU seconds and a separate
+run proved it minimal in 50.87 CPU seconds, each including input generation.
+Including the seven preceding seeds, the sieve used 12.06 CPU seconds
+to reach the witness and the proof series used 349.92 CPU seconds to
+reach that proof.
 
 For a general conductor, the same orbit can be priced using polynomial
 multiplication. Write $C(z)=z^n\Phi_m(1/z)=\sum_{j=0}^n c_jz^j$,
