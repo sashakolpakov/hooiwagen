@@ -31,7 +31,8 @@ def _make_kit(rows):
         "Darmstadt Ideal Lattice Challenge — manual Approx-SVP submission kit",
         "",
         "The files are ordered from largest dimension to smallest. A file marked",
-        "'Archive copy' is already listed. Skip it when submitting.",
+        "'Archive copy' is already listed or accepted. Skip it when submitting.",
+        "An entry marked pending has a recorded submission awaiting a response.",
         "For each remaining file you choose to submit:",
         "1. Review the dimension-wide Approx-SVP listings before uploading:",
         "   " + STANDINGS,
@@ -85,11 +86,13 @@ def _make_kit(rows):
             context.prec = max(32, len(str(cutoff)) + 8)
             length = format(Decimal(q).sqrt(), ".3f")
         status = str(entry.get("organizer_status", "")).strip() or "No matched posting recorded"
-        archive_only = status.lower().startswith("listed")
+        archive_only = status.lower().startswith(("listed","accepted"))
+        pending = status.lower().startswith("submitted")
         guide.extend([
             "", f"Rank {rank} — {filename}",
             f"Organizer status: {status}",
             ("Action: Archive copy. Skip upload for this listed vector." if archive_only
+             else "Action: Pending submission. Keep the earlier receipt and await a response." if pending
              else "Action: Check the live table before using this file."),
             f"Index: {index}    Random Seed: {seed}",
             f"Squared norm: {q}    Squared Approx cutoff: {cutoff}    Length: {length}",

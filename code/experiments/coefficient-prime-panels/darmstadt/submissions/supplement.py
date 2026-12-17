@@ -140,11 +140,70 @@ def _packet_set(base, summary):
         yield ref["route"], _stage_doc(base, packet, path, holdings)
 
 
+def _signed_archive(base, review):
+    """Check the signed seed archive and leaders against the producer's immutable inputs."""
+    path = base / "signed.json"
+    if not path.is_file():
+        return {}
+    checksum_path = base / "SHA256SUMS"
+    hashes = {name: value for value, name in
+              (line.split() for line in checksum_path.read_text().splitlines() if line)}
+    records = read(path)
+    by_key = {tuple(r["key"]): r for r in records}
+    names = ["signed.json", "review.json", "leaders.json", "protocol.json"]
+    for row in review["rows"]:
+        label = _label(row["key"])
+        names.extend([label + ".json", label + ".hnf.gz"])
+    for name in names:
+        _check(digest((base / name).read_bytes()) == hashes.get(name), base / name)
+    keys = [r["key"] for r in review["rows"]]
+    _check(keys == read(base / "protocol.json")["cases"] and
+           len(by_key) == len(records) == len(keys), path)
+    for row in review["rows"]:
+        stored = by_key[tuple(row["key"])]
+        word_hash = digest(json.dumps(stored["word"], separators=(",", ":")).encode())
+        _check(all(stored[k] == v for k, v in row.items()) and
+               stored["result_sha256"] == hashes[row["source_file"]] and
+               word_hash == stored["word_sha256"], path)
+    leaders = read(base / "leaders.json")
+    _check(set((tuple(r["key"]), r["track"]) for r in leaders) ==
+           set((tuple(r["key"]), r["track"]) for r in review["candidates"])
+           and all(r == by_key[tuple(r["key"])] for r in leaders), base / "leaders.json")
+    return by_key
+
+
+def _earlier_stages(run, doc, base, source):
+    """Preserve signed prior stage minima already covered by the signed archive seal."""
+    seen = {tuple(doc["word"])}
+    for stage in run["stages"]:
+        for label in ("best", "literal", "phase"):
+            if label not in stage:
+                continue
+            entry = stage[label]
+            word = entry["word"]
+            if tuple(word) in seen:
+                continue
+            seen.add(tuple(word))
+            q = sum(x*x for x in word)
+            _check(q == entry["q"] and q >= doc["q"] and len(word) == run["key"][0], source)
+            observed = entry.get("measured_cpu", stage.get("returned_cpu"))
+            _check(observed is not None and 0 <= observed <= run["cpu"], source)
+            prior = dict(doc, word=word, q=q, disposition="research",
+                         ideal_use="yes" if label == "phase" and entry.get("phase") else "no",
+                         method=f"Organizer HNF, retained {stage['name']} stage output {label}.",
+                         note=f"Signed intermediate return by {observed:.6f} CPU s. "
+                              f"Complete seed schedule {run['cpu']:.6f} CPU s, "
+                              f"{run['wall']:.6f} wall s. Final selected squared length {doc['q']}. "
+                              f"Sealed stage receipt SHA-256 {digest(source.read_bytes())}.")
+            yield None, (prior, base, str(source))
+
+
 def _low_set(base, review, snapshots):
     path = base / "review.json"
     rows = review["rows"]
     _check(review["tests"] == len(rows), path)
     leaders = {(tuple(r["key"]), r["track"]): r for r in review["candidates"]}
+    archive = _signed_archive(base, review)
     seen = set()
     for row in rows:
         key = row["key"]
@@ -169,6 +228,7 @@ def _low_set(base, review, snapshots):
                 and other["track"] == hall), path)
             seen.add((tuple(key), hall))
         snapshot = snapshots[hall] if hall else None
+        experiment = review.get("source", "Organizer HNF, fixed ordinary stock schedule.")
         trajectory = ", ".join(f"{s['name']} {s['cpu']:.3f}" for s in run["stages"])
         doc = dict(index=index, seed=seed, word=word, q=q,
                    hnf=str(base / (_label(key) + ".hnf.gz")), hnf_sha=row["hnf"], source=str(source),
@@ -180,9 +240,22 @@ def _low_set(base, review, snapshots):
                    link=snapshot["url"] if snapshot else "", observed=snapshot["saved_utc"] if snapshot else "",
                    note=f"Whole seed {row['charged_cpu']:.6f} CPU s and {row['wall']:.6f} wall s. "
                         f"Winning return observed by {row['winner_seen_cpu']:.6f} CPU s. "
-                        f"Stage CPU seconds: {trajectory}. {review['source']} "
+                        f"Stage CPU seconds: {trajectory}. {experiment} "
                         f"Squared SVP/Approx cutoffs {row['svp_cap']}/{row['approx_cap']}. "
                         f"Verification from {path.name} SHA-256 {digest(path.read_bytes())}.")
+        if "other_q" in row:
+            doc["note"] += (f" Separate comparison at the snapshot: q={row['other_q']}, "
+                            f"{row['other_cpu']:.6f} CPU s, "
+                            f"exact minimum proved by that comparison: {row['other_proved']}.")
+        if archive:
+            sealed = archive[tuple(key)]
+            _check(sealed["word"] == word, base / "signed.json")
+            first = sealed["earliest_measured_strict_retained_stage"]
+            if first:
+                doc["note"] += (f" Earliest measured strict retained return in this hall: "
+                                f"{first['stage']} {first['read']}, q={first['q']}, "
+                                f"{first['cpu']:.6f} CPU s.")
+            yield from _earlier_stages(run, doc, base, source)
         yield hall if winner else None, (doc, base, str(source))
     _check(seen == set(leaders), path)
 
@@ -206,7 +279,8 @@ def supplement_documents(folder):
         if review.is_file():
             data = read(review)
             if (isinstance(data, dict) and data.get("complete") is True
-                    and {"tests", "rows", "candidates", "total_cpu", "source"} <= data.keys()):
+                    and {"tests", "rows", "candidates", "total_cpu"} <= data.keys()
+                    and ("source" in data or base.name == "fresh54-stock")):
                 fresh.extend(_low_set(base, data, snapshots))
     winners = {}
     for i, (hall, (doc, _, _)) in enumerate(fresh):

@@ -468,6 +468,7 @@ def main():
     campaign.add_argument('folder',type=Path)
     cmds.add_parser('rebuild',help='verify the archive and regenerate all derived views')
     cmds.add_parser('verify',help='replay all exact HNF, norm, cutoff and file checks')
+    cmds.add_parser('queue',help='show the shortest designated candidate by hall and dimension')
     show = cmds.add_parser('list',help='list signed vector history')
     for key in ('rank','index','seed'):
         show.add_argument('--'+key,type=int)
@@ -543,6 +544,23 @@ def main():
             if args.cmd == 'rebuild':
                 refresh(home)
             print(f'Verified {len(rows)} distinct signed vectors against {n} complete organizer HNFs.')
+        elif args.cmd == 'queue':
+            chosen = {(r['rank'],'Approx-SVP'):r for r in selections(rows,json.loads((home/POLICY).read_text()))}
+            for r in rows:
+                for obs in r['observations']:
+                    if obs['disposition']!='candidate' or not obs.get('review_hall'):
+                        continue
+                    hall = 'Approx-SVP' if obs['review_hall']=='Approx' else obs['review_hall']
+                    if hall=='Approx-SVP' and int(r['q'])>int(r['cutoff']):
+                        continue
+                    key = r['rank'],hall
+                    if key not in chosen or (int(r['q']),r['id']) < (int(chosen[key]['q']),chosen[key]['id']):
+                        chosen[key] = r
+            events = load_rows(home/EVENTS)
+            print('hall\trank\tindex\tseed\tsquared_length\trecorded_status\tvector')
+            for (rank,hall),r in sorted(chosen.items()):
+                history = [e['status'] for e in events if e['id']==r['id'] and e['hall']==hall]
+                print(hall,rank,r['index'],r['seed'],r['q'],history[-1] if history else 'unrecorded',vecfile(r),sep='\t')
         elif args.cmd == 'list':
             print('rank\tindex\tseed\tsquared_length\tmeets_approx\tdisposition\tentry_id')
             for r in rows:

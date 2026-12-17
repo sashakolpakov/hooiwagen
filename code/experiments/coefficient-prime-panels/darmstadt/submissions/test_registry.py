@@ -1,3 +1,5 @@
+import gzip
+import json
 import sqlite3
 import tempfile
 import unittest
@@ -58,6 +60,24 @@ class ArchiveTest(unittest.TestCase):
         (self.home/registry.vecfile(before[0])).write_text('[0 0]\n')
         with self.assertRaises(ValueError):
             registry.audit(self.home,before)
+
+    def test_a_public_hall_match_requires_the_signed_vector(self):
+        self.sync(self.doc,dict(self.doc,word=[2,-1]))
+        raw = '[-2 1]\n'
+        snap = dict(halls={'Approx':dict(sha256='1'*64,url='https://example.com/hall',
+                                         saved_utc='2026-01-02T00:00:00Z')},
+                    postings=[dict(track='Approx',position=1,rank=2,conductor=4,seed=1,
+                                   payload=raw,payload_sha256=digest(raw.encode()),raw_q=5,score=2,
+                                   contestant='Test',structure='no',solution='https://example.com/entry',
+                                   submitted='2026-01-01')])
+        data = json.dumps(snap).encode()
+        path = self.home/'snapshots'/(digest(data)+'.json.gz')
+        registry.atomic(path,gzip.compress(data,mtime=0))
+        registry.refresh(self.home)
+        with sqlite3.connect(self.home/registry.DATABASE) as db:
+            listed = db.execute('SELECT e.vector_sha FROM organizer_postings p JOIN entries e ON e.id=p.matched_entry_id').fetchall()
+        self.assertEqual(listed,[(digest(raw.encode()),)])
+        self.assertEqual(len(registry.load_rows(self.home/registry.EVENTS)),1)
 
     def test_semantic_input_alias(self):
         self.sync(self.doc)

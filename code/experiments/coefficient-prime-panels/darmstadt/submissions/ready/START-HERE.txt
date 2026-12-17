@@ -1,7 +1,8 @@
 Darmstadt Ideal Lattice Challenge — manual Approx-SVP submission kit
 
 The files are ordered from largest dimension to smallest. A file marked
-'Archive copy' is already listed. Skip it when submitting.
+'Archive copy' is already listed or accepted. Skip it when submitting.
+An entry marked pending has a recorded submission awaiting a response.
 For each remaining file you choose to submit:
 1. Review the dimension-wide Approx-SVP listings before uploading:
    https://www.latticechallenge.org/ideallattice-challenge/alphasvphalloffame.php

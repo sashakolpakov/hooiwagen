@@ -27,11 +27,12 @@ For example, a manifest beside an existing signed rank-128 export can use this s
 
 Use `candidate` for a project entry approved for manual consideration, `research` for a measured result or public-derived transformation retained for review, and `reference` for someone else's signed result. Set `ideal_use` to `yes`, `no`, `mixed` or `unknown`. Supply `note` for the form and `link` for the method citation. A source SHA-256 or HNF SHA-256 supplied in the manifest must match the bytes read. Reimporting an unchanged observation is idempotent. The writer lock serializes overlapping imports, and a failed vector check rejects the batch before publishing its catalog.
 
-[Producer rules](sources.json) let `harvest` read signed output files directly. The included rules cover the rank-128 seed-one corrected-pair outputs, the rank-256 deep-panel outputs and the rank-512 224-row outputs. Each producer file must identify a previously registered HNF by hash. Add a rule for a new producer format or emit the common manifest. The campaign importer reads the team's two organizer hall snapshots and the credited review queue. It matches posted entries by exact signed coefficients, index and seed.
+[Producer rules](sources.json) let `harvest` read signed output files directly. The included rules cover the rank-128 seed-one corrected-pair outputs, the rank-256 deep-panel outputs and the rank-512 224-row outputs. Each producer file must identify a previously registered HNF by hash. Add a rule for a new producer format or emit the common manifest. The campaign importer reads the team's two organizer hall snapshots, the credited review queue and supported sealed research batches. The queue command reports the shortest designated candidate per dimension and hall, including already-listed entries with their status. It matches posted entries by exact signed coefficients, index and seed.
 
 ## Inspect the archive
 
 ```sh
+python3 registry.py queue
 python3 registry.py list --rank 128 --seed 1
 python3 registry.py list --rank 512 --qualified
 python3 registry.py verify
@@ -54,6 +55,6 @@ python3 registry.py record-status ENTRY_ID Approx-SVP submitted --date YYYY-MM-D
 
 ## What verification establishes
 
-The verifier reads every row of the official evaluation-ideal HNF, checks the identity tail, the first column and the cyclotomic footer for the given index and seed. For a word with coordinates $w_i$, rows after the first have coefficients $w_1,\ldots,w_{n-1}$. The remaining coefficient must be an integer and reconstruct the first coordinate exactly. It recomputes the squared length $q=\sum w_i^2$ and verifies the strict Approx-SVP condition $q^n<n^{2n}P^2$, with $P$ the HNF determinant. Every calculation uses integers.
+The verifier reads every row of the official evaluation-ideal HNF, checks the identity tail, the first column and the cyclotomic footer for the given index and seed. For a word with coordinates $w_i$, rows after the first have coefficients $w_1,\ldots,w_{n-1}$. The remaining coefficient must be an integer and reconstruct the first coordinate exactly. It recomputes the squared length $q=\sum w_i^2$ and verifies the strict Approx-SVP condition $q^n<n^{2n}P^2$, with $P$ the HNF determinant. The cutoff comparison uses integers throughout.
 
 A membership and Approx-SVP receipt establishes an attained vector. A claim of a global minimum requires its own proof of exclusion at all shorter lengths. The SVP hall labels in the campaign queue are the producer's classifications. The registry independently verifies the signed word, input and Approx threshold.
