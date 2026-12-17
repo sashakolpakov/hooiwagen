@@ -1,0 +1,10 @@
+#!/bin/bash
+set -eu
+cat > worker-input.txt
+set +e
+/usr/bin/time -f '%e %U %S %x' -o native-clock.txt bash -c 'echo "$$" > native.pid; exec ./closed_ball.native' < worker-input.txt > kernel.stdout 2> kernel.stderr
+rc=$?
+printf '%s\n' "$rc" > native.exit
+cat kernel.stdout
+cat kernel.stderr >&2
+exit "$rc"
