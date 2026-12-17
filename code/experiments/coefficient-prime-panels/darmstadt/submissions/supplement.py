@@ -28,13 +28,34 @@ def _paired(folder):
         return
     hashes = {name: value for value, name in
               (line.split() for line in (base / "SHA256SUMS").read_text().splitlines() if line)}
-    for name in ("supplement.json", "verified.json", "result.json"):
+    for name in ("supplement.json", "verified.json", "result.json", "protocol.md"):
         _check(digest((base / name).read_bytes()) == hashes.get(name), base / name)
     cases = read(path)
     verified = read(base / "verified.json")
     _check(verified["supplement"] == len(cases) and verified["source_sha"] == hashes["result.json"], path)
     listings = {(r["track"], r["position"]): r for r in read(folder / "priced.json")}
     snapshots = read(folder / "snapshots.json")
+    results_path = base / "result.json"
+    results = read(results_path)
+    details = results["details"]
+    _check(results["protocol_sha"] == hashes["protocol.md"] and
+           results["public_snapshot_sha"] == digest((folder / "priced.json").read_bytes()) and
+           results["previous_queue_sha"] == digest((folder / "manual-queue.json").read_bytes()) and
+           len(details) == verified["directed"] and
+           sum(len(d["best_distinct_from_listed_signs"]) for d in details) == verified["retained"],
+           results_path)
+    selected = {(r["index"], r["track"]): r for r in cases}
+    _check(len(selected) == len(cases) == len(results["additional_dimension_leaders"]), path)
+    for leader in results["additional_dimension_leaders"]:
+        pos, hall = leader["index"], leader["track"]
+        detail = details[pos]
+        row = selected[pos, hall]
+        _check(leader == dict(index=pos, track=hall, target=detail["target_key"],
+                              **detail["best_distinct_from_listed_signs"][hall]) and
+               all(row[k] == v for k, v in leader.items()) and
+               row["source_fixture"] == detail["source_key"] and
+               row["substitution"] == detail["source_root_image"] and
+               all(row[k] == detail[k] for k in ("target_hnf_sha256", "source_hnf_sha256")), path)
     for row in cases:
         _, index, seed = row["target"]
         source = row["source"]["transport"]
@@ -60,6 +81,42 @@ def _paired(folder):
                         f"{source['payload_sha256']}. Squared norm {pub['raw_q']} to {row['q']} "
                         f"(change {delta:+d}). {row['scope']}")
         yield doc, base, str(path)
+
+    for pos, detail in enumerate(details):
+        source_key, target_key = detail["source_key"], detail["target_key"]
+        target = folder / "originals" / (_label(target_key) + ".hnf.gz")
+        original = folder / "originals" / (_label(source_key) + ".hnf.gz")
+        _check(digest(wire_bytes(target)) == detail["target_hnf_sha256"], target)
+        _check(digest(wire_bytes(original)) == detail["source_hnf_sha256"], original)
+        for hall, row in detail["best_distinct_from_listed_signs"].items():
+            if (pos, hall) in selected:
+                continue
+            recipe = row["source"]
+            donors = [("transport", source_key)]
+            if "addend" in recipe:
+                donors.append(("addend", target_key))
+            names = []
+            for role, key in donors:
+                ref = recipe[role]
+                pub = listings[ref["track"], ref["position"]]
+                payload = folder / "public-vectors" / f"{ref['track']}-{ref['position']}.gz"
+                _check([pub["rank"], pub["conductor"], pub["seed"]] == key and
+                       all(pub[k] == ref[k] for k in ("contestant", "solution", "raw_q", "payload_sha256")) and
+                       digest(wire_bytes(payload)) == ref["payload_sha256"], payload)
+                names.append(ref["contestant"])
+            sub = detail["source_root_image"]
+            yield dict(index=target_key[1], seed=target_key[2], word=row["word"], q=row["q"],
+                       hnf=str(target), hnf_sha=detail["target_hnf_sha256"], source=str(results_path),
+                       source_sha=verified["source_sha"], disposition="research", ideal_use="yes",
+                       method=f"Public-vector field substitution with sign {sub['sign']}, exponent "
+                              f"{sub['exponent']}. Recorded recipe {json.dumps(recipe, sort_keys=True)}.",
+                       attribution=f"Published donors: {'; '.join(dict.fromkeys(names))}. "
+                                   "Transport and checking: Hooiwagen.",
+                       link=recipe["transport"]["solution"], observed=snapshots[hall]["saved_utc"],
+                       note=f"Retained {hall} result at details[{pos}]. "
+                            f"Source {_label(source_key)}, HNF {detail['source_hnf_sha256']}. "
+                            f"Target {_label(target_key)}, HNF {detail['target_hnf_sha256']}. "
+                            f"Independent verification SHA-256 {hashes['verified.json']}."), base, str(results_path)
 
 
 def _stage_doc(base, packet, path, holdings, stage_bank=False):

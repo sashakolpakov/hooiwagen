@@ -33,7 +33,7 @@ For example, a manifest beside an existing signed rank-128 export can use this s
 
 Use `candidate` for a project entry approved for manual consideration, `research` for a measured result or public-derived transformation retained for review, and `reference` for someone else's signed result. Set `ideal_use` to `yes`, `no`, `mixed` or `unknown`. Supply `note` for the form and `link` for the method citation. A source SHA-256 or HNF SHA-256 supplied in the manifest must match the bytes read. Reimporting an unchanged observation is idempotent. The writer lock serializes overlapping imports, and a failed vector check rejects the batch before publishing its catalog.
 
-[Producer rules](sources.json) let `harvest` read signed output files directly. The included rules cover the rank-128 seed-one corrected-pair outputs, the rank-256 deep-panel outputs and the rank-512 224-row outputs. Each producer file must identify a previously registered HNF by hash. Add a rule for a new producer format or emit the common manifest. The campaign importer reads the team's two organizer hall snapshots, the credited review queue and supported sealed research batches. The queue command reports the shortest designated candidate per dimension and hall, including already-listed entries with their status. It matches posted entries by exact signed coefficients, index and seed.
+[Producer rules](sources.json) let `harvest` read signed output files directly. The included rules cover the rank-128 seed-one corrected-pair outputs, the rank-256 deep-panel outputs and the rank-512 224-row outputs. Each producer file must identify a previously registered HNF by hash. Add a rule for a new producer format or emit the common manifest. The campaign importer reads both organizer hall snapshots, the credited review queue and the saved research batches. When original fixtures are available it catalogs each listed vector under its entrant’s name. It imports the signed outcomes of the three campaign reports, all retained paired-conductor results and signed stock or trial controls. A stage that reached its time limit adds a vector only if its receipt contains a signed output. These reference and research observations remain searchable even when the vector was already known. The queue command reports the shortest designated candidate per dimension and hall, including already-listed entries with their status. It matches posted entries by exact signed coefficients, index and seed.
 
 ## Inspect the archive
 
@@ -43,7 +43,7 @@ python3 registry.py list --rank 128 --seed 1
 python3 registry.py list --rank 512 --qualified
 python3 registry.py verify
 python3 registry.py rebuild
-python3 -m unittest -v test_registry.py
+python3 -m unittest -v
 sqlite3 entries.sqlite3 'SELECT rank,idx,seed,q,vector_file FROM leaderboard WHERE rank=128 AND seed=1;'
 ```
 

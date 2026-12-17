@@ -186,6 +186,39 @@ class ArchiveTest(unittest.TestCase):
             self.assertEqual([e['seed'] for e in json.loads(kit.read('manifest.json'))['entries']], [1])
             self.assertNotIn(entries[0]['file'], kit.namelist())
 
+    def test_campaign_references_and_research_do_not_enter_review(self):
+        from campaign import reference_and_result_documents
+
+        def save(name, data):
+            (self.home / name).write_text(json.dumps(data))
+
+        key = [2,4,1]
+        sha = digest(self.raw)
+        (self.home / 'originals').mkdir()
+        (self.home / 'originals/2-4-1.hnf.gz').write_bytes(gzip.compress(self.raw))
+        save('original-sources.json', [dict(key=key, missing_member=True)])
+        save('supplemental-sources.json', [dict(key=key, hnf_sha256=sha)])
+        save('priced.json', [dict(rank=2, conductor=4, seed=1, raw_q=5, word=[-2,1],
+                                   track='SVP', position=2, solution='https://example.com/result',
+                                   contestant='Posted author', structure='no', submitted='2026-01-01',
+                                   payload_sha256=digest(b'[-2 1]\n'))])
+        save('snapshots.json', {'SVP': dict(saved_utc='2026-01-02T00:00:00Z')})
+        result = dict(key=key, word=[2,-1], q=5, recipe=['rotation','SVP',2,2], cpu=1.0)
+        save('broad-result.json', [result])
+        save('verified.json', [dict(key=key, hnf=True, genuine_polynomial=True, hnf_sha256=sha,
+                                    word_sha256=digest(b'[2,-1]'), recipe=result['recipe'], q=5)])
+        self.assertEqual(registry.ingest(self.home, reference_and_result_documents(self.home)), (2,2))
+        rows, selected = registry.refresh(self.home)
+        self.assertEqual(selected, [])
+        self.assertEqual(registry.queue_choices(rows, selected), {})
+        obs = [row['observations'][0] for row in rows]
+        self.assertEqual({o['disposition'] for o in obs}, {'reference', 'research'})
+        self.assertTrue(all('Posted author' in o['attribution'] for o in obs))
+        result['word'] = [-2,1]
+        save('broad-result.json', [result])
+        with self.assertRaisesRegex(ValueError, 'Unverified'):
+            list(reference_and_result_documents(self.home))
+
 
 if __name__=='__main__':
     unittest.main()

@@ -682,11 +682,13 @@ def main():
             return
         if args.cmd == 'sync-campaign':
             from itertools import chain
-            from campaign import queue_documents, snapshot
+            from archive_controls import control_documents
+            from campaign import queue_documents, reference_and_result_documents, snapshot
             from supplement import supplement_documents
             folder = args.folder.resolve()
             captured = (dump(snapshot(folder))+'\n').encode()
-            added,obs = ingest(home,chain(queue_documents(folder),supplement_documents(folder)))
+            added,obs = ingest(home,chain(queue_documents(folder), supplement_documents(folder),
+                                          reference_and_result_documents(folder), control_documents(folder)))
             path = home/'snapshots'/(digest(captured)+'.json.gz')
             if not path.exists():
                 atomic(path,gzip.compress(captured,mtime=0))

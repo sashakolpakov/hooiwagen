@@ -8,6 +8,67 @@ def read(path):
     return json.loads(path.read_bytes())
 
 
+def reference_and_result_documents(folder):
+    """Archive the posted references and signed outcomes of the three campaign reports."""
+    inventory = folder / 'original-sources.json'
+    reports = [p for p in (folder/'broad-result.json', folder/'divided-result.json',
+                            folder/'units-result.json') if p.is_file()]
+    if not inventory.is_file():
+        if reports:
+            raise ValueError('Campaign results require the original HNF inventory')
+        return
+    fixtures = {tuple(row['key']): row['hnf_sha256'] for row in read(inventory) if not row.get('missing_member')}
+    supplement = folder / 'supplemental-sources.json'
+    if supplement.is_file():
+        for row in read(supplement):
+            if fixtures.setdefault(tuple(row['key']), row['hnf_sha256']) != row['hnf_sha256']:
+                raise ValueError(f"Conflicting HNF digest for {row['key']}")
+    source = folder / 'priced.json'
+    snapshots = read(folder / 'snapshots.json')
+    postings = {}
+    for row in read(source):
+        rank, index, seed = key = (row['rank'], row['conductor'], row['seed'])
+        if len(row['word']) != rank:
+            raise ValueError(f'Published word has the wrong dimension for {key}')
+        fixture = folder / 'originals' / (f'{rank}-{index}-{seed}.hnf.gz')
+        reference = dict(index=index, seed=seed, hnf=str(fixture), hnf_sha=fixtures[key],
+                         word=row['word'], q=row['raw_q'], source=str(source),
+                         attribution=row['contestant'], link=row['solution'], disposition='reference',
+                         method='Published organizer entry', ideal_use=row['structure'],
+                         observed=snapshots[row['track']]['saved_utc'],
+                         note=f"Published {row['submitted']}. Original payload SHA-256 {row['payload_sha256']}.")
+        address = row['track'], row['position']
+        if address in postings:
+            raise ValueError(f'Duplicate organizer posting at {address}')
+        postings[address] = key, reference
+        yield reference, folder, str(source)
+
+    if not reports:
+        return
+    checks = {tuple(item['key']): item for item in read(folder / 'verified.json')}
+    for report in reports:
+        for row in read(report):
+            key = tuple(row['key'])
+            check = checks[key]
+            recipe = row['recipe']
+            encoded = json.dumps(row['word'], separators=(',', ':')).encode()
+            if not (check['hnf'] and check['genuine_polynomial'] and check['hnf_sha256'] == fixtures[key]
+                    and check['word_sha256'] == digest(encoded) and check['q'] == row['q']
+                    and check['recipe'] == recipe and recipe[0] in ('listed', 'rotation')):
+                raise ValueError(f'Unverified source or signed outcome in {report.name} for {key}')
+            original_key, reference = postings[recipe[1], recipe[2]]
+            if original_key != key or (recipe[0] == 'listed' and row['word'] != reference['word']):
+                raise ValueError(f'Wrong published source for {key} in {report.name}')
+            doc = dict(reference, source=str(report), word=row['word'], q=row['q'])
+            if recipe[0] == 'rotation':
+                doc.update(disposition='research', ideal_use='yes',
+                           attribution=f"Published vector: {reference['attribution']}. Rotation: Hooiwagen.",
+                           method=f"Recorded rotation {recipe[3]} of published vector")
+            doc['note'] = (f"{report.name} retained this signed result. Recorded CPU for this fixture: "
+                           f"{row['cpu']} s. Source posting: {reference['link']}.")
+            yield doc, folder, str(report)
+
+
 def queue_documents(folder):
     queue = folder/'manual-queue.json'
     listings = {(d['track'],d['position']):d for d in read(folder/'priced.json')}
