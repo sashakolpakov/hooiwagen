@@ -20,6 +20,61 @@ The squared cutoff is the largest qualifying integer for the named input.
 The organizer determines admission. All lengths below use the original
 coefficient order. Decimal lengths are rounded to three decimal places.
 
+Rank 352 — rank-352_index-353_seed-0.txt
+Organizer status: No matched posting recorded
+Action: Check the live table before using this file.
+Index: 353    Random Seed: 0
+Squared norm: 91162723313    Squared Approx cutoff: 129796705046    Length: 301931.653
+Uses the structure of ideal lattices: yes
+Method: Hooiwagen exact original-hnf prefix preparation, projected block tours, and retained intermediate physical output
+Attribution: Hooiwagen project
+Organizer note: Hooiwagen project. Exact original-HNF prefix preparation, projected block tours, and retained intermediate physical output from the original organizer HNF. Final search stage 54.502 CPU seconds. Squared norm 91162723313. This vector meets the organizer cutoff.
+Reference: https://github.com/sashakolpakov/hooiwagen
+
+Rank 348 — rank-348_index-349_seed-0.txt
+Organizer status: No matched posting recorded
+Action: Check the live table before using this file.
+Index: 349    Random Seed: 0
+Squared norm: 94082007191    Squared Approx cutoff: 126563606025    Length: 306727.904
+Uses the structure of ideal lattices: yes
+Method: Hooiwagen integral gram preparation, projected block reduction by integral row insertion, and exact physical row grading
+Attribution: Hooiwagen project
+Organizer note: Hooiwagen project. Integral Gram preparation, projected block reduction by integral row insertion, and exact physical row grading from the original organizer HNF. Final search stage 67.807 CPU seconds. Squared norm 94082007191. This vector meets the organizer cutoff.
+Reference: https://github.com/sashakolpakov/hooiwagen
+
+Rank 344 — rank-344_index-519_seed-0.txt
+Organizer status: No matched posting recorded
+Action: Check the live table before using this file.
+Index: 519    Random Seed: 0
+Squared norm: 73738582107    Squared Approx cutoff: 123866644974    Length: 271548.489
+Uses the structure of ideal lattices: yes
+Method: Hooiwagen exact hnf prefix extension from 260 to 272 coordinates, projected block tours, and retained intermediate physical output
+Attribution: Hooiwagen project
+Organizer note: Hooiwagen project. Exact HNF prefix extension from 260 to 272 coordinates, projected block tours, and retained intermediate physical output from the original organizer HNF. Final search stage 66.086 CPU seconds. Squared norm 73738582107. This vector meets the organizer cutoff.
+Reference: https://github.com/sashakolpakov/hooiwagen
+
+Rank 342 — rank-342_index-361_seed-0.txt
+Organizer status: No matched posting recorded
+Action: Check the live table before using this file.
+Index: 361    Random Seed: 0
+Squared norm: 76324354398    Squared Approx cutoff: 122570902094    Length: 276268.627
+Uses the structure of ideal lattices: yes
+Method: Hooiwagen exact original-hnf prefix preparation, projected block tours, and retained intermediate physical output
+Attribution: Hooiwagen project
+Organizer note: Hooiwagen project. Exact original-HNF prefix preparation, projected block tours, and retained intermediate physical output from the original organizer HNF. Final search stage 65.605 CPU seconds. Squared norm 76324354398. This vector meets the organizer cutoff.
+Reference: https://github.com/sashakolpakov/hooiwagen
+
+Rank 332 — rank-332_index-501_seed-0.txt
+Organizer status: No matched posting recorded
+Action: Check the live table before using this file.
+Index: 501    Random Seed: 0
+Squared norm: 84959992689    Squared Approx cutoff: 115561447123    Length: 291478.975
+Uses the structure of ideal lattices: yes
+Method: Hooiwagen exact original-hnf prefix preparation, projected block tours, and retained intermediate physical output
+Attribution: Hooiwagen project
+Organizer note: Hooiwagen project. Exact original-HNF prefix preparation, projected block tours, and retained intermediate physical output from the original organizer HNF. Final search stage 76.161 CPU seconds. Squared norm 84959992689. This vector meets the organizer cutoff.
+Reference: https://github.com/sashakolpakov/hooiwagen
+
 Rank 330 — rank-330_index-331_seed-0.txt
 Organizer status: No matched posting recorded
 Action: Check the live table before using this file.

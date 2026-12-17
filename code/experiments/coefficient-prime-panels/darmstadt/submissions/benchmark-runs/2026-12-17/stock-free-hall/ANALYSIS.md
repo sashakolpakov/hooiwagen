@@ -128,7 +128,7 @@ vacancies. At rank 54, preserving partial results after a basis change
 independently recovered an already certified minimum and improved the
 posted leader. The held-out rank-330 continuation crossed its
 cutoff after a near miss at width 48. The checked snapshot contains
-36 slots, 25 vacancy fills and eleven leader replacements, including
+41 slots, 30 vacancy fills and eleven leader replacements, including
 band-specific phase readouts at ranks 52 and 60.
 [Campaign export](../../../STRICT-CAMPAIGN.csv) ·
 [Guard and continuation evidence](NO-RETURN.md)
@@ -149,6 +149,25 @@ left the winning row unchanged. The raw qualifier was already
 verified after 121.968 CPU seconds on that chain. Early phase scans
 were deferred. [Five-stage acquisition and verification](rank328-664-0-prefix/verified.json)
 
+Rank 332 also qualified on an unchanged coordinate prefix. Width 48
+returned 178,904,447,281, 55% above its Approx cutoff. The width-56
+observer retained its first qualifying physical row after 18.522
+native CPU seconds on the paid frame and recorded 84,959,992,689
+after 70.290 native CPU seconds. Independent replay rechecked the
+signed original coordinates and the exact determinant.
+[Verified width-56 continuation](rank332-501-0-observed/verified.json)
+
+Rank 348 tested the raw-row stopping rule from a frozen vacancy plan.
+The checked width-56 terminal frame had five qualifying rows, and
+its first was also the shortest at 94,082,007,191. The cold chain ran
+in 198.649 CPU seconds with no phase scan. Rank 352's width-56
+frame missed at 138,689,503,545, and its single-phase scan returned
+no hit. Retaining intermediate physical rows during width 60
+produced a qualifying 91,162,723,313. The retained event occurred
+after 51.221 native CPU seconds on the prepared frame.
+[Rank 348 chain](rank348-349-0-cold-native/result.json) ·
+[Rank 352 replay](rank352-353-0-observed/verified.json)
+
 ## Exact improvements to the pipeline
 
 **Read the physical word at insertion time.** On fixed width-58
@@ -157,6 +176,42 @@ was 12.07% and 9.68% shorter squared than the best final-basis phase
 return. Both remained above their public leaders. An output stream
 preserves this gain without changing the row operations.
 [Same-trajectory signed results](adaptive-followup/README.md#physical-outputs-during-projected-tours)
+
+**Extend a paid prefix before recomputing a larger basis.** Express
+the head of each newly appended HNF row in the old basis, round its
+coordinates exactly, and subtract the corresponding integer row
+combination. A nearest-plane correction further reduces the small
+head. The old block stays intact. The new rows have an identity block
+on the appended coordinates, so the determinant keeps absolute
+value $P$. The exact verifier checks every resulting row against the
+original fixture.
+
+The rank-342 extension from 252 to 280 coordinates took 12.21 CPU
+seconds, and the rank-408 extension from 276 to 316 took 22.11 CPU
+seconds. The respective wider tours reached 192,490,591,759 and
+2,377,837,228,324. Both initial continuations exceeded their Approx
+cutoffs. Rank 342 then qualified at 76,324,354,398 during width 62
+on the same 280 coordinates. The winning row appeared at 54.278
+native CPU seconds on the paid width-56 terminal frame. The rank-408
+extension reached a valid 316-coordinate frame and completed width
+56, whereas the earlier 296-coordinate branch encountered a
+coefficient guard during width 36. The frames and parameters differ.
+[Exact extension driver](extend_prefix.py) ·
+[Paired replay and wider-search outcomes](prefix-extension-checked.json) ·
+[Rank 342 signed receipt](361-0-b62-observed-d280.json)
+
+The rank-344 literal input qualified after increasing the support
+from 260 to 272. The original width-56 terminal frame returned
+130,651,738,699, 5.48% above the Approx cutoff. A complete phase
+scan left that finite minimum unchanged. The larger exact frame and
+four observed tours took 79.34 measured CPU seconds after the paid
+frame. The first qualifier used only the old 260 coordinates, which
+demonstrates that adding rows changed the search even before an added
+coordinate appeared in a return. The best squared length
+73,738,582,107 uses all 12 added coordinates. No runtime comparison
+with a cold 272-row preparation was measured.
+[Smaller frame and phase check](rank344-519-0-prefix/verified-phase.json) ·
+[Exact extension and signed observations](rank344-519-0-prefix/verified-observed-272.json)
 
 **Cache the first-coordinate Gram functional.** A raw HNF row
 \(c_i e_0+e_i\) first enters when the earlier rows span coordinates below

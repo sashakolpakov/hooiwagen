@@ -1,0 +1,71 @@
+{
+  "archive_url": "https://www.latticechallenge.org/ideallattice-challenge/download/ideallatticedim352.zip",
+  "archive_sha256": "655436e398476c04555c07c9434a13ad80768f850b50cb95a4003b6fb669bf5d",
+  "member": "ideallatticedim352index353seed0.txt",
+  "catalog_HNF_sha256": "48838e082dc73a04b1738437bf9523e6e57ba40b100bc357736537f567e8869a",
+  "receipt_sha256": "85440997de38f19040f1d4263ee8bf7c02cd340899dd912b20520214773bbea8",
+  "native_plan_sha256": "bdbed2f4de88366dc7b3151b5389c96c38f406d929a3203a1da891499030ab10",
+  "ancestry": [
+    {
+      "path": "353-0-growth-p274-s25-adaptive-carry.json",
+      "receipt_sha": "cb3240236337e226e031f7a0765ba4b8aea4ca7d167295eae4d5e28c4fa7dba8",
+      "basis_sha": "7e438e9f812b9a9dd2a89e538c7f88e8f5809fb168711cd9e0c8895d94c04ee5",
+      "input_basis_sha": null,
+      "parent_sha": null,
+      "full_ancestral_frame_verified": true,
+      "CPU": 60.929804999999995,
+      "elapsed": 89.33066012477502
+    },
+    {
+      "path": "353-0-growth-p274-s25-adaptive-carry-refined-999-1000-0-fast1.json",
+      "receipt_sha": "6b03db58c2fac0d752a4dc01a331891bb8fbb55b086387fb34016b2e423fea9a",
+      "basis_sha": "fb6cc9887dcbcb788ced3a2221749bc25ea1f65e57db7c73fe48e0505162603f",
+      "input_basis_sha": "7e438e9f812b9a9dd2a89e538c7f88e8f5809fb168711cd9e0c8895d94c04ee5",
+      "parent_sha": "cb3240236337e226e031f7a0765ba4b8aea4ca7d167295eae4d5e28c4fa7dba8",
+      "full_ancestral_frame_verified": true,
+      "CPU": 17.570936000000003,
+      "elapsed": 42.157885666936636
+    },
+    {
+      "path": "353-0-growth-p274-s25-adaptive-carry-refined-999-1000-0-fast1-refined-99-100-0-b30-t5-n140000.json",
+      "receipt_sha": "01d65e0f233f2d6b61a07b76abc3ab1ec13b39e8e73a275a6f5f697c7f9e4f01",
+      "basis_sha": "5a171712f09a1364ccd2dc7359db45251ca1c7dd5feb71d30d23aba1169bb597",
+      "input_basis_sha": "fb6cc9887dcbcb788ced3a2221749bc25ea1f65e57db7c73fe48e0505162603f",
+      "parent_sha": "6b03db58c2fac0d752a4dc01a331891bb8fbb55b086387fb34016b2e423fea9a",
+      "full_ancestral_frame_verified": true,
+      "CPU": 20.876166999999995,
+      "elapsed": 53.30160920834169
+    },
+    {
+      "path": "353-0-growth-p274-s25-adaptive-carry-refined-999-1000-0-fast1-refined-99-100-0-b30-t5-n140000-refined-995-1000-0-b42-t5-n650000.json",
+      "receipt_sha": "27e2de5ea6fa264111ba292601e4e3612a548069d4626c613838c1657ec24f1b",
+      "basis_sha": "f6ad37bde41b922dd5c1cf7ab96e942d901d0131cd00eca26240205b54e02402",
+      "input_basis_sha": "5a171712f09a1364ccd2dc7359db45251ca1c7dd5feb71d30d23aba1169bb597",
+      "parent_sha": "01d65e0f233f2d6b61a07b76abc3ab1ec13b39e8e73a275a6f5f697c7f9e4f01",
+      "full_ancestral_frame_verified": true,
+      "CPU": 8.56231799999999,
+      "elapsed": 18.67824766691774
+    },
+    {
+      "path": "353-0-growth-p274-s25-adaptive-carry-refined-999-1000-0-fast1-refined-99-100-0-b30-t5-n140000-refined-995-1000-0-b42-t5-n650000-refined-995-1000-0-b48-t5-n950000.json",
+      "receipt_sha": "8b5705f09572e0a4806df4dab0a176e1e47fb3fb49cd64fe0a77a5572c3fe908",
+      "basis_sha": "824605c26a7eda730814aa0165d9185ba5cb225f38e3058cbb7ae5c7e48dabf0",
+      "input_basis_sha": "f6ad37bde41b922dd5c1cf7ab96e942d901d0131cd00eca26240205b54e02402",
+      "parent_sha": "27e2de5ea6fa264111ba292601e4e3612a548069d4626c613838c1657ec24f1b",
+      "full_ancestral_frame_verified": true,
+      "CPU": 23.55566800000001,
+      "elapsed": 53.7126984577626
+    },
+    {
+      "path": "353-0-growth-p274-s25-adaptive-carry-refined-999-1000-0-fast1-refined-99-100-0-b30-t5-n140000-refined-995-1000-0-b42-t5-n650000-refined-995-1000-0-b48-t5-n950000-refined-995-1000-0-b56-t4-n1100000-wide.json",
+      "receipt_sha": "0da961d88f587da7917a9935afe1fcb6e4c0e8dd7d013d55bd6494fc8e65a660",
+      "basis_sha": "699971391f8e024781cbcbd2a31709369b2fc2d223df62c6a75c79bf2c65217f",
+      "input_basis_sha": "824605c26a7eda730814aa0165d9185ba5cb225f38e3058cbb7ae5c7e48dabf0",
+      "parent_sha": "8b5705f09572e0a4806df4dab0a176e1e47fb3fb49cd64fe0a77a5572c3fe908",
+      "full_ancestral_frame_verified": true,
+      "CPU": 68.025587,
+      "elapsed": 154.07616795925424
+    }
+  ],
+  "exact_input_payload_sha256": "b699e8a8ba9a6876eaef994de9e7b9363c956e5e73bdfc4d2bd7bf968eb759dc"
+}
