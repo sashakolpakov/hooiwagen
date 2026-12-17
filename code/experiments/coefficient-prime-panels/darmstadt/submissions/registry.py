@@ -95,6 +95,10 @@ def metadata(doc, directory, evidence):
             fields[key] = fields[key].replace(prefix+'research-audits/', 'research-audits/')
     if fields['disposition'] not in ('candidate','research','reference'):
         raise ValueError('disposition must be candidate, research or reference')
+    if doc.get('source_group'):
+        if doc['source_group'] not in ('project', 'public_derived'):
+            raise ValueError('source_group must be project or public_derived')
+        fields['source_group'] = doc['source_group']
     if fields['ideal_use'] not in ('yes','no','mixed','unknown'):
         raise ValueError('ideal_use must be yes, no, mixed or unknown')
     if not fields['method'] or not fields['attribution']:
@@ -293,7 +297,8 @@ PRAGMA user_version = 1;
 """
 
 
-def make_database(home,rows,events,postings):
+def make_database(home,rows,events,postings,captures,review):
+    from hall_assessment import add_assessment, csv_report, summary_report
     fd,name = tempfile.mkstemp(dir=home,suffix='.sqlite.tmp')
     os.close(fd)
     try:
@@ -339,10 +344,17 @@ def make_database(home,rows,events,postings):
                 :snapshot_sha,:hall,:position,:rank,:idx,:seed,:entrant,:submitted,:q,
                 :payload,:payload_sha,:vector_sha,:score,:structure,:url,:hall_url,:hall_sha,
                 :observed,:matched_entry_id)''', postings)
+            add_assessment(db, home, rows, captures, postings, review)
+            dimensions = csv_report(db, 'dimension_opportunities', 'hall,rank')
+            comparisons = csv_report(db, 'current_public_entries', 'hall,position')
+            assessment = summary_report(db, captures)
             db.commit()
         finally:
             db.close()
         atomic(home/DATABASE,Path(name).read_bytes())
+        atomic(home/'HALL-DIMENSIONS.csv', dimensions)
+        atomic(home/'ALL-POSTINGS.csv', comparisons)
+        atomic(home/'WHOLE-LIST.md', assessment)
     finally:
         Path(name).unlink(missing_ok=True)
 
@@ -367,6 +379,8 @@ def report(home,rows,selected,events,postings):
     manual = sum(e['status']!='listed' for e in events)
     captures = len({p['snapshot_sha'] for p in postings})
     lines = ['# Darmstadt entry index','',
+             '[Whole-list assessment](WHOLE-LIST.md) · [Every posting](ALL-POSTINGS.csv) · '
+             '[Vacancies and replacements](HALL-DIMENSIONS.csv)','',
              f'{len(rows)} distinct signed vectors on {len(groups)} organizer inputs. '
              f"{len(postings)} public organizer posting observations across {captures} archived snapshot{'s' if captures!=1 else ''}. "
              f'{manual} manual submission status events recorded.','',
@@ -582,8 +596,9 @@ def refresh(home):
         data.append(dict(r,**{**chosen,'note':chosen.get('form_note') or chosen['note']},
                          organizer_status=status,vector_text=(home/vecfile(r)).read_text()))
     export_kit(data,home/'ready',home/'Darmstadt-Approx-SVP.zip')
-    export_review_kit(pending_review(home, rows, selected, captures, postings, events), home/'Darmstadt-Review.zip')
-    make_database(home,rows,events,postings)
+    pending = pending_review(home, rows, selected, captures, postings, events)
+    export_review_kit(pending, home/'Darmstadt-Review.zip')
+    make_database(home,rows,events,postings,captures,pending)
     report(home,rows,selected,events,postings)
     standings_report(home, rows, selected, captures, postings)
     return rows,selected
@@ -593,10 +608,12 @@ def documents(paths):
     for path in paths:
         if path.is_dir():
             yield from documents(sorted(p for p in path.iterdir() if p.suffix in ('.json','.jsonl')))
-        elif path.suffix == '.jsonl':
-            for line_no,line in enumerate(path.read_text().splitlines(),1):
-                if line.strip():
-                    yield json.loads(line),path.parent,f'{path}:{line_no}'
+        elif path.suffix == '.jsonl' or path.name.endswith('.jsonl.gz'):
+            opener = gzip.open if path.suffix == '.gz' else open
+            with opener(path, 'rt', encoding='utf-8') as manifest:
+                for line_no,line in enumerate(manifest,1):
+                    if line.strip():
+                        yield json.loads(line),path.parent,f'{path}:{line_no}'
         else:
             doc = json.loads(path.read_text())
             for item in doc if isinstance(doc,list) else [doc]:
@@ -627,6 +644,9 @@ def main():
     harvest.add_argument('root',type=Path,help='path to the plan-followthrough research directory')
     campaign = cmds.add_parser('sync-campaign',help='import an organizer campaign queue and reconcile dated public postings')
     campaign.add_argument('folder',type=Path)
+    standings = cmds.add_parser('sync-standings',help='import dated public listings and check their signed vectors against registered inputs')
+    standings.add_argument('folder',type=Path)
+    standings.add_argument('--fixture-dir',type=Path,help='directory of organizer ideallatticedim{rank}index{index}seed{seed}.txt files')
     cmds.add_parser('rebuild',help='verify the archive and regenerate all derived views')
     cmds.add_parser('verify',help='replay all exact HNF, norm, cutoff and file checks')
     cmds.add_parser('queue',help='show the shortest designated candidate by hall and dimension')
@@ -679,6 +699,40 @@ def main():
             added,obs = ingest(home,docs)
             rows,selected = refresh(home)
             print(f'{added} new vectors, {obs} new observations; {len(rows)} archived.')
+            return
+        if args.cmd == 'sync-standings':
+            from campaign import snapshot
+            folder = args.folder.resolve()
+            snap = snapshot(folder)
+            public = []
+            known = {(r['index'],r['seed']) for r in load_rows(home/LEDGER)}
+            missing = set()
+            for p in snap['postings']:
+                key = p['conductor'], p['seed']
+                doc = dict(index=p['conductor'], seed=p['seed'], word=parse_vector(p['payload']),
+                           q=p['raw_q'], source=str(folder/'priced.json'), method='Published organizer entry',
+                           attribution=p['contestant'], ideal_use=p['structure'], disposition='reference',
+                           link=p['solution'], observed=snap['halls'][p['track']]['saved_utc'],
+                           note=f"Published {p['submitted']}. Original payload SHA-256 {p['payload_sha256']}.")
+                if key not in known:
+                    name = f"ideallatticedim{p['rank']}index{key[0]}seed{key[1]}.txt"
+                    directory = (args.fixture_dir or folder / 'originals').resolve()
+                    original = next((f for f in (directory/name,directory/(name+'.gz')) if f.is_file()), None)
+                    if original is None:
+                        missing.add(name)
+                        continue
+                    doc['hnf'] = str(original)
+                    known.add(key)
+                public.append((doc, folder, str(folder/'priced.json')))
+            added, obs = ingest(home, public)
+            captured = (dump(snap)+'\n').encode()
+            atomic(home/'snapshots'/(digest(captured)+'.json.gz'),gzip.compress(captured,mtime=0))
+            refresh(home)
+            print(f"{len(snap['postings'])} public postings archived, {len(public)} HNF-checked; "
+                  f"{added} new vectors, {obs} new observations.")
+            if missing:
+                print('For HNF verification, rerun sync-standings with --fixture-dir containing:')
+                print('\n'.join(sorted(missing)))
             return
         if args.cmd == 'sync-campaign':
             from itertools import chain

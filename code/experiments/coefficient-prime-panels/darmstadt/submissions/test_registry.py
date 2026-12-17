@@ -128,6 +128,45 @@ class ArchiveTest(unittest.TestCase):
         self.assertNotIn('Listed #', empty)
         self.assertIn('| Approx-SVP | 0 | 1 | 0 | 0 |', empty)
 
+    def test_whole_hall_separates_seed_provenance_and_numeric_eligibility(self):
+        (self.home / 'seed2.hnf').write_bytes(self.raw.replace(b'2 4 1', b'2 4 2'))
+        self.sync(
+            dict(self.doc, word=[3,1], q=10, review_hall='SVP'),
+            dict(self.doc, seed=2, hnf='seed2.hnf'),
+            dict(self.doc, word=[1,2], method='Public-vector rotation', disposition='research'),
+            dict(self.doc, word=[2,-1], disposition='reference'),
+            dict(self.doc, word=[-4,2], q=20),
+        )
+        payload = registry.vector_text([3,1])
+        posting = dict(track='Approx', position=1, rank=2, conductor=4, seed=1,
+                       payload=payload, payload_sha256=digest(payload.encode()), raw_q=10,
+                       score=3, contestant='Test', structure='no', submitted='2026-01-01',
+                       solution='https://example.com/entry')
+        halls = {h: dict(saved_utc='2026-01-02T00:00:00Z', sha256='a'*64,
+                        url=f'https://example.com/{h}') for h in ('SVP','Approx')}
+        data = json.dumps(dict(halls=halls, postings=[posting])).encode()
+        registry.atomic(self.home / 'snapshots' / (digest(data)+'.json.gz'), gzip.compress(data,mtime=0))
+        registry.refresh(self.home)
+
+        with closing(sqlite3.connect(self.home / registry.DATABASE)) as db:
+            routed = db.execute('''SELECT source_group,seed,q,hall FROM routed_entries
+                JOIN entries ON entries.id=entry_id JOIN inputs USING(hnf_sha)
+                ORDER BY source_group,seed,length(q),q''').fetchall()
+            self.assertEqual(routed, [
+                ('project', 1, '10', 'Approx-SVP'), ('project', 1, '20', 'outside'),
+                ('project', 2, '5', 'Approx-SVP'), ('public_derived', 1, '5', 'Approx-SVP'),
+            ])
+            comparisons = db.execute('''SELECT source_group,same_input_q,same_input_verdict,
+                dimension_q,dimension_verdict FROM hall_comparisons
+                WHERE hall='Approx-SVP' AND position=1 ORDER BY source_group''').fetchall()
+            self.assertEqual(comparisons, [
+                ('project', '10', 'equal squared length', '5', 'strict improvement'),
+                ('public_derived', '5', 'strict improvement', '5', 'strict improvement'),
+            ])
+            self.assertEqual(db.execute('''SELECT source_group,local_seed FROM hall_dimensions
+                WHERE hall='Approx-SVP' AND rank=2 ORDER BY source_group''').fetchall(),
+                [('project', 2), ('public_derived', 1)])
+
     def test_pending_export_uses_hall_evidence_and_submission_history(self):
         (self.home/'other.hnf').write_bytes(self.raw.replace(b'2 4 1', b'2 4 2'))
         self.sync(self.doc, dict(self.doc, seed=2, hnf='other.hnf', review_hall='SVP'))

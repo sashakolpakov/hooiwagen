@@ -1,0 +1,58 @@
+# Whole-list assessment
+
+The database covers **375 public postings** in 97 dimensions. The manual review ZIP contains **17 candidate entries**. A strict win requires a lower squared length and a lower displayed score.
+
+[Every public posting](ALL-POSTINGS.csv) · [Every dimension and hall](HALL-DIMENSIONS.csv) · [SQLite database](entries.sqlite3) · [Manual review ZIP](Darmstadt-Review.zip)
+
+| Hall | Postings | Occupied dimensions | Leaders beaten by project runs | Leaders beaten using credited public vectors | Vacancies | Vacancies with a project vector |
+|---|---:|---:|---:|---:|---:|---:|
+| Approx-SVP | 275 | 95 | 7 | 33 | 182 | 2 |
+| SVP | 100 | 40 | 5 | 2 | 237 | 3 |
+
+Credited public-vector results also have smaller exact norms with tied displayed scores at Approx-SVP rank 178, Approx-SVP rank 250, SVP rank 102. The strict-win columns exclude these cases.
+
+The [organizer catalog](organizer-catalog/dimensions.csv) advertises 243 dimensions. The union of its clickable downloads and the posted dimensions contains 277 ranks. 180 catalog ranks have no posting in either hall.
+
+The archive also holds eligible-length local results at ranks 4, 16, 32, 40, 42. These dimensions have neither an advertised download nor a posting in the snapshot. Organizer acceptance is unconfirmed. They are recorded in the SQLite view `unlisted_local_results` and excluded from the vacancy count.
+
+## Comparisons with individual public entries
+
+| Hall | Posted entries beaten with a project vector in the same dimension | Of all postings, beaten on the identical index and seed |
+|---|---:|---:|
+| Approx-SVP | 28 | 9 |
+| SVP | 10 | 2 |
+
+Both columns require that the project vector qualifies for the same hall as the posting. A dimension result can use another index or seed. Multiple postings may share a dimension. Each posting has one CSV row with its signed vector path, entrant, date, score and comparison results.
+
+Project entries have documented runs. Some use previously prepared inputs. The credited public-vector group includes rotations and transfers between conductors. A transfer can beat a target hall score while being longer than the published donor. The database preserves the source and attribution.
+
+The organizer tests the SVP length cutoff first and the Approx cutoff second. A shortest-vector proof settles that particular lattice. Another seed can still improve the dimension. [Organizer rules](https://www.latticechallenge.org/ideallattice-challenge/)
+
+## Entries in the manual review ZIP
+
+| Hall | Rank | Index / seed | Public display | Project display | Squared length | Action |
+|---|---:|---|---:|---:|---:|---|
+| Approx-SVP | 52 | 53 / 2 | 1975 | 1,965 | [3,861,379](vectors/53-2/3861379-5a3265f8a378104f.txt) | improve leader |
+| Approx-SVP | 54 | 81 / 14 | Vacant | 1,989 | [3,955,005](vectors/81-14/3955005-dd81d946d7edd69d.txt) | fill vacancy |
+| Approx-SVP | 56 | 87 / 8 | Vacant | 2,032 | [4,128,075](vectors/87-8/4128075-471748bb8434685a.txt) | fill vacancy |
+| Approx-SVP | 58 | 118 / 1 | 2082 | 2,054 | [4,218,775](vectors/118-1/4218775-0f9764f917dcc766.txt) | improve leader |
+| Approx-SVP | 60 | 93 / 22 | 2106 | 2,090 | [4,369,625](vectors/93-22/4369625-0e4231d819ec73d9.txt) | improve leader |
+| Approx-SVP | 64 | 160 / 21 | 2188 | 2,150 | [4,623,936](vectors/160-21/4623936-6ffac1cd1a0230b8.txt) | improve leader |
+| Approx-SVP | 66 | 67 / 24 | 2198 | 2,192 | [4,805,703](vectors/67-24/4805703-df685f928cf5f9e8.txt) | improve leader |
+| Approx-SVP | 70 | 71 / 4 | 2257 | 2,255 | [5,083,813](vectors/71-4/5083813-7c3a32cc64e7a1c4.txt) | improve leader |
+| Approx-SVP | 128 | 256 / 1 | 3652 | 3,646 | [13,293,838](vectors/256-1/13293838-c5d190043d36e896.txt) | improve leader |
+| SVP | 52 | 53 / 5 | Vacant | 1,776 | [3,154,590](vectors/53-5/3154590-176be15be7bf74da.txt) | fill vacancy |
+| SVP | 54 | 81 / 8 | 1937 | 1,901 | [3,612,681](vectors/81-8/3612681-9785510ce449ca04.txt) | improve leader |
+| SVP | 56 | 87 / 1 | 1941 | 1,881 | [3,539,441](vectors/87-1/3539441-a833a3f4025f5faf.txt) | improve leader |
+| SVP | 58 | 118 / 3 | Vacant | 1,997 | [3,986,716](vectors/118-3/3986716-c798811402036c7f.txt) | fill vacancy |
+| SVP | 60 | 93 / 1 | 2015 | 1,859 | [3,455,647](vectors/93-1/3455647-d9dc794ead066e46.txt) | improve leader |
+| SVP | 64 | 160 / 4 | 2038 | 1,975 | [3,899,973](vectors/160-4/3899973-d07f03859ba30ae1.txt) | improve leader |
+| SVP | 66 | 67 / 2 | 2191 | 2,105 | [4,431,322](vectors/67-2/4431322-05cd21338c571bf0.txt) | improve leader |
+| SVP | 70 | 71 / 2 | Vacant | 2,234 | [4,992,331](vectors/71-2/4992331-b26bb26b766a32b0.txt) | fill vacancy |
+
+The dimension CSV also gives the shortest archived project result that routes to each hall. A shorter research observation can differ from the designated manual entry.
+
+## Capture dates
+
+- SVP, [2026-12-17T13:42:51.794280+00:00](snapshots/495e29a9c6b858a1fc10dd57138234c9af9acaf98c18f6f646347108a76444af.json.gz)
+- Approx-SVP, [2026-12-17T13:42:52.578861+00:00](snapshots/495e29a9c6b858a1fc10dd57138234c9af9acaf98c18f6f646347108a76444af.json.gz)

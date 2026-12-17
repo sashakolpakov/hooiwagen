@@ -1,0 +1,80 @@
+{
+  "listed": {
+    "status_counts": {
+      "completed": 25,
+      "cpu_guard": 139
+    },
+    "count_verified_output_rows": 1716,
+    "hall_verdict_counts": {
+      "no_strict_display_improvement": 23,
+      "open_dimension_slot": 2
+    },
+    "cpu_by_status": {
+      "completed": 24.879884999999998,
+      "cpu_guard": 279.137381
+    },
+    "child_cpu": 304.017266,
+    "child_wall_sum": 498.6060909559019,
+    "batch_wall": 250.810076917056,
+    "verification_cpu": 0.573914
+  },
+  "listed_parameters": {
+    "started": "2026-12-17T13:41:57.404941+00:00",
+    "host": "macOS-26.4.1-arm64-arm-64bit-Mach-O",
+    "machine": "arm64",
+    "solver_sha256": "82a14df11817f18c00d1b6fdb4b9e5f1db6cd615327209a666547e90a07fa515",
+    "libflatter_sha256": "0f0d79b49ec0f9c279e846cd07840a769b9b2509327fcaf444902614137f26ae",
+    "omp_num_threads": 1,
+    "cpu_soft": 2,
+    "cpu_hard": 3,
+    "wall_timeout": 30,
+    "worker_processes": 2,
+    "python": "3.14.6 (main, Jun 10 2026, 10:03:53) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "input_files": {
+      "original-sources.json": "150e5fe64b1974af3733fb3406acd5d0d07a227942460a7b2797d7a47462f819",
+      "supplemental-sources.json": "602040e7dab48292fbcc2d56df460b041044a3f344b218508bb72016123220ab",
+      "priced.json": "a40a354e9ecb6eb2f29ec186df599302dda327ad84a15f734069c07a82899c5b",
+      "routing.json": "811b3065510f38573b583511fc6fa62fbab5d3a08207415d53dbef2c652d3e85",
+      "snapshots.json": "92cc46bb7f2e07c93c23fbb1685ed05352c259e09c948d8c0f3874473eaec3e2"
+    },
+    "ended": "2026-12-17T13:46:08.243810+00:00",
+    "batch_wall": 250.810076917056
+  },
+  "listed_source_sha256": {
+    "metadata.json": "fefba54410ea444a7e35c733e26ea2587d5f9f3e8ddd7a2f0241ac1ffa6487e7",
+    "verified.json": "5d0f0546c3a1d159847f18fb4efacda66effffb8e499ec8bbb4f7dd78a7e1118",
+    "fixtures.csv": "dfeea011d646be6699a627b177539f6f97376a692c9efe9da2460d40e7c29212",
+    "run.py": "b1e18b48ea1dac0305fef31feda40fc839e75a4e1f84a35a435d05ffb118a177"
+  },
+  "fresh": {
+    "stock-literal-56-60": {
+      "cases": 24,
+      "rows_scored": 2784,
+      "sum_case_cpu_s": 21.197883,
+      "sum_case_wall_s": 28.524350460618734,
+      "acquisition_code_sha256": "7492c81a4618b8b56ff31ea7b2ecec10e80b5a4736ae8261de5e4f012225f1cf",
+      "source_review_sha256": "1575a09bdd5a8311aff79cb1f8fc3805cb567bc0587ec0a26baaa9c6e9bb80a8"
+    },
+    "stock-literal-64-66": {
+      "cases": 24,
+      "rows_scored": 3120,
+      "sum_case_cpu_s": 25.949448,
+      "sum_case_wall_s": 38.4079554984346,
+      "acquisition_code_sha256": "f5fcce166ebae3e8eb5dbfa000e09e42a93dfbd8c41d2f4feafce66e08fad656",
+      "source_review_sha256": "79687c3bd63f65ca5e026612964ebb9bf2c15cd91e9cefbb230cdd7f1afa624a"
+    },
+    "stock-two-hall-12": {
+      "cases": 12,
+      "rows_scored": 369000,
+      "sum_case_cpu_s": 58.47878800000001,
+      "sum_case_wall_s": 83.06573745748028,
+      "acquisition_code_sha256": "a3bdb02d0748cb0ec1461a137f4f96a2d49133bb01d2b710bc53989d7f825429",
+      "source_review_sha256": "d2b857203a33091e987e93c2ad6026c110d7cce965ce379e37589128eee94793"
+    }
+  },
+  "files_sha256": {
+    "timing-receipts.tar.gz": "38ee9e9c84a54560f2bdaf324eeb0f7952168708dfff66a7899adebdff92b4cc",
+    "listed-164.csv": "945f3c6d483cf99ae211dc7a6b8925f2c22cb173bb0355b8e3e68c8cc6bcacbb",
+    "fresh-60.csv": "3b7e5e524c1b7a1f9b2654c63a9f9a47aba1262dee4b00272b5e414d89ca02c5"
+  }
+}

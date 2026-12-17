@@ -4,6 +4,26 @@
 
 Every archived result has its own signed coefficient file. A shorter vector adds an entry to the history. The repository also keeps the full organizer input, the exact squared norm, the first HNF expansion coefficient, method, attribution, a byte-for-byte source receipt and recorded organizer status. The catalog and signed files are portable between checkouts. Python 3.10 or later on macOS or Linux is sufficient.
 
+## Every public entry and every dimension
+
+[Whole-list assessment](WHOLE-LIST.md) · [One row per public posting](ALL-POSTINGS.csv) · [Vacancies, leaders and candidates by dimension](HALL-DIMENSIONS.csv) · [SQLite database](entries.sqlite3)
+
+The posting sheet includes the original signed vector path, exact squared length, displayed score, entrant, index, seed and dated source. It compares each posting with our best eligible result from the identical input and with our best across that dimension. The dimension sheet covers the union of the [advertised download ranks](organizer-catalog/dimensions.csv) and both captured halls. Filter `review_reason` to `strict` for replaceable dimension leaders or `vacant` for open slots with a designated vector. Filter `posting_count` to zero to include vacancies with no candidate. The `project_` columns use recorded project runs. The `derived_` columns report signed transformations of credited public vectors. New manifests can declare that provenance using `source_group` equal to `project` or `public_derived`.
+
+Run `python3 refresh_halls.py` to fetch both halls, validate their signed payloads and refresh this database and its reports. The reader checks both pages again before import. A separate dated snapshot preserves the entries and original labels. A new public input with no archived HNF remains in the posting sheet with membership marked `awaiting HNF`. To verify it, include the official HNF using the fixture-directory option. Captured data can also be replayed with `python3 registry.py sync-standings /path/to/capture --fixture-dir /path/to/hnfs`.
+
+```sql
+SELECT hall, rank, review_index, review_seed, public_score, review_score, review_reason
+FROM dimension_opportunities
+WHERE review_entry_id IS NOT NULL ORDER BY hall, rank;
+
+SELECT hall, position, entrant, public_score, project_same_input_q, project_dimension_q
+FROM current_public_entries WHERE project_in_dimension = 'strict improvement'
+ORDER BY hall, position;
+```
+
+Exact squared lengths are decimal strings to accommodate large integers. For an integer sort, order by their string length and then the string. `organizer_postings` retains the signed payloads from every capture. `hall_comparisons` gives the normalized per-source comparisons. The [run inventory](benchmark-runs/2026-12-17/README.md) records completed and guarded attempts on every listed fixture and all 60 fresh inputs.
+
 ## Manual review across both halls
 
 [Darmstadt-Review.zip](Darmstadt-Review.zip) contains a signed form vector and an individual instruction sheet for each pending designated result. Open START-HERE.txt inside the ZIP. The target hall is a review label. Use the exact organizer index and seed on each sheet. Some ranks have two different seeds for the two halls.
@@ -63,4 +83,4 @@ python3 registry.py record-status ENTRY_ID Approx-SVP submitted --date YYYY-MM-D
 
 The verifier reads every row of the official evaluation-ideal HNF, checks the identity tail, the first column and the cyclotomic footer for the given index and seed. For a word with coordinates $w_i$, rows after the first have coefficients $w_1,\ldots,w_{n-1}$. The remaining coefficient must be an integer and reconstruct the first coordinate exactly. It recomputes the squared length $q=\sum w_i^2$ and verifies the strict Approx-SVP condition $q^n<n^{2n}P^2$, with $P$ the HNF determinant. The cutoff comparison uses integers throughout.
 
-A membership and Approx-SVP receipt establishes an attained vector. A claim of a global minimum requires its own proof of exclusion at all shorter lengths. The SVP hall labels in the campaign queue are the producer's classifications. The registry independently verifies the signed word, input and Approx threshold.
+A membership and Approx-SVP receipt establishes an attained vector. A claim of a global minimum requires its own proof of exclusion at all shorter lengths. The whole-list database independently assigns the numeric hall on every registered input using exact integer powers and upper and lower rational bounds for π. The manual package additionally uses the producer’s review designation.

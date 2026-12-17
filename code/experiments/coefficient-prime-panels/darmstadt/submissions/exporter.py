@@ -259,7 +259,9 @@ def _review_form(entry):
         "",
         f"Index: {entry['index']}", f"Random Seed: {entry['seed']}",
         "Vector: paste the complete bracketed line from the adjacent vector.txt.",
-        "Name of Participant and Contact Email: enter your own details.",
+        ("Name of Participant and Contact Email: enter your participant and contact details. "
+         "Use Hooiwagen for the project credit." if "Hooiwagen" in entry['attribution'] else
+         "Name of Participant and Contact Email: enter your own details."),
         f"Uses the structure of ideal lattices: {entry['ideal_use']}",
         "Optional organizer note (copy this paragraph):", entry["note"],
         "",
