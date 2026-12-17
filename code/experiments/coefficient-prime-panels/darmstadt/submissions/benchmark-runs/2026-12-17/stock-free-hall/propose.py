@@ -35,17 +35,26 @@ def run(args):
     assert abs(b.det())==physical.column[0]
     for row in rows:physical.verify(row)
     cap=args.high
+    alternating = int(physical.index % 2 == 0)
+    if args.centered and physical.index not in (n+1, 2*(n+1)):
+        raise ValueError('Centered search requires a prime conductor or twice that prime')
+    metric_cap = (n+1)*cap if args.centered else cap
     if not 1 <= args.low <= cap <= physical.cutoff:
         raise ValueError('Invalid cutoff band')
     started,wall=elapsed_cpu(),time.monotonic()
-    scale,weights,triangle=lower_form(b*b.transpose())
-    verify_small_search_range(cap,scale,weights,triangle)
-    budget=cap*scale**2
+    gram=b*b.transpose()
+    if args.centered:
+        sums=fmpz_mat([[sum((-1 if alternating and j%2 else 1)*x for j,x in enumerate(w))] for w in rows])
+        gram=(n+1)*gram-sums*sums.transpose()
+    scale,weights,triangle=lower_form(gram)
+    verify_small_search_range(metric_cap,scale,weights,triangle)
+    budget=metric_cap*scale**2
     receipts=[]
     for power in args.power:
         profile=[min(budget,int(budget*(depth/n)**power)) for depth in range(1,n)]+[budget]
-        lines=[[n,scale,cap,args.nodes],weights,*[r[i:] for i,r in enumerate(triangle)],
-              [args.low,cap],profile,*rows]
+        band = [args.low,cap] + ([alternating] if args.centered else [])
+        lines=[[n,scale,metric_cap,args.nodes],weights,*[r[i:] for i,r in enumerate(triangle)],
+              band,profile,*rows]
         wire='\n'.join(' '.join(map(str,row)) for row in lines).encode()
         arm=elapsed_cpu()
         result=subprocess.run([str(args.worker.resolve())],input=wire,capture_output=True,
@@ -56,8 +65,15 @@ def run(args):
         receipts.append(receipt)
         if result.stdout:
             z=list(map(int,result.stdout.split()))
+            omitted = z.pop(0) if args.centered else None
             assert len(z)==n
             word=[sum(x*row[j] for x,row in zip(z,rows)) for j in range(n)]
+            if args.centered:
+                native=[(-x if alternating and j%2 else x) for j,x in enumerate(word)]+[0]
+                head=native[omitted]
+                rotated=native[omitted+1:]+native[:omitted]
+                word=[((-1 if alternating and j%2 else 1)*(x-head)) for j,x in enumerate(rotated)]
+                receipt['omitted']=omitted
             q,t0=physical.verify(word)
             assert args.low<=q<=cap
             receipt.update(q=q,word=word,t0=t0,coefficients=z)
@@ -81,4 +97,5 @@ if __name__=='__main__':
     p.add_argument('--power',nargs='+',type=float,default=[2,1.7,1.4,1.2,1.0,0.85])
     p.add_argument('--nodes',type=int,default=30_000_000)
     p.add_argument('--seconds',type=float,default=45)
+    p.add_argument('--centered',action='store_true')
     run(p.parse_args())

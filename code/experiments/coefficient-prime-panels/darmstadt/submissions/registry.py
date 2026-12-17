@@ -384,14 +384,21 @@ def make_database(home,rows,events,postings,captures,review,project_entrants):
             method_entries = csv_report(db, 'hooiwagen_entries', 'rank DESC,hall')
             strict_entries = csv_report(db, 'strict_pending', 'rank DESC,hall')
             db.execute("""CREATE VIEW dimension_campaign_standings AS
+                WITH attempts AS (
+                    SELECT rank, count(*) AS measured_trials
+                    FROM benchmark_trials WHERE batch GLOB 'hooiwagen-stock-free/*'
+                    GROUP BY rank
+                )
                 SELECT d.*, s.reviewed_qualifiers AS strict_reviewed_qualifiers,
                        s.pending_entry_id AS strict_pending_entry_id, s.pending_q AS strict_pending_q,
                        s.pending_score AS strict_pending_score, s.pending_comparison AS strict_pending_comparison,
                        r.fixtures AS reader_inputs, r.row_calls AS reader_actual_calls,
                        r.preflight_rows AS reader_preflight_only_rows,
-                       r.completed_row_calls AS reader_completed_calls, r.output_count AS reader_signed_outputs
+                       r.completed_row_calls AS reader_completed_calls, r.output_count AS reader_signed_outputs,
+                       coalesce(a.measured_trials,0) AS stock_free_trials_at_rank
                 FROM dimension_standings d JOIN strict_slot_status s USING(hall,rank)
-                JOIN reader_slot_coverage r USING(hall,rank)""")
+                JOIN reader_slot_coverage r USING(hall,rank)
+                LEFT JOIN attempts a USING(rank)""")
             dimensions = csv_report(db, 'dimension_campaign_standings', 'hall,rank')
             db.execute("""CREATE VIEW posting_campaign_standings AS
                 SELECT p.*, r.status AS reader_input_status, r.row_calls AS reader_actual_calls,

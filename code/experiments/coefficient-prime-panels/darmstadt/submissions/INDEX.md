@@ -2,7 +2,7 @@
 
 [End-to-end Hooiwagen queue](STRICT-CAMPAIGN.csv) · [Historical method comparisons](HOOIWAGEN-ENTRIES.csv) · [Whole-list assessment](WHOLE-LIST.md) · [Every posting](ALL-POSTINGS.csv) · [Vacancies and replacements](HALL-DIMENSIONS.csv)
 
-6336 distinct signed vectors on 335 organizer inputs. 749 public organizer posting observations across 2 archived snapshots. 0 manual submission status events recorded.
+6344 distinct signed vectors on 338 organizer inputs. 749 public organizer posting observations across 2 archived snapshots. 0 manual submission status events recorded.
 
 ## End-to-end Hooiwagen Approx-SVP package
 
@@ -146,10 +146,10 @@ The shortest archived vector can be a credited reference or an above-cutoff rese
 | 58 | 118 | 0 | 112 | [4,335,848](vectors/118-0/4335848-9f9e729487df4133.txt) | — |
 | 58 | 118 | 1 | 3 | [4,218,775](vectors/118-1/4218775-0f9764f917dcc766.txt) | [4,218,775](vectors/118-1/4218775-0f9764f917dcc766.txt) |
 | 58 | 118 | 2 | 6 | [4,128,205](vectors/118-2/4128205-93068d2f4ac643ed.txt) | — |
-| 58 | 118 | 3 | 5 | [3,986,716](vectors/118-3/3986716-c798811402036c7f.txt) | [3,986,716](vectors/118-3/3986716-c798811402036c7f.txt) |
+| 58 | 118 | 3 | 6 | [3,986,716](vectors/118-3/3986716-c798811402036c7f.txt) | [3,986,716](vectors/118-3/3986716-c798811402036c7f.txt) |
 | 58 | 118 | 4 | 6 | [4,184,342](vectors/118-4/4184342-c5572e5983229d77.txt) | — |
 | 58 | 118 | 5 | 3 | [4,155,090](vectors/118-5/4155090-188e109788f2ec7f.txt) | — |
-| 58 | 118 | 6 | 6 | [4,005,952](vectors/118-6/4005952-9f807b82638635cb.txt) | — |
+| 58 | 118 | 6 | 7 | [4,005,952](vectors/118-6/4005952-9f807b82638635cb.txt) | [4,094,092](vectors/118-6/4094092-c117c04cd61db345.txt) |
 | 58 | 118 | 7 | 2 | [4,283,494](vectors/118-7/4283494-102d4fa2c97c61c1.txt) | — |
 | 58 | 118 | 8 | 6 | [4,137,216](vectors/118-8/4137216-96ad6ce32a39f338.txt) | — |
 | 58 | 118 | 9 | 3 | [4,203,643](vectors/118-9/4203643-ce7a2c5ffc809178.txt) | — |
@@ -301,7 +301,7 @@ The shortest archived vector can be a credited reference or an above-cutoff rese
 | 126 | 254 | 0 | 4 | [8,536,516](vectors/254-0/8536516-bc0da5728af6afee.txt) | — |
 | 128 | 255 | 0 | 3 | [8,315,782](vectors/255-0/8315782-06f5b79c32534baf.txt) | — |
 | 128 | 256 | 0 | 36 | [8,757,825](vectors/256-0/8757825-bc8953d35e9b676c.txt) | [8,757,825](vectors/256-0/8757825-48480169f918fef2.txt) |
-| 128 | 256 | 1 | 30 | [13,293,838](vectors/256-1/13293838-c5d190043d36e896.txt) | [13,293,838](vectors/256-1/13293838-c5d190043d36e896.txt) |
+| 128 | 256 | 1 | 32 | [13,293,838](vectors/256-1/13293838-c5d190043d36e896.txt) | [13,293,838](vectors/256-1/13293838-c5d190043d36e896.txt) |
 | 128 | 510 | 0 | 3 | [8,203,641](vectors/510-0/8203641-41b5db182fe48e93.txt) | — |
 | 130 | 131 | 0 | 7 | [8,477,750](vectors/131-0/8477750-47062e0797eafd46.txt) | — |
 | 130 | 262 | 0 | 4 | [8,477,750](vectors/262-0/8477750-a3b4411dca2b550e.txt) | — |
@@ -346,7 +346,9 @@ The shortest archived vector can be a credited reference or an above-cutoff rese
 | 190 | 191 | 0 | 8 | [118,302,679](vectors/191-0/118302679-a55bd2b55d42b112.txt) | — |
 | 192 | 840 | 0 | 1 | [61,479,385](vectors/840-0/61479385-695a1b3cabf3a2a4.txt) | — |
 | 196 | 197 | 0 | 1 | [923,913,871](vectors/197-0/923913871-794119b09041c612.txt) | [923,913,871](vectors/197-0/923913871-794119b09041c612.txt) |
+| 196 | 394 | 0 | 1 | [3,429,499,224,337](vectors/394-0/3429499224337-ce96262c48624a7b.txt) | — |
 | 198 | 199 | 0 | 1 | [986,526,596](vectors/199-0/986526596-1ad8649a170aa032.txt) | [986,526,596](vectors/199-0/986526596-1ad8649a170aa032.txt) |
+| 198 | 398 | 0 | 1 | [3,862,426,805,530](vectors/398-0/3862426805530-9e788cdd55752a7a.txt) | — |
 | 200 | 275 | 0 | 4 | [228,240,373](vectors/275-0/228240373-a30b471d11edb213.txt) | — |
 | 200 | 606 | 0 | 2 | [77,229,695](vectors/606-0/77229695-1a705b57a0c4e118.txt) | — |
 | 204 | 309 | 0 | 3 | [129,847,650](vectors/309-0/129847650-b27c59c029258c4c.txt) | — |
@@ -355,7 +357,8 @@ The shortest archived vector can be a credited reference or an above-cutoff rese
 | 212 | 321 | 0 | 8 | [156,670,457](vectors/321-0/156670457-5fcb3d95f51c2a25.txt) | — |
 | 216 | 247 | 0 | 2 | [148,598,258](vectors/247-0/148598258-8e54d96b85e3b59b.txt) | — |
 | 220 | 253 | 0 | 68 | [8,056,569,317](vectors/253-0/8056569317-391f187b04d0e21b.txt) | [8,056,569,317](vectors/253-0/8056569317-391f187b04d0e21b.txt) |
-| 222 | 223 | 0 | 202 | [7,153,409,349](vectors/223-0/7153409349-1127689c0d31a500.txt) | [7,153,409,349](vectors/223-0/7153409349-1127689c0d31a500.txt) |
+| 220 | 363 | 0 | 1 | [52,329,717,935,649](vectors/363-0/52329717935649-89871ecb1d407eff.txt) | — |
+| 222 | 223 | 0 | 203 | [7,153,409,349](vectors/223-0/7153409349-1127689c0d31a500.txt) | [7,153,409,349](vectors/223-0/7153409349-1127689c0d31a500.txt) |
 | 224 | 339 | 0 | 59 | [7,483,642,691](vectors/339-0/7483642691-d31c14498f56393b.txt) | [7,483,642,691](vectors/339-0/7483642691-d31c14498f56393b.txt) |
 | 226 | 227 | 0 | 209 | [7,924,599,136](vectors/227-0/7924599136-165781148802455e.txt) | [7,924,599,136](vectors/227-0/7924599136-165781148802455e.txt) |
 | 228 | 229 | 0 | 216 | [7,707,466,106](vectors/229-0/7707466106-57e26cb3685f4024.txt) | [7,707,466,106](vectors/229-0/7707466106-57e26cb3685f4024.txt) |

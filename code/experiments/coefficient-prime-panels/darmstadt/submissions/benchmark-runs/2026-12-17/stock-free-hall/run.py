@@ -73,15 +73,24 @@ def run(args):
     original = Basis.read(raw)
     polynomial = parse_vector(raw.strip().splitlines()[-1].decode('ascii'))
     n = original.rank
-    params = ' '.join(map(str,[n,*args.delta,*original.column]))+'\n'
+    dimension = args.prefix or n
+    if not 2 <= dimension <= n:
+        raise ValueError('Invalid HNF prefix rank')
+    params = [dimension,*args.delta]
+    if args.centered:
+        if dimension != n or original.index not in (n+1,2*(n+1)):
+            raise ValueError('The centered arm requires a complete prime-conductor frame')
+        params.append(int(original.index % 2 == 0))
+    params = ' '.join(map(str,[*params,*original.column[:dimension]]))+'\n'
     process = subprocess.run([str(args.reducer.resolve())],input=params.encode(),
                              capture_output=True,timeout=args.timeout,check=True)
     rows = [list(map(int,line.split())) for line in process.stdout.splitlines()]
-    if len(rows) != n or any(len(row) != n for row in rows):
+    if len(rows) != dimension or any(len(row) != dimension for row in rows):
         raise ValueError('Reducer returned an invalid basis shape')
-    scores = [original.verify(row)[0] for row in rows]
     if abs(int(fmpz_mat(rows).det())) != original.column[0]:
         raise ValueError('Reducer did not preserve the determinant')
+    rows = [row+[0]*(n-dimension) for row in rows]
+    scores = [original.verify(row)[0] for row in rows]
     prep_cpu = cpu()-started
     short = svp_limit(n,original.column[0])
     answers = {}
@@ -97,7 +106,7 @@ def run(args):
                   basis_sha=digest(process.stdout),basis_min_q=min(scores),basis_cpu=prep_cpu,
                   basis_stats=process.stderr.decode().strip(),full_cpu=cpu()-started,
                   full_wall=time.monotonic()-wall,best=answers,
-                  native_code_sha=digest((HERE/'gram_hnf.cpp').read_bytes()),
+                  native_code_sha=digest((HERE/args.source).read_bytes()),
                   native_binary_sha=digest(args.reducer.read_bytes()),replay_source_sha=digest(Path(__file__).read_bytes()))
     args.output.write_text(json.dumps(result,indent=2)+'\n')
 
@@ -109,7 +118,13 @@ def main():
     parser.add_argument('--output',type=Path,required=True)
     parser.add_argument('--delta',type=int,nargs=2,default=(99,100))
     parser.add_argument('--timeout',type=float,default=420)
-    run(parser.parse_args())
+    parser.add_argument('--centered',action='store_true')
+    parser.add_argument('--prefix',type=int)
+    parser.add_argument('--source',choices=['gram_hnf.cpp','gram_lazy.cpp','gram_centered.cpp'])
+    args=parser.parse_args()
+    if args.source is None:
+        args.source = 'gram_centered.cpp' if args.centered else 'gram_hnf.cpp'
+    run(args)
 
 
 if __name__ == '__main__':

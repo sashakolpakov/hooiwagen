@@ -134,6 +134,7 @@ def add_assessment(db, home, rows, captures, postings, review=()):
                     r.get('clock_scope', 'full case' if case_clock else 'solver'),float(r['case_wall_s']),
                     r['best_svp_band_q'] or None,r['best_approx_band_q'] or None,
                     r['hnf_sha256'],r['timing_member'],r['timing_sha256']))
+    add_stock_free_trials(db, home)
     db.executemany('INSERT INTO active_captures VALUES(?,?,?)',
                    ((hall, sha, stamp) for hall, (_, sha, stamp) in captures.items()))
     db.executemany('INSERT INTO review_candidates VALUES(?,?,?,?,?,?,?,?)',
@@ -252,6 +253,51 @@ def add_assessment(db, home, rows, captures, postings, review=()):
     """)
 
 
+def add_stock_free_trials(db, home):
+    """Index measured searches, independently of signed-word admission."""
+    roots = home.glob('benchmark-runs/*/stock-free-hall')
+    for root in sorted(roots):
+        measured = sorted(root.glob('*.json')) + sorted((root/'attempts').glob('*.json'))
+        official = {sha:(rank,idx,seed) for sha,rank,idx,seed in db.execute('SELECT hnf_sha,rank,idx,seed FROM inputs')}
+        receipts = {}
+        for path in measured:
+            raw = path.read_bytes()
+            data = json.loads(raw)
+            if 'hnf_sha' not in data or 'basis_sha' not in data:
+                continue
+            ident = data['hnf_sha']
+            rank, index, seed = (int(data[k]) for k in ('rank','index','seed'))
+            if official.get(ident) != (rank,index,seed):
+                raise ValueError(f'Unregistered basis fixture in {path}')
+            receipts[digest(raw)] = (path, data, ident, rank, index, seed)
+        for sha, (path,data,ident,rank,index,seed) in receipts.items():
+            if 'attempts' in data:
+                parent = receipts.get(data['prep_receipt_sha'])
+                if parent is None:
+                    raise ValueError(f'Missing stock-free preparation receipt for {path}')
+                prep = parent[1]
+                if prep['hnf_sha'] != ident or prep['basis_sha'] != data['basis_sha']:
+                    raise ValueError(f'Wrong stock-free preparation receipt for {path}')
+                words = [item['q'] for item in data['attempts'] if 'word' in item]
+                best = {
+                    'SVP': min((q for q in words if q <= prep['svp_q_max']), default=None),
+                    'Approx-SVP': min((q for q in words if prep['svp_q_max'] < q <= prep['approx_q_max']), default=None),
+                }
+                cpu, wall, scope = data['CPU'], data['wall'], 'pruned search only'
+                status = 'signed return' if words else 'no signed return in bounded search'
+                scored = len(words)
+            else:
+                best = {k: v['q'] for k,v in data['best'].items()}
+                scored = data.get('basis_rank', rank)
+                cpu, wall, scope = data['full_cpu'], data['full_wall'], 'HNF preparation and phase search'
+                status = 'completed phase search'
+
+            db.execute('INSERT INTO benchmark_trials VALUES(?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)', (
+                root.parent.name, 'hooiwagen-stock-free/'+path.stem,rank,index,seed,status,scored,
+                cpu,scope,wall,best.get('SVP'),best.get('Approx-SVP'),ident,
+                str(path.relative_to(root.parent)),sha))
+
+
 def csv_report(db, table, order):
     cursor = db.execute(f'SELECT * FROM {table} ORDER BY {order}')
     out = io.StringIO(newline='')
@@ -321,6 +367,12 @@ def summary_report(db, captures):
                       'without invoking the reader on them. Previously exercised rows retain their original measurements. '
                       '[Download audit](benchmark-runs/2026-12-17/literal-hnf-reader/catalog-summary.json)', ''])
     diagnostics = list(db.execute('SELECT rank,idx,seed FROM reader_setup_diagnostics ORDER BY rank,idx,seed'))
+    stock_free = db.execute('SELECT count(*), count(DISTINCT rank) FROM benchmark_trials WHERE batch GLOB ?',('hooiwagen-stock-free/*',)).fetchone()
+    if stock_free[0]:
+        lines.extend([f'The stock-free acquisition archive records {stock_free[0]} measured trials '
+                      f'across {stock_free[1]} dimensions. These are separate from the original raw-reader failures. '
+                      'See the signed outputs, capped searches and preparation receipts in the '
+                      '[stock-free runs](benchmark-runs/2026-12-17/stock-free-hall/README.md).', ''])
     if diagnostics:
         cases = ', '.join(f'{rank}/{idx}/{seed}' for rank,idx,seed in diagnostics)
         lines.extend([f'The separate closed-ball worker also stopped during preparation on rank/index/seed {cases}. '

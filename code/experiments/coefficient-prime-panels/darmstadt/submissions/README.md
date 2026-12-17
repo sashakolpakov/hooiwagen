@@ -31,7 +31,7 @@ The `benchmark_trials` table records Hooiwagen searches from original inputs and
 
 The phase reader’s direct-input results are in `reader_intake_fixtures`. The posting and dimension sheets show actual invocations, completed calls and signed outputs. For advertised inputs, `reader_catalog_members` distinguishes actual calls from rows checked only for input range. The separate closed-ball worker’s setup outcomes are in `reader_setup_diagnostics`. A rejected input never counts as a completed search. A repeated public fixture has the same result on every corresponding posting. [Per-posting results](ALL-POSTINGS.csv) · [Per-dimension results](HALL-DIMENSIONS.csv) · [Independent archive-member verification](benchmark-runs/2026-12-17/literal-hnf-reader/catalog-independent.json) · [Per-archive receipts](benchmark-runs/2026-12-17/literal-hnf-reader/catalog-receipts.json.gz)
 
-The [stock-free hall runs](benchmark-runs/2026-12-17/stock-free-hall/README.md) use the project’s own exact Gram preparation before the coefficient-phase and integer vector searches. This path accepts the original organizer inputs.
+The [stock-free hall runs](benchmark-runs/2026-12-17/stock-free-hall/README.md) use the project’s own exact Gram preparation before the coefficient-phase and integer vector searches. This path accepts the original organizer inputs. Query `benchmark_trials` with `batch GLOB 'hooiwagen-stock-free/*'` for measured preparations and bounded searches, including runs with no qualifying return. In the dimension sheet, `stock_free_trials_at_rank` counts a physical run once per rank and repeats that count on both hall rows.
 
 ## Every public entry and every dimension
 

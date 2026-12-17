@@ -1,0 +1,44 @@
+{
+  "index": 93,
+  "seed": 22,
+  "rank": 60,
+  "hnf_sha": "515aa2ddc47a87ffff78ff9aecf810cfaf85821aab61236a7c6b1848ab9df7f7",
+  "band": [
+    4366760,
+    4434613
+  ],
+  "basis_sha": "3255da26d3de62dbaf96b8ad224c284742db43b8696c4df0e154d8707f00439f",
+  "prep_receipt_sha": "dbc84c130a97f79393cb37ab85b02963699c22d1f717d86e3d6c345859f7672e",
+  "CPU": 26.057893999999997,
+  "wall": 52.89051624992862,
+  "attempts": [
+    {
+      "profile": 1.2,
+      "native_status": 0,
+      "native_summary": "7474900 1",
+      "input_sha": "32469fbcb5a6b35b9caa3b53e72bb3a043d93da71707f04a0e8935485ca58f65",
+      "cpu": 0.38385100000000016
+    },
+    {
+      "profile": 1.0,
+      "native_status": 1,
+      "native_summary": "node budget exhausted",
+      "input_sha": "622e271178d394c12181bbe56cb1b1eb6ffac2d431011aea311af0a6009270c2",
+      "cpu": 8.238356999999999
+    },
+    {
+      "profile": 0.85,
+      "native_status": 1,
+      "native_summary": "node budget exhausted",
+      "input_sha": "e57c1cb08b1807353f2f8ba7ec52da6183f2e4fa871ee8766cdb05807f99bdd1",
+      "cpu": 8.439900999999999
+    },
+    {
+      "profile": 0.7,
+      "native_status": 1,
+      "native_summary": "node budget exhausted",
+      "input_sha": "ff103de69da9e4db31986b6d3eeca7c2522c811dd531d26f2d39f34daba8643c",
+      "cpu": 8.503480999999997
+    }
+  ]
+}
