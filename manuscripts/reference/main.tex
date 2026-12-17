@@ -38623,14 +38623,19 @@ At rank 54 on seed zero the conductors 81 and 162 have different squared minima,
 3,750,700 and 3,765,423, each again attained by just two signs.
 \href{https://github.com/sashakolpakov/hooiwagen/blob/main/code/experiments/coefficient-prime-panels/darmstadt/benchmarks/non-dyadic/README.md}{Six organizer files, signed words and complete replay.}
 On 16 fresh conductor-81 seeds, stock \texttt{fplll} proved 13 minima
-and reached its 65-CPU-second limit on three. Seed eight gave
-3,612,681, a rounded length of 1,901 against the listed rank-54 SVP
-score of 1,937 on 17 December. From that seed's organizer basis, the
-stock sieve attained that squared length by 1.19 CPU seconds and a separate
-run proved it minimal in 50.87 CPU seconds, each including input generation.
-Including the seven preceding seeds, the sieve used 12.06 CPU seconds
-to reach the witness and the proof series used 349.92 CPU seconds to
-reach that proof.
+and reached its 65-CPU-second limit on three. Seed eight's squared minimum
+was 3,612,681 (rounded length 1,901, below the listed rank-54 SVP score
+of 1,937 on 17 December). Including input generation, the stock sieve
+found that witness in 1.19 CPU seconds and a separate run proved it minimal
+in 50.87 CPU seconds. Including the seven preceding seeds, the respective
+costs were 12.06 and 349.92 CPU seconds.
+
+The 16:33 UTC review on 17 December 2026 recorded eight unsubmitted vectors
+obtained from organizer bases with Hooiwagen alone. Five met the SVP cutoff
+and three the Approx-SVP cutoff. Four would fill vacant dimensions in their respective
+halls and four were shorter than the listed leaders in their dimensions.
+On two of the five SVP inputs, the certified minimum was strictly below
+the candidate's squared length.
 
 For a general conductor, the same orbit can be priced using polynomial
 multiplication. Write $C(z)=z^n\Phi_m(1/z)=\sum_{j=0}^n c_jz^j$,
