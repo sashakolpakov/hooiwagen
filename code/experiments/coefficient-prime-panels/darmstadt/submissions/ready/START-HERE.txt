@@ -20,6 +20,116 @@ The squared cutoff is the largest qualifying integer for the named input.
 The organizer determines admission. All lengths below use the original
 coefficient order. Decimal lengths are rounded to three decimal places.
 
+Rank 238 — rank-238_index-239_seed-0.txt
+Organizer status: No matched posting recorded
+Action: Check the live table before using this file.
+Index: 239    Random Seed: 0
+Squared norm: 52127962567    Squared Approx cutoff: 59331734725    Length: 228315.489
+Uses the structure of ideal lattices: yes
+Method: Hooiwagen integral gram preparation, projected block reduction by integral row insertion, and coefficient-phase search
+Attribution: Hooiwagen project
+Organizer note: Hooiwagen project. Integral Gram preparation, projected block reduction by integral row insertion, and coefficient-phase search from the original organizer HNF. Final search stage 5.973 CPU seconds. Squared norm 52127962567. This vector meets the organizer cutoff.
+Reference: https://github.com/sashakolpakov/hooiwagen
+
+Rank 228 — rank-228_index-229_seed-0.txt
+Organizer status: No matched posting recorded
+Action: Check the live table before using this file.
+Index: 229    Random Seed: 0
+Squared norm: 49801007907    Squared Approx cutoff: 54222364292    Length: 223161.394
+Uses the structure of ideal lattices: yes
+Method: Hooiwagen integral gram preparation, projected block reduction by integral row insertion, and coefficient-phase search
+Attribution: Hooiwagen project
+Organizer note: Hooiwagen project. Integral Gram preparation, projected block reduction by integral row insertion, and coefficient-phase search from the original organizer HNF. Final search stage 5.008 CPU seconds. Squared norm 49801007907. This vector meets the organizer cutoff.
+Reference: https://github.com/sashakolpakov/hooiwagen
+
+Rank 226 — rank-226_index-227_seed-0.txt
+Organizer status: No matched posting recorded
+Action: Check the live table before using this file.
+Index: 227    Random Seed: 0
+Squared norm: 33659219141    Squared Approx cutoff: 53332566099    Length: 183464.490
+Uses the structure of ideal lattices: yes
+Method: Hooiwagen integral gram preparation, projected block reduction by integral row insertion, and coefficient-phase search
+Attribution: Hooiwagen project
+Organizer note: Hooiwagen project. Integral Gram preparation, projected block reduction by integral row insertion, and coefficient-phase search from the original organizer HNF. Final search stage 5.016 CPU seconds. Squared norm 33659219141. This vector meets the organizer cutoff.
+Reference: https://github.com/sashakolpakov/hooiwagen
+
+Rank 224 — rank-224_index-339_seed-0.txt
+Organizer status: No matched posting recorded
+Action: Check the live table before using this file.
+Index: 339    Random Seed: 0
+Squared norm: 35912669261    Squared Approx cutoff: 52333685688    Length: 189506.383
+Uses the structure of ideal lattices: yes
+Method: Hooiwagen integral gram preparation, projected block reduction by integral row insertion, and coefficient-phase search
+Attribution: Hooiwagen project
+Organizer note: Hooiwagen project. Integral Gram preparation, projected block reduction by integral row insertion, and coefficient-phase search from the original organizer HNF. Final search stage 7.041 CPU seconds. Squared norm 35912669261. This vector meets the organizer cutoff.
+Reference: https://github.com/sashakolpakov/hooiwagen
+
+Rank 222 — rank-222_index-223_seed-0.txt
+Organizer status: No matched posting recorded
+Action: Check the live table before using this file.
+Index: 223    Random Seed: 0
+Squared norm: 31501142169    Squared Approx cutoff: 51589654529    Length: 177485.611
+Uses the structure of ideal lattices: yes
+Method: Hooiwagen integral gram preparation, projected block reduction by integral row insertion, and coefficient-phase search
+Attribution: Hooiwagen project
+Organizer note: Hooiwagen project. Integral Gram preparation, projected block reduction by integral row insertion, and coefficient-phase search from the original organizer HNF. Final search stage 2.640 CPU seconds. Squared norm 31501142169. This vector meets the organizer cutoff.
+Reference: https://github.com/sashakolpakov/hooiwagen
+
+Rank 220 — rank-220_index-363_seed-0.txt
+Organizer status: No matched posting recorded
+Action: Check the live table before using this file.
+Index: 363    Random Seed: 0
+Squared norm: 2146854187    Squared Approx cutoff: 50436164803    Length: 46334.158
+Uses the structure of ideal lattices: yes
+Method: Hooiwagen integral gram preparation, projected block reduction by integral row insertion, and coefficient-phase search
+Attribution: Hooiwagen project
+Organizer note: Hooiwagen project. Integral Gram preparation, projected block reduction by integral row insertion, and coefficient-phase search from the original organizer HNF. Final search stage 16.145 CPU seconds. Squared norm 2146854187. This vector meets the organizer cutoff.
+Reference: https://github.com/sashakolpakov/hooiwagen
+
+Rank 198 — rank-198_index-398_seed-0.txt
+Organizer status: No matched posting recorded
+Action: Check the live table before using this file.
+Index: 398    Random Seed: 0
+Squared norm: 1928781085    Squared Approx cutoff: 40878499038    Length: 43917.890
+Uses the structure of ideal lattices: yes
+Method: Hooiwagen integral gram preparation, projected block reduction by integral row insertion, and coefficient-phase search
+Attribution: Hooiwagen project
+Organizer note: Hooiwagen project. Integral Gram preparation, projected block reduction by integral row insertion, and coefficient-phase search from the original organizer HNF. Final search stage 11.015 CPU seconds. Squared norm 1928781085. This vector meets the organizer cutoff.
+Reference: https://github.com/sashakolpakov/hooiwagen
+
+Rank 196 — rank-196_index-394_seed-0.txt
+Organizer status: No matched posting recorded
+Action: Check the live table before using this file.
+Index: 394    Random Seed: 0
+Squared norm: 1558486234    Squared Approx cutoff: 40171614575    Length: 39477.668
+Uses the structure of ideal lattices: yes
+Method: Hooiwagen integral gram preparation, projected block reduction by integral row insertion, and coefficient-phase search
+Attribution: Hooiwagen project
+Organizer note: Hooiwagen project. Integral Gram preparation, projected block reduction by integral row insertion, and coefficient-phase search from the original organizer HNF. Final search stage 10.741 CPU seconds. Squared norm 1558486234. This vector meets the organizer cutoff.
+Reference: https://github.com/sashakolpakov/hooiwagen
+
+Rank 66 — rank-66_index-67_seed-24.txt
+Organizer status: No matched posting recorded
+Action: Check the live table before using this file.
+Index: 67    Random Seed: 24
+Squared norm: 4821396    Squared Approx cutoff: 4515014139    Length: 2195.768
+Uses the structure of ideal lattices: yes
+Method: Hooiwagen centered cyclotomic gram preparation, projected block reduction, and cyclic integer search
+Attribution: Hooiwagen project
+Organizer note: Hooiwagen project. Centered cyclotomic Gram preparation, projected block reduction, and cyclic integer search from the original organizer HNF. Final search stage 1.329 CPU seconds. Squared norm 4821396. This vector meets the organizer cutoff.
+Reference: https://github.com/sashakolpakov/hooiwagen
+
+Rank 64 — rank-64_index-160_seed-24.txt
+Organizer status: No matched posting recorded
+Action: Check the live table before using this file.
+Index: 160    Random Seed: 24
+Squared norm: 4716917    Squared Approx cutoff: 4262516732    Length: 2171.846
+Uses the structure of ideal lattices: no
+Method: Hooiwagen integral gram preparation, projected block reduction, and pruned triangular search
+Attribution: Hooiwagen project
+Organizer note: Hooiwagen project. Integral Gram preparation, projected block reduction, and pruned triangular search from the original organizer HNF. Final search stage 2.358 CPU seconds. Squared norm 4716917. This vector meets the organizer cutoff.
+Reference: https://github.com/sashakolpakov/hooiwagen
+
 Rank 58 — rank-58_index-118_seed-1.txt
 Organizer status: No matched posting recorded
 Action: Check the live table before using this file.

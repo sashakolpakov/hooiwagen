@@ -66,3 +66,46 @@ Deferred Gram columns gave the same reduced bases as eager Gram maintenance at r
 | 222 | 160 | 76.304 | 42,080,137,752,477 | 51,589,654,529 |
 
 The other JSON files under `attempts/` record bounded searches whether they returned a qualifying witness, a longer word, or no output.
+
+## Projected tours
+
+The tour worker uses floating projected coordinates to suggest a short
+combination of basis rows in a moving window. It inserts a combination
+when a coefficient has absolute value one. Row replacement and
+permutation preserve the exact determinant. The final check reconstructs
+each signed word in the full organizer HNF. These runs return verified
+witnesses under the entry cutoffs.
+
+| Rank / index / seed | Hall | Squared length | Reference squared length | Result |
+|---|---|---:|---:|---|
+| 64 / 160 / 24 | Approx-SVP | 4,716,917 | public leader 4,788,776 | Leader replacement |
+| 66 / 67 / 2 | SVP | 4,579,457 | public leader 4,801,639 | Leader replacement |
+| 66 / 67 / 24 | Approx-SVP | 4,821,396 | public leader 4,831,396 | Leader replacement |
+| 70 / 71 / 2 | SVP | 5,029,780 | cutoff 5,038,280 | Vacancy fill |
+| 78 / 79 / 21 | SVP | 5,174,482 | public leader 5,386,912 | Leader replacement |
+| 196 / 394 / 0 | Approx-SVP | 1,558,486,234 | cutoff 40,171,614,575 | Vacancy fill |
+| 198 / 398 / 0 | Approx-SVP | 1,928,781,085 | cutoff 40,878,499,038 | Vacancy fill |
+| 220 / 363 / 0 | Approx-SVP | 2,146,854,187 | cutoff 50,436,164,803 | Vacancy fill |
+| 222 / 223 / 0 | Approx-SVP | 31,501,142,169 | cutoff 51,589,654,529 | Vacancy fill |
+| 224 / 339 / 0 | Approx-SVP | 35,912,669,261 | cutoff 52,333,685,688 | Vacancy fill |
+| 226 / 227 / 0 | Approx-SVP | 33,659,219,141 | cutoff 53,332,566,099 | Vacancy fill |
+| 228 / 229 / 0 | Approx-SVP | 49,801,007,907 | cutoff 54,222,364,292 | Vacancy fill |
+| 238 / 239 / 0 | Approx-SVP | 52,127,962,567 | cutoff 59,331,734,725 | Vacancy fill |
+
+The best returns at ranks 196, 198 and 220 use complete bases. An earlier
+rank-220 qualifier and the rank-222 qualifier came from the first 160
+physical coordinates. The rank-224, 226, 228 and 238 searches used
+prefixes of lengths 168, 170, 171 and 179. Each signed vector is checked
+against the full original HNF. The stored hashes link each refinement to
+its input basis. The rank-70 and rank-78 reports include the final cyclic
+reconstruction.
+
+```sh
+c++ -O3 -std=c++17 gram_fast.cpp -o /tmp/hooiwagen-gram-fast
+c++ -O3 -std=c++17 gram_tours.cpp -o /tmp/hooiwagen-gram-tours
+python3 refine.py /path/to/rank-196-index-394-seed-0.hnf.gz \
+  394-0-3-4-lazy-refined-999-1000-0-fast1.json \
+  394-0-3-4-lazy-refined-999-1000-0-fast1.basis.gz \
+  --worker /tmp/hooiwagen-gram-tours --block 28 --tours 4 --nodes 140000 \
+  --output /tmp/hooiwagen-196-replay.json
+```

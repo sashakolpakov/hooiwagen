@@ -289,7 +289,13 @@ def add_stock_free_trials(db, home):
             else:
                 best = {k: v['q'] for k,v in data['best'].items()}
                 scored = data.get('basis_rank', rank)
-                cpu, wall, scope = data['full_cpu'], data['full_wall'], 'HNF preparation and phase search'
+                cpu, wall = data['full_cpu'], data['full_wall']
+                scope = 'HNF preparation and phase search'
+                if 'parent_sha' in data:
+                    parent = receipts.get(data['parent_sha'])
+                    if parent is None or parent[1]['hnf_sha'] != ident or parent[1]['basis_sha'] != data['input_basis_sha']:
+                        raise ValueError(f'Missing or wrong refinement parent for {path}')
+                    scope = 'basis refinement and phase search'
                 status = 'completed phase search'
 
             db.execute('INSERT INTO benchmark_trials VALUES(?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)', (
