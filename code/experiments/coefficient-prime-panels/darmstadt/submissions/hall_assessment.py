@@ -305,6 +305,8 @@ def add_stock_free_trials(db, home):
                     scope = ('basis refinement and raw-row checks' if 'parent_sha' in data
                              else 'HNF preparation and raw-row checks')
                     status = 'checked frame with phase readout deferred'
+                if data.get('selected_snapshot') == 'physical_incumbent':
+                    scope = 'projected tours with retained physical words and terminal comparison'
 
             db.execute('INSERT INTO benchmark_trials VALUES(?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)', (
                 root.parent.name, 'hooiwagen-stock-free/'+path.stem,rank,index,seed,status,scored,

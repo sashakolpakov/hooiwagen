@@ -1,0 +1,706 @@
+{
+  "case_counts": {
+    "certified empty band": 2,
+    "open by this audit": 15,
+    "known in-band witness": 19
+  },
+  "profile_counts": {
+    "completed pruned profile": 90,
+    "node budget exhausted": 86
+  },
+  "cases": [
+    {
+      "receipt": "benchmark-runs/2026-12-17/stock-free-hall/attempts/53-0-99-100-pruned-1-3879098.json",
+      "rank": 52,
+      "index": 53,
+      "seed": 0,
+      "band": [
+        1,
+        3879098
+      ],
+      "minimum_q": 3899875,
+      "status": "certified empty band",
+      "signed_records": 0,
+      "shortest_record": null,
+      "profile_outcomes": {
+        "completed pruned profile": 6
+      }
+    },
+    {
+      "receipt": "benchmark-runs/2026-12-17/stock-free-hall/attempts/53-5-99-100-pruned-3822400-3899874.json",
+      "rank": 52,
+      "index": 53,
+      "seed": 5,
+      "band": [
+        3822400,
+        3899874
+      ],
+      "minimum_q": 3154590,
+      "status": "open by this audit",
+      "signed_records": 0,
+      "shortest_record": null,
+      "profile_outcomes": {
+        "completed pruned profile": 4
+      }
+    },
+    {
+      "receipt": "benchmark-runs/2026-12-17/stock-free-hall/attempts/81-8-99-100-pruned-1-3750699.json",
+      "rank": 54,
+      "index": 81,
+      "seed": 8,
+      "band": [
+        1,
+        3750699
+      ],
+      "minimum_q": 3612681,
+      "status": "known in-band witness",
+      "signed_records": 4,
+      "shortest_record": [
+        3612681,
+        "vectors/81-8/3612681-456780011e770b59.txt"
+      ],
+      "profile_outcomes": {
+        "completed pruned profile": 6
+      }
+    },
+    {
+      "receipt": "benchmark-runs/2026-12-17/stock-free-hall/attempts/81-14-99-100-pruned-1-3930672.json",
+      "rank": 54,
+      "index": 81,
+      "seed": 14,
+      "band": [
+        1,
+        3930672
+      ],
+      "minimum_q": null,
+      "status": "open by this audit",
+      "signed_records": 0,
+      "shortest_record": null,
+      "profile_outcomes": {
+        "completed pruned profile": 6
+      }
+    },
+    {
+      "receipt": "benchmark-runs/2026-12-17/stock-free-hall/attempts/59-0-99-100-pruned-1-4263985.json",
+      "rank": 58,
+      "index": 59,
+      "seed": 0,
+      "band": [
+        1,
+        4263985
+      ],
+      "minimum_q": 4335848,
+      "status": "certified empty band",
+      "signed_records": 0,
+      "shortest_record": null,
+      "profile_outcomes": {
+        "completed pruned profile": 5,
+        "node budget exhausted": 1
+      }
+    },
+    {
+      "receipt": "benchmark-runs/2026-12-17/stock-free-hall/attempts/118-1-99-100-pruned-1-4210882.json",
+      "rank": 58,
+      "index": 118,
+      "seed": 1,
+      "band": [
+        1,
+        4210882
+      ],
+      "minimum_q": null,
+      "status": "open by this audit",
+      "signed_records": 0,
+      "shortest_record": null,
+      "profile_outcomes": {
+        "completed pruned profile": 2,
+        "node budget exhausted": 1
+      }
+    },
+    {
+      "receipt": "benchmark-runs/2026-12-17/stock-free-hall/attempts/118-2-99-100-pruned-1-4201407.json",
+      "rank": 58,
+      "index": 118,
+      "seed": 2,
+      "band": [
+        1,
+        4201407
+      ],
+      "minimum_q": null,
+      "status": "known in-band witness",
+      "signed_records": 3,
+      "shortest_record": [
+        4128205,
+        "vectors/118-2/4128205-93068d2f4ac643ed.txt"
+      ],
+      "profile_outcomes": {
+        "completed pruned profile": 4,
+        "node budget exhausted": 2
+      }
+    },
+    {
+      "receipt": "benchmark-runs/2026-12-17/stock-free-hall/attempts/118-3-99-100-pruned-1-4241374.json",
+      "rank": 58,
+      "index": 118,
+      "seed": 3,
+      "band": [
+        1,
+        4241374
+      ],
+      "minimum_q": null,
+      "status": "known in-band witness",
+      "signed_records": 5,
+      "shortest_record": [
+        3986716,
+        "vectors/118-3/3986716-5ee878af31f341f3.txt"
+      ],
+      "profile_outcomes": {
+        "completed pruned profile": 4,
+        "node budget exhausted": 2
+      }
+    },
+    {
+      "receipt": "benchmark-runs/2026-12-17/stock-free-hall/attempts/118-4-99-100-pruned-1-4249127.json",
+      "rank": 58,
+      "index": 118,
+      "seed": 4,
+      "band": [
+        1,
+        4249127
+      ],
+      "minimum_q": null,
+      "status": "known in-band witness",
+      "signed_records": 4,
+      "shortest_record": [
+        4184342,
+        "vectors/118-4/4184342-c5572e5983229d77.txt"
+      ],
+      "profile_outcomes": {
+        "completed pruned profile": 4,
+        "node budget exhausted": 2
+      }
+    },
+    {
+      "receipt": "benchmark-runs/2026-12-17/stock-free-hall/attempts/118-5-99-100-pruned-1-4293811.json",
+      "rank": 58,
+      "index": 118,
+      "seed": 5,
+      "band": [
+        1,
+        4293811
+      ],
+      "minimum_q": null,
+      "status": "known in-band witness",
+      "signed_records": 3,
+      "shortest_record": [
+        4155090,
+        "vectors/118-5/4155090-188e109788f2ec7f.txt"
+      ],
+      "profile_outcomes": {
+        "completed pruned profile": 1,
+        "node budget exhausted": 2
+      }
+    },
+    {
+      "receipt": "benchmark-runs/2026-12-17/stock-free-hall/attempts/118-6-99-100-pruned-1-4245193.json",
+      "rank": 58,
+      "index": 118,
+      "seed": 6,
+      "band": [
+        1,
+        4245193
+      ],
+      "minimum_q": null,
+      "status": "known in-band witness",
+      "signed_records": 7,
+      "shortest_record": [
+        4005952,
+        "vectors/118-6/4005952-9f807b82638635cb.txt"
+      ],
+      "profile_outcomes": {
+        "completed pruned profile": 5,
+        "node budget exhausted": 1
+      }
+    },
+    {
+      "receipt": "benchmark-runs/2026-12-17/stock-free-hall/attempts/118-7-99-100-pruned-1-4226213.json",
+      "rank": 58,
+      "index": 118,
+      "seed": 7,
+      "band": [
+        1,
+        4226213
+      ],
+      "minimum_q": null,
+      "status": "open by this audit",
+      "signed_records": 0,
+      "shortest_record": null,
+      "profile_outcomes": {
+        "completed pruned profile": 2,
+        "node budget exhausted": 1
+      }
+    },
+    {
+      "receipt": "benchmark-runs/2026-12-17/stock-free-hall/attempts/118-9-99-100-pruned-1-4289261.json",
+      "rank": 58,
+      "index": 118,
+      "seed": 9,
+      "band": [
+        1,
+        4289261
+      ],
+      "minimum_q": null,
+      "status": "known in-band witness",
+      "signed_records": 3,
+      "shortest_record": [
+        4203643,
+        "vectors/118-9/4203643-ce7a2c5ffc809178.txt"
+      ],
+      "profile_outcomes": {
+        "completed pruned profile": 1,
+        "node budget exhausted": 2
+      }
+    },
+    {
+      "receipt": "benchmark-runs/2026-12-17/stock-free-hall/attempts/93-1-99-100-pruned-4374789-4434613.json",
+      "rank": 60,
+      "index": 93,
+      "seed": 1,
+      "band": [
+        4374789,
+        4434613
+      ],
+      "minimum_q": null,
+      "status": "open by this audit",
+      "signed_records": 0,
+      "shortest_record": null,
+      "profile_outcomes": {
+        "completed pruned profile": 2,
+        "node budget exhausted": 2
+      }
+    },
+    {
+      "receipt": "benchmark-runs/2026-12-17/stock-free-hall/attempts/93-22-99-100-pruned-1-4060915.json",
+      "rank": 60,
+      "index": 93,
+      "seed": 22,
+      "band": [
+        1,
+        4060915
+      ],
+      "minimum_q": 3878118,
+      "status": "known in-band witness",
+      "signed_records": 4,
+      "shortest_record": [
+        3878118,
+        "vectors/93-22/3878118-0102cc2e20436fde.txt"
+      ],
+      "profile_outcomes": {
+        "completed pruned profile": 5,
+        "node budget exhausted": 1
+      }
+    },
+    {
+      "receipt": "benchmark-runs/2026-12-17/stock-free-hall/attempts/93-22-99-100-pruned-4366760-4434613.json",
+      "rank": 60,
+      "index": 93,
+      "seed": 22,
+      "band": [
+        4366760,
+        4434613
+      ],
+      "minimum_q": 3878118,
+      "status": "known in-band witness",
+      "signed_records": 2,
+      "shortest_record": [
+        4369625,
+        "vectors/93-22/4369625-0e4231d819ec73d9.txt"
+      ],
+      "profile_outcomes": {
+        "completed pruned profile": 1,
+        "node budget exhausted": 3
+      }
+    },
+    {
+      "receipt": "benchmark-runs/2026-12-17/stock-free-hall/attempts/93-23-99-100-lazy-refined-99-100-0-b38-t5-n250000-pruned-4401492-4434613.json",
+      "rank": 60,
+      "index": 93,
+      "seed": 23,
+      "band": [
+        4401492,
+        4434613
+      ],
+      "minimum_q": null,
+      "status": "known in-band witness",
+      "signed_records": 1,
+      "shortest_record": [
+        4406581,
+        "vectors/93-23/4406581-0a4a42b7965c1329.txt"
+      ],
+      "profile_outcomes": {
+        "completed pruned profile": 4
+      }
+    },
+    {
+      "receipt": "benchmark-runs/2026-12-17/stock-free-hall/attempts/93-24-99-100-lazy-refined-99-100-0-b38-t5-n250000-pruned-4377868-4434613.json",
+      "rank": 60,
+      "index": 93,
+      "seed": 24,
+      "band": [
+        4377868,
+        4434613
+      ],
+      "minimum_q": null,
+      "status": "known in-band witness",
+      "signed_records": 1,
+      "shortest_record": [
+        4397360,
+        "vectors/93-24/4397360-961b1c6385c9b683.txt"
+      ],
+      "profile_outcomes": {
+        "completed pruned profile": 4
+      }
+    },
+    {
+      "receipt": "benchmark-runs/2026-12-17/stock-free-hall/attempts/67-19-99-100-pruned-1-4784826.json",
+      "rank": 66,
+      "index": 67,
+      "seed": 19,
+      "band": [
+        1,
+        4784826
+      ],
+      "minimum_q": null,
+      "status": "known in-band witness",
+      "signed_records": 2,
+      "shortest_record": [
+        4685653,
+        "vectors/67-19/4685653-4d796e44873f07e1.txt"
+      ],
+      "profile_outcomes": {
+        "completed pruned profile": 3,
+        "node budget exhausted": 3
+      }
+    },
+    {
+      "receipt": "benchmark-runs/2026-12-17/stock-free-hall/attempts/67-23-99-100-centered-pruned-1-4801638-cyclic.json",
+      "rank": 66,
+      "index": 67,
+      "seed": 23,
+      "band": [
+        1,
+        4801638
+      ],
+      "minimum_q": null,
+      "status": "known in-band witness",
+      "signed_records": 2,
+      "shortest_record": [
+        4493160,
+        "vectors/67-23/4493160-3db70f4994395a7b.txt"
+      ],
+      "profile_outcomes": {
+        "completed pruned profile": 1,
+        "node budget exhausted": 4
+      }
+    },
+    {
+      "receipt": "benchmark-runs/2026-12-17/stock-free-hall/attempts/67-23-99-100-pruned-1-4801638.json",
+      "rank": 66,
+      "index": 67,
+      "seed": 23,
+      "band": [
+        1,
+        4801638
+      ],
+      "minimum_q": null,
+      "status": "known in-band witness",
+      "signed_records": 2,
+      "shortest_record": [
+        4493160,
+        "vectors/67-23/4493160-3db70f4994395a7b.txt"
+      ],
+      "profile_outcomes": {
+        "completed pruned profile": 3,
+        "node budget exhausted": 3
+      }
+    },
+    {
+      "receipt": "benchmark-runs/2026-12-17/stock-free-hall/attempts/67-23-99-100-pruned-4809081-4831395.json",
+      "rank": 66,
+      "index": 67,
+      "seed": 23,
+      "band": [
+        4809081,
+        4831395
+      ],
+      "minimum_q": null,
+      "status": "open by this audit",
+      "signed_records": 0,
+      "shortest_record": null,
+      "profile_outcomes": {
+        "node budget exhausted": 4
+      }
+    },
+    {
+      "receipt": "benchmark-runs/2026-12-17/stock-free-hall/attempts/71-0-99-100-centered-pruned-1-5062324-cyclic.json",
+      "rank": 70,
+      "index": 71,
+      "seed": 0,
+      "band": [
+        1,
+        5062324
+      ],
+      "minimum_q": null,
+      "status": "open by this audit",
+      "signed_records": 0,
+      "shortest_record": null,
+      "profile_outcomes": {
+        "completed pruned profile": 1,
+        "node budget exhausted": 5
+      }
+    },
+    {
+      "receipt": "benchmark-runs/2026-12-17/stock-free-hall/attempts/71-0-99-100-pruned-1-5062324.json",
+      "rank": 70,
+      "index": 71,
+      "seed": 0,
+      "band": [
+        1,
+        5062324
+      ],
+      "minimum_q": null,
+      "status": "open by this audit",
+      "signed_records": 0,
+      "shortest_record": null,
+      "profile_outcomes": {
+        "completed pruned profile": 2,
+        "node budget exhausted": 4
+      }
+    },
+    {
+      "receipt": "benchmark-runs/2026-12-17/stock-free-hall/attempts/71-1-99-100-centered-pruned-1-5080845-cyclic.json",
+      "rank": 70,
+      "index": 71,
+      "seed": 1,
+      "band": [
+        1,
+        5080845
+      ],
+      "minimum_q": null,
+      "status": "open by this audit",
+      "signed_records": 0,
+      "shortest_record": null,
+      "profile_outcomes": {
+        "node budget exhausted": 5
+      }
+    },
+    {
+      "receipt": "benchmark-runs/2026-12-17/stock-free-hall/attempts/71-1-99-100-pruned-1-5080845.json",
+      "rank": 70,
+      "index": 71,
+      "seed": 1,
+      "band": [
+        1,
+        5080845
+      ],
+      "minimum_q": null,
+      "status": "open by this audit",
+      "signed_records": 0,
+      "shortest_record": null,
+      "profile_outcomes": {
+        "completed pruned profile": 2,
+        "node budget exhausted": 4
+      }
+    },
+    {
+      "receipt": "benchmark-runs/2026-12-17/stock-free-hall/attempts/71-2-99-100-centered-pruned-1-5038280-cyclic.json",
+      "rank": 70,
+      "index": 71,
+      "seed": 2,
+      "band": [
+        1,
+        5038280
+      ],
+      "minimum_q": null,
+      "status": "known in-band witness",
+      "signed_records": 2,
+      "shortest_record": [
+        4992331,
+        "vectors/71-2/4992331-b26bb26b766a32b0.txt"
+      ],
+      "profile_outcomes": {
+        "node budget exhausted": 5
+      }
+    },
+    {
+      "receipt": "benchmark-runs/2026-12-17/stock-free-hall/attempts/71-2-99-100-centered-refined-99-100-1-b30-t3-n120000-pruned-1-5038280-cyclic.json",
+      "rank": 70,
+      "index": 71,
+      "seed": 2,
+      "band": [
+        1,
+        5038280
+      ],
+      "minimum_q": null,
+      "status": "known in-band witness",
+      "signed_records": 2,
+      "shortest_record": [
+        4992331,
+        "vectors/71-2/4992331-b26bb26b766a32b0.txt"
+      ],
+      "profile_outcomes": {
+        "completed pruned profile": 2,
+        "node budget exhausted": 2
+      }
+    },
+    {
+      "receipt": "benchmark-runs/2026-12-17/stock-free-hall/attempts/71-3-99-100-centered-pruned-1-5080964-cyclic.json",
+      "rank": 70,
+      "index": 71,
+      "seed": 3,
+      "band": [
+        1,
+        5080964
+      ],
+      "minimum_q": null,
+      "status": "open by this audit",
+      "signed_records": 0,
+      "shortest_record": null,
+      "profile_outcomes": {
+        "node budget exhausted": 5
+      }
+    },
+    {
+      "receipt": "benchmark-runs/2026-12-17/stock-free-hall/attempts/71-3-99-100-pruned-1-5080964.json",
+      "rank": 70,
+      "index": 71,
+      "seed": 3,
+      "band": [
+        1,
+        5080964
+      ],
+      "minimum_q": null,
+      "status": "open by this audit",
+      "signed_records": 0,
+      "shortest_record": null,
+      "profile_outcomes": {
+        "completed pruned profile": 3,
+        "node budget exhausted": 3
+      }
+    },
+    {
+      "receipt": "benchmark-runs/2026-12-17/stock-free-hall/attempts/71-4-99-100-centered-pruned-1-5029203-cyclic.json",
+      "rank": 70,
+      "index": 71,
+      "seed": 4,
+      "band": [
+        1,
+        5029203
+      ],
+      "minimum_q": null,
+      "status": "open by this audit",
+      "signed_records": 0,
+      "shortest_record": null,
+      "profile_outcomes": {
+        "node budget exhausted": 5
+      }
+    },
+    {
+      "receipt": "benchmark-runs/2026-12-17/stock-free-hall/attempts/71-4-99-100-centered-refined-99-100-1-b30-t3-n120000-pruned-5029204-5096280-cyclic.json",
+      "rank": 70,
+      "index": 71,
+      "seed": 4,
+      "band": [
+        5029204,
+        5096280
+      ],
+      "minimum_q": null,
+      "status": "known in-band witness",
+      "signed_records": 1,
+      "shortest_record": [
+        5083813,
+        "vectors/71-4/5083813-7c3a32cc64e7a1c4.txt"
+      ],
+      "profile_outcomes": {
+        "completed pruned profile": 2,
+        "node budget exhausted": 2
+      }
+    },
+    {
+      "receipt": "benchmark-runs/2026-12-17/stock-free-hall/attempts/71-4-99-100-centered-refined-99-100-1-b38-t5-n250000-pruned-5029204-5096280-cyclic.json",
+      "rank": 70,
+      "index": 71,
+      "seed": 4,
+      "band": [
+        5029204,
+        5096280
+      ],
+      "minimum_q": null,
+      "status": "known in-band witness",
+      "signed_records": 1,
+      "shortest_record": [
+        5083813,
+        "vectors/71-4/5083813-7c3a32cc64e7a1c4.txt"
+      ],
+      "profile_outcomes": {
+        "completed pruned profile": 2,
+        "node budget exhausted": 2
+      }
+    },
+    {
+      "receipt": "benchmark-runs/2026-12-17/stock-free-hall/attempts/73-21-99-100-centered-refined-99-100-1-b38-t5-n250000-pruned-1-4487132-cyclic.json",
+      "rank": 72,
+      "index": 73,
+      "seed": 21,
+      "band": [
+        1,
+        4487132
+      ],
+      "minimum_q": null,
+      "status": "open by this audit",
+      "signed_records": 0,
+      "shortest_record": null,
+      "profile_outcomes": {
+        "completed pruned profile": 2,
+        "node budget exhausted": 2
+      }
+    },
+    {
+      "receipt": "benchmark-runs/2026-12-17/stock-free-hall/attempts/79-21-99-100-centered-pruned-1-5386911-cyclic.json",
+      "rank": 78,
+      "index": 79,
+      "seed": 21,
+      "band": [
+        1,
+        5386911
+      ],
+      "minimum_q": null,
+      "status": "known in-band witness",
+      "signed_records": 2,
+      "shortest_record": [
+        5169154,
+        "vectors/79-21/5169154-e11e5633ac8a2dd8.txt"
+      ],
+      "profile_outcomes": {
+        "node budget exhausted": 5
+      }
+    },
+    {
+      "receipt": "benchmark-runs/2026-12-17/stock-free-hall/attempts/79-21-99-100-centered-refined-99-100-1-b38-t5-n250000-pruned-5642069-5655712-cyclic.json",
+      "rank": 78,
+      "index": 79,
+      "seed": 21,
+      "band": [
+        5642069,
+        5655712
+      ],
+      "minimum_q": null,
+      "status": "open by this audit",
+      "signed_records": 0,
+      "shortest_record": null,
+      "profile_outcomes": {
+        "completed pruned profile": 1,
+        "node budget exhausted": 3
+      }
+    }
+  ]
+}

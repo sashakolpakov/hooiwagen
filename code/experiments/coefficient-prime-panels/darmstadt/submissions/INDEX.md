@@ -2,12 +2,13 @@
 
 [End-to-end Hooiwagen queue](STRICT-CAMPAIGN.csv) · [Historical method comparisons](HOOIWAGEN-ENTRIES.csv) · [Whole-list assessment](WHOLE-LIST.md) · [Every posting](ALL-POSTINGS.csv) · [Vacancies and replacements](HALL-DIMENSIONS.csv)
 
-6368 distinct signed vectors on 346 organizer inputs. 749 public organizer posting observations across 2 archived snapshots. 0 manual submission status events recorded.
+6369 distinct signed vectors on 347 organizer inputs. 749 public organizer posting observations across 2 archived snapshots. 0 manual submission status events recorded.
 
 ## End-to-end Hooiwagen Approx-SVP package
 
 | Rank | Index | Seed | Squared length | Largest eligible integer | Matched Approx-SVP listing | Signed vector |
 |---:|---:|---:|---:|---:|---|---|
+| 330 | 331 | 0 | 47,586,912,942 | 114,013,652,071 | No exact signed match in archived Approx-SVP postings | [Form text](vectors/331-0/47586912942-05ff4a2e1f5d198e.txt) |
 | 324 | 489 | 0 | 105,361,105,377 | 109,905,486,275 | No exact signed match in archived Approx-SVP postings | [Form text](vectors/489-0/105361105377-3255fbdddb38704a.txt) |
 | 316 | 317 | 0 | 80,107,060,301 | 104,630,305,405 | No exact signed match in archived Approx-SVP postings | [Form text](vectors/317-0/80107060301-cb9d95c853f320dc.txt) |
 | 306 | 307 | 0 | 62,914,520,276 | 97,847,551,284 | No exact signed match in archived Approx-SVP postings | [Form text](vectors/307-0/62914520276-3033469fbefe2920.txt) |
@@ -407,6 +408,7 @@ The shortest archived vector can be a credited reference or an above-cutoff rese
 | 316 | 317 | 0 | 1 | [80,107,060,301](vectors/317-0/80107060301-cb9d95c853f320dc.txt) | [80,107,060,301](vectors/317-0/80107060301-cb9d95c853f320dc.txt) |
 | 320 | 425 | 0 | 2 | [11,113,224,920](vectors/425-0/11113224920-f72cfd5070e52686.txt) | — |
 | 324 | 489 | 0 | 1 | [105,361,105,377](vectors/489-0/105361105377-3255fbdddb38704a.txt) | [105,361,105,377](vectors/489-0/105361105377-3255fbdddb38704a.txt) |
+| 330 | 331 | 0 | 1 | [47,586,912,942](vectors/331-0/47586912942-05ff4a2e1f5d198e.txt) | [47,586,912,942](vectors/331-0/47586912942-05ff4a2e1f5d198e.txt) |
 | 336 | 337 | 0 | 3 | [6,304,178,399](vectors/337-0/6304178399-6ae4bc2504fd7c99.txt) | — |
 | 360 | 403 | 0 | 2 | [4,423,412,459](vectors/403-0/4423412459-5de35a636252dae2.txt) | — |
 | 372 | 373 | 0 | 2 | [45,624,563,638](vectors/373-0/45624563638-fc3ad236d77ba35c.txt) | — |

@@ -126,7 +126,9 @@ The same wider continuation also qualified at rank 294, conductor
 rank-306 and cached-preparation rank-316/324 repeats fill four further
 vacancies. At rank 54, preserving partial results after a basis change
 independently recovered an already certified minimum and improved the
-posted leader. The checked snapshot contains 30 slots, 21 vacancy
+posted leader. The held-out rank-330 continuation crossed its
+cutoff after a near miss at width 48. The checked snapshot contains
+31 slots, 22 vacancy
 fills and nine leader replacements. [Campaign export](../../../STRICT-CAMPAIGN.csv) ·
 [Guard and continuation evidence](NO-RETURN.md)
 

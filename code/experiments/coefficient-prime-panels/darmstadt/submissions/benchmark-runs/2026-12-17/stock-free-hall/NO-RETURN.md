@@ -24,6 +24,27 @@ stage and stays outside the end-to-end Hooiwagen queue.
 [Published enumeration driver](../../../../count_panel.py) ·
 [Measured guard and trial records](../hooiwagen-closed-ball.csv)
 
+## Audit of the pruned-search misses
+
+The hall database recorded 36 stock-free runs without a signed return.
+The exact cutoffs and certified-minima database prove two bands empty.
+Nineteen have a verified witness in the requested band and 15 remain
+open by this audit. Across these runs, 90 individual pruned profiles
+finished and 86 reached a node guard. [Census](pruned-miss-census.json) ·
+[Census replay](audit_pruned_misses.py)
+
+I reconstructed the shortest recorded in-band witness from each of
+the 19 occupied bands in its saved original coefficient frame. For
+the centered runs I tested every coefficient phase. Nine runs
+excluded every tested representative under every attempted pruning
+profile. In the other ten, 23 profile attempts admitted a tested
+representative and every one of those attempts hit a node guard. This
+separates two distinct decisions. Widen the profile to admit the
+tested class in the first group. In the second group, budget more
+visits or reorder and checkpoint the admitted fibers. These are
+claims about the tested witnesses. Other words can have different
+paths. [Exact suffix-price audit](pruned-witness-paths.json)
+
 ## A controlled change of basis
 
 I isolated last coefficients 0, 1 and 2 in both published bases.
@@ -58,6 +79,19 @@ can prove there is no unseen word strictly below an incumbent. Full
 shell coverage also requires excluding equality in every open fiber.
 [Fiber worker](diagnose_outer.cpp) · [Checked partial-return driver](outer_fiber.py)
 
+On rank 54 the published basis admitted 670,664 five-coordinate
+suffixes at the original fixed-point scale. Increasing the scale
+from \(2^{15}\) to \(2^{20}\), with exact checks on the new lower form
+and the arithmetic range, reduced this to 516,656. At the original
+scale the conditioned basis admitted 1,974 such suffixes. The
+change in basis had the larger demonstrated effect on these first
+five search levels. The proof also prices the volume inflation as
+\(\sqrt{\det G/\prod_i w_i}\) when the triangular form has common
+leading scale. These counts measure projected prefixes.
+[Precision-only and conditioning controls](audit_lower_form_precision.py) ·
+[Published frame counts](lower-precision-54-published.json) ·
+[Conditioned frame counts](lower-precision-54-conditioned.json)
+
 ## High-rank acquisition misses
 
 The early projected tours at ranks 316 and 324 returned signed words
@@ -71,6 +105,14 @@ signed words available in the earlier search spaces.
 |---|---:|---:|---:|---:|
 | 316 | 615,630,390,372 | 235,615,064,971 | 80,107,060,301 | 104,630,305,405 |
 | 324 | 714,201,430,717 | 257,856,280,597 | 105,361,105,377 | 109,905,486,275 |
+
+At rank 330, width 48 missed the cutoff by 1.79% in squared length
+on the checked 260-coordinate frame. The first insertion during a
+width-56 continuation qualified. It arrived after 0.141 worker CPU
+seconds on the paid frame. The best retained intermediate word
+reached 47,586,912,942, 12.16% below the terminal readout's
+54,173,114,749. The selected full chain used 534.025 CPU seconds.
+[Streamed preparation and signed trajectory](331-stream-prefix/README.md)
 
 An earlier preparation at rank 408 hit a 900-second wall guard before
 producing a frame. The exact adaptive lift later finished a verified
