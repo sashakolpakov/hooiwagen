@@ -17,7 +17,7 @@ The earlier run inventory documented at least one Hooiwagen stage in 70 of 277 d
 
 ## Direct runs on the organizer input
 
-The unchanged phase reader has input receipts for 1,639 fixtures, including those behind 375 public postings. The records report 50,893 actual row calls, 0 completed row calls and 0 signed outputs. Each fixture is counted once even if entrants used it more than once. The reader accepts signed 64-bit coefficients. A conversion failure ends the call before the search.
+The unchanged phase reader has input receipts for 1,639 fixtures, including those behind 376 public postings. The records report 50,893 actual row calls, 0 completed row calls and 0 signed outputs. Each fixture is counted once even if entrants used it more than once. The reader accepts signed 64-bit coefficients. A conversion failure ends the call before the search.
 
 [Per-posting outcomes](ALL-POSTINGS.csv) · [Reader receipts](benchmark-runs/2026-12-17/literal-hnf-reader/summary.json)
 
@@ -30,7 +30,7 @@ The separate closed-ball worker also stopped during preparation on rank/index/se
 
 ## Public comparisons and source credit
 
-The capture contains **375 public postings** in 97 dimensions. The historical displayed-score comparisons require improvement in both length and display. There are **35 additional selected comparisons** using transformations of published vectors. Each carries the original entrant’s credit. [Full credited standings](HOOIWAGEN-ENTRIES.csv) · [Every posting](ALL-POSTINGS.csv) · [All-run comparisons including stock](STANDINGS.md)
+The capture contains **376 public postings** in 97 dimensions. The historical displayed-score comparisons require improvement in both length and display. There are **35 additional selected comparisons** using transformations of published vectors. Each carries the original entrant’s credit. [Full credited standings](HOOIWAGEN-ENTRIES.csv) · [Every posting](ALL-POSTINGS.csv) · [All-run comparisons including stock](STANDINGS.md)
 
 The database contains 4 distinct signed vectors with shorter exact length and the same displayed score as the published leader at Approx-SVP rank 178, Approx-SVP rank 250, SVP rank 102. The organizer describes the comparison in terms of vector length. The active queue uses exact lengths and labels a display tie when the acquisition qualifies. [Organizer rules](https://www.latticechallenge.org/ideallattice-challenge/index.php) · [One verified vector per tied-score slot](EXACT-LENGTH-TIES.csv)
 
@@ -44,5 +44,5 @@ The official generator returned the archived input bytes for **5 additional hall
 
 ## Capture dates
 
-- SVP, [2026-12-17T13:42:51.794280+00:00](snapshots/495e29a9c6b858a1fc10dd57138234c9af9acaf98c18f6f646347108a76444af.json.gz)
-- Approx-SVP, [2026-12-17T13:42:52.578861+00:00](snapshots/495e29a9c6b858a1fc10dd57138234c9af9acaf98c18f6f646347108a76444af.json.gz)
+- SVP, [2026-12-17T20:47:43.539502+00:00](snapshots/6e2000a29e239c3202c6d7fa055500cf2819f81da14d638e5d0e54ae5eb5187d.json.gz)
+- Approx-SVP, [2026-12-17T20:47:44.350275+00:00](snapshots/6e2000a29e239c3202c6d7fa055500cf2819f81da14d638e5d0e54ae5eb5187d.json.gz)
