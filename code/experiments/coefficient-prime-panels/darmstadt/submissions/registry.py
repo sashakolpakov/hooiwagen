@@ -540,8 +540,9 @@ def strict_review_rows(home, rows):
     by_id = {r['id']: r for r in rows}
     with closing(sqlite3.connect((home/DATABASE).resolve().as_uri()+'?mode=ro', uri=True)) as db:
         db.row_factory = sqlite3.Row
-        selected = db.execute("""SELECT s.*, d.public_q, d.public_score, c.snapshot_sha, c.observed
+        selected = db.execute("""SELECT s.*, d.public_q, d.public_score, c.snapshot_sha, c.observed, h.svp_q_max
             FROM strict_pending s JOIN dimension_opportunities d USING(hall,rank)
+            JOIN entries e ON e.id=s.entry_id JOIN hall_cutoffs h ON h.hnf_sha=e.hnf_sha
             JOIN active_captures c USING(hall) ORDER BY s.rank DESC,s.hall""")
         result = []
         for slot in selected:
@@ -549,7 +550,7 @@ def strict_review_rows(home, rows):
             obs = strict_observation(r, slot['source_sha'])
             note = obs.get('form_note') or f"{obs['method']} {obs['attribution']} Squared norm {r['q']}."
             result.append({**r, **obs, 'note': note, 'observed': slot['observed'],
-                           'hall': slot['hall'], 'snapshot_sha': slot['snapshot_sha'],
+                           'hall': slot['hall'], 'svp_q_max': slot['svp_q_max'], 'snapshot_sha': slot['snapshot_sha'],
                            'best_q': slot['public_q'], 'best_score': slot['public_score'],
                            'comparison': slot['comparison'], 'vector_text': (home/vecfile(r)).read_text(),
                            'evidence_note': f"{obs['note']}\nAcquisition review: {slot['reason']}\n"

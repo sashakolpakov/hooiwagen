@@ -274,8 +274,12 @@ def _review_form(entry):
         lines.append(f"{reference_label}: {entry['link']}")
     if entry.get("novelty"):
         lines.append(f"Method novelty: {entry['novelty']}")
+    lines.extend(["", f"Squared norm: {entry['q']}    Rounded score: {entry['score']}"])
+    if "svp_q_max" in entry:
+        lines.append(f"Largest eligible integer squared norm for SVP: {entry['svp_q_max']}")
+    elif hall == "SVP":
+        lines.append("The SVP cutoff was not recorded for this entry.")
     lines.extend([
-        "", f"Squared norm: {entry['q']}    Rounded score: {entry['score']}",
         f"Largest eligible integer squared norm for Approx-SVP: {entry['cutoff']}",
         f"Snapshot UTC/date as recorded: {entry['observed']}",
         f"Captured standings SHA-256: {entry['snapshot_sha']}", comparison,
@@ -323,6 +327,12 @@ def export_review_kit(rows, archive_path):
             raise ValueError(f"Invalid standings hash: {prefix}")
         date.fromisoformat(row["observed"][:10])
         q = int(entry["q"])
+        if row.get("svp_q_max") is not None:
+            svp_max = int(row["svp_q_max"])
+            routed_hall = "SVP" if q <= svp_max else "Approx-SVP"
+            if svp_max < 0 or routed_hall != hall:
+                raise ValueError(f"Hall disagrees with the squared SVP cutoff: {prefix}")
+            entry["svp_q_max"] = str(svp_max)
         score = (isqrt(4*q) + 1) // 2
         comparison = row["comparison"]
         best_q, best_score = row["best_q"], row["best_score"]

@@ -266,8 +266,11 @@ class ArchiveTest(unittest.TestCase):
                         self.assertEqual(e['note'], form_note)
                         self.assertEqual(kit.read(e['file']), b'[-2 1]\n')
                         if name=='Darmstadt-Review.zip':
-                            self.assertIn(receipt, kit.read(e['form_file']).decode())
-                            self.assertIn(form_note, kit.read(e['form_file']).decode())
+                            form = kit.read(e['form_file']).decode()
+                            self.assertIn(receipt, form)
+                            self.assertIn(form_note, form)
+                            self.assertEqual(e['svp_q_max'], '1')
+                            self.assertIn('integer squared norm for SVP: 1\n', form)
                     for path, sha in m['files'].items():
                         self.assertEqual(digest(kit.read(path)), sha)
             ready = json.loads((self.home/'ready'/'manifest.json').read_text())
@@ -333,7 +336,7 @@ class ArchiveTest(unittest.TestCase):
         # The two-square lengths 9 and 10 both display as 3.
         signed = '[0 3]\n'
         hnf_sha = digest(b'form fixture')
-        row = dict(hall='Approx-SVP', rank=2, index=4, seed=1, q='9', cutoff='19',
+        row = dict(hall='Approx-SVP', rank=2, index=4, seed=1, q='9', cutoff='19', svp_q_max='8',
                    id=registry.entry_id(hnf_sha, digest(signed.encode())), hnf_sha=hnf_sha,
                    vector_text=signed, method='Fixture', ideal_use='yes', note='Fixture note',
                    link='', attribution='Hooiwagen', evidence_note='Fixture review',
@@ -350,7 +353,12 @@ class ArchiveTest(unittest.TestCase):
                 self.assertEqual(kit.read(entry['file']).decode(), signed)
                 guide = kit.read(entry.get('form_file', 'START-HERE.txt')).decode()
                 self.assertIn('rounded score stays tied', guide)
-        for wrong in (dict(row, best_q='9'), dict(row, best_score=4), dict(row, comparison='strict')):
+        export_review_kit([dict(row, hall='SVP', svp_q_max='9')], review)
+        with ZipFile(review) as kit:
+            entry, = json.loads(kit.read('manifest.json'))['entries']
+            self.assertIn('integer squared norm for SVP: 9\n', kit.read(entry['form_file']).decode())
+        for wrong in (dict(row, best_q='9'), dict(row, best_score=4), dict(row, comparison='strict'),
+                      dict(row, hall='SVP'), dict(row, svp_q_max='9')):
             with self.assertRaises(ValueError):
                 export_review_kit([wrong], review)
 
