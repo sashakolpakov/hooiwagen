@@ -103,6 +103,19 @@ def cpu():
     return time.process_time()+children.ru_utime+children.ru_stime
 
 
+def run_worker(worker, payload, seconds):
+    try:
+        return subprocess.run([str(worker.resolve())], input=payload, capture_output=True,
+                              check=True, timeout=seconds)
+    except (subprocess.CalledProcessError, subprocess.TimeoutExpired) as error:
+        diagnostic = (error.stderr or b'').decode(errors='replace').strip()
+        status = (f'exit {error.returncode}' if isinstance(error, subprocess.CalledProcessError)
+                  else f'{seconds:g}-second wall guard')
+        if diagnostic:
+            status += '\n' + diagnostic
+        raise RuntimeError(f'{worker.name} stopped at {status}') from None
+
+
 def run(args):
     raw = args.fixture.read_bytes()
     if raw.startswith(b'\x1f\x8b'):
@@ -120,8 +133,7 @@ def run(args):
             raise ValueError('The centered arm requires a complete prime-conductor frame')
         params.append(int(original.index % 2 == 0))
     params = ' '.join(map(str,[*params,*original.column[:dimension]]))+'\n'
-    process = subprocess.run([str(args.reducer.resolve())],input=params.encode(),
-                             capture_output=True,timeout=args.timeout,check=True)
+    process = run_worker(args.reducer, params.encode(), args.timeout)
     rows = [list(map(int,line.split())) for line in process.stdout.splitlines()]
     if len(rows) != dimension or any(len(row) != dimension for row in rows):
         raise ValueError('Reducer returned an invalid basis shape')

@@ -3,11 +3,10 @@ import argparse
 import gzip
 import json
 from pathlib import Path
-import subprocess
 import time
 
 from flint import fmpz_mat
-from run import Basis,HERE,cpu as elapsed_cpu,digest,parse_vector,phase
+from run import Basis,HERE,cpu as elapsed_cpu,digest,parse_vector,phase,run_worker
 
 
 def read(path):
@@ -36,7 +35,7 @@ def run(args):
     data=(header+'\n').encode()+wire
     program='gram_tours' if args.block else 'gram_fast' if args.fast else 'gram_frame'
     started,wall=elapsed_cpu(),time.monotonic()
-    process=subprocess.run([str(args.worker.resolve())],input=data,capture_output=True,check=True,timeout=args.seconds)
+    process=run_worker(args.worker,data,args.seconds)
     reduced=[list(map(int,s.split())) for s in process.stdout.splitlines()]
     assert len(reduced)==m and abs(fmpz_mat(reduced).det())==original.column[0]
     base=[row+[0]*(n-m) for row in reduced]

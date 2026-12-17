@@ -383,6 +383,25 @@
     {
       "attribution": "Hooiwagen project",
       "comparison": "strict",
+      "cutoff": "3748736696",
+      "entry_sha256": "196a33891cae1fff81784328568948e73df3d2bdef120dea1c2d48b412e49091",
+      "file": "rank-60_index-93_seed-23.txt",
+      "hnf_sha": "0b45c0270d88c268a31f50bfbf446530d7180e2e4a0dc761e1fbf0ef4591e158",
+      "id": "196a33891cae1fff81784328568948e73df3d2bdef120dea1c2d48b412e49091",
+      "ideal_use": "yes",
+      "index": 93,
+      "link": "https://github.com/sashakolpakov/hooiwagen",
+      "method": "Hooiwagen hooiwagen cached exact gram preparation, projected width-45 and width-55 tours, and exact band-restricted coefficient-phase readout",
+      "note": "Hooiwagen project. Hooiwagen cached exact Gram preparation, projected width-45 and width-55 tours, and exact band-restricted coefficient-phase readout from the original organizer HNF. Final search stage 0.258 CPU seconds. Squared norm 4418579. This vector meets the organizer cutoff.",
+      "q": "4418579",
+      "rank": 60,
+      "seed": 23,
+      "source_sha": "1da0e2484b26281ce2ce831e215c52232727ab68fb884cde9513d2bbe6dd704d",
+      "vector_sha256": "4ef60f7dc197f7debec0e57020d796f5c9002669a0e0b220068dad138e7ae824"
+    },
+    {
+      "attribution": "Hooiwagen project",
+      "comparison": "strict",
       "cutoff": "3458425184",
       "entry_sha256": "72ac653cb1601fa0d2d2ce78316f679df3bc58f2a0f51e461b6258b859abe84a",
       "file": "rank-58_index-118_seed-1.txt",
@@ -439,7 +458,7 @@
     }
   ],
   "files": {
-    "START-HERE.txt": "d6da8449673737d5c7c9aa4281701c1f7ca8955d0b9ede8bcb610b9fd2387f94",
+    "START-HERE.txt": "87955737cdfd5191eb048cb05b5b30db2a78d85fa3a94a87d63125386c8fddf5",
     "rank-196_index-394_seed-0.txt": "1e6000d7361c95f148c629e7ee5881f107c933f3dc738f8e752fcd41044f4969",
     "rank-198_index-398_seed-0.txt": "9f71b344f3a0faaba92043d30d7990492438f5ecf94537e85758113fcd9132a3",
     "rank-220_index-363_seed-0.txt": "9d4da152961a8d28a5b91f76ce16808035ce44f15b0dda359cf6f03bff1c8f14",
@@ -461,6 +480,7 @@
     "rank-54_index-81_seed-14.txt": "2c471c974744f3ca529e6c31a5ddcdf92b2d77be83ab6f6724f7d733b16f761e",
     "rank-56_index-87_seed-12.txt": "f1de3567a6aa542c676c43b83648365de1b7ac852cfddd3c9fa1fcc1827bb750",
     "rank-58_index-118_seed-1.txt": "54132268dcb13cf56b0bd696af74176de369a5f5c3f6534710ed7aa1bc6d024f",
+    "rank-60_index-93_seed-23.txt": "4ef60f7dc197f7debec0e57020d796f5c9002669a0e0b220068dad138e7ae824",
     "rank-64_index-160_seed-24.txt": "1917c890c5bd10b931bf9b41211a7bc7b9133d588db821d4efdff777952d6020",
     "rank-66_index-67_seed-24.txt": "15b36063ee9162e286b2262847ac513a572d73519ebcee714e2f36ac837d00cc"
   },

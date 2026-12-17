@@ -45,6 +45,19 @@ visits or reorder and checkpoint the admitted fibers. These are
 claims about the tested witnesses. Other words can have different
 paths. [Exact suffix-price audit](pruned-witness-paths.json)
 
+## A result can be lost at hall routing
+
+Rank 60, index 93, seed 23 had four completed pruned profiles that
+excluded the tested witness. A fresh stock-free width-45/55 basis
+and band-specific phase readout returned 4,418,579 in 3.077
+selected-chain CPU seconds. It beats the listed Approx leader of
+4,434,614. On that same frame the ordinary minimum-per-row readout
+selected rotation \(X^{10}\) of the winning row, at 4,354,907 in the
+SVP band. Rotation \(X^{15}\) of that row is the Approx result.
+Checking all 5,580 single rotations against the requested band
+replayed it. Keep a separate incumbent for each hall band.
+[Signed acquisition and fixed-frame control](rank60-93-23-theory/README.md)
+
 ## A controlled change of basis
 
 I isolated last coefficients 0, 1 and 2 in both published bases.
@@ -119,6 +132,13 @@ producing a frame. The exact adaptive lift later finished a verified
 276-coordinate frame. Its width-48 endpoint was still roughly 58 times
 the squared cutoff. That case separates the preparation problem from
 the remaining search problem.
+
+The 296-coordinate adaptive follow-up reached a checked frame.
+Its next width-36 reducer exhausted 500,000 swaps before a native
+coefficient overflow. A direct replay recovered that diagnostic.
+This guard calls for a more stable frame or wider exact arithmetic
+before assigning additional time at those parameters.
+[Captured native diagnostic](rank408-overflow-audit.json)
 
 The rank-300 leader test illustrates a tighter selection target. The
 full-basis procedure returned 3,978,662,825 after 727.186 CPU seconds

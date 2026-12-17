@@ -331,7 +331,7 @@
       ],
       "minimum_q": null,
       "status": "known in-band witness",
-      "signed_records": 1,
+      "signed_records": 2,
       "shortest_record": [
         4406581,
         "vectors/93-23/4406581-0a4a42b7965c1329.txt"
