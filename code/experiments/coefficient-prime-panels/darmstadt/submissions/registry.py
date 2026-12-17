@@ -174,10 +174,12 @@ def normalize(doc, directory, inputs, cache, fresh, home, evidence):
 
 
 def ingest(home, docs):
+    from method_credit import classify_entries
     old = load_rows(home/LEDGER)
     rows = {r['id']:r for r in old}
     inputs = {(r['index'],r['seed']):r['hnf_sha'] for r in old}
     new_wires, files, cache, evidence = {}, {}, {}, {}
+    changed = set()
     count = sum(len(r['observations']) for r in old)
     for doc,directory,location in docs:
         try:
@@ -189,28 +191,41 @@ def ingest(home, docs):
             if any(stored[k] != v for k,v in row.items()):
                 raise ValueError('archived identity conflicts with new verification')
             if obs not in stored['observations']:
+                changed.add(id_)
                 stored['observations'].append(obs)
                 stored['observations'].sort(key=dump)
             files[vecfile(row)] = text.encode()
         except (KeyError,TypeError,OSError,ValueError) as exc:
             raise ValueError(f'{location}: {exc}') from exc
-    for sha,raw in new_wires.items():
-        path = home/fixture(sha)
-        if path.exists():
-            if digest(wire_bytes(path)) != sha:
-                raise ValueError(f'damaged archived input {sha}')
-        else:
-            atomic(path,gzip.compress(raw,compresslevel=9,mtime=0))
-    for sha,raw in evidence.values():
-        path = home/'evidence'/(sha+'.gz')
-        if not path.exists():
-            atomic(path,gzip.compress(raw,mtime=0))
-        elif digest(wire_bytes(path)) != sha:
-            raise ValueError(f'damaged source receipt {sha}')
-    for name,data in files.items():
-        content_file(home/name,data)
     ordered = sorted(rows.values(),key=lambda r:(r['rank'],r['index'],r['seed'],int(r['q']),r['id']))
-    atomic(home/LEDGER,row_bytes(ordered))
+    created = []
+    try:
+        for sha,raw in new_wires.items():
+            path = home/fixture(sha)
+            if not path.exists():
+                created.append(path)
+                atomic(path,gzip.compress(raw,compresslevel=9,mtime=0))
+            elif digest(wire_bytes(path)) != sha:
+                raise ValueError(f'damaged archived input {sha}')
+        for sha,raw in evidence.values():
+            path = home/'evidence'/(sha+'.gz')
+            if not path.exists():
+                created.append(path)
+                atomic(path,gzip.compress(raw,mtime=0))
+            elif digest(wire_bytes(path)) != sha:
+                raise ValueError(f'damaged source receipt {sha}')
+        for name,data in files.items():
+            path = home/name
+            if not path.exists():
+                created.append(path)
+            content_file(path,data)
+        if changed:
+            classify_entries(home, rows=ordered, only_ids=changed)
+        atomic(home/LEDGER,row_bytes(ordered))
+    except Exception:
+        for path in reversed(created):
+            path.unlink(missing_ok=True)
+        raise
     return len(rows)-len(old), sum(len(r['observations']) for r in ordered)-count
 
 
@@ -301,6 +316,7 @@ def make_database(home,rows,events,postings,captures,review):
     from credited_review import build, write_credited_archive
     from hall_assessment import add_assessment, csv_report, summary_report
     from local_standings import add_local_standings
+    from method_credit import classify_entries, method_candidates, write_method_credit
     fd,name = tempfile.mkstemp(dir=home,suffix='.sqlite.tmp')
     os.close(fd)
     try:
@@ -349,11 +365,14 @@ def make_database(home,rows,events,postings,captures,review):
             add_assessment(db, home, rows, captures, postings, review)
             db.row_factory = sqlite3.Row
             credited_files, credited_manifest = build(home, db)
+            credits = classify_entries(home, rows=rows, db=db)
+            native = method_candidates(home, credits, db=db)
             db.row_factory = None
-            add_local_standings(db, review, credited_manifest['entries'])
+            add_local_standings(db, review, credited_manifest['entries'], credits, native)
             local = csv_report(db, 'local_standings', 'rank DESC,hall')
-            dimensions = csv_report(db, 'dimension_opportunities', 'hall,rank')
-            comparisons = csv_report(db, 'current_public_entries', 'hall,position')
+            method_entries = csv_report(db, 'hooiwagen_entries', 'rank DESC,hall')
+            dimensions = csv_report(db, 'dimension_standings', 'hall,rank')
+            comparisons = csv_report(db, 'posting_standings', 'hall,position')
             generated = csv_report(db, 'generator_only_results', 'rank DESC,hall')
             assessment = summary_report(db, captures)
             db.commit()
@@ -361,6 +380,8 @@ def make_database(home,rows,events,postings,captures,review):
             db.close()
         atomic(home/DATABASE,Path(name).read_bytes())
         atomic(home/'LOCAL-STANDINGS.csv', local)
+        atomic(home/'HOOIWAGEN-ENTRIES.csv', method_entries)
+        write_method_credit(home, credits)
         write_credited_archive(home, credited_files)
         atomic(home/'HALL-DIMENSIONS.csv', dimensions)
         atomic(home/'ALL-POSTINGS.csv', comparisons)
@@ -390,7 +411,7 @@ def report(home,rows,selected,events,postings):
     manual = sum(e['status']!='listed' for e in events)
     captures = len({p['snapshot_sha'] for p in postings})
     lines = ['# Darmstadt entry index','',
-             '[Whole-list assessment](WHOLE-LIST.md) · [Every posting](ALL-POSTINGS.csv) · '
+             '[Hooiwagen entries](HOOIWAGEN-ENTRIES.csv) · [Whole-list assessment](WHOLE-LIST.md) · [Every posting](ALL-POSTINGS.csv) · '
              '[Vacancies and replacements](HALL-DIMENSIONS.csv)','',
              f'{len(rows)} distinct signed vectors on {len(groups)} organizer inputs. '
              f"{len(postings)} public organizer posting observations across {captures} archived snapshot{'s' if captures!=1 else ''}. "
@@ -423,7 +444,7 @@ def report(home,rows,selected,events,postings):
         item = min(qualified,key=lambda r:(int(r['q']),r['id'])) if qualified else None
         link = lambda r:f"[{int(r['q']):,}]({vecfile(r)})"
         lines.append(f'| {rank} | {index} | {seed} | {len(bank)} | {link(best)} | {link(item) if item else "—"} |')
-    lines.extend(['','[Pending manual review package for both halls](Darmstadt-Review.zip) · [Comparison with archived standings](STANDINGS.md) · [All signed entries and source observations](catalog.jsonl) · [SQLite database](entries.sqlite3) · [Usage and verification](README.md)',''])
+    lines.extend(['','[All-run project review package](Darmstadt-Review.zip) · [Comparison with archived standings](STANDINGS.md) · [All signed entries and source observations](catalog.jsonl) · [SQLite database](entries.sqlite3) · [Usage and verification](README.md)',''])
     atomic(home/'INDEX.md','\n'.join(lines).encode())
 
 
@@ -501,7 +522,7 @@ def standings_report(home, rows, selected, captures, postings):
                 f"({result(q, public_q)} q, {result(score, best_score['score'])} score)")
 
     latest = latest_postings(captures, postings)
-    lines = ['# Darmstadt standings comparison', '', '[Download the pending two-hall review package](Darmstadt-Review.zip)', '',
+    lines = ['# Darmstadt standings comparison', '', '[Verified Hooiwagen entries](HOOIWAGEN-ENTRIES.csv) · [All-run project review package](Darmstadt-Review.zip)', '',
              'Each public comparison uses the lowest exact squared length (q) and lowest displayed '
              'score in the indicated hall at its latest archived capture. A local score is the Euclidean '
              'length rounded to the nearest integer. Lower, equal and higher describe the local result. '

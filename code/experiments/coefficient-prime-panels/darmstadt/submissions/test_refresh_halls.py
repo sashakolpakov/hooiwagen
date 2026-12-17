@@ -21,6 +21,11 @@ def table(basename, displayed=5):
 
 
 class RefreshTests(unittest.TestCase):
+    def test_declared_document_encoding_when_http_charset_cannot_decode(self):
+        raw = table('svphalloffame')
+        rows = halls.hall_rows(raw, 'utf-8', 'SVP', 'svphalloffame')
+        self.assertEqual(rows[0]['contestant'], 'Özgür & Co')
+
     def test_new_fixture_retains_postings_and_can_be_verified_later(self):
         tables = {halls.BASE + basename + '.php': table(basename, displayed=2)
                   for _, basename, _ in halls.HALLS}

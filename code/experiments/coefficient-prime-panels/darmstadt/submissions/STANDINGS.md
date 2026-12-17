@@ -1,6 +1,6 @@
 # Darmstadt standings comparison
 
-[Download the pending two-hall review package](Darmstadt-Review.zip)
+[Verified Hooiwagen entries](HOOIWAGEN-ENTRIES.csv) · [All-run project review package](Darmstadt-Review.zip)
 
 Each public comparison uses the lowest exact squared length (q) and lowest displayed score in the indicated hall at its latest archived capture. A local score is the Euclidean length rounded to the nearest integer. Lower, equal and higher describe the local result. A signed match requires the same index, seed and coefficient sequence.
 
@@ -12,7 +12,7 @@ Each public comparison uses the lowest exact squared length (q) and lowest displ
 | Hall | Improves both dimension scores | No listing in dimension | Already listed | Other or no capture |
 |---|---:|---:|---:|---:|
 | SVP | 5 | 3 | 0 | 0 |
-| Approx-SVP | 7 | 2 | 2 | 0 |
+| Approx-SVP | 7 | 4 | 2 | 0 |
 
 ## Selected project entries
 
@@ -27,6 +27,8 @@ Each public comparison uses the lowest exact squared length (q) and lowest displ
 | Approx-SVP | 66 | 67 / 24 | [4,805,703](vectors/67-24/4805703-df685f928cf5f9e8.txt) / 2,192 | [4,831,396](https://www.latticechallenge.org/ideallattice-challenge/solution.php?id=261&filename=alphasvphalloffame.txt) / [2,198](https://www.latticechallenge.org/ideallattice-challenge/solution.php?id=261&filename=alphasvphalloffame.txt) (lower q, lower score) | Vacant | No signed match |
 | Approx-SVP | 70 | 71 / 4 | [5,083,813](vectors/71-4/5083813-7c3a32cc64e7a1c4.txt) / 2,255 | [5,096,281](https://www.latticechallenge.org/ideallattice-challenge/solution.php?id=260&filename=alphasvphalloffame.txt) / [2,257](https://www.latticechallenge.org/ideallattice-challenge/solution.php?id=260&filename=alphasvphalloffame.txt) (lower q, lower score) | Vacant | No signed match |
 | Approx-SVP | 128 | 256 / 1 | [13,293,838](vectors/256-1/13293838-c5d190043d36e896.txt) / 3,646 | [13,336,302](https://www.latticechallenge.org/ideallattice-challenge/solution.php?id=183&filename=alphasvphalloffame.txt) / [3,652](https://www.latticechallenge.org/ideallattice-challenge/solution.php?id=183&filename=alphasvphalloffame.txt) (lower q, lower score) | [13,336,302](https://www.latticechallenge.org/ideallattice-challenge/solution.php?id=183&filename=alphasvphalloffame.txt) / [3,652](https://www.latticechallenge.org/ideallattice-challenge/solution.php?id=183&filename=alphasvphalloffame.txt) (lower q, lower score) | No signed match |
+| Approx-SVP | 196 | 197 / 0 | [923,913,871](vectors/197-0/923913871-794119b09041c612.txt) / 30,396 | Vacant | Vacant | No signed match |
+| Approx-SVP | 198 | 199 / 0 | [986,526,596](vectors/199-0/986526596-1ad8649a170aa032.txt) / 31,409 | Vacant | Vacant | No signed match |
 | Approx-SVP | 256 | 512 / 1 | [284,528,569](vectors/512-1/284528569-ab157b5d3267ab5a.txt) / 16,868 | [284,528,569](https://www.latticechallenge.org/ideallattice-challenge/solution.php?id=87&filename=alphasvphalloffame.txt) / [16,868](https://www.latticechallenge.org/ideallattice-challenge/solution.php?id=87&filename=alphasvphalloffame.txt) (equal q, equal score) | [284,528,569](https://www.latticechallenge.org/ideallattice-challenge/solution.php?id=87&filename=alphasvphalloffame.txt) / [16,868](https://www.latticechallenge.org/ideallattice-challenge/solution.php?id=87&filename=alphasvphalloffame.txt) (equal q, equal score) | [Listed #87](https://www.latticechallenge.org/ideallattice-challenge/solution.php?id=87&filename=alphasvphalloffame.txt) |
 | Approx-SVP | 512 | 1024 / 1 | [227,078,884,453](vectors/1024-1/227078884453-59c182821294393c.txt) / 476,528 | [227,078,884,453](https://www.latticechallenge.org/ideallattice-challenge/solution.php?id=25&filename=alphasvphalloffame.txt) / [476,528](https://www.latticechallenge.org/ideallattice-challenge/solution.php?id=25&filename=alphasvphalloffame.txt) (equal q, equal score) | [227,078,884,453](https://www.latticechallenge.org/ideallattice-challenge/solution.php?id=25&filename=alphasvphalloffame.txt) / [476,528](https://www.latticechallenge.org/ideallattice-challenge/solution.php?id=25&filename=alphasvphalloffame.txt) (equal q, equal score) | [Listed #25](https://www.latticechallenge.org/ideallattice-challenge/solution.php?id=25&filename=alphasvphalloffame.txt) |
 | SVP | 52 | 53 / 5 | [3,154,590](vectors/53-5/3154590-176be15be7bf74da.txt) / 1,776 | Vacant | Vacant | No signed match |

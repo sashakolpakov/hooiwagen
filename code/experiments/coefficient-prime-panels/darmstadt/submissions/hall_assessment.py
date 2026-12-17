@@ -260,18 +260,18 @@ def summary_report(db, captures):
     lines = [
         '# Whole-list assessment', '',
         f"The database covers **{count('current_public_entries')} public postings** in {posted} dimensions. "
-        f"The manual review ZIP contains **{count('review_candidates')} candidate entries**. "
+        f"The [Hooiwagen entry list](HOOIWAGEN-ENTRIES.csv) covers **{count('hooiwagen_entries')} distinct slots**. "
         'A strict win requires a lower squared length and a lower displayed score.', '',
         '[Local standings, highest rank first](LOCAL-STANDINGS.csv) · '
         '[Every public posting](ALL-POSTINGS.csv) · [Every dimension and hall](HALL-DIMENSIONS.csv) · '
-        '[SQLite database](entries.sqlite3) · [Manual review ZIP](Darmstadt-Review.zip)', '',
-        '| Hall | Postings | Occupied dimensions | Leaders beaten by project runs | Leaders beaten using credited public vectors | Vacancies | Vacancies with a project vector |',
+        '[SQLite database](entries.sqlite3) · [All-run project archive](Darmstadt-Review.zip)', '',
+        '| Hall | Postings | Occupied dimensions | Leaders beaten using project inputs | Leaders beaten using credited public inputs | Vacancies | Vacancies filled by Hooiwagen |',
         '|---|---:|---:|---:|---:|---:|---:|',
     ]
     for row in db.execute("""
-        SELECT hall,sum(posting_count),sum(posting_count>0),sum(project_verdict='strict improvement'),
-               sum(derived_verdict='strict improvement'),sum(posting_count=0),sum(project_verdict='vacant with local result')
-        FROM dimension_opportunities GROUP BY hall ORDER BY hall"""):
+        SELECT hall,sum(posting_count),sum(posting_count>0),sum(local_source='project' AND result='beats leader'),
+               sum(local_source='public_derived' AND result='beats leader'),sum(posting_count=0),sum(result='fills vacancy')
+        FROM local_standings GROUP BY hall ORDER BY hall"""):
         lines.append('| ' + ' | '.join(map(str,row)) + ' |')
     wins, fills = db.execute("""SELECT count(*) FILTER (WHERE result='beats leader'),
         count(*) FILTER (WHERE result='fills vacancy') FROM local_standings""").fetchone()
@@ -308,7 +308,7 @@ def summary_report(db, captures):
                      f'**{generator_count} additional hall/dimension candidates** outside the coverage above. '
                      'Admission at these dimensions has no precedent in the captured standings. '
                      '[Generator-authenticated candidates](GENERATOR-ONLY.csv)')
-    lines.extend(['', '## Comparisons with individual public entries', '',
+    lines.extend(['', '## All-run project comparisons with individual public entries', '',
                   '| Hall | Posted entries beaten with a project vector in the same dimension | Of all postings, beaten on the identical index and seed |',
                   '|---|---:|---:|'])
     for hall, general, same in db.execute("""
@@ -324,7 +324,7 @@ def summary_report(db, captures):
                   'The organizer tests the SVP length cutoff first and the Approx cutoff second. A shortest-vector '
                   'proof settles that particular lattice. Another seed can still improve the dimension. '
                   '[Organizer rules](https://www.latticechallenge.org/ideallattice-challenge/)', '',
-                  '## Entries in the manual review ZIP', '',
+                  '## All-run project archive, including stock-only outputs', '',
                   '| Hall | Rank | Index / seed | Public display | Project display | Squared length | Action |',
                   '|---|---:|---|---:|---:|---:|---|'])
     for hall,n,idx,seed,old,score,q,reason,path in db.execute("""

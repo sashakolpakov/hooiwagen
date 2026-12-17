@@ -82,9 +82,15 @@ def hall_rows(raw, charset, track, basename):
     # The organizer specifies its encoding in a meta element on both hall pages.
     declared = re.search(rb"""<meta\b[^>]*?charset\s*=\s*["']?([\w.-]+)""",
                          raw[:4096], re.IGNORECASE)
-    encoding = charset or (declared[1].decode('ascii') if declared else 'utf-8')
+    document_encoding = declared[1].decode('ascii') if declared else None
+    try:
+        html = raw.decode(charset or document_encoding or 'utf-8')
+    except (UnicodeDecodeError, LookupError):
+        if not charset or not document_encoding:
+            raise
+        html = raw.decode(document_encoding)
     table = HallTable()
-    table.feed(raw.decode(encoding))
+    table.feed(html)
     table.close()
     if (table.inside or table.completed_tables != 1 or len(table.rows) < 2
             or table.rows[0][0] != HEADINGS):

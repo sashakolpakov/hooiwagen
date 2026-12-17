@@ -1,0 +1,316 @@
+"""Attribute archived candidate production separately from stock baselines and proof."""
+import csv
+import gzip
+import io
+import json
+from contextlib import closing, nullcontext
+from functools import lru_cache
+from pathlib import Path
+import sqlite3
+
+from hall_assessment import display, provenance
+from registry import HOME, atomic, entry_id, load_rows, vecfile
+from verification import cyclotomic, digest, parse_vector, vector_text, wire_bytes
+
+NATIVE = 'hooiwagen_method'
+STOCK = 'stock_baseline'
+PROOF = 'proof_only'
+UNKNOWN = 'unresolved'
+PRIORITY = (NATIVE, STOCK, PROOF, UNKNOWN, 'public_derived', 'public_reference')
+
+ORBIT_FORMAT = 'hooiwagen.coefficient-orbit.result.v1'
+ORBIT_SOURCE = '51284fa44115bc21a8c9e3fd0d8e7d9b51b88a48018eeb41a8b28b359fa9e406'
+ORBIT_BUILDS = {
+    '38a555c4fffbd0df9a9190545a07c1c2f1e6b75c85b45fe2e3852a82e4965d63',
+    '80f22a7e56ab7f7b69afa903c6f64f92618904df988bccce36aa088ffe4697b4',
+}
+
+
+def check_signed_shift(index, exponent, parent, returned):
+    """Verify the supplied identity only, with the signed organizer coordinates."""
+    if type(exponent) is not int or not 0 <= exponent < index:
+        raise ValueError('Orbit receipt has an invalid exponent')
+    poly = cyclotomic(index)
+    if len(parent)+1 != len(poly) or len(returned)!=len(parent):
+        raise ValueError('Orbit receipt has the wrong dimension')
+    product = [0]*exponent + parent
+    for i in range(len(product)-1,len(parent)-1,-1):
+        factor = product[i]
+        if factor:
+            offset = i - len(parent)
+            for j, coefficient in enumerate(poly):
+                product[offset+j] -= factor * coefficient
+    if product[:len(parent)] != returned:
+        raise ValueError('Signed output disagrees with its recorded exponent')
+
+
+def has_public_parent(base, parent, records):
+    opposite_sha = digest(vector_text([-x for x in parent]).encode())
+    opposite = records.get(entry_id(base['hnf_sha'],opposite_sha),{})
+    return any(provenance(o)!='project' for o in base['observations'] + opposite.get('observations',[]))
+
+
+def check_orbit_receipt(home, row, receipt, word, records):
+    base = records.get(receipt['input_id'])
+    if base is None:
+        raise ValueError(f'Unknown orbit source for {row["id"]}')
+    parent = parse_vector((home/vecfile(base)).read_text())
+    parent_sha = digest(vector_text(parent).encode())
+    output_sha = digest(vector_text(word).encode())
+    if (any(base[k]!=row[k] or row[k]!=receipt[k] for k in ('rank','index','seed','hnf_sha'))
+            or parent_sha != base['vector_sha'] or parent_sha != receipt['input_sha']
+            or entry_id(row['hnf_sha'],parent_sha) != receipt['input_id']
+            or output_sha != row['vector_sha'] or output_sha != receipt['output_sha']
+            or entry_id(row['hnf_sha'],output_sha) != row['id']
+            or sum(x*x for x in parent) != int(base['q']) or int(base['q']) != int(receipt['input_q'])
+            or sum(x*x for x in word) != int(row['q']) or int(row['q']) != int(receipt['output_q'])
+            or vector_text(receipt['word']) != vector_text(word) or receipt['source_sha256'] != ORBIT_SOURCE):
+        raise ValueError(f'Invalid signed orbit evidence for {row["id"]}')
+    versioned = receipt.get('format') == ORBIT_FORMAT
+    if versioned and (vector_text(receipt['input_word']) != vector_text(parent) or receipt['output_id'] != row['id']):
+        raise ValueError(f'Invalid signed v1 orbit receipt for {row["id"]}')
+    binary_sha = receipt['binary_sha256']
+    if not isinstance(binary_sha,str) or len(binary_sha)!=64 or any(c not in '0123456789abcdef' for c in binary_sha):
+        raise ValueError(f'Invalid binary digest for {row["id"]}')
+    if binary_sha not in ORBIT_BUILDS:
+        return UNKNOWN, 'The recorded binary digest does not match a reviewed orbit executable.'
+    parent_sources = [o for o in base['observations'] if provenance(o)=='project']
+    if not parent_sources or (versioned and not any(o['source_sha']==receipt['input_source_sha']
+                                                   and o['source']==receipt['input_source'] for o in parent_sources)):
+        raise ValueError(f'Unverified project source for {row["id"]}')
+    if has_public_parent(base,parent,records):
+        return UNKNOWN, 'The donor also has public provenance on this input.'
+    exponent = receipt['output_exponent']
+    check_signed_shift(row['index'],exponent,parent,word)
+    if exponent and int(row['q']) < int(base['q']):
+        return NATIVE, f'Project-input coefficient-orbit replay, exponent {exponent}, q {base["q"]} to {row["q"]}.'
+    return UNKNOWN, 'Identity or non-improving replay supplies no method credit.'
+
+
+def acquisition(home, row, obs, evidence, word, records):
+    group = provenance(obs)
+    if group == 'public_derived':
+        return 'public_derived', 'Uses a credited public donor.'
+    if group is None:
+        return 'public_reference', 'Archived public posting.'
+    source = obs['source']
+    q = int(row['q'])
+    receipt = evidence(obs['source_sha'])
+
+    def matches(item):
+        return isinstance(item, dict) and item.get('word') == word
+
+    if '/archived-small-orbits/records/project-' in source and (not isinstance(receipt,dict) or receipt.get('format') != ORBIT_FORMAT):
+        raise ValueError(f'Invalid archived orbit receipt format for {row["id"]}')
+    if isinstance(receipt,dict) and (receipt.get('format') == ORBIT_FORMAT
+                                      or '/hooiwagen-replay/public-rotations/project-' in source):
+        return check_orbit_receipt(home,row,receipt,word,records)
+    if source.endswith('/hooiwagen-existing-84-128/results.json.gz') and isinstance(receipt,list):
+        for item in receipt:
+            if item['hnf_sha'] != row['hnf_sha'] or item['after'] != word or not item['novel_shorter']:
+                continue
+            base = records[item['id']]
+            parent = item['before']
+            parent_sha = digest(vector_text(parent).encode())
+            if (any(base[k]!=row[k] or row[k]!=item[k] for k in ('rank','seed','index','hnf_sha'))
+                    or entry_id(row['hnf_sha'],parent_sha)!=base['id'] or parent_sha!=base['vector_sha']
+                    or sum(x*x for x in parent)!=int(base['q']) or item['before_q']!=int(base['q'])
+                    or sum(x*x for x in word)!=q or item['q']!=q or not 0 < q < item['before_q']):
+                raise ValueError(f'Invalid archived project-parent receipt for {row["id"]}')
+            if has_public_parent(base,parent,records):
+                return UNKNOWN, 'The donor also has public provenance on this input.'
+            kind, exponent = item['recipe']
+            if kind=='rotate':
+                check_signed_shift(row['index'],exponent,parent,word)
+                return NATIVE, f'Signed project-parent phase {exponent}, q {base["q"]} to {q}.'
+        return UNKNOWN, 'No verified shortening receipt matches this signed word.'
+
+    if '/leaderboard-campaign/' in source:
+        if isinstance(receipt, dict):
+            if '/hooiwagen-form-returns/' in source:
+                for item in receipt.get('results', []):
+                    if not matches(item):
+                        continue
+                    literal = item['source_word']
+                    recipe = item['recipe']
+                    if (receipt['hnf'] != row['hnf_sha'] or receipt['key'] != [row['rank'],row['index'],row['seed']]
+                            or len(literal) != row['rank'] or sum(x*x for x in literal) != item['input_q']
+                            or item['q'] != q or not receipt['reader_sha'] or not item['source_basis_sha']):
+                        raise ValueError(f'Invalid signed basis-row receipt for {row["id"]}')
+                    if recipe[0]=='rotate' and recipe[1] % row['index'] and q < item['input_q']:
+                        return NATIVE, f'{item["stage"]} row {item["source_row"]}, rotation {recipe[1]}, q {item["input_q"]} to {q}.'
+                    return STOCK, 'The stored output is the literal basis row or an identity read.'
+            for stage in receipt.get('stages', []):
+                if not isinstance(stage,dict):
+                    continue
+                phase, literal = stage.get('phase'), stage.get('literal')
+                if matches(phase) and literal and phase['phase'] % row['index'] and q < literal['q']:
+                    return NATIVE, f'Phase {phase["phase"]}, bank row {phase["bank_row"]}; best literal q {literal["q"]}.'
+            arms = receipt.get('arms')
+            for arm in arms if isinstance(arms,list) else ():
+                if not isinstance(arm,dict) or not matches(arm.get('phase')) or not arm.get('phase_recipe'):
+                    continue
+                bank_row, recipe = arm['phase_recipe']
+                if recipe[0]=='rotate' and recipe[1] % row['index'] and q < arm['raw']['q']:
+                    return NATIVE, f'{arm["source"]}, row {bank_row}, rotation {recipe[1]}; best literal q {arm["raw"]["q"]}.'
+            phase, literal = receipt.get('phase'), receipt.get('stock')
+            if matches(phase) and literal and phase.get('rotation',0) % row['index'] and q < literal['q']:
+                return NATIVE, f'Rotation {phase["rotation"]} of project sieve output; best literal q {literal["q"]}.'
+        families = ('/stock-list-164/', '/stock-literal-', '/stock-two-hall-', '/fresh58/',
+                    '/fresh-stock-wide/', '/fresh54/', '/fresh-low/', '/fresh-mid/', '/fresh54-stock/')
+        if any(f in source for f in families) or source.endswith(('-cold.json','-trial.json','-svp.json')):
+            return STOCK, 'Recorded stock output or identity phase read. No separately verified nonidentity acquisition.'
+
+    if isinstance(receipt,list):
+        for item in receipt:
+            if not matches(item) or 'i' not in item or 'j' not in item:
+                continue
+            correction = item.get('head_delta',item.get('correction',[]))
+            if isinstance(correction,list) and any(correction):
+                return NATIVE, f'Signed pair {item["i"]}, {item["j"]}; nonzero integral head adjustment (l1={sum(map(abs,correction))}).'
+            if (source.endswith('/direct-words.json') and item['i']!=item['j']
+                    and item.get('sign') in (-1,1) and item.get('hnf')==row['hnf_sha']):
+                return NATIVE, f'Direct signed combination of distinct terminal rows {item["i"]} and {item["j"]}; no head correction claimed.'
+    if isinstance(receipt,dict):
+        if (matches(receipt) and '/ideal-reconstruction/anchor-' in source and
+                receipt.get('conductor')==row['index'] and receipt.get('best')==q < receipt['basis_min']):
+            recipe = receipt['recipe']
+            if recipe['kind']=='field-root':
+                exponent, bank_row = divmod(recipe['index'],row['rank'])
+                if exponent % row['index']:
+                    return NATIVE, f'Original-input phase {exponent} of reduced row {bank_row}; literal basis minimum {receipt["basis_min"]}.'
+            if recipe['kind']=='pair' and recipe['a']!=recipe['b'] and recipe['sgn'] in (-1,1):
+                return NATIVE, f'Signed pair of project-source phases {recipe["a"]}, {recipe["b"]}; literal minimum {receipt["basis_min"]}.'
+        if matches(receipt) and 'i' in receipt and 'j' in receipt and any(receipt.get('correction',[])):
+            return NATIVE, f'Signed rows {receipt["i"]}, {receipt["j"]}; recorded nonzero head correction.'
+        if matches(receipt) and 'pair' in receipt and 'source' in receipt:
+            raw_pairs = evidence(receipt['source'])
+            if isinstance(raw_pairs,list):
+                for p in raw_pairs:
+                    if matches(p) and [p.get('i'),p.get('j'),p.get('sign')]==receipt['pair'] and any(p.get('head_delta',[])):
+                        return NATIVE, f'Pair {receipt["pair"]}; {len(p["head_delta"])} head coordinates, l1={sum(map(abs,p["head_delta"]))}.'
+        # These acquisition families have signed endpoint and published frame checks.
+        if matches(receipt) and '/full512-wave/focus224/' in source and len(receipt.get('coeff224',[]))==224:
+            tail = sum(bool(c) for c in receipt['coeff224'][112:])
+            if tail:
+                return NATIVE, f'Projected windows on 224 rows before stock G6K; {tail} added coefficients nonzero.'
+        if matches(receipt) and '/full256-cold/' in source and any('/'+p in source for p in ('deep-256-','wide-256-','direct-slab-256-','slab-256-')):
+            return NATIVE, 'Recorded projected-panel input to stock sieve; see ../benchmarks/rank256-cold/README.md.'
+        if matches(receipt) and '/full256-cold/' in source and any('/'+p in source for p in ('direct-256-','direct-whole-256-','whole-256-')):
+            return STOCK, 'Direct or conventional whole-frame comparison and stock readout.'
+        if matches(receipt) and '/full512-wave/heads/' in source and receipt.get('solver') in ('minus','plus'):
+            return NATIVE, f'Wave-prepared frame and {receipt["solver"]} metric with pinned input and endpoint.'
+        if '/streamed-first/small/reference-' in source and receipt.get('stock_signed') == word:
+            return PROOF, 'Stock fplll supplied this archived word; separate shell proof verified the minimum.'
+        if '/pump-return/' in source and '-ordinary/signed.json' in source and any(matches(receipt.get(k)) for k in ('all','fresh')):
+            return UNKNOWN, 'Ordinary G6K on a previously acquired BKZ62 frame; this signed readout does not establish method-specific acquisition.'
+    if source.endswith('/shortest-vectors.json.gz') or 'complete first shell' in obs['method'] or 'complete signed enumeration' in obs['method']:
+        return PROOF, 'The archived shell alone does not distinguish the acquisition of this particular vector.'
+    return UNKNOWN, 'Endpoint recorded; method-specific acquisition requires more specific signed evidence.'
+
+
+def classify_entries(home, db=None, rows=None, only_ids=None):
+    """Return credit by ID. Pass the staged catalog rows before their replacement on disk."""
+    home = Path(home)
+    if rows is None and db is None:
+        rows = load_rows(home/'catalog.jsonl')
+    if rows is None:
+        # Staged rebuilds may contain inputs that are not yet in the on-disk catalog.
+        rows = [dict(r,observations=[]) for r in db.execute("""SELECT e.id,e.q,e.vector_sha,e.hnf_sha,
+                    i.rank,i.idx AS 'index',i.seed FROM entries e JOIN inputs i USING(hnf_sha)""")]
+        by_id = {r['id']:r for r in rows}
+        grouped = {}
+        for ident, source_group in db.execute('SELECT entry_id,source_group FROM routed_entries'):
+            grouped.setdefault(ident,set()).add(source_group)
+        for obs in db.execute('SELECT * FROM observations'):
+            o = dict(obs)
+            group = grouped.get(o['entry_id'],set())
+            if len(group)==1 and o['disposition']!='reference':
+                o['source_group'] = next(iter(group))
+            by_id[o['entry_id']]['observations'].append(o)
+    records = {r['id']:r for r in rows}
+    selected = records.keys() if only_ids is None else dict.fromkeys(only_ids).keys()
+    missing = selected - records.keys()
+    if missing:
+        raise ValueError(f'Missing archived record {min(missing)}')
+
+    @lru_cache(maxsize=16)
+    def evidence(sha):
+        raw = wire_bytes(home/'evidence'/(sha+'.gz'))
+        if digest(raw) != sha:
+            raise ValueError(f'Changed evidence {sha}')
+        if raw.startswith(b'\x1f\x8b'):
+            raw = gzip.decompress(raw)
+        if not raw.lstrip().startswith((b'{',b'[')):
+            return None
+        try:
+            return json.loads(raw)
+        except (UnicodeDecodeError,json.JSONDecodeError):
+            return None  # Includes literal signed output matrices.
+
+    results = {}
+    for ident in selected:
+        r = records[ident]
+        word = parse_vector((home/vecfile(r)).read_text())
+        audits = []
+        for o in r['observations']:
+            label, reason = acquisition(home,r,o,evidence,word,records)
+            audits.append((PRIORITY.index(label),o['source'],label,reason,o))
+        _, _, label, reason, o = min(audits,key=lambda a:(a[0],a[1],a[3]))
+        results[r['id']] = dict(entry_id=r['id'],rank=r['rank'],idx=r['index'],seed=r['seed'],q=r['q'],
+                                classification=label,reason=reason,source=o['source'],source_sha=o['source_sha'],
+                                attribution=o['attribution'],also_stock=any(a[2]==STOCK for a in audits),
+                                vector_file=vecfile(r))
+    return results
+
+
+def method_candidates(home, credits=None, db=None):
+    home = Path(home).resolve()
+    if credits is None:
+        credits = classify_entries(home,db=db)
+    connection = nullcontext(db) if db is not None else closing(
+        sqlite3.connect((home/'entries.sqlite3').as_uri()+'?mode=ro',uri=True))
+    with connection as con:
+        if db is None:
+            con.row_factory = sqlite3.Row
+            con.execute('BEGIN')
+        seen = {r[0] for r in con.execute('SELECT DISTINCT entry_id FROM submission_events')}
+        postings = list(con.execute('SELECT p.* FROM organizer_postings p JOIN active_captures USING(hall,snapshot_sha)'))
+        slots = {(s['hall'],s['rank']):s for s in con.execute('SELECT * FROM dimension_opportunities')}
+        candidates = list(con.execute("""SELECT r.hall,i.rank,i.idx,i.seed,e.id,e.q,e.hnf_sha
+                            FROM routed_entries r JOIN entries e ON r.entry_id=e.id JOIN inputs i USING(hnf_sha)
+                            WHERE r.source_group='project' AND r.hall IN ('Approx-SVP','SVP')
+                            ORDER BY length(e.q),e.q,e.id"""))
+    chosen = {}
+    for r in candidates:
+        key = r['hall'],r['rank']
+        c = credits[r['id']]
+        if key in chosen or key not in slots or c['classification'] != NATIVE or r['id'] in seen:
+            continue
+        q,slot = int(r['q']),slots[key]
+        if slot['public_q'] is not None and (q >= int(slot['public_q']) or display(q) >= slot['public_score']):
+            continue
+        if any(p['idx']==r['idx'] and p['seed']==r['seed'] and int(p['q']) <= q for p in postings):
+            continue
+        word = parse_vector((home/c['vector_file']).read_text())
+        if entry_id(r['hnf_sha'],digest(vector_text([-a for a in word]).encode())) in seen:
+            continue
+        chosen[key] = dict(c,hall=r['hall'],score=display(q),method_reason=c['reason'],
+                           reason='strict' if slot['public_q'] is not None else 'vacant')
+    return [chosen[k] for k in sorted(chosen)]
+
+
+def write_method_credit(home, credits=None):
+    data = classify_entries(home) if credits is None else credits
+    out = io.StringIO(newline='')
+    fields = ('entry_id','rank','idx','seed','q','classification','reason','source','source_sha',
+              'attribution','also_stock','vector_file')
+    writer = csv.DictWriter(out,fieldnames=fields,lineterminator='\n')
+    writer.writeheader()
+    writer.writerows(sorted(data.values(),key=lambda r:(r['rank'],r['idx'],r['seed'],int(r['q']),r['entry_id'])))
+    atomic(Path(home)/'method-credit.csv',out.getvalue().encode())
+    return len(data)
+
+
+if __name__ == '__main__':
+    print(f'{write_method_credit(HOME)} archived vector classifications')

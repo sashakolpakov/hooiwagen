@@ -1,15 +1,15 @@
 # Whole-list assessment
 
-The database covers **375 public postings** in 97 dimensions. The manual review ZIP contains **17 candidate entries**. A strict win requires a lower squared length and a lower displayed score.
+The database covers **375 public postings** in 97 dimensions. The [Hooiwagen entry list](HOOIWAGEN-ENTRIES.csv) covers **45 distinct slots**. A strict win requires a lower squared length and a lower displayed score.
 
-[Local standings, highest rank first](LOCAL-STANDINGS.csv) · [Every public posting](ALL-POSTINGS.csv) · [Every dimension and hall](HALL-DIMENSIONS.csv) · [SQLite database](entries.sqlite3) · [Manual review ZIP](Darmstadt-Review.zip)
+[Local standings, highest rank first](LOCAL-STANDINGS.csv) · [Every public posting](ALL-POSTINGS.csv) · [Every dimension and hall](HALL-DIMENSIONS.csv) · [SQLite database](entries.sqlite3) · [All-run project archive](Darmstadt-Review.zip)
 
-| Hall | Postings | Occupied dimensions | Leaders beaten by project runs | Leaders beaten using credited public vectors | Vacancies | Vacancies with a project vector |
+| Hall | Postings | Occupied dimensions | Leaders beaten using project inputs | Leaders beaten using credited public inputs | Vacancies | Vacancies filled by Hooiwagen |
 |---|---:|---:|---:|---:|---:|---:|
-| Approx-SVP | 275 | 95 | 7 | 33 | 182 | 2 |
-| SVP | 100 | 40 | 5 | 2 | 237 | 3 |
+| Approx-SVP | 275 | 95 | 3 | 33 | 182 | 4 |
+| SVP | 100 | 40 | 2 | 2 | 237 | 1 |
 
-The local standings improve **47** published leaders and fill **5** vacancies. Each row identifies the official entrant and the credit for the local result. [Public-vector source credits and review files](Darmstadt-Credited-Review.zip) · [Alternate inputs for existing slots](ALTERNATE-INPUTS.csv)
+The local standings improve **40** published leaders and fill **5** vacancies. Each row identifies the official entrant and the credit for the local result. [Public-vector source credits and review files](Darmstadt-Credited-Review.zip) · [Alternate inputs for existing slots](ALTERNATE-INPUTS.csv)
 
 Credited public-vector results also have smaller exact norms with tied displayed scores at Approx-SVP rank 178, Approx-SVP rank 250, SVP rank 102. The strict-win columns exclude these cases. [Signed evidence for the display ties](EXACT-LENGTH-TIES.csv)
 
@@ -19,7 +19,7 @@ The archived ZIP directories identify [1,396 sample inputs](organizer-catalog/in
 The archive also holds eligible-length local results at ranks 4, 16, 32, 40, 42. These dimensions have neither an advertised download nor a posting in the snapshot. Organizer acceptance is unconfirmed. They are recorded in the SQLite view `unlisted_local_results` and excluded from the vacancy count.
 The official generator returned the archived input bytes for **5 additional hall/dimension candidates** outside the coverage above. Admission at these dimensions has no precedent in the captured standings. [Generator-authenticated candidates](GENERATOR-ONLY.csv)
 
-## Comparisons with individual public entries
+## All-run project comparisons with individual public entries
 
 | Hall | Posted entries beaten with a project vector in the same dimension | Of all postings, beaten on the identical index and seed |
 |---|---:|---:|
@@ -32,7 +32,7 @@ Project entries have documented runs. Some use previously prepared inputs. The c
 
 The organizer tests the SVP length cutoff first and the Approx cutoff second. A shortest-vector proof settles that particular lattice. Another seed can still improve the dimension. [Organizer rules](https://www.latticechallenge.org/ideallattice-challenge/)
 
-## Entries in the manual review ZIP
+## All-run project archive, including stock-only outputs
 
 | Hall | Rank | Index / seed | Public display | Project display | Squared length | Action |
 |---|---:|---|---:|---:|---:|---|
@@ -45,6 +45,8 @@ The organizer tests the SVP length cutoff first and the Approx cutoff second. A 
 | Approx-SVP | 66 | 67 / 24 | 2198 | 2,192 | [4,805,703](vectors/67-24/4805703-df685f928cf5f9e8.txt) | improve leader |
 | Approx-SVP | 70 | 71 / 4 | 2257 | 2,255 | [5,083,813](vectors/71-4/5083813-7c3a32cc64e7a1c4.txt) | improve leader |
 | Approx-SVP | 128 | 256 / 1 | 3652 | 3,646 | [13,293,838](vectors/256-1/13293838-c5d190043d36e896.txt) | improve leader |
+| Approx-SVP | 196 | 197 / 0 | Vacant | 30,396 | [923,913,871](vectors/197-0/923913871-794119b09041c612.txt) | fill vacancy |
+| Approx-SVP | 198 | 199 / 0 | Vacant | 31,409 | [986,526,596](vectors/199-0/986526596-1ad8649a170aa032.txt) | fill vacancy |
 | SVP | 52 | 53 / 5 | Vacant | 1,776 | [3,154,590](vectors/53-5/3154590-176be15be7bf74da.txt) | fill vacancy |
 | SVP | 54 | 81 / 8 | 1937 | 1,901 | [3,612,681](vectors/81-8/3612681-9785510ce449ca04.txt) | improve leader |
 | SVP | 56 | 87 / 1 | 1941 | 1,881 | [3,539,441](vectors/87-1/3539441-a833a3f4025f5faf.txt) | improve leader |

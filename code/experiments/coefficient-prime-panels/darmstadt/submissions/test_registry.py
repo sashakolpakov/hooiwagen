@@ -81,6 +81,19 @@ class ArchiveTest(unittest.TestCase):
         self.assertEqual(listed,[(digest(raw.encode()),)])
         self.assertEqual(len(registry.load_rows(self.home/registry.EVENTS)),1)
 
+    def test_invalid_method_receipt_leaves_archived_files_and_ledger_intact(self):
+        self.sync(self.doc)
+        ledger = (self.home / registry.LEDGER).read_bytes()
+        files = {p for folder in ('inputs', 'vectors', 'evidence')
+                 for p in (self.home / folder).rglob('*') if p.is_file()}
+        (self.home / 'wrong.json').write_text(json.dumps({
+            'format': 'hooiwagen.coefficient-orbit.result.v1', 'input_id': 'missing-parent'}))
+        with self.assertRaises(ValueError):
+            self.sync(dict(self.doc, word=[2,-1], source='wrong.json'))
+        self.assertEqual((self.home / registry.LEDGER).read_bytes(), ledger)
+        self.assertEqual({p for folder in ('inputs', 'vectors', 'evidence')
+                          for p in (self.home / folder).rglob('*') if p.is_file()}, files)
+
     def test_semantic_input_alias(self):
         self.sync(self.doc)
         (self.home/'basis').write_bytes(self.raw+b'\n')
@@ -132,7 +145,7 @@ class ArchiveTest(unittest.TestCase):
         (self.home / 'seed2.hnf').write_bytes(self.raw.replace(b'2 4 1', b'2 4 2'))
         self.sync(
             dict(self.doc, word=[3,1], q=10, review_hall='SVP'),
-            dict(self.doc, seed=2, hnf='seed2.hnf'),
+            dict(self.doc, seed=2, hnf='seed2.hnf', review_hall='Approx-SVP'),
             dict(self.doc, word=[1,2], method='Public-vector rotation', disposition='research'),
             dict(self.doc, word=[2,-1], disposition='reference'),
             dict(self.doc, word=[-4,2], q=20),
@@ -166,6 +179,12 @@ class ArchiveTest(unittest.TestCase):
             self.assertEqual(db.execute('''SELECT source_group,local_seed FROM hall_dimensions
                 WHERE hall='Approx-SVP' AND rank=2 ORDER BY source_group''').fetchall(),
                 [('project', 2), ('public_derived', 1)])
+            # An unclassified local result still belongs in the all-run history.
+            self.assertEqual(db.execute("SELECT local_source,local_q FROM all_run_standings "
+                                        "WHERE rank=2 AND hall='Approx-SVP'").fetchone(), ('project','5'))
+            self.assertEqual(db.execute("SELECT local_source,local_q FROM local_standings "
+                                        "WHERE rank=2 AND hall='Approx-SVP'").fetchone(), ('public','10'))
+            self.assertEqual(db.execute('SELECT count(*) FROM hooiwagen_entries').fetchone(), (0,))
 
     def test_pending_export_uses_hall_evidence_and_submission_history(self):
         (self.home/'other.hnf').write_bytes(self.raw.replace(b'2 4 1', b'2 4 2'))

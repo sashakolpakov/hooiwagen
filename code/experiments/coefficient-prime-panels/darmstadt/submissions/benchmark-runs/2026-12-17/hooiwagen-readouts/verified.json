@@ -1,0 +1,47 @@
+{
+  "status": "reproduced existing signed result",
+  "scores": {
+    "q": 13293838,
+    "score": 3646,
+    "public_q": 13336302,
+    "public_score": 3652,
+    "posted_by": "Alexander Kolpakov",
+    "snapshot_utc": "2026-12-17T13:42:52.578861+00:00",
+    "best_plain_pair_q": 14878266,
+    "best_stock_q": 14878266
+  },
+  "hnf_sha256": "e1dd605346bb8350960605c15aeb706bf1f1b098ecced3e4e6d4f2f4437ad7c5",
+  "hnf_first_coefficient": -1,
+  "all_128_signed_coordinates_equal": true,
+  "vector_text_sha256": "c5d190043d36e8964348d5096e0d6437df02aabd691e916c2355727cc80817e8",
+  "same_source_pair": [
+    9115,
+    24091,
+    1
+  ],
+  "bank_sha": "d2411cea81f9023399283688f1834365a456901ab1063ef38e38b88b1cfa63fa",
+  "basis_sha": "ed64d2c5719d809134508044ada57c0356d2287d28d8bbdc259e121b1f2ea4ab",
+  "num_signed_pairs": 4294901760,
+  "num_shortlisted": 6062,
+  "num_exact_tested": 6062,
+  "shortlist_identical_up_to_order": true,
+  "exact_visits": 3590075,
+  "signed_receipt": "ordinary-final/pairs/1/exact-words.json",
+  "refreshed_times": {
+    "replay_total_wall": 56.69,
+    "replay_total_user_cpu": 6.3,
+    "replay_total_system_cpu": 2.37,
+    "corrected_gpu": 36.0021,
+    "corrected_elapsed": 43.4671050417237,
+    "direct_gpu": 1.08222,
+    "exact_kernel_cpu": 0.252062,
+    "exact_stage_wall": 1.7642572498880327
+  },
+  "archive_preparation_times": {
+    "stock_cpu": 150.56343299999997,
+    "stock_wall": 547.3785629579797,
+    "formation": 23.73432
+  },
+  "historical_corrected_gpu": 36.6696,
+  "note": "Warm, identical-input replay. Stock source bank and original reduced frame were supplied. Total elapsed includes adapter, corrected and plain comparisons and exact postcheck; GPU and CPU clocks overlap."
+}
