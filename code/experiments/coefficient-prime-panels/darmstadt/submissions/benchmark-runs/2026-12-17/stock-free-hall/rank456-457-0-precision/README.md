@@ -39,3 +39,11 @@ then reached its wall limit during width 66. Its best verified squared norm
 was 78,650,697,625,491, above the Approx-SVP cutoff of 218,031,828,501.
 This continuation used 720.03 process CPU seconds, with all prerequisite
 preparation reported separately. [Wider search receipt](../../../../evidence/495fe242432df85a596ecbc49767a78d0d0ae185cf2470ef8625098022df6e56.gz)
+
+The cold continuation priced a 336-coordinate support at one thirty-second
+of the Approx cutoff. Its wide preparation took 262.82 process CPU seconds
+and reached full precision. Widths 54 and 66 finished. The width-78 stage
+reached the wall limit with an overall best checked squared norm of
+34,488,574,135,619. The full capped run used 1,499.14 process CPU seconds.
+The supported frames and total search budgets differ between the two runs.
+[Larger-support receipt](../../../../evidence/821976d9ffb0d7513a2e4f153356cd00939e22b45bd78fc5fab1fef4241d9648.gz)
