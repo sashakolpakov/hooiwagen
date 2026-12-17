@@ -1,0 +1,138 @@
+// Floating projections propose exact integral row operations. The caller
+// independently verifies the lattice and the signed word.
+#include <algorithm>
+#include <cmath>
+#include <cstdint>
+#include <iostream>
+#include <limits>
+#include <stdexcept>
+#include <vector>
+
+using Z = std::int64_t;
+using F = long double;
+using Rows = std::vector<std::vector<Z>>;
+
+struct Reducer {
+    Rows rows;
+    int n, metric;
+    bool deep;
+    long limit, swaps=0, reductions=0;
+    F delta;
+    std::vector<F> square;
+    std::vector<std::vector<F>> mu;
+    int center_order=0;
+
+    void project() {
+        const int d=n+(metric!=0);
+        std::vector<std::vector<F>> ortho(n,std::vector<F>(d));
+        for (int i=0;i<n;++i) {
+            auto &v=ortho[i];
+            F sum=0;
+            for (int j=0;j<n;++j) {
+                v[j]=rows[i][j];
+                if (metric==2 && j%2) v[j]=-v[j];
+                sum+=v[j];
+            }
+            if (metric) {
+                const int order=center_order>0 ? center_order : d;
+                const F mean=sum/order;
+                for (int j=0;j<n;++j) v[j]-=mean;
+                // This one component represents all omitted zero coordinates.
+                v[n]=-mean*std::sqrt(F(order-n));
+            }
+            std::fill(mu[i].begin(),mu[i].end(),0);
+            for (int pass=0;pass<2;++pass) for (int j=0;j<i;++j) {
+                const auto &w=ortho[j];
+                F dot=0;
+                for (int k=0;k<d;++k) dot+=v[k]*w[k];
+                const F coeff=dot/square[j];
+                mu[i][j]+=coeff;
+                for (int k=0;k<d;++k) v[k]-=coeff*w[k];
+            }
+            square[i]=0;
+            for (F x:v) square[i]+=x*x;
+            if (!(square[i]>0) || !std::isfinite(square[i]))
+                throw std::runtime_error("invalid Gram--Schmidt pivot");
+        }
+    }
+
+    void reduce_size(int i,int j) {
+        const F q=std::floor(mu[i][j]+.5L);
+        if (q==0) return;
+        if (!std::isfinite(q) || std::abs(q)>=0x1p62L)
+            throw std::runtime_error("row multiplier overflow");
+        for (int k=0;k<n;++k) {
+            const __int128 value=static_cast<__int128>(rows[i][k])-
+                                 static_cast<__int128>(static_cast<Z>(q))*rows[j][k];
+            if (value<std::numeric_limits<Z>::min() || value>std::numeric_limits<Z>::max())
+                throw std::runtime_error("basis coefficient overflow");
+            rows[i][k]=static_cast<Z>(value);
+        }
+        for (int k=0;k<j;++k) mu[i][k]-=q*mu[j][k];
+        mu[i][j]-=q;
+        ++reductions;
+    }
+
+    void swap_adjacent(int i) {
+        const int j=i-1;
+        const F a=mu[i][j], previous=square[j], current=square[i];
+        const F replacement=current+a*a*previous;
+        if (!(replacement>0) || !std::isfinite(replacement))
+            throw std::runtime_error("invalid adjacent-swap pivot");
+        const F t=a*previous/replacement;
+        std::swap(rows[i],rows[j]);
+        for (int k=0;k<j;++k) std::swap(mu[i][k],mu[j][k]);
+        for (int k=i+1;k<n;++k) {
+            const F old_i=mu[k][i];
+            mu[k][i]=mu[k][j]-a*old_i;
+            mu[k][j]=old_i+t*mu[k][i];
+        }
+        square[j]=replacement;
+        square[i]=previous*current/replacement;
+        mu[i][j]=t;
+        ++swaps;
+    }
+    Rows run() {
+        project();
+        int i=1;
+        long reset=2048;
+        while (i<n && swaps<limit) {
+            for (int j=i-1;j>=0;--j) reduce_size(i,j);
+            int dest=i;
+            F projection=square[i];
+            const int left=deep ? std::max(0,i-24):i-1;
+            for (int j=i-1;j>=left;--j) {
+                projection+=mu[i][j]*mu[i][j]*square[j];
+                if (projection<delta*square[j]) dest=j;
+            }
+            if (dest==i) { ++i; continue; }
+            for (int j=i;j>dest;--j) swap_adjacent(j);
+            if (swaps>=reset) { project(); reset=swaps+2048; }
+            i=std::max(1,dest);
+        }
+        std::cerr << (i==n?"complete":"guarded") << " swaps " << swaps
+                  << ", reductions " << reductions << '\n';
+        return rows;
+    }
+};
+
+int main() {
+    try {
+        int n,a,b,metric,deep;
+        long limit;
+        if (!(std::cin>>n>>a>>b>>metric>>deep>>limit) || n<2 || b<=0 ||
+            4LL*a<=b || a>=b || metric<0 || metric>2 || (deep!=0 && deep!=1) || limit<1)
+            return 2;
+        Rows basis(n,std::vector<Z>(n));
+        for (auto &row:basis) for (Z &x:row) if (!(std::cin>>x)) return 2;
+        Reducer reducer{std::move(basis),n,metric,deep!=0,limit,0,0,F(a)/b,
+                        std::vector<F>(n),std::vector<std::vector<F>>(n,std::vector<F>(n))};
+        for (const auto &row:reducer.run()) {
+            for (int j=0;j<n;++j) std::cout<<(j?" ":"")<<row[j];
+            std::cout<<'\n';
+        }
+    } catch(const std::exception &e) {
+        std::cerr<<e.what()<<'\n';
+        return 1;
+    }
+}

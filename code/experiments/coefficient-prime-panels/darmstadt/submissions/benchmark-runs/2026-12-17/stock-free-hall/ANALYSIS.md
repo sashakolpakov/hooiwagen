@@ -351,6 +351,45 @@ on the pinned inputs. This is a prospective sizing rule. Its factor
 comes from three moderate-rank fixtures, and the higher-rank
 acquisition experiments remain open.
 
+On six further original inputs at ranks 378–508, the sufficient
+volume test first passes at even support sizes 242–322. The
+verified native searches still needed substantially larger supports
+to approach the Approx cutoff. If a supported existence bound is
+within a numerical Approx cap \(U\ge4L\), where \(L\) is the SVP
+limit, an SVP-sized word would also give an eligible multiple.
+The acquisition problem remains finding the original short word.
+[Integer ceilings and routing argument](current-high-support-ceilings.md)
+
+**Compare projected metrics on the same support.** At rank 396
+the ordinary width-64 arm returned the shorter rotated word
+on the same exact 332-coordinate basis. At rank 378 the centered
+width-72 arm led after three complete tours, then the ordinary arm
+led when both partial fourth tours were included. Both comparisons
+kept exact physical grading and original HNF checks. These
+measurements put the stopping rule on the same footing as the
+metric when comparing returned grades.
+[Metric identity, clocks and holdout](ambient-centered-support/README.md)
+
+## Attempts on occupied Approx-SVP slots
+
+The six routes below began with their original organizer HNFs
+and reached the indicated squared norms under Hooiwagen-only
+preparation and search. Each exceeded the exact replacement cap,
+including the strict displayed-score comparison. The timed chains
+contain completed preparations and terminal phase readouts.
+The bounds leave shorter vectors possible.
+
+| Rank / index / seed | Best squared norm | Replacement cap | Selected CPU seconds |
+|---|---:|---:|---:|
+| 100 / 101 / 0 | 10,129,332 | 8,835,756 | 127.48 |
+| 106 / 214 / 0 | 12,414,647 | 8,794,190 | 39.85 |
+| 110 / 121 / 0 | 13,382,951 | 10,333,010 | 43.58 |
+| 120 / 310 / 0 | 16,922,426 | 11,052,300 | 60.72 |
+| 130 / 131 / 0 | 23,705,167 | 14,741,760 | 218.51 |
+| 140 / 213 / 0 | 32,270,076 | 19,258,932 | 263.58 |
+
+[All 36 checked stages and their clock scope](leader-repeat-100-140/verified.json)
+
 ## Follow-up tests
 
 1. **Choose the support against the target.** Compare smaller and
@@ -366,9 +405,8 @@ acquisition experiments remain open.
    fail before a tree starts.
 3. **Keep transient physical words.** Retain a signed word whenever
    a row insertion produces a new physical incumbent. Check rank,
-   coefficients and norm against the original HNF. The existing
-   projected worker exports the final basis, so this is a direct
-   test of whether intermediate gains are being discarded.
+   coefficients and norm against the original HNF. Keep the terminal
+   frame and the best intermediate frame as distinct restart inputs.
 4. **Measure the ideal-specific readout separately.** Keep the paid
    basis identical across arms. Report the best ordinary basis row,
    single-row phases, and phases from different rows with integral

@@ -1,0 +1,88 @@
+[
+  {
+    "rank": 378,
+    "index": 379,
+    "seed": 0,
+    "hnf_sha": "6ecf915ef5c65b64b5da428daccc5f82954966c6669f17139049d96962c4ff95",
+    "cutoff": 149510185068,
+    "first_even_prefix_passing_volume": 242,
+    "volume_at_selected": {
+      "278": 10215377659,
+      "322": 898182363,
+      "350": 265219966,
+      "378": 94384267
+    }
+  },
+  {
+    "rank": 396,
+    "index": 397,
+    "seed": 0,
+    "hnf_sha": "cd377ad2c6a2634c97684e3fb97921a386a221eddd1912755df2925283775fbb",
+    "cutoff": 163991127822,
+    "first_even_prefix_passing_volume": 254,
+    "volume_at_selected": {
+      "286": 14820941081,
+      "332": 1201208212,
+      "360": 359537381,
+      "396": 98747702
+    }
+  },
+  {
+    "rank": 418,
+    "index": 419,
+    "seed": 0,
+    "hnf_sha": "a18633c3d1e483754495e9b8704d7f8aa537ba3e92b2b88ad3a472cde868b770",
+    "cutoff": 182949107659,
+    "first_even_prefix_passing_volume": 268,
+    "volume_at_selected": {
+      "270": 135398893581,
+      "342": 1863059109,
+      "390": 263482006,
+      "418": 104279898
+    }
+  },
+  {
+    "rank": 448,
+    "index": 449,
+    "seed": 0,
+    "hnf_sha": "21952b1925f02fda666b34f20756e0f705295ccd6e95439a9f0cdd0861b1f870",
+    "cutoff": 210287901037,
+    "first_even_prefix_passing_volume": 286,
+    "volume_at_selected": {
+      "270": 632363793133,
+      "340": 6959036741,
+      "390": 765858287,
+      "404": 456646203,
+      "448": 111725004
+    }
+  },
+  {
+    "rank": 384,
+    "index": 485,
+    "seed": 0,
+    "hnf_sha": "bea9166d12fe479a84fbfcf435ed0ae14513d15d4a490c592d8429344023a6ae",
+    "cutoff": 154172951052,
+    "first_even_prefix_passing_volume": 246,
+    "volume_at_selected": {
+      "286": 8283219577,
+      "324": 1055490748,
+      "350": 336067288,
+      "384": 95782965
+    }
+  },
+  {
+    "rank": 508,
+    "index": 509,
+    "seed": 0,
+    "hnf_sha": "a7bebeb2eaa127bf0afce6d0915c887146b0f3ce67255a3edcec55dc7c3c303a",
+    "cutoff": 270319266314,
+    "first_even_prefix_passing_volume": 322,
+    "volume_at_selected": {
+      "268": 16594569552200,
+      "340": 80312891260,
+      "388": 7053804116,
+      "432": 1234728846,
+      "508": 126445866
+    }
+  }
+]

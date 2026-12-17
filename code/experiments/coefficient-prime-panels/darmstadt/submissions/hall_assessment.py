@@ -306,7 +306,13 @@ def add_stock_free_trials(db, home):
                              else 'HNF preparation and raw-row checks')
                     status = 'checked frame with phase readout deferred'
                 if data.get('selected_snapshot') == 'physical_incumbent':
-                    scope = 'projected tours with retained physical words and terminal comparison'
+                    if data.get('observer_stop') == 'exact qualifying snapshot':
+                        scope = 'projected tours through an exactly checked qualifying snapshot'
+                        status = 'signed return before observer stop'
+                    else:
+                        scope = 'projected tours with retained physical words and terminal comparison'
+                if data.get('selected_snapshot') == 'physical_outside_incumbent':
+                    scope = 'projected tours and exact checks on the retained above-cutoff frame'
                 if 'band_readout_scope' in data:
                     scope = 'band-restricted exact coefficient-phase readout'
 
