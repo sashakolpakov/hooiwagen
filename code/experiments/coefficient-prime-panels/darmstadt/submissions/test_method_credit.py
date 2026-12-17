@@ -1,12 +1,28 @@
 import json
 import unittest
 
-from method_credit import NATIVE, STOCK, RANK16_EVIDENCE, acquisition, classify_entries
+from method_credit import METHOD_AND_STOCK, NATIVE, STOCK, RANK16_EVIDENCE, acquisition, classify_entries
 from registry import HOME, entry_id, load_rows, vecfile
 from verification import digest, parse_vector, vector_text, wire_bytes
 
 
 class MethodCreditTest(unittest.TestCase):
+    def test_incomplete_run_credits_only_the_emitted_sign(self):
+        sha = '51a12d0fdcc1dfe461f469405cface6725bfc5b75590cbc13e87390614e2f3c1'
+        raw = wire_bytes(HOME/'evidence'/(sha+'.gz'))
+        self.assertEqual(digest(raw), sha)
+        receipt = json.loads(raw)
+        record = next(item for item in receipt['records'] if item['line'] == 6)
+        row = {k: receipt[k] for k in ('rank', 'index', 'seed', 'hnf_sha')}
+        row.update(id=record['entry_id'], q=str(record['q']))
+        obs = dict(disposition='research', source_group='project', source='archived', source_sha=sha)
+        word = record['word']
+        self.assertEqual(acquisition(HOME, row, obs, lambda _: receipt, word, {})[0], METHOD_AND_STOCK)
+        opposite = [-v for v in word]
+        row['id'] = entry_id(row['hnf_sha'], digest(vector_text(opposite).encode()))
+        with self.assertRaisesRegex(ValueError, 'incomplete run'):
+            acquisition(HOME, row, obs, lambda _: receipt, opposite, {})
+
     def test_released_ball_method_requires_the_recorded_signed_coordinates(self):
         sha = '6d1ac6bb1860d8aabe1db412870ecce5b639b9bddd19b954cdb2da26ee0e854d'
         data = wire_bytes(HOME/'evidence'/(sha+'.gz'))

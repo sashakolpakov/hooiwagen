@@ -1,17 +1,17 @@
 # Whole-list assessment
 
-The database covers **375 public postings** in 97 dimensions. The [Hooiwagen entry list](HOOIWAGEN-ENTRIES.csv) covers **49 distinct slots**. A strict win requires a lower squared length and a lower displayed score.
+The database covers **375 public postings** in 97 dimensions. The [Hooiwagen entry list](HOOIWAGEN-ENTRIES.csv) covers **50 distinct slots**. A strict win requires a lower squared length and a lower displayed score.
 
 [Local standings, highest rank first](LOCAL-STANDINGS.csv) · [Every public posting](ALL-POSTINGS.csv) · [Every dimension and hall](HALL-DIMENSIONS.csv) · [SQLite database](entries.sqlite3) · [All-run project archive](Darmstadt-Review.zip)
 
 | Hall | Postings | Occupied dimensions | Leaders beaten using project inputs | Leaders beaten using credited public inputs | Vacancies | Vacancies filled by Hooiwagen |
 |---|---:|---:|---:|---:|---:|---:|
-| Approx-SVP | 275 | 95 | 3 | 33 | 182 | 4 |
+| Approx-SVP | 275 | 95 | 4 | 33 | 182 | 4 |
 | SVP | 100 | 40 | 5 | 2 | 237 | 2 |
 
-The local standings improve **43** published leaders and fill **6** vacancies. Each row identifies the official entrant and the credit for the local result. [Public-vector source credits and review files](Darmstadt-Credited-Review.zip) · [Alternate inputs for existing slots](ALTERNATE-INPUTS.csv)
+The local standings improve **44** published leaders and fill **6** vacancies. Each row identifies the official entrant and the credit for the local result. [Public-vector source credits and review files](Darmstadt-Credited-Review.zip) · [Alternate inputs for existing slots](ALTERNATE-INPUTS.csv)
 
-Project entrants already lead **3** slots on the official halls. The pending list improves **1** of those existing leads. Together, posted leads and pending results cover **51 of 554 slots**. The dimension sheet identifies each published project lead.
+Project entrants already lead **3** slots on the official halls. The pending list improves **1** of those existing leads. Together, posted leads and pending results cover **52 of 554 slots**. The dimension sheet identifies each published project lead.
 
 The database contains 4 distinct signed vectors with shorter exact length and the same displayed score as the published leader at Approx-SVP rank 178, Approx-SVP rank 250, SVP rank 102. The organizer describes the comparison in terms of vector length. Acceptance with an unchanged display is unconfirmed. [Organizer rules](https://www.latticechallenge.org/ideallattice-challenge/index.php) · [One verified vector per tied-score slot](EXACT-LENGTH-TIES.csv)
 

@@ -2,7 +2,7 @@
 
 [Hooiwagen entries](HOOIWAGEN-ENTRIES.csv) · [Whole-list assessment](WHOLE-LIST.md) · [Every posting](ALL-POSTINGS.csv) · [Vacancies and replacements](HALL-DIMENSIONS.csv)
 
-3447 distinct signed vectors on 327 organizer inputs. 749 public organizer posting observations across 2 archived snapshots. 0 manual submission status events recorded.
+3451 distinct signed vectors on 327 organizer inputs. 749 public organizer posting observations across 2 archived snapshots. 0 manual submission status events recorded.
 
 ## Manual Approx-SVP package
 
@@ -171,7 +171,7 @@ The shortest archived vector can be a credited reference or an above-cutoff rese
 | 60 | 93 | 19 | 3 | [4,793,763](vectors/93-19/4793763-397ca8f1581a9df9.txt) | — |
 | 60 | 93 | 20 | 2 | [4,638,703](vectors/93-20/4638703-a00e6f4e48f115da.txt) | — |
 | 60 | 93 | 21 | 5 | [4,120,344](vectors/93-21/4120344-4fe9799a34d158ab.txt) | — |
-| 60 | 93 | 22 | 5 | [3,878,118](vectors/93-22/3878118-0102cc2e20436fde.txt) | [3,947,297](vectors/93-22/3947297-37951bb91f424d1a.txt) |
+| 60 | 93 | 22 | 9 | [3,878,118](vectors/93-22/3878118-0102cc2e20436fde.txt) | [3,947,297](vectors/93-22/3947297-37951bb91f424d1a.txt) |
 | 60 | 93 | 23 | 5 | [4,086,322](vectors/93-23/4086322-a67c5741f6af29ac.txt) | — |
 | 60 | 93 | 24 | 5 | [4,002,510](vectors/93-24/4002510-637e3c4e1edf8a49.txt) | — |
 | 60 | 122 | 0 | 1 | [4,363,319](vectors/122-0/4363319-f54d1a1e946a29db.txt) | — |

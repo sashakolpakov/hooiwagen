@@ -22,6 +22,9 @@ PRIORITY = (NATIVE, STOCK, PROOF, UNKNOWN, 'public_derived', 'public_reference')
 ORBIT_FORMAT = 'hooiwagen.coefficient-orbit.result.v1'
 RANK16_FORMAT = 'hooiwagen.archived-rank16-replay.v1'
 RANK16_EVIDENCE = 'e78b7caa169a723e1489b21b4d0fc1655c91f1830aa5cd3955041413e467a5e2'
+REVIEWED_GUARDED_RETURNS = {
+    '51a12d0fdcc1dfe461f469405cface6725bfc5b75590cbc13e87390614e2f3c1',
+}
 REVIEWED_CLOSED_BALL_RECEIPTS = {
     '7ce418ecd98a674e77061a999d0fb6edd623e097872d345ca5c1b38101a4daf6',
     '6d1ac6bb1860d8aabe1db412870ecce5b639b9bddd19b954cdb2da26ee0e854d',
@@ -126,6 +129,22 @@ def acquisition(home, row, obs, evidence, word, records):
 
     def matches(item):
         return isinstance(item, dict) and item.get('word') == word
+
+    if isinstance(receipt, dict) and receipt.get('format') == 'hooiwagen.archived-guarded-leaves.v1':
+        if obs['source_sha'] not in REVIEWED_GUARDED_RETURNS:
+            return UNKNOWN, 'The signed return awaits review of its recorded output.'
+        record = next((item for item in receipt['records'] if matches(item)), None)
+        if (any(receipt[k] != row[k] for k in ('rank', 'index', 'seed', 'hnf_sha'))
+                or receipt['complete'] is not False or receipt['supplied_word'] is not False
+                or receipt['exit_code'] != 1 or receipt['guard_reason'] != 'node budget exhausted'
+                or record is None or record['kind'] != 'emitted_leaf'
+                or record['entry_id'] != row['id'] or record['q'] != q
+                or not 0 < q <= receipt['cap'] or not 1 <= record['line'] <= receipt['raw_emitted_lines']):
+            raise ValueError('Signed result does not match a recorded return from the incomplete run')
+        reason = f"Released Hooiwagen worker emitted this signed vector on line {record['line']} before reaching its node limit."
+        if any(record['stock_terminal_rows_by_sign'].values()):
+            return METHOD_AND_STOCK, reason + ' The archived stock bank also contains it up to sign.'
+        return NATIVE, reason
 
     if isinstance(receipt,dict) and receipt.get('format') == 'hooiwagen.archived-closed-ball.v1':
         if obs['source_sha'] not in REVIEWED_CLOSED_BALL_RECEIPTS:
