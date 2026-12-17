@@ -1,0 +1,555 @@
+{
+  "07fb2bb288f41037347ab8ec7d8b71dd9c7cd2f42b8cc399b1c7d17126e0144e": {
+    "current_repo_path": "code/experiments/coefficient-prime-panels/darmstadt/submissions/inputs/40ac1614eba11eb35bf41f4dc3d01dead8d1578b801574510d8671fcb4b2dfdd.hnf.gz",
+    "origin_path": "hooiwagen-benchmarks/code/experiments/coefficient-prime-panels/darmstadt/submissions/inputs/40ac1614eba11eb35bf41f4dc3d01dead8d1578b801574510d8671fcb4b2dfdd.hnf.gz",
+    "path": "../inputs/40ac1614eba11eb35bf41f4dc3d01dead8d1578b801574510d8671fcb4b2dfdd.hnf.gz",
+    "payload_sha256": "40ac1614eba11eb35bf41f4dc3d01dead8d1578b801574510d8671fcb4b2dfdd",
+    "sha256": "07fb2bb288f41037347ab8ec7d8b71dd9c7cd2f42b8cc399b1c7d17126e0144e"
+  },
+  "0b1a4f3f6e7c57d87f00d5e2bdc8818ac900cd6f003380c37bc4b2b57adad627": {
+    "current_repo_path": "code/experiments/coefficient-prime-panels/darmstadt/submissions/inputs/48c45fb7902049138dfdcc2a00180002baf0100ba9e19661c1931459f71fc07c.hnf.gz",
+    "origin_path": "hooiwagen-benchmarks/code/experiments/coefficient-prime-panels/darmstadt/submissions/inputs/48c45fb7902049138dfdcc2a00180002baf0100ba9e19661c1931459f71fc07c.hnf.gz",
+    "path": "../inputs/48c45fb7902049138dfdcc2a00180002baf0100ba9e19661c1931459f71fc07c.hnf.gz",
+    "payload_sha256": "48c45fb7902049138dfdcc2a00180002baf0100ba9e19661c1931459f71fc07c",
+    "sha256": "0b1a4f3f6e7c57d87f00d5e2bdc8818ac900cd6f003380c37bc4b2b57adad627"
+  },
+  "0fb0091634cb5be9904a81435024855fc9ab20b16b846f6d78e78ee2bcf219b5": {
+    "current_repo_path": null,
+    "origin_path": "research-audits/plan-cycle-20261215/ideal-reconstruction/control-40-41.json",
+    "path": "assets/0fb0091634cb5be9904a81435024855fc9ab20b16b846f6d78e78ee2bcf219b5.json",
+    "payload_sha256": "0fb0091634cb5be9904a81435024855fc9ab20b16b846f6d78e78ee2bcf219b5",
+    "sha256": "0fb0091634cb5be9904a81435024855fc9ab20b16b846f6d78e78ee2bcf219b5"
+  },
+  "173ed346159a7282e295486c79eb9f715774025e2843c5ee3762a53eb9982ab0": {
+    "current_repo_path": "code/experiments/coefficient-prime-panels/darmstadt/submissions/inputs/b47c5bb8b20d8ef6464752b29da09d41e9fd64168b3b377caeab3c8d5d1497d2.hnf.gz",
+    "origin_path": "hooiwagen-benchmarks/code/experiments/coefficient-prime-panels/darmstadt/submissions/inputs/b47c5bb8b20d8ef6464752b29da09d41e9fd64168b3b377caeab3c8d5d1497d2.hnf.gz",
+    "path": "../inputs/b47c5bb8b20d8ef6464752b29da09d41e9fd64168b3b377caeab3c8d5d1497d2.hnf.gz",
+    "payload_sha256": "b47c5bb8b20d8ef6464752b29da09d41e9fd64168b3b377caeab3c8d5d1497d2",
+    "sha256": "173ed346159a7282e295486c79eb9f715774025e2843c5ee3762a53eb9982ab0"
+  },
+  "22409c992de5a9bd26fd586849b2d8c633ecd771807dafa8d4b30aea40b59b84": {
+    "current_repo_path": null,
+    "origin_path": "research-audits/plan-cycle-20261215/plan-followthrough/leaderboard-campaign/fresh54/3/result.json",
+    "path": "assets/22409c992de5a9bd26fd586849b2d8c633ecd771807dafa8d4b30aea40b59b84.json",
+    "payload_sha256": "22409c992de5a9bd26fd586849b2d8c633ecd771807dafa8d4b30aea40b59b84",
+    "sha256": "22409c992de5a9bd26fd586849b2d8c633ecd771807dafa8d4b30aea40b59b84"
+  },
+  "23b1f1f6842eaa85e58bd91bcf8f5cb5e9b883f3eaf90f39fbee939606940898": {
+    "current_repo_path": "code/experiments/coefficient-prime-panels/darmstadt/submissions/inputs/2df5c6e718c825bb9558638fd7db91efdad2e576b742f857afaea0ad393fb72f.hnf.gz",
+    "origin_path": "hooiwagen-benchmarks/code/experiments/coefficient-prime-panels/darmstadt/submissions/inputs/2df5c6e718c825bb9558638fd7db91efdad2e576b742f857afaea0ad393fb72f.hnf.gz",
+    "path": "../inputs/2df5c6e718c825bb9558638fd7db91efdad2e576b742f857afaea0ad393fb72f.hnf.gz",
+    "payload_sha256": "2df5c6e718c825bb9558638fd7db91efdad2e576b742f857afaea0ad393fb72f",
+    "sha256": "23b1f1f6842eaa85e58bd91bcf8f5cb5e9b883f3eaf90f39fbee939606940898"
+  },
+  "25adce92d154a832b749e66c58fb29b7019b6203a3a6d3327e011e4db5885330": {
+    "current_repo_path": "code/experiments/coefficient-prime-panels/darmstadt/submissions/inputs/97b6d09c288bc481c34c06b620ed7fb1e8e65d6f319ca66d861a05fc39061d55.hnf.gz",
+    "origin_path": "hooiwagen-benchmarks/code/experiments/coefficient-prime-panels/darmstadt/submissions/inputs/97b6d09c288bc481c34c06b620ed7fb1e8e65d6f319ca66d861a05fc39061d55.hnf.gz",
+    "path": "../inputs/97b6d09c288bc481c34c06b620ed7fb1e8e65d6f319ca66d861a05fc39061d55.hnf.gz",
+    "payload_sha256": "97b6d09c288bc481c34c06b620ed7fb1e8e65d6f319ca66d861a05fc39061d55",
+    "sha256": "25adce92d154a832b749e66c58fb29b7019b6203a3a6d3327e011e4db5885330"
+  },
+  "27c2cd1c8f2a932b44b5201b686bc4cd0d5b224cfb135398f6bb57c7706e439a": {
+    "current_repo_path": null,
+    "origin_path": "research-audits/plan-cycle-20261215/plan-followthrough/global-first/next-primary/class-atlas/followup/entropy-slices/next/advance31/streamed-first/small/streamed-smaller-0.json",
+    "path": "assets/27c2cd1c8f2a932b44b5201b686bc4cd0d5b224cfb135398f6bb57c7706e439a.json",
+    "payload_sha256": "27c2cd1c8f2a932b44b5201b686bc4cd0d5b224cfb135398f6bb57c7706e439a",
+    "sha256": "27c2cd1c8f2a932b44b5201b686bc4cd0d5b224cfb135398f6bb57c7706e439a"
+  },
+  "27c53efa33353f940be699404927afb64ce021134edf93049a7663607e515ab7": {
+    "current_repo_path": "code/experiments/coefficient-prime-panels/darmstadt/submissions/inputs/60cb77fd80ab9368f73efa9179f4ee78d492961c95037e51535ea94f84ec10d0.hnf.gz",
+    "origin_path": "hooiwagen-benchmarks/code/experiments/coefficient-prime-panels/darmstadt/submissions/inputs/60cb77fd80ab9368f73efa9179f4ee78d492961c95037e51535ea94f84ec10d0.hnf.gz",
+    "path": "../inputs/60cb77fd80ab9368f73efa9179f4ee78d492961c95037e51535ea94f84ec10d0.hnf.gz",
+    "payload_sha256": "60cb77fd80ab9368f73efa9179f4ee78d492961c95037e51535ea94f84ec10d0",
+    "sha256": "27c53efa33353f940be699404927afb64ce021134edf93049a7663607e515ab7"
+  },
+  "28d8e86fc3a5c2256dc8a1e6a501d955411f974ad77656e1adb3a487d791abcf": {
+    "current_repo_path": null,
+    "origin_path": "research-audits/plan-cycle-20261215/plan-followthrough/official-64-seed2/setup.json",
+    "path": "assets/28d8e86fc3a5c2256dc8a1e6a501d955411f974ad77656e1adb3a487d791abcf.json",
+    "payload_sha256": "28d8e86fc3a5c2256dc8a1e6a501d955411f974ad77656e1adb3a487d791abcf",
+    "sha256": "28d8e86fc3a5c2256dc8a1e6a501d955411f974ad77656e1adb3a487d791abcf"
+  },
+  "2b4e96a7db91343c1621a1313f58e905d2cef579083f58b03526e424b6b27345": {
+    "current_repo_path": "code/experiments/coefficient-prime-panels/darmstadt/submissions/inputs/4f444fa4952c954b59bdb0cc6f4a33bfb778bba229beb718780d307757657ff1.hnf.gz",
+    "origin_path": "hooiwagen-benchmarks/code/experiments/coefficient-prime-panels/darmstadt/submissions/inputs/4f444fa4952c954b59bdb0cc6f4a33bfb778bba229beb718780d307757657ff1.hnf.gz",
+    "path": "../inputs/4f444fa4952c954b59bdb0cc6f4a33bfb778bba229beb718780d307757657ff1.hnf.gz",
+    "payload_sha256": "4f444fa4952c954b59bdb0cc6f4a33bfb778bba229beb718780d307757657ff1",
+    "sha256": "2b4e96a7db91343c1621a1313f58e905d2cef579083f58b03526e424b6b27345"
+  },
+  "2e5a4fc8fd190d5b5fbcbed2d4a2dae6c33acb74c64b49427d760392d39879c6": {
+    "current_repo_path": null,
+    "origin_path": "research-audits/plan-cycle-20261215/plan-followthrough/leaderboard-campaign/fresh54/11/result.json",
+    "path": "assets/2e5a4fc8fd190d5b5fbcbed2d4a2dae6c33acb74c64b49427d760392d39879c6.json",
+    "payload_sha256": "2e5a4fc8fd190d5b5fbcbed2d4a2dae6c33acb74c64b49427d760392d39879c6",
+    "sha256": "2e5a4fc8fd190d5b5fbcbed2d4a2dae6c33acb74c64b49427d760392d39879c6"
+  },
+  "30eafc053a7032921552bdb6556cbe8989967668a4bb09ae72a935c269dd4dec": {
+    "current_repo_path": "code/experiments/coefficient-prime-panels/darmstadt/submissions/inputs/bbd328f225b6de027e6c03e3cb92551eb93039a4abbd68d085b7089a86559457.hnf.gz",
+    "origin_path": "hooiwagen-benchmarks/code/experiments/coefficient-prime-panels/darmstadt/submissions/inputs/bbd328f225b6de027e6c03e3cb92551eb93039a4abbd68d085b7089a86559457.hnf.gz",
+    "path": "../inputs/bbd328f225b6de027e6c03e3cb92551eb93039a4abbd68d085b7089a86559457.hnf.gz",
+    "payload_sha256": "bbd328f225b6de027e6c03e3cb92551eb93039a4abbd68d085b7089a86559457",
+    "sha256": "30eafc053a7032921552bdb6556cbe8989967668a4bb09ae72a935c269dd4dec"
+  },
+  "328c8fbf7e2aec33ea321b250e92b9af3307e7dc7242e5c8a66232b06bee5935": {
+    "current_repo_path": "code/experiments/coefficient-prime-panels/darmstadt/submissions/inputs/70dc3480de21c3f12755c2f2f974be20b0a1bb5c9515b13b2b3685f5158208af.hnf.gz",
+    "origin_path": "hooiwagen-benchmarks/code/experiments/coefficient-prime-panels/darmstadt/submissions/inputs/70dc3480de21c3f12755c2f2f974be20b0a1bb5c9515b13b2b3685f5158208af.hnf.gz",
+    "path": "../inputs/70dc3480de21c3f12755c2f2f974be20b0a1bb5c9515b13b2b3685f5158208af.hnf.gz",
+    "payload_sha256": "70dc3480de21c3f12755c2f2f974be20b0a1bb5c9515b13b2b3685f5158208af",
+    "sha256": "328c8fbf7e2aec33ea321b250e92b9af3307e7dc7242e5c8a66232b06bee5935"
+  },
+  "352dff7306fac01df03a9ed0fd51d193cd2f1b18c8e474076d2096a42a920ea1": {
+    "current_repo_path": "code/experiments/coefficient-prime-panels/darmstadt/full-shell-results.json",
+    "origin_path": "hooiwagen-benchmarks/code/experiments/coefficient-prime-panels/darmstadt/full-shell-results.json",
+    "path": "../../full-shell-results.json",
+    "payload_sha256": "352dff7306fac01df03a9ed0fd51d193cd2f1b18c8e474076d2096a42a920ea1",
+    "sha256": "352dff7306fac01df03a9ed0fd51d193cd2f1b18c8e474076d2096a42a920ea1"
+  },
+  "35a976bce1f080a1d184ca98a2b39bdce7123a915dde9d48f11d9582b62c3c0c": {
+    "current_repo_path": null,
+    "origin_path": "research-audits/plan-cycle-20261215/ideal-reconstruction/basis-40-41.txt",
+    "path": "assets/35a976bce1f080a1d184ca98a2b39bdce7123a915dde9d48f11d9582b62c3c0c.txt",
+    "payload_sha256": "35a976bce1f080a1d184ca98a2b39bdce7123a915dde9d48f11d9582b62c3c0c",
+    "sha256": "35a976bce1f080a1d184ca98a2b39bdce7123a915dde9d48f11d9582b62c3c0c"
+  },
+  "36d206ff8f351361466ed3c4cd323e0ed88cc918b96b6dae24314a66b82deed2": {
+    "current_repo_path": "code/experiments/coefficient-prime-panels/darmstadt/submissions/inputs/4464bdeca1763043d8c97b0273d3528e7e42b0e0a587cc04aa18772c850ba7fb.hnf.gz",
+    "origin_path": "hooiwagen-benchmarks/code/experiments/coefficient-prime-panels/darmstadt/submissions/inputs/4464bdeca1763043d8c97b0273d3528e7e42b0e0a587cc04aa18772c850ba7fb.hnf.gz",
+    "path": "../inputs/4464bdeca1763043d8c97b0273d3528e7e42b0e0a587cc04aa18772c850ba7fb.hnf.gz",
+    "payload_sha256": "4464bdeca1763043d8c97b0273d3528e7e42b0e0a587cc04aa18772c850ba7fb",
+    "sha256": "36d206ff8f351361466ed3c4cd323e0ed88cc918b96b6dae24314a66b82deed2"
+  },
+  "36e0d5e6188a5055871c40ceef3e61f805cad1ca528e81c247ae8593e11a9b42": {
+    "current_repo_path": null,
+    "origin_path": "research-audits/plan-cycle-20261215/plan-followthrough/non-dyadic-closed/54-162/independent.json",
+    "path": "assets/36e0d5e6188a5055871c40ceef3e61f805cad1ca528e81c247ae8593e11a9b42.json",
+    "payload_sha256": "36e0d5e6188a5055871c40ceef3e61f805cad1ca528e81c247ae8593e11a9b42",
+    "sha256": "36e0d5e6188a5055871c40ceef3e61f805cad1ca528e81c247ae8593e11a9b42"
+  },
+  "38f4addccb9d6ee03c1ac000a4b0ee7146db2a85eeabd92ad157425c1acb03f0": {
+    "current_repo_path": "code/experiments/coefficient-prime-panels/darmstadt/submissions/inputs/b2bb52898ab821ea92af21c24fe9eba00a4208a9849fefb6c9f6dba16ea60c2a.hnf.gz",
+    "origin_path": "hooiwagen-benchmarks/code/experiments/coefficient-prime-panels/darmstadt/submissions/inputs/b2bb52898ab821ea92af21c24fe9eba00a4208a9849fefb6c9f6dba16ea60c2a.hnf.gz",
+    "path": "../inputs/b2bb52898ab821ea92af21c24fe9eba00a4208a9849fefb6c9f6dba16ea60c2a.hnf.gz",
+    "payload_sha256": "b2bb52898ab821ea92af21c24fe9eba00a4208a9849fefb6c9f6dba16ea60c2a",
+    "sha256": "38f4addccb9d6ee03c1ac000a4b0ee7146db2a85eeabd92ad157425c1acb03f0"
+  },
+  "392da7bba411ded7c3bbd1ceb0d3b8fa7b5ac9e5451f64a38fb869224136bae5": {
+    "current_repo_path": "code/experiments/coefficient-prime-panels/darmstadt/submissions/inputs/bc6cfc9241a4d52fcb07b16532bc0dfbd44a0bc3c95e6190d5b6376b5865ae45.hnf.gz",
+    "origin_path": "hooiwagen-benchmarks/code/experiments/coefficient-prime-panels/darmstadt/submissions/inputs/bc6cfc9241a4d52fcb07b16532bc0dfbd44a0bc3c95e6190d5b6376b5865ae45.hnf.gz",
+    "path": "../inputs/bc6cfc9241a4d52fcb07b16532bc0dfbd44a0bc3c95e6190d5b6376b5865ae45.hnf.gz",
+    "payload_sha256": "bc6cfc9241a4d52fcb07b16532bc0dfbd44a0bc3c95e6190d5b6376b5865ae45",
+    "sha256": "392da7bba411ded7c3bbd1ceb0d3b8fa7b5ac9e5451f64a38fb869224136bae5"
+  },
+  "39a0c5c3d32529a5759f3399b6c74a9879aa25e10ffe150ff3908aafd57476e5": {
+    "current_repo_path": "code/experiments/coefficient-prime-panels/darmstadt/submissions/inputs/c86efc8568c21814bdd614a3af0ac0381bb6d47e006f50541a3c4af1c33dbb5e.hnf.gz",
+    "origin_path": "hooiwagen-benchmarks/code/experiments/coefficient-prime-panels/darmstadt/submissions/inputs/c86efc8568c21814bdd614a3af0ac0381bb6d47e006f50541a3c4af1c33dbb5e.hnf.gz",
+    "path": "../inputs/c86efc8568c21814bdd614a3af0ac0381bb6d47e006f50541a3c4af1c33dbb5e.hnf.gz",
+    "payload_sha256": "c86efc8568c21814bdd614a3af0ac0381bb6d47e006f50541a3c4af1c33dbb5e",
+    "sha256": "39a0c5c3d32529a5759f3399b6c74a9879aa25e10ffe150ff3908aafd57476e5"
+  },
+  "3ba3d5661217a5c2f9620cac1263e31492046af1e89640ef114903460517af21": {
+    "current_repo_path": "code/experiments/coefficient-prime-panels/darmstadt/benchmarks/non-dyadic/replay.json",
+    "origin_path": "hooiwagen-benchmarks/code/experiments/coefficient-prime-panels/darmstadt/benchmarks/non-dyadic/replay.json",
+    "path": "../../benchmarks/non-dyadic/replay.json",
+    "payload_sha256": "3ba3d5661217a5c2f9620cac1263e31492046af1e89640ef114903460517af21",
+    "sha256": "3ba3d5661217a5c2f9620cac1263e31492046af1e89640ef114903460517af21"
+  },
+  "41ac9a4f4a65a121518ec1b1074755681485a1c29dbe8f19d08b1f219ed7d2de": {
+    "current_repo_path": "code/experiments/coefficient-prime-panels/darmstadt/submissions/inputs/e7938a644b5bb4967a43f70d4d8c8c3bd5c700c992df0d5a70e3fe17973522a5.hnf.gz",
+    "origin_path": "hooiwagen-benchmarks/code/experiments/coefficient-prime-panels/darmstadt/submissions/inputs/e7938a644b5bb4967a43f70d4d8c8c3bd5c700c992df0d5a70e3fe17973522a5.hnf.gz",
+    "path": "../inputs/e7938a644b5bb4967a43f70d4d8c8c3bd5c700c992df0d5a70e3fe17973522a5.hnf.gz",
+    "payload_sha256": "e7938a644b5bb4967a43f70d4d8c8c3bd5c700c992df0d5a70e3fe17973522a5",
+    "sha256": "41ac9a4f4a65a121518ec1b1074755681485a1c29dbe8f19d08b1f219ed7d2de"
+  },
+  "4549d14083a294726cc48bbedad0bde24861894a327d828970bc0360d09fab60": {
+    "current_repo_path": "code/experiments/coefficient-prime-panels/darmstadt/submissions/inputs/cdeefd5e6ddbc612781d11dbb9b49a2e0eacbf6acbfb3de46902be687dcffc06.hnf.gz",
+    "origin_path": "hooiwagen-benchmarks/code/experiments/coefficient-prime-panels/darmstadt/submissions/inputs/cdeefd5e6ddbc612781d11dbb9b49a2e0eacbf6acbfb3de46902be687dcffc06.hnf.gz",
+    "path": "../inputs/cdeefd5e6ddbc612781d11dbb9b49a2e0eacbf6acbfb3de46902be687dcffc06.hnf.gz",
+    "payload_sha256": "cdeefd5e6ddbc612781d11dbb9b49a2e0eacbf6acbfb3de46902be687dcffc06",
+    "sha256": "4549d14083a294726cc48bbedad0bde24861894a327d828970bc0360d09fab60"
+  },
+  "458299fa428605bc3344dfd684f2a9ea925f5d23dac12ce82fa962a3cb1baec8": {
+    "current_repo_path": "code/experiments/coefficient-prime-panels/darmstadt/shortest-vectors.json.gz",
+    "origin_path": "hooiwagen-benchmarks/code/experiments/coefficient-prime-panels/darmstadt/shortest-vectors.json.gz",
+    "path": "../../shortest-vectors.json.gz",
+    "payload_sha256": "72c29919eca30ac2e1b59491fb318e154510e565999482ac2abc4193ee583a6e",
+    "sha256": "458299fa428605bc3344dfd684f2a9ea925f5d23dac12ce82fa962a3cb1baec8"
+  },
+  "46c5ff2f28083e862194f9c1652ca9d6e04d4466ba6092ba0de5841bc78691a5": {
+    "current_repo_path": null,
+    "origin_path": "research-audits/plan-cycle-20261215/plan-followthrough/leaderboard-campaign/released-ball-archive/52-53-101.receipt.json",
+    "path": "assets/46c5ff2f28083e862194f9c1652ca9d6e04d4466ba6092ba0de5841bc78691a5.receipt.json",
+    "payload_sha256": "46c5ff2f28083e862194f9c1652ca9d6e04d4466ba6092ba0de5841bc78691a5",
+    "sha256": "46c5ff2f28083e862194f9c1652ca9d6e04d4466ba6092ba0de5841bc78691a5"
+  },
+  "480a21bef8275461636c1567458095bf19167708708b9b18d5b5983ccdb6ceb0": {
+    "current_repo_path": "code/experiments/coefficient-prime-panels/darmstadt/submissions/inputs/eedbd7debb2cdb05010d17c831b8a9c8bddb12dfcd8412fdb26c5887619060e0.hnf.gz",
+    "origin_path": "hooiwagen-benchmarks/code/experiments/coefficient-prime-panels/darmstadt/submissions/inputs/eedbd7debb2cdb05010d17c831b8a9c8bddb12dfcd8412fdb26c5887619060e0.hnf.gz",
+    "path": "../inputs/eedbd7debb2cdb05010d17c831b8a9c8bddb12dfcd8412fdb26c5887619060e0.hnf.gz",
+    "payload_sha256": "eedbd7debb2cdb05010d17c831b8a9c8bddb12dfcd8412fdb26c5887619060e0",
+    "sha256": "480a21bef8275461636c1567458095bf19167708708b9b18d5b5983ccdb6ceb0"
+  },
+  "48cce20824985e9fe9d9e1e51beadd65caa662ac652197faab8ae045e5ef3e47": {
+    "current_repo_path": "code/experiments/coefficient-prime-panels/darmstadt/benchmarks/rank64-seed2/expected.json",
+    "origin_path": "hooiwagen-benchmarks/code/experiments/coefficient-prime-panels/darmstadt/benchmarks/rank64-seed2/expected.json",
+    "path": "../../benchmarks/rank64-seed2/expected.json",
+    "payload_sha256": "48cce20824985e9fe9d9e1e51beadd65caa662ac652197faab8ae045e5ef3e47",
+    "sha256": "48cce20824985e9fe9d9e1e51beadd65caa662ac652197faab8ae045e5ef3e47"
+  },
+  "4a368e892c9962be9d9e4c2739a3824047f275c2063d78e331fda8948d39fa00": {
+    "current_repo_path": null,
+    "origin_path": "research-audits/plan-cycle-20261215/plan-followthrough/leaderboard-campaign/released-ball-archive/56-87-1-prepared/56-87-1-prepared.receipt.json",
+    "path": "assets/4a368e892c9962be9d9e4c2739a3824047f275c2063d78e331fda8948d39fa00.receipt.json",
+    "payload_sha256": "4a368e892c9962be9d9e4c2739a3824047f275c2063d78e331fda8948d39fa00",
+    "sha256": "4a368e892c9962be9d9e4c2739a3824047f275c2063d78e331fda8948d39fa00"
+  },
+  "4d2189cfe41affb1c08c8411b1f2507b14758b97315d933ab0e23aad5a4c0702": {
+    "current_repo_path": null,
+    "origin_path": "research-audits/plan-cycle-20261215/ideal-reconstruction/control.py",
+    "path": "assets/4d2189cfe41affb1c08c8411b1f2507b14758b97315d933ab0e23aad5a4c0702.py",
+    "payload_sha256": "4d2189cfe41affb1c08c8411b1f2507b14758b97315d933ab0e23aad5a4c0702",
+    "sha256": "4d2189cfe41affb1c08c8411b1f2507b14758b97315d933ab0e23aad5a4c0702"
+  },
+  "4d706db6e3fbe028c90ced22c58023e2d3f7372271b967464fd5da27cb5cdf74": {
+    "current_repo_path": "code/experiments/coefficient-prime-panels/darmstadt/submissions/inputs/1b4d38f392fd697423d2facb76af4d18e128dc64c70ef5a0b7f69d62923e727a.hnf.gz",
+    "origin_path": "hooiwagen-benchmarks/code/experiments/coefficient-prime-panels/darmstadt/submissions/inputs/1b4d38f392fd697423d2facb76af4d18e128dc64c70ef5a0b7f69d62923e727a.hnf.gz",
+    "path": "../inputs/1b4d38f392fd697423d2facb76af4d18e128dc64c70ef5a0b7f69d62923e727a.hnf.gz",
+    "payload_sha256": "1b4d38f392fd697423d2facb76af4d18e128dc64c70ef5a0b7f69d62923e727a",
+    "sha256": "4d706db6e3fbe028c90ced22c58023e2d3f7372271b967464fd5da27cb5cdf74"
+  },
+  "53f7cb0dedc882705b3605a033ed2e4b200d76dea8313e589ece44ef34592a76": {
+    "current_repo_path": null,
+    "origin_path": "research-audits/plan-cycle-20261215/plan-followthrough/global-first/next-primary/class-atlas/followup/entropy-slices/next/advance31/streamed-first/small/streamed-smaller-1.json",
+    "path": "assets/53f7cb0dedc882705b3605a033ed2e4b200d76dea8313e589ece44ef34592a76.json",
+    "payload_sha256": "53f7cb0dedc882705b3605a033ed2e4b200d76dea8313e589ece44ef34592a76",
+    "sha256": "53f7cb0dedc882705b3605a033ed2e4b200d76dea8313e589ece44ef34592a76"
+  },
+  "54ff7d440b05d3dc4b640e0446db4fd77b8ce78fc045420b8934c4cd423818ae": {
+    "current_repo_path": "code/experiments/coefficient-prime-panels/darmstadt/submissions/inputs/05eef715f5e232f0e2709b8b83d973957973e56553ebf7f5f872b92c7bbe1ce9.hnf.gz",
+    "origin_path": "hooiwagen-benchmarks/code/experiments/coefficient-prime-panels/darmstadt/submissions/inputs/05eef715f5e232f0e2709b8b83d973957973e56553ebf7f5f872b92c7bbe1ce9.hnf.gz",
+    "path": "../inputs/05eef715f5e232f0e2709b8b83d973957973e56553ebf7f5f872b92c7bbe1ce9.hnf.gz",
+    "payload_sha256": "05eef715f5e232f0e2709b8b83d973957973e56553ebf7f5f872b92c7bbe1ce9",
+    "sha256": "54ff7d440b05d3dc4b640e0446db4fd77b8ce78fc045420b8934c4cd423818ae"
+  },
+  "624a0a9e5cbf1c76e234c85345e85acaa87ce45d0e681ab7e56dd54939184296": {
+    "current_repo_path": null,
+    "origin_path": "research-audits/plan-cycle-20261215/plan-followthrough/leaderboard-campaign/fresh54/15/result.json",
+    "path": "assets/624a0a9e5cbf1c76e234c85345e85acaa87ce45d0e681ab7e56dd54939184296.json",
+    "payload_sha256": "624a0a9e5cbf1c76e234c85345e85acaa87ce45d0e681ab7e56dd54939184296",
+    "sha256": "624a0a9e5cbf1c76e234c85345e85acaa87ce45d0e681ab7e56dd54939184296"
+  },
+  "650d6f6ff209c15f8bf9704c6457f44e25391ebab1c83bb9b9777214a8e5dbd7": {
+    "current_repo_path": "code/experiments/coefficient-prime-panels/darmstadt/submissions/inputs/c1b428171dacd7306a2ae19e99d574fc89e30707ad439eab5032e7db2c3c03ea.hnf.gz",
+    "origin_path": "hooiwagen-benchmarks/code/experiments/coefficient-prime-panels/darmstadt/submissions/inputs/c1b428171dacd7306a2ae19e99d574fc89e30707ad439eab5032e7db2c3c03ea.hnf.gz",
+    "path": "../inputs/c1b428171dacd7306a2ae19e99d574fc89e30707ad439eab5032e7db2c3c03ea.hnf.gz",
+    "payload_sha256": "c1b428171dacd7306a2ae19e99d574fc89e30707ad439eab5032e7db2c3c03ea",
+    "sha256": "650d6f6ff209c15f8bf9704c6457f44e25391ebab1c83bb9b9777214a8e5dbd7"
+  },
+  "6889aeb82259771d5742a98daa10af250a093249884f966e5ee5a9495e4e52e0": {
+    "current_repo_path": "code/experiments/coefficient-prime-panels/darmstadt/submissions/inputs/8eec98f166d6f9de5880ecf5ea9496d5216b0bd8667dfb3f9a4c10a810ff8eb3.hnf.gz",
+    "origin_path": "hooiwagen-benchmarks/code/experiments/coefficient-prime-panels/darmstadt/submissions/inputs/8eec98f166d6f9de5880ecf5ea9496d5216b0bd8667dfb3f9a4c10a810ff8eb3.hnf.gz",
+    "path": "../inputs/8eec98f166d6f9de5880ecf5ea9496d5216b0bd8667dfb3f9a4c10a810ff8eb3.hnf.gz",
+    "payload_sha256": "8eec98f166d6f9de5880ecf5ea9496d5216b0bd8667dfb3f9a4c10a810ff8eb3",
+    "sha256": "6889aeb82259771d5742a98daa10af250a093249884f966e5ee5a9495e4e52e0"
+  },
+  "6d1ac6bb1860d8aabe1db412870ecce5b639b9bddd19b954cdb2da26ee0e854d": {
+    "current_repo_path": null,
+    "origin_path": "research-audits/plan-cycle-20261215/plan-followthrough/leaderboard-campaign/released-ball-archive/52-53-5.receipt.json",
+    "path": "assets/6d1ac6bb1860d8aabe1db412870ecce5b639b9bddd19b954cdb2da26ee0e854d.receipt.json",
+    "payload_sha256": "6d1ac6bb1860d8aabe1db412870ecce5b639b9bddd19b954cdb2da26ee0e854d",
+    "sha256": "6d1ac6bb1860d8aabe1db412870ecce5b639b9bddd19b954cdb2da26ee0e854d"
+  },
+  "6dd60fdf0dc9248322dc2b56f3a9de2786f7342cb3ffa3153bd962b03b2e7042": {
+    "current_repo_path": null,
+    "origin_path": "research-audits/plan-cycle-20261215/ideal-reconstruction/basis-42-43.txt",
+    "path": "assets/6dd60fdf0dc9248322dc2b56f3a9de2786f7342cb3ffa3153bd962b03b2e7042.txt",
+    "payload_sha256": "6dd60fdf0dc9248322dc2b56f3a9de2786f7342cb3ffa3153bd962b03b2e7042",
+    "sha256": "6dd60fdf0dc9248322dc2b56f3a9de2786f7342cb3ffa3153bd962b03b2e7042"
+  },
+  "759b2c5c3281821a3cdcef1fef0c33d899c7ff992283da3ee44af150f0653fb7": {
+    "current_repo_path": null,
+    "origin_path": "research-audits/plan-cycle-20261215/plan-followthrough/non-dyadic-closed/54-81/independent.json",
+    "path": "assets/759b2c5c3281821a3cdcef1fef0c33d899c7ff992283da3ee44af150f0653fb7.json",
+    "payload_sha256": "759b2c5c3281821a3cdcef1fef0c33d899c7ff992283da3ee44af150f0653fb7",
+    "sha256": "759b2c5c3281821a3cdcef1fef0c33d899c7ff992283da3ee44af150f0653fb7"
+  },
+  "77333d79d5b243e9507db30e07cc95b9f216fe30e32d0826165b9bcf48d20644": {
+    "current_repo_path": "code/experiments/coefficient-prime-panels/darmstadt/submissions/inputs/5dd300a1f354204d3083f029cff1b2322b2ca13dafe6169c6f3c736f3f6a6ff0.hnf.gz",
+    "origin_path": "hooiwagen-benchmarks/code/experiments/coefficient-prime-panels/darmstadt/submissions/inputs/5dd300a1f354204d3083f029cff1b2322b2ca13dafe6169c6f3c736f3f6a6ff0.hnf.gz",
+    "path": "../inputs/5dd300a1f354204d3083f029cff1b2322b2ca13dafe6169c6f3c736f3f6a6ff0.hnf.gz",
+    "payload_sha256": "5dd300a1f354204d3083f029cff1b2322b2ca13dafe6169c6f3c736f3f6a6ff0",
+    "sha256": "77333d79d5b243e9507db30e07cc95b9f216fe30e32d0826165b9bcf48d20644"
+  },
+  "7b83d9358bfcf016304feade6e081af0eae1d50f01cd3b439b89ae733e6c4f23": {
+    "current_repo_path": null,
+    "origin_path": "research-audits/plan-cycle-20261215/plan-followthrough/global-first/next-primary/class-atlas/followup/entropy-slices/next/advance31/streamed-first/small/reference-1.json",
+    "path": "assets/7b83d9358bfcf016304feade6e081af0eae1d50f01cd3b439b89ae733e6c4f23.json",
+    "payload_sha256": "7b83d9358bfcf016304feade6e081af0eae1d50f01cd3b439b89ae733e6c4f23",
+    "sha256": "7b83d9358bfcf016304feade6e081af0eae1d50f01cd3b439b89ae733e6c4f23"
+  },
+  "7ce418ecd98a674e77061a999d0fb6edd623e097872d345ca5c1b38101a4daf6": {
+    "current_repo_path": null,
+    "origin_path": "research-audits/plan-cycle-20261215/plan-followthrough/leaderboard-campaign/released-ball-archive/54-81-8.receipt.json",
+    "path": "assets/7ce418ecd98a674e77061a999d0fb6edd623e097872d345ca5c1b38101a4daf6.receipt.json",
+    "payload_sha256": "7ce418ecd98a674e77061a999d0fb6edd623e097872d345ca5c1b38101a4daf6",
+    "sha256": "7ce418ecd98a674e77061a999d0fb6edd623e097872d345ca5c1b38101a4daf6"
+  },
+  "7e083a309c326ae73b11e4d2604a7c8f2179f815250aabded42ae703fbe26a48": {
+    "current_repo_path": null,
+    "origin_path": "research-audits/plan-cycle-20261215/plan-followthrough/leaderboard-campaign/fresh54/10/result.json",
+    "path": "assets/7e083a309c326ae73b11e4d2604a7c8f2179f815250aabded42ae703fbe26a48.json",
+    "payload_sha256": "7e083a309c326ae73b11e4d2604a7c8f2179f815250aabded42ae703fbe26a48",
+    "sha256": "7e083a309c326ae73b11e4d2604a7c8f2179f815250aabded42ae703fbe26a48"
+  },
+  "7e1ac29c14f5f9b13eab5b166ffe5e9ad882c929168a9d665c5a65885bbd4133": {
+    "current_repo_path": null,
+    "origin_path": "research-audits/plan-cycle-20261215/plan-followthrough/leaderboard-campaign/fresh54/12/result.json",
+    "path": "assets/7e1ac29c14f5f9b13eab5b166ffe5e9ad882c929168a9d665c5a65885bbd4133.json",
+    "payload_sha256": "7e1ac29c14f5f9b13eab5b166ffe5e9ad882c929168a9d665c5a65885bbd4133",
+    "sha256": "7e1ac29c14f5f9b13eab5b166ffe5e9ad882c929168a9d665c5a65885bbd4133"
+  },
+  "87d237e2c0f96f91206e7f06bec4bc500891ecb04edd6abf0badf28d0bbab68c": {
+    "current_repo_path": "code/experiments/coefficient-prime-panels/darmstadt/submissions/inputs/eeed7d54732e86f1b25a548d93848b0090fb2b84c83cf1b910d56dfdd3c02755.hnf.gz",
+    "origin_path": "hooiwagen-benchmarks/code/experiments/coefficient-prime-panels/darmstadt/submissions/inputs/eeed7d54732e86f1b25a548d93848b0090fb2b84c83cf1b910d56dfdd3c02755.hnf.gz",
+    "path": "../inputs/eeed7d54732e86f1b25a548d93848b0090fb2b84c83cf1b910d56dfdd3c02755.hnf.gz",
+    "payload_sha256": "eeed7d54732e86f1b25a548d93848b0090fb2b84c83cf1b910d56dfdd3c02755",
+    "sha256": "87d237e2c0f96f91206e7f06bec4bc500891ecb04edd6abf0badf28d0bbab68c"
+  },
+  "8d4afa267987571f865ff6d27a3ae4074db856711eb4e7547968c1642f92f0b0": {
+    "current_repo_path": "code/experiments/coefficient-prime-panels/darmstadt/submissions/inputs/0b5f0288a1a516a6d5cce47e40b589fd9e037094f8d478cdebd3c0f4befb5177.hnf.gz",
+    "origin_path": "hooiwagen-benchmarks/code/experiments/coefficient-prime-panels/darmstadt/submissions/inputs/0b5f0288a1a516a6d5cce47e40b589fd9e037094f8d478cdebd3c0f4befb5177.hnf.gz",
+    "path": "../inputs/0b5f0288a1a516a6d5cce47e40b589fd9e037094f8d478cdebd3c0f4befb5177.hnf.gz",
+    "payload_sha256": "0b5f0288a1a516a6d5cce47e40b589fd9e037094f8d478cdebd3c0f4befb5177",
+    "sha256": "8d4afa267987571f865ff6d27a3ae4074db856711eb4e7547968c1642f92f0b0"
+  },
+  "8fa7b95758bbcc91d5156dddc71ddd34ce1ac65f0a1612b6f7b5e97258d3e735": {
+    "current_repo_path": null,
+    "origin_path": "research-audits/plan-cycle-20261215/plan-followthrough/official-64-seed2/result.json",
+    "path": "assets/8fa7b95758bbcc91d5156dddc71ddd34ce1ac65f0a1612b6f7b5e97258d3e735.json",
+    "payload_sha256": "8fa7b95758bbcc91d5156dddc71ddd34ce1ac65f0a1612b6f7b5e97258d3e735",
+    "sha256": "8fa7b95758bbcc91d5156dddc71ddd34ce1ac65f0a1612b6f7b5e97258d3e735"
+  },
+  "908a20d12ad9ec5b4d0ed588735255eab25ebfe52a2ab93b0959e8faec6d0c31": {
+    "current_repo_path": "code/experiments/coefficient-prime-panels/darmstadt/submissions/inputs/2a6f21a43fac3659ddc75a0d0c629e6b34dd0576c6be8de409c599801e88dc93.hnf.gz",
+    "origin_path": "hooiwagen-benchmarks/code/experiments/coefficient-prime-panels/darmstadt/submissions/inputs/2a6f21a43fac3659ddc75a0d0c629e6b34dd0576c6be8de409c599801e88dc93.hnf.gz",
+    "path": "../inputs/2a6f21a43fac3659ddc75a0d0c629e6b34dd0576c6be8de409c599801e88dc93.hnf.gz",
+    "payload_sha256": "2a6f21a43fac3659ddc75a0d0c629e6b34dd0576c6be8de409c599801e88dc93",
+    "sha256": "908a20d12ad9ec5b4d0ed588735255eab25ebfe52a2ab93b0959e8faec6d0c31"
+  },
+  "911d292b48d9f8eeca25df9a5de4e0feeb8fa128c98ec5de76771adcb0c8a1a4": {
+    "current_repo_path": null,
+    "origin_path": "research-audits/plan-cycle-20261215/plan-followthrough/non-dyadic-closed/transfer60/bkz42/reverse-4363319.json",
+    "path": "assets/911d292b48d9f8eeca25df9a5de4e0feeb8fa128c98ec5de76771adcb0c8a1a4.json",
+    "payload_sha256": "911d292b48d9f8eeca25df9a5de4e0feeb8fa128c98ec5de76771adcb0c8a1a4",
+    "sha256": "911d292b48d9f8eeca25df9a5de4e0feeb8fa128c98ec5de76771adcb0c8a1a4"
+  },
+  "926dfc0281ebff5b3e5d17afb40cb81bf683c78f2c801ce276017bf1e2180499": {
+    "current_repo_path": null,
+    "origin_path": "research-audits/plan-cycle-20261215/plan-followthrough/official-64-seed2/shell.json",
+    "path": "assets/926dfc0281ebff5b3e5d17afb40cb81bf683c78f2c801ce276017bf1e2180499.json",
+    "payload_sha256": "926dfc0281ebff5b3e5d17afb40cb81bf683c78f2c801ce276017bf1e2180499",
+    "sha256": "926dfc0281ebff5b3e5d17afb40cb81bf683c78f2c801ce276017bf1e2180499"
+  },
+  "9ee49cfd5d809be0d260febdbdd316bdfc53554da09f6fdefd30086b111d9d1e": {
+    "current_repo_path": null,
+    "origin_path": "research-audits/plan-cycle-20261215/plan-followthrough/leaderboard-campaign/fresh54/replay.json",
+    "path": "assets/9ee49cfd5d809be0d260febdbdd316bdfc53554da09f6fdefd30086b111d9d1e.json",
+    "payload_sha256": "9ee49cfd5d809be0d260febdbdd316bdfc53554da09f6fdefd30086b111d9d1e",
+    "sha256": "9ee49cfd5d809be0d260febdbdd316bdfc53554da09f6fdefd30086b111d9d1e"
+  },
+  "9f064107520ba864f8b707dc4035b8a0c735eb983e6616664d613939b80b4908": {
+    "current_repo_path": "code/experiments/coefficient-prime-panels/darmstadt/submissions/inputs/857f77f21be325a8fb7863a98fa07b9a2e93f2667bfbffaf3e3bb0164a12114b.hnf.gz",
+    "origin_path": "hooiwagen-benchmarks/code/experiments/coefficient-prime-panels/darmstadt/submissions/inputs/857f77f21be325a8fb7863a98fa07b9a2e93f2667bfbffaf3e3bb0164a12114b.hnf.gz",
+    "path": "../inputs/857f77f21be325a8fb7863a98fa07b9a2e93f2667bfbffaf3e3bb0164a12114b.hnf.gz",
+    "payload_sha256": "857f77f21be325a8fb7863a98fa07b9a2e93f2667bfbffaf3e3bb0164a12114b",
+    "sha256": "9f064107520ba864f8b707dc4035b8a0c735eb983e6616664d613939b80b4908"
+  },
+  "9f942cde5682a7489210d10c1a1b8ec5a233568e977d7f6af2cbb4db8adbdef7": {
+    "current_repo_path": "code/experiments/coefficient-prime-panels/darmstadt/submissions/inputs/54973301d4b296219c3172046fa678e36afae0c313ea4506e0913828d1aa7359.hnf.gz",
+    "origin_path": "hooiwagen-benchmarks/code/experiments/coefficient-prime-panels/darmstadt/submissions/inputs/54973301d4b296219c3172046fa678e36afae0c313ea4506e0913828d1aa7359.hnf.gz",
+    "path": "../inputs/54973301d4b296219c3172046fa678e36afae0c313ea4506e0913828d1aa7359.hnf.gz",
+    "payload_sha256": "54973301d4b296219c3172046fa678e36afae0c313ea4506e0913828d1aa7359",
+    "sha256": "9f942cde5682a7489210d10c1a1b8ec5a233568e977d7f6af2cbb4db8adbdef7"
+  },
+  "a0e8e2764a6c89f5c3d0a4d21ac276375db239653d4a8655d2bc14c7128e9300": {
+    "current_repo_path": "code/experiments/coefficient-prime-panels/darmstadt/submissions/inputs/e99236308e32c746a9285218ae34cbf23777cf8bf895bee62f3aa4e50a51669c.hnf.gz",
+    "origin_path": "hooiwagen-benchmarks/code/experiments/coefficient-prime-panels/darmstadt/submissions/inputs/e99236308e32c746a9285218ae34cbf23777cf8bf895bee62f3aa4e50a51669c.hnf.gz",
+    "path": "../inputs/e99236308e32c746a9285218ae34cbf23777cf8bf895bee62f3aa4e50a51669c.hnf.gz",
+    "payload_sha256": "e99236308e32c746a9285218ae34cbf23777cf8bf895bee62f3aa4e50a51669c",
+    "sha256": "a0e8e2764a6c89f5c3d0a4d21ac276375db239653d4a8655d2bc14c7128e9300"
+  },
+  "a481509f8325ec7fee035f404b3133af329e66645100b642b49314be3d403b12": {
+    "current_repo_path": "code/experiments/coefficient-prime-panels/darmstadt/submissions/inputs/0a705bc46b914af443efca3dad3854201286b042d8170438c06a374fb7373862.hnf.gz",
+    "origin_path": "hooiwagen-benchmarks/code/experiments/coefficient-prime-panels/darmstadt/submissions/inputs/0a705bc46b914af443efca3dad3854201286b042d8170438c06a374fb7373862.hnf.gz",
+    "path": "../inputs/0a705bc46b914af443efca3dad3854201286b042d8170438c06a374fb7373862.hnf.gz",
+    "payload_sha256": "0a705bc46b914af443efca3dad3854201286b042d8170438c06a374fb7373862",
+    "sha256": "a481509f8325ec7fee035f404b3133af329e66645100b642b49314be3d403b12"
+  },
+  "a8982a5813dc2838c48bd0af3a71e64aceb89ff564ac25a0bbc379e7136d0975": {
+    "current_repo_path": null,
+    "origin_path": "research-audits/plan-cycle-20261215/plan-followthrough/non-dyadic-closed/transfer60/duplicate.json",
+    "path": "assets/a8982a5813dc2838c48bd0af3a71e64aceb89ff564ac25a0bbc379e7136d0975.json",
+    "payload_sha256": "a8982a5813dc2838c48bd0af3a71e64aceb89ff564ac25a0bbc379e7136d0975",
+    "sha256": "a8982a5813dc2838c48bd0af3a71e64aceb89ff564ac25a0bbc379e7136d0975"
+  },
+  "b62406bed5218ee17483d97e49782ec9a7fca33f29795b9269de86b4c5085a48": {
+    "current_repo_path": "code/experiments/coefficient-prime-panels/darmstadt/submissions/inputs/0b052d5d2d2f7d6bac6ea86999b5f27fec4ba7b092aff76018f0246b000ed3de.hnf.gz",
+    "origin_path": "hooiwagen-benchmarks/code/experiments/coefficient-prime-panels/darmstadt/submissions/inputs/0b052d5d2d2f7d6bac6ea86999b5f27fec4ba7b092aff76018f0246b000ed3de.hnf.gz",
+    "path": "../inputs/0b052d5d2d2f7d6bac6ea86999b5f27fec4ba7b092aff76018f0246b000ed3de.hnf.gz",
+    "payload_sha256": "0b052d5d2d2f7d6bac6ea86999b5f27fec4ba7b092aff76018f0246b000ed3de",
+    "sha256": "b62406bed5218ee17483d97e49782ec9a7fca33f29795b9269de86b4c5085a48"
+  },
+  "bd797b7824b65df490e3d1c254d7eb8600631d2a9fabb8f964796ce14ec9d115": {
+    "current_repo_path": "code/experiments/coefficient-prime-panels/darmstadt/submissions/inputs/218b4bbd6a8ecc34888d595af5b198a9cb4b69403302adc5e00af185e4af6031.hnf.gz",
+    "origin_path": "hooiwagen-benchmarks/code/experiments/coefficient-prime-panels/darmstadt/submissions/inputs/218b4bbd6a8ecc34888d595af5b198a9cb4b69403302adc5e00af185e4af6031.hnf.gz",
+    "path": "../inputs/218b4bbd6a8ecc34888d595af5b198a9cb4b69403302adc5e00af185e4af6031.hnf.gz",
+    "payload_sha256": "218b4bbd6a8ecc34888d595af5b198a9cb4b69403302adc5e00af185e4af6031",
+    "sha256": "bd797b7824b65df490e3d1c254d7eb8600631d2a9fabb8f964796ce14ec9d115"
+  },
+  "c0d27adb50e09190eb6158d1860b831d15d2c3ed2e8cb5a99953080cdcd2afc2": {
+    "current_repo_path": null,
+    "origin_path": "research-audits/plan-cycle-20261215/plan-followthrough/leaderboard-campaign/fresh54/5/result.json",
+    "path": "assets/c0d27adb50e09190eb6158d1860b831d15d2c3ed2e8cb5a99953080cdcd2afc2.json",
+    "payload_sha256": "c0d27adb50e09190eb6158d1860b831d15d2c3ed2e8cb5a99953080cdcd2afc2",
+    "sha256": "c0d27adb50e09190eb6158d1860b831d15d2c3ed2e8cb5a99953080cdcd2afc2"
+  },
+  "c1bb309f9c83a7bd4fd1ad61ede5867c80a87e03e4f4250f295bc1cf96b0e29c": {
+    "current_repo_path": null,
+    "origin_path": "research-audits/plan-cycle-20261215/ideal-reconstruction/control-42-43.json",
+    "path": "assets/c1bb309f9c83a7bd4fd1ad61ede5867c80a87e03e4f4250f295bc1cf96b0e29c.json",
+    "payload_sha256": "c1bb309f9c83a7bd4fd1ad61ede5867c80a87e03e4f4250f295bc1cf96b0e29c",
+    "sha256": "c1bb309f9c83a7bd4fd1ad61ede5867c80a87e03e4f4250f295bc1cf96b0e29c"
+  },
+  "c30db35c35d8a61c59954e1159689853efd1fdda9a45b862a200c4e36189bcfb": {
+    "current_repo_path": null,
+    "origin_path": "research-audits/plan-cycle-20261215/plan-followthrough/leaderboard-campaign/fresh54/4/result.json",
+    "path": "assets/c30db35c35d8a61c59954e1159689853efd1fdda9a45b862a200c4e36189bcfb.json",
+    "payload_sha256": "c30db35c35d8a61c59954e1159689853efd1fdda9a45b862a200c4e36189bcfb",
+    "sha256": "c30db35c35d8a61c59954e1159689853efd1fdda9a45b862a200c4e36189bcfb"
+  },
+  "c404f1eb9f297e25542fe7cc4c6e9089912446c077093a5a2dff7d0880814f35": {
+    "current_repo_path": null,
+    "origin_path": "research-audits/plan-cycle-20261215/plan-followthrough/leaderboard-campaign/fresh54/2/result.json",
+    "path": "assets/c404f1eb9f297e25542fe7cc4c6e9089912446c077093a5a2dff7d0880814f35.json",
+    "payload_sha256": "c404f1eb9f297e25542fe7cc4c6e9089912446c077093a5a2dff7d0880814f35",
+    "sha256": "c404f1eb9f297e25542fe7cc4c6e9089912446c077093a5a2dff7d0880814f35"
+  },
+  "ca7b2a38fea1ae2f0c0f2bd00d59e7e825faadb48098c0cc2dc82670adebc9fc": {
+    "current_repo_path": null,
+    "origin_path": "research-audits/plan-cycle-20261215/plan-followthrough/leaderboard-campaign/fresh54/1/result.json",
+    "path": "assets/ca7b2a38fea1ae2f0c0f2bd00d59e7e825faadb48098c0cc2dc82670adebc9fc.json",
+    "payload_sha256": "ca7b2a38fea1ae2f0c0f2bd00d59e7e825faadb48098c0cc2dc82670adebc9fc",
+    "sha256": "ca7b2a38fea1ae2f0c0f2bd00d59e7e825faadb48098c0cc2dc82670adebc9fc"
+  },
+  "cb512269727187b120604ff790f13ec9c7e1cff292d716adfd2512a0107250d9": {
+    "current_repo_path": null,
+    "origin_path": "research-audits/plan-cycle-20261215/plan-followthrough/non-dyadic-closed/58-118/cycle-closed.json",
+    "path": "assets/cb512269727187b120604ff790f13ec9c7e1cff292d716adfd2512a0107250d9.json",
+    "payload_sha256": "cb512269727187b120604ff790f13ec9c7e1cff292d716adfd2512a0107250d9",
+    "sha256": "cb512269727187b120604ff790f13ec9c7e1cff292d716adfd2512a0107250d9"
+  },
+  "cbfacbcd3f7c251a0a76c90776240d569203928e01142548671f50c9e6b7cf46": {
+    "current_repo_path": null,
+    "origin_path": "research-audits/plan-cycle-20261215/plan-followthrough/global-first/next-primary/class-atlas/followup/entropy-slices/next/advance31/streamed-first/small/streamed-first-1.json",
+    "path": "assets/cbfacbcd3f7c251a0a76c90776240d569203928e01142548671f50c9e6b7cf46.json",
+    "payload_sha256": "cbfacbcd3f7c251a0a76c90776240d569203928e01142548671f50c9e6b7cf46",
+    "sha256": "cbfacbcd3f7c251a0a76c90776240d569203928e01142548671f50c9e6b7cf46"
+  },
+  "cc08ddc7a56b15422730c6fc09272eb5bfd49e90b84290384ad683ceed46fd35": {
+    "current_repo_path": "code/experiments/coefficient-prime-panels/darmstadt/submissions/inputs/d21f6ff96cfcc14326d50c2d468d2998f74b81620ed4b181b80a261c2ed33826.hnf.gz",
+    "origin_path": "hooiwagen-benchmarks/code/experiments/coefficient-prime-panels/darmstadt/submissions/inputs/d21f6ff96cfcc14326d50c2d468d2998f74b81620ed4b181b80a261c2ed33826.hnf.gz",
+    "path": "../inputs/d21f6ff96cfcc14326d50c2d468d2998f74b81620ed4b181b80a261c2ed33826.hnf.gz",
+    "payload_sha256": "d21f6ff96cfcc14326d50c2d468d2998f74b81620ed4b181b80a261c2ed33826",
+    "sha256": "cc08ddc7a56b15422730c6fc09272eb5bfd49e90b84290384ad683ceed46fd35"
+  },
+  "cc326eca8f4d666e4020a0fd6fb56919e7e896d27993a9820a06cb9ebd025adb": {
+    "current_repo_path": "code/experiments/coefficient-prime-panels/darmstadt/submissions/inputs/86e949155acba53661f58da1f040ef905b39ec1dedbe1ba3ec0a0e69c7c03216.hnf.gz",
+    "origin_path": "hooiwagen-benchmarks/code/experiments/coefficient-prime-panels/darmstadt/submissions/inputs/86e949155acba53661f58da1f040ef905b39ec1dedbe1ba3ec0a0e69c7c03216.hnf.gz",
+    "path": "../inputs/86e949155acba53661f58da1f040ef905b39ec1dedbe1ba3ec0a0e69c7c03216.hnf.gz",
+    "payload_sha256": "86e949155acba53661f58da1f040ef905b39ec1dedbe1ba3ec0a0e69c7c03216",
+    "sha256": "cc326eca8f4d666e4020a0fd6fb56919e7e896d27993a9820a06cb9ebd025adb"
+  },
+  "cc4dfb9f5381abd68fc83e27d5f6c8ca13f42e74df2485cff695b238825d723b": {
+    "current_repo_path": "code/experiments/coefficient-prime-panels/darmstadt/submissions/inputs/900c7a23cb9053c82139e128f4b98f93adf2ca4cf4b90d7d7e23d76089e9aab4.hnf.gz",
+    "origin_path": "hooiwagen-benchmarks/code/experiments/coefficient-prime-panels/darmstadt/submissions/inputs/900c7a23cb9053c82139e128f4b98f93adf2ca4cf4b90d7d7e23d76089e9aab4.hnf.gz",
+    "path": "../inputs/900c7a23cb9053c82139e128f4b98f93adf2ca4cf4b90d7d7e23d76089e9aab4.hnf.gz",
+    "payload_sha256": "900c7a23cb9053c82139e128f4b98f93adf2ca4cf4b90d7d7e23d76089e9aab4",
+    "sha256": "cc4dfb9f5381abd68fc83e27d5f6c8ca13f42e74df2485cff695b238825d723b"
+  },
+  "d1b7c132191b88542a26e20bb569374640054b52106e1c539d7def922cb42043": {
+    "current_repo_path": null,
+    "origin_path": "research-audits/plan-cycle-20261215/plan-followthrough/leaderboard-campaign/fresh54/7/result.json",
+    "path": "assets/d1b7c132191b88542a26e20bb569374640054b52106e1c539d7def922cb42043.json",
+    "payload_sha256": "d1b7c132191b88542a26e20bb569374640054b52106e1c539d7def922cb42043",
+    "sha256": "d1b7c132191b88542a26e20bb569374640054b52106e1c539d7def922cb42043"
+  },
+  "d556e464a2623691270761cde43c092a3292c11932171922df59af433b24a87d": {
+    "current_repo_path": "code/experiments/coefficient-prime-panels/darmstadt/submissions/inputs/4808d3e2b208d9e8692a8342212933e77b6347bb1e21572fb057e50f9ef83b65.hnf.gz",
+    "origin_path": "hooiwagen-benchmarks/code/experiments/coefficient-prime-panels/darmstadt/submissions/inputs/4808d3e2b208d9e8692a8342212933e77b6347bb1e21572fb057e50f9ef83b65.hnf.gz",
+    "path": "../inputs/4808d3e2b208d9e8692a8342212933e77b6347bb1e21572fb057e50f9ef83b65.hnf.gz",
+    "payload_sha256": "4808d3e2b208d9e8692a8342212933e77b6347bb1e21572fb057e50f9ef83b65",
+    "sha256": "d556e464a2623691270761cde43c092a3292c11932171922df59af433b24a87d"
+  },
+  "d66c6c338614a7c3296c4513c1181faaa9fec396643a30c3b48be56dbaf5821a": {
+    "current_repo_path": null,
+    "origin_path": "research-audits/plan-cycle-20261215/plan-followthrough/non-dyadic-closed/58-59/cycle-closed.json",
+    "path": "assets/d66c6c338614a7c3296c4513c1181faaa9fec396643a30c3b48be56dbaf5821a.json",
+    "payload_sha256": "d66c6c338614a7c3296c4513c1181faaa9fec396643a30c3b48be56dbaf5821a",
+    "sha256": "d66c6c338614a7c3296c4513c1181faaa9fec396643a30c3b48be56dbaf5821a"
+  },
+  "d9e28fe00897259ffe034cebd9ddf2344a2380542494ff74108724f9062745c8": {
+    "current_repo_path": null,
+    "origin_path": "research-audits/plan-cycle-20261215/plan-followthrough/leaderboard-campaign/fresh54/9/result.json",
+    "path": "assets/d9e28fe00897259ffe034cebd9ddf2344a2380542494ff74108724f9062745c8.json",
+    "payload_sha256": "d9e28fe00897259ffe034cebd9ddf2344a2380542494ff74108724f9062745c8",
+    "sha256": "d9e28fe00897259ffe034cebd9ddf2344a2380542494ff74108724f9062745c8"
+  },
+  "d9ec5fee4cc4e8181357707a1baafa1e93322d424664765e1483819604f41a17": {
+    "current_repo_path": "code/experiments/coefficient-prime-panels/darmstadt/benchmarks/non-dyadic/cases.json.gz",
+    "origin_path": "hooiwagen-benchmarks/code/experiments/coefficient-prime-panels/darmstadt/benchmarks/non-dyadic/cases.json.gz",
+    "path": "../../benchmarks/non-dyadic/cases.json.gz",
+    "payload_sha256": "5b78c17fd6624f8c0d7655ac3c24a2f5ddeaace4059b93e571c42efe8e9c8c6f",
+    "sha256": "d9ec5fee4cc4e8181357707a1baafa1e93322d424664765e1483819604f41a17"
+  },
+  "e4d9f928cb5a7385f8f07c9a6e80a84982b64cb3b8adf72675039ae81df2f6a0": {
+    "current_repo_path": "code/experiments/coefficient-prime-panels/darmstadt/submissions/inputs/1d3b613d69680ba94615b693d5b07276cc33bb69ebb44cca2e2bd055569ac12a.hnf.gz",
+    "origin_path": "hooiwagen-benchmarks/code/experiments/coefficient-prime-panels/darmstadt/submissions/inputs/1d3b613d69680ba94615b693d5b07276cc33bb69ebb44cca2e2bd055569ac12a.hnf.gz",
+    "path": "../inputs/1d3b613d69680ba94615b693d5b07276cc33bb69ebb44cca2e2bd055569ac12a.hnf.gz",
+    "payload_sha256": "1d3b613d69680ba94615b693d5b07276cc33bb69ebb44cca2e2bd055569ac12a",
+    "sha256": "e4d9f928cb5a7385f8f07c9a6e80a84982b64cb3b8adf72675039ae81df2f6a0"
+  },
+  "e8f9e245a4ce4cf51681d3e42fa6872f255201bc9e61fee614105be3d6a72607": {
+    "current_repo_path": null,
+    "origin_path": "research-audits/plan-cycle-20261215/plan-followthrough/global-first/next-primary/class-atlas/followup/entropy-slices/next/advance31/streamed-first/small/reference-0.json",
+    "path": "assets/e8f9e245a4ce4cf51681d3e42fa6872f255201bc9e61fee614105be3d6a72607.json",
+    "payload_sha256": "e8f9e245a4ce4cf51681d3e42fa6872f255201bc9e61fee614105be3d6a72607",
+    "sha256": "e8f9e245a4ce4cf51681d3e42fa6872f255201bc9e61fee614105be3d6a72607"
+  },
+  "f06a526dd044e0d28ca8e24b9985f67594e682cd5fe16b3c9b263f633f654726": {
+    "current_repo_path": null,
+    "origin_path": "research-audits/plan-cycle-20261215/plan-followthrough/leaderboard-campaign/fresh54/16/result.json",
+    "path": "assets/f06a526dd044e0d28ca8e24b9985f67594e682cd5fe16b3c9b263f633f654726.json",
+    "payload_sha256": "f06a526dd044e0d28ca8e24b9985f67594e682cd5fe16b3c9b263f633f654726",
+    "sha256": "f06a526dd044e0d28ca8e24b9985f67594e682cd5fe16b3c9b263f633f654726"
+  },
+  "f441fcfa6af04b4e8a8bc52b63a5f2013c95b92f46220270196fb79dc1b6c327": {
+    "current_repo_path": null,
+    "origin_path": "research-audits/plan-cycle-20261215/plan-followthrough/leaderboard-campaign/fresh54/8/result.json",
+    "path": "assets/f441fcfa6af04b4e8a8bc52b63a5f2013c95b92f46220270196fb79dc1b6c327.json",
+    "payload_sha256": "f441fcfa6af04b4e8a8bc52b63a5f2013c95b92f46220270196fb79dc1b6c327",
+    "sha256": "f441fcfa6af04b4e8a8bc52b63a5f2013c95b92f46220270196fb79dc1b6c327"
+  },
+  "fe0cabb4f3b49799cb3886cc40b1dea3eaed7d739e93661f12e5d215086948c0": {
+    "current_repo_path": null,
+    "origin_path": "research-audits/plan-cycle-20261215/plan-followthrough/global-first/next-primary/class-atlas/followup/entropy-slices/next/advance31/streamed-first/small/streamed-first-0.json",
+    "path": "assets/fe0cabb4f3b49799cb3886cc40b1dea3eaed7d739e93661f12e5d215086948c0.json",
+    "payload_sha256": "fe0cabb4f3b49799cb3886cc40b1dea3eaed7d739e93661f12e5d215086948c0",
+    "sha256": "fe0cabb4f3b49799cb3886cc40b1dea3eaed7d739e93661f12e5d215086948c0"
+  },
+  "ff62a073c1dcb87d52f57cb514d796ea2fbe94c89967024e380fa4986c4b59f2": {
+    "current_repo_path": "code/experiments/coefficient-prime-panels/darmstadt/submissions/inputs/0ed7ddc5f5a3afd8ba0a01fb421e5339dc2491b6c6220bead52b923fdde7b40c.hnf.gz",
+    "origin_path": "hooiwagen-benchmarks/code/experiments/coefficient-prime-panels/darmstadt/submissions/inputs/0ed7ddc5f5a3afd8ba0a01fb421e5339dc2491b6c6220bead52b923fdde7b40c.hnf.gz",
+    "path": "../inputs/0ed7ddc5f5a3afd8ba0a01fb421e5339dc2491b6c6220bead52b923fdde7b40c.hnf.gz",
+    "payload_sha256": "0ed7ddc5f5a3afd8ba0a01fb421e5339dc2491b6c6220bead52b923fdde7b40c",
+    "sha256": "ff62a073c1dcb87d52f57cb514d796ea2fbe94c89967024e380fa4986c4b59f2"
+  }
+}

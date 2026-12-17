@@ -1,0 +1,37 @@
+{
+  "seed": 1,
+  "arm": "streamed",
+  "case": "smaller",
+  "status": "complete",
+  "returncode": 0,
+  "peak_RSS_bytes": 20807680,
+  "process_cpu": 0.18710100000000002,
+  "wall": 0.480661875102669,
+  "monitor_cpu": 0.0023219999999999977,
+  "details": {
+    "seed": 1,
+    "cap": 65536,
+    "reader": "streamed",
+    "source_sha": "53a2acb908d1fbe757852b60df5b2c20a6040d77140499ee2d670d1549a80895",
+    "q": null,
+    "signed_count": 0,
+    "shell_sha": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "stats": {
+      "search": {
+        "quarter_records": [
+          363,
+          1,
+          363,
+          363
+        ],
+        "target_buckets": 363,
+        "peak_window_residues": 1,
+        "canonical_sources": 0
+      },
+      "shell": null
+    },
+    "reader_cpu": 0.129315,
+    "reader_wall": 0.34272466599941254,
+    "self_maxrss_bytes": 20774912
+  }
+}

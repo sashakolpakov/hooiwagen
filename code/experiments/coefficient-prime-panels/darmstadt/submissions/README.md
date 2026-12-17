@@ -1,6 +1,20 @@
 # Darmstadt submission registry
 
-[Hooiwagen entries, highest rank first](HOOIWAGEN-ENTRIES.csv) · [Local SQLite database](entries.sqlite3) · [Whole-list assessment](WHOLE-LIST.md) · [All-run project archive](Darmstadt-Review.zip)
+[Hall of Fame database](entries.sqlite3) · [Certified minima database](certified-minima.sqlite3) · [Hooiwagen entries, highest rank first](HOOIWAGEN-ENTRIES.csv) · [Whole-list assessment](WHOLE-LIST.md) · [All-run project archive](Darmstadt-Review.zip)
+
+The hall database tracks eligibility, attribution and standings. The certified minima database records the exact shortest squared length for a particular organizer input. Its `minima` table has one row per original HNF and stores a signed witness. The `certificates` table records the producing method, and `certificate_sources` identifies the reviewed evidence. A proved minimum can have an unknown number of shortest vectors. In that case `signed_shell_count` is NULL. A complete first shell lists all signed shortest vectors in `shell_words`.
+
+To check archived hall vectors against established minima, open `entries.sqlite3` in this directory and run
+
+```sql
+ATTACH DATABASE 'certified-minima.sqlite3' AS proofs;
+SELECT m.rank, m.conductor, m.seed, m.minimum_q, m.signed_shell_count, e.vector_file
+FROM proofs.minima AS m
+JOIN entries AS e ON e.hnf_sha = m.hnf_sha AND e.q = m.minimum_q
+ORDER BY m.rank DESC, m.conductor, m.seed, e.id;
+```
+
+Running `python3 registry.py rebuild` regenerates both databases from their local records. Running `python3 registry.py verify` checks signed membership, proof-source hashes and the saved minima index. Full-minimum claims enter through the [reviewed certificate manifest](certified-minima/minima.jsonl). A new hall posting only updates standings.
 
 Every archived result has its own signed coefficient file. A shorter vector adds an entry to the history. The repository also keeps the full organizer input, the exact squared norm, the first HNF expansion coefficient, method, attribution, a byte-for-byte source receipt and recorded organizer status. The catalog and signed files are portable between checkouts. Python 3.10 or later on macOS or Linux is sufficient.
 

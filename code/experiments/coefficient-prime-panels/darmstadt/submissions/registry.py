@@ -585,6 +585,7 @@ def standings_report(home, rows, selected, captures, postings):
 
 def refresh(home):
     from alternate_inputs import write_alternates
+    from certified_minima import export_certified_minima
     from exporter import export_kit, export_review_kit
     rows = load_rows(home/LEDGER)
     from campaign import posting_events
@@ -639,6 +640,7 @@ def refresh(home):
     pending = pending_review(home, rows, selected, captures, postings, events)
     export_review_kit(pending, home/'Darmstadt-Review.zip')
     make_database(home,rows,events,postings,captures,pending,policy.get('project_entrants', []))
+    export_certified_minima(home)
     write_alternates(home)
     report(home,rows,selected,events,postings)
     standings_report(home, rows, selected, captures, postings)
@@ -802,6 +804,10 @@ def main():
             if args.cmd == 'rebuild':
                 refresh(home)
             print(f'Verified {len(rows)} distinct signed vectors against {n} complete organizer HNFs.')
+            if args.cmd == 'verify' and ((home/'certified-minima').exists() or (home/'certified-minima.sqlite3').exists()):
+                from certified_minima import verify_certified_minima
+                counts = verify_certified_minima(home)
+                print(f"Verified full-input minimum certificates on {counts['inputs']} fixtures.")
         elif args.cmd == 'queue':
             chosen = queue_choices(rows, selections(rows,json.loads((home/POLICY).read_text())))
             events = load_rows(home/EVENTS)
