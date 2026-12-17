@@ -27,11 +27,13 @@ def digest(data):
     return sha256(data).hexdigest()
 
 
-def sources(wide_rows=False):
+def sources(wide_rows=False, wide_search=False):
     native = HERE / "rank320-425-0-certified-head"
     preparer = "gram_fast_wide_rows.cpp" if wide_rows else "gram_fast.cpp"
-    programs = {"prepare": HERE / preparer, "observe": native / "observed_rect.cpp"}
-    paths = [*programs.values(), native / "gram_rect.cpp"]
+    observer = HERE / "observed_tours_wide_rows.cpp" if wide_search else native / "observed_rect.cpp"
+    included = HERE / "gram_fast_wide_rows.cpp" if wide_search else native / "gram_rect.cpp"
+    programs = {"prepare": HERE / preparer, "observe": observer}
+    paths = [*programs.values(), included]
     return programs, {path.name: digest(path.read_bytes()) for path in paths}
 
 
@@ -159,7 +161,7 @@ def load_auxiliary_checkpoint(result_path, basis, support, metric):
     return ((shift, column, rows), min(25, max(1, missing))), digest(wire)
 
 
-def native_events(trace, basis):
+def native_events(trace, basis, columns):
     events = []
     for raw in trace.splitlines(keepends=True):
         if not raw.endswith(b"\n"):
@@ -176,6 +178,9 @@ def native_events(trace, basis):
         else:
             continue
         word = list(map(int, coordinates))
+        if len(word) != columns:
+            raise ValueError("Observed word has the wrong number of physical coordinates")
+        word.extend([0]*(basis.rank-columns))
         q, t0 = basis.verify(word, q)
         events.append(dict(q=q, t0=t0, word=word, cpu=cpu, wall=wall, row=row,
                            rotation=turn, tour=int(parts[1]), window=int(parts[2]),
@@ -231,20 +236,29 @@ def search(args, original, polynomial, frame, worker, deadline, report, other_ta
     if cap <= low:
         return "empty requested norm band"
     cycle = original.index if cyclotomic(original.index) == (1,)*original.index else 0
+    if args.wide_search:
+        cycle = 0
+    columns = support if args.wide_search else n
     best = None
     for width in dict.fromkeys(min(w, support) for w in args.widths):
         if time.monotonic() >= deadline:
             return "wall limit before next search stage"
         stage = args.output/f"width-{width}"
         stage.mkdir()
-        parameters = [support, n, 995, 1000, args.native_metric, width, args.tours, args.nodes, low, cap, cycle]
-        padded = [list(map(int, line.split())) + [0]*(n-support) for line in frame.splitlines()]
-        payload = (" ".join(map(str, parameters)) + "\n").encode() + frame_text(padded)
+        settings = [995, 1000, args.native_metric, width, args.tours, args.nodes, low, cap]
+        if args.wide_search:
+            parameters = [support, *settings]
+            physical = frame
+        else:
+            parameters = [support, n, *settings, cycle]
+            padded = [list(map(int, line.split())) + [0]*(n-support) for line in frame.splitlines()]
+            physical = frame_text(padded)
+        payload = (" ".join(map(str, parameters)) + "\n").encode() + physical
         code, terminal, trace, cpu, wall = execute([str(worker), str(stage.resolve())], deadline, payload)
         (stage/"trace.log").write_bytes(trace)
 
         check_cpu, check_wall = cpu_time(), time.monotonic()
-        events = native_events(trace, original)
+        events = native_events(trace, original, columns)
         chosen = min((event for event in events if low < event["q"] <= cap),
                      key=lambda event: event["q"], default=None)
         if events:
@@ -264,7 +278,7 @@ def search(args, original, polynomial, frame, worker, deadline, report, other_ta
                     input_sha256=digest(payload), trace_sha256=digest(trace), events=len(events))
         if chosen is None and code == 0:
             rows = [list(map(int, line.split())) for line in terminal.splitlines()]
-            if len(rows) != support or any(len(row) != n or any(row[support:]) for row in rows):
+            if len(rows) != support or any(len(row) != columns or any(row[support:]) for row in rows):
                 raise ValueError("Returned basis left the chosen physical prefix")
             frame = frame_text([row[:support] for row in rows])
             verified_frame(frame, original, support)
@@ -369,7 +383,8 @@ def benchmark(args):
         resume, report["resumed_preparation_sha256"] = load_auxiliary_checkpoint(
             args.resume_precision, basis, args.support, args.metric)
         report["basis_source"] = "resumed precision"
-    programs, report["source_sha256"] = sources(args.wide_rows)
+    programs, report["source_sha256"] = sources(args.wide_rows, args.wide_search)
+    report["search_row_bits"] = 128 if args.wide_search else 64
     with TemporaryDirectory(prefix="hooiwagen-benchmark-") as tmp:
         workers = {}
         build = None
@@ -469,6 +484,7 @@ def main():
     parser.add_argument("--compiler", default="c++")
     parser.add_argument("--workers", type=Path, help="Reuse workers with a verified shared build receipt")
     parser.add_argument("--wide-rows", action="store_true", help="Use checked 128-bit integers in preparation")
+    parser.add_argument("--wide-search", action="store_true", help="Use checked 128-bit integers in the search frame")
     parser.add_argument("--progress", action="store_true", help="Write completed stage reports to stderr")
     args = parser.parse_args()
     if min(args.widths) < 2 or args.tours < 1 or args.nodes < 1 or args.seconds <= 0:

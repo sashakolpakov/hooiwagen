@@ -127,6 +127,9 @@ links to the earlier run and reports only the additional time.
 For a coefficient overflow during preparation, add `--wide-rows` to rebuild
 the preparation worker with checked 128-bit row arithmetic. The ordinary
 physical observer still applies its own integer range checks.
+`--wide-search` uses the checked 128-bit projected-tour worker on the
+chosen coefficient frame and pads returned words for the exact original-HNF
+checks. Its phase readout uses the recorded donor after each stage.
 
 The [December 17 manifest](downloaded-30-manifest.json) pins the 161 previously
 unseen members of the 30 supplied archives. The other 20 of 181 members matched

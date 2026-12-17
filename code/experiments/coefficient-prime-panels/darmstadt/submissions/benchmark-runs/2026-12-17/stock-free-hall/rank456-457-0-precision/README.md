@@ -9,7 +9,8 @@ organizer HNF has SHA-256
 The narrow worker reached a coefficient overflow at 4,114 of 4,560 bits in
 242.93 process CPU seconds on Ubuntu. It saved a checked 4,113-bit auxiliary
 basis. The wider worker started from that checkpoint, passed the guarded
-step, and completed the literal 298-row HNF basis. An independent check
+step, and completed the literal 298-row HNF basis in a further 66.32 process
+CPU seconds. An independent check
 expanded all 298 rows and verified the exact determinant. The uncompressed
 full-precision frame SHA-256 is
 `767b6765b831a8465b6c474ae00254d1be77e275f7e82aa60c21c6f9641799e3`.
@@ -29,5 +30,8 @@ python3 benchmark.py /path/to/organizer-456-457-0.hnf.gz /tmp/hooiwagen-456-wide
   --hall both --widths 42 54 66 78 --tours 2 --nodes 800000 --seconds 900 --progress
 ```
 
-This establishes successful basis preparation. The searches still need a
-signed nonzero word through the applicable organizer cutoff.
+The two narrow search arms subsequently hit a coefficient overflow during
+width-42 tours. Each had verified a best squared norm of 1,187,082,605,122,093
+before the guard. The Approx-SVP cutoff is 218,031,828,501. A separate wider
+search is using the checked intermediate frame with the original organizer
+cutoff. [Full-precision preparation and search receipts](../../../../evidence/731c366a809c1162503a21672157ba7994f67ddbf89ea847ebd09897ee059519.gz)

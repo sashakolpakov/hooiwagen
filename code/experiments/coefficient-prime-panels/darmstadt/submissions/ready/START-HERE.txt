@@ -581,15 +581,15 @@ Attribution: Hooiwagen project
 Organizer note: Hooiwagen produced a vector of squared length 4,239,607 within the Approx-SVP cutoff. Preparation and initial readout took 5.103 CPU seconds (12.862 elapsed). After input and basis checks, the search run took 8.631 CPU seconds (19.466 elapsed).
 Reference: https://github.com/sashakolpakov/hooiwagen
 
-Rank 56 — rank-56_index-87_seed-2.txt
+Rank 56 — rank-56_index-87_seed-0.txt
 Organizer status: No matched posting recorded
 Action: Check the live table before using this file.
-Index: 87    Random Seed: 2
-Squared norm: 4138465    Squared Approx cutoff: 3261961198    Length: 2034.322
+Index: 87    Random Seed: 0
+Squared norm: 4131154    Squared Approx cutoff: 3247178382    Length: 2032.524
 Uses the structure of ideal lattices: yes
 Method: Hooiwagen exact HNF carry, projected tours and signed physical readout
 Attribution: Hooiwagen
-Organizer note: Hooiwagen original-HNF preparation and projected search. 0.91 CPU s and 0.99 wall s. Squared norm 4138465.
+Organizer note: Hooiwagen original-HNF preparation and projected search. 0.99 CPU s and 1.12 wall s. Squared norm 4131154.
 Reference: https://www.latticechallenge.org/ideallattice-challenge/generator.php
 
 Rank 54 — rank-54_index-81_seed-9.txt
