@@ -1,0 +1,33 @@
+{
+  "fixture": "60-93-1",
+  "hnf_sha256": "cd78668ad8ee359fed295a131226939eeec3526f7349fdfc6c841c8a0c85a645",
+  "cap": 3484727,
+  "visit_limit": 10000000000,
+  "rank": 60,
+  "index": 93,
+  "seed": 1,
+  "absdet": "2806666076179886729696360303852951535661796395402675448305807104132702161358671340796424868732081608668675133429543421841589118177364377967614441615655743799274349003173600116531279",
+  "source_receipt_sha256": "2f9c031791c5a934e88998b4cb42efad76cc847d311415c6282e012912135cbf",
+  "svp_q_max": 4374788,
+  "approx_q_max": 3725994352,
+  "exact_original_rows_checked": 60,
+  "frame_chain": {
+    "initial.basis": "4eebd41141cc6befabd1b36b713f767ab76ccb7cbcf1541f172a47f9b4623bae",
+    "width-30.basis": "b9829e9b85aa821797def4d6f865f3fc1f8e1462ce1dcf052f22d4b61aebb4ae",
+    "width-42.basis": "14fda577b8c39f40764dba22a499b5f4d620609d0f91c0df6bf689f3d1b12fd2",
+    "basis.txt": "80043ddb4dc7dfbe59d75d20f4ac034b71f225eaf04455630261fc4dfc0735db"
+  },
+  "paid_hooiwagen_cpu": 0.48344282699999996,
+  "paid_hooiwagen_wall": 0.6017019349965267,
+  "cap_source": {
+    "width": 52,
+    "tour": 1,
+    "window": 8,
+    "row": 4,
+    "t0": -1028,
+    "trace_sha256": "aa0177f22851084ed0eca990b3a38c23e144494442858ff7d2c2d184c4761fe8"
+  },
+  "preflight_cpu": 0.022927396000000003,
+  "preflight_wall": 0.022926390010979958,
+  "worker_input_scope": "The native descriptor uses only this full original signed basis and the inclusive cap."
+}

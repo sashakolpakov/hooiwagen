@@ -38,6 +38,13 @@ swaps. All 17 refreshes reported a maximum row magnitude of 383 bits.
 The 720-second wall guard stopped it before it returned a new checked
 frame. [Higher-precision timing](../../../evidence/86a94b3ec93f6428f0cf94397774b64fccefdd43062225ba50adbe776ab1d22a.gz)
 
+A trial with a finite limit of 8,192 swaps and a refresh every 2,048
+swaps returned a determinant-certified 9,144-bit auxiliary frame.
+It charged 234.64 native CPU seconds and 308.83 total CPU seconds.
+The checkpoint is valid for continuation with reduction still in progress.
+[Bounded checkpoint timing](../../../evidence/2ed25c1aad8a4b482231ed453bfdb1898a239df83d9e578ca875bfd5c9216e9a.gz) ·
+[Checked 9,144-bit frame](../../../evidence/0088a4929dd63bf91a82e31a05660e86d330b3faf7db9b4529b7fa7529d9a994.gz)
+
 ## Replay
 
 Use the original index-991 seed-zero text from the [organizer's rank-990
