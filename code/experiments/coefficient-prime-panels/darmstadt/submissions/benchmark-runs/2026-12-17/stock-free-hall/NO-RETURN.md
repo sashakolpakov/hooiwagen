@@ -31,6 +31,16 @@ elapsed on the prepared basis. Its only recorded leaf was zero. This
 run measures the cost of the selected traversal before the guard.
 [Verified timing receipt](../../../evidence/27792a03671690ab1995d744ce2aada47faa7219159a44bcc5953706d6ee257f.gz)
 
+On rank 56, index 87, seed five, a second run changed only the order of
+the paid HNF basis rows. It selected the deepest remaining row by maximizing
+`1 / (G^-1)[j,j]`, where `G` is the remaining Gram matrix. The original
+and reordered runs used the same published binary, cap 3,669,140, and the
+same 10-billion-visit limit on the same host. Native CPU fell from 500.54
+to 441.43 seconds. The exact permutation and descriptor checks took a
+further 1.52 CPU seconds. Both traversals reached the guard and recorded
+only zero, so the measurement is for the capped prefix.
+[Original frame, exact order and terminal evidence](../../../evidence/3b6381c7f7fd291b92a5d44244fa185af7327442b328720ebdcd404e0ba48b7a.gz)
+
 ## Audit of the pruned-search misses
 
 The hall database recorded 36 stock-free runs without a signed return.

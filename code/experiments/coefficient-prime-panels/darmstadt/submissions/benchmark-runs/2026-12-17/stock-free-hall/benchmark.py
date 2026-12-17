@@ -222,19 +222,51 @@ def priced_prefix(basis, cap, margin):
     return min(basis.rank, first+margin), first
 
 
+def phase_grades(word, coefficients, order):
+    """Yield each grade and the current coefficient buffer for immediate readout."""
+    sparse = [(i, c) for i, c in enumerate(coefficients) if c]
+    rank = len(word)
+    current = word
+    if 2*len(sparse) > rank:
+        for _ in range(order):
+            yield sum(c*c for c in current), 0, current
+            tail = current[-1]
+            current = [x-tail*c for x, c in zip([0, *current[:-1]], coefficients)]
+        if current != word:
+            raise ValueError("Organizer cyclotomic phase did not close")
+        return
+
+    current = word[:]
+    origin = 0
+    q = sum(c*c for c in word)
+    for _ in range(order):
+        yield q, origin, current
+        origin = origin-1 if origin else rank-1
+        tail = current[origin]
+        if not tail:
+            continue
+        q -= tail*tail
+        current[origin] = 0
+        for index, coefficient in sparse:
+            position = origin+index
+            if position >= rank:
+                position -= rank
+            before = current[position]
+            change = -tail*coefficient
+            q += change*(2*before+change)
+            current[position] = before+change
+    if current[origin:]+current[:origin] != word:
+        raise ValueError("Organizer cyclotomic phase did not close")
+
+
 def read_phases(donor, polynomial, basis, low, cap):
-    start = current = donor["word"]
     best = None
-    for turn in range(basis.index):
-        q = sum(x*x for x in current)
+    for turn, (q, origin, physical) in enumerate(phase_grades(donor["word"], polynomial[:-1], basis.index)):
         if low < q <= cap and (best is None or q < best["q"]):
+            current = physical[origin:]+physical[:origin]
             _, t0 = basis.verify(current, q)
             best = dict(q=q, t0=t0, word=current, rotation=turn, kind="exact phase",
                         donor_q=donor["q"], donor_row=donor["row"])
-        top = current[-1]
-        current = [x - top*c for x, c in zip([0, *current[:-1]], polynomial[:-1])]
-    if current != start:
-        raise ValueError("Organizer cyclotomic phase did not close")
     return best
 
 

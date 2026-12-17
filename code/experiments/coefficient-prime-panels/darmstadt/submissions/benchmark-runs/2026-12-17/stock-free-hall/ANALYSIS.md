@@ -537,6 +537,20 @@ while using 0.123 versus 0.518 CPU seconds.
 [Decimation code](rank320-425-0-certified-head/decimated-phase.py) ·
 [Measured phase controls](rank320-425-0-certified-head/b30-decimation-controls.json)
 
+For a sparse cyclotomic polynomial, the phase reader stores coefficients
+in a circular buffer. Multiplication by $X$ advances the origin, clears
+the old leading coefficient, and changes the sites with nonzero
+recurrence coefficients. Updating $x$ to $x+d$ changes the squared norm
+by $d(2x+d)$. This preserves the signed physical word and grade
+at each phase.
+
+At rank 88, index 184, the circular readout checked all 6,440 grades
+in 0.039 CPU seconds against 0.092 for the dense recurrence. At rank
+92, index 188, it reduced readout time on both seeds. Dense polynomials
+were quicker with the existing recurrence. The runner uses circular
+updates when at most half the recurrence coefficients are nonzero.
+[Matched phase timings](phase-update-88-96.json)
+
 ## Follow-up tests
 
 The matched width-92 trials on rank 166, index 167, seed zero used the same
@@ -547,6 +561,16 @@ first word as its best. Both finished four tours above the SVP cutoff
 11,648,514. Their actual projected-visit counts were 1,474,245,494 and
 1,487,514,308. The native clocks came from different hosts and builds.
 This comparison measures signed output quality and visit counts.
+
+On rank 418, index 419, seed zero, the checked extension from 192 to 224
+rows gave a Blichfeldt squared bound of 18,854,199,314. The bounded
+width-96 Hooiwagen search improved the best verified phase from
+267,674,083,827 to 259,124,591,151, above the organizer cutoff
+182,949,107,659. The native wall limit stopped tour four after three
+closed tours. The Ubuntu arm used 897.57 process CPU seconds, with
+1,543.12 CPU seconds of prior conditioning reported separately.
+[Timing and scope](../../../evidence/9b16f57494995d5644c7f50492b5648bc84715564e44da24a7cca3838a443f5d.gz) ·
+[Independent signed and frame checks](../../../evidence/0a13499211e0b24302cd96d7347006d9d6db8b1e137ee2de87a6638d5eecb5c9.gz)
 
 1. **Choose the support against the target.** Compare smaller and
    larger supports at a fixed budget on the same HNF. Use a full frame

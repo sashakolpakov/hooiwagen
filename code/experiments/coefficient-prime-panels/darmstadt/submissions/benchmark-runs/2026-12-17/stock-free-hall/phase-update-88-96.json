@@ -1,0 +1,79 @@
+[
+  {
+    "rank": 88,
+    "index": 89,
+    "seed": 1,
+    "sha256": "5db3a717d9f01d91ebefc96b2ba185d4611ada1aaedc9ff5a2d1332e1ec6e0e0",
+    "nonzero_coefficients": 88,
+    "donors": 33,
+    "grades": 2937,
+    "dense_cpu": 0.042836498,
+    "circular_cpu": 0.065321938
+  },
+  {
+    "rank": 88,
+    "index": 115,
+    "seed": 0,
+    "sha256": "888060886edf4278c8b1aec04ce4b3ea2ce781473bc9df5af9fd129358595fac",
+    "nonzero_coefficients": 54,
+    "donors": 41,
+    "grades": 4715,
+    "dense_cpu": 0.06753878900000004,
+    "circular_cpu": 0.069056055
+  },
+  {
+    "rank": 88,
+    "index": 184,
+    "seed": 0,
+    "sha256": "6a480f110a87e4f1044ecf94a188a0c5a0d7e115e9dcce1eee60befa7b09daa5",
+    "nonzero_coefficients": 22,
+    "donors": 35,
+    "grades": 6440,
+    "dense_cpu": 0.09150301900000002,
+    "circular_cpu": 0.03934208799999994
+  },
+  {
+    "rank": 92,
+    "index": 188,
+    "seed": 0,
+    "sha256": "3bd66057700b3ff820315f7aa89aa2d6e55ac3d9d8bdf3aef925575ef8fbf6cb",
+    "nonzero_coefficients": 46,
+    "donors": 29,
+    "grades": 5452,
+    "dense_cpu": 0.080234735,
+    "circular_cpu": 0.06798540600000003
+  },
+  {
+    "rank": 92,
+    "index": 188,
+    "seed": 1,
+    "sha256": "14fbfea7b41a3fcd0e9b6bf03d3b1f1c2d6bf503565a681042080225d09d8c9e",
+    "nonzero_coefficients": 46,
+    "donors": 38,
+    "grades": 7144,
+    "dense_cpu": 0.10580994099999996,
+    "circular_cpu": 0.08922424799999995
+  },
+  {
+    "rank": 92,
+    "index": 282,
+    "seed": 0,
+    "sha256": "e2b6e84301f8d4d164486470ade3e3616126769b6291db4cb7258e541cedf3f5",
+    "nonzero_coefficients": 62,
+    "donors": 41,
+    "grades": 11562,
+    "dense_cpu": 0.16976786500000007,
+    "circular_cpu": 0.197872351
+  },
+  {
+    "rank": 96,
+    "index": 119,
+    "seed": 0,
+    "sha256": "898a46b92b1a292553b0a37c38f1fc1e9597742b5e746238e681af5e60e25f1f",
+    "nonzero_coefficients": 48,
+    "donors": 31,
+    "grades": 3689,
+    "dense_cpu": 0.05610108700000005,
+    "circular_cpu": 0.04826644599999996
+  }
+]
