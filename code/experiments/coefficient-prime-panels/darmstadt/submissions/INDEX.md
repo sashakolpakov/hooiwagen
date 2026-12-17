@@ -2,7 +2,7 @@
 
 [Hooiwagen entries](HOOIWAGEN-ENTRIES.csv) · [Whole-list assessment](WHOLE-LIST.md) · [Every posting](ALL-POSTINGS.csv) · [Vacancies and replacements](HALL-DIMENSIONS.csv)
 
-3332 distinct signed vectors on 320 organizer inputs. 749 public organizer posting observations across 2 archived snapshots. 0 manual submission status events recorded.
+3366 distinct signed vectors on 321 organizer inputs. 749 public organizer posting observations across 2 archived snapshots. 0 manual submission status events recorded.
 
 ## Manual Approx-SVP package
 
@@ -72,7 +72,7 @@ The shortest archived vector can be a credited reference or an above-cutoff rese
 |---:|---:|---:|---:|---:|---:|
 | 4 | 8 | 0 | 1 | [1,284,641](vectors/8-0/1284641-cb02fb1abec64df8.txt) | — |
 | 4 | 8 | 1 | 1 | [1,363,547](vectors/8-1/1363547-a32b0946e175bbfd.txt) | — |
-| 16 | 32 | 0 | 1 | [1,711,513](vectors/32-0/1711513-b85d0bc2940a9579.txt) | — |
+| 16 | 32 | 0 | 32 | [1,711,513](vectors/32-0/1711513-9c71a77c2dfb7ae0.txt) | — |
 | 16 | 32 | 1 | 1 | [1,810,804](vectors/32-1/1810804-29388e2d51395523.txt) | — |
 | 16 | 32 | 2 | 1 | [1,676,248](vectors/32-2/1676248-0d529a8c3b907470.txt) | — |
 | 16 | 32 | 3 | 1 | [1,732,211](vectors/32-3/1732211-9d7987bbcdc3b6af.txt) | — |
@@ -229,7 +229,8 @@ The shortest archived vector can be a credited reference or an above-cutoff rese
 | 72 | 182 | 1 | 1 | [5,722,481](vectors/182-1/5722481-c3207da0da56f657.txt) | — |
 | 72 | 222 | 0 | 73 | [4,601,380](vectors/222-0/4601380-1d1288a8bc10904a.txt) | — |
 | 78 | 79 | 0 | 81 | [5,386,912](vectors/79-0/5386912-7e84ec975e71549c.txt) | — |
-| 78 | 79 | 1 | 1 | [6,531,762](vectors/79-1/6531762-7b46915403a1ce4c.txt) | — |
+| 78 | 79 | 1 | 2 | [6,426,674](vectors/79-1/6426674-0e49e86a7d4a3161.txt) | — |
+| 78 | 79 | 21 | 2 | [5,169,154](vectors/79-21/5169154-e11e5633ac8a2dd8.txt) | — |
 | 80 | 165 | 0 | 81 | [6,221,588](vectors/165-0/6221588-5054857697608eb7.txt) | — |
 | 80 | 200 | 0 | 81 | [6,196,578](vectors/200-0/6196578-68614a2b604f4bd4.txt) | — |
 | 80 | 220 | 0 | 85 | [4,964,701](vectors/220-0/4964701-6897114c2757e235.txt) | — |

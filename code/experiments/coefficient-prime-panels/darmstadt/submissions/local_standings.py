@@ -2,7 +2,7 @@
 from hall_assessment import display
 
 
-def add_local_standings(db, project, credited, classifications, native):
+def add_local_standings(db, project, credited, classifications, native, project_entrants):
     db.executescript("""
         CREATE TABLE local_candidates(
             hall TEXT, rank INTEGER, source_group TEXT, entry_id TEXT REFERENCES entries,
@@ -17,7 +17,9 @@ def add_local_standings(db, project, credited, classifications, native):
             classification TEXT,reason TEXT,source_receipt TEXT,source_sha TEXT,also_stock INTEGER NOT NULL);
         CREATE TABLE native_candidates(hall TEXT,rank INTEGER,source_group TEXT,entry_id TEXT REFERENCES entries,
             score INTEGER,attribution TEXT,method TEXT,PRIMARY KEY(hall,rank));
+        CREATE TABLE project_entrants(entrant TEXT PRIMARY KEY);
     """)
+    db.executemany('INSERT INTO project_entrants VALUES(?)', ((name,) for name in project_entrants))
     db.executemany('INSERT INTO method_credit VALUES(?,?,?,?,?,?)', (
         (c['entry_id'],c['classification'],c['reason'],c['source'],c['source_sha'],int(c['also_stock']))
         for c in classifications.values()))
@@ -84,10 +86,31 @@ def add_local_standings(db, project, credited, classifications, native):
                h.local_source AS hooiwagen_source, h.vector_file AS hooiwagen_vector_file,
                (h.local_index=p.idx AND h.local_seed=p.seed) AS hooiwagen_same_input
         FROM current_public_entries p LEFT JOIN hooiwagen_entries h USING(hall,rank)""")
+    db.execute("""CREATE VIEW posted_hooiwagen_leaders AS
+        SELECT p.hall,p.rank,p.public_entry_id,p.entrant,p.public_q,p.public_url
+        FROM current_public_entries p JOIN project_entrants USING(entrant)
+        JOIN method_credit c ON c.entry_id=p.public_entry_id
+        WHERE p.is_dimension_leader=1 AND c.classification='hooiwagen_method'""")
     db.execute("""CREATE VIEW dimension_standings AS
         SELECT d.*, h.local_entry_id AS hooiwagen_entry_id, h.local_q AS hooiwagen_q,
-               h.local_source AS hooiwagen_source, h.vector_file AS hooiwagen_vector_file
+               h.local_source AS hooiwagen_source, h.vector_file AS hooiwagen_vector_file,
+               EXISTS (SELECT 1 FROM posted_hooiwagen_leaders p
+                       WHERE p.hall=d.hall AND p.rank=d.rank) AS hooiwagen_leads_on_public_hall
         FROM dimension_opportunities d LEFT JOIN hooiwagen_entries h USING(hall,rank)""")
+    db.execute("""CREATE VIEW generator_standings AS
+        WITH verified AS (
+            SELECT u.*, row_number() OVER (
+                PARTITION BY u.hall,u.rank ORDER BY length(u.q),u.q,u.id
+            ) AS choice
+            FROM unlisted_local_results u JOIN entries e ON e.id=u.id
+            JOIN generator_samples g ON g.hnf_sha=e.hnf_sha
+            JOIN method_credit c ON c.entry_id=u.id
+            WHERE c.classification='hooiwagen_method'
+              AND NOT EXISTS (SELECT 1 FROM submission_events s WHERE s.entry_id=u.id)
+        )
+        SELECT g.*,v.id AS hooiwagen_entry_id,v.q AS hooiwagen_q,
+               v.idx AS hooiwagen_index,v.seed AS hooiwagen_seed,v.vector_file AS hooiwagen_vector_file
+        FROM generator_only_results g LEFT JOIN verified v ON v.hall=g.hall AND v.rank=g.rank AND v.choice=1""")
     for local_q, score, old_q, old_score in db.execute("""
             SELECT local_q,local_score,official_q,official_score FROM local_standings
             WHERE local_source IN ('project','public_derived')"""):

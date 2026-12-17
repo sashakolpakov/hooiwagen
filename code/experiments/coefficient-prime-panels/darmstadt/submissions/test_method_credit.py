@@ -1,0 +1,53 @@
+import json
+import unittest
+
+from method_credit import NATIVE, STOCK, RANK16_EVIDENCE, acquisition, classify_entries
+from registry import HOME, entry_id, load_rows, vecfile
+from verification import digest, parse_vector, vector_text, wire_bytes
+
+
+class MethodCreditTest(unittest.TestCase):
+    def test_rank16_credit_requires_membership_in_actual_shell(self):
+        raw = wire_bytes(HOME/'evidence'/(RANK16_EVIDENCE+'.gz'))
+        self.assertEqual(digest(raw), RANK16_EVIDENCE)
+        receipt = json.loads(raw)
+        verified = json.loads(receipt['files']['verified.json'])
+        words = json.loads(receipt['files']['signed-ball.json'])
+        self.assertEqual((len(words),len(set(map(tuple,words)))),(32,32))
+        ident = entry_id(verified['input_sha256'],digest(vector_text(words[0]).encode()))
+        c = classify_entries(HOME,only_ids=[ident])[ident]
+        self.assertEqual(c['classification'],NATIVE)
+        self.assertTrue(c['also_stock'])
+        row = dict(id=ident,rank=16,index=32,seed=0,q=verified['squared_minimum'],hnf_sha=verified['input_sha256'])
+        obs = dict(disposition='research',source_group='project',source=c['source'],source_sha=RANK16_EVIDENCE)
+        wrong = list(words[0]); wrong[0],wrong[1] = wrong[1],wrong[0]
+        self.assertNotIn(wrong,words)
+        with self.assertRaisesRegex(ValueError,'trial outputs'):
+            acquisition(HOME,row,obs,lambda _:receipt,wrong,{})
+
+    def test_stock_antipodes_in_single_entry_preflight(self):
+        rows = load_rows(HOME / 'catalog.jsonl')
+        by_id = {r['id']: r for r in rows}
+        # In each pair stock acquired one sign, and a documented method returned the opposite sign.
+        pairs = [
+            ('4ba59ebbfb2aafa9fb639c5ed9ca9ebdc95999d59a6b328a03ced63d397f5ccb',
+             '77c6434b63d78cb0f70b6507c06af146e50350dc9f9d231681f95f0293c3d4df'),
+            ('0dee2f977eaa703b0781a2ce6ca3c20f0347cf9731905d59ed39c5fdaa75eeeb',
+             '54402711c1f144a58fe26077a26c3f41195517772c93c2f0d0ba853db27f7a22'),
+        ]
+        for stock, method in pairs:
+            with self.subTest(entry=method):
+                words = [parse_vector((HOME / vecfile(by_id[k])).read_text()) for k in (stock, method)]
+                self.assertEqual(by_id[stock]['hnf_sha'], by_id[method]['hnf_sha'])
+                self.assertEqual(words[0], [-x for x in words[1]])
+                together = classify_entries(HOME, rows=rows, only_ids=[stock, method])
+                self.assertEqual(set(together), {stock, method})
+                self.assertEqual(together[stock]['classification'], STOCK)
+                self.assertEqual(together[method]['classification'], NATIVE)
+                self.assertTrue(together[stock]['also_stock'])
+                self.assertTrue(together[method]['also_stock'])
+                self.assertEqual(classify_entries(HOME, rows=rows, only_ids=[method]),
+                                 {method: together[method]})
+                # With only the method sign available, the signed receipt alone has no stock observation.
+                without_stock = [r for r in rows if r['id'] != stock]
+                self.assertFalse(classify_entries(HOME, rows=without_stock, only_ids=[method])[method]['also_stock'])

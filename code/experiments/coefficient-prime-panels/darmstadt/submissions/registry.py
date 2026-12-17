@@ -312,7 +312,7 @@ PRAGMA user_version = 1;
 """
 
 
-def make_database(home,rows,events,postings,captures,review):
+def make_database(home,rows,events,postings,captures,review,project_entrants):
     from credited_review import build, write_credited_archive
     from hall_assessment import add_assessment, csv_report, summary_report
     from local_standings import add_local_standings
@@ -368,12 +368,12 @@ def make_database(home,rows,events,postings,captures,review):
             credits = classify_entries(home, rows=rows, db=db)
             native = method_candidates(home, credits, db=db)
             db.row_factory = None
-            add_local_standings(db, review, credited_manifest['entries'], credits, native)
+            add_local_standings(db, review, credited_manifest['entries'], credits, native, project_entrants)
             local = csv_report(db, 'local_standings', 'rank DESC,hall')
             method_entries = csv_report(db, 'hooiwagen_entries', 'rank DESC,hall')
             dimensions = csv_report(db, 'dimension_standings', 'hall,rank')
             comparisons = csv_report(db, 'posting_standings', 'hall,position')
-            generated = csv_report(db, 'generator_only_results', 'rank DESC,hall')
+            generated = csv_report(db, 'generator_standings', 'rank DESC,hall')
             assessment = summary_report(db, captures)
             db.commit()
         finally:
@@ -621,7 +621,8 @@ def refresh(home):
             if e not in events:
                 events.append(e)
     atomic(home/EVENTS,row_bytes(events))
-    selected = selections(rows,json.loads((home/POLICY).read_text()))
+    policy = json.loads((home/POLICY).read_text())
+    selected = selections(rows,policy)
     data = []
     for r in selected:
         history = [e for e in events if e['id']==r['id'] and e['hall']=='Approx-SVP']
@@ -632,7 +633,7 @@ def refresh(home):
     export_kit(data,home/'ready',home/'Darmstadt-Approx-SVP.zip')
     pending = pending_review(home, rows, selected, captures, postings, events)
     export_review_kit(pending, home/'Darmstadt-Review.zip')
-    make_database(home,rows,events,postings,captures,pending)
+    make_database(home,rows,events,postings,captures,pending,policy.get('project_entrants', []))
     write_alternates(home)
     write_ties(home)
     report(home,rows,selected,events,postings)

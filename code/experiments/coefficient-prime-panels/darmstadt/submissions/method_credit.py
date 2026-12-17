@@ -9,16 +9,24 @@ from pathlib import Path
 import sqlite3
 
 from hall_assessment import display, provenance
-from registry import HOME, atomic, entry_id, load_rows, vecfile
-from verification import cyclotomic, digest, parse_vector, vector_text, wire_bytes
+from registry import HOME, atomic, entry_id, fixture, load_rows, vecfile
+from verification import Basis, cyclotomic, digest, parse_vector, vector_text, wire_bytes
 
 NATIVE = 'hooiwagen_method'
 STOCK = 'stock_baseline'
+METHOD_AND_STOCK = 'hooiwagen_method_and_stock'
 PROOF = 'proof_only'
 UNKNOWN = 'unresolved'
 PRIORITY = (NATIVE, STOCK, PROOF, UNKNOWN, 'public_derived', 'public_reference')
 
 ORBIT_FORMAT = 'hooiwagen.coefficient-orbit.result.v1'
+RANK16_FORMAT = 'hooiwagen.archived-rank16-replay.v1'
+RANK16_EVIDENCE = 'e78b7caa169a723e1489b21b4d0fc1655c91f1830aa5cd3955041413e467a5e2'
+ARCHIVED_PHASE_RECEIPTS = {
+    'd2cfdc9b84095f5c6120e980adf986b5bea756ff26e702cb425ee64687ed07b7',
+    '125087fc74d214da4a3371647ea9233751f8a4e454dfcce1d6f7445efc0648a6',
+    '25dc54117d846df5224334cf0bf234842df6dcb03503ea18f4c1e4253ef9fee8',
+}
 ORBIT_SOURCE = '51284fa44115bc21a8c9e3fd0d8e7d9b51b88a48018eeb41a8b28b359fa9e406'
 ORBIT_BUILDS = {
     '38a555c4fffbd0df9a9190545a07c1c2f1e6b75c85b45fe2e3852a82e4965d63',
@@ -100,6 +108,44 @@ def acquisition(home, row, obs, evidence, word, records):
     def matches(item):
         return isinstance(item, dict) and item.get('word') == word
 
+    if isinstance(receipt,dict) and receipt.get('format') == 'hooiwagen.archived-phase-return.v1':
+        if obs['source_sha'] not in ARCHIVED_PHASE_RECEIPTS:
+            raise ValueError('Unreviewed archived bank receipt')
+        if (any(receipt[k] != row[k] for k in ('rank','index','seed','hnf_sha'))
+                or receipt['output_word'] != word or receipt['output_id'] != row['id']
+                or receipt['output_q'] != q):
+            raise ValueError('Archived bank receipt belongs to a different signed result')
+        basis = Basis.read(wire_bytes(home / fixture(row['hnf_sha'])))
+        parent, literal = receipt['input_word'], receipt['literal_word']
+        input_q, _ = basis.verify(parent,receipt['input_q'])
+        basis.verify(literal,receipt['literal_q'])
+        check_signed_shift(row['index'],receipt['exponent'],parent,word)
+        matches_stock = word == literal or word == [-x for x in literal]
+        if q >= input_q or not receipt['exponent']:
+            return (STOCK if matches_stock else UNKNOWN), 'The recorded phase did not shorten its source row.'
+        reason = f"Phase {receipt['exponent']} shortened bank row {receipt['bank_row']} from {input_q} to {q}."
+        if matches_stock:
+            return METHOD_AND_STOCK, reason + f" Stock row {receipt['literal_row']} also returned this vector up to sign."
+        return NATIVE, reason
+
+    if isinstance(receipt,dict) and receipt.get('format') == RANK16_FORMAT:
+        if obs['source_sha'] != RANK16_EVIDENCE:
+            raise ValueError('Rank-16 shell receipt differs from the reviewed replay')
+        docs = receipt['files']
+        verified = json.loads(docs['verified.json'])
+        panel = json.loads(docs['panel.json'])
+        shell = json.loads(docs['signed-ball.json'])
+        shell_sha = digest(json.dumps(shell,separators=(',',':')).encode())
+        cold = [t for t in verified['cold_trials'] if t['arm']=='project']
+        complete = [t for t in panel['trials'] if t['task']=='complete_closed_ball']
+        if (row['hnf_sha'] != verified['input_sha256'] or panel['input_sha256'] != row['hnf_sha']
+                or (row['rank'],row['index'],row['seed']) != (16,32,0) or q != verified['squared_minimum']
+                or len(shell)!=32 or word not in shell or len(cold)!=3 or len(complete)!=6
+                or not all(t['shell_sha256']==shell_sha and t['shell_size']==len(shell) for t in cold)
+                or not all(t['status']=='complete' and t['ball_sha256']==shell_sha and t['population']==len(shell) for t in complete)
+                or {t['engine'] for t in complete} != {'project','fplll'}):
+            raise ValueError(f'Signed entry does not match the rank-16 trial outputs: {row["id"]}')
+        return METHOD_AND_STOCK, 'Member of the cold Hooiwagen signed shell (three matching digests); supplied-cap stock fplll also returned the full shell.'
     if '/archived-small-orbits/records/project-' in source and (not isinstance(receipt,dict) or receipt.get('format') != ORBIT_FORMAT):
         raise ValueError(f'Invalid archived orbit receipt format for {row["id"]}')
     if isinstance(receipt,dict) and (receipt.get('format') == ORBIT_FORMAT
@@ -248,19 +294,33 @@ def classify_entries(home, db=None, rows=None, only_ids=None):
         except (UnicodeDecodeError,json.JSONDecodeError):
             return None  # Includes literal signed output matrices.
 
-    results = {}
-    for ident in selected:
+    @lru_cache(maxsize=None)
+    def signed_credit(ident):
         r = records[ident]
         word = parse_vector((home/vecfile(r)).read_text())
         audits = []
         for o in r['observations']:
             label, reason = acquisition(home,r,o,evidence,word,records)
-            audits.append((PRIORITY.index(label),o['source'],label,reason,o))
-        _, _, label, reason, o = min(audits,key=lambda a:(a[0],a[1],a[3]))
-        results[r['id']] = dict(entry_id=r['id'],rank=r['rank'],idx=r['index'],seed=r['seed'],q=r['q'],
-                                classification=label,reason=reason,source=o['source'],source_sha=o['source_sha'],
-                                attribution=o['attribution'],also_stock=any(a[2]==STOCK for a in audits),
-                                vector_file=vecfile(r))
+            stock = label in (STOCK,METHOD_AND_STOCK)
+            if label == METHOD_AND_STOCK:
+                label = NATIVE
+            audits.append((PRIORITY.index(label),o['source'],label,reason,o,stock))
+        _, _, label, reason, o, _ = min(audits,key=lambda a:(a[0],a[1],a[3]))
+        credit = dict(entry_id=r['id'],rank=r['rank'],idx=r['index'],seed=r['seed'],q=r['q'],
+                      classification=label,reason=reason,source=o['source'],source_sha=o['source_sha'],
+                      attribution=o['attribution'],also_stock=any(a[5] for a in audits),
+                      vector_file=vecfile(r))
+        opposite_sha = digest(vector_text([-x for x in word]).encode())
+        return credit, entry_id(r['hnf_sha'],opposite_sha)
+
+    results = {}
+    for ident in selected:
+        credit, opposite = signed_credit(ident)
+        if not credit['also_stock'] and opposite in records:
+            opposite_credit, _ = signed_credit(opposite)
+            if opposite_credit['also_stock']:
+                credit = dict(credit, also_stock=True)
+        results[ident] = credit
     return results
 
 

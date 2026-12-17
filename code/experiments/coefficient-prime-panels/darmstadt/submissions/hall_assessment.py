@@ -279,6 +279,16 @@ def summary_report(db, captures):
                   'Each row identifies the official entrant and the credit for the local result. '
                   '[Public-vector source credits and review files](Darmstadt-Credited-Review.zip) · '
                   '[Alternate inputs for existing slots](ALTERNATE-INPUTS.csv)'])
+    published, overlap, covered, slot_count = db.execute("""
+        SELECT sum(hooiwagen_leads_on_public_hall),
+               sum(hooiwagen_leads_on_public_hall AND hooiwagen_entry_id IS NOT NULL),
+               sum(hooiwagen_leads_on_public_hall OR hooiwagen_entry_id IS NOT NULL), count(*)
+        FROM dimension_standings""").fetchone()
+    if published:
+        lines.extend(['', f'Project entrants already lead **{published}** slots on the official halls. '
+                      f'The pending list improves **{overlap}** of those existing leads. '
+                      f'Together, posted leads and pending results cover **{covered} of {slot_count} slots**. '
+                      'The dimension sheet identifies each published project lead.'])
     ties = list(db.execute("""
         SELECT hall,rank FROM hall_dimensions WHERE source_group='public_derived'
         AND verdict='shorter, display tied' ORDER BY hall,rank"""))
