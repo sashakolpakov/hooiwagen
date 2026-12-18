@@ -1021,6 +1021,37 @@ precision increased. Independent integer replay verified the induced
 lifted transform determinant one. Preparation from the Gaussian
 triangle took 51.40 CPU seconds on one Ubuntu worker. The shortest
 prepared row had squared norm 91,564,974,669, above the organizer
-Approx cutoff 68,689,108,089. Short-vector extraction is a separate
-measured stage.
+Approx cutoff 68,689,108,089.
 [Preparation and verification receipts](../../../evidence/0cf89079a548e62723572cb2cd2aa7bbd4f76cf2077de5099f0804ca7503dd36.gz)
+
+In a separate readout, two projected tours each at widths 56 and 72
+completed on this Gaussian-prepared frame. Width 88 reached the wall
+guard. The best verified squared norm was 3,963,083,103, an 11.37%
+decrease from 4,471,444,883 in the direct cold Hooiwagen run on the
+same original input. The respective named CPU costs to those words
+were 681.89 and 680.76 seconds. The readouts used the same physical
+metric, ascending window order and per-window allowance. Their wall
+guards cut off different widths. Both words meet the organizer Approx
+bound, and both exceed the smaller rank-256 replacement cutoff
+284,512,556. The signed readback covers all 63 callbacks on the
+Gaussian-prepared arm.
+[Readout comparison and exact signed verification](../../../evidence/4c13a903631d99cf345e5782effb8c2cef720b323bb9c001bd4591660ef4464b.gz)
+
+### Rank-84 seed selection and retained basis
+
+The exact organizer determinants of 32 consecutive seeds on index
+129 leave 19 nonempty bands for a strict Approx replacement. A frozen
+schedule tested six of the widest and six median bands. Both finished
+the same four-width search. The widest group's best squared grade was
+6,692,063 and the median group's best was 6,453,892, against the
+replacement cutoff 6,049,140. The determinant rules out the 13 empty
+bands. Both tested cohorts missed the target.
+
+The original width-78 continuation on seed 133 used a terminal
+width-66 frame whose shortest row had squared norm 7,291,246.
+The recorded width-66 frame contained the shorter 6,453,892 word.
+Starting from that exact frame, two width-84 tours visited 31,846,216
+nodes in 22.78 CPU seconds and retained the word through the terminal
+basis. The scheduled search returned no qualifier. The two frames
+were checked against the original HNF and had determinant (P).
+[Selector replay and retained-frame trial](../../../evidence/65b866fcd35828c395d61606cc13696c5785463f4309270c04f548cd085bf825.gz)
