@@ -642,6 +642,14 @@ minimum. The proof belongs in the minimum database, with the existing
 Hall witness retained.
 [Exact original-HNF readback](../../../evidence/176cf1e8291e527aaaff6bffab53d73280fb7c0a47e7275d3546118da75d3904.gz)
 
+The same minimum snapshot has 33 certified inputs at dimensions
+offered or previously posted by the challenge. Nine of those
+inputs have certified minima above their own integer SVP cutoff.
+They rule out an SVP entry on the named fixtures. This archive
+includes related conductor presentations and was selected for
+available proofs.
+[Certified original minima](../../../certified-minima.sqlite3)
+
 The matched width-92 trials on rank 166, index 167, seed zero used the same
 paid physical basis and changed only the projection metric. Both observed
 the same signed word of squared length 58,706,550 at the first insertion.
@@ -738,6 +746,18 @@ correlation priced 892,773 nonzero signed relative pairs from the
 Every phase of those pairs has squared norm at least
 298,418,351,741,374. The readout took 1.506 CPU seconds.
 [Exact pair scan and scope](../../../evidence/a8166f4f4b6a65dedab58eadfb15e7d3dae595857c9645408e7c292d0c164ef9.gz)
+
+The matched rank-508 pilot adds 32 original directions to a paid
+304-row frame. Both width-88 arms used exactly 400 million visits
+and returned the same best signed squared grade of
+38,080,526,707,760. The ascending visits in both arms used the same
+167 window starts and reached only row 254 directly. Exact transforms
+show that nine terminal rows in this prefix nevertheless use new
+directions. The best word still comes from the old span. The
+experiment measures indirect exposure under an ascending cap. A
+spread-order follow-up makes a full tail window the second visit.
+[Matched clock and signed grades](../../../evidence/fbabb25d723976f6448cbcc6d61639034cadab41c98b76aa222f2b2f0cbb4cd0.gz) ·
+[Exact exposed-prefix audit](../../../evidence/46306ecab40ee376772cca76f52e8e0e334e75da02fc437f3400951a55644c43.gz)
 
 Prime-conductor phase scoring now uses the redundant coefficient cycle
 of length $p$. If the omitted coefficient is $x$, the physical squared

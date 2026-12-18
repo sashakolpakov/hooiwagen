@@ -309,3 +309,17 @@ the row update on the guarded frame. The outcome of a full restart
 using the fallback is measured separately.
 [Native fallback](../../../evidence/60cf961c8c970125e0694fc5576b1c3c845491e3cb32d7f03584f4ce37ca47a7.gz) ·
 [Independent row checks](../../../evidence/ad7f78fe4e35c85384a094bb229f1b97bd18b5322f1a9218f7f73abbd564a93b.gz)
+
+Starting from the same exact head-48 frame and the same weight,
+the coupled worker passed the prior 2,048-swap guard. It accepted
+31 exact coupled row updates and completed the 4,096-swap budget.
+The native worker used 528.72 CPU seconds, with 1,061.70 process
+CPU seconds including the exact frame checks. The returned frame
+still spans the original 604-coordinate lattice. Its smallest
+ordinary basis-row grade increased from 1,221 to 1,357 bits.
+The squared grade in the weighted metric also increased, with
+base-two logarithm 104.79 versus 220.37. The earlier frame remains
+the shorter-word source. The new checkpoint demonstrates recovery
+for the arithmetic guard on this trajectory.
+[Matched restart receipt](../../../evidence/dcab0a7fd739a14e45340422abb602d2aeb7432ca9bacc968c3fd7b1411abbd7.gz) ·
+[Exact recovery trace](../../../evidence/e97cc1a7d5aa9dbdcd6e0e324207ab059496da4a6e43e81d2222f58691d27bdc.gz)
