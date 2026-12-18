@@ -48,7 +48,7 @@ def _validated_entry(row, rank, index, seed, filename):
     vector_bytes = vector_text.encode("ascii")
     entry = {key: row[key] for key in ("id", "hnf_sha", "method", "ideal_use",
                                          "note", "link", "attribution")}
-    for key in ("novelty", "source_sha", "organizer_status", "comparison"):
+    for key in ("novelty", "source_sha", "organizer_status", "comparison", "submission_timing_sha", "repository_url"):
         if row.get(key):
             entry[key] = row[key]
     vector_hash = sha256(vector_bytes).digest()

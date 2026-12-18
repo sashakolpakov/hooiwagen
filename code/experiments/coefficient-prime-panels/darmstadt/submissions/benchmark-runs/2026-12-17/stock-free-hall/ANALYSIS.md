@@ -1227,6 +1227,25 @@ four-coefficient row change at the signed 58-bit bound. They
 preserved the checked checkpoint and returned no signed word.
 [Independent continuation replay and timing](../../../evidence/4f735ff7603ad60f0793dbb4521b7cbcf97b61720c71a0c3b64deb7e4779a0b8.gz)
 
+Replacing the four-coefficient integer row storage with GMP
+replayed the blocked trial at 2,077 bits. The first recovered
+shear had a coefficient of −307,276,630,783,891,068, beyond the
+earlier magnitude bound of 288,230,376,151,711,744. Exact replay
+checked the literal rows and the determinant-one change. From the
+migrated checkpoint a separate 1,244.07 CPU-second continuation
+accepted 2,382 bits before the wall guard. Floating-quotient
+refreshes occurred within this successful continuation. This
+preparation remains short of zero shift.
+[Exact GMP shear and migration](../../../evidence/bbc559cc4680226ea1529884c9c39cca8ed6efb70bdb42ad540527e88da0a75d.gz) · [Independent 2,382-bit receipt](../../../evidence/ebef890b0303c4bb7e18f7d944f5fa1055e66e5c60be111427a3b10d54ada4b9.gz)
+
+On the full 1,024-coordinate frame, the exact 1,278-bit checkpoint
+cost 1,658.70 CPU seconds. Its first continuation advanced to
+1,773 bits in 1,899.77 additional CPU seconds. Independent
+verification proved the full transform had determinant one and
+checked the lift of all 1,024 organizer rows. Both runs stopped
+with positive shift and no signed Hall word.
+[First full-frame checkpoint](../../../evidence/5f88f21858e27f00cc45867163975e5a10bcc050053e070eaad1957c4c4719a6.gz) · [Full-frame continuation and exact lift](../../../evidence/f23939ebb662538835dcee1dd8758b72796acee37eb835f3f7139e0fe8c41aa5.gz)
+
 ### Rank-84 seed selection and retained basis
 
 The exact organizer determinants of 32 consecutive seeds on index
@@ -1328,6 +1347,28 @@ transform and checked the literal lift of all 672 original rows.
 Full precision is 1,161 bits. The clock ends at the preparation
 guard with zero signed Hall words.
 [Rank-672 stopped carry](../../../evidence/3a181efc7da1775bbb3d48a26d91c0353637d432400d552048bbd4aa793c701d.gz)
+
+Two continuations took 1,093.17 and 353.91 more CPU seconds,
+moving the checkpoint to 1,106 bits and then full precision.
+An independent determinant calculation and literal HNF read
+verified all 672 terminal rows. The shortest basis row in that
+frame has squared norm 4,499,475,099,219,028,458. The width-48
+physical run and exact phase checks lowered it to
+86,275,192,347,290,527 in 559.99 case CPU seconds. The complete
+all-callback readback priced 22,148 phases and confirmed that
+score. It is above the organizer Approx cutoff of 473,021,280,325.
+[Intermediate carry](../../../evidence/4c40e273a265da19e35ec2a718b7321d94bdfca7a64014ec8ecdebf0f1aaacf8.gz) · [Completed determinant and basis row](../../../evidence/4dafc7456865b22ee39923e90d1aa81d72f1f6468d57c6f3d4646660c11a74f6.gz) · [Physical run and exact phase receipts](../../../evidence/9554a66a3f123ea6fff8fb30dd737b04fb0256053ce589fd8d73096ebbeca897.gz)
+
+Restricting the degree-six chart to 80 of its 112 relative
+directions gives a 480-dimensional section. If \(E\) is the
+original embedding matrix for the chosen directions, its
+Euclidean squared covolume is \(P^2\det(EE^{\mathsf T})\).
+The triangular ideal chart contributes the factor \(P\) to
+covolume and the rectangular embedding contributes the square
+root of its Gram determinant. The exact bound for this section
+is 16,113,782,580, about 29 times below the organizer cutoff.
+The 21 tested Gram determinants took 21.50 CPU seconds.
+[Supported-section geometry and fixed choices](../../../evidence/c24850036eb04ca3fefa05abea9cbf953d7cea3c7fc3ef403ce2fed2b8a54e43.gz)
 
 ### Fresh rank-82 inputs after a retained-frame stall
 

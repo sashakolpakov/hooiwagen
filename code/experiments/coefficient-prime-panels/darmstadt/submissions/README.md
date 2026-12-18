@@ -41,12 +41,27 @@ The [stock-free hall runs](benchmark-runs/2026-12-17/stock-free-hall/README.md) 
 
 The historical view `local_standings` selects one result per hall and dimension under the earlier method-credit rules. Those rules include Hooiwagen readouts on stock-prepared bases and verified transformations of published vectors. The [method evidence](method-credit.csv) records the reason for each vector’s classification. The entry list marks `also_stock` when stock provenance is documented for either sign of the vector on the same input. Each standings row retains the official leader and exact squared length. For results from published vectors, `candidate_donors` identifies the original entrant, signed source and archived posting. Stock-only results remain in `all_run_standings`. The alternate-input CSV records substitutes for slots in that historical comparison.
 
-This query returns the current end-to-end review queue in descending rank.
+The end-to-end review queue includes a copy-ready submission comment in
+[STRICT-CAMPAIGN.csv](STRICT-CAMPAIGN.csv) and both review exports. It keeps
+the reviewed method description, adds the Hooiwagen repository link, and
+uses measured CPU and elapsed time when a benchmark receipt matches the
+reviewed source or supporting evidence on the same HNF. The comment
+describes the recorded clock scope. The submission timing SHA links to
+the original benchmark trial. A reviewed note can carry separate timings
+for preparation and the stage where the word was found.
 
 ```sql
-SELECT hall, rank, idx, seed, q, score, comparison, vector_file
-FROM strict_pending ORDER BY rank DESC, hall;
+SELECT hall, rank, idx, seed, q, score, vector_file, submission_comment
+FROM strict_submission_comments ORDER BY rank DESC, hall;
 ```
+
+[Certified cutoff comments](CERTIFIED-CUTOFF-COMMENTS.csv) lists the exact
+organizer inputs where a certified minimum exceeds a hall cutoff. Each
+row records the squared cutoff, the certified squared minimum, the gap,
+and the proof record. The Hall registry reads the separate
+certified-minima SQLite index when it rebuilds. If a reviewed vector
+qualifies for the other hall on that same input, its submission comment
+includes the cutoff finding.
 
 [Whole-list assessment](WHOLE-LIST.md) · [One row per public posting](ALL-POSTINGS.csv) · [Vacancies, leaders and candidates by dimension](HALL-DIMENSIONS.csv) · [SQLite database](entries.sqlite3)
 

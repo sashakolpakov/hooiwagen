@@ -28,7 +28,7 @@ Squared norm: 165120493206    Squared Approx cutoff: 182949107659    Length: 406
 Uses the structure of ideal lattices: yes
 Method: Exact original-HNF extension, Hooiwagen rectangular width-112 tours and signed prime-cycle grading
 Attribution: Hooiwagen
-Organizer note: Hooiwagen rectangular width-112 reduction on a rank-312 head from the original organizer lattice, with exact cyclic phase grading. Squared norm 165120493206. First observed at 113.759 native CPU seconds after 10.850 CPU seconds of current preparation and prior recorded source work of 4964.525 CPU seconds. Used ideal structure and stock-free reduction throughout.
+Organizer note: Hooiwagen rectangular width-112 reduction on a rank-312 head from the original organizer lattice, with exact cyclic phase grading. Squared norm 165120493206. First observed at 113.759 native CPU seconds after 10.850 CPU seconds of current preparation and prior recorded source work of 4964.525 CPU seconds. Used ideal structure and stock-free reduction throughout. Hooiwagen repository https://github.com/sashakolpakov/hooiwagen
 Reference: https://github.com/sashakolpakov/hooiwagen
 
 Rank 408 — rank-408_index-409_seed-0.txt
@@ -39,7 +39,7 @@ Squared norm: 165826467447    Squared Approx cutoff: 174252958096    Length: 407
 Uses the structure of ideal lattices: yes
 Method: Hooiwagen projected tours with exact cyclic phase selection
 Attribution: Hooiwagen project
-Organizer note: Hooiwagen project. Exact original-HNF basis preparation and projected tours through width 88, followed by exact cyclic phase selection on the retained signed word. Raw squared norm 166077318759 and final squared norm 165826467447. The phase scan took 0.000170 CPU seconds, separately from acquisition.
+Organizer note: Hooiwagen project. Exact original-HNF basis preparation and projected tours through width 88, followed by exact cyclic phase selection on the retained signed word. Raw squared norm 166077318759 and final squared norm 165826467447. The phase scan took 0.000170 CPU seconds, separately from acquisition. Recorded timing was 308.90 CPU seconds and 668.34 seconds elapsed. Projected tours through an exactly checked qualifying snapshot. Hooiwagen repository https://github.com/sashakolpakov/hooiwagen
 Reference: https://github.com/sashakolpakov/hooiwagen
 
 Rank 396 — rank-396_index-397_seed-0.txt
@@ -50,7 +50,7 @@ Squared norm: 158255672928    Squared Approx cutoff: 163991127822    Length: 397
 Uses the structure of ideal lattices: yes
 Method: Hooiwagen exact original-hnf preparation, 128-row section chosen by its certified gram determinant, and hooiwagen projected tours with exact cyclic phase selection
 Attribution: Hooiwagen project
-Organizer note: Hooiwagen project. Exact original-HNF preparation, 128-row section chosen by its certified Gram determinant, and Hooiwagen projected tours with exact cyclic phase selection from the original organizer HNF. Final search stage 0.959 CPU seconds. Squared norm 158255672928. This vector meets the organizer cutoff.
+Organizer note: Hooiwagen project. Exact original-HNF preparation, 128-row section chosen by its certified Gram determinant, and Hooiwagen projected tours with exact cyclic phase selection from the original organizer HNF. Final recorded stage 0.959 CPU seconds. Squared norm 158255672928. This vector meets the organizer cutoff. Recorded timing was 0.96 CPU seconds and 2.45 seconds elapsed. Basis refinement and phase search. Hooiwagen repository https://github.com/sashakolpakov/hooiwagen
 Reference: https://github.com/sashakolpakov/hooiwagen
 
 Rank 384 — rank-384_index-485_seed-0.txt
@@ -61,7 +61,7 @@ Squared norm: 148223604100    Squared Approx cutoff: 154172951052    Length: 384
 Uses the structure of ideal lattices: yes
 Method: Hooiwagen exact original-hnf prefix preparation, projected block tours, and retained intermediate physical output
 Attribution: Hooiwagen project
-Organizer note: Hooiwagen project. Exact original-HNF prefix preparation, projected block tours, and retained intermediate physical output from the original organizer HNF. Final search stage 244.110 CPU seconds. Squared norm 148223604100. This vector meets the organizer cutoff.
+Organizer note: Hooiwagen project. Exact original-HNF prefix preparation, projected block tours, and retained intermediate physical output from the original organizer HNF. Final search stage 244.110 CPU seconds. Squared norm 148223604100. This vector meets the organizer cutoff. Recorded timing was 244.11 CPU seconds and 626.91 seconds elapsed. Projected tours through an exactly checked qualifying snapshot. Hooiwagen repository https://github.com/sashakolpakov/hooiwagen
 Reference: https://github.com/sashakolpakov/hooiwagen
 
 Rank 382 — rank-382_index-383_seed-0.txt
@@ -72,7 +72,7 @@ Squared norm: 152539995473    Squared Approx cutoff: 152919286782    Length: 390
 Uses the structure of ideal lattices: yes
 Method: Hooiwagen exact original-hnf prefix preparation, projected block tours, and retained intermediate physical output
 Attribution: Hooiwagen project
-Organizer note: Hooiwagen project. Exact original-HNF prefix preparation, projected block tours, and retained intermediate physical output from the original organizer HNF. Final search stage 40.220 CPU seconds. Squared norm 152539995473. This vector meets the organizer cutoff.
+Organizer note: Hooiwagen project. Exact original-HNF prefix preparation, projected block tours, and retained intermediate physical output from the original organizer HNF. Final search stage 40.220 CPU seconds. Squared norm 152539995473. This vector meets the organizer cutoff. Recorded timing was 40.22 CPU seconds and 82.03 seconds elapsed. Projected tours through an exactly checked qualifying snapshot. Hooiwagen repository https://github.com/sashakolpakov/hooiwagen
 Reference: https://github.com/sashakolpakov/hooiwagen
 
 Rank 380 — rank-380_index-573_seed-0.txt
@@ -83,7 +83,7 @@ Squared norm: 141492654430    Squared Approx cutoff: 151242873387    Length: 376
 Uses the structure of ideal lattices: yes
 Method: Hooiwagen exact original-hnf prefix preparation, projected block tours, and retained intermediate physical output
 Attribution: Hooiwagen project
-Organizer note: Hooiwagen project. Exact original-HNF prefix preparation, projected block tours, and retained intermediate physical output from the original organizer HNF. Final search stage 54.348 CPU seconds. Squared norm 141492654430. This vector meets the organizer cutoff.
+Organizer note: Hooiwagen project. Exact original-HNF prefix preparation, projected block tours, and retained intermediate physical output from the original organizer HNF. Final search stage 54.348 CPU seconds. Squared norm 141492654430. This vector meets the organizer cutoff. Recorded timing was 54.35 CPU seconds and 92.93 seconds elapsed. Projected tours through an exactly checked qualifying snapshot. Hooiwagen repository https://github.com/sashakolpakov/hooiwagen
 Reference: https://github.com/sashakolpakov/hooiwagen
 
 Rank 378 — rank-378_index-379_seed-0.txt
@@ -94,7 +94,7 @@ Squared norm: 147877203918    Squared Approx cutoff: 149510185068    Length: 384
 Uses the structure of ideal lattices: yes
 Method: Hooiwagen exact original-hnf prefix preparation, projected block tours, and retained intermediate physical output
 Attribution: Hooiwagen project
-Organizer note: Hooiwagen project. Exact original-HNF prefix preparation, projected block tours, and retained intermediate physical output from the original organizer HNF. Final search stage 227.537 CPU seconds. Squared norm 147877203918. This vector meets the organizer cutoff.
+Organizer note: Hooiwagen project. Exact original-HNF prefix preparation, projected block tours, and retained intermediate physical output from the original organizer HNF. Final search stage 227.537 CPU seconds. Squared norm 147877203918. This vector meets the organizer cutoff. Recorded timing was 227.54 CPU seconds and 561.86 seconds elapsed. Projected tours through an exactly checked qualifying snapshot. Hooiwagen repository https://github.com/sashakolpakov/hooiwagen
 Reference: https://github.com/sashakolpakov/hooiwagen
 
 Rank 368 — rank-368_index-705_seed-0.txt
@@ -105,7 +105,7 @@ Squared norm: 130014504433    Squared Approx cutoff: 141981101313    Length: 360
 Uses the structure of ideal lattices: yes
 Method: Hooiwagen exact hnf prefix extension, projected block tours, and retained intermediate physical output
 Attribution: Hooiwagen project
-Organizer note: Hooiwagen project. Exact HNF prefix extension, projected block tours, and retained intermediate physical output from the original organizer HNF. Final search stage 88.599 CPU seconds. Squared norm 130014504433. This vector meets the organizer cutoff.
+Organizer note: Hooiwagen project. Exact HNF prefix extension, projected block tours, and retained intermediate physical output from the original organizer HNF. Final search stage 88.599 CPU seconds. Squared norm 130014504433. This vector meets the organizer cutoff. Recorded timing was 88.60 CPU seconds and 197.98 seconds elapsed. Projected tours through an exactly checked qualifying snapshot. Hooiwagen repository https://github.com/sashakolpakov/hooiwagen
 Reference: https://github.com/sashakolpakov/hooiwagen
 
 Rank 366 — rank-366_index-367_seed-0.txt
@@ -116,7 +116,7 @@ Squared norm: 131094452048    Squared Approx cutoff: 140460566361    Length: 362
 Uses the structure of ideal lattices: yes
 Method: Hooiwagen exact original-hnf prefix preparation, projected block tours, and retained intermediate physical output
 Attribution: Hooiwagen project
-Organizer note: Hooiwagen project. Exact original-HNF prefix preparation, projected block tours, and retained intermediate physical output from the original organizer HNF. Final search stage 59.253 CPU seconds. Squared norm 131094452048. This vector meets the organizer cutoff.
+Organizer note: Hooiwagen project. Exact original-HNF prefix preparation, projected block tours, and retained intermediate physical output from the original organizer HNF. Final search stage 59.253 CPU seconds. Squared norm 131094452048. This vector meets the organizer cutoff. Recorded timing was 59.25 CPU seconds and 127.31 seconds elapsed. Projected tours with retained physical words and terminal comparison. Hooiwagen repository https://github.com/sashakolpakov/hooiwagen
 Reference: https://github.com/sashakolpakov/hooiwagen
 
 Rank 358 — rank-358_index-359_seed-0.txt
@@ -127,7 +127,7 @@ Squared norm: 90734089261    Squared Approx cutoff: 134261002445    Length: 3012
 Uses the structure of ideal lattices: yes
 Method: Hooiwagen exact original-hnf prefix preparation, projected block tours, and retained intermediate physical output
 Attribution: Hooiwagen project
-Organizer note: Hooiwagen project. Exact original-HNF prefix preparation, projected block tours, and retained intermediate physical output from the original organizer HNF. Final search stage 58.877 CPU seconds. Squared norm 90734089261. This vector meets the organizer cutoff.
+Organizer note: Hooiwagen project. Exact original-HNF prefix preparation, projected block tours, and retained intermediate physical output from the original organizer HNF. Final search stage 58.877 CPU seconds. Squared norm 90734089261. This vector meets the organizer cutoff. Recorded timing was 58.88 CPU seconds and 121.95 seconds elapsed. Projected tours with retained physical words and terminal comparison. Hooiwagen repository https://github.com/sashakolpakov/hooiwagen
 Reference: https://github.com/sashakolpakov/hooiwagen
 
 Rank 356 — rank-356_index-537_seed-0.txt
@@ -138,7 +138,7 @@ Squared norm: 127983758168    Squared Approx cutoff: 132708302918    Length: 357
 Uses the structure of ideal lattices: yes
 Method: Hooiwagen integral gram preparation, projected block reduction by integral row insertion, and exact physical row grading
 Attribution: Hooiwagen project
-Organizer note: Hooiwagen project. Integral Gram preparation, projected block reduction by integral row insertion, and exact physical row grading from the original organizer HNF. Final search stage 66.617 CPU seconds. Squared norm 127983758168. This vector meets the organizer cutoff.
+Organizer note: Hooiwagen project. Integral Gram preparation, projected block reduction by integral row insertion, and exact physical row grading from the original organizer HNF. Final recorded stage 66.617 CPU seconds. Squared norm 127983758168. This vector meets the organizer cutoff. Recorded timing was 66.62 CPU seconds and 147.48 seconds elapsed. Basis refinement and raw-row checks. Hooiwagen repository https://github.com/sashakolpakov/hooiwagen
 Reference: https://github.com/sashakolpakov/hooiwagen
 
 Rank 352 — rank-352_index-353_seed-0.txt
@@ -149,7 +149,7 @@ Squared norm: 91162723313    Squared Approx cutoff: 129796705046    Length: 3019
 Uses the structure of ideal lattices: yes
 Method: Hooiwagen exact original-hnf prefix preparation, projected block tours, and retained intermediate physical output
 Attribution: Hooiwagen project
-Organizer note: Hooiwagen project. Exact original-HNF prefix preparation, projected block tours, and retained intermediate physical output from the original organizer HNF. Final search stage 54.502 CPU seconds. Squared norm 91162723313. This vector meets the organizer cutoff.
+Organizer note: Hooiwagen project. Exact original-HNF prefix preparation, projected block tours, and retained intermediate physical output from the original organizer HNF. Final search stage 54.502 CPU seconds. Squared norm 91162723313. This vector meets the organizer cutoff. Recorded timing was 54.50 CPU seconds and 98.96 seconds elapsed. Projected tours with retained physical words and terminal comparison. Hooiwagen repository https://github.com/sashakolpakov/hooiwagen
 Reference: https://github.com/sashakolpakov/hooiwagen
 
 Rank 348 — rank-348_index-349_seed-0.txt
@@ -160,7 +160,7 @@ Squared norm: 94082007191    Squared Approx cutoff: 126563606025    Length: 3067
 Uses the structure of ideal lattices: yes
 Method: Hooiwagen integral gram preparation, projected block reduction by integral row insertion, and exact physical row grading
 Attribution: Hooiwagen project
-Organizer note: Hooiwagen project. Integral Gram preparation, projected block reduction by integral row insertion, and exact physical row grading from the original organizer HNF. Final search stage 67.807 CPU seconds. Squared norm 94082007191. This vector meets the organizer cutoff.
+Organizer note: Hooiwagen project. Integral Gram preparation, projected block reduction by integral row insertion, and exact physical row grading from the original organizer HNF. Final recorded stage 67.807 CPU seconds. Squared norm 94082007191. This vector meets the organizer cutoff. Recorded timing was 67.81 CPU seconds and 153.50 seconds elapsed. Basis refinement and raw-row checks. Hooiwagen repository https://github.com/sashakolpakov/hooiwagen
 Reference: https://github.com/sashakolpakov/hooiwagen
 
 Rank 346 — rank-346_index-347_seed-0.txt
@@ -171,7 +171,7 @@ Squared norm: 118148795770    Squared Approx cutoff: 125321425997    Length: 343
 Uses the structure of ideal lattices: yes
 Method: Hooiwagen exact original-hnf prefix preparation, projected block tours, and retained intermediate physical output
 Attribution: Hooiwagen project
-Organizer note: Hooiwagen project. Exact original-HNF prefix preparation, projected block tours, and retained intermediate physical output from the original organizer HNF. Final search stage 4.286 CPU seconds. Squared norm 118148795770. This vector meets the organizer cutoff.
+Organizer note: Hooiwagen project. Exact original-HNF prefix preparation, projected block tours, and retained intermediate physical output from the original organizer HNF. Final search stage 4.286 CPU seconds. Squared norm 118148795770. This vector meets the organizer cutoff. Recorded timing was 4.29 CPU seconds and 9.37 seconds elapsed. Projected tours through an exactly checked qualifying snapshot. Hooiwagen repository https://github.com/sashakolpakov/hooiwagen
 Reference: https://github.com/sashakolpakov/hooiwagen
 
 Rank 344 — rank-344_index-519_seed-0.txt
@@ -182,7 +182,7 @@ Squared norm: 73738582107    Squared Approx cutoff: 123866644974    Length: 2715
 Uses the structure of ideal lattices: yes
 Method: Hooiwagen exact hnf prefix extension from 260 to 272 coordinates, projected block tours, and retained intermediate physical output
 Attribution: Hooiwagen project
-Organizer note: Hooiwagen project. Exact HNF prefix extension from 260 to 272 coordinates, projected block tours, and retained intermediate physical output from the original organizer HNF. Final search stage 66.086 CPU seconds. Squared norm 73738582107. This vector meets the organizer cutoff.
+Organizer note: Hooiwagen project. Exact HNF prefix extension from 260 to 272 coordinates, projected block tours, and retained intermediate physical output from the original organizer HNF. Final search stage 66.086 CPU seconds. Squared norm 73738582107. This vector meets the organizer cutoff. Recorded timing was 66.09 CPU seconds and 123.46 seconds elapsed. Projected tours with retained physical words and terminal comparison. Hooiwagen repository https://github.com/sashakolpakov/hooiwagen
 Reference: https://github.com/sashakolpakov/hooiwagen
 
 Rank 342 — rank-342_index-361_seed-0.txt
@@ -193,7 +193,7 @@ Squared norm: 76324354398    Squared Approx cutoff: 122570902094    Length: 2762
 Uses the structure of ideal lattices: yes
 Method: Hooiwagen exact original-hnf prefix preparation, projected block tours, and retained intermediate physical output
 Attribution: Hooiwagen project
-Organizer note: Hooiwagen project. Exact original-HNF prefix preparation, projected block tours, and retained intermediate physical output from the original organizer HNF. Final search stage 65.605 CPU seconds. Squared norm 76324354398. This vector meets the organizer cutoff.
+Organizer note: Hooiwagen project. Exact original-HNF prefix preparation, projected block tours, and retained intermediate physical output from the original organizer HNF. Final search stage 65.605 CPU seconds. Squared norm 76324354398. This vector meets the organizer cutoff. Recorded timing was 65.60 CPU seconds and 135.74 seconds elapsed. Projected tours with retained physical words and terminal comparison. Hooiwagen repository https://github.com/sashakolpakov/hooiwagen
 Reference: https://github.com/sashakolpakov/hooiwagen
 
 Rank 332 — rank-332_index-501_seed-0.txt
@@ -204,7 +204,7 @@ Squared norm: 84959992689    Squared Approx cutoff: 115561447123    Length: 2914
 Uses the structure of ideal lattices: yes
 Method: Hooiwagen exact original-hnf prefix preparation, projected block tours, and retained intermediate physical output
 Attribution: Hooiwagen project
-Organizer note: Hooiwagen project. Exact original-HNF prefix preparation, projected block tours, and retained intermediate physical output from the original organizer HNF. Final search stage 76.161 CPU seconds. Squared norm 84959992689. This vector meets the organizer cutoff.
+Organizer note: Hooiwagen project. Exact original-HNF prefix preparation, projected block tours, and retained intermediate physical output from the original organizer HNF. Final search stage 76.161 CPU seconds. Squared norm 84959992689. This vector meets the organizer cutoff. Recorded timing was 76.16 CPU seconds and 181.48 seconds elapsed. Projected tours with retained physical words and terminal comparison. Hooiwagen repository https://github.com/sashakolpakov/hooiwagen
 Reference: https://github.com/sashakolpakov/hooiwagen
 
 Rank 330 — rank-330_index-331_seed-0.txt
@@ -215,7 +215,7 @@ Squared norm: 47586912942    Squared Approx cutoff: 114013652071    Length: 2181
 Uses the structure of ideal lattices: yes
 Method: Hooiwagen hooiwagen streamed exact gram prefix preparation, projected block tours, and retained intermediate physical output
 Attribution: Hooiwagen project
-Organizer note: Hooiwagen project. Hooiwagen streamed exact Gram prefix preparation, projected block tours, and retained intermediate physical output from the original organizer HNF. Final search stage 93.548 CPU seconds. Squared norm 47586912942. This vector meets the organizer cutoff.
+Organizer note: Hooiwagen project. Hooiwagen streamed exact Gram prefix preparation, projected block tours, and retained intermediate physical output from the original organizer HNF. Final search stage 93.548 CPU seconds. Squared norm 47586912942. This vector meets the organizer cutoff. Recorded timing was 93.55 CPU seconds and 218.98 seconds elapsed. Projected tours with retained physical words and terminal comparison. Hooiwagen repository https://github.com/sashakolpakov/hooiwagen
 Reference: https://github.com/sashakolpakov/hooiwagen
 
 Rank 328 — rank-328_index-664_seed-0.txt
@@ -226,7 +226,7 @@ Squared norm: 77240909209    Squared Approx cutoff: 112771586355    Length: 2779
 Uses the structure of ideal lattices: yes
 Method: Hooiwagen integral gram preparation, projected block reduction by integral row insertion, and coefficient-phase search
 Attribution: Hooiwagen project
-Organizer note: Hooiwagen project. Integral Gram preparation, projected block reduction by integral row insertion, and coefficient-phase search from the original organizer HNF. Final search stage 61.312 CPU seconds. Squared norm 77240909209. This vector meets the organizer cutoff.
+Organizer note: Hooiwagen project. Integral Gram preparation, projected block reduction by integral row insertion, and coefficient-phase search from the original organizer HNF. Final recorded stage 61.312 CPU seconds. Squared norm 77240909209. This vector meets the organizer cutoff. Recorded timing was 61.31 CPU seconds and 155.35 seconds elapsed. Basis refinement and phase search. Hooiwagen repository https://github.com/sashakolpakov/hooiwagen
 Reference: https://github.com/sashakolpakov/hooiwagen
 
 Rank 324 — rank-324_index-489_seed-0.txt
@@ -237,7 +237,7 @@ Squared norm: 105361105377    Squared Approx cutoff: 109905486275    Length: 324
 Uses the structure of ideal lattices: yes
 Method: Hooiwagen integral gram preparation, projected block reduction by integral row insertion, and coefficient-phase search
 Attribution: Hooiwagen project
-Organizer note: Hooiwagen project. Integral Gram preparation, projected block reduction by integral row insertion, and coefficient-phase search from the original organizer HNF. Final search stage 43.830 CPU seconds. Squared norm 105361105377. This vector meets the organizer cutoff.
+Organizer note: Hooiwagen project. Integral Gram preparation, projected block reduction by integral row insertion, and coefficient-phase search from the original organizer HNF. Final recorded stage 43.830 CPU seconds. Squared norm 105361105377. This vector meets the organizer cutoff. Recorded timing was 43.83 CPU seconds and 122.30 seconds elapsed. Basis refinement and phase search. Hooiwagen repository https://github.com/sashakolpakov/hooiwagen
 Reference: https://github.com/sashakolpakov/hooiwagen
 
 Rank 320 — rank-320_index-425_seed-0.txt
@@ -248,7 +248,7 @@ Squared norm: 10013650501    Squared Approx cutoff: 107013889345    Length: 1000
 Uses the structure of ideal lattices: yes
 Method: Hooiwagen integral gram preparation, projected block reduction by integral row insertion, and coefficient-phase search
 Attribution: Hooiwagen project
-Organizer note: Hooiwagen project. Integral Gram preparation, projected block reduction by integral row insertion, and coefficient-phase search from the original organizer HNF. Final search stage 105.498 CPU seconds. Squared norm 10013650501. This vector meets the organizer cutoff.
+Organizer note: Hooiwagen project. Integral Gram preparation, projected block reduction by integral row insertion, and coefficient-phase search from the original organizer HNF. Final recorded stage 105.498 CPU seconds. Squared norm 10013650501. This vector meets the organizer cutoff. Recorded timing was 105.50 CPU seconds and 251.32 seconds elapsed. Basis refinement and phase search. Hooiwagen repository https://github.com/sashakolpakov/hooiwagen
 Reference: https://github.com/sashakolpakov/hooiwagen
 
 Rank 316 — rank-316_index-317_seed-0.txt
@@ -259,7 +259,7 @@ Squared norm: 80107060301    Squared Approx cutoff: 104630305405    Length: 2830
 Uses the structure of ideal lattices: yes
 Method: Hooiwagen integral gram preparation, projected block reduction by integral row insertion, and coefficient-phase search
 Attribution: Hooiwagen project
-Organizer note: Hooiwagen project. Integral Gram preparation, projected block reduction by integral row insertion, and coefficient-phase search from the original organizer HNF. Final search stage 32.328 CPU seconds. Squared norm 80107060301. This vector meets the organizer cutoff.
+Organizer note: Hooiwagen project. Integral Gram preparation, projected block reduction by integral row insertion, and coefficient-phase search from the original organizer HNF. Final recorded stage 32.328 CPU seconds. Squared norm 80107060301. This vector meets the organizer cutoff. Recorded timing was 32.33 CPU seconds and 87.45 seconds elapsed. Basis refinement and phase search. Hooiwagen repository https://github.com/sashakolpakov/hooiwagen
 Reference: https://github.com/sashakolpakov/hooiwagen
 
 Rank 312 — rank-312_index-313_seed-0.txt
@@ -270,7 +270,7 @@ Squared norm: 88900120303    Squared Approx cutoff: 101984363473    Length: 2981
 Uses the structure of ideal lattices: yes
 Method: Hooiwagen integral gram preparation, projected block reduction by integral row insertion, and coefficient-phase search
 Attribution: Hooiwagen project
-Organizer note: Hooiwagen project. Integral Gram preparation, projected block reduction by integral row insertion, and coefficient-phase search from the original organizer HNF. Final search stage 27.089 CPU seconds. Squared norm 88900120303. This vector meets the organizer cutoff.
+Organizer note: Hooiwagen project. Integral Gram preparation, projected block reduction by integral row insertion, and coefficient-phase search from the original organizer HNF. Final recorded stage 27.089 CPU seconds. Squared norm 88900120303. This vector meets the organizer cutoff. Recorded timing was 27.09 CPU seconds and 43.00 seconds elapsed. Basis refinement and phase search. Hooiwagen repository https://github.com/sashakolpakov/hooiwagen
 Reference: https://github.com/sashakolpakov/hooiwagen
 
 Rank 310 — rank-310_index-311_seed-0.txt
@@ -281,7 +281,7 @@ Squared norm: 86560791624    Squared Approx cutoff: 100680870148    Length: 2942
 Uses the structure of ideal lattices: yes
 Method: Hooiwagen integral gram preparation, projected block reduction by integral row insertion, and coefficient-phase search
 Attribution: Hooiwagen project
-Organizer note: Hooiwagen project. Integral Gram preparation, projected block reduction by integral row insertion, and coefficient-phase search from the original organizer HNF. Final search stage 30.181 CPU seconds. Squared norm 86560791624. This vector meets the organizer cutoff.
+Organizer note: Hooiwagen project. Integral Gram preparation, projected block reduction by integral row insertion, and coefficient-phase search from the original organizer HNF. Final recorded stage 30.181 CPU seconds. Squared norm 86560791624. This vector meets the organizer cutoff. Recorded timing was 30.18 CPU seconds and 80.78 seconds elapsed. Basis refinement and phase search. Hooiwagen repository https://github.com/sashakolpakov/hooiwagen
 Reference: https://github.com/sashakolpakov/hooiwagen
 
 Rank 306 — rank-306_index-614_seed-0.txt
@@ -292,7 +292,7 @@ Squared norm: 47951859505    Squared Approx cutoff: 97847551284    Length: 21897
 Uses the structure of ideal lattices: yes
 Method: Hooiwagen original-HNF preparation, projected tours and exact retained cyclic phase
 Attribution: Hooiwagen
-Organizer note: Hooiwagen original-HNF preparation and projected tours. Exact rephasing of a saved native donor gave squared norm 47951859505.
+Organizer note: Hooiwagen original-HNF preparation and projected tours. Exact rephasing of a saved native donor gave squared norm 47951859505. Recorded timing was 0.25 CPU seconds and 0.25 seconds elapsed. Exact tape audit, HNF checks and policy comparisons. Original acquisition timed separately. Hooiwagen repository https://github.com/sashakolpakov/hooiwagen
 Reference: https://www.latticechallenge.org/ideallattice-challenge/download/ideallatticedim306.zip
 
 Rank 296 — rank-296_index-447_seed-0.txt
@@ -303,7 +303,7 @@ Squared norm: 66628498659    Squared Approx cutoff: 91860274411    Length: 25812
 Uses the structure of ideal lattices: yes
 Method: Hooiwagen integral gram preparation, projected block reduction by integral row insertion, and coefficient-phase search
 Attribution: Hooiwagen project
-Organizer note: Hooiwagen project. Integral Gram preparation, projected block reduction by integral row insertion, and coefficient-phase search from the original organizer HNF. Final search stage 29.583 CPU seconds. Squared norm 66628498659. This vector meets the organizer cutoff.
+Organizer note: Hooiwagen project. Integral Gram preparation, projected block reduction by integral row insertion, and coefficient-phase search from the original organizer HNF. Final recorded stage 29.583 CPU seconds. Squared norm 66628498659. This vector meets the organizer cutoff. Recorded timing was 29.58 CPU seconds and 76.45 seconds elapsed. Basis refinement and phase search. Hooiwagen repository https://github.com/sashakolpakov/hooiwagen
 Reference: https://github.com/sashakolpakov/hooiwagen
 
 Rank 294 — rank-294_index-343_seed-0.txt
@@ -314,7 +314,7 @@ Squared norm: 53141989085    Squared Approx cutoff: 90415920619    Length: 23052
 Uses the structure of ideal lattices: yes
 Method: Hooiwagen integral gram preparation, projected block reduction by integral row insertion, and coefficient-phase search
 Attribution: Hooiwagen project
-Organizer note: Hooiwagen project. Integral Gram preparation, projected block reduction by integral row insertion, and coefficient-phase search from the original organizer HNF. Final search stage 21.557 CPU seconds. Squared norm 53141989085. This vector meets the organizer cutoff.
+Organizer note: Hooiwagen project. Integral Gram preparation, projected block reduction by integral row insertion, and coefficient-phase search from the original organizer HNF. Final recorded stage 21.557 CPU seconds. Squared norm 53141989085. This vector meets the organizer cutoff. Recorded timing was 21.56 CPU seconds and 58.62 seconds elapsed. Basis refinement and phase search. Hooiwagen repository https://github.com/sashakolpakov/hooiwagen
 Reference: https://github.com/sashakolpakov/hooiwagen
 
 Rank 292 — rank-292_index-586_seed-0.txt
@@ -325,7 +325,7 @@ Squared norm: 18162845882    Squared Approx cutoff: 89337420263    Length: 13476
 Uses the structure of ideal lattices: yes
 Method: Hooiwagen exact phase readout of every recorded native donor
 Attribution: Hooiwagen
-Organizer note: Hooiwagen original-HNF preparation and projected search. 0.14 CPU s and 0.14 wall s. Squared norm 18162845882.
+Organizer note: Hooiwagen original-HNF preparation and projected search. 0.14 CPU s and 0.14 wall s. Squared norm 18162845882. Hooiwagen repository https://github.com/sashakolpakov/hooiwagen
 Reference: https://www.latticechallenge.org/ideallattice-challenge/download/ideallatticedim292.zip
 
 Rank 288 — rank-288_index-1080_seed-0.txt
@@ -336,7 +336,7 @@ Squared norm: 14331397256    Squared Approx cutoff: 86682102051    Length: 11971
 Uses the structure of ideal lattices: yes
 Method: Hooiwagen exact phase readout of every recorded native donor
 Attribution: Hooiwagen
-Organizer note: Hooiwagen original-HNF preparation and projected search. 0.32 CPU s and 0.32 wall s. Squared norm 14331397256.
+Organizer note: Hooiwagen original-HNF preparation and projected search. 0.32 CPU s and 0.32 wall s. Squared norm 14331397256. Hooiwagen repository https://github.com/sashakolpakov/hooiwagen
 Reference: https://www.latticechallenge.org/ideallattice-challenge/download/ideallatticedim288.zip
 
 Rank 282 — rank-282_index-283_seed-0.txt
@@ -347,7 +347,7 @@ Squared norm: 41727061423    Squared Approx cutoff: 83357596414    Length: 20427
 Uses the structure of ideal lattices: yes
 Method: Hooiwagen integral gram preparation, projected block reduction by integral row insertion, and coefficient-phase search
 Attribution: Hooiwagen project
-Organizer note: Hooiwagen project. Integral Gram preparation, projected block reduction by integral row insertion, and coefficient-phase search from the original organizer HNF. Final search stage 17.833 CPU seconds. Squared norm 41727061423. This vector meets the organizer cutoff.
+Organizer note: Hooiwagen project. Integral Gram preparation, projected block reduction by integral row insertion, and coefficient-phase search from the original organizer HNF. Final recorded stage 17.833 CPU seconds. Squared norm 41727061423. This vector meets the organizer cutoff. Recorded timing was 17.83 CPU seconds and 47.52 seconds elapsed. Basis refinement and phase search. Hooiwagen repository https://github.com/sashakolpakov/hooiwagen
 Reference: https://github.com/sashakolpakov/hooiwagen
 
 Rank 280 — rank-280_index-281_seed-0.txt
@@ -358,7 +358,7 @@ Squared norm: 3625029663    Squared Approx cutoff: 82017802899    Length: 60208.
 Uses the structure of ideal lattices: yes
 Method: Hooiwagen integral gram preparation, projected block reduction by integral row insertion, and coefficient-phase search
 Attribution: Hooiwagen project
-Organizer note: Hooiwagen project. Integral Gram preparation, projected block reduction by integral row insertion, and coefficient-phase search from the original organizer HNF. Final search stage 27.188 CPU seconds. Squared norm 3625029663. This vector meets the organizer cutoff.
+Organizer note: Hooiwagen project. Integral Gram preparation, projected block reduction by integral row insertion, and coefficient-phase search from the original organizer HNF. Final recorded stage 27.188 CPU seconds. Squared norm 3625029663. This vector meets the organizer cutoff. Recorded timing was 27.19 CPU seconds and 78.76 seconds elapsed. Basis refinement and phase search. Hooiwagen repository https://github.com/sashakolpakov/hooiwagen
 Reference: https://github.com/sashakolpakov/hooiwagen
 
 Rank 272 — rank-272_index-289_seed-0.txt
@@ -369,7 +369,7 @@ Squared norm: 2552463683    Squared Approx cutoff: 77341284345    Length: 50521.
 Uses the structure of ideal lattices: yes
 Method: Hooiwagen exact original-hnf prefix preparation, projected block tours, and retained intermediate physical output
 Attribution: Hooiwagen project
-Organizer note: Hooiwagen project. Exact original-HNF prefix preparation, projected block tours, and retained intermediate physical output from the original organizer HNF. Final search stage 5.108 CPU seconds. Squared norm 2552463683. This vector meets the organizer cutoff.
+Organizer note: Hooiwagen project. Exact original-HNF prefix preparation, projected block tours, and retained intermediate physical output from the original organizer HNF. Final search stage 5.108 CPU seconds. Squared norm 2552463683. This vector meets the organizer cutoff. Recorded timing was 5.11 CPU seconds and 12.51 seconds elapsed. Projected tours through an exactly checked qualifying snapshot. Hooiwagen repository https://github.com/sashakolpakov/hooiwagen
 Reference: https://github.com/sashakolpakov/hooiwagen
 
 Rank 268 — rank-268_index-269_seed-0.txt
@@ -380,7 +380,7 @@ Squared norm: 1849135512    Squared Approx cutoff: 75124290119    Length: 43001.
 Uses the structure of ideal lattices: yes
 Method: Hooiwagen exact original-hnf prefix preparation, projected block tours, and retained intermediate physical output
 Attribution: Hooiwagen project
-Organizer note: Hooiwagen project. Exact original-HNF prefix preparation, projected block tours, and retained intermediate physical output from the original organizer HNF. Final search stage 16.875 CPU seconds. Squared norm 1849135512. This vector meets the organizer cutoff.
+Organizer note: Hooiwagen project. Exact original-HNF prefix preparation, projected block tours, and retained intermediate physical output from the original organizer HNF. Final search stage 16.875 CPU seconds. Squared norm 1849135512. This vector meets the organizer cutoff. Recorded timing was 16.87 CPU seconds and 41.26 seconds elapsed. Projected tours through an exactly checked qualifying snapshot. Hooiwagen repository https://github.com/sashakolpakov/hooiwagen
 Reference: https://github.com/sashakolpakov/hooiwagen
 
 Rank 262 — rank-262_index-263_seed-0.txt
@@ -391,7 +391,7 @@ Squared norm: 2228433126    Squared Approx cutoff: 71920403163    Length: 47206.
 Uses the structure of ideal lattices: yes
 Method: Hooiwagen projected tours with a second independently verified physical checkpoint
 Attribution: Hooiwagen project
-Organizer note: Hooiwagen project. Original organizer HNF, adaptive integer basis preparation and projected block tours. A second retained physical checkpoint before the observer stopped gave squared norm 2228433126 after 0.207201 native CPU seconds in the final stage and 82.955023 CPU seconds along the selected original-input chain.
+Organizer note: Hooiwagen project. Original organizer HNF, adaptive integer basis preparation and projected block tours. A second retained physical checkpoint before the observer stopped gave squared norm 2228433126 after 0.207201 native CPU seconds in the final stage and 82.955023 CPU seconds along the selected original-input chain. Recorded timing was 0.98 CPU seconds and 1.41 seconds elapsed. Projected tours through an exactly checked qualifying snapshot. Hooiwagen repository https://github.com/sashakolpakov/hooiwagen
 Reference: https://github.com/sashakolpakov/hooiwagen
 
 Rank 260 — rank-260_index-393_seed-0.txt
@@ -402,7 +402,7 @@ Squared norm: 1572579571    Squared Approx cutoff: 70882831879    Length: 39655.
 Uses the structure of ideal lattices: yes
 Method: Hooiwagen exact original-hnf prefix preparation, projected block tours, and retained intermediate physical output
 Attribution: Hooiwagen project
-Organizer note: Hooiwagen project. Exact original-HNF prefix preparation, projected block tours, and retained intermediate physical output from the original organizer HNF. Final search stage 6.742 CPU seconds. Squared norm 1572579571. This vector meets the organizer cutoff.
+Organizer note: Hooiwagen project. Exact original-HNF prefix preparation, projected block tours, and retained intermediate physical output from the original organizer HNF. Final search stage 6.742 CPU seconds. Squared norm 1572579571. This vector meets the organizer cutoff. Recorded timing was 6.74 CPU seconds and 13.69 seconds elapsed. Projected tours through an exactly checked qualifying snapshot. Hooiwagen repository https://github.com/sashakolpakov/hooiwagen
 Reference: https://github.com/sashakolpakov/hooiwagen
 
 Rank 252 — rank-252_index-301_seed-0.txt
@@ -413,7 +413,7 @@ Squared norm: 1257993347    Squared Approx cutoff: 66502385131    Length: 35468.
 Uses the structure of ideal lattices: yes
 Method: Hooiwagen exact original-hnf prefix preparation, projected block tours, and retained intermediate physical output
 Attribution: Hooiwagen project
-Organizer note: Hooiwagen project. Exact original-HNF prefix preparation, projected block tours, and retained intermediate physical output from the original organizer HNF. Final search stage 18.883 CPU seconds. Squared norm 1257993347. This vector meets the organizer cutoff.
+Organizer note: Hooiwagen project. Exact original-HNF prefix preparation, projected block tours, and retained intermediate physical output from the original organizer HNF. Final search stage 18.883 CPU seconds. Squared norm 1257993347. This vector meets the organizer cutoff. Recorded timing was 18.88 CPU seconds and 38.46 seconds elapsed. Projected tours through an exactly checked qualifying snapshot. Hooiwagen repository https://github.com/sashakolpakov/hooiwagen
 Reference: https://github.com/sashakolpakov/hooiwagen
 
 Rank 240 — rank-240_index-241_seed-0.txt
@@ -424,7 +424,7 @@ Squared norm: 454240029    Squared Approx cutoff: 60254012376    Length: 21312.9
 Uses the structure of ideal lattices: yes
 Method: Hooiwagen integral gram preparation, projected block reduction by integral row insertion, and coefficient-phase search
 Attribution: Hooiwagen project
-Organizer note: Hooiwagen project. Integral Gram preparation, projected block reduction by integral row insertion, and coefficient-phase search from the original organizer HNF. Final search stage 2.576 CPU seconds. Squared norm 454240029. This vector meets the organizer cutoff.
+Organizer note: Hooiwagen project. Integral Gram preparation, projected block reduction by integral row insertion, and coefficient-phase search from the original organizer HNF. Final recorded stage 2.576 CPU seconds. Squared norm 454240029. This vector meets the organizer cutoff. Recorded timing was 2.58 CPU seconds and 8.36 seconds elapsed. Basis refinement and phase search. Hooiwagen repository https://github.com/sashakolpakov/hooiwagen
 Reference: https://github.com/sashakolpakov/hooiwagen
 
 Rank 238 — rank-238_index-239_seed-0.txt
@@ -435,7 +435,7 @@ Squared norm: 52127962567    Squared Approx cutoff: 59331734725    Length: 22831
 Uses the structure of ideal lattices: yes
 Method: Hooiwagen integral gram preparation, projected block reduction by integral row insertion, and coefficient-phase search
 Attribution: Hooiwagen project
-Organizer note: Hooiwagen project. Integral Gram preparation, projected block reduction by integral row insertion, and coefficient-phase search from the original organizer HNF. Final search stage 5.973 CPU seconds. Squared norm 52127962567. This vector meets the organizer cutoff.
+Organizer note: Hooiwagen project. Integral Gram preparation, projected block reduction by integral row insertion, and coefficient-phase search from the original organizer HNF. Final recorded stage 5.973 CPU seconds. Squared norm 52127962567. This vector meets the organizer cutoff. Recorded timing was 5.97 CPU seconds and 11.60 seconds elapsed. Basis refinement and phase search. Hooiwagen repository https://github.com/sashakolpakov/hooiwagen
 Reference: https://github.com/sashakolpakov/hooiwagen
 
 Rank 232 — rank-232_index-233_seed-0.txt
@@ -446,7 +446,7 @@ Squared norm: 502569917    Squared Approx cutoff: 56124258851    Length: 22418.0
 Uses the structure of ideal lattices: yes
 Method: Hooiwagen projected tours with a second independently verified physical checkpoint
 Attribution: Hooiwagen project
-Organizer note: Hooiwagen project. Original organizer HNF, adaptive integer basis preparation and projected block tours. A second retained physical checkpoint before the observer stopped gave squared norm 502569917 after 35.253900 native CPU seconds in the final stage and 89.252597 CPU seconds along the selected original-input chain.
+Organizer note: Hooiwagen project. Original organizer HNF, adaptive integer basis preparation and projected block tours. A second retained physical checkpoint before the observer stopped gave squared norm 502569917 after 35.253900 native CPU seconds in the final stage and 89.252597 CPU seconds along the selected original-input chain. Recorded timing was 35.66 CPU seconds and 67.91 seconds elapsed. Projected tours through an exactly checked qualifying snapshot. Hooiwagen repository https://github.com/sashakolpakov/hooiwagen
 Reference: https://github.com/sashakolpakov/hooiwagen
 
 Rank 228 — rank-228_index-229_seed-0.txt
@@ -457,7 +457,7 @@ Squared norm: 49801007907    Squared Approx cutoff: 54222364292    Length: 22316
 Uses the structure of ideal lattices: yes
 Method: Hooiwagen integral gram preparation, projected block reduction by integral row insertion, and coefficient-phase search
 Attribution: Hooiwagen project
-Organizer note: Hooiwagen project. Integral Gram preparation, projected block reduction by integral row insertion, and coefficient-phase search from the original organizer HNF. Final search stage 5.008 CPU seconds. Squared norm 49801007907. This vector meets the organizer cutoff.
+Organizer note: Hooiwagen project. Integral Gram preparation, projected block reduction by integral row insertion, and coefficient-phase search from the original organizer HNF. Final recorded stage 5.008 CPU seconds. Squared norm 49801007907. This vector meets the organizer cutoff. Recorded timing was 5.01 CPU seconds and 11.20 seconds elapsed. Basis refinement and phase search. Hooiwagen repository https://github.com/sashakolpakov/hooiwagen
 Reference: https://github.com/sashakolpakov/hooiwagen
 
 Rank 226 — rank-226_index-227_seed-0.txt
@@ -468,7 +468,7 @@ Squared norm: 33659219141    Squared Approx cutoff: 53332566099    Length: 18346
 Uses the structure of ideal lattices: yes
 Method: Hooiwagen integral gram preparation, projected block reduction by integral row insertion, and coefficient-phase search
 Attribution: Hooiwagen project
-Organizer note: Hooiwagen project. Integral Gram preparation, projected block reduction by integral row insertion, and coefficient-phase search from the original organizer HNF. Final search stage 5.016 CPU seconds. Squared norm 33659219141. This vector meets the organizer cutoff.
+Organizer note: Hooiwagen project. Integral Gram preparation, projected block reduction by integral row insertion, and coefficient-phase search from the original organizer HNF. Final recorded stage 5.016 CPU seconds. Squared norm 33659219141. This vector meets the organizer cutoff. Recorded timing was 5.02 CPU seconds and 13.07 seconds elapsed. Basis refinement and phase search. Hooiwagen repository https://github.com/sashakolpakov/hooiwagen
 Reference: https://github.com/sashakolpakov/hooiwagen
 
 Rank 224 — rank-224_index-339_seed-0.txt
@@ -479,7 +479,7 @@ Squared norm: 35912669261    Squared Approx cutoff: 52333685688    Length: 18950
 Uses the structure of ideal lattices: yes
 Method: Hooiwagen integral gram preparation, projected block reduction by integral row insertion, and coefficient-phase search
 Attribution: Hooiwagen project
-Organizer note: Hooiwagen project. Integral Gram preparation, projected block reduction by integral row insertion, and coefficient-phase search from the original organizer HNF. Final search stage 7.041 CPU seconds. Squared norm 35912669261. This vector meets the organizer cutoff.
+Organizer note: Hooiwagen project. Integral Gram preparation, projected block reduction by integral row insertion, and coefficient-phase search from the original organizer HNF. Final recorded stage 7.041 CPU seconds. Squared norm 35912669261. This vector meets the organizer cutoff. Recorded timing was 7.04 CPU seconds and 18.32 seconds elapsed. Basis refinement and phase search. Hooiwagen repository https://github.com/sashakolpakov/hooiwagen
 Reference: https://github.com/sashakolpakov/hooiwagen
 
 Rank 222 — rank-222_index-223_seed-0.txt
@@ -490,7 +490,7 @@ Squared norm: 31501142169    Squared Approx cutoff: 51589654529    Length: 17748
 Uses the structure of ideal lattices: yes
 Method: Hooiwagen integral gram preparation, projected block reduction by integral row insertion, and coefficient-phase search
 Attribution: Hooiwagen project
-Organizer note: Hooiwagen project. Integral Gram preparation, projected block reduction by integral row insertion, and coefficient-phase search from the original organizer HNF. Final search stage 2.640 CPU seconds. Squared norm 31501142169. This vector meets the organizer cutoff.
+Organizer note: Hooiwagen project. Integral Gram preparation, projected block reduction by integral row insertion, and coefficient-phase search from the original organizer HNF. Final recorded stage 2.640 CPU seconds. Squared norm 31501142169. This vector meets the organizer cutoff. Recorded timing was 2.64 CPU seconds and 8.37 seconds elapsed. Basis refinement and phase search. Hooiwagen repository https://github.com/sashakolpakov/hooiwagen
 Reference: https://github.com/sashakolpakov/hooiwagen
 
 Rank 220 — rank-220_index-484_seed-0.txt
@@ -501,7 +501,7 @@ Squared norm: 494460887    Squared Approx cutoff: 50436164803    Length: 22236.4
 Uses the structure of ideal lattices: yes
 Method: Hooiwagen original-HNF preparation, projected tours and exact retained cyclic phase
 Attribution: Hooiwagen
-Organizer note: Hooiwagen original-HNF preparation and projected tours. Exact rephasing of a saved native donor gave squared norm 494460887.
+Organizer note: Hooiwagen original-HNF preparation and projected tours. Exact rephasing of a saved native donor gave squared norm 494460887. Recorded timing was 0.24 CPU seconds and 0.24 seconds elapsed. Exact tape audit, HNF checks and policy comparisons. Original acquisition timed separately. Hooiwagen repository https://github.com/sashakolpakov/hooiwagen
 Reference: https://www.latticechallenge.org/ideallattice-challenge/download/ideallatticedim220.zip
 
 Rank 198 — rank-198_index-398_seed-0.txt
@@ -512,7 +512,7 @@ Squared norm: 1928781085    Squared Approx cutoff: 40878499038    Length: 43917.
 Uses the structure of ideal lattices: yes
 Method: Hooiwagen integral gram preparation, projected block reduction by integral row insertion, and coefficient-phase search
 Attribution: Hooiwagen project
-Organizer note: Hooiwagen project. Integral Gram preparation, projected block reduction by integral row insertion, and coefficient-phase search from the original organizer HNF. Final search stage 11.015 CPU seconds. Squared norm 1928781085. This vector meets the organizer cutoff.
+Organizer note: Hooiwagen project. Integral Gram preparation, projected block reduction by integral row insertion, and coefficient-phase search from the original organizer HNF. Final recorded stage 11.015 CPU seconds. Squared norm 1928781085. This vector meets the organizer cutoff. Recorded timing was 11.02 CPU seconds and 35.39 seconds elapsed. Basis refinement and phase search. Hooiwagen repository https://github.com/sashakolpakov/hooiwagen
 Reference: https://github.com/sashakolpakov/hooiwagen
 
 Rank 196 — rank-196_index-394_seed-0.txt
@@ -523,7 +523,7 @@ Squared norm: 1558486234    Squared Approx cutoff: 40171614575    Length: 39477.
 Uses the structure of ideal lattices: yes
 Method: Hooiwagen integral gram preparation, projected block reduction by integral row insertion, and coefficient-phase search
 Attribution: Hooiwagen project
-Organizer note: Hooiwagen project. Integral Gram preparation, projected block reduction by integral row insertion, and coefficient-phase search from the original organizer HNF. Final search stage 10.741 CPU seconds. Squared norm 1558486234. This vector meets the organizer cutoff.
+Organizer note: Hooiwagen project. Integral Gram preparation, projected block reduction by integral row insertion, and coefficient-phase search from the original organizer HNF. Final recorded stage 10.741 CPU seconds. Squared norm 1558486234. This vector meets the organizer cutoff. Recorded timing was 10.74 CPU seconds and 34.78 seconds elapsed. Basis refinement and phase search. Hooiwagen repository https://github.com/sashakolpakov/hooiwagen
 Reference: https://github.com/sashakolpakov/hooiwagen
 
 Rank 190 — rank-190_index-191_seed-0.txt
@@ -534,7 +534,7 @@ Squared norm: 114566261    Squared Approx cutoff: 37661817178    Length: 10703.5
 Uses the structure of ideal lattices: yes
 Method: Hooiwagen integral gram preparation, projected block reduction by integral row insertion, and coefficient-phase search
 Attribution: Hooiwagen project
-Organizer note: Hooiwagen project. Integral Gram preparation, projected block reduction by integral row insertion, and coefficient-phase search from the original organizer HNF. Final search stage 126.746 CPU seconds. Squared norm 114566261. This vector meets the organizer cutoff.
+Organizer note: Hooiwagen project. Integral Gram preparation, projected block reduction by integral row insertion, and coefficient-phase search from the original organizer HNF. Final recorded stage 126.746 CPU seconds. Squared norm 114566261. This vector meets the organizer cutoff. Recorded timing was 126.75 CPU seconds and 314.64 seconds elapsed. Basis refinement and phase search. Hooiwagen repository https://github.com/sashakolpakov/hooiwagen
 Reference: https://github.com/sashakolpakov/hooiwagen
 
 Rank 82 — rank-82_index-83_seed-9.txt
@@ -545,7 +545,7 @@ Squared norm: 5993382    Squared Approx cutoff: 7006677297    Length: 2448.138
 Uses the structure of ideal lattices: yes
 Method: Cold stock-free shared Hooiwagen projected spread and exact original phase readback
 Attribution: Hooiwagen
-Organizer note: Cold stock-free shared Hooiwagen projected spread and exact original phase readback Hooiwagen Squared norm 5993382.
+Organizer note: Cold stock-free shared Hooiwagen projected spread and exact original phase readback. Squared norm 5993382. Recorded timing was 38.23 CPU seconds and 38.32 seconds elapsed. Whole cold original-input case. Released shared ordinary width-42/54/66 Hooiwagen spread tours, entered through exact stock-free preparation and signed phase readback. Hooiwagen repository https://github.com/sashakolpakov/hooiwagen
 
 Rank 80 — rank-80_index-165_seed-0.txt
 Organizer status: No matched posting recorded
@@ -555,7 +555,7 @@ Squared norm: 5764687    Squared Approx cutoff: 6656472908    Length: 2400.976
 Uses the structure of ideal lattices: yes
 Method: Hooiwagen exact HNF carry, projected tours and signed physical readout
 Attribution: Hooiwagen
-Organizer note: Hooiwagen original-HNF preparation and projected search. 220.71 CPU s and 221.02 wall s. Squared norm 5764687.
+Organizer note: Hooiwagen original-HNF preparation and projected search. 220.71 CPU s and 221.02 wall s. Squared norm 5764687. Hooiwagen repository https://github.com/sashakolpakov/hooiwagen
 Reference: https://www.latticechallenge.org/ideallattice-challenge/generator.php
 
 Rank 78 — rank-78_index-79_seed-65.txt
@@ -566,7 +566,7 @@ Squared norm: 5640165    Squared Approx cutoff: 6346271871    Length: 2374.903
 Uses the structure of ideal lattices: yes
 Method: Hooiwagen exact HNF carry, projected tours and signed physical readout
 Attribution: Hooiwagen
-Organizer note: Hooiwagen original-HNF preparation and projected search. 148.75 CPU s and 149.44 wall s. Squared norm 5640165.
+Organizer note: Hooiwagen original-HNF preparation and projected search. 148.75 CPU s and 149.44 wall s. Squared norm 5640165. Hooiwagen repository https://github.com/sashakolpakov/hooiwagen
 Reference: https://www.latticechallenge.org/ideallattice-challenge/generator.php
 
 Rank 72 — rank-72_index-73_seed-85.txt
@@ -577,7 +577,7 @@ Squared norm: 5161963    Squared Approx cutoff: 5335423684    Length: 2271.995
 Uses the structure of ideal lattices: yes
 Method: Hooiwagen exact HNF carry, projected tours and signed physical readout
 Attribution: Hooiwagen
-Organizer note: Hooiwagen original-HNF preparation and projected search. 64.84 CPU s and 65.00 wall s. Squared norm 5161963.
+Organizer note: Hooiwagen original-HNF preparation and projected search. 64.84 CPU s and 65.00 wall s. Squared norm 5161963. Hooiwagen repository https://github.com/sashakolpakov/hooiwagen
 Reference: https://www.latticechallenge.org/ideallattice-challenge/generator.php
 
 Rank 70 — rank-70_index-71_seed-2.txt
@@ -588,7 +588,7 @@ Squared norm: 5044132    Squared Approx cutoff: 5058082133    Length: 2245.915
 Uses the structure of ideal lattices: yes
 Method: Hooiwagen exact HNF carry, projected tours and signed physical readout
 Attribution: Hooiwagen
-Organizer note: Hooiwagen original-HNF preparation and projected search. 49.11 CPU s and 49.25 wall s. Squared norm 5044132.
+Organizer note: Hooiwagen original-HNF preparation and projected search. 49.11 CPU s and 49.25 wall s. Squared norm 5044132. Hooiwagen repository https://github.com/sashakolpakov/hooiwagen
 Reference: https://www.latticechallenge.org/ideallattice-challenge/generator.php
 
 Rank 66 — rank-66_index-67_seed-11.txt
@@ -599,7 +599,7 @@ Squared norm: 4753120    Squared Approx cutoff: 4474201149    Length: 2180.165
 Uses the structure of ideal lattices: yes
 Method: Hooiwagen exact HNF carry, projected tours and signed physical readout
 Attribution: Hooiwagen
-Organizer note: Hooiwagen original-HNF preparation and projected search. 4.43 CPU s and 4.66 wall s. Squared norm 4753120.
+Organizer note: Hooiwagen original-HNF preparation and projected search. 4.43 CPU s and 4.66 wall s. Squared norm 4753120. Hooiwagen repository https://github.com/sashakolpakov/hooiwagen
 Reference: https://www.latticechallenge.org/ideallattice-challenge/generator.php
 
 Rank 64 — rank-64_index-136_seed-65.txt
@@ -610,7 +610,7 @@ Squared norm: 4623750    Squared Approx cutoff: 4213396996    Length: 2150.291
 Uses the structure of ideal lattices: yes
 Method: Hooiwagen exact HNF carry, projected tours and signed physical readout
 Attribution: Hooiwagen
-Organizer note: Hooiwagen original-HNF preparation and projected search. 6.59 CPU s and 6.78 wall s. Squared norm 4623750.
+Organizer note: Hooiwagen original-HNF preparation and projected search. 6.59 CPU s and 6.78 wall s. Squared norm 4623750. Hooiwagen repository https://github.com/sashakolpakov/hooiwagen
 Reference: https://www.latticechallenge.org/ideallattice-challenge/generator.php
 
 Rank 60 — rank-60_index-61_seed-78.txt
@@ -621,7 +621,7 @@ Squared norm: 4352077    Squared Approx cutoff: 3704079470    Length: 2086.163
 Uses the structure of ideal lattices: yes
 Method: Hooiwagen exact HNF carry, projected tours and signed physical readout
 Attribution: Hooiwagen
-Organizer note: Hooiwagen original-HNF preparation and projected search. 0.96 CPU s and 1.08 wall s. Squared norm 4352077.
+Organizer note: Hooiwagen original-HNF preparation and projected search. 0.96 CPU s and 1.08 wall s. Squared norm 4352077. Hooiwagen repository https://github.com/sashakolpakov/hooiwagen
 Reference: https://www.latticechallenge.org/ideallattice-challenge/generator.php
 
 Rank 58 — rank-58_index-118_seed-34.txt
@@ -632,7 +632,7 @@ Squared norm: 4203072    Squared Approx cutoff: 3451141873    Length: 2050.140
 Uses the structure of ideal lattices: yes
 Method: Hooiwagen exact HNF carry, projected tours and signed physical readout
 Attribution: Hooiwagen
-Organizer note: Hooiwagen original-HNF preparation and projected search. 1.28 CPU s and 1.45 wall s. Squared norm 4203072.
+Organizer note: Hooiwagen original-HNF preparation and projected search. 1.28 CPU s and 1.45 wall s. Squared norm 4203072. Hooiwagen repository https://github.com/sashakolpakov/hooiwagen
 Reference: https://www.latticechallenge.org/ideallattice-challenge/generator.php
 
 Rank 56 — rank-56_index-87_seed-10.txt
@@ -643,7 +643,7 @@ Squared norm: 4059165    Squared Approx cutoff: 3208377333    Length: 2014.737
 Uses the structure of ideal lattices: yes
 Method: Published Hooiwagen original-HNF preparation and closed-ball readout.
 Attribution: Hooiwagen
-Organizer note: Previously paid full benchmark took 1.092 CPU seconds. The published project worker took 367.85 CPU seconds, 367.90 elapsed; compilation recorded separately. complete original closed ball. The preceding signed Hooiwagen result supplied the radius.
+Organizer note: Previously paid full benchmark took 1.092 CPU seconds. The published project worker took 367.85 CPU seconds, 367.90 elapsed; compilation recorded separately. complete original closed ball. The preceding signed Hooiwagen result supplied the radius. Hooiwagen repository https://github.com/sashakolpakov/hooiwagen
 Reference: https://github.com/sashakolpakov/hooiwagen
 
 Rank 54 — rank-54_index-81_seed-147.txt
@@ -654,7 +654,7 @@ Squared norm: 3936737    Squared Approx cutoff: 2989638518    Length: 1984.121
 Uses the structure of ideal lattices: yes
 Method: Hooiwagen exact HNF carry, projected tours and signed physical readout
 Attribution: Hooiwagen
-Organizer note: Hooiwagen original-HNF preparation and projected search. 0.62 CPU s and 0.70 wall s. Squared norm 3936737.
+Organizer note: Hooiwagen original-HNF preparation and projected search. 0.62 CPU s and 0.70 wall s. Squared norm 3936737. Hooiwagen repository https://github.com/sashakolpakov/hooiwagen
 Reference: https://www.latticechallenge.org/ideallattice-challenge/generator.php
 
 Rank 52 — rank-52_index-53_seed-130.txt
@@ -665,5 +665,5 @@ Squared norm: 3794855    Squared Approx cutoff: 2763285048    Length: 1948.039
 Uses the structure of ideal lattices: yes
 Method: Hooiwagen exact HNF carry, projected tours and signed physical readout
 Attribution: Hooiwagen
-Organizer note: Hooiwagen original-HNF preparation and projected search. 0.48 CPU s and 0.61 wall s. Squared norm 3794855.
+Organizer note: Hooiwagen original-HNF preparation and projected search. 0.48 CPU s and 0.61 wall s. Squared norm 3794855. Hooiwagen repository https://github.com/sashakolpakov/hooiwagen
 Reference: https://www.latticechallenge.org/ideallattice-challenge/generator.php

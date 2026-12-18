@@ -266,7 +266,8 @@ class ArchiveTest(unittest.TestCase):
                     for e in m['entries']:
                         self.assertEqual(e['source_sha'], receipt)
                         self.assertEqual(e['method'], 'End-to-end test method')
-                        self.assertEqual(e['note'], form_note)
+                        self.assertEqual(e['note'], f"{form_note} Hooiwagen repository {e['repository_url']}")
+                        self.assertEqual(e['repository_url'], 'https://github.com/sashakolpakov/hooiwagen')
                         self.assertEqual(kit.read(e['file']), b'[-2 1]\n')
                         if name=='Darmstadt-Review.zip':
                             form = kit.read(e['form_file']).decode()

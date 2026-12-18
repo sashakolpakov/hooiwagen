@@ -318,6 +318,7 @@ def make_database(home,rows,events,postings,captures,review,project_entrants):
     from exact_length_ties import add_witnesses, slot_csv
     from hall_assessment import add_assessment, csv_report, summary_report
     from strict_campaign import add_strict_campaign
+    from submission_comments import add_submission_comments
     from reader_intake import add_reader_intake
     from local_standings import add_local_standings
     from method_credit import classify_entries, method_candidates, write_method_credit
@@ -373,6 +374,7 @@ def make_database(home,rows,events,postings,captures,review,project_entrants):
             credits = classify_entries(home, rows=rows, db=db)
             native = method_candidates(home, credits, db=db)
             add_strict_campaign(db, home, rows)
+            add_submission_comments(db, home, rows)
             db.row_factory = None
             add_local_standings(db, review, credited_manifest['entries'], credits, native, project_entrants)
             db.row_factory = sqlite3.Row
@@ -382,7 +384,8 @@ def make_database(home,rows,events,postings,captures,review,project_entrants):
             ties, _ = slot_csv(db.execute('SELECT * FROM exact_length_witnesses'))
             local = csv_report(db, 'local_standings', 'rank DESC,hall')
             method_entries = csv_report(db, 'hooiwagen_entries', 'rank DESC,hall')
-            strict_entries = csv_report(db, 'strict_pending', 'rank DESC,hall')
+            strict_entries = csv_report(db, 'strict_submission_comments', 'rank DESC,hall')
+            cutoff_comments = csv_report(db, 'certified_cutoff_comments', 'rank,idx,seed,hall')
             db.execute("""CREATE VIEW dimension_campaign_standings AS
                 WITH attempts AS (
                     SELECT rank, count(*) AS measured_trials
@@ -414,6 +417,7 @@ def make_database(home,rows,events,postings,captures,review,project_entrants):
         atomic(home/'LOCAL-STANDINGS.csv', local)
         atomic(home/'HOOIWAGEN-ENTRIES.csv', method_entries)
         atomic(home/'STRICT-CAMPAIGN.csv', strict_entries)
+        atomic(home/'CERTIFIED-CUTOFF-COMMENTS.csv', cutoff_comments)
         write_method_credit(home, credits)
         write_credited_archive(home, credited_files)
         atomic(home/'HALL-DIMENSIONS.csv', dimensions)
@@ -548,15 +552,15 @@ def strict_review_rows(home, rows):
     with closing(sqlite3.connect((home/DATABASE).resolve().as_uri()+'?mode=ro', uri=True)) as db:
         db.row_factory = sqlite3.Row
         selected = db.execute("""SELECT s.*, d.public_q, d.public_score, c.snapshot_sha, c.observed, h.svp_q_max
-            FROM strict_pending s JOIN dimension_opportunities d USING(hall,rank)
+            FROM strict_submission_comments s JOIN dimension_opportunities d USING(hall,rank)
             JOIN entries e ON e.id=s.entry_id JOIN hall_cutoffs h ON h.hnf_sha=e.hnf_sha
             JOIN active_captures c USING(hall) ORDER BY s.rank DESC,s.hall""")
         result = []
         for slot in selected:
             r = by_id[slot['entry_id']]
             obs = strict_observation(r, slot['source_sha'])
-            note = obs.get('form_note') or f"{obs['method']} {obs['attribution']} Squared norm {r['q']}."
-            result.append({**r, **obs, 'note': note, 'observed': slot['observed'],
+            result.append({**r, **obs, 'note': slot['submission_comment'], 'observed': slot['observed'],
+                           'submission_timing_sha': slot['submission_timing_sha'], 'repository_url': slot['repository_url'],
                            'hall': slot['hall'], 'svp_q_max': slot['svp_q_max'], 'snapshot_sha': slot['snapshot_sha'],
                            'best_q': slot['public_q'], 'best_score': slot['public_score'],
                            'comparison': slot['comparison'], 'vector_text': (home/vecfile(r)).read_text(),
