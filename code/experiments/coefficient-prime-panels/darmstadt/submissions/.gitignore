@@ -3,3 +3,6 @@ __pycache__/
 *.sqlite.tmp
 *.sqlite.tmp-*
 .registry-build-*/
+
+# Keep content-addressed proof logs with their certificates.
+!/certified-minima/assets/*.log

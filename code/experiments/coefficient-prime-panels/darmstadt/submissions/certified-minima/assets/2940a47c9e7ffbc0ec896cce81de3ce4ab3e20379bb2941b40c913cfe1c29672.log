@@ -1,0 +1,13 @@
+plan.json: OK
+frontier.json: OK
+worker-input.txt: OK
+closed_ball_resumable.cpp: OK
+reference.py: OK
+run.py: OK
+launch.sh: OK
+basis.txt: OK
+original.hnf.gz: OK
+pending.txt: OK
+acquisition.json: OK
+ordinary-20b.json: OK
+frame-prices.json: OK

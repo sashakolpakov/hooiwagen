@@ -1,0 +1,5 @@
+{"lane": 3, "slice": 9, "status": "guard", "visits": 2000000000, "cumulative_visits": 16859503199, "wall": 109.16250200400827, "exact_physical_q": [], "next": [2, -1, 1, 0, -1, 0, 1, -1, -2, -2, 0, -1, 0, 1, -1, -1, 4, -1, -3, 1, 1, 1, 1, -1, 2, -1]}
+{"lane": 3, "slice": 10, "status": "guard", "visits": 2000000000, "cumulative_visits": 18859503199, "wall": 109.29922376200557, "exact_physical_q": [], "next": [2, -1, 2, -1, 0, -1, 0, -1, -1, -2, 0, 1, -1, 0, -1, -1, 2, 3, -3, 1, 2]}
+{"lane": 3, "slice": 11, "status": "guard", "visits": 2000000000, "cumulative_visits": 20859503199, "wall": 108.22952511400217, "exact_physical_q": [], "next": [2, 0, 2, 0, -1, 1, 2, -1, -2, -1, 2, -1, 0, 1, 0, -2, 2, 0, -1, 1, -1, -1, 2, -2, 1, -1, -2, -4, 6, -4]}
+{"lane": 3, "slice": 12, "status": "guard", "visits": 2000000000, "cumulative_visits": 22859503199, "wall": 107.49562389399216, "exact_physical_q": [], "next": [2, -2, 1, 0, -1, 2, 1, -1, -2, -1, -1, 1, -2, 0, 0, 1, 1, 2, -1, 2, 0, 4, 1, -4, 2, -1, -2]}
+{"lane": 3, "slice": 13, "status": "end", "visits": 1037701607, "cumulative_visits": 23897204806, "wall": 55.078930771996966, "exact_physical_q": [], "next": null}
