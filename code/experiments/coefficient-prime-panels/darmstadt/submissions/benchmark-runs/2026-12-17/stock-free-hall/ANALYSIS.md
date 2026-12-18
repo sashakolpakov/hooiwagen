@@ -2787,7 +2787,7 @@ classes. Thus a search at the cutoff can stay in
 the earlier section on this enlargement.
 [Exact pivot and primitivity checks](../../../evidence/556a33dfb6acdc5935d993b6f12ca214d672553be34f341fc1b5b6908c98f55f.gz)
 
-### Rank 82 SVP replacement by early quality screening
+### Rank 82 SVP result by early quality screening
 
 Eight fresh conductor-83 inputs received the same
 centered widths 42 and 54. The exact readback then
@@ -2798,8 +2798,8 @@ Seed 309 had the smallest determinant.
 
 On 82 / 83 / 313, the second-stage width-76
 callback reached squared norm 5,643,104, displayed
-2,376. The listed result has squared norm 5,689,547
-and display 2,385 on a different seed. The new
+2,376. The earlier listed result had squared norm
+5,689,547 and display 2,385 on a different seed. The new
 input's organizer SVP cutoff is 5,882,283. Exact
 reconstruction from the native checkpoint confirms
 phase 14 and first HNF coefficient minus 231.
@@ -2813,9 +2813,12 @@ and 293.12 seconds elapsed, including both retained
 continuations. Verification checked 467 signed
 callbacks, 139 complete basis occurrences, and
 984,795 exact phase grades. Seed 313 was the only
-input to clear the strict SVP target. The rank-82
-squared minimum on that input remains uncertified.
+input to clear that SVP target. The 18 December 11:04 UTC
+capture lists a new leader on conductor 83, seed 17,
+at squared norm 5,438,040 and display 2,332. The seed-313
+result remains archived. Its squared minimum is open.
 [Original input, signed acquisition and measured clocks](../../../evidence/27b804295424bef47325cc6400d709674a10d847353b49a53fe3d2384368df6d.gz)
+· [Organizer SVP hall](https://www.latticechallenge.org/ideallattice-challenge/svphalloffame.php)
 
 A complete cursor traversal on 52 / 53 / 138
 certified squared minimum 3,441,717 with exactly
@@ -2836,6 +2839,30 @@ shortest signs have first HNF coefficient plus or
 minus 642. The full native run took 61.32 CPU
 seconds and visited 1,153,021,011 nodes.
 [Original closed-ball timing](../../../evidence/3a736cdcf54e4767a46032736df27b8d6beef647325ff8c5ed657a69c95428b3.gz)
+
+On 88 / 89 / 28, a fixed-support search closed the
+centered ball at the earlier strict target 5,849,142
+for exactly three nonzero coefficients after row 42.
+Two exact enumerations agreed on 55,231 antipodal
+tail labels. The search reused 4,534 labels covered by
+the prior row-50 search and closed the new 50,697 in
+23,000,656 native visits and 2.88 CPU seconds. There
+were zero leaves. With the earlier support-zero,
+one and two checks, any word through that target
+needs at least four such coefficients in every phase
+on the same full basis. The current stricter target is
+5,786,430. The full shortest-vector problem remains open.
+[Original frame, tail certificate and exact readback](../../../evidence/c809f2a093ea59684afea73d62846ea72b30cdf659c4690fb7ea9d7c36b45760.gz)
+
+On 80 / 164 / 39, the signed SVP result reached
+5,082,523 against the strict dimension target
+4,961,756. The rotation-invariant lower bound excludes
+all phases of that word at the target. The follow-up
+kept 50 head rows free and completely priced 3,146
+repair cosets with at most two changed exterior
+coefficients. It visited 9,714,354 native nodes in
+231.91 CPU seconds and returned no new leaf.
+[Exact repair and phase scope](../../../evidence/a1cbebb747baca11bb4d7d6f264462a4b8c825e1f3aa4dc4c794381329cd903c.gz)
 
 On 110 / 121 / 1, subtracting the eleven
 residue-class means gives an integral embedding
