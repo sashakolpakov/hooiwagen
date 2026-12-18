@@ -2602,6 +2602,50 @@ The best explicitly corrected grade was 8,136,961.
 Rephasing recovered the earlier 8,077,049.
 [Frozen fresh roster and signed readback](../../../evidence/d612f131ba62f3dd6ef3dcff9b4bd4d7200ad41333621f98ce0776f4cb86449c.gz) · [Integral corrections and measured clock](../../../evidence/92139451a233ca5a3a06950ccd78e04666420e5552e6e572debd3f04742167d3.gz)
 
+On eight fresh rank-88, index-89 inputs selected by
+determinant from the fixed seed roster, the centered
+cold trials used 804.94 CPU seconds. Exact readback
+checked 506 signed callbacks and 765,578 phase
+grades from those callbacks and saved bases. The
+best squared norm, 7,449,430 on seed 99, meets that
+input's Approx cutoff and misses the stricter
+dimension target of 6,396,778.
+[Closest original result and checked phase search](../../../evidence/d788d9ba1a0ef602ff889d5220ebe897b39cecacd43b1e28284cb42aa3758960.gz)
+
+On a separate original 92 / 141 / 207 input, the
+full Eisenstein CRT carry took 6.59 CPU seconds.
+Eight physical tours and their exact readback
+took 132.09 CPU seconds and attained 8,387,539.
+This is shorter than the best of the eight new
+index-188 trials and above the common dimension
+target of 6,747,006.
+[Original carry](../../../evidence/1b92ba861dfbd45a06780e23bae3646ccd0c9fd3d7fb1ae497a5b604f4c622b7.gz) ·
+[Signed physical return and timing](../../../evidence/1769faf2a8d5ce77d601bce7e00e0e181ab253c8f70482340f504008740764ad.gz)
+
+On 82 / 83 / 108, the phase-46 affine correction
+fixes the coefficient of row 63 to minus one. Its
+64 free directions include four new tail directions
+beyond the previously tested head. Exact Schur
+pricing leaves 731 nonzero integer strata. The
+native tree exhausted all of them with zero
+lower-form leaves in 11.08 CPU seconds and
+287,213,629 visits. A separate exact coordinate
+box reproduces the stratum list, and the earlier
+rank-60 result closes the zero stratum. Together
+they exclude a hit through 5,685,840 in this
+prescribed affine lattice.
+[Exact rank-60 fiber](../../../evidence/76126ca46071a5f9132c91e1a1fd69f0498054f17b68bd0b52cd8a1a79135719.gz) ·
+[Exact rank-64 finite closure](../../../evidence/2079fa83ab3eb002d1260239880368937a508e0c33aca5f8010418e7b1af3de3.gz)
+
+On 80 / 164 / 26, the 52-coordinate centered head
+closed the selected 23,129 signed-pair suffixes
+through the strict SVP target 4,961,756. The run
+used 759.56 CPU seconds and 30,156,639 fresh
+visits. Exact inheritance skipped 12,124 subtrees
+and 2,780,809 previously paid interior visits.
+The selected family contains zero qualifying words.
+[Independent membership, suffix coverage and measured clock](../../../evidence/03aeb409877f2c528dd015813c888e73796891f2f2e7874cc6ce127d3254eb29.gz)
+
 On 96 / 288 / 160, the degree-two Eisenstein
 projection measures half the mean physical squared
 norm over the 144 phases. Each packet contributes one
