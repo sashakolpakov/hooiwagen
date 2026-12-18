@@ -592,16 +592,16 @@ Attribution: Hooiwagen
 Organizer note: Hooiwagen original-HNF preparation and projected search. 1.29 CPU s and 1.37 wall s. Squared norm 4398654.
 Reference: https://www.latticechallenge.org/ideallattice-challenge/generator.php
 
-Rank 58 — rank-58_index-118_seed-1.txt
+Rank 58 — rank-58_index-118_seed-34.txt
 Organizer status: No matched posting recorded
 Action: Check the live table before using this file.
-Index: 118    Random Seed: 1
-Squared norm: 4221095    Squared Approx cutoff: 3458425184    Length: 2054.530
+Index: 118    Random Seed: 34
+Squared norm: 4203072    Squared Approx cutoff: 3451141873    Length: 2050.140
 Uses the structure of ideal lattices: yes
-Method: Published Hooiwagen original-HNF preparation and closed-ball readout.
+Method: Hooiwagen exact HNF carry, projected tours and signed physical readout
 Attribution: Hooiwagen
-Organizer note: Previously paid full benchmark took 1.582 CPU seconds. The published project worker took 422.20 CPU seconds, 422.23 elapsed; compilation recorded separately. native node guard. The known stock word supplied only the comparison radius. This signed physical readback comes from a preserved lower-form leaf above the requested cap.
-Reference: https://github.com/sashakolpakov/hooiwagen
+Organizer note: Hooiwagen original-HNF preparation and projected search. 1.28 CPU s and 1.45 wall s. Squared norm 4203072.
+Reference: https://www.latticechallenge.org/ideallattice-challenge/generator.php
 
 Rank 56 — rank-56_index-87_seed-10.txt
 Organizer status: No matched posting recorded
@@ -625,13 +625,13 @@ Attribution: Hooiwagen
 Organizer note: Hooiwagen original-HNF preparation and projected search. 0.61 CPU s and 0.68 wall s. Squared norm 3951331.
 Reference: https://www.latticechallenge.org/ideallattice-challenge/generator.php
 
-Rank 52 — rank-52_index-53_seed-101.txt
+Rank 52 — rank-52_index-53_seed-59.txt
 Organizer status: No matched posting recorded
 Action: Check the live table before using this file.
-Index: 53    Random Seed: 101
-Squared norm: 3801450    Squared Approx cutoff: 2775082078    Length: 1949.731
+Index: 53    Random Seed: 59
+Squared norm: 3799177    Squared Approx cutoff: 2771962866    Length: 1949.148
 Uses the structure of ideal lattices: yes
 Method: Hooiwagen exact HNF carry, projected tours and signed physical readout
 Attribution: Hooiwagen
-Organizer note: Hooiwagen original-HNF preparation and projected search. 0.38 CPU s and 0.43 wall s. Squared norm 3801450.
+Organizer note: Hooiwagen original-HNF preparation and projected search. 0.35 CPU s and 0.42 wall s. Squared norm 3799177.
 Reference: https://www.latticechallenge.org/ideallattice-challenge/generator.php
