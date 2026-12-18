@@ -953,21 +953,21 @@
     {
       "attribution": "Hooiwagen",
       "comparison": "strict",
-      "cutoff": "5334364759",
-      "entry_sha256": "9b73f49c3eb909f3499eedcdb9dc8d22905c9a2a352954e2bbd356a21d29267e",
-      "file": "rank-72_index-182_seed-1.txt",
-      "hnf_sha": "8280f0b9b778300bbe83c813384c91fc7c1e7bf05dadb9b7bf5aecbbc6df9df5",
-      "id": "9b73f49c3eb909f3499eedcdb9dc8d22905c9a2a352954e2bbd356a21d29267e",
+      "cutoff": "5335423684",
+      "entry_sha256": "046c14e82d26a7c057bae9aba45984c44c1fb14031d81ca1faca3cc18b8f0fc3",
+      "file": "rank-72_index-73_seed-85.txt",
+      "hnf_sha": "45bc084fe9e29e3b20fbe0f26898aacd2ab637effc0b661087d3df91923b4934",
+      "id": "046c14e82d26a7c057bae9aba45984c44c1fb14031d81ca1faca3cc18b8f0fc3",
       "ideal_use": "yes",
-      "index": 182,
+      "index": 73,
       "link": "https://www.latticechallenge.org/ideallattice-challenge/generator.php",
       "method": "Hooiwagen exact HNF carry, projected tours and signed physical readout",
-      "note": "Hooiwagen original-HNF preparation and projected search. 74.78 CPU s and 74.89 wall s. Squared norm 5169771.",
-      "q": "5169771",
+      "note": "Hooiwagen original-HNF preparation and projected search. 64.84 CPU s and 65.00 wall s. Squared norm 5161963.",
+      "q": "5161963",
       "rank": 72,
-      "seed": 1,
-      "source_sha": "54a703a14a33a9068097a7c2be5d0ad06b3a7eb5b4c9341b4be892b537a41ee5",
-      "vector_sha256": "0717c18bce1dfc4d037783a564071c576bdfb829022c5168025a2739bf01047e"
+      "seed": 85,
+      "source_sha": "9fdbd839074cbcf63d58667f3d1e02ccb41164ecb627ed136ed7a8917bf5e211",
+      "vector_sha256": "5170ae2b1e306e65893c2c1837bdcf43b3b2a28d9a8b493e8dca5fbfd1b539d2"
     },
     {
       "attribution": "Hooiwagen",
@@ -1123,7 +1123,7 @@
     }
   ],
   "files": {
-    "START-HERE.txt": "47709fd1aa700d31125451951d87d9ffd775f0ac08bc0209e0f8cb0b4956dd83",
+    "START-HERE.txt": "5dc6d28deaa0a4cce2b52afc363b0f23aa84845060f3add592783fe68cc21880",
     "rank-190_index-191_seed-0.txt": "1b0ae42fef037089dfe9a7c7c1e4d0794207b5fddc756cc3b5b8c9f254161105",
     "rank-196_index-394_seed-0.txt": "1e6000d7361c95f148c629e7ee5881f107c933f3dc738f8e752fcd41044f4969",
     "rank-198_index-398_seed-0.txt": "9f71b344f3a0faaba92043d30d7990492438f5ecf94537e85758113fcd9132a3",
@@ -1179,7 +1179,7 @@
     "rank-64_index-136_seed-65.txt": "ee1f42a8041179b3fd3b669753926299b307be524103ceab7b78c88475c0a75c",
     "rank-66_index-67_seed-11.txt": "724d0ad06f1a61c38ff9372964d7872af3c446025449af599ad0b10bdb12b7ae",
     "rank-70_index-71_seed-2.txt": "f8d86e67df0a9b2f6ac9774280849ac6b19141d29932260f9b6ea66e90d349cb",
-    "rank-72_index-182_seed-1.txt": "0717c18bce1dfc4d037783a564071c576bdfb829022c5168025a2739bf01047e",
+    "rank-72_index-73_seed-85.txt": "5170ae2b1e306e65893c2c1837bdcf43b3b2a28d9a8b493e8dca5fbfd1b539d2",
     "rank-78_index-79_seed-65.txt": "e76a5d748e46b1d528e225c241a328f0670e7a8b2c49d3e8c7a9575551a9ef26",
     "rank-80_index-165_seed-0.txt": "e089740102e5a1f86bdba369c62205c07652fb62b57cc7962362580d7ea272c3",
     "rank-82_index-83_seed-4.txt": "61a1ab969576ae1b375341ce94b0d5d2b8acb174f40f965f1ffef102498b44ff"
