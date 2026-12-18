@@ -3974,3 +3974,17 @@ paid-state continuation with its own clock and zero new Hall
 candidates.
 [Native search and timing](../../../evidence/3f8ee9d4273b0b504848156ce06959b6e41c617c7b04ca241b98fd28ca9c6cd2.gz)
 · [Exact original-input readback](../../../evidence/e2288dd43292373684c3c808cb665c3ff7e386af1b04a2b567a972adff272b16.gz).
+
+The next test joined the paid width-80 and width-72 row banks on
+that same input. It checked all 154,880,000 signed absolute-phase
+pair labels up to overall sign, pricing both phases in the original
+norm. There were 880 zero labels and no nonzero pair in the original
+SVP ball. The shortest nonzero pair had squared norm 8,088,823 and
+passed independent original-HNF reconstruction. A checked bound on
+each operation made the binary64 matrix products exact on these
+integer inputs. The whole paired scan took 2.69 CPU seconds and
+2.70 elapsed after the two bases were paid. The exclusion covers
+the complete prescribed pair family.
+[Scan clocks](../../../evidence/6a57c83e4d993018643863e82ffda31f9152954d6c71d3d3a31cb187c725b9ba.gz)
+· [Complete search receipt](../../../evidence/8c4a40d0f0a52499a3d9e8561865b528544a4b77dbc313b03834cf88574aa9fb.gz)
+· [Independent exact readback](../../../evidence/ac60ca8c0e64ce814503a857607a9d1cb57c0642d48f2e2737e6faed24a1a8f4.gz).
