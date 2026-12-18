@@ -137,7 +137,7 @@ def main():
     parser.add_argument("--wide-search", action="store_true", help="Use the signed 128-bit observer")
     parser.add_argument("--shared-search", action="store_true", help="Observe both halls in one wide search")
     parser.add_argument("--live-prime-phase", action="store_true",
-                        help="Grade observed phases during wide tours at odd prime-power conductors and their doubles")
+                        help="Grade observed phases on conductors with exactly one odd prime factor")
     parser.add_argument("--window-order", choices=("ascending", "spread"), default="ascending",
                         help="Search the head and tail before bisecting gaps between windows")
     parser.add_argument("--progress", action="store_true", help="Report completed stages in each fixture log")

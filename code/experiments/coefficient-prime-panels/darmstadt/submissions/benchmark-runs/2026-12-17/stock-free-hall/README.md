@@ -154,7 +154,7 @@ through squared norm 47,589,302.
 [Centered manifest](../../../evidence/915147a760d281c8c7c8bdae02de9d3676500b0192d06cba98f9dcf924eb854d.gz)
 
 `--live-prime-phase` adds exact scoring of each observed row's phases to
-the wide worker at odd prime-power conductors and their doubles. The
+the wide worker at conductors with exactly one odd prime factor. The
 runner enables it after checking the organizer cyclotomic coefficients.
 A phase can return a full original coordinate word even when the native
 row belongs to a prefix. The wide
@@ -233,6 +233,20 @@ slots the targets also enforce the displayed-score replacement rule.
 [Rank 256](../../../evidence/9460e869aeaad46a18502d93bc30d21c770a63089c5469b638941ea575d2895b.gz) ·
 [Rank 512](../../../evidence/c1633526ded84da25436800b5b1973dce9a16bf7ae4b20c2500d44314f894054.gz) ·
 [Rank 1,024](../../../evidence/77c4cd78e947e901060ec2736f94c3c9f40e4c9cf570ad436bede633eca7794d.gz)
+
+The [four occupied high-rank targets](../../../evidence/812dd0e7e78aeb0308d338012fa13275372f26bb5fd30857e3914cd4f51ed6fe.gz)
+use the posted leader's actual HNF at ranks 452, 424, 478 and 392.
+These were the four least restrictive squared ratios of public grade
+to organizer cutoff among untested occupied ranks 300–509. Each cold
+case has 1,500 seconds and a determinant-priced support. The live
+phase observer applies at the first three conductors.
+
+The [rank-84 seed selection](../../../evidence/91b50eeb22b0ec96b3bf076660eef94fa66206d4eb6cf891d0649bf9817864ac.gz)
+prices both hall thresholds on 32 newly generated original seeds
+at conductor 129 before calling the solver. Nineteen have a nonempty
+Approx replacement band. The [trial manifest](../../../evidence/678b7eb9e283d96269d716c4389aa16b4e24714ca1eee67f316ed5429a986a2b.gz)
+alternates six seeds with the widest eligible bands and six near
+the median, using the same 100-second bounded schedule for each.
 
 The [rank 88–96 leader targets](leader-targets-88-96.json) use the original
 HNF hashes and integer targets from the saved standings. Both halls are

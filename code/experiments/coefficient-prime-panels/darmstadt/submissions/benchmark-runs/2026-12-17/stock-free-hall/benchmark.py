@@ -306,13 +306,13 @@ def read_phases(donor, polynomial, basis, bands):
 
 def live_phase_layout(index, polynomial):
     """Return the signed cycle length and omitted-block width."""
-    twice = index % 4 == 2
+    twice = index % 2 == 0
     cycle = index//2 if twice else index
     stride = cycle-len(polynomial)+1
     if not 0 < stride < cycle or cycle % stride or cycle//stride < 3:
         return None
     for i, coefficient in enumerate(polynomial):
-        expected = 0 if i % stride else (-1 if twice and i % 2 else 1)
+        expected = 0 if i % stride else (-1 if twice and (i//stride) % 2 else 1)
         if coefficient != expected:
             return None
     return (-cycle if twice else cycle), stride
@@ -669,7 +669,7 @@ def main():
     parser.add_argument("--wide-search", action="store_true", help="Use checked 128-bit integers in the search frame")
     parser.add_argument("--shared-search", action="store_true", help="Observe both halls in one wide search")
     parser.add_argument("--live-prime-phase", action="store_true",
-                        help="Grade observed phases during wide tours at odd prime-power conductors and their doubles")
+                        help="Grade observed phases on conductors with exactly one odd prime factor")
     parser.add_argument("--window-order", choices=("ascending", "spread"), default="ascending",
                         help="Search the head and tail before bisecting gaps between windows")
     parser.add_argument("--progress", action="store_true", help="Write completed stage reports to stderr")

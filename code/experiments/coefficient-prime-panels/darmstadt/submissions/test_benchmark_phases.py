@@ -33,8 +33,9 @@ class BenchmarkPhaseTest(unittest.TestCase):
                 self.assertEqual({q: (r["rotation"], r["word"]) for q, r in picks.items()}, first)
 
     def test_live_phase_layout_checks_the_literal_cyclotomic_shape(self):
-        for index, expected in ((5, (5, 1)), (18, (-9, 3)), (25, (25, 5)),
+        for index, expected in ((5, (5, 1)), (12, (-6, 2)), (18, (-9, 3)), (25, (25, 5)),
                                 (686, (-343, 49)), (529, (529, 23)),
+                                (856, (-428, 4)), (908, (-454, 2)),
                                 (1024, None), (635, None)):
             with self.subTest(index=index):
                 polynomial = self.benchmark.cyclotomic(index)

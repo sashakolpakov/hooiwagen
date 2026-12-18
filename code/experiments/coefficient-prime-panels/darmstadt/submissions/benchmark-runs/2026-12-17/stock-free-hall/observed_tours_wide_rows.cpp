@@ -45,7 +45,7 @@ struct PhysicalObserver {
         std::vector<Z> values(phase_size), sums(phase_stride), prices(phase_size);
         Z raw=0;
         for (int j=0;j<support;++j) {
-            const Z z=phase_twice && j%2?-row[j]:row[j];
+            const Z z=phase_twice && (j/phase_stride)%2?-row[j]:row[j];
             values[j]=z;
             raw+=z*z;
             sums[j%phase_stride]+=z;
@@ -85,7 +85,8 @@ struct PhysicalObserver {
                 const int at=(k+phase_size-turn)%phase_size;
                 const int omitted=(degree+k%phase_stride+phase_size-turn)%phase_size;
                 const Z value=values[at]-values[omitted];
-                std::cerr << " " << (phase_twice && (k+turn)%2?-value:value);
+                const bool negative=phase_twice && (at/phase_stride+(k<turn))%2;
+                std::cerr << " " << (negative?-value:value);
             }
             std::cerr << "\n";
         }
@@ -255,7 +256,8 @@ int main(int argc,char **argv) {
         if (centered_cycle && (metric==0 || centered_cycle<=n || centered_cycle>4096)) return 2;
         const int phase_size=std::abs(signed_cycle);
         if (phase_size && (stride<=0 || stride>=phase_size || phase_size%stride ||
-            phase_size-stride<n || (signed_cycle<0 && phase_size%2==0) || large>=(1ULL<<62) || small>=large))
+            phase_size-stride<n || (signed_cycle<0 && (phase_size/stride)%2==0) ||
+            large>=(1ULL<<62) || small>=large))
             return 2;
         Rows rows(n,std::vector<Z>(n));
         for (auto &row:rows) for (Z &x:row) if (!(std::cin>>x)) return 2;

@@ -397,6 +397,19 @@ The bounds leave shorter vectors possible.
 
 [All 36 checked stages and their clock scope](leader-repeat-100-140/verified.json)
 
+At rank 84, conductor 129, the matched seed-zero and seed-one
+readouts retained 115 signed donor directions each and priced
+3,441,490 nonzero signed relative pairs in total. Exact reconstruction
+returned best squared grades 6,506,614 and 6,503,496 in the organizer
+Approx band. The strict displayed-score cap is 6,049,140. The
+16- and 32-row head corrections on the recorded single phases
+and the passing pair phases completed 92,622 prescribed proposals,
+with both readout grades retained as the best observed.
+[Seed-zero pair readout](../../../evidence/97a16dde617e034352775566c40838518294c185fbe9d39c9362179b92934c67.gz) ·
+[Seed-one pair readout](../../../evidence/0c83556e58372141cd1f299a980ec22001603bd8aee1866982a13e8ac44f3eb4.gz) ·
+[Head-correction scopes](../../../evidence/48fe9faa6ef1b67b124d7f6fb99368c7544561689e5a49356aa3db59b41b933b.gz) ·
+[Seed-one head readout](../../../evidence/c0ccfb9e00222c6d01da6bde23433d00de1f2d3f6e9333ca9bd9ac8e53df5195.gz)
+
 At rank 190, width 78 returned 122,275,000 and width 90
 reduced the best basis-row square to 114,756,530, below the
 posted leader of 118,302,679. The final rotation lowered it
@@ -487,6 +500,17 @@ stage totals were 0.069 versus 0.082 CPU seconds at conductor 81 and
 predeclared tighter hall targets.
 [Independent phase checks](../../../evidence/dfc70eacee5b8b37ec234825d88446877b043ce1e474a1515fb5ec2208ca03d7.gz) ·
 [Matched traces and checkpoints](../../../evidence/3fa0091c47159925107311a8a2b86dce877447c5e7dd55b64cd5adcc1decf6d3.gz)
+
+At conductor $2^k p^a$ with $k\geq1$, the physical relation
+alternates signs in blocks of size $d=2^{k-1}p^{a-1}$. Normalize
+each block by its alternating sign and use the cycle of length
+$pd$. A negacyclic wrap changes the sign uniformly within each
+residue class after the shift. It preserves the entire sliding
+grade table. Reconstructing a signed physical word restores both
+the block sign and the wrap. Literal reduction agreed on all
+690 synthetic band decisions and 48 decisions on the verified
+rank-444 and rank-506 frames, including signed HNF membership.
+[Expanded phase controls](../../../evidence/7b549ff11248684984cca6bfa1479e26a07a17436a625f62b005c5ee60bc1008.gz)
 
 In the prime-power cycle, each original class has at most $p-1$
 nonzero entries. Cauchy gives $S_r^2\leq(p-1)Q_r$, so its
