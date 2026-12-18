@@ -38,7 +38,7 @@ their coefficients are laid out as a matrix? And how can two
 representatives both be nearest to the origin? One example introduces a
 cyclotomic tower, the rank-one condition for a tensor, and the
 translation structure of a residue fiber. We then read the same quantities
-in two recorded lattice benchmarks. Only arithmetic, elementary
+in measured lattice benchmarks. Only arithmetic, elementary
 linear algebra, and familiarity with complex numbers are assumed.
 \end{abstract}
 
@@ -454,46 +454,60 @@ the original point inside the ball of its own length. The checks
 leave the rest of the lattice open~\cite{geometry}.
 
 \clearpage
-\paragraph{A score and a minimum answer different questions.}
-The two challenge tables use length cutoffs and compare entries by
-dimension. Each organizer basis comes in Hermite normal form (HNF),
-a triangular integer description of the lattice. We check each vector
-by expressing it as an integer combination of the original basis rows. A certificate of minimum concerns
-one particular input. For example, at dimension \(52\), index \(53\),
-seed \(2\), the certified minimum squared length is \(3\,861\,379\).
-The SVP cutoff is \(3\,860\,609\). Even the shortest vector exceeds
-that cutoff by \(770\) in squared length. It qualifies for Approx-SVP.
-Changing the seed changes the question~\cite{cutoffs}.
+\paragraph{Can a shortest vector miss the cutoff?}
+The challenge compares scores by dimension. A proof of minimality
+concerns one input. At dimension \(52\), index \(53\), seed \(2\),
+the minimum squared length is \(3\,861\,379\). This exceeds the SVP
+cutoff of \(3\,860\,609\) by \(770\). Even a shortest vector can
+qualify only for Approx-SVP on this input~\cite{cutoffs}.
 
 The Hooiwagen register compared its candidates with the public tables
-captured on 18 December 2026 at 11:04 UTC. It selected one candidate per
-dimension and table where it had a qualifying improvement or a vacancy~\cite{ledger}.
+captured on 18 December 2026 at 11:04 UTC. Among dimensions with an
+advertised download or an existing posting, it selected one candidate
+per dimension and table that could replace a leader or fill a vacancy.
+The \(70\) slots span \(61\) distinct dimensions~\cite{ledger}.
 \begin{center}
 \begin{tabular}{@{}lrrr@{}}
 \toprule
-Table & Below a listed leader & Vacant dimension & Pending review\\
+Table & Below a listed leader & Vacant dimension & Candidates\\
 \midrule
-SVP & 9 & 16 & 25\\
-Approx-SVP & 22 & 58 & 80\\
+SVP & 9 & 0 & 9\\
+Approx-SVP & 22 & 39 & 61\\
 \midrule
-Total & 31 & 74 & 105\\
+Total & 31 & 39 & 70\\
 \bottomrule
 \end{tabular}
 \end{center}
-These are proposed entries. Of the \(74\) vacancy candidates, \(35\)
-come from the organizer's online generator in \(19\) dimensions with
-neither a listed download nor a prior posting in the captured tables.
-Admission there remains unconfirmed.
+On their respective inputs, \(8\) of the \(9\) SVP candidates and
+\(0\) of the \(61\) Approx-SVP candidates match a certified minimum in
+the register. Its \(35\) additional records from the online generator,
+across \(19\) unlisted dimensions, are illustrations outside this count~\cite{ledger}.
 
-How many candidates actually attain a proved minimum? Matching each
-vector to its exact input in the separate register of certificates
-gives \(24\) of the \(25\) SVP candidates and \(7\) of the \(80\)
-Approx-SVP candidates. A shortest vector can therefore appear in
-either group~\cite{ledger}.
+\paragraph{Two representatives in the Gaussian plane.}
+Return to \(\Z[i]\) from Section~2. At index \(4\), seed \(0\), the
+\href{https://www.latticechallenge.org/ideallattice-challenge/generator.php}{organizer's generator}
+gives \(u=(529\,049,0)\) and \(v=(228\,734,1)\). Their lattice is the
+kernel of \(\rho(a,b)=a-228\,734b\pmod{529\,049}\). Now compare
+\((228\,734,0)\) and \((0,-1)\). Both have residue \(228\,734\), and
+their difference is exactly \(v\). The whole fiber is \((0,-1)+\ker\rho\),
+with a unique kernel translation to each representative. Subtracting
+\(v\) reduces squared length from \(228\,734^2\) to \(1\). The origin
+lies over residue zero, and the other three unit vectors have different
+residues. Thus \((0,-1)\) is the unique shortest representative of this fiber.
 
-\section*{Questions to check by hand}
+In the zero fiber, a change of basis gives a second exact calculation.
+\[
+     w=-147u+340v=(-643,340),\qquad z=-278u+643v=(340,643).
+\]
+The change of basis has determinant \(-1\), so the rows span the full
+kernel. The quarter-turn \(z=-iw\) makes them perpendicular and equally
+long. Hence \(q(mw+nz)=529\,049(m^2+n^2)\) for integers \(m,n\), and
+exactly \(\pm w,\pm z\) are shortest among the nonzero kernel vectors.
+
+\section*{Five questions to check by hand}
 
 \begin{enumerate}
+\setlength{\itemsep}{0.2em}
 \item Try to define a residue map by sending \(x\) to \(3\bmod17\).
       Which relation decides whether the rule works?
 \item Expand \((1+x)(1+i)\) in powers of \(x\). Find the array,
@@ -540,7 +554,9 @@ Torsor & A set with a group action giving exactly one group element between ever
 \end{tabularx}
 \end{center}
 
+\begingroup\small
 \begin{thebibliography}{9}
+\setlength{\itemsep}{0.12em}
 \bibitem{conrad} Keith Conrad, \emph{Cyclotomic Extensions}.
 \href{https://kconrad.math.uconn.edu/blurbs/galoistheory/cyclotomic.pdf}
   {Expository notes on roots of unity and their automorphisms}.
@@ -563,5 +579,6 @@ and \href{https://github.com/sashakolpakov/hooiwagen/blob/9af71f8d29e05178747b6d
 \href{https://github.com/sashakolpakov/hooiwagen/blob/9af71f8d29e05178747b6d129c0b4a6a0cfa9a17/code/experiments/coefficient-prime-panels/darmstadt/submissions/certified-minima.sqlite3}{minimum certificates} and
 \href{https://www.latticechallenge.org/ideallattice-challenge/}{organizer rules}.
 \end{thebibliography}
+\endgroup
 
 \end{document}

@@ -117,11 +117,20 @@ matrix rank five. The times for the recorded stages, 252.45 and 155.99 CPU
 seconds respectively, exclude earlier basis preparation. The comparison
 measures vector quality. `Same-input comparison`_
 
-At the 18 December 2026 snapshot, the register listed **25 pending SVP**
-and **80 pending Approx-SVP** candidates. Of these, 31 improved on a
-listed leader and 74 would fill a vacancy. The latter include 35 at
-dimensions without a previous posting or advertised download. Organizer
-acceptance remains unconfirmed. `Campaign ledger`_
+At the 18 December 2026 snapshot, the register had **70 candidates across
+61 dimensions** with an advertised download or existing posting. The
+nine SVP candidates beat listed leaders. The 61 Approx-SVP candidates give
+22 improvements and 39 vacancy fills. Eight SVP candidates and zero
+Approx-SVP candidates match a certified minimum on their own input.
+The 35 archival examples at 19 further dimensions are illustrative.
+`Campaign ledger`_
+
+A second fiber to check on paper
+--------------------------------
+
+Section 8 of the :ref:`standalone paper <tensors-and-torsors>` works through
+a Gaussian-plane example. One lattice translation takes a long
+representative to the shortest point of its residue fiber.
 
 .. _Same-input comparison: https://github.com/sashakolpakov/hooiwagen/blob/9af71f8d29e05178747b6d129c0b4a6a0cfa9a17/code/experiments/coefficient-prime-panels/darmstadt/submissions/benchmark-runs/2026-12-17/stock-free-hall/ANALYSIS.md#L3584-L3618
 .. _Campaign ledger: https://github.com/sashakolpakov/hooiwagen/blob/9af71f8d29e05178747b6d129c0b4a6a0cfa9a17/code/experiments/coefficient-prime-panels/darmstadt/submissions/WHOLE-LIST.md

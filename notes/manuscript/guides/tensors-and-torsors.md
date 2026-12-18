@@ -9,7 +9,7 @@
 - Sections 1–2 explain why substituting 2 for an eighth root of unity works modulo 17. A two-by-two coefficient grid displays the intermediate Gaussian field.
 - Sections 3–5 distinguish an outer product from a general tensor and follow a unique translation between any two points in the same fiber. Table 1 lists four representatives. The two shortest tie, and the paper proves that there are no others.
 - Sections 6–7 carry the grid to dimension 320 and compare the additive action on representatives with the Galois action on primitive roots.
-- Section 8 compares Euclidean lengths and squared lengths on two matched inputs. A fractional midpoint explains why an improvement in a real-valued lower bound may leave the allowed integer points unchanged.
+- Section 8 compares Euclidean lengths and squared lengths on two matched inputs. A fractional midpoint explains why an improvement in a real-valued lower bound may leave the allowed integer points unchanged. A Gaussian-plane example then finds the shortest point of a residue fiber by hand.
 
 ## Evidence for section 8
 
