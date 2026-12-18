@@ -3522,3 +3522,55 @@ For each run the registry stores the measured elapsed time, CPU
 time and stage scope. A speedup against an organizer entrant
 requires comparable hardware, target and preparation accounting.
 [Signed results and timing receipts](../../../STRICT-CAMPAIGN.csv).
+
+## Follow-up with 105 review entries and a 20 percent norm gain
+
+Four further direct-generator fixtures fill vacant SVP slots at ranks
+8, 12, 16 and 32. The signed minima are 661,540, 979,585, 1,029,619
+and 1,913,725 squared. The complete shell consists of the returned
+word and its negative on each input. Independent exact rational Gram
+enumeration reproduced all four. The queue now has **25 SVP and 80
+Approx-SVP entries** across 105 slots. Seventy are in dimensions
+advertised or previously posted. Thirty-five come from exact
+organizer-generator inputs for dimensions absent from that archive
+menu and the captured halls. These are verified review candidates.
+[Hall database](../../../entries.sqlite3) · [Certified minima](../../../certified-minima.sqlite3)
+· [Manual review package](../../../Darmstadt-Review.zip).
+
+On the same original rank-320 input (index 425, seed 0), the later
+full-width Hooiwagen search reduced the best signed squared norm to
+**6,768,711,536**, from the organizer leader's 11,113,224,920.
+This is **39.09% lower squared norm and 21.96% shorter Euclidean
+length**. The width-72 and width-88 continuation took 484.36 CPU
+seconds and 484.34 seconds elapsed on Ubuntu. The next width-96 stage
+took 222.39 CPU seconds and 222.37 seconds elapsed. The new word
+appeared 201.59 CPU seconds into that stage. The separately paid
+original basis and its earlier search are recorded in the archived
+input chain. Exact replay checked 13 native callbacks, every row of
+three full-rank bases and the signed organizer expansion.
+[Rank-320 receipt, full input frame and replay references](../../../evidence/8986cb16966133b9d2577eeede6e9d0511561073e5a2b73c30e0e54811399bab.gz).
+
+The independent reread against the **best Approx-SVP posting on each
+exact original** found three other large gains. Those dimensions
+have shorter Approx-SVP leaders on different inputs. Ranks 172 and
+180 also have shorter SVP postings on their same inputs.
+
+| Original rank / index / seed | Best posted squared norm on this Approx input | Hooiwagen squared norm | Shorter Euclidean norm |
+|---|---:|---:|---:|
+| 178 / 358 / 0 | 659,238,853 | 99,494,841 | 61.15% |
+| 172 / 173 / 0 | 499,196,544 | 119,835,743 | 51.00% |
+| 180 / 181 / 0 | 568,474,409 | 142,961,415 | 49.85% |
+
+The independent checker fetched the four original ZIP members and
+15 public vectors and verified their exact organizer coordinates.
+[Historical same-input audit](../../../evidence/cceb5bdfb33c102ce1d3fe840e6f60c52c408b993bee48ca1a18220203690afb.gz).
+
+The smallest 60%-target literal coordinate prefix at rank 320 has
+dimension 250 by the integral Blichfeldt test in the runner. On the
+recorded paid basis, the genuine 184-row section already has a
+certified squared existence bound of 1,601,670,891, below the
+60% target of 1,778,115,987. Its measured width-100 search reached
+9,928,533,828. The full-rank result above is an attained word.
+Its 30% target is 5,445,480,210.
+[Exact prefix pricing and replay](benchmark.py)
+· [Certified-head verification](rank320-425-0-certified-head/replay.py).

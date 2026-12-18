@@ -1,0 +1,107 @@
+{
+  "fixture": [
+    8,
+    15,
+    1703
+  ],
+  "hnf_sha": "992b52012f6237f9559bd8339c4f3afc213805b6d226f4ad498da70ba515c4da",
+  "complete": true,
+  "exit": 0,
+  "cap": 661540,
+  "minimum_q": 661540,
+  "shell": [
+    {
+      "word": [
+        -106,
+        493,
+        355,
+        -41,
+        -364,
+        165,
+        -308,
+        -158
+      ],
+      "t0": 200
+    },
+    {
+      "word": [
+        106,
+        -493,
+        -355,
+        41,
+        364,
+        -165,
+        308,
+        158
+      ],
+      "t0": -200
+    }
+  ],
+  "through": [
+    {
+      "word": [
+        -106,
+        493,
+        355,
+        -41,
+        -364,
+        165,
+        -308,
+        -158
+      ],
+      "q": 661540,
+      "t0": 200
+    },
+    {
+      "word": [
+        106,
+        -493,
+        -355,
+        41,
+        364,
+        -165,
+        308,
+        158
+      ],
+      "q": 661540,
+      "t0": -200
+    }
+  ],
+  "signed_count": 2,
+  "native_visits": 15,
+  "raw_leaves": 2,
+  "raw_zeros": 1,
+  "desc_sha": "fa3562a4584ae731213a7a86a096efdf8270971d20751310210f1ab5d75df247",
+  "cursor_sha": "c7b4ea6821495a8eb0ebc912a385717bcbc0fde124e8f92195d96e25455db0af",
+  "full_frame_sha": "e82536a117f0097dcf7cb0fe9ae0ff2ec3788f7dab7444e998042a868da4b37e",
+  "geometry": "83835aa175b236a23d41b176b006ad277c3b0bd114bc80da3e89ba8e72dee289",
+  "archive_sha": "81783b4a3322e84154bc2395b0b1cf66ee7a27efe59cc1231ba2f32e5e302049",
+  "worker_sha": "a4688bbb88033199f73b1453455bf59413a1a1bed58c3303fea1fa4e7c19ec60",
+  "argv": [
+    "/usr/bin/time",
+    "-f",
+    "%U %S %e %M %x",
+    "-o",
+    "/home/ubuntu/hooiwagen-homework-20261217/organizer-low-svp-four-exact.EMgJkUXi/8-15-1703/time.txt",
+    "timeout",
+    "--signal=TERM",
+    "--kill-after=2s",
+    "55",
+    "/home/ubuntu/hooiwagen-homework-20261217/rank184-376-0-callback-head-TBJ7VySv/closed-ball",
+    "--slice",
+    "/home/ubuntu/hooiwagen-homework-20261217/organizer-low-svp-four-exact.EMgJkUXi/8-15-1703/cursor.txt"
+  ],
+  "native_stdout_sha": "bfc3349c76fbd6fa6829a32f4effc080c6873fa15364fbce4684c6990b1e27be",
+  "native_stderr_sha": "1d5541dccf9a8aa9fce5c7f270b9b4810327454a138a325408c849c3d6607ce3",
+  "prior_cpu": 0.182405548,
+  "native_cpu_rounded": 0.0,
+  "native_wall_rounded": 0.0,
+  "memory_kib": 3584,
+  "native_cpu_ns": {
+    "setup_cpu_ns": 121000,
+    "validation_cpu_ns": 3000,
+    "walk_cpu_ns": 90000
+  },
+  "geometry_and_input_wall": 0.023011756013147533,
+  "total_wall": 0.05153660700307228
+}

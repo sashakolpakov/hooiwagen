@@ -1,0 +1,139 @@
+{
+  "fixture": [
+    16,
+    17,
+    1734
+  ],
+  "hnf_sha": "a347856e45eb45bb045589c3fa0e6e4dc274ff61d1738f7c3b8e0d1659ea72b9",
+  "complete": true,
+  "exit": 0,
+  "cap": 1029619,
+  "minimum_q": 1029619,
+  "shell": [
+    {
+      "word": [
+        -298,
+        -421,
+        578,
+        -216,
+        -149,
+        -75,
+        285,
+        -110,
+        -18,
+        138,
+        -241,
+        108,
+        128,
+        245,
+        256,
+        175
+      ],
+      "t0": -766
+    },
+    {
+      "word": [
+        298,
+        421,
+        -578,
+        216,
+        149,
+        75,
+        -285,
+        110,
+        18,
+        -138,
+        241,
+        -108,
+        -128,
+        -245,
+        -256,
+        -175
+      ],
+      "t0": 766
+    }
+  ],
+  "through": [
+    {
+      "word": [
+        -298,
+        -421,
+        578,
+        -216,
+        -149,
+        -75,
+        285,
+        -110,
+        -18,
+        138,
+        -241,
+        108,
+        128,
+        245,
+        256,
+        175
+      ],
+      "q": 1029619,
+      "t0": -766
+    },
+    {
+      "word": [
+        298,
+        421,
+        -578,
+        216,
+        149,
+        75,
+        -285,
+        110,
+        18,
+        -138,
+        241,
+        -108,
+        -128,
+        -245,
+        -256,
+        -175
+      ],
+      "q": 1029619,
+      "t0": 766
+    }
+  ],
+  "signed_count": 2,
+  "native_visits": 73,
+  "raw_leaves": 2,
+  "raw_zeros": 1,
+  "desc_sha": "7173927db4653cd3009ac545435f3b0922bb3f0a639971b8c448d94efb155ea5",
+  "cursor_sha": "c7b4ea6821495a8eb0ebc912a385717bcbc0fde124e8f92195d96e25455db0af",
+  "full_frame_sha": "1b7a8b6ab8a6f63e29b4d16fd9d0b9a12440d22fa1372df990c499dd0296c7f7",
+  "geometry": "69f7f40e3436723cc13759b99e3a50642cae63fdc6d12aa8d14562b0b985f07e",
+  "archive_sha": "61d7a856d6ce6d0bea364a7fdc22694b73e38ff48373157d511fcdf21eb82a52",
+  "worker_sha": "a4688bbb88033199f73b1453455bf59413a1a1bed58c3303fea1fa4e7c19ec60",
+  "argv": [
+    "/usr/bin/time",
+    "-f",
+    "%U %S %e %M %x",
+    "-o",
+    "/home/ubuntu/hooiwagen-homework-20261217/organizer-low-svp-four-exact.EMgJkUXi/16-17-1734/time.txt",
+    "timeout",
+    "--signal=TERM",
+    "--kill-after=2s",
+    "55",
+    "/home/ubuntu/hooiwagen-homework-20261217/rank184-376-0-callback-head-TBJ7VySv/closed-ball",
+    "--slice",
+    "/home/ubuntu/hooiwagen-homework-20261217/organizer-low-svp-four-exact.EMgJkUXi/16-17-1734/cursor.txt"
+  ],
+  "native_stdout_sha": "1d60c696d09838aed80994d292fe7fa094c492ffa026b84a0f5f434496ff08ca",
+  "native_stderr_sha": "2501f911f212738a7aa88aed5c3ecddfd3962f9d619b582fd5b3a85bf6cdb06b",
+  "prior_cpu": 0.19054381599999995,
+  "native_cpu_rounded": 0.0,
+  "native_wall_rounded": 0.0,
+  "memory_kib": 3360,
+  "native_cpu_ns": {
+    "setup_cpu_ns": 267000,
+    "validation_cpu_ns": 3000,
+    "walk_cpu_ns": 60000
+  },
+  "geometry_and_input_wall": 0.027918260981095955,
+  "total_wall": 0.04425802198238671
+}

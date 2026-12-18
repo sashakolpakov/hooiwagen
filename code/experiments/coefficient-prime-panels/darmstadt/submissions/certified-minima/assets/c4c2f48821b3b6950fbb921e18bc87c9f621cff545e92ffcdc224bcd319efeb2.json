@@ -1,0 +1,59 @@
+{
+  "method": "Exact rational physical Gram LDL enumeration, independent of the native lower-form traversal and cursor order",
+  "input_basis_sha": "bfdc9cfce0ce2711445e98981a11ee6b607093c1807af4d41619470766b4ad84",
+  "n": 12,
+  "cap": 979585,
+  "minimum_q": 979585,
+  "signed_firsts": [
+    [
+      -601,
+      229,
+      130,
+      382,
+      -292,
+      -418,
+      32,
+      -221,
+      -176,
+      108,
+      -199,
+      105
+    ],
+    [
+      601,
+      -229,
+      -130,
+      -382,
+      292,
+      418,
+      -32,
+      221,
+      176,
+      -108,
+      199,
+      -105
+    ]
+  ],
+  "signed_points_through": 2,
+  "recursion_visits": 35,
+  "visits_by_free_dimension": [
+    2,
+    2,
+    4,
+    3,
+    2,
+    3,
+    3,
+    3,
+    4,
+    3,
+    3,
+    2,
+    1
+  ],
+  "positive_factor_checked": true,
+  "exact_signed_set_equals_native": true,
+  "cpu": 0.0022332379999999985,
+  "wall": 0.0022375319967977703,
+  "literal_native_results_sha": "e859d585ae0715ba908c26a0da0b4572960a114291cdec591bb22d5cef2c1cfb"
+}
