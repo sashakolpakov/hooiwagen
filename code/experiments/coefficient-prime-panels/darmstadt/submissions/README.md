@@ -49,8 +49,19 @@ the reviewed method description, adds the Hooiwagen repository link, and
 uses measured CPU and elapsed time when a benchmark receipt matches the
 reviewed source or supporting evidence on the same HNF. The comment
 describes the recorded clock scope. The submission timing SHA links to
-the original benchmark trial. A reviewed note can carry separate timings
-for preparation and the stage where the word was found.
+the original benchmark trial. A checked signed event can link to its
+producing run's timing receipt on the same HNF. A reviewed note can
+carry separate timings for preparation and the stage where the word was
+found.
+
+The organizer's published rules allow inputs from its public online generator.
+The review queue labels a dimension without a ZIP or captured posting
+`online_generator` when its candidate's complete original HNF was downloaded
+from that service. The same stock-free acquisition review and numerical
+cutoffs apply. The label identifies this route for manual review before
+submission. These dimensions have no previous posting in the captured halls.
+[Organizer rules](https://www.latticechallenge.org/ideallattice-challenge/#participation)
+· [Direct generator receipts](organizer-catalog/generated-inputs.csv).
 
 ```sql
 SELECT hall, rank, idx, seed, q, score, vector_file, submission_comment
@@ -91,7 +102,7 @@ a verified signed vector to list a candidate.
 
 [Whole-list assessment](WHOLE-LIST.md) · [One row per public posting](ALL-POSTINGS.csv) · [Vacancies, leaders and candidates by dimension](HALL-DIMENSIONS.csv) · [SQLite database](entries.sqlite3)
 
-The posting sheet includes the original signed vector path, exact squared length, displayed score, entrant, index, seed and dated source. It compares each posting with our best eligible result from the identical input and with our best across that dimension. The dimension sheet covers the union of the [advertised download ranks](organizer-catalog/dimensions.csv) and both captured halls. In either sheet, `hooiwagen_entry_id` links to the historical comparison entry and its signed vector. In the dimension sheet, `hooiwagen_leads_on_public_hall` identifies an existing leader by matching the posted signed vector, its Hooiwagen acquisition evidence and the entrant named in selection.json. A slot can have both a published lead and a pending improvement. On the posting sheet, `hooiwagen_same_input` indicates whether that result uses the posting’s exact index and seed. Filter `posting_count` to zero to include vacancies with no candidate. The `project_` columns use recorded project runs. The `derived_` columns report signed transformations of credited public vectors. New manifests can declare that provenance using `source_group` equal to `project` or `public_derived`.
+The posting sheet includes the original signed vector path, exact squared length, displayed score, entrant, index, seed and dated source. It compares each posting with our best eligible result from the identical input and with our best across that dimension. The dimension sheet covers the [advertised download ranks](organizer-catalog/dimensions.csv), both captured halls and [verified online-generator dimensions](organizer-catalog/generated-inputs.csv). In either sheet, `hooiwagen_entry_id` links to the historical comparison entry and its signed vector. In the dimension sheet, `hooiwagen_leads_on_public_hall` identifies an existing leader by matching the posted signed vector, its Hooiwagen acquisition evidence and the entrant named in selection.json. A slot can have both a published lead and a pending improvement. On the posting sheet, `hooiwagen_same_input` indicates whether that result uses the posting’s exact index and seed. Filter `posting_count` to zero to include vacancies with no candidate. The `project_` columns use recorded project runs. The `derived_` columns report signed transformations of credited public vectors. New manifests can declare that provenance using `source_group` equal to `project` or `public_derived`.
 
 Run `python3 refresh_halls.py` to fetch both halls, validate their signed payloads and refresh this database and its reports. The reader checks both pages again before import. A separate dated snapshot preserves the entries and original labels. A new public input with no archived HNF remains in the posting sheet with membership marked `awaiting HNF`. To verify it, include the official HNF using the fixture-directory option. Captured data can also be replayed with `python3 registry.py sync-standings /path/to/capture --fixture-dir /path/to/hnfs`.
 

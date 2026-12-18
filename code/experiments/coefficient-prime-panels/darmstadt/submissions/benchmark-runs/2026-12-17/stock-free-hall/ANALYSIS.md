@@ -3419,3 +3419,106 @@ qualifying vector requires at least three nonzero
 suffix coefficients on this basis.
 [Zero-middle fibers](../../../evidence/d5094b93f8fb0aa9c22d1b40908dad149062ab979c16f5c8c1bb8d30233ddc7f.gz)
 · [Disjoint remainder and certified visit bound](../../../evidence/de9070f7754114a646ed701d77588152f21655f4ca3c220ba8065c6d7578c9fc.gz).
+
+## Integral combinations and packet rotations
+
+On the paid rank-82 conductor-83 seed-313 bank, exact
+modulo-two and modulo-three joins checked 12,629,529
+projected pair keys for sums of three distinct phase
+orbits. The six nonzero integral returns all lay in
+known orbits. The four-orbit half-sum test priced
+4,236,320 pair keys. Fifteen disjoint matches produced
+105 nonzero signed readings. The best squared norm
+remained 5,643,104. A different minimum-rotation
+routine reproduced the match file byte for byte.
+[Three-orbit search](../../../evidence/8e02cfe7108f08f7dc82ef1458f5e211d0b36906f5bed3d9e619d7be0a068124.gz)
+· [Four-orbit search](../../../evidence/65682a4b5289781fede0d8ed926fbcf1da63593fc96f63243a9376518766869a.gz).
+
+For 80 / 164 / 39, adding each 41-coordinate parity
+track to its shift removes its constant part and
+commutes with cyclotomic phase. The verified 152-orbit
+bank had 941,032 distinct relative pair keys in this
+quotient. The four-distinct-orbit half-sum family
+contains no integral word, regardless of norm. An
+independent literal parity replay reproduced the count.
+The extension used 17.65 CPU seconds.
+[Exact parity coverage and clocks](../../../evidence/c97cb86cecc432ddf2eb55935381a59515a6751c6ad27ad3432d7db85ddcb6a7.gz).
+
+On 100 / 125 / 2, the warm centered W96 search used
+65.15 native CPU seconds for two tours. Its best
+literal return was 11,072,998, above the prior signed
+grade of 10,913,032. For one low-centered callback,
+independent packet omissions offered squared grade
+7,937,662. The shortest genuine phase had grade
+11,303,487. An exact organizer-residue join covered
+52,861,586,610 independent assignments at squared grade
+at most 8,835,756 and found zero matches in 2.38 native
+CPU seconds. An independent recurrence checked both
+half counts and the full count.
+[Warm centered search](../../../evidence/81d575ef8df8137390af47a7c3d05f4041fe4d40d58976ebeffa78e1e4211317.gz)
+· [Organizer-residue join](../../../evidence/b81444ddf3a5023f2b1a04e19de030d38dd2ded8023fdd1119fb1855448f7845.gz).
+
+At rank 92, the Gaussian chart gave full determinant-P
+bases at conductor 188, seeds 0 and 55, using 1.20 and
+1.36 carry CPU seconds. Six physical tours per input
+gave squared norms 9,510,453 and 8,744,494, above the
+Approx replacement cap of 6,748,813. The earlier rank-92
+seed-zero physical word remains shorter.
+[Seed zero](../../../evidence/2ff9de421beb99177e295d022644ad757d545e29d07927b9b6151bbd27d0f253.gz)
+· [Seed 55](../../../evidence/058346618bef61d45871466a4ee868f072e8e2c02f0c69c4011a67802fdfa3de.gz).
+
+## Original inputs from the organizer’s online generator
+
+The 18 December checkpoint has 101 signed end-to-end Hooiwagen
+entries ready for manual review against the 11:04 UTC standings capture.
+Of these, 70 are in advertised ZIP or previously posted dimensions
+(9 SVP, 61 Approx-SVP). The other 31 use 29 byte-verified inputs
+from the organizer’s online generator across 19 previously unposted
+and unadvertised dimensions (12 SVP, 19 Approx-SVP). Every selected
+signed vector was checked in the complete original HNF and against
+the exact cutoff for its own input. These 31 entries have no
+precedent in the captured halls. The organizer decides admission.
+[Participation rules](https://www.latticechallenge.org/ideallattice-challenge/#participation)
+· [Original generator replies and roster](../../../evidence/6570ded7970d2358e319fea5d4301cbc52bfc4fb722080691b5d743b881e4e60.gz)
+· [Review queue](../../../STRICT-CAMPAIGN.csv).
+
+The first run covered one original seed-zero fixture per dimension.
+A second run evaluated eight distinct determinant-selected seeds in
+each of seven fixed dimensions. Five supplied an additional SVP-band
+entry, at ranks 22, 28, 30, 36 and 44. The generator’s exact original
+files were fetched for each selected seed. The complete searches on
+the seed-zero originals at these same five ranks prove that their
+SVP cutoffs lie below their minima. The separate exact certificates
+therefore explain those seed-zero misses while the verified alternate
+seeds show those dimensions can qualify.
+[Per-input certified cutoff gaps](../../../CERTIFIED-CUTOFF-COMMENTS.csv).
+
+The full shortest shell was certified on each alternate seed. Each
+contains exactly the queued word and its negative. Including the
+earlier proofs, all 12 direct-generator SVP selections are exact
+minima on their submitted inputs.
+[Independent exact-minima archive](../../../certified-minima.sqlite3).
+
+## Measured advantage in the 11:04 UTC standings capture
+
+The 101-slot queue has 31 lower leader scores (9 SVP, 22 Approx-SVP)
+and 70 vacant hall slots. On identical original HNFs, end-to-end
+Hooiwagen returns improve 60 of 278 captured Approx-SVP postings,
+including 10 dimension leaders. The corresponding 111 SVP postings
+give 12 exact ties and zero strict gains on the same HNF. The nine
+SVP leader replacements use different seeds or indices at the same
+dimension. Ranking uses the organizer’s per-dimension rules.
+[All postings and original vectors](../../../ALL-POSTINGS.csv)
+· [Organizer rules](https://www.latticechallenge.org/ideallattice-challenge/#participation).
+
+| Original input | Public squared norm | Hooiwagen squared norm | Shorter squared norm | Shorter Euclidean norm |
+|---|---:|---:|---:|---:|
+| 320 / 425 / 0 | 11,113,224,920 | 10,013,650,501 | 9.89% | 5.08% |
+| 272 / 289 / 0 | 2,792,830,493 | 2,552,463,683 | 8.61% | 4.40% |
+| 268 / 269 / 0 | 1,981,299,589 | 1,849,135,512 | 6.67% | 3.39% |
+
+These are comparisons of the signed vectors on the same inputs.
+For each run the registry stores the measured elapsed time, CPU
+time and stage scope. A speedup against an organizer entrant
+requires comparable hardware, target and preparation accounting.
+[Signed results and timing receipts](../../../STRICT-CAMPAIGN.csv).

@@ -1,4 +1,6 @@
 from contextlib import closing
+import gzip
+import json
 from pathlib import Path
 import sqlite3
 import tempfile
@@ -45,17 +47,30 @@ class SubmissionCommentsTest(unittest.TestCase):
             db.executescript("""
                 CREATE TABLE hall_cutoffs(hnf_sha,svp_q_max,approx_q_max);
                 INSERT INTO hall_cutoffs VALUES('one','8','25'),('two','9','25'),('three','8','25');
-                CREATE TABLE dimension_opportunities(rank);
-                INSERT INTO dimension_opportunities VALUES(4);
+                CREATE TABLE dimension_opportunities(hall,rank,dimension_origin);
+                INSERT INTO dimension_opportunities VALUES('Approx-SVP',4,'download');
                 CREATE TABLE acquisition_reviews(entry_id,source_sha,PRIMARY KEY(entry_id,source_sha));
                 INSERT INTO acquisition_reviews VALUES('opening','produced'),('other','different');
-                CREATE TABLE strict_pending(entry_id,source_sha,supporting_sha,q);
-                INSERT INTO strict_pending VALUES('opening','produced','measured','10'),
-                                                 ('other','different','unmeasured','10');
+                CREATE TABLE strict_pending(entry_id,source_sha,supporting_sha,q,hall,rank);
+                INSERT INTO strict_pending VALUES('opening','produced','measured','10','Approx-SVP',4),
+                                                 ('other','different','unmeasured','10','Approx-SVP',4);
                 CREATE TABLE benchmark_trials(hnf_sha,timing_sha,measured_cpu_s,case_wall_s,clock_scope);
                 INSERT INTO benchmark_trials VALUES('one','measured',12.25,18.75,'Cold preparation and exact search.'),
                     ('two','measured',99,101,'Other fixture.'),('two','unrelated',9.25,10.75,'Other acquisition.');
             """)
+            linked = 'a' * 64
+            evidence = home / 'evidence'
+            evidence.mkdir()
+            for source in ('callback', 'different'):
+                signed = json.dumps({'hnf_sha': 'one', 'run': {'result_sha': linked}}).encode()
+                (evidence / f'{source}.gz').write_bytes(gzip.compress(signed))
+            db.execute('INSERT INTO acquisition_reviews VALUES(?,?)', ('linked', 'callback'))
+            db.execute('INSERT INTO strict_pending VALUES(?,?,?,?,?,?)',
+                       ('linked', 'callback', 'plan', '10', 'Approx-SVP', 4))
+            db.executemany('INSERT INTO benchmark_trials VALUES(?,?,?,?,?)', [
+                ('one', linked, 32.25, 38.75, 'Whole cold run.'),
+                ('two', linked, 95.25, 98.75, 'Other fixture.'),
+            ])
             with closing(sqlite3.connect(home/'certified-minima.sqlite3')) as proofs:
                 proofs.executescript(SCHEMA)
                 minima = [('one',4,8,0,'9'), ('two',4,8,1,'9'), ('three',6,9,2,'26')]
@@ -70,6 +85,7 @@ class SubmissionCommentsTest(unittest.TestCase):
                                 disposition='candidate', source_group='project')
             rows = [
                 dict(id='opening',hnf_sha='one', observations=[dict(observations,source_sha='produced')]),
+                dict(id='linked',hnf_sha='one', observations=[dict(observations,source_sha='callback')]),
                 dict(id='other',hnf_sha='two', observations=[dict(observations,source_sha='different',
                      form_note='Reviewed timing took 2.40 CPU seconds.')]),
             ]
@@ -94,3 +110,6 @@ class SubmissionCommentsTest(unittest.TestCase):
             self.assertEqual(notes['other'],f'Reviewed timing took 2.40 CPU seconds. Hooiwagen repository {REPOSITORY}')
             self.assertEqual(db.execute("""SELECT submission_timing_sha FROM strict_submission_comments
                 WHERE entry_id='opening'""").fetchone(), ('measured',))
+            self.assertEqual(db.execute("""SELECT submission_timing_sha FROM strict_submission_comments
+                WHERE entry_id='linked'""").fetchone(), (linked,))
+            self.assertIn('32.25 CPU seconds and 38.75 seconds elapsed', notes['linked'])

@@ -25,6 +25,13 @@ class StrictCampaignTests(unittest.TestCase):
             CREATE TABLE organizer_postings(hall,snapshot_sha,idx,seed,vector_sha,q);
             CREATE TABLE active_captures(hall,snapshot_sha);
             CREATE TABLE hall_dimensions(hall,rank,source_group,posting_count,public_q,public_score);
+            CREATE TABLE generator_samples(hnf_sha,hall_scope);
+            CREATE TABLE test_dimension_origins(rank PRIMARY KEY, origin);
+            CREATE VIEW dimension_opportunities AS
+                SELECT d.hall,d.rank,d.public_q,d.public_score,
+                       coalesce(o.origin,'download') AS dimension_origin
+                FROM hall_dimensions d LEFT JOIN test_dimension_origins o USING(rank)
+                WHERE d.source_group='project';
             INSERT INTO active_captures VALUES('Approx-SVP','snapshot'),('SVP','snapshot');
             INSERT INTO hall_dimensions VALUES('Approx-SVP',2,'project',1,'20',4),
                                               ('SVP',2,'project',0,NULL,NULL);
@@ -71,6 +78,16 @@ class StrictCampaignTests(unittest.TestCase):
                 writer.writerow(HEADER)
                 writer.writerows(self.review)
         add_strict_campaign(self.db,self.home,self.rows)
+
+    def test_online_only_dimension_requires_the_exact_served_input(self):
+        self.db.execute("INSERT INTO test_dimension_origins VALUES(2,'online_generator')")
+        served = self.add_word([2, 2], 1)
+        other = self.add_word([2, 1], 2)
+        self.observe(served, 'Served original', 'hooiwagen_only')
+        self.observe(other, 'Locally generated original', 'hooiwagen_only')
+        self.db.execute("INSERT INTO generator_samples VALUES(?,'online_verified')", (served['hnf_sha'],))
+        self.install()
+        self.assertEqual(self.db.execute("SELECT entry_id FROM strict_pending").fetchall(), [(served['id'],)])
 
     def test_routes_and_evidence_scoped_to_acquisition(self):
         word = self.add_word([2,2],1)

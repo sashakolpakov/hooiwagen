@@ -1,0 +1,114 @@
+[
+  {
+    "rank": 4,
+    "index": 8,
+    "seed": 0,
+    "q": "1284641",
+    "signed_shell_count": 8,
+    "hnf": "86e949155acba53661f58da1f040ef905b39ec1dedbe1ba3ec0a0e69c7c03216"
+  },
+  {
+    "rank": 4,
+    "index": 8,
+    "seed": 1,
+    "q": "1363547",
+    "signed_shell_count": 8,
+    "hnf": "60cb77fd80ab9368f73efa9179f4ee78d492961c95037e51535ea94f84ec10d0"
+  },
+  {
+    "rank": 4,
+    "index": 8,
+    "seed": 2,
+    "q": "827621",
+    "signed_shell_count": 8,
+    "hnf": "eb99145f2d6ecb386aead52b5f85fc26f60ea4971c6bd07f0377f1c4cb192320"
+  },
+  {
+    "rank": 4,
+    "index": 8,
+    "seed": 3,
+    "q": "778933",
+    "signed_shell_count": 8,
+    "hnf": "02e25e934585d44448314507ff6a3d016a0c23d86457d80b9564b0988c140999"
+  },
+  {
+    "rank": 16,
+    "index": 32,
+    "seed": 0,
+    "q": "1711513",
+    "signed_shell_count": 32,
+    "hnf": "c1b428171dacd7306a2ae19e99d574fc89e30707ad439eab5032e7db2c3c03ea"
+  },
+  {
+    "rank": 16,
+    "index": 32,
+    "seed": 1,
+    "q": "1810804",
+    "signed_shell_count": 32,
+    "hnf": "2a6f21a43fac3659ddc75a0d0c629e6b34dd0576c6be8de409c599801e88dc93"
+  },
+  {
+    "rank": 16,
+    "index": 32,
+    "seed": 2,
+    "q": "1676248",
+    "signed_shell_count": 32,
+    "hnf": "0b5f0288a1a516a6d5cce47e40b589fd9e037094f8d478cdebd3c0f4befb5177"
+  },
+  {
+    "rank": 16,
+    "index": 32,
+    "seed": 3,
+    "q": "1732211",
+    "signed_shell_count": 32,
+    "hnf": "4f444fa4952c954b59bdb0cc6f4a33bfb778bba229beb718780d307757657ff1"
+  },
+  {
+    "rank": 32,
+    "index": 64,
+    "seed": 0,
+    "q": "2854632",
+    "signed_shell_count": 64,
+    "hnf": "cdeefd5e6ddbc612781d11dbb9b49a2e0eacbf6acbfb3de46902be687dcffc06"
+  },
+  {
+    "rank": 32,
+    "index": 64,
+    "seed": 1,
+    "q": "2799709",
+    "signed_shell_count": 64,
+    "hnf": "857f77f21be325a8fb7863a98fa07b9a2e93f2667bfbffaf3e3bb0164a12114b"
+  },
+  {
+    "rank": 32,
+    "index": 64,
+    "seed": 2,
+    "q": "2862166",
+    "signed_shell_count": 64,
+    "hnf": "0ed7ddc5f5a3afd8ba0a01fb421e5339dc2491b6c6220bead52b923fdde7b40c"
+  },
+  {
+    "rank": 32,
+    "index": 64,
+    "seed": 3,
+    "q": "2690107",
+    "signed_shell_count": 64,
+    "hnf": "1b4d38f392fd697423d2facb76af4d18e128dc64c70ef5a0b7f69d62923e727a"
+  },
+  {
+    "rank": 40,
+    "index": 41,
+    "seed": 0,
+    "q": "2636046",
+    "signed_shell_count": 4,
+    "hnf": "900c7a23cb9053c82139e128f4b98f93adf2ca4cf4b90d7d7e23d76089e9aab4"
+  },
+  {
+    "rank": 42,
+    "index": 43,
+    "seed": 0,
+    "q": "3134930",
+    "signed_shell_count": 2,
+    "hnf": "5dd300a1f354204d3083f029cff1b2322b2ca13dafe6169c6f3c736f3f6a6ff0"
+  }
+]

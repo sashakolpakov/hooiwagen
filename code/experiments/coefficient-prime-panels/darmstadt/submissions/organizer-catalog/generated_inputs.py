@@ -1,4 +1,4 @@
-"""Verify the five low-rank dimensions and their archived seeds; --refresh also queries the public generator."""
+"""Verify registered generator specimens. An optional refresh fetches their original bytes."""
 import argparse
 import csv
 from datetime import datetime, timezone
@@ -53,51 +53,61 @@ def main():
     parser.add_argument('--refresh', action='store_true', help='request fresh organizer samples and save receipt')
     args = parser.parse_args()
     previous = []
-    if not args.refresh:
+    fields = FIELDS
+    if RECEIPT.is_file():
         with RECEIPT.open(encoding='utf-8', newline='') as stream:
             reader = csv.DictReader(stream)
-            if tuple(reader.fieldnames or ()) != FIELDS:
+            fields = tuple(reader.fieldnames or ())
+            if fields not in (FIELDS, (*FIELDS, 'hall_scope')):
                 raise ValueError('Unexpected receipt columns')
             previous = list(reader)
+    if previous:
+        expected = [tuple(int(row[key]) for key in ('rank', 'idx', 'seed')) for row in previous]
+    elif args.refresh:
+        expected = [(rank, index, seed) for rank, (index, seeds) in INPUTS.items() for seed in seeds]
+    else:
+        raise ValueError('Generator sample receipts are missing')
 
     result = []
     words = 0
     with sqlite3.connect((BASE / 'entries.sqlite3').as_uri()+'?mode=ro', uri=True) as db:
         db.row_factory = sqlite3.Row
         db.execute('BEGIN')
-        for rank,(index,seeds) in INPUTS.items():
-            for seed in seeds:
-                inp = db.execute('SELECT * FROM inputs WHERE idx=? AND seed=?', (index,seed)).fetchone()
-                if inp is None:
-                    raise ValueError(f'Missing registered index {index}, seed {seed}')
-                raw = wire_bytes(BASE / inp['fixture'])
-                basis = Basis.read(raw)
-                if (basis.rank,basis.index,basis.seed,basis.sha) != (rank,index,seed,inp['hnf_sha']):
-                    raise ValueError('Organizer fixture disagrees with registry identity')
-                if args.refresh:
-                    live = sample(index,seed)
-                    if live != raw:
-                        raise ValueError(f'Organizer bytes changed for index {index}, seed {seed}')
-                    observed = datetime.now(timezone.utc).isoformat(timespec='seconds')
-                else:
-                    if len(previous) <= len(result):
-                        raise ValueError('Receipt has missing rows')
-                    observed = previous[len(result)]['observed_utc']
-                    stamp = datetime.fromisoformat(observed)
-                    if stamp.tzinfo is None or stamp.utcoffset().total_seconds():
-                        raise ValueError('Receipt timestamp must be UTC')
-                result.append(dict(rank=str(rank),idx=str(index),seed=str(seed),hnf_sha256=basis.sha,
-                                   source_url=GENERATOR,observed_utc=observed))
-                words += verify_vectors(db,basis)
+        for ordinal, (rank, index, seed) in enumerate(expected):
+            inp = db.execute('SELECT * FROM inputs WHERE idx=? AND seed=?', (index,seed)).fetchone()
+            if inp is None:
+                raise ValueError(f'Missing registered index {index}, seed {seed}')
+            raw = wire_bytes(BASE / inp['fixture'])
+            basis = Basis.read(raw)
+            if (basis.rank,basis.index,basis.seed,basis.sha) != (rank,index,seed,inp['hnf_sha']):
+                raise ValueError('Organizer fixture disagrees with registry identity')
+            if args.refresh:
+                live = sample(index,seed)
+                if live != raw:
+                    raise ValueError(f'Organizer bytes changed for index {index}, seed {seed}')
+                observed = datetime.now(timezone.utc).isoformat(timespec='seconds')
+            else:
+                observed = previous[ordinal]['observed_utc']
+                stamp = datetime.fromisoformat(observed)
+                if stamp.tzinfo is None or stamp.utcoffset().total_seconds():
+                    raise ValueError('Receipt timestamp must be UTC')
+            row = dict(rank=str(rank),idx=str(index),seed=str(seed),hnf_sha256=basis.sha,
+                       source_url=GENERATOR,observed_utc=observed)
+            if 'hall_scope' in fields:
+                row['hall_scope'] = previous[ordinal]['hall_scope']
+                if row['hall_scope'] not in ('archive', 'online_verified'):
+                    raise ValueError(f"Unknown Hall scope for index {index}, seed {seed}")
+            result.append(row)
+            words += verify_vectors(db,basis)
     if args.refresh:
         buf = StringIO(newline='')
-        writer = csv.DictWriter(buf, fieldnames=FIELDS, lineterminator='\n')
+        writer = csv.DictWriter(buf, fieldnames=fields, lineterminator='\n')
         writer.writeheader()
         writer.writerows(result)
         atomic(RECEIPT,buf.getvalue().encode())
     elif previous != result:
         raise ValueError('Receipt differs from the registered generator inputs')
-    print(f'Checked {len(result)} generator inputs across {len(INPUTS)} dimensions and {words} signed records.')
+    print(f'Checked {len(result)} generator inputs across {len({row["rank"] for row in result})} dimensions and {words} signed records.')
 
 
 if __name__ == '__main__':

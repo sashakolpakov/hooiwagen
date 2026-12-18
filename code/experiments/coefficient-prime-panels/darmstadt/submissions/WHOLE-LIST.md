@@ -1,19 +1,19 @@
 # Hooiwagen hall campaign
 
-**70 pending Hooiwagen-only entries across 554 dimension-and-hall slots.** A counted entry requires a reviewed acquisition from the organizer input through basis preparation and final vector search. Each hall uses its own entry cutoff and dimension leader.
+**101 pending Hooiwagen-only entries across 592 dimension-and-hall slots.** A counted entry requires a reviewed acquisition from the organizer input through basis preparation and final vector search. Each hall uses its own entry cutoff and dimension leader.
 
 | Hall | Occupied dimensions | Vacant dimensions | Replacements ready | Fills ready |
 |---|---:|---:|---:|---:|
-| SVP | 43 | 234 | 9 | 0 |
-| Approx-SVP | 95 | 182 | 22 | 39 |
+| SVP | 43 | 253 | 9 | 12 |
+| Approx-SVP | 95 | 201 | 22 | 58 |
 
 [Ready entries](STRICT-CAMPAIGN.csv) · [Every dimension and hall](HALL-DIMENSIONS.csv) · [Hall database](entries.sqlite3)
 
 ## Archived acquisitions
 
-The earlier tally selected 17 candidates with a documented Hooiwagen stage. For 17 of those selections the producing run used stock in its acquisition chain. A different independently documented acquisition of the same vector can qualify on its own evidence. [Acquisition reviews](acquisition-reviews.tsv) · [Historical candidates and signed receipts](HOOIWAGEN-ENTRIES.csv)
+The earlier tally selected 20 candidates with a documented Hooiwagen stage. For 17 of those selections the producing run used stock in its acquisition chain. A different independently documented acquisition of the same vector can qualify on its own evidence. [Acquisition reviews](acquisition-reviews.tsv) · [Historical candidates and signed receipts](HOOIWAGEN-ENTRIES.csv)
 
-The earlier run inventory documented at least one Hooiwagen stage in 228 of 277 dimensions. It contained no project-method trial for the other 49. That coverage figure includes runs on prepared bases.
+The earlier run inventory documented at least one Hooiwagen stage in 247 of 296 dimensions. It contained no project-method trial for the other 49. That coverage figure includes runs on prepared bases.
 
 ## Direct runs on the organizer input
 
@@ -23,7 +23,7 @@ The unchanged phase reader has input receipts for 1,639 fixtures, including thos
 
 The download audit covers 1,396 seed-zero fixtures in 243 advertised dimensions. It made 1,303 additional calls and checked the input range of 713,477 other rows without invoking the reader on them. Previously exercised rows retain their original measurements. [Download audit](benchmark-runs/2026-12-17/literal-hnf-reader/catalog-summary.json)
 
-The stock-free acquisition archive records 2878 measured trials across 229 dimensions. These are separate from the original raw-reader failures. See the signed outputs, capped searches and preparation receipts in the [stock-free runs](benchmark-runs/2026-12-17/stock-free-hall/README.md).
+The stock-free acquisition archive records 3055 measured trials across 247 dimensions. These are separate from the original raw-reader failures. See the signed outputs, capped searches and preparation receipts in the [stock-free runs](benchmark-runs/2026-12-17/stock-free-hall/README.md).
 
 The separate closed-ball worker also stopped during preparation on rank/index/seed 52/53/0, 60/93/22. [Worker results](benchmark-runs/2026-12-17/literal-hnf-reader/closed-ball-check.json)
 
@@ -34,11 +34,10 @@ The capture contains **389 public postings** in 97 dimensions. The historical di
 
 The database contains 3 distinct signed vectors with shorter exact length and the same displayed score as the published leader at Approx-SVP rank 178, Approx-SVP rank 250. The organizer describes the comparison in terms of vector length. The active queue uses exact lengths and labels a display tie when the acquisition qualifies. [Organizer rules](https://www.latticechallenge.org/ideallattice-challenge/index.php) · [One verified vector per tied-score slot](EXACT-LENGTH-TIES.csv)
 
-The [organizer catalog](organizer-catalog/dimensions.csv) advertises 243 dimensions. The union of its clickable downloads and the posted dimensions contains 277 ranks. 180 catalog ranks have no posting in either hall.
+The [organizer catalog](organizer-catalog/dimensions.csv) advertises 243 dimensions. The union of its clickable downloads and the posted dimensions contains 277 ranks. 180 of those ranks have no posting in either hall.
 The archived ZIP directories identify [1,396 sample inputs](organizer-catalog/indices.csv) by rank, index and seed.
-
-The archive also holds eligible-length local results at ranks 4, 16, 32, 40, 42. These dimensions have neither an advertised download nor a posting in the snapshot. Organizer acceptance is unconfirmed. They are recorded in the SQLite view `unlisted_local_results` and excluded from the vacancy count.
-The official generator returned the archived input bytes for **5 additional hall/dimension candidates** outside the coverage above. Admission at these dimensions has no precedent in the captured standings. [Generator-authenticated candidates](GENERATOR-ONLY.csv)
+Direct downloads from the [organizer’s online generator](organizer-catalog/generated-inputs.csv) add 19 ranks to review. The queue marks their provenance as `online_generator` and uses exact organizer-served inputs.
+The official generator returned the archived input bytes for **31 hall/dimension candidates** in ranks without a ZIP or posting. Admission at these dimensions has no precedent in the captured standings. [Generator-authenticated candidates](GENERATOR-ONLY.csv)
 
 [Original trial inventory](benchmark-runs/2026-12-17/hooiwagen-readouts/dimension-coverage.csv) · [Organizer rules](https://www.latticechallenge.org/ideallattice-challenge/) · [Separate certified-minima database](certified-minima.sqlite3)
 

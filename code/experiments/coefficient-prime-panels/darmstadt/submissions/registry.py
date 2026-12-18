@@ -572,6 +572,7 @@ def strict_review_rows(home, rows):
             obs = strict_observation(r, slot['source_sha'])
             result.append({**r, **obs, 'note': slot['submission_comment'], 'observed': slot['observed'],
                            'submission_timing_sha': slot['submission_timing_sha'], 'repository_url': slot['repository_url'],
+                           'dimension_origin': slot['dimension_origin'],
                            'hall': slot['hall'], 'svp_q_max': slot['svp_q_max'], 'snapshot_sha': slot['snapshot_sha'],
                            'best_q': slot['public_q'], 'best_score': slot['public_score'],
                            'comparison': slot['comparison'], 'vector_text': (home/vecfile(r)).read_text(),

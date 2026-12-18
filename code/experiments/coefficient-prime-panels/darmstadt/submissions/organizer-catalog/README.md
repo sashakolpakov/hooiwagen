@@ -6,4 +6,9 @@ The capture retains the [organizer page](index.html.gz) and the [ZIP central dir
 
 Run `python3 -B catalog.py` here to regenerate both tables in memory and compare them byte for byte with the committed CSVs. Run `python3 -B catalog.py --refresh` to fetch fresh metadata. [Whole-list assessment](../WHOLE-LIST.md)
 
-The separate [generator receipts](generated-inputs.csv) pin 14 inputs returned by the organizer at five dimensions outside the menu and captured halls. Run `python3 -I -B generated_inputs.py` to compare the hashes and signed records offline. Its `--refresh` option repeats only the generator requests. [Generator-only results](../GENERATOR-ONLY.csv)
+The [generator receipts](generated-inputs.csv) pin original inputs returned by the
+organizer outside the menu and captured halls. The `hall_scope` value
+`online_verified` identifies directly downloaded specimens used in the strict
+review queue. Run `python3 -I -B generated_inputs.py` to compare the hashes and
+signed records offline. Its `--refresh` option repeats the generator requests.
+[Generator-only results](../GENERATOR-ONLY.csv)

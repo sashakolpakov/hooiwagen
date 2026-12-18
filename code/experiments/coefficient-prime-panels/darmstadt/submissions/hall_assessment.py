@@ -121,7 +121,8 @@ def add_assessment(db, home, rows, captures, postings, review=()):
         CREATE TABLE download_samples(rank INTEGER REFERENCES offered_dimensions,idx INTEGER,seed INTEGER,
             member TEXT, PRIMARY KEY(rank,idx,seed));
         CREATE TABLE archived_method_ranks(rank INTEGER PRIMARY KEY);
-        CREATE TABLE generator_samples(hnf_sha TEXT PRIMARY KEY REFERENCES inputs,source_url TEXT,observed_utc TEXT);
+        CREATE TABLE generator_samples(hnf_sha TEXT PRIMARY KEY REFERENCES inputs,source_url TEXT,
+            observed_utc TEXT,hall_scope TEXT NOT NULL);
         CREATE TABLE benchmark_trials(run TEXT,batch TEXT,rank INTEGER,idx INTEGER,seed INTEGER,
             outcome TEXT,scored_rows INTEGER,measured_cpu_s REAL,clock_scope TEXT,case_wall_s REAL,
             best_svp_q TEXT,best_approx_q TEXT,hnf_sha TEXT,timing_member TEXT,timing_sha TEXT,
@@ -149,8 +150,15 @@ def add_assessment(db, home, rows, captures, postings, review=()):
                                    (r['hnf_sha256'],)).fetchone()
                 if ident != tuple(int(r[k]) for k in ('rank','idx','seed')):
                     raise ValueError(f"Generator receipt disagrees with stored HNF {r['hnf_sha256']}")
-                db.execute('INSERT INTO generator_samples VALUES(?,?,?)',
-                           (r['hnf_sha256'],r['source_url'],r['observed_utc']))
+                scope = r.get('hall_scope') or 'archive'
+                if scope not in ('archive', 'online_verified'):
+                    raise ValueError(f"Unrecognized generator source scope {scope!r}")
+                if scope == 'online_verified' and r['source_url'] != (
+                    'https://www.latticechallenge.org/ideallattice-challenge/generator.php'
+                ):
+                    raise ValueError('Direct generator samples require the organizer generator URL')
+                db.execute('INSERT INTO generator_samples VALUES(?,?,?,?)',
+                           (r['hnf_sha256'],r['source_url'],r['observed_utc'],scope))
     for inventory in sorted((home / 'benchmark-runs').glob('*/hooiwagen-readouts/dimension-coverage.csv')):
         raw = inventory.read_bytes()
         metadata = json.loads(inventory.with_name('dimension-coverage-sources.json').read_bytes())
@@ -193,7 +201,9 @@ def add_assessment(db, home, rows, captures, postings, review=()):
     for p in current:
         by_dimension[p['hall'],p['rank']].append(p)
     offered = {n for n, in db.execute('SELECT rank FROM offered_dimensions')}
-    dimensions = sorted(offered | {p['rank'] for p in postings})
+    online = {n for n, in db.execute("""SELECT rank FROM generator_samples JOIN inputs USING(hnf_sha)
+                                       WHERE hall_scope='online_verified'""")}
+    dimensions = sorted(offered | {p['rank'] for p in postings} | online)
     best_input, best_dimension, unrestricted = {}, {}, {}
     # The first occurrence in increasing exact length is a minimizer in each group.
     for r in sorted(rows, key=lambda r: (int(r['q']),r['id'])):
@@ -266,7 +276,10 @@ def add_assessment(db, home, rows, captures, postings, review=()):
                  b.verdict AS derived_verdict,b.local_score AS derived_score,b.local_q AS derived_q,
                  b.entry_id AS derived_entry_id,
                  r.idx AS review_index,r.seed AS review_seed,r.q AS review_q,r.score AS review_score,
-                 r.entry_id AS review_entry_id,r.reason AS review_reason,e.vector_file AS review_vector_file
+                 r.entry_id AS review_entry_id,r.reason AS review_reason,e.vector_file AS review_vector_file,
+                 CASE WHEN d.rank IS NOT NULL THEN 'download'
+                      WHEN EXISTS (SELECT 1 FROM organizer_postings p WHERE p.rank=a.rank) THEN 'posted'
+                      ELSE 'online_generator' END AS dimension_origin
             FROM hall_dimensions a JOIN hall_dimensions b USING(hall,rank)
             LEFT JOIN offered_dimensions d USING(rank)
             LEFT JOIN review_candidates r USING(hall,rank)
@@ -276,7 +289,8 @@ def add_assessment(db, home, rows, captures, postings, review=()):
           SELECT i.rank,i.idx,i.seed,r.hall,e.q,e.id,e.vector_file
             FROM routed_entries r JOIN entries e ON e.id=r.entry_id JOIN inputs i USING(hnf_sha)
            WHERE r.source_group='project' AND r.hall IN ('SVP','Approx-SVP')
-             AND NOT EXISTS (SELECT 1 FROM hall_dimensions d WHERE d.rank=i.rank);
+             AND NOT EXISTS (SELECT 1 FROM offered_dimensions d WHERE d.rank=i.rank)
+             AND NOT EXISTS (SELECT 1 FROM organizer_postings p WHERE p.rank=i.rank);
         CREATE VIEW generator_only_results AS
           WITH ranked AS (
               SELECT u.*,g.hnf_sha,g.source_url,g.observed_utc,
@@ -461,12 +475,21 @@ def summary_report(db, captures):
     offered = count('offered_dimensions')
     if offered:
         sample_count = count('download_samples')
+        online_count = db.execute("""SELECT count(DISTINCT rank) FROM dimension_opportunities
+                                    WHERE dimension_origin='online_generator'""").fetchone()[0]
+        archive_dimensions = dimensions - online_count
         lines.extend(['', f'The [organizer catalog](organizer-catalog/dimensions.csv) advertises {offered} dimensions. '
-                      f'The union of its clickable downloads and the posted dimensions contains {dimensions} ranks. '
-                      f'{dimensions-posted} catalog ranks have no posting in either hall.'])
+                      f'The union of its clickable downloads and the posted dimensions contains {archive_dimensions} ranks. '
+                      f'{archive_dimensions-posted} of those ranks have no posting in either hall.'])
         if sample_count:
             lines.append(f'The archived ZIP directories identify [{sample_count:,} sample inputs](organizer-catalog/indices.csv) by rank, index and seed.')
-        outside = db.execute('SELECT DISTINCT rank FROM unlisted_local_results ORDER BY rank').fetchall()
+        if online_count:
+            lines.append(f'Direct downloads from the [organizer’s online generator](organizer-catalog/generated-inputs.csv) '
+                         f'add {online_count} ranks to review. The queue marks their provenance as '
+                         '`online_generator` and uses exact organizer-served inputs.')
+        outside = db.execute('''SELECT DISTINCT rank FROM unlisted_local_results u
+            WHERE NOT EXISTS (SELECT 1 FROM dimension_opportunities d WHERE d.rank=u.rank)
+            ORDER BY rank''').fetchall()
         if outside:
             labels = ', '.join(str(n) for n, in outside)
             lines.extend(['', f'The archive also holds eligible-length local results at ranks {labels}. '
@@ -476,7 +499,7 @@ def summary_report(db, captures):
     generator_count = count('generator_only_results')
     if generator_count:
         lines.append(f'The official generator returned the archived input bytes for '
-                     f'**{generator_count} additional hall/dimension candidates** outside the coverage above. '
+                     f'**{generator_count} hall/dimension candidates** in ranks without a ZIP or posting. '
                      'Admission at these dimensions has no precedent in the captured standings. '
                      '[Generator-authenticated candidates](GENERATOR-ONLY.csv)')
     lines.extend(['', '[Original trial inventory](benchmark-runs/2026-12-17/hooiwagen-readouts/dimension-coverage.csv) · '

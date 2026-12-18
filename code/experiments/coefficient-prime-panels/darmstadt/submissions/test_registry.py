@@ -358,6 +358,23 @@ class ArchiveTest(unittest.TestCase):
                 self.assertEqual(record['hooiwagen_end_to_end_reviewed'], '1' if expected else '')
                 self.assertEqual(record['hooiwagen_reviewed_form_note'], form_note if expected else '')
 
+        halls = {h: dict(saved_utc='2026-01-02T00:00:00Z') for h in ('Approx', 'SVP')}
+        raw = json.dumps(dict(halls=halls, postings=[])).encode()
+        registry.atomic(self.home / 'snapshots' / (digest(raw) + '.json.gz'), gzip.compress(raw, mtime=0))
+        _, pending = registry.refresh(self.home)
+        self.assertEqual(pending, [])
+        url = 'https://www.latticechallenge.org/ideallattice-challenge/generator.php'
+        registry.atomic(self.home / 'organizer-catalog' / 'generated-inputs.csv', (
+            'rank,idx,seed,hnf_sha256,source_url,observed_utc,hall_scope\n'
+            f'2,4,1,{entry["hnf_sha"]},{url},2026-01-02T00:00:00Z,online_verified\n'
+        ).encode())
+        _, pending = registry.refresh(self.home)
+        self.assertEqual([r['id'] for r in pending], [entry['id']])
+        self.assertIn(url, pending[0]['note'])
+        with (self.home / 'STRICT-CAMPAIGN.csv').open(newline='') as handle:
+            record, = csv.DictReader(handle)
+        self.assertEqual(record['dimension_origin'], 'online_generator')
+
     def test_exact_improvement_with_tied_display_in_both_manual_kits(self):
         from exporter import export_kit, export_review_kit
         # The two-square lengths 9 and 10 both display as 3.

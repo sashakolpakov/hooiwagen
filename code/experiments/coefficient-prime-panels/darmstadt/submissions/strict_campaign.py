@@ -91,10 +91,13 @@ def add_strict_campaign(db, home, rows):
                     d.public_q,d.public_score,a.source_sha,a.supporting_sha,a.reason
             FROM acquisition_reviews a JOIN routed_entries r USING(entry_id)
             JOIN entries e ON e.id=r.entry_id JOIN inputs i USING(hnf_sha)
-            JOIN hall_dimensions d ON (d.hall,d.rank,d.source_group)=(r.hall,i.rank,'project')
+            JOIN dimension_opportunities d ON (d.hall,d.rank)=(r.hall,i.rank)
             JOIN active_captures c ON c.hall=r.hall
             WHERE a.status='hooiwagen_only' AND r.source_group='project'
               AND r.hall IN ('SVP','Approx-SVP')
+              AND (d.dimension_origin != 'online_generator' OR EXISTS (
+                SELECT 1 FROM generator_samples g
+                WHERE g.hnf_sha=e.hnf_sha AND g.hall_scope='online_verified'))
             ORDER BY r.entry_id,a.source_sha""")
     for ident, hall, rank, idx, seed, q, path, leader, score, sha, support, reason in eligible:
         row = records[ident]

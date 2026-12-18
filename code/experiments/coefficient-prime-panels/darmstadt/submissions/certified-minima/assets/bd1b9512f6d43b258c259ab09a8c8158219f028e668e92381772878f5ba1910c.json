@@ -1,0 +1,344 @@
+[
+  {
+    "rank": 4,
+    "index": 8,
+    "seed": 0,
+    "sha256": "86e949155acba53661f58da1f040ef905b39ec1dedbe1ba3ec0a0e69c7c03216",
+    "fixture": "inputs/86e949155acba53661f58da1f040ef905b39ec1dedbe1ba3ec0a0e69c7c03216.hnf.gz",
+    "support": 4,
+    "source_url": "https://www.latticechallenge.org/ideallattice-challenge/generator.php",
+    "method": "POST to public generator, no participant or submission fields",
+    "generator_fields": {
+      "dimension": 8,
+      "seed": 0,
+      "sent": "true"
+    },
+    "received_utc": "2026-12-18T13:53:34.075623+00:00",
+    "content_type": "text/plain;charset=UTF-8",
+    "response_bytes": 106
+  },
+  {
+    "rank": 6,
+    "index": 7,
+    "seed": 0,
+    "sha256": "731599b6f6fd137eee8d053b27d02dcdf67b692fecda06e3eb05663b7c262b39",
+    "fixture": "inputs/731599b6f6fd137eee8d053b27d02dcdf67b692fecda06e3eb05663b7c262b39.hnf.gz",
+    "support": 6,
+    "source_url": "https://www.latticechallenge.org/ideallattice-challenge/generator.php",
+    "method": "POST to public generator, no participant or submission fields",
+    "generator_fields": {
+      "dimension": 7,
+      "seed": 0,
+      "sent": "true"
+    },
+    "received_utc": "2026-12-18T13:53:34.077721+00:00",
+    "content_type": "text/plain;charset=UTF-8",
+    "response_bytes": 212
+  },
+  {
+    "rank": 8,
+    "index": 16,
+    "seed": 0,
+    "sha256": "5aebc61e41d57eb102f8334742f3d4541ff27fd6fc9f621f904aa85ff0c5f66b",
+    "fixture": "inputs/5aebc61e41d57eb102f8334742f3d4541ff27fd6fc9f621f904aa85ff0c5f66b.hnf.gz",
+    "support": 8,
+    "source_url": "https://www.latticechallenge.org/ideallattice-challenge/generator.php",
+    "method": "POST to public generator, no participant or submission fields",
+    "generator_fields": {
+      "dimension": 16,
+      "seed": 0,
+      "sent": "true"
+    },
+    "received_utc": "2026-12-18T13:53:34.073562+00:00",
+    "content_type": "text/plain;charset=UTF-8",
+    "response_bytes": 359
+  },
+  {
+    "rank": 10,
+    "index": 11,
+    "seed": 0,
+    "sha256": "e378f2818de35cf769b2a52b6d15ce91ca0c09cdd7c8ee7f44246b4808a13fc9",
+    "fixture": "inputs/e378f2818de35cf769b2a52b6d15ce91ca0c09cdd7c8ee7f44246b4808a13fc9.hnf.gz",
+    "support": 10,
+    "source_url": "https://www.latticechallenge.org/ideallattice-challenge/generator.php",
+    "method": "POST to public generator, no participant or submission fields",
+    "generator_fields": {
+      "dimension": 11,
+      "seed": 0,
+      "sent": "true"
+    },
+    "received_utc": "2026-12-18T13:53:34.751505+00:00",
+    "content_type": "text/plain;charset=UTF-8",
+    "response_bytes": 548
+  },
+  {
+    "rank": 12,
+    "index": 13,
+    "seed": 0,
+    "sha256": "32e60d8d0ce77c52374f4f8f607a867da3a2fe58dfac5b3c3e6f1470aba006ff",
+    "fixture": "inputs/32e60d8d0ce77c52374f4f8f607a867da3a2fe58dfac5b3c3e6f1470aba006ff.hnf.gz",
+    "support": 12,
+    "source_url": "https://www.latticechallenge.org/ideallattice-challenge/generator.php",
+    "method": "POST to public generator, no participant or submission fields",
+    "generator_fields": {
+      "dimension": 13,
+      "seed": 0,
+      "sent": "true"
+    },
+    "received_utc": "2026-12-18T13:53:34.748439+00:00",
+    "content_type": "text/plain;charset=UTF-8",
+    "response_bytes": 773
+  },
+  {
+    "rank": 16,
+    "index": 32,
+    "seed": 0,
+    "sha256": "c1b428171dacd7306a2ae19e99d574fc89e30707ad439eab5032e7db2c3c03ea",
+    "fixture": "inputs/c1b428171dacd7306a2ae19e99d574fc89e30707ad439eab5032e7db2c3c03ea.hnf.gz",
+    "support": 16,
+    "source_url": "https://www.latticechallenge.org/ideallattice-challenge/generator.php",
+    "method": "POST to public generator, no participant or submission fields",
+    "generator_fields": {
+      "dimension": 32,
+      "seed": 0,
+      "sent": "true"
+    },
+    "received_utc": "2026-12-18T13:53:34.752625+00:00",
+    "content_type": "text/plain;charset=UTF-8",
+    "response_bytes": 1342
+  },
+  {
+    "rank": 18,
+    "index": 19,
+    "seed": 0,
+    "sha256": "eb94b4040ea5acfd1c22458260d59063572f6a2fab510aee796673de05c2db66",
+    "fixture": "inputs/eb94b4040ea5acfd1c22458260d59063572f6a2fab510aee796673de05c2db66.hnf.gz",
+    "support": 18,
+    "source_url": "https://www.latticechallenge.org/ideallattice-challenge/generator.php",
+    "method": "POST to public generator, no participant or submission fields",
+    "generator_fields": {
+      "dimension": 19,
+      "seed": 0,
+      "sent": "true"
+    },
+    "received_utc": "2026-12-18T13:53:35.536946+00:00",
+    "content_type": "text/plain;charset=UTF-8",
+    "response_bytes": 1686
+  },
+  {
+    "rank": 20,
+    "index": 25,
+    "seed": 0,
+    "sha256": "c9c05217be1ed7f0d3a89c364ae0648b1d03e63561d319810c51390b13791c1e",
+    "fixture": "inputs/c9c05217be1ed7f0d3a89c364ae0648b1d03e63561d319810c51390b13791c1e.hnf.gz",
+    "support": 20,
+    "source_url": "https://www.latticechallenge.org/ideallattice-challenge/generator.php",
+    "method": "POST to public generator, no participant or submission fields",
+    "generator_fields": {
+      "dimension": 25,
+      "seed": 0,
+      "sent": "true"
+    },
+    "received_utc": "2026-12-18T13:53:35.531278+00:00",
+    "content_type": "text/plain;charset=UTF-8",
+    "response_bytes": 2081
+  },
+  {
+    "rank": 22,
+    "index": 23,
+    "seed": 0,
+    "sha256": "964607813ecd668994dc1ae31042200e4513f542519a489d9283e8fb736996dc",
+    "fixture": "inputs/964607813ecd668994dc1ae31042200e4513f542519a489d9283e8fb736996dc.hnf.gz",
+    "support": 22,
+    "source_url": "https://www.latticechallenge.org/ideallattice-challenge/generator.php",
+    "method": "POST to public generator, no participant or submission fields",
+    "generator_fields": {
+      "dimension": 23,
+      "seed": 0,
+      "sent": "true"
+    },
+    "received_utc": "2026-12-18T13:53:35.537986+00:00",
+    "content_type": "text/plain;charset=UTF-8",
+    "response_bytes": 2508
+  },
+  {
+    "rank": 24,
+    "index": 72,
+    "seed": 0,
+    "sha256": "bc3f31eee4f65f272f213e56c1321fbd12871425f4209cf831a0d573fa89d750",
+    "fixture": "inputs/bc3f31eee4f65f272f213e56c1321fbd12871425f4209cf831a0d573fa89d750.hnf.gz",
+    "support": 24,
+    "source_url": "https://www.latticechallenge.org/ideallattice-challenge/generator.php",
+    "method": "POST to public generator, no participant or submission fields",
+    "generator_fields": {
+      "dimension": 72,
+      "seed": 0,
+      "sent": "true"
+    },
+    "received_utc": "2026-12-18T13:53:36.173892+00:00",
+    "content_type": "text/plain;charset=UTF-8",
+    "response_bytes": 2974
+  },
+  {
+    "rank": 28,
+    "index": 29,
+    "seed": 0,
+    "sha256": "ee48e8b41408485d9506617c82da3132dcdc612132dd427b74f666f3064e0d63",
+    "fixture": "inputs/ee48e8b41408485d9506617c82da3132dcdc612132dd427b74f666f3064e0d63.hnf.gz",
+    "support": 28,
+    "source_url": "https://www.latticechallenge.org/ideallattice-challenge/generator.php",
+    "method": "POST to public generator, no participant or submission fields",
+    "generator_fields": {
+      "dimension": 29,
+      "seed": 0,
+      "sent": "true"
+    },
+    "received_utc": "2026-12-18T13:53:36.181466+00:00",
+    "content_type": "text/plain;charset=UTF-8",
+    "response_bytes": 4027
+  },
+  {
+    "rank": 30,
+    "index": 31,
+    "seed": 0,
+    "sha256": "b31078cfabe6cf8a02581387c8eff9bce2a8d733dd3778a3e9313212af0bda43",
+    "fixture": "inputs/b31078cfabe6cf8a02581387c8eff9bce2a8d733dd3778a3e9313212af0bda43.hnf.gz",
+    "support": 30,
+    "source_url": "https://www.latticechallenge.org/ideallattice-challenge/generator.php",
+    "method": "POST to public generator, no participant or submission fields",
+    "generator_fields": {
+      "dimension": 31,
+      "seed": 0,
+      "sent": "true"
+    },
+    "received_utc": "2026-12-18T13:53:36.185798+00:00",
+    "content_type": "text/plain;charset=UTF-8",
+    "response_bytes": 4601
+  },
+  {
+    "rank": 32,
+    "index": 64,
+    "seed": 0,
+    "sha256": "cdeefd5e6ddbc612781d11dbb9b49a2e0eacbf6acbfb3de46902be687dcffc06",
+    "fixture": "inputs/cdeefd5e6ddbc612781d11dbb9b49a2e0eacbf6acbfb3de46902be687dcffc06.hnf.gz",
+    "support": 32,
+    "source_url": "https://www.latticechallenge.org/ideallattice-challenge/generator.php",
+    "method": "POST to public generator, no participant or submission fields",
+    "generator_fields": {
+      "dimension": 64,
+      "seed": 0,
+      "sent": "true"
+    },
+    "received_utc": "2026-12-18T13:53:36.808839+00:00",
+    "content_type": "text/plain;charset=UTF-8",
+    "response_bytes": 5252
+  },
+  {
+    "rank": 36,
+    "index": 37,
+    "seed": 0,
+    "sha256": "0e856abbe8f41812a008f2ef8e196d8adbabf0601e078670458717dbd00b9395",
+    "fixture": "inputs/0e856abbe8f41812a008f2ef8e196d8adbabf0601e078670458717dbd00b9395.hnf.gz",
+    "support": 36,
+    "source_url": "https://www.latticechallenge.org/ideallattice-challenge/generator.php",
+    "method": "POST to public generator, no participant or submission fields",
+    "generator_fields": {
+      "dimension": 37,
+      "seed": 0,
+      "sent": "true"
+    },
+    "received_utc": "2026-12-18T13:53:36.817250+00:00",
+    "content_type": "text/plain;charset=UTF-8",
+    "response_bytes": 6614
+  },
+  {
+    "rank": 40,
+    "index": 41,
+    "seed": 0,
+    "sha256": "900c7a23cb9053c82139e128f4b98f93adf2ca4cf4b90d7d7e23d76089e9aab4",
+    "fixture": "inputs/900c7a23cb9053c82139e128f4b98f93adf2ca4cf4b90d7d7e23d76089e9aab4.hnf.gz",
+    "support": 40,
+    "source_url": "https://www.latticechallenge.org/ideallattice-challenge/generator.php",
+    "method": "POST to public generator, no participant or submission fields",
+    "generator_fields": {
+      "dimension": 41,
+      "seed": 0,
+      "sent": "true"
+    },
+    "received_utc": "2026-12-18T13:53:36.808099+00:00",
+    "content_type": "text/plain;charset=UTF-8",
+    "response_bytes": 8154
+  },
+  {
+    "rank": 42,
+    "index": 43,
+    "seed": 0,
+    "sha256": "5dd300a1f354204d3083f029cff1b2322b2ca13dafe6169c6f3c736f3f6a6ff0",
+    "fixture": "inputs/5dd300a1f354204d3083f029cff1b2322b2ca13dafe6169c6f3c736f3f6a6ff0.hnf.gz",
+    "support": 42,
+    "source_url": "https://www.latticechallenge.org/ideallattice-challenge/generator.php",
+    "method": "POST to public generator, no participant or submission fields",
+    "generator_fields": {
+      "dimension": 43,
+      "seed": 0,
+      "sent": "true"
+    },
+    "received_utc": "2026-12-18T13:53:37.626538+00:00",
+    "content_type": "text/plain;charset=UTF-8",
+    "response_bytes": 8989
+  },
+  {
+    "rank": 44,
+    "index": 92,
+    "seed": 0,
+    "sha256": "c949da62f73c4b142eab30a29239270009c173aea38d25788a05544228865d61",
+    "fixture": "inputs/c949da62f73c4b142eab30a29239270009c173aea38d25788a05544228865d61.hnf.gz",
+    "support": 44,
+    "source_url": "https://www.latticechallenge.org/ideallattice-challenge/generator.php",
+    "method": "POST to public generator, no participant or submission fields",
+    "generator_fields": {
+      "dimension": 92,
+      "seed": 0,
+      "sent": "true"
+    },
+    "received_utc": "2026-12-18T13:53:37.648735+00:00",
+    "content_type": "text/plain;charset=UTF-8",
+    "response_bytes": 9862
+  },
+  {
+    "rank": 46,
+    "index": 47,
+    "seed": 0,
+    "sha256": "9d3b617293fde510eb8b4627b4173ef8558e77cb813a117e5bc54666547b88b4",
+    "fixture": "inputs/9d3b617293fde510eb8b4627b4173ef8558e77cb813a117e5bc54666547b88b4.hnf.gz",
+    "support": 46,
+    "source_url": "https://www.latticechallenge.org/ideallattice-challenge/generator.php",
+    "method": "POST to public generator, no participant or submission fields",
+    "generator_fields": {
+      "dimension": 47,
+      "seed": 0,
+      "sent": "true"
+    },
+    "received_utc": "2026-12-18T13:53:37.627825+00:00",
+    "content_type": "text/plain;charset=UTF-8",
+    "response_bytes": 10758
+  },
+  {
+    "rank": 48,
+    "index": 144,
+    "seed": 0,
+    "sha256": "daf1ca649157af283a08152f3f40df4e553cfca3c0665394188737f7e57707f3",
+    "fixture": "inputs/daf1ca649157af283a08152f3f40df4e553cfca3c0665394188737f7e57707f3.hnf.gz",
+    "support": 48,
+    "source_url": "https://www.latticechallenge.org/ideallattice-challenge/generator.php",
+    "method": "POST to public generator, no participant or submission fields",
+    "generator_fields": {
+      "dimension": 144,
+      "seed": 0,
+      "sent": "true"
+    },
+    "received_utc": "2026-12-18T13:53:38.298494+00:00",
+    "content_type": "text/plain;charset=UTF-8",
+    "response_bytes": 11697
+  }
+]
