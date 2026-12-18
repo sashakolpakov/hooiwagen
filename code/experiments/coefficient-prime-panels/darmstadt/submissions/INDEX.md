@@ -2,7 +2,7 @@
 
 [End-to-end Hooiwagen queue](STRICT-CAMPAIGN.csv) · [Historical method comparisons](HOOIWAGEN-ENTRIES.csv) · [Whole-list assessment](WHOLE-LIST.md) · [Every posting](ALL-POSTINGS.csv) · [Vacancies and replacements](HALL-DIMENSIONS.csv)
 
-6715 distinct signed vectors on 434 organizer inputs. 1125 public organizer posting observations across 3 archived snapshots. 0 manual submission status events recorded.
+6717 distinct signed vectors on 436 organizer inputs. 1125 public organizer posting observations across 3 archived snapshots. 0 manual submission status events recorded.
 
 ## End-to-end Hooiwagen Approx-SVP package
 
@@ -822,6 +822,7 @@ The shortest archived vector can be a credited reference or an above-cutoff rese
 | 438 | 439 | 0 | 3 | [48,689,201,061](vectors/439-0/48689201061-3e591ecdf400b720.txt) | — |
 | 440 | 575 | 0 | 2 | [45,054,726,782](vectors/575-0/45054726782-3459bfec1a972b37.txt) | — |
 | 440 | 605 | 0 | 1 | [1,061,108,305,725,360](vectors/605-0/1061108305725360-a961dae20f0d0495.txt) | — |
+| 440 | 759 | 0 | 1 | [45,013,303,460,514](vectors/759-0/45013303460514-bf0f4a2342156d78.txt) | — |
 | 440 | 968 | 0 | 1 | [866,285,874,572,035](vectors/968-0/866285874572035-6bf6a1d51b2e56ea.txt) | — |
 | 440 | 1012 | 0 | 1 | [608,261,929,302,108](vectors/1012-0/608261929302108-357c76d9e505e257.txt) | — |
 | 440 | 1150 | 0 | 1 | [1,141,307,562,764,172](vectors/1150-0/1141307562764172-35f8fedafb5c0efa.txt) | — |
@@ -834,6 +835,7 @@ The shortest archived vector can be a credited reference or an above-cutoff rese
 | 478 | 479 | 0 | 3 | [134,071,965,197](vectors/479-0/134071965197-f5d504012cfcd4c0.txt) | — |
 | 478 | 958 | 0 | 3 | [134,071,965,197](vectors/958-0/134071965197-eda2eec9dd562116.txt) | — |
 | 500 | 1004 | 0 | 5 | [124,719,342,048](vectors/1004-0/124719342048-5a7480a1054486bf.txt) | — |
+| 504 | 1016 | 0 | 1 | [28,125,643,672,093,876](vectors/1016-0/28125643672093876-a641751c3c34e866.txt) | — |
 | 512 | 1024 | 0 | 80 | [241,891,857,396](vectors/1024-0/241891857396-4efbabadc05be57f.txt) | [241,891,857,396](vectors/1024-0/241891857396-4efbabadc05be57f.txt) |
 | 512 | 1024 | 1 | 76 | [227,078,884,453](vectors/1024-1/227078884453-59c182821294393c.txt) | [227,078,884,453](vectors/1024-1/227078884453-59c182821294393c.txt) |
 | 512 | 1024 | 4 | 18 | [235,480,505,777,136](vectors/1024-4/235480505777136-cf61ec189da98b5e.txt) | — |

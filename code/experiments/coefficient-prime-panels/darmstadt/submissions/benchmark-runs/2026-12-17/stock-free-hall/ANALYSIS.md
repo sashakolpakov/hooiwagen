@@ -603,6 +603,15 @@ cutoff is 218,031,828,501.
 [Original order and continuation](../../../evidence/dd7fcc6acd943d2c0c3e3bac63798e7ff237ddd7afea79ad027efa1dcf4f46d1.gz) ·
 [Interleaved order](../../../evidence/6d2c8cd6eba55b3e5e224a3f37550e824fa464b656e336ff1c9e8fc260767db3.gz)
 
+The first-pass preparation on 440/759/0 reached its signed-64 guard
+before native search. The revised run used a 358-row section and signed
+128-bit arithmetic, verified the frame at the original modulus, and
+searched both halls. Exact phase scoring gave a best squared grade of
+45,013,303,460,514. The strict Approx target was 45,054,519,860.
+Both hall searches reached their wall limits during width 66.
+[Original-frame and search receipt](../../../evidence/4793a78efe36c23d8ea2f7483c5d8d375c8de15aec073413fba093a645c9385c.gz)
+
+
 On rank 418, index 419, seed zero, the checked extension from 192 to 224
 rows gave a Blichfeldt squared bound of 18,854,199,314. The bounded
 width-96 Hooiwagen search improved the best verified phase from
@@ -635,6 +644,35 @@ the earlier 224-row result. The run took 535.75 process CPU seconds,
 with 2,440.69 CPU seconds of prior project conditioning paid separately.
 The signed result remains above the Approx cutoff of 182,949,107,659.
 [Timing and verified source](../../../evidence/2086e1c3a254d201a818a95921602501551b6caeb8242c42a52fc3837aa59549.gz)
+
+The two width-104 snapshots contributed 480 distinct rows up to sign.
+The centered lower bound excluded a strict improvement for all
+96,336,480 signed two-row relative offsets. Full phase testing of triples
+from the 64 lowest centered rows also exhausted its screened list. For
+three centered vectors of sum $w$, the three squared pair lengths sum
+to $\|w\|^2+\|a\|^2+\|b\|^2+\|c\|^2$. The triple test keeps any
+pair under one third of the corresponding radius bound for each set of
+row norms. Of 35 retained pair presentations, none had a third offset
+that passed the centered cutoff. The test uses three distinct rows of
+that 64-row bank.
+[Two-row receipt](../../../evidence/e17ce0341b182dcb4dad1f83dd526510c31502d58f9787351f21d134a0a3f9f5.gz) ·
+[Three-row receipt](../../../evidence/e7d314a34b700b3f336ddcf6c9b4aee22b110e31b5bed282bdd2757ffa35115d.gz)
+
+Two finite head-correction tests used this rank-418 bank. The first
+priced 331,776 rounded pairs and 12,288 integer perturbations. It tied
+the incumbent, with four ties obtained by canceling one donor against
+the first head row. The second test required positive projected gain
+over either individual donor and used 26 matched pairs. Their best
+plain grade was 382,628,235,462, and the best corrected grade was
+406,916,106,361. The original HNF and exact scores were replayed.
+
+For projected donor tails $a,b$, a signed sum improves on the better
+individual tail only if
+$2|\langle a,b\rangle|>\max(\|a\|^2,\|b\|^2)$.
+Thus the absolute cosine must exceed $1/2$ and the lengths must be within
+a factor of two. This condition helps explain the small prescreened set.
+[Initial head test](../../../evidence/6da54203609adfa9eda80c9ad02fc2605ae838017b82d433c3fb7d8fb3e23a82.gz) ·
+[Matched nontrivial-pair test](../../../evidence/de7b4159753cfdc2a98ffd6e29a436a8a051eb83146c6a3e075774ac90f073e8.gz)
 
 1. **Choose the support against the target.** Compare smaller and
    larger supports at a fixed budget on the same HNF. Use a full frame

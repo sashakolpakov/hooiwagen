@@ -45,8 +45,8 @@ def materialize(rows, archive_dir, output):
         row["fixture"] = str(fixture)
 
 
-def build_workers(out, compiler):
-    programs, source_hashes = sources()
+def build_workers(out, compiler, wide_rows=False, wide_search=False):
+    programs, source_hashes = sources(wide_rows, wide_search)
     out.mkdir(exist_ok=True)
     receipt = out / "build.json"
     if receipt.exists():
@@ -68,7 +68,9 @@ def build_workers(out, compiler):
 def run_fixture(row, args):
     rank, index, seed = (row[field] for field in ("rank", "index", "seed"))
     key = f"{rank}-{index}-{seed}"
-    support = rank if rank <= 320 else max(280, 2 * (7 * rank // 20))
+    support = row.get("support", rank if rank <= 320 else max(280, 2 * (7 * rank // 20)))
+    if type(support) is not int or not 2 <= support <= rank:
+        raise ValueError(f"Invalid physical support for {key}")
     out = args.output / key
     result = out / "result.json"
     if not result.exists():
@@ -80,6 +82,10 @@ def run_fixture(row, args):
                    "--workers", str(args.output / "workers"), "--support", str(support),
                    "--seconds", str(args.seconds), "--nodes", str(args.nodes), "--tours", str(args.tours),
                    "--widths", *map(str, args.widths)]
+        if args.wide_rows:
+            command.append("--wide-rows")
+        if args.wide_search:
+            command.append("--wide-search")
         flags = {"svp_cap": "--svp-q-max", "approx_cap": "--approx-q-max", "metric": "--metric"}
         for field, flag in flags.items():
             if field in row:
@@ -116,6 +122,8 @@ def main():
     parser.add_argument("--tours", type=int, default=2)
     parser.add_argument("--widths", type=int, nargs="+", default=[30, 42, 54, 66, 78])
     parser.add_argument("--compiler", default="c++")
+    parser.add_argument("--wide-rows", action="store_true", help="Use the signed 128-bit preparer")
+    parser.add_argument("--wide-search", action="store_true", help="Use the signed 128-bit observer")
     parser.add_argument("--progress", action="store_true", help="Report completed stages in each fixture log")
     args = parser.parse_args()
     if min(args.jobs, args.nodes, args.tours, args.seconds, min(args.widths)-1) <= 0:
@@ -133,11 +141,15 @@ def main():
     configuration = dict(manifest_sha256=file_sha(args.manifest), seconds=args.seconds, nodes=args.nodes,
                          tours=args.tours, widths=args.widths, compiler=args.compiler,
                          script_sha256=file_sha(HERE / "benchmark.py"))
+    if args.wide_rows:
+        configuration["wide_rows"] = True
+    if args.wide_search:
+        configuration["wide_search"] = True
     path = args.output / "configuration.json"
     if path.exists() and json.loads(path.read_bytes()) != configuration:
         raise ValueError("A changed configuration requires a separate output directory")
     write_json(path, configuration)
-    build_workers(args.output / "workers", args.compiler)
+    build_workers(args.output / "workers", args.compiler, args.wide_rows, args.wide_search)
     selected = manifest[:args.limit]
     if args.archive_dir is not None:
         materialize(selected, args.archive_dir, args.output / "inputs")

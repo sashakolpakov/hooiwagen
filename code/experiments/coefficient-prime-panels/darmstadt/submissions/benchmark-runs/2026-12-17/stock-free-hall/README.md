@@ -156,6 +156,20 @@ from saved receipts. `summary.json` updates after each fixture. The [Linux run
 configuration](downloaded-30-run.json) pins the deployed wrappers, sources and
 worker build separately from the case receipts.
 
+Set `support` on a manifest row to price a different initial coordinate
+prefix. Use `--wide-rows` for the signed 128-bit preparer and `--wide-search`
+for the signed 128-bit observer. A run using either option builds the
+corresponding native worker once for the sweep and checks the saved worker
+hash on a resume. Keep the wider run in its own output directory so its
+receipts retain the correct worker configuration.
+
+A [two-hall checked run](../../../evidence/738640d5e60f6f5c96984702b4b7ea30734dc48ad42c2ace31bb2a339ce7e7d8.gz)
+matched the pinned [wide worker build](../../../evidence/4b6f38432bb8a1b7ddab96f9f355d8996f7439833d7c734e88578acd4b98e923.gz).
+For the [higher-rank trial manifest](../../../evidence/c21ef33217a4e80ab2f727e87d3156be76584a6e5cc156007c0e4715c88b032e.gz),
+`--archive-dir` materializes the original inputs from the same ZIPs.
+The run uses one worker and tests both halls on each selected input.
+
+
 The [rank 88–96 leader targets](leader-targets-88-96.json) use the original
 HNF hashes and integer targets from the saved standings. Both halls are
 occupied at these three dimensions. The batch runs the twelve inputs without

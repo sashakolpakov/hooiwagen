@@ -118,3 +118,34 @@ The table measures fixed-row Gram work. The updates require the cached
 factorization in the same row order and do not include lattice reduction.
 [Exact comparisons](../../../evidence/e8df8a7daf28f08d083a8822549cba0c369276ce21cf8adfc9f365d7831804cb.gz) ·
 [Replay source](../../../evidence/85c9a9c3551614c189e4dea49ecf273aab4efb2fbaf9858b4c43eed9921cc78e.gz)
+
+## Carrying the metric on one original lattice
+
+The alternate route lifts the verified integer HNF addresses directly to
+the original 9,900-bit modulus and attenuates the first coordinate during
+projection. The terminal frame has 604 rows. Independent Horner evaluation
+checked every row, and the determinant of its integer HNF-address transform
+was $-1$. The frame spans the original 604-coordinate section.
+
+For a frame with first column $x$ and remaining columns $C$, define the
+weighted row Gram as $G_s=CC^T+2^{-2s}xx^T$. Decreasing $s$ by one gives
+
+$$
+G_{s-1}=G_s+3\cdot 2^{-2s}xx^T,
+\qquad G_s\preceq G_{s-1}\preceq4G_s.
+$$
+
+The update is positive and has rank one. Each Gram–Schmidt squared pivot
+changes by a factor in $[1,4]$ for a fixed row order, by minimizing each
+row's distance to its preceding span under the two metric bounds. The
+integer rows and original HNF remain fixed while the metric changes.
+
+At weight exponent 760 the bounded preparation used 131.80 native CPU
+seconds and 233.22 process CPU seconds including the exact checks. The
+best weighted row score fell from about $4.7761\times10^{30}$ to
+$1.8367\times10^{30}$. The smallest ordinary squared norm remained
+about $7.3543\times10^{482}$, compared with the organizer Approx-SVP
+cap 1,026,511,650,564. Exact rotation of the individual rows left the
+ratio unchanged at the reported precision.
+[Weighted worker receipt](../../../evidence/8cbae19576b11ac68229d6377dba458831f2b364d3b29b6a708995d5eef73c16.gz) ·
+[Independent original membership and determinant](../../../evidence/1409413545ab0d693b76e317a96d6071ee1f05d239ae1a40ce741318fce4f705.gz)
