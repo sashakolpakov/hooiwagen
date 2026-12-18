@@ -1,0 +1,28 @@
+{
+  "fixture": [
+    54,
+    81,
+    65
+  ],
+  "hnf_sha256": "9f4d04d70daf7eb765088c96410a4c9b105692ef7ce1b09d4482da7d10a3e24c",
+  "source_receipt_sha256": "7e098b0e7c3b3996c4aa72b259373a7192147372b6c417e680adad0e9a5c4a8c",
+  "basis_sha256": "ceb770175156d48805bb0e2a5ebe9d7645f82ee1c45ecbb82bd8a4422a926397",
+  "original_row_memberships": 54,
+  "determinant_equals_original": true,
+  "determinant": "3191226200411724534600798374012159061968239043401578266301679473529067414502992528440080882976131183823486614653465565030481168165083078721916524033748258171900239",
+  "lower_form_positive_by_independent_fflu": true,
+  "range_safe": true,
+  "verified_known_signed_witness_q": 3380784,
+  "witness_t0": -445,
+  "known_witness_file_sha256": "64a0fe82a6e512c17217452fa6c18611805c1ab18bac683c85eee890b6c9a2d4",
+  "cap": 3380784,
+  "visit_limit": 1000000000,
+  "geometry_sha256": "a6e01befc4e52a325998610b60eb2ad9684fa33ceb8f259cf8dadc5e5f74857a",
+  "descriptor_sha256": "33181c4d574738cf12b736667bc682166554f37d2a4c8de1398f745a3dd3afe0",
+  "cursor_sha256": "c7b4ea6821495a8eb0ebc912a385717bcbc0fde124e8f92195d96e25455db0af",
+  "native_source_sha256": "ea033bfbaa587cacfd8be1d2b11f242c5196699af4ffd9de5446beb2d00336e9",
+  "acquisition_cpu": 0.367864758,
+  "acquisition_wall": 0.4480094329919666,
+  "arithmetic_cpu": 0.38291299999999995,
+  "arithmetic_wall": 1.1175175001844764
+}

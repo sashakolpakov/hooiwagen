@@ -630,6 +630,18 @@ preparation cost and roundoff-sensitive row order on a 604-site section.
 
 ## Follow-up tests
 
+The rank-54 input at index 81, seed 65 already had a Hall witness
+at 3,380,784. On its saved full-rank width-42 frame, the matched
+continuous suffix-volume estimate was 531,197,871 visits. It guided
+a single one-billion-visit cursor budget. The original ball closed after
+531,207,283 visits and 28.89 native CPU seconds, certifying the same
+squared minimum with exactly two opposite signed words. The exact
+half-tree bound was 27,175,761,043 visits. The volume estimate guided
+the resource decision and the completed exact traversal certified the
+minimum. The proof belongs in the minimum database, with the existing
+Hall witness retained.
+[Exact original-HNF readback](../../../evidence/176cf1e8291e527aaaff6bffab53d73280fb7c0a47e7275d3546118da75d3904.gz)
+
 The matched width-92 trials on rank 166, index 167, seed zero used the same
 paid physical basis and changed only the projection metric. Both observed
 the same signed word of squared length 58,706,550 at the first insertion.
