@@ -3065,3 +3065,56 @@ had squared norms 15,981,665 and 14,928,524.
 Both retained the prior squared norm 13,385,517.
 [Ordinary metric](../../../evidence/def34ab93d447f05ca255439e0323cb3977806ee7f1b7419510ec163489cb492.gz) ·
 [Primitive metric and inverse](../../../evidence/f9d11500994eee143fd08cf6b16e08fbc71e23405678abc86d5f1f963119b9ed.gz)
+
+## When to change the search
+
+On rank 656, index 1660, seed 0, the Gaussian carry
+returned a verified 406-row original section at shift 109.
+The 319.41-second continuation made 1,007 range refreshes
+at shift 84 and retained the identical checkpoint. Exact
+descending size reduction without swaps stayed within range
+even at shift 84. A single deliberate reveal at shift 108
+completed all 203 relative rows in 596 updates and 198 swaps.
+The integer determinant and all 406 original lifted rows
+checked independently. This gives a schedule control at an
+arithmetic obstruction. The new checkpoint's shortest row
+was 1.511 times longer in squared norm. Precision accepted
+and best original squared norm therefore need independent
+tracking on this input.
+[Guarded continuation](../../../evidence/6b2f2464690b131afe9db8a47a034227d27074c8ab031e92f15b44995922844f.gz)
+· [One-bit reveal](../../../evidence/6fadc828a8e218332749702dfa96155c95dfddf233ade978b2f33ee9a73a5e1e.gz).
+
+On rank 688, index 865, seed 0, the resumed order-five
+carry advanced from 1,578 to 1,654 accepted bits in
+118.37 additional CPU seconds before its fixed-precision
+guard. The verified shortest tested phase dropped from
+a 347-bit to a 199-bit squared norm and remained above
+the Approx cutoff of 496,170,307,048. Each checkpoint
+retained all 424 original rows and determinant equal
+to the organizer modulus on that coordinate section.
+[Cold phase readback](../../../evidence/1f095790b818a92482913a9501166382c078c4d34bd5abbb6c359818e0e95b12.gz)
+· [Resumed phase readback](../../../evidence/a3e47164ae42824905f05acb12e88e70b1eb81eb412e24f17b689fd78d7bc90d.gz).
+
+On rank 684, index 1083, seed 0, the full precision
+Eisenstein carry produced an exact 420-coordinate section
+with a proved nonzero squared-length ceiling of
+326,997,859,495. The three subsequent physical tours
+completed in 334.57 CPU seconds and lowered the best
+verified squared norm from 30,294,263,530,901,434 to
+9,284,116,609,317,398. That is still about 18,944 times
+the organizer Approx cutoff. The determinant certifies
+occupancy. The physical returns measure whether the
+current search can find it.
+[Original carry and three physical tours](../../../evidence/0c1792dbf1164e2b721c8cff534b3427cf13d34e294cdac62fb03e1790a10c2e.gz).
+
+On rank 72, index 182, seed 96, the complete homogeneous
+60-row section contains exactly the two opposite signs
+of the queued squared norm 4,425,024 through that cap.
+Seven disjoint cursor intervals used 676,883,321 visits
+and 43.60 native CPU seconds. The separate outer
+coefficient pair ±3 closed empty in 377,119 visits
+with the intervening eleven tail coordinates fixed to
+zero. Both scopes lie inside the original lattice.
+A separate exact test closed the entire ambient stratum with the last basis coefficient equal to ±4 in 3,501,731 visits and 0.223 native CPU seconds. The remaining strata include the central region. On this frame, every admissible nonnegative mixture of phase forms retains a depth-31 continuous-volume contribution of at least 458.4 billion. Full coverage calls for geometry beyond that phase family.
+[Ambient extreme-stratum proof](../../../evidence/12dae779d8cd5774bc252ab265794bd0fbf8a33ca18f0975fc5825c53da31cdb.gz).
+[Exact section and affine fiber evidence](../../../evidence/f31370db4c4d6ff2a8d764fbeacf15b0f09309ca0d069991b1ee752596170bfa.gz).

@@ -2,7 +2,7 @@
 
 [End-to-end Hooiwagen queue](STRICT-CAMPAIGN.csv) · [Historical method comparisons](HOOIWAGEN-ENTRIES.csv) · [Whole-list assessment](WHOLE-LIST.md) · [Every posting](ALL-POSTINGS.csv) · [Vacancies and replacements](HALL-DIMENSIONS.csv)
 
-26342 distinct signed vectors on 1341 organizer inputs. 2269 public organizer posting observations across 6 archived snapshots. 0 manual submission status events recorded.
+26349 distinct signed vectors on 1344 organizer inputs. 2269 public organizer posting observations across 6 archived snapshots. 0 manual submission status events recorded.
 
 ## End-to-end Hooiwagen Approx-SVP package
 
@@ -71,7 +71,7 @@
 
 ## Historical entries with designated halls
 
-19861 signed entries with a target hall and source attribution.
+19865 signed entries with a target hall and source attribution.
 
 | Target hall | Rank | Index | Seed | Squared length | Attribution | Signed vector |
 |---|---:|---:|---:|---:|---|---|
@@ -19013,6 +19013,10 @@
 | Approx-SVP | 640 | 1496 | 0 | 44,464,744,396,774,390 | Hooiwagen [Source](https://github.com/sashakolpakov/hooiwagen) | [Vector](vectors/1496-0/44464744396774390-16db5e90f5f6f89a.txt) |
 | Approx-SVP | 648 | 981 | 0 | 4,204,651,328,176,692 | Hooiwagen | [Vector](vectors/981-0/4204651328176692-b420d6003aa81d33.txt) |
 | Approx-SVP | 648 | 981 | 0 | 16,556,892,231,363,919 | Hooiwagen | [Vector](vectors/981-0/16556892231363919-171ec9fae78c2a43.txt) |
+| Approx-SVP | 656 | 1660 | 0 | 229,605,843,644,067,231,503,799,562,475,555,708,847,660,978,233,445,323,193,684,837,838,315,693,265,283,100 | Hooiwagen [Source](https://github.com/sashakolpakov/hooiwagen) | [Vector](vectors/1660-0/229605843644067231503799562475555708847660978233445323193684837838315693265283100-2ccef7171046a561.txt) |
+| Approx-SVP | 656 | 1660 | 0 | 151,994,250,244,739,592,156,283,402,457,295,129,830,966,906,465,902,000,749,585,153,527,433,298,685,577,440 | Hooiwagen [Source](https://github.com/sashakolpakov/hooiwagen) | [Vector](vectors/1660-0/151994250244739592156283402457295129830966906465902000749585153527433298685577440-e5a882761b0e3fe5.txt) |
+| Approx-SVP | 688 | 865 | 0 | 559,554,071,805,892,632,641,829,159,117,716,011,913,071,267,091,407,919,270,461 | Hooiwagen [Source](https://github.com/sashakolpakov/hooiwagen) | [Vector](vectors/865-0/559554071805892632641829159117716011913071267091407919270461-4f94f1b06393e10f.txt) |
+| Approx-SVP | 688 | 865 | 0 | 145,117,834,560,551,029,993,562,785,284,064,845,386,961,980,148,922,882,135,499,178,095,096,990,690,451,010,680,963,617,416,575,460,455,858 | Hooiwagen [Source](https://github.com/sashakolpakov/hooiwagen) | [Vector](vectors/865-0/145117834560551029993562785284064845386961980148922882135499178095096990690451010680963617416575460455858-ff53a5c64d397b72.txt) |
 | Approx-SVP | 720 | 1448 | 0 | 595,443,322,043,279,149 | Hooiwagen [Source](https://github.com/sashakolpakov/hooiwagen) | [Vector](vectors/1448-0/595443322043279149-e0f644a582903a50.txt) |
 | Approx-SVP | 720 | 1448 | 0 | 259,533,530,922,247,098 | Hooiwagen [Source](https://github.com/sashakolpakov/hooiwagen) | [Vector](vectors/1448-0/259533530922247098-62f8739044757500.txt) |
 | Approx-SVP | 720 | 1448 | 0 | 1,296,828,545,368,742,711 | Hooiwagen [Source](https://github.com/sashakolpakov/hooiwagen) | [Vector](vectors/1448-0/1296828545368742711-64013d15c26a1eb4.txt) |
@@ -21154,7 +21158,7 @@ The shortest archived vector can be a credited reference or an above-cutoff rese
 | 344 | 519 | 0 | 1 | [73,738,582,107](vectors/519-0/73738582107-b2eeeb8d1e0bb383.txt) | [73,738,582,107](vectors/519-0/73738582107-b2eeeb8d1e0bb383.txt) |
 | 346 | 347 | 0 | 1 | [118,148,795,770](vectors/347-0/118148795770-b54b367685041527.txt) | [118,148,795,770](vectors/347-0/118148795770-b54b367685041527.txt) |
 | 348 | 349 | 0 | 1 | [94,082,007,191](vectors/349-0/94082007191-b92f0aa5137d0eae.txt) | [94,082,007,191](vectors/349-0/94082007191-b92f0aa5137d0eae.txt) |
-| 348 | 413 | 0 | 1 | [309,291,263,847](vectors/413-0/309291263847-78cec994201f33ba.txt) | — |
+| 348 | 413 | 0 | 2 | [151,515,389,151](vectors/413-0/151515389151-9b824902e6f3a89f.txt) | — |
 | 348 | 531 | 0 | 1 | [308,288,653,743](vectors/531-0/308288653743-180c950b8e50b2ee.txt) | — |
 | 348 | 698 | 0 | 2 | [307,584,646,042](vectors/698-0/307584646042-bab9dc90befd43c8.txt) | — |
 | 348 | 826 | 0 | 1 | [263,428,808,127](vectors/826-0/263428808127-65198def74d4146e.txt) | — |
@@ -21273,8 +21277,11 @@ The shortest archived vector can be a credited reference or an above-cutoff rese
 | 648 | 981 | 0 | 2 | [4,204,651,328,176,692](vectors/981-0/4204651328176692-b420d6003aa81d33.txt) | — |
 | 652 | 653 | 0 | 4 | [392,941,106,778](vectors/653-0/392941106778-0f7e8909e981d107.txt) | — |
 | 656 | 1245 | 0 | 1 | [449,268,920,314](vectors/1245-0/449268920314-d3012e7d652cfbdf.txt) | — |
+| 656 | 1660 | 0 | 2 | [151,994,250,244,739,592,156,283,402,457,295,129,830,966,906,465,902,000,749,585,153,527,433,298,685,577,440](vectors/1660-0/151994250244739592156283402457295129830966906465902000749585153527433298685577440-e5a882761b0e3fe5.txt) | — |
 | 660 | 661 | 0 | 3 | [339,817,275,945](vectors/661-0/339817275945-3da3e8d2b972a069.txt) | — |
 | 672 | 791 | 0 | 5 | [43,103,192,951,092,504](vectors/791-0/43103192951092504-fb3ed295f9394572.txt) | — |
+| 684 | 1083 | 0 | 2 | [9,284,116,609,317,398](vectors/1083-0/9284116609317398-014f3b52db595412.txt) | — |
+| 688 | 865 | 0 | 2 | [559,554,071,805,892,632,641,829,159,117,716,011,913,071,267,091,407,919,270,461](vectors/865-0/559554071805892632641829159117716011913071267091407919270461-4f94f1b06393e10f.txt) | — |
 | 700 | 701 | 0 | 1 | [433,419,503,697](vectors/701-0/433419503697-7233c17377ecedcc.txt) | — |
 | 720 | 1448 | 0 | 77 | [259,533,530,922,247,098](vectors/1448-0/259533530922247098-62f8739044757500.txt) | — |
 | 750 | 751 | 0 | 1 | [515,974,803,814](vectors/751-0/515974803814-ebbd98e2e854cea9.txt) | — |
