@@ -2,7 +2,7 @@
 
 [End-to-end Hooiwagen queue](STRICT-CAMPAIGN.csv) · [Historical method comparisons](HOOIWAGEN-ENTRIES.csv) · [Whole-list assessment](WHOLE-LIST.md) · [Every posting](ALL-POSTINGS.csv) · [Vacancies and replacements](HALL-DIMENSIONS.csv)
 
-6722 distinct signed vectors on 436 organizer inputs. 1125 public organizer posting observations across 3 archived snapshots. 0 manual submission status events recorded.
+6730 distinct signed vectors on 437 organizer inputs. 1125 public organizer posting observations across 3 archived snapshots. 0 manual submission status events recorded.
 
 ## End-to-end Hooiwagen Approx-SVP package
 
@@ -67,7 +67,7 @@
 
 ## Historical entries with designated halls
 
-347 signed entries with a target hall and source attribution.
+354 signed entries with a target hall and source attribution.
 
 | Target hall | Rank | Index | Seed | Squared length | Attribution | Signed vector |
 |---|---:|---:|---:|---:|---|---|
@@ -306,10 +306,17 @@
 | Approx-SVP | 306 | 614 | 0 | 47,951,859,505 | Hooiwagen [Source](https://www.latticechallenge.org/ideallattice-challenge/download/ideallatticedim306.zip) | [Vector](vectors/614-0/47951859505-bd7488e836fd6c81.txt) |
 | Approx-SVP | 336 | 337 | 0 | 6,304,178,399 | Public source: Christopher Smith. Transformation: Hooiwagen. [Source](https://www.latticechallenge.org/ideallattice-challenge/solution.php?id=62&filename=alphasvphalloffame.txt) | [Vector](vectors/337-0/6304178399-6ae4bc2504fd7c99.txt) |
 | Approx-SVP | 418 | 419 | 0 | 241,111,230,414 | Hooiwagen [Source](https://github.com/sashakolpakov/hooiwagen) | [Vector](vectors/419-0/241111230414-68ad2fcff3e3494f.txt) |
+| Approx-SVP | 418 | 419 | 0 | 210,400,580,473 | Hooiwagen [Source](https://github.com/sashakolpakov/hooiwagen) | [Vector](vectors/419-0/210400580473-07a0b8ca03c81134.txt) |
+| Approx-SVP | 418 | 419 | 0 | 223,605,400,237 | Hooiwagen [Source](https://github.com/sashakolpakov/hooiwagen) | [Vector](vectors/419-0/223605400237-66fcad4b9c39eec8.txt) |
 | Approx-SVP | 418 | 419 | 0 | 254,375,529,461 | Hooiwagen [Source](https://github.com/sashakolpakov/hooiwagen) | [Vector](vectors/419-0/254375529461-17de7ca6a83a114e.txt) |
+| Approx-SVP | 418 | 419 | 0 | 223,605,396,798 | Hooiwagen [Source](https://github.com/sashakolpakov/hooiwagen) | [Vector](vectors/419-0/223605396798-5536aff4517239f7.txt) |
 | Approx-SVP | 418 | 419 | 0 | 259,124,591,151 | Hooiwagen [Source](https://github.com/sashakolpakov/hooiwagen) | [Vector](vectors/419-0/259124591151-8f52f5a9d0ece19c.txt) |
+| Approx-SVP | 418 | 419 | 0 | 223,605,396,798 | Hooiwagen [Source](https://github.com/sashakolpakov/hooiwagen) | [Vector](vectors/419-0/223605396798-2a21360623dd921e.txt) |
+| Approx-SVP | 418 | 419 | 0 | 229,017,969,631 | Hooiwagen [Source](https://github.com/sashakolpakov/hooiwagen) | [Vector](vectors/419-0/229017969631-86c80926d36a09dc.txt) |
 | Approx-SVP | 418 | 419 | 0 | 256,485,420,768 | Hooiwagen [Source](https://github.com/sashakolpakov/hooiwagen) | [Vector](vectors/419-0/256485420768-6a135e479d0192d1.txt) |
 | Approx-SVP | 418 | 419 | 0 | 241,641,149,217 | Hooiwagen [Source](https://github.com/sashakolpakov/hooiwagen) | [Vector](vectors/419-0/241641149217-11e73a8dba48cd53.txt) |
+| Approx-SVP | 418 | 419 | 0 | 210,519,675,218 | Hooiwagen [Source](https://github.com/sashakolpakov/hooiwagen) | [Vector](vectors/419-0/210519675218-e387e2c2959bcf05.txt) |
+| Approx-SVP | 418 | 419 | 0 | 229,010,559,783 | Hooiwagen [Source](https://github.com/sashakolpakov/hooiwagen) | [Vector](vectors/419-0/229010559783-35c2b29e2d0badfd.txt) |
 | Approx-SVP | 420 | 421 | 0 | 33,762,698,501 | Public source: Ziyu Zhao. Transformation: Hooiwagen. [Source](https://www.latticechallenge.org/ideallattice-challenge/solution.php?id=45&filename=alphasvphalloffame.txt) | [Vector](vectors/421-0/33762698501-bb4c025c14faf2af.txt) |
 | Approx-SVP | 430 | 431 | 0 | 29,203,343,241 | Public source: Christopher Smith. Transformation: Hooiwagen. [Source](https://www.latticechallenge.org/ideallattice-challenge/solution.php?id=40&filename=alphasvphalloffame.txt) | [Vector](vectors/431-0/29203343241-02f3ed8199bf22f9.txt) |
 | Approx-SVP | 438 | 439 | 0 | 48,689,201,061 | Public source: Christopher Smith. Transformation: Hooiwagen. [Source](https://www.latticechallenge.org/ideallattice-challenge/solution.php?id=37&filename=alphasvphalloffame.txt) | [Vector](vectors/439-0/48689201061-3e591ecdf400b720.txt) |
@@ -821,7 +828,7 @@ The shortest archived vector can be a credited reference or an above-cutoff rese
 | 400 | 1212 | 0 | 3 | [62,473,670,686](vectors/1212-0/62473670686-ff3e3f0f5c538e86.txt) | — |
 | 408 | 409 | 0 | 2 | [165,826,467,447](vectors/409-0/165826467447-d0885da1383cedce.txt) | [165,826,467,447](vectors/409-0/165826467447-d0885da1383cedce.txt) |
 | 416 | 795 | 0 | 1 | [29,445,584,801](vectors/795-0/29445584801-de92aea413ede567.txt) | — |
-| 418 | 419 | 0 | 5 | [241,111,230,414](vectors/419-0/241111230414-68ad2fcff3e3494f.txt) | — |
+| 418 | 419 | 0 | 12 | [210,400,580,473](vectors/419-0/210400580473-07a0b8ca03c81134.txt) | — |
 | 420 | 421 | 0 | 4 | [33,762,698,501](vectors/421-0/33762698501-bb4c025c14faf2af.txt) | — |
 | 424 | 856 | 0 | 2 | [126,794,493,745](vectors/856-0/126794493745-d8f4608da0e4dd84.txt) | — |
 | 430 | 431 | 0 | 4 | [29,203,343,241](vectors/431-0/29203343241-02f3ed8199bf22f9.txt) | — |
@@ -842,6 +849,7 @@ The shortest archived vector can be a credited reference or an above-cutoff rese
 | 478 | 479 | 0 | 3 | [134,071,965,197](vectors/479-0/134071965197-f5d504012cfcd4c0.txt) | — |
 | 478 | 958 | 0 | 3 | [134,071,965,197](vectors/958-0/134071965197-eda2eec9dd562116.txt) | — |
 | 500 | 1004 | 0 | 5 | [124,719,342,048](vectors/1004-0/124719342048-5a7480a1054486bf.txt) | — |
+| 504 | 635 | 0 | 1 | [14,852,386,518,701,362](vectors/635-0/14852386518701362-81860f2def1c4c16.txt) | — |
 | 504 | 1016 | 0 | 1 | [28,125,643,672,093,876](vectors/1016-0/28125643672093876-a641751c3c34e866.txt) | — |
 | 512 | 1024 | 0 | 80 | [241,891,857,396](vectors/1024-0/241891857396-4efbabadc05be57f.txt) | [241,891,857,396](vectors/1024-0/241891857396-4efbabadc05be57f.txt) |
 | 512 | 1024 | 1 | 76 | [227,078,884,453](vectors/1024-1/227078884453-59c182821294393c.txt) | [227,078,884,453](vectors/1024-1/227078884453-59c182821294393c.txt) |

@@ -611,6 +611,14 @@ searched both halls. Exact phase scoring gave a best squared grade of
 Both hall searches reached their wall limits during width 66.
 [Original-frame and search receipt](../../../evidence/4793a78efe36c23d8ea2f7483c5d8d375c8de15aec073413fba093a645c9385c.gz)
 
+At 504/635/0, widening the preparation arithmetic reached the original
+5,040-bit modulus on a verified 370-coordinate section. The earlier
+signed-64 run had stopped during preparation. The revised complete
+width-54 arms and the wall-limited width-66 arms reached a best phase of
+14,852,386,518,701,362 against the Approx cap 265,727,220,489.
+Preparation consumed 278.99 CPU seconds and the full two-hall trial
+used 1,499.84 process CPU seconds. Both halls remain open on this input.
+[Original HNF search receipt](../../../evidence/1462c0623ab3bc81e129987afae9c231207df26f8913514ce674abc870dc84e9.gz)
 
 On rank 418, index 419, seed zero, the checked extension from 192 to 224
 rows gave a Blichfeldt squared bound of 18,854,199,314. The bounded
@@ -673,6 +681,19 @@ Thus the absolute cosine must exceed $1/2$ and the lengths must be within
 a factor of two. This condition helps explain the small prescreened set.
 [Initial head test](../../../evidence/6da54203609adfa9eda80c9ad02fc2605ae838017b82d433c3fb7d8fb3e23a82.gz) ·
 [Matched nontrivial-pair test](../../../evidence/de7b4159753cfdc2a98ffd6e29a436a8a051eb83146c6a3e075774ac90f073e8.gz)
+
+The next rank-418 run appended 32 original HNF directions to the
+240-row frame. At width 112, four tours completed 1,084 windows
+and 1,946,073,088 visits. The final tour produced a signed vector at
+squared length 210,400,580,473, down 12.74% from 241,111,230,414.
+The new word is 15.00% above the Approx cutoff. It uses 30 of the 32
+appended directions in the exact lift. Each of its 419 phases raises
+the rank of the old frame modulo $2^{31}-1$, so the entire orbit lies
+outside the earlier rational span. The native worker used 939.81 CPU
+seconds, with 945.32 process CPU seconds including this run's wrapper.
+The earlier conditioning of the input frame is charged separately.
+[Signed grade and replay](../../../evidence/dd92921dca29e3f0144e01b0343baf8325628caef9b0ae46a33bfadbd6b81483.gz) ·
+[Phase and span proof](../../../evidence/080095164ad5271c988e286781dfc9ac4ae7d28b3d237e4cafbc06b38ec468dd.gz)
 
 1. **Choose the support against the target.** Compare smaller and
    larger supports at a fixed budget on the same HNF. Use a full frame

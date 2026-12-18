@@ -210,3 +210,36 @@ section.
 [Original-HNF test](../../../evidence/9b646d3bdacd5f28d65811aa7e6184bfd30eb179cfc0c43744d5537eed07d6c4.gz) ·
 [Receipt and replay source](../../../evidence/e7e3da41bd3bd16df2352f7557a6ecbcfd154803dc9e8e1ce30d944351a9f3b4.gz) ·
 [Bounded exact worker](../../../evidence/02108dd6ad8a35680fa02c041d35836ee0dd248b4349a1f0a49ae172c43810ae.gz)
+
+The exact weights for which an ordered frame remains reduced form an
+interval. The half-open size rule is the intersection of
+$\Delta_j+2B_{ij}\geq0$ and $\Delta_j-2B_{ij}>0$ for every $j<i$.
+Let $\Delta'_{i-1}$ be the leading determinant after swapping rows
+$i-1$ and $i$. Since the original leading determinant is positive,
+the displayed Lovász inequality is equivalent to
+$4\Delta'_{i-1}-3\Delta_{i-1}\geq0$. The swapped determinant is also
+affine in $z$. The same two anchors therefore determine every bound,
+including whether its endpoint is admitted.
+
+In units of $z_{760}=4^{-760}$, the exact intervals for the original
+retained 64- and 128-row prefixes have rounded endpoints
+$(0.9244612, 1.0322099]$ and $(0.9862752, 1.0234334]$, respectively.
+Exponent 760 is the sole integer exponent in each interval. The first
+decrease to 759 produces 30 size and two Lovász violations on 64 rows,
+and 59 size and two Lovász violations on 128 rows. Independent direct
+weighted factorizations checked both exact endpoints and four dyadic
+weights on each prefix. The fixed-frame audit used 70.70 CPU seconds.
+[Exact rational endpoints and checks](../../../evidence/f708984215d3afa084d841e7f3507b7e8a64e91dbde579953f4dc60a799bec50.gz) ·
+[Interval verifier](../../../evidence/29851bf641cad21cda4048dd0fc16bb491b57083bb5a9e5c05db88e954ffd1de.gz)
+
+Ten bounded continuation passes reduced the weight exponent of the
+604-coordinate frame from 760 to 600 in steps of 16. The best ordinary
+row score dropped from 1,605 to 1,292 bits, reaching about
+$8.419\times10^{388}$. The organizer cutoff is 1,026,511,650,564.
+The passes used 1,041.77 native CPU seconds and 1,991.08 process CPU
+seconds including repeated exact frame checks. Independent readback at
+the final exponent used 138.90 CPU seconds for Horner membership and
+the determinant of the HNF-address transform, which was $-1$.
+[Ten-pass receipt](../../../evidence/af1ec7f5125b63982e050d5baea285b8d9835e3faee199cb25f4589b6dee8a66.gz) ·
+[Independent readback](../../../evidence/757bff45f0c68d5498b6ee1fef799e8f5a03a2fe1b2a4cd1bb0d6135e7b9f8cd.gz) ·
+[Readback source](../../../evidence/9a021c0096c8fbd923cfeb024cb9688fab5c686c5ed505634f05e1206acc399c.gz)
