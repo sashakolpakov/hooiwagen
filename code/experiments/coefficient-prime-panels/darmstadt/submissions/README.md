@@ -6,6 +6,8 @@ Run `python3 registry.py summary` for a read-only census of both indexes, pinned
 
 For Hall comparisons, count only dimensions that appear in the organizer’s download menu or either captured Hall. `registry.py summary` applies that rule to both the standings and the qualifying word counts. The underlying archive retains generator-only examples for teaching. To reproduce the Hall selection from [STRICT-CAMPAIGN.csv](STRICT-CAMPAIGN.csv), keep rows whose `dimension_origin` is `download` or `posted`. A different seed at a listed dimension still counts.
 
+The summary also checks archival coverage for listed `hooiwagen-stock-free/*` trials. Each reported best score counts once per trial and hall. A match requires a signed entry on the same original HNF with the same squared length. Different words can have equal length. Use the original signed receipt to check identity and the acquisition review to establish credit.
+
 The registry maintains two databases with separate commands. Run them from this directory.
 
 | Task | Database | Rebuild | Verify |

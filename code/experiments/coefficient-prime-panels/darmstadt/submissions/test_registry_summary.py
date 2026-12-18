@@ -25,6 +25,10 @@ class RegistrySummaryTest(unittest.TestCase):
                 INSERT INTO observations VALUES ('s1'),('s1'),('s2');
                 CREATE TABLE benchmark_trials(hnf_sha,timing_sha,measured_cpu_s,case_wall_s);
                 INSERT INTO benchmark_trials VALUES ('H1','t1',1,2),('H1','t1',1,3),('H3','t2',NULL,NULL);
+                ALTER TABLE benchmark_trials ADD COLUMN rank;
+                ALTER TABLE benchmark_trials ADD COLUMN batch;
+                ALTER TABLE benchmark_trials ADD COLUMN best_svp_q;
+                ALTER TABLE benchmark_trials ADD COLUMN best_approx_q;
                 CREATE TABLE dimension_opportunities(hall,rank,dimension_origin);
                 INSERT INTO dimension_opportunities VALUES ('SVP',52,'posted'),('SVP',160,'download'),
                                                            ('Approx-SVP',160,'download');
@@ -77,6 +81,21 @@ class RegistrySummaryTest(unittest.TestCase):
         self.assertIn('Both 3 2 2 1', rows)
         self.assertIn('Hall observations / distinct source receipts: 3 / 2.', report)
         self.assertIn('Full-input certificates / complete first shells / signed shell entries: 3 / 1 / 2.', report)
+
+    def test_trial_score_coverage_uses_the_original_input_once_per_band(self):
+        with closing(sqlite3.connect(self.store / 'entries.sqlite3')) as db:
+            db.executescript("""
+                INSERT INTO dimension_opportunities VALUES ('SVP',4,'online_generator');
+                UPDATE benchmark_trials SET rank=52, batch='hooiwagen-stock-free/check', best_svp_q='5';
+                INSERT INTO benchmark_trials VALUES
+                    ('H2','t3',1,1,160,'hooiwagen-stock-free/check','5','10'),
+                    ('H3','t4',1,1,4,'hooiwagen-stock-free/example','7',NULL),
+                    ('H3','t5',1,1,52,'other','7',NULL),
+                    ('H1','t6',1,1,52,'hooiwagen-stock-free/empty',NULL,NULL);
+            """)
+        rows = [' '.join(line.split()) for line in self.summary(self.store).splitlines()]
+        start = rows.index('Hall Reported Same HNF and score Missing')
+        self.assertEqual(rows[start + 2:start + 4], ['SVP 4 2 2', 'Approx-SVP 1 1 0'])
 
     def test_unlisted_dimensions_are_counted_only_as_examples(self):
         with closing(sqlite3.connect(self.store / 'entries.sqlite3')) as db:

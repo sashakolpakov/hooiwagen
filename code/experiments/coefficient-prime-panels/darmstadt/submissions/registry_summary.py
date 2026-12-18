@@ -36,6 +36,24 @@ def format_census(db):
                count(DISTINCT nullif(hnf_sha,'')), count(DISTINCT nullif(timing_sha,''))
         FROM benchmark_trials
     """).fetchone()
+    # A trial can report two scores. Opposite signs and multiple observations
+    # with the same score must not multiply the number of trial results.
+    coverage = db.execute("""
+        WITH bands(hall, rank, hnf_sha, q) AS (
+            SELECT 'SVP', rank, hnf_sha, best_svp_q FROM benchmark_trials
+            WHERE batch GLOB 'hooiwagen-stock-free/*' AND best_svp_q IS NOT NULL
+            UNION ALL
+            SELECT 'Approx-SVP', rank, hnf_sha, best_approx_q FROM benchmark_trials
+            WHERE batch GLOB 'hooiwagen-stock-free/*' AND best_approx_q IS NOT NULL
+        ), scores AS (
+            SELECT DISTINCT hnf_sha, q FROM entries
+        )
+        SELECT b.hall, count(*), count(s.q), count(*) - count(s.q)
+        FROM bands b JOIN dimension_opportunities d USING (hall, rank)
+        LEFT JOIN scores s ON s.hnf_sha = b.hnf_sha AND s.q = b.q
+        WHERE d.dimension_origin IN ('download', 'posted')
+        GROUP BY b.hall ORDER BY b.hall DESC
+    """).fetchall()
     certs, complete, shell_words = db.execute("""
         SELECT (SELECT count(*) FROM proofs.certificates),
                (SELECT count(*) FROM proofs.minima WHERE signed_shell_count IS NOT NULL),
@@ -85,6 +103,9 @@ def format_census(db):
         f'Trial rows / original HNFs / rows with both clocks / distinct timing receipts: '
         f'{trials} / {fixtures} / {timed} / {timing_receipts}.',
         f'Full-input certificates / complete first shells / signed shell entries: {certs} / {complete} / {shell_words}.', '',
+        'Reported best scores in listed hooiwagen-stock-free trials',
+        format_table(('Hall', 'Reported', 'Same HNF and score', 'Missing'), coverage),
+        'Matching squared lengths alone cannot establish vector identity or method credit.', '',
         'Organizer standings in advertised or previously posted dimensions',
         format_table(('Hall', 'Slots', 'Postings', 'Occupied', 'Vacant', 'Replace', 'Fill', 'Ready', 'At minimum'), slots),
         f'Listed dimensions with selections = {listed_ranks} (pending slots = {listed}).',
