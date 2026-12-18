@@ -603,26 +603,26 @@ Attribution: Hooiwagen
 Organizer note: Hooiwagen original-HNF preparation and projected search. 4.43 CPU s and 4.66 wall s. Squared norm 4753120.
 Reference: https://www.latticechallenge.org/ideallattice-challenge/generator.php
 
-Rank 64 — rank-64_index-160_seed-12.txt
+Rank 64 — rank-64_index-136_seed-65.txt
 Organizer status: No matched posting recorded
 Action: Check the live table before using this file.
-Index: 160    Random Seed: 12
-Squared norm: 4631849    Squared Approx cutoff: 4209318046    Length: 2152.173
+Index: 136    Random Seed: 65
+Squared norm: 4623750    Squared Approx cutoff: 4213396996    Length: 2150.291
 Uses the structure of ideal lattices: yes
 Method: Hooiwagen exact HNF carry, projected tours and signed physical readout
 Attribution: Hooiwagen
-Organizer note: Hooiwagen original-HNF preparation and projected search. 13.73 CPU s and 13.82 wall s. Squared norm 4631849.
+Organizer note: Hooiwagen original-HNF preparation and projected search. 6.59 CPU s and 6.78 wall s. Squared norm 4623750.
 Reference: https://www.latticechallenge.org/ideallattice-challenge/generator.php
 
-Rank 60 — rank-60_index-93_seed-14.txt
+Rank 60 — rank-60_index-61_seed-78.txt
 Organizer status: No matched posting recorded
 Action: Check the live table before using this file.
-Index: 93    Random Seed: 14
-Squared norm: 4398654    Squared Approx cutoff: 3725952812    Length: 2097.297
+Index: 61    Random Seed: 78
+Squared norm: 4352077    Squared Approx cutoff: 3704079470    Length: 2086.163
 Uses the structure of ideal lattices: yes
 Method: Hooiwagen exact HNF carry, projected tours and signed physical readout
 Attribution: Hooiwagen
-Organizer note: Hooiwagen original-HNF preparation and projected search. 1.29 CPU s and 1.37 wall s. Squared norm 4398654.
+Organizer note: Hooiwagen original-HNF preparation and projected search. 0.96 CPU s and 1.08 wall s. Squared norm 4352077.
 Reference: https://www.latticechallenge.org/ideallattice-challenge/generator.php
 
 Rank 58 — rank-58_index-118_seed-34.txt
