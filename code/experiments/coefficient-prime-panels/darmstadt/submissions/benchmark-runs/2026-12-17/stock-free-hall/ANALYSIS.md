@@ -2313,3 +2313,28 @@ The displayed public leader is 2,460 on a different
 original input. This result improves the earlier pending
 squared norm of 5,914,819 for this dimension.
 [Seed-139 signed return and exact phase replay](../../../evidence/8cb1203f7233ed6cee51d254fae78745178e4705fd8f08f8e2b1401168024c07.gz)
+
+### Affine depth and centered carry controls
+
+On 82 / 83 / 108 the 24 tested 56-row fibers completed in
+24,861,625 visits, with one lower-form leaf rejected by
+the physical test. All eight tested 64-row fibers hit
+their 75-million-node allowances. The separate 60-row
+test closed all 12 named fibers in 153,548,506 visits
+against a forecast of 152,444,334. The sole lower-form
+leaf was an existing original phase at squared norm
+5,713,075. These results describe the named affine
+cosets at the strict SVP target of 5,685,840.
+[56- and 64-row runs](../../../evidence/616d1889c214a6ed046d20154644d6743cc6bb5beee89e0897c4934bb0b568ee.gz) · [60-row forecast and proof](../../../evidence/bb5dd4152da56b28a0831b33fd0d8337fcf2720c682a65437d5a162339873535.gz)
+
+On 104 / 212 / 1 an exact centered rank-one Gaussian
+carry changed the first-16 relative prefix volume by
+a factor of 5.34 and reduced the first-40 volume by a
+factor of 19.9. Both full frames have the same physical
+covolume. The matching two width-48 tours gave squared
+norms 17,548,203 for the identity carry and 17,622,941
+for the centered carry. Their native times were 27.82
+and 27.04 CPU seconds. The independently verified
+signed centered word has original HNF coefficient
++6,529 and remains above the strict dimension target.
+[Centered carry and exact determinant](../../../evidence/dfbd6448e43d4040adc29e1d4d5aea3d7d8233f539cc17355f8d61fe4a331bef.gz) · [Matched width-48 result](../../../evidence/a72ec253bafa7a788f6a5cd2ae6c3f5bb2d4a2842e812d7a0f8fabb027937a1e.gz)
