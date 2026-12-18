@@ -20,6 +20,17 @@ The squared cutoff is the largest qualifying integer for the named input.
 The organizer determines admission. All lengths below use the original
 coefficient order. Decimal lengths are rounded to three decimal places.
 
+Rank 418 — rank-418_index-419_seed-0.txt
+Organizer status: No matched posting recorded
+Action: Check the live table before using this file.
+Index: 419    Random Seed: 0
+Squared norm: 165120493206    Squared Approx cutoff: 182949107659    Length: 406350.210
+Uses the structure of ideal lattices: yes
+Method: Exact original-HNF extension, Hooiwagen rectangular width-112 tours and signed prime-cycle grading
+Attribution: Hooiwagen
+Organizer note: Hooiwagen rectangular width-112 reduction on a rank-312 head from the original organizer lattice, with exact cyclic phase grading. Squared norm 165120493206. First observed at 113.759 native CPU seconds after 10.850 CPU seconds of current preparation and prior recorded source work of 4964.525 CPU seconds. Used ideal structure and stock-free reduction throughout.
+Reference: https://github.com/sashakolpakov/hooiwagen
+
 Rank 408 — rank-408_index-409_seed-0.txt
 Organizer status: No matched posting recorded
 Action: Check the live table before using this file.

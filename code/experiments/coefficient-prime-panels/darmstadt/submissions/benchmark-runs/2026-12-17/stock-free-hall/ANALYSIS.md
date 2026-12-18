@@ -620,6 +620,19 @@ Preparation consumed 278.99 CPU seconds and the full two-hall trial
 used 1,499.84 process CPU seconds. Both halls remain open on this input.
 [Original HNF search receipt](../../../evidence/1462c0623ab3bc81e129987afae9c231207df26f8913514ce674abc870dc84e9.gz)
 
+The two rank-504 width-54 terminal frames were byte-identical. Their
+first-112 Gram determinant fell by 1,025.153 bits from the incoming
+frame. The corresponding certified Blichfeldt squared ceiling fell
+569.34-fold to 6,859,675,189,323,569, still about 25,815 times the
+Approx cutoff. The full 370-coordinate section meanwhile has a
+certified squared ceiling of 7,193,629,358, within the Approx cutoff.
+A 112-row head guarantee by the same determinant criterion would
+require a further reduction of roughly 1,641.46 bits in the head Gram
+determinant. On the rank-418 terminal 296-row frame, the first-112
+ceiling already reached 175,411,195,036, or 95.88% of its cutoff.
+[Original frame and determinant checks](../../../evidence/a49e45c69602d7d5157aec7939d6b966f9b7d022053c54014865b2b6f8f21326.gz) ·
+[Exact geometry checker](../../../evidence/073dfecadb53b90dc501faf3a74efd5db38a3833508d6efae8e9c8a42b170fb1.gz)
+
 Prime-conductor phase scoring now uses the redundant coefficient cycle
 of length $p$. If the omitted coefficient is $x$, the physical squared
 norm is $A-2Sx+px^2$, where $A$ and $S$ are the squared norm and sum of
@@ -744,6 +757,21 @@ same three anchors left the best grade unchanged. Those proposals used
 heads of 32, 64 and 96 rows and exact integer readout.
 [Complete anchored multiple search](../../../evidence/1032721fadbde58c6b45dec01d08ac6ec44af655b4a415c99d366a7d5ee5cbd3.gz) ·
 [Head-correction receipt](../../../evidence/018c1debba851174e541f66f5e7fe84c0c616a02af365a141ff7f97f269bf748.gz)
+
+The 312-row continuation stopped at the first qualifying phase of the
+same original rank-418 input. The verified squared norm 165,120,493,206
+is 9.75% below the organizer Approx cutoff of 182,949,107,659. It
+appeared at window 105 of the first tour, at 113.759 native CPU seconds.
+The final counter records 106 windows and 233,200,316 visits. The new
+preflight took 10.850 CPU seconds, the current worker took 117.595 CPU
+seconds including compilation and its own verification, and prior
+recorded source work took 4,964.525 CPU seconds. The native donor lies
+in the rank-296 source section. At the winning snapshot, the first-296
+log Gram determinant fell from 7,630.764 to 7,615.743, and the first-112
+value fell from 3,747.415 to 3,742.767. The hall entry is a verified
+organizer-band acquisition.
+[Signed qualification and replay](../../../evidence/1f35f722b59d49b73d9f542769668b7d5acd94ea87f4af914c6c6708346c1ba5.gz) ·
+[Support and Gram evidence](../../../evidence/f9666cf4bb98f60cc5176c89b6d3758facfada37eb7064e14d37a4455200fcad.gz)
 
 1. **Choose the support against the target.** Compare smaller and
    larger supports at a fixed budget on the same HNF. Use a full frame
