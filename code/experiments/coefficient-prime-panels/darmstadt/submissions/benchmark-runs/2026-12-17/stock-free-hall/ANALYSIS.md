@@ -1205,6 +1205,25 @@ in the fixed rational span. The grade remains above the organizer
 cutoff of 270,319,266,314.
 [Fixed-prefix readout and exact source replay](../../../evidence/befe38f594ab3b35a06036043dcd2519a4d6000565fbb47a3313e5748ebd1223.gz)
 
+### Complete shortest shell at rank 70
+
+On the original index-71, seed-66 input, Hooiwagen certified the
+squared minimum 4,141,429 and found exactly two shortest vectors,
+opposite in sign. The existing hall witness matches one of them byte
+for byte. On the paid width-52 basis, the centered two-form search
+completed after 5,106,384,607 visits, using 164.54 native CPU seconds
+and 164.58 seconds elapsed. Expansion under the order-71 action and
+exact physical norm checks recovered the two signs. The separately
+measured original acquisition took 20.99 CPU seconds. Form setup,
+compilation and independent readback also have separate timings.
+
+The centered suffix-volume proxy predicted about 5.68 billion visits.
+The corresponding ordinary-form proxy on the same basis was about
+1.56 trillion. Only the centered tree was timed to completion on this
+fixture. The same pricing test guides the choice of a paid basis for
+the next exact search.
+[Complete original-input proof and measured stages](../../../evidence/49198890de503afb54ae6c7c582b9d93ff925acd43a7586a9f18608a106d52c9.gz)
+
 ### Exact-search geometry at rank 72
 
 For index 182, seed 96, the inclusive squared cap 4,425,024
