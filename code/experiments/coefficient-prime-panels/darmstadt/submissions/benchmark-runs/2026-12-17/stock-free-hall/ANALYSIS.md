@@ -3197,3 +3197,58 @@ shorter in squared norm than the earlier shift-73 word
 and remained above the organizer cutoff.
 [Static pricing](../../../evidence/b1625005233b7d6c41b5819469afcdb5b56db7d3640c80b5cb3767435d4917af.gz)
 · [Identical order-five descriptor and signed readback](../../../evidence/3796854e95eb81396dc63fbe7e44bc7b58ed8a7c7c9e2ae01fef5fda19fc20e2.gz).
+
+## Completing a tour by reducing exact readback time
+
+On rank 688, index 865, seed 0, the one-bit carry completed
+the original 424-row section. The bounded scalar W48 route
+spent 133.50 CPU seconds on input and exact phase setup.
+That left 11.56 native CPU seconds before the stage wall
+limit. The same signed starting minimum was reproduced by
+the [batch phase scorer](batch_phase_readback.py), which
+priced all 366,760 starting phases in 0.913 CPU seconds.
+Its separate verification against five full FLINT reference
+rows also passed.
+
+The batch update keeps each coefficient below the proved
+signed square bound and adds the two 32-bit words of each
+square separately. Their row sums fit in signed 64 bits,
+including the carry into the high word. Integer comparisons
+then use the two words in order. When a coefficient exceeds
+the bound, the first excluded phase and all remaining phases
+are scored with exact arithmetic on the original polynomial.
+Both paths retain the original coefficient vector for the
+winning phase and check its grade and HNF membership.
+
+The full batch arm used the identical native descriptor and
+completed W48 and all 757,740 input, callback, and terminal
+phases in 105.37 CPU seconds and 105.34 seconds elapsed on
+the paid frame. The scalar arm used 149.20 CPU seconds and
+149.21 seconds elapsed before its native stage limit. The
+full tour made 98,445,473 projected visits and 393 insertions.
+The first 13 signed callbacks agreed exactly. The batched
+arm reached original squared norm 76,710,448,505,407,340
+compared with 196,513,541,121,718,167 from the scalar arm.
+The initial batch-only repeat completed the native tour
+and hit its outer limit during scalar terminal readback.
+Batching that terminal stage reproduced the same 28 native
+callbacks and terminal frame and finished the readout. All
+three routes are measured separately. The best signed word
+remains above the organizer cutoff.
+[Matched descriptor, signed results and measured clocks](../../../evidence/5a99b3de6a8fe140cc07a3c4b0a946109a9fc7754d6bf5880b4eb0d27151c920.gz).
+
+At rank 460, the full 460-row tensor chart used 451 literal
+coordinate axes and nine cyclotomic reductions. Its omitted
+coordinate minor has determinant minus one. The independently
+verified chart spans the full original organizer lattice.
+The full section's Blichfeldt ceiling falls to 58,662,329 in
+squared norm. The same complete W42 tour took 267.64 native
+CPU seconds and gave squared norm 141,534,558,192,827. The
+370-row comparison gave 121,427,313,714,075 in 177.40 native
+CPU seconds. The wider and full-rank wrapper originally
+read the 310-row frame for its input range check. Checking
+the actual frames independently found 30-bit coordinates
+for both runs. The original HNF and all signed grades were
+verified on their actual frames.
+[Full-rank carry and readout](../../../evidence/77fd64e938370e50f8ec3ba87a96017a57affda2b37063e56ff9895472051c87.gz)
+· [Three complete matched tours and input range readback](../../../evidence/30a7661666a521a0a5db9067a035ff216fc0c78dee16219dba698b87075a0dd7.gz).
