@@ -1037,6 +1037,26 @@ bound, and both exceed the smaller rank-256 replacement cutoff
 Gaussian-prepared arm.
 [Readout comparison and exact signed verification](../../../evidence/4c13a903631d99cf345e5782effb8c2cef720b323bb9c001bd4591660ef4464b.gz)
 
+The paired formulation also gives exact squared existence ceilings
+of 66,266,500,325 at 72 real rows and 261,069,493 at 208 real rows.
+They fall within the organizer Approx and strict replacement caps,
+respectively. A forced Gaussian unit followed by one scalar cost
+excludes the strict replacement cap in the smaller head. Finite
+tree slices at the two respective caps returned zero signed words.
+[Paired head existence and exclusion checks](../../../evidence/5fe6b26dd294d7031b701d6d87f567399cb6eb061dba27eecf7eecfdfb07346e.gz) ·
+[Rank-72 head exclusion at the rank-256 replacement cap](../../../evidence/0059a3bc70305f0b3bb2602ae0093e9e24422b5869e043204a21e461513d0f92.gz)
+
+In a separate search, projected windows of Gaussian coefficients
+used a unit entry to insert each proposal along with its imaginary
+companion. Exact Hermitian pair reductions and further projected
+windows continued from those results. Both initial supports acquired
+the same signed word, of squared norm 70,617,598,411, in their common
+first window by 0.60 CPU seconds after preparation. The six measured
+stages took 23.50 CPU seconds in total. Independent replay verified
+all 185 row changes and all six original determinants. The retained
+word exceeds the organizer Approx cap.
+[Six-arm exact replay](../../../evidence/ab20a40f2e0afa29b3764a2dd339b86de0a94b739fc6879b7c704b5e04dbe2d8.gz)
+
 ### Rank-84 seed selection and retained basis
 
 The exact organizer determinants of 32 consecutive seeds on index
@@ -1055,3 +1075,30 @@ nodes in 22.78 CPU seconds and retained the word through the terminal
 basis. The scheduled search returned no qualifier. The two frames
 were checked against the original HNF and had determinant (P).
 [Selector replay and retained-frame trial](../../../evidence/65b866fcd35828c395d61606cc13696c5785463f4309270c04f548cd085bf825.gz)
+
+On this same retained rank-84 basis, an exact coefficient embedding
+into the (3\times43) grid gives a rotation-invariant squared form by
+subtracting both marginal means and adding the grand mean. Two
+physical readouts used the projected form and a mixture that retained
+one quarter of the squared discarded component. Each ran two
+width-84 tours with the same node allowance as the ordinary retained
+run. They took 26.58 and 22.59 CPU seconds, respectively. Both
+retained squared norm 6,453,892 across verified original terminal
+bases. The tested forms gave the same hall outcome on this fixture.
+[Exact physical replay of both ordering metrics](../../../evidence/249a4288632c51dad9f6e6779cf7e75471c6b422156a3c34117a5b7cfed8b172.gz)
+
+### Rank-448 support and readout
+
+On index 449, seed zero, 32 added independent rows lowered the
+certified squared existence ceiling from 71,161,329,063 to
+25,448,785,627. Each arm ran at width 112 with 400 million projected
+visits. The 224-row search reached 1,468,240,061,487 in 138.75 CPU
+seconds for the run. The 256-row search reached 1,495,337,835,853 in
+142.35 CPU seconds for the run. Both winners have exact
+representatives in the original 224-row span. A different terminal
+word from the extension needs 28 of its added directions and has
+squared norm 1,732,851,615,357. These values exceed the vacancy
+cutoff of 210,287,901,037. The certified volume and measured search
+rank the two supports differently at this allowance.
+[224-row clock and replay](../../../evidence/361b6dc94937a08b1824e4e44319950644206067002b0d3132ce310d37825a30.gz) ·
+[256-row clock and replay](../../../evidence/2106c1d77111b332e63aa3dc67cee5d3a1f208e551046d8ba8f5b4e8d9f221c1.gz)
