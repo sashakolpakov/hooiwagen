@@ -2,7 +2,7 @@
 
 [End-to-end Hooiwagen queue](STRICT-CAMPAIGN.csv) · [Historical method comparisons](HOOIWAGEN-ENTRIES.csv) · [Whole-list assessment](WHOLE-LIST.md) · [Every posting](ALL-POSTINGS.csv) · [Vacancies and replacements](HALL-DIMENSIONS.csv)
 
-12187 distinct signed vectors on 1073 organizer inputs. 1502 public organizer posting observations across 4 archived snapshots. 0 manual submission status events recorded.
+12189 distinct signed vectors on 1074 organizer inputs. 1502 public organizer posting observations across 4 archived snapshots. 0 manual submission status events recorded.
 
 ## End-to-end Hooiwagen Approx-SVP package
 
@@ -70,7 +70,7 @@
 
 ## Historical entries with designated halls
 
-5717 signed entries with a target hall and source attribution.
+5719 signed entries with a target hall and source attribution.
 
 | Target hall | Rank | Index | Seed | Squared length | Attribution | Signed vector |
 |---|---:|---:|---:|---:|---|---|
@@ -2985,6 +2985,8 @@
 | Approx-SVP | 232 | 295 | 0 | 6,373,362,190 | Hooiwagen [Source](https://www.latticechallenge.org/ideallattice-challenge/download/ideallatticedim232.zip) | [Vector](vectors/295-0/6373362190-b9d7b989510ad041.txt) |
 | Approx-SVP | 232 | 295 | 0 | 2,406,830,164 | Hooiwagen [Source](https://www.latticechallenge.org/ideallattice-challenge/download/ideallatticedim232.zip) | [Vector](vectors/295-0/2406830164-da14892a9ffc86cf.txt) |
 | Approx-SVP | 232 | 295 | 0 | 2,844,819,898 | Hooiwagen [Source](https://www.latticechallenge.org/ideallattice-challenge/download/ideallatticedim232.zip) | [Vector](vectors/295-0/2844819898-c8758818aaeb6054.txt) |
+| Approx-SVP | 232 | 466 | 0 | 13,156,429,640 | Hooiwagen [Source](https://www.latticechallenge.org/ideallattice-challenge/download/ideallatticedim232.zip) | [Vector](vectors/466-0/13156429640-f8cf9513e3490a0d.txt) |
+| Approx-SVP | 232 | 466 | 0 | 825,665,775 | Hooiwagen [Source](https://www.latticechallenge.org/ideallattice-challenge/download/ideallatticedim232.zip) | [Vector](vectors/466-0/825665775-e6ba7e8c21569273.txt) |
 | Approx-SVP | 238 | 239 | 0 | 8,880,062,508 | Hooiwagen ideal-orbit readout. The organizer supplied the initial HNF; upstream flatter supplied the complete input basis. [Source](https://www.latticechallenge.org/ideallattice-challenge/download/ideallatticedim238.zip) | [Vector](vectors/239-0/8880062508-818306adcaae8d26.txt) |
 | Approx-SVP | 240 | 241 | 0 | 454,575,782 | Public source: Julio Hernandez-Castro. Transformation: Hooiwagen. [Source](https://www.latticechallenge.org/ideallattice-challenge/solution.php?id=95&filename=alphasvphalloffame.txt) | [Vector](vectors/241-0/454575782-78922d4f31a2baac.txt) |
 | Approx-SVP | 250 | 251 | 0 | 5,582,273,561 | Hooiwagen [Source](https://www.latticechallenge.org/ideallattice-challenge/) | [Vector](vectors/251-0/5582273561-a743b757bdaca08d.txt) |
@@ -6689,6 +6691,7 @@ The shortest archived vector can be a credited reference or an above-cutoff rese
 | 228 | 229 | 0 | 217 | [7,707,466,106](vectors/229-0/7707466106-57e26cb3685f4024.txt) | [7,707,466,106](vectors/229-0/7707466106-57e26cb3685f4024.txt) |
 | 232 | 233 | 0 | 5 | [502,569,917](vectors/233-0/502569917-8392888cb6f3dd00.txt) | [502,569,917](vectors/233-0/502569917-8392888cb6f3dd00.txt) |
 | 232 | 295 | 0 | 62 | [655,712,505](vectors/295-0/655712505-14354433a203c3ce.txt) | — |
+| 232 | 466 | 0 | 2 | [825,665,775](vectors/466-0/825665775-e6ba7e8c21569273.txt) | — |
 | 238 | 239 | 0 | 225 | [8,880,062,508](vectors/239-0/8880062508-818306adcaae8d26.txt) | [8,880,062,508](vectors/239-0/8880062508-818306adcaae8d26.txt) |
 | 240 | 241 | 0 | 4 | [454,240,029](vectors/241-0/454240029-a948ac2c034c1bf7.txt) | [454,240,029](vectors/241-0/454240029-a948ac2c034c1bf7.txt) |
 | 250 | 251 | 0 | 3 | [426,820,582](vectors/251-0/426820582-dbd4637474647fd6.txt) | — |

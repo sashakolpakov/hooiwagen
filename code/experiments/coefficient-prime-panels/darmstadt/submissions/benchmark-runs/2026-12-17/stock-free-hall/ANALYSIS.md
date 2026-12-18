@@ -1341,6 +1341,15 @@ the same matrix took 75.18 CPU seconds. The checker verified all
 rejected an altered coefficient and an incomplete operation log.
 [Reproducible comparison and exact checker](quartic-operation-check/README.md)
 
+The adaptive continuation from 1,976 visible bits reached 2,047
+in eleven completed slices. The case took 630.76 CPU seconds. An
+independent terminal calculation checked determinant one in full
+dimension and all 1,024 unrounded original HNF rows. The archived
+intermediate diagnostics record completion, and the terminal proof
+authenticates the retained transform. The shortest true row still
+had a 1,102-bit squared norm.
+[Measured continuation](../../../evidence/bd9f78bcc039c25ef7db7ba048277a0719be3385500f738ebe784ada40a260bb.gz) · [Independent terminal check](../../../evidence/d4fa251cd5a6e045e93137b9be19cb6ea52b51bcfc4cc8dcad1e03de83eaaff5.gz)
+
 ### Rank-84 seed selection and retained basis
 
 The exact organizer determinants of 32 consecutive seeds on index
