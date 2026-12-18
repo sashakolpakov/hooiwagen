@@ -2,6 +2,8 @@
 
 The active hall queue contains at most one pending signed word per dimension and hall. It requires a reviewed acquisition from the original organizer HNF using Hooiwagen throughout. A route that uses an externally prepared basis, a supplied solver vector, or stock reduction or solving belongs in the historical results. A separate stock run can find the same word as an independently verified end-to-end run. [Active queue](STRICT-CAMPAIGN.csv) · [All dimensions and both halls](HALL-DIMENSIONS.csv) · [Campaign assessment](WHOLE-LIST.md)
 
+Run `python3 registry.py summary` for a read-only census of both indexes, pinned by SHA-256. It counts signed words and original inputs once across the two databases, reports source receipts and timed trials separately, and shows how many ready vectors attain a certified minimum on their exact input. Add `--gains` to rank all same-input improvements and all pending dimension-leader replacements by percentage reduction in Euclidean length. Each comparison uses the strongest current posting in its scope. Use `python3 registry.py --store /path/to/submissions summary` for another checkout.
+
 The registry maintains two databases with separate commands. Run them from this directory.
 
 | Task | Database | Rebuild | Verify |

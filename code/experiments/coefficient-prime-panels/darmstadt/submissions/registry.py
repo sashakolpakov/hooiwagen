@@ -755,6 +755,8 @@ def main():
     cmds.add_parser('rebuild-minima',help='rebuild the separate certified-minima database from its proof archive')
     cmds.add_parser('verify-minima',help='verify the separate certified-minima database and its proof archive')
     cmds.add_parser('verify',help='replay all exact HNF, norm, cutoff and file checks')
+    summary = cmds.add_parser('summary', help='show a read-only census of the hall and proof databases')
+    summary.add_argument('--gains', action='store_true', help='include same-input improvements over public postings')
     cmds.add_parser('queue',help='show pending end-to-end Hooiwagen entries by hall and dimension')
     show = cmds.add_parser('list',help='list signed vector history')
     for key in ('rank','index','seed'):
@@ -768,6 +770,10 @@ def main():
     status.add_argument('--receipt',required=True,help='organizer response/reference, excluding private contact details')
     args = parser.parse_args()
     home = args.store.resolve()
+    if args.cmd == 'summary':
+        from registry_summary import registry_summary
+        print(registry_summary(home, gains=args.gains))
+        return
     if args.cmd == 'watch':
         from intake_watch import watch
         try:
