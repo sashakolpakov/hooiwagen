@@ -2229,3 +2229,72 @@ trials, all 24 width-36 affine fibers and 13 of the 24
 width-48 fibers closed without a qualifying leaf. Eleven
 width-48 fibers reached their node allowance.
 [Raw-pair proof and bounded head results](../../../evidence/d03006d5e6bf4681e1f79b270519dd22718b989a292424d69f098837bfa7555a.gz)
+
+### A primitive lower bound for the rank-96 donor bank
+
+On 96 / 288 / 160, the order-three primitive projection
+removes the line spanned by (1, −1, 1) in each coefficient
+packet of the length-144 negacyclic array. On a physical
+packet (a, b, 0), three times the squared projected norm
+is 2(a² + ab + b²). Its squared norm is invariant under
+phase and lower-bounds the physical squared norm at
+every orientation.
+
+The exact filter checked 7,128,642 nonzero signed
+relative labels from 222 authenticated donor orbits.
+Two labels passed the SVP lower gate and four passed
+the Approx gate. All 576 physical phases of the four
+were reconstructed. None met the relevant cutoff.
+The uncorrected conclusion covers this bank. The two
+integer head arms covered 192 named finite proposals
+and reproduced the existing best squared norm of
+8,515,007. The covered search used 4.97 CPU seconds,
+with prior basis acquisition measured separately.
+[Rank-96 primitive filter and exact readback](../../../evidence/07d2db179a3f496d3486007ea7b1e723d7732b8478eb3626c516a2ccd5755521.gz)
+
+On 100 / 125 / 2, a four-dimensional relative carry and
+the four subsequent physical widths gave a signed
+live-phase squared norm of 10,913,032. It improves
+the earlier run on that original input by 1.21%.
+The phased transient appeared in width 96. The
+physical case used 397.17 CPU seconds and remained
+above the public dimension target of 8,835,756.
+[Rank-100 live signed phase and timings](../../../evidence/6aab820347c2582e2c0424ed84d107b4681a00691fc3c9775c614b4223841c72.gz)
+
+### Smaller exact section on the original rank 486
+
+The 304-coordinate Eisenstein section of 486 / 729 / 0
+has a squared existence ceiling of 158,631,912,096 and
+an exact determinant of P. It completed all 2,431 carry
+bits in 272.04 CPU seconds. Paired width-54 and width-72
+tours used 129.25 further native CPU seconds and gave
+106,010,779,480,054, about 17 times the best squared
+norm from the wider paid frame. The older winner uses
+233 Eisenstein coordinate packets. Every phase from the
+304-coordinate section uses at most 152. The searches
+used different supports and work allowances. The exact
+existence ceiling applies to the section as a whole,
+and the observed vector exceeds its organizer cutoff.
+[Section chart](../../../evidence/b28ecf5fe15b96298182976ff8d09dba27b0c6a3574c0554644c52261ec6f439.gz) · [Signed width-72 result](../../../evidence/7ebf97ad15d8a59a386d27cb5f5ba098e484e3244bda4a2d5e0862c86ef60a0a.gz)
+
+### Gaussian support and saved precision on rank 640
+
+On 640 / 1496 / 0, the 396-coordinate Gaussian section has
+an exact squared existence ceiling of 259,822,583,908
+through the organizer Approx cutoff of 428,724,590,230.
+The first carry used 430.91 CPU seconds and saved an
+accepted frame at 2,754 of 3,200 source bits. Restarting
+from that same exact checkpoint finished all remaining
+bits in 153.97 CPU seconds. All 396 physical rows and
+determinant P verified in the original lattice.
+
+The width-48 and width-60 tours completed 270,300,966
+projected visits in total. Full startup at width 48 took
+95.51 native CPU seconds. Reusing the verified frame at
+width 60 rebuilt projections in 0.415 native CPU seconds.
+The physical case used 343.44 CPU seconds and gave a
+signed squared norm of 13,169,073,383,873,087.
+Independent replay checked 118 signed observations and
+all 57 callbacks through the literal phase recurrence.
+The observed witness remains above the Approx cutoff.
+[First carry and accepted checkpoint](../../../evidence/a976ed0a64dc2d444a003c06a1f4169b625b0e4dbaaf536b4635351f827d9a97.gz) · [Completed carry](../../../evidence/cd242053e461150d28b0ba74a7713607af229f8e80d26ddb4d2d90bf4303d5a3.gz) · [Physical run and exact replay](../../../evidence/cafd89ceae45c74fb580e796e59d61800d39143524582b30eebdb0410dfbd62c.gz)
