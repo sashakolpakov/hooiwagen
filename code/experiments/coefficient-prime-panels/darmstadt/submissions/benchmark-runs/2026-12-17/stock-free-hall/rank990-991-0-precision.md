@@ -149,3 +149,64 @@ cap 1,026,511,650,564. Exact rotation of the individual rows left the
 ratio unchanged at the reported precision.
 [Weighted worker receipt](../../../evidence/8cbae19576b11ac68229d6377dba458831f2b364d3b29b6a708995d5eef73c16.gz) ·
 [Independent original membership and determinant](../../../evidence/1409413545ab0d693b76e317a96d6071ee1f05d239ae1a40ce741318fce4f705.gz)
+
+## Exact factors along the weighted metric
+
+For fixed integer rows, write $G(z)=CC^T+zxx^T$. Every square minor
+is affine in $z$. Multilinear determinant expansion eliminates any term
+that takes two columns from the rank-one part. This applies to both the
+leading determinants $\Delta_i$ and the mixed minors $B_{ji}$ from the
+fraction-free Gram factors. Two positive weights determine those affine
+coefficients. A third independent factorization at $z=4$ reproduced the
+predicted factors entry for entry on the 64- and 128-row prefixes.
+
+At a dyadic weight $z=2^{-2s}$, all these minors have a common
+numerator scale $2^{2s}$. Size reduction and adjacent swaps can use the
+scaled minors directly. For instance, the Lovász inequality at parameter
+$3/4$ is
+$4(\Delta_{i-2}\Delta_i+B_{i,i-1}^2)\ge3\Delta_{i-1}^2$, and the common
+scale cancels. Every integer unimodular change of the basis preserves the
+rank-one Gram form. The scaled minors therefore remain integers at each
+step. The exact worker checks the divisions in the swap recurrence.
+
+On the 128-row prefix, moving from exponent 760 to 744 introduced 238
+size inequalities and three Lovász inequalities that needed repair.
+A GMP pass using the cached scaled factors eliminated all 241 violations
+in 5,281 swaps and 128,025 size reductions. The native pass took 17.44
+elapsed seconds, with 11.42 CPU seconds to build the two anchor factors.
+An independent reconstruction checked the resulting unimodular row
+transformation and original HNF membership. The test covers the 128-row
+prefix of the weighted 604-coordinate section.
+[Affine prediction checks](../../../evidence/3b3ba98319d55a1c63d6bce1f175f2633b203a260d0ac8c13a940276f3f93abe.gz) ·
+[Exact inequality counts](../../../evidence/fd0f86b99ee6e91da06011545560e5d1103cdc8eaea24e85b54f557d16f157de.gz) ·
+[Exact reduction receipt](../../../evidence/34b41f2138f9ccb27badfe99f373401508adcad8d179bb0a04ea1ead24ec7cd6.gz) ·
+[Integer worker](../../../evidence/65250321953a6bb4fe5f126148a824e702e7364e88ed2a8fa2b08c47116a5dee.gz) ·
+[Readback](../../../evidence/1f182922f2cfbb349a6e1854a9c191eef2d9363cfa69804c0e7599f7a9ab7224.gz)
+
+Carrying both integer anchor factors through the same row operations
+also allowed an exact second pass at exponent 728 without refactoring.
+It used 500 swaps and 8,119 size reductions. Both passes together used
+36.12 native CPU seconds after 11.48 CPU seconds for the initial factors.
+Independent direct factorization checked both returned anchors and the
+unimodular transform.
+[Two-pass receipt](../../../evidence/a4c497a322fbb9e7b1c3222c22ea55817b02b5ae09c891661494a0072fc5c5ac.gz) ·
+[Two-anchor worker](../../../evidence/202e898c05c8f9df9c23f3adc96a627ef30b5cfeb53d654cbb36f8aba3dfba0b.gz) ·
+[Independent anchor readback](../../../evidence/eb5171e7714cd63f1d2cc00d9e031038dd22d69cf3f6c7792ce0b262401c32c7.gz)
+
+On the original HNF rows $P e_0$ and $a_i e_0+e_i$, the factors have a
+closed form. Orthogonal projection off the first row leaves the unit
+vectors $e_i$, so every nonempty leading determinant is $zP^2$. The
+off-diagonal mixed minors are $zP a_i$ in column zero and vanish in
+every other column. This initializes the two integer anchor arrays
+directly from the published entries.
+
+On the first 128 original HNF rows of the rank-990 input, constructing
+and serializing both anchors used 0.31 CPU seconds. The subsequent exact
+passes at exponents 9,875 and 9,859 used 32.72 native CPU seconds. The
+replay verified both returned anchors, the absolute determinant $P$,
+all row memberships and every final size and Lovász inequality. These
+measurements cover weighted preparation on the original 128-coordinate
+section.
+[Original-HNF test](../../../evidence/9b646d3bdacd5f28d65811aa7e6184bfd30eb179cfc0c43744d5537eed07d6c4.gz) ·
+[Receipt and replay source](../../../evidence/e7e3da41bd3bd16df2352f7557a6ecbcfd154803dc9e8e1ce30d944351a9f3b4.gz) ·
+[Bounded exact worker](../../../evidence/02108dd6ad8a35680fa02c041d35836ee0dd248b4349a1f0a49ae172c43810ae.gz)

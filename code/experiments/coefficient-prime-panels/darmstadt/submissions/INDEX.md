@@ -2,7 +2,7 @@
 
 [End-to-end Hooiwagen queue](STRICT-CAMPAIGN.csv) · [Historical method comparisons](HOOIWAGEN-ENTRIES.csv) · [Whole-list assessment](WHOLE-LIST.md) · [Every posting](ALL-POSTINGS.csv) · [Vacancies and replacements](HALL-DIMENSIONS.csv)
 
-6719 distinct signed vectors on 436 organizer inputs. 1125 public organizer posting observations across 3 archived snapshots. 0 manual submission status events recorded.
+6721 distinct signed vectors on 436 organizer inputs. 1125 public organizer posting observations across 3 archived snapshots. 0 manual submission status events recorded.
 
 ## End-to-end Hooiwagen Approx-SVP package
 
@@ -67,7 +67,7 @@
 
 ## Historical entries with designated halls
 
-344 signed entries with a target hall and source attribution.
+346 signed entries with a target hall and source attribution.
 
 | Target hall | Rank | Index | Seed | Squared length | Attribution | Signed vector |
 |---|---:|---:|---:|---:|---|---|
@@ -399,6 +399,8 @@
 | SVP | 64 | 160 | 21 | 4,440,284 | Hooiwagen [Source](https://www.latticechallenge.org/ideallattice-challenge/generator.php) | [Vector](vectors/160-21/4440284-79b67d0d1c947def.txt) |
 | SVP | 64 | 160 | 22 | 4,501,241 | Hooiwagen [Source](https://www.latticechallenge.org/ideallattice-challenge/generator.php) | [Vector](vectors/160-22/4501241-9121e1fade2a8ff6.txt) |
 | SVP | 66 | 67 | 1 | 4,704,616 | Hooiwagen [Source](https://www.latticechallenge.org/ideallattice-challenge/generator.php) | [Vector](vectors/67-1/4704616-9002887006f3d73c.txt) |
+| SVP | 66 | 67 | 2 | 4,431,322 | Hooiwagen [Source](https://www.latticechallenge.org/ideallattice-challenge/download/ideallatticedim66.zip) | [Vector](vectors/67-2/4431322-e39b469e7ec8a387.txt) |
+| SVP | 66 | 67 | 2 | 4,431,322 | Hooiwagen [Source](https://www.latticechallenge.org/ideallattice-challenge/download/ideallatticedim66.zip) | [Vector](vectors/67-2/4431322-2b827a36596524f3.txt) |
 | SVP | 66 | 67 | 2 | 4,431,322 | Hooiwagen [Source](https://www.latticechallenge.org/ideallattice-challenge/generator.php) / Organizer generator and upstream flatter, fplll and G6K. Hooiwagen ran the fixed schedule and verified physical words. [Source](https://www.latticechallenge.org/ideallattice-challenge/svphalloffame.php) | [Vector](vectors/67-2/4431322-05cd21338c571bf0.txt) |
 | SVP | 66 | 67 | 3 | 4,560,119 | Hooiwagen [Source](https://www.latticechallenge.org/ideallattice-challenge/generator.php) | [Vector](vectors/67-3/4560119-7feee0f559d74112.txt) |
 | SVP | 66 | 67 | 11 | 4,712,240 | Hooiwagen [Source](https://www.latticechallenge.org/ideallattice-challenge/generator.php) | [Vector](vectors/67-11/4712240-999e66f24758349e.txt) |
@@ -555,7 +557,7 @@ The shortest archived vector can be a credited reference or an above-cutoff rese
 | 64 | 160 | 24 | 8 | [4,435,133](vectors/160-24/4435133-6a5457c4dc4f45bd.txt) | [4,716,917](vectors/160-24/4716917-1917c890c5bd10b9.txt) |
 | 66 | 67 | 0 | 136 | [4,801,639](vectors/67-0/4801639-fed61335588b9955.txt) | — |
 | 66 | 67 | 1 | 5 | [4,580,436](vectors/67-1/4580436-e27cc7905bd71869.txt) | [4,704,616](vectors/67-1/4704616-9002887006f3d73c.txt) |
-| 66 | 67 | 2 | 5 | [4,431,322](vectors/67-2/4431322-05cd21338c571bf0.txt) | [4,431,322](vectors/67-2/4431322-05cd21338c571bf0.txt) |
+| 66 | 67 | 2 | 7 | [4,431,322](vectors/67-2/4431322-e39b469e7ec8a387.txt) | [4,431,322](vectors/67-2/4431322-05cd21338c571bf0.txt) |
 | 66 | 67 | 3 | 5 | [4,560,119](vectors/67-3/4560119-f804eeb3015e2df8.txt) | [4,560,119](vectors/67-3/4560119-7feee0f559d74112.txt) |
 | 66 | 67 | 4 | 5 | [4,783,172](vectors/67-4/4783172-fc8d037d1bc5c839.txt) | — |
 | 66 | 67 | 9 | 4 | [5,126,024](vectors/67-9/5126024-97c838caa6a8d05f.txt) | — |
