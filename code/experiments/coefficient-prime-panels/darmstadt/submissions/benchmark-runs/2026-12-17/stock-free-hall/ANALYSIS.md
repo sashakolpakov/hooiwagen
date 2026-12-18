@@ -1160,6 +1160,34 @@ Gaussian widths on those inputs. The signed raw frames, carry-address
 checks and certified support volumes measure the arithmetic setup.
 [Determinant and residue audit at rank 256](../../../evidence/caafdc23592c41aa3b004ced6ff4398ff01153dd4dfa095af8ddcc0ebbf6b3e1.gz)
 
+On 256 / 512 / 0 a 24-bit carry reached a full verified basis
+in 7.74 CPU seconds at squared norm 4,180,874,804,583. Requiring
+complete native reduction between reveals of up to 12 bits reached
+922,594,408,599 in 14.15 CPU seconds. Gaussian cleanup took another
+6.17 CPU seconds and reached 106,809,325,763. The direct Gaussian
+carry used 51.40 CPU seconds and reached 91,564,974,669. Chart
+construction is measured separately. The 7.74-second clock is from
+the successful replay after two partial serialization failures.
+[Quartic and Gaussian preparation receipts](../../../evidence/a0f94fa5d66cf9f106d61000fbfd8a11c0afc1ccaedfcabb8f0b69b021605cb0.gz) · [Gaussian cleanup](../../../evidence/3497f2f9a8867096c4e04e0ea327c51a0194a718d1e16ea1154281b4cad55ab0.gz)
+
+The matched width-56 readouts used 90.37 and 90.38 CPU seconds.
+They reached 13,593,836,036 from the quartic-to-Gaussian frame and
+9,893,280,501 from the direct Gaussian frame. Letting the quartic
+arm finish both tours in 111.80 CPU seconds kept the same grade.
+Carry, cleanup and readout cost 132.12 and 141.78 CPU seconds for
+these longer-quartic and direct-Gaussian comparisons. Both grades
+meet the organizer Approx cutoff and exceed the strict target.
+[Matched quartic readout](../../../evidence/d30af34ab1092877cde0b921eb9ca2b29695d54e27f64446519b681d67b5fed1.gz) · [Matched Gaussian readout](../../../evidence/14bcbbbf8e2ca68ea9b215d6c5095d44f80fd186bb8033e51cee59f6a8a044ee.gz) · [Complete two-tour replay](../../../evidence/83ee503ce31de2167d81075bfd37ce9a81d642257613986a44b177d38c3539fa.gz)
+
+On 512 / 1,024 / 0 the full quartic carry took 285.03 CPU seconds
+and reached 163,196,179,927,467,247. A further 146.47 CPU seconds
+of Gaussian cleanup retained a full verified basis at its wall guard
+and reached 12,574,287,018,502,369. The earlier direct Gaussian carry
+took 1,115.43 CPU seconds and reached 4,410,308,328,943,530. At
+these checkpoints the quartic chain used less CPU and gave a longer
+vector.
+[Rank-512 full quartic frame](../../../evidence/7230d469f399429ee872a5091dc56c826eac03800edcd03c2e1f00ca1cf4f0da.gz) · [Rank-512 Gaussian cleanup](../../../evidence/7971e130201579032ebed4139dc34c32ed6d0252dcc64210fb08c74687773c63.gz)
+
 ### Rank-84 seed selection and retained basis
 
 The exact organizer determinants of 32 consecutive seeds on index
@@ -1199,6 +1227,16 @@ projected nodes. Their best original signed phase had squared norm
 better physical grade. Search geometry and attained quality went
 in different directions on this replay.
 [Exact primal lifts and two measured stages](../../../evidence/e7744109f77b3d4531d93df31c4c357f6cd64560d52ca9528c309e884a9c4f7a.gz)
+
+The seed-133 pair readout checked 303,408 relative labels and
+exactly repriced 110 surviving pairs across all 129 phases. The
+16- and 32-row integral correction arms also tested screened
+pairs from both the retained and reversed-dual frames. The 44.72
+worker CPU seconds reproduced the existing 6,453,892 word.
+An analogous all-phase correction on rank 88, index 115, seed zero
+used 16.10 worker CPU seconds and retained the existing 7,474,554
+word. Two distinct verified research words exceed that grade.
+[Rank-84 exact pair and head readout](../../../evidence/8a4e03a1fd32f68095c3c12a46ad2617565710660d516d7f251117ed2422198f.gz) · [Rank-88 all-phase continuation](../../../evidence/10d886d8079cf925e82e8f3600ebcd5441b12a034c21a5659be88408bd8eed4e.gz)
 
 The Gaussian chart also transfers to conductors with a literal
 imaginary shift in the power basis. On 84 / 172 / 1, the shift is
