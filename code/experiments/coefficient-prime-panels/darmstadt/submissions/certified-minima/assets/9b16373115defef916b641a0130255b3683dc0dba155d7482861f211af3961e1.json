@@ -1,0 +1,29 @@
+{
+  "rank": 56,
+  "index": 116,
+  "seed": 2,
+  "registry_commit": "be982444d8b1baabb0bf2ae3d2c3bd663269263b",
+  "public_commit": "e31a9ace2e7bc9f2b3c089507ec502b96c4684a8",
+  "public_files": {
+    "closed_ball.cpp": "258950fa0e482d2d4213b93d4666781b1bf349b5f3aa822eb77affdd9c9412b0",
+    "count_panel.py": "31176fd4fdc606d1fec11ace68e639ae538152a16e340b971ddbf2c4603db7c9",
+    "public_forms.py": "e8f91a19a83da3d673e9b95ad119e86bae7bad5ce2c6e101230496691e92c0a2"
+  },
+  "cap": 3979323,
+  "organizer_svp_q_max": 4124169,
+  "hnf_sha256": "4acad3c46df374d2e004357fc9af92e7a0181041c448d54cd5417fb8cd3e7e29",
+  "basis_sha256": "f3f24e21bd450834b24d30d07376a073f0e012c177acb480bd66399e9967a7b6",
+  "basis_source": "Last complete saved 56-row basis at width-52/terminal.basis. The later width-56 stage returned the qualifier.",
+  "literal_working_basis_entries": 3136,
+  "checked_basis_rows": 56,
+  "determinant_verified": true,
+  "preparation_receipt": "558c33205d4fd295c9ce45c6c0d9973ab2b0008e0807832cc3775c5c9f230ba2",
+  "paid_benchmark_cpu": 0.970404417,
+  "paid_benchmark_wall": 0.9454347669961862,
+  "signed_witness_sha": "e7d6743c5f774eedfc4e168f9609466b49d28a246fbbb7beeed7f7ee98be84f6",
+  "signed_hnf_first_t0": 18,
+  "visit_budget": 10000000000,
+  "previous_certificate": null,
+  "prior_signed_manifest_sha": "06b9b5c75e80b84b598c8e6e5906c82c5e9c9b8c6261f2bc70d832bbcfb2b3a9",
+  "prepared_utc": "2026-12-18T08:21:17.062471+00:00"
+}

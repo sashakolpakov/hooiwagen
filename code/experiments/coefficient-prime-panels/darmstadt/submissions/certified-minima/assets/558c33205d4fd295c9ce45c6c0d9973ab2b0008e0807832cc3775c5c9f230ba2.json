@@ -1,0 +1,453 @@
+{
+  "rank": 56,
+  "index": 116,
+  "seed": 2,
+  "input_sha256": "4acad3c46df374d2e004357fc9af92e7a0181041c448d54cd5417fb8cd3e7e29",
+  "platform": {
+    "system": "Linux",
+    "machine": "x86_64"
+  },
+  "hall": "svp",
+  "organizer_svp_q_max": 4124169,
+  "organizer_approx_q_max": 3261961198,
+  "support": 56,
+  "metric": "physical",
+  "budget_seconds": 600.0,
+  "widths": [
+    30,
+    42,
+    52,
+    64,
+    80,
+    92
+  ],
+  "tours": 3,
+  "nodes_per_window": 2500000,
+  "basis_source": "cold HNF",
+  "compiler": [],
+  "preparation": [
+    {
+      "bits": 25,
+      "status": 0,
+      "cpu": 0.010639949999999981,
+      "wall": 0.010302808994310908,
+      "diagnostic": "complete swaps 218, reductions 1362"
+    },
+    {
+      "bits": 50,
+      "status": 0,
+      "cpu": 0.010750872999999994,
+      "wall": 0.010342448993469588,
+      "diagnostic": "complete swaps 436, reductions 2302"
+    },
+    {
+      "bits": 75,
+      "status": 0,
+      "cpu": 0.011988773000000008,
+      "wall": 0.011560648999875411,
+      "diagnostic": "complete swaps 703, reductions 3805"
+    },
+    {
+      "bits": 100,
+      "status": 0,
+      "cpu": 0.012283003000000015,
+      "wall": 0.011877889002789743,
+      "diagnostic": "complete swaps 664, reductions 3959"
+    },
+    {
+      "bits": 125,
+      "status": 0,
+      "cpu": 0.013339733999999992,
+      "wall": 0.013001118990359828,
+      "diagnostic": "complete swaps 921, reductions 5657"
+    },
+    {
+      "bits": 150,
+      "status": 0,
+      "cpu": 0.015750552999999973,
+      "wall": 0.015592159004881978,
+      "diagnostic": "complete swaps 1298, reductions 9072"
+    },
+    {
+      "bits": 175,
+      "status": 0,
+      "cpu": 0.013660592,
+      "wall": 0.013314787996932864,
+      "diagnostic": "complete swaps 949, reductions 6762"
+    },
+    {
+      "bits": 200,
+      "status": 0,
+      "cpu": 0.01836294799999999,
+      "wall": 0.017865477988380007,
+      "diagnostic": "complete swaps 1243, reductions 8963"
+    },
+    {
+      "bits": 225,
+      "status": 0,
+      "cpu": 0.014626477999999998,
+      "wall": 0.013785639006528072,
+      "diagnostic": "complete swaps 1008, reductions 5737"
+    },
+    {
+      "bits": 250,
+      "status": 0,
+      "cpu": 0.013654812000000016,
+      "wall": 0.012905038995086215,
+      "diagnostic": "complete swaps 759, reductions 5075"
+    },
+    {
+      "bits": 275,
+      "status": 0,
+      "cpu": 0.020792065999999942,
+      "wall": 0.019944938001572154,
+      "diagnostic": "complete swaps 1741, reductions 14472"
+    },
+    {
+      "bits": 300,
+      "status": 0,
+      "cpu": 0.012855760999999966,
+      "wall": 0.011994368993327953,
+      "diagnostic": "complete swaps 647, reductions 3952"
+    },
+    {
+      "bits": 325,
+      "status": 0,
+      "cpu": 0.01721091400000002,
+      "wall": 0.016479908998007886,
+      "diagnostic": "complete swaps 1284, reductions 9716"
+    },
+    {
+      "bits": 350,
+      "status": 0,
+      "cpu": 0.020260677000000005,
+      "wall": 0.01931168799637817,
+      "diagnostic": "complete swaps 1618, reductions 13100"
+    },
+    {
+      "bits": 375,
+      "status": 0,
+      "cpu": 0.014653702999999962,
+      "wall": 0.013693337998120114,
+      "diagnostic": "complete swaps 794, reductions 5955"
+    },
+    {
+      "bits": 400,
+      "status": 0,
+      "cpu": 0.017880182999999994,
+      "wall": 0.017701167991617694,
+      "diagnostic": "complete swaps 1446, reductions 10024"
+    },
+    {
+      "bits": 425,
+      "status": 0,
+      "cpu": 0.017727938999999915,
+      "wall": 0.01680068801215384,
+      "diagnostic": "complete swaps 1427, reductions 10028"
+    },
+    {
+      "bits": 450,
+      "status": 0,
+      "cpu": 0.014423706000000036,
+      "wall": 0.013454098007059656,
+      "diagnostic": "complete swaps 837, reductions 5629"
+    },
+    {
+      "bits": 475,
+      "status": 0,
+      "cpu": 0.015785379000000044,
+      "wall": 0.014763748011318967,
+      "diagnostic": "complete swaps 902, reductions 7196"
+    },
+    {
+      "bits": 500,
+      "status": 0,
+      "cpu": 0.01830256500000005,
+      "wall": 0.017347857996355742,
+      "diagnostic": "complete swaps 1409, reductions 10597"
+    },
+    {
+      "bits": 525,
+      "status": 0,
+      "cpu": 0.017014211,
+      "wall": 0.016140777996042743,
+      "diagnostic": "complete swaps 1211, reductions 9413"
+    },
+    {
+      "bits": 550,
+      "status": 0,
+      "cpu": 0.014496530999999924,
+      "wall": 0.01352156899520196,
+      "diagnostic": "complete swaps 817, reductions 5881"
+    },
+    {
+      "bits": 560,
+      "status": 0,
+      "cpu": 0.015526254000000073,
+      "wall": 0.01459227800660301,
+      "diagnostic": "complete swaps 901, reductions 7208"
+    }
+  ],
+  "stages": [
+    {
+      "width": 30,
+      "status": 0,
+      "cpu": 0.07846806699999997,
+      "wall": 0.07544634200166911,
+      "parameters": [
+        56,
+        56,
+        995,
+        1000,
+        0,
+        30,
+        3,
+        2500000,
+        0,
+        4124169,
+        0
+      ],
+      "input_sha256": "034c04245d64a59105cbd26278806e5d565dc2c3e3f7d1124f0858c207632972",
+      "trace_sha256": "01cd004b80069ce9c101c594a7de7f47cc05040df1ec7fb64aac65501b1f150b",
+      "events": 7,
+      "terminal_basis_sha256": "6ea695f03772b2000f4d640779f2ac36022436733c6aa7935d406214030d8e4d",
+      "verification_and_phase_cpu": 0.014541191999999814,
+      "verification_and_phase_wall": 0.014538349001668394
+    },
+    {
+      "width": 42,
+      "status": 0,
+      "cpu": 0.09509207699999989,
+      "wall": 0.0930710599932354,
+      "parameters": [
+        56,
+        56,
+        995,
+        1000,
+        0,
+        42,
+        3,
+        2500000,
+        0,
+        4124169,
+        0
+      ],
+      "input_sha256": "7cc1f3bb679a1c82b05c6cd5ca74e61af1b481fd53d6cad9f5c69ee6232883fa",
+      "trace_sha256": "be975729477c14b1aef9756e5101b4192688bf9d8c8035451ba68f5655576752",
+      "events": 4,
+      "terminal_basis_sha256": "e296426c110d832ac5a5bc1660677d99938aee3a2120e0e9706b128eaf50f2e3",
+      "verification_and_phase_cpu": 0.014057637999999928,
+      "verification_and_phase_wall": 0.014051719001145102
+    },
+    {
+      "width": 52,
+      "status": 0,
+      "cpu": 0.23362204099999984,
+      "wall": 0.23076764700817876,
+      "parameters": [
+        56,
+        56,
+        995,
+        1000,
+        0,
+        52,
+        3,
+        2500000,
+        0,
+        4124169,
+        0
+      ],
+      "input_sha256": "b23c27dc8545523e54a809132378624cee7efefb1889b9cd58578c82f8f6c865",
+      "trace_sha256": "a9b2c7e2ee17360adeedc94df1ea24f7ecab1d3be948df121b1bc3ef024279dc",
+      "events": 6,
+      "terminal_basis_sha256": "f3f24e21bd450834b24d30d07376a073f0e012c177acb480bd66399e9967a7b6",
+      "verification_and_phase_cpu": 0.014305884999999963,
+      "verification_and_phase_wall": 0.014301118004368618
+    },
+    {
+      "width": 56,
+      "status": 0,
+      "cpu": 0.05649352200000002,
+      "wall": 0.055102184996940196,
+      "parameters": [
+        56,
+        56,
+        995,
+        1000,
+        0,
+        56,
+        3,
+        2500000,
+        0,
+        4124169,
+        0
+      ],
+      "input_sha256": "dd54b4ca4d1b23de7d4665f84f31e1a84c00e82037e3ff25e02fa76917285f28",
+      "trace_sha256": "aa13b832bc410855d03693e665fb776c7fc2e13eb14829a49c6eb9dc106f8003",
+      "events": 2,
+      "verification_and_phase_cpu": 0.00027752600000008343,
+      "verification_and_phase_wall": 0.0002793300081975758
+    }
+  ],
+  "qualifier": {
+    "q": 3979323,
+    "t0": 18,
+    "word": [
+      -240,
+      -269,
+      -315,
+      -209,
+      -55,
+      -23,
+      -105,
+      -65,
+      208,
+      -607,
+      -70,
+      -133,
+      589,
+      282,
+      113,
+      -173,
+      -302,
+      8,
+      2,
+      134,
+      187,
+      -83,
+      -195,
+      128,
+      467,
+      45,
+      371,
+      405,
+      -73,
+      -208,
+      262,
+      363,
+      -129,
+      385,
+      -136,
+      -416,
+      -240,
+      -180,
+      -613,
+      -89,
+      25,
+      382,
+      39,
+      -15,
+      579,
+      71,
+      491,
+      -37,
+      363,
+      5,
+      -264,
+      -11,
+      -21,
+      187,
+      43,
+      -89
+    ],
+    "cpu": 0.05339,
+    "wall": 0.0490592,
+    "row": 0,
+    "rotation": 0,
+    "tour": 2,
+    "window": 0,
+    "kind": "physical",
+    "width": 56
+  },
+  "targets": {
+    "svp": [
+      0,
+      4124169
+    ]
+  },
+  "source_sha256": {
+    "gram_fast.cpp": "98e3075bb99c1c182ec529c27cf5ed00b15d565f425403915fcb6082efe9e341",
+    "observed_rect.cpp": "1e37692e62db0b5e4cef03fd86e89d27f3c0686e6c6c71c4adb47fd6819d0058",
+    "gram_rect.cpp": "52b27672c074a05cca4cbe33487f5ba26932a92982b685c1f5b108c0586bf45c"
+  },
+  "shared_build_sha256": "c34a181daf1d3939b698b7c3463dcf1290883dffbc3e9eb99a4d2cc5bc251f29",
+  "preparation_cpu": 0.4483580439999999,
+  "preparation_wall": 0.4326700669917045,
+  "initial_basis_sha256": "e6307abf9181a09dd91f407722e4fed60fad954f5dbdcb959197164ae330e64f",
+  "target": [
+    0,
+    4124169
+  ],
+  "best_native": {
+    "q": 3979323,
+    "t0": 18,
+    "word": [
+      -240,
+      -269,
+      -315,
+      -209,
+      -55,
+      -23,
+      -105,
+      -65,
+      208,
+      -607,
+      -70,
+      -133,
+      589,
+      282,
+      113,
+      -173,
+      -302,
+      8,
+      2,
+      134,
+      187,
+      -83,
+      -195,
+      128,
+      467,
+      45,
+      371,
+      405,
+      -73,
+      -208,
+      262,
+      363,
+      -129,
+      385,
+      -136,
+      -416,
+      -240,
+      -180,
+      -613,
+      -89,
+      25,
+      382,
+      39,
+      -15,
+      579,
+      71,
+      491,
+      -37,
+      363,
+      5,
+      -264,
+      -11,
+      -21,
+      187,
+      43,
+      -89
+    ],
+    "cpu": 0.05339,
+    "wall": 0.0490592,
+    "row": 0,
+    "rotation": 0,
+    "tour": 2,
+    "window": 0,
+    "kind": "physical"
+  },
+  "outcome": "verified qualifier",
+  "total_cpu": 0.970404417,
+  "total_wall": 0.9454347669961862
+}
