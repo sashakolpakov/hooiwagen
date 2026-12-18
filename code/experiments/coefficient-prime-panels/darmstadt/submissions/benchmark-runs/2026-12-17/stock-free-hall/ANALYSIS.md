@@ -2360,6 +2360,19 @@ The exact screen and original phase reads took 3.02 CPU
 seconds on the paid bank.
 [Original HNF, exact pair screen and scope](../../../evidence/85d450829c27b17cdc260bb8ea19553d7a014cd10e1254b1593def8c2842cca9.gz)
 
+Three further width-84 tours on the same paid original
+frame retained 6,136,174 in both the ordinary and primitive
+metrics. The primitive metric applies the integral order-129
+projector after the alternating-sign change of coordinates.
+The ordinary arm used 28.73 CPU seconds and checked 71,982
+physical phases. The primitive arm used 29.99 CPU seconds
+and checked 72,498. The best newly observed orbits had
+squared norms 7,834,361 and 7,138,219, respectively. This
+comparison isolates the change of metric after basis
+acquisition. It measures the retained outputs of both finite
+tours.
+[Ordinary replay](../../../evidence/7f075b5c8d901b182aa7590fcd9593dd32991dced0387a02475327f372ba1f24.gz) · [Primitive replay and exact lift](../../../evidence/56e8aefe21f59523f7e762740fae9d7252a9cd18bc7eab1d3dbd9e5a8fd4084f.gz)
+
 ### Rank 88 Approx-SVP replacement
 
 Eight originals were selected by exact HNF modulus from
@@ -2373,3 +2386,11 @@ coefficient +450, verifies on the distinct original
 seconds and 100.30 seconds elapsed. Independent replay
 checked 63 signed callbacks and 91,759 phases.
 [Signed rank-88 result and timing](../../../evidence/0d83a93fa650ad1717e690118a56c71e67d1d9e66d2ece86323de399e19e7145.gz)
+
+The other seven original inputs completed their scheduled
+cases in 703.92 summed CPU seconds. Independent replay
+checked 518 signed callbacks and 696,158 physical phases.
+Seed 19 returned the next shortest Approx-band observation,
+with squared norm 6,956,974. Seed 28 was the sole replacement
+in this modulus-selected roster of eight inputs.
+[Completed roster and independent replay](../../../evidence/5931391316f93e78df8a9b9193bfe2b48ca967388208d9f8157630b0fa22794f.gz)
