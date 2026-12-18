@@ -1,0 +1,222 @@
+{
+  "source_commit": "e31a9ace2e7bc9f2b3c089507ec502b96c4684a8",
+  "sources": {
+    "submissions/benchmark-runs/2026-12-17/stock-free-hall/benchmark.py": "a0868b335e568ee259b5811ec064860163ee8473dc3c5e29eb0419c8232d2382",
+    "submissions/benchmark-runs/2026-12-17/stock-free-hall/gram_fast.cpp": "98e3075bb99c1c182ec529c27cf5ed00b15d565f425403915fcb6082efe9e341",
+    "submissions/benchmark-runs/2026-12-17/stock-free-hall/rank320-425-0-certified-head/observed_rect.cpp": "1e37692e62db0b5e4cef03fd86e89d27f3c0686e6c6c71c4adb47fd6819d0058",
+    "submissions/benchmark-runs/2026-12-17/stock-free-hall/rank320-425-0-certified-head/gram_rect.cpp": "52b27672c074a05cca4cbe33487f5ba26932a92982b685c1f5b108c0586bf45c",
+    "submissions/verification.py": "97aec51ac30a1660818b7c673b86da4d3845d22570d8cf9373ddd37fbb97a5c0",
+    "submissions/hall_assessment.py": "876b176c83d82e265e79b842f2424192a931f58b2728adee1598cdf6df68e57d",
+    "submissions/benchmark-runs/2026-12-17/stock-free-hall/sweep.py": "b2c2464be2e09cc322ce0f6b170e159110f087dd02329e96fd1a863aef8c8d9f"
+  },
+  "organizer_generator": "https://www.latticechallenge.org/ideallattice-challenge/generator.php",
+  "generator_binary_sha256": [
+    "7db4981905dd25dc3e3508b449efeb3eca533ac869a870b07ee205d4662874a4",
+    "b134c1a8b9dc71e37c808985d77fdd0da6ebc3d464d55fd36b8920930571b94d"
+  ],
+  "preset": "Single SVP hall, full original HNF, release defaults including 600s guard, no tightened cutoff. One nice-19 serial worker. The fixture-output timing excludes generation and shared worker build.",
+  "registry_commit": "3c83a745527df4f01e283930db11afcc783d6c8e",
+  "cases": [
+    {
+      "name": "52-53-165",
+      "rank": 52,
+      "index": 53,
+      "seed": 165,
+      "hnf_sha": "3585f55097d97677d3ecf2cdf64bc1c46bd5853b0e9e006a20e4cfde68fc4316",
+      "organizer_svp_q_max": 3829429,
+      "public_q": null,
+      "public_display": null,
+      "selected_q": 3154590,
+      "selected_display": 1776
+    },
+    {
+      "name": "54-81-160",
+      "rank": 54,
+      "index": 81,
+      "seed": 160,
+      "hnf_sha": "f1754335bda70cd6377eb3f898d5d328752c47b930d895668198be2526ce9721",
+      "organizer_svp_q_max": 3943298,
+      "public_q": 3750700,
+      "public_display": 1937,
+      "selected_q": 3380784,
+      "selected_display": 1839
+    },
+    {
+      "name": "56-87-108",
+      "rank": 56,
+      "index": 87,
+      "seed": 108,
+      "hnf_sha": "f6e10f0f4e45e08cdc28f81bf008842ea496bfb8dacd6c5d614f2539f69122f1",
+      "organizer_svp_q_max": 4078039,
+      "public_q": 3767794,
+      "public_display": 1941,
+      "selected_q": 3539441,
+      "selected_display": 1881
+    },
+    {
+      "name": "58-118-104",
+      "rank": 58,
+      "index": 118,
+      "seed": 104,
+      "hnf_sha": "64b0ad4187437925f4436ce1c0856fce74a63d9a5ec63d408125dcf12d5a1699",
+      "organizer_svp_q_max": 4283996,
+      "public_q": null,
+      "public_display": null,
+      "selected_q": 3487957,
+      "selected_display": 1868
+    }
+  ],
+  "generator_checks": [
+    {
+      "index": 53,
+      "seed": 0,
+      "bytes": 13731,
+      "sha256": "c0fcbc6e802169d26a32a44e4ceadba5e36b31f8b7fb5794022b8ec622baa2cb",
+      "historical_cpu_wall": [
+        [
+          0.010172999999999988,
+          0.014229459222406149
+        ],
+        [
+          0.010219000000000006,
+          0.014593207743018866
+        ]
+      ]
+    },
+    {
+      "index": 53,
+      "seed": 165,
+      "bytes": 13721,
+      "sha256": "3585f55097d97677d3ecf2cdf64bc1c46bd5853b0e9e006a20e4cfde68fc4316",
+      "historical_cpu_wall": [
+        [
+          0.00865500000000001,
+          0.011191708967089653
+        ],
+        [
+          0.00891699999999998,
+          0.01158616691827774
+        ]
+      ]
+    },
+    {
+      "index": 81,
+      "seed": 0,
+      "bytes": 14790,
+      "sha256": "c86efc8568c21814bdd614a3af0ac0381bb6d47e006f50541a3c4af1c33dbb5e",
+      "historical_cpu_wall": [
+        [
+          0.010809000000000013,
+          0.016573207918554544
+        ],
+        [
+          0.01176000000000002,
+          0.014167708344757557
+        ]
+      ]
+    },
+    {
+      "index": 81,
+      "seed": 160,
+      "bytes": 14784,
+      "sha256": "f1754335bda70cd6377eb3f898d5d328752c47b930d895668198be2526ce9721",
+      "historical_cpu_wall": [
+        [
+          0.014265,
+          0.018598583061248064
+        ],
+        [
+          0.014216000000000006,
+          0.019020541105419397
+        ]
+      ]
+    },
+    {
+      "index": 87,
+      "seed": 0,
+      "bytes": 15926,
+      "sha256": "32b122dc46e222e435d4842bf7dff6d3ad8afed1634d2f53c713ae967f08b8fb",
+      "historical_cpu_wall": [
+        [
+          0.01299800000000001,
+          0.017724832985550165
+        ],
+        [
+          0.012748999999999983,
+          0.017307957634329796
+        ]
+      ]
+    },
+    {
+      "index": 87,
+      "seed": 108,
+      "bytes": 15904,
+      "sha256": "f6e10f0f4e45e08cdc28f81bf008842ea496bfb8dacd6c5d614f2539f69122f1",
+      "historical_cpu_wall": [
+        [
+          0.015001000000000014,
+          0.017747250385582447
+        ],
+        [
+          0.01471100000000003,
+          0.019168749917298555
+        ]
+      ]
+    },
+    {
+      "index": 118,
+      "seed": 0,
+      "bytes": 17080,
+      "sha256": "e99236308e32c746a9285218ae34cbf23777cf8bf895bee62f3aa4e50a51669c",
+      "historical_cpu_wall": [
+        [
+          0.011093999999999937,
+          0.015023875050246716
+        ],
+        [
+          0.011010999999999993,
+          0.013795000035315752
+        ]
+      ]
+    },
+    {
+      "index": 118,
+      "seed": 104,
+      "bytes": 17082,
+      "sha256": "64b0ad4187437925f4436ce1c0856fce74a63d9a5ec63d408125dcf12d5a1699",
+      "historical_cpu_wall": [
+        [
+          0.010894999999999988,
+          0.013984666671603918
+        ],
+        [
+          0.009037000000000017,
+          0.01218333374708891
+        ]
+      ]
+    }
+  ],
+  "frozen_utc": "2026-12-18T05:20:43.785667+00:00",
+  "seed_starts": [
+    [
+      52,
+      53,
+      165
+    ],
+    [
+      54,
+      81,
+      160
+    ],
+    [
+      56,
+      87,
+      108
+    ],
+    [
+      58,
+      118,
+      101
+    ]
+  ]
+}
