@@ -1204,6 +1204,22 @@ All five priced incumbent words and the 46 saved rank-512 callback
 words already minimized squared length along their unit powers.
 [Unit-power proof and exact block replay](../../../evidence/1de3d687a64f2b2c3f84055586ca75d416c9b453673e35262ccb885021e43cea.gz)
 
+The held-out original 512 / 1,024 / 1 reached a complete quartic
+frame in 247.35 CPU seconds. Its shortest observed row was
+43,405,716,152,459,668,117. Gaussian cleanup retained the full
+organizer determinant and lowered that squared grade to
+102,097,808,954,523,356 in 147.71 more CPU seconds. The grade is
+still above the Approx cutoff.
+[Held-out quartic frame](../../../evidence/f455ad82287ad2504d2aa609ffb0da92e175b4863523b233483a9bebb0ce6d18.gz) · [Held-out Gaussian cleanup](../../../evidence/ded18c9ff2f0bf4fbe22dcf37e6c32775456fcfceea58aabf1e760bc57b41b09.gz)
+
+On 1,024 / 2,048 / 0, a 692-coordinate quartic section has a
+determinant-based existence ceiling of 67,513,573,605 for squared
+length. The first carry reached its wall guard after 1,221.76
+charged CPU seconds. Its 1,761-bit checkpoint was independently
+reconstructed and the change of basis has exact determinant one.
+The full precision is 2,560 bits. This run produced no signed word.
+[Supported-section checkpoint and timing](../../../evidence/834fa3672ce9f713014ae10f3b07a5bcfaf85867d23eabd16d2d9a3151324346.gz)
+
 ### Rank-84 seed selection and retained basis
 
 The exact organizer determinants of 32 consecutive seeds on index
@@ -1290,6 +1306,51 @@ full determinant passed in 42.70 CPU seconds. This last measurement
 covers arithmetic setup.
 [Rank-84 degree-six carry](../../../evidence/14d58310237d191dcee51e9b9af94892aa59361ad64cb1f174108eec9c93c569.gz) · [Exact physical phases](../../../evidence/9b4fd624732f96da99cbdf2791a5affc329aeccd987adbc3de35c0ce4bbcc88b.gz) · [Rank-672 residue chart](../../../evidence/7d13d86ab2b0aff44adae51bd3bf5d0a124926714ed1e7a239a123dc3da1afdd.gz)
 
+The native degree-six worker produced the same complete rank-84
+basis, byte for byte, in 1.01 CPU seconds for the carry. The
+Python carry took 8.86 CPU seconds. Chart setup and native
+compilation are measured separately. A different pair correction
+ran on the stronger 6,208,800 frame for 46.25 CPU seconds. All
+17 exact signed recipes it retained belong to the existing orbit.
+[Native carry and exact determinant](../../../evidence/4a55a8de5eb28675cb7cd1fabb60247fb402d029f0746ed86b673c56d7f6445f.gz) · [Pair correction](../../../evidence/9a38dabb53fe23d452ffc12d7307434a921a913f120bed8725d10dd8d4d45a3a.gz)
+
+### Degree-ten subfield preparation
+
+For order 11, the average common-shift rounding error is bounded
+using the ordered fractional residues. Each pair at distance
+\(d\) contributes \(d(1-d)\) before the centering factor.
+Completing the square over the sorted residues gives a centered
+squared error at most \(10/11\). Parseval then bounds the mean of
+the five squared complex magnitudes by one. Equality would require
+both equally spaced fractional residues and equal complex magnitudes.
+The cleared error would then have product with its conjugate equal
+to 121. Valuation at \(1-\zeta_{11}\) forces divisibility by 11,
+which is incompatible with the distinct residues. The rounding
+therefore permits strict norm descent.
+
+The original inputs 220 / 363 / 0 and 440 / 759 / 0 give 22 and 44
+relative rows, and columns of 242 and 492 bits, respectively. The
+exact chart checks took 11.87 and 66.40 CPU seconds. On rank 220,
+Python and the native worker gave the same exact transform and
+basis. Their carry clocks were 42.22 and 4.79 CPU seconds, with
+the common chart and native build measured separately. The shortest
+basis row has squared norm 1,397,347,286,999, above the organizer
+Approx cap. The first rank-440 native run stopped while attempting
+417 bits. Its last checked transform retains 416 bits, with no
+signed word from that run.
+[Rank-220 exact chart](../../../evidence/b2a53475d92d134494dca8586b4ca172d68bc9a919d5644fc6fd326be9bc6c1f.gz) · [Rank-440 exact chart](../../../evidence/2ceaac79a2da727cae94469229bf92a8ecdd719bd4249b4b99996af1a5d55f2f.gz) · [Rank-220 matched carry](../../../evidence/a2fba2901a4e1d507db445c04eed46b5584b96b22a5344aa43daa2c11c31050c.gz)
+
+A continuation recomputed the five Gram charts from complex
+orthogonal residuals at 256-bit working precision. A wider native
+worker proposed integer row changes. Every accepted change was
+checked for exact unimodularity. This arm passed the arithmetic
+limit and completed all 492 bits in 41.92 additional CPU seconds.
+The final 440 rows and determinant were verified against the
+organizer HNF. Its shortest checked basis row has squared norm
+1,708,148,136,901,551,763,442. The paid preparation establishes a
+complete frame for a real search and that row is above both cutoffs.
+[Resume source, two earlier diagnostics and signed frame](../../../evidence/8521ec46521072fd9e25af6e489153c6d94bfd71c7ad3bd1cfb4dbd63cfdc471.gz)
+
 ### Rank-448 support and readout
 
 On index 449, seed zero, 32 added independent rows lowered the
@@ -1316,6 +1377,17 @@ even in the modular check. The improved grade is 6.85 times the
 organizer Approx cutoff.
 [Centered 224-row companion](../../../evidence/247e04fd4c01df5065e68fae53e951c8eddee70a517e45b6ec735b5d73b62af8.gz) · [Centered 256-row companion](../../../evidence/77a1f74ed5efdf48436154331bb610f47c66ac51d8bdf08b9318534b17964e67.gz)
 
+The alternate original rank-448 input, index 928, has a full
+112-row chart over the order-eight subfield. The chart took
+4.58 CPU seconds. Its carry reached all 1,120 bits and a complete
+original determinant-\(P\) basis in a further 150.71 CPU seconds.
+Its squared basis-row grade was 113,524,226,951,651,231.
+The paid width-48 readout lowered it to 304,474,715,913,902
+in 423.30 further CPU seconds before the search guard. It
+remains longer than the earlier proper-section result on this
+same input and above the Approx cutoff.
+[Rank-448 alternate-conductor chart and carry](../../../evidence/1a8890eb695e0f95be1ed169d58ebaee2e706891247adcbe9a8b0d5e87486a34.gz) · [Physical readout](../../../evidence/1814ad3b21d6868deddb2d256a172519128f41ef87990bf8c545c14a7a5d238a.gz)
+
 On 508 / 509 / 0 a separate width-128 search used a fixed 192-row
 prefix of the authenticated frame. It improved the signed grade by
 1.01% to 37,695,335,693,988 in 141.38 CPU seconds and 400 million
@@ -1324,6 +1396,19 @@ through the final row of that prefix. Exactly one of its phases lies
 in the fixed rational span. The grade remains above the organizer
 cutoff of 270,319,266,314.
 [Fixed-prefix readout and exact source replay](../../../evidence/befe38f594ab3b35a06036043dcd2519a4d6000565fbb47a3313e5748ebd1223.gz)
+
+### Six occupied Approx ranks at a fixed allowance
+
+Cold stock-free trials at ranks 264, 270, 276, 336, 360 and 372
+all reached their 300-second guards during width 54. Five completed
+the first tour. The six tested supports each have a certified
+existence ceiling below their strict replacement target. The
+attained words at 264, 270 and 276 met the organizer Approx cutoff.
+The other three remained above that cutoff. None beat its listed
+dimension leader. The independent replay checked 165 callbacks and
+17 exact frames and retained 43 signed research observations. The
+six case clocks sum to 1,799.64 CPU seconds.
+[Rank 264](../../../evidence/f8a22a1bb7d525f95215a0ccd5c090229964ddebf09287a36c04bf6285708727.gz) · [Rank 270](../../../evidence/ae807d618b1da3ffb4896302ca5687db60e3b106e50fb665aaef3c6d89c42904.gz) · [Rank 276](../../../evidence/efb20b5b53ce29c26aa7ccb034eb918a0098a5fec214de7ef26f1e2a7e82095d.gz) · [Rank 336](../../../evidence/f31c6b4795378695427f2352100d7750a65a8540e2c907fa691d079094cd2a19.gz) · [Rank 360](../../../evidence/1cf1865951734155bc1ef1e5fbc44205dcea24a103aed43d181381e571d69d03.gz) · [Rank 372](../../../evidence/4593151929faee7412554173a4e17e43d66c892a0da8d99e54f3c4498e52a8c0.gz)
 
 ### Complete shortest shells at ranks 66 and 70
 
