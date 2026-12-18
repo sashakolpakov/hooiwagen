@@ -3084,6 +3084,34 @@ tracking on this input.
 [Guarded continuation](../../../evidence/6b2f2464690b131afe9db8a47a034227d27074c8ab031e92f15b44995922844f.gz)
 · [One-bit reveal](../../../evidence/6fadc828a8e218332749702dfa96155c95dfddf233ade978b2f33ee9a73a5e1e.gz).
 
+The next 13 one-bit reveals reached shift 95. At shift 94 the
+worker used all 16,000 allowed steps, with no arithmetic range
+failure. Replaying the identical descriptor with 48,000 allowed
+steps completed in 16,539 steps with the same first swap. A
+further one-bit sequence reached shift 74 before the next
+16,000-step guard at shift 73. The 37.32-CPU-second replay and
+continuation retained two independently lifted checkpoints. The
+best checked signed row from the guarded branch fell from a
+237-bit to a 193-bit squared norm. The guard still leaves the
+prescribed computation open.
+[One-bit continuation](../../../evidence/9d798793d6832c21c958cc10b106be885b97c3eb2e778676a5c033ec2bd1e0f6.gz)
+· [Identical-descriptor step-budget test](../../../evidence/07719f27240fc3d1dd7d403b1d406ce0a62d9347f73c91c846412c328a5cff82.gz).
+
+An automatic continuation then used one-bit steps and permitted
+one unchanged 48,000-step replay after a measured 16,000-step
+exhaustion. It travelled from shift 74 to full precision
+in 128.09 CPU seconds. All 406 lifted original rows, the
+basis determinant, and signed readback passed independent
+checks. The completed frame reached the projected width-48
+search and returned squared norm 82,386,147,567,874,718.
+The tour reached its wall limit after more than 28 million
+projected visits. Its best signed word stays above the
+organizer cutoff. The experiment isolates the carry recovery
+from the cost and quality of the physical search.
+[Adaptive carry and timings](../../../evidence/39c265b5c708cb60b936444e7dadbec7c0e986f74bde153fc13e377852a62176.gz)
+· [Physical readout](../../../evidence/02b469c1111a6136f391871a4a7908dd894389f8c1acd832ea6eb77591fd0da1.gz)
+· [Independent callback audit](../../../evidence/20739f7e69cd79663e67cf68362a36050041e66e9bec02fd61810dad872e9430.gz).
+
 On rank 688, index 865, seed 0, the resumed order-five
 carry advanced from 1,578 to 1,654 accepted bits in
 118.37 additional CPU seconds before its fixed-precision
@@ -3118,3 +3146,54 @@ zero. Both scopes lie inside the original lattice.
 A separate exact test closed the entire ambient stratum with the last basis coefficient equal to ±4 in 3,501,731 visits and 0.223 native CPU seconds. The remaining strata include the central region. On this frame, every admissible nonnegative mixture of phase forms retains a depth-31 continuous-volume contribution of at least 458.4 billion. Full coverage calls for geometry beyond that phase family.
 [Ambient extreme-stratum proof](../../../evidence/12dae779d8cd5774bc252ab265794bd0fbf8a33ca18f0975fc5825c53da31cdb.gz).
 [Exact section and affine fiber evidence](../../../evidence/f31370db4c4d6ff2a8d764fbeacf15b0f09309ca0d069991b1ee752596170bfa.gz).
+
+The smaller composite inputs at rank 460, index 517, seed 0
+and rank 468, index 553, seed 0 both reached full-precision
+carry and completed three physical tours. Rank 460's
+310-coordinate order-eleven section has an occupancy ceiling
+of 32,844,453,551 and a measured return of 42,555,320,001,413
+after 362.95 acquisition CPU seconds. Rank 468's 336-coordinate
+order-seven section has an occupancy ceiling of 10,029,151,590
+and a measured return of 29,460,881,837,855 after 330.81
+acquisition CPU seconds. Their best returns were about 192 and
+129 times their respective numerical Approx cutoffs. These
+runs retain every measured stage and the literal originals.
+[Rank 460 original and signed returns](../../../evidence/6bba177816c365f461c74afd872e593af3f16f9654e854afbb504ab4685b6ca6.gz)
+· [Rank 468 original and signed returns](../../../evidence/d0e2177b03a4106de5a8ad9394b1067de044857fea5179ceb3427169f6711d9e.gz).
+
+The rank-460 support comparison retained the same original HNF
+and the same complete width-42 schedule. Adding the remaining
+60 literal coordinates improved the best callback phase by
+28.00% in squared norm and the best terminal-row phase by
+9.98%. Native CPU rose from 109.95 to 177.40 seconds, and
+projected visits rose from 24,030,361 to 43,238,908. The
+wider section later returned 37,746,720,219,711 before its
+width-54 wall limit.
+[Matched width-42 callback and terminal grades](../../../evidence/365c597a7eee115cb406f3ab486d1dc9414075c473caee0ee96d36e45c146f11.gz)
+· [Wider section timing](../../../evidence/e3cdc698292f865976ad6e4dc9a0df32f7cf38433c63318d6d23aac53710029e.gz).
+
+For rank 468, both width-54 arms used the same paid
+336-row start and a complete native schedule. The best
+starting phase was 164,160,598,218,008. The ordinary and
+centered metrics returned 58,859,940,843,950 and
+73,350,810,357,317 in original squared norm, respectively.
+The centered arm used 64.56 native CPU seconds and
+4.57 CPU seconds for its exact embedding. The ordinary
+arm used 75.65 native CPU seconds. The centered metric
+cut native time while its shortest callback was 24.62%
+longer in squared norm.
+[Matched original phases and metric timing](../../../evidence/137269a881258ce7a44684efcc17fe5a50b14f5324ab839745b164abe8466ca0.gz).
+
+The same replay rule transferred from the Gaussian chart
+to the order-five section at rank 688. Exact static pricing
+verified that three saved starting descriptors fit the
+arithmetic. The first request at shift 72 had exhausted
+16,000 steps, and subsequent arithmetic guards used
+different descriptors. Replaying the byte-identical
+first request completed after 29,206 steps, with all
+424 original rows and the section determinant independently
+verified. Its best tested signed phase was 30.75 times
+shorter in squared norm than the earlier shift-73 word
+and remained above the organizer cutoff.
+[Static pricing](../../../evidence/b1625005233b7d6c41b5819469afcdb5b56db7d3640c80b5cb3767435d4917af.gz)
+· [Identical order-five descriptor and signed readback](../../../evidence/3796854e95eb81396dc63fbe7e44bc7b58ed8a7c7c9e2ae01fef5fda19fc20e2.gz).

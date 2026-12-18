@@ -22,6 +22,7 @@ STANDINGS = "https://www.latticechallenge.org/ideallattice-challenge/alphasvphal
 REVIEW_FORMAT = "hooiwagen.darmstadt.dual-hall-review.v1"
 REVIEW_MEMBER = re.compile(
     r"(?:SVP|Approx-SVP)/rank-[1-9]\d*/index-[1-9]\d*/seed-(?:0|[1-9]\d*)/(?:vector|form)\.txt"
+    r"|CERTIFIED-CUTOFF-COMMENTS\.csv"
 )
 HALL_LINKS = {
     "SVP": "https://www.latticechallenge.org/ideallattice-challenge/svphalloffame.php",
@@ -292,7 +293,7 @@ def _review_form(entry):
     return ("\n".join(lines) + "\n").encode()
 
 
-def export_review_kit(rows, archive_path):
+def export_review_kit(rows, archive_path, *, cutoff_comments=None):
     """Atomically replace a locally generated dual-hall ZIP and return its manifest."""
     guide = [
         "Darmstadt Ideal Lattice Challenge — manual review by hall and dimension",
@@ -312,6 +313,13 @@ def export_review_kit(rows, archive_path):
     ]
     entries = []
     contents = {}
+    if cutoff_comments is not None:
+        contents["CERTIFIED-CUTOFF-COMMENTS.csv"] = cutoff_comments
+        guide.extend([
+            "CERTIFIED-CUTOFF-COMMENTS.csv gives copy-ready comments for original inputs",
+            "whose certified minimum exceeds a hall's squared cutoff.",
+            "",
+        ])
     slots = set()
     for row in rows:
         hall = "Approx-SVP" if row["hall"] == "Approx" else row["hall"]

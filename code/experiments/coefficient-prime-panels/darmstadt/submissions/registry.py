@@ -326,8 +326,9 @@ def make_database(home,rows,events,postings,captures,review,project_entrants):
     scratch = tempfile.TemporaryDirectory(dir=home, prefix='.registry-build-')
     name = Path(scratch.name) / DATABASE
     try:
-        db = sqlite3.connect(name)
+        db = sqlite3.connect(':memory:')
         try:
+            db.execute('PRAGMA temp_store=MEMORY')
             db.execute('PRAGMA foreign_keys=ON')
             db.executescript(SCHEMA)
             for r in rows:
@@ -412,6 +413,9 @@ def make_database(home,rows,events,postings,captures,review,project_entrants):
             generated = csv_report(db, 'generator_standings', 'rank DESC,hall')
             assessment = summary_report(db, captures)
             db.commit()
+            with closing(sqlite3.connect(name)) as staged:
+                staged.execute('PRAGMA journal_mode=MEMORY')
+                db.backup(staged)
         finally:
             db.close()
         database_path = home / DATABASE
@@ -693,7 +697,8 @@ def refresh(home):
     pending = strict_review_rows(home, rows)
     approx = [r for r in pending if r['hall']=='Approx-SVP']
     export_kit(approx,home/'ready',home/'Darmstadt-Approx-SVP.zip')
-    export_review_kit(pending, home/'Darmstadt-Review.zip')
+    export_review_kit(pending, home/'Darmstadt-Review.zip',
+                      cutoff_comments=(home/'CERTIFIED-CUTOFF-COMMENTS.csv').read_bytes())
     write_alternates(home)
     report(home,rows,approx,events,postings)
     standings_report(home, rows, selected, captures, postings)

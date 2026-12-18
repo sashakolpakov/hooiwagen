@@ -58,7 +58,8 @@ FROM strict_submission_comments ORDER BY rank DESC, hall;
 [Certified cutoff comments](CERTIFIED-CUTOFF-COMMENTS.csv) lists the exact
 organizer inputs where a certified minimum exceeds a hall cutoff. Each
 row records the squared cutoff, the certified squared minimum, the gap,
-and the proof record. The scope field distinguishes advertised or posted
+and the proof record. The dual-hall review ZIP includes the same sheet.
+The scope field distinguishes advertised or posted
 dimensions from generator-only fixtures. The Hall registry reads the separate
 certified-minima SQLite index when it rebuilds. If a reviewed vector
 qualifies for the other hall on that same input, its submission comment

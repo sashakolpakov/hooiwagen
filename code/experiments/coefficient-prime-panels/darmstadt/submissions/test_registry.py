@@ -73,8 +73,9 @@ class ArchiveTest(unittest.TestCase):
         before = published.read_bytes()
 
         def fail_during_build(db, *_):
-            scratch = Path(db.execute('PRAGMA database_list').fetchone()[2])
-            scratch.with_suffix('.leftover-journal').write_bytes(b'temporary transaction data')
+            self.assertEqual(db.execute('PRAGMA database_list').fetchone()[2], '')
+            scratch, = self.home.glob('.registry-build-*')
+            (scratch / 'leftover-journal').write_bytes(b'temporary transaction data')
             raise OSError('simulated failed rebuild')
 
         with patch('hall_assessment.add_assessment', side_effect=fail_during_build):
@@ -280,6 +281,11 @@ class ArchiveTest(unittest.TestCase):
                     if name == 'Darmstadt-Approx-SVP.zip':
                         guide = kit.read('START-HERE.txt').decode()
                         self.assertNotIn('Reference: \n', guide)
+                    else:
+                        cutoff = 'CERTIFIED-CUTOFF-COMMENTS.csv'
+                        self.assertEqual(kit.read(cutoff), (self.home/cutoff).read_bytes())
+                        self.assertIn(cutoff, m['files'])
+                        self.assertIn(cutoff.encode(), kit.read('START-HERE.txt'))
                     for e in m['entries']:
                         self.assertEqual(e['source_sha'], receipt)
                         self.assertEqual(e['method'], 'End-to-end test method')
