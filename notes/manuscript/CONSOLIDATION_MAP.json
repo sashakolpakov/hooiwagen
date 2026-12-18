@@ -652,7 +652,7 @@
   ],
   "generated_by": "code/build/consolidate_reference.py",
   "generated_input_sha256": "6008c823f4ec4c67fa2a41110e5212e70eb302770707dee209653b96f30e8bfe",
-  "generated_output_sha256": "8a88f2a84e8efea9b073c8c685999242b54827d0b212e7096ce74a268975419c",
+  "generated_output_sha256": "e9dc74b6a324d408b4be584f839bb68fee9584096be68ad3c21f3e180a4c9844",
   "label_crosswalk": [
     {
       "chapter": "decoding-theory",
@@ -2147,14 +2147,14 @@
     {
       "bibliography_keys": [],
       "body_owner": "decoding-theory",
-      "bytes": 73050,
+      "bytes": 73243,
       "original_labels": [
         "sec:checks",
         "bench:darmstadt"
       ],
       "proof_environments": 0,
       "sections": 2,
-      "sha256": "e396a7cff89fc614d3f113ceb82f6f0c3fb039420bf41f710c6597221a8dd4f4",
+      "sha256": "4f558c1f0e5419798108f7e595f0764690f85f6415b4b3e90accce34d13949d7",
       "source": "notes/manuscript/src/dyadic-decoding/ideal-evidence.tex",
       "used_by": [
         "decoding-theory",

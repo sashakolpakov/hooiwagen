@@ -2320,25 +2320,25 @@ At rank 54 on seed zero, conductors 81 and 162 have squared minima
 3,750,700 and 3,765,423, each attained by two signs. Jean-Christophe
 Deneuville's 2015 SVP entry attains the former.
 \href{https://github.com/sashakolpakov/hooiwagen/blob/main/code/experiments/coefficient-prime-panels/darmstadt/benchmarks/non-dyadic/README.md}{Six organizer files, signed words and complete replay.}
-Stock \texttt{fplll} proved 13 of 16 fresh conductor-81 minima and hit
-its 65-CPU-second limit on three. Seed eight's squared minimum 3,612,681
-gives a rounded length of 1,901 against the 17 December rank-54 SVP leader's 1,937.
-With input generation, the stock sieve found the witness in 1.19 CPU
-seconds and a separate proof took 50.87. Including the first seven seeds
-raised those costs to 12.06 and 349.92 CPU seconds, respectively.
-A Hooiwagen run chosen after earlier trials recovered that squared length in
-3.56 CPU seconds including preparation, then reached its visit limit.
+At conductor 81, stock \texttt{fplll} certified 13 of 16 fresh minima within
+65 CPU seconds per input. The other three timed out. Seed eight's squared
+minimum of 3,612,681 scored 1,901 against the 17 December rank-54 SVP
+leader's 1,937. The stock sieve, including input generation, took 1.19 CPU
+seconds and certification another 50.87 (12.06 and 349.92 including the
+first seven seeds). Hooiwagen, configured after these trials, attained
+the same length in 3.56 CPU seconds including preparation before reaching
+its visit limit.
 
-Against the 18 December 2026 standings (11:04 UTC), the
-\href{https://github.com/sashakolpakov/hooiwagen/blob/a2fdf78bb40f1ca21b163011b6e32b22d58509c0/code/experiments/coefficient-prime-panels/darmstadt/submissions/WHOLE-LIST.md}{69 unsubmitted Hooiwagen-only entries}
-would replace nine SVP leaders on different inputs of the same rank.
-In Approx-SVP they would replace 21 leaders and fill 39 vacancies.
-Kolpakov already led Approx-SVP at ranks 128, 256 and 512.
-The \href{https://github.com/sashakolpakov/hooiwagen/tree/a2fdf78bb40f1ca21b163011b6e32b22d58509c0/code/experiments/coefficient-prime-panels/darmstadt/submissions/certified-minima}{95 minimum certificates}
-cover 92 inputs. On 27 the minimum exceeds the SVP cutoff (15 in listed
-dimensions, 12 generator-only). Seven of the nine SVP selections attain
-certified minima (ranks 52, 54, 56, 58, 60, 66 and 70). The selections
-at ranks 64 and 72 have no minimum certificate on their inputs.
+At 11:04 UTC on 18 December 2026, \href{https://github.com/sashakolpakov/hooiwagen/blob/a2fdf78bb40f1ca21b163011b6e32b22d58509c0/code/experiments/coefficient-prime-panels/darmstadt/submissions/WHOLE-LIST.md}{69 unsubmitted Hooiwagen-only entries}
+would beat nine SVP rank leaders on different inputs, beat 21 Approx-SVP
+leaders and fill 39 Approx-SVP vacancies. Across 111 SVP postings, the
+\href{https://github.com/sashakolpakov/hooiwagen/blob/aa32aeb491c23473303773720200a259b6269367/code/experiments/coefficient-prime-panels/darmstadt/submissions/entries.sqlite3}{same-input comparison} gave 12 ties in squared length, three longer
+SVP qualifiers and 96 postings without a qualifier. Kolpakov already led
+Approx-SVP at ranks 128, 256 and 512. \href{https://github.com/sashakolpakov/hooiwagen/tree/a2fdf78bb40f1ca21b163011b6e32b22d58509c0/code/experiments/coefficient-prime-panels/darmstadt/submissions/certified-minima}{95 minimum certificates} cover
+92 inputs. On 27 the minimum exceeds the SVP cutoff (15 in listed dimensions,
+12 generator-only). Seven SVP selections attain certified minima (ranks 52,
+54, 56, 58, 60, 66 and 70). Minimality is open for the rank-64 and rank-72
+selections.
 
 For a general conductor, the same orbit can be priced using polynomial
 multiplication. Write $C(z)=z^n\Phi_m(1/z)=\sum_{j=0}^n c_jz^j$,
