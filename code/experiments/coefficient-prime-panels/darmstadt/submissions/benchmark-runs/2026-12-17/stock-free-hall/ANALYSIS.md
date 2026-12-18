@@ -3641,3 +3641,229 @@ readback has a separate clock. These are original-input results.
 [Signed acquisition and direct-input receipt](../../../evidence/9eb42b54bd7e255acd9e2a71b926ff2d571000e5d4bbbeeedfe802bd61c79ca6.gz)
 · [Cohort and authentication](../../../evidence/b23fdbdc777618e279fab58b12ba14377c33489d6d14ce037fdb09db548cad35.gz)
 · [Exact cutoff comments](../../../CERTIFIED-CUTOFF-COMMENTS.csv).
+
+## Benchmark, observation, theory, repeat
+
+Freeze the original organizer HNF, comparator, paid input frame and
+budget before each comparison. Keep the signed intermediate return
+and the final frame. The first arrival, the complete schedule and
+any independent reconstruction have separate clocks. An observation
+drives the next test when it gives a mathematical prediction on a
+fixed family or a specified independent input.
+
+**Window geometry.** The 160-row rank-272 run beat the same-input
+leader by 14.16%. An instrumented replay reproduced the qualifying
+snapshot byte for byte and found the winning row during local
+relaxation in window `[89,160)`. Earlier windows had already altered
+159 of the 160 rows. With the incoming prefix fixed, a window's exact
+projected Gram is the Schur complement
+$G_{WW}-G_{WH}G_{HH}^{-1}G_{HW}$, where $H$ precedes the window $W$.
+The prefix and the window determine this formula. Integral
+unimodular operations on the head extend to the full lattice by
+the identity on the exterior. This makes an isolated endpoint test
+possible on the original input.
+
+On a separate retained rank-268 frame we held the six window starts
+and per-window visit allowance fixed. We put window 89 first or
+last, and set its endpoint to 160 or 185, in a crossed four-arm
+comparison. All four arms returned the same best squared grade,
+1,896,948,404, above the signed incumbent of 1,848,366,744. Running
+the target window last increased its exact projected determinant by
+15.05% at both endpoints and yielded a shorter changed row. The
+endpoint and order affected the returned rows. The rank-272 gain occurred during late local relaxation after
+substantial earlier conditioning.
+
+An exact follow-up priced all signed unit singles and distinct
+two-term unit addresses before the target window. Putting that
+window last raised both minima, although the physical changed-row
+grade improved. Widening it first lowered the physical changed-row
+grade while leaving both minima unchanged. Independent integer
+replay recovered insertions supported on 25 to 43 old window rows.
+The two last-position arms used the same 26-term insertion, with
+projected squared norm 11,021,478, below the native radius
+12,985,007. Every tested one- and two-term unit address fell
+above that radius.
+[Exact addresses and insertion replay](../../../evidence/8b9d0200d8206ccbed73cd64c7ec02054255b75d9d816c77d6be3b4da1a73536.gz).
+
+We also enumerated the complete projected balls in rows
+`[89,105)` of the two retained rank-268 before-states. The
+first-position and last-position states contain 26 and 22 signed
+nonzero points at projected squared radius $2^{24}$, and 7,238
+and 6,686 at $2^{25}$. A determinant-minus-one change of coordinates
+preserved each signed vector set, while the unit-address counts
+changed. At the larger radius the best uncorrected physical lifts
+were about 2.422 and 2.824 billion squared. These lifts and the
+physical outputs of the full window rank the two states differently.
+This retest covers the specified rank-16 projected balls.
+[Exact enumeration summary](../../../evidence/e391d2d25c0f0512b02e04c43c76077b5f79278f313195da0b789e92092bccf8.gz)
+· [Signed projected-ball audit](../../../evidence/bd235ad3955c4d8af35eae7e1d872076ca1a4c688cac1400aa4d3be9747012df.gz)
+· [Replay source](../../../evidence/9eef267833c837c36e0a339ceb8e6a3ebf14f310d63abe86ad7516e1438a10bc.gz).
+
+[Rank-272 exact event replay](../../../evidence/1df46f6650d9c18d1cbcf04cc947a403aec5236135177d422b76d0b96df69b39.gz)
+· [Four-arm rank-268 intake](../../../evidence/9ced9da3fbd6fa321da589d9254d9dacd265f9133478fa00481d298fa0d1433f.gz).
+
+**Projected donor quality.** At rank 320 the shortest physical donor
+had a larger orthogonal residual against the paid head than the row
+it would replace. With the preceding rows $H$ fixed, the ratio of
+new to old leading Gram determinant is
+$\|P_{H^\perp}v\|^2/g_k$, where $g_k$ is the old squared pivot.
+On the four best distinct attained orbits, exact original-coordinate
+checks rejected 1,699 of 1,700 rotations from both tested heads.
+Only one had integral coordinates in the smaller head. At slots
+32, 64 and 96 its residual-to-pivot ratios were 2.527, 8.188 and
+20.592. All 31 exact unimodular unit completions failed the
+contraction test. A separate test applied the same rule to a
+held-out W120 donor and its actual predecessor head. The only
+contained phase had ratios 4.858, 10.275 and 13.894. All 46 tested
+integer completions failed the gate. The smaller physical norm
+is insufficient as a selection rule.
+[Complete donor screen](../../../evidence/b924abfb184087123316b6bd9ea65be7e75e9f9150fd60eb98de52fd0ce39a87.gz)
+· [Held-out donor replay](../../../evidence/59b03fcf31536d81772d8262089dc5877ea283b837dce3033169cf10d7b7ebbd.gz).
+
+**Exact phase pricing before repair.** For the rank-82, index-166,
+seed-934 input, the paid centered search retained 5,587,436 squared.
+Use the alternating-sign prime-conductor coordinates of length
+$p=83$ and include their omitted zero coefficient. Write
+$E_i=p y_i-\sum_j y_j$. If coefficient $j$ is omitted after a phase,
+the exact original squared norm is
+$(\sum_i E_i^2+p E_j^2)/p^2$. In particular the centered sum is a
+necessary lower bound, and minimizing over all phases requires just
+the smallest squared $E_j$. Signed pairs of rows from two fixed
+full frames gave 2,218,756 relative phase and sign labels. Five
+passed the centered lower bound for a strict incumbent improvement.
+Each was the zero word. Independent signed integer convolution
+agreed. This excluded the entire prescribed uncorrected family
+without a wider lattice search.
+
+We then allowed integral corrections in the first 16 or 32 paid
+rows. A fixed floating projected shortlist was followed by an
+expanded rounded repair test with 14,722 and 99,401 integral
+prescriptions. Exact signed reconstruction confirmed the prior
+grade in both. The projection ranking was a proposal rule. The
+exact exclusion applies to the uncorrected pair family only.
+[Exact pair proof, repair trials and scripts](../../../evidence/0f902e4db8ea62c20c93b8ce380015c22bd2fd468a27b65ab185b20487dc152a.gz).
+
+
+**Gaussian-stable coordinate pairs.** On the cold rank-448,
+index-1160, seed-zero input, we compared the ordinary rank-298
+support chart with the 149 paired coordinates in the same support.
+Both charts have index $P$ in the support lattice. The paired
+chart improved the best original squared norm from 24,088,129,424,312
+to 23,564,010,945,619, a 1.09% decrease in Euclidean norm. The
+whole cold processes used 523.86 and 522.56 CPU seconds, respectively.
+The paired return remains above the organizer's squared cutoff of
+210,287,901,037. The result measures a chart effect on one fixed
+organizer input.
+[Matched original-coordinate readback and timing](../../../evidence/e131b1457d63a6e16ee4049a2c6ea3f875700ce6b2195fa36293ccbcd7d22289.gz).
+
+## Tensor coordinates under the original Euclidean norm
+
+The cost of a candidate is its original coefficient Euclidean norm.
+Write $q(w)=\sum_iw_i^2$ for its square so all grade comparisons
+are exact integer comparisons. At rank 320, index 425, seed zero,
+$\Phi_{425}(X)=\Phi_{85}(X^5)$. Reshaping coefficients as
+$C_{u,k}=w_{u+5k}$ gives five packets of 64 coefficients and
+$\|C\|_F^2=q(w)$. This is a permutation of entries. Rank strata
+and modular divisibility give necessary conditions at a proposed norm.
+The comparison of size and local divisibility is motivated by
+[OpenAI, *Arithmetic tensor geometry*](https://github.com/openai/math/blob/main/preprints/Arithmetic-tensor-geometry-December-11-2026/README.md).
+The benchmark-specific bounds below follow from the checked organizer
+congruence and the original Euclidean norm.
+
+**Tensor rank one.** A nonzero integral rank-one matrix factors
+as $C=st^\top$ for integral $s,t$, with $s$ chosen primitive.
+Its evaluation at the organizer root is the product of the evaluations
+of the two factors. At least one factor evaluation vanishes modulo
+the certified prime $P$. The two literal-support kernel lattices each
+have index $P$ in their coordinate lattice. Their lower bounds exclude a nonzero
+rank-one candidate throughout the organizer Approx ball. The public
+comparator and the three signed returns at widths 88, 96 and 106
+each have rank five. Ranks two through four remain open in this ball.
+[Verified support-ideal bounds and replay](../../../evidence/7d09e2c83d43f905ebb5c06fd4b8e12b83ae09f4819cf6a6fe52b95145f6f68c.gz)
+· [Self-contained replay archive](../../../evidence/c5d43e31fadcfcdac7b44be1c1f4c84642dcd94525867e15471a96db819b428a.gz)
+· [Archive unpacker](../../../evidence/929c589860898b30b913f4aaee77105a95f14afad5a897482c2e40a18ca7a115.gz).
+
+**Residue rigidity.** For a coefficient polynomial of degree less than
+$n=\varphi(m)$, Parseval on all $m$-th roots gives a mean squared
+evaluation on primitive roots at most $(m/n)q(w)$. AM–GM yields
+$\lvert N(w)\rvert^2\leq((m/n)q(w))^n$. At rank 320 the exact bound
+forces $P^2\nmid N(w)$ for nonzero words through squared radius
+822,321,096,105. The organizer root already accounts for one factor
+of $P$. An additional vanishing modular evaluation at any of the
+other 319 roots would contribute another. The squared distance
+between two words in the Approx ball is at most 428,055,557,380,
+so any one additional residue uniquely identifies a word in that ball.
+This is a uniqueness statement for a supplied residue. In the split
+residue ring, the points with zero at the organizer slot and nonzero
+entries at the other slots form a torsor under the units normalized
+to one at the organizer slot. Multiplication acts freely and
+transitively by coordinatewise division. In the original integer
+lattice, fixing a residue instead gives an affine translate of a
+kernel. Its least-norm representative is defined using $q(w)$.
+[Rank-320 root, resultant and differences certificate](../../../evidence/22ebe93ff58ec90cb92e1c245131147c01576b31fed523ff9732da2d46ebecf4.gz).
+
+For the rank-512 index-1024 seeds zero and one, Parseval is exact on
+the primitive roots. All pairwise root differences are units modulo
+the original modulus. Distinct vanishing slots give the corresponding
+powers of $P$ in $N(w)$, using lifting of the simple roots. On
+both inputs $3U<C_2<4U<C_3$, where $U$ is the squared Approx
+cutoff and $C_j$ is the greatest integral squared cap at which the
+norm bound proves $P^j\nmid N(w)$ for nonzero $w$. Three words in one residue fiber
+would give a difference of squared length at most $3U$. Hence any
+one additional root has at most two preimages in the entire ball.
+A signed index of the first largest-magnitude coefficient adds
+ten bits and makes the address injective. With the same tag, two
+vectors have squared distance at most $4U(1-1/512)<C_2$.
+The zero word can reuse a tag since its extra residue is distinct
+from every nonzero word in the ball. This argument establishes
+uniqueness from the address. Useful address generation is a separate
+search problem.
+[Rank-512 exact cap checks](../../../evidence/16f320205b62ad888e4e56c84fde078458756e2b2fbd39566aa8dfefa7e113f4.gz)
+· [One-slot and ten-bit tag proof](../../../evidence/56f0cd49fc55f48a65775c631f30fd20ffd8343fe59133afcfbfcbd6151a9723.gz)
+· [Exact rank-512 tag arithmetic](../../../evidence/bbd40b3956ae36043ab263c7dab8901fcf2062740e2833c5c8f19d296f46073a.gz).
+
+**Least norm in a fixed fiber.** Fixing $s^\top C=c$ and an admissible
+anchor gives a translate of an integral kernel. The orthogonal part of
+every candidate accounts for $\|c\|_2^2/\|s\|_2^2$ of its squared cost.
+If a compact basis maps to physical coordinates by $A$, the remaining
+optimization minimizes the exact shifted form from $A^\top A$.
+On the original rank-20, index-25 input, a weighted rank-eight
+section admits a free residue and a dependent residue. We fixed two
+nonzero values of the free residue and closed both shifted searches,
+using nine tree visits each. Their unique physical squared minima
+are 2,449,645,850,214,954 and 1,588,270,737,557,668. Both are above
+the organizer cutoff. The minima hold on the two specified fibers.
+[Literal HNF, exact shifted replay and clocks](../../../evidence/722f8be017030997990f571a19c6503732120b847e76a2639851ab3dfe43c8ee.gz).
+
+We also fixed two packet normals on rank 320 using the best signed
+word with $q=6{,}451{,}244{,}911$. The affine floors are 1,191,543,094
+and 944,570,978. Exact determinant checks give homogeneous
+rank-256 squared existence caps of 1,067,975,330 and 1,270,043,861.
+These caps concern the linear kernels. The experiments on the
+translated fibers preserved all fixed packet coordinates. Two
+width-48/64 schedules followed the separately measured 51.49 and
+51.47 CPU seconds of compact basis preparation. The resumed runs
+used 100.10 and 102.86 CPU seconds. Exact physical one-row descent
+and reduction-guided integer proposals both kept the anchor grade.
+The initial floating proposals exceeded the configured coefficient
+range and were skipped on the saved paid bases. All later proposals
+were accepted or rejected by exact original squared norm. Every
+homogeneous callback and all six paid frames passed independent
+original-coordinate checks. The measurement is a bounded affine
+search, with no new Hall candidate.
+[Independent original-coordinate readback](../../../evidence/c62bbc4f8783e9b0b3600dba1204554210bd646767129a19f4a55f443c779c02.gz)
+· [Paid bases and traces](../../../evidence/eb8741d1497aa5389e4a05c30d835044be087f9712f7018d0b1aea2f1a589ddd.gz)
+· [Exact readback source](../../../evidence/731f11bd205bdece86bb70915bb9fb3812f2a6ea4349913ddc8f7b4a0e944306.gz).
+
+An exact follow-up closed the affine balls formed by the first
+16 and 32 homogeneous rows of each width-64 terminal. Even with
+real coefficients the four exact rational squared floors exceed
+5,445,480,210, the squared target for a 30% improvement in norm
+over the original public comparator. The four exact integer
+balls at the anchor radius contain only the anchor, with 17 visits
+for each 16-row search and 33 for each 32-row search. The verifier
+used 1.197 CPU seconds. These conclusions cover the four literal
+affine prefixes.
+[Exact prefix closure](../../../evidence/f80f067327e37ff870c0a11738c3144a75fa24fd75822384d01915e6c38659b4.gz)
+· [Prefix proof and execution directions](../../../evidence/f96ba3e7383088d0c6e5800066ee9056eadb3a78848a655d33e130d9a61ea91f.gz)
+· [Shifted-tree source](../../../evidence/da78545beedf8f2587e748b284ca115a9448f3116c4a31f44f5c11f8b6c8f525.gz).
