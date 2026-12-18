@@ -10,15 +10,77 @@
 #include <filesystem>
 #include <fstream>
 
+static void save_frame(const Rows &rows,const std::filesystem::path &path) {
+    const auto temporary=path.string()+".tmp";
+    std::ofstream output(temporary);
+    for (const auto &row : rows) {
+        for (std::size_t j=0;j<row.size();++j) output << (j?" ":"") << row[j];
+        output << "\n";
+    }
+    output.close();
+    if (!output) throw std::runtime_error("cannot save exact frame snapshot");
+    std::filesystem::rename(temporary,path);
+}
+
 struct PhysicalObserver {
     std::uint64_t svp_cap, approx_cap;
     std::filesystem::path snapshots;
+    int prime_cycle;
     std::array<std::uint64_t,3> best{UINT64_MAX,UINT64_MAX,UINT64_MAX};
+    std::array<std::uint64_t,2> best_phase{UINT64_MAX,UINT64_MAX};
     std::uint64_t observations=0;
+    std::uint64_t phase_screened=0, phase_priced=0;
     std::chrono::steady_clock::time_point started=std::chrono::steady_clock::now();
+
+    void grade_phases(const Rows &rows,int i,int tour,int window,const char *event) {
+        ++phase_screened;
+        const auto &row=rows[i];
+        const int support=static_cast<int>(row.size());
+        const auto [lo,hi]=std::minmax_element(row.begin(),row.end());
+        // The redundant prime-conductor cycle contains at least one zero.
+        if (*lo < -Z(UINT32_MAX) || *hi > Z(UINT32_MAX)) return;
+        const Z span=std::max<Z>(*hi,0)-std::min<Z>(*lo,0);
+        if (span*span>Z(2)*approx_cap) return;
+        Z raw=0,total=0;
+        for (const Z z : row) {
+            raw+=z*z;
+            total+=z;
+        }
+        if (prime_cycle*raw-total*total>Z(prime_cycle)*approx_cap) return;
+        ++phase_priced;
+        std::array<int,2> omitted{-1,-1};
+        for (int turn=0;turn<prime_cycle;++turn) {
+            const int j=prime_cycle-1-turn;
+            const Z value=j<support?row[j]:0;
+            const Z q=raw-2*total*value+prime_cycle*value*value;
+            if (q<=0 || q>approx_cap) continue;
+            const int band=q<=svp_cap?0:1;
+            if (q>=best_phase[band]) continue;
+            best_phase[band]=static_cast<std::uint64_t>(q);
+            omitted[band]=j;
+        }
+        for (int band=0;band<2;++band) {
+            const int j=omitted[band];
+            if (j<0) continue;
+            const char *files[]={"best-phase-svp.basis","best-phase-approx.basis"};
+            save_frame(rows,snapshots/files[band]);
+            const auto elapsed=std::chrono::steady_clock::now()-started;
+            std::cerr << "phase " << tour << " " << window << " " << event << " "
+                      << best_phase[band] << " " << static_cast<double>(std::clock())/CLOCKS_PER_SEC
+                      << " " << std::chrono::duration<double>(elapsed).count() << " " << i
+                      << " " << (prime_cycle-1-j) << " " << phase_screened << " " << phase_priced;
+            const Z base=j<support?row[j]:0;
+            for (int k=0;k<prime_cycle-1;++k) {
+                const int at=(k+j+1)%prime_cycle;
+                std::cerr << " " << (at<support?row[at]:0)-base;
+            }
+            std::cerr << "\n";
+        }
+    }
 
     void grade(const Rows &rows,int i,int tour,int window,const char *event) {
         ++observations;
+        if (prime_cycle) grade_phases(rows,i,tour,window,event);
         __uint128_t physical=0;
         for (const Z y : rows[i]) {
             constexpr Z max_grade_coordinate=UINT32_MAX;
@@ -38,16 +100,7 @@ struct PhysicalObserver {
         for (const Z z : rows[i]) std::cerr << " " << z;
         std::cerr << "\n";
         const char *files[]={"best-svp.basis","best-approx.basis","best-outside.basis"};
-        const auto path=snapshots/files[band];
-        const auto temporary=path.string()+".tmp";
-        std::ofstream output(temporary);
-        for (const auto &row : rows) {
-            for (std::size_t j=0;j<row.size();++j) output << (j?" ":"") << row[j];
-            output << "\n";
-        }
-        output.close();
-        if (!output) throw std::runtime_error("cannot save exact incumbent snapshot");
-        std::filesystem::rename(temporary,path);
+        save_frame(rows,snapshots/files[band]);
     }
 };
 
@@ -153,14 +206,16 @@ int main(int argc,char **argv) {
         int n,a,b,metric,width,tours;
         long nodes;
         std::uint64_t small,large;
-        const int centered_cycle=argc==3?std::stoi(argv[2]):0;
-        if ((argc!=2 && argc!=3) || !(std::cin>>n>>a>>b>>metric>>width>>tours>>nodes>>small>>large) || n<2 || b<=0 ||
+        const int centered_cycle=argc>=3?std::stoi(argv[2]):0;
+        const int prime_cycle=argc==4?std::stoi(argv[3]):0;
+        if ((argc<2 || argc>4) || !(std::cin>>n>>a>>b>>metric>>width>>tours>>nodes>>small>>large) || n<2 || b<=0 ||
             4LL*a<=b || a>=b || metric<0 || metric>2 || width<2 || tours<1 || nodes<1)
             return 2;
         if (centered_cycle && (metric==0 || centered_cycle<=n || centered_cycle>4096)) return 2;
+        if (prime_cycle && (prime_cycle<=n || prime_cycle>4096 || large>=(1ULL<<62) || small>=large)) return 2;
         Rows rows(n,std::vector<Z>(n));
         for (auto &row:rows) for (Z &x:row) if (!(std::cin>>x)) return 2;
-        PhysicalObserver observer{small,large,argv[1]};
+        PhysicalObserver observer{small,large,argv[1],prime_cycle};
         for (int i=0;i<n;++i) observer.grade(rows,i,0,i,"input");
         Reducer r{std::move(rows),n,metric,false,500000,0,0,F(a)/b,
                   std::vector<F>(n),std::vector<std::vector<F>>(n,std::vector<F>(n))};
@@ -183,6 +238,7 @@ int main(int argc,char **argv) {
                 for (int i=left;i<end;++i) observer.grade(r.rows,i,tour+1,first,"local_relax");
                 if (++improved%24==0) r.project();
             }
+            save_frame(r.rows,observer.snapshots/("tour-"+std::to_string(tour+1)+".basis"));
             std::cerr << "tour " << tour+1 << " inserted " << improved << " nodes "<<visited<<'\n';
             r.project();
         }

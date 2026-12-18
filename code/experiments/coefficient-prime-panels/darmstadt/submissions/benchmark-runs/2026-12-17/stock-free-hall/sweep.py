@@ -86,6 +86,10 @@ def run_fixture(row, args):
             command.append("--wide-rows")
         if args.wide_search:
             command.append("--wide-search")
+        if args.shared_search:
+            command.append("--shared-search")
+        if args.live_prime_phase:
+            command.append("--live-prime-phase")
         flags = {"svp_cap": "--svp-q-max", "approx_cap": "--approx-q-max", "metric": "--metric"}
         for field, flag in flags.items():
             if field in row:
@@ -105,9 +109,14 @@ def run_fixture(row, args):
         word = arm["qualifier"]
         halls[label] = dict(outcome=arm["outcome"], stages=len(arm["stages"]),
                             q=word["q"] if word else None, cpu=arm["total_cpu"], wall=arm["total_wall"])
-    return dict(key=key, input_sha256=row["sha256"], support=support, outcome=receipt["outcome"],
-                preparation_stages=len(receipt["preparation"]), preparation_cpu=receipt.get("preparation_cpu"),
-                result_sha256=file_sha(result), halls=halls, cpu=receipt["total_cpu"], wall=receipt["total_wall"])
+    record = dict(key=key, input_sha256=row["sha256"], support=support, outcome=receipt["outcome"],
+                  preparation_stages=len(receipt["preparation"]), preparation_cpu=receipt.get("preparation_cpu"),
+                  result_sha256=file_sha(result), halls=halls, cpu=receipt["total_cpu"], wall=receipt["total_wall"])
+    if "shared_search" in receipt:
+        shared = receipt["shared_search"]
+        record["shared_search"] = dict(stages=len(shared["stages"]),
+                                       cpu=shared["total_cpu"], wall=shared["total_wall"])
+    return record
 
 
 def main():
@@ -124,12 +133,18 @@ def main():
     parser.add_argument("--compiler", default="c++")
     parser.add_argument("--wide-rows", action="store_true", help="Use the signed 128-bit preparer")
     parser.add_argument("--wide-search", action="store_true", help="Use the signed 128-bit observer")
+    parser.add_argument("--shared-search", action="store_true", help="Observe both halls in one wide search")
+    parser.add_argument("--live-prime-phase", action="store_true", help="Grade prime-conductor row phases in the wide search")
     parser.add_argument("--progress", action="store_true", help="Report completed stages in each fixture log")
     args = parser.parse_args()
     if min(args.jobs, args.nodes, args.tours, args.seconds, min(args.widths)-1) <= 0:
         parser.error("Use positive limits and widths of at least two")
     if args.limit is not None and args.limit < 1:
         parser.error("Select at least one fixture")
+    if args.shared_search and not args.wide_search:
+        parser.error("Shared search requires --wide-search")
+    if args.live_prime_phase and not args.wide_search:
+        parser.error("Live prime phase pricing requires --wide-search")
     args.output = args.output.resolve()
     args.output.mkdir(parents=True, exist_ok=True)
     lock = (args.output / "campaign.lock").open("a")
@@ -145,6 +160,10 @@ def main():
         configuration["wide_rows"] = True
     if args.wide_search:
         configuration["wide_search"] = True
+    if args.shared_search:
+        configuration["shared_search"] = True
+    if args.live_prime_phase:
+        configuration["live_prime_phase"] = True
     path = args.output / "configuration.json"
     if path.exists() and json.loads(path.read_bytes()) != configuration:
         raise ValueError("A changed configuration requires a separate output directory")

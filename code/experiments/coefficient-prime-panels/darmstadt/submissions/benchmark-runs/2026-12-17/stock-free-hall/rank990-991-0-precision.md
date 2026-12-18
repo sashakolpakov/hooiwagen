@@ -251,3 +251,17 @@ size reduction of row 45 after 3,728 adjacent swaps and a 574-bit
 projection refresh. The six attempts used 1,071.41 process CPU seconds
 and retained the exact exponent-600 frame.
 [Guard sequence and clocks](../../../evidence/0aabb1b53ecfe7650facff315ed1df89d5e8a0b8f78ffdd62c253539052dec1c.gz)
+
+Allowing 768-bit weighted coordinates at exponent 568 preserved an
+original-HNF checkpoint after 4,039 swaps. The native pass used 183.95
+CPU seconds, and the process including exact checks used 723.42 CPU
+seconds. The next proposed subtraction was a genuine overflow: exact
+fraction-free factors show that it would grow row 39 from 432 to 800
+weighted bits. Computing all 39 earlier coefficients together and
+applying their net integer row change left a 384-bit row. This operation
+has determinant one, and the returned row satisfies the original HNF
+membership equation. A guard on the intermediate row therefore stopped
+a reduction whose final row fits within the original storage limit.
+[Verified guard checkpoint](../../../evidence/c9a9562ccbd1c5c721c77ef4bfeeed1c411b7625dde6f4adcfd105efccdbbce0.gz) ·
+[Exact size-reduction calculation](../../../evidence/39ee3fecf82b948fc8cdc6e5fc4301e55c32567d258581d3bcd4ee4f221800b2.gz) ·
+[Elementary row-change check](../../../evidence/7e16a5440cceffb6915aa54f1e02504eaad2dd9810d3547474161c0188bcb0ad.gz)

@@ -768,10 +768,13 @@ seconds including compilation and its own verification, and prior
 recorded source work took 4,964.525 CPU seconds. The native donor lies
 in the rank-296 source section. At the winning snapshot, the first-296
 log Gram determinant fell from 7,630.764 to 7,615.743, and the first-112
-value fell from 3,747.415 to 3,742.767. The hall entry is a verified
-organizer-band acquisition.
+value fell from 3,747.415 to 3,742.767. The first-112 certified squared
+ceiling fell from 175,411,195,036 to 170,436,663,414. The actual native
+donor came from zero-based row 191 and qualified after one phase. The
+hall entry is a verified organizer-band acquisition.
 [Signed qualification and replay](../../../evidence/1f35f722b59d49b73d9f542769668b7d5acd94ea87f4af914c6c6708346c1ba5.gz) ·
-[Support and Gram evidence](../../../evidence/f9666cf4bb98f60cc5176c89b6d3758facfada37eb7064e14d37a4455200fcad.gz)
+[Support and Gram evidence](../../../evidence/f9666cf4bb98f60cc5176c89b6d3758facfada37eb7064e14d37a4455200fcad.gz) ·
+[Exact first-112 ceiling](../../../evidence/b66bcef6751eb289ed3cea744622348c0fdb8fc4f222d8747eddddb076c99e3a.gz)
 
 1. **Choose the support against the target.** Compare smaller and
    larger supports at a fixed budget on the same HNF. Use a full frame

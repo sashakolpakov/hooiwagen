@@ -137,6 +137,26 @@ physical observer still applies its own integer range checks.
 `--wide-search` uses the checked 128-bit projected-tour worker on the
 chosen coefficient frame and pads returned words for the exact original-HNF
 checks. Its phase readout uses the recorded donor after each stage.
+With `--hall both --wide-search --shared-search`, one native search
+records both hall bands on the same ordered frame. Its CPU and elapsed
+seconds appear once under `shared_search`. In a matched 156/237/0
+trial with strict targets, the shared and separate runs returned identical
+bases at widths 30 and 42. Process CPU fell from 10.659 to 5.377 seconds.
+[Matched run and frame hashes](../../../evidence/df97d3fabcc2ebe02811f34e3d955d58c35d737dfa5a4051d3e145d786078759.gz)
+
+`--live-prime-phase` adds exact scoring of each observed row's phases to
+the wide worker on prime conductors. A phase can return a full original
+coordinate word even when the native row belongs to a prefix. The wide
+worker also saves the ordered basis at each completed tour. On a timed
+or arithmetic guard, the receipt records the latest complete tour whose
+frame passes the original determinant and membership checks. Pass that
+file with `--basis` to reuse the paid frame in a later run. A rank-156
+timeout in a 100-tour schedule retained the first 15 tours. Its saved
+frame was byte-identical to a run limited to 15 tours. On the paid
+rank-166 frame, the live observer independently reproduced the recorded
+phase at squared norm 54,858,977.
+[Reproduction commands](../../../evidence/2c82535faee06fe9f96f4ff337d1131ab2bc6c18eaeb523386f35d32c0aa9799.gz) ·
+[Independent replay](../../../evidence/7f4b9f699f2837d64cbebb6fd0011ee3a4053af12208ddd987914a87455ca90f.gz)
 
 The [December 17 manifest](downloaded-30-manifest.json) pins the 161 previously
 unseen members of the 30 supplied archives. The other 20 of 181 members matched

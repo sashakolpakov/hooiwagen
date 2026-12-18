@@ -187,9 +187,10 @@ def native_events(trace, basis, columns):
         else:
             continue
         word = list(map(int, coordinates))
-        if len(word) != columns:
+        expected = basis.rank if parts[0] == b"phase" else columns
+        if len(word) != expected:
             raise ValueError("Observed word has the wrong number of physical coordinates")
-        word.extend([0]*(basis.rank-columns))
+        word.extend([0]*(basis.rank-expected))
         q, t0 = basis.verify(word, q)
         events.append(dict(q=q, t0=t0, word=word, cpu=cpu, wall=wall, row=row,
                            rotation=turn, tour=int(parts[1]), window=int(parts[2]),
@@ -303,23 +304,27 @@ def read_phases(donor, polynomial, basis, bands):
     return best
 
 
-def search(args, original, polynomial, frame, worker, deadline, report, other_target=None):
+def search(args, original, polynomial, frame, worker, deadline, report, other_target=None,
+           observe_caps=None):
     n = original.rank
     support = args.support
     low, cap = report["target"]
     if cap <= low:
         return "empty requested norm band"
     cycle = original.index if cyclotomic(original.index) == (1,)*original.index else 0
+    live_cycle = cycle if args.wide_search and getattr(args, "live_prime_phase", False) else 0
     if args.wide_search:
         cycle = 0
     columns = support if args.wide_search else n
+    shared = observe_caps is not None
+    native_caps = observe_caps if shared else (low, cap)
     best = None
     for width in dict.fromkeys(min(w, support) for w in args.widths):
         if time.monotonic() >= deadline:
             return "wall limit before next search stage"
         stage = args.output/f"width-{width}"
         stage.mkdir()
-        settings = [995, 1000, args.native_metric, width, args.tours, args.nodes, low, cap]
+        settings = [995, 1000, args.native_metric, width, args.tours, args.nodes, *native_caps]
         if args.wide_search:
             parameters = [support, *settings]
             physical = frame
@@ -329,15 +334,21 @@ def search(args, original, polynomial, frame, worker, deadline, report, other_ta
             physical = frame_text(padded)
         payload = (" ".join(map(str, parameters)) + "\n").encode() + physical
         command = [str(worker), str(stage.resolve())]
-        if args.centered_cycle is not None:
-            command.append(str(args.centered_cycle))
+        if args.centered_cycle is not None or live_cycle:
+            command.append(str(args.centered_cycle or 0))
+        if live_cycle:
+            command.append(str(live_cycle))
         code, terminal, trace, cpu, wall = execute(command, deadline,
                                                   payload, stage/"trace.log")
 
         check_cpu, check_wall = cpu_time(), time.monotonic()
         events = native_events(trace, original, columns)
-        chosen = min((event for event in events if low < event["q"] <= cap),
-                     key=lambda event: event["q"], default=None)
+        chosen = report["qualifier"] if shared else None
+        target_cap = min(cap, chosen["q"]-1) if chosen is not None else cap
+        raw = min((event for event in events if low < event["q"] <= target_cap),
+                  key=lambda event: event["q"], default=None)
+        if raw is not None:
+            chosen = dict(raw, width=width)
         if events:
             observed = min(events, key=lambda event: event["q"])
             if best is None or observed["q"] < best["q"]:
@@ -360,16 +371,22 @@ def search(args, original, polynomial, frame, worker, deadline, report, other_ta
                     upper = cross["q"]-1
                 bands["cross"] = (lower, upper)
             priced = read_phases(donor, polynomial, original, bands)
-            chosen = priced.get("target", chosen)
+            if "target" in priced:
+                chosen = dict(priced["target"], width=width)
             if "best" in priced:
                 report["best_phase"] = dict(priced["best"], width=width)
             if "cross" in priced:
                 cross = dict(priced["cross"], width=width)
             if cross is not None:
                 report["cross_qualifier"] = cross
+        if chosen is not None:
+            report["qualifier"] = chosen
+        finished = chosen is not None and (not shared or report.get("cross_qualifier") is not None)
         item = dict(width=width, status=code, cpu=cpu, wall=wall, parameters=parameters,
                     input_sha256=digest(payload), trace_sha256=digest(trace), events=len(events))
-        if chosen is None and code == 0:
+        if live_cycle:
+            item["live_prime_cycle"] = live_cycle
+        if not finished and code == 0:
             rows = [list(map(int, line.split())) for line in terminal.splitlines()]
             if len(rows) != support or any(len(row) != columns or any(row[support:]) for row in rows):
                 raise ValueError("Returned basis left the chosen physical prefix")
@@ -377,15 +394,28 @@ def search(args, original, polynomial, frame, worker, deadline, report, other_ta
             verified_frame(frame, original, support)
             (stage/"terminal.basis").write_bytes(frame)
             item["terminal_basis_sha256"] = digest(frame)
+        if code != 0 and args.wide_search:
+            checkpoints = []
+            for path in stage.glob("tour-*.basis"):
+                suffix = path.stem.removeprefix("tour-")
+                if suffix.isascii() and suffix.isdecimal() and path.is_file():
+                    tour = int(suffix)
+                    if 0 < tour <= args.tours:
+                        checkpoints.append((tour, path))
+            if checkpoints:
+                tour, checkpoint = max(checkpoints)
+                raw_checkpoint = checkpoint.read_bytes()
+                verified_frame(raw_checkpoint, original, support)
+                item["guard_checkpoint"] = dict(tour=tour, file=checkpoint.name,
+                                               sha256=digest(raw_checkpoint))
         item["verification_and_phase_cpu"] = cpu_time()-check_cpu
         item["verification_and_phase_wall"] = time.monotonic()-check_wall
         report["stages"].append(item)
         if args.progress:
             print(json.dumps(dict(stage="search", target=report["target"], **item)), file=sys.stderr, flush=True)
         report["best_native"] = best
-        if chosen is not None:
-            report["qualifier"] = dict(chosen, width=width)
-            return "verified qualifier"
+        if finished:
+            return "verified qualifiers in both halls" if shared else "verified qualifier"
         if code is None:
             return "wall limit during search"
         if code != 0:
@@ -410,6 +440,33 @@ def finish(out, report, started, wall):
     print(json.dumps(dict(outcome=report["outcome"], rank=report["rank"],
                           squared_norms=qualifiers, cpu=report["total_cpu"], wall=report["total_wall"])))
     return 0 if qualifiers else 1
+
+
+def search_both_wide(args, basis, polynomial, frame, worker, deadline, report):
+    targets = report["targets"]
+    common = dict(target=targets["approx"], stages=[], qualifier=None)
+    started, wall = cpu_time(), time.monotonic()
+    root = args.output
+    args.output = root/"shared"
+    args.output.mkdir()
+    observe_caps = report["organizer_svp_q_max"], min(basis.cutoff, (1 << 62)-1)
+    common["outcome"] = search(args, basis, polynomial, frame, worker, deadline, common,
+                               other_target=targets["svp"], observe_caps=observe_caps)
+    common.update(total_cpu=cpu_time()-started, total_wall=time.monotonic()-wall)
+    args.output = root
+    report["shared_search"] = common
+    report["halls"] = {}
+    for label, field in (("svp", "cross_qualifier"), ("approx", "qualifier")):
+        (root/label).mkdir()
+        winner = common.get(field)
+        report["halls"][label] = dict(target=targets[label],
+                                      outcome="verified qualifier" if winner else common["outcome"],
+                                      qualifier=dict(winner, observed_during="shared") if winner else None,
+                                      stages=[], total_cpu=None, total_wall=None)
+    for field in ("best_native", "best_phase"):
+        if field in common:
+            report["halls"]["approx"][field] = common[field]
+    report["outcome"] = "see shared search and individual hall outcomes"
 
 
 def benchmark(args):
@@ -534,6 +591,8 @@ def benchmark(args):
             if len(labels) == 1:
                 report["target"] = targets[labels[0]]
                 report["outcome"] = search(args, basis, polynomial, frame, workers["observe"], deadline, report)
+            elif args.shared_search and all(targets[label][0] < targets[label][1] for label in labels):
+                search_both_wide(args, basis, polynomial, frame, workers["observe"], deadline, report)
             else:
                 root = args.output
                 report["halls"] = {}
@@ -587,6 +646,8 @@ def main():
     parser.add_argument("--workers", type=Path, help="Reuse workers with a verified shared build receipt")
     parser.add_argument("--wide-rows", action="store_true", help="Use checked 128-bit integers in preparation")
     parser.add_argument("--wide-search", action="store_true", help="Use checked 128-bit integers in the search frame")
+    parser.add_argument("--shared-search", action="store_true", help="Observe both halls in one wide search")
+    parser.add_argument("--live-prime-phase", action="store_true", help="Grade every observed row phase at prime conductors in the wide search")
     parser.add_argument("--progress", action="store_true", help="Write completed stage reports to stderr")
     args = parser.parse_args()
     if min(args.widths) < 2 or args.tours < 1 or args.nodes < 1 or args.seconds <= 0:
@@ -595,6 +656,10 @@ def main():
         parser.error("Prefix margin must be nonnegative")
     if args.prefix_headroom < 1 or (args.prefix_headroom != 1 and args.prefix_margin is None):
         parser.error("Prefix headroom requires --prefix-margin and a factor of at least one")
+    if args.shared_search and (args.hall != "both" or not args.wide_search):
+        parser.error("Shared search requires --hall both and --wide-search")
+    if args.live_prime_phase and not args.wide_search:
+        parser.error("Live prime phase pricing requires --wide-search")
     return benchmark(args)
 
 
