@@ -1,0 +1,20 @@
+{
+  "generator_sha256": "7db4981905dd25dc3e3508b449efeb3eca533ac869a870b07ee205d4662874a4",
+  "controls": {
+    "53": "c0fcbc6e802169d26a32a44e4ceadba5e36b31f8b7fb5794022b8ec622baa2cb"
+  },
+  "fixtures": [
+    {
+      "name": "52-53-160",
+      "argv": [
+        "--index",
+        "53",
+        "--seed",
+        "160"
+      ],
+      "sha256": "cc971bc756f3fa7c38808fb11c72b39660855c87d60217adbce47843a247b7c1",
+      "process_cpu_seconds": 0.007512999999999992,
+      "wall_seconds": 0.011136332992464304
+    }
+  ]
+}
