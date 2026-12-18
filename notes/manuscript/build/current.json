@@ -55,13 +55,13 @@
       "sha256": "47b41b8f6e63395afd49f42c4f86e2ab0d38dae4591c594e35d197f954d69c3a"
     },
     "manuscripts/tensors-and-torsors/main.pdf": {
-      "bytes": 234009,
+      "bytes": 234222,
       "pages": 11,
-      "sha256": "d41b65e6fe018fcd4069d24b592d3ea0a57012d6327ddd477f76121ce710a8f1"
+      "sha256": "ba588dd359cd0c29d2615c656f8d89fcf78259121a8b90b059eb919cb5e20750"
     },
     "manuscripts/tensors-and-torsors/main.tex": {
-      "bytes": 37722,
-      "sha256": "d06d862932bb69c02c35f066eef470c10bfd251b19ddf5bad9e45481103ec5a9"
+      "bytes": 38117,
+      "sha256": "f0700209a55fb749987d1921094b24648803b03e2ae063f786a5c694d5d847c4"
     }
   },
   "byline": "Alexander Kolpakov \u2014 Advent 2026",
@@ -491,7 +491,7 @@
       "local_hyperlinks_made_portable": [],
       "pages": 11,
       "pdf": "manuscripts/tensors-and-torsors/main.pdf",
-      "pdf_sha256": "d41b65e6fe018fcd4069d24b592d3ea0a57012d6327ddd477f76121ce710a8f1",
+      "pdf_sha256": "ba588dd359cd0c29d2615c656f8d89fcf78259121a8b90b059eb919cb5e20750",
       "scope": "Document generation and static/text preservation checks only; no mathematical replays.",
       "source_sha256": {
         "code/build/consolidate_articles.py": "82c756507149090929f30f116e47fcff52c5de3b1b5807ec9d2c845969192ed9",
@@ -501,10 +501,10 @@
         "code/build_manuscripts.py": "dfe99941266ebde85937ec01943757229d7efb753a3e2d6243684402087f8215",
         "notes/manuscript/CONSOLIDATION_MAP.json": "f269dd398ebe599adebd82416c2fe1299020dd12b9dfaffd0d8eeb8abc18d181",
         "notes/manuscript/PUBLICATION_LAYOUT.json": "20fa857da00d3e7cf19e2de97f027bc452a9c5012898ac73ac57baf6d8f77f16",
-        "notes/manuscript/src/tensors-and-torsors/tensors-and-torsors.tex": "59683c0389fca7ec17061fae8b8cea46f73cf0381b86434c4ef771cf5edb12bd"
+        "notes/manuscript/src/tensors-and-torsors/tensors-and-torsors.tex": "6845c1775ce470838efb2f77274a8be664e5267d9b3585e22f543ef9955cbe11"
       },
       "tex": "manuscripts/tensors-and-torsors/main.tex",
-      "tex_sha256": "d06d862932bb69c02c35f066eef470c10bfd251b19ddf5bad9e45481103ec5a9",
+      "tex_sha256": "f0700209a55fb749987d1921094b24648803b03e2ae063f786a5c694d5d847c4",
       "title": "What Does a Residue Remember?",
       "unresolved_tex_diagnostics": [],
       "visible_content_sequence_matches_baseline": null,

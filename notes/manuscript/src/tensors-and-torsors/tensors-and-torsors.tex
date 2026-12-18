@@ -587,8 +587,10 @@ A \(30\%\) decrease in length would require
 =5\,445\,480\,210\). In four selected sets of translations, allowing
 real coefficients put the minimum below that target every time.
 With integer coefficients, each of the four checks returned only
-the original point inside the ball of its own length. The checks
-leave the rest of the lattice open~\cite{geometry}.
+the original point inside the ball of its own length. A determinant
+bound in a separate \(128\)-row section guarantees a nonzero vector
+with \(q\leq 4\,823\,431\,925\). The recorded searches have yet to
+reach the target~\cite{geometry}.
 
 \clearpage
 \paragraph{When can a label identify a point?}
@@ -755,6 +757,7 @@ and \href{https://github.com/sashakolpakov/hooiwagen/blob/9af71f8d29e05178747b6d
 \bibitem{geometry} Hooiwagen, \emph{Tensor coordinates under the original
 Euclidean norm}. \href{https://github.com/sashakolpakov/hooiwagen/blob/9af71f8d29e05178747b6d129c0b4a6a0cfa9a17/code/experiments/coefficient-prime-panels/darmstadt/submissions/benchmark-runs/2026-12-17/stock-free-hall/ANALYSIS.md\#L3783-L3807}{Rank observations}
 and \href{https://github.com/sashakolpakov/hooiwagen/blob/9af71f8d29e05178747b6d129c0b4a6a0cfa9a17/code/experiments/coefficient-prime-panels/darmstadt/submissions/benchmark-runs/2026-12-17/stock-free-hall/ANALYSIS.md\#L3894-L3906}{the four integer comparisons}.
+\href{https://github.com/sashakolpakov/hooiwagen/blob/9af71f8d29e05178747b6d129c0b4a6a0cfa9a17/code/experiments/coefficient-prime-panels/darmstadt/submissions/evidence/ec0c95e80617320e43d39915bb74b323f90e79fb6f01594b1e1dfe1771d550f6.gz}{The 128-row determinant certificate}.
 \bibitem{cutoffs} Hooiwagen, \href{https://github.com/sashakolpakov/hooiwagen/blob/9af71f8d29e05178747b6d129c0b4a6a0cfa9a17/code/experiments/coefficient-prime-panels/darmstadt/submissions/CERTIFIED-CUTOFF-COMMENTS.csv}{Certified minima and cutoff differences}.
 \bibitem{ledger} Hooiwagen, \emph{Darmstadt register}, revision
 \texttt{9af71f8d}. \href{https://github.com/sashakolpakov/hooiwagen/blob/9af71f8d29e05178747b6d129c0b4a6a0cfa9a17/code/experiments/coefficient-prime-panels/darmstadt/submissions/WHOLE-LIST.md}{Campaign totals},
