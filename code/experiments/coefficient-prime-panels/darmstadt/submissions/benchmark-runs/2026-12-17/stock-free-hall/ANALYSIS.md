@@ -2210,3 +2210,22 @@ target of 6,049,140. The independent check decoded the
 projection, verified the original HNF, and repriced all
 147 phases of every returned row.
 [Physical metric](../../../evidence/3e001fe9c346cf114150aebb1fe2f2e8c00697bcc4950889dfc991f34aefbc2a.gz) · [Primitive metric and proof](../../../evidence/38378cb10728b5a4d4fcd603d505eec5868803cec8a2ec620436792854d80fb8.gz)
+
+The eight further original 84 / 147 fixtures at seeds
+2–9 used 564.93 CPU seconds for chart, carry and physical
+readout. The closest Approx witness had squared norm
+6,965,217 on seed 5. Two seeds had empty strict-display
+Approx bands because their own SVP cutoffs exceeded
+the dimension comparison target. No fixture improved
+either dimension leader in this cohort.
+[Closest examined original input](../../../evidence/50b567630ad9eeb792475330675b31e89c25cdc446d478ae42237260e1a014c8.gz)
+
+On 80 / 165 / 0 the exact projected lower screen and
+literal phase replay exclude the tested 36-orbit raw
+pair bank through the organizer SVP cutoff of 5,755,513.
+The head-correction run reproduced the earlier signed
+orbit of squared norm 5,764,687. Through the stated
+trials, all 24 width-36 affine fibers and 13 of the 24
+width-48 fibers closed without a qualifying leaf. Eleven
+width-48 fibers reached their node allowance.
+[Raw-pair proof and bounded head results](../../../evidence/d03006d5e6bf4681e1f79b270519dd22718b989a292424d69f098837bfa7555a.gz)

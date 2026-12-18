@@ -1,0 +1,29 @@
+{
+  "actual_cpu_s": 0.565623789,
+  "actual_wall_s": 0.5517878749960801,
+  "all_four_frames_verified": true,
+  "best_recorded_q": 4033496,
+  "case": "52-53-9",
+  "case_exit_sha256": "a7724da66ea13e28121ebdae9cff82c61889fe3e738676565de5a412f502a494",
+  "distinct_signed": 22,
+  "exact_checker_invocations": 0,
+  "fixture_manifest_sha256": "4a3f0158c4950a55b0807b260289f9a18b70ac4be7d9099f9baafa0814543789",
+  "frame_sha256": {
+    "initial.basis": "c8112dd5d2268bc54a13c4e47dde923404397c1a522e5844828dd6c4696bb067",
+    "width-30/terminal.basis": "966ce302cf717678fffb79b699a35d7f9bb79ec8f41d290c113a61ae4337abb0",
+    "width-42/terminal.basis": "35f13e7ab592869b2140d7da1469bfa39831163112fa1a76735c24a6f4403b7d",
+    "width-52/terminal.basis": "a864e17b3281afba03b91ade476eb82732e80cf462ef4c554325d7d5dd180971"
+  },
+  "generated_negative_count": 0,
+  "input_hnf_sha": "0a39cab160a98f5ec06c50d74e4211ed6181d188544c734ae0bba1e1c1f6de93",
+  "live_result_sha256": "bc1fc8b742444eb41b10bda0a8557a5f46485038f7fcd9137c5c3693877f8282",
+  "outer_clock": "0.90 CPU, 0.89 wall, including wrapper and shared-build check",
+  "previous_launcher_error": "The system Python wrapper exited during an import before invoking benchmark.py. Separate startup 0.14 CPU/0.14 wall.",
+  "release_commit": "e31a9ace2e7bc9f2b3c089507ec502b96c4684a8",
+  "signed_callbacks": 24,
+  "startup_clock_sha256": "ae386e4a73d52a94eb588537a3259d569c6c15f635206459c84619f0831c23e1",
+  "startup_log_sha256": "befe2008a3e4301a034c32b93bee43dc63f7212e535701be670875f13b9a2f85",
+  "status": "completed finite schedule",
+  "svp_qualifiers": 0,
+  "wrapper_clock_sha256": "eb1328ece4c645e2356f7f69add2664b8b22beb8c50f2f01734a9c9a54b86cea"
+}
