@@ -1673,6 +1673,17 @@ equivalent to 7.03 times smaller covolume. The best signed orbit
 again gave squared norm 5,860,665, above the strict SVP target.
 [Warm readback and measured guard](../../../evidence/ea29f6b2ea2052b1670954047e3bba01d4809ee0bf0d6fceab56b6160b9da5c3.gz)
 
+Using the centered norm once covers all physical phases of
+a coefficient-one donor fiber. On seed 9 the 48- and 56-free-row
+fibers closed in 458,856 and 36,736,905 visits with zero leaves.
+The 64-free-row fiber guarded. Reversed-dual reduction preserved
+the latter affine lattice and decreased its continuous suffix
+proxy by 27.85%. At the same four-billion-visit allowance the
+two 64-row searches both guarded with zero leaves, using 159.78
+and 159.02 case CPU seconds. This comparison measures the
+guarded work and leaves the larger fiber open.
+[Exact centered fibers](../../../evidence/bc4a70d4f2c37658f831a8fce6e5526c4292b576383d86e1d55ba58405c2bd72.gz) · [Retained order](../../../evidence/ce1bcd07e6e84ed40d27ffdb83013fc2b797b7043c689d8c1055b1856adf621b.gz) · [Reversed-dual order](../../../evidence/c7a30b653216161d7dfe8f6da7836c47c967e9be688e05e27ff2c63008c829dd.gz)
+
 Six fresh rank-80 inputs at indices 164 and 165 completed the same
 bounded preset. The new 164 / 5 word had squared norm 5,823,126 in
 28.53 CPU seconds. It is 1.01% above the pending Approx score.
@@ -2009,3 +2020,56 @@ width-32 dual projection slightly raised the continuous proxy and
 lowered the certified visit upper bound from 438,097,792,242,594 to
 437,940,749,917,004. Exact shell search on this fixture remains open.
 [Paid frames, exact lift and six trial receipts](../../../evidence/db8cfd75fc7edd330ffb44a94994f8e32368ce337a5266f4f0cfc00e0f6db39e.gz)
+
+### Exact section selection and warm readouts
+
+On 1,024 / 2,048 / 0 the first 163 quartic packets form a
+652-dimensional section with an exact squared existence ceiling of
+224,232,150,362, below the Approx cutoff of 1,098,602,858,018.
+The 680-row section gives a lower ceiling of 95,320,234,893.
+Physical widths 48 and 60 on those 680 directions gave signed
+grades of 134,855,452,471,286,778,688,807 and
+90,947,154,979,159,844,344,081. Each recovered exact row change
+has determinant one. Width 60 used 483.52 native CPU seconds
+and 642.60 case CPU seconds including frame checks. Both observed
+grades exceed the organizer cutoff.
+[Rank-652 price](../../../evidence/a16155dc77693e6bb5bdfa51da4e1c1ebd8ecd0cdf376e3ddd9eb7f13ce541d3.gz) · [Width 48](../../../evidence/c555fb111ae3ae4be47bb7de0c798b29052f60e99f812693a4525278993bd11e.gz) · [Width 60](../../../evidence/5efc3e88e62d26d7620959210f8ac3c3bfd5d28c3cc95ac3b62cd2ccfc7044de.gz)
+
+The width-60 terminal frame's first 652 rows span a different
+section. Its exact ceiling is 76,817,123,449,690, over 342 times
+higher than the corresponding earlier packet prefix's ceiling.
+The tested 612-, 636- and 668-row prefixes also gave existence
+ceilings above Approx. The determinant check rejected the floating
+proposal for the crossing.
+[Four determinant prices](../../../evidence/58982e729df45e228d86ead23ef4636ad78d9613ad31203216374090d9cdfa39.gz)
+
+On 442 / 443 / 0 a verified 256-row section completed two
+physical width-104 tours in 289.38 case CPU seconds. The best
+signed grade was 6,371,963,182,858, a 56.70% decrease from the
+earlier attained grade. Its raw donor lies in the first 224
+rows of the transient frame. Those rows have an exact existence
+ceiling of 152,300,427,363 against the Approx cutoff of
+204,790,902,469. The attained vector remains above the cutoff.
+[Original HNF and exact readout](../../../evidence/9ff1930769e7d20cceddea743d0529749e93d8f70b91dea0d4ea24f49491bac5.gz)
+
+On 960 / 1,067 / 0 the full degree-ten chart passed independent
+replay. A 570-coordinate section has an exact existence ceiling
+of 951,878,422,660 against the Approx cutoff of 966,191,805,801.
+The double carry reached 507 of 1,046 bits. The interval rebuild
+gave a valid numerical descriptor at the next bit, at which the
+bounded row update guarded. The two measurements isolate
+numerical precision from exact row-update range.
+[Original chart](../../../evidence/6e4fb905c5a6c0df5bb70b6f81767f006e2cdf04c688e4e9a87978927380b82c.gz) · [Volume bound](../../../evidence/53f5bd7d3401e17ca7eb94afaaace108363222c4b5680ce1b10000178b061431.gz) · [Interval restart](../../../evidence/dc0965538455698c5169be87274d1dd7c230cdfe0f9b3ff7d28cee2aa1910fb0.gz)
+
+### Exact sparse-tail coverage at rank 166
+
+On 166 / 167 / 0 the verified width-92 frame permits exact
+search with the first 56 coefficients free and at most three
+nonzero tail coefficients. At the SVP cutoff of 11,648,514,
+centered projection excluded 191,754 of the 215,820
+three-coordinate supports. The remaining 89,664 signed labels
+closed in 561,459 head visits and 47.48 CPU seconds, with zero
+nonzero centered leaves. The earlier zero-, one- and
+two-coordinate cases also completed. This rules out the named
+family in every phase. The unrestricted minimum remains open.
+[Three-coordinate proof and timing](../../../evidence/c8c5ebbf21f2433d5d2452a5cc6fba1a335dab30baf649bd5008b9ecde7cc861.gz)
