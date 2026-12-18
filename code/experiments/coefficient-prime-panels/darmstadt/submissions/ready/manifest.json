@@ -1037,6 +1037,28 @@
     {
       "attribution": "Hooiwagen",
       "comparison": "strict",
+      "cutoff": "10343197846",
+      "dimension_origin": "posted",
+      "entry_sha256": "3fc58504f9af5053792d2b2315227f04a5d6d2e8f533e20f3a62b2fb27b7b3c2",
+      "file": "rank-100_index-101_seed-78.txt",
+      "hnf_sha": "2ce1cb66743b000f7b7353fa94bd4183ba5dd6a321b7ef46ca36068d0be43ef1",
+      "id": "3fc58504f9af5053792d2b2315227f04a5d6d2e8f533e20f3a62b2fb27b7b3c2",
+      "ideal_use": "yes",
+      "index": 101,
+      "link": "https://www.latticechallenge.org/ideallattice-challenge/",
+      "method": "Published wide Hooiwagen on a ranked original input",
+      "note": "Warm projected run from a verified paid full basis. Released Hooiwagen on the original organizer HNF. Verified physical return at squared norm 8713421. The retry took 1260.092831 CPU and 1260.117413 elapsed seconds in the measured invocation. Hooiwagen repository https://github.com/sashakolpakov/hooiwagen",
+      "q": "8713421",
+      "rank": 100,
+      "repository_url": "https://github.com/sashakolpakov/hooiwagen",
+      "seed": 78,
+      "source_sha": "015f5c861b7be70f99203d56a76b5243dde2083ed0b2e495640e34dc44cce2fa",
+      "submission_timing_sha": "bb1425d6bfc82ed93690efa7144c52c451fbc36a98dd71cb70775b46d2f1a634",
+      "vector_sha256": "d0b4ce9d275047140cf37a4f507771a2e5088fe0f4eaf40afd2320b67b4cbaf3"
+    },
+    {
+      "attribution": "Hooiwagen",
+      "comparison": "strict",
       "cutoff": "8006127223",
       "dimension_origin": "posted",
       "entry_sha256": "dee948cfcab15fb00230b5379fd5ff59d263f6d49182f16bc41d8d537d8b91a0",
@@ -1353,7 +1375,8 @@
     }
   ],
   "files": {
-    "START-HERE.txt": "f8321e4b897f1bcae606cf20fd98542801bb370e16a380103923aecdc8b1328b",
+    "START-HERE.txt": "10cc48445c66166dc550105424aeedd841c279d1b0f17f3340ca22e6efc22331",
+    "rank-100_index-101_seed-78.txt": "d0b4ce9d275047140cf37a4f507771a2e5088fe0f4eaf40afd2320b67b4cbaf3",
     "rank-190_index-191_seed-0.txt": "1b0ae42fef037089dfe9a7c7c1e4d0794207b5fddc756cc3b5b8c9f254161105",
     "rank-196_index-394_seed-0.txt": "1e6000d7361c95f148c629e7ee5881f107c933f3dc738f8e752fcd41044f4969",
     "rank-198_index-398_seed-0.txt": "9f71b344f3a0faaba92043d30d7990492438f5ecf94537e85758113fcd9132a3",
