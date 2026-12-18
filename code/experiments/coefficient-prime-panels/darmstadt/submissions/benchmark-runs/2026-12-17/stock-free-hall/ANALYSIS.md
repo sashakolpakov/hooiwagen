@@ -2184,3 +2184,29 @@ projection-only arm and above the organizer cutoff.
 The two bounded restart arms expose how startup policy
 changes which windows the worker can reach within budget.
 [Same-frame capped-startup comparison](../../../evidence/60d9a22e2f5977882aee15a24da7ad44d7c479a80d23f255877532f0b6434041.gz)
+
+### Prefix geometry and new native transfers
+
+At rank 500 the rank-192 squared existence ceilings were
+12,176,403,380,531 and 29,083,285,563,101 for interleaving
+and grouping respectively. The full 320-row lattice has
+ceiling 100,615,015,506 in both orders.
+[Exact Gram determinants](../../../evidence/3bc26ce351bea340d1916732b82dff9c35b4745d52ff08625b7af57d610011bb.gz)
+
+The rank-372 sections of 600 / 775 / 0 and 612 / 921 / 0
+have squared existence ceilings 234,445,653,394 and
+365,579,801,318. Both carries finished, and all three
+physical widths completed on each. The signed results
+2,105,149,051,769,007 and 1,908,986,596,395,748 are above
+their respective organizer Approx cutoffs.
+[Rank-600 carry](../../../evidence/a6140821288bdfd2b73f3ec0d92cb2d7df853e2e0c2c468a9fd1c1011dc96b96.gz) · [Rank-600 physical result](../../../evidence/98b050df0fb8f913926cf101a5dc68c230ef919a71962fd01c7c1e1b999ed5e4.gz) · [Rank-612 full acquisition](../../../evidence/c06e83c4e0f6d814065a383628d2e9e373eb61bbe93674413a3cf192485f1a3a.gz)
+
+On 84 / 147 / 1 the matched ordinary and primitive rotation
+metrics completed three width-84 tours in 17.39 and 20.04
+native CPU seconds. Both retained the input's squared norm
+of 6,208,800. The best grades from newly generated orbits
+were 7,970,185 and 7,258,242, above the displayed-score
+target of 6,049,140. The independent check decoded the
+projection, verified the original HNF, and repriced all
+147 phases of every returned row.
+[Physical metric](../../../evidence/3e001fe9c346cf114150aebb1fe2f2e8c00697bcc4950889dfc991f34aefbc2a.gz) · [Primitive metric and proof](../../../evidence/38378cb10728b5a4d4fcd603d505eec5868803cec8a2ec620436792854d80fb8.gz)
