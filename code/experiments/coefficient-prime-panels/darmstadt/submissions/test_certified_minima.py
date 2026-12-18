@@ -6,9 +6,9 @@ import sqlite3
 import tempfile
 import unittest
 
-from certified_minima import export_certified_minima, verify_certified_minima
+from certified_minima import check_rank_four_rotation_basis, export_certified_minima, verify_certified_minima
 from registry import dump, entry_id, fixture
-from verification import digest, vector_text
+from verification import Basis, digest, vector_text
 
 
 class CertifiedMinimaTest(unittest.TestCase):
@@ -68,6 +68,26 @@ class CertifiedMinimaTest(unittest.TestCase):
     @property
     def database(self):
         return self.home / 'certified-minima.sqlite3'
+
+    def test_rank_four_rotation_basis_must_span_and_exclude_other_firsts(self):
+        wire = b'[[257 0 0 0]\n[4 1 0 0]\n[241 0 1 0]\n[64 0 0 1]\n]\n4 8 0\n[1 0 0 0 1]\n'
+        basis = Basis.read(wire)
+
+        def check(word):
+            q, _ = basis.verify(word)
+            a, b, c, d = word
+            orbit = [word, [-d, a, b, c], [-c, -d, a, b], [-b, -c, -d, a]]
+            shell = orbit + [[-x for x in w] for w in orbit]
+            record = dict(format='hooiwagen.archived-rank4-native-shell.v1', rank=4, index=8,
+                          seed=0, hnf_sha=basis.sha, minimum_q=q, complete=True, terminal_status=0,
+                          signed_shell=shell, native_output=dict(minimum=q, mu=q, signed_shell=shell))
+            check_rank_four_rotation_basis(basis, q, word, shell, [record])
+
+        check([4, 1, 0, 0])
+        with self.assertRaisesRegex(ValueError, 'do not span'):
+            check([8, 2, 0, 0])
+        with self.assertRaisesRegex(ValueError, 'Gram bound'):
+            check([4, 5, 5, 1])
 
     def test_multiple_certificates_and_deterministic_order(self):
         proved, closed = self.proved(), self.closed()

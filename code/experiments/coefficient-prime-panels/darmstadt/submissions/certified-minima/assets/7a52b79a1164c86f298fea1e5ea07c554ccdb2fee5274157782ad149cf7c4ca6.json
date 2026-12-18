@@ -1,0 +1,18 @@
+{
+  "rank": 52,
+  "index": 53,
+  "seed": 64,
+  "registry_commit": "d804c3d7141bcbed991dad951f4261decc1f9812",
+  "public_commit": "e31a9ace2e7bc9f2b3c089507ec502b96c4684a8",
+  "public_files": {
+    "count_panel.py": "31176fd4fdc606d1fec11ace68e639ae538152a16e340b971ddbf2c4603db7c9",
+    "closed_ball.cpp": "258950fa0e482d2d4213b93d4666781b1bf349b5f3aa822eb77affdd9c9412b0",
+    "public_forms.py": "e8f91a19a83da3d673e9b95ad119e86bae7bad5ce2c6e101230496691e92c0a2"
+  },
+  "cap": 3474318,
+  "hnf_sha256": "8ebdb542772ce00e8e3d2d5dacb66199855b2c44e7ff5f54a6f9dc5d139d5be2",
+  "basis_sha256": "ebce2e805a82537f678e225a96702f84db8457a2585385fbf88a84242fecec46",
+  "preparation_receipt": "b60388bc55210b03509563b7acc4c17d2a9f1d6bcdc2bb4b059688dfb1d59468",
+  "paid_benchmark_cpu": 0.346772957,
+  "selection": "Check the previously archived SVP qualifier on rank 52, index 53, seed 64 using the same full original basis and the unchanged released complete-ball worker."
+}

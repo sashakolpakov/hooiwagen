@@ -2,7 +2,9 @@
 from collections import Counter
 from contextlib import closing
 import gzip
+from itertools import permutations
 import json
+from math import prod
 from pathlib import Path
 import re
 import sqlite3
@@ -117,6 +119,38 @@ def check_published_cases(kind, basis, q, shell, evidence):
         original.verify(source['word'], q)
 
 
+def check_rank_four_rotation_basis(basis, q, witness, shell, nodes):
+    """Verify the supplied four-dimensional basis and exclude other shortest vectors."""
+    require((basis.rank, basis.index) == (4, 8), 'expected a rank-four conductor-eight input')
+    record = find_record(nodes, format='hooiwagen.archived-rank4-native-shell.v1',
+                         hnf_sha=basis.sha, rank=4, index=8, seed=basis.seed,
+                         minimum_q=q, complete=True, terminal_status=0)
+    rotations = [tuple(witness)]
+    for _ in range(3):
+        w = rotations[-1]
+        rotations.append((-w[-1], *w[:-1]))
+    signed = set(rotations) | {tuple(-x for x in w) for w in rotations}
+    require(len(signed) == 8 and signed == set(map(tuple, shell)), 'rotation shell mismatch')
+    native = record['native_output']
+    require(matches(native, minimum=q, mu=q) and all(
+        sorted(words) == sorted(shell) for words in (native['signed_shell'], record['signed_shell'])
+    ), 'native signed return differs from the manifest')
+
+    # Membership and norms are checked against the original HNF by the importer.
+    # Equal covolumes then certify that the rotations span the entire input.
+    det = 0
+    for order in permutations(range(4)):
+        inversions = sum(a > b for i, a in enumerate(order) for b in order[i+1:])
+        det += (-1)**inversions * prod(row[j] for row, j in zip(rotations, order))
+    require(abs(det) == basis.column[0], 'rotations do not span the original HNF')
+    # A coefficient vector other than zero or a signed unit has squared norm
+    # at least two. Gershgorin's bound must put every such vector strictly above q.
+    for i, row in enumerate(rotations):
+        radius = sum(abs(sum(a*b for a, b in zip(row, other)))
+                     for j, other in enumerate(rotations) if j != i)
+        require(2*(q-radius) > q, 'rotation Gram bound does not certify this first shell')
+
+
 def check_receipt(kind, basis, q, witness, shell, nodes, unwrapped_hashes, evidence):
     """Read the archived proof's own completion fields separately from the manifest."""
     sha, count = basis.sha, len(shell)
@@ -177,6 +211,8 @@ def check_receipt(kind, basis, q, witness, shell, nodes, unwrapped_hashes, evide
         require(record['cap'] >= q and min(record['nodes'], record['leaves']) > 0 and record['one'] in shell
                 and record['all_sha256'] == digest(dump(sorted(shell)).encode()), 'control shell mismatch')
         require(record['reduced_basis_sha256'] in unwrapped_hashes, 'missing authenticated control basis')
+    elif kind == 'rank_four_rotation_basis':
+        check_rank_four_rotation_basis(basis, q, witness, shell, nodes)
     elif kind == 'streamed_reference_ball':
         record = find_record(nodes, hnf_sha=sha, n=basis.rank, seed=basis.seed, mu=q, signed_count=count,
                              nonzero_below=0)
