@@ -2298,3 +2298,18 @@ Independent replay checked 118 signed observations and
 all 57 callbacks through the literal phase recurrence.
 The observed witness remains above the Approx cutoff.
 [First carry and accepted checkpoint](../../../evidence/a976ed0a64dc2d444a003c06a1f4169b625b0e4dbaaf536b4635351f827d9a97.gz) · [Completed carry](../../../evidence/cd242053e461150d28b0ba74a7713607af229f8e80d26ddb4d2d90bf4303d5a3.gz) · [Physical run and exact replay](../../../evidence/cafd89ceae45c74fb580e796e59d61800d39143524582b30eebdb0410dfbd62c.gz)
+
+### Determinant-selected fresh rank-82 inputs
+
+Twelve of 64 predeclared original seeds were selected by
+their smallest exact HNF moduli. Seed 139 returned squared
+norm 5,852,844 and displayed length 2,419. The phase-11
+readout of a width-72 callback carries HNF coefficient
++635. Its own SVP cutoff is 5,840,660, so the signed
+result belongs in Approx-SVP. The cold case used 52.41
+CPU seconds and 52.22 seconds elapsed, with input
+selection and independent replay recorded separately.
+The displayed public leader is 2,460 on a different
+original input. This result improves the earlier pending
+squared norm of 5,914,819 for this dimension.
+[Seed-139 signed return and exact phase replay](../../../evidence/8cb1203f7233ed6cee51d254fae78745178e4705fd8f08f8e2b1401168024c07.gz)
