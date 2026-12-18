@@ -227,9 +227,8 @@ as emitted and 338,906,332 at its best origin, in 581.46 CPU seconds from
 the organizer basis. Christopher Smith's listed word scores 553,118,577
 as submitted and 552,357,480 at its best origin. The origin-matched
 decrease is 38.64\% in squared length. Smith reported eight seconds.
-At rank 60, conductor 61, our 23.65-CPU-second search from the organizer
-basis proved the exact squared minimum 4,363,319. A rotation of Smith's
-listed 4,434,614 attains that minimum.
+At rank 60, conductor 61, a rotation of Smith's listed word of squared
+length 4,434,614 attains the certified minimum of 4,363,319.
 \href{https://github.com/sashakolpakov/hooiwagen/blob/main/code/experiments/coefficient-prime-panels/darmstadt/benchmarks/standings/README.md}{Dated standings and original-coordinate comparison.}
 
 At rank four, the SVP Hall of Fame cutoff is unattainable for every
@@ -958,39 +957,42 @@ above by the original squared length. If a second form has cyclic
 average at most the original form, every through-cap word has an
 orientation passing both tests. Expanding every surviving rotation
 and repricing in the original metric recovers the full shell.
-At rank 58 the seed-zero ideals of conductors 59 and 118 have squared
-minimum 4,335,848. These shells and the two at rank 60 (conductors
-61 and 122) each consist of two signs. A signed
-coordinate permutation identifies the two inputs within each rank.
-The conductor-61 search found its vector from the organizer basis and
-certified it in 23.65 CPU seconds. Starting from the same reduced basis
-and cap, our two search forms and complete enumeration cost 20.42 CPU seconds.
-The ordinary fixed-radius counter in \texttt{fplll} 5.5.0 and both
-PARI/GP 2.17.4 \texttt{qfminim} modes each reached 120 CPU seconds
-before completion. At squared cap 2,000,000 the second test cut visits from 22,177,556 to 179,000.
-At rank 60, conductor 93, seed 22, a complete search from a stock-prepared
-basis and supplied cap certified a squared minimum of 3,878,118 in
-990.65 worker CPU seconds. Only a vector and its negative attained it.
-At rank 54 on seed zero the conductors 81 and 162 have different squared minima,
-3,750,700 and 3,765,423, each again attained by just two signs.
+At rank 58 (conductors 59 and 118) and at rank 60 (61 and 122), a signed
+coordinate permutation identifies the two seed-zero ideals within each rank.
+Each first shell has two signs. At rank 58 the squared minimum is 4,335,848.
+At conductor 61, \texttt{flatter} and \texttt{fplll} reduced the organizer
+basis and a BGJ1 sieve found the witness. Acquisition and certification
+cost 23.65 CPU seconds. From the same reduced basis and cap, the two
+forms and full enumeration cost 20.42 CPU seconds. The fixed-radius
+counter in \texttt{fplll} 5.5.0 and both PARI/GP 2.17.4 \texttt{qfminim}
+modes each reached the 120-CPU-second limit. At squared cap 2,000,000
+the second test cut visits from 22,177,556 to 179,000.
+On rank 60, conductor 93, seed 22, a stock-prepared basis and supplied
+cap gave exactly two minimizers at 3,878,118 in 990.65 worker CPU seconds.
+At rank 54 on seed zero, conductors 81 and 162 have squared minima
+3,750,700 and 3,765,423, each attained by two signs. Jean-Christophe
+Deneuville's 2015 SVP entry attains the former.
 \href{https://github.com/sashakolpakov/hooiwagen/blob/main/code/experiments/coefficient-prime-panels/darmstadt/benchmarks/non-dyadic/README.md}{Six organizer files, signed words and complete replay.}
-On 16 fresh conductor-81 seeds, stock \texttt{fplll} proved 13 minima
-and reached its 65-CPU-second limit on three. Seed eight's squared minimum
-was 3,612,681 (rounded length 1,901, below the listed rank-54 SVP score
-of 1,937 on 17 December). Including input generation, the stock sieve
-found that witness in 1.19 CPU seconds and a separate run proved it minimal
-in 50.87 CPU seconds. Including the seven preceding seeds, the respective
-costs were 12.06 and 349.92 CPU seconds. A Hooiwagen run selected after
-earlier trials recovered the same squared length in 3.56 CPU seconds,
-including preparation, before reaching its visit limit.
+Stock \texttt{fplll} proved 13 of 16 fresh conductor-81 minima and hit
+its 65-CPU-second limit on three. Seed eight's squared minimum 3,612,681
+gives a rounded length of 1,901 against the 17 December rank-54 SVP leader's 1,937.
+With input generation, the stock sieve found the witness in 1.19 CPU
+seconds and a separate proof took 50.87. Including the first seven seeds
+raised those costs to 12.06 and 349.92 CPU seconds, respectively.
+A Hooiwagen run chosen after earlier trials recovered that squared length in
+3.56 CPU seconds including preparation, then reached its visit limit.
 
-Against the 18 December 2026 standings (06:33 UTC), the \href{https://github.com/sashakolpakov/hooiwagen/blob/e4829b83aa877169f2932f13cbc60076aec35b3c/code/experiments/coefficient-prime-panels/darmstadt/submissions/WHOLE-LIST.md}{69 unsubmitted Hooiwagen-only entries}
-would replace seven SVP leaders on different inputs at the same rank and fill
-three vacancies. In Approx-SVP the counts were 20 and 39. Kolpakov already
-led that hall at ranks 128, 256 and 512.
-The \href{https://github.com/sashakolpakov/hooiwagen/tree/e4829b83aa877169f2932f13cbc60076aec35b3c/code/experiments/coefficient-prime-panels/darmstadt/submissions/certified-minima}{82 minimum certificates} cover 80 inputs, 25 with minima
-above the SVP cutoff. Seven SVP selections attain certified minima on their
-inputs (ranks 52, 54, 56, 58, 60, 66 and 70).
+Against the standings captured on 18 December 2026 at 06:33 UTC, the
+\href{https://github.com/sashakolpakov/hooiwagen/blob/3643cf817541a69fd38a334978a4b1e73cf3c0d4/code/experiments/coefficient-prime-panels/darmstadt/submissions/WHOLE-LIST.md}{70 unsubmitted Hooiwagen-only entries}
+would replace seven SVP leaders on different inputs of the same rank and fill
+three vacancies. In Approx-SVP they would replace 21 leaders and fill
+39 vacancies. Kolpakov already led Approx-SVP at ranks 128, 256 and 512.
+The \href{https://github.com/sashakolpakov/hooiwagen/tree/3643cf817541a69fd38a334978a4b1e73cf3c0d4/code/experiments/coefficient-prime-panels/darmstadt/submissions/certified-minima}{85 minimum certificates}
+cover 83 inputs, 25 with minima above the SVP cutoff. Seven of the ten
+SVP selections attain certified minima (ranks 52, 54, 56, 58, 60, 66
+and 70). On another rank-56 input (conductor 116, seed three), exactly
+two opposite vectors attain the squared minimum 4,060,060, below the
+SVP cutoff of 4,061,215.
 
 For a general conductor, the same orbit can be priced using polynomial
 multiplication. Write $C(z)=z^n\Phi_m(1/z)=\sum_{j=0}^n c_jz^j$,
