@@ -1,0 +1,27 @@
+{
+  "fixture": [
+    52,
+    53,
+    59
+  ],
+  "hnf_sha256": "efead20f1c13811f071372897c9889cf09774ead894b374b51df033cd5c9ebad",
+  "cap": 3799177,
+  "visit_limit": 2000000000,
+  "wall_allowance": 175,
+  "organizer_svp_q_max": 3795792,
+  "witness_t0": 19,
+  "witness_sha256": "7df0ba317981e2046e7ee8a4554dfa3963486328ba5981e31d6b5a5792e4beff",
+  "basis_sha256": "050a6eb3c84c1a8abfbce45ce71af64b4d7d08b1c0e2693ff48a45f8b4f41fac",
+  "original_row_memberships": 52,
+  "verified_determinant_equals_hnf": true,
+  "source_receipt_sha256": "9667e9b3de1abe6e478fe502f0df6f1592fdc56c61256d04a9f094dcb4e6da1d",
+  "geometry_sha256": "23940878732e777f72845a6fa23d48216e27ac3ae0da3d547979794b2131717e",
+  "native_source_sha256": "ea033bfbaa587cacfd8be1d2b11f242c5196699af4ffd9de5446beb2d00336e9",
+  "descriptor_sha256": "d09c420d6d49369f12e1ac4d4eb36560209cfc029d938eb6ca96145e03d0c4a4",
+  "cursor_sha256": "c7b4ea6821495a8eb0ebc912a385717bcbc0fde124e8f92195d96e25455db0af",
+  "prices_sha256": "c00d65cab43973a5169d7bbde488397e5feac220e48181c2857a7aee957056de",
+  "volume_proxy": 1153008737,
+  "rigorous_antipodal_visit_upper": 58023543616,
+  "separately_paid_acquisition_cpu": 0.352193712,
+  "separately_paid_acquisition_wall": 0.4229104969999753
+}

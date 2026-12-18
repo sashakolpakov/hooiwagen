@@ -5,6 +5,7 @@ from collections import Counter
 from contextlib import closing, contextmanager
 from datetime import datetime
 import fcntl
+import filecmp
 import gzip
 import json
 from math import isqrt
@@ -413,7 +414,10 @@ def make_database(home,rows,events,postings,captures,review,project_entrants):
             db.commit()
         finally:
             db.close()
-        atomic(home/DATABASE,Path(name).read_bytes())
+        database_path = home / DATABASE
+        if not database_path.exists() or not filecmp.cmp(name, database_path, shallow=False):
+            os.chmod(name, 0o644)
+            os.replace(name, database_path)
         atomic(home/'LOCAL-STANDINGS.csv', local)
         atomic(home/'HOOIWAGEN-ENTRIES.csv', method_entries)
         atomic(home/'STRICT-CAMPAIGN.csv', strict_entries)

@@ -2448,6 +2448,33 @@ phases reproduced the existing 6,136,174 grade.
 Every returned vector was above both strict targets.
 [Exact suffix catalog, phase verification and clocks](../../../evidence/61563372b68160914438a3e57e20e4d111d37dd97d3f4885425c024b21f27d24.gz)
 
+The native version realized the wider 40-row head
+on the same basis and donor bank. Independent
+reconstruction of all 97,552 formal proposals gave
+47,057 admissible tail signatures. Every signature
+closed in 567,435,975 visits and 39.69 native CPU
+seconds. The 493,038 exact physical phase grades
+again gave 6,136,174. The rounded integer form's
+volume proxy was 574.16 million visits, 1.17%
+above observed. The exact Schur-projection proxy
+was 150.17 million. Pricing future runs on the form
+actually enumerated reflects the extra volume from
+integer rounding of the lower form.
+[Native lower-form replay, exact readback and times](../../../evidence/59d17bae34dc08af53656e4ad313b20c79d30137250f2d14bc27022945412223.gz)
+
+The 42-row extension projected the same donor
+recipes and recovered each feasible pair of newly
+free coefficients by exact two-dimensional
+enumeration. Independent scope regeneration
+matched 326,927 new 40-row suffixes and 47,057
+inherited ones. The native search visited only
+the new suffixes. It completed in 1,415,958,408
+visits, 0.273% above forecast, and 103.59 CPU
+seconds. The shortest new phase had squared norm
+9,826,569. The 6,136,174 incumbent lies in the
+previously searched family.
+[Exact scope expansion, closure and measured clocks](../../../evidence/bd229af7e7f0ae5c4b7988059059e8d56bfd5f3bee2425a1a2fe17d97f4c22a0.gz)
+
 The next 84 / 258 roster selected eight distinct
 moduli from 48 fresh seed labels and completed all
 80 scheduled tours in 707.71 summed CPU seconds.
@@ -2658,6 +2685,23 @@ physical search on the same input. The earlier
 vector also had a smaller projected norm.
 [Exact packet map, measured search and signed replay](../../../evidence/be3ec819ee5700bf4e865812b8951ac2e859b718f73ad7dcd378e963e880cda2.gz)
 
+A fresh 96 / 312 / 217 input completed its
+determinant-P Eisenstein carry and eight physical
+tours. Exact readback checked 47 callbacks and
+216,996 phase grades. The squared norm 9,521,036
+is 0.20% below the earlier index-312 seed-zero
+result. The strict dimension target is 7,025,150.
+[Exact carry and signed readback](../../../evidence/d23d065e0d0b9f50c0f747883bd1afd7edc0c2e6af8b18f121778da0362e3113.gz)
+
+On 100 / 101 / 78, a single integer exchange
+retained the earlier transient vector in a full
+determinant-P basis. All four width-96 and
+width-100 tours used 203.21 CPU seconds including
+the wrapper. The exact replay of 131,805 phase
+grades attained the existing 10,439,282. The
+strict Approx target is 8,835,756.
+[Integer exchange, signed replay and timing](../../../evidence/d6ca493e29d3051ae48538902fde526649726b9f182beab800515420dcb06207.gz)
+
 On fresh 104 / 318 / 34, the Eisenstein CRT carry
 reached a full determinant-\(P\) basis in 9.10 CPU
 seconds. The physical search used 217.34 CPU seconds
@@ -2686,3 +2730,124 @@ grade improved from 232,180,997 to 231,454,037 in
 175.70-CPU-second warm run retained that word.
 The strict Approx target is 129,834,630.
 [Verified phase exchange, signed vector and timing](../../../evidence/718da2d585f1a2f8a6bf8c75022229a5a1305f7f137e125d8f0a350923c35da4.gz)
+
+On fresh 184 / 470 / 24, the exact degree-four
+chart and precision carry verified all 184
+organizer rows in 11.57 CPU seconds. The physical
+run used 410.24 CPU seconds and reached the
+wall limit during width 86, after two tours
+each at widths 54 and 70 and one at width 86.
+The signed squared norm 154,990,006 arose in
+the second width-86 tour. Exact readback checked
+60 callbacks and 1,065,960 phase grades. The
+strict replacement target is 52,831,092.
+[Original basis, signed result and timings](../../../evidence/48241a36eb9e5473516df44721fa5c189a7499f72f6afb653885988a7c772bdc.gz)
+
+On 624 / 785 / 0, the quartic construction
+preserved a 384-coordinate section with an
+existence ceiling of 284,946,123,949. The
+organizer Approx cutoff is 407,406,938,305.
+The three physical widths used 224.42 CPU
+seconds and attained 3,550,283,091,685,218.
+[Section certificate, signed phase and measured search](../../../evidence/155668fc5a6ce4f01496f08a13b6b4c95eabe623aaf748a4a83e0112ea71f42e.gz)
+
+On 648 / 981 / 0, an exact Eisenstein carry
+preserved a 396-coordinate section with an
+existence ceiling of 344,734,283,841 through
+the organizer Approx cutoff 440,249,414,764.
+After 750.83 CPU seconds of carry, the
+three physical widths used 203.56 CPU
+seconds and attained 4,204,651,328,176,692.
+[Section certificate, signed phase and measured search](../../../evidence/ddfbaf0aa86640dbb0c4564fb0e71fbc17f5703736f119adf4e920b9386c30bf.gz)
+
+On 204 / 618 / 47, the authenticated fresh
+Eisenstein chart and full carry took 44.23 CPU
+seconds. The physical wrapper used 453.68 CPU
+seconds for two completed widths and the guarded
+width-76 stage, with 88 signed callbacks and
+846,660 exact phase grades. The squared norm
+325,655,469 clears the organizer Approx cutoff.
+The strict dimension target is 129,834,630.
+[Exact full-frame carry and signed search](../../../evidence/033e0f0adff48c6583f4d423ece689ef318036297a645e972905cbee01daf4b9.gz)
+
+On the paid 448 / 449 / 0 width-144 frame,
+32 independent rotated directions extend the
+rank-256 section to a primitive rank-288 section.
+The corresponding squared existence ceiling
+changes from 25,448,785,627 to 56,085,486,981.
+Both values are below the organizer cutoff
+210,287,901,037. The smallest exact floor of
+the 32 new centered projected pivots is
+266,175,898,149. For any tuple using a new
+direction, the last such coefficient is a
+nonzero integer and its pivot alone exceeds the
+cutoff. The centered lower bound holds in every
+phase. Saturation contributes zero additional
+classes. Thus a search at the cutoff can stay in
+the earlier section on this enlargement.
+[Exact pivot and primitivity checks](../../../evidence/556a33dfb6acdc5935d993b6f12ca214d672553be34f341fc1b5b6908c98f55f.gz)
+
+### Rank 82 SVP replacement by early quality screening
+
+Eight fresh conductor-83 inputs received the same
+centered widths 42 and 54. The exact readback then
+selected two original full bases by squared score
+relative to the strict target. Seed 313 placed first
+by observed quality and third by determinant.
+Seed 309 had the smallest determinant.
+
+On 82 / 83 / 313, the second-stage width-76
+callback reached squared norm 5,643,104, displayed
+2,376. The listed result has squared norm 5,689,547
+and display 2,385 on a different seed. The new
+input's organizer SVP cutoff is 5,882,283. Exact
+reconstruction from the native checkpoint confirms
+phase 14 and first HNF coefficient minus 231.
+The callback arrived 6.49 native CPU seconds into
+width 76, after 27.16 native CPU seconds at width
+66 and an eight-case screen with 91.61 CPU seconds
+including its exact selection.
+
+The whole stock-free study used 294.03 CPU seconds
+and 293.12 seconds elapsed, including both retained
+continuations. Verification checked 467 signed
+callbacks, 139 complete basis occurrences, and
+984,795 exact phase grades. Seed 313 was the only
+input to clear the strict SVP target. The rank-82
+squared minimum on that input remains uncertified.
+[Original input, signed acquisition and measured clocks](../../../evidence/27b804295424bef47325cc6400d709674a10d847353b49a53fe3d2384368df6d.gz)
+
+A complete cursor traversal on 52 / 53 / 138
+certified squared minimum 3,441,717 with exactly
+two opposite shortest words. The earlier Hooiwagen
+witness on the same input had squared norm
+3,519,997. The kernel used 388,679,867 visits
+in 20.53 CPU seconds. The proof and all signed
+leaves refer to the original full determinant-P
+basis.
+[Full original search timing](../../../evidence/d01d9d0825b460277377ea787e3cb709e2f74aaffad103992f68beb1d11e7cf5.gz)
+
+On 52 / 53 / 59, the earlier signed squared norm
+3,799,177 was 3,385 above the organizer SVP
+cutoff. A complete Hooiwagen traversal found six
+opposite pairs inside that cutoff and certified
+the full original minimum of 3,776,240. The two
+shortest signs have first HNF coefficient plus or
+minus 642. The full native run took 61.32 CPU
+seconds and visited 1,153,021,011 nodes.
+[Original closed-ball timing](../../../evidence/3a736cdcf54e4767a46032736df27b8d6beef647325ff8c5ed657a69c95428b3.gz)
+
+On 110 / 121 / 1, subtracting the eleven
+residue-class means gives an integral embedding
+scaled by 11 and preserves the rotation-invariant
+primitive norm. The independent decoder recovers
+each original coefficient from its difference
+with the omitted coordinate in that class.
+Both metrics began with the same verified paid
+width-94 frame. Their matched width-104 tours
+used 29.34 and 29.27 native CPU seconds. The
+ordinary and primitive metrics' best new orbits
+had squared norms 15,981,665 and 14,928,524.
+Both retained the prior squared norm 13,385,517.
+[Ordinary metric](../../../evidence/def34ab93d447f05ca255439e0323cb3977806ee7f1b7419510ec163489cb492.gz) ·
+[Primitive metric and inverse](../../../evidence/f9d11500994eee143fd08cf6b16e08fbc71e23405678abc86d5f1f963119b9ed.gz)
