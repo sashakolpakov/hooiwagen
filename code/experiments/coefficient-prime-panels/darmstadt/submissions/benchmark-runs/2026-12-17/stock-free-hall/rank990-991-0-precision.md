@@ -265,3 +265,20 @@ a reduction whose final row fits within the original storage limit.
 [Verified guard checkpoint](../../../evidence/c9a9562ccbd1c5c721c77ef4bfeeed1c411b7625dde6f4adcfd105efccdbbce0.gz) ·
 [Exact size-reduction calculation](../../../evidence/39ee3fecf82b948fc8cdc6e5fc4301e55c32567d258581d3bcd4ee4f221800b2.gz) ·
 [Elementary row-change check](../../../evidence/7e16a5440cceffb6915aa54f1e02504eaad2dd9810d3547474161c0188bcb0ad.gz)
+
+Restarting at exponent 568 after the single-row repair hit the
+same coefficient limit at row 16 after 1,865 swaps. The native
+restart used 157.14 CPU seconds. A separate exact repair on the first
+48 rows eliminated all 803 size and 17 Lovász violations for this
+weight. The largest weighted coefficient fell from 757 to 191 bits.
+The kernel used 36.66 CPU seconds and made 34,692 swaps and 172,801
+size reductions. The full repair with exact readback took 39.38 CPU
+seconds on the paid source frame. The integral head transform has
+determinant one and reconstructs every repaired physical coefficient.
+The last 556 rows remain byte-identical. This verifies reduction on
+the repaired head and preserves the full 604-coordinate lattice.
+[Single-row restart](../../../evidence/41d52f7cc24b370517c3192511e59eaa4600a30b277782558d3ebea0f88094bb.gz) ·
+[Exact head repair](../../../evidence/b8b32068b59bdb159884ce7570b625acdca2f2106b8943506e291f5715f2089a.gz) ·
+[Integer transform](../../../evidence/c35fd54bcd4d7cd993770afe4ef07bb52148c970c7ab0df68edc50dd43004df7.gz) ·
+[Repaired rows](../../../evidence/c2281dff2d10d0a6c3670d606e56b8d8f5038cf81a1b9b4e2ba2365f0ad048dc.gz) ·
+[Repair driver](../../../evidence/d18a8fa9813a7d6eda730cde0ef1e2a8cb50d2f094b4e874a62c6ae6b98bec28.gz)

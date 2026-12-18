@@ -2,7 +2,7 @@
 
 [End-to-end Hooiwagen queue](STRICT-CAMPAIGN.csv) · [Historical method comparisons](HOOIWAGEN-ENTRIES.csv) · [Whole-list assessment](WHOLE-LIST.md) · [Every posting](ALL-POSTINGS.csv) · [Vacancies and replacements](HALL-DIMENSIONS.csv)
 
-6905 distinct signed vectors on 571 organizer inputs. 1125 public organizer posting observations across 3 archived snapshots. 0 manual submission status events recorded.
+6908 distinct signed vectors on 572 organizer inputs. 1125 public organizer posting observations across 3 archived snapshots. 0 manual submission status events recorded.
 
 ## End-to-end Hooiwagen Approx-SVP package
 
@@ -68,7 +68,7 @@
 
 ## Historical entries with designated halls
 
-527 signed entries with a target hall and source attribution.
+530 signed entries with a target hall and source attribution.
 
 | Target hall | Rank | Index | Seed | Squared length | Attribution | Signed vector |
 |---|---:|---:|---:|---:|---|---|
@@ -307,6 +307,7 @@
 | Approx-SVP | 160 | 660 | 0 | 62,430,749 | Hooiwagen [Source](https://www.latticechallenge.org/ideallattice-challenge/download/ideallatticedim160.zip) | [Vector](vectors/660-0/62430749-a187c635601ee749.txt) |
 | Approx-SVP | 166 | 167 | 0 | 54,858,977 | Hooiwagen [Source](https://www.latticechallenge.org/ideallattice-challenge/download/ideallatticedim166.zip) | [Vector](vectors/167-0/54858977-bca9c1a166725d03.txt) |
 | Approx-SVP | 184 | 470 | 0 | 52,364,416 | Public source: Jean-Christophe Deneuville. Transformation: Hooiwagen. [Source](https://www.latticechallenge.org/ideallattice-challenge/solution.php?id=137&filename=alphasvphalloffame.txt) | [Vector](vectors/470-0/52364416-82bf37dd3d5ad41f.txt) |
+| Approx-SVP | 192 | 576 | 0 | 293,059,590 | Hooiwagen [Source](https://www.latticechallenge.org/ideallattice-challenge/download/ideallatticedim192.zip) | [Vector](vectors/576-0/293059590-e4e7c62ac0f1b1ce.txt) |
 | Approx-SVP | 196 | 197 | 0 | 923,913,871 | Hooiwagen project. Stock reduction supplied input rows. Hooiwagen selected a shorter cyclotomic representative. [Source](https://www.latticechallenge.org/ideallattice-challenge/download/ideallatticedim196.zip) | [Vector](vectors/197-0/923913871-794119b09041c612.txt) |
 | Approx-SVP | 198 | 199 | 0 | 986,526,596 | Hooiwagen project. Stock reduction supplied input rows. Hooiwagen selected a shorter cyclotomic representative. [Source](https://www.latticechallenge.org/ideallattice-challenge/download/ideallatticedim198.zip) | [Vector](vectors/199-0/986526596-1ad8649a170aa032.txt) |
 | Approx-SVP | 200 | 606 | 0 | 77,229,695 | Public source: Jean-Christophe Deneuville. Transformation: Hooiwagen. [Source](https://www.latticechallenge.org/ideallattice-challenge/solution.php?id=123&filename=alphasvphalloffame.txt) | [Vector](vectors/606-0/77229695-1a705b57a0c4e118.txt) |
@@ -391,6 +392,8 @@
 | Approx-SVP | 288 | 1260 | 0 | 18,653,033,468 | Hooiwagen [Source](https://www.latticechallenge.org/ideallattice-challenge/download/ideallatticedim288.zip) | [Vector](vectors/1260-0/18653033468-506f46c235116ff0.txt) |
 | Approx-SVP | 292 | 586 | 0 | 18,174,965,823 | Hooiwagen [Source](https://www.latticechallenge.org/ideallattice-challenge/download/ideallatticedim292.zip) | [Vector](vectors/586-0/18174965823-11f013d2b28fbd15.txt) |
 | Approx-SVP | 292 | 586 | 0 | 18,162,845,882 | Hooiwagen [Source](https://www.latticechallenge.org/ideallattice-challenge/download/ideallatticedim292.zip) | [Vector](vectors/586-0/18162845882-8e7db8c28490bd75.txt) |
+| Approx-SVP | 300 | 341 | 0 | 3,174,810,301 | Hooiwagen [Source](https://github.com/sashakolpakov/hooiwagen) | [Vector](vectors/341-0/3174810301-46ac1cbd34107e60.txt) |
+| Approx-SVP | 300 | 341 | 0 | 3,325,408,701 | Hooiwagen [Source](https://github.com/sashakolpakov/hooiwagen) | [Vector](vectors/341-0/3325408701-d49aa175ea4c476b.txt) |
 | Approx-SVP | 300 | 453 | 0 | 27,832,939,166 | Hooiwagen [Source](https://www.latticechallenge.org/ideallattice-challenge/download/ideallatticedim300.zip) | [Vector](vectors/453-0/27832939166-7bc9671c7ad6b4b0.txt) |
 | Approx-SVP | 300 | 453 | 0 | 27,629,351,035 | Hooiwagen [Source](https://www.latticechallenge.org/ideallattice-challenge/download/ideallatticedim300.zip) | [Vector](vectors/453-0/27629351035-5410eda5cfceb741.txt) |
 | Approx-SVP | 300 | 604 | 0 | 29,816,982,342 | Hooiwagen [Source](https://www.latticechallenge.org/ideallattice-challenge/download/ideallatticedim300.zip) | [Vector](vectors/604-0/29816982342-7012757cbb505dc3.txt) |
@@ -1017,6 +1020,7 @@ The shortest archived vector can be a credited reference or an above-cutoff rese
 | 180 | 558 | 0 | 1 | [45,395,784](vectors/558-0/45395784-4127e8922b3f505f.txt) | — |
 | 184 | 470 | 0 | 2 | [52,364,416](vectors/470-0/52364416-82bf37dd3d5ad41f.txt) | — |
 | 190 | 191 | 0 | 9 | [114,566,261](vectors/191-0/114566261-1b0ae42fef037089.txt) | [114,566,261](vectors/191-0/114566261-1b0ae42fef037089.txt) |
+| 192 | 576 | 0 | 1 | [293,059,590](vectors/576-0/293059590-e4e7c62ac0f1b1ce.txt) | — |
 | 192 | 840 | 0 | 1 | [61,479,385](vectors/840-0/61479385-695a1b3cabf3a2a4.txt) | — |
 | 196 | 197 | 0 | 1 | [923,913,871](vectors/197-0/923913871-794119b09041c612.txt) | [923,913,871](vectors/197-0/923913871-794119b09041c612.txt) |
 | 196 | 394 | 0 | 2 | [1,558,486,234](vectors/394-0/1558486234-1e6000d7361c95f1.txt) | [1,558,486,234](vectors/394-0/1558486234-1e6000d7361c95f1.txt) |
@@ -1098,7 +1102,7 @@ The shortest archived vector can be a credited reference or an above-cutoff rese
 | 292 | 586 | 0 | 2 | [18,162,845,882](vectors/586-0/18162845882-8e7db8c28490bd75.txt) | [18,162,845,882](vectors/586-0/18162845882-8e7db8c28490bd75.txt) |
 | 294 | 343 | 0 | 1 | [53,141,989,085](vectors/343-0/53141989085-59ceda3607d0711d.txt) | [53,141,989,085](vectors/343-0/53141989085-59ceda3607d0711d.txt) |
 | 296 | 447 | 0 | 1 | [66,628,498,659](vectors/447-0/66628498659-3b1f694242c91a63.txt) | [66,628,498,659](vectors/447-0/66628498659-3b1f694242c91a63.txt) |
-| 300 | 341 | 0 | 5 | [1,120,973,393](vectors/341-0/1120973393-db55035bcd25e6a3.txt) | — |
+| 300 | 341 | 0 | 7 | [1,120,973,393](vectors/341-0/1120973393-db55035bcd25e6a3.txt) | — |
 | 300 | 453 | 0 | 2 | [27,629,351,035](vectors/453-0/27629351035-5410eda5cfceb741.txt) | — |
 | 300 | 604 | 0 | 2 | [29,709,595,683](vectors/604-0/29709595683-22d26a4037a08dcf.txt) | — |
 | 300 | 682 | 0 | 2 | [32,939,620,219](vectors/682-0/32939620219-99ef3f8ecb3bf32a.txt) | — |

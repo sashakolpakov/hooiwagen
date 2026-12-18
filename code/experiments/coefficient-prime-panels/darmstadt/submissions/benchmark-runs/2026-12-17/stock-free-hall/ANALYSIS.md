@@ -432,6 +432,23 @@ worker and validation clocks.
 [Rank-408 acquisition chain](rank408-409-0-observed/verified.json) ·
 [All selected basis phases](rank408-409-0-observed/all-selected-basis-phase.json)
 
+On rank 300, index 341, seed zero, a width-88 search on the paid
+192-row frame improved the squared norm from 3,978,662,825 to
+3,174,810,301, a 20.20% reduction. The same-input replacement cap
+is 1,120,943,880. The best signed row appeared at window 39 of
+tour four after 366.27 native CPU seconds. The four tours used
+447.97 native CPU seconds in total and left a terminal grade of
+3,366,660,511. The exact scan of 850 retained phase recipes left the
+best intermediate grade unchanged. The prior source cost was 727.19
+CPU seconds. [Signed readback and complete timing](../../../evidence/99064f883b1ea03d6a8436418f3025e84c802ff6f6edac393f41367e5c90f6c7.gz)
+
+On rank 192, index 576, seed zero, the width-54, 74 and 90 stages
+improved the verified squared norm from 742,293,754 to 400,813,545 and
+then 293,059,590. The final phase is in the organizer's Approx band.
+It exceeds the posted rank-192 Approx leader by a factor of 4.77.
+The full chain from the organizer HNF used 1,401.36 CPU seconds.
+[Original-input receipt](../../../evidence/a1338044dad3b9fcde99a9103abd73e369a4ff95dff96497b14a97ce0c34d819.gz)
+
 ### Phase selection during a projected tour
 
 For prime conductor (p), pad a physical row to (p) symbols with
