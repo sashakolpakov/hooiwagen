@@ -2957,6 +2957,81 @@ Row norm and completed carry depth are distinct measures.
 · [Shift 340](../../../evidence/d4668bee0fca602d7f08b260853a10f3fcb54a9ffcd28e159866c613a8e64956.gz)
 · [Guard and two original checkpoints](../../../evidence/5bba51ea7b3094b2e10feeca7940356d9b611d55e3dc5c8b01a75b66b29f18a2.gz)
 
+A direct seven-shift look-ahead from the better rank-820
+checkpoint accepted shift 297, with all 500 original rows
+and the section determinant checked. Its shortest squared
+row was 749 bits. A separate exact row repair on the guarded
+path gave a 703-bit squared row and left 40 wide initial
+quotients, down from 42. The two arms cost 113.73 CPU seconds.
+The 686-bit row at shift 304 remains the best verified
+prepared grade, and shift 297 remains the furthest completed
+carry in this comparison.
+[Two exact branches and measured native and replay costs](../../../evidence/46f141d131ef410baa3424f01c38615cbad147305b05dba89df1afe71e203faa.gz)
+
+An exact relative Bézout certificate lets the shift-304
+packet enter the completed shift-297 basis by a determinant-one
+row change. All 500 original rows verify and the inserted row
+restores the 686-bit squared grade. On the unchanged shift-297
+truncation, the untouched, inserted in place, and front-inserted
+bases require 47, 48 and 69 wide initial quotient pairs,
+respectively. Their widest pairs need 65, 69 and 97 bits.
+Preserving the best physical row is compatible with the exact
+section. Both insertion orders exceed the native mantissa
+limit, and keeping the packet in place incurs fewer wide
+quotients.
+[Original packet transport and ordering charges](../../../evidence/6ea1ecbf9b9745e35d336450a303458fd911978d5f576c4633740f4548dba95d.gz)
+
+On 84 / 258 / 29, two successive one-row extensions
+of the closed rank-63 section reuse the corresponding zero
+stratum. Each includes all three positive coefficients of
+the newly added row. The rank-64 section closed in
+2,091,458,423 visits and 81.75 CPU seconds. Rank 65 closed
+in 3,479,668,667 visits and 136.02 CPU seconds. Neither
+contained a nonzero vector through 6,049,140. The price
+predictions differ from the measured counts by less than
+0.03% on both searches. These are exact proper-section
+exclusions on the named original basis.
+[Rank 64](../../../evidence/18d32824a0498bae827c55ede688ffc85ef1892054a92f4a5c9afd84828541f4.gz)
+· [Rank 65](../../../evidence/b9882b502c89b3d4fb0e7257fdfd6c8e828a235bf1289e72f82f32b88b2fa5e6.gz)
+
+The rank-66 extension closed another 5,766,412,596
+visits in 228.37 CPU seconds, with no nonzero word
+through the same target. Its section price was within
+0.05% of the measured visits. The incremental experiment
+checked only the three new positive strata, reusing the
+complete rank-65 proof when the added coefficient is zero.
+[Rank 66 extension](../../../evidence/b5cdb7f71fb19caa1b4121b55ab1ecae44187b4b7cea91f2441ba5eca7280ec0.gz)
+
+At rank 78, eight fresh conductor-79 inputs received the
+same stock-free width-40 and width-52 screen. Within this
+screened group, the determinant scale `P^(2/78)` varied by
+0.305%, while the best squared readbacks varied by 17.97%.
+The two highest determinants in the group gave the two
+best early words. Widening those two frames produced an
+Approx score of 2,377 on seed 431 against the public 2,378.
+The queued 2,375 remains shorter. The same orbit gave an
+SVP score of 2,326 against the public 2,206. The whole
+cohort used 213.84 CPU seconds, and all 79 phases of the
+reported word were verified.
+[Seed 431 readback](../../../evidence/143f0926ff5f4eed720a8c38cc4031a6e4a220314568fae78b6d87a669e6bdb1.gz)
+
+At rank 100 the eight new conductor-101 inputs had
+21.27% spread in early squared scores for 0.40% spread
+in determinant scale. The two continuations tested the
+prospective lowest determinant and the best measured
+early score at equal wall allowances. The lowest-
+determinant seed ended with squared norm 11,450,475,
+ahead of 11,891,977 for the early-score pick. It reached
+a later tour. Both missed the Approx replacement target
+8,835,756. Independent replay through two width-64 tours and
+one width-76 tour on each seed gives the same two grades.
+Both appeared by width 64. The matched prefixes used
+56,228,336 and 55,271,065 visits. The ranking therefore also
+reverses at an equal completed schedule on these two inputs.
+[Lowest determinant](../../../evidence/2a61acb3c595918d95876346b3bc9b68eb8ba060955be2f5c8100f9f9c5fc80c.gz)
+· [Early-score selection](../../../evidence/b061e20fa1d94f09540fc5ffbc0cbe144b0ecca233b499b2662bc843af1d4dcb.gz)
+· [Matched completed tours](../../../evidence/4ebf839ab57e182a6a87ea7171537fd887aa20b56a3f66fcaa97978fd722cbac.gz)
+
 On 110 / 121 / 1, subtracting the eleven
 residue-class means gives an integral embedding
 scaled by 11 and preserves the rotation-invariant

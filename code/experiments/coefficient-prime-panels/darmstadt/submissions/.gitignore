@@ -1,3 +1,5 @@
 .registry.lock
 __pycache__/
 *.sqlite.tmp
+*.sqlite.tmp-*
+.registry-build-*/

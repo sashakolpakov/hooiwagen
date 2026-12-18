@@ -66,6 +66,23 @@ class ArchiveTest(unittest.TestCase):
         with self.assertRaises(ValueError):
             registry.audit(self.home,before)
 
+    def test_failed_rebuild_cleans_scratch_files_and_keeps_published_database(self):
+        self.sync(self.doc)
+        registry.refresh(self.home)
+        published = self.home / registry.DATABASE
+        before = published.read_bytes()
+
+        def fail_during_build(db, *_):
+            scratch = Path(db.execute('PRAGMA database_list').fetchone()[2])
+            scratch.with_suffix('.leftover-journal').write_bytes(b'temporary transaction data')
+            raise OSError('simulated failed rebuild')
+
+        with patch('hall_assessment.add_assessment', side_effect=fail_during_build):
+            with self.assertRaisesRegex(OSError, 'simulated failed rebuild'):
+                registry.refresh(self.home)
+        self.assertEqual(published.read_bytes(), before)
+        self.assertEqual(list(self.home.glob('.registry-build-*')), [])
+
     def test_a_public_hall_match_requires_the_signed_vector(self):
         self.sync(self.doc,dict(self.doc,word=[2,-1]))
         raw = '[-2 1]\n'

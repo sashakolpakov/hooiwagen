@@ -323,8 +323,8 @@ def make_database(home,rows,events,postings,captures,review,project_entrants):
     from reader_intake import add_reader_intake
     from local_standings import add_local_standings
     from method_credit import classify_entries, method_candidates, write_method_credit
-    fd,name = tempfile.mkstemp(dir=home,suffix='.sqlite.tmp')
-    os.close(fd)
+    scratch = tempfile.TemporaryDirectory(dir=home, prefix='.registry-build-')
+    name = Path(scratch.name) / DATABASE
     try:
         db = sqlite3.connect(name)
         try:
@@ -430,7 +430,7 @@ def make_database(home,rows,events,postings,captures,review,project_entrants):
         atomic(home/'EXACT-LENGTH-TIES.csv', ties)
         atomic(home/'WHOLE-LIST.md', assessment)
     finally:
-        Path(name).unlink(missing_ok=True)
+        scratch.cleanup()
 
 
 def report(home,rows,selected,events,postings):
