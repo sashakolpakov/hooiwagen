@@ -231,16 +231,35 @@ At rank 60, conductor 61, a rotation of Smith's listed word of squared
 length 4,434,614 attains the certified minimum of 4,363,319.
 \href{https://github.com/sashakolpakov/hooiwagen/blob/main/code/experiments/coefficient-prime-panels/darmstadt/benchmarks/standings/README.md}{Dated standings and original-coordinate comparison.}
 
-At rank four, the SVP Hall of Fame cutoff is unattainable for every
-conductor-eight ideal \(I\) of determinant \(P\) in the coefficient basis.
-For nonzero \(w\in I\), the four signed rotations \(w,Xw,X^2w,X^3w\)
-are linearly independent because multiplication by \(w\) is invertible in
-\(\mathbb Q[X]/(X^4+1)\). They span a sublattice of \(I\), so its determinant
-is at least \(P\). Each rotation has length \(\lVert w\rVert_2\), giving
-\(P\leq\lVert w\rVert_2^4\) by Hadamard's inequality. The organizer's
-SVP rule requires length below
-\((1.05\,2^{1/4}/\sqrt{\pi})P^{1/4}<P^{1/4}\).
-\href{https://www.latticechallenge.org/ideallattice-challenge/index.php}{Organizer's length cutoffs.}
+\paragraph{An unattainable SVP cutoff in ranks two, four and six.}
+Let \(I\) be an integral ideal of index \(P\) in \(R=\Z[\zeta_m]\), with
+\(n=\varphi(m)\). For \(0\ne w\in I\), the index \([R:wR]=|N(w)|\)
+is a multiple of \(P\). In the power basis put \(q(w)=w^{\mathsf T}w\).
+For the Gram matrix \(G_m=(c_m(i-j))\) of Ramanujan sums,
+\(w^{\mathsf T}G_mw\) is the sum of squared embedding magnitudes.
+
+The conductors in ranks \(2,4,6\) are \(3,4,6\), \(5,8,10,12\),
+and \(7,9,14,18\), respectively. The prime-power factors of
+\(\varphi(m)^2/m\) give \(\varphi(m)^2/m\ge 1/2\), so checking
+\(m\le 2n^2\) suffices. For odd prime \(p\), \(G_p=p\,\mathrm{Id}-
+\mathbf{1}\mathbf{1}^{\mathsf T}\). Doubling an odd conductor conjugates
+its Gram by alternating signs. At \(m=4,8\) the Gram is
+\(n\,\mathrm{Id}\). At \(m=9,12,18\) its two-coordinate blocks have
+diagonal \(n\) and off-diagonal magnitude \(n/2\). Thus the largest
+eigenvalue is at most \(3n/2\) in every case, and AM--GM gives
+\[
+       P^{2/n}\le |N(w)|^{2/n}
+          \le \tfrac1n w^{\mathsf T}G_m w\le \tfrac32 q(w).
+\]
+The identity Gram at \(m=4,8\) gives the stronger bound
+\(q(w)\ge P^{2/n}\). In all three ranks the organizer's squared SVP
+threshold is \(\frac{441}{400\pi}((n/2)!)^{2/n}P^{2/n}\), strictly
+below \(\frac23 P^{2/n}\) by \(\pi>157/50\). The cutoff therefore
+admits no nonzero vector on these original ideals.
+\href{https://www.latticechallenge.org/ideallattice-challenge/index.php#participation}{Organizer's length cutoffs.}
+In a separate rank-ten audit, the certified minimum exceeded its own
+SVP cutoff on every one of 288 inputs at conductors \(11\) and \(22\).
+\href{https://github.com/sashakolpakov/hooiwagen/blob/94ae529e0e255da30e24c4ba3eae38b9d15ee12f/code/experiments/coefficient-prime-panels/darmstadt/submissions/benchmark-runs/2026-12-17/stock-free-hall/ANALYSIS.md#exact-cutoff-audit-on-288-rank-ten-inputs}{Closed-ball evidence for the sampled inputs.}
 
 For seed zero and cyclotomic index twice the rank, each complete-shell
 count includes both signs. Wall times are in seconds on an Apple M5.
@@ -795,6 +814,19 @@ one word per ball at \(B\). Certifying a chosen stride at that width
 and locating a new board word remain open.
 \href{https://github.com/sashakolpakov/hooiwagen/blob/main/code/experiments/coefficient-prime-panels/darmstadt/benchmarks/scalar512/README.md}{Cyclic presentations, interval proofs and recovery timings.}
 
+Lift the simple organizer root modulo \(P^k\). Evaluating an ideal
+word at the lift and dividing by \(P\) gives a label modulo \(P^{k-1}\).
+With evaluation as the first coordinate, multiplication by a difference
+of equally labeled words has a zero first row modulo \(P^k\). Thus
+\(P^k\) divides the norm of the difference. Quantitative norm bounds
+make one base-\(P\) digit injective on the whole Approx-SVP ball for
+\(320/425/0\), and on canonical signed-rotation representatives on
+both dyadic rank-512 inputs. Two digits are injective on the whole
+ball on both dyadic rank-1,024 inputs. A supplied label determines a
+translate of the kernel of determinant \(P^k\). Finding a useful
+label remains a separate search problem.
+\href{https://github.com/sashakolpakov/hooiwagen/blob/94ae529e0e255da30e24c4ba3eae38b9d15ee12f/code/experiments/coefficient-prime-panels/darmstadt/submissions/benchmark-runs/2026-12-17/stock-free-hall/ANALYSIS.md#L3941-L3961}{Organizer-root certificates on five original inputs.}
+
 The earlier mixed-packet words also give exact solutions in larger sections.
 Let $E$ be the degree-128 child field, and write the final word $p$
 as a vector of $s$ packets $p_l\in\mathcal O_E$. Consider the
@@ -982,16 +1014,18 @@ first seven seeds). Hooiwagen, configured after these trials, attained
 the same length in 3.56 CPU seconds including preparation before reaching
 its visit limit.
 
-At 11:04 UTC on 18 December 2026, \href{https://github.com/sashakolpakov/hooiwagen/blob/a2fdf78bb40f1ca21b163011b6e32b22d58509c0/code/experiments/coefficient-prime-panels/darmstadt/submissions/WHOLE-LIST.md}{69 unsubmitted Hooiwagen-only entries}
-would beat nine SVP leaders on different inputs and 21 Approx-SVP leaders,
-and fill 39 Approx-SVP vacancies. For 111 SVP postings,
-\href{https://github.com/sashakolpakov/hooiwagen/blob/aa32aeb491c23473303773720200a259b6269367/code/experiments/coefficient-prime-panels/darmstadt/submissions/entries.sqlite3}{same-input comparisons} gave 12 ties in squared length, three longer
-qualifiers and 96 postings without a qualifier. Kolpakov led Approx-SVP at
-ranks 128, 256 and 512. By 12:17 UTC, \href{https://github.com/sashakolpakov/hooiwagen/tree/689662b286f9d7c86cfcc223b04eda811f6bd86e/code/experiments/coefficient-prime-panels/darmstadt/submissions/certified-minima}{96 minimum certificates}
-covered 93 inputs. On 27 the minimum exceeds the SVP cutoff (15 in listed
-dimensions, 12 generator-only). Eight SVP selections attain full-input
-minima, including rank 64 (squared length 3,899,973, two signs). The
-rank-72 selection is proved shortest only in a \href{https://github.com/sashakolpakov/hooiwagen/blob/689662b286f9d7c86cfcc223b04eda811f6bd86e/code/experiments/coefficient-prime-panels/darmstadt/submissions/benchmark-runs/2026-12-17/stock-free-hall/ANALYSIS.md#L3110-L3121}{60-row section}.
+Against the public tables captured at 11:04 UTC on 18 December 2026,
+the \href{https://github.com/sashakolpakov/hooiwagen/blob/94ae529e0e255da30e24c4ba3eae38b9d15ee12f/code/experiments/coefficient-prime-panels/darmstadt/submissions/WHOLE-LIST.md}{listed-dimension review}
+contains 70 unsubmitted Hooiwagen-only candidates. Nine would replace
+SVP leaders on different inputs, 22 would replace Approx-SVP leaders,
+and 39 fill Approx-SVP vacancies. The comparison on identical SVP
+inputs is recorded separately in the
+\href{https://github.com/sashakolpakov/hooiwagen/blob/94ae529e0e255da30e24c4ba3eae38b9d15ee12f/code/experiments/coefficient-prime-panels/darmstadt/submissions/ALL-POSTINGS.csv}{posting audit}.
+Eight SVP selections attain certified full-input minima, including rank
+64 (squared length 3,899,973, two signs). The rank-72 selection is
+shortest in its \href{https://github.com/sashakolpakov/hooiwagen/blob/94ae529e0e255da30e24c4ba3eae38b9d15ee12f/code/experiments/coefficient-prime-panels/darmstadt/submissions/benchmark-runs/2026-12-17/stock-free-hall/ANALYSIS.md#L3138-L3148}{60-row section}.
+Its full-input minimum remains open.
+\href{https://github.com/sashakolpakov/hooiwagen/tree/94ae529e0e255da30e24c4ba3eae38b9d15ee12f/code/experiments/coefficient-prime-panels/darmstadt/submissions/certified-minima}{Full-input certificates.}
 
 For a general conductor, the same orbit can be priced using polynomial
 multiplication. Write $C(z)=z^n\Phi_m(1/z)=\sum_{j=0}^n c_jz^j$,
