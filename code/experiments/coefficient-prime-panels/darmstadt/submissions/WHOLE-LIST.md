@@ -13,7 +13,7 @@
 
 The earlier tally selected 21 candidates with a documented Hooiwagen stage. For 21 of those selections the producing run used stock in its acquisition chain. A different independently documented acquisition of the same vector can qualify on its own evidence. [Acquisition reviews](acquisition-reviews.tsv) · [Historical candidates and signed receipts](HOOIWAGEN-ENTRIES.csv)
 
-The earlier run inventory documented at least one Hooiwagen stage in 135 of 277 dimensions. It contained no project-method trial for the other 142. That coverage figure includes runs on prepared bases.
+The earlier run inventory documented at least one Hooiwagen stage in 136 of 277 dimensions. It contained no project-method trial for the other 141. That coverage figure includes runs on prepared bases.
 
 ## Direct runs on the organizer input
 
@@ -23,7 +23,7 @@ The unchanged phase reader has input receipts for 1,639 fixtures, including thos
 
 The download audit covers 1,396 seed-zero fixtures in 243 advertised dimensions. It made 1,303 additional calls and checked the input range of 713,477 other rows without invoking the reader on them. Previously exercised rows retain their original measurements. [Download audit](benchmark-runs/2026-12-17/literal-hnf-reader/catalog-summary.json)
 
-The stock-free acquisition archive records 1550 measured trials across 135 dimensions. These are separate from the original raw-reader failures. See the signed outputs, capped searches and preparation receipts in the [stock-free runs](benchmark-runs/2026-12-17/stock-free-hall/README.md).
+The stock-free acquisition archive records 1557 measured trials across 136 dimensions. These are separate from the original raw-reader failures. See the signed outputs, capped searches and preparation receipts in the [stock-free runs](benchmark-runs/2026-12-17/stock-free-hall/README.md).
 
 The separate closed-ball worker also stopped during preparation on rank/index/seed 52/53/0, 60/93/22. [Worker results](benchmark-runs/2026-12-17/literal-hnf-reader/closed-ball-check.json)
 

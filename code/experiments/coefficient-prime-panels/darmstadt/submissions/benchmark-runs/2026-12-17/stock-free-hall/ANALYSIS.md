@@ -1205,7 +1205,17 @@ in the fixed rational span. The grade remains above the organizer
 cutoff of 270,319,266,314.
 [Fixed-prefix readout and exact source replay](../../../evidence/befe38f594ab3b35a06036043dcd2519a4d6000565fbb47a3313e5748ebd1223.gz)
 
-### Complete shortest shell at rank 70
+### Complete shortest shells at ranks 66 and 70
+
+On the original rank-66, index-67, seed-75 input, the same centered
+two-form method certified squared minimum 4,220,393 and found exactly
+two signed shortest vectors, including the existing hall witness.
+The paid width-42 frame gave a two-form suffix-volume proxy of
+6.32 billion, compared with 1.30 trillion for the ordinary form on
+that frame. The two-form tree completed after 5,783,425,262 visits in
+185.62 native CPU seconds and 185.69 seconds elapsed. The original
+Hooiwagen acquisition took 0.693 CPU seconds on the same input.
+[Full signed proof and separated timings](../../../evidence/4224cf45adfcf64e0a610298b8db6c02a9c74a61d7634c9b3bc638ee307c7414.gz)
 
 On the original index-71, seed-66 input, Hooiwagen certified the
 squared minimum 4,141,429 and found exactly two shortest vectors,
