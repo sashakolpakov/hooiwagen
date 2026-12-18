@@ -1,0 +1,27 @@
+{
+  "rank": 56,
+  "index": 116,
+  "seed": 0,
+  "registry_commit": "58d39009f2a98bab3d2e6a58625f7039df3178e6",
+  "public_commit": "e31a9ace2e7bc9f2b3c089507ec502b96c4684a8",
+  "public_files": {
+    "closed_ball.cpp": "258950fa0e482d2d4213b93d4666781b1bf349b5f3aa822eb77affdd9c9412b0",
+    "count_panel.py": "31176fd4fdc606d1fec11ace68e639ae538152a16e340b971ddbf2c4603db7c9",
+    "public_forms.py": "e8f91a19a83da3d673e9b95ad119e86bae7bad5ce2c6e101230496691e92c0a2"
+  },
+  "cap": 4078768,
+  "organizer_svp_q_max": 4105479,
+  "hnf_sha256": "8c667744ba1e0346e3a0a0e0c1cbd08cc679bb90c6d9dfbf066485cde90c73a4",
+  "basis_sha256": "553eab6bbb8ffdea6ff7578ac9051f1b1a69daba6547b36b6fdf43b9a0563ae2",
+  "basis_source": "Last complete hash-pinned full frame, width-42/terminal.basis. The subsequent width-52 stage stopped on its qualifying signed vector.",
+  "literal_working_basis_entries": 3136,
+  "checked_basis_rows": 56,
+  "determinant_verified": true,
+  "preparation_receipt": "0d08b54bbba1013deb8fb91f718ba1953873b71a5aa4addcd3c81c7de45298f8",
+  "paid_benchmark_cpu": 0.794865427,
+  "paid_benchmark_wall": 0.7690340539993485,
+  "signed_witness_sha": "3dbfc713f9e58f477dd3a653f2d1aeeb3c9b2b234a981914210db3aaa4abdb67",
+  "signed_hnf_first_t0": -592,
+  "visit_budget": 10000000000,
+  "previous_certificate": null
+}
