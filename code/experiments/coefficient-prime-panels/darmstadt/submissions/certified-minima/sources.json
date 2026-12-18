@@ -23,6 +23,12 @@
     "payload_sha256": "00ec7d2ced26069507dbbac66d90f61951c4bf5fb2556e490ddf51f1154b47fd",
     "sha256": "00ec7d2ced26069507dbbac66d90f61951c4bf5fb2556e490ddf51f1154b47fd"
   },
+  "01201f854d11a70ae1135b9754bbcfd0f59b6d728aaded6931a5187a66040f25": {
+    "origin_path": "published-exact-56-87-21-attained/verified.json",
+    "path": "assets/01201f854d11a70ae1135b9754bbcfd0f59b6d728aaded6931a5187a66040f25.json",
+    "payload_sha256": "01201f854d11a70ae1135b9754bbcfd0f59b6d728aaded6931a5187a66040f25",
+    "sha256": "01201f854d11a70ae1135b9754bbcfd0f59b6d728aaded6931a5187a66040f25"
+  },
   "01c7c4635c41e544a0a011670de724aab5944950a4e45cd0def9ea7903ac3632": {
     "current_repo_path": "code/experiments/coefficient-prime-panels/darmstadt/submissions/inputs/02e25e934585d44448314507ff6a3d016a0c23d86457d80b9564b0988c140999.hnf.gz",
     "origin_path": "hooiwagen-benchmarks/code/experiments/coefficient-prime-panels/darmstadt/submissions/inputs/02e25e934585d44448314507ff6a3d016a0c23d86457d80b9564b0988c140999.hnf.gz",
@@ -35,6 +41,12 @@
     "path": "assets/01dd667815097e1edea5d5f364a99edfaccd70a26c98b2bbe616f8e53de2c480.txt",
     "payload_sha256": "01dd667815097e1edea5d5f364a99edfaccd70a26c98b2bbe616f8e53de2c480",
     "sha256": "01dd667815097e1edea5d5f364a99edfaccd70a26c98b2bbe616f8e53de2c480"
+  },
+  "0241a4c19584fe36c6eb331ed3efeedcb9d675850222482955494aadf58b8532": {
+    "origin_path": "published-exact-56-87-21-attained/run-files.sha256",
+    "path": "assets/0241a4c19584fe36c6eb331ed3efeedcb9d675850222482955494aadf58b8532.sha256",
+    "payload_sha256": "0241a4c19584fe36c6eb331ed3efeedcb9d675850222482955494aadf58b8532",
+    "sha256": "0241a4c19584fe36c6eb331ed3efeedcb9d675850222482955494aadf58b8532"
   },
   "02bd25e9e0ee46c68fcd63504ad5d517e4dd8e7747700b5544b8f365e9640607": {
     "origin_path": "published-exact-54-81-2-known-dec18/basis.txt",
@@ -78,6 +90,12 @@
     "path": "assets/03e2f4606b12b94296ab2cedb21fb088a19ccf03aa25227b240d85023b71f49b.json",
     "payload_sha256": "03e2f4606b12b94296ab2cedb21fb088a19ccf03aa25227b240d85023b71f49b",
     "sha256": "03e2f4606b12b94296ab2cedb21fb088a19ccf03aa25227b240d85023b71f49b"
+  },
+  "03fcd1d2fe042d47d46fbe595a4714726119d3a744a3310fea02bc13e80c43e0": {
+    "origin_path": "published-exact-56-87-21-attained/original.hnf",
+    "path": "assets/03fcd1d2fe042d47d46fbe595a4714726119d3a744a3310fea02bc13e80c43e0.hnf",
+    "payload_sha256": "03fcd1d2fe042d47d46fbe595a4714726119d3a744a3310fea02bc13e80c43e0",
+    "sha256": "03fcd1d2fe042d47d46fbe595a4714726119d3a744a3310fea02bc13e80c43e0"
   },
   "040c1b62147ce3628d5096889934849450bb42b0f15cd39330196b3e4ffeed31": {
     "origin_path": "community-small-2139/published-exact-52-seed4/compiler-clock.txt",
@@ -1589,6 +1607,12 @@
     "payload_sha256": "e7938a644b5bb4967a43f70d4d8c8c3bd5c700c992df0d5a70e3fe17973522a5",
     "sha256": "41ac9a4f4a65a121518ec1b1074755681485a1c29dbe8f19d08b1f219ed7d2de"
   },
+  "41b536de62c44c62360fc17b86a663a72852524912436ab230ba026aed5d8a2b": {
+    "origin_path": "published-exact-56-87-21-attained/words.json",
+    "path": "assets/41b536de62c44c62360fc17b86a663a72852524912436ab230ba026aed5d8a2b.json",
+    "payload_sha256": "41b536de62c44c62360fc17b86a663a72852524912436ab230ba026aed5d8a2b",
+    "sha256": "41b536de62c44c62360fc17b86a663a72852524912436ab230ba026aed5d8a2b"
+  },
   "41da48c1ce86dd2cfa370ac07d34c047625d8dc96df32a43e2d49f5a3fd28617": {
     "origin_path": "community-small-2139/published-exact-52-53-64/worker-clock.txt",
     "path": "assets/41da48c1ce86dd2cfa370ac07d34c047625d8dc96df32a43e2d49f5a3fd28617.txt",
@@ -3052,6 +3076,12 @@
     "path": "assets/7e098b0e7c3b3996c4aa72b259373a7192147372b6c417e680adad0e9a5c4a8c.json",
     "sha256": "7e098b0e7c3b3996c4aa72b259373a7192147372b6c417e680adad0e9a5c4a8c"
   },
+  "7e1a973b97f086e6f6e8bbe2a782007143cd57e370bcb378564ccabf701863c3": {
+    "origin_path": "published-exact-56-87-21-attained/closed-shell.json",
+    "path": "assets/7e1a973b97f086e6f6e8bbe2a782007143cd57e370bcb378564ccabf701863c3.json",
+    "payload_sha256": "7e1a973b97f086e6f6e8bbe2a782007143cd57e370bcb378564ccabf701863c3",
+    "sha256": "7e1a973b97f086e6f6e8bbe2a782007143cd57e370bcb378564ccabf701863c3"
+  },
   "7e1ac29c14f5f9b13eab5b166ffe5e9ad882c929168a9d665c5a65885bbd4133": {
     "current_repo_path": null,
     "origin_path": "research-audits/plan-cycle-20261215/plan-followthrough/leaderboard-campaign/fresh54/12/result.json",
@@ -3324,6 +3354,12 @@
     "origin_path": "compiler-clock.txt",
     "path": "assets/8b79a10cb7aa6c0fe3aa97d0dbf78bc6e546e7f59bd95de264b1851e1a95ad22.txt",
     "sha256": "8b79a10cb7aa6c0fe3aa97d0dbf78bc6e546e7f59bd95de264b1851e1a95ad22"
+  },
+  "8c2ac23c699219c150a0d60990b5ae5a9a66abf94ce0a8b54998d9493a911391": {
+    "origin_path": "published-exact-56-87-21-attained/basis.txt",
+    "path": "assets/8c2ac23c699219c150a0d60990b5ae5a9a66abf94ce0a8b54998d9493a911391.txt",
+    "payload_sha256": "8c2ac23c699219c150a0d60990b5ae5a9a66abf94ce0a8b54998d9493a911391",
+    "sha256": "8c2ac23c699219c150a0d60990b5ae5a9a66abf94ce0a8b54998d9493a911391"
   },
   "8c33adc8c13c73b8941b4d2ae5d46db5d18cd2c8aac81c597bfe33804b701614": {
     "origin_path": "community-small-2139/published-exact-52-53-162/kernel.stderr",
@@ -5948,6 +5984,12 @@
     "path": "assets/f8279d0efea22e20c17b309fa6176205384a784f16d8b9e5c7b1aed9cc063f15.txt",
     "payload_sha256": "f8279d0efea22e20c17b309fa6176205384a784f16d8b9e5c7b1aed9cc063f15",
     "sha256": "f8279d0efea22e20c17b309fa6176205384a784f16d8b9e5c7b1aed9cc063f15"
+  },
+  "f847d9b138418960be5adb5bb5593d384490abc6eca84e1f274322f5b31a9e3e": {
+    "origin_path": "published-exact-56-87-21-attained/worker.json",
+    "path": "assets/f847d9b138418960be5adb5bb5593d384490abc6eca84e1f274322f5b31a9e3e.json",
+    "payload_sha256": "f847d9b138418960be5adb5bb5593d384490abc6eca84e1f274322f5b31a9e3e",
+    "sha256": "f847d9b138418960be5adb5bb5593d384490abc6eca84e1f274322f5b31a9e3e"
   },
   "f88ec027c9f2651a1f635c0c7e3cff1cf4e1afc26da87b74e3be28e1e5a7a49e": {
     "origin_path": "community-small-2139/published-exact-54-81-147/basis.txt",
