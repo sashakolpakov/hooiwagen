@@ -1072,6 +1072,28 @@ from 4,410,308,328,943,530 to 4,263,698,671,294,758 in a separate
 [Exact paired prefix ceilings](../../../evidence/7bbd48fcf2460885cda9e9a3aba40db8d92ac6d921a8f0c574018bbb19dff54b.gz) ·
 [Paired search and signed replay](../../../evidence/87199260239cd41d781779940495e638110c427b06e7861874181022167edcb6.gz)
 
+The full rank-512 ordinary physical readout on this Gaussian-prepared
+basis reached squared norm 297,309,435,849,517 in a 899.93-CPU-second
+search. The earlier cold Hooiwagen run on the same organizer input
+at support 380 reached 1,153,852,910,209,875. The total paid times
+were 2,016.33 and 1,201.61 CPU seconds. These runs used different
+supports and observer revisions. Every signed rotation of the new
+word uses a coordinate beyond the earlier support. Independent
+verification checked all 80 emitted callbacks across the two runs.
+The 74.23% squared reduction leaves both results above the organizer
+cutoff and the strict replacement cutoff.
+[Signed words, support audit and measured clocks](../../../evidence/790beb3cf1d29b2fd1b524f1affc61e7754663f463a512a07e37d26b29961f1c.gz)
+
+Two width-112 projected tours on the same prepared basis restricted
+to its first 152 Gaussian pairs reached 353,973,509,651,507 in a
+198.58-CPU-second run. The best word was transient and used all
+304 source directions. Exact readback verified all 34 signed
+callbacks and the terminal determinant relative to the paired frame.
+The worker logged 335,849,267 calls, including 1,392 rejected at
+the per-window guard. The attained word is above the cutoff despite
+the certified existence bound in the same span.
+[Signed transient, determinant and node accounting](../../../evidence/7de2e38932e8a64411459123ca21f2f6cfe6fecad9b480ddbc58e6e229160163.gz)
+
 ### Rank-84 seed selection and retained basis
 
 The exact organizer determinants of 32 consecutive seeds on index
@@ -1101,6 +1123,18 @@ run. They took 26.58 and 22.59 CPU seconds, respectively. Both
 retained squared norm 6,453,892 across verified original terminal
 bases. The tested forms gave the same hall outcome on this fixture.
 [Exact physical replay of both ordering metrics](../../../evidence/249a4288632c51dad9f6e6779cf7e75471c6b422156a3c34117a5b7cfed8b172.gz)
+
+The Gaussian chart also transfers to conductors with a literal
+imaginary shift in the power basis. On 84 / 172 / 1, the shift is
+43. Its 82-row paired section leaves physical coordinates 41 and
+42 zero before rotation. The carry reached 420 bits in 0.50 CPU
+seconds and gave a signed row of squared norm 32,039,728. The
+width-76 real readout lowered this to 12,227,352 in 22.84 CPU
+seconds and 33,230,879 visits. It meets the organizer Approx cap
+and exceeds the strict replacement target. The independently
+acquired full-frame ordinary benchmark on this input gave
+6,691,949 in 72.61 CPU seconds with a different width schedule.
+[Paired carry and signed width-76 readout](../../../evidence/b119aab5511cf033b2a31984f1f80740e77470f2561400b2ff9d5c5ea09ea646.gz)
 
 ### Rank-448 support and readout
 
@@ -1150,3 +1184,16 @@ unweighted full continuous ball about 258 million times as large as
 the physical ball. These are reasons to look for a different paid
 frame before assigning an exact-search allowance to this fixture.
 [Exact traces, determinant checks and replay](../../../evidence/1c98ed57013eb68c60c172e951bf1399cc4d126a4a4934d61ee823004564edc9.gz)
+
+A reversed-dual Hooiwagen reduction changed the ordered primal
+basis. The rounded dual was used for the row-change proposal.
+The exact integral unimodular transform was then applied by inverse
+transpose to the original primal, whose HNF membership and full
+determinant were checked again. On the winning source basis the
+continuous proxy fell from about 155.60 trillion to 5.72 trillion,
+compared with 11.83 trillion on the best earlier basis. The verified
+SVP-band word kept squared norm 4,425,024. Further width-24 and
+width-32 dual projection slightly raised the continuous proxy and
+lowered the certified visit upper bound from 438,097,792,242,594 to
+437,940,749,917,004. Exact shell search on this fixture remains open.
+[Paid frames, exact lift and six trial receipts](../../../evidence/db8cfd75fc7edd330ffb44a94994f8e32368ce337a5266f4f0cfc00e0f6db39e.gz)
