@@ -1,0 +1,18 @@
+{
+  "rank": 52,
+  "index": 53,
+  "seed": 163,
+  "registry_commit": "71b82180a66718202fd1d26a89b14e3194a975fa",
+  "public_commit": "e31a9ace2e7bc9f2b3c089507ec502b96c4684a8",
+  "public_files": {
+    "count_panel.py": "31176fd4fdc606d1fec11ace68e639ae538152a16e340b971ddbf2c4603db7c9",
+    "closed_ball.cpp": "258950fa0e482d2d4213b93d4666781b1bf349b5f3aa822eb77affdd9c9412b0",
+    "public_forms.py": "e8f91a19a83da3d673e9b95ad119e86bae7bad5ce2c6e101230496691e92c0a2"
+  },
+  "cap": 3951642,
+  "hnf_sha256": "9c6afe2534165c14ee4af2a186d28115655378ed2059034cf558ebae70a33bd9",
+  "basis_sha256": "5e6b127f6f8e0ff613932b89109a6b3dae72f88d626ac295d63cec95ca482764",
+  "preparation_receipt": "c2d4051314d714d16989b4d91b324cff123a3b866294c5322b16c79d71dd2708",
+  "paid_benchmark_cpu": 0.3314673759999999,
+  "selection": "Original organizer seed 163. The signed result of the finite benchmark supplies the inclusive squared radius."
+}

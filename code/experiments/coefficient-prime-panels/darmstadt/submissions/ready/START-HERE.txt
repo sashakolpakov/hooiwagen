@@ -642,10 +642,10 @@ Action: Check the live table before using this file.
 Index: 87    Random Seed: 10
 Squared norm: 4059165    Squared Approx cutoff: 3208377333    Length: 2014.737
 Uses the structure of ideal lattices: yes
-Method: Hooiwagen exact HNF carry, projected tours and signed physical readout
+Method: Published Hooiwagen original-HNF preparation and closed-ball readout.
 Attribution: Hooiwagen
-Organizer note: Hooiwagen original-HNF preparation and projected search. 1.09 CPU s and 1.20 wall s. Squared norm 4059165.
-Reference: https://www.latticechallenge.org/ideallattice-challenge/generator.php
+Organizer note: Previously paid full benchmark took 1.092 CPU seconds. The published project worker took 367.85 CPU seconds, 367.90 elapsed; compilation recorded separately. complete original closed ball. The preceding signed Hooiwagen result supplied the radius.
+Reference: https://github.com/sashakolpakov/hooiwagen
 
 Rank 54 — rank-54_index-81_seed-147.txt
 Organizer status: No matched posting recorded
