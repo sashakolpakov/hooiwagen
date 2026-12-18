@@ -50,11 +50,20 @@ def format_census(db):
                    count(*) FILTER (WHERE s.pending_comparison IN ('strict','shorter_exact_display_tied')),
                    count(*) FILTER (WHERE s.pending_comparison = 'vacant'),
                    count(s.pending_entry_id), count(m.hnf_sha)
-            FROM strict_slot_status s LEFT JOIN entries e ON e.id = s.pending_entry_id
+            FROM strict_slot_status s JOIN dimension_opportunities d USING (hall, rank)
+            LEFT JOIN entries e ON e.id = s.pending_entry_id
             LEFT JOIN proofs.minima m ON m.hnf_sha = e.hnf_sha AND m.minimum_q = e.q
-            WHERE s.hall = ?
+            WHERE s.hall = ? AND d.dimension_origin IN ('download', 'posted')
         """, (hall,)).fetchone()))
     slots.append(('Total', *map(sum, zip(*(row[1:] for row in slots)))))
+    listed, listed_ranks, examples, example_ranks = db.execute("""
+        SELECT count(*) FILTER (WHERE d.dimension_origin IN ('download', 'posted')),
+               count(DISTINCT s.rank) FILTER (WHERE d.dimension_origin IN ('download', 'posted')),
+               count(*) FILTER (WHERE d.dimension_origin = 'online_generator'),
+               count(DISTINCT s.rank) FILTER (WHERE d.dimension_origin = 'online_generator')
+        FROM strict_slot_status s JOIN dimension_opportunities d USING (hall, rank)
+        WHERE s.pending_entry_id IS NOT NULL
+    """).fetchone()
     qualifiers = []
     for hall in ('SVP', 'Approx-SVP', None):
         counts = db.execute("""
@@ -62,8 +71,9 @@ def format_census(db):
                    count(DISTINCT CASE WHEN m.hnf_sha IS NOT NULL THEN e.id END),
                    count(DISTINCT m.hnf_sha)
             FROM strict_qualified s JOIN entries e ON e.id = s.entry_id
+            JOIN dimension_opportunities d USING (hall, rank)
             LEFT JOIN proofs.minima m ON m.hnf_sha = e.hnf_sha AND m.minimum_q = e.q
-            WHERE ? IS NULL OR s.hall = ?
+            WHERE d.dimension_origin IN ('download', 'posted') AND (? IS NULL OR s.hall = ?)
         """, (hall, hall)).fetchone()
         qualifiers.append((hall or 'Both', *counts))
     captures = [f'{hall}  {observed}  {digest}' for hall, observed, digest in db.execute(
@@ -75,8 +85,10 @@ def format_census(db):
         f'Trial rows / original HNFs / rows with both clocks / distinct timing receipts: '
         f'{trials} / {fixtures} / {timed} / {timing_receipts}.',
         f'Full-input certificates / complete first shells / signed shell entries: {certs} / {complete} / {shell_words}.', '',
-        'Organizer standings and pending selections',
+        'Organizer standings in advertised or previously posted dimensions',
         format_table(('Hall', 'Slots', 'Postings', 'Occupied', 'Vacant', 'Replace', 'Fill', 'Ready', 'At minimum'), slots),
+        f'Listed dimensions with selections = {listed_ranks} (pending slots = {listed}).',
+        f'Unlisted dimensions with teaching examples = {example_ranks} (excluded slots = {examples}).',
         'At minimum counts ready vectors whose squared norm equals the certified minimum on the same HNF.', '',
         'Reviewed qualifying words on listed inputs',
         format_table(('Hall', 'Signed words', 'Inputs', 'Words at minimum', 'Inputs at minimum'), qualifiers), '',

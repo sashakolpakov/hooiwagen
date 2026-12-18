@@ -4,6 +4,8 @@ The active hall queue contains at most one pending signed word per dimension and
 
 Run `python3 registry.py summary` for a read-only census of both indexes, pinned by SHA-256. It counts signed words and original inputs once across the two databases, reports source receipts and timed trials separately, and shows how many ready vectors attain a certified minimum on their exact input. Add `--gains` to rank all same-input improvements and all pending dimension-leader replacements by percentage reduction in Euclidean length. Each comparison uses the strongest current posting in its scope. Use `python3 registry.py --store /path/to/submissions summary` for another checkout.
 
+For Hall comparisons, count only dimensions that appear in the organizer’s download menu or either captured Hall. `registry.py summary` applies that rule to both the standings and the qualifying word counts. The underlying archive retains generator-only examples for teaching. To reproduce the Hall selection from [STRICT-CAMPAIGN.csv](STRICT-CAMPAIGN.csv), keep rows whose `dimension_origin` is `download` or `posted`. A different seed at a listed dimension still counts.
+
 The registry maintains two databases with separate commands. Run them from this directory.
 
 | Task | Database | Rebuild | Verify |
@@ -120,7 +122,7 @@ Exact squared lengths are decimal strings to accommodate large integers. For an 
 
 ## Manual review across both halls
 
-Run `python3 registry.py queue` or open `STRICT-CAMPAIGN.csv` for the pending entries. The dual-hall ZIP includes a form sheet and an adjacent signed vector for each entry. The Approx-SVP ZIP and its unpacked `ready/` directory contain the Approx-SVP subset. An empty queue produces empty manifests and guides with no form vectors. [Both halls](Darmstadt-Review.zip) · [Approx-SVP](Darmstadt-Approx-SVP.zip) · [Unpacked Approx-SVP guide](ready/START-HERE.txt)
+Use `python3 registry.py queue` for the pending entries in listed dimensions. The full CSV and ZIPs are archives and also contain teaching examples. When reviewing those files, use only entries marked `download` or `posted` in the CSV or ZIP manifest. The dual-hall ZIP includes a form sheet and an adjacent signed vector for each entry. The Approx-SVP ZIP and its unpacked `ready/` directory contain the Approx-SVP subset. An empty queue produces empty manifests and guides with no form vectors. [Both halls](Darmstadt-Review.zip) · [Approx-SVP](Darmstadt-Approx-SVP.zip) · [Unpacked Approx-SVP guide](ready/START-HERE.txt)
 
 Each acquisition review names the signed entry, its producing source receipt, the decision, the reason and a supporting receipt hash. The SQLite table `acquisition_reviews` records the status for each project source. Only `hooiwagen_only` qualifies for the active queue. An absent review has status `unreviewed`. The historical flag `also_stock` concerns the word and can refer to a different acquisition. [Acquisition reviews](acquisition-reviews.tsv)
 

@@ -374,6 +374,8 @@ class ArchiveTest(unittest.TestCase):
         with (self.home / 'STRICT-CAMPAIGN.csv').open(newline='') as handle:
             record, = csv.DictReader(handle)
         self.assertEqual(record['dimension_origin'], 'online_generator')
+        # Keep the verified example in the archive, outside the organizer queue.
+        self.assertEqual(len(self.run_command('queue').splitlines()), 1)
 
     def test_named_online_checks_apply_only_after_all_inputs_match(self):
         import importlib.util

@@ -25,12 +25,15 @@ class RegistrySummaryTest(unittest.TestCase):
                 INSERT INTO observations VALUES ('s1'),('s1'),('s2');
                 CREATE TABLE benchmark_trials(hnf_sha,timing_sha,measured_cpu_s,case_wall_s);
                 INSERT INTO benchmark_trials VALUES ('H1','t1',1,2),('H1','t1',1,3),('H3','t2',NULL,NULL);
-                CREATE TABLE strict_slot_status(hall,posting_count,pending_comparison,pending_entry_id);
-                CREATE TABLE strict_qualified(hall,entry_id);
-                INSERT INTO strict_qualified VALUES ('SVP','+alpha'), ('SVP','+alpha'),
-                    ('SVP','-alpha'), ('Approx-SVP','beta');
-                INSERT INTO strict_slot_status VALUES ('SVP',1,'strict','-alpha'),('SVP',0,NULL,NULL),
-                                                      ('Approx-SVP',0,'vacant','beta');
+                CREATE TABLE dimension_opportunities(hall,rank,dimension_origin);
+                INSERT INTO dimension_opportunities VALUES ('SVP',52,'posted'),('SVP',160,'download'),
+                                                           ('Approx-SVP',160,'download');
+                CREATE TABLE strict_slot_status(hall,rank,posting_count,pending_comparison,pending_entry_id);
+                CREATE TABLE strict_qualified(hall,rank,entry_id);
+                INSERT INTO strict_qualified VALUES ('SVP',52,'+alpha'), ('SVP',52,'+alpha'),
+                    ('SVP',52,'-alpha'), ('Approx-SVP',160,'beta');
+                INSERT INTO strict_slot_status VALUES ('SVP',52,1,'strict','-alpha'),('SVP',160,0,NULL,NULL),
+                                                      ('Approx-SVP',160,0,'vacant','beta');
                 CREATE TABLE active_captures(hall,observed,snapshot_sha);
                 INSERT INTO active_captures VALUES ('SVP','2026-01-01','capture1');
             """)
@@ -74,6 +77,26 @@ class RegistrySummaryTest(unittest.TestCase):
         self.assertIn('Both 3 2 2 1', rows)
         self.assertIn('Hall observations / distinct source receipts: 3 / 2.', report)
         self.assertIn('Full-input certificates / complete first shells / signed shell entries: 3 / 1 / 2.', report)
+
+    def test_unlisted_dimensions_are_counted_only_as_examples(self):
+        with closing(sqlite3.connect(self.store / 'entries.sqlite3')) as db:
+            db.executescript("""
+                INSERT INTO entries VALUES ('teaching','H4','10'), ('listed','H5','12');
+                INSERT INTO dimension_opportunities VALUES ('SVP',4,'online_generator'),
+                    ('Approx-SVP',4,'online_generator'),('Approx-SVP',52,'posted');
+                INSERT INTO strict_slot_status VALUES ('SVP',4,0,'vacant','teaching'),
+                    ('Approx-SVP',4,0,NULL,NULL),('Approx-SVP',52,0,'vacant','listed');
+                INSERT INTO strict_qualified VALUES ('SVP',4,'teaching'),('Approx-SVP',52,'listed');
+            """)
+        before = self.signature()
+        report = self.summary(self.store)
+        self.assertEqual(before, self.signature())
+        rows = [' '.join(line.split()) for line in report.splitlines()]
+        self.assertIn('SVP 2 1 1 1 1 0 1 1', rows)
+        self.assertIn('Total 4 1 1 3 1 2 3 1', rows)
+        self.assertIn('Both 4 3 2 1', rows)
+        self.assertIn('Listed dimensions with selections = 2 (pending slots = 3)', report)
+        self.assertIn('Unlisted dimensions with teaching examples = 1 (excluded slots = 1)', report)
 
     def test_absent_databases_do_not_create_a_store_or_lock(self):
         missing = self.store / 'absent'

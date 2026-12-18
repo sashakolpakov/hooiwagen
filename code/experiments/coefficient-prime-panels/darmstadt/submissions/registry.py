@@ -758,7 +758,7 @@ def main():
     cmds.add_parser('verify',help='replay all exact HNF, norm, cutoff and file checks')
     summary = cmds.add_parser('summary', help='show a read-only census of the hall and proof databases')
     summary.add_argument('--gains', action='store_true', help='include same-input improvements over public postings')
-    cmds.add_parser('queue',help='show pending end-to-end Hooiwagen entries by hall and dimension')
+    cmds.add_parser('queue',help='show pending Hooiwagen entries in advertised or previously posted dimensions')
     show = cmds.add_parser('list',help='list signed vector history')
     for key in ('rank','index','seed'):
         show.add_argument('--'+key,type=int)
@@ -774,6 +774,19 @@ def main():
     if args.cmd == 'summary':
         from registry_summary import registry_summary
         print(registry_summary(home, gains=args.gains))
+        return
+    if args.cmd == 'queue':
+        # Read a single published SQLite snapshot even during an archive rebuild.
+        with closing(sqlite3.connect((home/DATABASE).as_uri()+'?mode=ro', uri=True)) as db:
+            selected = db.execute("""
+                SELECT hall, rank, idx, seed, q, source_sha, vector_file
+                FROM strict_submission_comments
+                WHERE dimension_origin IN ('download', 'posted')
+                ORDER BY rank DESC, hall
+            """)
+            print('hall\trank\tindex\tseed\tsquared_length\tacquisition_source_sha256\tvector')
+            for record in selected:
+                print(*record, sep='\t')
         return
     if args.cmd == 'watch':
         from intake_watch import watch
@@ -883,10 +896,6 @@ def main():
             if args.cmd == 'rebuild':
                 refresh(home)
             print(f'Verified {len(rows)} distinct signed vectors against {n} complete organizer HNFs.')
-        elif args.cmd == 'queue':
-            print('hall\trank\tindex\tseed\tsquared_length\tacquisition_source_sha256\tvector')
-            for r in strict_review_rows(home, rows):
-                print(r['hall'],r['rank'],r['index'],r['seed'],r['q'],r['source_sha'],vecfile(r),sep='\t')
         elif args.cmd == 'list':
             print('rank\tindex\tseed\tsquared_length\tmeets_approx\tdisposition\tentry_id')
             for r in rows:
