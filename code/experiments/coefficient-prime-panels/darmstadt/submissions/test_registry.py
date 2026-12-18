@@ -260,6 +260,9 @@ class ArchiveTest(unittest.TestCase):
                 with self.subTest(archive=name), ZipFile(self.home/name) as kit:
                     m = json.loads(kit.read('manifest.json'))
                     self.assertEqual([e['id'] for e in m['entries']], expected)
+                    if name == 'Darmstadt-Approx-SVP.zip':
+                        guide = kit.read('START-HERE.txt').decode()
+                        self.assertNotIn('Reference: \n', guide)
                     for e in m['entries']:
                         self.assertEqual(e['source_sha'], receipt)
                         self.assertEqual(e['method'], 'End-to-end test method')

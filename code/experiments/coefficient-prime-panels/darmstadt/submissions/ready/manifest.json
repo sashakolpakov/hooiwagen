@@ -896,21 +896,21 @@
     {
       "attribution": "Hooiwagen",
       "comparison": "strict",
-      "cutoff": "7046332978",
-      "entry_sha256": "05f648de8da4eef2c81f7ab4efda62f2aab5ab8e3dd5be273ff4764447309a0f",
-      "file": "rank-82_index-83_seed-100.txt",
-      "hnf_sha": "2bcaeab985f1fcca376edddf9af957d33cabb24d022aef7b513c492c02a02260",
-      "id": "05f648de8da4eef2c81f7ab4efda62f2aab5ab8e3dd5be273ff4764447309a0f",
+      "cutoff": "7006677297",
+      "entry_sha256": "f8f11fc756931041948b3384f73fc93c8db1ebb8f2b875740d9bdc8ffaaebf17",
+      "file": "rank-82_index-83_seed-9.txt",
+      "hnf_sha": "691d0937496b47bb13678c1e1262c4c009fe8d4463d54b9c2fa11074978f825b",
+      "id": "f8f11fc756931041948b3384f73fc93c8db1ebb8f2b875740d9bdc8ffaaebf17",
       "ideal_use": "yes",
       "index": 83,
-      "link": "https://www.latticechallenge.org/ideallattice-challenge/generator.php",
-      "method": "Hooiwagen exact HNF carry, projected tours and signed physical readout",
-      "note": "Hooiwagen original-HNF preparation and projected search. 184.86 CPU s and 185.18 wall s. Squared norm 6002238.",
-      "q": "6002238",
+      "link": "",
+      "method": "Cold stock-free shared Hooiwagen projected spread and exact original phase readback",
+      "note": "Cold stock-free shared Hooiwagen projected spread and exact original phase readback Hooiwagen Squared norm 5993382.",
+      "q": "5993382",
       "rank": 82,
-      "seed": 100,
-      "source_sha": "a5140a65e420f02807a567d9c04965cbd65c1c78d7b9b1bbed75c885cf6bfdd8",
-      "vector_sha256": "fe6ce53b5da6d206bc3c7d4acfe30ce4f5e92e2c8cfeea6f1373652e0be46704"
+      "seed": 9,
+      "source_sha": "e8140be0d0c4817e5dd331b49a3665fb1b3baad53f7127e11acc9b704c241843",
+      "vector_sha256": "6a0f019225a709b3ec1e39efe80e1624af2b070f464df35225217e53fba25028"
     },
     {
       "attribution": "Hooiwagen",
@@ -1123,7 +1123,7 @@
     }
   ],
   "files": {
-    "START-HERE.txt": "742c5e0fdb4a5652a3ac7eff244daac513436850e99d521e5e11b49d1878d52f",
+    "START-HERE.txt": "bc049970d2f5ed2d9d62339d0e01f496087ac003362647d60ce89fbab21aa5dd",
     "rank-190_index-191_seed-0.txt": "1b0ae42fef037089dfe9a7c7c1e4d0794207b5fddc756cc3b5b8c9f254161105",
     "rank-196_index-394_seed-0.txt": "1e6000d7361c95f148c629e7ee5881f107c933f3dc738f8e752fcd41044f4969",
     "rank-198_index-398_seed-0.txt": "9f71b344f3a0faaba92043d30d7990492438f5ecf94537e85758113fcd9132a3",
@@ -1182,7 +1182,7 @@
     "rank-72_index-73_seed-85.txt": "5170ae2b1e306e65893c2c1837bdcf43b3b2a28d9a8b493e8dca5fbfd1b539d2",
     "rank-78_index-79_seed-65.txt": "e76a5d748e46b1d528e225c241a328f0670e7a8b2c49d3e8c7a9575551a9ef26",
     "rank-80_index-165_seed-0.txt": "e089740102e5a1f86bdba369c62205c07652fb62b57cc7962362580d7ea272c3",
-    "rank-82_index-83_seed-100.txt": "fe6ce53b5da6d206bc3c7d4acfe30ce4f5e92e2c8cfeea6f1373652e0be46704"
+    "rank-82_index-83_seed-9.txt": "6a0f019225a709b3ec1e39efe80e1624af2b070f464df35225217e53fba25028"
   },
   "format": "hooiwagen.darmstadt.submission-kit.v1"
 }

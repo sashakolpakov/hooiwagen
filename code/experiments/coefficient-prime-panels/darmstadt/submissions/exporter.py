@@ -79,7 +79,7 @@ def _make_kit(rows):
         "4. Supply your participant name and contact email. Review the ideal-structure",
         "   declaration for the full acquisition pipeline, and the method attribution",
         "   and contribution described in the organizer note. In the optional notes",
-        "   field, paste only that entry's Organizer note and Reference.",
+        "   field, paste that entry's Organizer note and any displayed Reference.",
         "   For mixed use, distinguish structural preparation from the later solver.",
         "   Confirm an unknown declaration with the participant before choosing a box.",
         "5. Submit the form yourself if you choose to enter that dimension.",
@@ -113,8 +113,10 @@ def _make_kit(rows):
             f"Squared norm: {q}    Squared Approx cutoff: {cutoff}    Length: {length}",
             f"Uses the structure of ideal lattices: {entry['ideal_use']}",
             f"Method: {entry['method']}", f"Attribution: {entry['attribution']}",
-            f"Organizer note: {entry['note']}", f"Reference: {entry['link']}",
+            f"Organizer note: {entry['note']}",
         ])
+        if entry["link"].strip():
+            guide.append(f"Reference: {entry['link'].strip()}")
         if entry.get("comparison") == "shorter_exact_display_tied":
             guide.append("The squared length improves the hall leader and the rounded score stays tied.")
         if "novelty" in entry:

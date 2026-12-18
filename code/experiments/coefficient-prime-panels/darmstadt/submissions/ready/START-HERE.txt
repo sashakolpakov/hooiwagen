@@ -11,7 +11,7 @@ For each pending entry you choose to review:
 4. Supply your participant name and contact email. Review the ideal-structure
    declaration for the full acquisition pipeline, and the method attribution
    and contribution described in the organizer note. In the optional notes
-   field, paste only that entry's Organizer note and Reference.
+   field, paste that entry's Organizer note and any displayed Reference.
    For mixed use, distinguish structural preparation from the later solver.
    Confirm an unknown declaration with the participant before choosing a box.
 5. Submit the form yourself if you choose to enter that dimension.
@@ -537,16 +537,15 @@ Attribution: Hooiwagen project
 Organizer note: Hooiwagen project. Integral Gram preparation, projected block reduction by integral row insertion, and coefficient-phase search from the original organizer HNF. Final search stage 126.746 CPU seconds. Squared norm 114566261. This vector meets the organizer cutoff.
 Reference: https://github.com/sashakolpakov/hooiwagen
 
-Rank 82 — rank-82_index-83_seed-100.txt
+Rank 82 — rank-82_index-83_seed-9.txt
 Organizer status: No matched posting recorded
 Action: Check the live table before using this file.
-Index: 83    Random Seed: 100
-Squared norm: 6002238    Squared Approx cutoff: 7046332978    Length: 2449.947
+Index: 83    Random Seed: 9
+Squared norm: 5993382    Squared Approx cutoff: 7006677297    Length: 2448.138
 Uses the structure of ideal lattices: yes
-Method: Hooiwagen exact HNF carry, projected tours and signed physical readout
+Method: Cold stock-free shared Hooiwagen projected spread and exact original phase readback
 Attribution: Hooiwagen
-Organizer note: Hooiwagen original-HNF preparation and projected search. 184.86 CPU s and 185.18 wall s. Squared norm 6002238.
-Reference: https://www.latticechallenge.org/ideallattice-challenge/generator.php
+Organizer note: Cold stock-free shared Hooiwagen projected spread and exact original phase readback Hooiwagen Squared norm 5993382.
 
 Rank 80 — rank-80_index-165_seed-0.txt
 Organizer status: No matched posting recorded

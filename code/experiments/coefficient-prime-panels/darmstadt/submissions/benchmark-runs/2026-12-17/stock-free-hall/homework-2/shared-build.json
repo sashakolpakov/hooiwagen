@@ -1,0 +1,13 @@
+{
+  "source_sha256": {
+    "gram_fast.cpp": "98e3075bb99c1c182ec529c27cf5ed00b15d565f425403915fcb6082efe9e341",
+    "observed_rect.cpp": "1e37692e62db0b5e4cef03fd86e89d27f3c0686e6c6c71c4adb47fd6819d0058",
+    "gram_rect.cpp": "52b27672c074a05cca4cbe33487f5ba26932a92982b685c1f5b108c0586bf45c"
+  },
+  "binary_sha256": {
+    "prepare": "f442fadab75d0ba5aadd4a96cbb52d47563b2fdd6db64a8ef47abd0e636ac907",
+    "observe": "d7a74eaa7b0fb0b9f5dfb7ad83c74bf0c73f911f06f240673ec462a8a1acee26"
+  },
+  "cpu": 2.4547423839999998,
+  "wall": 2.4851279819995398
+}
