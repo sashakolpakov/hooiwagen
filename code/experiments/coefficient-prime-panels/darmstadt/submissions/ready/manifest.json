@@ -990,6 +990,27 @@
     {
       "attribution": "Hooiwagen",
       "comparison": "strict",
+      "cutoff": "8006127223",
+      "entry_sha256": "dee948cfcab15fb00230b5379fd5ff59d263f6d49182f16bc41d8d537d8b91a0",
+      "file": "rank-88_index-89_seed-28.txt",
+      "hnf_sha": "39d895b5a7b1a8d099e40e37497d838724b7b370b342c730ddd6f2cb025f6176",
+      "id": "dee948cfcab15fb00230b5379fd5ff59d263f6d49182f16bc41d8d537d8b91a0",
+      "ideal_use": "yes",
+      "index": 89,
+      "link": "",
+      "method": "Cold stock-free centered Hooiwagen projected spread and exact original phase readback",
+      "note": "Cold stock-free centered Hooiwagen projected spread and exact original phase readback. Squared norm 6396779. Recorded timing was 100.54 CPU seconds and 100.30 seconds elapsed. Whole cold original-input case. Released centered width-48/62/76/88 Hooiwagen spread tours, entered through exact stock-free preparation and signed phase readback. The determinant roster was priced separately. Hooiwagen repository https://github.com/sashakolpakov/hooiwagen",
+      "q": "6396779",
+      "rank": 88,
+      "repository_url": "https://github.com/sashakolpakov/hooiwagen",
+      "seed": 28,
+      "source_sha": "0d83a93fa650ad1717e690118a56c71e67d1d9e66d2ece86323de399e19e7145",
+      "submission_timing_sha": "0d83a93fa650ad1717e690118a56c71e67d1d9e66d2ece86323de399e19e7145",
+      "vector_sha256": "3b0a0caa2c071e81c5bcbeff078122791cfe6afb0ee0cef28334367c0e92db32"
+    },
+    {
+      "attribution": "Hooiwagen",
+      "comparison": "strict",
       "cutoff": "6933428819",
       "entry_sha256": "3c0ec4299ced3e104d2ad4ba7bb29d496191904c8b0ee8ad8c657b5f8e3c0a4e",
       "file": "rank-82_index-83_seed-139.txt",
@@ -1241,7 +1262,7 @@
     }
   ],
   "files": {
-    "START-HERE.txt": "51ee64762f82c76e93099bc2d8500ad16df0f6fdcab0a73b7d372220d8ba3420",
+    "START-HERE.txt": "f93e2e65337406117763dfa6b0aee3a1046ae6254e10eda9425798fa91922645",
     "rank-190_index-191_seed-0.txt": "1b0ae42fef037089dfe9a7c7c1e4d0794207b5fddc756cc3b5b8c9f254161105",
     "rank-196_index-394_seed-0.txt": "1e6000d7361c95f148c629e7ee5881f107c933f3dc738f8e752fcd41044f4969",
     "rank-198_index-398_seed-0.txt": "9f71b344f3a0faaba92043d30d7990492438f5ecf94537e85758113fcd9132a3",
@@ -1300,7 +1321,8 @@
     "rank-72_index-73_seed-85.txt": "5170ae2b1e306e65893c2c1837bdcf43b3b2a28d9a8b493e8dca5fbfd1b539d2",
     "rank-78_index-79_seed-65.txt": "e76a5d748e46b1d528e225c241a328f0670e7a8b2c49d3e8c7a9575551a9ef26",
     "rank-80_index-165_seed-0.txt": "e089740102e5a1f86bdba369c62205c07652fb62b57cc7962362580d7ea272c3",
-    "rank-82_index-83_seed-139.txt": "e195d397945281d6257492f28fa60c2f55ed551252d14f3853e7dcb6a6568c5b"
+    "rank-82_index-83_seed-139.txt": "e195d397945281d6257492f28fa60c2f55ed551252d14f3853e7dcb6a6568c5b",
+    "rank-88_index-89_seed-28.txt": "3b0a0caa2c071e81c5bcbeff078122791cfe6afb0ee0cef28334367c0e92db32"
   },
   "format": "hooiwagen.darmstadt.submission-kit.v1"
 }

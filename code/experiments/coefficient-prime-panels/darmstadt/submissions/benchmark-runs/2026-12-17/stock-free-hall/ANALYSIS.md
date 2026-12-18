@@ -2338,3 +2338,38 @@ and 27.04 CPU seconds. The independently verified
 signed centered word has original HNF coefficient
 +6,529 and remains above the strict dimension target.
 [Centered carry and exact determinant](../../../evidence/dfbd6448e43d4040adc29e1d4d5aea3d7d8233f539cc17355f8d61fe4a331bef.gz) · [Matched width-48 result](../../../evidence/a72ec253bafa7a788f6a5cd2ae6c3f5bb2d4a2842e812d7a0f8fabb027937a1e.gz)
+
+The six new low-modulus 84 / 258 inputs completed 60
+projected tours in 521.91 CPU seconds. On seed 29, the
+literal phase-128 readback of the width-84 callback
+gave squared norm 6,136,174, compared with 6,253,289
+before phase selection. The signed vector has first
+HNF coefficient −2,275 and remains 1.44% above the
+strict displayed-score target of 6,049,140. The original
+audit covers all 199 signed callbacks and all retained
+determinant-P frames.
+[Rank-84 signed phase and measured case](../../../evidence/792003857507fb4c2fe5fe1874650a2602d683863dac6a6abb6f9258e7953288.gz)
+
+On 84 / 258 / 29, the primitive projection screened
+4,632,201 relative labels in the fixed 189-orbit donor
+bank. Six labels survived the strict SVP lower test and
+34 survived the strict Approx test. Exhausting the 4,386
+physical phases of those 34 labels reproduced the
+existing 6,136,174 squared norm, with zero strict hits.
+The exact screen and original phase reads took 3.02 CPU
+seconds on the paid bank.
+[Original HNF, exact pair screen and scope](../../../evidence/85d450829c27b17cdc260bb8ea19553d7a014cd10e1254b1593def8c2842cca9.gz)
+
+### Rank 88 Approx-SVP replacement
+
+Eight originals were selected by exact HNF modulus from
+48 predeclared seeds of conductor 89. The Hooiwagen
+cold run on seed 28 produced squared norm 6,396,779
+and displayed score 2,529, improving the listed
+rank-88 result of 6,400,753 and display 2,530 on
+184 / 0. The signed width-88 phase, with first HNF
+coefficient +450, verifies on the distinct original
+89 / 28 input. The full cold case used 100.54 CPU
+seconds and 100.30 seconds elapsed. Independent replay
+checked 63 signed callbacks and 91,759 phases.
+[Signed rank-88 result and timing](../../../evidence/0d83a93fa650ad1717e690118a56c71e67d1d9e66d2ece86323de399e19e7145.gz)

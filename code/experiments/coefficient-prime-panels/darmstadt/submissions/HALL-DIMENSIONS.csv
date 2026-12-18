@@ -11,16 +11,16 @@ Approx-SVP,72,,5,2276,5180559,strict improvement,2272,5161963,73,85,046c14e82d26
 Approx-SVP,78,,2,2378,5655713,strict improvement,2375,5640165,79,65,fd86a6d24c715e6f18c45d3b64ab14e715d0fd99f9853ddd23981012db48574a,no eligible result,,,,79,65,5640165,2375,fd86a6d24c715e6f18c45d3b64ab14e715d0fd99f9853ddd23981012db48574a,strict,vectors/79-65/5640165-e76a5d748e46b1d5.txt,,,,,0,1,,,,,,,,,436,fd86a6d24c715e6f18c45d3b64ab14e715d0fd99f9853ddd23981012db48574a,5640165,2375,strict,3,234,0,0,0,26
 Approx-SVP,80,,11,2404,5778678,strict improvement,2401,5764687,165,0,4495b74012d2246cbd2c60a449e5d9175d3b45d26bebde6cbac07c0a3127fa8a,longer,2510,6300442,90e3795d0e7aa2247bfc9086963345d3619721019bb207cec96c7666b55bf8d9,165,0,5764687,2401,4495b74012d2246cbd2c60a449e5d9175d3b45d26bebde6cbac07c0a3127fa8a,strict,vectors/165-0/5764687-e089740102e5a1f8.txt,,,,,0,1,,,,,,,,,535,4495b74012d2246cbd2c60a449e5d9175d3b45d26bebde6cbac07c0a3127fa8a,5764687,2401,strict,6,480,0,0,0,26
 Approx-SVP,82,,3,2460,6052891,strict improvement,2419,5852844,83,139,3c0ec4299ced3e104d2ad4ba7bb29d496191904c8b0ee8ad8c657b5f8e3c0a4e,no eligible result,,,,83,139,5852844,2419,3c0ec4299ced3e104d2ad4ba7bb29d496191904c8b0ee8ad8c657b5f8e3c0a4e,strict,vectors/83-139/5852844-e195d397945281d6.txt,,,,,0,1,,,,,,,,,400,3c0ec4299ced3e104d2ad4ba7bb29d496191904c8b0ee8ad8c657b5f8e3c0a4e,5852844,2419,strict,2,164,0,0,0,80
-Approx-SVP,84,,4,2460,6053261,longer,2492,6208800,147,1,6d99d4a6a8209f3062a9e5d60bcf9b97e8fba42b872c97936e86f91d464a3831,no eligible result,,,,,,,,,,,,,,,0,1,,,,,,,,,401,,,,,2,168,0,0,0,83
-Approx-SVP,88,,3,2530,6400753,longer,2734,7474554,115,0,27b892ed542a4584a14c21387bde763f23686da0df38b1e84d7d8e33112400d6,no eligible result,,,,,,,,,,,,,,,0,1,,,,,,,,,22,,,,,4,352,0,0,0,26
+Approx-SVP,84,,4,2460,6053261,longer,2477,6136174,258,29,548860fbe6ca8c282122dc4e41a7446012f8ca6babc163b5cce1e34323ea28b7,no eligible result,,,,,,,,,,,,,,,0,1,,,,,,,,,407,,,,,2,168,0,0,0,90
+Approx-SVP,88,,3,2530,6400753,strict improvement,2529,6396779,89,28,dee948cfcab15fb00230b5379fd5ff59d263f6d49182f16bc41d8d537d8b91a0,no eligible result,,,,89,28,6396779,2529,dee948cfcab15fb00230b5379fd5ff59d263f6d49182f16bc41d8d537d8b91a0,strict,vectors/89-28/6396779-3b0a0caa2c071e81.txt,,,,,0,1,,,,,,,,,23,dee948cfcab15fb00230b5379fd5ff59d263f6d49182f16bc41d8d537d8b91a0,6396779,2529,strict,4,352,0,0,0,27
 Approx-SVP,92,,2,2598,6748814,longer,2842,8077049,188,0,f8b516594b7cf71c1ca9f60c0b927986a2a6bc01d9fa9f51f513c20294e57e60,no eligible result,,,,,,,,,,,,,,,0,1,,,,,,,,,21,,,,,3,276,0,0,0,23
 Approx-SVP,96,,4,2651,7028890,longer,2918,8515007,288,160,2cce15ef89f156de6c503850605b08a4b0f3c272026c32c6ffa86283e0003bf4,no eligible result,,,,,,,,,,,,,,,0,1,,,,,,,,,25,,,,,6,576,0,0,0,26
 Approx-SVP,100,,8,2973,8841273,longer,3303,10913032,125,2,339eccfbb5b686d0b3ccf34e4e847de39b9ffe6b8de7a22d17b11d7a240d3b11,strict improvement,2667,7110954,2f650d35d392244374d3683ab8e2059541f7bb4ff1c04f274fb46023d0dc30f7,,,,,,,,2f650d35d392244374d3683ab8e2059541f7bb4ff1c04f274fb46023d0dc30f7,7110954,public_derived,vectors/101-0/7110954-80a49c650d8241a4.txt,0,1,,,,,,,,,10,,,,,3,300,0,0,0,19
 Approx-SVP,102,,4,2742,7517442,longer,3264,10654212,103,5,a63d0fb5956862b78e399c3b57c409f6f7ba08bcd0c620add5af6991fdd1ce3e,no eligible result,,,,,,,,,,,,,,,0,1,,,,,,,,,7,,,,,1,102,0,0,0,7
 Approx-SVP,104,,1,2797,7825351,longer,3364,11319449,212,1,59b29d0fa860a91cbfcdc4793f005aaebf7ac0be081184e93c44526006eb89f8,no eligible result,,,,,,,,,,,,,,,0,1,,,,,,,,,5,,,,,2,208,0,0,0,7
 Approx-SVP,106,,3,2966,8795475,longer,3730,13910020,107,1,af438578f9d010be0922ac069bc2384b45577f61ff11d0da8bd6fe03cf43f988,strict improvement,2745,7534370,047b87f3879a77df14372753c896b6aa47ed305220104590545f4bbaa139b9c6,,,,,,,,047b87f3879a77df14372753c896b6aa47ed305220104590545f4bbaa139b9c6,7534370,public_derived,vectors/214-0/7534370-8d58d26565f43c1e.txt,0,1,,,,,,,,,1,,,,,2,212,0,0,0,6
-Approx-SVP,108,,3,2818,7939684,longer,3916,15337371,378,0,2295e651c1b2c4fdf6b049beb5af1cad798f941e33e76d07e33a0acc5ab905ae,no eligible result,,,,,,,,,,,,,,,0,1,,,,,,,,,2,,,,,4,432,0,0,0,2
-Approx-SVP,110,,3,3215,10336163,no eligible result,,,,,,strict improvement,2887,8335830,07e76138cf221c55a79a5b113eab97d3dc6e2b6349e94dd26070af6ba5ed5584,,,,,,,,07e76138cf221c55a79a5b113eab97d3dc6e2b6349e94dd26070af6ba5ed5584,8335830,public_derived,vectors/242-0/8335830-f84a0f3e56d2ae82.txt,0,1,,,,,,,,,0,,,,,2,220,0,0,0,5
+Approx-SVP,108,,3,2818,7939684,longer,3916,15337371,378,0,2295e651c1b2c4fdf6b049beb5af1cad798f941e33e76d07e33a0acc5ab905ae,no eligible result,,,,,,,,,,,,,,,0,1,,,,,,,,,3,,,,,4,432,0,0,0,5
+Approx-SVP,110,,3,3215,10336163,longer,3659,13385517,121,1,2d946c65723a195736d1906feb134df80bf522b864f94d4b6587aac95b7545ce,strict improvement,2887,8335830,07e76138cf221c55a79a5b113eab97d3dc6e2b6349e94dd26070af6ba5ed5584,,,,,,,,07e76138cf221c55a79a5b113eab97d3dc6e2b6349e94dd26070af6ba5ed5584,8335830,public_derived,vectors/242-0/8335830-f84a0f3e56d2ae82.txt,0,1,,,,,,,,,2,,,,,2,220,0,0,0,8
 Approx-SVP,112,,3,2881,8301376,longer,3978,15821986,113,0,4be753daf21399753996d266d823e3c43799e9078257323441e7ecf175025174,no eligible result,,,,,,,,,,,,,,,0,1,,,,,,,,,2,,,,,3,336,0,0,0,2
 Approx-SVP,116,,6,3049,9294643,longer,4245,18023451,354,0,dcdd263bd962b54c38e6a8d482fa5f157a8e0bbad6746b1cf94ec0a096f274e2,longer,3158,9971184,de36807f3a95c64aad226871a69e0037f53031cfcf7b9440fc8fc184e09e3be1,,,,,,,,,,,,0,1,,,,,,,,,2,,,,,3,348,0,0,0,2
 Approx-SVP,120,,5,3325,11052851,no eligible result,,,,,,strict improvement,3137,9838444,2952447bbda5935994b4f6f16510792e8c337888d55a6373713896a5277743cb,,,,,,,,2952447bbda5935994b4f6f16510792e8c337888d55a6373713896a5277743cb,9838444,public_derived,vectors/310-0/9838444-b57c96086b3128a0.txt,0,1,,,,,,,,,0,,,,,6,720,0,0,0,5
@@ -189,7 +189,7 @@ Approx-SVP,684,https://www.latticechallenge.org/ideallattice-challenge/download/
 Approx-SVP,688,https://www.latticechallenge.org/ideallattice-challenge/download/ideallatticedim688.zip,0,,,vacant,,,,,,vacant,,,,,,,,,,,,,,,0,0,,,,,,,,,0,,,,,3,3,2061,0,0,0
 Approx-SVP,690,https://www.latticechallenge.org/ideallattice-challenge/download/ideallatticedim690.zip,0,,,vacant,,,,,,vacant,,,,,,,,,,,,,,,0,1,,,,,,,,,0,,,,,2,2,1378,0,0,1
 Approx-SVP,692,https://www.latticechallenge.org/ideallattice-challenge/download/ideallatticedim692.zip,0,,,vacant,,,,,,vacant,,,,,,,,,,,,,,,0,1,,,,,,,,,0,,,,,2,2,1382,0,0,1
-Approx-SVP,696,https://www.latticechallenge.org/ideallattice-challenge/download/ideallatticedim696.zip,0,,,vacant,,,,,,vacant,,,,,,,,,,,,,,,0,1,,,,,,,,,0,,,,,6,6,4170,0,0,6
+Approx-SVP,696,https://www.latticechallenge.org/ideallattice-challenge/download/ideallatticedim696.zip,0,,,vacant,,,,,,vacant,,,,,,,,,,,,,,,0,1,,,,,,,,,0,,,,,6,6,4170,0,0,7
 Approx-SVP,700,https://www.latticechallenge.org/ideallattice-challenge/download/ideallatticedim700.zip,1,658346,433419503697,no eligible result,,,,,,no eligible result,,,,,,,,,,,,,,,0,0,,,,,,,,,0,,,,,4,703,2097,0,0,0
 Approx-SVP,704,https://www.latticechallenge.org/ideallattice-challenge/download/ideallatticedim704.zip,0,,,vacant,,,,,,vacant,,,,,,,,,,,,,,,0,1,,,,,,,,,0,,,,,9,9,6327,0,0,1
 Approx-SVP,708,https://www.latticechallenge.org/ideallattice-challenge/download/ideallatticedim708.zip,0,,,vacant,,,,,,vacant,,,,,,,,,,,,,,,0,1,,,,,,,,,0,,,,,2,2,1414,0,0,1
@@ -241,7 +241,7 @@ Approx-SVP,882,https://www.latticechallenge.org/ideallattice-challenge/download/
 Approx-SVP,884,https://www.latticechallenge.org/ideallattice-challenge/download/ideallatticedim884.zip,0,,,vacant,,,,,,vacant,,,,,,,,,,,,,,,0,1,,,,,,,,,0,,,,,2,2,1766,0,0,3
 Approx-SVP,886,https://www.latticechallenge.org/ideallattice-challenge/download/ideallatticedim886.zip,0,,,vacant,,,,,,vacant,,,,,,,,,,,,,,,0,1,,,,,,,,,0,,,,,2,2,1770,0,0,3
 Approx-SVP,888,https://www.latticechallenge.org/ideallattice-challenge/download/ideallatticedim888.zip,0,,,vacant,,,,,,vacant,,,,,,,,,,,,,,,0,1,,,,,,,,,0,,,,,4,4,3548,0,0,5
-Approx-SVP,896,https://www.latticechallenge.org/ideallattice-challenge/download/ideallatticedim896.zip,0,,,vacant,,,,,,vacant,,,,,,,,,,,,,,,0,1,,,,,,,,,0,,,,,7,7,6265,0,0,5
+Approx-SVP,896,https://www.latticechallenge.org/ideallattice-challenge/download/ideallatticedim896.zip,0,,,vacant,,,,,,vacant,,,,,,,,,,,,,,,0,1,,,,,,,,,0,,,,,7,7,6265,0,0,6
 Approx-SVP,900,https://www.latticechallenge.org/ideallattice-challenge/download/ideallatticedim900.zip,0,,,vacant,,,,,,vacant,,,,,,,,,,,,,,,0,0,,,,,,,,,0,,,,,2,2,1798,0,0,0
 Approx-SVP,904,https://www.latticechallenge.org/ideallattice-challenge/download/ideallatticedim904.zip,0,,,vacant,,,,,,vacant,,,,,,,,,,,,,,,0,0,,,,,,,,,0,,,,,2,2,1806,0,0,0
 Approx-SVP,906,https://www.latticechallenge.org/ideallattice-challenge/download/ideallatticedim906.zip,0,,,vacant,,,,,,vacant,,,,,,,,,,,,,,,0,0,,,,,,,,,0,,,,,2,2,1810,0,0,0
@@ -288,16 +288,16 @@ SVP,72,,2,2118,4487133,strict improvement,2104,4425024,182,96,1b6ee19326c2cd5622
 SVP,78,,1,2321,5386912,strict improvement,2274,5169154,79,21,0485392cf2fc569e085009e4cca13beb676c1b09a297105e23c94b439de69d37,no eligible result,,,,,,,,,,,0485392cf2fc569e085009e4cca13beb676c1b09a297105e23c94b439de69d37,5169154,project,vectors/79-21/5169154-e11e5633ac8a2dd8.txt,0,1,0485392cf2fc569e085009e4cca13beb676c1b09a297105e23c94b439de69d37,79,21,5169154,2274,vectors/79-21/5169154-e11e5633ac8a2dd8.txt,1,25dc54117d846df5224334cf0bf234842df6dcb03503ea18f4c1e4253ef9fee8,4,4d99481b0cac0a013e43370dcabf0d55bad59950f3d039e879488af5d2241f66,5174482,2275,strict,3,234,0,0,0,26
 SVP,80,,1,2228,4964701,no eligible result,,,,,,longer,2389,5708857,1e7360e94c9b7da7eea4bc46307e8ac530788f6cd18884f99a509145cf8ac670,,,,,,,,,,,,0,1,,,,,,,,,0,,,,,6,480,0,0,0,26
 SVP,82,,1,2385,5689547,longer,2390,5711920,83,108,7dec6a316d3e0985f16f3e927c00bfac313a5e1c0391cfce8e4ed849496c0aa3,no eligible result,,,,,,,,,,,,,,,0,1,,,,,,,,,4,,,,,2,164,0,0,0,80
-SVP,84,,1,2263,5123297,longer,2451,6006038,129,6,befdc3eb6f3e403774f55a5833b4d58f057df147c521c35875ee7589b8e298f1,no eligible result,,,,,,,,,,,,,,,0,1,,,,,,,,,1,,,,,2,168,0,0,0,83
-SVP,88,,3,2419,5853337,no eligible result,,,,,,no eligible result,,,,,,,,,,,,,,,0,1,,,,,,,,,0,,,,,4,352,0,0,0,26
+SVP,84,,1,2263,5123297,longer,2451,6006038,129,6,befdc3eb6f3e403774f55a5833b4d58f057df147c521c35875ee7589b8e298f1,no eligible result,,,,,,,,,,,,,,,0,1,,,,,,,,,1,,,,,2,168,0,0,0,90
+SVP,88,,3,2419,5853337,no eligible result,,,,,,no eligible result,,,,,,,,,,,,,,,0,1,,,,,,,,,0,,,,,4,352,0,0,0,27
 SVP,92,,5,2464,6071705,no eligible result,,,,,,no eligible result,,,,,,,,,,,,,,,0,1,,,,,,,,,0,,,,,3,276,0,0,0,23
 SVP,96,,3,2408,5797981,no eligible result,,,,,,no eligible result,,,,,,,,,,,,,,,0,1,,,,,,,,,0,,,,,6,576,0,0,0,26
 SVP,100,,5,2559,6550096,no eligible result,,,,,,longer,2564,6576318,3d49609e79d5a057da2afff898d9c7df3932bc87cf7d3585e0f96bd79a1efc6a,,,,,,,,,,,,0,1,,,,,,,,,0,,,,,3,300,0,0,0,19
 SVP,102,,4,2625,6893198,no eligible result,,,,,,"shorter, display tied",2625,6891413,1b25927c68356a0b7bb51bd8e5b93aef7712bf2ab221d09df2be0592906331e7,,,,,,,,,,,,0,1,,,,,,,,,0,,,,,1,102,0,0,0,7
 SVP,104,,2,2620,6865779,no eligible result,,,,,,no eligible result,,,,,,,,,,,,,,,0,1,,,,,,,,,0,,,,,2,208,0,0,0,7
 SVP,106,,1,2565,6577865,no eligible result,,,,,,equal squared length,2565,6577865,e03c1ffd908f46422c42935c2f79f6cac8aeea5d662c655fef94ccc9a48a2230,,,,,,,,,,,,0,1,,,,,,,,,0,,,,,2,212,0,0,0,6
-SVP,108,,2,2657,7061583,no eligible result,,,,,,no eligible result,,,,,,,,,,,,,,,0,1,,,,,,,,,0,,,,,4,432,0,0,0,2
-SVP,110,,7,2663,7091504,no eligible result,,,,,,longer,2785,7754931,2a142a061c6185079c69a31bcce97b9d5372a79f88f7c512d63edcd12a969aee,,,,,,,,,,,,0,1,,,,,,,,,0,,,,,2,220,0,0,0,5
+SVP,108,,2,2657,7061583,no eligible result,,,,,,no eligible result,,,,,,,,,,,,,,,0,1,,,,,,,,,0,,,,,4,432,0,0,0,5
+SVP,110,,7,2663,7091504,no eligible result,,,,,,longer,2785,7754931,2a142a061c6185079c69a31bcce97b9d5372a79f88f7c512d63edcd12a969aee,,,,,,,,,,,,0,1,,,,,,,,,0,,,,,2,220,0,0,0,8
 SVP,112,,3,2672,7140685,no eligible result,,,,,,no eligible result,,,,,,,,,,,,,,,0,1,,,,,,,,,0,,,,,3,336,0,0,0,2
 SVP,116,,3,2785,7754335,no eligible result,,,,,,no eligible result,,,,,,,,,,,,,,,0,1,,,,,,,,,0,,,,,3,348,0,0,0,2
 SVP,120,,2,2781,7735226,no eligible result,,,,,,no eligible result,,,,,,,,,,,,,,,0,1,,,,,,,,,0,,,,,6,720,0,0,0,5
@@ -466,7 +466,7 @@ SVP,684,https://www.latticechallenge.org/ideallattice-challenge/download/idealla
 SVP,688,https://www.latticechallenge.org/ideallattice-challenge/download/ideallatticedim688.zip,0,,,vacant,,,,,,vacant,,,,,,,,,,,,,,,0,0,,,,,,,,,0,,,,,3,3,2061,0,0,0
 SVP,690,https://www.latticechallenge.org/ideallattice-challenge/download/ideallatticedim690.zip,0,,,vacant,,,,,,vacant,,,,,,,,,,,,,,,0,1,,,,,,,,,0,,,,,2,2,1378,0,0,1
 SVP,692,https://www.latticechallenge.org/ideallattice-challenge/download/ideallatticedim692.zip,0,,,vacant,,,,,,vacant,,,,,,,,,,,,,,,0,1,,,,,,,,,0,,,,,2,2,1382,0,0,1
-SVP,696,https://www.latticechallenge.org/ideallattice-challenge/download/ideallatticedim696.zip,0,,,vacant,,,,,,vacant,,,,,,,,,,,,,,,0,1,,,,,,,,,0,,,,,6,6,4170,0,0,6
+SVP,696,https://www.latticechallenge.org/ideallattice-challenge/download/ideallatticedim696.zip,0,,,vacant,,,,,,vacant,,,,,,,,,,,,,,,0,1,,,,,,,,,0,,,,,6,6,4170,0,0,7
 SVP,700,https://www.latticechallenge.org/ideallattice-challenge/download/ideallatticedim700.zip,0,,,vacant,,,,,,vacant,,,,,,,,,,,,,,,0,0,,,,,,,,,0,,,,,4,703,2097,0,0,0
 SVP,704,https://www.latticechallenge.org/ideallattice-challenge/download/ideallatticedim704.zip,0,,,vacant,,,,,,vacant,,,,,,,,,,,,,,,0,1,,,,,,,,,0,,,,,9,9,6327,0,0,1
 SVP,708,https://www.latticechallenge.org/ideallattice-challenge/download/ideallatticedim708.zip,0,,,vacant,,,,,,vacant,,,,,,,,,,,,,,,0,1,,,,,,,,,0,,,,,2,2,1414,0,0,1
@@ -518,7 +518,7 @@ SVP,882,https://www.latticechallenge.org/ideallattice-challenge/download/idealla
 SVP,884,https://www.latticechallenge.org/ideallattice-challenge/download/ideallatticedim884.zip,0,,,vacant,,,,,,vacant,,,,,,,,,,,,,,,0,1,,,,,,,,,0,,,,,2,2,1766,0,0,3
 SVP,886,https://www.latticechallenge.org/ideallattice-challenge/download/ideallatticedim886.zip,0,,,vacant,,,,,,vacant,,,,,,,,,,,,,,,0,1,,,,,,,,,0,,,,,2,2,1770,0,0,3
 SVP,888,https://www.latticechallenge.org/ideallattice-challenge/download/ideallatticedim888.zip,0,,,vacant,,,,,,vacant,,,,,,,,,,,,,,,0,1,,,,,,,,,0,,,,,4,4,3548,0,0,5
-SVP,896,https://www.latticechallenge.org/ideallattice-challenge/download/ideallatticedim896.zip,0,,,vacant,,,,,,vacant,,,,,,,,,,,,,,,0,1,,,,,,,,,0,,,,,7,7,6265,0,0,5
+SVP,896,https://www.latticechallenge.org/ideallattice-challenge/download/ideallatticedim896.zip,0,,,vacant,,,,,,vacant,,,,,,,,,,,,,,,0,1,,,,,,,,,0,,,,,7,7,6265,0,0,6
 SVP,900,https://www.latticechallenge.org/ideallattice-challenge/download/ideallatticedim900.zip,0,,,vacant,,,,,,vacant,,,,,,,,,,,,,,,0,0,,,,,,,,,0,,,,,2,2,1798,0,0,0
 SVP,904,https://www.latticechallenge.org/ideallattice-challenge/download/ideallatticedim904.zip,0,,,vacant,,,,,,vacant,,,,,,,,,,,,,,,0,0,,,,,,,,,0,,,,,2,2,1806,0,0,0
 SVP,906,https://www.latticechallenge.org/ideallattice-challenge/download/ideallatticedim906.zip,0,,,vacant,,,,,,vacant,,,,,,,,,,,,,,,0,0,,,,,,,,,0,,,,,2,2,1810,0,0,0
