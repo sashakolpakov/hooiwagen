@@ -189,6 +189,15 @@ For the [higher-rank trial manifest](../../../evidence/c21ef33217a4e80ab2f727e87
 `--archive-dir` materializes the original inputs from the same ZIPs.
 The run uses one worker and tests both halls on each selected input.
 
+The [rank 492–564 vacancy manifest](../../../evidence/1d34bff95852c5f9da7e1f8f75e6941a55abf85a3a1c50fbc2f1b98b13a5b3f4.gz)
+pins one previously untried original seed-zero input at each of twelve
+advertised ranks. All twelve Approx slots were vacant in the
+[recorded standings snapshot](../../../evidence/38a0756a46489229a6512b02e02cdbb45043e9b8d759180efcf77d2892dc7595.gz).
+The serial schedule starts with the six prime conductors and uses
+`--wide-rows --wide-search --shared-search --live-prime-phase`, widths
+48, 60 and 72, two tours and 600,000 visits per window. Archive files can
+be read directly with `--archive-dir`.
+
 
 The [rank 88–96 leader targets](leader-targets-88-96.json) use the original
 HNF hashes and integer targets from the saved standings. Both halls are

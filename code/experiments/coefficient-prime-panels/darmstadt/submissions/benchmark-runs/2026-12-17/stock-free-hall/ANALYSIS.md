@@ -633,6 +633,21 @@ ceiling already reached 175,411,195,036, or 95.88% of its cutoff.
 [Original frame and determinant checks](../../../evidence/a49e45c69602d7d5157aec7939d6b966f9b7d022053c54014865b2b6f8f21326.gz) ·
 [Exact geometry checker](../../../evidence/073dfecadb53b90dc501faf3a74efd5db38a3833508d6efae8e9c8a42b170fb1.gz)
 
+An exact factorization of the rank-504 terminal frame priced all even
+ordered prefixes. Rank 318 is the first even prefix whose ceiling is
+within the Approx cutoff, at 136,375,911,058. Rank 320 is the first
+even prefix with at least a factor-of-two margin, at 119,594,846,848.
+The first 317 rows are supported on the literal 317-coordinate prefix
+and have Gram determinant $P^2$. Pricing that odd-dimensional head
+gives a squared ceiling of 145,722,460,117 using the half-integer gamma
+formula. The last 53 rows have an identity block on the last 53
+coordinates. The 336-row continuation starts on the unchanged
+square determinant-$P$ prefix with certified ceiling 44,311,696,031.
+[All-even prices](../../../evidence/f88eb6bf2f4e8870581332ee89a6e1e6905fb442ee80476ee7f28df373548f8d.gz) ·
+[Odd head price](../../../evidence/2d2503cebd4c664bd98ad90d8a81bdb7971113a77e836855adedcb6ccf657921.gz) ·
+[Literal support audit](../../../evidence/8156afd41460c586acfa8961e0c05910de71fc6210a2cc8565aff86be9cd01fe.gz) ·
+[Continuation command](../../../evidence/aa062b832aa95395a7e5244d260436666f40857ccb541fd379095311970cb95f.gz)
+
 Prime-conductor phase scoring now uses the redundant coefficient cycle
 of length $p$. If the omitted coefficient is $x$, the physical squared
 norm is $A-2Sx+px^2$, where $A$ and $S$ are the squared norm and sum of
