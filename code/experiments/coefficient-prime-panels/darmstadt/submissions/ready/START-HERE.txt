@@ -28,7 +28,7 @@ Squared norm: 165120493206    Squared Approx cutoff: 182949107659    Length: 406
 Uses the structure of ideal lattices: yes
 Method: Exact original-HNF extension, Hooiwagen rectangular width-112 tours and signed prime-cycle grading
 Attribution: Hooiwagen
-Organizer note: Hooiwagen rectangular width-112 reduction on a rank-312 head from the original organizer lattice, with exact cyclic phase grading. Squared norm 165120493206. First observed at 113.759 native CPU seconds after 10.850 CPU seconds of current preparation and prior recorded source work of 4964.525 CPU seconds. Used ideal structure and stock-free reduction throughout. Hooiwagen repository https://github.com/sashakolpakov/hooiwagen
+Organizer note: Hooiwagen rectangular width-112 reduction on a rank-312 head from the original organizer lattice, with exact cyclic phase grading. Squared norm 165120493206. First observed at 113.759 native CPU seconds after 10.850 CPU seconds of current preparation and prior recorded source work of 4964.525 CPU seconds. Used ideal structure and stock-free reduction throughout. Recorded timing was 117.59 CPU seconds and 117.59 seconds elapsed. Width-112 worker including compilation and final checks. Current preflight and earlier source work are recorded separately. Hooiwagen repository https://github.com/sashakolpakov/hooiwagen
 Reference: https://github.com/sashakolpakov/hooiwagen
 
 Rank 408 — rank-408_index-409_seed-0.txt

@@ -1666,6 +1666,13 @@ The 107 searches used 1,709,205,301 visits and 103.96 CPU
 seconds. All named fibers were empty at squared norm 5,685,840.
 [First 32 fibers](../../../evidence/c5f1386620c34810b27a5812bb5543a08410702f3dea5a33aa54f0f7587f2267.gz) · [Remaining 75 phases](../../../evidence/4b3ddc146d0e2c1f760f567a63a74861ab31d0da8d7b33a2eb051da0a777cdfe.gz)
 
+On 82 / 83 / 9 a warm centered run completed two width-72 tours
+and one width-78 tour in 370.28 CPU seconds. The first 56 rows'
+centered Gram determinant fell to 2.02% of its prior value,
+equivalent to 7.03 times smaller covolume. The best signed orbit
+again gave squared norm 5,860,665, above the strict SVP target.
+[Warm readback and measured guard](../../../evidence/ea29f6b2ea2052b1670954047e3bba01d4809ee0bf0d6fceab56b6160b9da5c3.gz)
+
 Six fresh rank-80 inputs at indices 164 and 165 completed the same
 bounded preset. The new 164 / 5 word had squared norm 5,823,126 in
 28.53 CPU seconds. It is 1.01% above the pending Approx score.
@@ -1684,6 +1691,19 @@ recovered the reveal. The resumed carry reached all 1,317 bits in
 and all 480 unrounded original rows. The best carried grade exceeds
 the Approx cutoff.
 [Continuation and checked basis](../../../evidence/e6358a08fcd4678a5f6674334fff04fd02b9ebb0151c6e23f3ab1e6a3d0e8ff7.gz)
+
+A completed width-42 physical tour gave a verified squared norm
+of 4,544,620,503,339,223,529. The following width-54 invocation
+spent 171.90 native CPU seconds in startup before the outer wall
+guard. The continuation rebuilt the Gram-Schmidt projection from
+the exact width-42 checkpoint, using 0.74 CPU seconds of startup
+per stage, then completed widths 54 and 66 in 273.45 case CPU
+seconds. Enumeration and local basis updates took most of the
+native time. The best original phase weighed
+978,167,922,329,589,997, a 78.48% reduction in squared norm.
+Both terminal frames preserved the exact original coordinate
+section. The observed grade remains above the Approx cutoff.
+[Initial physical readout](../../../evidence/74a038f67dde6807197ffec431679feece104c2c70afc2427557cbe5fea115a2.gz) · [Projection-only restart and exact replay](../../../evidence/1fd997a00e1dc2d15a624709a6f93100e9ced8ba066cc4e0c7bd26d2b0463fbf.gz)
 
 ### Degree-two preparation on rank 162
 
@@ -1850,6 +1870,14 @@ The donor uses 21 of the added directions. A modular check places
 all 449 phases outside the earlier 224-row rational span.
 The result remains above the Approx cutoff.
 [Width-128 readback](../../../evidence/cf5270b902430f584001f5c5ddf855cdb6442c72101c949362282efcebaf8bea.gz)
+
+Continuing on the verified 256-row frame with width 144 gave
+squared norm 1,322,377,133,178 after 400 million projected visits
+and 152.97 CPU seconds. The exact readback checked every phase of
+all retained rows and every native improving callback. The
+improvement over width 128 is 1.13%. The grade is still 6.29
+times the organizer cutoff.
+[Width-144 readback and exact row-change checks](../../../evidence/c067968208d0d68a4344106a27d174dac6c3138558c2502a023991a23bb3b2a8.gz)
 
 The alternate original rank-448 input, index 928, has a full
 112-row chart over the order-eight subfield. The chart took

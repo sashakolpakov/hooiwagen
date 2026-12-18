@@ -12,12 +12,13 @@
       "index": 419,
       "link": "https://github.com/sashakolpakov/hooiwagen",
       "method": "Exact original-HNF extension, Hooiwagen rectangular width-112 tours and signed prime-cycle grading",
-      "note": "Hooiwagen rectangular width-112 reduction on a rank-312 head from the original organizer lattice, with exact cyclic phase grading. Squared norm 165120493206. First observed at 113.759 native CPU seconds after 10.850 CPU seconds of current preparation and prior recorded source work of 4964.525 CPU seconds. Used ideal structure and stock-free reduction throughout. Hooiwagen repository https://github.com/sashakolpakov/hooiwagen",
+      "note": "Hooiwagen rectangular width-112 reduction on a rank-312 head from the original organizer lattice, with exact cyclic phase grading. Squared norm 165120493206. First observed at 113.759 native CPU seconds after 10.850 CPU seconds of current preparation and prior recorded source work of 4964.525 CPU seconds. Used ideal structure and stock-free reduction throughout. Recorded timing was 117.59 CPU seconds and 117.59 seconds elapsed. Width-112 worker including compilation and final checks. Current preflight and earlier source work are recorded separately. Hooiwagen repository https://github.com/sashakolpakov/hooiwagen",
       "q": "165120493206",
       "rank": 418,
       "repository_url": "https://github.com/sashakolpakov/hooiwagen",
       "seed": 0,
       "source_sha": "e0384501f4cb1bca2e2267d1e2a0072a80186fcbc9b31bdf96f39fa1534d41ae",
+      "submission_timing_sha": "e0384501f4cb1bca2e2267d1e2a0072a80186fcbc9b31bdf96f39fa1534d41ae",
       "vector_sha256": "418df56ab0793c32def1fc0ebd668950ba896aac3505606f103e4e8bda00ee31"
     },
     {
@@ -1240,7 +1241,7 @@
     }
   ],
   "files": {
-    "START-HERE.txt": "f15a271c2463953bf7a670ef62aa81f0facc5dbd412e3f24682235dfedcd5348",
+    "START-HERE.txt": "a1ce6481dba3e924024dd25def84878c9374a54bbbb37807c8f8fd4c6fe616b3",
     "rank-190_index-191_seed-0.txt": "1b0ae42fef037089dfe9a7c7c1e4d0794207b5fddc756cc3b5b8c9f254161105",
     "rank-196_index-394_seed-0.txt": "1e6000d7361c95f148c629e7ee5881f107c933f3dc738f8e752fcd41044f4969",
     "rank-198_index-398_seed-0.txt": "9f71b344f3a0faaba92043d30d7990492438f5ecf94537e85758113fcd9132a3",
