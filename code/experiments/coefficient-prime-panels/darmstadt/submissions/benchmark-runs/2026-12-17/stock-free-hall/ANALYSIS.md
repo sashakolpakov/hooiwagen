@@ -956,18 +956,25 @@ hall entry is a verified organizer-band acquisition.
 [Support and Gram evidence](../../../evidence/f9666cf4bb98f60cc5176c89b6d3758facfada37eb7064e14d37a4455200fcad.gz) ·
 [Exact first-112 ceiling](../../../evidence/b66bcef6751eb289ed3cea744622348c0fdb8fc4f222d8747eddddb076c99e3a.gz)
 
-The 18 December 01:31 UTC registry snapshot separates measured
+The 18 December 03:12 UTC registry snapshot separates measured
 preparation and search from the earlier input range check. Signed
 returns in this table include research words above a leader or
 outside its qualifying band.
 
-| Rank range | Stages | Original inputs | Stages with signed returns | Recorded preparation guards |
-|---|---:|---:|---:|---:|
-| 52–99 | 520 | 322 | 449 | 0 |
-| 100–199 | 76 | 25 | 76 | 0 |
-| 200–399 | 351 | 90 | 351 | 0 |
-| 400–599 | 71 | 37 | 38 | 25 |
-| 600 and above | 47 | 29 | 1 | 31 |
+| Rank range | Stages | Original inputs | Stages with signed returns | Preparation guards | Ready SVP | Ready Approx |
+|---|---:|---:|---:|---:|---:|---:|
+| 52–83 | 806 | 606 | 730 | 0 | 10 | 12 |
+| 84–149 | 128 | 69 | 119 | 0 | 0 | 0 |
+| 150–259 | 118 | 52 | 111 | 0 | 0 | 12 |
+| 260–399 | 291 | 69 | 291 | 0 | 0 | 33 |
+| 400–599 | 97 | 52 | 62 | 25 | 0 | 2 |
+| 600–1,024 | 92 | 65 | 3 | 68 | 0 | 0 |
+
+Rank 166 is the smallest listed or offered SVP dimension with a
+vacancy and no ready submission. At ranks 600 and above, 68 of the
+92 recorded stages reached a preparation limit. At ranks 84–149,
+119 stages produced signed returns and the ready count is zero.
+The two ranges need different experiments.
 
 Increasing the search limit only affects stages that finish
 preparation. A high fixture that hits an arithmetic guard merits
@@ -976,7 +983,21 @@ full-precision frame deserves a separate test of extraction against
 its exact support geometry. For the lower-rank gaps, test the
 untried public inputs before extending the budget on fixtures with
 completed searches.
-[Frozen hall database](https://github.com/sashakolpakov/hooiwagen/blob/16b4db5b5bb28b1325395bfab336f4bd09f07a8e/code/experiments/coefficient-prime-panels/darmstadt/submissions/entries.sqlite3)
+[Frozen hall database](https://github.com/sashakolpakov/hooiwagen/blob/ac17f52dcf0ff1763e9ab1a5533652b696b34acd/code/experiments/coefficient-prime-panels/darmstadt/submissions/entries.sqlite3)
+
+The checked wide observer had a narrower physical-norm recorder
+than its row coefficients. Its counter advanced before applying the
+32-bit magnitude and 64-bit squared-norm limits. On the original
+rank-618 and rank-620 starting frames, all 446 rows in each frame
+exceeded at least one recording limit. A separate diagnostic stream
+used checked unsigned 128-bit arithmetic with a GMP fallback to
+record nine and ten exact decreasing grades. Its shortest original
+input rows had squared norms 198,518,205,527,386,155,908,491 and
+396,272,182,835,987,506,890,402. This audit visited only the frozen
+input rows. All original row memberships and the paid basis
+determinants were checked. The wider stream is separate from the
+existing hall-band qualifiers and search stops.
+[Original frame replay and arithmetic controls](../../../evidence/edf3b1b870118f0053676c44ed6ed3e1c8e5a45b3e8357cc43a3cb1fc96f5123.gz)
 
 1. **Choose the support against the target.** Compare smaller and
    larger supports at a fixed budget on the same HNF. Use a full frame
@@ -1094,6 +1115,19 @@ the per-window guard. The attained word is above the cutoff despite
 the certified existence bound in the same span.
 [Signed transient, determinant and node accounting](../../../evidence/7de2e38932e8a64411459123ca21f2f6cfe6fecad9b480ddbc58e6e229160163.gz)
 
+On the non-dyadic 632 / 1,268 / 0 input, the literal relation
+\((1+X^2)\Phi_{1268}=1+X^{634}\) makes \(X^{317}\) an imaginary
+unit. The physical coordinates \((j,j+317)\), for \(0\le j<227\),
+give an isometric 454-row Gaussian section. Its original-HNF
+congruence has a Gaussian divisor of norm \(P\). Exact readback
+verified all 454 triangular rows and the 3,160-bit Gaussian
+column. Blichfeldt pricing gives a squared existence ceiling of
+13,276,355,028 against the organizer Approx cutoff 418,156,529,364.
+This uses the same support dimension as the scheduled contiguous
+benchmark case, with a different physical support. The ceiling
+is a certificate for the section.
+[Original archive member, Gaussian chart and exact pricing](../../../evidence/70c66d31a3c0dfb64f42664a29c1839a3a8f202c39dece514ebd5021483ce7b1.gz)
+
 ### Rank-84 seed selection and retained basis
 
 The exact organizer determinants of 32 consecutive seeds on index
@@ -1123,6 +1157,16 @@ run. They took 26.58 and 22.59 CPU seconds, respectively. Both
 retained squared norm 6,453,892 across verified original terminal
 bases. The tested forms gave the same hall outcome on this fixture.
 [Exact physical replay of both ordering metrics](../../../evidence/249a4288632c51dad9f6e6779cf7e75471c6b422156a3c34117a5b7cfed8b172.gz)
+
+An exact reversed-dual lift on the same 84 / 129 / 133 source
+lowered the continuous strict-Approx search proxy from about
+4.01×10¹⁸ to 4.99×10¹⁷. The two width-84 tours on the resulting
+primal basis took 27.22 CPU seconds and visited 34,260,469
+projected nodes. Their best original signed phase had squared norm
+7,262,866. The previously retained 6,453,892 word still gives the
+better physical grade. Search geometry and attained quality went
+in different directions on this replay.
+[Exact primal lifts and two measured stages](../../../evidence/e7744109f77b3d4531d93df31c4c357f6cd64560d52ca9528c309e884a9c4f7a.gz)
 
 The Gaussian chart also transfers to conductors with a literal
 imaginary shift in the power basis. On 84 / 172 / 1, the shift is
