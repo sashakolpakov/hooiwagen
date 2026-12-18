@@ -3690,7 +3690,7 @@ We also enumerated the complete projected balls in rows
 first-position and last-position states contain 26 and 22 signed
 nonzero points at projected squared radius $2^{24}$, and 7,238
 and 6,686 at $2^{25}$. A determinant-minus-one change of coordinates
-preserved each signed vector set, while the unit-address counts
+preserved each signed vector set, while the unit-address grade multisets
 changed. At the larger radius the best uncorrected physical lifts
 were about 2.422 and 2.824 billion squared. These lifts and the
 physical outputs of the full window rank the two states differently.
@@ -3730,10 +3730,10 @@ $(\sum_i E_i^2+p E_j^2)/p^2$. In particular the centered sum is a
 necessary lower bound, and minimizing over all phases requires just
 the smallest squared $E_j$. Signed pairs of rows from two fixed
 full frames gave 2,218,756 relative phase and sign labels. Five
-passed the centered lower bound for a strict incumbent improvement.
-Each was the zero word. Independent signed integer convolution
-agreed. This excluded the entire prescribed uncorrected family
-without a wider lattice search.
+passed the centered lower bound at the strict public replacement
+cap of 5,435,892. Each was the zero word. Independent signed integer convolution
+agreed. This excluded the prescribed uncorrected family at that cap without a wider
+lattice search.
 
 We then allowed integral corrections in the first 16 or 32 paid
 rows. A fixed floating projected shortlist was followed by an
@@ -3867,3 +3867,31 @@ affine prefixes.
 [Exact prefix closure](../../../evidence/f80f067327e37ff870c0a11738c3144a75fa24fd75822384d01915e6c38659b4.gz)
 · [Prefix proof and execution directions](../../../evidence/f96ba3e7383088d0c6e5800066ee9056eadb3a78848a655d33e130d9a61ea91f.gz)
 · [Shifted-tree source](../../../evidence/da78545beedf8f2587e748b284ca115a9448f3116c4a31f44f5c11f8b6c8f525.gz).
+
+**Selection retest.** On the same two authenticated rank-320 frames,
+orthogonal matching pursuit picked rows by their incremental reduction
+in the continuous squared floor for the fixed anchor. The floating
+selection used a deterministic tie rule. Every span was then
+repriced with exact rational arithmetic and searched with the
+original integer coefficient norm. All four floors fell below the
+30% target. Their ceilings were 5,349,150,730 and 5,005,290,874 in
+one arm and 5,379,740,861 and 4,875,672,869 in the other. The exact
+integer trees again visited 17 and 33 nodes in each arm and each
+returned just the anchor. The test reduced the continuous floor by
+selecting rows, while finding no integral improvement in those
+spans. It took 1.247 internal CPU seconds on the paid frames.
+[Selected rows and exact integer closure](../../../evidence/aa13789ff77223da9265b26656ad523ec2e06289361bcd23cbbfebb2e366cc6b.gz).
+
+**Orbit labels at rank 512.** A signed negacyclic rotation preserves
+physical norm. Orient the vector with a positive coefficient of
+largest magnitude at coordinate zero and choose the lexicographically
+largest such orientation. Every orbit representative has the same
+maximal-coordinate tag, so one additional residue uniquely labels
+these orbits through the full Approx cutoff. The replay covers
+200,704 signed phases of 196 archived words, 188 distinct orbits,
+and four separate original-input controls with tied maxima. It checks
+the canonical representative and the exact residue under every
+tested phase. Recovering an unknown word from a label remains open.
+[Proof of orbit-label injectivity](../../../evidence/05772695938f8540d9cfc29ab8dd0b5be81a0e4a7582e2cd59d421fd028e7988.gz)
+· [Signed-phase replay summary](../../../evidence/4fa9a7678af3959c4effdb81126026a57032bb8a0c78440fa7b22c8fd84daf57.gz)
+· [Frozen replay archive](../../../evidence/41598a53242779962e040d4ed4d3702399b3aecb3cf5662fb024b251e5ca9b21.gz).
