@@ -39,7 +39,7 @@ def cutoff_limits(home, proofs, row, known):
 def add_cutoff_comments(db, home):
     db.execute("""CREATE TABLE certified_cutoff_comments(
         hnf_sha TEXT NOT NULL, hall TEXT NOT NULL, rank INTEGER NOT NULL,
-        idx INTEGER NOT NULL, seed INTEGER NOT NULL, cutoff_q TEXT NOT NULL,
+        idx INTEGER NOT NULL, seed INTEGER NOT NULL, scope TEXT NOT NULL, cutoff_q TEXT NOT NULL,
         minimum_q TEXT NOT NULL, gap_q TEXT NOT NULL, certificate_id TEXT NOT NULL,
         proof_url TEXT NOT NULL, submission_comment TEXT NOT NULL,
         PRIMARY KEY(hnf_sha,hall))""")
@@ -48,6 +48,7 @@ def add_cutoff_comments(db, home):
         return {}
     limits = {sha: (int(svp), int(approx)) for sha, svp, approx in db.execute(
         'SELECT hnf_sha,svp_q_max,approx_q_max FROM hall_cutoffs WHERE svp_q_max IS NOT NULL')}
+    listed_ranks = {rank for rank, in db.execute('SELECT DISTINCT rank FROM dimension_opportunities')}
     comments = {}
     with closing(sqlite3.connect(database.resolve().as_uri() + '?mode=ro', uri=True)) as proofs:
         for sha, rank, index, seed, q, certificate in proofs.execute("""
@@ -58,18 +59,21 @@ def add_cutoff_comments(db, home):
         """):
             low = int(q)
             bounds = cutoff_limits(home, proofs, (sha, rank, index, seed), limits)
+            listed = rank in listed_ranks
+            scope = 'listed_dimension' if listed else 'generator_only'
+            input_kind = 'organizer' if listed else 'generator-only'
             for hall, bound in zip(('SVP', 'Approx-SVP'), bounds, strict=True):
                 if low <= bound:
                     continue
                 note = (
-                    f"On organizer index {index}, seed {seed}, the certified shortest squared norm "
+                    f"On {input_kind} index {index}, seed {seed}, the certified shortest squared norm "
                     f"is {low:,}. The organizer {hall} squared cutoff is {bound:,}, so no vector "
                     f"on this input can qualify for {hall}."
                 )
                 if certificate is None:
                     raise ValueError(f"Certified minimum {sha} has no proof record")
-                db.execute('INSERT INTO certified_cutoff_comments VALUES(?,?,?,?,?,?,?,?,?,?,?)',
-                           (sha,hall,rank,index,seed,str(bound),str(low),str(low-bound),certificate,
+                db.execute('INSERT INTO certified_cutoff_comments VALUES(?,?,?,?,?,?,?,?,?,?,?,?)',
+                           (sha,hall,rank,index,seed,scope,str(bound),str(low),str(low-bound),certificate,
                             PROOF_ARCHIVE,f"{note} Proof archive {PROOF_ARCHIVE}"))
                 comments.setdefault(sha, []).append(note)
     return comments

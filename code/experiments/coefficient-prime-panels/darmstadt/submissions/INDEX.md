@@ -2,7 +2,7 @@
 
 [End-to-end Hooiwagen queue](STRICT-CAMPAIGN.csv) · [Historical method comparisons](HOOIWAGEN-ENTRIES.csv) · [Whole-list assessment](WHOLE-LIST.md) · [Every posting](ALL-POSTINGS.csv) · [Vacancies and replacements](HALL-DIMENSIONS.csv)
 
-9175 distinct signed vectors on 1072 organizer inputs. 1502 public organizer posting observations across 4 archived snapshots. 0 manual submission status events recorded.
+9226 distinct signed vectors on 1073 organizer inputs. 1502 public organizer posting observations across 4 archived snapshots. 0 manual submission status events recorded.
 
 ## End-to-end Hooiwagen Approx-SVP package
 
@@ -70,7 +70,7 @@
 
 ## Historical entries with designated halls
 
-2704 signed entries with a target hall and source attribution.
+2756 signed entries with a target hall and source attribution.
 
 | Target hall | Rank | Index | Seed | Squared length | Attribution | Signed vector |
 |---|---:|---:|---:|---:|---|---|
@@ -2201,6 +2201,58 @@
 | Approx-SVP | 560 | 1124 | 0 | 319,265,659,143 | Public source: Christopher Smith. Transformation: Hooiwagen. [Source](https://www.latticechallenge.org/ideallattice-challenge/solution.php?id=18&filename=alphasvphalloffame.txt) | [Vector](vectors/1124-0/319265659143-e24f811e3f57e04e.txt) |
 | Approx-SVP | 618 | 619 | 0 | 198,518,205,527,386,155,908,491 | Hooiwagen | [Vector](vectors/619-0/198518205527386155908491-6614bbdd879a14c3.txt) |
 | Approx-SVP | 620 | 1244 | 0 | 396,272,182,835,987,506,890,402 | Hooiwagen | [Vector](vectors/1244-0/396272182835987506890402-13ce17d7e6125ecd.txt) |
+| Approx-SVP | 632 | 1268 | 0 | 36,869,715,803,183,439 | Hooiwagen [Source](https://github.com/sashakolpakov/hooiwagen) | [Vector](vectors/1268-0/36869715803183439-62ba47c3d7cac223.txt) |
+| Approx-SVP | 632 | 1268 | 0 | 91,249,132,297,036,307 | Hooiwagen [Source](https://github.com/sashakolpakov/hooiwagen) | [Vector](vectors/1268-0/91249132297036307-2c92883e8412219a.txt) |
+| Approx-SVP | 632 | 1268 | 0 | 59,675,748,623,393,860 | Hooiwagen [Source](https://github.com/sashakolpakov/hooiwagen) | [Vector](vectors/1268-0/59675748623393860-7c47ad5e4981a6dd.txt) |
+| Approx-SVP | 632 | 1268 | 0 | 9,863,196,970,772,694 | Hooiwagen [Source](https://github.com/sashakolpakov/hooiwagen) | [Vector](vectors/1268-0/9863196970772694-25bb1ffc6f653da9.txt) |
+| Approx-SVP | 632 | 1268 | 0 | 11,106,115,578,309,048 | Hooiwagen [Source](https://github.com/sashakolpakov/hooiwagen) | [Vector](vectors/1268-0/11106115578309048-f701437e60cef95b.txt) |
+| Approx-SVP | 632 | 1268 | 0 | 44,834,439,760,114,395 | Hooiwagen [Source](https://github.com/sashakolpakov/hooiwagen) | [Vector](vectors/1268-0/44834439760114395-dc6730fb9b3f130a.txt) |
+| Approx-SVP | 632 | 1268 | 0 | 44,988,946,721,241,067 | Hooiwagen [Source](https://github.com/sashakolpakov/hooiwagen) | [Vector](vectors/1268-0/44988946721241067-5823719b8e64d547.txt) |
+| Approx-SVP | 632 | 1268 | 0 | 11,806,919,025,304,421 | Hooiwagen [Source](https://github.com/sashakolpakov/hooiwagen) | [Vector](vectors/1268-0/11806919025304421-2479cb3d3367dac7.txt) |
+| Approx-SVP | 632 | 1268 | 0 | 37,766,406,396,439,673 | Hooiwagen [Source](https://github.com/sashakolpakov/hooiwagen) | [Vector](vectors/1268-0/37766406396439673-f8bf706ef623be5a.txt) |
+| Approx-SVP | 632 | 1268 | 0 | 70,454,198,381,167,333 | Hooiwagen [Source](https://github.com/sashakolpakov/hooiwagen) | [Vector](vectors/1268-0/70454198381167333-ccc2b00611df3ee6.txt) |
+| Approx-SVP | 632 | 1268 | 0 | 13,707,569,232,612,108 | Hooiwagen [Source](https://github.com/sashakolpakov/hooiwagen) | [Vector](vectors/1268-0/13707569232612108-3bbe88c4ab122d7b.txt) |
+| Approx-SVP | 632 | 1268 | 0 | 36,780,777,888,213,852 | Hooiwagen [Source](https://github.com/sashakolpakov/hooiwagen) | [Vector](vectors/1268-0/36780777888213852-259fd3e37cc99751.txt) |
+| Approx-SVP | 632 | 1268 | 0 | 119,850,273,093,059,486 | Hooiwagen [Source](https://github.com/sashakolpakov/hooiwagen) | [Vector](vectors/1268-0/119850273093059486-e85e84b718fbefad.txt) |
+| Approx-SVP | 632 | 1268 | 0 | 18,165,795,324,709,611 | Hooiwagen [Source](https://github.com/sashakolpakov/hooiwagen) | [Vector](vectors/1268-0/18165795324709611-17be1e9098b91f67.txt) |
+| Approx-SVP | 632 | 1268 | 0 | 79,995,399,317,658,636 | Hooiwagen [Source](https://github.com/sashakolpakov/hooiwagen) | [Vector](vectors/1268-0/79995399317658636-d5dbc36b0da355df.txt) |
+| Approx-SVP | 632 | 1268 | 0 | 27,690,978,793,099,145 | Hooiwagen [Source](https://github.com/sashakolpakov/hooiwagen) | [Vector](vectors/1268-0/27690978793099145-fc34c5aa6f4bfb23.txt) |
+| Approx-SVP | 632 | 1268 | 0 | 21,973,185,741,289,385 | Hooiwagen [Source](https://github.com/sashakolpakov/hooiwagen) | [Vector](vectors/1268-0/21973185741289385-0119f32603eed265.txt) |
+| Approx-SVP | 632 | 1268 | 0 | 11,117,283,854,013,904 | Hooiwagen [Source](https://github.com/sashakolpakov/hooiwagen) | [Vector](vectors/1268-0/11117283854013904-802475011ee1af9b.txt) |
+| Approx-SVP | 632 | 1268 | 0 | 27,799,962,910,437,056 | Hooiwagen [Source](https://github.com/sashakolpakov/hooiwagen) | [Vector](vectors/1268-0/27799962910437056-c0fbaa1e23ea7363.txt) |
+| Approx-SVP | 632 | 1268 | 0 | 46,189,413,556,900,587 | Hooiwagen [Source](https://github.com/sashakolpakov/hooiwagen) | [Vector](vectors/1268-0/46189413556900587-5487084ae5389081.txt) |
+| Approx-SVP | 632 | 1268 | 0 | 112,912,932,056,596,007 | Hooiwagen [Source](https://github.com/sashakolpakov/hooiwagen) | [Vector](vectors/1268-0/112912932056596007-bbbc94e06c1ae181.txt) |
+| Approx-SVP | 632 | 1268 | 0 | 24,278,202,489,766,350 | Hooiwagen [Source](https://github.com/sashakolpakov/hooiwagen) | [Vector](vectors/1268-0/24278202489766350-eba8661862c0bf13.txt) |
+| Approx-SVP | 632 | 1268 | 0 | 26,583,753,222,227,363 | Hooiwagen [Source](https://github.com/sashakolpakov/hooiwagen) | [Vector](vectors/1268-0/26583753222227363-e4d1cac033e4408e.txt) |
+| Approx-SVP | 632 | 1268 | 0 | 47,304,704,371,741,596 | Hooiwagen [Source](https://github.com/sashakolpakov/hooiwagen) | [Vector](vectors/1268-0/47304704371741596-8378e54af92ab7fc.txt) |
+| Approx-SVP | 632 | 1268 | 0 | 22,076,698,093,889,825 | Hooiwagen [Source](https://github.com/sashakolpakov/hooiwagen) | [Vector](vectors/1268-0/22076698093889825-550e4c83ac6758fa.txt) |
+| Approx-SVP | 632 | 1268 | 0 | 9,846,837,731,112,934 | Hooiwagen [Source](https://github.com/sashakolpakov/hooiwagen) | [Vector](vectors/1268-0/9846837731112934-1896c784d9f4d1fe.txt) |
+| Approx-SVP | 632 | 1268 | 0 | 24,292,910,520,056,566 | Hooiwagen [Source](https://github.com/sashakolpakov/hooiwagen) | [Vector](vectors/1268-0/24292910520056566-eb0d27d7049f03e6.txt) |
+| Approx-SVP | 632 | 1268 | 0 | 34,020,929,855,182,704 | Hooiwagen [Source](https://github.com/sashakolpakov/hooiwagen) | [Vector](vectors/1268-0/34020929855182704-0fcda4969e3de781.txt) |
+| Approx-SVP | 632 | 1268 | 0 | 13,717,222,017,287,100 | Hooiwagen [Source](https://github.com/sashakolpakov/hooiwagen) | [Vector](vectors/1268-0/13717222017287100-0ad9f21cbd8e5b76.txt) |
+| Approx-SVP | 632 | 1268 | 0 | 70,470,865,273,122,125 | Hooiwagen [Source](https://github.com/sashakolpakov/hooiwagen) | [Vector](vectors/1268-0/70470865273122125-c7da8e6d6e25e6be.txt) |
+| Approx-SVP | 632 | 1268 | 0 | 46,211,113,704,177,787 | Hooiwagen [Source](https://github.com/sashakolpakov/hooiwagen) | [Vector](vectors/1268-0/46211113704177787-bf92381043bfd76b.txt) |
+| Approx-SVP | 632 | 1268 | 0 | 34,066,304,145,522,634 | Hooiwagen [Source](https://github.com/sashakolpakov/hooiwagen) | [Vector](vectors/1268-0/34066304145522634-1bbad07e3784d16d.txt) |
+| Approx-SVP | 632 | 1268 | 0 | 29,789,820,086,494,784 | Hooiwagen [Source](https://github.com/sashakolpakov/hooiwagen) | [Vector](vectors/1268-0/29789820086494784-74616946d5e5499f.txt) |
+| Approx-SVP | 632 | 1268 | 0 | 75,638,511,956,570,916 | Hooiwagen [Source](https://github.com/sashakolpakov/hooiwagen) | [Vector](vectors/1268-0/75638511956570916-849712c68b6c9f29.txt) |
+| Approx-SVP | 632 | 1268 | 0 | 59,610,411,137,713,979 | Hooiwagen [Source](https://github.com/sashakolpakov/hooiwagen) | [Vector](vectors/1268-0/59610411137713979-8817e67a34496f25.txt) |
+| Approx-SVP | 632 | 1268 | 0 | 30,097,575,384,483,368 | Hooiwagen [Source](https://github.com/sashakolpakov/hooiwagen) | [Vector](vectors/1268-0/30097575384483368-aeb01a0b4f6ff5fd.txt) |
+| Approx-SVP | 632 | 1268 | 0 | 76,013,260,717,351,428 | Hooiwagen [Source](https://github.com/sashakolpakov/hooiwagen) | [Vector](vectors/1268-0/76013260717351428-288043d13b091216.txt) |
+| Approx-SVP | 632 | 1268 | 0 | 11,766,574,936,845,864 | Hooiwagen [Source](https://github.com/sashakolpakov/hooiwagen) | [Vector](vectors/1268-0/11766574936845864-ee5c5a8a3ec47f7a.txt) |
+| Approx-SVP | 632 | 1268 | 0 | 346,752,361,203,479,617 | Hooiwagen [Source](https://github.com/sashakolpakov/hooiwagen) | [Vector](vectors/1268-0/346752361203479617-0b4dbc8d64aa4ce3.txt) |
+| Approx-SVP | 632 | 1268 | 0 | 26,627,704,727,611,192 | Hooiwagen [Source](https://github.com/sashakolpakov/hooiwagen) | [Vector](vectors/1268-0/26627704727611192-3116e48d52d72cdf.txt) |
+| Approx-SVP | 632 | 1268 | 0 | 14,679,716,260,410,355 | Hooiwagen [Source](https://github.com/sashakolpakov/hooiwagen) | [Vector](vectors/1268-0/14679716260410355-cc5fb493732a2f7e.txt) |
+| Approx-SVP | 632 | 1268 | 0 | 14,708,230,017,828,830 | Hooiwagen [Source](https://github.com/sashakolpakov/hooiwagen) | [Vector](vectors/1268-0/14708230017828830-1a69b5c6734359ee.txt) |
+| Approx-SVP | 632 | 1268 | 0 | 11,796,390,418,437,861 | Hooiwagen [Source](https://github.com/sashakolpakov/hooiwagen) | [Vector](vectors/1268-0/11796390418437861-459c63d9fbed3604.txt) |
+| Approx-SVP | 632 | 1268 | 0 | 11,691,036,754,519,209 | Hooiwagen [Source](https://github.com/sashakolpakov/hooiwagen) | [Vector](vectors/1268-0/11691036754519209-68493c71ac49cede.txt) |
+| Approx-SVP | 632 | 1268 | 0 | 79,976,755,766,956,321 | Hooiwagen [Source](https://github.com/sashakolpakov/hooiwagen) | [Vector](vectors/1268-0/79976755766956321-f935237e542b5ae4.txt) |
+| Approx-SVP | 632 | 1268 | 0 | 91,270,621,727,489,144 | Hooiwagen [Source](https://github.com/sashakolpakov/hooiwagen) | [Vector](vectors/1268-0/91270621727489144-771cdcfd285ca38e.txt) |
+| Approx-SVP | 632 | 1268 | 0 | 37,767,436,551,155,120 | Hooiwagen [Source](https://github.com/sashakolpakov/hooiwagen) | [Vector](vectors/1268-0/37767436551155120-cad6c64fb446d30b.txt) |
+| Approx-SVP | 632 | 1268 | 0 | 112,876,940,797,750,063 | Hooiwagen [Source](https://github.com/sashakolpakov/hooiwagen) | [Vector](vectors/1268-0/112876940797750063-d12f5cc1bae20c74.txt) |
+| Approx-SVP | 632 | 1268 | 0 | 47,271,129,314,528,089 | Hooiwagen [Source](https://github.com/sashakolpakov/hooiwagen) | [Vector](vectors/1268-0/47271129314528089-c0a24215e08bae16.txt) |
+| Approx-SVP | 632 | 1268 | 0 | 18,072,336,660,710,239 | Hooiwagen [Source](https://github.com/sashakolpakov/hooiwagen) | [Vector](vectors/1268-0/18072336660710239-0eef34079b8ce2a1.txt) |
+| Approx-SVP | 632 | 1268 | 0 | 119,623,733,021,196,954 | Hooiwagen [Source](https://github.com/sashakolpakov/hooiwagen) | [Vector](vectors/1268-0/119623733021196954-fd7267100de18021.txt) |
+| Approx-SVP | 632 | 1268 | 0 | 346,730,969,449,705,209 | Hooiwagen [Source](https://github.com/sashakolpakov/hooiwagen) | [Vector](vectors/1268-0/346730969449705209-b127287827e4458d.txt) |
 | Approx-SVP | 720 | 1448 | 0 | 595,443,322,043,279,149 | Hooiwagen [Source](https://github.com/sashakolpakov/hooiwagen) | [Vector](vectors/1448-0/595443322043279149-e0f644a582903a50.txt) |
 | Approx-SVP | 720 | 1448 | 0 | 259,533,530,922,247,098 | Hooiwagen [Source](https://github.com/sashakolpakov/hooiwagen) | [Vector](vectors/1448-0/259533530922247098-62f8739044757500.txt) |
 | Approx-SVP | 720 | 1448 | 0 | 1,296,828,545,368,742,711 | Hooiwagen [Source](https://github.com/sashakolpakov/hooiwagen) | [Vector](vectors/1448-0/1296828545368742711-64013d15c26a1eb4.txt) |
@@ -3759,6 +3811,7 @@ The shortest archived vector can be a credited reference or an above-cutoff rese
 | 346 | 347 | 0 | 1 | [118,148,795,770](vectors/347-0/118148795770-b54b367685041527.txt) | [118,148,795,770](vectors/347-0/118148795770-b54b367685041527.txt) |
 | 348 | 349 | 0 | 1 | [94,082,007,191](vectors/349-0/94082007191-b92f0aa5137d0eae.txt) | [94,082,007,191](vectors/349-0/94082007191-b92f0aa5137d0eae.txt) |
 | 348 | 413 | 0 | 1 | [309,291,263,847](vectors/413-0/309291263847-78cec994201f33ba.txt) | — |
+| 348 | 531 | 0 | 1 | [308,288,653,743](vectors/531-0/308288653743-180c950b8e50b2ee.txt) | — |
 | 352 | 353 | 0 | 1 | [91,162,723,313](vectors/353-0/91162723313-23e43f936122fa05.txt) | [91,162,723,313](vectors/353-0/91162723313-23e43f936122fa05.txt) |
 | 356 | 537 | 0 | 1 | [127,983,758,168](vectors/537-0/127983758168-822654c2613611d6.txt) | [127,983,758,168](vectors/537-0/127983758168-822654c2613611d6.txt) |
 | 358 | 359 | 0 | 1 | [90,734,089,261](vectors/359-0/90734089261-a468c47e0e4c7d8e.txt) | [90,734,089,261](vectors/359-0/90734089261-a468c47e0e4c7d8e.txt) |
@@ -3846,7 +3899,7 @@ The shortest archived vector can be a credited reference or an above-cutoff rese
 | 616 | 667 | 0 | 1 | [10,771,138,586,067,774,103](vectors/667-0/10771138586067774103-e7b64ddcdd0a54f2.txt) | — |
 | 618 | 619 | 0 | 2 | [8,641,357,892,592,171,193](vectors/619-0/8641357892592171193-b81dd520e043ba0c.txt) | — |
 | 620 | 1244 | 0 | 2 | [10,010,941,447,279,087,397](vectors/1244-0/10010941447279087397-77c9d8c98d961808.txt) | — |
-| 632 | 1268 | 0 | 29 | [15,109,294,263,895,279](vectors/1268-0/15109294263895279-39245413b8a249b2.txt) | — |
+| 632 | 1268 | 0 | 79 | [9,846,837,731,112,934](vectors/1268-0/9846837731112934-1896c784d9f4d1fe.txt) | — |
 | 652 | 653 | 0 | 4 | [392,941,106,778](vectors/653-0/392941106778-0f7e8909e981d107.txt) | — |
 | 656 | 1245 | 0 | 1 | [449,268,920,314](vectors/1245-0/449268920314-d3012e7d652cfbdf.txt) | — |
 | 660 | 661 | 0 | 3 | [339,817,275,945](vectors/661-0/339817275945-3da3e8d2b972a069.txt) | — |

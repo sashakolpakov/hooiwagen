@@ -1333,6 +1333,14 @@ independent check computed the determinant of the full
 original HNF row. This is a positive-shift checkpoint.
 [1,976-bit checkpoint and exact determinant](../../../evidence/bfda2955bea26c9acc5c1257d0367b64c56960193f922b079c3eabd442bc89cf.gz)
 
+At the following 1,977-bit stage, a separate comparison verified
+the identical saved change matrix in 5.71 CPU seconds by replaying
+committed integer operations. The full determinant calculation on
+the same matrix took 75.18 CPU seconds. The checker verified all
+262,144 coefficients and determinant one. Two failure controls
+rejected an altered coefficient and an incomplete operation log.
+[Reproducible comparison and exact checker](quartic-operation-check/README.md)
+
 ### Rank-84 seed selection and retained basis
 
 The exact organizer determinants of 32 consecutive seeds on index
@@ -1519,6 +1527,16 @@ covolume by a factor of 54,614.52 and moved the weakest crossing
 one boundary earlier. It used 52.38 worker CPU seconds. Both exact
 changes preserved the original section lattice.
 [Size reduction](../../../evidence/080f6c31f6792ce023a4bc7dc2a896169984ddbb95b61f0d61a10d7b048dadea.gz) · [Single-pair swap](../../../evidence/e138980b177cc976ddad189cb65bb5443571e61fa62d41c05764266c7581900f.gz)
+
+The same paired ordering transferred on the independent
+632 / 1,268 / 0 input with its checked 454-row Gaussian section.
+The first initial-relaxation improvement moved from 220.436 to
+135.166 native CPU seconds. Under the same 420-second native wall
+limit the best phase-checked squared norm decreased from
+15,109,294,263,895,279 to 9,846,837,731,112,934, or 34.83%.
+The interleaved run completed one spread tour. Both signed results
+exceed the organizer cutoff.
+[Held-out exact readout and matched clocks](../../../evidence/9e16aa88e1617fc915e6e03ab00c511f8ba5f8a5761d574f88cf885e4230b0a3.gz)
 
 ### Fresh rank-82 inputs after a retained-frame stall
 
