@@ -87,7 +87,7 @@
 | 10 | 22 | 3625 | 894,481 | 95,231,094 | No exact signed match in archived Approx-SVP postings | [Form text](vectors/22-3625/894481-38db32f8e14557b1.txt) |
 | 8 | 16 | 0 | 1,567,202 | 65,706,506 | No exact signed match in archived Approx-SVP postings | [Form text](vectors/16-0/1567202-6c2d687596f12f2c.txt) |
 | 6 | 7 | 0 | 904,126 | 36,424,003 | No exact signed match in archived Approx-SVP postings | [Form text](vectors/7-0/904126-c145487a0a1c1fd1.txt) |
-| 4 | 8 | 0 | 1,284,641 | 16,365,631 | No exact signed match in archived Approx-SVP postings | [Form text](vectors/8-0/1284641-5c79218ca10cecf6.txt) |
+| 4 | 8 | 3 | 778,933 | 12,340,878 | No exact signed match in archived Approx-SVP postings | [Form text](vectors/8-3/778933-529567582b2d0a74.txt) |
 
 ## Historical entries with designated halls
 

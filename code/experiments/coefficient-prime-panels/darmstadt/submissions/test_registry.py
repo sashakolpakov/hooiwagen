@@ -375,6 +375,48 @@ class ArchiveTest(unittest.TestCase):
             record, = csv.DictReader(handle)
         self.assertEqual(record['dimension_origin'], 'online_generator')
 
+    def test_named_online_checks_apply_only_after_all_inputs_match(self):
+        import importlib.util
+        import sys
+        path = registry.HOME/'organizer-catalog'/'generated_inputs.py'
+        spec = importlib.util.spec_from_file_location('generated_inputs', path)
+        tool = importlib.util.module_from_spec(spec)
+        with patch.object(sys, 'path', sys.path.copy()):
+            spec.loader.exec_module(tool)
+        tool.BASE = self.home
+        tool.RECEIPT = self.home/'organizer-catalog'/'generated-inputs.csv'
+        second = self.raw.replace(b'2 4 1', b'2 4 2')
+        (self.home/'second').write_bytes(second)
+        self.sync(self.doc, dict(self.doc, seed=2, hnf='second'))
+        registry.refresh(self.home)
+        original = ('rank,idx,seed,hnf_sha256,source_url,observed_utc,hall_scope\n' + ''.join(
+            f'2,4,{seed},{digest(raw)},{tool.GENERATOR},2026-01-02T00:00:00Z,archive\n'
+            for seed, raw in enumerate((self.raw, second), 1))).encode()
+        registry.atomic(tool.RECEIPT, original)
+
+        def request(*options):
+            with patch('sys.argv', [str(path), *options]), redirect_stdout(io.StringIO()):
+                tool.main()
+
+        with patch.object(tool, 'sample', side_effect=[self.raw, b'mismatch']):
+            with self.assertRaisesRegex(ValueError, 'bytes changed'):
+                request('--verify-online','4','1','--verify-online','4','2')
+        self.assertEqual(tool.RECEIPT.read_bytes(), original)
+        with patch.object(tool, 'sample', return_value=second) as fetch:
+            with self.assertRaisesRegex(ValueError, 'exactly one receipt'):
+                request('--verify-online','4','3')
+            request('--verify-online','4','2')
+            request()
+            fetch.assert_called_once_with(4, 2)
+        self.assertEqual(tool.RECEIPT.read_bytes().splitlines()[1], original.splitlines()[1])
+        self.assertTrue(tool.RECEIPT.read_bytes().endswith(b',online_verified\n'))
+        with patch.object(tool, 'sample', side_effect=[self.raw, second]):
+            request('--refresh')
+        with tool.RECEIPT.open() as source:
+            self.assertEqual([r['hall_scope'] for r in csv.DictReader(source)],
+                             ['archive', 'online_verified'])
+        self.assertEqual(registry.refresh(self.home)[1], [])
+
     def test_exact_improvement_with_tied_display_in_both_manual_kits(self):
         from exporter import export_kit, export_review_kit
         # The two-square lengths 9 and 10 both display as 3.

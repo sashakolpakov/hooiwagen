@@ -1,5 +1,6 @@
 """Verify registered generator specimens. An optional refresh fetches their original bytes."""
 import argparse
+from contextlib import closing
 import csv
 from datetime import datetime, timezone
 from io import StringIO
@@ -13,7 +14,7 @@ HERE = Path(__file__).resolve().parent
 BASE = HERE.parent
 sys.path.insert(0, str(BASE))
 
-from registry import atomic, entry_id
+from registry import atomic, entry_id, exclusive
 from verification import Basis, digest, parse_vector, wire_bytes
 
 GENERATOR = 'https://www.latticechallenge.org/ideallattice-challenge/generator.php'
@@ -50,12 +51,18 @@ def verify_vectors(db, basis):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--refresh', action='store_true', help='request fresh organizer samples and save receipt')
+    action = parser.add_mutually_exclusive_group()
+    action.add_argument('--refresh', action='store_true', help='refresh all samples, preserving review scopes')
+    action.add_argument('--verify-online', nargs=2, type=int, metavar=('INDEX', 'SEED'),
+                        action='append', default=[],
+                        help='authenticate a registered input for Hall review (repeatable)')
     args = parser.parse_args()
+    selected = {tuple(pair) for pair in args.verify_online}
     previous = []
     fields = FIELDS
-    if RECEIPT.is_file():
-        with RECEIPT.open(encoding='utf-8', newline='') as stream:
+    original = RECEIPT.read_bytes() if RECEIPT.is_file() else None
+    if original is not None:
+        with StringIO(original.decode('utf-8'), newline='') as stream:
             reader = csv.DictReader(stream)
             fields = tuple(reader.fieldnames or ())
             if fields not in (FIELDS, (*FIELDS, 'hall_scope')):
@@ -67,10 +74,16 @@ def main():
         expected = [(rank, index, seed) for rank, (index, seeds) in INPUTS.items() for seed in seeds]
     else:
         raise ValueError('Generator sample receipts are missing')
+    if selected:
+        if 'hall_scope' not in fields:
+            raise ValueError('Online review requires scoped generator receipts')
+        keys = [(index,seed) for _,index,seed in expected]
+        if any(keys.count(key) != 1 for key in selected):
+            raise ValueError('Each requested index and seed must have exactly one receipt')
 
     result = []
     words = 0
-    with sqlite3.connect((BASE / 'entries.sqlite3').as_uri()+'?mode=ro', uri=True) as db:
+    with closing(sqlite3.connect((BASE / 'entries.sqlite3').as_uri()+'?mode=ro', uri=True)) as db:
         db.row_factory = sqlite3.Row
         db.execute('BEGIN')
         for ordinal, (rank, index, seed) in enumerate(expected):
@@ -81,7 +94,12 @@ def main():
             basis = Basis.read(raw)
             if (basis.rank,basis.index,basis.seed,basis.sha) != (rank,index,seed,inp['hnf_sha']):
                 raise ValueError('Organizer fixture disagrees with registry identity')
-            if args.refresh:
+            if previous:
+                old = previous[ordinal]
+                if old['hnf_sha256'] != basis.sha or old['source_url'] != GENERATOR:
+                    raise ValueError(f'Unmatched generator receipt for index {index}, seed {seed}')
+            chosen = (index, seed) in selected
+            if args.refresh or chosen:
                 live = sample(index,seed)
                 if live != raw:
                     raise ValueError(f'Organizer bytes changed for index {index}, seed {seed}')
@@ -97,14 +115,19 @@ def main():
                 row['hall_scope'] = previous[ordinal]['hall_scope']
                 if row['hall_scope'] not in ('archive', 'online_verified'):
                     raise ValueError(f"Unknown Hall scope for index {index}, seed {seed}")
+                if chosen:
+                    row['hall_scope'] = 'online_verified'
             result.append(row)
             words += verify_vectors(db,basis)
-    if args.refresh:
+    if args.refresh or selected:
         buf = StringIO(newline='')
         writer = csv.DictWriter(buf, fieldnames=fields, lineterminator='\n')
         writer.writeheader()
         writer.writerows(result)
-        atomic(RECEIPT,buf.getvalue().encode())
+        with exclusive(BASE):
+            if (RECEIPT.read_bytes() if RECEIPT.is_file() else None) != original:
+                raise ValueError('Generator receipts changed during verification. Repeat the check.')
+            atomic(RECEIPT,buf.getvalue().encode())
     elif previous != result:
         raise ValueError('Receipt differs from the registered generator inputs')
     print(f'Checked {len(result)} generator inputs across {len({row["rank"] for row in result})} dimensions and {words} signed records.')

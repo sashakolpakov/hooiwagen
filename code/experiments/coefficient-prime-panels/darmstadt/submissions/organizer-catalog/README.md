@@ -10,5 +10,20 @@ The [generator receipts](generated-inputs.csv) pin original inputs returned by t
 organizer outside the menu and captured halls. The `hall_scope` value
 `online_verified` identifies directly downloaded specimens used in the strict
 review queue. Run `python3 -I -B generated_inputs.py` to compare the hashes and
-signed records offline. Its `--refresh` option repeats the generator requests.
+signed records offline. Its `--refresh` option repeats the generator requests
+and preserves the existing review scopes.
 [Generator-only results](../GENERATOR-ONLY.csv)
+
+To authenticate specific archived inputs, run the following from this directory.
+The example checks index 8, seeds 2 and 3.
+
+```sh
+python3 -I -B generated_inputs.py --verify-online 8 2 --verify-online 8 3
+python3 -B ../registry.py rebuild
+```
+
+The first command requests only the named inputs. It updates their receipt
+times and marks them `online_verified` after all requested files match the
+stored originals byte for byte and all archived signed records pass verification.
+The second command applies the existing acquisition reviews and Hall rules.
+Each dimension retains at most one pending entry per hall.
