@@ -1350,6 +1350,28 @@ authenticates the retained transform. The shortest true row still
 had a 1,102-bit squared norm.
 [Measured continuation](../../../evidence/bd9f78bcc039c25ef7db7ba048277a0719be3385500f738ebe784ada40a260bb.gz) · [Independent terminal check](../../../evidence/d4fa251cd5a6e045e93137b9be19cb6ea52b51bcfc4cc8dcad1e03de83eaaff5.gz)
 
+With operation replay inside the carry, the run from 2,047 visible
+bits reached the entire 2,560-bit input in 535.03 case CPU seconds.
+It checked 99 stages, including 67 completed stages. The independent
+replay rebuilt each input descriptor, applied 7,482,538 exact shears
+and 157,578 swaps, and matched 25,952,256 matrix coefficients. A
+separate full integer determinant and all 1,024 original row checks
+certified the final basis. The shortest recorded signed word has
+squared norm 3,014,712,517,046,888,849,921,186,791 against the
+organizer Approx cutoff of 1,098,602,858,018.
+[Full basis](../../../evidence/681db2344f05550b1aeb863bf4de81a2b261f3f96656dbe23a4589179b04d5f2.gz) · [Timing](../../../evidence/d4e6c4e00152cac1dfb273b351bb5196bc4a96a70e9156a6b41ac0ae751c4674.gz) · [Independent replay](../../../evidence/6d664a3fdd56517cf9fd40ad01aeed6c8ab6d1c989302d69a6d95474a7f78e04.gz)
+
+Width 36 on the first 96 quartic packets produced a 384-row
+frame after 388.12 native CPU seconds. An arbitrary-integer
+readback checked all rows and found squared norm
+6,926,240,622,812,896,231,914,852. This is 435.26 times smaller
+than the best carried row. The width-48 attempt reached the case
+wall limit. Exact quartic units reduced the sum of squared row
+norms by 2.36 percent and left the minimum unchanged. The best of
+131,072 exactly graded rotated-pair recipes was longer than the
+carried minimum.
+[Physical readback](../../../evidence/54685b2deb92ae9fbb69857808f7370917c7742189f33d56f2bd42fb37655125.gz) · [Quartic units](../../../evidence/aacef4cf8f0934a65f6bebc3c4f0c797625195f927a12e84067290e2b17af6f1.gz) · [Rotated pairs](../../../evidence/42cc3826342c33a5e52edc1af2980dae47f02596f5acb4845f945b5a72420774.gz)
+
 ### Rank-84 seed selection and retained basis
 
 The exact organizer determinants of 32 consecutive seeds on index
@@ -1453,6 +1475,16 @@ guarded prefixes and the restarts. This readout used 19.26 CPU seconds
 after paid preparation. The certificates cover the named
 coefficient-one fibers.
 [Guarded starts](../../../evidence/e458c9c2dbc166e3fe89ba345301892d6f8a632b3eb950d48fb3c16503fb23dd.gz) · [First closure](../../../evidence/f829acdad940a754d93a5695330f4aba18104c4d3a8c09f18c0cb1fe0c37ce09.gz) · [Remaining closures](../../../evidence/6f28e7b2b0af8472aa8ec20ea0ddba9249f6f664d613ce8c5fd0453daebc863c.gz)
+
+With 64 free directions, all 16 of the same phases reached
+the 250-million-node allowance in 173.21 case CPU seconds.
+A dual Gram permutation increased the last free squared pivot
+by 11.55 percent on phase zero and reached the same allowance.
+Fixing one of the eight added coefficients to either sign of one
+and the other seven to zero gave 32 neighboring fibers on phases
+zero and one. Their complete search used 152,759,112 visits and
+17.88 CPU seconds. All 32 were empty at the specified cutoff.
+[64 free directions](../../../evidence/1e6a573d4a55459d95ea4dbc9e9e83685eaa84c72ff5ac560c47864a5af8cf5e.gz) · [Dual permutation](../../../evidence/8b67db54dbb5cc3dc42dea03570364967e7fc55eb5d333000f3019ab6b99ad27.gz) · [32 closed fibers](../../../evidence/6cbfd4549be243be49515f1c28c9f4d3e118079928ba9174ea89e8dfd14971d6.gz)
 
 On the original rank-672 input the same native worker reached an
 exact 776-bit checkpoint in 1,099.12 CPU seconds, with 97 accepted
