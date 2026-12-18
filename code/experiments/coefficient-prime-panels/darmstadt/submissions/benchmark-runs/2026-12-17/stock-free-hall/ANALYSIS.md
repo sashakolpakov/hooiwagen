@@ -2137,3 +2137,50 @@ It attained squared norm 440,982,145,179,597,983,181,208,595.
 The original-HNF check confirmed determinant P on the terminal
 and best signed frames, and the grade remains above Approx.
 [Rank 560 physical search](../../../evidence/03dcd63f62476762bd7c251a8b450c0111375cc8ee1ea387fd5da6183636796f.gz) · [Rank 1,024 capped startup](../../../evidence/cd4b7aa41e2e9a6c42cf99c0b9a0ecb426e38db81fbb89d4dcc5d664b9de3c1a.gz)
+
+### Matched row order and retained-frame comparisons
+
+The rank-500 order-five control rearranged the same 320-row
+input into four phase groups. The interleaved and grouped
+orders completed the same three widths. Interleaving gave
+136,139,604,671,646 in 130.72 case CPU seconds. Grouping gave
+154,085,262,367,013 in 147.32 case CPU seconds. Interleaving
+reduced squared norm by 11.65% in this test, compared with
+52.01% in the separate rank-520 comparison. Both rank-500
+grades exceed the organizer Approx cutoff.
+[Interleaved order](../../../evidence/8194d8c5f94a9e49a123f14cafff49b23f5045b668bbdf669fdb9dc5f07e7dc8.gz) · [Phase-grouped order](../../../evidence/c928e3fea4fc860d28241628ef3d3fc581e149ba275161d0ea750739241e8cc3.gz)
+
+On the vacant rank-592 input, a rank-372 section of determinant P
+certifies the existence of a nonzero
+vector with squared norm at most 173,927,442,904. This is
+below half the Approx cutoff of 367,295,728,366. All 1,481
+carry bits completed in 443.71 CPU seconds. The three
+physical widths used 222.64 further case CPU seconds and
+returned a best squared norm of 1,431,025,209,881,677.
+The independent replay checked all 52 callbacks and
+1,147,300 phase grades. The retained transient beat the
+shortest row in the final frame, and the observed vector
+remains above both hall cutoffs.
+[Section price](../../../evidence/531c70863549ef7cba10429033e9a9c053bdf75d8a7130b86c3127e3248c9399.gz) · [Physical replay](../../../evidence/4cbea97b7069a95eeaf781098ef390756d4e0816a5b3befb3bae3b1ec9794cf7.gz)
+
+On 598 / 599 / 0, two ascending width-60 tours restarted
+from the exact 432-row terminal frame. At the earlier
+30.45 native CPU-second allowance, restart reduced the
+all-callback squared grade by 27.06%. The complete restart
+used 377.45 native CPU seconds and reached
+910,557,350,529,789,698, 52.78% below the historical best.
+The terminal-frame squared norm was higher. The retained
+transient verifies in the original HNF and remains above
+the organizer cutoff.
+[Two-tour replay and original-HNF check](../../../evidence/4d7a6cced364ce0eddd5074b3538620b527c67e1484dcab71b8624e0254a80e1.gz)
+
+On rank 960, the third width-54 arm used the same paid
+width-42 frame and capped startup at 16,384 swaps. It
+opened projected windows after 13.38 native CPU seconds
+and processed at least 201 windows before a checked
+size-reduction guard. Its attained squared grade was
+6,914,286,543,755,175,011,184,108,865, 13.51% below the
+projection-only arm and above the organizer cutoff.
+The two bounded restart arms expose how startup policy
+changes which windows the worker can reach within budget.
+[Same-frame capped-startup comparison](../../../evidence/60d9a22e2f5977882aee15a24da7ad44d7c479a80d23f255877532f0b6434041.gz)
