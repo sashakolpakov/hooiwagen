@@ -2787,6 +2787,20 @@ classes. Thus a search at the cutoff can stay in
 the earlier section on this enlargement.
 [Exact pivot and primitivity checks](../../../evidence/556a33dfb6acdc5935d993b6f12ca214d672553be34f341fc1b5b6908c98f55f.gz)
 
+A separate rank-448 test combined the paid width-112
+and width-128 bank with disjoint width-144 words in
+the same rank-256 section. An exact parity check
+produced 5,050 signed half-pairs in 1,311 tail classes.
+Integral head refinement evaluated 128 named classes
+and verified the resulting words in the original HNF.
+The best halved and unscaled results had squared norms
+1,492,651,228,948 and 1,390,362,779,410. Both missed
+the original organizer cutoff 210,287,901,037. The
+comparison used 23.36 CPU seconds on the paid bases.
+The integral head contributed over 99.95% of the
+centered squared cost of each winner.
+[Exact parity, matched controls and original readback](../../../evidence/d47a8fcdd0c47bd53c23c091715eea463cda3619aa2f975c5a031d12172e1d2c.gz)
+
 ### Rank 82 SVP result by early quality screening
 
 Eight fresh conductor-83 inputs received the same
@@ -2902,6 +2916,18 @@ replay are charged separately. The exclusion covers the
 prescribed repair family on seed 39.
 [Verified widening, budget and previous closure](../../../evidence/8b922e11ba22d8796267db9a1d8aab672cd01b5f1d6551e52e993bd888f38242.gz)
 
+The 56-head extension removed those 198,109 covered
+labels and closed all 1,054,048 new repair cosets. A
+forecasting error in the residual-radius exponent caused
+the first node guard. After correcting the forecast,
+the search resumed at the first unfinished tail. It
+repeated 6,128 visits on that one tail and completed
+332,273,361 distinct visits with zero leaves. Pricing,
+preparation, both native calls, streaming and independent
+replay used 229.31 tracked CPU seconds. The exclusion
+still concerns the prescribed two-exterior-correction family.
+[Verified continuation, exact remainder tape and clocks](../../../evidence/065656003885e75a0a777e391c6ffa369f86f9beb1eed63a5519e002c2753235.gz)
+
 On vacant rank 820, conductor 913, seed zero, six
 exact descending size-reduction blocks resolved the
 bit-499 arithmetic guard. The worker accepted a new
@@ -2916,6 +2942,20 @@ with no physical search or qualifying word.
 [Guard closure](../../../evidence/4ca4b4c5cd9bfad98db74f8bfb8f8990d97630d4971c8e6799a43d0a504e9210.gz)
 · [One standard pass](../../../evidence/6792091a866816cf793674e8129c7e3c8ab3895faf603b2b3eeb0dec1babc170.gz)
 · [Eight standard passes](../../../evidence/40aa4cf2de58c7c84a6b32f2ca96b9ef701c37b50155d28584df5ab62833e9a0.gz)
+
+Grouped exact checkpointing then took the same rank-820
+section to shift 388 in 24 stages and 118.30 CPU seconds,
+and to shift 340 in 48 more stages and 106.65 CPU seconds.
+The smallest squared basis row fell to 851 and then 756
+bits. The next continuation accepted 42 stages through
+shift 298 and stopped at the mantissa guard at 297. A
+checked intermediate at shift 304 has the shorter row,
+at 686 squared bits against 740 at the terminal checkpoint.
+Both full frames have the original section determinant.
+Row norm and completed carry depth are distinct measures.
+[Shift 388](../../../evidence/0fd7ad308f9c74267af04d187dfd03246e1e7a9edfffb818415aad7446481353.gz)
+· [Shift 340](../../../evidence/d4668bee0fca602d7f08b260853a10f3fcb54a9ffcd28e159866c613a8e64956.gz)
+· [Guard and two original checkpoints](../../../evidence/5bba51ea7b3094b2e10feeca7940356d9b611d55e3dc5c8b01a75b66b29f18a2.gz)
 
 On 110 / 121 / 1, subtracting the eleven
 residue-class means gives an integral embedding

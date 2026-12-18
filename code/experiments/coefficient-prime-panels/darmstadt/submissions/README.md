@@ -64,6 +64,18 @@ certified-minima SQLite index when it rebuilds. If a reviewed vector
 qualifies for the other hall on that same input, its submission comment
 includes the cutoff finding.
 
+For the current rules and even ranks at least four, the numerical
+Approx-SVP band is always nonempty. Write `D` for the covolume and `n`
+for the rank. Minkowski's theorem on a cube gives a nonzero lattice
+vector of length at most `sqrt(n) D^(1/n)`. The SVP length threshold is
+less than half that bound, using `(n/2)! <= (n/2)^(n/2)` and `pi > 3`.
+If the vector falls inside the SVP band, the least integer multiple of
+its length strictly above the SVP threshold is still below the Approx-SVP
+threshold `n D^(1/n)`. This is a statement about the entry thresholds.
+A dimension leader may require a shorter vector. The registry requires
+a verified signed vector to list a candidate.
+[Organizer entry rules](https://www.latticechallenge.org/ideallattice-challenge/)
+
 [Whole-list assessment](WHOLE-LIST.md) · [One row per public posting](ALL-POSTINGS.csv) · [Vacancies, leaders and candidates by dimension](HALL-DIMENSIONS.csv) · [SQLite database](entries.sqlite3)
 
 The posting sheet includes the original signed vector path, exact squared length, displayed score, entrant, index, seed and dated source. It compares each posting with our best eligible result from the identical input and with our best across that dimension. The dimension sheet covers the union of the [advertised download ranks](organizer-catalog/dimensions.csv) and both captured halls. In either sheet, `hooiwagen_entry_id` links to the historical comparison entry and its signed vector. In the dimension sheet, `hooiwagen_leads_on_public_hall` identifies an existing leader by matching the posted signed vector, its Hooiwagen acquisition evidence and the entrant named in selection.json. A slot can have both a published lead and a pending improvement. On the posting sheet, `hooiwagen_same_input` indicates whether that result uses the posting’s exact index and seed. Filter `posting_count` to zero to include vacancies with no candidate. The `project_` columns use recorded project runs. The `derived_` columns report signed transformations of credited public vectors. New manifests can declare that provenance using `source_group` equal to `project` or `public_derived`.
