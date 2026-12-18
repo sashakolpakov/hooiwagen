@@ -915,6 +915,25 @@
     {
       "attribution": "Hooiwagen",
       "comparison": "strict",
+      "cutoff": "6346271871",
+      "entry_sha256": "fd86a6d24c715e6f18c45d3b64ab14e715d0fd99f9853ddd23981012db48574a",
+      "file": "rank-78_index-79_seed-65.txt",
+      "hnf_sha": "97e63f43da33987f3baac80a9d26bdcdad33fb7c4ad1b3f35d72edd714bf85a8",
+      "id": "fd86a6d24c715e6f18c45d3b64ab14e715d0fd99f9853ddd23981012db48574a",
+      "ideal_use": "yes",
+      "index": 79,
+      "link": "https://www.latticechallenge.org/ideallattice-challenge/generator.php",
+      "method": "Hooiwagen exact HNF carry, projected tours and signed physical readout",
+      "note": "Hooiwagen original-HNF preparation and projected search. 148.75 CPU s and 149.44 wall s. Squared norm 5640165.",
+      "q": "5640165",
+      "rank": 78,
+      "seed": 65,
+      "source_sha": "0459724d63703807da002eb5c71bb5e56b76eb9f9deaffac6bf90e4146d13463",
+      "vector_sha256": "e76a5d748e46b1d528e225c241a328f0670e7a8b2c49d3e8c7a9575551a9ef26"
+    },
+    {
+      "attribution": "Hooiwagen",
+      "comparison": "strict",
       "cutoff": "5334364759",
       "entry_sha256": "9b73f49c3eb909f3499eedcdb9dc8d22905c9a2a352954e2bbd356a21d29267e",
       "file": "rank-72_index-182_seed-1.txt",
@@ -1085,7 +1104,7 @@
     }
   ],
   "files": {
-    "START-HERE.txt": "48329a0bf2575d2a131f067e37e1a660a76bb73a531cd3f1ef5bf75b915445b9",
+    "START-HERE.txt": "d48d4f2a6e3b416897db156e4db82f4dd326ed10c58e93281a56b4781049317a",
     "rank-190_index-191_seed-0.txt": "1b0ae42fef037089dfe9a7c7c1e4d0794207b5fddc756cc3b5b8c9f254161105",
     "rank-196_index-394_seed-0.txt": "1e6000d7361c95f148c629e7ee5881f107c933f3dc738f8e752fcd41044f4969",
     "rank-198_index-398_seed-0.txt": "9f71b344f3a0faaba92043d30d7990492438f5ecf94537e85758113fcd9132a3",
@@ -1142,6 +1161,7 @@
     "rank-66_index-67_seed-11.txt": "724d0ad06f1a61c38ff9372964d7872af3c446025449af599ad0b10bdb12b7ae",
     "rank-70_index-71_seed-2.txt": "f8d86e67df0a9b2f6ac9774280849ac6b19141d29932260f9b6ea66e90d349cb",
     "rank-72_index-182_seed-1.txt": "0717c18bce1dfc4d037783a564071c576bdfb829022c5168025a2739bf01047e",
+    "rank-78_index-79_seed-65.txt": "e76a5d748e46b1d528e225c241a328f0670e7a8b2c49d3e8c7a9575551a9ef26",
     "rank-80_index-165_seed-0.txt": "e089740102e5a1f86bdba369c62205c07652fb62b57cc7962362580d7ea272c3"
   },
   "format": "hooiwagen.darmstadt.submission-kit.v1"
