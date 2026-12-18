@@ -1,13 +1,20 @@
 rank,idx,seed,hnf_sha256,source_url,observed_utc,hall_scope
+4,5,2,1e52df05f3615dde0c062f77b86194c24ac7c65ebcc19100685274352fa7c86b,https://www.latticechallenge.org/ideallattice-challenge/generator.php,2026-12-18T16:24:52.477129+00:00,online_verified
+4,5,3,54bf6437c3c80b50da50086091873dce5bb452f0dd688e01f4ecf6d47940e391,https://www.latticechallenge.org/ideallattice-challenge/generator.php,2026-12-18T16:24:53.206028+00:00,online_verified
 4,8,0,86e949155acba53661f58da1f040ef905b39ec1dedbe1ba3ec0a0e69c7c03216,https://www.latticechallenge.org/ideallattice-challenge/generator.php,2026-12-18T13:53:34.075623+00:00,online_verified
 4,8,1,60cb77fd80ab9368f73efa9179f4ee78d492961c95037e51535ea94f84ec10d0,https://www.latticechallenge.org/ideallattice-challenge/generator.php,2026-12-17T14:17:24+00:00,archive
 4,8,2,eb99145f2d6ecb386aead52b5f85fc26f60ea4971c6bd07f0377f1c4cb192320,https://www.latticechallenge.org/ideallattice-challenge/generator.php,2026-12-18T15:50:02+00:00,online_verified
 4,8,3,02e25e934585d44448314507ff6a3d016a0c23d86457d80b9564b0988c140999,https://www.latticechallenge.org/ideallattice-challenge/generator.php,2026-12-18T15:50:03+00:00,online_verified
+4,12,2,5d87f40be86fa0ae54bceef5167891ae6b8ac67a58f276f6dfec42e004b88b71,https://www.latticechallenge.org/ideallattice-challenge/generator.php,2026-12-18T16:24:54.695021+00:00,online_verified
+4,12,3,813219db3a7e2e9e6de04582f5768ffcd16b3effa2c8f5418c789f91179913c3,https://www.latticechallenge.org/ideallattice-challenge/generator.php,2026-12-18T16:24:55.427458+00:00,online_verified
 6,7,0,731599b6f6fd137eee8d053b27d02dcdf67b692fecda06e3eb05663b7c262b39,https://www.latticechallenge.org/ideallattice-challenge/generator.php,2026-12-18T13:53:34.077721+00:00,online_verified
+6,7,1,050d20a9612ca77bf4cd4d6af4e093a23e0ff2e82cd92bf6c892ae3f23b9fb56,https://www.latticechallenge.org/ideallattice-challenge/generator.php,2026-12-18T16:24:56.165971+00:00,online_verified
+6,7,3,e3ade8c096efc671ca6ddbdeec1c5a663d927512bd4a585fe10d8a1117fad6d7,https://www.latticechallenge.org/ideallattice-challenge/generator.php,2026-12-18T16:24:57.724364+00:00,online_verified
 8,15,1703,992b52012f6237f9559bd8339c4f3afc213805b6d226f4ad498da70ba515c4da,https://www.latticechallenge.org/ideallattice-challenge/generator.php,2026-12-18T14:09:19.825645+00:00,online_verified
 8,16,0,5aebc61e41d57eb102f8334742f3d4541ff27fd6fc9f621f904aa85ff0c5f66b,https://www.latticechallenge.org/ideallattice-challenge/generator.php,2026-12-18T13:53:34.073562+00:00,online_verified
 10,11,0,e378f2818de35cf769b2a52b6d15ce91ca0c09cdd7c8ee7f44246b4808a13fc9,https://www.latticechallenge.org/ideallattice-challenge/generator.php,2026-12-18T13:53:34.751505+00:00,online_verified
 10,11,32,5a1ae2c328469acb3b504c3327a767fab5009f6f72d61d870f65c380425618af,https://www.latticechallenge.org/ideallattice-challenge/generator.php,2026-12-18T14:00:09.896192+00:00,online_verified
+10,22,3625,bf86bb8d9adf5042f3141a3694dc25a1b2e82ae7679ab44c033e741219f28a03,https://www.latticechallenge.org/ideallattice-challenge/generator.php,2026-12-18T14:30:51.938855+00:00,online_verified
 12,13,0,32e60d8d0ce77c52374f4f8f607a867da3a2fe58dfac5b3c3e6f1470aba006ff,https://www.latticechallenge.org/ideallattice-challenge/generator.php,2026-12-18T13:53:34.748439+00:00,online_verified
 12,21,1738,b74bd83d401f4be7617c1d63a05a739b92a7527d4cba13ef36cc9beac94bbf02,https://www.latticechallenge.org/ideallattice-challenge/generator.php,2026-12-18T14:09:20.454234+00:00,online_verified
 16,17,1718,ed73a17bf5b6959d78f1f5c508d819c274579eed4c8bad3e62e3dd1c789bd36b,https://www.latticechallenge.org/ideallattice-challenge/generator.php,2026-12-18T14:10:01.094188+00:00,online_verified
@@ -50,4 +57,3 @@ rank,idx,seed,hnf_sha256,source_url,observed_utc,hall_scope
 44,92,23,26c900889cf27bbb113c6721cc7f7057294c7bc9790338b194e3d92a4aadf6f6,https://www.latticechallenge.org/ideallattice-challenge/generator.php,2026-12-18T14:00:11.108283+00:00,online_verified
 46,47,0,9d3b617293fde510eb8b4627b4173ef8558e77cb813a117e5bc54666547b88b4,https://www.latticechallenge.org/ideallattice-challenge/generator.php,2026-12-18T13:53:37.627825+00:00,online_verified
 48,144,0,daf1ca649157af283a08152f3f40df4e553cfca3c0665394188737f7e57707f3,https://www.latticechallenge.org/ideallattice-challenge/generator.php,2026-12-18T13:53:38.298494+00:00,online_verified
-10,22,3625,bf86bb8d9adf5042f3141a3694dc25a1b2e82ae7679ab44c033e741219f28a03,https://www.latticechallenge.org/ideallattice-challenge/generator.php,2026-12-18T14:30:51.938855+00:00,online_verified

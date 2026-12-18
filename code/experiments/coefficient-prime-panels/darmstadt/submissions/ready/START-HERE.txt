@@ -875,23 +875,24 @@ Attribution: Hooiwagen
 Organizer note: Hooiwagen original-HNF preparation and projected search. 0.02 CPU s and 0.02 wall s. Squared norm 1567202. On organizer index 16, seed 0, the certified shortest squared norm is 1,567,202. The organizer SVP squared cutoff is 797,461, which is 769,741 below the minimum. No vector on this input can qualify for SVP. The original input was downloaded from the organizer's online generator https://www.latticechallenge.org/ideallattice-challenge/generator.php Proof archive https://github.com/sashakolpakov/hooiwagen/tree/darmstadt-submission-registry/code/experiments/coefficient-prime-panels/darmstadt/submissions/certified-minima Hooiwagen repository https://github.com/sashakolpakov/hooiwagen
 Reference: https://www.latticechallenge.org/ideallattice-challenge/generator.php
 
-Rank 6 — rank-6_index-7_seed-0.txt
+Rank 6 — rank-6_index-7_seed-1.txt
 Organizer status: No matched posting recorded
 Action: Check the live table before using this file.
-Index: 7    Random Seed: 0
-Squared norm: 904126    Squared Approx cutoff: 36424003    Length: 950.855
-Uses the structure of ideal lattices: yes
-Method: Hooiwagen exact HNF carry, projected tours and signed physical readout
+Index: 7    Random Seed: 1
+Squared norm: 777600    Squared Approx cutoff: 31397578    Length: 881.816
+Uses the structure of ideal lattices: no
+Method: Published Hooiwagen full-original exact closed ball after its own Gram preparation
 Attribution: Hooiwagen
-Organizer note: Hooiwagen original-HNF preparation and projected search. 0.02 CPU s and 0.02 wall s. Squared norm 904126. On organizer index 7, seed 0, the certified shortest squared norm is 904,126. The organizer SVP squared cutoff is 645,204, which is 258,922 below the minimum. No vector on this input can qualify for SVP. The original input was downloaded from the organizer's online generator https://www.latticechallenge.org/ideallattice-challenge/generator.php Proof archive https://github.com/sashakolpakov/hooiwagen/tree/darmstadt-submission-registry/code/experiments/coefficient-prime-panels/darmstadt/submissions/certified-minima Hooiwagen repository https://github.com/sashakolpakov/hooiwagen
+Organizer note: Released full-original closed-ball run through 904125; exact squared minimum 777600, all 2 signed minimizers checked; official generator original and physical Gram enumeration. Recorded timing was 0.16 CPU seconds and 0.16 seconds elapsed. Worker CPU and elapsed include Hooiwagen basis preparation and complete ball, generator fetch and shared build separate. On organizer index 7, seed 1, the certified shortest squared norm is 777,600. The organizer SVP squared cutoff is 556,168, which is 221,432 below the minimum. No vector on this input can qualify for SVP. The original input was downloaded from the organizer's online generator https://www.latticechallenge.org/ideallattice-challenge/generator.php Proof archive https://github.com/sashakolpakov/hooiwagen/tree/darmstadt-submission-registry/code/experiments/coefficient-prime-panels/darmstadt/submissions/certified-minima Hooiwagen repository https://github.com/sashakolpakov/hooiwagen
 Reference: https://www.latticechallenge.org/ideallattice-challenge/generator.php
 
-Rank 4 — rank-4_index-8_seed-3.txt
+Rank 4 — rank-4_index-12_seed-2.txt
 Organizer status: No matched posting recorded
 Action: Check the live table before using this file.
-Index: 8    Random Seed: 3
-Squared norm: 778933    Squared Approx cutoff: 12340878    Length: 882.572
-Uses the structure of ideal lattices: yes
-Method: Hooiwagen native complete rank-four shell
-Attribution: Previously archived Hooiwagen rank-four streaming reader, run on a fresh official wire at the public Approx cap.
-Organizer note: Hooiwagen certified all eight shortest vectors for index 8, seed 3. The exact squared minimum is 778,933. The published SVP length rule permits squared lengths up to 382,798 on this input. For this rank-four family, the determinant of the four signed rotations gives q² ≥ det(L) for every nonzero vector of squared length q, so the SVP target is unattainable. This vector meets the Approx-SVP length rule (squared maximum 12,340,878). Recorded timing was 33.98 CPU seconds and 86.53 seconds elapsed. Archived December 17 CLI process including interpreter startup. Fetch, driver and verification times are separate. On organizer index 8, seed 3, the certified shortest squared norm is 778,933. The organizer SVP squared cutoff is 382,798, which is 396,135 below the minimum. No vector on this input can qualify for SVP. The original input was downloaded from the organizer's online generator https://www.latticechallenge.org/ideallattice-challenge/generator.php Proof archive https://github.com/sashakolpakov/hooiwagen/tree/darmstadt-submission-registry/code/experiments/coefficient-prime-panels/darmstadt/submissions/certified-minima Hooiwagen repository https://github.com/sashakolpakov/hooiwagen
+Index: 12    Random Seed: 2
+Squared norm: 583605    Squared Approx cutoff: 12738003    Length: 763.940
+Uses the structure of ideal lattices: no
+Method: Published Hooiwagen full-original exact closed ball after its own Gram preparation
+Attribution: Hooiwagen
+Organizer note: Released full-original closed-ball run through 778932; exact squared minimum 583605, all 2 signed minimizers checked; official generator original and physical Gram enumeration. Recorded timing was 0.15 CPU seconds and 0.15 seconds elapsed. Worker CPU and elapsed include Hooiwagen basis preparation and complete ball, generator fetch and shared build separate. On organizer index 12, seed 2, the certified shortest squared norm is 583,605. The organizer SVP squared cutoff is 395,116, which is 188,489 below the minimum. No vector on this input can qualify for SVP. The original input was downloaded from the organizer's online generator https://www.latticechallenge.org/ideallattice-challenge/generator.php Proof archive https://github.com/sashakolpakov/hooiwagen/tree/darmstadt-submission-registry/code/experiments/coefficient-prime-panels/darmstadt/submissions/certified-minima Hooiwagen repository https://github.com/sashakolpakov/hooiwagen
+Reference: https://www.latticechallenge.org/ideallattice-challenge/generator.php
