@@ -1,0 +1,18 @@
+# What does a residue remember?
+
+**Cyclotomic towers, tensors and torsors**
+Alexander Kolpakov — Advent 2026
+
+[Read the PDF](main.pdf) · [Standalone TeX](main.tex) · [Short tutorial](../../docs/residues.rst)
+
+Why do four expressions give the same remainder modulo 17? Why do exactly two tie for shortest? Follow the same four coefficients through a cyclotomic tower, a tensor product and a translated lattice. The paper assumes elementary linear algebra and complex numbers. Five exercises come with answers.
+
+Section 8 reads two measured results from the [Darmstadt register](https://github.com/sashakolpakov/hooiwagen/blob/9af71f8d29e05178747b6d129c0b4a6a0cfa9a17/code/experiments/coefficient-prime-panels/darmstadt/submissions/WHOLE-LIST.md). It also explains why a certified shortest vector can miss a contest cutoff. The register counts pending candidates separately from accepted postings.
+
+Edit the [authoritative source](../../notes/manuscript/src/tensors-and-torsors/tensors-and-torsors.tex). The standalone file includes all required TeX. Build it from the repository root.
+
+```sh
+python3 code/build_manuscripts.py --title tensors-and-torsors --build
+```
+
+[Reader guide and data sources](../../notes/manuscript/guides/tensors-and-torsors.md) · [Quantum introduction](../quantum-readout/README.md) · [All manuscripts](../README.md)

@@ -1,0 +1,567 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[letterpaper,textwidth=6.25in,top=0.95in,bottom=1in]{geometry}
+\usepackage{amsmath,amssymb,mathtools,booktabs,tabularx,array,microtype}
+\usepackage{xcolor}
+\definecolor{ink}{HTML}{17465D}
+\usepackage[colorlinks=true,linkcolor=ink,citecolor=ink,urlcolor=ink]{hyperref}
+\hypersetup{pdftitle={What does a residue remember?},
+  pdfauthor={Alexander Kolpakov},
+  pdfsubject={Cyclotomic towers, tensors and torsors},
+  bookmarksnumbered}
+\setlength{\parindent}{1.1em}
+\setlength{\parskip}{0.27em}
+\setlength{\emergencystretch}{1em}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\F}{\mathbb F}
+\newcommand{\Pp}{\mathbb P}
+\newcommand{\res}{\rho}
+\newcommand{\mat}{M}
+\title{\bfseries What does a residue remember?\\[0.32em]
+  {\large\normalfont Cyclotomic towers, tensors and torsors}}
+\newcommand{\paperauthor}{Alexander Kolpakov}
+\newcommand{\paperbyline}{Alexander Kolpakov — Advent 2026}
+\author{\paperbyline}
+\date{}
+
+\begin{document}
+\maketitle
+\begin{abstract}\noindent
+The expressions \(3\), \(1+x\), \(x^2-1\) and \(1-x+x^2\) all have
+residue \(3\) when \(x\) is a primitive eighth root of unity and is sent to \(2\)
+modulo \(17\). Their squared coefficient lengths are \(9,2,2,3\).
+Why are these four expressions in the same class? What changes when
+their coefficients are laid out as a matrix? And how can two
+representatives both be nearest to the origin? One example introduces a
+cyclotomic tower, the rank-one condition for a tensor, and the
+translation structure of a residue fiber. We then read the same quantities
+in two recorded lattice benchmarks. Only arithmetic, elementary
+linear algebra, and familiarity with complex numbers are assumed.
+\end{abstract}
+
+\section{How can a polynomial expression have a remainder?}
+
+The integers \(3\), \(20\) and \(-14\) have the same remainder modulo
+\(17\). Their differences are multiples of \(17\). We write their common
+class as \(\overline 3\). We can add and multiply such classes by
+reducing the result of ordinary arithmetic modulo \(17\).
+The seventeen classes form the field \(\F_{17}\).
+
+Now put \(x=e^{\pi i/4}\), with \(i^2=-1\). The powers of \(x\) turn
+through angles of \(\pi/4\), so \(x^2=i\), \(x^4=-1\), and \(x^8=1\).
+The order of \(x\) is eight. This is why \(x\) is called a
+\emph{primitive eighth root of unity}. Let \(R=\Z[x]\) be the ring of
+integer polynomial expressions in \(x\). Reducing each power \(x^4\)
+to \(-1\) leaves an expression
+\[
+                  w=a+bx+cx^2+dx^3,\qquad a,b,c,d\in\Z .
+\]
+These four coordinates are unique. Indeed, a linear relation can be
+grouped as \(A+xB=0\) with \(A,B\in\Q(i)\). A nonzero \(B\) would give
+\(x=-A/B\in\Q(i)\), whereas the real part of \(x=(1+i)/\sqrt2\) is
+irrational. Thus \(B=A=0\), and the real and imaginary parts of
+\(A\) and \(B\) give the four coefficients. In polynomial notation
+\(R=\Z[X]/(X^4+1)\), where \(X\) is a variable and \(x\) is its class.
+
+Which number can take the place of \(x\) modulo \(17\)? Its fourth
+power must be \(-1\), because the relation \(x^4+1=0\) has to survive
+substitution. The class \(\overline 2\) works, since \(2^4+1=17\).
+It gives the rule
+\begin{equation}
+       \res(w)=\overline{a+2b+4c+8d}
+       \quad\hbox{in }\F_{17}.
+       \label{eq:residue}
+\end{equation}
+We can multiply two polynomials before substitution or first reduce the
+product using \(x^4=-1\). After substitution the two answers agree,
+because \(2^4=-1\bmod 17\). This explains why \(\res\) is a ring map.
+It respects addition and multiplication and sends \(1\) to
+\(\overline 1\). Constants already supply every residue. The choice of
+\(\overline 2\) is part of the rule.
+
+The four expressions in the abstract give \(3\), \(1+2\), \(4-1\),
+and \(1-2+4\). All evaluate to \(3\) even before reduction.
+Adding \(17\) changes the expression but preserves its residue.
+
+\section{Why put the four coefficients into a square?}
+
+We can build \(R\) in stages. First adjoin \(i\) to the integers,
+giving \(\Z[i]=\{a+ci:a,c\in\Z\}\), the Gaussian integers. Then adjoin
+\(x\) with \(x^2=i\). The corresponding field tower has two quadratic
+steps,
+\[
+       \Q \ \underset{2}{\subset}\ \Q(i)\
+             \underset{2}{\subset}\ \Q(x).
+\]
+The degree of a step is the number of coordinates needed over the
+smaller field. The first step has basis \(1,i\), and the argument in
+Section~1 gives \(1,x\) for the second. Their products give the four
+basis powers of \(x\). This same grouping works with integer
+coefficients. Over \(\Z[i]\) we have a free module with basis \(1,x\).
+A module lets us add its elements and multiply them by scalars from a
+specified ring~\cite{conrad}.
+
+The two choices of basis turn four coefficients into a grid.
+\[
+\begin{array}{c|cc}
+     & 1 & i\\ \hline
+ 1   & a & c\\
+ x   & b & d
+\end{array}
+\qquad\quad
+w=(a+ci)+x(b+di),
+\qquad
+\mat(w)=\begin{pmatrix}a&c\\b&d\end{pmatrix}.
+\]
+Each entry sits at the intersection of two choices. The lower right
+entry is the coefficient of \(xi=x^3\). Evaluating the basis products
+gives the weight array
+\[
+               \begin{pmatrix} 1&4\\2&8\end{pmatrix}
+           =   \begin{pmatrix}1\\2\end{pmatrix}
+               \begin{pmatrix}1&4\end{pmatrix}.
+\]
+Thus \(\res(w)\) is obtained by multiplying corresponding entries of
+the coefficient and weight arrays, adding the products, and reducing
+modulo \(17\). The weight factorization reflects the separate
+evaluations of \(1,x\) and of \(1,i\).
+
+We can also ask for the product of two expressions in tower
+coordinates. For \(A,B,C,D\in\Z[i]\), the rule is
+\begin{equation}
+       (A+xB)(C+xD)=(AC+iBD)+x(AD+BC).
+       \label{eq:tower-product}
+\end{equation}
+The term \(iBD\) comes from \(x^2=i\). Ordinary matrix multiplication
+would give a different answer. For example, the array for \(x\) has
+only its lower left entry nonzero. Its matrix square is zero, whereas
+the array for \(x^2\) has upper right entry one.
+
+\section{When do the two directions separate?}
+
+Let \(E\) have basis \(e_0,e_1\) over \(\Z\), and let \(F\) have basis
+\(f_0,f_1\). The tensor product \(E\otimes_{\Z} F\) is a module with
+the four basis elements \(e_r\otimes f_s\) for \(r,s\in\{0,1\}\).
+One can think of it as a common home for pairs of vectors together
+with the rule that the map \((e,f)\mapsto e\otimes f\) is linear in
+each input. For example,
+\[
+(e_0+e_1)\otimes(f_0+f_1)
+   =e_0\otimes f_0+e_0\otimes f_1+e_1\otimes f_0+e_1\otimes f_1.
+\]
+The bilinear expansion gives the all-ones coefficient array. The tensor product also contains sums of such expressions with different
+factors~\cite{stacks-tensor}.
+
+Send \(e_r\otimes f_s\) to \(x^ri^s\). This is an identification of
+\(\Z\)-modules. It gives the coefficient grid in Section~2. The
+extension ring is the same module equipped with multiplication
+\eqref{eq:tower-product}. In particular the two directions of the
+grid have linked powers, since squaring \(x\) produces \(i\). The
+tensor description here concerns the coordinates and their
+bilinear combinations. The tower supplies the rule for multiplying
+ring elements.
+
+A tensor with a single pair of factors is called a \emph{pure
+tensor} or \emph{simple tensor}. Under this identification it has
+the array
+\[
+  \begin{pmatrix}s\\t\end{pmatrix}\begin{pmatrix}u&v\end{pmatrix}
+  =\begin{pmatrix}su&sv\\tu&tv\end{pmatrix}
+  \qquad\longleftrightarrow\qquad (s+tx)(u+vi).
+\]
+A nonzero \(2\times2\) matrix has rank one over \(\Q\) if and only if
+its determinant is zero. For integer entries, rank one even gives
+integer outer factors. Choose a nonzero column, divide it by the
+greatest common divisor of its entries, and call the resulting
+primitive integer column \(p\). The other column is a rational
+multiple \(\lambda p\). An integer linear combination of the two
+entries of \(p\) is \(1\), by B\'ezout's identity. Apply the same
+combination to the entries of \(\lambda p\) to get \(\lambda\in\Z\).
+Both columns are therefore integer multiples of \(p\). Rank two
+requires two pure tensors. Writing the first column times
+\((1,0)\) and the second column times \((0,1)\) gives such a sum.
+
+There is a geometric name for the rank-one picture. Over \(\Q\),
+take pairs of nonzero factor vectors up to nonzero scalar multiples.
+In \emph{projective coordinates} \([s:t]\) and \([u:v]\), their
+outer product gives
+\[
+ \Pp^1\times\Pp^1\longrightarrow\Pp^3,\qquad
+ \bigl([s:t],[u:v]\bigr)\longmapsto[su:sv:tu:tv].
+\]
+Changing the scale of either factor changes all four output
+coordinates by a common scale, so this map is well defined. It is
+the \emph{Segre map}. Its image is the set of projective arrays
+with \(ad-bc=0\), precisely the nonzero rank-one arrays up to
+scale. The zero matrix has rank zero and gives no projective
+point. Projective scaling serves to describe the rank locus.
+The integer coefficient length used below is computed on the
+actual array~\cite{vakil}.
+
+\section{What are the allowed moves inside a residue fiber?}
+
+Call the kernel \(K=\{h\in R:\res(h)=\overline0\}\), and write
+\(\mathcal{F}_3=\{w\in R:\res(w)=\overline3\}\) for the residue-\(3\)
+\emph{fiber}. The kernel is an additive group. It is also an
+ideal, so multiplying an element of \(K\) by any element of \(R\)
+gives another element of \(K\). The word \(h=x-2\) is in \(K\).
+Its multiples translate \(3\) to the other three words.
+\[
+\begin{array}{rclcl}
+  3+h           &=& 1+x,        && h=x-2,\\
+  3+(x+2)h      &=& x^2-1,       && (x+2)h=x^2-4,\\
+  3+(x+1)h      &=& 1-x+x^2,     && (x+1)h=x^2-x-2 .
+\end{array}
+\]
+In fact \(K=(x-2)R\). To see this, take \(w=f(x)\) for a polynomial
+with integer coefficients. The polynomial difference \(f(X)-f(2)\)
+is a multiple of \(X-2\). When \(\res(w)=\overline0\), the constant
+\(f(2)\) is a multiple of \(17\). The constant \(17\) also belongs
+to \((x-2)R\), since
+\[
+             (x-2)(x^3+2x^2+4x+8)=x^4-16=-17.
+\]
+This proves that any word of residue zero is a multiple of \(x-2\).
+The reverse inclusion follows by evaluation.
+
+Any \(h\in K\) acts on \(\mathcal{F}_3\) by translation \(w\mapsto w+h\).
+Given \(v,w\in\mathcal{F}_3\), the difference \(w-v\) lies in \(K\) and is
+the unique translation carrying \(v\) to \(w\). These two facts
+describe a \emph{torsor} for the group \(K\). A group action with
+one and only one group element joining every ordered pair of points
+is called \emph{free and transitive}. In this example
+\(\mathcal{F}_3=3+K\). Choosing another starting word \(o\in\mathcal{F}_3\) gives
+\(\mathcal{F}_3=o+K\) and replaces the coordinate of \(w\) by \(w-o\).
+The action makes sense before any starting word is chosen.
+Addition inherited from \(R\) takes two points of \(\mathcal{F}_3\) into
+the residue-\(6\) fiber. After selecting \(o\), the operation
+\(v+w-o\) gives a group law on \(\mathcal{F}_3\) with identity \(o\).
+This is one way to see exactly what a choice of origin supplies~\cite{stacks-torsors}.
+
+\section{Which representative is nearest?}
+
+For \(w=a+bx+cx^2+dx^3\), fix the squared Euclidean length of its
+integer coefficient vector,
+\[
+                            q(w)=a^2+b^2+c^2+d^2.
+\]
+This measures distance to \(0\) in the four real coefficient
+coordinates, even though the same formal expression can be evaluated
+as a complex number. For example, \(q(1+x)=2\), while the squared
+complex absolute value of \(1+x\) is \(2+\sqrt2\). Reindexing the
+coefficients into the grid preserves the coefficient length because
+the same squares occur in its four entries.
+
+\begin{table}[htbp]
+\centering
+\renewcommand{\arraystretch}{1.00}
+\begin{tabular}{@{}lcrrr@{}}
+\toprule
+Representative & Coefficient array & Evaluation at \(2\) & \(q(w)\) & Rank\\
+\midrule
+\(3\) & \(\begin{pmatrix}3&0\\0&0\end{pmatrix}\) & \(3\) & \(9\) & \(1\)\\
+\addlinespace[5pt]
+\(1+x\) & \(\begin{pmatrix}1&0\\1&0\end{pmatrix}\) & \(1+2=3\) & \(2\) & \(1\)\\
+\addlinespace[5pt]
+\(x^2-1\) & \(\begin{pmatrix}-1&1\\0&0\end{pmatrix}\) & \(4-1=3\) & \(2\) & \(1\)\\
+\addlinespace[5pt]
+\(1-x+x^2\) & \(\begin{pmatrix}1&1\\-1&0\end{pmatrix}\) & \(1-2+4=3\) & \(3\) & \(2\)\\
+\bottomrule
+\end{tabular}
+\caption{Four points in one residue fiber. Rank is computed over
+\(\Q\) on the coefficient array.}
+\label{tab:fiber}
+\end{table}
+
+Why is \(2\) the global minimum throughout the fiber? Squared
+coefficient lengths are nonnegative integers. The word of length
+squared zero is the zero polynomial, of residue zero. A word of
+length squared one has a single coefficient equal to \(1\) or
+\(-1\). These words are the eight powers of \(x\), written as \(\pm x^j\) for \(0\le j<4\).
+Their residues are
+\[
+                              \pm1,\ \pm2,\ \pm4,\ \pm8\pmod{17}.
+\]
+None equals \(\overline3\). Table~\ref{tab:fiber} supplies two words
+at length squared \(2\), so both are nearest to the ambient origin.
+In fact these are the only two. A word with \(q=2\) has two
+coefficients equal to \(\pm1\) at distinct positions. Its signed
+evaluation is a sum of two distinct weights from \(1,2,4,8\),
+each with a sign. Such sums have magnitude at most \(12\), so
+residue \(3\) requires the integer sum \(3\). A weight of \(8\)
+leaves a smallest difference of \(4\), and the pair \(2,4\)
+gives sums of magnitude \(2\) or \(6\). The two remaining ways to
+make \(3\) are \(1+2\) and \(4-1\).
+
+Translations within the fiber preserve the distance between two
+points translated together. The cost of a single point depends on
+its distance from the fixed ambient origin. In coefficient
+coordinates,
+\[
+             q(w+h)=q(w)+2\langle w,h\rangle+q(h).
+\]
+For \(w=3\) and \(h=x-2\), the right side is \(9-12+5=2\).
+The equality of residues tells us that the move is allowed.
+The inner product decides whether it reduces the cost. The
+same fiber contains arrays of both ranks one and two.
+
+\clearpage
+\section{What scales from four coefficients to 320?}
+
+Consider a primitive \(425\)th root \(z\) and put \(y=z^5\).
+Then \(y\) has order \(85\). If \(t^5\) has order \(85\), the order
+\(d\) of \(t\) satisfies \(d/\gcd(d,5)=85\), so \(d=425\).
+It follows that
+\[
+                           \Phi_{425}(T)=\Phi_{85}(T^5).
+\]
+Here \(\Phi_m\) is the monic polynomial with the primitive \(m\)th
+roots as its complex roots. This identity follows by matching those
+roots. The degrees are
+\(\varphi(425)=20\cdot16=320\) and
+\(\varphi(85)=4\cdot16=64\). The degree counts use
+\(425=25\cdot17\) and \(85=5\cdot17\)~\cite{conrad}.
+
+Thus \(\Q(\zeta_{85})\subset\Q(\zeta_{425})\) has degree
+\(320/64=5\). The five elements \(1,z,z^2,z^3,z^4\) form a basis
+over the smaller field because \(z^5=y\).
+
+An exponent \(0\le j<320\) splits uniquely as \(j=u+5k\), with
+\(0\le u<5\) and \(0\le k<64\). If the original coefficient of
+\(z^j\) is \(w_j\), write \(C_{u,k}=w_{u+5k}\). Now
+\[
+          w(z)=\sum_{u=0}^4 z^u\left(\sum_{k=0}^{63}C_{u,k}y^k\right),
+          \qquad
+          \sum_{j=0}^{319} w_j^2=\sum_{u=0}^4\sum_{k=0}^{63} C_{u,k}^2.
+\]
+The smaller field supplies the columns and the five relative
+powers of \(z\) supply the rows. Dividing an exponent by five
+finds its column and the remainder finds its row. For example,
+\(207=2+5\cdot41\), so the coefficient of \(z^{207}\) goes in
+row \(2\), column \(41\), using indices starting at zero.
+The square grid in Section~2 uses the same regrouping principle,
+with the exponent split into its parity and its quotient by two.
+
+The cost identity follows because this operation only reorders
+entries. The rank of the grid still measures whether its rows or
+columns separate as an outer product, and ring multiplication
+uses \(z^5=y\). A residue condition, a rank condition, and a
+length bound each ask a different question about the same
+coefficient array.
+
+\section{Can a Galois action give another torsor?}
+
+An automorphism of \(\Q(x)\) over \(\Q\) preserves field
+operations and fixes every rational number. It sends \(x\) to
+another root of \(T^4+1\). There are four choices,
+\(x,x^3,x^5,x^7\), and each gives an automorphism. Write
+\(\sigma_j(x)=x^j\) for odd \(j\bmod 8\). Composition
+multiplies the exponents modulo \(8\). Given two primitive roots
+\(x^r,x^s\), the unique automorphism carrying the first to the
+second has \(j\equiv sr^{-1}\pmod 8\). Thus the four primitive
+roots form a torsor under the Galois group~\cite{conrad}.
+
+One can also precompose the residue map with any of these
+automorphisms. The resulting maps send \(x\) to
+\[
+\begin{array}{c|rrrr}
+ j & 1&3&5&7\\ \hline
+ (\res\circ\sigma_j)(x) & 2&8&15&9
+\end{array}
+\qquad(\bmod 17).
+\]
+In the additive torsor the moving element is a difference in
+\(K\), and the residue stays fixed. In the Galois torsor the
+moving element is a field automorphism that changes one root
+choice to another. For example, \(\sigma_3(1+x)=1+x^3\) has
+residue \(9\) under \(\res\), while \(\sigma_3(3)=3\).
+This calculation locates the two actions on their respective
+sets. The Galois action on all field elements also has fixed
+points, including every rational number.
+
+\clearpage
+\section{What did the benchmark measure?}
+\label{sec:measure}
+
+In the shortest vector problem (SVP) we seek a shortest nonzero
+vector in a lattice. The examples below use the lattice of coefficient
+vectors with residue \emph{zero} under a specified evaluation, like
+\(K\) in our example. The Approx-SVP table accepts vectors within a
+larger prescribed length bound~\cite{ledger}.
+
+\paragraph{Two comparisons on identical inputs.}
+A Darmstadt Ideal Lattice Challenge input is specified here by its
+dimension, cyclotomic index and random seed. In each row of
+Table~\ref{tab:scores} we compare Christopher Smith's public
+Approx-SVP vector with a Hooiwagen vector from exactly the same input.
+Both seeds are zero. We calculated \(q\) from the signed integer
+coefficients of each vector~\cite{scores,ledger}.
+
+\begin{table}[htbp]
+\centering
+\renewcommand{\arraystretch}{1.15}
+\begin{tabular}{@{}rrrrr@{}}
+\toprule
+Dimension & Index & Public \(q\) & Hooiwagen \(q\) & Shorter by\\
+\midrule
+320 & 425 & \(11\,113\,224\,920\) & \(6\,451\,244\,911\) & \(23.81\%\)\\
+272 & 289 & \(2\,792\,830\,493\) & \(2\,057\,700\,165\) & \(14.16\%\)\\
+\bottomrule
+\end{tabular}
+\caption{Squared lengths and the percentage decrease in length.
+Neither pair determines the full lattice minimum.}
+\label{tab:scores}
+\end{table}
+
+For the first row the distinction between length and its square matters.
+The decrease in \(q\) is \(41.95\%\). To obtain the decrease in
+Euclidean length, compute
+\[
+       1-\frac{\|w_{\rm new}\|}{\|w_{\rm public}\|}
+       =1-\sqrt{\frac{6\,451\,244\,911}{11\,113\,224\,920}}
+       \simeq 0.2381.
+\]
+Hooiwagen's timed stages took \(252.45\) CPU seconds at dimension
+\(320\) and \(155.99\) at dimension \(272\). Elapsed times agreed to
+two decimals. Earlier basis preparation is separate. A speed comparison
+would require comparable preparation costs and stopping rules~\cite{scores}.
+
+\paragraph{What do the tensors tell us?}
+The \(5\times64\) grid has \(320\) independent entries, yet its
+matrix rank can be at most five. Both vectors in the first row
+of Table~\ref{tab:scores} have rank five, even though their lengths differ. A separate check on this input excludes every nonzero rank-one
+array in the entire Approx-SVP ball. It leaves open the occurrence
+of ranks two through four. This rank check followed the search. The timing data give no
+separate speed estimate for tensor methods~\cite{geometry}.
+
+\paragraph{Where does integrality matter?}
+In our small fiber we could move from \(3\) to \(1+x\) by adding an
+allowed translation. What if we also allowed fractional translations?
+The midpoint of \(1+x\) and \(x^2-1\) is \((x+x^2)/2\). Its squared
+coefficient length is \(1/2\), yet it has no integer coefficient vector
+in our grid. It cannot be one of the representatives of residue \(3\).
+
+The same distinction mattered in a follow-up at dimension \(320\).
+A \(30\%\) decrease in length would require
+\(q\leq\lfloor 0.70^2\cdot11\,113\,224\,920\rfloor
+=5\,445\,480\,210\). In four selected sets of translations, allowing
+real coefficients put the minimum below that target every time.
+With integer coefficients, each of the four checks returned only
+the original point inside the ball of its own length. The checks
+leave the rest of the lattice open~\cite{geometry}.
+
+\clearpage
+\paragraph{A score and a minimum answer different questions.}
+The two challenge tables use length cutoffs and compare entries by
+dimension. Each organizer basis comes in Hermite normal form (HNF),
+a triangular integer description of the lattice. We check each vector
+by expressing it as an integer combination of the original basis rows. A certificate of minimum concerns
+one particular input. For example, at dimension \(52\), index \(53\),
+seed \(2\), the certified minimum squared length is \(3\,861\,379\).
+The SVP cutoff is \(3\,860\,609\). Even the shortest vector exceeds
+that cutoff by \(770\) in squared length. It qualifies for Approx-SVP.
+Changing the seed changes the question~\cite{cutoffs}.
+
+The Hooiwagen register compared its candidates with the public tables
+captured on 18 December 2026 at 11:04 UTC. It selected one candidate per
+dimension and table where it had a qualifying improvement or a vacancy~\cite{ledger}.
+\begin{center}
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Table & Below a listed leader & Vacant dimension & Pending review\\
+\midrule
+SVP & 9 & 16 & 25\\
+Approx-SVP & 22 & 58 & 80\\
+\midrule
+Total & 31 & 74 & 105\\
+\bottomrule
+\end{tabular}
+\end{center}
+These are proposed entries. Of the \(74\) vacancy candidates, \(35\)
+come from the organizer's online generator in \(19\) dimensions with
+neither a listed download nor a prior posting in the captured tables.
+Admission there remains unconfirmed.
+
+How many candidates actually attain a proved minimum? Matching each
+vector to its exact input in the separate register of certificates
+gives \(24\) of the \(25\) SVP candidates and \(7\) of the \(80\)
+Approx-SVP candidates. A shortest vector can therefore appear in
+either group~\cite{ledger}.
+
+\section*{Questions to check by hand}
+
+\begin{enumerate}
+\item Try to define a residue map by sending \(x\) to \(3\bmod17\).
+      Which relation decides whether the rule works?
+\item Expand \((1+x)(1+i)\) in powers of \(x\). Find the array,
+      its rank, and its residue. Repeat after adding \(x^3\).
+\item Choose \(x^2-1\) as a starting point of \(\mathcal{F}_3\).
+      Which element of \(K\) translates it to \(1-x+x^2\)?
+      Recover the change in squared length from the inner product formula.
+\item In the \(425\)th-root grid, locate \(z^{319}\). What is the
+      corresponding product of a relative basis power and a power of \(y\)?
+\item Compute \(\sigma_3\circ\sigma_5\) and apply
+      \(\res\circ\sigma_3\circ\sigma_5\) to \(x\).
+\end{enumerate}
+
+\paragraph{Answers.}
+(1) Substitution must send \(x^4+1\) to zero. Here
+\(3^4+1=82\equiv14\bmod17\), so this choice fails.
+(2) The product is \(1+x+x^2+x^3\), with all-ones array of rank
+one and residue \(15\). After adding \(x^3\), the lower right entry
+is \(2\), the determinant is \(1\), and the residue is
+\(15+8\equiv6\). (3) The translation is \(2-x\).
+Its squared length is \(5\), and its inner product with
+\(x^2-1\) is \(-2\). The new squared length is \(2-4+5=3\).
+(4) Since \(319=4+5\cdot63\), the last entry is at row \(4\),
+column \(63\) and its basis product is \(z^4y^{63}\).
+(5) Since \(3\cdot5\equiv7\bmod 8\), the composition is
+\(\sigma_7\) and the residue is \(2^7\equiv9\bmod17\).
+
+\section*{Glossary}
+
+\begin{center}
+\begin{tabularx}{\linewidth}{@{}lY@{}}
+\toprule
+Term & Meaning in the worked example\\
+\midrule
+Cyclotomic tower & Build the field containing \(x\) in stages by first adjoining \(i=x^2\).\\
+Coefficient norm & Euclidean norm of the integer coordinates in the specified power basis.\\
+Fiber and kernel & A fiber is the set over one residue. The kernel is the fiber over zero.\\
+Module & An additive group with scalar multiplication by a ring, such as \(R\) over \(\Z[i]\).\\
+Residue map & Evaluate at \(2\), reduce modulo \(17\), and return a class in \(\F_{17}\).\\
+Segre map & Send the projective classes of two vectors to the projective class of their outer product.\\
+Tensor rank & Here, the minimum number of outer products needed for a coefficient array over \(\Q\).\\
+Torsor & A set with a group action giving exactly one group element between every ordered pair of points.\\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+\begin{thebibliography}{9}
+\bibitem{conrad} Keith Conrad, \emph{Cyclotomic Extensions}.
+\href{https://kconrad.math.uconn.edu/blurbs/galoistheory/cyclotomic.pdf}
+  {Expository notes on roots of unity and their automorphisms}.
+\bibitem{stacks-tensor} The Stacks project, \emph{Tensor products},
+\href{https://stacks.math.columbia.edu/tag/00CV}{Tag 00CV}.
+\bibitem{stacks-torsors} The Stacks project, \emph{Principal homogeneous spaces},
+\href{https://stacks.math.columbia.edu/tag/0497}{Tag 0497}.
+\bibitem{vakil} Ravi Vakil, \emph{Introduction to Algebraic Geometry, Class 12},
+\href{https://math.stanford.edu/~vakil/725/class12.pdf}{Products and the Segre map}.
+\bibitem{scores} Hooiwagen, \emph{Same-input benchmark records}.
+\href{https://github.com/sashakolpakov/hooiwagen/blob/9af71f8d29e05178747b6d129c0b4a6a0cfa9a17/code/experiments/coefficient-prime-panels/darmstadt/submissions/benchmark-runs/2026-12-17/stock-free-hall/ANALYSIS.md\#L3584-L3618}{Timing and vectors at dimensions 272 and 320}
+and \href{https://github.com/sashakolpakov/hooiwagen/blob/9af71f8d29e05178747b6d129c0b4a6a0cfa9a17/code/experiments/coefficient-prime-panels/darmstadt/submissions/ALL-POSTINGS.csv}{public comparison records}.
+\bibitem{geometry} Hooiwagen, \emph{Tensor coordinates under the original
+Euclidean norm}. \href{https://github.com/sashakolpakov/hooiwagen/blob/9af71f8d29e05178747b6d129c0b4a6a0cfa9a17/code/experiments/coefficient-prime-panels/darmstadt/submissions/benchmark-runs/2026-12-17/stock-free-hall/ANALYSIS.md\#L3783-L3807}{Rank observations}
+and \href{https://github.com/sashakolpakov/hooiwagen/blob/9af71f8d29e05178747b6d129c0b4a6a0cfa9a17/code/experiments/coefficient-prime-panels/darmstadt/submissions/benchmark-runs/2026-12-17/stock-free-hall/ANALYSIS.md\#L3894-L3906}{the four integer comparisons}.
+\bibitem{cutoffs} Hooiwagen, \href{https://github.com/sashakolpakov/hooiwagen/blob/9af71f8d29e05178747b6d129c0b4a6a0cfa9a17/code/experiments/coefficient-prime-panels/darmstadt/submissions/CERTIFIED-CUTOFF-COMMENTS.csv}{Certified minima and cutoff differences}.
+\bibitem{ledger} Hooiwagen, \emph{Darmstadt register}, revision
+\texttt{9af71f8d}. \href{https://github.com/sashakolpakov/hooiwagen/blob/9af71f8d29e05178747b6d129c0b4a6a0cfa9a17/code/experiments/coefficient-prime-panels/darmstadt/submissions/WHOLE-LIST.md}{Campaign totals},
+\href{https://github.com/sashakolpakov/hooiwagen/blob/9af71f8d29e05178747b6d129c0b4a6a0cfa9a17/code/experiments/coefficient-prime-panels/darmstadt/submissions/STRICT-CAMPAIGN.csv}{signed selections},
+\href{https://github.com/sashakolpakov/hooiwagen/blob/9af71f8d29e05178747b6d129c0b4a6a0cfa9a17/code/experiments/coefficient-prime-panels/darmstadt/submissions/certified-minima.sqlite3}{minimum certificates} and
+\href{https://www.latticechallenge.org/ideallattice-challenge/}{organizer rules}.
+\end{thebibliography}
+
+\end{document}

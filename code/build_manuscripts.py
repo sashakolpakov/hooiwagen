@@ -69,6 +69,10 @@ def read_config():
             raise ValueError(f"Unsupported TeX engine: {title['engine']}")
         if ("source" in title) == ("generator" in title):
             raise ValueError("Each manuscript needs exactly one source or generator")
+        if "baseline_pdf" not in title or (
+            title["baseline_pdf"] is not None and not isinstance(title["baseline_pdf"], str)
+        ):
+            raise ValueError(f"{title['id']}: baseline_pdf must be a PDF path or null")
     return config
 
 
@@ -79,7 +83,8 @@ def link_map(config):
     for title in config["titles"]:
         old_driver = title.get("old_driver", title.get("source"))
         result["manuscripts/" + old_driver] = f"manuscripts/{title['id']}/main.tex"
-        result["manuscripts/" + title["baseline_pdf"]] = f"manuscripts/{title['id']}/main.pdf"
+        if title["baseline_pdf"] is not None:
+            result["manuscripts/" + title["baseline_pdf"]] = f"manuscripts/{title['id']}/main.pdf"
     for title in config.get("retired_titles", []):
         target = title["destination"]
         result["manuscripts/" + title["source"]] = f"manuscripts/{target}/main.tex"
@@ -256,6 +261,9 @@ def check_title_credit(title, pages):
     credit = re.compile(r"Alexander\s*Kolpakov\s*[—–-]\s*Advent\s*2026")
     if len(credit.findall(pages[0])) != 1:
         raise ValueError(f"{title['id']}: expected one dated byline on the title page")
+    subtitle = title.get("subtitle")
+    if subtitle and subtitle not in " ".join(pages[0].split()):
+        raise ValueError(f"{title['id']}: expected subtitle on the title page: {subtitle}")
     running_credit = "".join((title["title"] + BYLINE).split()).casefold()
     for number, page in enumerate(pages[1:], 2):
         lines = page.lstrip().splitlines()
@@ -307,26 +315,30 @@ def build_one(title, config, workspace, verify_baseline, staged_crosswalk=None):
     if bad:
         raise RuntimeError(f"{title['id']}: unresolved TeX diagnostics\n" + "\n".join(bad))
     pdf = (output / "main.pdf").read_bytes()
-    baseline = repo_path(config["baseline_root"]) / title["baseline_pdf"]
-    old_pdf = baseline.read_bytes()
-    old_pages, new_pages = page_text(old_pdf), page_text(pdf)
+    new_pages = page_text(pdf)
     check_title_credit(title, new_pages)
-    comparison = compare_page_text(old_pages, new_pages)
-    if verify_baseline and not comparison["content_sequence_equal"]:
-        different = [i + 1 for i, (old, new) in enumerate(zip(old_pages, new_pages))
-                     if old != new]
-        diagnostics = Path(tempfile.mkdtemp(prefix=f"hooiwagen-{title['id']}-difference-"))
-        (diagnostics / "main.tex").write_text(text)
-        (diagnostics / "main.pdf").write_bytes(pdf)
-        (diagnostics / "page-text.diff").write_text("".join(difflib.unified_diff(
-            "\n\f\n".join(old_pages).splitlines(keepends=True),
-            "\n\f\n".join(new_pages).splitlines(keepends=True),
-            fromfile="archived-page-text", tofile="new-page-text")))
-        raise ValueError(f"{title['id']}: visible PDF text differs from the archived baseline; "
-                         f"pages {len(old_pages)} -> {len(new_pages)}, "
-                         f"first changed pages {different[:10]}; diagnostics: {diagnostics}. "
-                         "Visible content must agree exactly after, at most, removing verified "
-                         "page-number footers and whitespace; no punctuation or math is normalized.")
+    baseline = baseline_sha256 = comparison = None
+    if title["baseline_pdf"] is not None:
+        baseline = repo_path(config["baseline_root"]) / title["baseline_pdf"]
+        old_pdf = baseline.read_bytes()
+        baseline_sha256 = digest(old_pdf)
+        old_pages = page_text(old_pdf)
+        comparison = compare_page_text(old_pages, new_pages)
+        if verify_baseline and not comparison["content_sequence_equal"]:
+            different = [i + 1 for i, (old, new) in enumerate(zip(old_pages, new_pages))
+                         if old != new]
+            diagnostics = Path(tempfile.mkdtemp(prefix=f"hooiwagen-{title['id']}-difference-"))
+            (diagnostics / "main.tex").write_text(text)
+            (diagnostics / "main.pdf").write_bytes(pdf)
+            (diagnostics / "page-text.diff").write_text("".join(difflib.unified_diff(
+                "\n\f\n".join(old_pages).splitlines(keepends=True),
+                "\n\f\n".join(new_pages).splitlines(keepends=True),
+                fromfile="archived-page-text", tofile="new-page-text")))
+            raise ValueError(f"{title['id']}: visible PDF text differs from the archived baseline; "
+                             f"pages {len(old_pages)} -> {len(new_pages)}, "
+                             f"first changed pages {different[:10]}; diagnostics: {diagnostics}. "
+                             "Visible content must agree exactly after, at most, removing verified "
+                             "page-number footers and whitespace; no punctuation or math is normalized.")
     destination = Path("manuscripts") / title["id"]
     result = {destination / "main.tex": text.encode(),
               destination / "main.pdf": pdf}
@@ -336,10 +348,10 @@ def build_one(title, config, workspace, verify_baseline, staged_crosswalk=None):
         "pdf": (destination / "main.pdf").as_posix(),
         "tex_sha256": digest(text.encode()), "pdf_sha256": digest(pdf),
         "pages": len(new_pages), "source_sha256": sources,
-        "baseline_pdf": baseline.relative_to(ROOT).as_posix(),
-        "baseline_pdf_sha256": digest(old_pdf),
-        "visible_page_text_matches_baseline": comparison["page_text_equal"],
-        "visible_content_sequence_matches_baseline": comparison["content_sequence_equal"],
+        "baseline_pdf": baseline.relative_to(ROOT).as_posix() if baseline else None,
+        "baseline_pdf_sha256": baseline_sha256,
+        "visible_page_text_matches_baseline": comparison["page_text_equal"] if comparison else None,
+        "visible_content_sequence_matches_baseline": comparison["content_sequence_equal"] if comparison else None,
         "baseline_comparison": comparison,
         "baseline_equality_required": verify_baseline,
         "local_hyperlinks_made_portable": changed,
@@ -392,13 +404,18 @@ def main():
     unknown = set(requested) - choices.keys()
     if unknown:
         parser.error("unknown titles: " + ", ".join(sorted(unknown)))
+    selected = list(dict.fromkeys(requested)) or list(choices)
+    if args.verify_baseline:
+        missing = [key for key in selected if choices[key]["baseline_pdf"] is None]
+        if missing:
+            parser.error("--verify-baseline requires a historical PDF for every selected title. "
+                         "No historical baseline for " + ", ".join(missing))
     if not shutil.which("latexmk"):
         parser.error("latexmk is required")
     try:
         import pypdf  # noqa: F401; fail before an expensive compilation
     except ModuleNotFoundError:
         parser.error("pypdf is required for PDF page-text preservation checks")
-    selected = list(dict.fromkeys(requested)) or list(choices)
     result, records = {}, {}
     staged_crosswalk = {} if args.build else None
     with tempfile.TemporaryDirectory(prefix="hooiwagen-manuscripts-") as temporary:
@@ -409,11 +426,12 @@ def main():
                                         args.verify_baseline, staged_crosswalk)
             result.update(outputs)
             records[key] = record
-            print(f"PASS {key}: {record['pages']} pages; baseline text "
-                  + ("identical" if record["visible_page_text_matches_baseline"]
-                     else "content identical, pagination differs"
+            print(f"PASS {key}: {record['pages']} pages; "
+                  + ("new title, no historical baseline" if record["baseline_pdf"] is None
+                     else "baseline text identical" if record["visible_page_text_matches_baseline"]
+                     else "baseline text content identical, pagination differs"
                      if record["visible_content_sequence_matches_baseline"]
-                     else "changed (comparison not required)"),
+                     else "baseline text changed (comparison not required)"),
                   file=sys.stderr, flush=True)
     if args.build:
         # Titles may have been built before the reference in this same batch.

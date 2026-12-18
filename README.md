@@ -2,7 +2,9 @@
 
 **Alexander Kolpakov — Advent 2026**
 
-**Integral metrics, tensor tags, and exact lattice readout** collects the theory and proofs. [Reference PDF](manuscripts/reference/main.pdf) · [Standalone TeX](manuscripts/reference/main.tex) · [Five focused papers](manuscripts/README.md)
+**Integral metrics, tensor tags, and exact lattice readout** collects the theory and proofs. [Reference PDF](manuscripts/reference/main.pdf) · [Standalone TeX](manuscripts/reference/main.tex) · [Six focused papers](manuscripts/README.md)
+
+**[What does a residue remember?](manuscripts/tensors-and-torsors/main.pdf)** Start with four expressions that all give 3 modulo 17. The new introduction uses them to explain cyclotomic towers, tensors and torsors, then reads two Darmstadt benchmark results in the original coefficient norm. [Standalone TeX](manuscripts/tensors-and-torsors/main.tex) · [Worked tutorial](docs/residues.rst) · [Sphinx documentation](docs/README.md)
 
 For a marked dyadic cyclotomic module of fixed native rank, a quantum algorithm lists every lattice point in a closed ball through any fixed multiple of the least squared determinant slope. It certifies the full shortest shell in expected quasipolynomial time when the origin ball reaches a nonzero vector. Beyond that range, residue equations can reduce the search rank when they separate the competing digits along a shortest vector’s path. A uniform quasipolynomial bound for exact shortest-vector search remains open. [Results and complexity bounds](notes/advent-2026-working/RESULTS_AND_REMAINING_GAP.md)
 

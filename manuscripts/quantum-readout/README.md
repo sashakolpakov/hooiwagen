@@ -14,4 +14,4 @@ Build this edition from the repository root:
 python3 code/build_manuscripts.py --title quantum-readout --build
 ```
 
-[All manuscripts](../README.md) · [Editorial sources](../../notes/manuscript/README.md)
+[Companion introduction to towers, tensors and torsors](../tensors-and-torsors/README.md) · [All manuscripts](../README.md) · [Editorial sources](../../notes/manuscript/README.md)

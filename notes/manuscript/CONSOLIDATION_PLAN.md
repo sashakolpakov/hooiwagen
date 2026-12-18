@@ -2,7 +2,7 @@
 
 **Alexander Kolpakov — Advent 2026**
 
-The current catalogue has **six editions**, reduced from ten. Each has one `README.md`, standalone `main.tex` and `main.pdf`. The repository front page links to one reference and one catalogue.
+The consolidation reduced ten editions to six. The new introductory paper [What does a residue remember?](../../manuscripts/tensors-and-torsors/README.md) brings the current catalogue to **seven editions**. Each has one `README.md`, standalone `main.tex` and `main.pdf`. The repository front page links to one reference and one catalogue.
 
 | Previous edition | Current home |
 | --- | --- |
@@ -20,4 +20,4 @@ The [source and label crosswalk](CONSOLIDATION_MAP.json) records the actual impo
 
 The [ten-title catalogue at fd21bd4](https://github.com/sashakolpakov/hooiwagen/tree/fd21bd4d8becc184331d0fffb01c8f15d99cb305/manuscripts) preserves the pre-merger publication files. For a revised shared fragment, the checker verifies its current bytes against the crosswalk and its original bytes against the path/hash map using the [archived packages](../../references/manuscript-editions/README.md).
 
-The build checks all six standalone files, TeX references and citations, output hashes, source preservation, archive hashes and local entry-point links. It performs no mathematical experiments. The merger changes presentation and navigation; it does not turn conditional or distributional results into unrestricted exact algorithms.
+The build checks all seven standalone files, TeX references and citations, output hashes, source preservation, archive hashes and local entry-point links. It performs no mathematical experiments. The merger changes presentation and navigation; it does not turn conditional or distributional results into unrestricted exact algorithms.
