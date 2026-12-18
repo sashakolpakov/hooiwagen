@@ -1317,6 +1317,22 @@ HNF rows. The shortest unrounded row still has a 1,243-bit squared
 length. This pass left the accepted checkpoint at 1,974 bits.
 [Full-width exact replay](../../../evidence/c775676bc044b0316b9c300ebc2392c8ae9addabb6acc583de9a2b439f4f8599.gz)
 
+With that full-width repair and its pinned proof, the next native
+comparison completed the previously blocked 1,975-bit reveal in two
+stages and 24.39 case CPU seconds. Exact replay checked the two
+adjacent determinant-one factors and all 1,024 unrounded original
+HNF rows. The new accepted checkpoint has positive shift. No
+physical Hall word was returned.
+[Completed reveal and original-basis proof](../../../evidence/7c8b41a350fb0310d9972aaca91fa50c4b942bc53169f9883584cfc6bd506284.gz)
+
+The following carry reached 1,976 accepted bits in one stage of
+10,836 steps. The case took 81.19 CPU seconds, including 79.21
+seconds for the descriptor, native work and exact update. The
+independent check computed the determinant of the full
+1,024-dimensional adjacent transform and verified every unrounded
+original HNF row. This is a positive-shift checkpoint.
+[1,976-bit checkpoint and exact determinant](../../../evidence/bfda2955bea26c9acc5c1257d0367b64c56960193f922b079c3eabd442bc89cf.gz)
+
 ### Rank-84 seed selection and retained basis
 
 The exact organizer determinants of 32 consecutive seeds on index
@@ -1487,6 +1503,23 @@ interleaved case used 425.74 CPU seconds besides the separate
 organizer cutoff.
 [Interleaved order and matched timing](../../../evidence/1bf9cc2596b2eb541070dce6e7371691c4b051457b828dd4d1da146f4dd04f3b.gz)
 
+Each interleaved pair has equal real Gram–Schmidt pivots \(s_j\).
+The crossing ratio is \(s_{j+1}/s_j+(\operatorname{Im}\mu_{j+1,j})^2\).
+A size-reduced complex frame at parameter \(\delta\) therefore
+satisfies the real Lovász condition at \(\delta-1/4\). Sequential
+Gaussian unit choices can retain the larger quadrature at every
+crossing. The original 720 frame had complex size coefficients
+larger than \(4.57\times10^{12}\), despite its native completion.
+
+Exact size reduction took 28.59 worker CPU seconds. It shortened
+15 rows, lengthened 25 and increased the shortest squared norm
+from 7,551,767,910,562,604,241 to 8,597,200,860,539,573,281. A
+separate adjacent Gaussian pair swap reduced the intervening prefix
+covolume by a factor of 54,614.52 and moved the weakest crossing
+one boundary earlier. It used 52.38 worker CPU seconds. Both exact
+changes preserved the original section lattice.
+[Size reduction](../../../evidence/080f6c31f6792ce023a4bc7dc2a896169984ddbb95b61f0d61a10d7b048dadea.gz) · [Single-pair swap](../../../evidence/e138980b177cc976ddad189cb65bb5443571e61fa62d41c05764266c7581900f.gz)
+
 ### Fresh rank-82 inputs after a retained-frame stall
 
 On 82 / 83 / 4, the stronger transient frame retained the same
@@ -1513,6 +1546,28 @@ bounded preset. The new 164 / 5 word had squared norm 5,823,126 in
 The six cases took 179.87 CPU seconds in total, with no improvement
 in either hall.
 [Closest fresh rank-80 word and timing](../../../evidence/a038a8797f0a5a4a0a3806e5ccbe0afa62cc801d4c1ac78ca6417ed2008f0da4.gz)
+
+### Degree-two preparation on rank 162
+
+For conductor 243, the relation is \(X^{162}+X^{81}+1=0\).
+Writing \(z=X^{81}\) groups the organizer coefficients into the
+81 Eisenstein directions \(X^j\). The expansion of those directions
+and their \(z\)-multiples is a permutation of the 162 original
+coordinate axes. The chart generator has exact Eisenstein norm
+\(P\). Euclidean division and integral row changes therefore give a
+full original determinant-\(P\) basis with separately checked rows.
+
+The cold coordinate run and the Eisenstein run used the same
+organizer HNF at index 243 and seed zero and the same physical
+widths 42, 54 and 66. The best squared norm fell from 87,767,785
+to 74,403,800, a 15.23% reduction. The verified Eisenstein chart,
+checked carry and physical stages total 140.73 CPU seconds and
+140.60 summed elapsed seconds, against 152.78 CPU and 152.24 elapsed
+for the cold coordinate run. The corrected carry produced the
+physical input byte for byte after an exploratory pivot-array error
+was fixed. Build costs were measured separately. The strict
+Approx-SVP target is 26,754,756.
+[Cold coordinate trial](../../../evidence/f09eaadbf76e017dce3bec7e9958f153a184ee92dd4480107a92ef0d3ae6e02b.gz) · [Checked carry](../../../evidence/5508645bf79af64f9cc16fb5a840bea39128c911b925e79f568fa3809705eb90.gz) · [Matched physical replay](../../../evidence/168fad873dcafaacd7b3181d4f32e00dbcfe15e122c584cfea6a4adaea180703.gz)
 
 ### Degree-ten subfield preparation
 
