@@ -144,6 +144,15 @@ trial with strict targets, the shared and separate runs returned identical
 bases at widths 30 and 42. Process CPU fell from 10.659 to 5.377 seconds.
 [Matched run and frame hashes](../../../evidence/df97d3fabcc2ebe02811f34e3d955d58c35d737dfa5a4051d3e145d786078759.gz)
 
+The rank-178 pilot uses the two advertised seed-zero inputs,
+conductors 179 and 358. The SVP slot was vacant in the pinned hall
+capture. The matched physical and centered schedules use the full
+original support, widths 56, 72, 88 and 100, and a 660-second wall
+budget per fixture and metric. Both also price an Approx replacement
+through squared norm 47,589,302.
+[Physical manifest](../../../evidence/d80df8bfd4c7bd9c144a3f349d418564a63c52871c86e306c37d759f0134ac1f.gz) ·
+[Centered manifest](../../../evidence/915147a760d281c8c7c8bdae02de9d3676500b0192d06cba98f9dcf924eb854d.gz)
+
 `--live-prime-phase` adds exact scoring of each observed row's phases to
 the wide worker at odd prime-power conductors and their doubles. The
 runner enables it after checking the organizer cyclotomic coefficients.
@@ -200,6 +209,12 @@ The serial schedule starts with the six prime conductors and uses
 48, 60 and 72, two tours and 600,000 visits per window. Archive files can
 be read directly with `--archive-dir`.
 
+The [previously untested rank 102–200 manifest](../../../evidence/1da2b590b8190a476943c7fd08bf5842e9e503f5fc7e6c4487e49af437ecc57a.gz)
+pins 33 original fixtures covering 19 ranks. It includes public leaders
+from both halls and an advertised seed-zero input for the vacant SVP
+slot at rank 200. The serial cold run uses widths 42, 54 and 66, two
+tours, 350,000 visits per window and 150 seconds per fixture. It follows
+the rank-178 matched runs on the same background worker allocation.
 
 The [rank 88–96 leader targets](leader-targets-88-96.json) use the original
 HNF hashes and integer targets from the saved standings. Both halls are

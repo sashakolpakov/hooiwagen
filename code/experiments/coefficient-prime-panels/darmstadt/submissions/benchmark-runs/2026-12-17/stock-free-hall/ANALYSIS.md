@@ -685,6 +685,18 @@ square determinant-$P$ prefix with certified ceiling 44,311,696,031.
 [Literal support audit](../../../evidence/8156afd41460c586acfa8961e0c05910de71fc6210a2cc8565aff86be9cd01fe.gz) ·
 [Continuation command](../../../evidence/aa062b832aa95395a7e5244d260436666f40857ccb541fd379095311970cb95f.gz)
 
+The width-96 and width-112 continuation found a signed word at
+264,586,735,916,643. That is a 56.13-fold improvement over the
+earlier 14,852,386,518,701,362, with 1,200.12 additional process
+CPU seconds and the prior preparation already paid. The best
+donor came from window 230 of width 112. It uses coordinate 336,
+and none of its 635 phases lies in a smaller literal prefix.
+The signed grade remains 995.71 times the organizer cutoff even
+though the exact 336-row ceiling is inside the cutoff. This run
+quantifies the extraction gap on a certified board-bearing head.
+[Signed run receipt](../../../evidence/51ce1fef9faffef86cb5dc00fa6484b928a0e187f1e04e6dfd568ecb6a8c26da.gz) ·
+[Independent orbit and prefix check](../../../evidence/876e5babc0c1619b91a1ddf4e22f2ada20774575ac7c4d75412ae9a0922e3314.gz)
+
 Prime-conductor phase scoring now uses the redundant coefficient cycle
 of length $p$. If the omitted coefficient is $x$, the physical squared
 norm is $A-2Sx+px^2$, where $A$ and $S$ are the squared norm and sum of
@@ -827,6 +839,28 @@ hall entry is a verified organizer-band acquisition.
 [Signed qualification and replay](../../../evidence/1f35f722b59d49b73d9f542769668b7d5acd94ea87f4af914c6c6708346c1ba5.gz) ·
 [Support and Gram evidence](../../../evidence/f9666cf4bb98f60cc5176c89b6d3758facfada37eb7064e14d37a4455200fcad.gz) ·
 [Exact first-112 ceiling](../../../evidence/b66bcef6751eb289ed3cea744622348c0fdb8fc4f222d8747eddddb076c99e3a.gz)
+
+The 18 December 01:31 UTC registry snapshot separates measured
+preparation and search from the earlier input range check. Signed
+returns in this table include research words above a leader or
+outside its qualifying band.
+
+| Rank range | Stages | Original inputs | Stages with signed returns | Recorded preparation guards |
+|---|---:|---:|---:|---:|
+| 52–99 | 520 | 322 | 449 | 0 |
+| 100–199 | 76 | 25 | 76 | 0 |
+| 200–399 | 351 | 90 | 351 | 0 |
+| 400–599 | 71 | 37 | 38 | 25 |
+| 600 and above | 47 | 29 | 1 | 31 |
+
+Increasing the search limit only affects stages that finish
+preparation. A high fixture that hits an arithmetic guard merits
+checking the limiting row operation on its saved frame. A completed
+full-precision frame deserves a separate test of extraction against
+its exact support geometry. For the lower-rank gaps, test the
+untried public inputs before extending the budget on fixtures with
+completed searches.
+[Frozen hall database](https://github.com/sashakolpakov/hooiwagen/blob/16b4db5b5bb28b1325395bfab336f4bd09f07a8e/code/experiments/coefficient-prime-panels/darmstadt/submissions/entries.sqlite3)
 
 1. **Choose the support against the target.** Compare smaller and
    larger supports at a fixed budget on the same HNF. Use a full frame

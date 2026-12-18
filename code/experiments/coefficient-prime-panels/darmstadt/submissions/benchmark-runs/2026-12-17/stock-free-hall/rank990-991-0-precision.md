@@ -282,3 +282,30 @@ the repaired head and preserves the full 604-coordinate lattice.
 [Integer transform](../../../evidence/c35fd54bcd4d7cd993770afe4ef07bb52148c970c7ab0df68edc50dd43004df7.gz) ·
 [Repaired rows](../../../evidence/c2281dff2d10d0a6c3670d606e56b8d8f5038cf81a1b9b4e2ba2365f0ad048dc.gz) ·
 [Repair driver](../../../evidence/d18a8fa9813a7d6eda730cde0ef1e2a8cb50d2f094b4e874a62c6ae6b98bec28.gz)
+
+The checked restart from that repair reached a fresh coefficient
+guard at zero-based row 76, column 69 after 2,048 swaps. The
+native step used 193.32 CPU seconds. The exact nearest multiplier
+was 237 bits. Its single subtraction needed 778 weighted bits, and
+the composed 71-coefficient row update needed 250. The exact repair
+of the first 77 rows eliminated all 2,128 size and 26 Lovász
+violations on that prefix. It lowered the maximum weighted width
+from 650 to 323 bits in 13.05 native CPU seconds. The integral
+transform has determinant one, and all 527 tail rows remain
+byte-identical. Full repair and readback used 22.72 CPU seconds.
+[Checked restart](../../../evidence/1e53d4cb496b31c8b3e6799c2ce5431e0486d97d08aa470ff12925631fa3334e.gz) ·
+[Exact 77-row repair](../../../evidence/83ac998be02f9189b8f295eef1dcd9628dd400867d70d0c71d9cab3b57ddf186.gz) ·
+[Integer transform](../../../evidence/a8a7f3ecbe17d505840f571a664af4b44e32d472e1b146661843ca2dc8b346ec.gz)
+
+The native fallback builds the exact weighted prefix Gram flag
+when a proposed subtraction exceeds the row limit. It computes
+the full descending size reduction and applies the limit to the
+completed integer row. That elementary row change has determinant
+one. The worker refreshes its prefix pivots and multipliers from
+the exact flag and resumes numerical proposals. Independent
+two-anchor readback agreed with the native signed result for the
+recorded 250-bit row and for all 24 small controls. This checks
+the row update on the guarded frame. The outcome of a full restart
+using the fallback is measured separately.
+[Native fallback](../../../evidence/60cf961c8c970125e0694fc5576b1c3c845491e3cb32d7f03584f4ce37ca47a7.gz) ·
+[Independent row checks](../../../evidence/ad7f78fe4e35c85384a094bb229f1b97bd18b5322f1a9218f7f73abbd564a93b.gz)
