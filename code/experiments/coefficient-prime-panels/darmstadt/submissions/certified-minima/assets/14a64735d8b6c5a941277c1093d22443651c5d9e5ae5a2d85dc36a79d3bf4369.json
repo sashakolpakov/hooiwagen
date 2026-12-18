@@ -1,0 +1,24 @@
+{
+  "rank": 56,
+  "index": 87,
+  "seed": 107,
+  "registry_commit": "fd8c1be10b838527700bf0fdd42e01648315b897",
+  "public_commit": "e31a9ace2e7bc9f2b3c089507ec502b96c4684a8",
+  "public_files": {
+    "count_panel.py": "31176fd4fdc606d1fec11ace68e639ae538152a16e340b971ddbf2c4603db7c9",
+    "closed_ball.cpp": "258950fa0e482d2d4213b93d4666781b1bf349b5f3aa822eb77affdd9c9412b0",
+    "public_forms.py": "e8f91a19a83da3d673e9b95ad119e86bae7bad5ce2c6e101230496691e92c0a2"
+  },
+  "cap": 4036932,
+  "hnf_sha256": "2f5de4b67a81b8b745fcbbc23c880e1e4adca92f361646bdad1ba015736531c0",
+  "basis_sha256": "35087c9ce6f6de774a5e52f9582c5d4a81caa0ac9fa6a782cf76d99b4e104fa7",
+  "preparation_receipt": "a378b3df6e208d01e75aca16e2f1faa09cd4bdd7d0834ecbd43136e8f8f60968",
+  "paid_benchmark_cpu": 0.532100349,
+  "selection": "Same 56-row full basis and original HNF as the earlier 10-billion-node guarded attempt. Its signed q=4036932 word sets the new inclusive radius. The later run starts at the root with the released default budget.",
+  "prior_guard_audit_sha256": "6eb5e8ebdfba1949865d98738f42762445116dbb501e32c5872aaf73caf83852",
+  "prior_guard_organizer_band": 4099014,
+  "prior_guard_radius": 4138624,
+  "prior_guard_worker_cpu": 414.16,
+  "prior_guard_worker_wall": 414.19,
+  "cap_source_sha256": "bff31b9c46ee19e9b360c02daa6fa1c60e120dbf1f4d290244984063a889187d"
+}
