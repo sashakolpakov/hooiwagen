@@ -489,6 +489,24 @@ checked frame and returned no shorter observed row. The three
 stages used 1,391.17 CPU seconds after the paid preparation.
 [Signed readback and three stage timings](../../../evidence/45ea77ea87d0bbfffbecc6e18106319545a604d04afa08137437e5e8448c7834.gz)
 
+The same original input also admits a degree-four chart over
+the fifth-root subfield. Common-shift rounding bounds its
+remainder's relative norm by 25/64. An independent integer
+replay checked the 734 Euclidean divisions, the full physical
+determinant and all 184 original rows. The chart, exact carry
+and four physical widths used 204.83 CPU seconds in total.
+The shortest observed signed word had squared norm 184,741,342,
+within the organizer's Approx cutoff and above the strict
+leader target of 52,831,092. The earlier paid frame retains the
+better word on this input.
+[Acquisition and timings](../../../evidence/afb60053a7d9b77682cf938874ed8821b19fb0358ba91c3fd661d7fc46b8ca90.gz) · [Exact chart and phase audit](../../../evidence/d622217d25e4cccc269677447e4d89dd0b6630095e25a9e16ba57998e085e4cb.gz)
+
+Two matched width-72 warm tours started from the retained
+width-78 frame. The ordinary arm used 86.46 native CPU seconds.
+The arm with half of the two CRT marginal components removed
+used 84.58. Both retained squared norm 82,829,333.
+[Ordinary readout](../../../evidence/8fa2216532a930be5e4f3c3ec51cacd7e56d5ce4f038caf1f62458dd97980ac1.gz) · [Mixed grid metric](../../../evidence/db41f0fd00330d97e34bf2d4a0dacc5b5f9fcb06b3ef80937d4249781631d356.gz)
+
 A separate readout priced all phases of 364 retained donors and
 kept 1,457 distinct short phases. It exhausted 2,121,392 signed
 pair labels from that bank in 5.06 case CPU seconds. The shortest
@@ -1372,6 +1390,14 @@ norms by 2.36 percent and left the minimum unchanged. The best of
 carried minimum.
 [Physical readback](../../../evidence/54685b2deb92ae9fbb69857808f7370917c7742189f33d56f2bd42fb37655125.gz) · [Quartic units](../../../evidence/aacef4cf8f0934a65f6bebc3c4f0c797625195f927a12e84067290e2b17af6f1.gz) · [Rotated pairs](../../../evidence/42cc3826342c33a5e52edc1af2980dae47f02596f5acb4845f945b5a72420774.gz)
 
+Resuming the 384-row frame completed widths 48 and 60 in
+468.74 case CPU seconds. Width 60 lowered the squared norm to
+543,557,526,051,097,412,468,461. A modular solve proposed each
+row-change matrix for widths 36, 48 and 60. Exact multiplication
+matched all 1,024 columns and each determinant was one. The
+three frames therefore generate the same original packet lattice.
+[Timing and signed readback](../../../evidence/7ba43aeec07c93aaee28ede426780a01a362d170748c2dd1e50466556d1337d3.gz) · [Exact row changes](../../../evidence/c89236b34f59e6097909425486d48bf70e4bfb1347f17f15b24618e67dbdc380.gz) · [Width-60 basis](../../../evidence/ee7e9dfd7141aeb6c163a89956a47f2f0d76536c3532eda6bffa0fa932425903.gz)
+
 ### Rank-84 seed selection and retained basis
 
 The exact organizer determinants of 32 consecutive seeds on index
@@ -1627,6 +1653,18 @@ physical input byte for byte after an exploratory pivot-array error
 was fixed. Build costs were measured separately. The strict
 Approx-SVP target is 26,754,756.
 [Cold coordinate trial](../../../evidence/f09eaadbf76e017dce3bec7e9958f153a184ee92dd4480107a92ef0d3ae6e02b.gz) · [Checked carry](../../../evidence/5508645bf79af64f9cc16fb5a840bea39128c911b925e79f568fa3809705eb90.gz) · [Matched physical replay](../../../evidence/168fad873dcafaacd7b3181d4f32e00dbcfe15e122c584cfea6a4adaea180703.gz)
+
+The degree-two method also reached full precision on the original
+486 / 729 / 0 input. The two carry attempts used a verified
+checkpoint at 1,968 bits and completed all 2,431 bits. Independent
+replay verified the determinant and all 486 original rows.
+The physical search found squared norm 8,849,460,891,361 in
+width 66. That is 94.72 percent below the previous archived grade
+on this input and 35.74 times the organizer Approx cutoff.
+The complete run used 1,361.52 CPU seconds, including the earlier
+guard and resume. The earlier run had a different support and
+search schedule.
+[Full carry audit](../../../evidence/4cfbb878f545dc3a62094fa450525dfcee53aacb59adaf58fe260c830f2239cf.gz) · [Search timings and signed phases](../../../evidence/0a1899203cae6d4797989097d83729405224c54844c2465fd5adf4ea4da81dac.gz)
 
 ### Degree-ten subfield preparation
 

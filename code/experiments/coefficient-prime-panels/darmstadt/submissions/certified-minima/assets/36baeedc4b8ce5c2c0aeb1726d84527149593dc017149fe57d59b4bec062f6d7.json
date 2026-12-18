@@ -1,0 +1,18 @@
+{
+  "rank": 54,
+  "index": 81,
+  "seed": 34,
+  "registry_commit": "1f867fe87a876e42309f1ed03b07d218940ce263",
+  "public_commit": "e31a9ace2e7bc9f2b3c089507ec502b96c4684a8",
+  "public_files": {
+    "count_panel.py": "31176fd4fdc606d1fec11ace68e639ae538152a16e340b971ddbf2c4603db7c9",
+    "closed_ball.cpp": "258950fa0e482d2d4213b93d4666781b1bf349b5f3aa822eb77affdd9c9412b0",
+    "public_forms.py": "e8f91a19a83da3d673e9b95ad119e86bae7bad5ce2c6e101230496691e92c0a2"
+  },
+  "cap": 3890397,
+  "hnf_sha256": "19411d3a28932091735eb99028999b98edae2c4f1c52cb52525fe34406b55383",
+  "basis_sha256": "50758aa846a25553381dbb4f752bb195e0182be9f198dfc219bc7982a2aacb9f",
+  "preparation_receipt": "4075ac898c5d2672daba799f3938d45ca609b3854b51374b16e1dda9ede59ee4",
+  "paid_benchmark_cpu": 0.477927975,
+  "selection": "Previously recorded Hooiwagen SVP-band word sets the inclusive radius for the unchanged published original-HNF full-ball benchmark."
+}
