@@ -1,0 +1,131 @@
+{
+  "source_commit": "e31a9ace2e7bc9f2b3c089507ec502b96c4684a8",
+  "sources": {
+    "submissions/benchmark-runs/2026-12-17/stock-free-hall/benchmark.py": "a0868b335e568ee259b5811ec064860163ee8473dc3c5e29eb0419c8232d2382",
+    "submissions/benchmark-runs/2026-12-17/stock-free-hall/gram_fast.cpp": "98e3075bb99c1c182ec529c27cf5ed00b15d565f425403915fcb6082efe9e341",
+    "submissions/benchmark-runs/2026-12-17/stock-free-hall/rank320-425-0-certified-head/observed_rect.cpp": "1e37692e62db0b5e4cef03fd86e89d27f3c0686e6c6c71c4adb47fd6819d0058",
+    "submissions/benchmark-runs/2026-12-17/stock-free-hall/rank320-425-0-certified-head/gram_rect.cpp": "52b27672c074a05cca4cbe33487f5ba26932a92982b685c1f5b108c0586bf45c",
+    "submissions/verification.py": "97aec51ac30a1660818b7c673b86da4d3845d22570d8cf9373ddd37fbb97a5c0",
+    "submissions/hall_assessment.py": "876b176c83d82e265e79b842f2424192a931f58b2728adee1598cdf6df68e57d",
+    "submissions/benchmark-runs/2026-12-17/stock-free-hall/sweep.py": "b2c2464be2e09cc322ce0f6b170e159110f087dd02329e96fd1a863aef8c8d9f"
+  },
+  "cases": [
+    {
+      "name": "56-87-13",
+      "rank": 56,
+      "index": 87,
+      "seed": 13,
+      "hnf_sha": "e903495902a23381758d894e8c7057de8f00a2c2a912ceb90c9d0e8487ac50a7",
+      "targets": {
+        "svp": {
+          "prior_q": 3671748,
+          "prior_display": 1916,
+          "ceiling": 3669140
+        },
+        "approx": {
+          "prior_q": 4131154,
+          "prior_display": 2033,
+          "ceiling": 4131056
+        }
+      }
+    },
+    {
+      "name": "58-118-1",
+      "rank": 58,
+      "index": 118,
+      "seed": 1,
+      "hnf_sha": "e7803acf9611f2c3e2ea2df37cbb09ea95fcae3e94574c65ad3ec175bf775bcf",
+      "targets": {
+        "svp": {
+          "prior_q": 3986716,
+          "prior_display": 1997,
+          "ceiling": 3986012
+        },
+        "approx": {
+          "prior_q": 4239607,
+          "prior_display": 2059,
+          "ceiling": 4237422
+        }
+      }
+    },
+    {
+      "name": "58-118-2",
+      "rank": 58,
+      "index": 118,
+      "seed": 2,
+      "hnf_sha": "7d8cf168fb1a16bd95be9f5627720dff246df5088c23fa568e6ea4c90770486e",
+      "targets": {
+        "svp": {
+          "prior_q": 3986716,
+          "prior_display": 1997,
+          "ceiling": 3986012
+        },
+        "approx": {
+          "prior_q": 4239607,
+          "prior_display": 2059,
+          "ceiling": 4237422
+        }
+      }
+    },
+    {
+      "name": "60-93-1",
+      "rank": 60,
+      "index": 93,
+      "seed": 1,
+      "hnf_sha": "cd78668ad8ee359fed295a131226939eeec3526f7349fdfc6c841c8a0c85a645",
+      "targets": {
+        "svp": {
+          "prior_q": 3826224,
+          "prior_display": 1956,
+          "ceiling": 3823980
+        },
+        "approx": {
+          "prior_q": 4399669,
+          "prior_display": 2098,
+          "ceiling": 4399506
+        }
+      }
+    },
+    {
+      "name": "64-160-4",
+      "rank": 64,
+      "index": 160,
+      "seed": 4,
+      "hnf_sha": "a7646537a95636b1a7cae1007bb8658f280d897a1689390fc4241310402002d0",
+      "targets": {
+        "svp": {
+          "prior_q": 3970733,
+          "prior_display": 1993,
+          "ceiling": 3970056
+        },
+        "approx": {
+          "prior_q": 4631849,
+          "prior_display": 2152,
+          "ceiling": 4628952
+        }
+      }
+    },
+    {
+      "name": "64-160-21",
+      "rank": 64,
+      "index": 160,
+      "seed": 21,
+      "hnf_sha": "1544bf2c2bc5c731c9646dd19b1a41ba128b472797028c9a37fdef8e425c691b",
+      "targets": {
+        "svp": {
+          "prior_q": 3970733,
+          "prior_display": 1993,
+          "ceiling": 3970056
+        },
+        "approx": {
+          "prior_q": 4631849,
+          "prior_display": 2152,
+          "ceiling": 4628952
+        }
+      }
+    }
+  ],
+  "captured": "2026-12-17T23:37:46.824397+00:00",
+  "registry_commit": "b6813f61404ffb7e123139743d23436ec8acd6f4",
+  "selection": "Existing small known-answer fixtures with an archived comparison vector. Released finite benchmark on original input only."
+}
