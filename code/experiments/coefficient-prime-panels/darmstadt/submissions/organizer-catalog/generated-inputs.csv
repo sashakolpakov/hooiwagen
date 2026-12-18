@@ -50,3 +50,4 @@ rank,idx,seed,hnf_sha256,source_url,observed_utc,hall_scope
 44,92,23,26c900889cf27bbb113c6721cc7f7057294c7bc9790338b194e3d92a4aadf6f6,https://www.latticechallenge.org/ideallattice-challenge/generator.php,2026-12-18T14:00:11.108283+00:00,online_verified
 46,47,0,9d3b617293fde510eb8b4627b4173ef8558e77cb813a117e5bc54666547b88b4,https://www.latticechallenge.org/ideallattice-challenge/generator.php,2026-12-18T13:53:37.627825+00:00,online_verified
 48,144,0,daf1ca649157af283a08152f3f40df4e553cfca3c0665394188737f7e57707f3,https://www.latticechallenge.org/ideallattice-challenge/generator.php,2026-12-18T13:53:38.298494+00:00,online_verified
+10,22,3625,bf86bb8d9adf5042f3141a3694dc25a1b2e82ae7679ab44c033e741219f28a03,https://www.latticechallenge.org/ideallattice-challenge/generator.php,2026-12-18T14:30:51.938855+00:00,online_verified

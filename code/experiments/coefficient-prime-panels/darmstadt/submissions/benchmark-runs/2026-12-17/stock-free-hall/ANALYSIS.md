@@ -3574,3 +3574,70 @@ certified squared existence bound of 1,601,670,891, below the
 Its 30% target is 5,445,480,210.
 [Exact prefix pricing and replay](benchmark.py)
 · [Certified-head verification](rank320-425-0-certified-head/replay.py).
+
+## Repeat on the original rank-272 leader
+
+Hooiwagen’s original rank-272 result (index 289, seed zero) has
+squared norm **2,057,700,165**, against the published leader’s
+2,792,830,493. This reduces Euclidean length by **14.16%**.
+The 160-row restriction and the 272-row ambient run used the same
+paid width-84 terminal, one width-96 tour, 1.5 million visits per
+window, and the same spread order rule and phase readout. Their
+window endpoints and total numbers of windows differ.
+
+| Search | Squared norm | Native visits | Native CPU seconds | Native elapsed seconds |
+|---|---:|---:|---:|---:|
+| Full 272 rows | 2,279,992,613 | 324,013,062 | 340.61 | 340.63 |
+| First 160 rows | 2,057,700,165 | 158,934,683 | 155.99 | 155.99 |
+
+The 160-row run used 46% of the full run’s CPU time and produced a
+word with 5.00% lower Euclidean length. It emitted that word at
+135.156 native CPU seconds. Exact reconstruction uses 105 original
+frame coefficients through row 131. The stronger word was present
+in a saved intermediate basis, while the terminal readout retained
+2,293,621,573. The two runs share 424.02 prior solver CPU seconds.
+Their elapsed clocks measure only the stated continuation.
+[Signed candidate and exact row-span verification](../../../evidence/d388a6d4a3e0f6503590b1cf5113bd662b854280172ec92494b7730771116deb.gz).
+
+## Completed width-106 improvement at rank 320
+
+On the same original rank-320 input, an exact rotation of a physical
+width-106 callback gives squared norm **6,451,244,911**. That reduces
+the public leader’s squared norm by **41.95%** and its Euclidean
+length by **23.81%**. The physical row appeared at 33.07 native CPU
+seconds into the warm stage; the completed two-tour stage ran in
+252.45 CPU seconds and 252.45 seconds elapsed. Earlier Hooiwagen
+basis conditioning is measured in the linked width-96 and paid
+frame records. Exact replay checks three full-rank determinant-P
+bases, all eight signed callbacks, the resulting signed rotation and
+the archived public comparator. The archived form records the
+ordinary coefficient norm and organizer cutoff.
+[Signed receipt and the archived frames](../../../evidence/188e6268ec90f0d11f1fc997fa32be68fa98cb0c3818859046b99fd7e44af6f8.gz)
+· [Portable reconstruction](rank320-425-0-certified-head/replay-wide-receipt.py).
+
+Run the reconstruction from this directory with Python and python-flint.
+
+```sh
+python3 rank320-425-0-certified-head/replay-wide-receipt.py
+```
+
+## Exact cutoff audit on 288 rank-ten inputs
+
+The predeclared rank-ten sample uses conductors 11 and 22. All 288
+original-input searches proved a complete shortest shell with
+Hooiwagen’s exact closed-ball worker. An independent rational Gram
+readback reproduced all the signed shortest vectors. Each certified
+minimum exceeded the corresponding input’s SVP cutoff. The organizer
+directly served the winning file and the seed-zero anchors for both
+conductors. The other 287 sampled files were reproduced with the
+pinned organizer generator. The conclusion covers the recorded sample.
+
+On the direct input 10 / 22 / 3625, the exact squared minimum is
+894,481 with two signed minimizers, above the SVP cutoff of 870,650.
+The signed word improves the rank-ten Approx-SVP review score from
+967 to 946. Cold preparation and vector search took 0.183 CPU seconds.
+The complete proof wrapper added 0.009 CPU seconds, and the independent
+readback has a separate clock. These are original-input results.
+[Signed acquisition and direct-input receipt](../../../evidence/9eb42b54bd7e255acd9e2a71b926ff2d571000e5d4bbbeeedfe802bd61c79ca6.gz)
+· [Cohort and authentication](../../../evidence/b23fdbdc777618e279fab58b12ba14377c33489d6d14ce037fdb09db548cad35.gz)
+· [Exact cutoff comments](../../../CERTIFIED-CUTOFF-COMMENTS.csv).

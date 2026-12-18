@@ -244,11 +244,11 @@ Rank 320 — rank-320_index-425_seed-0.txt
 Organizer status: No matched posting recorded
 Action: Check the live table before using this file.
 Index: 425    Random Seed: 0
-Squared norm: 6768711536    Squared Approx cutoff: 107013889345    Length: 82272.180
+Squared norm: 6451244911    Squared Approx cutoff: 107013889345    Length: 80319.642
 Uses the structure of ideal lattices: yes
-Method: Hooiwagen original-HNF width-96 continuation
+Method: Hooiwagen original-HNF width-106 continuation and exact phases
 Attribution: Hooiwagen
-Organizer note: Hooiwagen-only continuation on a verified original-HNF basis. Width 96 took 222.39 CPU seconds and 222.37 seconds elapsed. The signed word appeared at 201.59 CPU seconds into the native stage. The preceding width-72/88 arm took 484.36 CPU seconds and 484.34 elapsed. The earlier original-HNF preparation is measured separately. Squared norm 6768711536. Hooiwagen repository https://github.com/sashakolpakov/hooiwagen
+Organizer note: Hooiwagen-only continuation on the checked original-HNF width-96 frame. The width-106 stage took 252.45 CPU seconds and 252.45 seconds elapsed. The parent physical row appeared at 33.07 CPU seconds into that stage. Exact cyclotomic phase readout gave squared norm 6451244911. Earlier basis preparation and prior stages are measured separately. Hooiwagen repository https://github.com/sashakolpakov/hooiwagen
 Reference: https://github.com/sashakolpakov/hooiwagen
 
 Rank 316 — rank-316_index-317_seed-0.txt
@@ -365,11 +365,11 @@ Rank 272 — rank-272_index-289_seed-0.txt
 Organizer status: No matched posting recorded
 Action: Check the live table before using this file.
 Index: 289    Random Seed: 0
-Squared norm: 2293621573    Squared Approx cutoff: 77341284345    Length: 47891.769
+Squared norm: 2057700165    Squared Approx cutoff: 77341284345    Length: 45361.880
 Uses the structure of ideal lattices: yes
-Method: Hooiwagen projected-resume width 84, native spread order, exact signed phase readback
+Method: Hooiwagen width-96 physical projected search in a 160-row retained original ideal section
 Attribution: Hooiwagen
-Organizer note: Hooiwagen projected-resume width 84, native spread order, exact signed phase readback. Squared Euclidean norm 2293621573. Original organizer HNF and integer coefficients verified. Signed callback at 91.89030 native CPU seconds after the retained preparation. Recorded timing was 313.10 CPU seconds and 313.11 seconds elapsed. Warm native process only. Original retained preparation 105.809490 CPU s and previous W56 5.506636 CPU s charged separately. Exact verifier, no stock or public vector input. Hooiwagen repository https://github.com/sashakolpakov/hooiwagen
+Organizer note: Hooiwagen width-96 physical projected search in a 160-row retained original ideal section. Squared Euclidean norm 2057700165; literal original HNF membership verified exactly. The warm signed event took 135.15600 CPU seconds. Recorded timing was 155.99 CPU seconds and 155.99 seconds elapsed. Warm numerical search with exact order-289 phase readback. Prior W48, W56 and W84 training stages cost 105.809490, 5.107822 and 313.10 CPU seconds. Hooiwagen repository https://github.com/sashakolpakov/hooiwagen
 Reference: https://github.com/sashakolpakov/hooiwagen
 
 Rank 268 — rank-268_index-269_seed-0.txt
@@ -853,16 +853,16 @@ Attribution: Hooiwagen
 Organizer note: Hooiwagen original-HNF preparation and projected search. 0.03 CPU s and 0.03 wall s. Squared norm 1143110. On organizer index 13, seed 0, the certified shortest squared norm is 1,143,110. The organizer SVP squared cutoff is 1,090,817, which is 52,293 below the minimum. No vector on this input can qualify for SVP. The original input was downloaded from the organizer's online generator https://www.latticechallenge.org/ideallattice-challenge/generator.php Proof archive https://github.com/sashakolpakov/hooiwagen/tree/darmstadt-submission-registry/code/experiments/coefficient-prime-panels/darmstadt/submissions/certified-minima Hooiwagen repository https://github.com/sashakolpakov/hooiwagen
 Reference: https://www.latticechallenge.org/ideallattice-challenge/generator.php
 
-Rank 10 — rank-10_index-11_seed-32.txt
+Rank 10 — rank-10_index-22_seed-3625.txt
 Organizer status: No matched posting recorded
 Action: Check the live table before using this file.
-Index: 11    Random Seed: 32
-Squared norm: 935369    Squared Approx cutoff: 96725817    Length: 967.145
+Index: 22    Random Seed: 3625
+Squared norm: 894481    Squared Approx cutoff: 95231094    Length: 945.770
 Uses the structure of ideal lattices: yes
-Method: Hooiwagen exact HNF carry, projected tours and signed physical readout
+Method: Hooiwagen stock-free centered carry and fixed projected tour with independent exact physical minimum
 Attribution: Hooiwagen
-Organizer note: Hooiwagen original-HNF preparation and projected search. 0.03 CPU s and 0.02 wall s. Squared norm 935369. The original input was downloaded from the organizer's online generator https://www.latticechallenge.org/ideallattice-challenge/generator.php Hooiwagen repository https://github.com/sashakolpakov/hooiwagen
-Reference: https://www.latticechallenge.org/ideallattice-challenge/generator.php
+Organizer note: Hooiwagen generated a full basis from the organizer HNF and observed this signed vector at the start of a width-10 projected tour. Exact full-lattice enumeration and an independent rational-Gram replay certified the squared minimum 894481 on this seed. The organizer SVP cutoff is 870650, so this qualifies in Approx-SVP. The cold benchmark used 0.183 CPU seconds and the exact proof wrapper used 0.009 CPU seconds. Recorded timing was 0.02 CPU seconds and 0.02 seconds elapsed. Cold Hooiwagen preparation and projected search. Complete minimum proof separately measured. On organizer index 22, seed 3625, the certified shortest squared norm is 894,481. The organizer SVP squared cutoff is 870,650, which is 23,831 below the minimum. No vector on this input can qualify for SVP. The original input was downloaded from the organizer's online generator https://www.latticechallenge.org/ideallattice-challenge/generator.php Proof archive https://github.com/sashakolpakov/hooiwagen/tree/darmstadt-submission-registry/code/experiments/coefficient-prime-panels/darmstadt/submissions/certified-minima Hooiwagen repository https://github.com/sashakolpakov/hooiwagen
+Reference: https://github.com/sashakolpakov/hooiwagen
 
 Rank 8 — rank-8_index-16_seed-0.txt
 Organizer status: No matched posting recorded
