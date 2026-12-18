@@ -59,11 +59,11 @@
 | 70 | 71 | 2 | 5,044,132 | 5,058,082,133 | No exact signed match in archived Approx-SVP postings | [Form text](vectors/71-2/5044132-f8d86e67df0a9b2f.txt) |
 | 66 | 67 | 11 | 4,753,120 | 4,474,201,149 | No exact signed match in archived Approx-SVP postings | [Form text](vectors/67-11/4753120-724d0ad06f1a61c3.txt) |
 | 64 | 160 | 12 | 4,631,849 | 4,209,318,046 | No exact signed match in archived Approx-SVP postings | [Form text](vectors/160-12/4631849-6be82c17c5871012.txt) |
-| 60 | 93 | 5 | 4,399,669 | 3,727,115,522 | No exact signed match in archived Approx-SVP postings | [Form text](vectors/93-5/4399669-35e98a6bb7e512d5.txt) |
+| 60 | 93 | 14 | 4,398,654 | 3,725,952,812 | No exact signed match in archived Approx-SVP postings | [Form text](vectors/93-14/4398654-d15be4c62758a919.txt) |
 | 58 | 118 | 2 | 4,230,801 | 3,450,643,469 | No exact signed match in archived Approx-SVP postings | [Form text](vectors/118-2/4230801-49be09450bf21477.txt) |
-| 56 | 87 | 1 | 4,123,258 | 3,215,253,834 | No exact signed match in archived Approx-SVP postings | [Form text](vectors/87-1/4123258-3570a247b5cadb91.txt) |
+| 56 | 87 | 10 | 4,059,165 | 3,208,377,333 | No exact signed match in archived Approx-SVP postings | [Form text](vectors/87-10/4059165-4100bf75611448e3.txt) |
 | 54 | 81 | 9 | 3,951,331 | 3,003,411,102 | No exact signed match in archived Approx-SVP postings | [Form text](vectors/81-9/3951331-9043e3ae76b84b03.txt) |
-| 52 | 53 | 5 | 3,847,578 | 2,791,392,897 | No exact signed match in archived Approx-SVP postings | [Form text](vectors/53-5/3847578-73c896a6ac237a3f.txt) |
+| 52 | 53 | 101 | 3,801,450 | 2,775,082,078 | No exact signed match in archived Approx-SVP postings | [Form text](vectors/53-101/3801450-9d35ee52de2e1de5.txt) |
 
 ## Historical entries with designated halls
 
