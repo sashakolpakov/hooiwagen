@@ -620,6 +620,29 @@ Preparation consumed 278.99 CPU seconds and the full two-hall trial
 used 1,499.84 process CPU seconds. Both halls remain open on this input.
 [Original HNF search receipt](../../../evidence/1462c0623ab3bc81e129987afae9c231207df26f8913514ce674abc870dc84e9.gz)
 
+Prime-conductor phase scoring now uses the redundant coefficient cycle
+of length $p$. If the omitted coefficient is $x$, the physical squared
+norm is $A-2Sx+px^2$, where $A$ and $S$ are the squared norm and sum of
+the entire cycle. This prices every phase in $O(p)$ integer operations
+before reconstructing signed improving words. At conductor $2p$ the
+alternating coefficient signs give the same formula. The second half of
+the phases repeats the scores with opposite signs. On 276 recorded
+donors from five organizer inputs, both readers returned exactly the
+same signed results and phase indices. Pricing used 0.239 CPU seconds
+with the cycle formula and 6.031 with the prior reader. The measurements
+exclude preparation, native search and tape parsing.
+[Matched timing and source digests](../../../evidence/98204a28718669893c2c9bd31818581cfc72eeba8f61975350fff7f8929785ea.gz) ·
+[Exact replay](../../../evidence/4068ffd96eb119b024ff524ccf8cdca7ad14ed2043c3d787f08111031d12abb5.gz)
+
+Repricing all 4,022 recorded donors from 67 original inputs improved the
+retained score on 30 inputs. The preferred Approx-SVP entries at rank
+288 and rank 292 fell to 14,331,397,256 and 18,162,845,882. Repricing only
+the best physical row from each of the 356 stages, while still admitting
+every unrotated event, reproduced both queue improvements. The full set
+improved three additional same-input scores over that cheaper pass.
+[Full-tape comparison](../../../evidence/3483dc24621130f481d6ac989ce8927c724b0c03a298e69159eecbe796b4355b.gz) ·
+[Per-stage comparison](../../../evidence/580792437eda77ca4302405271b1cdf8ed0ba13cbf0bdb2434ce22224db03223.gz)
+
 On rank 418, index 419, seed zero, the checked extension from 192 to 224
 rows gave a Blichfeldt squared bound of 18,854,199,314. The bounded
 width-96 Hooiwagen search improved the best verified phase from

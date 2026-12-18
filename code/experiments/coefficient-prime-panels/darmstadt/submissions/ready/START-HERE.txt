@@ -310,22 +310,22 @@ Rank 292 — rank-292_index-586_seed-0.txt
 Organizer status: No matched posting recorded
 Action: Check the live table before using this file.
 Index: 586    Random Seed: 0
-Squared norm: 18174965823    Squared Approx cutoff: 89337420263    Length: 134814.561
+Squared norm: 18162845882    Squared Approx cutoff: 89337420263    Length: 134769.603
 Uses the structure of ideal lattices: yes
-Method: Hooiwagen exact HNF carry, projected tours and signed physical readout
+Method: Hooiwagen exact phase readout of every recorded native donor
 Attribution: Hooiwagen
-Organizer note: Hooiwagen original-HNF preparation and projected search. 489.47 CPU s and 491.15 wall s. Squared norm 18174965823.
+Organizer note: Hooiwagen original-HNF preparation and projected search. 0.14 CPU s and 0.14 wall s. Squared norm 18162845882.
 Reference: https://www.latticechallenge.org/ideallattice-challenge/download/ideallatticedim292.zip
 
 Rank 288 — rank-288_index-1080_seed-0.txt
 Organizer status: No matched posting recorded
 Action: Check the live table before using this file.
 Index: 1080    Random Seed: 0
-Squared norm: 14490829562    Squared Approx cutoff: 86682102051    Length: 120377.862
+Squared norm: 14331397256    Squared Approx cutoff: 86682102051    Length: 119713.814
 Uses the structure of ideal lattices: yes
-Method: Hooiwagen exact HNF carry, projected tours and signed physical readout
+Method: Hooiwagen exact phase readout of every recorded native donor
 Attribution: Hooiwagen
-Organizer note: Hooiwagen original-HNF preparation and projected search. 495.25 CPU s and 497.61 wall s. Squared norm 14490829562.
+Organizer note: Hooiwagen original-HNF preparation and projected search. 0.32 CPU s and 0.32 wall s. Squared norm 14331397256.
 Reference: https://www.latticechallenge.org/ideallattice-challenge/download/ideallatticedim288.zip
 
 Rank 282 — rank-282_index-283_seed-0.txt

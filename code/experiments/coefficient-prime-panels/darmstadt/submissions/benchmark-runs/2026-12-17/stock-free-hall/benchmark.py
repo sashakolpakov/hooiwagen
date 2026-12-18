@@ -264,17 +264,41 @@ def read_phases(donor, polynomial, basis, bands):
     best = {}
     if not caps:
         return best
-    for turn, (q, origin, physical) in enumerate(phase_grades(donor["word"], polynomial[:-1], basis.index)):
+    word = donor["word"]
+    period = len(polynomial)
+    prime = basis.index == period and all(c == 1 for c in polynomial)
+    twice_prime = basis.index == 2*period and all(c == (-1)**i for i, c in enumerate(polynomial))
+    cyclic = prime or twice_prime
+    if cyclic:
+        cycle = list(word)
+        if twice_prime:
+            cycle[1::2] = [-c for c in cycle[1::2]]
+        cycle.append(0)
+        total, square = sum(cycle), sum(c*c for c in cycle)
+        # Rotating the redundant coefficient cycle is a permutation. Subtracting
+        # its last coefficient chooses the physical representative of degree < p-1.
+        # For the doubled conductor the remaining phases repeat with opposite sign.
+        observations = ((square - 2*total*last + period*last*last, last, cycle)
+                        for last in reversed(cycle))
+    else:
+        observations = phase_grades(word, polynomial[:-1], basis.index)
+    for turn, (q, origin, physical) in enumerate(observations):
         improved = [name for name, (low, cap) in caps.items() if low < q <= cap]
         if not improved:
             continue
-        current = physical[origin:]+physical[:origin]
+        if cyclic:
+            omitted = origin
+            current = [physical[(i-turn) % period] - omitted for i in range(len(word))]
+            if twice_prime:
+                current = [-c if (i+turn) % 2 else c for i, c in enumerate(current)]
+        else:
+            current = physical[origin:]+physical[:origin]
         _, t0 = basis.verify(current, q)
-        word = dict(q=q, t0=t0, word=current, rotation=turn, kind="exact phase",
-                    donor_q=donor["q"], donor_row=donor["row"],
-                    tour=donor["tour"], window=donor["window"])
+        picked = dict(q=q, t0=t0, word=current, rotation=turn, kind="exact phase",
+                      donor_q=donor["q"], donor_row=donor["row"],
+                      tour=donor["tour"], window=donor["window"])
         for name in improved:
-            best[name] = word
+            best[name] = picked
             caps[name] = (caps[name][0], q-1)
     return best
 
