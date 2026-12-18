@@ -1,0 +1,27 @@
+{
+  "rank": 52,
+  "index": 53,
+  "seed": 39,
+  "cap": 3771475,
+  "hnf_sha256": "4a53303646d7433ec7be427ed2b489833c799a89e6e3a3d8254ef65849afa491",
+  "basis_sha256": "a5405e2ae44c6a8bbe8a860efbcd7e968182c5c0f5e5c37b73f475ea7bf73475",
+  "witness_entry_id": "419d7d1b6813ca901dfb3dbed0c23a1971c08cf4afdf242e6ded95f28003cd6d",
+  "witness_sha256": "95d976a113a53ca6e8e3a5434b973c86068cec3c6274c9aed09c28b24efe4103",
+  "preparation_receipt": "52d468fde87d8f4e9f7a9fbab3da4b946fb2ddf99a0e61d384d51b75c2d2a3f7",
+  "paid_benchmark_cpu": 0.358429283,
+  "registry_commit": "19da9db0639c04aa34e63e908ae11c970fd5fa64",
+  "public_commit": "e31a9ace2e7bc9f2b3c089507ec502b96c4684a8",
+  "node_allowance": 10000000000,
+  "wall_guard_seconds": 2700,
+  "public_files": {
+    "count_panel.py": "31176fd4fdc606d1fec11ace68e639ae538152a16e340b971ddbf2c4603db7c9",
+    "closed_ball.cpp": "258950fa0e482d2d4213b93d4666781b1bf349b5f3aa822eb77affdd9c9412b0",
+    "public_forms.py": "e8f91a19a83da3d673e9b95ad119e86bae7bad5ce2c6e101230496691e92c0a2"
+  },
+  "earlier_trials": [
+    [
+      "hooiwagen-stock-free/community-small-2139-fresh-small-seeds-32-63",
+      "52d468fde87d8f4e9f7a9fbab3da4b946fb2ddf99a0e61d384d51b75c2d2a3f7"
+    ]
+  ]
+}
