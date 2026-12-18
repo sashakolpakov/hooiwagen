@@ -2327,6 +2327,36 @@ leaf was an existing original phase at squared norm
 cosets at the strict SVP target of 5,685,840.
 [56- and 64-row runs](../../../evidence/616d1889c214a6ed046d20154644d6743cc6bb5beee89e0897c4934bb0b568ee.gz) · [60-row forecast and proof](../../../evidence/bb5dd4152da56b28a0831b33fd0d8337fcf2720c682a65437d5a162339873535.gz)
 
+On 82 / 83 / 139 eight proper sections closed at the
+same 5,685,840 target in 138,431,221 visits and 9.04
+CPU seconds. The phase-52 rank-57 section then grew to
+rank 65. Each extension reused the known zero-coefficient
+section, covered negative coefficients by negation, and
+exhausted every feasible positive coefficient. The 21
+new strata took 923,325,392 visits and 39.74 CPU seconds.
+The rank-65 section contained no nonzero vector through
+the target.
+[Eight initial sections](../../../evidence/f7b654d552dfa451fea23e2d96e8dbde58cebc4a36526ff712b87611182371ef.gz) · [Rank-65 exact extension and timings](../../../evidence/f48695a6b5bacbf3691bd60a45009467fa46b73a2e3fe07f6f02c2df2306430a.gz)
+
+Pricing those strata in the certified lower triangular form
+used by the worker predicted 921,703,608 visits, within
+0.18% of the measured count. The continuous model in the
+physical Gram predicted approximately 722 million. The same
+lower-form model was within 0.30% of the measured aggregate
+in each of the three earlier completed cohorts and predicted
+that all eight guarded 64-row fibers would exceed their
+allowance. The estimate guides which coefficient strata to
+schedule. Exact visits and terminal status establish coverage.
+[Recorded counts and estimates](rank82-native-form-cost/summary.json) · [Standalone replay](rank82-native-form-cost/replay.py)
+
+The subsequent rank-66 extension had three new positive
+strata. The native-form estimate was 827,374,530 visits
+and the worker completed all three in 827,932,220 visits
+and 33.59 CPU seconds. The rank-65 certificate covered
+the zero stratum. The exact rank-66 section had no
+nonzero vector through 5,685,840.
+[Rank-66 extension and independent replay](../../../evidence/b91a0a77023d748528a2917ded20d597acc37a60023bdeab33b0d81dad4dd421.gz)
+
 On 104 / 212 / 1 an exact centered rank-one Gaussian
 carry changed the first-16 relative prefix volume by
 a factor of 5.34 and reduced the first-40 volume by a
@@ -2373,6 +2403,40 @@ acquisition. It measures the retained outputs of both finite
 tours.
 [Ordinary replay](../../../evidence/7f075b5c8d901b182aa7590fcd9593dd32991dced0387a02475327f372ba1f24.gz) · [Primitive replay and exact lift](../../../evidence/56e8aefe21f59523f7e762740fae9d7252a9cd18bc7eab1d3dbd9e5a8fd4084f.gz)
 
+On those three full frames, a shortest phase of every orbit
+satisfies the ordinary squared-norm bound after adding any
+nonnegative combination of its differences from shifted
+squared norms. The adjusted form must be positive definite.
+The log determinant of each suffix Schur complement is
+concave on this domain. Exact rational directional derivatives
+are negative for all 128 nontrivial phases at suffix
+dimensions 39, 37 and 40 on the input, ordinary terminal,
+and primitive terminal frames, respectively. A single term
+thus floors the continuous search-volume proxy at about
+\(4.05\times 10^{17}\), \(8.69\times10^{16}\), and
+\(1.22\times10^{18}\) on those frames. The bounds apply to
+the specified forms and row orders. Pricing used 8.55 CPU
+seconds.
+[Exact derivatives, frames and pricing](../../../evidence/46fe1bb1b09a51bc77bb5a00c87f1b15f0e140f01a1548667aba21d8b8e7b7f8.gz)
+
+The rank-82 pricing transferred to the same rank-84
+fixture. Using the worker's certified integer weights,
+the rank-84 preflight selected one rank-61 section
+with a forecast of 1,211,730,989 visits. All 16 feasible
+nonnegative coefficient strata closed through
+6,049,140 in 1,211,753,659 visits and 46.13 elapsed
+seconds. The only leaf was zero. The measured visit
+count was within 0.002% of the forecast.
+[Frozen selection, signed readback and measured work](../../../evidence/1151ad99c920de3b882cc9aa9022967ffbbb4e198bc026bba3040c8efba912cc.gz)
+
+The next 84 / 258 roster selected eight distinct
+moduli from 48 fresh seed labels and completed all
+80 scheduled tours in 707.71 summed CPU seconds.
+All 1,455,765 physical phases were checked. Seed 90
+gave the best eligible Approx-band observation,
+6,823,273. The strict dimension target was 6,049,140.
+[Frozen roster, signed readback and checks](../../../evidence/ba3434a55ef11605e82cb765c447bfdef47c6fc84e9b5f50c7a00a217bdcabc5.gz)
+
 ### Rank 88 Approx-SVP replacement
 
 Eight originals were selected by exact HNF modulus from
@@ -2394,3 +2458,35 @@ Seed 19 returned the next shortest Approx-band observation,
 with squared norm 6,956,974. Seed 28 was the sole replacement
 in this modulus-selected roster of eight inputs.
 [Completed roster and independent replay](../../../evidence/5931391316f93e78df8a9b9193bfe2b48ca967388208d9f8157630b0fa22794f.gz)
+
+### Limits of the subfield transfers
+
+The rank-112 and rank-126 comparator receipts used
+the downloaded input digest in the SVP table digest
+field. The two captures have the same corrected table
+digest. The independently verified leader grades are
+7,140,685 and 8,007,012, respectively.
+[Rank-112 correction](../../../evidence/5e1b045e98d301bdb934302a05c9c2d98d1cee54051a738d580ac312be17c23e.gz) · [Rank-126 correction](../../../evidence/ba80840317203f1b2f611bdd550e8a6e58af5a9b6f90216f62cd90d308bf730d.gz) · [Captured SVP table](../../../evidence/450b882265db9db0f5468e7437701048b3ad56b0b99238a177f3e219547f51a1.gz)
+
+The fresh 120 / 244 / 1 run used a Gaussian coordinate
+chart and four scheduled physical widths. Width 84
+returned squared norm 19,719,041, above the strict
+Approx target of 11,052,300. Width 100 preserved its
+first completed tour when it reached the wall limit.
+The physical run used 700.28 CPU seconds. An exact
+centered lower bound ruled out a gain from all 72,360
+tested single-unit moves on the retained bank.
+[Original membership, measured stages and unit screen](../../../evidence/d77464779aaf762d58aad16d537b3c178a5ff6afe21c22f65989be82e7590197.gz)
+
+On the vacant Approx input 444 / 669 / 0, a
+274-coordinate Eisenstein section has exact covolume
+\(P\) and squared existence bound 193,952,290,491
+at organizer cutoff 206,432,426,716. The carry
+completed all 2,220 bits and preserved the entire
+section. Three physical widths lowered the best
+retained squared norm from 117,102,582,341,492 to
+33,293,762,375,055. The full acquisition used 303.76
+CPU seconds. The signed return remains 161.28 times
+the cutoff, despite the existence guarantee in the
+same section.
+[Section certificate, exact lift and signed return](../../../evidence/7f85a05e3df95029d9b4c7fd61587258e2b19d7873b09900c43edb93db67da4f.gz)

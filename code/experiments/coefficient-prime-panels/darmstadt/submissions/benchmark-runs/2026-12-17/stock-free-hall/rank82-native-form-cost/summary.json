@@ -1,0 +1,38 @@
+[
+  {
+    "scope": "seed139 rank58\u201365 positive strata",
+    "complete_strata": 21,
+    "modeled_guards": 0,
+    "measured_visits": 923325392,
+    "expected_visits": 921703607.5344226,
+    "aggregate_ratio": 1.0017595509579438,
+    "median_individual_ratio": 1.0010934956072115
+  },
+  {
+    "scope": "seed139 earlier whole proper sections",
+    "complete_strata": 71,
+    "modeled_guards": 0,
+    "measured_visits": 138431221,
+    "expected_visits": 138419845.67316332,
+    "aggregate_ratio": 1.0000821798838262,
+    "median_individual_ratio": 1.000056818676188
+  },
+  {
+    "scope": "seed108 matched H60",
+    "complete_strata": 12,
+    "modeled_guards": 0,
+    "measured_visits": 153548506,
+    "expected_visits": 153476171.7440242,
+    "aggregate_ratio": 1.0004713061001838,
+    "median_individual_ratio": 1.0004240175223131
+  },
+  {
+    "scope": "seed108 H56 and H64",
+    "complete_strata": 24,
+    "modeled_guards": 8,
+    "measured_visits": 24861625,
+    "expected_visits": 24788147.18046034,
+    "aggregate_ratio": 1.0029642320180179,
+    "median_individual_ratio": 1.0033347011856704
+  }
+]
