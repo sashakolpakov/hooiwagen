@@ -1057,6 +1057,21 @@ all 185 row changes and all six original determinants. The retained
 word exceeds the organizer Approx cap.
 [Six-arm exact replay](../../../evidence/ab20a40f2e0afa29b3764a2dd339b86de0a94b739fc6879b7c704b5e04dbe2d8.gz)
 
+On the original 512 / 1,024 / 0 input, the Gaussian carry reached
+all 2,560 coefficient bits in 1,115.43 CPU seconds. Independent
+arithmetic verified 512 original HNF rows, 256 literal imaginary
+companions and determinant (P). The first 300 and 304 paired
+real rows have certified squared existence ceilings 257,461,816,027
+and 215,138,135,202. These are below the organizer Approx cutoff
+274,772,303,847 and the strict replacement cutoff 227,078,458,256,
+respectively. A bounded paired search from the full frame made 71
+exactly replayed insertions and lowered the shortest recorded grade
+from 4,410,308,328,943,530 to 4,263,698,671,294,758 in a separate
+40.77 CPU seconds. The retained word remains above both search targets.
+[Cold carry](../../../evidence/04cb938529a89025aaeaa9fb35ac47cc3d22f2521c6a8abd1d12cbf288371d1c.gz) ·
+[Exact paired prefix ceilings](../../../evidence/7bbd48fcf2460885cda9e9a3aba40db8d92ac6d921a8f0c574018bbb19dff54b.gz) ·
+[Paired search and signed replay](../../../evidence/87199260239cd41d781779940495e638110c427b06e7861874181022167edcb6.gz)
+
 ### Rank-84 seed selection and retained basis
 
 The exact organizer determinants of 32 consecutive seeds on index
@@ -1102,3 +1117,36 @@ cutoff of 210,287,901,037. The certified volume and measured search
 rank the two supports differently at this allowance.
 [224-row clock and replay](../../../evidence/361b6dc94937a08b1824e4e44319950644206067002b0d3132ce310d37825a30.gz) ·
 [256-row clock and replay](../../../evidence/2106c1d77111b332e63aa3dc67cee5d3a1f208e551046d8ba8f5b4e8d9f221c1.gz)
+
+On 508 / 509 / 0 a separate width-128 search used a fixed 192-row
+prefix of the authenticated frame. It improved the signed grade by
+1.01% to 37,695,335,693,988 in 141.38 CPU seconds and 400 million
+projected visits. The attaining word used 188 nonzero coefficients
+through the final row of that prefix. Exactly one of its phases lies
+in the fixed rational span. The grade remains above the organizer
+cutoff of 270,319,266,314.
+[Fixed-prefix readout and exact source replay](../../../evidence/befe38f594ab3b35a06036043dcd2519a4d6000565fbb47a3313e5748ebd1223.gz)
+
+### Exact-search geometry at rank 72
+
+For index 182, seed 96, the inclusive squared cap 4,425,024
+already has a signed SVP-band witness. On four retained full bases,
+each of the 90 rotation directions has a negative derivative of
+the log suffix determinant at the physical metric for one selected
+suffix. Concavity then bounds that determinant above for all
+positive forms obtained by adding nonnegative multiples of the
+current squared norm minus the rotated squared norm. At a shortest
+phase of any orbit, these additions are nonpositive. Enumerating
+the resulting ellipsoids, expanding the physical phases and checking
+their exact squared lengths recovers the entire original capped ball.
+
+The resulting four certified floors for the continuous suffix-volume
+proxy range from 489,675,365,585 to 2,630,536,491,742. The same
+argument covers convex mixtures of separately projected forms.
+This arithmetic prices the retained charts without measuring their
+integer search visits. The double-centered order-91 form also has
+relative Gram determinant (7^{-12}13^{-6}), which makes its
+unweighted full continuous ball about 258 million times as large as
+the physical ball. These are reasons to look for a different paid
+frame before assigning an exact-search allowance to this fixture.
+[Exact traces, determinant checks and replay](../../../evidence/1c98ed57013eb68c60c172e951bf1399cc4d126a4a4934d61ee823004564edc9.gz)
