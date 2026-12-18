@@ -318,7 +318,7 @@ def make_database(home,rows,events,postings,captures,review,project_entrants):
     from credited_review import build, write_credited_archive
     from exact_length_ties import add_witnesses, slot_csv
     from hall_assessment import add_approx_replacement_windows, add_assessment, csv_report, summary_report
-    from strict_campaign import add_strict_campaign
+    from strict_campaign import add_posting_campaign, add_strict_campaign
     from submission_comments import add_submission_comments
     from reader_intake import add_reader_intake
     from local_standings import add_local_standings
@@ -407,10 +407,7 @@ def make_database(home,rows,events,postings,captures,review,project_entrants):
                 JOIN reader_slot_coverage r USING(hall,rank)
                 LEFT JOIN attempts a USING(rank)""")
             dimensions = csv_report(db, 'dimension_campaign_standings', 'hall,rank')
-            db.execute("""CREATE VIEW posting_campaign_standings AS
-                SELECT p.*, r.status AS reader_input_status, r.row_calls AS reader_actual_calls,
-                       r.completed_row_calls AS reader_completed_calls, r.output_count AS reader_signed_outputs
-                FROM posting_standings p JOIN reader_posting_coverage r USING(hall,position)""")
+            add_posting_campaign(db)
             comparisons = csv_report(db, 'posting_campaign_standings', 'hall,position')
             generated = csv_report(db, 'generator_standings', 'rank DESC,hall')
             assessment = summary_report(db, captures)

@@ -6,7 +6,7 @@ from tempfile import TemporaryDirectory
 import unittest
 
 from registry import entry_id, SCHEMA
-from strict_campaign import add_strict_campaign, HEADER, strict_observation
+from strict_campaign import add_posting_campaign, add_strict_campaign, HEADER, strict_observation
 from verification import digest, vector_text
 
 
@@ -168,6 +168,39 @@ class StrictCampaignTests(unittest.TestCase):
         self.install()
         self.assertEqual(self.db.execute('SELECT status FROM acquisition_reviews').fetchone(),('unreviewed',))
         self.assertEqual(self.db.execute('SELECT * FROM strict_pending').fetchall(),[])
+
+    def test_every_public_row_gets_distinct_input_and_dimension_comparisons(self):
+        base = 10**12
+        leader = self.add_word([base, 2], 1)
+        previous = self.add_word([base, 3], 1)
+        for name in ('first receipt', 'second receipt'):
+            self.observe(leader, name, 'hooiwagen_only')
+        self.observe(self.add_word([1, 0], 1), 'excluded', 'stock_in_chain')
+        self.observe(self.add_word([0, 1], 1), 'unreviewed')
+        self.observe(self.add_word([2, 0], 1, 'SVP'), 'other hall', 'hooiwagen_only')
+        other = self.add_word([base, 1], 2)
+        self.observe(other, 'other seed', 'hooiwagen_only')
+        self.db.execute("UPDATE hall_dimensions SET public_q=?, public_score=? WHERE hall='Approx-SVP'",
+                        (leader['q'], base))
+        self.install()
+        self.db.executescript("""
+            CREATE TABLE posting_standings(hall,position,rank,public_entry_id,public_q);
+            CREATE VIEW reader_posting_coverage AS
+                SELECT hall, position, 'checked' AS status, 1 AS row_calls,
+                       1 AS completed_row_calls, 0 AS output_count FROM posting_standings;
+        """)
+        self.db.executemany("INSERT INTO posting_standings VALUES ('Approx-SVP',?,2,?,?)", [
+            (1, leader['id'], leader['q']), (2, previous['id'], previous['q']),
+            (3, None, str(base**2 + 25))])
+        add_posting_campaign(self.db)
+        rows = self.db.execute("""
+            SELECT strict_same_input_entry_id, strict_same_input_verdict, strict_dimension_entry_id,
+                   strict_dimension_verdict, strict_pending_entry_id, strict_pending_comparison
+            FROM posting_campaign_standings ORDER BY position""").fetchall()
+        expected = (other['id'], 'shorter', other['id'], 'shorter_exact_display_tied')
+        self.assertEqual(rows, [(leader['id'], 'equal squared length', *expected),
+                                (leader['id'], 'shorter', *expected),
+                                (None, 'awaiting HNF', *expected)])
 
 
 if __name__ == '__main__':

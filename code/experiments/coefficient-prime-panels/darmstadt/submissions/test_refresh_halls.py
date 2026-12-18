@@ -55,6 +55,11 @@ class RefreshTests(unittest.TestCase):
                 b'[[5 0]\n[3 1]\n]\n2 4 0\n[1 0 1]\n')
             subprocess.run(command + ['--fixture-dir', str(folder)], check=True, capture_output=True)
             self.assertEqual(statuses(), [('verified',)] * 2)
+            with closing(sqlite3.connect(store / 'entries.sqlite3')) as db:
+                self.assertEqual(db.execute("""
+                    SELECT strict_same_input_verdict,strict_dimension_verdict,strict_pending_entry_id
+                    FROM posting_campaign_standings""").fetchall(),
+                    [('no reviewed result','no reviewed result',None)] * 2)
 
     def test_capture_preserves_credit_payload_and_hall_bytes(self):
         payload = b'[ -3 4 ]\r\n'

@@ -422,6 +422,21 @@ def summary_report(db, captures):
         lines.append(f'| {hall} | {occupied} | {vacant} | {wins} | {fills} |')
     lines.extend(['', '[Ready entries](Darmstadt-Review.zip) · [Every dimension and hall](HALL-DIMENSIONS.csv) · '
                   '[Hall database](entries.sqlite3)', '',
+                  '## Hooiwagen-only comparisons with individual postings', '',
+                  'The [posting sheet](ALL-POSTINGS.csv) counts each public entry once. '
+                  'Several postings can belong to one dimension. The two shorter counts overlap. '
+                  'Use the table above for the number of eligible replacements.', '',
+                  '| Hall | Postings | Compared on same input | Shorter on same input | Shorter in dimension |',
+                  '|---|---:|---:|---:|---:|'])
+    for hall, total, compared, same, dimension in db.execute("""
+            SELECT hall, count(*), count(strict_same_input_entry_id),
+                   count(*) FILTER (WHERE strict_same_input_verdict='shorter'),
+                   count(*) FILTER (WHERE strict_dimension_verdict='shorter')
+            FROM posting_campaign_standings GROUP BY hall ORDER BY hall DESC"""):
+        lines.append(f'| {hall} | {total} | {compared} | {same} | {dimension} |')
+    lines.extend(['', 'Both comparisons use exact squared lengths within the same hall. '
+                  'The first requires the identical organizer basis. The second allows another '
+                  'index or seed at that dimension.', '',
                   '## Archived acquisitions', '',
                   f'The [acquisition archive](STRICT-CAMPAIGN.csv) also holds {examples} teaching examples '
                   f'across {example_ranks} unlisted dimensions. These are excluded from both review packages and vacancy counts.', '',

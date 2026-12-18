@@ -147,3 +147,40 @@ def add_strict_campaign(db, home, rows):
                p.q AS pending_q,p.score AS pending_score,p.comparison AS pending_comparison
         FROM hall_dimensions d LEFT JOIN counts c USING(hall,rank)
         LEFT JOIN strict_pending p USING(hall,rank) WHERE d.source_group='project'""")
+
+
+def add_posting_campaign(db):
+    """Keep historical columns and compare each public row with reviewed project runs."""
+    # q is canonical decimal text. Length and then text compare arbitrary-size integers.
+    # Receipt and word tie-breakers keep multiple proofs of a word from duplicating a posting.
+    db.execute("""CREATE VIEW posting_campaign_standings AS
+        WITH reviewed AS (
+            SELECT s.hall, s.rank, s.entry_id, s.q, s.source_sha, e.hnf_sha,
+                   row_number() OVER (PARTITION BY s.hall, e.hnf_sha
+                       ORDER BY length(s.q), s.q, s.entry_id, s.source_sha) AS input_place,
+                   row_number() OVER (PARTITION BY s.hall, s.rank
+                       ORDER BY length(s.q), s.q, s.entry_id, s.source_sha) AS dimension_place
+            FROM strict_qualified s JOIN entries e ON e.id=s.entry_id
+        )
+        SELECT p.*, r.status AS reader_input_status, r.row_calls AS reader_actual_calls,
+               r.completed_row_calls AS reader_completed_calls, r.output_count AS reader_signed_outputs,
+               i.entry_id AS strict_same_input_entry_id, i.q AS strict_same_input_q,
+               i.source_sha AS strict_same_input_source_sha,
+               CASE WHEN pub.hnf_sha IS NULL THEN 'awaiting HNF'
+                    WHEN i.q IS NULL THEN 'no reviewed result'
+                    WHEN (length(i.q),i.q) < (length(p.public_q),p.public_q) THEN 'shorter'
+                    WHEN i.q = p.public_q THEN 'equal squared length'
+                    ELSE 'longer' END AS strict_same_input_verdict,
+               d.entry_id AS strict_dimension_entry_id, d.q AS strict_dimension_q,
+               d.source_sha AS strict_dimension_source_sha,
+               CASE WHEN d.q IS NULL THEN 'no reviewed result'
+                    WHEN (length(d.q),d.q) < (length(p.public_q),p.public_q) THEN 'shorter'
+                    WHEN d.q = p.public_q THEN 'equal squared length'
+                    ELSE 'longer' END AS strict_dimension_verdict,
+               w.entry_id AS strict_pending_entry_id, w.q AS strict_pending_q,
+               w.comparison AS strict_pending_comparison
+        FROM posting_standings p JOIN reader_posting_coverage r USING(hall,position)
+        LEFT JOIN entries pub ON pub.id=p.public_entry_id
+        LEFT JOIN reviewed i ON i.hall=p.hall AND i.hnf_sha=pub.hnf_sha AND i.input_place=1
+        LEFT JOIN reviewed d ON d.hall=p.hall AND d.rank=p.rank AND d.dimension_place=1
+        LEFT JOIN strict_pending w ON w.hall=p.hall AND w.rank=p.rank""")

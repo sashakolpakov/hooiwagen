@@ -9,6 +9,17 @@
 
 [Ready entries](Darmstadt-Review.zip) · [Every dimension and hall](HALL-DIMENSIONS.csv) · [Hall database](entries.sqlite3)
 
+## Hooiwagen-only comparisons with individual postings
+
+The [posting sheet](ALL-POSTINGS.csv) counts each public entry once. Several postings can belong to one dimension. The two shorter counts overlap. Use the table above for the number of eligible replacements.
+
+| Hall | Postings | Compared on same input | Shorter on same input | Shorter in dimension |
+|---|---:|---:|---:|---:|
+| SVP | 111 | 16 | 0 | 18 |
+| Approx-SVP | 278 | 193 | 67 | 104 |
+
+Both comparisons use exact squared lengths within the same hall. The first requires the identical organizer basis. The second allows another index or seed at that dimension.
+
 ## Archived acquisitions
 
 The [acquisition archive](STRICT-CAMPAIGN.csv) also holds 35 teaching examples across 19 unlisted dimensions. These are excluded from both review packages and vacancy counts.
