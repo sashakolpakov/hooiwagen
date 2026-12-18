@@ -718,6 +718,33 @@ The earlier conditioning of the input frame is charged separately.
 [Signed grade and replay](../../../evidence/dd92921dca29e3f0144e01b0343baf8325628caef9b0ae46a33bfadbd6b81483.gz) ·
 [Phase and span proof](../../../evidence/080095164ad5271c988e286781dfc9ac4ae7d28b3d237e4cafbc06b38ec468dd.gz)
 
+Widening again to 296 rows completed four tours and 2,150,242,325
+visits in 1,036.01 native CPU seconds. A signed intermediate word at
+198,870,134,614 needed 21 of the 24 added directions. Every phase
+of that word lies outside the incoming 272-row span. The best final
+signed grade, 186,438,751,206, comes from a native donor in the
+incoming span. It is 11.39% below the prior best and 1.91% above the
+organizer cutoff. The first 272 rows of the returned frame span a
+different section. Their base-two log Gram determinant fell from
+7,332.947 to 7,280.794, and the first 112 rows fell from 3,775.051 to
+3,747.415. Both the support change and the ordered-frame change matter
+when interpreting the shorter signed output.
+[Independent signed replay](../../../evidence/c92bfbda04af66ca66a243c7a4bd3a12654183825d8aaafebeb7e2c8ed829fd1.gz) ·
+[Exact support and Gram checks](../../../evidence/982e6ded8d2df251fd3a6d7a3493c747513d2539df98735e3eb7adb58b3e679a.gz)
+
+Three new signed donors were also tested against the retained 272-row
+bank. For each anchor $a$ and bank row $b$, the search allowed every
+relative phase and every nonzero integer multiple of $b$. On the
+centered coefficient cycle, $|m|\|b\|-\|a\|>\sqrt{B}$ excludes all
+relative phases through the physical cutoff $B$. At most multiples
+of magnitude two survived that bound. Exact correlations priced
+693,026 signed offsets, leaving 1,257 physical phase grades and no
+qualifier. Separately, 33,939 rounded head-correction proposals on the
+same three anchors left the best grade unchanged. Those proposals used
+heads of 32, 64 and 96 rows and exact integer readout.
+[Complete anchored multiple search](../../../evidence/1032721fadbde58c6b45dec01d08ac6ec44af655b4a415c99d366a7d5ee5cbd3.gz) ·
+[Head-correction receipt](../../../evidence/018c1debba851174e541f66f5e7fe84c0c616a02af365a141ff7f97f269bf748.gz)
+
 1. **Choose the support against the target.** Compare smaller and
    larger supports at a fixed budget on the same HNF. Use a full frame
    as one arm for tight leaders. Compare a vacancy by its organizer

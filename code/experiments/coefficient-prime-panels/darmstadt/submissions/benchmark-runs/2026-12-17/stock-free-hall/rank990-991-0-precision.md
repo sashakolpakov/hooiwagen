@@ -243,3 +243,11 @@ the determinant of the HNF-address transform, which was $-1$.
 [Ten-pass receipt](../../../evidence/af1ec7f5125b63982e050d5baea285b8d9835e3faee199cb25f4589b6dee8a66.gz) ·
 [Independent readback](../../../evidence/757bff45f0c68d5498b6ee1fef799e8f5a03a2fe1b2a4cd1bb0d6135e7b9f8cd.gz) ·
 [Readback source](../../../evidence/9a021c0096c8fbd923cfeb024cb9688fab5c686c5ed505634f05e1206acc399c.gz)
+
+A separate attempt from the verified exponent-600 frame tried exponents
+568, 584, 592, 596, 598 and 599 in that order. Each hit the worker's
+512-bit coefficient guard. Even the one-bit step to 599 stopped at a
+size reduction of row 45 after 3,728 adjacent swaps and a 574-bit
+projection refresh. The six attempts used 1,071.41 process CPU seconds
+and retained the exact exponent-600 frame.
+[Guard sequence and clocks](../../../evidence/0aabb1b53ecfe7650facff315ed1df89d5e8a0b8f78ffdd62c253539052dec1c.gz)
