@@ -299,7 +299,7 @@ SCHEMA = """
 CREATE TABLE inputs(hnf_sha TEXT PRIMARY KEY, idx INTEGER, seed INTEGER, rank INTEGER,
                     cutoff TEXT, fixture TEXT, UNIQUE(idx,seed));
 CREATE TABLE entries(id TEXT PRIMARY KEY, hnf_sha TEXT REFERENCES inputs, q TEXT,
-                    vector_sha TEXT, vector_file TEXT, first_hnf_coefficient TEXT, meets_approx INTEGER);
+                    vector_sha TEXT, vector_file TEXT, first_hnf_coefficient TEXT, meets_approx INTEGER) WITHOUT ROWID;
 CREATE TABLE observations(entry_id TEXT REFERENCES entries, disposition TEXT, method TEXT, ideal_use TEXT,
                     attribution TEXT, source TEXT, source_sha TEXT, link TEXT, note TEXT, observed TEXT, review_hall TEXT,
                     form_note TEXT NOT NULL DEFAULT '');

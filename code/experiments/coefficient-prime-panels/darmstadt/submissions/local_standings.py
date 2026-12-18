@@ -14,7 +14,7 @@ def add_local_standings(db, project, credited, classifications, native, project_
             snapshot_sha TEXT, current_url TEXT,
             PRIMARY KEY(entry_id,donor_id,donor_hall,donor_entrant));
         CREATE TABLE method_credit(entry_id TEXT PRIMARY KEY REFERENCES entries,
-            classification TEXT,reason TEXT,source_receipt TEXT,source_sha TEXT,also_stock INTEGER NOT NULL);
+            classification TEXT,reason TEXT,source_receipt TEXT,source_sha TEXT,also_stock INTEGER NOT NULL) WITHOUT ROWID;
         CREATE TABLE native_candidates(hall TEXT,rank INTEGER,source_group TEXT,entry_id TEXT REFERENCES entries,
             score INTEGER,attribution TEXT,method TEXT,PRIMARY KEY(hall,rank));
         CREATE TABLE project_entrants(entrant TEXT PRIMARY KEY);

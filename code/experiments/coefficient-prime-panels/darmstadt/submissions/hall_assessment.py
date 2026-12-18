@@ -65,9 +65,9 @@ def compare(word, q, score):
 def add_assessment(db, home, rows, captures, postings, review=()):
     """Keep exact score strings, provenance and signed entry IDs with all comparisons."""
     db.executescript("""
-        CREATE TABLE hall_cutoffs(hnf_sha TEXT PRIMARY KEY REFERENCES inputs, svp_q_max TEXT, approx_q_max TEXT);
+        CREATE TABLE hall_cutoffs(hnf_sha TEXT PRIMARY KEY REFERENCES inputs, svp_q_max TEXT, approx_q_max TEXT) WITHOUT ROWID;
         CREATE TABLE routed_entries(entry_id TEXT REFERENCES entries, source_group TEXT, hall TEXT,
-                                    PRIMARY KEY(entry_id,source_group));
+                                    PRIMARY KEY(entry_id,source_group)) WITHOUT ROWID;
         CREATE TABLE hall_dimensions(hall TEXT,rank INTEGER,source_group TEXT,posting_count INTEGER,
             public_q TEXT,public_score INTEGER, entry_id TEXT REFERENCES entries,
             local_q TEXT,local_score INTEGER,local_index INTEGER,local_seed INTEGER,

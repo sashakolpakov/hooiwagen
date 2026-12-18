@@ -102,7 +102,7 @@ def add_submission_comments(db, home, rows):
         entry_id TEXT NOT NULL, source_sha TEXT NOT NULL, timing_sha TEXT,
         repository_url TEXT NOT NULL, submission_comment TEXT NOT NULL,
         PRIMARY KEY(entry_id,source_sha),
-        FOREIGN KEY(entry_id,source_sha) REFERENCES acquisition_reviews(entry_id,source_sha))""")
+        FOREIGN KEY(entry_id,source_sha) REFERENCES acquisition_reviews(entry_id,source_sha)) WITHOUT ROWID""")
     clocks = {}
     for hnf, receipt, cpu, elapsed, scope in db.execute("""
         SELECT hnf_sha,timing_sha,measured_cpu_s,case_wall_s,clock_scope FROM benchmark_trials

@@ -2073,3 +2073,67 @@ nonzero centered leaves. The earlier zero-, one- and
 two-coordinate cases also completed. This rules out the named
 family in every phase. The unrestricted minimum remains open.
 [Three-coordinate proof and timing](../../../evidence/c8c5ebbf21f2433d5d2452a5cc6fba1a335dab30baf649bd5008b9ecde7cc861.gz)
+
+### Measured transfers to additional original inputs
+
+The exact coordinate-section existence ceilings are
+100,615,015,506 on rank 500, 141,844,215,040 on rank 520, and
+267,316,693,981 on rank 560. Each is below the strict
+dimension-score cutoff on its respective original input.
+Rank 500 completed its 1,251-bit carry and three physical
+widths. The observed squared grade was 136,139,604,671,646
+after 130.72 case CPU seconds in physical search, above the
+Approx cutoff. Rank 560 completed its 1,413-bit carry in
+317.93 CPU seconds. Both dimension comparisons use distinct
+original fixtures from the public leaders.
+[Rank 500](../../../evidence/8194d8c5f94a9e49a123f14cafff49b23f5045b668bbdf669fdb9dc5f07e7dc8.gz) · [Rank 520 price](../../../evidence/7a59c07bd54efc69b7ddebf4068e60a3b952202c89acc35352a5fae3d092d288.gz) · [Rank 560 price](../../../evidence/dca7834eda5e5320f50b65d4f716039027debb8023405d1ea926ce37272a1a03.gz)
+
+On rank 520, wider numerical quotient arithmetic and exact GMP
+row operations crossed the 396-bit guard to reach 1,219 bits
+in 179.92 CPU seconds. The last 81 bits took 50.83 CPU seconds,
+and all 328 original HNF rows were verified. The rank-960 GMP
+carry crossed its bounded row-update limit and completed all
+1,046 bits in 339.51 CPU seconds. Its first physical tour
+completed 14,118,719 projected visits and gave the above-cutoff
+squared grade 10,795,951,770,094,056,329,154,482,263.
+[Rank 520 completed carry](../../../evidence/2d1efaa212d50fdc96930406172d3941f9410c1ba7106c070cf02a6b15ce8b67.gz) · [Rank 960 carry and physical search](../../../evidence/99a919b911d05c7f60ae0bf36965ae252b15d30efa674800dee96365330bce3e.gz)
+
+On rank 442, an exact restart on the 224-row prefix rebuilt
+the projection in 0.117 native CPU seconds. Its width-128
+grade of 4,853,018,950,823 improved the prior squared grade
+by 23.84%. On rank 1,024, the confirmed rank-652 section
+completed 102,882,597 width-54 visits and gave
+127,201,714,601,869,568,792,379. Both observed grades remain
+above their organizer cutoffs.
+[Rank 442](../../../evidence/629c27990ab46c8e224527b4c8040dd3de0c4838f2c11ba0ec16d0a5c8f63a46.gz) · [Rank 1,024](../../../evidence/1aaee747ecfc9ed63d44c2dd28cec6cd79546d5af926fc888f4560f164c57dfb.gz)
+
+On rank 520, interleaving the four rows of each order-eight
+packet preserved the same verified rank-328 section. In
+matched width-42 and width-54 tours the final squared grades
+were 1,089,190,085,102,308 in grouped order and
+522,676,664,333,213 in interleaved order, a 52.01% reduction.
+The grouped and interleaved initial passes both used about
+90.4 native CPU seconds, and completed worker times were
+204.75 and 191.67 CPU seconds. Both grades exceed the strict
+dimension cutoff.
+[Grouped order](../../../evidence/6351f4fa9840a50ee7a2727db44314e8c78b9874fd5de716589f132d13a4a714.gz) · [Interleaved order](../../../evidence/7c7fd933f2166ae1ea32143e2dfc9a1dc6c4a4b0b6c8c7abb572e8f4e2e6be7e.gz)
+
+A matched width-54 restart on the original rank-960 width-42
+terminal frame rebuilt the projection in 1.24 native CPU
+seconds. The prior invocation spent 188.55 CPU seconds before
+opening any projected window. The restart passed 28,544,326
+projected visits and hit a checked size-reduction range guard.
+Its signed grade of 7,994,003,378,885,243,406,264,227,361
+improves the earlier word by 25.95% and remains above Approx.
+[Same-frame startup proof and signed readback](../../../evidence/8d60568be3a21f3413fd50104aa3012d11e4f752f568735699b82835eb862970.gz)
+
+On rank 560 the exact d344 frame completed three physical
+widths in 154.97 case CPU seconds. The measured original
+squared grade was 883,204,117,286,963, above Approx.
+On rank 1,024 a fresh width-48 comparison on the paid
+692-coordinate section limited startup to 16,384 swaps
+and completed a full tour with 122,459,706 projected visits.
+It attained squared norm 440,982,145,179,597,983,181,208,595.
+The original-HNF check confirmed determinant P on the terminal
+and best signed frames, and the grade remains above Approx.
+[Rank 560 physical search](../../../evidence/03dcd63f62476762bd7c251a8b450c0111375cc8ee1ea387fd5da6183636796f.gz) · [Rank 1,024 capped startup](../../../evidence/cd4b7aa41e2e9a6c42cf99c0b9a0ecb426e38db81fbb89d4dcc5d664b9de3c1a.gz)

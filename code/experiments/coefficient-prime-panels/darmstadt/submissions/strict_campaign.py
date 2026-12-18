@@ -71,7 +71,7 @@ def add_strict_campaign(db, home, rows):
     db.execute("""CREATE TABLE acquisition_reviews(
         entry_id TEXT REFERENCES entries(id), source_sha TEXT NOT NULL,
         status TEXT NOT NULL CHECK (status IN ('unreviewed','stock_in_chain','hooiwagen_only')),
-        reason TEXT, supporting_sha TEXT, form_note TEXT, PRIMARY KEY(entry_id,source_sha))""")
+        reason TEXT, supporting_sha TEXT, form_note TEXT, PRIMARY KEY(entry_id,source_sha)) WITHOUT ROWID""")
     for ident, sha in sorted(project_sources):
         status, reason, supporting = reviews.get((ident, sha), ('unreviewed', None, None))
         form_note = None
@@ -84,7 +84,7 @@ def add_strict_campaign(db, home, rows):
         entry_id TEXT NOT NULL, q TEXT NOT NULL, score INTEGER NOT NULL, vector_file TEXT NOT NULL,
         source_sha TEXT NOT NULL, supporting_sha TEXT NOT NULL, reason TEXT NOT NULL,
         comparison TEXT NOT NULL, eligibility TEXT NOT NULL, PRIMARY KEY(entry_id,source_sha),
-        FOREIGN KEY(entry_id,source_sha) REFERENCES acquisition_reviews(entry_id,source_sha))""")
+        FOREIGN KEY(entry_id,source_sha) REFERENCES acquisition_reviews(entry_id,source_sha)) WITHOUT ROWID""")
     published = set(map(tuple, db.execute('SELECT DISTINCT idx,seed,vector_sha FROM organizer_postings')))
     acted = {r[0] for r in db.execute('SELECT DISTINCT entry_id FROM submission_events')}
     eligible = db.execute("""SELECT r.entry_id,r.hall,i.rank,i.idx,i.seed,e.q,e.vector_file,
