@@ -1,0 +1,52 @@
+{
+  "verified_utc": "2026-12-18T00:28:01.146084+00:00",
+  "official_generator_url": "https://www.latticechallenge.org/ideallattice-challenge/download/generator.zip",
+  "official_zip_sha256": "69905a56319aa186f283ab28fc8594dc13478c342c734e823a25dd58662dbdbb",
+  "official_sources_sha256": {
+    "generate_ideal.cpp": "73b2ea6949252016f4dcecd9089cebb2fb327ed44fe51d6be23e4302473be240",
+    "tools.h": "bbae6d223f14d397b6a967c8a6a4fa1ea372781f87cd57aa9c3dca7fb4e29bd5",
+    "ideal.h": "b4483d6f6c6a693b6724d300f1fb15fe0ffc2d163e36f5c7607b66bb15e1ffb4",
+    "Makefile": "af1441a7507ea796321400155a0eff637ac0528a9679bdcd64cc05558067b4e8"
+  },
+  "ntl_version": "9.3.0",
+  "ntl_static_archive_sha256": "ca8c6407a31918671aed20b8e3f781f08b5b51c9e70568e0ecc6831d51501e07",
+  "generator_binary_sha256": "7db4981905dd25dc3e3508b449efeb3eca533ac869a870b07ee205d4662874a4",
+  "fresh_generator_binary_sha256": "b134c1a8b9dc71e37c808985d77fdd0da6ebc3d464d55fd36b8920930571b94d",
+  "manifest_sha256": "cad497fa964587ad2840206a1cf66f09cd8e990ac5b903df0bd4bb6db87ca5d2",
+  "producer_receipt_sha256": "f64ee7941003270ac7e632d21f14c279890923b3f63c391a2eae81233d49ad6b",
+  "verified_distinct_inputs": 128,
+  "rank_index_seed_ranges": [
+    {
+      "rank": 52,
+      "index": 53,
+      "first_seed": 32,
+      "last_seed": 63,
+      "count": 32
+    },
+    {
+      "rank": 54,
+      "index": 81,
+      "first_seed": 32,
+      "last_seed": 63,
+      "count": 32
+    },
+    {
+      "rank": 56,
+      "index": 87,
+      "first_seed": 32,
+      "last_seed": 63,
+      "count": 32
+    },
+    {
+      "rank": 58,
+      "index": 118,
+      "first_seed": 32,
+      "last_seed": 63,
+      "count": 32
+    }
+  ],
+  "ordered_name_and_hnf_hash_sha256": "40bd40e2c2f29d3edb223b35400e4291e18b27d7f490b2d95acb1f32487e8517",
+  "match": "All stdout bytes from the independent build equal the decompressed fixture and both archived hashes. Checked archive names, all square HNF identity tails, each rank/index/seed footer and the polynomial degree. The build used the unchanged official C++ sources and the same archived NTL library.",
+  "generation_check_wall_seconds": 1.9559010826051235,
+  "fresh_generator_process_cpu_seconds": 1.358782
+}
