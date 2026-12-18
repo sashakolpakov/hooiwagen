@@ -40,34 +40,61 @@ The squared Euclidean length of the coefficient vector is
 Tensor coordinates in the tower
 -------------------------------
 
-Set :math:`y=x^2`, so :math:`y^2=-1`. The element can be written as
-:math:`(a+cy)+x(b+dy)`, with :math:`1,x` as the two coordinates over
-:math:`\mathbb Z[y]`. Arrange the coefficients in a matrix with row labels
-:math:`1,x` and column labels :math:`1,y`.
+Separate the even and odd powers using :math:`i=x^2`.
 
 .. math::
 
-   C=\begin{pmatrix}a&c\\b&d\end{pmatrix},\qquad
-   q=\sum_{i,j} C_{ij}^2,\qquad
-   \rho=(1\quad 2)\,C\,\binom{1}{4}\pmod{17}.
+   a+bx+cx^2+dx^3=(a+ci)+x(b+di).
 
-This tensor arrangement keeps the same four coefficients and the same length.
-The last formula says how evaluation combines the two directions of the
-matrix into a single residue.
+Write the two outside factors down the left and the two inside factors
+across the top. Multiply them where they meet, then put the coefficient
+of each product in the corresponding cell of a second table.
+
+.. math::
+
+   \begin{array}{c|cc}
+       \times & 1 & i \\ \hline
+       1 & 1 & i=x^2\\
+       x & x & xi=x^3
+   \end{array}
+   \qquad
+   C=\begin{pmatrix}a&c\\b&d\end{pmatrix}.
+
+**What is a weight?** A single copy of the lower right basis element
+contributes :math:`2^3=8` to the residue. Substitute 2 for each occurrence
+of :math:`x` in the product table to get all four weights.
+
+.. math::
+
+   \begin{pmatrix}1&x^2\\x&x^3\end{pmatrix}
+   \longrightarrow
+   \begin{pmatrix}1&2^2\\2&2^3\end{pmatrix}
+   =\begin{pmatrix}1&4\\2&8\end{pmatrix}.
+
+For :math:`1-x+x^2`, multiply each coefficient by the weight in its cell.
+
+.. math::
+
+   C=\begin{pmatrix}1&1\\-1&0\end{pmatrix},\qquad
+   \rho=(1\cdot1+1\cdot4)+((-1)\cdot2+0\cdot8)=3\pmod{17}.
+
+The weights stay fixed when the word changes. The squared length uses
+only the four coefficients, each squared once. For :math:`1+x`, the
+residue is still 3, while the squared length drops from 3 to 2.
 
 The representatives form a torsor
 ---------------------------------
 
-Let :math:`I=\ker\rho`, the additive group of elements with residue zero.
-Adding an element of :math:`I` preserves the residue. If :math:`u` and
+Let :math:`K=\ker\rho`, the additive group of elements with residue zero.
+Adding an element of :math:`K` preserves the residue. If :math:`u` and
 :math:`v` both have residue :math:`3`, there is exactly one translation in
-:math:`I` that carries :math:`u` to :math:`v`, namely :math:`v-u`. For example,
+:math:`K` that carries :math:`u` to :math:`v`, namely :math:`v-u`. For example,
 the translation from :math:`1+x` to :math:`x^2-1` is
 :math:`x^2-x-2=(x-2)(x+1)`.
 
 This is the torsor property. The representatives form the translated lattice
-:math:`3+I`. Choosing :math:`3` gives an origin for describing the translations,
-while the residue condition itself treats every element of :math:`3+I` alike.
+:math:`3+K`. Choosing :math:`3` gives an origin for describing the translations,
+while the residue condition itself treats every element of :math:`3+K` alike.
 The lengths in the table give additional information about individual elements.
 
 Why do two representatives tie for shortest? The zero vector has residue
@@ -116,6 +143,17 @@ Take square roots before comparing lengths. Both dimension-320 vectors have
 matrix rank five. The times for the recorded stages, 252.45 and 155.99 CPU
 seconds respectively, exclude earlier basis preparation. The comparison
 measures vector quality. `Same-input comparison`_
+
+The `archived follow-up checks`_ excluded nonzero rank-one lattice
+vectors throughout the dimension-320 Approx-SVP ball. They also
+tested residue labels on supplied examples. At dimensions 320 and 1,024
+the relevant labels distinguish vectors within the stated ball. At 512
+the one-digit claim uses one representative per signed rotation orbit.
+A label with at most one match can still have none. All four supplied
+dimension-1,024 examples lay above the cutoff. These checks added no
+benchmark entries.
+
+.. _archived follow-up checks: https://github.com/sashakolpakov/hooiwagen/blob/9af71f8d29e05178747b6d129c0b4a6a0cfa9a17/code/experiments/coefficient-prime-panels/darmstadt/submissions/benchmark-runs/2026-12-17/stock-free-hall/ANALYSIS.md#tensor-coordinates-under-the-original-euclidean-norm
 
 At the 18 December 2026 snapshot, the register had **70 candidates across
 61 dimensions** with an advertised download or existing posting. The
