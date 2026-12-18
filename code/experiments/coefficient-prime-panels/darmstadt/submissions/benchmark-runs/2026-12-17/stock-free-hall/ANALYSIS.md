@@ -489,6 +489,13 @@ checked frame and returned no shorter observed row. The three
 stages used 1,391.17 CPU seconds after the paid preparation.
 [Signed readback and three stage timings](../../../evidence/45ea77ea87d0bbfffbecc6e18106319545a604d04afa08137437e5e8448c7834.gz)
 
+A separate readout priced all phases of 364 retained donors and
+kept 1,457 distinct short phases. It exhausted 2,121,392 signed
+pair labels from that bank in 5.06 case CPU seconds. The shortest
+pair had squared norm 109,094,348. The best single phase remained
+82,829,333, and both were above the strict Approx target of 52,831,092.
+[Paid-frame phase bank and pair results](../../../evidence/91537f2e295de814f9bb476fda2f54833ba96d8bbf6c8074e7f803261976865a.gz)
+
 ### Phase selection during a projected tour
 
 At an odd prime-power conductor $m=p^a$, put $d=p^{a-1}$ and
@@ -1234,9 +1241,16 @@ earlier magnitude bound of 288,230,376,151,711,744. Exact replay
 checked the literal rows and the determinant-one change. From the
 migrated checkpoint a separate 1,244.07 CPU-second continuation
 accepted 2,382 bits before the wall guard. Floating-quotient
-refreshes occurred within this successful continuation. This
-preparation remains short of zero shift.
+refreshes occurred within this continuation, which ended at positive shift.
 [Exact GMP shear and migration](../../../evidence/bbc559cc4680226ea1529884c9c39cca8ed6efb70bdb42ad540527e88da0a75d.gz) · [Independent 2,382-bit receipt](../../../evidence/ebef890b0303c4bb7e18f7d944f5fa1055e66e5c60be111427a3b10d54ada4b9.gz)
+
+The next carry completed all 2,560 bits in 585.99 CPU seconds.
+The independent replay checked all 692 signed original-HNF rows and
+the section determinant. The shortest retained squared norm was
+3,782,267,576,836,292,604,213,406,047. A width-48 spread trial on this
+frame reached its wall limit in 600.04 case CPU seconds and returned
+no signed word. The native stage accounted for 573.20 CPU seconds.
+[Complete section and exact lift](../../../evidence/297fbc8c43d05008f79f3c8b6e32854b755c13ba6131b8f7a6bfa3ed4c65814a.gz) · [Physical trial](../../../evidence/026f6d2a8781df6875863bfffe0771f69e2e357a38f620875681a43c23eea203.gz)
 
 On the full 1,024-coordinate frame, the exact 1,278-bit checkpoint
 cost 1,658.70 CPU seconds. Its first continuation advanced to
@@ -1245,6 +1259,25 @@ verification proved the full transform had determinant one and
 checked the lift of all 1,024 organizer rows. Both runs stopped
 with positive shift and no signed Hall word.
 [First full-frame checkpoint](../../../evidence/5f88f21858e27f00cc45867163975e5a10bcc050053e070eaad1957c4c4719a6.gz) · [Full-frame continuation and exact lift](../../../evidence/f23939ebb662538835dcee1dd8758b72796acee37eb835f3f7139e0fe8c41aa5.gz)
+
+Three further arms began at the same 1,974-bit checkpoint and
+exhausted four slices at the 1,975-bit reveal. Their total CPU
+clocks were 102.18, 102.86 and 222.01 seconds. The longer
+double-precision arm spent 146.34 CPU seconds and retained all 12
+exact partial transforms. Independent integral factors verified each
+transform. The last accepted checkpoint stayed at 1,974 bits. One
+row concentrated the coefficient growth after the fifth slice.
+The final two slices stopped at the numerical quotient range guard.
+[Double-precision arm](../../../evidence/fd31ce634559b4a1485fccef541fe44ebda3f899537b0bf6e6abf64bd8007007.gz) · [Looser reduction](../../../evidence/270bc8d8a607fbe3144b9e2e60230e1ce8044b4a5d8549b490f88baca9d44a44.gz) · [Arb-initialized comparison](../../../evidence/7f5d112ed88efec3a290dd35f311d90629f3317b56e374faea70a7b5ee213ecc.gz) · [Twelve retained slices](../../../evidence/9f88a647542abeb0b5ebf912b9015d2dceb28bb0e6becaef3d1ea7f5d1c09352.gz)
+
+An isolated two-embedding size reduction of the outlier row used
+512-bit Arb projections and an exact integer quotient as wide as
+96 bits. It took 4.39 CPU seconds. The independent replay checked
+all 88 integral shears and all unchanged rows. Its squared length
+on the rounded chart fell by a factor of \(6.835\times10^{38}\).
+On the unrounded original input that row still has a 1,248-bit
+squared length. The accepted precision remains 1,974 bits.
+[Wide quotient and exact row replay](../../../evidence/ffbbd0941e353bab8366264c7c625115339db71aa360e69a3be3409d79d278eb.gz)
 
 ### Rank-84 seed selection and retained basis
 
@@ -1370,6 +1403,13 @@ is 16,113,782,580, about 29 times below the organizer cutoff.
 The 21 tested Gram determinants took 21.50 CPU seconds.
 [Supported-section geometry and fixed choices](../../../evidence/c24850036eb04ca3fefa05abea9cbf953d7cea3c7fc3ef403ce2fed2b8a54e43.gz)
 
+The restricted carry reached full precision in 502.22 CPU seconds.
+The narrow rectangular worker stopped at coefficient overflow after
+75.15 native CPU seconds. It emitted seven signed callbacks. The
+independent check of all 5,537 phases found a shortest squared grade
+of 726,110,895,032,302,743, above the organizer cutoff.
+[Completed section](../../../evidence/f21c7f94175823bfb957c0bf7bdda321d8eef611fbfa8d7d79889f8fa39800f0.gz) · [Narrow readout](../../../evidence/0c403c174675fbbb1c20da70f01c2eed7c08c960f009c6b4def30df9abbb8e4f.gz)
+
 ### Fresh rank-82 inputs after a retained-frame stall
 
 On 82 / 83 / 4, the stronger transient frame retained the same
@@ -1383,6 +1423,12 @@ the replacement cutoff. The second is in the Approx band and
 improves the queued score to 2,448. The seed-9 cold case took 38.23
 CPU seconds. The eight cases took 270.75 CPU seconds in total.
 [Verified transient restart](../../../evidence/11e5e55a548df6cb950496ca3b7b073a5e874e4acd7d31c958c88dafee051d14.gz) · [Seed-9 source and both phases](../../../evidence/e8140be0d0c4817e5dd331b49a3665fb1b3baad53f7127e11acc9b704c241843.gz)
+
+A matched run on the seed-four checkpoint changed only the metric
+to centered. It took 45.82 CPU seconds and reproduced the 5,775,877
+orbit. Its shortest verified result from another orbit had squared
+norm 6,487,335. Both runs completed their finite schedules.
+[Centered continuation and matched clocks](../../../evidence/4c4e07db50a7842fb3ebd6c964cca9bdb7a0e3ab7f665c9424bea7a37da70a91.gz)
 
 Six fresh rank-80 inputs at indices 164 and 165 completed the same
 bounded preset. The new 164 / 5 word had squared norm 5,823,126 in
