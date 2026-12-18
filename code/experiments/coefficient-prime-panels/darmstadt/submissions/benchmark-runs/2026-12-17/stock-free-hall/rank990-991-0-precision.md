@@ -346,3 +346,15 @@ rows intact, and keeps the peak exponent-552 coefficient
 width at 689 bits. The retained physical grade stays above
 the organizer cutoff.
 [Two-row unimodular reinsertion](../../../evidence/5f9e47b5c6c7013aa6136afa65586b01d88a1772879627317ec229f91316b6b8.gz)
+
+An exponent-536 continuation on the reinserted frame performed 4,096
+swaps and 85 exact coupled repairs in 251.00 native CPU seconds.
+All eight recorded incumbents were already present in the input.
+The 555 identical suffix rows retained the two reinserted words.
+The best physical grade in the 49 changed rows worsened from
+log₂ squared norm 1,197.800 to 2,044.496. Independent readback
+verified all 604 terminal rows against the original HNF and checked
+the coefficient determinant of −1 in 106.37 CPU seconds. This
+probe supports evaluating the changed prefix separately when the
+whole frame still carries earlier short rows.
+[Exponent-536 timing and checks](../../../evidence/77aa7b571c3130ed809335cbc6c2f5b50e6e4060d8f0202032b638c30804151e.gz)

@@ -1004,3 +1004,23 @@ about general performance. Track completed trials, signed returns,
 eligibility and lead changes separately. Import eligible witnesses
 into the hall database and complete proofs into the separate
 minimum database.
+
+### Full-precision Gaussian preparation
+
+For the dyadic input 256 / 512 / 0, (i=X^{128}) acts on each pair
+of coefficient tracks. The Gaussian gcd of (P) and (i-r^{128})
+gives a divisor of norm (P), where (r) is the original organizer
+root modulo (P). An exact Gaussian triangular basis uses this
+divisor and the centered Gaussian representatives of the remaining
+syndromes. The two real coordinates of its leading entry need at
+most 1,280 bits, compared with the 2,560-bit rational prime.
+
+Hooiwagen carried integral Gaussian row changes as the coefficient
+precision increased. Independent integer replay verified the induced
+256-row basis in the original HNF, its determinant (P), and the
+lifted transform determinant one. Preparation from the Gaussian
+triangle took 51.40 CPU seconds on one Ubuntu worker. The shortest
+prepared row had squared norm 91,564,974,669, above the organizer
+Approx cutoff 68,689,108,089. Short-vector extraction is a separate
+measured stage.
+[Preparation and verification receipts](../../../evidence/0cf89079a548e62723572cb2cd2aa7bbd4f76cf2077de5099f0804ca7503dd36.gz)
