@@ -1,0 +1,36 @@
+{
+  "fixture": [
+    58,
+    118,
+    89
+  ],
+  "cap": 3622282,
+  "previous_hnf_t0": 1636,
+  "limit": 2000000000,
+  "scale": 32768,
+  "stock_free_basis": true,
+  "original_rows_verified": 58,
+  "unsigned_basis_det": "3925273845231769107156947964447092867239999454859016852518236617822932799529949863952948670036971409954940120433564176061617238930874445675085506083042776554589431015960074967",
+  "form_preparation_cpu_seconds": 1.9623950000000001,
+  "form_preparation_wall_seconds": 4.0656177080236375,
+  "arithmetic_guards": {
+    "residual_budget": 3889395681722368,
+    "max_coordinate_bound": 111,
+    "max_scalar_radius": 236952,
+    "max_triangular_offset": 12302533,
+    "max_stored_weight": 6514932
+  },
+  "sources": {
+    "original.hnf": "4d222d140aae7ba18b4618a74a9888bd3b668fe1d05663fb6fa9b9ae8a06ea06",
+    "basis.txt": "96376561e46f00c67b61ecdce1ac816d51a8dec48014d9774364a59086116354",
+    "acquisition.json": "a4ddd8e1d65cca0d14e423a3e9045e1dc420dc054913e82236f6a02c6ff1408e",
+    "cap-word.txt": "59119afbee02e0bf51d3659af12aa004bd601ad84388885262f82e97e16e1b5c",
+    "worker-input.txt": "b8cfe0debe677708f02c4a1ea5f4c5f820487d5e52abde9f7da7fa3a3c8c5ddf",
+    "orbit-original.cpp": "535cce0a64f4c0048b0fdbbca067e5835e7cdd874b9c11c7a85f0dccec57377a",
+    "orbit.cpp": "3ebf5510b3e2b6639ad985b74508ffde446ebfafc597517fe9c48cc109f2a0a4",
+    "verification.py": "97aec51ac30a1660818b7c673b86da4d3845d22570d8cf9373ddd37fbb97a5c0",
+    "public_forms.py": "e8f91a19a83da3d673e9b95ad119e86bae7bad5ce2c6e101230496691e92c0a2",
+    "cycle_metric.py": "fad5b9e3b1258a6c3ec30a7e5c4a4f1fd776a86e00d4506366d06daddb2e6b9c"
+  },
+  "proof": "Centered orbit-invariant base minorant and a second exact orbit-average minorant. Both coefficient inequalities and finite coordinate bounds have integer certificates."
+}
