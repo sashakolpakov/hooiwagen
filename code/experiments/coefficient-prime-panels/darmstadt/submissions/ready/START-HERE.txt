@@ -547,6 +547,16 @@ Method: Cold stock-free centered Hooiwagen projected spread and exact original p
 Attribution: Hooiwagen
 Organizer note: Cold stock-free centered Hooiwagen projected spread and exact original phase readback. Squared norm 6396779. Recorded timing was 100.54 CPU seconds and 100.30 seconds elapsed. Whole cold original-input case. Released centered width-48/62/76/88 Hooiwagen spread tours, entered through exact stock-free preparation and signed phase readback. The determinant roster was priced separately. Hooiwagen repository https://github.com/sashakolpakov/hooiwagen
 
+Rank 84 — rank-84_index-258_seed-1135.txt
+Organizer status: No matched posting recorded
+Action: Check the live table before using this file.
+Index: 258    Random Seed: 1135
+Squared norm: 6021069    Squared Approx cutoff: 7288089776    Length: 2453.787
+Uses the structure of ideal lattices: yes
+Method: Cold stock-free shared Hooiwagen projected spread and exact original phase readback
+Attribution: Hooiwagen
+Organizer note: Hooiwagen prepared and searched the original organizer HNF with projected spread tours. The producing width-80 stage used 35.551 CPU seconds and 35.562 elapsed seconds. The full cold case used 121.044 CPU seconds and 120.750 elapsed seconds. Original squared norm 6021069. Hooiwagen repository https://github.com/sashakolpakov/hooiwagen
+
 Rank 82 — rank-82_index-83_seed-139.txt
 Organizer status: No matched posting recorded
 Action: Check the live table before using this file.
@@ -557,27 +567,27 @@ Method: Cold stock-free centered Hooiwagen projected spread and exact original p
 Attribution: Hooiwagen
 Organizer note: Cold stock-free centered Hooiwagen projected spread and exact original phase readback. Squared norm 5852844. Recorded timing was 52.41 CPU seconds and 52.22 seconds elapsed. Whole cold original-input case. Released centered width-42/54/66/72 Hooiwagen spread tours, entered through exact stock-free preparation and signed phase readback. The determinant roster was priced separately. Hooiwagen repository https://github.com/sashakolpakov/hooiwagen
 
-Rank 80 — rank-80_index-164_seed-26.txt
+Rank 80 — rank-80_index-164_seed-820.txt
 Organizer status: No matched posting recorded
 Action: Check the live table before using this file.
-Index: 164    Random Seed: 26
-Squared norm: 5735283    Squared Approx cutoff: 6597718350    Length: 2394.845
+Index: 164    Random Seed: 820
+Squared norm: 5728701    Squared Approx cutoff: 6610532966    Length: 2393.470
 Uses the structure of ideal lattices: yes
-Method: Hooiwagen Gaussian full-rank carry and projected block tours in the two separately centered signed 41-cycle metric, with original Euclidean readback.
+Method: Hooiwagen exact Gaussian carry and two centered signed 41-cycles
 Attribution: Hooiwagen
-Organizer note: Hooiwagen Gaussian full-rank carry and projected block tours in the two separately centered signed 41-cycle metric, with original Euclidean readback. Squared norm 5735283. Recorded timing was 119.28 CPU seconds and 119.28 seconds elapsed. One bounded Ubuntu Hooiwagen physical acquisition on the independently verified full-80 original section. CPU includes submitted frame checks, all native widths and physical phase readback. Cold chart and carry, native build and independent readback have separate clocks. Hooiwagen repository https://github.com/sashakolpakov/hooiwagen
+Organizer note: Stock-free Hooiwagen centered projected continuation from the exact retained screening frame. Signed squared norm 5728701. Original conductor 164, seed 820. Recorded timing was 109.19 CPU seconds and 109.19 seconds elapsed. Four-lane frozen rank-80 campaign on independent original input; preparation CPU 7.921899999999149e-05, native search CPU 109.11608142800002, readback separate. Hooiwagen repository https://github.com/sashakolpakov/hooiwagen
 Reference: https://github.com/sashakolpakov/hooiwagen
 
-Rank 78 — rank-78_index-79_seed-65.txt
+Rank 78 — rank-78_index-79_seed-718.txt
 Organizer status: No matched posting recorded
 Action: Check the live table before using this file.
-Index: 79    Random Seed: 65
-Squared norm: 5640165    Squared Approx cutoff: 6346271871    Length: 2374.903
+Index: 79    Random Seed: 718
+Squared norm: 5595915    Squared Approx cutoff: 6267736766    Length: 2365.569
 Uses the structure of ideal lattices: yes
-Method: Hooiwagen exact HNF carry, projected tours and signed physical readout
+Method: Hooiwagen centered determinant-selected rank-78 search
 Attribution: Hooiwagen
-Organizer note: Hooiwagen original-HNF preparation and projected search. 148.75 CPU s and 149.44 wall s. Squared norm 5640165. Hooiwagen repository https://github.com/sashakolpakov/hooiwagen
-Reference: https://www.latticechallenge.org/ideallattice-challenge/generator.php
+Organizer note: Hooiwagen cold original-HNF centered reduction and exact physical phase readback. Widths 48/60/72/78, three tours, fixed 1,100,000 node allowances per window. Squared norm 5595915 with first HNF coefficient -44. 133.094 process CPU seconds and 133.048 seconds elapsed for this input. Hooiwagen repository https://github.com/sashakolpakov/hooiwagen
+Reference: https://github.com/sashakolpakov/hooiwagen
 
 Rank 72 — rank-72_index-73_seed-85.txt
 Organizer status: No matched posting recorded

@@ -3308,3 +3308,114 @@ set for launching width 86.
 [Complete physical trial](../../../evidence/332a5e1bcd82f0193277ac49dd3d013f97fa43021ffffb2ace429fad4c4b123f.gz)
 · [Unit-pivot gate](../../../evidence/12e7758f0a8fecead95fa1afd84c08d3ca60bbd48f0df0b88be63e17df948d8c.gz)
 · [Exact Bézout completion gate](../../../evidence/4465dfe9cf89df0d3e0a930b5215e186bd209e825ffe2ddde18a916b08747b0f.gz).
+
+The best of 20,713 exact single exchanges in the
+minimum-norm rank-480 completion reduced the leading
+scale increase from 2.99% to 2.03%. The determinant
+and starting-row improvement both survived. Pricing
+and independent replay used 17.02 CPU seconds. The
+1% limit still ruled out the proposed W86 run.
+[Exact single-exchange replay](../../../evidence/316c2f3abde0299cf2a3dd9072e4c59f46e0438ed4c1d6a1ac5e774fe2491674.gz).
+
+On rank 82, index 83, seed 313, 15 archived frames
+supplied 320 distinct signed phase orbits for the
+finite relative-pair search. The centered Gram lower
+bound admitted 41,551,612 of 102,096,640 labels below
+the previous squared norm. Grouping by exact residues
+before division left four integral labels. Reading back
+every phase of those four left the prior signed grade
+5,643,104 in place. The direct per-label divider hit
+its 150-second wall guard. Exact residue grouping
+finished the same search in 1.45 CPU seconds. A separate
+integer Gram and residue replay took 3.44 CPU seconds.
+[Relative-pair scope, clocks and counts](../../../evidence/1c78b9ebc306f5281ff48daaaf9a3c438052f8298bfdbf6fe83b71cd38e8c119.gz).
+
+At rank 448, index 449, seed zero, 32 literal coordinate
+directions enlarged the prepared rank-256 section to a
+primitive rank-288 section. Exact pricing gives a
+nonzero Blichfeldt ceiling of 9,556,323,538. The W144
+arm used 400 million visits and 163.81 native CPU
+seconds after 15.39 CPU seconds of extension preparation.
+The winning squared norm fell from 1,322,377,133,178 to
+1,259,779,007,838, above the Approx cutoff of 210,287,901,037.
+The achieving raw donor used only old rows. Exactly one
+physical phase of the winner lies in the old section.
+[Enlargement, phase checks and physical readout](../../../evidence/a01d38011871e2eb8109c8124032f7fbf206679604bf60163fb2cd9a2783555e.gz).
+
+Four fresh rank-78 conductor-79 originals, selected by
+determinant from a frozen seed range, completed the same
+centered schedule. Seed 718 returned squared norm
+5,595,915, displayed 2,366, improving the queued
+Approx-SVP score of 2,375 for the rank. The winning
+callback arrived after 30.72 cumulative native CPU
+seconds from the cold start. Seed 714 returned a second
+eligible Approx word at 5,604,771. The best SVP grade
+was 5,026,327 on seed 743, above the exact replacement
+cap of 4,865,023. The four complete worker clocks
+totaled 549.84 CPU seconds, with the longest taking
+141.08 seconds elapsed.
+[Seed 718 signed callback and measured clocks](../../../evidence/fbf5b347c51917b70f2288350288414cbbb99cb0db153689f60950c1c99910b0.gz)
+· [Seed 714](../../../evidence/a61b3a4433ac5eddec63d565ad6f5bf8a2c39a7086af9c3f2e921a18e4fc4013.gz)
+· [Seed 743 SVP](../../../evidence/cccee44190b62e192de50cd7e8f3038527e8a5215e2ea1e5bdf99297bbeadc38.gz).
+
+The rank-80 conductor-164 batch screened twelve fresh
+originals and continued four based on their early SVP
+grades. Seed 820's W80 callback gave squared norm
+5,728,701 in the Approx-SVP band, displayed 2,393
+versus the queued 2,395 and public 2,404. The best
+SVP grade was 5,155,948 on seed 859, above the exact
+SVP replacement cap of 4,964,700. The sixteen stages
+used 550.79 CPU seconds over 152.06 seconds elapsed.
+[Seed 820 signed callback](../../../evidence/32de052f2708fe22eec89cc08ce28886b8fdf34cf3be0eb04a41b18cdd0425cd.gz)
+· [Seed 859 SVP readback](../../../evidence/eb41700de2f7a46888e8258ac61f9943285da463ebc3ff9e3d92ab47d6dfd341.gz).
+
+On three fresh rank-82 conductor-166 originals the
+alternating centered metric returned best squared norm
+5,587,436 on seed 934 after 107.57 cumulative native
+CPU seconds. The exact SVP target is 5,438,039. The
+centered orbit lower bound exceeds that target, so
+choosing a different phase cannot qualify this word.
+Independent readback corrected the phase period from the
+conductor to the length of the centered cycle and
+replayed the saved native output.
+[Rank-82 signed readback and timing](../../../evidence/19ba4fda160da727d12f0a7f9a5b93f0a4782c3c09012e4cce5aaae7a2c9afa1.gz).
+
+Sixteen untested organizer ZIP members at vacant Approx
+dimensions ran concurrently on Ubuntu. Eleven reached
+the carry wall limit and preserved verified precision
+checkpoints. Five entered physical search on completed
+sections and reached the search wall limit. Three emitted
+signed vectors above their organizer limits. The workers
+used 5,718.08 total CPU seconds and the longest case took
+362.90 seconds elapsed.
+[Rank 448 cold search](../../../evidence/42ae761c6589385127f4da9b97f9e67617111c8b8b63fbdcf89451e023a47b35.gz)
+· [Rank 528 carry checkpoint](../../../evidence/e003d1e1d1e7cbe9e7723a0fc3ff3b7c5c966c0086a6a958db0b916e9b3e6e0d.gz).
+
+Six fresh rank-84 conductor-258 originals with a viable
+Approx replacement band completed the same cold
+Hooiwagen schedule. Seed 1135 returned a verified
+squared norm of 6,021,069, displayed 2,454 versus
+the public dimension leader's 2,460. Its exact
+phase 5 came from a width-80 callback. The producing
+cold input used 121.04 process CPU seconds and
+120.75 seconds elapsed. The six cases took 733.55
+total CPU seconds, with sixty native tours and
+972,695,109 projected visits. Their best SVP-band grade
+was 5,870,876, above the exact SVP replacement cap
+5,123,296.
+[Winning phase on the original organizer input](../../../evidence/ef884fa43e45cbd9f943ff6be8713ba16d0d9ec628441c3f6b8b11701b860038.gz).
+
+On the previous rank-78 seed-20 frame, two disjoint
+extensions closed the class with exactly two nonzero
+suffix coefficients beyond row 52. The case
+with both intervening coefficients zero took 64,026,983
+visits in 3.57 native CPU seconds. The remaining
+20,648 fixed suffixes took 179,632,975 visits in 9.94
+native CPU seconds, below the certified 306,686,230
+visit limit. Both returned zero leaves through the
+exact target 4,865,023. The earlier zero- and one-sparse
+closure then implies that every signed phase of any
+qualifying vector requires at least three nonzero
+suffix coefficients on this basis.
+[Zero-middle fibers](../../../evidence/d5094b93f8fb0aa9c22d1b40908dad149062ab979c16f5c8c1bb8d30233ddc7f.gz)
+· [Disjoint remainder and certified visit bound](../../../evidence/de9070f7754114a646ed701d77588152f21655f4ca3c220ba8065c6d7578c9fc.gz).
