@@ -65,6 +65,16 @@ certified-minima SQLite index when it rebuilds. If a reviewed vector
 qualifies for the other hall on that same input, its submission comment
 includes the cutoff finding.
 
+[Approx replacement obstructions](APPROX-REPLACEMENT-OBSTRUCTIONS.csv)
+reports the archived originals whose Approx band starts above the
+upper bound for a lower displayed score on the current capture.
+The database view `approx_replacement_windows` includes every tested
+original at a tracked rank. It preserves the upper bound for exact
+replacements, including same-display improvements. For example, index
+129, seed 6 at rank 84 has a lowest Approx squared norm of 6,067,785
+under the routing rule, while the rank leader has squared norm
+6,053,261. These bounds price a replacement on a specific fixture.
+
 For the current rules and even ranks at least four, the numerical
 Approx-SVP band is always nonempty. Write `D` for the covolume and `n`
 for the rank. Minkowski's theorem on a cube gives a nonzero lattice

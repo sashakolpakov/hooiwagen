@@ -47,6 +47,45 @@ def display(q):
     return (isqrt(4*q) + 1) // 2
 
 
+def strict_display_cap(score):
+    """Return the greatest integer squared norm that displays below this score."""
+    return score * (score - 1)
+
+
+def add_approx_replacement_windows(db):
+    """Price exact and displayed replacements on each archived original HNF."""
+    db.execute("""CREATE TABLE approx_replacement_windows(
+        hnf_sha TEXT PRIMARY KEY REFERENCES inputs, rank INTEGER NOT NULL,
+        idx INTEGER NOT NULL, seed INTEGER NOT NULL, minimum_q TEXT NOT NULL,
+        organizer_max_q TEXT NOT NULL, public_q TEXT, public_score INTEGER,
+        exact_max_q TEXT NOT NULL, display_max_q TEXT NOT NULL,
+        exact_empty INTEGER NOT NULL, display_empty INTEGER NOT NULL,
+        routing_comment TEXT NOT NULL) WITHOUT ROWID""")
+    for hnf,rank,index,seed,svp,approx,leader,score in db.execute("""
+        SELECT i.hnf_sha,i.rank,i.idx,i.seed,h.svp_q_max,h.approx_q_max,s.public_q,s.public_score
+        FROM inputs i JOIN hall_cutoffs h USING(hnf_sha)
+        JOIN strict_slot_status s ON s.rank=i.rank AND s.hall='Approx-SVP'
+        WHERE h.svp_q_max IS NOT NULL
+    """):
+        low, organizer = int(svp) + 1, int(approx)
+        exact = organizer if leader is None else min(organizer, int(leader) - 1)
+        rounded = exact if score is None else min(exact, strict_display_cap(score))
+        comment = ''
+        if exact < low:
+            comment = (f'Index {index}, seed {seed} enters Approx-SVP at squared norm {low:,}. '
+                       f'The upper bound for an exact improvement is {exact:,}. '
+                       'This input has an empty Approx replacement interval.')
+        elif rounded < low:
+            comment = (f'Index {index}, seed {seed} enters Approx-SVP at squared norm {low:,}. '
+                       f'A lower displayed score would require squared norm at most {rounded:,}. '
+                       f'An exact improvement at the same displayed score can reach {exact:,}.')
+        db.execute('INSERT INTO approx_replacement_windows VALUES(?,?,?,?,?,?,?,?,?,?,?,?,?)',
+                   (hnf,rank,index,seed,str(low),str(organizer),leader,score,str(exact),str(rounded),
+                    int(exact < low),int(rounded < low),comment))
+    db.execute("""CREATE VIEW approx_replacement_obstructions AS
+        SELECT * FROM approx_replacement_windows WHERE display_empty=1""")
+
+
 def compare(word, q, score):
     if q is None:
         return 'vacant with local result' if word else 'vacant'

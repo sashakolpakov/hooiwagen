@@ -317,7 +317,7 @@ PRAGMA user_version = 1;
 def make_database(home,rows,events,postings,captures,review,project_entrants):
     from credited_review import build, write_credited_archive
     from exact_length_ties import add_witnesses, slot_csv
-    from hall_assessment import add_assessment, csv_report, summary_report
+    from hall_assessment import add_approx_replacement_windows, add_assessment, csv_report, summary_report
     from strict_campaign import add_strict_campaign
     from submission_comments import add_submission_comments
     from reader_intake import add_reader_intake
@@ -376,6 +376,7 @@ def make_database(home,rows,events,postings,captures,review,project_entrants):
             credits = classify_entries(home, rows=rows, db=db)
             native = method_candidates(home, credits, db=db)
             add_strict_campaign(db, home, rows)
+            add_approx_replacement_windows(db)
             add_submission_comments(db, home, rows)
             db.row_factory = None
             add_local_standings(db, review, credited_manifest['entries'], credits, native, project_entrants)
@@ -388,6 +389,7 @@ def make_database(home,rows,events,postings,captures,review,project_entrants):
             method_entries = csv_report(db, 'hooiwagen_entries', 'rank DESC,hall')
             strict_entries = csv_report(db, 'strict_submission_comments', 'rank DESC,hall')
             cutoff_comments = csv_report(db, 'certified_cutoff_comments', 'rank,idx,seed,hall')
+            replacement_obstructions = csv_report(db, 'approx_replacement_obstructions', 'rank,idx,seed')
             db.execute("""CREATE VIEW dimension_campaign_standings AS
                 WITH attempts AS (
                     SELECT rank, count(*) AS measured_trials
@@ -426,6 +428,7 @@ def make_database(home,rows,events,postings,captures,review,project_entrants):
         atomic(home/'HOOIWAGEN-ENTRIES.csv', method_entries)
         atomic(home/'STRICT-CAMPAIGN.csv', strict_entries)
         atomic(home/'CERTIFIED-CUTOFF-COMMENTS.csv', cutoff_comments)
+        atomic(home/'APPROX-REPLACEMENT-OBSTRUCTIONS.csv', replacement_obstructions)
         write_method_credit(home, credits)
         write_credited_archive(home, credited_files)
         atomic(home/'HALL-DIMENSIONS.csv', dimensions)

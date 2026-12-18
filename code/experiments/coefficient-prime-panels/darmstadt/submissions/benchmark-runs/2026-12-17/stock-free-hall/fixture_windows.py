@@ -13,16 +13,14 @@ from zipfile import ZipFile
 
 HALL = Path(__file__).resolve().parents[3]
 sys.path.insert(0, str(HALL))
-from hall_assessment import HALLS, svp_limit
+from hall_assessment import HALLS, strict_display_cap, svp_limit
 from verification import integer_root
 
 
 def ceiling(leader_q, leader_score, eligible):
     if leader_q is None:
         return eligible
-    score = int(leader_score)
-    # The greatest integer q that rounds to a length below score is s(s-1).
-    return min(eligible, int(leader_q) - 1, score * (score - 1))
+    return min(eligible, int(leader_q) - 1, strict_display_cap(int(leader_score)))
 
 
 def fixture_determinant(fixture, expected_sha):

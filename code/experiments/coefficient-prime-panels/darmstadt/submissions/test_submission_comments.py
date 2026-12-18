@@ -5,10 +5,40 @@ import tempfile
 import unittest
 
 from certified_minima import SCHEMA
+from hall_assessment import add_approx_replacement_windows, strict_display_cap
 from submission_comments import REPOSITORY, add_submission_comments
 
 
 class SubmissionCommentsTest(unittest.TestCase):
+    def test_approx_replacement_windows_preserve_same_display_improvements(self):
+        with closing(sqlite3.connect(':memory:')) as db:
+            db.executescript("""
+                CREATE TABLE inputs(hnf_sha TEXT PRIMARY KEY,rank,idx,seed);
+                INSERT INTO inputs VALUES('blocked',84,129,6),('open',84,258,29),
+                    ('display-tied',66,67,18),('boundary',66,67,19),('vacancy',80,165,0);
+                CREATE TABLE hall_cutoffs(hnf_sha,svp_q_max,approx_q_max);
+                INSERT INTO hall_cutoffs VALUES('blocked','6067784','7388531628'),
+                    ('open','5982076','7286000000'),('display-tied','4829760','5000000000'),
+                    ('boundary','4831394','6000000000'),('vacancy','5200000','7100000000');
+                CREATE TABLE strict_slot_status(hall,rank,public_q,public_score);
+                INSERT INTO strict_slot_status VALUES('Approx-SVP',84,'6053261',2460),
+                    ('Approx-SVP',66,'4831396',2198),('Approx-SVP',80,NULL,NULL);
+            """)
+            add_approx_replacement_windows(db)
+            rows = {name: tuple(values) for name,*values in db.execute("""
+                SELECT hnf_sha,minimum_q,exact_max_q,display_max_q,exact_empty,display_empty
+                FROM approx_replacement_windows
+            """)}
+            self.assertEqual(strict_display_cap(2460), 6049140)
+            self.assertEqual(rows, {
+                'blocked': ('6067785','6053260','6049140',1,1),
+                'open': ('5982077','6053260','6049140',0,0),
+                'display-tied': ('4829761','4831395','4829006',0,1),
+                'boundary': ('4831395','4831395','4829006',0,1),
+                'vacancy': ('5200001','7100000000','7100000000',0,0),
+            })
+            self.assertEqual(db.execute('SELECT count(*) FROM approx_replacement_obstructions').fetchone(), (3,))
+
     def test_timing_and_cutoff_comments_follow_the_verified_original_input(self):
         with tempfile.TemporaryDirectory() as folder, closing(sqlite3.connect(':memory:')) as db:
             home = Path(folder)
