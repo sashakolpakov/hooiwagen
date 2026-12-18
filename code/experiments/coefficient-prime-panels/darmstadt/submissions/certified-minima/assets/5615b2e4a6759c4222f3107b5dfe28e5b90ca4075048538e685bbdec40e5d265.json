@@ -1,0 +1,96 @@
+{
+  "source_commit": "e31a9ace2e7bc9f2b3c089507ec502b96c4684a8",
+  "sources": {
+    "submissions/benchmark-runs/2026-12-17/stock-free-hall/benchmark.py": "a0868b335e568ee259b5811ec064860163ee8473dc3c5e29eb0419c8232d2382",
+    "submissions/benchmark-runs/2026-12-17/stock-free-hall/gram_fast.cpp": "98e3075bb99c1c182ec529c27cf5ed00b15d565f425403915fcb6082efe9e341",
+    "submissions/benchmark-runs/2026-12-17/stock-free-hall/rank320-425-0-certified-head/observed_rect.cpp": "1e37692e62db0b5e4cef03fd86e89d27f3c0686e6c6c71c4adb47fd6819d0058",
+    "submissions/benchmark-runs/2026-12-17/stock-free-hall/rank320-425-0-certified-head/gram_rect.cpp": "52b27672c074a05cca4cbe33487f5ba26932a92982b685c1f5b108c0586bf45c",
+    "submissions/verification.py": "97aec51ac30a1660818b7c673b86da4d3845d22570d8cf9373ddd37fbb97a5c0",
+    "submissions/hall_assessment.py": "876b176c83d82e265e79b842f2424192a931f58b2728adee1598cdf6df68e57d",
+    "submissions/benchmark-runs/2026-12-17/stock-free-hall/sweep.py": "b2c2464be2e09cc322ce0f6b170e159110f087dd02329e96fd1a863aef8c8d9f"
+  },
+  "cases": [
+    {
+      "name": "56-87-104",
+      "rank": 56,
+      "index": 87,
+      "seed": 104,
+      "hnf_sha": "5e5e13fdf04d483715d988ae3989011f4e7987d461ebb86f7bceb6d5d3d1e307",
+      "targets": {
+        "svp": {
+          "prior_q": 3539441,
+          "prior_display": 1881,
+          "ceiling": 3536280
+        },
+        "approx": {
+          "prior_q": 4059165,
+          "prior_display": 2015,
+          "ceiling": 4058210
+        }
+      }
+    },
+    {
+      "name": "56-87-105",
+      "rank": 56,
+      "index": 87,
+      "seed": 105,
+      "hnf_sha": "f70ce2aa14690b293e8105eb1e2aea1b50a846075d6a0066d371c711a60a7821",
+      "targets": {
+        "svp": {
+          "prior_q": 3539441,
+          "prior_display": 1881,
+          "ceiling": 3536280
+        },
+        "approx": {
+          "prior_q": 4059165,
+          "prior_display": 2015,
+          "ceiling": 4058210
+        }
+      }
+    },
+    {
+      "name": "56-87-106",
+      "rank": 56,
+      "index": 87,
+      "seed": 106,
+      "hnf_sha": "f41777dae515c9101a4169bcb4607a5ef732ab63ce1a555a26a6d134fcced88c",
+      "targets": {
+        "svp": {
+          "prior_q": 3539441,
+          "prior_display": 1881,
+          "ceiling": 3536280
+        },
+        "approx": {
+          "prior_q": 4059165,
+          "prior_display": 2015,
+          "ceiling": 4058210
+        }
+      }
+    },
+    {
+      "name": "56-87-107",
+      "rank": 56,
+      "index": 87,
+      "seed": 107,
+      "hnf_sha": "2f5de4b67a81b8b745fcbbc23c880e1e4adca92f361646bdad1ba015736531c0",
+      "targets": {
+        "svp": {
+          "prior_q": 3539441,
+          "prior_display": 1881,
+          "ceiling": 3536280
+        },
+        "approx": {
+          "prior_q": 4059165,
+          "prior_display": 2015,
+          "ceiling": 4058210
+        }
+      }
+    }
+  ],
+  "captured": "2026-12-18T03:56:49.220647+00:00",
+  "registry_commit": "fd8c1be10b838527700bf0fdd42e01648315b897",
+  "selection": "Consecutive original organizer-generator seeds 104 through 107 at rank 56, index 87. Skip previously archived inputs. Freeze each hall against the better project selection or published dimension leader before running.",
+  "generator_sha256": "7db4981905dd25dc3e3508b449efeb3eca533ac869a870b07ee205d4662874a4",
+  "generator_url": "https://www.latticechallenge.org/ideallattice-challenge/download/generator.zip",
+  "skipped": []
+}
