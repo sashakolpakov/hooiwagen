@@ -2,7 +2,7 @@
 
 [End-to-end Hooiwagen queue](STRICT-CAMPAIGN.csv) · [Historical method comparisons](HOOIWAGEN-ENTRIES.csv) · [Whole-list assessment](WHOLE-LIST.md) · [Every posting](ALL-POSTINGS.csv) · [Vacancies and replacements](HALL-DIMENSIONS.csv)
 
-26108 distinct signed vectors on 1231 organizer inputs. 1880 public organizer posting observations across 5 archived snapshots. 0 manual submission status events recorded.
+26109 distinct signed vectors on 1231 organizer inputs. 1880 public organizer posting observations across 5 archived snapshots. 0 manual submission status events recorded.
 
 ## End-to-end Hooiwagen Approx-SVP package
 
@@ -71,7 +71,7 @@
 
 ## Historical entries with designated halls
 
-19640 signed entries with a target hall and source attribution.
+19641 signed entries with a target hall and source attribution.
 
 | Target hall | Rank | Index | Seed | Squared length | Attribution | Signed vector |
 |---|---:|---:|---:|---:|---|---|
@@ -19164,7 +19164,8 @@
 | SVP | 54 | 81 | 17 | 3,867,655 | Hooiwagen [Source](https://github.com/sashakolpakov/hooiwagen) | [Vector](vectors/81-17/3867655-f7ad3059a1a8a34b.txt) |
 | SVP | 54 | 81 | 17 | 3,867,655 | Hooiwagen [Source](https://github.com/sashakolpakov/hooiwagen) | [Vector](vectors/81-17/3867655-14985a5e4057a392.txt) |
 | SVP | 54 | 81 | 17 | 3,872,023 | Hooiwagen [Source](https://github.com/sashakolpakov/hooiwagen) | [Vector](vectors/81-17/3872023-10f25b10ad2cce19.txt) |
-| SVP | 54 | 81 | 18 | 3,893,493 | Hooiwagen [Source](https://www.latticechallenge.org/ideallattice-challenge/generator.php) | [Vector](vectors/81-18/3893493-1552a3237f978034.txt) |
+| SVP | 54 | 81 | 18 | 3,893,493 | Hooiwagen [Source](https://github.com/sashakolpakov/hooiwagen) / Hooiwagen [Source](https://www.latticechallenge.org/ideallattice-challenge/generator.php) | [Vector](vectors/81-18/3893493-1552a3237f978034.txt) |
+| SVP | 54 | 81 | 18 | 3,893,493 | Hooiwagen [Source](https://github.com/sashakolpakov/hooiwagen) | [Vector](vectors/81-18/3893493-ce924c0214156e8f.txt) |
 | SVP | 54 | 81 | 34 | 3,812,009 | Hooiwagen [Source](https://github.com/sashakolpakov/hooiwagen) | [Vector](vectors/81-34/3812009-341c204308eebddb.txt) |
 | SVP | 54 | 81 | 34 | 3,874,505 | Hooiwagen [Source](https://github.com/sashakolpakov/hooiwagen) | [Vector](vectors/81-34/3874505-90eab0f1bf4d292f.txt) |
 | SVP | 54 | 81 | 34 | 3,875,445 | Hooiwagen [Source](https://github.com/sashakolpakov/hooiwagen) | [Vector](vectors/81-34/3875445-386f3ae3dbb71ba5.txt) |
@@ -19855,7 +19856,7 @@ The shortest archived vector can be a credited reference or an above-cutoff rese
 | 54 | 81 | 15 | 21 | [3,766,478](vectors/81-15/3766478-caeacc7171a55bac.txt) | [4,048,802](vectors/81-15/4048802-d4b1f7705bcde0c7.txt) |
 | 54 | 81 | 16 | 19 | [3,715,649](vectors/81-16/3715649-f87ca3d559971d53.txt) | [3,981,476](vectors/81-16/3981476-d5b30b832c92aa68.txt) |
 | 54 | 81 | 17 | 151 | [3,867,655](vectors/81-17/3867655-f7ad3059a1a8a34b.txt) | — |
-| 54 | 81 | 18 | 1 | [3,893,493](vectors/81-18/3893493-1552a3237f978034.txt) | — |
+| 54 | 81 | 18 | 2 | [3,893,493](vectors/81-18/3893493-1552a3237f978034.txt) | — |
 | 54 | 81 | 32 | 25 | [4,170,954](vectors/81-32/4170954-2466ea2a8d35961b.txt) | [4,170,954](vectors/81-32/4170954-2466ea2a8d35961b.txt) |
 | 54 | 81 | 33 | 18 | [4,124,125](vectors/81-33/4124125-68de689043391135.txt) | [4,124,125](vectors/81-33/4124125-68de689043391135.txt) |
 | 54 | 81 | 34 | 28 | [3,812,009](vectors/81-34/3812009-341c204308eebddb.txt) | — |
