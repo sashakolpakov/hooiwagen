@@ -2854,6 +2854,34 @@ on the same full basis. The current stricter target is
 5,786,430. The full shortest-vector problem remains open.
 [Original frame, tail certificate and exact readback](../../../evidence/c809f2a093ea59684afea73d62846ea72b30cdf659c4690fb7ea9d7c36b45760.gz)
 
+The same rank-88 frame then closed exactly four
+nonzero tail coefficients through 5,849,142. Independent
+ellipsoid and coordinate-box counts agreed on 592,466
+opposite-pair labels. The earlier row-50 search covered
+12,058 labels. The native run exhausted the remaining
+580,408 in 115,721,324 visits and 22.55 CPU seconds,
+with zero leaves. Exact look-ahead pricing took 162.39
+CPU seconds before the native run. Every original word
+that could replace the current leader therefore uses
+at least five tail coefficients in every signed phase
+on this basis.
+[Four-coordinate certificate and measured costs](../../../evidence/26e3dd1cc6e2f5e3b30b32c7824bb0ad84c3eac9ed896e982a9446b7ea897805.gz)
+
+At the current squared target 5,786,430, fraction-free
+elimination on five-coordinate minors of a certified
+Schur lower form priced all 1,370,754 coordinate sets.
+It found 3,653,203 sign-canonical candidate tails and
+completed pricing in 18.52 CPU seconds. For comparison,
+a direct support-constrained triangle price reached
+800 million nodes before finishing. The combined new
+price and exact 42-head search closed in 45.13 CPU seconds,
+including 423,742,870 head visits, with zero leaves.
+An independent rational Schur check verified both lower
+forms in the same original frame. Every vector through
+the current target uses at least six tail coefficients
+in each signed phase. The ambient minimum remains open.
+[Verified five-coordinate exclusion and benchmark timings](../../../evidence/227ef3d2b485a3242c753a071f5f72e58be36cecd37b66ecbe16922cc01c29b2.gz)
+
 On 80 / 164 / 39, the signed SVP result reached
 5,082,523 against the strict dimension target
 4,961,756. The rotation-invariant lower bound excludes
@@ -2863,6 +2891,31 @@ repair cosets with at most two changed exterior
 coefficients. It visited 9,714,354 native nodes in
 231.91 CPU seconds and returned no new leaf.
 [Exact repair and phase scope](../../../evidence/a1cbebb747baca11bb4d7d6f264462a4b8c825e1f3aa4dc4c794381329cd903c.gz)
+
+Widening that repair to 54 head rows reused all 3,146
+previous empty cosets and removed the known donor class.
+The certified integer lower form retained 99.5% of the
+exact Gram–Schmidt weights. The native worker closed all
+194,963 new tails in 113,681,006 visits and 10.31 CPU
+seconds with zero leaves. Completed pricing and independent
+replay are charged separately. The exclusion covers the
+prescribed repair family on seed 39.
+[Verified widening, budget and previous closure](../../../evidence/8b922e11ba22d8796267db9a1d8aab672cd01b5f1d6551e52e993bd888f38242.gz)
+
+On vacant rank 820, conductor 913, seed zero, six
+exact descending size-reduction blocks resolved the
+bit-499 arithmetic guard. The worker accepted a new
+shift-421 checkpoint in 47.29 CPU seconds. A single
+unchanged native pass then accepted bit 500, with exact
+replay included in 21.76 CPU seconds. Eight further
+standard passes reached shift 412 in 72.61 CPU seconds.
+Each checkpoint passed the 500-row original HNF check.
+The smallest squared basis row fell from 907 to 898 bits
+over the eight-pass run. This is verified preparation,
+with no physical search or qualifying word.
+[Guard closure](../../../evidence/4ca4b4c5cd9bfad98db74f8bfb8f8990d97630d4971c8e6799a43d0a504e9210.gz)
+· [One standard pass](../../../evidence/6792091a866816cf793674e8129c7e3c8ab3895faf603b2b3eeb0dec1babc170.gz)
+· [Eight standard passes](../../../evidence/40aa4cf2de58c7c84a6b32f2ca96b9ef701c37b50155d28584df5ab62833e9a0.gz)
 
 On 110 / 121 / 1, subtracting the eleven
 residue-class means gives an integral embedding
