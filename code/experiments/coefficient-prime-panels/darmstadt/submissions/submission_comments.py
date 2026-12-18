@@ -65,15 +65,16 @@ def add_cutoff_comments(db, home):
             for hall, bound in zip(('SVP', 'Approx-SVP'), bounds, strict=True):
                 if low <= bound:
                     continue
+                gap = low - bound
                 note = (
                     f"On {input_kind} index {index}, seed {seed}, the certified shortest squared norm "
-                    f"is {low:,}. The organizer {hall} squared cutoff is {bound:,}, so no vector "
-                    f"on this input can qualify for {hall}."
+                    f"is {low:,}. The organizer {hall} squared cutoff is {bound:,}, which is "
+                    f"{gap:,} below the minimum. No vector on this input can qualify for {hall}."
                 )
                 if certificate is None:
                     raise ValueError(f"Certified minimum {sha} has no proof record")
                 db.execute('INSERT INTO certified_cutoff_comments VALUES(?,?,?,?,?,?,?,?,?,?,?,?)',
-                           (sha,hall,rank,index,seed,scope,str(bound),str(low),str(low-bound),certificate,
+                           (sha,hall,rank,index,seed,scope,str(bound),str(low),str(gap),certificate,
                             PROOF_ARCHIVE,f"{note} Proof archive {PROOF_ARCHIVE}"))
                 comments.setdefault(sha, []).append(note)
     return comments

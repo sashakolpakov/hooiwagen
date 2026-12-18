@@ -2429,6 +2429,15 @@ seconds. The only leaf was zero. The measured visit
 count was within 0.002% of the forecast.
 [Frozen selection, signed readback and measured work](../../../evidence/1151ad99c920de3b882cc9aa9022967ffbbb4e198bc026bba3040c8efba912cc.gz)
 
+The rank-62 and rank-63 extensions each inherited
+the previous section at coefficient zero and closed
+three new positive strata. Their measured costs were
+709,381,978 and 1,241,731,729 visits in 26.83 and
+48.10 CPU seconds. The forecasts were 709,383,719
+and 1,241,640,222 visits. Both named sections are
+empty through the strict target.
+[Rank-62 receipt](../../../evidence/0c41fb9529025f24f56d92fdc10dd3c7cf7cb38024300ccb7a9bff1c97b6e1f7.gz) · [Rank-63 receipt](../../../evidence/05f2de5e8ad843cc4e174e86264ea1485373d4f120ca04a3cb416f49988c3d0c.gz)
+
 The next 84 / 258 roster selected eight distinct
 moduli from 48 fresh seed labels and completed all
 80 scheduled tours in 707.71 summed CPU seconds.
@@ -2458,6 +2467,31 @@ Seed 19 returned the next shortest Approx-band observation,
 with squared norm 6,956,974. Seed 28 was the sole replacement
 in this modulus-selected roster of eight inputs.
 [Completed roster and independent replay](../../../evidence/5931391316f93e78df8a9b9193bfe2b48ca967388208d9f8157630b0fa22794f.gz)
+
+The completed 42-row centered search on that paid
+seed-28 frame covered 3,994 exact affine tail
+signatures through the strict SVP target 5,849,142.
+The prescribed family came from the retained
+donors and the sparse tail screen. It used
+2,266,375 native visits in 38.69 CPU seconds and
+returned no nonzero leaf.
+[Exact finite region and timing](../../../evidence/6c0d40063267900994558b8d89317e0c6f01fb321cea31ca92b04371da72c217.gz)
+
+The first 50-row continuation closed 34 selected
+affine signatures at the same target. It skipped
+683 already-closed 42-row subtrees by exact tail
+equality. The new work comprised 7,538,071 visits
+in 136.42 CPU seconds and returned no nonzero leaf.
+[Disjoint continuation and timing](../../../evidence/2f32b15f9377375ceea79f4a73705f2dd69810b60c2576791443a5d3cedb2658.gz)
+
+The second continuation closed the remaining 3,408
+affine signatures. It used 4,751,129 new visits in
+114.09 CPU seconds after skipping 1,621 further
+42-row subtrees. The two continuations exhausted
+the 3,442 affine signatures at the strict SVP target
+using 12,289,200 new visits. The 50-row sparse-only
+labels are outside this closure.
+[Remainder and partition verification](../../../evidence/a04c10ae479a2f60e9f246a3befb6bb7031c86fa54ab7b30dd387a980ad0cd92.gz)
 
 ### Limits of the subfield transfers
 
@@ -2490,3 +2524,49 @@ CPU seconds. The signed return remains 161.28 times
 the cutoff, despite the existence guarantee in the
 same section.
 [Section certificate, exact lift and signed return](../../../evidence/7f85a05e3df95029d9b4c7fd61587258e2b19d7873b09900c43edb93db67da4f.gz)
+
+On 448 / 565 / 0 a rank-320 quartic section has
+an exact existence bound of 10,598,476,658 through
+the organizer Approx cutoff 210,287,901,037. The
+exact carry used 201.75 CPU seconds and preserved
+all 320 directions. The completed physical widths
+used 148.80 CPU seconds and returned a signed
+squared norm of 13,503,788,909,563, 64.22 times
+the cutoff. The carried order also had larger exact
+tail Gram products than sorting by shortest literal
+length or best phase at every tested depth from
+16 through 128. The timed search used the carried order.
+[Exact covolume, pivot comparison and signed readback](../../../evidence/c3b92675447a372c3138534aad713f60b4d0c3e5daae696bb9d6b6d37bd421.gz)
+
+On 92 / 188 / 0, a verified width-66 frame
+supplied the exact full basis for three
+further parity-centered widths. The run completed
+148,020,870 projected visits in 129.58 CPU seconds
+and retained the existing squared norm 8,077,049.
+The exact parity projection puts every phase of
+every retained donor at squared norm at least
+7,868,786, above the strict Approx target 6,747,006.
+[Phase-invariant price and native readback](../../../evidence/a8b0156b945a9798aa01db5afd6b195c441e7ac708aae4a9eed5c022d9e05fb5.gz)
+
+On 96 / 288 / 160, the degree-two Eisenstein
+projection measures half the mean physical squared
+norm over the 144 phases. Each packet contributes one
+of \(a^2+b^2\), \(b^2+(a+b)^2\), and \((a+b)^2+a^2\)
+in equal proportions. The hall score uses the shortest
+phase. The projected search completed eight tours with
+221,340,201 visits. Its best signed squared norm was
+9,532,617, compared with 8,515,007 from the earlier
+physical search on the same input. The earlier
+vector also had a smaller projected norm.
+[Exact packet map, measured search and signed replay](../../../evidence/be3ec819ee5700bf4e865812b8951ac2e859b718f73ad7dcd378e963e880cda2.gz)
+
+On 204 / 618 / 0, exact phase scoring of the paid
+width-78 frames found a shorter representative with
+a coefficient of minus one on an existing row. Its
+replacement and reorder preserved determinant
+\(P\) and all original membership checks. The signed
+grade improved from 232,180,997 to 231,454,037 in
+8.84 preparation CPU seconds. The subsequent
+175.70-CPU-second warm run retained that word.
+The strict Approx target is 129,834,630.
+[Verified phase exchange, signed vector and timing](../../../evidence/718da2d585f1a2f8a6bf8c75022229a5a1305f7f137e125d8f0a350923c35da4.gz)

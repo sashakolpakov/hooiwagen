@@ -58,6 +58,8 @@ class SubmissionCommentsTest(unittest.TestCase):
             self.assertIn('12.25 CPU seconds and 18.75 seconds elapsed', notes['opening'])
             self.assertIn('Cold preparation and exact search.', notes['opening'])
             self.assertIn('seed 0, the certified shortest squared norm is 9', notes['opening'])
+            self.assertIn('which is 1 below the minimum', notes['opening'])
+            self.assertIn('No vector on this input can qualify for SVP.', notes['opening'])
             self.assertNotIn('99 CPU seconds', notes['opening'])
             self.assertEqual(notes['other'],f'Reviewed timing took 2.40 CPU seconds. Hooiwagen repository {REPOSITORY}')
             self.assertEqual(db.execute("""SELECT submission_timing_sha FROM strict_submission_comments
