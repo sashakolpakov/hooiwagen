@@ -310,11 +310,11 @@ Rank 294 — rank-294_index-686_seed-0.txt
 Organizer status: No matched posting recorded
 Action: Check the live table before using this file.
 Index: 686    Random Seed: 0
-Squared norm: 19600523435    Squared Approx cutoff: 90415920619    Length: 140001.869
+Squared norm: 11375969094    Squared Approx cutoff: 90415920619    Length: 106658.188
 Uses the structure of ideal lattices: yes
 Method: Published Hooiwagen physical benchmark on the original organizer HNF.
 Attribution: Hooiwagen
-Organizer note: Original HNF, support 294. Total 481.303 process CPU and 485.893 wall seconds, shared compile separate. Squared norm 19600523435. Hooiwagen repository https://github.com/sashakolpakov/hooiwagen
+Organizer note: Original HNF, support 294. Total 679.961 process CPU and 678.215 wall seconds, shared compile separate. Squared norm 11375969094. Hooiwagen repository https://github.com/sashakolpakov/hooiwagen
 Reference: https://www.latticechallenge.org/ideallattice-challenge/download/ideallatticedim294.zip
 
 Rank 292 — rank-292_index-586_seed-0.txt

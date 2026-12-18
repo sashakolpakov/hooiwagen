@@ -3252,3 +3252,59 @@ for both runs. The original HNF and all signed grades were
 verified on their actual frames.
 [Full-rank carry and readout](../../../evidence/77fd64e938370e50f8ec3ba87a96017a57affda2b37063e56ff9895472051c87.gz)
 · [Three complete matched tours and input range readback](../../../evidence/30a7661666a521a0a5db9067a035ff216fc0c78dee16219dba698b87075a0dd7.gz).
+
+## Fixed suffixes, finite phase screens, and basis completion
+
+The rank-78 search at index 79, seed 20, closed 55
+sign-canonical suffix classes. It allowed the first 52
+basis coefficients to vary freely and at most one nonzero
+suffix coefficient of arbitrary magnitude. The only nonzero
+leaf yielded the posted Pieske orbit at squared norm
+4,865,024 after phase readback. The exact target
+4,865,023 included potential same-display improvements.
+The 32,944,186 visits took 1.86 native CPU seconds after
+7.04 CPU seconds of exact preflight.
+[Closed suffix classes and original signed readback](../../../evidence/f174b01251604b9cb95828f4c5ea062253a89b68a1960eba5261d1d0b589d41b.gz).
+
+At rank 80, index 164, seed 39, a 50-row free head
+closed 81 new donor-tail classes through the strict
+display cap 4,961,756 in 4,460,636 visits and 0.34
+native CPU seconds. At rank 84, index 258, seed 29,
+sixteen selected affine fibers outside the previously
+checked rank-67 section closed through the Approx
+replacement band of 5,982,077–6,049,140. The latter
+readout took 7.70 CPU seconds, including 1.25 CPU
+seconds for 20,173,824 native visits, after 58.35 CPU
+seconds of successful preflight. Both original lattices
+still have unsearched suffixes.
+[Rank-80 donor tails](../../../evidence/0b653de83af3c4b9bc4547bb219160d90ccb1e2086bfc31b370b784e684b28fb.gz)
+· [Rank-84 affine readout](../../../evidence/02fd2bd8021ee3a07a5883fef8bd72270b1db35b8933dc03e7f1f6b57e84aeb9.gz).
+
+Four finite cyclotomic multiplication and exact-division
+screens checked 2,303,112 physical phase grades on the
+rank-80, 84, 460 and 476 originals. We tested differences
+and geometric sums of powers of the cyclotomic generator,
+as well as sums of two powers on the odd conductors.
+The prior signed grade remained best on each fixture.
+[Rank 80](../../../evidence/75e7a50259a8ba54ca6033bbd3b9a3af1ed0ddf5b4bed7baa9aa031296c82847.gz)
+· [Rank 84](../../../evidence/59c2c227f507f4db203b0588731ec23c350c5eddccc17c2dc0ad9625e4c0e7f2.gz)
+· [Rank 460](../../../evidence/b704eeba5474c0c18f7bb9f6a5aa3188d12e1dc1273ed8e19aa5c8c0c37a60c2.gz)
+· [Rank 476](../../../evidence/e8df7c0ea2fb9fee72de10927de0658554c622936a9fe59f7f711dc66bd15dd8.gz).
+
+At rank 480, index 723, seed 0, the complete 348-row
+Eisenstein coordinate section has a certified nonzero
+occupancy ceiling of 8,601,442,287 in squared norm.
+The completed widths 46, 60 and 74 produced
+18,878,851,019,133 in 569.89 cumulative acquisition
+CPU seconds, above the Approx cutoff of 241,002,370,089.
+The transient improved the best starting row by 8.12%.
+The single pivots and tested paid-row pairs yielded no
+unit minor. The subsequent exact search of 38,632
+coprime coefficient pairs gave determinant-preserving
+Bézout completions. With the transient first and
+companion last, the best increased the normalized
+leading-78 squared scale by 2.75%, above the 1% limit
+set for launching width 86.
+[Complete physical trial](../../../evidence/332a5e1bcd82f0193277ac49dd3d013f97fa43021ffffb2ace429fad4c4b123f.gz)
+· [Unit-pivot gate](../../../evidence/12e7758f0a8fecead95fa1afd84c08d3ca60bbd48f0df0b88be63e17df948d8c.gz)
+· [Exact Bézout completion gate](../../../evidence/4465dfe9cf89df0d3e0a930b5215e186bd209e825ffe2ddde18a916b08747b0f.gz).
