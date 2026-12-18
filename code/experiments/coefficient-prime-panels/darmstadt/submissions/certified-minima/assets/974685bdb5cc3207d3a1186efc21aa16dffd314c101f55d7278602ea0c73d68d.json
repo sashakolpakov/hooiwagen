@@ -1,0 +1,366 @@
+{
+  "rank": 52,
+  "index": 53,
+  "seed": 38,
+  "input_sha256": "0f7991b361f3aef711e502de8ce8ca4050b76ac2126d3a39fa896590f23f632d",
+  "platform": {
+    "system": "Linux",
+    "machine": "x86_64"
+  },
+  "hall": "both",
+  "organizer_svp_q_max": 3874648,
+  "organizer_approx_q_max": 2829548891,
+  "support": 52,
+  "metric": "physical",
+  "budget_seconds": 600.0,
+  "widths": [
+    30,
+    42,
+    52,
+    64,
+    80,
+    92
+  ],
+  "tours": 3,
+  "nodes_per_window": 2500000,
+  "basis_source": "cold HNF",
+  "compiler": [],
+  "preparation": [
+    {
+      "bits": 25,
+      "status": 0,
+      "cpu": 0.005462553000000009,
+      "wall": 0.009124988006078638,
+      "diagnostic": "complete swaps 233, reductions 1216"
+    },
+    {
+      "bits": 50,
+      "status": 0,
+      "cpu": 0.004728191999999992,
+      "wall": 0.004383118997793645,
+      "diagnostic": "complete swaps 456, reductions 2363"
+    },
+    {
+      "bits": 75,
+      "status": 0,
+      "cpu": 0.005609900000000001,
+      "wall": 0.0072470689920010045,
+      "diagnostic": "complete swaps 485, reductions 2621"
+    },
+    {
+      "bits": 100,
+      "status": 0,
+      "cpu": 0.006199725000000017,
+      "wall": 0.005853738999576308,
+      "diagnostic": "complete swaps 822, reductions 4684"
+    },
+    {
+      "bits": 125,
+      "status": 0,
+      "cpu": 0.006207492000000009,
+      "wall": 0.0058700589870568365,
+      "diagnostic": "complete swaps 994, reductions 5478"
+    },
+    {
+      "bits": 150,
+      "status": 0,
+      "cpu": 0.006181259999999994,
+      "wall": 0.0068332890077726915,
+      "diagnostic": "complete swaps 829, reductions 5304"
+    },
+    {
+      "bits": 175,
+      "status": 0,
+      "cpu": 0.007528334000000025,
+      "wall": 0.010196078990702517,
+      "diagnostic": "complete swaps 1270, reductions 8153"
+    },
+    {
+      "bits": 200,
+      "status": 0,
+      "cpu": 0.006346742999999988,
+      "wall": 0.009504168992862105,
+      "diagnostic": "complete swaps 766, reductions 5357"
+    },
+    {
+      "bits": 225,
+      "status": 0,
+      "cpu": 0.007593071999999951,
+      "wall": 0.008209207997424528,
+      "diagnostic": "complete swaps 1380, reductions 9903"
+    },
+    {
+      "bits": 250,
+      "status": 0,
+      "cpu": 0.006064858000000034,
+      "wall": 0.007515458986745216,
+      "diagnostic": "complete swaps 807, reductions 5439"
+    },
+    {
+      "bits": 275,
+      "status": 0,
+      "cpu": 0.007744784999999976,
+      "wall": 0.008379717997740954,
+      "diagnostic": "complete swaps 1294, reductions 8615"
+    },
+    {
+      "bits": 300,
+      "status": 0,
+      "cpu": 0.007211363999999998,
+      "wall": 0.009933979003108107,
+      "diagnostic": "complete swaps 1145, reductions 8101"
+    },
+    {
+      "bits": 325,
+      "status": 0,
+      "cpu": 0.0065684760000000175,
+      "wall": 0.013743698000325821,
+      "diagnostic": "complete swaps 955, reductions 5633"
+    },
+    {
+      "bits": 350,
+      "status": 0,
+      "cpu": 0.005983684999999989,
+      "wall": 0.007504198991227895,
+      "diagnostic": "complete swaps 833, reductions 4786"
+    },
+    {
+      "bits": 375,
+      "status": 0,
+      "cpu": 0.006927677999999993,
+      "wall": 0.006422678998205811,
+      "diagnostic": "complete swaps 858, reductions 6500"
+    },
+    {
+      "bits": 400,
+      "status": 0,
+      "cpu": 0.006824597999999987,
+      "wall": 0.009379019000334665,
+      "diagnostic": "complete swaps 979, reductions 6601"
+    },
+    {
+      "bits": 425,
+      "status": 0,
+      "cpu": 0.008802069999999995,
+      "wall": 0.01486616799957119,
+      "diagnostic": "complete swaps 1698, reductions 11453"
+    },
+    {
+      "bits": 450,
+      "status": 0,
+      "cpu": 0.007095521999999965,
+      "wall": 0.006687429005978629,
+      "diagnostic": "complete swaps 1056, reductions 7238"
+    },
+    {
+      "bits": 475,
+      "status": 0,
+      "cpu": 0.006098664000000031,
+      "wall": 0.009694877997389995,
+      "diagnostic": "complete swaps 787, reductions 5217"
+    },
+    {
+      "bits": 500,
+      "status": 0,
+      "cpu": 0.006343643999999982,
+      "wall": 0.00657868898997549,
+      "diagnostic": "complete swaps 665, reductions 4266"
+    },
+    {
+      "bits": 520,
+      "status": 0,
+      "cpu": 0.008108638999999973,
+      "wall": 0.011790998003561981,
+      "diagnostic": "complete swaps 1484, reductions 10413"
+    }
+  ],
+  "stages": [],
+  "qualifier": null,
+  "targets": {
+    "svp": [
+      0,
+      3152400
+    ],
+    "approx": [
+      3874648,
+      3800550
+    ]
+  },
+  "source_sha256": {
+    "gram_fast.cpp": "98e3075bb99c1c182ec529c27cf5ed00b15d565f425403915fcb6082efe9e341",
+    "observed_rect.cpp": "1e37692e62db0b5e4cef03fd86e89d27f3c0686e6c6c71c4adb47fd6819d0058",
+    "gram_rect.cpp": "52b27672c074a05cca4cbe33487f5ba26932a92982b685c1f5b108c0586bf45c"
+  },
+  "shared_build_sha256": "c34a181daf1d3939b698b7c3463dcf1290883dffbc3e9eb99a4d2cc5bc251f29",
+  "preparation_cpu": 0.18064420199999998,
+  "preparation_wall": 0.221319535994553,
+  "initial_basis_sha256": "71f178f036ee8165ca56d636509dafd7e147cccbb6e27ef4c644d5cd85b5970f",
+  "halls": {
+    "svp": {
+      "target": [
+        0,
+        3152400
+      ],
+      "stages": [
+        {
+          "width": 30,
+          "status": 0,
+          "cpu": 0.03882040499999995,
+          "wall": 0.04069364399765618,
+          "parameters": [
+            52,
+            52,
+            995,
+            1000,
+            0,
+            30,
+            3,
+            2500000,
+            0,
+            3152400,
+            53
+          ],
+          "input_sha256": "63e9baa60b631d29912d91746281c8b3bb05909e2bd3e97d38dade106e5146e5",
+          "trace_sha256": "c823a92caaf5ccd1f3ac47a5e2430487860cbfa663c379eefa6703d45e0f429d",
+          "events": 10,
+          "terminal_basis_sha256": "b674b13261d40416ae7e1ea9b6d8d5a49ca79ade912e552054e57dfa698d74ea",
+          "verification_and_phase_cpu": 0.0047525320000000315,
+          "verification_and_phase_wall": 0.006757619004929438
+        },
+        {
+          "width": 42,
+          "status": 0,
+          "cpu": 0.036919778000000014,
+          "wall": 0.048989452989189886,
+          "parameters": [
+            52,
+            52,
+            995,
+            1000,
+            0,
+            42,
+            3,
+            2500000,
+            0,
+            3152400,
+            53
+          ],
+          "input_sha256": "98236d741c4b0afe287b6cad9e9e9b6bfea53f4a68175b09d2ee5e21ff70efb9",
+          "trace_sha256": "2794a9a8071f19661d79d467ec92c1b9732c859aee55514618fd26b7ff871fbe",
+          "events": 2,
+          "terminal_basis_sha256": "4171bc4b44329fe01c98776244aa6336626941d76087dbc7fd47a07c7ef2915e",
+          "verification_and_phase_cpu": 0.004526554999999988,
+          "verification_and_phase_wall": 0.007525688997702673
+        },
+        {
+          "width": 52,
+          "status": 0,
+          "cpu": 0.034965718000000034,
+          "wall": 0.048808701991220005,
+          "parameters": [
+            52,
+            52,
+            995,
+            1000,
+            0,
+            52,
+            3,
+            2500000,
+            0,
+            3152400,
+            53
+          ],
+          "input_sha256": "54c14090bbe0bdff242492128e0576e377e7634dfd201604b80a5be7bb284572",
+          "trace_sha256": "3034c84bb5d70c3bca4cb9ea789ad1cb9962bd150475619ec85f0a4beba3aac3",
+          "events": 1,
+          "terminal_basis_sha256": "590aeab8ba1e6d97e5edb2310c2fa522d8021f862964203d9fb502b465274a84",
+          "verification_and_phase_cpu": 0.004387715000000014,
+          "verification_and_phase_wall": 0.005396089007263072
+        }
+      ],
+      "qualifier": null,
+      "best_native": {
+        "q": 3747307,
+        "t0": -306,
+        "word": [
+          636,
+          -128,
+          70,
+          -208,
+          161,
+          -326,
+          44,
+          -45,
+          65,
+          40,
+          49,
+          -140,
+          106,
+          75,
+          478,
+          -560,
+          43,
+          -405,
+          -191,
+          -213,
+          -20,
+          -74,
+          350,
+          162,
+          -152,
+          267,
+          238,
+          -401,
+          -130,
+          328,
+          76,
+          -97,
+          657,
+          -38,
+          -112,
+          182,
+          39,
+          -128,
+          357,
+          -254,
+          104,
+          -23,
+          -199,
+          -239,
+          -155,
+          429,
+          -313,
+          -194,
+          482,
+          507,
+          85,
+          -254
+        ],
+        "cpu": 0.029248,
+        "wall": 0.0268294,
+        "row": 47,
+        "rotation": 0,
+        "tour": 2,
+        "window": 18,
+        "kind": "physical"
+      },
+      "outcome": "completed finite schedule",
+      "total_cpu": 0.12812789399999996,
+      "total_wall": 0.16193406500678975
+    },
+    "approx": {
+      "target": [
+        3874648,
+        3800550
+      ],
+      "stages": [],
+      "qualifier": null,
+      "outcome": "empty requested norm band",
+      "total_cpu": 8.950899999998763e-05,
+      "total_wall": 9.166999370791018e-05
+    }
+  },
+  "outcome": "see individual hall outcomes",
+  "total_cpu": 0.311915218,
+  "total_wall": 0.38639516101102345
+}
