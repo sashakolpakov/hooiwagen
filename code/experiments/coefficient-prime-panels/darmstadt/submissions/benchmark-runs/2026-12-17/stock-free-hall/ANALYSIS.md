@@ -3002,6 +3002,25 @@ checked only the three new positive strata, reusing the
 complete rank-65 proof when the added coefficient is zero.
 [Rank 66 extension](../../../evidence/b5cdb7f71fb19caa1b4121b55ab1ecae44187b4b7cea91f2441ba5eca7280ec0.gz)
 
+The same selection rule extended the original rank-84
+section to rank 67. The forecast was 9,526,399,420 visits.
+The three new strata closed in 9,531,122,165 visits and
+377.56 CPU seconds, with no nonzero word through 6,049,140.
+[Rank 67 extension](../../../evidence/490c96eeb544086c46955d6215f60b9105fa39bbce77982f45692b976c4625a0.gz)
+
+The separate original 64 / 160 / 4 proof closed the entire
+organizer lattice through squared norm 3,899,973. It
+reconstructed exactly the two signs of the Hall witness.
+Four disjoint resumable antipodal cursor intervals
+exhausted 94,717,277,735 nodes. An independent verifier
+checked all 54 cursor receipts, the determinant-P basis,
+positive lower form, and both shortest signs against the
+original HNF. The four workers used 5,332.73 summed native
+CPU seconds in 1,446.80 supervisor wall seconds across two
+windows. The prior 20-billion-node guard contributes zero
+coverage to the completed proof.
+[Full original certificate](../../../certified-minima/assets/4a4dc8467a80f8c76c17db412155b36f47ffcc720328995ebdf74e1db6e4c3e0.json)
+
 At rank 78, eight fresh conductor-79 inputs received the
 same stock-free width-40 and width-52 screen. Within this
 screened group, the determinant scale `P^(2/78)` varied by
