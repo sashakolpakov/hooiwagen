@@ -2438,6 +2438,16 @@ and 1,241,640,222 visits. Both named sections are
 empty through the strict target.
 [Rank-62 receipt](../../../evidence/0c41fb9529025f24f56d92fdc10dd3c7cf7cb38024300ccb7a9bff1c97b6e1f7.gz) · [Rank-63 receipt](../../../evidence/05f2de5e8ad843cc4e174e86264ea1485373d4f120ca04a3cb416f49988c3d0c.gz)
 
+A separate relative-pair search fixed 26,140 exact
+suffix signatures in the paid ordinary terminal
+frame and allowed all integral combinations of
+32 free head rows. The order-129 primitive form
+closed the family in 4,069,594 visits and 95.98
+CPU seconds. Exact readback of 402,222 physical
+phases reproduced the existing 6,136,174 grade.
+Every returned vector was above both strict targets.
+[Exact suffix catalog, phase verification and clocks](../../../evidence/61563372b68160914438a3e57e20e4d111d37dd97d3f4885425c024b21f27d24.gz)
+
 The next 84 / 258 roster selected eight distinct
 moduli from 48 fresh seed labels and completed all
 80 scheduled tours in 707.71 summed CPU seconds.
@@ -2509,6 +2519,16 @@ SVP cutoff of 5,704,711 and above the strict SVP
 replacement target of 4,961,756.
 [Both signed phases, original input and timings](../../../evidence/5b2f5f1888788951945890e267b8a051312f57d2e465f029e0122e2931fc9e44.gz)
 
+The strict SVP follow-up used 28 donor orbits
+and 62,020 signed single- and pair-proposals.
+They reduced to 12,124 signless affine suffixes
+passing the exact projected gate with 48 free head
+coordinates. The worker closed every named suffix
+through squared norm 4,961,756 in 2,792,933 native
+visits and 70.47 CPU seconds. No nonzero centered
+leaf was emitted.
+[Exact identification of the finite family and timing](../../../evidence/8fe5fd595335aea2f05267f2f76c115caee6b4d5b934c0aa188dc2874648e117.gz)
+
 The separate degree-ten CRT trial on 80 / 165 / 0
 reached squared norm 6,486,143 after 1.68 CPU seconds
 of preparation and 60.04 CPU seconds of physical
@@ -2571,6 +2591,17 @@ every retained donor at squared norm at least
 7,868,786, above the strict Approx target 6,747,006.
 [Phase-invariant price and native readback](../../../evidence/a8b0156b945a9798aa01db5afd6b195c441e7ac708aae4a9eed5c022d9e05fb5.gz)
 
+The next eight original 92 / 188 inputs were
+selected by determinant from 48 new seeds. They
+used 1,060.28 CPU seconds in total. The best cold
+signed return was 8,433,668 on seed 41, above
+the strict target. A separate finite pair screen on
+seed zero tested 4,096 proposed pair corrections in
+each of a 36-row original and a 48-row rotated head.
+The best explicitly corrected grade was 8,136,961.
+Rephasing recovered the earlier 8,077,049.
+[Frozen fresh roster and signed readback](../../../evidence/d612f131ba62f3dd6ef3dcff9b4bd4d7200ad41333621f98ce0776f4cb86449c.gz) · [Integral corrections and measured clock](../../../evidence/92139451a233ca5a3a06950ccd78e04666420e5552e6e572debd3f04742167d3.gz)
+
 On 96 / 288 / 160, the degree-two Eisenstein
 projection measures half the mean physical squared
 norm over the 144 phases. Each packet contributes one
@@ -2582,6 +2613,24 @@ phase. The projected search completed eight tours with
 physical search on the same input. The earlier
 vector also had a smaller projected norm.
 [Exact packet map, measured search and signed replay](../../../evidence/be3ec819ee5700bf4e865812b8951ac2e859b718f73ad7dcd378e963e880cda2.gz)
+
+On fresh 104 / 318 / 34, the Eisenstein CRT carry
+reached a full determinant-\(P\) basis in 9.10 CPU
+seconds. The physical search used 217.34 CPU seconds
+and reached squared norm 11,850,403. The earlier
+seed-zero search on the same conductor reached
+13,597,254. The strict dimension target is 7,820,412.
+[Original lattice checks and signed readback](../../../evidence/975df373764c551e547cbecd15a82fc456e6737064f03c5e7aa496bc5cdea378.gz)
+
+On 110 / 121 / 1, an exact relative-phase screen
+covered 170,089 nonzero signed uncorrected pair
+labels. Subtracting the 11 residue-class means in
+the padded coefficient frame gives a shift-invariant
+squared lower bound of 16,349,396 on every label's
+physical phase. The earlier single-word grade was
+13,385,517. The screen used 1.31 CPU seconds on
+the already acquired donor bank.
+[Exact correlations, signed checks and scope](../../../evidence/32c19d0c2b886bdd54ca40e7c65a8ab19844fa6509b760fb06207af1a9e08ec3.gz)
 
 On 204 / 618 / 0, exact phase scoring of the paid
 width-78 frames found a shorter representative with
