@@ -956,24 +956,24 @@ hall entry is a verified organizer-band acquisition.
 [Support and Gram evidence](../../../evidence/f9666cf4bb98f60cc5176c89b6d3758facfada37eb7064e14d37a4455200fcad.gz) ·
 [Exact first-112 ceiling](../../../evidence/b66bcef6751eb289ed3cea744622348c0fdb8fc4f222d8747eddddb076c99e3a.gz)
 
-The 18 December 03:12 UTC registry snapshot separates measured
+The 18 December 03:38 UTC registry snapshot separates measured
 preparation and search from the earlier input range check. Signed
 returns in this table include research words above a leader or
 outside its qualifying band.
 
 | Rank range | Stages | Original inputs | Stages with signed returns | Preparation guards | Ready SVP | Ready Approx |
 |---|---:|---:|---:|---:|---:|---:|
-| 52–83 | 806 | 606 | 730 | 0 | 10 | 12 |
-| 84–149 | 128 | 69 | 119 | 0 | 0 | 0 |
-| 150–259 | 118 | 52 | 111 | 0 | 0 | 12 |
+| 52–83 | 827 | 611 | 746 | 0 | 10 | 12 |
+| 84–149 | 134 | 73 | 123 | 0 | 0 | 0 |
+| 150–259 | 124 | 58 | 117 | 0 | 0 | 12 |
 | 260–399 | 291 | 69 | 291 | 0 | 0 | 33 |
-| 400–599 | 97 | 52 | 62 | 25 | 0 | 2 |
-| 600–1,024 | 92 | 65 | 3 | 68 | 0 | 0 |
+| 400–599 | 101 | 56 | 66 | 25 | 0 | 2 |
+| 600–1,024 | 102 | 72 | 5 | 75 | 0 | 0 |
 
 Rank 166 is the smallest listed or offered SVP dimension with a
-vacancy and no ready submission. At ranks 600 and above, 68 of the
-92 recorded stages reached a preparation limit. At ranks 84–149,
-119 stages produced signed returns and the ready count is zero.
+vacancy and no ready submission. At ranks 600 and above, 75 of the
+102 recorded stages reached a preparation limit. At ranks 84–149,
+123 stages produced signed returns and the ready count is zero.
 The two ranges need different experiments.
 
 Increasing the search limit only affects stages that finish
@@ -1128,6 +1128,38 @@ benchmark case, with a different physical support. The ceiling
 is a certificate for the section.
 [Original archive member, Gaussian chart and exact pricing](../../../evidence/70c66d31a3c0dfb64f42664a29c1839a3a8f202c39dece514ebd5021483ce7b1.gz)
 
+The rank-632 carry exposed all 3,160 bits in 981.72 CPU seconds.
+Exact determinant and original membership checks passed on the
+454-row carry and on the retained readout basis. The shortest checked
+phase went from 346,730,969,449,705,209 after carry to
+15,109,294,263,895,279 after a width-112 projected readout. The
+readout used 420.27 native CPU seconds before its wall guard in the
+first tour. Its best phase has all 632 coefficients nonzero and comes
+from a signed donor in the 454-row section. The result remains about
+36,100 times the organizer Approx cutoff. The gap between the exact
+section ceiling and the observed grade therefore persists at full
+carry precision.
+[Carry and original HNF receipt](../../../evidence/12b11b376f22d2319a121ebe2dff0300ab328eabb5ec86f02879a6cbd52d8c02.gz) · [All signed readout callbacks and timings](../../../evidence/2592cad6a525d934436da0234b9febfbc566f839d3fd38e5d4d9bea92d2e9863.gz)
+
+### Quartic triangular charts on the dyadic inputs
+
+For \(z=X^{n/4}\), working over \(\mathbf Z[z]/(z^4+1)\) gives
+an exact rank-\(n/4\) triangular chart. The four coefficient blocks
+are disjoint physical coordinates. The squared magnitudes of a
+rounding error at the two complex embeddings are \(S\pm\sqrt2 T\),
+where \(S=a^2+b^2+c^2+d^2\) and \(T=ab+bc+cd-ad\). Rounding
+each coefficient gives \(S\le1\) and field norm \(S^2-2T^2<1\).
+At equality in the first inequality, all sixteen half-tie patterns
+give field norm \(1/2\). Euclidean division therefore gives the
+residue-kernel generator of norm \(P\), and the triangular expansion
+passes exact determinant and original membership checks.
+
+Five checked original charts at ranks 256, 512 and 1,024 have
+coefficient widths 640, 1,280 and 2,560 bits, respectively, half the
+Gaussian widths on those inputs. The signed raw frames, carry-address
+checks and certified support volumes measure the arithmetic setup.
+[Determinant and residue audit at rank 256](../../../evidence/caafdc23592c41aa3b004ced6ff4398ff01153dd4dfa095af8ddcc0ebbf6b3e1.gz)
+
 ### Rank-84 seed selection and retained basis
 
 The exact organizer determinants of 32 consecutive seeds on index
@@ -1233,6 +1265,19 @@ The corresponding ordinary-form proxy on the same basis was about
 fixture. The same pricing test guides the choice of a paid basis for
 the next exact search.
 [Complete original-input proof and measured stages](../../../evidence/49198890de503afb54ae6c7c582b9d93ff925acd43a7586a9f18608a106d52c9.gz)
+
+On 64 / 160 / 4, the analogous construction subtracts a mean from
+each of 16 pentagons. The full centered ball has 390,625 times the
+physical volume, compared with the factor \(\sqrt{71}\) for one mean
+at rank 70. Among four original frames, the best two-form proxy was
+419.2 billion visits. The ordinary B64 proxy was 95.0 billion and
+the earlier ordinary run reached its 20-billion-visit guard. Even
+using all 80 phases up to sign, the fitted centered charts priced
+worse than the best ordinary chart. A 10-billion-visit proxy on the
+fixed ordinary chart would require a squared cap about 15.75% below
+the present witness. These prices favor a different frame for a
+new rank-64 exact attempt.
+[Exact rank-64 residuals and fitted-chart prices](../../../evidence/0af11a479b5c7662f6686d28bda19ba85733227ab2e42e7e7d8c342c5707bde0.gz)
 
 ### Exact-search geometry at rank 72
 
