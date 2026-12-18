@@ -1279,6 +1279,44 @@ On the unrounded original input that row still has a 1,248-bit
 squared length. The accepted precision remains 1,974 bits.
 [Wide quotient and exact row replay](../../../evidence/ffbbd0941e353bab8366264c7c625115339db71aa360e69a3be3409d79d278eb.gz)
 
+The repaired frame passed row 88 in the native rerun. All eight
+attempts then hit a finite oversized quotient on row 89, first
+against column 67 and then against column 86. The last five
+transforms changed only rows 87 through 89. Independent integral
+factorizations checked each transition. The run took 235.10 CPU
+seconds, including 20.99 CPU seconds in the measured slices that
+cover chart formation, native work and exact updates. The accepted
+checkpoint did not advance.
+[Instrumented rerun and exact transitions](../../../evidence/6459abe23dde78f14e1326c65dfede5c8029f95c5b76fff74b0545b569e9a859.gz)
+
+An interval implementation at producer-declared 1,024-bit
+precision could not certify a positive projected pivot. A matched
+range of 19 rows then used midpoint projections to propose changes
+and exact squared grades to accept them. All 19 rows shortened on
+the rounded chart. Exact replay checked 1,859 shears, determinant
+one and all 1,024 unrounded original rows. The repair used 11.62
+worker CPU seconds. The accepted organizer checkpoint remains at
+1,974 bits.
+[Positive-pivot guard](../../../evidence/f1135ed3fb8b3c323eabb7ce0b28fb59959aa91df13d47dc561d2b89f266a982.gz) · [Exact midpoint repair](../../../evidence/3e027c8076b49d25c5369b940b00470db0bd9b076a7de8a87e6550aea0dcc195.gz)
+
+The following native run authenticated the two unchanged checkpoint
+files against their independent proof. It took 53.39 CPU seconds,
+including 48.63 seconds in the eight measured slices and 4.76 seconds
+elsewhere in the case. After reaching a prefix of 120 generators, the
+native loop hit finite oversized quotients in zero-based rows 119 and
+107. The independent adjacent-transform checks passed. No signed
+word or further accepted precision was obtained.
+[Authenticated restart and exact checks](../../../evidence/4e112113ddf62568346c829061861b426cbd801bb4791d4496dadb1208652a74.gz)
+
+A full-width pass used the same midpoint proposals and exact grade
+test. It improved 160 of the 255 examined rounded rows in 107.03
+worker CPU seconds. The two new outlier rows both fell to 78-bit
+squared lengths on that chart. Exact replay checked all 18,692
+retained shears, the full determinant, and the unrounded original
+HNF rows. The shortest unrounded row still has a 1,243-bit squared
+length. This pass left the accepted checkpoint at 1,974 bits.
+[Full-width exact replay](../../../evidence/c775676bc044b0316b9c300ebc2392c8ae9addabb6acc583de9a2b439f4f8599.gz)
+
 ### Rank-84 seed selection and retained basis
 
 The exact organizer determinants of 32 consecutive seeds on index
@@ -1373,6 +1411,16 @@ ran on the stronger 6,208,800 frame for 46.25 CPU seconds. All
 17 exact signed recipes it retained belong to the existing orbit.
 [Native carry and exact determinant](../../../evidence/4a55a8de5eb28675cb7cd1fabb60247fb402d029f0746ed86b673c56d7f6445f.gz) · [Pair correction](../../../evidence/9a38dabb53fe23d452ffc12d7307434a921a913f120bed8725d10dd8d4d45a3a.gz)
 
+On 84 / 147 / 1 a separate readout fixed the incumbent coefficient
+to one, left 56 free integral directions and chose 16 physical phases.
+Every 3-million-node start stopped at its guard. Repeating each
+specified fiber with a larger allowance closed all 16 through squared
+norm 6,049,140. The 333,337,527 charged calls include the initial
+guarded prefixes and the restarts. This readout used 19.26 CPU seconds
+after paid preparation. The certificates cover the named
+coefficient-one fibers.
+[Guarded starts](../../../evidence/e458c9c2dbc166e3fe89ba345301892d6f8a632b3eb950d48fb3c16503fb23dd.gz) · [First closure](../../../evidence/f829acdad940a754d93a5695330f4aba18104c4d3a8c09f18c0cb1fe0c37ce09.gz) · [Remaining closures](../../../evidence/6f28e7b2b0af8472aa8ec20ea0ddba9249f6f664d613ce8c5fd0453daebc863c.gz)
+
 On the original rank-672 input the same native worker reached an
 exact 776-bit checkpoint in 1,099.12 CPU seconds, with 97 accepted
 precision steps. The independent replay recovered the determinant-one
@@ -1409,6 +1457,35 @@ The narrow rectangular worker stopped at coefficient overflow after
 independent check of all 5,537 phases found a shortest squared grade
 of 726,110,895,032,302,743, above the organizer cutoff.
 [Completed section](../../../evidence/f21c7f94175823bfb957c0bf7bdda321d8eef611fbfa8d7d79889f8fa39800f0.gz) · [Narrow readout](../../../evidence/0c403c174675fbbb1c20da70f01c2eed7c08c960f009c6b4def30df9abbb8e4f.gz)
+
+On this same 480-row frame the 128-bit worker completed width 48
+in 354.05 native CPU seconds and reached the wall limit during
+width 60. Exact replay checked 60 signed callbacks and 47,460
+original phases. The best signed squared norm was 43,103,192,951,092,504,
+about half the earlier whole-frame result on the same organizer
+input and above the Approx cutoff. The case used 481.15 CPU seconds
+and 481.19 elapsed seconds after paid section preparation.
+[Wider readout and original phase receipt](../../../evidence/91902d7cf6eeedc515ecebbaa625000d1d1ab19c8520dc583481e1e6d809456d.gz)
+
+On 720 / 1,448 / 0 the Gaussian carry completed a 454-row original
+section at all 3,600 bits in 1,336.48 CPU seconds. Exact verification
+checked the determinant and every row. The grouped width-112 trial
+took 426.06 case CPU seconds. It reached the wall limit during the
+first tour and returned squared norm 326,089,647,831,812,640, above
+the organizer Approx cutoff of 543,560,117,054. The winning callback
+was observed at 407.426 native CPU seconds during local relaxation.
+[Section formation](../../../evidence/48da316a2f282510d3a2e099f4d6f4c99e6bf43ec86e3da75779cdfeb0be9851.gz) · [Full carry](../../../evidence/43a241be484f549dc72e6ea5ca66d5598fa2a0c90271210efee3e0828d09f5e9.gz) · [Grouped physical readout](../../../evidence/41fdaa18a4d01e8dcc5e7c0492cac222f62c7950d2360732ddbef25abc0faae0.gz)
+
+The matched trial interleaved each Gaussian row with its image under
+multiplication by \(i\). The exact permutation preserved the section
+and its absolute determinant. The same 420-second native limit and
+width-112 schedule gave squared norm 259,533,530,922,247,098 at
+339.904 native CPU seconds, 20.41% below the grouped result. It
+completed one 453-window tour with 180,290,813 visits. The full
+interleaved case used 425.74 CPU seconds besides the separate
+8.35-second exact permutation check. Both signed results exceed the
+organizer cutoff.
+[Interleaved order and matched timing](../../../evidence/1bf9cc2596b2eb541070dce6e7371691c4b051457b828dd4d1da146f4dd04f3b.gz)
 
 ### Fresh rank-82 inputs after a retained-frame stall
 
