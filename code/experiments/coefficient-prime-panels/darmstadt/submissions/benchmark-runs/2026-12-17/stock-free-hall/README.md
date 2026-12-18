@@ -145,8 +145,10 @@ bases at widths 30 and 42. Process CPU fell from 10.659 to 5.377 seconds.
 [Matched run and frame hashes](../../../evidence/df97d3fabcc2ebe02811f34e3d955d58c35d737dfa5a4051d3e145d786078759.gz)
 
 `--live-prime-phase` adds exact scoring of each observed row's phases to
-the wide worker on prime conductors. A phase can return a full original
-coordinate word even when the native row belongs to a prefix. The wide
+the wide worker at odd prime-power conductors and their doubles. The
+runner enables it after checking the organizer cyclotomic coefficients.
+A phase can return a full original coordinate word even when the native
+row belongs to a prefix. The wide
 worker also saves the ordered basis at each completed tour. On a timed
 or arithmetic guard, the receipt records the latest complete tour whose
 frame passes the original determinant and membership checks. Pass that

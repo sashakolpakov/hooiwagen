@@ -304,6 +304,20 @@ def read_phases(donor, polynomial, basis, bands):
     return best
 
 
+def live_phase_layout(index, polynomial):
+    """Return the signed cycle length and omitted-block width."""
+    twice = index % 4 == 2
+    cycle = index//2 if twice else index
+    stride = cycle-len(polynomial)+1
+    if not 0 < stride < cycle or cycle % stride or cycle//stride < 3:
+        return None
+    for i, coefficient in enumerate(polynomial):
+        expected = 0 if i % stride else (-1 if twice and i % 2 else 1)
+        if coefficient != expected:
+            return None
+    return (-cycle if twice else cycle), stride
+
+
 def search(args, original, polynomial, frame, worker, deadline, report, other_target=None,
            observe_caps=None):
     n = original.rank
@@ -312,7 +326,9 @@ def search(args, original, polynomial, frame, worker, deadline, report, other_ta
     if cap <= low:
         return "empty requested norm band"
     cycle = original.index if cyclotomic(original.index) == (1,)*original.index else 0
-    live_cycle = cycle if args.wide_search and getattr(args, "live_prime_phase", False) else 0
+    live_layout = None
+    if args.wide_search and getattr(args, "live_prime_phase", False):
+        live_layout = live_phase_layout(original.index, polynomial)
     if args.wide_search:
         cycle = 0
     columns = support if args.wide_search else n
@@ -334,10 +350,10 @@ def search(args, original, polynomial, frame, worker, deadline, report, other_ta
             physical = frame_text(padded)
         payload = (" ".join(map(str, parameters)) + "\n").encode() + physical
         command = [str(worker), str(stage.resolve())]
-        if args.centered_cycle is not None or live_cycle:
+        if args.centered_cycle is not None or live_layout:
             command.append(str(args.centered_cycle or 0))
-        if live_cycle:
-            command.append(str(live_cycle))
+        if live_layout:
+            command.extend(map(str, live_layout))
         code, terminal, trace, cpu, wall = execute(command, deadline,
                                                   payload, stage/"trace.log")
 
@@ -384,8 +400,8 @@ def search(args, original, polynomial, frame, worker, deadline, report, other_ta
         finished = chosen is not None and (not shared or report.get("cross_qualifier") is not None)
         item = dict(width=width, status=code, cpu=cpu, wall=wall, parameters=parameters,
                     input_sha256=digest(payload), trace_sha256=digest(trace), events=len(events))
-        if live_cycle:
-            item["live_prime_cycle"] = live_cycle
+        if live_layout:
+            item["live_prime_cycle"], item["live_phase_stride"] = live_layout
         if not finished and code == 0:
             rows = [list(map(int, line.split())) for line in terminal.splitlines()]
             if len(rows) != support or any(len(row) != columns or any(row[support:]) for row in rows):
@@ -647,7 +663,8 @@ def main():
     parser.add_argument("--wide-rows", action="store_true", help="Use checked 128-bit integers in preparation")
     parser.add_argument("--wide-search", action="store_true", help="Use checked 128-bit integers in the search frame")
     parser.add_argument("--shared-search", action="store_true", help="Observe both halls in one wide search")
-    parser.add_argument("--live-prime-phase", action="store_true", help="Grade every observed row phase at prime conductors in the wide search")
+    parser.add_argument("--live-prime-phase", action="store_true",
+                        help="Grade observed phases during wide tours at odd prime-power conductors and their doubles")
     parser.add_argument("--progress", action="store_true", help="Write completed stage reports to stderr")
     args = parser.parse_args()
     if min(args.widths) < 2 or args.tours < 1 or args.nodes < 1 or args.seconds <= 0:

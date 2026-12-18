@@ -32,6 +32,17 @@ class BenchmarkPhaseTest(unittest.TestCase):
                 picks = self.benchmark.read_phases(donor, polynomial, basis, caps)
                 self.assertEqual({q: (r["rotation"], r["word"]) for q, r in picks.items()}, first)
 
+    def test_live_phase_layout_checks_the_literal_cyclotomic_shape(self):
+        for index, expected in ((5, (5, 1)), (18, (-9, 3)), (25, (25, 5)),
+                                (686, (-343, 49)), (529, (529, 23)),
+                                (1024, None), (635, None)):
+            with self.subTest(index=index):
+                polynomial = self.benchmark.cyclotomic(index)
+                self.assertEqual(self.benchmark.live_phase_layout(index, polynomial), expected)
+        polynomial = list(self.benchmark.cyclotomic(25))
+        polynomial[1] = 1
+        self.assertIsNone(self.benchmark.live_phase_layout(25, polynomial))
+
     def test_shared_search_continues_after_first_hall_qualifies(self):
         benchmark = self.benchmark
         basis = benchmark.Basis(4, 5, 0, "fixture", (11, 8, 2, 6), 1 << 65)

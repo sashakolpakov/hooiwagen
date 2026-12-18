@@ -134,7 +134,8 @@ def main():
     parser.add_argument("--wide-rows", action="store_true", help="Use the signed 128-bit preparer")
     parser.add_argument("--wide-search", action="store_true", help="Use the signed 128-bit observer")
     parser.add_argument("--shared-search", action="store_true", help="Observe both halls in one wide search")
-    parser.add_argument("--live-prime-phase", action="store_true", help="Grade prime-conductor row phases in the wide search")
+    parser.add_argument("--live-prime-phase", action="store_true",
+                        help="Grade observed phases during wide tours at odd prime-power conductors and their doubles")
     parser.add_argument("--progress", action="store_true", help="Report completed stages in each fixture log")
     args = parser.parse_args()
     if min(args.jobs, args.nodes, args.tours, args.seconds, min(args.widths)-1) <= 0:

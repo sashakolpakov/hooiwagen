@@ -451,14 +451,34 @@ The full chain from the organizer HNF used 1,401.36 CPU seconds.
 
 ### Phase selection during a projected tour
 
-For prime conductor (p), pad a physical row to (p) symbols with
-zero. Write (Q) for their squared sum and (S) for their signed
-sum. Deleting a symbol (c) and subtracting it from every remaining
-symbol gives the squared norm (Q-2cS+pc^2) of the corresponding
-cyclic phase. The exact lower bound (pQ-S^2le p,q) screens the
-row at squared cutoff (q). The square of the span of the symbols
-also cannot exceed (2q) if a phase qualifies. The verifier uses
-integers for both checks.
+At an odd prime-power conductor $m=p^a$, put $d=p^{a-1}$ and
+append $d$ zeros to the physical row. In residue class $r$ modulo
+$d$, the cyclotomic relation is the sum of its $p$ entries. Multiplication
+by $X$ rotates the $m$-coordinate cycle. Each time the omitted block
+moves, subtract its corresponding entry $b$ in every residue class.
+The class contributes its original square sum plus $p b^2-2bS_r$,
+where $S_r$ is its coefficient sum. The omission prices form a
+length-$d$ sliding window on the cycle. Computing all $m$ grades uses
+$O(m)$ integer operations per donor. For $2m$, conjugating by
+$X\mapsto-X$ gives the same grades, with the signs restored in the
+returned word. The centered lower bound $p Q-\sum_r S_r^2$ screens
+the donor at $p$ times the squared cutoff, where $Q$ is the total
+square sum. Each class contains an omitted zero in its initial cycle.
+A coefficient of magnitude $c$ in that class forces squared grade
+at least $c^2/2$ in every phase. Literal polynomial reduction checks
+the native scores and signed words independently.
+
+The checked controls covered 420 synthetic band decisions and 24 decisions
+on rows from the original rank-506, conductor-529 frame. Each decision
+matched literal reduction, with exact HNF readback on the organizer rows.
+On rank 54, the matched conductor-81 and conductor-162 runs produced
+byte-identical terminal frames at widths 30 and 36. The live observer
+logged another 21 and 19 phase events, respectively. The two native
+stage totals were 0.069 versus 0.082 CPU seconds at conductor 81 and
+0.067 versus 0.080 at conductor 162. All four runs missed their
+predeclared tighter hall targets.
+[Independent phase checks](../../../evidence/dfc70eacee5b8b37ec234825d88446877b043ce1e474a1515fb5ec2208ca03d7.gz) ·
+[Matched traces and checkpoints](../../../evidence/3fa0091c47159925107311a8a2b86dce877447c5e7dd55b64cd5adcc1decf6d3.gz)
 
 On the frozen rank-280 frame, the live observer screened 10,398
 physical rows and priced just one row's phase grades. The qualifying
