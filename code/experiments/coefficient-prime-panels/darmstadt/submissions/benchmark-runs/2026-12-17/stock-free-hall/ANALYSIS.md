@@ -956,24 +956,24 @@ hall entry is a verified organizer-band acquisition.
 [Support and Gram evidence](../../../evidence/f9666cf4bb98f60cc5176c89b6d3758facfada37eb7064e14d37a4455200fcad.gz) ·
 [Exact first-112 ceiling](../../../evidence/b66bcef6751eb289ed3cea744622348c0fdb8fc4f222d8747eddddb076c99e3a.gz)
 
-The 18 December 03:38 UTC registry snapshot separates measured
+The 18 December 04:03 UTC registry snapshot separates measured
 preparation and search from the earlier input range check. Signed
 returns in this table include research words above a leader or
 outside its qualifying band.
 
 | Rank range | Stages | Original inputs | Stages with signed returns | Preparation guards | Ready SVP | Ready Approx |
 |---|---:|---:|---:|---:|---:|---:|
-| 52–83 | 827 | 611 | 746 | 0 | 10 | 12 |
-| 84–149 | 134 | 73 | 123 | 0 | 0 | 0 |
-| 150–259 | 124 | 58 | 117 | 0 | 0 | 12 |
-| 260–399 | 291 | 69 | 291 | 0 | 0 | 33 |
-| 400–599 | 101 | 56 | 66 | 25 | 0 | 2 |
-| 600–1,024 | 102 | 72 | 5 | 75 | 0 | 0 |
+| 52–83 | 829 | 613 | 748 | 0 | 10 | 12 |
+| 84–149 | 161 | 95 | 150 | 0 | 0 | 0 |
+| 150–259 | 131 | 58 | 124 | 0 | 0 | 12 |
+| 260–399 | 292 | 70 | 292 | 0 | 0 | 33 |
+| 400–599 | 108 | 58 | 73 | 25 | 0 | 2 |
+| 600–1,024 | 103 | 72 | 5 | 76 | 0 | 0 |
 
 Rank 166 is the smallest listed or offered SVP dimension with a
-vacancy and no ready submission. At ranks 600 and above, 75 of the
-102 recorded stages reached a preparation limit. At ranks 84–149,
-123 stages produced signed returns and the ready count is zero.
+vacancy and no ready submission. At ranks 600 and above, 76 of the
+103 recorded stages reached a preparation limit. At ranks 84–149,
+150 stages produced signed returns and the ready count is zero.
 The two ranges need different experiments.
 
 Increasing the search limit only affects stages that finish
@@ -1188,6 +1188,22 @@ these checkpoints the quartic chain used less CPU and gave a longer
 vector.
 [Rank-512 full quartic frame](../../../evidence/7230d469f399429ee872a5091dc56c826eac03800edcd03c2e1f00ca1cf4f0da.gz) · [Rank-512 Gaussian cleanup](../../../evidence/7971e130201579032ebed4139dc34c32ed6d0252dcc64210fb08c74687773c63.gz)
 
+The full rank-512 quartic chain then reached 1,192,532,196,947,872
+in a width-48 physical search that used 486.38 CPU seconds including
+the exact readback. The best signed event arrived at 428.41 native
+CPU seconds. The three measured stages total 917.88 CPU seconds.
+The longer direct Gaussian chain above attained a shorter vector on
+the same original input. Each reported grade still exceeds the hall
+cutoff.
+[Full-rank projected readout and literal signed witness](../../../evidence/dcdeac1b1a63789ef4846ed80cff28f778dfcf19c6c84f797a37272bf1d33b50.gz)
+
+Exact postpricing by powers of \(1+z-z^3\) shortened five of 64
+quartic generator blocks at rank 256 and two of 128 at rank 512.
+The inverse unit proves each block substitution preserves its lattice.
+All five priced incumbent words and the 46 saved rank-512 callback
+words already minimized squared length along their unit powers.
+[Unit-power proof and exact block replay](../../../evidence/1de3d687a64f2b2c3f84055586ca75d416c9b453673e35262ccb885021e43cea.gz)
+
 ### Rank-84 seed selection and retained basis
 
 The exact organizer determinants of 32 consecutive seeds on index
@@ -1250,6 +1266,30 @@ acquired full-frame ordinary benchmark on this input gave
 6,691,949 in 72.61 CPU seconds with a different width schedule.
 [Paired carry and signed width-76 readout](../../../evidence/b119aab5511cf033b2a31984f1f80740e77470f2561400b2ff9d5c5ea09ea646.gz)
 
+Eight fresh 84-dimensional inputs at indices 147, 258 and 294
+completed their stock-free schedules. At 84 / 147 / 1 the best
+physical phase had squared norm 6,208,800 in 66.84 CPU seconds from
+the organizer HNF. It is 2.64% above the strict target. A width-84
+continuation from the checked width-78 frame took 37.02 further CPU
+seconds and reproduced the same word.
+[Cold trial and signed phase checks](../../../evidence/1ec4642c391b69bdc61890dca199c67d998ffe03957310bb68b5d617cd00da7c.gz) · [Warm continuation](../../../evidence/9f39f17feda63e91d19c8af54b01c2ff56fb0731b78d1de91b2fe93ef9a67102.gz)
+
+For a conductor divisible by 7, represent \(\mathbf Z[\zeta_7]\)
+as integer seven-tuples modulo the all-ones tuple. Scanning common
+rounding shifts gives a centered squared error at most \(3/4\).
+The average of the three squared complex magnitudes is then at most
+\(7/8\), so Euclidean division strictly decreases the field norm.
+At index 147 this gives 14 relative rows and a 156-bit column on the
+same original 84-dimensional input. Carry reached a full verified
+basis in 8.86 CPU seconds. The subsequent physical scan took
+76.33 CPU seconds on the frozen four-width schedule and reached
+7,163,269 after exact phase checks. On
+the downloaded 672 / 791 / 0 input, the raw chart has 112 relative
+rows and a 1,161-bit column. All 672 literal HNF expansions and the
+full determinant passed in 42.70 CPU seconds. This last measurement
+covers arithmetic setup.
+[Rank-84 degree-six carry](../../../evidence/14d58310237d191dcee51e9b9af94892aa59361ad64cb1f174108eec9c93c569.gz) · [Exact physical phases](../../../evidence/9b4fd624732f96da99cbdf2791a5affc329aeccd987adbc3de35c0ce4bbcc88b.gz) · [Rank-672 residue chart](../../../evidence/7d13d86ab2b0aff44adae51bd3bf5d0a124926714ed1e7a239a123dc3da1afdd.gz)
+
 ### Rank-448 support and readout
 
 On index 449, seed zero, 32 added independent rows lowered the
@@ -1265,6 +1305,16 @@ cutoff of 210,287,901,037. The certified volume and measured search
 rank the two supports differently at this allowance.
 [224-row clock and replay](../../../evidence/361b6dc94937a08b1824e4e44319950644206067002b0d3132ce310d37825a30.gz) ·
 [256-row clock and replay](../../../evidence/2106c1d77111b332e63aa3dc67cee5d3a1f208e551046d8ba8f5b4e8d9f221c1.gz)
+
+Repeating both searches with prime-cycle centering changed only the
+descriptor's metric field. Over the same 400 million visits, the
+224-row result was 1,661,808,051,214 in 138.43 CPU seconds. The
+256-row result was 1,441,084,342,311 in 146.04 CPU seconds, 3.63%
+below the ordinary result on that same frame. The donor uses 16 of
+the 32 added rows. All 449 phases were outside the old 224-row span
+even in the modular check. The improved grade is 6.85 times the
+organizer Approx cutoff.
+[Centered 224-row companion](../../../evidence/247e04fd4c01df5065e68fae53e951c8eddee70a517e45b6ec735b5d73b62af8.gz) · [Centered 256-row companion](../../../evidence/77a1f74ed5efdf48436154331bb610f47c66ac51d8bdf08b9318534b17964e67.gz)
 
 On 508 / 509 / 0 a separate width-128 search used a fixed 192-row
 prefix of the authenticated frame. It improved the signed grade by
