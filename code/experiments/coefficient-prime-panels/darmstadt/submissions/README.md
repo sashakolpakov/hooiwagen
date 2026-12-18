@@ -58,6 +58,14 @@ producing run's timing receipt on the same HNF. A reviewed note can
 carry separate timings for preparation and the stage where the word was
 found.
 
+For listed entries, `strict_submission_comments` and the two review manifests
+link each matching full-input proof by `minimum_certificate_id`. The field
+`minimum_status` is `at_minimum` or `above_minimum` according to the exact
+squared lengths. A blank status means the proof database has no matching
+certificate for that original HNF. An SVP Hall entry can meet the organizer's
+cutoff without a shortest-vector proof. The acquisition time describes the
+recorded run and does not establish the cost of a separate proof.
+
 The archive labels a dimension `online_generator` when the organizer served
 its original HNF but the dimension has neither a download listing nor a captured
 posting. We keep those examples for teaching. The same acquisition checks and

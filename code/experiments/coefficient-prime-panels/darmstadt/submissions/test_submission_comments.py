@@ -8,10 +8,22 @@ import unittest
 
 from certified_minima import SCHEMA
 from hall_assessment import add_approx_replacement_windows, strict_display_cap
-from submission_comments import REPOSITORY, add_submission_comments
+from submission_comments import REPOSITORY, PROOF_ARCHIVE, add_submission_comments, minimum_note
 
 
 class SubmissionCommentsTest(unittest.TestCase):
+    def test_svp_cutoff_and_full_input_proof_are_distinct(self):
+        self.assertIn('No minimum certificate', minimum_note('3', None, 'SVP', '', False))
+        self.assertEqual(minimum_note('3', None, 'Approx-SVP', '', False), '')
+        low = 10**32
+        self.assertIn('attains the certified minimum',
+                      minimum_note(str(low), str(low), 'SVP', 'Bounded run.', False))
+        self.assertIn('lower', minimum_note(str(low + 1), str(low), 'Approx-SVP',
+                                             f'Squared norm {low + 1}.', False))
+        self.assertEqual(minimum_note('15', '15', 'SVP', 'Certified squared minimum 15.', False), '')
+        with self.assertRaisesRegex(ValueError, 'contradicts'):
+            minimum_note(str(low - 1), str(low), 'SVP', '', True)
+
     def test_approx_replacement_windows_preserve_same_display_improvements(self):
         with closing(sqlite3.connect(':memory:')) as db:
             db.executescript("""
@@ -46,14 +58,14 @@ class SubmissionCommentsTest(unittest.TestCase):
             home = Path(folder)
             db.executescript("""
                 CREATE TABLE hall_cutoffs(hnf_sha,svp_q_max,approx_q_max);
-                INSERT INTO hall_cutoffs VALUES('one','8','25'),('two','9','25'),('three','8','25');
+                INSERT INTO hall_cutoffs VALUES('one','8','25'),('two','10','25'),('three','8','25');
                 CREATE TABLE dimension_opportunities(hall,rank,dimension_origin);
-                INSERT INTO dimension_opportunities VALUES('Approx-SVP',4,'download');
+                INSERT INTO dimension_opportunities VALUES('Approx-SVP',4,'download'),('SVP',4,'download');
                 CREATE TABLE acquisition_reviews(entry_id,source_sha,PRIMARY KEY(entry_id,source_sha));
                 INSERT INTO acquisition_reviews VALUES('opening','produced'),('other','different');
                 CREATE TABLE strict_pending(entry_id,source_sha,supporting_sha,q,hall,rank);
                 INSERT INTO strict_pending VALUES('opening','produced','measured','10','Approx-SVP',4),
-                                                 ('other','different','unmeasured','10','Approx-SVP',4);
+                                                 ('other','different','unmeasured','10','SVP',4);
                 CREATE TABLE benchmark_trials(hnf_sha,timing_sha,measured_cpu_s,case_wall_s,clock_scope);
                 INSERT INTO benchmark_trials VALUES('one','measured',12.25,18.75,'Cold preparation and exact search.'),
                     ('two','measured',99,101,'Other fixture.'),('two','unrelated',9.25,10.75,'Other acquisition.');
@@ -73,7 +85,7 @@ class SubmissionCommentsTest(unittest.TestCase):
             ])
             with closing(sqlite3.connect(home/'certified-minima.sqlite3')) as proofs:
                 proofs.executescript(SCHEMA)
-                minima = [('one',4,8,0,'9'), ('two',4,8,1,'9'), ('three',6,9,2,'26')]
+                minima = [('one',4,8,0,'9'), ('two',4,8,1,'10'), ('three',6,9,2,'26')]
                 for sha, rank, index, seed, q in minima:
                     proofs.execute('INSERT INTO minima VALUES(?,?,?,?,?,NULL,?,?,?)',
                                    (sha,rank,index,seed,q,'witness','entry','[]'))
@@ -107,7 +119,16 @@ class SubmissionCommentsTest(unittest.TestCase):
             self.assertIn('which is 1 below the minimum', notes['opening'])
             self.assertIn('No vector on this input can qualify for SVP.', notes['opening'])
             self.assertNotIn('99 CPU seconds', notes['opening'])
-            self.assertEqual(notes['other'],f'Reviewed timing took 2.40 CPU seconds. Hooiwagen repository {REPOSITORY}')
+            self.assertIn('Reviewed timing took 2.40 CPU seconds.',notes['other'])
+            self.assertIn('attains the certified minimum',notes['other'])
+            self.assertIn(REPOSITORY, notes['other'])
+            self.assertEqual(notes['opening'].count(PROOF_ARCHIVE), 1)
+            self.assertEqual(notes['other'].count(PROOF_ARCHIVE), 1)
+            self.assertEqual(db.execute("""SELECT entry_id,certified_minimum_q,
+                minimum_certificate_id,minimum_status FROM strict_submission_comments ORDER BY entry_id""").fetchall(), [
+                ('linked','9','one-proof','above_minimum'),
+                ('opening','9','one-proof','above_minimum'),
+                ('other','10','two-proof','at_minimum')])
             self.assertEqual(db.execute("""SELECT submission_timing_sha FROM strict_submission_comments
                 WHERE entry_id='opening'""").fetchone(), ('measured',))
             self.assertEqual(db.execute("""SELECT submission_timing_sha FROM strict_submission_comments

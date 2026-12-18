@@ -39,6 +39,7 @@ def cutoff_limits(home, proofs, row, known):
 
 
 def add_cutoff_comments(db, home):
+    """Read one proof snapshot for both the cutoff warnings and the Hall notes."""
     db.execute("""CREATE TABLE certified_cutoff_comments(
         hnf_sha TEXT NOT NULL, hall TEXT NOT NULL, rank INTEGER NOT NULL,
         idx INTEGER NOT NULL, seed INTEGER NOT NULL, scope TEXT NOT NULL, cutoff_q TEXT NOT NULL,
@@ -47,19 +48,24 @@ def add_cutoff_comments(db, home):
         PRIMARY KEY(hnf_sha,hall))""")
     database = home / 'certified-minima.sqlite3'
     if not database.is_file():
-        return {}
+        return {}, {}
     limits = {sha: (int(svp), int(approx)) for sha, svp, approx in db.execute(
         'SELECT hnf_sha,svp_q_max,approx_q_max FROM hall_cutoffs WHERE svp_q_max IS NOT NULL')}
     dimensions = dict(db.execute('SELECT DISTINCT rank,dimension_origin FROM dimension_opportunities'))
     comments = {}
+    minima = {}
     with closing(sqlite3.connect(database.resolve().as_uri() + '?mode=ro', uri=True)) as proofs:
         for sha, rank, index, seed, q, certificate in proofs.execute("""
             SELECT m.hnf_sha,m.rank,m.conductor,m.seed,m.minimum_q,
                    (SELECT c.certificate_id FROM certificates c WHERE c.hnf_sha=m.hnf_sha
+                    AND c.minimum_q=m.minimum_q AND c.proof_domain='full_original_hnf'
                     ORDER BY c.signed_shell_count IS NULL,c.certificate_id LIMIT 1)
             FROM minima m ORDER BY m.rank,m.conductor,m.seed
         """):
             low = int(q)
+            if certificate is None:
+                raise ValueError(f"Certified minimum {sha} has no matching full-input proof")
+            minima[sha] = (q, certificate)
             bounds = cutoff_limits(home, proofs, (sha, rank, index, seed), limits)
             origin = dimensions.get(rank)
             scope = ('online_generated_dimension' if origin == 'online_generator' else
@@ -74,13 +80,33 @@ def add_cutoff_comments(db, home):
                     f"is {low:,}. The organizer {hall} squared cutoff is {bound:,}, which is "
                     f"{gap:,} below the minimum. No vector on this input can qualify for {hall}."
                 )
-                if certificate is None:
-                    raise ValueError(f"Certified minimum {sha} has no proof record")
                 db.execute('INSERT INTO certified_cutoff_comments VALUES(?,?,?,?,?,?,?,?,?,?,?,?)',
                            (sha,hall,rank,index,seed,scope,str(bound),str(low),str(gap),certificate,
                             PROOF_ARCHIVE,f"{note} Proof archive {PROOF_ARCHIVE}"))
                 comments.setdefault(sha, []).append(note)
-    return comments
+    return comments, minima
+
+
+def minimum_note(q, minimum, hall, note, has_cutoff_warning):
+    """Distinguish the organizer's category from an exact minimum on this HNF."""
+    if minimum is None:
+        if hall == 'SVP':
+            return 'This word meets the SVP cutoff. No minimum certificate is linked to this input.'
+        return ''
+    grade, low = int(q), int(minimum)
+    if grade < low:
+        raise ValueError(f"Signed squared norm {grade} contradicts certified minimum {low}")
+    if has_cutoff_warning:
+        # The warning already states the certified minimum.
+        return ''
+    if grade > low:
+        if str(grade) in note.replace(',', ''):
+            return f'The certified minimum on this input is lower, at squared norm {low:,}.'
+        return f'This entry has squared norm {grade:,}. The certified minimum on this input is {low:,}.'
+    if (str(low) in note.replace(',', '') and
+            re.search(r'certified squared (minimum|norm)', note, re.I)):
+        return ''
+    return f'This word attains the certified minimum on this input (squared norm {low:,}).'
 
 
 def clock_text(cpu, elapsed, scope):
@@ -117,10 +143,12 @@ def run_timing_receipt(home, hnf, source):
 
 
 def add_submission_comments(db, home, rows):
-    cutoff = add_cutoff_comments(db, home)
+    cutoff, minima = add_cutoff_comments(db, home)
     db.execute("""CREATE TABLE submission_comments(
         entry_id TEXT NOT NULL, source_sha TEXT NOT NULL, timing_sha TEXT,
         repository_url TEXT NOT NULL, submission_comment TEXT NOT NULL,
+        certified_minimum_q TEXT, minimum_certificate_id TEXT,
+        CHECK ((certified_minimum_q IS NULL) = (minimum_certificate_id IS NULL)),
         PRIMARY KEY(entry_id,source_sha),
         FOREIGN KEY(entry_id,source_sha) REFERENCES acquisition_reviews(entry_id,source_sha)) WITHOUT ROWID""")
     clocks = {}
@@ -130,8 +158,8 @@ def add_submission_comments(db, home, rows):
     """):
         clocks.setdefault((hnf,receipt),set()).add((cpu,elapsed,scope or ''))
     entries = {r['id']: r for r in rows}
-    for entry, source, supporting, q, origin in db.execute("""
-        SELECT s.entry_id,s.source_sha,s.supporting_sha,s.q,d.dimension_origin
+    for entry, source, supporting, q, origin, hall in db.execute("""
+        SELECT s.entry_id,s.source_sha,s.supporting_sha,s.q,d.dimension_origin,s.hall
         FROM strict_pending s JOIN dimension_opportunities d USING(hall,rank)
         ORDER BY s.entry_id,s.source_sha
     """):
@@ -152,15 +180,25 @@ def add_submission_comments(db, home, rows):
             if not already_has_clock(note, cpu, elapsed):
                 note = f'{note} {clock_text(cpu, elapsed, scope)}'
         pieces = [note, *cutoff.get(hnf, ())]
+        low, certificate = minima.get(hnf, (None, None))
+        if origin in ('download', 'posted'):
+            detail = minimum_note(q, low, hall, note, hnf in cutoff)
+            if detail:
+                pieces.append(detail)
+        else:
+            low, certificate = None, None
         if origin == 'online_generator':
             pieces.append(f"The original input was downloaded from the organizer's online generator {GENERATOR}")
-        if hnf in cutoff:
+        if hnf in cutoff or certificate is not None:
             pieces.append(f'Proof archive {PROOF_ARCHIVE}')
         if REPOSITORY not in note:
             pieces.append(f'Hooiwagen repository {REPOSITORY}')
-        db.execute('INSERT INTO submission_comments VALUES(?,?,?,?,?)',
-                   (entry,source,receipt,REPOSITORY,' '.join(pieces)))
+        db.execute('INSERT INTO submission_comments VALUES(?,?,?,?,?,?,?)',
+                   (entry,source,receipt,REPOSITORY,' '.join(pieces),low,certificate))
     db.execute("""CREATE VIEW strict_submission_comments AS
-        SELECT s.*,d.dimension_origin,c.timing_sha AS submission_timing_sha,c.repository_url,c.submission_comment
+        SELECT s.*,d.dimension_origin,c.timing_sha AS submission_timing_sha,c.repository_url,c.submission_comment,
+               c.certified_minimum_q,c.minimum_certificate_id,
+               CASE WHEN c.certified_minimum_q IS NULL THEN NULL
+                    WHEN c.certified_minimum_q=s.q THEN 'at_minimum' ELSE 'above_minimum' END AS minimum_status
         FROM strict_pending s JOIN submission_comments c USING(entry_id,source_sha)
         JOIN dimension_opportunities d USING(hall,rank)""")

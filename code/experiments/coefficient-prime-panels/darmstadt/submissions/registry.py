@@ -569,7 +569,10 @@ def strict_review_rows(home, rows):
         for slot in selected:
             r = by_id[slot['entry_id']]
             obs = strict_observation(r, slot['source_sha'])
+            proof = {key:slot[key] for key in ('certified_minimum_q', 'minimum_certificate_id', 'minimum_status')
+                     if key in slot.keys() and slot[key] is not None}
             result.append({**r, **obs, 'note': slot['submission_comment'], 'observed': slot['observed'],
+                           **proof,
                            'submission_timing_sha': slot['submission_timing_sha'], 'repository_url': slot['repository_url'],
                            'dimension_origin': slot['dimension_origin'],
                            'hall': slot['hall'], 'svp_q_max': slot['svp_q_max'], 'snapshot_sha': slot['snapshot_sha'],

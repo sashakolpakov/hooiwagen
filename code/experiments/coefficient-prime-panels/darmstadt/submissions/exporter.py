@@ -50,7 +50,8 @@ def _validated_entry(row, rank, index, seed, filename):
     entry = {key: row[key] for key in ("id", "hnf_sha", "method", "ideal_use",
                                          "note", "link", "attribution")}
     for key in ("novelty", "source_sha", "organizer_status", "comparison", "dimension_origin",
-                "submission_timing_sha", "repository_url"):
+                "submission_timing_sha", "repository_url", "certified_minimum_q",
+                "minimum_certificate_id", "minimum_status"):
         if row.get(key):
             entry[key] = row[key]
     vector_hash = sha256(vector_bytes).digest()
@@ -280,6 +281,9 @@ def _review_form(entry):
     if entry.get("novelty"):
         lines.append(f"Method novelty: {entry['novelty']}")
     lines.extend(["", f"Squared norm: {entry['q']}    Rounded score: {entry['score']}"])
+    if entry.get("minimum_certificate_id"):
+        lines.extend([f"Certified minimum squared norm on this input: {entry['certified_minimum_q']}",
+                      f"Certificate ID in certified-minima.sqlite3: {entry['minimum_certificate_id']}"])
     if "svp_q_max" in entry:
         lines.append(f"Largest eligible integer squared norm for SVP: {entry['svp_q_max']}")
     elif hall == "SVP":

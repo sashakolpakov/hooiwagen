@@ -664,7 +664,7 @@ Squared norm: 4059165    Squared Approx cutoff: 3208377333    Length: 2014.737
 Uses the structure of ideal lattices: yes
 Method: Published Hooiwagen original-HNF preparation and closed-ball readout.
 Attribution: Hooiwagen
-Organizer note: Previously paid full benchmark took 1.092 CPU seconds. The published project worker took 367.85 CPU seconds, 367.90 elapsed; compilation recorded separately. complete original closed ball. The preceding signed Hooiwagen result supplied the radius. Hooiwagen repository https://github.com/sashakolpakov/hooiwagen
+Organizer note: Previously paid full benchmark took 1.092 CPU seconds. The published project worker took 367.85 CPU seconds, 367.90 elapsed; compilation recorded separately. complete original closed ball. The preceding signed Hooiwagen result supplied the radius. This entry has squared norm 4,059,165. The certified minimum on this input is 3,922,719. Proof archive https://github.com/sashakolpakov/hooiwagen/tree/darmstadt-submission-registry/code/experiments/coefficient-prime-panels/darmstadt/submissions/certified-minima Hooiwagen repository https://github.com/sashakolpakov/hooiwagen
 Reference: https://github.com/sashakolpakov/hooiwagen
 
 Rank 54 — rank-54_index-81_seed-147.txt
@@ -675,7 +675,7 @@ Squared norm: 3936737    Squared Approx cutoff: 2989638518    Length: 1984.121
 Uses the structure of ideal lattices: yes
 Method: Hooiwagen exact HNF carry, projected tours and signed physical readout
 Attribution: Hooiwagen
-Organizer note: Hooiwagen original-HNF preparation and projected search. 0.62 CPU s and 0.70 wall s. Squared norm 3936737. Hooiwagen repository https://github.com/sashakolpakov/hooiwagen
+Organizer note: Hooiwagen original-HNF preparation and projected search. 0.62 CPU s and 0.70 wall s. Squared norm 3936737. The certified minimum on this input is lower, at squared norm 3,617,552. Proof archive https://github.com/sashakolpakov/hooiwagen/tree/darmstadt-submission-registry/code/experiments/coefficient-prime-panels/darmstadt/submissions/certified-minima Hooiwagen repository https://github.com/sashakolpakov/hooiwagen
 Reference: https://www.latticechallenge.org/ideallattice-challenge/generator.php
 
 Rank 52 — rank-52_index-53_seed-130.txt
@@ -686,5 +686,5 @@ Squared norm: 3794855    Squared Approx cutoff: 2763285048    Length: 1948.039
 Uses the structure of ideal lattices: yes
 Method: Hooiwagen exact HNF carry, projected tours and signed physical readout
 Attribution: Hooiwagen
-Organizer note: Hooiwagen original-HNF preparation and projected search. 0.48 CPU s and 0.61 wall s. Squared norm 3794855. Hooiwagen repository https://github.com/sashakolpakov/hooiwagen
+Organizer note: Hooiwagen original-HNF preparation and projected search. 0.48 CPU s and 0.61 wall s. Squared norm 3794855. The certified minimum on this input is lower, at squared norm 3,427,815. Proof archive https://github.com/sashakolpakov/hooiwagen/tree/darmstadt-submission-registry/code/experiments/coefficient-prime-panels/darmstadt/submissions/certified-minima Hooiwagen repository https://github.com/sashakolpakov/hooiwagen
 Reference: https://www.latticechallenge.org/ideallattice-challenge/generator.php
