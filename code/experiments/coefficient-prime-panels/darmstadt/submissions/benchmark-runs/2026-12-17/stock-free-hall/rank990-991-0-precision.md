@@ -323,3 +323,26 @@ the shorter-word source. The new checkpoint demonstrates recovery
 for the arithmetic guard on this trajectory.
 [Matched restart receipt](../../../evidence/dcab0a7fd739a14e45340422abb602d2aeb7432ca9bacc968c3fd7b1411abbd7.gz) ·
 [Exact recovery trace](../../../evidence/e97cc1a7d5aa9dbdcd6e0e324207ab059496da4a6e43e81d2222f58691d27bdc.gz)
+
+The exponent-552 probe started from the same exact head-48 frame
+and retained intermediate row improvements under the physical
+metric, a common exponent-568 metric and its running metric.
+The best physical row appeared at swap 381, lowering the log₂
+squared grade from 1,220.229 to 1,183.130. The best terminal row
+had log₂ grade 1,197.800, about 26,074 times longer in squared
+norm than the retained word. The worker completed 4,096 swaps
+in 389.37 CPU seconds. Independent readback checked original
+membership and squared grades for all 48 retained rows and
+determinant one for the complete 604-row supported frame.
+[Independent checks and clocks](../../../evidence/839c7b22d53013036c2343d18d8b5eb84531b5177f202e9b09a08a9418ccc020.gz) ·
+[Transient and terminal grades](../../../evidence/adf3327364306b2376528005cd6eecbf7736f483c20fe38ea3a3d3fb3cdccb30.gz)
+
+The exact coordinate charts of the two retained winners allow
+simultaneous replacement of terminal rows 55 and 57. The
+corresponding 2-by-2 minor has determinant −1, so the resulting
+frame preserves the original supported lattice. This restores
+all three best observed grades, leaves the first 54 terminal
+rows intact, and keeps the peak exponent-552 coefficient
+width at 689 bits. The retained physical grade stays above
+the organizer cutoff.
+[Two-row unimodular reinsertion](../../../evidence/5f9e47b5c6c7013aa6136afa65586b01d88a1772879627317ec229f91316b6b8.gz)

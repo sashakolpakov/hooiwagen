@@ -421,6 +421,14 @@ projection in a 4.81-CPU-second readout. This covers the
 uncorrected pairs of the frozen donor bank.
 [Rank-88 original-HNF pair audit](../../../evidence/9edb6ba6a3219ca8f940b1c2196c64f9bd8b7c00d943a2a6a967c935963ab616.gz)
 
+At rank 92, index 188, the two signed residue channels priced
+all 1,319,830 nonzero signed relative labels from 118 verified
+donors. Every global phase of these pairs has squared norm at
+least 10,912,983. Both target bands are below that floor. A
+complete length-94 signed correlation agreed with each
+channel calculation. The bounded readout took 2.93 CPU seconds.
+[Rank-92 phase audit](../../../evidence/e88fed90a1445dcc8bc666cb1dedebe469d7e8f100b0f941610045a001122f65.gz)
+
 At rank 190, width 78 returned 122,275,000 and width 90
 reduced the best basis-row square to 114,756,530, below the
 posted leader of 118,302,679. The final rotation lowered it
