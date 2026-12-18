@@ -410,6 +410,17 @@ with both readout grades retained as the best observed.
 [Head-correction scopes](../../../evidence/48fe9faa6ef1b67b124d7f6fb99368c7544561689e5a49356aa3db59b41b933b.gz) ·
 [Seed-one head readout](../../../evidence/c0ccfb9e00222c6d01da6bde23433d00de1f2d3f6e9333ca9bd9ac8e53df5195.gz)
 
+On rank 88, index 115, seed zero, a broader readout priced
+1,869,313 nonzero signed relative labels from the 127 verified
+native and terminal donors. The lower bound for every physical
+phase was 6,800,133, above the strict Approx target of 6,398,370
+and the organizer SVP cutoff of 6,251,091. The earlier pair
+trial covers 12,304 of these relative labels. The additional
+1,857,009 labels were settled by the same exact primitive
+projection in a 4.81-CPU-second readout. This covers the
+uncorrected pairs of the frozen donor bank.
+[Rank-88 original-HNF pair audit](../../../evidence/9edb6ba6a3219ca8f940b1c2196c64f9bd8b7c00d943a2a6a967c935963ab616.gz)
+
 At rank 190, width 78 returned 122,275,000 and width 90
 reduced the best basis-row square to 114,756,530, below the
 posted leader of 118,302,679. The final rotation lowered it
@@ -782,6 +793,17 @@ experiment measures indirect exposure under an ascending cap. A
 spread-order follow-up makes a full tail window the second visit.
 [Matched clock and signed grades](../../../evidence/fbabb25d723976f6448cbcc6d61639034cadab41c98b76aa222f2b2f0cbb4cd0.gz) ·
 [Exact exposed-prefix audit](../../../evidence/46306ecab40ee376772cca76f52e8e0e334e75da02fc437f3400951a55644c43.gz)
+
+The spread-order arms also completed 400 million visits each.
+Both covered every physical row index in the first five windows.
+The extended arm directly exposed 87 rows outside the old span
+in its second window. Its best word uses 28 added directions,
+and every signed phase is outside the old rank-304 span.
+Its squared grade 43,062,424,073,730 is 9.64% above the spread
+control's 39,277,934,745,911. The added directions affected the
+returned word, and the earlier ascending grade remains the
+shortest observed in the comparison.
+[Matched signed spread results](../../../evidence/7a466c25f861144bc040473bafa5d6d4972c8c089a87213aa7bb02696d1e6555.gz)
 
 Prime-conductor phase scoring now uses the redundant coefficient cycle
 of length $p$. If the omitted coefficient is $x$, the physical squared

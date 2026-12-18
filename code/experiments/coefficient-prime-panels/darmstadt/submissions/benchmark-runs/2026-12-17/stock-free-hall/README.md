@@ -217,6 +217,13 @@ The serial schedule starts with the six prime conductors and uses
 48, 60 and 72, two tours and 600,000 visits per window. Archive files can
 be read directly with `--archive-dir`.
 
+The [next twelve vacancy fixtures](../../../evidence/f871f2db8c6a2bf9cbf7e2a3da65b7ccbc0a9ecca1e3fe086c60ccd0a6fc650a.gz)
+cover advertised dimensions 568–630. On each dimension the selector
+favored support for the exact live phase observer, then a sparse
+cyclotomic polynomial. The original seed-zero HNFs are hash-pinned.
+That serial schedule follows the 492–564 worker with the same widths,
+650,000 visits per window and 1,000 seconds per fixture.
+
 The [previously untested rank 102–200 manifest](../../../evidence/1da2b590b8190a476943c7fd08bf5842e9e503f5fc7e6c4487e49af437ecc57a.gz)
 pins 33 original fixtures covering 19 ranks. It includes public leaders
 from both halls and an advertised seed-zero input for the vacant SVP
