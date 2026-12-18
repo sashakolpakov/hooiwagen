@@ -3756,6 +3756,30 @@ The paired return remains above the organizer's squared cutoff of
 organizer input.
 [Matched original-coordinate readback and timing](../../../evidence/e131b1457d63a6e16ee4049a2c6ea3f875700ce6b2195fa36293ccbcd7d22289.gz).
 
+## Benchmark contract for tensor and torsor methods
+
+The original organizer HNF, seed, coefficient Euclidean norm and
+admission cutoff define the comparison. A returned word is expanded
+in the original coordinates and its signed membership and exact
+squared norm are verified there. A timing comparison uses the same
+fixture and output contract. It records basis preparation, chart
+construction, search and original-coordinate readback, with any
+shared paid state identified. Across different organizer fixtures,
+a Hall replacement establishes a dimension-level score comparison.
+
+| Method | Role in the original task |
+|---|---|
+| Tensor products | Represent the lattice in packets. A permutation preserves the norm directly, and a general integral chart uses its induced Euclidean Gram matrix. |
+| Algebraic tensors | Use rank, minors and divisibility to exclude parts of the original norm ball. State the precise family and radius for each exclusion. |
+| Torsors | Fix a residue or another invariant and minimize the norm on its affine fiber. Record how the label was supplied and verify each returned lift against the organizer HNF. |
+
+A section can produce a valid original-input candidate. A full
+shortest-vector claim requires a proof that covers the whole original
+lattice through the candidate radius. A uniqueness theorem for a
+supplied residue leaves the acquisition cost open. Any claim of a
+faster solver requires the complete measured costs for the same
+output contract. [Darmstadt participation rules](https://www.latticechallenge.org/ideallattice-challenge/#participation).
+
 ## Tensor coordinates under the original Euclidean norm
 
 The cost of a candidate is its original coefficient Euclidean norm.
@@ -3829,8 +3853,8 @@ If a compact basis maps to physical coordinates by $A$, the remaining
 optimization minimizes the exact shifted form from $A^\top A$.
 On the original rank-20, index-25 input, a weighted rank-eight
 section admits a free residue and a dependent residue. We fixed two
-nonzero values of the free residue and closed both shifted searches,
-using nine tree visits each. Their unique physical squared minima
+nonzero values taken from authenticated rows on that input and closed
+both shifted searches, using nine tree visits each. Their unique physical squared minima
 are 2,449,645,850,214,954 and 1,588,270,737,557,668. Both are above
 the organizer cutoff. The minima hold on the two specified fibers.
 [Literal HNF, exact shifted replay and clocks](../../../evidence/722f8be017030997990f571a19c6503732120b847e76a2639851ab3dfe43c8ee.gz).
@@ -3895,3 +3919,58 @@ tested phase. Recovering an unknown word from a label remains open.
 [Proof of orbit-label injectivity](../../../evidence/05772695938f8540d9cfc29ab8dd0b5be81a0e4a7582e2cd59d421fd028e7988.gz)
 · [Signed-phase replay summary](../../../evidence/4fa9a7678af3959c4effdb81126026a57032bb8a0c78440fa7b22c8fd84daf57.gz)
 · [Frozen replay archive](../../../evidence/41598a53242779962e040d4ed4d3702399b3aecb3cf5662fb024b251e5ca9b21.gz).
+
+**Joint conditioning retest.** On the original rank-320 input, we
+added the incumbent to one paid 256-row homogeneous frame. The
+resulting rank-257 chart uses the original norm on 320 coordinates.
+The packet projection of each row is an integer multiple of the
+incumbent's projection. A hit in the named affine fiber must have
+multiplier +1 or -1, with its sign chosen accordingly. The two arms
+put the incumbent first or last in the same chart. Every signed
+callback and terminal row was checked in the original HNF and
+classified by that multiplier. Both arms kept the incumbent at
+squared norm 6,451,244,911 when intermediate outputs were retained.
+Anchor-last found a shorter homogeneous row, 135,416,290,519
+squared against 195,086,740,562, but ended with only one target-fiber
+row up to sign, compared with 124 rows for anchor-first. The paid
+search stages used 42.59 and 42.69 native CPU seconds, respectively,
+with shared prior acquisition and zero new Hall candidates.
+[Anchor-first exact readback and clock](../../../evidence/7ffa5e102340159a41a95c7d0184952b145b43405073c1f52e6bdd97b1a90cfe.gz)
+· [Anchor-last exact readback and clock](../../../evidence/093799ff3a75d93de6131df4b05cc7751fb2c4cc0a91e8fc72cd48dba2b540df.gz).
+
+**Residues at the organizer root.** Lift the original organizer
+root to a simple root modulo the kth power of the modulus. The
+evaluation of an original ideal member is divisible by the modulus.
+Dividing it by the modulus gives a label with k−1 digits in that
+base. Equal labels force the kth power of the modulus to divide
+the integer resultant norm of the difference. The kernel has
+determinant equal to that kth power in the literal coefficient
+coordinates. A supplied label gives an explicit affine translate
+of the kernel.
+
+We checked the adjacent powers and literal row congruences of five
+original inputs. One digit is injective on the whole rank-320
+Approx ball and on the canonical signed orbits of both rank-512
+balls. Two digits are injective on both whole rank-1,024 balls. The
+ten replay words were supplied to check arithmetic. The four
+rank-1,024 examples are above cutoff. This experiment establishes
+uniqueness and an explicit chart for a supplied label. Acquisition
+of an unknown qualifying vector remains open.
+[Hensel-fiber proof and checks](../../../evidence/17030391dbc749f28c25f3d39ac1566f19453697dd795a43924db2f15b576d39.gz)
+· [Timing summary](../../../evidence/f3baa89f40055d464771b0f4a25ed0f0f9f61e4590e3efa347ff41af70e87fbc.gz)
+· [Replay](../../../evidence/097139310f6e931a68f05b8998fef3ea84f9bb609660eb5487e78c7a2b9e645e.gz).
+
+### Original SVP leaderboard continuation
+
+On the original rank-80, index-220, seed-1277 input, the Hooiwagen
+width-72 spread schedule reused its verified complete width-80
+frame. Two tours completed 23,296,066 visits in 15.89 CPU seconds
+and 15.90 elapsed. Independent readback priced 45,540 original
+phase scores from the signed callback and saved frames. The best
+squared norm remained 5,049,121. It is inside that original
+input's SVP cutoff of 5,713,863 and above the public replacement
+cap of 4,964,700 and lower-display cap of 4,961,756. This is a
+paid-state continuation with its own clock and zero new Hall
+candidates.
+[Native search and timing](../../../evidence/3f8ee9d4273b0b504848156ce06959b6e41c617c7b04ca241b98fd28ca9c6cd2.gz)
+· [Exact original-input readback](../../../evidence/e2288dd43292373684c3c808cb665c3ff7e386af1b04a2b567a972adff272b16.gz).
