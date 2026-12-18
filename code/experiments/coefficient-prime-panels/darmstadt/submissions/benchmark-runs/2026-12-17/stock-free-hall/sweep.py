@@ -90,6 +90,8 @@ def run_fixture(row, args):
             command.append("--shared-search")
         if args.live_prime_phase:
             command.append("--live-prime-phase")
+        if args.window_order == "spread":
+            command.extend(("--window-order", "spread"))
         flags = {"svp_cap": "--svp-q-max", "approx_cap": "--approx-q-max", "metric": "--metric"}
         for field, flag in flags.items():
             if field in row:
@@ -136,6 +138,8 @@ def main():
     parser.add_argument("--shared-search", action="store_true", help="Observe both halls in one wide search")
     parser.add_argument("--live-prime-phase", action="store_true",
                         help="Grade observed phases during wide tours at odd prime-power conductors and their doubles")
+    parser.add_argument("--window-order", choices=("ascending", "spread"), default="ascending",
+                        help="Search the head and tail before bisecting gaps between windows")
     parser.add_argument("--progress", action="store_true", help="Report completed stages in each fixture log")
     args = parser.parse_args()
     if min(args.jobs, args.nodes, args.tours, args.seconds, min(args.widths)-1) <= 0:
@@ -146,6 +150,8 @@ def main():
         parser.error("Shared search requires --wide-search")
     if args.live_prime_phase and not args.wide_search:
         parser.error("Live prime phase pricing requires --wide-search")
+    if args.window_order == "spread" and not args.wide_search:
+        parser.error("Spread window order requires --wide-search")
     args.output = args.output.resolve()
     args.output.mkdir(parents=True, exist_ok=True)
     lock = (args.output / "campaign.lock").open("a")
@@ -165,6 +171,8 @@ def main():
         configuration["shared_search"] = True
     if args.live_prime_phase:
         configuration["live_prime_phase"] = True
+    if args.window_order == "spread":
+        configuration["window_order"] = "spread"
     path = args.output / "configuration.json"
     if path.exists() and json.loads(path.read_bytes()) != configuration:
         raise ValueError("A changed configuration requires a separate output directory")

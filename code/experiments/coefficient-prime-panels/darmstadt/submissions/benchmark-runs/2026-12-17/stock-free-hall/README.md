@@ -169,6 +169,14 @@ phase at squared norm 54,858,977.
 [Reproduction commands](../../../evidence/2c82535faee06fe9f96f4ff337d1131ab2bc6c18eaeb523386f35d32c0aa9799.gz) ·
 [Independent replay](../../../evidence/7f4b9f699f2837d64cbebb6fd0011ee3a4053af12208ddd987914a87455ca90f.gz)
 
+`--window-order spread` starts each wide tour with the first and
+last full-width windows. It then bisects the intervening gaps in
+breadth-first order before visiting the shortened tail windows.
+This gives a guarded tour a chance to use later rows early. At
+width 88, the first five windows cover every row index on both
+304- and 336-row controls. The default order is ascending.
+[Native schedule checks](../../../evidence/fd745cd8e7adff70e62117d7861c551c9dfd7f93e3a37d6b836062adb8d427e3.gz)
+
 The [December 17 manifest](downloaded-30-manifest.json) pins the 161 previously
 unseen members of the 30 supplied archives. The other 20 of 181 members matched
 the registry by uncompressed HNF SHA-256. Use the organizer ZIPs directly for
@@ -215,6 +223,16 @@ from both halls and an advertised seed-zero input for the vacant SVP
 slot at rank 200. The serial cold run uses widths 42, 54 and 66, two
 tours, 350,000 visits per window and 150 seconds per fixture. It follows
 the rank-178 matched runs on the same background worker allocation.
+
+A second cold portfolio uses both original seeds at the dyadic
+dimensions 256, 512 and 1,024. Rank 256 uses its full support with
+720 seconds per fixture, and ranks 512 and 1,024 use determinant-priced
+supports 380 and 708 with 1,200 seconds per fixture. Each fixture has
+independent organizer SVP and Approx targets. For occupied Approx
+slots the targets also enforce the displayed-score replacement rule.
+[Rank 256](../../../evidence/9460e869aeaad46a18502d93bc30d21c770a63089c5469b638941ea575d2895b.gz) ·
+[Rank 512](../../../evidence/c1633526ded84da25436800b5b1973dce9a16bf7ae4b20c2500d44314f894054.gz) ·
+[Rank 1,024](../../../evidence/77c4cd78e947e901060ec2736f94c3c9f40e4c9cf570ad436bede633eca7794d.gz)
 
 The [rank 88–96 leader targets](leader-targets-88-96.json) use the original
 HNF hashes and integer targets from the saved standings. Both halls are

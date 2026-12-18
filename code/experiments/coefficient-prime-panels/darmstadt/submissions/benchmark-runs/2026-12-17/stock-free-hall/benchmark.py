@@ -329,6 +329,7 @@ def search(args, original, polynomial, frame, worker, deadline, report, other_ta
     live_layout = None
     if args.wide_search and getattr(args, "live_prime_phase", False):
         live_layout = live_phase_layout(original.index, polynomial)
+    window_order = getattr(args, "window_order", "ascending")
     if args.wide_search:
         cycle = 0
     columns = support if args.wide_search else n
@@ -354,6 +355,8 @@ def search(args, original, polynomial, frame, worker, deadline, report, other_ta
             command.append(str(args.centered_cycle or 0))
         if live_layout:
             command.extend(map(str, live_layout))
+        if window_order == "spread":
+            command.append(window_order)
         code, terminal, trace, cpu, wall = execute(command, deadline,
                                                   payload, stage/"trace.log")
 
@@ -402,6 +405,8 @@ def search(args, original, polynomial, frame, worker, deadline, report, other_ta
                     input_sha256=digest(payload), trace_sha256=digest(trace), events=len(events))
         if live_layout:
             item["live_prime_cycle"], item["live_phase_stride"] = live_layout
+        if window_order == "spread":
+            item["window_order"] = window_order
         if not finished and code == 0:
             rows = [list(map(int, line.split())) for line in terminal.splitlines()]
             if len(rows) != support or any(len(row) != columns or any(row[support:]) for row in rows):
@@ -665,6 +670,8 @@ def main():
     parser.add_argument("--shared-search", action="store_true", help="Observe both halls in one wide search")
     parser.add_argument("--live-prime-phase", action="store_true",
                         help="Grade observed phases during wide tours at odd prime-power conductors and their doubles")
+    parser.add_argument("--window-order", choices=("ascending", "spread"), default="ascending",
+                        help="Search the head and tail before bisecting gaps between windows")
     parser.add_argument("--progress", action="store_true", help="Write completed stage reports to stderr")
     args = parser.parse_args()
     if min(args.widths) < 2 or args.tours < 1 or args.nodes < 1 or args.seconds <= 0:
@@ -677,6 +684,8 @@ def main():
         parser.error("Shared search requires --hall both and --wide-search")
     if args.live_prime_phase and not args.wide_search:
         parser.error("Live prime phase pricing requires --wide-search")
+    if args.window_order == "spread" and not args.wide_search:
+        parser.error("Spread window order requires --wide-search")
     return benchmark(args)
 
 

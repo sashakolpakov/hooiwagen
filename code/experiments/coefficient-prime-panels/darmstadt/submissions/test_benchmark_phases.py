@@ -53,17 +53,19 @@ class BenchmarkPhaseTest(unittest.TestCase):
         with TemporaryDirectory() as directory:
             args = SimpleNamespace(support=4, wide_search=True, widths=[2, 3], native_metric=0,
                                    tours=1, nodes=100, output=Path(directory), centered_cycle=None,
-                                   progress=False)
+                                   progress=False, window_order="spread", live_prime_phase=True)
             with patch.object(benchmark, "execute", side_effect=stages) as worker:
                 benchmark.search_both_wide(args, basis, [1]*5, frame, "observe",
                                            benchmark.time.monotonic()+10, report)
             self.assertEqual(worker.call_count, 2)
             self.assertTrue((args.output/"shared/width-2/terminal.basis").is_file())
+            self.assertEqual(worker.call_args_list[0].args[0][2:], ["0", "5", "1", "spread"])
             native_header = worker.call_args_list[0].args[2].splitlines()[0].split()
             self.assertEqual(int(native_header[-1]), (1 << 62)-1)
         self.assertEqual(report["halls"]["svp"]["qualifier"]["q"], 4)
         self.assertEqual(report["halls"]["approx"]["qualifier"]["q"], 13)
         self.assertEqual(len(report["shared_search"]["stages"]), 2)
+        self.assertEqual(report["shared_search"]["stages"][0]["window_order"], "spread")
         self.assertIsNone(report["halls"]["svp"]["total_cpu"])
 
     def test_wide_timeout_retains_last_complete_verified_tour(self):

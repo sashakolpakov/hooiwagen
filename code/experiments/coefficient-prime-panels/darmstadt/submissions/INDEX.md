@@ -2,7 +2,7 @@
 
 [End-to-end Hooiwagen queue](STRICT-CAMPAIGN.csv) · [Historical method comparisons](HOOIWAGEN-ENTRIES.csv) · [Whole-list assessment](WHOLE-LIST.md) · [Every posting](ALL-POSTINGS.csv) · [Vacancies and replacements](HALL-DIMENSIONS.csv)
 
-6929 distinct signed vectors on 591 organizer inputs. 1125 public organizer posting observations across 3 archived snapshots. 0 manual submission status events recorded.
+6943 distinct signed vectors on 603 organizer inputs. 1125 public organizer posting observations across 3 archived snapshots. 0 manual submission status events recorded.
 
 ## End-to-end Hooiwagen Approx-SVP package
 
@@ -55,6 +55,7 @@
 | 198 | 398 | 0 | 1,928,781,085 | 40,878,499,038 | No exact signed match in archived Approx-SVP postings | [Form text](vectors/398-0/1928781085-9f71b344f3a0faab.txt) |
 | 196 | 394 | 0 | 1,558,486,234 | 40,171,614,575 | No exact signed match in archived Approx-SVP postings | [Form text](vectors/394-0/1558486234-1e6000d7361c95f1.txt) |
 | 190 | 191 | 0 | 114,566,261 | 37,661,817,178 | No exact signed match in archived Approx-SVP postings | [Form text](vectors/191-0/114566261-1b0ae42fef037089.txt) |
+| 82 | 83 | 4 | 6,035,917 | 7,045,106,654 | No exact signed match in archived Approx-SVP postings | [Form text](vectors/83-4/6035917-61a1ab969576ae1b.txt) |
 | 80 | 165 | 0 | 5,764,687 | 6,656,472,908 | No exact signed match in archived Approx-SVP postings | [Form text](vectors/165-0/5764687-e089740102e5a1f8.txt) |
 | 78 | 79 | 65 | 5,640,165 | 6,346,271,871 | No exact signed match in archived Approx-SVP postings | [Form text](vectors/79-65/5640165-e76a5d748e46b1d5.txt) |
 | 72 | 182 | 1 | 5,169,771 | 5,334,364,759 | No exact signed match in archived Approx-SVP postings | [Form text](vectors/182-1/5169771-0717c18bce1dfc4d.txt) |
@@ -69,7 +70,7 @@
 
 ## Historical entries with designated halls
 
-547 signed entries with a target hall and source attribution.
+561 signed entries with a target hall and source attribution.
 
 | Target hall | Rank | Index | Seed | Squared length | Attribution | Signed vector |
 |---|---:|---:|---:|---:|---|---|
@@ -262,6 +263,10 @@
 | Approx-SVP | 72 | 182 | 71 | 5,287,686 | Hooiwagen [Source](https://www.latticechallenge.org/ideallattice-challenge/generator.php) | [Vector](vectors/182-71/5287686-289d1fe2ebf94750.txt) |
 | Approx-SVP | 78 | 79 | 0 | 6,213,294 | Hooiwagen [Source](https://www.latticechallenge.org/ideallattice-challenge/generator.php) | [Vector](vectors/79-0/6213294-3af2d70d24a70f77.txt) |
 | Approx-SVP | 78 | 79 | 1 | 5,816,457 | Hooiwagen [Source](https://www.latticechallenge.org/ideallattice-challenge/generator.php) | [Vector](vectors/79-1/5816457-19b83912d62c18d7.txt) |
+| Approx-SVP | 78 | 79 | 2 | 6,548,806 | Hooiwagen [Source](https://www.latticechallenge.org/ideallattice-challenge/) | [Vector](vectors/79-2/6548806-25d79da614e828d9.txt) |
+| Approx-SVP | 78 | 79 | 3 | 5,872,260 | Hooiwagen [Source](https://www.latticechallenge.org/ideallattice-challenge/) | [Vector](vectors/79-3/5872260-b2a3f28c5b5bfb9e.txt) |
+| Approx-SVP | 78 | 79 | 4 | 6,165,823 | Hooiwagen [Source](https://www.latticechallenge.org/ideallattice-challenge/) | [Vector](vectors/79-4/6165823-5a5ee5e157cae9f5.txt) |
+| Approx-SVP | 78 | 79 | 5 | 7,245,135 | Hooiwagen [Source](https://www.latticechallenge.org/ideallattice-challenge/) | [Vector](vectors/79-5/7245135-f0389edae8036c9a.txt) |
 | Approx-SVP | 78 | 79 | 21 | 5,851,836 | Hooiwagen [Source](https://www.latticechallenge.org/ideallattice-challenge/generator.php) | [Vector](vectors/79-21/5851836-0c93433aa9b9a44e.txt) |
 | Approx-SVP | 78 | 79 | 65 | 5,640,165 | Hooiwagen [Source](https://www.latticechallenge.org/ideallattice-challenge/generator.php) | [Vector](vectors/79-65/5640165-e76a5d748e46b1d5.txt) |
 | Approx-SVP | 78 | 79 | 66 | 5,933,080 | Hooiwagen [Source](https://www.latticechallenge.org/ideallattice-challenge/generator.php) | [Vector](vectors/79-66/5933080-034e516a4c562578.txt) |
@@ -278,8 +283,16 @@
 | Approx-SVP | 80 | 300 | 0 | 5,879,693 | Hooiwagen [Source](https://www.latticechallenge.org/ideallattice-challenge/generator.php) | [Vector](vectors/300-0/5879693-ae0d3f2d94f062c0.txt) |
 | Approx-SVP | 82 | 83 | 0 | 6,453,807 | Hooiwagen [Source](https://www.latticechallenge.org/ideallattice-challenge/generator.php) | [Vector](vectors/83-0/6453807-23d7457c69422d69.txt) |
 | Approx-SVP | 82 | 83 | 1 | 6,542,117 | Hooiwagen [Source](https://www.latticechallenge.org/ideallattice-challenge/generator.php) | [Vector](vectors/83-1/6542117-d565db399db65b3a.txt) |
+| Approx-SVP | 82 | 83 | 2 | 7,872,635 | Hooiwagen [Source](https://www.latticechallenge.org/ideallattice-challenge/) | [Vector](vectors/83-2/7872635-6094398848e7d137.txt) |
+| Approx-SVP | 82 | 83 | 3 | 7,678,810 | Hooiwagen [Source](https://www.latticechallenge.org/ideallattice-challenge/) | [Vector](vectors/83-3/7678810-230efd459e6810c0.txt) |
+| Approx-SVP | 82 | 83 | 4 | 6,035,917 | Hooiwagen [Source](https://www.latticechallenge.org/ideallattice-challenge/) | [Vector](vectors/83-4/6035917-61a1ab969576ae1b.txt) |
+| Approx-SVP | 82 | 83 | 5 | 7,657,241 | Hooiwagen [Source](https://www.latticechallenge.org/ideallattice-challenge/) | [Vector](vectors/83-5/7657241-b17c25489f239a69.txt) |
 | Approx-SVP | 84 | 129 | 0 | 6,564,414 | Hooiwagen [Source](https://www.latticechallenge.org/ideallattice-challenge/generator.php) | [Vector](vectors/129-0/6564414-214cfd5854b6ce64.txt) |
 | Approx-SVP | 84 | 129 | 1 | 6,639,336 | Hooiwagen [Source](https://www.latticechallenge.org/ideallattice-challenge/generator.php) | [Vector](vectors/129-1/6639336-707308020dabae79.txt) |
+| Approx-SVP | 84 | 129 | 2 | 8,199,111 | Hooiwagen [Source](https://www.latticechallenge.org/ideallattice-challenge/) | [Vector](vectors/129-2/8199111-46d6e6c1c2596571.txt) |
+| Approx-SVP | 84 | 129 | 3 | 8,175,253 | Hooiwagen [Source](https://www.latticechallenge.org/ideallattice-challenge/) | [Vector](vectors/129-3/8175253-ddb52b27c3bef25f.txt) |
+| Approx-SVP | 84 | 129 | 4 | 7,264,834 | Hooiwagen [Source](https://www.latticechallenge.org/ideallattice-challenge/) | [Vector](vectors/129-4/7264834-08f0165f742af22b.txt) |
+| Approx-SVP | 84 | 129 | 5 | 7,811,426 | Hooiwagen [Source](https://www.latticechallenge.org/ideallattice-challenge/) | [Vector](vectors/129-5/7811426-96defc7dd4507a84.txt) |
 | Approx-SVP | 88 | 89 | 1 | 8,375,260 | Hooiwagen | [Vector](vectors/89-1/8375260-c91695a203f6b8d9.txt) |
 | Approx-SVP | 88 | 89 | 1 | 8,378,165 | Hooiwagen | [Vector](vectors/89-1/8378165-368aae7659ecaa8e.txt) |
 | Approx-SVP | 88 | 89 | 1 | 8,271,551 | Hooiwagen | [Vector](vectors/89-1/8271551-48136253c46262e7.txt) |
@@ -320,6 +333,7 @@
 | Approx-SVP | 160 | 660 | 0 | 62,430,749 | Hooiwagen [Source](https://www.latticechallenge.org/ideallattice-challenge/download/ideallatticedim160.zip) | [Vector](vectors/660-0/62430749-a187c635601ee749.txt) |
 | Approx-SVP | 166 | 167 | 0 | 54,858,977 | Hooiwagen [Source](https://www.latticechallenge.org/ideallattice-challenge/download/ideallatticedim166.zip) | [Vector](vectors/167-0/54858977-bca9c1a166725d03.txt) |
 | Approx-SVP | 184 | 470 | 0 | 52,364,416 | Public source: Jean-Christophe Deneuville. Transformation: Hooiwagen. [Source](https://www.latticechallenge.org/ideallattice-challenge/solution.php?id=137&filename=alphasvphalloffame.txt) | [Vector](vectors/470-0/52364416-82bf37dd3d5ad41f.txt) |
+| Approx-SVP | 184 | 470 | 0 | 82,829,333 | Hooiwagen [Source](https://www.latticechallenge.org/ideallattice-challenge/download/ideallatticedim184.zip) | [Vector](vectors/470-0/82829333-26bfba0bf669d08c.txt) |
 | Approx-SVP | 192 | 576 | 0 | 293,059,590 | Hooiwagen [Source](https://www.latticechallenge.org/ideallattice-challenge/download/ideallatticedim192.zip) | [Vector](vectors/576-0/293059590-e4e7c62ac0f1b1ce.txt) |
 | Approx-SVP | 196 | 197 | 0 | 923,913,871 | Hooiwagen project. Stock reduction supplied input rows. Hooiwagen selected a shorter cyclotomic representative. [Source](https://www.latticechallenge.org/ideallattice-challenge/download/ideallatticedim196.zip) | [Vector](vectors/197-0/923913871-794119b09041c612.txt) |
 | Approx-SVP | 198 | 199 | 0 | 986,526,596 | Hooiwagen project. Stock reduction supplied input rows. Hooiwagen selected a shorter cyclotomic representative. [Source](https://www.latticechallenge.org/ideallattice-challenge/download/ideallatticedim198.zip) | [Vector](vectors/199-0/986526596-1ad8649a170aa032.txt) |
@@ -618,6 +632,7 @@
 | SVP | 72 | 222 | 0 | 4,601,380 | Hooiwagen [Source](https://www.latticechallenge.org/ideallattice-challenge/generator.php) | [Vector](vectors/222-0/4601380-a0624aa7fbb0e475.txt) |
 | SVP | 78 | 79 | 64 | 5,577,633 | Hooiwagen [Source](https://www.latticechallenge.org/ideallattice-challenge/generator.php) | [Vector](vectors/79-64/5577633-b80686ec5ada3362.txt) |
 | SVP | 78 | 79 | 65 | 5,529,757 | Hooiwagen [Source](https://www.latticechallenge.org/ideallattice-challenge/generator.php) | [Vector](vectors/79-65/5529757-a354aae2e2afdf59.txt) |
+| SVP | 82 | 83 | 4 | 5,775,877 | Hooiwagen [Source](https://www.latticechallenge.org/ideallattice-challenge/) | [Vector](vectors/83-4/5775877-40ceaaa06ab0b2fd.txt) |
 | SVP | 128 | 510 | 0 | 8,203,641 | Public source: Renya Hashimoto, Yuntao Wang. Transformation: Hooiwagen. [Source](https://www.latticechallenge.org/ideallattice-challenge/solution.php?id=39&filename=svphalloffame.txt) | [Vector](vectors/510-0/8203641-41b5db182fe48e93.txt) |
 | SVP | 160 | 187 | 0 | 10,565,533 | Public source: Leizhang Wang, Yuntao Wang, Baocang Wang. Transformation: Hooiwagen. [Source](https://www.latticechallenge.org/ideallattice-challenge/solution.php?id=9&filename=svphalloffame.txt) | [Vector](vectors/187-0/10565533-ac99a518c9c53021.txt) |
 
@@ -935,6 +950,10 @@ The shortest archived vector can be a credited reference or an above-cutoff rese
 | 72 | 222 | 0 | 107 | [4,601,380](vectors/222-0/4601380-a0624aa7fbb0e475.txt) | — |
 | 78 | 79 | 0 | 145 | [5,386,912](vectors/79-0/5386912-7e84ec975e71549c.txt) | — |
 | 78 | 79 | 1 | 3 | [5,816,457](vectors/79-1/5816457-19b83912d62c18d7.txt) | — |
+| 78 | 79 | 2 | 1 | [6,548,806](vectors/79-2/6548806-25d79da614e828d9.txt) | — |
+| 78 | 79 | 3 | 1 | [5,872,260](vectors/79-3/5872260-b2a3f28c5b5bfb9e.txt) | — |
+| 78 | 79 | 4 | 1 | [6,165,823](vectors/79-4/6165823-5a5ee5e157cae9f5.txt) | — |
+| 78 | 79 | 5 | 1 | [7,245,135](vectors/79-5/7245135-f0389edae8036c9a.txt) | — |
 | 78 | 79 | 21 | 4 | [5,169,154](vectors/79-21/5169154-e11e5633ac8a2dd8.txt) | [5,174,482](vectors/79-21/5174482-dacd5b637446f04e.txt) |
 | 78 | 79 | 64 | 1 | [5,577,633](vectors/79-64/5577633-b80686ec5ada3362.txt) | — |
 | 78 | 79 | 65 | 2 | [5,529,757](vectors/79-65/5529757-a354aae2e2afdf59.txt) | [5,640,165](vectors/79-65/5640165-e76a5d748e46b1d5.txt) |
@@ -952,8 +971,16 @@ The shortest archived vector can be a credited reference or an above-cutoff rese
 | 80 | 300 | 0 | 126 | [5,879,693](vectors/300-0/5879693-ae0d3f2d94f062c0.txt) | — |
 | 82 | 83 | 0 | 159 | [5,689,547](vectors/83-0/5689547-b2ca725d58f72b4c.txt) | — |
 | 82 | 83 | 1 | 2 | [6,542,117](vectors/83-1/6542117-d565db399db65b3a.txt) | — |
+| 82 | 83 | 2 | 1 | [7,872,635](vectors/83-2/7872635-6094398848e7d137.txt) | — |
+| 82 | 83 | 3 | 1 | [7,678,810](vectors/83-3/7678810-230efd459e6810c0.txt) | — |
+| 82 | 83 | 4 | 2 | [5,775,877](vectors/83-4/5775877-40ceaaa06ab0b2fd.txt) | [6,035,917](vectors/83-4/6035917-61a1ab969576ae1b.txt) |
+| 82 | 83 | 5 | 1 | [7,657,241](vectors/83-5/7657241-b17c25489f239a69.txt) | — |
 | 84 | 129 | 0 | 107 | [5,123,297](vectors/129-0/5123297-f5dc102066a7bf89.txt) | — |
 | 84 | 129 | 1 | 2 | [6,639,336](vectors/129-1/6639336-707308020dabae79.txt) | — |
+| 84 | 129 | 2 | 1 | [8,199,111](vectors/129-2/8199111-46d6e6c1c2596571.txt) | — |
+| 84 | 129 | 3 | 1 | [8,175,253](vectors/129-3/8175253-ddb52b27c3bef25f.txt) | — |
+| 84 | 129 | 4 | 1 | [7,264,834](vectors/129-4/7264834-08f0165f742af22b.txt) | — |
+| 84 | 129 | 5 | 1 | [7,811,426](vectors/129-5/7811426-96defc7dd4507a84.txt) | — |
 | 88 | 89 | 0 | 4 | [6,159,119](vectors/89-0/6159119-a294c8bc91c9c725.txt) | — |
 | 88 | 89 | 1 | 325 | [7,667,496](vectors/89-1/7667496-284782c6edb741d3.txt) | — |
 | 88 | 115 | 0 | 3 | [5,853,337](vectors/115-0/5853337-d521abc767cc8cce.txt) | — |
@@ -1052,7 +1079,7 @@ The shortest archived vector can be a credited reference or an above-cutoff rese
 | 180 | 181 | 0 | 4 | [12,503,432](vectors/181-0/12503432-871288b34bdedff0.txt) | — |
 | 180 | 362 | 0 | 3 | [12,503,432](vectors/362-0/12503432-e7263d08d99d8c7d.txt) | — |
 | 180 | 558 | 0 | 1 | [45,395,784](vectors/558-0/45395784-4127e8922b3f505f.txt) | — |
-| 184 | 470 | 0 | 2 | [52,364,416](vectors/470-0/52364416-82bf37dd3d5ad41f.txt) | — |
+| 184 | 470 | 0 | 3 | [52,364,416](vectors/470-0/52364416-82bf37dd3d5ad41f.txt) | — |
 | 190 | 191 | 0 | 9 | [114,566,261](vectors/191-0/114566261-1b0ae42fef037089.txt) | [114,566,261](vectors/191-0/114566261-1b0ae42fef037089.txt) |
 | 192 | 576 | 0 | 1 | [293,059,590](vectors/576-0/293059590-e4e7c62ac0f1b1ce.txt) | — |
 | 192 | 840 | 0 | 1 | [61,479,385](vectors/840-0/61479385-695a1b3cabf3a2a4.txt) | — |

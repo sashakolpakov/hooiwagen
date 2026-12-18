@@ -449,6 +449,14 @@ It exceeds the posted rank-192 Approx leader by a factor of 4.77.
 The full chain from the organizer HNF used 1,401.36 CPU seconds.
 [Original-input receipt](../../../evidence/a1338044dad3b9fcde99a9103abd73e369a4ff95dff96497b14a97ce0c34d819.gz)
 
+On rank 184, index 470, seed zero, width 78 improved the paid
+checkpoint to 82,829,333, a 17.85% smaller squared norm. The new
+signed word is in the organizer Approx band and is 1.568 times
+the listed Approx leader. Widths 90 and 100 reused the improved
+checked frame and returned no shorter observed row. The three
+stages used 1,391.17 CPU seconds after the paid preparation.
+[Signed readback and three stage timings](../../../evidence/45ea77ea87d0bbfffbecc6e18106319545a604d04afa08137437e5e8448c7834.gz)
+
 ### Phase selection during a projected tour
 
 At an odd prime-power conductor $m=p^a$, put $d=p^{a-1}$ and
@@ -479,6 +487,17 @@ stage totals were 0.069 versus 0.082 CPU seconds at conductor 81 and
 predeclared tighter hall targets.
 [Independent phase checks](../../../evidence/dfc70eacee5b8b37ec234825d88446877b043ce1e474a1515fb5ec2208ca03d7.gz) ·
 [Matched traces and checkpoints](../../../evidence/3fa0091c47159925107311a8a2b86dce877447c5e7dd55b64cd5adcc1decf6d3.gz)
+
+In the prime-power cycle, each original class has at most $p-1$
+nonzero entries. Cauchy gives $S_r^2\leq(p-1)Q_r$, so its
+centered grade is at least $Q_r/p$. Summing the classes shows
+that every phase has squared grade at least $Q/p$ for initial
+grade $Q$. At rank 498, index 499, the exact observer minima
+across the three widths leave a uniform integer floor of
+428,875,317,916 on the phases of all fully scored rows. The
+rank's Approx cutoff is 260,043,105,220. Further phase readout
+of these rows cannot find a qualifier.
+[Stage traces and score check](../../../evidence/782f69529b918c27a86df060dea2504127da6795075b7b42e7039ab4133bed96.gz)
 
 On the frozen rank-280 frame, the live observer screened 10,398
 physical rows and priced just one row's phase grades. The qualifying
@@ -696,6 +715,17 @@ though the exact 336-row ceiling is inside the cutoff. This run
 quantifies the extraction gap on a certified board-bearing head.
 [Signed run receipt](../../../evidence/51ce1fef9faffef86cb5dc00fa6484b928a0e187f1e04e6dfd568ecb6a8c26da.gz) ·
 [Independent orbit and prefix check](../../../evidence/876e5babc0c1619b91a1ddf4e22f2ada20774575ac7c4d75412ae9a0922e3314.gz)
+
+The rank-504 readout pads a donor to a $5\times127$ residue grid
+and removes both sets of class means. The two averaging operators
+commute, and their joint complement is the primitive Fourier
+projection. Its squared norm is invariant under rotation and
+lower-bounds every physical representative. Exact integer cyclic
+correlation priced 892,773 nonzero signed relative pairs from the
+37 recorded donors, including repeated donors at distinct phases.
+Every phase of those pairs has squared norm at least
+298,418,351,741,374. The readout took 1.506 CPU seconds.
+[Exact pair scan and scope](../../../evidence/a8166f4f4b6a65dedab58eadfb15e7d3dae595857c9645408e7c292d0c164ef9.gz)
 
 Prime-conductor phase scoring now uses the redundant coefficient cycle
 of length $p$. If the omitted coefficient is $x$, the physical squared

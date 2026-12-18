@@ -214,11 +214,37 @@ static void relax(Reducer &r,int left,int right) {
     }
 }
 
+static std::vector<int> window_starts(int rank,int width,bool spread) {
+    std::vector<int> starts;
+    if (!spread) {
+        for (int start=0;start<rank-1;++start) starts.push_back(start);
+        return starts;
+    }
+    const int last=std::max(0,rank-width);
+    starts.push_back(0);
+    if (last) {
+        starts.push_back(last);
+        std::vector<std::pair<int,int>> gaps{{0,last}};
+        for (std::size_t i=0;i<gaps.size();++i) {
+            const auto [left,right]=gaps[i];
+            if (right-left<2) continue;
+            const int middle=left+(right-left)/2;
+            starts.push_back(middle);
+            gaps.emplace_back(left,middle);
+            gaps.emplace_back(middle,right);
+        }
+    }
+    for (int start=last+1;start<rank-1;++start) starts.push_back(start);
+    return starts;
+}
+
 int main(int argc,char **argv) {
     try {
         int n,a,b,metric,width,tours;
         long nodes;
         std::uint64_t small,large;
+        const bool spread=argc>2 && std::string(argv[argc-1])=="spread";
+        if (spread) --argc;
         const int centered_cycle=argc>=3?std::stoi(argv[2]):0;
         const int signed_cycle=argc>=4?std::stoi(argv[3]):0;
         const int stride=argc==5?std::stoi(argv[4]):1;
@@ -240,10 +266,16 @@ int main(int argc,char **argv) {
         r.centered_cycle=centered_cycle;
         r.run();
         for (int i=0;i<n;++i) observer.grade(r.rows,i,0,i,"initial_relax");
+        const auto starts=window_starts(n,width,spread);
+        if (spread) {
+            std::cerr<<"window_order spread";
+            for (int first:starts) std::cerr<<" "<<first;
+            std::cerr<<'\n';
+        }
         for (int tour=0;tour<tours;++tour) {
             int improved=0;
             long visited=0;
-            for (int first=0;first<n-1;++first) {
+            for (int first:starts) {
                 const int end=std::min(first+width,n);
                 Window window(r,first,end,nodes,tour%2?1.15L:1.35L);
                 window.search(end-1,0);
