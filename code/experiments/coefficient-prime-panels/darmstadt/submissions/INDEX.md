@@ -1,6 +1,6 @@
 # Darmstadt entry index
 
-[End-to-end Hooiwagen queue](STRICT-CAMPAIGN.csv) · [Historical method comparisons](HOOIWAGEN-ENTRIES.csv) · [Whole-list assessment](WHOLE-LIST.md) · [Every posting](ALL-POSTINGS.csv) · [Vacancies and replacements](HALL-DIMENSIONS.csv)
+[End-to-end Hooiwagen queue](Darmstadt-Review.zip) · [Historical method comparisons](HOOIWAGEN-ENTRIES.csv) · [Whole-list assessment](WHOLE-LIST.md) · [Every posting](ALL-POSTINGS.csv) · [Vacancies and replacements](HALL-DIMENSIONS.csv)
 
 26855 distinct signed vectors on 1615 organizer inputs. 2269 public organizer posting observations across 6 archived snapshots. 0 manual submission status events recorded.
 
@@ -69,25 +69,6 @@
 | 56 | 87 | 10 | 4,059,165 | 3,208,377,333 | No exact signed match in archived Approx-SVP postings | [Form text](vectors/87-10/4059165-c54eb4aaaaae9232.txt) |
 | 54 | 81 | 147 | 3,936,737 | 2,989,638,518 | No exact signed match in archived Approx-SVP postings | [Form text](vectors/81-147/3936737-49b16aa260c7369d.txt) |
 | 52 | 53 | 130 | 3,794,855 | 2,763,285,048 | No exact signed match in archived Approx-SVP postings | [Form text](vectors/53-130/3794855-9e4b29ddc21849f5.txt) |
-| 48 | 144 | 0 | 3,515,349 | 2,352,673,502 | No exact signed match in archived Approx-SVP postings | [Form text](vectors/144-0/3515349-90806fd14f29b268.txt) |
-| 46 | 47 | 0 | 3,409,902 | 2,168,299,672 | No exact signed match in archived Approx-SVP postings | [Form text](vectors/47-0/3409902-ed96d055d088e724.txt) |
-| 44 | 92 | 23 | 3,265,582 | 1,987,176,478 | No exact signed match in archived Approx-SVP postings | [Form text](vectors/92-23/3265582-d8367559dc4b82da.txt) |
-| 42 | 43 | 0 | 3,153,182 | 1,821,632,272 | No exact signed match in archived Approx-SVP postings | [Form text](vectors/43-0/3153182-33cab2ec990ab2e7.txt) |
-| 40 | 41 | 0 | 3,272,671 | 1,665,068,896 | No exact signed match in archived Approx-SVP postings | [Form text](vectors/41-0/3272671-0e64e6c69083a0fb.txt) |
-| 36 | 37 | 27 | 2,699,513 | 1,315,349,052 | No exact signed match in archived Approx-SVP postings | [Form text](vectors/37-27/2699513-69c5202fa6c67d6a.txt) |
-| 32 | 64 | 0 | 2,854,632 | 1,067,876,165 | No exact signed match in archived Approx-SVP postings | [Form text](vectors/64-0/2854632-6db8004ba0675f81.txt) |
-| 30 | 31 | 14 | 2,301,268 | 907,101,347 | No exact signed match in archived Approx-SVP postings | [Form text](vectors/31-14/2301268-e2ab4e59ba9db4ab.txt) |
-| 28 | 29 | 22 | 2,144,540 | 783,106,202 | No exact signed match in archived Approx-SVP postings | [Form text](vectors/29-22/2144540-1260037a5d568298.txt) |
-| 24 | 72 | 0 | 1,975,891 | 596,314,121 | No exact signed match in archived Approx-SVP postings | [Form text](vectors/72-0/1975891-b9a65895578cb3c3.txt) |
-| 22 | 23 | 16 | 1,718,273 | 482,437,212 | No exact signed match in archived Approx-SVP postings | [Form text](vectors/23-16/1718273-3ae9042365e112d1.txt) |
-| 20 | 25 | 0 | 1,656,959 | 410,556,198 | No exact signed match in archived Approx-SVP postings | [Form text](vectors/25-0/1656959-067b239780b121bf.txt) |
-| 18 | 19 | 0 | 1,427,234 | 315,777,923 | No exact signed match in archived Approx-SVP postings | [Form text](vectors/19-0/1427234-25ba2643b1a12085.txt) |
-| 16 | 32 | 0 | 1,711,513 | 249,189,727 | No exact signed match in archived Approx-SVP postings | [Form text](vectors/32-0/1711513-87790dc76501bf2d.txt) |
-| 12 | 13 | 0 | 1,143,110 | 149,507,761 | No exact signed match in archived Approx-SVP postings | [Form text](vectors/13-0/1143110-3dfe06a135bc455a.txt) |
-| 10 | 22 | 3625 | 894,481 | 95,231,094 | No exact signed match in archived Approx-SVP postings | [Form text](vectors/22-3625/894481-38db32f8e14557b1.txt) |
-| 8 | 16 | 0 | 1,567,202 | 65,706,506 | No exact signed match in archived Approx-SVP postings | [Form text](vectors/16-0/1567202-6c2d687596f12f2c.txt) |
-| 6 | 7 | 1 | 777,600 | 31,397,578 | No exact signed match in archived Approx-SVP postings | [Form text](vectors/7-1/777600-6ff27ae25927de6d.txt) |
-| 4 | 12 | 2 | 583,605 | 12,738,003 | No exact signed match in archived Approx-SVP postings | [Form text](vectors/12-2/583605-6e6bcb9a1b218ce8.txt) |
 
 ## Historical entries with designated halls
 

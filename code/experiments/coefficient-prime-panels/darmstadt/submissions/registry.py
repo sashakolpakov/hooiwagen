@@ -460,7 +460,7 @@ def report(home,rows,selected,events,postings):
     manual = sum(e['status']!='listed' for e in events)
     captures = len({p['snapshot_sha'] for p in postings})
     lines = ['# Darmstadt entry index','',
-             '[End-to-end Hooiwagen queue](STRICT-CAMPAIGN.csv) · [Historical method comparisons](HOOIWAGEN-ENTRIES.csv) · [Whole-list assessment](WHOLE-LIST.md) · [Every posting](ALL-POSTINGS.csv) · '
+             '[End-to-end Hooiwagen queue](Darmstadt-Review.zip) · [Historical method comparisons](HOOIWAGEN-ENTRIES.csv) · [Whole-list assessment](WHOLE-LIST.md) · [Every posting](ALL-POSTINGS.csv) · '
              '[Vacancies and replacements](HALL-DIMENSIONS.csv)','',
              f'{len(rows)} distinct signed vectors on {len(groups)} organizer inputs. '
              f"{len(postings)} public organizer posting observations across {captures} archived snapshot{'s' if captures!=1 else ''}. "
@@ -557,7 +557,7 @@ def pending_review(home, rows, selected, captures, postings, events):
 
 
 def strict_review_rows(home, rows):
-    """Build each pending form from the observation whose full acquisition was reviewed."""
+    """Build forms only for reviewed observations in advertised or posted dimensions."""
     from strict_campaign import strict_observation
     by_id = {r['id']: r for r in rows}
     with closing(sqlite3.connect((home/DATABASE).resolve().as_uri()+'?mode=ro', uri=True)) as db:
@@ -565,7 +565,9 @@ def strict_review_rows(home, rows):
         selected = db.execute("""SELECT s.*, d.public_q, d.public_score, c.snapshot_sha, c.observed, h.svp_q_max
             FROM strict_submission_comments s JOIN dimension_opportunities d USING(hall,rank)
             JOIN entries e ON e.id=s.entry_id JOIN hall_cutoffs h ON h.hnf_sha=e.hnf_sha
-            JOIN active_captures c USING(hall) ORDER BY s.rank DESC,s.hall""")
+            JOIN active_captures c USING(hall)
+            WHERE s.dimension_origin IN ('download','posted')
+            ORDER BY s.rank DESC,s.hall""")
         result = []
         for slot in selected:
             r = by_id[slot['entry_id']]
@@ -608,10 +610,15 @@ def standings_report(home, rows, selected, captures, postings):
         else:
             lines.append(f"- {hall} · No hall capture")
 
+    with closing(sqlite3.connect((home/DATABASE).resolve().as_uri()+'?mode=ro', uri=True)) as db:
+        listed = {rank for rank, in db.execute(
+            "SELECT DISTINCT rank FROM dimension_opportunities WHERE dimension_origin IN ('download','posted')")}
     choices = queue_choices(rows, selected)
-    candidates = [(hall, r, '') for (rank, hall), r in choices.items()]
+    candidates = [(hall, r, '') for (rank, hall), r in choices.items() if rank in listed]
     research = {}
     for r in rows:
+        if r['rank'] not in listed:
+            continue
         for obs in r['observations']:
             if obs['disposition'] == 'research' and obs.get('review_hall'):
                 hall = observed_hall(obs)
@@ -642,6 +649,9 @@ def standings_report(home, rows, selected, captures, postings):
             details.append(f"| {hall} | {r['rank']} | {r['index']} / {r['seed']} | [{q:,}]({vecfile(r)}) / "
                          f"{score:,} | {dimension} | {fixture_best} | {status} |" + (f' {credit} |' if with_credit else ''))
     lines.extend(['', '## Designated project entries by hall', '',
+                  'These historical designations cover advertised or previously posted dimensions. '
+                  'The [current review package](Darmstadt-Review.zip) requires a separate end-to-end acquisition review. '
+                  '[Unlisted teaching examples](GENERATOR-ONLY.csv) are archived separately.', '',
                   '| Hall | Improves both dimension scores | No listing in dimension | Already listed | Other or no capture |',
                   '|---|---:|---:|---:|---:|'])
     for hall in ('SVP','Approx-SVP'):
@@ -651,9 +661,21 @@ def standings_report(home, rows, selected, captures, postings):
     atomic(home/'STANDINGS.md', ('\n'.join(lines) + '\n').encode())
 
 
+def write_review_packages(home, rows):
+    """Keep the manual kits aligned with the listed queue and retain the full archive."""
+    from exporter import export_kit, export_review_kit
+    from hall_assessment import csv_report
+    pending = strict_review_rows(home, rows)
+    approx = [r for r in pending if r['hall']=='Approx-SVP']
+    with closing(sqlite3.connect((home/DATABASE).resolve().as_uri()+'?mode=ro', uri=True)) as db:
+        comments = csv_report(db, "certified_cutoff_comments WHERE scope='listed_dimension'", 'rank,idx,seed,hall')
+    export_kit(approx,home/'ready',home/'Darmstadt-Approx-SVP.zip')
+    export_review_kit(pending, home/'Darmstadt-Review.zip', cutoff_comments=comments)
+    return pending
+
+
 def refresh(home):
     from alternate_inputs import write_alternates
-    from exporter import export_kit, export_review_kit
     rows = load_rows(home/LEDGER)
     from campaign import posting_events
     events = load_rows(home/EVENTS)
@@ -698,13 +720,9 @@ def refresh(home):
     selected = selections(rows,policy)
     historical = pending_review(home, rows, selected, captures, postings, events)
     make_database(home,rows,events,postings,captures,historical,policy.get('project_entrants', []))
-    pending = strict_review_rows(home, rows)
-    approx = [r for r in pending if r['hall']=='Approx-SVP']
-    export_kit(approx,home/'ready',home/'Darmstadt-Approx-SVP.zip')
-    export_review_kit(pending, home/'Darmstadt-Review.zip',
-                      cutoff_comments=(home/'CERTIFIED-CUTOFF-COMMENTS.csv').read_bytes())
+    pending = write_review_packages(home, rows)
     write_alternates(home)
-    report(home,rows,approx,events,postings)
+    report(home,rows,[r for r in pending if r['hall']=='Approx-SVP'],events,postings)
     standings_report(home, rows, selected, captures, postings)
     return rows,pending
 

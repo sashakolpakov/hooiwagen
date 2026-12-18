@@ -1,6 +1,6 @@
 # Darmstadt submission registry
 
-The active hall queue contains at most one pending signed word per dimension and hall. It requires a reviewed acquisition from the original organizer HNF using Hooiwagen throughout. A route that uses an externally prepared basis, a supplied solver vector, or stock reduction or solving belongs in the historical results. A separate stock run can find the same word as an independently verified end-to-end run. [Active queue](STRICT-CAMPAIGN.csv) · [All dimensions and both halls](HALL-DIMENSIONS.csv) · [Campaign assessment](WHOLE-LIST.md)
+The active hall queue contains at most one pending signed word per listed dimension and hall. It requires a reviewed acquisition from the original organizer HNF using Hooiwagen throughout. A route that uses an externally prepared basis, a supplied solver vector, or stock reduction or solving belongs in the historical results. A separate stock run can find the same word as an independently verified end-to-end run. [Active queue](Darmstadt-Review.zip) · [All dimensions and both halls](HALL-DIMENSIONS.csv) · [Campaign assessment](WHOLE-LIST.md)
 
 Run `python3 registry.py summary` for a read-only census of both indexes, pinned by SHA-256. It counts signed words and original inputs once across the two databases, reports source receipts and timed trials separately, and shows how many ready vectors attain a certified minimum on their exact input. Add `--gains` to rank all same-input improvements and all pending dimension-leader replacements by percentage reduction in Euclidean length. Each comparison uses the strongest current posting in its scope. Use `python3 registry.py --store /path/to/submissions summary` for another checkout.
 
@@ -56,26 +56,27 @@ producing run's timing receipt on the same HNF. A reviewed note can
 carry separate timings for preparation and the stage where the word was
 found.
 
-The organizer's published rules allow inputs from its public online generator.
-The review queue labels a dimension without a ZIP or captured posting
-`online_generator` when its candidate's complete original HNF was downloaded
-from that service. The same stock-free acquisition review and numerical
-cutoffs apply. The label identifies this route for manual review before
-submission. These dimensions have no previous posting in the captured halls.
+The archive labels a dimension `online_generator` when the organizer served
+its original HNF but the dimension has neither a download listing nor a captured
+posting. We keep those examples for teaching. The same acquisition checks and
+numerical cutoffs apply. To reproduce the manual review queue, use the query
+below. It includes separate seeds at listed dimensions.
 [Organizer rules](https://www.latticechallenge.org/ideallattice-challenge/#participation)
 · [Direct generator receipts](organizer-catalog/generated-inputs.csv).
 
 ```sql
 SELECT hall, rank, idx, seed, q, score, vector_file, submission_comment
-FROM strict_submission_comments ORDER BY rank DESC, hall;
+FROM strict_submission_comments
+WHERE dimension_origin IN ('download', 'posted')
+ORDER BY rank DESC, hall;
 ```
 
 [Certified cutoff comments](CERTIFIED-CUTOFF-COMMENTS.csv) lists the exact
 organizer inputs where a certified minimum exceeds a hall cutoff. Each
 row records the squared cutoff, the certified squared minimum, the gap,
-and the proof record. The dual-hall review ZIP includes the same sheet.
-The scope field distinguishes advertised or posted
-dimensions from generator-only fixtures. The Hall registry reads the separate
+and the proof record. The dual-hall review ZIP includes only the rows with
+`scope = 'listed_dimension'`. The full sheet preserves the generator-only
+examples as well. The Hall registry reads the separate
 certified-minima SQLite index when it rebuilds. If a reviewed vector
 qualifies for the other hall on that same input, its submission comment
 includes the cutoff finding.
@@ -111,7 +112,8 @@ Run `python3 refresh_halls.py` to fetch both halls, validate their signed payloa
 ```sql
 SELECT hall, rank, review_index, review_seed, public_score, review_score, review_reason
 FROM dimension_opportunities
-WHERE review_entry_id IS NOT NULL ORDER BY hall, rank;
+WHERE review_entry_id IS NOT NULL AND dimension_origin IN ('download', 'posted')
+ORDER BY hall, rank;
 
 SELECT hall, position, entrant, public_score, project_same_input_q, project_dimension_q
 FROM current_public_entries WHERE project_in_dimension = 'strict improvement'
@@ -122,7 +124,7 @@ Exact squared lengths are decimal strings to accommodate large integers. For an 
 
 ## Manual review across both halls
 
-Use `python3 registry.py queue` for the pending entries in listed dimensions. The full CSV and ZIPs are archives and also contain teaching examples. When reviewing those files, use only entries marked `download` or `posted` in the CSV or ZIP manifest. The dual-hall ZIP includes a form sheet and an adjacent signed vector for each entry. The Approx-SVP ZIP and its unpacked `ready/` directory contain the Approx-SVP subset. An empty queue produces empty manifests and guides with no form vectors. [Both halls](Darmstadt-Review.zip) · [Approx-SVP](Darmstadt-Approx-SVP.zip) · [Unpacked Approx-SVP guide](ready/START-HERE.txt)
+Use `python3 registry.py queue` for the pending entries in listed dimensions. The dual-hall ZIP includes a form sheet and an adjacent signed vector for each entry in that same queue. The Approx-SVP ZIP and its unpacked `ready/` directory contain the Approx-SVP subset. An empty queue produces empty manifests and guides with no form vectors. [Both halls](Darmstadt-Review.zip) · [Approx-SVP](Darmstadt-Approx-SVP.zip) · [Unpacked Approx-SVP guide](ready/START-HERE.txt)
 
 Each acquisition review names the signed entry, its producing source receipt, the decision, the reason and a supporting receipt hash. The SQLite table `acquisition_reviews` records the status for each project source. Only `hooiwagen_only` qualifies for the active queue. An absent review has status `unreviewed`. The historical flag `also_stock` concerns the word and can refer to a different acquisition. [Acquisition reviews](acquisition-reviews.tsv)
 

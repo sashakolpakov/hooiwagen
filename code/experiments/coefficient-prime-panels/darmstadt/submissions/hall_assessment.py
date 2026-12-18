@@ -389,33 +389,42 @@ def summary_report(db, captures):
         return db.execute(f'SELECT count({column}) FROM {table}').fetchone()[0]
 
     posted = count('current_public_entries', 'DISTINCT rank')
-    dimensions = count('hall_dimensions', 'DISTINCT rank')
-    pending = count('strict_pending')
+    dimensions, pending, examples, example_ranks = db.execute("""
+        SELECT count(DISTINCT rank) FILTER (WHERE dimension_origin IN ('download','posted')),
+               count(pending_entry_id) FILTER (WHERE dimension_origin IN ('download','posted')),
+               count(pending_entry_id) FILTER (WHERE dimension_origin='online_generator'),
+               count(DISTINCT rank) FILTER (WHERE dimension_origin='online_generator' AND pending_entry_id IS NOT NULL)
+        FROM strict_slot_status JOIN dimension_opportunities USING(hall,rank)""").fetchone()
     previous = count('native_candidates')
     excluded_previous = db.execute("""
         SELECT count(*) FROM native_candidates n
         JOIN method_credit m USING(entry_id)
         JOIN acquisition_reviews a ON (a.entry_id,a.source_sha)=(n.entry_id,m.source_sha)
         WHERE a.status='stock_in_chain'""").fetchone()[0]
-    tested = db.execute("SELECT count(DISTINCT rank) FROM dimension_standings WHERE rank_trial_documented").fetchone()[0]
+    tested = db.execute("""SELECT count(DISTINCT rank) FROM dimension_standings
+                           WHERE rank_trial_documented AND dimension_origin IN ('download','posted')""").fetchone()[0]
     lines = [
         '# Hooiwagen hall campaign', '',
-        f'**{pending} pending Hooiwagen-only entries across {dimensions*2} dimension-and-hall slots.** '
+        f'**{pending} pending Hooiwagen-only {"entry" if pending == 1 else "entries"} across {dimensions*2} dimension-and-hall slots.** '
+        'The count covers dimensions advertised for download or posted in either hall. '
         'A counted entry requires a reviewed acquisition from the organizer input through basis preparation '
         'and final vector search. Each hall uses its own entry cutoff and dimension leader.', '',
         '| Hall | Occupied dimensions | Vacant dimensions | Replacements ready | Fills ready |',
         '|---|---:|---:|---:|---:|',
     ]
     for hall in HALLS:
-        occupied, vacant = db.execute('''SELECT count(*) FILTER (WHERE posting_count>0), count(*) FILTER (WHERE posting_count=0)
-               FROM strict_slot_status WHERE hall=?''', (hall,)).fetchone()
-        wins, fills = db.execute("""
-            SELECT count(*) FILTER (WHERE comparison IN ('strict','shorter_exact_display_tied')),count(*) FILTER (WHERE comparison='vacant')
-            FROM strict_pending WHERE hall=?""", (hall,)).fetchone()
+        occupied, vacant, wins, fills = db.execute("""
+            SELECT count(*) FILTER (WHERE s.posting_count>0), count(*) FILTER (WHERE s.posting_count=0),
+                   count(*) FILTER (WHERE pending_comparison IN ('strict','shorter_exact_display_tied')),
+                   count(*) FILTER (WHERE pending_comparison='vacant')
+            FROM strict_slot_status s JOIN dimension_opportunities USING(hall,rank)
+            WHERE hall=? AND dimension_origin IN ('download','posted')""", (hall,)).fetchone()
         lines.append(f'| {hall} | {occupied} | {vacant} | {wins} | {fills} |')
-    lines.extend(['', '[Ready entries](STRICT-CAMPAIGN.csv) · [Every dimension and hall](HALL-DIMENSIONS.csv) · '
+    lines.extend(['', '[Ready entries](Darmstadt-Review.zip) · [Every dimension and hall](HALL-DIMENSIONS.csv) · '
                   '[Hall database](entries.sqlite3)', '',
                   '## Archived acquisitions', '',
+                  f'The [acquisition archive](STRICT-CAMPAIGN.csv) also holds {examples} teaching examples '
+                  f'across {example_ranks} unlisted dimensions. These are excluded from both review packages and vacancy counts.', '',
                   f'The earlier tally selected {previous} candidates with a documented Hooiwagen stage. '
                   f'For {excluded_previous} of those selections the producing run used stock in its acquisition chain. '
                   'A different independently documented acquisition of the same vector can qualify on its own evidence. '
@@ -444,10 +453,12 @@ def summary_report(db, captures):
                       'without invoking the reader on them. Previously exercised rows retain their original measurements. '
                       '[Download audit](benchmark-runs/2026-12-17/literal-hnf-reader/catalog-summary.json)', ''])
     diagnostics = list(db.execute('SELECT rank,idx,seed FROM reader_setup_diagnostics ORDER BY rank,idx,seed'))
-    stock_free = db.execute('SELECT count(*), count(DISTINCT rank) FROM benchmark_trials WHERE batch GLOB ?',('hooiwagen-stock-free/*',)).fetchone()
+    stock_free = db.execute("""SELECT count(*), count(DISTINCT rank) FROM benchmark_trials
+                            WHERE batch GLOB ? AND rank IN (SELECT rank FROM dimension_opportunities
+                            WHERE dimension_origin IN ('download','posted'))""",('hooiwagen-stock-free/*',)).fetchone()
     if stock_free[0]:
         lines.extend([f'The stock-free acquisition archive records {stock_free[0]} measured trials '
-                      f'across {stock_free[1]} dimensions. These are separate from the original raw-reader failures. '
+                      f'across {stock_free[1]} listed dimensions. These are separate from the original raw-reader failures. '
                       'See the signed outputs, capped searches and preparation receipts in the '
                       '[stock-free runs](benchmark-runs/2026-12-17/stock-free-hall/README.md).', ''])
     if diagnostics:
@@ -475,18 +486,11 @@ def summary_report(db, captures):
     offered = count('offered_dimensions')
     if offered:
         sample_count = count('download_samples')
-        online_count = db.execute("""SELECT count(DISTINCT rank) FROM dimension_opportunities
-                                    WHERE dimension_origin='online_generator'""").fetchone()[0]
-        archive_dimensions = dimensions - online_count
         lines.extend(['', f'The [organizer catalog](organizer-catalog/dimensions.csv) advertises {offered} dimensions. '
-                      f'The union of its clickable downloads and the posted dimensions contains {archive_dimensions} ranks. '
-                      f'{archive_dimensions-posted} of those ranks have no posting in either hall.'])
+                      f'The union of its clickable downloads and historically posted dimensions contains {dimensions} ranks. '
+                      f'{dimensions-posted} of those ranks have no current posting in either hall.'])
         if sample_count:
             lines.append(f'The archived ZIP directories identify [{sample_count:,} sample inputs](organizer-catalog/indices.csv) by rank, index and seed.')
-        if online_count:
-            lines.append(f'Direct downloads from the [organizer’s online generator](organizer-catalog/generated-inputs.csv) '
-                         f'add {online_count} ranks to review. The queue marks their provenance as '
-                         '`online_generator` and uses exact organizer-served inputs.')
         outside = db.execute('''SELECT DISTINCT rank FROM unlisted_local_results u
             WHERE NOT EXISTS (SELECT 1 FROM dimension_opportunities d WHERE d.rank=u.rank)
             ORDER BY rank''').fetchall()
@@ -494,14 +498,12 @@ def summary_report(db, captures):
             labels = ', '.join(str(n) for n, in outside)
             lines.extend(['', f'The archive also holds eligible-length local results at ranks {labels}. '
                           'These dimensions have neither an advertised download nor a posting in the snapshot. '
-                          'Organizer acceptance is unconfirmed. They are recorded in the SQLite view '
+                          'They are recorded in the SQLite view '
                           '`unlisted_local_results` and excluded from the vacancy count.'])
     generator_count = count('generator_only_results')
     if generator_count:
-        lines.append(f'The official generator returned the archived input bytes for '
-                     f'**{generator_count} hall/dimension candidates** in ranks without a ZIP or posting. '
-                     'Admission at these dimensions has no precedent in the captured standings. '
-                     '[Generator-authenticated candidates](GENERATOR-ONLY.csv)')
+        lines.append(f'The [generator archive](GENERATOR-ONLY.csv) records {generator_count} hall and dimension '
+                     'combinations for teaching. [Original input receipts](organizer-catalog/generated-inputs.csv)')
     lines.extend(['', '[Original trial inventory](benchmark-runs/2026-12-17/hooiwagen-readouts/dimension-coverage.csv) · '
                   '[Organizer rules](https://www.latticechallenge.org/ideallattice-challenge/) · '
                   '[Separate certified-minima database](certified-minima.sqlite3)', '', '## Capture dates', ''])

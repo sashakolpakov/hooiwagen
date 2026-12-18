@@ -369,13 +369,53 @@ class ArchiveTest(unittest.TestCase):
             f'2,4,1,{entry["hnf_sha"]},{url},2026-01-02T00:00:00Z,online_verified\n'
         ).encode())
         _, pending = registry.refresh(self.home)
-        self.assertEqual([r['id'] for r in pending], [entry['id']])
-        self.assertIn(url, pending[0]['note'])
+        self.assertEqual(pending, [])
         with (self.home / 'STRICT-CAMPAIGN.csv').open(newline='') as handle:
             record, = csv.DictReader(handle)
         self.assertEqual(record['dimension_origin'], 'online_generator')
+        self.assertEqual(record['entry_id'], entry['id'])
+        self.assertIn(url, record['submission_comment'])
         # Keep the verified example in the archive, outside the organizer queue.
         self.assertEqual(len(self.run_command('queue').splitlines()), 1)
+        self.assertIn('0 pending Hooiwagen-only entries across 0 dimension-and-hall slots',
+                      (self.home/'WHOLE-LIST.md').read_text())
+        for name in ('Darmstadt-Approx-SVP.zip','Darmstadt-Review.zip'):
+            with ZipFile(self.home/name) as kit:
+                self.assertEqual(json.loads(kit.read('manifest.json'))['entries'], [])
+                self.assertFalse(any('rank-' in path for path in kit.namelist()))
+        self.assertFalse(list((self.home/'ready').glob('rank-*.txt')))
+
+        # A posting in SVP alone brings this same rank into scope for Approx-SVP.
+        payload = '[1 0]\n'
+        halls['SVP'].update(sha256='1'*64, url='https://example.com/hall',
+                            saved_utc='2026-01-03T00:00:00Z')
+        posting = dict(track='SVP', position=1, rank=2, conductor=4, seed=0, score=1, raw_q=1,
+                       payload=payload, payload_sha256=digest(payload.encode()), contestant='Test',
+                       solution='https://example.com/other', submitted='2026-01-01', structure='no')
+        raw = json.dumps(dict(halls=halls, postings=[posting])).encode()
+        registry.atomic(self.home / 'snapshots' / (digest(raw) + '.json.gz'), gzip.compress(raw, mtime=0))
+        _, pending = registry.refresh(self.home)
+        self.assertEqual([(r['id'], r['dimension_origin']) for r in pending], [(entry['id'], 'posted')])
+        self.assertIn('1 pending Hooiwagen-only entry across 2 dimension-and-hall slots',
+                      (self.home/'WHOLE-LIST.md').read_text())
+        for name in ('Darmstadt-Approx-SVP.zip','Darmstadt-Review.zip'):
+            with ZipFile(self.home/name) as kit:
+                self.assertEqual([e['id'] for e in json.loads(kit.read('manifest.json'))['entries']], [entry['id']])
+
+    def test_review_includes_only_cutoff_comments_on_listed_dimensions(self):
+        self.sync(self.doc)
+        rows, _ = registry.refresh(self.home)
+        with closing(sqlite3.connect(self.home / registry.DATABASE)) as db:
+            for rank, scope in enumerate(('listed_dimension', 'online_generated_dimension', 'generator_only'), 1):
+                db.execute('INSERT INTO certified_cutoff_comments VALUES(?,?,?,?,?,?,?,?,?,?,?,?)',
+                           (str(rank),'SVP',rank,1,2,scope,'1','2','1','proof','url','comment'))
+            db.commit()
+        registry.write_review_packages(self.home, rows)
+        with ZipFile(self.home/'Darmstadt-Review.zip') as kit:
+            sheet = kit.read('CERTIFIED-CUTOFF-COMMENTS.csv').decode()
+            self.assertEqual([r['scope'] for r in csv.DictReader(io.StringIO(sheet))], ['listed_dimension'])
+        with closing(sqlite3.connect(self.home / registry.DATABASE)) as db:
+            self.assertEqual(db.execute('SELECT count(*) FROM certified_cutoff_comments').fetchone()[0], 3)
 
     def test_named_online_checks_apply_only_after_all_inputs_match(self):
         import importlib.util
