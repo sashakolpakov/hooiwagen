@@ -2493,6 +2493,29 @@ using 12,289,200 new visits. The 50-row sparse-only
 labels are outside this closure.
 [Remainder and partition verification](../../../evidence/a04c10ae479a2f60e9f246a3befb6bb7031c86fa54ab7b30dd387a980ad0cd92.gz)
 
+### Rank 80 Approx-SVP queue improvement
+
+On fresh 80 / 164 / 26 the full Gaussian carry and
+four projected widths produced squared norm
+5,735,283 and displayed length 2,395. This improves
+our pending 2,401 and the listed 2,404. The listed
+word uses a different original input. The winning phase
+appeared 6.94 native CPU seconds into width 80.
+The physical run used 119.28 CPU seconds, with
+the original chart, carry and compilation recorded
+separately. A different phase of the same signed
+orbit has squared norm 5,659,146, within the original
+SVP cutoff of 5,704,711 and above the strict SVP
+replacement target of 4,961,756.
+[Both signed phases, original input and timings](../../../evidence/5b2f5f1888788951945890e267b8a051312f57d2e465f029e0122e2931fc9e44.gz)
+
+The separate degree-ten CRT trial on 80 / 165 / 0
+reached squared norm 6,486,143 after 1.68 CPU seconds
+of preparation and 60.04 CPU seconds of physical
+search. The two conductors give distinct original
+instances.
+[Degree-ten chart, signed readback and clocks](../../../evidence/68c3d4b7a7bd586bf706b175d603c27f91b840381dca4f360ffa3bf8e5e50a14.gz)
+
 ### Limits of the subfield transfers
 
 The rank-112 and rank-126 comparator receipts used
