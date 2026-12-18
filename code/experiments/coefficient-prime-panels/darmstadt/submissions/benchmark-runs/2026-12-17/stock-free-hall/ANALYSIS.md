@@ -1628,6 +1628,17 @@ The interleaved run completed one spread tour. Both signed results
 exceed the organizer cutoff.
 [Held-out exact readout and matched clocks](../../../evidence/9e16aa88e1617fc915e6e03ab00c511f8ba5f8a5761d574f88cf885e4230b0a3.gz)
 
+The 800 / 1,604 / 0 repeat reached zero shift on a verified
+480-row Gaussian section after 2,021.08 carry CPU seconds. On
+the same carried rows and common 420-second wall allowance,
+the grouped search entered its first window at 241.24–243.25
+native CPU seconds. The interleaved search entered at
+154.40–156.40. Their best squared grades were
+9,059,718,299,473,845,619 and 5,083,493,136,684,313,718
+respectively, a 43.89 percent reduction. Both exceeded the
+Approx cutoff of 670,610,770,738.
+[Carry clock](../../../evidence/b7a575084fd0bab1e72946c506750bea3d5656252723a0b2dab613b990f50deb.gz) · [Grouped](../../../evidence/49b86c37ca6720d7da071e4ad504ce5aa735992ba11126267ca581a4937c8f2b.gz) · [Interleaved](../../../evidence/51caeb1c36b39615ff16fe89d8be1bedeae92876b261da551dfe168bce34b6ac.gz)
+
 ### Fresh rank-82 inputs after a retained-frame stall
 
 On 82 / 83 / 4, the stronger transient frame retained the same
@@ -1648,12 +1659,31 @@ orbit. Its shortest verified result from another orbit had squared
 norm 6,487,335. Both runs completed their finite schedules.
 [Centered continuation and matched clocks](../../../evidence/4c4e07db50a7842fb3ebd6c964cca9bdb7a0e3ab7f665c9424bea7a37da70a91.gz)
 
+An exact readout on the same rank-82 frame closed all 83 phases
+with the donor coefficient fixed to one and 56 free rows. It also
+closed 24 nearby fibers with one extra signed coefficient.
+The 107 searches used 1,709,205,301 visits and 103.96 CPU
+seconds. All named fibers were empty at squared norm 5,685,840.
+[First 32 fibers](../../../evidence/c5f1386620c34810b27a5812bb5543a08410702f3dea5a33aa54f0f7587f2267.gz) · [Remaining 75 phases](../../../evidence/4b3ddc146d0e2c1f760f567a63a74861ab31d0da8d7b33a2eb051da0a777cdfe.gz)
+
 Six fresh rank-80 inputs at indices 164 and 165 completed the same
 bounded preset. The new 164 / 5 word had squared norm 5,823,126 in
 28.53 CPU seconds. It is 1.01% above the pending Approx score.
 The six cases took 179.87 CPU seconds in total, with no improvement
 in either hall.
 [Closest fresh rank-80 word and timing](../../../evidence/a038a8797f0a5a4a0a3806e5ccbe0afa62cc801d4c1ac78ca6417ed2008f0da4.gz)
+
+On 768 / 1,792 / 0 the degree-six chart identifies a 480-coordinate
+section with squared existence ceiling 250,691,169,001, below the
+organizer Approx cutoff of 618,328,398,745. The first carry kept
+its 926-bit checkpoint at an arithmetic guard. The extended-precision
+descriptor also failed when its interval power returned NaN for an
+operand containing zero. Using interval multiplication for the square
+recovered the reveal. The resumed carry reached all 1,317 bits in
+383.83 CPU seconds. An independent replay verified the determinant
+and all 480 unrounded original rows. The best carried grade exceeds
+the Approx cutoff.
+[Continuation and checked basis](../../../evidence/e6358a08fcd4678a5f6674334fff04fd02b9ebb0151c6e23f3ab1e6a3d0e8ff7.gz)
 
 ### Degree-two preparation on rank 162
 
@@ -1812,6 +1842,14 @@ the 32 added rows. All 449 phases were outside the old 224-row span
 even in the modular check. The improved grade is 6.85 times the
 organizer Approx cutoff.
 [Centered 224-row companion](../../../evidence/247e04fd4c01df5065e68fae53e951c8eddee70a517e45b6ec735b5d73b62af8.gz) · [Centered 256-row companion](../../../evidence/77a1f74ed5efdf48436154331bb610f47c66ac51d8bdf08b9318534b17964e67.gz)
+
+Width 128 used the saved centered 256-row frame and its full
+400-million-visit allowance in 144.41 CPU seconds. The best
+signed grade was 1,337,425,995,736, a 7.19 percent improvement.
+The donor uses 21 of the added directions. A modular check places
+all 449 phases outside the earlier 224-row rational span.
+The result remains above the Approx cutoff.
+[Width-128 readback](../../../evidence/cf5270b902430f584001f5c5ddf855cdb6442c72101c949362282efcebaf8bea.gz)
 
 The alternate original rank-448 input, index 928, has a full
 112-row chart over the order-eight subfield. The chart took
