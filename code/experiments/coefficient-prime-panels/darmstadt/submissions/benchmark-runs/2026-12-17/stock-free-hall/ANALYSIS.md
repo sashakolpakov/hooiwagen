@@ -1398,6 +1398,20 @@ matched all 1,024 columns and each determinant was one. The
 three frames therefore generate the same original packet lattice.
 [Timing and signed readback](../../../evidence/7ba43aeec07c93aaee28ede426780a01a362d170748c2dd1e50466556d1337d3.gz) · [Exact row changes](../../../evidence/c89236b34f59e6097909425486d48bf70e4bfb1347f17f15b24618e67dbdc380.gz) · [Width-60 basis](../../../evidence/ee7e9dfd7141aeb6c163a89956a47f2f0d76536c3532eda6bffa0fa932425903.gz)
 
+Widths 66 and 78 completed in 350.19 case CPU seconds. A wider
+integer grade observer returned 25 independently checked signed
+callbacks. The best squared norm was 183,400,327,650,689,896,464,995.
+An exact determinant-one row change reproduced its saved frame.
+[Signed readback](../../../evidence/d3b652c8ee6172572e431cf66b1d49b66b9262ac79d55bb3e587c802f94a0400.gz) · [Integral row change](../../../evidence/d5778aa9789257b130c8e0cb924585e44b75c94baef1ae204437ef1d18f2226a.gz)
+
+Exact Gram determinants and rational Blichfeldt bounds give a
+squared existence ceiling of 95,320,234,893 for the first 170
+quartic packets, a 680-dimensional original section. The
+624-dimensional bound is 14,107,856,639,624. The 752-dimensional
+bound is 14,252,344,019. The known signed return still exceeds
+the Approx cutoff.
+[Rank 624](../../../evidence/aba129cfd3624d5e7c06e4803867cb1e5ff1869d56ce8a6bd9bbf73dc8d3e521.gz) · [Rank 680](../../../evidence/53a58baa73f414fc699c5ca0dba84ce4f9b489b6c13801796285835c8485ac71.gz) · [Rank 752](../../../evidence/a4a856994e00f3891e2aced027d9b6f3401e072eca2daa80d179509eab253415.gz)
+
 ### Rank-84 seed selection and retained basis
 
 The exact organizer determinants of 32 consecutive seeds on index
@@ -1511,6 +1525,15 @@ and the other seven to zero gave 32 neighboring fibers on phases
 zero and one. Their complete search used 152,759,112 visits and
 17.88 CPU seconds. All 32 were empty at the specified cutoff.
 [64 free directions](../../../evidence/1e6a573d4a55459d95ea4dbc9e9e83685eaa84c72ff5ac560c47864a5af8cf5e.gz) · [Dual permutation](../../../evidence/8b67db54dbb5cc3dc42dea03570364967e7fc55eb5d333000f3019ab6b99ad27.gz) · [32 closed fibers](../../../evidence/6cbfd4549be243be49515f1c28c9f4d3e118079928ba9174ea89e8dfd14971d6.gz)
+
+Eight fresh index-147 seeds were selected by the fixed
+strict-band width rule. Each completed the degree-six carry from
+its original HNF and the four-width physical schedule. All 222
+signed callbacks were checked and repriced through the full
+phase period. The best squared norm was 6,605,522 on seed 72,
+above the strict Approx target of 6,049,140. The eight runs
+returned no Hall replacement.
+[Best seed receipt](../../../evidence/2c04a64391d676a1e3c0d4e241afbc73bb15d01b105494e056aaf9451796be39.gz)
 
 On the original rank-672 input the same native worker reached an
 exact 776-bit checkpoint in 1,099.12 CPU seconds, with 97 accepted
@@ -1665,6 +1688,13 @@ The complete run used 1,361.52 CPU seconds, including the earlier
 guard and resume. The earlier run had a different support and
 search schedule.
 [Full carry audit](../../../evidence/4cfbb878f545dc3a62094fa450525dfcee53aacb59adaf58fe260c830f2239cf.gz) · [Search timings and signed phases](../../../evidence/0a1899203cae6d4797989097d83729405224c54844c2465fd5adf4ea4da81dac.gz)
+
+Continuing from the saved width-66 frame, width 72 completed
+two tours in 331.42 further CPU seconds. An exact check of the
+11 original signed callbacks and their phases found squared norm
+6,251,012,897,531. This is 29.36 percent below the width-66 grade
+and remains above the organizer cutoff.
+[Saved frame, timing and signed vector](../../../evidence/d18cb8186b1350c186eca8369d969df967191adb3227b84a9808a15380fdac47.gz)
 
 ### Degree-ten subfield preparation
 
