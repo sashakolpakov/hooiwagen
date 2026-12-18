@@ -91,7 +91,7 @@
 
 ## Historical entries with designated halls
 
-20255 signed entries with a target hall and source attribution.
+20256 signed entries with a target hall and source attribution.
 
 | Target hall | Rank | Index | Seed | Squared length | Attribution | Signed vector |
 |---|---:|---:|---:|---:|---|---|
@@ -20219,6 +20219,7 @@
 | SVP | 64 | 160 | 22 | 4,501,241 | Hooiwagen [Source](https://www.latticechallenge.org/ideallattice-challenge/generator.php) | [Vector](vectors/160-22/4501241-9121e1fade2a8ff6.txt) |
 | SVP | 64 | 192 | 0 | 4,565,190 | Hooiwagen [Source](https://www.latticechallenge.org/ideallattice-challenge/generator.php) | [Vector](vectors/192-0/4565190-3ae860ce0ec442f1.txt) |
 | SVP | 64 | 240 | 0 | 4,621,790 | Hooiwagen [Source](https://www.latticechallenge.org/ideallattice-challenge/generator.php) | [Vector](vectors/240-0/4621790-f6e8dd1875bc342a.txt) |
+| SVP | 66 | 67 | 0 | 4,801,639 | Hooiwagen [Source](https://www.latticechallenge.org/ideallattice-challenge/generator.php) | [Vector](vectors/67-0/4801639-fed61335588b9955.txt) |
 | SVP | 66 | 67 | 1 | 4,712,415 | Hooiwagen [Source](https://www.latticechallenge.org/ideallattice-challenge/) | [Vector](vectors/67-1/4712415-9f9dc57a83c46727.txt) |
 | SVP | 66 | 67 | 1 | 4,704,616 | Hooiwagen [Source](https://www.latticechallenge.org/ideallattice-challenge/generator.php) | [Vector](vectors/67-1/4704616-9002887006f3d73c.txt) |
 | SVP | 66 | 67 | 2 | 4,431,322 | Hooiwagen [Source](https://www.latticechallenge.org/ideallattice-challenge/download/ideallatticedim66.zip) | [Vector](vectors/67-2/4431322-e39b469e7ec8a387.txt) |
