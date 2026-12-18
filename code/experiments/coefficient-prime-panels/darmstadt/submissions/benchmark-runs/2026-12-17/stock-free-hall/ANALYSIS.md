@@ -3782,6 +3782,14 @@ output contract. [Darmstadt participation rules](https://www.latticechallenge.or
 
 ## Tensor coordinates under the original Euclidean norm
 
+**Reading the evidence.** In the [submissions directory](../../../README.md),
+run `python3 registry.py summary --gains --theory`. The report separates
+the measured length gains from the later arithmetic checks. The rank-320
+timing summary cites the public squared length of 11,113,224,920. The
+linked proof records cover the larger Approx-SVP cutoff of 107,013,889,345.
+The report compares the archived metadata with the registry without
+rerunning either the search or the proofs.
+
 The cost of a candidate is its original coefficient Euclidean norm.
 Write $q(w)=\sum_iw_i^2$ for its square so all grade comparisons
 are exact integer comparisons. At rank 320, index 425, seed zero,

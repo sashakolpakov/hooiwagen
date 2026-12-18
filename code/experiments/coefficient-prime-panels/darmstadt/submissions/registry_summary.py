@@ -117,7 +117,7 @@ def format_census(db):
     ])
 
 
-def registry_summary(home, *, gains=False):
+def registry_summary(home, *, gains=False, theory=False):
     paths = (home / 'entries.sqlite3', home / 'certified-minima.sqlite3')
     # The writers publish complete SQLite files by atomic replacement. Verify that
     # the file identities used for the digests survive the entire read transaction.
@@ -131,6 +131,9 @@ def registry_summary(home, *, gains=False):
         if gains:
             from benchmark_gains import format_gains
             report += '\n\n' + format_gains(db, format_table)
+        if theory:
+            from registry_theory import format_theory
+            report += '\n\n' + format_theory(db, home, format_table)
         pins = []
         for path in paths:
             digest = sha256()

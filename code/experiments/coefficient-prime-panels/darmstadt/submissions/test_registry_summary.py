@@ -139,6 +139,20 @@ class RegistrySummaryTest(unittest.TestCase):
         with patch.dict(sys.modules, benchmark_gains=module):
             self.assertIn('gains      3', self.summary(self.store, '--gains'))
 
+    def test_theory_is_optional_and_shares_the_gains_snapshot(self):
+        gains = Mock(format_gains=Mock(return_value='archived gains'))
+        theory = Mock(format_theory=Mock(return_value='archived checks'))
+        before = self.signature()
+        with patch.dict(sys.modules, benchmark_gains=gains, registry_theory=theory):
+            self.summary(self.store)
+            theory.format_theory.assert_not_called()
+            report = self.summary(self.store, '--gains', '--theory')
+        self.assertIn('archived gains\n\narchived checks', report)
+        db, home, table = theory.format_theory.call_args.args
+        gains.format_gains.assert_called_once_with(db, table)
+        self.assertEqual(home, self.store.resolve())
+        self.assertEqual(self.signature(), before)
+
 
 if __name__ == '__main__':
     unittest.main()
