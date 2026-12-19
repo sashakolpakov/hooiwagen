@@ -16,7 +16,7 @@ The [posting sheet](ALL-POSTINGS.csv) counts each public entry once. Several pos
 | Hall | Postings | Compared on same input | Shorter on same input | Shorter in dimension |
 |---|---:|---:|---:|---:|
 | SVP | 111 | 16 | 0 | 18 |
-| Approx-SVP | 278 | 193 | 70 | 111 |
+| Approx-SVP | 279 | 194 | 70 | 112 |
 
 Both comparisons use exact squared lengths within the same hall. The first requires the identical organizer basis. The second allows another index or seed at that dimension.
 
@@ -26,24 +26,24 @@ The [acquisition archive](STRICT-CAMPAIGN.csv) also holds 35 teaching examples a
 
 The earlier tally selected 20 candidates with a documented Hooiwagen stage. For 17 of those selections the producing run used stock in its acquisition chain. A different independently documented acquisition of the same vector can qualify on its own evidence. [Acquisition reviews](acquisition-reviews.tsv) · [Historical candidates and signed receipts](HOOIWAGEN-ENTRIES.csv)
 
-The earlier run inventory documented at least one Hooiwagen stage in 228 of 277 dimensions. It contained no project-method trial for the other 49. That coverage figure includes runs on prepared bases.
+The earlier run inventory documented at least one Hooiwagen stage in 238 of 277 dimensions. It contained no project-method trial for the other 39. That coverage figure includes runs on prepared bases.
 
 ## Direct runs on the organizer input
 
-The unchanged phase reader has input receipts for 1,639 fixtures, including those behind 382 public postings. The records report 50,893 actual row calls, 0 completed row calls and 0 signed outputs. Each fixture is counted once even if entrants used it more than once. The reader accepts signed 64-bit coefficients. A conversion failure ends the call before the search.
+The unchanged phase reader has input receipts for 1,639 fixtures, including those behind 383 public postings. The records report 50,893 actual row calls, 0 completed row calls and 0 signed outputs. Each fixture is counted once even if entrants used it more than once. The reader accepts signed 64-bit coefficients. A conversion failure ends the call before the search.
 
 [Per-posting outcomes](ALL-POSTINGS.csv) · [Reader receipts](benchmark-runs/2026-12-17/literal-hnf-reader/summary.json)
 
 The download audit covers 1,396 seed-zero fixtures in 243 advertised dimensions. It made 1,303 additional calls and checked the input range of 713,477 other rows without invoking the reader on them. Previously exercised rows retain their original measurements. [Download audit](benchmark-runs/2026-12-17/literal-hnf-reader/catalog-summary.json)
 
-The stock-free acquisition archive records 3374 measured trials across 228 listed dimensions. These are separate from the original raw-reader failures. See the signed outputs, capped searches and preparation receipts in the [stock-free runs](benchmark-runs/2026-12-17/stock-free-hall/README.md).
+The stock-free acquisition archive records 3464 measured trials across 238 listed dimensions. These are separate from the original raw-reader failures. See the signed outputs, capped searches and preparation receipts in the [stock-free runs](benchmark-runs/2026-12-17/stock-free-hall/README.md).
 
 The separate closed-ball worker also stopped during preparation on rank/index/seed 52/53/0, 60/93/22. [Worker results](benchmark-runs/2026-12-17/literal-hnf-reader/closed-ball-check.json)
 
 
 ## Public comparisons and source credit
 
-The capture contains **389 public postings** in 97 dimensions. The historical displayed-score comparisons require improvement in both length and display. There are **35 additional selected comparisons** using transformations of published vectors. Each carries the original entrant’s credit. [Full credited standings](HOOIWAGEN-ENTRIES.csv) · [Every posting](ALL-POSTINGS.csv) · [All-run comparisons including stock](STANDINGS.md)
+The capture contains **390 public postings** in 97 dimensions. The historical displayed-score comparisons require improvement in both length and display. There are **35 additional selected comparisons** using transformations of published vectors. Each carries the original entrant’s credit. [Full credited standings](HOOIWAGEN-ENTRIES.csv) · [Every posting](ALL-POSTINGS.csv) · [All-run comparisons including stock](STANDINGS.md)
 
 The database contains 3 distinct signed vectors with shorter exact length and the same displayed score as the published leader at Approx-SVP rank 178, Approx-SVP rank 250. The organizer describes the comparison in terms of vector length. The active queue uses exact lengths and labels a display tie when the acquisition qualifies. [Organizer rules](https://www.latticechallenge.org/ideallattice-challenge/index.php) · [One verified vector per tied-score slot](EXACT-LENGTH-TIES.csv)
 
@@ -55,5 +55,5 @@ The [generator archive](GENERATOR-ONLY.csv) records 35 hall and dimension combin
 
 ## Capture dates
 
-- SVP, [2026-12-18T11:04:39.306821+00:00](snapshots/863d06fa9d9862951fcd78e6c9901ac294139b100e6e7aea01f042a2e0dfd392.json.gz)
-- Approx-SVP, [2026-12-18T11:04:40.059218+00:00](snapshots/863d06fa9d9862951fcd78e6c9901ac294139b100e6e7aea01f042a2e0dfd392.json.gz)
+- SVP, [2026-12-18T22:47:28.065038+00:00](snapshots/9447ad89f34f17c5e18278a7b8fc289a0f3574f6e8ed528f50ef8b2d1e7a776d.json.gz)
+- Approx-SVP, [2026-12-18T22:47:28.841222+00:00](snapshots/9447ad89f34f17c5e18278a7b8fc289a0f3574f6e8ed528f50ef8b2d1e7a776d.json.gz)
