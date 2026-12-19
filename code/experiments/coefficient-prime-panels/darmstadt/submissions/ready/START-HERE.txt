@@ -230,15 +230,15 @@ Attribution: Hooiwagen project
 Organizer note: Hooiwagen project. Integral Gram preparation, projected block reduction by integral row insertion, and coefficient-phase search from the original organizer HNF. Final recorded stage 61.312 CPU seconds. Squared norm 77240909209. This vector meets the organizer cutoff. Recorded timing was 61.31 CPU seconds and 155.35 seconds elapsed. Basis refinement and phase search. Hooiwagen repository https://github.com/sashakolpakov/hooiwagen
 Reference: https://github.com/sashakolpakov/hooiwagen
 
-Rank 324 — rank-324_index-567_seed-0.txt
+Rank 324 — rank-324_index-978_seed-0.txt
 Organizer status: No matched posting recorded
 Action: Check the live table before using this file.
-Index: 567    Random Seed: 0
-Squared norm: 78801146127    Squared Approx cutoff: 109905486275    Length: 280715.418
+Index: 978    Random Seed: 0
+Squared norm: 75623182549    Squared Approx cutoff: 109905486275    Length: 274996.696
 Uses the structure of ideal lattices: yes
 Method: Published Hooiwagen physical benchmark on the original organizer HNF.
 Attribution: Hooiwagen
-Organizer note: Original HNF, support 280. Total 639.216 process CPU and 636.799 wall seconds, shared compile separate. Squared norm 78801146127. Hooiwagen repository https://github.com/sashakolpakov/hooiwagen
+Organizer note: Original HNF, support 280. Total 657.762 process CPU and 656.114 wall seconds, shared compile separate. Squared norm 75623182549. Hooiwagen repository https://github.com/sashakolpakov/hooiwagen
 Reference: https://www.latticechallenge.org/ideallattice-challenge/download/ideallatticedim324.zip
 
 Rank 320 — rank-320_index-425_seed-0.txt
