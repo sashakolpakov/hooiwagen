@@ -230,15 +230,15 @@ Attribution: Hooiwagen project
 Organizer note: Hooiwagen project. Integral Gram preparation, projected block reduction by integral row insertion, and coefficient-phase search from the original organizer HNF. Final recorded stage 61.312 CPU seconds. Squared norm 77240909209. This vector meets the organizer cutoff. Recorded timing was 61.31 CPU seconds and 155.35 seconds elapsed. Basis refinement and phase search. Hooiwagen repository https://github.com/sashakolpakov/hooiwagen
 Reference: https://github.com/sashakolpakov/hooiwagen
 
-Rank 324 — rank-324_index-513_seed-0.txt
+Rank 324 — rank-324_index-1134_seed-0.txt
 Organizer status: No matched posting recorded
 Action: Check the live table before using this file.
-Index: 513    Random Seed: 0
-Squared norm: 47720279456    Squared Approx cutoff: 109905486275    Length: 218449.718
+Index: 1134    Random Seed: 0
+Squared norm: 47314186821    Squared Approx cutoff: 109905486275    Length: 217518.245
 Uses the structure of ideal lattices: yes
 Method: Published Hooiwagen physical benchmark on the original organizer HNF.
 Attribution: Hooiwagen
-Organizer note: Original HNF, support 280. Total 788.146 process CPU and 788.286 wall seconds, shared compile separate. Squared norm 47720279456. Hooiwagen repository https://github.com/sashakolpakov/hooiwagen
+Organizer note: Original HNF, support 280. Total 833.770 process CPU and 831.917 wall seconds, shared compile separate. Squared norm 47314186821. Hooiwagen repository https://github.com/sashakolpakov/hooiwagen
 Reference: https://www.latticechallenge.org/ideallattice-challenge/download/ideallatticedim324.zip
 
 Rank 320 — rank-320_index-425_seed-0.txt
@@ -371,17 +371,6 @@ Uses the structure of ideal lattices: yes
 Method: Hooiwagen width-96 physical projected search in a 160-row retained original ideal section
 Attribution: Hooiwagen
 Organizer note: Hooiwagen width-96 physical projected search in a 160-row retained original ideal section. Squared Euclidean norm 2057700165; literal original HNF membership verified exactly. The warm signed event took 135.15600 CPU seconds. Recorded timing was 155.99 CPU seconds and 155.99 seconds elapsed. Warm numerical search with exact order-289 phase readback. Prior W48, W56 and W84 training stages cost 105.809490, 5.107822 and 313.10 CPU seconds. Hooiwagen repository https://github.com/sashakolpakov/hooiwagen
-Reference: https://github.com/sashakolpakov/hooiwagen
-
-Rank 268 — rank-268_index-269_seed-0.txt
-Organizer status: No matched posting recorded
-Action: Check the live table before using this file.
-Index: 269    Random Seed: 0
-Squared norm: 1848366744    Squared Approx cutoff: 75124290119    Length: 42992.636
-Uses the structure of ideal lattices: yes
-Method: Hooiwagen projected-resume width 84, native spread order, exact signed phase readback
-Attribution: Hooiwagen
-Organizer note: Hooiwagen projected-resume width 84, native spread order, exact signed phase readback. Squared Euclidean norm 1848366744. Original organizer HNF and integer coefficients verified. Signed callback at 0.07662 native CPU seconds after the retained preparation. Recorded timing was 225.81 CPU seconds and 225.82 seconds elapsed. Warm native process only. Original retained preparation 89.814494 CPU s and previous W56 17.208111 CPU s charged separately. Exact verifier, no stock or public vector input. Hooiwagen repository https://github.com/sashakolpakov/hooiwagen
 Reference: https://github.com/sashakolpakov/hooiwagen
 
 Rank 262 — rank-262_index-263_seed-0.txt
