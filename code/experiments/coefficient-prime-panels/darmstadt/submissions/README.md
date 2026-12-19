@@ -10,6 +10,14 @@ For Hall comparisons, count only dimensions that appear in the organizer’s dow
 
 The summary also checks archival coverage for listed `hooiwagen-stock-free/*` trials. Each reported best score counts once per trial and hall. A match requires a signed entry on the same original HNF with the same squared length. Different words can have equal length. Use the original signed receipt to check identity and the acquisition review to establish credit.
 
+## Reporting cost
+
+The default summary groups repeated reads of the Hall standings and qualifying records. On a machine with spare memory, `python3 registry.py summary --gains --theory --mmap` requests up to 128 MiB of read-only mapping for the Hall database on that connection. SQLite may limit or disable the mapping. Both paths check the snapshot identities and hash both databases.
+
+For a local comparison on macOS or Linux use `python3 measure_summary.py --compare-mmap --pairs 6 --gains --theory`. It writes JSON to standard output and stops if report bytes or inputs change. Use a fixed store during measurements. The [technical plan](../../../../../TECHPLAN.md) records the measured tradeoffs, reproducibility instructions and open ideas.
+
+## Database commands
+
 The registry maintains two databases with separate commands. Run them from this directory.
 
 | Task | Database | Rebuild | Verify |

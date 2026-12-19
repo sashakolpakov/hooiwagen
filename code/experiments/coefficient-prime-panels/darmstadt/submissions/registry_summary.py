@@ -1,4 +1,5 @@
 """Read the two published registry indexes without rebuilding either one."""
+from collections import Counter
 from contextlib import closing
 from hashlib import sha256
 import sqlite3
@@ -12,6 +13,66 @@ def format_table(headers, rows):
     return '\n'.join('  '.join(cell.ljust(width) if i == 0 else cell.rjust(width)
                                for i, (cell, width) in enumerate(zip(line, widths))).rstrip()
                      for line in lines)
+
+
+# Resolve the origin in the view once per dimension. DISTINCT keeps the
+# planner from inlining the posting lookup into every qualifying record.
+LISTED = """
+    SELECT DISTINCT hall, rank FROM dimension_opportunities
+    WHERE dimension_origin IN ('download', 'posted')
+"""
+
+
+def slot_counts(db):
+    """Read the slot view once and deduplicate selected ranks across both halls."""
+    counts = {'SVP': Counter(), 'Approx-SVP': Counter()}
+    listed, examples = [], []
+    for hall, rank, origin, posts, comparison, entry, minimum in db.execute("""
+        SELECT s.hall, s.rank, d.dimension_origin, s.posting_count, s.pending_comparison,
+               s.pending_entry_id, m.hnf_sha IS NOT NULL
+        FROM strict_slot_status s JOIN dimension_opportunities d USING (hall, rank)
+        LEFT JOIN entries e ON e.id = s.pending_entry_id
+        LEFT JOIN proofs.minima m ON m.hnf_sha = e.hnf_sha AND m.minimum_q = e.q
+    """):
+        if origin not in ('download', 'posted'):
+            if origin == 'online_generator' and entry is not None:
+                examples.append(rank)
+            continue
+        c = counts[hall]
+        c['slots'] += 1
+        c['posts'] += posts or 0
+        c['occupied'] += (posts or 0) > 0
+        c['vacant'] += posts == 0
+        c['replace'] += comparison in ('strict', 'shorter_exact_display_tied')
+        c['fill'] += comparison == 'vacant'
+        c['minimum'] += minimum
+        if entry is not None:
+            c['ready'] += 1
+            listed.append(rank)
+
+    fields = ('slots', 'posts', 'occupied', 'vacant', 'replace', 'fill', 'ready', 'minimum')
+    counts['Total'] = counts['SVP'] + counts['Approx-SVP']
+    slots = [(hall, *(c[f] for f in fields)) for hall, c in counts.items()]
+    return slots, len(listed), len(set(listed)), len(examples), len(set(examples))
+
+
+def qualifier_counts(db):
+    """Count each signed identity and each original input once, including across halls."""
+    halls = ('SVP', 'Approx-SVP', 'Both')
+    # Each qualifying row contributes to its own hall and the combined group.
+    # A signed word or HNF may recur, so use DISTINCT within each group.
+    rows = db.execute(f"""
+        WITH listed AS ({LISTED}), groups(label) AS (VALUES ('SVP'), ('Approx-SVP'), ('Both'))
+        SELECT g.label, count(DISTINCT e.id), count(DISTINCT e.hnf_sha),
+               count(DISTINCT e.id) FILTER (WHERE m.hnf_sha IS NOT NULL), count(DISTINCT m.hnf_sha)
+        FROM strict_qualified s JOIN entries e ON e.id = s.entry_id
+        JOIN listed USING (hall, rank)
+        LEFT JOIN proofs.minima m ON m.hnf_sha = e.hnf_sha AND m.minimum_q = e.q
+        CROSS JOIN groups g WHERE g.label IN (s.hall, 'Both')
+        GROUP BY g.label
+    """)
+    counts = {hall: values for hall, *values in rows}
+    return [(hall, *counts.get(hall, (0, 0, 0, 0))) for hall in halls]
 
 
 def format_census(db):
@@ -38,62 +99,31 @@ def format_census(db):
     """).fetchone()
     # A trial can report two scores. Opposite signs and multiple observations
     # with the same score must not multiply the number of trial results.
-    coverage = db.execute("""
-        WITH bands(hall, rank, hnf_sha, q) AS (
+    # Include length(q) so EXISTS can use all columns of the entry_input index.
+    coverage = db.execute(f"""
+        WITH listed AS ({LISTED}), bands(hall, rank, hnf_sha, q) AS (
             SELECT 'SVP', rank, hnf_sha, best_svp_q FROM benchmark_trials
             WHERE batch GLOB 'hooiwagen-stock-free/*' AND best_svp_q IS NOT NULL
             UNION ALL
             SELECT 'Approx-SVP', rank, hnf_sha, best_approx_q FROM benchmark_trials
             WHERE batch GLOB 'hooiwagen-stock-free/*' AND best_approx_q IS NOT NULL
-        ), scores AS (
-            SELECT DISTINCT hnf_sha, q FROM entries
         )
-        SELECT b.hall, count(*), count(s.q), count(*) - count(s.q)
-        FROM bands b JOIN dimension_opportunities d USING (hall, rank)
-        LEFT JOIN scores s ON s.hnf_sha = b.hnf_sha AND s.q = b.q
-        WHERE d.dimension_origin IN ('download', 'posted')
+        SELECT b.hall, count(*), sum(EXISTS (
+            SELECT 1 FROM entries e WHERE e.hnf_sha = b.hnf_sha
+              AND length(e.q) = length(b.q) AND e.q = b.q
+        ))
+        FROM bands b JOIN listed USING (hall, rank)
         GROUP BY b.hall ORDER BY b.hall DESC
-    """).fetchall()
+    """)
+    coverage = [(hall, n, hits, n - hits) for hall, n, hits in coverage]
     certs, complete, shell_words = db.execute("""
         SELECT (SELECT count(*) FROM proofs.certificates),
                (SELECT count(*) FROM proofs.minima WHERE signed_shell_count IS NOT NULL),
                (SELECT count(*) FROM proofs.shell_words)
     """).fetchone()
 
-    slots = []
-    for hall in ('SVP', 'Approx-SVP'):
-        slots.append((hall, *db.execute("""
-            SELECT count(*), coalesce(sum(s.posting_count),0),
-                   count(*) FILTER (WHERE s.posting_count > 0), count(*) FILTER (WHERE s.posting_count = 0),
-                   count(*) FILTER (WHERE s.pending_comparison IN ('strict','shorter_exact_display_tied')),
-                   count(*) FILTER (WHERE s.pending_comparison = 'vacant'),
-                   count(s.pending_entry_id), count(m.hnf_sha)
-            FROM strict_slot_status s JOIN dimension_opportunities d USING (hall, rank)
-            LEFT JOIN entries e ON e.id = s.pending_entry_id
-            LEFT JOIN proofs.minima m ON m.hnf_sha = e.hnf_sha AND m.minimum_q = e.q
-            WHERE s.hall = ? AND d.dimension_origin IN ('download', 'posted')
-        """, (hall,)).fetchone()))
-    slots.append(('Total', *map(sum, zip(*(row[1:] for row in slots)))))
-    listed, listed_ranks, examples, example_ranks = db.execute("""
-        SELECT count(*) FILTER (WHERE d.dimension_origin IN ('download', 'posted')),
-               count(DISTINCT s.rank) FILTER (WHERE d.dimension_origin IN ('download', 'posted')),
-               count(*) FILTER (WHERE d.dimension_origin = 'online_generator'),
-               count(DISTINCT s.rank) FILTER (WHERE d.dimension_origin = 'online_generator')
-        FROM strict_slot_status s JOIN dimension_opportunities d USING (hall, rank)
-        WHERE s.pending_entry_id IS NOT NULL
-    """).fetchone()
-    qualifiers = []
-    for hall in ('SVP', 'Approx-SVP', None):
-        counts = db.execute("""
-            SELECT count(DISTINCT e.id), count(DISTINCT e.hnf_sha),
-                   count(DISTINCT CASE WHEN m.hnf_sha IS NOT NULL THEN e.id END),
-                   count(DISTINCT m.hnf_sha)
-            FROM strict_qualified s JOIN entries e ON e.id = s.entry_id
-            JOIN dimension_opportunities d USING (hall, rank)
-            LEFT JOIN proofs.minima m ON m.hnf_sha = e.hnf_sha AND m.minimum_q = e.q
-            WHERE d.dimension_origin IN ('download', 'posted') AND (? IS NULL OR s.hall = ?)
-        """, (hall, hall)).fetchone()
-        qualifiers.append((hall or 'Both', *counts))
+    slots, listed, listed_ranks, examples, example_ranks = slot_counts(db)
+    qualifiers = qualifier_counts(db)
     captures = [f'{hall}  {observed}  {digest}' for hall, observed, digest in db.execute(
         'SELECT hall, observed, snapshot_sha FROM active_captures ORDER BY hall')]
     return '\n'.join([
@@ -117,7 +147,7 @@ def format_census(db):
     ])
 
 
-def registry_summary(home, *, gains=False, theory=False):
+def registry_summary(home, *, gains=False, theory=False, mmap=False):
     paths = (home / 'entries.sqlite3', home / 'certified-minima.sqlite3')
     # The writers publish complete SQLite files by atomic replacement. Verify that
     # the file identities used for the digests survive the entire read transaction.
@@ -125,6 +155,9 @@ def registry_summary(home, *, gains=False, theory=False):
     with closing(sqlite3.connect(paths[0].as_uri() + '?mode=ro', uri=True)) as db:
         db.row_factory = sqlite3.Row
         db.execute('ATTACH DATABASE ? AS proofs', (paths[1].as_uri() + '?mode=ro',))
+        if mmap:
+            # Connection-local. SQLite may lower this limit or disable mapping.
+            db.execute('PRAGMA main.mmap_size=134217728')
         db.execute('PRAGMA query_only=ON')
         db.execute('BEGIN')
         report = format_census(db)

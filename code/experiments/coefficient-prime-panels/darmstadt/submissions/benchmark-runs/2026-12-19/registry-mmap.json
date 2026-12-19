@@ -1,0 +1,170 @@
+{
+  "start_utc": "2026-12-19T18:29:48.788131+00:00",
+  "commands": {
+    "baseline": [
+      "summary",
+      "--gains",
+      "--theory"
+    ],
+    "candidate": [
+      "summary",
+      "--gains",
+      "--theory",
+      "--mmap"
+    ]
+  },
+  "samples": [
+    {
+      "pair": 1,
+      "version": "baseline",
+      "cpu_s": 0.8169609999999999,
+      "elapsed_s": 1.8347062501125038,
+      "minor_faults": 4089,
+      "major_faults": 44,
+      "peak_rss_bytes": 49987584
+    },
+    {
+      "pair": 1,
+      "version": "candidate",
+      "cpu_s": 0.602544,
+      "elapsed_s": 1.227384583093226,
+      "minor_faults": 7850,
+      "major_faults": 75,
+      "peak_rss_bytes": 112082944
+    },
+    {
+      "pair": 2,
+      "version": "candidate",
+      "cpu_s": 0.581226,
+      "elapsed_s": 1.2114721247926354,
+      "minor_faults": 7749,
+      "major_faults": 44,
+      "peak_rss_bytes": 109920256
+    },
+    {
+      "pair": 2,
+      "version": "baseline",
+      "cpu_s": 0.7895169999999999,
+      "elapsed_s": 1.7305847913958132,
+      "minor_faults": 4284,
+      "major_faults": 44,
+      "peak_rss_bytes": 53166080
+    },
+    {
+      "pair": 3,
+      "version": "baseline",
+      "cpu_s": 0.794308,
+      "elapsed_s": 1.6685452917590737,
+      "minor_faults": 4098,
+      "major_faults": 91,
+      "peak_rss_bytes": 50888704
+    },
+    {
+      "pair": 3,
+      "version": "candidate",
+      "cpu_s": 0.596459,
+      "elapsed_s": 1.2456735000014305,
+      "minor_faults": 7693,
+      "major_faults": 76,
+      "peak_rss_bytes": 109527040
+    },
+    {
+      "pair": 4,
+      "version": "candidate",
+      "cpu_s": 0.587748,
+      "elapsed_s": 1.201202041003853,
+      "minor_faults": 7930,
+      "major_faults": 44,
+      "peak_rss_bytes": 112885760
+    },
+    {
+      "pair": 4,
+      "version": "baseline",
+      "cpu_s": 0.790917,
+      "elapsed_s": 1.7706686668097973,
+      "minor_faults": 4171,
+      "major_faults": 44,
+      "peak_rss_bytes": 51314688
+    },
+    {
+      "pair": 5,
+      "version": "baseline",
+      "cpu_s": 0.807591,
+      "elapsed_s": 1.829284125007689,
+      "minor_faults": 4271,
+      "major_faults": 62,
+      "peak_rss_bytes": 53264384
+    },
+    {
+      "pair": 5,
+      "version": "candidate",
+      "cpu_s": 0.590461,
+      "elapsed_s": 1.2801731661893427,
+      "minor_faults": 7759,
+      "major_faults": 47,
+      "peak_rss_bytes": 110149632
+    },
+    {
+      "pair": 6,
+      "version": "candidate",
+      "cpu_s": 0.607667,
+      "elapsed_s": 1.358667999971658,
+      "minor_faults": 7890,
+      "major_faults": 44,
+      "peak_rss_bytes": 112230400
+    },
+    {
+      "pair": 6,
+      "version": "baseline",
+      "cpu_s": 0.8228059999999999,
+      "elapsed_s": 1.8626236249692738,
+      "minor_faults": 4313,
+      "major_faults": 44,
+      "peak_rss_bytes": 53641216
+    }
+  ],
+  "medians": {
+    "baseline": {
+      "cpu_s": 0.8009495,
+      "elapsed_s": 1.7999763959087431,
+      "peak_rss_bytes": 52240384.0,
+      "minor_faults": 4221.0,
+      "major_faults": 44.0
+    },
+    "candidate": {
+      "cpu_s": 0.59346,
+      "elapsed_s": 1.2365290415473282,
+      "peak_rss_bytes": 111116288.0,
+      "minor_faults": 7804.5,
+      "major_faults": 45.5
+    }
+  },
+  "identical_report_sha256": "f86ad06e3dad1702f9ebf6dfe0086e143514517ef75b4e710080444a3aa509de",
+  "databases": {
+    "entries.sqlite3": "352d2ecf2701de0d4e99afbc23965d0a92be768c6f20e4424a33c9a5c8cba7f1",
+    "certified-minima.sqlite3": "b332011fa6769d305aeddaec265b13e8b3ef4dee4b2ddd162be7208b00b7cb0e"
+  },
+  "source_sha256": {
+    "baseline": {
+      "registry.py": "aa4b8645f75053b9c254fa3447cb5ec0ad2d6f64a6fcc8cdfac1398bb998d424",
+      "registry_summary.py": "8ce2798edacdb0ce6cc8612adcc485f2b3316805879751a70e2a5f9ea69d9153",
+      "benchmark_gains.py": "ede1242b844eeaa419363eb5709c24a3cbd9c9b7834ce4d70c8139bcfc4be867",
+      "registry_theory.py": "7d48b4fba90c7271e349e9dadf680df6522cb16aaf10ccb92e51ef6e70c4af60"
+    },
+    "candidate": {
+      "registry.py": "aa4b8645f75053b9c254fa3447cb5ec0ad2d6f64a6fcc8cdfac1398bb998d424",
+      "registry_summary.py": "8ce2798edacdb0ce6cc8612adcc485f2b3316805879751a70e2a5f9ea69d9153",
+      "benchmark_gains.py": "ede1242b844eeaa419363eb5709c24a3cbd9c9b7834ce4d70c8139bcfc4be867",
+      "registry_theory.py": "7d48b4fba90c7271e349e9dadf680df6522cb16aaf10ccb92e51ef6e70c4af60"
+    }
+  },
+  "parallel_processes": 1,
+  "energy_j": null,
+  "machine": {
+    "os": "macOS-26.4.1-arm64-arm-64bit-Mach-O",
+    "cpu": "Apple M5",
+    "python": "3.14.6",
+    "sqlite": "3.53.4",
+    "architecture": "arm64"
+  }
+}

@@ -117,6 +117,30 @@ class RegistrySummaryTest(unittest.TestCase):
         self.assertIn('Listed dimensions with selections = 2 (pending slots = 3)', report)
         self.assertIn('Unlisted dimensions with teaching examples = 1 (excluded slots = 1)', report)
 
+    def test_both_halls_share_an_input_and_rank_without_double_counting(self):
+        with closing(sqlite3.connect(self.store / 'entries.sqlite3')) as db:
+            db.executescript("""
+                INSERT INTO entries VALUES ('different-length','H1','10'), ('same-length','H3','5');
+                INSERT INTO dimension_opportunities VALUES ('Approx-SVP',52,'posted');
+                INSERT INTO strict_qualified VALUES ('Approx-SVP',52,'different-length'),
+                         ('Approx-SVP',52,'different-length'),('Approx-SVP',160,'same-length');
+                INSERT INTO strict_slot_status VALUES ('Approx-SVP',52,2,'shorter_exact_display_tied','different-length');
+            """)
+        rows = [' '.join(line.split()) for line in self.summary(self.store).splitlines()]
+        self.assertIn('Approx-SVP 2 2 1 1 1 1 2 0', rows)
+        self.assertIn('Listed dimensions with selections = 2 (pending slots = 3).', rows)
+        self.assertIn('Approx-SVP 3 3 0 0', rows)
+        self.assertIn('Both 5 3 2 1', rows)
+
+    def test_empty_hall_still_reports_zeroes(self):
+        with closing(sqlite3.connect(self.store / 'entries.sqlite3')) as db:
+            db.execute("DELETE FROM dimension_opportunities WHERE hall='SVP'")
+            db.commit()
+        rows = [' '.join(line.split()) for line in self.summary(self.store).splitlines()]
+        self.assertIn('SVP 0 0 0 0 0 0 0 0', rows)
+        self.assertIn('SVP 0 0 0 0', rows)
+        self.assertIn('Both 1 1 0 0', rows)
+
     def test_absent_databases_do_not_create_a_store_or_lock(self):
         missing = self.store / 'absent'
         with self.assertRaises(FileNotFoundError):
@@ -127,6 +151,23 @@ class RegistrySummaryTest(unittest.TestCase):
         with self.assertRaisesRegex(FileNotFoundError, 'certified-minima.sqlite3'):
             self.summary(self.store)
         self.assertEqual(self.signature(), before)
+
+    def test_mapping_preserves_report_and_detects_atomic_replacement(self):
+        before = self.signature()
+        self.assertEqual(self.summary(self.store), self.summary(self.store, '--mmap'))
+        self.assertEqual(before, self.signature())
+        for name in ('entries.sqlite3', 'certified-minima.sqlite3'):
+            with self.subTest(name=name):
+                def replace(db, table):
+                    self.assertEqual(db.execute('PRAGMA query_only').fetchone()[0], 1)
+                    target = self.store / name
+                    new = self.store / 'replacement.sqlite3'
+                    new.write_bytes(target.read_bytes())
+                    new.replace(target)
+                    return 'same data'
+                with patch.dict(sys.modules, benchmark_gains=Mock(format_gains=replace)):
+                    with self.assertRaisesRegex(ValueError, 'changed while reading'):
+                        self.summary(self.store, '--gains', '--mmap')
 
     def test_gains_share_the_same_read_only_transaction(self):
         def gains(db, table):
