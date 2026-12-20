@@ -1,0 +1,23 @@
+Darmstadt Ideal Lattice Challenge — manual Approx-SVP submission kit
+
+Each signed vector comes from a reviewed end-to-end Hooiwagen
+acquisition. The list covers dimensions advertised for download or posted
+in either hall. Entries run from largest dimension to smallest.
+For each pending entry you choose to review:
+1. Review the dimension-wide Approx-SVP listings before uploading:
+   https://www.latticechallenge.org/ideallattice-challenge/alphasvphalloffame.php
+2. Open the organizer's submission form: https://www.latticechallenge.org/ideallattice-challenge/submission.php
+3. Enter the Index and Random Seed shown for that file. Paste its entire
+   bracketed line, including both brackets, in the Vector field.
+4. Supply your participant name and contact email. Review the ideal-structure
+   declaration for the full acquisition pipeline, and the method attribution
+   and contribution described in the organizer note. In the optional notes
+   field, paste that entry's Organizer note and any displayed Reference.
+   For mixed use, distinguish structural preparation from the later solver.
+   Confirm an unknown declaration with the participant before choosing a box.
+5. Submit the form yourself if you choose to enter that dimension.
+
+The squared cutoff is the largest qualifying integer for the named input.
+The organizer determines admission. All lengths below use the original
+coefficient order. Decimal lengths are rounded to three decimal places.
+No end-to-end Hooiwagen entry is pending for Approx-SVP in the current hall capture.

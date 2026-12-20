@@ -1,0 +1,237 @@
+{
+  "inputs": {
+    "entries.sqlite3": "352d2ecf2701de0d4e99afbc23965d0a92be768c6f20e4424a33c9a5c8cba7f1",
+    "GENERATOR-ONLY.csv": "72dd28a6b0972913e0b8c039727d7aebb04f47462f909db60f90535355f21154"
+  },
+  "tools_sha256": {
+    "profile_generator.py": "6daebfa8b4456b898da51702e851d3e642f4c999b18812f1af2cbf38d728354c",
+    "profile_refresh.py": "32e6de209bd4b3caf918b71c6e29a4d46aecc4d75f9f0c97bb771ba177549470",
+    "measure_summary.py": "5eca0f42a45d4be7b11e598d889ee717500a174d86ef043783600b9b5f4d9570",
+    "hall_assessment.py": "460540049b9cf952efa8e9d7b44b828ed06fcd33a0ee7cb706641ed52b16d9ab"
+  },
+  "samples": [
+    {
+      "pair": 1,
+      "version": "published",
+      "rows": 35,
+      "stages": {
+        "generator_csv": {
+          "calls": 1,
+          "cpu_s": 16.532031,
+          "elapsed_s": 52.2635409575887
+        },
+        "summary_count": {
+          "calls": 1,
+          "cpu_s": 7.466614,
+          "elapsed_s": 24.42824904061854
+        }
+      },
+      "peak_rss_bytes": 169967616,
+      "minor_faults": 11792,
+      "major_faults": 45
+    },
+    {
+      "pair": 1,
+      "version": "indexed",
+      "rows": 35,
+      "stages": {
+        "build_index": {
+          "calls": 1,
+          "cpu_s": 0.00315399999999999,
+          "elapsed_s": 0.029346040915697813
+        },
+        "generator_csv": {
+          "calls": 1,
+          "cpu_s": 0.929826,
+          "elapsed_s": 2.870268249884248
+        },
+        "summary_count": {
+          "calls": 1,
+          "cpu_s": 0.4350989999999999,
+          "elapsed_s": 1.468225249554962
+        }
+      },
+      "peak_rss_bytes": 170459136,
+      "minor_faults": 11738,
+      "major_faults": 130
+    },
+    {
+      "pair": 2,
+      "version": "indexed",
+      "rows": 35,
+      "stages": {
+        "build_index": {
+          "calls": 1,
+          "cpu_s": 0.0030960000000000154,
+          "elapsed_s": 0.0031040003523230553
+        },
+        "generator_csv": {
+          "calls": 1,
+          "cpu_s": 0.9614699999999999,
+          "elapsed_s": 3.4892984172329307
+        },
+        "summary_count": {
+          "calls": 1,
+          "cpu_s": 0.480618,
+          "elapsed_s": 1.4917406672611833
+        }
+      },
+      "peak_rss_bytes": 170819584,
+      "minor_faults": 11845,
+      "major_faults": 44
+    },
+    {
+      "pair": 2,
+      "version": "published",
+      "rows": 35,
+      "stages": {
+        "generator_csv": {
+          "calls": 1,
+          "cpu_s": 16.10987,
+          "elapsed_s": 57.87001195875928
+        },
+        "summary_count": {
+          "calls": 1,
+          "cpu_s": 10.232298,
+          "elapsed_s": 46.51359291700646
+        }
+      },
+      "peak_rss_bytes": 169918464,
+      "minor_faults": 33112,
+      "major_faults": 50
+    }
+  ],
+  "plans": {
+    "published": {
+      "generator_csv": [
+        "CO-ROUTINE ranked",
+        "CO-ROUTINE (subquery-15)",
+        "SCAN r",
+        "SEARCH e USING PRIMARY KEY (id=?)",
+        "CORRELATED SCALAR SUBQUERY 8",
+        "SCAN s",
+        "SEARCH e USING PRIMARY KEY (id=?)",
+        "SEARCH i USING INDEX sqlite_autoindex_inputs_1 (hnf_sha=?)",
+        "CORRELATED SCALAR SUBQUERY 6",
+        "SEARCH d USING INTEGER PRIMARY KEY (rowid=?)",
+        "CORRELATED SCALAR SUBQUERY 7",
+        "SCAN p",
+        "SEARCH g USING INDEX sqlite_autoindex_generator_samples_1 (hnf_sha=?)",
+        "USE TEMP B-TREE FOR ORDER BY",
+        "SCAN (subquery-15)",
+        "MATERIALIZE verified",
+        "CO-ROUTINE (subquery-16)",
+        "MATERIALIZE reviewed",
+        "SCAN acquisition_reviews",
+        "SCAN r",
+        "SEARCH e USING PRIMARY KEY (id=?)",
+        "CORRELATED SCALAR SUBQUERY 14",
+        "SCAN s",
+        "SEARCH e USING PRIMARY KEY (id=?)",
+        "SEARCH i USING INDEX sqlite_autoindex_inputs_1 (hnf_sha=?)",
+        "CORRELATED SCALAR SUBQUERY 11",
+        "SEARCH d USING INTEGER PRIMARY KEY (rowid=?)",
+        "CORRELATED SCALAR SUBQUERY 12",
+        "SCAN p",
+        "SEARCH g USING COVERING INDEX sqlite_autoindex_generator_samples_1 (hnf_sha=?)",
+        "SEARCH c USING PRIMARY KEY (entry_id=?) LEFT-JOIN",
+        "SEARCH a USING AUTOMATIC COVERING INDEX (entry_id=?) LEFT-JOIN",
+        "USE TEMP B-TREE FOR ORDER BY",
+        "SCAN (subquery-16)",
+        "SCAN r",
+        "BLOOM FILTER ON v (hall=? AND rank=? AND choice=?)",
+        "SEARCH v USING AUTOMATIC PARTIAL COVERING INDEX (hall=? AND rank=? AND choice=?) LEFT-JOIN",
+        "USE TEMP B-TREE FOR ORDER BY"
+      ],
+      "summary_count": [
+        "CO-ROUTINE ranked",
+        "CO-ROUTINE (subquery-8)",
+        "SCAN r",
+        "SEARCH e USING PRIMARY KEY (id=?)",
+        "CORRELATED SCALAR SUBQUERY 7",
+        "SCAN s",
+        "SEARCH e USING PRIMARY KEY (id=?)",
+        "SEARCH i USING INDEX sqlite_autoindex_inputs_1 (hnf_sha=?)",
+        "CORRELATED SCALAR SUBQUERY 5",
+        "SEARCH d USING INTEGER PRIMARY KEY (rowid=?)",
+        "CORRELATED SCALAR SUBQUERY 6",
+        "SCAN p",
+        "SEARCH g USING INDEX sqlite_autoindex_generator_samples_1 (hnf_sha=?)",
+        "USE TEMP B-TREE FOR ORDER BY",
+        "SCAN (subquery-8)",
+        "SCAN r"
+      ]
+    },
+    "indexed": {
+      "generator_csv": [
+        "CO-ROUTINE ranked",
+        "CO-ROUTINE (subquery-15)",
+        "SCAN r",
+        "SEARCH e USING PRIMARY KEY (id=?)",
+        "CORRELATED SCALAR SUBQUERY 8",
+        "SEARCH s USING COVERING INDEX profile_event_entry (entry_id=?)",
+        "SEARCH e USING PRIMARY KEY (id=?)",
+        "SEARCH i USING INDEX sqlite_autoindex_inputs_1 (hnf_sha=?)",
+        "CORRELATED SCALAR SUBQUERY 6",
+        "SEARCH d USING INTEGER PRIMARY KEY (rowid=?)",
+        "CORRELATED SCALAR SUBQUERY 7",
+        "SCAN p",
+        "SEARCH g USING INDEX sqlite_autoindex_generator_samples_1 (hnf_sha=?)",
+        "USE TEMP B-TREE FOR ORDER BY",
+        "SCAN (subquery-15)",
+        "MATERIALIZE verified",
+        "CO-ROUTINE (subquery-16)",
+        "MATERIALIZE reviewed",
+        "SCAN acquisition_reviews",
+        "SCAN r",
+        "SEARCH e USING PRIMARY KEY (id=?)",
+        "CORRELATED SCALAR SUBQUERY 14",
+        "SEARCH s USING COVERING INDEX profile_event_entry (entry_id=?)",
+        "SEARCH e USING PRIMARY KEY (id=?)",
+        "SEARCH i USING INDEX sqlite_autoindex_inputs_1 (hnf_sha=?)",
+        "CORRELATED SCALAR SUBQUERY 11",
+        "SEARCH d USING INTEGER PRIMARY KEY (rowid=?)",
+        "CORRELATED SCALAR SUBQUERY 12",
+        "SCAN p",
+        "SEARCH g USING COVERING INDEX sqlite_autoindex_generator_samples_1 (hnf_sha=?)",
+        "SEARCH c USING PRIMARY KEY (entry_id=?) LEFT-JOIN",
+        "SEARCH a USING AUTOMATIC COVERING INDEX (entry_id=?) LEFT-JOIN",
+        "USE TEMP B-TREE FOR ORDER BY",
+        "SCAN (subquery-16)",
+        "SCAN r",
+        "BLOOM FILTER ON v (hall=? AND rank=? AND choice=?)",
+        "SEARCH v USING AUTOMATIC PARTIAL COVERING INDEX (hall=? AND rank=? AND choice=?) LEFT-JOIN",
+        "USE TEMP B-TREE FOR ORDER BY"
+      ],
+      "summary_count": [
+        "CO-ROUTINE ranked",
+        "CO-ROUTINE (subquery-8)",
+        "SCAN r",
+        "SEARCH e USING PRIMARY KEY (id=?)",
+        "CORRELATED SCALAR SUBQUERY 7",
+        "SEARCH s USING COVERING INDEX profile_event_entry (entry_id=?)",
+        "SEARCH e USING PRIMARY KEY (id=?)",
+        "SEARCH i USING INDEX sqlite_autoindex_inputs_1 (hnf_sha=?)",
+        "CORRELATED SCALAR SUBQUERY 5",
+        "SEARCH d USING INTEGER PRIMARY KEY (rowid=?)",
+        "CORRELATED SCALAR SUBQUERY 6",
+        "SCAN p",
+        "SEARCH g USING INDEX sqlite_autoindex_generator_samples_1 (hnf_sha=?)",
+        "USE TEMP B-TREE FOR ORDER BY",
+        "SCAN (subquery-8)",
+        "SCAN r"
+      ]
+    }
+  },
+  "index_sql": "CREATE INDEX profile_event_entry ON submission_events(entry_id)",
+  "parallel_processes": 1,
+  "energy_j": null,
+  "start_utc": "2026-12-19T18:56:12.567783+00:00",
+  "machine": {
+    "os": "macOS-26.4.1-arm64-arm-64bit-Mach-O",
+    "cpu": "Apple M5",
+    "python": "3.14.6",
+    "sqlite": "3.53.4",
+    "architecture": "arm64"
+  }
+}

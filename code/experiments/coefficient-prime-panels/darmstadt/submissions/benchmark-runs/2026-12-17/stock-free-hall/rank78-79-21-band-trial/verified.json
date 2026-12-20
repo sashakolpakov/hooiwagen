@@ -1,0 +1,67 @@
+{
+  "rank": 78,
+  "index": 79,
+  "seed": 21,
+  "hnf": "54a9b8bc3f2edb1f2b3aea8e39c56215864d3d12e3b9e97abd3fa390c8ce2804",
+  "plan_sha": "6466f46d3be4e759231bb97ace66a491671cd507bfb1871ce7906e126e642065",
+  "band": [
+    5642069,
+    5655712
+  ],
+  "prep": [
+    {
+      "name": "centered75",
+      "cpu": 2.429342,
+      "elapsed": 5.2636207500472665,
+      "source_sha": "fe0087ec42258e0ce3f9d48867d09bc88fb07d371cf0fb4c483196747c2df607",
+      "basis_sha": "28c54545f2661a0db3e6ffaf3e00ee3b0f9b4671afe85d84545cb0df1a0efe5e",
+      "min_unrotated_squared": 159404612
+    },
+    {
+      "name": "centered44",
+      "cpu": 0.5134940000000001,
+      "elapsed": 0.8934879587031901,
+      "source_sha": "364a66582f7994e89169753649b51d101a223e3eb844fe6747a6de360a776999",
+      "basis_sha": "001399d7ea2566eb575220488aad8d38c180b7101bc9d89fba966c3b022eef48",
+      "min_unrotated_squared": 8321781
+    },
+    {
+      "name": "centered58",
+      "cpu": 8.072095000000001,
+      "elapsed": 18.610261290799826,
+      "source_sha": "439b1c048a7173bec64ae30474505a99694cd35d9fb36a49e5f93c8bac182629",
+      "basis_sha": "6db04163891ec89b101edd255dcc901beb4c249aec08d6d61696d34cc82bedf6",
+      "min_unrotated_squared": 8713866
+    }
+  ],
+  "snapshots": [
+    {
+      "name": "centered44",
+      "receipt_sha": "9eb4af183f45ab4e5517cc91695e8f3445c4ab1e96fee83436c1254b7571f27e",
+      "word": null,
+      "verified_singles": 6162,
+      "verified_signed_pairs": 37964082,
+      "nearest_below": 0,
+      "nearest_above": 6131518,
+      "readout_cpu": 0.361243,
+      "readout_elapsed": 0.8079377077519894
+    },
+    {
+      "name": "centered58",
+      "receipt_sha": "8a5931ce2ee4e8ee19bb09ed68fdb9d40837804e8bdf80d50cacf74905fa3bb3",
+      "word": null,
+      "verified_singles": 6162,
+      "verified_signed_pairs": 37964082,
+      "nearest_below": 0,
+      "nearest_above": 6052113,
+      "readout_cpu": 0.36121200000000003,
+      "readout_elapsed": 0.7475822921842337
+    }
+  ],
+  "shared_phase_labels": 79,
+  "total_cpu": 11.737386,
+  "elapsed": 26.322889999486506,
+  "independent_cpu": 6.651797999999999,
+  "independent_elapsed": 16.79767300002277,
+  "scope": "Only the frozen within-frame singles/signed pairs at the two declared checkpoints."
+}

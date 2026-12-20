@@ -1,0 +1,15 @@
+{
+  "fixture": [
+    396,
+    397,
+    0
+  ],
+  "hnf_sha": "cd377ad2c6a2634c97684e3fb97921a386a221eddd1912755df2925283775fbb",
+  "ordered_prefix_sha": "fafad524b2e3d8967b2ac5657e588d9895946cd9a2609a9886e7d3a4c3e017d1",
+  "ambient_order": 397,
+  "support": 332,
+  "exact_rotations": 7940,
+  "best_squared": 1510833079313,
+  "max_gap_numerator": 104266347409,
+  "gap_denominator": 397
+}

@@ -1,0 +1,169 @@
+{
+  "cases": {
+    "282": {
+      "rank": 282,
+      "index": 283,
+      "seed": 0,
+      "organizer_hnf_sha256": "f04ef33779b75a9bf07971c4c731903dd436a70dd3a6940dcedde153a69d0045",
+      "support_rank": 212,
+      "lower_pi": "157/50",
+      "certified_section_upper_q": 5221480685,
+      "approx_cutoff_q": 83357596414,
+      "common_width30": {
+        "receipt": "283-0-3-4-p212-lazy-refined-999-1000-0-fast1-refined-99-100-0-b30-t5-n140000.json",
+        "sha256": "d48d235569336e7f44d9f40640aab3cc8980f6cd20cce04c1649061e437d4b83",
+        "basis_sha256": "8892e6a862fb4b61bf7e78a5894451f867b658fcd9f5c1ce89281260fa62153f",
+        "best_q": 234667005415,
+        "stage_cpu": 11.850263,
+        "stage_wall": 26.104641583748162
+      },
+      "repeat_width30": {
+        "receipt": "283-0-3-4-p212-lazy-refined-999-1000-0-fast1-refined-99-100-0-b30-t5-n140000-refined-995-1000-0-b30-t5-n650000.json",
+        "sha256": "f32bc264b5baa70eb48e7b3c3e0e97443b37c8933a42d9b554e8bfbc677cfd16",
+        "basis_sha256": "53562e6822882246f9c056909a18f75dc667b4078e641ef78d5125ffc05b7210",
+        "best_q": 164973941282,
+        "stage_cpu": 8.02383,
+        "stage_wall": 22.917962625157088
+      },
+      "wider_width42": {
+        "receipt": "283-0-3-4-p212-lazy-refined-999-1000-0-fast1-refined-99-100-0-b30-t5-n140000-refined-995-1000-0-b42-t5-n650000.json",
+        "sha256": "512f3337cd8f2d15c7fe1a00a10392479eac3903c4c809a7e2e180f529ae2084",
+        "basis_sha256": "cbb371b1344a4490cb5c678828a724e2e8d12a80ce7c3f57c0306829381e7467",
+        "best_q": 85685094770,
+        "stage_cpu": 10.583913999999998,
+        "stage_wall": 31.91212783381343
+      },
+      "then_width48": {
+        "receipt": "283-0-3-4-p212-lazy-refined-999-1000-0-fast1-refined-99-100-0-b30-t5-n140000-refined-995-1000-0-b42-t5-n650000-refined-995-1000-0-b48-t5-n950000.json",
+        "sha256": "fd9bc58f540076d8d22a975b0cf64051f3eff7a836b879c934966b5df124331e",
+        "basis_sha256": "00b66e3dadab2219ef5cdb3a311e758f2d3a2eab81322d9301b5ec67fa2ca9d5",
+        "best_q": 41727061423,
+        "stage_cpu": 17.833124999999995,
+        "stage_wall": 47.52051212498918
+      },
+      "cross_row_phase_pair_trial": {
+        "head": 32,
+        "donors": 48,
+        "phases_per_donor": 10,
+        "pairs": 225600,
+        "original_best_q": 85685094770,
+        "direct_q": 120707506176,
+        "repaired_q": 85685094770,
+        "measured_cpu": 3.52328,
+        "measured_wall": 10.62517650006339,
+        "exploratory_source_sha256": "f09025eb5adceb3e5e888cc8f08ac4de1a52b2e217c683bf4bf90c17f7696cae"
+      }
+    },
+    "288": {
+      "rank": 288,
+      "index": 323,
+      "seed": 0,
+      "organizer_hnf_sha256": "45b64e34d6a1c5885605231876270128e80d905a0f4c7446f9573eef2c219107",
+      "support_rank": 216,
+      "lower_pi": "157/50",
+      "certified_section_upper_q": 5532200875,
+      "approx_cutoff_q": 86682102051,
+      "common_width30": {
+        "receipt": "323-0-3-4-p216-lazy-refined-999-1000-0-fast1-refined-99-100-0-b30-t5-n140000.json",
+        "sha256": "c4cf0789c866e3616c5d3d3f90ca888e2ece97b178f4889e9c436967e1af1e02",
+        "basis_sha256": "a43cca0d0b7976c5fdb35afbe61e01a891188e7f7d6af8b222088317cae4ebfa",
+        "best_q": 275966985774,
+        "stage_cpu": 18.407331,
+        "stage_wall": 42.88940308429301
+      },
+      "repeat_width30": {
+        "receipt": "323-0-3-4-p216-lazy-refined-999-1000-0-fast1-refined-99-100-0-b30-t5-n140000-refined-995-1000-0-b30-t5-n650000.json",
+        "sha256": "0ce35da3bd0d262e07a4d8a00166a6db7579093b2d985371b85a477bbc23337b",
+        "basis_sha256": "9407b2c642ab684770d8bd987e772ae49af6280ec73d98bb7ff785b4bbe18edd",
+        "best_q": 190534379669,
+        "stage_cpu": 9.932315,
+        "stage_wall": 25.533176333177835
+      },
+      "wider_width42": {
+        "receipt": "323-0-3-4-p216-lazy-refined-999-1000-0-fast1-refined-99-100-0-b30-t5-n140000-refined-995-1000-0-b42-t5-n650000.json",
+        "sha256": "d9a36033ac8deec412517ba43464a79ddf48262d121c205e79726bef4e01a773",
+        "basis_sha256": "92f341b8125e1494c4d231e80d75049e60e91e74970f7a780eac45cd5b0d177d",
+        "best_q": 102398318590,
+        "stage_cpu": 12.995082,
+        "stage_wall": 35.51797754177824
+      },
+      "then_width48": {
+        "receipt": "323-0-3-4-p216-lazy-refined-999-1000-0-fast1-refined-99-100-0-b30-t5-n140000-refined-995-1000-0-b42-t5-n650000-refined-995-1000-0-b48-t5-n950000.json",
+        "sha256": "1b6c97cbbb6c8cfd1e86053ee08c10245bdbeef26f0b7a874e5a7c4adb400f58",
+        "basis_sha256": "fd8f3879fac8dd6967f0624f6108f5264e3c1da8f085c24a4f6f7718c4e4ac5b",
+        "best_q": 43063206018,
+        "stage_cpu": 20.402372000000003,
+        "stage_wall": 59.04913429170847
+      },
+      "cross_row_phase_pair_trial": {
+        "head": 32,
+        "donors": 48,
+        "phases_per_donor": 10,
+        "pairs": 225600,
+        "original_best_q": 102398318590,
+        "direct_q": 129392066548,
+        "repaired_q": 102398318590,
+        "measured_cpu": 3.910868,
+        "measured_wall": 12.604298916179687,
+        "exploratory_source_sha256": "f09025eb5adceb3e5e888cc8f08ac4de1a52b2e217c683bf4bf90c17f7696cae"
+      },
+      "extra_cold_prep_cpu": 202.01163799999998,
+      "extra_cold_prep_clock_note": "Measured before phase guard. The attempted phase scan has no measured clock. Only resumed work appears in its frame receipt.",
+      "original_prep_clock_record": "323-0-3-4-p216-lazy basis 3982140330853643 CPU 202.01163799999998"
+    },
+    "292": {
+      "rank": 292,
+      "index": 293,
+      "seed": 0,
+      "organizer_hnf_sha256": "2066da35f75c828fa1723e94dc5a4f640a183ed7a7aa0dc62d078a5eaa4bc84f",
+      "support_rank": 219,
+      "lower_pi": "157/50",
+      "certified_section_upper_q": 5626426497,
+      "approx_cutoff_q": 89337420263,
+      "common_width30": {
+        "receipt": "293-0-3-4-p219-lazy-refined-999-1000-0-fast1-refined-99-100-0-b30-t5-n140000.json",
+        "sha256": "8980f42f3989b58f39af87896b7fec0a75f622b72a377208a62047b14915e5b9",
+        "basis_sha256": "de41f063749789821c0d2e6736df1fba9829a7bdcbf9e8e67b89d76e5f82f45a",
+        "best_q": 331472345240,
+        "stage_cpu": 16.323290999999998,
+        "stage_wall": 32.20431829057634
+      },
+      "repeat_width30": {
+        "receipt": "293-0-3-4-p219-lazy-refined-999-1000-0-fast1-refined-99-100-0-b30-t5-n140000-refined-995-1000-0-b30-t5-n650000.json",
+        "sha256": "e95eb592deb6391c3e7a44e25259e72fcd96cd4b430c620435fa534ec76e9dbb",
+        "basis_sha256": "95dbeb901e0045795d42d969f56bc84c87a4ed1d9620234294b53a71a214e1f9",
+        "best_q": 190990459463,
+        "stage_cpu": 8.814414,
+        "stage_wall": 30.31975745782256
+      },
+      "wider_width42": {
+        "receipt": "293-0-3-4-p219-lazy-refined-999-1000-0-fast1-refined-99-100-0-b30-t5-n140000-refined-995-1000-0-b42-t5-n650000.json",
+        "sha256": "503fc593163941eaa3a9ac8803a39abfc64df01c172f9a22125971aaada54d03",
+        "basis_sha256": "fe9130e87fd51e5ee28b8fdb2f95d250f65617df7a2953b849947ba156b77af2",
+        "best_q": 106253585779,
+        "stage_cpu": 11.638769,
+        "stage_wall": 34.799196584150195
+      },
+      "then_width48": {
+        "receipt": "293-0-3-4-p219-lazy-refined-999-1000-0-fast1-refined-99-100-0-b30-t5-n140000-refined-995-1000-0-b42-t5-n650000-refined-995-1000-0-b48-t5-n950000.json",
+        "sha256": "d647b24fe42cef01555a4ccab7f65f593a9484143f4f3f707de990207652cd16",
+        "basis_sha256": "31728aa7881c09233664bdbe51acd5d03464bb713d0cd499f9646a8ac4138fc5",
+        "best_q": 56769079872,
+        "stage_cpu": 20.521265,
+        "stage_wall": 66.3855627081357
+      },
+      "cross_row_phase_pair_trial": {
+        "head": 32,
+        "donors": 48,
+        "phases_per_donor": 10,
+        "pairs": 225600,
+        "original_best_q": 106253585779,
+        "direct_q": 143277338100,
+        "repaired_q": 106253585779,
+        "measured_cpu": 3.754299,
+        "measured_wall": 13.106946958694607,
+        "exploratory_source_sha256": "f09025eb5adceb3e5e888cc8f08ac4de1a52b2e217c683bf4bf90c17f7696cae"
+      }
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "rank": 58,
+  "index": 118,
+  "seed": 96,
+  "registry_commit": "9105fde33de57f60f2a54acd8e9bc1a49acc1b3a",
+  "public_commit": "e31a9ace2e7bc9f2b3c089507ec502b96c4684a8",
+  "public_files": {
+    "count_panel.py": "31176fd4fdc606d1fec11ace68e639ae538152a16e340b971ddbf2c4603db7c9",
+    "closed_ball.cpp": "258950fa0e482d2d4213b93d4666781b1bf349b5f3aa822eb77affdd9c9412b0",
+    "public_forms.py": "e8f91a19a83da3d673e9b95ad119e86bae7bad5ce2c6e101230496691e92c0a2"
+  },
+  "cap": 3658803,
+  "hnf_sha256": "29baeaac1529a3316d8cddf5da3c4cacb668717971a17918d2a4767c1d1fc8ee",
+  "basis_sha256": "6e442ac573e8ca0199ef0e8ecb49b63d92d4544e71d26e1404c05dd415f8eadf",
+  "preparation_receipt": "b55649f6023c5b2b9683158661698ab7c4c41866905d2ecd2cf714bc0234da3a",
+  "paid_benchmark_cpu": 0.91933928,
+  "selection": "The smallest returned squared length in the eight-input benchmark supplies the inclusive radius on its own original input."
+}

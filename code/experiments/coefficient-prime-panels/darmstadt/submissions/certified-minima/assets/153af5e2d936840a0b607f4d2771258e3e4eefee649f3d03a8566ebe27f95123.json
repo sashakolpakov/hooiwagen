@@ -1,0 +1,32 @@
+{
+  "rank": 56,
+  "index": 116,
+  "seed": 3,
+  "registry_commit": "ebe348105b5579d79871eb83ef675e6719978852",
+  "public_commit": "e31a9ace2e7bc9f2b3c089507ec502b96c4684a8",
+  "public_files": {
+    "closed_ball.cpp": "258950fa0e482d2d4213b93d4666781b1bf349b5f3aa822eb77affdd9c9412b0",
+    "count_panel.py": "31176fd4fdc606d1fec11ace68e639ae538152a16e340b971ddbf2c4603db7c9",
+    "public_forms.py": "e8f91a19a83da3d673e9b95ad119e86bae7bad5ce2c6e101230496691e92c0a2"
+  },
+  "cap": 4092351,
+  "organizer_svp_q_max": 4061215,
+  "hnf_sha256": "4e48a3111687256c60f2e64510e8e2b6cf980d0fb4ad70b6f63c635e25f18d29",
+  "basis_sha256": "66034f3ea8eed584a72ebdb9f061abbd44024f024a058718d948dceb5de0cefd",
+  "basis_source": "Last complete 56-row basis at width-56/terminal.basis.",
+  "literal_working_basis_entries": 3136,
+  "checked_basis_rows": 56,
+  "determinant_verified": true,
+  "preparation_receipt": "c5529d08985aa927fbacd8a773d2ec0973532c59b505afbcd5e9ae68686cae1a",
+  "paid_benchmark_cpu": 0.9342346169999999,
+  "paid_benchmark_wall": 0.9106564190005884,
+  "signed_witness_sha": "1e2dfe2e21ee690efb499f4f9d353b79754d437374acf49554bbca123031c85c",
+  "signed_hnf_first_t0": -422,
+  "visit_budget": 20000000000,
+  "previous_certificate": null,
+  "prior_signed_manifest_sha": "14b35af67a0b5738cb87344a2f26c69a26645b261b301458742db36d78ffe1e9",
+  "prepared_utc": "2026-12-18T09:21:07.060402+00:00",
+  "prior_check_cpu": 394.71,
+  "prior_check_wall": 394.72,
+  "previous_check_receipt_sha": "8d2bc6d96806069b98b6400677ba9b28436b75ec5ca9a0f0c2c722e36f5b3ce9"
+}

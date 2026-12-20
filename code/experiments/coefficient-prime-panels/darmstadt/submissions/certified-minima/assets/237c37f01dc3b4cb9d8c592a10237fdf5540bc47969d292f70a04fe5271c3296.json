@@ -1,0 +1,13 @@
+{
+  "checked_utc": "2026-12-18T08:21:48.210987+00:00",
+  "remote": "/home/ubuntu/hooiwagen-homework-20261217/exact-56-116-2-dec18",
+  "started": "2026-12-18T08:21:25.803975853Z",
+  "outer_pid": 1685522,
+  "native_pid": 1685538,
+  "compiler_clock": "0.75 0.60 0.14 0",
+  "native_nice": 19,
+  "scope": "One released full-input worker, inclusive witness cap 3979323, standard 10000000000 visit allowance.",
+  "source_commit": "e31a9ace2e7bc9f2b3c089507ec502b96c4684a8",
+  "basis_sha": "f3f24e21bd450834b24d30d07376a073f0e012c177acb480bd66399e9967a7b6",
+  "hnf_sha": "4acad3c46df374d2e004357fc9af92e7a0181041c448d54cd5417fb8cd3e7e29"
+}

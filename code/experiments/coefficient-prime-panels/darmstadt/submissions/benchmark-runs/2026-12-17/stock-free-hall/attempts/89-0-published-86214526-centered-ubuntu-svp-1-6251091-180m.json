@@ -1,0 +1,191 @@
+{
+  "index": 89,
+  "seed": 0,
+  "rank": 88,
+  "hnf_sha": "d6cd5a8fcda1d422fa11745b5fb5d33a8ab9a16e99fd7094bd3821600b96744a",
+  "band": [
+    1,
+    6251091
+  ],
+  "basis_sha": "865771b520f6c7e4dab56f12e3a62745f11aef762b2e83284c8904245fa09725",
+  "prep_receipt_sha": "cc016aed69961596bc9ce5df53d50cae990544cb241dde76f0f22aa07b2d3a34",
+  "CPU": 95.117821,
+  "wall": 112.8302287501283,
+  "attempts": [
+    {
+      "profile": 1.7,
+      "native_status": 1,
+      "native_summary": "node budget exhausted",
+      "input_sha": "78373a2c618781f7a0cb9173c475090aa4aa4557fb30ec41a467aa3f791ffd99",
+      "cpu": 14.362915000000001,
+      "local_driver_cpu": 0.04501600000000039
+    },
+    {
+      "profile": 1.4,
+      "native_status": 1,
+      "native_summary": "node budget exhausted",
+      "input_sha": "d2182896b3faeb2a026987b2ed6b24d791f7cc5bd123b0ceaf06d72282871478",
+      "cpu": 14.833143,
+      "local_driver_cpu": 0.04427800000000026
+    },
+    {
+      "profile": 1.2,
+      "native_status": 1,
+      "native_summary": "node budget exhausted",
+      "input_sha": "97591255c2078dbb1b2c14a117e1d580de5093c25d55e2526dbce024adef872d",
+      "cpu": 14.918893,
+      "local_driver_cpu": 0.04385600000000078
+    },
+    {
+      "profile": 1.0,
+      "native_status": 1,
+      "native_summary": "node budget exhausted",
+      "input_sha": "9ca5d8881839e0c1197dbef9e509227e86f460257d7a5bf8d79e9bc86e868f7e",
+      "cpu": 15.225925,
+      "local_driver_cpu": 0.044013999999999776
+    },
+    {
+      "profile": 0.85,
+      "native_status": 1,
+      "native_summary": "node budget exhausted",
+      "input_sha": "9707446bf849724a73b5cbcb8a6d9ecb4336f4874af6dc9aa79e9bf5f6994789",
+      "cpu": 15.365712000000002,
+      "local_driver_cpu": 0.045748000000000566
+    },
+    {
+      "profile": 0.7,
+      "native_status": 1,
+      "native_summary": "node budget exhausted",
+      "input_sha": "c05e47ddc62db23334906c09992acb308644fa9017ceb9d57d4a694df0851a06",
+      "cpu": 15.389292,
+      "local_driver_cpu": 0.04655999999999949
+    }
+  ],
+  "local_driver_raw": {
+    "index": 89,
+    "seed": 0,
+    "rank": 88,
+    "hnf_sha": "d6cd5a8fcda1d422fa11745b5fb5d33a8ab9a16e99fd7094bd3821600b96744a",
+    "band": [
+      1,
+      6251091
+    ],
+    "basis_sha": "865771b520f6c7e4dab56f12e3a62745f11aef762b2e83284c8904245fa09725",
+    "prep_receipt_sha": "cc016aed69961596bc9ce5df53d50cae990544cb241dde76f0f22aa07b2d3a34",
+    "CPU": 5.291413,
+    "wall": 112.8302287501283,
+    "attempts": [
+      {
+        "profile": 1.7,
+        "native_status": 1,
+        "native_summary": "node budget exhausted",
+        "input_sha": "78373a2c618781f7a0cb9173c475090aa4aa4557fb30ec41a467aa3f791ffd99",
+        "cpu": 0.04501600000000039
+      },
+      {
+        "profile": 1.4,
+        "native_status": 1,
+        "native_summary": "node budget exhausted",
+        "input_sha": "d2182896b3faeb2a026987b2ed6b24d791f7cc5bd123b0ceaf06d72282871478",
+        "cpu": 0.04427800000000026
+      },
+      {
+        "profile": 1.2,
+        "native_status": 1,
+        "native_summary": "node budget exhausted",
+        "input_sha": "97591255c2078dbb1b2c14a117e1d580de5093c25d55e2526dbce024adef872d",
+        "cpu": 0.04385600000000078
+      },
+      {
+        "profile": 1.0,
+        "native_status": 1,
+        "native_summary": "node budget exhausted",
+        "input_sha": "9ca5d8881839e0c1197dbef9e509227e86f460257d7a5bf8d79e9bc86e868f7e",
+        "cpu": 0.044013999999999776
+      },
+      {
+        "profile": 0.85,
+        "native_status": 1,
+        "native_summary": "node budget exhausted",
+        "input_sha": "9707446bf849724a73b5cbcb8a6d9ecb4336f4874af6dc9aa79e9bf5f6994789",
+        "cpu": 0.045748000000000566
+      },
+      {
+        "profile": 0.7,
+        "native_status": 1,
+        "native_summary": "node budget exhausted",
+        "input_sha": "c05e47ddc62db23334906c09992acb308644fa9017ceb9d57d4a694df0851a06",
+        "cpu": 0.04655999999999949
+      }
+    ]
+  },
+  "local_driver_receipt_sha256": "2f5767b077a6526fcf8f598d78ea2fb2ce6fe9248e0e177182527cc12f015941",
+  "remote_native_runs": [
+    {
+      "error_sha": "699d6b00c06f93102edadf129a62ba2cb70390bd9bd9f1e8537562269485b03d",
+      "input_sha": "78373a2c618781f7a0cb9173c475090aa4aa4557fb30ec41a467aa3f791ffd99",
+      "output_sha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": 1,
+      "system_cpu": 0.0020009999999999997,
+      "user_cpu": 14.315898,
+      "wall": 14.324558098989655,
+      "worker_sha": "e054432a94086d35e89cbbe48f83207febcda9352b2bf80e610489f8578dcaa8"
+    },
+    {
+      "error_sha": "699d6b00c06f93102edadf129a62ba2cb70390bd9bd9f1e8537562269485b03d",
+      "input_sha": "d2182896b3faeb2a026987b2ed6b24d791f7cc5bd123b0ceaf06d72282871478",
+      "output_sha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": 1,
+      "system_cpu": 0.001999,
+      "user_cpu": 14.786866,
+      "wall": 14.792571528989356,
+      "worker_sha": "e054432a94086d35e89cbbe48f83207febcda9352b2bf80e610489f8578dcaa8"
+    },
+    {
+      "error_sha": "699d6b00c06f93102edadf129a62ba2cb70390bd9bd9f1e8537562269485b03d",
+      "input_sha": "97591255c2078dbb1b2c14a117e1d580de5093c25d55e2526dbce024adef872d",
+      "output_sha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": 1,
+      "system_cpu": 0.001999,
+      "user_cpu": 14.873038,
+      "wall": 14.875965301005635,
+      "worker_sha": "e054432a94086d35e89cbbe48f83207febcda9352b2bf80e610489f8578dcaa8"
+    },
+    {
+      "error_sha": "699d6b00c06f93102edadf129a62ba2cb70390bd9bd9f1e8537562269485b03d",
+      "input_sha": "9ca5d8881839e0c1197dbef9e509227e86f460257d7a5bf8d79e9bc86e868f7e",
+      "output_sha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": 1,
+      "system_cpu": 0.0,
+      "user_cpu": 15.181911,
+      "wall": 15.187829757996951,
+      "worker_sha": "e054432a94086d35e89cbbe48f83207febcda9352b2bf80e610489f8578dcaa8"
+    },
+    {
+      "error_sha": "699d6b00c06f93102edadf129a62ba2cb70390bd9bd9f1e8537562269485b03d",
+      "input_sha": "9707446bf849724a73b5cbcb8a6d9ecb4336f4874af6dc9aa79e9bf5f6994789",
+      "output_sha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": 1,
+      "system_cpu": 0.002,
+      "user_cpu": 15.317964,
+      "wall": 15.33451084700937,
+      "worker_sha": "e054432a94086d35e89cbbe48f83207febcda9352b2bf80e610489f8578dcaa8"
+    },
+    {
+      "error_sha": "699d6b00c06f93102edadf129a62ba2cb70390bd9bd9f1e8537562269485b03d",
+      "input_sha": "c05e47ddc62db23334906c09992acb308644fa9017ceb9d57d4a694df0851a06",
+      "output_sha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": 1,
+      "system_cpu": 0.001999,
+      "user_cpu": 15.340733,
+      "wall": 15.426129319006577,
+      "worker_sha": "e054432a94086d35e89cbbe48f83207febcda9352b2bf80e610489f8578dcaa8"
+    }
+  ],
+  "remote_native_cpu": 89.826408,
+  "remote_native_wall": 89.94156485299754,
+  "native_source_sha256": "33a123a86ad12a5a83e12f8fc6fc30ac38c9e30fcf73543df881cfcc4ce807bd",
+  "native_linux_binary_sha256": "e054432a94086d35e89cbbe48f83207febcda9352b2bf80e610489f8578dcaa8",
+  "remote_hnf_sha256": "d6cd5a8fcda1d422fa11745b5fb5d33a8ab9a16e99fd7094bd3821600b96744a",
+  "cpu_scope": "Total adds local driver CPU (includes SSH clients) and Linux native search CPU. Local basis preparation is recorded separately."
+}

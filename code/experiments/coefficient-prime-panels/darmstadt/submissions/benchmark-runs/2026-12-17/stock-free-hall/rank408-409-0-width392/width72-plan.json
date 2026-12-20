@@ -1,0 +1,29 @@
+{
+  "fixture": [
+    408,
+    409,
+    0
+  ],
+  "input_sha": "88b9996a411f30ee5c3f5e06f93c2750fbf3c51d496fe368087867b1e3ff2a7c",
+  "svp_cutoff": 28057068,
+  "approx_cutoff": 174252958096,
+  "start_terminal_q": 675216675910,
+  "previous_transient_q": 522939470494,
+  "previous_paid_cpu": 777.469344,
+  "parent_sha": "af9ae4fe26ff6958f5473b5eb2dfac0ad4c6c6abaf4895dd501f9b45918543f3",
+  "parent_basis_sha": "7d83e93958922831c5e53f29f3d1c8c3f1b0123667c5763af980de5fcddf4d1a",
+  "parent_proof_sha": "41a3c698215ed6378bacea81562efee4f5c770c30d0a45e86404aa7f59ddd64d",
+  "source_sha": "88d9be18043952b470391fd46a636b21d9ec025236c5b797288a81e977ed6ea0",
+  "schedule": {
+    "width": 72,
+    "tours": 3,
+    "nodes": 1800000,
+    "wall": 600
+  },
+  "source_hashes": {
+    "observed_continue.py": "c363544a51171cda44e1bc51b28a7a5c4b40a08a95aa6dbf63550a18b156bc33",
+    "331-stream-prefix/observed_tours": "af4546fec0b0a466cf8f3561fdce71de201bd005522dbc9d186af0c2232c8e42",
+    "331-stream-prefix/observed_tours.cpp": "9179b20d8fb1d9c15123b231763869f4c6b75c995bb47038c41e9e7e8e31d98d",
+    "gram_fast.cpp": "98e3075bb99c1c182ec529c27cf5ed00b15d565f425403915fcb6082efe9e341"
+  }
+}

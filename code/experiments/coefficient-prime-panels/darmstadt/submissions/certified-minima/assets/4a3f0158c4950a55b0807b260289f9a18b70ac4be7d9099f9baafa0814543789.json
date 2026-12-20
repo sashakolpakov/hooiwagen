@@ -1,0 +1,75 @@
+{
+  "source_commit": "e31a9ace2e7bc9f2b3c089507ec502b96c4684a8",
+  "sources": {
+    "submissions/benchmark-runs/2026-12-17/stock-free-hall/benchmark.py": "a0868b335e568ee259b5811ec064860163ee8473dc3c5e29eb0419c8232d2382",
+    "submissions/benchmark-runs/2026-12-17/stock-free-hall/gram_fast.cpp": "98e3075bb99c1c182ec529c27cf5ed00b15d565f425403915fcb6082efe9e341",
+    "submissions/benchmark-runs/2026-12-17/stock-free-hall/rank320-425-0-certified-head/observed_rect.cpp": "1e37692e62db0b5e4cef03fd86e89d27f3c0686e6c6c71c4adb47fd6819d0058",
+    "submissions/benchmark-runs/2026-12-17/stock-free-hall/rank320-425-0-certified-head/gram_rect.cpp": "52b27672c074a05cca4cbe33487f5ba26932a92982b685c1f5b108c0586bf45c",
+    "submissions/verification.py": "97aec51ac30a1660818b7c673b86da4d3845d22570d8cf9373ddd37fbb97a5c0",
+    "submissions/hall_assessment.py": "876b176c83d82e265e79b842f2424192a931f58b2728adee1598cdf6df68e57d",
+    "submissions/benchmark-runs/2026-12-17/stock-free-hall/sweep.py": "b2c2464be2e09cc322ce0f6b170e159110f087dd02329e96fd1a863aef8c8d9f"
+  },
+  "organizer_generator": "https://www.latticechallenge.org/ideallattice-challenge/generator.php",
+  "generator_binary_sha256": [
+    "7db4981905dd25dc3e3508b449efeb3eca533ac869a870b07ee205d4662874a4",
+    "b134c1a8b9dc71e37c808985d77fdd0da6ebc3d464d55fd36b8920930571b94d"
+  ],
+  "preset": "Single SVP hall, full original HNF, release defaults including 600s guard, no tightened cutoff. One nice-19 serial worker. The fixture-output timing excludes generation and shared worker build.",
+  "registry_commit": "be982444d8b1baabb0bf2ae3d2c3bd663269263b",
+  "cases": [
+    {
+      "name": "52-53-9",
+      "rank": 52,
+      "index": 53,
+      "seed": 9,
+      "hnf_sha": "0a39cab160a98f5ec06c50d74e4211ed6181d188544c734ae0bba1e1c1f6de93",
+      "organizer_svp_q_max": 3853967,
+      "public_q": null,
+      "public_display": null,
+      "selected_q": 3154590,
+      "selected_display": 1776
+    }
+  ],
+  "generator_checks": [
+    {
+      "index": 53,
+      "seed": 0,
+      "bytes": 13731,
+      "sha256": "c0fcbc6e802169d26a32a44e4ceadba5e36b31f8b7fb5794022b8ec622baa2cb",
+      "historical_cpu_wall": [
+        [
+          0.008526999999999979,
+          0.013996500056236982
+        ],
+        [
+          0.01094299999999998,
+          0.034343000035732985
+        ]
+      ]
+    },
+    {
+      "index": 53,
+      "seed": 9,
+      "bytes": 13721,
+      "sha256": "0a39cab160a98f5ec06c50d74e4211ed6181d188544c734ae0bba1e1c1f6de93",
+      "historical_cpu_wall": [
+        [
+          0.008457000000000048,
+          0.012121208012104034
+        ],
+        [
+          0.008672999999999986,
+          0.013441499788314104
+        ]
+      ]
+    }
+  ],
+  "frozen_utc": "2026-12-18T08:19:09.463730+00:00",
+  "seed_starts": [
+    [
+      52,
+      53,
+      9
+    ]
+  ]
+}

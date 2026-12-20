@@ -1,0 +1,56 @@
+{
+  "archive_url": "https://www.latticechallenge.org/ideallattice-challenge/download/ideallatticedim268.zip",
+  "archive_sha256": "98282d59b1c4a8a028eca3cf4f7194292ad6b6d7971ff5e628e3308e683b946d",
+  "member": "ideallatticedim268index269seed0.txt",
+  "catalog_HNF_sha256": "f53171b78a12edbf89fcf146195dfb6149c01f5963f9c4b5ade445ee4b49e994",
+  "receipt_sha256": "7f74b347ceb66ec5919f2901973261629e63c0bc0abffd29d90d59ce6247ac8a",
+  "native_plan_sha256": "a2044c0ec6fe07c0784210e75eb9901aab577df6d0b26211da1129af47afd3dc",
+  "receipt_file": "269-0-b56-first-checked-d268.json",
+  "ancestry": [
+    {
+      "key": "269-0-growth-p268-s25-adaptive-carry",
+      "receipt_sha": "8e8730dae81d3ba8ff9379a3ff141f493ee7d8842419d7dca4987b9034ad509a",
+      "basis_sha": "893c1d2bea3d4e38e8237dfe6781d2c39911a9cde44abae700ba6db9ce051a8d",
+      "CPU": 29.640634,
+      "elapsed": 36.42566116573289,
+      "input_basis_sha": null,
+      "parent_sha": null
+    },
+    {
+      "key": "269-0-growth-p268-s25-adaptive-carry-refined-999-1000-0-fast1",
+      "receipt_sha": "13d1b0d4c12ad52ddcdcbafdad5b3ba23d1c82161c06396b5a266c9c5b6fe22a",
+      "basis_sha": "8a4b8ec4fb19291211c63689d2d84c46a07326945bd0f8b682977ef021740f0e",
+      "CPU": 15.987443000000003,
+      "elapsed": 34.337422917131335,
+      "input_basis_sha": "893c1d2bea3d4e38e8237dfe6781d2c39911a9cde44abae700ba6db9ce051a8d",
+      "parent_sha": "8e8730dae81d3ba8ff9379a3ff141f493ee7d8842419d7dca4987b9034ad509a"
+    },
+    {
+      "key": "269-0-growth-p268-s25-adaptive-carry-refined-999-1000-0-fast1-refined-99-100-0-b30-t5-n140000",
+      "receipt_sha": "c8baa0f3f93e15570b272ea2c9ff30fd172ca601a50f0238ca2484f63e684b82",
+      "basis_sha": "baa6378438ccae01c1283af8dfe58a873e5b06303a0a3819b9971c3019bd6aea",
+      "CPU": 15.637534000000002,
+      "elapsed": 34.42974970769137,
+      "input_basis_sha": "8a4b8ec4fb19291211c63689d2d84c46a07326945bd0f8b682977ef021740f0e",
+      "parent_sha": "13d1b0d4c12ad52ddcdcbafdad5b3ba23d1c82161c06396b5a266c9c5b6fe22a"
+    },
+    {
+      "key": "269-0-growth-p268-s25-adaptive-carry-refined-999-1000-0-fast1-refined-99-100-0-b30-t5-n140000-refined-995-1000-0-b42-t5-n650000",
+      "receipt_sha": "9983147029582c9767c7ce2152dcab52ca87cb1e0af0a587e0a2090eae4de255",
+      "basis_sha": "1632d5e42f865996b2299ea3e05ca672d327dcec3855379a056453afb83a2cdc",
+      "CPU": 7.630729000000002,
+      "elapsed": 17.939906250219792,
+      "input_basis_sha": "baa6378438ccae01c1283af8dfe58a873e5b06303a0a3819b9971c3019bd6aea",
+      "parent_sha": "c8baa0f3f93e15570b272ea2c9ff30fd172ca601a50f0238ca2484f63e684b82"
+    },
+    {
+      "key": "269-0-growth-p268-s25-adaptive-carry-refined-999-1000-0-fast1-refined-99-100-0-b30-t5-n140000-refined-995-1000-0-b42-t5-n650000-refined-995-1000-0-b48-t5-n950000",
+      "receipt_sha": "699d961e9ee279699ca2997e19897f493ff1f0da4421a4704a2c121b488b91f4",
+      "basis_sha": "696894289240a5ab2a663456a98e749bea6a9513132af4c29768a0b3833c503c",
+      "CPU": 20.918154,
+      "elapsed": 44.80379399983212,
+      "input_basis_sha": "1632d5e42f865996b2299ea3e05ca672d327dcec3855379a056453afb83a2cdc",
+      "parent_sha": "9983147029582c9767c7ce2152dcab52ca87cb1e0af0a587e0a2090eae4de255"
+    }
+  ]
+}

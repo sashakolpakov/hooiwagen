@@ -1,0 +1,64 @@
+{
+  "frozen_utc": "2026-12-17T18:21:51.939271+00:00",
+  "rank": 78,
+  "index": 79,
+  "seed": 21,
+  "hnf": "54a9b8bc3f2edb1f2b3aea8e39c56215864d3d12e3b9e97abd3fa390c8ce2804",
+  "band": [
+    5642069,
+    5655712
+  ],
+  "plan": [
+    [
+      "centered75",
+      "gram_centered",
+      78,
+      3,
+      4,
+      0
+    ],
+    [
+      "centered44",
+      "gram_tours",
+      78,
+      995,
+      1000,
+      1,
+      44,
+      5,
+      600000
+    ],
+    [
+      "centered58",
+      "gram_wide",
+      78,
+      995,
+      1000,
+      1,
+      58,
+      4,
+      1100000
+    ]
+  ],
+  "phase_checkpoints": [
+    "centered44",
+    "centered58"
+  ],
+  "readout": "At both predeclared checkpoints use all distinct coefficient rotations up to sign from the full basis, and both signed pairs between all distinct labels. Retain every grade in the target band eligible under the strict incumbent, and the least observed witness. No witness or archive donor is searched or read as input.",
+  "scripts": {
+    "run.py": "9879503a9fe4e64a99bd9b7935b4c1297a53b7f415000b62cfd21acd2120465f",
+    "prepare.py": "45cf8b2769227160b82bfe9822be34c975884f25739030346503d78f03e466bc",
+    "band-phase.py": "36c3550e9e5e8e1dab4d71f1110e4ee02d5e1271206b08b5b4a1190602068527"
+  },
+  "binary_sha": {
+    "gram_centered": "10b52f98d4998ff21f31d0a3356257a86ccc533e5ce4ed4fa00acaed3f526928",
+    "gram_tours": "4810cae40695574971e8675753fba4b48d0e8305dbf53af7a98a8dd987015e20",
+    "gram_wide": "74d595ff2576bbb3c9196f4a04fe0ab23a3478cc7c0888bc8a5ead679f3aa067"
+  },
+  "code_sha": {
+    "gram_centered.cpp": "d03efe224b22f3025b5840a68b367f884b69665bba41eed0613078e6f863940f",
+    "gram_tours.cpp": "f8e86a5dc42f760096255482f9f3fab40265b794c86ac572fc7accc8d7f63cb0",
+    "gram_wide.cpp": "69cbeb1eb9bc6f282c4bec7e82160b179a0c8d70ac3eb032c75d3b9f8230189d",
+    "gram_fast.cpp": "98e3075bb99c1c182ec529c27cf5ed00b15d565f425403915fcb6082efe9e341"
+  }
+}

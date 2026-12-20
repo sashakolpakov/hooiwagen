@@ -1,0 +1,21 @@
+{
+  "rank": 52,
+  "index": 53,
+  "seed": 33,
+  "cap": 3824961,
+  "hnf_sha256": "288567b694dac6fbb017ded7f00cec90003bbbbdd93794dbdb49de18df9aef69",
+  "basis_sha256": "cd775cb38874877485ed2e15957ab27c28e92716c1b9d0c65478d17e95dbaa4b",
+  "witness_entry_id": "528161e29923bbf12dec23d1bfc46a7549cb1b6c1971f2f89270f451d66ddfcb",
+  "witness_sha256": "605931836e85ba1c54ba38e36c9ca8aaf661baa343054afd53b72bdee3c49827",
+  "preparation_receipt": "9a5081588e13671be30db5c5042c5ea33951cf6a00ede1bc7712e1c42cd1ca58",
+  "paid_benchmark_cpu": 0.357757328,
+  "registry_commit": "bd8f1bb617134bf6e16819d1965f6410d8ba558d",
+  "public_commit": "e31a9ace2e7bc9f2b3c089507ec502b96c4684a8",
+  "node_allowance": 10000000000,
+  "wall_guard_seconds": 2700,
+  "public_files": {
+    "count_panel.py": "31176fd4fdc606d1fec11ace68e639ae538152a16e340b971ddbf2c4603db7c9",
+    "closed_ball.cpp": "258950fa0e482d2d4213b93d4666781b1bf349b5f3aa822eb77affdd9c9412b0",
+    "public_forms.py": "e8f91a19a83da3d673e9b95ad119e86bae7bad5ce2c6e101230496691e92c0a2"
+  }
+}

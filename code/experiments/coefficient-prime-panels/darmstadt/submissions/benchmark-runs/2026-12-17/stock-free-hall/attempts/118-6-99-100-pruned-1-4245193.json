@@ -1,0 +1,58 @@
+{
+  "index": 118,
+  "seed": 6,
+  "rank": 58,
+  "hnf_sha": "de6c505bb5ad4d3265671bf110b87930eeed9ca039c4f9dac56126cd6ecb339d",
+  "band": [
+    1,
+    4245193
+  ],
+  "basis_sha": "612f49caef143cf3a0adac3b7e62cc83d9fd53b84386092743351f5dba59966d",
+  "prep_receipt_sha": "da3a6f6abbcfa536c99ebef1602ab064f162ad8516a4ec7005d95aaa208b8c85",
+  "CPU": 5.668812,
+  "wall": 11.862435708288103,
+  "attempts": [
+    {
+      "profile": 2,
+      "native_status": 0,
+      "native_summary": "225 1",
+      "input_sha": "7da83f79dd1e06b62ff38eaa7556dd163745411212da5f3bd9fdd952a5ac7f5c",
+      "cpu": 0.011931000000000025
+    },
+    {
+      "profile": 1.7,
+      "native_status": 0,
+      "native_summary": "1983 1",
+      "input_sha": "16c44c49d07e7beab87f266c9520b4656c5b56ddbe02c598300693b6c4101e51",
+      "cpu": 0.011732999999999993
+    },
+    {
+      "profile": 1.4,
+      "native_status": 0,
+      "native_summary": "125504 1",
+      "input_sha": "e2f6ae780859fce8b9c823940fd17ae5a568fab71c2edf6d678e8247e0a9c0df",
+      "cpu": 0.018550999999999984
+    },
+    {
+      "profile": 1.2,
+      "native_status": 0,
+      "native_summary": "2207089 1",
+      "input_sha": "a31d9971e3d4785b2951edcfbb9efd5f7c2e352b3969226a36103669543e11ee",
+      "cpu": 0.11834800000000001
+    },
+    {
+      "profile": 1.0,
+      "native_status": 0,
+      "native_summary": "33041487 1",
+      "input_sha": "81a1d365533624832f982cf807cf967003cb3d6ab033ff2ad7a8a32487e8af40",
+      "cpu": 1.816233
+    },
+    {
+      "profile": 0.85,
+      "native_status": 1,
+      "native_summary": "node budget exhausted",
+      "input_sha": "42411f70fd6b0c09897f4acfe7d24840b8043dc9660f75de8300eed579f029a6",
+      "cpu": 3.2458260000000005
+    }
+  ]
+}

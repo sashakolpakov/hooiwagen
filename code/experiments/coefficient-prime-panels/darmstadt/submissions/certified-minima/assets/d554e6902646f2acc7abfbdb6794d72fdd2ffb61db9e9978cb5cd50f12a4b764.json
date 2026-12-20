@@ -1,0 +1,101 @@
+{
+  "format": "hooiwagen.archived-closed-ball.v1",
+  "complete": true,
+  "hnf_sha": "992b52012f6237f9559bd8339c4f3afc213805b6d226f4ad498da70ba515c4da",
+  "rank": 8,
+  "index": 15,
+  "seed": 1703,
+  "cap": 661540,
+  "squared_minimum": 661540,
+  "signed_shortest": 2,
+  "signed_count": 2,
+  "words": [
+    [
+      -106,
+      493,
+      355,
+      -41,
+      -364,
+      165,
+      -308,
+      -158
+    ],
+    [
+      106,
+      -493,
+      -355,
+      41,
+      364,
+      -165,
+      308,
+      158
+    ]
+  ],
+  "grade_counts": {
+    "661540": 2
+  },
+  "archived_result": {
+    "input_sha256": "992b52012f6237f9559bd8339c4f3afc213805b6d226f4ad498da70ba515c4da",
+    "rank": 8,
+    "cap": 661540,
+    "squared_minimum": 661540,
+    "nodes": 15,
+    "complete": true
+  },
+  "source_attainment": {
+    "q": 661540,
+    "t0": 200,
+    "word": [
+      -106,
+      493,
+      355,
+      -41,
+      -364,
+      165,
+      -308,
+      -158
+    ],
+    "cpu": 0.004231,
+    "wall": 0.00188568,
+    "row": 4,
+    "rotation": 0,
+    "tour": 0,
+    "window": 4,
+    "kind": "physical",
+    "width": 8
+  },
+  "verified_lower_form": "83835aa175b236a23d41b176b006ad277c3b0bd114bc80da3e89ba8e72dee289",
+  "full_frame_sha": "e82536a117f0097dcf7cb0fe9ae0ff2ec3788f7dab7444e998042a868da4b37e",
+  "native_output_sha": "bfc3349c76fbd6fa6829a32f4effc080c6873fa15364fbce4684c6990b1e27be",
+  "native_stderr_sha": "1d5541dccf9a8aa9fce5c7f270b9b4810327454a138a325408c849c3d6607ce3",
+  "native_ns": {
+    "setup_cpu_ns": 121000,
+    "validation_cpu_ns": 3000,
+    "walk_cpu_ns": 90000
+  },
+  "native_cpu": 0.0,
+  "native_wall": 0.0,
+  "independent_native_visits": 15,
+  "independent_cpu": 0.0013666540000000088,
+  "organizer_svp_cutoff": 703571,
+  "organizer_approx_cutoff": 57970464,
+  "witness_hnf_t0": 200,
+  "direct_source": {
+    "rank": 8,
+    "index": 15,
+    "seed": 1703,
+    "sha256": "992b52012f6237f9559bd8339c4f3afc213805b6d226f4ad498da70ba515c4da",
+    "source_url": "https://www.latticechallenge.org/ideallattice-challenge/generator.php",
+    "generator_fields": {
+      "dimension": 15,
+      "seed": 1703,
+      "sent": "true"
+    },
+    "received_utc": "2026-12-18T14:09:19.825645+00:00",
+    "content_type": "text/plain;charset=UTF-8",
+    "response_bytes": 360,
+    "cpu": 0.04706085999999998,
+    "wall": 0.6404145059932489
+  },
+  "exact_queued_witness_in_shell": true
+}

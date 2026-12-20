@@ -1,0 +1,170 @@
+[
+  {
+    "index": 53,
+    "rank": 52,
+    "seed": 0,
+    "hnf_sha": "c0fcbc6e802169d26a32a44e4ceadba5e36b31f8b7fb5794022b8ec622baa2cb",
+    "cap": 3899875,
+    "arm": "as published",
+    "basis_sha256": "6c9e004000535731f35e886d240dad830b3cb9ca54dc26715f7ecd0f93d83634",
+    "prep_increment_cpu": null,
+    "last_weight": 27783,
+    "maximum_suffix": 11,
+    "certified_minimum_last_coefficient": 2,
+    "strata": [
+      {
+        "suffix": 0,
+        "node_count": 50000001,
+        "lower_leaves": 1,
+        "terminal": "node budget exhausted",
+        "cpu": 2.5976700000000004,
+        "physical_observations": 0,
+        "best_q": null
+      },
+      {
+        "suffix": 1,
+        "node_count": 50000001,
+        "lower_leaves": 0,
+        "terminal": "node budget exhausted",
+        "cpu": 2.5768010000000006,
+        "physical_observations": 0,
+        "best_q": null
+      },
+      {
+        "suffix": 2,
+        "node_count": 50000001,
+        "lower_leaves": 0,
+        "terminal": "node budget exhausted",
+        "cpu": 2.5816490000000005,
+        "physical_observations": 0,
+        "best_q": null
+      }
+    ]
+  },
+  {
+    "index": 53,
+    "rank": 52,
+    "seed": 0,
+    "hnf_sha": "c0fcbc6e802169d26a32a44e4ceadba5e36b31f8b7fb5794022b8ec622baa2cb",
+    "cap": 3899875,
+    "arm": "three width-38 tours",
+    "basis_sha256": "97b541043759685a701a173dbca0890ab176a4610dea7fab7c7cf8bc3f0539eb",
+    "prep_increment_cpu": 0.021002999999999883,
+    "last_weight": 234752,
+    "maximum_suffix": 4,
+    "certified_minimum_last_coefficient": 0,
+    "strata": [
+      {
+        "suffix": 0,
+        "node_count": 50000001,
+        "lower_leaves": 2,
+        "terminal": "node budget exhausted",
+        "cpu": 2.451076999999998,
+        "physical_observations": 0,
+        "best_q": null
+      },
+      {
+        "suffix": 1,
+        "node_count": 50000001,
+        "lower_leaves": 0,
+        "terminal": "node budget exhausted",
+        "cpu": 2.398518000000001,
+        "physical_observations": 0,
+        "best_q": null
+      },
+      {
+        "suffix": 2,
+        "node_count": 50000001,
+        "lower_leaves": 0,
+        "terminal": "node budget exhausted",
+        "cpu": 2.2707420000000003,
+        "physical_observations": 0,
+        "best_q": null
+      }
+    ]
+  },
+  {
+    "index": 81,
+    "rank": 54,
+    "seed": 8,
+    "hnf_sha": "bc6cfc9241a4d52fcb07b16532bc0dfbd44a0bc3c95e6190d5b6376b5865ae45",
+    "cap": 3750699,
+    "arm": "as published",
+    "basis_sha256": "8376f249457cc63fe54d91f13294c4d0a426543f57585be73bc6c741da7902fc",
+    "prep_increment_cpu": null,
+    "last_weight": 28581,
+    "maximum_suffix": 11,
+    "certified_minimum_last_coefficient": 2,
+    "strata": [
+      {
+        "suffix": 0,
+        "node_count": 50000001,
+        "lower_leaves": 1,
+        "terminal": "node budget exhausted",
+        "cpu": 2.439492000000005,
+        "physical_observations": 0,
+        "best_q": null
+      },
+      {
+        "suffix": 1,
+        "node_count": 50000001,
+        "lower_leaves": 0,
+        "terminal": "node budget exhausted",
+        "cpu": 2.4305079999999997,
+        "physical_observations": 0,
+        "best_q": null
+      },
+      {
+        "suffix": 2,
+        "node_count": 50000001,
+        "lower_leaves": 0,
+        "terminal": "node budget exhausted",
+        "cpu": 2.4099629999999976,
+        "physical_observations": 0,
+        "best_q": null
+      }
+    ]
+  },
+  {
+    "index": 81,
+    "rank": 54,
+    "seed": 8,
+    "hnf_sha": "bc6cfc9241a4d52fcb07b16532bc0dfbd44a0bc3c95e6190d5b6376b5865ae45",
+    "cap": 3750699,
+    "arm": "three width-38 tours",
+    "basis_sha256": "9d963a3dc38403eedbebcd2c0273c565ba2efb413ccd5955edf315ce45de1dcf",
+    "prep_increment_cpu": 0.026446999999997445,
+    "last_weight": 232487,
+    "maximum_suffix": 4,
+    "certified_minimum_last_coefficient": 0,
+    "strata": [
+      {
+        "suffix": 0,
+        "node_count": 50000001,
+        "lower_leaves": 2,
+        "terminal": "node budget exhausted",
+        "cpu": 2.2602030000000006,
+        "physical_observations": 1,
+        "best_q": 3612681
+      },
+      {
+        "suffix": 1,
+        "node_count": 50000001,
+        "lower_leaves": 0,
+        "terminal": "node budget exhausted",
+        "cpu": 2.188449000000002,
+        "physical_observations": 0,
+        "best_q": null
+      },
+      {
+        "suffix": 2,
+        "node_count": 50000001,
+        "lower_leaves": 0,
+        "terminal": "node budget exhausted",
+        "cpu": 2.0642129999999987,
+        "physical_observations": 0,
+        "best_q": null
+      }
+    ]
+  }
+]

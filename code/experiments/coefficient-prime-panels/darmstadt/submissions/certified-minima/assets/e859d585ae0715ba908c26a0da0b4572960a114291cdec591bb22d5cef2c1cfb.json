@@ -1,0 +1,123 @@
+{
+  "fixture": [
+    12,
+    21,
+    1738
+  ],
+  "hnf_sha": "b74bd83d401f4be7617c1d63a05a739b92a7527d4cba13ef36cc9beac94bbf02",
+  "complete": true,
+  "exit": 0,
+  "cap": 979585,
+  "minimum_q": 979585,
+  "shell": [
+    {
+      "word": [
+        -601,
+        229,
+        130,
+        382,
+        -292,
+        -418,
+        32,
+        -221,
+        -176,
+        108,
+        -199,
+        105
+      ],
+      "t0": 262
+    },
+    {
+      "word": [
+        601,
+        -229,
+        -130,
+        -382,
+        292,
+        418,
+        -32,
+        221,
+        176,
+        -108,
+        199,
+        -105
+      ],
+      "t0": -262
+    }
+  ],
+  "through": [
+    {
+      "word": [
+        -601,
+        229,
+        130,
+        382,
+        -292,
+        -418,
+        32,
+        -221,
+        -176,
+        108,
+        -199,
+        105
+      ],
+      "q": 979585,
+      "t0": 262
+    },
+    {
+      "word": [
+        601,
+        -229,
+        -130,
+        -382,
+        292,
+        418,
+        -32,
+        221,
+        176,
+        -108,
+        199,
+        -105
+      ],
+      "q": 979585,
+      "t0": -262
+    }
+  ],
+  "signed_count": 2,
+  "native_visits": 35,
+  "raw_leaves": 2,
+  "raw_zeros": 1,
+  "desc_sha": "25cb4766435a9d1808cea32afd2ca1f68be3a4f306189d779e4328d3d911eb90",
+  "cursor_sha": "c7b4ea6821495a8eb0ebc912a385717bcbc0fde124e8f92195d96e25455db0af",
+  "full_frame_sha": "bfdc9cfce0ce2711445e98981a11ee6b607093c1807af4d41619470766b4ad84",
+  "geometry": "2f9bd1c2f8a8d8079364d9b362abc3ee52320f35ccb369c691d70f2dec547518",
+  "archive_sha": "c452c7b497a574b75e89db8476276010518f7620857029beb2935225ac957879",
+  "worker_sha": "a4688bbb88033199f73b1453455bf59413a1a1bed58c3303fea1fa4e7c19ec60",
+  "argv": [
+    "/usr/bin/time",
+    "-f",
+    "%U %S %e %M %x",
+    "-o",
+    "/home/ubuntu/hooiwagen-homework-20261217/organizer-low-svp-four-exact.EMgJkUXi/12-21-1738/time.txt",
+    "timeout",
+    "--signal=TERM",
+    "--kill-after=2s",
+    "55",
+    "/home/ubuntu/hooiwagen-homework-20261217/rank184-376-0-callback-head-TBJ7VySv/closed-ball",
+    "--slice",
+    "/home/ubuntu/hooiwagen-homework-20261217/organizer-low-svp-four-exact.EMgJkUXi/12-21-1738/cursor.txt"
+  ],
+  "native_stdout_sha": "eca970a50fe7009e567a1c726bb8a5c4003fe6a22330265763f21857dbcbe616",
+  "native_stderr_sha": "d2ad6ee42b4c29a97abb36a49b892e4ad270c6b647d2d1188f5f0ceba9d4101b",
+  "prior_cpu": 0.18857819300000003,
+  "native_cpu_rounded": 0.0,
+  "native_wall_rounded": 0.0,
+  "memory_kib": 3584,
+  "native_cpu_ns": {
+    "setup_cpu_ns": 151000,
+    "validation_cpu_ns": 3000,
+    "walk_cpu_ns": 117000
+  },
+  "geometry_and_input_wall": 0.029831891995854676,
+  "total_wall": 0.04397049199906178
+}

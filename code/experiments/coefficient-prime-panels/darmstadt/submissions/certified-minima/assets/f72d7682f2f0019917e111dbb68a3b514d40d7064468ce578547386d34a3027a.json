@@ -1,0 +1,186 @@
+{
+  "fixture": [
+    64,
+    160,
+    4
+  ],
+  "hnf_sha": "a7646537a95636b1a7cae1007bb8658f280d897a1689390fc4241310402002d0",
+  "basis_sha": "108230e696c4ced7068e6aa933a85dac13881394a2bb75eba71697c396e511df",
+  "acquisition_sha": "96b0e4fcc08bd6b35844cda51151ae9dddc157c3bb72aeb130dddd5a1e8f5b10",
+  "historical_20b_sha": "e8ab7eaf5d65fb73d543a90a06c4afa2c791b8289c3ff5f924982b2e388a539d",
+  "historical_credit": 0,
+  "priced_frame_source": "B52-terminal",
+  "rounded_proxy": 94717433776.61836,
+  "geometry_sha": "b15f8d45df674dae13d4fd444413ef311d4c0c0f0fb84e14820b136a799b2e61",
+  "tree_order": "closed-ball-nearest-plus-minus-v1",
+  "descriptor_sha": "e48b6b4208a0b6286577b1b81f6f99d0f2f6a1f10bc78d68684954fe9b371eb5",
+  "source_sha": "ea033bfbaa587cacfd8be1d2b11f242c5196699af4ffd9de5446beb2d00336e9",
+  "frontier_sha": "e695738e23f2151f2617536d22a0af07203cb1ae0ebde6b53a032fb8f53a5649",
+  "original_cap": 3899973,
+  "svp_cutoff": 4635160,
+  "determinant": "2796292035814070199149917412179657041171986755369832061729167693013881332776366828756201623714442058873338846826871637063296314935480476046204987919118558133599998298854041663868938282410044801",
+  "lower_form_positive": true,
+  "original_memberships": 64,
+  "known_input_antipodal_cursor": [
+    0,
+    1,
+    0,
+    1,
+    1,
+    -1,
+    -1,
+    1,
+    0,
+    0,
+    1,
+    -1,
+    1,
+    0,
+    -1,
+    1,
+    -1,
+    1,
+    1,
+    -1,
+    1,
+    0,
+    -2,
+    2,
+    0,
+    1,
+    2,
+    1,
+    2,
+    -1,
+    0,
+    -1,
+    1,
+    1,
+    -2,
+    2,
+    2,
+    2,
+    3,
+    2,
+    -1,
+    3,
+    -4,
+    -3,
+    1,
+    -7,
+    3,
+    -7,
+    -1,
+    10,
+    2,
+    -1,
+    -6,
+    -1,
+    0,
+    -4,
+    -3,
+    6,
+    -2,
+    -4,
+    0,
+    -3,
+    -5,
+    -2
+  ],
+  "known_input_hnf_t0": -2435,
+  "lanes": 4,
+  "per_slice_max_visits": 2000000000,
+  "shared_wall_seconds": 900,
+  "shards": [
+    {
+      "lane": 0,
+      "begin": [],
+      "end": [
+        0,
+        1,
+        0,
+        1,
+        3
+      ],
+      "atom_ordinals": [
+        0,
+        150
+      ],
+      "sum_continuous_estimated_visits": 23747958473.632183,
+      "subtree_atoms": 126,
+      "single_ancestor_atoms": 24,
+      "contains_old_witness_leaf": true
+    },
+    {
+      "lane": 1,
+      "begin": [
+        0,
+        1,
+        0,
+        1,
+        3
+      ],
+      "end": [
+        1,
+        0,
+        0,
+        1,
+        -2
+      ],
+      "atom_ordinals": [
+        150,
+        329
+      ],
+      "sum_continuous_estimated_visits": 23734823303.467632,
+      "subtree_atoms": 157,
+      "single_ancestor_atoms": 22,
+      "contains_old_witness_leaf": false
+    },
+    {
+      "lane": 2,
+      "begin": [
+        1,
+        0,
+        0,
+        1,
+        -2
+      ],
+      "end": [
+        1,
+        -1,
+        1,
+        -1,
+        0
+      ],
+      "atom_ordinals": [
+        329,
+        502
+      ],
+      "sum_continuous_estimated_visits": 23337299447.340263,
+      "subtree_atoms": 152,
+      "single_ancestor_atoms": 21,
+      "contains_old_witness_leaf": false
+    },
+    {
+      "lane": 3,
+      "begin": [
+        1,
+        -1,
+        1,
+        -1,
+        0
+      ],
+      "end": null,
+      "atom_ordinals": [
+        502,
+        654
+      ],
+      "sum_continuous_estimated_visits": 23897350392.241806,
+      "subtree_atoms": 136,
+      "single_ancestor_atoms": 16,
+      "contains_old_witness_leaf": false
+    }
+  ],
+  "arithmetic_cpu": 0.8861370000000001,
+  "arithmetic_wall": 2.570218499749899
+}

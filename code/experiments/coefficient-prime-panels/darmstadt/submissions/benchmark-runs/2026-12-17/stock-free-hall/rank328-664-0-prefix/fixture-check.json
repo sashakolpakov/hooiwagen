@@ -1,0 +1,11 @@
+{
+  "sha": "42a55cabebc137e54148987ef02b0209a1cccfb9d276ca8f2e34814b2aea7f60",
+  "catalog_sha": "42658bbebae0f536bc2d19fb438589856685c722693c0c28dd28777a7104ae2d",
+  "zip_sha": "ba755e565d6c58a4a1b0ee64adad95c3635b02cfa8c684171176a10bcbddee76",
+  "member": "ideallatticedim328index664seed0.txt",
+  "url": "https://www.latticechallenge.org/ideallattice-challenge/download/ideallatticedim328.zip",
+  "basis_rank": 260,
+  "integer_minkowski_upper": 2460444572,
+  "approx_cutoff": 112771586355,
+  "cap_ratio": 45.83382517060011
+}

@@ -1,0 +1,17 @@
+{
+  "warm_total_cpu": 188.91031,
+  "warm_total_wall": 410.9539186670445,
+  "extension_outer_cpu": 44.818543,
+  "extension_outer_wall": 95.56132049998268,
+  "observer_outer_cpu": 144.091767,
+  "observer_outer_wall": 315.3925981670618,
+  "observer_native_cpu": 140.786691,
+  "observer_native_wall": 307.9233662909828,
+  "observer_startup_and_wrapping_cpu": 3.2960580000000164,
+  "observer_startup_and_wrapping_wall": 7.460070251021534,
+  "verification_cpu": 12.723445999999996,
+  "verification_wall": 25.162185666617006,
+  "result_sha": "36d2c1e6178a5cc9508d4f0b5ebdcf1efc72014aaa54dc6a5958e5d0dae4b513",
+  "plan_sha": "8c356ec60bb9456b933dd6e8a8bb3e31530cd0e9cc10b678a6b8a94ce080c990",
+  "extension_proof_sha": "2aa518ea58fc12c6022fd6a5782a921f9e8a01de054cfbfc5e7377230ca6520c"
+}

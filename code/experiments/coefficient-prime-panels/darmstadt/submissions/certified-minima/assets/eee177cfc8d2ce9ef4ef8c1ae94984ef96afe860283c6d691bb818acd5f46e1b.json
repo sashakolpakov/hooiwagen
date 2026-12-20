@@ -1,0 +1,17 @@
+{
+  "rank": 12,
+  "index": 21,
+  "seed": 1738,
+  "sha256": "b74bd83d401f4be7617c1d63a05a739b92a7527d4cba13ef36cc9beac94bbf02",
+  "source_url": "https://www.latticechallenge.org/ideallattice-challenge/generator.php",
+  "generator_fields": {
+    "dimension": 21,
+    "seed": 1738,
+    "sent": "true"
+  },
+  "received_utc": "2026-12-18T14:09:20.454234+00:00",
+  "content_type": "text/plain;charset=UTF-8",
+  "response_bytes": 777,
+  "cpu": 0.01747354200000001,
+  "wall": 0.6290979020122904
+}

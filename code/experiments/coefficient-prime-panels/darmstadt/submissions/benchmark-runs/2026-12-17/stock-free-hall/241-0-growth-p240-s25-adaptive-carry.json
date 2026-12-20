@@ -1,0 +1,888 @@
+{
+  "rank": 240,
+  "index": 241,
+  "seed": 0,
+  "hnf_sha": "83a25c7c1d3ba08bf99cbf13a000dbdfb989969664fd594c60b43524e0ff7c9f",
+  "delta": [
+    3,
+    4
+  ],
+  "basis_rank": 240,
+  "basis_absdet": 222647933232147832469006787210263437574021880557486825052839873762440883889684222973328487841122266506765312078865051296453061018446280563583825383140897898322646591798769409644111947830023151377778936555666201960480485660130420315759469828455180124740225466158616210291952409605123903992047731869658023364623260094226279407723127328438643657602912767693088562787259269699906049040750300305553821181717176242979460144696180367618094698603125401912857948866359725686378402973854334006697661584751889495266893613749897470337027673300792818969392929462967942345643947185421400591726316956758209683065358895372512794511868089597783474717288131962208410443571110425998509240517753839970572218727882403065759193698800171650018821,
+  "basis_sha": "adf3aa7ebe6b41501fdf6e63cbee62046f1902b49bcfaab567a06b26ec108328",
+  "basis_stats": "complete swaps 86, reductions 4660",
+  "basis_cpu": 20.791417,
+  "full_cpu": 20.829072999999998,
+  "full_wall": 28.78463404206559,
+  "best": {
+    "outside": {
+      "q": 80814289984887,
+      "word": [
+        1311607,
+        -321576,
+        956108,
+        386938,
+        -1026945,
+        1436188,
+        51751,
+        -896603,
+        -304725,
+        1028676,
+        511034,
+        46505,
+        -618027,
+        30972,
+        -441259,
+        -2291253,
+        1259998,
+        -723740,
+        -266121,
+        -1267820,
+        -564692,
+        583544,
+        -551507,
+        -479480,
+        -317620,
+        429119,
+        -341614,
+        1831397,
+        -323337,
+        1029449,
+        -741815,
+        -2319991,
+        112685,
+        -1253947,
+        -564298,
+        -275601,
+        197494,
+        773589,
+        -131372,
+        -64097,
+        -95901,
+        -251804,
+        -774306,
+        -56357,
+        715958,
+        930935,
+        -525167,
+        653062,
+        -1224454,
+        -225209,
+        482682,
+        152840,
+        -336679,
+        369695,
+        899860,
+        996333,
+        652251,
+        -153214,
+        -857533,
+        622149,
+        -223321,
+        -568617,
+        -195330,
+        -297843,
+        -541496,
+        -953386,
+        239572,
+        -247595,
+        -1305706,
+        -516366,
+        -175255,
+        -137796,
+        797315,
+        1599217,
+        135296,
+        -188301,
+        917743,
+        284517,
+        1077503,
+        312122,
+        960060,
+        -266351,
+        -342548,
+        1354487,
+        -294770,
+        646453,
+        828698,
+        -836480,
+        -712772,
+        182391,
+        -195537,
+        1871659,
+        558067,
+        -84314,
+        -833528,
+        -943168,
+        411766,
+        -290380,
+        566538,
+        -189259,
+        755002,
+        -397580,
+        -881550,
+        -533762,
+        -494487,
+        486095,
+        -409477,
+        67976,
+        1624450,
+        -438909,
+        209603,
+        122394,
+        -96140,
+        -233117,
+        -246723,
+        943096,
+        -891411,
+        573533,
+        -175419,
+        -1037791,
+        -199547,
+        -463646,
+        961041,
+        465469,
+        1255592,
+        -350551,
+        -374644,
+        326525,
+        814110,
+        -54490,
+        -584136,
+        234769,
+        -1211651,
+        -60836,
+        -66819,
+        503092,
+        -114099,
+        -90336,
+        24437,
+        -237637,
+        -1004192,
+        -163987,
+        502864,
+        -112916,
+        564125,
+        -294201,
+        79045,
+        107410,
+        -463620,
+        298509,
+        -427392,
+        353383,
+        -333988,
+        274421,
+        245020,
+        -422819,
+        -391453,
+        36448,
+        -36658,
+        114396,
+        289947,
+        -690776,
+        -138174,
+        -56771,
+        -575951,
+        -391166,
+        -16643,
+        -9646,
+        611474,
+        -59592,
+        210826,
+        -273829,
+        195223,
+        172642,
+        39510,
+        144929,
+        57610,
+        94760,
+        9370,
+        60643,
+        4726,
+        -72354,
+        2135,
+        -10671,
+        -7616,
+        -5537,
+        193,
+        2094,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "t0": 2264387,
+      "row": 30,
+      "recipe": [
+        "rotate",
+        0
+      ],
+      "donor_q": 80814289984887,
+      "leader_q": null,
+      "qualifies": false
+    }
+  },
+  "approx_q_max": 60254012376,
+  "svp_q_max": 16659827,
+  "stages": [
+    {
+      "shift": 2375,
+      "cpu": 0.07653700000000002,
+      "stats": "complete swaps 235, reductions 5970"
+    },
+    {
+      "shift": 2350,
+      "cpu": 0.093107,
+      "stats": "complete swaps 590, reductions 8761"
+    },
+    {
+      "shift": 2325,
+      "cpu": 0.08632299999999993,
+      "stats": "complete swaps 357, reductions 8046"
+    },
+    {
+      "shift": 2300,
+      "cpu": 0.08268000000000009,
+      "stats": "complete swaps 886, reductions 13168"
+    },
+    {
+      "shift": 2275,
+      "cpu": 0.11748999999999998,
+      "stats": "complete swaps 774, reductions 13019"
+    },
+    {
+      "shift": 2250,
+      "cpu": 0.08746799999999999,
+      "stats": "complete swaps 1157, reductions 18119"
+    },
+    {
+      "shift": 2225,
+      "cpu": 0.084291,
+      "stats": "complete swaps 1122, reductions 18471"
+    },
+    {
+      "shift": 2200,
+      "cpu": 0.11376699999999995,
+      "stats": "complete swaps 1319, reductions 22129"
+    },
+    {
+      "shift": 2175,
+      "cpu": 0.1025870000000002,
+      "stats": "complete swaps 1097, reductions 17707"
+    },
+    {
+      "shift": 2150,
+      "cpu": 0.09831499999999993,
+      "stats": "complete swaps 1159, reductions 23004"
+    },
+    {
+      "shift": 2125,
+      "cpu": 0.11936199999999997,
+      "stats": "complete swaps 1549, reductions 24475"
+    },
+    {
+      "shift": 2100,
+      "cpu": 0.0958810000000001,
+      "stats": "complete swaps 1059, reductions 19362"
+    },
+    {
+      "shift": 2075,
+      "cpu": 0.12401299999999993,
+      "stats": "complete swaps 2582, reductions 42224"
+    },
+    {
+      "shift": 2050,
+      "cpu": 0.11160300000000012,
+      "stats": "complete swaps 1766, reductions 33299"
+    },
+    {
+      "shift": 2025,
+      "cpu": 0.09154700000000027,
+      "stats": "complete swaps 1232, reductions 21916"
+    },
+    {
+      "shift": 2000,
+      "cpu": 0.09737799999999996,
+      "stats": "complete swaps 744, reductions 15186"
+    },
+    {
+      "shift": 1975,
+      "cpu": 0.15430900000000003,
+      "stats": "complete swaps 2633, reductions 51610"
+    },
+    {
+      "shift": 1950,
+      "cpu": 0.08277699999999966,
+      "stats": "complete swaps 904, reductions 18482"
+    },
+    {
+      "shift": 1925,
+      "cpu": 0.12731000000000003,
+      "stats": "complete swaps 3336, reductions 60527"
+    },
+    {
+      "shift": 1900,
+      "cpu": 0.09978100000000012,
+      "stats": "complete swaps 1852, reductions 39645"
+    },
+    {
+      "shift": 1875,
+      "cpu": 0.12079100000000009,
+      "stats": "complete swaps 2405, reductions 50219"
+    },
+    {
+      "shift": 1850,
+      "cpu": 0.09353299999999987,
+      "stats": "complete swaps 1293, reductions 33637"
+    },
+    {
+      "shift": 1825,
+      "cpu": 0.12623799999999985,
+      "stats": "complete swaps 2958, reductions 51844"
+    },
+    {
+      "shift": 1800,
+      "cpu": 0.09186499999999986,
+      "stats": "complete swaps 1010, reductions 21707"
+    },
+    {
+      "shift": 1775,
+      "cpu": 0.12379999999999969,
+      "stats": "complete swaps 2717, reductions 56532"
+    },
+    {
+      "shift": 1750,
+      "cpu": 0.12303900000000034,
+      "stats": "complete swaps 2430, reductions 51074"
+    },
+    {
+      "shift": 1725,
+      "cpu": 0.09392199999999962,
+      "stats": "complete swaps 833, reductions 25680"
+    },
+    {
+      "shift": 1700,
+      "cpu": 0.15470600000000045,
+      "stats": "complete swaps 4318, reductions 90910"
+    },
+    {
+      "shift": 1675,
+      "cpu": 0.15069899999999947,
+      "stats": "complete swaps 3032, reductions 71927"
+    },
+    {
+      "shift": 1650,
+      "cpu": 0.11173799999999989,
+      "stats": "complete swaps 1631, reductions 35219"
+    },
+    {
+      "shift": 1625,
+      "cpu": 0.10391699999999959,
+      "stats": "complete swaps 1429, reductions 30817"
+    },
+    {
+      "shift": 1600,
+      "cpu": 0.1451140000000004,
+      "stats": "complete swaps 3092, reductions 73111"
+    },
+    {
+      "shift": 1575,
+      "cpu": 0.1554189999999993,
+      "stats": "complete swaps 3343, reductions 66549"
+    },
+    {
+      "shift": 1550,
+      "cpu": 0.14493199999999984,
+      "stats": "complete swaps 1903, reductions 56456"
+    },
+    {
+      "shift": 1525,
+      "cpu": 0.13021899999999942,
+      "stats": "complete swaps 3068, reductions 62410"
+    },
+    {
+      "shift": 1500,
+      "cpu": 0.14306599999999925,
+      "stats": "complete swaps 2606, reductions 73689"
+    },
+    {
+      "shift": 1475,
+      "cpu": 0.13981500000000047,
+      "stats": "complete swaps 2226, reductions 52336"
+    },
+    {
+      "shift": 1450,
+      "cpu": 0.13640699999999928,
+      "stats": "complete swaps 2565, reductions 47252"
+    },
+    {
+      "shift": 1425,
+      "cpu": 0.13525800000000032,
+      "stats": "complete swaps 2309, reductions 46995"
+    },
+    {
+      "shift": 1400,
+      "cpu": 0.1763490000000001,
+      "stats": "complete swaps 3840, reductions 112740"
+    },
+    {
+      "shift": 1375,
+      "cpu": 0.1468039999999995,
+      "stats": "complete swaps 2371, reductions 38210"
+    },
+    {
+      "shift": 1350,
+      "cpu": 0.15832699999999988,
+      "stats": "complete swaps 2809, reductions 79959"
+    },
+    {
+      "shift": 1325,
+      "cpu": 0.19842099999999974,
+      "stats": "complete swaps 5544, reductions 157225"
+    },
+    {
+      "shift": 1300,
+      "cpu": 0.1098220000000012,
+      "stats": "complete swaps 1752, reductions 47494"
+    },
+    {
+      "shift": 1275,
+      "cpu": 0.16118699999999908,
+      "stats": "complete swaps 4221, reductions 95509"
+    },
+    {
+      "shift": 1250,
+      "cpu": 0.1349480000000005,
+      "stats": "complete swaps 2067, reductions 59023"
+    },
+    {
+      "shift": 1225,
+      "cpu": 0.16550699999999985,
+      "stats": "complete swaps 3690, reductions 124853"
+    },
+    {
+      "shift": 1200,
+      "cpu": 0.15291299999999985,
+      "stats": "complete swaps 3017, reductions 76728"
+    },
+    {
+      "shift": 1175,
+      "cpu": 0.14276599999999995,
+      "stats": "complete swaps 2740, reductions 58206"
+    },
+    {
+      "shift": 1150,
+      "cpu": 0.1574069999999992,
+      "stats": "complete swaps 3517, reductions 92128"
+    },
+    {
+      "shift": 1125,
+      "cpu": 0.1444889999999992,
+      "stats": "complete swaps 2271, reductions 64031"
+    },
+    {
+      "shift": 1100,
+      "cpu": 0.2121789999999999,
+      "stats": "complete swaps 4495, reductions 127319"
+    },
+    {
+      "shift": 1075,
+      "cpu": 0.19281100000000073,
+      "stats": "complete swaps 4448, reductions 149422"
+    },
+    {
+      "shift": 1050,
+      "cpu": 0.18923699999999943,
+      "stats": "complete swaps 5166, reductions 157171"
+    },
+    {
+      "shift": 1025,
+      "cpu": 0.14750199999999936,
+      "stats": "complete swaps 2873, reductions 77445"
+    },
+    {
+      "shift": 1000,
+      "cpu": 0.11602500000000227,
+      "stats": "complete swaps 1888, reductions 49828"
+    },
+    {
+      "shift": 975,
+      "cpu": 0.15358299999999936,
+      "stats": "complete swaps 3941, reductions 99688"
+    },
+    {
+      "shift": 950,
+      "cpu": 0.11518600000000134,
+      "stats": "complete swaps 1580, reductions 45971"
+    },
+    {
+      "shift": 925,
+      "cpu": 0.14483099999999816,
+      "stats": "complete swaps 2366, reductions 68360"
+    },
+    {
+      "shift": 900,
+      "cpu": 0.1591989999999992,
+      "stats": "complete swaps 3451, reductions 103141"
+    },
+    {
+      "shift": 875,
+      "cpu": 0.16467699999999752,
+      "stats": "complete swaps 4086, reductions 121343"
+    },
+    {
+      "shift": 850,
+      "cpu": 0.23815000000000097,
+      "stats": "complete swaps 6903, reductions 226469"
+    },
+    {
+      "shift": 825,
+      "cpu": 0.14788700000000077,
+      "stats": "complete swaps 3055, reductions 89919"
+    },
+    {
+      "shift": 800,
+      "cpu": 0.11471100000000156,
+      "stats": "complete swaps 1072, reductions 32247"
+    },
+    {
+      "shift": 775,
+      "cpu": 0.150347,
+      "stats": "complete swaps 2749, reductions 82288"
+    },
+    {
+      "shift": 750,
+      "cpu": 0.22368900000000203,
+      "stats": "complete swaps 6372, reductions 188797"
+    },
+    {
+      "shift": 725,
+      "cpu": 0.16863099999999953,
+      "stats": "complete swaps 3931, reductions 140327"
+    },
+    {
+      "shift": 700,
+      "cpu": 0.16122499999999995,
+      "stats": "complete swaps 3890, reductions 118898"
+    },
+    {
+      "shift": 675,
+      "cpu": 0.14547699999999963,
+      "stats": "complete swaps 3111, reductions 69726"
+    },
+    {
+      "shift": 650,
+      "cpu": 0.21748999999999974,
+      "stats": "complete swaps 5466, reductions 205655"
+    },
+    {
+      "shift": 625,
+      "cpu": 0.1625210000000017,
+      "stats": "complete swaps 2958, reductions 114847"
+    },
+    {
+      "shift": 600,
+      "cpu": 0.20734599999999936,
+      "stats": "complete swaps 4330, reductions 169682"
+    },
+    {
+      "shift": 575,
+      "cpu": 0.1384470000000011,
+      "stats": "complete swaps 2001, reductions 69652"
+    },
+    {
+      "shift": 563,
+      "cpu": 0.1699540000000006,
+      "stats": "complete swaps 3556, reductions 113431"
+    },
+    {
+      "shift": 551,
+      "cpu": 0.16495300000000057,
+      "stats": "complete swaps 3181, reductions 99095"
+    },
+    {
+      "shift": 539,
+      "cpu": 0.13603200000000015,
+      "stats": "complete swaps 696, reductions 20874"
+    },
+    {
+      "shift": 527,
+      "cpu": 0.11574699999999893,
+      "stats": "complete swaps 944, reductions 21208"
+    },
+    {
+      "shift": 515,
+      "cpu": 0.12246700000000033,
+      "stats": "complete swaps 955, reductions 19740"
+    },
+    {
+      "shift": 503,
+      "cpu": 0.1141989999999975,
+      "stats": "complete swaps 520, reductions 15434"
+    },
+    {
+      "shift": 491,
+      "cpu": 0.21070100000000025,
+      "stats": "complete swaps 4106, reductions 187701"
+    },
+    {
+      "shift": 479,
+      "cpu": 0.19712700000000005,
+      "stats": "complete swaps 4269, reductions 143882"
+    },
+    {
+      "shift": 464,
+      "cpu": 0.17430099999999982,
+      "stats": "complete swaps 2940, reductions 87192"
+    },
+    {
+      "shift": 449,
+      "cpu": 0.14552600000000204,
+      "stats": "complete swaps 2247, reductions 52099"
+    },
+    {
+      "shift": 434,
+      "cpu": 0.12178699999999942,
+      "stats": "complete swaps 1842, reductions 42761"
+    },
+    {
+      "shift": 419,
+      "cpu": 0.11900699999999809,
+      "stats": "complete swaps 588, reductions 20507"
+    },
+    {
+      "shift": 404,
+      "cpu": 0.12458800000000103,
+      "stats": "complete swaps 978, reductions 21909"
+    },
+    {
+      "shift": 389,
+      "cpu": 0.13800900000000027,
+      "stats": "complete swaps 1916, reductions 60059"
+    },
+    {
+      "shift": 374,
+      "cpu": 0.13273300000000177,
+      "stats": "complete swaps 1278, reductions 27993"
+    },
+    {
+      "shift": 359,
+      "cpu": 0.12149199999999816,
+      "stats": "complete swaps 433, reductions 14686"
+    },
+    {
+      "shift": 341,
+      "cpu": 0.16022700000000079,
+      "stats": "complete swaps 3371, reductions 84482"
+    },
+    {
+      "shift": 323,
+      "cpu": 0.21834300000000084,
+      "stats": "complete swaps 4145, reductions 207388"
+    },
+    {
+      "shift": 305,
+      "cpu": 0.1768389999999993,
+      "stats": "complete swaps 3924, reductions 136800"
+    },
+    {
+      "shift": 287,
+      "cpu": 0.1407310000000006,
+      "stats": "complete swaps 1505, reductions 37908"
+    },
+    {
+      "shift": 269,
+      "cpu": 0.13164399999999787,
+      "stats": "complete swaps 891, reductions 17932"
+    },
+    {
+      "shift": 260,
+      "cpu": 0.15049099999999704,
+      "stats": "complete swaps 2280, reductions 60962"
+    },
+    {
+      "shift": 251,
+      "cpu": 0.12857300000000293,
+      "stats": "complete swaps 1137, reductions 36208"
+    },
+    {
+      "shift": 242,
+      "cpu": 0.1165389999999995,
+      "stats": "complete swaps 385, reductions 12606"
+    },
+    {
+      "shift": 233,
+      "cpu": 0.11327899999999858,
+      "stats": "complete swaps 172, reductions 7515"
+    },
+    {
+      "shift": 224,
+      "cpu": 0.12515100000000245,
+      "stats": "complete swaps 1244, reductions 30028"
+    },
+    {
+      "shift": 215,
+      "cpu": 0.28154500000000127,
+      "stats": "complete swaps 6701, reductions 299257"
+    },
+    {
+      "shift": 206,
+      "cpu": 0.12781900000000235,
+      "stats": "complete swaps 1271, reductions 31265"
+    },
+    {
+      "shift": 197,
+      "cpu": 0.29338900000000123,
+      "stats": "complete swaps 6996, reductions 336051"
+    },
+    {
+      "shift": 186,
+      "cpu": 0.12824000000000169,
+      "stats": "complete swaps 1008, reductions 32063"
+    },
+    {
+      "shift": 175,
+      "cpu": 0.12399100000000018,
+      "stats": "complete swaps 1156, reductions 27757"
+    },
+    {
+      "shift": 164,
+      "cpu": 0.12379999999999924,
+      "stats": "complete swaps 1436, reductions 27222"
+    },
+    {
+      "shift": 153,
+      "cpu": 0.23510999999999882,
+      "stats": "complete swaps 4707, reductions 235101"
+    },
+    {
+      "shift": 142,
+      "cpu": 0.1242289999999997,
+      "stats": "complete swaps 494, reductions 21995"
+    },
+    {
+      "shift": 131,
+      "cpu": 0.12182899999999819,
+      "stats": "complete swaps 535, reductions 14810"
+    },
+    {
+      "shift": 120,
+      "cpu": 0.2519050000000007,
+      "stats": "complete swaps 6177, reductions 214357"
+    },
+    {
+      "shift": 109,
+      "cpu": 0.11551599999999951,
+      "stats": "complete swaps 280, reductions 16877"
+    },
+    {
+      "shift": 96,
+      "cpu": 0.12298799999999943,
+      "stats": "complete swaps 448, reductions 14456"
+    },
+    {
+      "shift": 83,
+      "cpu": 0.2461500000000001,
+      "stats": "complete swaps 5685, reductions 264255"
+    },
+    {
+      "shift": 70,
+      "cpu": 0.24663799999999725,
+      "stats": "complete swaps 5778, reductions 256072"
+    },
+    {
+      "shift": 57,
+      "cpu": 0.12755400000000705,
+      "stats": "complete swaps 856, reductions 22815"
+    },
+    {
+      "shift": 44,
+      "cpu": 0.12160399999999782,
+      "stats": "complete swaps 385, reductions 8834"
+    },
+    {
+      "shift": 31,
+      "cpu": 0.2420950000000026,
+      "stats": "complete swaps 4981, reductions 205341"
+    },
+    {
+      "shift": 18,
+      "cpu": 0.17167799999999644,
+      "stats": "complete swaps 2305, reductions 81334"
+    },
+    {
+      "shift": 5,
+      "cpu": 0.12221100000000362,
+      "stats": "complete swaps 642, reductions 15255"
+    },
+    {
+      "shift": 0,
+      "cpu": 0.1154900000000012,
+      "stats": "complete swaps 86, reductions 4660"
+    }
+  ],
+  "failed_steps": [
+    {
+      "shift": 550,
+      "cpu": 0.26049599999999806,
+      "error": "basis coefficient overflow"
+    },
+    {
+      "shift": 251,
+      "cpu": 0.270875000000002,
+      "error": "basis coefficient overflow"
+    }
+  ],
+  "native_code_sha": "98e3075bb99c1c182ec529c27cf5ed00b15d565f425403915fcb6082efe9e341",
+  "native_binary_sha": "c04ce6289506c5d0182469bfe0f876949b3adeccd30e091bcbb4a7fe065ab01c",
+  "frozen_plan_sha": "668d8d4d038414e2fe5c388b8172bbe481b10bf7fb31d373dcd16ccfbe792383",
+  "phase_scanned": false
+}

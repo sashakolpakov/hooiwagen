@@ -1,0 +1,116 @@
+{
+  "queued_sha": "2995e38b9268d82352f256685f9052030770f384e6bce675335e1fac5657e3e0",
+  "source_program_sha": "22c8ff6a8d6cba3a269b0dafed4b0d1c84846a922dd03c5bbd1f9da95cdbaff9",
+  "cases": [
+    {
+      "fixture": [
+        22,
+        23,
+        31
+      ],
+      "file": "direct/5ab61f32c795e5a8b262fb158605d14365b2fd95e89bab8a14e072c603d758b6.hnf.gz",
+      "method": "Read organizer lattice generator for exact index and seed",
+      "hnf_sha": "5ab61f32c795e5a8b262fb158605d14365b2fd95e89bab8a14e072c603d758b6",
+      "source_url": "https://www.latticechallenge.org/ideallattice-challenge/generator.php",
+      "generator_fields": {
+        "dimension": "23",
+        "seed": "31",
+        "sent": "true"
+      },
+      "observed": "2026-12-18T14:06:22.908192+00:00",
+      "content_type": "text/plain",
+      "http_status": 200,
+      "download_bytes": 2501,
+      "byte_match_active_registry": true,
+      "source_word_q": 1511805
+    },
+    {
+      "fixture": [
+        28,
+        29,
+        22
+      ],
+      "file": "direct/81770738a302bb64e7d0e465196b052a41b1636bbcee166522e4736f0445fcaf.hnf.gz",
+      "method": "Read organizer lattice generator for exact index and seed",
+      "hnf_sha": "81770738a302bb64e7d0e465196b052a41b1636bbcee166522e4736f0445fcaf",
+      "source_url": "https://www.latticechallenge.org/ideallattice-challenge/generator.php",
+      "generator_fields": {
+        "dimension": "29",
+        "seed": "22",
+        "sent": "true"
+      },
+      "observed": "2026-12-18T14:06:22.906931+00:00",
+      "content_type": "text/plain",
+      "http_status": 200,
+      "download_bytes": 4019,
+      "byte_match_active_registry": true,
+      "source_word_q": 1761189
+    },
+    {
+      "fixture": [
+        30,
+        31,
+        22
+      ],
+      "file": "direct/feb9a6ff909a135d8e5b3bb13aa819ce275da341f0e62989c6b9520258b17f6a.hnf.gz",
+      "method": "Read organizer lattice generator for exact index and seed",
+      "hnf_sha": "feb9a6ff909a135d8e5b3bb13aa819ce275da341f0e62989c6b9520258b17f6a",
+      "source_url": "https://www.latticechallenge.org/ideallattice-challenge/generator.php",
+      "generator_fields": {
+        "dimension": "31",
+        "seed": "22",
+        "sent": "true"
+      },
+      "observed": "2026-12-18T14:06:22.919455+00:00",
+      "content_type": "text/plain",
+      "http_status": 200,
+      "download_bytes": 4612,
+      "byte_match_active_registry": true,
+      "source_word_q": 1782779
+    },
+    {
+      "fixture": [
+        36,
+        37,
+        14
+      ],
+      "file": "direct/8c8036070cbada8633b9633764b3aaa39582041ddcbb43ad4aab3379d888b5e1.hnf.gz",
+      "method": "Read organizer lattice generator for exact index and seed",
+      "hnf_sha": "8c8036070cbada8633b9633764b3aaa39582041ddcbb43ad4aab3379d888b5e1",
+      "source_url": "https://www.latticechallenge.org/ideallattice-challenge/generator.php",
+      "generator_fields": {
+        "dimension": "37",
+        "seed": "14",
+        "sent": "true"
+      },
+      "observed": "2026-12-18T14:06:23.304664+00:00",
+      "content_type": "text/plain",
+      "http_status": 200,
+      "download_bytes": 6605,
+      "byte_match_active_registry": true,
+      "source_word_q": 2557205
+    },
+    {
+      "fixture": [
+        44,
+        92,
+        16
+      ],
+      "file": "direct/655cb513fb7c9a7b7b1e91f78f75fb3efff6c064437e0e3074355b04852ef111.hnf.gz",
+      "method": "Read organizer lattice generator for exact index and seed",
+      "hnf_sha": "655cb513fb7c9a7b7b1e91f78f75fb3efff6c064437e0e3074355b04852ef111",
+      "source_url": "https://www.latticechallenge.org/ideallattice-challenge/generator.php",
+      "generator_fields": {
+        "dimension": "92",
+        "seed": "16",
+        "sent": "true"
+      },
+      "observed": "2026-12-18T14:06:23.313838+00:00",
+      "content_type": "text/plain",
+      "http_status": 200,
+      "download_bytes": 9861,
+      "byte_match_active_registry": true,
+      "source_word_q": 2884923
+    }
+  ]
+}

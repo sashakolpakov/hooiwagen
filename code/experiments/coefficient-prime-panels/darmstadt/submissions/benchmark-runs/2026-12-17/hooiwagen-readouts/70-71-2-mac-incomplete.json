@@ -1,0 +1,8 @@
+{
+  "complete": false,
+  "error": "Command '['/Users/sasha/morerumor/research-audits/plan-cycle-20261215/plan-followthrough/leaderboard-campaign/hooiwagen-original-54/closed_ball']' returned non-zero exit status 1.",
+  "cpu": 561.7805719999999,
+  "wall": 1013.7727743750438,
+  "returncode": 1,
+  "stderr": "node budget exhausted\n"
+}

@@ -1,0 +1,22 @@
+{
+  "rank": 56,
+  "index": 87,
+  "seed": 0,
+  "cap": 3767794,
+  "registry_commit": "5fd7094c34222ce0164428347c50e1b2006c94b1",
+  "public_commit": "e31a9ace2e7bc9f2b3c089507ec502b96c4684a8",
+  "public_files": {
+    "count_panel.py": "31176fd4fdc606d1fec11ace68e639ae538152a16e340b971ddbf2c4603db7c9",
+    "closed_ball.cpp": "258950fa0e482d2d4213b93d4666781b1bf349b5f3aa822eb77affdd9c9412b0",
+    "public_forms.py": "e8f91a19a83da3d673e9b95ad119e86bae7bad5ce2c6e101230496691e92c0a2"
+  },
+  "hnf_sha256": "32b122dc46e222e435d4842bf7dff6d3ad8afed1634d2f53c713ae967f08b8fb",
+  "basis_sha256": "f7b95ea140d01d0fde777cb742d93f9b74e56cbb976c0575b063c79d1d151ae4",
+  "preparation_receipt": "394800fa9ac9c6de64eb515de7839988452b0031b2c1f176b579340e429c0f59",
+  "paid_benchmark_cpu": 0.9930686920000001,
+  "comparison": "Squared norm of Jean-Christophe Deneuville\u2019s public witness on the identical input. The worker receives the radius and the previously prepared full Hooiwagen basis.",
+  "public_witness_entry_id": "ec71f6664b7b2319c320aff00afc595b4d9740b64299c6ab48d720d2fceb17a0",
+  "public_witness_sha256": "14a7297905800537b106902c9634068db6a8a39795233312e73bdaa2877a8d8e",
+  "public_entrant": "Jean-Christophe Deneuville",
+  "public_url": "https://www.latticechallenge.org/ideallattice-challenge/solution.php?id=99&filename=svphalloffame.txt"
+}

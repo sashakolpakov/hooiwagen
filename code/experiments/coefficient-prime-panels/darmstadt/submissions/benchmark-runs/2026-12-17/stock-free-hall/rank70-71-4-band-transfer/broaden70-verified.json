@@ -1,0 +1,40 @@
+{
+  "rank": 70,
+  "index": 71,
+  "seed": 4,
+  "hnf": "febc52156efc554c54d199f27a84472c2c0217ab15c575211f53b664501a9956",
+  "verified": [
+    {
+      "metric": 0,
+      "basis_sha": "8e9dcc801e9e37db71d021093a3bc38610eef87be643c857b1c8e178f0c28fb8",
+      "parent_sha": "9764ee28fbf800261a8d8f6324635435fac3989e8f9e8fae78c8039a0a2b1e1a",
+      "band": [
+        5029204,
+        5096280
+      ],
+      "single": 4899,
+      "signed_pairs": 23995302,
+      "best_finite_q": 5125325,
+      "found": 0,
+      "preparation_cpu": 6.995639,
+      "readout_cpu": 0.22215200000000035,
+      "independent_cpu": 0.9002349999999999
+    },
+    {
+      "metric": 1,
+      "basis_sha": "332efbf5975422e7225f3604fffa9a86272f3868d3693c9295d6683e848aab6b",
+      "parent_sha": "9764ee28fbf800261a8d8f6324635435fac3989e8f9e8fae78c8039a0a2b1e1a",
+      "band": [
+        5029204,
+        5096280
+      ],
+      "single": 4899,
+      "signed_pairs": 23995302,
+      "best_finite_q": 5122969,
+      "found": 0,
+      "preparation_cpu": 6.996033999999999,
+      "readout_cpu": 0.20359900000000053,
+      "independent_cpu": 0.9002320000000001
+    }
+  ]
+}

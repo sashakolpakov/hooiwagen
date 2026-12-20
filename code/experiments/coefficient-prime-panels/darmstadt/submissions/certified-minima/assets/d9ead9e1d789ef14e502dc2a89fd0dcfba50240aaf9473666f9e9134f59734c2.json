@@ -1,0 +1,24 @@
+{
+  "fixture": [
+    52,
+    53,
+    59
+  ],
+  "original_sha256": "efead20f1c13811f071372897c9889cf09774ead894b374b51df033cd5c9ebad",
+  "archived_generator_case": {
+    "name": "52-53-59",
+    "argv": [
+      "--index",
+      "53",
+      "--seed",
+      "59"
+    ],
+    "sha256": "efead20f1c13811f071372897c9889cf09774ead894b374b51df033cd5c9ebad",
+    "wall_seconds": 0.021033999975770712
+  },
+  "benchmark_roster_sha256": "cad497fa964587ad2840206a1cf66f09cd8e990ac5b903df0bd4bb6db87ca5d2",
+  "independent_generator_receipt_sha256": "f92ff52600f15e5a93dc4ef465f5c34c13e647400552d515275c8b14c2938db5",
+  "generator_check_sha256": "f64ee7941003270ac7e632d21f14c279890923b3f63c391a2eae81233d49ad6b",
+  "independent_generator_url": "https://www.latticechallenge.org/ideallattice-challenge/download/generator.zip",
+  "exact_wire_agrees_with_prior_archive": true
+}

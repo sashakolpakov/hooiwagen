@@ -1,0 +1,753 @@
+{
+  "method": "Reconstruct the shortest recorded in-band word in the exact saved basis and price the published partial-cost caps.",
+  "audits": [
+    {
+      "receipt": "stock-free-hall/attempts/81-8-99-100-pruned-1-3750699.json",
+      "hnf_sha": "bc6cfc9241a4d52fcb07b16532bc0dfbd44a0bc3c95e6190d5b6376b5865ae45",
+      "frame_sha256": "7adaef222c49604765867563ac73b20a8fdfed7c5555b272c5a80939af8f762f",
+      "witness_q": 3612681,
+      "witness_file": "vectors/81-8/3612681-456780011e770b59.txt",
+      "tested_phases": 1,
+      "profiles": [
+        {
+          "power": 2,
+          "completed": true,
+          "permitted_witness_phases": 0,
+          "unrotated_first_excluded_depth": 3
+        },
+        {
+          "power": 1.7,
+          "completed": true,
+          "permitted_witness_phases": 0,
+          "unrotated_first_excluded_depth": 3
+        },
+        {
+          "power": 1.4,
+          "completed": true,
+          "permitted_witness_phases": 0,
+          "unrotated_first_excluded_depth": 3
+        },
+        {
+          "power": 1.2,
+          "completed": true,
+          "permitted_witness_phases": 0,
+          "unrotated_first_excluded_depth": 3
+        },
+        {
+          "power": 1.0,
+          "completed": true,
+          "permitted_witness_phases": 0,
+          "unrotated_first_excluded_depth": 11
+        },
+        {
+          "power": 0.85,
+          "completed": true,
+          "permitted_witness_phases": 0,
+          "unrotated_first_excluded_depth": 14
+        }
+      ]
+    },
+    {
+      "receipt": "stock-free-hall/attempts/118-2-99-100-pruned-1-4201407.json",
+      "hnf_sha": "7d8cf168fb1a16bd95be9f5627720dff246df5088c23fa568e6ea4c90770486e",
+      "frame_sha256": "06a48ad24fa99fcca1bccbb4a30b34751b510902cf26334a13340e72741fbb82",
+      "witness_q": 4128205,
+      "witness_file": "vectors/118-2/4128205-93068d2f4ac643ed.txt",
+      "tested_phases": 1,
+      "profiles": [
+        {
+          "power": 2,
+          "completed": true,
+          "permitted_witness_phases": 0,
+          "unrotated_first_excluded_depth": 1
+        },
+        {
+          "power": 1.7,
+          "completed": true,
+          "permitted_witness_phases": 0,
+          "unrotated_first_excluded_depth": 1
+        },
+        {
+          "power": 1.4,
+          "completed": true,
+          "permitted_witness_phases": 0,
+          "unrotated_first_excluded_depth": 1
+        },
+        {
+          "power": 1.2,
+          "completed": true,
+          "permitted_witness_phases": 0,
+          "unrotated_first_excluded_depth": 1
+        },
+        {
+          "power": 1.0,
+          "completed": false,
+          "permitted_witness_phases": 0,
+          "unrotated_first_excluded_depth": 1
+        },
+        {
+          "power": 0.85,
+          "completed": false,
+          "permitted_witness_phases": 0,
+          "unrotated_first_excluded_depth": 2
+        }
+      ]
+    },
+    {
+      "receipt": "stock-free-hall/attempts/118-3-99-100-pruned-1-4241374.json",
+      "hnf_sha": "a3f310e32f359bd0f0f1f73fef33e5b8f03ae4f89110e735834a9500d68e4cb6",
+      "frame_sha256": "229e7c48686d1f5a38527ebc5ed6a17971f2935ba89a8eed3ab9d97abef852d8",
+      "witness_q": 3986716,
+      "witness_file": "vectors/118-3/3986716-5ee878af31f341f3.txt",
+      "tested_phases": 1,
+      "profiles": [
+        {
+          "power": 2,
+          "completed": true,
+          "permitted_witness_phases": 0,
+          "unrotated_first_excluded_depth": 3
+        },
+        {
+          "power": 1.7,
+          "completed": true,
+          "permitted_witness_phases": 0,
+          "unrotated_first_excluded_depth": 3
+        },
+        {
+          "power": 1.4,
+          "completed": true,
+          "permitted_witness_phases": 0,
+          "unrotated_first_excluded_depth": 3
+        },
+        {
+          "power": 1.2,
+          "completed": true,
+          "permitted_witness_phases": 0,
+          "unrotated_first_excluded_depth": 3
+        },
+        {
+          "power": 1.0,
+          "completed": false,
+          "permitted_witness_phases": 0,
+          "unrotated_first_excluded_depth": 6
+        },
+        {
+          "power": 0.85,
+          "completed": false,
+          "permitted_witness_phases": 0,
+          "unrotated_first_excluded_depth": 8
+        }
+      ]
+    },
+    {
+      "receipt": "stock-free-hall/attempts/118-4-99-100-pruned-1-4249127.json",
+      "hnf_sha": "e43a87854948a0688d2b6710708ef072e20043f9f41d2888dd7d79f223cbe918",
+      "frame_sha256": "e2ec3c46a97f0f4a02b2465aa3f76e034febd4b35f3ad59a05adbe03a990d8a7",
+      "witness_q": 4184342,
+      "witness_file": "vectors/118-4/4184342-c5572e5983229d77.txt",
+      "tested_phases": 1,
+      "profiles": [
+        {
+          "power": 2,
+          "completed": true,
+          "permitted_witness_phases": 0,
+          "unrotated_first_excluded_depth": 1
+        },
+        {
+          "power": 1.7,
+          "completed": true,
+          "permitted_witness_phases": 0,
+          "unrotated_first_excluded_depth": 1
+        },
+        {
+          "power": 1.4,
+          "completed": true,
+          "permitted_witness_phases": 0,
+          "unrotated_first_excluded_depth": 1
+        },
+        {
+          "power": 1.2,
+          "completed": true,
+          "permitted_witness_phases": 0,
+          "unrotated_first_excluded_depth": 1
+        },
+        {
+          "power": 1.0,
+          "completed": false,
+          "permitted_witness_phases": 0,
+          "unrotated_first_excluded_depth": 1
+        },
+        {
+          "power": 0.85,
+          "completed": false,
+          "permitted_witness_phases": 0,
+          "unrotated_first_excluded_depth": 3
+        }
+      ]
+    },
+    {
+      "receipt": "stock-free-hall/attempts/118-5-99-100-pruned-1-4293811.json",
+      "hnf_sha": "2ad9d689be6e407e96ea177b5d5d41ec83c760a0af149424fef346c3ee972167",
+      "frame_sha256": "7b8f98695ff8d98eaaef84e2987f63eebc21e81e29361f9db69ac75e239247d5",
+      "witness_q": 4155090,
+      "witness_file": "vectors/118-5/4155090-188e109788f2ec7f.txt",
+      "tested_phases": 1,
+      "profiles": [
+        {
+          "power": 1.0,
+          "completed": true,
+          "permitted_witness_phases": 0,
+          "unrotated_first_excluded_depth": 8
+        },
+        {
+          "power": 0.85,
+          "completed": false,
+          "permitted_witness_phases": 0,
+          "unrotated_first_excluded_depth": 23
+        },
+        {
+          "power": 0.7,
+          "completed": false,
+          "permitted_witness_phases": 1,
+          "unrotated_first_excluded_depth": null
+        }
+      ]
+    },
+    {
+      "receipt": "stock-free-hall/attempts/118-6-99-100-pruned-1-4245193.json",
+      "hnf_sha": "de6c505bb5ad4d3265671bf110b87930eeed9ca039c4f9dac56126cd6ecb339d",
+      "frame_sha256": "612f49caef143cf3a0adac3b7e62cc83d9fd53b84386092743351f5dba59966d",
+      "witness_q": 4005952,
+      "witness_file": "vectors/118-6/4005952-9f807b82638635cb.txt",
+      "tested_phases": 1,
+      "profiles": [
+        {
+          "power": 2,
+          "completed": true,
+          "permitted_witness_phases": 0,
+          "unrotated_first_excluded_depth": 4
+        },
+        {
+          "power": 1.7,
+          "completed": true,
+          "permitted_witness_phases": 0,
+          "unrotated_first_excluded_depth": 4
+        },
+        {
+          "power": 1.4,
+          "completed": true,
+          "permitted_witness_phases": 0,
+          "unrotated_first_excluded_depth": 4
+        },
+        {
+          "power": 1.2,
+          "completed": true,
+          "permitted_witness_phases": 0,
+          "unrotated_first_excluded_depth": 22
+        },
+        {
+          "power": 1.0,
+          "completed": true,
+          "permitted_witness_phases": 0,
+          "unrotated_first_excluded_depth": 22
+        },
+        {
+          "power": 0.85,
+          "completed": false,
+          "permitted_witness_phases": 0,
+          "unrotated_first_excluded_depth": 22
+        }
+      ]
+    },
+    {
+      "receipt": "stock-free-hall/attempts/118-9-99-100-pruned-1-4289261.json",
+      "hnf_sha": "eada1cb93643f13d61656554d4f2f825d67a8d7f3912977be64565f2c66ed0f9",
+      "frame_sha256": "92eeb2f9c26afe9977dd83750d4ff13a8cb32e1daac6dd01e90a9b0420c3dcfa",
+      "witness_q": 4203643,
+      "witness_file": "vectors/118-9/4203643-ce7a2c5ffc809178.txt",
+      "tested_phases": 1,
+      "profiles": [
+        {
+          "power": 1.0,
+          "completed": true,
+          "permitted_witness_phases": 0,
+          "unrotated_first_excluded_depth": 3
+        },
+        {
+          "power": 0.85,
+          "completed": false,
+          "permitted_witness_phases": 0,
+          "unrotated_first_excluded_depth": 5
+        },
+        {
+          "power": 0.7,
+          "completed": false,
+          "permitted_witness_phases": 0,
+          "unrotated_first_excluded_depth": 6
+        }
+      ]
+    },
+    {
+      "receipt": "stock-free-hall/attempts/93-22-99-100-pruned-1-4060915.json",
+      "hnf_sha": "515aa2ddc47a87ffff78ff9aecf810cfaf85821aab61236a7c6b1848ab9df7f7",
+      "frame_sha256": "3255da26d3de62dbaf96b8ad224c284742db43b8696c4df0e154d8707f00439f",
+      "witness_q": 3878118,
+      "witness_file": "vectors/93-22/3878118-0102cc2e20436fde.txt",
+      "tested_phases": 1,
+      "profiles": [
+        {
+          "power": 2,
+          "completed": true,
+          "permitted_witness_phases": 0,
+          "unrotated_first_excluded_depth": 1
+        },
+        {
+          "power": 1.7,
+          "completed": true,
+          "permitted_witness_phases": 0,
+          "unrotated_first_excluded_depth": 1
+        },
+        {
+          "power": 1.4,
+          "completed": true,
+          "permitted_witness_phases": 0,
+          "unrotated_first_excluded_depth": 1
+        },
+        {
+          "power": 1.2,
+          "completed": true,
+          "permitted_witness_phases": 0,
+          "unrotated_first_excluded_depth": 1
+        },
+        {
+          "power": 1.0,
+          "completed": true,
+          "permitted_witness_phases": 0,
+          "unrotated_first_excluded_depth": 1
+        },
+        {
+          "power": 0.85,
+          "completed": false,
+          "permitted_witness_phases": 1,
+          "unrotated_first_excluded_depth": null
+        }
+      ]
+    },
+    {
+      "receipt": "stock-free-hall/attempts/93-22-99-100-pruned-4366760-4434613.json",
+      "hnf_sha": "515aa2ddc47a87ffff78ff9aecf810cfaf85821aab61236a7c6b1848ab9df7f7",
+      "frame_sha256": "3255da26d3de62dbaf96b8ad224c284742db43b8696c4df0e154d8707f00439f",
+      "witness_q": 4369625,
+      "witness_file": "vectors/93-22/4369625-0e4231d819ec73d9.txt",
+      "tested_phases": 1,
+      "profiles": [
+        {
+          "power": 1.2,
+          "completed": true,
+          "permitted_witness_phases": 0,
+          "unrotated_first_excluded_depth": 6
+        },
+        {
+          "power": 1.0,
+          "completed": false,
+          "permitted_witness_phases": 0,
+          "unrotated_first_excluded_depth": 7
+        },
+        {
+          "power": 0.85,
+          "completed": false,
+          "permitted_witness_phases": 1,
+          "unrotated_first_excluded_depth": null
+        },
+        {
+          "power": 0.7,
+          "completed": false,
+          "permitted_witness_phases": 1,
+          "unrotated_first_excluded_depth": null
+        }
+      ]
+    },
+    {
+      "receipt": "stock-free-hall/attempts/93-23-99-100-lazy-refined-99-100-0-b38-t5-n250000-pruned-4401492-4434613.json",
+      "hnf_sha": "0b45c0270d88c268a31f50bfbf446530d7180e2e4a0dc761e1fbf0ef4591e158",
+      "frame_sha256": "e0ee4584b24d950c42744083e199d4de132e108d8b5bacdb004b7eeb32c0f792",
+      "witness_q": 4406581,
+      "witness_file": "vectors/93-23/4406581-0a4a42b7965c1329.txt",
+      "tested_phases": 1,
+      "profiles": [
+        {
+          "power": 1.4,
+          "completed": true,
+          "permitted_witness_phases": 0,
+          "unrotated_first_excluded_depth": 2
+        },
+        {
+          "power": 1.2,
+          "completed": true,
+          "permitted_witness_phases": 0,
+          "unrotated_first_excluded_depth": 2
+        },
+        {
+          "power": 1.0,
+          "completed": true,
+          "permitted_witness_phases": 0,
+          "unrotated_first_excluded_depth": 2
+        },
+        {
+          "power": 0.85,
+          "completed": true,
+          "permitted_witness_phases": 0,
+          "unrotated_first_excluded_depth": 38
+        }
+      ]
+    },
+    {
+      "receipt": "stock-free-hall/attempts/93-24-99-100-lazy-refined-99-100-0-b38-t5-n250000-pruned-4377868-4434613.json",
+      "hnf_sha": "9ba1b1ed60b89dd35a4ef6e1b4bccb88c05adb77c890e41c61d5e99231aca04d",
+      "frame_sha256": "4ea992cad5d52a5d2244f1a238af4d6f594359aaa7b604b52b40a272057caf42",
+      "witness_q": 4397360,
+      "witness_file": "vectors/93-24/4397360-961b1c6385c9b683.txt",
+      "tested_phases": 1,
+      "profiles": [
+        {
+          "power": 1.4,
+          "completed": true,
+          "permitted_witness_phases": 0,
+          "unrotated_first_excluded_depth": 2
+        },
+        {
+          "power": 1.2,
+          "completed": true,
+          "permitted_witness_phases": 0,
+          "unrotated_first_excluded_depth": 2
+        },
+        {
+          "power": 1.0,
+          "completed": true,
+          "permitted_witness_phases": 0,
+          "unrotated_first_excluded_depth": 2
+        },
+        {
+          "power": 0.85,
+          "completed": true,
+          "permitted_witness_phases": 0,
+          "unrotated_first_excluded_depth": 39
+        }
+      ]
+    },
+    {
+      "receipt": "stock-free-hall/attempts/67-19-99-100-pruned-1-4784826.json",
+      "hnf_sha": "c58805a9b9b87a83e8fa65a2994dc84fd16def94f520823d8b85f40af91c3074",
+      "frame_sha256": "6146f7b5c62895baabb6b89ccabee5e59870035b79cd1f5fa677c2f0f7bc3713",
+      "witness_q": 4685653,
+      "witness_file": "vectors/67-19/4685653-4d796e44873f07e1.txt",
+      "tested_phases": 1,
+      "profiles": [
+        {
+          "power": 2,
+          "completed": true,
+          "permitted_witness_phases": 0,
+          "unrotated_first_excluded_depth": 1
+        },
+        {
+          "power": 1.7,
+          "completed": true,
+          "permitted_witness_phases": 0,
+          "unrotated_first_excluded_depth": 1
+        },
+        {
+          "power": 1.4,
+          "completed": true,
+          "permitted_witness_phases": 0,
+          "unrotated_first_excluded_depth": 1
+        },
+        {
+          "power": 1.2,
+          "completed": false,
+          "permitted_witness_phases": 0,
+          "unrotated_first_excluded_depth": 1
+        },
+        {
+          "power": 1.0,
+          "completed": false,
+          "permitted_witness_phases": 0,
+          "unrotated_first_excluded_depth": 13
+        },
+        {
+          "power": 0.85,
+          "completed": false,
+          "permitted_witness_phases": 0,
+          "unrotated_first_excluded_depth": 18
+        }
+      ]
+    },
+    {
+      "receipt": "stock-free-hall/attempts/67-23-99-100-centered-pruned-1-4801638-cyclic.json",
+      "hnf_sha": "a3c99044a12c49679fb1d272cd3f2aabafae57a1e5749666ef82183d7e0adcc7",
+      "frame_sha256": "4388e02ad79a6fe94ecb608dfeb823f3d777bf681c6ee0b43131377f6bb466b5",
+      "witness_q": 4493160,
+      "witness_file": "vectors/67-23/4493160-3db70f4994395a7b.txt",
+      "tested_phases": 67,
+      "profiles": [
+        {
+          "power": 1.4,
+          "completed": true,
+          "permitted_witness_phases": 0,
+          "unrotated_first_excluded_depth": 1
+        },
+        {
+          "power": 1.2,
+          "completed": false,
+          "permitted_witness_phases": 0,
+          "unrotated_first_excluded_depth": 1
+        },
+        {
+          "power": 1.0,
+          "completed": false,
+          "permitted_witness_phases": 9,
+          "unrotated_first_excluded_depth": 4
+        },
+        {
+          "power": 0.85,
+          "completed": false,
+          "permitted_witness_phases": 34,
+          "unrotated_first_excluded_depth": 4
+        },
+        {
+          "power": 0.7,
+          "completed": false,
+          "permitted_witness_phases": 60,
+          "unrotated_first_excluded_depth": 12
+        }
+      ]
+    },
+    {
+      "receipt": "stock-free-hall/attempts/67-23-99-100-pruned-1-4801638.json",
+      "hnf_sha": "a3c99044a12c49679fb1d272cd3f2aabafae57a1e5749666ef82183d7e0adcc7",
+      "frame_sha256": "38b4a34293ffe802f9d39f5d41503a67d24f0c0e5f9710e3b58373e918b28ae6",
+      "witness_q": 4493160,
+      "witness_file": "vectors/67-23/4493160-3db70f4994395a7b.txt",
+      "tested_phases": 1,
+      "profiles": [
+        {
+          "power": 2,
+          "completed": true,
+          "permitted_witness_phases": 0,
+          "unrotated_first_excluded_depth": 5
+        },
+        {
+          "power": 1.7,
+          "completed": true,
+          "permitted_witness_phases": 0,
+          "unrotated_first_excluded_depth": 5
+        },
+        {
+          "power": 1.4,
+          "completed": true,
+          "permitted_witness_phases": 0,
+          "unrotated_first_excluded_depth": 7
+        },
+        {
+          "power": 1.2,
+          "completed": false,
+          "permitted_witness_phases": 0,
+          "unrotated_first_excluded_depth": 7
+        },
+        {
+          "power": 1.0,
+          "completed": false,
+          "permitted_witness_phases": 1,
+          "unrotated_first_excluded_depth": null
+        },
+        {
+          "power": 0.85,
+          "completed": false,
+          "permitted_witness_phases": 1,
+          "unrotated_first_excluded_depth": null
+        }
+      ]
+    },
+    {
+      "receipt": "stock-free-hall/attempts/71-2-99-100-centered-pruned-1-5038280-cyclic.json",
+      "hnf_sha": "9d290a130faf9fefd3123a21bef3ac6fc6f0edc7004a79ac992f6ec3bbb6775d",
+      "frame_sha256": "970d7d6a52111b5d532123f9ae711a7cfd83b593394b5d4e874d261c99cbeaa3",
+      "witness_q": 4992331,
+      "witness_file": "vectors/71-2/4992331-b26bb26b766a32b0.txt",
+      "tested_phases": 71,
+      "profiles": [
+        {
+          "power": 1.4,
+          "completed": false,
+          "permitted_witness_phases": 0,
+          "unrotated_first_excluded_depth": 1
+        },
+        {
+          "power": 1.2,
+          "completed": false,
+          "permitted_witness_phases": 2,
+          "unrotated_first_excluded_depth": 1
+        },
+        {
+          "power": 1.0,
+          "completed": false,
+          "permitted_witness_phases": 9,
+          "unrotated_first_excluded_depth": 1
+        },
+        {
+          "power": 0.85,
+          "completed": false,
+          "permitted_witness_phases": 41,
+          "unrotated_first_excluded_depth": 11
+        },
+        {
+          "power": 0.7,
+          "completed": false,
+          "permitted_witness_phases": 57,
+          "unrotated_first_excluded_depth": null
+        }
+      ]
+    },
+    {
+      "receipt": "stock-free-hall/attempts/71-2-99-100-centered-refined-99-100-1-b30-t3-n120000-pruned-1-5038280-cyclic.json",
+      "hnf_sha": "9d290a130faf9fefd3123a21bef3ac6fc6f0edc7004a79ac992f6ec3bbb6775d",
+      "frame_sha256": "383d53c5d1aa1025851f1216e084707bd09834be280e213eb8a456b4029692dc",
+      "witness_q": 4992331,
+      "witness_file": "vectors/71-2/4992331-b26bb26b766a32b0.txt",
+      "tested_phases": 71,
+      "profiles": [
+        {
+          "power": 1.4,
+          "completed": true,
+          "permitted_witness_phases": 0,
+          "unrotated_first_excluded_depth": 3
+        },
+        {
+          "power": 1.2,
+          "completed": true,
+          "permitted_witness_phases": 0,
+          "unrotated_first_excluded_depth": 3
+        },
+        {
+          "power": 1.0,
+          "completed": false,
+          "permitted_witness_phases": 2,
+          "unrotated_first_excluded_depth": 29
+        },
+        {
+          "power": 0.85,
+          "completed": false,
+          "permitted_witness_phases": 6,
+          "unrotated_first_excluded_depth": 31
+        }
+      ]
+    },
+    {
+      "receipt": "stock-free-hall/attempts/71-4-99-100-centered-refined-99-100-1-b30-t3-n120000-pruned-5029204-5096280-cyclic.json",
+      "hnf_sha": "febc52156efc554c54d199f27a84472c2c0217ab15c575211f53b664501a9956",
+      "frame_sha256": "a5cb41aaa4af1d797f966684f18e1b5f0a955dc96b85b23ed11174cb9c56c5e2",
+      "witness_q": 5083813,
+      "witness_file": "vectors/71-4/5083813-7c3a32cc64e7a1c4.txt",
+      "tested_phases": 71,
+      "profiles": [
+        {
+          "power": 1.4,
+          "completed": true,
+          "permitted_witness_phases": 0,
+          "unrotated_first_excluded_depth": 1
+        },
+        {
+          "power": 1.2,
+          "completed": true,
+          "permitted_witness_phases": 0,
+          "unrotated_first_excluded_depth": 1
+        },
+        {
+          "power": 1.0,
+          "completed": false,
+          "permitted_witness_phases": 2,
+          "unrotated_first_excluded_depth": 1
+        },
+        {
+          "power": 0.85,
+          "completed": false,
+          "permitted_witness_phases": 12,
+          "unrotated_first_excluded_depth": 3
+        }
+      ]
+    },
+    {
+      "receipt": "stock-free-hall/attempts/71-4-99-100-centered-refined-99-100-1-b38-t5-n250000-pruned-5029204-5096280-cyclic.json",
+      "hnf_sha": "febc52156efc554c54d199f27a84472c2c0217ab15c575211f53b664501a9956",
+      "frame_sha256": "577ee3bf49473e3d1f61def202f4ba6e5ca5c807f7fd675f337a6a2393b64d28",
+      "witness_q": 5083813,
+      "witness_file": "vectors/71-4/5083813-7c3a32cc64e7a1c4.txt",
+      "tested_phases": 71,
+      "profiles": [
+        {
+          "power": 1.4,
+          "completed": true,
+          "permitted_witness_phases": 0,
+          "unrotated_first_excluded_depth": 5
+        },
+        {
+          "power": 1.2,
+          "completed": true,
+          "permitted_witness_phases": 0,
+          "unrotated_first_excluded_depth": 9
+        },
+        {
+          "power": 1.0,
+          "completed": false,
+          "permitted_witness_phases": 1,
+          "unrotated_first_excluded_depth": 69
+        },
+        {
+          "power": 0.85,
+          "completed": false,
+          "permitted_witness_phases": 9,
+          "unrotated_first_excluded_depth": 69
+        }
+      ]
+    },
+    {
+      "receipt": "stock-free-hall/attempts/79-21-99-100-centered-pruned-1-5386911-cyclic.json",
+      "hnf_sha": "54a9b8bc3f2edb1f2b3aea8e39c56215864d3d12e3b9e97abd3fa390c8ce2804",
+      "frame_sha256": "ae5a1ea420e87da57ce8fcd859350c30cfaada95cd69fb027a78f5d2f264eb3f",
+      "witness_q": 5169154,
+      "witness_file": "vectors/79-21/5169154-e11e5633ac8a2dd8.txt",
+      "tested_phases": 79,
+      "profiles": [
+        {
+          "power": 1.4,
+          "completed": false,
+          "permitted_witness_phases": 0,
+          "unrotated_first_excluded_depth": 1
+        },
+        {
+          "power": 1.2,
+          "completed": false,
+          "permitted_witness_phases": 5,
+          "unrotated_first_excluded_depth": 1
+        },
+        {
+          "power": 1.0,
+          "completed": false,
+          "permitted_witness_phases": 22,
+          "unrotated_first_excluded_depth": 1
+        },
+        {
+          "power": 0.85,
+          "completed": false,
+          "permitted_witness_phases": 43,
+          "unrotated_first_excluded_depth": 1
+        },
+        {
+          "power": 0.7,
+          "completed": false,
+          "permitted_witness_phases": 70,
+          "unrotated_first_excluded_depth": null
+        }
+      ]
+    }
+  ]
+}

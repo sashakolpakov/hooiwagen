@@ -1,0 +1,28 @@
+{
+  "match": true,
+  "rank": 52,
+  "index": 53,
+  "seed": 165,
+  "hnf_sha256": "3585f55097d97677d3ecf2cdf64bc1c46bd5853b0e9e006a20e4cfde68fc4316",
+  "manifest_sha256": "c14b2b75b4ce9d46e461e2c62d09466a14b49ef5c18ec8a9b3a53595122ee6a4",
+  "generator_hashes": [
+    "7db4981905dd25dc3e3508b449efeb3eca533ac869a870b07ee205d4662874a4",
+    "b134c1a8b9dc71e37c808985d77fdd0da6ebc3d464d55fd36b8920930571b94d"
+  ],
+  "public_comparison": {
+    "index": 53,
+    "seed": 165,
+    "bytes": 13721,
+    "sha256": "3585f55097d97677d3ecf2cdf64bc1c46bd5853b0e9e006a20e4cfde68fc4316",
+    "historical_cpu_wall": [
+      [
+        0.00865500000000001,
+        0.011191708967089653
+      ],
+      [
+        0.00891699999999998,
+        0.01158616691827774
+      ]
+    ]
+  }
+}

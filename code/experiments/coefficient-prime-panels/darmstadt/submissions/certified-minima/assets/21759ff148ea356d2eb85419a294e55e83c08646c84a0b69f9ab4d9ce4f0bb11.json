@@ -1,0 +1,30 @@
+{
+  "fixture": [
+    56,
+    116,
+    11
+  ],
+  "hnf_sha": "3bb2567af8ac17eb6db5d8fedccfd94c3e3aad0d14b64b64b3d496c3dc10e47c",
+  "basis_sha": "a46fb77191cb5d215a2cb1a9dba34954af4837de12d1d990445d28e4fa46b1b5",
+  "basis_source": "Last complete full terminal basis from the cold published SVP run, width 42.",
+  "paid_result_sha": "dc5fa6a1d6be054e675c3dae30099512c7431eb466ffaa06597ea0078b22e4f8",
+  "paid_final_sha": "97edc987cb50433d6f1306326de8f06aae0fc6dc5027f44166255f4e70fe80cc",
+  "paid_cpu": 0.811331158,
+  "paid_wall": 0.7875716460112017,
+  "supplied_numeric_cap": 3998138,
+  "organizer_svp_q_max": 4102585,
+  "organizer_approx_q_max": 3244889454,
+  "commit": "e31a9ace2e7bc9f2b3c089507ec502b96c4684a8",
+  "file_hashes": {
+    "original.hnf": "3bb2567af8ac17eb6db5d8fedccfd94c3e3aad0d14b64b64b3d496c3dc10e47c",
+    "basis.txt": "a46fb77191cb5d215a2cb1a9dba34954af4837de12d1d990445d28e4fa46b1b5",
+    "count_panel.py": "31176fd4fdc606d1fec11ace68e639ae538152a16e340b971ddbf2c4603db7c9",
+    "public_forms.py": "e8f91a19a83da3d673e9b95ad119e86bae7bad5ce2c6e101230496691e92c0a2",
+    "closed_ball.cpp": "258950fa0e482d2d4213b93d4666781b1bf349b5f3aa822eb77affdd9c9412b0",
+    "closed_ball.native": "5d7e5e269afb8d18bd39c43a80647c60d9accc73bdbea4566987eab23d9b3cee"
+  },
+  "native_reused_from": "exact-52-53-11-final-dec18",
+  "node_limit": 10000000000,
+  "signed_vector_supplied": false,
+  "registry_pin": "ce9b460e9f7e12194d326fc47cb2d7e0ef01f329"
+}

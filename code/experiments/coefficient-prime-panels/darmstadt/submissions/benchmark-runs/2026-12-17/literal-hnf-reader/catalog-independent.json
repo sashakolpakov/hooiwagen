@@ -1,0 +1,16 @@
+{
+  "fixtures": 1396,
+  "dimensions": 243,
+  "verified_counters": {
+    "actual_invocations": 30399,
+    "preflight_only_rows": 713477,
+    "completed_rows": 0,
+    "signed_outputs": 0,
+    "new_invocations": 1303
+  },
+  "csv_sha": "a54ce78adb1929232862b707ad78a27238e690122686a9e4dc9ecb5878dc2ad6",
+  "receipt_bundle_sha": "88286fc3d0da3109f0edc4fb3a63f39ed5530644198fbb4ab1d18c044be3f02d",
+  "receipt_bundle_content_sha": "b697edfe4b9e3166ca5148f4b92d14b7339386cbe49010688b03afa1f9266b5e",
+  "receipt_bundle_bytes": 136764,
+  "local_verification_cpu_seconds": 6.540521
+}

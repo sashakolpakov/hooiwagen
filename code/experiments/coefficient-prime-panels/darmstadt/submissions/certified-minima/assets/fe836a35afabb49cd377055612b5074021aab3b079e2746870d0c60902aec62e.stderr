@@ -1,0 +1,12 @@
+closed-ball-slice 1
+order closed-ball-nearest-plus-minus-v1
+begin 5 0 1 0 1 3
+requested_end 5 1 0 0 1 -2
+next 25 0 1 0 1 0 1 1 1 0 -1 0 0 -1 0 0 0 -1 -1 2 0 -2 -2 2 -2 1
+status guard
+nodes 750000000
+leaves 0
+resume_ancestors 5
+setup_cpu_ns 724000
+validation_cpu_ns 3000
+walk_cpu_ns 43593392000

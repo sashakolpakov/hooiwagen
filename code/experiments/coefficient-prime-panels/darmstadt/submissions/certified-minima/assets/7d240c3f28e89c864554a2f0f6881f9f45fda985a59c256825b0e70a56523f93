@@ -1,0 +1,19 @@
+#!/bin/bash
+set -eu
+cat > worker-input.txt
+python3 -B - <<'END'
+from pathlib import Path
+p=Path('worker-input.txt').read_bytes()
+head,sep,body=p.partition(b'\n')
+old_head,old_sep,old_body=Path('prior-native-input.txt').read_bytes().partition(b'\n')
+assert head==b'56 32768 4092351 10000000000' and old_head==b'56 32768 4359025 10000000000'
+assert body==old_body and sep==old_sep
+Path('native-input.txt').write_bytes(b'56 32768 4092351 20000000000'+sep+body)
+END
+set +e
+/usr/bin/time -f '%e %U %S %x' -o native-clock.txt bash -c 'echo "$$" > native.pid; exec ./closed_ball.native' < native-input.txt > kernel.stdout 2> kernel.stderr
+rc=$?
+printf '%s\n' "$rc" > native.exit
+cat kernel.stdout
+cat kernel.stderr >&2
+exit "$rc"

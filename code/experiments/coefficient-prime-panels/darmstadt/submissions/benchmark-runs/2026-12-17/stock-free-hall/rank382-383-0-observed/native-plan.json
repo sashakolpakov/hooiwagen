@@ -1,0 +1,23 @@
+{
+  "rank": 382,
+  "index": 383,
+  "seed": 0,
+  "parent": "81e3b084c2e15b4e87b9ca981dfb4a9c9dffc327e02f697842170e40110ac144",
+  "hnf": "2091d853c808bb5c4007df4baf771563ad88b3c4f273bb2d840d057b077017db",
+  "worker_sha": "5e3528f2cd9130277629423175dc3d6db5e4074115c6c95ce1173e6571634872",
+  "source_sha": "86a491fd5ab3a41f83e1c8dc616eb6c5f01ab55f9a5cea8e4dd6a0773e0bff7a",
+  "parameters": [
+    302,
+    995,
+    1000,
+    0,
+    76,
+    4,
+    1800000,
+    26324789,
+    152919286782
+  ],
+  "subprocess_payload_sha": "11b5aa5103361c77685e4b064983a081738123110d66b96961ad4ca1429c2074",
+  "allowed_wall": 480,
+  "stop": "first exactly verified atomic Approx snapshot"
+}

@@ -1,0 +1,17 @@
+{
+  "official_downloads": 1396,
+  "posted_originals": 164,
+  "distinct_inputs": 1627,
+  "tested_arithmetic_windows": 3254,
+  "source_report_sha": "42658bbebae0f536bc2d19fb438589856685c722693c0c28dd28777a7104ae2d",
+  "report_sha": "fb29d13838175889a0ea4e547eff125a300f7b418be0963dc4dfdb783536f89a",
+  "empty_windows": 10,
+  "empty_by_origin": [
+    {
+      "origin": "additional_registered_original",
+      "hall": "Approx-SVP",
+      "count": 10
+    }
+  ],
+  "no_feasible_tested_input": []
+}

@@ -1,0 +1,2 @@
+# Preserve the original bytes of content-addressed native receipts.
+*.stdout -text -whitespace

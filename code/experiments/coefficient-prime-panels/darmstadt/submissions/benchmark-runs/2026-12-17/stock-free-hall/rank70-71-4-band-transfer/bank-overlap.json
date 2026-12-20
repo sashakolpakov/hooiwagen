@@ -1,0 +1,11 @@
+{
+  "input_basis": "877dc7be6b36a35402874b808acdb3f85e22c3eb8b48ff18e32c009b31b74ca3",
+  "continuation_basis": "d9c02a6453913a1ca5f747992197694f2eb2fab058b2778f8fe2477d6761c864",
+  "source_orbits": 70,
+  "candidate_orbits": 70,
+  "intersection_orbits": 2,
+  "intersection_distinct_signed_canonical_labels": 142,
+  "replaced_orbits": 68,
+  "union_labels": 9798,
+  "status": "exact post-run comparison, no new search"
+}

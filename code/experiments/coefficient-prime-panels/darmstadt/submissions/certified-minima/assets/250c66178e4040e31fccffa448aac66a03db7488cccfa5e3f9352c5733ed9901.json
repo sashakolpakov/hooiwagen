@@ -1,0 +1,18 @@
+{
+  "rank": 52,
+  "index": 53,
+  "seed": 130,
+  "registry_commit": "3f5f1b8a046cd14cd324dfebec6d213acf1940cb",
+  "public_commit": "e31a9ace2e7bc9f2b3c089507ec502b96c4684a8",
+  "public_files": {
+    "count_panel.py": "31176fd4fdc606d1fec11ace68e639ae538152a16e340b971ddbf2c4603db7c9",
+    "closed_ball.cpp": "258950fa0e482d2d4213b93d4666781b1bf349b5f3aa822eb77affdd9c9412b0",
+    "public_forms.py": "e8f91a19a83da3d673e9b95ad119e86bae7bad5ce2c6e101230496691e92c0a2"
+  },
+  "cap": 3533871,
+  "hnf_sha256": "1d69329fccf95cc21ecbfbf434eb05214d0a844d5604e47574bc154150a35071",
+  "basis_sha256": "27d5b03ea752db69a343a971ee53146768020b7d0f9f03f241434b9ec38b5837",
+  "preparation_receipt": "8598b0921ad0842bf3faa8f3fb0dd97e3dc3a5de3ac4ab093e2a916eb2085d85",
+  "paid_benchmark_cpu": 0.4836104129999999,
+  "selection": "Input for the selected rank-52 Approx-SVP entry. Use the shorter archived same-input SVP word as the inclusive radius for the released complete-ball checker."
+}

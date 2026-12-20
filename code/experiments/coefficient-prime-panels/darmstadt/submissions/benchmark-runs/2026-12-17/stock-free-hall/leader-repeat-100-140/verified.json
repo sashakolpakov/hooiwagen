@@ -1,0 +1,422 @@
+{
+  "scope": "complete selected preparation and terminal phase readouts; signed outputs and all frame rows verified",
+  "exclusions": "other branches and post-stage pair controls are outside the selected-chain clocks",
+  "cases": [
+    {
+      "fixture": [
+        100,
+        101,
+        0
+      ],
+      "literal_hnf": "d132b10e0b316fcfa06848f4d0c95910ef5fcfb61c4bb65e6a871ba2551fb6df",
+      "approx_comparison_cap": 8835756,
+      "best_recorded_approx_q": 10129332,
+      "complete_selected_stages": 7,
+      "selected_cpu": 127.475843,
+      "selected_sum_wall": 285.81440262449905,
+      "stages": [
+        {
+          "member": "101-0-3-4-centered.json",
+          "receipt_sha": "4c4c43db707a13b10a67218e39d01a55b3c8a5964ec2685d9feaab41a654f3d9",
+          "full_cpu": 5.6196410000000006,
+          "full_wall": 14.100843666121364,
+          "grades": {
+            "Approx-SVP": 964438460
+          }
+        },
+        {
+          "member": "101-0-3-4-centered-refined-995-1000-1-b32-t5-n150000-structured.json",
+          "receipt_sha": "ef0275b34d6c5b6090b70a657fd7eacc4d96045e87ab71120f85d7032c384d5e",
+          "full_cpu": 0.2905470000000001,
+          "full_wall": 0.442397375125438,
+          "grades": {
+            "Approx-SVP": 19580208
+          }
+        },
+        {
+          "member": "101-0-3-4-centered-refined-995-1000-1-b32-t5-n150000-structured-refined-995-1000-1-b46-t5-n600000-structured.json",
+          "receipt_sha": "55b0a36f5751372f3e8f313eb4c8ee48c42cb5fd15db7af2ec91ba8f00f387a1",
+          "full_cpu": 0.8826339999999995,
+          "full_wall": 2.000037500169128,
+          "grades": {
+            "Approx-SVP": 12995657
+          }
+        },
+        {
+          "member": "101-0-3-4-centered-refined-995-1000-1-b32-t5-n150000-structured-refined-995-1000-1-b46-t5-n600000-structured-refined-995-1000-1-b58-t5-n1100000-structured.json",
+          "receipt_sha": "65fb0dd515bbb0f04d0fc95c9f6dd5393a14d9236e2b4009704f58ae85026d21",
+          "full_cpu": 9.414724999999997,
+          "full_wall": 24.948362209368497,
+          "grades": {
+            "Approx-SVP": 10470619
+          }
+        },
+        {
+          "member": "101-0-3-4-centered-refined-995-1000-1-b32-t5-n150000-structured-refined-995-1000-1-b46-t5-n600000-structured-refined-995-1000-1-b58-t5-n1100000-structured-refined-995-1000-1-b70-t4-n1700000-structured.json",
+          "receipt_sha": "76089c659b70d75009daeb00ae82d0d5a69a8f6747d70528c5a365f0702e4ba9",
+          "full_cpu": 17.895318,
+          "full_wall": 48.77547779120505,
+          "grades": {
+            "Approx-SVP": 10129332
+          }
+        },
+        {
+          "member": "101-0-centered-b70-terminal-refined-998-1000-0-b78-t5-n2400000-wide-structured.json",
+          "receipt_sha": "ec0adfd3461a605666c5f6323d6f2dc87753c029c2cdb5920f0927bf235638b3",
+          "full_cpu": 41.826997000000006,
+          "full_wall": 90.31785049987957,
+          "grades": {
+            "Approx-SVP": 10129332
+          }
+        },
+        {
+          "member": "101-0-centered-b70-terminal-refined-998-1000-0-b78-t5-n2400000-wide-structured-refined-998-1000-0-b88-t4-n3600000-wide-structured.json",
+          "receipt_sha": "3c167a7a5557fe02249faa9864c446a526b890281a7753be9d0f2acef16e06f5",
+          "full_cpu": 51.54598099999999,
+          "full_wall": 105.22943358263001,
+          "grades": {
+            "Approx-SVP": 10129332
+          }
+        }
+      ]
+    },
+    {
+      "fixture": [
+        106,
+        214,
+        0
+      ],
+      "literal_hnf": "5c459fe8834244058717e7ba0fd5e3e7a51b3587e42e418aad812d697fa98f94",
+      "approx_comparison_cap": 8794190,
+      "best_recorded_approx_q": 12414647,
+      "complete_selected_stages": 5,
+      "selected_cpu": 39.853575,
+      "selected_sum_wall": 105.85739308455959,
+      "stages": [
+        {
+          "member": "214-0-3-4-centered.json",
+          "receipt_sha": "211bc81ab17465c4e6a7040f73e6780ca48bf04d8ba6cfc60ccc24c714239d3b",
+          "full_cpu": 7.494625,
+          "full_wall": 18.930581458378583,
+          "grades": {
+            "Approx-SVP": 2340219056
+          }
+        },
+        {
+          "member": "214-0-3-4-centered-refined-995-1000-2-b32-t5-n150000-structured.json",
+          "receipt_sha": "ecb69047e97ca416a9c2726a0f794a849ba8d15a69b953e1ae52a12ebd940b18",
+          "full_cpu": 0.4870460000000003,
+          "full_wall": 0.8368237921968102,
+          "grades": {
+            "Approx-SVP": 26298331
+          }
+        },
+        {
+          "member": "214-0-3-4-centered-refined-995-1000-2-b32-t5-n150000-structured-refined-995-1000-2-b46-t5-n600000-structured.json",
+          "receipt_sha": "266290eaabae473a0b5ab3a90a89bfb7915c3d08520bda567b68d3cb1616601b",
+          "full_cpu": 0.9901070000000001,
+          "full_wall": 2.0784288342110813,
+          "grades": {
+            "Approx-SVP": 13409097
+          }
+        },
+        {
+          "member": "214-0-3-4-centered-refined-995-1000-2-b32-t5-n150000-structured-refined-995-1000-2-b46-t5-n600000-structured-refined-995-1000-2-b58-t5-n1100000-structured.json",
+          "receipt_sha": "6f72ce48ed471f2d9b793733ebd889665ab10d35cd7d8371b7fb629a4c7db8b9",
+          "full_cpu": 10.502458,
+          "full_wall": 28.569015457760543,
+          "grades": {
+            "Approx-SVP": 13409097
+          }
+        },
+        {
+          "member": "214-0-3-4-centered-refined-995-1000-2-b32-t5-n150000-structured-refined-995-1000-2-b46-t5-n600000-structured-refined-995-1000-2-b58-t5-n1100000-structured-refined-995-1000-2-b70-t4-n1700000-structured.json",
+          "receipt_sha": "bd6957dedd610d11f9579f56802190f511a6a34723faf816d664cea36dca7ed3",
+          "full_cpu": 20.379338999999998,
+          "full_wall": 55.44254354201257,
+          "grades": {
+            "Approx-SVP": 12414647
+          }
+        }
+      ]
+    },
+    {
+      "fixture": [
+        110,
+        121,
+        0
+      ],
+      "literal_hnf": "4d789a4116018d9f3bd06475766afb6119350b08c37a0634f85f90c136a4bcea",
+      "approx_comparison_cap": 10333010,
+      "best_recorded_approx_q": 13382951,
+      "complete_selected_stages": 5,
+      "selected_cpu": 43.576232,
+      "selected_sum_wall": 106.6952564176172,
+      "stages": [
+        {
+          "member": "121-0-3-4-lazy.json",
+          "receipt_sha": "82656c8f1287fecfd63d17313717267625bdd0cf6001ca375da937fe2f751551",
+          "full_cpu": 6.476326,
+          "full_wall": 17.282637875061482,
+          "grades": {
+            "outside": 12704231981,
+            "Approx-SVP": 3856468423
+          }
+        },
+        {
+          "member": "121-0-3-4-lazy-refined-995-1000-0-b32-t5-n150000-structured.json",
+          "receipt_sha": "e55dee97076fd57e10e9690223d41f8d57325d52ef04572a9feea80021fd0aa4",
+          "full_cpu": 0.8930219999999993,
+          "full_wall": 1.8990944582037628,
+          "grades": {
+            "Approx-SVP": 27938169
+          }
+        },
+        {
+          "member": "121-0-3-4-lazy-refined-995-1000-0-b32-t5-n150000-structured-refined-995-1000-0-b46-t5-n600000-structured.json",
+          "receipt_sha": "5366c5b9e6f92380f14561c19612ffdc782786b655294fb014a0af784ad8b261",
+          "full_cpu": 1.4121129999999988,
+          "full_wall": 3.3495212919078767,
+          "grades": {
+            "Approx-SVP": 18958590
+          }
+        },
+        {
+          "member": "121-0-3-4-lazy-refined-995-1000-0-b32-t5-n150000-structured-refined-995-1000-0-b46-t5-n600000-structured-refined-995-1000-0-b58-t5-n1100000-structured.json",
+          "receipt_sha": "ca6d9fe1ab256d9199035ef1c342bfd35efc45a5ee9fa93392ab9de1a0f5cd22",
+          "full_cpu": 10.950919000000003,
+          "full_wall": 29.591313375160098,
+          "grades": {
+            "Approx-SVP": 16103360
+          }
+        },
+        {
+          "member": "121-0-3-4-lazy-refined-995-1000-0-b32-t5-n150000-structured-refined-995-1000-0-b46-t5-n600000-structured-refined-995-1000-0-b58-t5-n1100000-structured-refined-995-1000-0-b70-t4-n1700000-structured.json",
+          "receipt_sha": "4fd98a20468f13e3951d7a948a5e27d44630834034f2e256b992a5ec7ca57ebb",
+          "full_cpu": 23.843852,
+          "full_wall": 54.57268941728398,
+          "grades": {
+            "Approx-SVP": 13382951
+          }
+        }
+      ]
+    },
+    {
+      "fixture": [
+        120,
+        310,
+        0
+      ],
+      "literal_hnf": "f57f62006ca049722bd8ff565929e608cc698d51f02e40cfc3513ed6a769b755",
+      "approx_comparison_cap": 11052300,
+      "best_recorded_approx_q": 16922426,
+      "complete_selected_stages": 5,
+      "selected_cpu": 60.721728000000006,
+      "selected_sum_wall": 147.15237829089165,
+      "stages": [
+        {
+          "member": "310-0-3-4-lazy.json",
+          "receipt_sha": "1bf4c85ca64dd527f922145147e6d573db2df20ef6cb0164f152316d02139b19",
+          "full_cpu": 9.780608,
+          "full_wall": 26.21718249982223,
+          "grades": {
+            "outside": 15606344745,
+            "Approx-SVP": 8087817310
+          }
+        },
+        {
+          "member": "310-0-3-4-lazy-refined-995-1000-0-b32-t5-n150000-structured.json",
+          "receipt_sha": "c65acf4303035bff31aef82c93a30709d85ff07c96065261633644569e394559",
+          "full_cpu": 2.06161,
+          "full_wall": 5.057763792108744,
+          "grades": {
+            "Approx-SVP": 47721090
+          }
+        },
+        {
+          "member": "310-0-3-4-lazy-refined-995-1000-0-b32-t5-n150000-structured-refined-995-1000-0-b46-t5-n600000-structured.json",
+          "receipt_sha": "9320af62b47448721dc438fd66b45cc80c9c4d69a9bbb717258c0eb5f39c43d4",
+          "full_cpu": 2.466291000000002,
+          "full_wall": 6.346023082733154,
+          "grades": {
+            "Approx-SVP": 22832157
+          }
+        },
+        {
+          "member": "310-0-3-4-lazy-refined-995-1000-0-b32-t5-n150000-structured-refined-995-1000-0-b46-t5-n600000-structured-refined-995-1000-0-b58-t5-n1100000-structured.json",
+          "receipt_sha": "d79069fcfc4b541c504f457dab560bfa79426e246fb97227e9f9445fa2b8824d",
+          "full_cpu": 15.440006999999998,
+          "full_wall": 39.015659833326936,
+          "grades": {
+            "Approx-SVP": 20150937
+          }
+        },
+        {
+          "member": "310-0-3-4-lazy-refined-995-1000-0-b32-t5-n150000-structured-refined-995-1000-0-b46-t5-n600000-structured-refined-995-1000-0-b58-t5-n1100000-structured-refined-995-1000-0-b70-t4-n1700000-structured.json",
+          "receipt_sha": "22572a329e70d2149e065eef82345f442f0e4ae91772cdd4d750a0921c6e195f",
+          "full_cpu": 30.973212000000004,
+          "full_wall": 70.51574908290058,
+          "grades": {
+            "Approx-SVP": 16922426
+          }
+        }
+      ]
+    },
+    {
+      "fixture": [
+        130,
+        131,
+        0
+      ],
+      "literal_hnf": "5f7cc2d49691b62f903a6e99f65ed60ec2f21279e66bd76c3a2657b5f31b265f",
+      "approx_comparison_cap": 14741760,
+      "best_recorded_approx_q": 23705167,
+      "complete_selected_stages": 7,
+      "selected_cpu": 218.51032100000003,
+      "selected_sum_wall": 571.1385844587348,
+      "stages": [
+        {
+          "member": "131-0-3-4-lazy.json",
+          "receipt_sha": "63827176b05a5a72c14d633ac682dcdfc5ea54a539d4828334e121cb409eb220",
+          "full_cpu": 11.418161999999999,
+          "full_wall": 29.519327374640852,
+          "grades": {
+            "outside": 18754235292
+          }
+        },
+        {
+          "member": "131-0-3-4-lazy-refined-995-1000-0-b32-t5-n180000-structured.json",
+          "receipt_sha": "4cb4ec8182917be518457530f3b2024b41527d9fb72b339d7b9a388ae2f3c0db",
+          "full_cpu": 0.9473410000000015,
+          "full_wall": 1.9688212503679097,
+          "grades": {
+            "Approx-SVP": 65834086
+          }
+        },
+        {
+          "member": "131-0-3-4-lazy-refined-995-1000-0-b32-t5-n180000-structured-refined-995-1000-0-b46-t5-n650000-structured.json",
+          "receipt_sha": "848c8f1e64cffd8ed072310f09d1bb1587e8c91a8563f9964adc559d1ac6e001",
+          "full_cpu": 1.4136130000000016,
+          "full_wall": 3.1842012093402445,
+          "grades": {
+            "Approx-SVP": 33041622
+          }
+        },
+        {
+          "member": "131-0-3-4-lazy-refined-995-1000-0-b32-t5-n180000-structured-refined-995-1000-0-b46-t5-n650000-structured-refined-995-1000-0-b60-t5-n1300000-structured.json",
+          "receipt_sha": "54d10e5545f6c9f864b6935df212d62c033e9743f04d697123b6a8a9474e25f3",
+          "full_cpu": 20.958702999999996,
+          "full_wall": 51.91781962476671,
+          "grades": {
+            "Approx-SVP": 24960743
+          }
+        },
+        {
+          "member": "131-0-3-4-lazy-refined-995-1000-0-b32-t5-n180000-structured-refined-995-1000-0-b46-t5-n650000-structured-refined-995-1000-0-b60-t5-n1300000-structured-refined-995-1000-0-b76-t4-n2200000-wide-structured.json",
+          "receipt_sha": "e7e3840adb5fbc8b873769e832610d39e6091771a06162d2af0b5a8b3308018b",
+          "full_cpu": 50.952014000000005,
+          "full_wall": 132.33504783315584,
+          "grades": {
+            "Approx-SVP": 23705167
+          }
+        },
+        {
+          "member": "131-0-p130-e7e3840adb5fbc8b-refined-995-1000-0-b86-t3-n3000000-wide-structured.json",
+          "receipt_sha": "5e76aba8354f4694ef5b7323035d1f7d6d883f68c49784df0d3577cf7c3bf9eb",
+          "full_cpu": 55.974351,
+          "full_wall": 146.65378891676664,
+          "grades": {
+            "Approx-SVP": 23705167
+          }
+        },
+        {
+          "member": "131-0-p130-5e76aba8354f4694-refined-995-1000-0-b94-t3-n4000000-wide-structured.json",
+          "receipt_sha": "f1e4415a397b2372dc979f27e7ee6090cdb54bcfbb09a96f3d2e118d358696df",
+          "full_cpu": 76.84613700000003,
+          "full_wall": 205.55957824969664,
+          "grades": {
+            "Approx-SVP": 23705167
+          }
+        }
+      ]
+    },
+    {
+      "fixture": [
+        140,
+        213,
+        0
+      ],
+      "literal_hnf": "b01be0daa3d45cde99027fd7602b97255a2750866e5690c8d6d46ec1ddbc7cb0",
+      "approx_comparison_cap": 19258932,
+      "best_recorded_approx_q": 32270076,
+      "complete_selected_stages": 7,
+      "selected_cpu": 263.57522800000004,
+      "selected_sum_wall": 689.8799814181402,
+      "stages": [
+        {
+          "member": "213-0-3-4-lazy.json",
+          "receipt_sha": "a248ea6fbf5b7d0ab15e8ab443dcd92f6c546a4a628a35631156754c5bb1d3e7",
+          "full_cpu": 15.584157,
+          "full_wall": 39.40961787523702,
+          "grades": {
+            "outside": 59919864070
+          }
+        },
+        {
+          "member": "213-0-3-4-lazy-refined-995-1000-0-b32-t5-n180000-structured.json",
+          "receipt_sha": "d8f2afb609331df7e20c5265df895f1491dfcbfd2a6c14df1cb5943f1d88bda8",
+          "full_cpu": 2.1980700000000013,
+          "full_wall": 4.910584750119597,
+          "grades": {
+            "Approx-SVP": 73462085
+          }
+        },
+        {
+          "member": "213-0-3-4-lazy-refined-995-1000-0-b32-t5-n180000-structured-refined-995-1000-0-b46-t5-n650000-structured.json",
+          "receipt_sha": "6e44576265bd7ad5488e8bab8c2bf759eb01dc9dc020f27b0ec0b7898ad43d31",
+          "full_cpu": 2.9876859999999965,
+          "full_wall": 7.762247042264789,
+          "grades": {
+            "Approx-SVP": 48342907
+          }
+        },
+        {
+          "member": "213-0-3-4-lazy-refined-995-1000-0-b32-t5-n180000-structured-refined-995-1000-0-b46-t5-n650000-structured-refined-995-1000-0-b60-t5-n1300000-structured.json",
+          "receipt_sha": "c914aa1176bc3268d2c45a8356b2be14461a63e8ed2d77c63add7b70733167d1",
+          "full_cpu": 30.275578,
+          "full_wall": 75.98698479123414,
+          "grades": {
+            "Approx-SVP": 35789005
+          }
+        },
+        {
+          "member": "213-0-3-4-lazy-refined-995-1000-0-b32-t5-n180000-structured-refined-995-1000-0-b46-t5-n650000-structured-refined-995-1000-0-b60-t5-n1300000-structured-refined-995-1000-0-b76-t4-n2200000-wide-structured.json",
+          "receipt_sha": "3df74a2b46b2a6c0853e3f77adad7ffeb9980e04f0aa369aee7627ee4668bba2",
+          "full_cpu": 58.094981999999995,
+          "full_wall": 151.40819183317944,
+          "grades": {
+            "Approx-SVP": 32270076
+          }
+        },
+        {
+          "member": "213-0-p140-3df74a2b46b2a6c0-refined-995-1000-0-b86-t3-n3000000-wide-structured.json",
+          "receipt_sha": "96b51720c200feaf2c7669e70a69fe4f76a45671198e3b7a6853325dbabd8060",
+          "full_cpu": 64.10124100000002,
+          "full_wall": 169.05374558409676,
+          "grades": {
+            "Approx-SVP": 32270076
+          }
+        },
+        {
+          "member": "213-0-p140-96b51720c200feaf-refined-995-1000-0-b94-t3-n4000000-wide-structured.json",
+          "receipt_sha": "4e4c356eba46371e08dd0e032291c1f41d6414dbb5fe057ea7a72a381913d121",
+          "full_cpu": 90.33351400000001,
+          "full_wall": 241.3486095420085,
+          "grades": {
+            "Approx-SVP": 32270076
+          }
+        }
+      ]
+    }
+  ]
+}

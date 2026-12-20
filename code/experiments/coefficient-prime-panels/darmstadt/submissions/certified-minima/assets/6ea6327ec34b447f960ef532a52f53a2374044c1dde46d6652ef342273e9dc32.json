@@ -1,0 +1,104 @@
+{
+  "generator_sha256": "7db4981905dd25dc3e3508b449efeb3eca533ac869a870b07ee205d4662874a4",
+  "controls": {
+    "118": "e99236308e32c746a9285218ae34cbf23777cf8bf895bee62f3aa4e50a51669c"
+  },
+  "fixtures": [
+    {
+      "name": "58-118-96",
+      "argv": [
+        "--index",
+        "118",
+        "--seed",
+        "96"
+      ],
+      "sha256": "29baeaac1529a3316d8cddf5da3c4cacb668717971a17918d2a4767c1d1fc8ee",
+      "process_cpu_seconds": 0.012362000000000012,
+      "wall_seconds": 0.01657579094171524
+    },
+    {
+      "name": "58-118-97",
+      "argv": [
+        "--index",
+        "118",
+        "--seed",
+        "97"
+      ],
+      "sha256": "a53d0f5b8b3916ccf702d5f824a7be5f40c98536e4ba5afffbab31beb9018b35",
+      "process_cpu_seconds": 0.013808999999999988,
+      "wall_seconds": 0.018320375122129917
+    },
+    {
+      "name": "58-118-98",
+      "argv": [
+        "--index",
+        "118",
+        "--seed",
+        "98"
+      ],
+      "sha256": "6bfcb616ca84c03f0f4926bf83b8eac5176c5c16cad95500a99a2ca272205b52",
+      "process_cpu_seconds": 0.013876,
+      "wall_seconds": 0.018081875052303076
+    },
+    {
+      "name": "58-118-99",
+      "argv": [
+        "--index",
+        "118",
+        "--seed",
+        "99"
+      ],
+      "sha256": "533f6ac0abcc92f53f2d035e114c4eacb2fee5afd1f009430f7252012d60db3f",
+      "process_cpu_seconds": 0.01296699999999995,
+      "wall_seconds": 0.017897916957736015
+    },
+    {
+      "name": "58-118-100",
+      "argv": [
+        "--index",
+        "118",
+        "--seed",
+        "100"
+      ],
+      "sha256": "775f5de4b6e49529391fccda236a855bcec40df5df4ed5e68a9f79e63bc23fc7",
+      "process_cpu_seconds": 0.011183000000000026,
+      "wall_seconds": 0.014830207917839289
+    },
+    {
+      "name": "58-118-101",
+      "argv": [
+        "--index",
+        "118",
+        "--seed",
+        "101"
+      ],
+      "sha256": "e06ca675f08fa73c71b24eb9e6a7b0bb433e430c12e8d8b5a84c44b2c23d4f2a",
+      "process_cpu_seconds": 0.014686000000000032,
+      "wall_seconds": 0.018735958263278008
+    },
+    {
+      "name": "58-118-102",
+      "argv": [
+        "--index",
+        "118",
+        "--seed",
+        "102"
+      ],
+      "sha256": "851c4ce2bc91943c380516284064d06c9201a3d93ebb2c92982bbd0293bef8d7",
+      "process_cpu_seconds": 0.013589000000000018,
+      "wall_seconds": 0.017206875141710043
+    },
+    {
+      "name": "58-118-103",
+      "argv": [
+        "--index",
+        "118",
+        "--seed",
+        "103"
+      ],
+      "sha256": "34960a6c9ef6a695c4660af62a74eb13390e88745a1e4b1a203d05214c7ecc9f",
+      "process_cpu_seconds": 0.015795000000000003,
+      "wall_seconds": 0.019953083246946335
+    }
+  ]
+}

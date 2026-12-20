@@ -1,0 +1,8 @@
+{
+  "source_frame_sha256": "5be33fac318d5be9275946db199baf7ff6145ed33cbd9f1e074676ad82406a0e",
+  "descriptor_header": "296 99 100 0 36 5 350000",
+  "native_diagnostic": "guarded swaps 500000, reductions 22329070\nbasis coefficient overflow",
+  "exit": 1,
+  "cpu": 24.206452,
+  "wall": 54.327031374908984
+}

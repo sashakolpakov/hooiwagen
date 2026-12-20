@@ -1,0 +1,118 @@
+{
+  "rank": 320,
+  "index": 425,
+  "seed": 0,
+  "hnf_sha": "ed497839be25c38fc6974f8269c036b9891703edb43c69306e54abf9f2ba7acd",
+  "public": {
+    "position": 65,
+    "rank": 320,
+    "idx": 425,
+    "seed": 0,
+    "entrant": "Christopher Smith",
+    "submitted": "2026-09-8",
+    "public_q": "11113224920",
+    "public_score": 105419,
+    "public_url": "https://www.latticechallenge.org/ideallattice-challenge/solution.php?id=65&filename=alphasvphalloffame.txt",
+    "payload_sha": "f72cfd5070e526869634a3d9f3a1fdfc5891ddcf54debc83b1b629dce5a509d8",
+    "snapshot_sha": "6e2000a29e239c3202c6d7fa055500cf2819f81da14d638e5d0e54ae5eb5187d",
+    "observed": "2026-12-17T20:47:44.350275+00:00",
+    "public_membership": "verified",
+    "hnf_sha": "ed497839be25c38fc6974f8269c036b9891703edb43c69306e54abf9f2ba7acd",
+    "verified_leader_first_hnf_coefficient": 75468,
+    "leader_q": 11113224920,
+    "verification_scope": "read after independent Hooiwagen acquisition only"
+  },
+  "strict_cap": 11113060142,
+  "distinct_signed_rotation_orbits": true,
+  "selected": {
+    "arm": "full-320",
+    "q": 10013650501,
+    "display": 100068,
+    "t0": 8815,
+    "recipe": [
+      "rotate",
+      1
+    ],
+    "raw_q": 10055902165,
+    "raw_display": 100279,
+    "source": "425-0-b68-first-checked-d320-qualifying-phase.json",
+    "source_sha": "80037cc17be9a2004ed13a57275897c2ccf4fe3412ed06cdb26714c4b8deda56",
+    "squared_improvement_from_public": 0.09894287454050736
+  },
+  "arms": [
+    {
+      "arm": "rectangular-128",
+      "q": 10097902303,
+      "display": 100488,
+      "t0": 36280,
+      "recipe": [
+        "rotate",
+        1
+      ],
+      "raw_q": 10371018379,
+      "raw_display": 101838,
+      "source": "rank320-425-0-independent/rect128-b64/phase-verified.json",
+      "source_sha": "eae322826ee64b4a0e18a15eb2fbbe1ce0e94a872284142a9d1662586b006377",
+      "squared_improvement_from_public": 0.09136165463300998
+    },
+    {
+      "arm": "full-320",
+      "q": 10013650501,
+      "display": 100068,
+      "t0": 8815,
+      "recipe": [
+        "rotate",
+        1
+      ],
+      "raw_q": 10055902165,
+      "raw_display": 100279,
+      "source": "425-0-b68-first-checked-d320-qualifying-phase.json",
+      "source_sha": "80037cc17be9a2004ed13a57275897c2ccf4fe3412ed06cdb26714c4b8deda56",
+      "squared_improvement_from_public": 0.09894287454050736
+    }
+  ],
+  "clocks": {
+    "common_width48": [
+      180.511044,
+      480.3144015413709
+    ],
+    "common_width56_checked": [
+      89.65556299999999,
+      241.73946154071018
+    ],
+    "rectangular_head_pricing_cpu": 37.293861,
+    "rectangular_preparation_cpu": 0.141161,
+    "rectangular_native_to_hit": [
+      18.7135,
+      53.1483
+    ],
+    "rectangular_checked": [
+      19.065817000000003,
+      53.91356349969283
+    ],
+    "rectangular_phase": [
+      16.939833,
+      42.155631833244115
+    ],
+    "rectangular_transform": [
+      0.15480099999999986,
+      0.3582669170573354
+    ],
+    "full_handoff": [
+      0.800285,
+      2.0659659998491406
+    ],
+    "full_native_to_hit": [
+      62.1613,
+      159.028
+    ],
+    "full_checked": [
+      64.383056,
+      162.48136337520555
+    ],
+    "full_phase": [
+      40.411122,
+      87.0703384168446
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "317": {
+    "rank": 316,
+    "index": 317,
+    "seed": 0,
+    "d": 250,
+    "hnf_sha": "f036fb6f83630429057a4801306a9ac73641c8136fffa27bc6c0d754d0e71ffa",
+    "approx_q_max": 104630305405,
+    "svp_q_max": 21845388,
+    "cpu": 418.3711430000001,
+    "wall": 1125.1047044582665,
+    "verification_sha": "982df4a0c3b75c759c65e4193bb9446c01b719dc61ce63b58e1fa6da204f6cce",
+    "q": 80107060301,
+    "receipt": "317-0-3-4-p250-lazy-eta-check-refined-999-1000-0-fast1-refined-99-100-0-b30-t5-n140000-refined-99-100-0-b38-t4-n250000-wide-refined-99-100-0-b44-t4-n500000-wide.json",
+    "receipt_sha": "7f30c1c12601e2b00e43a732ce5df626be9577e1554f5b3d369b88480553de0d"
+  },
+  "489": {
+    "rank": 324,
+    "index": 489,
+    "seed": 0,
+    "d": 256,
+    "hnf_sha": "7b8e72c28bea2c32f5a12cd16fea3afff59576d9bf04b02fd4e644de5265b122",
+    "approx_q_max": 109905486275,
+    "svp_q_max": 22369846,
+    "cpu": 513.094596,
+    "wall": 1406.3734181658365,
+    "verification_sha": "0713607beb74c531ef057985131878911a20eb0d32dcf19f04a3cd76be3fc1dd",
+    "q": 105361105377,
+    "receipt": "489-0-3-4-p256-lazy-eta-check-refined-999-1000-0-fast1-refined-99-100-0-b30-t5-n140000-refined-99-100-0-b38-t4-n250000-wide-refined-99-100-0-b44-t4-n500000-wide.json",
+    "receipt_sha": "43077adc99b8774eae51582668e915081fb078d93eb98efe397a6ed198d33a8b"
+  }
+}

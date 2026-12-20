@@ -1,0 +1,51 @@
+{
+  "frozen_utc": "2026-12-17T18:12:17.662989+00:00",
+  "rank": 70,
+  "index": 71,
+  "seed": 4,
+  "hnf": "febc52156efc554c54d199f27a84472c2c0217ab15c575211f53b664501a9956",
+  "band": [
+    5029204,
+    5096280
+  ],
+  "plan": [
+    [
+      "heldout_eta",
+      3,
+      4
+    ],
+    [
+      "gram_tours",
+      995,
+      1000,
+      45,
+      5,
+      500000
+    ],
+    [
+      "gram_wide",
+      995,
+      1000,
+      55,
+      4,
+      750000
+    ]
+  ],
+  "phase_policy": "Generate all signed-canonical coefficient rotations from every final row; evaluate all singles and both signs of all unordered distinct pairs exactly in the target band; retain lowest q in band.",
+  "scripts": {
+    "run.py": "c5ae7f5304b9319867edac8fa574b98ad2bbca30422848d3d1f799ad9adb9eac",
+    "prepare.py": "cee17dc5a0a34d698a2f335fda339a0478615e85c550741caf38dbe32345a892",
+    "band-phase.py": "a47768f353ca2e7fe3d7d33044951e2e63912a9decb8605830dbae9c80fe5037"
+  },
+  "binary_sources": {
+    "heldout_eta.cpp": "de04c573201f8feb6160625880daba1611a0d58ab9846ed5ef98dbe34cb62664",
+    "gram_tours.cpp": "f8e86a5dc42f760096255482f9f3fab40265b794c86ac572fc7accc8d7f63cb0",
+    "gram_wide.cpp": "69cbeb1eb9bc6f282c4bec7e82160b179a0c8d70ac3eb032c75d3b9f8230189d",
+    "gram_fast.cpp": "98e3075bb99c1c182ec529c27cf5ed00b15d565f425403915fcb6082efe9e341"
+  },
+  "binary_sha": {
+    "heldout_eta": "8d9e622da1d7a0b0fc5417ee3b577a6ea79398d88ddbd9ba513dd9c52e644646",
+    "gram_tours": "4810cae40695574971e8675753fba4b48d0e8305dbf53af7a98a8dd987015e20",
+    "gram_wide": "74d595ff2576bbb3c9196f4a04fe0ab23a3478cc7c0888bc8a5ead679f3aa067"
+  }
+}

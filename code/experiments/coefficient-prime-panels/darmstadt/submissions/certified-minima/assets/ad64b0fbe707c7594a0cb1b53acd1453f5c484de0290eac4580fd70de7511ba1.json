@@ -1,0 +1,18 @@
+{
+  "rank": 56,
+  "index": 87,
+  "seed": 104,
+  "registry_commit": "fd8c1be10b838527700bf0fdd42e01648315b897",
+  "public_commit": "e31a9ace2e7bc9f2b3c089507ec502b96c4684a8",
+  "public_files": {
+    "count_panel.py": "31176fd4fdc606d1fec11ace68e639ae538152a16e340b971ddbf2c4603db7c9",
+    "closed_ball.cpp": "258950fa0e482d2d4213b93d4666781b1bf349b5f3aa822eb77affdd9c9412b0",
+    "public_forms.py": "e8f91a19a83da3d673e9b95ad119e86bae7bad5ce2c6e101230496691e92c0a2"
+  },
+  "cap": 3724384,
+  "hnf_sha256": "5e5e13fdf04d483715d988ae3989011f4e7987d461ebb86f7bceb6d5d3d1e307",
+  "basis_sha256": "583bde651e40af4039dbacb4f0885462234266ce656d8718c2b8e7b5249d7269",
+  "preparation_receipt": "5da269ae45a1fff37f66d01edb19305d6e8575346ad820e18c8c4ad3b40d2b76",
+  "paid_benchmark_cpu": 0.564293791,
+  "selection": "Second signed SVP result in the fresh rank-56 four-input batch shorter than the public dimension leader. Its same-input witness sets the inclusive radius."
+}

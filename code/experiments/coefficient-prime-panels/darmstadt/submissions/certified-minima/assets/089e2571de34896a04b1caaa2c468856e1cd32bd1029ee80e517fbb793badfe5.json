@@ -1,0 +1,18 @@
+{
+  "match": true,
+  "rank": 52,
+  "index": 53,
+  "seed": 8,
+  "hnf_sha256": "ccc403af8d631429598800f7f45df8511a8b54f909b4d19d2abc0c655544dcf3",
+  "manifest_sha256": "28296f6a8f21122da6c9593306de7f2d80e2bc07a7f65da04b9bb1aaa25ccbfe",
+  "builds": [
+    {
+      "generator_sha256": "7db4981905dd25dc3e3508b449efeb3eca533ac869a870b07ee205d4662874a4",
+      "output_sha256": "ccc403af8d631429598800f7f45df8511a8b54f909b4d19d2abc0c655544dcf3"
+    },
+    {
+      "generator_sha256": "b134c1a8b9dc71e37c808985d77fdd0da6ebc3d464d55fd36b8920930571b94d",
+      "output_sha256": "ccc403af8d631429598800f7f45df8511a8b54f909b4d19d2abc0c655544dcf3"
+    }
+  ]
+}

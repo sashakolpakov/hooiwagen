@@ -1,0 +1,30 @@
+{
+  "key": [
+    56,
+    87,
+    101
+  ],
+  "hnf_sha": "41576bec900d6ae67b2624eb96eb77bede569715812ea1035711901802181a0c",
+  "squared_cap": 3765540,
+  "organizer": {
+    "url": "https://www.latticechallenge.org/ideallattice-challenge/generator.php",
+    "index": 87,
+    "seed": 101,
+    "rank": 56,
+    "checked_utc": "2026-12-17T14:46:41.102540+00:00",
+    "http_status": 200,
+    "wire_bytes": 15914,
+    "wire_sha256": "41576bec900d6ae67b2624eb96eb77bede569715812ea1035711901802181a0c",
+    "fetch_wall": 0.497574,
+    "identical": true
+  },
+  "outcome": {
+    "complete": false,
+    "error": "Command '['/Users/sasha/morerumor/research-audits/plan-cycle-20261215/plan-followthrough/leaderboard-campaign/hooiwagen-original-54/closed_ball']' returned non-zero exit status 1.",
+    "cpu": 408.42171900000005,
+    "wall": 750.0320682912134,
+    "returncode": 1,
+    "stderr": "node budget exhausted\n"
+  },
+  "outcome_sha256": "4ccf4e24069b2af334f1ef8a8e23453499ed295f066ec64da067191e0065b4db"
+}

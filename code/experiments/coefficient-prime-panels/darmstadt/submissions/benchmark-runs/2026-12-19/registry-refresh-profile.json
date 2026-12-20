@@ -1,0 +1,298 @@
+{
+  "revision": "0263f8c10b46b93dcdc9f8a92c5e1fad6445c9bb",
+  "tree": "44af38afddebdfb63a8a4b9782862636d56190e3",
+  "samples": [
+    {
+      "refresh": {
+        "rows": 27209,
+        "stages": {
+          "registry.refresh": {
+            "calls": 1,
+            "cpu_s": 1.5577359999999913,
+            "elapsed_s": 8.789419167675078
+          },
+          "registry.load_rows": {
+            "calls": 3,
+            "cpu_s": 0.7056840000000002,
+            "elapsed_s": 2.7933815834112465
+          },
+          "registry.pending_review": {
+            "calls": 1,
+            "cpu_s": 0.02839899999999984,
+            "elapsed_s": 0.04217345779761672
+          },
+          "registry.make_database": {
+            "calls": 1,
+            "cpu_s": 1.0094310000000135,
+            "elapsed_s": 4.143257416319102
+          },
+          "hall_assessment.add_assessment": {
+            "calls": 1,
+            "cpu_s": 2.6517939999999998,
+            "elapsed_s": 6.303599584382027
+          },
+          "credited_review.build": {
+            "calls": 1,
+            "cpu_s": 4.836648,
+            "elapsed_s": 20.234487666748464
+          },
+          "method_credit.classify_entries": {
+            "calls": 1,
+            "cpu_s": 10.244931000000001,
+            "elapsed_s": 32.155077499803156
+          },
+          "method_credit.method_candidates": {
+            "calls": 1,
+            "cpu_s": 0.18378299999999825,
+            "elapsed_s": 1.1096987500786781
+          },
+          "strict_campaign.add_strict_campaign": {
+            "calls": 1,
+            "cpu_s": 6.396598999999998,
+            "elapsed_s": 16.849237625021487
+          },
+          "submission_comments.add_submission_comments": {
+            "calls": 1,
+            "cpu_s": 0.28673399999999916,
+            "elapsed_s": 0.8931736666709185
+          },
+          "local_standings.add_local_standings": {
+            "calls": 1,
+            "cpu_s": 0.19709399999999988,
+            "elapsed_s": 0.7295426251366735
+          },
+          "exact_length_ties.add_witnesses": {
+            "calls": 1,
+            "cpu_s": 0.3196159999999999,
+            "elapsed_s": 1.2783624157309532
+          },
+          "reader_intake.add_reader_intake": {
+            "calls": 1,
+            "cpu_s": 0.07553300000000007,
+            "elapsed_s": 0.2700552078895271
+          },
+          "hall_assessment.csv_report": {
+            "calls": 9,
+            "cpu_s": 20.601601999999996,
+            "elapsed_s": 99.98039879417047
+          },
+          "hall_assessment.summary_report": {
+            "calls": 1,
+            "cpu_s": 11.124966,
+            "elapsed_s": 49.909085791092366
+          },
+          "method_credit.write_method_credit": {
+            "calls": 1,
+            "cpu_s": 0.3719899999999967,
+            "elapsed_s": 1.265202958136797
+          },
+          "registry.write_review_packages": {
+            "calls": 1,
+            "cpu_s": 0.2363989999999987,
+            "elapsed_s": 0.7348339157178998
+          },
+          "alternate_inputs.write_alternates": {
+            "calls": 1,
+            "cpu_s": 0.7510940000000019,
+            "elapsed_s": 2.1672654999420047
+          },
+          "registry.report": {
+            "calls": 1,
+            "cpu_s": 0.2326490000000021,
+            "elapsed_s": 0.7337866658344865
+          },
+          "registry.standings_report": {
+            "calls": 1,
+            "cpu_s": 0.6619850000000014,
+            "elapsed_s": 2.0401602503843606
+          }
+        },
+        "cpu_s": 62.474667,
+        "elapsed_s": 252.4222005419433,
+        "peak_rss_bytes": 470319104,
+        "minor_faults": 187098,
+        "major_faults": 88
+      },
+      "receipt_checks": {
+        "receipts": 5466,
+        "order": [
+          "full_checksum",
+          "stored_digest"
+        ],
+        "stages": {
+          "full_checksum": {
+            "calls": 1,
+            "cpu_s": 0.940592,
+            "elapsed_s": 1.7662022090516984
+          },
+          "stored_digest": {
+            "calls": 1,
+            "cpu_s": 0.293218,
+            "elapsed_s": 1.1153348749503493
+          }
+        },
+        "cpu_s": 1.23381,
+        "elapsed_s": 2.8815370840020478,
+        "peak_rss_bytes": 290734080,
+        "minor_faults": 19736,
+        "major_faults": 90
+      }
+    },
+    {
+      "refresh": {
+        "rows": 27209,
+        "stages": {
+          "registry.refresh": {
+            "calls": 1,
+            "cpu_s": 1.3733840000000015,
+            "elapsed_s": 3.895519624929875
+          },
+          "registry.load_rows": {
+            "calls": 3,
+            "cpu_s": 0.6709970000000004,
+            "elapsed_s": 1.9358477918431163
+          },
+          "registry.pending_review": {
+            "calls": 1,
+            "cpu_s": 0.02337800000000012,
+            "elapsed_s": 0.08371341694146395
+          },
+          "registry.make_database": {
+            "calls": 1,
+            "cpu_s": 0.821665000000003,
+            "elapsed_s": 2.597151623107493
+          },
+          "hall_assessment.add_assessment": {
+            "calls": 1,
+            "cpu_s": 2.63166,
+            "elapsed_s": 5.689650666899979
+          },
+          "credited_review.build": {
+            "calls": 1,
+            "cpu_s": 4.5726939999999985,
+            "elapsed_s": 13.865075166802853
+          },
+          "method_credit.classify_entries": {
+            "calls": 1,
+            "cpu_s": 7.991132999999998,
+            "elapsed_s": 16.283544125035405
+          },
+          "method_credit.method_candidates": {
+            "calls": 1,
+            "cpu_s": 0.15689000000000064,
+            "elapsed_s": 0.7830517496913671
+          },
+          "strict_campaign.add_strict_campaign": {
+            "calls": 1,
+            "cpu_s": 4.634113000000003,
+            "elapsed_s": 9.643377917353064
+          },
+          "submission_comments.add_submission_comments": {
+            "calls": 1,
+            "cpu_s": 0.2383980000000001,
+            "elapsed_s": 0.6481064162217081
+          },
+          "local_standings.add_local_standings": {
+            "calls": 1,
+            "cpu_s": 0.18008500000000183,
+            "elapsed_s": 0.5604488751851022
+          },
+          "exact_length_ties.add_witnesses": {
+            "calls": 1,
+            "cpu_s": 0.3126169999999995,
+            "elapsed_s": 0.926646790932864
+          },
+          "reader_intake.add_reader_intake": {
+            "calls": 1,
+            "cpu_s": 0.06560300000000296,
+            "elapsed_s": 0.1809055837802589
+          },
+          "hall_assessment.csv_report": {
+            "calls": 9,
+            "cpu_s": 15.680947999999997,
+            "elapsed_s": 49.697138499934226
+          },
+          "hall_assessment.summary_report": {
+            "calls": 1,
+            "cpu_s": 8.505507999999999,
+            "elapsed_s": 27.117885834071785
+          },
+          "method_credit.write_method_credit": {
+            "calls": 1,
+            "cpu_s": 0.2959989999999948,
+            "elapsed_s": 1.0806939168833196
+          },
+          "registry.write_review_packages": {
+            "calls": 1,
+            "cpu_s": 0.19884199999999908,
+            "elapsed_s": 0.6467164168134332
+          },
+          "alternate_inputs.write_alternates": {
+            "calls": 1,
+            "cpu_s": 0.6376479999999987,
+            "elapsed_s": 1.9072818332351744
+          },
+          "registry.report": {
+            "calls": 1,
+            "cpu_s": 0.2101600000000019,
+            "elapsed_s": 0.696485583204776
+          },
+          "registry.standings_report": {
+            "calls": 1,
+            "cpu_s": 0.5960930000000033,
+            "elapsed_s": 1.7766736252233386
+          }
+        },
+        "cpu_s": 49.797815,
+        "elapsed_s": 140.0159154580906,
+        "peak_rss_bytes": 506150912,
+        "minor_faults": 54471,
+        "major_faults": 47
+      },
+      "receipt_checks": {
+        "receipts": 5466,
+        "order": [
+          "stored_digest",
+          "full_checksum"
+        ],
+        "stages": {
+          "stored_digest": {
+            "calls": 1,
+            "cpu_s": 0.391512,
+            "elapsed_s": 0.9254783340729773
+          },
+          "full_checksum": {
+            "calls": 1,
+            "cpu_s": 0.5065700000000001,
+            "elapsed_s": 1.6205410002730787
+          }
+        },
+        "cpu_s": 0.898082,
+        "elapsed_s": 2.546019334346056,
+        "peak_rss_bytes": 290521088,
+        "minor_faults": 20024,
+        "major_faults": 57
+      }
+    }
+  ],
+  "parallel_processes": 1,
+  "energy_j": null,
+  "tools_sha256": {
+    "profile_refresh.py": "32e6de209bd4b3caf918b71c6e29a4d46aecc4d75f9f0c97bb771ba177549470",
+    "measure_summary.py": "5802fc674971576bffa9a6b7971abe8f9820b028949ce5d8b7d288efc0c50023"
+  },
+  "checked_files": 127,
+  "snapshot_sha256": "c0eb14a229498b9df37856a5bc69ba224b33d9cb05e75f2a74b3f9f9fd969745",
+  "databases": {
+    "certified-minima.sqlite3": "b332011fa6769d305aeddaec265b13e8b3ef4dee4b2ddd162be7208b00b7cb0e",
+    "entries.sqlite3": "352d2ecf2701de0d4e99afbc23965d0a92be768c6f20e4424a33c9a5c8cba7f1"
+  },
+  "start_utc": "2026-12-19T18:50:56.157019+00:00",
+  "machine": {
+    "os": "macOS-26.4.1-arm64-arm-64bit-Mach-O",
+    "cpu": "Apple M5",
+    "python": "3.14.6",
+    "sqlite": "3.53.4",
+    "architecture": "arm64"
+  }
+}

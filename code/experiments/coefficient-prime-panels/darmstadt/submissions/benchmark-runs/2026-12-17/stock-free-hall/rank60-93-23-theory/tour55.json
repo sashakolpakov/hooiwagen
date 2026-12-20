@@ -1,0 +1,29 @@
+{
+  "rank": 60,
+  "index": 93,
+  "seed": 23,
+  "hnf": "0b45c0270d88c268a31f50bfbf446530d7180e2e4a0dc761e1fbf0ef4591e158",
+  "name": "tour55",
+  "parameters": [
+    60,
+    995,
+    1000,
+    0,
+    55,
+    4,
+    750000
+  ],
+  "prepared_from": "70cb84a6b80bf1e50e995d2cc5c2331a54662498cbda11bcbbc943a0ceb2d20c",
+  "parent_sha": "2567cf208e12f83d816cc510681d514d8aa627012aa36d4c7d55b4da1f387821",
+  "input_sha": "e585824d113385c56d19221cd385bac3d9a0b6e68a992f4bb0da34013f6895ee",
+  "basis_sha": "6a2eecd5a94637708bde0e3d0cc6b9e28efb7aa5c83d4949e2438a9c91846c37",
+  "row_min": 4290519,
+  "row_hits": [],
+  "code_sha": "69cbeb1eb9bc6f282c4bec7e82160b179a0c8d70ac3eb032c75d3b9f8230189d",
+  "worker_sha": "74d595ff2576bbb3c9196f4a04fe0ab23a3478cc7c0888bc8a5ead679f3aa067",
+  "worker_cpu": 1.8964279999999998,
+  "worker_wall": 3.197991084307432,
+  "cpu": 1.9014799999999998,
+  "wall": 3.203183833975345,
+  "diagnostics": "complete swaps 0, reductions 15\ntour 1 inserted 29 nodes 8352165\ntour 2 inserted 39 nodes 10444040\ntour 3 inserted 29 nodes 1131533\ntour 4 inserted 31 nodes 11158010"
+}

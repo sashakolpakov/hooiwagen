@@ -1,0 +1,19 @@
+{
+  "rank": 52,
+  "index": 53,
+  "seed": 165,
+  "cap": 4076658,
+  "hnf_sha256": "3585f55097d97677d3ecf2cdf64bc1c46bd5853b0e9e006a20e4cfde68fc4316",
+  "basis_sha256": "ff702e09d7c0cfd49d1f5ceae31006b61a1f37179bf2428c5233af96e911c426",
+  "preparation_receipt": "77fe100941654e86e0bc058b7230fad345a13365c40f3405242850f9135f750d",
+  "paid_benchmark_cpu": 0.33333713099999995,
+  "registry_commit": "3c83a745527df4f01e283930db11afcc783d6c8e",
+  "public_commit": "e31a9ace2e7bc9f2b3c089507ec502b96c4684a8",
+  "node_allowance": 10000000000,
+  "wall_guard_seconds": 2700,
+  "public_files": {
+    "count_panel.py": "31176fd4fdc606d1fec11ace68e639ae538152a16e340b971ddbf2c4603db7c9",
+    "closed_ball.cpp": "258950fa0e482d2d4213b93d4666781b1bf349b5f3aa822eb77affdd9c9412b0",
+    "public_forms.py": "e8f91a19a83da3d673e9b95ad119e86bae7bad5ce2c6e101230496691e92c0a2"
+  }
+}

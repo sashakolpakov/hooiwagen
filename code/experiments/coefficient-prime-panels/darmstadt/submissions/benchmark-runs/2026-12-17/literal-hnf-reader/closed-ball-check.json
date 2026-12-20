@@ -1,0 +1,32 @@
+{
+  "worker_sha": "31176fd4fdc606d1fec11ace68e639ae538152a16e340b971ddbf2c4603db7c9",
+  "native_sha": "21106419f97148a25c8aa1bc272a6d2525ea49cef432097115e4de5d58a22965",
+  "cases": [
+    {
+      "rank": 52,
+      "idx": 53,
+      "seed": 0,
+      "wire_sha": "c0fcbc6e802169d26a32a44e4ceadba5e36b31f8b7fb5794022b8ec622baa2cb",
+      "basis_sha": "749cbd7d0a32b105e4c4c1fd72ca6186dc7d66ccf329cdfe778ccee6488c4210",
+      "cap": 3879098,
+      "exit_code": 1,
+      "child_cpu_s": 0.21478,
+      "wall_s": 0.23147458396852016,
+      "stderr": "{\"event\": \"basis_ready\", \"input_sha256\": \"c0fcbc6e802169d26a32a44e4ceadba5e36b31f8b7fb5794022b8ec622baa2cb\", \"basis_sha256\": \"2dfa2298954ef0f26b3bb745d04b567c3562f97a0a1997cb05b289ee96e3f84a\", \"rank\": 52, \"common_scale\": 1, \"cap\": 3879098, \"prepare_command\": null, \"checked_basis_seconds\": 0.003858415875583887}\nTraceback (most recent call last):\n  File \"/Users/sasha/morerumor/hooiwagen-benchmarks/code/experiments/coefficient-prime-panels/darmstadt/count_panel.py\", line 306, in <module>\n    main()\n    ~~~~^^\n  File \"/Users/sasha/morerumor/hooiwagen-benchmarks/code/experiments/coefficient-prime-panels/darmstadt/count_panel.py\", line 271, in main\n    print(json.dumps(count(args, args.worker)))\n                     ~~~~~^^^^^^^^^^^^^^^^^^^\n  File \"/Users/sasha/morerumor/hooiwagen-benchmarks/code/experiments/coefficient-prime-panels/darmstadt/count_panel.py\", line 143, in count\n    s, weights, triangle = lower_form(b * b.transpose())\n                           ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^\n  File \"/Users/sasha/morerumor/hooiwagen-benchmarks/code/experiments/coefficient-prime-panels/darmstadt/public_forms.py\", line 35, in lower_form\n    assert min(weights) > 0\n           ^^^^^^^^^^^^^^^^\nAssertionError\n",
+      "stdout": ""
+    },
+    {
+      "rank": 60,
+      "idx": 93,
+      "seed": 22,
+      "wire_sha": "515aa2ddc47a87ffff78ff9aecf810cfaf85821aab61236a7c6b1848ab9df7f7",
+      "basis_sha": "4d438874d678e873041eda86dcced1f93656809138840742e1950cc8556a1ca4",
+      "cap": 4366759,
+      "exit_code": 1,
+      "child_cpu_s": 0.23271199999999995,
+      "wall_s": 0.26300366688519716,
+      "stderr": "{\"event\": \"basis_ready\", \"input_sha256\": \"515aa2ddc47a87ffff78ff9aecf810cfaf85821aab61236a7c6b1848ab9df7f7\", \"basis_sha256\": \"59235881adf67e0f66d814838ec24740c4365b0d74f412a0c0461d65c9100944\", \"rank\": 60, \"common_scale\": 1, \"cap\": 4366759, \"prepare_command\": null, \"checked_basis_seconds\": 0.004855833947658539}\nTraceback (most recent call last):\n  File \"/Users/sasha/morerumor/hooiwagen-benchmarks/code/experiments/coefficient-prime-panels/darmstadt/count_panel.py\", line 306, in <module>\n    main()\n    ~~~~^^\n  File \"/Users/sasha/morerumor/hooiwagen-benchmarks/code/experiments/coefficient-prime-panels/darmstadt/count_panel.py\", line 271, in main\n    print(json.dumps(count(args, args.worker)))\n                     ~~~~~^^^^^^^^^^^^^^^^^^^\n  File \"/Users/sasha/morerumor/hooiwagen-benchmarks/code/experiments/coefficient-prime-panels/darmstadt/count_panel.py\", line 143, in count\n    s, weights, triangle = lower_form(b * b.transpose())\n                           ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^\n  File \"/Users/sasha/morerumor/hooiwagen-benchmarks/code/experiments/coefficient-prime-panels/darmstadt/public_forms.py\", line 35, in lower_form\n    assert min(weights) > 0\n           ^^^^^^^^^^^^^^^^\nAssertionError\n",
+      "stdout": ""
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "rank": 54,
+  "index": 81,
+  "seed": 70,
+  "registry_commit": "6663b811d364925ca9b7a08034605de737f3025f",
+  "public_commit": "e31a9ace2e7bc9f2b3c089507ec502b96c4684a8",
+  "public_files": {
+    "count_panel.py": "31176fd4fdc606d1fec11ace68e639ae538152a16e340b971ddbf2c4603db7c9",
+    "closed_ball.cpp": "258950fa0e482d2d4213b93d4666781b1bf349b5f3aa822eb77affdd9c9412b0",
+    "public_forms.py": "e8f91a19a83da3d673e9b95ad119e86bae7bad5ce2c6e101230496691e92c0a2"
+  },
+  "cap": 3508119,
+  "hnf_sha256": "7b48cd3e1f3df19cb9e65e498248d7b472585766229f229f47bc109d7be8cab6",
+  "basis_sha256": "c534e31e8e1614bc1d15fd982322603f912059166be7be506869a03903818b45",
+  "preparation_receipt": "28bc51c994a42704de32a8527bcef326dc1c3a5635083d28db6518bee0005e1b",
+  "paid_benchmark_cpu": 0.48472673400000005,
+  "selection": "Reproduce and check the previously recorded SVP qualifier of this small organizer fixture with the released complete-ball worker and the same full original frame."
+}

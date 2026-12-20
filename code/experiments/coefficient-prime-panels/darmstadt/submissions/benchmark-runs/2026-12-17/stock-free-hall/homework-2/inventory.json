@@ -1,0 +1,1775 @@
+{
+  "study": "Second 30-ZIP organizer homework",
+  "registry_snapshot": "be9448fb94d08f9c9b1ca9d3f5837aa7132e26bd",
+  "selection": "Divide the rank range of non-overlapping ZIPs with at least one unseen fixture into 30 equal-width bins. Choose the eligible rank nearest each midpoint, breaking ties toward the lower rank.",
+  "freshness": "Original HNF SHA-256 absent from inputs and benchmark_trials in both the pinned database and the local database at selection.",
+  "first_homework_ranks": [
+    150,
+    156,
+    160,
+    210,
+    220,
+    252,
+    262,
+    288,
+    292,
+    300,
+    306,
+    440,
+    456,
+    502,
+    504,
+    506,
+    616,
+    618,
+    620,
+    652,
+    672,
+    792,
+    884,
+    886,
+    888,
+    972,
+    976,
+    980,
+    982,
+    990
+  ],
+  "rank_order_first_round": [
+    176,
+    320,
+    464,
+    606,
+    750,
+    896,
+    204,
+    348,
+    492,
+    636,
+    780,
+    924,
+    232,
+    378,
+    522,
+    664,
+    810,
+    952,
+    264,
+    408,
+    552,
+    696,
+    838,
+    984,
+    294,
+    438,
+    580,
+    720,
+    864,
+    1012
+  ],
+  "archives": [
+    {
+      "rank": 176,
+      "source_url": "https://www.latticechallenge.org/ideallattice-challenge/download/ideallatticedim176.zip",
+      "zip_sha256": "a5b4d90c16f7a6266873738772d622e21ea92bea2365c9f1039be24d0767953f",
+      "members": [
+        {
+          "index": 267,
+          "seed": 0,
+          "member": "ideallatticedim176index267seed0.txt",
+          "sha256": "61e9eef338880adbddaa28320082f9bc5b98c12e02a4941520fdb8afca45d207",
+          "disposition": "reuse",
+          "previously_pushed": true
+        },
+        {
+          "index": 345,
+          "seed": 0,
+          "member": "ideallatticedim176index345seed0.txt",
+          "sha256": "8ef0e7c54fec698248ea96d0f4ec00b883d1a0663b3c6c42e8b9576809745869",
+          "disposition": "test",
+          "previously_pushed": false
+        },
+        {
+          "index": 356,
+          "seed": 0,
+          "member": "ideallatticedim176index356seed0.txt",
+          "sha256": "19d9cb48dc798238f58c5f0bcafb29bb856292e433d85e146aeb8a62699fcaca",
+          "disposition": "reuse",
+          "previously_pushed": true
+        },
+        {
+          "index": 368,
+          "seed": 0,
+          "member": "ideallatticedim176index368seed0.txt",
+          "sha256": "a6d3d7b07a59c70008203d0b6b3254a7aee6d66e3c88df0d84994c94534ab022",
+          "disposition": "test",
+          "previously_pushed": false
+        },
+        {
+          "index": 460,
+          "seed": 0,
+          "member": "ideallatticedim176index460seed0.txt",
+          "sha256": "e74abd3b991f1b2c856b342cd27acd52e777223c49e23ef8dcd79c13f8396b5d",
+          "disposition": "test",
+          "previously_pushed": false
+        },
+        {
+          "index": 534,
+          "seed": 0,
+          "member": "ideallatticedim176index534seed0.txt",
+          "sha256": "555c55f22c3eb987896eb185ea3b2f044900903ba38c696a17862c4d5ee8a35a",
+          "disposition": "test",
+          "previously_pushed": false
+        },
+        {
+          "index": 552,
+          "seed": 0,
+          "member": "ideallatticedim176index552seed0.txt",
+          "sha256": "34eff6cc37303bb6750cc9f14b10c0c76e7410f9cc8145f87a550c2f51646c17",
+          "disposition": "test",
+          "previously_pushed": false
+        },
+        {
+          "index": 690,
+          "seed": 0,
+          "member": "ideallatticedim176index690seed0.txt",
+          "sha256": "186d48c97543e35bbc9a62aa349046c6ec2b0ac5354673303790060088cf9711",
+          "disposition": "test",
+          "previously_pushed": false
+        }
+      ]
+    },
+    {
+      "rank": 204,
+      "source_url": "https://www.latticechallenge.org/ideallattice-challenge/download/ideallatticedim204.zip",
+      "zip_sha256": "9605f446592643260787c7bdff6fd1dfd6db8b0cb233c77b5419b3078a52c5f6",
+      "members": [
+        {
+          "index": 309,
+          "seed": 0,
+          "member": "ideallatticedim204index309seed0.txt",
+          "sha256": "bcd5ac1968d219e1b95c2a4cf164182d20d5475a36653dc52d953735507bcc9f",
+          "disposition": "reuse",
+          "previously_pushed": true
+        },
+        {
+          "index": 412,
+          "seed": 0,
+          "member": "ideallatticedim204index412seed0.txt",
+          "sha256": "c1e9f386dc143b087507773afd3ad4be56cd0ceb0ab82325a20a489c4fe6019c",
+          "disposition": "test",
+          "previously_pushed": false
+        },
+        {
+          "index": 618,
+          "seed": 0,
+          "member": "ideallatticedim204index618seed0.txt",
+          "sha256": "3fea1223eedf6d6959efa94ae6a611ef225873d8499a7fcc6b39685071818807",
+          "disposition": "test",
+          "previously_pushed": false
+        }
+      ]
+    },
+    {
+      "rank": 232,
+      "source_url": "https://www.latticechallenge.org/ideallattice-challenge/download/ideallatticedim232.zip",
+      "zip_sha256": "47d0fc7948802cbc5a4d0281f1dcaca6915d5a66c60cd8d8969d883dfbda7ad2",
+      "members": [
+        {
+          "index": 233,
+          "seed": 0,
+          "member": "ideallatticedim232index233seed0.txt",
+          "sha256": "c5c63ff75c2b8b4d2f10f3374cd04709a0b7e603a89374c8900a779edfe346a2",
+          "disposition": "reuse",
+          "previously_pushed": true
+        },
+        {
+          "index": 295,
+          "seed": 0,
+          "member": "ideallatticedim232index295seed0.txt",
+          "sha256": "2f9e19af79f4721b069842d1bd68de62a3944fcbf484f8f41a9af8cf99c86541",
+          "disposition": "test",
+          "previously_pushed": false
+        },
+        {
+          "index": 466,
+          "seed": 0,
+          "member": "ideallatticedim232index466seed0.txt",
+          "sha256": "cf55428890a4ac5c3c668adb5b7c6260fc0b48a6eb596ff67716cca66d3086b6",
+          "disposition": "test",
+          "previously_pushed": false
+        },
+        {
+          "index": 472,
+          "seed": 0,
+          "member": "ideallatticedim232index472seed0.txt",
+          "sha256": "a089024704513acfcb80171375ba2bce58ba23d693e0e5247734625bf25687ef",
+          "disposition": "test",
+          "previously_pushed": false
+        },
+        {
+          "index": 590,
+          "seed": 0,
+          "member": "ideallatticedim232index590seed0.txt",
+          "sha256": "c657d4212b0819b14700d6de061c7d9924f0fc0176bb5561d43cb00abb6f1299",
+          "disposition": "test",
+          "previously_pushed": false
+        },
+        {
+          "index": 708,
+          "seed": 0,
+          "member": "ideallatticedim232index708seed0.txt",
+          "sha256": "b560692743114461739c8d1c4f07e37f4a977ece5bb268b76ffb7eea1fa55072",
+          "disposition": "test",
+          "previously_pushed": false
+        }
+      ]
+    },
+    {
+      "rank": 264,
+      "source_url": "https://www.latticechallenge.org/ideallattice-challenge/download/ideallatticedim264.zip",
+      "zip_sha256": "7a073203da726bff1580d0ad919890eb2b1a176befd13db36c205dbb3efeeac5",
+      "members": [
+        {
+          "index": 299,
+          "seed": 0,
+          "member": "ideallatticedim264index299seed0.txt",
+          "sha256": "ccf77e4878d45876a30b9f7d0b16dcca23052d269ed43081b7ae9d393c5cc5fe",
+          "disposition": "reuse",
+          "previously_pushed": true
+        },
+        {
+          "index": 335,
+          "seed": 0,
+          "member": "ideallatticedim264index335seed0.txt",
+          "sha256": "ef8e3ea66f415aa645625a95448cfe9410c7c6089072b8f776e39587f121c142",
+          "disposition": "test",
+          "previously_pushed": false
+        },
+        {
+          "index": 483,
+          "seed": 0,
+          "member": "ideallatticedim264index483seed0.txt",
+          "sha256": "fc6ddb2b0d829f8d43dbe199bf91bef6597741bd0fe7a05c347694f6ebdfa7e7",
+          "disposition": "test",
+          "previously_pushed": false
+        },
+        {
+          "index": 536,
+          "seed": 0,
+          "member": "ideallatticedim264index536seed0.txt",
+          "sha256": "7b8f0242ab0728a2308301c6fdc73b69a0babe2ace86883ae88c00e39e044de3",
+          "disposition": "test",
+          "previously_pushed": false
+        },
+        {
+          "index": 598,
+          "seed": 0,
+          "member": "ideallatticedim264index598seed0.txt",
+          "sha256": "5038392fb7a128319a1c831f52e1f272a8f9cba0ec16845ce9413f61d02ad788",
+          "disposition": "test",
+          "previously_pushed": false
+        },
+        {
+          "index": 644,
+          "seed": 0,
+          "member": "ideallatticedim264index644seed0.txt",
+          "sha256": "349d09b632a4075aaa5763ee00e5f4b86980dcd7d0a543da68c69ad8098013aa",
+          "disposition": "test",
+          "previously_pushed": false
+        },
+        {
+          "index": 670,
+          "seed": 0,
+          "member": "ideallatticedim264index670seed0.txt",
+          "sha256": "baacc1c3e315ab07808a6d7061b2e20f5472c81130f09f4ec504247603d15067",
+          "disposition": "test",
+          "previously_pushed": false
+        },
+        {
+          "index": 804,
+          "seed": 0,
+          "member": "ideallatticedim264index804seed0.txt",
+          "sha256": "f994bd77558ef21f14e021fb140b0bc515b528ecff4758d221970895d65615e7",
+          "disposition": "test",
+          "previously_pushed": false
+        },
+        {
+          "index": 828,
+          "seed": 0,
+          "member": "ideallatticedim264index828seed0.txt",
+          "sha256": "3979061965540999fc760d61b6329c5732413b09e63b7b52fb902487dfe28ddb",
+          "disposition": "test",
+          "previously_pushed": false
+        },
+        {
+          "index": 966,
+          "seed": 0,
+          "member": "ideallatticedim264index966seed0.txt",
+          "sha256": "55ac70a31c1f97ba5dd6e470a4bf27a1ee2b42049e6df2fb6f77fefd2aebd7c7",
+          "disposition": "test",
+          "previously_pushed": false
+        }
+      ]
+    },
+    {
+      "rank": 294,
+      "source_url": "https://www.latticechallenge.org/ideallattice-challenge/download/ideallatticedim294.zip",
+      "zip_sha256": "8f6f3a0bce5652492e6443f44acc3fd6fceb5e7ee73c0ec17390ccb5a9fdce9f",
+      "members": [
+        {
+          "index": 343,
+          "seed": 0,
+          "member": "ideallatticedim294index343seed0.txt",
+          "sha256": "0ec7080c09f43f4d5cb77198f119edc89effe5d42f74d7a3a22dc371ba0ae815",
+          "disposition": "reuse",
+          "previously_pushed": true
+        },
+        {
+          "index": 686,
+          "seed": 0,
+          "member": "ideallatticedim294index686seed0.txt",
+          "sha256": "78d05b680a206dc098605f5f105be482a913a9134761f31ebc96b18d8324a6dc",
+          "disposition": "test",
+          "previously_pushed": false
+        }
+      ]
+    },
+    {
+      "rank": 320,
+      "source_url": "https://www.latticechallenge.org/ideallattice-challenge/download/ideallatticedim320.zip",
+      "zip_sha256": "820ebef8abbefdc35635d6749587c9699efbee9a888eee9a40eef9d02ad60792",
+      "members": [
+        {
+          "index": 425,
+          "seed": 0,
+          "member": "ideallatticedim320index425seed0.txt",
+          "sha256": "ed497839be25c38fc6974f8269c036b9891703edb43c69306e54abf9f2ba7acd",
+          "disposition": "reuse",
+          "previously_pushed": true
+        },
+        {
+          "index": 561,
+          "seed": 0,
+          "member": "ideallatticedim320index561seed0.txt",
+          "sha256": "9f34f9db40f6d756b54d107cdf2077e8bd8f4683859db90f88c1b5e6c9f71cf8",
+          "disposition": "test",
+          "previously_pushed": false
+        },
+        {
+          "index": 615,
+          "seed": 0,
+          "member": "ideallatticedim320index615seed0.txt",
+          "sha256": "51a34937c487af05661b33afcc852d00173ff243667e3178c4a8ee82779e3a35",
+          "disposition": "test",
+          "previously_pushed": false
+        },
+        {
+          "index": 656,
+          "seed": 0,
+          "member": "ideallatticedim320index656seed0.txt",
+          "sha256": "c562e97d7e74f23f337542a76c354c6ff4cb96c0824b2bd94ac9f680a3288c05",
+          "disposition": "test",
+          "previously_pushed": false
+        },
+        {
+          "index": 704,
+          "seed": 0,
+          "member": "ideallatticedim320index704seed0.txt",
+          "sha256": "93cac1182e99c6c751894c2fb800db788cb8faddbc1490fa6fd1e1daee653c54",
+          "disposition": "test",
+          "previously_pushed": false
+        },
+        {
+          "index": 748,
+          "seed": 0,
+          "member": "ideallatticedim320index748seed0.txt",
+          "sha256": "bf2ec3f354b6a59e830ce01f4f6536a6c4bb8b3161774f122ce64ed119d491ef",
+          "disposition": "test",
+          "previously_pushed": false
+        },
+        {
+          "index": 800,
+          "seed": 0,
+          "member": "ideallatticedim320index800seed0.txt",
+          "sha256": "5b53c56299aa280111610c117171586731ee94414c5e15a2722755f32d520323",
+          "disposition": "test",
+          "previously_pushed": false
+        },
+        {
+          "index": 820,
+          "seed": 0,
+          "member": "ideallatticedim320index820seed0.txt",
+          "sha256": "48035bc6028dcd0217894dfd83f41f9bd07ee5174684795cb3bf239a5fd635db",
+          "disposition": "test",
+          "previously_pushed": false
+        },
+        {
+          "index": 850,
+          "seed": 0,
+          "member": "ideallatticedim320index850seed0.txt",
+          "sha256": "8f086b2c63749115bf58ce4faf273c06caeb165ed1c0e087f1a2b36b3593d7c8",
+          "disposition": "test",
+          "previously_pushed": false
+        },
+        {
+          "index": 880,
+          "seed": 0,
+          "member": "ideallatticedim320index880seed0.txt",
+          "sha256": "d26184804629d9c8b8bf2e65174ecb980e2c70ecf87a8b73ac05317edad38e35",
+          "disposition": "test",
+          "previously_pushed": false
+        },
+        {
+          "index": 984,
+          "seed": 0,
+          "member": "ideallatticedim320index984seed0.txt",
+          "sha256": "7354330554e6a92993ee592054c714c54ba4cc2b62f851646522315703e018e2",
+          "disposition": "test",
+          "previously_pushed": false
+        },
+        {
+          "index": 1056,
+          "seed": 0,
+          "member": "ideallatticedim320index1056seed0.txt",
+          "sha256": "03403df5022eddebd230f70d0321d85646b6ef036b96b1667d4f45c794db8976",
+          "disposition": "test",
+          "previously_pushed": false
+        },
+        {
+          "index": 1122,
+          "seed": 0,
+          "member": "ideallatticedim320index1122seed0.txt",
+          "sha256": "1a15eb6105cde45dfd5774c6c40cfdd6b1a3483ecfe4fa507a5bb1371ba89b8f",
+          "disposition": "test",
+          "previously_pushed": false
+        },
+        {
+          "index": 1200,
+          "seed": 0,
+          "member": "ideallatticedim320index1200seed0.txt",
+          "sha256": "82086c5867dc375c79aa35992605819195b5f223b3a0bfb5dc575afa204a9818",
+          "disposition": "test",
+          "previously_pushed": false
+        },
+        {
+          "index": 1230,
+          "seed": 0,
+          "member": "ideallatticedim320index1230seed0.txt",
+          "sha256": "8ee184e4723ba28df29d5e91afee6d57794745a0fa8a9f185f25f139440e6a0f",
+          "disposition": "test",
+          "previously_pushed": false
+        },
+        {
+          "index": 1320,
+          "seed": 0,
+          "member": "ideallatticedim320index1320seed0.txt",
+          "sha256": "0e8ea6c30243d279e70e6eded3d58373b363e81a28324ed5fb70081b5058a76c",
+          "disposition": "test",
+          "previously_pushed": false
+        }
+      ]
+    },
+    {
+      "rank": 348,
+      "source_url": "https://www.latticechallenge.org/ideallattice-challenge/download/ideallatticedim348.zip",
+      "zip_sha256": "a31009cba3bdd99c9be9e39f9a418fd5b0d2f8f2b9b944d7914af10f42c4f29c",
+      "members": [
+        {
+          "index": 349,
+          "seed": 0,
+          "member": "ideallatticedim348index349seed0.txt",
+          "sha256": "42f67879f0fb41a15090e0dd1125c3c5bd7476fe853f4db72d8f51afceab29e5",
+          "disposition": "reuse",
+          "previously_pushed": true
+        },
+        {
+          "index": 413,
+          "seed": 0,
+          "member": "ideallatticedim348index413seed0.txt",
+          "sha256": "434c84bddf3f9aa0a579b05e8c7904f57072ad455c0b3770173128060aab535e",
+          "disposition": "test",
+          "previously_pushed": false
+        },
+        {
+          "index": 531,
+          "seed": 0,
+          "member": "ideallatticedim348index531seed0.txt",
+          "sha256": "a59b74754b4d40af1954000f8beff040501c856b7155d952b719128c5471539e",
+          "disposition": "test",
+          "previously_pushed": false
+        },
+        {
+          "index": 698,
+          "seed": 0,
+          "member": "ideallatticedim348index698seed0.txt",
+          "sha256": "8115aae90bb2163e1d0784196d53b95fe09b5f57e60ff439c0b9d2176fcf4430",
+          "disposition": "test",
+          "previously_pushed": false
+        },
+        {
+          "index": 826,
+          "seed": 0,
+          "member": "ideallatticedim348index826seed0.txt",
+          "sha256": "2cfbb5cd2001ec32c24dadf4d80132d2aa05399d6c1becf0acff5535f3776835",
+          "disposition": "test",
+          "previously_pushed": false
+        },
+        {
+          "index": 1062,
+          "seed": 0,
+          "member": "ideallatticedim348index1062seed0.txt",
+          "sha256": "dcb35e814e37a4e5f8042d892b41e202c30674d1b70c72a5a10f3b44545f3ba9",
+          "disposition": "test",
+          "previously_pushed": false
+        }
+      ]
+    },
+    {
+      "rank": 378,
+      "source_url": "https://www.latticechallenge.org/ideallattice-challenge/download/ideallatticedim378.zip",
+      "zip_sha256": "67f863bb17400ed0fe5e4636c6f11936d936b12ff0accafc0f71673cedef8297",
+      "members": [
+        {
+          "index": 379,
+          "seed": 0,
+          "member": "ideallatticedim378index379seed0.txt",
+          "sha256": "6ecf915ef5c65b64b5da428daccc5f82954966c6669f17139049d96962c4ff95",
+          "disposition": "reuse",
+          "previously_pushed": true
+        },
+        {
+          "index": 758,
+          "seed": 0,
+          "member": "ideallatticedim378index758seed0.txt",
+          "sha256": "ac10a26f8b3c7b2fa82b2b5526cd6477b6e0d813e83965b6285947f82a69befa",
+          "disposition": "test",
+          "previously_pushed": false
+        }
+      ]
+    },
+    {
+      "rank": 408,
+      "source_url": "https://www.latticechallenge.org/ideallattice-challenge/download/ideallatticedim408.zip",
+      "zip_sha256": "886ac8c6c4316df3c4988dc4fbb8feeca3ad449504f4564f8410985db38bd65c",
+      "members": [
+        {
+          "index": 409,
+          "seed": 0,
+          "member": "ideallatticedim408index409seed0.txt",
+          "sha256": "88b9996a411f30ee5c3f5e06f93c2750fbf3c51d496fe368087867b1e3ff2a7c",
+          "disposition": "reuse",
+          "previously_pushed": true
+        },
+        {
+          "index": 515,
+          "seed": 0,
+          "member": "ideallatticedim408index515seed0.txt",
+          "sha256": "6c90d0a9c82af9a01c29f2487475d8d3a11ffe48b187fb63d04f36d4b8093a8f",
+          "disposition": "test",
+          "previously_pushed": false
+        },
+        {
+          "index": 818,
+          "seed": 0,
+          "member": "ideallatticedim408index818seed0.txt",
+          "sha256": "3ece32d58d4ab5c2fbcd87e7363508b42c5a51ed6f1917c38793f7ea2ac50380",
+          "disposition": "test",
+          "previously_pushed": false
+        },
+        {
+          "index": 824,
+          "seed": 0,
+          "member": "ideallatticedim408index824seed0.txt",
+          "sha256": "4b70c702cc81fffaac546796ad1d48e3bad56a9d4e14d1315eaf8e2e2e56ebb3",
+          "disposition": "test",
+          "previously_pushed": false
+        },
+        {
+          "index": 1030,
+          "seed": 0,
+          "member": "ideallatticedim408index1030seed0.txt",
+          "sha256": "15b76b25d109037767a974f77d8381d9712b8c6e3f3bc1e813ca6eb8b065ebc9",
+          "disposition": "test",
+          "previously_pushed": false
+        },
+        {
+          "index": 1236,
+          "seed": 0,
+          "member": "ideallatticedim408index1236seed0.txt",
+          "sha256": "430f4087299bbfab6dfc718442f110143761ad89e66285e55f5b030d9cf3a847",
+          "disposition": "test",
+          "previously_pushed": false
+        }
+      ]
+    },
+    {
+      "rank": 438,
+      "source_url": "https://www.latticechallenge.org/ideallattice-challenge/download/ideallatticedim438.zip",
+      "zip_sha256": "bb1d3b1e9258b3aa14e1c7a05ee46d5fdcdb118831c2b2a74fb0ee521c03fb7e",
+      "members": [
+        {
+          "index": 439,
+          "seed": 0,
+          "member": "ideallatticedim438index439seed0.txt",
+          "sha256": "d7c78cf22f58f3ffb67bf5cf1912a9b0a515b765fd946d38a419fc1ff006947c",
+          "disposition": "reuse",
+          "previously_pushed": true
+        },
+        {
+          "index": 878,
+          "seed": 0,
+          "member": "ideallatticedim438index878seed0.txt",
+          "sha256": "c790b2093200dc846642f2e640413b9a29f6c3ee7e318eb00f23d54822f72b09",
+          "disposition": "test",
+          "previously_pushed": false
+        }
+      ]
+    },
+    {
+      "rank": 464,
+      "source_url": "https://www.latticechallenge.org/ideallattice-challenge/download/ideallatticedim464.zip",
+      "zip_sha256": "c58b7c4af477e7c11bf1aa5e477c826034ac7ff6ef654798be717c46ba107f16",
+      "members": [
+        {
+          "index": 699,
+          "seed": 0,
+          "member": "ideallatticedim464index699seed0.txt",
+          "sha256": "96e5e791b6d4e2b01a8029f97c08fb04bc93674e1c1541e7b868162c7f0a34f3",
+          "disposition": "test",
+          "previously_pushed": false
+        },
+        {
+          "index": 885,
+          "seed": 0,
+          "member": "ideallatticedim464index885seed0.txt",
+          "sha256": "395b21f29ff00794bc6c5e19a52b63676c9071a97ced22d64917947cbed51d20",
+          "disposition": "test",
+          "previously_pushed": false
+        },
+        {
+          "index": 932,
+          "seed": 0,
+          "member": "ideallatticedim464index932seed0.txt",
+          "sha256": "a93c8f0480f750716f6ec44b5ec8ce60bd636ecad297cf4a631c1c5fe90a8220",
+          "disposition": "test",
+          "previously_pushed": false
+        },
+        {
+          "index": 944,
+          "seed": 0,
+          "member": "ideallatticedim464index944seed0.txt",
+          "sha256": "2b8edbac932202153860ae314e808790a3dce145077db6a5bb8bd9439a22748a",
+          "disposition": "reuse",
+          "previously_pushed": true
+        },
+        {
+          "index": 1180,
+          "seed": 0,
+          "member": "ideallatticedim464index1180seed0.txt",
+          "sha256": "239601d7c6c09df8b06de8ccd927979f0a6084e36bc269221869fcd5cb332fe6",
+          "disposition": "test",
+          "previously_pushed": false
+        },
+        {
+          "index": 1398,
+          "seed": 0,
+          "member": "ideallatticedim464index1398seed0.txt",
+          "sha256": "9dd6b02191efedea958bdb3c639b89877da6852506003f9bf1a4ed4b2fc3b136",
+          "disposition": "test",
+          "previously_pushed": false
+        },
+        {
+          "index": 1416,
+          "seed": 0,
+          "member": "ideallatticedim464index1416seed0.txt",
+          "sha256": "0f71438a8bce68d431ddf09c339e49e710dcd0d8c52eec21d218500813fb96dc",
+          "disposition": "test",
+          "previously_pushed": false
+        },
+        {
+          "index": 1770,
+          "seed": 0,
+          "member": "ideallatticedim464index1770seed0.txt",
+          "sha256": "41a46d6ada2c6b8a85e091ec62ff3ccadb54a8cedd34d57fd5753d244f81e4dd",
+          "disposition": "test",
+          "previously_pushed": false
+        }
+      ]
+    },
+    {
+      "rank": 492,
+      "source_url": "https://www.latticechallenge.org/ideallattice-challenge/download/ideallatticedim492.zip",
+      "zip_sha256": "f31ed8abd13fb1f8dfc4be7012b6344afda0bd6768cbc499cf295078bbf1ee19",
+      "members": [
+        {
+          "index": 581,
+          "seed": 0,
+          "member": "ideallatticedim492index581seed0.txt",
+          "sha256": "048f3376b180538f3ea6bc5fb91af85c916f102d191508365ce97eae0df5a498",
+          "disposition": "test",
+          "previously_pushed": false
+        },
+        {
+          "index": 747,
+          "seed": 0,
+          "member": "ideallatticedim492index747seed0.txt",
+          "sha256": "2d8d2ba3bc43115f505352365fb2dfc507065a10208cf4132c618e18d738cb53",
+          "disposition": "reuse",
+          "previously_pushed": true
+        },
+        {
+          "index": 1162,
+          "seed": 0,
+          "member": "ideallatticedim492index1162seed0.txt",
+          "sha256": "bd0d793340f31f0174360b7e5e71d3304d2c37a01d9863e3d56759b0cc512064",
+          "disposition": "test",
+          "previously_pushed": false
+        },
+        {
+          "index": 1494,
+          "seed": 0,
+          "member": "ideallatticedim492index1494seed0.txt",
+          "sha256": "5337a570a621087ea5dd0b2f28242844842373d7fcd4ea29928cc305c4df535f",
+          "disposition": "test",
+          "previously_pushed": false
+        }
+      ]
+    },
+    {
+      "rank": 522,
+      "source_url": "https://www.latticechallenge.org/ideallattice-challenge/download/ideallatticedim522.zip",
+      "zip_sha256": "f61b664daf9ad4162ae175899d9767e8715ba29466900af8f62e009b0c8d5d40",
+      "members": [
+        {
+          "index": 523,
+          "seed": 0,
+          "member": "ideallatticedim522index523seed0.txt",
+          "sha256": "b7a1900d277108d32e287d34c6ff25d8e0d2b4d98148cfd5c54a2ce0dc276f6d",
+          "disposition": "reuse",
+          "previously_pushed": true
+        },
+        {
+          "index": 1046,
+          "seed": 0,
+          "member": "ideallatticedim522index1046seed0.txt",
+          "sha256": "82696533c9e61a4d77d79faac759487eb8b70dfaf69a3d02b807f08bd2cb829b",
+          "disposition": "test",
+          "previously_pushed": false
+        }
+      ]
+    },
+    {
+      "rank": 552,
+      "source_url": "https://www.latticechallenge.org/ideallattice-challenge/download/ideallatticedim552.zip",
+      "zip_sha256": "5db648b9d2e069c36afe616c7c4273416a43c87bf18b39744cde40520b0caa60",
+      "members": [
+        {
+          "index": 611,
+          "seed": 0,
+          "member": "ideallatticedim552index611seed0.txt",
+          "sha256": "846a73642a224086f5d2253f51182d00fb5844b699588c367496375d6beab95a",
+          "disposition": "test",
+          "previously_pushed": false
+        },
+        {
+          "index": 695,
+          "seed": 0,
+          "member": "ideallatticedim552index695seed0.txt",
+          "sha256": "dd8d1b6cacb301d74edd1bb72458ef18b056ad3a15b605b3e1a8632994e20b5a",
+          "disposition": "test",
+          "previously_pushed": false
+        },
+        {
+          "index": 831,
+          "seed": 0,
+          "member": "ideallatticedim552index831seed0.txt",
+          "sha256": "2f70bff3f60a426287afd7a6dd1b0afbbfc1bacf76f65a1c2bf072de622c8c41",
+          "disposition": "test",
+          "previously_pushed": false
+        },
+        {
+          "index": 987,
+          "seed": 0,
+          "member": "ideallatticedim552index987seed0.txt",
+          "sha256": "0a97ad3bfb1e7d2096842feee848fbff3a84b549632f2d009ee32fd0ba167e9d",
+          "disposition": "test",
+          "previously_pushed": false
+        },
+        {
+          "index": 1108,
+          "seed": 0,
+          "member": "ideallatticedim552index1108seed0.txt",
+          "sha256": "bb60912bd2fc0d71b0dee8991b7a4c76cea4c1c3b47d2fe5500f138974a5092b",
+          "disposition": "reuse",
+          "previously_pushed": true
+        },
+        {
+          "index": 1112,
+          "seed": 0,
+          "member": "ideallatticedim552index1112seed0.txt",
+          "sha256": "e005605464683da98a4b5c58f69cde092130b6ae1ebf4a1e5bf83af900e92919",
+          "disposition": "test",
+          "previously_pushed": false
+        },
+        {
+          "index": 1222,
+          "seed": 0,
+          "member": "ideallatticedim552index1222seed0.txt",
+          "sha256": "9f58d5fa55cfdff6954edd8a71cbe9df005ad276165746515affb4a267c9c1f0",
+          "disposition": "test",
+          "previously_pushed": false
+        },
+        {
+          "index": 1316,
+          "seed": 0,
+          "member": "ideallatticedim552index1316seed0.txt",
+          "sha256": "275a3c8af410bc0814c21ba0cdbf534c444fc313e48cfd127042382537dc20ed",
+          "disposition": "test",
+          "previously_pushed": false
+        },
+        {
+          "index": 1390,
+          "seed": 0,
+          "member": "ideallatticedim552index1390seed0.txt",
+          "sha256": "3a53dd0c74a898a531e3f8c10a7f21541f982641bab5e56178284cf2b31fed4f",
+          "disposition": "test",
+          "previously_pushed": false
+        },
+        {
+          "index": 1662,
+          "seed": 0,
+          "member": "ideallatticedim552index1662seed0.txt",
+          "sha256": "4bfb83b24a5f50fc4c01c7fed77414e86a6080074040603e57f8126a55ecd0d5",
+          "disposition": "test",
+          "previously_pushed": false
+        },
+        {
+          "index": 1668,
+          "seed": 0,
+          "member": "ideallatticedim552index1668seed0.txt",
+          "sha256": "b38c55559cd828bea070de363d710829d7889406c8fa16b09f6e066cc151badc",
+          "disposition": "reuse",
+          "previously_pushed": true
+        },
+        {
+          "index": 1692,
+          "seed": 0,
+          "member": "ideallatticedim552index1692seed0.txt",
+          "sha256": "975a0f8cd6a3c5cc8fd0bf802e67aa35d3f59342832d8ab5f06d2585bd156edd",
+          "disposition": "test",
+          "previously_pushed": false
+        },
+        {
+          "index": 1974,
+          "seed": 0,
+          "member": "ideallatticedim552index1974seed0.txt",
+          "sha256": "1b5233a0b6cc3a750c84dc8d5cfa70a28da2286ce772ba47ae23a4820d97f405",
+          "disposition": "test",
+          "previously_pushed": false
+        }
+      ]
+    },
+    {
+      "rank": 580,
+      "source_url": "https://www.latticechallenge.org/ideallattice-challenge/download/ideallatticedim580.zip",
+      "zip_sha256": "f3eebf4526795943936e58d010f72c5fbc4b10d8459033eff9c2b9c184cefe6f",
+      "members": [
+        {
+          "index": 649,
+          "seed": 0,
+          "member": "ideallatticedim580index649seed0.txt",
+          "sha256": "3487a0255c0c6d2db58457cd267421da57eca212352aefcf5c2088ef05c63a70",
+          "disposition": "test",
+          "previously_pushed": false
+        },
+        {
+          "index": 1298,
+          "seed": 0,
+          "member": "ideallatticedim580index1298seed0.txt",
+          "sha256": "1e34792500002be6cc032be467ed39fe3a88196b3ef3ae0d534501c847073908",
+          "disposition": "test",
+          "previously_pushed": false
+        }
+      ]
+    },
+    {
+      "rank": 606,
+      "source_url": "https://www.latticechallenge.org/ideallattice-challenge/download/ideallatticedim606.zip",
+      "zip_sha256": "3ab1756b7ac758550139848e0e0e4619c920cf750f1f6a150deb837c76a1f01d",
+      "members": [
+        {
+          "index": 607,
+          "seed": 0,
+          "member": "ideallatticedim606index607seed0.txt",
+          "sha256": "de8abfab4aaede7f0df9987716d72f609a10fc1be26865db03c093d8c8625df0",
+          "disposition": "reuse",
+          "previously_pushed": true
+        },
+        {
+          "index": 1214,
+          "seed": 0,
+          "member": "ideallatticedim606index1214seed0.txt",
+          "sha256": "d44f3f15a00bad781b4242968a7828a150d43376735bf5eda70002ceb12e9c60",
+          "disposition": "test",
+          "previously_pushed": false
+        }
+      ]
+    },
+    {
+      "rank": 636,
+      "source_url": "https://www.latticechallenge.org/ideallattice-challenge/download/ideallatticedim636.zip",
+      "zip_sha256": "22a0b76ccf33fdd833d0d8835112474498ad5a4e0ddd4ce00cf22b6c6a3193c9",
+      "members": [
+        {
+          "index": 749,
+          "seed": 0,
+          "member": "ideallatticedim636index749seed0.txt",
+          "sha256": "4371620810bba30e4ca0ef3681a93db93f1d9355cbdfaa768ca5678c45341e14",
+          "disposition": "test",
+          "previously_pushed": false
+        },
+        {
+          "index": 963,
+          "seed": 0,
+          "member": "ideallatticedim636index963seed0.txt",
+          "sha256": "fe36f8f72f6e73fd2b8ba6828aaf23a75889c94c4821b3a85fc84fde6811831e",
+          "disposition": "test",
+          "previously_pushed": false
+        },
+        {
+          "index": 1498,
+          "seed": 0,
+          "member": "ideallatticedim636index1498seed0.txt",
+          "sha256": "d9538bad1aa8cacc0ba5344c4d1f56abdc0ad2d3493f9789f234edbe92a45622",
+          "disposition": "test",
+          "previously_pushed": false
+        },
+        {
+          "index": 1926,
+          "seed": 0,
+          "member": "ideallatticedim636index1926seed0.txt",
+          "sha256": "2d17f5bed702bb80666e84580fbf7c05441afb6bcbc6b5baa8c2c474f3ee295a",
+          "disposition": "test",
+          "previously_pushed": false
+        }
+      ]
+    },
+    {
+      "rank": 664,
+      "source_url": "https://www.latticechallenge.org/ideallattice-challenge/download/ideallatticedim664.zip",
+      "zip_sha256": "403b1862b237e294af89000a6d35ccbcc6ff6b901e802a741e9690177e1f9720",
+      "members": [
+        {
+          "index": 835,
+          "seed": 0,
+          "member": "ideallatticedim664index835seed0.txt",
+          "sha256": "328d9744f2cdeb229a3aaca02e66dff87f282c390017602e2ee01c07c82115ab",
+          "disposition": "test",
+          "previously_pushed": false
+        },
+        {
+          "index": 1336,
+          "seed": 0,
+          "member": "ideallatticedim664index1336seed0.txt",
+          "sha256": "d9a5170e64ece8e94dca84bb2a793708c1c80fa24fca80cecdc13f810543f23e",
+          "disposition": "test",
+          "previously_pushed": false
+        },
+        {
+          "index": 1670,
+          "seed": 0,
+          "member": "ideallatticedim664index1670seed0.txt",
+          "sha256": "c3596fdde012e904868e6eca0e09600796a4cd2c3c943b71156535da6b807925",
+          "disposition": "test",
+          "previously_pushed": false
+        },
+        {
+          "index": 2004,
+          "seed": 0,
+          "member": "ideallatticedim664index2004seed0.txt",
+          "sha256": "df8ce6fb291db77a0340320a311d3ac6174329a3fc37daf2b64b576ed0769771",
+          "disposition": "test",
+          "previously_pushed": false
+        }
+      ]
+    },
+    {
+      "rank": 696,
+      "source_url": "https://www.latticechallenge.org/ideallattice-challenge/download/ideallatticedim696.zip",
+      "zip_sha256": "634c11669b54a49597e2a6959f2f1e8215b76c238e40bfee5f901ffa67f09dfc",
+      "members": [
+        {
+          "index": 767,
+          "seed": 0,
+          "member": "ideallatticedim696index767seed0.txt",
+          "sha256": "9f36b5f86b46494e5182ac473830e2f7cb15d09a457e6865ec3550473f712408",
+          "disposition": "test",
+          "previously_pushed": false
+        },
+        {
+          "index": 1047,
+          "seed": 0,
+          "member": "ideallatticedim696index1047seed0.txt",
+          "sha256": "3e62b4e474cbe795347acacdcffb23342dd76db5b6fdea9ac78a206b634e61b1",
+          "disposition": "test",
+          "previously_pushed": false
+        },
+        {
+          "index": 1239,
+          "seed": 0,
+          "member": "ideallatticedim696index1239seed0.txt",
+          "sha256": "ac3cbb3bed88f0a619bd58e2b2440e1dadc5e22ffe10d9c0cb600892e3a86a9f",
+          "disposition": "test",
+          "previously_pushed": false
+        },
+        {
+          "index": 1396,
+          "seed": 0,
+          "member": "ideallatticedim696index1396seed0.txt",
+          "sha256": "e91e0bfcc343fbf5170b6437cf95eb63b8c34c2befd3f1da59687febe6c9dcb7",
+          "disposition": "test",
+          "previously_pushed": false
+        },
+        {
+          "index": 1534,
+          "seed": 0,
+          "member": "ideallatticedim696index1534seed0.txt",
+          "sha256": "44b3b2002eb9bc0cb667350dbb57931f28336f11db39a31dcf6a0f9e4de63ddb",
+          "disposition": "test",
+          "previously_pushed": false
+        },
+        {
+          "index": 1652,
+          "seed": 0,
+          "member": "ideallatticedim696index1652seed0.txt",
+          "sha256": "b547f0cfa3a4c6f424ad4153962cf38ee43e8635c0fbc7897a1a711e7fff24b9",
+          "disposition": "test",
+          "previously_pushed": false
+        }
+      ]
+    },
+    {
+      "rank": 720,
+      "source_url": "https://www.latticechallenge.org/ideallattice-challenge/download/ideallatticedim720.zip",
+      "zip_sha256": "60104a8504dc477b3b9eace2a9b971b60d9f7e3138f969aea9eb2130a3b7a414",
+      "members": [
+        {
+          "index": 779,
+          "seed": 0,
+          "member": "ideallatticedim720index779seed0.txt",
+          "sha256": "e79078ebac6bf83425e26f01b84959876f21e2dd9912b648cd323dabe0f730ce",
+          "disposition": "test",
+          "previously_pushed": false
+        },
+        {
+          "index": 793,
+          "seed": 0,
+          "member": "ideallatticedim720index793seed0.txt",
+          "sha256": "45f123e28a4da8bb27e98195f1f739710b1256d5a45b81fbe8b042924d446ca7",
+          "disposition": "test",
+          "previously_pushed": false
+        },
+        {
+          "index": 803,
+          "seed": 0,
+          "member": "ideallatticedim720index803seed0.txt",
+          "sha256": "efd03c120582aecf477237389ecde308ae8457e109c0920b2e4fdcc1fc17afef",
+          "disposition": "test",
+          "previously_pushed": false
+        },
+        {
+          "index": 905,
+          "seed": 0,
+          "member": "ideallatticedim720index905seed0.txt",
+          "sha256": "b01be645b01e31096d32fafb614ff2c44f28fcdc6292a74174f423d3f0b35ce4",
+          "disposition": "test",
+          "previously_pushed": false
+        },
+        {
+          "index": 925,
+          "seed": 0,
+          "member": "ideallatticedim720index925seed0.txt",
+          "sha256": "a3e1ab513703b60c984de8b826b9f4fe21083facc4e87a781c93489987ea79e1",
+          "disposition": "test",
+          "previously_pushed": false
+        },
+        {
+          "index": 1001,
+          "seed": 0,
+          "member": "ideallatticedim720index1001seed0.txt",
+          "sha256": "d57183eccdb72a684267f7979a9552df30708d1f8a50737abc2b80abb6666038",
+          "disposition": "test",
+          "previously_pushed": false
+        },
+        {
+          "index": 1045,
+          "seed": 0,
+          "member": "ideallatticedim720index1045seed0.txt",
+          "sha256": "8c3e27828a776c3f85f00c8df44a9db342caf2f74b82cd09692a6c71517a2298",
+          "disposition": "test",
+          "previously_pushed": false
+        },
+        {
+          "index": 1085,
+          "seed": 0,
+          "member": "ideallatticedim720index1085seed0.txt",
+          "sha256": "80689408198f74dd77bd233b1cdb678ddea60be0fdc741525f7b4e23282667e7",
+          "disposition": "test",
+          "previously_pushed": false
+        },
+        {
+          "index": 1107,
+          "seed": 0,
+          "member": "ideallatticedim720index1107seed0.txt",
+          "sha256": "84eb5827b5c6162f0bc67f06ad6db3068bfa147a3e2935bfb827616b07e22a8a",
+          "disposition": "test",
+          "previously_pushed": false
+        },
+        {
+          "index": 1209,
+          "seed": 0,
+          "member": "ideallatticedim720index1209seed0.txt",
+          "sha256": "1dbc0a84828f00db59623e6819ea4cbce879e85640baa32fc8390b63c4595ea1",
+          "disposition": "test",
+          "previously_pushed": false
+        },
+        {
+          "index": 1221,
+          "seed": 0,
+          "member": "ideallatticedim720index1221seed0.txt",
+          "sha256": "a9e4e8256d634ba8dd75d07057315a5e62b2e58a6142e648c535710d29e5baa8",
+          "disposition": "test",
+          "previously_pushed": false
+        },
+        {
+          "index": 1281,
+          "seed": 0,
+          "member": "ideallatticedim720index1281seed0.txt",
+          "sha256": "4c1d84156739808bef5d9de0c541280d58250ead1ecb264915a38201b4cf5829",
+          "disposition": "test",
+          "previously_pushed": false
+        },
+        {
+          "index": 1287,
+          "seed": 0,
+          "member": "ideallatticedim720index1287seed0.txt",
+          "sha256": "79c5b1249cd96741101c8b3290b1aedb67b6e41127fa2d0ea9296413edf278aa",
+          "disposition": "test",
+          "previously_pushed": false
+        },
+        {
+          "index": 1395,
+          "seed": 0,
+          "member": "ideallatticedim720index1395seed0.txt",
+          "sha256": "c755103eb6c75b143581fb0c5b8aeee7f46f7a522c961eb4be9a1e5a73d97fbc",
+          "disposition": "test",
+          "previously_pushed": false
+        },
+        {
+          "index": 1425,
+          "seed": 0,
+          "member": "ideallatticedim720index1425seed0.txt",
+          "sha256": "ec2d6593357f838fa8b9d0215687267a5822dfb0b5465c8e8f4d73e4d79fd9dc",
+          "disposition": "test",
+          "previously_pushed": false
+        },
+        {
+          "index": 1448,
+          "seed": 0,
+          "member": "ideallatticedim720index1448seed0.txt",
+          "sha256": "a0098e96efd70a6f6bab02de1f1d39bbe76337efe9e50ddeab969c5704b0f9c8",
+          "disposition": "test",
+          "previously_pushed": false
+        },
+        {
+          "index": 1485,
+          "seed": 0,
+          "member": "ideallatticedim720index1485seed0.txt",
+          "sha256": "adff77b9c53095d526f7f5134bd9f6fe8af634f0ab163d38c8c2b3f31c0ef86a",
+          "disposition": "test",
+          "previously_pushed": false
+        },
+        {
+          "index": 1558,
+          "seed": 0,
+          "member": "ideallatticedim720index1558seed0.txt",
+          "sha256": "3b573a2835d36a43a372c02ff59f1350bc46c8235db82cf34b8b51fd54ff86ef",
+          "disposition": "test",
+          "previously_pushed": false
+        },
+        {
+          "index": 1575,
+          "seed": 0,
+          "member": "ideallatticedim720index1575seed0.txt",
+          "sha256": "c3d46657b410254be26d612c9de965ca976f4c1c7e23849b3d1d94abf38865bc",
+          "disposition": "test",
+          "previously_pushed": false
+        },
+        {
+          "index": 1586,
+          "seed": 0,
+          "member": "ideallatticedim720index1586seed0.txt",
+          "sha256": "7b3f2506a82e1f2e1dbab57f0ee68212a556ca140f0dfb34887617159d3a3273",
+          "disposition": "test",
+          "previously_pushed": false
+        },
+        {
+          "index": 1606,
+          "seed": 0,
+          "member": "ideallatticedim720index1606seed0.txt",
+          "sha256": "6ec622a814f1c3b7c35c137a01ddb4b6be1fad4bab7e1a7b19dbef13bfb7cfb4",
+          "disposition": "test",
+          "previously_pushed": false
+        },
+        {
+          "index": 1612,
+          "seed": 0,
+          "member": "ideallatticedim720index1612seed0.txt",
+          "sha256": "cb5455db999bd711a5b500c30c0a9008d225e16aedcbf619cb35d458c5027cc0",
+          "disposition": "test",
+          "previously_pushed": false
+        },
+        {
+          "index": 1628,
+          "seed": 0,
+          "member": "ideallatticedim720index1628seed0.txt",
+          "sha256": "0533475b85ab0976443776000b5d31be4b09a5f34bcaac82a57dfda099296561",
+          "disposition": "test",
+          "previously_pushed": false
+        },
+        {
+          "index": 1672,
+          "seed": 0,
+          "member": "ideallatticedim720index1672seed0.txt",
+          "sha256": "0e8233f9f38ca57a3a045ad0077e1a9fe98851c94cc369cc5a3e10bf0aeceee8",
+          "disposition": "test",
+          "previously_pushed": false
+        },
+        {
+          "index": 1708,
+          "seed": 0,
+          "member": "ideallatticedim720index1708seed0.txt",
+          "sha256": "a916086612aa59ab25011711ab61d0dde7f7d37341e35c96b2004593e40a5b71",
+          "disposition": "test",
+          "previously_pushed": false
+        },
+        {
+          "index": 1736,
+          "seed": 0,
+          "member": "ideallatticedim720index1736seed0.txt",
+          "sha256": "135aa85df888630a7886a2eaca047794326bb276f9dd0d28fca7b10d8a4df307",
+          "disposition": "test",
+          "previously_pushed": false
+        },
+        {
+          "index": 1810,
+          "seed": 0,
+          "member": "ideallatticedim720index1810seed0.txt",
+          "sha256": "010998ec4081e77a5e06aaa27a48afeb92c2ab7321cfa9839404049d0f344890",
+          "disposition": "test",
+          "previously_pushed": false
+        },
+        {
+          "index": 1850,
+          "seed": 0,
+          "member": "ideallatticedim720index1850seed0.txt",
+          "sha256": "81cff8f2c4aacee0ec5a0ddb015dea8a497a23a54e247d227004eb899e430d4c",
+          "disposition": "test",
+          "previously_pushed": false
+        },
+        {
+          "index": 1900,
+          "seed": 0,
+          "member": "ideallatticedim720index1900seed0.txt",
+          "sha256": "c072bc1610422d410e53c9b6f855e3cfcf6ce11f795b864484084017b2a62860",
+          "disposition": "test",
+          "previously_pushed": false
+        },
+        {
+          "index": 2002,
+          "seed": 0,
+          "member": "ideallatticedim720index2002seed0.txt",
+          "sha256": "86f6d6ec7f5e32041944655a609bfe4ca20b9572420d07945468fc839cc95be6",
+          "disposition": "test",
+          "previously_pushed": false
+        }
+      ]
+    },
+    {
+      "rank": 750,
+      "source_url": "https://www.latticechallenge.org/ideallattice-challenge/download/ideallatticedim750.zip",
+      "zip_sha256": "bc45bc460e32ca3acd28cf0191cafdd67df2b73b821397c90625541ffcf60e21",
+      "members": [
+        {
+          "index": 751,
+          "seed": 0,
+          "member": "ideallatticedim750index751seed0.txt",
+          "sha256": "01b80d71ff09e2514307b2691784eba2a8ba5f5ffa45e3761551480c1cacf510",
+          "disposition": "reuse",
+          "previously_pushed": true
+        },
+        {
+          "index": 1502,
+          "seed": 0,
+          "member": "ideallatticedim750index1502seed0.txt",
+          "sha256": "e1f9327b2d9bf3054fec0e2620bc5697ddcd8a655500face39ef39e8935bbda2",
+          "disposition": "test",
+          "previously_pushed": false
+        }
+      ]
+    },
+    {
+      "rank": 780,
+      "source_url": "https://www.latticechallenge.org/ideallattice-challenge/download/ideallatticedim780.zip",
+      "zip_sha256": "15d8f03384f086416c8feb5e5445a6599942330b99977b7e80b0bbaa8ae6b75b",
+      "members": [
+        {
+          "index": 869,
+          "seed": 0,
+          "member": "ideallatticedim780index869seed0.txt",
+          "sha256": "3ba2b6b41e8fe5899281277725dc9c10b3e5ba40f183a21a1d92ff4759431f4f",
+          "disposition": "test",
+          "previously_pushed": false
+        },
+        {
+          "index": 917,
+          "seed": 0,
+          "member": "ideallatticedim780index917seed0.txt",
+          "sha256": "aa7cb41b5422ef3e9ed49545a8ccaab6654cd6dc63126940dbcb7d74a20dd618",
+          "disposition": "test",
+          "previously_pushed": false
+        },
+        {
+          "index": 1179,
+          "seed": 0,
+          "member": "ideallatticedim780index1179seed0.txt",
+          "sha256": "a0829c6ce84799ec105e3f631656f33d4da19e9e79dfebc9da1020715813fef3",
+          "disposition": "test",
+          "previously_pushed": false
+        },
+        {
+          "index": 1738,
+          "seed": 0,
+          "member": "ideallatticedim780index1738seed0.txt",
+          "sha256": "edfc5108edd12ac29b116c5b0deefe25d5ebd3db7dfab4b7994f8bfb417957f5",
+          "disposition": "test",
+          "previously_pushed": false
+        },
+        {
+          "index": 1834,
+          "seed": 0,
+          "member": "ideallatticedim780index1834seed0.txt",
+          "sha256": "9bd0d622c50b954d689425bb6226d8693ea67e741765f8da83ee272f84fcb345",
+          "disposition": "test",
+          "previously_pushed": false
+        }
+      ]
+    },
+    {
+      "rank": 810,
+      "source_url": "https://www.latticechallenge.org/ideallattice-challenge/download/ideallatticedim810.zip",
+      "zip_sha256": "8527f6bf69525d3f74ad30f366b3e76d521669765a52b50883fa865c976895ec",
+      "members": [
+        {
+          "index": 811,
+          "seed": 0,
+          "member": "ideallatticedim810index811seed0.txt",
+          "sha256": "b30398535a339d0ac2d31a3cc727ba08bfea0d6b5a8a30e8318893e1f07701f0",
+          "disposition": "test",
+          "previously_pushed": false
+        },
+        {
+          "index": 1622,
+          "seed": 0,
+          "member": "ideallatticedim810index1622seed0.txt",
+          "sha256": "52000775f2ce3db8ba765a2c1cb4bbd0e56eab561b9cff4648cba4cb92459b96",
+          "disposition": "test",
+          "previously_pushed": false
+        }
+      ]
+    },
+    {
+      "rank": 838,
+      "source_url": "https://www.latticechallenge.org/ideallattice-challenge/download/ideallatticedim838.zip",
+      "zip_sha256": "d56b09e9544a042c6a0b94f6dc78c3bfea598cb4dbdc4d9ebfd0229891c5ba86",
+      "members": [
+        {
+          "index": 839,
+          "seed": 0,
+          "member": "ideallatticedim838index839seed0.txt",
+          "sha256": "7cf6b0fd360a6e4a1185a83415c02929f46884fd7e13c1c91823afc6fda76225",
+          "disposition": "test",
+          "previously_pushed": false
+        },
+        {
+          "index": 1678,
+          "seed": 0,
+          "member": "ideallatticedim838index1678seed0.txt",
+          "sha256": "bd423c0c55b71491f8e4ea7ba5a81303b212bea3ae0002a983eb78d3964a4e28",
+          "disposition": "test",
+          "previously_pushed": false
+        }
+      ]
+    },
+    {
+      "rank": 864,
+      "source_url": "https://www.latticechallenge.org/ideallattice-challenge/download/ideallatticedim864.zip",
+      "zip_sha256": "98bf21cbfd0407aade50bf5081d74539607c38e0d3777e87400db3f1c969ee0b",
+      "members": [
+        {
+          "index": 949,
+          "seed": 0,
+          "member": "ideallatticedim864index949seed0.txt",
+          "sha256": "0bc67b15f7aba67dce86c916f7e1dce8a479328041495ecd1628fabf89c84acf",
+          "disposition": "test",
+          "previously_pushed": false
+        },
+        {
+          "index": 1235,
+          "seed": 0,
+          "member": "ideallatticedim864index1235seed0.txt",
+          "sha256": "fd59641aee52b6ebee1a253e61ebc92cc0accbc384c40a6ea225062f373197f6",
+          "disposition": "test",
+          "previously_pushed": false
+        },
+        {
+          "index": 1295,
+          "seed": 0,
+          "member": "ideallatticedim864index1295seed0.txt",
+          "sha256": "9f94822c01ebe300dd7c28ce9530250f32d3f6ea5facecd52689699b7c8bfb97",
+          "disposition": "test",
+          "previously_pushed": false
+        },
+        {
+          "index": 1299,
+          "seed": 0,
+          "member": "ideallatticedim864index1299seed0.txt",
+          "sha256": "49ae2ce8b992fa111a60d3502c94cbc16e96150f854bdc3110b9e4dfdcc4846c",
+          "disposition": "test",
+          "previously_pushed": false
+        },
+        {
+          "index": 1377,
+          "seed": 0,
+          "member": "ideallatticedim864index1377seed0.txt",
+          "sha256": "ebef13ee954e343e2375f90b54eb88391a32ed372a2453762c08446f70057c45",
+          "disposition": "test",
+          "previously_pushed": false
+        },
+        {
+          "index": 1443,
+          "seed": 0,
+          "member": "ideallatticedim864index1443seed0.txt",
+          "sha256": "67d529996eff3b6288ad306fc9f7dbba49a51a3818992cf38c5deddea001a443",
+          "disposition": "test",
+          "previously_pushed": false
+        },
+        {
+          "index": 1533,
+          "seed": 0,
+          "member": "ideallatticedim864index1533seed0.txt",
+          "sha256": "6b1bd2ba9167486b438fa0e167ee188dc7b7615c6220f9c362b6d89d949251a6",
+          "disposition": "test",
+          "previously_pushed": false
+        },
+        {
+          "index": 1635,
+          "seed": 0,
+          "member": "ideallatticedim864index1635seed0.txt",
+          "sha256": "fac3eb1a61e3601901932cb1eb4dde3b0800a625a6f8083ac4bc1ba310db427b",
+          "disposition": "test",
+          "previously_pushed": false
+        },
+        {
+          "index": 1665,
+          "seed": 0,
+          "member": "ideallatticedim864index1665seed0.txt",
+          "sha256": "967066a5b7769da17fbad097e94b5dcd6c37073169769296e18c1e2dfe720b55",
+          "disposition": "test",
+          "previously_pushed": false
+        },
+        {
+          "index": 1732,
+          "seed": 0,
+          "member": "ideallatticedim864index1732seed0.txt",
+          "sha256": "89fb5174efde3b76662ce791edcda2f31395a180d4dccd87e48158c7fd6b2f38",
+          "disposition": "test",
+          "previously_pushed": false
+        },
+        {
+          "index": 1744,
+          "seed": 0,
+          "member": "ideallatticedim864index1744seed0.txt",
+          "sha256": "f2eef699fd1457e82092bafe9602277676e046640174f9bb7350f1dbdbde859b",
+          "disposition": "test",
+          "previously_pushed": false
+        },
+        {
+          "index": 1755,
+          "seed": 0,
+          "member": "ideallatticedim864index1755seed0.txt",
+          "sha256": "8500c6d16f362af1fa028420b7f3edbce7df4aaecdf0fc5c0daee2821c3baf83",
+          "disposition": "test",
+          "previously_pushed": false
+        },
+        {
+          "index": 1898,
+          "seed": 0,
+          "member": "ideallatticedim864index1898seed0.txt",
+          "sha256": "20405a548d8c5fde92117b70498978c890515a88c43cb25be62ca7b71ee02c28",
+          "disposition": "test",
+          "previously_pushed": false
+        },
+        {
+          "index": 1924,
+          "seed": 0,
+          "member": "ideallatticedim864index1924seed0.txt",
+          "sha256": "728b27ed0c5c80d5cfef60116b1d7c9a24a4b473a849bad9c4c9df6b1667e3ae",
+          "disposition": "test",
+          "previously_pushed": false
+        },
+        {
+          "index": 1976,
+          "seed": 0,
+          "member": "ideallatticedim864index1976seed0.txt",
+          "sha256": "ca9775c7a799457a87bb0a1147ee3effd9a4da7035174b037a7551c019c0ae50",
+          "disposition": "test",
+          "previously_pushed": false
+        },
+        {
+          "index": 1995,
+          "seed": 0,
+          "member": "ideallatticedim864index1995seed0.txt",
+          "sha256": "f5f45c2f143a53c28c11f14529578f01f75af18d5998aa17b5af053029364b09",
+          "disposition": "test",
+          "previously_pushed": false
+        },
+        {
+          "index": 2044,
+          "seed": 0,
+          "member": "ideallatticedim864index2044seed0.txt",
+          "sha256": "f59213004315e102152e54b853d45f08e3b7a3ba7e6e7778d31044143c2e7a56",
+          "disposition": "test",
+          "previously_pushed": false
+        }
+      ]
+    },
+    {
+      "rank": 896,
+      "source_url": "https://www.latticechallenge.org/ideallattice-challenge/download/ideallatticedim896.zip",
+      "zip_sha256": "00545849cffc5b7463d9d4f6704045804961316968489e5259fa166ef75d598f",
+      "members": [
+        {
+          "index": 1347,
+          "seed": 0,
+          "member": "ideallatticedim896index1347seed0.txt",
+          "sha256": "3d59925b5054bab554e651a9995004992de1581746155443434ed39e1c041b81",
+          "disposition": "test",
+          "previously_pushed": false
+        },
+        {
+          "index": 1479,
+          "seed": 0,
+          "member": "ideallatticedim896index1479seed0.txt",
+          "sha256": "9bae238c9777c318be24239785deeed22f10ba8f698dee9c7048302d63753ad1",
+          "disposition": "test",
+          "previously_pushed": false
+        },
+        {
+          "index": 1695,
+          "seed": 0,
+          "member": "ideallatticedim896index1695seed0.txt",
+          "sha256": "787cb54c143afb9fa9b0ef5d280c05644a119751d79ad7302ef91b5741348057",
+          "disposition": "test",
+          "previously_pushed": false
+        },
+        {
+          "index": 1796,
+          "seed": 0,
+          "member": "ideallatticedim896index1796seed0.txt",
+          "sha256": "fe2d717e530c798268c5488337d2a8fdf7a48291f97068b42665ef79a7f621b9",
+          "disposition": "test",
+          "previously_pushed": false
+        },
+        {
+          "index": 1808,
+          "seed": 0,
+          "member": "ideallatticedim896index1808seed0.txt",
+          "sha256": "f66448700506b086b9ff6583787b8de11705604656e999e01efbcfff2c31f4b1",
+          "disposition": "test",
+          "previously_pushed": false
+        },
+        {
+          "index": 1856,
+          "seed": 0,
+          "member": "ideallatticedim896index1856seed0.txt",
+          "sha256": "f6ff9db871ee41dc64f46a36f29b256ab3de8898dadbfdb68bc780c3496b9fcb",
+          "disposition": "test",
+          "previously_pushed": false
+        },
+        {
+          "index": 1972,
+          "seed": 0,
+          "member": "ideallatticedim896index1972seed0.txt",
+          "sha256": "e1780da9516f253a197cf8ce50259facf73ebc842065cec9bdd294a7148102d4",
+          "disposition": "test",
+          "previously_pushed": false
+        }
+      ]
+    },
+    {
+      "rank": 924,
+      "source_url": "https://www.latticechallenge.org/ideallattice-challenge/download/ideallatticedim924.zip",
+      "zip_sha256": "fc61d84c5db4e0d34ec58612bfc7bec42767c68d521eeaa5d06461881b289818",
+      "members": [
+        {
+          "index": 989,
+          "seed": 0,
+          "member": "ideallatticedim924index989seed0.txt",
+          "sha256": "fdfa8ee69ed9d2bc52ae6b897432445021e65314a177272d69f410522a291792",
+          "disposition": "test",
+          "previously_pushed": false
+        },
+        {
+          "index": 1127,
+          "seed": 0,
+          "member": "ideallatticedim924index1127seed0.txt",
+          "sha256": "6674bfc1ca09109de278a7c019a71051ca474e2c0c4dcd45435556bbdc3a7336",
+          "disposition": "test",
+          "previously_pushed": false
+        },
+        {
+          "index": 1389,
+          "seed": 0,
+          "member": "ideallatticedim924index1389seed0.txt",
+          "sha256": "ebae1c9dca65bff7e396b33b79377239b55a2bb80872b2b8a1b4feeec1640d02",
+          "disposition": "test",
+          "previously_pushed": false
+        },
+        {
+          "index": 1852,
+          "seed": 0,
+          "member": "ideallatticedim924index1852seed0.txt",
+          "sha256": "4e8b26961dfc45499d8821324d839d9788a9560cbb502190485eab2ede51e49b",
+          "disposition": "test",
+          "previously_pushed": false
+        },
+        {
+          "index": 1978,
+          "seed": 0,
+          "member": "ideallatticedim924index1978seed0.txt",
+          "sha256": "7048693038ed2dff3b5199969a8575da60d971485467b0525c79bb629eb93870",
+          "disposition": "test",
+          "previously_pushed": false
+        }
+      ]
+    },
+    {
+      "rank": 952,
+      "source_url": "https://www.latticechallenge.org/ideallattice-challenge/download/ideallatticedim952.zip",
+      "zip_sha256": "572260157df22e36a6d998d68731527e28ad90a88f60cb47dae4b87805eaefce",
+      "members": [
+        {
+          "index": 953,
+          "seed": 0,
+          "member": "ideallatticedim952index953seed0.txt",
+          "sha256": "5e2aae9a925ba97199b14e902a428b74b2ef21ba3d88db0e5ccef4663ae9d113",
+          "disposition": "test",
+          "previously_pushed": false
+        },
+        {
+          "index": 1195,
+          "seed": 0,
+          "member": "ideallatticedim952index1195seed0.txt",
+          "sha256": "cd0451644147a1b74974d1877e673f6d572b845e2a478b6b268d62f7a8e820f7",
+          "disposition": "test",
+          "previously_pushed": false
+        },
+        {
+          "index": 1906,
+          "seed": 0,
+          "member": "ideallatticedim952index1906seed0.txt",
+          "sha256": "e76113782de16797771f8ead0bc87967ab1567837f4d30bc189fab98580d6dc4",
+          "disposition": "test",
+          "previously_pushed": false
+        },
+        {
+          "index": 1912,
+          "seed": 0,
+          "member": "ideallatticedim952index1912seed0.txt",
+          "sha256": "e0b94aa154d096f1b3736aa9b7037a0d2a00f48e0a95c6019725c2ab675a7964",
+          "disposition": "test",
+          "previously_pushed": false
+        }
+      ]
+    },
+    {
+      "rank": 984,
+      "source_url": "https://www.latticechallenge.org/ideallattice-challenge/download/ideallatticedim984.zip",
+      "zip_sha256": "6b0c6eb614a224f76ec367cab851db4cd3b2ed6ec311986a989fe358085dae5d",
+      "members": [
+        {
+          "index": 1079,
+          "seed": 0,
+          "member": "ideallatticedim984index1079seed0.txt",
+          "sha256": "120150b643e9c8e849f0502ba9922a090f65904f1e875456ce53dfe24592a0e8",
+          "disposition": "test",
+          "previously_pushed": false
+        },
+        {
+          "index": 1743,
+          "seed": 0,
+          "member": "ideallatticedim984index1743seed0.txt",
+          "sha256": "2c4043b631832fe41df36bc122192fbb962f9fc503a9d74c5c5800ed9a430e1f",
+          "disposition": "test",
+          "previously_pushed": false
+        }
+      ]
+    },
+    {
+      "rank": 1012,
+      "source_url": "https://www.latticechallenge.org/ideallattice-challenge/download/ideallatticedim1012.zip",
+      "zip_sha256": "e48919d6a97ae78140deec435d1a3436cff6188e15e7735b67589e4ae1cea257",
+      "members": [
+        {
+          "index": 1013,
+          "seed": 0,
+          "member": "ideallatticedim1012index1013seed0.txt",
+          "sha256": "82a4a57bd0292faa12ab2488280211925caa4996605a878589633b5c3f8b5d41",
+          "disposition": "test",
+          "previously_pushed": false
+        },
+        {
+          "index": 1081,
+          "seed": 0,
+          "member": "ideallatticedim1012index1081seed0.txt",
+          "sha256": "741d08eaecd3277e44c8ffd9cc293244d99596f3dec38b2ee26104852e9f4a28",
+          "disposition": "test",
+          "previously_pushed": false
+        },
+        {
+          "index": 1587,
+          "seed": 0,
+          "member": "ideallatticedim1012index1587seed0.txt",
+          "sha256": "5ed07d848c6fdfae7844a5b4769875eb67be5bf2ea2acc0a6fc612b899059e27",
+          "disposition": "test",
+          "previously_pushed": false
+        },
+        {
+          "index": 2026,
+          "seed": 0,
+          "member": "ideallatticedim1012index2026seed0.txt",
+          "sha256": "726805f6cb16aaba23ae4a819daff03f4db1d5e64599b2cf09fbbdaa66510cc7",
+          "disposition": "test",
+          "previously_pushed": false
+        }
+      ]
+    }
+  ],
+  "archive_count": 30,
+  "member_count": 186,
+  "new_fixtures": 168,
+  "reused_fixtures": 18,
+  "manifest_sha256": "5480b1ef52588e4f4e4de052f4f46c027f18e5ddfc123079b7a99dc25eb07e19"
+}

@@ -1,0 +1,19 @@
+{
+  "rank": 78,
+  "index": 79,
+  "seed": 21,
+  "hnf": "54a9b8bc3f2edb1f2b3aea8e39c56215864d3d12e3b9e97abd3fa390c8ce2804",
+  "band": [
+    5642069,
+    5655712
+  ],
+  "basis_sha": "6db04163891ec89b101edd255dcc901beb4c249aec08d6d61696d34cc82bedf6",
+  "prep_receipt_sha": "439b1c048a7173bec64ae30474505a99694cd35d9fb36a49e5f93c8bac182629",
+  "orbit_bank_heading": 6162,
+  "distinct_pair_searches": 37964082,
+  "accepted_labels": 0,
+  "closest": null,
+  "clock_cpu": 0.36121200000000003,
+  "wall": 0.7475822921842337,
+  "source_sha": "36c3550e9e5e8e1dab4d71f1110e4ee02d5e1271206b08b5b4a1190602068527"
+}

@@ -1,0 +1,8364 @@
+{
+  "atoms": [
+    {
+      "kind": "single-node",
+      "cursor": [],
+      "remaining": 4187564122570752,
+      "signed": false,
+      "proxy": 1.0
+    },
+    {
+      "kind": "single-node",
+      "cursor": [
+        0
+      ],
+      "remaining": 4187564122570752,
+      "signed": false,
+      "proxy": 1.0
+    },
+    {
+      "kind": "single-node",
+      "cursor": [
+        0,
+        0
+      ],
+      "remaining": 4187564122570752,
+      "signed": false,
+      "proxy": 1.0
+    },
+    {
+      "kind": "single-node",
+      "cursor": [
+        0,
+        0,
+        0
+      ],
+      "remaining": 4187564122570752,
+      "signed": false,
+      "proxy": 1.0
+    },
+    {
+      "kind": "single-node",
+      "cursor": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "remaining": 4187564122570752,
+      "signed": false,
+      "proxy": 1.0
+    },
+    {
+      "kind": "single-node",
+      "cursor": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "remaining": 4187564122570752,
+      "signed": false,
+      "proxy": 1.0
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "remaining": 4187564122570752,
+      "signed": false,
+      "proxy": 865376446.8633481
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "remaining": 3958897916248064,
+      "signed": true,
+      "proxy": 897832219.6932887
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      "remaining": 3272899297280000,
+      "signed": true,
+      "proxy": 109177748.59163241
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        3
+      ],
+      "remaining": 2129568265666560,
+      "signed": true,
+      "proxy": 1730135.2016941104
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        4
+      ],
+      "remaining": 528904821407744,
+      "signed": true,
+      "proxy": 282.1952021070636
+    },
+    {
+      "kind": "single-node",
+      "cursor": [
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "remaining": 3958370709012480,
+      "signed": true,
+      "proxy": 1.0
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        -1
+      ],
+      "remaining": 3907166969913848,
+      "signed": true,
+      "proxy": 771681168.7171144
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "remaining": 3894913006952952,
+      "signed": true,
+      "proxy": 744372042.7609541
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      "remaining": 3425326631346680,
+      "signed": true,
+      "proxy": 177848945.67852187
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        2
+      ],
+      "remaining": 2498407843095032,
+      "signed": true,
+      "proxy": 7352509.922494523
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        3
+      ],
+      "remaining": 1114156642198008,
+      "signed": true,
+      "proxy": 13385.736706506388
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        -2
+      ],
+      "remaining": 3462088520229368,
+      "signed": true,
+      "proxy": 199698233.74295115
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        -3
+      ],
+      "remaining": 2559677657899512,
+      "signed": true,
+      "proxy": 9243049.053086374
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        -4
+      ],
+      "remaining": 1199934382924280,
+      "signed": true,
+      "proxy": 21639.26445395613
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      "remaining": 3270790468337664,
+      "signed": true,
+      "proxy": 218800510.29281467
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        0,
+        0,
+        0,
+        3
+      ],
+      "remaining": 2124823400546304,
+      "signed": true,
+      "proxy": 3032768.0328430412
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        0,
+        0,
+        0,
+        4
+      ],
+      "remaining": 520469505638400,
+      "signed": true,
+      "proxy": 340.6707048671381
+    },
+    {
+      "kind": "single-node",
+      "cursor": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "remaining": 3968303894626304,
+      "signed": true,
+      "proxy": 1.0
+    },
+    {
+      "kind": "single-node",
+      "cursor": [
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "remaining": 3943833674937707,
+      "signed": true,
+      "proxy": 1.0
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "remaining": 3924879981123235,
+      "signed": true,
+      "proxy": 812845944.5743111
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      "remaining": 3827881071580835,
+      "signed": true,
+      "proxy": 610521661.620264
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        2
+      ],
+      "remaining": 3273549749393059,
+      "signed": true,
+      "proxy": 109408213.18508554
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        3
+      ],
+      "remaining": 2261886014559907,
+      "signed": true,
+      "proxy": 2949917.9593202854
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        4
+      ],
+      "remaining": 792889867081379,
+      "signed": true,
+      "proxy": 1864.8040700117017
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        -1
+      ],
+      "remaining": 3564546478020259,
+      "signed": true,
+      "proxy": 274840820.725971
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        -2
+      ],
+      "remaining": 2746880562271907,
+      "signed": true,
+      "proxy": 18266881.755747754
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        -3
+      ],
+      "remaining": 1471882233878179,
+      "signed": true,
+      "proxy": 89672.16044652234
+    },
+    {
+      "kind": "single-node",
+      "cursor": [
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      "remaining": 3864418940515691,
+      "signed": true,
+      "proxy": 1.0
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      "remaining": 3851369143671883,
+      "signed": true,
+      "proxy": 654578993.8100259
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      "remaining": 3513450064845899,
+      "signed": true,
+      "proxy": 234524484.8142908
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        2
+      ],
+      "remaining": 2718198573374539,
+      "signed": true,
+      "proxy": 16484171.426038839
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        3
+      ],
+      "remaining": 1465614669257803,
+      "signed": true,
+      "proxy": 86916.36061104572
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        -1
+      ],
+      "remaining": 3731955809852491,
+      "signed": true,
+      "proxy": 458168332.5094097
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        -2
+      ],
+      "remaining": 3155210063387723,
+      "signed": true,
+      "proxy": 74259034.53506513
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        -3
+      ],
+      "remaining": 2121131904277579,
+      "signed": true,
+      "proxy": 1671266.3195767337
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        -4
+      ],
+      "remaining": 629721332522059,
+      "signed": true,
+      "proxy": 601.2305959349205
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        0,
+        0,
+        1,
+        2
+      ],
+      "remaining": 3326617378977131,
+      "signed": true,
+      "proxy": 263271264.35358006
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        0,
+        0,
+        1,
+        3
+      ],
+      "remaining": 2330428990322027,
+      "signed": true,
+      "proxy": 7085056.598936626
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        0,
+        0,
+        1,
+        4
+      ],
+      "remaining": 875853774550379,
+      "signed": true,
+      "proxy": 4562.647870078676
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        0,
+        0,
+        1,
+        -1
+      ],
+      "remaining": 3564861582243179,
+      "signed": true,
+      "proxy": 568905973.3583437
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        0,
+        0,
+        1,
+        -2
+      ],
+      "remaining": 2727502662432107,
+      "signed": true,
+      "proxy": 32667217.00996955
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        0,
+        0,
+        1,
+        -3
+      ],
+      "remaining": 1431756915504491,
+      "signed": true,
+      "proxy": 117901.34441378582
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        0,
+        0,
+        2
+      ],
+      "remaining": 3310523210792960,
+      "signed": true,
+      "proxy": 498366635.5213387
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        0,
+        0,
+        3
+      ],
+      "remaining": 2214222071070720,
+      "signed": true,
+      "proxy": 7843206.04231915
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        0,
+        0,
+        4
+      ],
+      "remaining": 679400475459584,
+      "signed": true,
+      "proxy": 1540.987849115576
+    },
+    {
+      "kind": "single-node",
+      "cursor": [
+        0,
+        0,
+        1
+      ],
+      "remaining": 3969460314570752,
+      "signed": true,
+      "proxy": 1.0
+    },
+    {
+      "kind": "single-node",
+      "cursor": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "remaining": 3922063963415302,
+      "signed": true,
+      "proxy": 1.0
+    },
+    {
+      "kind": "single-node",
+      "cursor": [
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "remaining": 3922063960000054,
+      "signed": true,
+      "proxy": 1.0
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "remaining": 3921942566336004,
+      "signed": true,
+      "proxy": 805877948.2274115
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      "remaining": 3703813651625476,
+      "signed": true,
+      "proxy": 420832580.34552246
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        2
+      ],
+      "remaining": 3028352324269572,
+      "signed": true,
+      "proxy": 48575856.153855674
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        3
+      ],
+      "remaining": 1895558584268292,
+      "signed": true,
+      "proxy": 643423.4553030728
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        4
+      ],
+      "remaining": 305432431621636,
+      "signed": true,
+      "proxy": 43.31017470005857
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        -1
+      ],
+      "remaining": 3682739068401156,
+      "signed": true,
+      "proxy": 394786237.2878972
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        -2
+      ],
+      "remaining": 2986203157820932,
+      "signed": true,
+      "proxy": 42095719.17427042
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        -3
+      ],
+      "remaining": 1832334834595332,
+      "signed": true,
+      "proxy": 487130.6927642126
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        -4
+      ],
+      "remaining": 221134098724356,
+      "signed": true,
+      "proxy": 19.573204498789515
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      "remaining": 3692814591018550,
+      "signed": true,
+      "proxy": 850260302.4512177
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        0,
+        1,
+        0,
+        2
+      ],
+      "remaining": 3005178394920502,
+      "signed": true,
+      "proxy": 88458425.07366262
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        0,
+        1,
+        0,
+        3
+      ],
+      "remaining": 1859155371705910,
+      "signed": true,
+      "proxy": 945054.2125550356
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        0,
+        1,
+        0,
+        4
+      ],
+      "remaining": 254745521374774,
+      "signed": true,
+      "proxy": 31.869945753057213
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        0,
+        1,
+        0,
+        -1
+      ],
+      "remaining": 3692926501865014,
+      "signed": true,
+      "proxy": 850556213.8951533
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        0,
+        1,
+        0,
+        -2
+      ],
+      "remaining": 3005402216613430,
+      "signed": true,
+      "proxy": 88527598.58713408
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        0,
+        1,
+        0,
+        -3
+      ],
+      "remaining": 1859491104245302,
+      "signed": true,
+      "proxy": 946500.0272268162
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        0,
+        1,
+        0,
+        -4
+      ],
+      "remaining": 255193164760630,
+      "signed": true,
+      "proxy": 32.010505280804985
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "remaining": 3498920094556934,
+      "signed": true,
+      "proxy": 935228258.6232537
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        0,
+        1,
+        2
+      ],
+      "remaining": 2637255769809670,
+      "signed": true,
+      "proxy": 43652277.39600222
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        0,
+        1,
+        3
+      ],
+      "remaining": 1337070989173510,
+      "signed": true,
+      "proxy": 110525.62598819497
+    },
+    {
+      "kind": "single-node",
+      "cursor": [
+        0,
+        0,
+        1,
+        -1
+      ],
+      "remaining": 3906687376384774,
+      "signed": true,
+      "proxy": 1.0
+    },
+    {
+      "kind": "single-node",
+      "cursor": [
+        0,
+        0,
+        1,
+        -1,
+        0
+      ],
+      "remaining": 3882198869750761,
+      "signed": true,
+      "proxy": 1.0
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        0,
+        1,
+        -1,
+        0,
+        0
+      ],
+      "remaining": 3866157498369319,
+      "signed": true,
+      "proxy": 683851465.2505422
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        0,
+        1,
+        -1,
+        0,
+        1
+      ],
+      "remaining": 3516361286878503,
+      "signed": true,
+      "proxy": 236661864.67847565
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        0,
+        1,
+        -1,
+        0,
+        2
+      ],
+      "remaining": 2709232662742311,
+      "signed": true,
+      "proxy": 15961487.950475834
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        0,
+        1,
+        -1,
+        0,
+        3
+      ],
+      "remaining": 1444771625960743,
+      "signed": true,
+      "proxy": 78308.35388264457
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        0,
+        1,
+        -1,
+        0,
+        -1
+      ],
+      "remaining": 3758621297214759,
+      "signed": true,
+      "proxy": 496433005.47413003
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        0,
+        1,
+        -1,
+        0,
+        -2
+      ],
+      "remaining": 3193752683414823,
+      "signed": true,
+      "proxy": 84322009.87475492
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        0,
+        1,
+        -1,
+        0,
+        -3
+      ],
+      "remaining": 2171551656969511,
+      "signed": true,
+      "proxy": 2053175.8815817728
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        0,
+        1,
+        -1,
+        0,
+        -4
+      ],
+      "remaining": 692018217878823,
+      "signed": true,
+      "proxy": 937.827460919758
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        0,
+        1,
+        -1,
+        1
+      ],
+      "remaining": 3503170821633001,
+      "signed": true,
+      "proxy": 467341123.33767503
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        0,
+        1,
+        -1,
+        2
+      ],
+      "remaining": 2665755946398697,
+      "signed": true,
+      "proxy": 25977791.157135993
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        0,
+        1,
+        -1,
+        3
+      ],
+      "remaining": 1369954244047849,
+      "signed": true,
+      "proxy": 85055.10616091605
+    },
+    {
+      "kind": "single-node",
+      "cursor": [
+        0,
+        0,
+        1,
+        -1,
+        -1
+      ],
+      "remaining": 3802840090751977,
+      "signed": true,
+      "proxy": 1.0
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        0,
+        1,
+        -1,
+        -1,
+        0
+      ],
+      "remaining": 3787151629774759,
+      "signed": true,
+      "proxy": 540729350.6566595
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        0,
+        1,
+        -1,
+        -1,
+        1
+      ],
+      "remaining": 3678275587567527,
+      "signed": true,
+      "proxy": 389469912.0971247
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        0,
+        1,
+        -1,
+        -1,
+        2
+      ],
+      "remaining": 3112067132714919,
+      "signed": true,
+      "proxy": 64346833.61754795
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        0,
+        1,
+        -1,
+        -1,
+        3
+      ],
+      "remaining": 2088526265216935,
+      "signed": true,
+      "proxy": 1460949.499571341
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        0,
+        1,
+        -1,
+        -1,
+        4
+      ],
+      "remaining": 607652985073575,
+      "signed": true,
+      "proxy": 511.5627993965176
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        0,
+        1,
+        -1,
+        -1,
+        -1
+      ],
+      "remaining": 3438695259336615,
+      "signed": true,
+      "proxy": 185517965.9892658
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        0,
+        1,
+        -1,
+        -1,
+        -2
+      ],
+      "remaining": 2632906476253095,
+      "signed": true,
+      "proxy": 12103374.769226601
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        0,
+        1,
+        -1,
+        -1,
+        -3
+      ],
+      "remaining": 1369785280524199,
+      "signed": true,
+      "proxy": 53466.074733407666
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        0,
+        1,
+        -1,
+        -2
+      ],
+      "remaining": 3265094484636649,
+      "signed": true,
+      "proxy": 214687339.22369257
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        0,
+        1,
+        -1,
+        -3
+      ],
+      "remaining": 2268962051404777,
+      "signed": true,
+      "proxy": 5522349.548979427
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        0,
+        1,
+        -1,
+        -4
+      ],
+      "remaining": 814442791056361,
+      "signed": true,
+      "proxy": 3021.317329341822
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        0,
+        1,
+        -2
+      ],
+      "remaining": 3452790333465350,
+      "signed": true,
+      "proxy": 803119622.1353616
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        0,
+        1,
+        -3
+      ],
+      "remaining": 2560372834657030,
+      "signed": true,
+      "proxy": 32347546.869302746
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        0,
+        1,
+        -4
+      ],
+      "remaining": 1229434879959814,
+      "signed": true,
+      "proxy": 59706.04483774446
+    },
+    {
+      "kind": "single-node",
+      "cursor": [
+        0,
+        0,
+        2
+      ],
+      "remaining": 3315148890570752,
+      "signed": true,
+      "proxy": 1.0
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        0,
+        2,
+        -1
+      ],
+      "remaining": 3314070539832344,
+      "signed": true,
+      "proxy": 504402982.7252714
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        0,
+        2,
+        0
+      ],
+      "remaining": 3125563485948952,
+      "signed": true,
+      "proxy": 263230689.62802404
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        0,
+        2,
+        1
+      ],
+      "remaining": 2498535976176664,
+      "signed": true,
+      "proxy": 25323926.124461994
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        0,
+        2,
+        2
+      ],
+      "remaining": 1432988010515480,
+      "signed": true,
+      "proxy": 187356.7379753922
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        0,
+        2,
+        -2
+      ],
+      "remaining": 3064057137826840,
+      "signed": true,
+      "proxy": 211873904.29041368
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        0,
+        2,
+        -3
+      ],
+      "remaining": 2375523279932440,
+      "signed": true,
+      "proxy": 15400209.378637705
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        0,
+        2,
+        -4
+      ],
+      "remaining": 1248468966149144,
+      "signed": true,
+      "proxy": 66703.25884598953
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        0,
+        3
+      ],
+      "remaining": 2224629850570752,
+      "signed": true,
+      "proxy": 14709951.095170392
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        0,
+        4
+      ],
+      "remaining": 697903194570752,
+      "signed": true,
+      "proxy": 2374.264961803661
+    },
+    {
+      "kind": "single-node",
+      "cursor": [
+        0,
+        1
+      ],
+      "remaining": 3991537520214016,
+      "signed": true,
+      "proxy": 1.0
+    },
+    {
+      "kind": "single-node",
+      "cursor": [
+        0,
+        1,
+        0
+      ],
+      "remaining": 3959186938964016,
+      "signed": true,
+      "proxy": 1.0
+    },
+    {
+      "kind": "single-node",
+      "cursor": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "remaining": 3931969461884966,
+      "signed": true,
+      "proxy": 1.0
+    },
+    {
+      "kind": "single-node",
+      "cursor": [
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "remaining": 3924231269596193,
+      "signed": true,
+      "proxy": 1.0
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "remaining": 3896922518561281,
+      "signed": true,
+      "proxy": 748786510.5993273
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "remaining": 3510210894733825,
+      "signed": true,
+      "proxy": 232167869.67730004
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        2
+      ],
+      "remaining": 2666166858260993,
+      "signed": true,
+      "proxy": 13661613.703684872
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        3
+      ],
+      "remaining": 1364790409142785,
+      "signed": true,
+      "proxy": 52105.047542206645
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        -1
+      ],
+      "remaining": 3826301729743361,
+      "signed": true,
+      "proxy": 607662732.2644093
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        -2
+      ],
+      "remaining": 3298348528280065,
+      "signed": true,
+      "proxy": 118546871.97370021
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        -3
+      ],
+      "remaining": 2313062914171393,
+      "signed": true,
+      "proxy": 3609673.650655761
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        -4
+      ],
+      "remaining": 870444887417345,
+      "signed": true,
+      "proxy": 3086.7116659163253
+    },
+    {
+      "kind": "single-node",
+      "cursor": [
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      "remaining": 3779264756857889,
+      "signed": true,
+      "proxy": 1.0
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        1,
+        0,
+        0,
+        1,
+        -1
+      ],
+      "remaining": 3775540238032601,
+      "signed": true,
+      "proxy": 522266171.6236268
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "remaining": 3605240857566937,
+      "signed": true,
+      "proxy": 311571162.700695
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      "remaining": 2977609064455897,
+      "signed": true,
+      "proxy": 40878972.379913434
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        1,
+        0,
+        0,
+        1,
+        2
+      ],
+      "remaining": 1892644858699481,
+      "signed": true,
+      "proxy": 635293.9376273403
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        1,
+        0,
+        0,
+        1,
+        3
+      ],
+      "remaining": 350348240297689,
+      "signed": true,
+      "proxy": 64.72428831391005
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        1,
+        0,
+        0,
+        1,
+        -2
+      ],
+      "remaining": 3488507205852889,
+      "signed": true,
+      "proxy": 216947944.77447262
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        1,
+        0,
+        0,
+        1,
+        -3
+      ],
+      "remaining": 2744141761027801,
+      "signed": true,
+      "proxy": 18089098.418424524
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        1,
+        0,
+        0,
+        1,
+        -4
+      ],
+      "remaining": 1542443903557337,
+      "signed": true,
+      "proxy": 126851.83713952804
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        1,
+        0,
+        0,
+        2
+      ],
+      "remaining": 3175911417003041,
+      "signed": true,
+      "proxy": 159107622.1499977
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        1,
+        0,
+        0,
+        3
+      ],
+      "remaining": 2114171250031649,
+      "signed": true,
+      "proxy": 2898835.8832411165
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        1,
+        0,
+        0,
+        4
+      ],
+      "remaining": 594044255943713,
+      "signed": true,
+      "proxy": 610.2852772525691
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        1,
+        0,
+        0,
+        -1
+      ],
+      "remaining": 3610810955217953,
+      "signed": true,
+      "proxy": 657827245.0124958
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        1,
+        0,
+        0,
+        -2
+      ],
+      "remaining": 2839003813723169,
+      "signed": true,
+      "proxy": 49053195.81280676
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        1,
+        0,
+        0,
+        -3
+      ],
+      "remaining": 1608809845111841,
+      "signed": true,
+      "proxy": 289198.13918136363
+    },
+    {
+      "kind": "single-node",
+      "cursor": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "remaining": 3867211146270758,
+      "signed": true,
+      "proxy": 1.0
+    },
+    {
+      "kind": "single-node",
+      "cursor": [
+        0,
+        1,
+        0,
+        1,
+        1
+      ],
+      "remaining": 3812293616905958,
+      "signed": true,
+      "proxy": 1.0
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        1,
+        0,
+        1,
+        1,
+        -1
+      ],
+      "remaining": 3772811429805286,
+      "signed": true,
+      "proxy": 518014926.55245423
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      "remaining": 3734179346119910,
+      "signed": true,
+      "proxy": 461248724.7894378
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        1,
+        0,
+        1,
+        1,
+        1
+      ],
+      "remaining": 3238214849789158,
+      "signed": true,
+      "proxy": 97533615.76958212
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        1,
+        0,
+        1,
+        1,
+        2
+      ],
+      "remaining": 2284917940813030,
+      "signed": true,
+      "proxy": 3231404.917046455
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        1,
+        0,
+        1,
+        1,
+        3
+      ],
+      "remaining": 874288619191526,
+      "signed": true,
+      "proxy": 3163.159450014137
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        1,
+        0,
+        1,
+        1,
+        -2
+      ],
+      "remaining": 3354111100845286,
+      "signed": true,
+      "proxy": 141809707.05686867
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        1,
+        0,
+        1,
+        1,
+        -3
+      ],
+      "remaining": 2478078359239910,
+      "signed": true,
+      "proxy": 6810336.461153601
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        1,
+        0,
+        1,
+        1,
+        -4
+      ],
+      "remaining": 1144713204989158,
+      "signed": true,
+      "proxy": 15914.646805359032
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        1,
+        0,
+        1,
+        2
+      ],
+      "remaining": 3358718956187366,
+      "signed": true,
+      "proxy": 292593913.1031349
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        1,
+        0,
+        1,
+        3
+      ],
+      "remaining": 2446757468352230,
+      "signed": true,
+      "proxy": 11243746.10576995
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        1,
+        0,
+        1,
+        4
+      ],
+      "remaining": 1076409153400550,
+      "signed": true,
+      "proxy": 16138.004782582062
+    },
+    {
+      "kind": "single-node",
+      "cursor": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "remaining": 3807481450508006,
+      "signed": true,
+      "proxy": 1.0
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      "remaining": 3806720728947806,
+      "signed": true,
+      "proxy": 573257825.56305
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "remaining": 3551676401900638,
+      "signed": true,
+      "proxy": 264107413.26262692
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        2
+      ],
+      "remaining": 2839299662208094,
+      "signed": true,
+      "proxy": 25331273.273782615
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        3
+      ],
+      "remaining": 1669590509870174,
+      "signed": true,
+      "proxy": 232310.28227976826
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        4
+      ],
+      "remaining": 42548944886878,
+      "signed": true,
+      "proxy": 2.6853261975649616
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        -1
+      ],
+      "remaining": 3604432643349598,
+      "signed": true,
+      "proxy": 310798325.34484684
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        -2
+      ],
+      "remaining": 2944812145106014,
+      "signed": true,
+      "proxy": 36534445.479105674
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        -3
+      ],
+      "remaining": 1827859234217054,
+      "signed": true,
+      "proxy": 477537.4480738485
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        -4
+      ],
+      "remaining": 253573910682718,
+      "signed": true,
+      "proxy": 26.74756009981059
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        1,
+        0,
+        1,
+        -1
+      ],
+      "remaining": 3344282456993510,
+      "signed": true,
+      "proxy": 279043143.00651723
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        1,
+        0,
+        1,
+        -2
+      ],
+      "remaining": 2422696636362470,
+      "signed": true,
+      "proxy": 10229805.953406703
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        1,
+        0,
+        1,
+        -3
+      ],
+      "remaining": 1042723988614886,
+      "signed": true,
+      "proxy": 13158.972124668728
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        1,
+        0,
+        2
+      ],
+      "remaining": 3363932374767654,
+      "signed": true,
+      "proxy": 596946591.4130166
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        1,
+        0,
+        3
+      ],
+      "remaining": 2422133147375654,
+      "signed": true,
+      "proxy": 18625127.86542558
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        1,
+        0,
+        4
+      ],
+      "remaining": 1041813464094758,
+      "signed": true,
+      "proxy": 19072.92527792245
+    },
+    {
+      "kind": "single-node",
+      "cursor": [
+        0,
+        1,
+        0,
+        -1
+      ],
+      "remaining": 3558207321610278,
+      "signed": true,
+      "proxy": 1.0
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        1,
+        0,
+        -1,
+        0
+      ],
+      "remaining": 3553520193418290,
+      "signed": true,
+      "proxy": 548785033.9625413
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        1,
+        0,
+        -1,
+        1
+      ],
+      "remaining": 3258775001543730,
+      "signed": true,
+      "proxy": 210209757.08218512
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        1,
+        0,
+        -1,
+        2
+      ],
+      "remaining": 2505642982552626,
+      "signed": true,
+      "proxy": 14139168.786375564
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        1,
+        0,
+        -1,
+        3
+      ],
+      "remaining": 1294124136444978,
+      "signed": true,
+      "proxy": 56389.48188334249
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        1,
+        0,
+        -1,
+        -1
+      ],
+      "remaining": 3389878558176306,
+      "signed": true,
+      "proxy": 324000319.3260554
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        1,
+        0,
+        -1,
+        -2
+      ],
+      "remaining": 2767850095817778,
+      "signed": true,
+      "proxy": 37884145.3539214
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        1,
+        0,
+        -1,
+        -3
+      ],
+      "remaining": 1687434806342706,
+      "signed": true,
+      "proxy": 423668.32779476285
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        1,
+        0,
+        -1,
+        -4
+      ],
+      "remaining": 148632689751090,
+      "signed": true,
+      "proxy": 10.640099303321362
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        1,
+        0,
+        -2
+      ],
+      "remaining": 2745924725446694,
+      "signed": true,
+      "proxy": 66124223.54826556
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        1,
+        0,
+        -3
+      ],
+      "remaining": 1495121673394214,
+      "signed": true,
+      "proxy": 261166.68909562624
+    },
+    {
+      "kind": "single-node",
+      "cursor": [
+        0,
+        1,
+        1
+      ],
+      "remaining": 3573085690964016,
+      "signed": true,
+      "proxy": 1.0
+    },
+    {
+      "kind": "single-node",
+      "cursor": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "remaining": 3570305256111816,
+      "signed": true,
+      "proxy": 1.0
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      "remaining": 3562577342011899,
+      "signed": true,
+      "proxy": 564797940.3433294
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        1,
+        1,
+        0,
+        1
+      ],
+      "remaining": 3417554873850363,
+      "signed": true,
+      "proxy": 354554748.38574195
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        1,
+        1,
+        0,
+        2
+      ],
+      "remaining": 2814145578572283,
+      "signed": true,
+      "proxy": 44838011.71106542
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        1,
+        1,
+        0,
+        3
+      ],
+      "remaining": 1752349456177659,
+      "signed": true,
+      "proxy": 576602.6894889586
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        1,
+        1,
+        0,
+        4
+      ],
+      "remaining": 232166506666491,
+      "signed": true,
+      "proxy": 25.47048934108565
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        1,
+        1,
+        0,
+        -1
+      ],
+      "remaining": 3249212983056891,
+      "signed": true,
+      "proxy": 203602718.1964484
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        1,
+        1,
+        0,
+        -2
+      ],
+      "remaining": 2477461796985339,
+      "signed": true,
+      "proxy": 12675449.419806065
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        1,
+        1,
+        0,
+        -3
+      ],
+      "remaining": 1247323783797243,
+      "signed": true,
+      "proxy": 43492.495878330636
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "remaining": 3301663299583688,
+      "signed": true,
+      "proxy": 483588071.086422
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        1,
+        1,
+        2
+      ],
+      "remaining": 2594500887166664,
+      "signed": true,
+      "proxy": 36973578.96859249
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        1,
+        1,
+        3
+      ],
+      "remaining": 1448818018860744,
+      "signed": true,
+      "proxy": 204044.62990592502
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        1,
+        1,
+        -1
+      ],
+      "remaining": 3400426756751048,
+      "signed": true,
+      "proxy": 674662440.152751
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        1,
+        1,
+        -2
+      ],
+      "remaining": 2792027801501384,
+      "signed": true,
+      "proxy": 78640749.04643263
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        1,
+        1,
+        -3
+      ],
+      "remaining": 1745108390362824,
+      "signed": true,
+      "proxy": 927619.1266971997
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        1,
+        1,
+        -4
+      ],
+      "remaining": 259668523335368,
+      "signed": true,
+      "proxy": 38.66250996861273
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        1,
+        2
+      ],
+      "remaining": 2750776826964016,
+      "signed": true,
+      "proxy": 128517169.75547375
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        1,
+        3
+      ],
+      "remaining": 1492260346964016,
+      "signed": true,
+      "proxy": 412831.776942209
+    },
+    {
+      "kind": "single-node",
+      "cursor": [
+        0,
+        1,
+        -1
+      ],
+      "remaining": 3909080570964016,
+      "signed": true,
+      "proxy": 1.0
+    },
+    {
+      "kind": "single-node",
+      "cursor": [
+        0,
+        1,
+        -1,
+        1
+      ],
+      "remaining": 3901758674646928,
+      "signed": true,
+      "proxy": 1.0
+    },
+    {
+      "kind": "single-node",
+      "cursor": [
+        0,
+        1,
+        -1,
+        1,
+        1
+      ],
+      "remaining": 3846868532155840,
+      "signed": true,
+      "proxy": 1.0
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        1,
+        -1,
+        1,
+        1,
+        -1
+      ],
+      "remaining": 3811643484185038,
+      "signed": true,
+      "proxy": 581728763.2737176
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        1,
+        -1,
+        1,
+        1,
+        0
+      ],
+      "remaining": 3762474108887502,
+      "signed": true,
+      "proxy": 502206704.80372095
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        1,
+        -1,
+        1,
+        1,
+        1
+      ],
+      "remaining": 3255972320944590,
+      "signed": true,
+      "proxy": 103339571.73777261
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        1,
+        -1,
+        1,
+        1,
+        2
+      ],
+      "remaining": 2292138120356302,
+      "signed": true,
+      "proxy": 3324720.457452224
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        1,
+        -1,
+        1,
+        1,
+        3
+      ],
+      "remaining": 870971507122638,
+      "signed": true,
+      "proxy": 3097.083892610731
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        1,
+        -1,
+        1,
+        1,
+        -2
+      ],
+      "remaining": 3403480446837198,
+      "signed": true,
+      "proxy": 165960321.0998282
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        1,
+        -1,
+        1,
+        1,
+        -3
+      ],
+      "remaining": 2537984996843982,
+      "signed": true,
+      "proxy": 8526669.567927156
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        1,
+        -1,
+        1,
+        1,
+        -4
+      ],
+      "remaining": 1215157134205390,
+      "signed": true,
+      "proxy": 23523.941048536093
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        1,
+        -1,
+        1,
+        2
+      ],
+      "remaining": 3393349826860480,
+      "signed": true,
+      "proxy": 327690709.2901494
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        1,
+        -1,
+        1,
+        3
+      ],
+      "remaining": 2481444294448576,
+      "signed": true,
+      "proxy": 12873258.890261455
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        1,
+        -1,
+        1,
+        4
+      ],
+      "remaining": 1111151934920128,
+      "signed": true,
+      "proxy": 19856.287528067016
+    },
+    {
+      "kind": "single-node",
+      "cursor": [
+        0,
+        1,
+        -1,
+        1,
+        0
+      ],
+      "remaining": 3842000410334656,
+      "signed": true,
+      "proxy": 1.0
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        1,
+        -1,
+        1,
+        0,
+        0
+      ],
+      "remaining": 3840510522858606,
+      "signed": true,
+      "proxy": 633848065.0861207
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        1,
+        -1,
+        1,
+        0,
+        1
+      ],
+      "remaining": 3574928904199278,
+      "signed": true,
+      "proxy": 283800099.0162027
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        1,
+        -1,
+        1,
+        0,
+        2
+      ],
+      "remaining": 2852014872894574,
+      "signed": true,
+      "proxy": 26484596.92184573
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        1,
+        -1,
+        1,
+        0,
+        3
+      ],
+      "remaining": 1671768428944494,
+      "signed": true,
+      "proxy": 234680.81772772915
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        1,
+        -1,
+        1,
+        0,
+        4
+      ],
+      "remaining": 34189572349038,
+      "signed": true,
+      "proxy": 2.374068715808706
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        1,
+        -1,
+        1,
+        0,
+        -1
+      ],
+      "remaining": 3648759728872558,
+      "signed": true,
+      "proxy": 355989192.3246652
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        1,
+        -1,
+        1,
+        0,
+        -2
+      ],
+      "remaining": 2999676522241134,
+      "signed": true,
+      "proxy": 44072464.42307006
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        1,
+        -1,
+        1,
+        0,
+        -3
+      ],
+      "remaining": 1893260902964334,
+      "signed": true,
+      "proxy": 637004.6930136252
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        1,
+        -1,
+        1,
+        0,
+        -4
+      ],
+      "remaining": 329512871042158,
+      "signed": true,
+      "proxy": 53.8123956884637
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        1,
+        -1,
+        1,
+        -1
+      ],
+      "remaining": 3378745461396928,
+      "signed": true,
+      "proxy": 312428715.5405972
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        1,
+        -1,
+        1,
+        -2
+      ],
+      "remaining": 2457103685342656,
+      "signed": true,
+      "proxy": 11708224.157980867
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        1,
+        -1,
+        1,
+        -3
+      ],
+      "remaining": 1077075082171840,
+      "signed": true,
+      "proxy": 16202.74782414618
+    },
+    {
+      "kind": "single-node",
+      "cursor": [
+        0,
+        1,
+        -1,
+        2
+      ],
+      "remaining": 3602363544057744,
+      "signed": true,
+      "proxy": 1.0
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        1,
+        -1,
+        2,
+        1
+      ],
+      "remaining": 3596301854321571,
+      "signed": true,
+      "proxy": 628413682.0765821
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        1,
+        -1,
+        2,
+        2
+      ],
+      "remaining": 3292561828162467,
+      "signed": true,
+      "proxy": 235221197.32736957
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        1,
+        -1,
+        2,
+        3
+      ],
+      "remaining": 2530434974886819,
+      "signed": true,
+      "proxy": 15557216.56036295
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        1,
+        -1,
+        2,
+        4
+      ],
+      "remaining": 1309921294494627,
+      "signed": true,
+      "proxy": 61490.51998724963
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        1,
+        -1,
+        2,
+        0
+      ],
+      "remaining": 3441655053364131,
+      "signed": true,
+      "proxy": 383370344.32886535
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        1,
+        -1,
+        2,
+        -1
+      ],
+      "remaining": 2828621425290147,
+      "signed": true,
+      "proxy": 47249040.17256119
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        1,
+        -1,
+        2,
+        -2
+      ],
+      "remaining": 1757200970099619,
+      "signed": true,
+      "proxy": 589893.022969492
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        1,
+        -1,
+        2,
+        -3
+      ],
+      "remaining": 227393687792547,
+      "signed": true,
+      "proxy": 24.278162975272977
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        1,
+        -1,
+        3
+      ],
+      "remaining": 2864447957579664,
+      "signed": true,
+      "proxy": 102918579.21633331
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        1,
+        -1,
+        4
+      ],
+      "remaining": 1688011915212688,
+      "signed": true,
+      "proxy": 700777.4944270707
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        1,
+        -1,
+        5
+      ],
+      "remaining": 73055416956816,
+      "signed": true,
+      "proxy": 4.6378073274275255
+    },
+    {
+      "kind": "single-node",
+      "cursor": [
+        0,
+        1,
+        -1,
+        0
+      ],
+      "remaining": 3762633349347216,
+      "signed": true,
+      "proxy": 1.0
+    },
+    {
+      "kind": "single-node",
+      "cursor": [
+        0,
+        1,
+        -1,
+        0,
+        0
+      ],
+      "remaining": 3754884872039091,
+      "signed": true,
+      "proxy": 1.0
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        1,
+        -1,
+        0,
+        0,
+        0
+      ],
+      "remaining": 3723813238991249,
+      "signed": true,
+      "proxy": 447054016.64211065
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        1,
+        -1,
+        0,
+        0,
+        1
+      ],
+      "remaining": 3326564323551633,
+      "signed": true,
+      "proxy": 129824030.22718161
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        1,
+        -1,
+        0,
+        0,
+        2
+      ],
+      "remaining": 2471982995466641,
+      "signed": true,
+      "proxy": 6655263.297962755
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        1,
+        -1,
+        0,
+        0,
+        3
+      ],
+      "remaining": 1160069254736273,
+      "signed": true,
+      "proxy": 17346.33525368864
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        1,
+        -1,
+        0,
+        0,
+        -1
+      ],
+      "remaining": 3663729741785489,
+      "signed": true,
+      "proxy": 372612800.0727449
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        1,
+        -1,
+        0,
+        0,
+        -2
+      ],
+      "remaining": 3146313831934353,
+      "signed": true,
+      "proxy": 72103683.39587349
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        1,
+        -1,
+        0,
+        0,
+        -3
+      ],
+      "remaining": 2171565509437841,
+      "signed": true,
+      "proxy": 2053291.2492943783
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        1,
+        -1,
+        0,
+        0,
+        -4
+      ],
+      "remaining": 739484774295953,
+      "signed": true,
+      "proxy": 1302.13905628343
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        1,
+        -1,
+        0,
+        1
+      ],
+      "remaining": 3609974314724019,
+      "signed": true,
+      "proxy": 656096222.7752802
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        1,
+        -1,
+        0,
+        2
+      ],
+      "remaining": 3006676930292403,
+      "signed": true,
+      "proxy": 88922534.14700018
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        1,
+        -1,
+        0,
+        3
+      ],
+      "remaining": 1944992718744243,
+      "signed": true,
+      "proxy": 1390394.8904394296
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        1,
+        -1,
+        0,
+        4
+      ],
+      "remaining": 424921680079539,
+      "signed": true,
+      "proxy": 152.96458842005308
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        1,
+        -1,
+        0,
+        -1
+      ],
+      "remaining": 3441408602237619,
+      "signed": true,
+      "proxy": 383064732.88120013
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        1,
+        -1,
+        0,
+        -2
+      ],
+      "remaining": 2669545505319603,
+      "signed": true,
+      "proxy": 26347912.56706078
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        1,
+        -1,
+        0,
+        -3
+      ],
+      "remaining": 1439295581285043,
+      "signed": true,
+      "proxy": 122631.56077819945
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        1,
+        -1,
+        -1
+      ],
+      "remaining": 3184987568158608,
+      "signed": true,
+      "proxy": 323892558.2703422
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        1,
+        -1,
+        -2
+      ],
+      "remaining": 2168821331081104,
+      "signed": true,
+      "proxy": 6454534.525092038
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        1,
+        -1,
+        -3
+      ],
+      "remaining": 714134638114704,
+      "signed": true,
+      "proxy": 2004.2447085532476
+    },
+    {
+      "kind": "single-node",
+      "cursor": [
+        0,
+        1,
+        -2
+      ],
+      "remaining": 3422766586964016,
+      "signed": true,
+      "proxy": 1.0
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        1,
+        -2,
+        1
+      ],
+      "remaining": 3405305884712198,
+      "signed": true,
+      "proxy": 685752967.4586169
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        1,
+        -2,
+        2
+      ],
+      "remaining": 3309794395036934,
+      "signed": true,
+      "proxy": 497134957.3315032
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        1,
+        -2,
+        3
+      ],
+      "remaining": 2775762449472774,
+      "signed": true,
+      "proxy": 73989055.97018465
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        1,
+        -2,
+        4
+      ],
+      "remaining": 1803210048019718,
+      "signed": true,
+      "proxy": 1227730.6812993926
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        1,
+        -2,
+        5
+      ],
+      "remaining": 392137190677766,
+      "signed": true,
+      "proxy": 138.99696306368136
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        1,
+        -2,
+        0
+      ],
+      "remaining": 3062296918498566,
+      "signed": true,
+      "proxy": 210554268.4948719
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        1,
+        -2,
+        -1
+      ],
+      "remaining": 2280767496396038,
+      "signed": true,
+      "proxy": 10394298.002099814
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        1,
+        -2,
+        -2
+      ],
+      "remaining": 1060717618404614,
+      "signed": true,
+      "proxy": 21488.820774709977
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        1,
+        -3
+      ],
+      "remaining": 2500244986964016,
+      "signed": true,
+      "proxy": 47318475.39033608
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        1,
+        -4
+      ],
+      "remaining": 1141515770964016,
+      "signed": true,
+      "proxy": 52967.62947289192
+    },
+    {
+      "kind": "single-node",
+      "cursor": [
+        0,
+        2
+      ],
+      "remaining": 3403457713143808,
+      "signed": true,
+      "proxy": 1.0
+    },
+    {
+      "kind": "single-node",
+      "cursor": [
+        0,
+        2,
+        -1
+      ],
+      "remaining": 3391946460143808,
+      "signed": true,
+      "proxy": 1.0
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        2,
+        -1,
+        1
+      ],
+      "remaining": 3385640651537510,
+      "signed": true,
+      "proxy": 642083449.4544374
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        2,
+        -1,
+        2
+      ],
+      "remaining": 3240747433278566,
+      "signed": true,
+      "proxy": 392681331.69801056
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        2,
+        -1,
+        3
+      ],
+      "remaining": 2657333759130726,
+      "signed": true,
+      "proxy": 47167579.69362977
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        2,
+        -1,
+        4
+      ],
+      "remaining": 1635399629093990,
+      "signed": true,
+      "proxy": 538732.0772309036
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        2,
+        -1,
+        5
+      ],
+      "remaining": 174945043168358,
+      "signed": true,
+      "proxy": 15.786694321113329
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        2,
+        -1,
+        0
+      ],
+      "remaining": 3092013413907558,
+      "signed": true,
+      "proxy": 233912646.93672654
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        2,
+        -1,
+        -1
+      ],
+      "remaining": 2359865720388710,
+      "signed": true,
+      "proxy": 14440529.07492963
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        2,
+        -1,
+        -2
+      ],
+      "remaining": 1189197570980966,
+      "signed": true,
+      "proxy": 47101.828568304314
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        2,
+        0
+      ],
+      "remaining": 3274055388143808,
+      "signed": true,
+      "proxy": 884003511.7018194
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        2,
+        1
+      ],
+      "remaining": 2719956700143808,
+      "signed": true,
+      "proxy": 113985401.7654476
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        2,
+        2
+      ],
+      "remaining": 1729650396143808,
+      "signed": true,
+      "proxy": 1437256.4771649733
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        2,
+        3
+      ],
+      "remaining": 303136476143808,
+      "signed": true,
+      "proxy": 70.27839019148635
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        2,
+        -2
+      ],
+      "remaining": 3073629916143808,
+      "signed": true,
+      "proxy": 432110133.26588655
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        2,
+        -3
+      ],
+      "remaining": 2319105756143808,
+      "signed": true,
+      "proxy": 22151993.337065782
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        2,
+        -4
+      ],
+      "remaining": 1128373980143808,
+      "signed": true,
+      "proxy": 48759.20557417345
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        3
+      ],
+      "remaining": 2423324701360128,
+      "signed": true,
+      "proxy": 62567257.636263505
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        0,
+        4
+      ],
+      "remaining": 1051138484862976,
+      "signed": true,
+      "proxy": 42907.34446216354
+    },
+    {
+      "kind": "single-node",
+      "cursor": [
+        1
+      ],
+      "remaining": 4005746345771008,
+      "signed": true,
+      "proxy": 1.0
+    },
+    {
+      "kind": "single-node",
+      "cursor": [
+        1,
+        0
+      ],
+      "remaining": 3962892542873884,
+      "signed": true,
+      "proxy": 1.0
+    },
+    {
+      "kind": "single-node",
+      "cursor": [
+        1,
+        0,
+        0
+      ],
+      "remaining": 3933339512061384,
+      "signed": true,
+      "proxy": 1.0
+    },
+    {
+      "kind": "single-node",
+      "cursor": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "remaining": 3897980040562622,
+      "signed": true,
+      "proxy": 1.0
+    },
+    {
+      "kind": "single-node",
+      "cursor": [
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "remaining": 3846313450762730,
+      "signed": true,
+      "proxy": 1.0
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "remaining": 3839442785533930,
+      "signed": true,
+      "proxy": 631843636.4567254
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "remaining": 3531502650261482,
+      "signed": true,
+      "proxy": 248079942.22449923
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      "remaining": 2766230102343658,
+      "signed": true,
+      "proxy": 19570730.395289514
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        3
+      ],
+      "remaining": 1543625141780458,
+      "signed": true,
+      "proxy": 127581.67103320682
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        -1
+      ],
+      "remaining": 3690050508161002,
+      "signed": true,
+      "proxy": 403643949.4223998
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        -2
+      ],
+      "remaining": 3083325818142698,
+      "signed": true,
+      "proxy": 58453599.41334065
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        -3
+      ],
+      "remaining": 2019268715479018,
+      "signed": true,
+      "proxy": 1093757.2432336148
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        -4
+      ],
+      "remaining": 497879200169962,
+      "signed": true,
+      "proxy": 221.34725606875358
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "remaining": 3399481418543594,
+      "signed": true,
+      "proxy": 334307012.3224855
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        0,
+        0,
+        0,
+        2
+      ],
+      "remaining": 2494262559207914,
+      "signed": true,
+      "proxy": 13529874.071155509
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        0,
+        0,
+        0,
+        3
+      ],
+      "remaining": 1130656872755690,
+      "signed": true,
+      "proxy": 22277.396646335466
+    },
+    {
+      "kind": "single-node",
+      "cursor": [
+        1,
+        0,
+        0,
+        0,
+        -1
+      ],
+      "remaining": 3834758655865322,
+      "signed": true,
+      "proxy": 1.0
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        0,
+        0,
+        0,
+        -1,
+        0
+      ],
+      "remaining": 3806191353076834,
+      "signed": true,
+      "proxy": 572353906.8411517
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        0,
+        0,
+        0,
+        -1,
+        1
+      ],
+      "remaining": 3739171387087970,
+      "signed": true,
+      "proxy": 468236341.7552449
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        0,
+        0,
+        0,
+        -1,
+        2
+      ],
+      "remaining": 3214819008453730,
+      "signed": true,
+      "proxy": 90354928.32015824
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        0,
+        0,
+        0,
+        -1,
+        3
+      ],
+      "remaining": 2233134217174114,
+      "signed": true,
+      "proxy": 2630823.2972824164
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        0,
+        0,
+        0,
+        -1,
+        4
+      ],
+      "remaining": 794117013249122,
+      "signed": true,
+      "proxy": 1880.0312612727041
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        0,
+        0,
+        0,
+        -1,
+        -1
+      ],
+      "remaining": 3415878906420322,
+      "signed": true,
+      "proxy": 172611635.64781427
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        0,
+        0,
+        0,
+        -1,
+        -2
+      ],
+      "remaining": 2568234047118434,
+      "signed": true,
+      "proxy": 9540918.245705482
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        0,
+        0,
+        0,
+        -1,
+        -3
+      ],
+      "remaining": 1263256775171170,
+      "signed": true,
+      "proxy": 30527.229595803656
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        0,
+        0,
+        0,
+        -2
+      ],
+      "remaining": 3364817033851370,
+      "signed": true,
+      "proxy": 298503414.7951734
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        0,
+        0,
+        0,
+        -3
+      ],
+      "remaining": 2436488584720874,
+      "signed": true,
+      "proxy": 10799946.32413441
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        0,
+        0,
+        0,
+        -4
+      ],
+      "remaining": 1049773308473834,
+      "signed": true,
+      "proxy": 13736.5980611904
+    },
+    {
+      "kind": "single-node",
+      "cursor": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "remaining": 3854821212735422,
+      "signed": true,
+      "proxy": 1.0
+    },
+    {
+      "kind": "single-node",
+      "cursor": [
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "remaining": 3849798193835369,
+      "signed": true,
+      "proxy": 1.0
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "remaining": 3846797023442977,
+      "signed": true,
+      "proxy": 645772663.707589
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      "remaining": 3670524184950817,
+      "signed": true,
+      "proxy": 380398694.2032288
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        0,
+        0,
+        1,
+        0,
+        2
+      ],
+      "remaining": 3036918933813281,
+      "signed": true,
+      "proxy": 50003502.48707695
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        0,
+        0,
+        1,
+        0,
+        3
+      ],
+      "remaining": 1945981270030369,
+      "signed": true,
+      "proxy": 800487.2754307782
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        0,
+        0,
+        1,
+        0,
+        4
+      ],
+      "remaining": 397711193602081,
+      "signed": true,
+      "proxy": 97.43955873753897
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        0,
+        0,
+        1,
+        0,
+        -1
+      ],
+      "remaining": 3565737449289761,
+      "signed": true,
+      "proxy": 275854737.1753886
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        0,
+        0,
+        1,
+        0,
+        -2
+      ],
+      "remaining": 2827345462491169,
+      "signed": true,
+      "proxy": 24290397.463716574
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        0,
+        0,
+        1,
+        0,
+        -3
+      ],
+      "remaining": 1631621063047201,
+      "signed": true,
+      "proxy": 194408.1689773017
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      "remaining": 3552744840752489,
+      "signed": true,
+      "proxy": 547434447.4141221
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        0,
+        0,
+        1,
+        2
+      ],
+      "remaining": 2797304660553065,
+      "signed": true,
+      "proxy": 42179444.49939403
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        0,
+        0,
+        1,
+        3
+      ],
+      "remaining": 1583477653237097,
+      "signed": true,
+      "proxy": 255188.38121905638
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        0,
+        0,
+        1,
+        -1
+      ],
+      "remaining": 3688464719801705,
+      "signed": true,
+      "proxy": 838834026.2444696
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        0,
+        0,
+        1,
+        -2
+      ],
+      "remaining": 3068744418651497,
+      "signed": true,
+      "proxy": 110303372.06778294
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        0,
+        0,
+        1,
+        -3
+      ],
+      "remaining": 1990637290384745,
+      "signed": true,
+      "proxy": 1700870.6533542254
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        0,
+        0,
+        1,
+        -4
+      ],
+      "remaining": 454143335001449,
+      "signed": true,
+      "proxy": 196.49715624523162
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        0,
+        0,
+        2
+      ],
+      "remaining": 3373141929019326,
+      "signed": true,
+      "proxy": 615714751.5394762
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        0,
+        0,
+        3
+      ],
+      "remaining": 2452942189414334,
+      "signed": true,
+      "proxy": 21095388.703659408
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        0,
+        0,
+        4
+      ],
+      "remaining": 1094221993920446,
+      "signed": true,
+      "proxy": 26481.18639456675
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        0,
+        0,
+        -1
+      ],
+      "remaining": 3502618412500926,
+      "signed": true,
+      "proxy": 946669125.7987072
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        0,
+        0,
+        -2
+      ],
+      "remaining": 2668736328550334,
+      "signed": true,
+      "proxy": 49281286.397831865
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        0,
+        0,
+        -3
+      ],
+      "remaining": 1396333788710846,
+      "signed": true,
+      "proxy": 153476.63378386843
+    },
+    {
+      "kind": "single-node",
+      "cursor": [
+        1,
+        0,
+        1
+      ],
+      "remaining": 3875805048061384,
+      "signed": true,
+      "proxy": 1.0
+    },
+    {
+      "kind": "single-node",
+      "cursor": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "remaining": 3874924983182632,
+      "signed": true,
+      "proxy": 1.0
+    },
+    {
+      "kind": "single-node",
+      "cursor": [
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      "remaining": 3823231822753300,
+      "signed": true,
+      "proxy": 1.0
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "remaining": 3818066296342050,
+      "signed": true,
+      "proxy": 592960000.2105064
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      "remaining": 3520663452681762,
+      "signed": true,
+      "proxy": 239854339.3186074
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        0,
+        1,
+        0,
+        0,
+        2
+      ],
+      "remaining": 2765928196376098,
+      "signed": true,
+      "proxy": 19549728.434851058
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        0,
+        1,
+        0,
+        0,
+        3
+      ],
+      "remaining": 1553860527425058,
+      "signed": true,
+      "proxy": 134071.50994510285
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        0,
+        1,
+        0,
+        0,
+        -1
+      ],
+      "remaining": 3658136727356962,
+      "signed": true,
+      "proxy": 366317497.40292406
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        0,
+        1,
+        0,
+        0,
+        -2
+      ],
+      "remaining": 3040874745726498,
+      "signed": true,
+      "proxy": 50676066.33513381
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        0,
+        1,
+        0,
+        0,
+        -3
+      ],
+      "remaining": 1966280351450658,
+      "signed": true,
+      "proxy": 873317.9039763319
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        0,
+        1,
+        0,
+        0,
+        -4
+      ],
+      "remaining": 434353544529442,
+      "signed": true,
+      "proxy": 132.44009889490601
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "remaining": 3376343835110932,
+      "signed": true,
+      "proxy": 309984452.7749134
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        0,
+        1,
+        0,
+        2
+      ],
+      "remaining": 2471069020352020,
+      "signed": true,
+      "proxy": 12363900.196783965
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        0,
+        1,
+        0,
+        3
+      ],
+      "remaining": 1107407378476564,
+      "signed": true,
+      "proxy": 19420.378746121132
+    },
+    {
+      "kind": "single-node",
+      "cursor": [
+        1,
+        0,
+        1,
+        0,
+        -1
+      ],
+      "remaining": 3811732983279124,
+      "signed": true,
+      "proxy": 1.0
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        0,
+        1,
+        0,
+        -1,
+        0
+      ],
+      "remaining": 3779319832741746,
+      "signed": true,
+      "proxy": 528209260.5679976
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        0,
+        1,
+        0,
+        -1,
+        1
+      ],
+      "remaining": 3722837158365042,
+      "signed": true,
+      "proxy": 445739032.5960163
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        0,
+        1,
+        0,
+        -1,
+        2
+      ],
+      "remaining": 3209022071342962,
+      "signed": true,
+      "proxy": 88655245.97780658
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        0,
+        1,
+        0,
+        -1,
+        3
+      ],
+      "remaining": 2237874571675506,
+      "signed": true,
+      "proxy": 2681096.9139472838
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        0,
+        1,
+        0,
+        -1,
+        4
+      ],
+      "remaining": 809394659362674,
+      "signed": true,
+      "proxy": 2079.4364708060257
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        0,
+        1,
+        0,
+        -1,
+        -1
+      ],
+      "remaining": 3378470094473074,
+      "signed": true,
+      "proxy": 153275833.13063785
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        0,
+        1,
+        0,
+        -1,
+        -2
+      ],
+      "remaining": 2520287943559026,
+      "signed": true,
+      "proxy": 7981341.853013612
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        0,
+        1,
+        0,
+        -1,
+        -3
+      ],
+      "remaining": 1204773379999602,
+      "signed": true,
+      "proxy": 22222.60938410653
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        0,
+        1,
+        0,
+        -2
+      ],
+      "remaining": 3341847316688404,
+      "signed": true,
+      "proxy": 276816926.7730773
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        0,
+        1,
+        0,
+        -3
+      ],
+      "remaining": 2413574822981140,
+      "signed": true,
+      "proxy": 9868430.258551085
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        0,
+        1,
+        0,
+        -4
+      ],
+      "remaining": 1026915502157332,
+      "signed": true,
+      "proxy": 11944.460792863032
+    },
+    {
+      "kind": "single-node",
+      "cursor": [
+        1,
+        0,
+        1,
+        1
+      ],
+      "remaining": 3627882514441512,
+      "signed": true,
+      "proxy": 1.0
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      "remaining": 3622851208442187,
+      "signed": true,
+      "proxy": 683224388.2887063
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        0,
+        1,
+        1,
+        1
+      ],
+      "remaining": 3325741899936075,
+      "signed": true,
+      "proxy": 262512035.58149466
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        0,
+        1,
+        1,
+        2
+      ],
+      "remaining": 2570245764313419,
+      "signed": true,
+      "proxy": 18118185.314677894
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        0,
+        1,
+        1,
+        3
+      ],
+      "remaining": 1356362801574219,
+      "signed": true,
+      "proxy": 79082.28176644373
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        0,
+        1,
+        1,
+        -1
+      ],
+      "remaining": 3461573689831755,
+      "signed": true,
+      "proxy": 408850506.0713401
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        0,
+        1,
+        1,
+        -2
+      ],
+      "remaining": 2841909344104779,
+      "signed": true,
+      "proxy": 49569637.15909003
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        0,
+        1,
+        1,
+        -3
+      ],
+      "remaining": 1763858171261259,
+      "signed": true,
+      "proxy": 608596.6206445242
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        0,
+        1,
+        1,
+        -4
+      ],
+      "remaining": 227420171301195,
+      "signed": true,
+      "proxy": 24.284636130967712
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        0,
+        1,
+        2
+      ],
+      "remaining": 2942319589811496,
+      "signed": true,
+      "proxy": 136857995.3582062
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        0,
+        1,
+        3
+      ],
+      "remaining": 1818236209292584,
+      "signed": true,
+      "proxy": 1318974.3622803553
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        0,
+        1,
+        4
+      ],
+      "remaining": 255632372884776,
+      "signed": true,
+      "proxy": 37.10597179938334
+    },
+    {
+      "kind": "single-node",
+      "cursor": [
+        1,
+        0,
+        1,
+        -1
+      ],
+      "remaining": 3683446996034856,
+      "signed": true,
+      "proxy": 1.0
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        0,
+        1,
+        -1,
+        -1
+      ],
+      "remaining": 3674431381460403,
+      "signed": true,
+      "proxy": 802957896.3982136
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        0,
+        1,
+        -1,
+        0
+      ],
+      "remaining": 3536151541798323,
+      "signed": true,
+      "proxy": 519276165.8149838
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        0,
+        1,
+        -1,
+        1
+      ],
+      "remaining": 2939484875019699,
+      "signed": true,
+      "proxy": 70222931.55787098
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        0,
+        1,
+        -1,
+        2
+      ],
+      "remaining": 1884431381124531,
+      "signed": true,
+      "proxy": 1059888.4144665503
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        0,
+        1,
+        -1,
+        3
+      ],
+      "remaining": 370991060112819,
+      "signed": true,
+      "proxy": 95.03721247719281
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        0,
+        1,
+        -1,
+        -2
+      ],
+      "remaining": 3354324394005939,
+      "signed": true,
+      "proxy": 288404252.0311025
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        0,
+        1,
+        -1,
+        -3
+      ],
+      "remaining": 2575830579434931,
+      "signed": true,
+      "proxy": 18507737.970354404
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        0,
+        1,
+        -1,
+        -4
+      ],
+      "remaining": 1338949937747379,
+      "signed": true,
+      "proxy": 72000.02722538318
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        0,
+        1,
+        -2
+      ],
+      "remaining": 3053448552998184,
+      "signed": true,
+      "proxy": 204037762.30190167
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        0,
+        1,
+        -3
+      ],
+      "remaining": 1984929654072616,
+      "signed": true,
+      "proxy": 2861177.264169559
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        0,
+        1,
+        -4
+      ],
+      "remaining": 477890299258152,
+      "signed": true,
+      "proxy": 298.9825462636267
+    },
+    {
+      "kind": "single-node",
+      "cursor": [
+        1,
+        0,
+        2
+      ],
+      "remaining": 3382062968061384,
+      "signed": true,
+      "proxy": 1.0
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        0,
+        2,
+        -1
+      ],
+      "remaining": 3333275261257886,
+      "signed": true,
+      "proxy": 538306179.9128708
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        0,
+        2,
+        0
+      ],
+      "remaining": 3320869607491742,
+      "signed": true,
+      "proxy": 516167139.2784345
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        0,
+        2,
+        1
+      ],
+      "remaining": 2869943497836702,
+      "signed": true,
+      "proxy": 105024693.66055141
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        0,
+        2,
+        2
+      ],
+      "remaining": 1980496932292766,
+      "signed": true,
+      "proxy": 2804192.3732106513
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        0,
+        2,
+        3
+      ],
+      "remaining": 652529910859934,
+      "signed": true,
+      "proxy": 1252.8042850919592
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        0,
+        2,
+        -2
+      ],
+      "remaining": 2907160459135134,
+      "signed": true,
+      "proxy": 120398063.4409435
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        0,
+        2,
+        -3
+      ],
+      "remaining": 2042525201123486,
+      "signed": true,
+      "proxy": 3707631.074147811
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        0,
+        2,
+        -4
+      ],
+      "remaining": 739369487222942,
+      "signed": true,
+      "proxy": 2418.061181560042
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        0,
+        3
+      ],
+      "remaining": 2452113272061384,
+      "signed": true,
+      "proxy": 38799365.21581762
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        0,
+        4
+      ],
+      "remaining": 1085955960061384,
+      "signed": true,
+      "proxy": 37202.92834936894
+    },
+    {
+      "kind": "single-node",
+      "cursor": [
+        1,
+        0,
+        -1
+      ],
+      "remaining": 3554666360061384,
+      "signed": true,
+      "proxy": 1.0
+    },
+    {
+      "kind": "single-node",
+      "cursor": [
+        1,
+        0,
+        -1,
+        1
+      ],
+      "remaining": 3550759592718432,
+      "signed": true,
+      "proxy": 1.0
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        0,
+        -1,
+        1,
+        0
+      ],
+      "remaining": 3545744854087155,
+      "signed": true,
+      "proxy": 535383265.56042546
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        0,
+        -1,
+        1,
+        1
+      ],
+      "remaining": 3248747456427507,
+      "signed": true,
+      "proxy": 203286134.98972303
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        0,
+        -1,
+        1,
+        2
+      ],
+      "remaining": 2493363231651315,
+      "signed": true,
+      "proxy": 13482795.519083057
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        0,
+        -1,
+        1,
+        3
+      ],
+      "remaining": 1279592179758579,
+      "signed": true,
+      "proxy": 52047.22816376741
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        0,
+        -1,
+        1,
+        -1
+      ],
+      "remaining": 3384355424630259,
+      "signed": true,
+      "proxy": 318209725.48896044
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        0,
+        -1,
+        1,
+        -2
+      ],
+      "remaining": 2764579168056819,
+      "signed": true,
+      "proxy": 37433520.56156762
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        0,
+        -1,
+        1,
+        -3
+      ],
+      "remaining": 1686416084366835,
+      "signed": true,
+      "proxy": 421603.12474165653
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        0,
+        -1,
+        1,
+        -4
+      ],
+      "remaining": 149866173560307,
+      "signed": true,
+      "proxy": 10.784772702182265
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        0,
+        -1,
+        2
+      ],
+      "remaining": 3272963949916256,
+      "signed": true,
+      "proxy": 438519623.3927335
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        0,
+        -1,
+        3
+      ],
+      "remaining": 2556647851225184,
+      "signed": true,
+      "proxy": 31877101.196982108
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        0,
+        -1,
+        4
+      ],
+      "remaining": 1401811296645216,
+      "signed": true,
+      "proxy": 158147.30985828958
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        0,
+        -1,
+        0
+      ],
+      "remaining": 3390034779631712,
+      "signed": true,
+      "proxy": 651605873.7460983
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        0,
+        -1,
+        -1
+      ],
+      "remaining": 2790789510656096,
+      "signed": true,
+      "proxy": 78277110.8742846
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        0,
+        -1,
+        -2
+      ],
+      "remaining": 1753023785791584,
+      "signed": true,
+      "proxy": 964011.5960752518
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        0,
+        -1,
+        -3
+      ],
+      "remaining": 276737605038176,
+      "signed": true,
+      "proxy": 45.930962851048314
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        0,
+        -2
+      ],
+      "remaining": 2739785592061384,
+      "signed": true,
+      "proxy": 123144707.85884789
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        0,
+        -3
+      ],
+      "remaining": 1488697208061384,
+      "signed": true,
+      "proxy": 404855.477666207
+    },
+    {
+      "kind": "single-node",
+      "cursor": [
+        1,
+        1
+      ],
+      "remaining": 3583557616865564,
+      "signed": true,
+      "proxy": 1.0
+    },
+    {
+      "kind": "single-node",
+      "cursor": [
+        1,
+        1,
+        0
+      ],
+      "remaining": 3583494371053064,
+      "signed": true,
+      "proxy": 1.0
+    },
+    {
+      "kind": "single-node",
+      "cursor": [
+        1,
+        1,
+        0,
+        1
+      ],
+      "remaining": 3570215503793672,
+      "signed": true,
+      "proxy": 1.0
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        1,
+        0,
+        1,
+        0
+      ],
+      "remaining": 3569923307981972,
+      "signed": true,
+      "proxy": 578110470.6564201
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      "remaining": 3357096855719060,
+      "signed": true,
+      "proxy": 291040765.73790514
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        1,
+        0,
+        1,
+        2
+      ],
+      "remaining": 2685883576339604,
+      "signed": true,
+      "proxy": 28001384.63964754
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        1,
+        0,
+        1,
+        3
+      ],
+      "remaining": 1556283469843604,
+      "signed": true,
+      "proxy": 222855.55873823937
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        1,
+        0,
+        1,
+        -1
+      ],
+      "remaining": 3324362933128340,
+      "signed": true,
+      "proxy": 261320385.1790564
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        1,
+        0,
+        1,
+        -2
+      ],
+      "remaining": 2620415731158164,
+      "signed": true,
+      "proxy": 21913486.354278952
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        1,
+        0,
+        1,
+        -3
+      ],
+      "remaining": 1458081702071444,
+      "signed": true,
+      "proxy": 135199.54695390514
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        1,
+        0,
+        2
+      ],
+      "remaining": 3243038132407816,
+      "signed": true,
+      "proxy": 395784309.4100393
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        1,
+        0,
+        3
+      ],
+      "remaining": 2477340305133064,
+      "signed": true,
+      "proxy": 23267442.557352476
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        1,
+        0,
+        4
+      ],
+      "remaining": 1273122021969416,
+      "signed": true,
+      "proxy": 76902.37290233029
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "remaining": 3458872419290632,
+      "signed": true,
+      "proxy": 819462801.6068918
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        1,
+        0,
+        -1
+      ],
+      "remaining": 2909008878898696,
+      "signed": true,
+      "proxy": 121214552.4648227
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        1,
+        0,
+        -2
+      ],
+      "remaining": 1920624882617864,
+      "signed": true,
+      "proxy": 2131684.780268815
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        1,
+        0,
+        -3
+      ],
+      "remaining": 493720430448136,
+      "signed": true,
+      "proxy": 342.7444298301261
+    },
+    {
+      "kind": "single-node",
+      "cursor": [
+        1,
+        1,
+        1
+      ],
+      "remaining": 3357962467053064,
+      "signed": true,
+      "proxy": 1.0
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        1,
+        1,
+        0
+      ],
+      "remaining": 3339653315292942,
+      "signed": true,
+      "proxy": 550036267.8872044
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "remaining": 3247112758882062,
+      "signed": true,
+      "proxy": 401361353.8782111
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        1,
+        1,
+        2
+      ],
+      "remaining": 2716051746582286,
+      "signed": true,
+      "proxy": 59046279.48130067
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        1,
+        1,
+        3
+      ],
+      "remaining": 1746470278393614,
+      "signed": true,
+      "proxy": 933787.619686932
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        1,
+        1,
+        4
+      ],
+      "remaining": 338368354316046,
+      "signed": true,
+      "proxy": 83.95328050478676
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        1,
+        1,
+        -1
+      ],
+      "remaining": 2993673415814926,
+      "signed": true,
+      "proxy": 164769124.7063604
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        1,
+        1,
+        -2
+      ],
+      "remaining": 2209173060448014,
+      "signed": true,
+      "proxy": 7675920.391224524
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        1,
+        1,
+        -3
+      ],
+      "remaining": 986152249192206,
+      "signed": true,
+      "proxy": 13343.550251266572
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        1,
+        2
+      ],
+      "remaining": 2696222947053064,
+      "signed": true,
+      "proxy": 103868892.44680846
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        1,
+        3
+      ],
+      "remaining": 1598275811053064,
+      "signed": true,
+      "proxy": 729605.3746850721
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        1,
+        4
+      ],
+      "remaining": 64121059053064,
+      "signed": true,
+      "proxy": 4.300781477209362
+    },
+    {
+      "kind": "single-node",
+      "cursor": [
+        1,
+        1,
+        -1
+      ],
+      "remaining": 3372818659053064,
+      "signed": true,
+      "proxy": 1.0
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        1,
+        -1,
+        1
+      ],
+      "remaining": 3362317930394382,
+      "signed": true,
+      "proxy": 593712972.3463595
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        1,
+        -1,
+        2
+      ],
+      "remaining": 3239024199922446,
+      "signed": true,
+      "proxy": 390362265.9308829
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        1,
+        -1,
+        3
+      ],
+      "remaining": 2677210013561614,
+      "signed": true,
+      "proxy": 50909671.010407865
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        1,
+        -1,
+        4
+      ],
+      "remaining": 1676875371311886,
+      "signed": true,
+      "proxy": 663081.958819867
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        1,
+        -1,
+        5
+      ],
+      "remaining": 238020273173262,
+      "signed": true,
+      "proxy": 30.962989382308084
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        1,
+        -1,
+        0
+      ],
+      "remaining": 3047091204977422,
+      "signed": true,
+      "proxy": 199474253.2682821
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        1,
+        -1,
+        -1
+      ],
+      "remaining": 2293344023671566,
+      "signed": true,
+      "proxy": 10956775.01527158
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        1,
+        -1,
+        -2
+      ],
+      "remaining": 1101076386476814,
+      "signed": true,
+      "proxy": 27626.927948816676
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        1,
+        -2
+      ],
+      "remaining": 2725935331053064,
+      "signed": true,
+      "proxy": 116676880.20640987
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        1,
+        -3
+      ],
+      "remaining": 1642844387053064,
+      "signed": true,
+      "proxy": 921317.2004865238
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        1,
+        -4
+      ],
+      "remaining": 123545827053064,
+      "signed": true,
+      "proxy": 9.527731957228122
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        2
+      ],
+      "remaining": 2812169486143772,
+      "signed": true,
+      "proxy": 309369345.4411573
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        3
+      ],
+      "remaining": 1648728150708508,
+      "signed": true,
+      "proxy": 1545680.6949893397
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        4
+      ],
+      "remaining": 93233610559772,
+      "signed": true,
+      "proxy": 6.759243420663829
+    },
+    {
+      "kind": "single-node",
+      "cursor": [
+        1,
+        -1
+      ],
+      "remaining": 3950174264168732,
+      "signed": true,
+      "proxy": 1.0
+    },
+    {
+      "kind": "single-node",
+      "cursor": [
+        1,
+        -1,
+        1
+      ],
+      "remaining": 3936893261856232,
+      "signed": true,
+      "proxy": 1.0
+    },
+    {
+      "kind": "single-node",
+      "cursor": [
+        1,
+        -1,
+        1,
+        0
+      ],
+      "remaining": 3899007329700750,
+      "signed": true,
+      "proxy": 1.0
+    },
+    {
+      "kind": "single-node",
+      "cursor": [
+        1,
+        -1,
+        1,
+        0,
+        -1
+      ],
+      "remaining": 3872303457561825,
+      "signed": true,
+      "proxy": 1.0
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        -1,
+        1,
+        0,
+        -1,
+        1
+      ],
+      "remaining": 3854640932547887,
+      "signed": true,
+      "proxy": 660950736.2956965
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        -1,
+        1,
+        0,
+        -1,
+        2
+      ],
+      "remaining": 3498871263030575,
+      "signed": true,
+      "proxy": 224093716.3745496
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        -1,
+        1,
+        0,
+        -1,
+        3
+      ],
+      "remaining": 2685769180867887,
+      "signed": true,
+      "proxy": 14666684.586279698
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        -1,
+        1,
+        0,
+        -1,
+        4
+      ],
+      "remaining": 1415334686059823,
+      "signed": true,
+      "proxy": 67495.49490977234
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        -1,
+        1,
+        0,
+        -1,
+        0
+      ],
+      "remaining": 3753078189419823,
+      "signed": true,
+      "proxy": 488236862.1511106
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        -1,
+        1,
+        0,
+        -1,
+        -1
+      ],
+      "remaining": 3194183033646383,
+      "signed": true,
+      "proxy": 84441339.62569991
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        -1,
+        1,
+        0,
+        -1,
+        -2
+      ],
+      "remaining": 2177955465227567,
+      "signed": true,
+      "proxy": 2107162.67397697
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        -1,
+        1,
+        0,
+        -1,
+        -3
+      ],
+      "remaining": 704395484163375,
+      "signed": true,
+      "proxy": 1022.4886520820637
+    },
+    {
+      "kind": "single-node",
+      "cursor": [
+        1,
+        -1,
+        1,
+        0,
+        0
+      ],
+      "remaining": 3799575396216033,
+      "signed": true,
+      "proxy": 1.0
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        -1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "remaining": 3790855198396671,
+      "signed": true,
+      "proxy": 546747728.637681
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        -1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "remaining": 3651497772241151,
+      "signed": true,
+      "proxy": 358976058.8894974
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        -1,
+        1,
+        0,
+        0,
+        2
+      ],
+      "remaining": 3054807933440255,
+      "signed": true,
+      "proxy": 53113800.23584652
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        -1,
+        1,
+        0,
+        0,
+        3
+      ],
+      "remaining": 2000785681993983,
+      "signed": true,
+      "proxy": 1011538.2366892805
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        -1,
+        1,
+        0,
+        0,
+        4
+      ],
+      "remaining": 489431017902335,
+      "signed": true,
+      "proxy": 207.00008537225924
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        -1,
+        1,
+        0,
+        0,
+        -1
+      ],
+      "remaining": 3472880211906815,
+      "signed": true,
+      "proxy": 206581050.90456554
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        -1,
+        1,
+        0,
+        0,
+        -2
+      ],
+      "remaining": 2697572812771583,
+      "signed": true,
+      "proxy": 15305131.739450937
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        -1,
+        1,
+        0,
+        0,
+        -3
+      ],
+      "remaining": 1464933000990975,
+      "signed": true,
+      "proxy": 86621.43757369123
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        -1,
+        1,
+        0,
+        1
+      ],
+      "remaining": 3268460507753697,
+      "signed": true,
+      "proxy": 217109053.44563442
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        -1,
+        1,
+        0,
+        2
+      ],
+      "remaining": 2278958792174817,
+      "signed": true,
+      "proxy": 5752194.730272207
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        -1,
+        1,
+        0,
+        3
+      ],
+      "remaining": 831070249479393,
+      "signed": true,
+      "proxy": 3382.4393526672407
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        -1,
+        1,
+        0,
+        -2
+      ],
+      "remaining": 3486644691791073,
+      "signed": true,
+      "proxy": 443210966.99115884
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        -1,
+        1,
+        0,
+        -3
+      ],
+      "remaining": 2642599098903777,
+      "signed": true,
+      "proxy": 23820556.10012652
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        -1,
+        1,
+        0,
+        -4
+      ],
+      "remaining": 1340166678899937,
+      "signed": true,
+      "proxy": 72475.04716425925
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        -1,
+        1,
+        1
+      ],
+      "remaining": 3497462948629390,
+      "signed": true,
+      "proxy": 930756704.0778067
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        -1,
+        1,
+        2
+      ],
+      "remaining": 2657398111669134,
+      "signed": true,
+      "proxy": 47179264.81951006
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        -1,
+        1,
+        3
+      ],
+      "remaining": 1378812818819982,
+      "signed": true,
+      "proxy": 139385.7778801567
+    },
+    {
+      "kind": "single-node",
+      "cursor": [
+        1,
+        -1,
+        1,
+        -1
+      ],
+      "remaining": 3862031254883214,
+      "signed": true,
+      "proxy": 1.0
+    },
+    {
+      "kind": "single-node",
+      "cursor": [
+        1,
+        -1,
+        1,
+        -1,
+        -1
+      ],
+      "remaining": 3861982484287962,
+      "signed": true,
+      "proxy": 1.0
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        -1,
+        1,
+        -1,
+        -1,
+        0
+      ],
+      "remaining": 3818877372097064,
+      "signed": true,
+      "proxy": 594392859.8195227
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        -1,
+        1,
+        -1,
+        -1,
+        1
+      ],
+      "remaining": 3788772818444840,
+      "signed": true,
+      "proxy": 543356025.2215531
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        -1,
+        1,
+        -1,
+        -1,
+        2
+      ],
+      "remaining": 3301335852147240,
+      "signed": true,
+      "proxy": 119695339.90962972
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        -1,
+        1,
+        -1,
+        -1,
+        3
+      ],
+      "remaining": 2356566473204264,
+      "signed": true,
+      "proxy": 4277209.806956393
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        -1,
+        1,
+        -1,
+        -1,
+        4
+      ],
+      "remaining": 954464681615912,
+      "signed": true,
+      "proxy": 5215.251657125454
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        -1,
+        1,
+        -1,
+        -1,
+        -1
+      ],
+      "remaining": 3391649513103912,
+      "signed": true,
+      "proxy": 159840733.47280183
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        -1,
+        1,
+        -1,
+        -1,
+        -2
+      ],
+      "remaining": 2507089241465384,
+      "signed": true,
+      "proxy": 7596209.280746018
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        -1,
+        1,
+        -1,
+        -1,
+        -3
+      ],
+      "remaining": 1165196557181480,
+      "signed": true,
+      "proxy": 17850.34378610359
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        -1,
+        1,
+        -1,
+        0
+      ],
+      "remaining": 3639475743805914,
+      "signed": true,
+      "proxy": 719826561.0910412
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        -1,
+        1,
+        -1,
+        1
+      ],
+      "remaining": 2958582176207322,
+      "signed": true,
+      "proxy": 75119604.21958058
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        -1,
+        1,
+        -1,
+        2
+      ],
+      "remaining": 1819301781492186,
+      "signed": true,
+      "proxy": 787376.652035399
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        -1,
+        1,
+        -1,
+        3
+      ],
+      "remaining": 221634559660506,
+      "signed": true,
+      "proxy": 22.90725692383002
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        -1,
+        1,
+        -1,
+        -2
+      ],
+      "remaining": 3626102397653466,
+      "signed": true,
+      "proxy": 690240424.5099857
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        -1,
+        1,
+        -1,
+        -3
+      ],
+      "remaining": 2931835483902426,
+      "signed": true,
+      "proxy": 68347602.15313554
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        -1,
+        1,
+        -1,
+        -4
+      ],
+      "remaining": 1779181743034842,
+      "signed": true,
+      "proxy": 653777.2289986073
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        -1,
+        1,
+        -1,
+        -5
+      ],
+      "remaining": 168141175050714,
+      "signed": true,
+      "proxy": 13.140680374891874
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        -1,
+        1,
+        -2
+      ],
+      "remaining": 3386534724176782,
+      "signed": true,
+      "proxy": 644010205.1253273
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        -1,
+        1,
+        -3
+      ],
+      "remaining": 2472517737581454,
+      "signed": true,
+      "proxy": 22822059.649870828
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        -1,
+        1,
+        -4
+      ],
+      "remaining": 1119980295097230,
+      "signed": true,
+      "proxy": 31029.86280105173
+    },
+    {
+      "kind": "single-node",
+      "cursor": [
+        1,
+        -1,
+        2
+      ],
+      "remaining": 3611148621856232,
+      "signed": true,
+      "proxy": 1.0
+    },
+    {
+      "kind": "single-node",
+      "cursor": [
+        1,
+        -1,
+        2,
+        -1
+      ],
+      "remaining": 3608023566723944,
+      "signed": true,
+      "proxy": 1.0
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        -1,
+        2,
+        -1,
+        -1
+      ],
+      "remaining": 3607975608957716,
+      "signed": true,
+      "proxy": 651978372.6874021
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        -1,
+        2,
+        -1,
+        0
+      ],
+      "remaining": 3385412913052436,
+      "signed": true,
+      "proxy": 319310765.70983183
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        -1,
+        2,
+        -1,
+        1
+      ],
+      "remaining": 2704463390030612,
+      "signed": true,
+      "proxy": 30000668.340189498
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        -1,
+        2,
+        -1,
+        2
+      ],
+      "remaining": 1565127039892244,
+      "signed": true,
+      "proxy": 232924.93711087975
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        -1,
+        2,
+        -1,
+        -2
+      ],
+      "remaining": 3372151477746452,
+      "signed": true,
+      "proxy": 305761093.0757281
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        -1,
+        2,
+        -1,
+        -3
+      ],
+      "remaining": 2677940519418644,
+      "signed": true,
+      "proxy": 27185649.050486073
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        -1,
+        2,
+        -1,
+        -4
+      ],
+      "remaining": 1525342733974292,
+      "signed": true,
+      "proxy": 190732.14954718656
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        -1,
+        2,
+        0
+      ],
+      "remaining": 3441116000627560,
+      "signed": true,
+      "proxy": 772612952.004798
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        -1,
+        2,
+        1
+      ],
+      "remaining": 2835687978642280,
+      "signed": true,
+      "proxy": 92532653.25123541
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        -1,
+        2,
+        2
+      ],
+      "remaining": 1791739500768104,
+      "signed": true,
+      "proxy": 1162094.4127136471
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        -1,
+        2,
+        3
+      ],
+      "remaining": 309270567005032,
+      "signed": true,
+      "proxy": 63.37345788033585
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        -1,
+        2,
+        -2
+      ],
+      "remaining": 3336410676931432,
+      "signed": true,
+      "proxy": 544042637.5358404
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        -1,
+        2,
+        -3
+      ],
+      "remaining": 2626277331250024,
+      "signed": true,
+      "proxy": 41836287.85994958
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        -1,
+        2,
+        -4
+      ],
+      "remaining": 1477623529679720,
+      "signed": true,
+      "proxy": 238021.8575298342
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        -1,
+        3
+      ],
+      "remaining": 2849196365856232,
+      "signed": true,
+      "proxy": 187560200.9013468
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        -1,
+        4
+      ],
+      "remaining": 1651036493856232,
+      "signed": true,
+      "proxy": 961323.7694890357
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        -1,
+        5
+      ],
+      "remaining": 16669005856232,
+      "signed": true,
+      "proxy": 1.9016742557761093
+    },
+    {
+      "kind": "single-node",
+      "cursor": [
+        1,
+        -1,
+        0
+      ],
+      "remaining": 3826430285856232,
+      "signed": true,
+      "proxy": 1.0
+    },
+    {
+      "kind": "single-node",
+      "cursor": [
+        1,
+        -1,
+        0,
+        0
+      ],
+      "remaining": 3825898340463040,
+      "signed": true,
+      "proxy": 1.0
+    },
+    {
+      "kind": "single-node",
+      "cursor": [
+        1,
+        -1,
+        0,
+        0,
+        -1
+      ],
+      "remaining": 3799175365134427,
+      "signed": true,
+      "proxy": 1.0
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        -1,
+        0,
+        0,
+        -1,
+        1
+      ],
+      "remaining": 3778462884606099,
+      "signed": true,
+      "proxy": 526856174.06006294
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        -1,
+        0,
+        0,
+        -1,
+        2
+      ],
+      "remaining": 3412155923476627,
+      "signed": true,
+      "proxy": 170588283.55206025
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        -1,
+        0,
+        0,
+        -1,
+        3
+      ],
+      "remaining": 2588516549701779,
+      "signed": true,
+      "proxy": 10283556.23871169
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        -1,
+        0,
+        0,
+        -1,
+        4
+      ],
+      "remaining": 1307544763281555,
+      "signed": true,
+      "proxy": 38641.63528354476
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        -1,
+        0,
+        0,
+        -1,
+        0
+      ],
+      "remaining": 3687437433090195,
+      "signed": true,
+      "proxy": 400456779.29973936
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        -1,
+        0,
+        0,
+        -1,
+        -1
+      ],
+      "remaining": 3139079568928915,
+      "signed": true,
+      "proxy": 70394807.42407465
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        -1,
+        0,
+        0,
+        -1,
+        -2
+      ],
+      "remaining": 2133389292122259,
+      "signed": true,
+      "proxy": 1757433.6171726594
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        -1,
+        0,
+        0,
+        -1,
+        -3
+      ],
+      "remaining": 670366602670227,
+      "signed": true,
+      "proxy": 805.037090235685
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        -1,
+        0,
+        0,
+        0
+      ],
+      "remaining": 3726503259211867,
+      "signed": true,
+      "proxy": 943901331.0467407
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        -1,
+        0,
+        0,
+        1
+      ],
+      "remaining": 3195444326172763,
+      "signed": true,
+      "proxy": 169966400.51060513
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        -1,
+        0,
+        0,
+        2
+      ],
+      "remaining": 2205998566017115,
+      "signed": true,
+      "proxy": 4261659.133057677
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        -1,
+        0,
+        0,
+        3
+      ],
+      "remaining": 758165978744923,
+      "signed": true,
+      "proxy": 2046.3467111489585
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        -1,
+        0,
+        0,
+        -2
+      ],
+      "remaining": 3413460643940443,
+      "signed": true,
+      "proxy": 349868503.0371791
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        -1,
+        0,
+        0,
+        -3
+      ],
+      "remaining": 2569359095629915,
+      "signed": true,
+      "proxy": 18057054.296449997
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        -1,
+        0,
+        0,
+        -4
+      ],
+      "remaining": 1266870720202843,
+      "signed": true,
+      "proxy": 48503.2912965145
+    },
+    {
+      "kind": "single-node",
+      "cursor": [
+        1,
+        -1,
+        0,
+        1
+      ],
+      "remaining": 3628237600305600,
+      "signed": true,
+      "proxy": 1.0
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        -1,
+        0,
+        1,
+        0
+      ],
+      "remaining": 3603007373739648,
+      "signed": true,
+      "proxy": 641848646.3100737
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        -1,
+        0,
+        1,
+        1
+      ],
+      "remaining": 3221727119836800,
+      "signed": true,
+      "proxy": 185689795.85728964
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        -1,
+        0,
+        1,
+        2
+      ],
+      "remaining": 2382060038817408,
+      "signed": true,
+      "proxy": 8710275.302468719
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        -1,
+        0,
+        1,
+        3
+      ],
+      "remaining": 1084006130681472,
+      "signed": true,
+      "proxy": 16891.04496929081
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        -1,
+        0,
+        1,
+        -1
+      ],
+      "remaining": 3525900800525952,
+      "signed": true,
+      "proxy": 502574343.379881
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        -1,
+        0,
+        1,
+        -2
+      ],
+      "remaining": 2990407400195712,
+      "signed": true,
+      "proxy": 84004764.17641124
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        -1,
+        0,
+        1,
+        -3
+      ],
+      "remaining": 1996527172748928,
+      "signed": true,
+      "proxy": 1745366.0200901069
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        -1,
+        0,
+        1,
+        -4
+      ],
+      "remaining": 544260118185600,
+      "signed": true,
+      "proxy": 412.59244208479294
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        -1,
+        0,
+        2
+      ],
+      "remaining": 2992056404259264,
+      "signed": true,
+      "proxy": 163813561.49169478
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        -1,
+        0,
+        3
+      ],
+      "remaining": 1917354752324032,
+      "signed": true,
+      "proxy": 2099713.656695209
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        -1,
+        0,
+        4
+      ],
+      "remaining": 404132644499904,
+      "signed": true,
+      "proxy": 155.1406329891432
+    },
+    {
+      "kind": "single-node",
+      "cursor": [
+        1,
+        -1,
+        0,
+        -1
+      ],
+      "remaining": 3585038624731584,
+      "signed": true,
+      "proxy": 1.0
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        -1,
+        0,
+        -1,
+        -1
+      ],
+      "remaining": 3584989034476812,
+      "signed": true,
+      "proxy": 606351301.2652133
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        -1,
+        0,
+        -1,
+        0
+      ],
+      "remaining": 3362538249417996,
+      "signed": true,
+      "proxy": 296281969.1236789
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        -1,
+        0,
+        -1,
+        1
+      ],
+      "remaining": 2681700637242636,
+      "signed": true,
+      "proxy": 27568968.019732796
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        -1,
+        0,
+        -1,
+        2
+      ],
+      "remaining": 1542476197950732,
+      "signed": true,
+      "proxy": 207943.09895783794
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        -1,
+        0,
+        -1,
+        -2
+      ],
+      "remaining": 3349052992419084,
+      "signed": true,
+      "proxy": 283453712.65489745
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        -1,
+        0,
+        -1,
+        -3
+      ],
+      "remaining": 2654730123244812,
+      "signed": true,
+      "proxy": 24928627.053462528
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        -1,
+        0,
+        -1,
+        -4
+      ],
+      "remaining": 1502020426953996,
+      "signed": true,
+      "proxy": 169432.55495256974
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        -1,
+        0,
+        -2
+      ],
+      "remaining": 2905658453111232,
+      "signed": true,
+      "proxy": 119738428.88779898
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        -1,
+        0,
+        -3
+      ],
+      "remaining": 1787757825601984,
+      "signed": true,
+      "proxy": 1140089.7168826628
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        -1,
+        0,
+        -4
+      ],
+      "remaining": 231336742203840,
+      "signed": true,
+      "proxy": 28.88642054300453
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        -1,
+        -1
+      ],
+      "remaining": 3279759693856232,
+      "signed": true,
+      "proxy": 901854751.2135108
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        -1,
+        -2
+      ],
+      "remaining": 2296881485856232,
+      "signed": true,
+      "proxy": 20135660.43158049
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        -1,
+        -3
+      ],
+      "remaining": 877795661856232,
+      "signed": true,
+      "proxy": 9102.394010617021
+    },
+    {
+      "kind": "single-node",
+      "cursor": [
+        1,
+        -2
+      ],
+      "remaining": 3545402780750108,
+      "signed": true,
+      "proxy": 1.0
+    },
+    {
+      "kind": "single-node",
+      "cursor": [
+        1,
+        -2,
+        1
+      ],
+      "remaining": 3541227108437608,
+      "signed": true,
+      "proxy": 1.0
+    },
+    {
+      "kind": "single-node",
+      "cursor": [
+        1,
+        -2,
+        1,
+        -1
+      ],
+      "remaining": 3529426192360000,
+      "signed": true,
+      "proxy": 1.0
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        -2,
+        1,
+        -1,
+        -1
+      ],
+      "remaining": 3522867881166403,
+      "signed": true,
+      "proxy": 497731363.8420973
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        -2,
+        1,
+        -1,
+        0
+      ],
+      "remaining": 3216134239864387,
+      "signed": true,
+      "proxy": 182232641.5344292
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        -2,
+        1,
+        -1,
+        1
+      ],
+      "remaining": 2451013771445827,
+      "signed": true,
+      "proxy": 11432684.145168936
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        -2,
+        1,
+        -1,
+        2
+      ],
+      "remaining": 1227506475910723,
+      "signed": true,
+      "proxy": 38906.93953245521
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        -2,
+        1,
+        -1,
+        -2
+      ],
+      "remaining": 3371214695351875,
+      "signed": true,
+      "proxy": 304824875.414467
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        -2,
+        1,
+        -1,
+        -3
+      ],
+      "remaining": 2761174682420803,
+      "signed": true,
+      "proxy": 36969877.200435266
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        -2,
+        1,
+        -1,
+        -4
+      ],
+      "remaining": 1692747842373187,
+      "signed": true,
+      "proxy": 434593.2619871684
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        -2,
+        1,
+        -1,
+        -5
+      ],
+      "remaining": 165934175209027,
+      "signed": true,
+      "proxy": 12.833897204087418
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        -2,
+        1,
+        0
+      ],
+      "remaining": 3411900354847296,
+      "signed": true,
+      "proxy": 701017894.6920357
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        -2,
+        1,
+        1
+      ],
+      "remaining": 2855854061445696,
+      "signed": true,
+      "proxy": 99704957.71077971
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        -2,
+        1,
+        2
+      ],
+      "remaining": 1861287312155200,
+      "signed": true,
+      "proxy": 1616828.13995656
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        -2,
+        1,
+        3
+      ],
+      "remaining": 428200106975808,
+      "signed": true,
+      "proxy": 192.87632362007375
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        -2,
+        1,
+        -2
+      ],
+      "remaining": 3208431573983808,
+      "signed": true,
+      "proxy": 351291965.50795615
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        -2,
+        1,
+        -3
+      ],
+      "remaining": 2448916499718720,
+      "signed": true,
+      "proxy": 20755918.34859043
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        -2,
+        1,
+        -4
+      ],
+      "remaining": 1250880969564736,
+      "signed": true,
+      "proxy": 67642.4957935706
+    },
+    {
+      "kind": "single-node",
+      "cursor": [
+        1,
+        -2,
+        2
+      ],
+      "remaining": 3383479908437608,
+      "signed": true,
+      "proxy": 1.0
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        -2,
+        2,
+        -1
+      ],
+      "remaining": 3371582550818430,
+      "signed": true,
+      "proxy": 612497988.6032785
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        -2,
+        2,
+        0
+      ],
+      "remaining": 3050173072391806,
+      "signed": true,
+      "proxy": 201674306.41087225
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        -2,
+        2,
+        1
+      ],
+      "remaining": 2290243138076286,
+      "signed": true,
+      "proxy": 10815488.166781202
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        -2,
+        2,
+        2
+      ],
+      "remaining": 1091792747871870,
+      "signed": true,
+      "proxy": 26085.833569246406
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        -2,
+        2,
+        -2
+      ],
+      "remaining": 3254471573356158,
+      "signed": true,
+      "proxy": 411622935.5048342
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        -2,
+        2,
+        -3
+      ],
+      "remaining": 2698840140004990,
+      "signed": true,
+      "proxy": 55299859.80479985
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        -2,
+        2,
+        -4
+      ],
+      "remaining": 1704688250764926,
+      "signed": true,
+      "proxy": 760989.8967696658
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        -2,
+        2,
+        -5
+      ],
+      "remaining": 272015905635966,
+      "signed": true,
+      "proxy": 43.804060014067865
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        -2,
+        3
+      ],
+      "remaining": 2789525092437608,
+      "signed": true,
+      "proxy": 149279452.91343114
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        -2,
+        4
+      ],
+      "remaining": 1759362660437608,
+      "signed": true,
+      "proxy": 1668826.9409141561
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        -2,
+        5
+      ],
+      "remaining": 292992612437608,
+      "signed": true,
+      "proxy": 63.35068907815338
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        -2,
+        0
+      ],
+      "remaining": 3262766692437608,
+      "signed": true,
+      "proxy": 849660112.8183091
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        -2,
+        -1
+      ],
+      "remaining": 2548098660437608,
+      "signed": true,
+      "proxy": 57516832.906148605
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        -2,
+        -2
+      ],
+      "remaining": 1397223012437608,
+      "signed": true,
+      "proxy": 243207.82368216797
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        -3
+      ],
+      "remaining": 2748578092618012,
+      "signed": true,
+      "proxy": 240441712.964016
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        1,
+        -4
+      ],
+      "remaining": 1559700199772444,
+      "signed": true,
+      "proxy": 952645.7073153609
+    },
+    {
+      "kind": "single-node",
+      "cursor": [
+        2
+      ],
+      "remaining": 3460293015371776,
+      "signed": true,
+      "proxy": 1.0
+    },
+    {
+      "kind": "single-node",
+      "cursor": [
+        2,
+        -1
+      ],
+      "remaining": 3459467848729712,
+      "signed": true,
+      "proxy": 1.0
+    },
+    {
+      "kind": "single-node",
+      "cursor": [
+        2,
+        -1,
+        1
+      ],
+      "remaining": 3456256731729712,
+      "signed": true,
+      "proxy": 1.0
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        2,
+        -1,
+        1,
+        0
+      ],
+      "remaining": 3456213146038024,
+      "signed": true,
+      "proxy": 812278580.0857421
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        2,
+        -1,
+        1,
+        1
+      ],
+      "remaining": 3230770165083912,
+      "signed": true,
+      "proxy": 379433260.244617
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        2,
+        -1,
+        1,
+        2
+      ],
+      "remaining": 2566806728240904,
+      "signed": true,
+      "proxy": 33175580.322769914
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        2,
+        -1,
+        1,
+        3
+      ],
+      "remaining": 1464322835509000,
+      "signed": true,
+      "proxy": 221725.52847021
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        2,
+        -1,
+        1,
+        -1
+      ],
+      "remaining": 3243135671103240,
+      "signed": true,
+      "proxy": 395916950.0537337
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        2,
+        -1,
+        1,
+        -2
+      ],
+      "remaining": 2591537740279560,
+      "signed": true,
+      "proxy": 36548417.056545354
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        2,
+        -1,
+        1,
+        -3
+      ],
+      "remaining": 1501419353566984,
+      "signed": true,
+      "proxy": 269998.69811794604
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        2,
+        -1,
+        2
+      ],
+      "remaining": 3291081435729712,
+      "signed": true,
+      "proxy": 938303866.9834791
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        2,
+        -1,
+        3
+      ],
+      "remaining": 2689698523729712,
+      "signed": true,
+      "proxy": 101240302.71962707
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        2,
+        -1,
+        4
+      ],
+      "remaining": 1652107995729712,
+      "signed": true,
+      "proxy": 966675.1670624122
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        2,
+        -1,
+        5
+      ],
+      "remaining": 178309851729712,
+      "signed": true,
+      "proxy": 18.31349352593569
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        2,
+        -1,
+        0
+      ],
+      "remaining": 3185224411729712,
+      "signed": true,
+      "proxy": 645784448.6687696
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        2,
+        -1,
+        -1
+      ],
+      "remaining": 2477984475729712,
+      "signed": true,
+      "proxy": 43179853.81793555
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        2,
+        -1,
+        -2
+      ],
+      "remaining": 1334536923729712,
+      "signed": true,
+      "proxy": 169778.0520401265
+    },
+    {
+      "kind": "single-node",
+      "cursor": [
+        2,
+        0
+      ],
+      "remaining": 3288877803783280,
+      "signed": true,
+      "proxy": 1.0
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        2,
+        0,
+        1
+      ],
+      "remaining": 3273700560533280,
+      "signed": true,
+      "proxy": 882904255.8780985
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        2,
+        0,
+        2
+      ],
+      "remaining": 2940527824533280,
+      "signed": true,
+      "proxy": 264590505.44139037
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        2,
+        0,
+        3
+      ],
+      "remaining": 2171147472533280,
+      "signed": true,
+      "proxy": 11615568.894854633
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        2,
+        0,
+        4
+      ],
+      "remaining": 965559504533280,
+      "signed": true,
+      "proxy": 16766.754479010826
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        2,
+        0,
+        0
+      ],
+      "remaining": 3170665680533280,
+      "signed": true,
+      "proxy": 613094459.1855407
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        2,
+        0,
+        -1
+      ],
+      "remaining": 2631423184533280,
+      "signed": true,
+      "proxy": 80393682.69780035
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        2,
+        0,
+        -2
+      ],
+      "remaining": 1655973072533280,
+      "signed": true,
+      "proxy": 986211.1690702407
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        2,
+        0,
+        -3
+      ],
+      "remaining": 244315344533280,
+      "signed": true,
+      "proxy": 38.02887318255554
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        2,
+        1
+      ],
+      "remaining": 2726234554123376,
+      "signed": true,
+      "proxy": 219883571.95757976
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        2,
+        2
+      ],
+      "remaining": 1771538099750000,
+      "signed": true,
+      "proxy": 2944494.304371282
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        2,
+        3
+      ],
+      "remaining": 424788440663152,
+      "signed": true,
+      "proxy": 278.2753148896255
+    },
+    {
+      "kind": "single-node",
+      "cursor": [
+        2,
+        -2
+      ],
+      "remaining": 3238004688962672,
+      "signed": true,
+      "proxy": 1.0
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        2,
+        -2,
+        2
+      ],
+      "remaining": 3184880679712672,
+      "signed": true,
+      "proxy": 644993933.2903057
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        2,
+        -2,
+        3
+      ],
+      "remaining": 2751495207712672,
+      "signed": true,
+      "proxy": 128875918.05313835
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        2,
+        -2,
+        4
+      ],
+      "remaining": 1881902119712672,
+      "signed": true,
+      "proxy": 3046240.178678195
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        2,
+        -2,
+        5
+      ],
+      "remaining": 576101415712672,
+      "signed": true,
+      "proxy": 880.5665547331454
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        2,
+        -2,
+        1
+      ],
+      "remaining": 3182058535712672,
+      "signed": true,
+      "proxy": 638538180.4775391
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        2,
+        -2,
+        0
+      ],
+      "remaining": 2743028775712672,
+      "signed": true,
+      "proxy": 124707457.21425755
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        2,
+        -2,
+        -1
+      ],
+      "remaining": 1867791399712672,
+      "signed": true,
+      "proxy": 2845513.5919142086
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        2,
+        -2,
+        -2
+      ],
+      "remaining": 556346407712672,
+      "signed": true,
+      "proxy": 744.4162153380813
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        2,
+        -3
+      ],
+      "remaining": 2624488324482160,
+      "signed": true,
+      "proxy": 145551419.86515597
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        2,
+        -4
+      ],
+      "remaining": 1618918755288176,
+      "signed": true,
+      "proxy": 1316596.5099592262
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        2,
+        -5
+      ],
+      "remaining": 221295981380720,
+      "signed": true,
+      "proxy": 33.16526904026323
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        3
+      ],
+      "remaining": 2551204131373056,
+      "signed": true,
+      "proxy": 206409561.76506457
+    },
+    {
+      "kind": "subtree",
+      "cursor": [
+        4
+      ],
+      "remaining": 1278479693774848,
+      "signed": true,
+      "proxy": 292662.29600742855
+    }
+  ],
+  "approximate_split_gate": 986639935.1783575,
+  "approximation_root": 94717433777.12231,
+  "shards": [
+    {
+      "lane": 0,
+      "begin": [],
+      "end": [
+        0,
+        1,
+        0,
+        1,
+        3
+      ],
+      "atom_ordinals": [
+        0,
+        150
+      ],
+      "sum_continuous_estimated_visits": 23747958473.632183,
+      "subtree_atoms": 126,
+      "single_ancestor_atoms": 24,
+      "contains_old_witness_leaf": true
+    },
+    {
+      "lane": 1,
+      "begin": [
+        0,
+        1,
+        0,
+        1,
+        3
+      ],
+      "end": [
+        1,
+        0,
+        0,
+        1,
+        -2
+      ],
+      "atom_ordinals": [
+        150,
+        329
+      ],
+      "sum_continuous_estimated_visits": 23734823303.467632,
+      "subtree_atoms": 157,
+      "single_ancestor_atoms": 22,
+      "contains_old_witness_leaf": false
+    },
+    {
+      "lane": 2,
+      "begin": [
+        1,
+        0,
+        0,
+        1,
+        -2
+      ],
+      "end": [
+        1,
+        -1,
+        1,
+        -1,
+        0
+      ],
+      "atom_ordinals": [
+        329,
+        502
+      ],
+      "sum_continuous_estimated_visits": 23337299447.340263,
+      "subtree_atoms": 152,
+      "single_ancestor_atoms": 21,
+      "contains_old_witness_leaf": false
+    },
+    {
+      "lane": 3,
+      "begin": [
+        1,
+        -1,
+        1,
+        -1,
+        0
+      ],
+      "end": null,
+      "atom_ordinals": [
+        502,
+        654
+      ],
+      "sum_continuous_estimated_visits": 23897350392.241806,
+      "subtree_atoms": 136,
+      "single_ancestor_atoms": 16,
+      "contains_old_witness_leaf": false
+    }
+  ],
+  "algorithm": "exact legal suffixes; numeric suffix volumes for work balance"
+}

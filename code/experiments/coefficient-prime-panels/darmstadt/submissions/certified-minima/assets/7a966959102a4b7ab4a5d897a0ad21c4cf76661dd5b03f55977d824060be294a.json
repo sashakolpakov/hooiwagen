@@ -1,0 +1,18 @@
+{
+  "rank": 52,
+  "index": 53,
+  "seed": 160,
+  "registry_commit": "54bed119db85dd1393a0dda9b8b578c47694f757",
+  "public_commit": "e31a9ace2e7bc9f2b3c089507ec502b96c4684a8",
+  "public_files": {
+    "count_panel.py": "31176fd4fdc606d1fec11ace68e639ae538152a16e340b971ddbf2c4603db7c9",
+    "closed_ball.cpp": "258950fa0e482d2d4213b93d4666781b1bf349b5f3aa822eb77affdd9c9412b0",
+    "public_forms.py": "e8f91a19a83da3d673e9b95ad119e86bae7bad5ce2c6e101230496691e92c0a2"
+  },
+  "cap": 4074971,
+  "hnf_sha256": "cc971bc756f3fa7c38808fb11c72b39660855c87d60217adbce47843a247b7c1",
+  "basis_sha256": "0b3627d297137b9e00b052fbcb5b22f4a7828eb884ac326b3a6de3d92f870559",
+  "preparation_receipt": "b5209db02f22de840bdd76585c263f3700af541222136fdf38c37e31f6ef2c60",
+  "paid_benchmark_cpu": 0.386600363,
+  "selection": "Original organizer seed 160, existing finite run on the literal input, inclusive radius equal to its signed return."
+}

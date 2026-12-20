@@ -1,0 +1,87 @@
+{
+  "rank": 348,
+  "index": 349,
+  "seed": 0,
+  "basis_rank": 274,
+  "hnf_sha": "42f67879f0fb41a15090e0dd1125c3c5bd7476fe853f4db72d8f51afceab29e5",
+  "approximate_cutoff": 126563606025,
+  "native_sources": {
+    "gram_fast.cpp": "98e3075bb99c1c182ec529c27cf5ed00b15d565f425403915fcb6082efe9e341",
+    "gram_tours.cpp": "f8e86a5dc42f760096255482f9f3fab40265b794c86ac572fc7accc8d7f63cb0",
+    "gram_wide.cpp": "69cbeb1eb9bc6f282c4bec7e82160b179a0c8d70ac3eb032c75d3b9f8230189d",
+    "grow_hnf.py": "4a6ce9f9cf91e5fd84663adb30fb3df5766c83586b514235fef35c5684d0bf86",
+    "improve_frame.py": "ac462602a5ad5cfba2155cfb3e960dc8476cfb972e832f59d167783ecc3ec1b4"
+  },
+  "schedule": [
+    {
+      "index": 349,
+      "seed": 0,
+      "prefix": 274,
+      "step": 25,
+      "carry": true,
+      "seconds": 90
+    },
+    {
+      "delta": [
+        999,
+        1000
+      ],
+      "fast": true,
+      "deep": true,
+      "block": null,
+      "tours": 0,
+      "nodes": 0,
+      "wide": false
+    },
+    {
+      "delta": [
+        99,
+        100
+      ],
+      "fast": false,
+      "deep": false,
+      "block": 30,
+      "tours": 5,
+      "nodes": 140000,
+      "wide": false
+    },
+    {
+      "delta": [
+        995,
+        1000
+      ],
+      "fast": false,
+      "deep": false,
+      "block": 42,
+      "tours": 5,
+      "nodes": 650000,
+      "wide": false
+    },
+    {
+      "delta": [
+        995,
+        1000
+      ],
+      "fast": false,
+      "deep": false,
+      "block": 48,
+      "tours": 5,
+      "nodes": 950000,
+      "wide": false
+    },
+    {
+      "delta": [
+        995,
+        1000
+      ],
+      "fast": false,
+      "deep": false,
+      "block": 56,
+      "tours": 4,
+      "nodes": 1100000,
+      "wide": true
+    }
+  ],
+  "source_sha": "0f61ccca2f3ba8523649ba19cd89d768e270dd7956d9630784cfb2a7ed55025f",
+  "policy": "first stage with an exactly verified raw Approx-SVP qualifier"
+}

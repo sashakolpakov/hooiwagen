@@ -1,0 +1,20 @@
+{
+  "registry_pin": "ebe348105b5579d79871eb83ef675e6719978852",
+  "other_protocol_summary_fields": 6,
+  "ordinary_summary_diagnostics": 6,
+  "embedded_ordinary_summary_diagnostics": 8,
+  "summary_records_reviewed": 20,
+  "standalone_final_outputs": 0,
+  "new_intake_rows": 0,
+  "new_timing_rows": 0,
+  "original_census_counts": {
+    "timings_checked": 212,
+    "original_hnfs": 141,
+    "existing_registered_entries_checked": 2184,
+    "absent_signed_ids": 4020,
+    "literal_callback_ids": 4000,
+    "other_stored_result_ids": 20,
+    "dimension_lead_changes": 0,
+    "additional_historical_posting_comparisons": 0
+  }
+}

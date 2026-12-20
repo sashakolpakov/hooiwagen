@@ -1,0 +1,31 @@
+{
+  "started_utc": "2026-12-17T15:56:51.257045+00:00",
+  "completed_utc": "2026-12-17T16:02:13.797308+00:00",
+  "fixtures": 1396,
+  "archives": 243,
+  "actual_invocations": 30399,
+  "preflight_only_rows": 713477,
+  "completed_rows": 0,
+  "signed_outputs": 0,
+  "new_invocations": 1303,
+  "reused_prior_invocations": 29096,
+  "unique_wire_sha256": 1396,
+  "modes": {
+    "reused_verified_full_call_log": 93,
+    "new_first_call_remaining_preflight": 1303
+  },
+  "process_cpu_s": 49.789736,
+  "elapsed_s": 322.54138329206035,
+  "all_rank_thread_cpu_s": 49.58358083499999,
+  "files": {
+    "catalog-compatibility.csv": "a54ce78adb1929232862b707ad78a27238e690122686a9e4dc9ecb5878dc2ad6"
+  },
+  "pins": {
+    "reader": "498d9d2b385da84f6cfca4564f63e00e452cc8d8de7e5a7aee7727807e2c8d26",
+    "catalog": "efcbf735828293cf0e2593862690d7b78ea9b095bd35b8f1ac04b25daaebb6dd",
+    "prior_calls": "9a7ed437da4eaaaea88a2a1e2c9febcf4d90734f8025b8adde9d887bb9fd2852",
+    "indices": "e7c444a683acbb5ff380e037059a9ecd5bb01f22a3f33a3ae09c044c260c51ea",
+    "audit": "109c35440229c33b90bb42362c52640b8ffaf6cf648b209621e1b612d26ac56c"
+  },
+  "complete": true
+}

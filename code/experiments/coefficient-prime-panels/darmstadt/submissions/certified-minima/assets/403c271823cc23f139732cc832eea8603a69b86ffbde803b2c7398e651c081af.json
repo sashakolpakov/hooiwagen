@@ -1,0 +1,18 @@
+{
+  "rank": 56,
+  "index": 87,
+  "seed": 106,
+  "registry_commit": "fd8c1be10b838527700bf0fdd42e01648315b897",
+  "public_commit": "e31a9ace2e7bc9f2b3c089507ec502b96c4684a8",
+  "public_files": {
+    "count_panel.py": "31176fd4fdc606d1fec11ace68e639ae538152a16e340b971ddbf2c4603db7c9",
+    "closed_ball.cpp": "258950fa0e482d2d4213b93d4666781b1bf349b5f3aa822eb77affdd9c9412b0",
+    "public_forms.py": "e8f91a19a83da3d673e9b95ad119e86bae7bad5ce2c6e101230496691e92c0a2"
+  },
+  "cap": 3642262,
+  "hnf_sha256": "f41777dae515c9101a4169bcb4607a5ef732ab63ce1a555a26a6d134fcced88c",
+  "basis_sha256": "af47abda69501f3d5e05870f4eafb20acfc27d5ef88a4112323187e16cc0545e",
+  "preparation_receipt": "d70b3de31f8dde749125811b4c2fa6c14ab09b2fc6c8cba980f9a74f3ac14d5e",
+  "paid_benchmark_cpu": 0.7263636790000001,
+  "selection": "Smallest signed squared length from the released benchmark on the four fresh inputs (seeds 104\u2013107). The same-input signed word sets the inclusive radius."
+}

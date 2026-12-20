@@ -1,0 +1,15 @@
+{
+  "format": "hooiwagen.archived-audit-correction.v1",
+  "hnf_sha": "3585f55097d97677d3ecf2cdf64bc1c46bd5853b0e9e006a20e4cfde68fc4316",
+  "rank": 52,
+  "index": 53,
+  "seed": 165,
+  "field": "lower_form_packet",
+  "original_audit_sha256": "874e8301f4e5ca1a63858c01878612d670a6da1f909ea6889f8c9253e3cab6f0",
+  "corrected_audit_sha256": "7c93d875a8e752006d183627d6210339c86d982395ac047dee0c575a52152247",
+  "worker_input_sha256": "f8bb37a9840debb807ae7f8930eeb8e4e6e179ac19cbd6c8ad9d219b3af71ea4",
+  "worker_report_sha256": "ee58469b38bb25ed8e5003b3b2f37feb40829410a81ce74e5b3ed6de85a5335d",
+  "original_audit_generator_sha256": "c0004e64c712c43f04658f3bba84fd5627e566ba503174aff5e6faad74977f90",
+  "corrected_audit_generator_sha256": "7b89bc499eb42dcc6e7aaf9ab654700bb8c46a35d25115a7fa75e92ca7fa6d0f",
+  "note": "The original audit stored the preceding finite-run observations in lower_form_packet after reusing a variable. The corrected audit contains the 54 integer rows parsed from the archived worker-input.txt. That file matches enumerator_input_sha256 in the worker report. All other audit fields agree, including the completed node count, squared minimum and signed first shell."
+}

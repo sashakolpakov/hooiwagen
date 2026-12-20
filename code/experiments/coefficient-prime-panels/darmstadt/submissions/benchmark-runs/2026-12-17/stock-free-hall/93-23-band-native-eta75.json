@@ -1,0 +1,32 @@
+{
+  "rank": 60,
+  "index": 93,
+  "seed": 23,
+  "hnf_sha": "0b45c0270d88c268a31f50bfbf446530d7180e2e4a0dc761e1fbf0ef4591e158",
+  "basis_rank": 60,
+  "basis_absdet": 3368783511826005930796908172058469351650256257811088829573871019552745446664810624707893222572297261873105691140721651207413170880451538330697181205230699589809664527049343431214989,
+  "svp_q_max": 4401491,
+  "approx_q_max": 3748736696,
+  "basis_sha": "b17c240163961998d8b7d7e764b427ae364a8b83d7dc84a40ee2bd4cb8b4b470",
+  "basis_stats": "swaps 10000, active row 20\nswaps 20000, active row 14\ncomplete swaps 24172, reductions 149683",
+  "basis_min_q": 33374468,
+  "full_cpu": 0.79027,
+  "full_wall": 1.5405017910525203,
+  "basis_cpu": 0.784653,
+  "prep_cpu": 0.784653,
+  "native_code_sha": "de04c573201f8feb6160625880daba1611a0d58ab9846ed5ef98dbe34cb62664",
+  "native_binary_sha": "8d9e622da1d7a0b0fc5417ee3b577a6ea79398d88ddbd9ba513dd9c52e644646",
+  "best": {},
+  "phase_scanned": false,
+  "original_worker_receipt_sha": "85de61551cff6d5cafb3a6c105f9491fd6dfe8f755f05228155dd9cf5d69d67d",
+  "source_payload_sha": "92dde678f6be7e1f6e3cac652a856fa00dcf271da0f763189601cd4bc18b5045",
+  "parameters": [
+    60,
+    3,
+    4
+  ],
+  "delta": [
+    3,
+    4
+  ]
+}

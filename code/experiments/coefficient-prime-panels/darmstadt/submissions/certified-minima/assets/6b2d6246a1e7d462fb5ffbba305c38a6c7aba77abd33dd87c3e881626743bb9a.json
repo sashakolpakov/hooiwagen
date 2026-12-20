@@ -1,0 +1,22 @@
+{
+  "official_generator_url": "https://www.latticechallenge.org/ideallattice-challenge/download/generator.zip",
+  "official_zip_sha256": "69905a56319aa186f283ab28fc8594dc13478c342c734e823a25dd58662dbdbb",
+  "official_sources_sha256": {
+    "generate_ideal.cpp": "73b2ea6949252016f4dcecd9089cebb2fb327ed44fe51d6be23e4302473be240",
+    "tools.h": "bbae6d223f14d397b6a967c8a6a4fa1ea372781f87cd57aa9c3dca7fb4e29bd5",
+    "ideal.h": "b4483d6f6c6a693b6724d300f1fb15fe0ffc2d163e36f5c7607b66bb15e1ffb4",
+    "Makefile": "af1441a7507ea796321400155a0eff637ac0528a9679bdcd64cc05558067b4e8"
+  },
+  "ntl_version": "9.3.0",
+  "ntl_static_archive_sha256": "ca8c6407a31918671aed20b8e3f781f08b5b51c9e70568e0ecc6831d51501e07",
+  "generator_binary_sha256": "7db4981905dd25dc3e3508b449efeb3eca533ac869a870b07ee205d4662874a4",
+  "fresh_generator_binary_sha256": "b134c1a8b9dc71e37c808985d77fdd0da6ebc3d464d55fd36b8920930571b94d",
+  "verified_utc": "2026-12-18T01:43:21.415653+00:00",
+  "verified_distinct_inputs": 16,
+  "manifest_sha256": "feff8ecc67be4d4c5571a16ddc003107ca7b66212948bf9821f8e28fd49bd28f",
+  "producer_receipt_sha256": "853651e0ab3739284ca53bb5687837a2200f05f7ac39a645bb95f322745b96e0",
+  "match": "Each literal original HNF compares byte-for-byte across independent generator builds and satisfies its evaluation and footer.",
+  "prior_generator_build_receipt_sha256": "f92ff52600f15e5a93dc4ef465f5c34c13e647400552d515275c8b14c2938db5",
+  "generator_process_cpu_seconds": 0.16162700000000013,
+  "fresh_generator_process_cpu_seconds": 0.1593659999999998
+}

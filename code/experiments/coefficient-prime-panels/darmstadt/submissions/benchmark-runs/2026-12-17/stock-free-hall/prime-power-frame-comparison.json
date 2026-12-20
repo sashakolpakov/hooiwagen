@@ -1,0 +1,15 @@
+{
+  "rank": 294,
+  "index": 343,
+  "seed": 0,
+  "fixture_sha256": "0ec7080c09f43f4d5cb77198f119edc89effe5d42f74d7a3a22dc371ba0ae815",
+  "basis_sha256": "9c9e56db17a9f9da4e4410555392d86d103afa01bed98f028b3fbd2163e60113",
+  "basis_file": "343-0-3-4-p221-lazy-refined-999-1000-0-fast1-refined-99-100-0-b30-t5-n140000-refined-995-1000-0-b42-t5-n650000-refined-995-1000-0-b48-t5-n950000.basis.gz",
+  "rows": 221,
+  "paired_words_and_recipes": 221,
+  "general_cpu": 8.023082,
+  "structured_cpu": 5.130405000000001,
+  "general_best_q": 53141989085,
+  "structured_best_q": 53141989085,
+  "signatures_sha256": "d95b732958de22aaedb7a7d7c7eb8894e20658c22a51cb5c08d8f691a70799c9"
+}

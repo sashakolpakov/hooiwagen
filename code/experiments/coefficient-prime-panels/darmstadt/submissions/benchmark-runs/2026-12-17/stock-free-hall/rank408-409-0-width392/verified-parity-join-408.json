@@ -1,0 +1,12 @@
+{
+  "producer_sha": "9ce901e883e9ccabb4c09a959f208e3ef28d500dfd9ab90ae08045e0d212f163",
+  "verifier_sha": "8f57b1bd5d5afc415b9f4083c21f5efbe298617b063a9f7e0a6d097aaef21e8a",
+  "alt_quotient_rotation_partition": true,
+  "logged_sources": 1266,
+  "checked_pairs": 0,
+  "phase_grades": 0,
+  "approx_phases": 0,
+  "best_new_q": null,
+  "independent_cpu": 1.347286,
+  "independent_wall": 3.3324946253560483
+}

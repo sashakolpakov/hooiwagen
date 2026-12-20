@@ -1,0 +1,184 @@
+{
+  "rank": 16,
+  "index": 17,
+  "seed": 1734,
+  "input_sha256": "a347856e45eb45bb045589c3fa0e6e4dc274ff61d1738f7c3b8e0d1659ea72b9",
+  "platform": {
+    "system": "Linux",
+    "machine": "x86_64"
+  },
+  "hall": "svp",
+  "organizer_svp_q_max": 1301201,
+  "organizer_approx_q_max": 252154015,
+  "support": 16,
+  "metric": "centered",
+  "budget_seconds": 12.0,
+  "widths": [
+    16
+  ],
+  "tours": 2,
+  "nodes_per_window": 150000,
+  "basis_source": "cold HNF",
+  "compiler": [],
+  "preparation": [
+    {
+      "bits": 25,
+      "status": 0,
+      "cpu": 0.004799236999999984,
+      "wall": 0.004461835022084415,
+      "diagnostic": "complete swaps 210, reductions 439"
+    },
+    {
+      "bits": 50,
+      "status": 0,
+      "cpu": 0.004586571999999983,
+      "wall": 0.004283654008759186,
+      "diagnostic": "complete swaps 224, reductions 454"
+    },
+    {
+      "bits": 75,
+      "status": 0,
+      "cpu": 0.004594664000000054,
+      "wall": 0.004334925004513934,
+      "diagnostic": "complete swaps 215, reductions 457"
+    },
+    {
+      "bits": 100,
+      "status": 0,
+      "cpu": 0.004297381999999961,
+      "wall": 0.004040383995743468,
+      "diagnostic": "complete swaps 220, reductions 464"
+    },
+    {
+      "bits": 125,
+      "status": 0,
+      "cpu": 0.004157566000000029,
+      "wall": 0.003910374012775719,
+      "diagnostic": "complete swaps 222, reductions 454"
+    },
+    {
+      "bits": 150,
+      "status": 0,
+      "cpu": 0.004707282000000007,
+      "wall": 0.00433754498953931,
+      "diagnostic": "complete swaps 225, reductions 481"
+    },
+    {
+      "bits": 160,
+      "status": 0,
+      "cpu": 0.004217661999999983,
+      "wall": 0.003977963991928846,
+      "diagnostic": "complete swaps 92, reductions 247"
+    }
+  ],
+  "stages": [
+    {
+      "width": 16,
+      "status": 0,
+      "cpu": 0.007417357999999985,
+      "wall": 0.0072103980055544525,
+      "parameters": [
+        16,
+        995,
+        1000,
+        1,
+        16,
+        2,
+        150000,
+        0,
+        1301201
+      ],
+      "input_sha256": "8774ebfb0e483500c2b7959724ded95cccb0835c6cc86df272ad80f95367a834",
+      "trace_sha256": "607228cf6b08ee372d4d63aa5cf8d099f637c71b09637edf2ccdf3373ccf8a65",
+      "events": 4,
+      "live_prime_cycle": 17,
+      "live_phase_stride": 1,
+      "window_order": "spread",
+      "verification_and_phase_cpu": 0.00013690799999999115,
+      "verification_and_phase_wall": 0.00014689099043607712
+    }
+  ],
+  "qualifier": {
+    "q": 1029619,
+    "t0": -766,
+    "word": [
+      -298,
+      -421,
+      578,
+      -216,
+      -149,
+      -75,
+      285,
+      -110,
+      -18,
+      138,
+      -241,
+      108,
+      128,
+      245,
+      256,
+      175
+    ],
+    "cpu": 0.003467,
+    "wall": 0.0002752,
+    "row": 0,
+    "rotation": 10,
+    "tour": 0,
+    "window": 0,
+    "kind": "phase",
+    "width": 16
+  },
+  "targets": {
+    "svp": [
+      0,
+      1301201
+    ]
+  },
+  "runner_sha256": "0d959fd146854ef24d5aad8ef96980efee470108bbba982755bb54aea0e1130c",
+  "preparation_row_bits": 128,
+  "source_sha256": {
+    "gram_fast_wide_rows.cpp": "cf953165b87b1e6178d9564f683a176aff512678fe65b09a014e817cb25dc353",
+    "observed_tours_wide_rows.cpp": "fefcc015f8cfd9b385cd6e6209dffc4c954d71c34c915b9dac328ca5e97ab427"
+  },
+  "search_row_bits": 128,
+  "shared_build_sha256": "43cc58f80c0a961cddd69760d6fc366daf228d871e491bf634f078bc808eec43",
+  "preparation_cpu": 0.033865119,
+  "preparation_wall": 0.03187752599478699,
+  "initial_basis_sha256": "1b7a8b6ab8a6f63e29b4d16fd9d0b9a12440d22fa1372df990c499dd0296c7f7",
+  "target": [
+    0,
+    1301201
+  ],
+  "best_native": {
+    "q": 1029619,
+    "t0": -766,
+    "word": [
+      -298,
+      -421,
+      578,
+      -216,
+      -149,
+      -75,
+      285,
+      -110,
+      -18,
+      138,
+      -241,
+      108,
+      128,
+      245,
+      256,
+      175
+    ],
+    "cpu": 0.003467,
+    "wall": 0.0002752,
+    "row": 0,
+    "rotation": 10,
+    "tour": 0,
+    "window": 0,
+    "kind": "phase"
+  },
+  "outcome": "verified qualifier",
+  "total_cpu": 0.04352756999999996,
+  "total_wall": 0.04133963701315224
+}
