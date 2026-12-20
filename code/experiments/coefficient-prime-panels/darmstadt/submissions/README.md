@@ -16,6 +16,8 @@ The default summary groups repeated reads of the Hall standings and qualifying r
 
 For a local comparison on macOS or Linux use `python3 measure_summary.py --compare-mmap --pairs 6 --gains --theory`. It writes JSON to standard output and stops if report bytes or inputs change. Use a fixed store during measurements. The [technical plan](../../../../../TECHPLAN.md) records the measured tradeoffs, reproducibility instructions and open ideas.
 
+To measure startup, use `python3 measure_summary.py --compare-startup 4 --pairs 6 --gains --theory`. Each pair compares four fresh CLI processes with four calls to the same command in one process. The JSON gives costs per report, the highest child RSS in each group, and the individual child and request timings. The shared interpreter exits after each group. Every request reopens both databases.
+
 ## Database commands
 
 The registry maintains two databases with separate commands. Run them from this directory.

@@ -1,3 +1,4 @@
+import gzip
 import hashlib
 import io
 from contextlib import closing, redirect_stdout
@@ -152,6 +153,44 @@ class RegistrySummaryTest(unittest.TestCase):
             self.summary(self.store)
         self.assertEqual(self.signature(), before)
 
+    def test_repeated_requests_see_each_new_snapshot(self):
+        report = self.summary(self.store)
+        for name, change, expected in (
+            ('entries.sqlite3', "INSERT INTO observations VALUES ('s3')",
+             'Hall observations / distinct source receipts: 4 / 3.'),
+            ('certified-minima.sqlite3', "INSERT INTO certificates VALUES ('new')",
+             'Full-input certificates / complete first shells / signed shell entries: 4 / 1 / 2.'),
+        ):
+            with self.subTest(name=name):
+                self.assertNotIn(expected, report)
+                target = self.store / name
+                new = self.store / 'replacement.sqlite3'
+                new.write_bytes(target.read_bytes())
+                with closing(sqlite3.connect(new)) as db:
+                    db.execute(change)
+                    db.commit()
+                new.replace(target)
+                before = self.signature()
+                report = self.summary(self.store)
+                self.assertIn(expected, report)
+                for filename, (digest, _) in before.items():
+                    self.assertIn(f'{filename}  {digest}', report)
+                self.assertEqual(self.signature(), before)
+
+    def test_repeated_requests_recheck_evidence_with_unchanged_databases(self):
+        from registry_theory import receipt
+
+        raw = b'{"text":"checked receipt"}'
+        digest = hashlib.sha256(raw).hexdigest()
+        path = self.store / 'evidence' / (digest + '.gz')
+        path.parent.mkdir()
+        path.write_bytes(gzip.compress(raw))
+        with patch('registry_theory.format_theory', lambda db, home, table: receipt(home, digest)['text']):
+            self.assertIn('checked receipt', self.summary(self.store, '--theory'))
+            path.write_bytes(gzip.compress(b'{}'))
+            with self.assertRaisesRegex(ValueError, 'digest mismatch'):
+                self.summary(self.store, '--theory')
+
     def test_mapping_preserves_report_and_detects_atomic_replacement(self):
         before = self.signature()
         self.assertEqual(self.summary(self.store), self.summary(self.store, '--mmap'))
@@ -165,9 +204,13 @@ class RegistrySummaryTest(unittest.TestCase):
                     new.write_bytes(target.read_bytes())
                     new.replace(target)
                     return 'same data'
-                with patch.dict(sys.modules, benchmark_gains=Mock(format_gains=replace)):
+                gains = Mock(format_gains=Mock(side_effect=replace))
+                with patch.dict(sys.modules, benchmark_gains=gains):
                     with self.assertRaisesRegex(ValueError, 'changed while reading'):
                         self.summary(self.store, '--gains', '--mmap')
+                db, _ = gains.format_gains.call_args.args
+                with self.assertRaises(sqlite3.ProgrammingError):
+                    db.execute('SELECT 1')
 
     def test_gains_share_the_same_read_only_transaction(self):
         def gains(db, table):
@@ -191,6 +234,8 @@ class RegistrySummaryTest(unittest.TestCase):
         self.assertIn('archived gains\n\narchived checks', report)
         db, home, table = theory.format_theory.call_args.args
         gains.format_gains.assert_called_once_with(db, table)
+        with self.assertRaises(sqlite3.ProgrammingError):
+            db.execute('SELECT 1')
         self.assertEqual(home, self.store.resolve())
         self.assertEqual(self.signature(), before)
 

@@ -13,11 +13,11 @@ Measure the CPU time a user spends producing one correct report. Also record ela
 | T01 | Adopted | Avoid repeated SQL work in the registry census. | Compare the full read-only command with the same two database snapshots. Require identical report bytes and unchanged databases. |
 | T02 | Adopted | Add repeatable resource measurements for reports. | Run in fresh processes, alternate the order of the two versions and keep the individual timings. |
 | T03 | Opt-in | Memory-map read-only storage where copying is expensive. | Compare CPU, page faults and memory for large reports. Check that replacing a database during a read is still detected. |
-| T04 | Proposed | Reuse a worker for repeated administrative requests. | Measure startup separately. Check that each request sees the intended snapshot and closes stale handles. |
+| T04 | Measured | Reuse a worker for repeated administrative requests. | Measure startup separately. Check that each request sees the intended snapshot and closes stale handles. |
 | T05 | Profiled | Update changed registry records incrementally. | Compare against full rebuilds after additions, revisions and removals. Test rollback if a write fails. |
 | T06 | Profiled | Cache validation of unchanged archive files. | Key by content digest, validation version and dependencies. Test invalidation and preserve independent full verification. |
-| T07 | Proposed | Try compiled routines for expensive report formatting or data conversion. | Profile first. Include conversion time and keep the portable implementation for output comparisons. |
-| T08 | Proposed | Evaluate SIMD or assembly for a measured bottleneck in bulk data processing. | Compare against optimized library code on the intended CPU. Check unsupported CPUs and small or irregular inputs. |
+| T07 | On hold | Try compiled routines for expensive report formatting or data conversion. | Profile first. Include conversion time and keep the portable implementation for output comparisons. |
+| T08 | On hold | Evaluate SIMD or assembly for a measured bottleneck in bulk data processing. | Compare against optimized library code on the intended CPU. Check unsupported CPUs and small or irregular inputs. |
 | T09 | Profiled | Index submission history by entry ID for generator reports. | Check CSV bytes and summary counts, include index construction and measure the full refresh before adoption. |
 
 ## How to maintain this file
@@ -71,9 +71,80 @@ The first comparison changes the reporting code. The second keeps the revised co
 
 Each JSON record contains the run order, wall and CPU seconds, peak process RSS in bytes, minor and major page faults, host details, and SHA-256 digests of both databases, the reporting modules and the identical output. The report itself checks the theory evidence against its stored digests. The harness rejects empty or unequal outputs and stops on changed database or measured module hashes. The registry summary separately checks for atomic replacement of either database during a read.
 
+## Repeated requests and refreshes
+
+### 19 December 2026 · T04 test specification
+
+Each command starts Python, imports the registry and parses the command line before reading either database. The share of CPU spent here is unknown. Measure CPU to the first summary call separately from the cost of a complete report. Compare four ordinary invocations with four calls to the same CLI in one fresh interpreter. Alternate the order across six pairs on the T01 snapshot with both optional sections enabled and mapping off. Include process startup and exit in both totals. Keep individual timings and compare CPU per report and peak process RSS. Repeat on the preceding registry revision with the same settings.
+
+Require each report to match the ordinary command byte for byte, preserve both databases and recheck the evidence on every request. Test replacement of each database between calls and closure of connections on success and failure. Keep reuse confined to the measurement tool unless the comparison justifies a separate user-facing change. Report observed costs separately from any projected savings.
+
+### T04 results
+
+Starting the interpreter and reaching the first summary call took about **12.1%** of the CPU time of one fresh report on both snapshots. The median fell from 98.1 to 1.8 ms for later calls on the [original snapshot](code/experiments/coefficient-prime-panels/darmstadt/submissions/benchmark-runs/2026-12-19/registry-startup-a242c631b.json) and from 101.5 to 1.9 ms on the [preceding snapshot](code/experiments/coefficient-prime-panels/darmstadt/submissions/benchmark-runs/2026-12-19/registry-startup-e9d8d4a00.json). The two revisions share much of their content.
+
+| Snapshot | Requests per process | CPU s/report | Elapsed s/report | Peak RSS, MiB | Minor faults/report | Major faults/report |
+|---|---:|---:|---:|---:|---:|---:|
+| a242c631b | 1 | 0.8085 | 1.814 | 51.40 | 4,191.50 | 55.75 |
+| a242c631b | 4 | 0.7238 | 1.686 | 48.52 | 1,035.25 | 12.13 |
+| e9d8d4a00 | 1 | 0.8364 | 2.115 | 50.75 | 4,184.00 | 61.25 |
+| e9d8d4a00 | 4 | 0.7537 | 2.078 | 51.85 | 1,098.63 | 11.50 |
+
+Each row gives the median of six groups. For each group, divide the sum of the child costs by four and use the largest child peak RSS without dividing. All 48 reports per snapshot matched its ordinary CLI bytes. Neither database hash changed. Tests also cover changed evidence with unchanged databases, mid-read replacement, new snapshots between requests and handle closure on success and failure.
+
+Reuse took less CPU in all 12 pairs. Median CPU per report fell by **10.48%** and **9.89%** respectively. The measured differences across 24 reports per arm were 2.17 and 2.39 CPU seconds. At the median rates, 1,000 reports in groups of four would save 0.0235 and 0.0230 CPU-hours respectively. Elapsed time improved in only four pairs out of six on each input. Median peak RSS rose by 1.10 MiB on the repeat.
+
+Keep reuse in the measurement tool. The experiment assumes four consecutive requests. We have no measured frequency of such requests in production. It used the same local Apple M5 configuration as T01 with one child at a time, low priority and no cache flush. Energy and remote savings are unavailable.
+
+### How to repeat T04
+
+Use the reporting modules from `0263f8c10b46b93dcdc9f8a92c5e1fad6445c9bb` with the updated [measurement script](code/experiments/coefficient-prime-panels/darmstadt/submissions/measure_summary.py) and [batch child](code/experiments/coefficient-prime-panels/darmstadt/submissions/_summary_batch.py). The records pin all seven files by SHA-256. From the checkout root, export only the two indexes and the evidence directory for each input. The measurements used the ten referenced evidence files from each revision. Exporting the entire directory also supplies those files.
+
+```sh
+reports=code/experiments/coefficient-prime-panels/darmstadt/submissions
+for rev in a242c631b333b78e50de555a2e3fdf96f0435b3f e9d8d4a006cf6ef1453e58487c2e12e4a4ad4ccb
+do
+    store=$(mktemp -d)
+    git archive "$rev:$reports" entries.sqlite3 certified-minima.sqlite3 evidence | tar -x -C "$store"
+    nice -n 15 python3 -B "$reports/measure_summary.py" --compare-startup 4 \
+        --pairs 6 --gains --theory --store "$store"
+done
+```
+
+The baseline launches four ordinary commands sequentially. The candidate runs `registry.main()` four times in one process, parsing the arguments and flushing output each time. Both arms start fresh in every pair. The parent checks every report separately, including the first call. Preparation, parent checks and reading back the output are outside the child clocks. Child totals include the batch instrumentation, final timing record and interpreter shutdown where applicable.
+
+The first dispatch is process CPU from startup through entry to `registry_summary()` in the batch child. Later dispatches start after the previous flush. Optional imports inside the summary count as report work. Dividing median first dispatch by median fresh CPU per report estimates the startup share. This estimate includes the probe setup. The per-request `cli_elapsed_s` starts at the call to `registry.main()`. Use the complete child totals for the comparison.
+
+### T05 and T06 · Administrative changes
+
+Across [three committed refreshes](code/experiments/coefficient-prime-panels/darmstadt/submissions/benchmark-runs/2026-12-19/registry-refresh.md), 98.40% to 99.92% of the resulting catalog rows were byte-identical to their predecessors. Changes to existing rows affected only observations. All previously tracked evidence files survived unchanged. There were no deletions. These counts measure content reuse potential only. The full rebuild and validation paths remain unchanged.
+
+### T07 and T08 · Formatting profile
+
+Separate diagnostic runs on the two T04 inputs reproduced the same report hashes. The eight calls to `format_table` took about 3 ms total in each run, and the 53 calls to `_reductions` took about 1 ms total. SQLite connection `execute` calls alone accounted for 501 of 842 ms and 520 of 867 ms. These profiles include instrumentation overhead and exclude interpreter startup. Neither identified a reason to compile formatting routines or write custom SIMD code.
+
+To repeat the profile with each T04 store, run this command from the checkout root with `reports` and `store` set as above.
+
+```sh
+PYTHONPATH="$reports" nice -n 15 python3 -B - "$store" <<'PY'
+import cProfile, hashlib, io, pstats, sys, time
+from contextlib import redirect_stdout
+import registry
+
+sys.argv = ['registry.py', '--store', sys.argv[1], 'summary', '--gains', '--theory']
+profile = cProfile.Profile(time.process_time)
+with redirect_stdout(io.StringIO()) as out:
+    profile.runcall(registry.main)
+print(hashlib.sha256(out.getvalue().encode()).hexdigest())
+stats = pstats.Stats(profile).strip_dirs().sort_stats('tottime')
+stats.print_stats(10)
+stats.print_stats('format_table|_reductions|_percent')
+PY
+```
+
 ## Next decision
 
-Measure the fraction of time spent on repeated report startup before taking up T04. For T05 and T06, first quantify how much of an administrative refresh is unchanged and test a complete rebuild against any incremental result. Keep T07 and T08 on hold until a profile identifies CPU-heavy formatting or data conversion that the existing libraries do not handle efficiently.
+Measure how frequently administrative requests arrive in groups before introducing a persistent worker. For T05 and T06, measure where a refresh spends CPU. Any incremental implementation needs comparison with a full rebuild after additions, revisions and removals, rollback tests for failed writes and explicit cache invalidation tests when dependencies or validation rules change.
 
 ## 19 December 2026 · Administrative profiles
 
