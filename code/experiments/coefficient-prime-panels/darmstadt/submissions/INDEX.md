@@ -2,7 +2,7 @@
 
 [End-to-end Hooiwagen queue](Darmstadt-Review.zip) · [Historical method comparisons](HOOIWAGEN-ENTRIES.csv) · [Whole-list assessment](WHOLE-LIST.md) · [Every posting](ALL-POSTINGS.csv) · [Vacancies and replacements](HALL-DIMENSIONS.csv)
 
-29320 distinct signed vectors on 2337 organizer inputs. 6439 public organizer posting observations across 15 archived snapshots. 121 manual submission status events recorded.
+29324 distinct signed vectors on 2337 organizer inputs. 6439 public organizer posting observations across 15 archived snapshots. 121 manual submission status events recorded.
 
 ## End-to-end Hooiwagen Approx-SVP package
 
@@ -22284,7 +22284,7 @@ The shortest archived vector can be a credited reference or an above-cutoff rese
 | 84 | 129 | 11 | 1 | [532,357,842](vectors/129-11/532357842-d1507fbb52acd131.txt) | — |
 | 84 | 129 | 129 | 2 | [7,394,762](vectors/129-129/7394762-75c4a3987597d251.txt) | — |
 | 84 | 129 | 131 | 2 | [7,262,828](vectors/129-131/7262828-0d83e8a933ce1a4b.txt) | — |
-| 84 | 129 | 133 | 2 | [6,453,892](vectors/129-133/6453892-7a20c87ccfbb06bf.txt) | — |
+| 84 | 129 | 133 | 3 | [6,453,892](vectors/129-133/6453892-7a20c87ccfbb06bf.txt) | — |
 | 84 | 129 | 137 | 2 | [7,365,066](vectors/129-137/7365066-78e0037f2f6dfe4d.txt) | — |
 | 84 | 129 | 139 | 2 | [7,247,966](vectors/129-139/7247966-301663d79312c425.txt) | — |
 | 84 | 129 | 145 | 2 | [7,962,178](vectors/129-145/7962178-b1e39b0f8cf1a13b.txt) | — |
@@ -22490,7 +22490,7 @@ The shortest archived vector can be a credited reference or an above-cutoff rese
 | 100 | 101 | 432 | 2 | [12,208,026](vectors/101-432/12208026-296f7c80ebec3e69.txt) | — |
 | 100 | 125 | 0 | 6 | [6,550,096](vectors/125-0/6550096-74708b10b3777bc3.txt) | — |
 | 100 | 125 | 1 | 1 | [12,988,207](vectors/125-1/12988207-dfbdafcf72c42adb.txt) | — |
-| 100 | 125 | 2 | 6 | [10,913,032](vectors/125-2/10913032-e62c32c56502fb0f.txt) | — |
+| 100 | 125 | 2 | 8 | [10,913,032](vectors/125-2/10913032-e62c32c56502fb0f.txt) | — |
 | 100 | 125 | 3 | 1 | [12,356,695](vectors/125-3/12356695-ecfc66077574b399.txt) | — |
 | 100 | 125 | 9 | 2 | [13,242,955](vectors/125-9/13242955-dfeed59369007cb0.txt) | — |
 | 100 | 125 | 36 | 3 | [10,940,527](vectors/125-36/10940527-174e3c557bba6b40.txt) | — |
@@ -22589,7 +22589,7 @@ The shortest archived vector can be a credited reference or an above-cutoff rese
 | 164 | 249 | 0 | 4 | [10,991,243](vectors/249-0/10991243-ad9d28b56e0ae6c4.txt) | — |
 | 164 | 332 | 0 | 3 | [32,528,960](vectors/332-0/32528960-c5830bb567efbfd9.txt) | — |
 | 164 | 498 | 0 | 3 | [67,030,104](vectors/498-0/67030104-5c30488cb7513284.txt) | — |
-| 166 | 167 | 0 | 4 | [54,858,977](vectors/167-0/54858977-bca9c1a166725d03.txt) | — |
+| 166 | 167 | 0 | 5 | [54,858,977](vectors/167-0/54858977-bca9c1a166725d03.txt) | — |
 | 166 | 167 | 6 | 2 | [81,855,783](vectors/167-6/81855783-c215567b375080b7.txt) | — |
 | 166 | 334 | 0 | 1 | [34,779,356](vectors/334-0/34779356-ccc73a1d2cc11c8f.txt) | — |
 | 166 | 334 | 5101 | 1 | [52,711,482](vectors/334-5101/52711482-317c880c7acaf46a.txt) | — |
