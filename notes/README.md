@@ -2,6 +2,8 @@
 
 **Alexander Kolpakov — Advent 2026**
 
+For an introduction to residue classes, cyclotomic towers and torsors, see [What does a residue remember?](manuscript/guides/tensors-and-torsors.md) or the [short Sphinx tutorial](../docs/residues.rst).
+
 The 47 working chapters cover ordinary integral unit and summand recovery, canonical filtration, and complete fixed-radius affine balls and sublinear length approximation at fixed native rank. [Results](advent-2026-working/RESULTS_AND_REMAINING_GAP.md) · [Introduction](advent-2026-working/INTRODUCTION.md) · [Chapter index](advent-2026-working/README.md)
 
 Every minimizer of the single-prime Euclidean reduction decodes to an original shortest vector. A complementary algorithm searches paths that decode to genuine lattice vectors. Its input-dependent cost can be bounded by the smaller of the two response counts at each cut. Scalar moments on a product of original words support exact threshold tests. Joint moments can instead identify low-dimensional sections for original-word recovery. [Exact search and original-word recovery](advent-2026-working/FINITE_CAP_ARITHMETIC_CERTIFICATES_AND_ORIGINAL_WORD_RECOVERY.md)

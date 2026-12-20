@@ -19,7 +19,7 @@ The wrapper only dispatches a program when explicitly invoked. No mathematical r
 
 Current document tools:
 
-- [Manuscript builder](build_manuscripts.py): isolated builds of all six standalone publication editions, selected with `--title` or built together.
+- [Manuscript builder](build_manuscripts.py): isolated builds of all seven standalone publication editions, selected with `--title` or built together.
 - [Decoding compatibility command](manuscript/package.py): builds the gadget/ideal editions through the same builder, without regenerating historical archives.
 - [Repository link checker](check_repository.py): static checks of current entry-point links and migration preservation.
 

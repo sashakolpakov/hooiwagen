@@ -1,6 +1,65 @@
 {
   "metric": "Ordinary squared Euclidean length on the official coefficient HNF, conductor twice the dimension.",
-  "scope": "The rank-128 verifiers reconstruct the two full original exclusions. At ranks 512 and 1,024 the compact reader replays the upper bounds and lower-endpoint transfers. The lower transfers use the pinned earlier profile exclusions, cofactor certificates and inverse enclosures.",
+  "scope": "current_intervals records the full-ideal intervals reviewed on 2026-12-17. The later lower bounds and the rank-128 seed-one signed upper are identified by receipt hashes. Their complete later input files are outside this public package. The cases array preserves the preceding public replay, including its terminal caps, clocks and source hashes. All four high-rank packing ceilings can be reproduced from the published files.",
+  "reviewed_on": "2026-12-17",
+  "current_intervals": [
+    {
+      "rank": 128,
+      "seed": 0,
+      "lower": 2304501,
+      "upper": 8757825,
+      "upper_type": "attained",
+      "independent_lower_receipt_sha256": "f081583f8ec61439924313712c1058dc4b124de34392ffcddc526f97934fd99e"
+    },
+    {
+      "rank": 128,
+      "seed": 1,
+      "lower": 2129501,
+      "upper": 13293838,
+      "upper_type": "attained",
+      "independent_lower_receipt_sha256": "05636aa0b0f2fe23fd1f9f41dccd9641d05a98416995ebfba38ba4aa5795e677",
+      "independent_upper_receipt_sha256": "36a0a2e3eb4feb1510f258877d73214ae1b13aa2e812b9716c4591c3b0163cd4",
+      "signed_text_sha256": "c5d190043d36e8964348d5096e0d6437df02aabd691e916c2355727cc80817e8"
+    },
+    {
+      "rank": 512,
+      "seed": 0,
+      "lower": 1149899,
+      "upper": 59525669,
+      "upper_type": "packing"
+    },
+    {
+      "rank": 512,
+      "seed": 1,
+      "lower": 1136849,
+      "upper": 59484683,
+      "upper_type": "packing"
+    },
+    {
+      "rank": 1024,
+      "seed": 0,
+      "lower": 1092159,
+      "upper": 115466117,
+      "upper_type": "packing",
+      "exhibited_squared_norm": "33715925071433049071"
+    },
+    {
+      "rank": 1024,
+      "seed": 1,
+      "lower": 1089805,
+      "upper": 115457274,
+      "upper_type": "packing",
+      "exhibited_squared_norm": "33272215304152020619"
+    }
+  ],
+  "reviewed_receipts": {
+    "rank128_lower_summary_sha256": "c7ff4a56d2dc16d6220bb18d3c6a66c05533a219132e9fa0bdf8a1f46bd2bb0c",
+    "rank512_and_1024_independent_lower_receipt_sha256": "f19f1d7166289f25fc8442a15a7afe37589a27f344f9a901ba999223e7c0e77f",
+    "rank512_seed0_supplement_summary_sha256": "4e6df8577078ba0554242f2140c691e207c34bfa23ec144cb17914ad73b97275",
+    "published_packing_and_prior_lower_output": "whole-four/checked.json",
+    "published_packing_and_prior_lower_output_sha256": "ef4c643d0d5c67a4ad0a0717afdfb84385889085f3958c8fbd3a70395b55b55b",
+    "rank1024_exhibited_word_audit_sha256": "e5d8a741da632503c60cfc1811f4b609e13fb51c7f3acf0ecde4e6e8e1a3f03c"
+  },
   "cases": [
     {
       "rank": 128,

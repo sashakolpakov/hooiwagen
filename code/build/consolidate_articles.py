@@ -26,7 +26,7 @@ def focused_article(text, title_id, config):
         return text
     if title_id not in {
         "small-carries", "code-lattices", "random-principal-ideals",
-        "cyclotomic-filters", "quantum-readout",
+        "cyclotomic-filters", "quantum-readout", "tensors-and-torsors",
     }:
         return text
 
@@ -58,6 +58,10 @@ def focused_article(text, title_id, config):
             r"The \hyperlink{filter-worked-example}{degree-sixteen example} starts with "
             "the two input matrices and ends with the complete list of shortest vectors.")
         destination = "ref:cyclotomic-filters"
+    elif title_id == "quantum-readout":
+        # The preserved Quantum source also printed its author in the running head.
+        text = text.replace(r"\fancyhead[R]{\small Alexander Kolpakov}", "", 1)
+        destination = "ref:decoding-theory"
     else:
         destination = "ref:decoding-theory"
 
@@ -65,7 +69,7 @@ def focused_article(text, title_id, config):
             + _link(config, destination, REFERENCE_TITLE) + ".\n")
     if title_id != "small-carries":  # Its source already includes the disclosure.
         role = ("the exposition and the checks of the worked examples"
-                if title_id == "quantum-readout" else
+                if title_id in {"quantum-readout", "tensors-and-torsors"} else
                 "the mathematical arguments, drafting and computational checks")
         note = r"\par\smallskip\noindent OpenAI Codex assisted with " + role + ".\n" + note
     return text.replace(r"\end{document}", note + r"\end{document}", 1).replace(

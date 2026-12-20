@@ -193,7 +193,10 @@ Here is the dimension-dependent constant. On \([0,1]\) with probability density 
           =\binom{n+T}{T}^{\!2}.
 \]
 The equality telescopes; orthogonality follows by integrating the Rodrigues expression
-\([j!t^{n-1}]^{-1}(d/dt)^j[t^{n+j-1}(t-1)^j]\).
+\[
+ \frac{1}{j!\,t^{n-1}}\frac{\mathrm d^{\,j}}{\mathrm d t^{\,j}}
+ \bigl[t^{n+j-1}(t-1)^j\bigr].
+\]
 For a point \(x\in C\), disintegrate volume into rays from \(x\). Convexity makes each ray an interval, and its scaled radial law is \(nt^{n-1}dt\). Applying the endpoint inequality on each ray proves (43.17), also at boundary points.
 
 Neither inequality is an assertion about the number or distribution of lattice words. The [rectangle proof](../research-audits/global-unconditional-audit-2026-12-06/RECTANGULAR_CARRY_CHAMBERS_EXACT_METRICS_AND_INTEGRAL_POLYNOMIAL_PREFIXES.md) and [convex point-factor proof](../research-audits/global-unconditional-audit-2026-12-06/CONVEX_BODY_POINT_FACTORS_AND_COMPATIBLE_HOMOGENEOUS_CAP_GRAMS.md) give the complete derivations.

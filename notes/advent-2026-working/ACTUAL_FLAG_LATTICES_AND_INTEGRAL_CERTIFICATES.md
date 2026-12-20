@@ -6,203 +6,247 @@ This chapter constructs the flag-tensor lattices, their compact bases and metric
 
 ## 1. The real coefficient ring and its written arithmetic
 
-Let N be a power of two, z a primitive 4N-th root of unity, E=Q(z+z^(-1)), and O=Z[z+z^(-1)], the ring of integers of this totally real degree-N field. Write tr=Tr_(E/Q)/N. Set theta_0=1 and theta_j=z^j+z^(-j) for 1<=j<N. For N=1 the ring is Z. The standard cyclotomic integer-ring description is a named algebraic-number-theory foundation; the normalization and computational consequences used below are proved here.
+Let \(N\) be a power of two, \(z\) a primitive \(4N\)-th root of unity, \(E=\mathbb Q(z+z^{-1})\), and \(O=\mathbb Z[z+z^{-1}]\), the ring of integers of this totally real degree-\(N\) field. Write \(\operatorname{tr}=\operatorname{Tr}_{E/\mathbb Q}/N\). Set \(\theta _{0}=1\) and \(\theta _{j}=z^{j}+z^{-j}\) for \(1\le j<N\). For \(N=1\) the ring is \(\mathbb Z\). The standard cyclotomic integer-ring description is a named algebraic-number-theory foundation; the normalization and computational consequences used below are proved here.
 
-The theta_j are an integral basis, orthogonal for tr(xy), with squared lengths 1,2,...,2. Extending theta_j=z^j+z^(-j) to positive indices, we have theta_N=0 and theta_(N+j)=-theta_(N-j) for 0<j<N. For 1<=j,l<N with j!=l, theta_j theta_l=theta_(j+l)+theta_|j-l|, and theta_j^2=theta_(2j)+2. These identities, together with theta_0=1, show that their integer span is O. Nonconstant relevant powers of z have zero trace, proving orthogonality. Moreover |theta_(j,v)|<=2 at every real embedding v. It follows that the normalized-trace dual is
+The \(\theta _{j}\) are an integral basis, orthogonal for \(\operatorname{tr}(xy)\), with squared lengths \(1,2,\ldots,2\). Extending \(\theta _{j}=z^{j}+z^{-j}\) to positive indices, we have \(\theta _{N}=0\) and \(\theta _{N+j}=-\theta _{N-j}\) for \(0<j<N\). For \(1\le j,l<N\) with \(j\ne l, \theta _{j} \theta _{l}=\theta _{j+l}+\theta _{\lvert j-l\rvert}\), and \(\theta _{j}^{2}=\theta _{2j}+2\). These identities, together with \(\theta _{0}=1\), show that their integer span is \(O\). Nonconstant relevant powers of \(z\) have zero trace, proving orthogonality. Moreover \(|\theta _{j,v}|\le 2\) at every real embedding \(v\). It follows that the normalized-trace dual is
 
-    O^#=Z theta_0 + sum_(1<=j<N) Z(theta_j/2),
-    O subset O^# subset (1/2)O,   4(O^#)^2 subset O.   (1)
+\begin{align*}
+ & O^{\#}=\mathbb Z \theta _{0} + \sum _{1\le j<N} \mathbb Z(\theta _{j}/2), \\
+ & O \subset  O^{\#} \subset  (1/2)O,   4(O^{\#})^{2} \subset  O. \tag{1}
+\end{align*}
 
-An element of E is encoded by rational theta-coordinates. A fractional ideal is encoded by a denominator and an integer HNF basis. A lattice U of native rank delta is written as
+An element of \(E\) is encoded by rational \(\theta\)-coordinates. A fractional ideal is encoded by a denominator and an integer HNF basis. A lattice \(U\) of native rank \(\delta\) is written as
 
-    U=direct_sum_(a=1)^delta a_a e_a
+\begin{align*}
+ & U=\bigoplus _{a=1}^{\delta} a_{a} e_{a}
+\end{align*}
 
-with fractional ideals a_a and a positive-definite symmetric Gram H=(h(e_a,e_b)) over E. At each real embedding v, H_v is a positive real Gram. Its Euclidean norm is the mean of these forms over the N embeddings. Thus the ordinary rank is N delta. A pseudo-basis is this list of ideals and vectors; it does not assert that U is free over O.
+with fractional ideals \(a_{a}\) and a positive-definite symmetric Gram \(H=(h(e_{a},e_{b}))\) over \(E\). At each real embedding \(v, H_{v}\) is a positive real Gram. Its Euclidean norm is the mean of these forms over the \(N\) embeddings. Thus the ordinary rank is \(N \delta\). A pseudo-basis is this list of ideals and vectors; it does not assert that \(U\) is free over \(O\).
 
-All exact field arithmetic reduces to rational arithmetic in N coordinates. Ideal multiplication uses the products of written basis elements and HNF. The inverse ideal is the solution set of the rational linear integrality conditions x a subset O; it is obtained by integer linear algebra, without factoring the ideal. Exact HNF/Smith algorithms and their polynomial bit complexity are standard arithmetic foundations used throughout. A bound beta on the whole input includes N, delta, all ideal bases and every Gram entry.
+All exact field arithmetic reduces to rational arithmetic in \(N\) coordinates. Ideal multiplication uses the products of written basis elements and HNF. The inverse ideal is the solution set of the rational linear integrality conditions \(x a\subset O\); it is obtained by integer linear algebra, without factoring the ideal. Exact HNF/Smith algorithms and their polynomial bit complexity are standard arithmetic foundations used throughout. A bound \(\beta\) on the whole input includes \(N, \delta\), all ideal bases and every Gram entry.
 
-A saturated section U intersect W_E, for a written E-subspace W_E, is computed as an integer kernel in the given Z-basis of U. Its pseudo-basis can also be acquired explicitly. Intersect U with an increasing field flag, producing W_i with one-dimensional successive field spans. If pi_i is the new coordinate functional, the ideal b_i=pi_i(W_i) is generated by the images of a Z-basis w_l. Compute c_l in b_i^(-1) with sum_l c_l pi_i(w_l)=1; such coefficients exist because b_i b_i^(-1)=O, and an integer linear system finds them. Then f_i=sum_l c_l w_l satisfies b_i f_i subset W_i and
+A saturated section \(U \cap  W_{E}\), for a written \(E\)-subspace \(W_{E}\), is computed as an integer kernel in the given \(\mathbb Z\)-basis of \(U\). Its pseudo-basis can also be acquired explicitly. Intersect \(U\) with an increasing field flag, producing \(W_{i}\) with one-dimensional successive field spans. If \(\pi _{i}\) is the new coordinate functional, the ideal \(b_{i}=\pi _{i}(W_{i})\) is generated by the images of a \(\mathbb Z\)-basis \(w_{l}\). Compute \(c_{l}\) in \(b_{i}^{-1}\) with \(\sum _{l} c_{l} \pi _{i}(w_{l})=1\); such coefficients exist because \(b_{i} b_{i}^{-1}=O\), and an integer linear system finds them. Then \(f_{i}=\sum _{l} c_{l} w_{l}\) satisfies \(b_{i} f_{i} \subset  W_{i}\) and
 
-    W_i=W_(i-1) direct_sum b_i f_i.
+\begin{align*}
+ & W_{i}=W_{i-1} \bigoplus  b_{i} f_{i}.
+\end{align*}
 
-This constructs an adapted pseudo-basis and a complement to every saturated section. For quotients, replace each complement vector by its orthogonal projection, computed by a rational Schur complement in H. Every lattice or quotient below uses this actual arithmetic group and metric.
+This constructs an adapted pseudo-basis and a complement to every saturated section. For quotients, replace each complement vector by its orthogonal projection, computed by a rational Schur complement in \(H\). Every lattice or quotient below uses this actual arithmetic group and metric.
 
 ## 2. Degrees, determinants and the real-field reduction
 
-For a lattice M=direct_sum_i b_i f_i of native rank r, define
+For a lattice \(M=\bigoplus _{i} b_{i} f_{i}\) of native rank \(r\), define
 
-    deg M=-(1/N)log Norm(product_i b_i)
-          -(1/(2N))sum_v log det(h_v(f_i,f_j)),
-    mu(M)=deg M/r.                                  (2)
+\begin{align*}
+ & \operatorname{deg} M=-(1/N)\log  \operatorname{Norm}(\prod _{i} b_{i}) \\
+ & -(1/(2N))\sum _{v} \log  \det (h_{v}(f_{i},f_{j})), \\
+ & \mu (M)=\operatorname{deg} M/r. \tag{2}
+\end{align*}
 
-The product formula proves independence of the pseudo-basis. The wedge of a pseudo-basis transforms its coefficient ideal by the inverse determinant of the basis change, exactly canceling the Gram change. The integral theta-basis has covolume 2^((N-1)/2), so the ordinary Euclidean covolume is
+The product formula proves independence of the pseudo-basis. The wedge of a pseudo-basis transforms its coefficient ideal by the inverse determinant of the basis change, exactly canceling the Gram change. The integral \(\theta\)-basis has covolume \(2^{(N-1)/2}\), so the ordinary Euclidean covolume is
 
-    det_Z(M)=2^(r(N-1)/2) exp(-N deg M).              (3)
+\begin{align*}
+ & \det _{\mathbb Z}(M)=2^{r(N-1)/2} \exp (-N \operatorname{deg} M). \tag{3}
+\end{align*}
 
-Degrees add in a saturated exact sequence with quotient metric: this follows by taking an adapted pseudo-basis and factoring its Gram determinant. A finite-index inclusion M' subset M satisfies deg M'=deg M-(1/N)log[M:M']. Tensor products add slopes; the degree of wedge^g M is binom(r-1,g-1) deg M. Both identities follow by diagonalizing the real Gram at each place and counting the products of its eigenvalues, together with the same counts for the coefficient ideals.
+Degrees add in a saturated exact sequence with quotient metric: this follows by taking an adapted pseudo-basis and factoring its Gram determinant. A finite-index inclusion \(M' \subset  M\) satisfies \(\operatorname{deg} M'=\operatorname{deg} M-(1/N)\log [M:M']\). Tensor products add slopes; the degree of \(\wedge ^{g} M\) is \(\binom{r-1}{g-1} \operatorname{deg} M\). Both identities follow by diagonalizing the real Gram at each place and counting the products of its eigenvalues, together with the same counts for the coefficient ideals.
 
-Only finitely many saturated native-rank-g sections have degree above a prescribed lower bound. By (3) they are ordinary saturated sublattices of rank Ng with bounded covolume, so the exterior-lattice finiteness argument of the preceding chapter applies. Define d_U(g) as the largest degree of such a section, with d_U(0)=0 and d_U(delta)=deg U. The canonical polygon p_U is the least concave majorant of these delta+1 numbers. For a finite collection W of actual saturated sections containing 0,U, define p_W as the upper convex-hull boundary of their points (rank W,deg W). Then p_W<=p_U. This definition suffices for the certificate theorem below; the later exact-filtration chapter will prove how to acquire every vertex.
+Only finitely many saturated native-rank-\(g\) sections have degree above a prescribed lower bound. By (3) they are ordinary saturated sublattices of rank \(Ng\) with bounded covolume, so the exterior-lattice finiteness argument of the preceding chapter applies. Define \(d_{U}(g)\) as the largest degree of such a section, with \(d_{U}(0)=0\) and \(d_{U}(\delta )=\operatorname{deg} U\). The canonical polygon \(p_{U}\) is the least concave majorant of these \(\delta +1\) numbers. For a finite collection \(W\) of actual saturated sections containing \(0,U\), define \(p_{W}\) as the upper convex-hull boundary of their points \((\operatorname{rank} W,\operatorname{deg} W)\). Then \(p_{W}\le p_{U}\). This definition suffices for the certificate theorem below; the later exact-filtration chapter will prove how to acquire every vertex.
 
-For a dyadic marked lattice (Lambda,J) of ring degree n and native rank k, put N=ceil(n/2). If n>=2, let theta_1 act as J+J^(-1), and on each real eigenspace use the form N times the original Euclidean form. If n=1, use the original ordinary Z-lattice directly. The eigenspaces in the former case are orthogonal because J is an isometry, so their mean is exactly the original form. The resulting O-lattice has native rank delta=kn/N<=2k. Its E-valued form is determined by
+For a dyadic marked lattice \((\Lambda ,J)\) of ring degree \(n\) and native rank \(k\), put \(N=\lceil n/2\rceil\). If \(n\ge 2\), let \(\theta _{1}\) act as \(J+J^{-1}\), and on each real eigenspace use the form \(N\) times the original Euclidean form. If \(n=1\), use the original ordinary \(\mathbb Z\)-lattice directly. The eigenspaces in the former case are orthogonal because \(J\) is an isometry, so their mean is exactly the original form. The resulting \(O\)-lattice has native rank \(\delta =kn/N\le 2k\). Its \(E\)-valued form is determined by
 
-    tr(a h(x,y))=<a x,y> for a in E.
+\begin{align*}
+ & \operatorname{tr}(a h(x,y))=\langle a x,y\rangle \text{ for } a \in  E.
+\end{align*}
 
-Normalized-trace nondegeneracy gives its rational coefficients. Explicitly h(x,y)=sum_j <theta_j x,y> theta_j/tr(theta_j^2). The pseudo-basis algorithm above computes its encoding. The largest-minimizer construction of the preceding chapter also applies when one minimizes only over O-submodules: that collection is closed under sums, intersections and saturation, so the same determinant inequality proves uniqueness. The ordinary first term is O-stable by isometry invariance, hence is already among these restricted minimizers and contains all of them. The first terms agree, and the same argument in each marked quotient proves agreement of the whole filtrations. Formula (3) changes normalized determinants by a rank-independent factor, so it also identifies this O-filtration with the degree convention (2). This reduction preserves the actual norm and filtration, rather than merely approximating them.
+Normalized-trace nondegeneracy gives its rational coefficients. Explicitly \(h(x,y)=\sum _{j} \langle \theta _{j}x,y\rangle \theta _{j}/\operatorname{tr}(\theta _{j}^{2})\). The pseudo-basis algorithm above computes its encoding. The largest-minimizer construction of the preceding chapter also applies when one minimizes only over \(O\)-submodules: that collection is closed under sums, intersections and saturation, so the same determinant inequality proves uniqueness. The ordinary first term is \(O\)-stable by isometry invariance, hence is already among these restricted minimizers and contains all of them. The first terms agree, and the same argument in each marked quotient proves agreement of the whole filtrations. Formula (3) changes normalized determinants by a rank-independent factor, so it also identifies this \(O\)-filtration with the degree convention (2). This reduction preserves the actual norm and filtration, rather than merely approximating them.
 
 ## 3. Flag tensors and the two representation facts used
 
-A shape nu=(nu_1>=...>=nu_delta>=0) is a partition. Put a_g=nu_g-nu_(g+1), where nu_(delta+1)=0; it has a_g columns of height g. Let l=nu_1 be its number of columns and list their heights increasingly as c_1<=...<=c_l, that is, from right to left in the usual Young diagram. Form
+A shape \(\nu =(\nu _{1}\ge \ldots \ge \nu _{\delta}\ge 0)\) is a partition. Put \(a_{g}=\nu _{g}-\nu _{g+1}\), where \(\nu _{\delta +1}=0\); it has \(a_{g}\) columns of height \(g\). Let \(l=\nu _{1}\) be its number of columns and list their heights increasingly as \(c_{1}\le \ldots \le c_{l}\), that is, from right to left in the usual Young diagram. Form
 
-    T_nu(U)=tensor_product_(i=1)^l wedge^(c_i) U.
+\begin{align*}
+ & T_{\nu}(U)=\bigotimes _{i=1}^{l} \wedge ^{c_{i}} U.
+\end{align*}
 
-The metric is the induced tensor metric, with ||x_1 wedge...wedge x_g||^2=det(h(x_a,x_b)). For an E-basis x_1,...,x_delta, a flag vector is a scalar multiple of tensor_product_i (x_1 wedge...wedge x_(c_i)). Let V_nu be their E-linear span. The actual Weyl lattice is
+The metric is the induced tensor metric, with \(\Vert x_{1} \wedge \ldots \wedge  x_{g}\Vert ^{2}=\det (h(x_{a},x_{b}))\). For an \(E\)-basis \(x_{1},\ldots ,x_{\delta}\), a flag vector is a scalar multiple of \(\bigotimes _{i} (x_{1} \wedge \ldots \wedge  x_{c_{i}})\). Let \(V_{\nu}\) be their \(E\)-linear span. The actual Weyl lattice is
 
-    L_nu(U)=T_nu(U) intersect V_nu.                 (4)
+\begin{align*}
+ & L_{\nu}(U)=T_{\nu}(U) \cap  V_{\nu}. \tag{4}
+\end{align*}
 
-The intersection in (4) is part of the definition. Neither an arbitrary lattice generated by a few flag evaluations nor an ambient free tensor module may replace it. For nu=m omega_1, this is the lattice of symmetric tensors in U^(tensor m), also called a divided-power lattice. It is generally different from the symmetric-power quotient. For instance, in rank two and m=2 it contains e_1 tensor e_2+e_2 tensor e_1 with its actual squared length two in the standard metric; declaring that coordinate to have length one would change the metric.
+The intersection in (4) is part of the definition. Neither an arbitrary lattice generated by a few flag evaluations nor an ambient free tensor module may replace it. For \(\nu =m \omega _{1}\), this is the lattice of symmetric tensors in \(U^{\otimes  m}\), also called a divided-power lattice. It is generally different from the symmetric-power quotient. For instance, in rank two and \(m=2\) it contains \(e_{1}\otimes e_{2}+e_{2}\otimes e_{1}\) with its actual squared length two in the standard metric; declaring that coordinate to have length one would change the metric.
 
 We use the following two standard characteristic-zero representation facts, with their exact role stated. They are mathematical foundations, not algorithmic or quantum oracles.
 
-* The flag span V_nu is the polynomial representation of GL_delta of highest weight nu, irreducible over C. Its character is the sum of the monomials indexed by semistandard tableaux of shape nu; thus each weight-space dimension is the number of such tableaux with that weight.
+* The flag span \(V_{\nu}\) is the polynomial representation of \(\operatorname{GL}_{\delta}\) of highest weight \(\nu\), irreducible over \(\mathbb C\). Its character is the sum of the monomials indexed by semistandard tableaux of shape \(\nu\); thus each weight-space dimension is the number of such tableaux with that weight.
 * Its dimension is the Weyl product
 
-    d_nu=product_(a<b) (nu_a-nu_b+b-a)/(b-a).        (5)
+\begin{align*}
+ & d_{\nu}=\prod _{a<b} (\nu _{a}-\nu _{b}+b-a)/(b-a). \tag{5}
+\end{align*}
 
 The character statement is the semistandard-tableau form of the Schur character theorem. Formula (5) is its dimension specialization. The actual lattice basis, saturation, finite construction, arithmetic and verifier are proved below rather than inferred from these facts. The unitary irreducibility consequence will be used only for a stated trace-to-flag bound in Section 9.
 
-We may work in the field basis e_a. A column-increasing tableau A=(A_1,...,A_l) chooses a c_i-element subset of {1,...,delta} for each column. It denotes the ambient tensor e_A=tensor_product_i wedge_(a in A_i) e_a, with entries in increasing order, and has weight sigma(A), the vector counting each entry. Its coefficient ideal in T_nu(U) is
+We may work in the field basis \(e_{a}\). A column-increasing tableau \(A=(A_{1},\ldots ,A_{l})\) chooses a \(c_{i}\)-element subset of \(\{1,\ldots ,\delta \}\) for each column. It denotes the ambient tensor \(e_{A}=\bigotimes _{i} \wedge _{a \in  A_{i}} e_{a}\), with entries in increasing order, and has weight \(\sigma (A)\), the vector counting each entry. Its coefficient ideal in \(T_{\nu}(U)\) is
 
-    a^sigma(A)=product_a a_a^(sigma(A)_a).           (6)
+\begin{align*}
+ & a^{\sigma(A)}=\prod _{a} a_{a}^{\sigma (A)_{a}}. \tag{6}
+\end{align*}
 
-A tableau is semistandard when rows weakly increase from left to right and columns strictly increase downwards. Equivalently, for consecutive right-to-left columns A_i,A_(i+1), the r-th entry of A_(i+1) is at most the r-th entry of A_i wherever both exist.
+A tableau is semistandard when rows weakly increase from left to right and columns strictly increase downwards. Equivalently, for consecutive right-to-left columns \(A_{i},A_{i+1}\), the \(r\)-th entry of \(A_{i+1}\) is at most the \(r\)-th entry of \(A_{i}\) wherever both exist.
 
 ## 4. A proof of the actual integral basis
 
-For a semistandard tableau Q let b_Q be the sum of e_T over all distinct rearrangements of entries within each row of Q, with the exterior signs used to interpret each e_T. Terms with a repeated entry in a column vanish. These are conceptual tensors; the efficient algorithm below does not enumerate the row rearrangements or the ambient tensor basis.
+For a semistandard tableau \(Q\) let \(b_{Q}\) be the sum of \(e_{T}\) over all distinct rearrangements of entries within each row of \(Q\), with the exterior signs used to interpret each \(e_{T}\). Terms with a repeated entry in a column vanish. These are conceptual tensors; the efficient algorithm below does not enumerate the row rearrangements or the ambient tensor basis.
 
-First, b_Q lies in V_nu. If gamma=(z_ab) is a matrix of indeterminates and p_nu=tensor_product_i(e_1 wedge...wedge e_(c_i)), expand gamma p_nu. The monomial attached to a tableau records, for each row and each entry, its number of occurrences. Two tableaux give the same monomial exactly when they differ by row rearrangements. Hence b_Q is a coefficient of this polynomial. Every such coefficient is in the span of its values at rational matrices, by elementary interpolation. Invertible rational matrices suffice, since they form a Zariski-dense open set, so b_Q belongs to the flag span.
+First, \(b_{Q}\) lies in \(V_{\nu}\). If \(\gamma =(z_{ab})\) is a matrix of indeterminates and \(p_{\nu}=\bigotimes _{i}(e_{1} \wedge \ldots \wedge  e_{c_{i}})\), expand \(\gamma  p_{\nu}\). The monomial attached to a tableau records, for each row and each entry, its number of occurrences. Two tableaux give the same monomial exactly when they differ by row rearrangements. Hence \(b_{Q}\) is a coefficient of this polynomial. Every such coefficient is in the span of its values at rational matrices, by elementary interpolation. Invertible rational matrices suffice, since they form a Zariski-dense open set, so \(b_{Q}\) belongs to the flag span.
 
-Second, the expansion is triangular. Order column-increasing tableaux of a fixed weight by comparing the weights of their first i rightmost columns in dominance order, and refine this to a fixed total order. The rightmost boxes of a semistandard row already contain its largest entries. Any row permutation can only increase the partial column weight in this order. Equality for every prefix forces the same placement in every row. Thus b_Q contains e_Q with coefficient one, and all other nonzero e_A in its expansion are strictly later than Q.
+Second, the expansion is triangular. Order column-increasing tableaux of a fixed weight by comparing the weights of their first \(i\) rightmost columns in dominance order, and refine this to a fixed total order. The rightmost boxes of a semistandard row already contain its largest entries. Any row permutation can only increase the partial column weight in this order. Equality for every prefix forces the same placement in every row. Thus \(b_{Q}\) contains \(e_{Q}\) with coefficient one, and all other nonzero \(e_{A}\) in its expansion are strictly later than \(Q\).
 
-The b_Q are consequently linearly independent. Their number is d_nu by the stated character theorem, so they form a field basis of V_nu. Moreover every b_Q is an integral ambient tensor and is homogeneous of weight sigma(Q). Write x_Q for the ambient e_Q coordinate of x in V_nu. The triangular matrix between the b_Q coefficients and the x_Q coordinates has integer entries and diagonal ones, separately at each weight. Therefore
+The \(b_{Q}\) are consequently linearly independent. Their number is \(d_{\nu}\) by the stated character theorem, so they form a field basis of \(V_{\nu}\). Moreover every \(b_{Q}\) is an integral ambient tensor and is homogeneous of weight \(\sigma (Q)\). Write \(x_{Q}\) for the ambient \(e_{Q}\) coordinate of \(x\) in \(V_{\nu}\). The triangular matrix between the \(b_{Q}\) coefficients and the \(x_{Q}\) coordinates has integer entries and diagonal ones, separately at each weight. Therefore
 
-    x belongs to L_nu(U)
-      iff x_Q belongs to a^sigma(Q) for every semistandard Q. (7)
+\begin{align*}
+ & x \in L_{\nu}(U) \\
+ & \iff  x_{Q} \in a^{\sigma(Q)} \text{ for every semistandard } Q. \tag{7}
+\end{align*}
 
-Necessity follows from the ambient coefficient ideals. For sufficiency, triangular inversion gives b_Q coefficients in the same ideal a^sigma(Q), because all terms mixed in that inversion have the same weight. Then x is an actual element of T_nu(U), proving (7). This is a saturation proof for the exact module, not an assertion that rational spanning implies integral spanning.
+Necessity follows from the ambient coefficient ideals. For sufficiency, triangular inversion gives \(b_{Q}\) coefficients in the same ideal \(a^{\sigma(Q)}\), because all terms mixed in that inversion have the same weight. Then \(x\) is an actual element of \(T_{\nu}(U)\), proving (7). This is a saturation proof for the exact module, not an assertion that rational spanning implies integral spanning.
 
-Let y_Q be the field basis dual to the coordinate functionals x_Q. The same triangular argument shows that y_Q has integral ambient coefficients, and
+Let \(y_{Q}\) be the field basis dual to the coordinate functionals \(x_{Q}\). The same triangular argument shows that \(y_{Q}\) has integral ambient coefficients, and
 
-    L_nu(U)=direct_sum_Q a^sigma(Q) y_Q.             (8)
+\begin{align*}
+ & L_{\nu}(U)=\bigoplus _{Q} a^{\sigma(Q)} y_{Q}. \tag{8}
+\end{align*}
 
-In the rank-two shape (2), the semistandard coordinates correspond to entries 11,12,22. The basis y_Q is e_1 tensor e_1, e_1 tensor e_2+e_2 tensor e_1, e_2 tensor e_2, with coefficient ideals a_1^2,a_1 a_2,a_2^2. This small example illustrates both the nontrivial ideal factors and the induced middle-coordinate metric.
+In the rank-two shape (2), the semistandard coordinates correspond to entries 11,12,22. The basis \(y_{Q}\) is \(e_{1}\otimes e_{1}, e_{1}\otimes e_{2}+e_{2}\otimes e_{1}, e_{2}\otimes e_{2}\), with coefficient ideals \(a_{1}^{2},a_{1} a_{2},a_{2}^{2}\). This small example illustrates both the nontrivial ideal factors and the induced middle-coordinate metric.
 
 ## 5. Computing this basis and its metric without ambient expansion
 
-Put B_l=(1+l)^(delta^2), for l>=1. There is an absolute C such that all constructions in this section cost at most (B_l beta)^C bit operations and return objects of at most that many bits. The numerical l, not merely log l, is charged. This bound is polynomial for fixed delta and polynomial l, and is the appropriate input to the later quantitative rank analysis.
+Put \(B_{l}=(1+l)^{\delta ^{2}}\), for \(l\ge 1\). There is an absolute \(C\) such that all constructions in this section cost at most \((B_{l} \beta )^{C}\) bit operations and return objects of at most that many bits. The numerical \(l\), not merely \(\log l\), is charged. This bound is polynomial for fixed \(\delta\) and polynomial \(l\), and is the appropriate input to the later quantitative rank analysis.
 
-Enumerate semistandard tableaux column by column. Each valid prefix extends to a full tableau: fill every later, taller column with {1,...,c_i}. Consequently the number of prefixes at every depth is at most d_nu, with at most 2^delta choices for the next column. Formula (5) gives d_nu<=(1+l)^(delta(delta-1)/2), so this enumeration is within the stated bound.
+Enumerate semistandard tableaux column by column. Each valid prefix extends to a full tableau: fill every later, taller column with \(\{1,\ldots ,c_{i}\}\). Consequently the number of prefixes at every depth is at most \(d_{\nu}\), with at most \(2^{\delta}\) choices for the next column. Formula (5) gives \(d_{\nu}\le (1+l)^{\delta (\delta -1)/2}\), so this enumeration is within the stated bound.
 
-Now let gamma range over all lower unitriangular delta-by-delta matrices with entries in {0,...,l}. There are (l+1)^(delta(delta-1)/2) such matrices. The coordinate of gamma p_nu at any column-increasing tableau A is the product of the minors of gamma on rows A_i and columns {1,...,c_i}. It has polynomial bit length in delta,l. For every functional on V_nu, its value on gamma p_nu is a polynomial of degree at most l in each lower entry. If it vanishes on this grid, repeated univariate interpolation makes it vanish for all lower unitriangular gamma. The lower-unitriangular orbit spans V_nu: on the open lower-times-upper decomposition of an invertible matrix, its upper factor sends p_nu to a scalar multiple of itself, and polynomial vanishing extends from that open set to every invertible matrix. This last argument uses the definition of V_nu, not a supplied orbit basis.
+Now let \(\gamma\) range over all lower unitriangular \(\delta\)-by-\(\delta\) matrices with entries in \(\{0,\ldots ,l\}\). There are \((l+1)^{\delta (\delta -1)/2}\) such matrices. The coordinate of \(\gamma  p_{\nu}\) at any column-increasing tableau \(A\) is the product of the minors of \(\gamma\) on rows \(A_{i}\) and columns \(\{1,\ldots ,c_{i}\}\). It has polynomial bit length in \(\delta ,l\). For every functional on \(V_{\nu}\), its value on \(\gamma  p_{\nu}\) is a polynomial of degree at most \(l\) in each lower entry. If it vanishes on this grid, repeated univariate interpolation makes it vanish for all lower unitriangular \(\gamma\). The lower-unitriangular orbit spans \(V_{\nu}\): on the open lower-times-upper decomposition of an invertible matrix, its upper factor sends \(p_{\nu}\) to a scalar multiple of itself, and polynomial vanishing extends from that open set to every invertible matrix. This last argument uses the definition of \(V_{\nu}\), not a supplied orbit basis.
 
-The grid therefore contains a basis w_1,...,w_(d_nu). Acquire the lexicographically first one by rational elimination on its semistandard coordinates, which are the coordinates in the y_Q basis. Let Y be the matrix of these columns. A flag Gram entry is computed by
+The grid therefore contains a basis \(w_{1},\ldots ,w_{d_{\nu}}\). Acquire the lexicographically first one by rational elimination on its semistandard coordinates, which are the coordinates in the \(y_{Q}\) basis. Let \(Y\) be the matrix of these columns. A flag Gram entry is computed by
 
-    T(w_i,w_j)=product_b det(h(gamma_i e_a,gamma_j e_c))_(a,c<=c_b). (9)
+\begin{align*}
+ & T(w_{i},w_{j})=\prod _{b} \det (h(\gamma _{i} e_{a},\gamma _{j} e_{c}))_{a,c\le c_{b}}. \tag{9}
+\end{align*}
 
-This is a product of l determinants of order at most delta, with entries in E. Compute the same entries for the standard Gram H=I as well. The required Gram in the y_Q basis is Y^(-t)(T(w_i,w_j))Y^(-1). Thus its actual normalization is recovered without ever storing a tensor with delta^l coordinates. Ideal products (6) are computed by HNF multiplication; intermediate exponent sums are at most delta l, so their denominators and HNF norms have polynomial delta,l,beta bit lengths.
+This is a product of \(l\) determinants of order at most \(\delta\), with entries in \(E\). Compute the same entries for the standard Gram \(H=I\) as well. The required Gram in the \(y_{Q}\) basis is \(Y^{-t}(T(w_{i},w_{j}))Y^{-1}\). Thus its actual normalization is recovered without ever storing a tensor with \(\delta ^{l}\) coordinates. Ideal products (6) are computed by HNF multiplication; intermediate exponent sums are at most \(\delta  l\), so their denominators and HNF norms have polynomial \(\delta ,l,\beta\) bit lengths.
 
-For any ambient coordinate x_A, compute its values on w_i by the same minor products. The row (x_A(w_i))Y^(-1) is its exact functional in compact coordinates. Hence a later algorithm can request particular non-semistandard ambient coordinates without expanding the ambient tensor space.
+For any ambient coordinate \(x_{A}\), compute its values on \(w_{i}\) by the same minor products. The row \((x_{A}(w_{i}))Y^{-1}\) is its exact functional in compact coordinates. Hence a later algorithm can request particular non-semistandard ambient coordinates without expanding the ambient tensor space.
 
-There is a stronger bound for rectangular shapes nu=m omega_g, with 0<g<delta and m>=delta^2. Column operations on the first g columns reduce each lower-unipotent flag to one of the form gamma=I+sum_(a<=g<b) u_ba E_ba. A grid u_ba in {0,...,m} suffices, with (m+1)^(g(delta-g)) points. By (5),
+There is a stronger bound for rectangular shapes \(\nu =m \omega _{g}\), with \(0<g<\delta\) and \(m\ge \delta ^{2}\). Column operations on the first \(g\) columns reduce each lower-unipotent flag to one of the form \(\gamma =I+\sum _{a\le g<b} u_{ba} E_{ba}\). A grid \(u_{ba}\) in \(\{0,\ldots ,m\}\) suffices, with \((m+1)^{g(\delta -g)}\) points. By (5),
 
-    d_(m,g)=product_(a<=g<b)(1+m/(b-a))
-       >=(1+m/(delta-1))^(g(delta-g)).              (10)
+\begin{align*}
+ & d_{m,g}=\prod _{a\le g<b}(1+m/(b-a)) \\
+ & \ge (1+m/(\delta -1))^{g(\delta -g)}. \tag{10}
+\end{align*}
 
-Since (1+m/(delta-1))^2>=m+1, the grid size is at most d_(m,g)^2. Also d_(m,g)>=2^delta and both delta and m are at most d_(m,g). Thus the complete encoding in this rectangular case costs (d_(m,g) beta)^C with an absolute exponent C. This output-sensitive statement is what the certificate verifier needs.
+Since \((1+m/(\delta -1))^{2}\ge m+1\), the grid size is at most \(d_{m,g}^{2}\). Also \(d_{m,g}\ge 2^{\delta}\) and both \(\delta\) and \(m\) are at most \(d_{m,g}\). Thus the complete encoding in this rectangular case costs \((d_{m,g} \beta )^{C}\) with an absolute exponent \(C\). This output-sensitive statement is what the certificate verifier needs.
 
 ## 6. Explicit compact maps, projections and recovery of a flag section
 
-For a written gamma in GL_delta(Q), compute its action on V_nu by evaluating (gamma gamma_i)p_nu on semistandard coordinates and multiplying by Y^(-1). Its arithmetic cost is polynomial in the compact dimension and gamma's bit length. Products of forms are equally concrete: on w_i,w_j evaluate each factor form at gamma_i p_mu and gamma_j p_mu, multiply those values, then change basis by Y. In particular one computes the restriction of tensor_product_i wedge^(c_i) H to L_nu, and restrictions of products of forms on L_mu to L_(sum mu), by this procedure. Their integrality follows from the actual lattice inclusion proved below, not from field coordinates alone.
+For a written \(\gamma\) in \(\operatorname{GL}_{\delta}(\mathbb Q)\), compute its action on \(V_{\nu}\) by evaluating \((\gamma  \gamma _{i})p_{\nu}\) on semistandard coordinates and multiplying by \(Y^{-1}\). Its arithmetic cost is polynomial in the compact dimension and \(\gamma\)'s bit length. Products of forms are equally concrete: on \(w_{i},w_{j}\) evaluate each factor form at \(\gamma _{i} p_{\mu}\) and \(\gamma _{j} p_{\mu}\), multiply those values, then change basis by \(Y\). In particular one computes the restriction of \(\bigotimes _{i} \wedge ^{c_{i}} H\) to \(L_{\nu}\), and restrictions of products of forms on \(L_{\mu}\) to \(L_{\sum  \mu}\), by this procedure. Their integrality follows from the actual lattice inclusion proved below, not from field coordinates alone.
 
-Spaces of equivariant maps also reduce to explicit rational linear systems. For a domain V_nu, or V_nu tensor V_nu', and target V_lambda of the same total polynomial degree, write an unknown compact matrix A and impose A rho_D(I+E_ab)=rho_T(I+E_ab) A for every a!=b. Commutation with each integer transvection implies commutation with all its integer powers; polynomial dependence then gives commutation with every rational parameter. These transvections generate SL_delta, and the equal total degree gives the same action of scalars; over C these together generate GL_delta. Hence these equations give exactly the equivariant maps. Unequal total degrees require the zero map. Their dimensions and matrix sizes are bounded by a power of B_l when all shapes have at most a fixed multiple of l columns. Additional rational normalization or orthogonality constraints are solved in this same space when their existence and uniqueness have been proved. This computes maps, but does not by itself prove the specific tensor-filtration identities or norm estimates required in the next chapter.
+Spaces of equivariant maps also reduce to explicit rational linear systems. For a domain \(V_{\nu}\), or \(V_{\nu}\otimes V_{\nu'}\), and target \(V_{\lambda}\) of the same total polynomial degree, write an unknown compact matrix \(A\) and impose \(A\rho _{D}(I+E_{ab})=\rho _{T}(I+E_{ab})A\) for every \(a\ne b\). Commutation with each integer transvection implies commutation with all its integer powers; polynomial dependence then gives commutation with every rational parameter. These transvections generate \(\operatorname{SL}_{\delta}\), and the equal total degree gives the same action of scalars; over \(\mathbb C\) these together generate \(\operatorname{GL}_{\delta}\). Hence these equations give exactly the equivariant maps. Unequal total degrees require the zero map. Their dimensions and matrix sizes are bounded by a power of \(B_{l}\) when all shapes have at most a fixed multiple of \(l\) columns. Additional rational normalization or orthogonality constraints are solved in this same space when their existence and uniqueness have been proved. This computes maps, but does not by itself prove the specific tensor-filtration identities or norm estimates required in the next chapter.
 
-The standard adjoint is computable from the acquired Gram matrices. It is equivariant: the transpose of the tensor action of gamma is the tensor action of gamma^t, and invariance under all such matrices preserves both a subrepresentation and its orthogonal complement. Changing the basis of U to be h_v-orthonormal transports every induced metric and every equivariant map together. Consequently an equivariant map's norm is the same at every place and equals its norm in the standard metric. Any rational upper bound needed for that norm is verified by a rational positive-semidefinite comparison of its acquired matrices.
+The standard adjoint is computable from the acquired Gram matrices. It is equivariant: the transpose of the tensor action of \(\gamma\) is the tensor action of \(\gamma ^{t}\), and invariance under all such matrices preserves both a subrepresentation and its orthogonal complement. Changing the basis of \(U\) to be \(h_{v}\)-orthonormal transports every induced metric and every equivariant map together. Consequently an equivariant map's norm is the same at every place and equals its norm in the standard metric. Any rational upper bound needed for that norm is verified by a rational positive-semidefinite comparison of its acquired matrices.
 
-A rational weight-preserving filtration has actual integral splitting projections. In the standard tensor-product lattice, split the compact integer basis by weights sigma. Intersect each rational filtered subspace with that free abelian weight lattice by HNF. Nested saturated subgroups admit a common adapted integer basis, obtained by Smith/HNF operations. Projection onto an initial segment in that basis is integral, though generally not orthogonal. On U the same weight block is multiplied by the single ideal a^sigma. Therefore these same integer matrices extend to O-linear projections preserving the actual weighted lattice. The rational, weight-preserving hypothesis is necessary for this argument; arbitrary orthogonal projections need not preserve the actual coefficient ideals.
+A rational weight-preserving filtration has actual integral splitting projections. In the standard tensor-product lattice, split the compact integer basis by weights \(\sigma\). Intersect each rational filtered subspace with that free abelian weight lattice by HNF. Nested saturated subgroups admit a common adapted integer basis, obtained by Smith/HNF operations. Projection onto an initial segment in that basis is integral, though generally not orthogonal. On \(U\) the same weight block is multiplied by the single ideal \(a^{\sigma}\). Therefore these same integer matrices extend to \(O\)-linear projections preserving the actual weighted lattice. The rational, weight-preserving hypothesis is necessary for this argument; arbitrary orthogonal projections need not preserve the actual coefficient ideals.
 
-There is also a root-free reader for a promised pure flag power. Suppose a written nonzero y in L_(m,g)(U)_E is promised to be z xi^(tensor m), where z in E is nonzero and xi is a nonzero decomposable g-vector. Search the at most 2^delta subsets S_0 of size g for a nonzero coordinate of y at (S_0,...,S_0). For every g-subset S, query the coordinate at (S_0,...,S_0,S). Their ratio to the diagonal coordinate is xi_S/xi_(S_0). Thus one recovers xi up to a scalar without extracting an m-th root. Solve the E-linear equations x wedge xi=0 and intersect their solution space with the actual U. Its dimension is g for a genuine flag power. False inputs are rejected by checking that dimension, constructing a wedge of a basis, and comparing every compact coordinate of its m-th power with y up to the recovered scalar. The number of queried coordinates, all arithmetic and the final HNF are within (B_l beta)^C. This recovers an original saturated section only after the preceding algorithm actually supplies a flag power; existence of such a power is not assumed as an acquisition routine.
+There is also a root-free reader for a promised pure flag power. Suppose a written nonzero \(y\) in \(L_{m,g}(U)_{E}\) is promised to be \(z \xi ^{\otimes  m}\), where \(z\) in \(E\) is nonzero and \(\xi\) is a nonzero decomposable \(g\)-vector. Search the at most \(2^{\delta}\) subsets \(S_{0}\) of size \(g\) for a nonzero coordinate of \(y\) at \((S_{0},\ldots ,S_{0})\). For every \(g\)-subset \(S\), query the coordinate at \((S_{0},\ldots ,S_{0},S)\). Their ratio to the diagonal coordinate is \(\xi _{S}/\xi _{S_{0}}\). Thus one recovers \(\xi\) up to a scalar without extracting an \(m\)-th root. Solve the \(E\)-linear equations \(x \wedge  \xi =0\) and intersect their solution space with the actual \(U\). Its dimension is \(g\) for a genuine flag power. False inputs are rejected by checking that dimension, constructing a wedge of a basis, and comparing every compact coordinate of its \(m\)-th power with \(y\) up to the recovered scalar. The number of queried coordinates, all arithmetic and the final HNF are within \((B_{l} \beta )^{C}\). This recovers an original saturated section only after the preceding algorithm actually supplies a flag power; existence of such a power is not assumed as an acquisition routine.
 
 ## 7. Why an integral form certifies a slope bound
 
-An integral form phi on an O-lattice M is a symmetric E-bilinear form with phi(M,M) subset O which is positive definite at every real place. Integrality means the literal matrix conditions phi(e_i,e_j) in (a_i a_j)^(-1). These are decidable by the acquired ideal bases.
+An integral form \(\phi\) on an \(O\)-lattice \(M\) is a symmetric \(E\)-bilinear form with \(\phi (M,M) \subset  O\) which is positive definite at every real place. Integrality means the literal matrix conditions \(\phi (e_{i},e_{j})\) in \((a_{i} a_{j})^{-1}\). These are decidable by the acquired ideal bases.
 
-For every nonzero sublattice Y and the metric phi, deg_phi Y<=0. In a pseudo-basis Y=direct_sum_i b_i f_i, the determinant belongs to (product_i b_i)^(-2). Therefore (product_i b_i)^2 det(phi(f_i,f_j)) is a nonzero integral ideal. Its norm is at least one; formula (2) gives the claimed sign. If phi_v<=exp(Omega_v) h_v on Y_v, comparison of the determinants gives
+For every nonzero sublattice \(Y\) and the metric \(\phi , \operatorname{deg}_{\phi} Y\le 0\). In a pseudo-basis \(Y=\bigoplus _{i} b_{i} f_{i}\), the determinant belongs to \((\prod _{i} b_{i})^{-2}\). Therefore \((\prod _{i} b_{i})^{2} \det (\phi (f_{i},f_{j}))\) is a nonzero integral ideal. Its norm is at least one; formula (2) gives the claimed sign. If \(\phi _{v}\le \exp (\Omega _{v}) h_{v}\) on \(Y_{v}\), comparison of the determinants gives
 
-    2 mu_h(Y) <= mean_v Omega_v.                    (11)
+\begin{align*}
+ & 2 \mu _{h}(Y) \le  \operatorname{mean}_{v} \Omega _{v}. \tag{11}
+\end{align*}
 
-Tensor products, exterior powers and restrictions of integral forms remain integral and positive: their values on the generating pure tensors are products or determinants of values in O, and their real eigenvalues are products of positive eigenvalues. This is an actual integrality assertion on the groups in question, not just on their rational spans.
+Tensor products, exterior powers and restrictions of integral forms remain integral and positive: their values on the generating pure tensors are products or determinants of values in \(O\), and their real eigenvalues are products of positive eigenvalues. This is an actual integrality assertion on the groups in question, not just on their rational spans.
 
-For any chain of saturated sections W_g of U, one for each g with a_g>0, the tensor line tensor_product_g (wedge^g W_g)^(tensor a_g) is a saturated rank-one submodule of L_nu(U). An adapted pseudo-basis of U makes it a direct summand of the ambient T_nu(U); it is spanned by a flag vector, so it lies in L_nu. Its degree is sum_g a_g deg W_g by (2). If phi on L_nu has phi_v(p,bar(p))<=exp(Omega_v) for every unit flag vector p, (11) on this line yields
+For any chain of saturated sections \(W_{g}\) of \(U\), one for each \(g\) with \(a_{g}>0\), the tensor line \(\bigotimes _{g} (\wedge ^{g} W_{g})^{\otimes  a_{g}}\) is a saturated rank-one submodule of \(L_{\nu}(U)\). An adapted pseudo-basis of \(U\) makes it a direct summand of the ambient \(T_{\nu}(U)\); it is spanned by a flag vector, so it lies in \(L_{\nu}\). Its degree is \(\sum _{g} a_{g} \operatorname{deg} W_{g}\) by (2). If \(\phi\) on \(L_{\nu}\) has \(\phi _{v}(p,\overline{p})\le \exp (\Omega _{v})\) for every unit flag vector \(p\), (11) on this line yields
 
-    2 sum_g a_g deg W_g <= mean_v Omega_v.           (12)
+\begin{align*}
+ & 2 \sum _{g} a_{g} \operatorname{deg} W_{g} \le  \operatorname{mean}_{v} \Omega _{v}. \tag{12}
+\end{align*}
 
-Only real unit flag vectors are needed for this inference; a bound on complex unit flags is a stronger convenient condition. In particular, for nu=m omega_g, a global operator bound phi<=c T implies deg W<=log(c)/(2m) for every saturated rank-g W.
+Only real unit flag vectors are needed for this inference; a bound on complex unit flags is a stronger convenient condition. In particular, for \(\nu =m \omega _{g}\), a global operator bound \(\phi \le c T \implies  \operatorname{deg} W\le \log (c)/(2m)\) for every saturated rank-\(g\) \(W\).
 
-The lattice inclusion L_(nu+nu')(U) subset L_nu(U) tensor L_nu'(U) used earlier is saturated. Both latter lattices are saturated direct summands of their ambient tensor modules. A flag of the sum shape is the product of the two flags from the same basis, so its span lies in the product of their spans. Intersecting with the ambient tensor module proves the stated inclusion and saturation. Its metric is exactly the restricted product metric. This also proves the claimed integrality of restricted product forms in Section 6.
+The lattice inclusion \(L_{\nu +\nu '}(U) \subset  L_{\nu}(U)\otimes L_{\nu'}(U)\) used earlier is saturated. Both latter lattices are saturated direct summands of their ambient tensor modules. A flag of the sum shape is the product of the two flags from the same basis, so its span lies in the product of their spans. Intersecting with the ambient tensor module proves the stated inclusion and saturation. Its metric is exactly the restricted product metric. This also proves the claimed integrality of restricted product forms in Section 6.
 
 ## 8. A fully explicit certificate and its finite verifier
 
-Assume delta>=2; native rank one has only the endpoint polygon and needs no certificate forms. Let W be a finite list of saturated sections of U containing 0 and U, and let rational 0<eta<=1 be written. An exponent m and positive integral forms phi_g on L_(m,g)(U), 0<g<delta, constitute a certificate with tolerance eta if
+Assume \(\delta \ge 2\); native rank one has only the endpoint polygon and needs no certificate forms. Let \(W\) be a finite list of saturated sections of \(U\) containing 0 and \(U\), and let rational \(0<\eta \le 1\) be written. An exponent \(m\) and positive integral forms \(\phi _{g}\) on \(L_{m,g}(U), 0<g<\delta\), constitute a certificate with tolerance \(\eta\) if
 
-    phi_g <= exp(2m(p_W(g)+eta)) T_(m,g)             (13)
+\begin{align*}
+ & \phi _{g} \le  \exp (2m(p_{W}(g)+\eta )) T_{m,g} \tag{13}
+\end{align*}
 
-at every real place. By (12), d_U(g)<=p_W(g)+eta at every intermediate integer g. The right side is concave; its endpoints also bound d_U. Thus
+at every real place. By \((12), d_{U}(g)\le p_{W}(g)+\eta\) at every intermediate integer \(g\). The right side is concave; its endpoints also bound \(d_{U}\). Thus
 
-    p_W <= p_U <= p_W+eta.                           (14)
+\begin{align*}
+ & p_{W} \le  p_{U} \le  p_{W}+\eta . \tag{14}
+\end{align*}
 
-Here is a finite deterministic verifier, including its deliberate slack. It accepts only certificates satisfying (13), and accepts every certificate satisfying the stronger bound with 3eta/4 in place of eta, provided m>=delta^2.
+Here is a finite deterministic verifier, including its deliberate slack. It accepts only certificates satisfying (13), and accepts every certificate satisfying the stronger bound with \(3\eta /4\) in place of \(\eta\), provided \(m\ge \delta ^{2}\).
 
-First reject m<delta^2, malformed field matrices, dependent field bases, missing endpoints, or matrices of the wrong dimensions. Saturated sections are interpreted or checked as their exact intersections with U. Compute the integer d_(m,g) from (5) before attempting to construct L_(m,g). If a claimed matrix lacks d_(m,g) rows and columns, reject immediately. For an input that passes this check, d_(m,g) and m are bounded by the written input length; by (10), the actual lattice and metric are computed in time polynomial in that length. Thus a binary-written enormous m with a short malformed matrix does not trigger an enormous construction.
+First reject \(m<\delta ^{2}\), malformed field matrices, dependent field bases, missing endpoints, or matrices of the wrong dimensions. Saturated sections are interpreted or checked as their exact intersections with \(U\). Compute the integer \(d_{m,g}\) from (5) before attempting to construct \(L_{m,g}\). If a claimed matrix lacks \(d_{m,g}\) rows and columns, reject immediately. For an input that passes this check, \(d_{m,g}\) and \(m\) are bounded by the written input length; by (10), the actual lattice and metric are computed in time polynomial in that length. Thus a binary-written enormous \(m\) with a short malformed matrix does not trigger an enormous construction.
 
-For each W compute the positive rational
+For each \(W\) compute the positive rational
 
-    r_W=exp(-2N deg W)
-       =Norm(product_i b_i)^2 Norm(det(h(f_i,f_j))). (15)
+\begin{align*}
+ & r_{W}=\exp (-2N \operatorname{deg} W) \\
+ & =\operatorname{Norm}(\prod _{i} b_{i})^{2} \operatorname{Norm}(\det (h(f_{i},f_{j}))). \tag{15}
+\end{align*}
 
-Comparisons of slopes of hull segments use only products of powers of these rationals, with integer exponents bounded by a polynomial in delta; this determines p_W exactly as a piecewise-linear expression in the numbers log r_W. No floating decision about a close pair of slopes is made.
+Comparisons of slopes of hull segments use only products of powers of these rationals, with integer exponents bounded by a polynomial in \(\delta\); this determines \(p_{W}\) exactly as a piecewise-linear expression in the numbers \(\log r_W\). No floating decision about a close pair of slopes is made.
 
-Between consecutive hull vertices W_1,W_2 the value p_W(g) is q_1 deg W_1+q_2 deg W_2 with nonnegative rational q_i summing to one and denominators at most delta. Approximate 2m(p_W(g)+7eta/8) by a rational y within m eta/16, and choose positive rational c_g with |log c_g-y|<=m eta/16. Rational logarithm and exponential approximations with these errors take polynomial bit time in the complete input: only O(log m+log(1/eta)) additional precision bits are needed, while the magnitude of the logarithms is bounded by the written rational heights. Their combined error is at most m eta/8, so
+Between consecutive hull vertices \(W_{1},W_{2}\) the value \(p_{W}(g)\) is \(q_{1} \operatorname{deg} W_{1}+q_{2} \operatorname{deg} W_{2}\) with nonnegative rational \(q_{i}\) summing to one and denominators at most \(\delta\). Approximate \(2m(p_{W}(g)+7\eta /8)\) by a rational \(y\) within \(m \eta /16\), and choose positive rational \(c_{g}\) with \(\lvert\log c_{g}-y\rvert\le m \eta /16\). Rational logarithm and exponential approximations with these errors take polynomial bit time in the complete input: only \(O(\log  m+\log (1/\eta ))\) additional precision bits are needed, while the magnitude of the logarithms is bounded by the written rational heights. Their combined error is at most \(m \eta /8\), so
 
-    2m(p_W(g)+3eta/4) <= log c_g
-                         <=2m(p_W(g)+eta).          (16)
+\begin{align*}
+ & 2m(p_{W}(g)+3\eta /4) \le  \log  c_{g} \\
+ & \le 2m(p_{W}(g)+\eta ). \tag{16}
+\end{align*}
 
-Finally check exactly that every phi_g is symmetric, O-valued and positive definite, and that c_g T_(m,g)-phi_g is positive semidefinite at every place. A field matrix F is positive semidefinite or definite at every place exactly when the rational matrix tr(F) in the theta-coordinate basis has that property: under the real embedding isomorphism it is the direct sum of F_v/N. Rational symmetric elimination therefore decides these tests, without approximate eigenvalue comparisons. Integrality is checked by the inverse ideals described above. Equations (12) and (16) prove soundness, and the left inequality of (16) proves the stated completeness with slack. No search for a certificate is hidden in this verifier.
+Finally check exactly that every \(\phi _{g}\) is symmetric, \(O\)-valued and positive definite, and that \(c_{g} T_{m,g}-\phi _{g}\) is positive semidefinite at every place. A field matrix \(F\) is positive semidefinite or definite at every place exactly when the rational matrix \(\operatorname{tr}(F)\) in the \(\theta\)-coordinate basis has that property: under the real embedding isomorphism it is the direct sum of \(F_{v}/N\). Rational symmetric elimination therefore decides these tests, without approximate eigenvalue comparisons. Integrality is checked by the inverse ideals described above. Equations (12) and (16) prove soundness, and the left inequality of (16) proves the stated completeness with slack. No search for a certificate is hidden in this verifier.
 
 ## 9. Majorized forms: the exact interface to randomized rounding
 
-For later use, let P_v be the complex unit flag vectors in L_nu(U)_v. They span its complexification. A majorized form is an actual integral form phi together with a positive metric G over E and a rational s>0 such that
+For later use, let \(P_{v}\) be the complex unit flag vectors in \(L_{\nu}(U)_{v}\). They span its complexification. A majorized form is an actual integral form \(\phi\) together with a positive metric \(G\) over \(E\) and a rational \(s>0\) such that
 
-    Tr(G_v^(-1) phi_v)<=1,
-    G_v(p,bar(p))<=s for all p in P_v.               (17)
+\begin{align*}
+ & \operatorname{Tr}(G_{v}^{-1} \phi _{v})\le 1, \\
+ & G_{v}(p,\overline{p})\le s \text{ for all } p \in  P_{v}. \tag{17}
+\end{align*}
 
-The trace bound implies phi<=G, by the largest-eigenvalue bound. Thus (12) applies with log s even though G may be large on nonflag vectors. It is invalid to replace the trace condition by phi<=G, or to infer the full operator inequality G<=sT merely from the flag bound.
+The trace bound implies \(\phi \le G\), by the largest-eigenvalue bound. Thus (12) applies with \(\log s\) even though \(G\) may be large on nonflag vectors. It is invalid to replace the trace condition by \(\phi \le G\), or to infer the full operator inequality \(G\le sT\) merely from the flag bound.
 
-The correct operator conversion includes the dimension d_nu. After an h_v-orthonormal change of basis, the complex unit flags form the orbit of p_nu under U(1) times U(delta). Average the rank-one operators p p^* over that compact group with its invariant probability measure. The average commutes with its irreducible representation, so is scalar by Schur's lemma; its trace is one, hence it is I/d_nu. This proves
+The correct operator conversion includes the dimension \(d_{\nu}\). After an \(h_{v}\)-orthonormal change of basis, the complex unit flags form the orbit of \(p_{\nu}\) under \(U(1)\times U(\delta)\). Average the rank-one operators \(p p^{*}\) over that compact group with its invariant probability measure. The average commutes with its irreducible representation, so is scalar by Schur's lemma; its trace is one, hence it is \(I/d_{\nu}\). This proves
 
-    Tr(T_v^(-1) G_v)=d_nu mean_p G_v(p,bar(p))
-       <=d_nu s,   and consequently G_v<=d_nu s T_v. (18)
+\begin{align*}
+ & \operatorname{Tr}(T_{v}^{-1} G_{v})=d_{\nu} \operatorname{mean}_{p} G_{v}(p,\overline{p}) \\
+ & \le d_{\nu} s,   \text{ and consequently } G_{v}\le d_{\nu} s T_{v}. \tag{18}
+\end{align*}
 
 The elementary complex Schur lemma follows by taking any eigenvalue of a commuting operator: its nonzero eigenspace is invariant, hence is the whole irreducible space. The unitary irreducibility here is the precise use of the representation foundation in Section 3. The average is a proof device; no Haar-state preparation or numerical group integration is used by any algorithm.
 
-Majorized forms multiply on an actual saturated product submodule. For two factors, Tr((G tensor G')^(-1)(phi tensor phi')) is the product of the traces, at most one. Restriction to a subspace keeps only a subset of nonnegative diagonal contributions in a G tensor G'-orthonormal basis. A unit flag of the sum shape is a product of unit flags, so its G-value is at most ss'. Therefore the restricted product is majorized with bound ss'. Conversely, from an integral form phi<=xT, any rational s>=x d_nu makes (phi,sT,s) majorized. All associated compact matrices are constructed by Section 6.
+Majorized forms multiply on an actual saturated product submodule. For two factors, \(\operatorname{Tr}((G \otimes  G')^{-1}(\phi  \otimes  \phi '))\) is the product of the traces, at most one. Restriction to a subspace keeps only a subset of nonnegative diagonal contributions in a \(G\otimes G'\)-orthonormal basis. A unit flag of the sum shape is a product of unit flags, so its \(G\)-value is at most \(ss'\). Therefore the restricted product is majorized with bound \(ss'\). Conversely, from an integral form \(\phi \le xT\), any rational \(s\ge x d_{\nu}\) makes \((\phi ,sT,s)\) majorized. All associated compact matrices are constructed by Section 6.
 
 [Chapter 23](GAUSSIAN_ROUNDING_AND_INTEGRAL_FORMS.md) uses these identities to round component majorants to an integral form. [Chapter 27](IMPROVEMENT_TRIALS_AND_CANONICAL_FORM_ITERATION.md) proves the improvement step.
 
 ## 10. Original-height bounds
 
-The arithmetic above has absolute polynomial bit overhead in its actual matrix dimensions and numerical l. Here are useful uniform height facts. In theta-coordinates, |x_j|<=2 max_v |x_v| and max_v |x_v|<=2N max_j |x_j|. For a rational positive Gram Q, its least eigenvalue is at least det Q/(Tr Q)^(rank Q-1)>=2^(-poly(beta)). An integer rank-r lattice of coefficient covolume d has all maximal minors bounded by d by Cauchy–Binet; its HNF entries are bounded by r d^2 by Cramer's rule using a nonzero pivot minor. Combining this with (3) shows that any saturated section of degree at least -A has HNF bit length poly(beta,A). This bounds actual section outputs, rather than recursively treating an old output length as a new uncontrolled parameter.
+The arithmetic above has absolute polynomial bit overhead in its actual matrix dimensions and numerical \(l\). Here are useful uniform height facts. In \(\theta\)-coordinates, \(|x_{j}|\le 2 \max _{v} |x_{v}|\) and \(\max _{v} |x_{v}|\le 2N \max _{j} |x_{j}|\). For a rational positive Gram \(Q\), its least eigenvalue is at least \(\det  Q/(\operatorname{Tr} Q)^{\operatorname{rank} Q-1}\ge 2^{-\operatorname{poly}(\beta )}\). An integer rank-\(r\) lattice of coefficient covolume \(d\) has all maximal minors bounded by \(d\) by Cauchy–Binet; its HNF entries are bounded by \(r d^{2}\) by Cramer's rule using a nonzero pivot minor. Combining this with (3) shows that any saturated section of degree at least \(-A\) has HNF bit length \(\operatorname{poly}(\beta ,A)\). This bounds actual section outputs, rather than recursively treating an old output length as a new uncontrolled parameter.
 
-For integral forms of operator norm at most Y>=1, their entries at every embedding are bounded by Y times the corresponding geometric means of the input Gram diagonal entries. Their allowed coefficient ideals have fixed rational denominators computed from U. Thus their written bit lengths are poly(beta,log Y), with the compact dimension included. Degrees of all sublattices are bounded above by poly(beta) using the same least-eigenvalue argument. Since p_W lies above the chord from 0 to deg U and below that upper bound, its values have magnitude poly(beta). A certificate (13) therefore has total size at most (((1+m)^(delta^2)) beta)^C for an absolute C. These facts also justify the logarithm/exponential precision and the finite verification bounds in Section 8.
+For integral forms of operator norm at most \(Y\ge 1\), their entries at every embedding are bounded by \(Y\) times the corresponding geometric means of the input Gram diagonal entries. Their allowed coefficient ideals have fixed rational denominators computed from \(U\). Thus their written bit lengths are \(\operatorname{poly}(\beta ,\log  Y)\), with the compact dimension included. Degrees of all sublattices are bounded above by \(\operatorname{poly}(\beta )\) using the same least-eigenvalue argument. Since \(p_{W}\) lies above the chord from 0 to \(\operatorname{deg} U\) and below that upper bound, its values have magnitude \(\operatorname{poly}(\beta )\). A certificate (13) therefore has total size at most \((((1+m)^{\delta ^{2}}) \beta )^{C}\) for an absolute \(C\). These facts also justify the logarithm/exponential precision and the finite verification bounds in Section 8.
 
 [Chapter 21](INTEGRAL_PIERI_MAPS_AND_FLAG_POWER_EQUATIONS.md) constructs the weak Weyl filtrations and proves their map norms. Chapters 22–28 use those maps for the tensor-square estimates, sampled rounding, form improvement and shape iteration. Chapters 29–30 combine those operations with the rank-two recursion to produce the small forms in (13).
 

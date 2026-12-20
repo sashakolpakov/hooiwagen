@@ -104,8 +104,12 @@ The identity follows by completing the square; the inequality is the shifted Gau
 \]
 In particular \(F\ne0\), with an explicit normalizer.
 
-The overlap with \(|0\rangle(F/\|F\|)|0\rangle\) in its first argument and \(\Upsilon\) in its second has numerator
-\(\sum_{z\in L,v\in\Lambda}\overline{f(z+v)}\,a(z)f(z)\), divided by \(\|F\|\|f\|\). The complex conjugation is essential; only the subsequent absolute bound discards phase information. Its diagonal contribution is at least
+The overlap with \(|0\rangle(F/\|F\|)|0\rangle\) in its first argument and \(\Upsilon\) in its second is
+\[
+ \frac{1}{\|F\|\,\|f\|}
+ \sum_{\substack{z\in L\\v\in\Lambda}}\overline{f(z+v)}\,a(z)f(z).
+\]
+The complex conjugation is essential; only the subsequent absolute bound discards phase information. Its diagonal contribution is at least
 \((1-\delta_C)\|f\|/\|F\|\), by (7). The absolute sum of its off-diagonal contributions is at most
 \(\delta_\Lambda\|f\|/\|F\|\), by (8) and \(0\leq a(z)\leq1\).
 Since \(1-\delta_C-\delta_\Lambda\geq0\), its real part is at least

@@ -58,6 +58,14 @@
       ]
     },
     {
+      "id": "tensors-and-torsors",
+      "title": "What Does a Residue Remember?",
+      "subtitle": "Cyclotomic towers, tensors and torsors",
+      "engine": "pdflatex",
+      "source": "tensors-and-torsors/tensors-and-torsors.tex",
+      "baseline_pdf": null
+    },
+    {
       "id": "random-principal-ideals",
       "title": "Inside a Random Principal Ideal",
       "engine": "pdflatex",

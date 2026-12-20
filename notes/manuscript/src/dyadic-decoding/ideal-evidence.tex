@@ -175,8 +175,9 @@ in squared length and 29.46\% in length. A search from the organizer
 basis took 739.31 CPU seconds through its 192-row reduction and stock
 sieve readout. Correcting pairs from its terminal database took a further
 30.94 GPU seconds. Re-emitting that database for the experiment cost
-60.52 native CPU seconds. The seed-one sieve alone reached 284,528,569
-in 749.17 CPU seconds. Global optimality remains open.
+60.52 native CPU seconds. On seed one the final sieve returned 284,528,569
+between 45.47 and 63.20 native CPU seconds. The required stages took
+749.17 CPU seconds, or 968.69 including three earlier diagnostic runs. Global optimality remains open.
 
 A shorter schedule starting from the two organizer bases first beat
 601,161,490 in 160.01 and 147.92 CPU seconds (586.86 and 497.42 seconds
@@ -212,7 +213,10 @@ in squared length repeated on the designated third seed, whose whole-basis
 control was added after the panel run. On two rank-1,024 inputs the
 same comparison on prepared 224-row sections reduced squared length by
 12.55\% and 7.49\% at 36 reduction and 12 sieve CPU seconds per arm.
-With wider windows the same sections subsequently returned original words of squared length 2,409,862,333,312,803,108,757 and 2,233,569,536,686,907,384,536. They appeared by 49.55 and 19.95 sieve CPU seconds after 119.22 and 118.78 CPU seconds of further conditioning.
+In a longer comparison from the same checkpoints, conditioning and readout
+cost 177.68 and 178.23 CPU seconds. These runs gave 41.62\% and 28.44\%
+smaller squared lengths than unchanged stock given 180.95 and 180.58
+kernel CPU seconds.
 \href{https://github.com/sashakolpakov/hooiwagen/blob/main/code/experiments/coefficient-prime-panels/darmstadt/benchmarks/projected-224/README.md}{Rank-1,024 signed comparisons and setup costs.}
 \href{https://github.com/sashakolpakov/hooiwagen/blob/main/code/experiments/coefficient-prime-panels/darmstadt/benchmarks/rank256-cold/README.md}{Signed comparisons and reproducible checks.}
 \href{https://github.com/sashakolpakov/hooiwagen/blob/main/code/experiments/coefficient-prime-panels/darmstadt/benchmarks/speed-threshold/README.md}{Time to the first verified crossing.}
@@ -223,10 +227,39 @@ as emitted and 338,906,332 at its best origin, in 581.46 CPU seconds from
 the organizer basis. Christopher Smith's listed word scores 553,118,577
 as submitted and 552,357,480 at its best origin. The origin-matched
 decrease is 38.64\% in squared length. Smith reported eight seconds.
-At rank 60, conductor 61, our 23.65-CPU-second search from the organizer
-basis proved the exact squared minimum 4,363,319. A rotation of Smith's
-listed 4,434,614 attains that minimum.
+At rank 60, conductor 61, a rotation of Smith's listed word of squared
+length 4,434,614 attains the certified minimum of 4,363,319.
 \href{https://github.com/sashakolpakov/hooiwagen/blob/main/code/experiments/coefficient-prime-panels/darmstadt/benchmarks/standings/README.md}{Dated standings and original-coordinate comparison.}
+
+\paragraph{An unattainable SVP cutoff in ranks two, four and six.}
+Let \(I\) be an integral ideal of index \(P\) in \(R=\Z[\zeta_m]\), with
+\(n=\varphi(m)\). For \(0\ne w\in I\), the index \([R:wR]=|N(w)|\)
+is a multiple of \(P\). In the power basis put \(q(w)=w^{\mathsf T}w\).
+For the Gram matrix \(G_m=(c_m(i-j))\) of Ramanujan sums,
+\(w^{\mathsf T}G_mw\) is the sum of squared embedding magnitudes.
+
+The conductors in ranks \(2,4,6\) are \(3,4,6\), \(5,8,10,12\),
+and \(7,9,14,18\), respectively. The prime-power factors of
+\(\varphi(m)^2/m\) give \(\varphi(m)^2/m\ge 1/2\), so checking
+\(m\le 2n^2\) suffices. For odd prime \(p\), \(G_p=p\,\mathrm{Id}-
+\mathbf{1}\mathbf{1}^{\mathsf T}\). Doubling an odd conductor conjugates
+its Gram by alternating signs. At \(m=4,8\) the Gram is
+\(n\,\mathrm{Id}\). At \(m=9,12,18\) its two-coordinate blocks have
+diagonal \(n\) and off-diagonal magnitude \(n/2\). Thus the largest
+eigenvalue is at most \(3n/2\) in every case, and AM--GM gives
+\[
+       P^{2/n}\le |N(w)|^{2/n}
+          \le \tfrac1n w^{\mathsf T}G_m w\le \tfrac32 q(w).
+\]
+The identity Gram at \(m=4,8\) gives the stronger bound
+\(q(w)\ge P^{2/n}\). In all three ranks the organizer's squared SVP
+threshold is \(\frac{441}{400\pi}((n/2)!)^{2/n}P^{2/n}\), strictly
+below \(\frac23 P^{2/n}\) by \(\pi>157/50\). The cutoff therefore
+admits no nonzero vector on these original ideals.
+\href{https://www.latticechallenge.org/ideallattice-challenge/index.php#participation}{Organizer's length cutoffs.}
+In a separate rank-ten audit, the certified minimum exceeded its own
+SVP cutoff on every one of 288 inputs at conductors \(11\) and \(22\).
+\href{https://github.com/sashakolpakov/hooiwagen/blob/94ae529e0e255da30e24c4ba3eae38b9d15ee12f/code/experiments/coefficient-prime-panels/darmstadt/submissions/benchmark-runs/2026-12-17/stock-free-hall/ANALYSIS.md#exact-cutoff-audit-on-288-rank-ten-inputs}{Closed-ball evidence for the sampled inputs.}
 
 For seed zero and cyclotomic index twice the rank, each complete-shell
 count includes both signs. Wall times are in seconds on an Apple M5.
@@ -291,14 +324,13 @@ reached only zero. A second basis retaining 41 of the public rotations
 produced 98 verified signed rotations in 229,142,528 nodes. Both trees
 were unfinished. The 2013 SVP submission by Ishiguro, Kiyomoto,
 Miyake and Takagi gives a word \(x\) of squared length 8,757,825 on
-the same input. The full squared-minimum intervals on seeds zero and one
-are \([2{,}200{,}001,8{,}757{,}825]\) and \([2{,}000{,}001,14{,}426{,}709]\).
-Intersecting an original-norm bound with a rotation-averaged quadratic bound
-on a full basis preserves at least one representative of every short orbit.
-The two complete integer trees had 1,029,888,980 and 2,383,035,516 visits.
-Only zero survived. A verified stock sieve emission supplies the seed-one
-upper endpoint.
-\href{https://github.com/sashakolpakov/hooiwagen/blob/main/code/experiments/coefficient-prime-panels/darmstadt/benchmarks/rank128-window/README.md}{Both full-input replays and signed endpoints.}
+the same input. Earlier complete searches through 2,200,000 and 2,000,000
+on seeds zero and one visited 1,029,888,980 and 2,383,035,516 nodes.
+Both found only zero. The verified intervals for the two full ideals are
+now \([2{,}304{,}501,8{,}757{,}825]\) and
+\([2{,}129{,}501,13{,}293{,}838]\). On seed one the 17 December
+Approx-SVP standings list the earlier word of squared length 13,336,302.
+\href{https://github.com/sashakolpakov/hooiwagen/blob/main/code/experiments/coefficient-prime-panels/darmstadt/benchmarks/rank128.md}{Current intervals and scope of the earlier public replays.}
 A 30-minute traversal on seed zero at
 the public upper endpoint returned 112 signed words before rotation
 and recovered its 256-word orbit. The full traversal remained unfinished.
@@ -666,9 +698,9 @@ $17{,}049{,}090P$. At fixed $q(x)\le B$ these two constraints put $H$
 in a ball about the constant $B^g$. Complete searches of the
 degree-64 real evaluation ideals give whole-input squared floors
 1,120,604 and 1,082,809 from this published cofactor alone.
-With the stronger cofactor bounds, signed inequalities on the child
-coordinates raise the floors at ranks 512 and 1,024 to 1,149,457 and
-1,091,887 on seed zero, and to 1,136,449 and 1,089,511 on seed one.
+The latest verified squared lower bounds on the full ideals, in seed
+order, are 1,149,899 and 1,136,849 at rank 512, and 1,092,159 and
+1,089,805 at rank 1,024.
 \href{https://github.com/sashakolpakov/hooiwagen/blob/main/code/experiments/coefficient-prime-panels/darmstadt/benchmarks/whole-ideal-current.json}{Higher exclusions and verification records.}
 \href{https://github.com/sashakolpakov/hooiwagen/blob/main/code/experiments/coefficient-prime-panels/darmstadt/benchmarks/relative-profile/README.md}{Compact replay of the degree-64 bounds.}
 
@@ -782,6 +814,19 @@ one word per ball at \(B\). Certifying a chosen stride at that width
 and locating a new board word remain open.
 \href{https://github.com/sashakolpakov/hooiwagen/blob/main/code/experiments/coefficient-prime-panels/darmstadt/benchmarks/scalar512/README.md}{Cyclic presentations, interval proofs and recovery timings.}
 
+Lift the simple organizer root modulo \(P^k\). Evaluating an ideal
+word at the lift and dividing by \(P\) gives a label modulo \(P^{k-1}\).
+With evaluation as the first coordinate, multiplication by a difference
+of equally labeled words has a zero first row modulo \(P^k\). Thus
+\(P^k\) divides the norm of the difference. Quantitative norm bounds
+make one base-\(P\) digit injective on the whole Approx-SVP ball for
+\(320/425/0\), and on canonical signed-rotation representatives on
+both dyadic rank-512 inputs. Two digits are injective on the whole
+ball on both dyadic rank-1,024 inputs. A supplied label determines a
+translate of the kernel of determinant \(P^k\). Finding a useful
+label remains a separate search problem.
+\href{https://github.com/sashakolpakov/hooiwagen/blob/94ae529e0e255da30e24c4ba3eae38b9d15ee12f/code/experiments/coefficient-prime-panels/darmstadt/submissions/benchmark-runs/2026-12-17/stock-free-hall/ANALYSIS.md#L3941-L3961}{Organizer-root certificates on five original inputs.}
+
 The earlier mixed-packet words also give exact solutions in larger sections.
 Let $E$ be the degree-128 child field, and write the final word $p$
 as a vector of $s$ packets $p_l\in\mathcal O_E$. Consider the
@@ -846,8 +891,12 @@ the field span with the organizer ideal.
 
 A progressive sieve on a rank-107 prefix at rank 512, and weighted
 reduction in an overlapping packet section at rank 1,024, returned
-original words of squared lengths $2{,}251{,}919{,}840{,}742$ and
-$30{,}451{,}683{,}901{,}498{,}891{,}801{,}671$.
+original words of squared lengths
+\[
+  2{,}251{,}919{,}840{,}742
+  \qquad\text{and}\qquad
+  30{,}451{,}683{,}901{,}498{,}891{,}801{,}671.
+\]
 For each word $x$, the full-rank principal ideal $xR$ has exactly
 its $2n$ signed rotations at the minimum. To check this, rotate a
 largest coefficient of a multiplier to the last position and make it
@@ -881,7 +930,8 @@ the entire ideal over the integers. The seed-zero winner appeared by
 78.26 native CPU seconds after 960 plus 988.75 CPU seconds of full-basis
 preparation. The seed-one winner appeared by 52.67 native CPU seconds
 after 960 plus 825.53 seconds of full-basis preparation and 48.57 CPU
-seconds for its 224-row section.
+seconds for its 224-row section. The 17 December Approx-SVP standings
+contain the seed-one words reported here at ranks 256 and 512.
 \href{https://github.com/sashakolpakov/hooiwagen/blob/main/code/experiments/coefficient-prime-panels/darmstadt/benchmarks/qualifying-generators/README.md}{Signed generators, index checks and stage timings.}
 
 For a dyadic word \(z=a+Xb\), put \(Y=X^2\).
@@ -895,7 +945,15 @@ In an earlier matched 112-row test the negative form gave squared lengths
 At rank 1,024 the signed schedule improved the best ordinary squared
 length by 5.62\% at the common 124.20 CPU-second cutoff.
 On seed one an ordinary run won, at
-\(3{,}202{,}581{,}355{,}953{,}633{,}221{,}191\). The later 224-row results above improve both original witnesses. The rank-1,024 Approx targets remain open.
+\(3{,}202{,}581{,}355{,}953{,}633{,}221{,}191\).
+On later prepared rank-1,024 sections the best verified original words
+had squared lengths 33,715,925,071,433,049,071 and 33,272,215,304,152,020,619.
+They remain above the Approx-SVP cutoffs. From the supplied sections,
+preparation took 19.56 and 19.64 CPU seconds, sieving took 24.06 and
+24.05 native CPU seconds, and the pair corrections took 32.18 and
+33.32 GPU seconds. Against a 60-CPU-second stock sieve on each identical
+prepared basis, the squared lengths fell by 20.10\% and 11.76\%.
+\href{https://github.com/sashakolpakov/hooiwagen/blob/main/code/experiments/coefficient-prime-panels/darmstadt/README.md#official-ranks-512-and-1024}{Original words and comparison budgets.}
 On held-out rank-512 seeds four and five, correcting signed pairs from
 a 65,536-entry sieve database on the first 32 of 104 basis rows improved
 on the best uncorrected pair by 21.03\% and 15.23\% in squared length.
@@ -931,19 +989,43 @@ above by the original squared length. If a second form has cyclic
 average at most the original form, every through-cap word has an
 orientation passing both tests. Expanding every surviving rotation
 and repricing in the original metric recovers the full shell.
-At rank 58 the seed-zero ideals of conductors 59 and 118 have squared
-minimum 4,335,848. These shells and the two at rank 60 (conductors
-61 and 122) each consist of two signs. A signed
-coordinate permutation identifies the two inputs within each rank.
-The conductor-61 search found its vector from the organizer basis and
-certified it in 23.65 CPU seconds. Starting from the same reduced basis
-and cap, our two search forms and complete enumeration cost 20.42 CPU seconds.
-The ordinary fixed-radius counter in \texttt{fplll} 5.5.0 and both
-PARI/GP 2.17.4 \texttt{qfminim} modes each reached 120 CPU seconds
-before completion. At squared cap 2,000,000 the second test cut visits from 22,177,556 to 179,000.
-At rank 54 the two conductors 81 and 162 have different squared minima,
-3,750,700 and 3,765,423, each again attained by just two signs.
+At rank 58 (conductors 59 and 118) and at rank 60 (61 and 122), a signed
+coordinate permutation identifies the two seed-zero ideals within each rank.
+Each first shell has two signs. At rank 58 the squared minimum is 4,335,848.
+At conductor 61, \texttt{flatter} and \texttt{fplll} reduced the organizer
+basis and a BGJ1 sieve found the witness. Acquisition and certification
+cost 23.65 CPU seconds. From the same reduced basis and cap, the two
+forms and full enumeration cost 20.42 CPU seconds. The fixed-radius
+counter in \texttt{fplll} 5.5.0 and both PARI/GP 2.17.4 \texttt{qfminim}
+modes each reached the 120-CPU-second limit. At squared cap 2,000,000
+the second test cut visits from 22,177,556 to 179,000.
+On rank 60, conductor 93, seed 22, a stock-prepared basis and supplied
+cap gave exactly two minimizers at 3,878,118 in 990.65 worker CPU seconds.
+At rank 54 on seed zero, conductors 81 and 162 have squared minima
+3,750,700 and 3,765,423, each attained by two signs. Jean-Christophe
+Deneuville's 2015 SVP entry attains the former.
 \href{https://github.com/sashakolpakov/hooiwagen/blob/main/code/experiments/coefficient-prime-panels/darmstadt/benchmarks/non-dyadic/README.md}{Six organizer files, signed words and complete replay.}
+At conductor 81, stock \texttt{fplll} certified 13 of 16 fresh minima within
+65 CPU seconds per input. The other three timed out. Seed eight's squared
+minimum of 3,612,681 scored 1,901 against the 17 December rank-54 SVP
+leader's 1,937. The stock sieve, including input generation, took 1.19 CPU
+seconds and certification another 50.87 (12.06 and 349.92 including the
+first seven seeds). Hooiwagen, configured after these trials, attained
+the same length in 3.56 CPU seconds including preparation before reaching
+its visit limit.
+
+Against the public tables captured at 11:04 UTC on 18 December 2026,
+the \href{https://github.com/sashakolpakov/hooiwagen/blob/94ae529e0e255da30e24c4ba3eae38b9d15ee12f/code/experiments/coefficient-prime-panels/darmstadt/submissions/WHOLE-LIST.md}{listed-dimension review}
+contains 70 unsubmitted Hooiwagen-only candidates. Nine would replace
+SVP leaders on different inputs, 22 would replace Approx-SVP leaders,
+and 39 fill Approx-SVP vacancies. The comparison on identical SVP
+inputs is recorded separately in the
+\href{https://github.com/sashakolpakov/hooiwagen/blob/94ae529e0e255da30e24c4ba3eae38b9d15ee12f/code/experiments/coefficient-prime-panels/darmstadt/submissions/ALL-POSTINGS.csv}{posting audit}.
+Eight SVP selections attain certified full-input minima, including rank
+64 (squared length 3,899,973, two signs). The rank-72 selection is
+shortest in its \href{https://github.com/sashakolpakov/hooiwagen/blob/94ae529e0e255da30e24c4ba3eae38b9d15ee12f/code/experiments/coefficient-prime-panels/darmstadt/submissions/benchmark-runs/2026-12-17/stock-free-hall/ANALYSIS.md#L3138-L3148}{60-row section}.
+Its full-input minimum remains open.
+\href{https://github.com/sashakolpakov/hooiwagen/tree/94ae529e0e255da30e24c4ba3eae38b9d15ee12f/code/experiments/coefficient-prime-panels/darmstadt/submissions/certified-minima}{Full-input certificates.}
 
 For a general conductor, the same orbit can be priced using polynomial
 multiplication. Write $C(z)=z^n\Phi_m(1/z)=\sum_{j=0}^n c_jz^j$,

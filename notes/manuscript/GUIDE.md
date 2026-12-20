@@ -2,6 +2,8 @@
 
 **Alexander Kolpakov — Advent 2026**
 
+For the two introductions, see [the worked example modulo 17](guides/tensors-and-torsors.md) and [quantum computation and readout](guides/quantum-computation-intro.md).
+
 Use [Small Carries, Large Moduli](../../manuscripts/small-carries/main.pdf) for the gadget and ideal algorithms. The [collected reference](../../manuscripts/reference/main.pdf) includes those proofs, the module extensions, hidden metrics and specialist results. The former announcements and separate decoding reference have been retired from the current catalogue.
 
 The [consolidation crosswalk](CONSOLIDATION_MAP.json) maps authoritative fragments to the reference. The [current build manifest](build/current.json) records source and output hashes. Both publication files are generated from shared editable sources.
