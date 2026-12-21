@@ -12,7 +12,7 @@
 
 using Z = mpz_class;
 using Rows = std::vector<std::vector<Z>>;
-constexpr unsigned row_bit_limit=4096;
+constexpr unsigned row_bit_limit=65536;
 
 struct Reducer {
     Rows rows;
