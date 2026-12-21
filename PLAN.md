@@ -32,7 +32,7 @@ Stopping rule for Line 1: if L1.1 finds no result that applies to a single prime
 
 ## Line 2: compute with the methods that already work
 
-- **L2.1 Dyadic profile on the two remaining listed lattices.** Finish the `block_profile` measurement on dimension 512 (index 1024) and 1024 (index 2048). The proof predicts width q0; the measurement closes the item.
+- **L2.1 Dyadic profile on the listed lattices.** Done and negative: the width is q0 on all three listed power-of-two lattices (dimensions 256, 512, 1024). Recorded in [LISTED_LATTICE_CUT_WIDTH](notes/LISTED_LATTICE_CUT_WIDTH.md).
 - **L2.2 The seven dimensions behind the leader.** For 220, 222, 224, 226, 228, 238 and 512, record the leader's q and Hooiwagen's own q per lattice, and run the general search with exact rotation grading on each listed lattice of those dimensions that has not been searched. These are the only listed dimensions where a known Hooiwagen vector is close enough for search to matter.
 - **L2.3 The 233 dimensions with no Hooiwagen-method vector.** Run the general search on them in increasing dimension, with the sweep parameters already in use, so that Approx-SVP entries exist where the board is thin. An Approx-SVP entry needs only a vector shorter than the organizer's Approx bound, not a record.
 - **L2.4 HW8 and HW9.** The two sweeps in progress (dimensions 624 and 816) belong here and continue unchanged.

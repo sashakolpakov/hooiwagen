@@ -9,7 +9,7 @@ Every lattice in the Ideal Lattice Challenge is given by an HNF of the shape
     row 0 : [q0, 0, ..., 0]
     row i : [qi, ei]        (i >= 1, ei the i-th unit vector)
 
-with each qi coprime to q0. Checked on two fixtures: rank 52 (index 53, seed 5, HNF `70dc3480…`) and rank 256 (index 512, seed 0, HNF `c33b9817…`). On both, q0 is prime.
+with each qi coprime to q0. Checked on four fixtures: rank 52 (index 53, seed 5, HNF `70dc3480…`) and the three listed power-of-two lattices. On the first two of these that were tested, rank 52 and rank 256 (index 512, seed 0, HNF `c33b9817…`), q0 is prime. Primality was not tested on rank 512 or rank 1024.
 
 For such a lattice the cut width at every interior cut equals q0, in every coordinate order and for every block degree. The cut width at a cut i is the index in the lattice of the sum of the sublattice supported on the first i coordinates and the sublattice supported on the rest. This is the quantity `block_profile.widths` computes, and the quantity that bounds the work of `basis_decode`.
 
@@ -32,12 +32,17 @@ The argument uses nothing about the conductor. It applies to the dyadic, prime a
 |---|---|---|---|
 | rank 52, index 53, seed 5 | `basis_decode.cut_states` digit box, natural, reversed and BKZ-40-sorted orders | 10^156.36 | 10^156.36, prime |
 | rank 256, index 512, seed 0 (listed) | `block_profile`, block degrees 1, 2, 4, 8, 16, 32 | 2^2559.9 at every interior cut | 2^2559.9, prime |
+| rank 512, index 1024, seed 0 (listed) | `block_profile`, block degrees 2, 8, 32 | q0 at every interior cut, equal to the index | 2^5119.9 |
+| rank 1024, index 2048, seed 0 (listed) | `block_profile`, block degrees 2, 8 | q0 at every interior cut, equal to the index | 2^10239.4 |
 
 On the rank-256 lattice the residue is 0, so there is no ramified exponent to remove, and the widths vector is (1, q0, ..., q0, 1) for every block degree tried. Each block degree took 11 to 16 seconds.
 
 The same `block_profile` call reproduces the manuscript's regression example (widths 843,217 and 49,601 at degrees 16 and 32), so the measurement is not a harness error.
 
-Rank 512 (index 1024, seed 0) and rank 1024 (index 2048, seed 0) were still being measured when this note was written. The proof covers them.
+
+On all three listed lattices the residue is 0. The rank-512 degrees took 104 to 139 seconds each and the rank-1024 degrees 972 and 1,184 seconds. Primality of q0 was tested on the rank-52 and rank-256 lattices only.
+
+Also checked on all three listed fixtures: the HNF has the shape [q0, 0, ..., 0] and [qi, ei], and every qi with i >= 1 is coprime to q0.
 
 ## Consequences
 
