@@ -80,7 +80,7 @@ struct Reducer {
         Z rounded_z;
         mpz_set_f(rounded_z.get_mpz_t(), rounded_val.get_mpf_t());
         if (rounded_z == 0) return true;
-        if (mpz_sizeinbase(rounded_z.get_mpz_t(), 2) > 63) return false; // long double precision limit for factor
+        if (mpz_sizeinbase(rounded_z.get_mpz_t(), 2) > (unsigned)precision) return false;
 
         const Z factor = rounded_z;
         scratch.resize(n);
