@@ -28,9 +28,9 @@ def digest(data):
     return sha256(data).hexdigest()
 
 
-def sources(wide_rows=False, wide_search=False):
+def sources(wide_rows=False, wide_search=False, gmp_rows=False):
     native = HERE / "rank320-425-0-certified-head"
-    preparer = "gram_fast_wide_rows.cpp" if wide_rows else "gram_fast.cpp"
+    preparer = "gram_gmp_rows.cpp" if gmp_rows else "gram_fast_wide_rows.cpp" if wide_rows else "gram_fast.cpp"
     observer = HERE / "observed_tours_wide_rows.cpp" if wide_search else native / "observed_rect.cpp"
     included = HERE / "gram_fast_wide_rows.cpp" if wide_search else native / "gram_rect.cpp"
     programs = {"prepare": HERE / preparer, "observe": observer}
@@ -553,7 +553,7 @@ def benchmark(args):
     report["runner_sha256"] = digest(Path(__file__).read_bytes())
     if args.centered_cycle is not None:
         report["ambient_centered_cycle"] = args.centered_cycle
-    report["preparation_row_bits"] = 128 if args.wide_rows else 64
+    report["preparation_row_bits"] = "gmp" if args.gmp_rows else 128 if args.wide_rows else 64
     if price is not None:
         report["prefix_price"] = price
     resume = None
@@ -561,7 +561,7 @@ def benchmark(args):
         resume, report["resumed_preparation_sha256"] = load_auxiliary_checkpoint(
             args.resume_precision, basis, args.support, args.metric)
         report["basis_source"] = "resumed precision"
-    programs, report["source_sha256"] = sources(args.wide_rows, args.wide_search)
+    programs, report["source_sha256"] = sources(args.wide_rows, args.wide_search, args.gmp_rows)
     report["search_row_bits"] = 128 if args.wide_search else 64
     with TemporaryDirectory(prefix="hooiwagen-benchmark-") as tmp:
         workers = {}
@@ -582,7 +582,11 @@ def benchmark(args):
                 workers[key] = binary
                 continue
             binary = Path(tmp)/key
-            command = [args.compiler, "-O3", "-std=c++17", str(path), "-o", str(binary)]
+            command = [args.compiler, "-O3", "-std=c++17"]
+            import sys as _sys
+            if _sys.platform == "darwin":
+                command += ["-I/opt/homebrew/include", "-L/opt/homebrew/lib"]
+            command += [str(path), "-o", str(binary), "-lgmpxx", "-lgmp"]
             code, _, info, cpu, elapsed = execute(command, deadline)
             report["compiler"].append(dict(worker=key, status=code, cpu=cpu, wall=elapsed,
                                            diagnostic=info.decode(errors="replace")))
@@ -666,6 +670,7 @@ def main():
     parser.add_argument("--compiler", default="c++")
     parser.add_argument("--workers", type=Path, help="Reuse workers with a verified shared build receipt")
     parser.add_argument("--wide-rows", action="store_true", help="Use checked 128-bit integers in preparation")
+    parser.add_argument("--gmp-rows", action="store_true", help="Use GMP arbitrary-precision integers in preparation")
     parser.add_argument("--wide-search", action="store_true", help="Use checked 128-bit integers in the search frame")
     parser.add_argument("--shared-search", action="store_true", help="Observe both halls in one wide search")
     parser.add_argument("--live-prime-phase", action="store_true",
