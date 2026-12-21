@@ -11,97 +11,63 @@
 #include <vector>
 
 using Z = mpz_class;
-using F = mpf_class;
 using Rows = std::vector<std::vector<Z>>;
 constexpr unsigned row_bit_limit=4096;
-
-static F to_float(const Z &x) {
-    F result(0, 256);
-    mpf_set_z(result.get_mpf_t(), x.get_mpz_t());
-    return result;
-}
 
 struct Reducer {
     Rows rows;
     int n, metric;
     bool deep;
     long limit, swaps=0, reductions=0;
-    F delta;
-    std::vector<F> square;
-    std::vector<std::vector<F>> mu;
-    const int precision = 256;
+    int precision;
+    // Floating point state as mpf_class with adaptive precision
+    std::vector<mpf_class> square;
+    std::vector<std::vector<mpf_class>> mu;
+    mpf_class delta;
 
-    F fresh() const { return F(0, precision); }
+    mpf_class fresh() const { return mpf_class(0, precision); }
+
+    void compute_precision() {
+        int max_bits = 1;
+        for (const auto &row : rows) for (int j = 0; j < n; ++j) {
+            int b = mpz_sizeinbase(row[j].get_mpz_t(), 2);
+            if (b > max_bits) max_bits = b;
+        }
+        precision = std::max(128, max_bits + 128);
+    }
 
     void project() {
+        compute_precision();
         const int d = n + (metric != 0);
-        std::vector<std::vector<F>> ortho(n, std::vector<F>(d, fresh()));
+        std::vector<std::vector<mpf_class>> ortho(n, std::vector<mpf_class>(d, fresh()));
+        square.assign(n, fresh());
+        mu.assign(n, std::vector<mpf_class>(n, fresh()));
         for (int i = 0; i < n; ++i) {
             auto &v = ortho[i];
-            F sum = fresh();
+            mpf_class sum = fresh();
             for (int j = 0; j < n; ++j) {
-                v[j] = to_float(rows[i][j]);
+                mpf_set_z(v[j].get_mpf_t(), rows[i][j].get_mpz_t());
                 if (metric == 2 && j % 2) v[j] = -v[j];
                 sum += v[j];
             }
-            if (metric) for (F &x : v) x -= sum / d;
-            std::fill(mu[i].begin(), mu[i].end(), F(0, precision));
+            if (metric) for (mpf_class &x : v) x -= sum / d;
+            std::fill(mu[i].begin(), mu[i].end(), mpf_class(0, precision));
             for (int pass = 0; pass < 2; ++pass) for (int j = 0; j < i; ++j) {
                 const auto &w = ortho[j];
-                F dot = fresh();
+                mpf_class dot = fresh();
                 for (int k = 0; k < d; ++k) dot += v[k] * w[k];
-                const F coeff = dot / square[j];
+                const mpf_class coeff = dot / square[j];
                 mu[i][j] += coeff;
                 for (int k = 0; k < d; ++k) v[k] -= coeff * w[k];
             }
             square[i] = fresh();
-            for (F x : v) square[i] += x * x;
+            for (mpf_class x : v) square[i] += x * x;
             if (!(square[i] > 0))
                 throw std::runtime_error("invalid Gram--Schmidt pivot");
         }
     }
 
-    void project_precise() {
-        const int dimension = n + (metric != 0);
-        std::vector<F> pivots(n, fresh());
-        std::vector<std::vector<F>> orthogonal(n, std::vector<F>(dimension, fresh()));
-        F sum = fresh(), product = fresh(), dot = fresh(), coefficient = fresh();
-        for (int i = 0; i < n; ++i) {
-            auto &row = orthogonal[i];
-            sum = fresh();
-            for (int j = 0; j < n; ++j) {
-                row[j] = to_float(rows[i][j]);
-                if (metric == 2 && j % 2) row[j] = -row[j];
-                if (metric) sum += row[j];
-            }
-            if (metric) {
-                sum /= dimension;
-                for (auto &entry : row) entry -= sum;
-            }
-            std::fill(mu[i].begin(), mu[i].end(), F(0, precision));
-            for (int pass = 0; pass < 2; ++pass) for (int j = 0; j < i; ++j) {
-                const auto &previous = orthogonal[j];
-                dot = fresh();
-                for (int k = 0; k < dimension; ++k) {
-                    product = row[k] * previous[k];
-                    dot += product;
-                }
-                coefficient = dot / pivots[j];
-                mu[i][j] += coefficient;
-                for (int k = 0; k < dimension; ++k) {
-                    product = coefficient * previous[k];
-                    row[k] -= product;
-                }
-            }
-            for (const auto &entry : row) {
-                product = entry * entry;
-                pivots[i] += product;
-            }
-            square[i] = pivots[i];
-            if (!(square[i] > 0))
-                throw std::runtime_error("invalid pivot after wider projection");
-        }
-    }
+    void project_precise() { project(); } // same, already adaptive
 
     std::vector<Z> scratch;
     int projection_recoveries = 0;
@@ -109,11 +75,12 @@ struct Reducer {
     long wide_updates = 0;
 
     bool try_size_reduce(int i, int j) {
-        F rounded_val = mu[i][j] + F(0.5, precision);
+        // Convert mu[i][j] to nearest integer
+        mpf_class rounded_val = mu[i][j] + mpf_class(0.5, precision);
         Z rounded_z;
         mpz_set_f(rounded_z.get_mpz_t(), rounded_val.get_mpf_t());
         if (rounded_z == 0) return true;
-        if (mpz_sizeinbase(rounded_z.get_mpz_t(), 2) > row_bit_limit) return false;
+        if (mpz_sizeinbase(rounded_z.get_mpz_t(), 2) > 63) return false; // long double precision limit for factor
 
         const Z factor = rounded_z;
         scratch.resize(n);
@@ -130,7 +97,8 @@ struct Reducer {
         peak_row_bits = std::max(peak_row_bits, update_bits);
         wide_updates += update_bits > 127;
         rows[i].swap(scratch);
-        F rounded_f = to_float(rounded_z);
+        mpf_class rounded_f(0, precision);
+        mpf_set_z(rounded_f.get_mpf_t(), rounded_z.get_mpz_t());
         for (int k = 0; k < j; ++k) mu[i][k] -= rounded_f * mu[j][k];
         mu[i][j] -= rounded_f;
         ++reductions;
@@ -141,23 +109,23 @@ struct Reducer {
         if (try_size_reduce(i, j)) return;
         if (++projection_recoveries > 12)
             throw std::runtime_error("projection refresh allowance exhausted");
-        std::cerr << "projection_refresh " << projection_recoveries << " row " << i << " column " << j << '\n';
-        project_precise();
+        std::cerr << "projection_refresh " << projection_recoveries << " row " << i << " column " << j << "\n";
+        project();
         if (!try_size_reduce(i, j))
-            throw std::runtime_error("basis coefficient exceeded limit after wider projection refresh");
+            throw std::runtime_error("basis coefficient exceeded limit after projection refresh");
     }
 
     void swap_adjacent(int i) {
         const int j = i - 1;
-        const F a = mu[i][j], previous = square[j], current = square[i];
-        const F replacement = current + a * a * previous;
+        const mpf_class a = mu[i][j], previous = square[j], current = square[i];
+        const mpf_class replacement = current + a * a * previous;
         if (!(replacement > 0))
             throw std::runtime_error("invalid adjacent-swap pivot");
-        const F t = a * previous / replacement;
+        const mpf_class t = a * previous / replacement;
         std::swap(rows[i], rows[j]);
         for (int k = 0; k < j; ++k) std::swap(mu[i][k], mu[j][k]);
         for (int k = i + 1; k < n; ++k) {
-            const F old_i = mu[k][i];
+            const mpf_class old_i = mu[k][i];
             mu[k][i] = mu[k][j] - a * old_i;
             mu[k][j] = old_i + t * mu[k][i];
         }
@@ -174,7 +142,7 @@ struct Reducer {
         while (i < n && swaps < limit) {
             for (int j = i - 1; j >= 0; --j) reduce_size(i, j);
             int dest = i;
-            F projection = square[i];
+            mpf_class projection = square[i];
             const int left = deep ? std::max(0, i - 24) : i - 1;
             for (int j = i - 1; j >= left; --j) {
                 projection += mu[i][j] * mu[i][j] * square[j];
@@ -202,9 +170,18 @@ int main() {
         Rows basis(n, std::vector<Z>(n));
         for (auto &row : basis) for (Z &x : row)
             if (!(std::cin >> x) || mpz_sizeinbase(x.get_mpz_t(), 2) > row_bit_limit) return 2;
-        Reducer reducer{std::move(basis), n, metric, deep != 0, limit, 0, 0, F(a, 256) / b,
-                        std::vector<F>(n, F(0, 256)), std::vector<std::vector<F>>(n, std::vector<F>(n, F(0, 256)))};
-        reducer.delta = F(a, 256) / b;
+        Reducer reducer;
+        reducer.rows = std::move(basis);
+        reducer.n = n;
+        reducer.metric = metric;
+        reducer.deep = deep != 0;
+        reducer.limit = limit;
+        reducer.delta = mpf_class(a, 128) / b;
+        reducer.square.resize(n);
+        reducer.mu.resize(n, std::vector<mpf_class>(n, mpf_class(0, 128)));
+        reducer.compute_precision();
+        reducer.square.assign(n, mpf_class(0, reducer.precision));
+        reducer.mu.assign(n, std::vector<mpf_class>(n, mpf_class(0, reducer.precision)));
         for (const auto &row : reducer.run()) {
             for (int j = 0; j < n; ++j) std::cout << (j ? " " : "") << row[j];
             std::cout << '\n';
