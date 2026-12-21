@@ -1,13 +1,13 @@
 # Hooiwagen field manual
 
-This manual is for a new operator who needs to run Hooiwagen, benchmark a fixture, verify an exact minimum, and report a Hall result without help from the person who built the repository. Every path below is relative to a checkout of the `darmstadt-submission-registry` branch unless stated otherwise.
+This manual is for a new operator who needs to run Hooiwagen, benchmark a fixture, verify an exact minimum, and report a Hall result without help from the person who built the repository. Every path below is relative to a checkout of the `main` branch unless stated otherwise.
 
 The commands in the first-run and verification sections were exercised on macOS arm64 with Python 3.14.6, NumPy 2.4.4, python-flint 0.9.0, and the Apple C++ compiler. Linux works the same way once a C++17 compiler and Python environment are installed. Timings are machine-dependent; correctness checks are not.
 
 ## 1. The short version
 
 ```sh
-git clone --branch darmstadt-submission-registry \
+git clone --branch main \
   https://github.com/sashakolpakov/hooiwagen.git hooiwagen
 cd hooiwagen
 
@@ -116,7 +116,7 @@ ls "$SUBMISSIONS/registry.py"
 python3 "$SUBMISSIONS/registry.py" --help
 ```
 
-If those files are absent, you are either in the wrong checkout or on a branch that predates the submission tools. Fetch and check out `darmstadt-submission-registry` before continuing.
+If those files are absent, you are either in the wrong checkout or on a branch that predates the submission tools. Fetch and check out `main` before continuing.
 
 ## 4. Repository map
 
