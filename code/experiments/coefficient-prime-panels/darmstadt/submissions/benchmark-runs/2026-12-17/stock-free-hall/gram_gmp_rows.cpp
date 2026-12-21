@@ -16,7 +16,7 @@ using Rows = std::vector<std::vector<Z>>;
 constexpr unsigned row_bit_limit=4096;
 
 static F to_float(const Z &x) {
-    F result(0, 128);
+    F result(0, 256);
     mpf_set_z(result.get_mpf_t(), x.get_mpz_t());
     return result;
 }
@@ -29,7 +29,7 @@ struct Reducer {
     F delta;
     std::vector<F> square;
     std::vector<std::vector<F>> mu;
-    const int precision = 128;
+    const int precision = 256;
 
     F fresh() const { return F(0, precision); }
 
@@ -202,9 +202,9 @@ int main() {
         Rows basis(n, std::vector<Z>(n));
         for (auto &row : basis) for (Z &x : row)
             if (!(std::cin >> x) || mpz_sizeinbase(x.get_mpz_t(), 2) > row_bit_limit) return 2;
-        Reducer reducer{std::move(basis), n, metric, deep != 0, limit, 0, 0, F(a, 128) / b,
-                        std::vector<F>(n, F(0, 128)), std::vector<std::vector<F>>(n, std::vector<F>(n, F(0, 128)))};
-        reducer.delta = F(a, 128) / b;
+        Reducer reducer{std::move(basis), n, metric, deep != 0, limit, 0, 0, F(a, 256) / b,
+                        std::vector<F>(n, F(0, 256)), std::vector<std::vector<F>>(n, std::vector<F>(n, F(0, 256)))};
+        reducer.delta = F(a, 256) / b;
         for (const auto &row : reducer.run()) {
             for (int j = 0; j < n; ++j) std::cout << (j ? " " : "") << row[j];
             std::cout << '\n';
