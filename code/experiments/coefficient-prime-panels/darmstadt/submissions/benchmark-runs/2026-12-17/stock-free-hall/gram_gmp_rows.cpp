@@ -13,7 +13,7 @@
 using Z = mpz_class;
 using F = long double;
 using Rows = std::vector<std::vector<Z>>;
-constexpr unsigned row_bit_limit=512;
+constexpr unsigned row_bit_limit=2048;
 
 static F project_scalar(const Z &x) {
     F magnitude=0;
@@ -74,7 +74,7 @@ struct Reducer {
     void project_precise() {
         static_assert(sizeof(unsigned long)==8, "Requires 64-bit unsigned long");
         const int dimension=n+(metric!=0);
-        const auto fresh=[] { return mpf_class(0,160); };
+        const auto fresh=[] { return mpf_class(0,512); };
         std::vector<mpf_class> pivots(n,fresh());
         std::vector<std::vector<mpf_class>> orthogonal(n,std::vector<mpf_class>(dimension,fresh()));
         auto sum=fresh(), product=fresh(), dot=fresh(), coefficient=fresh();
@@ -150,7 +150,7 @@ struct Reducer {
         std::cerr << "projection_refresh " << projection_recoveries << " row " << i << " column " << j << '\n';
         project_precise();
         if (!try_size_reduce(i,j))
-            throw std::runtime_error("basis coefficient exceeded 512 bits after wider projection refresh");
+            throw std::runtime_error("basis coefficient exceeded 2048 bits after wider projection refresh");
     }
 
     void swap_adjacent(int i) {
