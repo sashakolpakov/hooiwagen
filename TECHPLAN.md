@@ -142,6 +142,26 @@ stats.print_stats('format_table|_reductions|_percent')
 PY
 ```
 
+## Search work list (from PLAN.md)
+
+These items support the Hall competition plan in `PLAN.md`. They change what the benchmark computes, so each one records its own baseline before adoption. Items T01–T09 above are reporting work and are unaffected.
+
+| ID | State | Idea | How to decide |
+|---|---|---|---|
+| S01 | Baseline | Capture the leader's inputs (rank 52 index 53 seed 246, and the leader inputs on ranks 56, 58, 64, 78) from the organizer generator with SHA-pinned receipts. | Each capture decompresses to the generator's stated dimension, index and seed, and its SHA is new to `inputs`. |
+| S02 | Baseline | Measure the block-profile widths W_d on every rank 52–112 input already held, using `code/manuscript/dyadic-decoding/block_profile.py`. | Widths are recorded per input in `inputs`; the degree-16 and degree-32 regression examples in the guide still pass. |
+| S03 | Baseline | Run the exact block decoder on the narrowest inputs from S02 and on the S01 captures. | The decoder's minimum is checked against `Basis.verify` on the original HNF and against the projected-tour result on the same input. |
+| S04 | Proposed | Reduce the preparation frame in the bit-reversed block order instead of the natural order, keeping the exact HNF carry. | On the rank 52 inputs, the projected-tour minimum under the new frame is at most the old one on every input, and `lift` still accepts every stage. |
+| S05 | Proposed | Order sweep inputs by measured W_d and skip inputs above a recorded width. | Same set of qualifying vectors as an unordered sweep on a held-out manifest, at lower CPU. |
+
+### S01–S03 baseline (21 December 2026)
+
+Before S01, the published path was measured on rank 52 only. A batch over 126 rank-52 inputs with `--gmp-rows --wide-search`, widths 30/42/54, five tours and 2,000,000 nodes per window reached **3,154,590** on index 53 seed 5. The leader's q on that rank is **2,981,515** on index 53 seed 246, an input the repository does not hold. Single-input runs on seed 3 with every combination of widths 20–52, 1–20 tours, up to 10,000,000 nodes, centered and physical metric, ascending and spread window order, shared search and live prime phase all returned 3,268,970 on that input. A BKZ-20 and a BKZ-40 basis from fplll 5.x (`fplll-tools`, installed on the remote host) passed through `--basis` returned 3,154,590 on seed 5. The frame, not the tour budget, is the limit.
+
+### Measurements and limits
+
+Rank-52 projected-tour runs take 4–11 CPU seconds per input at the settings above. The fplll exact SVP enumeration on seed 5 was still running after 7 CPU minutes and was not waited out; it is not a result. No BKZ or enumeration run has yet been compared with `block_profile` widths, which is the purpose of S02.
+
 ## Next decision
 
 Measure how frequently administrative requests arrive in groups before introducing a persistent worker. For T05 and T06, measure where a refresh spends CPU. Any incremental implementation needs comparison with a full rebuild after additions, revisions and removals, rollback tests for failed writes and explicit cache invalidation tests when dependencies or validation rules change.
