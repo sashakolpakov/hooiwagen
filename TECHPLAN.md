@@ -149,10 +149,10 @@ These items support the Hall competition plan in `PLAN.md`. They change what the
 | ID | State | Idea | How to decide |
 |---|---|---|---|
 | S01 | Baseline | Capture the leader's inputs (rank 52 index 53 seed 246, and the leader inputs on ranks 56, 58, 64, 78) from the organizer generator with SHA-pinned receipts. | Each capture decompresses to the generator's stated dimension, index and seed, and its SHA is new to `inputs`. |
-| S02 | Baseline | Measure the block-profile widths W_d on every rank 52–112 input already held, using `code/manuscript/dyadic-decoding/block_profile.py`. | Widths are recorded per input in `inputs`; the degree-16 and degree-32 regression examples in the guide still pass. |
-| S03 | Baseline | Run the exact block decoder on the narrowest inputs from S02 and on the S01 captures. | The decoder's minimum is checked against `Basis.verify` on the original HNF and against the projected-tour result on the same input. |
-| S04 | Proposed | Reduce the preparation frame in the bit-reversed block order instead of the natural order, keeping the exact HNF carry. | On the rank 52 inputs, the projected-tour minimum under the new frame is at most the old one on every input, and `lift` still accepts every stage. |
-| S05 | Proposed | Order sweep inputs by measured W_d and skip inputs above a recorded width. | Same set of qualifying vectors as an unordered sweep on a held-out manifest, at lower CPU. |
+| S02 | Measured, infeasible | Run `basis_decode.decode` (general rational lattice, no dyadic restriction) on the Hooiwagen-best rank 52 input, index 53 seed 5, under the natural, reversed and BKZ-40 coordinate orders, and time each. | Superseded by the measurement below: the digit box is 10^156 at cut 1 in all three orders, so the decoder was not run. Do not retry on prime-conductor ranks unless a stripped basis changes the quotient. |
+| S03 | Blocked on P2 | `block_profile` and `ramified_decode.decode_ideal` reject rank 52 (dyadic degree required). Measure widths with them only after the prime-conductor generalization exists. | The generalized profile passes the existing degree-16 and degree-32 regression examples unchanged before it is trusted on rank 52. |
+| S04 | Proposed | Reduce the preparation frame in the generalized block order instead of the natural order, keeping the exact HNF carry. | On the rank 52 inputs, the projected-tour minimum under the new frame is at most the old one on every input, and `lift` still accepts every stage. |
+| S05 | Proposed | Record the fplll BKZ-40 QR log-diagonal per rank 52–112 input as a stand-in ordering signal, and order sweeps by it. | Compare against directory order on a held-out manifest: same set of qualifying vectors, lower CPU to the first qualifying vector. Replace the signal with the true width once S03 is unblocked. |
 
 ### S01–S03 baseline (21 December 2026)
 
@@ -160,7 +160,17 @@ Before S01, the published path was measured on rank 52 only. A batch over 126 ra
 
 ### Measurements and limits
 
-Rank-52 projected-tour runs take 4–11 CPU seconds per input at the settings above. The fplll exact SVP enumeration on seed 5 was still running after 7 CPU minutes and was not waited out; it is not a result. No BKZ or enumeration run has yet been compared with `block_profile` widths, which is the purpose of S02.
+Rank-52 projected-tour runs take 4–11 CPU seconds per input at the settings above.
+
+### S02 measurement (21 December 2026) — general decoder is infeasible on rank 52 in every order tried
+
+`basis_decode.decode` does not restrict the degree, but its cost is O(n W) with W the largest number of extendable prefix syndromes at a cut. `cut_states` enumerates a digit box whose size is the product of the diagonal entries of the quotient HNF at that cut, so that product bounds the work before any decoding starts. On index 53 seed 5 (HNF SHA `70dc3480…`), the largest box is **10^156.36 at cut 1** under the natural order, the reversed order, and an order sorted by the column norms of a BKZ-40 basis. The value equals log10 of the modulus, which is about 2^520: the lattice has one direction of index q and no coordinate permutation changes that. The decoder was therefore not run. A reduced basis does not help because the width is a property of the quotient, not of the basis.
+
+This is the reason the manuscript's block-profile theorem removes the ramified exponent first: the width becomes small only after the ideal is stripped and ordered by the subfield tower. For a prime conductor that stripping step has no dyadic analogue, so P2 in `PLAN.md` is the item that decides whether exact decoding is possible on these ranks.
+
+### fplll exact enumeration on seed 5
+
+`fplll -a svp` on the raw HNF basis exceeded its 600-second limit without output. It was not retried with a BKZ-reduced input. This is not a result about the minimum.
 
 ## Next decision
 
