@@ -1,66 +1,48 @@
-# Hooiwagen plan: generalizing the ideal-lattice technology to beat the current Hall leaders
+# Hooiwagen plan: the listed Ideal Lattice Challenge lattices
 
-Started 21 December 2026. This file records the mathematical and strategic plan. `TECHPLAN.md` records the measured engineering work that supports it.
+Started 21 December 2026, rewritten the same day after two measurements. `TECHPLAN.md` records the engineering work that supports this plan. Mathematical notes are under `notes/`.
 
-## Situation
+## Constraints established
 
-The organizer's SVP and Approx-SVP Halls of Fame are led on many ranks by one entrant (HexStellar). On every rank where Hooiwagen has its own vectors, the comparison is:
+1. Only lattices in the organizer's download menu can enter either Hall: 243 dimensions from 150 to 1024, 1,396 lattices. Everything at ranks 52 to 112, where the earlier draft of this plan aimed, is outside the menu.
+2. Every challenge lattice is a single-congruence lattice whose index q0 is one large prime, at least on the two fixtures checked. Its cut width is therefore q0 at every interior cut, in every coordinate order and at every block degree. This is proved in [LISTED_LATTICE_CUT_WIDTH](notes/LISTED_LATTICE_CUT_WIDTH.md) and measured on rank 52 and on the listed rank-256 lattice. No decoder whose cost is governed by cut widths can run on a challenge lattice. This removes the dyadic block-profile decoder on the three listed power-of-two lattices, and it removes the planned generalisation of that decoder to prime conductors, because the obstruction does not depend on the conductor.
 
-| Rank | Leader q | Hooiwagen own q | Gap |
-|---|---|---|---|
-| 52 | 2,981,515 | 3,154,590 | 5.8% |
-| 56 | 3,346,066 | 3,539,441 | 5.8% |
-| 78 | 4,865,024 | 5,169,154 | 6.3% |
-| 58, 64, 66, 60, 72, 88 | — | — | 14–33% |
-| 196, 198 | — | — | Hooiwagen leads by 17–29% |
+## Where Hooiwagen stands on the listed lattices
 
-The published `benchmark.py` path prepares a basis by exact LLL in the HNF coordinates and then runs projected tours. On rank 52 it reaches 3,154,590 at best across 126 inputs, and no parameter change (widths, tours, nodes, window order, centered metric, live prime phase, shared search) moves it. Feeding a BKZ-20 or BKZ-40 basis from fplll through `--basis` gives the same 3,154,590. The search is not the ceiling; the coordinate frame is. The leader's vector lives on an input (index 53, seed 246) that the repository has never searched, and on the inputs we do have the LLL frame does not expose the leader's orbit.
+The registry credits a Hooiwagen-method vector on 10 of the 243 listed dimensions. On the Approx-SVP board:
 
-## What the repository already proves
+| Relation to the leader | Dimensions |
+|---|---|
+| Equal to the leader | 196, 198, 256 |
+| Behind the leader | 220, 222, 224, 226, 228, 238, 512 |
+| No Hooiwagen-method vector recorded | the other 233 |
 
-The manuscript establishes exact, factorization-free decoding of cyclotomic ideals from an ordinary basis:
+Line 1 and Line 2 below are the two routes to change this. Line 1 is mathematics, Line 2 is computation with what already works.
 
-- **Measured block width.** For a block degree d dividing n, the residual ramified exponent is r = v_pi(I) mod (n/d), and the largest cut index W_d in bit-reversed block order gives exact CVP/SVP in time 2^O(d) W_d^3 poly(beta). An ideal extended from degree O(log^2 n), any signed power of pi, and O(log n) signed prime factors decode in exp(O(log^2 n)) poly(beta). ([block profile](notes/manuscript/src/dyadic-decoding/block-profile.tex))
-- **Dominant coefficients.** If one generator coefficient is at least the sum of the other magnitudes, the complete shortest shell is recovered in polynomial time at arbitrary support and height. ([dominance theorem](notes/manuscript/src/dyadic-decoding/dominant-svp.tex))
-- **Uniform graph multipliers.** A uniform full-ring multiplier gives the complete shortest shell below a linear modulus threshold, and linear-time binary SVP for every multiplier. ([uniform graph](notes/manuscript/src/dyadic-decoding/uniform-graph.tex))
-- **Live phase grading.** The benchmark already prices every observed rotation exactly on prime and twice-prime conductors (`read_phases`, `live_phase_layout` in `benchmark.py`). This is what turns a 3,268,970 physical word into a 3,154,590 phase on seed 5.
-- **Centered metric.** On conductors with one odd prime factor the centered metric is an isometry of the physical metric (`--metric centered`), and it was used for the certified rank-16 and rank-32 shells.
+## Line 1: mathematics that does not use cut widths
 
-The Darmstadt inputs are ordinary ideals of conductor equal to the rank (rank 52 is conductor 53, prime) or twice the rank, given in power-basis HNF coordinates. The published benchmark uses only the last two items above. The block-profile and uniform-graph machinery has never been pointed at the Hall inputs, and it does not transfer as written: `block_profile` rejects rank 52 because it requires a dyadic degree (`n & (n-1)` must be zero). The measured-width theorem is proved for 2-power conductors. Its extension to prime conductors is the research item of this plan, not an application of a finished theorem.
+The object is fixed and simple: Λ = ker(R → F_q) with q prime, R the ring of integers of the conductor's cyclotomic field in power-basis coordinates, and the map evaluation at one root of the cyclotomic polynomial modulo q. Λ is a single prime ideal of residue degree one.
 
-## Plan
+- **L1.1 Read for this object.** Go through the notes and programs on split primes (`CERTIFIED_SPLIT_TOWER_SVP`, `CERTIFIED_SPLIT_TOWER_NEAR_LINEAR`, `LIVE_SPLIT_PRIME_TRELLIS`, `SINGLE_SPLIT_CHECK_PRICE`, `SPLIT_CHECK_ORBIT_SYMMETRY`, `SINGLE_CHECK_TERNARY_SHELL`; the programs `radix_prime_cvp.py`, `native_digit_slopes.py`, `semilinear_block_decode.py`, `single_check_window.py`) and record for each whether its statement is about one prime ideal of prime norm or about products of several primes. Output: a table in a new note, `notes/PRIME_NORM_IDEAL_APPLICABILITY.md`.
+- **L1.2 Small examples first.** For conductors of small degree (at least 8, 16, 32 and a prime conductor) build Λ for several primes q, compute the exact minimum by enumeration, and keep the instances as fixtures. Any claim in L1.3 is tested on them before it is written down as a claim.
+- **L1.3 One question at a time.** The first question: does multiplication by a unit of R, or by an element of short support, pair with the prime ideal to give a norm bound that the Gaussian heuristic does not? The rotation grading in `benchmark.py` already prices multiples by powers of x exactly; the question is whether other short multipliers give a closed ball that can be enumerated.
+- **L1.4 Formal check where it is cheap.** Statements about finite rings and about the HNF shape are candidates for Lean. Whether a Lean toolchain is available on this machine has not been checked.
 
-### P1. Recover the leader's input and search it exactly
+Stopping rule for Line 1: if L1.1 finds no result that applies to a single prime ideal of prime norm, Line 1 is a new research project and does not feed Line 2 in the near term. Say so rather than force a fit.
 
-- Fetch index 53, seed 246 (rank 52) and the leader's inputs on ranks 56, 58, 64, 78 from the organizer's online generator, with the same SHA-pinned capture used for the other fixtures.
-- Run `block_profile.py` on each to measure the cut widths W_d for every block degree. Record them in the benchmark run directory.
-- If the widths are small, run `ramified_decode.decode_ideal` for the exact minimum and compare with the leader's q. This either reproduces the leader's vector or proves it is not the minimum.
+## Line 2: compute with the methods that already work
 
-### P2. Generalize the block order to a prime conductor, then use it as the frame
+- **L2.1 Dyadic profile on the two remaining listed lattices.** Finish the `block_profile` measurement on dimension 512 (index 1024) and 1024 (index 2048). The proof predicts width q0; the measurement closes the item.
+- **L2.2 The seven dimensions behind the leader.** For 220, 222, 224, 226, 228, 238 and 512, record the leader's q and Hooiwagen's own q per lattice, and run the general search with exact rotation grading on each listed lattice of those dimensions that has not been searched. These are the only listed dimensions where a known Hooiwagen vector is close enough for search to matter.
+- **L2.3 The 233 dimensions with no Hooiwagen-method vector.** Run the general search on them in increasing dimension, with the sweep parameters already in use, so that Approx-SVP entries exist where the board is thin. An Approx-SVP entry needs only a vector shorter than the organizer's Approx bound, not a record.
+- **L2.4 HW8 and HW9.** The two sweeps in progress (dimensions 624 and 816) belong here and continue unchanged.
+- **L2.5 Ingest, classify, validate, submit, reconcile, commit.** Unchanged from current practice.
 
-- The dyadic proof removes the residual ramified exponent r = v_pi(I) mod (n/d) and orders coordinates by bit reversal. For a prime conductor q = n+1 there is no 2-power tower; the role of the subfield tower is played by the divisors of q-1 and by the Frobenius orbits of the q-th roots. Derive the analogous cut index W for each divisor of q-1, prove the running-time bound it gives, and record the proof in the manuscript under `notes/manuscript/src`.
-- Only after that bound exists, change the preparation stage to reduce inside that order, keeping the same exact HNF carry (`lift`, `prepare`) so the integral addresses are unchanged. The change is in `gram_gmp_rows.cpp` (`Reducer::run`) and is independent of the integer-width work already done.
-- If P1 shows that the leader's input decodes exactly under the dyadic-style recursion after this generalization, the generalized recursion is the decoder and the projected-tour observer is only a cross-check.
+## Corrections to earlier statements
 
-### P3. Price every input by its measured width before spending search
-
-- Once P2 gives a cut index for prime conductors, compute it once for each of the 118 rank-52 inputs (and the same for ranks 56–112), and sort inputs by it. Search the narrow ones first. The 126-input batch that reached 3,154,590 searched in directory order; a width-ordered search spends the same CPU where the exact decoder is cheapest.
-- Until then, the available ordering signal is the fplll BKZ profile of each input: the log-diagonal of the QR of a BKZ-40 basis. Record it per input as a stand-in and check after P2 whether it predicts the true width.
-
-### P4. Dominance and graph checks on the generator polynomial
-
-- The uniform-graph rule and the binary solver are proved and coded for power-of-two degrees only (`uniform_ring_graph.binary_shortest` rejects n = 52). Rank 52 is the prime conductor 53 with the all-ones generator. Derive the prime-conductor analogue of the uniform graph: the ring is Z[x]/(1 + x + ... + x^52), and the multiplier is the all-ones vector, so the analogue is a cyclic, not negacyclic, syndrome problem. If the analogue has the same linear-time rule, the complete shortest shell on rank 52 follows without search.
-- For the twice-prime conductors in HW8/HW9 (ranks 624, 816) the degree is 2p and the generator alternates in sign; check the dominance condition and the cyclic analogue there as well.
-
-### P5. Submit what wins, certify what ties
-
-- Any exact minimum below the leader's q is submitted through the existing `submit.mjs` workflow with the method credit set to Hooiwagen and the block-profile widths quoted in the note.
-- Any exact minimum equal to the leader's q becomes a certified tie and is recorded in `exact_length_witnesses`; it is not submitted.
-
-## Order and stopping rule
-
-P1 first, because it decides whether the leader's q is the true minimum of its input. P4 runs on the inputs we already hold while P1's captures are fetched, because a prime-conductor graph rule would remove the search on rank 52 entirely. P2 is the longest item and is not optional: the general rational decoder in supplied coordinates was measured on index 53 seed 5 and has a digit box of 10^156 at its first cut under every coordinate order tried, so exact decoding on these ranks exists only if P2 succeeds. P3 follows P2. P5 is the same ingest, classify, validate, submit, reconcile and commit loop already in use.
+- An earlier count of 44 listed lattices as candidates for the sparse-generator theorems classified the cyclotomic polynomial printed in each challenge file. That polynomial is determined by the conductor alone. The challenge files do not contain a generator of the ideal, so the sparse-generator theorems cannot be matched to listed lattices until a generator is recovered from the HNF. Recovering one on a small listed lattice is a cheap first step and is added as L2.6.
+- **L2.6.** Recover a generator of the ideal from the HNF for one small listed lattice, and record the number of its nonzero coefficients. This decides whether the sparse-generator theorems are relevant to the challenge at all.
 
 ## Out of scope
 
-The HW8/HW9 sweeps (ranks 624, 816) continue under their own configuration; they are listed-dimension work and are not part of this plan. Generator-dimension entries (ranks 4–48) stay archived under `GENERATOR-EXCLUSION.md`.
+Generator-dimension entries (ranks 4 to 48) stay archived under `GENERATOR-EXCLUSION.md`. The certified cutoff comments on unlisted dimensions stay archived for the same reason.
