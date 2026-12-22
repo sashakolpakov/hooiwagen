@@ -1,0 +1,68 @@
+# Hooiwagen working theory: from the residue constraint to accepted solves
+
+**Alexander Kolpakov — 21 December 2026**
+
+This note states the theory behind the Hooiwagen pipeline as it actually worked on the Ideal Lattice Challenge: 121 accepted submissions, 419 certified minima. It is grounded in the manuscript sources in `notes/manuscript/src/` and in the implementation in `code/experiments/coefficient-prime-panels/darmstadt/submissions/`. Claims are labelled as proved, verified, or observed.
+
+## 1. The object: one residue constraint
+
+The manuscript introduction (`dyadic-decoding/ideal-introduction.tex`) frames the problem as a residue constraint: an integer vector must satisfy a congruence modulo `p`, and a single prime ideal can impose many such congruences; the question is how many states can still matter halfway through the calculation.
+
+Every challenge lattice is exactly this object. For conductor `m`, rank `n = φ(m)`, ring `R = Z[ζ_m]` in power-basis coordinates, the instance is a prime ideal of residue degree 1 and norm `q`:
+
+    Λ = (q, ζ_m - r),   q prime, q ≡ 1 (mod m),   Φ_m(r) ≡ 0 (mod q).
+
+Its HNF is one congruence:
+
+    row 0: [q, 0, ..., 0]
+    row i: [q_i, e_i],   q_i ≡ -r^i (mod q),   i >= 1.
+
+Equivalently `Λ = {x ∈ Z^n : x_0 + Σ_{i>=1} q_i x_i ≡ 0 (mod q)}`. (Verified on rank 52/index 53/seed 5 and on the listed dim 256/index 512 lattice; the shape holds for every challenge HNF inspected.)
+
+This is the "single split check modulo q" case named in the introduction. The introduction also states the boundary: "Even on a single completely split prime of size 2^Θ(n), the algorithm below gives only an exponential worst-case bound." The challenge lattices are in that regime (`q` has ~10n bits).
+
+## 2. What the manuscripts prove (and where it stops)
+
+**Proved, dyadic/small-width regime.** The ideal-product theorem (`dyadic-decoding/ideal-product.tex`) gives deterministic decoding in `2^O(d) X^O(1) poly(β)` when the ideal factors as `π^a (J R) Π P^{b_P}` over a dyadic cyclotomic tower, with cost controlled by the cut width `W_d` (`block_profile.tex`, `basis-trellis.tex`). The same source family includes polynomial-time cases for fixed numbers of small rational-prime factors and for ideals extended from small subfields.
+
+**Proved boundary, relevant here.** The cut width is the coset count `|Λ / (prefix + suffix)|` at a coordinate cut. For a single-congruence lattice with prime `q` this count is `q` at every interior cut, in every coordinate order (`notes/LISTED_LATTICE_CUT_WIDTH.md`; measured on rank 52 and on the three listed power-of-two lattices, where the block-profile harness reproduces the manuscript's 843,217/49,601 regression). Therefore the cut-width decoder is infeasible on challenge lattices. This is not a conductor restriction; it is forced by the residue-field quotient `R/Λ ≅ F_q`.
+
+**Proved symmetry (used by the pipeline).** Multiplication by `ζ_m` is an isometry of the coefficient norm `q(x)=Σ x_j^2` (`ideal-introduction.tex`). For prime or twice-prime conductors the centered embedding is isometric to the physical metric and the orbit is algebraic (`benchmark.py: live_phase_layout`, `read_phases`; verified by the accepted solves on prime/twice-prime conductors).
+
+**Not proved.** No theorem here gives a polynomial bound for the projected-search pipeline on a single prime ideal of norm `q ≈ 2^(10n)`. The sparse-generator theorems do not apply to a challenge lattice given as `(q, ζ-r)` unless a sparse principal generator is recovered (and recovering one is itself the hard problem).
+
+## 3. What the working pipeline does
+
+Implementation: `benchmark.py` and `benchmark-runs/2026-12-17/stock-free-hall/{gram_gmp_rows.cpp, observed_tours_*.cpp}`.
+
+1. **Exact integral addresses.** Rows are integer combinations over the HNF. Membership and squared norm are verified exactly against the original HNF (`verification.py: Basis.verify`). No floating-point lattice coordinate is trusted.
+2. **Staged modulus revelation.** `prepare()` reveals `q` in increasing bit precision, reduces the revealed prefix with Gram/LLL-style row operations, and lifts (`lift()`) the reduced basis to the next precision. This keeps coefficients small while preserving the lattice exactly. The GMP worker (`gram_gmp_rows.cpp`, `mpz_class` rows, 64-bit projection, 65536-bit row limit) carries wide integers.
+3. **Projected tour search.** The observer projects to a subspace, enumerates short candidates, lifts back, and the Python side verifies every candidate exactly before recording it.
+4. **Exact orbit/phase grading.** Every observed word is rotated through the `ζ_m`-orbit; the minimum-norm rotation is kept (`read_phases`). For prime and twice-prime conductors the walk is exact algebraic (all-ones / alternating generator), not heuristic.
+5. **Centered metric.** On prime/twice-prime conductors the search uses the centered embedding, isometric to the physical metric, exposing the orbit structure.
+
+The reduction step is a heuristic basis improvement (BKZ/LLL-class). The verification step is exact. The orbit step is exact. The combination is: heuristic search, exact certificate.
+
+## 4. Evidence (verified)
+
+- **121 accepted submissions** in `submission-events.jsonl`, organizer receipts present.
+- **419 certified minima** in `certified-minima/` with proof archives.
+- **Method mix (registry):** 3149 hooiwagen_method, 2015 stock_baseline, 86 public_derived, 424 public_reference, 23643 unresolved (counts from `entries.sqlite3`).
+- **Accepted SVP examples:** rank 52 index 53 seed 5 `q=3154590` (Hooiwagen), rank 52 index 53 seed 246 matched leader `q=2981515` by centered+phase grading; rank 160 index 187 seed 0 `q=3250^2?` (hall score 3250, accepted). (Seed 246 match: computed by the pipeline on the organizer-generated instance; not a Hall improvement.)
+- **Negative/limit evidence:** cut width = index on rank 256/512/1024 listed dyadic lattices and on rank 52 prime lattice (`LISTED_LATTICE_CUT_WIDTH.md`); fplll SVP on rank 52 seed 246 raw basis did not finish in 600s; BKZ-20/40/50 preprocessing did not improve the rank-52 result over the GMP-staged preparation in the tested runs.
+
+All vector claims above are backed by `Basis.verify`/organizer receipts; the limit claims are backed by command output recorded in `TECHPLAN.md`.
+
+## 5. The benchmark → theory → advantage cycle
+
+1. **Benchmark:** run the pipeline, record exact vectors, timings, and failures.
+2. **Theory:** explain the short vector by the residue/orbit structure (one congruence, one isometry orbit) and explain the failure mode by the same structure (cut width = `q`).
+3. **Retained advantage:** keep exact symmetry exploitation (HNF addresses, rotation/phase grading, centered metric, exact verification); discard the dead end (cut-width decoding on single-prime ideals); use stronger reduction only as preprocessing, never as a certificate.
+
+The cycle is honest only when step 2 can also close a route. `LISTED_LATTICE_CUT_WIDTH.md` closes the cut-width route for challenge lattices. `PRIME_NORM_IDEAL_APPLICABILITY.md` records which manuscript results apply to this object and which do not.
+
+## 6. Open, concrete
+
+- Produce qualifying vectors for the 7 listed dims where Hooiwagen trails the Approx-SVP leader (220,222,224,226,228,238,512) — batch running with BKZ-then-fallback.
+- Finish HW8/HW9 sweeps and ingest any qualifying vectors.
+- Decide, from a small example, whether short non-power-of-`ζ` multipliers expose a useful ball (L1.3); only then generalize.
