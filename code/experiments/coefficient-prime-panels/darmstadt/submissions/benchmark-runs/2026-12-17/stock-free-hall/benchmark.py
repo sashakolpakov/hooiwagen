@@ -38,12 +38,29 @@ def sources(wide_rows=False, wide_search=False, gmp_rows=False):
     return programs, {path.name: digest(path.read_bytes()) for path in paths}
 
 
+_COL_PERM = None
+_COL_INV = None
+
+def set_col_perm(perm):
+    global _COL_PERM, _COL_INV
+    _COL_PERM = list(perm)
+    _COL_INV = [0]*len(perm)
+    for i,p in enumerate(_COL_PERM): _COL_INV[p]=i
+
+def _permute_rows(rows):
+    if _COL_PERM is None: return rows
+    return [[row[_COL_PERM[c]] for c in range(len(row))] for row in rows]
+
+def _unpermute_rows(rows):
+    if _COL_INV is None: return rows
+    return [[row[_COL_INV[c]] for c in range(len(row))] for row in rows]
+
 def frame_text(rows):
-    return ("".join(" ".join(map(str, row)) + "\n" for row in rows)).encode()
+    return ("".join(" ".join(map(str, row)) + "\n" for row in _permute_rows(rows))).encode()
 
 
 def verified_frame(raw, basis, support):
-    rows = [list(map(int, line.split())) for line in raw.splitlines()]
+    rows = _unpermute_rows([list(map(int, line.split())) for line in raw.splitlines()])
     if len(rows) != support or any(len(row) != support for row in rows):
         raise ValueError("Worker returned an incomplete physical basis")
     if abs(fmpz_mat(rows).det()) != basis.column[0]:
@@ -531,6 +548,14 @@ def benchmark(args):
     polynomial = parse_vector(wire.strip().splitlines()[-1].decode())
     args.native_metric = 0
     args.centered_cycle = None
+    if getattr(args, 'tower_order', False):
+        perm = tower_perm(basis.index)
+        if perm and len(perm) == args.support:
+            set_col_perm(perm)
+            print(json.dumps(dict(stage='tower_order', index=basis.index, n=len(perm))), file=sys.stderr, flush=True)
+        elif perm and len(perm) != args.support:
+            # apply to full rank if support matches
+            pass
     if args.metric == "centered":
         if args.support != basis.rank:
             if not args.wide_search or args.basis is None:
@@ -645,6 +670,35 @@ def benchmark(args):
     return finish(args.output, report, started, wall)
 
 
+def tower_perm(m):
+    from sympy import factorint
+    nphi = 1; x=m
+    # totient
+    r,x2=n,m; p=2
+    while p*p<=x2:
+        if x2%p==0:
+            r-=r//p
+            while x2%p==0: x2//=p
+        p+=1 if p==2 else 2
+    if x2>1: r-=r//x2
+    nphi=r
+    factors=list(factorint(m).items())
+    if len(factors)==2:
+        (p1,e1),(p2,e2)=items=factors
+        d = totient(p1**e1); cols = nphi//d
+    elif len(factors)==1 and list(factors.values())[0]>1:
+        # prime power: split by a factor
+        p1,e1=factors[0]; d=totient(p1**(e1-1)); cols=nphi//d
+    else:
+        return None
+    if d*cols!=nphi or d==1 or cols==1: return None
+    perm=[0]*nphi
+    for u in range(d):
+        for k in range(cols):
+            j=u+k*d
+            perm[k+u*cols]=j
+    return perm
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("fixture", type=Path)
@@ -678,6 +732,7 @@ def main():
     parser.add_argument("--window-order", choices=("ascending", "spread"), default="ascending",
                         help="Search the head and tail before bisecting gaps between windows")
     parser.add_argument("--progress", action="store_true", help="Write completed stage reports to stderr")
+    parser.add_argument("--tower-order", action="store_true", help="Permute coordinates by tower/CRT grid for composite conductors")
     args = parser.parse_args()
     if min(args.widths) < 2 or args.tours < 1 or args.nodes < 1 or args.seconds <= 0:
         parser.error("Use positive budgets and projected widths of at least two")
