@@ -4,9 +4,11 @@
 
 This note states the theory behind the Hooiwagen pipeline as it actually worked on the Ideal Lattice Challenge: 121 accepted submissions, 419 certified minima. It is grounded in the manuscript sources in `notes/manuscript/src/` and in the implementation in `code/experiments/coefficient-prime-panels/darmstadt/submissions/`. Claims are labelled as proved, verified, or observed.
 
-## 1. The object: one residue constraint
+## 1. The object: one residue constraint (the primer lens)
 
-The manuscript introduction (`dyadic-decoding/ideal-introduction.tex`) frames the problem as a residue constraint: an integer vector must satisfy a congruence modulo `p`, and a single prime ideal can impose many such congruences; the question is how many states can still matter halfway through the calculation.
+The residue primer (`manuscripts/tensors-and-torsors/main.tex`, "What does a residue remember?") gives the right picture. A cyclotomic word is an integer polynomial expression in `ζ_m`; evaluation at a chosen root `r mod q` is a ring map into a residue field. The fiber over a residue value is a coset of the kernel ideal, and the allowed moves inside that fiber are exactly additions of ideal elements (a torsor). Finding a nearest representative in that fiber is the shortest-vector problem in the ideal.
+
+The manuscript introduction (`dyadic-decoding/ideal-introduction.tex`) states the same constraint in decoder language: an integer vector must satisfy a congruence modulo `p`, and a single prime ideal can impose many such congruences; the question is how many states can still matter halfway through the calculation.
 
 Every challenge lattice is exactly this object. For conductor `m`, rank `n = φ(m)`, ring `R = Z[ζ_m]` in power-basis coordinates, the instance is a prime ideal of residue degree 1 and norm `q`:
 
@@ -17,9 +19,9 @@ Its HNF is one congruence:
     row 0: [q, 0, ..., 0]
     row i: [q_i, e_i],   q_i ≡ -r^i (mod q),   i >= 1.
 
-Equivalently `Λ = {x ∈ Z^n : x_0 + Σ_{i>=1} q_i x_i ≡ 0 (mod q)}`. (Verified on rank 52/index 53/seed 5 and on the listed dim 256/index 512 lattice; the shape holds for every challenge HNF inspected.)
+Equivalently `Λ = {x ∈ Z^n : x_0 + Σ_{i>=1} q_i x_i ≡ 0 (mod q)}`. The "weight table" is the single row `[1, r, r^2, ..., r^{n-1}] mod q`: one residue field state, degree 1. (Verified on rank 52/index 53/seed 5 and on the listed dim 256/index 512 lattice; the shape holds for every challenge HNF inspected.)
 
-This is the "single split check modulo q" case named in the introduction. The introduction also states the boundary: "Even on a single completely split prime of size 2^Θ(n), the algorithm below gives only an exponential worst-case bound." The challenge lattices are in that regime (`q` has ~10n bits).
+This is the "single split check modulo q" case named in the introduction. The introduction also states the boundary: "Even on a single completely split prime of size 2^Θ(n), the algorithm below gives only an exponential worst-case bound." The challenge lattices are in that regime (`q` has ~10n bits). The residue primer explains why: one congruence means one residue state to track, but the modulus `q` is astronomically large, so enumerating residue states is impossible.
 
 ## 2. What the manuscripts prove (and where it stops)
 
