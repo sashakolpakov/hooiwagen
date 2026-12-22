@@ -74,7 +74,22 @@ All vector claims above are backed by `Basis.verify`/organizer receipts; the lim
 
 The cycle is honest only when step 2 can also close a route. `LISTED_LATTICE_CUT_WIDTH.md` closes the cut-width route for challenge lattices. `PRIME_NORM_IDEAL_APPLICABILITY.md` records which manuscript results apply to this object and which do not.
 
-## 6. Open, concrete
+## 6. Measured loop (tower/CRT coordinate permutation)
+
+Tested `--tower-order` (tail-column grid permutation, keeps column 0 fixed, unpermute before verify). Fair A/B, same params (approx, gmp+wide, 30/42, 1 tour, 200k nodes, 300s):
+
+| Input | m | grid | Baseline q | Tower q | Δ |
+|---|---:|---:|---:|---:|---:|
+| 220-253-0 | 11*23 | 10x22 tail | 6,327,952,247 | 5,368,594,844 | -15.2% |
+| 220-484-0 | 4*121 | 2x110 tail | 5,784,846,540 | 6,374,949,167 | +10.2% |
+| 220-726-0 | 2*3*121 | tail grid | 7,093,634,689 | 3,666,976,012 | -48.3% |
+| 222-223-0 | 223 (prime) | tail grid | 5,105,521,440 | 5,919,710,669 | +15.9% |
+| 222-446-0 | 2*223 | tail grid | 5,374,704,338 | 6,351,789,720 | +18.2% |
+| 224-339-0 | 3*113 | 2x112 tail | 7,016,006,100 | 7,016,006,100 | = |
+
+Interpretation: the natural power-basis order is already a tower row order (`j = u + k*d`); a column-first transpose breaks adjacency and is mixed. But the 220-726-0 -48% win shows coordinate order can matter a lot. Retained advantage: run both orders and keep the shorter verified vector. Next: block-aligned widths/windows (multiples of grid factor) instead of transpose.
+
+## 7. Open, concrete
 
 - Produce qualifying vectors for the 7 listed dims where Hooiwagen trails the Approx-SVP leader (220,222,224,226,228,238,512) — batch running with BKZ-then-fallback.
 - Finish HW8/HW9 sweeps and ingest any qualifying vectors.
