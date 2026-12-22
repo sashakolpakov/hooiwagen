@@ -549,13 +549,11 @@ def benchmark(args):
     args.native_metric = 0
     args.centered_cycle = None
     if getattr(args, 'tower_order', False):
-        perm = tower_perm(basis.index)
-        if perm and len(perm) == args.support:
-            set_col_perm(perm)
-            print(json.dumps(dict(stage='tower_order', index=basis.index, n=len(perm))), file=sys.stderr, flush=True)
-        elif perm and len(perm) != args.support:
-            # apply to full rank if support matches
-            pass
+        tail = tower_perm_coords(args.support - 1, basis.index)
+        if tail:
+            full = [0] + [1+tail[i] for i in range(len(tail))]
+            set_col_perm(full)
+            print(json.dumps(dict(stage='tower_order', index=basis.index, n=len(full), tail_grid=True)), file=sys.stderr, flush=True)
     if args.metric == "centered":
         if args.support != basis.rank:
             if not args.wide_search or args.basis is None:
@@ -670,34 +668,52 @@ def benchmark(args):
     return finish(args.output, report, started, wall)
 
 
-def tower_perm(m):
-    from sympy import factorint
-    nphi = 1; x=m
-    # totient
-    r,x2=n,m; p=2
+def _totient(n):
+    r,x2=n,n; p=2
     while p*p<=x2:
         if x2%p==0:
             r-=r//p
             while x2%p==0: x2//=p
-        p+=1 if p==2 else 2
+        p += 1 if p==2 else 2
     if x2>1: r-=r//x2
-    nphi=r
-    factors=list(factorint(m).items())
-    if len(factors)==2:
-        (p1,e1),(p2,e2)=items=factors
-        d = totient(p1**e1); cols = nphi//d
-    elif len(factors)==1 and list(factors.values())[0]>1:
-        # prime power: split by a factor
-        p1,e1=factors[0]; d=totient(p1**(e1-1)); cols=nphi//d
-    else:
-        return None
-    if d*cols!=nphi or d==1 or cols==1: return None
-    perm=[0]*nphi
+    return r
+
+def _factorint(mm):
+    res=[]; x2=mm; p=2
+    while p*p<=x2:
+        if x2%p==0:
+            e=0
+            while x2%p==0: e+=1; x2//=p
+            res.append((p,e))
+        p += 1 if p==2 else 2
+    if x2>1: res.append((x2,1))
+    return res
+
+def tower_perm_coords(nphi, m=None):
+    # Prefer conductor-derived grid; fall back to factorization of nphi
+    d = None
+    if m is not None:
+        factors = _factorint(m)
+        for p,e in factors:
+            dd = _totient(p**e)
+            if 1 < dd < nphi and nphi % dd == 0:
+                d = dd; break
+    if d is None:
+        for k in range(2, int(nphi**0.5)+1):
+            if nphi % k == 0:
+                d = k; break
+    if d is None: return None
+    cols = nphi // d
+    perm = [0]*nphi
     for u in range(d):
         for k in range(cols):
-            j=u+k*d
-            perm[k+u*cols]=j
+            j = u + k*d
+            perm[k + u*cols] = j
     return perm
+
+def tower_perm(m):
+    # kept for compatibility; not used by --tower-order path
+    return tower_perm_coords(_totient(m), m)
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
