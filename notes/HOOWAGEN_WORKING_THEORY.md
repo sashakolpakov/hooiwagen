@@ -47,9 +47,10 @@ The reduction step is a heuristic basis improvement (BKZ/LLL-class). The verific
 
 - **121 accepted submissions** in `submission-events.jsonl`, organizer receipts present.
 - **419 certified minima** in `certified-minima/` with proof archives.
-- **Method mix (registry):** 3149 hooiwagen_method, 2015 stock_baseline, 86 public_derived, 424 public_reference, 23643 unresolved (counts from `entries.sqlite3`).
-- **Accepted SVP examples:** rank 52 index 53 seed 5 `q=3154590` (Hooiwagen), rank 52 index 53 seed 246 matched leader `q=2981515` by centered+phase grading; rank 160 index 187 seed 0 `q=3250^2?` (hall score 3250, accepted). (Seed 246 match: computed by the pipeline on the organizer-generated instance; not a Hall improvement.)
-- **Negative/limit evidence:** cut width = index on rank 256/512/1024 listed dyadic lattices and on rank 52 prime lattice (`LISTED_LATTICE_CUT_WIDTH.md`); fplll SVP on rank 52 seed 246 raw basis did not finish in 600s; BKZ-20/40/50 preprocessing did not improve the rank-52 result over the GMP-staged preparation in the tested runs.
+- **Registry method mix:** 3149 hooiwagen_method, 2015 stock_baseline, 86 public_derived, 424 public_reference, 23643 unresolved (`entries.sqlite3`).
+- **Representative accepted solves (organizer receipt + `Basis.verify`):** rank 52 index 53 seed 5 `q=3154590` (Hooiwagen method); rank 128 index 510 seed 0 score 2864 (Hooiwagen, SVP hall); rank 160 index 187 seed 0 score 3250 (Hooiwagen, SVP hall); seed-246 rank 52 matched leader `q=2,981,515` by centered+phase grading (computed, not a Hall improvement).
+- **What the pipeline exploited in these solves:** exact HNF membership, staged modulus revelation, projected-tour search, and exact rotation/phase grading. On prime/twice-prime conductors the centered metric + live phase walk is the decisive symmetry step.
+- **Negative/limit evidence:** cut width = index on rank 256/512/1024 listed dyadic lattices and on rank 52 prime lattice (`LISTED_LATTICE_CUT_WIDTH.md`); `basis_decode` digit box is 10^156 at rank 52 cut 1 in natural/reversed/BKZ-40 orders (`TECHPLAN.md` S02); fplll SVP on rank 52 seed 246 raw basis did not finish in 600s; BKZ-20/40/50 preprocessing did not improve the rank-52 result over the GMP-staged preparation in the tested runs.
 
 All vector claims above are backed by `Basis.verify`/organizer receipts; the limit claims are backed by command output recorded in `TECHPLAN.md`.
 
