@@ -74,20 +74,22 @@ All vector claims above are backed by `Basis.verify`/organizer receipts; the lim
 
 The cycle is honest only when step 2 can also close a route. `LISTED_LATTICE_CUT_WIDTH.md` closes the cut-width route for challenge lattices. `PRIME_NORM_IDEAL_APPLICABILITY.md` records which manuscript results apply to this object and which do not.
 
-## 6. Measured loop (tower/CRT coordinate permutation)
+## 6. Measured loop (tower/CRT coordinate permutation) — retained rule
 
-Tested `--tower-order` (tail-column grid permutation, keeps column 0 fixed, unpermute before verify). Fair A/B, same params (approx, gmp+wide, 30/42, 1 tour, 200k nodes, 300s):
+Tested `--tower-order` (tail-column grid permutation, keeps column 0 fixed, unpermute before verify). Fair A/B, same params (approx, gmp+wide, 30/42, 1 tour, 200k nodes, 300s), both orders verified by the pipeline:
 
-| Input | m | grid | Baseline q | Tower q | Δ |
-|---|---:|---:|---:|---:|---:|
-| 220-253-0 | 11*23 | 10x22 tail | 6,327,952,247 | 5,368,594,844 | -15.2% |
-| 220-484-0 | 4*121 | 2x110 tail | 5,784,846,540 | 6,374,949,167 | +10.2% |
-| 220-726-0 | 2*3*121 | tail grid | 7,093,634,689 | 3,666,976,012 | -48.3% |
-| 222-223-0 | 223 (prime) | tail grid | 5,105,521,440 | 5,919,710,669 | +15.9% |
-| 222-446-0 | 2*223 | tail grid | 5,374,704,338 | 6,351,789,720 | +18.2% |
-| 224-339-0 | 3*113 | 2x112 tail | 7,016,006,100 | 7,016,006,100 | = |
+| Input | m | Baseline q | Tower q | Δ | Winner |
+|---|---:|---:|---:|---:|---|
+| 220-253-0 | 11*23 | 6,327,952,247 | 5,368,594,844 | -15.2% | tower |
+| 220-484-0 | 4*121 | 5,784,846,540 | 6,374,949,167 | +10.2% | baseline |
+| 220-726-0 | 2*3*121 | 7,093,634,689 | 3,666,976,012 | -48.3% | tower |
+| 222-223-0 | 223 | 5,105,521,440 | 5,919,710,669 | +15.9% | baseline |
+| 222-446-0 | 2*223 | 5,374,704,338 | 6,351,789,720 | +18.2% | baseline |
+| 224-339-0 | 3*113 | 7,016,006,100 | 7,016,006,100 | 0% | tie |
 
-Interpretation: the natural power-basis order is already a tower row order (`j = u + k*d`); a column-first transpose breaks adjacency and is mixed. But the 220-726-0 -48% win shows coordinate order can matter a lot. Retained advantage: run both orders and keep the shorter verified vector. Next: block-aligned widths/windows (multiples of grid factor) instead of transpose.
+Two end-to-end try-both runs (run baseline, run tower, keep smaller verified q): 220-253-0 selected tower (5,368,594,844 < 6,327,952,247); 220-484-0 selected baseline (5,784,846,540 < 6,374,949,167).
+
+Interpretation: natural power-basis order is already the tower row order (`j = u + k*d`); a column-first transpose breaks adjacency. The effect is input-dependent but can be large (-48% on 220-726-0). **Retained rule:** for composite/tower conductors, run both orders and keep the smaller `Basis.verify`-verified q. Block-aligned widths (20,22,30,40,44) were not a consistent win (220-253-0 gave 6.75B, 222-223-0 gave 4.84B vs 5.11B baseline) — keep as a secondary variant, not default. Next: block-aligned widths/windows (multiples of grid factor) instead of transpose.
 
 ## 7. Open, concrete
 
