@@ -23,7 +23,17 @@ Equivalently `Λ = {x ∈ Z^n : x_0 + Σ_{i>=1} q_i x_i ≡ 0 (mod q)}`. The "we
 
 This is the "single split check modulo q" case named in the introduction. The introduction also states the boundary: "Even on a single completely split prime of size 2^Θ(n), the algorithm below gives only an exponential worst-case bound." The challenge lattices are in that regime (`q` has ~10n bits). The residue primer explains why: one congruence means one residue state to track, but the modulus `q` is astronomically large, so enumerating residue states is impossible.
 
-## 2. What the manuscripts prove (and where it stops)
+## 2. Tower / tensor structure (primer: "What does a residue remember?")
+
+The primer (`manuscripts/tensors-and-torsors/main.tex`) makes the residue-torsor structure explicit. For a tower Q(ζ_m) / Q(ζ_{m'}) with relative degree d = φ(m)/φ(m'), every word splits as
+
+    w = Σ_{u=0}^{d-1} ζ_m^u * (Σ_k C_{u,k} ζ_{m'}^k),    q(w)=Σ_{u,k} C_{u,k}^2.
+
+This is a coordinate regrouping (a tensor grid): rows = relative powers, columns = smaller-field coefficients. It preserves squared length and makes ring multiplication use ζ_m^d = ζ_{m'}.
+
+For the challenge lattice the residue map is one row of weights [1,r,...,r^{n-1}] mod q (degree-1 residue field), so there is no residue-side tensor factorization to exploit. But the coordinate-side tower decomposition is still available whenever the conductor has a tower (composite or power-of-two conductors). The Galois automorphisms σ_j(ζ)=ζ^j give another torsor action (changing the root/weight row), which is the algebraic source of orbit/phase grading.
+
+## 3. What the manuscripts prove (and where it stops)
 
 **Proved, dyadic/small-width regime.** The ideal-product theorem (`dyadic-decoding/ideal-product.tex`) gives deterministic decoding in `2^O(d) X^O(1) poly(β)` when the ideal factors as `π^a (J R) Π P^{b_P}` over a dyadic cyclotomic tower, with cost controlled by the cut width `W_d` (`block_profile.tex`, `basis-trellis.tex`). The same source family includes polynomial-time cases for fixed numbers of small rational-prime factors and for ideals extended from small subfields.
 
