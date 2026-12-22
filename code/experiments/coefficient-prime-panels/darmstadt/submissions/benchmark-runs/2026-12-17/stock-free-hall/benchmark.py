@@ -549,7 +549,7 @@ def benchmark(args):
     args.native_metric = 0
     args.centered_cycle = None
     if getattr(args, 'tower_order', False):
-        tail = tower_perm_coords(args.support - 1, basis.index)
+        tail = tower_perm_coords(args.support - 1)
         if tail:
             full = [0] + [1+tail[i] for i in range(len(tail))]
             set_col_perm(full)
@@ -689,19 +689,12 @@ def _factorint(mm):
     if x2>1: res.append((x2,1))
     return res
 
-def tower_perm_coords(nphi, m=None):
-    # Prefer conductor-derived grid; fall back to factorization of nphi
+def tower_perm_coords(nphi):
+    # Tail grid: factor (nphi) into a grid; keeps column 0 fixed in caller.
     d = None
-    if m is not None:
-        factors = _factorint(m)
-        for p,e in factors:
-            dd = _totient(p**e)
-            if 1 < dd < nphi and nphi % dd == 0:
-                d = dd; break
-    if d is None:
-        for k in range(2, int(nphi**0.5)+1):
-            if nphi % k == 0:
-                d = k; break
+    for k in range(2, int(nphi**0.5)+1):
+        if nphi % k == 0:
+            d = k; break
     if d is None: return None
     cols = nphi // d
     perm = [0]*nphi
@@ -710,6 +703,9 @@ def tower_perm_coords(nphi, m=None):
             j = u + k*d
             perm[k + u*cols] = j
     return perm
+
+def tower_perm(m):
+    return None
 
 def tower_perm(m):
     # kept for compatibility; not used by --tower-order path
