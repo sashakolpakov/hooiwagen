@@ -89,7 +89,11 @@ Tested `--tower-order` (tail-column grid permutation, keeps column 0 fixed, unpe
 
 Two end-to-end try-both runs (run baseline, run tower, keep smaller verified q): 220-253-0 selected tower (5,368,594,844 < 6,327,952,247); 220-484-0 selected baseline (5,784,846,540 < 6,374,949,167).
 
-Interpretation: natural power-basis order is already the tower row order (`j = u + k*d`); a column-first transpose breaks adjacency. The effect is input-dependent but can be large (-48% on 220-726-0). **Retained rule:** for composite/tower conductors, run both orders and keep the smaller `Basis.verify`-verified q. Block-aligned widths (20,22,30,40,44) were not a consistent win (220-253-0 gave 6.75B, 222-223-0 gave 4.84B vs 5.11B baseline) — keep as a secondary variant, not default. Next: block-aligned widths/windows (multiples of grid factor) instead of transpose.
+**Why it varies (evidence):** the HNF rows are `[q_i, e_i]` with `q_i ≡ -r^i mod q` (geometric progression). A coordinate permutation changes the order Gram-Schmidt sees these residues. Natural order makes indices `i, i+1` adjacent (ratio `r`); a `d`-step grid makes `i, i+d` adjacent (ratio `r^d`). Neither is universally better because LLL is greedy and order-sensitive, and the useful ratio depends on the instance.
+
+The implemented `--tower-order` applies a tail grid on `n-1` coords (3x73 for 220-dim, 13x17 for 222-dim). It is not the conductor tower grid; it is a deterministic reordering. The 726 case got a 3x73 tail grid and won by 48%; the same 3x73 grid lost on 253/484. So the effect is real but instance-dependent.
+
+**Retained rule (validated by end-to-end try-both):** run baseline and at least one alternate order, keep the smaller `Basis.verify`-verified q. This is cheap, exact, and captures the -48% case. Block-aligned widths are secondary (one win, not consistent). Next variant: choose grid step from conductor factors when available, else test both d and cols factorizations. Next: block-aligned widths/windows (multiples of grid factor) instead of transpose.
 
 ## 7. Open, concrete
 
