@@ -11,7 +11,7 @@ from verification import Basis, wire_bytes
 REPOSITORY = "https://github.com/sashakolpakov/hooiwagen"
 GENERATOR = "https://www.latticechallenge.org/ideallattice-challenge/generator.php"
 PROOF_ARCHIVE = (
-    f"{REPOSITORY}/tree/darmstadt-submission-registry/code/experiments/"
+    f"{REPOSITORY}/tree/main/code/experiments/"
     "coefficient-prime-panels/darmstadt/submissions/certified-minima"
 )
 

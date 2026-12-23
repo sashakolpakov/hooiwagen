@@ -45,8 +45,8 @@ def materialize(rows, archive_dir, output):
         row["fixture"] = str(fixture)
 
 
-def build_workers(out, compiler, wide_rows=False, wide_search=False):
-    programs, source_hashes = sources(wide_rows, wide_search)
+def build_workers(out, compiler, wide_rows=False, wide_search=False, gmp_rows=False):
+    programs, source_hashes = sources(wide_rows, wide_search, gmp_rows)
     out.mkdir(exist_ok=True)
     receipt = out / "build.json"
     if receipt.exists():
@@ -58,7 +58,11 @@ def build_workers(out, compiler, wide_rows=False, wide_search=False):
         return
     cpu, wall = cpu_time(), time.monotonic()
     for name, source in programs.items():
-        command = [compiler, "-O3", "-std=c++17", str(source), "-o", str(out / name)]
+        command = [compiler, "-O3", "-std=c++17"]
+        import sys as _sys
+        if _sys.platform == "darwin":
+            command += ["-I/opt/homebrew/include", "-L/opt/homebrew/lib"]
+        command += [str(source), "-o", str(out / name), "-lgmpxx", "-lgmp"]
         subprocess.run(command, check=True)
     write_json(receipt, dict(source_sha256=source_hashes,
                              binary_sha256={name: file_sha(out / name) for name in programs},
@@ -84,6 +88,8 @@ def run_fixture(row, args):
                    "--widths", *map(str, args.widths)]
         if args.wide_rows:
             command.append("--wide-rows")
+        if args.gmp_rows:
+            command.append("--gmp-rows")
         if args.wide_search:
             command.append("--wide-search")
         if args.shared_search:
@@ -135,6 +141,7 @@ def main():
     parser.add_argument("--compiler", default="c++")
     parser.add_argument("--wide-rows", action="store_true", help="Use the signed 128-bit preparer")
     parser.add_argument("--wide-search", action="store_true", help="Use the signed 128-bit observer")
+    parser.add_argument("--gmp-rows", action="store_true", help="Use GMP arbitrary-precision integers in preparation")
     parser.add_argument("--shared-search", action="store_true", help="Observe both halls in one wide search")
     parser.add_argument("--live-prime-phase", action="store_true",
                         help="Grade observed phases on conductors with exactly one odd prime factor")
@@ -165,6 +172,8 @@ def main():
                          script_sha256=file_sha(HERE / "benchmark.py"))
     if args.wide_rows:
         configuration["wide_rows"] = True
+    if args.gmp_rows:
+        configuration["gmp_rows"] = True
     if args.wide_search:
         configuration["wide_search"] = True
     if args.shared_search:
@@ -177,7 +186,7 @@ def main():
     if path.exists() and json.loads(path.read_bytes()) != configuration:
         raise ValueError("A changed configuration requires a separate output directory")
     write_json(path, configuration)
-    build_workers(args.output / "workers", args.compiler, args.wide_rows, args.wide_search)
+    build_workers(args.output / "workers", args.compiler, args.wide_rows, args.wide_search, args.gmp_rows)
     selected = manifest[:args.limit]
     if args.archive_dir is not None:
         materialize(selected, args.archive_dir, args.output / "inputs")

@@ -1,13 +1,13 @@
 # Hooiwagen field manual
 
-This manual is for a new operator who needs to run Hooiwagen, benchmark a fixture, verify an exact minimum, and report a Hall result without help from the person who built the repository. Every path below is relative to a checkout of the `darmstadt-submission-registry` branch unless stated otherwise.
+This manual is for a new operator who needs to run Hooiwagen, benchmark a fixture, verify an exact minimum, and report a Hall result without help from the person who built the repository. Every path below is relative to a checkout of the `main` branch unless stated otherwise.
 
 The commands in the first-run and verification sections were exercised on macOS arm64 with Python 3.14.6, NumPy 2.4.4, python-flint 0.9.0, and the Apple C++ compiler. Linux works the same way once a C++17 compiler and Python environment are installed. Timings are machine-dependent; correctness checks are not.
 
 ## 1. The short version
 
 ```sh
-git clone --branch darmstadt-submission-registry \
+git clone --branch main \
   https://github.com/sashakolpakov/hooiwagen.git hooiwagen
 cd hooiwagen
 
@@ -116,7 +116,7 @@ ls "$SUBMISSIONS/registry.py"
 python3 "$SUBMISSIONS/registry.py" --help
 ```
 
-If those files are absent, you are either in the wrong checkout or on a branch that predates the submission tools. Fetch and check out `darmstadt-submission-registry` before continuing.
+If those files are absent, you are either in the wrong checkout or on a branch that predates the submission tools. Fetch and check out `main` before continuing.
 
 ## 4. Repository map
 
@@ -424,7 +424,29 @@ The two flags solve different overflow locations. Start with the narrow defaults
 
 `--metric centered` searches in the cyclic quotient representation on conductors that are prime or twice prime. The worker still verifies returned words against the literal physical organizer HNF. Use the physical metric when you need a default assumption that works on every conductor, and check the conductor premise before selecting centered. The receipt records the metric, so two results should not be compared across metrics unless the comparison explicitly says so.
 
-### 8.5 Unit and proof checks
+Measured (22 Dec 2026, tightened-cap trials on 222-446-0, 226-454-0, 228-458-0, 238-478-0): centered+`--live-prime-phase` won on 1 of 4 inputs against the physical incumbent and still missed its cap there. Treat centered as a try-both arm alongside physical, keep the smaller verified `q`; do not make it the default. See `notes/benchmark-runs/centered-live-tightened-2026-12-22.md`.
+
+### 8.5 Preparation order (`--tower-order`, `--tower-step`)
+
+`--tower-order` permutes tail coordinates during **preparation only**: the stage-wise reduction sees a grid order (`step` = smallest factor of `support−1`), then the permutation is cleared and search runs in natural coordinates, so trace words verify directly against the original HNF. `--tower-step D` uses an explicit grid step `D` (for example a conductor relative degree `φ(m)/φ(m')`) on the ragged tail grid; column 0 always stays fixed, because the HNF `lift` needs it.
+
+Measured fairly (same schedule, verified `q`, six inputs): tower order wins −15.2% (220-253-0) and −48.3% (220-726-0), loses +10% to +18% on three others, ties once. Conductor steps (`--tower-step 2/10/11`) beat baseline on 4/4 tested inputs but beat the auto grid on only 1/3. Neither is a decoder — cut width stays `q0` in every order (`notes/LISTED_LATTICE_CUT_WIDTH.md`) — they are frame-diversity arms. Retained rule: try baseline and at least one alternate preparation order, keep the smaller verified `q`. Do not combine tower order with `--resume-precision` (rejected) or rely on it with `--basis` (preparation is skipped, so it has no effect).
+
+Historical bug, fixed 23 Dec 2026: an earlier version applied the permutation before `prepare()` without unpermuting inside it, so `lift()` failed (`Saved precision stage failed auxiliary HNF membership`). If you see that error with a tower flag on an old checkout, update; do not work around it by permuting inputs by hand.
+
+### 8.6 BKZ preprocessing of a terminal frame, then escalate
+
+At vacancy ranks (≥442) preparation dominates the budget and the first search stages land far above cutoff. The measured working chain (442-443-0, 23 Dec 2026) is:
+
+1. Cold run to a completed width stage; keep its `terminal.basis`.
+2. BKZ-reduce that frame externally, then relaunch with `--basis <bkz frame>`.
+3. Escalate widths/tours from the best terminal or tour checkpoint, one 3600 s round at a time, until `qualifier` appears.
+
+Round results on 442-443-0 (best verified `best_phase`): 7.11e12 (cold schedule) → 2.14e12 (one stage from BKZ-20 frame) → 1.50e12 (escalation) → 9.20e11 → 5.37e11 → 3.64e11 → 2.77e11 → 2.07e11 → **181,822,971,283 qualifier** (below the 204,790,902,469 cutoff). Full protocol and costs: `TECHPLAN.md` S13/S14, case study in §10.4.
+
+fplll CLI notes (5.4.5, remote host): input must be the bracket format `[[..] [..]]` (no commas, no header row counts); `-f dd` is not compiled for BKZ and `-f double` can diverge (`infinite loop in babai`) — use `-f mpfr -p 256`. Always put `-bkzmaxtime` well inside any `timeout` wrapper: an external kill loses the whole basis file (0 bytes), while the internal cap flushes a partial basis. Convert the bracket output back to plain rows before passing it as `--basis`.
+
+### 8.7 Unit and proof checks
 
 After changing code or before a long benchmark session, run the verifier tests from the submissions directory:
 
@@ -599,6 +621,17 @@ python3 registry.py add /tmp/word.txt \
 
 The input file can be a bracketed vector or a signed JSON document containing an integer array. If you use a signed JSON document with a nested vector, pass `--field FIELD` to name the top-level array field. Use `--disposition research` for exploratory words that are not being proposed for a Hall, `candidate` for a potential Hall entry, and `reference` for published or comparison material.
 
+`add` alone does not make an entry submittable. The queue (`registry.py queue`) reads the `strict_submission_comments` view, which is built during `rebuild` from reviewed acquisitions. To move a new Hooiwagen vector into the queue:
+
+1. Archive the production receipt (`result.json`) under `evidence/<sha256-of-uncompressed-content>.gz` (gzip; the filename is the SHA-256 of the uncompressed bytes, which is what `digest(wire_bytes(...))` checks).
+2. Append one line to `acquisition-reviews.tsv` (tab-separated: `entry_id`, observation `source_sha`, `hooiwagen_only`, reason, supporting evidence SHA). Do not claim `hooiwagen_only` for a result whose chain includes a stock basis — use `stock_in_chain` and say so.
+3. Run `python3 registry.py rebuild` (verifies every archived vector; minutes at current size).
+4. Confirm with `python3 registry.py queue` that your rank/index/seed appears.
+
+The organizer submission itself is a manual web step. After the organizer accepts, record it with `registry.py record-status` (date + receipt reference). Until then describe the vector as a queued candidate, not an accepted Hall entry.
+
+Repository note: `entries.sqlite3` passed GitHub's 100 MB file limit in Dec 2026 (117 MB) and is therefore excluded from pushes on this branch; it is regenerable with `rebuild`. Commit the vector file, evidence, review line, and regenerated reports instead. Check `git status` and stage files explicitly — background watchers and rebuilds rewrite derived files.
+
 ### 10.2 Cutoff comment sheet
 
 `CERTIFIED-CUTOFF-COMMENTS.csv` is generated during `registry.py rebuild`. Its columns are:
@@ -628,6 +661,18 @@ For the Darmstadt challenge, the published SVP radius is an admission cutoff, no
 - **Reporting:** state both values together, for example: “The certified shortest squared norm is 827621; the SVP squared cutoff is 395116, so no vector on this input qualifies for SVP. The exact minimum is 432505 above the cutoff.” Link the certificate ID or proof archive.
 
 This makes the exact minimum visible for scientific comparison while keeping Hall qualification honest and reproducible.
+
+### 10.4 Worked example: filling the rank-442 Approx-SVP vacancy
+
+Rank 442 (index 443, seed 0) had no public Approx-SVP posting. The organizer Approx cutoff is 204,790,902,469, so any verified word at or below it fills the vacancy — no leader to beat. Protocol that worked (§8.6, `TECHPLAN.md` S13/S14):
+
+1. Cold physical run (`--gmp-rows --wide-search`, widths 30/42/54, tours 3): preparation alone took 177 stages / 758 s under load; the 1200 s budget died in width 42 with best verified ≈6.48e14.
+2. Relaunch from the width-30 terminal with `--basis` (3600 s): completed schedule, best 7.11e12.
+3. BKZ-20 (fplll, MPFR) on the width-54 terminal → one stage gave 2.14e12.
+4. Escalate from the best checkpoint each round (widths 54→66→78→90, tours 5, nodes 2·10⁶, 3600 s/round, `--basis` = latest `terminal.basis` or tour checkpoint): 1.50e12 → 9.20e11 → 5.37e11 → 3.64e11 → 2.77e11 → 2.07e11.
+5. Next round produced `best_phase 181,822,971,283 ≤ cutoff` (exact phase, tour 3, window 350, width 90, rotation 41). The pipeline's `Basis.verify` passed locally and again independently against the original HNF; ingested with `registry.py add`, reviewed `hooiwagen_only`, rebuilt, and queued (§10.1). Organizer submission remains a manual step.
+
+Costs to budget next time: each escalation round is one wall-clock hour at nice 19 on a loaded host; BKZ-20/30/40 partial runs were 900–1700 s caps. Frame quality, not schedule length, was the binding lever after round 2 — escalating tours on a stale frame wastes the hour.
 
 ## 11. Auditing certification coverage
 
@@ -727,6 +772,18 @@ The native integer calculation left its checked range. If it happens in preparat
 
 Check `budget_seconds`, the last completed stages, and whether the result is still a usable partial observation. You may increase `--seconds` on a fresh run or resume with a checked basis. Do not report a wall-limited run as a completed schedule.
 
+### `Saved precision stage failed auxiliary HNF membership` with `--tower-order`
+
+Fixed 23 Dec 2026 (§8.5): the permutation must apply during preparation only, with worker rows unpermuted before `lift()`. Update the checkout rather than permuting inputs by hand. Tower order also has no effect with `--basis` (no preparation runs) and is rejected with `--resume-precision`.
+
+### BKZ output file is empty after external `timeout`
+
+fplll only writes its basis at the end (or at its internal `-bkzmaxtime`). If an outer `timeout`/`nice` kill lands first, the file is 0 bytes. Set `-bkzmaxtime` well inside the outer timeout (e.g. 900 s inside 1700 s) so the partial basis flushes. Also use `-f mpfr -p 256`: `-f dd` is uncompiled for BKZ and `-f double` can abort (`infinite loop in babai`) on large frames (§8.6).
+
+### GitHub rejects a push mentioning `entries.sqlite3`
+
+The registry database exceeded GitHub's 100 MB limit in Dec 2026. Do not force it: unstage `entries.sqlite3`, commit the vector/evidence/review/report files, and note the database is regenerable via `registry.py rebuild` (§10.1). Ask before introducing Git LFS — it changes clone behavior for every operator.
+
 ### `registry.py verify-minima` fails
 
 Read the first error message. Common causes are:
@@ -760,6 +817,7 @@ Before publishing a claim from a run, check all of the following:
 6. A finite search that returned nothing is described as a finite search, not as a lower bound or exact minimum.
 7. Timings state whether they are CPU or wall time, include what was timed, and identify cold versus supplied basis and platform differences.
 8. Any summary that mixes multiple inputs preserves their individual certificate links and rank/index/seed identities.
+9. A queued Hall candidate (in `registry.py queue`) is described as queued, not accepted, until `record-status` has an organizer receipt. Vacancy fills state the cutoff and the verified `q` together (e.g. §10.4).
 
 ## Appendix A: Useful one-liners
 
