@@ -12,7 +12,7 @@ Read entirely for this note (focused editions under `manuscripts/`):
 | `cyclotomic-filters/main.tex` | 533 | value ideal `V=αIĪ`, filter `(A,B)` rational reconstruction, tower ascent |
 | `code-lattices/main.tex` | 671 | Construction A cube recovery through hull `M=L+pL∨`, guarded fibers, LIP |
 | `quantum-readout/main.tex` | 641 | Dürr–Høyer minimum finding, box coverage bounds (no classical algorithm) |
-| `reference/main.tex` | 48877 | compilation: 47 working chapters + chapters 48–53 embedding the six focused texts above; chapter map reviewed |
+| `reference/main.tex` | 48877 | compilation: 47 working chapters + chapters 48–53 embedding the six focused texts above; chapter map reviewed, opening chapter (established results, exact-search problem, practical evidence incl. Darmstadt intervals) read 23 Dec 2026; chapters 1–47 not yet read line by line |
 
 ## The listed object
 
