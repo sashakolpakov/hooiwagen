@@ -76,6 +76,8 @@ The cycle is honest only when step 2 can also close a route. `LISTED_LATTICE_CUT
 
 ## 6. Measured loop (tower/CRT coordinate permutation) — retained rule
 
+**Baseline** = natural power-basis coordinate order (`j = u + k*d`, the tower row order). **Tower** = `--tower-order`, which applies a deterministic tail-column grid permutation during preparation only (column 0 fixed; cleared before search, so trace words verify in natural coordinates — see semantics note below). Both are isometries; only the preparation reduction order changes.
+
 Tested `--tower-order` (tail-column grid permutation, keeps column 0 fixed, unpermute before verify). Fair A/B, same params (approx, gmp+wide, 30/42, 1 tour, 200k nodes, 300s), both orders verified by the pipeline:
 
 | Input | m | Baseline q | Tower q | Δ | Winner |
@@ -93,7 +95,11 @@ Two end-to-end try-both runs (run baseline, run tower, keep smaller verified q):
 
 The implemented `--tower-order` applies a tail grid on `n-1` coords (3x73 for 220-dim, 13x17 for 222-dim). It is not the conductor tower grid; it is a deterministic reordering. The 726 case got a 3x73 tail grid and won by 48%; the same 3x73 grid lost on 253/484. So the effect is real but instance-dependent.
 
-**Retained rule (validated by end-to-end try-both):** run baseline and at least one alternate order, keep the smaller `Basis.verify`-verified q. This is cheap, exact, and captures the -48% case. Block-aligned widths are secondary (one win, not consistent). Next variant: choose grid step from conductor factors when available, else test both d and cols factorizations. Next: block-aligned widths/windows (multiples of grid factor) instead of transpose.
+**Retained rule (validated by end-to-end try-both):** run baseline and at least one alternate order, keep the smaller `Basis.verify`-verified q. This is cheap, exact, and captures the -48% case. Block-aligned widths are secondary (one win, not consistent).
+
+**Semantics and later measurements (23 Dec 2026).** The permutation is preparation-only: `prepare()` unpermutes worker rows before `lift()`, the permutation is cleared before search, and trace words verify in natural coordinates (an earlier committed version crashed in `lift` and was fixed; the fixed auto-step reproduction on 220-726-0 is bit-identical, `q=3,666,976,012`). `--tower-step D` (conductor relative degree) beats baseline on 4/4 tested inputs, beats the auto grid on 1/3 — retained as a try-both arm, not a default. Centered+live tightened trials: 1 win in 4, retained as try-both. Packet widths: one win (−19.5% on 220-726-0), one neutral. Details: `notes/benchmark-runs/tower-order-ab.md`, `notes/benchmark-runs/centered-live-tightened-2026-12-22.md`.
+
+**Vacancy protocol proven (23 Dec 2026).** Rank 442-443-0 (Approx cutoff 204,790,902,469) was filled by the chain in `MANUAL.md` §10.4: cold preparation → BKZ-20 on the terminal frame → escalated widths 54→90 from successive checkpoints → qualifier `q=181,822,971,283` (exact phase), independently `Basis.verify`-checked, ingested, reviewed `hooiwagen_only`, and queued. Round bests: 7.11e12 → 2.14e12 → 1.50e12 → 9.20e11 → 5.37e11 → 3.64e11 → 2.77e11 → 2.07e11 → 1.82e11. Frame quality (BKZ + checkpoints), not tour count on a stale frame, was the lever. Operator procedure: `MANUAL.md` §§8.5–8.6, 10.1, 10.4.
 
 ## 7. Open, concrete
 
