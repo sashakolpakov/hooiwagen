@@ -26,10 +26,25 @@ tours 3, nodes 1e6. Ascending arm = vac2 width-66 stage; bitrev arm =
 Both `completed finite schedule`, no qualifier (cutoff 206,432,426,716).
 Bitrev wins this A/B beyond the 5% adoption threshold in TECHPLAN S12.
 
-## Pending
+## Dyadic 512-1024-1 A/B from shared width-42 terminal (23 Dec 2026)
 
-- Dyadic 512-1024-1 A/B from shared width-42 terminal (arms launched 23 Dec).
-- 444 continuation on bitrev arm (width 78) launched 23 Dec.
+Width 54, tours 3, nodes 1e6, `--basis` = cold width-42 terminal.
+Cutoff (Approx) 274,583,112,094.
+
+| Arm | Wall | Events | best_native q |
+|---|---:|---:|---:|
+| ascending | 1250.4 s | 35 | 191,436,309,046,085 |
+| bitrev | 1478.0 s | 47 | **61,357,822,946,075 (−68.0%)** |
+
+Bitrev wins decisively on the dyadic input too (3.1× in q). No
+qualifier yet (still 223× above cutoff); bitrev continuation
+(width 66) launched from the bitrev terminal.
+
+## 444 bitrev continuation
+
+vac3-444 (bitrev, width 78, from bitrev width-66 terminal):
+`best_native 1,000,465,433,135` (8 events, completed), improving on
+1,244,979,945,463. Next: width 90 bitrev from its terminal.
 
 Caveat: single-input A/B at one schedule; wall times under shared-host
 load vary. Adopted as a try-both arm (run both orders from a terminal
