@@ -43,6 +43,9 @@ _COL_INV = None
 
 def set_col_perm(perm):
     global _COL_PERM, _COL_INV
+    if perm is None:
+        _COL_PERM, _COL_INV = None, None
+        return
     _COL_PERM = list(perm)
     _COL_INV = [0]*len(perm)
     for i,p in enumerate(_COL_PERM): _COL_INV[p]=i
@@ -138,11 +141,13 @@ def prepare(basis, support, worker, deadline, metric=0, progress=False, resume=N
             column = [x >> shift for x in original]
             rows = lift(previous_rows, previous_column, column)
             continue
-        rows = [list(map(int, line.split())) for line in stdout.splitlines()]
+        rows = _unpermute_rows([list(map(int, line.split())) for line in stdout.splitlines()])
         if len(rows) != n or any(len(row) != n for row in rows):
             raise ValueError("Precision worker returned malformed rows")
         if shift == 0:
-            return stdout, trials, None, None
+            # Search runs in natural coordinates; the permutation (if any)
+            # affected only the preparation reduction order above.
+            return ("".join(" ".join(map(str, row)) + "\n" for row in rows)).encode(), trials, None, None
         accepted = shift, column, rows
         consecutive += 1
         if consecutive == 8:
@@ -207,6 +212,8 @@ def native_events(trace, basis, columns):
         expected = basis.rank if parts[0] == b"phase" else columns
         if len(word) != expected:
             raise ValueError("Observed word has the wrong number of physical coordinates")
+        if _COL_PERM is not None and len(word) == len(_COL_PERM):
+            word = _unpermute_rows([word])[0]
         word.extend([0]*(basis.rank-expected))
         q, t0 = basis.verify(word, q)
         events.append(dict(q=q, t0=t0, word=word, cpu=cpu, wall=wall, row=row,
@@ -428,6 +435,8 @@ def search(args, original, polynomial, frame, worker, deadline, report, other_ta
             rows = [list(map(int, line.split())) for line in terminal.splitlines()]
             if len(rows) != support or any(len(row) != columns or any(row[support:]) for row in rows):
                 raise ValueError("Returned basis left the chosen physical prefix")
+            if _COL_PERM is not None and columns == len(_COL_PERM):
+                rows = _unpermute_rows(rows)
             frame = frame_text([row[:support] for row in rows])
             verified_frame(frame, original, support)
             (stage/"terminal.basis").write_bytes(frame)
@@ -548,12 +557,15 @@ def benchmark(args):
     polynomial = parse_vector(wire.strip().splitlines()[-1].decode())
     args.native_metric = 0
     args.centered_cycle = None
-    if getattr(args, 'tower_order', False):
-        tail = tower_perm_coords(args.support - 1)
+    if (getattr(args, 'tower_order', False) or getattr(args, 'tower_step', None) is not None) and args.basis is None:
+        if getattr(args, 'resume_precision', None) is not None:
+            raise ValueError("Tower order with resumed precision is not supported")
+        tail = tower_perm_coords(args.support - 1, getattr(args, 'tower_step', None))
         if tail:
             full = [0] + [1+tail[i] for i in range(len(tail))]
             set_col_perm(full)
-            print(json.dumps(dict(stage='tower_order', index=basis.index, n=len(full), tail_grid=True)), file=sys.stderr, flush=True)
+            print(json.dumps(dict(stage='tower_order', index=basis.index, n=len(full), tail_grid=True,
+                                  step=getattr(args, 'tower_step', None))), file=sys.stderr, flush=True)
     if args.metric == "centered":
         if args.support != basis.rank:
             if not args.wide_search or args.basis is None:
@@ -627,6 +639,7 @@ def benchmark(args):
                 report["auxiliary_checkpoint"] = save_auxiliary_checkpoint(args.output, accepted)
         else:
             frame, why = wire_bytes(args.basis), None
+        set_col_perm(None)  # preparation-only permutation; search is natural
         if frame is not None:
             verified_frame(frame, basis, args.support)
         report["preparation_cpu"] = cpu_time()-prep_cpu
@@ -668,29 +681,22 @@ def benchmark(args):
     return finish(args.output, report, started, wall)
 
 
-def _totient(n):
-    r,x2=n,n; p=2
-    while p*p<=x2:
-        if x2%p==0:
-            r-=r//p
-            while x2%p==0: x2//=p
-        p += 1 if p==2 else 2
-    if x2>1: r-=r//x2
-    return r
-
-def _factorint(mm):
-    res=[]; x2=mm; p=2
-    while p*p<=x2:
-        if x2%p==0:
-            e=0
-            while x2%p==0: e+=1; x2//=p
-            res.append((p,e))
-        p += 1 if p==2 else 2
-    if x2>1: res.append((x2,1))
-    return res
-
-def tower_perm_coords(nphi):
+def tower_perm_coords(nphi, step=None):
     # Tail grid: factor (nphi) into a grid; keeps column 0 fixed in caller.
+    # With an explicit step, use that grid step (ragged last row allowed),
+    # reading rows u=0..d-1 of positions j=u+k*d in order.
+    if step is not None:
+        if not 2 <= step < nphi:
+            raise ValueError("Tower step must be between 2 and the tail size")
+        d = step
+        cols = (nphi + d - 1) // d
+        perm = []
+        for u in range(d):
+            for k in range(cols):
+                j = u + k*d
+                if j < nphi:
+                    perm.append(j)
+        return perm
     d = None
     for k in range(2, int(nphi**0.5)+1):
         if nphi % k == 0:
@@ -703,13 +709,6 @@ def tower_perm_coords(nphi):
             j = u + k*d
             perm[k + u*cols] = j
     return perm
-
-def tower_perm(m):
-    return None
-
-def tower_perm(m):
-    # kept for compatibility; not used by --tower-order path
-    return tower_perm_coords(_totient(m), m)
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
@@ -744,7 +743,10 @@ def main():
     parser.add_argument("--window-order", choices=("ascending", "spread"), default="ascending",
                         help="Search the head and tail before bisecting gaps between windows")
     parser.add_argument("--progress", action="store_true", help="Write completed stage reports to stderr")
-    parser.add_argument("--tower-order", action="store_true", help="Permute coordinates by tower/CRT grid for composite conductors")
+    parser.add_argument("--tower-order", action="store_true",
+                        help="Preparation-only tail-grid coordinate order (step = smallest factor of support-1); search stays in natural coordinates")
+    parser.add_argument("--tower-step", type=int, default=None,
+                        help="Preparation tail-grid step (e.g. a conductor relative degree); implies --tower-order")
     args = parser.parse_args()
     if min(args.widths) < 2 or args.tours < 1 or args.nodes < 1 or args.seconds <= 0:
         parser.error("Use positive budgets and projected widths of at least two")

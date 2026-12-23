@@ -32,3 +32,41 @@ Try both baseline and tower, keep smaller `Basis.verify`-verified q:
 ## Interpretation
 
 The natural power-basis order is already the tower row order (`j = u + k*d`). A column-first transpose breaks adjacency. The effect is instance-dependent but can be large (-48% on 220-726-0). The retained rule is: try baseline and alternate order, keep the smaller verified q; block-aligned widths are a secondary variant.
+
+## Semantics fixed (23 Dec 2026): preparation-only permutation
+
+The code as committed at `1d12bc4e1`/`e94910ead` set the column permutation before `prepare()`, so preparation rows were permuted but `lift()` checked HNF membership in original coordinates — `--tower-order` crashed in `lift` (reproduced locally and on the remote runner, rank 52 and rank 4). The recorded A/B numbers above come from an earlier deployed state. Fixed semantics, now implemented and tested:
+
+- The permutation applies **only to preparation** (reduction order). `prepare()` unpermutes worker rows before `lift()` and returns a natural-coordinate frame; the permutation is cleared before search, so trace words verify directly (`Basis.verify` in `native_events`).
+- `--tower-order` step = smallest factor of `support−1` (unchanged). `--tower-step D` (S10) uses explicit step `D` on the ragged tail grid.
+- Reproduction check: fixed `--tower-order` on 220-726-0 (same schedule) gives `q=3,666,976,012` — bit-identical to the recorded tower value above. Baseline path unchanged (rank-52 and rank-4 smoke tests verified).
+
+So `--tower-order` is retained, honestly named: a preparation-order variant, try-both with baseline.
+
+## S11 packet-aligned widths (23 Dec 2026, same schedule as Fair A/B)
+
+| Input | Widths | q | vs baseline | vs tower (auto) |
+|---|---|---:|---:|---:|
+| 220-726-0 | 33 44 (d=11) | 5,713,045,399 | −19.5% | worse than 3,666,976,012 |
+| 220-253-0 | 30 40 (d=10) | 6,327,952,247 | = baseline | worse than 5,368,594,844 |
+
+## S10 conductor-step preparation order (23 Dec 2026, same schedule)
+
+| Input | Step | Relative degree from | q | vs baseline | vs tower (auto) |
+|---|---|---|---:|---:|---:|
+| 220-726-0 | 11 | subfield conductor 66/33 | 5,291,603,458 | −25.4% | worse |
+| 220-726-0 | 2 | subfield conductor 242/121 | 4,651,530,939 | −34.4% | worse |
+| 220-253-0 | 10 | subfield conductor 23 | 5,735,730,543 | −9.4% | worse than 5,368,594,844 |
+
+Conductor steps beat baseline on both inputs but lose to the arbitrary smallest-factor tail grid on both. No conductor-specific advantage demonstrated; keep `--tower-step` as an available arm, default stays auto step via `--tower-order`.
+
+## Vacancy relaunches (S14, 23 Dec 2026)
+
+From width-30 terminal bases, `--basis`, seconds 3600, widths 30/42/54, tours 3, nodes 10^6:
+
+| Input | Outcome | Best verified q (best_phase) | Approx cutoff | Ratio |
+|---|---|---:|---:|---:|
+| 442-443-0 | completed finite schedule, no qualifier | 7,112,801,740,969 | 204,790,902,469 | 34.7× above |
+| 448-449-0 | completed finite schedule, no qualifier | 8,477,010,288,347 | 210,287,901,037 | 40.3× above |
+
+Completed schedules improved the first wall-limited attempts by ~90× but remain far above cutoff. Next vacancy lever is frame quality, not schedule length (S13 BKZ on terminal frame; longer/larger-width schedules from the width-54 terminal basis).
