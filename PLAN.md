@@ -11,6 +11,16 @@ Started 21 December 2026, rewritten the same day after two measurements. `TECHPL
 
 The exact-decoding machinery in the manuscript is for dyadic cyclotomic ideals: power-of-two conductors, with cut widths bounded by valuation differences at subfield primes. The challenge lattices are single prime ideals of prime norm, and the cut width equals the index for all of them, as proved and measured in `LISTED_LATTICE_CUT_WIDTH.md`. The block-profile route, the general rational decoder in supplied coordinates, and the uniform-graph solver are all infeasible on these lattices. The general search, the centered metric on prime and twice-prime conductors, and exact rotation grading remain applicable and are what the benchmark uses.
 
+## Towers, stated precisely (22 December 2026)
+
+Three different objects are called a tower, and only the second helps on the listed lattices:
+
+1. **Subfield tower as decoder structure.** For `m' | m`, coordinates regroup as `j = u + k·d` (`d = φ(m)/φ(m')`) into blocks over the subfield. This is an exact permutation and preserves `q`. It does **not** reduce the cut width on a single prime ideal: at every cut the quotient is `F_q0` (constraint 2 above; the proof is order-independent). The dyadic theorem's gain comes from stripping the ramified prime and grouping packets by subfield; a single prime ideal has no product of prime factors to strip, so there is no packet structure to align with. Tower-as-decoder is closed, same as the block profile.
+2. **Tower order as search order.** A coordinate permutation fed to the reduction/search changes which residues Gram–Schmidt sees adjacently (`r^i` vs `r^{i+d}`); LLL-style reduction is greedy and order-sensitive, so the effect is real but instance-dependent. Measured fairly on six inputs (same schedule, both orders `Basis.verify`-verified): tower wins on 220-253-0 (−15.2%) and 220-726-0 (−48.3%), loses on 220-484-0, 222-223-0, 222-446-0 (+10% to +18%), ties on 224-339-0 (`notes/benchmark-runs/tower-order-ab.md`). Retained rule: try both orders, keep the smaller verified `q`. Note the implemented `--tower-order` grid is a tail grid on `n−1` coordinates from the smallest factor of `n−1` (column 0 must stay fixed for the HNF `lift`), **not** the conductor tower grid `d = φ(m₁)`; the −48% case used a 3×73 tail grid that has no conductor meaning. A conductor-step variant is S10 in `TECHPLAN.md`.
+3. **Packet/bit-reversed order.** The block-profile proof orders blocks by reversed bits so subfield packets are contiguous. On a single prime ideal this ordering is again just a search-order variant (S12); it carries no decoder.
+
+Pure-tensor descent is also closed by size: a word supported on one subfield block lies in the subfield ideal `(q0, ζ_{m'} − r^d)`, whose Gaussian-heuristic minimum is larger than the full minimum by a factor `≈ (n/(2n'))·q0^{1/n'}` in squared length (about `5·10^5` for 220-726-0 via the degree-110 subfield). Short vectors must mix blocks; mixing is the full search. See `notes/MANUSCRIPT_ALGORITHM_INVENTORY.md` for the full applicability table, including the measured closure of the power-gadget DP (evaluation root `r ≥ 2^1498` on all 47 held inputs, so the layer count is astronomical).
+
 ## Where Hooiwagen stands on the listed lattices
 
 The registry credits a Hooiwagen-method vector on 10 of the 243 listed dimensions. On the Approx-SVP board:
@@ -40,6 +50,8 @@ Stopping rule for L1: if L1.1 finds no result that applies to a single prime ide
 - **L2.4** HW8 and HW9. The two sweeps in progress (dimensions 624 and 816) belong here and continue unchanged.
 - **L2.5** Ingest, classify, validate, submit, reconcile, commit. Unchanged from current practice.
 - **L2.6** Recover a generator of the ideal from the HNF for one small listed lattice and count its nonzero coefficients. This decides whether the sparse-generator theorems are relevant at all.
+- **L2.7** Vacancy protocol (added 22 December 2026). 138 listed Approx-SVP dimensions are vacant in the registry (`public_q IS NULL`, rank ≥150; smallest 442, then 444, 448, 460, …). Any verified qualifier below the organizer Approx cutoff fills a vacancy; no leader needs beating. Preparation is the binding cost at these ranks (442-443-0: 177 precision stages, 758 s under remote load, then ~256 s per width-30 stage), so the protocol is: cold run only to width-30 terminal basis, then relaunch with `--basis` and a long budget instead of repaying preparation. First cold attempts at 442-443-0 and 448-449-0 hit the 1200 s wall limit during width 42 with best verified words ~3000× above cutoff — an incomplete schedule, not a quality measure. Relaunched 22 December with `--basis` + 3600 s.
+- **L2.8** Search-order variants beyond baseline/tower (added 22 December 2026), each adopted only on a fair A/B with verified `q`: conductor-step tail grid (S10), packet-aligned widths (S11), bit-reversed order (S12), BKZ preprocessing of the terminal frame (S13). Centered+live is measured (1 win in 4 tightened trials, `notes/benchmark-runs/centered-live-tightened-2026-12-22.md`) and stays a try-both variant, not a default.
 
 ## Corrections to earlier statements
 

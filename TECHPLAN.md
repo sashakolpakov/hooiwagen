@@ -157,6 +157,11 @@ These items support `PLAN.md`. They change what the benchmark computes, so each 
 | S03 | Blocked on P2 | `block_profile` and `ramified_decode.decode_ideal` reject rank 52 (dyadic degree required). Measure widths with them only after the prime-conductor generalization exists. | The generalized profile passes the existing degree-16 and degree-32 regression examples unchanged before it is trusted on rank 52. |
 | S04 | Proposed | Reduce the preparation frame in the generalized block order instead of the natural order, keeping the exact HNF carry. | On the rank 52 inputs, the projected-tour minimum under the new frame is at most the old one on every input, and `lift` still accepts every stage. |
 | S05 | Proposed | Record the fplll BKZ-40 QR log-diagonal per rank 52–112 input as a stand-in ordering signal, and order sweeps by it. | Compare against directory order on a held-out manifest: same set of qualifying vectors, lower CPU to the first qualifying vector. Replace the signal with the true width once S03 is unblocked. |
+| S10 | Proposed | Conductor-step tail grid: `--tower-order` variant whose step `d` is a relative degree `φ(m)/φ(m')` for a subfield conductor `m' | m` (ragged grid on the `n−1` tail coordinates, column 0 fixed), instead of the smallest factor of `n−1`. | Fair A/B on 220-253-0, 220-726-0, 224-339-0 (composite conductors with nontrivial subfields), same schedule as `notes/benchmark-runs/tower-order-ab.md`; adopt only if it beats both baseline and the current tail grid on at least two of three. `lift` must accept every preparation stage (the earlier conductor grid on all coordinates failed this on 726; that variant stays reverted). |
+| S11 | Proposed | Packet-aligned widths: search widths that are multiples of a relative degree `d` (220-726-0: `d=11`, widths 33/44/55; 220-253-0: `d=10`, widths 30/40/50), baseline order. | Same A/B inputs and decision rule as S10. No code change; `--widths` only. |
+| S12 | Proposed | Bit-reversed (van der Corput) coordinate order as a third order variant, column 0 fixed. | Same A/B inputs; adopt as a third try-both arm only if it wins on at least one input by >5% in verified `q`. |
+| S13 | Proposed | BKZ preprocessing of a saved terminal frame (`fplll` BKZ-20/40 on `width-30/terminal.basis`, then `--basis` relaunch), replacing GMP preparation for later stages. | On 442-443-0 and one 220-class input: compare verified best `q` at equal search budget against the un-BKZed terminal frame. Rank-52 precedent was negative (BKZ-20/40 no better than staged preparation); adopt only on a measured win at rank ≥220. |
+| S14 | Running | Vacancy protocol for ranks ≥442 (PLAN L2.7): cold run to width-30 terminal basis, relaunch with `--basis` and 3600 s. | A run counts only with a `Basis.verify`-passing qualifier `q ≤ organizer_approx_q_max` in `result.json`; ingest and submit it as a vacancy fill. Measured costs: 442-443-0 preparation 177 stages / 758 s under load, width-30 stage 256 s; first 1200 s attempt ended `wall limit during search` (width 42), best verified 648,071,850,629,928 vs cutoff 204,790,902,469 — schedule incomplete, not a quality bound. |
 
 ### S01–S03 baseline (21 December 2026)
 
@@ -175,6 +180,17 @@ This is the reason the manuscript's block-profile theorem removes the ramified e
 ### fplll exact enumeration on seed 5
 
 `fplll -a svp` on the raw HNF basis exceeded its 600-second limit without output. It was not retried with a BKZ-reduced input. This is not a result about the minimum.
+
+### Tower/order variants and vacancy preparation (22 December 2026)
+
+Baselines recorded before any S10–S14 adoption:
+
+- **Tail-grid tower order** (current `--tower-order`, step = smallest factor of `n−1`): A/B on six inputs in `notes/benchmark-runs/tower-order-ab.md` — wins −15.2% (220-253-0) and −48.3% (220-726-0), losses +10.2%/+15.9%/+18.2% (220-484-0, 222-223-0, 222-446-0), tie (224-339-0). Retained rule: try both orders, keep smaller verified `q`. The grid step has no conductor meaning (3×73 on 219 tail coordinates for the −48% case); S10 tests conductor steps.
+- **Centered+live, tightened caps** (`notes/benchmark-runs/centered-live-tightened-2026-12-22.md`): at the behind-leader schedule, centered best_phase vs physical incumbent — 928,765,512 vs 787,056,885 (226-454-0), 636,335,515 vs 702,713,995 (222-446-0), 979,772,128 vs 797,109,741 (228-458-0), 1,287,188,984 vs 1,006,021,240 (238-478-0). No qualifier under any tightened cap. Centered stays a try-both arm.
+- **Offline rotation squeeze:** min over the full `ζ`-orbit of each of the 21 behind-leader qualifier words is at `t=0` on all 21 (0.00% gain, `notes/benchmark-runs/rotation-squeeze-2026-12-22.tsv`). No free improvement remains in post-processing incumbents.
+- **Vacancy preparation costs (S14):** 442-443-0 (physical) — preparation 177 stages, 757.6 s wall under remote load; width-30 stage 255.2 s CPU (18 events); width-42 stage hit the 1200 s budget wall. 448-449-0 (centered+live) — 180 stages, 774.0 s; width-30 261.6 s (12 events). Best verified words from the incomplete schedules (648,071,850,629,928 and 1,067,303,912,934,394) sit ~3000× above the Approx cutoffs (204,790,902,469 and 210,287,901,037) and measure only that the schedule was unfinished. Both relaunched from their width-30 terminal bases with `--basis`, 3600 s.
+
+Root/hull closure measurements behind S10–S12's premise (tower structure exists in coordinates but not in the quotient) are in `notes/benchmark-runs/root-hull-check-2026-12-22.tsv`: geometric HNF and `r ≥ 2^1498` on all 47 held inputs, hull 0 except dyadic 512.
 
 ## Next decision
 
