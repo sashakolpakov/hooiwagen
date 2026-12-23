@@ -75,8 +75,10 @@ reducing interactions the window cannot see.
    signal at fixed frame.
 2. vac10 tightened continuation (`q ≤ 181,822,971,282`, widths 90/102)
    from the same frame — the ladder baseline BKZ must beat.
-3. fpylll installation attempt on remote (progressive BKZ strategies
-   need it; CLI fplll 5.4.5 has no strategy files by default).
+3. fpylll on remote: `pip install fpylll cysignals` in the homework
+   venv — imports OK (fpylll 0.6.4). Progressive BKZ strategies and
+   enumeration API available for the next frame-quality test; CLI
+   fplll 5.4.5 remains the completed-tour baseline in (1).
 
 Decision rule: adopt large-block BKZ preprocessing for vacancy chains
 only if a completed tour beats the tour-checkpoint frame it started
