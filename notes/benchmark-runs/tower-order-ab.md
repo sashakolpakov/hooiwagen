@@ -60,6 +60,8 @@ So `--tower-order` is retained, honestly named: a preparation-order variant, try
 
 Conductor steps beat baseline on both inputs but lose to the arbitrary smallest-factor tail grid on both. No conductor-specific advantage demonstrated; keep `--tower-step` as an available arm, default stays auto step via `--tower-order`.
 
+Additional point (23 Dec 2026): 224-339-0 `--tower-step 2` (subfield conductor 113, relative degree 2) gives `q=6,540,425,748` vs baseline/tower-auto `7,016,006,100` (−6.8%; auto grid tied baseline on this input). Tally for conductor-step: beats baseline on 4/4 tested inputs (726 step2 −34.4%, step11 −25.4%; 253 step10 −9.4%; 339 step2 −6.8%), beats auto grid on 1 of 3. Retained as a standard try-both arm alongside auto `--tower-order`; neither is default over the other.
+
 ## Vacancy relaunches (S14, 23 Dec 2026)
 
 From width-30 terminal bases, `--basis`, seconds 3600, widths 30/42/54, tours 3, nodes 10^6:
