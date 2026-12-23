@@ -314,6 +314,7 @@ int main(int argc,char **argv) {
             save_frame(r.rows,observer.snapshots/("tour-"+std::to_string(tour+1)+".basis"));
             std::cerr << "tour " << tour+1 << " inserted " << improved << " nodes "<<visited<<'\n';
             r.project();
+            if (improved==0) break; // frame is a local optimum for this width/order
         }
         std::cerr << "physical_observations " << observer.observations << "\n";
         for (const auto &row:r.rows) {

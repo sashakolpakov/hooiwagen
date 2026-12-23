@@ -83,3 +83,41 @@ reducing interactions the window cannot see.
 Decision rule: adopt large-block BKZ preprocessing for vacancy chains
 only if a completed tour beats the tour-checkpoint frame it started
 from. Partial (capped) BKZ results are recorded but not adopted.
+
+## Addendum (23 Dec 2026): bitrev windows, tour convergence, tightened caps
+
+Benchmarks: `notes/benchmark-runs/bitrev-ab.md`, vac9/vac10 rounds.
+
+**Bit-reversed window order = multigrid.** A tour is a local search
+over overlapping windows; order decides which scales equilibrate
+first. Ascending order sweeps fine-to-coarse in one direction;
+bitrev (van der Corput) visits coarse dyadic levels first — the same
+bottom-up interval order the block-profile proof uses
+(`D_{I∪J}` joins over dyadic intervals). Measured: −8.2% on 444
+(shared frame), −68% in `q` on dyadic 512 (shared frame), −3.1%
+smoke on rank 52. Interpretation: coarse windows fix long-range
+frame defects early, so fine windows polish a better frame; this is
+the practical residue of packet ordering at ranks where packet
+*exclusion* is quantitatively dead (Addendum 2 of
+`DESCENT_SPARSE_SUBLATTICES.md`).
+
+**Tours converge; stop when they stop.** Tour insertion counts decay
+to zero (rank-52 trace: 15, 20, 11, 7, 0). The observer now breaks
+after a zero-insertion tour instead of burning the remaining tour
+budget — free wall time returned to the next width/BKZ stage.
+
+**Tightened caps focus the search.** vac10 (`q ≤ 181,822,971,282`)
+found a shorter word in tour 1 where the untightened ladder had
+plateaued at the incumbent: the worker's native cap prunes by the
+tightened band, so enumeration effort concentrates below the
+incumbent instead of re-finding it. Protocol: after any qualifier,
+immediately relaunch tightened below it from the producing frame.
+
+**Completed BKZ-40 vs tour frame (442):** shortest row
+170,912,203,853 (BKZ-40, 5200 s cap flush) vs vac9 tour-3 frame
+184,993,402,233 — completed BKZ beats its input frame by 7.6% in
+`q`, the first clean block-size signal (earlier BKZ numbers were
+cap-truncated partials). vac11 tests the BKZ-40 frame as a search
+frame. `progressive_bkz.py` (fplll CLI per stage; fpylll MAX_TIME
+aborts via cysignals in 0.6.4) automates escalating block sizes with
+per-stage frames and honest capped flags.
