@@ -379,7 +379,7 @@ def search(args, original, polynomial, frame, worker, deadline, report, other_ta
             command.append(str(args.centered_cycle or 0))
         if live_layout:
             command.extend(map(str, live_layout))
-        if window_order == "spread":
+        if window_order in ("spread", "bitrev"):
             command.append(window_order)
         code, terminal, trace, cpu, wall = execute(command, deadline,
                                                   payload, stage/"trace.log")
@@ -429,7 +429,7 @@ def search(args, original, polynomial, frame, worker, deadline, report, other_ta
                     input_sha256=digest(payload), trace_sha256=digest(trace), events=len(events))
         if live_layout:
             item["live_prime_cycle"], item["live_phase_stride"] = live_layout
-        if window_order == "spread":
+        if window_order in ("spread", "bitrev"):
             item["window_order"] = window_order
         if not finished and code == 0:
             rows = [list(map(int, line.split())) for line in terminal.splitlines()]
@@ -740,7 +740,7 @@ def main():
     parser.add_argument("--shared-search", action="store_true", help="Observe both halls in one wide search")
     parser.add_argument("--live-prime-phase", action="store_true",
                         help="Grade observed phases on conductors with exactly one odd prime factor")
-    parser.add_argument("--window-order", choices=("ascending", "spread"), default="ascending",
+    parser.add_argument("--window-order", choices=("ascending", "spread", "bitrev"), default="ascending",
                         help="Search the head and tail before bisecting gaps between windows")
     parser.add_argument("--progress", action="store_true", help="Write completed stage reports to stderr")
     parser.add_argument("--tower-order", action="store_true",
@@ -758,7 +758,7 @@ def main():
         parser.error("Shared search requires --hall both and --wide-search")
     if args.live_prime_phase and not args.wide_search:
         parser.error("Live prime phase pricing requires --wide-search")
-    if args.window_order == "spread" and not args.wide_search:
+    if args.window_order in ("spread", "bitrev") and not args.wide_search:
         parser.error("Spread window order requires --wide-search")
     return benchmark(args)
 

@@ -215,10 +215,25 @@ static void relax(Reducer &r,int left,int right) {
     }
 }
 
-static std::vector<int> window_starts(int rank,int width,bool spread) {
+static std::vector<int> window_starts(int rank,int width,bool spread,bool bitrev=false) {
     std::vector<int> starts;
-    if (!spread) {
+    if (!spread && !bitrev) {
         for (int start=0;start<rank-1;++start) starts.push_back(start);
+        return starts;
+    }
+    if (bitrev) {
+        // Dyadic packet order: van der Corput sequence over window starts
+        // (tower levels first, as in the block-profile bit-reversed order).
+        int levels=1;
+        while ((1<<levels)<rank) ++levels;
+        std::vector<std::pair<unsigned, int>> keyed;
+        for (int start=0;start<rank-1;++start) {
+            unsigned rev=0;
+            for (int b=0;b<levels;++b) if (start&(1<<b)) rev|=1u<<(levels-1-b);
+            keyed.emplace_back(rev,start);
+        }
+        std::sort(keyed.begin(), keyed.end());
+        for (auto &kv:keyed) starts.push_back(kv.second);
         return starts;
     }
     const int last=std::max(0,rank-width);
@@ -245,7 +260,8 @@ int main(int argc,char **argv) {
         long nodes;
         std::uint64_t small,large;
         const bool spread=argc>2 && std::string(argv[argc-1])=="spread";
-        if (spread) --argc;
+        const bool bitrev=argc>2 && std::string(argv[argc-1])=="bitrev";
+        if (spread || bitrev) --argc;
         const int centered_cycle=argc>=3?std::stoi(argv[2]):0;
         const int signed_cycle=argc>=4?std::stoi(argv[3]):0;
         const int stride=argc==5?std::stoi(argv[4]):1;
@@ -268,7 +284,12 @@ int main(int argc,char **argv) {
         r.centered_cycle=centered_cycle;
         r.run();
         for (int i=0;i<n;++i) observer.grade(r.rows,i,0,i,"initial_relax");
-        const auto starts=window_starts(n,width,spread);
+        const auto starts=window_starts(n,width,spread,bitrev);
+        if (bitrev) {
+            std::cerr<<"window_order bitrev";
+            for (int first:starts) std::cerr<<" "<<first;
+            std::cerr<<'\n';
+        }
         if (spread) {
             std::cerr<<"window_order spread";
             for (int first:starts) std::cerr<<" "<<first;
