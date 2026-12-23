@@ -5,7 +5,7 @@ Regenerate after any `registry.py rebuild`. The database (`entries.sqlite3`) is 
 
 ## Submittable now (download/posted dimensions)
 
-Count: 1
+Count: 1 (submitted and accepted by organizer 23 Dec 2026 — see status under the entry; regenerate after rebuild)
 
 ### Approx-SVP rank 442 index 443 seed 0
 
@@ -13,6 +13,7 @@ Count: 1
 - display score: 426407
 - comparison: vacant
 - entry_id: c4be0302cd5410b3e0d2b73456290931ebd51a7cb82666343913cb2836a0a1b8
+- status: accepted by organizer 2026-12-23 (submission.php response: norm 426407, "your vector enters the aSVP Hall of Fame"); recorded via `registry.py record-status`. This is a verified Approx-SVP qualifier, NOT a certified minimum (no certified-minima proof for this input). SVP cutoff for this input is 30,402,078; the vector is in the Approx band only.
 - vector file: vectors/443-0/181822971283-db863dedd60a7524.txt
 - vector (copy exactly into the submission form):
 
