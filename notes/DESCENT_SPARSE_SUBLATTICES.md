@@ -115,3 +115,46 @@ So the dyadic line is worth pursuing — 512 is within one good chain
 of the leader and 1024 is an unfilled vacancy — but via reduction
 quality (BKZ/escalation, this note's §3 conclusion), not via packet
 descent: S06's width measurement already covers those three lattices.
+
+## Addendum 2 (23 Dec 2026): the two mechanisms, separated
+
+The operator's distinction is the right one; both mechanisms exist
+and both fail on challenge lattices for *different* quantitative
+reasons. Stating them cleanly:
+
+**Mechanism A — packet-shell (dyadic).** Lattice defined by `k−1` of
+`k` fiber checks over a subfield. Mixed packets cost ≥`2k−1` by the
+signed-unit coset argument; pure packets cost `η` (child minimum).
+If `η < 2k−1`, the shell is pure packets over the child shell —
+exclusion of all mixed words. Hypotheses: many checks, small `η`.
+Challenge dyadic lattices (512/1024/2048 conductors) have **one**
+check and child `η` at GH scale `≈2^320` (dim-16 child, covolume
+`q0≈2^5120`) vs threshold `2k−1 ≤ 63`. The inequality fails by
+~90 orders of magnitude. Even dyadic-listed instances are the
+`η ≫ 2k` regime, where mixed words win and no exclusion is available.
+(Consistent with S06: width `=q0` there.)
+
+**Mechanism B — descent exclusion/pruning (general conductor).**
+Descend along the tower; at each level the child ball is enumerated
+and candidate lifts inconsistent with parent radius are pruned.
+This needs no short multiplier *for the exclusion direction*:
+ruling out parent words whose descended image would have to lie in
+an enumerated-empty child ball is valid whenever the descent map
+sends parent words into the child lattice. The catch is which maps
+do that. Coordinate-block projections do not land in a child ideal
+(they are unconstrained), so their balls are full-dimensional
+integer balls — enumeration count astronomical. Trace maps land in
+the child ideal only with `γ∈σ(P)` (§2), whose norm ≥ GH(σP)≈5,209
+inflates the child radius past feasibility. The one multiplier-free
+exclusion that *is* rigorous: Hermite/GH-type lower bounds on
+block-supported sublattices exclude pure-block words below their
+minima — vacuous here, since those minima (≥1.42e13) sit far above
+our search radius (1.8e11). In BKZ enumeration this same pruning is
+already built in (projected-block radius bounds); it prunes the
+search tree, it does not shrink the lattice.
+
+**Conclusion.** Both mechanisms are real; both are quantitatively
+blocked on single-check prime ideals at every conductor, dyadic
+included. The dyadic catalogue entries (512 gap 2.44×, 1024 vacant)
+remain worth attacking — by reduction quality, which is conductor-
+agnostic — and the 512 cold chain was relaunched 23 Dec on that basis.
