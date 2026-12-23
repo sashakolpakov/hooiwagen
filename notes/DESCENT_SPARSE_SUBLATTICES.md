@@ -77,3 +77,41 @@ reduction quality (`notes/LARGE_RANK_THEORY.md`): completed BKZ
 tours / progressive strategies on terminal frames, measured against
 tour checkpoints, with the GH gap (δ 1.0148 → 1.0037) as the target
 metric.
+
+## Addendum (23 Dec 2026): normalized descent and the packet mechanism
+
+Correction to the framing above, from the operator: along a tower
+descent the *normalized* minima `μ/g` do decrease slowly
+(`μ/g ≈ √(d/2πe)` at GH: 5.09 at d=442 → 3.60 at d=221), and in the
+manuscript's packet-shell theorem exclusion is a real mechanism:
+mixed packets cost ≥ `2k−1` (signed-unit evaluations occupy distinct
+cosets), so when the child minimum `η < 2k−1` the whole shell is
+pure packets over the child shell. That is how dyadic descent prunes.
+
+Why it still does not transfer to a single prime ideal, dyadic or
+not: the packet theorem's lattice is defined by imposing `k−1` of
+`k` fiber checks. A challenge lattice imposes **one** check. The
+child then is a single-congruence lattice in dimension `d` with the
+same modulus `q0`; its absolute GH minimum grows like `q0^(1/d)`
+(table in §1), so `η ≫ 2k−1` and the exclusion direction reverses —
+pure packets are the expensive ones, and they are already excluded
+by any radius below `1.4e13`. The measured statement behind this is
+S06: on the three listed dyadic lattices (256/512, 512/1024,
+1024/2048) every interior cut width equals `q0` — the DP state count
+that packet exclusion would have to shrink is the full modulus.
+
+## Dyadic entries in the organizer catalogue (checked 23 Dec 2026)
+
+Dyadic dimensions in the download menu are 256, 512, 1024
+(conductors 512, 1024, 2048). Registry status:
+
+| Rank | Approx leader | Hooiwagen local best | Notes |
+|---:|---:|---:|---|
+| 256 | 284,528,569 (Kolpakov) | 284,528,569 (equal) | we lead; seed-1 512-conductor input |
+| 512 | 93,125,418,507 (Smith) | 227,078,884,453 | gap 2.44× in q; cold chain relaunched 23 Dec (512-1024-1, Approx cutoff 274,583,112,094) |
+| 1024 | vacant (no postings) | none in band (known words ≈3.3e19) | Approx cutoff (2048-0) 1,098,602,858,018; vacancy fill is a long-horizon BKZ-chain project |
+
+So the dyadic line is worth pursuing — 512 is within one good chain
+of the leader and 1024 is an unfilled vacancy — but via reduction
+quality (BKZ/escalation, this note's §3 conclusion), not via packet
+descent: S06's width measurement already covers those three lattices.
