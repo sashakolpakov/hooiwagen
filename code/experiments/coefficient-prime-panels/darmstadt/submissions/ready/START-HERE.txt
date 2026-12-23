@@ -20,4 +20,13 @@ For each pending entry you choose to review:
 The squared cutoff is the largest qualifying integer for the named input.
 The organizer determines admission. All lengths below use the original
 coefficient order. Decimal lengths are rounded to three decimal places.
-No end-to-end Hooiwagen entry is pending for Approx-SVP in the current hall capture.
+
+Rank 442 — rank-442_index-443_seed-0.txt
+Organizer status: No matched posting recorded
+Action: Check the live table before using this file.
+Index: 443    Random Seed: 0
+Squared norm: 181822971283    Squared Approx cutoff: 204790902469    Length: 426407.049
+Uses the structure of ideal lattices: yes
+Method: Hooiwagen exact HNF carry, projected tours and signed physical readout
+Attribution: Hooiwagen
+Organizer note: Hooiwagen exact HNF carry, projected tours and signed physical readout. Squared norm 181822971283. Hooiwagen repository https://github.com/sashakolpakov/hooiwagen

@@ -1,11 +1,11 @@
 # Hooiwagen hall campaign
 
-**0 pending Hooiwagen-only entries across 554 dimension-and-hall slots.** The count covers dimensions advertised for download or posted in either hall. A counted entry requires a reviewed acquisition from the organizer input through basis preparation and final vector search. Each hall uses its own entry cutoff and dimension leader.
+**1 pending Hooiwagen-only entry across 554 dimension-and-hall slots.** The count covers dimensions advertised for download or posted in either hall. A counted entry requires a reviewed acquisition from the organizer input through basis preparation and final vector search. Each hall uses its own entry cutoff and dimension leader.
 
 | Hall | Occupied dimensions | Vacant dimensions | Replacements ready | Fills ready |
 |---|---:|---:|---:|---:|
 | SVP | 43 | 234 | 0 | 0 |
-| Approx-SVP | 135 | 142 | 0 | 0 |
+| Approx-SVP | 139 | 138 | 0 | 1 |
 
 [Ready entries](Darmstadt-Review.zip) · [Every dimension and hall](HALL-DIMENSIONS.csv) · [Hall database](entries.sqlite3)
 
@@ -15,8 +15,8 @@ The [posting sheet](ALL-POSTINGS.csv) counts each public entry once. Several pos
 
 | Hall | Postings | Compared on same input | Shorter on same input | Shorter in dimension |
 |---|---:|---:|---:|---:|
-| SVP | 131 | 25 | 0 | 18 |
-| Approx-SVP | 421 | 319 | 70 | 122 |
+| SVP | 132 | 25 | 0 | 18 |
+| Approx-SVP | 449 | 329 | 70 | 122 |
 
 Both comparisons use exact squared lengths within the same hall. The first requires the identical organizer basis. The second allows another index or seed at that dimension.
 
@@ -30,7 +30,7 @@ The earlier run inventory documented at least one Hooiwagen stage in 277 of 277 
 
 ## Direct runs on the organizer input
 
-The unchanged phase reader has input receipts for 1,639 fixtures, including those behind 518 public postings. The records report 50,893 actual row calls, 0 completed row calls and 0 signed outputs. Each fixture is counted once even if entrants used it more than once. The reader accepts signed 64-bit coefficients. A conversion failure ends the call before the search.
+The unchanged phase reader has input receipts for 1,639 fixtures, including those behind 546 public postings. The records report 50,893 actual row calls, 0 completed row calls and 0 signed outputs. Each fixture is counted once even if entrants used it more than once. The reader accepts signed 64-bit coefficients. A conversion failure ends the call before the search.
 
 [Per-posting outcomes](ALL-POSTINGS.csv) · [Reader receipts](benchmark-runs/2026-12-17/literal-hnf-reader/summary.json)
 
@@ -43,11 +43,11 @@ The separate closed-ball worker also stopped during preparation on rank/index/se
 
 ## Public comparisons and source credit
 
-The capture contains **552 public postings** in 135 dimensions. The historical displayed-score comparisons require improvement in both length and display. There are **0 additional selected comparisons** using transformations of published vectors. Each carries the original entrant’s credit. [Full credited standings](HOOIWAGEN-ENTRIES.csv) · [Every posting](ALL-POSTINGS.csv) · [All-run comparisons including stock](STANDINGS.md)
+The capture contains **581 public postings** in 139 dimensions. The historical displayed-score comparisons require improvement in both length and display. There are **0 additional selected comparisons** using transformations of published vectors. Each carries the original entrant’s credit. [Full credited standings](HOOIWAGEN-ENTRIES.csv) · [Every posting](ALL-POSTINGS.csv) · [All-run comparisons including stock](STANDINGS.md)
 
 The database contains 3 distinct signed vectors with shorter exact length and the same displayed score as the published leader at Approx-SVP rank 178, Approx-SVP rank 250. The organizer describes the comparison in terms of vector length. The active queue uses exact lengths and labels a display tie when the acquisition qualifies. [Organizer rules](https://www.latticechallenge.org/ideallattice-challenge/index.php) · [One verified vector per tied-score slot](EXACT-LENGTH-TIES.csv)
 
-The [organizer catalog](organizer-catalog/dimensions.csv) advertises 243 dimensions. The union of its clickable downloads and historically posted dimensions contains 277 ranks. 142 of those ranks have no current posting in either hall.
+The [organizer catalog](organizer-catalog/dimensions.csv) advertises 243 dimensions. The union of its clickable downloads and historically posted dimensions contains 277 ranks. 138 of those ranks have no current posting in either hall.
 The archived ZIP directories identify [1,396 sample inputs](organizer-catalog/indices.csv) by rank, index and seed.
 The [generator archive](GENERATOR-ONLY.csv) records 35 hall and dimension combinations for teaching. [Original input receipts](organizer-catalog/generated-inputs.csv)
 
@@ -55,5 +55,5 @@ The [generator archive](GENERATOR-ONLY.csv) records 35 hall and dimension combin
 
 ## Capture dates
 
-- SVP, [2026-12-20T15:53:45.895827+00:00](snapshots/69b77b499aec77b6605b7b2002f1d2910fbd17c0622a6940ca07ac8cc062c42c.json.gz)
-- Approx-SVP, [2026-12-20T15:53:46.667084+00:00](snapshots/69b77b499aec77b6605b7b2002f1d2910fbd17c0622a6940ca07ac8cc062c42c.json.gz)
+- SVP, [2026-12-23T07:52:30.820963+00:00](snapshots/8406c9056fb8e3e05ca3d23c9409555b71fb00e5cd3d0893b241e888ed2c533e.json.gz)
+- Approx-SVP, [2026-12-23T07:52:33.104231+00:00](snapshots/8406c9056fb8e3e05ca3d23c9409555b71fb00e5cd3d0893b241e888ed2c533e.json.gz)
