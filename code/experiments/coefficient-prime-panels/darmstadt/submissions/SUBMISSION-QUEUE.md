@@ -7,22 +7,22 @@ The database (`entries.sqlite3`) is the source of truth; this file is for readin
 
 ### Approx-SVP rank 442 index 443 seed 0
 
-- squared norm q: 89571158419
-- display score: 299284
+- squared norm q: 75930790150
+- display score: 275555
 - comparison: vacant (filled 23 Dec 2026)
-- entry_id: aeecb3b64efd1d48939e8e972fce95a08eddf89f447b3cd9a7426f222d2fca78
-- status: accepted by organizer 2026-12-24 (submission.php response: norm 299284, "your vector enters the aSVP Hall of Fame"); recorded via `registry.py record-status`. Improves earlier admitted 181,822,971,283, 158,070,099,152, 118,186,360,032, 114,115,557,038, 106,848,876,934, 105,426,373,205 and 102,204,560,959 on the same input. This is a verified Approx-SVP qualifier, NOT a certified minimum (no certified-minima proof for this input). SVP cutoff for this input is 30,402,078; the vector is in the Approx band only.
-- vector file: vectors/443-0/89571158419-beaade63c08b8290.txt
+- entry_id: 4e72048fb05214d79a3a695ef4230936bb77db712a89411eca03b53288e62766
+- status: accepted by organizer 2026-12-24 (submission.php response: norm 275555, "your vector enters the aSVP Hall of Fame"); recorded via `registry.py record-status`. Improves earlier admitted 181,822,971,283, 158,070,099,152, 118,186,360,032, 114,115,557,038, 106,848,876,934, 105,426,373,205 and 102,204,560,959 on the same input. This is a verified Approx-SVP qualifier, NOT a certified minimum (no certified-minima proof for this input). SVP cutoff for this input is 30,402,078; the vector is in the Approx band only.
+- vector file: vectors/443-0/75930790150-12ba4ae57f1b2c6b.txt
 - vector:
 
 ```
-[4447 -14063 -6819 -1907 634 18250 6379 -4336 -747 -13056 6851 -7001 -8775 -22785 6074 -3271 24381 -15418 12044 -3766 258 -8682 16186 -4100 9779 6847 9705 19271 -5157 12684 -2539 -3361 1082 15870 10239 10757 15969 -19586 23667 7350 328 -4909 -8757 -10874 -10228 12220 15180 -22359 -1158 -8643 19654 -19892 589 812 22519 -6656 1066 -4863 5911 30470 3804 -30876 19872 15739 20977 -4867 -15728 8356 -31661 -2676 -20227 1009 -18442 9210 -10293 -7277 -2707 27377 -20688 -6980 -14414 14410 -19638 -11158 3783 -8725 -5781 -1772 24393 -22767 -8589 5559 -559 -13352 -11337 5612 -1533 12667 -11664 3717 3828 -14834 12051 -13655 -8655 1123 5726 -5229 -4691 4038 10570 13976 -12915 18355 9464 -20147 -21321 -9420 13600 -9188 14111 -2990 2026 -18244 -3520 10645 -20673 -7759 -24242 -10951 3903 -20853 -5174 779 11046 5904 -21209 20623 -19350 6233 -25713 -8009 -9947 -37843 -27907 15926 21125 -26466 6981 5995 -5458 17866 16156 22506 -5546 13855 -6140 22851 -2783 -8932 25435 21356 8685 -22721 4292 5910 4531 2626 14135 17974 -22099 -38040 7646 20104 -7251 -6294 -28322 4507 9345 -4381 17516 14912 18504 9449 34389 6052 -24707 942 -9625 -5679 -23898 -10463 21355 1528 2918 667 -8440 -8185 5793 -2050 24982 13917 -17565 -17694 30586 -9768 -6821 -12950 -17380 16531 6635 4742 -9448 5553 49 -35055 -1273 18300 6100 5503 8411 -7204 -801 11624 -11698 -21348 6139 2671 -4524 -1193 8413 -9110 -5358 -11092 -5711 31041 -17377 19382 -3858 -4052 -8784 7912 930 6558 -9919 -677 -5163 14058 12330 -5112 31199 17642 -12871 6320 6301 -12441 13925 -2397 -1929 5635 -9835 -7559 -18389 6392 14145 12481 -4295 4471 -7582 -7484 6019 6974 9021 -1707 -5058 -14900 4148 -34303 -321 -26316 -16934 31188 -8393 16741 14467 30063 8216 -5994 -15851 -21907 -5980 7926 6597 25890 -12896 -20025 -19635 4835 6158 17391 12174 5766 -3238 -40181 -4806 -17131 17448 13542 -23157 -22760 19150 21865 9675 5002 -20803 -7726 -11381 -17561 4204 2701 19650 8718 -20912 -9414 36444 3219 371 -10058 -17998 21954 3396 -7977 16766 -13911 -11513 5468 -3799 4066 42643 -2923 4613 2703 -1035 4913 -22881 -30927 -14433 -12709 -5161 61 20387 11950 6863 -4745 24512 3743 -11194 2472 -12260 11133 -1263 7730 13285 -7990 -34927 16694 15716 15983 -13166 6628 19563 -18905 8472 6643 -1242 17437 2763 -15658 -5702 -564 1826 15377 7771 -8774 21667 17018 -1170 -3021 972 4508 -25436 21441 -16716 -1928 -1576 -20026 -14863 -8960 -14388 8732 -7257 -1490 12612 -13710 -2194 665 12099 9918 13647 25753 16702 13656 3564 -6398 11141 11116 7541 15842 690 -2338 -7458 -6058 -21275 -5719 -2828 16674 4172 8955 -4186 -4083 6482 14293 15862 -8663 -38729 3369 4243 4202 -3643 -19205 -25118 3996]
+[-2313 17363 -3374 -10486 -11841 -7269 15742 3440 25071 -712 -5551 1198 -9471 -26934 -18136 -4605 19765 -17570 2845 16430 38406 1509 18750 32289 6830 19724 -23500 17516 -13189 -3996 -7708 -39228 24456 -7426 10110 12815 6531 -10216 -15209 3737 -15819 -5091 13164 16582 -18737 6628 18187 10505 18081 11730 1696 9944 5503 7469 -22377 -587 -4192 -3870 -2048 883 -13443 2295 -22687 3746 12473 13553 11630 -33515 -7101 1502 -6929 3732 -10156 -10004 9801 -13629 -34520 10792 12393 12667 1654 3709 1399 -15811 4279 -15901 5756 -2886 984 -16051 -2782 3509 19657 -14789 -3904 10275 18476 8335 6355 2489 -4216 -2362 -5353 4227 21554 -25836 5975 10206 -2832 10091 20736 -23793 9874 10179 -13243 -4298 1188 16884 1956 -14196 -26170 -10065 4048 12808 18772 2944 1928 -15777 -7553 -9809 11972 7334 4897 -22271 94 846 2572 12407 9752 15798 9203 -1800 16926 -1654 5293 -518 294 3153 7311 8160 -6556 -18393 -7058 -7515 14025 -19527 -772 1708 -3664 1047 12893 23154 10339 -8181 -5044 6194 -17802 5753 -13338 3326 -13054 -13892 -1068 7837 -9528 6785 -9159 11802 -300 -11330 4224 2040 18456 12226 21207 19152 33075 6685 -899 2073 23832 -1001 8669 4370 -6266 -11871 -25423 -5450 -10533 985 12224 -6029 -5147 -9585 -8774 5847 6169 -1912 -5668 2882 -5823 2479 3874 9836 -27671 -3865 34342 -14666 7704 -11655 10605 -19471 13806 -4955 -16956 3274 13312 8282 19367 -15865 5194 -14600 -12392 -2435 16272 7884 -2648 10545 -31175 14229 -4057 20202 -5321 5957 -28191 -12044 -18154 -11873 19592 530 5973 6077 -269 1836 -139 -16922 -4812 -4151 -13673 -3998 -9388 -11514 23043 -2743 -17509 17239 12699 -18420 1363 -5377 17023 11563 13486 26998 -34517 20845 -14211 6315 16981 26904 -6243 -12011 18690 -21913 -13815 -32040 15507 -11263 33623 -14339 2323 1094 -16761 8391 10668 -6803 24989 -2158 -13854 4778 4298 -15918 8 -6613 8402 -3733 -13964 20705 -11717 2094 8641 10109 18985 -14075 13931 2683 -12411 4717 -6150 -8508 -10946 -1655 -61 23452 7575 -12703 -9730 -3170 13106 13658 -19193 -18160 1124 11541 -25901 -11365 17209 -4796 -3285 977 8438 218 -3197 1361 -10169 28154 16326 -5253 25637 -13738 1692 8556 29190 -4833 -2629 7864 -9838 6097 -11416 7092 -8394 166 -13904 -4576 2912 7033 -4510 11411 406 677 -21906 -5174 11049 12462 -8865 2868 -10755 19277 21079 -25539 952 -9840 -6975 -3544 10190 -18892 -6670 -8227 -10126 3147 3372 3729 3869 -10797 -8123 17471 4320 11869 686 13559 -7703 6620 -2119 -5865 -9618 -4150 16968 -19254 -3676 -27017 13033 -20390 -1187 -6410 -33006 2604 7959 4534 -2530 -1921 -8212 -7189 16280 -7209 3654 -13970 -7825 7895 4247 -22412 -13289 -4125 -4068 17514 1227 -13663 -6707 -11852 -7011 -9681 -15098 13681]
 ```
 
 - submission comment:
 
 ```
-Hooiwagen exact HNF carry, projected tours and signed physical readout. Squared norm 89571158419. Hooiwagen repository https://github.com/sashakolpakov/hooiwagen
+Hooiwagen exact HNF carry, projected tours and signed physical readout. Squared norm 75930790150. Hooiwagen repository https://github.com/sashakolpakov/hooiwagen
 ```
 
 ## Submittable now (download/posted dimensions)
@@ -39,7 +39,7 @@ Cold tightened searches (cap = HexStellar posted q − 1) found words below Bray
 
 ### Approx-SVP rank 348 index 349 seed 0 — q=47592810900 (norm 218158), beats HexStellar 94071391935
 
-- entry_id: aeecb3b64efd1d48939e8e972fce95a08eddf89f447b3cd9a7426f222d2fca78
+- entry_id: 4e72048fb05214d79a3a695ef4230936bb77db712a89411eca03b53288e62766
 - vector file: vectors/349-0/47592810900-18eac8b8d6f913f9.txt
 - vector:
 
@@ -49,7 +49,7 @@ Cold tightened searches (cap = HexStellar posted q − 1) found words below Bray
 
 ### Approx-SVP rank 344 index 519 seed 0 — q=40895201578 (norm 202226), beats HexStellar 73590169488
 
-- entry_id: aeecb3b64efd1d48939e8e972fce95a08eddf89f447b3cd9a7426f222d2fca78
+- entry_id: 4e72048fb05214d79a3a695ef4230936bb77db712a89411eca03b53288e62766
 - vector file: vectors/519-0/40895201578-18c6311498130137.txt
 - vector:
 
@@ -59,7 +59,7 @@ Cold tightened searches (cap = HexStellar posted q − 1) found words below Bray
 
 ### Approx-SVP rank 342 index 361 seed 0 — q=40345066551 (norm 200861), beats HexStellar 76219862566
 
-- entry_id: aeecb3b64efd1d48939e8e972fce95a08eddf89f447b3cd9a7426f222d2fca78
+- entry_id: 4e72048fb05214d79a3a695ef4230936bb77db712a89411eca03b53288e62766
 - vector file: vectors/361-0/40345066551-b8ca2eacc9fb3a28.txt
 - vector:
 
@@ -69,7 +69,7 @@ Cold tightened searches (cap = HexStellar posted q − 1) found words below Bray
 
 ### Approx-SVP rank 366 index 367 seed 0 — q=105118738076 (norm 324220), beats HexStellar 130162432112
 
-- entry_id: aeecb3b64efd1d48939e8e972fce95a08eddf89f447b3cd9a7426f222d2fca78
+- entry_id: 4e72048fb05214d79a3a695ef4230936bb77db712a89411eca03b53288e62766
 - vector file: vectors/367-0/105118738076-f602a545d06abfc8.txt
 - vector:
 
@@ -79,7 +79,7 @@ Cold tightened searches (cap = HexStellar posted q − 1) found words below Bray
 
 ### Approx-SVP rank 368 index 705 seed 0 — q=114294036355 (norm 338074), beats HexStellar 129621053237
 
-- entry_id: aeecb3b64efd1d48939e8e972fce95a08eddf89f447b3cd9a7426f222d2fca78
+- entry_id: 4e72048fb05214d79a3a695ef4230936bb77db712a89411eca03b53288e62766
 - vector file: vectors/705-0/114294036355-a2ddb8cc6a0b01fd.txt
 - vector:
 
@@ -94,7 +94,7 @@ beat2 Approx-tightened continuations from cold terminals; each verified, ingeste
 
 ### Approx-SVP rank 380 index 573 seed 0 — q=117075180519 (norm 342163), beats HexStellar 141452129963
 
-- entry_id: aeecb3b64efd1d48939e8e972fce95a08eddf89f447b3cd9a7426f222d2fca78
+- entry_id: 4e72048fb05214d79a3a695ef4230936bb77db712a89411eca03b53288e62766
 - vector file: vectors/573-0/117075180519-9fbcb26332d27365.txt
 - vector:
 
@@ -104,7 +104,7 @@ beat2 Approx-tightened continuations from cold terminals; each verified, ingeste
 
 ### Approx-SVP rank 378 index 379 seed 0 — q=103988654906 (norm 322473), beats HexStellar 147837006670
 
-- entry_id: aeecb3b64efd1d48939e8e972fce95a08eddf89f447b3cd9a7426f222d2fca78
+- entry_id: 4e72048fb05214d79a3a695ef4230936bb77db712a89411eca03b53288e62766
 - vector file: vectors/379-0/103988654906-d6b3eb5d6fd58fb2.txt
 - vector:
 
@@ -114,7 +114,7 @@ beat2 Approx-tightened continuations from cold terminals; each verified, ingeste
 
 ### Approx-SVP rank 382 index 383 seed 0 — q=122526791190 (norm 350038), beats HexStellar 152371048730
 
-- entry_id: aeecb3b64efd1d48939e8e972fce95a08eddf89f447b3cd9a7426f222d2fca78
+- entry_id: 4e72048fb05214d79a3a695ef4230936bb77db712a89411eca03b53288e62766
 - vector file: vectors/383-0/122526791190-4a0bd7c2dc09984d.txt
 - vector:
 
@@ -124,7 +124,7 @@ beat2 Approx-tightened continuations from cold terminals; each verified, ingeste
 
 ### Approx-SVP rank 384 index 485 seed 0 — q=128413513111 (norm 358348), beats HexStellar 146522019979
 
-- entry_id: aeecb3b64efd1d48939e8e972fce95a08eddf89f447b3cd9a7426f222d2fca78
+- entry_id: 4e72048fb05214d79a3a695ef4230936bb77db712a89411eca03b53288e62766
 - vector file: vectors/485-0/128413513111-62c0831f465d69ea.txt
 - vector:
 
@@ -138,7 +138,7 @@ beat2 Approx-tightened continuations from cold terminals; each verified, ingeste
 
 ### Approx-SVP rank 380 index 573 seed 0 — q=100662016655 (norm 317273), beats HexStellar 141452129963
 
-- entry_id: aeecb3b64efd1d48939e8e972fce95a08eddf89f447b3cd9a7426f222d2fca78
+- entry_id: 4e72048fb05214d79a3a695ef4230936bb77db712a89411eca03b53288e62766
 - vector file: vectors/573-0/100662016655-18b6a3bacd8a1703.txt
 - vector:
 
@@ -148,7 +148,7 @@ beat2 Approx-tightened continuations from cold terminals; each verified, ingeste
 
 ### Approx-SVP rank 378 index 379 seed 0 — q=78608464828 (norm 280372), beats HexStellar 147837006670
 
-- entry_id: aeecb3b64efd1d48939e8e972fce95a08eddf89f447b3cd9a7426f222d2fca78
+- entry_id: 4e72048fb05214d79a3a695ef4230936bb77db712a89411eca03b53288e62766
 - vector file: vectors/379-0/78608464828-db5867bdac3b25c6.txt
 - vector:
 
@@ -158,7 +158,7 @@ beat2 Approx-tightened continuations from cold terminals; each verified, ingeste
 
 ### Approx-SVP rank 382 index 383 seed 0 — q=106541534897 (norm 326407), beats HexStellar 152371048730
 
-- entry_id: aeecb3b64efd1d48939e8e972fce95a08eddf89f447b3cd9a7426f222d2fca78
+- entry_id: 4e72048fb05214d79a3a695ef4230936bb77db712a89411eca03b53288e62766
 - vector file: vectors/383-0/106541534897-3bf9b84e5a6ce86f.txt
 - vector:
 
@@ -168,7 +168,7 @@ beat2 Approx-tightened continuations from cold terminals; each verified, ingeste
 
 ### Approx-SVP rank 384 index 485 seed 0 — q=105645279913 (norm 325031), beats HexStellar 146522019979
 
-- entry_id: aeecb3b64efd1d48939e8e972fce95a08eddf89f447b3cd9a7426f222d2fca78
+- entry_id: 4e72048fb05214d79a3a695ef4230936bb77db712a89411eca03b53288e62766
 - vector file: vectors/485-0/105645279913-66df6e7a8995798b.txt
 - vector:
 
@@ -182,7 +182,7 @@ beat2 Approx-tightened continuations from cold terminals; each verified, ingeste
 
 ### Approx-SVP rank 380 index 573 seed 0 — q=79592855963 (norm 282122), beats HexStellar 141452129963
 
-- entry_id: aeecb3b64efd1d48939e8e972fce95a08eddf89f447b3cd9a7426f222d2fca78
+- entry_id: 4e72048fb05214d79a3a695ef4230936bb77db712a89411eca03b53288e62766
 - vector file: vectors/573-0/79592855963-384bcecfd5b2b328.txt
 - vector:
 
@@ -192,7 +192,7 @@ beat2 Approx-tightened continuations from cold terminals; each verified, ingeste
 
 ### Approx-SVP rank 382 index 383 seed 0 — q=87147986275 (norm 295208), beats HexStellar 152371048730
 
-- entry_id: aeecb3b64efd1d48939e8e972fce95a08eddf89f447b3cd9a7426f222d2fca78
+- entry_id: 4e72048fb05214d79a3a695ef4230936bb77db712a89411eca03b53288e62766
 - vector file: vectors/383-0/87147986275-0ab92086fa1ade31.txt
 - vector:
 
@@ -206,7 +206,7 @@ beat2 Approx-tightened continuations from cold terminals; each verified, ingeste
 
 ### Approx-SVP rank 380 index 573 seed 0 — q=69259386745 (norm 263172), beats HexStellar 141452129963
 
-- entry_id: aeecb3b64efd1d48939e8e972fce95a08eddf89f447b3cd9a7426f222d2fca78
+- entry_id: 4e72048fb05214d79a3a695ef4230936bb77db712a89411eca03b53288e62766
 - vector file: vectors/573-0/69259386745-e06441c0384c1635.txt
 - vector:
 
@@ -216,7 +216,7 @@ beat2 Approx-tightened continuations from cold terminals; each verified, ingeste
 
 ### Approx-SVP rank 378 index 379 seed 0 — q=67522597108 (norm 259851), beats HexStellar 147837006670
 
-- entry_id: aeecb3b64efd1d48939e8e972fce95a08eddf89f447b3cd9a7426f222d2fca78
+- entry_id: 4e72048fb05214d79a3a695ef4230936bb77db712a89411eca03b53288e62766
 - vector file: vectors/379-0/67522597108-86278a510b907f67.txt
 - vector:
 
@@ -226,7 +226,7 @@ beat2 Approx-tightened continuations from cold terminals; each verified, ingeste
 
 ### Approx-SVP rank 382 index 383 seed 0 — q=79476425597 (norm 281916), beats HexStellar 152371048730
 
-- entry_id: aeecb3b64efd1d48939e8e972fce95a08eddf89f447b3cd9a7426f222d2fca78
+- entry_id: 4e72048fb05214d79a3a695ef4230936bb77db712a89411eca03b53288e62766
 - vector file: vectors/383-0/79476425597-77f3f7371972f250.txt
 - vector:
 
@@ -236,7 +236,7 @@ beat2 Approx-tightened continuations from cold terminals; each verified, ingeste
 
 ### Approx-SVP rank 384 index 485 seed 0 — q=87346246516 (norm 295544), beats HexStellar 146522019979
 
-- entry_id: aeecb3b64efd1d48939e8e972fce95a08eddf89f447b3cd9a7426f222d2fca78
+- entry_id: 4e72048fb05214d79a3a695ef4230936bb77db712a89411eca03b53288e62766
 - vector file: vectors/485-0/87346246516-49c75ff267c69381.txt
 - vector:
 
@@ -251,7 +251,7 @@ beat2 Approx-tightened continuations from cold terminals; each verified, ingeste
 
 ### Approx-SVP rank 380 index 573 seed 0 — q=62807990454 (norm 250615), beats HexStellar 141452129963
 
-- entry_id: aeecb3b64efd1d48939e8e972fce95a08eddf89f447b3cd9a7426f222d2fca78
+- entry_id: 4e72048fb05214d79a3a695ef4230936bb77db712a89411eca03b53288e62766
 - vector file: vectors/573-0/62807990454-755e94b20e54a9be.txt
 - vector:
 
@@ -261,7 +261,7 @@ beat2 Approx-tightened continuations from cold terminals; each verified, ingeste
 
 ### Approx-SVP rank 378 index 379 seed 0 — q=62317452034 (norm 249635), beats HexStellar 147837006670
 
-- entry_id: aeecb3b64efd1d48939e8e972fce95a08eddf89f447b3cd9a7426f222d2fca78
+- entry_id: 4e72048fb05214d79a3a695ef4230936bb77db712a89411eca03b53288e62766
 - vector file: vectors/379-0/62317452034-3c808daac006b733.txt
 - vector:
 
@@ -271,7 +271,7 @@ beat2 Approx-tightened continuations from cold terminals; each verified, ingeste
 
 ### Approx-SVP rank 384 index 485 seed 0 — q=83045894175 (norm 288177), beats HexStellar 146522019979
 
-- entry_id: aeecb3b64efd1d48939e8e972fce95a08eddf89f447b3cd9a7426f222d2fca78
+- entry_id: 4e72048fb05214d79a3a695ef4230936bb77db712a89411eca03b53288e62766
 - vector file: vectors/485-0/83045894175-c6afbed6a79bdc64.txt
 - vector:
 
@@ -285,7 +285,7 @@ beat2 Approx-tightened continuations from cold terminals; each verified, ingeste
 
 ### Approx-SVP rank 378 index 379 seed 0 — q=54713919486 (norm 233910), beats HexStellar 147837006670
 
-- entry_id: fdfc9e2bf370b17cc47880fe4cf90464a8ab5fadfb210a734d2aa44ff6006c42
+- entry_id: 4e72048fb05214d79a3a695ef4230936bb77db712a89411eca03b53288e62766
 - vector file: vectors/379-0/54713919486-b6257ecd7c374d24.txt
 - vector:
 
@@ -295,7 +295,7 @@ beat2 Approx-tightened continuations from cold terminals; each verified, ingeste
 
 ### Approx-SVP rank 384 index 485 seed 0 — q=75215514321 (norm 274254), beats HexStellar 146522019979
 
-- entry_id: 3061b02591bae66ca048c4b5a84d461b7ce1d1307a8bd411949d28146ee8563c
+- entry_id: 4e72048fb05214d79a3a695ef4230936bb77db712a89411eca03b53288e62766
 - vector file: vectors/485-0/75215514321-1ceefd40c390c5a5.txt
 - vector:
 
@@ -308,7 +308,7 @@ beat2 Approx-tightened continuations from cold terminals; each verified, ingeste
 
 ### Approx-SVP rank 382 index 383 seed 0 — q=69075178286 (norm 262822), beats HexStellar 152371048730
 
-- entry_id: f5a4b26abe3c07ab400b54dc9fbd531ae5d24bf5bb133f50f2da5feefe49e2e2
+- entry_id: 4e72048fb05214d79a3a695ef4230936bb77db712a89411eca03b53288e62766
 - vector file: vectors/383-0/69075178286-71c4e2ed2c920363.txt
 - vector:
 
@@ -321,7 +321,7 @@ beat2 Approx-tightened continuations from cold terminals; each verified, ingeste
 
 ### Approx-SVP rank 382 index 383 seed 0 — q=59952129312 (norm 244851), beats HexStellar 152371048730
 
-- entry_id: b8fc3d042fbe6cf4617c1849e4ced5a4cff7e73e2b40854b84af3736976dc5b2
+- entry_id: 4e72048fb05214d79a3a695ef4230936bb77db712a89411eca03b53288e62766
 - vector file: vectors/383-0/59952129312-4de5a7e4ecd02de4.txt
 - vector:
 
@@ -335,7 +335,7 @@ beat2 Approx-tightened continuations from cold terminals; each verified, ingeste
 
 ### Approx-SVP rank 378 index 379 seed 0 — q=50686918614 (norm 225138), beats HexStellar 147837006670
 
-- entry_id: 522ebf72eba62be21c041624045f95012de8c5479c090dd628954e3bd8b834e6
+- entry_id: 4e72048fb05214d79a3a695ef4230936bb77db712a89411eca03b53288e62766
 - vector file: vectors/379-0/50686918614-90ea672de534bbcd.txt
 - vector:
 
@@ -345,7 +345,7 @@ beat2 Approx-tightened continuations from cold terminals; each verified, ingeste
 
 ### Approx-SVP rank 384 index 485 seed 0 — q=63039216535 (norm 251076), beats HexStellar 146522019979
 
-- entry_id: 9e7bddca5dd4dad03435247328d1de783663daab241d7891014e6037c4bc8072
+- entry_id: 4e72048fb05214d79a3a695ef4230936bb77db712a89411eca03b53288e62766
 - vector file: vectors/485-0/63039216535-36eb18f04ddd19f5.txt
 - vector:
 
@@ -358,7 +358,7 @@ beat2 Approx-tightened continuations from cold terminals; each verified, ingeste
 
 ### Approx-SVP rank 380 index 573 seed 0 — q=38288052667 (norm 195673), beats HexStellar 141452129963
 
-- entry_id: a907c372ca859261b75ad3d44d47274dfee8b369fc425939b7c085bfcb055eac
+- entry_id: 4e72048fb05214d79a3a695ef4230936bb77db712a89411eca03b53288e62766
 - vector file: vectors/573-0/38288052667-86b7d5122bfb52b5.txt
 - vector:
 
@@ -372,7 +372,7 @@ beat2 Approx-tightened continuations from cold terminals; each verified, ingeste
 
 ### Approx-SVP rank 380 index 573 seed 0 — q=36346725762 (norm 190648), beats HexStellar 141452129963
 
-- entry_id: 93f68fbb30c437a374492472bcc9b538d5ae371107f1d23c7481aedcdf132d2b
+- entry_id: 4e72048fb05214d79a3a695ef4230936bb77db712a89411eca03b53288e62766
 - vector file: vectors/573-0/36346725762-6d68077b96d97d0e.txt
 - vector:
 
@@ -382,7 +382,7 @@ beat2 Approx-tightened continuations from cold terminals; each verified, ingeste
 
 ### Approx-SVP rank 378 index 379 seed 0 — q=50602231869 (norm 224949), beats HexStellar 147837006670
 
-- entry_id: c6923e1236deaeaa217883a8b94f4e82924ed568389d260c810ccc9b2aadb242
+- entry_id: 4e72048fb05214d79a3a695ef4230936bb77db712a89411eca03b53288e62766
 - vector file: vectors/379-0/50602231869-20c860589aa6f719.txt
 - vector:
 
@@ -392,7 +392,7 @@ beat2 Approx-tightened continuations from cold terminals; each verified, ingeste
 
 ### Approx-SVP rank 384 index 485 seed 0 — q=58522737572 (norm 241915), beats HexStellar 146522019979
 
-- entry_id: 4ca2c3a97fa7f93795da69bded11326feefc04f5c812103457991e96a91691a2
+- entry_id: 4e72048fb05214d79a3a695ef4230936bb77db712a89411eca03b53288e62766
 - vector file: vectors/485-0/58522737572-3f2ff0837194a794.txt
 - vector:
 
@@ -406,7 +406,7 @@ beat2 Approx-tightened continuations from cold terminals; each verified, ingeste
 
 ### Approx-SVP rank 378 index 379 seed 0 — q=49105814462 (norm 221598), beats HexStellar 147837006670
 
-- entry_id: 0471a693fc45fffe3eacf8a36ea964db807900abc1ab3c3939d70d7966dddba1
+- entry_id: 4e72048fb05214d79a3a695ef4230936bb77db712a89411eca03b53288e62766
 - vector file: vectors/379-0/49105814462-9e0dd23caef0beca.txt
 - vector:
 
@@ -416,7 +416,7 @@ beat2 Approx-tightened continuations from cold terminals; each verified, ingeste
 
 ### Approx-SVP rank 384 index 485 seed 0 — q=55616498764 (norm 235832), beats HexStellar 146522019979
 
-- entry_id: bd31a5b4ec3a0d011fb70d85f5ee56785e192205573c7f7c0796e9edb011c6f6
+- entry_id: 4e72048fb05214d79a3a695ef4230936bb77db712a89411eca03b53288e62766
 - vector file: vectors/485-0/55616498764-988914eeec413bd0.txt
 - vector:
 
@@ -430,7 +430,7 @@ beat2 Approx-tightened continuations from cold terminals; each verified, ingeste
 
 ### Approx-SVP rank 378 index 379 seed 0 — q=46529044370 (norm 215706), beats HexStellar 147837006670
 
-- entry_id: c8ff27f63c6cd9c53e892cc3c771209eb929c15ad9924be2611d05f482f670eb
+- entry_id: 4e72048fb05214d79a3a695ef4230936bb77db712a89411eca03b53288e62766
 - vector file: vectors/379-0/46529044370-6b5fdd0f9202530d.txt
 - vector:
 
@@ -440,7 +440,7 @@ beat2 Approx-tightened continuations from cold terminals; each verified, ingeste
 
 ### Approx-SVP rank 384 index 485 seed 0 — q=54692205964 (norm 233864), beats HexStellar 146522019979
 
-- entry_id: 647bd50d832d818799f146584d9acccb2be864d0c23cc8a78a0f2effe87c5c6d
+- entry_id: 4e72048fb05214d79a3a695ef4230936bb77db712a89411eca03b53288e62766
 - vector file: vectors/485-0/54692205964-9280390b960280be.txt
 - vector:
 
@@ -453,7 +453,7 @@ beat2 Approx-tightened continuations from cold terminals; each verified, ingeste
 
 ### Approx-SVP rank 384 index 485 seed 0 — q=53457252785 (norm 231208), beats HexStellar 146522019979
 
-- entry_id: 9bd3c2319ba3127fb7f054277bdd4c2e742ff4ee4f4c8fe2996bad223fe36781
+- entry_id: 4e72048fb05214d79a3a695ef4230936bb77db712a89411eca03b53288e62766
 - vector file: vectors/485-0/53457252785-8c0483b8b664d910.txt
 - vector:
 
@@ -466,7 +466,7 @@ beat2 Approx-tightened continuations from cold terminals; each verified, ingeste
 
 ### Approx-SVP rank 380 index 573 seed 0 — q=26811662264 (norm 163743), beats HexStellar 141452129963
 
-- entry_id: 386db49abbd28767a321a6ccec618773b81b83dafcb0d3ef2b9bfb30937fd6b6
+- entry_id: 4e72048fb05214d79a3a695ef4230936bb77db712a89411eca03b53288e62766
 - vector file: vectors/573-0/26811662264-5c61be3c49034ff4.txt
 - vector:
 
