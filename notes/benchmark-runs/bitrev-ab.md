@@ -76,3 +76,11 @@ Valid-step fiber row-order tests (24 Dec 2026, rank-150 frame, BKZ-40 capped 120
 nat 38,322,244; e=2 (deg-75) 38,523,358; e=5 (deg-30) 43,854,452;
 e=15 (deg-10) 36,847,465. Gains/losses within ordering noise at capped
 tours; e=15 −3.9% ≈ invalid-step e=13 −4.9%. Not adopted.
+
+BKZ-50 flush failures (24 Dec 2026): progressive BK50 stages at ranks
+150 (2400 s cap), 162 (2400 s cap) and 442 BK40-at-3600 s all failed
+with 0-byte output (single block enumeration subproblem exceeds cap
+granularity; fplll checks time only between tours). BK40 flushes at
+caps >=1200 s. Treat BK50 as unavailable on this host class without
+strategy-file pruning (fpylll DEFAULT_STRATEGY via BKZ.reduction
+without MAX_TIME, single call, external timeout risk accepted).
