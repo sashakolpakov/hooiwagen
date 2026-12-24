@@ -51,17 +51,41 @@ def shortest_rows(rows, k=5):
     return sorted(sum(x * x for x in r) for r in rows)[:k]
 
 
+def fiber_perm(n, e):
+    """Order coordinates by tower fiber: index i -> (i mod e, i // e).
+
+    Fiber u = {u, u+e, u+2e, ...} is one subfield coefficient block for
+    E = Q(zeta^e). Returns (perm, inv) with permuted[j] = orig[perm[j]].
+    """
+    perm = sorted(range(n), key=lambda i: (i % e, i // e))
+    inv = [0] * n
+    for j, p in enumerate(perm):
+        inv[p] = j
+    return perm, inv
+
+
+def apply_perm(rows, perm):
+    return [[row[p] for p in perm] for row in rows]
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("frame", type=Path)
     parser.add_argument("out", type=Path)
     parser.add_argument("--blocks", type=int, nargs="+", default=[30, 40])
     parser.add_argument("--max-seconds-per-stage", type=float, default=1800.0)
+    parser.add_argument("--fiber-e", type=int, default=0,
+                        help="tower fiber grouping index e (0 = natural order)")
     args = parser.parse_args()
     args.out.mkdir(parents=True, exist_ok=True)
     rows = read_frame(args.frame)
-    report = {"input": str(args.frame), "rank": len(rows),
+    report = {"input": str(args.frame), "rank": len(rows), "fiber_e": args.fiber_e,
               "initial_shortest_rows": shortest_rows(rows), "stages": []}
+    if args.fiber_e:
+        perm, inv = fiber_perm(len(rows), args.fiber_e)
+        rows = apply_perm(rows, perm)
+    else:
+        perm = inv = None
     write_frame(rows, args.out / "frame-input.basis")
     for beta in args.blocks:
         bracket_in = args.out / f"in-bk{beta}.txt"
@@ -85,7 +109,7 @@ def main():
             break
         rows = read_bracket(bracket_out)
         fname = f"frame-bk{beta}.basis"
-        write_frame(rows, args.out / fname)
+        write_frame(apply_perm(rows, inv) if perm else rows, args.out / fname)
         stage = {"block_size": beta, "capped": capped, "wall_seconds": round(wall, 1),
                  "file": fname, "shortest_rows": shortest_rows(rows), "diagnostic": err[:200]}
         report["stages"].append(stage)
