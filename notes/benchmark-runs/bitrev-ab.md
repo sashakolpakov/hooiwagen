@@ -71,3 +71,8 @@ Inconclusive: capped partial tours dominate the signal; e=13 gain
 cannot be a tower effect (13 does not divide 150) and is within
 ordering noise. Not adopted. Retest only with completed tours and
 valid e | n (e.g. e=15, deg-10 subfield of 151) if pursued.
+
+Valid-step fiber row-order tests (24 Dec 2026, rank-150 frame, BKZ-40 capped 1200 s):
+nat 38,322,244; e=2 (deg-75) 38,523,358; e=5 (deg-30) 43,854,452;
+e=15 (deg-10) 36,847,465. Gains/losses within ordering noise at capped
+tours; e=15 −3.9% ≈ invalid-step e=13 −4.9%. Not adopted.
