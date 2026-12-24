@@ -49,3 +49,25 @@ vac3-444 (bitrev, width 78, from bitrev width-66 terminal):
 Caveat: single-input A/B at one schedule; wall times under shared-host
 load vary. Adopted as a try-both arm (run both orders from a terminal
 frame when time permits), not as a default replacement.
+
+## Fiber-aligned BKZ row ordering (24 Dec 2026)
+
+`progressive_bkz.py --fiber-e E` orders basis rows by dominant tower
+fiber (squared mass on coordinates ≡ u mod E). Coordinate permutation
+alone is a Gram-invariant no-op for BKZ (measured: byte-identical
+outputs at 442 and 150 under capped BKZ-30/40) — row order is the
+only ordering BKZ sees.
+
+Rank-150 frame (svp150 width-54 terminal, init shortest row
+56,045,362), BKZ-40 capped 1200 s:
+
+| Arm | Shortest row after |
+|---|---:|
+| natural order | 38,322,244 |
+| fiber e=2 (deg-75 subfield) | 38,523,358 (+0.5%, worse) |
+| fiber e=13 (not a subfield step: 13∤150) | 36,450,175 (−4.9%) |
+
+Inconclusive: capped partial tours dominate the signal; e=13 gain
+cannot be a tower effect (13 does not divide 150) and is within
+ordering noise. Not adopted. Retest only with completed tours and
+valid e | n (e.g. e=15, deg-10 subfield of 151) if pursued.
