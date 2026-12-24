@@ -121,3 +121,47 @@ cap-truncated partials). vac11 tests the BKZ-40 frame as a search
 frame. `progressive_bkz.py` (fplll CLI per stage; fpylll MAX_TIME
 aborts via cysignals in 0.6.4) automates escalating block sizes with
 per-stage frames and honest capped flags.
+
+## Reconciliation with classical BKZ theory (24 Dec 2026)
+
+Classical statement: BKZ-β run *to convergence* (all tours, GSO
+updated) returns a basis with `‖b₁‖ ≤ δ_β^{2(n−1)} det^{1/n}`
+(worst-case Hermite bound), and on random-like lattices the
+first vector heuristically satisfies
+`‖b₁‖ ≈ δ_β^n det^{1/n}` with empirical
+`δ₂₀≈1.0128, δ₄₀≈1.0103, δ₅₀≈1.010` — literature δ values are
+for the *heuristic* scaling `δ^n`; mixing the two scalings is the
+usual source of factor-2 confusion. Our measurements, in heuristic
+scaling `δ_eff = (‖row‖/det^{1/n})^{1/n}`:
+
+| Frame | shortest row norm | δ_eff |
+|---|---:|---:|
+| vac9 tour-3 (observer tours) | 684,993 | 1.0148 |
+| BKZ-40 completed tours (5200 s) | 413,424 (q=170,912,203,853) | 1.0137 |
+| vac11 best-approx (observer on BKZ-40 frame) | 343,782 donor word itself | — |
+
+BKZ-40 completed sits at δ_eff 1.0137, still above the heuristic
+δ₄₀≈1.0103 — because (a) tours were time-capped flushes, not full
+convergence (auto-abort may also stop early), and (b) `det^{1/n}`
+scaling assumes the first basis vector after full reduction, while
+we measure the shortest *row*. Observer windows are heuristic
+block enumeration (pruned, cap-bounded) — like BKZ blocks without
+the convergence guarantee, which is why tour checkpoints sometimes
+beat capped BKZ frames and sometimes don't.
+
+Reconciled protocol (now the default chain):
+1. Observer tours to a checkpoint (cheap, cap-pruned enumeration).
+2. Progressive BKZ with *completed* tours per block size
+   (`progressive_bkz.py`, caps ≥3600 s/stage, capped flag reported);
+   adopt frame only if shortest row beats input frame.
+3. Tightened observer search from the best frame (cap = incumbent−1).
+4. Repeat 2–3 with β escalating (40→50→…) while gains persist.
+
+Predicted next data point: completed BKZ-50 on vac11 best-approx
+frame (`/tmp/bkzprog50-442`, launched 24 Dec, blocks 40/50 @3600 s).
+Heuristic δ₅₀≈1.0105 predicts shortest row norm ≈1.0105⁴⁴²·1024
+≈104,000 (`q≈1.1·10¹⁰`) *if* tours converge — a 10× improvement
+over the current best row. If instead it lands near 170B again,
+the cap/convergence explanation is wrong and block enumeration
+cost at β=50 on this host is the binding constraint. Either outcome
+is recorded; neither is assumed.
