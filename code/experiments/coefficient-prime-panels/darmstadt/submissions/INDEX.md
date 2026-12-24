@@ -2,7 +2,7 @@
 
 [End-to-end Hooiwagen queue](Darmstadt-Review.zip) · [Historical method comparisons](HOOIWAGEN-ENTRIES.csv) · [Whole-list assessment](WHOLE-LIST.md) · [Every posting](ALL-POSTINGS.csv) · [Vacancies and replacements](HALL-DIMENSIONS.csv)
 
-29407 distinct signed vectors on 2337 organizer inputs. 12192 public organizer posting observations across 25 archived snapshots. 173 manual submission status events recorded.
+29409 distinct signed vectors on 2337 organizer inputs. 12192 public organizer posting observations across 25 archived snapshots. 175 manual submission status events recorded.
 
 ## End-to-end Hooiwagen Approx-SVP package
 
@@ -23004,9 +23004,9 @@ The shortest archived vector can be a credited reference or an above-cutoff rese
 | 368 | 1410 | 0 | 3 | [1,204,087,104,479](vectors/1410-0/1204087104479-c6b9452ab587d3b8.txt) | — |
 | 372 | 373 | 0 | 4 | [45,624,563,638](vectors/373-0/45624563638-fc3ad236d77ba35c.txt) | — |
 | 372 | 746 | 0 | 3 | [825,896,220,010](vectors/746-0/825896220010-3ed7d2e570acca94.txt) | — |
-| 378 | 379 | 0 | 14 | [33,167,592,891](vectors/379-0/33167592891-22fb50e6e328d3d0.txt) | [33,167,592,891](vectors/379-0/33167592891-22fb50e6e328d3d0.txt) |
+| 378 | 379 | 0 | 15 | [30,527,642,437](vectors/379-0/30527642437-1de03d1e21b7ce19.txt) | [30,527,642,437](vectors/379-0/30527642437-1de03d1e21b7ce19.txt) |
 | 378 | 758 | 0 | 2 | [821,934,222,103](vectors/758-0/821934222103-d5576de82d8d9e99.txt) | — |
-| 380 | 573 | 0 | 11 | [22,785,204,341](vectors/573-0/22785204341-98ad5645b387913d.txt) | [22,785,204,341](vectors/573-0/22785204341-98ad5645b387913d.txt) |
+| 380 | 573 | 0 | 12 | [21,882,868,529](vectors/573-0/21882868529-3e9bd6f5a4ff718b.txt) | [21,882,868,529](vectors/573-0/21882868529-3e9bd6f5a4ff718b.txt) |
 | 380 | 764 | 0 | 1 | [34,146,921,281,192](vectors/764-0/34146921281192-d29a9698be66c4e8.txt) | — |
 | 380 | 1146 | 0 | 2 | [797,515,141,906](vectors/1146-0/797515141906-baa9f6dc4a0c5c8e.txt) | — |
 | 382 | 383 | 0 | 8 | [59,952,129,312](vectors/383-0/59952129312-4de5a7e4ecd02de4.txt) | [59,952,129,312](vectors/383-0/59952129312-4de5a7e4ecd02de4.txt) |
