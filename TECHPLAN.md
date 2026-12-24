@@ -192,6 +192,22 @@ Baselines recorded before any S10–S14 adoption:
 
 Root/hull closure measurements behind S10–S12's premise (tower structure exists in coordinates but not in the quotient) are in `notes/benchmark-runs/root-hull-check-2026-12-22.tsv`: geometric HNF and `r ≥ 2^1498` on all 47 held inputs, hull 0 except dyadic 512.
 
+### Watchlist: Construction-A small-modulus instances (added 24 Dec 2026)
+
+From the code-lattices examples: lattices with `qZ^k ⊆ Λ ⊆ Z^k`, index a
+power of the modulus. Ordered by difficulty (start with the first):
+
+1. `q=3329` (13·2^8+1) — smallest modulus; code-lattice cube/hull methods
+   are feasible here. Not in the current held inputs (no idx=3329 rows).
+2. `q=12289` (3·2^12+1) at `d∈{512,1024}` — dyadic-adjacent dimensions;
+   watch only until the 512 dyadic chain produces a qualifier.
+3. `q=8380417` (2^23−2^13+1) — huge index `q^k`; last resort.
+
+None are in `entries.sqlite3` as inputs (checked 24 Dec). Revisit after
+the 442/444/512 chains in S13/S14 produce their next qualifiers; the
+3329 instance is the entry point if pursued (small p makes hull
+enumeration and Construction-A readout practical, unlike q0-scale moduli).
+
 ## Next decision
 
 Measure how frequently administrative requests arrive in groups before introducing a persistent worker. For T05 and T06, measure where a refresh spends CPU. Any incremental implementation needs comparison with a full rebuild after additions, revisions and removals, rollback tests for failed writes and explicit cache invalidation tests when dependencies or validation rules change.
