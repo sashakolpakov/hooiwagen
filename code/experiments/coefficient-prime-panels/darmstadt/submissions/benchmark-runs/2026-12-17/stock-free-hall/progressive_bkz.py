@@ -51,21 +51,25 @@ def shortest_rows(rows, k=5):
     return sorted(sum(x * x for x in r) for r in rows)[:k]
 
 
-def fiber_perm(n, e):
-    """Order coordinates by tower fiber: index i -> (i mod e, i // e).
+def fiber_row_order(rows, e):
+    """Order basis rows by dominant tower fiber.
 
     Fiber u = {u, u+e, u+2e, ...} is one subfield coefficient block for
-    E = Q(zeta^e). Returns (perm, inv) with permuted[j] = orig[perm[j]].
+    E = Q(zeta^e). A row's fiber is the u maximising its squared mass on
+    that fiber; rows sort by (fiber, norm). NOTE: permuting *coordinates*
+    would be an ambient isometry (Gram unchanged) and cannot affect BKZ;
+    only basis-row order can. Returns (ordered_rows, row_perm) with
+    ordered[j] = rows[row_perm[j]].
     """
-    perm = sorted(range(n), key=lambda i: (i % e, i // e))
-    inv = [0] * n
-    for j, p in enumerate(perm):
-        inv[p] = j
-    return perm, inv
-
-
-def apply_perm(rows, perm):
-    return [[row[p] for p in perm] for row in rows]
+    def key(item):
+        idx, row = item
+        mass = [0] * e
+        for i, x in enumerate(row):
+            mass[i % e] += x * x
+        u = max(range(e), key=lambda uu: mass[uu])
+        return (u, -mass[u], idx)
+    ordered = sorted(enumerate(rows), key=key)
+    return [r for _, r in ordered], [i for i, _ in ordered]
 
 
 def main():
@@ -82,10 +86,7 @@ def main():
     report = {"input": str(args.frame), "rank": len(rows), "fiber_e": args.fiber_e,
               "initial_shortest_rows": shortest_rows(rows), "stages": []}
     if args.fiber_e:
-        perm, inv = fiber_perm(len(rows), args.fiber_e)
-        rows = apply_perm(rows, perm)
-    else:
-        perm = inv = None
+        rows, _row_perm = fiber_row_order(rows, args.fiber_e)
     write_frame(rows, args.out / "frame-input.basis")
     for beta in args.blocks:
         bracket_in = args.out / f"in-bk{beta}.txt"
@@ -109,7 +110,7 @@ def main():
             break
         rows = read_bracket(bracket_out)
         fname = f"frame-bk{beta}.basis"
-        write_frame(apply_perm(rows, inv) if perm else rows, args.out / fname)
+        write_frame(rows, args.out / fname)
         stage = {"block_size": beta, "capped": capped, "wall_seconds": round(wall, 1),
                  "file": fname, "shortest_rows": shortest_rows(rows), "diagnostic": err[:200]}
         report["stages"].append(stage)
