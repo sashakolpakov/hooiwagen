@@ -116,3 +116,31 @@ arithmetic in original coordinates).
   at k=256, F=32 at k=512.
 - Row-reversed basis order gives a much worse GS profile (Bmin ≈ 4·10⁻⁸):
   order matters, and the LLL order is already the good one.
+
+## 8. Log-complexity tower enumeration (design target)
+
+Index 3329^k should cost ~const·log k tower levels, not exp(k) tree work.
+The tower decomposition of the enumeration tree is by dyadic packets of
+Gram–Schmidt levels: level t (t = 0..log2 k) groups the 2^t coordinates
+whose GS indices lie in the t-th dyadic block (from the tail, where
+branching concentrates). Per-packet pruning budgets are fitted from the
+GS profile *per packet* (not per coordinate): packet t gets budget share
+proportional to its coordinate count, with slack concentrated where the
+profile is flat. Total work is then roughly the product of per-packet
+branching factors — each packet contributes a factor near 1 when its
+budget is fitted, instead of one global tree that explodes in the tail.
+
+Measured prerequisites:
+- Count-proportional budgets (Section 7) already recover the k=64 plant
+  at slack F=8/32 in 66 nodes, and keep k=256/512 hunts alive past
+  3·10⁸ nodes without the instant exhaustion that mass-proportional
+  budgets caused. The packet version replaces the linear count share
+  ((n−i)/n) by block shares ((assigned blocks)/(log2 k levels)) with
+  per-block slack fitted on the k=128 instance (running: CLI-primed
+  exact basis → pruned enumeration at radius²=42, F sweep).
+- The δ=0.99 exact-reduced basis (ca256_red99) is the second input
+  family: flatter GS profile ⇒ smaller packet branching at fixed radius.
+
+Success criterion unchanged (§5): norm² ≤ 200 at n=256 from the exact
+basis alone, zero float decisions. The packet-budget enumerator is the
+next build on top of ca_enum_custom.cpp's count-budget skeleton.
