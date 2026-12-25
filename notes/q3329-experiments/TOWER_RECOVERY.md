@@ -152,6 +152,13 @@ next build on top of ca_enum_custom.cpp's count-budget skeleton.
   (verified against the planted JSON). Per-tour BKZ driving
   (`ca_bkz_tours.py`, max_loops=1, save after every tour) is the fix for
   the CLI stage driver's all-or-nothing timeouts.
+- k=256: stock BKZ segfaults in Babai at *every* float type (double,
+  long double, MPFR) during tour 1 — before any save. The replacement is
+  a projected-tour BKZ analogue in exact arithmetic (`ca_tours`, next
+  build): window enumeration reusing the `ca_enum_custom` recursion on
+  projected sublattices, insertions accepted only on exact norm
+  decrease, GS recomputed from the exact basis each round. No float
+  decision can crash or corrupt it; worst case is a wasted round.
 - k=256: fplll BKZ (double and MPFR GSO) segfaults with
   `std::runtime_error: infinite loop in babai` thrown across the
   Cython/cysignals boundary — an uncatchable hard crash, not a clean
