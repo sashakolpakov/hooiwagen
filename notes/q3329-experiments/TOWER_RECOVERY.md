@@ -144,3 +144,21 @@ Measured prerequisites:
 Success criterion unchanged (§5): norm² ≤ 200 at n=256 from the exact
 basis alone, zero float decisions. The packet-budget enumerator is the
 next build on top of ca_enum_custom.cpp's count-budget skeleton.
+
+## 9. k=128 recovered; k=256 Babai forensics (Dec 2026)
+
+- k=128 planted instance: recovered by ONE BKZ-20 tour (4.1 s) on the
+  CLI-primed exact basis — tour-1 basis contains the planted row
+  (verified against the planted JSON). Per-tour BKZ driving
+  (`ca_bkz_tours.py`, max_loops=1, save after every tour) is the fix for
+  the CLI stage driver's all-or-nothing timeouts.
+- k=256: fplll BKZ (double and MPFR GSO) segfaults with
+  `std::runtime_error: infinite loop in babai` thrown across the
+  Cython/cysignals boundary — an uncatchable hard crash, not a clean
+  failure. Our own stack cannot fail this way: `exact_lll.cpp` makes
+  every decision in exact rationals, and `ca_enum_custom.cpp` is a
+  finite budgeted recursion whose float GS only orders candidates
+  (acceptance is exact). The grind path at 256/512 is therefore:
+  exact δ=0.99 basis (running, slow: ~10⁶ rational swaps) → custom
+  pruned enumeration; stock BKZ is used only where it doesn't crash
+  (k≤128) and never trusted with progress it can't save per-tour.
