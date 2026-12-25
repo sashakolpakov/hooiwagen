@@ -2,7 +2,7 @@
 
 [End-to-end Hooiwagen queue](Darmstadt-Review.zip) · [Historical method comparisons](HOOIWAGEN-ENTRIES.csv) · [Whole-list assessment](WHOLE-LIST.md) · [Every posting](ALL-POSTINGS.csv) · [Vacancies and replacements](HALL-DIMENSIONS.csv)
 
-29421 distinct signed vectors on 2337 organizer inputs. 12192 public organizer posting observations across 25 archived snapshots. 185 manual submission status events recorded.
+29423 distinct signed vectors on 2337 organizer inputs. 12192 public organizer posting observations across 25 archived snapshots. 187 manual submission status events recorded.
 
 ## End-to-end Hooiwagen Approx-SVP package
 
@@ -22868,9 +22868,9 @@ The shortest archived vector can be a credited reference or an above-cutoff rese
 | 300 | 682 | 0 | 26 | [32,939,620,219](vectors/682-0/32939620219-99ef3f8ecb3bf32a.txt) | — |
 | 300 | 906 | 0 | 30 | [29,979,076,493](vectors/906-0/29979076493-a562c0b9b48b73e6.txt) | — |
 | 306 | 307 | 0 | 1 | [62,914,520,276](vectors/307-0/62914520276-3033469fbefe2920.txt) | [62,914,520,276](vectors/307-0/62914520276-3033469fbefe2920.txt) |
-| 306 | 614 | 0 | 24 | [30,391,053,139](vectors/614-0/30391053139-a1746c1642b256a0.txt) | [30,391,053,139](vectors/614-0/30391053139-a1746c1642b256a0.txt) |
+| 306 | 614 | 0 | 25 | [15,718,425,973](vectors/614-0/15718425973-b841ad5b1b0c7b28.txt) | [15,718,425,973](vectors/614-0/15718425973-b841ad5b1b0c7b28.txt) |
 | 310 | 311 | 0 | 1 | [86,560,791,624](vectors/311-0/86560791624-4745402a0b81c0c4.txt) | [86,560,791,624](vectors/311-0/86560791624-4745402a0b81c0c4.txt) |
-| 310 | 622 | 0 | 8 | [18,300,516,781](vectors/622-0/18300516781-dda8012efedb08a1.txt) | [18,300,516,781](vectors/622-0/18300516781-dda8012efedb08a1.txt) |
+| 310 | 622 | 0 | 9 | [11,678,602,661](vectors/622-0/11678602661-08274b948a1c9beb.txt) | [11,678,602,661](vectors/622-0/11678602661-08274b948a1c9beb.txt) |
 | 312 | 313 | 0 | 1 | [88,900,120,303](vectors/313-0/88900120303-3ba0a40fd38d7f35.txt) | [88,900,120,303](vectors/313-0/88900120303-3ba0a40fd38d7f35.txt) |
 | 312 | 371 | 0 | 4 | [21,295,300,991](vectors/371-0/21295300991-20cbf6617078cba1.txt) | [45,440,727,319](vectors/371-0/45440727319-273fa4304dfe96d7.txt) |
 | 312 | 395 | 0 | 4 | [66,843,453,726](vectors/395-0/66843453726-48e9f69e6ed4dbc3.txt) | [66,843,453,726](vectors/395-0/66843453726-48e9f69e6ed4dbc3.txt) |
