@@ -6,7 +6,7 @@ and printing the shortest row norm. Partial progress is never lost.
 Usage: python ca_bkz_tours.py BASIS OUTPREFIX BLOCK [MAXTOURS]
 """
 import sys, time
-from fpylll import IntegerMatrix, GSO, BKZ
+from fpylll import IntegerMatrix, GSO, LLL, BKZ
 
 basis_file, outprefix = sys.argv[1], sys.argv[2]
 block = int(sys.argv[3]) if len(sys.argv) > 3 else 20
@@ -26,7 +26,9 @@ def save(tag):
             f.write(' '.join(str(int(A[i, j])) for j in range(A.ncols)) + '\n')
 
 print(f'start shortest={shortest(A)} block={block}', flush=True)
-red = BKZ.Reduction(M, BKZ.Param(block_size=block, max_loops=1))
+_lll = LLL.Reduction(M)
+red = BKZ.Reduction(M, _lll, BKZ.Param(block_size=block, max_loops=1,
+                                       strategies='/usr/share/libfplll8/strategies/default.json'))
 for t in range(maxtours):
     t0 = time.time()
     red()
