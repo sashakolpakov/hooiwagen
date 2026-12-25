@@ -16,7 +16,7 @@ The [posting sheet](ALL-POSTINGS.csv) counts each public entry once. Several pos
 | Hall | Postings | Compared on same input | Shorter on same input | Shorter in dimension |
 |---|---:|---:|---:|---:|
 | SVP | 132 | 25 | 0 | 18 |
-| Approx-SVP | 455 | 333 | 97 | 149 |
+| Approx-SVP | 455 | 333 | 99 | 151 |
 
 Both comparisons use exact squared lengths within the same hall. The first requires the identical organizer basis. The second allows another index or seed at that dimension.
 
