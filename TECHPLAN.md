@@ -192,6 +192,8 @@ Baselines recorded before any S10–S14 adoption:
 
 Root/hull closure measurements behind S10–S12's premise (tower structure exists in coordinates but not in the quotient) are in `notes/benchmark-runs/root-hull-check-2026-12-22.tsv`: geometric HNF and `r ≥ 2^1498` on all 47 held inputs, hull 0 except dyadic 512.
 
+Record campaign (25 Dec 2026): Approx records beaten — 352-353-0 q=63,942,008,814 (252868, was 90,684,277,481), 346-347-0 q=106,651,967,475 (326576, was 111,972,043,682), 228-458-0 q=596,151,567 (24416, was 598,674,448); all submitted/accepted. SVP tie batch attempted 25 Dec: 105/105 rejected by organizer ("Norm to beat in dimension N is <rank leader>") — SVP gate is the rank leader across seeds, not the cutoff; exact-length ties stay unsubmitted. Campaign launched against Smith (560-1124, 520-521, 500-1004, 512-1024-1), molamaker (490-491), Brayon (498-499) and SVP rank-leader seed sweeps (52/58/64/70/72/82/84). q=3329: tower finds prime-ideal minima (norm^2 4/6/10 at ranks 32/64/128) instantly; general Construction-A (index 3329^{k/2}) is outside the runner wire format (det=p forced); off-runner planted error recovered by LLL at k=64/128, k=256/512 hit fpylll Babai infinite-loop (float GSO precision) — relaunched with MPFR-192 GSO.
+
 ### Watchlist: Construction-A small-modulus instances (added 24 Dec 2026)
 
 From the code-lattices examples: lattices with `qZ^k ⊆ Λ ⊆ Z^k`, index a
