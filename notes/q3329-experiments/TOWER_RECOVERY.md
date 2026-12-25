@@ -1,0 +1,82 @@
+# Tower recovery for q=3329 Construction-A planted vectors
+
+## 1. The instance family
+
+Let q = 3329 = 13·2^8 + 1 (prime), n = 256. Since 256 | q−1, x^256−1 splits
+completely over F_q with roots r^j, r a primitive 256th root of unity.
+For S ⊆ {0,…,255}, |S| = 128:
+
+  Λ_S = { v ∈ Z^256 : v̂_j = 0 for all j ∈ S },   v̂_j = Σ_i v_i r^{ji} mod q.
+
+Λ_S is a Z[x]/(x^256−1)-module of index q^128 in Z^256, with 2-generator
+module basis {g, q}, g = ∏_{j∈S}(x − r^j) (centered lift). This is the
+cyclic Construction-A family; the random-code family used in
+`construction_a_plant.py` is its structureless sibling.
+
+## 2. Why stock methods stall here (measured)
+
+- Float LLL (fpylll double/long-double/MPFR, CLI proved+MPFR): Babai
+  infinite loop at k=256/512, or (CLI) a reduced basis whose shortest row
+  is q² = 11,082,241 — the planted vector (q² = 85) is not recovered.
+  Root-Hermite diagnosis: planted/GH norm gap ≈ 24× at k=256 and k=512;
+  LLL's practical root-Hermite factor δ_LLL^k ≈ 26× (k=256) sits exactly
+  at the boundary. BKZ-β needs δ_β^k < 24, i.e. β ≳ 40 at k=256 and
+  β ≳ 100 at k=512.
+- CLI BKZ-30/BKZ-40 stages do not complete a single tour within 1800–3600 s
+  on this basis (kept previous frame): block enumeration on the badly
+  scaled RREF basis is the bottleneck, independent of precision.
+- Exact rational LLL (`exact_lll.cpp`, no floats) recovers the plant at
+  k=64/128 in seconds but times out at k=256 from the raw basis
+  (27,507 swaps at k=64 already; k=256 needs ~10⁶ rational swaps).
+
+## 3. Tower structure
+
+Over Q, Z[x]/(x^256−1) ≅ ⊕_{t=0..8} Z[ζ_{2^t}] (cyclotomic packets by root
+order). Over F_q the packets split further (q ≡ 1 mod 256 ⇒ Frobenius fixes
+every root), so S can be any union of packet pieces. Module reduction
+works in the ring itself: Gram–Schmidt with R-valued inner product
+⟨f,h⟩_R (cyclic autocorrelation), μ ∈ Q(x), coefficient-wise rounding.
+Every rounding decision is exact rational arithmetic — the Babai failure
+mode (float Gram–Schmidt oscillation) is excluded by construction, and
+reductions are accepted only on exact integer norm decrease.
+
+Measured (module_lll.cpp, Jacobi size-reduction {g,q}): the initial module
+basis is already Jacobi-reduced (norms 115,335,429 / 11,082,241 at n=256 vs
+GH² ≈ 49,898) — no rounding step improves it. The shortest vectors of Λ_S
+are module combinations a·g + b·q with general small polys a, b, not basis
+vectors or single shifts. **Module LLL must therefore swap/enumerate at the
+polynomial level** (like Z-LLL but with R-valued Gram–Schmidt), which is
+the build in progress: exact R-arithmetic Gram–Schmidt + Lovász swaps +
+packet-wise enumeration of small (a,b).
+
+## 4. Planting with tower structure (design constraints)
+
+- S a union of whole top packets ⇒ sparse structured short vectors exist
+  (e.g. S = even roots ⇒ antipodal unit pairs e_i − e_{i+128} ∈ Λ, min² = 2):
+  planted recovery is then trivial and meaningless.
+- S random ⇒ no packet structure to exploit at the top level, but the
+  module basis {g,q} still exists; recovery = module reduction + combo
+  enumeration (Section 3).
+- Planted-small cyclic instances: a {-1,0,1} vector v has v̂_j ≠ 0 for
+  almost all j, so v cannot lie in a rate-½ cyclic kernel code with
+  prescribed S. Tower-first planting must build v level by level:
+  choose components in each Z[ζ_{2^t}] packet small, assemble via CRT
+  (denominators are powers of 2; integrality couples the levels), and let
+  S be the zero set of the assembled v̂, padded to |S| = 128 with roots
+  where the assembled spectrum already vanishes by construction.
+  Existence is a counting statement (components are independent over Q);
+  the assembly is the remaining implementation work.
+
+## 5. Recovery algorithm (target design)
+
+1. Exact module Gram–Schmidt over Q[x]/(x^256−1) (no floats).
+2. Module-LLL swaps on the R-valued Gram matrix (exact Lovász tests).
+3. Packet enumeration: search small module combinations level by level
+   (coarse packets first), pruning by component norms — the module
+   analogue of Hooiwagen projected tours, with bitrev packet order.
+4. Verify any candidate in coefficient coordinates against Λ_S exactly.
+
+Success criteria: at n=256, recover a vector of norm² ≤ 200 from basis
+{g,q} alone (planted scale), in minutes, with zero floating-point
+decisions. Status: steps 1–2 partial (Jacobi prototype stalls, §3);
+step 3 is the open build.
