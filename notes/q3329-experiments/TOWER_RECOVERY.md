@@ -99,3 +99,20 @@ arithmetic in original coordinates).
   in the tail levels where B_i is small; plain radius pruning may explode
   there, which is exactly where packet-level (tower) pruning coefficients
   must be fitted next if the plain tree stalls.
+
+## 7. Tower-order variants and pruning budgets (measured corrections)
+
+- **Coordinate permutation is a no-op for enumeration.** Bit-reversing
+  columns conjugates the Gram matrix by a permutation similarity; GS
+  profile and tree are identical (verified: Bmin/Bmax unchanged). Tower
+  order helps only through the *reduction path* (prep dynamics), i.e. by
+  producing a different reduced basis — hence the δ=0.99 exact-reduced
+  basis (ca256_red99) as a genuinely different enumeration input.
+- **Mass-proportional pruning budgets are wrong.** Budgeting level i by
+  GS-mass share starves the tail levels (B_i ≈ 0.08): trees for factors
+  8/64/256 all exhausted at the same 3,667 nodes with the plant cut.
+  Count-proportional budgets (share = assigned levels / n, slack factor
+  F) behave: F=8/32 still recover the k=64 plant; F=32/128 hunts launched
+  at k=256, F=32 at k=512.
+- Row-reversed basis order gives a much worse GS profile (Bmin ≈ 4·10⁻⁸):
+  order matters, and the LLL order is already the good one.

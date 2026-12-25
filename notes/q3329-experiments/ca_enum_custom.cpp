@@ -27,9 +27,21 @@ vector<mpz_class> found_vec;
 
 static long long llround_ld(long double v) { return (long long)floorl(v + 0.5L); }
 
+long double prune_factor = 0;                 // 0 = plain radius pruning
+vector<long double> suffixB;                  // suffixB[i] = sum_{j>=i} B_j
+long double totalB = 0;
+
 void dfs(int i, long double partial) {
     if (found) return;
     if (++nodes > node_budget) return;
+    if (nodes % 100000000LL == 0) std::cerr << "nodes=" << nodes << "\n";
+    if (prune_factor > 0 && i + 1 < n) {
+        // tower packet budget: assigned levels (j>i) get a share of R2
+        // proportional to their COUNT (not GS mass), times prune_factor.
+        long double assigned = (long double)(n - 1 - i) / (long double)n;
+        long double budget = R2d * assigned * prune_factor;
+        if (partial > budget) return;
+    }
     if (i < 0) {
         // exact verification
         vector<mpz_class> v(n, mpz_class(0));
@@ -98,6 +110,11 @@ int main(int argc, char** argv) {
     }
     cerr << "GS done: Bmin=" << *min_element(Bv.begin(), Bv.end())
          << " Bmax=" << *max_element(Bv.begin(), Bv.end()) << "\n";
+    if (argc >= 6) prune_factor = strtold(argv[5], nullptr);
+    suffixB.assign(n + 1, 0);
+    for (int i = n - 1; i >= 0; --i) suffixB[i] = suffixB[i + 1] + Bv[i];
+    totalB = suffixB[0];
+    if (prune_factor > 0) cerr << "prune_factor=" << prune_factor << "\n";
     xcur.assign(n, 0); sig.assign(n, 0);
     dfs(n - 1, 0);
     cout << "nodes=" << nodes << " found=" << found << "\n";
