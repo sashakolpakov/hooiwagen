@@ -483,3 +483,26 @@ python3 refine.py /path/to/rank-196-index-394-seed-0.hnf.gz \
   --worker /tmp/hooiwagen-gram-tours --block 28 --tours 4 --nodes 140000 \
   --output /tmp/hooiwagen-196-replay.json
 ```
+
+## Production ladder (`benchmark.py`) and `auto_hunt.py`
+
+The replay recipes above are the frozen single-run pipeline. Current campaign
+runs use `benchmark.py`: exact Hooiwagen carry preparation (`--gmp-rows`),
+projected tours (`observed_tours_wide_rows.cpp`) with dyadic bit-reversal
+window order, optional centered metric + live prime phase, prep-only tower
+order, and tightened caps (`--approx-q-max`/`--svp-q-max`). The BKZ-40 frame
+step in `progressive_bkz.py` is external fplll surgery between Hooiwagen
+searches, not a Hooiwagen method — see MANUAL §8.8 for the full map of
+which steps are Hooiwagen-native.
+
+`auto_hunt.py` automates that ladder for one lattice: it ingests an HNF,
+resolves the hall cap (registry cutoffs, `--leader-q` record mode, or
+`--cap`), tries the arms in order (cold physical bitrev → centered+live
+where eligible → tower-order → spread → BKZ-40 frame → escalated
+tightened round), verifies every qualifier with `Basis.verify`, and
+writes `auto_hunt_summary.json`. It never submits results itself.
+
+```sh
+python3 auto_hunt.py /path/to/input.hnf.gz --hall approx --leader-q 5096281 --dry-run
+python3 auto_hunt.py /path/to/input.hnf.gz --hall svp --out /tmp/hunt-svp
+```
