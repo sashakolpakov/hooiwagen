@@ -80,3 +80,22 @@ Success criteria: at n=256, recover a vector of norm² ≤ 200 from basis
 {g,q} alone (planted scale), in minutes, with zero floating-point
 decisions. Status: steps 1–2 partial (Jacobi prototype stalls, §3);
 step 3 is the open build.
+
+## 6. Enumeration as thinning (measured, Dec 2026)
+
+Stock fplll enumeration is unusable here in this build: the CLI and the
+Python `Enumeration` both abort with "dimension is too high" at k=256
+(hard internal cap), and the `Pruner` constructor rejects the GSO object.
+So the enumeration itself is ours: `ca_enum_custom.cpp` (Schnorr-style
+recursion over the long-double Gram–Schmidt profile, candidates ordered
+nearest-first, node budget, every candidate verified with exact GMP
+arithmetic in original coordinates).
+
+- k=64 random-code instance: planted vector (norm²=21) recovered in
+  66 nodes on the exact-reduced basis (machinery validated end-to-end).
+- k=256/512: launched on the exact-reduced bases with radius² = planted
+  norm² (85 / 170) and a 4·10⁹ node budget. Gram–Schmidt profiles:
+  Bmin ≈ 0.08 / 0.04, Bmax ≈ 1.2·10⁸ / 2.3·10⁸ — branching concentrates
+  in the tail levels where B_i is small; plain radius pruning may explode
+  there, which is exactly where packet-level (tower) pruning coefficients
+  must be fitted next if the plain tree stalls.
