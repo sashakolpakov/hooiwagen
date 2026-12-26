@@ -169,3 +169,17 @@ next build on top of ca_enum_custom.cpp's count-budget skeleton.
   exact δ=0.99 basis (running, slow: ~10⁶ rational swaps) → custom
   pruned enumeration; stock BKZ is used only where it doesn't crash
   (k≤128) and never trusted with progress it can't save per-tour.
+
+## 10. Tower-ordered enumeration test (negative result, Dec 2026)
+
+Interlacing tower order with enumeration by permuting basis *rows* into
+bit-reversal order was measured at k=128 (planted norm^2=42 known):
+GS tail collapses (Bmin 0.0023 vs 1.71 in natural order), enumeration
+times out at 240 s without a hit, and exact re-reduction of the permuted
+basis also times out. Row permutation destroys the GS profile the
+enumerator depends on — the same reason column permutation was a no-op
+(Section 7): enumeration sees only the GS profile, and tower order only
+helps when it changes the *reduction path* (prep), not the search order.
+The working interlace remains: exact reduction in natural order ->
+packet (count-share) pruning budgets in the enumerator (Sections 7-8),
+which is what the k=256/512 hunts run.
