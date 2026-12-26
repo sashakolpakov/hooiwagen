@@ -359,7 +359,9 @@ python3 benchmark.py FIXTURE OUTPUT [options]
 | `--wide-search` | Use checked 128-bit arithmetic in the search worker. |
 | `--shared-search` | In a `--hall both --wide-search` run, observe both hall bands in one search. |
 | `--live-prime-phase` | Add exact phase scoring for conductors with one odd prime factor. Requires `--wide-search`. |
-| `--window-order {ascending,spread}` | Search windows in ascending order or head/tail-first spread order. Spread requires `--wide-search`. |
+| `--window-order {ascending,spread,bitrev}` | Window visit order: ascending, head/tail-first spread, or dyadic bit-reversal (`bitrev`, the campaign default). Spread/bitrev require `--wide-search`. |
+| `--tower-order` / `--tower-step D` | Prep-only tail-grid coordinate order; see §8.5. Try-both arm, never combined with `--resume-precision`. |
+| `--gmp-rows` | GMP arbitrary-precision rows in preparation (no fixed row-bit limit). Use for large-input cold preparation. |
 | `--progress` | Print completed preparation and search stages to standard error. |
 
 ### 7.2 Choose a budget you can explain
@@ -462,6 +464,30 @@ python3 "$SUBMISSIONS/registry.py" verify-minima
 ```
 
 `verify-minima` validates the complete manifest, proof assets, archived receipts, witness membership, shell inventories, and database consistency. It is not the same as running all unit tests.
+
+### 8.8 Which parts of the production pipeline are Hooiwagen methods
+
+The campaign pipeline (cold prep → projected tours → BKZ frame → escalate) mixes Hooiwagen-native machinery with one external tool. Be precise about which is which when reporting provenance:
+
+| Step | Method | Home | Status |
+|---|---|---|---|
+| Exact integer carry preparation | Hooiwagen fraction-free Gaussian carry on the literal organizer HNF (`mpz_class` GMP rows; checked-128-bit variant under `--wide-rows`) | `benchmark.py: prepare()`, `gram_gmp_rows.cpp` | every cold run |
+| Prep-only tower permutation | Tail-grid coordinate order during preparation only, cleared before search (`tower_perm_coords`) | `benchmark.py:684`, `--tower-order` / `--tower-step` | try-both arm (§8.5) |
+| Projected tours | Projected window tours over the prepared frame; a tour with zero insertions ends the width early (local optimum) | `observed_tours_wide_rows.cpp` (`if (improved==0) break`) | default search |
+| Dyadic packet window order | Bit-reversal (van der Corput) window order: head/tail windows first, then dyadic bisection | `window_starts(..., bitrev)` in `observed_tours_wide_rows.cpp`, `--window-order bitrev` | campaign default, try-both vs ascending/spread |
+| Centered quotient + live phase grading | Search in the centered cyclic quotient with exact phase grades for prime-power conductors | `phase_grades()`, `live_phase_layout()`, `--metric centered --live-prime-phase` | try-both, prime/twice-prime conductors only (§8.4) |
+| Signed physical readout | Every returned word is reconstructed in original coordinates and checked with `Basis.verify` against the literal HNF | `verification.py: Basis.verify`, `benchmark.py: verified_frame()` | every qualifier, no exceptions |
+| Tightened-cap record protocol | Relauch with cap = incumbent/leader − 1 (`--approx-q-max` / `--svp-q-max`) so any new qualifier is automatically a record | campaign protocol (§8.6, §10.4) | operational, not an algorithm |
+
+**Not Hooiwagen:** the BKZ frame step (§8.6) shells out to the stock fplll CLI via `progressive_bkz.py`. It is frame surgery between Hooiwagen searches — adopted only when its frame beats its input frame (completed tours only). The exact rational LLL in `notes/q3329-experiments/exact_lll.cpp` is also a generic algorithm (ours, but not a tower method); it exists because stock fplll LLL loops in Babai rounding on badly scaled Construction-A bases. Never describe a BKZ-frame result as Hooiwagen-only unless the whole chain contains no stock basis.
+
+**Unattended ladder — `auto_hunt.py`.** For a single new lattice, `stock-free-hall/auto_hunt.py` ingests the HNF, resolves the cap (registry cutoffs, `--leader-q` record mode, or `--cap`), and runs the arms above in order — cold physical bitrev → centered+live (when eligible) → tower-order → spread → BKZ-40 frame → escalated tightened round — verifying every qualifier with `Basis.verify` and stopping when the cap is met. It writes an `auto_hunt_summary.json` receipt and never submits anything itself.
+
+```sh
+cd "$STOCK"
+python3 auto_hunt.py /path/to/input.hnf.gz --hall approx --leader-q 5096281 --dry-run
+python3 auto_hunt.py /path/to/input.hnf.gz --hall svp --out /tmp/hunt-svp
+```
 
 ## 9. Exact certification
 
@@ -630,7 +656,7 @@ The input file can be a bracketed vector or a signed JSON document containing an
 
 The organizer submission itself is a manual web step. After the organizer accepts, record it with `registry.py record-status` (date + receipt reference). Until then describe the vector as a queued candidate, not an accepted Hall entry.
 
-Repository note: `entries.sqlite3` passed GitHub's 100 MB file limit in Dec 2026 (117 MB) and is therefore excluded from pushes on this branch; it is regenerable with `rebuild`. Commit the vector file, evidence, review line, and regenerated reports instead. Check `git status` and stage files explicitly — background watchers and rebuilds rewrite derived files.
+Repository note: `entries.sqlite3` passed GitHub's 100 MB file limit in Dec 2026 (117 MB) and is therefore excluded from git history; it is regenerable with `rebuild`. Commit the vector file, evidence, review line, and regenerated reports instead. Check `git status` and stage files explicitly — background watchers and rebuilds rewrite derived files.
 
 ### 10.2 Cutoff comment sheet
 
