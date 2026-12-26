@@ -39,6 +39,22 @@ int main(int argc, char** argv) {
     const int n = (int)b.size();
     const int m = (int)b[0].size();
     if (n == 0 || m == 0) return 2;
+    // Optional tower-row order: permute input rows by bit-reversal index
+    // (prep-path diversity, cf. runner --tower-order). Output rows follow
+    // the permuted order; the lattice row set is unchanged.
+    for (int a = 1; a < argc; ++a) {
+        if (std::string(argv[a]) == "towerrows" && (n & (n - 1)) == 0 && n > 1) {
+            int bits = 31 - __builtin_clz((unsigned)n);
+            std::vector<std::vector<mpz_class>> pb(n);
+            for (int i = 0; i < n; ++i) {
+                int rev = 0, x = i;
+                for (int t = 0; t < bits; ++t) { rev = (rev << 1) | (x & 1); x >>= 1; }
+                pb[rev] = b[i];
+            }
+            b = pb;
+            std::cerr << "towerrows permutation applied (bits=" << bits << ")\n";
+        }
+    }
     Rat delta(99, 100);
     if (argc >= 5) delta = Rat(mpz_class(argv[3]), mpz_class(argv[4]));
 

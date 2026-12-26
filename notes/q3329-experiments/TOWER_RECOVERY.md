@@ -183,3 +183,18 @@ helps when it changes the *reduction path* (prep), not the search order.
 The working interlace remains: exact reduction in natural order ->
 packet (count-share) pruning budgets in the enumerator (Sections 7-8),
 which is what the k=256/512 hunts run.
+
+## 11. Improvements from the negative results (Dec 2026)
+
+- Packet budgets shaped as (assigned fraction)^alpha in ca_enum_custom
+  (alpha<1 spends more slack on the tail packets where branching
+  concentrates; alpha=1 is count-proportional). k=64 plant recovered at
+  alpha=0.5, F=2 and F=8 (66 nodes); k=128 A/B launched on the remote.
+- exact_lll gained --towerrows input-row permutation (bit-reversal prep
+  diversity): at k=64 swaps 26,728 vs 27,507 natural, plant still
+  surfaces as a basis row - diversity is weak at small k and only useful
+  as a second basis family at 256+.
+- Approx-SVP gate measured (26 Dec): the server compares integer norms
+  against the dimension leader, same as SVP. Record caps are therefore
+  (leader_norm-1)^2 in both halls; a qualifier above that is archived
+  but not submittable.

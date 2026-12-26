@@ -28,6 +28,7 @@ vector<mpz_class> found_vec;
 static long long llround_ld(long double v) { return (long long)floorl(v + 0.5L); }
 
 long double prune_factor = 0;                 // 0 = plain radius pruning
+long double prune_alpha = 1.0L;               // packet budget shape exponent
 vector<long double> suffixB;                  // suffixB[i] = sum_{j>=i} B_j
 long double totalB = 0;
 
@@ -37,9 +38,11 @@ void dfs(int i, long double partial) {
     if (nodes % 100000000LL == 0) std::cerr << "nodes=" << nodes << "\n";
     if (prune_factor > 0 && i + 1 < n) {
         // tower packet budget: assigned levels (j>i) get a share of R2
-        // proportional to their COUNT (not GS mass), times prune_factor.
+        // proportional to (assigned fraction)^alpha, times prune_factor.
+        // alpha<1 allocates more budget to early (tail) packets, where
+        // branching concentrates; alpha=1 is count-proportional.
         long double assigned = (long double)(n - 1 - i) / (long double)n;
-        long double budget = R2d * assigned * prune_factor;
+        long double budget = R2d * powl(assigned, prune_alpha) * prune_factor;
         if (partial > budget) return;
     }
     if (i < 0) {
@@ -111,6 +114,7 @@ int main(int argc, char** argv) {
     cerr << "GS done: Bmin=" << *min_element(Bv.begin(), Bv.end())
          << " Bmax=" << *max_element(Bv.begin(), Bv.end()) << "\n";
     if (argc >= 6) prune_factor = strtold(argv[5], nullptr);
+    if (argc >= 7) prune_alpha = strtold(argv[6], nullptr);
     suffixB.assign(n + 1, 0);
     for (int i = n - 1; i >= 0; --i) suffixB[i] = suffixB[i + 1] + Bv[i];
     totalB = suffixB[0];
