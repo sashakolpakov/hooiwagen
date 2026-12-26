@@ -198,3 +198,32 @@ which is what the k=256/512 hunts run.
   against the dimension leader, same as SVP. Record caps are therefore
   (leader_norm-1)^2 in both halls; a qualifier above that is archived
   but not submittable.
+
+## 12. ca_tours: projected-tour enumeration in exact arithmetic (build spec)
+
+Stock BKZ is unusable at k=256 in this build (Section 9: segfault at
+every float type). The replacement keeps the BKZ *shape* — block
+enumeration with insertion — but with exact acceptance:
+
+- Basis: exact-reduced (delta=99/100 exact LLL output). GS profile in
+  long double guides search order only.
+- Tours: for each width w (30, 40, 50) and each dyadic window offset
+  (bitrev order over window starts), enumerate the projected sublattice
+  restricted to that window with the ca_enum_custom recursion (radius =
+  current row norm in the window), collect every vector strictly
+  shorter than the window's worst row, verify exactly (GMP), insert.
+- Acceptance: a tour that inserts nothing stops that width (local
+  optimum, cf. observed_tours_wide_rows.cpp). Partial progress is saved
+  after every tour; there is no float decision anywhere in acceptance.
+- Complexity per tour is the enumeration tree of one window (width
+  <= 50 levels), not of the full rank: this is the block decomposition
+  that makes BKZ-63-class work possible at k=512, with the tower
+  packet budgets of Section 8 fitted per window from its GS profile.
+
+Measured prerequisites: window enumeration at width 64 (full k=64
+instance) recovers the plant in 66 nodes; at k=128 the full-rank tree
+exceeds 10^8 nodes at every pruning shape tried (alpha=1 and 0.5),
+while one BKZ-20 tour (stock, k=128 only) recovers it in 4.1 s -
+evidence that block tours, not full enumeration, are the right shape
+above k=128. ca_tours is the exact-arithmetic implementation of that
+shape; it is the queued build after the delta=0.99 bases finish.
