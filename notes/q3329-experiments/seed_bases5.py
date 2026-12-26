@@ -98,7 +98,7 @@ def main():
     smith = parse_vector(open(svec).read())
     n = len(rows)
     print(f'dim={dim} frame={frame} n={n}', flush=True)
-    primes = primes_desc(count=500)
+    primes = primes_desc(count=900)
     residues, used, coords = [], [], None
     for mod in primes:
         c = coords_mod(rows, smith, mod)
