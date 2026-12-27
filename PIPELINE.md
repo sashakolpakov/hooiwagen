@@ -75,6 +75,13 @@ ENUM_CRACK=1 ./enum_fast4 <basis> <cap> 40000000000 <out>_found.txt
 ./enum_fast4 <basis> <cap> 40000000000 <out>_found.txt
 ```
 
+On Apple Silicon (M5 etc.) build `enum_fast5.c` instead: identical MPFR
+Gram–Schmidt and GMP-exact leaves, but the DFS runs in `double` — long
+double is software-emulated quad precision on ARM64 and several times
+slower. The double build widens the prune margin (1e-9 relative + 1e-3
+absolute) to cover accumulated rounding; leaves remain exact. Use either
+build on x86 (long-double `enum_fast4` for certification-grade runs).
+
 Basis prep: FLINT-LLL the HNF (or use bkz tour outputs / bench terminal
 frames — better frames, smaller trees). Budget-stop ≠ certificate.
 
