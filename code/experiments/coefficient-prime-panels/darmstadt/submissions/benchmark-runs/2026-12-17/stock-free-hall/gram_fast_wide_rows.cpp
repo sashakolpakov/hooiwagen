@@ -45,7 +45,8 @@ static std::ostream &operator<<(std::ostream &output,Z value) {
     if (negative) *--next='-';
     return output.write(next,digits+sizeof(digits)-next);
 }
-using F = long double;
+using F = double; /* was long double: quad-emulated on ARM64 (M-series) and x87 on x86;
+                     proposals only -- exactness lives in Z insertion + verified_frame */
 using Rows = std::vector<std::vector<Z>>;
 
 struct Reducer {

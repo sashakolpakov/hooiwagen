@@ -3,6 +3,7 @@ import argparse
 from contextlib import nullcontext
 from hashlib import sha256
 import json
+import os
 from math import factorial
 from pathlib import Path
 import resource
@@ -620,7 +621,9 @@ def benchmark(args):
                 workers[key] = binary
                 continue
             binary = Path(tmp)/key
-            command = [args.compiler, "-O3", "-std=c++17"]
+            command = [args.compiler, "-O3", "-march=native", "-ffast-math", "-std=c++17"]
+            if os.environ.get("BENCH_PARALLEL"):
+                command.append("-fopenmp")
             import sys as _sys
             if _sys.platform == "darwin":
                 command += ["-I/opt/homebrew/include", "-L/opt/homebrew/lib"]

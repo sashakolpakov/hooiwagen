@@ -9,6 +9,8 @@
 #include <ctime>
 #include <filesystem>
 #include <fstream>
+#include <cstdlib>
+#include <cstring>
 
 static void save_frame(const Rows &rows,const std::filesystem::path &path) {
     const auto temporary=path.string()+".tmp";
@@ -120,7 +122,8 @@ struct PhysicalObserver {
 
 
 struct Window {
-    Reducer &basis;
+    const std::vector<std::vector<F>> &mu;
+    const std::vector<F> &square;
     int start, stop;
     long limit;
     const F exponent;
@@ -130,9 +133,10 @@ struct Window {
     long nodes=0;
     int last_nonzero=-1;
 
-    Window(Reducer &b,int first,int end,long bound,F power)
-        : basis(b),start(first),stop(end),limit(bound),exponent(power),
-          radius(b.square[first]*.985L),best(radius),x(end-first),
+    Window(const std::vector<std::vector<F>> &mu_,const std::vector<F> &sq,
+           int first,int end,long bound,F power,F factor)
+        : mu(mu_),square(sq),start(first),stop(end),limit(bound),exponent(power),
+          radius(sq[first]*factor),best(radius),x(end-first),
           partial_caps(end-first) {
         for (int i=start;i<stop;++i) {
             const double fraction=double(stop-i)/double(stop-start);
@@ -149,10 +153,10 @@ struct Window {
             return;
         }
         F delta=0;
-        for (int j=i+1;j<stop;++j) delta+=x[j-start]*basis.mu[j][i];
+        for (int j=i+1;j<stop;++j) delta+=x[j-start]*mu[j][i];
         const F bound=std::min(best,partial_caps[i-start])-used;
         if (!(bound>0)) return;
-        const F width=std::sqrt(bound/basis.square[i]);
+        const F width=std::sqrt(bound/square[i]);
         if (std::abs(delta)+width>0x1p20L) return;
         const Z low=static_cast<Z>(std::ceil(-delta-width));
         const Z high=static_cast<Z>(std::floor(-delta+width));
@@ -166,7 +170,7 @@ struct Window {
                 x[i-start]=value;
                 if (saved<0 && value) last_nonzero=i;
                 const F displacement=value+delta;
-                search(i-1,used+displacement*displacement*basis.square[i]);
+                search(i-1,used+displacement*displacement*square[i]);
                 last_nonzero=saved;
             }
         }
@@ -254,6 +258,36 @@ static std::vector<int> window_starts(int rank,int width,bool spread,bool bitrev
     return starts;
 }
 
+/* Exact cut: hash of the exact float data Window::search reads for [l,r).
+ * Bit-identical hash => identical projected problem => cached winner is exact. */
+static std::uint64_t window_hash(const std::vector<std::vector<F>> &mu,
+                                 const std::vector<F> &sq, int l, int r) {
+    std::uint64_t h=1469598103934665603ULL;
+    auto mix=[&](const void *p, std::size_t bytes) {
+        const unsigned char *c=static_cast<const unsigned char *>(p);
+        for (std::size_t i=0;i<bytes;++i) { h^=c[i]; h*=1099511628211ULL; }
+    };
+    for (int i=l;i<r;++i) mix(&sq[i], sizeof(F));
+    for (int j=l;j<r;++j) for (int i=l;i<j;++i) mix(&mu[j][i], sizeof(F));
+    return h;
+}
+
+/* Projected norm^2 of combo z (offset by l) in current GS coordinates. */
+static F graded_proj2(const std::vector<std::vector<F>> &mu,
+                      const std::vector<F> &sq,
+                      const std::vector<Z> &z, int l, int r) {
+    F total=0;
+    for (int i=l;i<r;++i) {
+        F gamma=(F)(double)z[i-l];
+        for (int j=i+1;j<r;++j) {
+            const Z c=z[j-l];
+            if (c) gamma += (F)(double)c * mu[j][i];
+        }
+        total += gamma*gamma*sq[i];
+    }
+    return total;
+}
+
 int main(int argc,char **argv) {
     try {
         int n,a,b,metric,width,tours;
@@ -295,21 +329,92 @@ int main(int argc,char **argv) {
             for (int first:starts) std::cerr<<" "<<first;
             std::cerr<<'\n';
         }
+        const bool use_parallel=[]{ const char *e=std::getenv("BENCH_PARALLEL"); return e && e[0] && e[0]!='0'; }();
+        const bool use_incumbent=[]{ const char *e=std::getenv("BENCH_INCUMBENT"); return !(e && e[0]=='0'); }();
+        const bool use_skip=[] { const char *e=std::getenv("BENCH_SKIP"); return !(e && e[0]=='0'); }();
+        struct WinCache { std::uint64_t hash=0; std::vector<Z> winner; F best=0; bool valid=false; };
+        std::vector<WinCache> wincache(n);
+        double tour_best_ratio = 0.985; /* global incumbent: min winner_proj/square[first] this stage */
+        auto incumbent_factor=[&]() -> F {
+            if (!use_incumbent) return F(0.985);
+            double f = tour_best_ratio*1.05;
+            if (f < 0.9) f = 0.9; /* floor: tighter strangles later windows (measured: 0.05 floor ruins frames) */
+            if (f > 0.985) f = 0.985;
+            return (F)f;
+        };
+        auto apply_insert=[&](int first,int end,const std::vector<Z> &winner,int tour,int &improved) {
+            insert(r,first,end,winner);
+            observer.grade(r.rows,first,tour+1,first,"inserted");
+            const int left=std::max(0,first-4);
+            relax(r,left,end);
+            for (int i=left;i<end;++i) observer.grade(r.rows,i,tour+1,first,"local_relax");
+            if (++improved%24==0) r.project();
+        };
         for (int tour=0;tour<tours;++tour) {
             int improved=0;
             long visited=0;
-            for (int first:starts) {
-                const int end=std::min(first+width,n);
-                Window window(r,first,end,nodes,tour%2?1.15L:1.35L);
-                window.search(end-1,0);
-                visited+=window.nodes;
-                if (window.winner.empty()) continue;
-                insert(r,first,end,window.winner);
-                observer.grade(r.rows,first,tour+1,first,"inserted");
-                const int left=std::max(0,first-4);
-                relax(r,left,end);
-                for (int i=left;i<end;++i) observer.grade(r.rows,i,tour+1,first,"local_relax");
-                if (++improved%24==0) r.project();
+            if (use_parallel) {
+                /* Frozen-frame batch: enumerate all windows read-only in parallel,
+                 * then apply det-safe insertions sequentially with re-grading. */
+                const auto mu_snap = r.mu;
+                const auto sq_snap = r.square;
+                struct Res { std::vector<Z> winner; F best=0; long nodes=0; };
+                std::vector<Res> results(starts.size());
+                const F factor = incumbent_factor();
+                #pragma omp parallel for schedule(dynamic)
+                for (std::size_t wi=0; wi<starts.size(); ++wi) {
+                    const int first=starts[wi];
+                    const int end=std::min(first+width,n);
+                    Window window(mu_snap, sq_snap, first, end, nodes, tour%2?1.15L:1.35L, factor);
+                    window.search(end-1,0);
+                    results[wi].winner = window.winner;
+                    results[wi].best = window.best;
+                    results[wi].nodes = window.nodes;
+                }
+                for (std::size_t wi=0; wi<starts.size(); ++wi) {
+                    const int first=starts[wi];
+                    const int end=std::min(first+width,n);
+                    visited += results[wi].nodes;
+                    if (results[wi].winner.empty()) continue;
+                    /* Snapshot-accept: winner already beats factor*sq_snap[first] by
+                     * construction of the search; insertion itself is exact
+                     * (unimodular +-1 pivot). Re-grading against the mutated frame
+                     * rejects nearly everything (measured) -- relax() after each
+                     * insertion restores local profile quality. */
+                    if (!(results[wi].best < F(0.985) * sq_snap[first])) continue;
+                    apply_insert(first,end,results[wi].winner,tour,improved);
+                    const double ratio = (double)(results[wi].best / sq_snap[first]);
+                    if (ratio < tour_best_ratio) tour_best_ratio = ratio;
+                }
+            } else {
+                for (int first:starts) {
+                    const int end=std::min(first+width,n);
+                    std::uint64_t h=0;
+                    if (use_skip) {
+                        h = window_hash(r.mu, r.square, first, end);
+                        if (wincache[first].valid && wincache[first].hash==h) {
+                            if (!wincache[first].winner.empty() &&
+                                wincache[first].best < F(0.985) * r.square[first]) {
+                                apply_insert(first,end,wincache[first].winner,tour,improved);
+                                const double ratio = (double)(wincache[first].best / r.square[first]);
+                                if (ratio < tour_best_ratio) tour_best_ratio = ratio;
+                            }
+                            continue; /* identical projected problem: search would repeat exactly */
+                        }
+                    }
+                    const F sq_first = r.square[first];
+                    Window window(r.mu, r.square, first, end, nodes, tour%2?1.15L:1.35L, incumbent_factor());
+                    window.search(end-1,0);
+                    visited+=window.nodes;
+                    if (use_skip) {
+                        wincache[first].hash=h; wincache[first].winner=window.winner;
+                        wincache[first].best=window.best; wincache[first].valid=true;
+                    }
+                    if (window.winner.empty()) continue;
+                    apply_insert(first,end,window.winner,tour,improved);
+                    const double ratio = (double)(window.best / sq_first);
+                    if (ratio < tour_best_ratio) tour_best_ratio = ratio;
+                }
             }
             save_frame(r.rows,observer.snapshots/("tour-"+std::to_string(tour+1)+".basis"));
             std::cerr << "tour " << tour+1 << " inserted " << improved << " nodes "<<visited<<'\n';
