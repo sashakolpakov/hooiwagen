@@ -130,6 +130,19 @@ python3 ../pipeline.py --index 53 --seed 999 --leader-norm 1727 \
 python3 ../pipeline.py --index 53 --seeds 0:500 --lll-only   # fast scan first
 ```
 
+**Acceptance thresholds (measured live, 27 Dec 2026).** The server's
+printed "Norm to beat" depends on the seed: for catalog seeds it is the
+rank-wide leader norm; for non-catalog seeds it is a Hermite-style bound
+per rank — {52:1948, 54:1984, 56:2015, 58:2050, 60:2086, 64:2150,
+66:2180, 70:2246, 72:2272}. A vector beats the printed threshold on a
+non-catalog seed even when it does not beat the rank leader. Cheap-win
+pipeline: screen seeds with `screen.py` (mint + FLINT-LLL, keep hits with
+LLL norm < threshold), probe-submit each hit's LLL vector, and harvest
+`Congratulations` responses (then registry/record-status as in §6).
+Catalog membership is seed-specific and only revealed by the printed
+threshold, so probe every hit; enumeration at (leader−1)² caps on
+catalog seeds remains the hard path (12h of it found nothing).
+
 Ranks < 52 are catalog-blocked server-side (probed live): no submission
 format works there, whatever the vector. Modern NTL builds mint
 *different* determinants and fail membership — use the compat generator.
