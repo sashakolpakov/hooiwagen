@@ -49,4 +49,54 @@ A C++ search through complete rotation orbits shortened two of the twelve shorte
 
 On the root lattice D₈, signed shifts of one shortest vector recover 16 of 112. The complete searches returned all seven orbits in 0.310 s with fplll and 0.245 s with Hooiwagen. [Comparison protocol, run records and reproduction instructions](code/experiments/coefficient-prime-panels/darmstadt/README.md) · [Complete signed vector lists](code/experiments/coefficient-prime-panels/darmstadt/shortest-vectors.json.gz)
 
-[Research notes](notes/README.md) · [Code and saved evidence](code/README.md) · [Formalization](formalization/README.md) · [References](references/README.md) · [Historical editions](references/manuscript-editions/README.md)
+## Registry glimpse — our best records from Darmstadt, independent of the organizer halls
+
+The source of truth for every vector mentioned above is the local registry
+database `code/experiments/coefficient-prime-panels/darmstadt/submissions/entries.sqlite3`
+(regenerable with `registry.py rebuild`; the DB itself is not in git). Current contents:
+
+- **29,429 distinct verified signed vectors** over **2,337 organizer fixtures**
+  spanning ranks 4–1024 (208 distinct ranks), each vector `Basis.verify`-checked
+  against its literal HNF at ingest;
+- **189 server-accepted entries** (178 Approx-SVP + 11 SVP) recorded from
+  organizer `Congratulations` responses;
+- best local squared norms at the low SVP ranks, tied with or near the public
+  leaders (ties are archived, never resubmitted): rank 52 → 2,981,515;
+  54 → 3,204,574; 56 → 3,346,066; 58 → 3,399,716; 60 → 3,037,456;
+  64 → 3,861,027; 66 → 3,937,870; 70 → 4,027,791; 72 → 4,168,736.
+
+Query it directly, e.g. best verified vector per rank:
+
+```sh
+sqlite3 code/experiments/coefficient-prime-panels/darmstadt/submissions/entries.sqlite3 \
+  "SELECT i.rank, min(CAST(e.q AS INTEGER)) FROM entries e JOIN inputs i USING(hnf_sha)
+   GROUP BY i.rank ORDER BY i.rank;"
+```
+
+The organizer standings pages are treated as claims to verify, not as data:
+every posted vector we use is first re-verified locally, and our records are
+tracked from the database outward (see [PIPELINE.md](PIPELINE.md) for the
+push-button runbook).
+
+## SVP verification vs the organizer's Gaussian-heuristic numbers
+
+Our SVP verification is exact integer arithmetic and deliberately diverges
+from the organizer's heuristic figures, which are unrealistically low in
+both directions of comparison:
+
+- **Exact here:** `Basis.verify` checks lattice membership by the HNF
+  first-column congruence and recomputes the squared norm in integers.
+  Exhaustive enumeration (`enum_fast`, MPFR Gram–Schmidt + GMP leaves)
+  certifies minima and closures: ranks 16/18/20 have certified minima
+  1,284,508 / 1,399,113 / 1,486,997, and the lattices 52-53-246, 54-81-65,
+  56-87-21, 60-93-1 are proved to contain no vector below their caps.
+- **Heuristic there:** the submission server prints Gaussian-heuristic
+  "approximations" that are misnormalized by orders of magnitude — e.g. for
+  a rank-60 fixture it reports `det(L)^(1/n) ≈ 1.98` and `λ₁(L) ≈ 1.01`,
+  while the true determinant root is ≈10¹⁰ and the true shortest norm is
+  ≈2·10³. The SVP cutoffs at ranks 4, 6 and 10 lie **below the exact
+  minima**, so no qualifying SVP vector exists there at all — a GH-based
+  cutoff cannot be attained. Where the organizer's heuristic numbers and
+  exact verification disagree, the exact certificates above are the record.
+
+[PIPELINE.md](PIPELINE.md) · [Research notes](notes/README.md) · [Code and saved evidence](code/README.md) · [Formalization](formalization/README.md) · [References](references/README.md) · [Historical editions](references/manuscript-editions/README.md)

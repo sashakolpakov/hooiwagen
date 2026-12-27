@@ -1,0 +1,192 @@
+/* enum_fast: pruned Schnorr-Euchner enumeration over a basis file.
+ * Gram-Schmidt in MPFR (224-bit), DFS enumeration in long double with
+ * radius pruning, exact leaf verification with GMP integers.
+ * Usage: enum_fast BASIS R2 NODES OUTFILE
+ *   Finds min-q nonzero combination with q <= R2 (best kept, written to
+ *   OUTFILE whenever improved: coefficients c_0..c_{n-1} then q).
+ */
+#define _GNU_SOURCE
+#include <stdio.h>
+#include <stdlib.h>
+#include <string.h>
+#include <math.h>
+#include <time.h>
+#include <stdint.h>
+#include <gmp.h>
+#include <mpfr.h>
+
+static int n;
+static mpz_t *B;              /* n*n row-major */
+static long double *mu;       /* mu[j*n+i], j>i */
+static long double *bnorm;    /* ||b*_i||^2 */
+static long long *coef;
+static long double *ctr;      /* incremental centers */
+static mpz_t *vec;            /* scratch for leaf eval */
+static mpz_t best_q;
+static int have_best = 0;
+static long double best_ld = 0;
+static long double R2_ld;
+static unsigned long long nodes = 0, node_budget = 0;
+static FILE *outf = NULL;
+static struct timespec t0spec;
+
+static double elapsed_s(void) {
+    struct timespec t; clock_gettime(CLOCK_MONOTONIC, &t);
+    return (t.tv_sec - t0spec.tv_sec) + (t.tv_nsec - t0spec.tv_nsec) * 1e-9;
+}
+
+static void save_best(mpz_t q) {
+    mpz_set(best_q, q); have_best = 1;
+    best_ld = (long double)mpz_get_d(best_q);
+    if (outf) {
+        rewind(outf);
+        for (int i = 0; i < n; i++) fprintf(outf, "%lld%c", coef[i], i + 1 == n ? ' ' : ' ');
+        char *s = mpz_get_str(NULL, 10, q);
+        fprintf(outf, "%s\n", s); free(s);
+        fflush(outf);
+    }
+}
+
+static void leaf_eval(long double partial) {
+    if (have_best && partial >= best_ld * (1.0L - 1e-9L)) return;
+    if (!have_best && getenv("ENUM_CRACK") && partial > R2_ld * (1.0L - 1e-9L)) return;
+    int allzero = 1;
+    for (int i = 0; i < n; i++) if (coef[i]) { allzero = 0; break; }
+    if (allzero) return;
+    for (int k = 0; k < n; k++) mpz_set_ui(vec[k], 0);
+    for (int i = 0; i < n; i++) {
+        long long c = coef[i];
+        if (!c) continue;
+        unsigned long uc = c > 0 ? (unsigned long)c : (unsigned long)(-c);
+        for (int k = 0; k < n; k++) {
+            if (c > 0) mpz_addmul_ui(vec[k], B[i * n + k], uc);
+            else       mpz_submul_ui(vec[k], B[i * n + k], uc);
+        }
+    }
+    mpz_t q, tmp; mpz_inits(q, tmp, NULL);
+    mpz_set_ui(q, 0);
+    for (int k = 0; k < n; k++) {
+        mpz_mul(tmp, vec[k], vec[k]);
+        mpz_add(q, q, tmp);
+    }
+    if (mpz_cmp(q, best_q) < 0) save_best(q);
+    mpz_clears(q, tmp, NULL);
+}
+
+static void dfs(int i, long double partial) {
+    if (nodes >= node_budget) return;
+    if (i < 0) { leaf_eval(partial); return; }
+    long double limit = have_best ? best_ld : R2_ld;
+    limit = limit * (1.0L + 4e-12L) + 1e-6L;
+    long double rem = limit - partial;
+    if (rem < 0) return;
+    long double cval = ctr[i];
+    long long nearest = llrintl(cval);
+    long double Bi = bnorm[i];
+    for (long long t = 0;; t++) {
+        for (int s = 0; s < 2; s++) {
+            if (s == 1 && t == 0) continue;
+            long long cc = (s == 0) ? nearest + t : nearest - t;
+            long double d = (long double)cc - cval;
+            long double term = d * d * Bi;
+            if (partial + term > limit) continue;
+            coef[i] = cc;
+            nodes++;
+            if ((nodes & 0xFFFFFFULL) == 0) {
+                fprintf(stderr, "nodes=%llu elapsed=%.1f best=%d\n", nodes,
+                        elapsed_s(), have_best);
+                fflush(stderr);
+                if (nodes >= node_budget) return;
+            }
+            if (cc) for (int k = 0; k < i; k++) ctr[k] -= mu[i * n + k] * (long double)cc;
+            dfs(i - 1, partial + term);
+            if (cc) for (int k = 0; k < i; k++) ctr[k] += mu[i * n + k] * (long double)cc;
+            if (nodes >= node_budget) return;
+        }
+        long double d1 = fabsl((long double)(nearest + t + 1) - cval);
+        long double d2 = fabsl((long double)(nearest - t - 1) - cval);
+        long double dnext = d1 < d2 ? d1 : d2;
+        if (dnext * dnext * Bi > rem) break;
+    }
+    coef[i] = 0;
+}
+
+int main(int argc, char **argv) {
+    clock_gettime(CLOCK_MONOTONIC, &t0spec);
+    if (argc < 5) { fprintf(stderr, "usage: enum_fast BASIS R2 NODES OUTFILE\n"); return 2; }
+    const char *basis_path = argv[1];
+    unsigned long long R2 = strtoull(argv[2], NULL, 10);
+    node_budget = strtoull(argv[3], NULL, 10);
+    const char *out_path = argv[4];
+
+    FILE *f = fopen(basis_path, "r");
+    if (!f) { perror("fopen basis"); return 1; }
+    /* n = tokens on first line */
+    char *line = NULL; size_t cap = 0;
+    ssize_t len = getline(&line, &cap, f);
+    if (len < 0) { fprintf(stderr, "empty basis\n"); return 1; }
+    n = 0; { char *p = line; while (*p) { while (*p==' '||*p=='\t'||*p=='\r'||*p=='\n') p++; if (!*p) break; n++; while (*p && *p!=' '&&*p!='\t'&&*p!='\r'&&*p!='\n') p++; } }
+    free(line);
+    rewind(f);
+    fprintf(stderr, "n=%d R2=%llu budget=%llu\n", n, R2, node_budget); fflush(stderr);
+
+    B = malloc(sizeof(mpz_t) * (size_t)n * n);
+    for (int i = 0; i < n * n; i++) {
+        char tok[4096];
+        if (fscanf(f, "%4095s", tok) != 1) { fprintf(stderr, "short basis at %d\n", i); return 1; }
+        mpz_init(B[i]); mpz_set_str(B[i], tok, 10);
+    }
+    fclose(f);
+
+    /* Gram-Schmidt in MPFR */
+    const int PREC = 224;
+    mpfr_t **bstar = malloc(sizeof(mpfr_t*) * n);
+    for (int i = 0; i < n; i++) { bstar[i] = malloc(sizeof(mpfr_t) * n); for (int k = 0; k < n; k++) mpfr_init2(bstar[i][k], PREC); }
+    mu = calloc((size_t)n * n, sizeof(long double));
+    bnorm = malloc(sizeof(long double) * n);
+    mpfr_t *v = malloc(sizeof(mpfr_t) * n);
+    for (int k = 0; k < n; k++) mpfr_init2(v[k], PREC);
+    mpfr_t num, den, mui, tmp; mpfr_inits2(PREC, num, den, mui, tmp, NULL);
+    for (int i = 0; i < n; i++) {
+        for (int k = 0; k < n; k++) mpfr_set_z(v[k], B[i * n + k], MPFR_RNDN);
+        for (int j = 0; j < i; j++) {
+            mpfr_set_ui(num, 0, MPFR_RNDN);
+            for (int k = 0; k < n; k++) { mpfr_mul(tmp, v[k], bstar[j][k], MPFR_RNDN); mpfr_add(num, num, tmp, MPFR_RNDN); }
+            /* den = ||bstar_j||^2 recomputed from stored bnorm via mpfr below */
+            mpfr_set_ui(den, 0, MPFR_RNDN);
+            for (int k = 0; k < n; k++) { mpfr_mul(tmp, bstar[j][k], bstar[j][k], MPFR_RNDN); mpfr_add(den, den, tmp, MPFR_RNDN); }
+            mpfr_div(mui, num, den, MPFR_RNDN);
+            mu[j * n + i] = mpfr_get_ld(mui, MPFR_RNDD);
+            for (int k = 0; k < n; k++) { mpfr_mul(tmp, mui, bstar[j][k], MPFR_RNDN); mpfr_sub(v[k], v[k], tmp, MPFR_RNDN); }
+        }
+        for (int k = 0; k < n; k++) mpfr_set(bstar[i][k], v[k], MPFR_RNDN);
+        mpfr_set_ui(den, 0, MPFR_RNDN);
+        for (int k = 0; k < n; k++) { mpfr_mul(tmp, v[k], v[k], MPFR_RNDN); mpfr_add(den, den, tmp, MPFR_RNDN); }
+        bnorm[i] = mpfr_get_ld(den, MPFR_RNDU);
+        if (i % 50 == 0) { fprintf(stderr, "GS %d elapsed=%.1f\n", i, elapsed_s()); fflush(stderr); }
+    }
+    fprintf(stderr, "GS done elapsed=%.1f Bmin=%.6Le Bmax=%.6Le\n", elapsed_s(),
+            bnorm[0], bnorm[n - 1]); fflush(stderr);
+
+    coef = calloc(n, sizeof(long long));
+    ctr = calloc(n, sizeof(long double));
+    vec = malloc(sizeof(mpz_t) * n);
+    for (int i = 0; i < n; i++) mpz_init(vec[i]);
+    mpz_init_set_ui(best_q, 0);
+    /* best_q init = R2+1 sentinel via have_best=0 and limit logic: set best_q=R2+1 */
+    mpz_set_ui(best_q, 0); { mpz_t r; mpz_init_set_ui(r, R2); mpz_add_ui(best_q, r, 1); mpz_clear(r); }
+    R2_ld = (long double)R2;
+    best_ld = R2_ld + 1.0L;
+    outf = fopen(out_path, "w");
+    if (!outf) { perror("fopen out"); return 1; }
+
+    dfs(n - 1, 0.0L);
+
+    fprintf(stderr, "ENUM DONE nodes=%llu found=%d elapsed=%.1f\n", nodes, have_best, elapsed_s());
+    if (have_best) {
+        char *s = mpz_get_str(NULL, 10, best_q);
+        fprintf(stderr, "BEST q=%s\n", s); free(s);
+    }
+    fclose(outf);
+    return 0;
+}

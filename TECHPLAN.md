@@ -288,3 +288,172 @@ In the [two T09 pairs](code/experiments/coefficient-prime-panels/darmstadt/submi
 Median combined CPU time for **these two report operations** fell from **25.170 to 1.407 seconds** including index construction, a 94.41% reduction. At those rates, 1,000 repetitions of the same two operations would save 6.60 CPU-hours. We have no measured production volume or estimate for a complete indexed refresh.
 
 Test T09 in an isolated end-to-end refresh before changing the published schema. Compare every report and the logical database contents on a second snapshot, measure database size and write costs, and include the rollback and change cases above. The production refresh, audit and summary commands remain unchanged.
+
+## Winning strategies distilled from past wins (26 December 2026)
+
+Distilled from the measured record above, MANUAL §8.4–§8.8/§10.4, the
+submission queue history, and the certified-minima archive. Each item cites
+the win or measurement that earned it; anti-patterns are measured losses.
+
+### What produced accepted records
+
+1. **Tightened-cap chaining from the best frame.** Relaunch each round from
+   the best terminal/tour/best-outside frame with cap set to the rank-wide
+   leader's `(norm-1)^2`, escalating width/tours one 3600 s round at a time.
+   Measured chain (442-443-0, §8.6): 7.11e12 → 2.14e12 → 1.50e12 → 9.20e11 →
+   5.37e11 → 3.64e11 → 2.77e11 → 2.07e11 → **181,822,971,283 qualifier**, then
+   eight further recorded improvements to 73,817,693,217. The 310 and 306
+   chains stepped down the same way (27.2e9 → 22.1e9 → 18.3e9 → 11.7e9 →
+   10.8e9; Brayon's 39.4e9 beaten to 30.4e9 → 15.7e9 → 10.2e9).
+2. **Vacancy filling.** Where no leader exists, any verified qualifier below
+   the organizer cutoff takes the rank (442 filled 23 Dec 2026, accepted at
+   norm 271694; earlier SVP vacancy fills in the queue history).
+3. **Same-lattice tightened beats.** Cold tightened searches with
+   cap = posted q − 1 beat Brayon's posted vectors on their own lattices
+   (348: 47,592,810,900 < 94,071,391,935; 344, 342, 366 likewise, 24 Dec).
+   Gate is rank-wide integer norm, so always re-derive the cap from a fresh
+   hall parse — a same-lattice cap is not the rank cap (316-634: our verified
+   167,829 beat Brayon's 176,012 on that lattice, but rank 316's leader is
+   Smith's 35,026 at index 317; submission correctly rejected).
+4. **Prep diversity arms, try-both and keep the verified minimum.**
+   Tower-order prep wins −15.2% and −48.3% on 2 of 6 measured inputs and
+   loses +10–18% on three (§8.5); centered+live-phase won 1 of 4 (§8.4).
+   Dyadic bitrev window order is the campaign default. Diversity changes the
+   prep path and the local minimum reached; it is not a decoder.
+5. **Projected tours with exact phase readout.** The bench's projected tours
+   plus exact phase grades and signed physical readout produced the recent
+   qualifiers (e.g. seed316benchU4 exact-phase q=28,166,553,525). Every
+   returned word is `Basis.verify`-checked against the literal organizer
+   HNF — no exceptions (§8.8).
+6. **External BKZ frame surgery, adopted only on a completed win.** A stock
+   BKZ frame between Hooiwagen searches helped at vacancy ranks (§8.6), but
+   only completed tours whose frame beats its input count. Stock fplll BKZ
+   does not complete at rank ≥256 on this host (Babai faults/timeout flush),
+   so the bench's own projected tours are the reliable engine there; the
+   C BKZ-block engine (`bkz_fast`) is the replacement path.
+7. **Seeded warm starts from posted leader vectors.** FLINT exact
+   unimodular completion (20–45 s, verified `U@Uinv=I`, row 0 = posted
+   vector) replaces the CRT pipeline that burned 8 h without finishing.
+   Seeded benches reproduce the seed as baseline best_native; tours must
+   beat the seed q to matter.
+8. **Exact enumeration for certification and small-rank finds.**
+   `enum_fast` (MPFR Gram–Schmidt, long-double DFS, GMP exact leaves)
+   exhaustively proved no sub-cap vector exists on lattices 52-53-246,
+   54-81-65, 56-87-21 and 60-93-1 (found=0 at cap radius), matching the
+   certified-minima archive's closed-ball/signed-shell proofs. Certification
+   tells us where to stop spending; at small ranks the same enumeration
+   finds sub-cap vectors where they exist.
+9. **Pruned enumeration with count-proportional budgets** recovered the
+   q=3329 plants at k=64/128. Budgets must be `(assigned fraction)^alpha`
+   shaped; GS-mass-proportional budgets starve tail levels and cut the plant
+   (measured negative result).
+10. **Saturation with immediate refill.** Chains compound only if frames
+    keep cycling: refill finished slots at once, keep the remote saturated,
+    and cap bench threads (OMP/BLAS=1) plus boost enum session scopes
+    (`cpu.weight`) — session-scope fairness otherwise flattens all
+    priorities to ~2% CPU each (measured 26 Dec 2026).
+
+### Anti-patterns (measured losses, do not repeat)
+
+- Width escalation alone on a plateaued frame: `best_phase` returns the
+  input frame's own value unchanged round after round.
+- Centered metric on prime/twice-prime-ineligible conductors (crashes);
+  tower-order combined with `--resume-precision` or `--basis` (no effect).
+- Same-lattice caps mistaken for rank caps; submitting ties (105 rejected
+  25 Dec — the server compares integer norm rank-wide).
+- CRT prime budgets sized by guesswork (500/900 primes, 8 h, no finish)
+  where an exact FLINT inverse takes 20 s.
+- Duplicate launches of the same round: herd thread load (~170 on 28
+  cores) starved every worker to single-digit CPU percentages.
+
+## Attack plan vs Smith (27 Dec 2026; exclusive 120 vCPU host)
+
+Compute baseline: Smith's 560 entry is BKZ-101, 514.7 h on a dual Xeon
+Gold 6430 platform (~56 cores, ~29k core-hours for one tour). Our
+exclusive 120 vCPU is ~2.1x his core count forever, not per tour.
+Conclusion: do not race beta-101 at 560 head-on. Win by (a) complete
+enumeration where it is exact (n <= ~110), (b) seeded long BKZ tours
+interlaced with Hooiwagen benches at mid ranks over weeks, and
+(c) taking every vacant/weak rank, where retaking costs Smith a
+500 h-class tour he will not spend everywhere.
+
+### Tier 1 — beatable now (fleet already executing)
+
+- SVP 78-110 crack lattices (68 ZIP lattices): exhaustive `enum_fast4`
+  at rank caps + `bkz_fast7` tours + escalated benches. Weak/non-Smith
+  leaders: Zhao 92/100, Deneuville 84/96, Ishiguro 80, Li/Kuo 104,
+  Hashimoto/Wang 108/110, Brayon 78/82/88/102/106. Any find with integer
+  norm <= rank leader - 1 is a record (submit; then retighten that
+  rank's caps to the new leader).
+- SVP 52-72 certifications: 52/54/56/60 already proved closed
+  (found=0 at cap); 58/64/66/70/72 hunts running. A find beats the
+  rank; closure frees cores for Tier 2.
+- Approx closest norm gaps (ours vs Smith): 378 (152460 vs 89683,
+  1.70x), 442 (271694 vs 137239, 1.98x), 228 (24416 vs 11137, 2.19x).
+  Seeded BKZ tours + tightened-cap chaining here first among Approx.
+
+### Tier 2 — seeded long war, Smith mid ranks (306/310/316/346/352)
+
+FLINT-seeded bases (row 0 = his posted vector) -> `bkz_fast7` beta-60
+tours (306/310 running; v7 full-space insertion accepts, det-checked)
+-> escalate beta-80 -> Hooiwagen bench interlace (extract -> seed ->
+shrink -> bench). Measured plateau risk: seeded benches alone return
+the seed vector unchanged, so frame quality must come from the tours,
+not width escalation. Gate: tour output Bmin < seed q (e.g. 306:
+< 946,656,720), then bench/enum for a sub-seed vector.
+
+### Tier 3 — vacancies and huge ranks (>=442, incl. 560)
+
+Vacancy protocol (S14/vac4): BKZ-20/30 frame, widths 66/78/90, tours 5,
+tightened caps. Exclusive cores now afford the 442-class preparation
+(758 s measured under shared load) without starving Tier 1. Each
+vacancy filled is a rank Smith must spend a 500 h-class tour to retake.
+560 stays a background lottery (his 498361 is 85x GH; a beta-80 seeded
+tour runs only in leftover weight).
+
+### Tier 4 — q=3329 (background)
+
+exact512 + ca hunts at low weight; plant recovery at 256 is a lottery
+ticket, not plan-critical.
+
+### Operating rules and decision gates
+
+- Weights: enum hunts 10000 (find/certify) > bkz tours 500-1000 >
+  benches 200 (OMP/BLAS=1). Refill finished slots instantly (15-min
+  automation loop); saturate 120 cores, never herd.
+- Submit only `Basis.verify`-passing vectors with integer norm <= the
+  fresh rank-wide leader - 1 (re-parse the hall live; never ties,
+  never reproductions of posted vectors).
+- Milestones: first crack find at 78-110 -> submit + retighten rank;
+  cert 58-72 closure -> cores to Tier 2; bkz306 beta-60 Bmin < seed q
+  -> seeded bench wave; 442 vac4 frame below cutoff/7.3 -> escalate.
+- Bigger compute only if Tier-2 beta-80 tours prove necessary and too
+  slow: same-provider larger instance (Lambda 120 -> 256+) is the
+  burst option. Decision gate is the beta-60 result, not now.
+
+## Generator / low-rank probe (27 Dec 2026): sub-52 ranks unsubmittable
+
+All 35 local candidates for the vacant ranks 4-48 (16 SVP + 19 Approx,
+`Basis.verify`-checked vs DB HNFs, `/tmp/cheap_candidates.json`) were
+probed live. Result: server silently rejects every sub-52 submission
+pre-check (form re-rendered with error-styled Vector label, no Checking
+section), under both `dimension=idx` and `dimension=rank` semantics.
+Rank 52 (idx53) processes normally. The submission catalog therefore
+starts at rank 52; the 4-48 vacancies are permanent from the form's
+point of view. Controls confirm the pipeline: previously accepted
+vectors (idx521, idx186, idx53) get Checking + norm verdicts, and a
+junk vector (e1) gets "not in the lattice" — membership is genuinely
+checked against the server's lattice.
+
+Generator route also closed as-is: `find_determinant` uses NTL's
+seeded PRNG (`SetSeed` + `RandomLen_ZZ` + `ProbPrime` stepping), whose
+stream differs between the organizer's original NTL build (the ZIP
+fixtures / server lattice) and current Ubuntu libntl. A short vector
+from our locally generated (186,0) lattice (q=7,672,319) was rejected
+as "not in the lattice with seed 0 and index 186", while the DB/ZIP
+vector for the same fixture passes. Minting server-identical fixtures
+for arbitrary seeds would require reimplementing the organizer-era
+NTL PRNG stream exactly (validatable against the 2,337 ZIP dets in
+`inputs/`); even then, sub-52 ranks would remain catalog-blocked.
+Seed-lottery at ranks >=52 via reproduced PRNG is a possible future
+lever, not a cheap win.
