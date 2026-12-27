@@ -360,12 +360,14 @@ def search(args, original, polynomial, frame, worker, deadline, report, other_ta
     shared = observe_caps is not None
     native_caps = observe_caps if shared else (low, cap)
     best = None
-    for width in dict.fromkeys(min(w, support) for w in args.widths):
+    ramp = getattr(args, "delta_ramp_values", None)
+    for stage_i, width in enumerate(dict.fromkeys(min(w, support) for w in args.widths)):
         if time.monotonic() >= deadline:
             return "wall limit before next search stage"
         stage = args.output/f"width-{width}"
         stage.mkdir()
-        settings = [995, 1000, args.native_metric, width, args.tours, args.nodes, *native_caps]
+        delta_num = ramp[min(stage_i, len(ramp) - 1)] if ramp else 995
+        settings = [delta_num, 1000, args.native_metric, width, args.tours, args.nodes, *native_caps]
         if args.wide_search:
             parameters = [support, *settings]
             physical = frame
@@ -585,6 +587,7 @@ def benchmark(args):
                   tours=args.tours, nodes_per_window=args.nodes, basis_source="provided" if args.basis else "cold HNF",
                   compiler=[], preparation=[], stages=[], qualifier=None)
     report["targets"] = {label: targets[label] for label in labels}
+    report["delta_ramp"] = args.delta_ramp_values
     report["runner_sha256"] = digest(Path(__file__).read_bytes())
     if args.centered_cycle is not None:
         report["ambient_centered_cycle"] = args.centered_cycle
@@ -747,6 +750,10 @@ def main():
                         help="Preparation-only tail-grid coordinate order (step = smallest factor of support-1); search stays in natural coordinates")
     parser.add_argument("--tower-step", type=int, default=None,
                         help="Preparation tail-grid step (e.g. a conductor relative degree); implies --tower-order")
+    parser.add_argument("--delta-ramp", default=None,
+                        help="Comma list of LLL delta numerators (denominator 1000) by width stage, "
+                             "e.g. 990,995,999 (progressive BKZ economy); the last value repeats. "
+                             "Default: constant 995")
     args = parser.parse_args()
     if min(args.widths) < 2 or args.tours < 1 or args.nodes < 1 or args.seconds <= 0:
         parser.error("Use positive budgets and projected widths of at least two")
@@ -758,6 +765,16 @@ def main():
         parser.error("Shared search requires --hall both and --wide-search")
     if args.live_prime_phase and not args.wide_search:
         parser.error("Live prime phase pricing requires --wide-search")
+    if args.delta_ramp is not None:
+        try:
+            vals = [int(x) for x in args.delta_ramp.split(",") if x.strip()]
+        except ValueError:
+            parser.error("--delta-ramp expects comma-separated integers")
+        if not vals or any(not (250 < v < 1000) for v in vals):
+            parser.error("--delta-ramp values must lie in (250, 1000)")
+        args.delta_ramp_values = vals
+    else:
+        args.delta_ramp_values = None
     if args.window_order in ("spread", "bitrev") and not args.wide_search:
         parser.error("Spread window order requires --wide-search")
     return benchmark(args)
