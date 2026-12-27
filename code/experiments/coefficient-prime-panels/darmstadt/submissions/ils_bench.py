@@ -19,14 +19,16 @@ def best_q_of(result):
     return None
 
 best_rows = read_rows(FRAME)
-best_q = None
+best_q = min(sum(x*x for x in r) for r in best_rows)  # elitist floor: never lose the starting frame's best row
 rng = random.Random(20261227)
 for rnd in range(ROUNDS):
     cur = [r[:] for r in best_rows]
     n = len(cur)
+    argmin = min(range(n), key=lambda i: sum(x*x for x in cur[i]))
     kicks = 4 + 4 * rnd  # escalate perturbation on stagnation rounds (elitist resets each round)
     for _ in range(kicks):
-        i, j = rng.sample(range(n), 2)
+        i = rng.randrange(n); j = rng.randrange(n)
+        if i == j or i == argmin: continue  # protect the incumbent best row from kicks
         c = rng.choice([-2,-1,1,2])
         cur[i] = [a + c*b for a, b in zip(cur[i], cur[j])]
     pert = OUT / f"perturbed_r{rnd}.basis"; write_rows(pert, cur)
