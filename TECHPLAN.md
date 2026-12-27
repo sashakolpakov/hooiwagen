@@ -365,3 +365,68 @@ the win or measurement that earned it; anti-patterns are measured losses.
   where an exact FLINT inverse takes 20 s.
 - Duplicate launches of the same round: herd thread load (~170 on 28
   cores) starved every worker to single-digit CPU percentages.
+
+## Attack plan vs Smith (27 Dec 2026; exclusive 120 vCPU host)
+
+Compute baseline: Smith's 560 entry is BKZ-101, 514.7 h on a dual Xeon
+Gold 6430 platform (~56 cores, ~29k core-hours for one tour). Our
+exclusive 120 vCPU is ~2.1x his core count forever, not per tour.
+Conclusion: do not race beta-101 at 560 head-on. Win by (a) complete
+enumeration where it is exact (n <= ~110), (b) seeded long BKZ tours
+interlaced with Hooiwagen benches at mid ranks over weeks, and
+(c) taking every vacant/weak rank, where retaking costs Smith a
+500 h-class tour he will not spend everywhere.
+
+### Tier 1 — beatable now (fleet already executing)
+
+- SVP 78-110 crack lattices (68 ZIP lattices): exhaustive `enum_fast4`
+  at rank caps + `bkz_fast7` tours + escalated benches. Weak/non-Smith
+  leaders: Zhao 92/100, Deneuville 84/96, Ishiguro 80, Li/Kuo 104,
+  Hashimoto/Wang 108/110, Brayon 78/82/88/102/106. Any find with integer
+  norm <= rank leader - 1 is a record (submit; then retighten that
+  rank's caps to the new leader).
+- SVP 52-72 certifications: 52/54/56/60 already proved closed
+  (found=0 at cap); 58/64/66/70/72 hunts running. A find beats the
+  rank; closure frees cores for Tier 2.
+- Approx closest norm gaps (ours vs Smith): 378 (152460 vs 89683,
+  1.70x), 442 (271694 vs 137239, 1.98x), 228 (24416 vs 11137, 2.19x).
+  Seeded BKZ tours + tightened-cap chaining here first among Approx.
+
+### Tier 2 — seeded long war, Smith mid ranks (306/310/316/346/352)
+
+FLINT-seeded bases (row 0 = his posted vector) -> `bkz_fast7` beta-60
+tours (306/310 running; v7 full-space insertion accepts, det-checked)
+-> escalate beta-80 -> Hooiwagen bench interlace (extract -> seed ->
+shrink -> bench). Measured plateau risk: seeded benches alone return
+the seed vector unchanged, so frame quality must come from the tours,
+not width escalation. Gate: tour output Bmin < seed q (e.g. 306:
+< 946,656,720), then bench/enum for a sub-seed vector.
+
+### Tier 3 — vacancies and huge ranks (>=442, incl. 560)
+
+Vacancy protocol (S14/vac4): BKZ-20/30 frame, widths 66/78/90, tours 5,
+tightened caps. Exclusive cores now afford the 442-class preparation
+(758 s measured under shared load) without starving Tier 1. Each
+vacancy filled is a rank Smith must spend a 500 h-class tour to retake.
+560 stays a background lottery (his 498361 is 85x GH; a beta-80 seeded
+tour runs only in leftover weight).
+
+### Tier 4 — q=3329 (background)
+
+exact512 + ca hunts at low weight; plant recovery at 256 is a lottery
+ticket, not plan-critical.
+
+### Operating rules and decision gates
+
+- Weights: enum hunts 10000 (find/certify) > bkz tours 500-1000 >
+  benches 200 (OMP/BLAS=1). Refill finished slots instantly (15-min
+  automation loop); saturate 120 cores, never herd.
+- Submit only `Basis.verify`-passing vectors with integer norm <= the
+  fresh rank-wide leader - 1 (re-parse the hall live; never ties,
+  never reproductions of posted vectors).
+- Milestones: first crack find at 78-110 -> submit + retighten rank;
+  cert 58-72 closure -> cores to Tier 2; bkz306 beta-60 Bmin < seed q
+  -> seeded bench wave; 442 vac4 frame below cutoff/7.3 -> escalate.
+- Bigger compute only if Tier-2 beta-80 tours prove necessary and too
+  slow: same-provider larger instance (Lambda 120 -> 256+) is the
+  burst option. Decision gate is the beta-60 result, not now.
