@@ -512,3 +512,28 @@ budget on a rank-78 crack lattice (best q + terminal GS profile),
 (iii) seeded 306/310 frames vs their q gates. Until Phase 1 lands,
 `bkz_fast7` tours + bench interlace (extract -> seed -> shrink ->
 bench) remains the production path.
+
+Status 27 Dec 2026 (implemented + A/B on demo150-prog, local M5):
+worker insertion pre-existed (`observed_tours_wide_rows.cpp:insert`,
+unimodular +-1 pivot); added `--delta-ramp` (per-stage delta numerators;
+990/995/999 verified in stage params locally and remotely).
+Optimizations measured: (i) exact hash-skip of window re-enumeration
+(bit-identical projected Gram => identical winner) — stage CPU −23%,
+trajectory-identical logic, best improves only via saved time;
+(ii) global incumbent radius sharing — floor must stay ≥0.9× (a 0.05
+floor strangles all later windows: best 181M vs 53M, measured and
+reverted to 0.9); (iii) `F=double` + `-march=native -ffast-math` —
+CPU-neutral locally (FP was not the bottleneck; strided delta access
+and redundant enumeration are); (iv) OpenMP frozen-frame parallel
+batch (env `BENCH_PARALLEL=1`, snapshot-accept insertions) — executes
+8× CPU in 142s wall but final best 56.0M vs serial 48.1M at equal
+300s budget: stale-batch insertions degrade trajectory despite
+snapshot acceptance; NOT production. Rotation folding dropped:
+rotated winners are not supported on single windows of a reduced
+frame (combo support leaves the window), so no free insertions exist
+outside a rotation-closed basis. Production path: serial worker +
+hash-skip + incumbent(0.9) + delta ramp; parallel only via more
+lattice-level units. Tightening doctrine (uncapped start, cap =
+best−1 per round, warm-start from terminal frames — cold restarts
+lose progress, measured r3cent 64.1M vs warm r2 47.7M) is now the
+default launch pattern (bench5/6/7, auto_hunt waves, demo150/110).
