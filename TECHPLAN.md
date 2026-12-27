@@ -456,4 +456,59 @@ for arbitrary seeds would require reimplementing the organizer-era
 NTL PRNG stream exactly (validatable against the 2,337 ZIP dets in
 `inputs/`); even then, sub-52 ranks would remain catalog-blocked.
 Seed-lottery at ranks >=52 via reproduced PRNG is a possible future
-lever, not a cheap win.
+lever, not a cheap win. (Superseded same day: PRNG reproduced in
+`organizer-generator/`; minted-seed submissions pass server membership
+at rank >= 52 — the lottery is open. See PIPELINE.md §5.)
+
+## Progressive BKZ inside Hooiwagen (design, 27 Dec 2026)
+
+Question: implement progressive BKZ (escalating block sizes with
+insertion) natively in Hooiwagen instead of external fplll frames
+(`progressive_bkz.py` fails at k>=256: Babai segfaults). Key observation:
+`benchmark.py:search()` already is a progressive schedule — widths
+ascend, the worker returns a terminal frame, `verified_frame()` gates
+it, and the frame carries into the next width. What is missing is
+(a) insertion of enumerated block winners into the frame between/within
+tours and (b) a delta ramp (settings hardcode 995/1000).
+
+Design (worker-side, `observed_tours_wide_rows.cpp`):
+
+1. **Insertion at tour boundaries.** Port `bkz_fast7`'s det-safe rule:
+   block winner combo -> coordinates in the FULL frame Gram-Schmidt
+   basis (support-sized, not block-truncated — the truncated-coordinate
+   bug broke determinants until full suffix coords + modular det
+   rollback fixed it). Drop the now-dependent row; accept only if the
+   GS profile (sum log bnorm) strictly decreases. Python's
+   `verified_frame` remains the backstop gate per stage.
+2. **Delta ramp.** `--delta-ramp 990,995,999` indexed by width stage,
+   replacing the constant 995 in stage settings. Cheap blocks first
+   (string reduction at low delta), quality later — the progressive-BKZ
+   economy, without fplll.
+3. **Tower reconciliation: none needed, by construction.** Tower-order
+   is a preparation-only column permutation, cleared before search
+   (`set_col_perm(None)`); search and insertion live in natural
+   coordinates. Restriction stays: tower-order is a no-op with
+   `--basis`/resume-precision, so progressive runs after tower prep
+   must start cold or from a tower-produced terminal frame.
+4. **Centered/live-phase reconciliation: phase guard.** In centered
+   metric the frame carries phase-0 representatives; an inserted combo
+   whose phase is nonzero would leave the represented coset and fail
+   `verified_frame`. Guard: compute candidate phase with the existing
+   live-layout parameters (`live_prime_cycle`/`live_phase_stride`,
+   `read_phases` machinery) and insert only phase-0 combos when
+   `native_metric` is centered. Physical runs are unaffected.
+5. **Support reconciliation: clip windows, keep tail untouched.**
+   Widths already clip to `min(w, support)`; insertion drop-row must
+   stay inside the support window and GS coordinates span the support
+   frame only. Outside-support identity tail is never touched, so
+   full-frame `verified_frame` composition is preserved.
+
+Rollout: Phase 0 (immediate) — call `bkz_fast7` as an external frame
+stage in the `auto_hunt.py` ladder (det-checked C tool, no fplll
+Babai exposure). Phase 1 — worker insertion + delta ramp behind
+`--bkz-insert` / `--delta-ramp` flags, validated by (i) scrambled-basis
+det-preservation test, (ii) A/B cold bench vs bench+insert at equal
+budget on a rank-78 crack lattice (best q + terminal GS profile),
+(iii) seeded 306/310 frames vs their q gates. Until Phase 1 lands,
+`bkz_fast7` tours + bench interlace (extract -> seed -> shrink ->
+bench) remains the production path.
