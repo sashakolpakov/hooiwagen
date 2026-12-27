@@ -114,7 +114,7 @@ def cap_flags(hall: str, cap):
     return ["--svp-q-max", str(cap), "--approx-q-max", str(cap)]
 
 
-def build_ladder(basis: Basis, hall: str, cap, seconds: int, with_bkz: bool):
+def build_ladder(basis: Basis, hall: str, cap, seconds: int, with_bkz: bool, with_bkz7: bool = False):
     """Pure function: the strategy ladder as data (unit-testable, dry-runnable)."""
     rank = basis.rank
     ws = width_ladder(rank)
@@ -148,6 +148,13 @@ def build_ladder(basis: Basis, hall: str, cap, seconds: int, with_bkz: bool):
                        "stage_seconds": min(1800, seconds)})
         bench("bkz40-frame-physical-bitrev", ["--window-order", "bitrev"], ws[1:],
               basis_from="bkz-frame")
+    if with_bkz7:
+        # Hooiwagen-native BKZ tours (bkz_fast7.c): det-checked projected
+        # insertion, no external fplll frame / Babai exposure.
+        stages.append({"name": "bkz7-frame", "kind": "bkz7",
+                       "stage_seconds": min(1800, seconds)})
+        bench("bkz7-frame-physical-bitrev", ["--window-order", "bitrev"], ws[1:],
+              basis_from="bkz7-frame")
     bench("escalate-tightened", ["--window-order", "bitrev"],
           [min(rank, ws[-1] + 12)], basis_from="best")
     return stages
@@ -205,13 +212,21 @@ def main():
     ap.add_argument("--db", type=Path, default=SUBMISSIONS / "entries.sqlite3")
     ap.add_argument("--python", default=sys.executable)
     ap.add_argument("--no-bkz", action="store_true", help="Skip the external BKZ-40 frame stage")
+    ap.add_argument("--bkz7", action="store_true",
+                    help="Add a Hooiwagen-native bkz_fast7 tour stage (det-checked insertion) before the escalate stage")
+    ap.add_argument("--bkz7-binary", default=os.environ.get("BKZ_FAST7", "bkz_fast7"),
+                    help="Path to bkz_fast7 binary (notes/q3329-experiments/bkz_fast7.c)")
+    ap.add_argument("--bkz7-block", type=int, default=60)
+    ap.add_argument("--delta-ramp", default=None,
+                    help="Passed to benchmark.py stages, e.g. 990,995,999")
     ap.add_argument("--max-stages", type=int, default=99)
     ap.add_argument("--dry-run", action="store_true", help="Print the ladder; execute nothing")
     args = ap.parse_args()
 
     basis = Basis.read(wire_bytes(args.fixture))
     cap, cap_src = resolve_cap(args, basis)
-    ladder = build_ladder(basis, args.hall, cap, args.seconds, with_bkz=not args.no_bkz)
+    ladder = build_ladder(basis, args.hall, cap, args.seconds, with_bkz=not args.no_bkz,
+                          with_bkz7=args.bkz7)
     print(f"input: rank={basis.rank} index={basis.index} seed={basis.seed} sha={basis.sha[:12]}")
     print(f"hall={args.hall} cap={cap} ({cap_src}) centered_eligible={centered_eligible(basis.index)}")
     for i, st in enumerate(ladder):
@@ -229,11 +244,15 @@ def main():
             elif st["kind"] == "bkz":
                 print(f"  {args.python} {BKZ} <best-terminal> <out> --blocks 40 "
                       f"--max-seconds-per-stage {st['stage_seconds']}")
+            elif st["kind"] == "bkz7":
+                print(f"  {args.bkz7_binary} <best-terminal> {args.bkz7_block} "
+                      f"<out>/frame-bk7.basis 200000000 5")
         return 0
 
     args.out.mkdir(parents=True, exist_ok=True)
     best_frame = None
     bkz_frame = None
+    bkz7_frame = None
     best_q = None
     for i, st in enumerate(ladder[:args.max_stages]):
         rec = {"name": st["name"], "kind": st["kind"]}
@@ -261,6 +280,27 @@ def main():
             except subprocess.TimeoutExpired:
                 rec["status"] = "timeout"
             continue
+        if st["kind"] == "bkz7":
+            if best_frame is None:
+                rec["status"] = "skipped: no frame from earlier stages"
+                continue
+            outdir = args.out / st["name"]
+            outdir.mkdir(parents=True, exist_ok=True)
+            frame7 = outdir / "frame-bk7.basis"
+            cmd = [args.bkz7_binary, str(best_frame), str(args.bkz7_block), str(frame7),
+                   "200000000", "5"]
+            rec["cmd"] = " ".join(cmd)
+            try:
+                r, wall = run_local(cmd, timeout=st["stage_seconds"] + 600)
+                rec["wall"] = round(wall, 1); rec["rc"] = r.returncode
+                if frame7.exists():
+                    bkz7_frame = frame7
+                    rec["status"] = "frame ready"
+                else:
+                    rec["status"] = "no frame produced (see bkz7 log: " + r.stderr.strip()[-300:] + ")"
+            except Exception as e:
+                rec["status"] = f"bkz7 error: {e}"
+            continue
         # bench stage
         outdir = args.out / st["name"]
         if outdir.exists():
@@ -268,11 +308,15 @@ def main():
         cmd = [args.python, str(BENCH), str(args.fixture), str(outdir)] + st["args"]
         if st.get("basis_from") == "bkz-frame" and bkz_frame:
             cmd += ["--basis", str(bkz_frame)]
+        elif st.get("basis_from") == "bkz7-frame" and bkz7_frame:
+            cmd += ["--basis", str(bkz7_frame)]
         elif st.get("basis_from") == "best" and best_frame:
             cmd += ["--basis", str(best_frame)]
             if best_q is not None and args.leader_q is not None:
                 # tighten below the best verified word found so far
                 cmd = [c if not (c == "--approx-q-max") else c for c in cmd]
+        if args.delta_ramp:
+            cmd += ["--delta-ramp", args.delta_ramp]
         rec["cmd"] = " ".join(cmd)
         try:
             r, wall = run_local(cmd, timeout=args.seconds * 2 + 600)
