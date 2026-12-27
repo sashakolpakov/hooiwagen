@@ -430,3 +430,30 @@ ticket, not plan-critical.
 - Bigger compute only if Tier-2 beta-80 tours prove necessary and too
   slow: same-provider larger instance (Lambda 120 -> 256+) is the
   burst option. Decision gate is the beta-60 result, not now.
+
+## Generator / low-rank probe (27 Dec 2026): sub-52 ranks unsubmittable
+
+All 35 local candidates for the vacant ranks 4-48 (16 SVP + 19 Approx,
+`Basis.verify`-checked vs DB HNFs, `/tmp/cheap_candidates.json`) were
+probed live. Result: server silently rejects every sub-52 submission
+pre-check (form re-rendered with error-styled Vector label, no Checking
+section), under both `dimension=idx` and `dimension=rank` semantics.
+Rank 52 (idx53) processes normally. The submission catalog therefore
+starts at rank 52; the 4-48 vacancies are permanent from the form's
+point of view. Controls confirm the pipeline: previously accepted
+vectors (idx521, idx186, idx53) get Checking + norm verdicts, and a
+junk vector (e1) gets "not in the lattice" — membership is genuinely
+checked against the server's lattice.
+
+Generator route also closed as-is: `find_determinant` uses NTL's
+seeded PRNG (`SetSeed` + `RandomLen_ZZ` + `ProbPrime` stepping), whose
+stream differs between the organizer's original NTL build (the ZIP
+fixtures / server lattice) and current Ubuntu libntl. A short vector
+from our locally generated (186,0) lattice (q=7,672,319) was rejected
+as "not in the lattice with seed 0 and index 186", while the DB/ZIP
+vector for the same fixture passes. Minting server-identical fixtures
+for arbitrary seeds would require reimplementing the organizer-era
+NTL PRNG stream exactly (validatable against the 2,337 ZIP dets in
+`inputs/`); even then, sub-52 ranks would remain catalog-blocked.
+Seed-lottery at ranks >=52 via reproduced PRNG is a possible future
+lever, not a cheap win.
