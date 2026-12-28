@@ -23,7 +23,7 @@ best_q = min(sum(x*x for x in r) for r in best_rows)  # elitist floor: never los
 _env_best = os.environ.get("ILS_INIT_BEST")
 if _env_best and int(_env_best) < best_q:
     best_q = int(_env_best)  # carry known-best combo q from prior campaigns (not a frame row)
-rng = random.Random(20261227)
+rng = random.Random(int(os.environ.get("ILS_SEED", "20261227")))
 for rnd in range(ROUNDS):
     cur = [r[:] for r in best_rows]
     n = len(cur)
