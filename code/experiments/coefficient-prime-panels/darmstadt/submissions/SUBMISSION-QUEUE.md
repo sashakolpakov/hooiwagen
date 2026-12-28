@@ -838,3 +838,14 @@ beat2 Approx-tightened continuations from cold terminals; each verified, ingeste
 ```
 [57 241 255 -206 33 231 223 483 335 -135 6 277 187 -256 -26 35 -36 -244 -424 -58 -181 -72 -428 167 -257 24 72 145 -302 -201 247 189 150 -221 232 189 -53 260 -351 -422 140 63 -348 173 90 58 39 45 47 -81 -153 -56]
 ```
+
+### SVP rank 56 index 87 seed 429921 — q=2714992 (server norm 1648, accepted 2026-12-27, minted-seed lottery)
+
+- entry_id: cec565921cc93330c23275eb66289df9cbc110e67e536a5f6ef9e33b1c9ee528
+- vector file: vectors/87-429921/2714992-a5b02751c5cff22f.txt
+- provenance: compat-generator minted fixture, FLINT-LLL screened vector, Basis.verify-checked; server Congratulations (evidence/2026-12-27-minted-wins/)
+- vector:
+
+```
+[326 282 -45 -129 -202 385 290 -316 104 90 116 -293 166 -93 224 257 368 -104 -141 107 230 363 -98 266 462 -232 218 -94 39 134 9 190 144 437 -345 125 120 98 -183 -72 -128 300 -149 -486 145 216 163 -140 -268 73 28 -115 161 117 97 -131]
+```
