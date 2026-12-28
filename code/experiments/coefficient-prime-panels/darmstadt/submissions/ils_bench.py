@@ -45,13 +45,12 @@ for rnd in range(ROUNDS):
     if best_q: cmd += ["--svp-q-max",str(best_q-1),"--approx-q-max",str(best_q-1)]
     r = subprocess.run(cmd, capture_output=True, text=True, cwd=STOCK)
     res = json.loads((outdir/"result.json").read_text()) if (outdir/"result.json").exists() else {}
-    q = best_q_of(res) or best_q_of({"halls":{"approx":res.get("shared_search",{})}}) if False else None
-    # shared-search bests live under halls after finish(); fall back to trace scan
-    h = res.get("halls", {}).get("approx", {})
     q = None
-    for k in ("qualifier","best_native","best_phase"):
-        v = (h.get(k) or {}).get("q")
-        if v: q = int(v); break
+    for h in res.get("halls", {}).values():
+        if not isinstance(h, dict): continue
+        for k in ("qualifier","best_native","best_phase"):
+            v = (h.get(k) or {}).get("q")
+            if v and (q is None or int(v) < q): q = int(v)
     improved = q is not None and (best_q is None or q < best_q)
     with open(LOG, "a") as f:
         f.write(f"round {rnd}: kicks={kicks} best_q={q} improved={improved} (prev best={best_q})\n")
