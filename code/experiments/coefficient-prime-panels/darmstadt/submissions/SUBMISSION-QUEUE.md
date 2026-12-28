@@ -805,3 +805,25 @@ beat2 Approx-tightened continuations from cold terminals; each verified, ingeste
 ```
 [158 -138 -262 -7 254 355 245 170 536 -178 5 -130 -512 -7 -419 364 229 28 -30 -141 39 54 177 356 121 146 -312 -124 28 204 -217 69 54 -231 -158 24 56 37 -230 -394 98 51 81 365 -41 -135 -125 -210 198 -262 187 10]
 ```
+
+### SVP rank 52 index 53 seed 259320 — q=2421769 (server norm 1556, accepted 2026-12-27, minted-seed lottery)
+
+- entry_id: b35717049f46e0510b88b381d0d54bd3aa9423509a6bc4bbefeaaa9da36e6a50
+- vector file: vectors/53-259320/2421769-b67aa6a0cddb65f2.txt
+- provenance: compat-generator minted fixture, FLINT-LLL screened vector, Basis.verify-checked; server Congratulations (evidence/2026-12-27-minted-wins/)
+- vector:
+
+```
+[-358 98 -489 86 -26 43 45 -118 90 86 184 -212 293 247 46 443 -49 104 144 57 -210 -88 -133 15 110 269 -397 -91 -111 -19 -472 88 -156 -2 378 40 14 -124 -143 355 124 -291 381 -24 -89 -53 -217 89 293 72 443 -222]
+```
+
+### SVP rank 58 index 59 seed 264801 — q=2824352 (server norm 1681, accepted 2026-12-27, minted-seed lottery)
+
+- entry_id: 62be9e543b893c72045c56c367a3bc3854764e45d426811077e209ea688ecfa3
+- vector file: vectors/59-264801/2824352-2616b7e31f42d491.txt
+- provenance: compat-generator minted fixture, FLINT-LLL screened vector, Basis.verify-checked; server Congratulations (evidence/2026-12-27-minted-wins/)
+- vector:
+
+```
+[-12 -200 -82 -311 -237 354 156 -98 305 -252 -274 73 -151 -418 187 -149 -175 114 -55 -358 231 -116 160 216 -668 162 -153 -1 115 -121 -42 -221 29 189 30 123 33 -89 -93 -249 404 192 89 -72 130 480 -209 159 -190 -118 252 -16 293 249 -22 331 -200 -110]
+```
