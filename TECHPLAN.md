@@ -675,3 +675,16 @@ default launch pattern (bench5/6/7, auto_hunt waves, demo150/110).
   200 Δ18,326q; 162 Δ13,952q) across elitist ILS replicas, Wx variants, micro-kick, hybrid,
   SA3/SA4, prog, BKZ, and enum tracks. The incumbent combo per lattice acts as a hard floor
   for bench-search-based methods at current budgets.
+
+### 2026-12-29 hourly update #9 — BKZ180 completion, enum progress
+
+- **BKZ-7 tours on seeded frames (both complete):** 180 finished 3 sweeps at b0 = leader q
+  (12,575,592); 250 finished 3 sweeps at leader q (426,825,958). No sub-leader row produced
+  by BKZ on either frame. BKZ insertion alone does not cross micro-gaps.
+- **Enumeration on seeded frames:** enum180 (cap 12,496,224) at 28.1B nodes no find;
+  enum250 (cap 426,794,880) at 17.3B nodes no find; dim80x220 certification at 168.5B/200B
+  nodes, still no find (inconclusive until budget exhaustion).
+- **Mass seeded replicas / Wx / micro-kick / hybrid:** still flat through sampled rounds;
+  only original round-0 micro-gains stand (180 Δ7,207q; 250 Δ25,701q; 160 Δ6,142q).
+- **444/448/460 ILS descents:** still improving most rounds (444: 225.7B q; 448: 272.1B q;
+  460: 377.8B q) — far from the server Hermite bound (pre-check rejects).
