@@ -11,13 +11,61 @@ Examples:
   python3 seed_descent_scan.py --index 128 --lo 20000 --hi 30000 --topk 12 \
       --cross-q 3411409 --stock /path/to/stock-free-hall --work /tmp/dscan128a
 """
-import argparse, json, sys
+import argparse, json, os, subprocess, sys
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 import pushbutton as pb  # noqa: E402
 from verification import Basis  # noqa: E402
+
+
+def deepen_and_record(args, seed, fix, n, outdir, best):
+    """Crossing found: record it immediately (submit promptly in the loop), then
+    deepen on the same seed (warm tighten + ILS) so the posted record is not
+    left shallow for a rival's same-lattice descent. Updates CROSSING.json."""
+    basis = Basis.read(fix.read_bytes())
+    fb = pb.find_best_vector(basis, [outdir])
+    if not fb:
+        return
+    q, vec, src = fb
+    (args.work / "CROSSING.json").write_text(json.dumps(
+        {"idx": args.index, "seed": seed, "q": q, "vec": vec, "source": src}))
+    print(f"[HARVEST] idx{args.index} seed{seed} q={q} -> CROSSING.json (submit promptly, then deepen)", flush=True)
+    cur = q
+    dirs = [outdir]
+    frame = pb.widest_frame(outdir)
+    if frame:
+        tout = args.work / f"deepen{seed}_tighten"
+        tb = pb.run_bench(args.stock, fix, tout, n, cap=cur - 1, basis=frame,
+                          seconds=args.seconds, widths="64 80 92")
+        dirs.append(tout)
+        if tb and tb < cur:
+            cur = tb
+    frame2 = pb.widest_frame(dirs[-1]) or pb.widest_frame(outdir)
+    if frame2:
+        pp = [str(HERE), str(args.stock)]
+        for cand in (Path(args.stock).resolve().parent / "stockfree",
+                     HERE / "benchmark-runs" / "2026-12-17" / "stockfree",
+                     Path("/home/ubuntu/hwx/stockfree")):
+            if cand.is_dir() and str(cand) not in pp:
+                pp.append(str(cand))
+        env = dict(os.environ, OMP_NUM_THREADS="1", OPENBLAS_NUM_THREADS="1", MKL_NUM_THREADS="1",
+                   ILS_INIT_BEST=str(cur), STOCK_DIR=str(args.stock),
+                   PYTHONPATH=":".join(pp))
+        iout = args.work / f"deepen{seed}_ils"
+        subprocess.run([sys.executable, str(pb.ILS_BENCH), str(fix), str(frame2),
+                        str(args.seconds), "6", str(iout)], env=env,
+                       capture_output=True, text=True, timeout=args.seconds * 8)
+        dirs.append(iout)
+    fb2 = pb.find_best_vector(basis, dirs)
+    if fb2 and fb2[0] < q:
+        q2, vec2, src2 = fb2
+        (args.work / "CROSSING.json").write_text(json.dumps(
+            {"idx": args.index, "seed": seed, "q": q2, "vec": vec2, "source": src2}))
+        with open(args.work / "results.jsonl", "a") as fh:
+            fh.write(json.dumps({"idx": args.index, "seed": seed, "bench_best_q": q2, "deepened": True}) + "\n")
+        print(f"[DEEPEN] seed={seed} improved q {q} -> {q2} (CROSSING.json updated)", flush=True)
 
 
 def main():
@@ -47,13 +95,7 @@ def main():
                 fh.write(json.dumps(rec) + "\n")
             print(f"[BENCHALL] seed={seed} bench_best_q={best} cross<={args.cross_q}", flush=True)
             if best is not None and best <= args.cross_q:
-                basis = Basis.read(fix.read_bytes())
-                fb = pb.find_best_vector(basis, [outdir])
-                if fb:
-                    q, vec, src = fb
-                    (args.work / "CROSSING.json").write_text(json.dumps(
-                        {"idx": args.index, "seed": seed, "q": q, "vec": vec, "source": src}))
-                    print(f"[HARVEST] idx{args.index} seed{seed} q={q} -> CROSSING.json", flush=True)
+                deepen_and_record(args, seed, fix, n, outdir, best)
         print("[DONE] benchall complete", flush=True)
         return 0
     scored = []
@@ -78,13 +120,7 @@ def main():
             fh.write(json.dumps(rec) + "\n")
         print(f"[BENCH] seed={seed} lll_q={bq} bench_best_q={best} cross<={args.cross_q}", flush=True)
         if best is not None and best <= args.cross_q:
-            basis = Basis.read(fix.read_bytes())
-            fb = pb.find_best_vector(basis, [outdir])
-            if fb:
-                q, vec, src = fb
-                cand = {"idx": args.index, "seed": seed, "q": q, "vec": vec, "source": src}
-                (args.work / "CROSSING.json").write_text(json.dumps(cand))
-                print(f"[HARVEST] idx{args.index} seed{seed} q={q} <= cross {args.cross_q} -> CROSSING.json", flush=True)
+            deepen_and_record(args, seed, fix, n, outdir, best)
     print("[DONE] scan complete", flush=True)
     return 0
 

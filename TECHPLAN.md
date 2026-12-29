@@ -777,3 +777,23 @@ default launch pattern (bench5/6/7, auto_hunt waves, demo150/110).
   bits 128 on mid ranks). Both patched in `pushbutton.py` + redeployed to remote `~/hwx/pb/`.
 - **High-rank seq-ils (from update #13 targets):** remote r166/178/372/388/416/456 + local
   r150/168/172 all in MEASURE stage after fixes.
+
+### 2026-12-29 hourly update #15 — submit-promptly-then-deepen, ops-intel hygiene
+
+- **Doctrine change (screener flow):** descend-then-submit is replaced by
+  submit-promptly-then-deepen. A crossing is recorded the moment it is found and
+  posted in the next loop cycle; the same seed is then squeezed further (warm
+  tighten + elitist ILS) so the posted record is not left shallow. Rationale: while
+  descending at leisure, a rival with more compute may post a slightly better vector
+  first and the work never appears at all. Implemented as deepen-on-hit in the
+  descent scanner (both modes); the lottery screener already flushes hits promptly.
+- **Ops-intel hygiene (public repo):** from now on, public docs and commit messages
+  omit concrete seeds, elitist norms, scan ranges, and target-gap figures — those
+  live only in local/remote runtime logs. Methods and code stay public; hall-posted
+  seeds are unavoidably public anyway. No retroactive rewrite of pushed history.
+- **Hall monitors (both halls):** leader diffing with own-guard auto-counters
+  (never target our own held norms; counters fire only on rival gains) continues;
+  descent scans run only against rival-held ranks.
+- **Standing campaigns:** seeded-lattice descents, high-rank seq-ils chains, and
+  vacant-rank ILS descents continue on the saturated fleet; crossings are verified,
+  posted promptly, then deepened per the new flow.
