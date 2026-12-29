@@ -864,3 +864,24 @@ default launch pattern (bench5/6/7, auto_hunt waves, demo150/110).
 - **Automation:** a dedicated 30-minute remote+HoF check task is now scheduled
   (in addition to the 15-minute loop and the 10-minute hall polls), covering
   saturation, hog detection, harvest verification, and rival-only refills.
+
+### 2026-12-29 hourly update #17 — Galois-shadow experiments complete (negative at bench level)
+
+- **Shadow portfolio tests (low ranks + mid-rank seeded-direction test):**
+  across seven low-rank testbeds (dozens of shadows) and a mid-rank seeded-frame
+  test, mapped preimages never beat the original bench best (ratios >= 1.0;
+  exact equality only for 2-power conductors where Galois acts as signed
+  permutations). Seeding the original frame with the best shadow preimage
+  reproduced the original bench basin almost exactly. Verdict: bench search is
+  Galois-covariant in outcome; shadow map-back distortion (mean ~2x in q,
+  tail ~6x) taxes any presentation luck. Shadows do not boost bench descent.
+- **Remaining live GS test:** exhaustive enumeration inside one shadow lattice
+  (tree size is presentation-dependent via the GS profile, unlike bench basins).
+  Running at flagship scale; map-back verification is ready if it finds.
+- **Automation:** the dedicated 30-minute remote+HoF check is firing on cadence
+  (saturation refills, size-checked harvest scan, own-guard submissions).
+- **Standing work:** descent-scan volumes on rival-held SVP indices (bests now
+  reproduce rival vectors on their own seeds — sub-leader requires luckier seeds),
+  BKZ+enum strikes on weak-leader and vacant-adjacent lattices, seeded-lattice
+  enumerations at incumbent-minus-one caps, self-improvement deepening enums on
+  held ranks (separate stream), and vacant-rank ILS descents (still improving).
