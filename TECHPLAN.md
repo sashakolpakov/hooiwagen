@@ -716,3 +716,18 @@ default launch pattern (bench5/6/7, auto_hunt waves, demo150/110).
 - **Micro-gap elitists:** unchanged (180 Δ7,207q; 250 Δ25,701q; 160 Δ6,142q) across elitist
   ILS replicas, Wx variants, micro-kick, hybrid, SA3/SA4, prog, BKZ, and enum tracks.
   The incumbent combo per lattice remains the floor for bench-search-based methods.
+
+### 2026-12-29 hourly update #12 — BKZ completion, enum progress, descent continuations
+
+- **BKZ-7 tours on seeded frames (complete):** 180 finished 3 sweeps at b0 = leader q
+  (12,575,592); 250 finished 3 sweeps at leader q (426,825,958). No sub-leader row produced
+  by BKZ on either frame. BKZ insertion alone does not cross micro-gaps.
+- **Enumeration on seeded frames:** enum180 (cap 12,496,224) at 44.0B nodes no find;
+  enum250 (cap 426,794,880) at 28.1B nodes no find; dim80x220 certification at 186.5B/200B
+  nodes (93%), still no find (inconclusive until budget exhaustion).
+- **444/448/460 ILS descents:** campaign-1 elitists 444: 212.1B q (continuation launched,
+  round 0 improved to 203.8B), 448: 252.6B q (continuation launched), 460: 377.8B q
+  (continuation running). Steady descent, still far from the server Hermite bound.
+- **Micro-gap elitists:** unchanged (180 Δ7,207q; 250 Δ25,701q; 160 Δ6,142q) across elitist
+  ILS replicas, Wx variants, micro-kick, hybrid, SA3/SA4, prog, BKZ, and enum tracks.
+  The incumbent combo per lattice remains the floor for bench-search-based methods.
