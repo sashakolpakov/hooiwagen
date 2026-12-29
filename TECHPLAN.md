@@ -556,3 +556,23 @@ default launch pattern (bench5/6/7, auto_hunt waves, demo150/110).
   ~50min each; FLINT-LLL frames as --basis (prep-skip) is the reliable route (460 lllframe done,
   444/448 LLL frames built). 444/448/460 ILS descents improving per round.
 - **Enum certification:** dim80x220 at 140B/200B nodes, no sub-cap find (inconclusive until budget end).
+
+### 2026-12-29 hourly update #2 — SA4/BKZ/prog verdicts
+
+- **SA4 basin-hopping (cheap hops, T in q-units to gap scale): NEGATIVE on dim80 testbed.**
+  30/30 hops returned incumbent q=4,964,701 exactly; frame perturbation is re-reduced away by
+  search prep. Frame-space SA of any flavor (SA2/SA3/SA4/hybrid) does not move combo outcomes
+  on these lattices. Do not roll SA onto elitists.
+- **BKZ-7 tours on seeded frames:** sweep 0 completes with b0 = leader q (180: 75 ins/65 rej,
+  b0=12,575,590; 250 attempts ongoing). Insertions accepted but no sub-leader row produced yet.
+- **Progressive-BKZ prog rounds on elitist frames:** 160 reproduced leader q exactly (no improvement);
+  180 died deterministically at prep guard on the elitist frame (identical failure replay on lighter
+  relaunch). Prog route for 180 closed via that frame; seeded ILS/Wx/enum/BKZ remain.
+- **Enumeration on seeded frames:** enum180 (cap 12,496,224) 3.86B nodes no find; enum250
+  (cap 426,794,880) just launched. enum220 (dim80x220) at 141.9B/200B nodes, no find.
+- **Big-step prep (BENCH_PREP_STEP env):** passes the old ~4,250-bit guard death zone at 444/448
+  (status 0 at bits 4361/4480), but worker trials reach ~50 min at bits ~4,660 — frame_text
+  serialization + GS dominates. FLINT-LLL frames as --basis remain the reliable >=440 route.
+- **Micro-gap elitists:** seeded round-0 gains stand (180 Δ7,207q; 250 Δ25,701q; 160 Δ6,142q);
+  mass replicas (8 seeds x 7 targets), Wx variants, micro-kick variants, hybrids all flat through
+  sampled rounds. 444/448/460 ILS descents improving steadily (288.8B / 328.8B / 405.7B q).
