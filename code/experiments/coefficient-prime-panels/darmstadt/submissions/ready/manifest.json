@@ -1,7 +1,74 @@
 {
-  "entries": [],
+  "entries": [
+    {
+      "attribution": "Hooiwagen",
+      "comparison": "strict",
+      "cutoff": "100680870148",
+      "dimension_origin": "download",
+      "entry_sha256": "8ca8942751543c03810874a1d28a1bb763697cc0a2151dd6f3bfc0bdb0a2f5d4",
+      "file": "rank-310_index-622_seed-0.txt",
+      "hnf_sha": "22996685b32d2e68c840d861576185c6f0c7664cc5e155037f19f1054bef49bb",
+      "id": "8ca8942751543c03810874a1d28a1bb763697cc0a2151dd6f3bfc0bdb0a2f5d4",
+      "ideal_use": "yes",
+      "index": 622,
+      "link": "",
+      "method": "Hooiwagen exact HNF carry, projected tours and signed physical readout",
+      "note": "Hooiwagen exact HNF carry, projected tours and signed physical readout. Squared norm 9678298534. Hooiwagen repository https://github.com/sashakolpakov/hooiwagen",
+      "q": "9678298534",
+      "rank": 310,
+      "repository_url": "https://github.com/sashakolpakov/hooiwagen",
+      "seed": 0,
+      "source_sha": "e35ed9b47954508bf2368d18875341c535d58acb4463e66156dd737c178e27d2",
+      "vector_sha256": "e35ed9b47954508bf2368d18875341c535d58acb4463e66156dd737c178e27d2"
+    },
+    {
+      "attribution": "Hooiwagen",
+      "comparison": "strict",
+      "cutoff": "97847551284",
+      "dimension_origin": "download",
+      "entry_sha256": "5ecd683ededc04afd634f8d25726deeba94ccad317ef4a3c8676f58c1348fcb9",
+      "file": "rank-306_index-614_seed-0.txt",
+      "hnf_sha": "246702871af746c0de33278f087668e8ca752e01db1f8f720076a5e486250ed1",
+      "id": "5ecd683ededc04afd634f8d25726deeba94ccad317ef4a3c8676f58c1348fcb9",
+      "ideal_use": "yes",
+      "index": 614,
+      "link": "",
+      "method": "Hooiwagen exact HNF carry, projected tours and signed physical readout",
+      "note": "Hooiwagen exact HNF carry, projected tours and signed physical readout. Squared norm 9403611091. Hooiwagen repository https://github.com/sashakolpakov/hooiwagen",
+      "q": "9403611091",
+      "rank": 306,
+      "repository_url": "https://github.com/sashakolpakov/hooiwagen",
+      "seed": 0,
+      "source_sha": "de1183e1f1df3f1186862517e4fe19e0b0912d2d4ae2525c2ebe499b93dbc40f",
+      "vector_sha256": "de1183e1f1df3f1186862517e4fe19e0b0912d2d4ae2525c2ebe499b93dbc40f"
+    },
+    {
+      "attribution": "Hooiwagen",
+      "comparison": "strict",
+      "cutoff": "71920403163",
+      "dimension_origin": "download",
+      "entry_sha256": "fbb80ef09be8f1b4f17d7001baf6242768fc7999988ef3113c7e59e1c5abcf8e",
+      "file": "rank-262_index-263_seed-0.txt",
+      "hnf_sha": "87a298ccfdfd00670efa77b71d4887fdea7962d8c4bc61f02954c9ae40b27195",
+      "id": "fbb80ef09be8f1b4f17d7001baf6242768fc7999988ef3113c7e59e1c5abcf8e",
+      "ideal_use": "yes",
+      "index": 263,
+      "link": "",
+      "method": "Hooiwagen exact HNF carry, projected tours and signed physical readout",
+      "note": "Hooiwagen exact HNF carry, projected tours and signed physical readout. Squared norm 1327012864. Hooiwagen repository https://github.com/sashakolpakov/hooiwagen",
+      "q": "1327012864",
+      "rank": 262,
+      "repository_url": "https://github.com/sashakolpakov/hooiwagen",
+      "seed": 0,
+      "source_sha": "6d87419506db90ead5999cfc6b4cb6b4f9ec44fbc068bcf9397dbe52d10cb542",
+      "vector_sha256": "6d87419506db90ead5999cfc6b4cb6b4f9ec44fbc068bcf9397dbe52d10cb542"
+    }
+  ],
   "files": {
-    "START-HERE.txt": "c0f375c411ec85d0dd3d00da34efc6aa51f8c13b36c0596b121c50aa226fb7d7"
+    "START-HERE.txt": "a36496afc86e4bde3ebd8f2ba32c83ac422b2dcdb1179237eb625c875d47c667",
+    "rank-262_index-263_seed-0.txt": "6d87419506db90ead5999cfc6b4cb6b4f9ec44fbc068bcf9397dbe52d10cb542",
+    "rank-306_index-614_seed-0.txt": "de1183e1f1df3f1186862517e4fe19e0b0912d2d4ae2525c2ebe499b93dbc40f",
+    "rank-310_index-622_seed-0.txt": "e35ed9b47954508bf2368d18875341c535d58acb4463e66156dd737c178e27d2"
   },
   "format": "hooiwagen.darmstadt.submission-kit.v1"
 }

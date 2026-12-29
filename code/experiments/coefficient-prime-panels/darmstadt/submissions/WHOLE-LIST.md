@@ -1,11 +1,11 @@
 # Hooiwagen hall campaign
 
-**0 pending Hooiwagen-only entries across 554 dimension-and-hall slots.** The count covers dimensions advertised for download or posted in either hall. A counted entry requires a reviewed acquisition from the organizer input through basis preparation and final vector search. Each hall uses its own entry cutoff and dimension leader.
+**3 pending Hooiwagen-only entries across 554 dimension-and-hall slots.** The count covers dimensions advertised for download or posted in either hall. A counted entry requires a reviewed acquisition from the organizer input through basis preparation and final vector search. Each hall uses its own entry cutoff and dimension leader.
 
 | Hall | Occupied dimensions | Vacant dimensions | Replacements ready | Fills ready |
 |---|---:|---:|---:|---:|
 | SVP | 43 | 234 | 0 | 0 |
-| Approx-SVP | 140 | 137 | 0 | 0 |
+| Approx-SVP | 140 | 137 | 3 | 0 |
 
 [Ready entries](Darmstadt-Review.zip) · [Every dimension and hall](HALL-DIMENSIONS.csv) · [Hall database](entries.sqlite3)
 
@@ -16,7 +16,7 @@ The [posting sheet](ALL-POSTINGS.csv) counts each public entry once. Several pos
 | Hall | Postings | Compared on same input | Shorter on same input | Shorter in dimension |
 |---|---:|---:|---:|---:|
 | SVP | 132 | 28 | 0 | 21 |
-| Approx-SVP | 455 | 333 | 103 | 155 |
+| Approx-SVP | 455 | 333 | 105 | 157 |
 
 Both comparisons use exact squared lengths within the same hall. The first requires the identical organizer basis. The second allows another index or seed at that dimension.
 
