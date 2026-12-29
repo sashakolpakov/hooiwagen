@@ -576,3 +576,20 @@ default launch pattern (bench5/6/7, auto_hunt waves, demo150/110).
 - **Micro-gap elitists:** seeded round-0 gains stand (180 Δ7,207q; 250 Δ25,701q; 160 Δ6,142q);
   mass replicas (8 seeds x 7 targets), Wx variants, micro-kick variants, hybrids all flat through
   sampled rounds. 444/448/460 ILS descents improving steadily (288.8B / 328.8B / 405.7B q).
+
+### 2026-12-29 hourly update #3 — BKZ/enum/prog verdicts
+
+- **BKZ-7 tours on seeded frames:** sweep 0 completes at b0 = leader q (180: 75 ins/65 rej;
+  output min row still leader). Later sweeps inserting occasionally; no sub-leader row yet.
+- **Enumeration on seeded frames:** enum180 (cap 12,496,224) and enum250 (cap 426,794,880)
+  running, no finds in first ~4B/134M nodes. enum220 (dim80x220) at 142B/200B nodes, no find.
+- **Prog rounds on elitist frames:** prog180 guard-dies deterministically on elitist-frame prep
+  (identical failure replay on lighter relaunch); prog160 reproduced leader q exactly;
+  prog250-centered prep worker stuck >35 min with 0-byte log (killed). Prog route is not the
+  micro-gap closer; seeded elitist ILS + enum + BKZ remain the attacks.
+- **Mass seeded replicas (8 seeds x 7 targets) + Wx variants + hybrid:** flat through sampled
+  rounds; only round-0 micro-gains from the original single seeded units stand
+  (180: 12,503,432 Δ7,207q; 250: 426,820,582 Δ25,701q; 160 Δ6,142q; 210 Δ16,242q).
+- **444/448/460 ILS descents:** improving nearly every round (444: 288.8B q; 448: 328.8B q;
+  460: 405.7B q) but still orders of magnitude from the Hermite bound (server rejects
+  pre-check). LLL-frame prep-skip is the working route at >=440.
