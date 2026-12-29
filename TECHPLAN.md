@@ -885,3 +885,27 @@ default launch pattern (bench5/6/7, auto_hunt waves, demo150/110).
   BKZ+enum strikes on weak-leader and vacant-adjacent lattices, seeded-lattice
   enumerations at incumbent-minus-one caps, self-improvement deepening enums on
   held ranks (separate stream), and vacant-rank ILS descents (still improving).
+
+### 2026-12-29 theory note #2 — inner vs outer Galois actions, combined forms
+
+- **Stabilizer (inner) group is trivial** on tested lattices (membership scan over
+  all Galois conjugates of elitist vectors: only the identity preserves the
+  lattice). Hence no in-lattice orbit averaging/summation exists for these
+  congruence ideals — the earlier full-orbit sums were invalid (conjugates leave
+  the lattice), and stabilizer-restricted orbits are empty beyond identity.
+- **Outer shadows evaluated as guidance (not replacement search):** seeded
+  elitist frame + best shadow preimage row: bench measure reproduced the
+  original basin; guided-vs-control enumeration found the identical vector at
+  identical cost; guided ILS round 0 trails control trajectory. Shadow
+  preimages do not measurably guide bench/enum descent at tested ranks.
+- **Remaining combined inner-outer form:** tower-quotient shadows — project to a
+  tower layer (trace map to a subfield lattice of smaller dimension), shadow-
+  search the quotient cheaply, lift back, and seed. Theoretically coherent
+  (tower stratification is the inner avatar; quotient translation is the outer
+  avatar on layers), but lifting distortion is uncontrolled and implementation
+  cost is high relative to demonstrated GS returns. Deprioritized unless
+  enumeration-class evidence (shadow strike at flagship scale) turns positive.
+- **Resource doctrine unchanged:** proven producers (descent-scan volume,
+  BKZ+enum strikes on weak/vacant lattices, seeded enumerations, self-improve
+  deepening) keep the cores; theory experiments must beat control trajectories
+  on small testbeds before earning fleet time.
