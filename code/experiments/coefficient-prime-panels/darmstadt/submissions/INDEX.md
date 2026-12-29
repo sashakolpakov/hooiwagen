@@ -2,7 +2,7 @@
 
 [End-to-end Hooiwagen queue](Darmstadt-Review.zip) · [Historical method comparisons](HOOIWAGEN-ENTRIES.csv) · [Whole-list assessment](WHOLE-LIST.md) · [Every posting](ALL-POSTINGS.csv) · [Vacancies and replacements](HALL-DIMENSIONS.csv)
 
-29447 distinct signed vectors on 2354 organizer inputs. 12192 public organizer posting observations across 25 archived snapshots. 207 manual submission status events recorded.
+29448 distinct signed vectors on 2355 organizer inputs. 12192 public organizer posting observations across 25 archived snapshots. 208 manual submission status events recorded.
 
 ## End-to-end Hooiwagen Approx-SVP package
 
@@ -22012,6 +22012,7 @@ The shortest archived vector can be a credited reference or an above-cutoff rese
 | 70 | 71 | 70 | 29 | [4,861,560](vectors/71-70/4861560-8e3a968799ee21cc.txt) | [4,861,560](vectors/71-70/4861560-8e3a968799ee21cc.txt) |
 | 70 | 71 | 71 | 24 | [4,833,151](vectors/71-71/4833151-15c874122f0f1863.txt) | [4,833,151](vectors/71-71/4833151-15c874122f0f1863.txt) |
 | 70 | 71 | 368 | 1 | [4,027,791](vectors/71-368/4027791-a355ff9c5471d3c6.txt) | — |
+| 70 | 71 | 1155 | 1 | [3,984,669](vectors/71-1155/3984669-402b19319e961547.txt) | — |
 | 70 | 142 | 7 | 1 | [5,055,467](vectors/142-7/5055467-a700b352ba620168.txt) | — |
 | 72 | 73 | 0 | 177 | [5,143,550](vectors/73-0/5143550-13e3cea43c07ab73.txt) | — |
 | 72 | 73 | 1 | 1 | [4,922,869](vectors/73-1/4922869-717f65f4732a2467.txt) | — |
