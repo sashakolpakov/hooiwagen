@@ -117,7 +117,8 @@ def prepare(basis, support, worker, deadline, metric=0, progress=False, resume=N
     rows = [[value, *(int(j == i) for j in range(1, n))] for i, value in enumerate(column)]
     header = f"{n} 3 4 {metric} 0 500000\n".encode()
     accepted, trials = None, []
-    step, consecutive = 25, 0
+    step, consecutive = int(os.environ.get("BENCH_PREP_STEP", "25") or 25), 0
+    prep_step_max = int(os.environ.get("BENCH_PREP_STEP_MAX", "25") or 25)
     if resume is not None:
         accepted, step = resume
         previous_shift, previous_column, previous_rows = accepted
@@ -152,7 +153,7 @@ def prepare(basis, support, worker, deadline, metric=0, progress=False, resume=N
         accepted = shift, column, rows
         consecutive += 1
         if consecutive == 8:
-            step, consecutive = min(25, step + max(1, step // 4)), 0
+            step, consecutive = min(prep_step_max, step + max(1, step // 4)), 0
         shift = max(0, shift - step)
         new = [x >> shift for x in original]
         rows = lift(rows, column, new)
