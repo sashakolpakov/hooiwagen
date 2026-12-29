@@ -751,3 +751,29 @@ default launch pattern (bench5/6/7, auto_hunt waves, demo150/110).
 - **444/448/460 ILS descents:** elitists 444: 203.8B q, 448: 252.6B q, 460: 355.9B q — still descending.
 - **Fleet:** refilled to 127 active (screeners to seed 1,723,000 incl. new idx79/83/89,
   leader67 updated to 1933). Hog-free box now at full Hooiwagen saturation.
+
+### 2026-12-29 hourly update #14 — Smith SVP sweep, hall monitor, different-seed descent scans
+
+- **Smith SVP sweep (2026-12-29, live svphalloffame.php):** rank54 **1563** (idx81 seed465189 —
+  descended *our own* winning seed deeper than our 1633), rank56 **1599** (idx87 seed106524),
+  rank60 **1732** (idx93 seed1338, took it from Brayon 1743), rank64 **1848** (idx128 seed23559;
+  Smith notes total ~80s, no fplll/fpylll dependencies). Our SVP leads now only 52@1545, 58@1681,
+  66@1933. Lesson (again): a held seed is not safe — rivals descend the same lattice deeper.
+- **Seed23559 anatomy:** raw FLINT-LLL min-row norm 3092 (q=9,565,449); our bench MEASURE found
+  q=3,415,911 (~his vector) — i.e. 1848 is near that lattice's lambda_1, so sub-1848 almost
+  certainly does not exist there. SVP beat is rank-wide: retake on *different seeds/lattices*.
+  LLL-only screening structurally misses such winners (descent ratio up to 0.36 in q).
+- **SVP hall monitor:** background poller (10-min) diffs parsed leaders vs snapshot
+  (`/tmp/svp_monitor.py`, log `/tmp/svp_monitor.log`); explicit pass 1 at 16:10 UTC: no changes.
+  Snapshot leaders: 52:1545 ours, 54:1563 Smith, 56:1599 Smith, 58:1681 ours, 60:1732 Smith,
+  64:1848 Smith, 66:1933 ours, 70:2007 Brayon, 72:2042 Brayon.
+- **Different-seed benchall scans launched:** `seed_descent_scan.py --mode benchall`
+  (bench-descend EVERY seed, harvest q <= (leader-1)^2) — 34 remote units + 4 local across
+  idx53/59/61/67/71/73/81/87/93/128 (ranks 52/54/56/58/60/64/66/70/72), ranges incl. Smith-seed
+  neighborhoods and 1.73M frontier. Early bests are 30–40% above cross-q (volume game; near-miss
+  seeds get seq-ils deepening next passes).
+- **Pushbuilder fixes:** pushbutton bench needed `stockfree` on PYTHONPATH (hall_assessment);
+  prep-step defaults must be rank-aware (25 below rank 440, 200/500 at >=440 — step 200 dies at
+  bits 128 on mid ranks). Both patched in `pushbutton.py` + redeployed to remote `~/hwx/pb/`.
+- **High-rank seq-ils (from update #13 targets):** remote r166/178/372/388/416/456 + local
+  r150/168/172 all in MEASURE stage after fixes.

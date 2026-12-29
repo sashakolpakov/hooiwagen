@@ -106,12 +106,21 @@ def run_bench(stock, fixture, outdir, support, cap, basis=None, tower=False, sec
         cmd += ["--svp-q-max", str(cap), "--approx-q-max", str(cap)]
     if basis:
         cmd += ["--basis", str(basis)]
+    pp = [str(HERE), str(stock)]
+    for cand in (Path(stock).resolve().parent / "stockfree",
+                 HERE / "benchmark-runs" / "2026-12-17" / "stockfree",
+                 Path("/home/ubuntu/hwx/stockfree")):
+        if cand.is_dir() and str(cand) not in pp:
+            pp.append(str(cand))
     env = dict(os.environ, OMP_NUM_THREADS="1", OPENBLAS_NUM_THREADS="1", MKL_NUM_THREADS="1",
-               PYTHONPATH=f"{HERE}:{stock}",
-               BENCH_PREP_STEP=os.environ.get("BENCH_PREP_STEP", "200"),
-               BENCH_PREP_STEP_MAX=os.environ.get("BENCH_PREP_STEP_MAX", "500"))
-    subprocess.run(cmd, cwd=str(stock), env=env, capture_output=True, text=True, timeout=seconds + 1800)
-    return best_q_of_result(Path(outdir) / "result.json")
+               PYTHONPATH=":".join(pp),
+               BENCH_PREP_STEP=os.environ.get("BENCH_PREP_STEP", "200" if support >= 440 else "25"),
+               BENCH_PREP_STEP_MAX=os.environ.get("BENCH_PREP_STEP_MAX", "500" if support >= 440 else "25"))
+    r = subprocess.run(cmd, cwd=str(stock), env=env, capture_output=True, text=True, timeout=seconds + 1800)
+    bq = best_q_of_result(Path(outdir) / "result.json")
+    if bq is None:
+        print(f"[BENCH] rc={r.returncode} no-result stderr_tail={r.stderr.strip()[-400:]!r}", flush=True)
+    return bq
 
 
 def widest_frame(outdir):
