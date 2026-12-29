@@ -178,7 +178,7 @@ int main(int argc, char **argv) {
             mpfr_set_ui(num, 0, MPFR_RNDN);
             for (int k = 0; k < n; k++) { mpfr_mul(tmp, v[k], bstar[j][k], MPFR_RNDN); mpfr_add(num, num, tmp, MPFR_RNDN); }
             mpfr_div(mui, num, bnorm_mpfr[j], MPFR_RNDN);
-            mu[j * n + i] = mpfr_get_ld(mui, MPFR_RNDD);
+            mu[i * n + j] = mpfr_get_ld(mui, MPFR_RNDD);
             for (int k = 0; k < n; k++) { mpfr_mul(tmp, mui, bstar[j][k], MPFR_RNDN); mpfr_sub(v[k], v[k], tmp, MPFR_RNDN); }
         }
         for (int k = 0; k < n; k++) mpfr_set(bstar[i][k], v[k], MPFR_RNDN);

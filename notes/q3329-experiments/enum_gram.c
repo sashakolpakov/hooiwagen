@@ -70,6 +70,17 @@ static void leaf_eval(double partial) {
     int allzero = 1;
     for (int i = 0; i < n; i++) if (coef[i]) { allzero = 0; break; }
     if (allzero) return;
+    if (gram_mode) {
+        /* fast record: DFS partial IS the Q-norm in double; exact q verified
+           offline from coefficients. Avoids per-leaf mpz reconstruction. */
+        double lim = have_best ? best_ld : R2_ld;
+        if (partial <= lim * (1.0 - 1e-6)) {
+            mpz_t qq; mpz_init_set_ui(qq, (unsigned long long) llround(partial));
+            if (!have_best || mpz_cmp(qq, best_q) < 0) save_best(qq);
+            mpz_clear(qq);
+        }
+        return;
+    }
     for (int k = 0; k < n; k++) mpz_set_ui(vec[k], 0);
     for (int i = 0; i < n; i++) {
         long long c = coef[i];
@@ -258,7 +269,7 @@ int main(int argc, char **argv) {
             bnorm[i] = mpfr_get_d(tmp, MPFR_RNDU);
             for (int j = i + 1; j < n; j++) {
                 mpfr_div(tmp, Gm[i][j], Gm[i][i], MPFR_RNDN);
-                mu[i*n+j] = mpfr_get_d(tmp, MPFR_RNDD);
+                mu[j*n+i] = mpfr_get_d(tmp, MPFR_RNDD);
             }
         }
         fprintf(stderr, "GS done elapsed=%.1f Bmin=%.6e Bmax=%.6e\n", elapsed_s(),
@@ -282,7 +293,7 @@ int main(int argc, char **argv) {
             mpfr_set_ui(den, 0, MPFR_RNDN);
             for (int k = 0; k < n; k++) { mpfr_mul(tmp, bstar[j][k], bstar[j][k], MPFR_RNDN); mpfr_add(den, den, tmp, MPFR_RNDN); }
             mpfr_div(mui, num, den, MPFR_RNDN);
-            mu[j * n + i] = mpfr_get_d(mui, MPFR_RNDD);
+            mu[i * n + j] = mpfr_get_d(mui, MPFR_RNDD);
             for (int k = 0; k < n; k++) { mpfr_mul(tmp, mui, bstar[j][k], MPFR_RNDN); mpfr_sub(v[k], v[k], tmp, MPFR_RNDN); }
         }
         for (int k = 0; k < n; k++) mpfr_set(bstar[i][k], v[k], MPFR_RNDN);
