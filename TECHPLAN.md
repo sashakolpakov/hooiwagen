@@ -626,3 +626,20 @@ default launch pattern (bench5/6/7, auto_hunt waves, demo150/110).
   original single-unit round-0 micro-gains stand (180 Δ7,207q; 250 Δ25,701q; 160 Δ6,142q).
 - **444/448/460 ILS descents:** still improving most rounds (444: 286.3B q; 448: 328.6B q;
   460: 405.7B q) — steady descent, still orders of magnitude from the Hermite bound.
+
+### 2026-12-29 hourly update #6 — BKZ/enum verdicts
+
+- **BKZ-7 tours on seeded frames (complete):** 250 finished 3 sweeps at b0 = leader q
+  (426,825,958); no sub-leader row produced. 180 sweep 0 at leader q, sweep-1 attempts running.
+  BKZ insertion alone does not cross micro-gaps on these frames.
+- **Enumeration on seeded frames:** enum180 (cap 12,496,224) 11.4B nodes no find;
+  enum250 (cap 426,794,880) 5.6B nodes no find; dim80x220 certification 150B/200B nodes,
+  no find (inconclusive until budget exhaustion).
+- **Prog rounds:** prog180 guard-dies deterministically on elitist-frame prep (closed route);
+  prog160 reproduced leader q exactly; prog250-centered prep worker wedged >35 min (killed).
+  Progressive-BKZ tightening from elitist frames is not the micro-gap closer either.
+- **Mass seeded replicas / Wx / micro-kick / hybrid:** flat through sampled rounds across
+  70+ units; only original single-unit round-0 micro-gains stand (180 Δ7,207q; 250 Δ25,701q;
+  160 Δ6,142q). Search appears to have a hard floor at the incumbent combo per lattice.
+- **444/448/460 ILS descents:** still improving most rounds (444: 286.3B q; 448: 328.6B q;
+  460: 390.8B q) — steady descent, still far from the server Hermite bound (pre-check rejects).
