@@ -874,6 +874,10 @@ beat2 Approx-tightened continuations from cold terminals; each verified, ingeste
 
 ### SVP rank 66 index 67 seed 1562198 — q=3734641 (server norm 1933, accepted 2026-12-29, minted-seed lottery)
 
+- entry_id: 5f26ced0c0d6e19f0513d128e3f9f6af65565cf56b03583c19391fb418d68a00
+- vector file: vectors/67-1562198/3734641-26748f7c1ed86db8.txt
+- provenance: minted idx67 seed1562198 fixture (compat generator), remote FLINT-LLL lottery screen hit, Basis.verify q=3734641, server norm 1933 < leader 1953
+
 ```
 [205 -119 -55 -236 -514 1 -296 26 -254 100 97 54 147 332 298 190 -679 295 -299 376 63 -330 -70 85 -74 324 122 485 -236 -84 108 106 -364 169 -381 -89 92 -122 -99 51 36 -111 -268 310 123 25 -171 -271 -460 1 -44 -569 -1 -132 -385 88 74 52 -88 -268 -69 -232 102 213 48 -93]
 ```
