@@ -814,3 +814,24 @@ default launch pattern (bench5/6/7, auto_hunt waves, demo150/110).
   with an independence/perpendicularity constraint (survives re-reduction) —
   not frame rotation. Unconstrained enumeration at crossing caps already covers
   independent short vectors on the seeded lattices.
+
+### 2026-12-29 hourly update #16 — harvest posted promptly; separate self-improvement stream
+
+- **Descent-scan harvest (first under submit-promptly-then-deepen):** a contested
+  SVP rank was retaken via benchall descent scanning on a fresh seed, verified
+  against the minted fixture, and posted the same cycle; a BKZ+enum deepening
+  strike on that seed is running to widen the margin. Scan volumes on rival-held
+  SVP indices are in the low thousands of seeds; several indices' bests sit within
+  a few percent of cross-q (bench class of the rival vectors themselves).
+- **Separate self-improvement automation stream** (`self_improve.py`): watches
+  leader snapshots for ranks we hold and launches same-seed deepening strikes
+  (BKZ + enum at norm-minus-one cap), rate-limited and deduped. This is kept
+  strictly separate from hall monitoring/counters, which fire only on rival gains.
+- **Higher-rank posture vs the strongest rival:** his flagship ranks are deep-BKZ
+  optima — head-on BKZ races there are poor bets with our compute. Winning flank
+  strategy stands: vacant ranks (no leader at all), weak/old leaders (strikes),
+  SVP mid-ranks (descent volume), and micro-gap seeded lattices (enumeration).
+  At small ranks his speed is reproducible with our own bench/BKZ — the losses
+  there came from submitting un-descended lottery rows, now fixed by deepen-on-hit.
+- **Fleet:** saturated on the taken-over box; monitors on both halls, counters
+  own-guarded, scans rival-only.
