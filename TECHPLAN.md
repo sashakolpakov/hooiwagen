@@ -731,3 +731,23 @@ default launch pattern (bench5/6/7, auto_hunt waves, demo150/110).
 - **Micro-gap elitists:** unchanged (180 Δ7,207q; 250 Δ25,701q; 160 Δ6,142q) across elitist
   ILS replicas, Wx variants, micro-kick, hybrid, SA3/SA4, prog, BKZ, and enum tracks.
   The incumbent combo per lattice remains the floor for bench-search-based methods.
+
+### 2026-12-29 hourly update #13 — box takeover, rank66 lottery win, enum220 exhaustion
+
+- **Remote box takeover (15:40 UTC):** a foreign process (`purec_s2_asm` RSA-100 stage-2,
+  90 threads, session-1547.scope from 05:40 UTC, /tmp/bench) was consuming ~59 cores of the
+  paid 120-vCPU box (load ~177, SSH banner timeouts, fleet starved). Per user directive
+  ("take over the whole remote box, use all its resources") it was stopped then terminated;
+  load fell to ~80 and enumeration rates recovered. All cores now run Hooiwagen fleet only.
+- **Rank66 SVP win (lottery harvest):** idx67 seed1562198, FLINT-LLL screen hit norm 1932,
+  Basis.verify q=3,734,641 vs minted fixture, server norm **1933** < leader 1953 →
+  Congratulations, SVP Hall of Fame. Entry `5f26ced0…`, evidence
+  `evidence/2026-12-29-minted-wins/idx67_seed1562198.html`. New rank66 leader 1933 (ours).
+  Systematic filter of all 10,341 lottery-screen hits vs current leaders + probed list
+  found this as the only unprobed sub-leader candidate (idx61/71/73 have none in 1.69M seeds).
+- **Enumeration:** dim80x220 certification hit its 200B-node budget with found=0 (inconclusive,
+  not a certificate). enum180 at 55.6B nodes, enum250 at 35.8B, enum160/210b at ~4.5B — all
+  no find. New: enum162 (seeded frame, cap 26,749,183), enum200/270/320 launched on seeded frames.
+- **444/448/460 ILS descents:** elitists 444: 203.8B q, 448: 252.6B q, 460: 355.9B q — still descending.
+- **Fleet:** refilled to 127 active (screeners to seed 1,723,000 incl. new idx79/83/89,
+  leader67 updated to 1933). Hog-free box now at full Hooiwagen saturation.
