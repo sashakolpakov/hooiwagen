@@ -797,3 +797,20 @@ default launch pattern (bench5/6/7, auto_hunt waves, demo150/110).
 - **Standing campaigns:** seeded-lattice descents, high-rank seq-ils chains, and
   vacant-rank ILS descents continue on the saturated fleet; crossings are verified,
   posted promptly, then deepened per the new flow.
+
+### 2026-12-29 note — rotation basin-escape trials (negative)
+
+- Rival vectors found by global reduction/enumeration sit near-orthogonal to ours
+  because they are successive-minima directions of the same lattice — geometry of
+  reduced bases, not evidence of an explicit orthogonal-complement method. On a
+  mid-rank testbed lattice, plain bench from an LLL frame reproduces the
+  rival-class best exactly.
+- Huge frame rotations (hundreds of random transvections, all rows free) followed
+  by bench all returned the identical incumbent-class best: preparation
+  re-reduction collapses rotated frames back to the same basin (consistent with
+  earlier basin-hopping negatives). Frame randomization is therefore not a
+  basin-escape mechanism for bench search.
+- The principled orthogonal escape, if ever needed, is algebraic — enumeration
+  with an independence/perpendicularity constraint (survives re-reduction) —
+  not frame rotation. Unconstrained enumeration at crossing caps already covers
+  independent short vectors on the seeded lattices.
