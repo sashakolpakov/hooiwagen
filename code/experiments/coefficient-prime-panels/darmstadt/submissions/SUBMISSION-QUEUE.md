@@ -903,3 +903,14 @@ beat2 Approx-tightened continuations from cold terminals; each verified, ingeste
 ```
 [74 -435 369 137 63 -228 360 -133 -80 -343 -67 -114 95 209 182 307 278 93 -43 147 214 -165 133 -55 -264 32 172 -90 297 -219 230 215 402 -99 275 -136 -83 -180 453 43 -92 -527 -3 13 -426 -37 -62 -253 261 -9 -214 -224 25 0 -20 -319 -158 91 395 168]
 ```
+
+### SVP rank 72 index 73 seed 2806 — q=3984352 (server norm 1996, accepted 2026-12-29, minted-seed descent scan)
+
+- entry_id: 0c15856f85ec90a665de8b52a8d44205d0401d16f09bd623dc2a842d1afdbda6
+- vector file: vectors/73-2806/3984352-0210e4bc21e28de5.txt
+- provenance: minted-seed descent scan (benchall) harvest with deepen-on-hit, Basis.verify q=3984352, server norm 1996
+- vector:
+
+```
+[-97 -286 34 14 -417 312 -284 314 -45 39 -92 -67 -134 79 -302 -89 -69 -103 57 95 74 -95 -377 192 -394 -167 41 -180 -302 156 -22 -138 70 152 -78 -469 199 390 -378 -22 198 45 -11 131 487 366 439 424 103 -207 -27 35 -140 222 -116 -448 -145 345 311 -85 85 141 -113 324 80 230 569 140 173 -264 -191 -266]
+```
