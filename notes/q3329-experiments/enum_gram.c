@@ -25,6 +25,9 @@
 #include <stdint.h>
 #include <gmp.h>
 #include <mpfr.h>
+#if defined(__SSE__)
+#include <x86intrin.h>
+#endif
 
 static int n;
 static mpz_t *B;              /* n*n row-major */
@@ -80,14 +83,44 @@ static void leaf_eval(double partial) {
     mpz_t q, tmp; mpz_inits(q, tmp, NULL);
     mpz_set_ui(q, 0);
     if (gram_mode) {
+        /* fast path: int128 accumulation when vec entries are small */
+        int small = 1;
         for (int i = 0; i < n; i++) {
             if (mpz_sgn(vec[i]) == 0) continue;
-            for (int j = 0; j < n; j++) {
-                long long qij = Qmat[i*n+j];
-                if (!qij || mpz_sgn(vec[j]) == 0) continue;
-                mpz_mul(tmp, vec[i], vec[j]);
-                mpz_mul_si(tmp, tmp, qij);
-                mpz_add(q, q, tmp);
+            if (!mpz_fits_slong_p(vec[i])) { small = 0; break; }
+            long long vi = mpz_get_si(vec[i]);
+            if (vi > 400000000LL || vi < -400000000LL) { small = 0; break; }
+        }
+        if (small) {
+            __int128 acc = 0;
+            for (int i = 0; i < n; i++) {
+                long long vi = mpz_get_si(vec[i]);
+                if (!vi) continue;
+                for (int j = 0; j < n; j++) {
+                    long long qij = Qmat[i*n+j];
+                    if (!qij) continue;
+                    long long vj = mpz_get_si(vec[j]);
+                    if (!vj) continue;
+                    acc += (__int128)vi * (__int128)qij * (__int128)vj;
+                }
+            }
+            /* acc >= 0 for positive-definite Q; convert via string */
+            char buf[64];
+            unsigned __int128 u = (unsigned __int128)acc;
+            int pos = 63; buf[pos] = '\0';
+            if (u == 0) buf[--pos] = '0';
+            while (u) { buf[--pos] = (char)('0' + (int)(u % 10)); u /= 10; }
+            mpz_set_str(q, buf + pos, 10);
+        } else {
+            for (int i = 0; i < n; i++) {
+                if (mpz_sgn(vec[i]) == 0) continue;
+                for (int j = 0; j < n; j++) {
+                    long long qij = Qmat[i*n+j];
+                    if (!qij || mpz_sgn(vec[j]) == 0) continue;
+                    mpz_mul(tmp, vec[i], vec[j]);
+                    mpz_mul_si(tmp, tmp, qij);
+                    mpz_add(q, q, tmp);
+                }
             }
         }
     } else {
@@ -142,6 +175,10 @@ static void dfs(int i, double partial) {
 
 int main(int argc, char **argv) {
     clock_gettime(CLOCK_MONOTONIC, &t0spec);
+#if defined(__SSE__)
+    _MM_SET_FLUSH_ZERO_MODE(_MM_FLUSH_ZERO_ON);
+    _MM_SET_DENORMALS_ZERO_MODE(_MM_DENORMALS_ZERO_ON);
+#endif
     { const char *e = getenv("ENUM_CRACK"); crack_mode = (e && e[0] && e[0] != '0'); }
     { const char *e = getenv("ENUM_QMAT"); gram_mode = (e && e[0] && e[0] != '0'); }
     if (argc < 5) { fprintf(stderr, "usage: enum_fast BASIS R2 NODES OUTFILE\n"); return 2; }
