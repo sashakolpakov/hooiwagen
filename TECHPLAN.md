@@ -643,3 +643,19 @@ default launch pattern (bench5/6/7, auto_hunt waves, demo150/110).
   160 Δ6,142q). Search appears to have a hard floor at the incumbent combo per lattice.
 - **444/448/460 ILS descents:** still improving most rounds (444: 286.3B q; 448: 328.6B q;
   460: 390.8B q) — steady descent, still far from the server Hermite bound (pre-check rejects).
+
+### 2026-12-29 hourly update #7 — BKZ/enum completion verdicts
+
+- **BKZ-7 tours on seeded frames (complete):** 250 finished 3 sweeps at b0 = leader q
+  (426,825,958); 180 sweeps 0-1 at leader q. No sub-leader row produced by BKZ on either frame.
+- **Enumeration on seeded frames:** enum180 (cap 12,496,224) at 17.6B nodes no find;
+  enum250 (cap 426,794,880) at 9.8B nodes no find; dim80x220 certification at 156.9B/200B
+  nodes, still no find (inconclusive until budget exhaustion).
+- **Prog250-centered:** prep worker wedged >35 min with 0-byte log (killed). Centered prep on
+  elitist frames is pathological like prog180's guard-death; prog route closed on elitists.
+- **Mass seeded replicas / Wx / micro-kick / hybrid:** still flat through sampled rounds;
+  only original round-0 micro-gains stand (180 Δ7,207q; 250 Δ25,701q; 160 Δ6,142q).
+  Combined with SA3/SA4/hybrid negatives, frame-space exploration of any flavor reproduces
+  the incumbent combo — the search attractor, not the frame, is the binding constraint.
+- **444/448/460 ILS descents:** improving most rounds (444: 268.4B q; 448: 303.8B q;
+  460: 386.1B q) — steady, still far from the server Hermite bound (pre-check rejects).
