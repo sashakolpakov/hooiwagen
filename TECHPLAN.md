@@ -537,3 +537,22 @@ lattice-level units. Tightening doctrine (uncapped start, cap =
 best−1 per round, warm-start from terminal frames — cold restarts
 lose progress, measured r3cent 64.1M vs warm r2 47.7M) is now the
 default launch pattern (bench5/6/7, auto_hunt waves, demo150/110).
+
+### 2026-12-29 hourly update — strategy verdicts from production
+
+- **SA3 (polished-potential Metropolis, ils_sa3.py committed 5a96e8af5): NEGATIVE on dim80 testbed.**
+  200 steps, energy varied per step, but harvests 0/4 improved (late harvests worse as walk
+  degraded frame). Frame-potential walking does not change combo outcomes.
+- **SA4 basin-hopping (cheap hops, T in q-units): NEGATIVE on dim80.** 30/30 hops returned the
+  incumbent combo exactly; search is the attractor, frame perturbation is re-reduced away.
+- **Hybrid ILS+SA-walk perturbation: flat** across elitists (cycles 0-7, harvests reproduce elitist).
+- **Elitist ILS on seeded frames remains the micro-gap tool:** round-0 sub-leader hits at 180
+  (q=12,503,432; crossing needs <=12,496,225) and 250 (q=426,820,582; crossing <=426,794,881),
+  then flat. Mass replicas (8 seeds x 7 targets) + wide variants (92/110) running.
+- **Rank220 crossed via seq-frame elitist ILS round 11** (q 336.7M -> 256,996,698, norm 16031<17748):
+  healthy drop, not a micro-gap. Recipe: uncapped seq -> tighten -> elitist ILS from s2 frame.
+- **Prep at rank>=440:** 25-bit-step cold lifting guard-dies (~bits 4250). Env-gated big steps
+  (BENCH_PREP_STEP/_MAX, committed fe8376f0c) pass the guard at 444/448 but worker trials reach
+  ~50min each; FLINT-LLL frames as --basis (prep-skip) is the reliable route (460 lllframe done,
+  444/448 LLL frames built). 444/448/460 ILS descents improving per round.
+- **Enum certification:** dim80x220 at 140B/200B nodes, no sub-cap find (inconclusive until budget end).
