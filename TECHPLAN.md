@@ -835,3 +835,32 @@ default launch pattern (bench5/6/7, auto_hunt waves, demo150/110).
   there came from submitting un-descended lottery rows, now fixed by deepen-on-hit.
 - **Fleet:** saturated on the taken-over box; monitors on both halls, counters
   own-guarded, scans rival-only.
+
+### 2026-12-29 theory note — flagship ranks, Galois orbits, sieve path
+
+- **Galois-orbit idea (measured negative):** automorphism conjugates of a flagship
+  vector are not in the same lattice (the lattices are specific ideals, not
+  Galois-invariant), and coefficient-embedding norm is not Galois-invariant
+  anyway. Orbit sums/differences do not improve. Closed.
+- **Why flagship vectors are strong:** complete block enumeration with extreme
+  pruning over very many tours, on ~10^4 core-hours per rank. Our BKZ insertion
+  engine is the bottleneck (deep-block tours insert nothing where bench tours
+  trivially find combos) — block size alone is not the gap; insertion completeness
+  and tour count are.
+- **Paths that could plausibly beat flagship optima, ranked:**
+  1. Sieve-based BKZ block oracle (pairwise/angular sieve, massively parallel):
+     asymptotically superior at large block sizes and the known record-making
+     tool at these dimensions. Success testbed: replicate known inserts at small
+     rank, then min-row improvement on a flagship seeded frame.
+  2. Extreme-pruning enumeration with restarts on progressive-BKZ frames:
+     probabilistic lambda_1 hunting far cheaper than exhaustive trees when a
+     shorter vector exists.
+  3. Module-BKZ over the cyclotomic ring (effective block magnification) —
+     heavy implementation; module-LLL as post-polish was already negative.
+  4. Exhaustive enumeration at incumbent-minus-one on seeded frames (running):
+     budget exhaustion find-free would indicate the flagship vectors are lambda_1
+     (closed), in which case flank strategy (vacant/weak/SVP volume) is optimal
+     and flagship cores are provably wasted.
+- **Automation:** a dedicated 30-minute remote+HoF check task is now scheduled
+  (in addition to the 15-minute loop and the 10-minute hall polls), covering
+  saturation, hog detection, harvest verification, and rival-only refills.
