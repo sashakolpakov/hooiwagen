@@ -909,3 +909,24 @@ default launch pattern (bench5/6/7, auto_hunt waves, demo150/110).
   BKZ+enum strikes on weak/vacant lattices, seeded enumerations, self-improve
   deepening) keep the cores; theory experiments must beat control trajectories
   on small testbeds before earning fleet time.
+
+### 2026-12-29 theory note #3 — symmetrized metric (all-embeddings form)
+
+- Bench "tower" prep is a grid-transpose coordinate permutation (prep only),
+  not algebraic subfield decomposition; and trace-projection quotients of
+  congruence ideals are informationless (measured: trace image is a scaled
+  full ring). Tower-quotient shadows via trace are therefore dead.
+- The symmetrized alternative: replace the coefficient metric by the
+  Galois-averaged form Q = sum_a M_a^T M_a over all embeddings/shadows.
+  Q is invariant under every Galois coefficient map (outer actions become
+  isometries of the symmetrized metric — the direct-sum orbit lattice's
+  block permutations made intrinsic), and Q decomposes by conductor strata
+  (the tower avatar inside the form). Enumeration in Q-metric searches
+  balanced vectors directly in original coordinates — no map-back distortion.
+- Prototype enumerator built (Gram-input Q-enum, identity-metric sanity exact
+  vs the production enumerator) and hunting on a mid-rank elitist lattice at
+  symmetrized-cap below the incumbent: any find is checked in the original
+  metric (guidance signal if below the original bench best; a record if below
+  the crossing cap).
+- Guided-ILS trajectory test (shadow-seeded elitist frame) is behind control
+  at round 0; verdict after further rounds.
