@@ -610,3 +610,19 @@ default launch pattern (bench5/6/7, auto_hunt waves, demo150/110).
   160 Δ6,142q; 210 Δ16,242q; 200 Δ18,326q; 162 Δ13,952q).
 - **444/448/460 ILS descents:** improving most rounds (444: 288.8B q; 448: 328.8B q;
   460: 405.7B q) but still ~10x in norm from the server Hermite bound (pre-check rejects).
+
+### 2026-12-29 hourly update #5 — prog/BKZ/enum verdicts
+
+- **Prog rounds on elitist frames:** prog180 (both attempts) dies deterministically — stage
+  timeout with empty outcome on elitist-frame prep; prog160 reproduced leader q exactly.
+  Prog route on already-elitist frames is not the micro-gap closer.
+- **BKZ-7 tours on seeded frames:** 180 sweep 0 at leader q (75 ins/65 rej), sweep-1 attempts
+  running, output min row still leader q. 250: sweeps 0-2 all at leader q (98+111 ins/sweep).
+  No sub-leader row produced by BKZ yet.
+- **Enumeration on seeded frames:** enum180 (cap 12,496,224) 7.9B nodes no find;
+  enum250 (cap 426,794,880) 3.1B nodes no find; dim80x220 at 146B/200B nodes, no find
+  (budget-stop will be inconclusive, not a certificate).
+- **Mass seeded replicas + Wx + hybrid + micro-kick:** flat through sampled rounds; only
+  original single-unit round-0 micro-gains stand (180 Δ7,207q; 250 Δ25,701q; 160 Δ6,142q).
+- **444/448/460 ILS descents:** still improving most rounds (444: 286.3B q; 448: 328.6B q;
+  460: 405.7B q) — steady descent, still orders of magnitude from the Hermite bound.
