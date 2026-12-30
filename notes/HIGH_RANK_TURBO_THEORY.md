@@ -142,11 +142,17 @@ closures above instead.
 3. **FLINT-LLL frames above rank 350 + diversified bench.** Frame cost
    grows steeply (tens of minutes per lattice at 400); spend it only on
    weakest/vacant leaders.
-4. **Sieving prototype** (pairwise reduction over a Gaussian/Klein pool on
-   GPU-class Gram chunks): success criterion is beating a known elitist on
-   a rank-150--170 testbed within a fixed wall-clock budget. Not yet
-   implemented; the pool-diversity obstruction is the same attractor
-   phenomenon as in bench basins.
+4. **Sieving prototype** (pairwise reduction over a Gaussian/Klein pool):
+   measured loss on a rank-162 elitist frame. Per-coordinate-width Klein
+   samples (1,245 distinct pool vectors, median squared length about
+   30x the elitist, elitist itself included) admitted **zero** accepted
+   pairwise reductions in the first round: for near-independent pool
+   directions the best cosine over ~10^6 pairs is about 0.41, below the
+   1/2 threshold at which `||u-v|| < ||u||` becomes possible. Sieving at
+   this dimension needs pools of size `2^{Omega(n)}` (or bench-correlated
+   pools, which collapse to the bench attractor), so it is not a viable
+   local route at rank >= 150 with feasible memory. The obstruction is
+   the same attractor phenomenon as in bench basins, now quantified.
 5. **Small-prime elementary modifications** (section 3): prototype =
    bench frame modified at a split prime of the subring, re-reduced,
    scored by whether any resulting line/quotient exposes a shorter vector.
