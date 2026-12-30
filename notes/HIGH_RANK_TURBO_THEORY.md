@@ -311,6 +311,12 @@ basis polish at this block size does not move the tree exponent.
    The two death regimes (variance accumulation at top levels,
    quantization at deep levels) bound every sampler in this family at
    rho near 1; closing them needs the published per-level tables.
+   A DP-optimized variant (backward induction on remaining-budget
+   fraction under the continuous chi-square term model) degenerates to
+   the smallest grid coefficient (predicted success 1.0) and gives zero
+   leaves at both ranks -- the continuous relaxation ignores the
+   quantization floor that kills the Babai path mid-tree. The published
+   tables incorporate the discrete model; they remain the missing input.
 
 ## 6. Open mathematical questions
 
