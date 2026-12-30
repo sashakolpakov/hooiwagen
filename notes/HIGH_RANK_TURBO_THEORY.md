@@ -317,6 +317,13 @@ basis polish at this block size does not move the tree exponent.
    leaves at both ranks -- the continuous relaxation ignores the
    quantization floor that kills the Babai path mid-tree. The published
    tables incorporate the discrete model; they remain the missing input.
+   A success-per-expected-node DP retry (Lagrangian objective, discrete
+   transition model) also degenerates: policies collapse to the
+   deterministic Babai path (identical trial counts across the whole
+   lambda sweep, zero leaves even at rank 52 where uniform shapes
+   succeed), because the remaining-fraction state does not capture
+   path-dependent fractional parts. Uniform empirical shapes remain
+   best-known locally; the published tables remain required.
    A discrete-model DP retry (quantization floor included in the
    transition model, success-only objective) degenerates identically
    (nu at grid minimum everywhere, zero leaves at both ranks in
