@@ -195,7 +195,12 @@ Poisson-like rare events, matching the ladder's empty large trees.
    incumbent plus embedding weight squared) was also measured at this
    rank: budget-stop at 1.5 x 10^9 nodes with the best vector found lying
    in the sublattice itself and no coset vector below the incumbent in
-   the explored portion -- inconclusive, same tree-size wall.
+   the explored portion -- inconclusive, same tree-size wall. Coset-first
+   ordering (embedding row moved first so enumeration interleaves the
+   coset branches) reproduced the identical budget-stop outcome and the
+   identical best vector in the sublattice branch: ordering does not
+   shrink the tree at this cap, because the sublattice branch alone
+   already exceeds the budget.
 
 ## 6. Open mathematical questions
 
