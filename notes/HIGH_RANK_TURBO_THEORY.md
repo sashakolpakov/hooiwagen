@@ -403,6 +403,25 @@ retention) likewise reduce to loose bounds at rank 162 (predicted
 success underflows; hunt budget-stops at 6 x 10^8 nodes with nothing
 found): every DP formulation tried here either prunes the target,
 degenerates to the Babai path, or loosens to the unpruned tree.
+Log-space reformulation (success carried as a log-probability with
+analytic Beta-quantile transitions, superseding the underflow-driven
+degeneracies of the linear-space DP above; the earlier sampler and
+radii losses stand) is calibrated at rank 52: over a 24-lattice
+ensemble, measured retention matches prediction (12/24 retained at
+predicted mean 0.56; 1/24 at predicted 0.03), once a float-tolerance
+artifact in the retention check is fixed. A state-independent variant
+(scalar per-level bounds, ball-volume level costs, quantization-floored
+increments) over-retains conservatively at its loosest setting tested
+(22/24) and shows a genuine node win at rank 52: on both gated seeds,
+pruned enumeration found a vector at least as short as the bench vector
+within budget where unpruned enumeration budget-stopped, with roughly
+4--5x fewer nodes on the paired seed. At the target rank-162 elitist
+frame the same formulation predicts success of a few percent per tree
+of roughly e^163 nodes (ball-volume estimate), and a 6 x 10^8-node hunt
+accordingly budget-stops with nothing found: correctly implemented
+cylinder pruning is measured insufficient at this radius and profile.
+The lever for higher ranks is therefore the frame profile (the radius
+ratio), not the bound shape.
 
 ## 6. Open mathematical questions
 
