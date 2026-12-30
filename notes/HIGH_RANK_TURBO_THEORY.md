@@ -174,10 +174,14 @@ Poisson-like rare events, matching the ladder's empty large trees.
    elitist frame and verified exactly (Gram-determinant equality with the
    unmodified lattice, integrality of the neighbor Gram matrix), then
    enumerated in scaled integer form at 9x the incumbent squared cap --
-   inconclusive beyond ~10^9 nodes / 240s with no coset vector found, so
-   the pairwise-difference route (differences of two coset vectors lie in
-   the shared index-ell sublattice, hence in the original lattice)
-   remains untested at this rank. Note the bench itself rejects
+   inconclusive beyond ~10^9 nodes / 240s with no coset vector found.
+   Follow-up: Babai nearest-plane coset pairs are exactly degenerate
+   (the second point is the negation of the first, by odd symmetry of
+   rounding, in every basis order tested), with coset squared lengths
+   2--7x the incumbent; the pairwise-difference route therefore requires
+   *enumerated* short coset vectors, whose search at this rank is the
+   same >10^9-node tree as the certification ladder. Closed negative at
+   rank 162 with current enumerators. Note the bench itself rejects
    sublattice bases (determinant check), so modification search must go
    through the enumerator, not bench tours.
 
