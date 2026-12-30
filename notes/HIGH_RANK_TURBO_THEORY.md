@@ -169,6 +169,13 @@ Poisson-like rare events, matching the ladder's empty large trees.
    pools, which collapse to the bench attractor), so it is not a viable
    local route at rank >= 150 with feasible memory. The obstruction is
    the same attractor phenomenon as in bench basins, now quantified.
+   Bench-correlated variant also measured loss: pairwise differences and
+   sums of 179 distinct verified bench vectors from a rank-164 lineage
+   (round bests + frame rows, elitist included) contain no nonzero vector
+   below the elitist -- the only sub-threshold sums are exact
+   cancellations `v + (-v)`. Even the second-shortest pool vector
+   (within 0.08% of the elitist in squared length) makes an angle with
+   cosine at most ~0.4 to it, again under the 1/2 reduction threshold.
 5. **Elementary modifications / neighbor lattices.** Measured at rank 162
    (prime ell = 3): an ell-neighbor lattice was constructed from the
    elitist frame and verified exactly (Gram-determinant equality with the
