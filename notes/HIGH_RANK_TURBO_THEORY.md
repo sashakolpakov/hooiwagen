@@ -190,7 +190,12 @@ Poisson-like rare events, matching the ladder's empty large trees.
    same >10^9-node tree as the certification ladder. Closed negative at
    rank 162 with current enumerators. Note the bench itself rejects
    sublattice bases (determinant check), so modification search must go
-   through the enumerator, not bench tours.
+   through the enumerator, not bench tours. The quotient/fiber embedding
+   form (same index-3 split, Kannan embedding in dimension +1, cap at
+   incumbent plus embedding weight squared) was also measured at this
+   rank: budget-stop at 1.5 x 10^9 nodes with the best vector found lying
+   in the sublattice itself and no coset vector below the incumbent in
+   the explored portion -- inconclusive, same tree-size wall.
 
 ## 6. Open mathematical questions
 
