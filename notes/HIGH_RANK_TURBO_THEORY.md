@@ -227,7 +227,11 @@ basis polish at this block size does not move the tree exponent.
    nodes) at rank 162 in the elitist's own coset: budget-stop at
    2 x 10^9 nodes with no shorter coset vector in the explored tree --
    inconclusive, same wall. Centering changes the search *target*, not
-   the tree size at fixed radius.
+   the tree size at fixed radius. Fresh-frame repeat at rank 178 (both
+   nontrivial cosets; Babai coset minima within 0.03% of the elitist,
+   i.e. the three cosets are near-isotropic here): budget-stops at
+   2 x 10^9 and 10^9 nodes with no shorter coset vector found --
+   inconclusive, same wall.
 
 ## 6. Open mathematical questions
 
