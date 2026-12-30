@@ -351,6 +351,15 @@ basis polish at this block size does not move the tree exponent.
    DP-optimized against the Gram--Schmidt profile, not a power shape;
    without those tables the pruned route stays closed.
 
+Deterministic radii pruning with incumbent-adapted radii (cumulative
+bounds tau times the incumbent's own Gram--Schmidt partial-sum curve)
+validates trivially at rank 52 (target survives by construction, tree
+closes in ~10^2 nodes) but at rank 162 budget-stops at 6 x 10^8 nodes
+for both tau = 1.25 and tau = 1.05 with nothing found (rate ~15M
+nodes/s, faster than unpruned -- radii cut branches but the remaining
+tree still exceeds budget). Incumbent-adapted radii therefore cut
+constants, not the exponent, at this rank.
+
 ## 6. Open mathematical questions
 
 - Uniform complexity (in field degree) for minimizing `delta` over
