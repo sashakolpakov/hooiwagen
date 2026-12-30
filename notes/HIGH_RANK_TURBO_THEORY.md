@@ -372,7 +372,14 @@ deterministic Babai path (identical trial counts across the whole
 lambda sweep, zero leaves at rank 52 where uniform shapes succeed;
 predicted success 10^-15..10^-157 at rank 162), because the
 remaining-fraction state does not capture path-dependent fractional
-parts. Uniform empirical shapes remain best-known locally. The
+parts. Uniform empirical shapes remain best-known locally. Discrete-model
+DP with Dirichlet target increments and success-per-node Lagrangian
+validates at rank 52 (all lambda retain the target; loosest policies
+find it in ~60--5336 nodes vs 1.8M unpruned on the seeded frame) but at
+rank 162 its predicted success underflows to ~10^-158 and the hunt
+reduces to the unpruned tree (600M-node budget-stop, no find): the DP
+cannot distinguish policies when every value is exponentially tiny.
+Pruned route remains closed pending published tables proper. The
 corresponding DP radii (adaptive cumulative bounds, log-success vs
 log-node Lagrangian) likewise budget-stop at 6 x 10^8 nodes with
 nothing found at rank 162 (in-model predicted success 0.02--0.4):
