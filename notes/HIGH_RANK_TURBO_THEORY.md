@@ -140,6 +140,16 @@ Second-moment refinement (Rogers, via oracle Q9): at fixed `rho < 1`,
 conditional on existence the count is 2 (one pair) with probability
 tending to 1. Short vectors below the Gaussian-heuristic radius are
 Poisson-like rare events, matching the ladder's empty large trees.
+Slice-volume calibration (corrected heuristic): expected nodes at level
+`k` are of order `V_{n-k+1}(R) / prod_{i>=k} b_i` (ellipsoid slice volume
+over the Gram--Schmidt product), not the independent-coordinate product
+of ranges, which overestimates by ~150 orders of magnitude and is
+withdrawn. The volume-ratio estimate calibrates against the measured
+closures (rank 60: ~10^7--10^9 estimated vs 1.1x10^9 actual) and puts
+rank-162 certification at ~10^34 nodes -- BKZ polishing of the elitist
+frame (block 20, 79 accepted insertions, determinant preserved) left
+the profile and a 10^8-node enumeration probe unchanged (inconclusive):
+basis polish at this block size does not move the tree exponent.
 
 ## 5. Practical program (in order)
 
