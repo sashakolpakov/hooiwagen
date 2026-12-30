@@ -372,7 +372,12 @@ deterministic Babai path (identical trial counts across the whole
 lambda sweep, zero leaves at rank 52 where uniform shapes succeed;
 predicted success 10^-15..10^-157 at rank 162), because the
 remaining-fraction state does not capture path-dependent fractional
-parts. Uniform empirical shapes remain best-known locally. Discrete-model
+parts. Uniform empirical shapes remain best-known locally. The
+published implementation itself (fplll 5.5 Pruner, double and MPFR
+instantiations) throws NaN in its target function at n=162 on both the
+true and synthetic geometric GS profiles at every parameter combination
+tried, so the tables are also unavailable locally at this dimension --
+a tooling limitation on top of the theory gap. Discrete-model
 DP with Dirichlet target increments and success-per-node Lagrangian
 validates at rank 52 (all lambda retain the target; loosest policies
 find it in ~60--5336 nodes vs 1.8M unpruned on the seeded frame) but at
