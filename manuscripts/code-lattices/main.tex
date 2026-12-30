@@ -644,6 +644,108 @@ A general concealed code may have a large hull, and for growing \(p\) its shorte
 
 Classical experiments at the prime \(q=3329=13\cdot2^8+1\), whose residue field contains all \(256\)th roots of unity, delimit where tower structure helps. Prime ideals of index \(3329\) are trivial: exact preparation and projected tours return minima of squared length \(4\), \(6\), and \(10\) at ranks \(32\), \(64\), and \(128\). A random half-rate code of length \(256\) with a planted \(\{-1,0,1\}\) kernel vector of squared length \(85\) is the opposite regime: floating-point LLL either loops in Babai rounding or returns bases whose shortest row has squared length \(3329^2\), BKZ tours at block size \(30\)--\(40\) do not complete a single tour within an hour, and exact rational LLL recovers the plant at lengths \(64\) and \(128\) (the length-\(128\) recovery is a single verified basis row after one BKZ tour) but times out from the raw basis at length \(256\). Pruned enumeration over the exact Gram--Schmidt profile, with candidates verified in exact integer arithmetic, recovers the length-\(64\) plant in \(66\) nodes and remains the running hunt at lengths \(256\) and \(512\). The design consequence is that block tours with exact acceptance, rather than full-rank enumeration or floating-point block reduction, are the viable shape above length \(128\); packet-level pruning budgets fitted from the Gram--Schmidt profile are the tower analogue that keeps the tree finite. These are classical measurements only; no quantum claim is made.
 
+
+\section{Galois actions, Gaussian sampling, and symmetrized forms}\label{sec:galois}
+
+The lattices in this manuscript are ideals \(L\) in the ring of integers
+\(\mathcal{O}=\mathbb{Z}[\zeta_m]\), written in the power basis
+\((1,\zeta_m,\ldots,\zeta_m^{\varphi(m)-1})\) with the coefficient norm.
+The Galois group \(G=(\mathbb{Z}/m\mathbb{Z})^\times\) acts on coefficients by
+integer matrices \(M_a\) whose \(i\)-th column is the coefficient vector of
+\(\zeta_m^{ai}\) reduced modulo the cyclotomic polynomial \(\Phi_m\)
+(\(a\in G\)). We record which parts of this action are available to classical
+search, correcting several tempting identifications. The quantum results
+cited are from \cite{galactic} and its companions \cite{svp-red,dual-converse};
+no quantum computation is used here, and classical statements below are
+proved or measured as indicated.
+
+\subsection{Shadows and stabilizers}
+For \(a\in G\) the \emph{shadow} of \(L\) is \(L_a=\sigma_a(L)\), again an ideal,
+whose congruence column \(c'\) (in the notation of the exact membership test:
+\(x\in L\) iff \(x_0-\sum_{i\ge1}c_ix_i\equiv0\pmod p\), \(p=\det L\)) is
+\(c'_k=-(D_k)\bmod p\) for \(k\ge1\), where
+\(D_k=\mu_{a^{-1}k,0}-\sum_{i\ge1}c_i\mu_{a^{-1}k,i}\) and \(\mu_e\) is the
+coefficient vector of \(\zeta_m^e\). The stabilizer
+\(\{a\in G:\sigma_a(L)=L\}\) was computed by testing membership of
+\(\sigma_a(v)\) for elitist vectors \(v\): it is trivial for every tested
+conductor (\(m=128,151,614\)). Consequently there is no in-lattice Galois
+orbit averaging for these congruence ideals, and sums of conjugates of a
+vector leave the lattice in general; an earlier orbit-sum test was invalid
+for exactly this reason and is withdrawn. One case is isometric: for
+\(m=2^t\) each \(M_a\) is a signed permutation (reduction uses only
+\(\zeta_m^{2^{t-1}}=-1\)), shadows are coefficient-isometric, and bench search
+is covariant -- on the rank-\(64\) test lattice every shadow (six values of
+\(a\)) returned the identical best squared length \(3415911\).
+
+Distortion away from \(m=2^t\) is governed by \(M_a\) as a linear map. The
+Frobenius average is independent of \(a\ne1\): measured
+\(\|M_a\|_F\|M_{a^{-1}}\|_F/\varphi(m)=1.993\) for every unit \(a\) at
+\(m=151\) and \(m=362\) (for prime conductor this is a permutation identity:
+as \(a\) ranges over \(G\), \(ai\bmod m\) ranges over all nonzero residues).
+Per-vector distortion varies widely (squared-length ratios from \(\approx1\)
+to \(\approx6\) measured), which is the exploitable part: shadows are a
+portfolio of presentations with identical average quality and independent luck.
+
+\subsection{The symmetrized form}
+Let \(Q=\sum_{a\in G}M_a^{\mathsf T}M_a\) for column coefficient vectors.
+For every \(g\in G\), \(M_g^{\mathsf T}QM_g=Q\) by reindexing the sum: the
+outer Galois action becomes an isometry group of the \(Q\)-metric, and the
+direct-sum orbit lattice \(\{(\sigma_a(x))_a:x\in L\}\) with sum norm is the
+same object in block form. Since \(G\) is abelian, \(\mathbb{C}^{\varphi(m)}\)
+is the regular representation, multiplicity-free; \(Q\) commutes with every
+\(M_g\), hence preserves each isotypic component and acts as a scalar
+\(q_d\) on the conductor-\(d\) component (\(d\mid m\)) by Schur's lemma.
+These components are the algebraic tower strata. Measured at \(m=151\):
+\(\operatorname{diag}(Q)\in\{298,299\}\), consistent with the two strata
+(trivial and primitive) and the identity
+\(\sum_a\|\mu_{ai}\|^2=299\) for \(i\ne0\) (one term contributes
+\(\|\mu_{m-1}\|^2=m-1\), the rest contribute \(1\) each). Enumeration in the
+\(Q\)-metric (Gram-input enumerator; identity-metric sanity exact) at cap
+\(Q(v)-1\) below an incumbent elitist vector explored \(6\cdot10^{10}\) nodes
+without finding a balanced vector -- inconclusive: the \(Q\)-tree at that cap
+exceeds the budget. Symmetrization is therefore a theory tool (it makes the
+outer action inner) whose search value is unproven; per-shadow bench search
+is covariant in outcome (Section~6 experiments: 42 low-rank trials, mapped
+best never below the original bench best, ratios \(1.000\)--\(1.9\)).
+
+Trace quotients behave differently and are not useful here: at \(m=360\)
+with \(F=\mathbb{Q}(\zeta_{180})\), the trace image
+\(\operatorname{Tr}_{K/F}(L)\) is exactly \(2\mathbb{Z}[\zeta_{180}]\)
+(measured by exact HNF computation) -- the mod-\(p\) congruence defining
+\(L\) does not descend under trace, so quotient shadows carry no information
+about \(L\). The bench ``tower'' permutation is a different, combinatorial
+object (a grid-transpose of tail coordinates in preparation only) and should
+not be conflated with algebraic tower decomposition.
+
+\subsection{Gaussian sampling and filtrations}
+The engine of \cite{galactic} is discrete Gaussian sampling on the dual at
+width \(O(\sqrt m)\) for integral lattices of rank \(m\) (Corollary~1.5
+there), from which orthonormal bases of rotations of \(\mathbb{Z}^m\),
+decompositions into indecomposable summands, and polynomial-factor
+approximations in cyclotomic ideals follow; for module lattices of
+polylogarithmic rank over power-of-two cyclotomic rings the same sampler
+yields a canonical slope filtration and \(\mathrm{SVP}/\mathrm{SIVP}/\mathrm{CVP}\)
+within \(O(kn)\) (Theorems~A--B there), and the densest rank-one submodule
+(Theorem~D(b)), of which module-BKZ block search is the classical analogue.
+For rank-one ideals the filtration is trivial; the transferable classical
+content used here is sampling itself. Klein's sequential sampler
+\cite{klein} on a Gram--Schmidt profile \((b_i^*)\) draws coordinates from
+\(i=n\) down to \(1\) with centre \(-\sum_{j>i}\mu_{ij}x_j\) and width
+\(s/\|b_i^*\|\); the samples below use the randomized-rounding form
+\(x_i=\operatorname{round}(c_i+g_i/\|b_i^*\|)\), \(g_i\sim\mathcal{N}(0,s^2)\),
+which is a heuristic approximation to the discrete Gaussian, exact as a
+lattice-vector generator (integer combinations by construction). At
+\(m=151\) on an elitist frame (squared length \(31556802\)), 900 samples at
+widths \(0.7,1.0,1.4\) times \(\lambda/\sqrt{n}\) gave best squared length
+\(58786204\) (\(1.86\times\) the elitist combination, cosine \(-0.125\) to the
+elitist row): samples within a factor two of the minimum in squared length,
+in near-independent directions. Whether seeding descent with such a sample
+beats the unseeded trajectory is being judged at campaign end on the same
+protocol as the shadow-seeded test (guided elitist \(31556802\) against
+control \(32089191\), improvements at rounds 0, 2, 7, 10 of the combined
+campaign -- a delayed-basin effect, not a shortcut). No quantum claim is
+made for any of these experiments.
+
 \begin{thebibliography}{10}
 \bibitem{galactic} Anthropic. \emph{Galactic quasi-polynomial quantum algorithms for integral and module lattices}. November 2026, Theorem 1.1. \href{https://github.com/anthropics/formal-math/blob/487d55985d80f85f6b749248c513ec43eae38336/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf}{Manuscript}.
 \bibitem{bhj} J.-F. Biasse, A. Hostetler and A. Jaindungarwal. \emph{On the hull attacks against Construction A lattices}. Selected Areas in Cryptography, 2026, Corollary 4. \href{https://sacworkshop.org/SAC26/preproceedings/SAC2026_1-final42.pdf}{Preproceedings}.
@@ -669,6 +771,11 @@ Contemporary Mathematics 305 (2002), 53--74.
 \bibitem{code-haviv-regev} I. Haviv and O. Regev.
 \emph{On the lattice isomorphism problem}. SODA, 2014, Theorem~1.1.
 \href{https://arxiv.org/abs/1311.0366}{Full version}.
+\bibitem{klein} P. Klein. \emph{A coding framework for lattices}. CRYPTO, 2000. \href{https://doi.org/10.1007/3-540-44598-6_28}{Article}.
+\bibitem{gpv} C. Gentry, C. Peikert and V. Vaikuntanathan. \emph{Trapdoors for hard lattices and new maximum-likelihood decoding}. STOC, 2008. \href{https://doi.org/10.1145/1374376.1374402}{Article}.
+\bibitem{svp-red} Anthropic. \emph{Approximate search SVP reduces to SIS and SIVP and, quantumly, to LWE and GapSVP}. November 2026. \href{https://github.com/anthropics/formal-math/blob/main/lattices/papers/02-search-svp-to-sis-and-lwe.pdf}{Manuscript}.
+\bibitem{dual-converse} Anthropic. \emph{A converse of the dual attack, and a quantum equivalence of SIVP and LWE at small noise rates}. November 2026, companion paper 3 of \cite{galactic}. \href{https://github.com/anthropics/formal-math/tree/main/lattices}{Repository}.
+\bibitem{cirg} Cryptography Incident Review Group. \emph{Initial Assessment of Anthropic's Findings on Lattice Cryptography}. November 2026. \href{https://cirg.org/statements/1}{Statement}.
 \end{thebibliography}
 \par\smallskip\noindent OpenAI Codex assisted with the mathematical arguments, drafting and computational checks.
 \par\smallskip\noindent Related material appears in \href{https://github.com/sashakolpakov/hooiwagen/blob/main/manuscripts/reference/main.pdf#nameddest=ref:code-lattices}{Integral metrics, tensor tags, and exact lattice readout}.
