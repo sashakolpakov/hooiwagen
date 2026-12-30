@@ -122,7 +122,12 @@ exhaustion, is the only scalable regime above rank ~100.
    widths/tours/nodes/delta configuration; per-round randomization of
    widths (up to full support), tours, node budgets and delta-ramps gives
    genuinely different basins per round. Testbed running on a mid-rank
-   rollout lineage.
+   rollout lineage. Measured single-shot form: one deep diversified bench
+   (widths to near-full support, 12 tours, 20M nodes, 420s) on a rank-178
+   elitist frame tied the incumbent exactly -- no shorter combination
+   found. Diversification at this depth does not by itself escape the
+   incumbent basin; the multi-round randomized-campaign form is the
+   stronger test and is the one running.
 2. **Pool densest-line sweep per new elitist frame** (section 2): cheap,
    exact inside candidates, occasionally decisive.
 3. **FLINT-LLL frames above rank 350 + diversified bench.** Frame cost
