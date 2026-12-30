@@ -114,7 +114,16 @@ bound) at `rho` within 0.1% of the incumbent. Emptiness certification at
 suggests already at rank 60, and no pruning-independent completeness
 claim survives to rank 96 within local budgets. Randomized search trades
 completeness for hit probability per trial; that trade, not tree
-exhaustion, is the only scalable regime above rank ~100.
+exhaustion, is the only scalable regime above rank ~100. The leaf-count
+asymptotics are exact in expectation (Siegel mean value theorem):
+`vol(B_n(R))/D ~ rho^n / sqrt(pi*n)` at the Gaussian-heuristic radius,
+with finite-dimensional crossing `rho*(n) -> 1+`; and the Hermite bound
+behind the densest-line radius is
+`sqrt(gamma_48) <= sqrt(2/pi) * (25!)^{1/48} ~= 2.67` (likewise
+`sqrt(gamma_96) <= sqrt(2/pi) * (49!)^{1/96} ~= 3.60`). Both were
+confirmed by the maths oracle in textbook form (Q8); cost-derivation
+forms (Q6/Q7) were declined there and are supplied by the measured
+closures above instead.
 
 ## 5. Practical program (in order)
 
