@@ -134,6 +134,12 @@ count at that radius being ~10^-5. The internal-node exponent dominates
 at every rung; ladder certification with plain DFS is therefore not a
 viable route to lambda_1 proofs at rank >= 150, and randomized search
 remains the only scalable regime (consistent with the paragraph above).
+Second-moment refinement (Rogers, via oracle Q9): at fixed `rho < 1`,
+`Var N(R) ~ 2 rho^n / sqrt(pi*n)`, so the relative variance
+`~ 2 sqrt(pi*n) rho^{-n}` diverges -- there is no concentration, and
+conditional on existence the count is 2 (one pair) with probability
+tending to 1. Short vectors below the Gaussian-heuristic radius are
+Poisson-like rare events, matching the ladder's empty large trees.
 
 ## 5. Practical program (in order)
 
@@ -163,10 +169,17 @@ remains the only scalable regime (consistent with the paragraph above).
    pools, which collapse to the bench attractor), so it is not a viable
    local route at rank >= 150 with feasible memory. The obstruction is
    the same attractor phenomenon as in bench basins, now quantified.
-5. **Small-prime elementary modifications** (section 3): prototype =
-   bench frame modified at a split prime of the subring, re-reduced,
-   scored by whether any resulting line/quotient exposes a shorter vector.
-   Research item, no complexity claim.
+5. **Elementary modifications / neighbor lattices.** Measured at rank 162
+   (prime ell = 3): an ell-neighbor lattice was constructed from the
+   elitist frame and verified exactly (Gram-determinant equality with the
+   unmodified lattice, integrality of the neighbor Gram matrix), then
+   enumerated in scaled integer form at 9x the incumbent squared cap --
+   inconclusive beyond ~10^9 nodes / 240s with no coset vector found, so
+   the pairwise-difference route (differences of two coset vectors lie in
+   the shared index-ell sublattice, hence in the original lattice)
+   remains untested at this rank. Note the bench itself rejects
+   sublattice bases (determinant check), so modification search must go
+   through the enumerator, not bench tours.
 
 ## 6. Open mathematical questions
 
