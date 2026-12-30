@@ -372,7 +372,12 @@ deterministic Babai path (identical trial counts across the whole
 lambda sweep, zero leaves at rank 52 where uniform shapes succeed;
 predicted success 10^-15..10^-157 at rank 162), because the
 remaining-fraction state does not capture path-dependent fractional
-parts. Uniform empirical shapes remain best-known locally.
+parts. Uniform empirical shapes remain best-known locally. The
+corresponding DP radii (adaptive cumulative bounds, log-success vs
+log-node Lagrangian) likewise budget-stop at 6 x 10^8 nodes with
+nothing found at rank 162 (in-model predicted success 0.02--0.4):
+the model/reality gap persists through every formulation tried here,
+and incumbent-adapted radii remain the only validated retaining form.
 
 ## 6. Open mathematical questions
 
