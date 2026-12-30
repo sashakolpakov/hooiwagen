@@ -917,7 +917,7 @@ beat2 Approx-tightened continuations from cold terminals; each verified, ingeste
 
 ### SVP rank 82 index 83 seed 12 — q=5098733 (server norm 2258, accepted 2026-12-30, minted-seed descent scan)
 
-- entry_id: a271426fb856e2f8057478efe1dd33d12a6b5ce1f879493f9177de71c6df3
+- entry_id: a271426fb856e2f8057478efe1dd33d12ace6b5ce1f879493f9177de71c6df3
 - vector file: vectors/83-12/5098733-7bbd7d63b8b0c393.txt
 - provenance: minted-seed descent scan (benchall) harvest with deepen-on-hit, Basis.verify q=5098733, server norm 2258
 - vector:
