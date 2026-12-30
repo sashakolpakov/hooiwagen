@@ -398,6 +398,11 @@ log-node Lagrangian) likewise budget-stop at 6 x 10^8 nodes with
 nothing found at rank 162 (in-model predicted success 0.02--0.4):
 the model/reality gap persists through every formulation tried here,
 and incumbent-adapted radii remain the only validated retaining form.
+Combined DP-plus-incumbent radii (elementwise max bounds, guaranteeing
+retention) likewise reduce to loose bounds at rank 162 (predicted
+success underflows; hunt budget-stops at 6 x 10^8 nodes with nothing
+found): every DP formulation tried here either prunes the target,
+degenerates to the Babai path, or loosens to the unpruned tree.
 
 ## 6. Open mathematical questions
 
