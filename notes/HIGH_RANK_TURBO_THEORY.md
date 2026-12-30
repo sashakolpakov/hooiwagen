@@ -1,0 +1,133 @@
+# High-rank search: filtration, densest lines, and enumeration barriers
+
+Working note. Scope: what the gallery/manuscript theory proves, what it does
+not give classical search, and the measured barriers at ranks 52--96 that
+extrapolate to the 350+ regime. No instance-specific parameters are recorded.
+
+## 1. The canonical filtration is trivial on rank-one ideals
+
+With `nd(X) = det(X)^{1/rank X}` (covolume root; reference Ch.19),
+semistability means `nd(A) >= nd(X)` for every saturated sublattice `A`.
+For a rank-96 ideal lattice in `Q(zeta_360)`, viewed as a rank-2 module over
+`O = Z[zeta_180]`:
+
+- *Trace metric.* For every saturated `O`-line `S`, multiplication by
+  `zeta_360` gives a second line of equal trace volume, and
+  `vol_T(I) <= vol_T(S)^2`. Hence `delta_T(S) >= delta_T(I)` for all lines:
+  semistable. (Verified numerically: trace volumes give
+  `delta_T(S)/delta_T(I) > 1` by a wide margin on the test lattice.)
+- *Coefficient metric.* The Schur/Oppenheim determinant step
+  `det(H + D*HD) >= det(H) det(1 + D*D)` on `F`-lines `{(x,tx)}` transfers
+  trace semistability to the coefficient metric, with the normalization
+  caveat that the intrinsic `K`-trace form needs a `2^{-48}` factor relative
+  to the direct-sum trace. Numerically `vol_coeff(S)^2 >= vol_coeff(I)`
+  holds with orders of magnitude to spare.
+- *One provisional constant was wrong:* the trace Gram matrix
+  `(c_360(i-j))` has minimum eigenvalue about `9.589`, not `>= 12`; for the
+  `8x8` Ramanujan block `G_15` the exact minimum eigenvalue is the small
+  root of `X^3 - 21X^2 + 110X - 75` (about `0.799`), refuting `lambda_min >= 1`.
+
+Consequence: the first canonical term `D(X)` equals `X`. The filtration
+machinery (reference Ch.19--22, Ch.31) certifies this situation; it does not
+select a distinguished submodule. Over the full ring the same holds by
+irreducibility of the rational action. **Filtration is therefore not a
+classical turbo button for these lattices.**
+
+## 2. The densest line is a separate optimization problem
+
+Minimizing `delta(S_v)` over saturated `O`-lines `S_v` (saturations of
+`O`-spans of lattice vectors) is *not* implied by semistability.
+
+- Bound (Minkowski): for a minimizing line `S*` and any initial line `S0`,
+  `lambda_1(S*) <= sqrt(gamma_48) * delta(S0)` (certified constant about
+  `2.67` in place of `sqrt(gamma_48)`), so enumerating lattice vectors up to
+  that radius and forming saturations is an exact finite algorithm. At
+  rank 96 this radius encloses an astronomically large candidate set, so the
+  guarantee is theoretical only.
+- Literature formulation: the projective Hermite constant
+  `gamma_K^p = sup_H inf_x H[x] / (N(<x1,x2>) sqrt(det H))`
+  (Chan--Icaza--Lauret for imaginary quadratic fields; Humbert/Icaza for
+  general number fields; Coulangeon Voronoi theory). The ideal-norm factor
+  `N(<x1,x2>)` is exactly the saturation content. Finiteness results are
+  per-field; no uniform polynomial complexity in the field degree is known,
+  and the exterior-power ambient dimension `C(96,48)` rules out naive
+  exterior reduction.
+- Practical pool method (tested): saturate `O`-spans of bench-accessible
+  vectors (exact integer kernel via complement functionals + `matkerint`),
+  rank by `delta`, then exhaustively enumerate inside the densest lines at
+  the target cap (PARI `qfminim`, Gram input). On the test lattice the
+  densest pool lines (delta about 20% below the elitist-line delta) still
+  contained no vector below the target cap -- the elitist vector itself is
+  the minimum of every pool line tested. Pool search remains cheap and is
+  worth re-running on each new elitist frame, but no pool line has yet
+  supplied a shorter vector.
+
+## 3. Elementary modifications (reference Ch.31, section 3)
+
+The manuscript's finder for filtrations modifies the lattice at a prime
+ideal `p` of the coefficient ring: choose an `F_p`-subspace `S` of
+`U/pU`, replace `U` by its preimage, and track how rank-degree points move.
+Slope gaps are amplified by `log|F|` steps, and flag-lattice integral forms
+`phi_g` on `L_{m omega_g}` certify the resulting polygon (deterministic
+verifier, Lemma 1 of Ch.31). The *finder*, however, calls a Gaussian
+sampling oracle; without it, classical search over modifications is a
+neighbor-lattice search problem (choose `S` aligned with a reduced frame)
+with no proven complexity. This is the most promising unimplemented
+classical analogue of the quantum engine: small-prime modifications of a
+bench-reduced frame, scored by resulting sublattice determinants.
+
+## 4. Enumeration barrier at cap just below lambda_1
+
+Measured exhaustive closures at cap `rho * lambda_1^2`, `rho` within 0.1% of
+the incumbent minimum, on bench/seeded frames (Fincke--Pohst DFS over the
+full lattice):
+
+| rank | tree nodes to close |
+|------|---------------------|
+| 53   | ~2 x 10^6           |
+| 58   | ~4 x 10^8           |
+| 60   | ~1 x 10^9           |
+| 96   | > 6 x 10^10 (budget stop, inconclusive) |
+
+The cliff between rank 60 and 96 at the same relative cap is the
+high-rank barrier in miniature: below ~60 exhaustive verification at the
+crossing cap is cheap, at 96 it exceeds any plausible local budget, and at
+350+ bench preparation itself fails (guard overflow) before enumeration
+starts. Any high-rank method must therefore (a) work from FLINT-LLL frames
+above ~350, and (b) replace exhaustive trees by randomized/pruned search
+whose success probability, not completeness, is the currency.
+
+## 5. Practical program (in order)
+
+1. **Diversified bench inside ILS.** Rounds previously used one fixed
+   widths/tours/nodes/delta configuration; per-round randomization of
+   widths (up to full support), tours, node budgets and delta-ramps gives
+   genuinely different basins per round. Testbed running on a mid-rank
+   rollout lineage.
+2. **Pool densest-line sweep per new elitist frame** (section 2): cheap,
+   exact inside candidates, occasionally decisive.
+3. **FLINT-LLL frames above rank 350 + diversified bench.** Frame cost
+   grows steeply (tens of minutes per lattice at 400); spend it only on
+   weakest/vacant leaders.
+4. **Sieving prototype** (pairwise reduction over a Gaussian/Klein pool on
+   GPU-class Gram chunks): success criterion is beating a known elitist on
+   a rank-150--170 testbed within a fixed wall-clock budget. Not yet
+   implemented; the pool-diversity obstruction is the same attractor
+   phenomenon as in bench basins.
+5. **Small-prime elementary modifications** (section 3): prototype =
+   bench frame modified at a split prime of the subring, re-reduced,
+   scored by whether any resulting line/quotient exposes a shorter vector.
+   Research item, no complexity claim.
+
+## 6. Open mathematical questions
+
+- Uniform complexity (in field degree) for minimizing `delta` over
+  `P^1(F)` for binary Hermitian forms; projective Hermite constants beyond
+  imaginary quadratic fields of small discriminant.
+- Classical complexity of elementary-modification search without a
+  Gaussian oracle.
+- Enumeration tree exponents at `rho < 1` for LLL-profiled bases at
+  `n = 200--400` (expected node counts, pruning success probabilities) --
+  requested from the maths oracle in textbook form; operational forms were
+  declined, so the derivation is left to the standard literature
+  (Gama--Nguyen--Regev pruning heuristics) and local measurement.
