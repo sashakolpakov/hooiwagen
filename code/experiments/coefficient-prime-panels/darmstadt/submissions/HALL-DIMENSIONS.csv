@@ -322,10 +322,10 @@ SVP,60,,4,1743,3037456,strict improvement,1719,2954707,93,11755,73cd195d5b5b7d0b
 SVP,64,,6,1965,3861027,strict improvement,1902,3618735,128,800935,053b2f44e464a528dfe3e39162f285cf8e117cc8ac443bc6b655efb28c6b5497,no eligible result,,,,,,,,,,,posted,,,,,0,1,,,,,,,,,35,,,,,25,1600,0,0,0,76
 SVP,66,,4,1984,3937870,strict improvement,1933,3734641,67,1562198,5f26ced0c0d6e19f0513d128e3f9f6af65565cf56b03583c19391fb418d68a00,no eligible result,,,,,,,,,,,posted,,,,,0,1,,,,,,,,,37,,,,,21,1386,0,0,0,71
 SVP,70,,3,2007,4027791,strict improvement,1996,3984669,71,1155,934eb03c1bf15fae8d0ebc89d1eae51c42ad50a437e0d31c97052c60fbccacc6,no eligible result,,,,,,,,,,,posted,,,,,0,1,,,,,,,,,11,,,,,5,350,0,0,0,45
-SVP,72,,4,2042,4168736,equal squared length,2042,4168736,73,552,dedd5a2fa362c966166708c02bf74e06550e9fa1584d00febf190ff0a495e480,longer,2268,5143550,3b94e03d0c8b09a44e177f033003e5e08116a2373563dfb6a773dedd85725c0f,,,,,,,,posted,,,,,0,1,,,,,,,,,57,,,,,9,648,0,0,0,113
+SVP,72,,4,2042,4168736,strict improvement,1996,3984352,73,2806,0c15856f85ec90a665de8b52a8d44205d0401d16f09bd623dc2a842d1afdbda6,longer,2268,5143550,3b94e03d0c8b09a44e177f033003e5e08116a2373563dfb6a773dedd85725c0f,,,,,,,,posted,,,,,0,1,,,,,,,,,57,,,,,9,648,0,0,0,113
 SVP,78,,2,2206,4865024,equal squared length,2206,4865024,79,20,6a5162cfa479cee5e75322c464a6d3e7bfb20f1832ceb8f234094b9f53fca533,no eligible result,,,,,,,,,,,posted,,,,,0,1,,,,,,,,,21,,,,,3,234,0,0,0,96
 SVP,80,,1,2228,4964701,longer,2247,5049121,220,1277,ec56316df9c985e8febdfb94029baee361d0e03d51e9886868c2f2162e1dbef4,longer,2389,5708857,1e7360e94c9b7da7eea4bc46307e8ac530788f6cd18884f99a509145cf8ac670,,,,,,,,posted,,,,,0,1,,,,,,,,,13,,,,,6,480,0,0,0,118
-SVP,82,,2,2332,5438040,longer,2355,5547999,83,313,27d1c8c774cc34cd50b3903371611e0b7917429a980bf617972ddddbe91c0be6,no eligible result,,,,,,,,,,,posted,,,,,0,1,,,,,,,,,10,,,,,2,164,0,0,0,145
+SVP,82,,2,2332,5438040,strict improvement,2258,5098733,83,12,a271426fb856e2f8057478efe1dd33d12acee6b5ce1f879493f9177de71c6df3,no eligible result,,,,,,,,,,,posted,,,,,0,1,,,,,,,,,10,,,,,2,164,0,0,0,145
 SVP,84,,1,2263,5123297,longer,2372,5624779,129,21694,debc249af1e26a55368bc35e2af0d51fbd0b90f2cf0fa97ad97524e0f1c5d84c,no eligible result,,,,,,,,,,,posted,,,,,0,1,,,,,,,,,4,,,,,2,168,0,0,0,161
 SVP,88,,4,2406,5787070,no eligible result,,,,,,no eligible result,,,,,,,,,,,posted,,,,,0,1,,,,,,,,,0,,,,,4,352,0,0,0,76
 SVP,92,,5,2464,6071705,no eligible result,,,,,,no eligible result,,,,,,,,,,,posted,,,,,0,1,,,,,,,,,0,,,,,3,276,0,0,0,43

@@ -2,7 +2,7 @@
 
 [End-to-end Hooiwagen queue](Darmstadt-Review.zip) · [Historical method comparisons](HOOIWAGEN-ENTRIES.csv) · [Whole-list assessment](WHOLE-LIST.md) · [Every posting](ALL-POSTINGS.csv) · [Vacancies and replacements](HALL-DIMENSIONS.csv)
 
-29449 distinct signed vectors on 2356 organizer inputs. 12192 public organizer posting observations across 25 archived snapshots. 209 manual submission status events recorded.
+29451 distinct signed vectors on 2357 organizer inputs. 12192 public organizer posting observations across 25 archived snapshots. 211 manual submission status events recorded.
 
 ## End-to-end Hooiwagen Approx-SVP package
 
@@ -22039,6 +22039,7 @@ The shortest archived vector can be a credited reference or an above-cutoff rese
 | 72 | 73 | 86 | 30 | [5,192,297](vectors/73-86/5192297-672687842a0ef507.txt) | — |
 | 72 | 73 | 87 | 29 | [4,947,415](vectors/73-87/4947415-f9aef83fbfb5304b.txt) | — |
 | 72 | 73 | 552 | 2 | [4,168,736](vectors/73-552/4168736-3c8ad8f59a8794e3.txt) | [4,168,736](vectors/73-552/4168736-848e954be73063a0.txt) |
+| 72 | 73 | 2806 | 1 | [3,984,352](vectors/73-2806/3984352-0210e4bc21e28de5.txt) | — |
 | 72 | 91 | 2 | 1 | [4,538,841](vectors/91-2/4538841-f694069510c1a37e.txt) | — |
 | 72 | 91 | 3 | 1 | [4,983,012](vectors/91-3/4983012-51f401956c20a32a.txt) | — |
 | 72 | 95 | 0 | 1 | [435,367,399](vectors/95-0/435367399-ea9990d771fb43f0.txt) | — |
@@ -22223,7 +22224,7 @@ The shortest archived vector can be a credited reference or an above-cutoff rese
 | 82 | 83 | 9 | 3 | [5,860,665](vectors/83-9/5860665-133a98e7f2c598e8.txt) | [5,993,382](vectors/83-9/5993382-6a0f019225a709b3.txt) |
 | 82 | 83 | 10 | 1 | [7,060,421](vectors/83-10/7060421-2523d1879e92f37b.txt) | — |
 | 82 | 83 | 11 | 1 | [7,563,558](vectors/83-11/7563558-4ae59bb40b0ac916.txt) | — |
-| 82 | 83 | 12 | 1 | [7,482,881](vectors/83-12/7482881-ed200dcf320aa252.txt) | — |
+| 82 | 83 | 12 | 2 | [5,098,733](vectors/83-12/5098733-7bbd7d63b8b0c393.txt) | — |
 | 82 | 83 | 13 | 2 | [6,747,255](vectors/83-13/6747255-18ecc9f903f36d1e.txt) | — |
 | 82 | 83 | 14 | 1 | [452,014,435](vectors/83-14/452014435-8fcb04cdda907195.txt) | — |
 | 82 | 83 | 15 | 1 | [6,971,410](vectors/83-15/6971410-0fa93c5a1669bbb0.txt) | — |
