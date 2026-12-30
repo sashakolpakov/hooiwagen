@@ -255,7 +255,19 @@ basis polish at this block size does not move the tree exponent.
    not an inconclusive.
    Larger-budget repeat (5 x 10^9 nodes, 323s): same budget-stop, no
    vector found in the elitist coset -- the centered tree at this cap
-   exceeds 5 x 10^9 nodes even after deep polish.
+   exceeds 5 x 10^9 nodes even after deep polish. Retest of the pruned
+   sampler with LLL-balanced sublattice basis and per-level coefficients
+   `beta_i = sqrt((n-i)/n)` at overall scale `sigma = 0.15`: rank-52
+   validation recovers the coset minimum (1 leaf in ~10^6 trials, exact
+   q match); rank-162 at cap elitist-1 and at 1.5x elitist gives 0 leaves
+   in 4.7M / 4.3M trials, while at cap 10x elitist it completes 15 trials
+   in 0.7M and finds a verified coset vector at 1.7x elitist (its
+   difference with the elitist is ~2.6x elitist). The sampler is therefore
+   functional but its per-trial success probability collapses between
+   radius ratios 3.2 and 1.2 at this dimension -- consistent with the
+   second-moment scaling above -- and at rho near 1 it needs the proper
+   rho-dependent per-level tables, not a uniform shape. Not adopted at
+   rho near 1 in current form.
 
 ## 6. Open mathematical questions
 
