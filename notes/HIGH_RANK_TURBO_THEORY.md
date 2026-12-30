@@ -365,7 +365,14 @@ closes in ~10^2 nodes) but at rank 162 budget-stops at 6 x 10^8 nodes
 for both tau = 1.25 and tau = 1.05 with nothing found (rate ~15M
 nodes/s, faster than unpruned -- radii cut branches but the remaining
 tree still exceeds budget). Incumbent-adapted radii therefore cut
-constants, not the exponent, at this rank.
+constants, not the exponent, at this rank. Discrete-model DP retries
+(success-only and success-per-node Lagrangians, quantization-aware
+transitions) degenerate identically: policies collapse to the
+deterministic Babai path (identical trial counts across the whole
+lambda sweep, zero leaves at rank 52 where uniform shapes succeed;
+predicted success 10^-15..10^-157 at rank 162), because the
+remaining-fraction state does not capture path-dependent fractional
+parts. Uniform empirical shapes remain best-known locally.
 
 ## 6. Open mathematical questions
 
