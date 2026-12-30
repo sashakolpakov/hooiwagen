@@ -303,7 +303,14 @@ basis polish at this block size does not move the tree exponent.
    survival decays from ~0.95 (rank 52) to <0.92 (rank 162), and no
    two-parameter shape family closes that gap -- the published
    per-level tables (dynamic-programming optimized, rho-dependent)
-   are required before any retest.
+   are required before any retest. Sequential Monte Carlo variant
+   (population resampling by survival, 8192 particles): median partial
+   reaches the cap by level ~120/162 at every scale in {0.7, 1.0, 1.4}
+   and the population goes extinct at levels 67--95 -- resampling cannot
+   rescue a population whose partials concentrate at the boundary.
+   The two death regimes (variance accumulation at top levels,
+   quantization at deep levels) bound every sampler in this family at
+   rho near 1; closing them needs the published per-level tables.
 
 ## 6. Open mathematical questions
 
