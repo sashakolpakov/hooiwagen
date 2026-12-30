@@ -97,6 +97,25 @@ starts. Any high-rank method must therefore (a) work from FLINT-LLL frames
 above ~350, and (b) replace exhaustive trees by randomized/pruned search
 whose success probability, not completeness, is the currency.
 
+Heuristic node estimate (local derivation; the maths oracle declined cost
+derivations, supplying only the distinction that a Gaussian-heuristic
+*leaf count* below 1 does not imply a small search *tree*). For a frame
+with Gram--Schmidt lengths `b_1..b_n`, the expected number of partial
+vectors at level `k` is of order the ellipsoid slice volume
+`prod_{i>=k} (2R / (sqrt(2*pi) b_i))` (truncated below at 1), so total
+tree size is governed by the top levels where `b_i` are smallest. The
+Gaussian-heuristic leaf count at `R = rho * lambda_1` is about `rho^n`
+(up to polynomial factors), which is `< 1` for any fixed `rho < 1` at
+large `n`, yet the internal-node count is exponentially larger: measured
+`log2(nodes)/n` at the closures above is roughly `0.39` (rank 53), `0.49`
+(rank 58), `0.50` (rank 60), and `> 0.37` (rank 96, budget-stop lower
+bound) at `rho` within 0.1% of the incumbent. Emptiness certification at
+`rho` close to 1 is therefore exponentially harder than the leaf count
+suggests already at rank 60, and no pruning-independent completeness
+claim survives to rank 96 within local budgets. Randomized search trades
+completeness for hit probability per trial; that trade, not tree
+exhaustion, is the only scalable regime above rank ~100.
+
 ## 5. Practical program (in order)
 
 1. **Diversified bench inside ILS.** Rounds previously used one fixed
