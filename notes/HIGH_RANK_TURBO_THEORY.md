@@ -125,6 +125,16 @@ confirmed by the maths oracle in textbook form (Q8); cost-derivation
 forms (Q6/Q7) were declined there and are supplied by the measured
 closures above instead.
 
+Certification ladder (measured, rank-162 elitist frame): exhaustive
+search at a cap 10% below the incumbent squared length still exceeds
+`2 x 10^9` tree nodes (budget-stop, no vector found), i.e. a proven
+10%-approximation to lambda_1 by plain DFS already costs more than the
+full rank-60 closure by orders of magnitude, despite the expected leaf
+count at that radius being ~10^-5. The internal-node exponent dominates
+at every rung; ladder certification with plain DFS is therefore not a
+viable route to lambda_1 proofs at rank >= 150, and randomized search
+remains the only scalable regime (consistent with the paragraph above).
+
 ## 5. Practical program (in order)
 
 1. **Diversified bench inside ILS.** Rounds previously used one fixed
