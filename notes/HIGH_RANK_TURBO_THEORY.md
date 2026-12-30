@@ -317,6 +317,13 @@ basis polish at this block size does not move the tree exponent.
    leaves at both ranks -- the continuous relaxation ignores the
    quantization floor that kills the Babai path mid-tree. The published
    tables incorporate the discrete model; they remain the missing input.
+   A discrete-model DP retry (quantization floor included in the
+   transition model, success-only objective) degenerates identically
+   (nu at grid minimum everywhere, zero leaves at both ranks in
+   36M/140M trials): the correct objective is success per expected
+   node, not success alone -- with that correction the optimum is
+   interior, matching the empirical grid. Uniform-shape samplers
+   remain best-known locally; proper GNR tables still missing.
    Truncated-resampling variant (per-level feasibility rejection):
    completes trials at cap 1.5x elitist (1 leaf in 1.45M trials,
    verified coset vector at 1.47x elitist) but still zero leaves at
