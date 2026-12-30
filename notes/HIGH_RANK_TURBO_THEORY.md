@@ -337,7 +337,14 @@ basis polish at this block size does not move the tree exponent.
    cap elitist-1 (4.7M trials) and zero at the rank-52 validation cap
    where the plain sampler succeeds -- truncation trades overshoot
    death for deep-level infeasibility when the remaining budget falls
-   below the quantization floor. Not adopted.
+   below the quantization floor. Not adopted. Deterministic per-level
+   radii pruning (cumulative bounds cap x (j/n)^alpha) also fails
+   validation: at rank 52 it prunes the target vector within ~10^2
+   nodes for every alpha >= 1 (power-shape radii too tight at early
+   levels against actual partial growth), and at rank 162 it
+   budget-stops at 6 x 10^8 nodes with nothing found. The GNR radii are
+   DP-optimized against the Gram--Schmidt profile, not a power shape;
+   without those tables the pruned route stays closed.
 
 ## 6. Open mathematical questions
 
