@@ -373,6 +373,14 @@ lambda sweep, zero leaves at rank 52 where uniform shapes succeed;
 predicted success 10^-15..10^-157 at rank 162), because the
 remaining-fraction state does not capture path-dependent fractional
 parts. Uniform empirical shapes remain best-known locally. The
+published implementation (fplll 5.5 Pruner, locally patched for a
+probability-underflow crash at n=162) likewise returns degenerate
+tight coefficients at every target/preproc combination tried
+(in-model success 10^-76..10^-92): its ratio objective is dominated
+by the unreachable success probability at this radius. Pruned
+enumeration remains closed at rank >= 150 pending a correct DP
+implementation of the published formulation, not a patched optimizer
+call. The
 published implementation itself (fplll 5.5 Pruner, double and MPFR
 instantiations) throws NaN in its target function at n=162 on both the
 true and synthetic geometric GS profiles at every parameter combination
