@@ -267,7 +267,15 @@ basis polish at this block size does not move the tree exponent.
    radius ratios 3.2 and 1.2 at this dimension -- consistent with the
    second-moment scaling above -- and at rho near 1 it needs the proper
    rho-dependent per-level tables, not a uniform shape. Not adopted at
-   rho near 1 in current form.
+   rho near 1 in current form. Sigma sweep on the balanced basis
+   {0.3, 0.5, 0.8} x beta-shape: 0 completed trials in ~5.7 x 10^6
+   trials at cap elitist-1 (20M trials across variants). Failure is
+   localized: narrow sigma collapses to the Babai path (quantization
+   death at large-GS levels, where the Babai partial sum exceeds the
+   cap mid-tree), wide sigma dies by overshoot. Proper GNR per-level
+   coefficients are rho-dependent tables; implementing them is the
+   remaining step for this route, which is otherwise closed at
+   rank >= 150 in current form.
 
 ## 6. Open mathematical questions
 
