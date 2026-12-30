@@ -267,7 +267,19 @@ basis polish at this block size does not move the tree exponent.
    radius ratios 3.2 and 1.2 at this dimension -- consistent with the
    second-moment scaling above -- and at rho near 1 it needs the proper
    rho-dependent per-level tables, not a uniform shape. Not adopted at
-   rho near 1 in current form. Sigma sweep on the balanced basis
+   rho near 1 in current form. Grid calibration at rank 52 (20M-node
+   budgets, balanced basis): most (sigma, alpha) shapes with
+   alpha >= 0.5 complete trials (best sigma=0.5, alpha=1.0: 18,254
+   leaves in 401,652 trials, coset minimum recovered exactly), while
+   alpha=0 at sigma=1.0 gives zero leaves. The same best configuration
+   at rank 162 gives 0 leaves in 5.1M trials (600M nodes) at cap
+   elitist-1 -- leaf-rate collapse from 4.5% (rank 52) to <2x10^-7
+   (rank 162), about 0.16 bits/dim, consistent with GNR exponent
+   scaling. A 5x10^10-node background run at the calibrated
+   configuration is the quantified next test: leaves there would
+   either produce a shorter coset vector or bound the leaf rate
+   below 10^-8, at which point the elitist is the coset minimum
+   with high confidence. Sigma sweep on the balanced basis
    {0.3, 0.5, 0.8} x beta-shape: 0 completed trials in ~5.7 x 10^6
    trials at cap elitist-1 (20M trials across variants). Failure is
    localized: narrow sigma collapses to the Babai path (quantization
