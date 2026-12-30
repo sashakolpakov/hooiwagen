@@ -295,7 +295,15 @@ basis polish at this block size does not move the tree exponent.
    cap mid-tree), wide sigma dies by overshoot. Proper GNR per-level
    coefficients are rho-dependent tables; implementing them is the
    remaining step for this route, which is otherwise closed at
-   rank >= 150 in current form.
+   rank >= 150 in current form. Fixed-radius sampler variant
+   (sigma_i proportional to sqrt(cap)/b_i times ((n-i)/n)^alpha,
+   grid-calibrated at rank 52: best leaf rate 6.9% with exact minimum
+   recovery) still gives zero leaves at rank 162 at cap 1.5x elitist
+   (0 in ~1.7M trials across the two best configurations): per-level
+   survival decays from ~0.95 (rank 52) to <0.92 (rank 162), and no
+   two-parameter shape family closes that gap -- the published
+   per-level tables (dynamic-programming optimized, rho-dependent)
+   are required before any retest.
 
 ## 6. Open mathematical questions
 
