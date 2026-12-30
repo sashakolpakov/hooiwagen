@@ -241,6 +241,9 @@ basis polish at this block size does not move the tree exponent.
    accepted insertions, determinant preserved) before centered
    enumeration on the polished sublattice: budget-stop at 9 x 10^8 nodes
    with nothing found -- polish does not move the centered tree either.
+   Larger-budget repeat (5 x 10^9 nodes, 323s): same budget-stop, no
+   vector found in the elitist coset -- the centered tree at this cap
+   exceeds 5 x 10^9 nodes even after deep polish.
 
 ## 6. Open mathematical questions
 
