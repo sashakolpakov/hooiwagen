@@ -421,7 +421,14 @@ of roughly e^163 nodes (ball-volume estimate), and a 6 x 10^8-node hunt
 accordingly budget-stops with nothing found: correctly implemented
 cylinder pruning is measured insufficient at this radius and profile.
 The lever for higher ranks is therefore the frame profile (the radius
-ratio), not the bound shape.
+ratio), not the bound shape. BKZ polish does not move the profile at
+these block sizes: in-house BKZ tours degrade the volume prediction
+(by 12 to 27 nats; one frame determinant-invalid), and a production
+BKZ-40 single tour leaves it unchanged (+0.7 nats, determinant exact,
+no descent row) -- the bench-tour elitist frame is already at local
+BKZ profile equivalence. A BKZ-60 single tour has run over an hour
+wall under load with no output yet; its profile measurement is
+pending and is not expected to change the conclusion qualitatively.
 
 ## 6. Open mathematical questions
 
