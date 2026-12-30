@@ -174,7 +174,8 @@ basis polish at this block size does not move the tree exponent.
    regression effect), while standard-configuration continuations on the
    same lineage improved repeatedly. Per-round diversification as
    implemented is discarded; the retained form is the standard fixed
-   configuration with fresh-seed ILS restarts.
+   configuration with fresh-seed ILS restarts. (Campaign completed
+   subsequently: ILS_DONE with the elitist unchanged -- loss confirmed.)
 2. **Pool densest-line sweep per new elitist frame** (section 2): cheap,
    exact inside candidates, occasionally decisive.
 3. **FLINT-LLL frames above rank 350 + diversified bench.** Frame cost
@@ -241,6 +242,17 @@ basis polish at this block size does not move the tree exponent.
    accepted insertions, determinant preserved) before centered
    enumeration on the polished sublattice: budget-stop at 9 x 10^8 nodes
    with nothing found -- polish does not move the centered tree either.
+   Randomized pruned centered enumeration (uniform-sigma sampler,
+   validated machinery from the centered enumerator) failed
+   diagnostically: zero completed trials in 4.4 x 10^6 (rank-52
+   validation, where the deterministic centered search succeeds) and
+   3.7 x 10^7 (rank-162 polished), because the sublattice bases have
+   degenerate Gram--Schmidt tails (last squared lengths ~10^-4--10^-2 of
+   the median), under which uniform-sigma sampling overshoots the
+   remaining budget at the first levels with probability near 1.
+   Pruning requires an LLL-balanced sublattice basis and per-level
+   pruning coefficients before retest; as implemented it is a loss,
+   not an inconclusive.
    Larger-budget repeat (5 x 10^9 nodes, 323s): same budget-stop, no
    vector found in the elitist coset -- the centered tree at this cap
    exceeds 5 x 10^9 nodes even after deep polish.
