@@ -140,6 +140,12 @@ Second-moment refinement (Rogers, via oracle Q9): at fixed `rho < 1`,
 conditional on existence the count is 2 (one pair) with probability
 tending to 1. Short vectors below the Gaussian-heuristic radius are
 Poisson-like rare events, matching the ladder's empty large trees.
+Deeper BKZ polish (block 40, two sweeps, 171 accepted insertions,
+determinant preserved exactly) raised enumeration throughput by about
+60% (11.5M vs 7.2M nodes/s) but a 3x10^8-node probe at the incumbent cap
+still found nothing, and reversed-row ordering likewise budget-stopped
+at 2x10^8 nodes with nothing found: neither polish nor ordering moves
+the tree exponent at this rank.
 Slice-volume calibration (corrected heuristic): expected nodes at level
 `k` are of order `V_{n-k+1}(R) / prod_{i>=k} b_i` (ellipsoid slice volume
 over the Gram--Schmidt product), not the independent-coordinate product
