@@ -200,7 +200,11 @@ Poisson-like rare events, matching the ladder's empty large trees.
    coset branches) reproduced the identical budget-stop outcome and the
    identical best vector in the sublattice branch: ordering does not
    shrink the tree at this cap, because the sublattice branch alone
-   already exceeds the budget.
+   already exceeds the budget. Pruned variant (embedding weight 1000,
+   LLL-reduced embedding basis, cap at incumbent plus 10^6): budget-stop
+   at 2 x 10^9 nodes with no vector found at all in the explored tree --
+   certification remains out of reach at this rank even with the tighter
+   cap and reduced basis.
 
 ## 6. Open mathematical questions
 
