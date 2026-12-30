@@ -167,8 +167,14 @@ basis polish at this block size does not move the tree exponent.
    (widths to near-full support, 12 tours, 20M nodes, 420s) on a rank-178
    elitist frame tied the incumbent exactly -- no shorter combination
    found. Diversification at this depth does not by itself escape the
-   incumbent basin; the multi-round randomized-campaign form is the
-   stronger test and is the one running.
+   incumbent basin. Campaign verdict (12 rounds, completed): **loss** --
+   no round improved on the carry elitist, and every round reported the
+   same non-elitist combination (diversified configurations never even
+   reproduced the elitist combination from the inherited frame, a frame-
+   regression effect), while standard-configuration continuations on the
+   same lineage improved repeatedly. Per-round diversification as
+   implemented is discarded; the retained form is the standard fixed
+   configuration with fresh-seed ILS restarts.
 2. **Pool densest-line sweep per new elitist frame** (section 2): cheap,
    exact inside candidates, occasionally decisive.
 3. **FLINT-LLL frames above rank 350 + diversified bench.** Frame cost
@@ -231,7 +237,10 @@ basis polish at this block size does not move the tree exponent.
    nontrivial cosets; Babai coset minima within 0.03% of the elitist,
    i.e. the three cosets are near-isotropic here): budget-stops at
    2 x 10^9 and 10^9 nodes with no shorter coset vector found --
-   inconclusive, same wall.
+   inconclusive, same wall. Deeper BKZ polish (block 60, two sweeps, 164
+   accepted insertions, determinant preserved) before centered
+   enumeration on the polished sublattice: budget-stop at 9 x 10^8 nodes
+   with nothing found -- polish does not move the centered tree either.
 
 ## 6. Open mathematical questions
 
