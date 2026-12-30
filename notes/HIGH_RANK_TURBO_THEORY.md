@@ -317,6 +317,13 @@ basis polish at this block size does not move the tree exponent.
    leaves at both ranks -- the continuous relaxation ignores the
    quantization floor that kills the Babai path mid-tree. The published
    tables incorporate the discrete model; they remain the missing input.
+   Truncated-resampling variant (per-level feasibility rejection):
+   completes trials at cap 1.5x elitist (1 leaf in 1.45M trials,
+   verified coset vector at 1.47x elitist) but still zero leaves at
+   cap elitist-1 (4.7M trials) and zero at the rank-52 validation cap
+   where the plain sampler succeeds -- truncation trades overshoot
+   death for deep-level infeasibility when the remaining budget falls
+   below the quantization floor. Not adopted.
 
 ## 6. Open mathematical questions
 
