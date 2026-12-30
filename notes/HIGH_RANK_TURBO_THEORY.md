@@ -267,7 +267,15 @@ basis polish at this block size does not move the tree exponent.
    radius ratios 3.2 and 1.2 at this dimension -- consistent with the
    second-moment scaling above -- and at rho near 1 it needs the proper
    rho-dependent per-level tables, not a uniform shape. Not adopted at
-   rho near 1 in current form. Grid calibration at rank 52 (20M-node
+   rho near 1 in current form. Sigma sweep {0.15, 0.5, 1, 2, 4} (uniform
+   sampler, balanced basis, cap 1.5x elitist): zero completed trials at
+   every scale in 1.4 x 10^8 trials total, while cap 10x completes
+   (15 leaves in 0.7M trials, verified coset vector at 1.7x elitist,
+   difference to elitist 2.6x). Failure is localized to two regimes:
+   quantization death at large-GS deep levels (rounding terms sum to
+   ~10^8, above cap) and overshoot death at wide sigma. Closing this
+   needs the published rho-dependent per-level tables, not a uniform
+   shape; the pruned route is closed at rank >= 150 in current form. Grid calibration at rank 52 (20M-node
    budgets, balanced basis): most (sigma, alpha) shapes with
    alpha >= 0.5 complete trials (best sigma=0.5, alpha=1.0: 18,254
    leaves in 401,652 trials, coset minimum recovered exactly), while
