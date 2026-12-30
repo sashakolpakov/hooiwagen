@@ -337,7 +337,12 @@ basis polish at this block size does not move the tree exponent.
    cap elitist-1 (4.7M trials) and zero at the rank-52 validation cap
    where the plain sampler succeeds -- truncation trades overshoot
    death for deep-level infeasibility when the remaining budget falls
-   below the quantization floor. Not adopted. Deterministic per-level
+   below the quantization floor. Not adopted. Fixed-radius power-shape
+   tables (beta load verified active in the enumerator) likewise give
+   zero leaves at rank 162 at cap 1.5x elitist (0 in ~4.5M trials across
+   two shapes), against 6.9% leaf rates at rank 52 for the same family:
+   the pruned-sampler family is closed at rank >= 150 pending the
+   published DP tables proper. Deterministic per-level
    radii pruning (cumulative bounds cap x (j/n)^alpha) also fails
    validation: at rank 52 it prunes the target vector within ~10^2
    nodes for every alpha >= 1 (power-shape radii too tight at early
