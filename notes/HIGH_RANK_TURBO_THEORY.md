@@ -204,7 +204,14 @@ Poisson-like rare events, matching the ladder's empty large trees.
    LLL-reduced embedding basis, cap at incumbent plus 10^6): budget-stop
    at 2 x 10^9 nodes with no vector found at all in the explored tree --
    certification remains out of reach at this rank even with the tighter
-   cap and reduced basis.
+   cap and reduced basis. Centered coset enumeration (target-offset DFS
+   in the sublattice, implemented by patching the production enumerator
+   with Gram--Schmidt center initialization and validated on a rank-52
+   lattice, where it recovers the coset minimum exactly in 10^6-scale
+   nodes) at rank 162 in the elitist's own coset: budget-stop at
+   2 x 10^9 nodes with no shorter coset vector in the explored tree --
+   inconclusive, same wall. Centering changes the search *target*, not
+   the tree size at fixed radius.
 
 ## 6. Open mathematical questions
 
