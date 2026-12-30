@@ -337,7 +337,14 @@ basis polish at this block size does not move the tree exponent.
    cap elitist-1 (4.7M trials) and zero at the rank-52 validation cap
    where the plain sampler succeeds -- truncation trades overshoot
    death for deep-level infeasibility when the remaining budget falls
-   below the quantization floor. Not adopted. Fixed-radius power-shape
+   below the quantization floor. Not adopted. DP-optimized radii
+   (discrete model, success-per-node Lagrangian) degenerate identically:
+   predicted success 10^-15..10^-106, zero leaves at both ranks, and at
+   rank 52 the radii prune the target vector itself within 10^6 nodes
+   (its partial curve is atypical versus the random-target model).
+   Incumbent-adapted radii (previous paragraph) are the only radii that
+   provably retain the target, and they do not shrink the rank-162 tree
+   enough. Fixed-radius power-shape
    tables (beta load verified active in the enumerator) likewise give
    zero leaves at rank 162 at cap 1.5x elitist (0 in ~4.5M trials across
    two shapes), against 6.9% leaf rates at rank 52 for the same family:
