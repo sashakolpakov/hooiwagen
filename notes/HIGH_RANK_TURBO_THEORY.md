@@ -453,7 +453,21 @@ The slice-volume enumeration estimate (direct profile sum) reproduces
 exhaustive closure counts at ranks 52/58/60 to within 0.01 dex, and
 its geometric-profile closed form to within 0.5 dex from profile
 summary statistics alone; it is therefore a validated feasibility
-estimator for enumeration on candidate frames at higher ranks.
+estimator for enumeration on candidate frames at higher ranks. A
+further oracle consultation on symmetry-forced profiles, verified
+locally at small conductor and on posted vectors, gives: cyclotomic
+ideal lattices are exactly well-rounded in the embedding metric
+(all successive minima equal; verified at ℓ=5: embedding minima
+5.099,5.099,5.099,5.099 vs coefficient minima spreading
+2.449→3.162), because the Galois action is irreducible over Q even
+though no irreducible real cyclic action exists above dimension 2.
+Galois orbits of shortest elements can leave the ideal entirely
+(verified on posted dim-408 vectors: all Galois images fail lattice
+membership), multiplication orbits always span (condition number
+~10³ on the tested posted vector), and symmetry gives no universal
+LLL Gram–Schmidt slope improvement. Well-roundedness, semistability,
+and conditioning are three distinct properties; only the first two
+come from symmetry.
 
 ## 6. Open mathematical questions
 
