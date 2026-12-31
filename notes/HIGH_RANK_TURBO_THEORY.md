@@ -495,7 +495,14 @@ minimum norm squared, confirming an entanglement gap in the
 coefficient metric, but purification back to coefficient vectors
 (dual-slice contractions and ray-CVP along singular directions)
 recovers only pool vectors — the contraction step, not tensor
-existence, is the obstruction. Oracle contraction bounds close the
+existence, is the obstruction. At the landed FLINT LLL frame for
+the rank-408 catalog lattice, coefficient BKZ-40 (fplll double)
+aborts in a Babai loop and embedding BKZ-40 (2 loops, jittered
+Cholesky scaling) maps back worse than its input frame
+(2.32e13 vs 1.84e13 squared) — implementation losses dominate at
+this block size; MPFR-precision BKZ is the pending control. Bench
+tours in this configuration never reduce (prep-stage frames have
+4080-bit entries that overflow the double GS worker). Oracle contraction bounds close the
 question: the minimum dual contraction satisfies m₊ ≥ λ₁(Λ) always
 (with m₊ = F·λ₁(D*)/√r exactly at flat spectra), entangled descent
 (‖w‖ < λ₁²) requires γ_r > √r and is impossible for tensor rank
