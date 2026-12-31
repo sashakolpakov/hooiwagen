@@ -467,7 +467,12 @@ membership), multiplication orbits always span (condition number
 ~10³ on the tested posted vector), and symmetry gives no universal
 LLL Gram–Schmidt slope improvement. Well-roundedness, semistability,
 and conditioning are three distinct properties; only the first two
-come from symmetry.
+come from symmetry. Locally at ℓ=5 this is sharp: embedding
+successive minima are all equal (5.099) while the LLL Gram–Schmidt
+profile spreads 85x (1.27, 1.70, 1.95, 108.6), and oracle analysis
+shows the spread can grow exponentially in dimension even at δ=1
+with absolutely irreducible symmetry; only prefix products are
+symmetry-constrained.
 
 ## 6. Open mathematical questions
 
