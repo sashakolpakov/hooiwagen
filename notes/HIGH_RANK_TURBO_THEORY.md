@@ -430,7 +430,13 @@ BKZ profile equivalence. A BKZ-60 single tour ran over six hours
 wall (about two hours CPU under load) with no output and was
 abandoned; at that block size the polish cost itself exceeds any
 plausible profile gain here, and the BKZ-40 measurement above stands
-as the production-polish verdict. Two sandboxed oracle consultations
+as the production-polish verdict. Rotation-weighted enumeration
+(manuscript item: Fourier-mode weights on Gram–Schmidt directions)
+is degenerate for prime conductors: Parseval over the complete
+mode set forces Σ_j|v̂_j(k)|²=1 at every frequency, so the product
+objective is maximized at uniform weights — measured node counts
+confirm (160M weighted vs 164M unweighted nodes to exhaust at the
+rank-52 cap), and the manuscript's gains are negacyclic-specific. Two sandboxed oracle consultations
 (pure-math queries on prime cyclotomic ideals) fix the scale: for a
 prime ideal of norm p in Q(ζ_ℓ), ‖α‖²_emb = ℓ‖α‖²_coef − (Tr α)²
 exactly, covolumes are p (coefficient) and p·ℓ^{(ℓ−2)/2}
