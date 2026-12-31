@@ -426,9 +426,11 @@ these block sizes: in-house BKZ tours degrade the volume prediction
 (by 12 to 27 nats; one frame determinant-invalid), and a production
 BKZ-40 single tour leaves it unchanged (+0.7 nats, determinant exact,
 no descent row) -- the bench-tour elitist frame is already at local
-BKZ profile equivalence. A BKZ-60 single tour has run over an hour
-wall under load with no output yet; its profile measurement is
-pending and is not expected to change the conclusion qualitatively.
+BKZ profile equivalence. A BKZ-60 single tour ran over six hours
+wall (about two hours CPU under load) with no output and was
+abandoned; at that block size the polish cost itself exceeds any
+plausible profile gain here, and the BKZ-40 measurement above stands
+as the production-polish verdict.
 
 ## 6. Open mathematical questions
 
