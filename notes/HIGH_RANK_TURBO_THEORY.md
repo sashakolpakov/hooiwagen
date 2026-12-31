@@ -488,7 +488,14 @@ heuristic threshold height (ρ−1)/2, ρ=p^{1/n}), and rational
 irreducibility bounds every prefix product of Gram–Schmidt lengths
 below by det^{k/n} (semistability) while individual lengths and
 even the extremal spread (Θ_δ((δ−1/4)^{−(n−1)/2})) remain
-exponentially free.
+exponentially free. Tensor-power descent was implemented and tested
+at rank 96 (alternating minimization over rank-3 tensors in Λ⊗Λ
+from an LLL pool): entangled tensors reach 0.42x the pure-tensor
+minimum norm squared, confirming an entanglement gap in the
+coefficient metric, but purification back to coefficient vectors
+(dual-slice contractions and ray-CVP along singular directions)
+recovers only pool vectors — the contraction step, not tensor
+existence, is the obstruction.
 
 ## 6. Open mathematical questions
 
