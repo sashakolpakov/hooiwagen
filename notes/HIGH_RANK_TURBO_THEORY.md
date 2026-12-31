@@ -514,7 +514,13 @@ Cholesky scaling) maps back worse than its input frame
 (2.32e13 vs 1.84e13 squared) — implementation losses dominate at
 this block size; MPFR-precision BKZ is the pending control. Bench
 tours in this configuration never reduce (prep-stage frames have
-4080-bit entries that overflow the double GS worker). Oracle contraction bounds close the
+4080-bit entries that overflow the double GS worker). From the
+FLINT LLL frame, iterated bench tours (900s each, warm-started)
+descend 1.84e13 → 9.38e12 (BKZ-40 MPFR) → 1.70e12 → 7.27e11 →
+5.15e11 → 3.20e11 → 2.22e11 → 1.67e11 → 1.58e11 in squared length,
+with per-iteration gains decelerating 5.5x → 1.06x; the chain
+approaches but does not reach the L2-class checkpoint (~1.25e11)
+that the rival engine reports in tens of seconds. Oracle contraction bounds close the
 question: the minimum dual contraction satisfies m₊ ≥ λ₁(Λ) always
 (with m₊ = F·λ₁(D*)/√r exactly at flat spectra), entangled descent
 (‖w‖ < λ₁²) requires γ_r > √r and is impossible for tensor rank
