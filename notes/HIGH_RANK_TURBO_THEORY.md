@@ -430,7 +430,13 @@ BKZ profile equivalence. A BKZ-60 single tour ran over six hours
 wall (about two hours CPU under load) with no output and was
 abandoned; at that block size the polish cost itself exceeds any
 plausible profile gain here, and the BKZ-40 measurement above stands
-as the production-polish verdict. Rotation-weighted enumeration
+as the production-polish verdict. On the landed FLINT LLL frame
+for the rank-408 catalog lattice, MPFR BKZ-40 improves the minimum
+row only to norm 3.06e6 (Smith final 90963, his L2 checkpoint
+~354000), and the slice-volume enumeration estimate at his cap
+falls only from 10^715 (LLL frame) to 10^699 — roughly 690 orders
+of magnitude of Gram–Schmidt flattening separate our frames from
+enumeration-feasible ones. Rotation-weighted enumeration
 (manuscript item: Fourier-mode weights on Gram–Schmidt directions)
 is degenerate for prime conductors: Parseval over the complete
 mode set forces Σ_j|v̂_j(k)|²=1 at every frequency, so the product
