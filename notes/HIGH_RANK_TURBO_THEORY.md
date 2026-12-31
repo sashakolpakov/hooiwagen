@@ -430,7 +430,25 @@ BKZ profile equivalence. A BKZ-60 single tour ran over six hours
 wall (about two hours CPU under load) with no output and was
 abandoned; at that block size the polish cost itself exceeds any
 plausible profile gain here, and the BKZ-40 measurement above stands
-as the production-polish verdict.
+as the production-polish verdict. Two sandboxed oracle consultations
+(pure-math queries on prime cyclotomic ideals) fix the scale: for a
+prime ideal of norm p in Q(ζ_ℓ), ‖α‖²_emb = ℓ‖α‖²_coef − (Tr α)²
+exactly, covolumes are p (coefficient) and p·ℓ^{(ℓ−2)/2}
+(embedding), and λ₁(coef)/λ₁(emb) is determined up to a factor √2
+across primes above p (verified on posted vectors, saturating the
+lower bound ℓ^{-1/2}). Further, a growing factor above the Gaussian
+heuristic is impossible for prime ideals: λ₁ ≤ (√2+o(1))·GH
+universally, successive minima stay within a constant factor of λ₁
+(cyclotomic symmetry suppresses skewness), and the norm constraint
+gives a matching-order lower bound p^{1/n}. Consequence: at catalog
+dimensions where posted norms sit one to two orders of magnitude
+above GH, drastically shorter vectors are guaranteed to exist; the
+open problem is purely reduction quality (frame profile), not
+existence or metric choice. Rejected by measurement or derivation:
+Galois-orbit descent (posted vectors are orbit-optimal),
+ring-multiple descent (quotients are non-integral), sublattice
+restriction (covolume), adapted-frame reduction (pathological
+profile), and embedding-balance (no signature in posted vectors).
 
 ## 6. Open mathematical questions
 
