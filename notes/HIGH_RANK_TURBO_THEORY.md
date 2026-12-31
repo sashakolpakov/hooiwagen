@@ -495,7 +495,14 @@ minimum norm squared, confirming an entanglement gap in the
 coefficient metric, but purification back to coefficient vectors
 (dual-slice contractions and ray-CVP along singular directions)
 recovers only pool vectors — the contraction step, not tensor
-existence, is the obstruction.
+existence, is the obstruction. Oracle contraction bounds close the
+question: the minimum dual contraction satisfies m₊ ≥ λ₁(Λ) always
+(with m₊ = F·λ₁(D*)/√r exactly at flat spectra), entangled descent
+(‖w‖ < λ₁²) requires γ_r > √r and is impossible for tensor rank
+r ≤ 43 by known Hermite bounds (Kitaoka regime), and near-subspace
+search with tolerance below the projected lattice minimum provably
+recovers only the ambient minimum. The measured rank-3 gain was
+relative to pool pure tensors, not to λ₁².
 
 ## 6. Open mathematical questions
 
