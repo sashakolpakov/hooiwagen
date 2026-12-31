@@ -472,7 +472,15 @@ successive minima are all equal (5.099) while the LLL Gram–Schmidt
 profile spreads 85x (1.27, 1.70, 1.95, 108.6), and oracle analysis
 shows the spread can grow exponentially in dimension even at δ=1
 with absolutely irreducible symmetry; only prefix products are
-symmetry-constrained.
+symmetry-constrained. Residue relations Σa_iω^i=0 mod 𝔭 obey the
+character-sum count N(B) = (2B+1)^{n}/p + O(1) (verified by brute
+force at small conductor: counts match the main term within 1 at
+every height, first nonzero relations appear exactly at the
+heuristic threshold height (ρ−1)/2, ρ=p^{1/n}), and rational
+irreducibility bounds every prefix product of Gram–Schmidt lengths
+below by det^{k/n} (semistability) while individual lengths and
+even the extremal spread (Θ_δ((δ−1/4)^{−(n−1)/2})) remain
+exponentially free.
 
 ## 6. Open mathematical questions
 
